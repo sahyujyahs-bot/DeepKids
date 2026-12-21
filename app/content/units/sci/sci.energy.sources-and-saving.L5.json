@@ -43,7 +43,8 @@
     }
    ],
    "art": "A gas stove, a wind turbine and a child on a cycle, each with an arrow pointing back to where the energy was before.",
-   "context": "This card says what an energy source is: a place where energy already was before we collected it."
+   "context": "This card says what an energy source is: a place where energy already was before we collected it.",
+   "tier": "req"
   },
   {
    "concept": "A fuel is a material that stores energy, and a home in India runs on several fuels and flows",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "Calling stored sources fuels and arriving sources flows is a plain way of sorting. Scientists and engineers use the same two groups.",
    "art": "A kitchen and a street scene with labels: gas cylinder, firewood, petrol pump, a plate of food, and outside the Sun, the wind and a river.",
-   "context": "This card names the fuels and flows that a home and a street use every day."
+   "context": "This card names the fuels and flows that a home and a street use every day.",
+   "tier": "req"
   },
   {
    "concept": "Coal, petrol, diesel, kerosene and cooking gas are non-renewable: they finish once they are used",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A cut-away of the ground: an ancient swamp forest at the bottom turning, layer by layer, into a black coal seam under a modern mine.",
-   "context": "This card explains why fossil fuels cannot be used again and again: burning breaks them, and the Earth makes them far too slowly."
+   "context": "This card explains why fossil fuels cannot be used again and again: burning breaks them, and the Earth makes them far too slowly.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight, wind, flowing water and biogas are renewable: they keep coming back",
@@ -104,7 +107,8 @@
     }
    ],
    "art": "The Sun in the centre with three arrows: one to a windy hill, one lifting water to clouds over a river, one to a green field.",
-   "context": "This card names the renewable sources and shows that wind and river water are sunlight in another form."
+   "context": "This card names the renewable sources and shows that wind and river water are sunlight in another form.",
+   "tier": "req"
   },
   {
    "concept": "Electricity is a carrier of energy, made from other sources",
@@ -119,7 +123,8 @@
    "perspectives": [],
    "one_view": "That electricity is made from other sources is how every power station works. The open questions are about which sources to use, and they come in later cards.",
    "art": "A chain drawn left to right: coal heap, boiler, turbine, generator, tall wires, a ceiling fan.",
-   "context": "This card shows that electricity is not a source itself. It carries energy from a source to your home."
+   "context": "This card shows that electricity is not a source itself. It carries energy from a source to your home.",
+   "tier": "req"
   },
   {
    "concept": "A coal power station turns only about one third of the coal's energy into electricity",
@@ -142,7 +147,8 @@
     }
    ],
    "art": "Three sacks of coal entering a power station. One sack's worth leaves as a lightning-bolt arrow on wires, and two sacks' worth leave as wavy heat arrows from a cooling tower.",
-   "context": "This card follows coal through a power station to show how much energy is lost before electricity reaches a home."
+   "context": "This card follows coal through a power station to show how much energy is lost before electricity reaches a home.",
+   "tier": "req"
   },
   {
    "concept": "Burning fuels makes smoke and gases that harm lungs and heat the Earth",
@@ -165,7 +171,8 @@
     }
    ],
    "art": "A chimney with three labelled puffs: black soot, yellow sulphur dioxide and an invisible dotted cloud marked carbon dioxide rising to form a thin blanket round the Earth.",
-   "context": "This card says what leaves the chimney when a fuel burns, and why each part matters."
+   "context": "This card says what leaves the chimney when a fuel burns, and why each part matters.",
+   "tier": "rec"
   },
   {
    "concept": "Sun, wind and flowing water make electricity with no smoke while they run",
@@ -188,7 +195,8 @@
     }
    ],
    "art": "Three panels side by side: a solar panel with light arrows, a wind turbine with wind arrows, a dam with water falling through a turbine. A wire leaves each one.",
-   "context": "This card explains how sun, wind and water make electricity without burning, with places in India where it is done."
+   "context": "This card explains how sun, wind and water make electricity without burning, with places in India where it is done.",
+   "tier": "rec"
   },
   {
    "concept": "No energy source is free of cost: dams, panels and turbines have costs too",
@@ -215,7 +223,8 @@
     }
    ],
    "art": "A balance scale: on one pan a glowing bulb and a green field with a canal, on the other a drowned village roof, a bustard near a power line and a heap of old panels.",
-   "context": "This card shows the costs of sources that are called clean, and the people and other animals who bear them."
+   "context": "This card shows the costs of sources that are called clean, and the people and other animals who bear them.",
+   "tier": "rec"
   },
   {
    "concept": "Firewood and dung are renewable, but their smoke harms the people who cook",
@@ -238,7 +247,8 @@
     }
    ],
    "art": "A kitchen with a chulha, grey smoke filling the upper half of the room, and beside it the same kitchen with a gas stove and clear air.",
-   "context": "This card shows that a renewable fuel can still do harm, and that cost decides what many families burn."
+   "context": "This card shows that a renewable fuel can still do harm, and that cost decides what many families burn.",
+   "tier": "opt"
   },
   {
    "concept": "Biogas: tiny living beings turn dung and kitchen waste into cooking gas",
@@ -261,7 +271,8 @@
     }
    ],
    "art": "A cut-away of a dome-shaped biogas tank in the ground: dung and water going in, bubbles collecting under the dome, a pipe to a blue flame, and slurry flowing out to a field.",
-   "context": "This card explains how microbes make a clean cooking gas from waste, and what can go wrong."
+   "context": "This card explains how microbes make a clean cooking gas from waste, and what can go wrong.",
+   "tier": "opt"
   },
   {
    "concept": "Nuclear energy makes no smoke, and people disagree strongly about it",
@@ -288,7 +299,8 @@
     }
    ],
    "art": "A uranium atom splitting into two smaller parts with heat rays, beside a reactor dome on a sea coast with fishing boats in front.",
-   "context": "This card explains nuclear energy and sets out the reasons people give for it and against it."
+   "context": "This card explains nuclear energy and sets out the reasons people give for it and against it.",
+   "tier": "opt"
   },
   {
    "concept": "A unit of electricity is one kilowatt-hour, and watts tell how fast an appliance uses energy",
@@ -303,7 +315,8 @@
    "perspectives": [],
    "one_view": "The watt and the kilowatt-hour are agreed units of measurement, so there is one view of what they mean.",
    "art": "A fan labelled 75 W and an air conditioner labelled 1,500 W, each with a clock showing how long one unit lasts.",
-   "context": "This card teaches how to read watts and units, which is needed to compare ways of saving energy."
+   "context": "This card teaches how to read watts and units, which is needed to compare ways of saving energy.",
+   "tier": "req"
   },
   {
    "concept": "An efficient appliance gives the same result with less energy: bulb, tube light, CFL and LED",
@@ -327,7 +340,8 @@
     }
    ],
    "art": "Four lamps in a row, filament bulb, tube light, CFL and LED, each with a bar showing how much of its electricity becomes light and how much becomes heat.",
-   "context": "This card explains efficiency by comparing four kinds of lamp that give the same light."
+   "context": "This card explains efficiency by comparing four kinds of lamp that give the same light.",
+   "tier": "req"
   },
   {
    "concept": "Sharing a vehicle shares its fuel: buses, trains and cycles against personal vehicles",
@@ -350,7 +364,8 @@
     }
    ],
    "art": "A bus with 40 small faces at the windows beside a long line of 40 cars, each with one face, and a fuel can drawn above each group.",
-   "context": "This card shows with a sum why public transport saves fuel, and when it does not."
+   "context": "This card shows with a sum why public transport saves fuel, and when it does not.",
+   "tier": "rec"
   },
   {
    "concept": "Ways to save energy at home and at school, and why each one works",
@@ -374,7 +389,8 @@
     }
    ],
    "art": "A home drawn in cut-away with small tags: lid on pot, soaked dal, LED lamp, fan on and air conditioner off, clothes on a sunny line, switch off at the door.",
-   "context": "This card lists ways to save energy and sorts them by the reason each one works."
+   "context": "This card lists ways to save energy and sorts them by the reason each one works.",
+   "tier": "rec"
   },
   {
    "concept": "Buildings that need less energy: courtyards, jaalis, thick walls and termite mounds",
@@ -397,7 +413,8 @@
     }
    ],
    "art": "A cut-away courtyard house with arrows of cool air entering through a jaali and warm air rising out of the courtyard, and beside it a termite mound with the same arrows.",
-   "context": "This card shows how the shape of a building can save energy all day, with examples from India and from termites."
+   "context": "This card shows how the shape of a building can save energy all day, with examples from India and from termites.",
+   "tier": "opt"
   },
   {
    "concept": "A unit saved is a unit that never had to be made",
@@ -420,7 +437,8 @@
     }
    ],
    "art": "Two pictures of the same lit-up town: in one a second power station is being built, in the other workers are changing bulbs and no new station is needed.",
-   "context": "This card explains why saving energy can be counted as an energy source in its own right."
+   "context": "This card explains why saving energy can be counted as an energy source in its own right.",
+   "tier": "rec"
   },
   {
    "concept": "Do efficient machines really make us use less? Scientists disagree",
@@ -447,7 +465,8 @@
     }
    ],
    "art": "An old steam engine labelled 'burns less coal' with, behind it, many more new engines appearing, and a pile of coal that grows.",
-   "context": "This card presents a real debate: whether efficient machines lower the total energy people use."
+   "context": "This card presents a real debate: whether efficient machines lower the total energy people use.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun sets and the wind drops, so clean electricity must be stored",
@@ -470,7 +489,8 @@
     }
    ],
    "art": "Two lakes on a hillside joined by a pipe: by day a Sun and an arrow pumping water up, by night a Moon and water running down through a turbine to a lit village.",
-   "context": "This card explains why solar and wind power need storage, and how water and batteries store energy."
+   "context": "This card explains why solar and wind power need storage, and how water and batteries store energy.",
+   "tier": "opt"
   },
   {
    "concept": "Who uses how much: energy is shared very unequally",
@@ -493,7 +513,8 @@
     }
    ],
    "art": "A row of bars of very different heights showing units of electricity per person in a year, with a small house with one bulb under the shortest bar.",
-   "context": "This card looks at who uses the most energy and who bears the most harm."
+   "context": "This card looks at who uses the most energy and who bears the most harm.",
+   "tier": "opt"
   },
   {
    "concept": "Almost every source is sunlight of a different age, and the Sun runs on fusion",
@@ -516,7 +537,8 @@
     }
    ],
    "art": "A time line of sunlight: a solar panel at 8 minutes, a windmill at days, a river at months, a rice plant, a tree, and far to the left a swamp forest turning into coal.",
-   "context": "This card traces nearly all sources back to the Sun and says where the Sun's energy comes from."
+   "context": "This card traces nearly all sources back to the Sun and says where the Sun's energy comes from.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1115,7 +1137,7 @@
    "term": "Rebound effect",
    "meaning": "When a machine becomes more efficient, using it becomes cheaper, so people may use it more and some of the saving is lost.",
    "example": "A family that changes to LEDs may leave the lights on longer because they cost so little.",
-   "art": "A bulb with a coin and an arrow pointing back at the switch."
+   "art": "A glowing LED bulb in a holder with a small coin beside it, and a curved arrow running from the bulb back to its wall switch. Label: rebound effect."
   },
   {
    "term": "Battery",
@@ -1337,7 +1359,8 @@
       "why": "The wrap has nothing cold in it. It slows how fast heat from the room gets in, so the ice keeps its cold for longer. If you chose the first one, remember that the wrapped ice did not get colder than the bare ice, it only warmed up more slowly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Keeper Test: which wrap keeps ice for longest?\": small steel katoris that are all the same size, ice cubes of the same size, old cotton cloth or dupatta, newspaper, thick towel, steel dabba with a tight lid that a katori fits inside, few rubber bands or pieces of string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1468,7 +1491,8 @@
       "why": "A larger wheel catches more air, but it is also heavier and has more rubbing at the pin. Either one can win, and the test tells you which wins for your paper. If you chose the third, remember that the big wheel did catch air and turn."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Puff Test: which paper pinwheel catches more of the wind?\": sheets of the same plain paper, new pencils with an eraser on top, pins with a round head, hand fan made of folded card or a stiff book cover, ruler, red marker, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1553,7 +1577,8 @@
      ],
      "think": "If almost every chain ends at the Sun, what would happen to your light, your food and your scooter if the Sun went out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The thread back: follow a light or a bus to its source\": paper strips, pencil, tape or a glue stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1650,7 +1675,8 @@
      "adult": false,
      "parent": "There is no single right answer. Most homes use mostly stored sources, such as coal-made electricity, cooking gas and petrol."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the sources: stored or flowing, renewable or not\": small paper slips, pen, table or a floor space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1751,7 +1777,8 @@
       "why": "100 watts times 10 hours is 1,000 watt-hours, which is 1 unit. If you chose 10, you forgot to divide by 1,000. If you chose 0.1, you divided twice."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Home energy detective: read the watts, work out the units\": pencil and paper, calculator or paper, five machines at home with a label. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1853,7 +1880,8 @@
      ],
      "think": "One common design has a floating dome that rises as the gas collects, and another has a fixed dome. How would you tell how full the tank is in each?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A biogas plant in a bowl: how a dome collects gas\": big steel bowl or a bucket, water, clear plastic cup, straw, paper and a pencil, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1938,7 +1966,8 @@
      ],
      "think": "Why do some people choose to travel alone in a car, even though it uses more fuel for each person? What would have to change for them to choose a bus?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The street count: how many people does each vehicle carry?\": clipboard or a hard book, paper and a pencil, watch or phone timer, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2080,7 +2109,8 @@
      "parent": "What this test cannot tell us: which specks are soot and which are dust, and how many there are. It shows that the air in different places holds different amounts of specks. If you missed day 7, score on day 8 or 9 and write the day. If you missed day 5 as well, your day 3 and day 7 scores still tell the story. Wash the cards off or throw them away afterwards. Wash your hands if you touched the jelly.",
      "think": "Which of the places do you breathe in most? Who breathes the air near a coal power station or a chulha, and how would you test it for them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The soot catchers: what is floating in the air of our home?\": white cards or white plastic lids, little petroleum jelly or any clear hair oil, zip bag, pencil and a soft eraser or cotton bud, paper, hand lens or a phone camera, sticky tape or blu-tack. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2195,7 +2225,8 @@
     "Four foil flaps round a box, one on each side, so it catches light at different times of day without being moved.",
     "A cooker built into a window ledge that faces the noon Sun and stays there all week. A thick towel keeps the heat in at night."
    ],
-   "your_turn": "Build and test your own design. What did you change to make it warmer? Would a solar cooker be useful in your home all year, and in the monsoon? What else would a family need beside it?"
+   "your_turn": "Build and test your own design. What did you change to make it warmer? Would a solar cooker be useful in your home all year, and in the monsoon? What else would a family need beside it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cook with sunlight: design a solar cooker\": cardboard box such as a shoe box or pizza box, aluminium foil, black paper, small steel katori, clear plastic bag or a sheet of clear plastic, newspaper, tape or glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2295,7 +2326,8 @@
     "Plant tall shade trees or build a jaali screen on the sunny side so that rooms stay cooler and need fewer fans.",
     "Run a class competition to find the room that saves the most. The prize is a lesson outdoors. Share the results on a poster."
    ],
-   "your_turn": "Make your own plan for your own school or home. What would you save first, and why? What would you never save, even if it saved energy?"
+   "your_turn": "Make your own plan for your own school or home. What would you save first, and why? What would you never save, even if it saved energy?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The lights-off plan: cut a school's energy without losing anything\": paper and a pencil, calculator or paper, numbers from the problem. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -3337,10 +3369,9 @@
    "title": "How a coal power station makes electricity",
    "channel": "to be chosen",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
+   "youtube": "LnTU8BfpZ0g",
    "why": "To see the path from burning coal to steam, turbine, generator and wires, and where the leftover heat goes.",
-   "check": "The id is still to find. Choose a video that shows the cooling towers and does not say the Earth makes coal quickly."
+   "check": "Found by YouTube search: \"How a Coal Power Plant Works | Step-by-Step Explanation\" by WebMaxi ENG. Title checked automatically; a parent may still preview it."
   },
   {
    "title": "Biogas Plant | Science | Working Model and Explanation",

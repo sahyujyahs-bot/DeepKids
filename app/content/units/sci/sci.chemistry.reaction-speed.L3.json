@@ -25,7 +25,7 @@
   {
    "term": "Chemical reaction",
    "meaning": "A change in which substances turn into new substances. You usually cannot get the old substances back easily.",
-   "example": "When an iron nail rusts, the iron joins with oxygen and water to make rust, a new brown substance.",
+   "example": "When an iron nail rusts, the iron joins with oxygen and water to make rust, a new brown substance: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.",
    "art": "An iron nail, shiny at one end and covered in orange-brown rust at the other."
   },
   {
@@ -37,13 +37,13 @@
   {
    "term": "Slow reaction",
    "meaning": "A reaction that takes hours, days, months or years.",
-   "example": "A silver anklet slowly turns dark over many months as the silver joins with tiny amounts of sulfur in the air.",
+   "example": "A silver anklet slowly turns dark over many months as the silver joins with tiny amounts of sulfur gas in the air: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O.",
    "art": "Two silver anklets side by side, one bright and new, one darkened."
   },
   {
    "term": "Particles",
    "meaning": "The tiny bits that every substance is made of. They are far too small to see, and they are always moving.",
-   "example": "In warm water the particles move faster than in cold water.",
+   "example": "In warm water the particles move faster than in cold water, so a spoon of sugar dissolves sooner.",
    "art": "A zoomed-in circle showing tiny balls jiggling inside a drop of water."
   },
   {
@@ -61,7 +61,7 @@
   {
    "term": "Catalase",
    "meaning": "An enzyme that breaks hydrogen peroxide into water and oxygen, very fast. Potatoes, yeast and your own blood all carry this enzyme.",
-   "example": "Grated raw potato in hydrogen peroxide is soon covered in white foam full of oxygen bubbles.",
+   "example": "In grated raw potato, catalase turns 2 H2O2 into 2 H2O + O2, and the cup fills with white foam.",
    "art": "A glass with a layer of grated potato at the bottom and a tower of white foam above it."
   },
   {
@@ -73,7 +73,7 @@
   {
    "term": "Oxygen",
    "meaning": "A gas in the air. Living beings use it to get energy from food, and fire needs it to burn.",
-   "example": "The bubbles in the potato foam are oxygen gas.",
+   "example": "The bubbles in the potato foam are oxygen gas, the O2 in 2 H2O2 → 2 H2O + O2.",
    "art": "Bubbles rising through a glass, with a small label saying oxygen."
   },
   {
@@ -81,42 +81,278 @@
    "meaning": "The outside of a thing, where it touches whatever is around it. Breaking a thing into small pieces gives it much more surface.",
    "example": "Powdered eggshell has far more surface than one big piece of shell, so vinegar can touch more of it at once.",
    "art": "One big piece of eggshell next to a heap of eggshell powder, with arrows showing liquid touching each grain."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The smallest piece of an element. It has a tiny centre with protons, and electrons around it.",
+   "example": "A water molecule has 3 atoms: 1 oxygen and 2 hydrogen.",
+   "art": "An atom picture: a small round centre with a plus sign, and a few small dots drawn around it on one ring. Notebook style, white background, flat colours. Label: atom."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very tiny particle with a minus electric charge. Electrons move around the centre of every atom.",
+   "example": "An oxygen atom has 8 electrons.",
+   "art": "A small centre marked with a plus sign. Around it, several dots each marked with a minus sign sit on a ring. Notebook style, flat colours. Label: electrons."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
+   "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
+   "art": "An oxygen atom picture: a small centre with two rings around it. The inner ring has 2 dots, the outer ring has 6 dots. Notebook style, flat colours. Labels: 2, 6."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by sharing pairs of electrons. It is the smallest piece of a substance such as water.",
+   "example": "A water molecule, H2O, is one oxygen atom joined to two hydrogen atoms.",
+   "art": "A water molecule: one large red ball for oxygen with two small white balls attached by sticks at an angle, both on the same side. Notebook style, flat colours. Label: H2O."
   }
  ],
  "explanations": [
   {
-   "concept": "Chemical reactions make new substances",
+   "concept": "What a chemical reaction is",
    "status": "defined",
    "definition": "A chemical reaction is a change in which the particles of some substances rearrange to make new substances.",
-   "description": "When ice melts, it is still water. That is a change of state, not a reaction. When a dosa browns, new substances with new smells and tastes are made. That is a chemical reaction. Signs of a reaction are a new colour, a new smell, bubbles of gas, light, or heat. Reactions happen everywhere: in the kitchen, on the balcony grill, and inside every cell of your body.",
+   "description": "A chemical reaction is a change in which the particles of some substances rearrange to make new substances. When ice melts, it is still water. That is a change of state, not a reaction. When a dosa browns, new substances with new smells and tastes are made. That is a chemical reaction. Signs of a reaction are a new colour, a new smell, bubbles of gas, light, or heat. Reactions happen everywhere: in the kitchen, on the balcony grill, and inside every cell of your body. Chemists write a reaction as an equation. The substances you start with go on the left, and the new substances go on the right. Rusting looks like this: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Iron, oxygen and water turn into rust. Rust is really a mix of iron compounds, and this is the simplest way to write it.",
    "examples": [
     "Burning a matchstick makes ash, smoke and gases. You cannot turn them back into a matchstick.",
-    "Iron joins with oxygen and water to make rust.",
-    "Vinegar poured on eggshell makes bubbles of a new gas, carbon dioxide."
+    "Iron joins with oxygen and water to make rust: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.",
+    "Vinegar poured on eggshell makes bubbles of a new gas, carbon dioxide: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2. The eggshell and the vinegar turn into a new salt, water and carbon dioxide."
    ],
    "perspectives": [],
    "art": "Two panels: an ice cube melting into water, labelled 'same substance', and a dosa browning on a tava, labelled 'new substances'.",
-   "context": "This card is about what a chemical reaction is, so you can spot one."
+   "context": "This card is about what a chemical reaction is, so you can spot one.",
+   "tier": "req",
+   "more": [
+    "Everything in a reaction is made of atoms. An atom has a tiny centre with protons. Electrons sit around the centre in layers called shells. An atom has as many electrons as protons.",
+    "The first shell holds 2 electrons. The next two shells hold 8 each. Electrons fill the inner shell first. Hydrogen has 1 proton, so 1 electron. Carbon has 6 protons, so 6 electrons: 2, then 4. Oxygen has 8 protons, so 8 electrons: 2, then 6.",
+    {
+     "type": "atom",
+     "title": "Three atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. Room for 1 more."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4 in the outer shell. Room for 4 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6 in the outer shell. Room for 2 more."
+      }
+     ]
+    },
+    "The outer shell decides what an atom does. Atoms join by sharing outer electrons. A group of atoms joined by sharing is a molecule. In the picture, oxygen shares two pairs with another oxygen to make oxygen gas, O2. Oxygen also shares one pair with each of two hydrogens to make water, H2O.",
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two shared pairs make a double bond. Each oxygen now has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on top are the oxygen's own electrons, not shared."
+    },
+    "In a reaction, no atom is lost or made. The atoms only change partners. That is why each side of an equation has the same number of each kind of atom. In rusting, 4 iron atoms, 12 oxygen atoms and 12 hydrogen atoms are on each side. Iron is too big to draw here, so this equation is written in words and symbols.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Four iron atoms, three oxygen molecules and six water molecules make four rust units. Each side has 4 Fe, 12 O and 12 H."
+      }
+     ]
+    },
+    "The vinegar and eggshell reaction makes a new gas, carbon dioxide. Carbon shares two pairs with each oxygen, so every atom ends with 8 electrons around it.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares two pairs with each oxygen. Every atom ends with 8 around it."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2",
+       "say": "Eggshell and vinegar make a new salt, water and carbon dioxide. Each side has 1 Ca, 5 C, 8 H and 7 O."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Some reactions are fast and some are slow",
+   "concept": "Fast and slow reactions",
    "status": "defined",
    "definition": "The speed of a reaction is how much new substance it makes in a given time.",
-   "description": "Reactions run at very different speeds. The powder in a cracker reacts in a tiny part of a second, so it bangs. A sparkler burns for less than a minute. A dosa browns in about two minutes. A banana skin goes from yellow to spotty in a few days. An iron gate rusts over months. A copper roof or a bronze statue turns green over many years. Scientists measure speed by how fast a new substance appears, or how fast an old one disappears. In the Potato and the Peroxide test, you measure it by how high the foam rises in 2 minutes.",
+   "description": "The speed of a reaction is how much new substance it makes in a given time. Reactions run at very different speeds. The powder in a cracker reacts in a tiny part of a second, so it bangs. A sparkler burns for less than a minute. A dosa browns in about two minutes. A banana skin goes from yellow to spotty in a few days. An iron gate rusts over months. A copper roof or a bronze statue turns green over many years. Scientists measure speed by how fast a new substance appears, or how fast an old one disappears. In the Potato and the Peroxide test, you measure it by how high the foam rises in 2 minutes. A slow reaction can have the same kind of equation as a fast one. Silver darkens slowly when it meets sulfur gas in the air: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. Silver, a sulfur gas and oxygen make black silver sulfide and water.",
    "examples": [
-    "Fast reactions include crackers, sparklers, a matchstick flaring, and baking soda fizzing in lemon juice.",
+    "Fast reactions include crackers, sparklers, a matchstick flaring, and baking soda fizzing in lemon juice or vinegar: NaHCO3 + CH3COOH → CH3COONa + H2O + CO2.",
     "In-between reactions include a dosa browning, a papad roasting, and milk turning brown when it is boiled down for payasam.",
     "Slow reactions include a banana ripening, an iron grill rusting, a silver anklet turning dark, and a copper vessel going dull."
    ],
    "perspectives": [],
    "art": "A long ribbon from left to right with pictures on it: a cracker, a sparkler, a dosa, a banana, a rusty gate and a green statue, with labels from 'a second' to 'years'.",
-   "context": "This card is about how reactions can take a second or many years."
+   "context": "This card is about how reactions can take a second or many years.",
+   "tier": "req",
+   "more": [
+    "Fast and slow reactions use the same kind of equation. Each equation shows which atoms change partners. The only difference is how quickly it happens.",
+    "Silver darkens when it meets hydrogen sulfide, a gas with a rotten-egg smell. Hydrogen sulfide is a molecule of one sulfur atom sharing a pair with each of two hydrogen atoms. Sulfur has 16 electrons: 2, 8, then 6 in the outer shell. Silver is too big to draw here.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen sulfide",
+     "formula": "H2S",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Sulfur shares one pair with each hydrogen. This is the same shape as water."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O",
+       "say": "Silver, hydrogen sulfide and oxygen make black silver sulfide and water. Each side has 4 Ag, 4 H, 2 S and 2 O."
+      }
+     ]
+    },
+    "The fizz of baking soda in vinegar is a fast reaction. It makes the same carbon dioxide gas that is drawn on the first card.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Baking soda and vinegar make a salt, water and carbon dioxide. Each side has 1 Na, 3 C, 5 H and 5 O."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Why heat and small pieces speed up a reaction",
+   "concept": "Heat and small pieces",
    "status": "defined",
    "definition": "Particles react only when they meet and bump into each other hard enough. Anything that makes them bump more often, or harder, makes the reaction faster.",
-   "description": "For two substances to react, their particles must touch. In warm things the particles move faster, so they bump more often and harder. That is why food cooks on the stove and keeps for longer in the fridge. Breaking something into small pieces gives it much more surface, so more particles can meet at once. That is why eggshell powder fizzes in vinegar all at once, while a big piece fizzes slowly for hours. Rust is slow partly because the air touches only the outside of the iron, and partly because iron and oxygen react slowly at room warmth.",
+   "description": "Particles react only when they meet and bump into each other hard enough. Anything that makes them bump more often, or harder, makes the reaction faster. For two substances to react, their particles must touch. In warm things the particles move faster, so they bump more often and harder. That is why food cooks on the stove and keeps for longer in the fridge. Breaking something into small pieces gives it much more surface, so more particles can meet at once. That is why eggshell powder fizzes in vinegar all at once, while a big piece fizzes slowly for hours. The equation is the same for both: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2. Only the speed changes. Rust is slow partly because the air touches only the outside of the iron, and partly because iron and oxygen react slowly at room warmth.",
    "examples": [
     "Idli batter rises overnight in a warm Chennai kitchen. In a cold hill-town winter, such as Shillong or Ooty, it can take much longer.",
     "Milk kept in the fridge stays fresh for longer than milk on the kitchen shelf.",
@@ -124,41 +360,723 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in picture of particles in a cold cup moving slowly with few bumps, and particles in a warm cup moving fast with many bumps marked by little stars.",
-   "context": "This card explains why warmth and small pieces make reactions faster."
+   "context": "This card explains why warmth and small pieces make reactions faster.",
+   "tier": "rec",
+   "more": [
+    "Warmth and small pieces change only the speed. Eggshell powder and a big piece of eggshell both follow this one equation. In the powder, many more calcium carbonate particles touch the vinegar at once.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2",
+       "say": "Same atoms on each side whether the eggshell is powder or a big piece: 1 Ca, 5 C, 8 H and 7 O. Only the speed changes."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "A catalyst speeds up a reaction and is not used up",
+   "concept": "What a catalyst does",
    "status": "defined",
    "definition": "A catalyst is a substance that makes a reaction go faster without being used up. It is the same at the end as at the start.",
-   "description": "Hydrogen peroxide breaks down into water and oxygen on its own, but very slowly. Raw potato holds a catalyst called catalase. Catalase holds a peroxide particle in just the right way, so it breaks apart easily, and then lets go of the water and oxygen. Then it is free to take the next one. One catalase can do this millions of times every second. That is why the foam rises so fast in the Potato and the Peroxide test. It is also why raw potato that has been strained out of one cup makes fresh peroxide foam again. Boiled potato hardly works, because heat changes the shape of catalase, and its shape is what lets it work.",
+   "description": "A catalyst is a substance that makes a reaction go faster without being used up. It is the same at the end as at the start. Hydrogen peroxide breaks down into water and oxygen on its own, but very slowly: 2 H2O2 → 2 H2O + O2. Two peroxide particles make two water particles and one oxygen particle. Raw potato holds a catalyst called catalase, and with it the same equation finishes in seconds. Catalase holds a peroxide particle in just the right way, so it breaks apart easily, and then lets go of the water and oxygen. Then it is free to take the next one. One catalase can do this millions of times every second. That is why the foam rises so fast in the Potato and the Peroxide test. It is also why raw potato that has been strained out of one cup makes fresh peroxide foam again. Boiled potato hardly works, because heat changes the shape of catalase, and its shape is what lets it work.",
    "examples": [
-    "Catalase in raw potato and in yeast breaks hydrogen peroxide into water and oxygen.",
-    "A car's catalytic converter holds a little platinum and other metals. They help turn poisonous exhaust gases into less harmful ones.",
-    "Factories make fertiliser from the nitrogen in air, using iron as a catalyst."
+    "Catalase in raw potato and in yeast breaks hydrogen peroxide into water and oxygen: 2 H2O2 → 2 H2O + O2.",
+    "A car's catalytic converter holds a little platinum and other metals. They help turn poisonous exhaust gases into less harmful ones: 2 CO + 2 NO → 2 CO2 + N2. Poisonous carbon monoxide and nitrogen oxide become carbon dioxide and nitrogen gas.",
+    "Factories make ammonia for fertiliser from the nitrogen in air, using iron as a catalyst: N2 + 3 H2 → 2 NH3. They also need high pressure as well as heat."
    ],
    "perspectives": [],
    "art": "A cartoon of a catalase shape like a cupped hand holding a small peroxide particle, then the particle breaking in two, then the hand empty and ready again.",
-   "context": "This card explains what raw potato does to hydrogen peroxide in the Potato and the Peroxide test."
+   "context": "This card explains what raw potato does to hydrogen peroxide in the Potato and the Peroxide test.",
+   "tier": "rec",
+   "more": [
+    "Hydrogen peroxide is a molecule like water with one more oxygen. Two oxygens share one pair with each other, and each oxygen shares one pair with a hydrogen.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen peroxide",
+     "formula": "H2O2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.1,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ],
+     "say": "Each oxygen shares one pair with a hydrogen and one pair with the other oxygen. The two oxygens joined to each other are the weak spot, so it breaks apart easily."
+    },
+    "With or without catalase, the peroxide breaks the same way. The two oxygens separate. Each pair of oxygens ends up as an oxygen molecule, and the rest forms water. The catalyst only makes this much faster. The picture shows each molecule.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Each side has 4 H and 4 O.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The car catalyst turns two poisonous gases into two harmless ones. Carbon monoxide has a carbon and an oxygen sharing three pairs. Nitrogen oxide is harder to draw, so it is written in symbols only.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CO + 2 NO → 2 CO2 + N2",
+       "say": "Carbon monoxide and nitrogen oxide become carbon dioxide and nitrogen gas. Each side has 2 C, 2 N and 4 O."
+      }
+     ]
+    },
+    "Making ammonia uses nitrogen gas, which has three shared pairs, and hydrogen gas. The iron catalyst helps break nitrogen's strong triple bond. Ammonia is a nitrogen sharing one pair with each of three hydrogens.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "N2 + 3 H2 → 2 NH3",
+       "say": "One nitrogen molecule and three hydrogen molecules make two ammonia molecules. Each side has 2 N and 6 H.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Enzymes: how living beings make changes fast at body warmth",
+   "concept": "Enzymes",
    "status": "defined",
    "definition": "An enzyme is a catalyst made by a living being. Most enzymes are proteins with a special folded shape.",
-   "description": "Living beings have a problem. They need thousands of reactions to happen fast: to break food down, to build new parts and to clean up harmful leftovers. But a cell cannot heat itself up like a stove. Enzymes solve this. Each one speeds up one kind of reaction at body warmth. Cells make a little hydrogen peroxide as they use oxygen, and peroxide can harm a cell. So cells, from potatoes and yeast to you, make catalase, which breaks peroxide down at once. Your saliva has another enzyme, amylase, which starts breaking starch into sugar while you chew.",
+   "description": "An enzyme is a catalyst made by a living being. Most enzymes are proteins with a special folded shape. Living beings have a problem. They need thousands of reactions to happen fast: to break food down, to build new parts and to clean up harmful leftovers. But a cell cannot heat itself up like a stove. Enzymes solve this. Each one speeds up one kind of reaction at body warmth. Cells make a little hydrogen peroxide as they use oxygen, and peroxide can harm a cell. So cells, from potatoes and yeast to you, make catalase, which breaks peroxide down at once: 2 H2O2 → 2 H2O + O2. Your saliva has another enzyme, amylase, which starts breaking starch into sugar while you chew: (C6H10O5)n + n H2O → n C6H12O6. Starch and water become sugar.",
    "examples": [
     "Amylase in your saliva turns some of the starch in rice into sugar as you chew.",
-    "Catalase in your blood breaks down hydrogen peroxide. That is why peroxide fizzes on a cut.",
+    "Catalase in your blood breaks down hydrogen peroxide: 2 H2O2 → 2 H2O + O2. That is why peroxide fizzes on a cut.",
     "Enzymes from microbes turn sugar into gas in idli and dosa batter, which makes it rise."
    ],
    "perspectives": [],
    "art": "A plant cell, a yeast cell and a human blood cell side by side, each with a little catalase shape inside breaking a peroxide particle.",
-   "context": "This card is about the catalysts that living beings make, and why they need them."
+   "context": "This card is about the catalysts that living beings make, and why they need them.",
+   "tier": "rec",
+   "more": [
+    "Enzymes speed up the same reactions that happen without them. Catalase breaks peroxide exactly as on the last card.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Catalase in a cell does this same job, so peroxide never builds up. Each side has 4 H and 4 O.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Starch is a very long chain of sugar units. Amylase breaks the chain, one unit at a time, with water. The n means the chain can have thousands of units. The chain is too big to draw, so this equation is written in symbols.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "(C6H10O5)n + n H2O → n C6H12O6",
+       "say": "Starch and water make sugar. For each sugar piece, 6 C, 12 H and 6 O are on each side."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Were the first catalysts of life made of RNA?",
+   "concept": "Catalysts made of RNA?",
    "status": "idea",
    "definition": "",
-   "description": "Today most enzymes are proteins. But in 1982 Thomas Cech's team found that some RNA can act as a catalyst too. RNA is a substance that cells use to carry instructions. Some scientists think the very first living things used RNA both to carry instructions and as their catalysts, before protein enzymes existed. This is called the RNA world idea. It is an idea, not settled. Nobody knows yet how the first life began.",
+   "description": "Today most enzymes are proteins. But in 1982 Thomas Cech's team found that some RNA can act as a catalyst too. RNA is a substance that cells use to carry instructions. Some scientists think the first living beings used RNA both to carry instructions and as their catalysts, before protein enzymes existed. This is called the RNA world idea. It is an idea, not settled. Nobody knows yet how the first life began.",
    "examples": [
     "Every cell has a tiny machine called the ribosome that builds proteins. The ribosome uses RNA to join the building blocks together.",
     "Scientists have made new RNA catalysts in the lab."
@@ -174,7 +1092,8 @@
     }
    ],
    "art": "A long wiggly RNA strand folded into a shape, holding two small pieces and joining them, in a dark early-Earth sea.",
-   "context": "This card is about an open question: what the first catalysts of life were."
+   "context": "This card is about an open question: what the first catalysts of life were.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -290,7 +1209,7 @@
   "art": [
    "A Madurai flat on Deepavali morning, with a grandmother and a boy, and a first-aid box on a high shelf.",
    "A grandmother washing a boy's scraped knee under a kitchen tap.",
-   "Two clear glasses on a kitchen counter, one with white froth over a raw potato slice, one with a soft cooked potato piece and no froth.",
+   "Two clear glasses side by side on a kitchen counter. The left glass has white froth rising over a raw potato slice. The right glass has a soft, cooked potato piece and no froth. Plain tiled wall behind.",
    "A boy on a balcony at night holding a sparkler, his grandmother holding his wrist, and an iron grill with rust along the bottom bar."
   ]
  },
@@ -458,7 +1377,8 @@
      "parent": "A strong answer sounds like this. 'I think raw potato has something that makes peroxide break down fast. The raw cup made 25 mm of foam, the boiled cup 2 mm and the plain cup none. Cooking must spoil the helper.' Now read the card 'A catalyst speeds up a reaction and is not used up' together. For the extra question, one answer is that old peroxide foams less with potato, because some of it has already broken down. So you could compare a fresh bottle with an old one.",
      "think": "The peroxide in the plain cup was breaking down too, just too slowly to see. How could you find out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Potato and the Peroxide: what makes the foam?\": hydrogen peroxide, raw potato, small piece of boiled potato, 3 clear glass tumblers or clear plastic cups, dishwashing liquid, measuring spoon or a tablespoon, 3 paper labels and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -576,7 +1496,8 @@
      "wait": "Leave both glasses overnight",
      "parent": "The piece is often thinner and bendy, and may still have a few bubbles on it. The vinegar has been slowly reacting with it all night."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Piece or Powder: which eggshell fizzes faster in vinegar?\": shell of one egg, white vinegar, 2 clear glasses, sheet of paper and a rolling pin or a steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -684,7 +1605,8 @@
       "why": "Cells make a little hydrogen peroxide as they use oxygen, and too much can harm them. So most living cells keep catalase ready. The soap cannot be the reason, because the cup with nothing had soap too and stayed flat."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Helper Hunt: which vegetables carry catalase?\": hydrogen peroxide, four raw vegetables or fruits, 5 clear cups the same size. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -766,7 +1688,8 @@
      "kid": "Think about it, then tell your grown-up your idea.",
      "parent": "Don't answer yet. Write down your child's ideas. The experiments in this lesson test them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Few Seconds or a Season? Two changes side by side\": half a teaspoon of baking soda, half a lemon, something rusty from the home: an old key, steel plate and a clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -841,7 +1764,8 @@
       "why": "Idli batter takes about 8 to 12 hours to rise. That is more than an hour and less than a day."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Change Ribbon: from fastest to slowest\": long strip of paper, 16 change cards from the Faster Wins game, crayons and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -951,7 +1875,8 @@
      "kid": "Think of a reason, then tell your grown-up.",
      "parent": "A good answer: both use oxygen, both make a little peroxide, and both need to break it down before it harms their cells."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Small Elephant Toothpaste: yeast as a helper\": hydrogen peroxide, packet of dry yeast, warm water, dishwashing liquid, empty clear plastic bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1022,7 +1947,8 @@
       "why": "Amylase in saliva is a catalyst. It breaks the long starch chains in rice into small sugars, which taste sweet."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Chew and Wait: the helper in your mouth\": spoonful of plain cooked rice, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1092,7 +2018,8 @@
       "why": "Warm particles move faster. They meet more often and bump harder, so more bumps lead to a change. Heat is not a substance, so it is not a catalyst."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Particles: why warmth speeds things up\": clear space on the floor, phone or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1199,7 +2126,8 @@
       "why": "Both halves had the same air and the same paper. Only the light was different. So light sped up the fading."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun or Shade: a 3-day turmeric watch\": half a teaspoon of turmeric powder and a little water, 2 strips of white paper or old white cotton cloth, sunny windowsill and a dark drawer, piece of cardboard. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1286,7 +2214,8 @@
       "why": "Grating breaks the potato into many small pieces with far more surface, and opens more cells. More catalase meets the peroxide at once, so the foam rises faster."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foam Tower: make the most foam in one minute\": hydrogen peroxide, raw potato, grater, clear cups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1370,7 +2299,8 @@
       "why": "Cardboard blocks light. Without light, the colour breaks down much more slowly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep It Bright: protect turmeric yellow from the sun\": 2 cards painted with turmeric paste, foil, tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1391,31 +2321,59 @@
      "items": [
       {
        "f": "A cracker bangs",
-       "b": "Less than a second"
+       "b": "Less than a second",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A match head flares",
-       "b": "About a second"
+       "b": "About a second",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baking soda fizzes in lemon juice",
-       "b": "A few seconds"
+       "b": "A few seconds",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A papad roasts on a flame",
-       "b": "About 10 seconds"
+       "b": "About 10 seconds",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sparkler burns from end to end",
-       "b": "Under a minute"
+       "b": "Under a minute",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw potato makes hydrogen peroxide foam",
-       "b": "About a minute"
+       "b": "About a minute",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dosa browns on the tava",
-       "b": "About 2 minutes"
+       "b": "About 2 minutes",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eggshell powder stops fizzing in vinegar",
@@ -1423,7 +2381,11 @@
       },
       {
        "f": "Idli batter rises",
-       "b": "8 to 12 hours"
+       "b": "8 to 12 hours",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A big eggshell piece goes soft in vinegar",
@@ -1435,11 +2397,19 @@
       },
       {
        "f": "A banana skin gets brown spots",
-       "b": "4 to 5 days"
+       "b": "4 to 5 days",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron balcony grill rusts",
-       "b": "Months"
+       "b": "Months",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A silver anklet turns dark",
@@ -1447,7 +2417,11 @@
       },
       {
        "f": "A copper pot goes dull and dark",
-       "b": "Months"
+       "b": "Months",
+       "img": {
+        "src": "media/cards/reaction-speed-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bronze statue turns green",
@@ -1612,6 +2586,54 @@
    "mins": 5,
    "why": "For the parent: a cartoon about how heat, surface, amount and catalysts change the speed of a reaction. The framing is a dating joke, so watch it first and decide.",
    "check": "Id, title and channel confirmed through YouTube's public oEmbed lookup (title 'How to speed up chemical reactions (and get a date) - Aaron Sams'). Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "You will see why iron rusts and what iron, oxygen and water need to make rust.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Heating iron vs rusting iron | Middle school chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "myVAl8ThR80",
+   "mins": 2,
+   "why": "You will see that iron joins with oxygen both when it burns fast and when it rusts slowly.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Chemical changes | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "CT5CVpOVAoY",
+   "mins": 7,
+   "why": "You will see examples of changes that make new substances and how to tell them from changes that do not.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Catalysts | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "8TuPmpNfoX8",
+   "mins": 5,
+   "why": "Catalysts speed up reactions.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Introduction to reaction rates | Kinetics | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "8wIodo1HD4Y",
+   "mins": 9,
+   "why": "What reaction rate means and how it is measured.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Introduction to reaction rates | Chemical Kinetics | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "pIBEOHNj4gw",
+   "mins": 12,
+   "why": "Reactions go at different speeds.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "quiz": [
@@ -1810,7 +2832,7 @@
      "t": "truefalse",
      "p": "A catalyst is used up in the reaction it speeds up.",
      "a": false,
-     "why": "False. A catalyst comes out the same at the end. In the potato test, the raw potato was strained out and it made fresh peroxide foam again."
+     "why": "False. A catalyst comes out the same at the end. In the potato test, the raw potato was strained out and it made fresh peroxide foam again. Catalase turns 2 H2O2 into 2 H2O + O2 and comes out unchanged."
     },
     {
      "t": "mcq",
@@ -1908,7 +2930,7 @@
      "t": "truefalse",
      "p": "Rust and a burning sparkler both use oxygen from the air.",
      "a": true,
-     "why": "True. Both are reactions with oxygen. One is very slow and one is very fast."
+     "why": "True. Both are reactions with oxygen. One is very slow and one is very fast. Rust: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3. Both use O2, and the equation shows iron joining with it."
     },
     {
      "t": "label",
@@ -2312,10 +3334,10 @@
  ],
  "applications": [
   "Cooks use heat to speed up cooking, and fridges to slow down spoiling.",
-  "A car's catalytic converter uses metals such as platinum to turn poisonous exhaust gases into less harmful ones.",
-  "Fertiliser factories use iron as a catalyst to make ammonia from the nitrogen in air.",
+  "A car's catalytic converter uses metals such as platinum to turn poisonous gases into less harmful ones: 2 CO + 2 NO → 2 CO2 + N2.",
+  "Fertiliser factories use iron as a catalyst to make ammonia from the nitrogen in air: N2 + 3 H2 → 2 NH3. They also need high pressure as well as heat.",
   "Washing powders contain enzymes that break down food and other stains in cool water.",
-  "Paint and oil on iron grills, gates and bridges slow down rusting.",
+  "Paint and oil on iron grills, gates and bridges keep out oxygen and water, so the rusting reaction 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3 goes slower.",
   "Medicines are kept in cool, dark places, so the slow reactions that spoil them go even slower.",
   "In 2018, Frances Arnold shared the Nobel Prize in Chemistry for ways of making new enzymes that do useful jobs."
  ],

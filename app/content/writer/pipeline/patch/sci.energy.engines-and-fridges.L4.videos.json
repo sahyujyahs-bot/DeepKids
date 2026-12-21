@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Does A Refrigerator Work? | Refrigeration Explained",
+    "channel": "The Explained Channel",
+    "mins": 2,
+    "youtube": "EIP3pSio7-M",
+    "why": "To see the four parts of a fridge's loop, and the liquid that evaporates and is squeezed to move heat out."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "4 Stroke Engine Working Animation",
+    "channel": "Yash Verma",
+    "mins": 3,
+    "youtube": "Pu7g3uIG6Zo",
+    "why": "To see the piston move through intake, squeeze, push and exhaust, and how the engine turns heat into movement."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Rubber Band Thermodynamics",
+    "channel": "Chris Cramer",
+    "mins": 3,
+    "youtube": "ovVO8NDdon4",
+    "why": "To see why a stretched rubber band gives off heat, which shows that a pull can move heat from one place to another."
+   }
+  }
+ ]
+}

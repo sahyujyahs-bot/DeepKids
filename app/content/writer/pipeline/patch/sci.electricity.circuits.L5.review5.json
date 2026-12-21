@@ -1,0 +1,10 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Rajeshwari Chatterjee, from Karnataka, taught at the Indian Institute of Science in Bengaluru from the 1950s. She worked on very short radio waves, which are used in radar and phone networks."
+  }
+ ]
+}

@@ -74,7 +74,7 @@
    "term": "Survey",
    "meaning": "A careful measuring of a piece of land so that it can be drawn on a map.",
    "example": "Surveyors measure a straight line along flat ground, called a baseline, and then measure the angles to far hills.",
-   "art": "Two surveyors with a tripod instrument and a long chain stretched across a field."
+   "art": "A surveying instrument on a tripod standing on a flat field, with a long chain stretched out along the ground to a stake at the far end as a baseline. Dotted sight lines go from the instrument to a far hill. Label: baseline."
   },
   {
    "term": "Neighbourhood",
@@ -150,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "Three maps of the same place at three scales: a room, a street and a town, each with its own scale bar and a ruler laid beside it.",
-   "context": "A map is smaller than the place. How do you know how far apart two places really are? This card explains scale."
+   "context": "A map is smaller than the place. How do you know how far apart two places really are? This card explains scale.",
+   "tier": "req"
   },
   {
    "concept": "Models: small stand-ins for big things",
@@ -164,7 +165,8 @@
     "A labelled drawing of rain running from a hill into a pond, with arrows for the water."
    ],
    "perspectives": [],
-   "art": "A real room on the left and a small cardboard model of the same room on the right, with a ruler beside each and the words 1 cm for 20 cm."
+   "art": "A real room on the left and a small cardboard model of the same room on the right, with a ruler beside each and the words 1 cm for 20 cm.",
+   "tier": "req"
   },
   {
    "concept": "Grid references: naming a square",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A neighbourhood map with letters A to F along the top and numbers 1 to 6 down the side, with a finger on column D and another on row 3 meeting at the post office.",
-   "context": "How do you tell someone which part of a map to look at? This card explains grid references."
+   "context": "How do you tell someone which part of a map to look at? This card explains grid references.",
+   "tier": "req"
   },
   {
    "concept": "The neighbourhood and its services",
@@ -192,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A bird's-eye drawing of a small neighbourhood with a post office, a clinic, a school, a bus stop and a market, each with a person standing at the door and a small symbol beside it.",
-   "context": "What belongs on a map of the place where you live? This card explains the neighbourhood and its services."
+   "context": "What belongs on a map of the place where you live? This card explains the neighbourhood and its services.",
+   "tier": "rec"
   },
   {
    "concept": "Height on a flat map: contour lines",
@@ -206,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A hill drawn from the side, sliced into layers, and the same hill from above as rings inside rings with the numbers 100, 200 and 300 on them.",
-   "context": "How can a flat paper show a hill? This card explains contour lines."
+   "context": "How can a flat paper show a hill? This card explains contour lines.",
+   "tier": "req"
   },
   {
    "concept": "Mapping what you cannot see: measure a few places, reason about the rest",
@@ -220,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A ship sailing in straight lines above a sea floor, with dots at each sounding along the lines, and a narrow ridge drawn between two lines with a question mark above it.",
-   "context": "How can you draw something you cannot see? This card explains soundings and interpolation."
+   "context": "How can you draw something you cannot see? This card explains soundings and interpolation.",
+   "tier": "rec"
   },
   {
    "concept": "Finding a place from distances: trilateration and GPS",
@@ -234,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "Three satellites with dotted circles reaching down to the Earth, all meeting at a single dot on a field, and a phone at the dot listening.",
-   "context": "How does a phone know where you are? This card explains trilateration and GPS."
+   "context": "How does a phone know where you are? This card explains trilateration and GPS.",
+   "tier": "rec"
   },
   {
    "concept": "Latitude and longitude: a grid for the whole Earth",
@@ -248,7 +255,8 @@
    ],
    "perspectives": [],
    "art": "A globe with Chennai marked and two arrows from it, one to the equator for latitude and one to Greenwich for longitude, both measured in degrees.",
-   "context": "How can you name a place anywhere on Earth? This card explains latitude and longitude."
+   "context": "How can you name a place anywhere on Earth? This card explains latitude and longitude.",
+   "tier": "rec"
   },
   {
    "concept": "Triangulation: measuring far places from a short line",
@@ -262,7 +270,8 @@
    ],
    "perspectives": [],
    "art": "A triangle on a landscape: a baseline on flat ground, two dotted lines of sight to a far mountain, and angles marked at both ends of the line.",
-   "context": "How were mountains measured without anyone climbing them? This card explains triangulation."
+   "context": "How were mountains measured without anyone climbing them? This card explains triangulation.",
+   "tier": "opt"
   },
   {
    "concept": "A round Earth on a flat sheet",
@@ -276,7 +285,8 @@
    ],
    "perspectives": [],
    "art": "An orange peel torn and pressed flat on a table, and next to it a world map with stretched shapes near the top.",
-   "context": "Why does Greenland look so big on a school map? This card explains why a flat map has to stretch something."
+   "context": "Why does Greenland look so big on a school map? This card explains why a flat map has to stretch something.",
+   "tier": "rec"
   },
   {
    "concept": "Maps that do not look like pictures",
@@ -290,7 +300,8 @@
    ],
    "perspectives": [],
    "art": "On the left, a metro line map of straight lines and dots. On the right, a stick chart of crossed sticks and a few shells in a frame.",
-   "context": "Can a map look nothing like the place and still be a good map? This card explains maps that do not look like pictures."
+   "context": "Can a map look nothing like the place and still be a good map? This card explains maps that do not look like pictures.",
+   "tier": "rec"
   },
   {
    "concept": "Do bees carry a map in their heads?",
@@ -316,7 +327,8 @@
     }
    ],
    "art": "A honeybee above a landscape with a hive, a tree and a river, a dotted path home, and a thought bubble showing a small map with a question mark.",
-   "context": "How does a bee find her way home? Scientists disagree. This card gives their views."
+   "context": "How does a bee find her way home? Scientists disagree. This card gives their views.",
+   "tier": "opt"
   },
   {
    "concept": "Maps of places nobody can reach",
@@ -330,7 +342,8 @@
    ],
    "perspectives": [],
    "art": "A research ship on the sea, with sonar fans pointing down and a map of the sea floor half-drawn, with blank patches marked with a question mark.",
-   "context": "How much of our own planet has been mapped? This card is about the places that have not been mapped yet."
+   "context": "How much of our own planet has been mapped? This card is about the places that have not been mapped yet.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -811,7 +824,11 @@
       },
       {
        "f": "You want to find your latitude and longitude.",
-       "b": "A map with a grid of latitude and longitude lines, or a phone map app."
+       "b": "A map with a grid of latitude and longitude lines, or a phone map app.",
+       "img": {
+        "src": "media/cards/maps-and-directions-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You want to know the exact shape of the Earth.",
@@ -1128,7 +1145,8 @@
      "art": "The lid lifted off the box to show clay hills, a narrow ridge and a small bump, with the child comparing them to her maps.",
      "caption": "4. Lift the lid. Compare the maps with the real landscape."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hidden Hills: map a landscape in a box you cannot see into\": deep shoebox with a lid, modelling clay or plasticine, pair of scissors with a pointed tip, thin blunt stick, ruler and a marker pen, squared paper with 5 columns and 4 rows drawn on it, four colour pencils: green. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1329,7 +1347,8 @@
      "art": "Three circles meeting at a single point, with a coin drawn there.",
      "caption": "4. Add the circle around C. Find the one place where all three meet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Distances: how many tell you exactly where the coin is?\": big sheet of plain paper, ruler and a pencil, drawing compass from a school geometry box, any coin, three small paper slips and a small folded paper chit, eraser. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1523,7 +1542,8 @@
      "art": "A child and a grown-up walking along a footpath, the child counting steps on her fingers.",
      "caption": "3. Walk the route. Count your steps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Scale Walk: does the scale bar tell the truth?\": phone or tablet showing a map of your neighbourhood with a scale bar, ruler marked in centimetres, piece of string about 30 centimetres long, measuring tape, stopwatch on a phone, notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1627,7 +1647,8 @@
      "art": "A squared-paper map with letters A to F along the top, numbers 1 to 5 down the side, and small drawings in some squares, with a finger on D3.",
      "caption": "2. Draw the town on the grid. Find D3."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tabletop Town: find places with a grid\": tray or a clear table top, eight small things, squared paper with a grid of 6 columns and 5 rows, pencil, atlas with a place-name index. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1732,7 +1753,8 @@
      "art": "A squared-paper map with letters for places, a key box, a north arrow and the words 1 square = 20 steps.",
      "caption": "2. Draw your map with a key, a north arrow and a scale."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Services Walk: who works where in our neighbourhood?\": notebook and a pencil, squared paper, colour pencils, compass or a phone with a compass, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1839,7 +1861,8 @@
      "art": "A sheet of paper showing rings inside rings, close together on one side and wide apart on the other.",
      "caption": "3. Trace the rings to make a contour map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Contour Hill: slice a clay hill with water\": oil-based modelling clay or plasticine, clear plastic box with a clear flat lid, jug or bottle with about 1 litre of water, whiteboard marker, ruler, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1926,7 +1949,8 @@
      "art": "A finger tracing the Kaveri from the Western Ghats to the Bay of Bengal on a physical map.",
      "caption": "2. Follow a river from its source to the sea."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Maps of India: borders and land\": atlas, notebook and a pencil, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2018,7 +2042,8 @@
      "art": "Two people swapping maps and walking round a room, one circling something on a map in red.",
      "caption": "2. Swap maps and find the mistakes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Map Mistakes: draw a map with five mistakes\": two sheets of squared paper, pencils and an eraser, ruler, grown-up or a friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2100,7 +2125,8 @@
      "art": "A globe with the equator in red and a finger running from India up to Delhi.",
      "caption": "2. Find the equator and Delhi on a globe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Latitude and Longitude: where on Earth is home?\": phone or tablet with a map app, notebook and a pencil, globe or an atlas, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2213,7 +2239,8 @@
      "art": "A sheet of paper with a drawn floor, and small cardboard pieces for a bed, a cupboard and a door glued in place, each with a label.",
      "caption": "2. Shrink every length by the same amount. Build the model."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Room in Miniature: make a scale model\": measuring tape, ruler marked in centimetres, big sheet of paper or the back of an old calendar, old cardboard or card, scissors, glue or tape, pencil and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2386,7 +2413,8 @@
      "art": "Five pages in a row, each with a smaller and smaller picture of the same home, from a room to a city.",
      "caption": "3. Compare all five pages."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Zoom-Out Atlas: from your room to your city in five pages\": 5 sheets of paper of the same size, tracing paper or baking paper, ruler and a pencil, phone or tablet with a map app, stapler or string, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2494,7 +2522,8 @@
      "art": "A grown-up following written directions on a map with a finger.",
      "caption": "3. Test the directions on a reader."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Directions Without Left or Right: guide a visitor by the compass\": map of your neighbourhood, compass or a phone with a compass, notebook and a pencil, grown-up, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2603,7 +2632,8 @@
      "art": "A blindfolded friend running a finger along a touch map while a child watches.",
      "caption": "3. Test the touch map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Map to Touch: make a map that a blindfolded friend can read\": large piece of cardboard, paste or white glue, string or thick rope, piece of sandpaper, bottle caps or small clay shapes, scarf, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

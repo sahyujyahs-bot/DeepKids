@@ -77,7 +77,8 @@
     "Most children know themselves in a mirror by about 2 years old."
    ],
    "perspectives": [],
-   "art": "A girl with her eyes shut, touching her nose, with a small mirror on the table beside her."
+   "art": "A girl with her eyes shut, touching her nose, with a small mirror on the table beside her.",
+   "tier": "req"
   },
   {
    "concept": "Why you can't tickle yourself",
@@ -91,7 +92,8 @@
     "Touches that are always there fade too. You do not notice your clothes on your skin until you think about them."
    ],
    "perspectives": [],
-   "art": "A simple drawing: a child's brain with an arrow to the hand, and a dotted arrow 'copy' that meets the arrow coming back from the foot."
+   "art": "A simple drawing: a child's brain with an arrow to the hand, and a dotted arrow 'copy' that meets the arrow coming back from the foot.",
+   "tier": "req"
   },
   {
    "concept": "Why your voice sounds strange on a recording",
@@ -105,7 +107,8 @@
     "Hum with your ears blocked by your fingers, and the hum gets louder inside your head."
    ],
    "perspectives": [],
-   "art": "A girl talking, with wavy lines going out through the air to her mother's ear, and other wavy lines going through her own head to her ear."
+   "art": "A girl talking, with wavy lines going out through the air to her mother's ear, and other wavy lines going through her own head to her ear.",
+   "tier": "rec"
   },
   {
    "concept": "Your likes and feelings are yours, and they change",
@@ -128,7 +131,8 @@
      "explanation": "Even the likes we are born with change a lot with what our family eats and does, so most likes are learnt."
     }
    ],
-   "art": "Two drawings side by side: a toddler pushing away a plate of green beans, and the same girl at 7 eating them happily."
+   "art": "Two drawings side by side: a toddler pushing away a plate of green beans, and the same girl at 7 eating them happily.",
+   "tier": "rec"
   },
   {
    "concept": "Other beings know their own from another's",
@@ -151,7 +155,8 @@
      "explanation": "These are chemical and nerve responses. A sense of self, they say, means knowing 'this is me', and that needs a brain."
     }
    ],
-   "art": "A flower with pollen grains, a green cricket singing on a leaf, and a newborn baby turning to a finger on their cheek."
+   "art": "A flower with pollen grains, a green cricket singing on a leaf, and a newborn baby turning to a finger on their cheek.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -417,7 +422,8 @@
       "why": "If the strokes were the same, the only change was who made them. Your brain predicted your own stroke and turned the feeling down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tickle Test: does your own touch tickle less?\": feather, paper with four faces drawn on it: straight face 0, pencil, at least one other person at home who agrees. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -520,7 +526,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Glove Hand: can your brain take a glove for your hand?\": rubber kitchen glove or dishwashing glove, big book, two soft paintbrushes, dupatta. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -608,7 +615,8 @@
      "kid": "Count. How many said it sounds like you?",
      "think": "Which is your real voice, the one you hear or the one we hear?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"That's Not Me! Hear your voice the way others hear it\": phone that can record sound. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -684,7 +692,8 @@
      ],
      "think": "If most of your likes changed, are you still the same you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Then and Now: what did I like when I was three?\": sheet of paper folded in half, pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -758,7 +767,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mirror Me, Photo Me: which one do you like better?\": mirror, phone camera, sticker or a bindi. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -821,7 +831,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find Your Own Touch: what is your brain turning down right now?\": nothing but you. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -850,7 +861,11 @@
       },
       {
        "f": "Your voice on a phone recording",
-       "b": "Your family hears this voice. You hear a deeper one, through the bones of your head."
+       "b": "Your family hears this voice. You hear a deeper one, through the bones of your head.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your face in a mirror",
@@ -858,7 +873,11 @@
       },
       {
        "f": "A milk tooth that fell out",
-       "b": "A milk tooth grew in your mouth for years. Now a new tooth grows in its place."
+       "b": "A milk tooth grew in your mouth for years. Now a new tooth grows in its place.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The breath you just breathed out",
@@ -878,11 +897,19 @@
       },
       {
        "f": "A drawing you made",
-       "b": "You made it with your hand and your ideas. It is outside your body now."
+       "b": "You made it with your hand and your ideas. It is outside your body now.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The food you ate at lunch",
-       "b": "Food you eat is broken down and becomes part of your body."
+       "b": "Food you eat is broken down and becomes part of your body.",
+       "img": {
+        "src": "media/cards/sense-of-self-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1130,7 +1157,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Me Book: five pages, one a day\": five sheets of paper, pencils and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1194,7 +1222,8 @@
      "art": "A feather taped to the end of a long ruler, held by a child at the other end.",
      "caption": "2. Or tape a feather to a ruler."
     }
-   ]
+   ],
+   "art": "Flat-lay: a feather taped to a ruler or stick, a long string tied to it with a loop, a roll of sticky tape, a feather, a strip of paper and a chair beside the table to hold the machine. Each item easy to tell apart."
   }
  ],
  "worksheets": [

@@ -127,7 +127,7 @@
    "term": "Teletext",
    "meaning": "Teletext sent pages of written news and weather along with the TV signal, to read on the TV screen.",
    "example": "A family read the train times on teletext.",
-   "art": "A TV screen with lines of words on it."
+   "art": "An old television set with a rounded screen. On the screen are lines of written words, like a news page and a weather note. A short aerial sits on top. Label: Teletext."
   },
   {
    "term": "Satellite",
@@ -151,7 +151,7 @@
    "term": "Exhaust",
    "meaning": "Exhaust is the smoke and gas that come out of a vehicle's engine when it burns petrol or diesel. It has carbon dioxide and tiny specks of soot in it.",
    "example": "You can smell the exhaust behind a bus at a bus stop.",
-   "art": "The exhaust pipe at the back of a scooter with grey gas coming out."
+   "art": "The back of a small scooter, with a silver exhaust pipe at the rear wheel. Grey smoke gas puffs out of the pipe and rises into the air, with tiny dark specks in it. Label: exhaust."
   },
   {
    "term": "Flyover",
@@ -169,7 +169,7 @@
    "term": "CNG",
    "meaning": "CNG stands for compressed natural gas. It is a gas squeezed into a tank, and it is used as fuel in some buses, autos and cars.",
    "example": "Many autos in Delhi run on CNG instead of petrol.",
-   "art": "An auto being filled with gas from a pump."
+   "art": "A yellow-and-green auto-rickshaw at a CNG pump station. A pump hose is joined to the auto's side, and a gas cylinder sign sits on the pump. Bright daytime scene. Label: CNG."
   }
  ],
  "explanations": [
@@ -185,7 +185,11 @@
    ],
    "perspectives": [],
    "art": "A dark road at night with a car's headlights shining on two walkers: one in white, clearly lit, and one in black, almost invisible.",
-   "context": "This card explains what the Seen in the Dark test showed: why a driver can see some clothes from much further away than others."
+   "context": "This card explains what the Seen in the Dark test showed: why a driver can see some clothes from much further away than others.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "How transport grew",
@@ -199,7 +203,8 @@
    ],
    "perspectives": [],
    "art": "A time-line strip from left to right: a person carrying a basket on a footpath, a log boat, a bullock cart, a steam train, a bus, an aeroplane and a metro train.",
-   "context": "This card tells the story of how people learned to move themselves and their goods further and faster."
+   "context": "This card tells the story of how people learned to move themselves and their goods further and faster.",
+   "tier": "req"
   },
   {
    "concept": "Fuels that run vehicles",
@@ -212,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A petrol pump, a CNG tank on an auto, and an e-rickshaw plugged in to charge.",
-   "context": "This card names the fuels that vehicles use."
+   "context": "This card names the fuels that vehicles use.",
+   "tier": "req"
   },
   {
    "concept": "The kinds of transport",
@@ -228,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "Five panels: a truck on a ghat road, a goods train, a cargo ship at a port, an aeroplane, and a pipeline crossing a field.",
-   "context": "This card names the five kinds of transport and what each one is best at."
+   "context": "This card names the five kinds of transport and what each one is best at.",
+   "tier": "req"
   },
   {
    "concept": "Roads, rivers and skies",
@@ -241,7 +248,13 @@
    ],
    "perspectives": [],
    "art": "A map of India with the Grand Trunk Road, the Ganga and the Hooghly, and a helicopter over the hills.",
-   "context": "This card tells about old roads, rivers and air routes in India."
+   "context": "This card tells about old roads, rivers and air routes in India.",
+   "tier": "opt",
+   "quiz": [
+    22,
+    23,
+    24
+   ]
   },
   {
    "concept": "How communication grew",
@@ -255,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "A time-line strip: a person waving, a drum, a pigeon with a note, a letter and post box, a telegraph key, an old telephone, a radio, a TV and a mobile phone.",
-   "context": "This card tells the story of how people learned to send messages further and faster."
+   "context": "This card tells the story of how people learned to send messages further and faster.",
+   "tier": "req"
   },
   {
    "concept": "Printing helped messages travel",
@@ -267,7 +281,11 @@
    ],
    "perspectives": [],
    "art": "A carved wooden block with ink, a tray of metal letters, and a computer screen with a page.",
-   "context": "This card shows how printing helped messages reach many people."
+   "context": "This card shows how printing helped messages reach many people.",
+   "tier": "opt",
+   "quiz": [
+    25
+   ]
   },
   {
    "concept": "The post office and a letter's journey",
@@ -280,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "A red postbox, a postman on a bicycle, a sorting table with pigeon-holes, a train, and a house with a postman at the door.",
-   "context": "This card follows one letter from the postbox to the door."
+   "context": "This card follows one letter from the postbox to the door.",
+   "tier": "req"
   },
   {
    "concept": "Telephone, teleprinter, radio and television",
@@ -293,7 +312,8 @@
    ],
    "perspectives": [],
    "art": "An old teleprinter printing a strip of paper, a radio, a TV showing a text page and a TV showing a picture.",
-   "context": "This card explains four tools that carry messages, and when they came to India."
+   "context": "This card explains four tools that carry messages, and when they came to India.",
+   "tier": "rec"
   },
   {
    "concept": "SMS, email, fax and the internet",
@@ -307,7 +327,8 @@
    ],
    "perspectives": [],
    "art": "A phone showing an SMS bubble, a laptop with an email, a fax machine and a globe joined by lines.",
-   "context": "This card tells how SMS, email, fax and the internet are used, and why to check what we read."
+   "context": "This card tells how SMS, email, fax and the internet are used, and why to check what we read.",
+   "tier": "rec"
   },
   {
    "concept": "Good and bad uses of messages",
@@ -320,7 +341,8 @@
    ],
    "perspectives": [],
    "art": "A child on a phone call with a grandmother on the screen, a letter in a box, a TV, and a warning sign on a phone message.",
-   "context": "This card tells how to use messages well, and why to check them."
+   "context": "This card tells how to use messages well, and why to check them.",
+   "tier": "rec"
   },
   {
    "concept": "One-way and two-way communication",
@@ -334,7 +356,8 @@
    ],
    "perspectives": [],
    "art": "On the left, a radio sending arrows one way to a listener. On the right, two children on phones with arrows going both ways.",
-   "context": "This card explains the difference you tested in the Words Only test: one-way and two-way messages."
+   "context": "This card explains the difference you tested in the Words Only test: one-way and two-way messages.",
+   "tier": "req"
   },
   {
    "concept": "Road signs and traffic lights",
@@ -348,7 +371,8 @@
    ],
    "perspectives": [],
    "art": "Three road signs side by side: a red-bordered circle with a crossed-out horn, a red-bordered triangle with two children, and a blue rectangle with a fuel pump.",
-   "context": "This card explains how to read a road sign by its shape and colour, even before you see the picture."
+   "context": "This card explains how to read a road sign by its shape and colour, even before you see the picture.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe on the road and in a bus",
@@ -361,7 +385,8 @@
    ],
    "perspectives": [],
    "art": "A hill bus going round a hairpin bend past tall pine trees, with children seated inside and their hands in; a girl waits at a zebra crossing nearby.",
-   "context": "This card gives simple safety rules for roads, buses and play places."
+   "context": "This card gives simple safety rules for roads, buses and play places.",
+   "tier": "rec"
   },
   {
    "concept": "Who keeps the roads running and safe",
@@ -374,7 +399,12 @@
    ],
    "perspectives": [],
    "art": "A busy crossing: a traffic policewoman with raised hand, a mechanic at a garage, a bus conductor, and an ambulance with its light flashing as cars make way.",
-   "context": "This card tells who works on the roads and how emergency vehicles are given the way."
+   "context": "This card tells who works on the roads and how emergency vehicles are given the way.",
+   "tier": "opt",
+   "quiz": [
+    16,
+    17
+   ]
   },
   {
    "concept": "How transport affects the air and our health",
@@ -389,8 +419,9 @@
     "Delhi's buses and autos run on CNG, which gives out less smoke than diesel."
    ],
    "perspectives": [],
-   "art": "A road split in two: on one side a traffic jam with smoke, on the other a metro train, cyclists and walkers under trees.",
-   "context": "This card explains how the way we travel changes the air we breathe."
+   "art": "A road split down the middle. On the left, a traffic jam of buses, cars and scooters under grey smoke. On the right, a metro train above, cyclists and walkers under green trees. Plain divider line.",
+   "context": "This card explains how the way we travel changes the air we breathe.",
+   "tier": "rec"
   },
   {
    "concept": "Traffic jams and how to ease them",
@@ -402,8 +433,12 @@
     "A metro train on a bridge above the street takes people over a jam."
    ],
    "perspectives": [],
-   "art": "A busy crossing with a flyover: vehicles stuck below, a bus and cars flowing smoothly on the bridge above, and a metro on a higher bridge.",
-   "context": "This card explains why roads get jammed and what helps."
+   "art": "A busy crossing with a flyover. Below, cars, autos and buses stuck bumper to bumper. On the bridge above, a bus and cars flow smoothly. A metro rail on a higher bridge. Daytime, bright colours.",
+   "context": "This card explains why roads get jammed and what helps.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "How a radio message gets past the curve of the Earth",
@@ -416,8 +451,9 @@
     "India's INSAT satellites pass on TV and weather signals."
    ],
    "perspectives": [],
-   "art": "The curved Earth with a radio tower on one side, a zigzag path of radio waves bouncing between the ground and a glowing layer high in the sky, and a satellite further out.",
-   "context": "This card explains how radio messages reach places beyond the curve of the Earth."
+   "art": "The curved Earth with a radio tower on one side, a zigzag path of radio waves between the ground and a glowing layer high in the sky, and a satellite further out. Labels: tower, ionosphere, satellite.",
+   "context": "This card explains how radio messages reach places beyond the curve of the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "How other living beings send messages",
@@ -438,8 +474,9 @@
      "explanation": "The smells may be meant for the plant's own other leaves, or for insects that eat the attackers. The neighbours may simply be 'overhearing'. These biologists prefer the word 'signalling'."
     }
    ],
-   "art": "A honeybee dancing on a comb with other bees around her, an ant trail to a sugar grain, and a tomato plant with faint smell lines reaching a neighbour plant.",
-   "context": "This card is about how bees, ants, crows and plants share messages without words."
+   "art": "Three small panels in a row: a honeybee dancing on a honeycomb with other bees round her, a line of ants carrying sugar along a trail to a grain, and a tomato plant with faint smell lines reaching a neighbour.",
+   "context": "This card is about how bees, ants, crows and plants share messages without words.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -578,7 +615,7 @@
    "An old woman in a cotton saree and two children on a balcony of a Kochi flat at night, looking down at a dark lane.",
    "An auto with one headlight in a dark lane, a man in a white mundu clearly lit and a boy in a dark shirt barely visible.",
    "A girl on a cycle, the red reflector on the back flashing in the light of an auto behind her.",
-   "The grandmother holding a torch beside her eye, pointing it at a school bag whose strip glows silver.",
+   "PERSON: A grandmother holds a torch beside her eye and points it at a school bag. A reflective strip on the bag glows silver. Dark road at night.",
    "Two children in white shirts at the edge of a lane, one holding a torch pointed at the ground, looking both ways."
   ]
  },
@@ -600,7 +637,11 @@
      "items": [
       {
        "f": "Red circle with a crossed-out horn",
-       "b": "No horn. Do not sound your horn here."
+       "b": "No horn. Do not sound your horn here.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Filled red circle with a white bar across the middle",
@@ -608,11 +649,19 @@
       },
       {
        "f": "Red circle with '40' inside",
-       "b": "Speed limit. Do not go faster than 40 kilometres an hour."
+       "b": "Speed limit. Do not go faster than 40 kilometres an hour.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red circle with a U-shaped arrow crossed out",
-       "b": "No U-turn."
+       "b": "No U-turn.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue circle with a white arrow pointing straight up",
@@ -620,15 +669,27 @@
       },
       {
        "f": "Blue circle with a white cycle",
-       "b": "Cycle track. This path is for cycles."
+       "b": "Cycle track. This path is for cycles.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red eight-sided sign with the word STOP",
-       "b": "Stop. Come to a full stop, then go only when it is safe."
+       "b": "Stop. Come to a full stop, then go only when it is safe.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Upside-down triangle with a red border",
-       "b": "Give way. Let the other traffic go first."
+       "b": "Give way. Let the other traffic go first.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with two children",
@@ -640,35 +701,67 @@
       },
       {
        "f": "Red-bordered triangle with a bump",
-       "b": "Speed breaker ahead. Slow down."
+       "b": "Speed breaker ahead. Slow down.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with a road bending sharply",
-       "b": "Sharp bend ahead. Slow down."
+       "b": "Sharp bend ahead. Slow down.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red-bordered triangle with a cow",
-       "b": "Cattle may be on the road. Drive carefully."
+       "b": "Cattle may be on the road. Drive carefully.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a fuel pump",
-       "b": "Petrol pump this way."
+       "b": "Petrol pump this way.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a knife and fork",
-       "b": "Place to eat this way."
+       "b": "Place to eat this way.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a big white P",
-       "b": "Parking here."
+       "b": "Parking here.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red circle with a crossed-out letter P",
-       "b": "No parking. Do not leave your vehicle here."
+       "b": "No parking. Do not leave your vehicle here.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a white H",
-       "b": "Hospital this way."
+       "b": "Hospital this way.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blue rectangle with a walking person",
@@ -787,7 +880,11 @@
       },
       {
        "f": "Get from Kochi to Delhi by tomorrow morning.",
-       "b": "An aeroplane: the fastest over long distances, though it uses a lot of fuel."
+       "b": "An aeroplane: the fastest over long distances, though it uses a lot of fuel.",
+       "img": {
+        "src": "media/cards/transport-and-communication-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buy milk from the shop at the end of your lane.",
@@ -1127,7 +1224,8 @@
      },
      "think": "You could see the torch's light the whole time. Why could you not see the black cloth?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seen in the Dark: which clothes can a driver see from furthest away?\": black cloth about the size of a T-shirt: a black T-shirt, dark cloth in another colour: dark blue, white cloth of the same size: a white shirt, yellow or orange cloth, torch, white handkerchief and a rubber band, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1299,7 +1397,8 @@
       "why": "On a phone call, both people can talk and ask questions. A road sign, a radio programme and a poster send a message only one way: you cannot answer them back."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Words Only: can you send a picture by talking?\": 4 picture cards that you draw yourself, plain paper, 2 chairs placed back, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1368,7 +1467,8 @@
      ],
      "parent": "Good answers name more than one kind of transport, such as a train and then a truck. Tea often comes from the Nilgiris, Munnar or Assam. Salt often comes from Thoothukudi or Gujarat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Kitchen Journey: how far did our food travel?\": 5 packets or things from the kitchen: rice, map of India, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1445,7 +1545,8 @@
      },
      "parent": "Good answers name a real change. For example: after the wheel, animals could pull heavy loads instead of people carrying them. After the telephone, a family could talk to a relative in another town at once."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Time-line Rope: put transport and messages in order\": long string or a dupatta, 12 small paper cards and a pencil, clothes pegs or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1509,7 +1610,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sign Spotting: read the road signs near home\": notebook and pencil, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1579,7 +1681,8 @@
      "kid": "Your phone sends messages as fast patterns too. What was hard about your code?",
      "parent": "In Morse code, the letter S is three short signals. It was the first letter Marconi reported hearing across the Atlantic in 1901."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Torch Code: send a word across the room without a sound\": torch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1644,7 +1747,8 @@
      ],
      "parent": "A car with only one person in it makes the most exhaust for each person. A full bus makes the least, because many people share one engine. That is why a city wants more people in each vehicle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Traffic Count: how many people does each vehicle carry?\": window or balcony that looks onto a road, tally sheet and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1697,7 +1801,8 @@
      "say": "Let's compare. What is faster now? Is anything better about how it was then?",
      "kid": "Fill in your table. What is faster now? Was anything better then?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask an Older Person: how did you travel and send messages at my age?\": phone, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1751,7 +1856,8 @@
      "kid": "Write what each vehicle runs on.",
      "parent": "A cycle runs on the rider's legs. An e-rickshaw runs on a battery. Many city buses use diesel or CNG."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Vehicle Picture Book: draw or collect vehicles\": old newspapers or magazines, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -1805,7 +1911,8 @@
      "kid": "Which was quicker? Which can be kept?",
      "parent": "A call is quick. A letter takes days, but can be kept and read again. Both are good, and each fits a different need."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Letter and Call: send the same news two ways\": paper, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1894,7 +2001,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Safe Walk Map: the route to the nearest shop\": notebook and pencil, large sheet of paper and coloured pencils, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1969,7 +2077,8 @@
       "why": "In India, a triangle with a red border warns drivers of something ahead. Circles give orders and rectangles give information."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Sign Without Words\": card or paper, coloured pencils or sketch pens, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2035,7 +2144,8 @@
      "say": "Which part of your band shone furthest? Why do you think so?",
      "kid": "Point to the part that shone furthest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be Seen: a night band for a school bag\": white cloth or white paper, kitchen foil, steel lid or an old CD, tape, dim torch from the Seen in the Dark test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2103,7 +2213,8 @@
    "a": 3,
    "why": "White reflects much more of a car's headlight than dark colours, and a reflective strip sends the light straight back to the driver. A driver sees a person only by the light that comes back from them, and dark clothes send back very little.",
    "outcome": 4,
-   "how": "e1"
+   "how": "e1",
+   "card": 1
   },
   {
    "t": "mcq",
@@ -2246,7 +2357,8 @@
    ],
    "a": 1,
    "why": "A flyover lets many vehicles go over the crossing without stopping. Horns and parked cars do not help, and a narrower road makes the jam worse.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -2272,7 +2384,8 @@
    ],
    "a": 0,
    "why": "An ambulance may be carrying someone in danger. Drivers must make way.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2285,7 +2398,8 @@
    ],
    "a": 3,
    "why": "A mechanic mends engines. A porter carries bags, a conductor sells tickets, and a postman brings letters.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2350,7 +2464,8 @@
    ],
    "a": 1,
    "why": "Sher Shah Suri, a ruler in the 1500s, rebuilt this very old road across north India with trees, wells and rest houses.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2363,7 +2478,8 @@
    ],
    "a": 1,
    "why": "Water transport started with small fishing boats. Later, bigger ships carried trade between countries.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2376,7 +2492,8 @@
    ],
    "a": 3,
    "why": "Air transport can reach far hill places. It costs a lot and uses fuel, and a helicopter is loud.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2389,7 +2506,8 @@
    ],
    "a": 3,
    "why": "In China, people carved words into wood, inked them and pressed paper on them. Metal letters and computers came later.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",

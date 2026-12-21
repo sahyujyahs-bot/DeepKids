@@ -1,0 +1,265 @@
+{
+ "unit": "sci.planet-earth.landforms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Landform",
+     "meaning": "A natural shape of the Earth's surface, such as a mountain, plateau, plain, desert, coast or island.",
+     "example": "The Himalaya, the Thar and the Lakshadweep atolls are all landforms.",
+     "art": "A simple labelled drawing of this scene: the Himalaya, the Thar and the Lakshadweep atolls are all landforms."
+    },
+    {
+     "term": "Weathering",
+     "meaning": "The slow breaking of rock into pieces where it stands, by heat and cold, water, air and living beings.",
+     "example": "Over thousands of years, basalt breaks down into black soil.",
+     "art": "A simple labelled drawing of this scene: over thousands of years, basalt breaks down into black soil."
+    },
+    {
+     "term": "Laterite",
+     "meaning": "A red, holed stone made where heavy rain has weathered rock, which people cut into building blocks.",
+     "example": "In Kerala and on the Konkan coast, houses are built of laterite.",
+     "art": "A simple labelled drawing of this scene: In Kerala and on the Konkan coast, houses are built of laterite."
+    },
+    {
+     "term": "Erosion",
+     "meaning": "The carrying away of broken rock and soil by rivers, wind, waves and ice.",
+     "example": "A river in flood carries mud from the hills to the plains.",
+     "art": "A simple labelled drawing of this scene: a river in flood carries mud from the hills to the plains."
+    },
+    {
+     "term": "Deposition",
+     "meaning": "The dropping of rock and soil when the river, wind or wave that carried it slows down.",
+     "example": "A river reaching flat land drops its heaviest pieces first.",
+     "art": "A simple labelled drawing of this scene: a river reaching flat land drops its heaviest pieces first."
+    },
+    {
+     "term": "Latitude",
+     "meaning": "How far north or south of the Equator a place is, measured in degrees.",
+     "example": "Kanyakumari is at about 8 degrees north, and Kashmir is at about 37 degrees north.",
+     "art": "A simple labelled drawing of this scene: kanyakumari is at about 8 degrees north, and Kashmir is at about 37 degrees north."
+    },
+    {
+     "term": "Longitude",
+     "meaning": "How far east or west of a line through Greenwich in London a place is, measured in degrees.",
+     "example": "Gujarat is at about 68 degrees east and Arunachal Pradesh is at about 97 degrees east.",
+     "art": "A simple labelled drawing of this scene: gujarat is at about 68 degrees east and Arunachal Pradesh is at about 97 degrees east."
+    },
+    {
+     "term": "Equator",
+     "meaning": "The imaginary line round the middle of the Earth, halfway between the poles.",
+     "example": "Latitude is counted from the Equator.",
+     "art": "A simple labelled drawing of this scene: latitude is counted from the Equator."
+    },
+    {
+     "term": "Tropic of Cancer",
+     "meaning": "The line of latitude at about 23.5 degrees north, which cuts across India.",
+     "example": "It passes through states from Gujarat to Mizoram.",
+     "art": "A simple labelled drawing of this scene: it passes through states from Gujarat to Mizoram."
+    },
+    {
+     "term": "Border",
+     "meaning": "A line on a map that marks where one country's land ends and another's begins.",
+     "example": "Maps printed in different countries show a few border lines in different places.",
+     "art": "A simple labelled drawing of this scene: maps printed in different countries show a few border lines in different places."
+    },
+    {
+     "term": "Coastline",
+     "meaning": "The line where land meets sea.",
+     "example": "India's coastline was measured again in 2024 and found to be about 11,100 kilometres.",
+     "art": "A simple labelled drawing of this scene: India's coastline was measured again in 2024 and found to be about 11,100 kilometres."
+    },
+    {
+     "term": "Standard time",
+     "meaning": "One agreed clock time used across a whole country or region.",
+     "example": "All of India keeps Indian Standard Time, set by a line of longitude near Prayagraj.",
+     "art": "A simple labelled drawing of this scene: all of India keeps Indian Standard Time, set by a line of longitude near Prayagraj."
+    },
+    {
+     "term": "Union Territory",
+     "meaning": "A part of India governed more directly by the central government, though some have their own assemblies.",
+     "example": "Delhi and Puducherry are Union Territories with their own assemblies.",
+     "art": "A simple labelled drawing of this scene: delhi and Puducherry are Union Territories with their own assemblies."
+    },
+    {
+     "term": "Himalaya",
+     "meaning": "A mountain system about 2,400 kilometres long along India's north, made of three parallel ranges.",
+     "example": "Its three ranges are the Himadri, the Himachal and the Shiwalik.",
+     "art": "A simple labelled drawing of this scene: its three ranges are the Himadri, the Himachal and the Shiwalik."
+    },
+    {
+     "term": "Pass",
+     "meaning": "A gap or low point between higher ground, used by people to cross a mountain range.",
+     "example": "Zoji La joins the Kashmir valley to Ladakh.",
+     "art": "A simple labelled drawing of this scene: zoji La joins the Kashmir valley to Ladakh."
+    },
+    {
+     "term": "Glacier",
+     "meaning": "A huge slow river of ice on a mountain.",
+     "example": "The Ganga begins as a stream from the Gangotri glacier.",
+     "art": "A simple labelled drawing of this scene: the Ganga begins as a stream from the Gangotri glacier."
+    },
+    {
+     "term": "Snow-fed river",
+     "meaning": "A river that gets water from melting snow and ice as well as from rain, so it flows all year.",
+     "example": "The Indus, the Ganga and the Brahmaputra are snow-fed.",
+     "art": "A simple labelled drawing of this scene: the Indus, the Ganga and the Brahmaputra are snow-fed."
+    },
+    {
+     "term": "Rain-fed river",
+     "meaning": "A river that flows mainly in the wet season and shrinks in the dry season.",
+     "example": "The Godavari swells in the monsoon and shrinks in summer.",
+     "art": "A simple labelled drawing of this scene: the Godavari swells in the monsoon and shrinks in summer."
+    },
+    {
+     "term": "Alluvium",
+     "meaning": "Fine soil, sand and silt that a river carries and drops.",
+     "example": "The northern plains are a huge sheet of alluvium.",
+     "art": "A simple labelled drawing of this scene: the northern plains are a huge sheet of alluvium."
+    },
+    {
+     "term": "Plain",
+     "meaning": "A wide stretch of flat or gently sloping land.",
+     "example": "The Great Plain of northern India was built by rivers.",
+     "art": "A simple labelled drawing of this scene: the Great Plain of northern India was built by rivers."
+    },
+    {
+     "term": "Delta",
+     "meaning": "The fan of land that a river builds where it meets the sea.",
+     "example": "The Kaveri delta is the rice bowl of Tamil Nadu.",
+     "art": "A simple labelled drawing of this scene: the Kaveri delta is the rice bowl of Tamil Nadu."
+    },
+    {
+     "term": "Plateau",
+     "meaning": "A high, fairly flat stretch of land.",
+     "example": "The Deccan Plateau covers much of southern and central India.",
+     "art": "A simple labelled drawing of this scene: the Deccan Plateau covers much of southern and central India."
+    },
+    {
+     "term": "Lava",
+     "meaning": "Melted rock that comes out of a volcano or a crack in the ground.",
+     "example": "Lava poured out over western India about 66 million years ago.",
+     "art": "A simple labelled drawing of this scene: lava poured out over western India about 66 million years ago."
+    },
+    {
+     "term": "Basalt",
+     "meaning": "A dark, hard rock that forms when lava cools.",
+     "example": "Ellora and Ajanta caves are cut into basalt.",
+     "art": "A simple labelled drawing of this scene: ellora and Ajanta caves are cut into basalt."
+    },
+    {
+     "term": "Clay",
+     "meaning": "The finest grains in soil, which hold water between them.",
+     "example": "Black soil is full of clay, so it holds water for months.",
+     "art": "A simple labelled drawing of this scene: Black soil is full of clay, so it holds water for months."
+    },
+    {
+     "term": "Regur",
+     "meaning": "Black soil that forms when basalt breaks down. It is dark, clay-rich and holds water well.",
+     "example": "Black soil is good for cotton.",
+     "art": "A simple labelled drawing of this scene: black soil is good for cotton."
+    },
+    {
+     "term": "Mass extinction",
+     "meaning": "A time when a large share of all living kinds died out within a short span of the Earth's history.",
+     "example": "Many scientists link one to the end of the big dinosaurs, about 66 million years ago.",
+     "art": "A simple labelled drawing of this scene: many scientists link one to the end of the big dinosaurs, about 66 million years ago."
+    },
+    {
+     "term": "Ghats",
+     "meaning": "The two mountain ranges along the west and east edges of the peninsular plateau.",
+     "example": "The Western Ghats run close to the Arabian Sea.",
+     "art": "A simple labelled drawing of this scene: the Western Ghats run close to the Arabian Sea."
+    },
+    {
+     "term": "Rain shadow",
+     "meaning": "A dry area on the far side of a mountain, where the wind has already dropped its rain.",
+     "example": "Pune lies east of the Ghats and gets less rain than Mumbai.",
+     "art": "A simple labelled drawing of this scene: pune lies east of the Ghats and gets less rain than Mumbai."
+    },
+    {
+     "term": "Desert",
+     "meaning": "A place that gets very little rain.",
+     "example": "The Thar is a desert of sand, rock and gravel in western Rajasthan.",
+     "art": "A simple labelled drawing of this scene: the Thar is a desert of sand, rock and gravel in western Rajasthan."
+    },
+    {
+     "term": "Dune",
+     "meaning": "A hill of sand shaped and moved by the wind.",
+     "example": "Dunes in the Thar move by a few metres a year.",
+     "art": "A simple labelled drawing of this scene: dunes in the Thar move by a few metres a year."
+    },
+    {
+     "term": "Seasonal river",
+     "meaning": "A river that flows only for part of the year.",
+     "example": "The Luni flows after rain and is a dry bed for most of the year.",
+     "art": "A simple labelled drawing of this scene: the Luni flows after rain and is a dry bed for most of the year."
+    },
+    {
+     "term": "Coastal plain",
+     "meaning": "The strip of low land between hills and the sea.",
+     "example": "The west coast is a narrow coastal plain, and the east coast is wider.",
+     "art": "A simple labelled drawing of this scene: the west coast is a narrow coastal plain, and the east coast is wider."
+    },
+    {
+     "term": "Backwater",
+     "meaning": "A long lagoon shut in by a bank of sand thrown up by waves.",
+     "example": "The backwaters of Kerala lie behind such sand banks.",
+     "art": "A simple labelled drawing of this scene: the backwaters of Kerala lie behind such sand banks."
+    },
+    {
+     "term": "Atoll",
+     "meaning": "A ring of coral reef with a shallow lagoon inside.",
+     "example": "Lakshadweep's islands are atolls.",
+     "art": "A simple labelled drawing of this scene: Lakshadweep's islands are atolls."
+    },
+    {
+     "term": "Coral",
+     "meaning": "A tiny sea animal who builds a hard reef, a little more each year.",
+     "example": "Coral animals built the reefs of Lakshadweep on top of old sunken volcanoes.",
+     "art": "A simple labelled drawing of this scene: Coral animals built the reefs of Lakshadweep on top of old sunken volcanoes."
+    },
+    {
+     "term": "Mangrove",
+     "meaning": "A forest of trees that grow in salty mud on coasts and deltas.",
+     "example": "The Sundarbans, Bhitarkanika and Pichavaram have mangroves.",
+     "art": "A simple labelled drawing of this scene: the Sundarbans, Bhitarkanika and Pichavaram have mangroves."
+    },
+    {
+     "term": "Climate",
+     "meaning": "The usual weather of a place over many years.",
+     "example": "The Thar has a dry climate and Cherrapunji a very wet one.",
+     "art": "A simple labelled drawing of this scene: the Thar has a dry climate and Cherrapunji a very wet one."
+    },
+    {
+     "term": "Natural vegetation",
+     "meaning": "The plants that grow in a place without being sown or planted.",
+     "example": "Thorny scrub grows in the Thar and tall forest in the Western Ghats.",
+     "art": "A simple labelled drawing of this scene: thorny scrub grows in the Thar and tall forest in the Western Ghats."
+    },
+    {
+     "term": "Natural resource",
+     "meaning": "Something from nature that people use, such as soil, water, minerals, forests and wind.",
+     "example": "Coal and iron ore are resources of the Chota Nagpur plateau.",
+     "art": "A simple labelled drawing of this scene: coal and iron ore are resources of the Chota Nagpur plateau."
+    },
+    {
+     "term": "Mineral",
+     "meaning": "A natural solid with a fixed makeup, found in rocks, such as the mica and iron in the ground.",
+     "example": "The Chota Nagpur plateau holds minerals such as mica.",
+     "art": "A simple labelled drawing of this scene: the Chota Nagpur plateau holds minerals such as mica."
+    },
+    {
+     "term": "Ecologically sensitive area",
+     "meaning": "A region where building, mining and clearing are limited, to protect its living beings and water.",
+     "example": "Parts of the Western Ghats have been proposed for this.",
+     "art": "A simple labelled drawing of this scene: parts of the Western Ghats have been proposed for this."
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

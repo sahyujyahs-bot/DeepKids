@@ -1,0 +1,120 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "A kitchen holds hundreds of foods. Taken apart, nearly all of them are water plus three families of molecules. Carbohydrates are the sugars and the starch. Fats are the oils, ghee and butter. Proteins are the third family, and dal, egg and milk are rich in them. What makes foods differ is the share of each. In every 100 grams of raw rice there are about 78 grams of starch, about 7 grams of protein and less than 1 gram of fat. In every 100 grams of groundnuts there are about 49 grams of fat, about 26 grams of protein and much less carbohydrate. Cow's milk is about 87 parts water in every 100. Your own body is about 60 parts water, about 16 parts protein and about 16 parts fat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Toor dal is about 22 parts protein in every 100, three times the share in rice. It also holds more starch than protein, which is why dal turns iodine dark."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A raw green banana has about 20 parts starch in every 100. A fully ripe one has about 1 part, and the rest has become sugar."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Fats do a second job that no living being could do without. Because fatty tails avoid water, fatty molecules in water line up by themselves. They form a sheet two molecules thick, with the tails hidden in the middle. Every cell in every living being is wrapped in such a sheet. It keeps the inside of the cell in and the outside out. In 1925 two Dutch scientists, Evert Gorter and François Grendel, took the fatty molecules from red blood cells and spread them on water. The fatty layer covered about twice the area of the cells' surfaces. So the skin of a cell had to be two layers thick. Your brain is rich in such membranes. More than half of the brain's dry weight is fat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Why are dals so much richer in protein than rice? The answer lies under the soil. Every amino acid needs nitrogen atoms. Air is about 78 parts nitrogen in every 100, but neither plants nor animals can use nitrogen as a gas. Some bacteria can. They take nitrogen from the air and build it into molecules that a plant can use. Pulse plants such as toor, moong and beans grow small round swellings on their roots that house these bacteria. The plant feeds the bacteria sugar, and the bacteria supply nitrogen. So the protein in your sambar began as air, and was caught by bacteria living in a root. Farmers who plant dal after a grain crop are using this, because the pulse leaves nitrogen behind in the soil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.2.explanation",
+   "value": "Awareness arises when the elements combine in a body. It is like the power of a fermented drink to intoxicate: none of the ingredients has it alone, but the mixture does."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "A meteorite is a rock from beyond the Earth that has fallen to the ground. Some are older than the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Missions that brought back dust from asteroids have also found amino acids in it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.context",
+   "value": "This card shows that the building units of life are made by ordinary chemistry, on Earth and beyond it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Long before molecules were known, people asked what food becomes inside us. In the Chandogya Upanishad, sections 6.5 to 6.7, the teacher Uddalaka tells his son Shvetaketu that food divides in three. The coarsest part becomes waste, the middle part becomes flesh and the finest part becomes mind. Then he sets a test. Shvetaketu takes only water for fifteen days. When asked to recite what he has learnt, he cannot remember it. He eats, and his memory returns. Uddalaka concludes that the mind is made of food. The three parts do not match the three families of molecules, and the body does not sort food in this way. But the question is the same one this lesson asked, and the test with fasting was a real test. Do not repeat it: a child must never go without food or water to test an idea."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Each family of molecules has its own properties, so people use them as materials as well as food. Starch stiffens and sticks. Fats make soap. Protein fibres are woven."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "In careful studies, people eat measured food. Diets with the same energy give nearly the same change in body fat. This holds whether the diet is low in fat or low in carbohydrate."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Starch Hunt, the iodine turned dark on rice, flour, dal and potato. Each of those is a seed or a storing part of a plant. A plant makes starch to feed their own young when the young cannot yet feed themselves. So what we call our food was first another being's saved-up store for the next generation. Every meal continues a store that somebody else began."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "Amino acids form in sparks and in rocks that fell from the sky. The world is not dead material with life placed on top. The same material is rock in one place and a thinking child in another."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "This lesson took food apart and found three families of molecules that pass, unchanged in kind, from air to bacteria to plants to us. It found that no one molecule is alive and that a body is rebuilt all the time from what it eats. So the line between 'me' and 'my food' is one of timing: today's dal is tomorrow's muscle. The line between living and non-living material is also hard to place. Consciousness is the ground from which the sugar, the eater and the eating all arise. That is why the same material can sit in a grain and think in a child. Many scientists explain these facts without that last step, and one such view is given below."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "The loose units form easily, in flasks and in meteorites. Joining them into long working chains in water is much harder, and no experiment has yet shown the whole path."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.6",
+   "value": "Unripe banana about 20 parts starch in every 100, ripe about 1."
+  },
+  {
+   "op": "set",
+   "path": "terms.39.meaning",
+   "value": "A rock from beyond the Earth that has fallen to the ground."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "The test cannot tell how much starch there is. It says nothing about sugar, fat or protein. A brown result can still be rich in other molecules, such as oil in a groundnut. No-iodine fallback: a medical shop sells a small bottle for a few rupees. Until you have one, stir a pinch of each food, as a powder or finely grated, into its own glass of cold water. Starch foods make the water cloudy and a white powder settles after 10 minutes. Sugar and salt dissolve, and oil floats. This shows starch as a powder that does not dissolve, but it does not prove starch the way iodine does."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If ants do not visit in the first day, wait. If you live high in a block with no outdoor area, try a window ledge or a neighbour's ground floor. If no visitors come in three days, write that down. It is also a result, and you may try another place."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "The grown-up puts a heaped spoon each of rice flour, sugar and stone kolam powder on three plates. The plates are marked A, B and C, and the key is sealed in an envelope. Read the problem aloud. Ask your child to list the tests they could try, without tasting."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A food has 60 g of starch and 15 g of protein in every 100 g. It has ____ times as much starch as protein."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "Iodine gives everything a free brown tattoo."
+  }
+ ]
+}

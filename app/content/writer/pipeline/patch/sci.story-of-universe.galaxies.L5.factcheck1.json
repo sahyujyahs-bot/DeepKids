@@ -1,0 +1,75 @@
+{
+ "unit": "sci.story-of-universe.galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "They read the dark clouds of the Milky Way, not the bright stars, as a great emu stretched along the sky. The emu's changing position through the year told people when emus were laying eggs. Dark clouds of dust and gas like these are the kind astronomers study as places where stars are born."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The flow maps are least certain behind the dusty plane of the Milky Way, which hides the very region the flow points to. A 2024 study of the motions of about 56,000 galaxies gave about a 60 per cent chance that Laniakea is part of a larger basin centred on the Shapley concentration."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "With the motions of about 56,000 galaxies measured, the Cosmicflows team reported in 2024 that our region may be part of a still larger basin centred on the Shapley concentration. They put the chance at about 60 per cent, so the result is not certain yet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The Class 5 lesson on dark matter gives two explanations for why galaxies spin as fast as they do. One is unseen matter. The other is a changed law of gravity. Dwarf galaxies push both hard. Models with dark matter predict hundreds of dwarfs round the Milky Way. For years only about a dozen were known. Now about sixty are known, and the count is still rising. Many of the dwarfs also circle the Milky Way in one thin plane, which the models did not expect. Then in 2018 Pieter van Dokkum's team reported a dim galaxy that seemed to have almost no dark matter. If gravity's law were different, every galaxy should show the same extra pull. This one did not seem to."
+  },
+  {
+   "op": "set",
+   "path": "terms.17.example",
+   "value": "About sixty dwarf galaxies are known round the Milky Way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Three galaxies beyond our own can be seen without a telescope: Andromeda and the two Magellanic Clouds. In about 964 CE the Persian astronomer Abd al-Rahman al-Sufi drew Andromeda in his Book of Fixed Stars as a small cloud. Peoples of the southern lands, from southern Africa to Australia and Polynesia, had their own names and stories for the Magellanic Clouds. In India the pale band is called Akasha Ganga, the Ganga of the sky. In the early 1000s CE al-Biruni, who wrote a book on India, described the band as made of countless faint stars. In 1750 Thomas Wright, and in 1755 Immanuel Kant, guessed that some fuzzy patches are whole systems of stars like our own, very far away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.who",
+   "value": "Al-Biruni, in the early 1000s CE, and before him the Greek thinker Democritus"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Another study found that the method used to find the largest of them also picks out equally large groupings in random dots. Maps of the oldest light show the universe even to about one part in a lakh."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.views.1.says",
+   "value": "The method used to find the largest group also finds equally large groupings in random dots. Maps of the oldest light show a very even universe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "The Local Group, which holds the Milky Way, is moving at about 600 kilometres each second compared with the oldest light in the universe. Part of that motion is our drift towards the Great Attractor."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body is drifting with the Local Group at about 600 kilometres each second compared with the oldest light, partly towards the Great Attractor, along with everything you have ever seen. You belong to Laniakea in the way a drop belongs to a river basin, by where you are going. So part of the answer to 'who am I' is a direction you share with a lakh of galaxies."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "The Local Group, with the Milky Way in it, moves at about 600 kilometres each second relative to the oldest light. How far does it go in one day, and in one year? The Earth is about 15 crore kilometres from the Sun. How many times that is the year's distance?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "The Giant Metrewave Radio Telescope near Pune has helped find and study giant radio galaxies whose two lobes span tens of lakhs of light-years."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Radio telescopes in India help map active galaxies. The Giant Metrewave Radio Telescope near Pune has helped find and study giant radio galaxies. The Ooty Radio Telescope in the Nilgiris has measured far radio sources. Find both on a map and see how far each is from where you live."
+  }
+ ]
+}

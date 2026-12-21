@@ -173,7 +173,8 @@
     "A broken arm and a snake bite are injuries. They are neither kind of disease."
    ],
    "perspectives": [],
-   "art": "A page divided in two, with germs drawn at the top of the left half and a body outline at the top of the right half, and disease names listed under each."
+   "art": "A page divided in two, with germs drawn at the top of the left half and a body outline at the top of the right half, and disease names listed under each.",
+   "tier": "req"
   },
   {
    "concept": "Infectious does not always mean catching from a person",
@@ -186,7 +187,8 @@
     "A dog bite must be washed with soap and running water for 15 minutes. The person must see a doctor for the rabies vaccine the same day."
    ],
    "perspectives": [],
-   "art": "A child sitting on the bed of a parent who has malaria, both under a mosquito net, with a mosquito outside the net."
+   "art": "A child sitting on the bed of a parent who has malaria, both under a mosquito net, with a mosquito outside the net.",
+   "tier": "opt"
   },
   {
    "concept": "Plants and animals fall ill too",
@@ -199,7 +201,8 @@
     "A rabies vaccine for a street dog, which also protects the people she might bite."
    ],
    "art": "A chilli plant with curled yellow leaves on one side, and a vet giving a calf a vaccine on the other.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The five roads germs travel",
@@ -214,7 +217,8 @@
     "Blood and body fluids: HIV infection, hepatitis B."
    ],
    "perspectives": [],
-   "art": "Five small panels labelled air, water and food, insects, touch and blood, each with a simple picture: a cough, a glass of water, a mosquito, two hands and a syringe."
+   "art": "Five small panels labelled air, water and food, insects, touch and blood, each with a simple picture: a cough, a glass of water, a mosquito, two hands and a syringe.",
+   "tier": "req"
   },
   {
    "concept": "Symptoms: what an illness shows, and what causes them",
@@ -227,7 +231,8 @@
     "Diabetes: great thirst, much urine, tiredness and wounds that heal slowly."
    ],
    "perspectives": [],
-   "art": "A body outline with labels at the forehead (fever), nose (runny nose), chest (cough), belly (loose motions) and skin (rash)."
+   "art": "A body outline with labels at the forehead (fever), nose (runny nose), chest (cough), belly (loose motions) and skin (rash).",
+   "tier": "opt"
   },
   {
    "concept": "Diseases of dirty water and food",
@@ -240,7 +245,8 @@
     "Hepatitis A: fever, no wish to eat, dark urine and yellow eyes."
    ],
    "perspectives": [],
-   "art": "A hand pump beside an open drain, a fly on uncovered food and a child washing hands with soap, joined by arrows that are crossed out at the soap."
+   "art": "A hand pump beside an open drain, a fly on uncovered food and a child washing hands with soap, joined by arrows that are crossed out at the soap.",
+   "tier": "req"
   },
   {
    "concept": "Diseases carried by mosquitoes",
@@ -253,7 +259,8 @@
     "Filariasis: no early symptoms, then swelling of a leg after years."
    ],
    "perspectives": [],
-   "art": "A flowerpot saucer of clear water with small wriggling larvae in it, and a striped-legged mosquito resting on the rim."
+   "art": "A flowerpot saucer of clear water with small wriggling larvae in it, and a striped-legged mosquito resting on the rim.",
+   "tier": "req"
   },
   {
    "concept": "Diseases that travel through the air",
@@ -266,7 +273,8 @@
     "Pneumonia: fast, hard breathing with fever."
    ],
    "perspectives": [],
-   "art": "A crowded closed room with a haze drawn in the air, beside the same room with two windows open and the haze thinning."
+   "art": "A crowded closed room with a haze drawn in the air, beside the same room with two windows open and the haze thinning.",
+   "tier": "req"
   },
   {
    "concept": "Caring for a cough or a cold",
@@ -279,7 +287,8 @@
     "A grandfather who sneezes into his elbow, not his hand."
    ],
    "art": "A child in bed with a warm drink and a cloth over the mouth, and a calendar behind with two weeks crossed off.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "HIV: how it spreads, and how it does not",
@@ -292,7 +301,8 @@
     "A mosquito does not pass HIV on. The virus does not live or multiply inside mosquitoes."
    ],
    "perspectives": [],
-   "art": "Children playing a clapping game in a schoolyard and sharing a tiffin, with small green ticks beside each scene."
+   "art": "Children playing a clapping game in a schoolyard and sharing a tiffin, with small green ticks beside each scene.",
+   "tier": "rec"
   },
   {
    "concept": "Non-infectious diseases and their causes",
@@ -306,7 +316,8 @@
     "Allergy and surroundings: asthma, hay fever, fluorosis."
    ],
    "perspectives": [],
-   "art": "Five small panels labelled deficiency, inherited, long-term, allergy and surroundings, showing a pale child, a family tree, a heart, an inhaler and a village well."
+   "art": "Five small panels labelled deficiency, inherited, long-term, allergy and surroundings, showing a pale child, a family tree, a heart, an inhaler and a village well.",
+   "tier": "opt"
   },
   {
    "concept": "Heart attack and stroke: a blocked artery",
@@ -319,7 +330,8 @@
     "High blood pressure has no symptoms for years, so grown-ups need to have it measured."
    ],
    "perspectives": [],
-   "art": "A heart with its own small arteries drawn on the surface, one of them blocked by a dark clot, and the muscle beyond the block shaded grey."
+   "art": "A heart with its own small arteries drawn on the surface, one of them blocked by a dark clot, and the muscle beyond the block shaded grey.",
+   "tier": "rec"
   },
   {
    "concept": "Diabetes: sugar that stays in the blood",
@@ -332,7 +344,8 @@
     "A finger-prick blood test shows the sugar level in a few seconds."
    ],
    "perspectives": [],
-   "art": "A girl of about ten calmly giving herself an insulin injection in the upper arm before a meal, with her school bag beside her."
+   "art": "A girl of about ten calmly giving herself an insulin injection in the upper arm before a meal, with her school bag beside her.",
+   "tier": "rec"
   },
   {
    "concept": "Cancer: cells that do not stop dividing",
@@ -345,7 +358,8 @@
     "Some people get cancer with no known risk factor. Nobody is to blame for it."
    ],
    "perspectives": [],
-   "art": "A row of even cells with one cell dividing again and again into a crowded clump, and a cigarette and a gutka packet crossed out beside it."
+   "art": "A row of even cells with one cell dividing again and again into a crowded clump, and a cigarette and a gutka packet crossed out beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Risk: what raises the chance, and what it cannot tell",
@@ -358,7 +372,8 @@
     "In the Risk Dice Test, about half the people in the tobacco group stay well."
    ],
    "perspectives": [],
-   "art": "Two crowds of small figures, one labelled tobacco and one labelled no tobacco, with many more red figures in the first crowd but some in both."
+   "art": "Two crowds of small figures, one labelled tobacco and one labelled no tobacco, with many more red figures in the first crowd but some in both.",
+   "tier": "rec"
   },
   {
    "concept": "How people find out what kind of disease it is",
@@ -371,7 +386,8 @@
     "Nurses who cared for pellagra patients never got pellagra. That was a clue that pellagra is not infectious."
    ],
    "perspectives": [],
-   "art": "Two town maps side by side, one with red dots spreading out from one house in rings and one with red dots gathered around a well."
+   "art": "Two town maps side by side, one with red dots spreading out from one house in rings and one with red dots gathered around a well.",
+   "tier": "opt"
   },
   {
    "concept": "Prevention: block the road, or lower the risk",
@@ -384,7 +400,8 @@
     "A person with a cough who wears a mask protects everyone in the room."
    ],
    "perspectives": [],
-   "art": "Six shields in a row, each with a picture: soap, a pot of boiling water, a mosquito net, an open window, a vaccine vial and a pair of running shoes."
+   "art": "Six shields in a row, each with a picture: soap, a pot of boiling water, a mosquito net, an open window, a vaccine vial and a pair of running shoes.",
+   "tier": "req"
   },
   {
    "concept": "Washing hands: when and how",
@@ -397,7 +414,8 @@
     "A song such as Twinkle, Twinkle, sung twice, takes about 20 seconds."
    ],
    "art": "A pair of hands with soap foam, with arrows to the thumbs, the backs, between the fingers and under the nails.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Clean habits at home",
@@ -410,7 +428,8 @@
     "A grandmother's cough covered with the end of her dupatta, followed by washing her hands."
    ],
    "art": "A bathroom shelf with a bar of soap, a toothbrush, a nail clipper and a separate towel for each person.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Where the two kinds of disease meet",
@@ -423,7 +442,8 @@
     "Good food is part of the treatment of TB."
    ],
    "perspectives": [],
-   "art": "Two overlapping circles labelled infectious and non-infectious, with a stomach, a liver and a red blood cell drawn in the overlap."
+   "art": "Two overlapping circles labelled infectious and non-infectious, with a stomach, a liver and a red blood cell drawn in the overlap.",
+   "tier": "opt"
   },
   {
    "concept": "Is it possible to be too clean?",
@@ -448,7 +468,8 @@
      "explanation": "They say that allergy has several causes together, such as dirty air, changed food and genes. They warn that the phrase 'too clean' misleads people. Nobody should give up soap, clean water or vaccines because of it."
     }
    ],
-   "art": "A child playing in garden soil beside a cow shed, and another child indoors with an inhaler, with a question mark between them."
+   "art": "A child playing in garden soil beside a cow shed, and another child indoors with an inhaler, with a question mark between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -608,7 +629,7 @@
   ],
   "art": [
    "A girl of eleven in a long skirt drawing short charcoal lines on the mud wall at the back of a tiled village house in the hills of Karnataka, with forest behind.",
-   "Two doctors in tall boots holding up a white cloth in a forest of dry leaves, with small dark specks on the cloth and a grey langur watching from a branch."
+   "PERSON: Two doctors in tall boots holding up a white cloth in a forest of dry leaves, with small dark specks on the cloth and a grey langur watching from a branch. Simple scene."
   ]
  },
  "games": [
@@ -629,7 +650,11 @@
      "items": [
       {
        "f": "Common cold: runny nose and sneezing",
-       "b": "AIR. Also TOUCH, from hands and tissues. Cover coughs, wash hands, open a window."
+       "b": "AIR. Also TOUCH, from hands and tissues. Cover coughs, wash hands, open a window.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Measles: fever, red eyes, then a rash that starts on the face",
@@ -637,7 +662,11 @@
       },
       {
        "f": "Flu: fever, body ache and cough",
-       "b": "AIR. A virus causes flu, so antibiotics do nothing. Rest, drinks and fresh air help."
+       "b": "AIR. A virus causes flu, so antibiotics do nothing. Rest, drinks and fresh air help.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tuberculosis: a cough for more than two weeks, with evening fever",
@@ -669,7 +698,11 @@
       },
       {
        "f": "Chikungunya: fever and very painful joints",
-       "b": "INSECTS AND TICKS. Aedes mosquitoes carry the virus. Empty standing water every week."
+       "b": "INSECTS AND TICKS. Aedes mosquitoes carry the virus. Empty standing water every week.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kyasanur Forest disease: fever after time in a forest",
@@ -709,7 +742,11 @@
       },
       {
        "f": "Asthma: wheezing and tight breathing",
-       "b": "NO GERM. The airways react to smoke, dust or pollen. Clean air and an inhaler help."
+       "b": "NO GERM. The airways react to smoke, dust or pollen. Clean air and an inhaler help.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Anaemia: tiredness and pale skin",
@@ -895,15 +932,27 @@
       },
       {
        "f": "A grown-up's blood test shows low iron.",
-       "b": "CHANGE THE CAUSE. Eat iron-rich food, such as greens, dal, jaggery and, for some, meat or eggs."
+       "b": "CHANGE THE CAUSE. Eat iron-rich food, such as greens, dal, jaggery and, for some, meat or eggs.",
+       "img": {
+        "src": "media/cards/germs-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Children walk through a forest where ticks live.",
-       "b": "NET, COVERED SKIN, NO STANDING WATER. Long sleeves, trousers tucked into socks, and a skin check at the end of the day."
+       "b": "NET, COVERED SKIN, NO STANDING WATER. Long sleeves, trousers tucked into socks, and a skin check at the end of the day.",
+       "img": {
+        "src": "media/cards/germs-L5-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After floods, sewage leaks into a town's well.",
-       "b": "CLEAN WATER AND FOOD. Fix the pipes and clean the water. This is work for a whole town, not one family."
+       "b": "CLEAN WATER AND FOOD. Fix the pipes and clean the water. This is work for a whole town, not one family.",
+       "img": {
+        "src": "media/cards/germs-L5-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sore eyes spread through a whole class, and the children share one towel.",
@@ -1195,7 +1244,8 @@
      "think": "A doctor sees one ill person at a time. Who would be able to see the whole map?",
      "context": "This is the last step of the Two Maps Test. Here you say what the two maps showed about telling a catching illness from one that is not catching."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Maps Test: can a map show whether an illness is catching?\": squared paper, die, pencil and a red pencil or pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1354,7 +1404,8 @@
      "think": "If you could not see the dice, how would you find out that tobacco was a risk at all?",
      "context": "This is the last step of the Risk Dice Test. Here you say what the dice showed about what a risk does to a group and to one person."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Risk Dice Test: does a risk decide who falls ill?\": paper and a pencil, red pencil or pen, die. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1544,7 +1595,8 @@
      "think": "Smoke itself harms the lungs. Which non-infectious diseases does smoky air make more likely?",
      "context": "This is the last step of One Opening or Two. Here you compare how fast smoke left a closed bottle, a bottle with one opening and a bottle with two openings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Opening or Two: which bottle clears smoke fastest?\": clear 1-litre plastic bottle with its cap, agarbatti in a stand, torch or a phone torch, dark cloth or a dark book cover, scissors or a knife, clock or phone that shows seconds, ceiling fan at its slowest speed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1633,7 +1685,8 @@
      },
      "context": "This is the last step of Our Family's Illness List. Here you count the catching illnesses and find the road that came up most."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family's Illness List: which illnesses were catching?\": notebook page and a pencil, two or more grown-ups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1727,7 +1780,8 @@
      "parent": "Flu is over its incubation period in about 4 days, so day 5 is nearly safe. Chickenpox needs up to 21 days. This is why a child exposed to a disease may be kept at home for a set number of days.",
      "context": "This is the last step of the Incubation Detective. Here you use the incubation periods to say how long people must wait after meeting someone ill."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Incubation Detective: when did the germ get in?\": squared paper or a notebook page, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1819,7 +1873,8 @@
      },
      "context": "This is the last step of Our Emergency Card. Here you practise a call to 108, saying who you are, where you are, who is ill and what happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Emergency Card: who to call and what to say\": card or a sheet of paper cut, pen and a pencil, phone or a pretend phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1925,7 +1980,8 @@
      "parent": "Chart X fits flu. Chart Y fits a not-catching illness such as asthma. Chart Z fits dengue after the monsoon. The shape tells you that cases are joined, and not which road joins them.",
      "context": "This is the last step of the Clinic Register. Here you say what each chart's shape means and what a chart cannot tell you."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clinic Register: which chart shows a catching illness?\": squared paper, pencil and a ruler, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2012,7 +2068,8 @@
      },
      "context": "This is the last step of Fact or Fear. Here you read your reply aloud and choose the true and kind answer to a classmate's illness."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: an open notebook page with lines of claims and a pencil beside it, a printed sheet of facts, and a small speech bubble card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only."
   },
   {
    "id": "a6",
@@ -2126,7 +2183,8 @@
      ],
      "parent": "Do not correct how an elder washes. Wash beside them, and let your child lead. A bar of soap by the tap, not up on a shelf, is the best reminder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Twenty Seconds: wash hands the way germs hate\": bar or bottle of soap, spoon of atta or any flour, clock, clean cloth and a tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2266,7 +2324,8 @@
      "parent": "A strong report says what the chart shows and what it cannot show. Ten people from one place cannot tell you about all of India. It is a start.",
      "context": "This is the last step of Ten Grown-Ups, Three Questions. Here you draw a bar chart of your results and write a one-page report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Grown-Ups, Three Questions: which illnesses do people remember?\": notebook, pencil, ten grown-ups who are happy. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2381,7 +2440,8 @@
      },
      "context": "This is the last step of the Waiting Room challenge. Here you show your plan to a grown-up and explain where the person with the cough sits."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Waiting Room: where should eight people sit?\": paper and a pencil, squared paper, strips of tissue paper, eight coins or buttons, room at home with a door and a window on different walls, ceiling fan or table fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2481,7 +2541,8 @@
      },
      "context": "This is the last step of the Camp Plan. Here you add what happens when a child falls ill, and show the plan to a grown-up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Camp Plan: three days in a forest with thirty children\": paper and a pencil, your notes on the five roads and the shields, grown-up who has been. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

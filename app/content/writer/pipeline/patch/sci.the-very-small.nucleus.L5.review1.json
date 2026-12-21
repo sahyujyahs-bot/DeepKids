@@ -1,0 +1,256 @@
+{
+ "unit": "sci.the-very-small.nucleus.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "It would explain why two careful ways of timing the neutron disagree by about 8 or 9 seconds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Beta decay is caused by a fourth force, called the weak force. Inside a neutron, the weak force changes one quark into another kind. The neutron becomes a proton, and an electron and a very light particle called a neutrino fly out. The electron was not hiding inside. It is made at that moment. A neutron left alone outside a nucleus does this in about a quarter of an hour, on average. Inside a stable nucleus it does not, because the change would cost energy there. Now a puzzle. Physicists time the lone neutron in two ways. One counts the neutrons left in a bottle. The other counts the protons that appear from a beam. The two answers differ by about 8 or 9 seconds, and nobody knows why."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "The first reactor, built in Chicago in 1942, used blocks of graphite as its moderator. Leona Woods, a young physicist on the team, built its neutron counters."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "India has little uranium and a great deal of thorium, in the dark sands of the coasts of Kerala, Tamil Nadu and Odisha. But thorium does not split with slow neutrons. It must first absorb a neutron, and it then changes, in two beta decays, into uranium-233, which does split. In 1954 the physicist Homi Bhabha set out a plan in three stages. First, reactors burn natural uranium and make plutonium as a by-product. Second, fast reactors burn the plutonium and, with their spare neutrons, turn thorium into uranium-233. Third, reactors run on thorium and uranium-233 for centuries. Seventy years on, the first stage is working. The second took a big step on 6 April 2026, when the 500 megawatt Prototype Fast Breeder Reactor at Kalpakkam in Tamil Nadu first reached a steady chain reaction. It is still being commissioned. The third is still a plan."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "Fast reactors have proved costly and late in several of the countries that built them. Solar and wind power have become cheap far sooner than thorium has become real, in his view."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A chain reaction held at exactly one gives steady heat. In nearly pure uranium-235 or plutonium, with nothing to hold it, the chain multiplies in a millionth of a second. In August 1945 the United States dropped two such bombs on the Japanese cities of Hiroshima and Nagasaki. Well over one lakh people died, most of them not soldiers. Nine countries now hold nuclear weapons. India tested its first device at Pokhran in Rajasthan in 1974. The test was overseen by Raja Ramanna, a physicist who later headed the Bhabha Atomic Research Centre. India tested again in 1998. Scientists have taken opposite sides on this from the beginning, and so have citizens."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "A heavy star fuses hydrogen to helium, helium to carbon, and onwards up the curve of binding energy. At iron and nickel the curve tops out. Fusing them would take energy in, so the star's fires stop there. How, then, were gold and uranium made? A neutron has no charge, so a nucleus does not repel it. A nucleus can swallow neutrons one after another and then beta decay, climbing past iron step by step. This needs a flood of neutrons. In August 2017 detectors caught gravitational waves from two dead stars colliding about 13 crore light-years away. Telescopes then saw the glow of freshly made heavy elements in the wreckage."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "In the measure physicists use, the hold on each particle is about 1.1 in heavy hydrogen, 7.1 in helium-4 and 7.7 in carbon-12."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "A girl said she would finish her homework in half-lives: half now, then half of what is left after tea. Her father asked, 'When will it be done?'"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.q",
+   "value": "Why do two careful ways of timing the lone neutron disagree by about 8 or 9 seconds?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.4",
+   "value": "The neutron lifetime gap of about 8 or 9 seconds between bottle and beam methods"
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "Sumathi was quiet. Then she said, 'The sea came into our pump house. The reactor was shut down properly and safely. That part worked. The part you are speaking of did not. You should have been told first. People who live beside a thing have the first right to know.'"
+  },
+  {
+   "op": "set",
+   "path": "terms.32.meaning",
+   "value": "An element made by people in reactors from uranium, which can be used as a fuel and in weapons."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Nothing radioactive is used anywhere in this lesson. Never open a smoke detector or collect radioactive sand."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Coins and seeds are small. Keep them away from children under 5, who could swallow them. If one is swallowed, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Count the coins before you put them away."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "The marbles and the dough are small and easy to swallow. Keep them away from children under 5. If one is swallowed, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Keep the marbles in a dish so that none rolls away."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "Lead-208 has 82 protons and 126 neutrons. What is special about those two numbers?",
+    "a": 0,
+    "why": "The magic numbers 2, 8, 20, 28, 50, 82 and 126 mark full shells of protons or neutrons. Lead-208 has two of them, which helps to explain why stability ends at lead.",
+    "outcome": 2,
+    "opts": [
+     "both are magic numbers, so the particles fill complete shells and the nucleus is unusually stable",
+     "both are the same, so the nucleus has no charge",
+     "both are prime numbers, so it cannot split",
+     "they add up to 200, the limit for any nucleus"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Bismuth-209 was long called stable. In 2003 a French team caught it decaying, with a half-life about a billion times the age of the universe. What is the fairest comment?",
+    "a": 2,
+    "why": "'Stable' meant that no decay had ever been seen. A very careful experiment, counting alpha particles for a long time, finally saw one. Science changes its labels when the evidence improves.",
+    "outcome": 3,
+    "opts": [
+     "the team must have been wrong",
+     "half-lives that long are impossible",
+     "it was too slow to notice before, and a careful test caught it",
+     "bismuth is not an element"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Where did most of the helium in a party balloon come from?",
+    "a": 3,
+    "why": "An alpha particle is a helium-4 nucleus. Over crores of years, alpha particles from uranium and thorium in the rocks pick up electrons and become helium gas that is trapped underground.",
+    "outcome": 3,
+    "opts": [
+     "from the Sun's fusion, brought down by sunlight",
+     "from the air, which is mostly helium",
+     "from fusion in factories",
+     "from alpha particles that tunnelled out of uranium and thorium underground"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "In 1944 a new reactor kept shutting itself down for no clear reason. What had the team missed?",
+    "a": 0,
+    "why": "Xenon-135 is a fission fragment that absorbs neutrons strongly. Chien-Shiung Wu helped to identify it. Reactors have been designed to allow for it ever since.",
+    "outcome": 5,
+    "opts": [
+     "a fission fragment, xenon-135, that soaks up neutrons so well that it can stall the reactor",
+     "the control rods were made of the wrong metal",
+     "the moderator had turned radioactive",
+     "the fuel had run out of protons"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Counting neutrons left in a bottle and counting protons from a beam give different lifetimes for a lone neutron, by about 8 or 9 seconds. What is the fair statement?",
+    "a": 2,
+    "why": "Both methods are careful and they still disagree. One may hide a small error, or something unseen may be happening. Only more experiments can settle it.",
+    "outcome": 4,
+    "opts": [
+     "the beam method is certainly right",
+     "the bottle method is certainly right",
+     "nobody yet knows why: an unfound error, or something new",
+     "the difference proves that neutrons last for ever"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Why can most of India's reactors run on natural uranium, without costly enriching?",
+    "a": 0,
+    "why": "Slow neutrons split uranium-235 best. Heavy water slows neutrons without soaking many up, so even natural uranium, with only 7 atoms in 1,000 of uranium-235, can keep the chain going.",
+    "outcome": 5,
+    "opts": [
+     "they use heavy water, which slows neutrons well and absorbs few of them",
+     "they use graphite, which makes uranium split more",
+     "they run on thorium from the start",
+     "they use only fast neutrons"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Why do some physicists hope an island of long-lived superheavy elements exists?",
+    "a": 1,
+    "why": "The shell picture says full shells make a nucleus unusually stable. Nobody has reached that spot, and calculations disagree about where it lies.",
+    "outcome": 6,
+    "opts": [
+     "superheavy nuclei would be lighter than lead",
+     "a nucleus with about 114 protons and 184 neutrons would fill both shells, and might last much longer",
+     "nuclei with more than 100 protons never decay",
+     "tunnelling stops at that size"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "truefalse",
+    "p": "A neutron left alone outside a nucleus can last for ever.",
+    "a": false,
+    "why": "False. A lone neutron changes into a proton, an electron and a neutrino in about a quarter of an hour on average. Inside a stable nucleus it does not, because the change would cost energy there.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "truefalse",
+    "p": "Heating or squeezing a sample of uranium a great deal hardly changes its half-life.",
+    "a": true,
+    "why": "True. The half-life is fixed by the nucleus itself, so ordinary changes of heat or pressure hardly touch it. This is why decay can be used as a clock.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "This game shows why the neutrons that arrive late help a reactor: a LATE card warns you before it acts. If you played Hold the Chain in the Class 4 lesson, the new part here is the LATE cards."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Dhammapada chapter 20 and Kanada's Vaisheshika paraphrases: a reader of those texts should confirm they are fair",
+    "KAMINI being the only reactor in the world that runs on uranium-233 (the text says 'reported')",
+    "Kolar Gold Fields detectors among the first to catch atmospheric neutrinos in 1965",
+    "Binding energy figures for each particle (1.1, 7.1, 7.7, 8.8, 7.6) and the half-lives of polonium-214, uranium-238 and thorium-232 are standard table values not re-checked against a table this pass"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only, written on paper and not tried. The main investigation is done with coins, bottle caps or large seeds laid flat in tight six-sided clusters of 7 and 19, and with dots drawn on paper for 37 and 61. About half the pieces, rounded down, are marked as protons with a bindi or a pencil dot. The child counts touching pairs, then proton pairs, and works out the score for each piece as touching pairs minus one-fifth of the proton pairs, divided by the number of pieces. The one-fifth is a made-up number for the model and the lesson must say so. The model is flat and counts every proton pair equally, while the real electric push weakens with distance. No radioactive source, smoke detector or radiation meter is used anywhere. Coins and seeds are a choking danger for children under five. Review 1 and fact check 1, 13 Dec 2026: 10 verify items checked. Fine: touching pairs 12, 42, 90, 156 and proton pairs 3, 36, 153, 435 (checked by program), delayed neutrons about 0.65 per cent, the 2004 shutdown at Madras Atomic Power Station, the Lasalgaon irradiation plant (KRUSHAK), the Chennai proton centre opened January 2019, Kaiga, Narora, Rawatbhata and Kakrapar in operation. Corrected: the fast breeder at Kalpakkam first reached criticality on 6 April 2026 and is still being commissioned; the neutron-lifetime gap is now 'about 8 or 9 seconds'; Ramanna's birthplace removed (the test was overseen by him); 'only woman on the team' removed. Game note: the Class 4 unit has a similar reactor game (Hold the Chain), so the new part here is the LATE cards."
+  }
+ ]
+}

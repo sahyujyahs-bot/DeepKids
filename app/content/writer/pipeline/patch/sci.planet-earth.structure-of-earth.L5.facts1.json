@@ -1,0 +1,40 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.caption",
+   "value": "2. Roll each lot into a thin sheet about 3 millimetres thick. Stack the three with dry flour between them. Cut the stack into 6 strips, each 30 centimetres long and 3 centimetres wide. Three sheets with flour between make a strip about 1 centimetre thick."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Roll each lot into a thin sheet, about 3 millimetres thick and 18 centimetres wide. Stack the three sheets with dry flour between them. Cut 6 strips, each 30 centimetres long and 3 centimetres wide. Three sheets with flour between make a strip about 1 centimetre (10 millimetres) thick. Lay them side by side."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres, thinner than the roughly 9 millimetres (8.6 worked out) of an even spread. Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Fill in the table. Compare your thickness with what an even spread would give: 12 millimetres for the pushed strip and about 9 for the pulled strip. Ask your child to write what they thought, what they saw and why."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad 6.1.4, Purananuru 192 and Dhammapada 277: numbers match standard references but the paraphrases need a reader of the text.",
+    "The dough ridge and neck depths: a parent must try the Squeeze and Stretch Test once (even-spread figures recomputed by program: 10 mm strip pushed to 25 cm gives 12 mm, pulled to 35 cm gives 8.6 mm, shown as about 9)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 7 confirmed, 1 corrected, 0 softened, 2 left. Confirmed by standard references: Atlantic ridge about 16,000 km, last reversal about 780,000 years ago, Barren Island, Talchir ice scratches, Reunion hotspot and Chagos-Laccadive ridge, Bird 2003, Kattenhorn and Prockter 2014, purple frog (Biju and Bossuyt 2003) and Seychelles, Kohinoor 'said to be', India's tsunami centre. Corrected: the Squeeze and Stretch numbers 12 and 9 mm were right for a 10 mm strip but the text now says three 3 mm sheets with flour make about 1 cm and that 9 is 8.6 rounded; no drawing number changed."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

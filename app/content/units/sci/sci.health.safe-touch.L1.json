@@ -42,7 +42,8 @@
     }
    ],
    "art": "A child drawing a chalk outline around themselves on the floor, smiling.",
-   "context": "This card gives the first body rule: my body belongs to me."
+   "context": "This card gives the first body rule: my body belongs to me.",
+   "tier": "req"
   },
   {
    "concept": "Your skin feels every touch with tiny sensors",
@@ -57,7 +58,8 @@
    "one_view": "That skin holds touch sensors, and that fingertips have more than the back, has been measured many times and is agreed.",
    "art": "A zoomed-in drawing of skin with small dots for sensors, crowded on a fingertip and far apart on a back.",
    "context": "This card says how the body feels a touch at all, before we sort touches into safe and unsafe.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A safe touch is good for the body",
@@ -80,7 +82,8 @@
     }
    ],
    "art": "A father holding a tiny baby skin to skin against his chest, both wrapped in one cloth.",
-   "context": "This card says what a safe touch, or good touch, is and why bodies need it."
+   "context": "This card says what a safe touch, or good touch, is and why bodies need it.",
+   "tier": "opt"
   },
   {
    "concept": "Even a safe touch needs your yes",
@@ -103,7 +106,8 @@
     }
    ],
    "art": "A child offering a fist bump to a grandfather who has opened his arms for a hug, both smiling.",
-   "context": "This card adds that a touch can be stopped at any time, even a friendly one."
+   "context": "This card adds that a touch can be stopped at any time, even a friendly one.",
+   "tier": "req"
   },
   {
    "concept": "Private parts have real names",
@@ -125,7 +129,11 @@
     }
    ],
    "art": "A plain outline of a child in a vest and shorts, with the covered areas shaded and the mouth marked with a small star.",
-   "context": "This card names the private parts, because we cannot make a rule about parts that have no names."
+   "context": "This card names the private parts, because we cannot make a rule about parts that have no names.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "The rule for private parts",
@@ -140,7 +148,8 @@
    "one_view": "People who work to keep children safe, and the law in India, agree on this rule. The different views are about how to teach it, and they come in other cards.",
    "art": "A doctor with a stethoscope kneeling by a child, with the child's mother sitting beside them holding the child's hand.",
    "context": "This card gives the one clear rule about private parts, and the clean-and-healthy reason that is never hidden.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "An unsafe touch: three signs",
@@ -163,7 +172,8 @@
     }
    ],
    "art": "Three small pictures in a row: a pinch on an arm, a hand reaching towards the shaded area of a child outline, and a finger held to lips in a 'shh'.",
-   "context": "This card says what an unsafe touch, or bad touch, is, with three signs a child can check."
+   "context": "This card says what an unsafe touch, or bad touch, is, with three signs a child can check.",
+   "tier": "req"
   },
   {
    "concept": "Your body gives you warning feelings",
@@ -186,7 +196,8 @@
     }
    ],
    "art": "A child's body outline with small marks at the heart, tummy, palms and knees showing where warning feelings are felt.",
-   "context": "This card names the body's own alarm, which helps a child notice an unsafe touch."
+   "context": "This card names the body's own alarm, which helps a child notice an unsafe touch.",
+   "tier": "opt"
   },
   {
    "concept": "A feeling alone cannot sort every touch",
@@ -208,7 +219,12 @@
     }
    ],
    "art": "Two pictures side by side: a nurse giving an injection with a parent holding the child, and a hand offering a chocolate with a question mark above it.",
-   "context": "This card pushes against the idea that a bad touch always feels bad, and gives a surer test."
+   "context": "This card pushes against the idea that a bad touch always feels bad, and gives a surer test.",
+   "tier": "opt",
+   "quiz": [
+    2,
+    4
+   ]
   },
   {
    "concept": "No, Go, Tell",
@@ -223,7 +239,8 @@
    "one_view": "Body-safety programmes across the world teach these same three steps. The next card says what happens when a child cannot do the first two.",
    "art": "Three small pictures: a child with a hand out like a stop sign, the child walking towards a group of people, and the child talking to a grown-up who is kneeling to listen.",
    "context": "This card gives the three actions: say no, go away, tell.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Sometimes the body freezes, and a freeze is not a yes",
@@ -245,7 +262,8 @@
     }
    ],
    "art": "A rabbit sitting very still in grass with the shadow of a bird passing over, beside a child standing still with wide eyes.",
-   "context": "This card says why a child may not be able to say no, and that this is never a yes."
+   "context": "This card says why a child may not be able to say no, and that this is never a yes.",
+   "tier": "rec"
   },
   {
    "concept": "A surprise is told soon. An unsafe secret is never kept",
@@ -260,7 +278,8 @@
    "one_view": "People who study how children are harmed agree that the demand for secrecy is one of the surest signs. A family rule of 'we have surprises, we do not have secrets' takes that power away.",
    "art": "A wrapped present with a ribbon on one side, and on the other side a closed box with a worried face drawn on it.",
    "context": "This card says which secrets are never kept, and why someone asks for one.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Trusted grown-ups: five on your hand",
@@ -282,7 +301,8 @@
     }
    ],
    "art": "An open child's hand with a tiny face drawn above each fingertip, and '1098' written on the palm.",
-   "context": "This card says whom to tell, and that a child keeps telling until someone helps."
+   "context": "This card says whom to tell, and that a child keeps telling until someone helps.",
+   "tier": "req"
   },
   {
    "concept": "An unsafe touch can come from someone you know",
@@ -304,7 +324,8 @@
     }
    ],
    "art": "A child holding a card with the three signs drawn on it, with many different people standing around, none marked as good or bad.",
-   "context": "This card pushes against the idea that only strangers are a danger, and says the rule is about the touch."
+   "context": "This card pushes against the idea that only strangers are a danger, and says the rule is about the touch.",
+   "tier": "opt"
   },
   {
    "concept": "It is never the child's fault",
@@ -318,7 +339,8 @@
    "one_view": "The law, doctors and everyone who works with children agree on this. No honest view puts the blame on a child.",
    "art": "A grown-up kneeling to a child's height with open hands, saying 'I believe you' in a speech bubble.",
    "context": "This card says where the blame lies, so that no child carries it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Other people's bodies belong to them",
@@ -341,7 +363,11 @@
     }
    ],
    "art": "Two children facing each other, one with arms half open asking, the other holding up a hand and smiling.",
-   "context": "This card turns the rule around: I also ask, and I also stop."
+   "context": "This card turns the rule around: I also ask, and I also stop.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Other animals and plants say yes and no to touch",
@@ -364,7 +390,8 @@
     }
    ],
    "art": "A dog in a play bow, a cat walking away with tail flicking, and a touch-me-not plant with half the leaves folded.",
-   "context": "This card looks beyond people: other beings also have a say about touch."
+   "context": "This card looks beyond people: other beings also have a say about touch.",
+   "tier": "opt"
   },
   {
    "concept": "People greet and show love in many ways",
@@ -378,7 +405,8 @@
    "one_view": "That greeting customs differ across the world is plain to see. Nobody claims one custom is correct for all.",
    "art": "Four pairs of people greeting: joined palms, touching an elder's feet, a handshake and a hongi.",
    "context": "This card shows that touch customs differ, while the safety rule does not.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "What does 'mine' mean, when we say 'my body'?",
@@ -408,7 +436,8 @@
     }
    ],
    "art": "A child looking at their own open hands with a thought bubble holding a small chariot, a question mark and a mirror.",
-   "context": "This card asks what 'my' means in 'my body', and says where science and philosophy have no final answer."
+   "context": "This card asks what 'my' means in 'my body', and says where science and philosophy have no final answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -965,7 +994,8 @@
      "parent": "The test tells us how well each place sorts out two touches. It cannot say which place feels the strongest or most painful, and it cannot say how a different person would feel. Scientists use this test with finer tools and find about 3 millimetres on a fingertip and about 4 centimetres on the back. With pencils you will find a bigger gap on the fingertip. If anything in the test felt odd or unpleasant, the child can say so, and a trusted grown-up listens.",
      "think": "If your fingertips have the most sensors, which jobs do they do that your back never does?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two pencils with rounded points held together side by side, a 30 centimetre ruler, a sheet of paper with a pencil, a clean cloth scarf."
   }
  ],
  "activities": [
@@ -1064,7 +1094,8 @@
      "parent": "A child sometimes tells once, is not believed, and stops. This step teaches the child to go on to the next finger. Say it aloud once more, with feeling.",
      "think": "Which of your five do you think would believe you right away?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My helping hand: five grown-ups I can tell\": sheet of paper, pencil and some crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1169,7 +1200,8 @@
      "parent": "This step links to the freeze card. A frozen or quiet child has not said yes. Accept any way the child finds to tell you.",
      "think": "What could you do if your words got stuck?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a soft toy standing upright, a crayon, a spoon, and a speech bubble reading NO, GO, TELL on a card."
   },
   {
    "id": "a3",
@@ -1252,7 +1284,8 @@
      "parent": "Say clearly that telling about an unsafe secret never gets the child into trouble.",
      "think": "Why might someone ask a child to keep a secret like that?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two bowls labelled Surprise and Unsafe secret, with eight small things in a row beside them."
   },
   {
    "id": "a4",
@@ -1353,7 +1386,8 @@
      "parent": "Give the child a polite sentence: 'No thank you, I will say namaste.' Support them if a relative is hurt.",
      "think": "What greeting would you like to give your teacher tomorrow?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a soft toy standing facing a drawn thumb up and a drawn thumb down on two cards."
   },
   {
    "id": "a5",
@@ -1427,7 +1461,8 @@
      "parent": "Ask first: 'May I touch the back of your hand?' Fingertips have many sensors and the back of the hand has fewer. If the child did not like any touch, they can say so to you or to another trusted grown-up from the helping hand.",
      "think": "Why do you think a fingertip is so much better at feeling?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a cloth bag opened on a table, six small things from the house laid out on a plate nearby: a spoon, a button, a leaf, a sponge, a cotton ball and a pebble."
   },
   {
    "id": "a6",
@@ -1510,7 +1545,8 @@
      "parent": "This links to the big question about animals and plants. There is no single answer. We watch, we listen, and when we are not sure we stop.",
      "think": "If a touch-me-not folds when touched, does she mind being touched?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Reading a yes and a no: an animal or a plant, if you have one nearby\": pet, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1628,7 +1664,8 @@
      "parent": "Practise it once a few weeks later, so that the child remembers. Do the practice calmly, as a game. Never use the code word for anything else.",
      "think": "Who else should know our family code word?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our family help plan: a code word, a poster and a number\": large sheet of paper or the back of a calendar, crayons or colour pencils, sticky tape or a magnet, small slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1739,7 +1776,8 @@
     "A drawing or a note in a notebook that the grown-up checks every evening.",
     "A coloured thread tied to a school bag that the teacher knows means 'I need to talk'."
    ],
-   "your_turn": "Design your own sign. Test it with two different trusted grown-ups. What would you change?"
+   "your_turn": "Design your own sign. Test it with two different trusted grown-ups. What would you change?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with a drawn big help sign, crayons, a roll of sticky tape and a small toy."
   }
  ],
  "games": [
@@ -1771,9 +1809,27 @@
      "kind": "mats",
      "title": "3 colour mats to colour by hand",
      "items": [
-      "Green mat: a safe touch. I like it, it does not hurt me, and nothing is hidden.",
-      "Amber mat: I am not sure, or I do not want it. I can say no thank you, and tell a trusted grown-up if it goes on.",
-      "Red mat: an unsafe touch. I say No, I Go to other people, and I Tell a trusted grown-up."
+      {
+       "f": "Green mat: a safe touch. I like it, it does not hurt me, and nothing is hidden.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Amber mat: I am not sure, or I do not want it. I can say no thank you, and tell a trusted grown-up if it goes on.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Red mat: an unsafe touch. I say No, I Go to other people, and I Tell a trusted grown-up.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
@@ -1782,43 +1838,83 @@
      "items": [
       {
        "f": "Amma gives you a hug and you like it.",
-       "b": "Green. A safe touch you are happy to have, and nothing is hidden."
+       "b": "Green. A safe touch you are happy to have, and nothing is hidden.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your teacher gives you a high five for a good answer.",
-       "b": "Green. A safe touch, and everyone can see it."
+       "b": "Green. A safe touch, and everyone can see it.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up holds your hand to cross a busy road.",
-       "b": "Green. A safe touch that keeps you safe."
+       "b": "Green. A safe touch that keeps you safe.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The doctor looks in your ear. Your parent is in the room, and the doctor tells you what she is doing.",
-       "b": "Green. The doctor and your parent know, and the doctor says why."
+       "b": "Green. The doctor and your parent know, and the doctor says why.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You have an injection at the clinic. It stings. Your parent is holding your hand.",
-       "b": "Green. It hurts a little, but everyone knows, it keeps you well, and nothing is hidden."
+       "b": "Green. It hurts a little, but everyone knows, it keeps you well, and nothing is hidden.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aunt wants to pinch your cheek, and you do not like it.",
-       "b": "Amber. You can say, 'No thank you, I will say namaste.' If she goes on, tell a trusted grown-up."
+       "b": "Amber. You can say, 'No thank you, I will say namaste.' If she goes on, tell a trusted grown-up.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A relative wants a kiss, but you are not in the mood today.",
-       "b": "Amber. You may say no thank you and offer a wave. You are allowed to choose."
+       "b": "Amber. You may say no thank you and offer a wave. You are allowed to choose.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A friend keeps tickling you after you say, 'Stop.'",
-       "b": "Amber. Say 'Stop' in a big voice. If the friend does not stop, tell a trusted grown-up."
+       "b": "Amber. Say 'Stop' in a big voice. If the friend does not stop, tell a trusted grown-up.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone you do not know well says, 'Come and sit on my lap.'",
-       "b": "Amber. You do not have to. Go to your grown-up and tell them."
+       "b": "Amber. You do not have to. Go to your grown-up and tell them.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A person gives you a gift and says, 'Give me a hug to say thank you.'",
-       "b": "Amber. You can say thank you in your own way. You do not have to hug."
+       "b": "Amber. You can say thank you in your own way. You do not have to hug.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A person says, 'Let me look at your private parts.'",
@@ -1830,11 +1926,19 @@
       },
       {
        "f": "A person says, 'Do not tell your mother. I will give you a sweet.'",
-       "b": "Red. A person who asks you to hide something is giving you an unsafe secret. Tell a trusted grown-up."
+       "b": "Red. A person who asks you to hide something is giving you an unsafe secret. Tell a trusted grown-up.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone hits you hard on purpose.",
-       "b": "Red. A touch that hurts you on purpose is unsafe. Say No. Go. Tell."
+       "b": "Red. A touch that hurts you on purpose is unsafe. Say No. Go. Tell.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An older person asks you to touch them under their clothes.",
@@ -1842,15 +1946,27 @@
       },
       {
        "f": "A person you know well says, 'This is our special game. Do not tell.'",
-       "b": "Red. A secret about touch is never kept, even from someone you know. Tell a trusted grown-up."
+       "b": "Red. A secret about touch is never kept, even from someone you know. Tell a trusted grown-up.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone says, 'If you tell, you will get into trouble.'",
-       "b": "Red. An unsafe secret is never kept. You will not get into trouble. Tell a trusted grown-up."
+       "b": "Red. An unsafe secret is never kept. You will not get into trouble. Tell a trusted grown-up.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A person says, 'You cannot tell anyone. Nobody will believe you.'",
-       "b": "Red. Keep telling until someone helps. A trusted grown-up will believe you."
+       "b": "Red. Keep telling until someone helps. A trusted grown-up will believe you.",
+       "img": {
+        "src": "media/cards/safe-touch-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -2351,7 +2467,8 @@
    ],
    "a": 1,
    "why": "A safe touch is not about whether it hurts. It is about who knows, why it happens and that nothing is hidden.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -2375,7 +2492,8 @@
    ],
    "a": 2,
    "why": "Some unsafe touches do not hurt. So we check the three signs and not only the feeling. A secret about touch is never kept.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -2387,7 +2505,8 @@
    ],
    "a": 2,
    "why": "Real names help a child tell a grown-up exactly what they mean, and help a doctor understand. We cannot make a rule about parts that have no names.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2483,7 +2602,8 @@
    ],
    "a": 2,
    "why": "Other people's bodies belong to them, so we stop when they say no. The body rules work in both directions.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 16
   }
  ],
  "spotted": [

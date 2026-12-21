@@ -47,7 +47,8 @@
     }
    ],
    "art": "Four small pictures in a row: a plate of idlis beside a running child, a gas cylinder beside a stove, a diesel pump beside a bus, and the Sun above a neem tree.",
-   "context": "This card says what an energy source is, and admits that science cannot yet say what energy itself is."
+   "context": "This card says what an energy source is, and admits that science cannot yet say what energy itself is.",
+   "tier": "req"
   },
   {
    "concept": "A fuel is a store of energy that we burn",
@@ -63,7 +64,8 @@
    "perspectives": [],
    "one_view": "What a fuel is and what burning does to it are agreed by everyone who has measured them.",
    "art": "A candle drawn three times, tall, half and a stub, with wavy lines of warmth spreading away from the flame.",
-   "context": "This card explains the word fuel, which the next cards use many times."
+   "context": "This card explains the word fuel, which the next cards use many times.",
+   "tier": "req"
   },
   {
    "concept": "A renewable source comes back about as fast as we use it",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "This is the meaning of the word that scientists, governments and school boards share. The next cards show where the simple meaning gets harder.",
    "art": "A calendar page with a sunrise, a filling river, a growing bamboo shoot and a turning wind turbine, each with a small arrow curving back to its start.",
-   "context": "This card gives the plain meaning of renewable: the source comes back in a time people can wait for."
+   "context": "This card gives the plain meaning of renewable: the source comes back in a time people can wait for.",
+   "tier": "req"
   },
   {
    "concept": "A non-renewable source takes millions of years to form",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "The ages of coal and oil are measured from the rocks around them, and geologists agree on them.",
    "art": "A long timeline with a tiny slice at the right end labelled 'people burning coal' and a huge stretch on the left labelled 'coal forming'.",
-   "context": "This card gives the plain meaning of non-renewable and the numbers behind it."
+   "context": "This card gives the plain meaning of non-renewable and the numbers behind it.",
+   "tier": "req"
   },
   {
    "concept": "Coal, oil and gas are the remains of ancient living beings",
@@ -118,7 +122,8 @@
     }
    ],
    "art": "Three layers stacked like a sandwich: a green swamp forest on top, the same plants buried under mud in the middle, and a black coal seam with a leaf print at the bottom.",
-   "context": "This card explains what a fossil fuel is and where coal, oil and gas really came from."
+   "context": "This card explains what a fossil fuel is and where coal, oil and gas really came from.",
+   "tier": "rec"
   },
   {
    "concept": "Renewable is about speed: a forest can run out too",
@@ -144,8 +149,9 @@
      "explanation": "Rules given by Guru Jambheshwar in 1485 CE forbid cutting green trees. People collect only dead wood. By such rules a dry land has kept its khejri trees for more than 500 years."
     }
    ],
-   "art": "Two pictures of the same hillside: in one, a few stumps among many trees with saplings growing, and in the other, many stumps and no saplings.",
-   "context": "This card pushes against the two-box idea: whether a source lasts depends on how fast we take."
+   "art": "Two pictures of the same hillside. In the left one, a few stumps among many standing trees, with saplings growing. In the right one, many stumps and no saplings at all. Labels: slower, faster.",
+   "context": "This card pushes against the two-box idea: whether a source lasts depends on how fast we take.",
+   "tier": "req"
   },
   {
    "concept": "Nearly all our energy is sunlight, fresh or stored",
@@ -172,7 +178,8 @@
     }
    ],
    "art": "The Sun at the centre with arrows going out to a rice plant, a windy sea, a rain cloud over hills and a buried coal seam, and three small boxes to one side for a hot spring, the Moon over a tide and a star.",
-   "context": "This card traces each source back to where its energy first came from."
+   "context": "This card traces each source back to where its energy first came from.",
+   "tier": "req"
   },
   {
    "concept": "How much sunlight reaches us: about 1,000 watts on each square metre",
@@ -187,7 +194,8 @@
    "perspectives": [],
    "one_view": "These amounts are measured by instruments on the ground and on satellites, and scientists agree on them.",
    "art": "A one-metre square chalked on a terrace in bright sun, with 100 small bulbs drawn inside the square.",
-   "context": "This card puts a number on sunlight, so you can see how much there is to catch."
+   "context": "This card puts a number on sunlight, so you can see how much there is to catch.",
+   "tier": "opt"
   },
   {
    "concept": "Electricity is counted in units: one unit is 1,000 watt-hours",
@@ -202,7 +210,11 @@
    "perspectives": [],
    "one_view": "A unit is an agreed way to count, so that a bill means the same thing in every home. Its other name is the kilowatt-hour, and electricity bills around the world use it.",
    "art": "A home electricity meter with a small iron on one side and a clock at one hour on the other.",
-   "context": "This card gives the unit that the bill uses, so that the later numbers about India and about saving make sense."
+   "context": "This card gives the unit that the bill uses, so that the later numbers about India and about saving make sense.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Two ways to catch sunlight: as heat and as electricity",
@@ -230,7 +242,8 @@
     }
    ],
    "art": "A cardboard solar cooker with a black pot inside on the left, and a solar panel on a roof with a wire going to a bulb on the right.",
-   "context": "This card shows the two ways people catch sunlight, and who worked them out."
+   "context": "This card shows the two ways people catch sunlight, and who worked them out.",
+   "tier": "rec"
   },
   {
    "concept": "Wind and falling water turn machines that make electricity",
@@ -246,7 +259,11 @@
    "perspectives": [],
    "one_view": "How turbines and generators work is engineering that has been built and measured for more than a hundred years. The arguments about dams and wind farms come in a later card.",
    "art": "A cut-away drawing of a dam with water falling through a pipe onto a turbine wheel, beside a wind turbine with a small generator box behind its blades.",
-   "context": "This card explains how wind and water become electricity, and shows that the idea is old."
+   "context": "This card explains how wind and water become electricity, and shows that the idea is old.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Biomass and biogas: energy from beings that lived recently",
@@ -268,8 +285,9 @@
      "explanation": "Smoke from wood and dung fires inside a home harms the lungs of whoever cooks, and of small children nearby. Renewable is not the same as healthy."
     }
    ],
-   "art": "A dome-shaped gobar gas tank beside a cowshed, with a pipe running to a kitchen stove showing a blue flame.",
-   "context": "This card covers fuels from recently living beings, and shows that microbes do the work in a gobar gas tank."
+   "art": "A dome-shaped gobar gas tank beside a cowshed. A pipe runs from the dome to a kitchen stove showing a blue flame. A cow stands at the shed door and dung cakes dry on the wall.",
+   "context": "This card covers fuels from recently living beings, and shows that microbes do the work in a gobar gas tank.",
+   "tier": "opt"
   },
   {
    "concept": "Burning fossil fuels adds carbon dioxide to the air, and that warms the Earth",
@@ -296,7 +314,8 @@
     }
    ],
    "art": "A cut-away of the Earth's air with yellow arrows of sunlight coming down and red arrows of heat going up, some of them turned back by small dots labelled carbon dioxide.",
-   "context": "This card explains the main reason people want to burn less coal, oil and gas."
+   "context": "This card explains the main reason people want to burn less coal, oil and gas.",
+   "tier": "req"
   },
   {
    "concept": "Renewable does not mean harmless",
@@ -322,8 +341,9 @@
      "explanation": "Clean energy and wild beings can both be served. Wires can be buried or marked where rare birds fly, and parks can be built on land that is already damaged."
     }
    ],
-   "art": "A dam with a bright town below it on one side and, on the other side, the tops of trees and a hut roof showing above the water of the reservoir.",
-   "context": "This card looks at who pays for renewable energy, so that the word 'clean' is not taken to mean 'free of harm'."
+   "art": "A dam seen from the side. On the left a bright town lies below it. On the right, behind the dam, the reservoir water covers the land, with only treetops and a hut roof showing above the water.",
+   "context": "This card looks at who pays for renewable energy, so that the word 'clean' is not taken to mean 'free of harm'.",
+   "tier": "rec"
   },
   {
    "concept": "Nuclear energy: non-renewable, but it adds almost no carbon dioxide",
@@ -346,7 +366,8 @@
     }
    ],
    "art": "A simple diagram of a nuclear power station: a fuel rod heating water, steam turning a turbine, and a sealed cask labelled 'used fuel' standing apart.",
-   "context": "This card places nuclear energy, which fits neither box neatly, and gives both sides of the argument about it."
+   "context": "This card places nuclear energy, which fits neither box neatly, and gives both sides of the argument about it.",
+   "tier": "opt"
   },
   {
    "concept": "When will coal and oil run out? Nobody can give a date",
@@ -372,7 +393,8 @@
     }
    ],
    "art": "A graph shaped like a hill labelled 'oil pumped each year', with a second, later hump drawn in dotted line and a question mark above it.",
-   "context": "This card shows why 'running out' is harder to pin down than it sounds, and what scientists disagree about."
+   "context": "This card shows why 'running out' is harder to pin down than it sounds, and what scientists disagree about.",
+   "tier": "opt"
   },
   {
    "concept": "Where India's electricity comes from today",
@@ -388,7 +410,8 @@
    "perspectives": [],
    "one_view": "These shares are counted every year by India's Central Electricity Authority. The numbers change each year, so check the latest ones.",
    "art": "A row of ten bulbs, seven coloured grey for coal and three coloured blue, yellow and green for water, Sun and wind.",
-   "context": "This card gives the picture for India, so the lesson is about your own switchboard and not a faraway country."
+   "context": "This card gives the picture for India, so the lesson is about your own switchboard and not a faraway country.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun sets and the wind drops, so energy must be stored",
@@ -404,7 +427,11 @@
    "perspectives": [],
    "one_view": "That sunlight and wind vary, and that electricity must be made at the moment it is used unless it is stored, are plain facts of engineering. How to store it best is an open problem, listed among the open questions.",
    "art": "Two lakes on a hillside joined by a pipe, with a sun and an arrow going up on the left half and a moon and an arrow going down on the right half.",
-   "context": "This card explains the main difficulty with Sun and wind, and how people get round it."
+   "context": "This card explains the main difficulty with Sun and wind, and how people get round it.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Using less is the quickest way to make a source last",
@@ -428,7 +455,8 @@
     }
    ],
    "art": "One old glass bulb on the left and six LED bulbs on the right, joined by an equals sign, with '60 watts' under each side.",
-   "context": "This card shows what a family can do today, and one honest reason why saving does not always lower the total."
+   "context": "This card shows what a family can do today, and one honest reason why saving does not always lower the total.",
+   "tier": "rec"
   },
   {
    "concept": "Who used the old sunlight, and who should stop first?",
@@ -454,7 +482,8 @@
     }
    ],
    "art": "Three bars of different heights labelled India, world average and United States, each with a small figure of one person standing on top.",
-   "context": "This card raises the fairness question that sits behind every argument about fossil fuels."
+   "context": "This card raises the fairness question that sits behind every argument about fossil fuels.",
+   "tier": "opt"
   },
   {
    "concept": "Old teachings on taking from the Earth: take what can grow back",
@@ -480,7 +509,8 @@
     }
    ],
    "art": "A small dense grove of old trees with a stone at its edge, surrounded by open fields, and a hand planting a sapling at the border.",
-   "context": "This card shows that taking only what grows back is an old idea in India and elsewhere, and sets a newer view beside it."
+   "context": "This card shows that taking only what grows back is an old idea in India and elsewhere, and sets a newer view beside it.",
+   "tier": "opt"
   },
   {
    "concept": "Even the Sun will end: renewable means renewable for us",
@@ -494,7 +524,8 @@
    "perspectives": [],
    "one_view": "Astronomers work out the Sun's age in two ways: from its light, and from the ages of old meteorites. The two ways give almost the same answer, within a few parts in every hundred.",
    "art": "A long ribbon timeline with the Sun drawn small at the start, large and steady in the middle with a 'you are here' pin, and swollen and red at the far end.",
-   "context": "This card stretches the clock to show that 'renewable' depends on whose lifetime we measure by."
+   "context": "This card stretches the clock to show that 'renewable' depends on whose lifetime we measure by.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -643,8 +674,8 @@
   ],
   "art": [
    "A small house in Thoothukudi at dusk with a kerosene lantern on the step, a girl with a notebook, a small boy, a woman in work overalls and a man in a lorry driver's shirt.",
-   "An ancient swamp of tall, strange plants under a bright Sun, drawn inside the outline of a lump of coal.",
-   "A grandmother on a cot, and behind her a memory picture of white salt heaps beside flat pans of sea water.",
+   "An ancient swamp of tall, strange plants under a bright Sun, drawn inside the outline of a lump of coal. The coal outline is black and shiny. Notebook style.",
+   "A memory picture inside a round cloud: white salt heaps beside flat pans of sea water. In front of the cloud, a cot stands empty with a folded blanket. Warm colours, no people.",
    "A girl staring at a glowing bulb, with a faint wind turbine reflected on one side of the glass and a faint coal heap on the other."
   ]
  },
@@ -774,7 +805,7 @@
    "term": "Renewable",
    "meaning": "A kind of energy source that nature fills up again soon, in days, seasons or a few years.",
    "example": "The monsoon fills the river again every year, so water for a small dam is renewable.",
-   "art": "A river low in April and full in July, drawn side by side."
+   "art": "Two river scenes side by side: on the left a river low in April, mostly dry, with cracked mud banks. On the right the same river full to its banks in July. Same bridge in both. Labels: April, July."
   },
   {
    "term": "Non-renewable",
@@ -828,7 +859,7 @@
    "term": "Swamp",
    "meaning": "Wet land where water stays all year and plants grow thickly.",
    "example": "Coal began in warm swamps where tall plants fell into the water and were buried.",
-   "art": "A warm swamp with tall plants and a fallen trunk in dark water."
+   "art": "A warm swamp with tall strange plants rising from dark still water. A fallen trunk lies half under the water in the foreground. Mist and green light, no animals. Label: swamp."
   },
   {
    "term": "Pressure",
@@ -840,7 +871,7 @@
    "term": "Reserve",
    "meaning": "The amount of a fuel that people have found and can dig up at a price worth paying.",
    "example": "A coal reserve is always smaller than the coal in the ground, because some is too deep or too costly to reach.",
-   "art": "A cutaway of the ground with a small part of the coal outlined as the reserve."
+   "art": "A cutaway of the ground showing layers, with a black seam of coal in it. A small part of the seam is outlined with a bright line and tagged reserve. The rest of the coal is shaded dim."
   },
   {
    "term": "Peat",
@@ -870,7 +901,7 @@
    "term": "Unit of electricity",
    "meaning": "The amount of electricity that an electricity bill counts. One unit is 1,000 watt-hours.",
    "example": "A 1,000 watt iron that runs for one hour uses one unit.",
-   "art": "An electricity meter with a small iron beside it and a clock at one hour."
+   "art": "An electricity meter on a wall showing a number dial, with a small clothes iron placed next to it. Beside them a round clock with its hands at one hour. Plain background. Label: unit."
   },
   {
    "term": "Solar cooker",
@@ -954,7 +985,7 @@
    "term": "Carbon dioxide",
    "meaning": "A gas with no colour and no smell. It is given off when anything containing carbon burns, and it holds back heat in the air.",
    "example": "Burning one litre of petrol puts about 2.3 kilograms of carbon dioxide into the air.",
-   "art": "A scooter with grey puffs rising and an arrow marked heat held back."
+   "art": "A scooter in side view with grey puffs rising from its exhaust. Above the puffs an arrow turns back down towards the Earth, labelled heat held back. Notebook style."
   },
   {
    "term": "Methane",
@@ -990,13 +1021,13 @@
    "term": "Thorium",
    "meaning": "A heavy metal found in beach sands of Kerala, Tamil Nadu and Odisha. India plans to use it as nuclear fuel one day.",
    "example": "The dark sand on some Kerala beaches holds thorium.",
-   "art": "A beach with dark streaks of sand in the waves."
+   "art": "A beach with a wave rolling in and dark streaks of heavy sand lying along the wet shore. Coconut palms on the dune behind. Bright day. Label: thorium sand."
   },
   {
    "term": "Power station",
    "meaning": "A place where energy from a fuel, falling water, wind or sunlight is turned into electricity.",
    "example": "The power station at Thoothukudi burns coal brought by ship.",
-   "art": "A power station with tall chimneys beside a harbour."
+   "art": "A coal power station with tall chimneys sending up smoke, standing beside a harbour. A cargo ship is moored at the quay. Label: power station."
   },
   {
    "term": "Electricity",
@@ -1008,13 +1039,13 @@
    "term": "Store of energy",
    "meaning": "Anything that keeps energy until we need it.",
    "example": "A charged battery, a tank of water high on a hill and a heap of coal are all stores of energy.",
-   "art": "A battery, a hill tank and a coal heap, each with a label."
+   "art": "Three stores of energy side by side: a charged battery, a water tank on a hill, and a heap of coal. Each has a short label. Notebook style, plain background."
   },
   {
    "term": "Battery",
    "meaning": "A store that keeps energy in chemicals and gives it out as electricity.",
    "example": "A home inverter battery keeps the lights on during a power cut.",
-   "art": "An inverter with a battery beside a home bulb."
+   "art": "A home inverter with a battery standing beside it on the floor. A wire runs from the inverter to a glowing bulb on the wall of the room. Simple notebook style. Label: inverter."
   },
   {
    "term": "Pumped storage",
@@ -1038,7 +1069,7 @@
    "term": "Sacred grove",
    "meaning": "A patch of forest that a community protects, where nobody cuts or hunts.",
    "example": "Kavu in Kerala and devarakadu in Karnataka are sacred groves.",
-   "art": "A small forest patch with old trees and a stone at the centre."
+   "art": "A small forest patch of old tall trees with a plain stone shrine set at its centre. The patch is green and protected, with grassland all round it. Label: sacred grove."
   },
   {
    "term": "Tonne",
@@ -1221,7 +1252,8 @@
      ],
      "think": "If nature gives back a different amount every year, how would a village know how much it is safe to take?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The two bowls test: which store lasts?\": 2 steel bowls of the same size, 100 dried beans such as rajma, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1346,7 +1378,8 @@
      "think": "If clouds covered the Sun for a week, which of your energy sources would you still have?"
     }
    ],
-   "safety": "Never look at the Sun. Tumblers left in strong sun can get hot, so touch one with a fingertip first and lift them with a cloth."
+   "safety": "Never look at the Sun. Tumblers left in strong sun can get hot, so touch one with a fingertip first and lift them with a cloth.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The sun-catcher test: does black catch more of the Sun?\": 2 steel tumblers of the same size, black paper or black cloth, kitchen foil, thermometer, clean spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1434,7 +1467,8 @@
      ],
      "think": "If you could only keep the sources from the first column, what in your home would change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Home energy source hunt: where does each thing get its energy?\": paper and a pencil, clipboard or a hard book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1548,7 +1582,8 @@
      ],
      "think": "If we call coal old sunlight, who first saved it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A rope of time: how old is the sunlight in each source?\": 3 metre string, tape measure or a ruler, sticky notes or small paper flags, fine-pointed pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1644,7 +1679,8 @@
      "adult": false,
      "think": "Is there anything in your home that you could do without, and anything you could not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The watt hunt: which things in the house use the most energy?\": paper and a pencil, phone with a torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1743,7 +1779,8 @@
      "adult": false,
      "think": "Should a river or a forest have a say about what happens to them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dam meeting: who gets to decide?\": 6 small slips of paper and a pen, cup, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1830,7 +1867,8 @@
      ],
      "parent": "Remember to tell the child this test cannot say how much gas the lid saved in your home. It only shows that the lid makes the heating faster. A lid is one small way of using less."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lid on, lid off: does a lid save gas?\": 2 steel pans of the same size, two-burner gas stove, measuring jug, timer or phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1988,7 +2026,8 @@
      ],
      "think": "If everyone in your street did the same for a year, how much coal would stay in the ground?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of less: how much energy can our home save?\": notebook, pencil, electricity bill or meter, sticky notes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2110,7 +2149,8 @@
     "Line the box with foil, shiny side in, so that heat is sent back to the container.",
     "Put in a brick that has sat in the Sun for an hour, wrapped in cloth. It is a second small store of heat that keeps the box warm."
    ],
-   "your_turn": "Design your own box and test it against the counter. What did you change that kept the water warmest? How could your family use it to save gas in a month?"
+   "your_turn": "Design your own box and test it against the counter. What did you change that kept the water warmest? How could your family use it to save gas in a month?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A box that keeps food hot with no fuel\": 2 lidded steel containers or two steel bowls with plates, cardboard box with a lid, old newspaper, thermometer, hot water from a kettle, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2223,7 +2263,8 @@
     "Cook for the whole day at noon in a box cooker or a hay box and eat the food warm in the evening.",
     "Share the extra noon electricity with neighbours who need it, and borrow some from the grid at night."
    ],
-   "your_turn": "Plan your own family's day for a house with solar panels. Which jobs would you move to noon? Which would you give up on a cloudy day? What would you want to know about the real sunlight in your city?"
+   "your_turn": "Plan your own family's day for a house with solar panels. Which jobs would you move to noon? Which would you give up on a cloudy day? What would you want to know about the real sunlight in your city?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make the Sun's hours do the work: plan a day for a house with solar panels\": paper and a pencil, fridge: 150 watts, 4 LED bulbs: 9 watts each, 2 fans: 60 watts each, water pump: 750 watts, mixie: 500 watts, iron: 1. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -3012,7 +3053,8 @@
    ],
    "a": 2,
    "why": "Nobody makes energy out of nothing. A power station collects energy from coal, falling water, wind, sunlight or nuclear fuel and turns it into electricity. It is not mainly a store, because most of the energy leaves at once.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -3147,7 +3189,8 @@
    ],
    "a": 1,
    "why": "A panel makes electricity only while light falls on it. To light a street at night we need a store, such as a battery, that was charged in the day. Panels do not use themselves up, and street lights can run on any source.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -3159,7 +3202,8 @@
    ],
    "a": 0,
    "why": "The old bulb uses 60 times 5, which is 300 watt-hours. The LED uses 9 times 5, which is 45. The difference is 255. If you chose 51, you found the difference in watts and forgot the hours. If you chose 300, you gave the old bulb's total and did not subtract the LED's.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 9
   },
   {
    "t": "mcq",

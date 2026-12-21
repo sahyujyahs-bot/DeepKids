@@ -110,7 +110,7 @@
    "term": "Necrosis",
    "meaning": "Necrosis is the death of cells by injury, such as a burn, a crush or a loss of blood supply. The cells swell and burst, and the place becomes red and sore.",
    "example": "The skin under a bad burn dies by necrosis. Nobody planned it, and the body has to clean it up.",
-   "art": "A swollen cell bursting open with its contents leaking, beside neighbouring cells that look irritated."
+   "art": "A skin patch with one cell swollen like a balloon, its wall torn and contents spilling out, in a red sore area. Neighbouring cells beside it look puffy and inflamed with a few small red dots between them. Label: 'necrosis'."
   },
   {
    "term": "Checkpoint",
@@ -132,7 +132,8 @@
     "In the Two Dances activity, paper chromosomes show both divisions side by side."
    ],
    "perspectives": [],
-   "art": "Two columns: on the left one cell becoming two identical cells, on the right one cell becoming four smaller cells with half as many chromosomes each."
+   "art": "Two columns: on the left one cell becoming two identical cells, on the right one cell becoming four smaller cells with half as many chromosomes each.",
+   "tier": "req"
   },
   {
    "concept": "Why egg and sperm cells must have half",
@@ -145,7 +146,8 @@
     "A rice plant has 24 chromosomes in body cells and 12 in sex cells."
    ],
    "perspectives": [],
-   "art": "A family tree of katoris: with no halving the katoris hold 14, 28 and 56 seeds, and with halving every katori holds 14."
+   "art": "A family tree of katoris: with no halving the katoris hold 14, 28 and 56 seeds, and with halving every katori holds 14.",
+   "tier": "req"
   },
   {
    "concept": "The shuffle: why no two egg cells are alike",
@@ -158,7 +160,8 @@
     "You did not get exactly one quarter of your DNA from each grandparent. The shuffle gives a little more from some and a little less from others."
    ],
    "perspectives": [],
-   "art": "A mother's three pairs of chromosomes, each pair with one red and one blue chromosome, and below them eight small egg cells showing all eight colour combinations."
+   "art": "A mother's three pairs of chromosomes, each pair with one red and one blue chromosome, and below them eight small egg cells showing all eight colour combinations.",
+   "tier": "req"
   },
   {
    "concept": "Egg cells wait, and sperm cells are made every day",
@@ -171,7 +174,8 @@
     "Nettie Stevens saw the two kinds of sperm through her microscope at Bryn Mawr College in the United States."
    ],
    "perspectives": [],
-   "art": "A timeline of a woman's life from before birth to adulthood, with an egg cell marked 'paused' along most of it, beside a short ten-week timeline for a sperm cell."
+   "art": "A timeline of a woman's life from before birth to adulthood, with an egg cell marked 'paused' along most of it, beside a short ten-week timeline for a sperm cell.",
+   "tier": "opt"
   },
   {
    "concept": "When the sharing goes wrong",
@@ -184,7 +188,8 @@
     "A cell with one unattached chromosome waits at the checkpoint, sometimes for hours."
    ],
    "perspectives": [],
-   "art": "A dividing cell in which one pair of chromosomes is moving to the same side together while all the other pairs separate."
+   "art": "A dividing cell with chromosome pairs lined up. Most pairs are being pulled apart, one chromosome to each end, but one pair is being pulled together to the same end. Spindle threads shown as fine lines. Label: 'both go to one side'.",
+   "tier": "rec"
   },
   {
    "concept": "Stem cells: cells that have not taken a job yet",
@@ -197,7 +202,8 @@
     "A plant keeps cells like these at every root tip, every shoot tip and every bud. Such a growing point is called a meristem."
    ],
    "perspectives": [],
-   "art": "A branching diagram: one cell at the top, a ball of cells below, then branches narrowing to blood, skin, nerve and muscle cells, with small round stem cells left beside the blood and skin branches."
+   "art": "A branching diagram: one cell at the top, a ball of cells below, then branches narrowing to blood, skin, nerve and muscle cells, with small round stem cells left beside the blood and skin branches.",
+   "tier": "rec"
   },
   {
    "concept": "Stem cells at work in a grown body",
@@ -210,7 +216,8 @@
     "A bone marrow donor's own marrow grows back within a few weeks."
    ],
    "perspectives": [],
-   "art": "A hip bone with marrow sending out red blood cells, beside an eye seen from the front with a ring of stem cells marked around the edge of the cornea."
+   "art": "Two panels. Left: a cut-through hip bone showing red marrow, with round red blood cells streaming out. Right: a front view of an eye with a ring of small stem cells marked at the edge of the clear cornea. Labels: 'marrow', 'cornea edge'.",
+   "tier": "rec"
   },
   {
    "concept": "Can a specialised cell go back?",
@@ -223,7 +230,8 @@
     "A gecko's new tail has a rod of cartilage inside and no new bones, so it is a repair and not an exact copy."
    ],
    "perspectives": [],
-   "art": "A pudina cutting in water with roots growing from a node, a carrot plant growing from a single cell in a flask, and a gecko with a shorter new tail."
+   "art": "A pudina cutting in water with roots growing from a node, a carrot plant growing from a single cell in a flask, and a gecko with a shorter new tail.",
+   "tier": "rec"
   },
   {
    "concept": "Programmed cell death: cells that die on time",
@@ -236,7 +244,8 @@
     "In the Dead on Purpose Hunt, you find hair, nails, wood, cotton and coir, all made of cells that finished their work by dying."
    ],
    "perspectives": [],
-   "art": "On the left a cell swelling and bursting; on the right a cell shrinking into small sealed parcels that a cleaner cell is swallowing."
+   "art": "On the left a cell swelling and bursting; on the right a cell shrinking into small sealed parcels that a cleaner cell is swallowing.",
+   "tier": "rec"
   },
   {
    "concept": "Why would a cell die for others?",
@@ -261,7 +270,8 @@
      "explanation": "A cell senses her own state and her neighbours, and decides. The colony or the body is the living being, and the cell acts as part of that being. Seen this way, the puzzle only comes from counting each cell as a separate life."
     }
    ],
-   "art": "A colony of bacteria in which one infected cell has broken apart, with a ring of healthy sister cells around the gap."
+   "art": "A flat colony of rod-shaped bacteria in a circle. In the middle one cell has broken apart with a few pieces floating, and a ring of intact healthy sister cells around the gap. A small arrow points from the gap to the ring. Pale background.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -420,12 +430,12 @@
    "Why did Ammini lower the water and add a slope at the end?"
   ],
   "art": [
-   "A rain-soaked back veranda in the hills of Kerala with an old bronze uruli full of water, weed and small black tadpoles.",
+   "A rain-soaked back veranda of a hill house in Wayanad, Kerala, rain falling beyond the roof edge. In the middle an old cracked bronze uruli full of water, green weed and a handful of small black tadpoles. A flat stone inside it and a saucer with a ruler beside.",
    "A girl of ten reading the tail of a tadpole against an ink ruler drawn on the bottom of a white saucer.",
    "The girl pouring water from the uruli through a tea strainer into a bucket, while a small boy holds a torch.",
    "The girl and the boy on a veranda step with an open notebook showing a column of numbers: 14, 11, 8, 5.",
    "An older woman among orchids on coconut husks, with the girl holding up one hand with the fingers spread against grey rain.",
-   "A tiny toad with a stub of a tail sitting halfway up a broken roof tile that slopes out of the uruli."
+   "A tiny toad with a short stub of a tail sitting halfway up a broken clay roof tile that slopes out of an old bronze uruli on a wet veranda. Rain drops around, a few tadpoles still in the water below. Close side view."
   ]
  },
  "games": [
@@ -498,7 +508,11 @@
       },
       {
        "f": "A fertilised human egg, one day old.",
-       "b": "DIVIDE BY MITOSIS. One cell becomes two, then four, then eight, each with all 46 chromosomes."
+       "b": "DIVIDE BY MITOSIS. One cell becomes two, then four, then eight, each with all 46 chromosomes.",
+       "img": {
+        "src": "media/cards/cells-divide-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cell on the outside of a very young embryo. Her neighbours signal: you are at the surface.",
@@ -866,7 +880,8 @@
      },
      "context": "This is the last step of the Pudina Pieces Test. Here you make the last count and explain the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pudina Pieces Test: which piece of a stem can grow roots?\": fresh bunch of pudina, small scissors, glass tumbler, steel katoris or saucers, paper slips and a pencil, ruler, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1068,7 +1083,8 @@
      },
      "context": "This is the last step of the Shuffle Test. Here you add a fourth pair and carry the pattern on to a human's 23 pairs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shuffle Test: how many different egg cells can one mother make?\": three different coins, fourth coin of another kind, steel tumbler, folded towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1155,7 +1171,8 @@
      },
      "context": "This is the last step of Paddle to Hand. Here you learn how real fingers are separated and look at your own hand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paddle to Hand: how do you get fingers out of a paddle?\": two balls of atta dough or clay, ice cream stick or a blunt butter knife, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1266,7 +1283,8 @@
      },
      "context": "This is the last step of Double Trouble. Here you design a way to halve the chromosomes without losing any kind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Double Trouble: what happens if nobody halves the chromosomes?\": rajma, steel katoris, 14 slips of paper, two sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1376,7 +1394,8 @@
      },
      "context": "This is the last step of Two Dances. Here you compare the cells made by mitosis and by meiosis."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Dances: mitosis and meiosis with paper chromosomes\": paper strips: 4 long and 4 short, red and blue sketch pens, paper clips, piece of string about 1 metre long, scissors and sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1453,7 +1472,8 @@
      },
      "context": "This is the last step of the Dead on Purpose Hunt. Here you think about why the dying was useful."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dead on Purpose Hunt: find cells that finished their work by dying\": paper and a pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1592,7 +1612,8 @@
      },
      "context": "This is the last day of Kitchen Regrowers. Here you compare the pieces and say where the dividing cells were."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Regrowers: where does a vegetable keep the cells that can still divide?\": onion, carrot with the top still on, potato with small 'eyes' on the skin, garlic cloves, saucers or shallow katoris, knife, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1679,7 +1700,8 @@
      "parent": "A real cell uses all four ideas. The copies are held together, they line up in the middle, threads pull from both sides, and a checkpoint stops everything until each one is attached.",
      "context": "This is the last step of Blind Share. Here you test your own method and compare it with a dividing cell."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Blind Share: share eight pairs with no mistakes, without looking\": 16 paper slips numbered 1, scarf, two cloth bags or two katoris, paper clips, table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1,0 +1,18 @@
+{
+ "unit": "sci.electricity.electrical-safety.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Brihadaranyaka Upanishad 5.7: that the text calls lightning Brahman. Needs a reader of the text: two pages tried gave no translation, and the unit paraphrases.",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: Volta 1800; the earth pin of an Indian three-pin plug is longer and connects first (the general rule that the earth contact connects first is confirmed, not the Indian standard's wording); the supply neutral earthed at the transformer. (Ohm 1827, Galvani 1791 and du Bois-Reymond in the 1840s are confirmed.)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 1 confirmed (an Indian flying fox's wingspan is 1.2 to 1.5 metres) and 1 in part, 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

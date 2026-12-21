@@ -144,7 +144,8 @@
     "In Gorongosa in Mozambique, ivory hunters killed elephants with tusks during a war from 1977 to 1992. Before the war about 2 in 10 females had no tusks. Among females born after it, about 3 in 10 had none."
    ],
    "perspectives": [],
-   "art": "Four small panels in a row: beetles of different shades, a beetle with her young of the same shade, a bird eating some beetles, and a later group that is mostly one shade."
+   "art": "Four small panels in a row: beetles of different shades, a beetle with her young of the same shade, a bird eating some beetles, and a later group that is mostly one shade.",
+   "tier": "req"
   },
   {
    "concept": "Adaptations: features that fit a place",
@@ -158,7 +159,8 @@
     "Behaviour: bar-headed geese migrate over the Himalaya to spend the winter in India. The Indian gerbil of the Thar stays in a cool burrow by day and feeds at night."
    ],
    "perspectives": [],
-   "art": "Three panels: a cactus and a camel in a desert, a lotus and a duck on a pond, and a deodar and a snow leopard on a snowy slope."
+   "art": "Three panels: a cactus and a camel in a desert, a lotus and a duck on a pond, and a deodar and a snow leopard on a snowy slope.",
+   "tier": "req"
   },
   {
    "concept": "Predators and prey change each other",
@@ -172,7 +174,8 @@
     "In 1862 Henry Walter Bates described harmless butterflies in the Amazon that look like bad-tasting ones. In India, many female common mormon butterflies look like the bad-tasting common rose."
    ],
    "perspectives": [],
-   "art": "A tiger half hidden in tall dry grass, and a herd of chital with one deer looking straight at the tiger, tail raised."
+   "art": "A tiger half hidden in tall dry grass, and a herd of chital with one deer looking straight at the tiger, tail raised.",
+   "tier": "rec"
   },
   {
    "concept": "Where new variations come from: mutation",
@@ -185,7 +188,8 @@
     "Most mutations are never noticed. You carry dozens that do nothing you can see."
    ],
    "perspectives": [],
-   "art": "A strip of DNA letters being copied, with one changed letter circled, and three arrows to the words 'no effect', 'harm' and 'help', the first arrow thickest."
+   "art": "A strip of DNA letters being copied, with one changed letter circled, and three arrows to the words 'no effect', 'harm' and 'help', the first arrow thickest.",
+   "tier": "req"
   },
   {
    "concept": "How one species becomes two",
@@ -199,7 +203,8 @@
     "On Daphne Major, a male finch from another island arrived in 1981. Within a few generations, his descendants were breeding only with each other."
    ],
    "perspectives": [],
-   "art": "A map of the southern Western Ghats with two green hill ranges and a pale low gap between them, and a small bird drawn on each side with a different belly colour."
+   "art": "A map of the southern Western Ghats with two green hill ranges and a pale low gap between them, and a small bird drawn on each side with a different belly colour.",
+   "tier": "rec"
   },
   {
    "concept": "What is a species?",
@@ -225,7 +230,8 @@
      "explanation": "Nobody can test whether two fossil animals could breed. They must use the shape of bones and shells, and accept that the line between species is partly our choice."
     }
    ],
-   "art": "A horse, a donkey and a mule in a row, with a question mark over a pair of small green birds singing on two different branches."
+   "art": "A horse, a donkey and a mule in a row, with a question mark over a pair of small green birds singing on two different branches.",
+   "tier": "opt"
   },
   {
    "concept": "Cooperation in evolution: Lynn Margulis and the cell inside a cell",
@@ -240,7 +246,8 @@
     "Each kind of fig tree has their own kind of tiny fig wasp. The wasp carries the fig's pollen, and the fig feeds the wasp's young."
    ],
    "perspectives": [],
-   "art": "A large rounded cell holding a small bean-shaped bacterium wrapped in two thin skins, and an arrow from an oxygen bubble into the small partner."
+   "art": "A large rounded cell holding a small bean-shaped bacterium wrapped in two thin skins, and an arrow from an oxygen bubble into the small partner.",
+   "tier": "rec"
   },
   {
    "concept": "Do living beings help steer their own evolution?",
@@ -266,7 +273,8 @@
      "explanation": "Living beings make part of their own environment and pass that changed environment to their young. So young inherit two things, their genes and a changed place, and both shape evolution."
     }
    ],
-   "art": "A beaver's dam holding back a pond, with a young beaver swimming, and an earthworm pulling a leaf into soil in a corner panel."
+   "art": "A beaver's dam holding back a pond, with a young beaver swimming, and an earthworm pulling a leaf into soil in a corner panel.",
+   "tier": "opt"
   },
   {
    "concept": "'Fittest' does not mean strongest, and evolution has no top",
@@ -280,7 +288,8 @@
     "Bacteria have lived on Earth for more than 3.5 billion years. They live in more places than any animal."
    ],
    "perspectives": [],
-   "art": "A crossed-out ladder with a human at the top, and beside it a wide branching bush with a bacterium, a moss, a crow, a fish and a human each at the tip of a branch."
+   "art": "A crossed-out ladder with a human at the top, and beside it a wide branching bush with a bacterium, a moss, a crow, a fish and a human each at the tip of a branch.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -453,7 +462,11 @@
      "items": [
       {
        "f": "Cactus: spines where other plants have flat leaves",
-       "b": "Problem: losing water in hot, dry air. A spine has very little surface, so little water escapes. Spines also keep thirsty animals away."
+       "b": "Problem: losing water in hot, dry air. A spine has very little surface, so little water escapes. Spines also keep thirsty animals away.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cactus: a thick green stem with a waxy skin",
@@ -461,11 +474,19 @@
       },
       {
        "f": "Camel: a hump of fat",
-       "b": "Problem: weeks with little food in the desert. The hump is a food store. It holds fat, not water."
+       "b": "Problem: weeks with little food in the desert. The hump is a food store. It holds fat, not water.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Camel: wide, flat feet",
-       "b": "Problem: sinking into soft sand. A wide foot spreads the camel's weight over more sand."
+       "b": "Problem: sinking into soft sand. A wide foot spreads the camel's weight over more sand.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Khejri tree of the Thar: roots that go many metres down",
@@ -473,19 +494,35 @@
       },
       {
        "f": "Lotus: big flat leaves that float",
-       "b": "Problem: getting sunlight when you grow in a pond. Floating leaves lie on top of the water, in full light."
+       "b": "Problem: getting sunlight when you grow in a pond. Floating leaves lie on top of the water, in full light.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: stalks full of air channels",
-       "b": "Problem: no air in pond mud. The channels carry air down to the roots."
+       "b": "Problem: no air in pond mud. The channels carry air down to the roots.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish: gills",
-       "b": "Problem: breathing under water. Gills take in the oxygen that is dissolved in water."
+       "b": "Problem: breathing under water. Gills take in the oxygen that is dissolved in water.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Duck: webbed feet",
-       "b": "Problem: pushing against water. A webbed foot is a wide paddle."
+       "b": "Problem: pushing against water. A webbed foot is a wide paddle.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mangrove tree of the Sundarbans: roots that stick up out of the mud",
@@ -493,7 +530,11 @@
       },
       {
        "f": "Deodar: a cone shape with sloping branches",
-       "b": "Problem: heavy snow that breaks branches. Snow slides off the slope."
+       "b": "Problem: heavy snow that breaks branches. Snow slides off the slope.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fir: thin needles with a waxy coat",
@@ -513,19 +554,35 @@
       },
       {
        "f": "Tiger: eyes at the front of the head",
-       "b": "Problem: judging the distance to prey. Two eyes facing the same way let a predator judge distance well."
+       "b": "Problem: judging the distance to prey. Two eyes facing the same way let a predator judge distance well.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tiger: stripes",
-       "b": "Problem: getting close without being seen. Stripes break up the tiger's outline in tall grass and shade."
+       "b": "Problem: getting close without being seen. Stripes break up the tiger's outline in tall grass and shade.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cobra: venom",
-       "b": "Problem: prey that fights back or runs. Venom stops prey quickly."
+       "b": "Problem: prey that fights back or runs. Venom stops prey quickly.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spider: a sticky web",
-       "b": "Problem: catching insects who fly. The web traps them, so the spider need not chase."
+       "b": "Problem: catching insects who fly. The web traps them, so the spider need not chase.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chital deer: eyes at the sides of the head",
@@ -537,7 +594,11 @@
       },
       {
        "f": "Indian star tortoise: a hard shell",
-       "b": "Problem: teeth and claws. The tortoise pulls head and legs inside the shell."
+       "b": "Problem: teeth and claws. The tortoise pulls head and legs inside the shell.",
+       "img": {
+        "src": "media/cards/natural-selection-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Common mormon butterfly: many females look like the bad-tasting common rose",
@@ -931,7 +992,8 @@
      "think": "What would the two groups look like if they stayed apart for a thousand generations?",
      "context": "This is the last step of the Bean Generations Test. You say what your counts show about the two groups of beans."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bean Generations Test: does one hunter change two groups in the same way?\": dark beans, pale beans of about the same size, dark bath towel or bedsheet, pale bath towel or bedsheet, steel bowls: one, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1091,7 +1153,8 @@
      "think": "An island has drought years and wet years in turn. Why might it be useful for the finch population to keep both kinds of beak?",
      "context": "This is the last step of the Drought Year Test. You say what your counts show about the small beak and the big beak."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drought Year Test: which beak finds enough food when the seeds change?\": tweezers, roti tongs, uncooked rice grains, groundnuts in their shells, steel plate and a steel bowl, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1170,7 +1233,8 @@
      "parent": "Charles Darwin made the same kind of sum for elephants, the slowest breeders he knew. Every species makes far more young than can survive. Do not give the answer to the last question yet.",
      "context": "This is the last step of Count the Seeds in One Bhindi. Here you ask what happens to all the seeds that do not become plants."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Seeds in One Bhindi: how many young could one plant have?\": one bhindi, knife and a chopping board, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1265,7 +1329,8 @@
      "parent": "This shows two things. Selection can spread one new variation through a whole group in a few generations. And chance matters most when a variation is rare.",
      "context": "This is the last step of One New Bean. Here you compare two runs and ask what decides whether a mutation spreads."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One New Bean: can a single new variation spread?\": pale beans, dark beans, dark towel or bedsheet from the Bean Generations Test, steel bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1351,7 +1416,8 @@
      "parent": "Darwin began his book with pigeon breeders for this reason. People changed a species this much in a few hundred years. So the environment can do much more in millions. Indian farmers bred thousands of kinds of rice and hundreds of kinds of mango the same way.",
      "context": "This is the last step of One Wild Plant, Many Vegetables. Here you compare selective breeding by farmers with natural selection."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Wild Plant, Many Vegetables: what did farmers select?\": any two of these vegetables: cabbage, knife and a chopping board, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1427,7 +1493,8 @@
      "parent": "Scientists compare the birds' DNA, their songs and their looks. A horse and a donkey show where the line lies. They can have a mule together, but a mule cannot have young. So the two stay separate species.",
      "context": "This is the last step of One Bird Becomes Two. Here you compare the two birds with the two groups of beans."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Bird Becomes Two: the Palghat Gap in four drawings\": map of South India, sheet of paper folded into four boxes, handful of beans or coins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1516,7 +1583,8 @@
      "parent": "The bacterium gained food and shelter. The larger cell gained a partner who releases far more energy from food by using oxygen. Chloroplasts were once bacteria that could photosynthesise. Margulis's paper of 1967 was doubted for years, until DNA settled the question.",
      "context": "This is the last step of the Lemon in the Dupatta. Here you ask what each partner gained when two cells became one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lemon in the Dupatta: was a mitochondrion once a free bacterium?\": lemon, dupatta or a thin towel, four slips of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1613,7 +1681,8 @@
      "parent": "A strong talk uses science to support each point. 'Power lines are bad' is weak. 'A bustard sees poorly straight ahead, so she flies into wires' is strong.",
      "context": "This is day 3 of An Indian Animal at Risk. Here you give a three-minute talk about your animal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Indian Animal at Risk: can they change fast enough?\": library book or children's encyclopaedia on Indian wildlife, notebook and a pencil, five cards or a chart paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1708,7 +1777,8 @@
      "parent": "Most two-year beaks reach 10 on both plates. But they fall short of the tweezers' rice count and the tongs' groundnut count. A beak for all foods suits a place where food changes often.",
      "context": "This is the last step of the Two-Year Beak challenge. Here you compare your beak with the tweezers and the tongs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Year Beak: build one beak that survives a wet year and a drought\": ice cream sticks or two old pencils, two steel spoons, clothes clips, rubber bands, thin card and tape, rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

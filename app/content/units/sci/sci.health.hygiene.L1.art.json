@@ -19,6 +19,10 @@
   "src": "media/img/sci.health.hygiene.L1/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.health.hygiene.L1/expl.5.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.health.hygiene.L1/flow.a1.webp",
   "drawn": true
@@ -33,6 +37,10 @@
  },
  "flow.a4": {
   "src": "media/img/sci.health.hygiene.L1/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.health.hygiene.L1/flow.c1.webp",
   "drawn": true
  },
  "flow.e1": {
@@ -54,6 +62,10 @@
  "intro": {
   "src": "media/img/sci.health.hygiene.L1/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.health.hygiene.L1/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.health.hygiene.L1/setup.a1.0.webp",
@@ -155,6 +167,26 @@
   "src": "media/img/sci.health.hygiene.L1/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.health.hygiene.L1/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.health.hygiene.L1/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.health.hygiene.L1/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.health.hygiene.L1/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "summary": {
+  "src": "media/img/sci.health.hygiene.L1/summary.webp",
+  "credit": "Lars Klintwall Malmqvist (Larsklintwallmalmqvist) · Public domain · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.health.hygiene.L1/term.0.webp",
   "drawn": true
@@ -174,9 +206,5 @@
  "term.4": {
   "src": "media/img/sci.health.hygiene.L1/term.4.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.health.hygiene.L1/summary.webp",
-  "credit": "Lars Klintwall Malmqvist (Larsklintwallmalmqvist) · Public domain · Wikimedia Commons"
  }
 }

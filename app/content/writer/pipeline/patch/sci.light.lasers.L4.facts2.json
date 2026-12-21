@@ -1,0 +1,25 @@
+{
+ "unit": "sci.light.lasers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "At the Thrissur Pooram in Kerala, more than two hundred players of drums, cymbals and horns play in step, and the beat can be felt in the chest from far away."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Spreading Spot Test with a phone torch and a hand torch: patch widths, tube effect, and whether the sheets-of-paper score works for a child.",
+    "Vaisheshika view of light: no text or place is given; find a source before adding one.",
+    "Aristotle Metaphysics 8.6 and the Milindapanha chariot paraphrases: needs a reader of the text (Rig Veda 10.191 confirmed in Griffith's translation).",
+    "National Ignition Facility 'about one shot a day' is a rough figure (reports give about 190 to 400 shots a year); Mumma 1981 and Gather and Yun 2011 are from memory of the papers."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 6 lines confirmed, 1 corrected (the Thrissur Pooram ensemble has about 100 drums among more than 220 players), 0 softened, 4 left."
+  }
+ ]
+}

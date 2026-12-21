@@ -33,7 +33,7 @@
    "term": "Nerve",
    "meaning": "A bundle of many nerve fibres wrapped together, like the wires inside a cable.",
    "example": "A nerve runs behind your elbow. When you bump it, your little finger tingles.",
-   "art": "A cut-open cable showing many thin threads inside, next to a drawing of an arm with a line running down it."
+   "art": "A cut-open cable showing many thin threads inside, next to a drawing of an arm with a line running down it, to show a nerve. Labels: 'cable', 'nerve'. Simple line style."
   },
   {
    "term": "Nerve signal",
@@ -69,7 +69,7 @@
    "term": "Reflex arc",
    "meaning": "The path that a reflex message takes. It runs from a sensor to the spinal cord or brain stem, and out to a muscle or gland.",
    "example": "Your fingertip touches a hot pot. A signal runs up an arm nerve to the spinal cord. Then it runs back down an arm nerve to an arm muscle. That whole path is one reflex arc.",
-   "art": "A simple line drawing of an arm and backbone with arrows going from a fingertip to the backbone and back to the upper arm."
+   "art": "A simple line drawing of an arm and backbone. Arrows go from a fingertip to the backbone and back to the muscle in the upper arm, in a loop. Labels: 'sensor', 'spinal cord', 'muscle'."
   },
   {
    "term": "Hormone",
@@ -105,7 +105,7 @@
    "term": "ADH",
    "meaning": "A hormone that tells the kidneys to save water. It is released by a small gland under the brain.",
    "example": "On a hot day you have more ADH in your blood. So you make less urine, and the urine is darker.",
-   "art": "Two kidneys with a small gland drawn under the brain above them, and a dotted arrow running from the gland down to the kidneys."
+   "art": "Two kidneys with a small gland drawn under the brain above them, and a dotted arrow running from the gland down to the kidneys. Labels: 'gland', 'ADH', 'kidneys'."
   }
  ],
  "explanations": [
@@ -121,7 +121,8 @@
     "Hormone: after a meal, sugar moves out of your blood and into your muscles."
    ],
    "perspectives": [],
-   "art": "A child's body outline drawn twice: one with thin yellow lines branching from the backbone, the other with red blood vessels and small coloured dots flowing through them."
+   "art": "A child's body outline drawn twice: one with thin yellow lines branching from the backbone, the other with red blood vessels and small coloured dots flowing through them.",
+   "tier": "req"
   },
   {
    "concept": "A nerve signal is a wave of electrical change moving along a fibre",
@@ -134,7 +135,8 @@
     "Slow fibres carry a dull ache, which is why an ache arrives after the first sharp pain."
    ],
    "perspectives": [],
-   "art": "A long nerve fibre in close-up with small gates along its skin, tiny dots rushing in through the open gates at one spot, and an arrow showing the change moving along."
+   "art": "A long nerve fibre in close-up with small gates along its skin, tiny dots rushing in through the open gates at one spot, and an arrow showing the change moving along.",
+   "tier": "req"
   },
   {
    "concept": "At a synapse, a chemical carries the message across a gap",
@@ -147,7 +149,8 @@
     "Learning a skill changes how strongly some synapses pass messages on."
    ],
    "perspectives": [],
-   "art": "A close-up of the end of one nerve fibre and the surface of the next cell, with small dots crossing the narrow gap and fitting into cup-shaped receptors."
+   "art": "A close-up of the end of one nerve fibre and the surface of the next cell, with small dots crossing the narrow gap and fitting into cup-shaped receptors.",
+   "tier": "req"
   },
   {
    "concept": "A reflex takes the short path",
@@ -161,7 +164,8 @@
     "A doctor taps below your kneecap and your leg kicks."
    ],
    "perspectives": [],
-   "art": "A child's arm and backbone drawn in outline, with one arrow from the fingertip to the spinal cord, a second arrow back to the upper arm muscle, and a dotted arrow going up to the brain."
+   "art": "A child's arm and backbone drawn in outline, with one arrow from the fingertip to the spinal cord, a second arrow back to the upper arm muscle, and a dotted arrow going up to the brain.",
+   "tier": "rec"
   },
   {
    "concept": "A hormone is a chemical message in the blood",
@@ -175,7 +179,8 @@
     "Thyroid hormone from a gland in the neck sets how fast cells use energy."
    ],
    "perspectives": [],
-   "art": "A small gland with blood vessels running through it, tiny dots leaving the gland into the blood, and the same dots shown far away near a kidney."
+   "art": "A small gland with blood vessels running through it, tiny dots leaving the gland into the blood, and the same dots shown far away near a kidney.",
+   "tier": "req"
   },
   {
    "concept": "Only cells with the right receptor answer a hormone",
@@ -188,7 +193,8 @@
     "A person whose cells lack a working receptor does not respond to that hormone, however much is in the blood."
    ],
    "perspectives": [],
-   "art": "Three different cells labelled heart, liver and airway, each with the same small key-shaped dot fitting a lock on its surface, and a small picture of what each cell then does."
+   "art": "Three different cells labelled heart, liver and airway, each with the same small key-shaped dot fitting a lock on its surface, and a small picture of what each cell then does.",
+   "tier": "rec"
   },
   {
    "concept": "Fast and brief, or slow and lasting",
@@ -202,7 +208,8 @@
     "Writing your name: nerves."
    ],
    "perspectives": [],
-   "art": "A two-column chart with a running postal worker carrying one letter to one door on the left, and a slow river carrying many small boats past many doors on the right."
+   "art": "A two-column chart with a running postal worker carrying one letter to one door on the left, and a slow river carrying many small boats past many doors on the right.",
+   "tier": "rec"
   },
   {
    "concept": "Nerves and hormones work together",
@@ -215,7 +222,8 @@
     "A drink of water: sensors in the brain notice the change in the blood. The pituitary gland then releases less ADH."
    ],
    "perspectives": [],
-   "art": "A child jumping as a dog barks behind her, with a yellow line from ear to brain to legs marked 'first', and red dots spreading from glands above the kidneys marked 'second'."
+   "art": "A child jumping as a dog barks behind her, with a yellow line from ear to brain to legs marked 'first', and red dots spreading from glands above the kidneys marked 'second'.",
+   "tier": "rec"
   },
   {
    "concept": "Plants send messages in their own way",
@@ -237,7 +245,8 @@
      "explanation": "Plants have no neurons and no synapses, so the word 'neurobiology' misleads. On this view the signals are real, but they are automatic responses. They are better described in the plant's own terms."
     }
    ],
-   "art": "A touch-me-not plant with one leaf half folded, a finger just lifted away, and small arrows showing the folding moving along the leaf."
+   "art": "A touch-me-not plant with one leaf half folded, a finger just lifted away, and small arrows showing the folding moving along the leaf.",
+   "tier": "opt"
   },
   {
    "concept": "Where the message systems came from",
@@ -250,7 +259,8 @@
     "An octopus has about two thirds of their neurons in their arms."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a cluster of bacteria with dots between them, a sponge, a jellyfish with a net of lines inside the bell, and a fish with a brain and a cord."
+   "art": "Four small pictures in a row: a cluster of bacteria with dots between them, a sponge, a jellyfish with a net of lines inside the bell, and a fish with a brain and a cord.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -436,7 +446,11 @@
      "items": [
       {
        "f": "Your hand jerks back from a hot tawa.",
-       "b": "Nerve. Within seconds. This is a reflex through the spinal cord."
+       "b": "Nerve. Within seconds. This is a reflex through the spinal cord.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child grows 6 centimetres taller in one year.",
@@ -452,7 +466,11 @@
       },
       {
        "f": "You feel a mosquito land on your arm.",
-       "b": "Nerve. Within seconds. Sensors in the skin send a signal to the brain."
+       "b": "Nerve. Within seconds. Sensors in the skin send a signal to the brain.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drink a lot of water. An hour later your pee is pale.",
@@ -476,11 +494,19 @@
       },
       {
        "f": "A tadpole turns into a frog.",
-       "b": "Hormone. Minutes or longer. Thyroid hormone tells the tadpole's body to change, over some weeks."
+       "b": "Hormone. Minutes or longer. Thyroid hormone tells the tadpole's body to change, over some weeks.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You kick a football.",
-       "b": "Nerve. Within seconds. The brain sends signals down the spinal cord to the leg muscles."
+       "b": "Nerve. Within seconds. The brain sends signals down the spinal cord to the leg muscles.",
+       "img": {
+        "src": "media/cards/messages-in-the-body-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A girl of twelve grows quickly and her body changes shape.",
@@ -948,7 +974,8 @@
      "think": "On a hot afternoon after a game, would the Water Message Test take a longer or a shorter time? Why?",
      "context": "This is the last step of the Water Message Test. You compare the day with 4 sips and the day with 2 tumblers, and say what the results show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Message Test: how long does a hormone message take?\": drinking water, steel or glass tumbler that holds about 200 millilitres, clock or a phone timer, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1148,7 +1175,8 @@
      "think": "Saliva starts in about a second. What does that speed tell you about the messenger?",
      "context": "This is the last step of the Lemon Test. You compare your four counts and say what they show about a reflex."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lemon Test: what makes your mouth water?\": lemon or lime. A piece of tamarind soaked in a spoon of water also works, knife, teaspoons, tumbler of drinking water, clock or a phone timer, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1247,7 +1275,8 @@
      },
      "context": "This is the last step of Did I Decide That. You compare a chosen action with the blink and the foot reflex."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Did I Decide That? Two things your body does before you choose\": pencil with a blunt end, notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1337,7 +1366,8 @@
      "parent": "One pass usually takes about a quarter of a second. The message travels about 2 metres along nerves, which takes only a few hundredths of a second. Most of the time is spent in the brain and in getting the muscles to move.",
      "context": "This is the last step of the Squeeze Chain. You work out the time for one pass and trace the path of the message."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze Chain: time a nerve message through two bodies\": phone stopwatch, notebook page and a pencil, two people. More people make a longer chain. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1446,7 +1476,8 @@
      "parent": "For a child of nine the reflex path is about 1 metre and the brain path about 1.5 metres. The difference in length is small. The real saving is in synapses and in deciding.",
      "context": "This is the last step of Wool Paths. You measure the reflex path and the brain path and compare them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wool Paths: measure a reflex path on your own body\": wool or string, scissors, ruler or a measuring tape, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1564,7 +1595,8 @@
      "parent": "The model leaves one thing out. In the body, only cells with the right receptor answer the hormone. In the tumbler, the colour reaches everything alike.",
      "context": "This is the last step of A Tug and a Drop. You compare still water with stirred water and say what stands for the heart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Tug and a Drop: model the two kinds of message\": string or thick thread, clear glass tumblers or clean glass jars, ink or food colour, spoon, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1669,7 +1701,8 @@
      "parent": "Most children find that hunger peaks just before their usual meals. Sleepiness rises at about the same time each night. Two hormones are part of the reason. The stomach wall releases a hormone called ghrelin, which the brain reads as hunger. In a study in 2001, ghrelin in people's blood rose shortly before each meal. In the dark of evening a small gland in the brain releases melatonin. It tells the body that night has come. If your child's chart is irregular, that is a real result too. Late nights, snacks and screens all shift these rhythms.",
      "context": "This is the last step of My Slow Clocks. You draw lines for three days of hunger and sleepiness and look for a repeating pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Slow Clocks: three days of hunger and sleepiness\": notebook page, pencil and two colour pencils, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1771,7 +1804,8 @@
      "parent": "The model shows two true things. Each piece stays in place while the fall travels, as ions stay near their spot while the signal travels. A path with fewer pieces finishes sooner, as a path with fewer synapses does.",
      "context": "This is the last step of Build a Reflex. You add a part to the model and compare it with a real nerve."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Reflex: the short path must finish first\": about 25 small things that stand on end and tip over. Dominoes, 2 steel plates or lids, smooth floor or table, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

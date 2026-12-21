@@ -19,6 +19,10 @@
   "src": "media/img/sci.environment.caring.L2/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.environment.caring.L2/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.environment.caring.L2/flow.a1.webp",
   "drawn": true
@@ -58,6 +62,10 @@
  "intro": {
   "src": "media/img/sci.environment.caring.L2/intro.webp",
   "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.environment.caring.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.environment.caring.L2/setup.a1.0.webp",
@@ -139,6 +147,18 @@
   "src": "media/img/sci.environment.caring.L2/setup.p1.1.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.environment.caring.L2/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.environment.caring.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.5": {
+  "src": "media/img/sci.environment.caring.L2/story.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.environment.caring.L2/summary.webp",
   "drawn": true
@@ -166,5 +186,13 @@
  "term.5": {
   "src": "media/img/sci.environment.caring.L2/term.5.webp",
   "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+ },
+ "term.6": {
+  "src": "media/img/sci.environment.caring.L2/term.6.webp",
+  "credit": "Parth Kansara, CC BY, via iNaturalist"
+ },
+ "term.7": {
+  "src": "media/img/sci.environment.caring.L2/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

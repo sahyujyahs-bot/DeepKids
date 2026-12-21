@@ -39,25 +39,25 @@
    "term": "Membrane",
    "meaning": "A very thin skin around every cell. It lets water through easily and holds back many dissolved things.",
    "example": "The membrane around a root cell lets water in but keeps the sugars inside.",
-   "art": "A cut-away of a cell with a thin glowing skin, small water drops passing through and larger dots stopped outside."
+   "art": "Cut-away of a plant cell with its thin skin drawn as a glowing outline. Small water drops pass through the skin into the cell; larger dots are stopped outside it. Label: membrane. Soft green cell, blue drops, orange dots."
   },
   {
    "term": "Dissolved",
    "meaning": "Mixed into water so well that you cannot see it any more, like salt in a glass of water.",
    "example": "The salt in sea water is dissolved. You taste it but you cannot see it.",
-   "art": "A spoon of salt stirred into a glass of clear water, with the grains fading into nothing."
+   "art": "A clear steel-rimmed glass of water on a table with a spoon beside it. On the left a few white salt grains sit at the bottom; on the right the glass is clear with faint fading grains. Label: dissolved."
   },
   {
    "term": "Root hair",
    "meaning": "A very thin tube that grows out of one cell on the outside of a young root. It takes in water.",
    "example": "A moong sprout's root has a fuzz of white root hairs.",
-   "art": "A magnified young root covered in fine white hairs, pushing between brown soil grains."
+   "art": "A magnified young moong sprout root covered in fine white root hairs, pushing between brown and tan soil grains. A few blue water drops cling to the hairs. Label: root hair."
   },
   {
    "term": "Turgor",
    "meaning": "The firm push of a cell full of water against its own wall, like air pushing inside a tyre.",
    "example": "Turgor keeps a fresh palak leaf stiff.",
-   "art": "Two cells side by side: a plump full cell pressing out on its wall, and a shrunken floppy cell pulling away from its wall."
+   "art": "Two plant cells side by side. Left: a plump, round cell pressing hard against its wall, blue inside. Right: a shrunken, floppy cell pulled away from its wall with a gap. Labels: full, turgor; shrunken."
   },
   {
    "term": "Wilting",
@@ -75,13 +75,13 @@
    "term": "Stoma",
    "meaning": "A tiny hole in a leaf, shaped like a mouth, that lets air in and water vapour out. The plural is stomata.",
    "example": "A tulsi leaf has thousands of stomata on its underside.",
-   "art": "A magnified leaf surface with a mouth-shaped hole between two bean-shaped cells."
+   "art": "Magnified underside of a green tulsi leaf. In the middle, one mouth-shaped hole (stoma) sits between two bean-shaped cells; a few tiny air arrows go in and water vapour dots go out. Label: stoma."
   },
   {
    "term": "Guard cell",
    "meaning": "One of the two bean-shaped cells around a stoma. They swell to open it and shrink to close it.",
    "example": "In bright morning light, the guard cells of a leaf swell and the stomata open.",
-   "art": "Two bean-shaped cells bending apart to open a hole in the middle, and the same two cells pressed together and shut."
+   "art": "Two panels. Left: two bean-shaped green guard cells bulging apart, leaving an open hole between them. Right: the same two cells slimmer and pressed together, hole shut. Labels: open (swollen), shut (shrunk)."
   },
   {
    "term": "Xylem",
@@ -93,13 +93,13 @@
    "term": "Phloem",
    "meaning": "The tubes that carry sweet sap, made in the leaves, to the roots, fruits and growing tips.",
    "example": "Sweet neera from a cut coconut flower stalk is phloem sap.",
-   "art": "A coconut palm with a clay pot tied under a cut flower stalk, dripping with pale sweet sap."
+   "art": "A coconut palm with a cut flower stalk at the top; a clay pot is tied under the stalk, with pale sweet sap dripping into it. A small label points to the stalk: sweet sap, neera. Warm Indian coastal colours."
   },
   {
    "term": "Salinity",
    "meaning": "How salty water or soil is.",
    "example": "Sea water has a salinity of about 35 grams of salt in every litre.",
-   "art": "Three glasses of water labelled fresh, a little salty and sea strength, with piles of salt beside them."
+   "art": "Three tall glasses in a row: clear water, slightly cloudy water and a strongly salted one. Beside each, a pile of salt: tiny, small, big. Labels: fresh, a little salty, sea strength."
   },
   {
    "term": "Mangrove",
@@ -129,7 +129,8 @@
      "who": "Soil physicists",
      "explanation": "Say soil that looks wet may hold its water so tightly that roots cannot get it. Clay holds on harder than sand, so a plant can wilt in damp clay."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Osmosis: water crosses a thin skin toward the tighter grip",
@@ -151,7 +152,8 @@
      "who": "Jacobus van 't Hoff",
      "explanation": "In 1887 showed that the push of osmosis follows the same rules as the pressure of a gas. He received the first Nobel Prize in Chemistry in 1901."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "How a root takes water in",
@@ -173,7 +175,8 @@
      "who": "Henry Dixon and John Joly",
      "explanation": "In 1894 they explained that water is pulled up from the leaves as it evaporates, in a chain held by sticking together. Today most scientists say the pull, not the push, does most of the work."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Fungus helpers: reaching water a root cannot reach",
@@ -198,7 +201,8 @@
      "who": "Careful critics",
      "explanation": "In 2023 a review argued that some claims about a wood wide web are not yet proved. The fungi's role is real, but how much it moves between trees is still being argued."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "The slope from soil to sky",
@@ -220,7 +224,8 @@
      "who": "Some later scientists",
      "explanation": "Questioned whether a thin thread of water could be pulled so far without breaking. Experiments mostly support Dixon and Joly's view."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Leaves let water out: transpiration",
@@ -242,7 +247,8 @@
      "who": "Plant biologists today",
      "explanation": "It also cools the leaf, pulls water and minerals up from the roots, and carries the plant's water up on the slope."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Guard cells: how the holes in a leaf open and shut",
@@ -264,7 +270,8 @@
      "who": "Scientists who prefer 'automatic response'",
      "explanation": "Say it is a chemical chain in the cell that needs no choice. J. C. Bose, in the early 1900s, built instruments that showed plants responding, and the argument still goes on."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Why salt makes plants thirsty",
@@ -286,7 +293,8 @@
      "who": "Salt-stress researchers",
      "explanation": "Say that, after hours or days, the salt itself also harms the plant, as it builds up in leaves. The water problem comes first and the poison comes later."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Mangroves and other plants that can live with salt",
@@ -308,7 +316,8 @@
      "who": "Red mangrove (Rhizophora)",
      "explanation": "Keeps most of the salt out at the root, as a filter. Two kinds of mangrove, two answers to the same problem."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "A second set of tubes: sugar travels in the phloem",
@@ -330,7 +339,8 @@
      "who": "Some researchers",
      "explanation": "Think extra ways may help in very tall trees. The pressure flow idea is still the main one."
     }
-   ]
+   ],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1632,7 +1642,8 @@
      },
      "context": "In this last step, you use your numbers to say what happened, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt and the Sprouts: how salty is too salty for a seed?\": 40 whole green moong seeds, 4 steel katoris or small plates, 4 paper towels or squares of thin clean cotton cloth, 4 tumblers or jars, table salt, teaspoon and a tablespoon, marker and paper labels or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1850,7 +1861,8 @@
      },
      "context": "In this last step, you use your numbers to say what happened, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fan, Still Air or Bag: which sprig loses the most water?\": 3 identical small plastic water bottles, 3 sprigs of mint, cooking oil, 1 clear plastic bag, tape and a marker, kitchen scale that reads. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2003,7 +2015,8 @@
      "context": "In this last step, you link the cucumber to a plant's roots."
     }
    ],
-   "safety": "A grown-up cuts the cucumber with a sharp knife. The plain slices can be eaten afterwards. The salted and sugared slices are very salty or very sweet, so taste them carefully. Wash hands after."
+   "safety": "A grown-up cuts the cucumber with a sharp knife. The plain slices can be eaten afterwards. The salted and sugared slices are very salty or very sweet, so taste them carefully. Wash hands after.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Salted Slices: salt or sugar, which pulls more water out?\": 1 cucumber, 3 plates or katoris, level half teaspoon of salt and a level half teaspoon of sugar, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2176,7 +2189,8 @@
      "context": "In this last step, you link the strip to leaves, soil and fields."
     }
    ],
-   "safety": "Salt water is not for drinking. Wipe up spills so nobody slips."
+   "safety": "Salt water is not for drinking. Wipe up spills so nobody slips.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Leave the Salt Behind: a paper strip that grows a crust\": 2 strips of dark cotton cloth, 2 tall glasses or jars, 2 teaspoons of salt stirred into 100 millilitres of water, 2 pencils or chopsticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2319,7 +2333,8 @@
      "context": "In this last step, you say what the staircase shows."
     }
    ],
-   "safety": "Use scissors with care. Young children use blunt scissors, or tear the strips instead."
+   "safety": "Use scissors with care. Young children use blunt scissors, or tear the strips instead.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The String Staircase: draw the slope that pulls water to the sky\": roll of sticky tape, ruler in millimetres and a pencil, big table or a clear patch of floor, 6 small paper labels with the names of the places. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [],
@@ -2463,7 +2478,8 @@
      "context": "In this last step, you judge the rescue and think of a better way."
     }
    ],
-   "safety": "A grown-up pokes the holes (use a skewer or the point of scissors, pressed into the cup on a board). Salty water is not for drinking. Do not eat the methi sprouts from this test. Wipe up spills."
+   "safety": "A grown-up pokes the holes (use a skewer or the point of scissors, pressed into the cup on a board). Salty water is not for drinking. Do not eat the methi sprouts from this test. Wipe up spills.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rescue the Salty Pot: bring back soil that sea water has spoilt\": 2 curd cups or plastic cups of 250 millilitres or more, 2 saucers or trays, 300 grams of dry garden soil or potting soil, half a teaspoon of salt, 600 millilitres of plain water in a jug, 16 methi. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3154,7 +3170,7 @@
    "A mangrove and the sea water each try to hold on to water, and the mangrove holds on tighter. Who is winning, and does anyone lose?",
    "A plant thickens her sap when the soil dries. Is she deciding, or is it just happening? How could you ever tell the difference?"
   ],
-  "art": "A rice seedling standing in a flooded field of brown water, with a drawing of a root hair beside her showing water drops being held back by clumps of salt."
+  "art": "A rice seedling standing in a flooded field of muddy brown water. Beside it, a large circle shows a magnified root hair with water drops stuck to clumps of salt, held back and unable to enter. Labels: salty water, root hair."
  },
  "how_we_found_out": {
   "story": "In 1894, Henry Dixon and John Joly, two scientists in Dublin, said that a tree pulls her water up from the top, and that the water holds together in an unbroken thread that is pulled tight, like a rope. Many scientists did not believe it. A pulled thread of water, they said, should snap. And nobody could measure the pull inside a living tree. In the early 1960s, Per Scholander, a Norwegian-born scientist working in the United States, found a way. He cut a leafy twig and sealed it in a metal chamber, with the cut end poking out. Then he slowly raised the gas pressure around the leaves. When a drop of sap just showed at the cut end, the gas pressure matched how hard the twig had been pulling its water. He measured pulls many times stronger than the pressure of the air around us. The thread of water had not snapped. Scientists still argue about some details.",

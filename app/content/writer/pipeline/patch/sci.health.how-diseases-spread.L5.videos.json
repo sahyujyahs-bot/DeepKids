@@ -1,0 +1,38 @@
+{
+ "unit": "sci.health.how-diseases-spread.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "John Snow and the 1854 Broad Street cholera outbreak",
+    "channel": "Harvard Online",
+    "mins": 8,
+    "youtube": "lNjrAXGRda4",
+    "why": "John Snow's map of cholera deaths traced the outbreak to one water pump."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Learning from smallpox: How to eradicate a disease - Julie Garon and Walter A. Orenstein",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "oBSandHijDc",
+    "why": "Ring vaccination and searching for cases helped end smallpox, which shows how knowing spread helps."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Understanding Biosafety Levels",
+    "channel": "Microbiology Mantra",
+    "mins": 3,
+    "youtube": "xNYASNEdgg8",
+    "why": "The four biosafety levels are explained, with the highest level used for the most dangerous germs."
+   }
+  }
+ ]
+}

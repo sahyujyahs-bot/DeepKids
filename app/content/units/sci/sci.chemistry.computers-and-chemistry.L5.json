@@ -1,0 +1,4422 @@
+{
+ "id": "sci.chemistry.computers-and-chemistry.L5",
+ "title": "Chemistry on computers: molecules made of numbers, what learning programs can and cannot predict, and the atoms every computer is made of",
+ "level": 5,
+ "summary": {
+  "text": "A chain of ten beads can be folded on squared paper in 2,034 different ways, and a real protein chain has hundreds of beads. So how does a protein find their one shape in under a second, and can a computer find that shape too? In this lesson you fold a paper chain and hunt for its best shape without trying every one. You learn how a molecule is stored as numbers and why such sums are slow. You learn how a program called AlphaFold learned from fifty years of other people's measurements. Then you weigh the claims for programs that design medicines and materials. You meet molecules that copy themselves and follow a computer's own atoms from the mine to the recycler.",
+  "art": "A chain of ten beads, five dark and five light, folded into a compact shape on squared paper, beside a laptop showing a twisted ribbon model of a protein."
+ },
+ "intro": {
+  "hook": "Take a shoelace and drop it on the table ten times. Does it ever land in the same shape twice?",
+  "text": "A shoelace lands differently every time. A protein is also a long chain, far thinner than any lace. Yet each kind of protein folds into the same exact shape, every time, in less than a second. That shape decides what job the protein does in a living cell. For fifty years, working out that shape from the chain was one of the great unsolved problems of science.",
+  "art": "A shoelace lying in a loose tangle on a table, and beside it a small neat folded chain of beads."
+ },
+ "outcomes": [
+  "I can explain how a computer stores a molecule as a list of numbers, and why that list is a model and not the molecule.",
+  "I can say why simulating a molecule takes so many steps, and why sums that include electrons grow so quickly.",
+  "I can fold a paper chain to find a good shape, and explain why I cannot be sure it is the best without checking every fold.",
+  "I can say what AlphaFold learned from, what it predicts well, and two things it cannot do.",
+  "I can weigh a claim that a program has 'designed' a medicine or a material by asking what was tested on the real thing.",
+  "I can describe one molecule that copies itself and say why scientists do not call such a molecule alive.",
+  "I can explain why a chip and a battery are products of chemistry, and where their atoms go when a device is thrown away.",
+  "I can state the safety rules for old devices and batteries."
+ ],
+ "explanations": [
+  {
+   "concept": "Calculating instead of mixing",
+   "status": "defined",
+   "definition": "Computational chemistry is the use of calculation, done by computer, to predict how atoms and molecules behave.",
+   "description": "Computational chemistry means predicting how atoms and molecules behave by doing sums on a computer. A chemist who wants to know what two substances will do can mix them and watch. Is there another way? Atoms follow rules. If the rules are known, the result could in principle be worked out with numbers before any flask is touched. Take the making of water, 2 H2 + O2 → 2 H2O. A chemist burns hydrogen in oxygen and sees water form. A computer would try to predict the same thing from the rules for the electrons in each atom. In 1929 the physicist Paul Dirac wrote that the laws needed for the whole of chemistry were already known. The trouble, he added, was that the equations were far too hard to solve. For one hydrogen atom they can be solved exactly with pencil and paper. For a molecule of water they already cannot. So the history of chemistry on computers is the history of clever shortcuts, and of checking each shortcut against a real experiment.",
+   "examples": [
+    "A new medicine may be chosen from lakhs of candidate molecules. Calculating first can tell chemists which few hundred are worth making.",
+    "Some things cannot be mixed in a laboratory at all, such as the chemistry in the centre of a planet. There, calculation is the main tool.",
+    "A weather forecast is the same kind of thing: known rules, enormous sums, and a daily check against what really happens."
+   ],
+   "perspectives": [
+    {
+     "who": "Paul Dirac, 1929",
+     "explanation": "In principle chemistry is applied physics. The rules are complete, and what remains is the labour of calculation."
+    },
+    {
+     "who": "Many working chemists",
+     "explanation": "In practice the shortcuts needed to finish the sums bring in errors that nobody can size in advance. A calculation is a suggestion until a real experiment agrees with it."
+    }
+   ],
+   "art": "A chemist's bench split in two: on the left two flasks being poured together, on the right a page of sums with a small molecule drawing at the bottom.",
+   "context": "This card asks if the results of chemistry can be worked out by calculation, and what Paul Dirac said about it in 1929.",
+   "tier": "req",
+   "more": [
+    "Every atom has a centre with protons in it. Around the centre are electrons, in layers called shells. An atom has as many electrons as protons.",
+    "The first shell holds 2 electrons. The second holds 8. The third holds 8 more, for the first 20 elements. Electrons fill the inner shells first.",
+    {
+     "type": "atom",
+     "title": "Hydrogen and oxygen, every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron. It is in the outer shell, which has room for 1 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 protons, so 8 electrons: 2 in the first shell and 6 in the second. Room for 2 more."
+      }
+     ]
+    },
+    "The outer electrons are the ones that meet other atoms. Hydrogen and oxygen share them, and that makes water.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule become two water molecules. There are 4 hydrogen atoms and 2 oxygen atoms on each side. Oxygen shares 2 pairs in O2. In water it shares 1 pair with each hydrogen.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "A molecule as a list of numbers",
+   "status": "defined",
+   "definition": "A molecular model in a computer is a list that gives each atom's kind and its position. A bit is the smallest piece of stored information: a 0 or a 1.",
+   "description": "A bit is the smallest piece of stored information: a 0 or a 1. A computer holds no atoms of the thing it calculates about. It holds numbers, stored as bits. To put a water molecule into a computer, you write down what each of its three atoms is and where it sits. A position needs three numbers: how far along, how far across and how far up. So water, H2O, is nine numbers and three labels. A protein of 5,000 atoms is 15,000 numbers. The program then applies rules to the numbers and produces new numbers. Everything depends on whether the rules are good copies of what real atoms do. The list is a model, in the way a map is a model of a town. It can be very useful and still leave things out.",
+   "examples": [
+    "The picture of a molecule on a screen, with coloured balls and sticks, is drawn from the list. Real atoms have no colour and no sticks.",
+    "Scientists across the world share such lists freely. The Protein Data Bank, begun in 1971, holds the measured positions of the atoms in more than two lakh proteins and other large molecules.",
+    "A photo on a phone is also a list of numbers. Deleting it does not remove a single atom from the phone."
+   ],
+   "perspectives": [],
+   "one_view": "How molecules are stored in computers is a matter of agreed practice. What the model leaves out is taken up card by card below.",
+   "art": "A water molecule drawn as three balls, with a dotted line from each ball to a row of three numbers in a small table.",
+   "context": "This card explains how a molecule is turned into numbers, and that the numbers are a model.",
+   "tier": "req",
+   "more": [
+    "Here is the water molecule that the list describes. The oxygen atom shares one pair of electrons with each hydrogen atom. The list gives only the kinds and positions of the three atoms. The rules for the shared pairs must come from the program.",
+    {
+     "type": "molecule",
+     "title": "Water, H2O: three atoms, two shared pairs",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen keeps 2 pairs of its outer electrons to itself and shares 2 with the hydrogens."
+    }
+   ]
+  },
+  {
+   "concept": "Balls and springs, tiny steps",
+   "status": "defined",
+   "definition": "Molecular dynamics is a way of simulating matter in which the computer works out the push and pull on every atom, moves each atom a tiny distance, and repeats.",
+   "description": "Molecular dynamics is a way of simulating matter in which the computer works out the push and pull on every atom, moves each atom a tiny distance, and repeats. The simplest useful shortcut treats each atom as a small ball and each bond as a spring. Balls that are not bonded attract each other weakly from a distance and repel when they come too close. The computer adds up the pushes and pulls on every ball. It moves each ball a tiny step in the direction of the total push. Then it does the whole sum again. Run this millions of times and the balls behave much like a real liquid. In 1964 Aneesur Rahman, a physicist born in Hyderabad, simulated 864 atoms of liquid argon in this way. His results matched measurements of real argon. In 1971 he and Frank Stillinger simulated liquid water. Rahman is sometimes called the father of molecular dynamics.",
+   "examples": [
+    "The first such simulation, by Berni Alder and Thomas Wainwright in 1957, used hard balls that only bounced.",
+    "Charusita Chakravarty of the Indian Institute of Technology Delhi used simulations to study why water behaves so unlike other liquids. The lesson on the properties of water has those oddities.",
+    "India's first supercomputer, PARAM, was built in Pune in 1991 after the country was refused permission to buy one from abroad."
+   ],
+   "perspectives": [],
+   "one_view": "The method and Rahman's part in founding it are well recorded. Science has no final answer to what matter is. This method needs only to know how atoms push and pull.",
+   "art": "A box of small balls joined in pairs by springs, with a short arrow on each ball showing the direction of its next small move.",
+   "context": "This card describes molecular dynamics and the work of Aneesur Rahman, who was born in Hyderabad.",
+   "tier": "req",
+   "more": [
+    "Argon is the atom in that first simulation. It has 18 electrons: 2, 8 and 8. Its outer shell is full, so argon makes no bonds, and balls with no springs are a fair model of it.",
+    {
+     "type": "atom",
+     "title": "Argon: a full outer shell",
+     "atoms": [
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "18 electrons: 2, 8, 8. It shares nothing, so each atom is a lone ball."
+      }
+     ]
+    },
+    "A spring stands in for a bond. A bond is a pair of electrons shared by two atoms, as in a hydrogen molecule.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen, H2: one shared pair is the bond the spring stands for",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Each hydrogen atom brings 1 electron. The pair is held between both atoms."
+    }
+   ]
+  },
+  {
+   "concept": "Why simulation is slow",
+   "status": "defined",
+   "definition": "A time step is the small jump in time between one calculation of the atoms' positions and the next. In molecular simulations it is about one femtosecond, a millionth of a billionth of a second.",
+   "description": "A time step is the small jump in time between one calculation of the atoms' positions and the next. Atoms jiggle extremely fast. A bond between two atoms stretches and shrinks about ten million million times a second. To follow that motion without the sums going wrong, each step must be far shorter than one jiggle. So the step is about one femtosecond, a millionth of a billionth of a second. To simulate even one millionth of a second, the computer must do a thousand million steps, each with sums for every atom. That is 1 millionth of a second ÷ 1 femtosecond = a thousand million steps. In 1977 Andrew McCammon, Bruce Gelin and Martin Karplus ran the first simulation of a protein. It covered about nine millionths of a millionth of a second. Many proteins take a thousandth of a second or longer to fold. That gap is why folding could not simply be watched on a computer.",
+   "examples": [
+    "In 2000 Vijay Pande's group at Stanford University began Folding@home. Volunteers let their home computers run pieces of a simulation while idle, and lakhs of people joined.",
+    "A specially built machine called Anton first reached a thousandth of a second for a small protein in about 2010.",
+    "Martin Karplus, Michael Levitt and Arieh Warshel shared the Nobel Prize in Chemistry in 2013 for methods that mix quick ball-and-spring sums with slower, finer ones."
+   ],
+   "perspectives": [],
+   "one_view": "The size of the time step follows from how fast bonds vibrate, which is measured. Nobody disputes why these simulations are slow.",
+   "art": "A long strip of film with millions of nearly identical frames of a wiggling chain, and a clock at the end that has moved by only a hair's width.",
+   "context": "This card explains why simulating a molecule needs so many steps that even fast computers cover only an instant.",
+   "tier": "req",
+   "more": [
+    "The bond in the hydrogen picture above is the one that stretches and shrinks, millions of millions of times a second. Each step of the simulation moves the two atoms a tiny way along that bond."
+   ]
+  },
+  {
+   "concept": "Electrons and quantum sums",
+   "status": "defined",
+   "definition": "Quantum chemistry calculates where the electrons of a molecule are likely to be, using the rules of quantum physics. The work needed rises steeply as the molecule gets bigger.",
+   "description": "Quantum chemistry calculates where the electrons of a molecule are likely to be, using the rules of quantum physics. The work needed rises steeply as the molecule gets bigger. Balls and springs cannot show a bond breaking or forming, because bonds are made of electrons, and springs do not snap and rejoin. Take H2 → 2 H, a hydrogen molecule splitting into two atoms. A spring would only stretch. For reactions, the electrons must be calculated. Electrons obey quantum rules. Each one is spread out as a cloud of chances, and every electron affects every other. A widely used method was built on ideas that Walter Kohn published in 1964 and 1965. It asks only how the total cloud is spread. With it, doubling the size of the molecule makes the work about eight times as great, which is 2 × 2 × 2 = 8. The most exact everyday method is far worse: doubling the molecule makes the work over a hundred times as great, which is 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128. Kohn and John Pople shared the Nobel Prize in 1998.",
+   "examples": [
+    "For a molecule of a few atoms, quantum sums can match experiment to many decimal places.",
+    "For a protein of thousands of atoms, the most exact methods are out of reach of any computer that exists.",
+    "The lesson on the inside of the atom gives the quantum picture of electrons in shells."
+   ],
+   "perspectives": [
+    {
+     "who": "Users of the quick method based on Kohn's work",
+     "explanation": "It is accurate enough for most questions and can handle hundreds of atoms. Most computed chemistry in the world is done this way."
+    },
+    {
+     "who": "Critics among theoretical chemists",
+     "explanation": "The quick method contains a part that nobody knows exactly, so users choose among hundreds of recipes for it. For some molecules the recipes disagree, and it is not always possible to know beforehand which to trust."
+    }
+   ],
+   "art": "Two bars side by side, the second twice as wide, and above them two towers of blocks: the first one block high, the second eight blocks high.",
+   "context": "This card explains why calculations that include electrons become so costly as molecules grow.",
+   "tier": "req",
+   "more": [
+    "Take H2 → 2 H as a picture. The bond is one shared pair. To break it, each atom must take back its own electron. A spring cannot do that, but the electron sums can.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2 → 2 H",
+       "say": "One hydrogen molecule splits into two hydrogen atoms. There are 2 hydrogen atoms on each side. The shared pair splits and each atom keeps 1 electron.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "Ramachandran's map of allowed twists",
+   "status": "defined",
+   "definition": "The Ramachandran plot is a chart of which pairs of twist angles are possible at each link of a protein chain. Other pairs would make atoms bump into each other.",
+   "description": "The Ramachandran plot is a chart of which pairs of twist angles are possible at each link of a protein chain. Other pairs would make atoms bump into each other. Long before fast computers, a team in Madras showed what calculation could do for the chemistry of living things. A protein chain can twist at each link. In 1963 G. N. Ramachandran, with C. Ramakrishnan and V. Sasisekharan, asked which twists are possible at all. They treated atoms as hard balls of known size and worked out, for every pair of twist angles, whether any two balls would overlap. Most pairs were forbidden. Only a few regions of the chart were allowed. When protein shapes were later measured, their twists fell inside those regions. Other lessons tell more of Ramachandran's work. Every protein shape proposed today, by a person or a program, is still checked against his chart.",
+   "examples": [
+    "A link whose twist falls in a forbidden region is a warning that the proposed shape has a mistake.",
+    "The team did much of the arithmetic by hand and on an early computer at the University of Madras.",
+    "Ramachandran was born in Ernakulam in Kerala. He never received a Nobel Prize, which many scientists consider an oversight."
+   ],
+   "perspectives": [],
+   "one_view": "The chart follows from the measured sizes of atoms, and measured proteins confirm it.",
+   "art": "A square chart with two axes marked as twist angles, mostly blank, with three shaded islands, and a short piece of protein chain twisting beside it.",
+   "context": "This card tells how a team in Madras calculated which shapes a protein chain can take, before the shapes were measured.",
+   "tier": "opt"
+  },
+  {
+   "concept": "The protein folding problem",
+   "status": "defined",
+   "definition": "The protein folding problem is the task of working out the three-dimensional shape of a protein from the order of the amino acids in the chain.",
+   "description": "The protein folding problem is the task of working out the three-dimensional shape of a protein from the order of the amino acids in the chain. A protein is a chain of small units called amino acids, of twenty kinds, joined end to end: amino acid + amino acid → two-unit chain + H2O. Each join gives off one water molecule. In the 1960s Christian Anfinsen showed that a protein unfolded in a test tube will fold back into the same shape by herself. So the order of the chain holds the instructions. The lesson on molecules gives Cyrus Levinthal's sum, which shows that a chain cannot be trying every possible shape. In the Folding Chain Test you meet the same wall with only ten beads. For decades many groups claimed to have programs that could predict shapes. In 1994 John Moult and Krzysztof Fidelis began a contest, called CASP, to test such claims fairly. Predictors are given chains whose shapes have just been measured and not yet published. Nobody can peek at the answer.",
+   "examples": [
+    "A score of 100 in the contest would be a perfect match to the measured shape. On the hardest chains the best scores rose only from about 20 in 1994 to about 40 by 2016.",
+    "The measured shapes come from experimenters who spend months or years on a single protein, using X-rays, magnets or electron microscopes.",
+    "A blind test of this kind is how the lesson on questioning evidence says any strong claim should be checked."
+   ],
+   "perspectives": [],
+   "one_view": "The problem and the contest are matters of record. Whether the problem is now solved is debated, in a card below.",
+   "art": "A straight string of coloured beads on the left, an arrow, and the same string folded into a compact knot-like shape on the right, with a sealed envelope marked 'answer' between them.",
+   "context": "This card states the protein folding problem and describes the blind contest set up to test predictions.",
+   "tier": "req",
+   "more": [
+    "Glycine is the smallest amino acid. Its atoms are carbon, hydrogen, nitrogen and oxygen, held by shared pairs.",
+    {
+     "type": "molecule",
+     "title": "Glycine, an amino acid",
+     "formula": "C2H5NO2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0.6
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": 1.5
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": -0.3
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": -1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 1.15
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0.6
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.3,
+       "y": 1.75
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 3.45,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.4,
+       "y": 0.6
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       3,
+       5,
+       1
+      ],
+      [
+       3,
+       6,
+       1
+      ],
+      [
+       6,
+       7,
+       2
+      ],
+      [
+       6,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       1
+      ]
+     ],
+     "say": "Carbon shares 4 pairs, nitrogen 3 and oxygen 2. The OH end is where the water leaves."
+    },
+    "To join two glycines, one hydrogen from the nitrogen end of one leaves, with an OH from the other. Together they are a water molecule. The carbon and nitrogen then share a pair.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "amino acid + amino acid → two-unit chain + H2O",
+       "say": "Two amino acids join into a chain of two units, and one water molecule goes free for each join."
+      },
+      {
+       "eq": "2 C2H5NO2 → C4H8N2O3 + H2O",
+       "say": "Two glycines become one two-unit chain and one water. On each side there are 4 carbon, 10 hydrogen, 2 nitrogen and 4 oxygen atoms.",
+       "pic": [
+        {
+         "formula": "C2H5NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": -0.3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 1.15
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.3,
+           "y": 0.6
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.3,
+           "y": 1.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 3.45,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.4,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "C2H5NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": -0.3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 1.15
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.3,
+           "y": 0.6
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.3,
+           "y": 1.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 3.45,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.4,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "C4H8N2O3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": -0.3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 1.15
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.3,
+           "y": 0.6
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.3,
+           "y": 1.75
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 3.45,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.45,
+           "y": -1.15
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 4.6,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.6,
+           "y": 1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.6,
+           "y": -0.55
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 5.75,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 5.75,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 6.9,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 7.85,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ],
+          [
+           8,
+           10,
+           1
+          ],
+          [
+           10,
+           11,
+           1
+          ],
+          [
+           10,
+           12,
+           1
+          ],
+          [
+           10,
+           13,
+           1
+          ],
+          [
+           13,
+           14,
+           2
+          ],
+          [
+           13,
+           15,
+           1
+          ],
+          [
+           15,
+           16,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "Players beat the programs",
+   "status": "defined",
+   "definition": "Citizen science is research in which people who are not professional scientists take a real part in the work.",
+   "description": "Citizen science is research in which people who are not professional scientists take a real part in the work. Before learning programs took the lead, people did something surprising. In 2008 a team at the University of Washington, including David Baker, Zoran Popović and Seth Cooper, released a free game called Foldit. Players pull and twist a protein chain on screen and score points for shapes that real chemistry would favour. Most players had never studied biochemistry. In 2011 Foldit players worked out the shape of a protein from a virus that infects monkeys, in about three weeks. Scientists had tried for years and failed. The players' shape was good enough for the experimenters to finish the job. The paper listed the player groups among its authors. People turned out to be very good at seeing where a tangled shape could be improved.",
+   "examples": [
+    "In the Folding Chain Test you use the same skill: you look at a fold and see which bend to change.",
+    "Later versions of the game let players design brand-new proteins, and some of those were made in the laboratory and found to fold as designed.",
+    "Bird counts by volunteers, in India and elsewhere, are another form of citizen science."
+   ],
+   "perspectives": [],
+   "one_view": "The Foldit results were published and checked by experiment.",
+   "art": "A computer screen showing a twisted ribbon with a hand cursor pulling one loop, and a score counter rising in the corner.",
+   "context": "This card tells how players of a computer game solved a protein shape that had defeated scientists.",
+   "tier": "opt"
+  },
+  {
+   "concept": "AlphaFold and who to thank",
+   "status": "defined",
+   "definition": "AlphaFold is a learning program, made by the company DeepMind, that predicts the shape of a protein from the order of the chain. The program learned from the measured shapes stored in the Protein Data Bank.",
+   "description": "AlphaFold is a learning program, made by the company DeepMind, that predicts the shape of a protein from the order of her chain. In the contest of 2020, one entry scored about 92 out of 100 across the test proteins, close to the accuracy of experiments. It was AlphaFold 2. Other lessons mention this result. Here is how it was done, and by whom. The program was not given the rules of chemistry. It was shown about 1,70,000 chains with their measured shapes, taken from the Protein Data Bank, and adjusted itself until it could reproduce them. It was also shown how each chain differs among related living beings. In 2024 the Nobel Prize in Chemistry went half to David Baker, for designing new proteins by computer, and half to Demis Hassabis and John Jumper of DeepMind. The paper describing AlphaFold 2 has more than thirty authors.",
+   "examples": [
+    "By 2022 the team had released predicted shapes for about 20 crore proteins, free for anyone to use.",
+    "Each of the 1,70,000 measured shapes was the work of experimenters, and their journals had required them to share the results openly. Helen Berman was one of those who started the data bank that kept them.",
+    "Without John Moult's contest, there would have been no agreed way to show that the program worked."
+   ],
+   "perspectives": [
+    {
+     "who": "The Nobel committee for chemistry, 2024",
+     "explanation": "A fifty-year-old problem was cracked by a new kind of method. The leaders who conceived and directed that work deserve the prize."
+    },
+    {
+     "who": "Many structural biologists",
+     "explanation": "The program is a distillation of half a century of painstaking measurements by thousands of people, given away freely. A prize can name three people at most, and the achievement belongs to a far larger community."
+    },
+    {
+     "who": "Scientists concerned about companies in research",
+     "explanation": "Only a few very rich companies can afford the computers and staff that such programs need. If the key tools of science are owned by companies, they decide what is shared and when."
+    }
+   ],
+   "art": "A large pyramid of small blocks, each block a tiny protein shape with a person beside it, and at the top a single glowing computer.",
+   "context": "This card explains how AlphaFold learned to predict protein shapes and gives three views on who deserves the credit.",
+   "tier": "req"
+  },
+  {
+   "concept": "What AlphaFold cannot do",
+   "status": "debated",
+   "definition": "A prediction of a protein's shape is a best estimate of one arrangement of the chain. It is not a measurement, and it does not show how the chain reaches that shape.",
+   "description": "A prediction of a protein's shape is a best estimate of one arrangement of the chain. It is not a measurement, and it does not show how the chain reaches that shape. News reports said the folding problem was solved. Scientists are more careful. The program predicts the final shape and says nothing about the path by which a real chain folds. So the question Levinthal raised is still open. Many proteins have no single shape. Some have floppy parts, and some switch between two shapes as they work. The program draws one answer anyway. It is weaker at saying how a single changed amino acid alters a protein, which is what doctors often need. And it is weaker for kinds of proteins that are scarce in its training data. In 2024 the company announced AlphaFold 3 without at first releasing the program. Many scientists protested in an open letter. It was released to researchers some months later.",
+   "examples": [
+    "The program attaches a confidence score to each part of a predicted shape. Careful users treat low-confidence parts as unknown.",
+    "Roughly a third of the proteins in human cells are thought to have long floppy regions with no fixed shape.",
+    "A predicted shape has often helped experimenters finish a measurement in days that would have taken months."
+   ],
+   "perspectives": [
+    {
+     "who": "John Moult, founder of the contest",
+     "explanation": "In 2020 he said that, for single protein chains, the problem of predicting the shape was in some sense solved."
+    },
+    {
+     "who": "Biophysicists who study how proteins move",
+     "explanation": "Knowing the final shape was only one part. How a chain folds, how a chain misfolds in disease, and how a protein changes shape while working are all still unsolved."
+    },
+    {
+     "who": "Experimental structural biologists",
+     "explanation": "A prediction is a hypothesis. Important shapes still have to be measured, and the program's skill will stall if people stop making new measurements for it to learn from."
+    }
+   ],
+   "art": "A protein ribbon drawn half in firm dark lines and half in faint dotted lines, with a question mark over the dotted half.",
+   "context": "This card lists what AlphaFold cannot do and gives three views on whether the folding problem is solved.",
+   "tier": "rec"
+  },
+  {
+   "concept": "What a learning program is",
+   "status": "idea",
+   "definition": "A learning program, often called artificial intelligence or AI, is a program whose rules are not written by a person. It adjusts millions of internal numbers until its outputs match a large set of examples.",
+   "description": "A learning program, often called artificial intelligence or AI, is a program whose rules are not written by a person. It adjusts millions of internal numbers until its outputs match a large set of examples. The lesson on brains and computers lets you act out such a program with saucers of beans. The point to carry here is this. A learning program holds no rules of chemistry except the patterns it has drawn from its examples. Where its examples are many and good, it can be astonishingly accurate. Where they are few, it may be wrong, and it will usually give its wrong answer with the same smoothness as a right one. It cannot run an experiment. So in chemistry it is a maker of suggestions. Nobody can say if anything is experienced inside such a program. Science has no agreed definition of mind, for machines or for living beings.",
+   "examples": [
+    "A program trained on medicines for humans may fail on molecules unlike any it has seen, without warning.",
+    "A program trained on published results learns from successes. Failed experiments are seldom published, so it never sees them.",
+    "The word 'intelligence' in the name describes what the program does and settles nothing about what it is."
+   ],
+   "perspectives": [
+    {
+     "who": "Many computer scientists",
+     "explanation": "These programs fit patterns in numbers. Their skill is real and narrow, and talk of understanding is a figure of speech."
+    },
+    {
+     "who": "Geoffrey Hinton, a computer scientist and 2024 Nobel prize winner in physics",
+     "explanation": "He has argued that large language programs do understand the words they use, in a way close to how people do, because to predict the next word well they must build up features of what the words mean. Many other computer scientists disagree."
+    },
+    {
+     "who": "Philosophers who hold that mind is present throughout nature",
+     "explanation": "On this view the question is not which things have a mind and which have none. It is how mind is organised in each kind of thing. A program on a chip would then be one more arrangement of matter to ask the question about."
+    }
+   ],
+   "art": "A funnel into which thousands of small labelled cards are poured, with a single answer card coming out of the bottom and a person holding it up to check against a flask.",
+   "context": "This card says what a learning program does in chemistry and what remains unknown about such programs.",
+   "tier": "rec"
+  },
+  {
+   "concept": "Medicines designed by computer",
+   "status": "debated",
+   "definition": "Computer-aided drug design uses calculation or learning programs to choose or invent molecules that are likely to act on a chosen target in the body.",
+   "description": "Computer-aided drug design uses calculation or learning programs to choose or invent molecules that are likely to act on a chosen target in the body. Most medicines are small molecules that fit onto a protein and change what that protein does: protein + medicine ⇌ protein–medicine complex. The two-way arrow means the medicine can attach to the protein and come off again. The lesson on chemistry in industry has a key-and-lock model of this. Computers have helped choose such molecules since the 1980s, and several HIV and flu medicines owe their design partly to calculation. Learning programs are the newer tool. In 2020 a team at the Massachusetts Institute of Technology, led by Regina Barzilay and James Collins, trained a program on a few thousand molecules. They let it rank many millions. It picked out one that killed bacteria resistant to other antibiotics, in dishes and in mice. They named it halicin. That is real. So is the rest of the road. A candidate must still pass years of trials in people, and about nine in ten fail there.",
+   "examples": [
+    "By 2025 several medicines found with the help of learning programs were in trials in people. By late 2026, reports said that none had yet been approved.",
+    "A program can judge if a molecule fits a protein. It is far less able to predict what else the molecule will do in a whole living body.",
+    "The lesson on the medicine of tomorrow shows how a new treatment earns trust, trial by trial."
+   ],
+   "perspectives": [
+    {
+     "who": "Founders of companies that use learning programs to find medicines",
+     "explanation": "The programs cut the early search from years to months and find molecules that no chemist would have thought of. Faster starts will mean more medicines."
+    },
+    {
+     "who": "Derek Lowe, a medicinal chemist who writes about drug discovery",
+     "explanation": "He has written that early discovery is a small part of the time and money, compared with trials in people. Most candidates fail there, often because the target is wrong or the medicine does harm, and no program yet predicts these well. Until those failures fall, he expects the speed-up to be modest."
+    }
+   ],
+   "art": "A long road with many small molecule shapes entering at one end, most dropping out at gates along the way, and one reaching a medicine strip at the far end.",
+   "context": "This card looks honestly at what computers have and have not yet done for the finding of new medicines.",
+   "tier": "rec",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "protein + medicine ⇌ protein–medicine complex",
+       "say": "The two arrows say the join can go both ways. The medicine sticks to the protein and comes off again, and the balance of the two decides how well it works."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "Designing materials",
+   "status": "debated",
+   "definition": "Materials discovery is the search for new solid substances with useful properties, such as better battery materials. A predicted material is one that calculation says should be stable, and that nobody may yet have made.",
+   "description": "Materials discovery is the search for new solid substances with useful properties, such as better battery materials. A predicted material is one that calculation says should be stable, and that nobody may yet have made. In November 2023 DeepMind announced that a learning program had predicted 22 lakh new crystal structures. The company said that about 3,80,000 of them should be stable enough to make. News reports spoke of centuries of discovery done at a stroke. A second paper described a robot laboratory that had made 41 new materials in 17 days. Then other chemists looked closely. Some of the 'new' materials were known ones with a few atoms swapped. Some contained elements too rare or too radioactive to be of use. And several of the robot's products, re-examined, appeared to be mixtures of known substances and not the new ones claimed. The authors answered some of these points. Nobody had lied. But 'predicted to be stable' had been reported as 'discovered'.",
+   "examples": [
+    "The Materials Project, begun in 2011 by Kristin Persson and Gerbrand Ceder, is an open store of calculated properties for more than a lakh of materials. Battery researchers use it daily.",
+    "A solid that is stable in a calculation at the coldest possible temperature may fall apart, or never form, at room temperature.",
+    "To be useful, a new material must also be affordable to make in tonnes."
+   ],
+   "perspectives": [
+    {
+     "who": "The DeepMind team and its supporters",
+     "explanation": "The predictions are a map of where to look. Even if a small share prove useful, that is thousands of leads that nobody had before."
+    },
+    {
+     "who": "Solid-state chemists such as Anthony Cheetham, Ram Seshadri, Robert Palgrave and Leslie Schoop",
+     "explanation": "A list of formulas is not a discovery. A material is discovered when someone makes it, proves what it is, and shows that it does something. By that test the announcements claimed too much."
+    }
+   ],
+   "art": "A huge wall of small crystal drawings stretching into the distance, with a single chemist at a bench in front holding up one real crystal to the light.",
+   "context": "This card tells the story of a much-reported claim about new materials and of the chemists who tested it.",
+   "tier": "opt"
+  },
+  {
+   "concept": "Directed evolution",
+   "status": "defined",
+   "definition": "Directed evolution is a laboratory method that improves a protein by making many slightly changed copies, testing them all, keeping the best, and repeating.",
+   "description": "Directed evolution is a laboratory method that improves a protein by making many slightly changed copies, testing them all, keeping the best, and repeating. Calculation is one way to get a better molecule. There is a second way that needs no prediction at all. In the 1990s the engineer Frances Arnold wanted enzymes, the proteins that speed up reactions, to work in conditions that living cells never meet. An enzyme turns a substance into a product while staying unchanged: substrate + enzyme → product + enzyme. The enzyme stands on both sides because she is not used up. She did not try to calculate what to change. She copied the gene for the enzyme with random small mistakes, made thousands of versions, and tested which worked best. She took the winner and repeated the cycle. After a few rounds the enzyme was hundreds of times better, in ways nobody had predicted. She shared the Nobel Prize in Chemistry in 2018. Today the two roads are joined. Programs propose new proteins, and laboratory evolution polishes them.",
+   "examples": [
+    "Enzymes improved in this way are used to make medicines and washing powders with less waste.",
+    "In 2003 David Baker's group designed by computer a small protein with a fold not known in any living being. They made the protein and measured that the chain folded as designed.",
+    "Farmers used a slower form of the same method for thousands of years when they kept seed from their best plants."
+   ],
+   "perspectives": [
+    {
+     "who": "Frances Arnold",
+     "explanation": "Nature's own method of trial and selection finds answers that our understanding is not yet good enough to design. It is wiser to use it than to wait until we can calculate everything."
+    },
+    {
+     "who": "Protein designers such as David Baker",
+     "explanation": "Evolution can only improve what already exists, by small steps. Calculation can jump to proteins that no living being has ever made."
+    }
+   ],
+   "art": "A circle of four steps with arrows: one enzyme shape, many slightly different copies, a test with one copy glowing brightest, and that winner going round again.",
+   "context": "This card describes directed evolution, a way of improving proteins by testing many versions and keeping the best.",
+   "tier": "opt",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "substrate + enzyme → product + enzyme",
+       "say": "The enzyme joins the substrate, helps it change into the product, and comes out unchanged. That is why it is written on both sides."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "The computer is made by chemistry",
+   "status": "defined",
+   "definition": "A computer chip is a thin slice of extremely pure silicon carrying billions of tiny switches, built up layer by layer through chemical steps.",
+   "description": "A computer chip is a thin slice of extremely pure silicon carrying billions of tiny switches, built up layer by layer through chemical steps. Every sum in this lesson was done by a machine that chemists made. A chip begins as sand, which is silicon joined to oxygen. Heating sand with carbon separates the silicon: SiO2 + 2 C → Si + 2 CO. Sand and carbon give silicon and carbon monoxide. The silicon is separated and purified until fewer than one atom in a hundred crore is anything else. The switches are made by coating the slice with a light-sensitive plastic, shining a pattern onto it, washing parts away and etching the silicon beneath. In one etching step, hydrofluoric acid eats a layer of silicon dioxide: SiO2 + 4 HF → SiF4 + 2 H2O. This is done in sealed factories, because hydrofluoric acid is very dangerous. This is repeated dozens of times. The lesson on semiconductors tells how the switches work and how Lynn Conway changed the way chips are designed. The battery is chemistry too, as the lesson on cells and batteries shows. In a lithium battery, lithium leaves the carbon at one end as the battery is used: LiC6 → C6 + Li+ + e−. At the other end a lithium ion and an electron enter cobalt oxide: CoO2 + Li+ + e− → LiCoO2. A phone holds dozens of different elements, among them copper, gold, cobalt, lithium and tin.",
+   "examples": [
+    "Making one chip uses very large amounts of ultra-pure water and many special gases and acids, all handled in sealed factories.",
+    "Much of the world's cobalt for batteries comes from mines in the Democratic Republic of the Congo, and some of it is dug by hand in dangerous conditions.",
+    "Computers use electricity for every sum. The world's data centres were estimated to use about one and a half per cent of all electricity in 2024."
+   ],
+   "perspectives": [],
+   "one_view": "How chips and batteries are made is settled industrial chemistry. Who bears the costs of making them is taken up in the card on e-waste and in the big questions.",
+   "art": "A phone drawn open in layers, with thin lines from its parts to small pictures of sand, a copper wire, a gold speck and a lump of ore.",
+   "context": "This card shows that the computer used for chemistry is itself a product of chemistry and mining.",
+   "tier": "opt",
+   "more": [
+    "Silicon has 14 electrons: 2, 8 and 4. Like carbon it has half a shell, so it shares four pairs. In sand each silicon shares two pairs with each of two oxygens.",
+    {
+     "type": "atom",
+     "title": "Silicon, carbon and lithium",
+     "atoms": [
+      {
+       "el": "Si",
+       "z": 14,
+       "note": "14 electrons: 2, 8, 4."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4."
+      },
+      {
+       "el": "Li",
+       "z": 3,
+       "note": "3 electrons: 2, 1. It gives the 1 outer electron away easily."
+      },
+      {
+       "el": "Li",
+       "z": 3,
+       "charge": 1,
+       "note": "The ion Li+: 2 electrons, 3 protons, charge plus 1."
+      }
+     ]
+    },
+    "The first step makes silicon from sand. The second etches sand-like glass with an acid.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "SiO2 + 2 C → Si + 2 CO",
+       "say": "Sand and carbon become silicon and carbon monoxide. There is 1 silicon, 2 oxygen and 2 carbon atoms on each side. The oxygens move from silicon to carbon.",
+       "pic": [
+        {
+         "formula": "SiO2",
+         "atoms": [
+          {
+           "el": "Si",
+           "z": 14,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "el": "C",
+         "z": 6
+        },
+        "→",
+        {
+         "el": "Si",
+         "z": 14
+        },
+        "+",
+        {
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0,
+           "valence": 5
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0,
+           "valence": 5
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "SiO2 + 4 HF → SiF4 + 2 H2O",
+       "say": "The acid takes silicon out of the glass layer as a gas. Each side has 1 silicon, 2 oxygen, 4 hydrogen and 4 fluorine atoms.",
+       "pic": [
+        {
+         "formula": "SiO2",
+         "atoms": [
+          {
+           "el": "Si",
+           "z": 14,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "4 ×",
+        {
+         "formula": "HF",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "F",
+           "z": 9,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "SiF4",
+         "atoms": [
+          {
+           "el": "Si",
+           "z": 14,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "F",
+           "z": 9,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "F",
+           "z": 9,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "F",
+           "z": 9,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "F",
+           "z": 9,
+           "x": 0,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        "2 ×",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "LiC6 → C6 + Li^+ + e^−",
+       "say": "In a battery in use, lithium gives up its one outer electron and leaves as a plus ion. The carbon stays behind. The charges are 0 on the left, and plus 1 and minus 1 on the right."
+      },
+      {
+       "eq": "CoO2 + Li^+ + e^− → LiCoO2",
+       "say": "At the other end the lithium ion and the electron enter cobalt oxide. Cobalt has 27 electrons, so it is not drawn here. The charges again add to 0 on each side."
+      }
+     ]
+    },
+    "Carbon monoxide is drawn with 3 shared pairs. One of those pairs came from oxygen alone, so each atom has a full outer shell of 8."
+   ]
+  },
+  {
+   "concept": "Quantum computers and their materials",
+   "status": "debated",
+   "definition": "A quantum computer stores information in qubits, which follow quantum rules and can hold a blend of 0 and 1. Qubits are made from special materials kept in extreme conditions.",
+   "description": "A quantum computer stores information in qubits, which follow quantum rules and can hold a blend of 0 and 1. Qubits are made from special materials kept in extreme conditions. Ordinary computers struggle with electrons because electrons follow quantum rules. In 1981 Richard Feynman suggested a way out: build the computer from parts that follow the same rules. Making such a quantum computer is a problem in materials. Some qubits are tiny loops of aluminium or niobium, cooled to about a hundredth of a degree above the coldest possible temperature. Others are single charged atoms held in place by electric fields, or flaws in a diamond. All are easily upset by the slightest heat or stray atom. So far, the chemistry done on quantum computers has been on very small molecules that an ordinary computer handles easily. A hoped-for target is nitrogenase, the natural catalyst in bacteria that makes fertiliser from air: N2 + 8 H+ + 8 e− → 2 NH3 + H2. Nitrogen and hydrogen ions plus electrons become ammonia and hydrogen gas. In quantum physics, 'measuring' means any interaction that records a result, such as a detector. It does not need a mind.",
+   "examples": [
+    "The lessons on the strange quantum world and on superconductors explain the ideas behind qubits.",
+    "A claim in 2018 to have made a new kind of sturdier qubit was withdrawn by its authors in 2021 after other physicists found problems in the data.",
+    "India began a National Quantum Mission in 2023 to build such machines and train people to use them."
+   ],
+   "perspectives": [
+    {
+     "who": "Companies and laboratories building quantum computers",
+     "explanation": "Once machines have enough steady qubits, they should calculate molecules that no ordinary computer ever could, such as the natural catalyst that makes fertiliser from air in bacteria."
+    },
+    {
+     "who": "Sceptical physicists and chemists",
+     "explanation": "Useful chemistry may need millions of nearly perfect qubits, and today's machines have hundreds of imperfect ones. Meanwhile ordinary methods keep improving. The promised advantage may be decades away, or narrower than advertised."
+    }
+   ],
+   "art": "A tall gold-coloured frame of plates and thin tubes hanging in a cylinder, with a tiny chip at the very bottom and a thermometer reading close to zero.",
+   "context": "This card describes the materials used to build quantum computers and gives two views on what they will do for chemistry.",
+   "tier": "opt",
+   "more": [
+    "Nitrogen has 7 electrons: 2 and 5. It needs 3 more, so two nitrogen atoms share 3 pairs in the air we breathe. Ammonia has nitrogen sharing one pair with each of 3 hydrogens. A hydrogen ion is a hydrogen atom that has lost its one electron.",
+    {
+     "type": "atom",
+     "title": "Nitrogen and the hydrogen ion",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2, 5. Room for 3 more."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "The ion H+: 1 proton and no electron, so it has no shell."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "N2 + 8 H^+ + 8 e^− → 2 NH3 + H2",
+       "say": "Air's nitrogen takes hydrogen ions and electrons. It becomes ammonia, and one hydrogen molecule is left. Each side has 2 nitrogen atoms, 8 hydrogen atoms and a charge of 0.",
+       "pic": [
+        {
+         "formula": "N2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        "8 ×",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "+",
+        "8 ×",
+        "e−",
+        "→",
+        "2 ×",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "Molecules that copy themselves",
+   "status": "defined",
+   "definition": "A self-replicating molecule is one that helps to assemble a new copy of itself from smaller pieces. The molecule acts as a pattern on which the pieces line up.",
+   "description": "A self-replicating molecule helps to assemble a new copy of herself from smaller pieces. She acts as a pattern on which the pieces line up. Copying is something we expect of living cells and of computers. Can a bare molecule do it? The lesson on DNA and RNA shows that DNA does not copy alone. A whole team of proteins does the work. In 1986 the chemist Günter von Kiedrowski made a short strand of six DNA letters that did without the team. Two half-length pieces lined up along the strand, joined, and became a second strand. Write the strand as T and the two half-length pieces as A and B: T + A + B → T + T. The strand lines up the two halves, they join, and now there are two strands. In 1990 Julius Rebek made a self-copying molecule that was unlike anything in living cells. In 2009 Tracey Lincoln and Gerald Joyce made a pair of RNA molecules, each of whom builds the other from pieces. Given a supply of pieces, the pair kept doubling without limit.",
+   "examples": [
+    "In the 1960s Sol Spiegelman let a virus's RNA be copied in a test tube, round after round, rewarding the fastest copies. The RNA shed most of their length and became a short, fast copier that could no longer infect anything.",
+    "The lesson on how life might have begun asks if molecules like these came before the first cells.",
+    "A crystal growing in salty water also copies a pattern, layer on layer."
+   ],
+   "perspectives": [
+    {
+     "who": "Gerald Joyce",
+     "explanation": "His self-copying RNA pair evolves when given the chance, and yet he does not call the molecules alive, because they cannot invent new functions. NASA's working definition of life, which he helped to word, asks for a self-sustaining chemical system able to evolve."
+    },
+    {
+     "who": "Scientists who see no sharp line",
+     "explanation": "Between a growing crystal, a self-copying strand, a virus and a bacterium there is a ladder of small steps. Science has no agreed definition of life, and the search for one may be the wrong question."
+    }
+   ],
+   "art": "A short strand of six lettered blocks with two half-strands lining up beside it, then two full strands separating.",
+   "context": "This card describes molecules made by chemists that copy themselves, and asks where chemistry ends and living begins.",
+   "tier": "rec",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "T + A + B → T + T",
+       "say": "T is the strand. A and B are its two half pieces. The strand lines the halves up, they join, and now there are two strands. T is on both sides because it is not used up."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "Computing and storing with molecules",
+   "status": "idea",
+   "definition": "Molecular computing uses the reactions of molecules, such as strands of DNA sticking to matching strands, to carry out a calculation or to store information.",
+   "description": "Molecular computing uses the reactions of molecules, such as strands of DNA sticking to matching strands, to carry out a calculation or to store information. If computers can model molecules, can molecules be made to compute? In 1994 the computer scientist Leonard Adleman encoded seven cities, and the roads between them, as short strands of DNA. He mixed the strands in a test tube. Each strand sticks to its matching strand: 5′-ATGC-3′ + 3′-TACG-5′ → double strand. Strands for joined cities stuck end to end, and so the mixture built every possible route at once. He then fished out the one route that visited each city exactly once. It took a week, and a person could do it faster with a pencil. But it proved the principle. In 2012 George Church's group wrote a whole book into DNA and read it back. Researchers estimate that a few grams of DNA could in principle hold as much data as a very large data centre.",
+   "examples": [
+    "DNA keeps information readable for thousands of years if kept cool and dry. Scientists have read DNA from mammoths.",
+    "A living cell already computes with molecules. A bacterium weighs up several signals before switching a gene on.",
+    "The lesson on polymers has a bead chain that carries a message."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers working on DNA storage",
+     "explanation": "The world makes more data than it can keep. DNA needs no electricity to hold it and will never go out of date as a format, so it suits archives."
+    },
+    {
+     "who": "Sceptical computer engineers",
+     "explanation": "Magnetic tape is cheap and improving. Unless the cost of writing DNA falls by many thousands of times, molecular storage will stay a demonstration."
+    }
+   ],
+   "art": "A test tube holding many short coloured strands joining end to end, and beside it a simple map of seven dots joined by arrows.",
+   "context": "This card describes how DNA has been used to compute and to store information, and how far that is from daily use.",
+   "tier": "opt",
+   "more": [
+    "In DNA the letters pair up: A with T, and G with C. That is why the strand ATGC sticks to the strand TACG.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "5′-ATGC-3′ + 3′-TACG-5′ → double strand",
+       "say": "Two strands with matching letters stick side by side and make one double strand. DNA is too large to draw atom by atom here."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "E-waste and the people who recover it",
+   "status": "defined",
+   "definition": "E-waste is discarded electrical and electronic equipment. It holds valuable metals and also harmful substances, so it needs skilled, protected handling.",
+   "description": "E-waste is discarded electrical and electronic equipment. It holds valuable metals and also harmful substances, so it needs skilled, protected handling. When a phone stops working, its photos and messages can vanish at a touch. Its atoms cannot. The world threw away about 6 crore tonnes of electronic goods in 2022, and less than a quarter was recorded as properly collected and recycled. India is among the three countries that generate the most. A tonne of old circuit boards holds many times more gold than a tonne of gold ore. In India, most of the recovery is done by workers outside the formal factories, in places such as Seelampur in Delhi and Moradabad in Uttar Pradesh. They take devices apart by hand and sort the parts with great skill. Some recover metals with open flames and acid, with no protection, and the fumes harm them and their neighbours. Gold, for example, dissolves in a mixture of two acids: Au + HNO3 + 4 HCl → HAuCl4 + NO + 2 H2O. The gas that bubbles off is poisonous. The lesson on polymers tells of India's waste-pickers.",
+   "examples": [
+    "India's rules of 2022 make the makers of electronic goods responsible for collecting and recycling a set share of what they sell.",
+    "Every medal at the 2020 Tokyo Olympics was made from metal recovered from phones and small devices given by the public.",
+    "Never open, burn, crush or puncture a battery or a device. A swollen battery is left alone and shown to a grown-up. If anyone swallows a button cell or a small magnet, go to a hospital at once and call 112."
+   ],
+   "perspectives": [
+    {
+     "who": "Informal recyclers and the groups who work with them",
+     "explanation": "These workers recover far more of India's e-waste than the formal system does, and thousands of families live by it. The answer is to give them safe methods, protective gear and fair prices, and not to shut them out."
+    },
+    {
+     "who": "Formal recycling companies and regulators",
+     "explanation": "Burning boards and bathing them in acid poisons air, soil and water. Only licensed plants with proper controls should extract metals, with collectors supplying them."
+    },
+    {
+     "who": "Designers who support the right to repair",
+     "explanation": "The best e-waste is the device that was mended. Things should be built so that a battery or a screen can be replaced, and makers should supply the parts."
+    }
+   ],
+   "art": "A worker in gloves and a mask sorting circuit boards into labelled crates at a clean bench, with a poster on the wall showing a battery inside a red crossed circle.",
+   "context": "This card follows a device's atoms after it is thrown away, describes India's recycling workers, and gives the safety rules.",
+   "tier": "rec",
+   "more": [
+    "Gold is dissolved in two acids. Hydrochloric acid, HCl, and nitric acid, HNO3, are each a hydrogen atom joined to the rest by a shared pair. Nitric oxide, NO, is the poisonous gas that bubbles off.",
+    {
+     "type": "molecule",
+     "title": "Hydrochloric acid, HCl",
+     "formula": "HCl",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Hydrogen and chlorine share 1 pair."
+    },
+    {
+     "type": "molecule",
+     "title": "Nitric acid, HNO3",
+     "formula": "HNO3",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0,
+       "valence": 4
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0,
+       "valence": 7
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": -1.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ]
+     ],
+     "say": "Nitrogen shares 4 pairs, 2 of them with one oxygen. One oxygen has gained an electron that nitrogen lost. The whole molecule has no charge."
+    },
+    {
+     "type": "molecule",
+     "title": "Nitric oxide, NO",
+     "formula": "NO",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0,
+       "valence": 5
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Nitrogen and oxygen share 2 pairs. Nitrogen has one electron left over, with no partner."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Au + HNO3 + 4 HCl → HAuCl4 + NO + 2 H2O",
+       "say": "Gold and two acids make a gold salt, a gas and water. Each side has 1 gold, 1 nitrogen, 3 oxygen, 5 hydrogen and 4 chlorine atoms. Gold is too big to draw here."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The first simulation of a material that agreed with measurements used fewer than a thousand atoms.",
+   "evidence": "Aneesur Rahman's 1964 simulation of 864 argon atoms reproduced the measured spacing and motion of atoms in real liquid argon. This showed that a small sample, treated with good rules, can stand for a whole liquid."
+  },
+  {
+   "text": "Learning programs can predict the shape of a single, stable protein about as accurately as experiments measure that shape.",
+   "evidence": "In the blind contest of 2020, AlphaFold 2 scored about 92 out of 100 across test proteins whose shapes had been measured and kept secret. Independent groups have since checked thousands of its predictions against new measurements."
+  },
+  {
+   "text": "Old electronics are a richer source of some metals than the ores those metals are mined from.",
+   "evidence": "Analyses of circuit boards find a few hundred grams of gold in a tonne, against a few grams in a tonne of typical gold ore. The United Nations' Global E-waste Monitor of 2024 valued the metals in one year's discarded electronics at tens of billions of dollars."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Artificial intelligence has solved biology and will soon replace laboratory experiments.",
+   "who": "Some technology company leaders and news headlines since 2020",
+   "for": "A learning program cracked protein shape prediction, a fifty-year-old problem. Newer programs propose medicines, materials and even plans for experiments.",
+   "against": "Every such program learned from experimental data and is only as good as that data. Predictions for whole cells and bodies remain poor. The materials and medicines claimed so far have needed laboratory work to confirm, and several did not hold up.",
+   "status": "rejected",
+   "context": "This is here because it is said loudly and often. The record so far is of a powerful new instrument that depends on experiments."
+  },
+  {
+   "claim": "A large enough quantum computer will transform chemistry within a few years.",
+   "who": "Some companies that build quantum computers",
+   "for": "Molecules obey quantum rules, so a quantum machine is the natural tool. Small demonstrations work, and the machines grow every year.",
+   "against": "The molecules simulated so far are ones a laptop can do. Error rates are still thousands of times too high for useful chemistry. Estimates of when that will change range from ten years to never.",
+   "status": "debated",
+   "context": "Serious scientists hold both views. This is a case where the honest answer is that nobody knows the date."
+  },
+  {
+   "claim": "A machine cannot originate anything. It can only do what we know how to order it to do.",
+   "who": "Ada Lovelace, in her notes on Charles Babbage's Analytical Engine, 1843",
+   "for": "A learning program's every step follows from its design and its data. AlphaFold found nothing that was not hidden in other people's measurements.",
+   "against": "Alan Turing replied in 1950 that machines surprise their makers all the time, because nobody can foresee all the results of their own instructions. A program that designs a protein unlike any in nature has, on this view, made something new.",
+   "status": "debated",
+   "context": "This argument is 180 years old and has become sharper, not weaker, with learning programs."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your ten-bead chain has 2,034 folds, and you found a good one in a few tries. A real protein has more possible folds than there are atoms in the universe, and finds the right one in under a second. What does the protein have that a list of all the folds does not?",
+   "kind": "deep",
+   "hint": "Think about a ball rolling downhill. Does the ball need a list of every path?"
+  },
+  {
+   "q": "A program learned from 1,70,000 shapes measured by thousands of people, and three people received the prize. Is there a fair way to give credit for a discovery built on shared work?",
+   "kind": "big",
+   "hint": "Think about what a prize is for. Then ask who would stop sharing if only the last step were rewarded."
+  },
+  {
+   "q": "A model of a water molecule is nine numbers. Real water is wet. Where is the wetness in the numbers?",
+   "kind": "deep",
+   "hint": "Ask if one molecule is wet at all, and at what point wetness appears."
+  },
+  {
+   "q": "If a program gives a right answer and nobody, not even its makers, can say how it reached it, do we know the answer or only believe it?",
+   "kind": "deep",
+   "hint": "Compare it with trusting a calculator, a doctor and a rumour. What makes each one trustworthy or not?"
+  },
+  {
+   "q": "Two RNA molecules copy each other without end and even evolve. A seed lies still for years and does nothing. Which is more alive?",
+   "kind": "deep",
+   "hint": "List what you expect of a living being. See which of the two passes each test."
+  },
+  {
+   "q": "Deleting a photo removes no atoms from the phone. So what exactly was the photo, and where did it go?",
+   "kind": "deep",
+   "hint": "Think about a kolam swept away. The powder is still on the ground."
+  },
+  {
+   "q": "The person who mined the cobalt and the person who recovers the gold are part of every calculation a computer does. Should they be counted among the makers of what the computer discovers?",
+   "kind": "big",
+   "hint": "Trace everything a discovery needs. Decide where, if anywhere, you would stop the list."
+  },
+  {
+   "q": "A company announces a discovery made by its program and keeps the program secret. Is it science if others cannot check it?",
+   "kind": "big",
+   "hint": "Think about what the blind contest for protein shapes was set up to prevent."
+  },
+  {
+   "q": "Predicting a medicine by computer is quick, and testing it on people is slow. Is the slowness a fault to be removed, or is it doing something important?",
+   "kind": "big",
+   "hint": "Ask who is protected by each step that takes time."
+  }
+ ],
+ "story": {
+  "title": "The Photos That Weighed Nothing",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near a market street in Bengaluru. Ilakkiya, Noorjahan, Lakshmamma and Prajwal are imagined. What is real: a phone's memory holds each bit as a small group of electrons trapped in a tiny cell, deleting a file removes no atoms, circuit boards carry copper tracks and a thin layer of gold on their contacts, older boards usually carry more gold than new ones, a swollen battery must never be pressed or opened, and a program that predicts protein shapes runs on chips of the same kind.",
+  "text": [
+   "Noorjahan's repair stall was one metre wide. It had a counter, a magnifying lamp, a hundred tiny drawers and a queue.",
+   "Ilakkiya, who was nine, came with her cousin Prajwal and his dead phone. Prajwal was at college. He studied proteins on a laptop, and he was worried.",
+   "'All my photos are in it,' he said. 'Two years. Can you save them?'",
+   "Noorjahan opened the back with a thin plastic blade. She did not touch the battery. It was flat and firm. 'Good,' she said. 'If it were swollen I would not go near it with a tool. That goes in the sand tin, and to the collection centre.' She pointed with the blade. 'Your photos are in this black square. If the square is alive, they are alive.'",
+   "Ilakkiya leaned close. 'They are in there? Like papers in a box?'",
+   "'Not like papers. Inside that square are more tiny cells than there are people in the world. Each cell is a trap. A few electrons sit in a trap, or they do not. Full trap, empty trap. One and zero. Your cousin's face is a very long row of full and empty.'",
+   "'How much do the photos weigh?' asked Ilakkiya.",
+   "Prajwal laughed. 'Nothing. They are information.'",
+   "'They weigh what a few electrons weigh,' said Noorjahan, 'which is as near to nothing as you will meet. But they are not nowhere. Take away the square, and there is no photo anywhere.'",
+   "A woman had come up behind them with a sack on her shoulder. Noorjahan greeted her as Lakshmamma and handed over a carton of dead boards without counting them.",
+   "Lakshmamma tipped the carton onto a cloth and began to sort, faster than Ilakkiya could follow. Three piles grew.",
+   "'How do you know which is which?' asked Ilakkiya.",
+   "'This green one with the yellow edge is from an old computer. Old ones are generous. More gold on the fingers.' She held up a newer board. 'This is from last year's phone. Stingy. And this,' a brown one, 'is only copper and bad temper.'",
+   "'Gold?' said Prajwal. 'In a phone?'",
+   "'A skin of it, on every contact, because gold does not rust,' said Noorjahan. 'And copper in the tracks, tin in the joints, and a dozen things I cannot pronounce. Your laptop too. The one that folds your proteins.'",
+   "Prajwal looked a little put out. 'My program predicts the shape of a protein from the chain. It is mathematics.'",
+   "'Where does the mathematics happen?' asked Lakshmamma, not looking up.",
+   "Nobody answered her.",
+   "'In a square like that one,' she said. 'I have carried a thousand of them. They are heavy enough when the sack is full.'",
+   "Ilakkiya turned this over. Prajwal's program was about atoms: the atoms in a protein. It ran on atoms: silicon, copper, gold. And when the laptop died, Lakshmamma would know its worth by looking, better than Prajwal could work it out.",
+   "'So when I delete a photo,' she said slowly, 'the electrons leave the traps. The traps are still there. The gold is still there.'",
+   "'Everything is still there,' said Noorjahan, 'except the order. A photo is an order of full and empty. You cannot pick up an order. But you cannot have one either, without something to put in order.'",
+   "She pressed a wire to the board, and the phone's screen woke.",
+   "Prajwal let out his breath. Two years of faces slid past under his thumb.",
+   "'People say the photos are in the cloud,' said Ilakkiya.",
+   "'The cloud is a shed full of these,' said Lakshmamma, lifting her sack, 'in somebody else's town. One day they will die too. And somebody like me will sort them.'",
+   "She went off down the lane. Ilakkiya watched the sack sway on her shoulder. She tried to think of one single thing a computer had ever worked out that had not happened, somewhere, in a small piece of the Earth. She could not think of one."
+  ],
+  "epiphany": "A photo, a program and a predicted protein are each an order held in real atoms. The order can vanish at a touch, and the atoms remain for someone to mine, sort and recover. A calculation about the world is always done by a piece of the world.",
+  "ask": [
+   "Noorjahan says you cannot pick up an order, and cannot have one without something to put in order. Can you think of another thing like that?",
+   "Lakshmamma can tell a board's worth at a glance, and Prajwal can predict a protein's shape with a program. Are these two different kinds of knowing, or the same kind?",
+   "When Prajwal said his program 'is mathematics', what was he leaving out?",
+   "Where do you think the atoms of your family's oldest device are now?"
+  ],
+  "art": [
+   "A narrow repair stall with a magnifying lamp, many tiny drawers and a woman opening the back of a phone with a thin blade.",
+   "A greatly enlarged grid of tiny cells, some holding a few dots and some empty.",
+   "A woman sorting circuit boards into three piles on a cloth, holding one green board with a yellow edge up to the light.",
+   "A girl watching a woman walk away down a lane with a sack on her shoulder."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of the twentieth century, chemists held that the shape of a large molecule could be learned only by measuring it. Calculation was for small molecules. It was a sound belief. The sums for a protein were hopeless, and every attempt to predict a shape had failed. Measurement was slow. In the 1950s Max Perutz and John Kendrew took more than twenty years to find the first protein shapes by X-rays. Dorothy Hodgkin took about thirty-five years over insulin. In 1963 G. N. Ramachandran's group in Madras showed that calculation could at least rule shapes out. In 1971 the Protein Data Bank was founded so that measured shapes would be shared. Each one cost months of work. In 1994 John Moult and Krzysztof Fidelis began the blind contest that kept predictors honest. David Baker's group built better and better programs from the rules of chemistry, and in 2008 turned one into a game. The decisive step, in 2020, did not come from better rules. A learning program from DeepMind, led by John Jumper and Demis Hassabis, had found patterns in the 1,70,000 shared shapes. Fifty years of patient measuring had become the textbook from which a machine learned.",
+  "who": "Max Perutz, John Kendrew, Dorothy Hodgkin, G. N. Ramachandran, Helen Berman and the people who started the Protein Data Bank, John Moult, Krzysztof Fidelis, David Baker, John Jumper, Demis Hassabis",
+  "when": "1950s to 2020",
+  "wrong_idea": "People believed that the shape of a protein could only ever be found by measuring it. It was believable because the sums were far too large and every prediction method had failed for decades."
+ },
+ "roots": {
+  "context": "You have hunted for the best fold of a paper chain and learned how a program came to predict real ones. Now we ask what it means to know something, and who is included when a machine is said to discover.",
+  "deep_truth": {
+   "truth": "In the Folding Chain Test you probably found a good fold within a few tries. You could not know it was the best until it was checked against all 2,034 folds. AlphaFold also gives a best guess, learned from about 1,70,000 protein shapes that people measured and shared freely. Each guess becomes knowledge only when someone tests it on the real molecule. So a machine's answer rests on many people's past work and still needs someone's future work.",
+   "habit": "We say 'the computer found it' or 'AI discovered it', as if a machine stood alone and knew things. That way of speaking hides the people before it and the test after it. The paper chain shows that a good answer and a checked answer are two different things.",
+   "evidence": "Your best fold probably scored 2, 3 or 4 points, and only the full list of 2,034 folds could show that 4 is the highest possible. The learning program's skill came entirely from shapes that experimenters had measured."
+  },
+  "three": {
+   "who_am_i": "Almost everything you know, you were told or shown by someone, who learned it from someone else. Seeing how a program's skill is built from other people's work helps you notice the same about your own mind. You are a meeting place of what many others found out.",
+   "what_is_life": "A protein chain folds without help, and two RNA molecules copy each other, with nobody directing. Living things are made of molecules that organise themselves in ways our best machines can only predict. Science has no agreed definition of life, and these molecules sit near whatever line there is.",
+   "what_is_this_world": "A computer that models atoms is itself made of atoms, dug from hills and returned to recyclers' hands. No calculation about the world happens outside the world. The world is studied by its own parts."
+  },
+  "thread": "This lesson is about a tool, and tools invite a mistake. It is easy to think of the computer as a separate knower, outside chemistry, looking in. Each card took that picture apart a little. The model is only numbers. The numbers came from experiments. The program learned from a shared store built by thousands of people. The machine is silicon, copper and gold, and its sums are movements of electrons. Even the recycler who sorts its boards is part of the chain. Knowing turns out to be something a great many people and things do together, and no person or machine does it alone.",
+  "teachings": [
+   {
+    "source": "Nyaya Sutra of Gautama, the opening chapter, on the means of knowledge",
+    "teaching": "The Nyaya school lists four ways of knowing: perception, inference, comparison and the word of a reliable person. Each has its tests, and a claim that fails them is not yet knowledge.",
+    "link": "A program's output is a kind of inference from past cases. Nyaya would ask for it to be confirmed by perception, which here means an experiment. Most of what a learner knows comes by the fourth way, the word of others, as the program's skill came from other people's measurements."
+   },
+   {
+    "source": "The image of Indra's net, taught by Huayan Buddhist teachers of China who drew on the Avatamsaka Sutra",
+    "teaching": "A net stretches without end in every direction, with a jewel at each knot. Each jewel reflects every other jewel, so that the whole net can be seen in any one.",
+    "link": "This is an image of how each thing depends on and holds all the others. The lesson found a small case of it: one predicted protein shape holds the work of the experimenters, the miners, the chip makers and the contest's judges."
+   },
+   {
+    "source": "Ada Lovelace, notes on the Analytical Engine, 1843",
+    "teaching": "Lovelace wrote that the engine has no pretensions to originate anything, and can do whatever we know how to order it to perform. She also saw that such a machine could work on any symbols, such as music, and not only on numbers.",
+    "link": "She set out, at the very start of computing, both the limit and the reach of machines. The lesson's learning programs test her first claim, because they do things their makers cannot fully explain."
+   }
+  ],
+  "science": [
+   {
+    "text": "The order of amino acids in a chain is enough to fix the shape of most proteins, as Christian Anfinsen's experiments showed.",
+    "status": "settled"
+   },
+   {
+    "text": "Large learning programs may form inner models of what they predict, in some sense that deserves to be called understanding.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Alan Turing, in 'Computing Machinery and Intelligence', 1950, and many computer scientists since",
+   "view": "Turing argued against Lovelace that there is no good reason to deny that a machine could think or originate. Whatever test we would accept for a person, he said, we should accept for a machine. On this view a learning program that finds what no human found has made a discovery of its own. Tracing its skill back to its teachers takes nothing away, just as it does not for a human student."
+  },
+  "practice": {
+   "title": "Who is in this page?",
+   "mins": 3,
+   "say": "Hold any book or printed page with your child. Sit quietly for one slow breath. Then, taking turns, name someone without whom this page could not be in your hands. For example: the writer, a teacher of the writer, the person who made the paper, a tree, the driver who carried the paper. Go on until neither of you can add anyone, or for two minutes. Then ask your child: did we reach the end of the list, or only run out of time?",
+   "kid": "Hold a book. Take one slow breath. Name someone who helped this page reach your hands: the writer, the paper maker, a tree, a driver. Keep naming for two minutes. Did you reach the end of the list?"
+  },
+  "ask": [
+   "What is something you are sure of that you have never checked yourself? Whose word are you trusting?",
+   "If a machine's answer needs people before it and people after it, where in that chain does the discovery happen?",
+   "A model of a molecule is made of atoms too. Can anything study the world from outside the world?"
+  ],
+  "art": "A child holding an open book, with faint thin lines running from the page outwards to small figures of a writer, a printer, a tree and a truck."
+ },
+ "open_questions": [
+  {
+   "q": "How does a real protein chain find the right shape so quickly?",
+   "why_open": "Programs now predict the final shape without showing the route. Experiments can catch only glimpses of chains in mid-fold. Several pictures of the folding path compete, and they may each be right for different proteins."
+  },
+  {
+   "q": "Will learning programs lead to many more successful medicines?",
+   "why_open": "The first candidates are in trials. It will take years to see if they succeed more often than candidates found the older way, because most failures come late and for reasons no program yet predicts."
+  },
+  {
+   "q": "Will quantum computers ever do chemistry that ordinary computers cannot?",
+   "why_open": "The theory says they should. Building enough steady qubits has proved extremely hard, and nobody can say when, or if, the needed size will be reached."
+  },
+  {
+   "q": "Is there any experience inside a large learning program?",
+   "why_open": "Science has no agreed definition of mind and no test that could settle the question for a machine. People who study the matter hold opposite views."
+  },
+  {
+   "q": "Did self-copying molecules come before the first living cells?",
+   "why_open": "Chemists have made several kinds of self-copying molecules, but none that copies any strand at all without help. Whether such a molecule could arise unaided on the young Earth is not known."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The lessons on molecules, brains and computers, the molecules of life and the medicine of tomorrow already mention AlphaFold, Levinthal's sum and the perceptron. This lesson points to them and adds what they lack: how the program learned, the credit question, its limits, and the folding test by hand.",
+   "Semiconductors, Lynn Conway, lithium-ion cells, DNA copying, the RNA world and India's waste-pickers are taught in other lessons and are pointed to in one line each.",
+   "Honest about hype: each large claim is given with what was actually tested. No activity asks a child to use an AI chatbot, and no device or battery is opened."
+  ],
+  "science": [
+   "A. Rahman, 'Correlations in the motion of atoms in liquid argon', Physical Review, 1964.",
+   "G. N. Ramachandran, C. Ramakrishnan and V. Sasisekharan, 'Stereochemistry of polypeptide chain configurations', Journal of Molecular Biology, 1963.",
+   "J. Jumper and others, 'Highly accurate protein structure prediction with AlphaFold', Nature, 2021.",
+   "F. Khatib and others, 'Crystal structure of a monomeric retroviral protease solved by protein folding game players', Nature Structural and Molecular Biology, 2011.",
+   "J. M. Stokes and others, 'A deep learning approach to antibiotic discovery', Cell, 2020.",
+   "A. Merchant and others, 'Scaling deep learning for materials discovery', Nature, 2023; A. K. Cheetham and R. Seshadri, 'Artificial intelligence driving materials discovery? Perspective on the article', Chemistry of Materials, 2024; J. Leeman and others, PRX Energy, 2024.",
+   "T. A. Lincoln and G. F. Joyce, 'Self-sustained replication of an RNA enzyme', Science, 2009.",
+   "L. M. Adleman, 'Molecular computation of solutions to combinatorial problems', Science, 1994.",
+   "K. A. Dill, 'Theory for the folding and stability of globular proteins', Biochemistry, 1985 (the bead model used in the Folding Chain Test).",
+   "C. P. Baldé and others, 'The Global E-waste Monitor 2024', United Nations Institute for Training and Research and International Telecommunication Union.",
+   "Nobel Prize in Chemistry announcements for 1998, 2013, 2018 and 2024."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only, written on paper and never tried at home. Main investigation, The Folding Chain Test: squared paper with squares about 2 centimetres wide, and ten counters, five dark and five light (buttons, or rajma and white beans), numbered 1 to 10 with a sketch pen. The chain order is dark, dark, light, light, dark, light, light, dark, light, dark. The child lays counter 1 on a square, then each next counter on a square that shares a side with the one before, never using a square twice. The score is one point for every pair of dark counters that sit side by side and are not next to each other in the chain. The child draws each fold and its score, for up to fifteen tries. Checked by a program that tried every fold: a ten-counter chain has 2,034 different folds, counting turned and flipped copies once. For this chain the highest score is 4, exactly one fold reaches it, and about seven folds in ten score 0. The best fold, as rows of counter numbers, is: top row 3, 4; next row 2, 5, 6; next row 1, 8, 7; bottom row 10, 9. Other checked chains for a second round or a game, writing D for dark and L for light: DLLDLLDLLD has a best score of 4 with one best fold; DLDLLDDLDD has a best of 4 with three best folds; LDDLDLLDLD has a best of 3 with nine best folds. An eight-counter chain has 272 folds. Weakness: the model is flat and has only two kinds of bead, so it shows the search problem and the 'oily parts gather inside' idea and nothing else about real proteins, and the steps must say so. Some children find the scoring rule fiddly at first, so the first two tries are done together. Under-five safety: small counters. The routine helper must not reuse the Mango Machine perceptron, the Training Set project, Garland chains, the bead chain that carries a message, the key and the lock, Spread the Points, the marble on the energy hill, the One-Way Test, the Chip Census or the lemon cells, which other lessons already have. No activity uses an AI chatbot. No activity opens, heats or takes apart any device or battery, and any e-waste activity is a look-and-list from the outside only. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 3 (AlphaFold 2 score of about 92 and 1,70,000 training shapes, 20 crore predictions, Nobel 2024). Softened 3 (Foldit years of failure, the AlphaFold 3 letter, DNA storage). Corrected 1 (CASP scores rose from about 20 to about 40). Still unverified 3 (Rahman, GNoME and e-waste figures, named views). Second fact check (13 Dec 2026): 6 confirmed, 0 corrected, 3 softened, 0 left.",
+  "main_investigation": "The Folding Chain Test: can you find the best fold of a ten-bead chain without trying all 2,034?",
+  "verify": [],
+  "flashcard_words": [
+   "computational chemistry",
+   "model",
+   "bit",
+   "simulation",
+   "molecular dynamics",
+   "time step",
+   "femtosecond",
+   "electron",
+   "quantum chemistry",
+   "protein",
+   "amino acid",
+   "fold",
+   "Ramachandran plot",
+   "protein folding problem",
+   "blind test",
+   "citizen science",
+   "Protein Data Bank",
+   "learning program (AI)",
+   "training data",
+   "prediction",
+   "confidence score",
+   "candidate medicine",
+   "trial",
+   "crystal",
+   "stable",
+   "enzyme",
+   "directed evolution",
+   "chip",
+   "silicon",
+   "qubit",
+   "quantum computer",
+   "self-replicating molecule",
+   "RNA",
+   "DNA storage",
+   "e-waste",
+   "circuit board",
+   "button cell",
+   "right to repair"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Time",
+   "meaning": "What clocks measure. Science has no agreed definition of what time is.",
+   "example": "A simulation moves forward in steps of time.",
+   "art": "A clock beside a ticking line."
+  },
+  {
+   "term": "Computational chemistry",
+   "meaning": "The use of calculation, done by computer, to predict how atoms and molecules behave.",
+   "example": "Chemists calculate which medicine candidates are worth making before they touch a flask.",
+   "art": "A computer screen beside a flask."
+  },
+  {
+   "term": "Model",
+   "meaning": "A simplified copy of something, used to study it. A model leaves things out.",
+   "example": "A map is a model of a town.",
+   "art": "A small town drawn beside a map of it."
+  },
+  {
+   "term": "Bit",
+   "meaning": "The smallest piece of stored information, a 0 or a 1.",
+   "example": "A phone photo is stored as a very long list of bits.",
+   "art": "A row of 0s and 1s."
+  },
+  {
+   "term": "Simulation",
+   "meaning": "A calculation that imitates how something changes with time.",
+   "example": "A weather forecast is a simulation of the air.",
+   "art": "A computer drawing moving clouds."
+  },
+  {
+   "term": "Molecular dynamics",
+   "meaning": "A way of simulating matter that works out the push and pull on each atom, moves it a tiny step, and repeats.",
+   "example": "Aneesur Rahman simulated 864 argon atoms in 1964.",
+   "art": "Balls joined by springs."
+  },
+  {
+   "term": "Time step",
+   "meaning": "The small jump in time between one calculation of the atoms' positions and the next.",
+   "example": "A molecular simulation uses a time step of about one femtosecond.",
+   "art": "A film strip with tiny frames."
+  },
+  {
+   "term": "Femtosecond",
+   "meaning": "A millionth of a billionth of a second.",
+   "example": "A bond stretches and shrinks once in about a hundred femtoseconds.",
+   "art": "A clock face with a tiny hand."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a negative charge that moves around the nucleus of an atom.",
+   "example": "In H2 → 2 H, the two electrons that held the atoms together are shared out again.",
+   "art": "A nucleus with a small cloud."
+  },
+  {
+   "term": "Quantum chemistry",
+   "meaning": "The calculation of where the electrons of a molecule are likely to be, using the rules of quantum physics.",
+   "example": "It can predict the energy of a small molecule such as H2 to match experiment.",
+   "art": "A molecule drawn with a cloud around each atom."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long chain of amino acids folded into a shape that does a job in a living cell.",
+   "example": "Haemoglobin is a protein that carries oxygen in blood.",
+   "art": "A twisted ribbon."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "A small molecule that living cells join into proteins. There are twenty kinds.",
+   "example": "Two amino acids join and give off water: amino acid + amino acid → two-unit chain + H2O.",
+   "art": "Twenty small beads of different colours."
+  },
+  {
+   "term": "Fold",
+   "meaning": "To bend a chain into a compact shape.",
+   "example": "A protein chain folds into one exact shape.",
+   "art": "A chain of beads folded on squared paper."
+  },
+  {
+   "term": "Ramachandran plot",
+   "meaning": "A chart that shows which twist angles at each link of a protein chain are possible.",
+   "example": "Every proposed protein shape is checked against it.",
+   "art": "A square chart with a few shaded regions."
+  },
+  {
+   "term": "Protein folding problem",
+   "meaning": "The task of working out a protein's three-dimensional shape from the order of its amino acids.",
+   "example": "It was one of the great unsolved problems for fifty years.",
+   "art": "A straight chain beside a folded shape."
+  },
+  {
+   "term": "Blind test",
+   "meaning": "A test in which the answers are hidden from the people being tested until they have given theirs.",
+   "example": "The CASP contest gives predictors chains whose shapes are not yet published.",
+   "art": "A sealed envelope on a table."
+  },
+  {
+   "term": "Citizen science",
+   "meaning": "Research in which people who are not professional scientists take a real part.",
+   "example": "Foldit players helped to work out a virus protein.",
+   "art": "People looking at a screen game."
+  },
+  {
+   "term": "Protein Data Bank",
+   "meaning": "A free store of measured shapes of proteins and other large molecules, begun in 1971.",
+   "example": "It holds more than two lakh shapes.",
+   "art": "A shelf of labelled folders."
+  },
+  {
+   "term": "Learning program (AI)",
+   "meaning": "A program whose rules are not written by a person but adjusted until its answers match many examples.",
+   "example": "AlphaFold learned from measured protein shapes.",
+   "art": "A machine reading a stack of pictures."
+  },
+  {
+   "term": "Training data",
+   "meaning": "The examples from which a learning program adjusts itself.",
+   "example": "AlphaFold's training data was about 1,70,000 measured shapes.",
+   "art": "A pile of labelled pictures."
+  },
+  {
+   "term": "Prediction",
+   "meaning": "A best estimate of something that has not yet been measured.",
+   "example": "A predicted protein shape is a best guess, not a measurement.",
+   "art": "A question mark over a folded chain."
+  },
+  {
+   "term": "Confidence score",
+   "meaning": "A number that says how sure a program is about a part of its answer.",
+   "example": "Careful users treat low-confidence parts as unknown.",
+   "art": "A shape coloured from light to dark."
+  },
+  {
+   "term": "Candidate medicine",
+   "meaning": "A molecule that may work as a medicine and has not yet been tested in people.",
+   "example": "Halicin was a candidate that killed resistant bacteria in dishes and in mice.",
+   "art": "A row of small bottles, most crossed out."
+  },
+  {
+   "term": "Trial",
+   "meaning": "A careful test of a medicine in people, step by step.",
+   "example": "About nine in ten candidate medicines fail in trials.",
+   "art": "A clinic with a clipboard."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid whose atoms are arranged in a regular repeating pattern.",
+   "example": "Salt and sugar are crystals.",
+   "art": "A cube of salt under a magnifier."
+  },
+  {
+   "term": "Stable",
+   "meaning": "Not falling apart or changing into something else.",
+   "example": "A stable material can be stored for years.",
+   "art": "A bridge standing in wind."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A protein that speeds up a chemical reaction in living cells.",
+   "example": "The enzyme in saliva begins to turn starch in a chapati into sugar as you chew.",
+   "art": "A scissor-shaped protein cutting a chain."
+  },
+  {
+   "term": "Directed evolution",
+   "meaning": "A method that improves a protein by making many changed copies, testing them, keeping the best, and repeating.",
+   "example": "Frances Arnold used it to make enzymes hundreds of times better.",
+   "art": "Rounds of copies with the best chosen."
+  },
+  {
+   "term": "Chip",
+   "meaning": "A thin slice of very pure silicon carrying billions of tiny switches.",
+   "example": "A phone has several chips.",
+   "art": "A small square with fine lines."
+  },
+  {
+   "term": "Silicon",
+   "meaning": "A hard grey element that is found in sand and used in chips.",
+   "example": "Heating sand with carbon frees it: SiO2 + 2 C → Si + 2 CO.",
+   "art": "A grain of sand and a silicon slice."
+  },
+  {
+   "term": "Qubit",
+   "meaning": "The unit of a quantum computer, which follows quantum rules and can hold a blend of 0 and 1.",
+   "example": "Qubits are made from special materials kept very cold.",
+   "art": "A tiny loop in a cold box."
+  },
+  {
+   "term": "Quantum computer",
+   "meaning": "A computer made of parts that follow quantum rules, built to do some sums ordinary computers cannot.",
+   "example": "So far it has done only small chemistry sums.",
+   "art": "A cold metal cylinder with wires."
+  },
+  {
+   "term": "Self-replicating molecule",
+   "meaning": "A molecule that helps to assemble a new copy of herself from smaller pieces.",
+   "example": "In 1986 a strand of six DNA letters copied herself: T + A + B → T + T.",
+   "art": "A strand with two half pieces lining up along it."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A chain molecule, like DNA, that carries instructions and can speed up some reactions.",
+   "example": "A pair of RNA molecules was made that copy each other.",
+   "art": "A single twisted chain."
+  },
+  {
+   "term": "DNA storage",
+   "meaning": "Keeping information in the order of the letters of DNA.",
+   "example": "A whole book was written into DNA and read back in 2012.",
+   "art": "A tube with a strand and a book."
+  },
+  {
+   "term": "E-waste",
+   "meaning": "Discarded electrical and electronic equipment.",
+   "example": "An old phone is e-waste.",
+   "art": "A pile of old phones and chargers."
+  },
+  {
+   "term": "Circuit board",
+   "meaning": "A flat board that carries the chips and the metal paths of a device.",
+   "example": "A tonne of old circuit boards holds many times more gold than a tonne of gold ore.",
+   "art": "A green board with fine lines."
+  },
+  {
+   "term": "Button cell",
+   "meaning": "A small flat round battery.",
+   "example": "A watch uses a button cell, which is dangerous if swallowed.",
+   "art": "A coin-sized battery."
+  },
+  {
+   "term": "Right to repair",
+   "meaning": "The idea that people should be able to mend their own devices.",
+   "example": "Repairing keeps the atoms in use for longer.",
+   "art": "A hand with a small screwdriver beside a phone."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something holds. What matter finally is remains an open question in science.",
+   "example": "A phone has a mass of about two hundred grams.",
+   "art": "A balance with a phone."
+  },
+  {
+   "term": "Mind",
+   "meaning": "What thinks and feels. Science has no agreed definition of mind, for machines or for living beings.",
+   "example": "Nobody can say if anything is experienced inside a learning program.",
+   "art": "A head outline with a question mark."
+  },
+  {
+   "term": "Energy",
+   "meaning": "The thing that physicists calculate and find stays the same when things change. Science has no final definition of what energy is.",
+   "example": "Every sum on a computer uses energy.",
+   "art": "A battery and a lamp."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle with a plus charge, in the centre of every atom.",
+   "example": "Hydrogen has 1 proton and oxygen has 8.",
+   "art": "Two atoms side by side: hydrogen with one plus sign in its centre, and oxygen with eight plus signs in its centre. Labels: hydrogen 1, oxygen 8."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the centre of an atom where electrons sit. The first holds 2 electrons, the next 8.",
+   "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
+   "art": "An oxygen atom: a small centre with two rings, 2 dots on the inner ring and 6 on the outer ring. Label: oxygen, 2 and 6."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom. Outer electrons make the bonds. Another name is a valence electron.",
+   "example": "Sodium has 1 outer electron and chlorine has 7.",
+   "art": "Two atoms, sodium with one outer dot and chlorine with seven, their outermost dots coloured red. Labels: sodium 1, chlorine 7."
+  },
+  {
+   "term": "Bond",
+   "meaning": "A pair of electrons held between two atoms, or an electric pull between ions, that joins them.",
+   "example": "The two hydrogen atoms in H2 share one pair of electrons.",
+   "art": "Two hydrogen atoms touching, with two dots drawn in the part where they overlap. Label: H2, one shared pair."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has gained or lost electrons, so that it has a charge.",
+   "example": "Lithium gives away 1 electron and becomes Li+.",
+   "art": "A lithium atom with 2 and 1 dots, an arrow taking its outer dot away, and then the ion with 2 dots and a plus sign. Labels: Li, Li plus."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Atoms joined by shared pairs of electrons into one piece.",
+   "example": "A water molecule has 1 oxygen and 2 hydrogen atoms.",
+   "art": "A water molecule: one red oxygen ball joined by short lines to two small white hydrogen balls. Label: water, 1 oxygen and 2 hydrogens."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Folding Chain Test: can you find the best fold of a ten-counter chain without trying all 2,034?",
+   "mins": 45,
+   "days": 1,
+   "question": "A chain of ten counters can be folded on squared paper in 2,034 different ways. Can you find the best fold without trying all of them, and how will you know it is the best?",
+   "predict": "Before you start, guess. Will you reach the best score in a few tries, or only in many tries? Which counters should end up side by side? Say why you think so.",
+   "fair_test": "Everyone folds the same chain, with the same counters in the same order, on the same squared paper. The score rule is the same for every try. Draw every try and its score so that nothing is lost. If two people fold the chain, compare their best scores.",
+   "results_table": [
+    "Try",
+    "Picture of the fold (draw it)",
+    "Score",
+    "Best so far"
+   ],
+   "materials": [
+    {
+     "item": "squared paper with squares about 2 centimetres wide",
+     "qty": 3,
+     "buy": "b-sqpaper2"
+    },
+    {
+     "item": "counters: 5 dark and 5 light, such as dark buttons and light buttons, or rajma and white beans",
+     "qty": 10
+    },
+    {
+     "item": "a sketch pen to number the counters 1 to 10",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a timer",
+     "qty": 1
+    }
+   ],
+   "safety": "Counters, buttons and beans are swallowing and choking dangers for children under five. Keep them away from small children. If anyone swallows one, call 112 first.",
+   "record": "Draw each fold and write its score. Circle your best. Finish: I thought... I saw... because...",
+   "context": "This is the main hands-on test. You fold a short chain on paper and hunt for its best shape, a small version of the problem that proteins solve in a second.",
+   "setup": [
+    {
+     "art": "Ten counters in a row, five dark and five light, with numbers.",
+     "caption": "1. Number the ten counters 1 to 10 with the pen. Make counters 1, 2, 5, 8 and 10 dark and the rest light."
+    },
+    {
+     "art": "A chain of counters winding over squared paper.",
+     "caption": "2. Lay counter 1 on a square. Lay each next counter on a square that shares a side with the one before. Never use a square twice."
+    },
+    {
+     "art": "A fold with two dark pairs ringed in pencil.",
+     "caption": "3. Score one point for each pair of dark counters that sit side by side but are not next to each other in the chain."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "Number the ten counters 1 to 10 with the pen. Counters 1, 2, 5, 8 and 10 are dark. The others are light. Lay counter 1 on a square of the squared paper. Lay counter 2 on a square that shares a side with it. Go on to counter 10. Never put two counters on one square.",
+     "say": "This chain is a model of a protein. The dark counters stand for oily parts and the light counters for parts that like water. We fold the chain and score it.",
+     "kid": "Number the counters. Lay them in a chain, each touching the one before at a side. Do not use a square twice.",
+     "adult": false,
+     "parent": "If you have no two colours of counters, cut ten paper discs and colour five dark with a pen. Keep the counters and beans away from children under five. A real protein is not flat and has twenty kinds of amino acid, so this is a small model of the idea, not of a real protein."
+    },
+    {
+     "id": "e1s2",
+     "mins": 6,
+     "do": "Explain the score and do two tries together. Draw each fold and its score. A point goes to each pair of dark counters that touch sides and are not neighbours in the chain.",
+     "say": "We score a point when two dark counters touch sides, if they are not neighbours in the chain. Let us do two folds together and score them.",
+     "kid": "Score a point for each pair of dark counters that touch sides but are not chain neighbours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we not count counters 1 and 2?",
+       "good": [
+        "They are already next to each other in the chain, so touching is not a new contact."
+       ]
+      }
+     ],
+     "parent": "Some children find the scoring rule fiddly at first, so do the first two tries together. Only count pairs of dark counters that share a side, not pairs that touch only at a corner."
+    },
+    {
+     "id": "e1s3",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both at the top of the results page.",
+     "say": "Can you find the best fold in a few tries, or will it take many? Why do you think so?",
+     "kid": "Guess how many tries you will need. Write why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How could you know that a fold is the best one?",
+       "good": [
+        "Only by checking all the other folds, or by being given the answer."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. The folds will answer."
+    },
+    {
+     "id": "e1s4",
+     "mins": 18,
+     "do": "Fold the chain again and again, up to fifteen times. Draw each fold on squared paper and write its score. After each try, say what you will change. Circle your best.",
+     "say": "Which dark counters are far apart? How could you bring them together? Change one bend and see what happens to the score.",
+     "kid": "Fold the chain and score it. Change one bend and score again. Draw every fold.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What helped you to find a better fold?",
+       "good": [
+        "Moving dark counters next to each other.",
+        "Changing one bend at a time and seeing if the score went up."
+       ]
+      },
+      {
+       "q": "Are you sure your best fold is the best of all?",
+       "good": [
+        "No. Only by checking every fold could I be sure."
+       ]
+      }
+     ],
+     "parent": "Expect most children to reach a score of 2 or 3 by moving the dark counters together. A score of 4 needs careful thought or luck. Checked by a program, this chain has 2,034 different folds when turned and flipped copies are counted once. About 7 folds in 10 score 0, and only 11 folds in 2,034 score 3 or 4. The best score is 4 and exactly one fold reaches it. If you have a second person, compare the best scores and the way each found them."
+    },
+    {
+     "id": "e1s5",
+     "mins": 12,
+     "do": "Show the one best fold. Counters in rows: top row 6, 7, then a row 4, 5, 8, 9, then a row 3, 2, 1, 10. The dark counters 2 and 5, 5 and 8, 8 and 1, and 1 and 10 touch. Compare with your best. Write the claim, the evidence and the reason. Then say what this test shows and what it does not.",
+     "say": "What do you think now, what did you see, and why? What can this model not tell us about real proteins?",
+     "kid": "Compare your best fold with the best one. Write: I thought... I saw... because... Then write one thing this test does not show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the model not show?",
+       "good": [
+        "It is flat and has only two kinds of bead. Real proteins are three-dimensional and have twenty kinds of amino acid, and other molecules help them fold.",
+        "It shows the search problem and the idea that oily parts gather inside."
+       ]
+      }
+     ],
+     "parent": "In the best fold the pairs that touch are 2 and 5, 5 and 8, 8 and 1, and 1 and 10. Two other chains are worth a second round. Write D for dark and L for light. DLLDLLDLLD has a best score of 4 with one best fold. DLDLLDDLDD has a best of 4 with three best folds. LDDLDLLDLD has a best of 3 with nine best folds. An eight-counter chain has 272 folds."
+    }
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Folding Chain Test: can you find the best fold of a ten-counter chain without trying all 2,034?\": squared paper with squares about 2 centimetres wide, counters: 5 dark and 5 light, sketch pen, pencil, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Water as a list of numbers: draw a molecule from a list",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity shows that a computer holds a molecule as a list of numbers. A friend redraws the molecule from your list, and you see what the list keeps and what it leaves out.",
+   "materials": [
+    {
+     "item": "squared paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a protractor",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a second person",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw the molecule, write its list, swap with a friend and redraw."
+    }
+   ],
+   "record": "A list of three atoms with positions, a redrawn picture and a note of what is missing.",
+   "setup": [
+    {
+     "art": "A V-shaped drawing with an O at the point and an H at each end.",
+     "caption": "1. Mark O at the centre. Mark two H atoms, each 4 centimetres from O and 106 degrees apart."
+    },
+    {
+     "art": "A list of three lines with labels and numbers.",
+     "caption": "2. Write each atom's kind and position, measured in centimetres right and up from O."
+    },
+    {
+     "art": "A friend drawing from a list.",
+     "caption": "3. Give the list to a friend, who redraws the molecule from the list alone."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 10,
+     "do": "Put the point of a V on the squared paper and mark it O. Draw two lines of 4 centimetres from it, at about 106 degrees apart, and mark each end H. Write the list. O is at 0 right and 0 up. One H is at 3.2 right and 2.4 up. The other H is at 3.2 left and 2.4 up.",
+     "say": "A computer knows only numbers. Here is a water molecule written as a list. Each atom has a label and where it sits.",
+     "kid": "Draw the V and mark O and the two H atoms. Write each atom's label and position.",
+     "adult": false,
+     "parent": "The numbers are in centimetres on the paper, a scale much larger than a real molecule. A real water molecule has an angle of nearly 105 degrees. A real molecule in three dimensions has a third number for each atom, which here is 0. A water molecule is three labels and nine numbers."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Give the list to a friend, who has not seen your drawing. They redraw the molecule from the list alone. Compare the two drawings with a ruler and protractor.",
+     "say": "Can a friend redraw the molecule from only the numbers? What is the angle between the two bonds in their drawing?",
+     "kid": "Give your list to a friend. They draw from the list. Do the drawings match?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the redrawn molecule match yours?",
+       "good": [
+        "It should match closely, because the list holds the kinds and positions of the atoms."
+       ]
+      },
+      {
+       "q": "What is missing from the list?",
+       "good": [
+        "Colour, wetness and how the atoms move, because the list only has kinds and positions."
+       ]
+      }
+     ],
+     "parent": "Real atoms have no colour and no sticks. The picture on a screen is drawn from the list. The list is a model, in the way a map is a model of a town."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Talk about what the list does not tell you, and what rules a program would need to use it.",
+     "say": "If the computer wanted to know what this molecule would do, what else would it need?",
+     "kid": "What else would a computer need to work out what water does?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What else would a program need?",
+       "good": [
+        "The rules for how atoms push and pull on each other, so that it can move the numbers."
+       ]
+      }
+     ],
+     "parent": "This is why simulations apply rules to the numbers to produce new numbers. The result is only as good as the rules the program uses."
+    }
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water as a list of numbers: draw a molecule from a list\": squared paper, ruler, protractor, pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+  },
+  {
+   "id": "a2",
+   "title": "How many folds? Counting small chains and watching the count grow",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity counts every fold of very short chains by hand and then follows how the count grows with each added counter. You see why a real protein cannot try every fold.",
+   "materials": [
+    {
+     "item": "squared paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Count the folds of chains of 3, 4 and 5 counters and extend the table."
+    }
+   ],
+   "record": "A table of chain length and number of folds, and the rule you found for how it grows.",
+   "setup": [
+    {
+     "art": "Two small drawings, a straight line and a bent line.",
+     "caption": "1. Draw every different fold of a chain of 3 counters. Folds that are turned or flipped copies count once."
+    },
+    {
+     "art": "Five small drawings of 4-counter chains.",
+     "caption": "2. Do the same for 4 counters. There are 5 folds."
+    },
+    {
+     "art": "A table with a column of numbers and a column of ratios.",
+     "caption": "3. Fill in the table up to 10 counters and divide each number by the one before."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 10,
+     "do": "Draw all the different folds of a chain of 3 counters on squared paper, then of 4 counters. Count turned and flipped copies once. Write the counts: 2 folds for 3 counters and 5 folds for 4 counters.",
+     "say": "How many different shapes can 3 counters make? What about 4? Remember that a shape turned round or flipped over is the same shape.",
+     "kid": "Draw all the folds of 3 counters. Count them. Then draw all the folds of 4 counters.",
+     "adult": false,
+     "parent": "For 3 counters there are 2 folds, a straight line and a bend. For 4 counters there are 5. Counting is checked by a program. The counts for 5 to 10 counters are 13, 36, 98, 272, 740 and 2,034."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Write the table of counts. For 3 to 10 counters they are 2, 5, 13, 36, 98, 272, 740 and 2,034. Divide each count by the one before. Write the answers to one decimal place.",
+     "say": "Each time we add one counter, the number of folds is about how many times bigger?",
+     "kid": "Divide each count by the one before. What number do you get each time?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "About how many times more folds does each extra counter bring?",
+       "good": [
+        "About 2.7 times, which is almost 3."
+       ]
+      },
+      {
+       "q": "What would 20 counters give, roughly?",
+       "good": [
+        "About 2,034 × 2.7 ten times over, which is some crores of folds."
+       ]
+      }
+     ],
+     "parent": "The count grows by about 2.7 times for each added counter. For 20 counters it comes to roughly 4 crore folds. A real protein has hundreds of amino acids in three dimensions. Its list of folds is longer than the number of atoms in the universe."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Talk about how a real protein finds its shape in less than a second.",
+     "say": "A protein cannot try all the folds, so how do you think it finds the right one?",
+     "kid": "How might a real protein find its shape without trying every fold?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How might a real protein do it?",
+       "good": [
+        "Nobody fully knows. The chain probably slides down a smooth path and not a random search."
+       ]
+      }
+     ],
+     "parent": "This is the question Cyrus Levinthal raised, and it is still open. A learning program predicts the final shape and says nothing about the path."
+    }
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How many folds? Counting small chains and watching the count grow\": squared paper, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A device passport: where do the atoms of our old devices go? A look-and-list from the outside",
+   "days": 3,
+   "mins": 55,
+   "context": "This project makes a passport for each old device at home. You look at each device from the outside, list what it is made of and find out where it should go when it stops working. Nothing is opened.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up with a phone or computer to look up a local collection point",
+     "qty": 1
+    },
+    {
+     "item": "an old device that no longer works, left whole and closed, such as a dead remote or a charger",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "List the electronic devices at home and mark which have a battery."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Make a passport for three devices: what it holds and who made it."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Find the nearest collection point for e-waste and write what to do."
+    }
+   ],
+   "record": "A page for each of three devices. Write its name, age and whether it has a battery. Add the metals it holds and where it should go at the end.",
+   "setup": [
+    {
+     "art": "A child with a list beside a desk and a table.",
+     "caption": "1. Day 1: walk through the home and list every device with a plug or battery."
+    },
+    {
+     "art": "A page with boxes for name, age, battery, metals and where to send it.",
+     "caption": "2. Day 2: write a passport for three devices, using only what you can see from the outside."
+    },
+    {
+     "art": "A child pointing at a map with a recycling mark.",
+     "caption": "3. Day 3: find a collection point and write the steps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Walk through the home with a grown-up and list all devices with a battery or a plug. Mark the ones with a battery. Do not open, shake or squeeze any device.",
+     "say": "How many devices do we have? Which have a battery? We only look. We never open them.",
+     "kid": "List the devices. Put a star by those with a battery.",
+     "adult": false,
+     "parent": "Do not open, burn, crush or puncture anything. Button cells and magnets are swallowing dangers, so keep them from children under five. If anyone swallows one, call 112 first."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Choose three devices. For each, write its name and how old it is. Write what you can see from the outside, such as a screen, a plug or a name label. Write that most devices hold copper, gold, cobalt, lithium and tin among many elements. Write one line on who made it and who might mend it.",
+     "say": "What do you think this device is made of? Which parts are metal?",
+     "kid": "Fill in a passport for three devices. Do not open any.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do old devices matter after they stop working?",
+       "good": [
+        "Their atoms do not vanish. They hold metals that can be reused, and some parts can harm if burned or buried."
+       ]
+      }
+     ],
+     "parent": "A tonne of old circuit boards holds many times more gold than a tonne of gold ore. Look at the label on the back for the maker's name. Many makers are now responsible for collecting what they sold."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "A grown-up looks up the nearest authorised e-waste collection point or the maker's take-back scheme. Write the steps to take a device there, with the battery left in and the device unopened.",
+     "say": "Where should an old device go? Who takes it, and who sorts it?",
+     "kid": "Write where our old devices should go. Draw the path from home to the collector.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why should old devices go to a trained collector?",
+       "good": [
+        "Taking them apart with open flames and acid, as some informal workers have to, harms them and their neighbours."
+       ]
+      }
+     ],
+     "parent": "In India, most of the recovery is done by workers outside the formal factories, with great skill and often without protection. The lesson does not blame any family. Choosing an authorised collector helps to protect those workers. If you cannot find one, ask a school, a market association or a local council."
+    }
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A device passport: where do the atoms of our old devices go? A look-and-list from the outside\": paper and a pencil, grown-up with a phone or computer, old device that no longer works. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Beat the best: a folding race with 6 chain cards",
+   "mins": 30,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this game everyone folds the same chain at the same time and scores it. The cards then show the best score that is possible, so you can see how close you came.",
+   "setup": [
+    {
+     "art": "A table with squared paper, counters and a chain card.",
+     "caption": "1. Cut out the 6 chain cards. Each player gets squared paper and ten counters, five dark and five light."
+    },
+    {
+     "art": "A card with ten letters in a row.",
+     "caption": "2. Draw a chain card. Read the letters aloud: D is a dark counter and L is a light counter. Number the counters 1 to 10 in order."
+    },
+    {
+     "art": "Players with squared paper and a timer.",
+     "caption": "3. Set a timer for 4 minutes. Everyone folds, draws and scores. Then turn the card over to see the best score."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "6 chain cards. The front gives the chain and the back gives the best possible score.",
+     "items": [
+      {
+       "f": "Chain 1: DLLDLLDLLD",
+       "b": "Best possible score 4. Number of folds that reach it: 1. The best fold in rows is . 5 6 . / 3 4 7 8 / 2 1 10 9.",
+       "img": {
+        "src": "media/cards/L5-computers-and-chemistry-g1-0-ch1.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chain 2: DLDLLDDLDD",
+       "b": "Best possible score 4. Number of folds that reach it: 3. One best fold in rows is . 7 8 / 5 6 9 / 4 3 10 / . 2 1.",
+       "img": {
+        "src": "media/cards/L5-computers-and-chemistry-g1-0-ch2.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chain 3: LDDLDLLDLD",
+       "b": "Best possible score 3. Number of folds that reach it: 9. One best fold in rows is 7 8 9 . . / 6 5 10 . . / . 4 3 2 1.",
+       "img": {
+        "src": "media/cards/L5-computers-and-chemistry-g1-0-ch3.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chain 4: DDLDLLDLDD",
+       "b": "Best possible score 4. Number of folds that reach it: 3. One best fold in rows is 6 7 8 . / 5 4 9 10 / . 3 2 1.",
+       "img": {
+        "src": "media/cards/L5-computers-and-chemistry-g1-0-ch4.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chain 5: DLDLDLLDDL",
+       "b": "Best possible score 2. Number of folds that reach it: 25. One best fold in rows is 6 7 10 . / 5 8 9 . / 4 3 2 1.",
+       "img": {
+        "src": "media/cards/L5-computers-and-chemistry-g1-0-ch5.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Chain 6: DDLLDLLDLD",
+       "b": "Best possible score 4. Number of folds that reach it: 1. The best fold in rows is . 6 7 . / 4 5 8 9 / 3 2 1 10.",
+       "img": {
+        "src": "media/cards/L5-computers-and-chemistry-g1-0-ch6.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each of 3 rounds and a column for each player",
+     "items": [
+      "Round 1. Chain, your score, best possible score, points.",
+      "Round 2. Chain, your score, best possible score, points.",
+      "Round 3. Chain, your score, best possible score, points.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 6 chain cards face down. Play 3 rounds. Each round, turn over the top card and read the chain from the front only. Keep the back hidden until the folding is over.",
+    "Everyone lays out the same chain with their own counters and folds it for 4 minutes. They may change the fold as often as they like. When the timer ends, each player writes the fold and its score.",
+    "Turn over the card to read the best possible score. Each player scores 1 point for each point of their fold, plus 3 bonus points if they match the best possible score.",
+    "Players who tie in a round share the points. After 3 rounds the player with the most points wins. If the totals tie, turn over a fourth card as a tie-breaker, and a fifth if needed, until one player is ahead. If the cards run out, share the win.",
+    "The unused cards wait as tie-breakers. If you want a longer game, shuffle all 6 cards after 3 rounds and play 3 more. No card is drawn twice in one game, so a round always ends.",
+    "A player who scores less than the best may say what they would change, and the group tries it. This does not change the points."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Cut out the six cards. Write the best score on the back. Give each player squared paper and counters. Read the scoring rule again.",
+     "say": "A point for every pair of dark counters that sit side by side and are not neighbours in the chain. Keep the backs hidden.",
+     "kid": "Cut out the chain cards. Read the score rule.",
+     "adult": false,
+     "parent": "Counters are swallowing dangers for children under five. Keep them away from small children. If anyone swallows one, call 112 first. If you have not done the Folding Chain Test, do two tries together first."
+    },
+    {
+     "id": "g1s2",
+     "mins": 18,
+     "do": "Play three rounds. Draw a chain, fold for 4 minutes, score, then read the back.",
+     "say": "Which dark counters should come together? How will you know when to stop?",
+     "kid": "Fold the chain for 4 minutes. Score your fold. Then check the card.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How close did you get to the best score?",
+       "good": [
+        "Within a point or two, and sometimes exactly."
+       ]
+      },
+      {
+       "q": "Could you have known the best score without the card?",
+       "good": [
+        "Only by checking every fold."
+       ]
+      }
+     ],
+     "parent": "Ties are likely with a short chain, so a tie-break card is kept ready. The best possible score is 4 for four of the chains, 3 for one and 2 for another, so a score of 2 or 3 can still match the best. This shows how a good guess and a checked best are different."
+    },
+    {
+     "id": "g1s3",
+     "mins": 6,
+     "do": "Add up the points. Say who found the best fold fastest and how.",
+     "say": "What method did the fastest player use?",
+     "kid": "Add your points. How did the best player find their fold?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What method found good folds fastest?",
+       "good": [
+        "Moving dark counters together first and changing one bend at a time."
+       ]
+      }
+     ],
+     "parent": "There is no single best method. The same idea is used when programs search for good shapes."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A smarter search: find the best fold with fewer looks",
+   "mins": 40,
+   "context": "This is a design problem about searching. You invent a method for finding the best fold. You count how many folds you must look at, to see which method wastes the fewest looks.",
+   "problem": "Find the best fold of the chain DLDLLDDLDD, whose best score is 4, by looking at as few folds as possible. Count each fold you score as one look.",
+   "constraints": [
+    "Use the same chain, counters and squared paper for every method.",
+    "Count every fold you draw and score as one look. Do not count thinking time.",
+    "Test each method three times and write how many looks it took each time.",
+    "A method may not use the answer from a card."
+   ],
+   "materials": [
+    {
+     "item": "squared paper",
+     "qty": 1
+    },
+    {
+     "item": "ten counters, five dark and five light",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a timer",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A page with a short plan written on it.",
+     "caption": "1. Write down your method in three or four sentences before you start."
+    },
+    {
+     "art": "A list of folds with ticks beside them.",
+     "caption": "2. Fold the chain with the method and tick a look for each fold you score."
+    },
+    {
+     "art": "A bar chart of looks for three methods.",
+     "caption": "3. Compare the number of looks for each method on a chart."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Try the plain method first. Make random folds one after another and score them. Count the looks until you reach a score of 4. Do this three times.",
+     "say": "How many looks did random folding need? Write the three numbers.",
+     "kid": "Fold at random and score. Count how many folds until you reach 4.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many looks did random folding need?",
+       "good": [
+        "Very many, because only a few of the 2,034 folds score 4."
+       ]
+      }
+     ],
+     "parent": "Counters are swallowing dangers for children under five. Keep them away. If anyone swallows one, call 112 first. Random folding rarely finds the best fold in fifteen tries. If you run out of time, stop at 15 looks."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 20,
+     "do": "Invent a smarter method, such as starting from a good fold and changing only one bend at a time. Write it down. Test it three times and count the looks.",
+     "say": "What rule will you follow so you do not start again each time? How many looks did it need?",
+     "kid": "Write your method. Use it three times. Count the looks.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many looks did your method need, compared with random folding?",
+       "good": [
+        "Fewer, if the method is good. Changing one bend at a time and keeping the better fold often helps."
+       ]
+      },
+      {
+       "q": "Could your method get stuck?",
+       "good": [
+        "Yes. A fold with no better neighbour may still not be the best."
+       ]
+      }
+     ],
+     "parent": "This is how many search programs work. They can get stuck on a fold that is better than its neighbours and still not the best of all."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Compare the methods. Draw a bar chart of looks for each. Say which would work for a chain of 100 counters, and why.",
+     "say": "Which method would still work for a much longer chain?",
+     "kid": "Draw the bars. Which method used the fewest looks?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which method scales best to a longer chain?",
+       "good": [
+        "One that uses clues and does not try every fold."
+       ]
+      }
+     ],
+     "parent": "There is more than one good answer. A real protein, with hundreds of amino acids, cannot be searched fold by fold, so clues are needed."
+    }
+   ],
+   "general": [
+    "Make random folds until you hit the best score.",
+    "Start with the dark counters together and fold the rest around them.",
+    "Change one bend at a time and keep the change if the score does not fall."
+   ],
+   "creative": [
+    "Fold from both ends of the chain at once and join them in the middle.",
+    "Write the scores on a small map and look for neighbouring folds with higher scores.",
+    "Ask a friend to fold the half you are not folding and combine the best halves."
+   ],
+   "your_turn": "Invent a way of finding the best fold that uses fewer looks than any method here. How would you know it works on a different chain? Is a good method the same as a method that always finds the best?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A smarter search: find the best fold with fewer looks\": squared paper, ten counters, pencil, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Molecules as numbers, folds and a computer's own atoms (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how a molecule is kept as numbers, why folding is hard and what to do with old devices.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "How is a water molecule stored in a computer?",
+     "opts": [
+      "As a tiny drop of water",
+      "As a coloured picture only",
+      "As a list of each atom's kind and position",
+      "As a sound"
+     ],
+     "a": 2,
+     "why": "A computer holds numbers. Water, H2O, is a list that gives each of its three atoms' kind and where it sits.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Each of 3 atoms needs 3 numbers for its position. The list holds ____ numbers.",
+     "a": [
+      "9"
+     ],
+     "why": "3 atoms × 3 numbers = 9, along with a label for each atom.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The coloured balls and sticks on a screen are what atoms really look like.",
+     "a": false,
+     "why": "False. Real atoms have no colour and no sticks. The picture is drawn from the list of numbers.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why must each time step in a simulation be much shorter than one jiggle of a bond?",
+     "opts": [
+      "Otherwise the sums go wrong",
+      "Atoms do not move",
+      "Computers are slow",
+      "Bonds never move"
+     ],
+     "a": 0,
+     "why": "Bonds stretch and shrink millions of millions of times a second. A longer step would miss the motion and the sums would go wrong.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these chains in order from the fewest to the most possible folds.",
+     "a": [
+      "A chain of 4 counters",
+      "A chain of 6 counters",
+      "A chain of 8 counters",
+      "A chain of 10 counters"
+     ],
+     "why": "The folds are 5, 36, 272 and 2,034. Each extra counter brings about 2.7 times as many.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A chain of 8 counters has 272 folds. Each extra counter brings 2.7 times as many. How many folds for 9 counters?",
+     "a": "734",
+     "why": "272 × 2.7 = 734.4, so near 734. The exact count is 740.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What does a learning program like AlphaFold learn from?",
+     "opts": [
+      "The rules of quantum physics",
+      "A dictionary",
+      "Its own guesses",
+      "Shapes of proteins that people have measured"
+     ],
+     "a": 3,
+     "why": "AlphaFold was shown about 1,70,000 chains with their measured shapes and adjusted itself until it could reproduce them.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "AlphaFold shows the path by which a real chain folds.",
+     "a": false,
+     "why": "False. It predicts the final shape and says nothing about how the chain gets there.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it was tested on the real thing.",
+     "cats": [
+      "Only predicted",
+      "Tested on the real thing"
+     ],
+     "items": [
+      [
+       "a crystal that a program says should be stable",
+       "Only predicted"
+      ],
+      [
+       "a molecule that killed bacteria in a dish",
+       "Tested on the real thing"
+      ],
+      [
+       "a score given by a program",
+       "Only predicted"
+      ],
+      [
+       "a medicine that passed all trials in people",
+       "Tested on the real thing"
+      ]
+     ],
+     "a": "as given",
+     "why": "A prediction becomes knowledge when someone tests it on the real molecule.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A headline says 'A program has designed a medicine'. Give two questions you would ask before believing it.",
+     "lines": 2,
+     "a": "What was tested on the real thing, and by whom? Did it work in animals and in people, and how many candidates failed? Who made the program, and can others check it?",
+     "why": "A strong answer asks what was tested and who checked.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Two RNA molecules copy each other when given pieces. Why do scientists not simply call them alive?",
+     "opts": [
+      "They are too small",
+      "Life has no agreed definition, and they do little else",
+      "They are made of metal",
+      "They are older than cells"
+     ],
+     "a": 1,
+     "why": "The pair copies and even evolves, but needs a supply of pieces and does not do other things that living cells do. Where the line lies is not settled.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Copper, gold, cobalt, wool.",
+     "a": "Wool, because it is a living animal's fibre and not found in a phone. The others are metals found in phones.",
+     "why": "A phone holds dozens of elements, including copper, gold, cobalt, lithium and tin.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A company announces a discovery made by its program and keeps the program secret.",
+     "views": [
+      {
+       "who": "A company scientist (an imagined view)",
+       "says": "The program is our work and protecting it lets us make more discoveries."
+      },
+      {
+       "who": "An outside researcher (an imagined view)",
+       "says": "Others must be able to check the claim, or it cannot be called science."
+      }
+     ],
+     "ask": "Which view do you find stronger, and why?",
+     "a": "Answers vary. A good answer says what each side values and suggests a middle way, such as sharing the method with trusted checkers.",
+     "why": "Both views have a point. Open checking is how science builds trust.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the journey of the metal in a phone from a mine to a recycler.",
+     "a": "A mine, a factory, a shop, a home, a collection point and a recycler, joined by arrows, with a note that the atoms stay in use.",
+     "why": "Atoms do not vanish when a device is thrown away. They move.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A battery in an old toy looks swollen. What should you do?",
+     "opts": [
+      "Squeeze it flat",
+      "Leave it alone and show a grown-up",
+      "Open it to look",
+      "Charge it again"
+     ],
+     "a": 1,
+     "why": "A swollen battery can be dangerous. Never open, burn, puncture or charge a battery.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Sums that explode, programs that learn and claims to weigh (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use the way sums grow and to weigh what a program can and cannot do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One method makes work 8 times bigger when a molecule doubles. Another makes it over 100 times bigger. Which suits a big molecule?",
+     "opts": [
+      "The second, because it is exact",
+      "Neither can ever be used",
+      "Both are the same",
+      "The first, though it is less exact"
+     ],
+     "a": 3,
+     "why": "The cheaper method, with work growing 2 × 2 × 2 = 8 times, can reach bigger molecules but gives up some exactness. The exact one, growing 2 × 2 × 2 × 2 × 2 × 2 × 2 = 128 times, is out of reach for thousands of atoms.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Work grows 8 times each time a molecule doubles. After 3 doublings, how many times bigger is it?",
+     "a": "512",
+     "why": "8 × 8 × 8 = 512.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A time step in a molecular simulation is about one ____, which is a millionth of a billionth of a second.",
+     "a": [
+      "femtosecond"
+     ],
+     "why": "A bond jiggles so fast that each step must be about a femtosecond.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "If you find a good fold, you have found the best fold.",
+     "a": false,
+     "why": "False. A good fold may be beaten by one you have not tried. Only checking every fold, or being told the answer, shows the best.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Each counter brings 2.7 times as many folds. Adding 5 counters makes folds about how many times bigger?",
+     "opts": [
+      "Nearly 140 times",
+      "About 14 times",
+      "About 5 times",
+      "About 1,400 times"
+     ],
+     "a": 0,
+     "why": "2.7 × 2.7 × 2.7 × 2.7 × 2.7 comes to nearly 143. The count explodes with each added counter.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether AlphaFold does it well or badly.",
+     "cats": [
+      "Does well",
+      "Does badly"
+     ],
+     "items": [
+      [
+       "predicting the final shape of a single stable protein",
+       "Does well"
+      ],
+      [
+       "showing the path a chain takes to fold",
+       "Does badly"
+      ],
+      [
+       "showing how one changed amino acid alters a protein",
+       "Does badly"
+      ],
+      [
+       "saying which parts of its answer to trust",
+       "Does well"
+      ]
+     ],
+     "a": "as given",
+     "why": "AlphaFold gives a confidence score for each part. It is weaker where there is little training data or where the protein has no single shape.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each term to its meaning.",
+     "pairs": [
+      [
+       "confidence score",
+       "how sure a program is about part of its answer"
+      ],
+      [
+       "Protein Data Bank",
+       "a free store of measured protein shapes"
+      ],
+      [
+       "training data",
+       "the examples a program learns from"
+      ],
+      [
+       "blind test",
+       "the answers are hidden until entries are handed in"
+      ]
+     ],
+     "a": "as given",
+     "why": "These four ideas explain why a prediction can be trusted a little and checked a lot.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why should credit for AlphaFold's skill go to people who never worked at the company?",
+     "lines": 2,
+     "a": "The program learned from shapes that experimenters measured over many years and shared in an open data bank, and a contest let anyone check predictions. Their work is part of the result.",
+     "why": "A strong answer names the measurers and the data bank, and says credit is shared.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A program says a new crystal should be stable. What is needed before it is called a discovery?",
+     "opts": [
+      "Nothing more",
+      "A bigger program",
+      "Someone must make it and test that it is stable",
+      "A news report"
+     ],
+     "a": 2,
+     "why": "A prediction becomes a discovery when the real material is made and tested. Some predicted materials turned out to be known ones.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Medicines designed with help from a program.",
+     "views": [
+      {
+       "who": "A researcher who is hopeful (an imagined view)",
+       "says": "A program can rank millions of molecules in days and save years of work."
+      },
+      {
+       "who": "A doctor who is careful (an imagined view)",
+       "says": "Most candidates fail in trials, and no program can predict what a molecule does in a whole body."
+      }
+     ],
+     "ask": "Which view do you find stronger, and what would you want to see?",
+     "a": "Answers vary. A good answer values the speed and also the testing in people.",
+     "why": "Both views are fair. Computers are good at choosing candidates, and trials are still needed.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Directed evolution needs the scientist to calculate which change will improve an enzyme.",
+     "a": false,
+     "why": "False. Frances Arnold copied the gene with random small mistakes, tested thousands of versions and kept the best. No calculation was needed.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a step in making a chip? Coating, shining a pattern, etching, boiling sand in tea.",
+     "a": "Boiling the sand in tea, because it is not a step. The others are real steps in making a chip.",
+     "why": "A chip is built layer by layer by coating, shining a pattern, washing and etching.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Write the list for carbon dioxide: carbon in the middle, an oxygen on each side in a straight line.",
+     "a": "C at 0, 0. One O at 4, 0 and the other O at −4, 0. A list of three atoms with positions.",
+     "why": "Carbon dioxide is a straight line, so its list is simple.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A chip begins as ____, which is silicon joined to oxygen.",
+     "a": [
+      "sand"
+     ],
+     "why": "Heating sand with carbon frees the silicon: SiO2 + 2 C → Si + 2 CO. It is then purified until almost nothing else is left.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A friend wants to open an old phone to get the gold out. What should you say?",
+     "opts": [
+      "Open it with a knife",
+      "Do not open it. Take it to an authorised collector",
+      "Burn it to melt the metal",
+      "Put it in the bin"
+     ],
+     "a": 1,
+     "why": "Batteries and parts can burn, burst or give off harmful fumes. Gold dissolves in a mixture of two strong acids, as in Au + HNO3 + 4 HCl → HAuCl4 + NO + 2 H2O, and that releases poisonous gas. Trained collectors recover the metals safely.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Credit, trust and the atoms in a device (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to argue about credit, checking and the people who recover metals.",
+   "items": [
+    {
+     "t": "perspective",
+     "p": "The news said that protein folding is solved.",
+     "views": [
+      {
+       "who": "A person who says it is solved (an imagined view)",
+       "says": "A program predicts the shapes of most single stable proteins about as well as experiments do."
+      },
+      {
+       "who": "A scientist who says it is not solved (an imagined view)",
+       "says": "It does not show the path of folding, floppy proteins, or the effect of a single changed amino acid."
+      }
+     ],
+     "ask": "Which would you say, and what would you add?",
+     "a": "Answers vary. A good answer says what is solved and what is not.",
+     "why": "Both views carry evidence. Scientists are more careful than the headlines.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why can a computer not simply watch a protein fold for one second?",
+     "lines": 2,
+     "a": "A time step is about one femtosecond, so one second needs about a thousand million million steps, each with sums for every atom. That is far too many for any computer to do.",
+     "why": "A strong answer gives the size of the number of steps.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A femtosecond is a billionth of a millionth of a second. How many make a millionth of a second?",
+     "a": "1000000000",
+     "why": "A millionth of a second is a thousand million femtoseconds, so a thousand million steps.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A learning program gives a wrong answer as smoothly as a right one. Why?",
+     "opts": [
+      "It is lying",
+      "It holds only patterns from its examples, not the rules of chemistry",
+      "It is tired",
+      "It has no examples"
+     ],
+     "a": 1,
+     "why": "Where its examples are few, it may be wrong, and it does not know that it is wrong.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Failed experiments are seldom published, so a program trained on published results seldom sees them.",
+     "a": true,
+     "why": "True. A program trained on published results learns from successes. It may not know what does not work.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A predicted material is stable in a calculation at the coldest temperature. Why might it fall apart at room temperature?",
+     "opts": [
+      "Atoms jiggle more when warm, and the pattern may not hold",
+      "It becomes lighter",
+      "Calculations are always wrong",
+      "Room temperature is cold"
+     ],
+     "a": 0,
+     "why": "A calculation at the coldest temperature does not show what happens when atoms move more. This is why predicted materials must be made and tested.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Two RNA molecules copy each other for ever when given pieces. Is this life? Give two things to consider.",
+     "lines": 2,
+     "a": "There is no agreed definition of life, only working definitions. The pair copies and changes, but it needs a supply of pieces and does not grow, sense or use energy as cells do.",
+     "why": "A strong answer says the line is not settled and gives reasons on both sides.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for recovering metals from an old device safely.",
+     "a": [
+      "The device is taken to an authorised collector",
+      "Skilled workers sort and take it apart with protection",
+      "Metals are recovered",
+      "New things are made from the metals"
+     ],
+     "why": "Each step needs the one before. Safe protection at each step matters most for the workers.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Directed evolution, ball-and-spring simulation, quantum chemistry, keeping seed from the best plants.",
+     "a": "Ball-and-spring simulation, because it predicts by calculation. The other three can improve things by testing or by choosing.",
+     "why": "Directed evolution and saving seed from the best plants work by testing copies and keeping the best.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a tonne of old circuit boards a richer source of gold than a tonne of gold ore?",
+     "opts": [
+      "Boards are made of gold",
+      "Gold ore has no gold",
+      "Boards hold hundreds of grams per tonne, ore a few",
+      "Ore is heavier"
+     ],
+     "a": 2,
+     "why": "This is why many people recover metals from old devices. It is also why it must be done by trained people, with protection.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A discovery made by a secret program.",
+     "views": [
+      {
+       "who": "A company (an imagined view)",
+       "says": "The program is our property. We should publish the result and not the program."
+      },
+      {
+       "who": "A researcher outside (an imagined view)",
+       "says": "Other scientists must be able to check the program, or it is not science."
+      }
+     ],
+     "ask": "Which would you want, and why?",
+     "a": "Answers vary. A good answer asks for a way to check the claim.",
+     "why": "Both views are fair. Checking is how science earns trust.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Who should be counted among the makers of what a computer discovers? Name two kinds of people.",
+     "lines": 2,
+     "a": "Answers vary. A good answer names the people who built the data, the programmers, the experimenters who test the result and the workers who mined and recovered metals.",
+     "why": "There is no single answer. The question is about fairness in credit.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Some workers recover metals from old devices with open flames and acid and no protection. What does this show?",
+     "opts": [
+      "The workers are careless",
+      "Burning is the best method",
+      "Gold cannot be recovered",
+      "Choosing an authorised collector protects workers and neighbours"
+     ],
+     "a": 3,
+     "why": "Informal workers have great skill. The fumes harm them and their neighbours, so no family should blame them or use the method.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Graph the number of folds against counters, for 3 to 10 counters. Describe its shape.",
+     "a": "A curve that starts low and climbs faster and faster, through 2, 5, 13, 36, 98, 272, 740 and 2,034. It bends upward.",
+     "why": "The number of folds is multiplied by about 2.7 each time, so the curve climbs faster and faster.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A list of numbers for a molecule is a ____ of the molecule, not the molecule itself.",
+     "a": [
+      "model"
+     ],
+     "why": "A model is useful and leaves things out, as a map does.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A list gives the kind and the position of every atom in a molecule. What does the program still need before it can move the atoms?",
+   "opts": [
+    "Which element each atom is",
+    "Where each atom sits",
+    "How many atoms there are",
+    "The rules for how the atoms push and pull on each other"
+   ],
+   "a": 3,
+   "why": "The list is only a model. Rules turn the numbers into new numbers, and the result is only as good as the rules.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why are ball-and-spring models not enough to show a bond breaking?",
+   "opts": [
+    "Bonds are made of electrons, and springs do not snap and rejoin",
+    "Atoms have no bonds",
+    "Springs are too heavy",
+    "Computers cannot add"
+   ],
+   "a": 0,
+   "why": "For reactions the electrons must be calculated, and electrons follow quantum rules. That makes the sums grow very fast.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A search that changes one bend at a time and keeps any better fold can get stuck. Why?",
+   "opts": [
+    "Counters wear out",
+    "Squared paper is too small",
+    "A fold can beat all its neighbours and still not be the best of all",
+    "Dark counters repel each other"
+   ],
+   "a": 2,
+   "why": "A fold with no better neighbour is not always the best fold. Only checking every fold, or being given the answer, settles it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "The paper that describes AlphaFold 2 has more than thirty authors, and the 2024 prize named three people. What does this show?",
+   "opts": [
+    "Prizes always name everyone",
+    "Credit for a discovery can be spread over many more people than a prize names",
+    "The program was written by one person",
+    "The data bank did not matter"
+   ],
+   "a": 1,
+   "why": "The program learned from shapes that thousands of experimenters measured and shared. A prize can name only a few people.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In the contest called CASP, predictors get proteins whose shapes are measured but not yet published. Why?",
+   "opts": [
+    "The proteins are easier",
+    "Nobody can find the proteins",
+    "To keep the contest short",
+    "So that nobody can peek at the answer"
+   ],
+   "a": 3,
+   "why": "A blind test is how a strong claim is checked fairly. It keeps predictors honest.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "For a long chain, which way of looking for a good fold is wiser?",
+   "opts": [
+    "Use clues, such as moving the dark counters together, and change one bend at a time",
+    "Try every fold in turn",
+    "Wait for luck",
+    "Ask for the answer card"
+   ],
+   "a": 0,
+   "why": "A real protein chain has far too many folds to try one by one, so every method needs clues.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "AlphaFold is weaker on protein families that are scarce in its training data. Why?",
+   "opts": [
+    "It dislikes them",
+    "It learns patterns from its examples and has few to learn from",
+    "They are too big",
+    "It cannot count"
+   ],
+   "a": 1,
+   "why": "A learning program is only as good as the examples it saw. Where examples are few, it may be wrong without warning.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A predicted shape has low confidence for a floppy region. What should a careful user do?",
+   "opts": [
+    "Trust it fully",
+    "Delete the protein",
+    "Ignore all of the shape",
+    "Treat that part as unknown"
+   ],
+   "a": 3,
+   "why": "The confidence score says how sure the program is. Low-confidence parts should be treated as unknown until tested.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A program picked a molecule called halicin, and it then killed bacteria in dishes and in mice. Which step turned the prediction into knowledge?",
+   "opts": [
+    "Testing it on the real bacteria",
+    "Giving it a name",
+    "A news report",
+    "Running the program again"
+   ],
+   "a": 0,
+   "why": "A prediction becomes knowledge when someone tests it on the real thing. Many more tests in people are still needed for a medicine.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the slow testing of a candidate medicine in people important?",
+   "opts": [
+    "It makes medicines cost more",
+    "It is a rule that does nothing",
+    "It shows effects in a whole body, and most fail",
+    "It repeats the program"
+   ],
+   "a": 2,
+   "why": "A program can judge if a molecule fits a protein but not what else it does in a body.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "In the 1960s Sol Spiegelman copied a virus's RNA in a test tube, round after round, keeping the fastest copies. The RNA became short and fast. What does this show?",
+   "opts": [
+    "Molecules hurry on purpose",
+    "Copies can change over rounds when the fastest are kept",
+    "RNA cannot be copied",
+    "Viruses are not made of RNA"
+   ],
+   "a": 1,
+   "why": "Copying with a choice of the fastest copies changes the molecule over time, with no plan. It is a small model of evolution.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Designers who support the 'right to repair' say that the best e-waste is a device that was mended. What does this ask of makers?",
+   "opts": [
+    "To make devices that cannot be opened",
+    "To sell a new device every year",
+    "To build things so that a battery or a screen can be replaced, and to supply parts",
+    "To stop making batteries"
+   ],
+   "a": 2,
+   "why": "A device that is mended keeps its atoms in use longer. It also keeps work for repairers like the stall owner in the story.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A phone is thrown away. Where do its atoms go?",
+   "opts": [
+    "They stay, as metals and other materials, wherever the phone is taken",
+    "They disappear",
+    "They turn into plastic",
+    "They go into the battery only"
+   ],
+   "a": 0,
+   "why": "Deleting a photo removes no atoms from a phone. The atoms of the device stay in use or in waste.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A toddler has swallowed a small button cell. What is the first step?",
+   "opts": [
+    "Wait to see if it passes",
+    "Give the toddler water",
+    "Feed the toddler bread",
+    "Call 112 and go to a hospital at once"
+   ],
+   "a": 3,
+   "why": "A button cell can burn the throat very quickly. It must be treated as an emergency.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "A phone's map app finds the shortest way using calculation on a model of the roads. Notice that the map is a list of numbers about roads, and that a closed road not in the list will still fool it.",
+  "A weather forecast on the news is a simulation that is run again each day and checked against what happens. Notice that it gives a chance of rain and not a promise.",
+  "A new vaccine or medicine on the news has gone through trials in people. Look for the word 'trial' and ask what was tested.",
+  "The chip in a phone or a smart TV began as sand. Notice the name of a chip maker on the box and think of the many steps it took.",
+  "A button cell in a watch or a remote is a swallowing danger. Look at where your family keeps spare ones and keep them away from small children.",
+  "A shop that mends phones and televisions is a place where atoms stay in use. Notice what it mends and what it throws away.",
+  "An authorised e-waste collection bin at a mall, a school or a market is a safe place for old devices. Look for one near you and ask which items it takes."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a photo on a phone. Notice that it is a list of numbers and that deleting it removes no atoms from the phone.",
+   "art": "A phone with a photo on its screen."
+  },
+  {
+   "text": "Find the label on a charger. Notice the name of its maker and the word 'recycle'.",
+   "art": "A phone charger with a small label."
+  },
+  {
+   "text": "Look at a calculator or a clock with a button cell. Notice where the cell goes, and do not open it.",
+   "art": "A small clock with a flat battery cover."
+  },
+  {
+   "text": "Look at a satellite picture of a city on a phone. Notice that it is drawn from numbers.",
+   "art": "A phone with a map of a city."
+  },
+  {
+   "text": "Look at the back of an old television at a repair shop. Notice the green boards, from which metals can be recovered.",
+   "art": "A green circuit board on a table."
+  },
+  {
+   "text": "Notice a QR code on a package. It is a pattern that stores a number with black and white squares.",
+   "art": "A QR code on a parcel."
+  }
+ ],
+ "ask_kids": [
+  "If a computer holds only numbers, where do you think the wetness of water went?",
+  "If a machine gives you an answer, what would you ask before you trusted it?",
+  "How many different folds do you think a chain of 20 beads has?",
+  "Who would you thank for a discovery made by a program?",
+  "If two molecules copy each other, what else would you want to know before calling them alive?",
+  "Who should look after a device when it stops working?",
+  "What is the difference between a good fold and the best fold?",
+  "Would you rather have a quick answer or a checked answer? When?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the student fold her homework into a chain of ten counters?",
+   "a": "She wanted to find the best shape for her answer."
+  },
+  {
+   "j": "Why did the chemist take her computer to the beach?",
+   "a": "She wanted to study a model of the waves."
+  },
+  {
+   "j": "How do you make a program run faster?",
+   "a": "Tell the teacher the due date has moved."
+  },
+  {
+   "j": "Why did the scientist have two clocks and one computer?",
+   "a": "She trusted the clocks to check the computer."
+  },
+  {
+   "j": "What did the farmer say about directed evolution?",
+   "a": "'I have been doing it with seeds for years.'"
+  },
+  {
+   "j": "Why is a circuit board a good place to look for gold?",
+   "a": "It has gold on its fingers."
+  },
+  {
+   "j": "A reporter asked, 'Has AI solved protein folding?' What did the scientist reply?",
+   "a": "'Not yet, but it has solved a lot of headlines.'"
+  },
+  {
+   "j": "A student asked, 'Who found the best fold?' What did the teacher say?",
+   "a": "'We all did, and the answer is hiding under the other 2,033.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The number of folds is 2, 5, 13, 36, 98, 272, 740 and 2,034 for chains of 3 to 10 counters. Divide 2,034 by 740. Use that number to estimate the folds of a chain of 12 counters.",
+   "answer": "2,034 ÷ 740 = about 2.75. A chain of 12 has about 2,034 × 2.75 × 2.75 = about 15,400 folds. The exact count is 15,037.",
+   "explain": "2,034 ÷ 740 = 2.748. Two more counters multiply the count by about 2.75 twice, which is 2.75 × 2.75 = 7.56. 2,034 × 7.56 = 15,377.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers of folds to see how the count grows.",
+   "why_maths": "A ratio between neighbouring counts shows how fast a quantity grows, and lets us estimate the next count without counting."
+  },
+  {
+   "problem": "A simulation uses a time step of one femtosecond. How many steps are needed for one millionth of a second? How many for one thousandth of a second?",
+   "answer": "A thousand million steps for a millionth of a second. A million million steps for a thousandth of a second.",
+   "explain": "A femtosecond is 10 to the power minus 15 seconds. A millionth of a second is 10 to the power minus 6, so it needs 10 to the power 9 steps, which is 1,000 million. A thousandth is 10 to the power minus 3, so it needs 10 to the power 12 steps.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem counts steps to see why watching a protein fold is too slow.",
+   "why_maths": "Dividing a time by a time step tells you how many steps to run. A longer time makes the work grow fast."
+  },
+  {
+   "problem": "A method makes the work 8 times bigger each time a molecule doubles. Another method makes it 100 times bigger. A molecule is doubled 4 times. How many times bigger is the work in each case?",
+   "answer": "8 to the power 4 is 4,096 times. 100 to the power 4 is 10,00,00,000 times, which is 10 crore.",
+   "explain": "8 × 8 × 8 × 8 = 4,096. 100 × 100 × 100 × 100 = 100,000,000, which is 10 crore.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem shows why a small difference in how work grows becomes a huge difference for big molecules.",
+   "why_maths": "Repeated multiplication shows how fast a cost grows, and why a cheaper method can reach much bigger molecules."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.chemistry.chemistry-of-earth-and-space.L5",
+  "title": "A Chain That Folds",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "What Is AlphaFold?",
+   "channel": "NEJM",
+   "mins": 5,
+   "youtube": "7q8Uw3rmXyE",
+   "why": "To see what a computer program learned from known protein shapes, and what it can and cannot do."
+  },
+  {
+   "title": "QUICK Foldit Tutorial Walkthrough",
+   "channel": "Foldit",
+   "mins": 6,
+   "youtube": "bIc-FoHLtjY",
+   "why": "To see how ordinary people play a game that helps scientists fold proteins."
+  },
+  {
+   "title": "What is E-WASTE Pollution? What Causes Electronic Waste?",
+   "channel": "The Dr. Binocs Show",
+   "mins": 7,
+   "youtube": "MQLadfsvfLo",
+   "why": "To see why old phones and gadgets are a problem for the environment and need careful recycling."
+  },
+  {
+   "title": "Overview of protein structure",
+   "channel": "Khan Academy",
+   "mins": 10,
+   "youtube": "MODnIkQvyz0",
+   "why": "You will see how a chain of amino acids folds into a shape in four levels.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Peptide bond formation",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "nv2kfBFkv4s",
+   "why": "You will see two amino acids join and give off water, the reaction behind every protein chain.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Conformational stability: Protein folding and denaturation",
+   "channel": "khanacademymedicine",
+   "mins": 8,
+   "youtube": "dNHtdiVjQbM",
+   "why": "You will see why a protein holds her folded shape and what undoes it.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Enzymes",
+   "channel": "Khan Academy",
+   "mins": 8,
+   "youtube": "A90HKrgUOg0",
+   "why": "You will see how enzymes speed up reactions, the topic of directed evolution.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "DNA replication and RNA transcription and translation",
+   "channel": "Khan Academy",
+   "mins": 15,
+   "youtube": "6gUY5NoX1Lk",
+   "why": "You will see how DNA is copied inside a cell, to compare with molecules that copy themselves.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Semiconductor introduction",
+   "channel": "Khan Academy",
+   "mins": 12,
+   "youtube": "60Qz051rD_w",
+   "why": "You will see why silicon, the material of chips, can act as a switch.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-sqpaper2",
+   "item": "Squared paper with 2 centimetre squares, 5 sheets",
+   "kind": "material",
+   "why": "For folding the chain and for the counts.",
+   "url": "https://www.amazon.in/s?k=graph+paper+a4",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1",
+    "g1"
+   ],
+   "plan": "About ₹10 to ₹20 a sheet. Instead, rule 2 centimetre squares on plain paper."
+  },
+  {
+   "id": "b-counters",
+   "item": "Counters: 5 dark and 5 light buttons",
+   "kind": "material",
+   "why": "For the folding chain.",
+   "url": "https://www.amazon.in/s?k=buttons+assorted",
+   "used_in": [
+    "e1",
+    "ch1",
+    "g1"
+   ],
+   "plan": "About ₹30 for a pack. Instead, use dark rajma and white beans or paper discs coloured with a pen."
+  },
+  {
+   "id": "b-sketch",
+   "item": "A sketch pen",
+   "kind": "material",
+   "why": "To number the counters.",
+   "url": "https://www.amazon.in/s?k=sketch+pen",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "About ₹10. Instead, use a pencil on masking tape."
+  },
+  {
+   "id": "b-protractor2",
+   "item": "A protractor and a ruler",
+   "kind": "tool",
+   "why": "For the water molecule list.",
+   "url": "https://www.amazon.in/s?k=geometry+box",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "About ₹50 for a geometry box. Instead, use a ruler and a page corner to estimate angles."
+  },
+  {
+   "id": "b-print3",
+   "item": "Printing the game cards and the score sheet",
+   "kind": "print",
+   "why": "For the folding race.",
+   "url": "https://www.amazon.in/s?k=a4+printing+paper",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "About ₹5 a page. Instead, copy the six chains by hand on small pieces of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a model?",
+   "a": "A simplified copy of something that leaves some things out."
+  },
+  {
+   "q": "How many numbers does a molecule of three atoms need in three dimensions?",
+   "a": "Nine numbers and three labels."
+  },
+  {
+   "q": "Name one thing that a battery or a chip holds that makes recycling worth doing.",
+   "a": "Metals such as copper, gold, cobalt, lithium or tin."
+  },
+  {
+   "q": "Why must you never open an old battery?",
+   "a": "It can burn, burst or give off harmful fumes."
+  },
+  {
+   "q": "What is a prediction?",
+   "a": "A best estimate of something that has not yet been measured."
+  },
+  {
+   "q": "What is a good fold and what is the best fold?",
+   "a": "A good fold scores well. The best fold scores highest of all and can be found only by checking all of them."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CHAIN",
+   "MODEL",
+   "FOLDS",
+   "CHIPS",
+   "CELLS"
+  ],
+  "quiz": [
+   [
+    "A computer holds molecules as numbers.",
+    true,
+    "It stores kinds and positions of atoms."
+   ],
+   [
+    "A model includes everything about a molecule.",
+    false,
+    "A model leaves things out."
+   ],
+   [
+    "A longer chain has fewer folds.",
+    false,
+    "The folds explode as the chain grows."
+   ],
+   [
+    "A prediction is a measurement.",
+    false,
+    "It is a best guess."
+   ],
+   [
+    "AlphaFold learned from measured shapes.",
+    true,
+    "About 1,70,000 chains."
+   ],
+   [
+    "A learning program is always right.",
+    false,
+    "It may be wrong without warning."
+   ],
+   [
+    "Old phones hold valuable metals.",
+    true,
+    "Copper and gold are two."
+   ],
+   [
+    "You should open an old battery to see inside.",
+    false,
+    "Never open one."
+   ],
+   [
+    "Two clocks that agree are more trustworthy.",
+    true,
+    "They check each other."
+   ],
+   [
+    "A button cell is safe to swallow.",
+    false,
+    "Call 112 at once."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Copper",
+     "Gold",
+     "Cobalt",
+     "Butter"
+    ],
+    "Butter",
+    "The first three are metals in phones."
+   ],
+   [
+    [
+     "Chip",
+     "Circuit board",
+     "Cell",
+     "Shoe"
+    ],
+    "Shoe",
+    "The first three are parts of a device."
+   ],
+   [
+    [
+     "Fold",
+     "Chain",
+     "Counter",
+     "Mountain"
+    ],
+    "Mountain",
+    "The first three are in the test."
+   ],
+   [
+    [
+     "Simulation",
+     "Model",
+     "Prediction",
+     "Sandwich"
+    ],
+    "Sandwich",
+    "The first three are science words."
+   ],
+   [
+    [
+     "Arnold",
+     "Baker",
+     "Hassabis",
+     "Newton"
+    ],
+    "Newton",
+    "The first three won the Nobel Prize in chemistry in 2018 or 2024."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "terms",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
+}

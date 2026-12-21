@@ -47,7 +47,8 @@
     }
    ],
    "art": "Two pictures: a neat lane with an open drain running beside a hand pump, marked with a cross, and a leafy, muddy garden with a covered compost pit far from a covered water pot, marked with a tick.",
-   "context": "This card says what 'clean' means in science and why looking neat is not the test."
+   "context": "This card says what 'clean' means in science and why looking neat is not the test.",
+   "tier": "req"
   },
   {
    "concept": "What is in India's dustbins: about half is food and plant waste",
@@ -63,7 +64,8 @@
    "perspectives": [],
    "one_view": "These amounts come from counts by India's Central Pollution Control Board and city surveys. The exact shares differ from town to town.",
    "art": "A large dustbin drawn as a bar split into three bands: a wide green band of peels and food, a blue band of paper, plastic, glass and metal, and a thin red band with a battery and a bandage.",
-   "context": "This card gives the size and the make-up of India's waste, so the later cards on sorting make sense."
+   "context": "This card gives the size and the make-up of India's waste, so the later cards on sorting make sense.",
+   "tier": "req"
   },
   {
    "concept": "Three bins: wet, dry and harmful. Mixing them spoils all three",
@@ -87,7 +89,8 @@
     }
    ],
    "art": "A green bin with peels, a blue bin with a rinsed bottle and folded paper, and a small red bin with a wrapped packet marked with a cross, and beside them one bin with everything mixed and dripping.",
-   "context": "This card explains the three-bin rule and the reason for it."
+   "context": "This card explains the three-bin rule and the reason for it.",
+   "tier": "req"
   },
   {
    "concept": "Wet waste becomes compost, with the help of countless small living beings",
@@ -115,7 +118,8 @@
     }
    ],
    "art": "A cut-away clay pot composter in three layers: fresh peels on top, half-broken brown matter with earthworms in the middle, and dark crumbly compost at the bottom, with a magnified circle showing fungi threads and tiny bacteria.",
-   "context": "This card explains what compost is and who makes it."
+   "context": "This card explains what compost is and who makes it.",
+   "tier": "req"
   },
   {
    "concept": "The same peel in a dump, with no air, makes a gas that burns and warms the Earth",
@@ -130,8 +134,9 @@
    ],
    "perspectives": [],
    "one_view": "What rots with air and without air has been measured many times, and scientists agree on it.",
-   "art": "One banana peel at the top with two arrows: one to a compost pot with a small plant growing, one to the inside of a huge rubbish mountain with bubbles of gas rising and a thin line of smoke.",
-   "context": "This card shows why sending wet waste to a dump is harmful, by following one peel down two paths."
+   "art": "One banana peel at the top with two arrows. Left arrow to a compost pot with a small plant growing. Right arrow into a huge rubbish mountain with gas bubbles rising and a thin line of smoke.",
+   "context": "This card shows why sending wet waste to a dump is harmful, by following one peel down two paths.",
+   "tier": "rec"
   },
   {
    "concept": "Dry waste is recycled by people: India's waste pickers",
@@ -155,7 +160,8 @@
     }
    ],
    "art": "A woman in gloves and an apron at a sorting table with separate sacks for clear bottles, milk packets, cardboard, white paper and metal, and one small heap of shiny wrappers set aside.",
-   "context": "This card shows that recycling in India depends on waste pickers, and what they ask for."
+   "context": "This card shows that recycling in India depends on waste pickers, and what they ask for.",
+   "tier": "req"
   },
   {
    "concept": "Germs from toilet waste reach mouths by a few known paths",
@@ -171,7 +177,8 @@
    "perspectives": [],
    "one_view": "These paths have been traced by many studies of outbreaks, and scientists agree on them.",
    "art": "A diagram with faeces on the left and a child's mouth on the right, joined by five arrows labelled fingers, flies, fields, water and food, with a toilet, soap, a food cover and a covered water pot each blocking an arrow.",
-   "context": "This card explains how illness travels from toilet waste to people, which is the reason toilets and handwashing matter."
+   "context": "This card explains how illness travels from toilet waste to people, which is the reason toilets and handwashing matter.",
+   "tier": "req"
   },
   {
    "concept": "How a twin-pit toilet makes waste safe without a sewer",
@@ -195,7 +202,8 @@
     }
    ],
    "art": "A cut-away side view of a toilet pan with a water-filled bend, a pipe leading to a Y-junction, one brick-lined pit in use with water soaking outward, and a second pit closed and marked 'resting'.",
-   "context": "This card explains the design of the toilet most used in Swachh Bharat, and why owning one is not the same as using it."
+   "context": "This card explains the design of the toilet most used in Swachh Bharat, and why owning one is not the same as using it.",
+   "tier": "req"
   },
   {
    "concept": "Covered drains and home toilets were built in the Harappan cities over 4,000 years ago",
@@ -218,8 +226,9 @@
      "explanation": "The Harappan script has not been read, so we do not know if cleaning was shared by all, paid work, or forced on one group. Good drains tell us about engineering. They do not tell us whether the system was fair."
     }
    ],
-   "art": "A Harappan street seen from above with brick houses, a small pipe from each house wall, and a brick drain along the street covered with stone slabs, one slab lifted to show water flowing.",
-   "context": "This card shows that planned drains and toilets are an ancient achievement of this land, and says what we do not know about them."
+   "art": "A Harappan street from above: brick houses, a small pipe from each house wall, and a brick drain along the street covered with stone slabs. One slab is lifted to show water flowing.",
+   "context": "This card shows that planned drains and toilets are an ancient achievement of this land, and says what we do not know about them.",
+   "tier": "opt"
   },
   {
    "concept": "Spitting sends germs and stains into shared places",
@@ -247,7 +256,8 @@
     }
    ],
    "art": "A railway platform with a clean wall and a wash basin, a person bending to spit into the basin, and in a faded inset the same wall streaked red with a child's hand reaching towards it.",
-   "context": "This card explains what is in spit, how it harms people and structures, and what helps people stop."
+   "context": "This card explains what is in spit, how it harms people and structures, and what helps people stop.",
+   "tier": "rec"
   },
   {
    "concept": "Litter invites more litter, and one person's small act becomes everyone's problem",
@@ -271,7 +281,8 @@
     }
    ],
    "art": "Two views of the same street corner: one clean with a single person holding a wrapper and looking for a bin, one already littered with the same person dropping the wrapper.",
-   "context": "This card explains why people litter in shared places, with the experiments that tested it and two views on the cure."
+   "context": "This card explains why people litter in shared places, with the experiments that tested it and two views on the cure.",
+   "tier": "opt"
   },
   {
    "concept": "Street drains lead to rivers, and most of India's waste water reaches them untreated",
@@ -303,7 +314,8 @@
     }
    ],
    "art": "A side view following water from a house drain to a street gutter with a floating wrapper, to a stream, to a wide river with a dolphin and a bathing ghat, to the sea.",
-   "context": "This card follows waste water from the home to the river, and asks whether a river is a thing or a someone."
+   "context": "This card follows waste water from the home to the river, and asks whether a river is a thing or a someone.",
+   "tier": "opt"
   },
   {
    "concept": "The Swachh Bharat Mission: toilets for every home, and cleaner towns",
@@ -319,7 +331,8 @@
    "perspectives": [],
    "one_view": "These are the stated aims and dates of the programme. What it achieved is argued over, and that argument is in the next card.",
    "art": "A village lane with small new toilets beside each house, a painted wall showing Gandhi's round spectacles, and a woman with a mug walking to her toilet door.",
-   "context": "This card says what the Swachh Bharat Mission is, when it began and what it set out to do."
+   "context": "This card says what the Swachh Bharat Mission is, when it began and what it set out to do.",
+   "tier": "opt"
   },
   {
    "concept": "Did Swachh Bharat work? The counts disagree",
@@ -347,7 +360,8 @@
     }
    ],
    "art": "A balance with two pans: on one, a tall stack of small toilet models with a tick, and on the other a clipboard with a tally of people, some ticked and some not.",
-   "context": "This card gives the evidence on both sides of a real argument about how much the mission achieved."
+   "context": "This card gives the evidence on both sides of a real argument about how much the mission achieved.",
+   "tier": "rec"
   },
   {
    "concept": "Who cleans India? Sanitation workers, an old injustice, and two views of it",
@@ -375,7 +389,8 @@
     }
    ],
    "art": "A sanitation worker in a helmet, gloves and boots operating a robot arm that reaches down an open manhole, with a cleared drain running behind.",
-   "context": "This card names the people who do India's cleaning, tells the truth about caste and danger in that work, and gives Gandhi's and Ambedkar's differing views."
+   "context": "This card names the people who do India's cleaning, tells the truth about caste and danger in that work, and gives Gandhi's and Ambedkar's differing views.",
+   "tier": "opt"
   },
   {
    "concept": "Places that did it: Indore, Ambikapur, Alappuzha and Mawlynnong",
@@ -399,7 +414,8 @@
     }
    ],
    "art": "A map of India with four pins and small pictures: a collection truck with separate compartments in Indore, women at a sorting shed in Ambikapur, a row of compost bins in Alappuzha, and a cone-shaped bamboo dustbin on a village path in Mawlynnong.",
-   "context": "This card gives four real Indian examples of clean places and shows there is more than one way to get there."
+   "context": "This card gives four real Indian examples of clean places and shows there is more than one way to get there.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings clean India too, and losing them costs lives",
@@ -423,7 +439,11 @@
     }
    ],
    "art": "A sky with circling vultures and kites above a field, a crow and a line of ants on the ground, and in a faded inset the same field with no birds, a carcass and several stray dogs.",
-   "context": "This card shows that other animals do much of India's cleaning, and what happened when vultures were lost."
+   "context": "This card shows that other animals do much of India's cleaning, and what happened when vultures were lost.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "The cleanest waste is the waste never made: refuse and reuse come before recycle",
@@ -450,8 +470,9 @@
      "explanation": "Plastic is cheap, light and keeps food dry. Leaf plates and paper cost more and leak. They ask that affordable replacements come before fines."
     }
    ],
-   "art": "A banana leaf with a meal, a clay kulhad of tea, a steel tiffin and a cloth bag on one side, and on the other a pile of plastic plates, cups, spoons and bags.",
-   "context": "This card explains why making less waste beats recycling, shows Indian ways of doing it, and gives the argument about bans."
+   "art": "A banana leaf with a meal, a clay kulhad of tea, a steel tiffin and a cloth bag on one side. On the other side, a pile of plastic plates, cups, spoons and bags.",
+   "context": "This card explains why making less waste beats recycling, shows Indian ways of doing it, and gives the argument about bans.",
+   "tier": "rec"
   },
   {
    "concept": "Small actions and big systems: a clean-up helps, and it is not enough alone",
@@ -479,7 +500,8 @@
     }
    ],
    "art": "A beach with a line of volunteers of all ages passing buckets of rubbish hand to hand, a tiny turtle hatchling crawling to the sea, and a drain pipe at the edge still carrying wrappers onto the sand.",
-   "context": "This card shows what small actions achieved on one Mumbai beach, and gives the argument about whether individuals or systems matter more."
+   "context": "This card shows what small actions achieved on one Mumbai beach, and gives the argument about whether individuals or systems matter more.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -757,7 +779,7 @@
    "term": "solid waste",
    "meaning": "Everything solid that people throw away.",
    "example": "Peels, wrappers, broken pots and old shoes are all solid waste.",
-   "art": "A heap of peels, wrappers, a broken pot and a worn chappal on newspaper."
+   "art": "A heap of solid waste on a sheet of newspaper: peels, plastic wrappers, a broken clay pot and a worn chappal. Plain background, bright colours. Label: solid waste."
   },
   {
    "term": "wet waste",
@@ -805,7 +827,7 @@
    "term": "fungi",
    "meaning": "Living beings such as mushrooms and moulds. They feed on dead plants and animals and break them down.",
    "example": "The white fuzz on an old chapati is a fungus feeding on the chapati.",
-   "art": "A stale chapati with white fuzzy threads and a small mushroom beside the chapati."
+   "art": "A stale chapati on a plate with white fuzzy threads spreading across it. A small mushroom grows beside the chapati. Close-up, bright light. Label: fungus."
   },
   {
    "term": "methane",
@@ -841,7 +863,7 @@
    "term": "faeces",
    "meaning": "The solid waste that a body passes out after food. Many families call it potty or latrine waste.",
    "example": "Faeces carries germs, so it must be kept away from water and food.",
-   "art": "A plain side view of a toilet pan with a bucket and a mug beside it."
+   "art": "A plain side view of a toilet pan on a floor, with a plastic bucket and a mug beside it. White tiles, no people. Notebook style, flat colours."
   },
   {
    "term": "diarrhoea",
@@ -859,13 +881,13 @@
    "term": "open defecation",
    "meaning": "Passing faeces in fields, roadsides, rivers or other open places instead of a toilet.",
    "example": "Where there is no toilet at home, a family may go to a field, and the germs can wash into a well.",
-   "art": "A wide empty field at dawn with a well downhill and a dotted line of rain running to it."
+   "art": "A wide empty field at dawn with a well on lower ground at the edge. A dotted line shows rain running downhill from the field to the well. Label: well."
   },
   {
    "term": "twin-pit toilet",
    "meaning": "A toilet joined to two pits that are used one at a time. The resting pit turns the waste into safe, dry manure.",
    "example": "When the first pit is full, the family turns the pipe to the second pit and lets the first rest.",
-   "art": "A cutaway drawing of a toilet pan with a pipe leading to two brick-lined pits."
+   "art": "A cutaway drawing of a toilet pan, with a pipe leading from it to two brick-lined pits side by side underground. One pit is shaded as in use, one as resting. Labels: pit 1, pit 2."
   },
   {
    "term": "manure",
@@ -901,7 +923,7 @@
    "term": "Harappan civilisation",
    "meaning": "A group of cities in the north-west of the Indian subcontinent. They were at their height from about 2600 BCE to 1900 BCE.",
    "example": "Mohenjo-daro, Harappa, Lothal and Dholavira were Harappan cities with covered brick drains.",
-   "art": "A narrow baked-brick lane with a drain along it covered by flat brick slabs."
+   "art": "A narrow baked-brick lane with a drain running along it, covered by flat brick slabs. Brick houses line both sides. Warm brick colours, no people. Label: Harappan."
   },
   {
    "term": "saliva",
@@ -925,7 +947,7 @@
    "term": "litter",
    "meaning": "Waste left lying in a shared place instead of in a bin.",
    "example": "A chips packet on a pavement is litter.",
-   "art": "A pavement with a chips packet, a bottle and a cup, and a bin three steps away."
+   "art": "A pavement with a chips packet, a bottle and a paper cup lying on it. A bin stands three steps away. Dotted steps lead from the litter to the bin. Notebook style."
   },
   {
    "term": "shared place",
@@ -961,7 +983,7 @@
    "term": "manual scavenging",
    "meaning": "Cleaning human waste by hand from toilets, drains or tanks, with no safe equipment. It has been against the law since 1993.",
    "example": "A man who goes down a blocked sewer with no mask or harness is doing manual scavenging, which the law forbids.",
-   "art": "A closed manhole cover with a safety sign and a machine hose beside it."
+   "art": "A closed manhole cover with a safety sign beside it. A sewer cleaning machine with a long hose stands nearby. A mask and harness hang on the sign pole. Plain street scene, no people."
   },
   {
    "term": "caste",
@@ -991,7 +1013,7 @@
    "term": "vulture",
    "meaning": "A large bird who feeds on dead animals. In India, vultures once cleaned away dead cattle within hours.",
    "example": "Vultures can strip a dead cow to the bones within about an hour.",
-   "art": "A group of vultures standing around a carcass at the edge of a field."
+   "art": "A group of vultures standing around a carcass at the edge of a field. Their bare heads and large wings are clear. Dry grass and a thorny bush behind them. Daytime."
   },
   {
    "term": "refuse",
@@ -1077,11 +1099,19 @@
      "items": [
       {
        "f": "a banana peel",
-       "b": "Wet bin. Next stop: a compost pit or a gas plant. Bacteria and fungi eat the peel."
+       "b": "Wet bin. Next stop: a compost pit or a gas plant. Bacteria and fungi eat the peel.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "leftover sambar rice",
-       "b": "Wet bin. Next stop: compost, a gas plant or an animal's bowl. Cooked food rots fast."
+       "b": "Wet bin. Next stop: compost, a gas plant or an animal's bowl. Cooked food rots fast.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "used tea leaves",
@@ -1089,27 +1119,51 @@
       },
       {
        "f": "a wilted marigold garland",
-       "b": "Wet bin. Next stop: compost. Flowers rot and become soil."
+       "b": "Wet bin. Next stop: compost. Flowers rot and become soil.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "onion skins",
-       "b": "Wet bin. Next stop: compost. Skins rot slowly but they do rot."
+       "b": "Wet bin. Next stop: compost. Skins rot slowly but they do rot.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "eggshells",
-       "b": "Wet bin. Next stop: compost. The shell gives soil a little calcium."
+       "b": "Wet bin. Next stop: compost. The shell gives soil a little calcium.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "dried curry leaves",
-       "b": "Wet bin. Next stop: compost. They crumble into the heap."
+       "b": "Wet bin. Next stop: compost. They crumble into the heap.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a stale roti",
-       "b": "Wet bin. Next stop: compost, or a cow or crow if put out clean. Hungry animals eat it fast."
+       "b": "Wet bin. Next stop: compost, or a cow or crow if put out clean. Hungry animals eat it fast.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "lemon peels",
-       "b": "Wet bin. Next stop: compost. A few peels at a time is fine."
+       "b": "Wet bin. Next stop: compost. A few peels at a time is fine.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "vegetable cuttings",
@@ -1117,35 +1171,67 @@
       },
       {
        "f": "a clean plastic bottle with its cap",
-       "b": "Dry bin. Next stop: a waste picker, then a dealer, then a factory that makes thread."
+       "b": "Dry bin. Next stop: a waste picker, then a dealer, then a factory that makes thread.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a milk packet, rinsed and dried",
-       "b": "Dry bin. Next stop: a waste picker, then a factory that makes pipes and sheets. Rinsing keeps the sack clean."
+       "b": "Dry bin. Next stop: a waste picker, then a factory that makes pipes and sheets. Rinsing keeps the sack clean.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a newspaper",
-       "b": "Dry bin. Next stop: a waste picker, then a paper mill. It must stay dry."
+       "b": "Dry bin. Next stop: a waste picker, then a paper mill. It must stay dry.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "an empty steel tin",
-       "b": "Dry bin. Next stop: a waste picker, then a metal dealer who melts it."
+       "b": "Dry bin. Next stop: a waste picker, then a metal dealer who melts it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a cardboard box, flattened",
-       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Flat boxes are easy to carry."
+       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Flat boxes are easy to carry.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a torn cotton T-shirt",
-       "b": "Dry bin. Next stop: a cloth dealer or a rag shop. It can also be cut up and reused at home."
+       "b": "Dry bin. Next stop: a cloth dealer or a rag shop. It can also be cut up and reused at home.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a whole glass jar, rinsed",
-       "b": "Dry bin, handed over with care. Next stop: a waste picker and a glass factory. A grown-up carries glass."
+       "b": "Dry bin, handed over with care. Next stop: a waste picker and a glass factory. A grown-up carries glass.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a shiny chips packet",
-       "b": "Dry bin. Next stop: very often none. It is plastic and foil stuck together, so almost nobody can recycle it."
+       "b": "Dry bin. Next stop: very often none. It is plastic and foil stuck together, so almost nobody can recycle it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a broken plastic toy",
@@ -1153,15 +1239,27 @@
       },
       {
        "f": "a worn-out chappal",
-       "b": "Dry bin. Next stop: a waste picker or a cobbler's scrap heap. Rubber and cloth parts can be used again."
+       "b": "Dry bin. Next stop: a waste picker or a cobbler's scrap heap. Rubber and cloth parts can be used again.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "an egg tray made of pressed paper",
-       "b": "Dry bin. Next stop: a paper mill, or the garden, where it breaks down in damp soil."
+       "b": "Dry bin. Next stop: a paper mill, or the garden, where it breaks down in damp soil.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a finished school notebook",
-       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Better still, use the clean pages first."
+       "b": "Dry bin. Next stop: a waste picker, then a paper mill. Better still, use the clean pages first.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a clean steel spoon with a bent handle",
@@ -1169,23 +1267,43 @@
       },
       {
        "f": "an old rubber band",
-       "b": "Dry bin. Next stop: very often a dump. Reusing it is better."
+       "b": "Dry bin. Next stop: very often a dump. Reusing it is better.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a used bandage, wrapped in paper",
-       "b": "Harmful bin. Next stop: a sealed bag taken by the city's special van. Only a grown-up handles it."
+       "b": "Harmful bin. Next stop: a sealed bag taken by the city's special van. Only a grown-up handles it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "an old medicine strip with tablets left",
-       "b": "Harmful bin. Next stop: a special collection point. Some pharmacies and health centres take old medicine, so ask. Never throw tablets into the drain."
+       "b": "Harmful bin. Next stop: a special collection point. Some pharmacies and health centres take old medicine, so ask. Never throw tablets into the drain.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a small battery from a clock",
-       "b": "Harmful bin. Next stop: an e-waste collection point. Batteries hold metals that poison soil."
+       "b": "Harmful bin. Next stop: an e-waste collection point. Batteries hold metals that poison soil.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-26.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a broken tube light, wrapped in newspaper",
-       "b": "Harmful bin. Next stop: a collection point for lamps. A grown-up wraps it and carries it."
+       "b": "Harmful bin. Next stop: a collection point for lamps. A grown-up wraps it and carries it.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-27.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a used sanitary pad, wrapped",
@@ -1209,11 +1327,19 @@
       },
       {
        "f": "Argue card: a coconut shell",
-       "b": "Both answers can be defended. A shell comes from a coconut palm, so the shell counts as wet waste, but it rots very slowly. Many towns ask for shells in dry waste. Your town's rule decides, so find out what it is."
+       "b": "Both answers can be defended. A shell comes from a coconut palm, so the shell counts as wet waste, but it rots very slowly. Many towns ask for shells in dry waste. Your town's rule decides, so find out what it is.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-33.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Argue card: a used paper tea bag",
-       "b": "Both answers can be defended. The tea inside is wet waste. Many tea bags have a plastic mesh, which is dry waste. Empty the leaves into wet and put the bag where your town says."
+       "b": "Both answers can be defended. The tea inside is wet waste. Many tea bags have a plastic mesh, which is dry waste. Empty the leaves into wet and put the bag where your town says.",
+       "img": {
+        "src": "media/cards/swachh-bharat-L3-g1-1-34.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Argue card: a banana-leaf plate with food stuck on it",
@@ -1481,7 +1607,8 @@
      "parent": "What the test cannot tell us: one day can be an odd day, such as a festival or a guest. It also does not show what happens once the truck takes the waste away. Ask the child how they would find out.",
      "think": "If we change one thing, which heap will shrink?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dustbin count\": bucket or large box with a lid or a plate, old newspapers, rubber gloves or kitchen tongs, small bag or carton marked Harmful, three flat plates, kitchen scale, soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1632,7 +1759,8 @@
      "adult": false,
      "parent": "Remind the child of the moments when washing counts most: after the toilet, before eating, and after touching waste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water or soap? The turmeric hand test\": turmeric powder, few drops of any cooking oil, bar of soap or liquid handwash, white tissues or white paper napkins, mug and a bowl of clean water, phone or clock that shows seconds, plate of water and a pinch of black pepper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1751,7 +1879,8 @@
      "adult": false,
      "think": "If everyone sweeps their dust to the road, where does it all end up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swept clean? Follow the dust\": broom and a dustpan, sheet of newspaper, teaspoon of atta, hand fan or a folded card, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1838,7 +1967,8 @@
      "parent": "Choose one thing the family can keep. A small change that lasts is better than a big one that stops.",
      "think": "Who cleans for you, and have you ever said thank you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the person who cleans: three questions and a thank-you\": paper and a pencil, small thank-you card made by the child. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1967,7 +2097,8 @@
      "parent": "Put the soil back in a pot or on a plant.",
      "think": "If the bowl were a river and the paper were plastic, who would meet it downstream?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A mug of rain: what does a drain carry?\": steel or plastic tray, 3 or 4 books, bowl or steel pot, 10 small pieces of torn tissue or paper, spoon of soil, dozen grains of rice, mug of clean water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2069,7 +2200,8 @@
      "parent": "Cleaning one corner is useful. Keeping it clean needs a bin, regular collection or neighbours who look after it. The lesson explains why.",
      "think": "One person cleaned this corner today. What would it take to keep it clean tomorrow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A ten-minute clean-up of one corner, and a count by kind\": rubber gloves or garden gloves, kitchen tongs or a litter picker, strong cloth bag or a bucket, pencil and a sheet of paper, soap and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2189,7 +2321,8 @@
      "adult": false,
      "think": "A cloth bag only helps if it goes to the market every time. What would make you remember?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An old T-shirt becomes a carry bag, with no sewing\": old cotton T-shirt that will not be worn again, sharp scissors, ruler, chalk or a pencil, 1 kilogram of rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2358,7 +2491,8 @@
      ],
      "parent": "What the test cannot tell us: a jar is not a real dump or a real compost heap. Real heaps are hotter, bigger and have worms. Ask the child how they would change the test to be closer to the real thing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two peels, two futures: a jar with air and a jar without\": 2 clear plastic jars or containers with wide mouths, 12 small pieces of vegetable or fruit peel, 2 handfuls of garden or pot soil, handful of torn dry paper or dry leaves, piece of old cloth and a rubber band, marker and masking tape, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2503,7 +2637,8 @@
       "why": "30 − 24 = 6 fewer. 6 out of 30 is one fifth. If you chose 30 fewer, you took the whole first count away and forgot the new count."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of less: refuse and reuse\": sheet of paper stuck near the dustbin, cloth bag, ruled paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2610,7 +2745,8 @@
     "A small steel bin with a pedal made from a chappal and a string. A hand with food on it never has to touch the lid.",
     "A hook on the back of the door with a cloth bag for dry waste, so no floor space is needed."
    ],
-   "your_turn": "Design and build your own sorting corner, and test it in front of the family. What did you change that made it quicker? What does your design still ask people to remember?"
+   "your_turn": "Design and build your own sorting corner, and test it in front of the family. What did you change that made it quicker? What does your design still ask people to remember?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A sorting corner for a small kitchen: ten seconds, no smell\": three buckets, old newspaper, coloured paper, timer on a phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2713,7 +2849,8 @@
     "A piece of old dupatta cloth hung over the bowl like a net, which catches the bits and can be washed and used again.",
     "A bin right at the start of the tray, so that the paper is caught before it joins the water at all. This asks whether the trap is needed if nobody drops the wrapper."
    ],
-   "your_turn": "Design and test your own trap. What did it catch, and what did it let through? Who in a real city would need to clean it?"
+   "your_turn": "Design and test your own trap. What did it catch, and what did it let through? Who in a real city would need to clean it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the wrapper, let the water pass: a trap for a street drain\": tray or large plate tilted on 3 or 4 books, 10 small pieces of torn paper, tea strainer, mug of water, timer on a phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch3",
@@ -2815,7 +2952,8 @@
     "A hanging coconut shell or steel pot with a tiny hole. It drips for as long as you need and stops when you tilt it back.",
     "A bottle with a sprinkle cap and a clip that holds it open, which waters the plants with the used soap water afterwards."
    ],
-   "your_turn": "Design and make your own station. How much water did your hand wash use? What would you change if forty children had to use it every morning?"
+   "your_turn": "Design and make your own station. How much water did your hand wash use? What would you change if forty children had to use it every morning?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A hand-wash station that uses one mug of water and no tap\": plastic bottle of 1 or 2 litres with a cap, nail or a clean sewing needle and a bit of rope, bowl or bucket, soap bar and a piece of string, measuring cup or a mug marked in millilitres, timer on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [
@@ -2975,7 +3113,8 @@
    ],
    "a": 0,
    "why": "Scavengers remove dead animals fast. Without them, the bodies lie longer, and dogs and flies gather. If you chose nothing, you may have forgotten that scavengers are part of the cleaning.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 17
   },
   {
    "t": "mcq",

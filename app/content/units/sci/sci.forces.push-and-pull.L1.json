@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card says what starts a still thing moving.",
-   "art": "Three pictures in a row: a still ball and a finger, a still swing and two hands, a still toy car and a string being pulled."
+   "art": "Three pictures in a row: a still ball and a finger, a still swing and two hands, a still toy car and a string being pulled.",
+   "tier": "req"
   },
   {
    "concept": "Push means away, pull means towards",
@@ -90,7 +91,8 @@
     }
    ],
    "context": "This card is about the Two-Sided Door test, where you pushed and pulled the same door.",
-   "art": "A door seen from above, with a girl on one side pushing it and a boy on the other side pulling the handle, and the door swinging the same way."
+   "art": "A door seen from above, with a girl on one side pushing it and a boy on the other side pulling the handle, and the door swinging the same way.",
+   "tier": "req"
   },
   {
    "concept": "A bigger push sends a thing further",
@@ -113,7 +115,8 @@
     }
    ],
    "context": "This card is about the Little Push, Big Push test, where you gave a box a gentle push and a big push.",
-   "art": "Two lunch boxes on a tiled floor: one stopped close to a start line after a gentle push, and one far away after a big push, each with a chappal beside it as a marker."
+   "art": "Two lunch boxes on a tiled floor: one stopped close to a start line after a gentle push, and one far away after a big push, each with a chappal beside it as a marker.",
+   "tier": "rec"
   },
   {
    "concept": "A heavy thing needs a bigger push or pull",
@@ -136,7 +139,8 @@
     }
    ],
    "context": "This card is about the Little Push, Big Push test and the Pull-Along Train, where heavy things needed bigger pushes and pulls.",
-   "art": "A child pulling a train of three cardboard boxes on a string, with a rubber band in the string stretched long."
+   "art": "A child pulling a train of three cardboard boxes on a string, with a rubber band in the string stretched long.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -432,7 +436,8 @@
      },
      "parent": "Let your child say what they found, and how they know, first. Then say it plainly: a bigger push sends a thing further, and a heavy thing needs a bigger push."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Little Push, Big Push: how far will the box slide?\": small empty lunch box with a lid, rice, smooth floor of tiles, dupatta, 2 coins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -584,7 +589,8 @@
       "why": "A longer stretch shows a bigger pull. Three loaded boxes are heaviest, so they need the biggest pull to start moving."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pull-Along Train: does a longer train need a bigger pull?\": 3 empty cardboard boxes or plastic tubs, 3 books or 3 small packets of salt or dal, string, 1 thin, strip of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -661,7 +667,8 @@
       "why": "The drawer moves away from you, so it is a push. Opening it would be a pull."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push Hands, Pull Hands: watch the home\": nothing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -750,7 +757,8 @@
      },
      "parent": "Let your child explain first. Then say it plainly: push and pull are both forces, and the word depends on where you stand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Sided Door: push it shut, pull it shut\": inside door at home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -832,7 +840,8 @@
       "why": "A big, heavy crumb needs a big pull. Many small pulls together make a big pull, just as many people push a heavy boat together."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ant Helpers: who pushes, who pulls?\": few grains of sugar, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -934,7 +943,8 @@
       "why": "Your legs push down on the floor, and that sends you up. Every jump starts with a push."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bedsheet Ride: your body pushes and pulls\": old bedsheet or a big dupatta, smooth floor with space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -951,7 +961,11 @@
      "items": [
       {
        "f": "Take a tissue out of its box",
-       "b": "PULL. The tissue comes towards you."
+       "b": "PULL. The tissue comes towards you.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Walk behind a cycle and move it along the road",
@@ -959,7 +973,11 @@
       },
       {
        "f": "Kick a ball",
-       "b": "PUSH. Your foot sends the ball away."
+       "b": "PUSH. Your foot sends the ball away.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bring a toy car to you with its string",
@@ -975,7 +993,11 @@
       },
       {
        "f": "Press a lift button",
-       "b": "PUSH. Your finger presses it away."
+       "b": "PUSH. Your finger presses it away.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Get a bucket of water up from a well with a rope",
@@ -983,19 +1005,35 @@
       },
       {
        "f": "Open a drawer",
-       "b": "PULL. The drawer slides out towards you."
+       "b": "PULL. The drawer slides out towards you.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Throw a ball to a friend",
-       "b": "PUSH. Your hand sends the ball away."
+       "b": "PUSH. Your hand sends the ball away.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fly a kite and bring it in",
-       "b": "PULL. You pull the string towards you."
+       "b": "PULL. You pull the string towards you.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Roll a chapati with a rolling pin",
-       "b": "BOTH. You push the pin away and pull it back."
+       "b": "BOTH. You push the pin away and pull it back.",
+       "img": {
+        "src": "media/cards/push-and-pull-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1258,7 +1296,8 @@
       "why": "The toy moves away from you, so it is a push."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Pull-Along Toy\": empty small box, string, crayons, old pencil or a stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1343,7 +1382,8 @@
       "why": "The teddy sits on the sheet. When the sheet is pulled, it carries the teddy along with it."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a dupatta or towel, a string, a clothes hanger, a long spoon or ruler, a bedsheet on the floor and a small teddy sitting far off on it."
   }
  ],
  "worksheets": [

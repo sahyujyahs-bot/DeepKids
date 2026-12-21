@@ -113,7 +113,8 @@
    ],
    "perspectives": [],
    "art": "Our Milky Way drawn as a spiral, with a tiny dot labelled 'the Sun', and other galaxies far away around it.",
-   "context": "This card explains what a galaxy is."
+   "context": "This card explains what a galaxy is.",
+   "tier": "req"
   },
   {
    "concept": "Galaxies come in different shapes",
@@ -127,7 +128,8 @@
    ],
    "perspectives": [],
    "art": "Four galaxy shapes side by side, labelled: spiral, barred spiral, elliptical and irregular.",
-   "context": "This card explains the shapes of galaxies."
+   "context": "This card explains the shapes of galaxies.",
+   "tier": "req"
   },
   {
    "concept": "Why spiral galaxies have arms",
@@ -153,7 +155,8 @@
     }
    ],
    "art": "A spiral galaxy with cars drawn along one arm, bunched up like a traffic jam, and stars moving in and out of it.",
-   "context": "This card is about a question astronomers still argue about."
+   "context": "This card is about a question astronomers still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "The universe is expanding",
@@ -167,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "The same group of galaxies drawn twice, the second time with every gap bigger, and arrows from one galaxy to all the others.",
-   "context": "This card explains what the Bindi Balloon experiment showed about the universe."
+   "context": "This card explains what the Bindi Balloon experiment showed about the universe.",
+   "tier": "req"
   },
   {
    "concept": "The Big Bang: the universe had a beginning",
@@ -180,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A long strip from left to right: a white-hot glow, then a dark sky with the first small galaxies, then big spiral galaxies, then our Sun and Earth.",
-   "context": "This card explains what the Big Bang was, and how we know."
+   "context": "This card explains what the Big Bang was, and how we know.",
+   "tier": "rec"
   },
   {
    "concept": "Looking far is looking back in time",
@@ -193,7 +198,8 @@
    ],
    "perspectives": [],
    "art": "A child looking through a telescope at a galaxy, with a long dotted line of light from the galaxy to the child, and a calendar at the galaxy's end showing a date millions of years ago.",
-   "context": "This card explains why far light is old light."
+   "context": "This card explains why far light is old light.",
+   "tier": "rec"
   },
   {
    "concept": "How astronomers measure how far a galaxy is",
@@ -206,7 +212,8 @@
    ],
    "perspectives": [],
    "art": "The same lamp drawn near a child and far down a long road, looking bright and then dim.",
-   "context": "This card explains how we know how far away galaxies are."
+   "context": "This card explains how we know how far away galaxies are.",
+   "tier": "opt"
   },
   {
    "concept": "What came before the Big Bang?",
@@ -219,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "A timeline of the universe that fades into a question mark at its left end.",
-   "context": "This card is about a question nobody can answer yet."
+   "context": "This card is about a question nobody can answer yet.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -695,7 +703,8 @@
      }
     ]
    },
-   "context": "You will find out whether bindis that start far apart move apart faster than bindis that start close together, and whether any bindi is the centre."
+   "context": "You will find out whether bindis that start far apart move apart faster than bindis that start close together, and whether any bindi is the centre.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bindi Balloon: do far bindis move away faster than near ones?\": round balloon, 6 stick-on bindis, piece of sewing thread, 30 cm ruler, cloth peg or a hair clip, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -834,7 +843,8 @@
      "caption": "3. Do the same with an orange."
     }
    ],
-   "context": "You will find out why the same galaxy can look round in one photo and like a thin line in another."
+   "context": "You will find out why the same galaxy can look round in one photo and like a thin line in another.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Tilt the Spiral: can one galaxy look like different shapes?\": paper plate, sketch pen or a dark pencil, small ball of clay or dough, orange, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -939,7 +949,8 @@
      "caption": "3. Count one box, then multiply by 10."
     }
    ],
-   "context": "You will find out how many galaxies a real telescope photo shows in a patch of sky as small as a grain of sand."
+   "context": "You will find out how many galaxies a real telescope photo shows in a patch of sky as small as a grain of sand.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Grain of Sand of Sky: count the galaxies in one tiny patch\": Webb telescope's First Deep Field picture, grain of rice or rava, paper and a pencil, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1031,7 +1042,8 @@
      "caption": "3. See how much happens on the last day."
     }
    ],
-   "context": "In the Universe in One Year activity, the whole 13.8 billion years of the universe is squeezed into one calendar year, so that each day stands for about 38 million years. You will see where the Sun, the Earth and people fit in the year."
+   "context": "In the Universe in One Year activity, the whole 13.8 billion years of the universe is squeezed into one calendar year, so that each day stands for about 38 million years. You will see where the Sun, the Earth and people fit in the year.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Universe in One Year: a calendar on the wall\": old wall calendar, small slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1112,7 +1124,8 @@
      "caption": "2. Stretch it to twice its length and read each dot."
     }
    ],
-   "context": "You will find out whether dots far from the taped end move more than dots near it. You mark dots 2 centimetres apart on a piece of elastic, tape one end down, and stretch it to twice its length."
+   "context": "You will find out whether dots far from the taped end move more than dots near it. You mark dots 2 centimetres apart on a piece of elastic, tape one end down, and stretch it to twice its length.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Stretch the Elastic: does every mark move the same?\": piece of flat elastic, sketch pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1189,7 +1202,8 @@
      "caption": "2. Follow the square, two stars, then up to the smudge."
     }
    ],
-   "context": "You will see a whole galaxy with your own eyes, one of the furthest things people can see without a telescope. This activity is for a night in a dark place. It is not part of the main path, because city lights hide Andromeda."
+   "context": "You will see a whole galaxy with your own eyes, one of the furthest things people can see without a telescope. This activity is for a night in a dark place. It is not part of the main path, because city lights hide Andromeda.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Find Andromeda, if you can get to a dark place\": clear night far from city lights, mat, torch covered with red cellophane or a red sweet wrapper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1261,7 +1275,8 @@
      "caption": "2. Keep a tally of the shapes."
     }
    ],
-   "context": "This is the Galaxy Zoo activity. You help real astronomers by sorting galaxy photos by shape."
+   "context": "This is the Galaxy Zoo activity. You help real astronomers by sorting galaxy photos by shape.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Galaxy Zoo sorter: help real astronomers\": phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1348,7 +1363,8 @@
      "caption": "2. One galaxy on each page, with its name, shape and age of its light."
     }
    ],
-   "context": "This is the Galaxy Field Guide project. Over three days you make a book that helps people tell galaxy shapes apart."
+   "context": "This is the Galaxy Field Guide project. Over three days you make a book that helps people tell galaxy shapes apart.",
+   "art": "A tidy flat-lay on a plain table of everything for \"My Galaxy Field Guide\": 6 sheets of paper, colour pencils or crayons, galaxy photos from the ESA/Hubble or Webb websites. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1421,7 +1437,8 @@
      "caption": "2. Build and test your model."
     }
    ],
-   "context": "You will make a model of the expanding universe from things at home, and find out whether someone else can read it."
+   "context": "You will make a model of the expanding universe from things at home, and find out whether someone else can read it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Universe with No Centre\": balloon, bindis, cellotape and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

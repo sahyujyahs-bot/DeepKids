@@ -27,67 +27,67 @@
    "term": "Habitable zone",
    "meaning": "The ring of distances around a star where a planet with an atmosphere could be warm enough to have liquid water on its surface.",
    "example": "Earth is in the Sun's habitable zone. Venus is near the hot inner edge and Mars is near the cold outer edge.",
-   "art": "A star in the middle with a ring around it coloured green, with a hot inner zone in red and a cold outer zone in blue."
+   "art": "A yellow star at the middle with a ring around it coloured green, a hot inner zone in red inside and a cold outer zone in blue outside. Labels: too hot, habitable zone, too cold."
   },
   {
    "term": "Atmosphere",
    "meaning": "The layer of gases that surrounds a planet or moon, held by its gravity.",
    "example": "Earth's atmosphere is mostly nitrogen and oxygen. Venus has a thick atmosphere of carbon dioxide.",
-   "art": "A blue planet with a thin glowing layer of air around it."
+   "art": "A blue planet with a thin glowing layer of air round it, with a small arrow to the layer. Labels: planet, atmosphere."
   },
   {
    "term": "Greenhouse effect",
    "meaning": "The warming of a planet when gases in its air hold back some of the heat that tries to escape into space.",
    "example": "Venus's thick carbon dioxide makes it the hottest planet, hotter than Mercury, which is closer to the Sun.",
-   "art": "Sunlight coming down into a planet's air, and heat arrows trying to leave but bouncing back."
+   "art": "Sunlight coming down into a planet's air as yellow arrows. Red heat arrows try to leave but bounce back off the air layer, a few escape. Label: greenhouse effect."
   },
   {
    "term": "Magnetic field",
    "meaning": "An invisible shield around a planet that bends away fast particles from the Sun. Earth has one because of the metal moving deep inside the planet.",
    "example": "Earth's magnetic field helps to keep our air from being blown away by the solar wind, the stream of fast particles from the Sun.",
-   "art": "Earth with curved lines of a magnetic field and arrows of solar wind bending around it."
+   "art": "Earth with curved magnetic field lines round it, and arrows of solar wind from the Sun bending around it. Labels: magnetic field, solar wind."
   },
   {
    "term": "Chemosynthesis",
    "meaning": "Making food from chemicals, not from sunlight. Some bacteria do this, for example from hydrogen sulfide gas. Say it like this: kee-moh-SIN-thuh-sis.",
    "example": "Bacteria at deep-sea vents make food from chemicals in the hot water, and tube worms live on that food.",
-   "art": "A tube worm beside a hot vent on the dark sea floor, with tiny bacteria drawn inside the worm."
+   "art": "A tube worm beside a hot vent on the dark sea floor, with tiny bacteria drawn in a magnified circle inside the worm. Labels: tube worm, bacteria, vent."
   },
   {
    "term": "Hydrothermal vent",
    "meaning": "A crack in the sea floor where water heated deep underground rushes out, carrying dissolved chemicals.",
    "example": "Life thrives around hydrothermal vents in the dark deep sea, where sunlight never reaches.",
-   "art": "A black chimney on the sea floor pouring out dark hot water, with white crabs and red worms around it."
+   "art": "A black chimney on the dark sea floor pouring out dark hot water, with white crabs and red worms around it. Label: hydrothermal vent."
   },
   {
    "term": "Biosignature",
    "meaning": "A sign that living things have been there. It may be a gas, a chemical, a shape or a pattern that is hard to explain without life.",
    "example": "A balloon swelling on a bottle of yeast and sugar is a biosignature of living yeast.",
-   "art": "A balloon swelling on a bottle, with a magnifying glass over the balloon."
+   "art": "A glass bottle with a balloon swelling on its neck, with a magnifying glass over the balloon. A few yeast cells and sugar in the bottle. Label: sign of life."
   },
   {
    "term": "Spectrum",
    "meaning": "Light spread out into its colours, like a rainbow. A gas takes away its own colours from light, so a spectrum shows which gases the light passed through.",
    "example": "Light from a star that passes through a planet's air has dark gaps in its spectrum for each gas in the air.",
-   "art": "A rainbow strip with several thin dark lines across it, and labels pointing to the gases that made them."
+   "art": "A rainbow strip with several thin dark lines across it, and labels pointing to the lines saying which gases made them. Labels: dark gaps, gas."
   },
   {
    "term": "Exoplanet",
    "meaning": "A planet that goes round a star other than the Sun.",
    "example": "TRAPPIST-1 has seven exoplanets going round it.",
-   "art": "A small red star with seven planets in a row around it."
+   "art": "A small red star with seven planets in a row around it, each a different colour. Label: TRAPPIST-1."
   },
   {
    "term": "Transit",
    "meaning": "When a planet passes between us and its star, and blocks a tiny part of the star's light.",
    "example": "Astronomers find many exoplanets by noticing that a star dims a tiny bit every few days.",
-   "art": "A star with a small planet crossing in front of it, and a graph below showing a small dip."
+   "art": "A star with a small dark planet crossing in front of it, and below a graph with a flat line and a small dip. Labels: transit, dip."
   },
   {
    "term": "Red dwarf",
    "meaning": "A small, dim, cool star. Red dwarfs are the most common stars in our galaxy.",
    "example": "TRAPPIST-1 is a red dwarf only a little bigger than Jupiter.",
-   "art": "A small dim red star next to a large bright yellow Sun for comparison."
+   "art": "A small dim red star next to a large bright yellow Sun for comparison. Labels: red dwarf, Sun."
   },
   {
    "term": "Drake equation",
@@ -99,37 +99,37 @@
    "term": "Methane",
    "meaning": "A gas made of carbon and hydrogen. On Earth, most methane is made by living things such as microbes in cattle stomachs and in wet paddy fields.",
    "example": "Titan has lakes of liquid methane, and Mars has a tiny, puzzling amount of methane in its air.",
-   "art": "A methane molecule drawn as a ball with four smaller balls around it."
+   "art": "A methane molecule drawn as one carbon ball with four smaller hydrogen balls around it. Labels: carbon, hydrogen, methane."
   },
   {
    "term": "Carbon dioxide",
    "meaning": "A gas made of carbon and oxygen. Living things breathe it out, and plants take it in. Venus and Mars have air that is mostly carbon dioxide.",
    "example": "Your breath holds about a hundred times more carbon dioxide than the air you breathed in.",
-   "art": "A carbon dioxide molecule with one large ball in the middle and two balls on either side."
+   "art": "A carbon dioxide molecule with one large carbon ball in the middle and an oxygen ball on either side. Labels: carbon, oxygen, carbon dioxide."
   },
   {
    "term": "Yeast",
    "meaning": "A tiny living thing, a kind of fungus, that is one cell. Yeast eats sugar and makes carbon dioxide gas. Bakers use yeast to make bread rise.",
    "example": "In idli and dosa batter, yeast and bacteria make gas, so the batter swells and gets bubbles.",
-   "art": "Many tiny round yeast cells, some with a small bud, with gas bubbles around them."
+   "art": "Many tiny round yeast cells, some with a small bud, with gas bubbles around them. Label: yeast."
   },
   {
    "term": "Organic molecule",
    "meaning": "A molecule built on a framework of carbon atoms, like the molecules that living things are made of. Organic does not mean alive, because non-living chemistry can make them too.",
    "example": "Curiosity, a rover on Mars, found organic molecules in an old rock.",
-   "art": "A chain of carbon balls with smaller balls attached."
+   "art": "A chain of carbon balls with smaller hydrogen balls attached, drawn as a framework. Labels: carbon framework, organic molecule."
   },
   {
    "term": "Light-year",
    "meaning": "The distance that light travels in one year, about 9.5 trillion kilometres. Astronomers use it to measure distances between stars.",
    "example": "TRAPPIST-1 is about 40 light-years away, so the light we see from it today left the star about 40 years ago.",
-   "art": "A beam of light crossing a line marked with years from one star to another."
+   "art": "A beam of light crossing a line marked with years from one star on the left to another on the right, labelled about 40 light-years. Labels: TRAPPIST-1, light left 40 years ago."
   },
   {
    "term": "Plume",
    "meaning": "A jet of gas, water or ice that shoots out of a world into space.",
    "example": "Enceladus has plumes that spray out of cracks near its south pole.",
-   "art": "A small icy moon with long white jets spraying from cracks near the bottom."
+   "art": "A small icy moon with long white jets spraying from cracks near the bottom, with tiny ice grains drifting. Labels: Enceladus, plume."
   }
  ],
  "explanations": [
@@ -145,7 +145,8 @@
     "TRAPPIST-1's habitable zone is only a few million kilometres from the star."
    ],
    "art": "Two stars, a big yellow Sun with a distant green ring and a small red dwarf with a green ring very close in, with planets placed in the rings.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "More than distance: air, size and a magnetic field",
@@ -159,7 +160,8 @@
     "Earth's magnetic field bends away fast particles from the Sun, which helps to keep our air."
    ],
    "art": "Three planets in a row: Venus with a thick yellow atmosphere, Earth with a thin blue atmosphere and a magnetic field, and Mars with almost no atmosphere.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Life without sunlight: chemosynthesis",
@@ -173,7 +175,8 @@
     "Microbes in the dark rocks deep under the ground also live on chemicals, with no light."
    ],
    "art": "A hot vent on the dark sea floor with a group of tube worms, and a cut-open worm showing bacteria inside her body.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Enceladus and Europa: oceans under the ice",
@@ -187,7 +190,8 @@
     "Saturn's pull squeezes Enceladus a little more and a little less as it goes round, which warms the moon inside."
    ],
    "art": "Enceladus with white jets spraying from its south pole, a cutaway showing a hidden ocean and a hot rocky core.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Mars: old lakes, strange rocks and a puzzling gas",
@@ -213,7 +217,8 @@
      "who": "Scientists today",
      "explanation": "Everyone agrees the rock is interesting. Bringing the sample back to labs on Earth would give a much better test, but it is not certain that such a mission will happen."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Titan: a world with a different kind of liquid",
@@ -227,7 +232,8 @@
     "Dragonfly is a planned drone-like lander that will fly from place to place on Titan."
    ],
    "art": "A dim orange-hazed moon with a dark lake of methane on its surface and a small drone-like lander flying above the shore.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Biosignatures: signs of life in the air of a world",
@@ -241,7 +247,8 @@
     "A bottle of yeast and sugar swells a balloon, but a bottle of sugar alone does not."
    ],
    "art": "Earth with arrows labelled oxygen and methane being refilled by trees, microbes and cattle, and a telescope reading its air.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "False alarms: when a gas is not a sign of life",
@@ -267,7 +274,8 @@
      "who": "Scientists today",
      "explanation": "One gas will never be enough. A claim of life needs several signs that fit together, repeated by different teams, and no better non-living explanation."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "How we find planets and read their air",
@@ -281,7 +289,8 @@
     "Each gas in a planet's air takes away its own set of colours from the starlight."
    ],
    "art": "A star with a planet crossing in front of it, a graph of brightness showing a dip, and a rainbow strip with dark gaps for each gas.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "TRAPPIST-1: seven worlds around a red dwarf",
@@ -295,7 +304,8 @@
     "A planet locked to its star has one side in permanent day and one side in permanent night."
    ],
    "art": "A small dim red star at the left with seven planets of different colours in a line to the right, with three of them inside a green zone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The Drake equation: a chain of guesses",
@@ -309,7 +319,8 @@
     "Guessing that one step is very rare can reduce the answer from millions of civilisations to almost none."
    ],
    "art": "A funnel with a very large number of stars at the top, and smaller and smaller numbers at each step down to a few at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What counts as alive?",
@@ -335,7 +346,8 @@
      "who": "Scientists today",
      "explanation": "There is no agreed answer. Most scientists work with a flexible idea and judge each case by how many of the signs of life it shows."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Listening for signals",
@@ -349,7 +361,8 @@
     "A reply to a message sent to a star 40 light-years away would take at least 80 years to come back."
    ],
    "art": "A large radio telescope dish pointed at the night sky, and a printout showing a row of letters and numbers with Wow! written in red pen next to one line.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -530,9 +543,9 @@
   ],
   "art": [
    "A cold balcony in the morning with a steel container of flat white idli batter and a small boy in a sweater peering in.",
-   "A grandmother pointing at a lid slightly lifted on a container of batter, while her granddaughter looks closely.",
-   "Four small steel katoris in a row with lids: one on a cold balcony, one above a fridge, one inside an oven with the light on, and one on top of a geyser.",
-   "A katori with a soft white dome of fermented batter pushing up its lid, and steam rising from idli plates behind."
+   "PERSON: A grandmother pointing at a steel idli-batter container whose lid is slightly lifted, with her granddaughter looking closely at it. A balcony door behind.",
+   "Four small steel katoris with lids in a row: one on a cold balcony, one above a fridge, one inside an oven with its light on, one on a hot water geyser. Labels: cold, warm, oven light, hot.",
+   "A steel katori with a soft white dome of fermented idli batter pushing up its lid, with idli plates steaming on a stove behind. Bubbles in the batter."
   ]
  },
  "games": [
@@ -643,7 +656,11 @@
       },
       {
        "f": "An old rock on Mars holds organic molecules.",
-       "b": "Can't tell yet. Organic molecules are the building blocks of life, but non-living chemistry makes them too."
+       "b": "Can't tell yet. Organic molecules are the building blocks of life, but non-living chemistry makes them too.",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1770,7 +1787,8 @@
      "think": "What other thing could swell a balloon on a bottle, without any life?",
      "context": "In this step, you say what the balloons show, and you play the part of a probe that sees only the gas."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bottle Biosignature: which bottles hold life?\": 4 clean plastic bottles of the same size, 4 balloons of the same kind, 1 packet of dry baking yeast, sugar, warm water from the tap or a kettle, big bowl or bucket of the same warm water, small pan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1927,7 +1945,8 @@
      "think": "A planet that is too cold might still have sleeping life, and a planet that is too hot might not. What does that say about where to look?",
      "context": "In this step, you move the two cups that did not set into the warm box and think about what the test showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Curd Zones: how warm must it be for curd bacteria to live?\": 4 small steel katoris or cups with lids or small plates, 1 litre of milk, 4 teaspoons of fresh curd as a starter, small insulated box or tiffin box, fridge shelf and a space on the kitchen counter, thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2005,7 +2024,8 @@
      "think": "Which of these signs would be best for finding microbes, not people?",
      "context": "In this step, you rank the signs from the easiest to fake to the hardest to fake."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Earth From Far Away: how would a visitor know we are alive?\": paper and a pencil, globe or a picture of Earth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2108,7 +2128,8 @@
      "think": "A single dip could be a mistake or a passing speck. What would make you sure that the dips come from a planet?",
      "context": "In this step, you compare the two planets and say what the graphs show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Planet Hunter's Graph: find two planets from dips in starlight\": graph paper or squared paper, ruler and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2207,7 +2228,8 @@
      "think": "Which number would you most like to know, to make the answer better?",
      "context": "In this step, you compare the three chains and say what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Drake Chain: how many neighbours might there be?\": paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2317,7 +2339,8 @@
      "parent": "A good answer. What I think: a coloured thing takes away some colours from white light. What I saw: with the red sheet only red was left. Why: the sheet lets some colours through and stops the others. A gas does the same, with its own set of missing colours. By seeing which colours are missing, scientists can tell which gases the light passed through.",
      "context": "In this step, you connect your test to the way scientists read the air of faraway planets."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colours Taken Away: how light shows what is in the air\": old CD or DVD, torch or phone torch, sheets of coloured cellophane: red, darkened room and a white wall or sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2403,7 +2426,8 @@
      "think": "If something on Mars showed only some of the signs of life, why could scientists not simply say yes or no?",
      "context": "In this step, you say what the table showed and why it matters for finding life elsewhere."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Alive or Not? Argue it out\": paper and a pencil, 8 small cards or slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2518,7 +2542,8 @@
      "think": "How would you change your score if three more teams repeated the observation and all saw the same?",
      "context": "In this step, you write a fair headline and a summary, and give a confidence score."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Claim Check: is the news about life in space true?\": news story about life in space, second source, three coloured pencils, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2627,7 +2652,8 @@
      "think": "What would you want to find out from the drops if they really came from an ocean on another world?",
      "context": "In this step, you compare your tests and say what worked and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Plume: design a sampler to catch drops from a jet\": spray bottle with water and a few drops of food colour, white paper, tape, tray or an old sheet, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2719,7 +2745,8 @@
      "think": "Would you change your plan if a new telescope found a strong sign of life on one of the worlds?",
      "context": "In this step, you share your plan and compare it with someone else's."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which World Gets the Mission? Choose where to look for life\": paper and a pencil, 10 coins, five world cards that you write yourself. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

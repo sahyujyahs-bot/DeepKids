@@ -1,0 +1,387 @@
+{
+ "unit": "sci.habitats.habitats.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "An ice cube on a sunny windowsill melts far sooner than one under a bowl a few steps away. How many different places is your home? In this lesson you measure heat, light and water in four spots of one flat, and find that each is a small habitat. Then you follow the same three conditions outwards, to the deserts, forests and seas of the world. You learn how habitats change by the hour, the season and the century, and how people change them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.concept",
+   "value": "Tamil poets sorted the land into five landscapes long ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.concept",
+   "value": "A small living being meets the conditions of her own spot, not the weather report's"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.concept",
+   "value": "People now change habitats faster and over wider areas than any other living being"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "A tinai is one of the five landscapes named in old Tamil poetry and in the grammar called the Tolkappiyam. They are mountains, forest and pasture, farmland, seashore and dry land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A microhabitat is a small part of a habitat where the conditions differ from the surroundings. Examples are the underside of a log, a crack in a wall or the shade below one bush."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "The conditions a living being meets at their own size and in their own spot can be very different. They can differ from the conditions measured for the whole area."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A disturbance is a sudden event, such as a flood, fire, storm or landslide. It removes living beings from part of a habitat and changes its conditions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "They report that restored sites regain many of their plants and animals. Recovery is faster where some old habitat survives nearby to supply seeds and animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.1.explanation",
+   "value": "They define a habitat by measured temperature and rainfall, and by its plants. They study human work and feeling separately. This makes places easy to compare across the world. Some ecologists now say that leaving people out was a mistake, because people have shaped most habitats for thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "They measure habitats from outside. Temperature, light and water can be compared between places and checked by others. They accept that animals sense differently. They treat that as a fact about the animal, not about the habitat."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Counts of birds and plants along forest edges, pond margins and shorelines often find residents of both habitats. They also find some kinds who live mainly at edges. Ecologists call this the edge effect. It has a cost too: deep-forest kinds avoid edges, so a forest cut into small pieces is nearly all edge and loses them."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Many habitats were shaped for centuries by the people living in them. They used grazing, small fires and careful harvest. Studies in several countries find forests managed by local communities doing as well as strictly guarded ones. India's Forest Rights Act of 2006 recognises such communities' rights."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "Many governments, companies and volunteers who run large tree-planting drives"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Floods and fires are old forces, and living beings have long lived with them. One kind of animal now changes habitats at far greater speed. People clear forests for farms, drain marshes for buildings, dam rivers and lay roads. Pallikaranai marsh in Chennai covered about 5,500 hectares in the 1960s. Roughly 600 to 700 hectares remain as marsh. The rest went under buildings, roads and a garbage dump. Even where habitat remains, roads and fields cut it into pieces. A small piece holds fewer kinds than the same area inside a large habitat. Animals who need to travel far for food or mates cannot cross between the pieces."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Not all harm to habitats comes from cutting trees. Some comes from planting them. Large parts of the Deccan, Rajasthan and Gujarat are open country of grass and thorny shrubs. Rain there is low and comes in a short season. These open habitats are old, and they hold beings who live nowhere else, such as the great Indian bustard, the blackbuck and the Indian wolf. Fewer than 150 great Indian bustards are left. For over a century, official maps marked much of this land as wasteland. Trees have been planted on it, and solar parks and factories built. People disagree about the right course."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "The shola grasslands of the Nilgiris were planted with wattle, eucalyptus and pine, mostly from the 1800s onwards, and the grassland's own plants and animals declined there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Seasons come round again, so the habitat returns to where it was. Some changes do not return. In August 1883 the volcano Krakatau in Indonesia exploded. What was left of the island was covered in hot ash, and almost nothing remained alive. Nine months later a visiting scientist reported finding a single spider. Seeds came by wind, by sea and inside birds. Grasses and ferns covered the ash first. Their dead leaves made soil. Shrubs followed, and within about fifty years a young forest stood there. Each group of arrivals changed the light, the soil and the dampness, and so made the place fit for the next. This ordered change is called succession. It is the usual pattern, though not the only one."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.11.perspectives",
+   "after": 0,
+   "item": {
+    "who": "Joseph Connell and Ralph Slatyer, in 1977",
+    "explanation": "They said early arrivals do not always prepare the ground for later ones. Sometimes early arrivals make it harder for others to settle, and sometimes later arrivals simply put up with what is already there."
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "For generations they set small, cool fires in the dry leaf litter early in the dry season. They say that these fires kept the forest healthy and open and held back the weed lantana."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "They banned such burning, holding that fire kills young trees and animals and harms the soil. The Soliga link the later spread of lantana to the end of the small fires, and some ecologists who worked with them agree. Others point out that lantana also regrows after fire, so the question is still studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People also change a condition that no fence can keep out: temperature. The Earth's surface is now more than 1 degree Celsius hotter, on average, than in the late 1800s. That sounds small. But each kind of living being has limits. As a place heats up, it drifts out of the range of some of its residents. The conditions they need now lie nearer the poles, or higher up a mountain. In 2003 Camille Parmesan and Gary Yohe gathered records for more than 1,700 kinds of plants and animals. For 99 kinds whose range edges had been tracked, the edges had moved on average about 6 kilometres towards the poles every ten years."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.why",
+   "value": "The question is still open. The Soliga link the spread of lantana to the end of the small fires, and some ecologists agree, while others say more evidence is needed."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many scholars in Europe held that each kind of plant and animal had simply been placed where they were found. They held that the plant cover of a place was fixed. This fitted what a person sees in one lifetime, since a forest looks the same from one year to the next. Many centuries earlier, Tamil poets had tied each landscape to its own plants, animals and water. They had also described land drying into another kind. In 1802 Alexander von Humboldt climbed the volcano Chimborazo with instruments. He recorded temperature and plants at each height and showed that plant life changes in step with measured conditions. In 1899 Henry Cowles studied sand dunes of different ages beside Lake Michigan and showed that plant cover changes in order over time. Frederic Clements, working with Edith Clements, argued in 1916 that the change always ends in one final community. In 1926 Henry Gleason answered that each kind follows their own limits. In 1996 Camille Parmesan showed that the range of one butterfly, Edith's checkerspot, had shifted north and uphill as the climate heated."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "From the age of the Sangam poets to 1996"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "People held that each place has a fixed set of plants and animals. This was believable because most habitats change too slowly to notice in one lifetime. Measurements up mountains, dunes of different ages, old pollen in lake mud and shifting ranges showed that habitats follow conditions and keep changing."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Four Corners Test, ice cubes a few steps apart usually melt at very different speeds. You can walk past all four spots in ten seconds, and you feel one room. An ant is about 5 millimetres long, so those few steps are a long journey for an ant. For the ant, the sunny sill and the shade under the bowl are different lands. So the number of habitats in a room depends on the size of the being who lives there."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Four ice cubes of the same size, on the same kind of plate, in one flat, usually take clearly different times to melt. The spoon of water dries at different speeds and the shadow test gives different results in the same four spots."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "The Earth can be cut into biomes, each biome into habitats, and each habitat into microhabitats. You can keep going, down to the film of water round a grain of soil. Where you stop cutting depends on your size and your instruments. The world is one continuous spread of conditions, and the borders are ours."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You began with one home and found four places in it. A smaller being would find many more. The lines between habitats are drawn by whoever is measuring, at their own scale. Beneath the lines there is one unbroken surface of heat, light and water, with living beings shaping it and shaped by it at every point. Consciousness is the ground from which the place and the dweller both arise. A habitat is that ground appearing as home and as the one at home together. Many scientists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Ecologists still argue whether a community of living beings is a real whole with its own development. Others see only separate kinds that happen to overlap."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The verse names water as the first condition of all life on land. Rainfall separates Mawsynram from Jaisalmer in the same way, and a spoon of water separated two corners of your home."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Restored sites regain many kinds within decades. They usually hold fewer kinds than undamaged sites. It is not known if the gap closes after centuries, because no restoration project is that old."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.art",
+   "value": "One tree drawn three times: as a person sees the tree, as a bee might see the flowers with ultraviolet patterns, and as a blur of heat and scent for a tick."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Choose four spots in one room or flat. Pick a bright windowsill (in the sun if you can), a shaded floor corner, a place under an upturned steel bowl resting on two pencils, and the inside of a closed cupboard. Write the four names in the table. Write down your child's guess and their reason."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Every 10 minutes for about 2 hours, look at the four ice cubes and the four water patches. Write down the time when each ice cube has no solid ice left. Write the time when each patch of water is completely dry, with no shine. If ice or water is still there after 2 hours, write more than 2 hours. Draw how much ice is left: whole, half, a quarter or a sliver."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "For each spot, choose who might live there. Use this list: a lizard who basks in the sun, moss, a woodlouse, an earthworm, a house spider, a mushroom. Say why, using the three conditions you measured."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "All three groups have 10 seeds from the same packet, soaked for the same time. They sit on the same kind of damp tissue in a lidded steel katori. Only the spot changes. The sill and the cupboard are both warm, so they differ in light. The cupboard and the fridge are both dark, so they differ in temperature. The tissue is kept damp in the same way each day."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.think",
+   "value": "Why might it help a seed to wait in the cold until the weather turns warm?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.record",
+   "value": "Make a table with five rows. Write the spot in the first column. Then add the warmth on the back of your hand (warm, cool or cold), the light (bright, dim or dark), and the dampness (dry, damp or wet). Last, write anyone you see there."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Choose five spots near your home that you can reach safely. Try under the stairs, near a water tap, or on the shaded side of a wall. Other ideas are a flowerpot rim, a crack in a wall, or the underside of a potted plant's leaf. Draw a table with five rows."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.say",
+   "value": "Long ago, Tamil poets sorted the land into five landscapes. Each had its own plants, birds, water and season. Which of the five is nearest to where we live?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Choose the slip that is nearest to your own place. Draw your place in the middle of a page. Around it write five things. First, where the water comes from. Second, three plants you know. Third, two birds or animals. Fourth, the season that matters most. Fifth, one kind of work that people do there. Add one more thing the poets would have written: a feeling."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Make a table with three columns for the three times. For each time write three things: the warmth on the back of your hand (cool, warm or hot), the shadow score from 0 to 3, and one thing you saw there."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Choose one spot near a window or on a balcony that gets sun at some time in the day. Mark the spot with a folded paper note. In the morning, hold the back of your hand near it and write cool, warm or hot. Hold a pencil flat 10 centimetres above white paper and score the shadow from 3 (crisp) to 0 (none). Write one thing you see there."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Spread the same amount of soil, about a cup, on each plate. Pour the same amount of water slowly over each, until the soil is evenly damp but not floating. Put the cover over one plate, leaving a gap at the side for air. Leave the other bare. Put both side by side in the same sunny spot out of rain. Score the soil now as 3."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Do not use the same spot twice. Use a new spot a little way along the edge. Bare soil in the sun usually pales within one or two days. Covered soil stays dark longer. If you miss a day, score on the next day and leave a gap in your graph."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem. You design a cool corner on a hot balcony for a pot plant, and use melting ice to measure how cool it stays. It shows how a living being or a person can make a microhabitat."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.3",
+   "value": "Test it with two ice cubes of the same size on two plates of the same kind. Put one in the open sun and one under your cool corner, at the same time."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0",
+   "value": {
+    "item": "5 ice cubes of the same size, taken out by a grown-up as you need them",
+    "qty": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.1",
+   "value": {
+    "item": "2 small plates of the same kind, wiped dry between tests",
+    "qty": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Choose a sunny spot. Put an ice cube on a small plate in the open sun and write the start time. Leave it there while you build, and note when it has completely melted. This first cube shows roughly how fast the sun alone melts ice."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Think of three ways to make shade and cool air. Build one from the materials. Then, at the same moment, put one ice cube on a plate under it and one on a plate in the open sun beside it, and write the start time. Note how long each lasts. Try a second design the same way, with two new ice cubes."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Compare each corner's time with the open-sun time from the same test. Say how many times longer your corner kept the ice. Pick the best design. Say how you would change it. Say what a living being could do in a place like that."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "A good result is a corner that keeps the ice clearly longer than the open sun beside it. A wet cloth cools as water dries from it, as sweat cools the body. A gap for air helps. If your child makes a worse design, this is also a result."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "A double roof of two layers of cardboard with an air gap between them. The top layer takes the heat, and the lower layer stays cool."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.context",
+   "value": "This sheet checks that you know the three conditions of a habitat and the big habitats of the world. It also checks how a small spot differs from a whole place."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.why_maths",
+   "value": "Body lengths show why a few steps is a long journey to a small being. They also show why a home holds many habitats for her."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.19.b",
+   "value": "Fits: Inside a closed kitchen cupboard or A burrow in the Thar desert (cool is also fine for her)."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "fill",
+    "p": "A small part of a habitat with its own heat, light and dampness is a ____ .",
+    "a": [
+     "microhabitat"
+    ],
+    "why": "The underside of a log and the shade of a bush are small places whose conditions differ from the area around them.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Corals bleach when the sea stays about 1 degree hotter for weeks. What does this show?",
+    "opts": [
+     "A small rise can pass a kind's limits",
+     "Corals prefer cold water",
+     "Bleaching comes from too little light"
+    ],
+    "a": 0,
+    "why": "Every kind of living being has limits. A rise that looks small to us can pass the limits of a coral.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "You test heat with ice cubes at four spots, but use a steel plate at one and a cloth at another. Why is that a poor test?",
+    "opts": [
+     "Steel and cloth look different",
+     "The plate changes melting, not only the spot",
+     "Cloth is always colder"
+    ],
+    "a": 1,
+    "why": "A fair test changes one thing. Different plates would change the melting too, so you could not tell if the spot caused the difference.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Leh about 100 mm of rain and snow a year. Thar summer temperatures above 45 degrees Celsius. Dras winter temperatures.",
+    "Sea light depths: about 200 m for food-making, about 1,000 m for no sunlight. Oceans about 71 per cent of the surface.",
+    "Tolkappiyam: the five tinai, each named after a plant, and palai described as dried-out mountain or forest land. Kurinji flowering about once in twelve years. Neithal as a water lily.",
+    "Humboldt on Chimborazo in 1802. Whittaker's temperature and rainfall chart.",
+    "Weather thermometers placed about 1 to 2 metres above ground. Bare ground up to about 20 degrees hotter than air in sun. Typical ant length.",
+    "Jones, Lawton and Shachak 1994. Elephants digging for water in dry riverbeds. Termite mound chambers staying damp.",
+    "Teak leaf fall in Mudumalai.",
+    "Krakatau 1883: a single spider found nine months later, and forest within about fifty years.",
+    "Cowles 1899. Clements 1916 and Edith Clements's part. Gleason 1926 and the later acceptance of his view. Connell and Slatyer 1977.",
+    "Kaziranga's yearly floods and their part in keeping the grassland.",
+    "Mudappa and Raman's restoration near Valparai since about 2000.",
+    "Robert Elliot, 'Faking Nature', 1982.",
+    "Uexküll's dates and the tick's senses. Anekantavada as described.",
+    "Temperature fall of about 6 degrees per 1,000 metres. Ooty's height and the road distance from Coimbatore.",
+    "MacArthur and Wilson 1967. Yellowstone 1872. Forest Rights Act 2006.",
+    "Isha Upanishad verse 1, Tirukkural 16, Tao Te Ching 8 (paraphrases).",
+    "Human body: roughly equal numbers of bacterial and human cells, and gut bacteria outnumbering the people on Earth.",
+    "Story: fairy shrimp eggs surviving years in dry mud, hatching within days, adults in about three weeks, swimming on their backs. Tanks kept full losing such animals to fish.",
+    "Moong seeds sprouting in a warm cupboard within one or two days of soaking.",
+    "Soil under a cover staying damp longer than bare soil in the sun.",
+    "Rainfall figures used in the maths are labelled as examples and not as facts."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only. The main investigation uses ice, so it works in any season. In hot weather the first cube may melt in 20 to 40 minutes, and in a cold season the last may take over two hours, so the child checks every 10 minutes and the write-up can wait. For a fair test each cube sits on the same kind of small plate, and each plate sits on a folded cloth or newspaper, so the surface below is the same everywhere. A stone floor would otherwise melt a cube fast by itself. The four spots should include one bright spot and one closed, shaded spot. If there is no direct sun that day, the differences are smaller but still appear between open air and a closed cupboard or an upturned bowl. No flame, no mains electricity and no hot water are used. A grown-up takes the ice from the freezer. Fact check 8 Dec 2026: 26 items listed, 9 checked this pass. 5 were fine (Mawsynram and Jaisalmer rainfall, Pallikaranai marsh, the 2023 open-ecosystems map and bustard count, Chilika 2000 and the Adyar eco-park, India coral bleaching in 1998 and 2016, Amur falcons in Nagaland), 1 corrected (Parmesan and Yohe: the 6 km figure comes from 99 species, from more than 1,700 studied), 3 softened (Soliga fires and lantana, Nilgiri plantation dates, Pallikaranai area now), 0 removed. The rest were not re-checked and stay in the verify list."
+  }
+ ]
+}

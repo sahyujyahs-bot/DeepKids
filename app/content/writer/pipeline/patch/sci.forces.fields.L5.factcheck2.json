@@ -1,0 +1,52 @@
+{
+ "unit": "sci.forces.fields.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A magnetic field pushes on moving charges and turns compass needles. Its strength is measured in tesla. The Earth's field is weak: between about 25 and 65 microtesla, depending on where you stand. A fridge magnet, at its surface, is roughly a hundred times stronger (magnets differ), a few thousandths of a tesla. The magnet of a hospital scanner called an MRI is 1.5 or 3 tesla. That is tens of thousands of times the Earth's field, which is why no steel object may be carried into the scanner room. The strongest steady field made in a laboratory is about 45 tesla. Some dead stars, called magnetars, have fields of about a hundred billion tesla."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.why",
+   "value": "The Earth's field is weak. A fridge magnet's is roughly a hundred times stronger at its surface. A scanner's magnet is stronger again, 1.5 or 3 tesla."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.p",
+   "value": "Take a fridge magnet's field at its surface as 100 times the Earth's field (a round figure; magnets differ), and the Earth's field as 40 microtesla. So it is ____ microtesla."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "The angles come from the rule that the tangent of the dip is twice the tangent of the magnetic latitude, which holds for a pure dipole, a simple bar magnet. The real Earth's field is a little untidy, so real dip angles differ somewhat. Use a protractor against the tangent to the circle at each spot."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "India's first rocket station was built at Thumba in Kerala in 1963 because the magnetic equator passed close by then. It has since drifted south. The story in this lesson is set there."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "India's rocket station at Thumba in Kerala was chosen because the magnetic equator passed close by then. Rockets carry instruments up to study the electric current in the thin air above it."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A story set in Thumba, Kerala, in 1963. Reetha, Philomina and Sarala are imagined. What is real: the magnetic equator passed close to Thumba then, the fishing families and their bishop agreed to give the village and its church for a rocket station, the first rocket was launched on 21 November 1963 and released a cloud of sodium vapour, and rocket parts were carried by bicycle. The band of current about 100 kilometres up is real and is called the equatorial electrojet."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad banyan-seed teaching and Tao Te Ching chapter 11 paraphrases: a reader of those texts should confirm the wording is fair"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 3 confirmed, 0 corrected, 3 softened, 1 left."
+  }
+ ]
+}

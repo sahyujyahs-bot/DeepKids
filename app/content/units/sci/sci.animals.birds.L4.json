@@ -57,7 +57,7 @@
    "term": "Perching foot",
    "meaning": "A foot with three toes pointing forward and one pointing back. The toes wrap round a twig or a wire.",
    "example": "A sparrow, a crow and a bulbul all have perching feet.",
-   "art": "A sparrow's foot wrapped round a thin wire, with three toes in front and one behind."
+   "art": "A sparrow's foot wrapped round a thin wire, drawn large, with three toes pointing forward and one toe pointing back, all curled round the wire. Labels: '3 toes front', '1 toe back'."
   },
   {
    "term": "Incubate",
@@ -81,7 +81,7 @@
    "term": "Fossil",
    "meaning": "The remains or the mark of a living being from long ago, kept in rock.",
    "example": "A fossil found in Germany in 1861 shows a bird-like animal with feathers, teeth and a long bony tail.",
-   "art": "A flat slab of pale stone with the dark outline of a small feathered skeleton pressed into it."
+   "art": "A flat slab of pale stone with the dark outline of a small feathered skeleton pressed into it, showing feather marks on the wings, small teeth in the jaw and a long bony tail. Label: 'fossil'. Sandy colours."
   },
   {
    "term": "Theropod",
@@ -116,7 +116,8 @@
     "Mud probe: godwit, sandpiper."
    ],
    "perspectives": [],
-   "art": "Six bird heads in a row, each beside a kitchen or tool-box tool of the same shape: a nutcracker, a straw, a hook, a tea strainer, a chisel and long tweezers."
+   "art": "Six bird heads in a row, each beside a kitchen or tool-box tool of the same shape: a nutcracker, a straw, a hook, a tea strainer, a chisel and long tweezers.",
+   "tier": "req"
   },
   {
    "concept": "A short beak bites hard, and a long beak reaches far",
@@ -129,7 +130,8 @@
     "A kingfisher's long beak snaps shut very fast on a fish."
    ],
    "perspectives": [],
-   "art": "A sparrow's short beak and a godwit's long beak drawn above a pair of scissors, with the hinge marked on all three."
+   "art": "A sparrow's short beak and a godwit's long beak drawn above a pair of scissors, with the hinge marked on all three.",
+   "tier": "req"
   },
   {
    "concept": "Feet show where a bird lives and how they get food",
@@ -144,7 +146,8 @@
     "Grasping: kite, eagle, owl."
    ],
    "perspectives": [],
-   "art": "Five bird feet in a row with labels: a perching foot on a twig, a climbing foot on bark, a webbed foot, a long-toed wading foot on a leaf and a foot with talons."
+   "art": "Five bird feet in a row with labels: a perching foot on a twig, a climbing foot on bark, a webbed foot, a long-toed wading foot on a leaf and a foot with talons.",
+   "tier": "req"
   },
   {
    "concept": "How a sleeping bird stays on a branch",
@@ -166,7 +169,8 @@
      "explanation": "Bending the legs of starlings did not close their toes. Sleeping starlings often stood with their toes loose and kept their balance. So the grip may be less automatic than the books say."
     }
    ],
-   "art": "A bird's leg and foot drawn with a cord running down the back of the leg and under the toes, and a small circle showing bumps on the cord caught on ridges."
+   "art": "A bird's leg and foot drawn with a cord running down the back of the leg and under the toes, and a small circle showing bumps on the cord caught on ridges.",
+   "tier": "opt"
   },
   {
    "concept": "Beaks change over generations",
@@ -179,7 +183,8 @@
     "House sparrows taken to North America in the 1850s now differ in size from place to place."
    ],
    "perspectives": [],
-   "art": "A small dry island with a few finches, and two bar-like rows of finch heads labelled Before the drought and After the drought, the second row with slightly deeper beaks."
+   "art": "A small dry island with a few finches, and two bar-like rows of finch heads labelled Before the drought and After the drought, the second row with slightly deeper beaks.",
+   "tier": "rec"
   },
   {
    "concept": "A nest is a place built for eggs and chicks",
@@ -194,7 +199,8 @@
     "No nest of their own: Asian koel."
    ],
    "perspectives": [],
-   "art": "Five small scenes: speckled eggs in a ground scrape, a cup nest in a bush, a woven nest hanging from a palm leaf, a mud nest under a bridge and a tree hole with a narrow slit and a hornbill's beak."
+   "art": "Five small scenes: speckled eggs in a ground scrape, a cup nest in a bush, a woven nest hanging from a palm leaf, a mud nest under a bridge and a tree hole with a narrow slit and a hornbill's beak.",
+   "tier": "rec"
   },
   {
    "concept": "Migration: two places in one year",
@@ -208,7 +214,8 @@
     "Amur falcon: East Asia to southern Africa, by way of Nagaland."
    ],
    "perspectives": [],
-   "art": "A map of Asia with four curved arrows ending in India. A goose, a godwit, a crane and a falcon are drawn where the arrows begin."
+   "art": "A map of Asia with four curved arrows ending in India. A goose, a godwit, a crane and a falcon are drawn where the arrows begin.",
+   "tier": "rec"
   },
   {
    "concept": "Birds are living dinosaurs",
@@ -221,7 +228,8 @@
     "Citipati sat on a nest of eggs, as a hen does."
    ],
    "perspectives": [],
-   "art": "A family tree drawn as branching lines, with a crocodile on the lowest branch, then a long-necked dinosaur, Tyrannosaurus, Velociraptor, Archaeopteryx, a hen and a sparrow at the top."
+   "art": "A family tree drawn as branching lines, with a crocodile on the lowest branch, then a long-necked dinosaur, Tyrannosaurus, Velociraptor, Archaeopteryx, a hen and a sparrow at the top.",
+   "tier": "rec"
   },
   {
    "concept": "Feathers came before flight, and how flight began is argued",
@@ -247,7 +255,8 @@
      "explanation": "Chicks who cannot yet fly flap their wings to run up steep slopes and tree trunks. Small dinosaurs may have used half-grown wings in the same way."
     }
    ],
-   "art": "A small two-legged dinosaur covered in short reddish fuzz with a long ringed tail, standing beside a hen for size."
+   "art": "A small two-legged dinosaur covered in short reddish fuzz with a long ringed tail, standing beside a hen for size.",
+   "tier": "rec"
   },
   {
    "concept": "Why only the birds lived through the asteroid",
@@ -260,7 +269,8 @@
     "The birds with teeth all died out."
    ],
    "perspectives": [],
-   "art": "A dark, dusty landscape with fallen burnt trees, and three small ground birds pecking seeds from the soil in the foreground."
+   "art": "A dark, dusty landscape with fallen burnt trees, and three small ground birds pecking seeds from the soil in the foreground.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -611,23 +621,43 @@
      "items": [
       {
        "f": "Has feathers",
-       "b": "Both. Sinosauropteryx, found in China in 1996, had short feathers and could not fly."
+       "b": "Both. Sinosauropteryx, found in China in 1996, had short feathers and could not fly.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lays eggs with hard shells",
-       "b": "Both. Fossil nests of theropod eggs have been found in Mongolia and China."
+       "b": "Both. Fossil nests of theropod eggs have been found in Mongolia and China.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sits on the eggs in a nest",
-       "b": "Both. Fossils of Citipati were found sitting on nests with the arms spread over the eggs."
+       "b": "Both. Fossils of Citipati were found sitting on nests with the arms spread over the eggs.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has a wishbone",
-       "b": "Both. Velociraptor and Tyrannosaurus had wishbones."
+       "b": "Both. Velociraptor and Tyrannosaurus had wishbones.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has hollow bones",
-       "b": "Both. Theropod bones were hollow, as a hen's leg bones are."
+       "b": "Both. Theropod bones were hollow, as a hen's leg bones are.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Walks on two legs, on the toes",
@@ -635,11 +665,19 @@
       },
       {
        "f": "Has three main toes pointing forward",
-       "b": "Both. Theropod footprints in rock look like very large bird footprints."
+       "b": "Both. Theropod footprints in rock look like very large bird footprints.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has scaly skin on the feet",
-       "b": "Both. Skin prints of dinosaurs show scales, and a hen's feet are scaly."
+       "b": "Both. Skin prints of dinosaurs show scales, and a hen's feet are scaly.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Has teeth in the jaws",
@@ -663,11 +701,19 @@
       },
       {
        "f": "Swallows small stones that help to grind food",
-       "b": "Both. Polished stones have been found inside the fossils of some small feathered dinosaurs."
+       "b": "Both. Polished stones have been found inside the fossils of some small feathered dinosaurs.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Can weigh more than an elephant",
-       "b": "Only the old dinosaurs. The heaviest bird alive, the ostrich, weighs about as much as two grown people."
+       "b": "Only the old dinosaurs. The heaviest bird alive, the ostrich, weighs about as much as two grown people.",
+       "img": {
+        "src": "media/cards/birds-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Is alive today",
@@ -928,7 +974,8 @@
      "think": "Why does a finch move a very hard seed to the back of her beak before she bites?",
      "context": "This is the last step of the Beak Lever Test. You use your result to compare a short beak and a long beak."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Beak Lever Test: where does a beak bite hardest?\": ordinary paper scissors, full sheets of old newspaper, ruler, sketch pen, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1106,7 +1153,8 @@
      "parent": "The explanation: godwits nest in Central Asia and Siberia, where the summer mud is soft and full of worms. In winter that ground freezes for months. The worms are still there, and a thin beak cannot reach them. So the godwits fly to India, where the mud stays soft, and fly back in spring. Tip the mud back into the plant pot when you finish.",
      "context": "This is the last step of the Frozen Mud Test. You explain your results and link them to migration."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Frozen Mud Test: can a probing beak find food in frozen ground?\": steel bowls of the same size, wet soil from a plant pot, dried rajma beans, tweezers, steel plate, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1186,7 +1234,8 @@
      "think": "You have hands and teeth. Which jobs of your hands and teeth does a bird do with her beak?",
      "context": "This is the last step of Beak and Feet Watch. You read out what the beak and feet did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beak and Feet Watch: ten minutes with one bird\": notebook page and a pencil, window or a balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1274,7 +1323,8 @@
      "parent": "The explanation: the muscles that close your fingers are in your forearm. Tough cords called tendons join them to your finger bones, and cross the wrist. Bending the wrist back pulls those tendons tight, so the fingers curl. A bird's toe tendons run down the back of the leg in a similar way. They also have tiny bumps that catch on ridges, which helps to keep the toes shut. Scientists still argue about how much a sleeping bird relies on this.",
      "context": "This is the last step of The Sleeping Grip. You explain what closed your fingers and compare your hand with a bird's foot."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sleeping Grip: how tendons close a hand or a foot\": table, pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1379,7 +1429,8 @@
      "think": "If a hen is a dinosaur, when did the last dinosaur die?",
      "context": "This is the last step of Find the Dinosaur in a Bird. You compare your guesses with what fossils show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Dinosaur in a Bird\": bird at the window, notebook page and a pencil, if your family cooks chicken. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1451,7 +1502,8 @@
      "think": "Which of the four nests costs the parents the most work? Which costs the least?",
      "context": "This is the last step of Where Would You Nest. You compare your designs with the nests of four real birds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Would You Nest? Four places, four problems\": notebook page and a pencil, four slips of paper, dry grass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1542,7 +1594,8 @@
      "think": "Where would you put yourself on a bigger tree that had room for every animal?",
      "context": "This is day 3 of From Crocodile to Sparrow. You show the family tree to your family and ask them three questions."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From Crocodile to Sparrow: a family tree on the wall\": sheets of plain paper or old calendar pages, sketch pens or colour pencils, wool or string, sticking tape or reusable putty. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1650,7 +1703,8 @@
      "think": "A swallow makes about a thousand trips with mud for one nest. Why might she come back to the same nest next year?",
      "context": "This is the last step of Stick a Nest to a Wall. You look at how your nest did and plan one change."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stick a Nest to a Wall: build with pellets like a swallow\": piece of stiff cardboard about the size of a notebook, half a cup of sticky wet soil from a plant pot, little dry grass, bowl of water, three marbles or three large chana, something. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

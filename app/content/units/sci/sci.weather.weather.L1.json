@@ -60,7 +60,8 @@
     "On a cloudy day, the sky is grey and shadows are soft or missing."
    ],
    "perspectives": [],
-   "art": "One street drawn four times: in sunshine, in rain, in wind and under clouds."
+   "art": "One street drawn four times: in sunshine, in rain, in wind and under clouds.",
+   "tier": "req"
   },
   {
    "concept": "Wind is moving air, and it carries warmth away",
@@ -74,7 +75,8 @@
     "Wet clothes feel colder in the wind than dry clothes, because the wind dries them and takes warmth from your skin."
    ],
    "perspectives": [],
-   "art": "A warm arm with a thin glowing layer of air around it, and arrows of wind blowing the warm air away."
+   "art": "A warm arm with a thin glowing layer of air around it, and arrows of wind blowing the warm air away.",
+   "tier": "req"
   },
   {
    "concept": "Clouds are made of tiny drops of water",
@@ -88,7 +90,8 @@
     "A thin white cloth held in front of a torch makes the shadow of a toy go soft, like a cloud does."
    ],
    "perspectives": [],
-   "art": "A white cloud in the sky with a zoom-in circle of tiny water drops, and a raindrop falling from the bottom."
+   "art": "A white cloud in the sky with a zoom-in circle of tiny water drops, and a raindrop falling from the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Clothes do a job for each kind of weather",
@@ -104,7 +107,8 @@
     "At home you may wear a cotton frock or shorts. At school, many children wear a uniform of a shirt and shorts, or a skirt."
    ],
    "perspectives": [],
-   "art": "Four children, each dressed for one weather: a cap and cotton for sun, a raincoat for rain, a sweater with a jacket on top for wind, and a sweater for cold."
+   "art": "Four children, each dressed for one weather: a cap and cotton for sun, a raincoat for rain, a sweater with a jacket on top for wind, and a sweater for cold.",
+   "tier": "rec"
   },
   {
    "concept": "Does getting cold give you a cold?",
@@ -125,7 +129,8 @@
      "explanation": "Chilling the body may make the inside of the nose colder, so it fights viruses less well. So a person who already has a virus may get ill more easily after a chill."
     }
    ],
-   "art": "A child sneezing into their elbow on a rainy day, with tiny round viruses drawn in a zoom-in circle, and a question mark."
+   "art": "A child sneezing into their elbow on a rainy day, with tiny round viruses drawn in a zoom-in circle, and a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -213,7 +218,7 @@
   "art": [
    "A man in a thick brown sweater shivering on a windy hilltop, with a girl in a red sweater beside him and a woman in a thin blue jacket smiling.",
    "A girl holding her palm flat against the back of a thick sweater on a windy hill, with little wind lines going through it.",
-   "Tea-pickers on green hills near Ooty, wearing shawls with plastic sheets tied over them."
+   "PERSON: tea-pickers in shawls with plastic sheets tied over them, standing on green tea hills near Ooty in drizzle, baskets on their backs and misty hills behind."
   ]
  },
  "games": [
@@ -329,27 +334,51 @@
      "items": [
       {
        "f": "Sunny!",
-       "b": "Put on a cap. Wipe your forehead. Walk to the shade."
+       "b": "Put on a cap. Wipe your forehead. Walk to the shade.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rainy!",
-       "b": "Open an umbrella. Jump over a puddle."
+       "b": "Open an umbrella. Jump over a puddle.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Windy!",
-       "b": "Hold on to your cap. Lean into the wind."
+       "b": "Hold on to your cap. Lean into the wind.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cloudy!",
-       "b": "Look up at the grey sky. Look for your soft shadow."
+       "b": "Look up at the grey sky. Look for your soft shadow.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold and still!",
-       "b": "Pull on a sweater. Rub your hands together."
+       "b": "Pull on a sweater. Rub your hands together.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold and windy!",
-       "b": "Pull on a sweater. Then zip a jacket over the top."
+       "b": "Pull on a sweater. Then zip a jacket over the top.",
+       "img": {
+        "src": "media/cards/weather-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -606,7 +635,8 @@
      ],
      "parent": "Wrap the plastic round the arm only. Two layers, wool inside and a wind-stopper outside, is how people dress on cold, windy hills."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fan and the Sweater: which clothes stop the wind?\": table fan or a pedestal fan, 2 steel tumblers, strip of tissue or thin paper, thin cotton dupatta or a thin cotton T-shirt, woollen sweater or a woollen shawl, raincoat, sheet of newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -666,7 +696,8 @@
      "kid": "Look outside and find out if your clues were right.",
      "parent": "Sometimes it is two at once, like sunny and windy. That is fine. Let your child say both."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weather Detectives: find clues indoors\": phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -745,7 +776,8 @@
      "kid": "Find your own shadow outside on a cloudy day.",
      "wait": "Do this on the next cloudy day. If it is cloudy now, do it now."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Cloud for the Torch: why are shadows soft on a cloudy day?\": torch, small toy, thin white cloth, white wall or a sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -822,7 +854,8 @@
      "say": "What is this called? Which weather is it for, and what job does it do?",
      "kid": "Draw and colour one of your own clothes. Say which weather it is for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the Cupboard: clothes for each weather\": clothes from the cupboard: caps, 4 sheets of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -929,7 +962,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dress the Window Doll: five mornings\": card or a cereal box, paper, little tape or a hair clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1006,7 +1040,8 @@
      ]
     }
    ],
-   "safety": "Pour the water far away from the fan and any socket, over the tray."
+   "safety": "Pour the water far away from the fan and any socket, over the tray.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Rain Hat That Stays On in the Wind\": small plastic toy that can get wet, paper, tape, fan, spoon and a cup of water, tray or a big bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

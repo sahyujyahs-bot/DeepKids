@@ -1,0 +1,28 @@
+{
+ "unit": "sci.weather.ice-ages.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Studying Ancient Ice",
+    "channel": "National Science Foundation News",
+    "mins": 2,
+    "youtube": "JS2PhRd_5NA",
+    "why": "To see how scientists study long-ago air trapped in ice.",
+    "check": "US agency video about polar ice; short. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "When will the next ice age happen? - Lorraine Lisiecki",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "I4EZCy14te0",
+    "why": "To see the slow wobbles of the Earth's path that bring ice ages, and how they are read from old rock."
+   }
+  }
+ ]
+}

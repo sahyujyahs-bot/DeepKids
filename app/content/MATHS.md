@@ -17,7 +17,7 @@ Read this with `PHILOSOPHY.md`, `WRITING.md`, `TRACKS.md` and `units/SPEC_UNIT.m
 ## How a maths unit is built (the same file format as a science unit, used differently)
 Every unit has all of the usual elements (`SPEC_UNIT.md`). In maths they work like this.
 1. **Opening puzzle** (`summary`, `intro`): one real question the unit answers.
-2. **Discover it** (an `experiment` or `activity` marked as the spine investigation, 20 minutes or more, result unknown to the child beforehand): the child finds the pattern or rule with household things (beans, steel cups, string, paper, a dice, a ruler) before any rule is stated. Predict first, with a reason.
+2. **Discover it** (the first `experiment` or `activity`, 20 minutes or more, result unknown to the child beforehand): the child finds the pattern or rule with household things (beans, steel cups, string, paper, a dice, a ruler) before any rule is stated. Predict first, with a reason.
 3. **Name it** (`explanations`, `terms`): a short, plain explanation with worked examples and a picture model (number line, bar model, array, grid, fraction strip). Each new word defined once.
 4. **Practise it** (`worksheets`, `games`, `quiz`): graded sets of short problems, easy to hard, with answers and a reason for each answer; quick mental-maths routines; games played with a dice, cards or a board that build fluency. In the app the checkable problems mark themselves, no AI needed.
 5. **Use it** (`maths` problems, `applications`): problems from Indian daily life (money in the market, time on a train, a recipe) that grow out of what the child did in this unit.
@@ -25,7 +25,7 @@ Every unit has all of the usual elements (`SPEC_UNIT.md`). In maths they work li
 7. **Maths in life** and **Everyone does maths** (see above): placed as `activities` or `projects` and as `spotted`.
 8. **Roots** and **How we found out** (`roots`, `how_we_found_out`): where the idea came from and who found it, with Indian mathematicians credited where the evidence supports it, and women and underdogs the usual story leaves out.
 9. **Check** (`quiz`, `outcomes`): every outcome has quiz items; a wrong answer adds the unit to the refresher list.
-Sessions are shorter than in science: about 20 to 30 minutes, with a daily short practice. The `plan.spine` is about two sessions.
+Sessions are shorter than in science: about 20 to 30 minutes, with a daily short practice. A unit takes as many days as its required and recommended parts need.
 
 ## Rules that do not bend
 - Plain words, correct maths, no flowery language (WRITING.md). Every sentence must be mathematically true at the level taught; where the idea is simplified, say it is simplified.

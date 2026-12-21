@@ -1,0 +1,38 @@
+{
+ "unit": "sci.chemistry.counting-atoms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Introduction to Moles",
+    "channel": "The Organic Chemistry Tutor",
+    "mins": 5,
+    "youtube": "EowJsC7phzw",
+    "why": "To see the mole explained as a way of counting very many tiny particles at once."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How to Balance Chemical Equations in 5 Easy Steps",
+    "channel": "Wayne Breslyn (Dr. B.)",
+    "mins": 5,
+    "youtube": "zmdxMlb88Fs",
+    "why": "To watch an equation balanced step by step by counting the atoms on each side."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How to visualize one part per million",
+    "channel": "TED-Ed",
+    "mins": 2,
+    "youtube": "aa-m8a-jZ0k",
+    "why": "To see how small one part per million is, using a picture anyone can follow."
+   }
+  }
+ ]
+}

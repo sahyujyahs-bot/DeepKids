@@ -1,0 +1,22 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Firefly luciferase, now made in laboratories, lights up when living cells are present. Food inspectors use it to find living germs on a surface."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "She paints the cell green",
+    "She feeds the cell jellyfish",
+    "She joins the GFP gene to the protein's gene",
+    "She shines a laser on the cell"
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

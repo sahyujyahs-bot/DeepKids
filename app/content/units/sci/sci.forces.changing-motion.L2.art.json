@@ -23,9 +23,45 @@
   "src": "media/img/sci.forces.changing-motion.L2/expl.5.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.p1.webp",
+  "drawn": true
+ },
+ "flow.p1x": {
+  "src": "media/img/sci.forces.changing-motion.L2/flow.p1x.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.forces.changing-motion.L2/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.forces.changing-motion.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.forces.changing-motion.L2/setup.a1.0.webp",
@@ -163,6 +199,14 @@
   "src": "media/img/sci.forces.changing-motion.L2/story.2.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.forces.changing-motion.L2/story.3.webp",
+  "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.forces.changing-motion.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.forces.changing-motion.L2/summary.webp",
   "drawn": true
@@ -197,6 +241,10 @@
  },
  "term.7": {
   "src": "media/img/sci.forces.changing-motion.L2/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.forces.changing-motion.L2/term.8.webp",
   "drawn": true
  }
 }

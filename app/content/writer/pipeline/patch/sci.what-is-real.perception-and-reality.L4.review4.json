@@ -1,0 +1,42 @@
+{
+ "unit": "sci.what-is-real.perception-and-reality.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.setup.0.caption",
+   "value": "1. Cut and shuffle the 16 cards. Give each player the list of 16 names."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Senses came about through evolution. Beings whose senses helped them find food and avoid danger left more young. So senses were shaped to be useful. Is useful the same as true? In 1781 Immanuel Kant had argued that we know things only as they appear to minds like ours, and never as they are in themselves. From the 2000s the scientist Donald Hoffman, working with the mathematician Chetan Prakash, has gone further. In their computer models, beings that sense only what helps them survive do better than beings that sense the world accurately. Hoffman concludes that what we see is like the icons on a phone screen: handy, and nothing like the workings inside. Most perception scientists think this goes too far. The lesson 'Perception as prediction' also weighs this debate. Science has no final definition of life."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The cave is closer to home than it seems. Light from the world enters your eye through a small opening. It falls on the retina at the back of the eye. The picture on the retina is flat, like a shadow on a wall. It is also upside down. From this flat picture, your eyes and brain work back to a world with depth. They use many clues. Two eyes see from slightly different places. Some things hide other things. And a view changes when you move your head. Moving your head is your quarter turn. So nobody sees the world directly. Everybody sees by working back from the light that arrives. How the brain makes its guesses is taught in the lesson 'Perception as prediction'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A display is a device that makes an appearance, such as motion or many colours. It does this from something simpler, such as still pictures or dots of three colours."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.8.f",
+   "value": "Shadow 1, from the front: a thin flat line."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.8.b",
+   "value": "Shadow 2, from above: a ring, a circle with a hole in the middle. The object is a bangle lying flat."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Shadow puppet makers in Kerala, Karnataka and Andhra Pradesh cut leather into figures full of small holes. For hundreds of years, light shining through the holes has helped them tell long stories."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

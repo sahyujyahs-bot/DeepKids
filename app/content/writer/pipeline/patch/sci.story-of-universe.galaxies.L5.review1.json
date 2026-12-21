@@ -1,0 +1,178 @@
+{
+ "unit": "sci.story-of-universe.galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "If the Sun were a grain of rava half a millimetre across, in Chennai, the next star would be another grain about 15 kilometres away, in a far suburb. A galaxy is mostly gaps."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "In 2016 Stacy McGaugh, Federico Lelli and James Schombert showed something odd. The matter we can see predicts how fast a galaxy spins, and it does so very closely. Supporters of changed gravity call this their strongest evidence."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Radio telescopes that listen for hydrogen show a long ribbon of gas behind the two Magellanic Clouds. It stretches across a big part of the southern sky. People mapped it in the early 1970s and call it the Magellanic Stream."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Wipe up any water at once so nobody slips. Keep the foil tray away from sockets and chargers. A marble is a choking danger for children under 5, so put it away afterwards. If a small part is swallowed, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Dip the spoon in the coloured water. Tip it so that one drop falls on point 1 from about 2 centimetres up. Watch where the drop runs. Write the letter of the dip it reaches. Do the same for points 2 to 8, wiping the spoon with a tissue each time. Use one drop for each point, 8 drops in all. Then go through the points once more, so each point has two drops (16 drops in all)."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Mustard seeds are very small. Keep them away from children under 5 and sweep up every seed afterwards. If a seed is swallowed and the child chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.2.art",
+   "value": "Two sheets side by side, one with random seeds and one with two neat straight lines of seeds."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.2.caption",
+   "value": "3. A friend makes the second sheet with two straight lines of 12 seeds and 16 scattered ones. Which sheet was arranged?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Look for rows. Lay the ruler across the paper, and find the straight line that passes within a pencil-line's width (about 3 millimetres) of the most seeds. Draw that line with a pencil and count the seeds. Then circle the biggest clump and shade the biggest empty patch. Repeat with 3 more drops, using a fresh sheet or sweeping the seeds back into the katori."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "On a lid about 25 centimetres across, 40 random seeds usually give a best row of 6 or 7 seeds. A row of 8 is uncommon and 9 or more is rare. The numbers vary with how the seeds land, so do not worry about exact counts."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Ask a friend to make a second sheet in secret. They lay two straight lines of 12 seeds each, then scatter 16 more seeds at random. Lay the ruler on the arranged sheet and find its longest row. Compare with your four drops. Can you tell the arranged sheet apart, without being told? What would you count to be sure?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "A straight line of 12 seeds should stand out from the 6 or 7 that chance usually gives. If your friend's sheet looks no different, say so honestly: that is exactly the problem astronomers meet."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.check.q",
+   "value": "A sheet of seeds shows one row of 6 seeds. What does that tell you?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Keep the chana away from children under 5. Pick up every one afterwards. If one is swallowed and the child chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "Dried beans are a choking danger for children under 5. Keep them in a bowl and count them back at the end. If one is swallowed and the child chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.why",
+   "value": "If the Sun were a rava grain half a millimetre across, the next star would be about 15 kilometres away. Two such swarms pass through each other with almost no hits."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": "Two boxes of dots. One has random dots. One has a clear straight line of eight dots in a row. A note says to count the longest row in many random skies and see how often it reaches 8."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.who",
+   "value": "Halton Arp and a few who backed him; most astronomers rejected the idea"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.say",
+   "value": "Each of you runs a galaxy. Beans turn into stars, but only so fast. When might it help to keep beans back, and when would it not?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.say",
+   "value": "Why is it safe to turn gas into stars at once here? What could take gas away from you?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.parent",
+   "value": "The game is a rough model. In it, making stars at once never loses anything, so that is always the best plan. Real galaxies cannot always do so, and scientists still argue about what stops star-making."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A galaxy's central black hole weighs about a thousandth of the mass of the bulge of stars round it, and a bigger bulge has a bigger black hole. Why is that surprising?",
+    "why": "A black hole this small cannot pull strongly on most of those stars, yet the two sizes go together. So they probably grew up influencing each other.",
+    "outcome": 1,
+    "opts": [
+     "Black holes should weigh more than their bulges",
+     "Black holes give out most of a galaxy's light",
+     "Bulges are made only of gas",
+     "The black hole is too small to pull on most of the stars, yet the two sizes go together"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "The Gaia spacecraft found a large group of stars in the Milky Way's halo that move together on stretched paths. What does this suggest?",
+    "why": "Stars from one swallowed galaxy keep moving together long after the merger. Gaia-Enceladus is the best-known case.",
+    "outcome": 4,
+    "opts": [
+     "A smaller galaxy was swallowed long ago, and its stars still move together",
+     "The stars were born in a star nursery last year",
+     "Dark matter pushes the stars along",
+     "They are one star seen many times"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "The Saraswati supercluster is about 400 crore light-years away. What does this tell you about the way we see it?",
+    "why": "Its light took about 400 crore years to reach us, so we see it as it was long ago, when the universe was younger.",
+    "outcome": 5,
+    "opts": [
+     "We see it as it is today",
+     "We see it as it was long ago, when the universe was younger",
+     "We see it as it will be",
+     "We see only its dark matter"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "For years about a third of the ordinary matter in the universe could not be found. Where did astronomers find it between 2018 and 2020?",
+    "why": "Thin, hot gas lies along the filaments of the cosmic web, and it is hard to see. This is ordinary matter, not dark matter.",
+    "outcome": 6,
+    "opts": [
+     "Inside black holes",
+     "In the voids",
+     "As thin hot gas along the filaments",
+     "In star nurseries"
+    ],
+    "a": 2
+   }
+  }
+ ]
+}

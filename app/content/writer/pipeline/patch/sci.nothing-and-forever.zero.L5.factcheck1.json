@@ -1,0 +1,57 @@
+{
+ "unit": "sci.nothing-and-forever.zero.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "The dated stones of Cambodia and Sumatra show that zero came from the East and was not borrowed from the Greeks, as some European scholars then claimed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "The book looks like one work, in the same hand for most of it. It cannot have been written across five hundred years, so the latest date is the likelier date of writing, and the earliest date only shows how old one piece of bark is."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Al-Khwarizmi described the Indian system in Baghdad about 825 CE, and Fibonacci explained it in Latin in 1202 CE. A rule of the money-changers' guild of Florence in 1299 CE forbade the new numerals in account books, and one reason often given is that a zero is easy to change into a 6 or a 9."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Chandogya Upanishad, the teaching of Uddalaka to his son"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Uddalaka tells his son Shvetaketu that some say the beginning was non-being alone, with being born from it. He asks how that could be, since being cannot come from non-being. He teaches that in the beginning there was being alone, with nothing beside it."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Nagarjuna, Mulamadhyamakakarika, about the 2nd century CE"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "Nagarjuna, a Buddhist philosopher of South India, says that emptiness means things arise in dependence on one another. He adds that where emptiness is understood, everything else can be understood too."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Brahmagupta 628 CE (0 divided by 0 is 0); Mahavira about 850 CE (unchanged); Bhaskara about 1150 CE (khahara): a reader of those texts should confirm the wording.",
+    "The warship stopped by a division by zero: USS Yorktown, September 1997.",
+    "Coldest laboratory temperature: a few tens of trillionths of a kelvin (Bremen, 2021).",
+    "A 2024 Oxford radiocarbon report is said (by one secondary source only) to date five Bakhshali leaves between 773 and 1032 CE: check a primary source before adding it.",
+    "Chandogya Upanishad, Nagarjuna and Parmenides: paraphrases only, no verse numbers; a reader of those texts should confirm.",
+    "Florence 1299 rule: date and the forgery reason (from standard histories; one more check)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All parts are planned on paper and have never been tried at home. The Class 3 lesson already teaches zero as none, the placeholder, Brahmagupta's rules, why nobody can divide by zero (at a simpler level), the starting point of a ruler, numbers below zero, animals and zero, and zero's journey west, and it mentions the Gwalior stone. The lessons on air and on gases already use the sealed syringe, the suction hook, the card on the glass and Torricelli's story, and the zero-sum lesson has the idea that the universe may add up to zero. This lesson gives each of those one line. The main investigation shows building vibration and air currents, and has nothing to do with quantum jitter: the experiment must say so plainly, and use it only for the idea that a measured zero depends on how finely one looks. Use a battery torch or phone torch only, propped on books so that no hand holds it, in a dim room. Never use sunlight or a laser pointer. Quantum wording: 'observer' means any measuring device, and quantum physics does not prove any view about consciousness. Later parts must not repeat: the Missing Zero Test, Where Does the Ruler Start, the Katori Abacus, Brahmagupta's Rules with Beans, Numbers without Zero, the Lift Number Line, Listening to Nothing, Zero's Journey, Dot Ball Cricket, Ask the Calculator, Pair Them Off, the Doubling Week, Prove the Bottle Is Not Empty, Nothing Pulls (syringe and straw), Squeeze and Scale, the Suction Hook, the Card on the Glass, the Jar Barometer, Half of a Crowd, Bead Atoms. Good unused material for later parts: testing whether zero is even with beans, the grain of rice on a kitchen scale, dating a note written on old paper, a timeline of the stones. Fact check 8 Dec 2026: 18 items checked; 12 fine (Gwalior 876 with 270 hastas and 50 garlands; Sambor stone Saka 605, 683 CE, found by Coedes in 1931 and by Aczel in 2013; Lokavibhaga 458 CE; Maya zero 357 CE at Uaxactun; Bakhshali carbon ranges and the 2017 reply by five scholars; 411 light particles per cubic centimetre); 4 softened or corrected (Coedes claim, du Sautoy name removed, Bakhshali scribe wording, scripture references made paraphrases); 6 left open. Review also fixed: worksheet answer for water at 100 degrees Celsius (373.15 kelvin) and a best plan stated openly in Pump and Walls (bake first, found by simulation)."
+  }
+ ]
+}

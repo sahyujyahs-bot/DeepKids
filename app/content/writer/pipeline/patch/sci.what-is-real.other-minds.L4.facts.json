@@ -1,0 +1,22 @@
+{
+ "unit": "sci.what-is-real.other-minds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People did not wait for laboratories. The Jain text Tattvartha Sutra, by Umasvati, says in its second chapter that awareness is the mark of every living being. It sorts beings by their senses. Plants, and the tiny lives held to be in earth, water, fire and air, have one sense, touch. Worms have two, ants three, bees four, and people and larger animals five. The old Tamil grammar Tolkappiyam gives a very similar list. Grass and trees know by touch, snails add taste, ants add smell, crabs and bees add sight, and birds and beasts add hearing. The Aitareya Upanishad says that all beings, born from eggs, from wombs, from sweat and from sprouts, moving or still, are guided by awareness. Aristotle in Greece gave plants a soul that feeds and grows, and added sensing only for animals."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "All beings are guided by awareness and rest on awareness. This includes those born from eggs, from wombs, from sweat and from sprouts, and horses, cattle, people and elephants. It includes whatever breathes, moves, flies or stands still."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "That living beings sense, decide and remember is observed, from a bacterium to a banyan to a person. Who has an inner experience is not known. Each leading view gives a different answer. One group ties experience to a particular kind of brain activity, and would include mammals, birds and perhaps more. A second ties it to how tightly a system's parts work together, and would include some very simple things. A third holds that it comes with life itself, in every cell. A fourth holds that it is a basic feature of all matter. A fifth doubts that 'inner experience' names anything beyond what a being does. Many scientists and many old traditions hold that consciousness is widespread. Others hold that it is rare. The lesson 'Awareness and experience' introduces these views. Even 'matter' has no final definition."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

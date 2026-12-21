@@ -1,0 +1,30 @@
+{
+ "unit": "sci.light.what-is-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Cloth and Torch Test really shows a clear cross of spots with common Indian cloths and a phone torch behind a pinhole at 3 to 5 metres, and which cloths work best.",
+    "Vaisheshika view of light as tejas made of smallest pieces, and that later writers of the school described rays as fast-moving streams. No verse number is given. Ibn al-Haytham's views as described. Aristotle's view of light as a state of the transparent.",
+    "Newton's Opticks 1704. Huygens 1678 and 1690. Young about 1801. Fresnel, Poisson and Arago 1818 and 1819. Maxwell's speed of about 310,000 kilometres each second, 1865. Hertz 1887 to 1888.",
+    "J. C. Bose: wavelength of about 5 millimetres, sulphur prisms, the book used as a polariser, the Kolkata demonstration (1894 or 1895), and his attitude to patents. Whether Bose's detector was the one Marconi's team used in 1901 is argued by historians and is worded as such.",
+    "Lenard 1902. Einstein 1905. Millikan's 1916 report and his expectation of disproving Einstein. Gilbert Lewis and the word 'photon', 1926.",
+    "The 1979 toad rod measurement. S. N. Bose 1924 (the journal's rejection, Einstein's translation, the word 'boson'). G. I. Taylor 1909 and the exposure of about three months. Aspect's team 1986.",
+    "Einstein's 1951 letter to Besso. Feynman's 1964 remark. Bohr 1927, de Broglie 1927, Bohm 1952, Everett 1957, Lamb 1995, von Neumann 1932, Wigner 1961 and his later change of mind. Mermin and 'shut up and calculate'.",
+    "Molecules of 60 carbon atoms in 1999 and of about 2,000 atoms in 2019, both in Vienna. The 2017 neutron star merger: about 13 crore light years, within about 2 seconds. Compton 1923. Kimble, Dagenais and Mandel 1977. The 2017 satellite test over about 1,200 kilometres.",
+    "Sayana's commentary on Rig Veda 1.50.4, the figure 2,202 yojanas in half a nimesha, Subhash Kak's 1998 paper and the criticisms.",
+    "About 8 to 10 photons for each oxygen molecule in photosynthesis. Pavagada and Bhadla solar parks.",
+    "Rig Veda 10.129 verses 6 and 7, Mulamadhyamakakarika 24.8 to 24.10 and Tao Te Ching 2 (all marked as paraphrase). Bohr's coat of arms, 1947.",
+    "Routine parts, e1: check the Cloth and Torch Test with real cloths and a pinhole torch at 3 to 5 metres. Check how many spots show along one arm and which cloths give a wider pattern.",
+    "Routine parts, p1: photos of a torch-lit page at 25, 50, 100 and 200 centimetres should get grainier with distance in a phone's normal mode. Check on two phones.",
+    "Routine parts, ch1: a thin beam skimming across a CD should throw a band of colours on a wall in a dark room. Check with a CD and a DVD, and the widths."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: about 45 claims were checked. Fine: the game cards and their answers (by program), photon count (a 1 W torch gives about 2.8 times 10 to the power 18 a second), the wavelength and frequency figures, Mars signal times. Corrected: Hecht, Shlaer and Pirenne 1942 found about 5 to 14 photons absorbed (not 5 to 9), each by a different rod; the Bose-and-Marconi detector link is now worded as argued by historians; a challenge answer that said nobody can say why the bands build up now says the sums predict them and the meaning is disputed; the Poisson 'joke' is now an objection; a violet-photon sum now says 'suppose exactly twice'; quiz answer positions were a rigid cycle and are now mixed. Softened: roots evidence lines (written as should), three scripture and text lines marked as paraphrase. Removed: none. The four views of light were checked: none is the answer to any quiz or worksheet item."
+  }
+ ]
+}

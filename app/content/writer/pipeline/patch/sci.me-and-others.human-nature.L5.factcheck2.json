@@ -1,0 +1,5 @@
+{"unit":"sci.me-and-others.human-nature.L5","ops":[
+{"op":"set","path":"explanations.13.examples.0","value":"In 1965 six schoolboys from Tonga were wrecked on the empty island of 'Ata. When an Australian fishing captain found them about 15 months later, by the usual account they had a garden, a fire kept alight for over a year and ways of calming quarrels. Accounts differ on the boys' ages and on details, and it is one true case, and one case proves little."},
+{"op":"set","path":"playtest.verify","value":["Mozi on impartial care, Gaozi's water image (Mencius book), Samkhya Karika, Karaniya Metta Sutta: paraphrases of old texts, no verse numbers; needs a reader of those texts."]},
+{"op":"append_text","path":"playtest.note","text":" Second fact check (13 Dec 2026): 2 confirmed (Gandhi's 1909 passage in Hind Swaraj on history as a record of wars and the unrecorded peace of daily life; Korpi said his breakdown was faked in part, from Le Texier and Ben Blum's reporting), 0 corrected, 1 softened (Tonga: 'rule for quarrels' became 'ways of calming quarrels', ages differ between sources), 1 left for a reader of the old texts."}
+]}

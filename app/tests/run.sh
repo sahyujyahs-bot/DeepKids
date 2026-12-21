@@ -7,36 +7,52 @@ ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 python3 "$ROOT/app/build/build_app.py"
 SITE=$(mktemp -d)
 { printf '<meta charset="utf-8">'; cat "$ROOT/app/index.html"; } > "$SITE/app.html"
-ln -s "$ROOT/app/units" "$SITE/units"; ln -s "$ROOT/app/content/media" "$SITE/media"
+ln -s "$ROOT/app/units" "$SITE/units"; ln -s "$ROOT/app/content/media" "$SITE/media"; ln -s "$ROOT/web/public/vendor" "$SITE/vendor"
 (cd "$SITE" && python3 -m http.server 8777 >/dev/null 2>&1) & SERVER=$!
 trap 'kill $SERVER' EXIT
 sleep 1
 node "$ROOT/app/tests/matrix.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/clickall.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitflow.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/tutor.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/tutorsim.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/tutorvoice.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/gcal.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/lenscard.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/shelfplan.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/guide.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/chat.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/mybooks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/research.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/life.js" http://127.0.0.1:8777/app.html
-node "$ROOT/app/tests/wk1.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/accounts.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/seg.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/quizdone.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/shop.js" http://127.0.0.1:8777/app.html
-node "$ROOT/app/tests/sessiontag.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/sideprep.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitlinks.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/unitopen.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/sims.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/reminders.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/web.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/journey.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/likes.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/share.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/todaystay.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/search.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/websearch.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/shelfphotos.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/signinhere.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/subscription.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/bookshelf.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/itemshow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/dayfixes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/polish.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/addflow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/findbar.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/spell.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/khan.js" http://127.0.0.1:8777/app.html
-node "$ROOT/app/tests/whiteboard.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/iamlog.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/worklists.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/ontrack.js" http://127.0.0.1:8777/app.html
@@ -46,5 +62,7 @@ node "$ROOT/app/tests/trackmatch.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitreturn.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/chapterpath.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/stream.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/progresstabs.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/showcase.js" http://127.0.0.1:8777/app.html
 [ "$1" = snapshot ] && node "$ROOT/app/tests/snapshot.js" http://127.0.0.1:8777/app.html "${2:-$ROOT/app/tests/snapshots}"
 exit 0

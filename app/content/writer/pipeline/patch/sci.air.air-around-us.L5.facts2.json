@@ -1,0 +1,29 @@
+{
+ "unit": "sci.air.air-around-us.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In the 1650s Otto von Guericke in Germany fitted two metal half-balls together and pumped the air out. Two teams of horses could not pull them apart."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Careful repeats show that the flame goes out well before the oxygen in the trapped air is used up. Most of the rise happens after the flame dies. The flame heats the air, some of it bubbles out from under the jar, and the remaining air shrinks as it cools. With more candles the water rises further, which could not happen if the rise measured a fixed share of oxygen. Rusting iron, which needs no flame and takes nearly all the oxygen, gives the honest one-fifth."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Standard textbook figures and dates, not re-searched in the second pass because the shared web search quota ran out: dry air shares and carbon dioxide near 425 parts per million; boiling points of nitrogen, argon and oxygen; Linde and Hampson 1895; Haber and Bosch and the 'nearly half' estimate; the great oxidation, oxygen from the sea, banded iron formations, breathed-out air; Scheele, Priestley, the Lavoisiers, Mayow, Lovelock, Margulis, Doolittle; Rayleigh, Cavendish, Foote, Keeling, 280 parts per million; molecule speed and numbers, Bernoulli, Einstein, Perrin; Beall; cabin pressure; layer heights and temperatures; Teisserenc de Bort, Farman, Molina and Rowland, Solomon, Montreal; the space station; Thumba; McDowell; Baliukin; Venus, Mars and Mangalyaan; a cubic metre of air about 1.2 kg. The pressures and boiling points given for Ooty, Leh and Everest agree with the standard pressure formula.",
+    "Tolkappiyam Porulathikaram (the world as a blend of five), Empedocles and the water vessel, and the Prashna Upanishad's third question: needs a reader of the text. One search brought no source. The unit paraphrases them without verse numbers.",
+    "Birk and Lawson 1999: their paper confirms that the flame dies before the oxygen is used up and that the water rises because heated air escapes. The exact share of oxygen left was not found, so the figure was taken out."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: Torricelli's 1644 letter, Pascal and Perier 1648, Papin 1679, the Vaisheshika Sutra on air, Chandogya 4.3, Anaximenes and Taittiriya 2.1 confirmed (1 item in full, 2 in part), 1 corrected (Guericke's horse demonstration is dated 1654 or 1657 by different sources, so the text says the 1650s), 1 softened (the candle figure), 10 items left, most of them not re-searched."
+  }
+ ]
+}

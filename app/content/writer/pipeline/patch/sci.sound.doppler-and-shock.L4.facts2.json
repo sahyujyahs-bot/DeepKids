@@ -1,0 +1,20 @@
+{
+ "unit": "sci.sound.doppler-and-shock.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "A common ambulance siren sweeps up and down over a wide band, usually somewhere between about 500 and 2,000 hertz, again and again."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 12 confirmed, 0 corrected, 1 softened, 0 left."
+  }
+ ]
+}

@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That bodies build, work and mend with food at every age is measured and agreed.",
    "art": "Four figures in a row, a baby, a child, a grown-up and an older person, each with a small label: grow fast, grow and play, work and mend, mend.",
-   "context": "This card says what food does for a body, and how that job changes from a baby to an older person."
+   "context": "This card says what food does for a body, and how that job changes from a baby to an older person.",
+   "tier": "req"
   },
   {
    "concept": "A new baby's only food is milk",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "Three babies drinking milk: one at the breast, one from a small steel cup held by a man, and one from a bottle held by an older woman.",
-   "context": "This card explains why a new baby drinks only milk, and the different ways that milk is given."
+   "context": "This card explains why a new baby drinks only milk, and the different ways that milk is given.",
+   "tier": "req"
   },
   {
    "concept": "From about six months, soft food joins the milk",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "The age for first foods and the rule about honey are given by children's doctors in many countries. The debate about how first foods are best offered is given in the challenging views.",
    "art": "A grown-up mashing rice and dal on a steel plate with the back of a spoon, and a baby sitting up with a hand reaching out.",
-   "context": "This card says when and how a baby starts on soft food, and why honey waits until after the first birthday."
+   "context": "This card says when and how a baby starts on soft food, and why honey waits until after the first birthday.",
+   "tier": "req"
   },
   {
    "concept": "Teeth cut and grind food so that food can be swallowed",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "What teeth and spit do to food can be seen and measured, and is agreed.",
    "art": "Three open mouths side by side: a baby's with two small teeth, a six-year-old's with a gap in front, and a grown-up's full set, with the cutting teeth and grinding teeth labelled.",
-   "context": "This card explains what chewing does, and how many teeth a person has at different ages."
+   "context": "This card explains what chewing does, and how many teeth a person has at different ages.",
+   "tier": "req"
   },
   {
    "concept": "Cooking, grinding and mashing do part of the chewing before food reaches the mouth",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "That heat and grinding soften food is plain to see and measure. When humans first began to cook is argued, and that argument is given in the challenging views.",
    "art": "A raw carrot and a cooked carrot side by side, each with a small number of chew marks beside it, and above them a pot on a flame, a grinding stone and a mashing spoon.",
-   "context": "This card shows that fire, stone and hands do some of a mouth's work, which is why people without teeth can eat."
+   "context": "This card shows that fire, stone and hands do some of a mouth's work, which is why people without teeth can eat.",
+   "tier": "req"
   },
   {
    "concept": "A child needs building food, because a child is still being built",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "That growing bodies need building material is measured and agreed. The foods that supply it differ from family to family, and later cards show this.",
    "art": "A see-through drawing of a child's jaw showing a big tooth forming under a wobbly milk tooth, with small pictures of dal, curd, egg, ragi and greens around it.",
-   "context": "This card says why a growing child needs building food and energy food, and that many different plates can give both."
+   "context": "This card says why a growing child needs building food and energy food, and that many different plates can give both.",
+   "tier": "opt"
   },
   {
    "concept": "Many older people need softer and wetter food, and the reason is the mouth and throat, not the birthday",
@@ -140,7 +146,11 @@
     }
    ],
    "art": "An older woman eating curd rice with dal from a steel plate, a tumbler of buttermilk beside her, and next to her an older man happily biting a murukku.",
-   "context": "This card explains why soft food suits many older people, and why age alone does not settle it."
+   "context": "This card explains why soft food suits many older people, and why age alone does not settle it.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Two pipes share one throat, so food can go the wrong way",
@@ -163,7 +173,8 @@
     }
    ],
    "art": "A side view of a head and neck showing the food pipe and the windpipe, with the small flap closed over the windpipe as a ball of food passes.",
-   "context": "This card explains why food sometimes goes the wrong way, and the eating habits that prevent choking."
+   "context": "This card explains why food sometimes goes the wrong way, and the eating habits that prevent choking.",
+   "tier": "rec"
   },
   {
    "concept": "Some foods are risky for babies and small children, and a grown-up feeds a baby",
@@ -178,7 +189,8 @@
    "perspectives": [],
    "one_view": "This is safety advice that children's doctors agree on, based on hospital records of which foods cause choking.",
    "art": "A whole grape beside a drinking straw of the same width, and next to them the same grape cut into four long pieces.",
-   "context": "This card names the foods that can block a small windpipe, shows how grown-ups make them safe, and says who feeds a baby."
+   "context": "This card names the foods that can block a small windpipe, shows how grown-ups make them safe, and says who feeds a baby.",
+   "tier": "rec"
   },
   {
    "concept": "Being fed is care, at every age",
@@ -206,7 +218,12 @@
     }
    ],
    "art": "A circle of small scenes: a crow feeding a chick, a man spoon-feeding a baby, a child feeding themselves, and a girl holding a spoon for an older person who is smiling.",
-   "context": "This card shows that being fed is part of every life, and how to help someone eat with respect."
+   "context": "This card shows that being fed is part of every life, and how to help someone eat with respect.",
+   "tier": "opt",
+   "quiz": [
+    7,
+    14
+   ]
   },
   {
    "concept": "Families feed each other in different ways, and bodies grow well on many kinds of plates",
@@ -233,7 +250,8 @@
     }
    ],
    "art": "Four different meals seen from above: a banana leaf with rice and sambar, a steel plate with roti and dal, a bowl of rice with fish curry, and ragi balls with greens.",
-   "context": "This card shows that families eat in many ways, and that a body can be well fed by many different plates."
+   "context": "This card shows that families eat in many ways, and that a body can be well fed by many different plates.",
+   "tier": "rec"
   },
   {
    "concept": "Each region of India has everyday foods of its own, because each grows different crops",
@@ -256,7 +274,8 @@
     }
    ],
    "art": "A simple map of India with a small picture on each region: rice in the south and east, wheat in the north, ragi, jowar and bajra in the dry middle and west, fish on the coasts and barley in Ladakh.",
-   "context": "This card explains why everyday food differs across India, and gives the word staple."
+   "context": "This card explains why everyday food differs across India, and gives the word staple.",
+   "tier": "rec"
   },
   {
    "concept": "The tongue and nose taste food differently at different ages",
@@ -279,7 +298,8 @@
     }
    ],
    "art": "A child making a face at a piece of bitter gourd while an older person beside them eats the same dish with a smile.",
-   "context": "This card explains why a baby, a child and an older person may not agree about how the same food tastes."
+   "context": "This card explains why a baby, a child and an older person may not agree about how the same food tastes.",
+   "tier": "opt"
   },
   {
    "concept": "One pot can feed every age, and a shared meal joins people",
@@ -303,7 +323,8 @@
     }
    ],
    "art": "One cooking pot in the middle with three bowls served from it: one mashed smooth for a baby, one plain for a child, and one with extra dal for an older person.",
-   "context": "This card shows how one cooking can feed every age, and what people gain by eating together."
+   "context": "This card shows how one cooking can feed every age, and what people gain by eating together.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -912,7 +933,8 @@
      ],
      "think": "Where does your eating begin: in your mouth, or earlier?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: one raw carrot and one cooked soft carrot, a plate with two katoris, tissues, a pencil and paper."
   }
  ],
  "activities": [
@@ -1005,7 +1027,8 @@
      ],
      "think": "What else could do the chewing for you, besides your teeth?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mash it for a toy baby\": ripe banana, plate and a spoon, doll or a soft toy as the pretend baby, tissue and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1091,7 +1114,8 @@
      "adult": false,
      "think": "Is a mouth with a gap any less good at enjoying food?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My mouth map: count and draw your teeth\": small mirror, paper, torch or a bright window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1163,7 +1187,8 @@
      "adult": false,
      "think": "Where does your eating really begin?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a large sheet of paper with a drawn food chain of sun, plant, farmer and lunch, crayons and a pencil."
   },
   {
    "id": "a4",
@@ -1259,7 +1284,8 @@
      "parent": "In a real choking emergency, a grown-up acts and calls 112. A child fetches a grown-up first.",
      "think": "Who do you call if a person cannot cough, speak or breathe?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a drinking straw, a small ball of atta dough, and a blunt table knife, set out in a row."
   },
   {
    "id": "a5",
@@ -1345,7 +1371,8 @@
      "adult": false,
      "think": "How does it feel to be helped well? How does it feel to be rushed?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a soft toy or a doll, a spoon, a small steel katori and a sheet of paper."
   }
  ],
  "projects": [
@@ -1455,7 +1482,8 @@
      ],
      "think": "Which grain have you never tried, and what would you like to taste?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper, a food packet with a label from the kitchen, crayons and a pencil."
   }
  ],
  "challenges": [
@@ -1568,7 +1596,8 @@
     "Roll a paper rim around a plate, so that food stays on it and can be scooped easily.",
     "Ask the person what flavours they enjoy, and make the soft food as tasty as the hard food they used to eat."
    ],
-   "your_turn": "Design your own meal and spoon for a person you think of. What did you change that helped most? Who decides what is the best meal?"
+   "your_turn": "Design your own meal and spoon for a person you think of. What did you change that helped most? Who decides what is the best meal?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A meal and a spoon for a person with few teeth and a weak grip\": spoon, cooled curd rice, cloth strip, damp kitchen cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1772,7 +1801,8 @@
    ],
    "a": 2,
    "why": "The person is in charge of the meal and the helper lends the hands. Being fed is care and nobody is made small by it.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -1784,7 +1814,8 @@
    ],
    "a": 1,
    "why": "Many older people feel thirst less sharply, so a drink kept in reach helps them to drink enough.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -1856,7 +1887,8 @@
    ],
    "a": 1,
    "why": "Everyone is fed at the start of life, and anyone may need help later. The person being fed keeps the right to choose.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 10
   }
  ],
  "worksheets": [

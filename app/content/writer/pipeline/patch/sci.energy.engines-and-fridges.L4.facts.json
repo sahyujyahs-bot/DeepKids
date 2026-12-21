@@ -1,0 +1,10 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People kept things cool long before compressors. The simplest fridge in India is the clay pot, the matka or surahi. Water seeps through the fine pores of the clay and evaporates from the outside. Evaporation takes heat, so the water left inside grows cooler. In northern India, at least by the 1700s, ice was made in winter with no freezing weather. Workers set out hundreds of shallow clay pans of water on beds of straw under a clear night sky. Heat left the water upward into the cold sky, and by dawn there was a skin of ice to collect. From 1833, ships also brought ice cut from frozen ponds in North America. The Ice House in Chennai, built about 1842, stored it. That building is now Vivekanandar Illam."
+  }
+ ]
+}

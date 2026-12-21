@@ -32,43 +32,43 @@
    "term": "Dimension",
    "meaning": "A number that tells how fast a shape's size grows when you make the shape twice as big in every direction. A line has dimension 1, a flat page has dimension 2 and a solid block has dimension 3. A rough edge can have a dimension in between.",
    "example": "A straight string has dimension 1. A crumpled ball of foil is somewhere between 2 and 3.",
-   "art": "A line, a flat square and a cube, labelled 1, 2 and 3, with a crumpled ball of foil beside them."
+   "art": "Three shapes in a row labelled 1, 2 and 3: a straight line, a flat square and a solid cube. Beside them a crumpled ball of foil with a question arrow showing it lies between 2 and 3. Label: dimension."
   },
   {
    "term": "Roughness number",
    "meaning": "Another name used in this lesson for the dimension of a rough edge, such as a coast. A straight line has roughness number 1 and a very crinkly coast has a roughness number above 1, but always less than 2.",
    "example": "The west coast of Britain has a roughness number of about 1.25.",
-   "art": "A scale from 1 to 2 with a straight line at the left end, a gentle coast in the middle and a very crinkly coast near the right end."
+   "art": "A horizontal scale from 1 to 2. At the left end a straight line, in the middle a gently curving coast, near the right end a very crinkly coast. Each is drawn in blue with its place marked on the scale. Label: roughness number."
   },
   {
    "term": "Box counting",
    "meaning": "A way to measure roughness. You cover a drawing with boxes, count the boxes that touch the line, and then repeat with smaller boxes.",
    "example": "A straight line touches 5 boxes of 4 centimetres and 10 boxes of 2 centimetres. The count doubles when the boxes halve.",
-   "art": "A coast drawn on a grid with the squares it passes through shaded."
+   "art": "A coast drawn as a wiggly line on a square grid, with every grid square that the line passes through shaded orange. A close-up of a smaller grid with twice as many squares shaded. Label: box counting."
   },
   {
    "term": "Iteration",
    "meaning": "Doing the same step again and again, each time on the result of the last. Making a fractal is often iteration of one rule.",
    "example": "Folding a paper strip in half, then in half again, then again, is iteration of one fold.",
-   "art": "A paper strip folded in half three times, with the folds shown one after another."
+   "art": "A long paper strip and three more strips below it, each folded in half once more. The folds are shown one after another from the flat strip to the three-fold stack, with crease lines and arrows. Label: iteration."
   },
   {
    "term": "Koch curve",
    "meaning": "A line made by one rule repeated: take every straight piece, cut out its middle third and replace it with two sides of a tent. The line gets longer each time and never stops growing.",
    "example": "A 27 centimetre line becomes 36 centimetres after one round and 48 after two.",
-   "art": "A straight line, then the same line with a tent in the middle third, then with smaller tents on each piece."
+   "art": "Three lines stacked: a straight line, then the same line with a tent in the middle third, then smaller tents on each piece. Each line is drawn in blue with the middle third marked. Labels: step 0, step 1, step 2."
   },
   {
    "term": "Ratio",
    "meaning": "How many times bigger one thing is than another, found by dividing. If one coil is 36 millimetres and the next is 24, the ratio is 36 divided by 24, which is 1.5.",
    "example": "A shell whose coils each get 1.5 times wider has a ratio of 1.5 between neighbouring coils.",
-   "art": "Two bars of different lengths with the longer one labelled 1.5 times the shorter."
+   "art": "Two horizontal bars of different lengths, one above the other. The longer bar has a label showing it is 1.5 times the shorter one. A small bracket shows the division. Colour them differently. Label: ratio 1.5."
   },
   {
    "term": "Archimedean spiral",
    "meaning": "A spiral whose coils are the same distance apart all the way out. It grows by adding the same amount each turn.",
    "example": "A coiled rope, a mosquito coil and a murukku are close to Archimedean spirals.",
-   "art": "A coil of rope seen from above with equal gaps between turns marked by small arrows."
+   "art": "A coil of rope seen from above, spiralling out from the centre, with equal gaps between each turn. Small arrows across the gaps show they are all the same width. A mosquito coil sits beside it. Label: equal gaps."
   },
   {
    "term": "Logarithmic spiral",
@@ -86,25 +86,25 @@
    "term": "Phyllotaxis",
    "meaning": "The way leaves, seeds or petals are arranged round a stem or a seed head. The word comes from Greek words for leaf and arrangement.",
    "example": "A stem with leaves that each turn two fifths of a circle round the stem has a phyllotaxis of 2 over 5.",
-   "art": "A plant stem seen from above with numbered leaves spiralling out from the centre."
+   "art": "A plant stem seen from above, a dot at the centre, with numbered leaves 1 to 8 spiralling out around it, each leaf placed a little further round than the last. A thin spiral line joins them. Label: phyllotaxis."
   },
   {
    "term": "Golden angle",
    "meaning": "A turn of about 137.5 degrees, a little more than a third of a full circle. Many plants place each new leaf or seed about this far round from the last.",
    "example": "Turning two fifths of a circle gives 144 degrees. Turning three eighths gives 135 degrees. Both are close to the golden angle.",
-   "art": "A circle with a pointer turned 137.5 degrees from a vertical line, with the angle marked."
+   "art": "A circle with a vertical line from the centre and a pointer turned 137.5 degrees from it, with the angle marked by a curved arc. A small remaining wedge shows the rest of the circle. Label: 137.5 degrees."
   },
   {
    "term": "Random walk",
    "meaning": "A path made of steps whose directions are chosen by chance, for example by rolling a die. A random walker has no goal and does not plan a route.",
    "example": "A dust speck jiggled by air moves in a random walk.",
-   "art": "A zig-zag path across a grid, with an arrow at each step pointing in a different direction."
+   "art": "A zig-zag path across a square grid, starting at a dot and stepping from square to square with an arrow at each step pointing in a different direction. A die sits beside the grid. Label: random walk."
   },
   {
    "term": "Cluster",
    "meaning": "A group of things stuck together. In a growth game, a cluster is the set of squares or particles that have joined the seed.",
    "example": "The branching shape that builds up when walkers stick to a seed is a cluster.",
-   "art": "A seed square in the middle of a grid with a branching cluster of shaded squares growing out."
+   "art": "A square grid with one dark seed square in the middle and a branching cluster of shaded squares growing out from it like a coral. A few lone walker dots sit around the edge with small arrows. Label: cluster."
   },
   {
    "term": "Cyclone",
@@ -116,7 +116,7 @@
    "term": "Coriolis effect",
    "meaning": "The way the spin of the Earth bends the path of air and water that moves over long distances. It turns moving air to the right in the northern half of the Earth and to the left in the southern half.",
    "example": "The Coriolis effect makes air rushing into a low-pressure area spiral round it.",
-   "art": "Arrows of air curving to the right as they rush towards a low-pressure centre in the northern half of the Earth."
+   "art": "The Earth drawn as a globe, northern half in front, with a low-pressure centre marked L. Arrows of air curve to the right as they rush in towards the L, forming a spiral. Labels: low pressure, Coriolis effect."
   },
   {
    "term": "Turing pattern",
@@ -128,13 +128,13 @@
    "term": "Dragon curve",
    "meaning": "A curve made by folding a paper strip in half again and again in the same direction and opening each fold to a right angle.",
    "example": "A strip folded four times opens into a curve with 15 corners.",
-   "art": "A paper strip folded in half four times and then opened into a zig-zag curve."
+   "art": "A paper strip folded in half four times shown in a row of four steps, then opened out at the right into a zig-zag dragon curve with right-angled corners. Arrows join the steps. Label: dragon curve."
   },
   {
    "term": "Self-similar on average",
    "meaning": "Looking like itself at different sizes only roughly, not exactly. Real coasts, mountains and clouds are self-similar on average, while a computer fractal can be exactly self-similar.",
    "example": "A mountain range looks equally rough up close and from far, but no small part is an exact copy of a large part.",
-   "art": "A mountain ridge in three zoom levels, each equally jagged but all different."
+   "art": "A mountain ridge drawn three times at three zoom levels stacked, each equally jagged but all slightly different. Magnifier circles link each to the next. Label: self-similar on average."
   }
  ],
  "explanations": [
@@ -150,7 +150,8 @@
     "An idli twice as wide as another, and the same shape, takes 8 times as much batter."
    ],
    "perspectives": [],
-   "art": "A line, a square and a cube each drawn twice, small and double size, with 2, 4 and 8 written beside them."
+   "art": "A line, a square and a cube each drawn twice, small and double size, with 2, 4 and 8 written beside them.",
+   "tier": "req"
   },
   {
    "concept": "Giving a rough edge a number: box counting",
@@ -164,7 +165,8 @@
     "The west coast of Britain: a roughness number of about 1.25."
    ],
    "perspectives": [],
-   "art": "Three grids with a straight line, a coast and a filled square, and the count of shaded boxes growing as the boxes shrink."
+   "art": "Three grids with a straight line, a coast and a filled square, and the count of shaded boxes growing as the boxes shrink.",
+   "tier": "req"
   },
   {
    "concept": "A line that gets longer for ever in a small space: the Koch curve",
@@ -177,7 +179,8 @@
     "A coast: it has the same kind of bends inside bends, but they stop at some small size."
    ],
    "perspectives": [],
-   "art": "A Koch curve in three rounds, with the lengths 27, 36 and 48 written under each."
+   "art": "A Koch curve in three rounds, with the lengths 27, 36 and 48 written under each.",
+   "tier": "req"
   },
   {
    "concept": "One rule repeated: how a few instructions make a fern",
@@ -190,7 +193,8 @@
     "Folding a paper strip again and again: the dragon curve."
    ],
    "perspectives": [],
-   "art": "A triangle with dots placed by dice, with holes appearing in the middle, next to a computer-drawn fern."
+   "art": "A triangle with dots placed by dice, with holes appearing in the middle, next to a computer-drawn fern.",
+   "tier": "req"
   },
   {
    "concept": "Why branches get thinner by a rule",
@@ -211,7 +215,8 @@
      "explanation": "In 2011 the scientist Christophe Eloy showed that Leonardo's rule fits a tree whose branches, big and small, are about equally likely to snap in the wind. So a tree built this way is equally safe against wind at every size. Both explanations may be partly right."
     }
    ],
-   "art": "A tree split into branches with their widths marked, next to a blood vessel splitting into two thinner vessels."
+   "art": "A tree split into branches with their widths marked, next to a blood vessel splitting into two thinner vessels.",
+   "tier": "rec"
   },
   {
    "concept": "Real fractals are rough copies, over a limited range of sizes",
@@ -224,7 +229,8 @@
     "A drawn coast: three levels of detail, so a rough number."
    ],
    "perspectives": [],
-   "art": "A mountain ridge drawn at three zoom levels, with the same roughness at each."
+   "art": "A mountain ridge drawn at three zoom levels, with the same roughness at each.",
+   "tier": "opt"
   },
   {
    "concept": "Spirals that keep their shape: shells",
@@ -238,7 +244,8 @@
     "The nautilus: a chambered shell whose spiral is close to logarithmic."
    ],
    "perspectives": [],
-   "art": "A coiled rope with equal gaps beside a snail shell cut in half with gaps growing outward."
+   "art": "A coiled rope with equal gaps beside a snail shell cut in half with gaps growing outward.",
+   "tier": "rec"
   },
   {
    "concept": "How plants turn their leaves: fractions and the golden angle",
@@ -252,7 +259,8 @@
     "Three eighths, 135 degrees: eight rows."
    ],
    "perspectives": [],
-   "art": "A plant stem seen from above, with leaf 0 to leaf 8 numbered along a spiral, and a circle marked with turns of 144 and 135 degrees."
+   "art": "A plant stem seen from above, with leaf 0 to leaf 8 numbered along a spiral, and a circle marked with turns of 144 and 135 degrees.",
+   "tier": "rec"
   },
   {
    "concept": "Spirals in storms and galaxies",
@@ -264,7 +272,8 @@
     "A galaxy: probably waves of squeezing in the stars and gas."
    ],
    "perspectives": [],
-   "art": "A shell, a satellite picture of a cyclone and a galaxy, side by side, each with a one-line cause beneath."
+   "art": "A shell, a satellite picture of a cyclone and a galaxy, side by side, each with a one-line cause beneath.",
+   "tier": "rec"
   },
   {
    "concept": "Spots and stripes from chemicals that spread",
@@ -285,7 +294,8 @@
      "explanation": "A model that makes the right picture is not proof that the animal uses the same process. Many animal patterns may come from other mixes of signals, and the chemicals have only been found in a few cases."
     }
    ],
-   "art": "A fish with stripes beside two small maps showing one chemical spreading slowly and another spreading fast."
+   "art": "A fish with stripes beside two small maps showing one chemical spreading slowly and another spreading fast.",
+   "tier": "opt"
   },
   {
    "concept": "Branching clusters from random walkers",
@@ -298,7 +308,8 @@
     "The branches of lightning."
    ],
    "perspectives": [],
-   "art": "A grid with a seed in the middle and walkers drawn as dotted paths, with a branched cluster in the centre."
+   "art": "A grid with a seed in the middle and walkers drawn as dotted paths, with a branched cluster in the centre.",
+   "tier": "opt"
   },
   {
    "concept": "Fractals made by people: antennas, art and villages",
@@ -311,7 +322,8 @@
     "Village layouts with rings of houses of different sizes."
    ],
    "perspectives": [],
-   "art": "A small square antenna with a long folded wire in a repeating pattern, a kolam with loops inside loops and a ring-shaped village from above."
+   "art": "A small square antenna with a long folded wire in a repeating pattern, a kolam with loops inside loops and a ring-shaped village from above.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -461,7 +473,7 @@
    "A shell stall near the Pamban bridge at Rameswaram, with rows of pink conches, cowries and long pointed shells, and a girl and her uncle sitting behind it.",
    "A woman with a canvas bag holding up a long pointed shell with a broken tip, while a girl looks on.",
    "A coil of rope on the ground beside a ruler, and a girl measuring the widths of three whorls on a pointed shell.",
-   "A notebook page with five coils of increasing width drawn in a spiral, beside a tiny real shell in a plastic box."
+   "A notebook page with five coils drawn in a spiral, each wider than the last, with width notes in the margin. Beside it a tiny real pointed shell in a small clear plastic box on a table."
   ]
  },
  "roots": {
@@ -850,7 +862,8 @@
      },
      "context": "In this step, you say what you found and why the coast grew in between a line and a page."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Rough Is Your Coast? Count the boxes it touches\": 2 sheets of 1 centimetre squared paper, sharp pencil and an eraser, 30 centimetre ruler, 2 coloured pencils or pens, pencil and scrap paper, lookup table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1027,7 +1040,8 @@
      },
      "context": "In this step, you say what you found and why the turn matters to the plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Staircase: how far does each leaf turn round the stem?\": potted plant, second plant or stem, 12 small paper tags or sticky notes, length of thread, pencil and a notebook, calculator or scrap paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1185,7 +1199,8 @@
      "parent": "The curve never leaves the page, because the tents stay small. Yet the length grows by one third each round, without end. This is why the curve is a fractal.",
      "context": "In this step, you think about the curve going on for ever."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Grow a Koch Curve: a 27 centimetre line that keeps getting longer\": sheet of plain A4 paper, ruler and a sharp pencil, compass from the geometry box, eraser, coloured pencil or pen, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1335,7 +1350,8 @@
      ],
      "context": "In this step, you say how the shell and the rope differ."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Equal Gaps or Growing Gaps? A rope coil against a shell\": coil of thick rope or jute string that you lay flat in a spiral on the floor, empty shell of a garden snail, school ruler with millimetres, pencil and a notebook, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1486,7 +1502,8 @@
      "parent": "The curve after many folds is called the dragon curve. It was first worked out by three physicists, John Heighway, Bruce Banks and William Harter, in 1966, and it was made famous by the writer Martin Gardner in 1967. Each part looks like a smaller dragon, so it is a fractal. If you folded for ever, the dragon curve would cover a patch of the page without crossing itself.",
      "context": "In this step, you compare the shapes after different numbers of folds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold a Dragon: a fractal from a paper strip\": 4 thin strips of paper, clear tape, ruler, pencil, coloured pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1624,7 +1641,8 @@
      ],
      "context": "In this step, you say what surprised you and think of another example."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chaos Game: a pattern from dots chosen by a die\": sheet of plain A4 paper, ruler with millimetres, sharp pencil, die, coloured pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1743,7 +1761,8 @@
      "wait": "Next day",
      "context": "This is day 3 of the Sierpinski wall hanging. You build the big triangle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Sierpinski Wall Hanging: 27 triangles in three days\": coloured paper or thin card, ruler and a pencil, scissors, glue stick, backing sheet of card about 40 centimetres across, card triangle template with sides of 4 centimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1856,7 +1875,8 @@
      "parent": "The H-tree uses 36 squares of pipe, which is 36 times 15 centimetres, which is 540 centimetres. Every pot is 6 squares away. A star has pots at different distances and, along the grid lines, uses 64 squares of pipe, almost twice as much. If a child finds a network with less pipe and equal distances, check it carefully and celebrate.",
      "context": "In this step, you add up the pipe and compare the designs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water for Every Pot: one pipe to sixteen plants\": squared paper, pencil and a ruler, coloured pencil, eraser, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

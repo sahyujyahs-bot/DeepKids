@@ -1,0 +1,30 @@
+{
+ "unit": "sci.energy.heat.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Two roof halves each pass 100 units an hour. A cover cuts one to a fifth. How many units pass now?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.say",
+   "value": "Three bowls, three temperatures. Predict what you will feel. One hand has been in the cold bowl and the other in the warm bowl. Then both go in the middle bowl. Why do you think so?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.parent",
+   "value": "Steel is a conductor and wood and cloth are insulators. Steel takes heat out of your hand quickly. It also passes heat into the ice cube quickly. The whole plate is at room temperature, so it keeps supplying heat to the spot under the cube. On wood and cloth the heat arrives slowly, so the spot under the cube cools down. The test does not show how the steel does it, and it does not give a number. Repeating with swapped places checks that the result belongs to the material, not to the spot on the table."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "He pictured the loose electrons in a metal as a gas of tiny particles, flowing among the atoms. They carried both electric charge and heat. Quantum physics later corrected his picture, but its main idea survived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Physicists use the word heat for energy passing from a hotter thing to a colder one. Energy is a quantity we can calculate, and it is never lost. Science has no final definition of what it is."
+  }
+ ]
+}

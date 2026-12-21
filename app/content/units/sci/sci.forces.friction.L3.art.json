@@ -54,6 +54,10 @@
  "maths": "media/img/sci.forces.friction.L3/maths.webp",
  "open": "media/img/sci.forces.friction.L3/open.webp",
  "quiz": "media/img/sci.forces.friction.L3/quiz.webp",
+ "roots.0": {
+  "src": "media/img/sci.forces.friction.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.forces.friction.L3/setup.a1.0.webp",
   "drawn": true

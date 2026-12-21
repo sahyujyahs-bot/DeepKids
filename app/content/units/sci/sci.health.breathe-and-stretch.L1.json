@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That air goes in and out of the lungs is seen and measured in every breathing person. What breath means to people comes in later cards.",
    "art": "A side view of a child with the nose, the throat tube and two lungs drawn in soft colour, and arrows for air going in and out.",
-   "context": "This card says what a breath is, so every later card can use the word."
+   "context": "This card says what a breath is, so every later card can use the word.",
+   "tier": "req"
   },
   {
    "concept": "You take about 20 breaths every minute, which adds up to over 20,000 every day",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "These are counts that anyone can repeat with a clock, so there is only one honest view of them.",
    "art": "A row of four beings, a mouse, a baby, a child and an elephant, each with a number of breaths per minute above the head.",
-   "context": "This card puts a number on breathing, and shows that small bodies breathe faster than big ones."
+   "context": "This card puts a number on breathing, and shows that small bodies breathe faster than big ones.",
+   "tier": "opt"
   },
   {
    "concept": "Your body breathes by itself, and you can also breathe on purpose",
@@ -76,7 +78,8 @@
     }
    ],
    "art": "A sleeping child with a small glowing dot low in the brain and a wavy line of breath, beside the same child awake and puffing the cheeks.",
-   "context": "This card shows that breathing is both something your body does and something you do."
+   "context": "This card shows that breathing is both something your body does and something you do.",
+   "tier": "req"
   },
   {
    "concept": "A flat muscle under your lungs does most of the work of breathing",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "The diaphragm and its movement can be seen on scans of a breathing person, so there is one agreed view.",
    "art": "A cut-away drawing of a chest showing the lungs and the bowl-shaped diaphragm below them, in two positions, up and down.",
-   "context": "This card explains why the tummy rises when you breathe in."
+   "context": "This card explains why the tummy rises when you breathe in.",
+   "tier": "req"
   },
   {
    "concept": "Your nose warms, wets and cleans the air before it reaches your lungs",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "What the nose does to air has been measured, and doctors agree on it.",
    "art": "A zoom-in on the inside of a nose with small hairs catching dust specks, and blue cold air turning orange as it passes.",
-   "context": "This card says why slow breathing is usually done through the nose."
+   "context": "This card says why slow breathing is usually done through the nose.",
+   "tier": "opt"
   },
   {
    "concept": "Your heart beats a little faster as you breathe in, and a little slower as you breathe out",
@@ -121,7 +126,11 @@
    "perspectives": [],
    "one_view": "The link between breath and heartbeat is measured every day in hospitals. Why it helps the body is still studied, and the next card takes that up.",
    "art": "A wavy line for breath with heart shapes along it, close together on the rising part and spread apart on the falling part.",
-   "context": "This card shows that breath and heartbeat are joined, which is the first clue to why slow breathing feels different."
+   "context": "This card shows that breath and heartbeat are joined, which is the first clue to why slow breathing feels different.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Slow breathing often makes people feel calmer, and scientists are still working out why",
@@ -155,7 +164,8 @@
     }
    ],
    "art": "A child blowing gently over a spoon of steaming kanji, with a small heart and a small brain joined by a dotted line.",
-   "context": "This card gives the main ideas about why slow breathing calms many people, and says plainly that the question is open."
+   "context": "This card gives the main ideas about why slow breathing calms many people, and says plainly that the question is open.",
+   "tier": "rec"
   },
   {
    "concept": "A stretch gently pulls a muscle longer for a little while",
@@ -170,7 +180,8 @@
    "perspectives": [],
    "one_view": "That a stretch lengthens a muscle for the moment can be seen and measured. What changes after weeks of stretching is debated, and has its own card.",
    "art": "An arm drawn twice, bent with a short fat muscle and stretched overhead with a long thin muscle.",
-   "context": "This card says what a stretch is and what a muscle does."
+   "context": "This card says what a stretch is and what a muscle does.",
+   "tier": "req"
   },
   {
    "concept": "Sensors inside your muscles tell you where your body is, even with your eyes shut",
@@ -193,7 +204,8 @@
     }
    ],
    "art": "A child with eyes closed touching the nose, with small glowing dots along the arm muscles and thin lines going up to the brain.",
-   "context": "This card explains how you can feel a stretch, and adds body position to the senses a child already knows."
+   "context": "This card explains how you can feel a stretch, and adds body position to the senses a child already knows.",
+   "tier": "opt"
   },
   {
    "concept": "A good stretch feels like a gentle pull, and pain means stop",
@@ -216,7 +228,8 @@
     }
    ],
    "art": "Two drawings of a child reaching for the toes, one with a calm face and a green tick near the back of the legs, one with a wince and a red mark.",
-   "context": "This card says how to stretch without getting hurt."
+   "context": "This card says how to stretch without getting hurt.",
+   "tier": "req"
   },
   {
    "concept": "If you stretch every day you can reach further, and scientists argue about why",
@@ -242,7 +255,11 @@
     }
    ],
    "art": "A child sitting with legs straight reaching along a ruler on two different days, with a question mark over the back of the leg.",
-   "context": "This card takes a thing everyone believes, that stretching lengthens muscles, and shows what scientists found when they measured."
+   "context": "This card takes a thing everyone believes, that stretching lengthens muscles, and shows what scientists found when they measured.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Dogs, cats and many other animals stretch after resting, and nobody taught them",
@@ -265,7 +282,8 @@
     }
    ],
    "art": "A street dog, a cat, a hen and a child, each in a waking stretch, side by side in morning light.",
-   "context": "This card shows that stretching is something bodies know before anyone teaches it."
+   "context": "This card shows that stretching is something bodies know before anyone teaches it.",
+   "tier": "opt"
   },
   {
    "concept": "Why do we yawn? Nobody is sure",
@@ -292,7 +310,8 @@
     }
    ],
    "art": "A child, a dog and a fish all yawning in a row, with a thought bubble holding a question mark.",
-   "context": "This card shows a common belief about yawning that failed a test, and the ideas that scientists now compare."
+   "context": "This card shows a common belief about yawning that failed a test, and the ideas that scientists now compare.",
+   "tier": "opt"
   },
   {
    "concept": "Yoga began in India, and its poses are named after trees, animals and mountains",
@@ -319,7 +338,11 @@
     }
    ],
    "art": "Four children in tree, cobra, cat and mountain poses, each beside a small drawing of the tree, cobra, cat and mountain.",
-   "context": "This card introduces yoga, names four poses a child can try, and shows that historians debate how old the poses are."
+   "context": "This card introduces yoga, names four poses a child can try, and shows that historians debate how old the poses are.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Kabaddi is a game played on one breath, and India has many games that stretch and bend the body",
@@ -336,7 +359,11 @@
    "perspectives": [],
    "one_view": "These are games and practices as people play them today. Their rules differ from place to place, and that is variety, not disagreement about facts.",
    "art": "A sandy kabaddi ground with a raider mid-chant, a speech ribbon of 'kabaddi kabaddi kabaddi' trailing behind like a streamer.",
-   "context": "This card shows breath and stretching inside the games children already play."
+   "context": "This card shows breath and stretching inside the games children already play.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Your body needs both moving and resting, and rest is not the same as doing nothing",
@@ -359,7 +386,8 @@
     }
    ],
    "art": "A see-saw with a running child on one side and a child lying in rest on the other, balanced level.",
-   "context": "This card says why a day needs both lively play and quiet, and where breathing and stretching fit."
+   "context": "This card says why a day needs both lively play and quiet, and where breathing and stretching fit.",
+   "tier": "rec"
   },
   {
    "concept": "The air you breathe out is used by plants, and the air you breathe in was made by them",
@@ -382,7 +410,8 @@
     }
    ],
    "art": "A child and a neem tree facing each other, with a blue arrow of oxygen from leaf to nose and a grey arrow of carbon dioxide from mouth to leaf.",
-   "context": "This card follows the breath outside the body and shows that breathing joins you to plants and the sea."
+   "context": "This card follows the breath outside the body and shows that breathing joins you to plants and the sea.",
+   "tier": "opt"
   },
   {
    "concept": "Some animals hold their breath for hours, and some never breathe with lungs at all",
@@ -397,7 +426,8 @@
    "perspectives": [],
    "one_view": "These are measured facts about different bodies. They are here to show that your way of breathing is one way among many.",
    "art": "A whale, a turtle, an ant, a frog and a goose, each with a small label showing how that animal takes in air.",
-   "context": "This card compares your breath with the breathing of other animals, so that human breathing is not taken as the only kind."
+   "context": "This card compares your breath with the breathing of other animals, so that human breathing is not taken as the only kind.",
+   "tier": "opt"
   },
   {
    "concept": "Prana: the old Indian idea that breath carries life",
@@ -423,7 +453,8 @@
     }
    ],
    "art": "An old palm-leaf manuscript beside a child breathing out on a cold morning, the breath showing as a small cloud.",
-   "context": "This card gives the ancient Indian view of breath as life, what science says about it, and what neither can yet answer."
+   "context": "This card gives the ancient Indian view of breath as life, what science says about it, and what neither can yet answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -976,11 +1007,19 @@
      "items": [
       {
        "f": "Your heart beating",
-       "b": "My body does it by itself. I cannot tell my heart to stop for a moment."
+       "b": "My body does it by itself. I cannot tell my heart to stop for a moment.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Digesting your dinner",
-       "b": "My body does it by itself, inside, and I am not choosing it."
+       "b": "My body does it by itself, inside, and I am not choosing it.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hiccup",
@@ -1000,19 +1039,35 @@
       },
       {
        "f": "Kicking a ball",
-       "b": "I choose it, on purpose."
+       "b": "I choose it, on purpose.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Singing a song",
-       "b": "I choose it, on purpose."
+       "b": "I choose it, on purpose.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Breathing",
-       "b": "Both. My body breathes while I sleep, and I can also slow it, speed it or hold it for a short time."
+       "b": "Both. My body breathes while I sleep, and I can also slow it, speed it or hold it for a short time.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blinking",
-       "b": "Both. My eyes blink by themselves, and I can blink on purpose."
+       "b": "Both. My eyes blink by themselves, and I can blink on purpose.",
+       "img": {
+        "src": "media/cards/breathe-and-stretch-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stretching after waking",
@@ -1363,7 +1418,8 @@
      "parent": "Most children gain 1 to 4 centimetres, and some gain nothing. Both are real results. A muscle needs far longer than ten minutes to grow. The change may come from warm muscles, from getting used to the pull, or from practice. Scientists argue about this. To check, on another day, rest for three minutes instead of stretching, and measure again. If the gap changes only after stretching, the stretch did it.",
      "think": "If you stretched every day for a month, what would you expect to happen? How would you find out?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a smooth floor with a wall, a rubber eraser, a 30 centimetre ruler, paper and a pencil, a yoga mat on the floor."
   },
   {
    "id": "e2",
@@ -1474,7 +1530,8 @@
      "parent": "The numbers might go up, stay the same or go down. All three are real. The test cannot tell slow breathing apart from practice and from how fast each chant went. A scientist would ask, what could we test next? One idea is to try on another day with a minute of sitting still instead of slow breathing, and compare.",
      "think": "Why might a raider breathe slowly before a raid? What would you test to find out?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a phone timer set for one breath, a sheet of paper and a pencil, drawn tally marks, and a drawn kabaddi line."
   }
  ],
  "activities": [
@@ -1567,7 +1624,8 @@
      "think": "What would the boat do on a sleeping baby's tummy?"
     }
    ],
-   "safety": "Breathe fast for only about five breaths, sitting or lying down. Stop and breathe normally if you feel dizzy."
+   "safety": "Breathe fast for only about five breaths, sitting or lying down. Stop and breathe normally if you feel dizzy.",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small paper boat resting on a rolled yoga mat, a drawn breath arrow above it."
   },
   {
    "id": "a2",
@@ -1676,7 +1734,8 @@
      "parent": "Some children feel calmer. Some do not. Both are true results, and slow breathing does not work the same way for everyone every time.",
      "think": "Which pose did you like best? What being would you like to be a pose of?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a yoga mat against a clear wall, with four drawn animal poses such as cobra, cat, cow and dog beside it."
   },
   {
    "id": "a3",
@@ -1759,7 +1818,8 @@
      "parent": "Nobody knows exactly what a stretch feels like to an animal. It is fair to say we do not know.",
      "think": "You stretch without planning to when you wake up. Is it you doing it, or your body?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch an Animal Stretch\": window, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1831,7 +1891,8 @@
      "parent": "A resting grown-up takes about 12 to 20 breaths a minute. Smaller bodies breathe faster. A new baby takes about 40 a minute, and an elephant at rest about 4 to 12. Counts are different each day, and a number a little over or under is normal.",
      "think": "Your breath does not stop all night. How many breaths do you take while you sleep?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a phone showing a one-minute timer, a sheet of paper with tally marks and a pencil."
   },
   {
    "id": "a5",
@@ -1906,7 +1967,8 @@
      "parent": "There is no right answer. Many people feel it is both. The breath goes on by itself, and we can step in.",
      "think": "Can you make your heartbeat stop for a moment, as you can with your breath?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a phone with a timer, a chair and a yoga mat, and a drawn small box with a brain icon and a lung icon to show who is in charge."
   }
  ],
  "projects": [
@@ -2028,7 +2090,8 @@
      "parent": "Whatever the result, it is real. A change after five days may be from the stretching, from being warm, from practice, or from the day. Nobody can tell which. Ask your child what they would test next.",
      "think": "What would happen if you did this for a whole month?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: five sheets of paper forming a small book, crayons, a rubber eraser and a 30 centimetre ruler, a clear wall behind."
   }
  ],
  "challenges": [
@@ -2141,7 +2204,8 @@
      ],
      "parent": "There are many good designs. Do not rank them. Ask your child to say why theirs works."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a clean plastic bottle cut in half, two balloons, a rubber band, a roll of tape and scissors, laid out beside a drawn model of lungs."
   },
   {
    "id": "c2",
@@ -2224,7 +2288,8 @@
      ],
      "parent": "There is more than one good answer. A young child may like colours more than numbers. A scientist may like numbers more."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a ruler and a long paper strip, a pencil, crayons, tape and an eraser, ready to build a reach measurer."
   }
  ],
  "worksheets": [
@@ -2696,7 +2761,8 @@
    ],
    "a": 0,
    "why": "Many people feel calmer after slow breathing, and the heartbeat slows a little. It does not work for everyone every time. Scientists still argue about why.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2768,7 +2834,8 @@
    ],
    "a": 2,
    "why": "If she stops chanting, it means she has taken a breath, and the raid is over.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2780,7 +2847,8 @@
    ],
    "a": 1,
    "why": "The cobra pose is Bhujangasana, and many poses are named after beings.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   },
   {
    "t": "mcq",

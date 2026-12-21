@@ -1,0 +1,3524 @@
+{
+ "id": "music",
+ "name": "Music",
+ "for": [
+  "Music"
+ ],
+ "match": [
+  "music",
+  "song",
+  "singing",
+  "instrument",
+  "tabla",
+  "drum",
+  "flute"
+ ],
+ "about": "Twelve sittings that take a child who loves music through everything inside it: how a voice and a string make sound, why notes are high or low, the ratios behind Sa and Pa, the names Sa Re Ga Ma and do re mi, how the ear hears and how to protect it, why instruments sound different, tempo and tala as maths, how the brain holds a song, who else sings, and the people who carried music in India and beyond. Each sitting has something real to try with things found at home, and adds pages to a book the child keeps, ending with a tune of their own written in a notation they invent.",
+ "sessions": [
+  {
+   "id": "buzz",
+   "n": 1,
+   "title": "The buzz in your throat",
+   "question": "When you sing, what is making the sound, and can you feel it with your fingers?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put two fingers gently on the front of your throat and hum 'mmm'. Something is buzzing under your fingers. Stop humming and the buzz stops. Now whisper 'aaa': the buzz is hardly there. Today you find out what is buzzing, and why every sound, from a koel's call to a pressure cooker's whistle, begins in the same way.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 38A22 22 0 1 0 54 38A22 22 0 1 0 10 38Z"
+       ],
+       [
+        "paper",
+        "M66 38A22 22 0 1 0 110 38A22 22 0 1 0 66 38Z"
+       ],
+       [
+        "cut",
+        "M32 54L22 24M32 54L42 24"
+       ],
+       [
+        "cut",
+        "M86.6 54V24M89.4 54V24"
+       ],
+       [
+        "thin",
+        "M80 30Q77 39 80 48M96 30Q99 39 96 48M75 32Q71 39 75 46M101 32Q105 39 101 46"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "your vocal folds, from above"
+       ],
+       [
+        32,
+        70,
+        "breathing: open"
+       ],
+       [
+        88,
+        70,
+        "singing: closed"
+       ]
+      ],
+      "caption": "Two views of the vocal folds in the throat, seen from above. On the left they are apart in a V shape for breathing. On the right they are together and buzzing for singing."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three buzzers: a throat, a ruler, a rubber band",
+     "need": "A rubber band, a ruler (a 30 centimetre plastic or steel one is best), a table, and your voice.",
+     "steps": [
+      {
+       "t": "Fingers on your throat again. Make five sounds, each for a few seconds: a hum 'mmm', a snake's 'sss', a bee's 'zzz', an open 'aaa', and a whispered 'aaa'. Your mouth has the same shape for 'sss' and 'zzz'. Count how many of the five buzz under your fingers."
+      },
+      {
+       "t": "Lay the ruler on the table with 20 centimetres sticking out over the edge. Press the part on the table down hard with one hand. Flick the free end with the other.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "soft",
+          "M4 42H64V72H4Z"
+         ],
+         [
+          "paper",
+          "M28 36H102V41H28Z"
+         ],
+         [
+          "thin",
+          "M64 38.5Q84 34 102 26M64 38.5Q84 43 102 51"
+         ],
+         [
+          "cut",
+          "M44 16L44 33M45.4 30.4L44 33L42.6 30.4"
+         ],
+         [
+          "red",
+          "M110 28L110 48M111.4 45.4L110 48L108.6 45.4"
+         ]
+        ],
+        "text": [
+         [
+          32,
+          60,
+          "table"
+         ],
+         [
+          44,
+          12,
+          "press here"
+         ],
+         [
+          96,
+          64,
+          "flick this end"
+         ]
+        ],
+        "caption": "A ruler lying on a table with most of its length sticking out over the edge. One hand presses the part on the table. The free end is flicked and swings up and down in a blur."
+       }
+      },
+      {
+       "t": "Look at the free end while it sounds. It is a blur, because it is moving up and down too fast for your eyes. Flick again, and touch the end lightly with a finger. What happens to the sound?"
+      },
+      {
+       "t": "Stretch the rubber band between the thumb and first finger of one hand and pluck it. Watch the blur. Touch it while it sounds."
+      },
+      {
+       "t": "Flick the ruler once more and count slowly, 'one thousand, two thousand…', until you can no longer hear it. While you count, watch the blur. Does it get narrower?"
+      }
+     ],
+     "record": [
+      {
+       "k": "buzzCount",
+       "label": "How many of the five sounds buzzed under your fingers",
+       "unit": "of 5"
+      },
+      {
+       "k": "rulerSecs",
+       "label": "How long the ruler's sound lasted",
+       "unit": "s"
+      }
+     ],
+     "safety": "Do not stretch a rubber band near anyone's face. A band that snaps can hurt an eye."
+    },
+    {
+     "type": "predict",
+     "q": "You touched the sounding ruler with one finger and the sound stopped at once. Why?",
+     "options": [
+      "Your finger soaked up the sound out of the air",
+      "Your finger stopped the ruler moving, and a thing that is still makes no sound",
+      "The ruler had run out of sound anyway"
+     ],
+     "answer": 1,
+     "why": "The sound was never a separate thing sitting in the ruler. The sound was the ruler's movement, passed on to the air. Stop the movement and there is nothing left to pass on. If you chose the first answer, you noticed something true as well: soft things like fingers, curtains and cushions are very good at stopping a shake."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Leave 'Waves across' alone. Slide 'Height' slowly from large to small, as if the ruler were fading.",
+     "see": "The picture is a string seen from the side as it shakes. 'Height' is how far it swings each way. A hard pluck makes a wide swing and a loud sound. As the swing shrinks, the sound gets quieter, but the number of waves does not change, so the note stays the same note. Your ruler did exactly this: its blur narrowed, its sound faded, and its note did not slide down."
+    },
+    {
+     "type": "know",
+     "title": "Every sound begins with something shaking",
+     "text": "A fast to-and-fro movement is called a vibration. The ruler's end vibrated. The rubber band vibrated. Each one pushed the air beside it, the air passed the push on, and the push reached your ear. No vibration, no sound.\n\nYour voice works the same way. Inside your throat, behind the bump you can feel at the front of your neck, is the voice box, or larynx. Across it lie two small folds of soft tissue, the vocal folds. When you breathe they are apart, and air slips through silently. To sing, you bring them together. Air from your lungs pushes up between them, they spring apart and fall back together, again and again, roughly 100 to 300 times every second when you talk, depending on the person and the note. That is the buzz you felt.\n\n'Sss' did not buzz because your vocal folds were apart: the hiss is air rushing past your teeth. For 'zzz' you kept the same mouth and switched the folds on. A whisper is made with the folds held slightly apart, so they do not buzz fully.\n\nFor a higher note, small muscles stretch the folds longer, thinner and tighter, and they open and close more times each second. You will test that idea on a rubber band in the next session.\n\nHere is what we know so far: the folds are not plucked like a string. The moving air itself keeps them opening and closing, and the mouth, nose and throat then shape the buzz into your own voice. Nobody could watch this happen until 1854, when Manuel García, a singing teacher, saw his own vocal folds at work with a small dentist's mirror and sunlight. Voice scientists are still working out the details with high-speed cameras.",
+     "unit": "sci.sound.sources-of-sound"
+    },
+    {
+     "type": "math",
+     "title": "Counting the shakes",
+     "text": "One full to-and-fro is one vibration. The number of vibrations in one second is called the frequency, and it is counted in hertz, written Hz. 20 Hz means 20 vibrations every second. To find how many vibrations happen in a longer time, multiply.\n\nYour ruler's sound lasted {rulerSecs} seconds. You will use that number below.",
+     "worked": [
+      {
+       "t": "The end of a long ruler goes up and down 20 times in one second. In 5 seconds:",
+       "eq": "20 × 5 = 100 vibrations"
+      },
+      {
+       "t": "Kayal's vocal folds open and close 250 times a second on her favourite note. She holds the note for 4 seconds.",
+       "eq": "250 × 4 = 1,000"
+      },
+      {
+       "t": "So in one held note, her vocal folds met a thousand times. No wonder a singer's throat needs rest and water."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Suppose your ruler shook 30 times each second. Using the number of seconds you measured, how many times did it shake in all?",
+       "a": "Multiply your seconds by 30. For 3 seconds that is 90 vibrations.",
+       "hint": "Vibrations each second × number of seconds."
+      },
+      {
+       "q": "A tanpura string shakes 130 times a second. How many times in 3 seconds? In half a second?",
+       "a": "130 × 3 = 390. In half a second, half of 130, which is 65.",
+       "hint": "Half a second means half as many."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Evelyn Glennie",
+     "when": "born 1965",
+     "where": "Aberdeenshire, Scotland",
+     "text": "Evelyn Glennie began to lose her hearing when she was about eight, and by twelve she was profoundly deaf. She wanted to play drums and other percussion. Her school percussion teacher, Ron Forbes, had her put her hands on the wall while he played the big kettle drums, and she found she could tell the notes apart by where in her hands and body she felt them.\n\nShe became one of the first musicians anywhere to make a full-time living as a solo percussionist, playing with orchestras around the world. She often plays barefoot, so that she can feel the stage floor shake through her feet. She says that she listens with her whole body.\n\nYou did the same thing today, with two fingers on your throat. You felt a sound.",
+     "credit": "Glennie is the famous name, but Deaf people have always made, danced to and enjoyed music by feeling it through floors, balloons, drums and their own bodies. Their knowledge that sound can be felt is far older than any laboratory study of it."
+    },
+    {
+     "type": "open",
+     "q": "Is hearing something only ears can do?",
+     "views": [
+      {
+       "who": "Evelyn Glennie",
+       "view": "Hearing is a special kind of touch. Low sounds are felt in the legs and chest, high ones on the face and scalp, and with practice the whole body listens."
+      },
+      {
+       "who": "Scientists who study the ear",
+       "view": "The inner ear is built to sort thousands of different pitches very finely. Skin feels vibration too, but mostly slow, low vibrations, and with far less detail. The two are related, and they are not equal."
+      },
+      {
+       "who": "Dean Shibata, a doctor in the United States, who reported brain scans of Deaf students in 2001",
+       "view": "When Deaf students felt vibrations in their hands, the part of the brain that usually handles sound became active. A brain may give the work of hearing to touch. This was a small study, and how far it goes is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your music book. Draw your three buzzers: throat, ruler and rubber band. Write which of the five sounds buzzed and how long the ruler sang. Then finish this sentence in your own words: 'Every sound begins with…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "pitch",
+   "n": 2,
+   "title": "High notes and low notes",
+   "question": "Why is one note high and another low, and how does a player change the note on a single string?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a veena, guitar or violin player's left hand. It runs up and down the strings, pressing here and there, and the notes climb and fall. Before playing, the same player turns the pegs and listens. One string, many notes. Last time you found that a sound is a vibration. Today you find out what makes a vibration high or low.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 24Q60 12 110 24Q60 36 10 24"
+       ],
+       [
+        "cut",
+        "M10 24H110"
+       ],
+       [
+        "dark",
+        "M8 24A2 2 0 1 0 12 24A2 2 0 1 0 8 24Z"
+       ],
+       [
+        "dark",
+        "M108 24A2 2 0 1 0 112 24A2 2 0 1 0 108 24Z"
+       ],
+       [
+        "thin",
+        "M10 58Q35 50 60 58Q35 66 10 58"
+       ],
+       [
+        "cut",
+        "M10 58H110"
+       ],
+       [
+        "dark",
+        "M8 58A2 2 0 1 0 12 58A2 2 0 1 0 8 58Z"
+       ],
+       [
+        "dark",
+        "M108 58A2 2 0 1 0 112 58A2 2 0 1 0 108 58Z"
+       ],
+       [
+        "fill",
+        "M56.5 55A3.5 3.5 0 1 0 63.5 55A3.5 3.5 0 1 0 56.5 55Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "whole string: low note"
+       ],
+       [
+        35,
+        74,
+        "short part: high note"
+       ],
+       [
+        84,
+        50,
+        "finger here"
+       ]
+      ],
+      "caption": "Two strings. The top one shakes along its whole length and gives a low note. The bottom one is pressed in the middle by a finger, so only half of it shakes, and it gives a higher note."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Long and short, loose and tight",
+     "need": "The ruler and the table from last time, a rubber band, and a steel tumbler or a small open box.",
+     "steps": [
+      {
+       "t": "Ruler first. Let 25 centimetres stick out over the table edge, press down hard, and flick. Listen to the note and watch how fast the blur moves."
+      },
+      {
+       "t": "Slide the ruler back so that 20 centimetres stick out, and flick. Then 15, then 10, then 5. Each time, is the note higher or lower than before? Is the shaking faster or slower?"
+      },
+      {
+       "t": "Now the rubber band. Stretch it around the tumbler from top to bottom, so that it crosses the open mouth like a single string. Pluck the part over the mouth."
+      },
+      {
+       "t": "Pinch the band at the side of the tumbler and pull it downwards, so that the part over the mouth gets tighter. Pluck again as you pull. Then let it go looser."
+      },
+      {
+       "t": "Press one finger on the band in the middle of the mouth, holding it against the rim, and pluck one half. Compare with the whole band."
+      }
+     ],
+     "record": [
+      {
+       "k": "rulerHigh",
+       "label": "Ruler length sticking out for the highest note",
+       "unit": "cm"
+      },
+      {
+       "k": "rulerLow",
+       "label": "Ruler length sticking out for the lowest note",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Keep the rubber band away from faces, as before."
+    },
+    {
+     "type": "predict",
+     "q": "A veena player presses a string down exactly halfway along its length and plucks it. What happens to the note?",
+     "options": [
+      "It gets lower",
+      "It gets higher",
+      "It stays the same note, only quieter"
+     ],
+     "answer": 1,
+     "why": "Only the part between her finger and the bridge can shake now. A shorter piece of string is lighter and swings to and fro more quickly, and quicker shaking is a higher note. If you said 'quieter', that was a fair thought: a shorter string does often sound a little softer, but the note itself has jumped up."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       2
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "This time leave 'Height' alone and slide 'Waves across' from 1 up to 10. Then set it to 2, then 4, then 8.",
+     "see": "More waves means the string is shaking more times each second, and that is a higher note. Fewer waves, a lower note. Last session, 'Height' changed only the loudness. So a sound has at least two separate things about it: how loud (the size of the shake) and how high (the speed of the shake). Any note can be played loudly or softly."
+    },
+    {
+     "type": "know",
+     "title": "Three ways to change a note",
+     "text": "How high or low a note sounds is called its pitch. Pitch follows frequency: more vibrations each second, higher pitch. A string player has three ways to change it.\n\nLength. A shorter string shakes faster. This is what fingers on a veena, sitar, guitar or violin do all day long: they shorten the shaking part of the string.\n\nTightness. A tighter string snaps back faster, so it shakes faster. This is what the pegs are for. Your own vocal folds use the same trick: small muscles stretch them tighter for a high note.\n\nWeight. A thick, heavy string moves more slowly than a thin one. Look at any veena or guitar: the strings for the low notes are thicker, and are often wound with wire to make them heavier.\n\nA flute has no string at all. There, the thing that shakes is the air inside the pipe, and opening a hole makes the shaking part of the air shorter. The rule is the same: shorter means higher.\n\nHere is what we know so far, said carefully. Your ruler also went higher as it got shorter, but a ruler is a stiff bar, and it follows a different rule from a string. Half the length of a string gives twice the frequency. Half the length of a ruler gives about four times the frequency, because it is the ruler's stiffness that pulls it back, where a string is pulled back by its tightness. Young human ears can hear from about 20 vibrations a second up to about 20,000. Many other animals hear well outside that range.\n\nIf you would like a proper instrument to test all this on, the Streams tab has a rubber-band string box to build.",
+     "unit": "sci.sound.volume-and-pitch"
+    },
+    {
+     "type": "math",
+     "title": "Half the string, twice the shakes",
+     "text": "For a string kept at the same tightness, the length multiplied by the frequency always gives the same number. So if you know one length and its frequency, you can work out any other.\n\nYour ruler's highest note came with {rulerHigh} cm sticking out, and its lowest with {rulerLow} cm.",
+     "worked": [
+      {
+       "t": "A string 60 cm long shakes 200 times a second.",
+       "eq": "60 × 200 = 12,000"
+      },
+      {
+       "t": "Press it at the middle. Now 30 cm shakes.",
+       "eq": "12,000 ÷ 30 = 400 Hz"
+      },
+      {
+       "t": "Half the length gave twice the frequency. Press it to leave 15 cm.",
+       "eq": "12,000 ÷ 15 = 800 Hz"
+      },
+      {
+       "t": "What about 40 cm?",
+       "eq": "12,000 ÷ 40 = 300 Hz"
+      },
+      {
+       "t": "Tightness works more slowly. To double the frequency by tightening alone, you need 4 times the pull, because 2 × 2 = 4. For 3 times the frequency you need 9 times the pull.",
+       "eq": "3 × 3 = 9"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The same 60 cm string is pressed to leave 20 cm. What is its frequency now?",
+       "a": "12,000 ÷ 20 = 600 Hz. A third of the length gives three times the frequency.",
+       "hint": "Length × frequency is always 12,000 for this string."
+      },
+      {
+       "q": "A string gives 150 Hz. How long must it be, compared with now, to give 300 Hz?",
+       "a": "Half as long. 300 is twice 150, and twice the frequency needs half the length.",
+       "hint": "Double one, halve the other."
+      },
+      {
+       "q": "Look at your two ruler lengths, for the highest note and the lowest. How many times as long was the long one?",
+       "a": "Divide the longer length by the shorter. 25 ÷ 5 = 5 times as long.",
+       "hint": "Bigger number ÷ smaller number."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The veena makers of Thanjavur; Vincenzo Galilei; Marin Mersenne",
+     "when": "Instrument makers: for many centuries. Galilei about 1520 to 1591; Mersenne 1588 to 1648",
+     "where": "Thanjavur in Tamil Nadu; Florence in Italy; Paris in France",
+     "text": "Long before anyone wrote a rule about strings, the people who made instruments knew the rules in their hands. In Thanjavur, families of craftspeople carve the veena from the wood of the jackfruit tree. The metal frets are set into a bed of dark wax, and the maker moves each one by ear, a hair's width at a time, until every note is right. That is the length rule, used with great precision.\n\nVincenzo Galilei was a lute player in Italy, and the father of the astronomer Galileo. In the 1580s he hung weights on strings and found the tightness rule you have just read: four times the pull for twice the frequency. Many scholars of his day had simply assumed that twice the pull would do, without testing.\n\nIn 1636 the French scholar Marin Mersenne published all three rules together. To count vibrations, which are far too fast to see, he used very long ropes and wires that swung slowly enough to count.",
+     "credit": "The rules are known as Mersenne's laws. The instrument makers of India, China, West Asia and Africa who had used them for centuries are not named in the textbooks, and the makers of the veenas, tanpuras and violins heard at concerts are seldom named on the stage even today."
+    },
+    {
+     "type": "open",
+     "q": "Are notes really 'high' and 'low'? Nothing about a fast vibration is higher up.",
+     "views": [
+      {
+       "who": "Sarah Dolscheid, Asifa Majid and colleagues, who compared speakers of Dutch and Farsi in 2013",
+       "view": "The words depend on your language. In Dutch and English notes are high and low. In Farsi and Turkish they are thin and thick. In their tests, people's own language changed how they pictured a note, so the picture is partly learned."
+      },
+      {
+       "who": "The same researchers, testing babies who could not yet talk",
+       "view": "Babies a few months old already seemed to link rising notes with rising things, and also thin shapes with what adults call high notes. So some of the link may be there before language, and each language then keeps one picture and lets the other fade."
+      },
+      {
+       "who": "Many singers",
+       "view": "It is in the body. Low notes are felt buzzing in the chest and high notes in the head, so 'low' and 'high' describe where the singer feels them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your ruler at three lengths, and beside each write 'low', 'middle' or 'high'. Draw the rubber band loose and tight. Then write the three ways to change a note, each in one line of your own words.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "ratio",
+   "n": 3,
+   "title": "Notes that fit together",
+   "question": "Why does a string exactly half as long sound like the same note, only higher?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "When a grandmother and a small child sing the same song together, they are usually not singing the same pitches. The child's notes are higher. Yet nobody says they are singing different tunes. In Indian music the note you start from is Sa, and the note where the ladder arrives at the top is called Sa again. Two notes, far apart, with one name. Today's session is mostly maths, and it explains why.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M10 42H110"
+       ],
+       [
+        "dark",
+        "M8 42A2 2 0 1 0 12 42A2 2 0 1 0 8 42Z"
+       ],
+       [
+        "dark",
+        "M108 42A2 2 0 1 0 112 42A2 2 0 1 0 108 42Z"
+       ],
+       [
+        "red",
+        "M60 36V48"
+       ],
+       [
+        "red",
+        "M76.7 36V48"
+       ],
+       [
+        "red",
+        "M85 36V48"
+       ]
+      ],
+      "text": [
+       [
+        58,
+        30,
+        "half"
+       ],
+       [
+        93,
+        30,
+        "three-quarters"
+       ],
+       [
+        76.7,
+        58,
+        "two-thirds"
+       ],
+       [
+        60,
+        74,
+        "the whole string: Sa"
+       ]
+      ],
+      "caption": "One string with three marks along it: at half its length, at two-thirds and at three-quarters. The whole string gives the note Sa."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find upper Sa, Pa and Ma on one band",
+     "need": "A 30 centimetre ruler, a rubber band long enough to stretch around the ruler from end to end, and two pencils.",
+     "steps": [
+      {
+       "t": "Stretch the band around the ruler lengthways. Slide one pencil under the band at the 2 centimetre mark and the other at the 26 centimetre mark, so that the band is lifted clear of the ruler between them. The shaking part is now 24 centimetres long.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M8 42H112V50H8Z"
+         ],
+         [
+          "dark",
+          "M13.5 39A2.5 2.5 0 1 0 18.5 39A2.5 2.5 0 1 0 13.5 39Z"
+         ],
+         [
+          "dark",
+          "M93.5 39A2.5 2.5 0 1 0 98.5 39A2.5 2.5 0 1 0 93.5 39Z"
+         ],
+         [
+          "cut",
+          "M10 44L16 36.5H96L102 44"
+         ],
+         [
+          "red",
+          "M56 20L56 33M57.4 30.4L56 33L54.6 30.4"
+         ],
+         [
+          "red",
+          "M69.3 20L69.3 33M70.7 30.4L69.3 33L67.9 30.4"
+         ],
+         [
+          "red",
+          "M76 20L76 33M77.4 30.4L76 33L74.6 30.4"
+         ]
+        ],
+        "text": [
+         [
+          16,
+          60,
+          "2 cm"
+         ],
+         [
+          96,
+          60,
+          "26 cm"
+         ],
+         [
+          55,
+          16,
+          "14"
+         ],
+         [
+          68.5,
+          16,
+          "18"
+         ],
+         [
+          78,
+          16,
+          "20"
+         ],
+         [
+          102,
+          16,
+          "cm marks"
+         ]
+        ],
+        "caption": "A ruler with a rubber band stretched along it. Two pencils under the band, at the 2 and 26 centimetre marks, lift it up. Arrows show where to press: at the 14, 18 and 20 centimetre marks."
+       }
+      },
+      {
+       "t": "Pluck the band between the pencils. This is your Sa for today. Hum it."
+      },
+      {
+       "t": "Press the band down onto the ruler with a fingernail at the 14 centimetre mark, which is exactly halfway. Pluck either half. Then pluck the open band again. Go to and fro. Do the two notes sound like relatives?"
+      },
+      {
+       "t": "Press at the 18 centimetre mark and pluck the longer side. That side is 16 centimetres, which is two-thirds of 24. Compare it with the open band."
+      },
+      {
+       "t": "Press at the 20 centimetre mark and pluck the longer side: 18 centimetres, three-quarters of 24. Compare again. A rubber band stretches a little when you press it, so your notes will be slightly off. A real veena string does this far better."
+      }
+     ],
+     "record": [
+      {
+       "k": "sweetLen",
+       "label": "Length of the side that sounded best with the open band (12, 16 or 18)",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The whole band gives Sa. Half of it gives the upper Sa. What will a quarter of it give?",
+     "options": [
+      "Sa again, higher still",
+      "Pa",
+      "A new note that has no name"
+     ],
+     "answer": 0,
+     "why": "Halving the half doubles the frequency a second time, and every doubling lands on the same note one storey higher. If you said Pa, you are close to something real: one-third of the string gives a Pa, as you will see in a moment."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "standing",
+      "length": [
+       3,
+       24,
+       24
+      ],
+      "humps": [
+       1,
+       1,
+       1
+      ],
+      "v": 115.2,
+      "what": "Length of string left to shake (the whole string is 24 cm and gives 240 Hz)"
+     },
+     "do": "Slide from 24 down to 3. Stop at 18, 16, 12, 8 and 6 and say the fraction of the string before you read the Hz.",
+     "see": "The named notes sit at simple fractions of the string: a half, two-thirds, three-quarters. Look also at how the same step needs less and less room: from Sa to upper Sa takes 12 centimetres, and the next octave takes only 6. That is why the frets of a veena or a guitar get closer together as they go up the neck."
+    },
+    {
+     "type": "know",
+     "title": "Two for one, three for two, four for three",
+     "text": "A way of comparing two numbers by dividing is called a ratio. 'Two for every one' is written 2:1.\n\nWhen one note has exactly twice the frequency of another, the ratio is 2:1 and the step between them is called an octave. Every time the lower note's wave finishes one cycle, the upper note's wave finishes two, and the two waves keep meeting in step. To most listeners the two notes sound so alike that they get the same name. This is what the grandmother and the child are doing: singing an octave apart.\n\nThe next simplest ratio is 3:2. From Sa, that gives Pa. Then 4:3, which gives Ma. A tanpura, the drone that hums behind Indian music, is usually tuned to just these: Sa, Pa (or Ma), and upper Sa.\n\nThere is a second reason an octave sounds like the same note. A real string is not making one vibration only. It is also quietly making vibrations at twice, three times and four times its main frequency. So the upper Sa is already hiding inside the lower Sa. Session 6 is about that.\n\nHere is what we know so far. Musicians in very many places treat notes an octave apart as partners, and simple ratios turn up in tuning systems across the world. But 'pleasant' is partly learned. Read the open question below before you decide that the ear is simply a ratio machine.",
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "math",
+     "title": "Working with ratios",
+     "text": "To multiply by a ratio such as 3:2, divide by the second number and multiply by the first. Lengths go the opposite way to frequencies: the note with 3:2 of the frequency needs 2:3 of the length.",
+     "worked": [
+      {
+       "t": "Sa is 240 Hz. Upper Sa is 2:1.",
+       "eq": "240 × 2 = 480 Hz"
+      },
+      {
+       "t": "Pa is 3:2. Divide by 2, then multiply by 3.",
+       "eq": "240 ÷ 2 = 120, and 120 × 3 = 360 Hz"
+      },
+      {
+       "t": "Ma is 4:3. Divide by 3, then multiply by 4.",
+       "eq": "240 ÷ 3 = 80, and 80 × 4 = 320 Hz"
+      },
+      {
+       "t": "Lengths: Pa needs two-thirds of 24 cm.",
+       "eq": "24 ÷ 3 = 8, and 8 × 2 = 16 cm"
+      },
+      {
+       "t": "Check with last session's rule, length × frequency.",
+       "eq": "24 × 240 = 5,760 and 16 × 360 = 5,760"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Fathima tunes her Sa to 200 Hz. What are her Pa and her upper Sa?",
+       "a": "Pa: 200 ÷ 2 × 3 = 300 Hz. Upper Sa: 400 Hz.",
+       "hint": "Pa is 3 for every 2."
+      },
+      {
+       "q": "Pa is 360 Hz and upper Sa is 480 Hz. What is the ratio from Pa up to upper Sa, in its simplest form?",
+       "a": "480:360. Divide both by 120 and you get 4:3. So the step from Pa to upper Sa is the same size as the step from Sa to Ma.",
+       "hint": "Find a number that divides both."
+      },
+      {
+       "q": "A note is 100 Hz. What is the note three octaves above it?",
+       "a": "100 → 200 → 400 → 800 Hz. Three doublings.",
+       "hint": "Each octave doubles."
+      },
+      {
+       "q": "On a string 60 cm long, where would you press to get Ma?",
+       "a": "Leave three-quarters of the string: 60 ÷ 4 × 3 = 45 cm.",
+       "hint": "Ma is 4:3 in frequency, so 3:4 in length."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Zhu Zaiyu",
+     "when": "1536 to 1611",
+     "where": "Henan, China",
+     "text": "Pure ratios have a problem. If you tune every note by perfect ratios from one Sa, a keyboard or a set of bells sounds right only when you start from that Sa. Start the tune from a different note and some steps come out sour.\n\nZhu Zaiyu was a prince of the Ming dynasty who gave his life to music and mathematics. In 1584 he published a way out: divide the octave into twelve steps that are all exactly the same size, so that each note is the one before multiplied by the same number, about 1.0595. Multiply by it twelve times and you arrive at exactly 2. He worked the numbers out to many decimal places on an abacus. In the Netherlands, Simon Stevin worked out the same idea in about the same years, in a manuscript that was not printed in his lifetime.\n\nPianos, guitars and keyboards today are tuned this way. Their Pa is very slightly lower than a pure 3:2: about 359.6 Hz, where the pure ratio gives 360.",
+     "credit": "Books written in Europe long gave the credit to European scholars alone. Zhu Zaiyu's calculation is at least as early as any of theirs and was more exact."
+    },
+    {
+     "type": "history",
+     "title": "Who found the ratios?",
+     "text": "The usual story says that Pythagoras, in Greece about 2,500 years ago, heard blacksmiths' hammers ringing together and discovered the ratios by weighing the hammers. That story was written down about six hundred years after he lived, and the hammer part cannot be true: hammers of those weights do not give those notes. Strings of those lengths do.\n\nThe knowledge is older and wider than one man. Clay tablets from Mesopotamia (today's Iraq), nearly 4,000 years old, give step-by-step instructions for tuning the strings of a harp or lyre. Chinese texts from more than 2,200 years ago describe making a set of pitch pipes by taking two-thirds and four-thirds of a length, over and over. In India, the Natya Shastra, a book on theatre and music linked with the name Bharata, describes an experiment with two veenas tuned alike, in which one is retuned step by step to show the small intervals called shrutis. Its date is not exact: scholars place it somewhere between about 200 BCE and 200 CE.\n\nAnd before any of these, someone tied a gut string to a hunting bow or a gourd and noticed what a finger at the halfway point does. Their names were never written.",
+     "when": "About 1800 BCE to 200 CE"
+    },
+    {
+     "type": "open",
+     "q": "Is there one right way to tune, and is 'sweet' the same for everyone?",
+     "views": [
+      {
+       "who": "Many Carnatic and Hindustani musicians",
+       "view": "Tune by ear against the drone, using the pure ratios. And a note is not a fixed dot: in a raga it is bent, swung and approached from its neighbours. Twelve fixed keys cannot hold that."
+      },
+      {
+       "who": "Makers and tuners of pianos, keyboards and guitars",
+       "view": "Equal steps are a fair bargain. Every note is a tiny bit away from the pure ratio, and in exchange a tune can start from any key and many instruments can play together."
+      },
+      {
+       "who": "Josh McDermott and colleagues, who played note pairs to Tsimane' people in the Bolivian Amazon (published in 2016)",
+       "view": "City listeners rated simple-ratio pairs as pleasant and clashing pairs as unpleasant. Tsimane' listeners, whose own music does not use harmony, rated both kinds as equally pleasant. So the liking for simple ratios may be learned from the music one grows up with."
+      },
+      {
+       "who": "Gamelan makers of Java and Bali",
+       "view": "Each set of bronze gongs and keys is given its own tuning, and pairs of instruments are tuned slightly apart on purpose so that the sound shimmers. 'In tune' means in tune with your own gamelan."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw one string 12 centimetres long in your book. Mark the half (6 cm), two-thirds (8 cm) and three-quarters (9 cm) points and label them upper Sa, Pa and Ma. Underneath, make a small table: note, ratio, length on your 24 cm band, and frequency if Sa is 240 Hz.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "names",
+   "n": 4,
+   "title": "Sa Re Ga Ma and do re mi",
+   "question": "Who gave the notes their names, and are Sa Re Ga Ma and do re mi the same thing?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A child learning to sing in Chennai starts with 'Sa Ri Ga Ma Pa Da Ni Sa'. A child in Lucknow says 'Sa Re Ga Ma Pa Dha Ni Sa'. A child in a church choir in Shillong or a school in Vienna starts with 'do re mi fa so la ti do'. All of them are climbing a ladder of seven steps and arriving, at the eighth, on the note they began with, one octave up. Different words, grown in different places.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M10 72H22V65H34V58H46V51H58V44H70V37H82V30H94V23H106"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        70,
+        "Sa"
+       ],
+       [
+        28,
+        63,
+        "Re"
+       ],
+       [
+        40,
+        56,
+        "Ga"
+       ],
+       [
+        52,
+        49,
+        "Ma"
+       ],
+       [
+        64,
+        42,
+        "Pa"
+       ],
+       [
+        76,
+        35,
+        "Dha"
+       ],
+       [
+        88,
+        28,
+        "Ni"
+       ],
+       [
+        100,
+        21,
+        "Sa"
+       ],
+       [
+        38,
+        14,
+        "one octave, eight steps"
+       ],
+       [
+        84,
+        68,
+        "do re mi fa so la ti do"
+       ]
+      ],
+      "caption": "A staircase of eight steps climbing to the right. The steps are labelled Sa, Re, Ga, Ma, Pa, Dha, Ni and Sa. Below is written do re mi fa so la ti do, the other set of names for the same climb."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Choose your own Sa and climb",
+     "need": "Your voice and a helper. A keyboard, a harmonium or a tanpura app helps but is not needed.",
+     "steps": [
+      {
+       "t": "Hum a note that is easy for you, neither low nor high. That is your Sa. Ask your helper to keep humming it steadily while you sing. That steady note is a drone, the job a tanpura does."
+      },
+      {
+       "t": "Sing up the ladder you know best, 'Sa Re Ga Ma Pa Dha Ni Sa' or 'do re mi fa so la ti do', and come back down. If you know neither, sing the first eight notes going up on the white keys of a keyboard from any C."
+      },
+      {
+       "t": "Now choose a new Sa, a little higher, and climb again. Is it still the same ladder? What stayed the same and what moved?"
+      },
+      {
+       "t": "Sing in groups of four, each group starting one step higher: 'Sa Re Ga Ma, Re Ga Ma Pa, Ga Ma Pa Dha…' Keep going until a group ends on the upper Sa. Count the groups."
+      },
+      {
+       "t": "Invent a climbing rule of your own, such as 'up two steps, down one', and sing it from Sa until you reach the upper Sa. Write the first twelve notes as letters: S R G M P D N."
+      }
+     ],
+     "record": [
+      {
+       "k": "groups",
+       "label": "Groups of four before you reached the upper Sa",
+       "unit": "groups"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Devika's Sa is a high note. Her uncle Biju's Sa is much lower. Both sing 'Sa Re Ga'. Who is singing the real Sa?",
+     "options": [
+      "Only Biju: the lower one is the real Sa",
+      "Only Devika: the higher one is the real Sa",
+      "Both. Sa is wherever the singer puts it"
+     ],
+     "answer": 2,
+     "why": "In Indian music Sa is not one fixed pitch. Each singer chooses the Sa that suits her or his voice, the drone is tuned to it, and every other note is measured from there. If you chose one of the first two, you may have been thinking of a piano, where each key has one fixed pitch and a letter name such as C. Those are two different ideas of what a note's name means."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Vibrations each second (Sa set at 240)",
+      "min": 240,
+      "max": 480,
+      "start": 240,
+      "unit": "Hz",
+      "show": [
+       {
+        "at": [
+         240,
+         244
+        ],
+        "say": "Sa, or do. Home. Everything is measured from here."
+       },
+       {
+        "at": [
+         245,
+         265
+        ],
+        "say": "Between the rungs. A voice, a violin or a veena can slide through here. A harmonium or piano cannot."
+       },
+       {
+        "at": [
+         266,
+         274
+        ],
+        "say": "Re (Ri in Carnatic music), or re. About 9 vibrations for every 8 of Sa: 270 Hz."
+       },
+       {
+        "at": [
+         275,
+         295
+        ],
+        "say": "Between Re and Ga. Some ragas use a lower Ga that lives in here."
+       },
+       {
+        "at": [
+         296,
+         304
+        ],
+        "say": "Ga, or mi. 5 for every 4: 300 Hz."
+       },
+       {
+        "at": [
+         305,
+         315
+        ],
+        "say": "A small gap: Ga and Ma are close neighbours."
+       },
+       {
+        "at": [
+         316,
+         324
+        ],
+        "say": "Ma, or fa. 4 for every 3: 320 Hz."
+       },
+       {
+        "at": [
+         325,
+         354
+        ],
+        "say": "Between Ma and Pa. The raised Ma of ragas such as Kalyani and Yaman lives in here."
+       },
+       {
+        "at": [
+         355,
+         365
+        ],
+        "say": "Pa, or so. 3 for every 2: 360 Hz. Like Sa, Pa has only one form."
+       },
+       {
+        "at": [
+         366,
+         394
+        ],
+        "say": "Between Pa and Dha."
+       },
+       {
+        "at": [
+         395,
+         405
+        ],
+        "say": "Dha (Da in Carnatic music), or la. About 5 for every 3: 400 Hz."
+       },
+       {
+        "at": [
+         406,
+         444
+        ],
+        "say": "Between Dha and Ni."
+       },
+       {
+        "at": [
+         445,
+         455
+        ],
+        "say": "Ni, or ti. About 15 for every 8: 450 Hz. It leans towards the Sa above."
+       },
+       {
+        "at": [
+         456,
+         475
+        ],
+        "say": "A small gap: Ni and upper Sa are close neighbours."
+       },
+       {
+        "at": [
+         476,
+         480
+        ],
+        "say": "Upper Sa, or do again. 2 for every 1: 480 Hz. Home, one storey up."
+       }
+      ]
+     },
+     "do": "Slide slowly from 240 to 480 and stop at each named rung. Say both names aloud at each stop.",
+     "see": "The rungs are not evenly spaced. Most are a big step apart, but Ga to Ma and Ni to Sa are small steps. This pattern of big and small steps is what makes this particular ladder (Shankarabharanam in Carnatic music, Bilawal in Hindustani music, the major scale in Western music). The numbers shown are one common set of pure ratios. Musicians and traditions differ slightly on Re, Dha and Ni."
+    },
+    {
+     "type": "know",
+     "title": "Two ways of naming, grown separately",
+     "text": "The Indian names are called swaras. Each is short for a longer Sanskrit word: Shadja, Rishabha, Gandhara, Madhyama, Panchama, Dhaivata, Nishada. Carnatic musicians say Ri and Da. Hindustani musicians say Re and Dha. The Western syllables do, re, mi, fa, so, la, ti are called solfège or sol-fa.\n\nNeither is a translation of the other, and neither came first and was copied. They grew up separately, in different centuries, to do the same job: giving a singer a short word for each step of a ladder.\n\nThey are alike in one more way. In India, and in the sol-fa taught in countries such as Britain and the United States, the home note can be put anywhere. In France, Italy and Spain, 'do' is used as a fixed name for one particular pitch, the one English speakers call C. So even do re mi is used in two different ways.\n\nThey also differ. Do re mi names one ladder, with its fixed pattern of big and small steps. In Indian music Sa and Pa never change, but Re, Ga, Dha and Ni each have a lower and a higher form, and Ma has a natural and a raised form. That gives twelve places in the octave. A piano also has twelve keys in each octave, seven white and five black. A raga chooses some of those places, and also has its own rules about how to move between them, which notes to rest on and which to swing. So a raga is much more than a scale.\n\nTwelve is not a law of nature. Arab, Turkish and Persian music uses notes that fall between the piano's keys. Gamelan music in Indonesia has a ladder of five nearly equal steps that fits no piano at all.",
+     "unit": "sci.sound.music"
+    },
+    {
+     "type": "math",
+     "title": "Patterns that climb",
+     "text": "Number the rungs 1 to 8, with Sa as 1 and upper Sa as 8. Then a singing exercise is a number pattern, and you can predict it before you sing it.\n\nYou counted {groups} groups of four before you reached the upper Sa. See whether the sum below agrees.",
+     "worked": [
+      {
+       "t": "Groups of four, each starting one step higher.",
+       "eq": "1234, 2345, 3456, 4567, 5678"
+      },
+      {
+       "t": "The last group has to end on 8, so it starts on 5. Groups start on 1, 2, 3, 4, 5.",
+       "eq": "8 − 4 + 1 = 5 groups"
+      },
+      {
+       "t": "Notes sung in all:",
+       "eq": "5 × 4 = 20 notes"
+      },
+      {
+       "t": "'Up two, down one' from Sa.",
+       "eq": "1 3 2 4 3 5 4 6 5 7 6 8"
+      },
+      {
+       "t": "Each pair of moves gains one rung. To climb from 1 to 8 it takes 12 notes."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Did your count of groups of four match the sum? How many groups would there be if you sang in groups of three?",
+       "a": "Groups of four: 5. Groups of three: 8 − 3 + 1 = 6 (123, 234, 345, 456, 567, 678).",
+       "hint": "The last group must end on 8."
+      },
+      {
+       "q": "In many first lessons each note is sung twice: Sa Sa Re Re Ga Ga… How many notes are sung going up from Sa to upper Sa?",
+       "a": "8 rungs × 2 = 16 notes.",
+       "hint": "Count the rungs first."
+      },
+      {
+       "q": "What are the next three numbers in 1 3 5 4 6 8?",
+       "a": "The rule is up 2, up 2, down 1. But 8 is the top of this ladder, so it would carry on into the next octave: 7, 9, 11, where 9 is the Re above upper Sa.",
+       "hint": "Find the rule from the first few moves."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sarah Anna Glover",
+     "when": "1786 to 1867",
+     "where": "Norwich, England",
+     "text": "Sarah Glover taught singing to children at a school in Norwich. Most of them could not read the dots and lines of printed music, which was costly and hard to learn. She built a system in which the first letters of the sol-fa names, written in a row, were all the notation a singer needed, with a chart on the wall that had the ladder drawn tall. The home note could be put anywhere, as with Sa.\n\nShe also changed one name. The seventh step was then called 'si'. In her system it became 'te', later written 'ti', so that every step would begin with a different letter. If you have ever sung 'ti', you were using her idea.",
+     "credit": "A minister named John Curwen learned her method from her book, changed it, and published it widely as Tonic Sol-fa. It spread through schools and choirs across the world under his name, and reached India, Africa and the Pacific. Glover was not pleased with all his changes, and for a long time her name was left out."
+    },
+    {
+     "type": "history",
+     "title": "How the names came to be",
+     "text": "The seven swara names are very old. They appear in the Natya Shastra and in other Sanskrit texts of roughly two thousand years ago, and the idea may be older than its first written record. An old tradition, written in several of those texts, links each swara with the call of an animal: Sa with the peacock, for example, and Ni with the elephant. That is a tradition's teaching, not a measurement, and the lists in different texts do not fully agree.\n\nIn South India, tradition credits Purandara Dasa, a composer who lived in Karnataka from about 1484 to 1564, with setting out the first lessons that Carnatic beginners still sing today: the plain ladder, then patterns like the ones you sang.\n\nDo re mi began about a thousand years ago in Italy. A monk named Guido of Arezzo was teaching choir boys who kept forgetting their chants. He used a hymn in which each line began one step higher than the last, and named each step after the first syllable of its line: ut, re, mi, fa, sol, la. Centuries later 'ut' was changed to the easier 'do', and a seventh name was added.",
+     "when": "About 2,000 years ago to the 1800s"
+    },
+    {
+     "type": "open",
+     "q": "Why seven notes? Why not five, or nine?",
+     "views": [
+      {
+       "who": "Musicians who use five-note ladders",
+       "view": "Seven is not special. The raga called Mohanam in the South and Bhoopali in the North uses five notes, and five-note ladders are loved in China, Scotland, West Africa, the Andes and many other places."
+      },
+      {
+       "who": "People who study the maths of tuning",
+       "view": "Start at Sa and keep stepping up by the 3:2 ratio, folding the notes back into one octave. After five steps you have a five-note ladder with no small gaps. After seven you have the familiar seven. The numbers five and seven fall out of the ratio."
+      },
+      {
+       "who": "Patrick Savage and colleagues, who compared 304 recordings from around the world in 2015",
+       "view": "Ladders of seven notes or fewer were found nearly everywhere. Perhaps that is about as many steps as a listener can easily keep apart and remember. This is a pattern they counted, and the reason for it is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your own climbing pattern twice: once in swara letters and once in do-re-mi words underneath, so that the two names for each note sit one above the other. Then write one way the two naming systems are alike and one way they differ.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "ear",
+   "n": 5,
+   "title": "From the drum to inside your head",
+   "question": "How does a sound cross the room and get inside your head, and how loud is too loud?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand far back at a temple festival where the chenda or the thavil is playing. You see the stick land, and the sound arrives a moment later. Stand close, and you feel each beat in your chest. Stand close for too long, and your ears ring on the way home. A sound has to travel to you, your ear has to catch it, and both of these can be measured.",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 30H18V50H6Z"
+       ],
+       [
+        "cut",
+        "M26 30Q32 40 26 50M50 30Q56 40 50 50M74 30Q80 40 74 50"
+       ],
+       [
+        "paper",
+        "M104 28C114 28 116 40 112 48C110 53 106 55 103 54C106 49 103 45 101 42C99 37 100 28 104 28Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M26 40H50",
+        "dur": 1.2,
+        "loop": true
+       }
+      ],
+      "text": [
+       [
+        12,
+        24,
+        "drum"
+       ],
+       [
+        56,
+        20,
+        "squeezes of air move out"
+       ],
+       [
+        108,
+        66,
+        "ear"
+       ]
+      ],
+      "caption": "A drum on the left and an ear on the right. Curved lines, which stand for squeezes of air, move steadily from the drum to the ear."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A sound map of your home",
+     "need": "Paper and pencil. A grown-up's phone with a free sound-level meter app, if there is one. If not, your own ears and the 1-to-5 scale in step 2.",
+     "steps": [
+      {
+       "t": "Choose six sounds of your day. For example: your quietest room late in the evening, the family talking at a meal, the television, the street from a window or balcony, the pressure cooker's whistle from across the room, and the mixer-grinder from three big steps away."
+      },
+      {
+       "t": "At each one, hold the phone at arm's length for half a minute and write the number shown most of the time. Loudness is measured in decibels, written dB. No app? Use your own scale: 1 means you must listen hard to hear it, 3 means you can talk over it easily, 5 means you would have to shout to someone an arm's length away."
+      },
+      {
+       "t": "Circle the loudest and the quietest."
+      },
+      {
+       "t": "Distance test. With any steady sound, such as a radio or a running tap, measure at one step away, then two steps, then four. What does stepping back do to the number?"
+      }
+     ],
+     "record": [
+      {
+       "k": "dbQuiet",
+       "label": "Your quietest sound",
+       "unit": "dB"
+      },
+      {
+       "k": "dbTalk",
+       "label": "People talking at a meal",
+       "unit": "dB"
+      },
+      {
+       "k": "dbLoud",
+       "label": "Your loudest sound",
+       "unit": "dB"
+      }
+     ],
+     "safety": "Never go close to a loud thing in order to measure it, and never test firecrackers or put a phone speaker to your ear. Phone apps are good for comparing one sound with another, but their numbers can be several decibels wrong."
+    },
+    {
+     "type": "predict",
+     "q": "One sound measures 70 dB and another 80 dB. How much more sound energy reaches your ear each second from the 80 dB one?",
+     "options": [
+      "A little more: 80 is only one-seventh bigger than 70",
+      "Twice as much",
+      "Ten times as much"
+     ],
+     "answer": 2,
+     "why": "Decibels are not an ordinary ruler. Every step of 10 dB means ten times the sound energy. So 80 dB carries ten times the energy of 70 dB, and a hundred times that of 60 dB. If you guessed 'a little more', you read the numbers the ordinary way, which is what anyone would do before being told. To most people's ears, ten times the energy sounds only about twice as loud."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Loudness at your ear",
+      "min": 0,
+      "max": 130,
+      "start": 60,
+      "unit": "dB",
+      "show": [
+       {
+        "at": [
+         0,
+         19
+        ],
+        "say": "Near the quietest sound a young, healthy human ear can pick up. 0 dB is the name for that quietest sound. It does not mean no sound at all."
+       },
+       {
+        "at": [
+         20,
+         39
+        ],
+        "say": "Leaves rustling, a whisper, a quiet room at night."
+       },
+       {
+        "at": [
+         40,
+         59
+        ],
+        "say": "A quiet home in the daytime. Gentle rain."
+       },
+       {
+        "at": [
+         60,
+         69
+        ],
+        "say": "People talking an arm's length apart."
+       },
+       {
+        "at": [
+         70,
+         79
+        ],
+        "say": "A busy road from the footpath, a loud television. Not harmful to ears, though tiring to live with."
+       },
+       {
+        "at": [
+         80,
+         89
+        ],
+        "say": "Heavy traffic, a mixer-grinder close by. From here on, the hours matter. The World Health Organization's guide for headphones is at most 40 hours a week at 80 dB for adults, and at 75 dB for children."
+       },
+       {
+        "at": [
+         90,
+         99
+        ],
+        "say": "A motorbike close by, a loud drum beside you. Every extra 3 dB halves the safe time. At 95 dB a whole week's safe amount is used up in a little over an hour."
+       },
+       {
+        "at": [
+         100,
+         109
+        ],
+        "say": "Close to a festival loudspeaker or at the front of a loud concert. A week's safe amount can be gone in minutes. Step back or cover your ears."
+       },
+       {
+        "at": [
+         110,
+         130
+        ],
+        "say": "Firecrackers close by, a siren beside you. Sound this loud can harm ears at once. Move away and cover your ears."
+       }
+      ]
+     },
+     "do": "Find your own three numbers on the slider. Then slide slowly upwards from 80 and read what changes.",
+     "see": "The examples are typical values, and real ones vary a good deal with distance. Notice that the danger does not start at one sharp line. It depends on loudness and time together: a loud sound for a moment, or a middling sound all day, can add up to the same amount."
+    },
+    {
+     "type": "know",
+     "title": "How a sound travels and how you hear it",
+     "text": "When a drum skin springs outwards it squeezes the air next to it. That squeezed air pushes on the air beyond, which pushes on the air beyond that. The squeeze travels across the room. The air itself does not: each bit of air only jiggles to and fro where it is, like people passing a bucket down a line.\n\nIn air the squeeze travels about 340 metres every second, a kilometre in about three seconds. That is why you see the stick land before you hear it from far away. Sound moves faster through water, about 1,500 metres a second, and faster still through steel. It cannot cross empty space, because there is nothing there to pass the push along.\n\nYour outer ear funnels the squeezes down a short tunnel to the eardrum, a thin skin that shakes in time with them. The eardrum moves three tiny linked bones. The last one, the stirrup, is the smallest bone in your body, about 3 millimetres long. The stirrup taps on the cochlea, a coiled tube about the size of a pea, filled with liquid and shaped like a snail's shell.\n\nInside the cochlea is a strip of thousands of hair cells. Each has a tuft on top that bends when the liquid moves. High notes move the hair cells near the entrance of the coil, and low notes move the ones deep inside. When their tufts bend, the hair cells send signals along the hearing nerve to the brain. Only there does the shaking become a voice, a drum or a tune. Hearing is done by ear and brain together.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 20L28 34V46L6 60Z"
+       ],
+       [
+        "thin",
+        "M28 34H50M28 46H50"
+       ],
+       [
+        "red",
+        "M50 30V50"
+       ],
+       [
+        "cut",
+        "M52 40L57 39L62 41L68 40"
+       ],
+       [
+        "dark",
+        "M55.4 39A1.6 1.6 0 1 0 58.6 39A1.6 1.6 0 1 0 55.4 39Z"
+       ],
+       [
+        "dark",
+        "M60.4 41A1.6 1.6 0 1 0 63.6 41A1.6 1.6 0 1 0 60.4 41Z"
+       ],
+       [
+        "dark",
+        "M66.4 40A1.6 1.6 0 1 0 69.6 40A1.6 1.6 0 1 0 66.4 40Z"
+       ],
+       [
+        "cut",
+        "M72 40C72 26 98 26 98 42C98 56 78 56 78 44C78 35 92 35 92 43C92 49 84 49 84 44"
+       ],
+       [
+        "thin",
+        "M98 44L114 58M113 55.2L114 58L111.1 57.3"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        72,
+        "outer ear"
+       ],
+       [
+        48,
+        24,
+        "eardrum"
+       ],
+       [
+        58,
+        62,
+        "three bones"
+       ],
+       [
+        86,
+        18,
+        "cochlea"
+       ],
+       [
+        102,
+        70,
+        "to the brain"
+       ]
+      ],
+      "caption": "The ear, cut open and seen from the side. From left to right: the funnel of the outer ear, a short tunnel, the eardrum, three tiny bones in a chain, and the coiled cochlea, with a nerve leading on to the brain."
+     },
+     "unit": "sci.sound.hearing"
+    },
+    {
+     "type": "know",
+     "title": "Looking after your hair cells",
+     "text": "You were born with roughly 15,000 hair cells in each ear. They are living cells, and they are all you get. In humans and other mammals, as far as anyone has found, a hair cell that dies is not replaced.\n\nVery loud sound bends their tufts too hard. A sudden blast can break them at once. Sound that is only fairly loud, kept up for hours and days, wears them out slowly. Ringing in the ears after a loud evening is the hair cells telling you they were pushed too far.\n\nThree things protect them, and you measured the first one yourself. Distance: stepping back from the loudspeaker lowers the number quickly. Time: half the time is half the dose. Cover: hands over the ears, earplugs or earmuffs.\n\nFor headphones, a useful test needs no meter. If someone speaking to you in an ordinary voice from an arm's length away cannot be heard, the sound is too loud.",
+     "unit": "sci.sound.noise-and-ears"
+    },
+    {
+     "type": "math",
+     "title": "A graph of your own sound levels",
+     "text": "A bar graph turns a list of numbers into a picture you can read at a glance. Put your sounds along the bottom and decibels up the side, in steps of 10. Your own numbers were {dbQuiet} dB for the quietest, {dbTalk} dB for talking and {dbLoud} dB for the loudest.\n\nThen remember what the steps mean: every 10 dB up is ten times the sound energy, and above 80 dB, every 3 dB up halves the safe listening time.",
+     "worked": [
+      {
+       "t": "Nila measured 35 dB in her room at night, 60 dB at dinner and 85 dB near the mixer-grinder. From dinner to mixer:",
+       "eq": "85 − 60 = 25 dB"
+      },
+      {
+       "t": "From 60 to 70 dB is 10 times the energy. From 60 to 80 is two steps.",
+       "eq": "10 × 10 = 100 times"
+      },
+      {
+       "t": "From 60 to 90 is three steps.",
+       "eq": "10 × 10 × 10 = 1,000 times"
+      },
+      {
+       "t": "The halving rule, starting from 40 hours a week at 80 dB.",
+       "eq": "83 dB: 20 hours. 86 dB: 10 hours. 89 dB: 5 hours."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 70H112M16 70V8"
+       ],
+       [
+        "fill",
+        "M26 49H42V70H26Z"
+       ],
+       [
+        "fill",
+        "M56 34H72V70H56Z"
+       ],
+       [
+        "fill",
+        "M86 19H102V70H86Z"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        78,
+        "night"
+       ],
+       [
+        64,
+        78,
+        "dinner"
+       ],
+       [
+        94,
+        78,
+        "mixer"
+       ],
+       [
+        34,
+        45,
+        "35"
+       ],
+       [
+        64,
+        30,
+        "60"
+       ],
+       [
+        94,
+        15,
+        "85"
+       ],
+       [
+        8,
+        12,
+        "dB"
+       ]
+      ],
+      "caption": "Nila's bar graph. Three bars: 35 decibels for her room at night, 60 for dinner and 85 for the mixer-grinder."
+     },
+     "ask": [
+      {
+       "q": "Draw the bar graph of your own six sounds. How many decibels are there between your quietest and your loudest?",
+       "a": "Subtract the smaller number from the larger. Nila's was 85 − 35 = 50 dB.",
+       "hint": "Loudest − quietest."
+      },
+      {
+       "q": "A 90 dB sound carries how many times the energy of a 60 dB sound?",
+       "a": "Three steps of ten: 10 × 10 × 10 = 1,000 times.",
+       "hint": "Count the steps of 10 dB."
+      },
+      {
+       "q": "By the halving rule, how many hours a week is the guide at 92 dB?",
+       "a": "80 → 40 hours, 83 → 20, 86 → 10, 89 → 5, 92 → 2 and a half hours.",
+       "hint": "92 is four steps of 3 above 80."
+      },
+      {
+       "q": "Sound travels about 340 metres in a second. You see a firecracker burst far away and hear it 2 seconds later. How far away was it?",
+       "a": "340 × 2 = 680 metres.",
+       "hint": "Distance = speed × time."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Brenda Ryals and Edwin Rubel; Jeffrey Corwin and Douglas Cotanche",
+     "when": "1988",
+     "where": "United States",
+     "text": "Until the 1980s, textbooks said that no warm-blooded animal can replace lost hair cells. Then two pairs of scientists, working separately, looked into the ears of birds whose hearing had been damaged by loud sound. Brenda Ryals and Edwin Rubel studied adult quail. Jeffrey Corwin and Douglas Cotanche studied young chickens. Both found the same surprising thing: new hair cells had grown. Later work showed that such birds get much of their hearing back. Their two papers were printed one after the other in the same issue of the journal Science in 1988.\n\nSince then it has been found that fish and frogs regrow their hair cells too. Mammals, including humans, are the ones who do not. Why not is one of the big questions in hearing science, and many laboratories are trying to find out whether the cells beside our hair cells could be persuaded to do what a bird's do.",
+     "credit": "The discovery was paid for by the birds. The quail and chickens in these studies were deafened on purpose, and what we know about healing ears comes from them."
+    },
+    {
+     "type": "open",
+     "q": "Should lost hearing be repaired, and can it be?",
+     "views": [
+      {
+       "who": "Researchers working on regrowing hair cells",
+       "view": "Birds prove that regrowing is possible in principle. So far no medicine has regrown working hair cells in people. In 2024, doctors in China and elsewhere reported that some children born deaf because of one particular faulty gene could hear after a new gene treatment, which is a different thing from regrowing cells and works only for that one cause."
+      },
+      {
+       "who": "Many Deaf people and Deaf communities",
+       "view": "Being Deaf is not being broken. Sign languages, including Indian Sign Language, are full languages, and Deaf culture is a culture. The first need is for the hearing world to learn to communicate, not for every Deaf child to be changed."
+      },
+      {
+       "who": "Hearing-care workers",
+       "view": "Most hearing loss from loud sound never needed to happen. Quieter festivals, traffic and headphones would protect more ears than any future cure."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the bar graph of your six sounds, with decibels up the side in steps of 10. Colour any bar above 80 in red. Underneath, write the three protectors (distance, time, cover) and one thing your family could do this week to make its loudest sound gentler on everyone's ears.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "n": 6,
+   "title": "Why a flute and a violin sound different",
+   "question": "A flute and a violin play the very same note, just as loudly. How can you still tell them apart with your eyes shut?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Shut your eyes while your mother and your aunt each sing the same Sa, equally loudly. You know at once who is who. A flute and a violin can play the same note, and nobody mixes them up. So pitch and loudness cannot be the whole of a sound. There is a third thing, which musicians call the colour of a sound, or its timbre (say 'tam-ber').",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 6V74M60 6V74M110 6V74"
+       ],
+       [
+        "red",
+        "M10 26L10.5 25.4L11 24.9L11.5 24.3L12 23.8L12.5 23.2L13 22.7L13.5 22.2L14 21.7L14.5 21.2L15 20.7L15.5 20.3L16 19.8L16.5 19.4L17 19.1L17.5 18.7L18 18.4L18.5 18.1L19 17.9L19.5 17.6L20 17.4L20.5 17.3L21 17.2L21.5 17.1L22 17L22.5 17L23 17L23.5 17.1L24 17.2L24.5 17.3L25 17.4L25.5 17.6L26 17.9L26.5 18.1L27 18.4L27.5 18.7L28 19.1L28.5 19.4L29 19.8L29.5 20.3L30 20.7L30.5 21.2L31 21.7L31.5 22.2L32 22.7L32.5 23.2L33 23.8L33.5 24.3L34 24.9L34.5 25.4L35 26L35.5 26.6L36 27.1L36.5 27.7L37 28.2L37.5 28.8L38 29.3L38.5 29.8L39 30.3L39.5 30.8L40 31.3L40.5 31.7L41 32.2L41.5 32.6L42 32.9L42.5 33.3L43 33.6L43.5 33.9L44 34.1L44.5 34.4L45 34.6L45.5 34.7L46 34.8L46.5 34.9L47 35L47.5 35L48 35L48.5 34.9L49 34.8L49.5 34.7L50 34.6L50.5 34.4L51 34.1L51.5 33.9L52 33.6L52.5 33.3L53 32.9L53.5 32.6L54 32.2L54.5 31.7L55 31.3L55.5 30.8L56 30.3L56.5 29.8L57 29.3L57.5 28.8L58 28.2L58.5 27.7L59 27.1L59.5 26.6L60 26L60.5 25.4L61 24.9L61.5 24.3L62 23.8L62.5 23.2L63 22.7L63.5 22.2L64 21.7L64.5 21.2L65 20.7L65.5 20.3L66 19.8L66.5 19.4L67 19.1L67.5 18.7L68 18.4L68.5 18.1L69 17.9L69.5 17.6L70 17.4L70.5 17.3L71 17.2L71.5 17.1L72 17L72.5 17L73 17L73.5 17.1L74 17.2L74.5 17.3L75 17.4L75.5 17.6L76 17.9L76.5 18.1L77 18.4L77.5 18.7L78 19.1L78.5 19.4L79 19.8L79.5 20.3L80 20.7L80.5 21.2L81 21.7L81.5 22.2L82 22.7L82.5 23.2L83 23.8L83.5 24.3L84 24.9L84.5 25.4L85 26L85.5 26.6L86 27.1L86.5 27.7L87 28.2L87.5 28.8L88 29.3L88.5 29.8L89 30.3L89.5 30.8L90 31.3L90.5 31.7L91 32.2L91.5 32.6L92 32.9L92.5 33.3L93 33.6L93.5 33.9L94 34.1L94.5 34.4L95 34.6L95.5 34.7L96 34.8L96.5 34.9L97 35L97.5 35L98 35L98.5 34.9L99 34.8L99.5 34.7L100 34.6L100.5 34.4L101 34.1L101.5 33.9L102 33.6L102.5 33.3L103 32.9L103.5 32.6L104 32.2L104.5 31.7L105 31.3L105.5 30.8L106 30.3L106.5 29.8L107 29.3L107.5 28.8L108 28.2L108.5 27.7L109 27.1L109.5 26.6L110 26"
+       ],
+       [
+        "cut",
+        "M10 56L10.5 54.5L11 53.1L11.5 51.8L12 50.5L12.5 49.5L13 48.6L13.5 47.9L14 47.4L14.5 47.1L15 47L15.5 47.1L16 47.3L16.5 47.7L17 48.2L17.5 48.7L18 49.2L18.5 49.8L19 50.3L19.5 50.8L20 51.2L20.5 51.5L21 51.8L21.5 51.9L22 52L22.5 52L23 52L23.5 52L24 51.9L24.5 51.9L25 51.9L25.5 51.9L26 52L26.5 52.1L27 52.3L27.5 52.6L28 52.9L28.5 53.2L29 53.6L29.5 54L30 54.4L30.5 54.7L31 55L31.5 55.3L32 55.6L32.5 55.7L33 55.9L33.5 55.9L34 56L34.5 56L35 56L35.5 56L36 56L36.5 56.1L37 56.1L37.5 56.3L38 56.4L38.5 56.7L39 57L39.5 57.3L40 57.6L40.5 58L41 58.4L41.5 58.8L42 59.1L42.5 59.4L43 59.7L43.5 59.9L44 60L44.5 60.1L45 60.1L45.5 60.1L46 60.1L46.5 60L47 60L47.5 60L48 60L48.5 60.1L49 60.2L49.5 60.5L50 60.8L50.5 61.2L51 61.7L51.5 62.2L52 62.8L52.5 63.3L53 63.8L53.5 64.3L54 64.7L54.5 64.9L55 65L55.5 64.9L56 64.6L56.5 64.1L57 63.4L57.5 62.5L58 61.5L58.5 60.2L59 58.9L59.5 57.5L60 56L60.5 54.5L61 53.1L61.5 51.8L62 50.5L62.5 49.5L63 48.6L63.5 47.9L64 47.4L64.5 47.1L65 47L65.5 47.1L66 47.3L66.5 47.7L67 48.2L67.5 48.7L68 49.2L68.5 49.8L69 50.3L69.5 50.8L70 51.2L70.5 51.5L71 51.8L71.5 51.9L72 52L72.5 52L73 52L73.5 52L74 51.9L74.5 51.9L75 51.9L75.5 51.9L76 52L76.5 52.1L77 52.3L77.5 52.6L78 52.9L78.5 53.2L79 53.6L79.5 54L80 54.4L80.5 54.7L81 55L81.5 55.3L82 55.6L82.5 55.7L83 55.9L83.5 55.9L84 56L84.5 56L85 56L85.5 56L86 56L86.5 56.1L87 56.1L87.5 56.3L88 56.4L88.5 56.7L89 57L89.5 57.3L90 57.6L90.5 58L91 58.4L91.5 58.8L92 59.1L92.5 59.4L93 59.7L93.5 59.9L94 60L94.5 60.1L95 60.1L95.5 60.1L96 60.1L96.5 60L97 60L97.5 60L98 60L98.5 60.1L99 60.2L99.5 60.5L100 60.8L100.5 61.2L101 61.7L101.5 62.2L102 62.8L102.5 63.3L103 63.8L103.5 64.3L104 64.7L104.5 64.9L105 65L105.5 64.9L106 64.6L106.5 64.1L107 63.4L107.5 62.5L108 61.5L108.5 60.2L109 58.9L109.5 57.5L110 56"
+       ]
+      ],
+      "text": [
+       [
+        35,
+        12,
+        "flute"
+       ],
+       [
+        35,
+        76,
+        "violin"
+       ]
+      ],
+      "caption": "Two waves, one above the other. Both repeat in the same distance, so they are the same note. The flute's wave is a smooth curve. The violin's wave is jagged."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Eyes shut, ears open",
+     "need": "Two or three people, your voice, a spoon, and a few things to tap: a steel tumbler, a wooden door, a plastic box, a glass.",
+     "steps": [
+      {
+       "t": "Shut your eyes. Your helpers take turns, in an order you do not know, to sing one note on 'aa'. They should try to sing the same note at the same loudness. Guess who it was each time. Do six turns."
+      },
+      {
+       "t": "Now you sing one steady, comfortable note, and without changing the note or the loudness, slowly change your mouth: 'aa', 'ee', 'oo', 'mm'. The note is the same. What changed?"
+      },
+      {
+       "t": "Sing a low steady note and glide very slowly between 'oo' and 'ee', moving only your tongue and lips. Listen for a faint, whistling higher sound that moves as your mouth changes. It is hard to catch, and a quiet room helps."
+      },
+      {
+       "t": "Tap each of your objects gently with the spoon. Which ones ring with a clear note you could hum, and which only go 'thud' or 'tock'?"
+      }
+     ],
+     "record": [
+      {
+       "k": "whoRight",
+       "label": "Times you guessed the singer correctly",
+       "unit": "of 6"
+      },
+      {
+       "k": "ringers",
+       "label": "How many of your objects rang with a clear note",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A sound engineer records one note on a piano and one on a flute, then snips off the very first moment of each, where the note begins. She plays what is left to listeners. What happens?",
+     "options": [
+      "They tell the instruments apart more easily",
+      "They find it much harder to tell which is which",
+      "It makes no difference"
+     ],
+     "answer": 1,
+     "why": "In listening tests of this kind since the 1960s, people have often named the wrong instrument once the start of the note was removed. The first instant, when the hammer hits or the breath begins, carries a large part of what makes an instrument sound like itself. If you chose 'no difference', you were reasoning well from what you knew: the steady part of the wave matters too. It is just not the whole story."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 88,
+      "label": "How much of the overtones is mixed in",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "items": [
+       [
+        "thin",
+        "M34 14H116",
+        "M34 14H116"
+       ],
+       [
+        "thin",
+        "M34 44H116",
+        "M34 44H116"
+       ],
+       [
+        "thin",
+        "M34 74H116",
+        "M34 74H116"
+       ],
+       [
+        "cut",
+        "M34 14L35.1 13L36.3 11.9L37.4 11L38.6 10.1L39.7 9.4L40.8 8.8L42 8.4L43.1 8.1L44.2 8L45.4 8.1L46.5 8.4L47.7 8.8L48.8 9.4L49.9 10.1L51.1 11L52.2 11.9L53.4 13L54.5 14L55.6 15L56.8 16.1L57.9 17L59.1 17.9L60.2 18.6L61.3 19.2L62.5 19.6L63.6 19.9L64.8 20L65.9 19.9L67 19.6L68.2 19.2L69.3 18.6L70.4 17.9L71.6 17L72.7 16.1L73.9 15L75 14L76.1 13L77.3 11.9L78.4 11L79.6 10.1L80.7 9.4L81.8 8.8L83 8.4L84.1 8.1L85.2 8L86.4 8.1L87.5 8.4L88.7 8.8L89.8 9.4L90.9 10.1L92.1 11L93.2 11.9L94.4 13L95.5 14L96.6 15L97.8 16.1L98.9 17L100.1 17.9L101.2 18.6L102.3 19.2L103.5 19.6L104.6 19.9L105.8 20L106.9 19.9L108 19.6L109.2 19.2L110.3 18.6L111.4 17.9L112.6 17L113.7 16.1L114.9 15L116 14",
+        "M34 14L35.1 13L36.3 11.9L37.4 11L38.6 10.1L39.7 9.4L40.8 8.8L42 8.4L43.1 8.1L44.2 8L45.4 8.1L46.5 8.4L47.7 8.8L48.8 9.4L49.9 10.1L51.1 11L52.2 11.9L53.4 13L54.5 14L55.6 15L56.8 16.1L57.9 17L59.1 17.9L60.2 18.6L61.3 19.2L62.5 19.6L63.6 19.9L64.8 20L65.9 19.9L67 19.6L68.2 19.2L69.3 18.6L70.4 17.9L71.6 17L72.7 16.1L73.9 15L75 14L76.1 13L77.3 11.9L78.4 11L79.6 10.1L80.7 9.4L81.8 8.8L83 8.4L84.1 8.1L85.2 8L86.4 8.1L87.5 8.4L88.7 8.8L89.8 9.4L90.9 10.1L92.1 11L93.2 11.9L94.4 13L95.5 14L96.6 15L97.8 16.1L98.9 17L100.1 17.9L101.2 18.6L102.3 19.2L103.5 19.6L104.6 19.9L105.8 20L106.9 19.9L108 19.6L109.2 19.2L110.3 18.6L111.4 17.9L112.6 17L113.7 16.1L114.9 15L116 14"
+       ],
+       [
+        "cut",
+        "M34 44L35.1 44L36.3 44L37.4 44L38.6 44L39.7 44L40.8 44L42 44L43.1 44L44.2 44L45.4 44L46.5 44L47.7 44L48.8 44L49.9 44L51.1 44L52.2 44L53.4 44L54.5 44L55.6 44L56.8 44L57.9 44L59.1 44L60.2 44L61.3 44L62.5 44L63.6 44L64.8 44L65.9 44L67 44L68.2 44L69.3 44L70.4 44L71.6 44L72.7 44L73.9 44L75 44L76.1 44L77.3 44L78.4 44L79.6 44L80.7 44L81.8 44L83 44L84.1 44L85.2 44L86.4 44L87.5 44L88.7 44L89.8 44L90.9 44L92.1 44L93.2 44L94.4 44L95.5 44L96.6 44L97.8 44L98.9 44L100.1 44L101.2 44L102.3 44L103.5 44L104.6 44L105.8 44L106.9 44L108 44L109.2 44L110.3 44L111.4 44L112.6 44L113.7 44L114.9 44L116 44",
+        "M34 44L35.1 41L36.3 38.9L37.4 38.1L38.6 38.8L39.7 40.6L40.8 42.7L42 44.5L43.1 45.7L44.2 46L45.4 45.8L46.5 45.5L47.7 45.3L48.8 45.4L49.9 45.7L51.1 45.9L52.2 45.7L53.4 45L54.5 44L55.6 43L56.8 42.3L57.9 42.1L59.1 42.3L60.2 42.6L61.3 42.7L62.5 42.5L63.6 42.2L64.8 42L65.9 42.3L67 43.5L68.2 45.3L69.3 47.4L70.4 49.2L71.6 49.9L72.7 49.1L73.9 47L75 44L76.1 41L77.3 38.9L78.4 38.1L79.6 38.8L80.7 40.6L81.8 42.7L83 44.5L84.1 45.7L85.2 46L86.4 45.8L87.5 45.5L88.7 45.3L89.8 45.4L90.9 45.7L92.1 45.9L93.2 45.7L94.4 45L95.5 44L96.6 43L97.8 42.3L98.9 42.1L100.1 42.3L101.2 42.6L102.3 42.7L103.5 42.5L104.6 42.2L105.8 42L106.9 42.3L108 43.5L109.2 45.3L110.3 47.4L111.4 49.2L112.6 49.9L113.7 49.1L114.9 47L116 44"
+       ],
+       [
+        "cut",
+        "M34 74L35.1 73L36.3 71.9L37.4 71L38.6 70.1L39.7 69.4L40.8 68.8L42 68.4L43.1 68.1L44.2 68L45.4 68.1L46.5 68.4L47.7 68.8L48.8 69.4L49.9 70.1L51.1 71L52.2 71.9L53.4 73L54.5 74L55.6 75L56.8 76.1L57.9 77L59.1 77.9L60.2 78.6L61.3 79.2L62.5 79.6L63.6 79.9L64.8 80L65.9 79.9L67 79.6L68.2 79.2L69.3 78.6L70.4 77.9L71.6 77L72.7 76.1L73.9 75L75 74L76.1 73L77.3 71.9L78.4 71L79.6 70.1L80.7 69.4L81.8 68.8L83 68.4L84.1 68.1L85.2 68L86.4 68.1L87.5 68.4L88.7 68.8L89.8 69.4L90.9 70.1L92.1 71L93.2 71.9L94.4 73L95.5 74L96.6 75L97.8 76.1L98.9 77L100.1 77.9L101.2 78.6L102.3 79.2L103.5 79.6L104.6 79.9L105.8 80L106.9 79.9L108 79.6L109.2 79.2L110.3 78.6L111.4 77.9L112.6 77L113.7 76.1L114.9 75L116 74",
+        "M34 74L35.1 70L36.3 66.8L37.4 65.1L38.6 64.9L39.7 66L40.8 67.5L42 68.9L43.1 69.8L44.2 70L45.4 69.9L46.5 69.8L47.7 70.1L48.8 70.8L49.9 71.9L51.1 72.9L52.2 73.6L53.4 73.9L54.5 74L55.6 74.1L56.8 74.4L57.9 75.1L59.1 76.1L60.2 77.2L61.3 77.9L62.5 78.2L63.6 78.1L64.8 78L65.9 78.2L67 79.1L68.2 80.5L69.3 82L70.4 83.1L71.6 82.9L72.7 81.2L73.9 78L75 74L76.1 70L77.3 66.8L78.4 65.1L79.6 64.9L80.7 66L81.8 67.5L83 68.9L84.1 69.8L85.2 70L86.4 69.9L87.5 69.8L88.7 70.1L89.8 70.8L90.9 71.9L92.1 72.9L93.2 73.6L94.4 73.9L95.5 74L96.6 74.1L97.8 74.4L98.9 75.1L100.1 76.1L101.2 77.2L102.3 77.9L103.5 78.2L104.6 78.1L105.8 78L106.9 78.2L108 79.1L109.2 80.5L110.3 82L111.4 83.1L112.6 82.9L113.7 81.2L114.9 78L116 74"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        16,
+        "the note"
+       ],
+       [
+        16,
+        46,
+        "overtones"
+       ],
+       [
+        16,
+        76,
+        "you hear"
+       ]
+      ],
+      "caption": "Three waves, one above the other. The top wave is the note you name, a smooth wave that stays the same. The middle wave is three quieter, faster waves added together: 2, 3 and 4 times as fast. The bottom wave is the top one plus the middle one. As the slider moves up, the middle wave grows and the bottom wave turns from smooth to bumpy.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No overtones: one smooth wave, a thin, pure sound like a tuning fork or a soft flute."
+       },
+       {
+        "at": [
+         1,
+         4
+        ],
+        "say": "A few overtones mixed in. The wave starts to wobble, and the sound gets a little richer."
+       },
+       {
+        "at": [
+         5,
+         9
+        ],
+        "say": "More overtones. The bottom wave is the top wave with the middle waves added to it, point by point. It is bumpy now."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "All the overtones, each smaller than the one before: 2, 3 and 4 times as fast. This bumpy wave is like the sound of a bowed string. The note is still the top wave's note."
+       }
+      ]
+     },
+     "do": "Slide the overtones up from nothing to all. The top wave never changes. Watch the middle wave grow, and watch the bottom wave, which is the top one plus the middle one.",
+     "see": "A real string does exactly that. It swings as a whole, and at the same time in two halves, in three thirds and in smaller parts. The whole-string swing is the note you name. The others are quieter, higher notes riding on top of it, called overtones. Add them together and the smooth wave becomes a bumpy one, like the violin's wave in the picture above. The note stays the same; the bumpiness is what your ear hears as the colour of the sound. Here each overtone is as strong as one over its number, a bowed string's recipe. A flute has fewer and weaker overtones."
+    },
+    {
+     "type": "know",
+     "title": "One note is many notes",
+     "text": "When a string plays Sa, it is not making one vibration only. It shakes along its whole length, and that gives the note you hear and name. This is called the fundamental. At the same time it shakes in halves, at twice the frequency, in thirds, at three times, in quarters, at four times, and so on. These are the overtones.\n\nYou do not hear them as separate notes. Your brain blends them into one note with a colour. A flute played softly gives a strong fundamental and only a little of the overtones, so its sound is smooth and clear. On a violin, the bow grips the string, drags it, lets it slip, and grips it again, hundreds of times a second. That jerky motion puts in many strong overtones, and the sound is rich and bright.\n\nYour mouth is an overtone mixer. When you changed from 'aa' to 'ee', your vocal folds kept making the same buzz. The shape of your mouth made some overtones stronger and others weaker. That is all that a vowel is. The faint whistle you listened for was a single overtone picked out by your mouth. Singers in Tuva and Mongolia have made an art of this, sounding a low drone and a clear whistling tune above it at once.\n\nMost drums are different. A plain drum skin's overtones are not at twice and three times its fundamental but at awkward in-between numbers, so the ear cannot settle on one note. That is the 'thud'. The tabla and the mridangam are exceptions, and the people block below says why.\n\nHere is what we know so far. The mix of overtones is a large part of a sound's colour, but not all of it. How the note starts, how it wobbles and fades, and the breath or bow noise around it all matter. Nobody has found one number that measures colour in the way hertz measures pitch and decibels measure loudness.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M10 16Q46 6 82 16Q46 26 10 16"
+       ],
+       [
+        "cut",
+        "M10 40Q28 32 46 40Q28 48 10 40M46 40Q64 32 82 40Q64 48 46 40"
+       ],
+       [
+        "cut",
+        "M10 64Q22 58 34 64Q22 70 10 64M34 64Q46 58 58 64Q46 70 34 64M58 64Q70 58 82 64Q70 70 58 64"
+       ],
+       [
+        "thin",
+        "M10 16H82M10 40H82M10 64H82"
+       ]
+      ],
+      "text": [
+       [
+        101,
+        18,
+        "whole"
+       ],
+       [
+        101,
+        42,
+        "halves"
+       ],
+       [
+        101,
+        66,
+        "thirds"
+       ]
+      ],
+      "caption": "Three ways one string shakes at the same time. At the top, as a whole, with one wide bulge. In the middle, in two halves. At the bottom, in three thirds."
+     },
+     "unit": "sci.sound.adding-waves"
+    },
+    {
+     "type": "math",
+     "title": "The overtone ladder",
+     "text": "The overtones of a string or a pipe sit at whole-number multiples of the fundamental: 2 times, 3 times, 4 times and so on. That makes them a times table. And hidden in that table are the ratios from session 3.",
+     "worked": [
+      {
+       "t": "A low Sa at 120 Hz. Its overtones:",
+       "eq": "240, 360, 480, 600, 720 Hz"
+      },
+      {
+       "t": "240 is 2 × 120: the upper Sa."
+      },
+      {
+       "t": "360 compared with 240 is 3:2. That is the Pa above the upper Sa.",
+       "eq": "360 ÷ 240 = 3 ÷ 2"
+      },
+      {
+       "t": "480 is Sa again. 600 compared with 480 is 5:4, which is a Ga.",
+       "eq": "600 ÷ 480 = 5 ÷ 4"
+      },
+      {
+       "t": "So a single Sa, sounded alone, already carries its own Pa and Ga faintly inside it. Listen closely to a tanpura and you can hear them."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A note is 100 Hz. Write its first five overtones.",
+       "a": "200, 300, 400, 500, 600 Hz.",
+       "hint": "The times table of 100, starting from 2."
+      },
+      {
+       "q": "A string's fundamental is 110 Hz. Which multiple gives 440 Hz?",
+       "a": "The 4th: 110 × 4 = 440.",
+       "hint": "440 ÷ 110."
+      },
+      {
+       "q": "Two overtones of the same note are 300 Hz and 200 Hz. What is the ratio between them, and which step from session 3 is that?",
+       "a": "3:2. That is the step from Sa to Pa.",
+       "hint": "Divide both by 100."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The mridangam and tabla makers; C. V. Raman and Sivakali Kumar",
+     "when": "Makers: for centuries. Raman and Kumar's first report: 1920",
+     "where": "Thanjavur and many other towns; Kolkata",
+     "text": "Look at a mridangam or a tabla and you will see a black disc in the middle of the playing skin. The makers build it up by hand, in many thin layers, from a paste of cooked rice and a dark mineral powder, rubbing each layer smooth with a stone. The disc adds weight to the middle of the skin. That weight shifts the skin's awkward overtones until they fall close to 2, 3, 4 and 5 times the fundamental, like a string's. And so these drums can be tuned to the singer's Sa and ring with a clear note.\n\nIn 1920, in Kolkata, the physicist C. V. Raman and his co-worker Sivakali Kumar reported in the journal Nature that these Indian drums, unlike the ordinary drums described in the physics books of the time, have overtones in a musical series. In later work Raman sprinkled fine sand on the skin, sounded the drum, and watched the sand gather into patterns that showed how the skin was moving.",
+     "credit": "Raman explained what the makers had already achieved by ear and hand, generations earlier. Many of those makers came from communities pushed to the bottom by caste, partly because the work means handling animal skin. The singer T. M. Krishna's book 'Sebastian and Sons' (2020) tells the story of one such family of mridangam makers in Thanjavur, whose drums were played by the most famous artists while the makers stayed unnamed."
+    },
+    {
+     "type": "open",
+     "q": "Can the colour of a sound be measured, and is there such a thing as a beautiful tone?",
+     "views": [
+      {
+       "who": "Hermann von Helmholtz, writing in Germany in 1863",
+       "view": "Colour is a recipe. Say how strong each overtone is, and you have described the sound."
+      },
+      {
+       "who": "Later researchers such as John Grey and Stephen McAdams",
+       "view": "When listeners judge how alike two instruments sound, they use several things at once: brightness, how sharply the note begins, and how the overtones change while it lasts. Colour has several measures, not one."
+      },
+      {
+       "who": "Instrument makers in different traditions",
+       "view": "Beauty is not agreed. The bridge of a tanpura or a sitar is shaped to give a buzzing shimmer, called jawari, which Indian musicians prize. Many European makers work to remove every buzz. Makers of the mbira in southern Africa fix shells or bottle tops to the instrument so that it rattles as it rings."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Collect six sounds from around you, such as a spoon on steel, a door, a voice or a bird. For each, write three things: is it high or low, is it loud or soft, and one word of your own for its colour. You may invent the words. Then draw the three ways a string shakes at once.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "beat",
+   "n": 7,
+   "title": "How fast is a song?",
+   "question": "What is a beat, how do you measure the speed of a song, and what happens to the notes when you sing twice as fast?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put on any song and watch a room full of people. Feet tap, heads nod, and they all do it at the same moments, without anyone giving a signal. Underneath the tune there is a steady pulse, like a heartbeat, and everyone has found it. Today is a maths session. You measure that pulse, and then you cut it into pieces.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 30H110M10 58H110"
+       ],
+       [
+        "cut",
+        "M10 20V30M35 20V30M60 20V30M85 20V30M110 20V30"
+       ],
+       [
+        "red",
+        "M10 50V58M22.5 50V58M35 50V58M47.5 50V58M60 50V58M72.5 50V58M85 50V58M97.5 50V58M110 50V58"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "one clap on each beat"
+       ],
+       [
+        60,
+        72,
+        "two notes in each beat"
+       ]
+      ],
+      "caption": "Two rows of marks along a line of time. The top row has evenly spaced marks, one for each beat. The bottom row has twice as many marks in the same space: two notes in every beat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Beats in a minute",
+     "need": "A clock or timer that shows seconds, a slow song and a fast song you like, and a helper.",
+     "steps": [
+      {
+       "t": "Find your pulse on your wrist or at the side of your neck. Count the beats for 15 seconds while your helper watches the clock. Multiply by 4. That is your heartbeat for one minute."
+      },
+      {
+       "t": "Play the slow song, perhaps a lullaby. Tap along until your tapping feels steady. Then count your taps for 15 seconds and multiply by 4."
+      },
+      {
+       "t": "Do the same with the fast song."
+      },
+      {
+       "t": "Now clap a slow, steady beat. On every clap say 'ta'. Keep the claps exactly as they are, and say 'ta-ka' on every clap: two sounds for each. Then 'ta-ka-di-mi': four for each. The claps must not speed up. Only your tongue does."
+      },
+      {
+       "t": "Last, try 'ta-ki-ta', three even sounds for each clap. This one feels quite different."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseBpm",
+       "label": "Your heartbeat",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "slowBpm",
+       "label": "Your slow song",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "fastBpm",
+       "label": "Your fast song",
+       "unit": "beats a minute"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Ammu claps a steady 60 claps a minute and says 'ta-ka-di-mi' on every clap. How many syllables does she say in one minute?",
+     "options": [
+      "60",
+      "120",
+      "240"
+     ],
+     "answer": 2,
+     "why": "Four syllables fit inside every clap, so 60 × 4 = 240. The claps did not get faster. The beat was cut into quarters. If you said 120, you were thinking of 'ta-ka', which cuts each beat in half."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "swing",
+      "length": [
+       0.2,
+       2,
+       1
+      ]
+     },
+     "do": "Slide the string length to about 1 metre and read how long one full swing takes. Clap each time the weight reaches either end. Then slide to about 0.25 metres and clap again.",
+     "see": "A swinging weight keeps very steady time, so it can be a clock for music. At about 1 metre, a full swing there and back takes about 2 seconds, so the weight reaches an end once a second: 60 claps a minute. At about a quarter of a metre, a full swing takes about 1 second and you clap 120 times a minute. A quarter of the length gives double the speed. The first machines for keeping musical time, called metronomes, were swinging weights like this one."
+    },
+    {
+     "type": "know",
+     "title": "Beat, tempo, and pieces of a beat",
+     "text": "The steady pulse under a piece of music is the beat. How fast the beats come is the tempo, and it is measured in beats per minute, written BPM. Your pulse was {pulseBpm} beats a minute, your slow song {slowBpm} and your fast song {fastBpm}.\n\nNotes do not have to last exactly one beat. A note can last two beats, or half a beat, or a quarter. This is where music is made of fractions. 'Ta-ka' is two half-beats. 'Ta-ka-di-mi' is four quarter-beats. Two halves, or four quarters, or a half and two quarters, always add up to one whole beat.\n\nCarnatic students practise every exercise in three speeds: first one note to a beat, then two, then four, while the hand keeps the same steady count. Hindustani musicians call the doubled speed dugun and the fourfold speed chaugun. Western music has its own names for the same halving: a crotchet for one beat, a quaver for half, a semiquaver for a quarter. The words differ. The cutting in half is the same.\n\nThree to a beat, 'ta-ki-ta', is different. Thirds do not come from halving, and that is why the pattern feels as if it rolls.\n\nSilence counts as well. A gap that lasts one beat takes up exactly as much time as a note that lasts one beat.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "Beats per minute",
+     "text": "Three sums are all you need: from a short count to a full minute, from tempo to the length of one beat, and from tempo to the number of beats in a song.",
+     "worked": [
+      {
+       "t": "Meenu counts 22 taps in 15 seconds. There are four lots of 15 seconds in a minute.",
+       "eq": "22 × 4 = 88 BPM"
+      },
+      {
+       "t": "At 60 BPM each beat lasts 1 second. At 120 BPM:",
+       "eq": "60 ÷ 120 = half a second"
+      },
+      {
+       "t": "At 120 BPM, a quarter-beat note lasts:",
+       "eq": "half a second ÷ 4 = one-eighth of a second"
+      },
+      {
+       "t": "A song 3 minutes long at 100 BPM has:",
+       "eq": "100 × 3 = 300 beats"
+      },
+      {
+       "t": "One beat can be filled in many ways.",
+       "eq": "½ + ½ = 1,  ¼ + ¼ + ¼ + ¼ = 1,  ½ + ¼ + ¼ = 1"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H110V22H10Z"
+       ],
+       [
+        "paper",
+        "M10 30H60V42H10Z"
+       ],
+       [
+        "paper",
+        "M60 30H110V42H60Z"
+       ],
+       [
+        "paper",
+        "M10 50H35V62H10Z"
+       ],
+       [
+        "paper",
+        "M35 50H60V62H35Z"
+       ],
+       [
+        "paper",
+        "M60 50H85V62H60Z"
+       ],
+       [
+        "paper",
+        "M85 50H110V62H85Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        18,
+        "ta"
+       ],
+       [
+        35,
+        38,
+        "ta"
+       ],
+       [
+        85,
+        38,
+        "ka"
+       ],
+       [
+        22.5,
+        58,
+        "ta"
+       ],
+       [
+        47.5,
+        58,
+        "ka"
+       ],
+       [
+        72.5,
+        58,
+        "di"
+       ],
+       [
+        97.5,
+        58,
+        "mi"
+       ],
+       [
+        60,
+        74,
+        "one beat, cut three ways"
+       ]
+      ],
+      "caption": "One beat drawn as a bar, three times. The first bar is whole and says ta. The second is cut into two halves, ta and ka. The third is cut into four quarters: ta, ka, di, mi."
+     },
+     "ask": [
+      {
+       "q": "Take the tempo of your fast song. How many beats would there be in 2 minutes of it?",
+       "a": "Multiply your number by 2. At 132 BPM, that is 264 beats.",
+       "hint": "Beats in one minute × number of minutes."
+      },
+      {
+       "q": "At 90 BPM, how long does one beat last?",
+       "a": "60 ÷ 90 = two-thirds of a second.",
+       "hint": "60 seconds shared among 90 beats."
+      },
+      {
+       "q": "You say 'ta-ka-di-mi' on every beat at 80 BPM. How many syllables in a minute?",
+       "a": "80 × 4 = 320.",
+       "hint": "Four in every beat."
+      },
+      {
+       "q": "One beat is filled with one half-beat note and some quarter-beat notes. How many quarters?",
+       "a": "Two. ½ + ¼ + ¼ = 1.",
+       "hint": "What is left after the half?"
+      },
+      {
+       "q": "Which is faster, your heartbeat or your slow song? By how many beats a minute?",
+       "a": "Subtract the smaller from the larger. Many lullabies come out close to a resting heartbeat, but not all do.",
+       "hint": "Compare your two numbers."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Dietrich Nikolaus Winkel",
+     "when": "1777 to 1826",
+     "where": "Amsterdam, the Netherlands",
+     "text": "A pendulum slow enough for music has to be long, as you saw: a metre for 60 beats a minute. Winkel, an instrument maker in Amsterdam, found a way round this in about 1814. He put a weight on both sides of the pivot, one above and one below. A rod like that swings slowly even when it is short, so the whole thing could stand on a table.\n\nA travelling showman and inventor, Johann Maelzel, saw the machine. He added a scale of numbers, took out patents in 1815, and sold it across Europe as 'Maelzel's Metronome'. Composers began to write 'M.M. 60' at the top of their music to fix the tempo.",
+     "credit": "Winkel protested, and accounts say that judges in the Netherlands agreed the invention was his. By then Maelzel's name was on every box. Long before either of them, musicians everywhere kept time with their own bodies: a tapping foot, a hand on the knee, a breath."
+    },
+    {
+     "type": "open",
+     "q": "Why can we tap along to a beat at all? Very few other animals seem to.",
+     "views": [
+      {
+       "who": "Aniruddh Patel, who studied Snowball, a cockatoo, in 2009",
+       "view": "Snowball bobbed and stepped in time to pop songs, and kept time when the songs were made faster or slower. Parrots, like humans, learn to copy sounds. Perhaps keeping a beat grows out of the brain wiring for copying sounds, linking hearing to movement."
+      },
+      {
+       "who": "Peter Cook and colleagues, who trained Ronan, a California sea lion (reported in 2013)",
+       "view": "Ronan learned to bob her head in time to music, including songs she had not heard before. Sea lions are not known to copy sounds. So the first idea cannot be the whole answer."
+      },
+      {
+       "who": "Henkjan Honing and colleagues, who studied sleeping newborn babies in 2009",
+       "view": "The babies' brains reacted when a beat was left out of a drum pattern. A feeling for the beat may be with humans from birth. It may also have built up slowly in our relatives over a very long time."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a tempo table. Write your heartbeat and at least four songs, slowest to fastest, each with its beats per minute. Beside each, write a word for how it makes you want to move. Then draw one beat as a bar, cut three ways: whole, halves and quarters.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "tala",
+   "n": 8,
+   "title": "A circle of beats",
+   "question": "What is a tala, how do you keep count of one, and when does the first beat come round again?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At a Carnatic concert, look at the listeners' hands. They tap a palm on the knee, count on their fingers, turn the hand over, and tap again, all together. At a Hindustani concert the listeners' heads all nod on the same beat, the one the tabla player and the singer have been heading towards. Everyone in the hall knows where in the cycle the music is. This is the second maths session about time. Last time you cut one beat into pieces. Now you tie beats into a loop.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M34 40A26 26 0 1 0 86 40A26 26 0 1 0 34 40Z"
+       ],
+       [
+        "fill",
+        "M56 14A4 4 0 1 0 64 14A4 4 0 1 0 56 14Z"
+       ],
+       [
+        "paper",
+        "M75.4 21.6A3 3 0 1 0 81.4 21.6A3 3 0 1 0 75.4 21.6Z"
+       ],
+       [
+        "paper",
+        "M83 40A3 3 0 1 0 89 40A3 3 0 1 0 83 40Z"
+       ],
+       [
+        "paper",
+        "M75.4 58.4A3 3 0 1 0 81.4 58.4A3 3 0 1 0 75.4 58.4Z"
+       ],
+       [
+        "dark",
+        "M57 66A3 3 0 1 0 63 66A3 3 0 1 0 57 66Z"
+       ],
+       [
+        "soft",
+        "M38.6 58.4A3 3 0 1 0 44.6 58.4A3 3 0 1 0 38.6 58.4Z"
+       ],
+       [
+        "dark",
+        "M31 40A3 3 0 1 0 37 40A3 3 0 1 0 31 40Z"
+       ],
+       [
+        "soft",
+        "M38.6 21.6A3 3 0 1 0 44.6 21.6A3 3 0 1 0 38.6 21.6Z"
+       ]
+      ],
+      "text": [
+       [
+        60.0,
+        7.0,
+        "1"
+       ],
+       [
+        84.7,
+        17.3,
+        "2"
+       ],
+       [
+        95.0,
+        42.0,
+        "3"
+       ],
+       [
+        84.7,
+        66.7,
+        "4"
+       ],
+       [
+        60.0,
+        77.0,
+        "5"
+       ],
+       [
+        35.3,
+        66.7,
+        "6"
+       ],
+       [
+        25.0,
+        42.0,
+        "7"
+       ],
+       [
+        35.3,
+        17.3,
+        "8"
+       ],
+       [
+        60,
+        39,
+        "Adi tala"
+       ],
+       [
+        60,
+        46,
+        "8 beats"
+       ]
+      ],
+      "caption": "A wheel with eight dots around it, numbered 1 to 8 clockwise from the top. Beat 1 is the largest dot. Beats 1, 5 and 7 are claps. Beats 2, 3 and 4 are finger counts. Beats 6 and 8 are waves."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Clap three talas",
+     "need": "Your two hands, and a helper.",
+     "steps": [
+      {
+       "t": "Adi tala, from Carnatic music: 8 beats. Clap your palm on your knee, then tap your little finger, ring finger and middle finger, one beat each. Clap, then wave (turn your palm up). Clap, wave. Say the numbers 1 to 8 as you go. Keep going round until you can do ten cycles without losing your place."
+      },
+      {
+       "t": "Teental, from Hindustani music: 16 beats in four groups of four. Clap on beat 1, clap on beat 5, wave on beat 9, clap on beat 13. When that is steady, say the drum words instead of numbers: 'dha dhin dhin dha, dha dhin dhin dha, dha tin tin ta, ta dhin dhin dha'.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M6 32H12V44H6Z"
+         ],
+         [
+          "paper",
+          "M12 32H18V44H12Z"
+         ],
+         [
+          "paper",
+          "M18 32H24V44H18Z"
+         ],
+         [
+          "paper",
+          "M24 32H30V44H24Z"
+         ],
+         [
+          "fill",
+          "M34 32H40V44H34Z"
+         ],
+         [
+          "paper",
+          "M40 32H46V44H40Z"
+         ],
+         [
+          "paper",
+          "M46 32H52V44H46Z"
+         ],
+         [
+          "paper",
+          "M52 32H58V44H52Z"
+         ],
+         [
+          "soft",
+          "M62 32H68V44H62Z"
+         ],
+         [
+          "soft",
+          "M68 32H74V44H68Z"
+         ],
+         [
+          "soft",
+          "M74 32H80V44H74Z"
+         ],
+         [
+          "soft",
+          "M80 32H86V44H80Z"
+         ],
+         [
+          "fill",
+          "M90 32H96V44H90Z"
+         ],
+         [
+          "paper",
+          "M96 32H102V44H96Z"
+         ],
+         [
+          "paper",
+          "M102 32H108V44H102Z"
+         ],
+         [
+          "paper",
+          "M108 32H114V44H108Z"
+         ]
+        ],
+        "text": [
+         [
+          18,
+          26,
+          "clap"
+         ],
+         [
+          46,
+          26,
+          "clap"
+         ],
+         [
+          74,
+          26,
+          "wave"
+         ],
+         [
+          102,
+          26,
+          "clap"
+         ],
+         [
+          18,
+          54,
+          "1 to 4"
+         ],
+         [
+          46,
+          54,
+          "5 to 8"
+         ],
+         [
+          74,
+          54,
+          "9 to 12"
+         ],
+         [
+          102,
+          54,
+          "13 to 16"
+         ]
+        ],
+        "caption": "Teental drawn as sixteen boxes in four groups of four. The first, second and fourth groups begin with a clap. The third group, beats 9 to 12, begins with a wave."
+       }
+      },
+      {
+       "t": "Rupak, from Hindustani music: 7 beats, grouped 3 + 2 + 2. Wave on beat 1, clap on beat 4, clap on beat 6. Its drum words are 'tin tin na, dhin na, dhin na'. Seven feels lopsided at first. Give it a few minutes."
+      },
+      {
+       "t": "Now two things at once. Your helper keeps Adi tala, counting 1 to 8 aloud. You say 'ta-ki-ta' over and over, one syllable on each beat, starting with 'ta' on beat 1. Count how many beats go by before your 'ta' lands on beat 1 again."
+      }
+     ],
+     "record": [
+      {
+       "k": "adiCycles",
+       "label": "Cycles of Adi tala you kept without losing your place",
+       "unit": "cycles"
+      },
+      {
+       "k": "meet",
+       "label": "Beats before 'ta' landed on beat 1 again",
+       "unit": "beats"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "'Ta-ka-di-mi-ta' is a pattern 5 beats long. Adi tala is 8 beats long. They start together on beat 1. After how many beats will they start together again?",
+     "options": [
+      "13",
+      "20",
+      "40"
+     ],
+     "answer": 2,
+     "why": "The meeting point has to be a place where both patterns have just finished, so it must be in the 5 times table and in the 8 times table. The first number in both is 40: eight rounds of the pattern and five rounds of the tala. If you said 13, you added, which is a natural first try. Clap it slowly with a helper and count."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wheel",
+      "a": [
+       7,
+       16,
+       16
+      ],
+      "b": [
+       3,
+       5,
+       3
+      ],
+      "beat": 0.5
+     },
+     "do": "Set the outer ring to 8 (Adi), 7 (Rupak) or 16 (teental) and follow the hand with your claps. Then set the inner ring to 3 or 5 and watch the two meet again on beat 1.",
+     "see": "A tala is a circle: after the last beat, the next beat is beat 1 again, called sam, where the music lands. A pattern of 3 or 5 laid over it drifts away and then meets beat 1 again, and the words say after how many beats."
+    },
+    {
+     "type": "know",
+     "title": "A tala is a cycle",
+     "text": "A tala (taal in the North) is a fixed number of beats, tied into groups, that comes round again and again. The hand movements are a way of always knowing where you are. The first beat, sam, matters most, because tunes and drum patterns are shaped to arrive on it.\n\nAdi tala has 8 beats, grouped 4 + 2 + 2. Most Carnatic songs are set to it. Teental has 16 beats, grouped 4 + 4 + 4 + 4, and is the most used tala in Hindustani music. Rupak has 7 beats, grouped 3 + 2 + 2.\n\nA warning about names. The Rupak you clapped is the Hindustani one. Carnatic music also has a tala called Rupaka, and it is a different tala: 6 beats in the formal system, and often counted as 3 in practice. The 7-beat talas of Carnatic music have other names, such as Misra Chapu. One word, two traditions, two meanings. Teachers also differ on how Rupak begins. Many count its first beat as a wave, which is unusual, since most talas begin with a clap.\n\nOther kinds of music loop time too. Western music is written in bars, most often of 4 beats, or 3 for a waltz. In much West African drumming, several players each repeat a different pattern around one short bell pattern that everyone listens to, and the patterns lock together.\n\nIf you want to make a drum and play a tala on it, there is a project for that in the Streams tab.",
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "math",
+     "title": "When do two cycles meet?",
+     "text": "Write out the times table of each length. The first number that appears in both tables is where the two patterns start together again. In your own test with 'ta-ki-ta' against Adi tala, you counted {meet} beats.",
+     "worked": [
+      {
+       "t": "'Ta-ki-ta' is 3 long: 3, 6, 9, 12, 15, 18, 21, 24… Adi tala is 8 long: 8, 16, 24…",
+       "eq": "First number in both: 24"
+      },
+      {
+       "t": "24 beats is three cycles of Adi tala and eight rounds of 'ta-ki-ta'.",
+       "eq": "24 ÷ 8 = 3 and 24 ÷ 3 = 8"
+      },
+      {
+       "t": "A pattern of 4 against Adi tala: 4, 8…",
+       "eq": "They meet after 8: every cycle"
+      },
+      {
+       "t": "A pattern of 6 against Adi tala: 6, 12, 18, 24… and 8, 16, 24…",
+       "eq": "24 again, not 6 × 8 = 48"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Was your count 24? If it was not, what might have happened?",
+       "a": "It should be 24. A different number usually means a syllable was dropped or the claps drifted. Try again more slowly.",
+       "hint": "Compare with the worked example."
+      },
+      {
+       "q": "After how many beats does 'ta-ki-ta' (3) meet teental (16) again?",
+       "a": "48 beats: three cycles of teental.",
+       "hint": "Look for the first number in the 16 times table that 3 divides."
+      },
+      {
+       "q": "After how many beats does 'ta-ka' (2) meet Rupak (7)?",
+       "a": "14 beats: two cycles of Rupak.",
+       "hint": "7 is odd, so one cycle is not enough."
+      },
+      {
+       "q": "Adi tala is played at 80 beats a minute. How long does one cycle last? How many cycles in a 4-minute song?",
+       "a": "One beat lasts 60 ÷ 80 = three-quarters of a second, so 8 beats last 6 seconds. In 4 minutes there are 320 beats, which is 40 cycles.",
+       "hint": "Use the sums from last session."
+      }
+     ]
+    },
+    {
+     "type": "math",
+     "title": "How many rhythms fit in a tala?",
+     "text": "Use just two kinds of sound: a short one that lasts 1 beat (S) and a long one that lasts 2 beats (L). In how many different ways can you fill a space of 4 beats? List them carefully and you find 5.\n\nDo the same for 1, 2 and 3 beats and a pattern appears. A rhythm either ends with a short, in which case the rest is a rhythm one beat shorter, or it ends with a long, in which case the rest is two beats shorter. So each answer is the two answers before it, added together.",
+     "worked": [
+      {
+       "t": "1 beat: S.",
+       "eq": "1 way"
+      },
+      {
+       "t": "2 beats: SS or L.",
+       "eq": "2 ways"
+      },
+      {
+       "t": "3 beats: SSS, SL, LS.",
+       "eq": "3 ways"
+      },
+      {
+       "t": "4 beats: SSSS, SSL, SLS, LSS, LL.",
+       "eq": "2 + 3 = 5 ways"
+      },
+      {
+       "t": "5 beats:",
+       "eq": "3 + 5 = 8 ways"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M34 6H44.5V15H34Z"
+       ],
+       [
+        "paper",
+        "M46 6H56.5V15H46Z"
+       ],
+       [
+        "paper",
+        "M58 6H68.5V15H58Z"
+       ],
+       [
+        "paper",
+        "M70 6H80.5V15H70Z"
+       ],
+       [
+        "paper",
+        "M34 20H44.5V29H34Z"
+       ],
+       [
+        "paper",
+        "M46 20H56.5V29H46Z"
+       ],
+       [
+        "fill",
+        "M58 20H80.5V29H58Z"
+       ],
+       [
+        "paper",
+        "M34 34H44.5V43H34Z"
+       ],
+       [
+        "fill",
+        "M46 34H68.5V43H46Z"
+       ],
+       [
+        "paper",
+        "M70 34H80.5V43H70Z"
+       ],
+       [
+        "fill",
+        "M34 48H56.5V57H34Z"
+       ],
+       [
+        "paper",
+        "M58 48H68.5V57H58Z"
+       ],
+       [
+        "paper",
+        "M70 48H80.5V57H70Z"
+       ],
+       [
+        "fill",
+        "M34 62H56.5V71H34Z"
+       ],
+       [
+        "fill",
+        "M58 62H80.5V71H58Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        13.5,
+        "1"
+       ],
+       [
+        20,
+        27.5,
+        "2"
+       ],
+       [
+        20,
+        41.5,
+        "3"
+       ],
+       [
+        20,
+        55.5,
+        "4"
+       ],
+       [
+        20,
+        69.5,
+        "5"
+       ],
+       [
+        102,
+        40,
+        "4 beats"
+       ]
+      ],
+      "caption": "The five ways to fill four beats with short and long sounds, drawn as rows of blocks. A short is a small block, a long is a block twice as wide. The rows are: four shorts; short, short, long; short, long, short; long, short, short; and two longs."
+     },
+     "ask": [
+      {
+       "q": "How many ways are there to fill 6 beats?",
+       "a": "5 + 8 = 13.",
+       "hint": "Add the answers for 4 and 5."
+      },
+      {
+       "q": "How many ways are there to fill one whole cycle of Adi tala, 8 beats?",
+       "a": "7 beats: 8 + 13 = 21. 8 beats: 13 + 21 = 34 ways.",
+       "hint": "Keep adding the last two answers."
+      },
+      {
+       "q": "Write out all 8 ways to fill 5 beats, and clap two of them.",
+       "a": "SSSSS, SSSL, SSLS, SLSS, LSSS, SLL, LSL, LLS.",
+       "hint": "Sort them by how many longs they have: none, one, two."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Virahanka, Gopala and Hemachandra",
+     "when": "Virahanka about 600 to 800 CE; Gopala about 1135; Hemachandra 1089 to 1172",
+     "where": "India; Hemachandra lived in Gujarat",
+     "text": "The numbers you just found, 1, 2, 3, 5, 8, 13, 21, 34, were worked out in India by people studying the rhythm of poetry. Sanskrit and Prakrit verse is built from short syllables and long ones that last twice as long, exactly like your S and L. Poets wanted to know how many different lines of a given length were possible.\n\nVirahanka gave the rule of adding the last two numbers. Gopala explained it more fully in about 1135, and the Jain scholar Hemachandra wrote it out again in about 1150. Earlier still, a scholar named Pingala had studied patterns of short and long syllables, though his dates are very uncertain.\n\nIn 1202 Leonardo of Pisa, known as Fibonacci, used the same numbers in a puzzle about rabbits in a book that taught Europe the Indian way of writing numbers.",
+     "credit": "Across most of the world they are called the Fibonacci numbers. Some mathematicians, the Indian-origin mathematician Manjul Bhargava among them, call them the Hemachandra numbers or the Virahanka numbers, after those who wrote about them first. They were found by listening to rhythm."
+    },
+    {
+     "type": "open",
+     "q": "Is rhythm something you count, or something you feel and speak?",
+     "views": [
+      {
+       "who": "Carnatic percussion teachers",
+       "view": "Speak it first. Students learn rhythms as spoken syllables, 'ta-ka-di-mi, ta-ki-ta', an art called solkattu or konnakol, long before they touch a drum. Counting in numbers comes second."
+      },
+      {
+       "who": "Mathematicians such as Manjul Bhargava, who also plays the tabla",
+       "view": "Rhythm is mathematics you can hear. The patterns that please the ear are full of number structure, and working out that structure opens new things to play."
+      },
+      {
+       "who": "Kofi Agawu, a scholar of music from Ghana",
+       "view": "In the West African music he studies, rhythm is tied to speech and to dancing bodies. Outsiders who write it down as counts and call it 'complicated' can miss how it is learned and what it means to the people who make it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the wheel of Adi tala with its 8 beats, and mark each as clap, finger or wave. Then draw a wheel for a tala of your own: choose the number of beats and the groups, and decide where the claps and waves go. Give it a name. You will use it in the last session.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "brain",
+   "n": 9,
+   "title": "How a song lives in your head",
+   "question": "How does your brain keep a whole song, why do some tunes get stuck, and why can music change how you feel?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have not heard a song for a year. It comes on, and every word is there, and you know what is coming a moment before it comes. Another tune gets stuck and goes round in your head all afternoon. One song makes you want to jump about, and another makes the whole room go quiet. Nothing has touched you except moving air. Today's session is about the listener: your brain and body.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 44C28 22 52 12 68 16C88 18 96 34 90 48C86 58 70 60 62 58L58 66H50L50 58C38 58 31 54 30 44Z"
+       ],
+       [
+        "fill",
+        "M47 40A3 3 0 1 0 53 40A3 3 0 1 0 47 40Z"
+       ],
+       [
+        "fill",
+        "M59 22A3 3 0 1 0 65 22A3 3 0 1 0 59 22Z"
+       ],
+       [
+        "fill",
+        "M59.4 46A2.6 2.6 0 1 0 64.6 46A2.6 2.6 0 1 0 59.4 46Z"
+       ],
+       [
+        "fill",
+        "M79 50A3 3 0 1 0 85 50A3 3 0 1 0 79 50Z"
+       ],
+       [
+        "thin",
+        "M24 40H46M62 10V18M62 50V70M86 50H97"
+       ]
+      ],
+      "text": [
+       [
+        13,
+        42,
+        "hearing"
+       ],
+       [
+        62,
+        8,
+        "moving"
+       ],
+       [
+        106,
+        52,
+        "skills"
+       ],
+       [
+        62,
+        77,
+        "feeling, deep inside"
+       ]
+      ],
+      "caption": "A rough map of a brain seen from the side, with four spots marked: hearing at the side, moving at the top, practised skills at the lower back, and feeling deep inside. Every one of these jobs really uses many parts working together."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Four tests on your own head",
+     "need": "A helper, a way to play music, three very different pieces (for example a lullaby, a fast dance song and a slow piece with no words), a clock that shows seconds, paper and pencil.",
+     "steps": [
+      {
+       "t": "The stop test. Your helper plays a song you know well and stops it suddenly in the middle of a line. Does the next bit carry on by itself in your head? Could you stop it if you tried?"
+      },
+      {
+       "t": "The third-line test. Choose another song you know by heart. Without singing or humming, say the words of its third line straight away. Then try again, starting from the beginning with the tune. Which was easier?"
+      },
+      {
+       "t": "The feelings test. Listen to each of your three pieces for one minute. After each, write one feeling word, and count your pulse for 15 seconds and multiply by 4. Your helper writes a feeling word too, without showing you. Compare at the end."
+      },
+      {
+       "t": "The practice test. Tap this new rhythm on the table: 'ta-ka, ta-ki-ta', which is 2 + 3. Do it ten times and count the slips. Do the same ten tries every day for a week and write the slips each day."
+      }
+     ],
+     "record": [
+      {
+       "k": "sameWords",
+       "label": "Pieces where you and your helper chose a similar feeling word",
+       "unit": "of 3"
+      },
+      {
+       "k": "pulseCalm",
+       "label": "Your pulse after the calmest piece",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseFast",
+       "label": "Your pulse after the liveliest piece",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "day1Slips",
+       "label": "Slips in ten tries of the new rhythm today",
+       "unit": "slips"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In 1993 a small study found that college students did slightly better on a paper-folding puzzle just after listening to ten minutes of Mozart. Newspapers announced that Mozart makes babies cleverer. What did later and larger checks find?",
+     "options": [
+      "It is true: Mozart raises intelligence for life",
+      "Little or no lasting effect. At most a short lift from being in a good, wide-awake mood",
+      "Music makes people worse at puzzles"
+     ],
+     "answer": 1,
+     "why": "The first study, by Frances Rauscher, Gordon Shaw and Katherine Ky, tested 36 adults, never babies, and the lift faded within about a quarter of an hour. When other teams repeated the test, most found a tiny effect or none, and a similar lift from anything the listener enjoyed, such as a favourite story. The idea was stretched far beyond what was measured. If you chose the first answer, so did a great many people, including some governments. Learning to play or sing is a different matter from listening for ten minutes, and it is still being studied."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Tempo of a piece of music",
+      "min": 40,
+      "max": 200,
+      "start": 100,
+      "unit": "beats a minute",
+      "show": [
+       {
+        "at": [
+         40,
+         69
+        ],
+        "say": "Slower than most resting heartbeats. Listeners in many countries call music at this speed calm, serious or sad."
+       },
+       {
+        "at": [
+         70,
+         99
+        ],
+        "say": "About the speed of a resting heart or a slow walk. Many lullabies live here."
+       },
+       {
+        "at": [
+         100,
+         129
+        ],
+        "say": "A brisk walk. People asked to tap at whatever speed feels natural often choose something near here."
+       },
+       {
+        "at": [
+         130,
+         159
+        ],
+        "say": "Fast. Hard to sit still. Listeners often call this happy or excited."
+       },
+       {
+        "at": [
+         160,
+         200
+        ],
+        "say": "Very fast. It can feel thrilling, or frantic, depending on everything else in the music."
+       }
+      ]
+     },
+     "do": "Slide to a tempo and clap along at that speed for a few seconds. Use a clock to help: 60 is one clap a second, 120 is two. Then find the tempos of the three pieces you listened to, from session 7's method.",
+     "see": "Tempo is one of the strongest clues a listener uses to say what a piece feels like. It is not the only one. Loudness, how high the notes are, how smoothly they are joined, and above all your own memories of the song can pull the other way. A fast song from a sad day can still make you sad."
+    },
+    {
+     "type": "know",
+     "title": "A song is kept in several kinds of memory",
+     "text": "Sound reaches the hearing areas at the sides of your brain, and from there the work spreads out. One kind of memory holds things you know and can say, such as the words. Another holds skills, such as how your fingers move on a flute or how your tongue says 'ta-ka-di-mi' quickly. Skill memory is built by repeating, and it runs without your having to think. Parts of the brain that deal with feeling attach a mood, and often a place and a person, to the song.\n\nA song ties all of these into a chain. Each bit of tune is the cue for the next, and the tune and rhythm cue the words. That is why the third line was hard to reach by itself and easy when you sang from the start. It is also why people in every part of the world have used songs to remember long things: times tables, the alphabet, family histories, whole epics.\n\nThe brain's cells, the neurons, pass signals to one another across tiny gaps. Each time you repeat a movement, the neurons that work together in it link a little more strongly, and they do part of this while you sleep. Your record of slips over the week will show what that looks like in numbers. Today you made {day1Slips} slips.\n\nA tune that plays itself over and over is called an earworm. Most people get them. Researchers such as Kelly Jakubowski have found that the songs people report most tend to be fairly fast, with a simple, familiar shape and one or two unusual leaps. Why the brain loops them is not known.\n\nMusic memory can be very long-lasting. Many people who have lost much of their memory through illness can still sing songs from their youth. Doctors and scientists are studying why.",
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "know",
+     "title": "Why music moves us, as far as anyone knows",
+     "text": "Music changes the body. Your pulse was {pulseCalm} after the calmest piece and {pulseFast} after the liveliest. Breathing changes too, and sometimes the hair on your arms stands up. That last feeling is called chills.\n\nIn 2011 Valorie Salimpoor and her colleagues in Montreal scanned the brains of people listening to music that gave them chills. They found that the brain released dopamine, a chemical messenger that is also released when we eat when hungry. Some of it was released a few seconds before the best moment, while the listener was waiting for it.\n\nThat fits an older idea. As you listen, your brain keeps guessing what will come next, from all the music you have ever heard. Music plays with those guesses: it makes you wait, surprises you, and then gives you what you hoped for. This is one reason a tala's arrival on the first beat feels so good, and why music from an unfamiliar tradition can feel flat at first. Your brain has not yet learned what to expect.\n\nSome of the link between sound and feeling seems to be shared widely. In 2009 Thomas Fritz played Western pieces to Mafa people in the mountains of Cameroon who had not heard such music before, and they could tell the happy, sad and frightening pieces apart more often than chance would allow. Much of it is learned, and some is yours alone.\n\nIndian tradition teaches that each raga has its own mood, and often its own time of day or season. Listeners who grow up with ragas do feel these. That is a tradition's teaching and a trained listener's experience. Science has not shown that a raga does the same thing to every human who hears it.\n\nAnd a few people in every hundred enjoy music very little, although they hear perfectly well and enjoy other things. Nothing is wrong with them. Brains differ.",
+     "unit": "sci.health.feelings-and-wellbeing"
+    },
+    {
+     "type": "people",
+     "who": "Sandra Trehub",
+     "when": "worked from the 1970s to the 2010s",
+     "where": "University of Toronto, Canada",
+     "text": "When Sandra Trehub began her research, many scientists assumed that babies hear music as a pleasant blur. She spent about forty years finding ways to ask babies who cannot yet speak. One way was to play a short tune over and over, change one note, and watch whether the baby turned to look.\n\nShe and her students found that babies only a few months old notice when a single note of a tune is changed, and when its rhythm is changed. In some tests the babies did better than adults at hearing changes in tunes from unfamiliar kinds of music, because the adults' ears had already settled into the music they grew up with.\n\nShe also recorded how parents sing to babies. In every culture her group studied, carers sing to babies in a special way: slower, higher and more loving than their ordinary singing. In one of her group's studies, babies stayed calm for much longer listening to a song than listening to someone talking.",
+     "credit": "Her findings rest on thousands of babies, and on the mothers, fathers and grandmothers who brought them in and sang. The lullaby singers of the world knew what calms a baby long before anyone measured."
+    },
+    {
+     "type": "open",
+     "q": "Why do humans have music at all?",
+     "views": [
+      {
+       "who": "Sandra Trehub, Ellen Dissanayake and others",
+       "view": "It began between carers and babies. A singing voice keeps a baby calm and close when the carer's hands are busy, and babies who were kept calm and close did well."
+      },
+      {
+       "who": "Charles Darwin, in 1871",
+       "view": "It began in courtship, as with songbirds. Our ancestors sang to charm a partner before they had words."
+      },
+      {
+       "who": "Robin Dunbar, Patrick Savage and colleagues",
+       "view": "It is for bonding in groups. Singing, drumming and dancing in time together make people feel like one body, and groups that held together did well."
+      },
+      {
+       "who": "Steven Pinker, in 1997",
+       "view": "It may have no purpose of its own. Music could be a pleasure the brain stumbled on, tickling abilities that grew for other reasons, such as language and hearing. He compared it to cheesecake."
+      },
+      {
+       "who": "What everyone agrees",
+       "view": "Songs leave no fossils. None of these ideas has been proved, and more than one may be partly right."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make two things. First, a table of your three pieces: your feeling word, your helper's feeling word and your pulse. Second, a chart for the week with the days along the bottom and your slips in the new rhythm up the side. Fill in today's point now and add one each day. At the end of the week, write what the line did.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "singers",
+   "n": 10,
+   "title": "Who else sings?",
+   "question": "Do other animals make music, and have people everywhere always made it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Before the rains, a koel calls from the top of a tree, the same rising phrase again and again, a little higher each time. At first light a magpie-robin sits on a wire and whistles one long phrase after another, hardly repeating. Nobody taught them from a book, and nobody pays them. Humans are animals who sing, and we are not the only ones.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 52H116"
+       ],
+       [
+        "fill",
+        "M52 46C50 38 62 34 70 40L84 34L74 46C70 52 56 53 52 46Z"
+       ],
+       [
+        "fill",
+        "M47 39A5 5 0 1 0 57 39A5 5 0 1 0 47 39Z"
+       ],
+       [
+        "dark",
+        "M47.4 37.5L41 39L47.4 41Z"
+       ],
+       [
+        "dark",
+        "M50.1 38A0.9 0.9 0 1 0 51.9 38A0.9 0.9 0 1 0 50.1 38Z"
+       ],
+       [
+        "thin",
+        "M60 50V52M65 50V52"
+       ],
+       [
+        "cut",
+        "M36 32Q32 39 36 46M29 28Q23 39 29 50M22 24Q14 39 22 54"
+       ]
+      ],
+      "text": [
+       [
+        90,
+        24,
+        "who is singing?"
+       ],
+       [
+        60,
+        70,
+        "listen at first light"
+       ]
+      ],
+      "caption": "A small bird perched on a wire, beak open, with curved lines spreading from the beak to show song."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Five minutes at dawn",
+     "need": "Paper, pencil, a clock, and an open window, balcony, terrace or tree to sit near, early in the morning or at dusk.",
+     "steps": [
+      {
+       "t": "Sit still and quiet for five minutes. Each time you hear a new kind of call, one you have not heard yet this morning, make a tally mark. You are counting kinds of call, not every single call."
+      },
+      {
+       "t": "Choose one singer who keeps going. Listen for two minutes. Does the singer repeat one phrase exactly, change it a little each time, or sing many different phrases?"
+      },
+      {
+       "t": "Draw one phrase as a line: up when the sound goes up, down when it falls, long for long notes, dots for short ones. You have just invented a way of writing music down."
+      },
+      {
+       "t": "Count how many phrases your singer sings in one minute. Then whistle or sing one phrase back, and see what the singer does."
+      }
+     ],
+     "record": [
+      {
+       "k": "callKinds",
+       "label": "Different kinds of call in five minutes",
+       "unit": "kinds"
+      },
+      {
+       "k": "phrases",
+       "label": "Phrases your singer sang in one minute",
+       "unit": "phrases"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "For more than a century, bird books said that among songbirds the males sing and the females mostly do not. In 2014 Karan Odom and her colleagues checked the records for 323 kinds of songbird from all over the world. In about how many did the females sing too?",
+     "options": [
+      "About 1 in 10",
+      "About 3 in 10",
+      "About 7 in 10"
+     ],
+     "answer": 2,
+     "why": "In 229 of the 323, which is 71 in every 100. The team also worked out that the female ancestors of all songbirds very probably sang. The old belief grew because the first bird books were written in Europe and North America, where female song happens to be less common, and because a singing bird was simply assumed to be male. If you guessed low, you guessed what the textbooks said. With koels, the famous rising call is the male's. The female has a quite different call of her own."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How long ago",
+      "min": 0,
+      "max": 45,
+      "start": 0,
+      "unit": "thousand years ago",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Today. Almost any music ever recorded can be heard anywhere. Sound was first recorded and played back only in 1877."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "In Italy, the monk Guido is naming ut, re, mi. In Tamil Nadu, the rock at Kudumiyanmalai was carved with rows of musical notes about three centuries earlier. Scholars differ on whether that was in the 600s or the 700s."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "In India, the Natya Shastra sets out swaras, talas and families of instruments. Tamil Sangam poems name the yazh, a harp, and many drums, among them the parai."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "At Ugarit, in today's Syria, a hymn is pressed into clay with its tuning instructions. It is the oldest written tune yet found that is nearly complete, about 3,400 years old."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "At Ur, in today's Iraq, harps and lyres decorated with gold are buried in royal graves, about 4,500 years ago."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "At Jiahu in China, people make flutes from the wing bones of red-crowned cranes, between 7,000 and 9,000 years ago. Some can still be played."
+       },
+       {
+        "at": [
+         10,
+         34
+        ],
+        "say": "Almost nothing survives from here. Voices, clapping hands, skin drums, rattles and bamboo flutes all rot away. No finds does not mean no music."
+       },
+       {
+        "at": [
+         35,
+         45
+        ],
+        "say": "In caves in the south of Germany, people make flutes from a vulture's wing bone and from mammoth ivory. They are the oldest instruments that everyone agrees are instruments."
+       }
+      ]
+     },
+     "do": "Slide back in time and read what has been found at each stop. Notice how long the silent stretch is.",
+     "see": "The record of music depends on what lasts in the ground: bone, bronze, clay, stone. Singing must be far older than any flute, because every human group ever met has songs. But a song leaves nothing behind for an archaeologist to dig up."
+    },
+    {
+     "type": "know",
+     "title": "Animals who sing",
+     "text": "Songbirds have a voice box of a different design from ours, deep in the chest where the windpipe splits in two. It is called the syrinx. The two sides can work separately, so some birds sing two notes at once and make a duet with themselves.\n\nYoung songbirds learn their songs. A chick listens to the adults around, then babbles, rather as a human baby does, and practises for weeks until the song comes out right. Because songs are learned, birds of one kind who live in different places can have different local versions, like accents.\n\nHumpback whales sing long songs built of phrases and themes that repeat in order. A song can last many minutes, and a whale may repeat the song for hours. All the singers in one part of the ocean sing nearly the same song, and the song slowly changes from year to year. In 2011 Ellen Garland and her colleagues showed that new songs can spread across the South Pacific, from the whales near Australia eastwards from one group to the next, like a hit tune. As far as is known it is the male humpbacks who sing these songs, and why they do is still argued over.\n\nIn the forests of Northeast India, pairs of hoolock gibbons, the only apes in India apart from humans, sing loud duets in the morning, the female and the male answering each other. Male mice sing too, in notes too high for human ears. Elephants call to each other in rumbles too low for us to hear.\n\nSo are these songs music? Read the open question before you decide.",
+     "unit": "sci.animal-behaviour.animal-communication"
+    },
+    {
+     "type": "know",
+     "title": "Music in every place where people live",
+     "text": "In 2019 a team led by Samuel Mehr studied written records of 315 societies from every part of the world. Every one of them had music. Lullabies, dance songs, healing songs and love songs turned up again and again, and listeners could often tell which kind a song was without knowing its language.\n\nBut the music itself differs wonderfully. Here are a few of its homes, each described too briefly.\n\nCarnatic music, of South India, is built on raga and tala, with the voice at the centre, and with the veena, the violin, the flute and the mridangam. Hindustani music, of North India, Pakistan and Bangladesh, shares the ideas of raga and tala and has grown its own forms and instruments, such as the sitar, the sarod and the tabla.\n\nAround and beneath these are hundreds of community traditions, sung by far more people: villu paatu, the bow-song stories of Tamil Nadu; the parai drums; the chenda ensembles of Kerala; the Baul singers of Bengal; the Manganiyar and Langa musicians of Rajasthan; lavani in Maharashtra; pandavani in Chhattisgarh; the Bihu songs of Assam; the songs of Naga, Khasi and Mizo villages. 'Classical' and 'folk' are labels about status. They do not measure skill.\n\nWestern classical music, which grew in Europe, is written down in great detail and stacks different notes on top of each other at the same moment. This is called harmony. In West Africa, drummers layer several rhythms at once, and families of musician-historians called jeli or griots keep centuries of history in song, with instruments such as the kora, a harp with 21 strings. In Java and Bali, the gamelan is an orchestra of bronze gongs and keys. Arab, Turkish and Persian music uses notes between the piano's keys. In the Andes, panpipe players share one tune between two players, each holding half the notes.\n\nNo one of these is the root of the others."
+    },
+    {
+     "type": "people",
+     "who": "Katy Payne",
+     "when": "born 1937",
+     "where": "United States; she worked at sea off Bermuda and Hawaii, and later with elephants",
+     "text": "Katy Payne studied both music and biology. In the late 1960s she and Roger Payne listened to underwater recordings of humpback whales and realised, with Scott McVay, that the long strings of moans and cries repeated in a fixed order. They were songs. The report was published in 1971, and a record of the songs was heard by millions of people and helped to turn the world against whale hunting.\n\nKaty Payne then did the slow work. She compared recordings from many years, drawing each song out by hand as a picture, and found that every whale in a group changes the song in the same way as the months pass, so that after some years the song is entirely new. With Linda Guinee she found that the songs contain repeated endings rather like rhymes.\n\nIn 1984, standing beside the elephants at a zoo, she felt a throbbing in the air and guessed that they were calling in sounds too low for humans to hear. Recordings proved her right.",
+     "credit": "The first whale recordings were made by Frank Watlington, a navy engineer in Bermuda who was listening for submarines. He kept them private for years so that whalers could not use them to find the whales, and then gave them to the Paynes. The discovery of whale song is often told as Roger Payne's alone."
+    },
+    {
+     "type": "history",
+     "title": "The oldest instruments, and one that is argued over",
+     "text": "In 2008, in a cave called Hohle Fels in the south of Germany, a team led by Nicholas Conard found pieces of a flute made from the wing bone of a griffon vulture. Put together, it is about 22 centimetres long and has five finger holes and a notched end to blow across. It was made between about 35,000 and 40,000 years ago. Sources give slightly different ages, because dating things so old is hard. Flutes carved from mammoth ivory were found in caves nearby.\n\nA flute with five finger holes is not a first try. Whoever made it already knew what holes do, which means people had been making flutes, from wood, reed or bamboo, long before.\n\nThere may be an older one. In 1995, in the cave of Divje Babe in Slovenia, Ivan Turk found the thigh bone of a young cave bear with holes in a row, in a layer about 50,000 years old or more, from a time when Neanderthals lived there. Turk and others say it is a flute made by Neanderthals. Other researchers, including Cajus Diedrich in 2015, say the holes are tooth marks left by hyenas chewing the bone. The question is not settled.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M16 36H100C106 36 106 46 100 46H16L20 41Z"
+       ],
+       [
+        "dark",
+        "M38.2 41A1.8 1.8 0 1 0 41.8 41A1.8 1.8 0 1 0 38.2 41Z"
+       ],
+       [
+        "dark",
+        "M50.2 41A1.8 1.8 0 1 0 53.8 41A1.8 1.8 0 1 0 50.2 41Z"
+       ],
+       [
+        "dark",
+        "M62.2 41A1.8 1.8 0 1 0 65.8 41A1.8 1.8 0 1 0 62.2 41Z"
+       ],
+       [
+        "dark",
+        "M74.2 41A1.8 1.8 0 1 0 77.8 41A1.8 1.8 0 1 0 74.2 41Z"
+       ],
+       [
+        "dark",
+        "M86.2 41A1.8 1.8 0 1 0 89.8 41A1.8 1.8 0 1 0 86.2 41Z"
+       ],
+       [
+        "cut",
+        "M8 24L17 37M16.7 34L17 37L14.3 35.7"
+       ]
+      ],
+      "text": [
+       [
+        64,
+        28,
+        "five finger holes"
+       ],
+       [
+        14,
+        20,
+        "blow here"
+       ],
+       [
+        60,
+        62,
+        "the wing bone of a vulture"
+       ]
+      ],
+      "caption": "A flute made from a long, thin bird bone, with five finger holes in a row and a notch at one end to blow across."
+     },
+     "when": "About 50,000 to 35,000 years ago"
+    },
+    {
+     "type": "open",
+     "q": "Is birdsong music?",
+     "views": [
+      {
+       "who": "Hollis Taylor, a violinist who has spent years recording pied butcherbirds in Australia",
+       "view": "Yes. These birds combine and vary their phrases, sing far more than is needed to hold a territory, and each has a style. She writes their songs down and treats them as music by fellow musicians."
+      },
+      {
+       "who": "Many biologists",
+       "view": "Song has jobs to do: holding a territory, finding and keeping a partner, staying in touch. We call the sounds 'song' because they please us. Whether the singer finds them beautiful is not something we yet know how to test."
+      },
+      {
+       "who": "Charles Darwin in 1871, and the bird scientist Richard Prum today",
+       "view": "Birds do have taste. Song became elaborate because listeners among the birds preferred some songs to others, generation after generation. Their sense of beauty is real, and it shaped them."
+      },
+      {
+       "who": "People who study the world's musics",
+       "view": "'Music' is a human word, and humans do not agree on its edges. Some languages have no single word that covers singing, drumming and dancing, and some have one word for all three together. The question may tell us more about our word than about the birds."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the phrase your dawn singer sang, as a line that goes up and down, and write how many kinds of call you counted. If you know who the singer was, name the bird. Then choose one of the music traditions from this session that you have never heard, find a recording with a grown-up, and write three things you noticed.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "The people who carried the music",
+   "question": "Who made the music we have, and why do we know some of their names and not others?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at any concert poster. One name is printed large. Behind that name stand a teacher, and the teacher's teacher; the person who made the instrument; the players who sit a little further back on the stage; and a grandmother who sang the first songs. Music is passed from person to person, and somewhere along the way a few names get kept and most get dropped. Today you meet some of both.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 46H112"
+       ],
+       [
+        "fill",
+        "M13.7 46A2.6 2.6 0 1 0 18.9 46A2.6 2.6 0 1 0 13.7 46Z"
+       ],
+       [
+        "fill",
+        "M34.5 46A2.6 2.6 0 1 0 39.7 46A2.6 2.6 0 1 0 34.5 46Z"
+       ],
+       [
+        "fill",
+        "M53.2 46A2.6 2.6 0 1 0 58.4 46A2.6 2.6 0 1 0 53.2 46Z"
+       ],
+       [
+        "fill",
+        "M66.8 46A2.6 2.6 0 1 0 72 46A2.6 2.6 0 1 0 66.8 46Z"
+       ],
+       [
+        "fill",
+        "M104.2 46A2.6 2.6 0 1 0 109.4 46A2.6 2.6 0 1 0 104.2 46Z"
+       ],
+       [
+        "dark",
+        "M50.9 46A1.8 1.8 0 1 0 54.5 46A1.8 1.8 0 1 0 50.9 46Z"
+       ],
+       [
+        "dark",
+        "M65.5 46A1.8 1.8 0 1 0 69.1 46A1.8 1.8 0 1 0 65.5 46Z"
+       ]
+      ],
+      "text": [
+       [
+        16.3,
+        38,
+        "1878"
+       ],
+       [
+        37.1,
+        38,
+        "1898"
+       ],
+       [
+        55.8,
+        38,
+        "1916"
+       ],
+       [
+        69.4,
+        38,
+        "1929"
+       ],
+       [
+        106.8,
+        38,
+        "1965"
+       ],
+       [
+        60,
+        16,
+        "who is remembered, and who is not?"
+       ],
+       [
+        60,
+        66,
+        "birth years of seven musicians"
+       ]
+      ],
+      "caption": "A line of time from 1870 to 1970 with seven dots on it, for the birth years of seven of the musicians in this session: 1878, 1898, 1913, 1916, 1927, 1929 and 1965."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Interview the oldest music lover you know",
+     "need": "Paper and pencil, and an elder: a grandparent, a great-aunt, a neighbour. In person is best. A phone call works.",
+     "steps": [
+      {
+       "t": "Ask: what songs were sung to you when you were small, and who sang them?"
+      },
+      {
+       "t": "Ask: how did you listen to music when you were my age? A radio, a temple or church or dargah, the cinema, a gramophone, people at home?"
+      },
+      {
+       "t": "Ask: who taught you to sing or play, or who would you have liked to learn from?"
+      },
+      {
+       "t": "Ask: tell me a musician you loved whom hardly anyone talks about now. Write every name down, and ask how to spell it."
+      },
+      {
+       "t": "Ask: please sing me one line. Write the words, and draw the tune as a line going up and down, as you did for your dawn singer."
+      },
+      {
+       "t": "Afterwards, count the musicians named. How many were women? How many had you heard of before?"
+      }
+     ],
+     "record": [
+      {
+       "k": "elderNames",
+       "label": "Musicians your elder named",
+       "unit": "names"
+      },
+      {
+       "k": "elderWomen",
+       "label": "How many of them were women",
+       "unit": ""
+      },
+      {
+       "k": "elderNew",
+       "label": "How many were new to you",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Annapurna Devi was thought by many fellow musicians to be among the finest players of her time, and she taught some of the most famous. How many records did she make for sale?",
+     "options": [
+      "More than fifty",
+      "About ten",
+      "None"
+     ],
+     "answer": 2,
+     "why": "None. She stopped playing in public while still young and never went into a recording studio. Only a few recordings made privately at her early concerts are known. Her music reaches us almost entirely through the students she taught. If you guessed a large number, that is how fame usually works, and she is a reminder that being famous and being a master are two separate things."
+    },
+    {
+     "type": "people",
+     "who": "M. S. Subbulakshmi and Lata Mangeshkar",
+     "when": "Subbulakshmi 1916 to 2004; Lata Mangeshkar 1929 to 2022",
+     "where": "Madurai and Chennai, Tamil Nadu; Indore and Mumbai",
+     "text": "Madurai Shanmukhavadivu Subbulakshmi was born in Madurai. The 'S' in her name is her mother's: Shanmukhavadivu was a veena player, and the child grew up hearing music all day. She made her first record when she was about ten. She became the best-loved voice in Carnatic music, and her recordings of morning prayers are still played in countless homes at dawn. In 1966 she sang at the United Nations in New York. In 1974 she was given the Ramon Magsaysay Award, and in 1998 she became the first musician to receive the Bharat Ratna, India's highest honour.\n\nLata Mangeshkar was born in Indore. Her father, a singer and actor, died when she was thirteen, and she began to work in films to support her mother, sisters and brother. She became a playback singer, the voice the audience hears while an actor moves her lips. For about seventy years she sang for Indian cinema, in Hindi, Marathi, Bengali and many other languages. Nobody has an exact count of her songs. The numbers that are quoted differ by thousands. She received the Bharat Ratna in 2001.\n\nThink back to session 1. Each of these voices began as two small folds meeting a few hundred times a second.",
+     "credit": "Subbulakshmi's mother and grandmother belonged to a community of women who were musicians and dancers by inheritance, the devadasi tradition. For centuries such women carried much of South India's music and dance. In the twentieth century the tradition was condemned and banned, the art was taken up by others, and the women who had kept it were largely written out of its history."
+    },
+    {
+     "type": "people",
+     "who": "Annapurna Devi and Gangubai Hangal",
+     "when": "Annapurna Devi 1927 to 2018; Gangubai Hangal 1913 to 2009",
+     "where": "Maihar in Madhya Pradesh and Mumbai; Dharwad and Hubballi in Karnataka",
+     "text": "Annapurna Devi was born in Maihar, the daughter of the great teacher Allauddin Khan. He taught her the surbahar, a large, deep-voiced relative of the sitar, beside two other students: her brother Ali Akbar Khan and a young man named Ravi Shankar, whom she married in 1941. In the 1950s she and Ravi Shankar played together in public, and many who heard them said that she was at least his equal. Then she stopped performing. Accounts differ about why, and she seldom spoke of it. She lived quietly in Mumbai for more than fifty years and taught. Hariprasad Chaurasia, the flute player, and Nikhil Banerjee, the sitar player, were among her students.\n\nGangubai Hangal was born in Dharwad. Her mother, Ambabai, was a Carnatic singer who set her own singing aside so that her daughter could learn the Hindustani style without confusion. Gangubai studied with Sawai Gandharva and travelled to her lessons by train. She grew up at a time when many people looked down on women who sang in public. Her voice was deep and strong, quite unlike what listeners then expected of a woman, and she sang on the concert stage for some seventy years.",
+     "credit": "Both show how the story is usually told: Ravi Shankar's name is known across the world, and Annapurna Devi's is known mainly to musicians. Ambabai, who gave up her own music, is hardly remembered at all."
+    },
+    {
+     "type": "people",
+     "who": "T. N. Rajarathnam Pillai, Bismillah Khan and Ravi Shankar",
+     "when": "Rajarathnam Pillai 1898 to 1956; Bismillah Khan 1916 to 2006; Ravi Shankar 1920 to 2012",
+     "where": "Thiruvavaduthurai in Tamil Nadu; Varanasi in Uttar Pradesh",
+     "text": "The nagaswaram of the South and the shehnai of the North are both pipes blown through a double reed, and both belong to temples, processions and weddings. Remember session 6: a reed makes a sound thick with overtones, which is why these pipes carry across a whole street.\n\nT. N. Rajarathnam Pillai was the most admired nagaswaram player of his time. He is credited with making popular a longer, deeper-voiced form of the instrument, and he was famous for unfolding a single raga, unhurried, for a very long time.\n\nBismillah Khan was born in Dumraon in Bihar and lived nearly all his life in Varanasi. He took the shehnai from the wedding gateway to the concert hall. He played at the Red Fort in Delhi on 15 August 1947, the day India became independent, and received the Bharat Ratna in 2001.\n\nRavi Shankar, born in Varanasi, learned the sitar from Allauddin Khan in Maihar. From the 1950s he played in Europe, America and Japan, and through him millions of listeners outside India heard a raga for the first time. George Harrison of the Beatles became his student. He received the Bharat Ratna in 1999.",
+     "credit": "Nagaswaram and thavil players came mostly from one hereditary community and played outdoors, standing or walking, for hours. For a long time they were ranked below singers and given less respect and less pay, though several famous singers said they had learned much about ragas by listening to them. Beside every famous soloist sat accompanists, such as the tabla player Alla Rakha with Ravi Shankar, whose names were printed smaller."
+    },
+    {
+     "type": "people",
+     "who": "Bangalore Nagarathnamma, the parai drummers of Tamil Nadu, Nanjiyamma, and Sukkanya Ramgopal",
+     "when": "Nagarathnamma 1878 to 1952; the parai for some 2,000 years; Nanjiyamma's award 2022; Sukkanya Ramgopal born 1957",
+     "where": "Karnataka and Thiruvaiyaru; Tamil Nadu; Attappadi in Kerala; Chennai and Bengaluru",
+     "text": "Bangalore Nagarathnamma was a singer and scholar from the devadasi community. In the 1920s she spent her own savings to build the memorial at Thiruvaiyaru to the composer Tyagaraja. The men who ran the yearly festival there did not let women sing at it. She held her own festival beside theirs, with women singing, year after year, until the festivals were joined and women sang at the main one.\n\nThe parai is a flat drum played with two sticks, named in Tamil poems about two thousand years old. For centuries its players, from Dalit communities, were made to drum at funerals and were treated as untouchable, and the drum was treated in the same way. Today parai groups, with women drumming as well as men, play at festivals and gatherings as an art of pride.\n\nNanjiyamma is a singer of the Irula community from Attappadi in the hills of Kerala, who sang her people's songs all her life while herding animals. In 2020 a song she had made, in the Irula language, was used in a Malayalam film. In 2022 she won the National Film Award for best female playback singer. Some people said the prize should not go to a singer with no formal training. Many others answered that hers was training of another kind.\n\nSukkanya Ramgopal wanted to play the ghatam, the clay pot of Carnatic music. She has said that she was told a woman's hands were not strong enough. She kept asking until the family of the ghatam player Vikku Vinayakram agreed to teach her, and became known as the first woman to play the ghatam on the Carnatic concert stage. And remember Evelyn Glennie, from session 1, who was told a deaf child could not be a musician.",
+     "credit": "None of these people were short of skill. What they lacked was permission. Each time, the rule about who may make music turned out to be a rule about caste, gender, schooling or the body, and not about music."
+    },
+    {
+     "type": "open",
+     "q": "Why are some musicians remembered and others forgotten?",
+     "views": [
+      {
+       "who": "T. M. Krishna, Carnatic singer and writer",
+       "view": "Caste and gender decided who was given the stage, and the stage decided who was remembered. The makers of instruments and the hereditary artists were left out on purpose, and the history needs retelling."
+      },
+      {
+       "who": "Many teachers in the guru-and-student tradition",
+       "view": "A musician is remembered through students, not records. Annapurna Devi made no recordings, and her music is still alive in the people she taught and the people they teach."
+      },
+      {
+       "who": "Historians of recording",
+       "view": "Machines choose. Gauhar Jaan of Kolkata recorded for the gramophone in 1902, among the very first Indian artists to do so, and so her voice can still be heard. Great singers of the same years who refused to record, or were never asked, are now only names."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page for one musician who is seldom remembered. It can be someone your elder named, someone from this session, or someone in your own family or street. Write who they are, what they played or sang, who taught them, and why you think they are not better known. Draw them with their instrument. If you can, find one recording and write what you heard.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "compose",
+   "n": 12,
+   "title": "Your own tune, written your own way",
+   "question": "Can you make a tune with a tala of its own, and write it down so that someone can sing it without ever having heard you?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A tune is made of air and lasts a few seconds. To keep one, people have invented many kinds of writing: dots on five lines, swara letters with marks for the tala, numbers, drum words, raised dots for blind musicians to read with their fingers. Every one of them was made up by somebody. Today you make a tune and then make up a way to write it. Everything in your book so far goes into it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M22 40H98M22 46H98M22 52H98"
+       ],
+       [
+        "fill",
+        "M27.4 52A2.6 2.6 0 1 0 32.6 52A2.6 2.6 0 1 0 27.4 52Z"
+       ],
+       [
+        "fill",
+        "M47.4 49A2.6 2.6 0 1 0 52.6 49A2.6 2.6 0 1 0 47.4 49Z"
+       ],
+       [
+        "fill",
+        "M67.4 46A2.6 2.6 0 1 0 72.6 46A2.6 2.6 0 1 0 67.4 46Z"
+       ],
+       [
+        "fill",
+        "M87.4 40A2.6 2.6 0 1 0 92.6 40A2.6 2.6 0 1 0 87.4 40Z"
+       ],
+       [
+        "paper",
+        "M27 68H33V72H27Z"
+       ],
+       [
+        "paper",
+        "M47 66H53V72H47Z"
+       ],
+       [
+        "paper",
+        "M67 64H73V72H67Z"
+       ],
+       [
+        "paper",
+        "M87 60H93V72H87Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        18,
+        "S"
+       ],
+       [
+        50,
+        18,
+        "R"
+       ],
+       [
+        70,
+        18,
+        "G"
+       ],
+       [
+        90,
+        18,
+        "P"
+       ],
+       [
+        30,
+        28,
+        "1"
+       ],
+       [
+        50,
+        28,
+        "2"
+       ],
+       [
+        70,
+        28,
+        "3"
+       ],
+       [
+        90,
+        28,
+        "5"
+       ]
+      ],
+      "caption": "The same four-note tune written four ways, one under the other: as the letters S, R, G, P; as the numbers 1, 2, 3, 5; as dots climbing on lines; and as bars of growing height."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Compose in six steps",
+     "need": "Your music book, a pencil, your voice or any instrument (the rubber-band ruler from session 3 will do), a clock, and at the end a helper who has not heard your tune.",
+     "steps": [
+      {
+       "t": "Choose your tala. Use the one you drew in session 8, or make a new one: any number of beats from 4 to 16, tied into groups, such as 5 = 2 + 3, or 7 = 3 + 2 + 2, or 10 = 3 + 3 + 4. Decide which beats get a clap and which a wave. Clap five cycles without stopping."
+      },
+      {
+       "t": "Choose your notes. Five are plenty: Sa, Re, Ga, Pa and Dha make a ladder with no small steps, used from Tamil Nadu to China to Scotland. Or choose any others you like the sound of."
+      },
+      {
+       "t": "Make a tune exactly two cycles of your tala long. Use at least one long note that lasts 2 beats, at least two half-beat notes, and one of the climbing patterns from session 4. Try to end so that the next note, on beat 1 of a third cycle, would be Sa."
+      },
+      {
+       "t": "Choose a tempo. Tap your tune's beat, count the taps in 15 seconds and multiply by 4."
+      },
+      {
+       "t": "Invent your writing. It must show five things: which note, how long each note lasts, where the groups and claps of the tala fall, how fast, and where to sing loudly or softly. Use letters, numbers, shapes, colours, heights, anything. Write the tune out, with a key that explains each sign."
+      },
+      {
+       "t": "The test. Give the page to your helper. You may explain the signs, but you may not sing, hum or clap. Your helper sings from the page. Listen for what came out right and what did not, and then mend your writing, not your helper."
+      }
+     ],
+     "record": [
+      {
+       "k": "myTala",
+       "label": "Beats in one cycle of your tala",
+       "unit": "beats"
+      },
+      {
+       "k": "myNotes",
+       "label": "Notes in your whole tune",
+       "unit": "notes"
+      },
+      {
+       "k": "myBpm",
+       "label": "Your tempo",
+       "unit": "beats a minute"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Meenu's tune is two cycles of a 7-beat tala, at 84 beats a minute. About how long does it last?",
+     "options": [
+      "About 5 seconds",
+      "About 10 seconds",
+      "About 20 seconds"
+     ],
+     "answer": 1,
+     "why": "Two cycles of 7 is 14 beats. At 84 beats a minute, 14 beats is one-sixth of a minute, because 84 ÷ 14 = 6, and one-sixth of 60 seconds is 10 seconds. A tune that short can still be a complete thought. Many famous tunes are recognised from their first ten seconds."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "●",
+      "total": 32,
+      "pick": "Sing your tune and tap one dot for every beat, through both cycles."
+     },
+     "do": "Sing your tune slowly and tap one dot on each beat of your tala, not on each note. Stop when the tune ends.",
+     "see": "The dots crossed off should be exactly twice the number of beats in your tala. If there are more, your tune runs past the end of the second cycle. If fewer, it stops early and needs a rest or a longer last note. Composers do this check all the time: the tune has to fit the tala as a sum has to add up."
+    },
+    {
+     "type": "know",
+     "title": "What writing can hold and what it cannot",
+     "text": "Look at what you have just used. A vibration (session 1). Pitch, set by how fast it shakes (session 2). Notes chosen by ratio and given names (sessions 3 and 4). Loudness (session 5). The colour of your own voice or instrument (session 6). A tempo, beats cut into halves, and a cycle to hold them (sessions 7 and 8). A listener's brain guessing what comes next (session 9). And a place in a very long line of people, and other animals, who sing (sessions 10 and 11).\n\nWriting music down is a memory kept outside the head. Each kind of writing is good at some things. Western staff notation is exact about pitch and timing, which lets a hundred players who have never met play together. It is poor at showing a note that slides and swings. Indian notation, in swara letters with marks for the tala, gives the skeleton of a song, and leaves the bends and ornaments to be learned by ear from a teacher. Drum words such as 'dha dhin dhin dha' are a notation you can speak. Braille music, set out by Louis Braille in 1829, lets blind musicians read with their fingers.\n\nMost of the world's music has never been written at all, and has lasted for centuries by being sung from one person to the next.\n\nYour helper's mistakes in the test were not failures. They showed you what your writing does not yet hold. Every notation ever made has left something out, and musicians have argued about what that costs."
+    },
+    {
+     "type": "math",
+     "title": "Does your tune add up?",
+     "text": "Write the length of every note in beats and add them. The total must equal two cycles of your tala. Your tala has {myTala} beats, and your tempo is {myBpm} beats a minute.",
+     "worked": [
+      {
+       "t": "Meenu's tala is 7 beats, grouped 3 + 2 + 2. Two cycles:",
+       "eq": "7 × 2 = 14 beats"
+      },
+      {
+       "t": "Cycle one: Sa for 2 beats and Re for 1; then Ga, Pa, one beat each; then Dha and Pa for half a beat each, and Ga for 1.",
+       "eq": "(2 + 1) + (1 + 1) + (½ + ½ + 1) = 7"
+      },
+      {
+       "t": "Cycle two: Pa, Dha, upper Sa, one beat each; then Dha and Pa for half each, and Ga for 1; then Re for 2.",
+       "eq": "(1 + 1 + 1) + (½ + ½ + 1) + 2 = 7"
+      },
+      {
+       "t": "Each group of notes fills one group of the tala exactly, and Re at the end leans down towards Sa on the next beat 1."
+      },
+      {
+       "t": "How long it lasts: beats × 60 ÷ tempo.",
+       "eq": "14 × 60 ÷ 84 = 10 seconds"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Add up the lengths of the notes in your own tune. Does the total equal two cycles of your tala?",
+       "a": "It should equal twice the number of beats in your tala. If it does not, lengthen or shorten one note, or add a rest.",
+       "hint": "Add group by group, as in Meenu's tune."
+      },
+      {
+       "q": "How many seconds does your tune last?",
+       "a": "Twice the beats in your tala, times 60, divided by your tempo. For a 10-beat tala at 120 beats a minute: 20 × 60 ÷ 120 = 10 seconds.",
+       "hint": "Beats × 60 ÷ beats a minute."
+      },
+      {
+       "q": "If you sang it at double the tempo, how long would it last? And how many cycles would fit in the old time?",
+       "a": "Half as long, so four cycles would fit where two did.",
+       "hint": "Remember the three speeds from session 7."
+      },
+      {
+       "q": "Meenu's tune has 14 notes in 14 beats. Does that mean every note lasts one beat?",
+       "a": "No. Four notes last half a beat each (2 beats in all), two notes last 2 beats each (4 beats), and eight notes last one beat (8 beats). 2 + 4 + 8 = 14. The two counts match here only by chance.",
+       "hint": "Sort the notes by length and add each kind."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Does writing music down save it or shrink it?",
+     "views": [
+      {
+       "who": "Vishnu Narayan Bhatkhande (1860 to 1936), who travelled across India collecting and writing down Hindustani compositions",
+       "view": "Music kept only in memory is lost when its last singer dies, and is shut away from anyone outside a few families. Written down and printed, it can be learned by everyone."
+      },
+      {
+       "who": "Hereditary musicians of his time, and historians such as Janaki Bakhle who have studied them",
+       "view": "The page cannot hold what a teacher gives a student over years. And the writing-down took the knowledge of hereditary musicians, many of them Muslim, and placed it in books and colleges that did not always welcome or credit them."
+      },
+      {
+       "who": "Jeli (griot) families of Mali, Guinea and Senegal",
+       "view": "Histories many centuries long have been kept exactly, with no writing, by training children to sing them. A living memory can do things a page cannot, such as answer back."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your finished tune neatly into your book in your own writing, with its key of signs, the name of your tala and its wheel, the tempo, and a title. Sign it as the composer. Then teach the tune to one person, and ask them to teach it to another. A tune that has been passed on twice is in the world.",
+     "kind": "draw"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Write three things: the one idea from these twelve sessions that you will remember, the one question you still have that nobody could answer, and the name of one musician from this book whom you want other people to know about. Date the page. Your music book is finished, and it is yours.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Music Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: three buzzers drawn and timed, a ruler's notes against its length, one string marked at a half, two-thirds and three-quarters with a table of ratios, a climbing pattern written in swara letters and in do re mi, a bar graph of the sound levels in their own home, their own words for the colours of six sounds, a tempo table, the wheel of Adi tala and of a tala they invented, a week's chart of a rhythm getting easier, the drawn phrase of a bird heard at dawn, an interview with an elder, and a page for a musician who is seldom remembered. The last pages hold one real thing they made: a tune of their own, set to their own tala, written in a notation they invented and tested on another person. They also have a list of questions about music that nobody has answered yet."
+ }
+}

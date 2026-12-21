@@ -120,7 +120,8 @@
     "When children in Chennai eat lunch at noon, children in New York are fast asleep."
    ],
    "art": "The Earth seen from above the North Pole with an anticlockwise arrow, the day-night line drawn, and Dong, Guwahati and Mumbai marked on it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun is highest about 4 minutes later for every degree you go west",
@@ -134,7 +135,8 @@
     "A flagpole's shadow is longest just after sunrise and just before sunset, and shortest at solar noon."
    ],
    "art": "A row of five clocks above five cities from east to west, with a bracket between neighbours saying how many minutes later.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Clock time and Sun time: Indian Standard Time",
@@ -147,7 +149,8 @@
     "Many Assam tea gardens run on garden time, one hour ahead of Indian Standard Time."
    ],
    "art": "A map of India with a vertical line at 82.5 degrees east labelled 12 o'clock noon, and arrows to Guwahati and Mumbai showing the Sun's noon earlier and later.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How fast you are carried: the same turn, a different circle",
@@ -160,7 +163,8 @@
     "A person at the North Pole is not carried anywhere. They turn once on the spot."
    ],
    "art": "A globe with three circles drawn at the equator, 30 degrees and 60 degrees north, each labelled with a speed in kilometres an hour.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why we feel nothing, and two small things the spin does",
@@ -173,7 +177,8 @@
     "Spinning a ball of soft clay fast makes it bulge in the middle."
    ],
    "art": "A slightly squashed Earth beside a perfect circle, with a bathroom scale showing a slightly smaller number at the equator than at the pole.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A day is 24 hours, but the Earth spins once in 23 hours 56 minutes",
@@ -186,7 +191,8 @@
     "The Earth turns 1 degree in 4 minutes. This one fact explains why noon comes 4 minutes later for each degree west, and why a star rises 4 minutes earlier each night."
    ],
    "art": "A top-down diagram of the Earth in two positions on its path round the Sun, with an arrow to a faraway star and a small extra angle marked after one spin.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Days on other planets",
@@ -199,7 +205,8 @@
     "On Venus, one spin takes longer than one trip round the Sun."
    ],
    "art": "Four planets in a row, Earth, Mars, Jupiter and Venus, each with a clock showing how long one spin takes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The Earth's day is slowly getting longer",
@@ -212,7 +219,8 @@
     "The 2011 Japan earthquake shortened the day by about 2 millionths of a second."
    ],
    "art": "A fossil coral with fine daily lines and thicker yearly bands, next to a clock showing a 22 hour day.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why moths circle a lamp",
@@ -234,7 +242,8 @@
      "who": "The back-to-the-light idea (Samuel Fabian and colleagues, 2024)",
      "explanation": "High-speed cameras showed insects tilting so that their backs face the brightest light. Under an open sky, the brightest light is above them, so this keeps them upright. Near a lamp, the brightest light is close by, so they tilt, circle, and sometimes fly upside down."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Night is full of life, and light can harm it",
@@ -247,7 +256,8 @@
     "Fireflies flash to find each other, and bright lights make this harder."
    ],
    "art": "A beach at night with baby turtles crawling in two directions, some to the sea and some towards the lights of a road.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -384,7 +394,7 @@
   "art": [
    "An old woman in a nightdress and a girl sitting at an east window in a Chennai flat before dawn, a cold cup of tea between them, and a dark sea beyond the rooftops.",
    "A girl in her room at night putting two threads on a small globe, one on the Andaman Islands and one on Chennai, a slate with 12 x 4 = 48 beside her.",
-   "A phone on a windowsill showing a photograph of a golden sunrise over a harbour, while outside the window the sky is still grey.",
+   "A phone standing on a windowsill, its screen showing a photograph of a golden sunrise over a harbour with boats. Outside the window, the real sky is still dark grey and the harbour dim.",
    "The old woman and the girl holding hands at the window as gold light spills over the sea and the rooftops into the room."
   ]
  },
@@ -1012,7 +1022,8 @@
      "think": "The sunrise times were not as neat as the noon times. Why might that be?",
      "context": "This is the last step of the Five Noons test. You explain your result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Noons: is the Sun highest at the same moment in every city?\": phone, paper, list of longitudes: Guwahati 91.7, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e1",
@@ -1159,7 +1170,8 @@
      "think": "If the equator is carried at 1,670 kilometres an hour, how fast is a person at the 60 degree circle?",
      "context": "This is the last step of the Orange Earth test. You explain your result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Orange Earth: does every place on Earth move at the same speed?\": one large orange, reel of thin sewing thread, 1 rubber band that fits around the orange, marker pen, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1307,7 +1319,8 @@
      },
      "context": "In this step, you use a ball and a lamp to show that the Earth's spin gives a day and its trip round the Sun gives a year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Extra Turn: why a day is a little longer than one spin\": torch or table lamp on a low table or stool in the middle of a room, sticky note with a star drawn on it, 8 sheets of paper or old newspaper pages, clear floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1428,7 +1441,8 @@
      "think": "Which creatures did you find near the light, and which away from it?",
      "context": "This is the last step of the Night Watch. You think about the animals' senses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Night Watch: who is awake while we sleep?\": balcony, torch, notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1532,7 +1546,8 @@
      "think": "What could a village sky show that a city sky cannot?",
      "context": "This is the last step of Count the Stars. You compare and explain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Stars: how much of the sky does a city hide?\": cardboard tube from a roll of kitchen foil or toilet paper, balcony, paper and a pencil, grown-up, fist. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1635,7 +1650,8 @@
      "think": "Venus spins the opposite way to the Earth. If the Earth spun the other way, where would the Sun rise?",
      "context": "This is the last step of A Day on Each Planet. You work out how long Venus would take in the game."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Day on Each Planet: one second for every hour\": phone or watch with a stopwatch, clear space, pen and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1726,7 +1742,8 @@
      "think": "Is a clock supposed to follow the Sun, or to help people work together?",
      "context": "This is the last step of the Clock Debate. You vote again and think about what you learned."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clock Debate: should India have one time zone or two?\": map of India, four role cards written on paper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1826,7 +1843,8 @@
      "think": "If we looked again tomorrow morning, which row of the table would look the same as today?",
      "context": "This is the last step of the Sky Diary. You compare the rows and explain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sky Diary: morning, afternoon and night\": notebook and a pencil, window, clock or a watch, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1970,7 +1988,8 @@
      "think": "After a whole month, how much earlier would the star vanish? Where would it be at the same time of night?",
      "context": "This is the last step of the Star Gate. You graph your results and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Star Gate: the star that comes early\": window, piece of tape, watch, notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2050,7 +2069,8 @@
      "think": "Which place made the plan hardest, and why?",
      "context": "This is the last step of the challenge. You choose a time and check it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan the Family Call: find a time that suits four places\": table of clock differences, paper and a pencil, paper clock face. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2121,7 +2141,8 @@
      "think": "What is a lamp for? Who is it for?",
      "context": "This is the last step of the challenge. You choose your best lamp and explain why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dark-Sky Street Lamp: light the road, not the sky\": torch or a phone torch, paper cup, tape and scissors, two white cards, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2929,10 +2950,10 @@
   {
    "title": "Why the Earth's days are getting longer: the Moon, the tides and ancient corals",
    "channel": "to be found",
-   "status": "find-id",
    "mins": 5,
    "why": "To see how the Moon's tides slow the Earth's spin and how fossil corals record ancient days.",
-   "check": "Not yet found. Find one, watch it, and check that it gives about 2 thousandths of a second a century, not a larger figure."
+   "check": "Found by YouTube search: \"Why Are Earth's Days Getting Longer? Fossil Corals, Old Eclipses and Leap Seconds\" by Earth's Hidden Forces. Title checked automatically; a parent may still preview it.",
+   "youtube": "qrRHj7r9sjI"
   },
   {
    "title": "Animals of the night, and how light pollution confuses them",

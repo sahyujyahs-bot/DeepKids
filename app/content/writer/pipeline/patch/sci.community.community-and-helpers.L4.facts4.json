@@ -1,0 +1,17 @@
+{
+ "unit": "sci.community.community-and-helpers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not looked up in the third pass (standard reference facts): honeybee job changes; Aristotle's Politics book 1; Mitchell-Innes 1913; Knapp 1905; that the Arthashastra's coin officers are in book 2; RBI 1935; Germany 1923 and Zimbabwe 2008; cardless cash, free-use limits and UPI abroad; typical interest rates; Henrich 2001; Aldrich; Hobbes 1651; Warneken and Tomasello 2006; Rogoff 2016; Kuznets."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 2 confirmed (the first cash machine in London in 1967 and India's first ATM in Mumbai in 1987; Bezwada Wilson born at Kolar Gold Fields), 0 corrected, 0 softened, 1 left. From the long list these are also confirmed: Kropotkin 1902, Hamilton 1964, Dunbar 1992, Graeber 2011, Schmandt-Besserat 1992, Waring 1988, Thich Nhat Hanh 1988, Sumerian debt records before coins, Lydian and Indian coins, paper money in China, and cowries from the Maldives used in Odisha until 1805."
+  }
+ ]
+}

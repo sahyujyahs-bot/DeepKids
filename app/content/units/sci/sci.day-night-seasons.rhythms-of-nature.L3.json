@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "A big circle split into day and night, inside a bigger circle split into the seasons, with small pictures of a lotus, a bird and a sleeping child.",
-   "context": "This card explains the two big rhythms of nature: the daily rhythm of light and dark, and the yearly rhythm of the seasons."
+   "context": "This card explains the two big rhythms of nature: the daily rhythm of light and dark, and the yearly rhythm of the seasons.",
+   "tier": "req"
   },
   {
    "concept": "The body clock inside living things",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "A bean seedling in a dark box with their leaves raised, and a faint dotted clock drawn inside their stem.",
-   "context": "This card explains the body clock: the timer inside a living thing that keeps time without a window."
+   "context": "This card explains the body clock: the timer inside a living thing that keeps time without a window.",
+   "tier": "req"
   },
   {
    "concept": "Why it helps to be ready before sunrise",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A bean plant raising their leaves in the dark blue light just before dawn, with the Sun still below the edge of the window.",
-   "context": "This card explains why a body clock helps: being ready before a change comes saves time."
+   "context": "This card explains why a body clock helps: being ready before a change comes saves time.",
+   "tier": "req"
   },
   {
    "concept": "Why do leaves 'sleep' at night?",
@@ -180,7 +183,8 @@
     }
    ],
    "art": "A rain tree at dusk with leaflets folded, and the same tree at noon with leaflets spread wide.",
-   "context": "This card is about a question scientists still argue over: why some plants fold or lower their leaves every night."
+   "context": "This card is about a question scientists still argue over: why some plants fold or lower their leaves every night.",
+   "tier": "rec"
   },
   {
    "concept": "Flowers that open at their own hour",
@@ -194,7 +198,8 @@
    ],
    "perspectives": [],
    "art": "A round flower clock painted on paper, with a lotus at dawn, four o'clock flowers in the afternoon, jasmine in the evening and pavazhamalli at night.",
-   "context": "This card explains why many flowers open at their own hour, and how that helps them."
+   "context": "This card explains why many flowers open at their own hour, and how that helps them.",
+   "tier": "rec"
   },
   {
    "concept": "Why birds migrate",
@@ -208,7 +213,8 @@
    ],
    "perspectives": [],
    "art": "A map with arrows: swallows flying from the north into India, and Amur falcons flying from China through Nagaland and across the sea to Africa.",
-   "context": "This card explains why birds make long journeys, starting with the problem winter gives them."
+   "context": "This card explains why birds make long journeys, starting with the problem winter gives them.",
+   "tier": "rec"
   },
   {
    "concept": "How birds know when to go",
@@ -222,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A small warbler in a cage at night, hopping and fluttering, facing the same direction as wild birds flying past outside.",
-   "context": "This card explains how birds know when it is time to migrate, even inside a room with no windows."
+   "context": "This card explains how birds know when it is time to migrate, even inside a room with no windows.",
+   "tier": "rec"
   },
   {
    "concept": "How plants tell the season: day length",
@@ -236,7 +243,8 @@
    ],
    "perspectives": [],
    "art": "A plant under a box at evening, a farmer lifting the box at morning, and a calendar with the nights getting longer.",
-   "context": "This card explains how plants use the length of the day to tell the season."
+   "context": "This card explains how plants use the length of the day to tell the season.",
+   "tier": "rec"
   },
   {
    "concept": "Rhythms set by the Moon and the tides",
@@ -250,7 +258,8 @@
    ],
    "perspectives": [],
    "art": "Corals at night under a full moon, releasing tiny pink egg bundles that drift up like snow.",
-   "context": "This card is about rhythms kept with the Moon and the tides, not only the Sun."
+   "context": "This card is about rhythms kept with the Moon and the tides, not only the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "When rhythms go wrong",
@@ -264,7 +273,8 @@
    ],
    "perspectives": [],
    "art": "Small birds circling a brightly lit tower at night, while a dark building next to it has none around it.",
-   "context": "This card is about what happens when a living thing's rhythm stops matching the real day or year."
+   "context": "This card is about what happens when a living thing's rhythm stops matching the real day or year.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -417,7 +427,7 @@
    "A narrow fourth-floor balcony in Mysuru crowded with pots, a grandmother watering green sevanthi plants and a boy holding a notebook.",
    "Early morning under a pavazhamalli tree by a temple wall, the ground white with small orange-stemmed flowers, the boy holding milk packets.",
    "A row of swallows with forked tails on an electric wire against a pale evening sky, the boy counting on his fingers.",
-   "The balcony bright yellow with sevanthi flowers in December.",
+   "A small balcony in December, bright yellow with pots of sevanthi flowers in full bloom along the railing. Morning light, green leaves among the flowers, a notebook lying on the floor. No people.",
    "A grandmother and a boy on a balcony at dusk after rain, watching a cloud of winged termites whirl round a streetlight."
   ]
  },
@@ -617,7 +627,11 @@
       },
       {
        "f": "Small songbirds migrating high in the sky",
-       "b": "NIGHT. Many small birds migrate at night and rest and eat by day."
+       "b": "NIGHT. Many small birds migrate at night and rest and eat by day.",
+       "img": {
+        "src": "media/cards/rhythms-of-nature-L3-g1-1-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child asleep",
@@ -1136,7 +1150,8 @@
      "art": "A child lifting the shoebox for a quick peek in the morning, the bean leaves inside held out flat.",
      "caption": "5. In the morning, peek quickly. Are the box leaves up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sleeping Bean Leaves: do they need to see the morning?\": 6 dry rajma, 2 paper or plastic cups, soil from a potted plant, cardboard box big enough, sheet of paper, small plate under each cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1283,7 +1298,8 @@
      "art": "A notebook with a table of nine temperatures, the highest of each day circled.",
      "caption": "3. After three days, circle the warmest reading of each day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warm and Cool: does your body keep a daily rhythm?\": digital thermometer, notebook and pencil, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1426,7 +1442,8 @@
      "art": "A child counting open jasmine flowers on a plate in warm evening lamplight, with the dabba lid lifted beside it.",
      "caption": "2. Count open flowers at 4, 6, 8 and 10 pm."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Malli Buds: when do jasmine flowers open?\": about 20 malli, 2 small cloths or kerchiefs, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1496,7 +1513,8 @@
      "art": "A child's list of clues with stars beside 'crows calling' and 'I feel hungry'.",
      "caption": "2. Star the clues that come from living things."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Time Is It? Clues without a clock\": window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1573,7 +1591,8 @@
      "art": "A finished flower clock with a paper arrow on a split pin pointing to evening.",
      "caption": "2. Add an arrow, and turn it to now."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Flower Clock\": paper plate or a circle of card, colour pencils or crayons, split pin or a pin and an eraser. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1644,7 +1663,8 @@
      "art": "A hand-drawn table with names, ages and waking times, ordered from youngest to oldest.",
      "caption": "2. Order the answers by age and look for a pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Morning People and Night People: a family survey\": paper and pencil, family members. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1721,7 +1741,8 @@
      "art": "The same map with a blue arrow from Central Asia to India, and a small green arrow inside South India.",
      "caption": "2. Add the swallow in blue and the butterfly in green."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Map the Journeys\": printed world map, three colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1784,7 +1805,8 @@
      "art": "The same pond in the evening with the lotus flowers closed.",
      "caption": "2. Come back later and draw them again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dawn Flower Watch (if you have a garden or park nearby)\": park, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1854,7 +1876,8 @@
      "art": "The child landing on the 'India: winter' sign while the torch is held low.",
      "caption": "2. Shorter days: fly south to India."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Swallow's Year: act it out\": 4 sheets of paper labelled 'North: summer', torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1943,7 +1966,8 @@
      "art": "Four notebook pages side by side, with different birds and flowers drawn on each.",
      "caption": "2. After four weeks, compare the entries."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Window Calendar\": notebook kept by one window or the balcony, pencil and colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2015,7 +2039,8 @@
      "art": "The same shoebox with paper blinds over most windows and only a small glow escaping.",
      "caption": "2. Add your idea and test how much light escapes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lights Out for Birds\": shoebox, torch, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2078,7 +2103,8 @@
      "art": "A real balcony with a jasmine pot and a four o'clock plant in flower at dusk.",
      "caption": "2. Check which times your plants really open."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Flower Clock for Our Balcony\": paper and colour pencils, nursery visit or a gardening book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3454,7 +3480,7 @@
    "If every living thing keeps their own clock, whose clock tells the real time?",
    "Your body cools before dawn without you deciding it. Who is keeping that time: you, or your body?"
   ],
-  "art": "A bean plant in a dark box with their leaves lifted, while outside the window the first light of dawn is just appearing over rooftops, and a row of swallows sits on a wire."
+  "art": "Two linked pictures: on the left, a bean plant in a dark box with its leaves lifted up. On the right, a window showing the first pale light of dawn over rooftops, with a row of swallows sitting on a wire."
  },
  "playtest": "Every experiment, activity, game, project and challenge was walked through as if in a city flat, with the materials listed. Kitchen rajma usually sprouts, so the bean test uses 6 seeds in two cups and says what to do if none come up. The first two leaves take about 8 to 12 days, so the checks wait for them. The box goes on at 9 at night, after the night check, in the same room, so only the light changes. Peeks last a few seconds. The warm and cool test uses a digital thermometer, a rested reading each time, and three days, because a single reading can jump. The malli test uses buds bought in the afternoon; the closed dabba also changes the air, and the step says so and that either result is honest. Moon, tide and coral rhythms are taught on cards, not tested. Both games were played through for 2 and for 4 players, and alone.",
  "how_we_found_out": {

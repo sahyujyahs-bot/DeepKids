@@ -1,0 +1,32 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "sources.science.9",
+   "value": "Rees and others, 'The origins of marine bioluminescence: turning oxygen defence mechanisms into deep-sea communication tools', Journal of Experimental Biology, 1998"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Fluorescence lifetime about a billionth of a second; phosphorescence lasting seconds to hours: standard physics, not sourced.",
+    "Glowing zebrafish sold in the United States from the early 2000s (softened); legal status in different countries; the 2018 fungal pathway paper; the 2020 glowing tobacco paper; the glowing petunia on sale in 2024: not re-fetched.",
+    "Optical brighteners in detergents and paper; neel as a historic blue rinse; chlorophyll fluorescence about one to two per cent and satellite readings since about 2014.",
+    "Scorpions, flying squirrels (2019 study), platypus (2020 study), corals, sharks and more than a hundred fluorescent fish species; budgerigar study of 2002: studies named from memory, not re-fetched.",
+    "Burglar alarm experiments with copepods; detaching glowing arm tips of squid; vampire squid mucus; glowing shrimp spit; dragonfish red light and the 1998 study of a chlorophyll-derived pigment in the eye: not re-fetched.",
+    "Brazil fungus experiment 2015 (Stevani); glowing fungi in Meghalaya and the Konkan: reported in news and journals, re-check.",
+    "Milky sea of 1985 with glowing bacteria on algae: not re-fetched (the 2019 Java sea of about 100,000 square kilometres lasting about 45 nights is in the news record and NASA).",
+    "Aristotle, On the Soul, book 2, chapter 7; Che Yin story of the 4th century CE; te lapa in the Pacific; fishing families' use of the glow ('some say'): needs a reader of the text.",
+    "Bologna stone about 1602 and Vincenzo Casciarolo: standard history, not re-fetched. Boyle 1668 on glowing wood and air; Stokes 1852 and the naming of fluorescence: not re-fetched.",
+    "Brihadaranyaka Upanishad 4.3, Dhammapada 387 and Suhrawardi's Hikmat al-Ishraq: paraphrase, no quoted wording: needs a reader of the text.",
+    "Home trial still needed: highlighter, crayon and glow sticker under blue, green and red phone light; a phone screen may charge the sticker only weakly, so keep the 60 second backup"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The investigation has been planned on paper and has not been tried. It uses only a phone screen or a small LED torch with a blue cover as a light source, and no ultraviolet lamp. A phone screen set to plain blue is bright enough in a dark room. Nobody should look at the Sun. Never collect fireflies, jellyfish, plankton or fungi. Glow stickers are safe to touch but should be kept from small children. The radium story is told gently and as a past event, and the lesson says modern stickers contain no radium. The lesson describes glowing pets and plants for discussion only, and takes no side. The plankton, jellyfish, fungi and animals described are never given human feelings or speech. Lines such as burglar alarm are names that researchers use, and the lesson says the plankton do not intend anything. Fact check 11 Dec 2026: 18 items. Confirmed by sources: Douglas Prasher (NPR, Science, The Scientist, Wikipedia): shuttle driver at a Toyota dealership in Huntsville, guest of Chalfie and Tsien at the ceremony, back in research from 2010; the 2019 milky sea south of Java: about 100,000 square kilometres, at least 45 nights (Scientific Reports 2021, NASA Earth Observatory). Corrected: the milky sea paper is in Scientific Reports, not PNAS; the 1928 radium case was settled, not won in court; zebrafish do not glow in the dark (they fluoresce); the burglar alarm paragraph rewritten; plankton size; Aristotle's examples; an unfinished source line replaced; phone-screen safety (no cupboard or closet for children). Softened: GloFish date, Radium Girls wording. Remaining items rest on standard references and are listed for a person to check. Second fact check (11 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 11 left."
+  }
+ ]
+}

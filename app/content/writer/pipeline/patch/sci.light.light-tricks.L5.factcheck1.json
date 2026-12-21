@@ -1,0 +1,108 @@
+{
+ "unit": "sci.light.light-tricks.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Dim the room. Lay the phone flat, screen up, showing a bright picture on black. Cut two card triangles with two short sides of 14 centimetres. Stand them on the table, one each side of the phone, with the upright side toward you. Rest the clear sheet on their sloping edges. Its lower edge is on the table beyond the phone. Its top edge leans toward you over the phone, at about 45 degrees. Tape it in place and put black cloth behind it. Sit low and look through the sheet. A grown-up can hold the sheet at that slant instead."
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Yes, it is a photograph taken with X-rays",
+    "No, it is a hand drawing",
+    "No, it is a pattern of spots, and the shape is worked out from them"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A peacock's tail feathers hold dark pigment, called melanin. Their blues and greens come from rows of tiny melanin rods inside each fine branch of the feather. The pigment and the structure work together. The rows are spaced a few hundred nanometres apart, close to the wavelength of light. Light reflected from the rows adds for some colours and cancels for others. Tilt the feather, and the paths change length, so the colour shifts. In 1665 CE Robert Hooke in London put water on a peacock feather and saw the colours fade. When the feather dried they came back. In the 1930s C. V. Raman in Bengaluru studied the colours of bird feathers, beetle wings and shells. The lesson on colour tells more about blues with no blue pigment."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A peacock's tail feathers have brown pigment in them. Their blues and greens come from rows of tiny rods inside each fine branch of the feather. The rows are spaced a few hundred nanometres apart, close to the wavelength of light. Light reflected from the rows adds for some colours and cancels for others. Tilt the feather, and the paths change length, so the colour shifts. In 1665 CE Robert Hooke in London put water on a peacock feather and saw the colours fade. When the feather dried they came back. In 1934 C. V. Raman in Bengaluru studied the colours of the feathers of the Indian roller, a bird of south India, and found that some come from structure. The lesson on colour tells more about blues with no blue pigment."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Iridescent colours work as signals. A peahen sees the colours of a peacock's tail change as he shakes it. Researchers who tracked where peahens look found that they look at only some parts of the display, so what each part tells her is still being studied. Many birds also see ultraviolet light, so a feather shows them colours that we miss."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In about 1818 the French Academy of Sciences held a contest on diffraction. Augustin Fresnel, a road engineer, sent in a wave theory with full sums. One judge, Siméon Poisson, believed in particles. He used Fresnel's own sums to show an odd result. The shadow of a small round disc should have a bright point in its exact centre. Poisson took this as proof that the wave theory was wrong. Another judge, François Arago, did the experiment. The bright point was there. A prediction made to sink the theory had become its best evidence. After that, more and more scientists accepted that light is a wave."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "X-rays are light with a wavelength thousands of times shorter than the light we see. A crystal, such as a grain of salt, has atoms in even rows. The rows are about as far apart as an X-ray wave is long. So a crystal is a grating for X-rays. In 1912 Max von Laue's team in Germany sent X-rays through a crystal and got a pattern of spots. In 1913 William Bragg and his son Lawrence, in England, showed how to read the spots. Fine spacing gives wide patterns, as with your cloth. In May 1952 Rosalind Franklin and her student Raymond Gosling, in London, took an X-ray picture of DNA called Photo 51. Its cross of spots showed that DNA is a helix, which is a shape like a spiral staircase."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "In early 1953 Maurice Wilkins showed Photo 51 to James Watson. Accounts differ on whether Rosalind Franklin knew. She died in 1958, and the Nobel Prize for the shape of DNA was given in 1962 to three men. That prize is not given after a death."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "They read letters and a draft news article from 1953 and argue that Franklin was an equal player in solving the shape, and was not simply robbed. She had also shared her results in a seminar and a report."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "In 1954 G. N. Ramachandran and Gopinath Kartha, at the University of Madras, used X-ray patterns to propose that collagen, the main protein of skin and tendon, is made of three chains wound together. Later work refined the details."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "Engineers use holograms to measure how a surface bends by less than a wavelength."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "That model universe has a shape unlike ours. One experiment in the United States, the Holometer, looked for a jitter in space that one physicist's model predicted, and reported in 2015 that it found none. Critics said that model was not the main form of the idea, so the result does not settle it."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Engineers use interferometers to measure tiny changes in length, such as the shape of a lens or a mirror, by counting bands. A detector of this kind, LIGO-India, is planned in Hingoli district in Maharashtra."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "A detector of the same kind, LIGO-India, is planned in Hingoli district in Maharashtra."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Rosalind Franklin's picture helped Watson and Crick, and she was not named in the prize, which is not given after a death. How should credit be shared when a discovery needs one person's data and another person's idea?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of the 1700s, scientists in Europe held that light is a stream of tiny particles. Isaac Newton had argued this in 1704. It fitted what people saw: shadows are sharp, and light does not seem to bend round corners as sound does. One awkward finding had been in print since 1665 CE. Francesco Maria Grimaldi had measured light bending slightly into a shadow and named it diffraction. Few took it up. Between 1801 and 1807 Thomas Young in London showed bright and dark bands from two openings, and measured the wavelength of light. He was attacked in print and largely ignored. In about 1818 Augustin Fresnel, a French road engineer, entered a contest with a full wave theory. The judge Siméon Poisson worked out that it predicted a bright spot in the centre of a round shadow, which he thought absurd. François Arago did the test and found the spot. The particle idea was mostly given up. About a hundred years later, single photons showed that it had not been wholly wrong."
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "'Whatever is too fine to see. Athai reads the spacing of threads. Other people sent X-rays through a tiny fibre of DNA, the molecule that carries the plans of every living body. They got a cross of spots on a film. From the cross they read a twisted ladder. A woman named Rosalind Franklin led that work, with her student Raymond Gosling.'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: which common Indian cloths show a clear cross, and from what distance a phone torch works.",
+    "The Vaisheshika account of light as fast particles of tejas: check the wording against a translation.",
+    "The Avatamsaka Sutra and Huayan source for Indra's net, and the wording of the Isha Upanishad invocation."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a dark or dim room and a light that looks small: a small torch or a phone torch at the far end of a room at least 4 metres away, or a far street lamp seen from a window. A bulb with a frosted cover is too wide and gives no clear pattern. Never use the Sun or a laser. Do not stare at the phone torch from close by. Cloths that should work: umbrella cloth, a thin silk, a thin synthetic dupatta or a fine handkerchief. Thick or fuzzy cotton may show nothing, so try three or four cloths first. Count threads with a ruler and a phone camera zoomed in. Backup if no cloth works: a feather, or two fingers held close for the dark lines. Expected spacing of the spots was worked out from thread spacing of about 0.05 to 0.2 millimetres and comes to about a tenth to half a degree, which is small. The cloth must be held close to the eye.\n\nFact check 8 Dec 2026 (pass 1): 9 items checked. 6 fine (Gregory's 1673 letter, Hopkinson and Rittenhouse 1785 to 1786, Photo 51 in May 1952, Ramachandran and Kartha 1954, the 2019 Vienna result, Pepper's ghost 1862), 3 corrected or softened (the Holometer tested one physicist's model, not the main holographic principle; Hooke and Raman wording; Cobb and Comfort's claim), 3 left for a reader of the texts or a home trial."
+  }
+ ]
+}

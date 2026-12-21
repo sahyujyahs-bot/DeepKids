@@ -122,13 +122,13 @@
    "term": "Pandal",
    "meaning": "A big decorated tent built for a festival, such as Durga Puja.",
    "example": "In Kolkata, each street builds its own pandal for the nine nights.",
-   "art": "A big colourful tent with lights and an idol inside."
+   "art": "A big, colourful festival pandal, a decorated tent in red, yellow and white cloth with strings of lights, open at the front. Inside, a painted clay idol on a stage with a lamp. Label: Pandal."
   },
   {
    "term": "Vishukkani",
    "meaning": "The first sight of the new year at Vishu in Kerala: rice, fruit, vegetables, golden konna flowers, a mirror and a lit lamp, set out in the puja room.",
    "example": "A grandmother leads a child to the vishukkani with her eyes closed, so that the child sees it first.",
-   "art": "A tray with rice, fruit, golden flowers, a mirror and a brass lamp."
+   "art": "A brass tray set for Vishu: a heap of rice, a few fruits and vegetables, golden konna flowers, a round mirror, and a lit brass lamp, with a cloth beneath. Plain background. Label: Vishukkani."
   },
   {
    "term": "Volunteer",
@@ -150,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A labelled drawing of a mela: a bamboo stall, a potter with clay pots, a cook frying vadai, a giant wheel, a police booth and a Lost and Found booth.",
-   "context": "This card is about a mela: what it is built from, who works there, and what people do."
+   "context": "This card is about a mela: what it is built from, who works there, and what people do.",
+   "tier": "req"
   },
   {
    "concept": "Food, dress and customs at festivals",
@@ -164,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "Four small pictures: a pongal pot boiling over, a sadya on a banana leaf, a plate of Ugadi pachadi, and a bowl of seviyan.",
-   "context": "This card is about what people eat, wear and do at festivals in different parts of India."
+   "context": "This card is about what people eat, wear and do at festivals in different parts of India.",
+   "tier": "req"
   },
   {
    "concept": "Eid-ul-Fitr: the festival after Ramzan",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A family in new clothes outside an open idgah, hugging, with a bowl of seviyan in front of them.",
-   "context": "This card is about Eid-ul-Fitr, and what families do to celebrate it."
+   "context": "This card is about Eid-ul-Fitr, and what families do to celebrate it.",
+   "tier": "rec"
   },
   {
    "concept": "Durga Puja and Dussehra: nine nights and a tenth day",
@@ -205,7 +208,8 @@
     }
    ],
    "art": "A big pandal with a ten-armed Durga idol on one side, and on the other side a tall Ravana figure with a crowd watching.",
-   "context": "This card is about Durga Puja and Dussehra, and how the same nine nights are kept in different ways."
+   "context": "This card is about Durga Puja and Dussehra, and how the same nine nights are kept in different ways.",
+   "tier": "rec"
   },
   {
    "concept": "Deepawali: the festival of lights",
@@ -232,7 +236,8 @@
     }
    ],
    "art": "A balcony at night with rows of small clay diyas, a rangoli at the door and a child holding a plate of sweets.",
-   "context": "This card is about Deepawali, the festival of lights."
+   "context": "This card is about Deepawali, the festival of lights.",
+   "tier": "req"
   },
   {
    "concept": "Christmas: the birth of Jesus",
@@ -246,7 +251,8 @@
    ],
    "perspectives": [],
    "art": "A small crib with the baby Jesus, Mary, Joseph and a cow in a stable, with a paper star lantern hanging above it.",
-   "context": "This card is about Christmas, and how families keep it in India."
+   "context": "This card is about Christmas, and how families keep it in India.",
+   "tier": "rec"
   },
   {
    "concept": "One harvest festival with many names",
@@ -260,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with five small pictures: a pongal pot in Tamil Nadu, ellu bella in Karnataka, a bonfire in Punjab, pitha in Assam and kites in Gujarat.",
-   "context": "This card is about the January harvest festival, and its different names across India."
+   "context": "This card is about the January harvest festival, and its different names across India.",
+   "tier": "req"
   },
   {
    "concept": "Spring festivals: flowers, food and a new year",
@@ -274,7 +281,8 @@
    ],
    "perspectives": [],
    "art": "Three small pictures: a vishukkani with a lit lamp and yellow flowers, a child placing flowers on a doorstep, and a priest offering sal flowers under a tall tree.",
-   "context": "This card is about spring festivals in different states, and how their customs compare."
+   "context": "This card is about spring festivals in different states, and how their customs compare.",
+   "tier": "rec"
   },
   {
    "concept": "Festivals that follow the Sun, and festivals that follow the Moon",
@@ -287,8 +295,9 @@
     "Buddha Purnima falls on a full moon day in April or May."
    ],
    "perspectives": [],
-   "art": "Two calendar pages side by side: one with Pongal circled on 14 January in three different years, and one with Diwali circled on a different date each year.",
-   "context": "This card is about why some festival dates stay the same and others move each year."
+   "art": "Two calendar pages side by side. The left page marks 14 January circled, three times in a row for three years. The right page marks Diwali circled on a different date each year. Labels: Sun, Moon.",
+   "context": "This card is about why some festival dates stay the same and others move each year.",
+   "tier": "rec"
   },
   {
    "concept": "Our national festivals",
@@ -301,8 +310,9 @@
     "Many people clean their streets and parks on Gandhi Jayanti."
    ],
    "perspectives": [],
-   "art": "Three small pictures: the flag at the Red Fort, a decorated tableau in the Republic Day parade, and a portrait of Gandhi with a spinning wheel.",
-   "context": "This card is about India's three national festivals and what each one remembers."
+   "art": "Three small framed pictures in a row: the Indian flag flying at the Red Fort, a decorated tableau on a truck in a Republic Day parade, and a portrait of Gandhi with a spinning wheel.",
+   "context": "This card is about India's three national festivals and what each one remembers.",
+   "tier": "rec"
   },
   {
    "concept": "Why turmeric turns red",
@@ -315,8 +325,9 @@
     "Red hibiscus juice is an indicator too. It turns pink in acids and green in bases."
    ],
    "perspectives": [],
-   "art": "Three steel bowls in a row: yellow turmeric water, the same water turned red with soap, and the red water turning yellow again where lemon juice is poured in.",
-   "context": "This card explains the turmeric test: why turmeric turns red with soap and yellow again with lemon."
+   "art": "Three steel bowls in a row. The first holds yellow turmeric water. The second holds red water after soap was added. The third shows red water turning yellow where lemon juice pours in from a cut lemon.",
+   "context": "This card explains the turmeric test: why turmeric turns red with soap and yellow again with lemon.",
+   "tier": "rec"
   },
   {
    "concept": "Where festival colours come from",
@@ -329,8 +340,9 @@
     "Rangoli powder sold in shops is often ground stone, coloured with dyes."
    ],
    "perspectives": [],
-   "art": "A plate holding small heaps of yellow turmeric, red kumkum, white rice flour and orange palash flowers.",
-   "context": "This card is about the colours of festivals, and what they are made of."
+   "art": "A steel plate holding four small heaps: yellow turmeric, red kumkum, white rice flour and orange palash flowers. Each heap sits apart and has its own colour. Plain background.",
+   "context": "This card is about the colours of festivals, and what they are made of.",
+   "tier": "opt"
   },
   {
    "concept": "Why do people celebrate festivals?",
@@ -356,7 +368,8 @@
     }
    ],
    "art": "A crowd of people of all ages pulling a big temple chariot together with long ropes.",
-   "context": "This card is about the reasons people give for having festivals. There is more than one answer."
+   "context": "This card is about the reasons people give for having festivals. There is more than one answer.",
+   "tier": "req"
   }
  ],
  "agreed": [
@@ -482,7 +495,7 @@
   ],
   "art": [
    "A grandmother drawing a big white kolam with a pot shape at the door of a city flat at dawn, a girl filling in the steam lines with red powder.",
-   "A brass plate of yellow turmeric water on the floor, and a red cloud spreading from the tip of a matchstick.",
+   "A brass plate on a floor holding yellow turmeric water, with a match stick tip touching the water's surface. A red cloud spreads out through the yellow water from the tip. Top-down view.",
    "A grandmother moving a plate of red water in circles in front of a tired boy and his mother at the door.",
    "A girl and a boy in a kitchen, watching yellow turmeric water turn red in a steel bowl as soapy water is poured in.",
    "A family on a balcony shouting with joy as white foam spills over the side of a clay pot, with sugarcane and city buildings behind.",
@@ -628,11 +641,19 @@
      "items": [
       {
        "f": "Pongal",
-       "b": "Sun: 14 or 15 January every year"
+       "b": "Sun: 14 or 15 January every year",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Makara Sankranti",
-       "b": "Sun: 14 or 15 January every year"
+       "b": "Sun: 14 or 15 January every year",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vishu",
@@ -640,11 +661,19 @@
       },
       {
        "f": "Christmas",
-       "b": "Sun: always 25 December"
+       "b": "Sun: always 25 December",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Independence Day",
-       "b": "Sun: always 15 August"
+       "b": "Sun: always 15 August",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Republic Day",
@@ -656,15 +685,27 @@
       },
       {
        "f": "Diwali",
-       "b": "Moon: a new moon night in October or November"
+       "b": "Moon: a new moon night in October or November",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eid-ul-Fitr",
-       "b": "Moon: about 11 days earlier each year"
+       "b": "Moon: about 11 days earlier each year",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Holi",
-       "b": "Moon: a full moon day in February or March"
+       "b": "Moon: a full moon day in February or March",
+       "img": {
+        "src": "media/cards/festivals-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buddha Purnima",
@@ -973,7 +1014,8 @@
      "art": "Lemon juice dripping into a red bowl, and the red fading back to yellow.",
      "caption": "3. Add lemon to a red bowl. Does it turn yellow again?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Turmeric Test: which kitchen liquids turn turmeric red?\": turmeric powder, small steel bowls or katoris, sheet of white paper, cup of water, teaspoon and a tablespoon, liquids, baking soda. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1084,7 +1126,8 @@
      "art": "Three glass tumblers: one bright pink with a lemon beside it, one green with a soap bar beside it, and one purple with plain water.",
      "caption": "2. Add lemon to one, soap to one, and plain water to one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hibiscus Test: is a festival flower an indicator too?\": one or two red hibiscus flowers, warm water from the tap, steel tea strainer, three small glass tumblers or white cups, lemon juice, baking soda. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1174,7 +1217,8 @@
      "art": "A notebook table with six festivals, three dates for each, and two coloured circles marking 'same' and 'moves'.",
      "caption": "2. Circle the ones that stayed and the ones that moved."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which festivals move? A calendar hunt\": phone calendar with Indian festivals shown, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1247,7 +1291,8 @@
      "art": "A spoon pouring soapy water into the turmeric bowl, with red swirling out.",
      "caption": "2. Pour in one spoon. What happens?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yellow to Red: the first look\": pinch of turmeric powder, small steel bowl of water, bar of soap and a cup of water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1317,7 +1362,8 @@
      "art": "A close-up of the map with labels: 'bangle stall: bamboo and cloth', 'Lost and Found', 'first aid', 'dustbin'.",
      "caption": "2. Label each stall, and the safety places."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan a Mela\": big sheet of paper or two notebook pages taped together, pencils and colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1396,7 +1442,8 @@
      "art": "A close-up of a kolam line with a few ants carrying white grains, and a gap in the line.",
      "caption": "2. Check later. Have the ants come?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Rice-Flour Kolam: who comes to eat it?\": rice flour, small bowl, corner of the balcony floor or the doorstep. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1480,7 +1527,8 @@
      "art": "A grown-up's hand swirling a matchstick with a white tip in the plate, the water turning deep red.",
      "caption": "2. A grown-up adds a tiny bit of lime. It turns red."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Aarathi Water with a Grown-up\": steel or brass plate, water, turmeric powder, lime paste, matchstick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1548,7 +1596,8 @@
      "art": "The same strip with three coloured flags at 1869, 1947 and 1950, and a star at a recent year.",
      "caption": "2. Mark the three national festival years, and your own."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Timeline of Our National Festivals\": long strip of paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1639,7 +1688,8 @@
      "kid": "Close the mela. Put things back where they belong.",
      "parent": "Many real melas are cleaned by workers at night, so the ground is ready the next morning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Mock Mela\": two or three tables, old bedsheets or dupattas, paper slips, paper, homemade toys. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1712,7 +1762,8 @@
      ],
      "parent": "Many festivals come after harvests, when families have food and time. The chart will be different from another family's, because families and states have different festivals."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Festivals of the Year: ask the elders\": grandparent, big sheet of paper, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1801,7 +1852,8 @@
      "art": "A small handmade booklet open to a page with a drawing of a pongal pot and a recipe list.",
      "caption": "2. Make the book: recipe, drawings and the interview."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Festival Book\": 4 sheets of paper folded in half and stapled into a booklet, pencils and colours, grandparent. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1882,7 +1934,8 @@
      "art": "A small newspaper stall in front of a table fan, its cloth roof fluttering.",
      "caption": "2. Test it in front of the fan."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Mela Stall That Stands Up\": 4 sheets of newspaper, cello tape, string or thread, ice-cream sticks or straws, handkerchief or a sheet of paper, table fan on low speed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1958,7 +2011,8 @@
      "art": "A brush spreading yellow turmeric water over the page, and red letters appearing.",
      "caption": "2. Brush turmeric water over it. The message turns red."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Secret Festival Greeting\": baking soda, cotton bud or a thin paintbrush, white paper, turmeric water: half a teaspoon of turmeric in half a cup of water, wide paintbrush or a cotton ball. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

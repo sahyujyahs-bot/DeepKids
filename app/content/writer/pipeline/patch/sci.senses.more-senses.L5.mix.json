@@ -1,0 +1,260 @@
+{
+ "unit": "sci.senses.more-senses.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "She cannot see",
+    "Smell is all she senses",
+    "Smell gives her more detail than it gives you",
+    "Her world is smaller"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Mud makes the field stronger",
+    "Sight is poor there, but the field still bends round things",
+    "She can see further in mud",
+    "Fish like mud"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Paper is alive",
+    "Hair is magnetic",
+    "A field can push on things across a gap",
+    "Air carries the push"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Cows face south",
+    "The first lab was lying",
+    "Cows face north",
+    "The claim is unsettled until more labs test it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "A compass gives a direction, and a map gives her place",
+    "They mean the same",
+    "A compass tells where she is",
+    "A map tells which way is north"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "The brain trusts eyes more than ears about where things are",
+    "The ears are fooled by magic",
+    "The puppet has a speaker",
+    "The sound really moves"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "People just guess the same way",
+    "Everyone is taught it at school",
+    "The word means spiky in every language",
+    "A link between sound and shape may begin before words are learned"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "The brain gives more weight to the clearer signal",
+    "Horns are always louder",
+    "Light cannot travel in fog",
+    "Ears are better than eyes"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Whether the field exists",
+    "Whether the shark has nerve cells",
+    "What the sensing is like for the shark",
+    "Whether the shark can move"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Turtles do not turn",
+    "Fields cannot be turned",
+    "A compass needle is not magnetic",
+    "Behaviour shows a response but not what it feels like"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "The tool turns a signal we cannot sense into one we can",
+    "The tool gives us a new sense in the body",
+    "North is in the screen",
+    "The tool senses for us in our sleep"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.opts",
+   "value": [
+    "A part of the brain that thinks",
+    "A part that senses one kind of change",
+    "Any part of the body that moves",
+    "A kind of nerve signal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.opts",
+   "value": [
+    "Where she is",
+    "How fast she is moving",
+    "What time it is",
+    "How far the Sun is"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts",
+   "value": [
+    "Strong shocks are easier to read",
+    "Weak pulses stun prey better",
+    "Stunning needs a big shock, and sensing needs only a weak signal",
+    "Both use the same strength"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts",
+   "value": [
+    "Touch, because the blurred picture is less reliable",
+    "Neither, it ignores both",
+    "The picture, because sight always wins",
+    "The louder signal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "A guess is always wrong",
+    "Pigeons have no senses",
+    "Scientists should stop testing",
+    "Early evidence can mislead, so tests must be checked and repeated"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.opts",
+   "value": [
+    "The noise may disturb the sense, but how it works is unknown",
+    "Radio noise is a magnet",
+    "Robins hear the noise",
+    "The sense is proven"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.a",
+   "value": 0
+  }
+ ]
+}

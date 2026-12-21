@@ -1,0 +1,142 @@
+{
+ "unit": "sci.sound.music.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "The note that many musicians tune to is 440 hertz. A grown-up's speaking voice is somewhere between about 100 and 250 hertz."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Does the halving rule belong to music, or only to strings? Test something that is not a string. Hold a thin steel ruler, about half a millimetre thick, flat on a table with 20 centimetres sticking out over the edge. Press it down firmly and flick the tip. It flaps about 10 times each second. Now leave only 10 centimetres sticking out. It flaps about 40 times each second, a low buzz. Leave 5 centimetres, and it gives roughly 160 hertz, a clear note. Each halving has multiplied the frequency by four. That is two octaves, where a string gives one. So 'half the length, double the note' is a rule about strings and tubes. A ruler follows a different rule."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "A harmonium's lowest key may be near 130 hertz and its highest near 1,500. That is a gap of well over a thousand hertz, yet it is only about three and a half octaves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Count the keys on a harmonium from one sa up to the next sa, black and white together. There are twelve steps. The ear measures by multiplying, so each step is made the same ratio. What number, used twelve times, multiplies a frequency by two? The answer is about 1.0595. Start at 440 hertz. One step up is 466.2. The next is 493.9, and the next 523.3. After twelve steps you reach 880, exactly double. This way of tuning is called equal temperament. Because every step is the same ratio, a tune can start from any key and keep its shape. A harmonium with a scale changer uses this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "He worked out the twelve equal steps exactly, using an abacus. Simon Stevin in the Netherlands reached nearly the same numbers some years later."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A tune made up on the black keys alone often sounds pleasant to many listeners, whichever keys are pressed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.who",
+   "value": "Venkatamakhin in about 1660 CE, and Govindacharya some time later"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "A tihai is a phrase played three times so that its very last stroke falls on the first beat of the next cycle. When it starts on sam, three phrases and two gaps must add up to the cycle plus one beat."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "A plain drum skin vibrates in patterns whose frequencies do not line up, so its sound has no clear note. In 1920 CE C. V. Raman and S. Kumar showed that the mridangam and the tabla are different. The black patch on the skin, added by the makers, pulls the frequencies into a row of whole-number multiples. That is why these drums can be tuned to the singer's sa."
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "'Quite right,' said Savitri. 'And that is why my frets are where they are.' She tapped the little ridges. 'Each step up shortens the string by the same fraction, about one part in eighteen. Twelve steps make exactly half. I set every fret in wax, so I can nudge it a little where my ears want it.' She grinned. 'The sums tell me where to begin. My ears tell me where to stop.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "A radio on the shelf was playing an old film song, and Savitri began tapping the bench in time with it. 'Clap on one, three fingers. Clap and wave. Clap and wave. Eight beats, and it comes round again. The film song is in eight, and so is the kriti I learned as a girl. You know Adi tala.' They joined in. After the third round she held up a hand. 'Now an ending. Say dha dhin na, one stroke on each beat. Three strokes. Say it three times, starting on one. Count what that makes.'"
+  },
+  {
+   "op": "set",
+   "path": "terms.27.meaning",
+   "value": "An ending in which a phrase is played three times so that the last stroke lands exactly on sam."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.ask.0.good.0",
+   "value": "8 beats, so the last stroke falls on beat 8, one short of sam. It needs 9."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.setup.0.art",
+   "value": "A phone with a metronome app showing 60 beats a minute and a child tapping her knee."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.ask.0.q",
+   "value": "A cycle has 13 beats. Which phrase and rest fit?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.ask.0.good.0",
+   "value": "A phrase of 4 and a rest of 1, because 3 times 4 plus 2 times 1 is 14, which is 13 plus one."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why is a five-note scale easy on the ear?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "It has no one-step gaps, so no two of its notes sit too close together."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "How many one-step gaps does a five-note scale have?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "None, and that is why it sounds smooth."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.url",
+   "value": "https://www.amazon.in/s?k=plain+drinking+straws"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.ask.0",
+   "value": {
+    "q": "A cycle has 14 beats and the phrase is 5 beats. How long is each rest?",
+    "good": [
+     "No rest at all, because 3 times 5 is already 15, which is the cycle plus one."
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "Which fact from the lesson shows that a taste for notes sounded together is partly learned?",
+    "opts": [
+     "Every tune uses all twelve positions",
+     "Listeners of the Tsimane' people, who hear little Western music, rated smooth and rough pairs as equally pleasant",
+     "A string doubles its pitch when halved",
+     "Babies keep time to a beat"
+    ],
+    "a": 1,
+    "why": "Listeners who grew up with little Western music did not prefer the smooth pairs. So the liking for them is shaped by what we hear, as well as by the sound.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Counting lets a player plan an ending. In Hindustani music a favourite ending is the tihai. A short phrase is played three times, and the very last stroke must fall on sam, the first beat of the next cycle. This takes a sum. Say the tihai starts on sam, the first beat. Take teental, with 16 beats. The next sam is beat 17, so the strokes and gaps must fill 17 beats. A phrase of 5 strokes with gaps of 1 beat works: 5 and 1 and 5 and 1 and 5 make 17. In Adi tala, with 8 beats, you need 9. A phrase of 3 strokes played three times with no gap gives 9. Carnatic players call such a three-fold ending a mora. Players work these sums in their heads while playing. A tihai that starts later in the cycle has fewer beats to fill: the beats left, plus one."
+  }
+ ]
+}

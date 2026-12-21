@@ -43,7 +43,7 @@
    "term": "Learn",
    "meaning": "To learn is to come to know something, or to be able to do something, by trying, watching or being taught.",
    "example": "A child can learn Tamil from friends at school.",
-   "art": "Two girls talking and laughing at a school gate."
+   "art": "PERSON: Two girls in school uniform at a school gate, one showing the other how to tie a shoelace on a raised foot, both smiling. Simple scene with the gate and a tree behind."
   },
   {
    "term": "Skill",
@@ -71,7 +71,8 @@
    ],
    "perspectives": [],
    "context": "This card is about features that come from your parents, through genes.",
-   "art": "A girl looking into a mirror, with small pictures of her mother's dimple and her father's eyes beside her reflection."
+   "art": "A girl looking into a mirror, with small pictures of her mother's dimple and her father's eyes beside her reflection.",
+   "tier": "req"
   },
   {
    "concept": "Skills we learn",
@@ -85,7 +86,8 @@
    ],
    "perspectives": [],
    "context": "This card is about skills: things you can do because you practised them.",
-   "art": "Three small scenes: a girl on a cycle with her sister holding the seat, a boy swimming with a teacher, a girl singing with her aunt."
+   "art": "Three small scenes: a girl on a cycle with her sister holding the seat, a boy swimming with a teacher, a girl singing with her aunt.",
+   "tier": "req"
   },
   {
    "concept": "Many things are a bit of both",
@@ -99,7 +101,8 @@
    ],
    "perspectives": [],
    "context": "This card is about features that come partly from genes and partly from how a being lives.",
-   "art": "A wall chart of a child's height, with pencil marks at different ages, beside a plate of idli, sambar and a banana."
+   "art": "A wall chart of a child's height, with pencil marks at different ages, beside a plate of idli, sambar and a banana.",
+   "tier": "rec"
   },
   {
    "concept": "A skill is not passed on at birth",
@@ -113,7 +116,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a parent's skills do not come to a baby at birth, and how skills travel instead.",
-   "art": "A grandmother teaching two girls to draw a kolam on a doorstep, one girl her granddaughter and one a neighbour in a school uniform."
+   "art": "A grandmother teaching two girls to draw a kolam on a doorstep, one girl her granddaughter and one a neighbour in a school uniform.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals, and plants, learn too",
@@ -135,7 +139,8 @@
     }
    ],
    "context": "This card is about learning in other animals and in plants.",
-   "art": "A zebra finch father singing on a perch with a young finch listening beside him, and a touch-me-not plant with open leaves in a pot below."
+   "art": "A zebra finch father singing on a perch with a young finch listening beside him, and a touch-me-not plant with open leaves in a pot below.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -290,7 +295,11 @@
       },
       {
        "f": "Making rasam",
-       "b": "Learned it. Someone shows you, and you try it many times."
+       "b": "Learned it. Someone shows you, and you try it many times.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newborn baby holding a finger tightly",
@@ -298,7 +307,11 @@
       },
       {
        "f": "A duckling swimming the day after she hatches",
-       "b": "Born with it. Ducklings can swim almost as soon as they hatch."
+       "b": "Born with it. Ducklings can swim almost as soon as they hatch.",
+       "img": {
+        "src": "media/cards/inheritance-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A young zebra finch singing his song",
@@ -649,7 +662,8 @@
      "kid": "Tell what you found. Tell what you saw. Say why you think it happened.",
      "parent": "A strong answer: more balls went in after practice, but the thumb mark stayed in the same place. Throwing is a skill, so practice changes it. The length of the thumb is a feature inherited through genes, so practice does not change it. Let your child say it in their own words first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Practice Test: what can practice change?\": 3 balls made from newspaper, bucket, strip of paper about 2 cm wide and as long as your hand, chappal or a piece of tape, phone timer or a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -719,7 +733,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Born With It or Learned It? A family survey\": sheet of paper with a table drawn on it, two or three family members. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -788,7 +803,8 @@
      "kid": "Count the things in each column. Which list is longer?",
      "parent": "Human babies are born able to do only a few things. They learn most things later, from the people around them and by trying again and again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Could I Do When I Was Born?\": sheet of paper and crayons, baby photos or videos on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -856,7 +872,8 @@
      "wait": "Come back tomorrow.",
      "parent": "It is fine if your child forgot one word. That shows how practice keeps a skill. Say the word again together a few times."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three New Words\": family member, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -959,7 +976,8 @@
       "why": "Drawing a kolam is a skill. It gets better with practice. Your fingers stayed the same, and a skill does not come with genes."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seven-Day Kolam: watch a skill grow\": 7 sheets of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1031,7 +1049,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Teach It in Five Minutes\": sheet of paper, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

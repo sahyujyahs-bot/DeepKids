@@ -1,0 +1,29 @@
+{
+  "sci.forces.push-and-pull": [
+    { "id": "push-the-box", "title": "Push the box", "why": "Push a box a little or a lot, add books, and see how far it goes before the floor stops it." }
+  ],
+  "sci.forces.normal-force": [
+    { "id": "table-dips", "title": "A table pushes because it bends", "why": "Add books and watch the table bend a tiny bit and push back up, with the atoms inside shown zoomed in." }
+  ],
+  "sci.forces.how-toys-work": [
+    { "id": "bottle-race", "title": "The bottle race", "why": "Roll a bottle of sand, a bottle of water and an empty bottle down a slope and see which wins." }
+  ],
+  "sci.motion.speed": [
+    { "id": "step-race", "title": "Step race", "why": "Change the length of a step, the steps in a second and the head start, and see who wins." }
+  ],
+  "sci.motion.kinds-of-motion": [
+    { "id": "squash-and-spring", "title": "Squash and spring", "why": "Drop a rubber ball and a dough ball in slow motion and see why one bounces and the other does not." }
+  ],
+  "sci.electricity.conductors-and-insulators": [
+    { "id": "material-tester", "title": "Two testers: spoon, ruler and salty water", "why": "Put things in the gap of a bulb tester and an LED tester and see that the two can disagree." }
+  ],
+  "sci.electricity.electrical-safety": [
+    { "id": "bird-and-wire", "title": "Why the bird is safe on the wire", "why": "See why a bird on one wire is safe, why two wires or a fallen wire are not, and why we stay far away." }
+  ],
+  "sci.energy.renewable-and-not": [
+    { "id": "two-bowls", "title": "Two bowls: a forest and a heap of coal", "why": "Take the same amount each year from a forest that grows back and a coal heap that does not." }
+  ],
+  "sci.materials.separating-mixtures": [
+    { "id": "sieve-bench", "title": "The sieve: sorting by size", "why": "Change the size of the holes in a sieve and see which grains fall through." }
+  ]
+}

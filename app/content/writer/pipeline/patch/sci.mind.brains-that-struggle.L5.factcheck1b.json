@@ -1,0 +1,15 @@
+{
+ "unit": "sci.mind.brains-that-struggle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A study in Hyderabad, led by Suvarna Alladi, looked at people with dementia. Those who spoke two languages first showed it about four and a half years later than those who spoke one. A study of patients only cannot prove the cause, and some researchers say so."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "India has fewer than one psychiatrist for every lakh of people. So Vikram Patel and the group Sangath in Goa asked a bold question. Could ordinary people from the neighbourhood be trained to give a talking treatment? They trained local counsellors for a few weeks. In fair trials published in 2010 and 2017, people seen by these counsellors recovered more often than people given the usual care. In the 2010 trial the gain showed in government health centres, and not in private clinics. The 2017 trial studied severe depression. About 64 of every 100 people seen by a counsellor had recovered by three months. Of those given usual care, about 39 of every 100 had. In Zimbabwe, the psychiatrist Dixon Chibanda trained grandmothers to listen on wooden benches outside clinics. A trial in 2016 found that the Friendship Bench worked too."
+  }
+ ]
+}

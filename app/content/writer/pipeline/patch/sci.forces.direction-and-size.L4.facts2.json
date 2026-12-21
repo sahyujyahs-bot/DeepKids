@@ -1,0 +1,32 @@
+{
+ "unit": "sci.forces.direction-and-size.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Tao Te Ching, the chapter on the wheel, the pot and the room"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Rig Veda, the last hymn of the tenth book"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rig Veda (the last hymn of book 10, second verse) and Tao Te Ching (chapter 11) as paraphrased: needs a reader of the text. The search did not reach them, so the verse and chapter numbers were taken out of the unit.",
+    "Asian elephant mass of about 4,000 kilograms as a typical adult figure: not re-searched in the second pass because the shared web search quota ran out.",
+    "Grassmann 1844, Gibbs and Heaviside in the 1880s, and the debate in Nature in the 1890s with Tait: not re-searched in the second pass because the shared web search quota ran out.",
+    "European distrust of negative numbers into the 1700s: not re-searched in the second pass because the shared web search quota ran out (one source notes Descartes calling negative roots 'false' in 1637).",
+    "Shore net hauling at Poovar with two ropes (the story's numbers are imagined): not re-searched in the second pass because the shared web search quota ran out.",
+    "A football kick of more than 1,000 newtons, and a doorbell press of about 1 newton, as rough figures: not re-searched in the second pass because the shared web search quota ran out."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 4 confirmed (the five kinds of motion in the Vaisheshika Sutra, Brahmagupta's rules for fortunes, debts and zero in chapter 18, starch grains as the gravity sensor, and Jobst Brandt on spokes that stay in tension), 0 corrected, 1 softened (verse and chapter numbers removed from the two root texts), 6 left."
+  }
+ ]
+}

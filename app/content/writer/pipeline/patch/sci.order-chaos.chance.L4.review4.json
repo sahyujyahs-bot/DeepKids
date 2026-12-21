@@ -1,0 +1,22 @@
+{
+ "unit": "sci.order-chaos.chance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "A cap landed open 45 out of 100 tosses. A friend predicts exactly 22 in the next 50. Why use a range?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "The frequency view says a probability is how often a result comes in many tries. The belief view says a probability is how sure a person is, given what they know."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Coins and bottle caps are small parts that a child under 5 can swallow. Keep both away from younger children, and put them away after you finish."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

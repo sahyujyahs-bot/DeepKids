@@ -1,0 +1,65 @@
+{
+ "unit": "sci.weather.ice-ages.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.who",
+   "value": "Jean-Pierre Perraudin, a villager of Lourtier in the Swiss valley of Bagnes, by the usual account a carpenter and mountain hunter, around 1815"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "He had seen what the glacier near his home did to rock. He told a visiting engineer that the scratched rocks far down the valley meant the glacier had once reached there. The engineer did not believe him at first. Later the scientist Louis Agassiz made the idea famous, and Perraudin was mostly forgotten. Sources give the year of these talks as anywhere from 1815 to 1818."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Two hundred years ago, scholars in Europe were puzzled by huge boulders that sat far from any rock of their kind. Most held that a great flood had carried them. That fitted what people knew, because floods move stones. People who lived among glaciers saw it differently. Around 1815, Jean-Pierre Perraudin, a villager of the Swiss Alps who is usually described as a carpenter and hunter, spoke to the engineer Jean de Charpentier. He said the scratched rocks down his valley showed the glacier had once reached there. Charpentier thought the idea too wild. The engineer Ignace Venetz believed Perraudin and gathered proof. By the 1830s Charpentier was convinced. In 1837 the young scientist Louis Agassiz, who had learnt from them, announced that ice had once covered much of Europe. The botanist Karl Schimper gave it the name 'ice age' that same year. In India in the 1850s and 1860s, geologists including William and Henry Blanford and William Theobald saw that a boulder bed at Talchir in Odisha was left by ice. That ice was far older still. The flood idea failed because water rounds and sorts stones, and cannot carve long straight scratches into hard rock or lift boulders over hills. What caused the ice remained unknown for another hundred years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "The poem itself, in the canto of the forest road, says the cruel sea took a river called the Pahruli and the hills of the Kumari in the far south. Its old commentary and later Tamil writers built this into a tradition of a lost land. No continent has sunk there. But the coast really did lie much further out, and the sea really did rise over it. Whether a memory could last so many thousand years is argued over."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.who",
+   "value": "Researchers such as Patrick Nunn and Nicholas Reid, a geographer and a language scholar, in 2016"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "At Mehrgarh, in Balochistan, people were growing barley and wheat about 7,000 years ago. Older estimates say about 9,000 years ago. New dating of tooth enamel from the burials, published in 2025, supports the later date, and other researchers may still argue about it."
+  },
+  {
+   "op": "set",
+   "path": "terms.37.example",
+   "value": "At Mehrgarh, people were growing barley and wheat about 7,000 years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "He was the first to measure the two kinds of oxygen in these shells down a deep-sea core. He read the changes as changes in sea temperature. Nicholas Shackleton showed in 1967 that a large part of the signal is the amount of ice on land. Some later work puts ice and temperature at about half each. Emiliani did not fully accept this, and the two disagreed for years."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "In earlier mild spells, carbon dioxide and methane fell steadily after the peak. In ours, carbon dioxide began to rise about 7,000 to 8,000 years ago and methane about 5,000 years ago. These are near the times when forest clearing and rice farming spread."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.views.0.says",
+   "value": "Carbon dioxide began to rise about 7,000 to 8,000 years ago and methane about 5,000, when forests were cleared and rice farming spread."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nFacts confirmed 13 Dec 2026: 15 confirmed, 6 corrected, 0 open. Corrected: Perraudin's talks dated 1815 to 1818 by different sources; the Pahruli and Kumari lines are in the poem itself (Kaadukaan Kaathai), not only its commentary; the Mehrgarh dating (2025 tooth-enamel study gives about 5200 to 4900 BCE, older estimates about 7000 BCE); Shackleton's ice share softened; Ruddiman's carbon dioxide rise given as 7,000 to 8,000 years ago; the Nunn and Reid paper is dated 2016 (online 2015). Confirmed: Perraudin as carpenter and hunter, Schimper 1837, the Surya Siddhanta swing (Burgess, 27 degrees each way) and its mahayuga figures, Koppen's advice, Emiliani 1955, the 2003, 2012 and 2013 timing papers, Clark and Pollard 1998, Raymo and others 1988, Kirschvink 1992 and Hoffman 1998, the 2008 count of 1970s papers, Younger Dryas dates, the two Greenland cores, Arctic alligator relatives, the 2024 Anthropocene vote."
+  }
+ ]
+}

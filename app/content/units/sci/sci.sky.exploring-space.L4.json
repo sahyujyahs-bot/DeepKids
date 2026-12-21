@@ -38,13 +38,13 @@
    "term": "Altitude",
    "meaning": "How high something is above the ground or the sea.",
    "example": "The space station flies at an altitude of about 400 kilometres.",
-   "art": "A tall straight ruler beside the Earth with marks for a plane, the space station and a satellite."
+   "art": "A tall vertical ruler beside the round Earth with marks for altitude: a plane at the lowest, the space station higher, and a satellite highest. Labels: plane, space station about 400 km, satellite."
   },
   {
    "term": "Orbital speed",
    "meaning": "The sideways speed a thing needs to keep missing the ground and stay in orbit. Close to the Earth it is about 8 kilometres every second.",
    "example": "A Vande Bharat train runs at about 160 kilometres an hour. A satellite near the Earth is about 170 times faster.",
-   "art": "A train on a track and above it a satellite with a long arrow, the satellite arrow much longer."
+   "art": "A Vande Bharat train on a track with a short arrow, and above it a satellite with a very long arrow in the same direction, about 170 times longer. Labels: train, satellite."
   },
   {
    "term": "Thrust",
@@ -56,67 +56,67 @@
    "term": "Propellant",
    "meaning": "Everything a rocket burns and throws out of its engine, which means the fuel and the oxygen together.",
    "example": "Most of a rocket's weight at lift-off is propellant.",
-   "art": "A cut-away rocket with two big tanks that fill most of its body, one for fuel and one for oxygen."
+   "art": "A cut-away rocket with two big tanks filling most of its body, the upper one for oxygen and the lower one for fuel, a small payload at the tip and an engine below. Labels: fuel, oxygen, payload."
   },
   {
    "term": "Payload",
    "meaning": "The useful thing a rocket carries into space, such as a satellite, a lander or a crew.",
    "example": "The payload of Chandrayaan-3's rocket was the spacecraft that carried Vikram and Pragyan.",
-   "art": "The nose cone of a rocket opened like a shell, with a satellite inside."
+   "art": "The nose cone of a rocket opened like a clamshell into two halves, with a small satellite with solar panels inside. Labels: nose cone, payload."
   },
   {
    "term": "Stage",
    "meaning": "One section of a rocket, with its own tanks and engine. It is dropped when its tanks are empty.",
    "example": "India's PSLV has four stages.",
-   "art": "A rocket in three colours with arrows showing each section falling away in turn."
+   "art": "A tall rocket in three colours, with arrows showing the lowest stage falling away first, then the middle, with the top stage and satellite continuing upwards. Labels: stage 1, 2, 3."
   },
   {
    "term": "Exhaust speed",
    "meaning": "How fast the gas leaves the engine. For the rockets we use now it is about 3 to 4 kilometres a second.",
    "example": "A rocket that throws gas out faster gets more speed from the same amount of propellant.",
-   "art": "A rocket engine with a long jet and a speed arrow of 3 to 4 kilometres a second beside it."
+   "art": "A rocket engine with a long bright jet pointing down and a long arrow beside it labelled 3 to 4 kilometres a second. Label: exhaust speed."
   },
   {
    "term": "Escape speed",
    "meaning": "The speed a thing needs to leave a planet for good, with no more push. For the Earth it is about 11 kilometres every second.",
    "example": "Mangalyaan had to leave the Earth's pull behind before it could travel to Mars.",
-   "art": "A ball thrown up from the Earth at three speeds, with the fastest path leaving the picture."
+   "art": "The Earth at the bottom, with three paths of a ball thrown upwards at three speeds: the slowest falling back, the middle one orbiting, the fastest leaving the picture. Labels: slow, orbit, escape."
   },
   {
    "term": "Geostationary orbit",
    "meaning": "A circle about 36,000 kilometres above the equator. A satellite there takes exactly one day to go round, so it stays above the same spot on the ground.",
    "example": "A TV dish on a rooftop points at a satellite in this orbit.",
-   "art": "The Earth seen from above the North Pole with a satellite always over the same city and a dish pointing at it."
+   "art": "The Earth seen from above the North Pole, with a satellite far out always above the same city marked by a dot, and a rooftop dish pointing to it. Labels: satellite, city, dish, 36,000 km."
   },
   {
    "term": "Weightlessness",
    "meaning": "The floating feeling of having no weight. It happens in free fall, and scientists also call it microgravity.",
    "example": "On the space station, a pen let go in the air just stays there.",
-   "art": "An astronaut floating with a pen and a notebook drifting beside her."
+   "art": "PERSON: An astronaut in a spacesuit floating inside a space station, with a pen and a notebook drifting beside her in the air. A window shows blue Earth behind."
   },
   {
    "term": "Radiation",
    "meaning": "Energy that travels through space as waves or very fast tiny pieces. A lot of the radiation from the Sun and stars can harm living bodies.",
    "example": "The Earth's air and its magnetic field protect us from most space radiation.",
-   "art": "Sun rays arriving at the Earth, with a bubble round the Earth stopping most of them."
+   "art": "Sunrays arriving at the Earth from the left, with a bubble-like layer round the Earth stopping most of them. A few rays are absorbed by the bubble. Labels: air and magnetic field, radiation."
   },
   {
    "term": "Space debris",
    "meaning": "Broken satellites, empty rocket stages and tiny flecks of paint that still circle the Earth. Also called space junk.",
    "example": "A fleck of paint moving at orbital speed can crack a window.",
-   "art": "The Earth with a thin cloud of tiny dots around it and a satellite with a small crack in a panel."
+   "art": "The Earth with a thin cloud of tiny dots around it, and a satellite with a small crack in one solar panel. A magnified circle shows a fleck of paint hitting it. Label: space debris."
   },
   {
    "term": "Light-year",
    "meaning": "The distance light travels in one year, about 9.5 trillion kilometres. It measures distance, not time.",
    "example": "The nearest star after the Sun is a little more than 4 light-years away.",
-   "art": "A ray of light crossing a long line marked in years, from the Sun to a faraway star."
+   "art": "A ray of light crossing a long line marked in years from the Sun on the left to a faraway star on the right. The nearest star is marked about 4 years. Labels: Sun, star, light-year."
   },
   {
    "term": "Radio telescope",
    "meaning": "A telescope that catches radio waves from space with a big dish. Radio waves pass through clouds, so it works day and night.",
    "example": "The Giant Metrewave Radio Telescope near Pune has 30 dishes, each 45 metres wide.",
-   "art": "Several huge white dishes in a field near Pune, all pointing at the same patch of sky."
+   "art": "Several huge white dishes on grassland near Pune, all pointing at the same patch of sky. Soft sunset light, a few clouds behind. Label: radio telescope."
   },
   {
    "term": "Infrared",
@@ -128,19 +128,19 @@
    "term": "Resolution",
    "meaning": "How much fine detail a picture or a telescope can show. A wider telescope opening gives finer detail.",
    "example": "The two headlights of a faraway lorry look like one light, until you look through binoculars.",
-   "art": "Two close dots that look like one blurred dot, and the same two dots clearly apart in a sharper picture."
+   "art": "Two close dots that look like one blurred blob on the left, and the same two dots clearly apart in a sharper picture on the right. Labels: low resolution, high resolution."
   },
   {
    "term": "Launch window",
    "meaning": "The short time when the planets are placed so that a trip needs the least fuel.",
    "example": "Mars launch windows come about every 26 months. Mangalyaan used one in late 2013.",
-   "art": "Earth and Mars on two circles round the Sun, with a curved path joining them at the right moment."
+   "art": "The Sun at the middle with the circles of Earth and Mars round it. A curved path joins them at the right moment, when the planets are lined up well. Labels: Earth, Mars, launch window."
   },
   {
    "term": "Trajectory",
    "meaning": "The planned path of a rocket or spacecraft through space.",
    "example": "Mangalyaan's trajectory curved round the Sun from the Earth to Mars.",
-   "art": "A curved dotted line from the Earth to Mars with small marks for the engine burns."
+   "art": "A curved dotted line from the Earth round the Sun to Mars, with small marks along it for engine burns. Labels: Earth, Mars, engine burn."
   }
  ],
  "explanations": [
@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A cannon on a high mountain firing three shots: one landing near, one landing far, and one going right round the round Earth.",
-   "context": "This card explains the big idea of the unit: that staying up in orbit is really falling and missing."
+   "context": "This card explains the big idea of the unit: that staying up in orbit is really falling and missing.",
+   "tier": "req"
   },
   {
    "concept": "How fast, and how long a lap",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A tall rocket path that first goes straight up and then bends over into a long flat curve above the sea.",
-   "context": "This card is about how fast a satellite must go, and why a rocket mostly builds sideways speed."
+   "context": "This card is about how fast a satellite must go, and why a rocket mostly builds sideways speed.",
+   "tier": "req"
   },
   {
    "concept": "Higher orbits are slower",
@@ -185,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "Three circles round the Earth for the space station, a navigation satellite and a geostationary satellite, with lap times of 90 minutes, 12 hours and 24 hours.",
-   "context": "This card is about how the height of an orbit decides the speed and the time of a lap."
+   "context": "This card is about how the height of an orbit decides the speed and the time of a lap.",
+   "tier": "rec"
   },
   {
    "concept": "A rocket carries fuel to lift its fuel",
@@ -199,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A rocket drawn in slices: a very thick slice for propellant, a thin slice for the rocket body and a tiny slice at the top for the payload.",
-   "context": "This card explains why rockets are so big and why they are built in stages."
+   "context": "This card explains why rockets are so big and why they are built in stages.",
+   "tier": "req"
   },
   {
    "concept": "Climbing to the Moon in small steps",
@@ -213,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "The Earth with an oval orbit that grows wider in steps, then a curved line to the Moon with smaller circles round the Moon.",
-   "context": "This card is about how a spacecraft really travels to the Moon: in many steps and not in one throw."
+   "context": "This card is about how a spacecraft really travels to the Moon: in many steps and not in one throw.",
+   "tier": "rec"
   },
   {
    "concept": "Telescopes: light, detail and magnifying",
@@ -227,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "Two telescopes side by side, a narrow one showing two blurred stars as one and a wide one showing them clearly as two.",
-   "context": "This card adds sharpness and magnifying to what you learned about telescopes collecting light."
+   "context": "This card adds sharpness and magnifying to what you learned about telescopes collecting light.",
+   "tier": "req"
   },
   {
    "concept": "Seeing light our eyes cannot see",
@@ -242,7 +248,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow strip with radio waves, infrared, visible light, ultraviolet and X-rays labelled, and a small telescope for each kind.",
-   "context": "This card is about telescopes that catch kinds of light that we cannot see."
+   "context": "This card is about telescopes that catch kinds of light that we cannot see.",
+   "tier": "rec"
   },
   {
    "concept": "Light takes time: looking far is looking back",
@@ -256,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "A line from the Earth with marks for the Moon at 1.3 seconds, the Sun at 8 minutes, Mars at up to 22 minutes and Voyager 1 at about a day.",
-   "context": "This card is about how long light and radio signals take to cross space."
+   "context": "This card is about how long light and radio signals take to cross space.",
+   "tier": "rec"
   },
   {
    "concept": "What space does to a body",
@@ -270,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "An astronaut running on a treadmill fixed to the wall of the space station, with elastic cords holding her down.",
-   "context": "This card is about how a body changes in space and how astronauts protect themselves."
+   "context": "This card is about how a body changes in space and how astronauts protect themselves.",
+   "tier": "rec"
   },
   {
    "concept": "Space junk",
@@ -284,7 +293,8 @@
    ],
    "perspectives": [],
    "art": "A swarm of tiny dots round the Earth, a satellite with a cracked panel, and an arrow showing a dead satellite being pushed into a higher graveyard orbit.",
-   "context": "This card is about the broken things left in orbit and why they are a danger."
+   "context": "This card is about the broken things left in orbit and why they are a danger.",
+   "tier": "rec"
   },
   {
    "concept": "Could people ever reach another star?",
@@ -306,7 +316,8 @@
     }
    ],
    "art": "A tiny chip with a huge shiny sail leaving the solar system, with a faraway star ahead.",
-   "context": "This card is about whether people could ever visit another star. It is still an idea, with no answer yet."
+   "context": "This card is about whether people could ever visit another star. It is still an idea, with no answer yet.",
+   "tier": "opt"
   },
   {
    "concept": "Who owns the Moon and the planets?",
@@ -332,7 +343,8 @@
     }
    ],
    "art": "The Moon with a flag of every colour on it, and a lawyer and an engineer on either side pointing at it.",
-   "context": "This card is about a real argument: who, if anyone, may own things in space."
+   "context": "This card is about a real argument: who, if anyone, may own things in space.",
+   "tier": "opt"
   },
   {
    "concept": "India's way: small steps and learning from mistakes",
@@ -346,7 +358,8 @@
    ],
    "perspectives": [],
    "art": "A team in a control room with a screen showing a lander near the Moon and a hand writing 'What went wrong?' on a board.",
-   "context": "This card is about how ISRO tries again after a failed landing and reaches the Moon's south pole."
+   "context": "This card is about how ISRO tries again after a failed landing and reaches the Moon's south pole.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1116,7 +1129,8 @@
      "art": "Three pencil dots on the newspaper at three distances, one for each start height, in a row.",
      "caption": "4. Do it for 5, 10 and 15 centimetres. The higher start lands farther."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Falling Sideways: does a faster marble take longer to land?\": marble or a small steel ball, plastic ruler with a groove down the middle, table at least 70 centimetres high with a smooth, 3 or 4 books, 4 sheets of newspaper, saucer with a little water in it, second marble. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1306,7 +1320,8 @@
      "art": "The same rocket with a row of paper clips taped under the straw, flying a shorter distance.",
      "caption": "4. Add clips and fly it again. Measure the shorter flight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Loaded Balloon Rocket: how much does extra weight slow a rocket?\": 4 metres of smooth thread or thin nylon cord, drinking straw, 2 balloons of the same kind, cello tape, 30 small paper clips, loop of string 50 centimetres long, two chairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1483,7 +1498,8 @@
      "art": "A child looking at the wall with both eyes open, a magnified brick overlapping eight plain bricks.",
      "caption": "4. Count how many plain bricks fit across one magnified brick."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Telescope from Two Lenses: how much bigger does it make faraway things?\": weak lens, strong small magnifier, straight stick or a metre ruler, modelling clay or rubber bands, faraway wall of bricks, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1596,7 +1612,8 @@
      "art": "A tape measure stretched across the floor from the paper to a sticker marked Moon at 3.84 metres.",
      "caption": "3. Stick the Moon on the floor, 3.84 metres from the middle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Orbit Map: draw the satellites to scale on the floor\": 4 sheets of newspaper, pencil tied, 1 metre ruler, marker or crayons in 4 colours, masking tape and small stickers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1715,7 +1732,8 @@
      "art": "The same two cups with a loose string drooping, and a child's finger pinching the string.",
      "caption": "3. Try it again with a slack string and a pinched string."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sound Needs Something: a tin-can telephone\": 2 plastic cups or empty curd cups, 5 metres of thin string or fishing line, sharp pencil or a skewer, two buttons or two short pieces of ice-cream stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1821,7 +1839,8 @@
      "art": "The listening child moving her ear to the side of the bowl and shaking her head.",
      "caption": "3. Move the ear off the middle. The sound gets weaker."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whispering Dishes: how a curved dish gathers waves\": 2 big, 2 low tables, quiet room, ticking wristwatch or a phone playing a soft steady tick or tone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1901,7 +1920,8 @@
      "art": "Four strips of paper laid side by side, from a tiny one to a very long one, each labelled with a mission name.",
      "caption": "2. Lay the strips side by side and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Journey Strips: how many days to the Moon, a place near the Sun and Mars?\": 4 long strips of paper, ruler marked in millimetres, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2050,7 +2070,8 @@
      "art": "A measuring tape laid on the floor with a rocket lying at the 4 metre mark.",
      "caption": "4. Measure how far each one flew."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straw Rockets: what do fins and a heavy nose do?\": 3 sheets of A4 paper, pencil, ordinary thin drinking straws, piece of thin card, cello tape and scissors, small ball of modelling clay, measuring tape and a clear space about 6 metres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2160,7 +2181,8 @@
      }
     }
    ],
-   "safety": "A grown-up does the dropping and helps with the scissors. Clear the floor of people and of glass before each drop. Keep coins and plastic bags away from children under five."
+   "safety": "A grown-up does the dropping and helps with the scissors. Clear the floor of people and of glass before each drop. Keep coins and plastic bags away from children under five.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft Landing: land five coins from one metre without a bounce\": paper cups and a paper plate, straws and ice cream sticks, rubber bands and string, cotton wool, plastic bag, 5 coins of the same kind, cello tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2235,7 +2257,8 @@
       "why": "A high place has less air above it, so light is blurred less. It also has less water vapour, which blocks infrared, and often fewer clouds. The extra height does not bring you noticeably closer to the stars."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Would You Build a Telescope? Pick the best place in India\": sheet of paper and a pencil, coloured pencils, table of five places. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

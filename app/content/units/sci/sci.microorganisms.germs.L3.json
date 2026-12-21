@@ -102,7 +102,7 @@
    "term": "Antibiotic",
    "meaning": "A medicine that kills bacteria, or stops them multiplying. Antibiotics do not work on viruses.",
    "example": "A doctor may give an antibiotic for a bacterial throat infection, but not for a cold, which is a virus.",
-   "art": "A strip of tablets beside a picture of a bacterium with a tick and a virus with a cross."
+   "art": "A strip of tablets on the left. On the right a bacterium with a green tick and a virus with a red cross, showing the tablets work on one but not the other. Simple, clear, bright."
   }
  ],
  "explanations": [
@@ -118,7 +118,8 @@
    ],
    "perspectives": [],
    "art": "A big circle labelled 'all microbes', mostly filled with harmless ones in soil, curd and on skin, with a small slice of it shaded and labelled 'germs'.",
-   "context": "This card explains what a germ is, and why most microbes are not germs."
+   "context": "This card explains what a germ is, and why most microbes are not germs.",
+   "tier": "req"
   },
   {
    "concept": "A germ's own problem: getting to a new body",
@@ -132,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "A cold virus drawn as a tiny round being in a nose, with an arrow out on a sneeze drop and into a second nose across the room.",
-   "context": "This card looks at germs from their own side: why they must keep moving from one body to the next."
+   "context": "This card looks at germs from their own side: why they must keep moving from one body to the next.",
+   "tier": "req"
   },
   {
    "concept": "The ways germs travel",
@@ -146,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "Five small pictures in a ring around a child: a hand, a door handle, a sneeze, a glass of water, a fly, each with a dotted arrow pointing to the child's mouth or nose.",
-   "context": "This card lists the rides germs take from one person to another. The Glitter Trail experiment shows one of them: hands and the things hands touch."
+   "context": "This card lists the rides germs take from one person to another. The Glitter Trail experiment shows one of them: hands and the things hands touch.",
+   "tier": "req"
   },
   {
    "concept": "Diseases that travel through the air",
@@ -161,7 +164,8 @@
    "perspectives": [],
    "one_view": "Health workers agree that these germs travel in the air in droplets, so there is one view here. Ask a doctor about any child who is ill.",
    "context": "This card names illnesses that travel through the air, and what helps keep the air safer for everyone.",
-   "art": "A classroom with closed windows, a child coughing into her elbow, and a fan and an open window at the back letting air move through the room."
+   "art": "A classroom with closed windows, a child coughing into her elbow, and a fan and an open window at the back letting air move through the room.",
+   "tier": "rec"
   },
   {
    "concept": "What an infection is",
@@ -175,7 +179,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a few germs landing on a nose, the same germs multiplying inside, and a girl in bed with a fever two days later.",
-   "context": "This card explains the difference between germs landing on you and an infection."
+   "context": "This card explains the difference between germs landing on you and an infection.",
+   "tier": "rec"
   },
   {
    "concept": "Why one person gets ill and another does not",
@@ -189,7 +194,8 @@
    ],
    "perspectives": [],
    "art": "Two children at a table with an ill friend: one wiping her hands on a cloth and the other putting a hand to his mouth, with a few germs on each hand.",
-   "context": "This card explains why not everyone who meets a germ gets ill."
+   "context": "This card explains why not everyone who meets a germ gets ill.",
+   "tier": "opt"
   },
   {
    "concept": "Breaking the chain",
@@ -203,7 +209,8 @@
    ],
    "perspectives": [],
    "art": "A paper chain of five links labelled 'ill person', 'way out', 'ride', 'way in', 'next person', with one link cut open by scissors.",
-   "context": "This card explains why one small habit can stop a germ from reaching many people."
+   "context": "This card explains why one small habit can stop a germ from reaching many people.",
+   "tier": "rec"
   },
   {
    "concept": "Do colds spread more by hands or through the air?",
@@ -228,7 +235,8 @@
     }
    ],
    "art": "A card table with four men playing cards, one sneezing, and two others wearing stiff collars that stop their hands reaching their faces.",
-   "context": "This card is about a real argument between scientists: do colds travel more on hands or in the air?"
+   "context": "This card is about a real argument between scientists: do colds travel more on hands or in the air?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -367,7 +375,7 @@
   "art": [
    "A flat in Coimbatore in the morning, a girl in bed sneezing so hard her plait swings, her mother at the door.",
    "The girl sitting on her bed, thinking, with small pictures above her head of a water filter button, a box of crayons and a lift button.",
-   "A nurse in a white saree with a blue border explaining, with a drawing of germs waiting on a lift button.",
+   "PERSON: A nurse in a white saree with a blue border, explaining to a child. Beside her a drawing of tiny germs waiting on a lift button. Clinic wall, simple, bright.",
    "A hand-written list on the back of a calendar page: elbow, own tumbler, wash after blowing nose, no hugs.",
    "A grandmother with grey hair arriving with sugarcane and turmeric plants, and the girl waving from across the room.",
    "A brass Pongal pot boiling over on a balcony, the girl stirring from the side with a long ladle, shouting into her elbow.",
@@ -876,7 +884,8 @@
      "art": "The same child with glitter on the inside of the elbow, coughing into it, then doing the same touch list.",
      "caption": "5. Round 2: glitter on the elbow. Same touch list."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Glitter Trail: can germs reach someone you never touched?\": small tube of glitter from a stationery shop, few drops of coconut oil or any cooking oil, torch, 5 things, at least one other person at home, soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1029,7 +1038,8 @@
      "art": "Four hands in a row, each shaking the next, with fewer sparkles on each hand along the row.",
      "caption": "2. Shake along the chain, then count each hand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Handshake Chain: do germs get fewer along a chain?\": small tube of glitter from a stationery shop, few drops of coconut oil or any cooking oil, torch, piece of paper with a 2 cm square cut out of the middle, two or three people. Only two? Each person uses both hands, soap and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1153,7 +1163,8 @@
      "art": "Two days later: the shelf rice dull and sticky with a small grey spot, the fridge rice still white.",
      "caption": "3. Look and smell from a distance on day 2."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warm or Cool: what happens to leftover rice?\": 4 spoons of cooked rice from one pot, 2 small steel bowls, strip of paper and a pencil, fridge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1225,7 +1236,8 @@
      "art": "A person coming home with vegetables and making a tally mark on the note.",
      "caption": "2. Everyone marks each touch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Hands? The door handle count\": sheet of paper and a pencil, sticky note. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1310,7 +1322,8 @@
      "art": "The same plate with 2, then 4, then 8, then 16 grains in growing clusters.",
      "caption": "2. Double the grains for every 20 minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Germ Becomes Many: doubling with rice grains\": about 70 grains of raw rice, steel plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1397,7 +1410,8 @@
      "art": "The same grid with a cluster of red dots around well A, blue dots around wells B and C, and one red dot far away.",
      "caption": "2. Mark the ill families and the well families."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be John Snow: find the bad well\": sheet of paper and a ruler, red pencil and a blue pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1463,7 +1477,8 @@
      "art": "A child's drawing of a flat with coloured marks on the fridge handle, a water pot and a balcony tray, and a star on one.",
      "caption": "2. Show them and star one to break."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Germ Paths in Our Flat\": big sheet of paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1529,7 +1544,8 @@
      "art": "The finished poster taped beside a lift door in a building, a neighbour reading it.",
      "caption": "2. Day 2: put it up, with permission."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Poster for the Lift\": sheet of chart paper, sketch pens or crayons, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1600,7 +1616,8 @@
      "art": "A child pulling the door open with her forearm through the cloth loop, her clean hands held up.",
      "caption": "2. Build and test your design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The No-Hands Door\": string or old cloth strips, cardboard and tape, wooden spoon or a hanger. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1669,7 +1686,8 @@
      "art": "An upside-down cane basket covered with net over a plate of steaming rice.",
      "caption": "2. Build your cover and test it over hot rice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fly-Proof Food Cover\": old mosquito net or a net vegetable bag, cane or plastic basket, thin cotton cloth, rubber bands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2487,44 +2505,44 @@
  ],
  "jokes": [
   {
-   "j": "Why did the germ cross the road?",
-   "a": "They didn't. They got a ride on someone's hand."
+   "j": "What do germs use to travel around the world?",
+   "a": "Hand luggage."
   },
   {
-   "j": "What is a germ's favourite game?",
-   "a": "Pass the parcel."
+   "j": "What did the soap say to the germs?",
+   "a": "“You’re in hot water now!”"
   },
   {
-   "j": "Why was the door handle so tired?",
-   "a": "Everyone kept shaking its hand."
+   "j": "Why did the cricketer wash his hands before the match?",
+   "a": "He wanted a clean sweep."
   },
   {
-   "j": "What did John Snow take away from the pump?",
-   "a": "A handle on the problem."
+   "j": "What is a germ’s favourite school subject?",
+   "a": "Hand-writing."
   },
   {
-   "j": "Why did the virus fail at hide and seek?",
-   "a": "Every time, someone sneezed and gave them away."
+   "j": "Why did the door handle ask for a day off?",
+   "a": "It was tired of being pulled around."
   },
   {
-   "j": "Why did the elbow feel proud?",
-   "a": "It finally caught a sneeze."
+   "j": "Why do germs hate the Happy Birthday song?",
+   "a": "You sing it twice while you wash your hands, and they are never invited to the party."
   },
   {
-   "j": "Which bacteria are good at maths?",
-   "a": "The ones that multiply."
+   "j": "What do you call wiping a table with a dirty cloth?",
+   "a": "A pool party for germs."
   },
   {
-   "j": "Why is a bacterium never alone for long?",
-   "a": "Twenty minutes later, there were two of them."
+   "j": "Knock, knock. Who’s there? Achoo. Achoo who?",
+   "a": "Bless you! Now use your elbow."
   },
   {
-   "j": "Why was the cold virus so happy at the cricket match?",
-   "a": "Everyone was clapping and high-fiving."
+   "j": "Why does an elbow make a good goalkeeper?",
+   "a": "It never lets a sneeze get past."
   },
   {
-   "j": "How do germs get to school?",
-   "a": "On the school bus, holding on to every handle."
+   "j": "What do two germs say when they meet on a door handle?",
+   "a": "“Small world!”"
   }
  ],
  "maths": [

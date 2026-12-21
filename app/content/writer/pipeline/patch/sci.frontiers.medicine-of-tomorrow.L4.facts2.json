@@ -1,0 +1,24 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history people believed that diseases such as smallpox came from bad air or from an imbalance inside the body. It fitted what they saw: illness clustered in crowded, foul-smelling places. Yet in several lands, people had noticed that nobody caught smallpox twice. In China, in India, in parts of Africa and in the Ottoman lands, healers gave healthy people a tiny dose of matter from a mild case, through a scratch or the nose. Most had a light illness and were then safe, though about 1 or 2 in 100 died. In 1721 Lady Mary Wortley Montagu, who had seen the practice in Istanbul, had her daughter treated in London. In the same year in Boston, an enslaved African man named Onesimus described the method he knew from home, and it was tried there. In Bengal, the British surgeon J. Z. Holwell described in 1767 the travelling inoculators who did this work each year. A safer way came from the countryside in England. People who had caught cowpox, a mild disease of cattle, seemed not to get smallpox. A farmer, Benjamin Jesty, scratched cowpox into his family's arms in 1774. In 1796 the doctor Edward Jenner tested the idea, and in 1798 he published it. The word vaccine comes from vacca, the Latin for cow. Nobody yet knew of germs or immune cells. Those were found a hundred years later."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The groups on the game cards (in use, being tested, idea) are the state of each treatment when the lesson was written and must be checked again before publishing (a pig kidney has since worked for 271 days, in 2025); the onion test is only a loose model and has not been tried by a person"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 14 confirmed, 1 corrected, 0 softened, 1 left. Jenner tested in 1796 and published in 1798. The pig heart (two months), the 2024 pig kidney (130 days), Baby Fae (21 days), the cheek flap in the Sushruta Samhita, the 1794 London report on Cowasjee and the price of about 18 crore rupees (2.2 million dollars) match the sources. Sources: Wikipedia pages, agency and news reports, and standard translations read online; the research papers themselves were not opened."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

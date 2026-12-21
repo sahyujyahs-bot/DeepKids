@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A notebook page with the chain grass → grasshopper → frog → snake → eagle, and a small speech bubble on the first arrow saying 'is eaten by'.",
-   "context": "This card explains the main idea of the whole unit: what a food chain is, and which way its arrows point."
+   "context": "This card explains the main idea of the whole unit: what a food chain is, and which way its arrows point.",
+   "tier": "req"
   },
   {
    "concept": "Producers, consumers and the Sun",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "The Sun shining on a leaf, an arrow to a deer, an arrow to a tiger, with the words producer and consumer below.",
-   "context": "Why does almost every food chain start with a plant? This card explains producers, which make food, and consumers, which eat it."
+   "context": "Why does almost every food chain start with a plant? This card explains producers, which make food, and consumers, which eat it.",
+   "tier": "req"
   },
   {
    "concept": "Food webs: chains that join up",
@@ -189,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "Several food chains drawn in different colours, crossing and joining into one web around a garden pond.",
-   "context": "Most animals eat more than one thing. This card shows how food chains join up into a food web."
+   "context": "Most animals eat more than one thing. This card shows how food chains join up into a food web.",
+   "tier": "req"
   },
   {
    "concept": "Scavengers and decomposers: the clean-up crew",
@@ -202,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "A circle: a tiger, a dead tiger with beetles and mushrooms around them, dark soil, then grass growing, then a deer eating the grass.",
-   "context": "What happens at the end of a food chain, when the top animal dies? This card is about the living things that eat the dead."
+   "context": "What happens at the end of a food chain, when the top animal dies? This card is about the living things that eat the dead.",
+   "tier": "rec"
   },
   {
    "concept": "Only about one tenth passes on",
@@ -245,7 +249,8 @@
      }
     ]
    },
-   "how": "a2"
+   "how": "a2",
+   "tier": "req"
   },
   {
    "concept": "Why there are many plants and few tigers",
@@ -291,7 +296,8 @@
      "art": "A wide meadow of grass with a few deer grazing.",
      "caption": "And the deer need wide meadows of grass."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Why food chains are short",
@@ -316,7 +322,11 @@
     }
    ],
    "art": "A long ladder of animals that wobbles and fades out at the top, next to a short, steady chain of three links.",
-   "context": "Food chains almost never have more than five or six links. This card is about why, which scientists still argue about."
+   "context": "Food chains almost never have more than five or six links. This card is about why, which scientists still argue about.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Predators and prey keep changing each other",
@@ -402,7 +412,8 @@
      ]
     ]
    },
-   "how": "g2"
+   "how": "g2",
+   "tier": "rec"
   },
   {
    "concept": "Keystone species: one animal that many others depend on",
@@ -417,7 +428,8 @@
    ],
    "perspectives": [],
    "art": "Two rocky shores side by side: one with starfish and many kinds of shells and seaweed, one covered only in mussels.",
-   "context": "What happens if you take just one kind of animal out of a food web? This card tells the story of a scientist who tried it on purpose."
+   "context": "What happens if you take just one kind of animal out of a food web? This card tells the story of a scientist who tried it on purpose.",
+   "tier": "rec"
   },
   {
    "concept": "Did wolves change Yellowstone's rivers?",
@@ -441,7 +453,8 @@
     }
    ],
    "art": "A wolf on a snowy hill above a river with willow trees, with a big question mark over the river.",
-   "context": "Can one predator change a whole national park? This card is about a famous story that scientists still argue about."
+   "context": "Can one predator change a whole national park? This card is about a famous story that scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Poisons can build up as they go up a chain",
@@ -455,7 +468,11 @@
    "perspectives": [],
    "art": "A food chain from water to plankton to small fish to big fish to an osprey, with the DDT drawn as red dots, a few at the start and crowds of them in the osprey's cracked egg.",
    "context": "Remember the Poison Climbs the Chain activity, with red dots passed up from plankton to fish to an osprey? This card tells the real story behind it.",
-   "how": "a5"
+   "how": "a5",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "India's vultures: a medicine that passed one step up",
@@ -497,7 +514,8 @@
      "art": "The same field with a rotting buffalo, flies and a pack of thin street dogs.",
      "caption": "After: dogs and flies moved in."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Atoms go round, energy flows through",
@@ -511,7 +529,8 @@
    "perspectives": [],
    "art": "A circle of arrows carrying a small black carbon atom from air to grass to goat to soil and back to air, with a straight golden arrow of sunlight coming in at the top and red heat lines leaving towards space.",
    "context": "Food carries two things from one living thing to the next: atoms and energy. This card shows how they travel in different ways.",
-   "how": "a6"
+   "how": "a6",
+   "tier": "opt"
   },
   {
    "concept": "Where are humans in the food web?",
@@ -524,7 +543,8 @@
    ],
    "perspectives": [],
    "art": "A ladder numbered 1 to 5 with a plant on 1, a goat on 2, a frog on 3, a tiger on 4 and 5, and a child standing near step 2, holding a plate of rice and dal.",
-   "context": "People often say humans are at the top of the food chain. This card checks whether that is true."
+   "context": "People often say humans are at the top of the food chain. This card checks whether that is true.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a balance of nature?",
@@ -549,7 +569,11 @@
     }
    ],
    "art": "A set of old weighing scales with a tiger on one side and deer on the other, beside a wobbling spinning top made of animals.",
-   "context": "Does nature keep itself in balance? This card is about a big idea that scientists still argue about."
+   "context": "Does nature keep itself in balance? This card is about a big idea that scientists still argue about.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   }
  ],
  "agreed": [
@@ -732,11 +756,11 @@
   ],
   "art": [
    "A village of tiled roofs at dawn, people standing on every roof banging pots and waving red flags at the sky.",
-   "A sparrow parent with a green caterpillar in their beak, feeding open-mouthed chicks in a straw nest under the eaves.",
+   "A straw nest under the eaves of a house, with open-mouthed chicks inside. A sparrow stands at the rim holding a green caterpillar in its beak, ready to feed them. Tiled roof edge above.",
    "A girl holding a small dead sparrow in her cupped hands, people cheering around her.",
    "Farmers in a rice field at night with oil lamps, picking insects off curled brown rice leaves.",
    "A school notebook page with a child's drawing: a rice plant, a caterpillar and a sparrow joined by three arrows.",
-   "A sparrow with straw in their beak landing on the eaves, and a cracked saucer of water on the windowsill below."
+   "A sparrow landing on the eaves with a bit of straw in its beak. Below it on the windowsill sits a cracked saucer holding a little water. Dusk light, a nest of straw tucked in the eaves."
   ]
  },
  "games": [
@@ -2179,7 +2203,8 @@
      "art": "The sugar square covered in ants, the chapati square with a few, the salt and empty squares bare, and a child writing numbers in a table.",
      "caption": "3. Count again at 20 and 30 minutes. Write the numbers down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sugar, Salt or Chapati? What do ants choose?\": 4 small squares of paper, half a teaspoon of sugar, place where you have seen ants, clock or a phone timer, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2368,7 +2393,8 @@
      "art": "A bulbul on a branch with a caterpillar in their beak, and a spider web between two stems below.",
      "caption": "3. Look for who eats the biters: birds, spiders, lizards."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Bite Survey: who is eating our plants?\": three different plants: pots on a balcony or windowsill, magnifying glass, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2497,7 +2523,8 @@
      "art": "A house gecko on the wall beside the tube light, creeping towards a moth.",
      "caption": "3. Look for lizards. Count again every 30 minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tube-Light Food Chain\": outside light, torch, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2571,7 +2598,8 @@
      "art": "A notebook page with the chain mango leaf → caterpillar → crow → eagle, drawn by a child.",
      "caption": "3. Write the chain. Arrows point to the eater."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spot an Eater\": window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2663,7 +2691,8 @@
      "art": "A single puffed rice grain broken into crumbs, with one crumb in a small bowl labelled SNAKE.",
      "caption": "3. One grain reaches the frog. One crumb reaches the snake."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Hundred Grains: where does the food go?\": 100 grains of puffed rice, 4 small bowls or steel katoris, 1 big bowl labelled USED FOR LIVING, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2735,7 +2764,8 @@
      "art": "The same child stopped, hot and puffing, with wavy heat lines rising into the air.",
      "caption": "3. Feel the heat leaving you, into the air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Run and Feel the Warmth\": little space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2823,7 +2853,8 @@
      "art": "One person letting go of the wool, and the web going slack on one side while others feel the tug.",
      "caption": "3. Let one go. Who feels the tug?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pull One Thread: a wool food web\": ball of wool, 12 role cards, if you have only 2 or 3 people: chair legs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2911,7 +2942,8 @@
      "art": "One cup with a drawing of an osprey, overflowing with red dots, beside a cracked egg.",
      "caption": "3. The osprey eats both big fish. Count their red dots."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Poison Climbs the Chain\": 40 small squares of paper, 40 red beads, 8 paper cups or small bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2990,7 +3022,8 @@
      "art": "A notebook page showing a long list of moves with arrows: air → leaf → goat → air → leaf → soil → mushroom → air.",
      "caption": "3. Write down the whole journey."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Journey of a Carbon Atom (a dice game)\": 6 sheets of paper, one dice and one small black button or stone, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3114,7 +3147,8 @@
      "art": "A big chart paper food web on a wall, with coloured drawings of plants, insects, birds and a child, all joined by arrows.",
      "caption": "3. On day 5, draw the whole web on a big sheet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Street's Food Web\": big sheet of chart paper, colour pencils or crayons, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3201,7 +3235,8 @@
      "art": "A child's plan of a house and garden, with crosses on water trays, a small pond with guppies and a dragonfly.",
      "caption": "3. Draw your plan. Check again in a week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mosquito Trouble: fix it with the food web\": torch, notebook and pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3281,7 +3316,8 @@
      "art": "The same paper forest with a strip of green squares leading to a second forest, a road with a small tunnel under it, and a village at the edge.",
      "caption": "3. Add corridors, underpasses and villages."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Room for a Tiger\": about 100 small paper squares, colour pencils, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3464,7 +3500,8 @@
    "why": "Each eater keeps the poison from everything they ate. So it builds up at every step, and the top eater holds the most. This is called biomagnification.",
    "outcome": 5,
    "how": "a5",
-   "context": "In Poison Climbs the Chain, each plankton had one red dot of poison, and you passed them up to small fish, big fish and an osprey."
+   "context": "In Poison Climbs the Chain, each plankton had one red dot of poison, and you passed them up to small fish, big fish and an osprey.",
+   "card": 11
   },
   {
    "t": "mcq",
@@ -3488,7 +3525,8 @@
    ],
    "a": 0,
    "why": "Fires, floods, droughts and new animals keep changing a place. Many ecologists, like Daniel Botkin, say nature is always shifting. Others still find the idea of balance useful. Ecologists still argue about it.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -3501,7 +3539,8 @@
    ],
    "a": 2,
    "why": "Energy running out is one reason. Other scientists say long chains are wobbly, or that a place is too small. Which reason matters most is still being argued. The other choices are all settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "mcq",

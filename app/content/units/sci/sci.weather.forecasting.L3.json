@@ -124,7 +124,8 @@
    ],
    "perspectives": [],
    "art": "A girl writing two columns in a notebook, 'today' and 'tomorrow', with an arrow from a cloud in the first column to a cloud in the second.",
-   "context": "This card says what a weather forecast really is: a careful guess that starts from today's weather."
+   "context": "This card says what a weather forecast really is: a careful guess that starts from today's weather.",
+   "tier": "req"
   },
   {
    "concept": "Clouds as weather signs",
@@ -138,7 +139,8 @@
    ],
    "perspectives": [],
    "art": "Four clouds in a row, each with a small label: small puffy cumulus, a tall cumulonimbus tower, a flat grey rain sheet, and high wispy cirrus.",
-   "context": "This card shows how the kind of cloud in the sky helps you forecast the weather."
+   "context": "This card shows how the kind of cloud in the sky helps you forecast the weather.",
+   "tier": "req"
   },
   {
    "concept": "Damp air as a weather sign",
@@ -151,7 +153,8 @@
    ],
    "perspectives": [],
    "art": "A steel dabba of salt with lumps in it, beside a balcony where clothes hang limp under grey clouds.",
-   "context": "This card explains humidity, the water vapour in the air, and why damp air is a sign that rain is possible."
+   "context": "This card explains humidity, the water vapour in the air, and why damp air is a sign that rain is possible.",
+   "tier": "req"
   },
   {
    "concept": "Weather moves",
@@ -164,7 +167,8 @@
    ],
    "perspectives": [],
    "art": "A map of South India with a cloud over the Bay of Bengal on 'Day 1', and the same cloud over the coast of Tamil Nadu on 'Day 2', joined by an arrow.",
-   "context": "This card explains that weather travels, so what is coming to you is often already somewhere else."
+   "context": "This card explains that weather travels, so what is coming to you is often already somewhere else.",
+   "tier": "req"
   },
   {
    "concept": "Do weather sayings work?",
@@ -187,7 +191,11 @@
     }
    ],
    "art": "A grandmother and a child on a balcony, with speech bubbles showing a red sunset, a peacock and a line of ants carrying white eggs.",
-   "context": "This card is about old weather sayings, and how to tell which ones work."
+   "context": "This card is about old weather sayings, and how to tell which ones work.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "How weather offices forecast",
@@ -200,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A loop of pictures: a weather balloon rising, a satellite in space, a big computer, and a woman meteorologist at a screen writing a forecast.",
-   "context": "This card explains how weather offices make their forecasts, from measuring to computing to writing."
+   "context": "This card explains how weather offices make their forecasts, from measuring to computing to writing.",
+   "tier": "rec"
   },
   {
    "concept": "What 'chance of rain' means",
@@ -213,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A row of 10 small calendar days, 6 with rain clouds and 4 with sun, with '60%' written above them.",
-   "context": "This card explains what the percentage in 'chance of rain' means."
+   "context": "This card explains what the percentage in 'chance of rain' means.",
+   "tier": "rec"
   },
   {
    "concept": "Why forecasts get less sure further ahead",
@@ -226,7 +236,8 @@
    ],
    "perspectives": [],
    "art": "Two lines starting at the same point on a graph and slowly moving apart, ending at a sun on one side and a rain cloud on the other.",
-   "context": "This card explains why a forecast for next week is less sure than a forecast for tomorrow."
+   "context": "This card explains why a forecast for next week is less sure than a forecast for tomorrow.",
+   "tier": "rec"
   },
   {
    "concept": "Warnings that save lives",
@@ -239,7 +250,8 @@
    ],
    "perspectives": [],
    "art": "A row of people with bags walking into a cyclone shelter on a coast, under a dark swirling sky, with boats pulled up high on the beach.",
-   "context": "This card explains how forecasts of dangerous weather save lives."
+   "context": "This card explains how forecasts of dangerous weather save lives.",
+   "tier": "rec"
   },
   {
    "concept": "Can animals forecast the weather?",
@@ -261,7 +273,8 @@
     }
    ],
    "art": "A line of ants carrying white eggs up a wall, a crow sheltering under a ledge, and a dark cloud coming.",
-   "context": "This card asks whether animals can sense the weather before it comes."
+   "context": "This card asks whether animals can sense the weather before it comes.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -400,8 +413,8 @@
   ],
   "art": [
    "A girl and her small cousin on a sixth-floor balcony in Chennai, a strip of sea between buildings, a grandmother with a steel tumbler of tea looking up at thin white streaks of cloud.",
-   "A notebook with three columns headed PAATI, THE APP and ARJUN, with ticks under them.",
-   "A full Moon at night with a large pale ring around it, seen over city rooftops.",
+   "A notebook page with three columns headed PAATI, THE APP and ARJUN, with a row of dates down the left and ticks and crosses in each column. A pencil lies beside it, with a small sketch of rain and sun at the top.",
+   "A full Moon at night with a large pale ring around it, seen over a row of city rooftops with water tanks. Thin clouds drift near the Moon. Short label: RING.",
    "A mother frowning at a lumpy spoonful of salt over a steel dabba in a kitchen.",
    "A small boy in a birthday shirt holding a kite at a balcony door, looking out at heavy rain and a flooded road.",
    "A phone screen showing a satellite picture of a big white swirl of cloud over the Bay of Bengal, beside the coast of Tamil Nadu, with three children's faces lit by it."
@@ -489,7 +502,11 @@
       },
       {
        "f": "Thunder far away, getting louder.",
-       "b": "Thunderstorm soon"
+       "b": "Thunderstorm soon",
+       "img": {
+        "src": "media/cards/forecasting-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The satellite film shows a big swirl of cloud over the Bay of Bengal, moving towards the coast.",
@@ -1039,7 +1056,8 @@
      "caption": "4. After 7 days, add up the points and draw a bar chart."
     }
    ],
-   "problem": "The simplest forecast is 'tomorrow will be like today'. A good forecast has to do better than that. In this contest you find out whether your own eyes or the weather app do better."
+   "problem": "The simplest forecast is 'tomorrow will be like today'. A good forecast has to do better than that. In this contest you find out whether your own eyes or the weather app do better.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Tomorrow Like Today? A week-long forecast contest\": notebook and a pencil, window or balcony where you can see some sky, phone with a weather app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1203,7 +1221,8 @@
      "caption": "3. Tilt both plates. Which salt sticks?"
     }
    ],
-   "problem": "The air gets damp before rain. A steamy bathroom quickly makes damp air at home. If damp air changes salt, lumpy salt may be a rain sign."
+   "problem": "The air gets damp before rain. A steamy bathroom quickly makes damp air at home. If damp air changes salt, lumpy salt may be a rain sign.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt in the Steamy Bathroom: does damp air change salt?\": plain table salt, two flat steel plates of the same size, teaspoon, bathroom just after a hot bath or shower, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1362,7 +1381,8 @@
      "art": "A page with a cross labelled N, E, S, W and two arrows on it: one marked 'ground wind' and one marked 'clouds'.",
      "caption": "3. Draw both arrows. Same way or different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ground Wind and Cloud Wind: do they go the same way?\": strip of thin plastic bag or a light ribbon, pencil, phone with a compass app, fixed edge, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1455,7 +1475,8 @@
      "art": "The same drawing with a second sky drawn beside it, showing more clouds, and a clock showing 6 o'clock.",
      "caption": "3. Three hours later, check."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Sky Now: your first forecast\": window or balcony with some sky, paper and coloured pencils, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1519,7 +1540,8 @@
      "art": "A notebook page split into two columns, 'A sign to test' and 'About a season', with sayings written in each.",
      "caption": "2. Sort them: a sign to test, or a season."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask an Elder: collect weather sayings\": grandparent, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1609,7 +1631,8 @@
      "caption": "3. Mark a cloud or a sun for each pick. Count the rain days."
     }
    ],
-   "problem": "A forecast of 60% chance of rain does not say that it will rain. In this activity, each bean stands for one day. A red rajma bean is a rainy day. A white chana bean is a dry day."
+   "problem": "A forecast of 60% chance of rain does not say that it will rain. In this activity, each bean stands for one day. A red rajma bean is a rainy day. A white chana bean is a dry day.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Six Out of Ten: what 'chance of rain' means\": 6 rajma beans, steel tumbler or a cloth bag you cannot see into, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1685,7 +1708,8 @@
      "caption": "3. Mark the clouds and an arrow on the map. Make a forecast."
     }
    ],
-   "problem": "Weather travels from place to place. A weather satellite photographs the clouds from space. So you can see where tomorrow's weather is coming from."
+   "problem": "Weather travels from place to place. A weather satellite photographs the clouds from space. So you can see where tomorrow's weather is coming from.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch the Clouds Travel: a satellite film\": phone, website mausam.imd.gov.in. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1779,7 +1803,8 @@
      "art": "A small stapled booklet titled 'Our Weather Sayings, Tested', with pages showing a saying, a drawing and the words 'Keep' or 'Drop'.",
      "caption": "3. Count, decide and make the book."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Book of Weather Sayings, Tested\": sayings you collected in the activity 'Ask an Elder', notebook, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1855,7 +1880,8 @@
      "art": "A child at one end of a corridor flashing a torch, while a parent at the other end writes down the flashes.",
      "caption": "2. Build your warning and test it from far away."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warn the Boats\": paper, torch, steel plate and a spoon, bright cloth or lungi. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1926,7 +1952,8 @@
      "art": "A page split in two: 'Plan A: dry' with a park drawing and 'Plan B: rain' with an indoor game drawing.",
      "caption": "2. Write Plan A for dry and Plan B for rain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Picnic or Not? Plan with a forecast\": paper and pencil, weather app on Saturday evening and Sunday morning. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1980,7 +2007,8 @@
    ],
    "a": 0,
    "why": "One time can be luck. Counting the times a saying comes true and the times it fails, over many tries, shows how good it is.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",

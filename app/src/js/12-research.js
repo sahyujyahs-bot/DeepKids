@@ -33,7 +33,7 @@ function rsScore(p) {
 }
 const rsForYou = () =>
   rsAll()
-    .filter((p) => !rsSt().read[p.id])
+    .filter((p) => !rsSt().read[p.id] && !triedSt().no["paper:" + p.id])
     .sort((a, b) => rsScore(b) - rsScore(a));
 // the units a paper links to that are in the app (its topics)
 const rsUnits = (p) => (p?.topics || []).map((t) => unitBy("unit|" + t)).filter(Boolean);

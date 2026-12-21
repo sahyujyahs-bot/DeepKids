@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Introduction to Relative motion!",
+    "channel": "Sabins",
+    "mins": 2,
+    "youtube": "oKvscIVhelo",
+    "why": "Two things moving towards each other are added together to find when and where they meet."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The Science of a Cheetah's Speed | National Geographic",
+    "channel": "National Geographic",
+    "mins": 3,
+    "youtube": "icFMTB0Pi0g",
+    "why": "National Geographic shows how a cheetah's speed is measured and what it is built for."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The sonic boom problem - Katerina Kaouri",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "JO4_VHM69oI",
+    "why": "TED-Ed explains how something faster than sound pushes air into a shock wave and a sonic boom."
+   }
+  }
+ ]
+}

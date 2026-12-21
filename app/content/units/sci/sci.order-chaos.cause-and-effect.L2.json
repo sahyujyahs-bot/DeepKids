@@ -31,7 +31,7 @@
    "term": "Effect",
    "meaning": "An effect is what happens because of a cause.",
    "example": "The domino falling is the effect of your push. A puddle is an effect of rain.",
-   "art": "A domino lying flat on the floor, with the word 'effect' and an arrow pointing at it."
+   "art": "A single domino lying flat on a floor having fallen, with an arrow pointing at it from the left and the word effect written on a label above it. A second standing domino behind it marked cause. Bright and simple."
   },
   {
    "term": "Chain of causes",
@@ -72,7 +72,8 @@
     "Rain makes puddles on the road."
    ],
    "perspectives": [],
-   "art": "A fan turning and a curtain blowing beside it, with an arrow from the fan to the curtain."
+   "art": "A fan turning and a curtain blowing beside it, with an arrow from the fan to the curtain.",
+   "tier": "req"
   },
   {
    "concept": "A chain of causes: why the last domino falls",
@@ -87,7 +88,8 @@
     "A message passed from person to person in a game"
    ],
    "perspectives": [],
-   "art": "A line of dominoes with the first half fallen, then a wide gap, then the second half still standing."
+   "art": "A line of dominoes with the first half fallen, then a wide gap, then the second half still standing.",
+   "tier": "req"
   },
   {
    "concept": "Some effects come much later",
@@ -102,7 +104,8 @@
     "Brushing your teeth every day keeps them healthy for years."
    ],
    "perspectives": [],
-   "art": "Two bowls of chana side by side: small, hard, dry chana labelled 'night' and big, swollen chana in water labelled 'morning'."
+   "art": "Two bowls of chana side by side: small, hard, dry chana labelled 'night' and big, swollen chana in water labelled 'morning'.",
+   "tier": "rec"
   },
   {
    "concept": "Something that comes first is not always the cause",
@@ -116,7 +119,8 @@
     "You put on your school shoes and then the van comes, but your shoes do not bring the van."
    ],
    "perspectives": [],
-   "art": "A rooster crowing on a wall as the Sun rises behind the buildings. A second small picture shows the same sunrise with the rooster asleep."
+   "art": "A rooster crowing on a wall as the Sun rises behind the buildings. A second small picture shows the same sunrise with the rooster asleep.",
+   "tier": "rec"
   },
   {
    "concept": "Does everything have a cause?",
@@ -141,7 +145,11 @@
      "explanation": "Nothing happens without causes, and every happening depends on many causes together, not on one."
     }
    ],
-   "art": "On one side, a domino being pushed. On the other, a tiny glowing dot with a question mark beside it."
+   "art": "On one side, a domino being pushed. On the other, a tiny glowing dot with a question mark beside it.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   }
  ],
  "agreed": [
@@ -275,9 +283,9 @@
    "What small thing happened to you today that might cause something tomorrow?"
   ],
   "art": [
-   "A yellow school van waiting in a long line of cars on a road lined with coconut trees, with a coconut lying in the road far ahead.",
+   "A yellow school van waiting in a long line of cars and a bus on a road lined with coconut trees, with a single coconut lying on the road far ahead and a small police booth beside it. Morning light.",
    "Selvi Akka leaning out of the van window, talking to a man on a scooter.",
-   "Meenu and Fathima walking through a school gate together."
+   "PERSON: Two girls in school uniform walking side by side through a school gate in the morning with a yellow school van parked at the kerb behind them and a tree beside the gate. Simple scene, no detailed faces."
   ]
  },
  "experiments": [
@@ -466,7 +474,8 @@
      },
      "parent": "Four dominoes fall, then the chain stops at the hole. Let your child explain it before you read the card. A strong answer says that each domino falls only when the one before it hits it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Domino Gap Test: how far apart can they be?\": 10 dominoes, one strip of paper, pencil, flat. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -605,7 +614,8 @@
      ],
      "parent": "The push travels through the coins as a quick squeeze from one to the next. The middle coins pass it on and stay almost still. The last coin has nothing to pass it to, so it moves away."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Chain: which coin moves?\": 7 coins that are all the same kind, carrom board, ruler or a straight book edge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -687,7 +697,8 @@
      ],
      "parent": "Any action changes something, even if only a little: it moves air, makes a sound or warms what you touch. Let your child test their ideas. There is no need to settle it now."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Do It and See: six actions, six effects\": steel spoon and a steel plate, tumbler of water, strip of paper or a light cloth, steel tumbler or a small mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -762,7 +773,8 @@
      ],
      "parent": "This shows that two things can happen together, or one after the other, without one causing the other."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cause Detectives: what made this happen?\": tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -834,7 +846,8 @@
      "kid": "One ant found the sugar. Then many came. What started the chain?",
      "parent": "Ants sense, think and tell each other where food is. Some scientists say the trail is only an automatic reaction, and others say each ant chooses. Either way, one ant's find was the cause of all the others coming."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ant Message Chain\": small piece of paper, few drops of sugar water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -855,15 +868,27 @@
       },
       {
        "f": "Heavy rain falls all afternoon.",
-       "b": "Rain chain, card 2 of 6"
+       "b": "Rain chain, card 2 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water fills the lane outside the flats.",
-       "b": "Rain chain, card 3 of 6"
+       "b": "Rain chain, card 3 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The school van has to drive very slowly.",
-       "b": "Rain chain, card 4 of 6"
+       "b": "Rain chain, card 4 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Asha reaches school late.",
@@ -875,11 +900,19 @@
       },
       {
        "f": "Amma lights the gas under the tawa.",
-       "b": "Dosa chain, card 1 of 6"
+       "b": "Dosa chain, card 1 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The tawa gets hot.",
-       "b": "Dosa chain, card 2 of 6"
+       "b": "Dosa chain, card 2 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Amma pours dosa batter onto the hot tawa.",
@@ -887,11 +920,19 @@
       },
       {
        "f": "The batter cooks and turns crisp and brown.",
-       "b": "Dosa chain, card 4 of 6"
+       "b": "Dosa chain, card 4 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The smell of dosa fills the flat.",
-       "b": "Dosa chain, card 5 of 6"
+       "b": "Dosa chain, card 5 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thatha comes into the kitchen, hungry.",
@@ -899,7 +940,11 @@
       },
       {
        "f": "A ripe mango falls from the tree.",
-       "b": "Mango chain, card 1 of 6"
+       "b": "Mango chain, card 1 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A squirrel eats the mango and leaves the seed.",
@@ -911,7 +956,11 @@
       },
       {
        "f": "Rain soaks the seed lying in the soil.",
-       "b": "Mango chain, card 3 of 6"
+       "b": "Mango chain, card 3 of 6",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The seed sends out a root and a shoot.",
@@ -927,7 +976,11 @@
       },
       {
        "f": "The young tree grows ripe mangoes.",
-       "b": "Mango chain, card 6 of 6. This leads back to card 1, so the chain is a loop."
+       "b": "Mango chain, card 6 of 6. This leads back to card 1, so the chain is a loop.",
+       "img": {
+        "src": "media/cards/cause-and-effect-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1168,7 +1221,8 @@
      ],
      "parent": "The line of ten is usually much longer in the morning, because the seeds have soaked up water. Cook the chana afterwards, so nothing is wasted."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tonight's Cause, Tomorrow's Effect: soaking chana\": small handful of dry chana, steel bowl of water, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1243,7 +1297,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chain Reaction Machine: ring a bell with one push\": dominoes, books, ruler or a strip of cardboard, marble, steel bowl or a steel tumbler, coin and a paper cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1722,7 +1777,8 @@
    "a": 1,
    "why": "Each domino hits the next one, so they fall one after another. They do not fall together, because the push takes a moment to travel down the line.",
    "outcome": 1,
-   "how": "e1"
+   "how": "e1",
+   "card": 5
   },
   {
    "t": "mcq",

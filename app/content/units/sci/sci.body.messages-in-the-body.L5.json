@@ -168,7 +168,8 @@
     "The stomach, which is not called a gland but releases a hormone that makes you feel hungry."
    ],
    "perspectives": [],
-   "art": "A child's body outline, front view, with the hypothalamus and pituitary, pineal gland, thyroid, adrenal glands, pancreas and ovaries marked in different colours, each joined by a thin line to its name."
+   "art": "A child's body outline, front view, with the hypothalamus and pituitary, pineal gland, thyroid, adrenal glands, pancreas and ovaries marked in different colours, each joined by a thin line to its name.",
+   "tier": "req"
   },
   {
    "concept": "Adrenaline: the alarm that nerves start and a hormone carries on",
@@ -181,7 +182,8 @@
     "In the Sitting-Still Alarm Test, most children's pulse rises during the timed sums, though no muscle is working hard."
    ],
    "perspectives": [],
-   "art": "A girl turning towards a barking dog, with a see-through view of her body showing nerves running from the spine to the heart and to the two adrenal glands, and small dots leaving the glands into the blood."
+   "art": "A girl turning towards a barking dog, with a see-through view of her body showing nerves running from the spine to the heart and to the two adrenal glands, and small dots leaving the glands into the blood.",
+   "tier": "req"
   },
   {
    "concept": "One hormone, different answers: the receiving cell decides",
@@ -194,7 +196,8 @@
     "An asthma inhaler holds a medicine shaped to fit one kind of adrenaline receptor, the kind that opens the airways."
    ],
    "perspectives": [],
-   "art": "One small molecule drawn three times, arriving at a heart cell, a gut muscle cell and a liver cell, with a different arrow coming out of each cell."
+   "art": "One small molecule drawn three times, arriving at a heart cell, a gut muscle cell and a liver cell, with a different arrow coming out of each cell.",
+   "tier": "req"
   },
   {
    "concept": "The chain of command: hypothalamus, pituitary and the glands below",
@@ -207,7 +210,8 @@
     "Adrenaline skips the chain. Nerves signal the adrenal glands directly, which is why it is so quick."
    ],
    "perspectives": [],
-   "art": "A diagram with the hypothalamus at the top, an arrow down to the pea-sized pituitary, arrows from the pituitary to the thyroid, an adrenal gland and a bone, and a dotted arrow curving back up from the thyroid to the hypothalamus."
+   "art": "A diagram with the hypothalamus at the top, an arrow down to the pea-sized pituitary, arrows from the pituitary to the thyroid, an adrenal gland and a bone, and a dotted arrow curving back up from the thyroid to the hypothalamus.",
+   "tier": "req"
   },
   {
    "concept": "How growth is controlled",
@@ -220,7 +224,8 @@
     "In 1994 doctors described a man of 28 whose body could not answer oestrogen. His growth plates had never closed, and he was still growing."
    ],
    "perspectives": [],
-   "art": "A leg bone of a child with a thin band of cartilage near each end, a zoomed-in circle showing stacked cartilage cells dividing, and a small pituitary gland above sending dots towards the bone and the liver."
+   "art": "A leg bone of a child with a thin band of cartilage near each end, a zoomed-in circle showing stacked cartilage cells dividing, and a small pituitary gland above sending dots towards the bone and the liver.",
+   "tier": "rec"
   },
   {
    "concept": "The thyroid: the pace of your cells, and why salt is iodised",
@@ -233,7 +238,8 @@
     "A tadpole with no thyroid hormone stays a tadpole and never becomes a frog."
    ],
    "perspectives": [],
-   "art": "A map-style drawing of a Himalayan valley with two villages, one receiving sacks marked 'iodised salt' and one receiving plain sacks, and a small drawing of a neck with a swollen thyroid beside it."
+   "art": "A map-style drawing of a Himalayan valley with two villages, one receiving sacks marked 'iodised salt' and one receiving plain sacks, and a small drawing of a neck with a swollen thyroid beside it.",
+   "tier": "opt"
   },
   {
    "concept": "How sleep is timed: a clock, light, melatonin and sleep pressure",
@@ -246,7 +252,8 @@
     "A late afternoon nap lowers sleep pressure, so bedtime sleepiness comes later, though melatonin rises at its usual time."
    ],
    "perspectives": [],
-   "art": "A side view of a head showing light entering the eye, an arrow from the back of the eye to a tiny clock in the hypothalamus, and a second arrow to the rice-sized pineal gland, with a moon outside the window."
+   "art": "A side view of a head showing light entering the eye, an arrow from the back of the eye to a tiny clock in the hypothalamus, and a second arrow to the rice-sized pineal gland, with a moon outside the window.",
+   "tier": "req"
   },
   {
    "concept": "The clock runs by itself, and the spinning Earth made it",
@@ -259,7 +266,8 @@
     "Your body temperature is lowest in the last hours of the night, whether you are asleep or awake."
    ],
    "perspectives": [],
-   "art": "The Earth half in sunlight and half in shadow, with a small sleeping child on the dark side and a waking child on the bright side, and a tiny loop of arrows drawn inside one cell."
+   "art": "The Earth half in sunlight and half in shadow, with a small sleeping child on the dark side and a waking child on the bright side, and a tiny loop of arrows drawn inside one cell.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny amounts, big effects: how a cell amplifies a hormone",
@@ -272,7 +280,8 @@
     "Cortisol acts over hours because cells must read genes and build new proteins."
    ],
    "perspectives": [],
-   "art": "A cell with one molecule on a receptor outside, and inside it a chain of steps drawn as one dot, then ten dots, then a hundred dots, ending in a stream of sugar molecules leaving the cell."
+   "art": "A cell with one molecule on a receptor outside, and inside it a chain of steps drawn as one dot, then ten dots, then a hundred dots, ending in a stream of sugar molecules leaving the cell.",
+   "tier": "rec"
   },
   {
    "concept": "Puberty: the hormones that change a child's body",
@@ -285,7 +294,8 @@
     "The same hormone that speeds growth in puberty, oestrogen, also ends it by closing the growth plates."
    ],
    "perspectives": [],
-   "art": "Three children of the same age but different heights standing against a wall chart, with a small diagram above them of the hypothalamus, pituitary and a lower gland joined by arrows."
+   "art": "Three children of the same age but different heights standing against a wall chart, with a small diagram above them of the hypothalamus, pituitary and a lower gland joined by arrows.",
+   "tier": "req"
   },
   {
    "concept": "When a gland makes too little, and how people replace the hormone",
@@ -298,7 +308,8 @@
     "A growth chart in a child's health record, with a height marked every six months."
    ],
    "perspectives": [],
-   "art": "A doctor and a girl looking together at a growth chart with a curved line of dots, with a measuring scale on the wall behind them."
+   "art": "A doctor and a girl looking together at a growth chart with a curved line of dots, with a measuring scale on the wall behind them.",
+   "tier": "opt"
   },
   {
    "concept": "Hormones are older than glands: plants, insects and single cells",
@@ -311,7 +322,8 @@
     "A money plant on a windowsill bends towards the light because auxin gathers on the shaded side."
    ],
    "perspectives": [],
-   "art": "A paper bag holding a ripe yellow banana and two green mangoes with faint wavy lines of gas between them, beside a caterpillar shedding skin and a plant shoot bending to a window."
+   "art": "A paper bag holding a ripe yellow banana and two green mangoes with faint wavy lines of gas between them, beside a caterpillar shedding skin and a plant shoot bending to a window.",
+   "tier": "opt"
   },
   {
    "concept": "Does your pounding heart cause the fear, or does the fear cause the pounding heart?",
@@ -340,7 +352,8 @@
      "explanation": "The brain is always predicting what the body will need and reading the body's signals. A feeling is the brain's best guess at what those signals mean right now, built from past experience."
     }
    ],
-   "art": "A girl at the start line of a race and the same girl facing a growling dog, each with the same pounding heart drawn in her chest and a different thought bubble above."
+   "art": "A girl at the start line of a race and the same girl facing a growling dog, each with the same pounding heart drawn in her chest and a different thought bubble above.",
+   "tier": "opt"
   },
   {
    "concept": "Do screens before bed harm sleep, and is the light to blame?",
@@ -361,7 +374,11 @@
      "explanation": "The effect of screen light on falling asleep is small, a matter of minutes. What matters more is the time taken from sleep and how stirring the content is. Dimming the screen is less important than stopping on time."
     }
    ],
-   "art": "Two bedrooms side by side at night: in one a child reads a paper book under a small warm lamp, and in the other a child's face is lit blue-white by a tablet."
+   "art": "Two bedrooms side by side at night: in one a child reads a paper book under a small warm lamp, and in the other a child's face is lit blue-white by a tablet.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -1000,7 +1017,8 @@
       "why": "Nothing chased you and no big muscle worked. Your brain judged the race urgent, and signals went out to your heart. The calm counting shows that talking alone changes the pulse very little. Choosing 'talking' may mean forgetting what the calm task was for."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sitting-Still Alarm Test: can pressure alone speed up your heart?\": chair with a back, clock, helper, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1202,7 +1220,8 @@
       "why": "In a fair test only one thing changes. If screens were used on bright evenings only, you could not tell whether the room light or the screen made the difference. Choosing 'always harmful' may mean answering from a rule and not from the plan of the test."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dim Evening Test: does evening light change when you get sleepy?\": small lamp, usual ceiling lights of the room, clock, paper book, notebook and pencil kept beside the bed, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1373,7 +1392,8 @@
       "why": "You put sugar in, and sugar does not vanish when it is diluted. Your tongue's receptors need more of it before they answer. Choosing 'no sugar' may mean trusting the senses over what you know you did."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Times Weaker: how little sugar can your tongue still find?\": steel or glass tumblers, tablespoon and a teaspoon, sugar, drinking water, small slips of paper numbered 1, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1445,7 +1465,8 @@
      "think": "The danger was over in a second. Why would a body keep its alarm going for a minute or more?",
      "parent": "Do not explain yet. The Sitting-Still Alarm Test and the cards that follow answer these questions."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Did You Feel It? A body map of one fright\": sheets of plain paper, pencil and a red crayon or sketch pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1547,7 +1568,8 @@
       "why": "Each gland is full of tiny blood vessels. The hormone passes into the blood, and the blood carries it everywhere within about a minute. Choosing another answer may mean picturing a gland as joined to one place, the way a nerve is."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gland Map: lay out the endocrine system at about its real size\": old newspaper sheets taped together, sketch pen and sticky tape, almond or a groundnut, dried pea or a chana, grain of rice, plain paper and scissors, small slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1649,7 +1671,8 @@
       "why": "A ripening banana releases ethylene gas. Cells in the green bananas have receptors for ethylene, and they start to ripen. Choosing 'warmed' is a fair guess, but a ripe banana is not warmer than a green one."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ripe Banana Test: a hormone that travels through the air\": raw green bananas from the same bunch, ripe yellow banana with a few brown spots, paper bags or newspaper wraps, pencil and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1736,7 +1759,8 @@
       "why": "The pituitary does drive other glands. But it acts on a signal from the hypothalamus, and it eases off when the thyroid's hormone comes back. Choosing the first answer may mean looking at one arrow of the chain and not the whole circle."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Grain, Ten Grains, a Hundred: act out the chain of command\": uncooked rice, small bowls or steel plates, paper slips, toys or cushions. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1840,7 +1864,8 @@
       "why": "At the end of puberty, oestrogen makes the cartilage of the growth plates turn to bone, so the long bones can no longer lengthen. The pituitary goes on making growth hormone all through life. Choosing 'pituitary' may mean thinking growth hormone is the only thing that decides height."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Growth Curve: how fast have I been growing?\": wall with a hard floor in front of it, hardback book and a pencil, measuring tape or a metre scale, old height records: a health or vaccination card, graph paper or squared paper from a maths notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1929,7 +1954,8 @@
       "why": "Adrenaline is released within seconds and cleared within minutes, like the drop of colour. Melatonin is released steadily for the whole night, and thyroid hormone is kept at a steady level for weeks. Choosing another answer may mean thinking all hormones act at one speed."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slow Release: make a colour keep coming for ten minutes\": clear glass tumblers or cut-down clear plastic bottles, strong colour: food colouring, ice tray and a freezer, kitchen foil, sugar, tea bag, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2015,7 +2041,8 @@
       "why": "Bright light in the evening tells the clock that the day is still going, so the clock shifts later and melatonin comes later. Morning light does the opposite. Choosing 'no difference' may mean thinking light only helps you see."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Jet-Lag Planner: move a body clock from Chennai to London\": two long strips of paper, ruler, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2729,7 +2756,8 @@
    ],
    "a": 0,
    "why": "Bright light tells the body clock that it is still day, so the pineal gland holds back melatonin. Choosing 'rise sooner' has the signal the wrong way round. Melatonin is made in the dark.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 14
   },
   {
    "t": "mcq",

@@ -62,7 +62,7 @@
    "term": "Filter",
    "meaning": "Something with small gaps that lets water through but catches bits that are too big for the gaps.",
    "example": "A tea strainer is a filter for tea leaves. A cotton cloth is a finer filter.",
-   "art": "Muddy water poured through a cloth tied over a steel tumbler."
+   "art": "Muddy water being poured through a white cloth tied over the mouth of a steel tumbler, with clearer water dripping into the tumbler and brown specks left on the cloth. A tea strainer sits beside it. Short label: FILTER."
   },
   {
    "term": "Sand filter",
@@ -125,8 +125,9 @@
     "After the monsoon, a lake can stay brown for weeks, because the fine clay is still floating in it."
    ],
    "perspectives": [],
-   "art": "A tall glass of water with three layers at the bottom (pebbles, sand, silt) and cloudy water above, with tiny dots labelled clay.",
-   "context": "This card explains why some dirt sinks in seconds and some stays floating for days. It is about what you saw in Shake the Mud, where you shook soil and water in a bottle."
+   "art": "A tall clear glass of water with three layers at the bottom (pebbles, sand, silt in order) and cloudy water above, with tiny floating dots labelled CLAY. Small arrows show big bits sinking fast, tiny ones slowly.",
+   "context": "This card explains why some dirt sinks in seconds and some stays floating for days. It is about what you saw in Shake the Mud, where you shook soil and water in a bottle.",
+   "tier": "req"
   },
   {
    "concept": "Why clay bits don't clump by themselves",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "Tiny clay bits drawn as dots, each with a small minus sign, with little arrows showing them pushing each other apart.",
-   "context": "This card explains why the tiny clay bits in muddy water stay apart instead of sticking together and sinking."
+   "context": "This card explains why the tiny clay bits in muddy water stay apart instead of sticking together and sinking.",
+   "tier": "req"
   },
   {
    "concept": "How phitkari clears muddy water",
@@ -153,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "Three glasses in a row: cloudy water, then small fluffy flocs forming, then clear water with mud on the bottom. A phitkari lump beside the first.",
-   "context": "This card explains what you saw in the Phitkari Test, where muddy water with phitkari cleared and plain muddy water did not."
+   "context": "This card explains what you saw in the Phitkari Test, where muddy water with phitkari cleared and plain muddy water did not.",
+   "tier": "req"
   },
   {
    "concept": "How a sand filter cleans water",
@@ -166,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A cut view of a sand filter: dirty water on top, a thin green-brown living layer on the sand, thick sand, gravel underneath, and clear water flowing out of a pipe at the bottom.",
-   "context": "This card explains how sand can clean water, and the living layer on top that does much of the work."
+   "context": "This card explains how sand can clean water, and the living layer on top that does much of the work.",
+   "tier": "req"
   },
   {
    "concept": "How a city cleans its water",
@@ -178,8 +182,9 @@
     "A faint swimming-pool smell from the tap means a little chlorine is still working in the water."
    ],
    "perspectives": [],
-   "art": "A simple left-to-right picture of a water plant: a river, a mixing tank with alum, a settling tank, a sand filter bed, a chlorine tank, and a pipe going to a city of flats.",
-   "context": "This card follows river water through the steps a city uses to make it clean."
+   "art": "A left-to-right picture of a city water plant: a river, a mixing tank with alum, a settling tank, a sand filter bed, a chlorine tank, and a pipe going to a city of flats. Short labels: ALUM, SETTLE, SAND, CHLORINE.",
+   "context": "This card follows river water through the steps a city uses to make it clean.",
+   "tier": "rec"
   },
   {
    "concept": "Clear is not the same as safe",
@@ -192,7 +197,8 @@
    ],
    "perspectives": [],
    "art": "Two glasses of clear water side by side: one with a magnifying circle showing tiny germs, the other steaming from a boiled vessel.",
-   "context": "This card explains why water that looks clean still needs boiling or a purifier before you drink it."
+   "context": "This card explains why water that looks clean still needs boiling or a purifier before you drink it.",
+   "tier": "rec"
   },
   {
    "concept": "Old ways of clearing water in India",
@@ -205,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "An old clay pot on a kitchen floor, a hand rubbing a small round seed on the inner wall of the pot, and a few drumstick pods lying beside it.",
-   "context": "This card is about how people in India and Africa cleared water with seeds long before water treatment plants were built."
+   "context": "This card is about how people in India and Africa cleared water with seeds long before water treatment plants were built.",
+   "tier": "opt"
   },
   {
    "concept": "Is alum in drinking water safe?",
@@ -227,7 +234,8 @@
     }
    ],
    "art": "A scientist in a lab holding up a small glass of treated water against a light, with a chart on the wall.",
-   "context": "This card is about a real question people ask: is the alum used to clear water safe?"
+   "context": "This card is about a real question people ask: is the alum used to clear water safe?",
+   "tier": "opt"
   },
   {
    "concept": "Where water is lost at home",
@@ -241,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A cartoon home cut open: a running tap with nobody near it, a dripping flush, an overflowing tank on the roof, each with a small blue arrow going down a drain.",
-   "context": "This card shows where a home wastes clean water without anyone noticing."
+   "context": "This card shows where a home wastes clean water without anyone noticing.",
+   "tier": "rec"
   },
   {
    "concept": "Using water twice: grey water",
@@ -253,8 +262,9 @@
     "The last rinse water from the washing machine, caught in a bucket and used to wash the balcony."
    ],
    "perspectives": [],
-   "art": "Arrows from a kitchen sink and a bathroom bucket to a potted plant, a mop and a toilet, with a red cross on an arrow from an oily kadai.",
-   "context": "This card is about which used water can do a second job, and which must go down the drain."
+   "art": "Arrows from a kitchen sink and a bathroom bucket going to a potted plant, a mop and a toilet. A red cross sits on an arrow coming from an oily kadai. Short labels: GREY WATER, PLANT, MOP, TOILET.",
+   "context": "This card is about which used water can do a second job, and which must go down the drain.",
+   "tier": "rec"
   },
   {
    "concept": "Why home RO purifiers throw water away",
@@ -267,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A wall-mounted water purifier with two pipes: one filling a steel jug with drinking water, the other filling a bucket with reject water.",
-   "context": "This card explains why many home water purifiers send water away, and how to use that water."
+   "context": "This card explains why many home water purifiers send water away, and how to use that water.",
+   "tier": "rec"
   },
   {
    "concept": "Why save water if the Earth has so much?",
@@ -280,7 +291,8 @@
    ],
    "perspectives": [],
    "art": "100 drops in a grid: 97 blue for sea water, 2 white for ice, 1 bright blue for the water we can use.",
-   "context": "This card explains why fresh clean water is limited, even though the Earth looks like a blue planet."
+   "context": "This card explains why fresh clean water is limited, even though the Earth looks like a blue planet.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -430,7 +442,7 @@
    "A girl and her father in a small Madurai flat kitchen, the father holding up a steel tumbler of brown water from a tap.",
    "A grandmother in a cotton saree opening an old tin box with a white crystal inside, the girl leaning in to look.",
    "Two steel tumblers on a kitchen floor, side by side, the girl and grandmother sitting cross-legged and watching them.",
-   "A close view of one tumbler with fluffy brown clumps drifting down like slow snow.",
+   "Close-up of one steel tumbler of muddy water with fluffy brown clumps drifting down like slow snow, and a soft brown layer already forming at the bottom, with clearer water above. A second muddy tumbler sits behind it.",
    "A row of buckets on a balcony, each with clear water on top and a brown layer at the bottom, and a girl stirring a little mud into a jasmine pot."
   ]
  },
@@ -924,7 +936,8 @@
      "art": "Two glasses after 30 minutes: A still cloudy brown, B clear on top with mud at the bottom, a paper with a big word behind them.",
      "caption": "3. After 30 minutes, read the word through each glass."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Phitkari Test: can a crystal clear muddy water?\": jug or a steel vessel, two tall clear glasses or clear plastic bottles cut in half, 2 spoons of red soil or soil from a plant pot, small lump of phitkari, spoon, sheet of paper with a big word written in thick black marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1062,7 +1075,8 @@
      "art": "A child scooping water out of the basin with a mug, with tally marks on a paper beside the sink.",
      "caption": "3. Measure the caught water in mugs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plate Test: which way of washing wastes least water?\": 3 steel plates of the same size, 3 spoons of the same leftover food, big basin or bucket that fits in the sink, mug. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1171,7 +1185,8 @@
      "art": "Two heaps of soil on newspaper: one pale and dry, one dark and damp, with dry leaves beside it.",
      "caption": "3. On day 3, tip them out and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaf Blanket: does covering the soil save water?\": 2 small pots, soil, mug of water, handful of dry leaves, sunny windowsill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1255,7 +1270,8 @@
      "art": "The bottle standing on a table with layers at the bottom (stones, sand, fine mud) and cloudy brown water above.",
      "caption": "2. Watch which bits sink first and what stays floating."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the Mud: which bits sink first?\": clear plastic bottle with a cap, 3 spoons of soil from a plant pot, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1345,7 +1361,8 @@
      "art": "A girl pouring a mug of milky water into a tulsi pot on a balcony, with a tally sheet on the fridge behind her.",
      "caption": "2. Pour it on the plants and tally each mug."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice Water for the Tulsi: a week of using water twice\": bowl or vessel kept by the kitchen sink, mug, tally sheet stuck on the fridge, potted plants at home or on the balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1424,7 +1441,8 @@
      "caption": "2. Measure the reject water with a 1-litre bottle."
     }
    ],
-   "problem": "A home RO purifier makes drinking water by pushing tap water through a very fine sheet. The sheet holds back salts and germs. The salts left behind are washed away with some of the water. That wasted water is called reject water. In this activity you catch it and measure how much there is."
+   "problem": "A home RO purifier makes drinking water by pushing tap water through a very fine sheet. The sheet holds back salts and germs. The salts left behind are washed away with some of the water. That wasted water is called reject water. In this activity you catch it and measure how much there is.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a water purifier outlet with a small tap, a bucket placed below its reject-water pipe, a 1-litre bottle and a ruler beside the bucket."
   },
   {
    "id": "a4",
@@ -1505,7 +1523,8 @@
      "caption": "2. Stir the paste into one glass, and stir the other the same."
     }
    ],
-   "problem": "Before water plants, people cleared muddy water with crushed seeds. In this activity you crush a dried seed, stir it into one glass of muddy water, and see whether the mud clumps and settles as it does with phitkari."
+   "problem": "Before water plants, people cleared muddy water with crushed seeds. In this activity you crush a dried seed, stir it into one glass of muddy water, and see whether the mud clumps and settles as it does with phitkari.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed That Clears Water\": 2 or 3 dried kataka seeds, clean stone or a mortar, two glasses of the same muddy water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1577,7 +1596,8 @@
      "art": "A child writing in a notebook next to a dripping common tap in a building's car park.",
      "caption": "2. Note every place where water is wasted."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water Walk Round the Building\": notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1643,7 +1663,8 @@
      "art": "A child's drawn map with arrows from a sink to a sewer, a treatment plant with tanks, and a river.",
      "caption": "2. Draw where the water goes next."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does Our Used Water Go?\": large sheet of paper and coloured pencils, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1729,7 +1750,8 @@
      "art": "A child ticking the chart on a fridge door, with a bucket of caught shower water beside the bathroom door.",
      "caption": "2. Tick the chart and count the mugs each evening."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family's Water-Saving Week\": chart paper and markers, bucket and a mug, results from the Plate Test and the Water Walk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1814,7 +1836,8 @@
      "art": "A child pouring settled, clear-topped water from a jug into the bottle filter, with a glass of very clear water below.",
      "caption": "2. Settle with phitkari first, then filter."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a jug of muddy red-soil water, a small lump of phitkari, a plastic bottle cut in half, a clean cotton cloth, two clear glasses and a paper with a big word written on it."
   },
   {
    "id": "c2",
@@ -1891,7 +1914,8 @@
      "art": "The straw pushing up a red paper flag above the bottle as the water nears the top.",
      "caption": "2. Fill it slowly and watch the flag rise before it spills."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a large plastic bottle with its top cut off, a jug of water, a tray, a bottle cap or cork with a straw or thin stick on it."
   }
  ],
  "videos": [

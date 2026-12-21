@@ -89,7 +89,8 @@
     "Rolling a die in Ludo and hoping for a six"
    ],
    "perspectives": [],
-   "art": "A coin tumbling through the air above a bed, with tiny curved arrows showing it spinning, and a question mark above it."
+   "art": "A coin tumbling through the air above a bed, with tiny curved arrows showing it spinning, and a question mark above it.",
+   "tier": "req"
   },
   {
    "concept": "Why many tosses give close to half heads",
@@ -103,7 +104,8 @@
     "John Kerrich, a mathematician, tossed a coin 10,000 times and got 5,067 heads"
    ],
    "perspectives": [],
-   "art": "Two tally sheets side by side, each with a heads row and a tails row of almost the same length, labelled 'Amma' and 'me'."
+   "art": "Two tally sheets side by side, each with a heads row and a tails row of almost the same length, labelled 'Amma' and 'me'.",
+   "tier": "req"
   },
   {
    "concept": "Likely, unlikely, certain and impossible",
@@ -118,7 +120,8 @@
     "Impossible: a 7 on one die"
    ],
    "perspectives": [],
-   "art": "A line drawn across the page from 'impossible' on the left to 'certain' on the right, with a die showing 7 crossed out at the left end, a die showing six near the left, a pile of not-six dice near the right, and a sunrise at the right end."
+   "art": "A line drawn across the page from 'impossible' on the left to 'certain' on the right, with a die showing 7 crossed out at the left end, a die showing six near the left, a pile of not-six dice near the right, and a sunrise at the right end.",
+   "tier": "rec"
   },
   {
    "concept": "What makes a game fair",
@@ -137,7 +140,8 @@
      "explanation": "Cardano was a doctor and mathematician who also loved playing dice games. He wrote a book about games of chance, one of the first to count the ways dice can fall, and he saw that with a fair die each face is equally likely. His book was only printed in 1663, long after he died, and by then Blaise Pascal and Pierre de Fermat had worked out probability in their letters of 1654. They usually get the credit, though historians agree Cardano had many of the key ideas first."
     }
    ],
-   "art": "Two steel tumblers of folded slips: one with eight star slips and two blank ones, labelled 'unfair', and one with five of each, labelled 'fair'."
+   "art": "Two steel tumblers of folded slips: one with eight star slips and two blank ones, labelled 'unfair', and one with five of each, labelled 'fair'.",
+   "tier": "rec"
   },
   {
    "concept": "Each toss starts fresh",
@@ -151,7 +155,8 @@
     "A long run of tails in the coin test"
    ],
    "perspectives": [],
-   "art": "A row of four coins all showing heads, then a fifth coin in the air with a question mark, and a sign under it saying 'still half and half'."
+   "art": "A row of four coins all showing heads, then a fifth coin in the air with a question mark, and a sign under it saying 'still half and half'.",
+   "tier": "rec"
   },
   {
    "concept": "Is there such a thing as luck?",
@@ -177,7 +182,8 @@
      "explanation": "He studied people who call themselves lucky. He found they often notice chances that others miss, and try more new things. So 'luck' may partly come from what a person notices and tries."
     }
    ],
-   "art": "A boy blowing on a die in his hand before a Ludo roll, while his sister holds a tally sheet."
+   "art": "A boy blowing on a die in his hand before a Ludo roll, while his sister holds a tally sheet.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -302,10 +308,10 @@
    "When the weather forecast says rain is likely, and it does not rain, was the forecast wrong?"
   ],
   "art": [
-   "A brother and sister sitting on the floor of a flat in Kochi with a Ludo board between them, monsoon rain on the window behind.",
+   "PERSON: A boy and a girl sitting on the floor of a flat in Kochi with a Ludo board between them and one die in the girl's hand, with monsoon rain streaming down the window behind. Simple scene, no detailed faces.",
    "A small boy blowing on a die in his cupped hands, his eyes shut tight, while his older sister watches with her chin in her hand.",
    "A girl drawing tally lines in two rows on a notebook page, 'six' and 'not six', while her brother rolls the die.",
-   "The finished tally page: a short row of five lines for six, and a long row of twenty-five lines for not six.",
+   "A finished tally page on ruled paper with two rows: a short row labelled six with five tally lines, and a long row labelled not six with twenty-five tally lines, with a pencil resting beside it. Bold clear marks.",
    "The boy cheering as his first green counter leaves home on the Ludo board, his sister laughing, and their mother in the doorway."
   ]
  },
@@ -485,7 +491,8 @@
      "parent": "Counts between 7 and 13 are normal for 20 tosses. If one count is far from 10, such as 5 or 15, toss 20 more and add them in. A strong answer uses both sheets as evidence: neither total was far from 10, but nobody could guess each toss.",
      "context": "This is the last step of the coin test. You count and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Test: can you guess the toss?\": one coin, steel tumbler or a cup, bed, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -624,7 +631,8 @@
      "parent": "Usually 2 to 8 sixes come up in 30 rolls, and many more not-sixes. A strong answer counts the faces: one six against five other faces.",
      "context": "This is the last step of the six test. You count and explain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Six Test: is a six half and half?\": one die, tray, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -706,7 +714,8 @@
      ],
      "parent": "Good answers for 'sure': the fan turns when switched on, water runs from the tap. For 'not sure': rain, how many crows come to the window, a game's winner."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sure or Not Sure? A spoon and a coin\": coin, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -811,7 +820,8 @@
      },
      "parent": "With five of each, stars and blanks come out about the same number of times. That is a fair game."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slips Game: what is likely to come out?\": sheet of paper cut into ten slips the same size, steel tumbler or a small bowl, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -892,7 +902,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Toss Ten Coins at Once\": ten coins of any value, steel tumbler or a dabba with a lid, bed or a folded towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -917,7 +928,11 @@
       },
       {
        "f": "You roll one die and get a six.",
-       "b": "Unlikely. Only one face of six is a six."
+       "b": "Unlikely. Only one face of six is a six.",
+       "img": {
+        "src": "media/cards/chance-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You roll one die and do not get a six.",
@@ -929,7 +944,11 @@
       },
       {
        "f": "The Sun rises tomorrow morning.",
-       "b": "Certain. It rises every morning."
+       "b": "Certain. It rises every morning.",
+       "img": {
+        "src": "media/cards/chance-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dropped spoon falls up to the ceiling.",
@@ -937,11 +956,19 @@
       },
       {
        "f": "It rains on a July day in Kochi.",
-       "b": "Likely. July is in the monsoon in Kerala."
+       "b": "Likely. July is in the monsoon in Kerala.",
+       "img": {
+        "src": "media/cards/chance-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It snows on Marina Beach in Chennai.",
-       "b": "Impossible, as far as anyone knows. Chennai is far too warm for snow."
+       "b": "Impossible, as far as anyone knows. Chennai is far too warm for snow.",
+       "img": {
+        "src": "media/cards/chance-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You pick a star from a tumbler with 8 star slips and 2 blank ones.",
@@ -1263,7 +1290,8 @@
      ],
      "parent": "Totals between 40 and 60 heads are normal for 100 tosses. The point to notice is that each day's count wobbles, but the total out of 100 is close to half."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Hundred Tosses: a three-day count\": coin and a steel tumbler, notebook page, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1349,7 +1377,8 @@
       "why": "Each face has the same chance. Two faces each gives each child the same chance. In the other rules, one child gets more faces than the others."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fair Chooser Challenge: choose fairly among three\": paper slips, steel tumbler, die or a six-sided pencil, coin, three paper strips, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

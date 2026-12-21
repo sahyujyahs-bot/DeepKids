@@ -1,0 +1,34 @@
+{
+ "unit": "sci.weather.climate-change.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "In 2011 Raymond Sorenson, a retired petroleum geologist, wrote about her paper and brought it back to wider notice. A few historians of women in science had noticed her in the 1970s. But only after 2011 did her finding about carbon dioxide become widely known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "The bucket picture gives one more piece of news. The water level depends on the size of the hole, and people decide that. So the future temperature is not one number waiting for us. It depends on choices that have not been made yet. Around 2010, studies of the path the world was on pointed to about 3.5 to 4 degrees of heating by the year 2100. With the laws and plans now in place, the same kind of study points to about 2.5 to 3 degrees, depending on which promises are counted. That is still more than the Paris goal. But the number has moved, because people acted. No single line divides safe from unsafe. Each tenth of a degree avoided means less heat, gentler floods and a larger amount of ice kept."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Thich Nhat Hanh, 'The Heart of Understanding', from talks he gave in 1987, the passage on the cloud in a sheet of paper"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Thich Nhat Hanh: the printing year of 'The Heart of Understanding' (usually given as 1988) was not confirmed; the lesson now gives the 1987 talks, which a source confirms, and the cloud-and-paper passage is confirmed.",
+    "Projected heating: the older path is now given as 'about 3.5 to 4 degrees' (Climate Action Tracker's first estimate was 3.5; United Nations statements say 4). The present-policy figure of about 2.5 to 3 degrees could not be read from the Climate Action Tracker page on 12 Dec 2026 (the page gave only pledges 2.1 and best case 1.9); a person should check the latest 'current policies' number.",
+    "Not re-fetched in the second check, standard figures: later repeats of R. W. Wood's 1909 box test giving mixed results; one litre of petrol giving about 2.3 kilograms of carbon dioxide."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check (12 Dec 2026): 10 confirmed, 1 corrected, 2 softened, 3 left. Confirmed from sources: Our World in Data per-person figures (India 2.2, world 4.7, United States 14.5 tonnes in 2025), World Inequality Report 2022 (richest tenth close to half), IRENA (solar cost down 90 per cent since 2010), NRDC (Ahmedabad plan 2013, first in South Asia, cool roofs added in 2017), IPCC figures for sea level, Pope's Tirukkural 11 and 20, two translations of Atharva Veda 12.1, Kerala sources on njattuvela, Myers 2014 (crops), the 2020 erratum to the ETH tree study. Corrected: the line that historians only credited Eunice Foote after 2011."
+  }
+ ]
+}

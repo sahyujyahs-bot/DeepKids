@@ -1,0 +1,70 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.33.meaning",
+   "value": "The electric and magnetic pushes and pulls that surround electric charges."
+  },
+  {
+   "op": "set",
+   "path": "terms.34.meaning",
+   "value": "A huge thin sheet that sunlight pushes along high above the Earth."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment a balloon on a thread track is released with its nozzle shut and then open. Then it is blown up bigger and loaded with coins."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Tie about 5 metres of thread tight between two heavy chairs at waist height. Hang a bright paper flag on the thread so everyone can see it. Slide a straw on to the thread before you tie the second end. Check that nothing is in the way."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "This activity works out the thrust of a rocket for different fuel burn rates. You compare each thrust with the rocket's weight, to see when it can lift off."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Make a balloon rocket that carries two coins along a 4 metre thread track as far as possible. Use one balloon, one straw, tape and string."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.a",
+   "value": "A balloon with its nozzle at the back. An arrow backward for the air, an arrow forward for the balloon, and a tissue streamer blown backward."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "The same idea can be used to harm and to explore. We can remember the harm that weapons caused. We can also remember the work of the families and scientists at Thumba."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.a",
+   "value": "A book with a down arrow for weight and an up arrow for the table's push. A separate arrow on the table shows the book's push down."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "A lift speeds up as it rises, and the floor pushes you harder than your weight. Are these two forces a pair?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.4.f",
+   "value": "A person of 60 kilograms is pulled down by the Earth with close to 600 newtons. How hard does the person pull the Earth?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.17.b",
+   "value": "The two forces act on different things. On the cart, the horse's pull is bigger than the ground's drag, so the cart speeds up."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "Two skaters, of 40 and 60 kilograms, push each other apart with 60 newtons for 1 second. Find each acceleration, each speed after 1 second and the ratio of the speeds."
+  }
+ ]
+}

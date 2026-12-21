@@ -1,0 +1,38 @@
+{
+ "unit": "sci.mind.thinking-and-memory.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What happens when you remove the hippocampus? - Sam Kean",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "KkaXNvzE4pk",
+    "why": "One man's brain surgery showed scientists that the hippocampus is needed to make new memories."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Suresha Paddhati 3/11 | Krama Jata Ghana Vedic Recitation methods explained | Gayatri Mantra",
+    "channel": "The Ghanapati",
+    "mins": 8,
+    "youtube": "bd8d_tmQoW0",
+    "why": "Vedic chanting patterns (pada, krama and jata) are shown, the way a text is kept exact."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "False Memories and the Misinformation Effect",
+    "channel": "Bite-Sized Psychology",
+    "mins": 2,
+    "youtube": "epXmFjTqWeU",
+    "why": "Questions can change what people remember, as shown in Elizabeth Loftus's studies."
+   }
+  }
+ ]
+}

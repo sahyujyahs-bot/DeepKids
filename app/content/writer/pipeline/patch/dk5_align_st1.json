@@ -1,0 +1,388 @@
+{
+ "unit": "sci.energy.stored-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Energy",
+     "meaning": "What lets things move, change or heat up. Science has no final definition of it, only ways of measuring it and rules about how it changes form.",
+     "example": "A lifted stone holds energy, and gives it out as movement when it falls.",
+     "art": "A labelled drawing that shows this scene: A lifted stone holds energy, and gives it out as movement when it falls."
+    },
+    {
+     "term": "Stored energy",
+     "meaning": "Energy that something holds because of how it is arranged, ready to come out later.",
+     "example": "A stretched rubber band holds stored energy until you let go.",
+     "art": "A labelled drawing that shows this scene: A stretched rubber band holds stored energy until you let go."
+    },
+    {
+     "term": "Potential energy",
+     "meaning": "The scientific name for stored energy that depends on how things are arranged, such as height or stretch.",
+     "example": "A coconut high on a palm has potential energy because of its height.",
+     "art": "A labelled drawing that shows this scene: A coconut high on a palm has potential energy because of its height."
+    },
+    {
+     "term": "Force",
+     "meaning": "A push or a pull.",
+     "example": "The Earth pulls a falling coconut down with a force.",
+     "art": "A labelled drawing that shows this scene: The Earth pulls a falling coconut down with a force."
+    },
+    {
+     "term": "Newton",
+     "meaning": "The scientific unit of force. A small apple of about 100 grams is pulled down with about 1 newton.",
+     "example": "The Earth pulls each kilogram down with about 10 newtons.",
+     "art": "A labelled drawing that shows this scene: The Earth pulls each kilogram down with about 10 newtons."
+    },
+    {
+     "term": "Joule",
+     "meaning": "The scientific unit of energy. Lifting a 1-kilogram bag 10 centimetres takes about 1 joule.",
+     "example": "Lifting a 1-kilogram bag of rice 1 metre stores about 10 joules.",
+     "art": "A labelled drawing that shows this scene: Lifting a 1-kilogram bag of rice 1 metre stores about 10 joules."
+    },
+    {
+     "term": "Kilojoule",
+     "meaning": "One thousand joules. Food labels give energy in kilojoules.",
+     "example": "A teaspoon of ghee holds about 185 kilojoules.",
+     "art": "A labelled drawing that shows this scene: A teaspoon of ghee holds about 185 kilojoules."
+    },
+    {
+     "term": "Mass",
+     "meaning": "How much matter something holds. We measure it in kilograms.",
+     "example": "A bag of rice has a mass of 5 kilograms.",
+     "art": "A labelled drawing that shows this scene: A bag of rice has a mass of 5 kilograms."
+    },
+    {
+     "term": "Gravity",
+     "meaning": "The pull that draws things with mass towards each other. On Earth it pulls everything down.",
+     "example": "A dropped spoon falls because of gravity.",
+     "art": "A labelled drawing that shows this scene: A dropped spoon falls because of gravity."
+    },
+    {
+     "term": "Spring",
+     "meaning": "Any springy thing that pushes or pulls back after you stretch or squeeze it.",
+     "example": "A pen's spring pushes the tip back out.",
+     "art": "A labelled drawing that shows this scene: A pen's spring pushes the tip back out."
+    },
+    {
+     "term": "Stiffness",
+     "meaning": "How many newtons a spring pulls back with for each metre of stretch.",
+     "example": "A spring of 100 newtons per metre is stiffer than one of 50.",
+     "art": "A labelled drawing that shows this scene: A spring of 100 newtons per metre is stiffer than one of 50."
+    },
+    {
+     "term": "Friction",
+     "meaning": "The rubbing push between two things that touch and slide on each other.",
+     "example": "A book dragged across a table meets friction.",
+     "art": "A labelled drawing that shows this scene: A book dragged across a table meets friction."
+    },
+    {
+     "term": "Pendulum",
+     "meaning": "A weight hanging on a thread or rod that swings back and forth.",
+     "example": "A swing in a park is a pendulum.",
+     "art": "A labelled drawing that shows this scene: A swing in a park is a pendulum."
+    },
+    {
+     "term": "Bob",
+     "meaning": "The weight at the end of a pendulum.",
+     "example": "Three steel nuts tied to a thread make a bob.",
+     "art": "A labelled drawing that shows this scene: Three steel nuts tied to a thread make a bob."
+    },
+    {
+     "term": "Pivot",
+     "meaning": "The point a pendulum hangs from and swings about.",
+     "example": "The pencil taped to a door frame is the pivot of the thread.",
+     "art": "A labelled drawing that shows this scene: The pencil taped to a door frame is the pivot of the thread."
+    },
+    {
+     "term": "Energy landscape",
+     "meaning": "A graph of stored energy against position, drawn like hills and valleys.",
+     "example": "A marble in a bowl sits in the valley of its energy landscape.",
+     "art": "A labelled drawing that shows this scene: A marble in a bowl sits in the valley of its energy landscape."
+    },
+    {
+     "term": "Stable",
+     "meaning": "Staying where it is, or coming back when pushed a little.",
+     "example": "A marble at the bottom of a bowl rolls back when pushed.",
+     "art": "A labelled drawing that shows this scene: A marble at the bottom of a bowl rolls back when pushed."
+    },
+    {
+     "term": "Unstable",
+     "meaning": "Falling away from where it is, at the smallest push.",
+     "example": "A pencil standing on its point is unstable.",
+     "art": "A labelled drawing that shows this scene: A pencil standing on its point is unstable."
+    },
+    {
+     "term": "Neutral",
+     "meaning": "Staying wherever you put it, because the store does not change as it moves.",
+     "example": "A marble on a flat table stays where you put it.",
+     "art": "A labelled drawing that shows this scene: A marble on a flat table stays where you put it."
+    },
+    {
+     "term": "Trigger",
+     "meaning": "A small push, spark or change that lets a waiting store give out its energy.",
+     "example": "A spark is the trigger that lights cooking gas.",
+     "art": "A labelled drawing that shows this scene: A spark is the trigger that lights cooking gas."
+    },
+    {
+     "term": "Activation energy",
+     "meaning": "The height of the hill between a store and the lower valley below it. A trigger must give enough energy to get over it.",
+     "example": "Sugar in a bowl sits behind such a hill, so it does not burn by itself.",
+     "art": "A labelled drawing that shows this scene: Sugar in a bowl sits behind such a hill, so it does not burn by itself."
+    },
+    {
+     "term": "Enzyme",
+     "meaning": "A protein made by living cells that makes a change faster by lowering the hill.",
+     "example": "An enzyme in your spit starts to break down the starch in rice.",
+     "art": "A labelled drawing that shows this scene: An enzyme in your spit starts to break down the starch in rice."
+    },
+    {
+     "term": "Atom",
+     "meaning": "A tiny piece of matter, far too small to see, that all things are made from.",
+     "example": "A steel spring is made of atoms held in neat rows.",
+     "art": "A labelled drawing that shows this scene: A steel spring is made of atoms held in neat rows."
+    },
+    {
+     "term": "Chemical store",
+     "meaning": "Energy held in the way atoms are joined together.",
+     "example": "Sugar, ghee and petrol are chemical stores.",
+     "art": "A labelled drawing that shows this scene: Sugar, ghee and petrol are chemical stores."
+    },
+    {
+     "term": "Escape speed",
+     "meaning": "How fast something must go to leave the Earth and never fall back. For the Earth it is about 11.2 kilometres each second.",
+     "example": "A rocket must reach about 11.2 kilometres each second to leave the Earth.",
+     "art": "A labelled drawing that shows this scene: A rocket must reach about 11.2 kilometres each second to leave the Earth."
+    },
+    {
+     "term": "Capacitor",
+     "meaning": "A part that stores electric charge on two plates close together.",
+     "example": "A camera flash uses a capacitor to store energy before the flash.",
+     "art": "A labelled drawing that shows this scene: A camera flash uses a capacitor to store energy before the flash."
+    },
+    {
+     "term": "ATP",
+     "meaning": "A small molecule that works as a rechargeable store of energy in every living cell.",
+     "example": "A runner's muscles recharge their ATP again and again.",
+     "art": "A labelled drawing that shows this scene: A runner's muscles recharge their ATP again and again."
+    },
+    {
+     "term": "Counterweight",
+     "meaning": "A weight that balances another one, so that a machine only has to lift the difference.",
+     "example": "A lift in a block of flats has a counterweight on the other end of its cable.",
+     "art": "A labelled drawing that shows this scene: A lift in a block of flats has a counterweight on the other end of its cable."
+    },
+    {
+     "term": "Hooke's rule",
+     "meaning": "For many springs, the pull grows in step with the stretch.",
+     "example": "If a spring pulls with 10 newtons at 0.1 metre of stretch, it pulls with 20 newtons at 0.2 metre.",
+     "art": "A labelled drawing that shows this scene: If a spring pulls with 10 newtons at 0.1 metre of stretch, it pulls with 20 newtons at 0.2 metre."
+    },
+    {
+     "term": "Arrangement",
+     "meaning": "The way a group of things sits in relation to each other.",
+     "example": "A stone held above the Earth is a different arrangement from a stone resting on it.",
+     "art": "A labelled drawing that shows this scene: A stone held above the Earth is a different arrangement from a stone resting on it."
+    },
+    {
+     "term": "Relativity",
+     "meaning": "Einstein's idea that time, space and gravity are linked, and that gravity is the bending of space and time by mass and energy.",
+     "example": "In Einstein's picture a falling stone follows the straightest path through bent space and time.",
+     "art": "A labelled drawing that shows this scene: In Einstein's picture a falling stone follows the straightest path through bent space and time."
+    },
+    {
+     "term": "Proton",
+     "meaning": "A tiny piece of an atom with a positive electric charge.",
+     "example": "A cell pumps protons across a membrane, like water pumped behind a dam.",
+     "art": "A labelled drawing that shows this scene: A cell pumps protons across a membrane, like water pumped behind a dam."
+    },
+    {
+     "term": "Work",
+     "meaning": "What a force does when it moves something. It is the force times the distance, and it is measured in joules.",
+     "example": "Lifting a 1-kilogram packet of rice 1 metre does 10 joules of work.",
+     "art": "A labelled drawing that shows this scene: Lifting a 1-kilogram packet of rice 1 metre does 10 joules of work."
+    },
+    {
+     "term": "Oxygen",
+     "meaning": "The gas in air that sugar and fuels need in order to give out their stored energy.",
+     "example": "Sugar gives out its stored energy together with oxygen, in a body or in a flame.",
+     "art": "A labelled drawing that shows this scene: Sugar gives out its stored energy together with oxygen, in a body or in a flame."
+    },
+    {
+     "term": "Molecule",
+     "meaning": "A group of atoms joined together, far too small to see.",
+     "example": "An ATP molecule carries energy in one of its joins.",
+     "art": "A labelled drawing that shows this scene: An ATP molecule carries energy in one of its joins."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A large molecule made by living cells. Enzymes and the stretchy resilin in a flea's legs are proteins.",
+     "example": "An enzyme in your spit is a protein.",
+     "art": "A labelled drawing that shows this scene: An enzyme in your spit is a protein."
+    },
+    {
+     "term": "Electric charge",
+     "meaning": "A property of tiny particles. There are two kinds, positive and negative, and opposite kinds pull on each other.",
+     "example": "A plastic comb rubbed through dry hair picks up charge and lifts scraps of paper.",
+     "art": "A labelled drawing that shows this scene: A plastic comb rubbed through dry hair picks up charge and lifts scraps of paper."
+    },
+    {
+     "term": "Membrane",
+     "meaning": "A thin skin that covers a cell or closes off a part inside a cell.",
+     "example": "A cell pumps protons across a membrane, like water pumped behind a dam.",
+     "art": "A labelled drawing that shows this scene: A cell pumps protons across a membrane, like water pumped behind a dam."
+    },
+    {
+     "term": "Mitochondria",
+     "meaning": "Small parts inside most cells that use the energy of food to recharge ATP.",
+     "example": "A muscle cell holds many mitochondria, which keep her ATP topped up.",
+     "art": "A labelled drawing that shows this scene: A muscle cell holds many mitochondria, which keep her ATP topped up."
+    },
+    {
+     "term": "ATP synthase",
+     "meaning": "A tiny molecule that turns like a turbine and joins the third part back on to ADP, making ATP.",
+     "example": "Protons stream through ATP synthase and make it spin.",
+     "art": "A labelled drawing that shows this scene: Protons stream through ATP synthase and make it spin."
+    },
+    {
+     "term": "Resilin",
+     "meaning": "A rubbery protein that stores energy in a flea's back legs and in the hinges of a dragonfly's wings.",
+     "example": "A flea's jump is powered by pads of resilin that spring back.",
+     "art": "A labelled drawing that shows this scene: A flea's jump is powered by pads of resilin that spring back."
+    },
+    {
+     "term": "Tendon",
+     "meaning": "A tough, stretchy cord that joins a muscle to a bone.",
+     "example": "The heel tendon stretches at each running step and gives energy back.",
+     "art": "A labelled drawing that shows this scene: The heel tendon stretches at each running step and gives energy back."
+    },
+    {
+     "term": "Turbine",
+     "meaning": "A wheel with blades that spins when water, steam or air flows past it.",
+     "example": "Water running down from the Mettur dam spins the blades of a turbine.",
+     "art": "A labelled drawing that shows this scene: Water running down from the Mettur dam spins the blades of a turbine."
+    },
+    {
+     "term": "Generator",
+     "meaning": "A machine that turns movement into electric current.",
+     "example": "The motors of a train run as generators when it brakes.",
+     "art": "A labelled drawing that shows this scene: The motors of a train run as generators when it brakes."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.pairs",
+   "value": [
+    [
+     "a stone held on a roof",
+     "the Earth's pull"
+    ],
+    [
+     "a stretched steel spring",
+     "the pull between its atoms"
+    ],
+    [
+     "a spoon of sugar",
+     "the electric pull that holds its atoms joined"
+    ],
+    [
+     "a plastic comb rubbed in dry hair",
+     "opposite charges pulling on each other"
+    ]
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "Which is the odd one out? Stretched spring, lifted bucket, opposite charges held apart, rubbing hands."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.why",
+   "value": "Springs, lifted buckets and charges held apart have forces that give the work back. Rubbing turns it into heat."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A spark lights cooking gas, and the flame gives out far more energy than the spark did."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.why",
+   "value": "True. The spark only gives the small push over the hill. The energy comes from the gas's own store."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.4",
+   "value": [
+    "A spark gives cooking gas the energy that its flame releases.",
+    false,
+    "It gives only the push over the hill."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "mcq",
+    "p": "Why does a cell keep spending and recharging ATP?",
+    "opts": [
+     "ATP is small change: a cell spends a little and recharges it",
+     "ATP is a kind of sugar that burns in air",
+     "A cell cannot store any energy",
+     "ATP is bigger than the store in food"
+    ],
+    "a": 0,
+    "why": "Food holds a store far too large to spend in one go. A cell moves energy from food into ATP, spends a small amount, and recharges it again and again.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "What makes a flea's jump so fast?",
+    "opts": [
+     "Muscles that shorten very fast",
+     "Long legs that push for a long time",
+     "Pads of a rubbery protein, squeezed slowly and let go by a catch",
+     "Air pushing from underneath"
+    ],
+    "a": 2,
+    "why": "Muscle cannot shorten fast enough. The flea squeezes resilin pads slowly, and a catch holds them. When it lets go, they spring back in about a thousandth of a second.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Lifts in blocks of flats hang from a cable with a heavy counterweight at the other end, so the motor lifts only the difference."
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 25
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.ask",
+   "value": [
+    {
+     "q": "What trigger lets cooking gas give out its stored energy?",
+     "good": [
+      "A small spark, a push of heat over the hill, after which the gas gives out far more.",
+      "A spark or a flame, and then the store releases itself."
+     ]
+    }
+   ]
+  }
+ ]
+}

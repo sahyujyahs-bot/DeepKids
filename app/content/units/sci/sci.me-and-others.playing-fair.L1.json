@@ -43,7 +43,8 @@
     }
    ],
    "art": "Children playing hide and seek in a courtyard: one girl counting with her hands over her eyes, with a faint speech bubble showing the rule 'count to 20' above her.",
-   "context": "This card says what a game is and what a rule is, before the lesson uses those two words."
+   "context": "This card says what a game is and what a rule is, before the lesson uses those two words.",
+   "tier": "req"
   },
   {
    "concept": "The same seeds become a different game when the rule changes",
@@ -66,7 +67,8 @@
     }
    ],
    "art": "One heap of tamarind seeds in the middle, with three arrows leading to three small scenes: seeds in a pallanguzhi board, seeds hidden in a closed fist, and one seed in the air above a child's hand.",
-   "context": "This card shows that rules, and not the playing pieces, make one game different from another."
+   "context": "This card shows that rules, and not the playing pieces, make one game different from another.",
+   "tier": "opt"
   },
   {
    "concept": "Players make the rules, and players can change them if everyone agrees",
@@ -93,7 +95,8 @@
     }
    ],
    "art": "Two groups of children on two sides of a lane, each playing hide and seek, one seeker's bubble showing '20' and the other's showing '50'.",
-   "context": "This card answers the question 'who decides the rules?' and shows the right way to change one."
+   "context": "This card answers the question 'who decides the rules?' and shows the right way to change one.",
+   "tier": "req"
   },
   {
    "concept": "Cheating is breaking a rule in secret while the others keep it",
@@ -120,7 +123,8 @@
     }
    ],
    "art": "A ludo board seen from above with one child's hand sliding a token one square too far, while the other players look away at the dice.",
-   "context": "This card says what cheating is, how it differs from a mistake, and why it harms the game for everyone."
+   "context": "This card says what cheating is, how it differs from a mistake, and why it harms the game for everyone.",
+   "tier": "req"
   },
   {
    "concept": "Indoor games fit in a room, and outdoor games need open space",
@@ -143,7 +147,11 @@
     }
    ],
    "art": "A house cut open like a doll's house: inside, two children at a carrom board, and outside in the lane, four children playing seven stones with a small pile of flat stones and a ball.",
-   "context": "This card sorts games into indoor and outdoor, and shows that the sorting depends on what you choose to look at."
+   "context": "This card sorts games into indoor and outdoor, and shows that the sorting depends on what you choose to look at.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "One game has many names across India",
@@ -167,7 +175,11 @@
     }
    ],
    "art": "A simple map of India with six small pictures placed on it: hopscotch squares in the south, a pile of seven stones in the west, a crocodile tag game in the east, a coconut in the north-east, kabaddi players in the north and a goats-and-tigers board at the tip.",
-   "context": "This card names games children play in different parts of India, and shows how one game travels under many names."
+   "context": "This card names games children play in different parts of India, and shows how one game travels under many names.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Some very old games from India are now played around the world",
@@ -194,7 +206,8 @@
     }
    ],
    "art": "Three pairs of pictures joined by arrows: a four-part army board beside a modern chess board, a plus-shaped cloth with cowrie shells beside a ludo board, and a painted board of snakes and ladders with tiny writing in each square beside a modern one.",
-   "context": "This card tells how old games are, and which world-famous board games began in India."
+   "context": "This card tells how old games are, and which world-famous board games began in India.",
+   "tier": "opt"
   },
   {
    "concept": "Some games are won by luck, some by skill, and most by both",
@@ -221,7 +234,8 @@
     }
    ],
    "art": "A line with a dice at the left end and a chess queen at the right end, and four games placed along it: snakes and ladders nearest the dice, then ludo, then carrom, then chess.",
-   "context": "This card separates luck from skill, which changes what a win or a loss tells you."
+   "context": "This card separates luck from skill, which changes what a win or a loss tells you.",
+   "tier": "rec"
   },
   {
    "concept": "Taking turns gives every player a go",
@@ -248,7 +262,8 @@
     }
    ],
    "art": "Two children at a carrom board, with a curved arrow going from one child's hand to the other's and back again, marked '1, 2, 1, 2'.",
-   "context": "This card says what taking turns is, and shows that babies and monkeys do it too."
+   "context": "This card says what taking turns is, and shows that babies and monkeys do it too.",
+   "tier": "req"
   },
   {
    "concept": "Waiting for a turn is easier when you trust that your turn will come",
@@ -271,7 +286,11 @@
     }
    ],
    "art": "A child standing beside a swing, counting on her fingers while another child swings, with small numbers 18, 19, 20 floating above the swing.",
-   "context": "This card looks at why waiting for a turn is hard, and what a real test found about making it easier."
+   "context": "This card looks at why waiting for a turn is hard, and what a real test found about making it easier.",
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "'Fair' has more than one meaning, and people do not agree on one",
@@ -298,7 +317,8 @@
     }
    ],
    "art": "A plate of five laddus between three children, drawn three times with different sharings: equal piles, a bigger pile for a hungry-looking child, and a bigger pile for a child with flour on her hands.",
-   "context": "This card shows that 'fair' can mean the same for all, more for need, or more for effort. It also shows that the word has no single agreed meaning."
+   "context": "This card shows that 'fair' can mean the same for all, more for need, or more for effort. It also shows that the word has no single agreed meaning.",
+   "tier": "req"
   },
   {
    "concept": "Children all over the world mind getting less, but minding getting more depends on where they grow up",
@@ -325,7 +345,8 @@
     }
    ],
    "art": "Two children facing each other across a small wooden machine with two trays, one tray holding one sweet and the other four, and one child's hand on a handle.",
-   "context": "This card reports what tests found about children's feeling for fairness in seven countries, including India."
+   "context": "This card reports what tests found about children's feeling for fairness in seven countries, including India.",
+   "tier": "opt"
   },
   {
    "concept": "Every win needs someone who lost, so winners and losers both keep the game going",
@@ -352,7 +373,8 @@
     }
    ],
    "art": "Two children on either side of a finished carrom board, one with more coins, reaching across to shake hands, both smiling.",
-   "context": "This card is about winning and losing kindly, and why a game cannot do without the player who loses."
+   "context": "This card is about winning and losing kindly, and why a game cannot do without the player who loses.",
+   "tier": "rec"
   },
   {
    "concept": "In some games everyone wins or loses together",
@@ -375,7 +397,11 @@
     }
    ],
    "art": "Two children with arms stretched up, tapping a red balloon between them, with the count '27' written in the air.",
-   "context": "This card names the two kinds of game, competitive and cooperative, and shows that most games hold some of each."
+   "context": "This card names the two kinds of game, competitive and cooperative, and shows that most games hold some of each.",
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Safety rules protect the players' bodies",
@@ -398,7 +424,8 @@
     }
    ],
    "art": "A terrace with children about to play, and four small picture-signs along the wall: an eye for 'look first', an open palm for 'stop', a gentle tapping hand for 'touch, don't push', and a water bottle.",
-   "context": "This card gives the safety rules that go with any game, and says which part of the body each one protects."
+   "context": "This card gives the safety rules that go with any game, and says which part of the body each one protects.",
+   "tier": "req"
   },
   {
    "concept": "Is a little risk in play good for children? Scientists disagree",
@@ -425,7 +452,8 @@
     }
    ],
    "art": "A girl halfway up a guava tree, one foot testing a branch, with a grown-up below who is watching and not holding her.",
-   "context": "This card gives both sides of a real disagreement about how safe play should be."
+   "context": "This card gives both sides of a real disagreement about how safe play should be.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals play, and their play has rules too",
@@ -452,7 +480,11 @@
     }
    ],
    "art": "A brown street dog in a play bow, front legs flat and tail high, facing a smaller puppy who is copying the bow.",
-   "context": "This card shows that play with rules is found in dogs and rats, and is not only a human thing."
+   "context": "This card shows that play with rules is found in dogs and rats, and is not only a human thing.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Do other animals feel 'that's not fair'? The tests are still argued over",
@@ -478,7 +510,8 @@
     }
    ],
    "art": "Two capuchin monkeys in side-by-side clear boxes: one holding a grape, the other holding a slice of cucumber and looking across at the grape.",
-   "context": "This card gives a famous test of fairness in monkeys and the honest argument about what it shows."
+   "context": "This card gives a famous test of fairness in monkeys and the honest argument about what it shows.",
+   "tier": "opt"
   },
   {
    "concept": "What is play? Science has no final definition",
@@ -501,7 +534,8 @@
     }
    ],
    "art": "A row of three players, each with a toy: a child with a ball, a puppy with a stick and a crow on a sloping roof, with a question mark above the row.",
-   "context": "This card says honestly that 'play' has no exact scientific definition, and shows the working tests scientists use instead."
+   "context": "This card says honestly that 'play' has no exact scientific definition, and shows the working tests scientists use instead.",
+   "tier": "opt"
   },
   {
    "concept": "Octopuses and bumblebees may play too, but nobody can tell if they feel fun",
@@ -527,7 +561,8 @@
     }
    ],
    "art": "Two players, each with a toy: an octopus with a floating bottle, and a bumblebee beside a tiny wooden ball, with a question mark above the bee.",
-   "context": "This card keeps the cases where scientists disagree most: whether an octopus or a bee playing is the same kind of thing as a puppy playing."
+   "context": "This card keeps the cases where scientists disagree most: whether an octopus or a bee playing is the same kind of thing as a puppy playing.",
+   "tier": "opt"
   },
   {
    "concept": "Why do animals, including us, play at all? Nobody is sure",
@@ -558,7 +593,11 @@
     }
    ],
    "art": "A puppy tumbling head over heels on grass, with four thought-bubbles above showing a hunting dog, a dog slipping and recovering, two dogs greeting, and a smiling face.",
-   "context": "This card gives the main ideas about why play exists, and says plainly that the question is not settled."
+   "context": "This card gives the main ideas about why play exists, and says plainly that the question is not settled.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   }
  ],
  "agreed": [
@@ -1435,7 +1474,8 @@
      "parent": "Wait for your child's own words first. Then say it plainly: with the rule you had a game, and without the rule you had grabbing. A game needs the rule and also a second player who keeps it."
     }
    ],
-   "think": "Could you play the ten-seed game with only one player? Who would you play against?"
+   "think": "Could you play the ten-seed game with only one player? Who would you play against?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: ten tamarind seeds, a small bowl, a clean mat, a sheet of paper and a pencil, with seeds in a line and in a heap."
   }
  ],
  "activities": [
@@ -1520,7 +1560,8 @@
     }
    ],
    "think": "What is a third game you could play with the same ten seeds? Say its rule in one sentence.",
-   "safety": "Seeds are small. Keep them away from children under five, and count them all back into the bowl."
+   "safety": "Seeds are small. Keep them away from children under five, and count them all back into the bowl.",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: ten tamarind seeds or dried beans, a small bowl, a strip of tape on the floor and a rolled sock."
   },
   {
    "id": "a2",
@@ -1598,7 +1639,8 @@
      ]
     }
    ],
-   "think": "Which game would you like to learn, and who could teach you?"
+   "think": "Which game would you like to learn, and who could teach you?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two sheets of paper labelled Indoor and Outdoor, and a pencil, with drawn small games on each."
   },
   {
    "id": "a3",
@@ -1684,7 +1726,8 @@
      ]
     }
    ],
-   "think": "If you made one new rule for this game, what would it be, and would everyone agree?"
+   "think": "If you made one new rule for this game, what would it be, and would everyone agree?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a hopscotch grid drawn with paper masking tape on the floor, a flat marker beside it."
   },
   {
    "id": "a4",
@@ -1751,7 +1794,8 @@
     }
    ],
    "think": "Can a game where everybody wins still be a game? What makes it one?",
-   "safety": "A burst balloon can choke a baby. Pick up every piece and keep balloons away from children under five."
+   "safety": "A burst balloon can choke a baby. Pick up every piece and keep balloons away from children under five.",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a blown-up balloon floating above a drawn palm and arrow, on a plain table."
   },
   {
    "id": "a5",
@@ -1837,7 +1881,8 @@
      ]
     }
    ],
-   "think": "Is there a game you know that needs both luck and skill? What is the luck and what is the skill?"
+   "think": "Is there a game you know that needs both luck and skill? What is the luck and what is the skill?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a dice, a rolled-up sock, a bucket and a big bowl, a sheet of paper and a pencil."
   },
   {
    "id": "a6",
@@ -1924,7 +1969,8 @@
      ]
     }
    ],
-   "think": "Is there a game you love that has a hazard in it that you cannot see? How would you find it?"
+   "think": "Is there a game you love that has a hazard in it that you cannot see? How would you find it?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a pencil and two sheets of paper, one with a drawn playground and the other with a drawn safe place."
   },
   {
    "id": "a7",
@@ -1998,7 +2044,8 @@
      ]
     }
    ],
-   "think": "Do you ever have a signal with a friend that means 'this is play'? What is it?"
+   "think": "Do you ever have a signal with a friend that means 'this is play'? What is it?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a soft cushion and a mat, with a drawn dog in a play bow."
   },
   {
    "id": "a8",
@@ -2068,7 +2115,8 @@
      "parent": "All three answers are real ideas of fair, and grown-ups still disagree about them. Ask for a reason, and do not mark one right."
     }
    ],
-   "think": "Is there a time when the same for everyone does not feel fair? Tell about it."
+   "think": "Is there a time when the same for everyone does not feel fair? Tell about it.",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: six seeds as laddus and two or three soft toys, ready for sharing fairly."
   },
   {
    "id": "a9",
@@ -2152,7 +2200,8 @@
      ]
     }
    ],
-   "think": "What would you most like to hear when you lose a game?"
+   "think": "What would you most like to hear when you lose a game?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two soft toys on opposite sides, with a dice between them."
   }
  ],
  "projects": [
@@ -2247,7 +2296,8 @@
      ]
     }
    ],
-   "think": "If a game has been played for a hundred years, who made its rules?"
+   "think": "If a game has been played for a hundred years, who made its rules?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family's Game Book\": few sheets of paper, pencils or crayons, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2328,7 +2378,8 @@
      "parent": "A game whose first version has a flaw is normal. Fixing the flaw with everybody agreeing is the lesson."
     }
    ],
-   "think": "Which rule of your game would be hardest to keep when you are losing?"
+   "think": "Which rule of your game would be hardest to keep when you are losing?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: ten seeds, a small bowl, a sheet of paper with three drawn rules written down in a column."
   }
  ],
  "challenges": [
@@ -2414,7 +2465,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fair Start for a Big Child and a Small Child\": strip of tape or a chalk line, shoe or a toy as a finishing mark, dupatta or cloth, timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2500,7 +2552,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a few books and boxes, cushions, a small soft ball and a ball of scrunched paper, a roll of masking tape."
   }
  ],
  "worksheets": [
@@ -3020,7 +3073,8 @@
    ],
    "a": 2,
    "why": "Kho-kho means running, so it needs open space. Carrom and chess fit on a board.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -3032,7 +3086,8 @@
    ],
    "a": 0,
    "why": "The same hopping game has different names in Tamil Nadu, Karnataka and Bengal.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -3068,7 +3123,8 @@
    ],
    "a": 1,
    "why": "In one study, children who had met a promise-keeper waited about four times as long as children who had met a promise-breaker.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -3152,7 +3208,8 @@
    ],
    "a": 0,
    "why": "It is a play bow, a signal that tells another dog that what comes next is play.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -3164,7 +3221,8 @@
    ],
    "a": 1,
    "why": "Scientists have several ideas about why animals play, and none is settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 21
   },
   {
    "t": "mcq",
@@ -3176,7 +3234,8 @@
    ],
    "a": 2,
    "why": "Both players are on one side. They win together or lose together.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   }
  ],
  "maths": [

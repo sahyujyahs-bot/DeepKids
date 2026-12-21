@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.electrical-safety.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Does a Miniature Circuit Breaker (MCB) work?",
+    "channel": "Explorer",
+    "mins": 5,
+    "youtube": "oYLIpN4RwEg",
+    "why": "To see how a breaker opens the circuit when the current gets too high, and how that differs from a fuse."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is a Residual Current Device (RCD)? and how do they work?",
+    "channel": "Ben Ryder",
+    "mins": 6,
+    "youtube": "iETEHRFjh2M",
+    "why": "To see how a residual current device compares the current going out with the current coming back, and cuts the power if they differ."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What Is Lightning? for Kids",
+    "channel": "Learn Bright",
+    "mins": 3,
+    "youtube": "1BvHet0AgSo",
+    "why": "To see why lightning is a very large electric current, and why a lightning rod gives it a safe path to the ground."
+   }
+  }
+ ]
+}

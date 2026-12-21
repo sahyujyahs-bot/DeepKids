@@ -123,7 +123,8 @@
       "n": 5
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Six legs or eight legs?",
@@ -159,7 +160,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Two matching halves",
@@ -190,7 +192,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Stripes and spots: no two alike",
@@ -230,7 +233,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Spirals: round and round, and wider",
@@ -262,7 +266,8 @@
       "n": 18
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "The same number, again and again",
@@ -290,7 +295,8 @@
       "n": 5
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Is a marigold one flower or many?",
@@ -327,7 +333,8 @@
       "more": 8
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings notice patterns too",
@@ -349,7 +356,8 @@
      "explanation": "Seeing or making a pattern is not the same as counting it or explaining it. It is safer to say that bees can tell matching halves apart, and that the fish builds a regular shape, each in their own way."
     }
    ],
-   "art": "A honeybee hovering in front of two cards, one with a matching-halves shape and one with a lopsided shape, and below, a small pufferfish above a round ridged pattern in the sand."
+   "art": "A honeybee hovering in front of two cards, one with a matching-halves shape and one with a lopsided shape, and below, a small pufferfish above a round ridged pattern in the sand.",
+   "tier": "opt"
   },
   {
    "concept": "Stretch: more than one fold line",
@@ -381,7 +389,8 @@
       "n": 5
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

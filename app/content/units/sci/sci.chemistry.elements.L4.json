@@ -3,7 +3,7 @@
  "title": "Elements: the 118 kinds of atom, metals and non-metals, and the elements in your body",
  "level": 4,
  "summary": {
-  "text": "Your body is made of just a few kinds of atom, out of 118 known. Which ones? In this lesson you will fill a hundred square with the elements you are made of, test kitchen things for carbon, and test which metal tests pencil lead passes.",
+  "text": "Your body is made of just a few kinds of atom, out of 118 known. Which ones?",
   "art": "An old tawa covered with foil, with a small black heap where sugar was and a small white heap of salt beside it, and a girl of nine looking closely from an arm's length away."
  },
  "intro": {
@@ -37,8 +37,8 @@
   },
   {
    "term": "Compound",
-   "meaning": "A substance made of two or more elements joined together.",
-   "example": "Water is hydrogen joined with oxygen. Sugar is carbon, hydrogen and oxygen joined together.",
+   "meaning": "A substance made of two or more elements joined together, such as water or salt.",
+   "example": "Water is hydrogen joined with oxygen: 2 H2 + O2 → 2 H2O. Sugar is carbon, hydrogen and oxygen joined together.",
    "art": "A drop of water with a zoom circle showing one large ball joined to two small balls."
   },
   {
@@ -62,7 +62,7 @@
   {
    "term": "Non-metal",
    "meaning": "An element that lacks most of the properties of metals. Many non-metals are gases, and the solid ones are usually brittle.",
-   "example": "Oxygen, nitrogen, carbon and sulfur are non-metals.",
+   "example": "Oxygen, nitrogen, carbon and sulfur are non-metals. Charcoal burns in oxygen: C + O2 → CO2.",
    "art": "A balloon labelled oxygen beside a lump of charcoal and a yellow lump of sulfur."
   },
   {
@@ -85,7 +85,7 @@
   },
   {
    "term": "Brittle",
-   "meaning": "Breaking or crumbling when it is hit or bent.",
+   "meaning": "Breaking or crumbling when it is hit or bent, such as glass or chalk.",
    "example": "Pencil lead and charcoal are brittle. They snap and do not bend.",
    "art": "A pencil lead snapped into two pieces."
   },
@@ -98,14 +98,44 @@
   {
    "term": "Carbon",
    "meaning": "A non-metal element, number 6. Every living thing is built around carbon atoms.",
-   "example": "Charcoal, pencil lead and diamond are carbon. The black on burnt toast is mostly carbon.",
+   "example": "Charcoal, pencil lead and diamond are carbon. The black on burnt toast is mostly carbon. Burning charcoal makes carbon dioxide: C + O2 → CO2.",
    "art": "A piece of charcoal, a pencil and a diamond in a row."
   },
   {
    "term": "Trace element",
-   "meaning": "An element that the body needs in a very small amount.",
+   "meaning": "An element that the body needs in a very small amount, such as iron or iodine.",
    "example": "Your body holds only a few grams of iron, but your blood needs it to carry oxygen.",
    "art": "A small iron nail beside a drop of blood."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a minus charge that moves around the centre of an atom.",
+   "example": "A hydrogen atom has 1 electron. A carbon atom has 6.",
+   "art": "A hydrogen atom: one small ball drawn in the middle, and a much smaller dot on a circle around it with a minus sign and a curved arrow. Beside it a carbon atom with 6 dots. Label: ELECTRON."
+  },
+  {
+   "term": "Shell",
+   "meaning": "One layer of electrons around the centre of an atom. The first shell holds 2, and the second and third hold 8.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "An oxygen atom diagram: a small centre, an inner circle with 2 dots and an outer circle with 6 dots, evenly spaced. The two circles labelled. Labels: SHELL 1, SHELL 2."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "An electron in the outer shell of an atom. It is the one that meets other atoms.",
+   "example": "Sodium has 1 outer electron and chlorine has 7.",
+   "art": "A flat atom diagram: a small centre with two circles, the inner circle holding grey dots and the outer circle holding dots coloured bright red. An arrow points to the red dots. Label: OUTER ELECTRONS."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it carries a charge.",
+   "example": "Sodium gives up 1 electron and becomes Na+. Chlorine takes it and becomes Cl−.",
+   "art": "Two round atom diagrams side by side: the left one marked with a plus sign at its top right, the right one marked with a minus sign. A small arrow shows one dot moving from left to right. Labels: Na+, Cl-."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by sharing electrons.",
+   "example": "Water, H2O, is two hydrogen atoms joined to one oxygen atom.",
+   "art": "A water molecule model: one large red ball in the middle and two smaller white balls joined to it by short sticks, bent like a boomerang. Labels: O, H, H."
   }
  ],
  "explanations": [
@@ -113,17 +143,321 @@
    "concept": "An element is one kind of atom",
    "status": "defined",
    "definition": "An element is a substance made of only one kind of atom. It cannot be broken down into anything simpler by heating or by mixing.",
-   "description": "Everything is made of atoms, which are particles far too small to see. There are different kinds of atom. A substance with only one kind is called an element. Gold is an element, because every atom in pure gold is a gold atom. Water is a compound, because it is hydrogen atoms joined with oxygen atoms. Sugar is a compound of carbon, hydrogen and oxygen. A compound can look nothing like the elements in it. Sugar is white and sweet. The carbon in it is black, and the hydrogen and oxygen are gases with no colour. Most things around you are compounds or mixtures. Only a few things at home are nearly pure elements.",
+   "description": "Everything is made of atoms, which are particles far too small to see. There are different kinds of atom. A substance with only one kind is called an element. An element cannot be broken down into anything simpler by heating or by mixing. Gold is an element, because every atom in pure gold is a gold atom. Water is a compound, because it is hydrogen atoms joined with oxygen atoms. Sugar is a compound of carbon, hydrogen and oxygen. An equation shows the joining: 2 H2 + O2 → 2 H2O. Two molecules of hydrogen and one of oxygen make two molecules of water. A compound can look nothing like the elements in it. Sugar is white and sweet. The carbon in it is black, and the hydrogen and oxygen are gases with no colour. Most things around you are compounds or mixtures. Only a few things at home are nearly pure elements.",
    "examples": [
     "The aluminium in kitchen foil is an element.",
     "The copper inside an electric wire is an element.",
-    "Salt is a compound of two elements, sodium and chlorine."
+    "Salt is a compound of two elements: 2 Na + Cl2 → 2 NaCl. Sodium, a soft metal, joins chlorine, a poisonous gas, and makes the white salt you eat."
    ],
    "perspectives": [],
-   "art": "A sugar crystal with a zoom circle showing black, white and red balls joined in a group."
+   "art": "A sugar crystal with a zoom circle showing black, white and red balls joined in a group.",
+   "tier": "req",
+   "more": [
+    "Every atom has a centre with protons, and electrons around it. A whole atom has as many electrons as protons. The electrons sit in layers called shells. The first shell holds 2 electrons, the second holds 8, and the third holds 8 for the first 20 elements. The picture below shows three elements, with the electrons of each one counted.",
+    {
+     "type": "atom",
+     "title": "Three elements, shell by shell",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron. It sits alone in the first shell."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 protons, so 8 electrons: 2, then 6 in the second shell."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 protons, so 11 electrons: 2, 8, then 1 in the third shell."
+      }
+     ]
+    },
+    "Now the joining from this card. In water, each oxygen atom shares a pair of electrons with each of two hydrogen atoms. Count the atoms in the equation: 4 hydrogen and 2 oxygen on each side.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "The 2 in front of a formula counts whole molecules. Each side has 4 hydrogen atoms and 2 oxygen atoms.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "A water molecule",
+     "say": "Oxygen shares one pair of electrons with each hydrogen. The oxygen has 6 outer electrons of its own and now has 8 around it."
+    },
+    "Salt is different. Sodium has 1 outer electron and chlorine has 7. A sodium atom gives one electron to a chlorine atom, so salt is made of ions, not molecules. An ion is an atom that has lost or gained electrons, so it carries a charge.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Chlorine gas comes as Cl2, two atoms joined. So two sodium atoms each give one electron, one to each chlorine atom. Each side has 2 sodium and 2 chlorine.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "formula": "Cl2",
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.3,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "There are 118 elements, numbered 1 to 118",
+   "concept": "118 elements, numbered",
    "status": "defined",
    "definition": "Scientists know 118 elements. Each has an atomic number from 1 to 118, which counts the protons in the centre of its atom.",
    "description": "The centre of an atom holds particles called protons. Hydrogen has 1 proton, so it is element number 1. Carbon has 6, and oxygen has 8. An atom with 79 protons is always gold. There is no element with 6 and a half protons, so there are no gaps in the list. About 90 of the 118 elements are found in nature on the Earth. People made the rest in laboratories, by smashing lighter atoms together. Many of those last less than one second before they break apart. The newest four were named in 2016. Number 118 is oganesson, and only a few atoms of it have ever been made. Nobody knows yet whether more elements can be made.",
@@ -133,20 +467,96 @@
     "Oganesson is number 118. Its atoms last about a thousandth of a second."
    ],
    "perspectives": [],
-   "art": "A long strip of 118 small numbered squares, with square 1, square 6, square 8, square 79 and square 118 picked out in colour."
+   "art": "A long strip of 118 small numbered squares, with square 1, square 6, square 8, square 79 and square 118 picked out in colour.",
+   "tier": "req",
+   "more": [
+    "The atomic number is the number of protons. A whole atom has the same number of electrons. So the atomic number also tells you how many electrons fill the shells. Carbon is number 6, so it has 6 electrons: 2 in the first shell and 4 in the second.",
+    {
+     "type": "atom",
+     "title": "Atomic number 1, 6 and 8",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "Number 1: 1 proton, 1 electron."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "Number 6: 6 protons, 6 electrons: 2, 4."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "Number 8: 8 protons, 8 electrons: 2, 6."
+      }
+     ]
+    },
+    "Gold has 79 protons, so it has 79 electrons, more than the first 20 elements, so we do not draw its shells here."
+   ]
   },
   {
    "concept": "Every element has a symbol",
    "status": "defined",
    "definition": "A symbol is one or two letters that stand for an element. The first letter is a capital and the second is small.",
-   "description": "People speak thousands of languages, but all scientists use the same symbols. Many symbols are the first letters of the English name. H is hydrogen, C is carbon, and Ca is calcium. Some come from the old Latin name. Sodium is Na, from natrium. Potassium is K, from kalium. Iron is Fe, from ferrum. Gold is Au, from aurum, and silver is Ag, from argentum. The symbols let a chemist in Chennai read the work of a chemist in Japan. You can find symbols on labels at home. A packet of fertiliser marked NPK holds nitrogen, phosphorus and potassium.",
+   "description": "A symbol is one or two letters that stand for an element, with a capital first and a small second. People speak thousands of languages, but all scientists use the same symbols. Many symbols are the first letters of the English name. H is hydrogen, C is carbon, and Ca is calcium. Some come from the old Latin name. Sodium is Na, from natrium. Potassium is K, from kalium. Iron is Fe, from ferrum. Gold is Au, from aurum, and silver is Ag, from argentum. The symbols let a chemist in Chennai read the work of a chemist in Japan. You can find symbols on labels at home. A packet of fertiliser marked NPK holds nitrogen, phosphorus and potassium. Symbols also make equations short. Salt is NaCl, one sodium atom with one chlorine atom, and water is H2O. The small number says how many atoms of that element are joined.",
    "examples": [
     "O is oxygen and N is nitrogen.",
     "Fe is iron. The word 'ferrous' on iron tablets comes from ferrum, the Latin name for iron.",
     "Hg is mercury, from a Latin name that means liquid silver."
    ],
    "perspectives": [],
-   "art": "Six cards in two rows, showing H, C, O above and Na, K, Fe below."
+   "art": "Six cards in two rows, showing H, C, O above and Na, K, Fe below.",
+   "tier": "req",
+   "more": [
+    "A formula uses the symbols too. H2O means two hydrogen atoms joined to one oxygen atom. The picture shows the joining.",
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "H2O: the small number 2 is the two hydrogen atoms",
+     "say": "Oxygen shares one pair of electrons with each hydrogen. Each shared pair is one bond."
+    },
+    "NaCl is different, because salt is a lattice of ions, not a molecule. The formula says there is one sodium ion for every chloride ion.",
+    {
+     "type": "lattice",
+     "title": "NaCl: a flat slice of a salt crystal",
+     "rows": 3,
+     "cols": 5,
+     "say": "Blue circles are sodium ions, plus. Orange circles are chloride ions, minus. There is one of each for every pair, so the formula is NaCl."
+    }
+   ]
   },
   {
    "concept": "What most metals share",
@@ -156,32 +566,339 @@
    "examples": [
     "One gram of gold can be beaten into a sheet nearly one square metre in size.",
     "Temple bells and ghungroos are made of metal because metal rings.",
-    "Aluminium is rolled into foil thinner than a hair."
+    "Aluminium is rolled into foil thinner than a hair.",
+    "Sodium reacts fiercely with water: 2 Na + 2 H2O → 2 NaOH + H2. The metal and water make sodium hydroxide and hydrogen gas. Never try this at home."
    ],
    "perspectives": [],
-   "art": "A copper wire, a sheet of foil, a temple bell and a shining steel plate, each with a one-word label: wire, sheet, ring, shine."
+   "art": "A copper wire, a sheet of foil, a temple bell and a shining steel plate, each with a one-word label: wire, sheet, ring, shine.",
+   "tier": "rec",
+   "more": [
+    "In a metal, the outer electrons are not held by one atom. They roam between the atoms. That is why metals carry electricity and heat so well.",
+    {
+     "type": "metal",
+     "title": "Inside a metal: plus ions with free electrons between them",
+     "rows": 3,
+     "cols": 5,
+     "say": "The blue circles are the atoms that have lost their outer electrons. The red dots are the free electrons. They are not stuck to any one atom."
+    },
+    "Sodium has 1 outer electron, which is held loosely. That is why it reacts so fiercely with water. Keep sodium away from water at home. The sodium gives its outer electron away and becomes an ion.",
+    {
+     "type": "atom",
+     "title": "Sodium atom and sodium ion",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, 1. The 1 outer electron is easy to lose."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "After losing it: 10 electrons, 2 and 8. 11 protons, so the charge is plus 1."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + 2 H2O → 2 NaOH + H2",
+       "say": "Two sodium atoms push out the hydrogen of two water molecules. Each side has 2 sodium, 4 hydrogen and 2 oxygen. NaOH is an ionic compound: Na+ and OH−.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "OH−",
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "OH−",
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Non-metals",
    "status": "defined",
    "definition": "Non-metals are the elements that lack most of the properties of metals. Only 17 of the elements are non-metals.",
-   "description": "Eleven non-metals are gases at room temperature. Oxygen and nitrogen make up almost all of the air. Helium, neon and argon are gases too. One non-metal, bromine, is a liquid. The rest, such as carbon, sulfur, phosphorus and iodine, are solids. A solid non-metal is usually brittle, which means it snaps or crumbles when you hit it. Most non-metals are poor conductors of heat and electricity. They do not ring. There are few non-metals, but they matter a great deal. The air, the water and almost all of every living body are made of non-metals.",
+   "description": "Non-metals are the elements that lack most of the properties of metals. Only 17 of the elements are non-metals. Eleven non-metals are gases at room temperature. Oxygen and nitrogen make up almost all of the air. Helium, neon and argon are gases too. One non-metal, bromine, is a liquid. The rest, such as carbon, sulfur, phosphorus and iodine, are solids. A solid non-metal is usually brittle, which means it snaps or crumbles when you hit it. Most non-metals are poor conductors of heat and electricity. They do not ring. There are few non-metals, but they matter a great deal. The air, the water and almost all of every living body are made of non-metals. Many burn in oxygen. Charcoal is carbon: C + O2 → CO2. One carbon atom and one oxygen molecule make one molecule of carbon dioxide gas.",
    "examples": [
     "Air is about 78 parts nitrogen and 21 parts oxygen in every 100.",
     "The brown striking strip on the side of a matchbox holds phosphorus.",
     "The gas inside many light bulbs and tube lights is argon."
    ],
    "perspectives": [],
-   "art": "A row of four things: a balloon, a lump of charcoal, a yellow lump of sulfur and a matchbox with its striking strip marked."
+   "art": "A row of four things: a balloon, a lump of charcoal, a yellow lump of sulfur and a matchbox with its striking strip marked.",
+   "tier": "rec",
+   "more": [
+    "Most non-metals need to gain or share electrons to fill their outer shell. Oxygen has 6 outer electrons and needs 2 more. Carbon has 4 outer electrons and shares them. When charcoal burns, the carbon shares two pairs with each of two oxygen atoms.",
+    {
+     "type": "atom",
+     "title": "Carbon and oxygen",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. Room for 4 more, so it shares four."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6. Room for 2 more."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "Burning charcoal uses up one oxygen molecule for each carbon atom. Each side has 1 carbon and 2 oxygen atoms.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "say": "Carbon shares two pairs with each oxygen. Every atom ends with 8 electrons around it."
+    },
+    "Silicon, number 14, is a metalloid. It has 2, 8 and 4 electrons. Its reaction with carbon is written as a plain equation, because the furnace is far too hot to show as a simple picture.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "SiO2 + 2 C → Si + 2 CO",
+       "say": "In the furnace the carbon pulls the oxygen off the sand. Each side has 1 silicon, 2 carbon and 2 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Where is the line between metals and non-metals?",
+   "concept": "Between metal and non-metal",
    "status": "debated",
    "definition": "",
    "description": "Some elements do not sit clearly on one side. Six elements, such as silicon, are called metalloids. Silicon shines like a metal but shatters like glass, and it carries a little electricity. Carbon is a non-metal, yet one form of it behaves partly like a metal. Pencil lead is graphite, a form of carbon. Graphite is shiny and carries electricity, but it snaps when you bend it. Diamond is also pure carbon, and it carries no electricity at all. The atoms are the same, and only their arrangement differs. Hydrogen is a non-metal gas on the Earth. Deep inside the planet Jupiter it is squeezed so hard that it behaves as a liquid metal.",
    "examples": [
     "Graphite carries electricity, and diamond does not. Both are carbon.",
-    "Silicon is used in computer chips because it carries electricity only a little.",
+    "Silicon is used in computer chips because it carries electricity only a little. It is made from sand: SiO2 + 2 C → Si + 2 CO. Carbon takes the oxygen away from the sand in a very hot furnace, and silicon is left.",
     "Tin is a metal, but in great cold it slowly crumbles to a grey powder."
    ],
    "perspectives": [
@@ -194,59 +911,425 @@
      "explanation": "A substance is a metal whenever some of its electrons are free to move. That depends on how the atoms are arranged and how hard they are squeezed. So 'metal' describes a state that an element is in."
     }
    ],
-   "art": "A pencil lead and a diamond side by side, each with a zoom circle: flat sheets of balls for the pencil lead and a tight three-way frame of balls for the diamond."
+   "art": "A pencil lead and a diamond side by side, each with a zoom circle: flat sheets of balls for the pencil lead and a tight three-way frame of balls for the diamond.",
+   "tier": "rec",
+   "more": [
+    "Carbon is the best example between metal and non-metal. Its atoms can join in different patterns. In diamond every carbon shares one pair with each of four neighbours. In pencil lead each carbon shares with three neighbours in a flat sheet, and one electron per atom roams free. That roaming electron is why graphite carries electricity.",
+    {
+     "type": "atom",
+     "title": "A carbon atom",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. The 4 outer electrons are the ones that join to other carbon atoms."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "The elements in your body, by weight",
+   "concept": "Elements in your body by weight",
    "status": "defined",
    "definition": "In every 100 parts of a human body's weight, about 65 are oxygen, 18 carbon, 10 hydrogen and 3 nitrogen.",
-   "description": "Six elements make up 99 parts in every 100 of your weight. They are oxygen, carbon, hydrogen, nitrogen, calcium and phosphorus. Oxygen comes first because more than half of your body is water. Most of the weight of water is oxygen. Carbon is the frame of fat, protein and sugar. Nitrogen is in every protein. Calcium and phosphorus make your bones and teeth hard. The last 1 part holds about 20 more elements. Sodium and potassium help nerves carry signals. Iron in the blood carries oxygen. Iodine is needed by a gland in the neck, which is why salt is iodised. Almost none of these elements are loose in your body. They are joined into compounds such as water, protein and bone.",
+   "description": "In every 100 parts of a human body's weight, about 65 are oxygen, 18 carbon, 10 hydrogen and 3 nitrogen. Six elements make up 99 parts in every 100 of your weight. They are oxygen, carbon, hydrogen, nitrogen, calcium and phosphorus. Oxygen comes first because more than half of your body is water. Most of the weight of water is oxygen. Carbon is the frame of fat, protein and sugar. Nitrogen is in every protein. Calcium and phosphorus make your bones and teeth hard. The last 1 part holds about 20 more elements. Sodium and potassium help nerves carry signals. Iron in the blood carries oxygen. Iodine is needed by a gland in the neck, which is why salt is iodised. Almost none of these elements are loose in your body. They are joined into compounds such as water, protein and bone.",
    "examples": [
     "A child of 30 kilograms holds about 19 and a half kilograms of oxygen.",
     "A grown-up holds about 1 kilogram of calcium, nearly all of it in bones and teeth.",
     "A grown-up holds only 3 to 4 grams of iron, about the weight of a small nail."
    ],
    "perspectives": [],
-   "art": "An outline of a child filled with a hundred small squares in bands of colour, the largest band labelled oxygen."
+   "art": "An outline of a child filled with a hundred small squares in bands of colour, the largest band labelled oxygen.",
+   "tier": "rec",
+   "more": [
+    "These four elements join in the body mostly as water and carbon chains. In water, each oxygen shares a pair of electrons with each of two hydrogen atoms.",
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water, the oxygen and hydrogen of the body",
+     "say": "Oxygen shares one pair with each hydrogen. This one oxygen atom holds most of the weight of the molecule."
+    },
+    {
+     "type": "atom",
+     "title": "Four elements of your body",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4."
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2, 5."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Weighing atoms or counting atoms",
    "status": "defined",
    "definition": "If you count the atoms in a body one by one, hydrogen comes first. About 62 of every 100 atoms in you are hydrogen.",
-   "description": "Atoms of different elements have different weights. An oxygen atom weighs about 16 times as much as a hydrogen atom. A carbon atom weighs about 12 times as much. Water is two hydrogen atoms joined to one oxygen atom. So two of every three atoms in water are hydrogen. But the one oxygen atom holds eight ninths of the weight. Your body is the same. Count the atoms, and about 62 in every 100 are hydrogen, 24 are oxygen and 12 are carbon. Weigh them, and oxygen is 65 parts in every 100. Both counts are correct. They answer two different questions: which atoms are most common, and which atoms carry most weight.",
+   "description": "Atoms of different elements have different weights. An oxygen atom weighs about 16 times as much as a hydrogen atom. A carbon atom weighs about 12 times as much. Water is two hydrogen atoms joined to one oxygen atom. So two of every three atoms in water are hydrogen. The equation is 2 H2 + O2 → 2 H2O, and each water molecule has two hydrogen atoms and one oxygen atom. But the one oxygen atom holds eight ninths of the weight. Your body is the same. Count the atoms, and about 62 in every 100 are hydrogen, 24 are oxygen and 12 are carbon. Weigh them, and oxygen is 65 parts in every 100. Both counts are correct. They answer two different questions: which atoms are most common, and which atoms carry most weight.",
    "examples": [
     "In water, hydrogen makes up 2 of every 3 atoms. Yet hydrogen is only 1 ninth of the weight of the water.",
     "In your body, 62 of every 100 atoms are hydrogen. Yet hydrogen is only 10 parts in every 100 of your weight.",
     "Think of a lorry and three cycles on a road. There are more cycles than lorries, so the cycles win if you count. The lorry weighs far more than the three cycles together, so the lorry wins if you weigh."
    ],
    "perspectives": [],
-   "art": "A balance with one large ball marked O on one pan and sixteen small balls marked H on the other pan, level."
+   "art": "A balance with one large ball marked O on one pan and sixteen small balls marked H on the other pan, level.",
+   "tier": "opt",
+   "quiz": [
+    9,
+    10
+   ],
+   "more": [
+    "Count the atoms in one water molecule to see why.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Each water molecule has 2 hydrogen atoms and 1 oxygen atom. So 2 of every 3 atoms are hydrogen, but the oxygen weighs more.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Carbon, the element living things are built around",
+   "concept": "Carbon, the element of life",
    "status": "defined",
    "definition": "Every living thing is made of compounds built around chains and rings of carbon atoms.",
-   "description": "A carbon atom can join to four other atoms at once, and carbon atoms join easily to each other. So carbon makes long chains and rings. Sugar, fat, protein, wood, cotton and paper are all carbon chains with hydrogen and oxygen attached. Strong heat breaks these compounds. The hydrogen and oxygen leave as water vapour and other gases. Much of the carbon stays behind as a black solid. That is why sugar, rice, bread and cotton all turn black on a hot tawa. Salt holds no carbon, so it stays white. A few things hold carbon that does not show as black. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white when heated.",
+   "description": "Every living thing is made of compounds built around chains and rings of carbon atoms. A carbon atom can join to four other atoms at once, and carbon atoms join easily to each other. So carbon makes long chains and rings. Sugar, fat, protein, wood, cotton and paper are all carbon chains with hydrogen and oxygen attached. Strong heat breaks these compounds. Sugar loses its water: C12H22O11 → 12 C + 11 H2O. A real tawa also makes smoke and other gases, but this shows where the black comes from. The hydrogen and oxygen leave as water vapour and other gases. Much of the carbon stays behind as a black solid. That is why sugar, rice, bread and cotton all turn black on a hot tawa. Salt holds no carbon, so it stays white. A few things hold carbon that does not show as black. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white when heated. Chalk breaks only far above tawa heat: CaCO3 → CaO + CO2. Cooking soda breaks more easily: 2 NaHCO3 → Na2CO3 + H2O + CO2. Both leave a white powder. In your body, the same kind of sugar burns slowly with oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O.",
    "examples": [
     "A burnt dosa edge is black because the carbon of the batter is left behind.",
     "Charcoal is wood that was heated with very little air, so mostly carbon remains.",
     "Salt and a steel pin on the same hot tawa do not turn black."
    ],
    "perspectives": [],
-   "art": "Six small heaps on foil, five of them black and one white, with labels sugar, rice, bread, cotton, paper and salt."
+   "art": "Six small heaps on foil, five of them black and one white, with labels sugar, rice, bread, cotton, paper and salt.",
+   "tier": "rec",
+   "more": [
+    "A carbon atom has 4 outer electrons and room for 4 more. So it shares four pairs, and can join to four other atoms at once. This is why carbon makes long chains and rings.",
+    {
+     "type": "atom",
+     "title": "Carbon: 4 outer electrons",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. Half-full outer shell."
+      }
+     ]
+    },
+    {
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Methane: carbon joined to four hydrogens",
+     "say": "Carbon shares one pair with each of four hydrogen atoms. This is a flat picture. In real life the four hydrogens spread out in 3D."
+    },
+    "The equations in this card are plain rows. Their molecules are too large to draw simply. Each has the same number of every atom on both sides.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C12H22O11 → 12 C + 11 H2O",
+       "say": "Strong heat drives the water out of sugar and leaves black carbon. Each side has 12 carbon, 22 hydrogen and 11 oxygen atoms."
+      },
+      {
+       "eq": "CaCO3 → CaO + CO2",
+       "say": "Chalk breaks only far above tawa heat. Each side has 1 calcium, 1 carbon and 3 oxygen atoms."
+      },
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Cooking soda breaks more easily. Each side has 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen atoms."
+      },
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "In your body, sugar burns slowly with oxygen. Each side has 6 carbon, 12 hydrogen and 18 oxygen atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Where the elements were made",
    "status": "defined",
    "definition": "Hydrogen was made soon after the universe began. Almost all other elements were made later inside stars or when stars exploded or collided.",
-   "description": "The universe began about 13.8 billion years ago. In its first few minutes it made hydrogen, helium and a tiny amount of lithium. Stars formed later from this gas. Deep inside a star, hydrogen atoms are pressed together to make helium, and this gives out the star's light. Older stars press helium into carbon and oxygen. Very large stars build elements up to iron and then explode. The explosion scatters these elements into space. Elements heavier than iron, such as gold, are made in such explosions and when two dead stars collide. The Sun, the Earth and your body formed from this scattered matter. Margaret Burbidge and three other scientists worked this out in 1957. Today hydrogen and helium are still about 98 parts in every 100 of the ordinary matter in the universe.",
+   "description": "The universe began about 13.8 billion years ago. In its first few minutes it made hydrogen, helium and a tiny amount of lithium. Stars formed later from this gas. Deep inside a star, hydrogen atoms are pressed together to make helium, and this gives out the star's light: 4 ¹H → ⁴He + 2 e⁺ + 2 ν + energy. Four hydrogen nuclei make one helium nucleus. The e⁺ and ν are tiny particles that fly away. Older stars press helium into carbon and oxygen: 3 ⁴He → ¹²C, then ¹²C + ⁴He → ¹⁶O. Very large stars build elements up to iron and then explode. The explosion scatters these elements into space. Elements heavier than iron, such as gold, are made in such explosions and when two dead stars collide. The Sun, the Earth and your body formed from this scattered matter. Margaret Burbidge and three other scientists worked this out in 1957. Today hydrogen and helium are still about 98 parts in every 100 of the ordinary matter in the universe.",
    "examples": [
     "Every hydrogen atom in your body is about 13.8 billion years old.",
     "The calcium in your teeth was made inside large stars.",
     "In 2017 astronomers watched two dead stars collide and saw the light of freshly made heavy elements."
    ],
    "perspectives": [],
-   "art": "A star throwing out a cloud of glowing gas, with an arrow from the cloud to a small Earth and a child standing on it."
+   "art": "A star throwing out a cloud of glowing gas, with an arrow from the cloud to a small Earth and a child standing on it.",
+   "tier": "opt",
+   "more": [
+    "In a star, atoms are crushed so hard that their centres join, and this is not like the sharing of electrons in a bond. The next rows are plain equations, not drawn atoms. The small raised number counts all the particles in the centre of an atom.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 ¹H → ⁴He + 2 e⁺ + 2 ν + energy",
+       "say": "Four hydrogen centres make one helium centre. The e⁺ and ν are tiny particles that escape."
+      },
+      {
+       "eq": "3 ⁴He → ¹²C",
+       "say": "Three helium centres join to make one carbon centre. The raised numbers add up: 12 on each side."
+      },
+      {
+       "eq": "¹²C + ⁴He → ¹⁶O",
+       "say": "A carbon centre and a helium centre make an oxygen centre. 12 + 4 is 16."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
@@ -407,7 +1490,7 @@
    "Name three things in your home that would leave black if they burnt, and one that would not."
   ],
   "art": [
-   "A grandmother in a Kerala house lighting a brass oil lamp on a red floor, with a small bronze plate resting upside down on three steel tumblers above the flame.",
+   "A brass oil lamp with a lit flame on a red floor in a Kerala house. Above the flame, a small bronze plate rests upside down on three steel tumblers, and black soot gathers on its underside.",
    "A boy of six lying on his stomach, looking up at a patch of soft black on the underside of the bronze plate.",
    "A girl of nine dropping grains of white salt on the rim of the lamp, beside a wick with a black tip.",
    "A grandmother putting one small black dot on the cheek of a sleeping baby, while a boy on a stool watches."
@@ -625,7 +1708,11 @@
       },
       {
        "f": "Au",
-       "b": "Gold. A metal. The symbol comes from aurum, its Latin name."
+       "b": "Gold. A metal. The symbol comes from aurum, its Latin name.",
+       "img": {
+        "src": "media/cards/elements-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hg",
@@ -853,7 +1940,7 @@
      "say": "Stay where you are and tell me what you see. Which heap changed first? What is the salt doing?",
      "kid": "Stand back and watch. Say what changes.",
      "adult": true,
-     "parent": "Sugar melts in a minute or two, bubbles, turns brown and then black. Bread, paper and thread darken next. Press the thread and paper flat with a spoon if they curl. Rice and dal are slowest and may only reach dark brown. If so, heat them for 5 minutes more. Salt may crackle.",
+     "parent": "Sugar melts in a minute or two, bubbles, turns brown and then black. It is losing water, as in C12H22O11 → 12 C + 11 H2O. Bread, paper and thread darken next. Press the thread and paper flat with a spoon if they curl. Rice and dal are slowest and may only reach dark brown. If so, heat them for 5 minutes more. Salt may crackle.",
      "context": "In this step of the Black Test a grown-up heats the eight heaps for 10 minutes while you watch."
     },
     {
@@ -900,11 +1987,12 @@
        ]
       }
      ],
-     "parent": "The reason: everything that came from a living thing is made of compounds built around carbon. Heat breaks the compounds. Hydrogen and oxygen leave as water vapour and other gases, and black carbon stays. Salt and steel hold no carbon. Be honest about one limit. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white. So black shows carbon, but white does not prove there is none.",
+     "parent": "The reason: everything that came from a living thing is made of compounds built around carbon. Heat breaks the compounds. In sugar the change looks like this: C12H22O11 → 12 C + 11 H2O. The sugar gives out water vapour and leaves black carbon. Real heating also makes smoke and other gases, but the black is carbon. Salt and steel hold no carbon. Be honest about one limit. Chalk and cooking soda hold carbon joined tightly to oxygen, and they stay white. Chalk, CaCO3, breaks only far above tawa heat: CaCO3 → CaO + CO2. The white powder CaO is left. So black shows carbon, but white does not prove there is none.",
      "think": "Your body grew from food like this rice and dal. What would the Black Test show about you?",
      "context": "This is the last step of the Black Test. You say what the black heaps have in common."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Black Test: which kitchen things hold carbon?\": old tawa or a thick flat pan, aluminium foil, sugar, thumbnail-sized piece of bread, white cotton thread or a cotton wick, piece of plain paper, steel safety pin or a steel paper clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1109,7 +2197,8 @@
      "think": "Diamond is also pure carbon. It is clear and very hard. What might be different about its atoms?",
      "context": "This is the last step of Shine, Bend, Ring. You say how many metal tests pencil lead passed, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shine, Bend, Ring: which metal tests does pencil lead pass?\": steel spoon and a coin, steel paper clip or a safety pin, aluminium foil: a piece as big as your palm, copper wire from an old electric cable, pencil lead: a piece about 2 centimetres long from a broken pencil, burnt wooden matchstick, dry green scrub pad. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1223,7 +2312,8 @@
      "think": "Someone asks what you are mostly made of. What would you ask them before you answer?",
      "context": "This is the last step of the Body Hundred Square. You compare your body by weight with your body by number of atoms."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Body Hundred Square: which elements are you made of?\": square-ruled paper from a maths notebook, colour pencils or crayons in seven colours, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1309,7 +2399,8 @@
      "parent": "In salt, each sodium atom is joined to a chlorine atom. Joined in a compound, a metal does not shine, bend or ring. The same is true of the calcium in milk and the iron in blood.",
      "context": "This is the last step of Elements on the Label. You count the elements you found and ask why the metals cannot be seen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Elements on the Label: how many of the 118 are in your home?\": packets and bottles with printed labels: iodised salt, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1410,7 +2501,8 @@
      "think": "Where on your grid are the elements with the smallest numbers? Which colour are most of them?",
      "context": "This is the last step of the 118 Grid. You mark the six main elements of your body on the grid."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 118 Grid: how many of the elements are metals?\": square-ruled paper from a maths notebook, colour pencils in four colours: red, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1532,7 +2624,8 @@
      "think": "What are the 4 coins of dry potato made of? What would the Black Test show?",
      "context": "This is day 4 of the Drying Potato. You weigh the dry potato slices and work out how much was water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drying Potato: how much of a living thing is water?\": medium potato, knife and a chopping board, clothes hanger, coins that are all of one value and one design, steel plate and a sunny windowsill or a place under a fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1636,7 +2729,8 @@
      "parent": "Recycling centres use magnets to lift out iron and steel. Another machine uses a spinning magnet to push aluminium cans off the belt. Praise a clear account of what fooled a test as much as a perfect sort.",
      "context": "This is the last step of the Blindfold Sorter. You improve the tests you chose and compare them with a recycling centre."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blindfold Sorter: tell metal from non-metal without looking\": five metal things: a steel spoon, five non-metal things: a wooden spoon, cloth bag or a pillowcase, scarf, two large bowls and a clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1772,7 +2866,7 @@
      "t": "write",
      "p": "Sugar turns black on a hot tawa. Salt stays white. Explain why in two sentences.",
      "lines": 3,
-     "a": "Sugar is a compound that holds carbon. Heat drives off the hydrogen and oxygen as water vapour, and black carbon is left. Salt holds no carbon, so nothing black is left.",
+     "a": "Sugar is a compound that holds carbon. Heat drives off the hydrogen and oxygen as water vapour, and black carbon is left: C12H22O11 → 12 C + 11 H2O. Salt, NaCl, holds no carbon, so nothing black is left.",
      "why": "A strong answer says the carbon was inside the sugar before the heating. It also says that salt has no carbon.",
      "outcome": 7,
      "how": "e1"
@@ -1891,7 +2985,7 @@
      "t": "write",
      "p": "Chalk stays white on a hot tawa. Does that prove chalk holds no carbon? Explain.",
      "lines": 3,
-     "a": "No. The Black Test shows carbon only when heat leaves it behind as a black solid. Chalk holds carbon joined tightly to oxygen, and a tawa is not hot enough to break that.",
+     "a": "No. The Black Test shows carbon only when heat leaves it behind as a black solid. Chalk, CaCO3, holds carbon joined tightly to oxygen, and a tawa is not hot enough to break that. Only far greater heat does it: CaCO3 → CaO + CO2.",
      "why": "A strong answer sees the limit of the test. Black shows that carbon is there. White does not show that carbon is absent.",
      "outcome": 7,
      "how": "e1"
@@ -1970,7 +3064,7 @@
      "t": "count",
      "p": "One particle of water has 2 hydrogen atoms. How many hydrogen atoms are in 5 particles of water?",
      "a": 10,
-     "why": "2 hydrogen atoms in each particle, times 5 particles, is 10 hydrogen atoms. There are also 5 oxygen atoms.",
+     "why": "2 hydrogen atoms in each particle, times 5 particles, is 10 hydrogen atoms. There are also 5 oxygen atoms. The equation for making water is 2 H2 + O2 → 2 H2O.",
      "outcome": 6
     },
     {
@@ -2035,7 +3129,7 @@
       "Salt grains are too small"
      ],
      "a": 0,
-     "why": "In a compound the atoms are joined, and the compound has its own properties. The sodium is still there, and it can be taken out again.",
+     "why": "In a compound the atoms are joined, and the compound has its own properties. The sodium is still there, and it can be taken out again. Salt is made like this: 2 Na + Cl2 → 2 NaCl.",
      "outcome": 0
     },
     {
@@ -2078,7 +3172,7 @@
       "Inside stars"
      ],
      "a": 3,
-     "why": "Stars build carbon from helium. Leaves take carbon from the air and join it into sugar, but they do not make the atoms.",
+     "why": "Stars build carbon from helium: 3 ⁴He → ¹²C. Leaves take carbon from the air and join it into sugar, but they do not make the atoms.",
      "outcome": 0
     },
     {
@@ -2127,7 +3221,7 @@
       },
       {
        "who": "A chemist",
-       "says": "No. Water splits into two gases, and air is a mixture. An element is something that cannot be split."
+       "says": "No. Water splits into two gases: 2 H2O → 2 H2 + O2. Air is a mixture. An element is something that cannot be split."
       },
       {
        "who": "A historian of science",
@@ -2446,7 +3540,8 @@
    ],
    "a": 0,
    "why": "Water is most of your body, and oxygen is eight ninths of the weight of water. The oxygen you breathe in is a tiny amount at any moment.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2459,7 +3554,8 @@
    ],
    "a": 1,
    "why": "About 62 of every 100 atoms in you are hydrogen. Oxygen wins by weight, because each oxygen atom is 16 times as heavy.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2471,7 +3567,7 @@
     "Iron from the bread"
    ],
    "a": 2,
-   "why": "Bread is made of carbon compounds. Heat drives off the other elements and leaves carbon. Salt on the same tawa stays white, so the flame adds no black.",
+   "why": "Bread is made of carbon compounds. Heat drives off the other elements and leaves carbon, as sugar does: C12H22O11 → 12 C + 11 H2O. Salt on the same tawa stays white, so the flame adds no black.",
    "outcome": 7
   },
   {
@@ -2483,6 +3579,38 @@
   }
  ],
  "videos": [
+  {
+   "title": "Elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "PeNjuIQFd9U",
+   "mins": 5,
+   "why": "You hear what an element is and see how elements differ from one another.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Elements and atomic number | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "OQi8FwPSu5o",
+   "mins": 5,
+   "why": "You see how the number of protons decides which element an atom is.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Intro to physical properties of metals | Metals and non metals | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "AdXN2OTBxG0",
+   "mins": 5,
+   "why": "You see the shine, bending and ringing of metals compared with non-metals.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "The periodic table | Atoms, elements, and the periodic table | High school chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "t_f8bB1kf6M",
+   "mins": 9,
+   "why": "You see how the elements are laid out in a table by their atomic numbers and their behaviour.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read. It is pitched a little above this unit, so a parent may watch first."
+  },
   {
    "title": "Sodium metal is soft and squishy",
    "channel": "NileRed",
@@ -2504,7 +3632,15 @@
    "title": "Mendeleev's Periodic Table",
    "channel": "SciShow",
    "mins": 4,
-   "why": "The child sees how Mendeleev lined up the elements by weight and by how they behave, and left gaps for ones not yet found, which shows how the table is organised.",
+   "why": "You see how Mendeleev lined up the elements by weight and behaviour. He left gaps for ones not yet found.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Introduction to Atoms and Molecules | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "EXCa58rcIKc",
+   "mins": 6,
+   "why": "Atoms and what substances are made of.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
@@ -2513,8 +3649,9 @@
   "A little iodine is added to salt, because the body needs iodine and many foods hold too little.",
   "Doctors measure the sodium, potassium, calcium and iron in a drop of blood to see how a body is working.",
   "Recycling centres lift iron and steel out of mixed waste with magnets, and push aluminium out with a spinning magnet.",
-  "Computer chips are made of the metalloid silicon, because it carries electricity only a little and can be controlled.",
-  "Astronomers find which elements a star holds by studying the colours missing from its light."
+  "Computer chips are made of the metalloid silicon, because it carries electricity only a little and can be controlled. Silicon is made from sand: SiO2 + 2 C → Si + 2 CO. Carbon takes the oxygen from the sand, and silicon is left.",
+  "Astronomers find which elements a star holds by studying the colours missing from its light.",
+  "Charcoal gives heat for an ironing box by burning with oxygen: C + O2 → CO2. The gas that leaves is carbon dioxide."
  ],
  "spotted": [
   {

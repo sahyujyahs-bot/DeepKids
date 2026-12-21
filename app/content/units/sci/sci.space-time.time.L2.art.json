@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.space-time.time.L2/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.space-time.time.L2/expl.1.webp",
   "drawn": true
@@ -70,6 +74,10 @@
  "intro": {
   "src": "media/img/sci.space-time.time.L2/intro.webp",
   "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+ },
+ "roots.0": {
+  "src": "media/img/sci.space-time.time.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.space-time.time.L2/setup.a1.0.webp",
@@ -183,6 +191,14 @@
   "src": "media/img/sci.space-time.time.L2/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.space-time.time.L2/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.space-time.time.L2/term.11.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.space-time.time.L2/term.2.webp",
   "drawn": true
@@ -209,6 +225,10 @@
  },
  "term.8": {
   "src": "media/img/sci.space-time.time.L2/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.space-time.time.L2/term.9.webp",
   "drawn": true
  }
 }

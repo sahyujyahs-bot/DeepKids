@@ -1,0 +1,38 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Insect-Inspired Robots on a Mission",
+    "channel": "Case Western Reserve University",
+    "mins": 4,
+    "youtube": "lizfM1ZqiAI",
+    "why": "To see a six-legged robot copy how an insect walks over rough ground."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Is Spider Silk Stronger Than Steel?",
+    "channel": "MythBusters Jr. | Science Channel",
+    "mins": 6,
+    "youtube": "dMN_wQ6Zyy0",
+    "why": "To see how spider silk compares with steel, and why engineers want to copy it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Biomimicry 101 - Examples Of How We Copied Nature",
+    "channel": "Tinyverse",
+    "mins": 7,
+    "youtube": "V2GvQXvjhLA",
+    "why": "To see several ways engineers have copied living things, from shapes to materials."
+   }
+  }
+ ]
+}

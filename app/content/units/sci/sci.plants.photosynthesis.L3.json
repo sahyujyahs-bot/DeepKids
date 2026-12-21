@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A leaf with sunlight shining on it, an arrow of air going in through its underside, water rising up its stalk, a sugar cube inside it and oxygen bubbles leaving.",
-   "context": "This card explains the main idea of the whole unit: how a leaf makes food from light."
+   "context": "This card explains the main idea of the whole unit: how a leaf makes food from light.",
+   "tier": "req"
   },
   {
    "concept": "Why leaves are green: chlorophyll catches light",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A sunbeam split into rainbow colours falling on a leaf. Red and blue arrows go into the leaf, and a green arrow bounces off to a child's eye.",
-   "context": "Why are leaves green, and not red or black? This card explains the green colouring that catches sunlight."
+   "context": "Why are leaves green, and not red or black? This card explains the green colouring that catches sunlight.",
+   "tier": "req"
   },
   {
    "concept": "Stomata: how the air gets into a leaf",
@@ -189,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in leaf underside with rows of bean-shaped guard cells around open stomata, carbon dioxide arrows going in and oxygen arrows coming out.",
-   "context": "A leaf needs carbon dioxide from the air. This card shows how the air gets inside a leaf."
+   "context": "A leaf needs carbon dioxide from the air. This card shows how the air gets inside a leaf.",
+   "tier": "req"
   },
   {
    "concept": "From sugar to everything: starch, wood, fruit and you",
@@ -203,7 +206,8 @@
    ],
    "perspectives": [],
    "art": "A sugar cube in the middle with arrows out to a grain of rice, a wooden plank, a cotton boll, a bottle of oil and a bowl of dal.",
-   "context": "A leaf makes sugar. This card shows how a plant turns that sugar into their whole body, and into most of what we eat and use."
+   "context": "A leaf makes sugar. This card shows how a plant turns that sugar into their whole body, and into most of what we eat and use.",
+   "tier": "req"
   },
   {
    "concept": "A tree is built mostly out of air",
@@ -236,7 +240,8 @@
       "value": 1
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Where the oxygen comes from",
@@ -249,7 +254,8 @@
    ],
    "perspectives": [],
    "art": "A water molecule being split by a flash of sunlight, the two small hydrogen balls going into a sugar and the oxygen ball floating away as a bubble.",
-   "context": "Leaves give out oxygen. This card answers a tricky question: which ingredient does the oxygen come from?"
+   "context": "Leaves give out oxygen. This card answers a tricky question: which ingredient does the oxygen come from?",
+   "tier": "req"
   },
   {
    "concept": "Light is energy that comes in packets",
@@ -277,7 +283,8 @@
       "value": 98
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Plants respire too, all day and all night",
@@ -290,7 +297,8 @@
    ],
    "perspectives": [],
    "art": "A plant and a child under a day sky and a night sky. By day the plant breathes out big oxygen bubbles, by night both take in a little oxygen and give out a little carbon dioxide.",
-   "context": "People often say plants 'breathe in carbon dioxide'. This card shows the fuller story: plants also use oxygen, all the time."
+   "context": "People often say plants 'breathe in carbon dioxide'. This card shows the fuller story: plants also use oxygen, all the time.",
+   "tier": "opt"
   },
   {
    "concept": "Nearly every food chain starts with a leaf",
@@ -304,7 +312,8 @@
    ],
    "perspectives": [],
    "art": "A circle: sunlight on a leaf, the leaf eaten by a caterpillar, the caterpillar eaten by a bird, a dead leaf rotting on soil, and atoms drifting back to the plant.",
-   "context": "Do animals need photosynthesis? This card shows that almost every meal on Earth began with a leaf in the sun."
+   "context": "Do animals need photosynthesis? This card shows that almost every meal on Earth began with a leaf in the sun.",
+   "tier": "rec"
   },
   {
    "concept": "Who made the air we breathe",
@@ -317,7 +326,8 @@
    ],
    "perspectives": [],
    "art": "A timeline: a reddish young Earth with no oxygen in its air, a blue sea with green threads of cyanobacteria giving off bubbles, then a green land with trees and a child breathing.",
-   "context": "This card goes back billions of years. It explains where the oxygen in the air first came from."
+   "context": "This card goes back billions of years. It explains where the oxygen in the air first came from.",
+   "tier": "rec"
   },
   {
    "concept": "Half of the photosynthesis happens in the sea",
@@ -345,7 +355,8 @@
       "value": 50
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Is there a quantum trick inside a leaf?",
@@ -370,7 +381,8 @@
     }
    ],
    "art": "A crowd of green chlorophyll balls with a glowing energy wave spreading through all of them at once towards a bright centre.",
-   "context": "This card follows the energy of light deep inside a leaf, into the strange world of quantum physics, where scientists still disagree."
+   "context": "This card follows the energy of light deep inside a leaf, into the strange world of quantum physics, where scientists still disagree.",
+   "tier": "opt"
   },
   {
    "concept": "Why green? Nobody is quite sure",
@@ -395,7 +407,8 @@
     }
    ],
    "art": "A green leaf next to an imagined black leaf and a purple microbe, with a big question mark between them.",
-   "context": "Leaves are green because chlorophyll bounces green light away. This card asks a harder question: why did plants end up green at all?"
+   "context": "Leaves are green because chlorophyll bounces green light away. This card asks a harder question: why did plants end up green at all?",
+   "tier": "rec"
   },
   {
    "concept": "Life without sunlight",
@@ -408,7 +421,8 @@
    ],
    "perspectives": [],
    "art": "A dark sea floor with a smoking chimney of rock, red-tipped tube worms around it, and a small submarine's lights shining in.",
-   "context": "Does all life need sunlight? This card visits a dark place on the sea floor where life found another way."
+   "context": "Does all life need sunlight? This card visits a dark place on the sea floor where life found another way.",
+   "tier": "opt"
   },
   {
    "concept": "Can we copy a leaf?",
@@ -420,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "A shiny artificial leaf made of glass and wire floating in water in sunlight, next to a real green leaf, both with bubbles rising.",
-   "context": "Leaves are very good at what they do. This card is about scientists trying to copy them, and to make crops better at it."
+   "context": "Leaves are very good at what they do. This card is about scientists trying to copy them, and to make crops better at it.",
+   "tier": "opt"
   },
   {
    "concept": "Who worked out photosynthesis",
@@ -433,7 +448,8 @@
    ],
    "perspectives": [],
    "art": "A row of portraits on a timeline: a man weighing a willow, a mint sprig in a jar with a candle, a doctor watching bubbles on leaves in sunlight, and a lab with glowing flasks.",
-   "context": "Who discovered photosynthesis? This card shows that the answer is a long line of people, each adding one piece."
+   "context": "Who discovered photosynthesis? This card shows that the answer is a long line of people, each adding one piece.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -633,10 +649,10 @@
   ],
   "art": [
    "A huge old mango tree at the corner of a paddy field and a dusty lane, children waiting in their shade.",
-   "A new brick wall around the tree, an iron gate with a padlock and a board that says PRIVATE.",
-   "Malar kneeling by a clay tulsi pot at dusk, staring at a scratched line just above the soil.",
+   "A new brick wall around a big tree, with an iron gate closed by a padlock and a board that says PRIVATE. Bright sun, simple, the tree's branches above the wall. No people.",
+   "PERSON: A girl kneeling by a clay tulsi pot at dusk, staring at a scratched line just above the soil. Soft dusk light, simple, close view.",
    "The panchayat under a neem tree by a well, a woman sarpanch with spectacles and a ledger, Malar standing beside the tulsi pot.",
-   "Malar lying under the mango tree in speckled shade, breathing out, a leaf above her glowing in the sun."
+   "PERSON: A girl lying on her back under a mango tree in speckled shade. A leaf above her glows in the sun, and small arrows show air moving between her and the leaf. Simple, warm."
   ]
  },
  "games": [
@@ -1903,7 +1919,8 @@
      "art": "Three clear cups labelled A, B and C, with A and C in bright sunlight and B under an upturned cardboard box. In cup A, green discs are floating at the top.",
      "caption": "3. Put cups A and C in the light, and B in the dark. Count the floating discs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rising Leaf Discs\": drinking straw, fresh spinach, plastic syringe, baking soda, one drop of washing-up liquid, 3 clear glasses or cups, 2 more glasses or bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2080,7 +2097,8 @@
      "art": "A pale leaf on a white plate covered in brown iodine, turning blue-black everywhere except a pale star shape.",
      "caption": "3. A grown-up removes the green. Add iodine. The star stays pale."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Starch Picture: a leaf that keeps a secret\": potted plant with thin, black paper or kitchen foil, povidone-iodine solution, surgical spirit or rubbing alcohol, small steel tumbler, white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2267,7 +2285,8 @@
      "art": "The same glass with the lamp moved much further away along the ruler, only a few bubbles rising.",
      "caption": "3. Move the lamp further away. Count again. Then switch it off."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Bubbles: a water plant and a lamp\": sprig of hydrilla or another water plant, tall clear glass of water, paper clip, cardboard box, bright desk lamp with an LED bulb, clock or timer that counts seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2349,7 +2368,8 @@
      "art": "A notebook page with four drawn choices, soil, water, air and sunlight, and one circled, with a date written at the top.",
      "caption": "3. Write your guess and keep the page."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Did the Giant Come From?\": seed of a big tree, big tree, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2437,7 +2457,8 @@
      "art": "The same glass of limewater now cloudy and milky white, the child pointing at it in surprise.",
      "caption": "3. It turns milky. Your breath has carbon dioxide."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Breath a Tree Eats\": chuna, two clean glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2541,7 +2562,8 @@
      "art": "A stick of white chalk standing in green liquid, with a green band and a yellow band climbing up it.",
      "caption": "3. Stand chalk in it. Watch the green and yellow bands climb."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Colours of a Leaf\": few spinach or coriander leaves, stick of white chalk, little surgical spirit, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2630,7 +2652,8 @@
      "art": "A plate labelled OUT with one big ring-shaped sugar model of black, red and white balls, and six pairs of red balls beside it.",
      "caption": "3. Build one sugar. Pair up the leftover red balls into oxygen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Sugar from Air and Water\": 36 small balls of clay or atta dough: 6 black, toothpicks or matchsticks with the heads cut off, two plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2715,7 +2738,8 @@
      "art": "A tiny pinch of grey ash in the steel bowl on the kitchen scale, beside a drawing of the big heap of twigs.",
      "caption": "3. Weigh the cold ash. Most of the wood went back to the air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Burn It Back to Air\": handful of very dry twigs, kitchen scale, bucket of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2775,7 +2799,8 @@
      "art": "Children standing together with arms raised like branches of one big tree.",
      "caption": "3. Finish as one tall tree. Breathe together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunbeam Dance\": open space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2957,7 +2982,8 @@
      "art": "Dried bean plants on one side of a kitchen scale and the pot of dried soil on another scale, with a notebook table of numbers.",
      "caption": "3. Dry and weigh the plants and the soil. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Van Helmont's Willow, in Five Weeks\": medium plastic or clay pot with a hole, potting soil from a plant nursery, 6 rajma, kitchen scale that weighs in grams, sheet of newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3052,7 +3078,8 @@
      "art": "A labelled drawing with a loop of arrows: astronauts breathing out carbon dioxide to plants, plants sending oxygen and food back.",
      "caption": "3. Show food and oxygen going to the astronauts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lunch on Mars\": paper, shoebox, seed packet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3141,7 +3168,8 @@
      "art": "A row of cups with discs floating at different levels, each labelled with the change and the time.",
      "caption": "3. Time each try. Which change worked best?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fastest Float\": things from The Rising Leaf Discs: spinach, desk lamp. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

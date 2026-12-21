@@ -119,7 +119,8 @@
    ],
    "perspectives": [],
    "art": "A ruler held against two equal lines with different fins, and a girl's surprised face.",
-   "context": "This card says what an illusion is, and where the mistake really happens."
+   "context": "This card says what an illusion is, and where the mistake really happens.",
+   "tier": "req"
   },
   {
    "concept": "The eyes and the brain see together",
@@ -132,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "Light rays from a mango entering an eye, a nerve running to the brain, and the brain's thought bubble showing a whole mango on a table.",
-   "context": "This card explains that seeing is done by the eyes and the brain together. The eyes collect light, and the brain decides what it means."
+   "context": "This card explains that seeing is done by the eyes and the brain together. The eyes collect light, and the brain decides what it means.",
+   "tier": "req"
   },
   {
    "concept": "The brain judges size from distance clues",
@@ -145,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A drawing of railway tracks meeting in the distance, with two equal yellow strips across them, the top one looking longer.",
-   "context": "This card explains how the brain uses distance to judge size, and how that can fool it."
+   "context": "This card explains how the brain uses distance to judge size, and how that can fool it.",
+   "tier": "req"
   },
   {
    "concept": "Why the arrow lines fool us",
@@ -170,7 +173,8 @@
     }
    ],
    "art": "Two equal lines with fins beside the corner of a room seen from inside and the corner of a building seen from outside.",
-   "context": "This card is about why the arrow lines fool us. Scientists agree that they do, but they argue about the reason."
+   "context": "This card is about why the arrow lines fool us. Scientists agree that they do, but they argue about the reason.",
+   "tier": "rec"
   },
   {
    "concept": "Light from above: bumps and dents",
@@ -183,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "Six shaded circles on a page: three light at the top looking like bumps, three light at the bottom looking like dents, with a small sun drawn above.",
-   "context": "This card explains how the brain uses shading, and its habit of expecting light from above."
+   "context": "This card explains how the brain uses shading, and its habit of expecting light from above.",
+   "tier": "opt"
   },
   {
    "concept": "Still pictures that seem to move",
@@ -197,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A flip book in a child's hand, the pages fanning, with a ball seeming to bounce across them.",
-   "context": "This card explains why still pictures, shown quickly, look like movement."
+   "context": "This card explains why still pictures, shown quickly, look like movement.",
+   "tier": "rec"
   },
   {
    "concept": "Knowing the answer does not switch off the illusion",
@@ -210,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A girl holding a ruler showing both lines are 10 cm, with a thought bubble saying '10 = 10' and her eyes still seeing one line longer.",
-   "context": "This card is about something you can test yourself: whether knowing the answer stops an illusion."
+   "context": "This card is about something you can test yourself: whether knowing the answer stops an illusion.",
+   "tier": "rec"
   },
   {
    "concept": "Touch can be fooled too",
@@ -223,7 +230,8 @@
    ],
    "perspectives": [],
    "art": "A child's hand with the middle finger crossed over the first finger, a green pea between the fingertips, and a thought bubble showing two peas.",
-   "context": "This card shows that touch can be fooled, just like seeing."
+   "context": "This card shows that touch can be fooled, just like seeing.",
+   "tier": "opt"
   },
   {
    "concept": "Animals that use illusions",
@@ -236,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A great bowerbird beside a stick shelter, with a fan of grey stones on the ground that get bigger further from the shelter, and a peacock pansy butterfly with eyespots in the corner.",
-   "context": "This card is about animals whose bodies or habits create illusions for other animals' eyes."
+   "context": "This card is about animals whose bodies or habits create illusions for other animals' eyes.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -386,7 +395,7 @@
   "art": [
    "Two children at a train window at night at Chennai Egmore, another train sliding past outside, the boy shouting with excitement.",
    "The girl looking out of the opposite window at a still platform, with a tea seller by a pillar.",
-   "The big full Moon above city buildings seen through a moving train window, with poles blurred in the front.",
+   "The big full Moon above city buildings, seen through a moving train window. Poles blurred in the front, the Moon sharp and still. Evening sky, simple, bright.",
    "A boy at the end of a small station platform in the morning, looking down two railway lines that meet far away.",
    "A mother's notebook with two lines coming together and two equal paper strips across them, two children leaning in to look."
   ]
@@ -560,7 +569,11 @@
       },
       {
        "f": "A circle looks bigger among small circles.",
-       "b": "Clue: Neighbours"
+       "b": "Clue: Neighbours",
+       "img": {
+        "src": "media/cards/perception-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shaded circle turns from a bump into a dent when the page is turned upside down.",
@@ -843,7 +856,8 @@
       "11.5"
      ]
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Arrow Lines: how much does your brain stretch a line?\": sheets of A4 paper, ruler with centimetre marks, pencil and an eraser, 2 or 3 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -968,7 +982,8 @@
       "6"
      ]
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Crossed Fingers: can one pea feel like two?\": 2 dried peas, cloth or dupatta, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1050,7 +1065,8 @@
       "why": "Lines that come together are a clue for 'far away'. Something far away that still makes a big picture in your eye must be big, so the brain makes the top strip look longer. The paper did not change, and both strips were the same distance from your eyes."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Railway Track Trick: two equal strips\": notebook page and a pencil, ruler, 2 strips of coloured paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1137,7 +1153,8 @@
      "kid": "Think of the Sun and lamps. Are they above you or below you?",
      "parent": "The Sun and most lamps are above us, so the brain has learned to expect light from above. The scientist V. S. Ramachandran, born in Tamil Nadu, studied this illusion."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bumps or Dents? The light-from-above trick\": sheet of white paper, soft pencil, bottle cap or a one-rupee coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1229,7 +1246,8 @@
      "parent": "The pictures swap many times each second. The brain cannot keep them apart that fast, so it joins them into one. The toy, called a thaumatrope, was sold in London from 1825. People said it worked by 'persistence of vision'. Scientists today say a fading image on the eye is not enough to explain it: the brain joins the pictures."
     }
    ],
-   "problem": "A thaumatrope is a card with one picture on each side. You will draw a bird on one side and a cage on the other. Then you will spin the card on rubber bands. What will you see when it spins fast?"
+   "problem": "A thaumatrope is a card with one picture on each side. You will draw a bird on one side and a cage on the other. Then you will spin the card on rubber bands. What will you see when it spins fast?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bird in the Cage: a picture toy from 1825\": circle of card about 7 cm across, 2 rubber bands, black sketch pen and colours, sharp pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1290,7 +1308,8 @@
      }
     }
    ],
-   "problem": "Each of your eyes sees a slightly different picture. Your brain joins them into one view. In this activity, one eye looks through a tube and the other eye looks at your hand. What will your brain make of these two pictures?"
+   "problem": "Each of your eyes sees a slightly different picture. Your brain joins them into one view. In this activity, one eye looks through a tube and the other eye looks at your hand. What will your brain make of these two pictures?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hole in Your Hand\": sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1364,7 +1383,8 @@
      "kid": "Put them side by side. Do they look the same now?",
      "parent": "Side by side, they look the same. The brain judged each square by comparing it with its background. This is called contrast. If the squares looked the same on black and white too, the effect was too small for your eyes. That is also a result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Grey, Different Grey\": piece of grey or brown paper, sheet of white paper, something black and flat: black paper, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1447,7 +1467,8 @@
       "why": "Next to small neighbours, a circle looks big. Next to big neighbours, the same circle looks small. The brain compares instead of measuring. A ruler does not compare, so it gives the same answer both times."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ring of Circles: big neighbours, small neighbours\": sheet of white paper and a pencil, bottle cap, steel tumbler or a cup, one-rupee coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1522,7 +1543,8 @@
      "parent": "The brain joins the two still dots into one dot that moves. This is called apparent motion, and it is how films and cartoons work. Wertheimer used two lines of light flashed one after the other, and his helpers saw one line move across."
     }
    ],
-   "problem": "In 1912 a scientist called Max Wertheimer flashed two lines of light, one after the other. People saw one line moving. You will try something like it with two dots on two pages. Will you see one dot moving?"
+   "problem": "In 1912 a scientist called Max Wertheimer flashed two lines of light, one after the other. People saw one line moving. You will try something like it with two dots on two pages. Will you see one dot moving?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Dot Movie: Wertheimer's test at home\": small notebook or a pad of paper, pencil or sketch pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1620,7 +1642,8 @@
       "why": "The lines were both 10 cm, so the open-fin line is not longer. Six out of seven visitors were fooled. One visitor not being fooled does not mean the others have bad eyes. People differ, and that visitor may have seen the illusion before."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Illusion Museum\": sheets of paper or chart paper, pencils, drawings you made in this lesson, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1695,7 +1718,8 @@
       "why": "Each drawing is still. When pages with small differences flash by quickly, the brain joins them into one moving ball. This is apparent motion, the same thing that makes films move."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Smoothest Flip Book\": small notebook or pad, pencil and an eraser, sketch pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1760,7 +1784,8 @@
      "kid": "Show the photo to someone who did not watch. Ask what they think is happening.",
      "parent": "A photo has no depth, so the brain has fewer clues to distance. The floor or the walls often give the trick away. That is why the best photos hide them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold the Water Tank in Your Hand: a forced perspective photo\": phone with a camera, small toy, helper, long room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

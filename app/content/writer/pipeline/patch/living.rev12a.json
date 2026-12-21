@@ -1,0 +1,110 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "On land you could list the light-makers quickly: fireflies and a few other insects, some fungi, some earthworms and millipedes. In the sea the list hardly ends. There are glowing bacteria, plankton, jellyfish, worms, shrimp, squid, fish and sharks. Below about 200 metres the sea is dim, and below 1,000 metres no sunlight arrives at all. One team counted animals in film from 240 dives off California. About three-quarters of the more than 350,000 animals counted could make light. These light-makers are not close relatives. A firefly, a squid and a fungus each make light with different chemicals. So the ability did not arise once and spread. It arose again and again, dozens of separate times. One recent count is more than 90."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Making light costs a body food and effort. So what is it for? For fireflies the answer has been tested. In many kinds, the male flies and flashes, and the female waits on a leaf or in the grass. Each kind has a pattern: one long glow, or two quick flashes, or a row of five. A female answers only the pattern of her own kind, after a pause of a set length. Researchers have copied the patterns with small lamps. A female answers the lamp when the timing is right, and a male flies down to a lamp that gives the right reply. In a few places, thousands of males flash in step with one another. Some forests in Maharashtra have such displays before the monsoon."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "It seems odd to hide by glowing. But think of a fish in the dim middle depths of the sea, 300 metres down. A faint blue glow comes from the surface far above. Any animal there shows up from below as a dark shape against that glow, and hunters look upward for such shapes. So many fish, shrimp and squid carry rows of small light organs along their bellies. They give out a blue glow of the same colour and brightness as the light from above. Their shadow is filled in. Some can turn the glow up and down as a cloud passes overhead. Lanternfish do this. They are small fish, and are among the most numerous animals with backbones on Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "Some safety signs and some watch dials glow this way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Plants fluoresce too. A leaf catches sunlight with chlorophyll and uses most of the energy to make sugar. A small part, about one or two parts in a hundred, is given back as a deep red glow. In daylight nobody notices it, because the sunlight is far brighter. The glow carries news. When a leaf is making sugar steadily, the glow behaves in one way. When the leaf is short of water or too hot, the glow changes. Plant scientists measure this glow with small hand-held meters. Since about 2011, instruments on satellites have picked out this red glow from whole forests and farmlands. Their maps show where plants are growing strongly. How exactly the glow relates to the sugar made is still being worked out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Both winners have spoken of how much they owe to Prasher's gene. Many others add that a rule of three cannot fit work done by many hands."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.why",
+   "value": "Both winners have spoken of how much they owe his gene. A rule of three cannot fit work done by many hands."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "In 2020 a glowing mushroom new to science was described from bamboo forests in Meghalaya. Local people had already seen the glowing mushrooms and used them as natural torches at night."
+  },
+  {
+   "op": "set",
+   "path": "explanations.24.examples.1",
+   "value": "In some places where people come to see fireflies, visitor numbers are limited and cars are kept outside the forest."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "Glowing winter blooms of the plankton Noctiluca have become common in the northern Arabian Sea since the early 2000s."
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "An old man had come down to check the rope on his boat. He had a towel round his neck, and he had been listening. 'We have always known this,' he said. 'When the sea burns like this, the fish are moving underneath. My mother could read it like a newspaper. She would tell us where to put the net.'"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "One bacterium alone stays dark, and a crowd of them lights up together. Does the 'switching on' happen inside each bacterium, or in the crowd?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.hint",
+   "value": "Ask whether the answer has to be one bacterium, or could be all of them together."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The same three things are lit in the same dim room. The same phone is held at full brightness 5 centimetres above the page for 5 seconds. Only the colour of the screen changes. The sticker is kept in a dark drawer for an hour first, so that it starts with almost no stored light. Each colour is tried three times."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.items.1.0",
+   "value": "a Brazilian mushroom's glow draws insects"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.2",
+   "value": "Optical brighteners in detergents and paper; neel as a historic blue rinse; chlorophyll fluorescence about one to two per cent and satellite readings since about 2011."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.12",
+   "value": "About three-quarters of more than 350,000 animals counted in film from 240 dives off California could make light (Martini and Haddock 2017, abstract read); living light arose 'dozens of times, one recent count more than 90' (Lau and Oakley 2021); 'about a hundred kinds' of glowing fungi; no flowering plant, bird or mammal makes light; few light-makers in fresh water."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.13",
+   "value": "Fireflies: Lloyd's penlight work and the females who copy other kinds' replies; larvae glow as a warning; synchronous displays in Maharashtra before the monsoon; visitor limits at some firefly-watching places; firefly decline causes (Lewis and others 2020)."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.20",
+   "value": "Stevani 2015: beetles, flies and ants on lamp models; Meghalaya glowing mushroom (Phytotaxa, 2020; local people used it as natural torches, confirmed by news reports); glowing fungi in the Western Ghats in the monsoon."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.25",
+   "value": "Sea sparkle places: beaches near Chennai, Udupi and Mumbai, and Kumbalangi near Kochi. The story no longer uses a local word for the glow."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.16",
+   "value": "Shimomura: 'hundreds of thousands' of jellyfish, GFP described 1962, jellyfish later scarce at the pier; Chalfie 1994 'six nerve cells'; Ghia Euskirchen first made bacteria glow; Chalfie and Tsien paid for Prasher's journey; what the two winners said about Prasher (now phrased loosely)."
+  }
+ ]
+}

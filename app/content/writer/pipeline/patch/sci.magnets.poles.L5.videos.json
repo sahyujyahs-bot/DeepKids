@@ -1,0 +1,27 @@
+{
+ "unit": "sci.magnets.poles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "EpicScience - Magnetic Fields with Iron Filings",
+    "channel": "EpicScience",
+    "mins": 5,
+    "youtube": "2oUTI2pPuzY",
+    "why": "Iron filings gather into curved lines around a magnet, showing the shape of its field."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Magnetic Fields – Observing Magnetic Force",
+    "channel": "Next Generation Science",
+    "mins": 3,
+    "youtube": "bXrV1w6W5_k",
+    "why": "Magnets act on each other across a gap, with paper or water between them."
+   }
+  }
+ ]
+}

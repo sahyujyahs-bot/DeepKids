@@ -1,0 +1,17 @@
+{
+ "unit": "sci.order-chaos.chance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Dice are small parts that a child under 5 can swallow. Keep them out of reach of younger children, and store them in a box afterwards."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Coins and bottle caps are small parts that a child under 5 can swallow. Keep both out of reach of younger children, and tidy them away after the activity."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

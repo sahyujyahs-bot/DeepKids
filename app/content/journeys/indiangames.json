@@ -1,0 +1,3564 @@
+{
+ "id": "indiangames",
+ "name": "Kabaddi, kho-kho and street games",
+ "for": [
+  "Sports & Movement"
+ ],
+ "match": [
+  "kabaddi",
+  "kho-kho",
+  "kho kho",
+  "hockey",
+  "gilli danda",
+  "lagori",
+  "seven stones",
+  "pittu",
+  "kokko",
+  "street games",
+  "playground"
+ ],
+ "about": "Twelve sittings that take a child who loves kabaddi, kho-kho or the games of the lane through everything inside them: breath and the raid, sprinting and turning, balance and grip, momentum, levers and the flight of a gilli, the geometry of the grounds, counting and chance, the working and mending body, and the history and people of these games and of hockey in India. Each sitting has something real to try and measure with things found at home, no child is asked to tackle anyone, and the pages add up to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "raid",
+   "n": 1,
+   "title": "One breath: the raid",
+   "minutes": 25,
+   "question": "Why does a kabaddi raider keep saying 'kabaddi, kabaddi' the whole time?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch one raid, on a ground near you or on a screen. One player walks across the middle line alone. Seven players wait for her. And all the time she is over there, she keeps saying one word under her breath: kabaddi, kabaddi, kabaddi. Listen for it. Today you find out what that word is doing.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 12H120V68H10Z"
+       ],
+       [
+        "thin",
+        "M65 12L65 68"
+       ],
+       [
+        "fold",
+        "M36 12L36 68"
+       ],
+       [
+        "fold",
+        "M94 12L94 68"
+       ],
+       [
+        "dark",
+        "M19.8 20A2.2 2.2 0 1 0 24.2 20A2.2 2.2 0 1 0 19.8 20Z"
+       ],
+       [
+        "dark",
+        "M17.8 32A2.2 2.2 0 1 0 22.2 32A2.2 2.2 0 1 0 17.8 32Z"
+       ],
+       [
+        "dark",
+        "M21.8 44A2.2 2.2 0 1 0 26.2 44A2.2 2.2 0 1 0 21.8 44Z"
+       ],
+       [
+        "dark",
+        "M17.8 56A2.2 2.2 0 1 0 22.2 56A2.2 2.2 0 1 0 17.8 56Z"
+       ],
+       [
+        "dark",
+        "M27.8 26A2.2 2.2 0 1 0 32.2 26A2.2 2.2 0 1 0 27.8 26Z"
+       ],
+       [
+        "dark",
+        "M27.8 50A2.2 2.2 0 1 0 32.2 50A2.2 2.2 0 1 0 27.8 50Z"
+       ],
+       [
+        "dark",
+        "M25.8 38A2.2 2.2 0 1 0 30.2 38A2.2 2.2 0 1 0 25.8 38Z"
+       ],
+       [
+        "red",
+        "M49.4 40A2.6 2.6 0 1 0 54.6 40A2.6 2.6 0 1 0 49.4 40Z"
+       ],
+       [
+        "cut",
+        "M62 40L56 40M58.6 41.4L56 40L58.6 38.6"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        8,
+        "midline"
+       ],
+       [
+        36,
+        76,
+        "baulk line"
+       ],
+       [
+        24,
+        8,
+        "seven defenders"
+       ],
+       [
+        52,
+        50,
+        "raider"
+       ],
+       [
+        98,
+        40,
+        "raider's own half"
+       ]
+      ],
+      "caption": "A kabaddi court seen from above. One raider has crossed the midline alone and faces seven defenders."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How long is your one breath?",
+     "need": "Nothing but yourself. A helper who can count, or a clock that shows seconds, is useful.",
+     "steps": [
+      {
+       "t": "Sit down and breathe quietly for a little while, the way you do when you are not thinking about breathing."
+      },
+      {
+       "t": "Take one easy breath in. Now say 'kabaddi, kabaddi, kabaddi' aloud at a steady pace, clearly enough for your helper to hear each word. Your helper counts the words."
+      },
+      {
+       "t": "Stop the moment you want to breathe in. Do not push past that. Write down the number of words, and the seconds if you have a clock."
+      },
+      {
+       "t": "Rest until your breathing is quiet again. Do it two more times and keep the middle result of the three."
+      },
+      {
+       "t": "Now stand up and march fast on the spot while you chant. Count the words again. Is the number bigger or smaller than when you sat?"
+      }
+     ],
+     "record": [
+      {
+       "k": "cantSit",
+       "label": "Words on one breath, sitting",
+       "unit": "words"
+      },
+      {
+       "k": "cantSecs",
+       "label": "Seconds that breath lasted, sitting",
+       "unit": "s"
+      },
+      {
+       "k": "cantMove",
+       "label": "Words on one breath, marching",
+       "unit": "words"
+      }
+     ],
+     "safety": "Stop as soon as you want air. This is not a contest in holding your breath: nobody should go dizzy or red in the face. Sit for the first part."
+    },
+    {
+     "type": "predict",
+     "q": "The rules say a raider must keep chanting 'kabaddi' aloud for the whole raid. What is the chant for?",
+     "options": [
+      "To frighten the defenders",
+      "To let everyone hear that the raider is not taking a new breath",
+      "To count how many points the raider has"
+     ],
+     "answer": 1,
+     "why": "Ordinary speech rides on air going out of your lungs. Try to say 'kabaddi' while you breathe in: a sound may come, but a strange, gasping one, and everyone can hear the difference. So as long as the chant goes on clearly, the raider is still on the same breath. If you guessed that it frightens the defenders, you were not far wrong about how it feels to stand in front of a good raider, but that is not why the rule exists."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Seconds since the raider crossed the midline",
+      "min": 0,
+      "max": 30,
+      "start": 0,
+      "unit": "s",
+      "show": [
+       {
+        "at": [
+         0,
+         4
+        ],
+        "say": "The raider crosses, chanting. The lungs are full. Before anything else she must get past the baulk line, the first line across the defenders' half, or touch a defender. If she does neither before turning back, she is out."
+       },
+       {
+        "at": [
+         5,
+         12
+        ],
+        "say": "The breath is still strong. She feints, stretches out a toe or a hand, and looks for one touch. Each defender she touches, and gets home from, is a point."
+       },
+       {
+        "at": [
+         13,
+         22
+        ],
+        "say": "About now many people would want a new breath, more so because the body is working hard and using oxygen fast. The chant gets quieter. Defenders listen for it to break."
+       },
+       {
+        "at": [
+         23,
+         30
+        ],
+        "say": "In today's rules a raid may last 30 seconds at the most. She must be back across the midline before the time and the breath run out. If the defenders hold her on their side until then, she is out."
+       }
+      ]
+     },
+     "do": "Slide slowly from 0 to 30 and read each stage. Then look at your own number: how many seconds did your one breath last when you were marching?",
+     "see": "A raid is a race between three things: the raider's breath, the clock, and seven people waiting for one mistake. Your own breath lasted {cantSecs} seconds sitting still. A raider has to make hers last while dodging and pulling."
+    },
+    {
+     "type": "know",
+     "title": "The cant",
+     "unit": "sci.body.how-we-breathe",
+     "text": "The chant has a name: the cant. The rule is simple. The raider must start the cant before crossing the midline and keep it going, clearly and without a break, until she is back in her own half. If she stops, or takes a breath in, she has 'lost the cant' and is out.\n\nHow does a word prove a breath? Your voice is made in your throat, in a small box called the larynx. Two folds of tissue stretch across it. When air from your lungs pushes out between them, they flutter, and that flutter is your voice. Put two fingers on the front of your throat and hum: you can feel it. Clear speech needs air flowing out. So a steady chant is a sign, heard by everyone on the ground, that air is only going out.\n\nA raid in one breath: cross over, touch as many defenders as you can, and get home. Every defender touched is out and gives a point. The defenders try to hold the raider on their side until the breath or the time is gone.\n\nYou found that you could say fewer words when marching than sitting. A moving body uses oxygen faster and makes carbon dioxide faster. It is mostly the rising carbon dioxide in your blood, not the falling oxygen, that makes you feel you must breathe. Session 6 comes back to this with a balloon."
+    },
+    {
+     "type": "math",
+     "title": "Words each second",
+     "text": "To find how fast something happens, divide how many by how long.",
+     "worked": [
+      {
+       "t": "Yazhini said 'kabaddi' 36 times on one breath that lasted 12 seconds.",
+       "eq": "36 ÷ 12 = 3 words each second"
+      },
+      {
+       "t": "At that pace, how many words would fill a 30-second raid?",
+       "eq": "3 × 30 = 90 words"
+      },
+      {
+       "t": "Marching, she managed 21 words. How many fewer is that?",
+       "eq": "36 − 21 = 15 fewer"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You said {cantSit} words in {cantSecs} seconds. How many words each second is that?",
+       "a": "Divide your words by your seconds. Most people say between 2 and 4 clear words each second.",
+       "hint": "Words ÷ seconds."
+      },
+      {
+       "q": "Sitting you said {cantSit} words and marching {cantMove}. What is the difference?",
+       "a": "Take the smaller number from the bigger. For nearly everyone the marching number is smaller.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "A raider chants 2 words each second for 30 seconds. How many words?",
+       "a": "2 × 30 = 60 words.",
+       "hint": "Two lots of 30."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "One game, many names",
+     "when": "Names in use today",
+     "text": "'Kabaddi' is the name the whole country now uses, but the game has gone by many names. In Tamil Nadu the old name is sadugudu. In Andhra Pradesh and Telangana it is chedugudu. In Maharashtra and Gujarat, hu-tu-tu. In Bengal, on both sides of the border, ha-du-du. In Sri Lanka, gudu. In the Maldives, bhavatik. Forms of the game are played in Iran too, where one name for it is zo.\n\nIn many places the raider chanted the local name of the game, so the word you would have heard on the ground changed from region to region. The rule underneath stayed the same: one breath, and a sound to prove it.\n\nNobody can say for certain where the word 'kabaddi' comes from. You will meet several explanations if you look, and none of them is proved."
+    },
+    {
+     "type": "open",
+     "q": "Now that a clock limits every raid to 30 seconds, does the chant still matter?",
+     "views": [
+      {
+       "who": "The rule books of the kabaddi federations, at the time of writing",
+       "view": "Yes. The cant is still a rule. A raider who stops chanting, or breathes in, has lost the cant and is out."
+      },
+      {
+       "who": "The Pro Kabaddi League, which has shown a 30-second raid clock on screen since it began in 2014",
+       "view": "A clock is something every viewer can see. It makes a raid easy to follow and stops anyone wasting time."
+      },
+      {
+       "who": "Many people who watch and write about the game",
+       "view": "In a loud hall the chant can hardly be heard, and the clock has become the real limit. Some are sad about this: the breath was what made kabaddi different from every other game of tag."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Page 1 of your games book. Write the name your family or your region uses for kabaddi. Write your three numbers: words sitting, seconds, words marching. Then finish this sentence in your own words: 'The raider chants because…'"
+    }
+   ]
+  },
+  {
+   "id": "sprint",
+   "n": 2,
+   "title": "The first three steps",
+   "minutes": 30,
+   "question": "In kho-kho nobody runs far. So what makes a good chaser fast?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a kho-kho chase or a kabaddi raid and count the steps in each burst of running. It is rarely more than five or six. Then comes a stop, a turn, or a dive. These are games of starting, not of long running. Watch one player's first three steps: how low the body is, and how hard the feet push back.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M10 50L120 50"
+       ],
+       [
+        "dark",
+        "M10 44L10 56"
+       ],
+       [
+        "dark",
+        "M65 46L65 54"
+       ],
+       [
+        "dark",
+        "M120 44L120 56"
+       ],
+       [
+        "cut",
+        "M14 38L60 38M57.4 36.6L60 38L57.4 39.4"
+       ],
+       [
+        "red",
+        "M70 38L116 38M113.4 36.6L116 38L113.4 39.4"
+       ],
+       [
+        "thin",
+        "M3.7 34L9.6 28.3L12.3 34M9.6 28.3L11.2 23.9M7.7 26.8L11.2 23.9L14.7 26.8"
+       ],
+       [
+        "dark",
+        "M10.6 22.1A1.4 1.4 0 1 0 13.4 22.1A1.4 1.4 0 1 0 10.6 22.1Z"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        64,
+        "start"
+       ],
+       [
+        65,
+        64,
+        "halfway"
+       ],
+       [
+        120,
+        64,
+        "finish"
+       ],
+       [
+        37,
+        30,
+        "first half"
+       ],
+       [
+        93,
+        30,
+        "second half"
+       ]
+      ],
+      "caption": "A straight dash marked at the start, halfway and the finish. The first half and the second half are the same length."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Time your dash",
+     "need": "Two slippers or chalk for markers, a flat open place with no traffic, a helper with a phone stopwatch (or who can count 'one-and-two-and'), and a measuring tape if you have one.",
+     "steps": [
+      {
+       "t": "Put one marker down for the start. Take 10 of your biggest steps and put the second marker down for the finish. If you have a tape, measure the distance in metres. If not, measure one big step with a ruler and multiply by 10."
+      },
+      {
+       "t": "Stand still at the start. On 'go', run to the finish as fast as you can. Your helper starts the stopwatch on 'go' and stops it as you pass the finish marker."
+      },
+      {
+       "t": "Rest, then run twice more. Keep the middle time of the three."
+      },
+      {
+       "t": "Now put a third marker exactly halfway. Run three more times. This time your helper stops the watch as you pass the halfway marker. Keep the middle time."
+      }
+     ],
+     "record": [
+      {
+       "k": "dashDist",
+       "label": "Length of your dash",
+       "unit": "m"
+      },
+      {
+       "k": "dashTime",
+       "label": "Time for the whole dash",
+       "unit": "s"
+      },
+      {
+       "k": "halfTime",
+       "label": "Time for the first half only",
+       "unit": "s"
+      }
+     ],
+     "safety": "A flat place away from vehicles, with room to slow down after the finish. Tie your laces or run barefoot on clean ground."
+    },
+    {
+     "type": "predict",
+     "q": "The first half of your dash and the second half are the same length. Which takes longer?",
+     "options": [
+      "The first half",
+      "The second half",
+      "They take the same time"
+     ],
+     "answer": 0,
+     "why": "The first half takes longer, because you begin from standing still and have to build your speed. By the second half you are already moving fast. Check your own numbers: take your first-half time away from your whole time to get the second-half time. If you guessed the second half because you would be tired, that would be true of a long run, but ten steps is too short for tiredness to count."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Time to run 10 metres from a standing start",
+      "min": 1,
+      "max": 6,
+      "start": 3,
+      "unit": "s",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "10 ÷ 1 = 10 metres each second, which is 36 kilometres an hour. The fastest sprinters in the world reach about this speed in the middle of a 100-metre race, but nobody does it from a standing start."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "10 ÷ 2 = 5 metres each second, or 18 kilometres an hour. A very quick start for a grown-up player."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "10 ÷ 3 = about 3.3 metres each second, or 12 kilometres an hour. A good dash for a child."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "10 ÷ 4 = 2.5 metres each second, or 9 kilometres an hour. A steady run."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "10 ÷ 5 = 2 metres each second, or 7.2 kilometres an hour. A jog."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "10 ÷ 6 = about 1.7 metres each second, or 6 kilometres an hour. A brisk walk."
+       }
+      ]
+     },
+     "do": "Slide to the time nearest your own. If your dash was not 10 metres long, work out your own speed in the maths below.",
+     "see": "Halving the time doubles the speed. The same 10 metres can be a walk or a sprint: speed is distance shared out over time."
+    },
+    {
+     "type": "know",
+     "title": "Speed, and speeding up",
+     "unit": "sci.motion.speed",
+     "text": "Speed tells you how much distance is covered in each bit of time. Divide the distance by the time and you have the average speed for that stretch.\n\nBut your speed was not the same all the way. At 'go' it was nothing. A moment later you were moving. Changing speed is called acceleration, and it is the hard part. To speed up, you push the ground backwards with your foot, and the ground pushes you forwards just as hard. No push, no change of speed. That is why a sprinter's start looks so different from the middle of the race: the body leans far forward and the legs drive back.\n\nNow look at a kho-kho sitter. She squats on the balls of her feet with her hands on the ground, facing the side she will run to. It is the crouch of a sprinter at the start of a race. When the 'kho' comes she is already in the best shape for acceleration.\n\nIn a 100-metre race the best runners need more than half the race to reach their top speed. A kho-kho chase and a kabaddi raid are over long before that. So these games are won by acceleration, by who can change speed and direction quickest, much more than by top speed."
+    },
+    {
+     "type": "math",
+     "title": "Your speed, two ways",
+     "text": "Speed = distance ÷ time. Metres each second can be turned into kilometres an hour by multiplying by 3.6, because an hour has 3,600 seconds and a kilometre has 1,000 metres.",
+     "worked": [
+      {
+       "t": "Kavya's dash was 10 metres and took 2.5 seconds.",
+       "eq": "10 ÷ 2.5 = 4 metres each second"
+      },
+      {
+       "t": "In kilometres an hour.",
+       "eq": "4 × 3.6 = 14.4 km/h"
+      },
+      {
+       "t": "Her first 5 metres took 1.5 seconds.",
+       "eq": "5 ÷ 1.5 = about 3.3 metres each second"
+      },
+      {
+       "t": "So her second 5 metres took 2.5 − 1.5 = 1 second.",
+       "eq": "5 ÷ 1 = 5 metres each second"
+      },
+      {
+       "t": "She was half as fast again in the second half as in the first. That gain is her acceleration at work."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your dash was {dashDist} metres in {dashTime} seconds. What was your average speed?",
+       "a": "Divide your metres by your seconds. Most children get between 2 and 5 metres each second.",
+       "hint": "Distance ÷ time."
+      },
+      {
+       "q": "Your first half took {halfTime} seconds. How long did the second half take?",
+       "a": "Take the first-half time from the whole time. The answer should be smaller than the first-half time.",
+       "hint": "Whole time − first-half time."
+      },
+      {
+       "q": "A chaser covers 6 metres in 1.5 seconds. What is her speed in metres each second, and in kilometres an hour?",
+       "a": "6 ÷ 1.5 = 4 metres each second; 4 × 3.6 = 14.4 km/h.",
+       "hint": "Divide, then multiply by 3.6."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "P. T. Usha",
+     "when": "Born 1964; the race was in August 1984",
+     "where": "Payyoli, Kerala; Los Angeles, USA",
+     "text": "Pilavullakandi Thekkeparambil Usha grew up in Payyoli on the coast of Kerala and became one of the fastest women Asia had seen. In the final of the 400 metres hurdles at the 1984 Olympic Games she finished fourth. The gap between her and the bronze medal was one hundredth of a second.\n\nNo human with a stopwatch can measure a hundredth of a second. Just noticing something and pressing a button takes a person about two tenths of a second, twenty times longer. Races like hers are decided by a camera at the finish line that records a thin slice of the line many times each second. So be honest about your own dash: your helper's thumb makes your time uncertain by a tenth or two. That is why you ran three times and kept the middle one.",
+     "credit": "Her coach, O. M. Nambiar, spotted her as a schoolgirl and trained her for years. The people who build and run timing cameras are almost never named, though races are decided by their work."
+    },
+    {
+     "type": "open",
+     "q": "Is there a top speed that no human will ever beat?",
+     "views": [
+      {
+       "who": "Mark Denny, a biologist at Stanford University, who studied the records of running humans, horses and dogs (2008)",
+       "view": "Records are levelling off. From the way they have flattened he estimated a limit for the men's 100 metres not far below the present record."
+      },
+      {
+       "who": "Peter Weyand and his group at Southern Methodist University (2010)",
+       "view": "The limit is not how hard a leg can push. It is how quickly muscle fibres can build that push in the very short time the foot is on the ground. In principle, they argued, humans could run a good deal faster than anyone has."
+      },
+      {
+       "who": "Coaches and historians of sport",
+       "view": "Records also depend on tracks, shoes, food, money and who is allowed to compete. Many people who might have been the fastest never got the chance to find out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Draw your dash as a line with the start, halfway and finish marked. Write your whole time, your first-half time and your second-half time on it. Work out your speed in metres each second and write it large. Which half was faster, and why?"
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "n": 3,
+   "title": "Lean, drop and grip",
+   "minutes": 35,
+   "question": "Why do players bend low and lean over when they turn, and why don't their feet slide?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a kabaddi defender waiting: knees bent, feet wide apart, body low. Look at a kho-kho chaser going round the pole: she leans so far inwards that she seems about to fall, and she does not fall. Nobody plays these games standing straight up. Today you find out why, starting with a wall.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 62L124 62"
+       ],
+       [
+        "thin",
+        "M24.4 62L30 44L35.6 62M30 44L30 30M21.2 37.2L30 30L38.8 37.2"
+       ],
+       [
+        "dark",
+        "M26.4 24.4A3.6 3.6 0 1 0 33.6 24.4A3.6 3.6 0 1 0 26.4 24.4Z"
+       ],
+       [
+        "thin",
+        "M78 62L92 50.3L106 62M92 50.3L92 41.2M83.2 48.4L92 41.2L100.8 48.4"
+       ],
+       [
+        "dark",
+        "M88.4 37.3A3.6 3.6 0 1 0 95.6 37.3A3.6 3.6 0 1 0 88.4 37.3Z"
+       ],
+       [
+        "red",
+        "M28.2 40A1.8 1.8 0 1 0 31.8 40A1.8 1.8 0 1 0 28.2 40Z"
+       ],
+       [
+        "red",
+        "M90.2 49A1.8 1.8 0 1 0 93.8 49A1.8 1.8 0 1 0 90.2 49Z"
+       ],
+       [
+        "fold",
+        "M30 40L30 62"
+       ],
+       [
+        "fold",
+        "M92 49L92 62"
+       ],
+       [
+        "cut",
+        "M24.4 66L35.6 66"
+       ],
+       [
+        "cut",
+        "M78 66L106 66"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        10,
+        "standing tall"
+       ],
+       [
+        92,
+        22,
+        "low and wide"
+       ],
+       [
+        30,
+        74,
+        "narrow base"
+       ],
+       [
+        92,
+        74,
+        "wide base"
+       ],
+       [
+        62,
+        44,
+        "centre of gravity"
+       ]
+      ],
+      "caption": "Two people. One stands tall with feet together: her centre of gravity is high and her base is narrow. The other is bent low with feet wide apart: her centre of gravity is low and her base is wide."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find your centre, then lose it",
+     "need": "A wall, a coin, four slippers, a helper to count seconds, a smooth floor and a pair of socks.",
+     "steps": [
+      {
+       "t": "Stand sideways with your right shoulder and the side of your right foot touching the wall. Now try to lift your left foot off the floor and hold it up.",
+       "pic": {
+        "k": "draw",
+        "w": 100,
+        "h": 76,
+        "items": [
+         [
+          "soft",
+          "M22 8H30V62H22Z"
+         ],
+         [
+          "thin",
+          "M6 62L124 62"
+         ],
+         [
+          "thin",
+          "M33 62L37 44L43 62M37 44L36 30M31 38L36 30L45 37"
+         ],
+         [
+          "dark",
+          "M32.4 25A3.6 3.6 0 1 0 39.6 25A3.6 3.6 0 1 0 32.4 25Z"
+         ],
+         [
+          "cut",
+          "M43 60L52 52M49.1 52.7L52 52L51 54.8"
+         ]
+        ],
+        "text": [
+         [
+          26,
+          5,
+          "wall"
+         ],
+         [
+          66,
+          50,
+          "lift this foot"
+         ],
+         [
+          36,
+          72,
+          "shoulder and foot touch the wall"
+         ]
+        ],
+        "caption": "A child stands sideways with one shoulder and one foot touching a wall, and tries to lift the other foot."
+       }
+      },
+      {
+       "t": "Stand with your heels and your back against the wall. Put a coin on the floor in front of your toes. Without bending your knees and without moving your feet, bend slowly and try to pick it up."
+      },
+      {
+       "t": "Outdoors, or in a long room, set four slippers in a line, two big steps apart. Weave through them and back while standing as tall and stiff as you can, legs nearly straight. Your helper counts the seconds."
+      },
+      {
+       "t": "Weave again, this time with knees bent and body low, leaning into each turn. Count the seconds."
+      },
+      {
+       "t": "Last, the grip test, at walking pace only. On a smooth floor, weave through the slippers in socks. Then do it barefoot. Which feels surer?"
+      }
+     ],
+     "record": [
+      {
+       "k": "zigTall",
+       "label": "Weave standing tall",
+       "unit": "s"
+      },
+      {
+       "k": "zigLow",
+       "label": "Weave low and leaning",
+       "unit": "s"
+      },
+      {
+       "k": "gripBest",
+       "label": "Better grip on a smooth floor (socks or bare)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do the socks test slowly and away from furniture corners and steps. Bend for the coin slowly, with a grown-up beside you, so that you can step forward when you begin to tip."
+    },
+    {
+     "type": "predict",
+     "q": "With your shoulder and foot against the wall, you could not hold your other foot up. Why not?",
+     "options": [
+      "Your leg is too heavy",
+      "To stand on one foot you must shift your body over that foot, and the wall is in the way",
+      "The wall pushes you over"
+     ],
+     "answer": 1,
+     "why": "Stand in the open and lift one foot: you will feel your whole body slide sideways first, until it is above the foot you are standing on. Against the wall there is no room to slide, so your weight stays above the empty space where the lifted foot was, and you tip. Your leg's weight is not the problem: the same leg lifts easily a step away from the wall."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How fast she runs round the pole",
+      "min": 2,
+      "max": 6,
+      "start": 4,
+      "unit": "m/s",
+      "items": [
+       [
+        "thin",
+        "M4 70H116",
+        "M4 70H116"
+       ],
+       [
+        "dark",
+        "M12 30H16V70H12Z",
+        "M12 30H16V70H12Z"
+       ],
+       [
+        "fill",
+        "M57 70L63 70L58.1 30.4L51.1 30.4Z",
+        "M57 70L63 70L32.5 44.7L25.5 44.7Z"
+       ],
+       [
+        "fill",
+        "M48.8 23.9C48.8 21.2 51 18.9 53.8 18.9C56.5 18.9 58.8 21.2 58.8 23.9C58.8 26.7 56.5 28.9 53.8 28.9C51 28.9 48.8 26.7 48.8 23.9Z",
+        "M19 40.5C19 37.8 21.3 35.5 24 35.5C26.8 35.5 29 37.8 29 40.5C29 43.3 26.8 45.5 24 45.5C21.3 45.5 19 43.3 19 40.5Z"
+       ],
+       [
+        "cut",
+        "M60 68V54M56.5 58L60 54L63.5 58",
+        "M60 68V54M56.5 58L60 54L63.5 58"
+       ],
+       [
+        "cut",
+        "M57 66H54M58 62.5L54 66L58 69.5",
+        "M57 66H30.1M34.1 62.5L30.1 66L34.1 69.5"
+       ],
+       [
+        "red",
+        "M57.1 48.2V62.2M53.6 58.2L57.1 62.2L60.6 58.2",
+        "M43 56.1V70.1M39.5 66.1L43 70.1L46.5 66.1"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        24,
+        "pole"
+       ],
+       [
+        94,
+        16,
+        "red: Earth pulls"
+       ],
+       [
+        94,
+        25,
+        "black: ground pushes"
+       ]
+      ],
+      "caption": "A runner seen from behind, going round a pole that stands on the left. A line from her feet to her head leans in towards the pole. A red arrow shows Earth pulling down on the middle of her body. Black arrows at her feet show the ground pushing her up and sideways towards the pole. The faster she runs, the more she leans and the longer the sideways arrow.",
+      "show": [
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "A jog round the turn. She leans in about 8 degrees. The ground pushes her sideways with about 0.14 of her weight, so even a slippery floor might hold that."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "She leans in about 17 degrees. The sideways push from the ground is about 0.3 of her weight."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "She leans in about 29 degrees. The sideways push is now more than half her weight."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "She leans in about 40 degrees. The ground must push sideways with about 0.85 of her weight: that takes a floor with real grip."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "A fast chase: she leans in about 51 degrees. The sideways push is more than her whole weight. Only a floor with very good grip can give that; on smooth tiles in socks her feet would slide out."
+       }
+      ]
+     },
+     "do": "Slide her speed up and down and watch how far she leans in. Look at the arrows: the red one is Earth's pull, the black ones are the ground's push, up and sideways. Then stand up and walk a tight circle round a chair, first slowly, then faster. Feel which way your body wants to lean.",
+     "see": "The faster she goes round the same turn, the further she leans in, and the harder the ground must push sideways on her feet. Only that push, from the ground, can bend her path towards the pole. If she leaned less, Earth's pull would tip her outwards; if the ground gave too little grip, her feet would slide out. The picture is simple: it treats her as one leaning line on a turn 3 metres across, and works out the lean for that turn."
+    },
+    {
+     "type": "know",
+     "title": "Your centre of gravity",
+     "unit": "sci.body.keeping-balance",
+     "text": "Earth pulls on every part of you, but for balance you can think of all that pull as acting at one point, called your centre of gravity. When you stand straight it is inside your body, a little below your navel. It is not fixed: raise your arms and it moves up, bend over and it moves forward.\n\nThe rule of balance is short. You stay up as long as your centre of gravity is above your base, the patch of ground between and under your feet. Move it outside that patch and you tip. At the wall you could not bring it over one foot. Bending for the coin, your hips could not move back to make up for your head and arms moving forward, so it went out past your toes.\n\nNow the kabaddi stance makes sense. Feet wide apart make a big base. Bent knees bring the centre of gravity low. A push that would topple a tall, narrow player only rocks a low, wide one.\n\nTurning is different. To turn, you need the ground to push you towards the inside of the curve. That push acts at your feet, low down, and on its own it would tip your body outwards, the way a bus throws you sideways on a bend. So you lean inwards. The lean lets Earth's pull tip you one way while the turn tips you the other, and the two cancel. The faster or tighter the turn, the bigger the lean. A kho-kho chaser also grabs the pole with one hand, which gives her an extra pull towards the inside."
+    },
+    {
+     "type": "know",
+     "title": "Grip: bare feet, socks and shoes",
+     "unit": "sci.forces.friction",
+     "text": "The sideways push from the ground has a name: friction. It is the grip between two surfaces that are pressed together. Socks on a smooth floor have very little, which is why your sock weave felt unsure. Bare skin on the same floor has much more.\n\nFor most of their history kabaddi and kho-kho were played barefoot on soil. Skin on packed earth grips well, and soil gives a little under the foot. Today the big tournaments are played on mats, in shoes with soles made for grip. Many village and school grounds still play barefoot on earth.\n\nGrip changes with the surface. Dry dust on a hard floor works like tiny rollers. Water makes smooth tiles slippery. Studies of fingertips have found that skin grips best when it is very slightly damp, and worse when it is bone dry or wet. Players have long known something like this: watch a raider rub her palms or soles on the ground before a raid.\n\nFriction is not well explained by one simple rule. Scientists who study it are still working out what happens where two surfaces really touch."
+    },
+    {
+     "type": "math",
+     "title": "How much quicker?",
+     "text": "Two ways to compare two times: take one from the other to find the gap, or divide to find how many times as long.",
+     "worked": [
+      {
+       "t": "Sravani's weave took 9 seconds standing tall and 6 seconds low.",
+       "eq": "9 − 6 = 3 seconds quicker"
+      },
+      {
+       "t": "How many times as long was the tall weave?",
+       "eq": "9 ÷ 6 = 1½ times"
+      },
+      {
+       "t": "A full turn is 360 degrees. Going round a kho-kho pole and back the way you came is half a turn.",
+       "eq": "360 ÷ 2 = 180 degrees"
+      },
+      {
+       "t": "Each slipper in the weave turned her about a quarter turn one way, then the other.",
+       "eq": "360 ÷ 4 = 90 degrees"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your tall weave took {zigTall} seconds and your low weave {zigLow}. What is the gap?",
+       "a": "Take the smaller from the bigger. For most people the low weave is quicker, because a low body can lean and push sideways without tipping.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "A chaser runs to the pole, turns 180 degrees, runs to the other pole and turns 180 degrees again. How far has she turned altogether?",
+       "a": "180 + 180 = 360 degrees: one full turn. She is facing the way she started.",
+       "hint": "Two half turns."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sarika Kale",
+     "when": "Arjuna Award 2020; captain at the South Asian Games of 2016",
+     "where": "Osmanabad district (now Dharashiv), Maharashtra",
+     "text": "Sarika Kale began playing kho-kho as a schoolgirl in a small place in the dry Marathwada region of Maharashtra and went on to captain India's women's team, which won gold at the South Asian Games in 2016. She has said in interviews that for years her family could afford only one proper meal a day, and that she nearly gave up the game for lack of money.\n\nIn 2020 she received the Arjuna Award, one of India's national sports honours. Reports at the time said she was the first kho-kho player to receive it in 22 years. Kho-kho players are known for the pole dive: a low, flat dive past the pole to touch a runner who thinks she has got away. It is today's science in one move: the body dropped as low as it will go, and all of the speed kept.",
+     "credit": "Before her, the last kho-kho player given the award was Shobha Narayan in 1998. For decades kho-kho players, women above all, won medals for India with almost no pay and little notice."
+    },
+    {
+     "type": "open",
+     "q": "Are bare feet or shoes better for running and turning?",
+     "views": [
+      {
+       "who": "Daniel Lieberman and his group at Harvard University, who studied runners in Kenya and the United States (2010)",
+       "view": "People who grow up running barefoot often land on the front or middle of the foot, and their feet hit the ground with a smaller jolt than the heels of runners in cushioned shoes."
+      },
+      {
+       "who": "Many doctors and researchers who have reviewed the studies since",
+       "view": "A smaller jolt has not been shown to mean fewer injuries. Shoes protect against cuts, heat and hard surfaces. The evidence is not settled either way."
+      },
+      {
+       "who": "Players and coaches of kabaddi and kho-kho",
+       "view": "It depends on the ground. On soil, bare feet grip and feel the surface. On a mat, mat shoes grip better and protect the toes. A player who has learnt on one often finds the other strange at first."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw yourself twice: standing tall, and low with feet wide. Put a dot where you think your centre of gravity is in each, and shade your base on the ground. Write your two weave times. Then draw a chaser leaning round the pole, with an arrow at her feet showing which way the ground pushes her."
+    }
+   ]
+  },
+  {
+   "id": "kho",
+   "n": 4,
+   "title": "The chain and the kho",
+   "minutes": 35,
+   "question": "Why do the sitters in kho-kho face opposite ways, and how many ways can a team line up?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A kho-kho field has a narrow lane down the middle with a pole at each end. Eight players of the chasing side squat along the lane, and each one faces the opposite way from her neighbours. A ninth player is on her feet: the chaser. Three players of the other side are loose on the field, running for their lives. Look at the picture and find all of them.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 14H132V66H8Z"
+       ],
+       [
+        "thin",
+        "M20 40L120 40"
+       ],
+       [
+        "dark",
+        "M18 40A2 2 0 1 0 22 40A2 2 0 1 0 18 40Z"
+       ],
+       [
+        "dark",
+        "M118 40A2 2 0 1 0 122 40A2 2 0 1 0 118 40Z"
+       ],
+       [
+        "fold",
+        "M20 14L20 66"
+       ],
+       [
+        "fold",
+        "M120 14L120 66"
+       ],
+       [
+        "soft",
+        "M25.5 37.5H30.5V42.5H25.5Z"
+       ],
+       [
+        "cut",
+        "M28 36L28 28M26.6 30.6L28 28L29.4 30.6"
+       ],
+       [
+        "soft",
+        "M37.5 37.5H42.5V42.5H37.5Z"
+       ],
+       [
+        "cut",
+        "M40 44L40 52M41.4 49.4L40 52L38.6 49.4"
+       ],
+       [
+        "soft",
+        "M49.5 37.5H54.5V42.5H49.5Z"
+       ],
+       [
+        "cut",
+        "M52 36L52 28M50.6 30.6L52 28L53.4 30.6"
+       ],
+       [
+        "soft",
+        "M61.5 37.5H66.5V42.5H61.5Z"
+       ],
+       [
+        "cut",
+        "M64 44L64 52M65.4 49.4L64 52L62.6 49.4"
+       ],
+       [
+        "soft",
+        "M73.5 37.5H78.5V42.5H73.5Z"
+       ],
+       [
+        "cut",
+        "M76 36L76 28M74.6 30.6L76 28L77.4 30.6"
+       ],
+       [
+        "soft",
+        "M85.5 37.5H90.5V42.5H85.5Z"
+       ],
+       [
+        "cut",
+        "M88 44L88 52M89.4 49.4L88 52L86.6 49.4"
+       ],
+       [
+        "soft",
+        "M97.5 37.5H102.5V42.5H97.5Z"
+       ],
+       [
+        "cut",
+        "M100 36L100 28M98.6 30.6L100 28L101.4 30.6"
+       ],
+       [
+        "soft",
+        "M109.5 37.5H114.5V42.5H109.5Z"
+       ],
+       [
+        "cut",
+        "M112 44L112 52M113.4 49.4L112 52L110.6 49.4"
+       ],
+       [
+        "red",
+        "M47.6 24A2.4 2.4 0 1 0 52.4 24A2.4 2.4 0 1 0 47.6 24Z"
+       ],
+       [
+        "red",
+        "M54 24L64 24M61.4 22.6L64 24L61.4 25.4"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        10,
+        "pole"
+       ],
+       [
+        120,
+        10,
+        "pole"
+       ],
+       [
+        70,
+        74,
+        "eight sitters, facing opposite ways in turn"
+       ],
+       [
+        40,
+        20,
+        "chaser"
+       ],
+       [
+        14,
+        74,
+        "free zone"
+       ],
+       [
+        126,
+        74,
+        "free zone"
+       ]
+      ],
+      "caption": "A kho-kho field from above. A lane runs down the middle between two poles. Eight sitters squat along it; the arrows show that they face opposite sides in turn. The ninth player, the chaser, runs along one side."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Kho-kho on a table",
+     "need": "Nine coins, one button or bean, a strip of paper or a line drawn on a sheet, three small toys that are all different, and a friend if one is free.",
+     "steps": [
+      {
+       "t": "Draw a line across the sheet. Put eight coins along it: heads, tails, heads, tails. A coin showing heads 'faces' up the page. A coin showing tails faces down the page.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "thin",
+          "M8 30L112 30"
+         ],
+         [
+          "paper",
+          "M14 30A4 4 0 1 0 22 30A4 4 0 1 0 14 30Z"
+         ],
+         [
+          "soft",
+          "M26 30A4 4 0 1 0 34 30A4 4 0 1 0 26 30Z"
+         ],
+         [
+          "paper",
+          "M38 30A4 4 0 1 0 46 30A4 4 0 1 0 38 30Z"
+         ],
+         [
+          "soft",
+          "M50 30A4 4 0 1 0 58 30A4 4 0 1 0 50 30Z"
+         ],
+         [
+          "paper",
+          "M62 30A4 4 0 1 0 70 30A4 4 0 1 0 62 30Z"
+         ],
+         [
+          "soft",
+          "M74 30A4 4 0 1 0 82 30A4 4 0 1 0 74 30Z"
+         ],
+         [
+          "paper",
+          "M86 30A4 4 0 1 0 94 30A4 4 0 1 0 86 30Z"
+         ],
+         [
+          "soft",
+          "M98 30A4 4 0 1 0 106 30A4 4 0 1 0 98 30Z"
+         ],
+         [
+          "red",
+          "M14 14A4 4 0 1 0 22 14A4 4 0 1 0 14 14Z"
+         ],
+         [
+          "dark",
+          "M75 48A3 3 0 1 0 81 48A3 3 0 1 0 75 48Z"
+         ]
+        ],
+        "text": [
+         [
+          18,
+          6,
+          "chaser coin"
+         ],
+         [
+          78,
+          57,
+          "runner"
+         ],
+         [
+          60,
+          22,
+          "heads face up the page, tails face down"
+         ]
+        ],
+        "caption": "Eight coins in a row on a line, heads and tails in turn. A ninth coin, the chaser, sits above the line. A small dark button, the runner, sits below it."
+       }
+      },
+      {
+       "t": "The ninth coin is the chaser. Put it above the line at the left end. The button is the runner: put it below the line, anywhere."
+      },
+      {
+       "t": "The chaser's rules: slide along the line in one direction only, one coin-space at a time. No crossing the line. No turning back. At the end of the line the chaser may go round the end, like going round the pole."
+      },
+      {
+       "t": "To get across without going all the way round, give a kho: when the chaser is right behind a coin that faces the other way, tap it and say 'kho'. Move that coin off the line onto the side it faces. That coin is the new chaser and may set off left or right. The old chaser coin takes the empty place on the line."
+      },
+      {
+       "t": "Play it. One of you moves the runner one space each turn, on either side, and the other moves the chaser or gives a kho. Count how many khos it takes to touch the runner. Swap over."
+      },
+      {
+       "t": "Now the counting test. Stand your three toys in a row. Write the order down. Find every different order you can and write each one."
+      }
+     ],
+     "record": [
+      {
+       "k": "khoCount",
+       "label": "Khos needed to catch the runner (your best game)",
+       "unit": "khos"
+      },
+      {
+       "k": "orders3",
+       "label": "Different orders you found for three toys",
+       "unit": "orders"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Three different toys stand in a row. How many different orders are there altogether?",
+     "options": [
+      "3",
+      "6",
+      "9"
+     ],
+     "answer": 1,
+     "why": "Six. Any of the 3 toys can go first. For each of those, 2 are left to go second, and then the last place is filled by the 1 that remains: 3 × 2 × 1 = 6. Check your list against this. If you found fewer, one is hiding; if you found more, one is written twice. Nine is a good guess, since 3 × 3 = 9, but a toy cannot be in two places at once."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🧍",
+      "total": 24,
+      "pick": "Four friends, A, B, C and D, sit in a row. Cross off one figure for each different order you can write down: ABCD, ABDC, ACBD…"
+     },
+     "do": "Write the orders in a list and cross off a figure for each. Work in a pattern so that you miss none: first every order that starts with A, then every order that starts with B, and so on.",
+     "see": "There are 6 orders that start with A, 6 with B, 6 with C and 6 with D: 24 in all, so every figure gets crossed off. One more friend made four times as many orders.",
+     "wish": "A kho-kho chain seen from above that the child can play: eight sitters facing opposite ways in turn, a chaser who runs one way along one side, and a runner who dodges. Tapping a sitter the chaser is passing gives the kho: the sitter springs up on the side she faces and the old chaser drops into her place. The animation refuses a kho to a sitter the chaser has already passed and refuses any crossing of the lane."
+    },
+    {
+     "type": "know",
+     "title": "The rules that make the chase",
+     "unit": "math.patterns.repeating-patterns",
+     "text": "Kho-kho is tag with three rules that turn it into a puzzle.\n\nOne: the chaser may not cross the central lane. Two: once she has set off in a direction she may not turn back. She can change direction only in the free zones, the strips of ground round the two poles. The runners have no such rules: they can cross the lane between the sitters and double back as they like.\n\nSo a runner who slips across the lane is suddenly safe from the chaser, who would have to go all the way round a pole. Three: this is what the kho is for. The chaser comes up behind a sitter, touches her on the back and says 'kho' loudly. That sitter is now the chaser. She springs up and goes to the side she was facing, and the old chaser sits down in her place.\n\nNow you can see why the sitters face opposite ways in turn: heads, tails, heads, tails, a repeating pattern. Wherever the chaser is, the next sitter or the one after faces the far side. The chase can jump across the lane within a step or two, anywhere along the field.\n\nIn the standard game, each side has nine players on the field. The defending side sends its runners in three at a time. A turn of chasing lasts nine minutes, and the sides then swap. Each runner touched is a point.\n\nIn Tamil there is no separate letter for the breathy 'kh' sound, so the name is usually written and said ko-ko. The word itself is the sound of the call."
+    },
+    {
+     "type": "math",
+     "title": "Counting orders",
+     "text": "To count the orders of a row, multiply the number of choices for each place: all of them for the first place, one fewer for the second, and so on down to 1.",
+     "worked": [
+      {
+       "t": "Three toys.",
+       "eq": "3 × 2 × 1 = 6"
+      },
+      {
+       "t": "Four friends.",
+       "eq": "4 × 3 × 2 × 1 = 24"
+      },
+      {
+       "t": "Five friends. Each new person multiplies the count by the new size of the row.",
+       "eq": "24 × 5 = 120"
+      },
+      {
+       "t": "Eight sitters along the kho-kho lane.",
+       "eq": "8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40,320"
+      },
+      {
+       "t": "All nine players, counting who starts as chaser.",
+       "eq": "40,320 × 9 = 362,880"
+      },
+      {
+       "t": "A coach picking the order has more than three lakh line-ups to choose from. She does not try them all: she puts her quickest starters where the kho is most likely to come."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {orders3} orders for three toys. How many should there be?",
+       "a": "3 × 2 × 1 = 6.",
+       "hint": "Choices for first place × choices for second × choices for third."
+      },
+      {
+       "q": "Eight sitters face opposite ways in turn. How many face each side?",
+       "a": "8 ÷ 2 = 4 face each side.",
+       "hint": "Half and half."
+      },
+      {
+       "q": "Nine defenders come in three at a time. How many groups is that?",
+       "a": "9 ÷ 3 = 3 groups.",
+       "hint": "How many threes in nine?"
+      },
+      {
+       "q": "Six friends sit in a row. How many orders? Use the answer for five.",
+       "a": "120 × 6 = 720.",
+       "hint": "Multiply the count for five friends by 6."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Priyanka Ingle, Nasreen Shaikh and the Indian women's team; Pratik Waikar and the men's team",
+     "when": "13 to 19 January 2025",
+     "where": "Indira Gandhi Indoor Stadium, New Delhi",
+     "text": "The first Kho Kho World Cup was held in New Delhi in January 2025, with teams from 23 countries. India's women, captained by Priyanka Ingle of Maharashtra, won every match they played and beat Nepal 78 to 40 in the final. India's men, captained by Pratik Waikar, beat Nepal 54 to 36 in theirs.\n\nNasreen Shaikh was in the women's team. She grew up in Delhi in a family of eleven children; her father polished and sold metal vessels for a living. She began kho-kho at a government school, captained India to gold at the South Asian Games, and received the Arjuna Award for 2023. She retired from the game after the World Cup.",
+     "credit": "Nepal's women and men reached both finals. News reports said it was the first time a team from Nepal had played in a World Cup final in any sport. The players of earlier years, who kept kho-kho alive on school grounds with no league and no World Cup to play in, are mostly unnamed."
+    },
+    {
+     "type": "history",
+     "title": "Who wrote the rules down?",
+     "when": "1914 to 1960",
+     "text": "Chasing games are probably as old as children. Nobody knows when this one took its shape. You will often read that kho-kho goes back to the time of the Mahabharata, or that it was once played on chariots under the name rathera. These are claims. No written rules or pictures from those times have been found to check them against.\n\nWhat can be checked is recent. A sports club in Pune, the Deccan Gymkhana, worked the game into a set of rules: the first matches under them were played in 1914 and the rules were printed in 1924. The Kho Kho Federation of India was formed in 1955. The first national championship for men was held at Vijayawada in 1959, and the first for women at Kolhapur in 1960.\n\nWriting rules down lets teams from far apart play each other. It also makes one version 'the' game and pushes the other local versions aside. Both things happened here."
+    },
+    {
+     "type": "open",
+     "q": "The World Cup was played in a newer, faster form of kho-kho. Is that a good thing?",
+     "views": [
+      {
+       "who": "The Ultimate Kho Kho league (from 2022) and the organisers of the 2025 World Cup",
+       "view": "They use a 'fast format' with seven players a side on the field. One chaser, called the wazir, wears a different jersey and is freed from some of the usual limits on a chaser. The aim is a quicker game that new viewers can follow."
+      },
+      {
+       "who": "The national championships, and most schools",
+       "view": "They still play the standard nine-a-side game described today. For many players and coaches the limits on the chaser are the whole point: take them away and the puzzle becomes plain tag."
+      },
+      {
+       "who": "Players who have spoken about the league",
+       "view": "For the first time kho-kho can pay a wage. A game that changes and is watched may last longer than a game that stays the same and is forgotten."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw the kho-kho lane from above with its eight sitters, and show with small arrows which way each one faces. Mark a chaser and a runner, and draw the kho that would catch the runner soonest. Underneath, write all six orders of your three toys."
+    }
+   ]
+  },
+  {
+   "id": "push",
+   "n": 5,
+   "title": "Heavy, fast and hard to stop",
+   "minutes": 30,
+   "question": "Why is a heavy, fast raider so hard to stop, and how do defenders manage it?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "When a raider turns for home, the defenders do not stand in her way one by one. They grab low, at an ankle or a thigh, and they hold on together, often with their hands linked in a chain. Today's question is about stopping something that is moving. We will not use people to find out. We will use a toy car and a box, because a box does not get hurt.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M6 62L134 62"
+       ],
+       [
+        "soft",
+        "M10 44H32V62H10Z"
+       ],
+       [
+        "paper",
+        "M12 43L70 61L70 62L12 46Z"
+       ],
+       [
+        "dark",
+        "M18 38H28V42H18Z"
+       ],
+       [
+        "dark",
+        "M18.5 43A1.5 1.5 0 1 0 21.5 43A1.5 1.5 0 1 0 18.5 43Z"
+       ],
+       [
+        "dark",
+        "M24.5 44.6A1.5 1.5 0 1 0 27.5 44.6A1.5 1.5 0 1 0 24.5 44.6Z"
+       ],
+       [
+        "paper",
+        "M82 52H94V62H82Z"
+       ],
+       [
+        "cut",
+        "M96 57L118 57M115.4 55.6L118 57L115.4 58.4"
+       ],
+       [
+        "red",
+        "M30 44L44 48.5M41.9 46.3L44 48.5L41.1 49.1"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        70,
+        "book"
+       ],
+       [
+        22,
+        32,
+        "car"
+       ],
+       [
+        88,
+        48,
+        "box"
+       ],
+       [
+        108,
+        51,
+        "how far?"
+       ],
+       [
+        50,
+        44,
+        "ramp"
+       ]
+      ],
+      "caption": "A ramp made from a board resting on a book. A toy car starts at the top. An empty box waits on the floor a little way past the bottom. An arrow shows the box sliding after the car hits it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The car and the box",
+     "need": "A toy car or anything small with wheels, a stiff board or a hardback book cover for a ramp, two thick books, a small empty box (a matchbox or a soap box), five coins, sticky tape and a ruler.",
+     "steps": [
+      {
+       "t": "Rest one end of the board on one book to make a ramp. Put the empty box on the floor one hand-width past the bottom of the ramp. Mark where the box starts with a bit of tape."
+      },
+      {
+       "t": "Hold the car at the top of the ramp and let go. Do not push. The car rolls down and hits the box. Measure how far the box slid. Do it three times and keep the middle result."
+      },
+      {
+       "t": "Tape five coins on top of the car. Start it from the same place on the same ramp. Measure how far the box slides now. Three times, middle result."
+      },
+      {
+       "t": "Take the coins off. Put the second book under the first so the ramp is twice as high. Let the car go from the top. Measure the box again, three times."
+      }
+     ],
+     "record": [
+      {
+       "k": "pushLight",
+       "label": "Box slid, empty car, one book",
+       "unit": "cm"
+      },
+      {
+       "k": "pushHeavy",
+       "label": "Box slid, car with coins, one book",
+       "unit": "cm"
+      },
+      {
+       "k": "pushFast",
+       "label": "Box slid, empty car, two books",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Today's rule for people: no tackling, no pushing, no pulling each other down. Kabaddi holds are learnt on mats from a coach."
+    },
+    {
+     "type": "predict",
+     "q": "The car with coins and the empty car start from the same height. At the bottom of the ramp, which is moving faster?",
+     "options": [
+      "The heavy car, by a lot",
+      "They are moving at very nearly the same speed",
+      "The empty car, by a lot"
+     ],
+     "answer": 1,
+     "why": "Very nearly the same. Earth pulls harder on the heavier car, but the heavier car is also harder to get moving, and the two effects cancel. So your second test changed the mass and left the speed alone. That is what makes it a fair test: one thing changed at a time. Most people guess that the heavy car is faster. So did nearly everyone for two thousand years."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Mass of the cart, counted in empty-car weights, all at the same speed",
+      "min": 1,
+      "max": 6,
+      "start": 1,
+      "unit": "cars",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One car-weight at one speed. Call its amount of motion 1. A small push for a short time stops it."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Twice the mass at the same speed: twice the momentum. To stop it in the same time you must push twice as hard."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "Three or four times the momentum. Or keep your push gentle and push for three or four times as long. A long, steady hold does the same job as a short, hard shove."
+       },
+       {
+        "at": [
+         5,
+         6
+        ],
+        "say": "Five or six times the momentum. One hand cannot do it quickly. Several hands together can: each gives a share of the push. That is a kabaddi chain."
+       }
+      ]
+     },
+     "do": "Slide the mass up and read how the push needed to stop the cart changes.",
+     "see": "More mass at the same speed means more momentum, and more momentum takes a bigger push, or a longer one, or more hands, to stop."
+    },
+    {
+     "type": "know",
+     "title": "Momentum",
+     "unit": "sci.motion.momentum",
+     "text": "A moving thing has an amount of motion called momentum. You find it by multiplying two numbers: the thing's mass and its speed. A heavy thing moving slowly and a light thing moving fast can have exactly the same momentum.\n\nTo stop a moving thing you must take its momentum away, and the only way to do that is to push against it for some time. A hard push for a short time and a gentle push for a long time take away the same amount. Catch a ball with stiff hands and it stings: short time, big force. Draw your hands back as you catch and the sting goes: longer time, smaller force.\n\nNow look at kabaddi again. A light, quick raider has little momentum and is easy to stop once held, but hard to get hold of. A heavy raider is easier to reach and much harder to stop. Defenders answer with three things. They go low, at the legs, where a hold stops the feet from driving. They hold on for a long time and do not try to stop the raider at once. And they join up, so that the raider must drag the mass of three or four people to the midline.\n\nMomentum is never lost. When your car hit the box, some of the car's momentum went into the box, and then into the floor and the Earth through friction. Earth is so massive that its share makes no change anyone could measure, but the sums say that it is there.\n\nYour third test hides a second idea. Doubling the height of the ramp did not double the car's speed: it raised it by less than half. Yet the box probably slid about twice as far. How far a moving thing can shove something before it stops depends on its speed multiplied by itself. That quantity is called energy of motion, and a woman in France argued for it nearly three hundred years ago."
+    },
+    {
+     "type": "math",
+     "title": "Mass times speed",
+     "text": "Momentum = mass × speed. Here mass is in kilograms and speed in metres each second.",
+     "worked": [
+      {
+       "t": "A raider of 30 kilograms running at 4 metres each second.",
+       "eq": "30 × 4 = 120"
+      },
+      {
+       "t": "A raider of 60 kilograms walking at 2 metres each second.",
+       "eq": "60 × 2 = 120"
+      },
+      {
+       "t": "The same momentum. They need the same push, for the same time, to stop."
+      },
+      {
+       "t": "The 60-kilogram raider now runs at 4 metres each second.",
+       "eq": "60 × 4 = 240"
+      },
+      {
+       "t": "Three defenders hold on. Shared equally, each takes a third.",
+       "eq": "240 ÷ 3 = 80 each"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your box slid {pushLight} cm with the empty car and {pushHeavy} cm with the coins on. How much farther did the heavy car push it?",
+       "a": "Take the smaller from the bigger. The heavy car should have pushed the box farther, because it had more momentum at the same speed.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "A 40-kilogram raider runs at 3 metres each second. What is her momentum?",
+       "a": "40 × 3 = 120.",
+       "hint": "Mass × speed."
+      },
+      {
+       "q": "A 20-kilogram child wants the same momentum as that raider. How fast must the child run?",
+       "a": "120 ÷ 20 = 6 metres each second, twice as fast, because the child has half the mass.",
+       "hint": "What times 20 makes 120?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Émilie du Châtelet, building on Willem 's Gravesande",
+     "when": "She lived 1706 to 1749; her book came out in 1740",
+     "where": "Cirey, France; Leiden, the Netherlands",
+     "text": "In the early 1700s scholars quarrelled about how to measure the 'force' of a moving body. Followers of Newton and Descartes said: mass times speed. Followers of Leibniz said: mass times speed times speed. In Leiden, Willem 's Gravesande dropped brass balls into soft clay. A ball that hit twice as fast did not sink twice as deep. It sank four times as deep.\n\nÉmilie du Châtelet, a mathematician who had learnt from private tutors, at a time when French universities did not admit women, saw what this meant and set it out in her book Institutions de Physique: the power of a moving body to do damage or work grows with the square of its speed. We now call it kinetic energy. Both sides of the quarrel turned out to be measuring something real. Momentum tells you how long you must push to stop a thing. Energy tells you how far it will push before stopping. Your box test measured the second.",
+     "credit": "For a long time du Châtelet was remembered mainly as a companion of the writer Voltaire. Her French translation of Newton's great book, finished just before she died, is still the standard one."
+    },
+    {
+     "type": "people",
+     "who": "Mamatha Poojari, Tejaswini Bai, Abhilasha Mhatre, Sonali Vishnu Shingate",
+     "when": "2010 to 2025",
+     "where": "Karnataka and Maharashtra; Guangzhou, Patna, Incheon, Dhaka",
+     "text": "Women's kabaddi became a medal event at the Asian Games in 2010, and India's women won the gold, and won again in 2014. Mamatha Poojari, from a village near Karkala in coastal Karnataka, captained India to victory in the first women's Kabaddi World Cup at Patna in 2012 and received the Arjuna Award in 2014. Tejaswini Bai of Karnataka received it in 2011 and later became chief coach of the national team. Abhilasha Mhatre of Maharashtra received it in 2015.\n\nSonali Vishnu Shingate of Maharashtra, an all-rounder who both raids and defends, was in the team that won the second women's World Cup at Dhaka in 2025, under captain Ritu Negi. India lost the Asian Games final to Iran in 2018 and took the gold back at the next Games.",
+     "credit": "Iran's women, who beat India in 2018, showed that the game no longer belongs to one country. The women's game has had far less money and screen time than the men's: a short women's event was added to the Pro Kabaddi League in 2016, and at the time of writing a full league of the same size has not followed."
+    },
+    {
+     "type": "open",
+     "q": "Should children's teams in contact games be sorted by age or by weight?",
+     "views": [
+      {
+       "who": "Kabaddi federations",
+       "view": "Kabaddi has weight limits as well as age groups, so that a much heavier player does not meet a much lighter one. Today's momentum sums show why."
+      },
+      {
+       "who": "Junior rugby in parts of New Zealand, which has long run weight-limited grades",
+       "view": "Sorting by weight keeps smaller children playing and reduces mismatches. Children the same age can differ in weight by a great deal."
+      },
+      {
+       "who": "Coaches and parents who are unsure",
+       "view": "Weigh-ins can make children anxious about their bodies, and a heavy younger child placed among older ones may be outmatched in skill and judgment. There is no arrangement that is fair in every way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Draw your ramp, car and box. Make a small table of your three results: empty car, car with coins, car from the high ramp. Under it, write one sentence that starts 'More momentum means…' and one that starts 'Defenders hold low and together because…'"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 6,
+   "title": "Breath, heart and mending",
+   "minutes": 35,
+   "question": "What is happening inside me when I am out of breath, and how does my body mend a scrape or a bruise?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Remember your one breath of 'kabaddi' from the first session? After a raid a player stands with hands on knees, chest heaving, face warm. Put two fingers on the side of your neck, just under the jaw, or on the inside of your wrist below the thumb. That soft, steady tap is your pulse: your heart sending a wave of blood down your arteries. Today you measure your heart and your lungs.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M16 60L114 60"
+       ],
+       [
+        "thin",
+        "M16 60L16 10"
+       ],
+       [
+        "soft",
+        "M26 38H42V60H26Z"
+       ],
+       [
+        "red",
+        "M56 16H72V60H56Z"
+       ],
+       [
+        "paper",
+        "M86 30H102V60H86Z"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        68,
+        "at rest"
+       ],
+       [
+        64,
+        68,
+        "just after"
+       ],
+       [
+        94,
+        68,
+        "2 min later"
+       ],
+       [
+        10,
+        8,
+        "beats"
+       ]
+      ],
+      "caption": "A bar graph with three bars: a low bar for pulse at rest, a tall bar for pulse just after exercise, and a middle bar for two minutes later."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your pulse and your balloon",
+     "need": "A clock or phone that shows seconds, a round balloon, a piece of string, a ruler, and a helper.",
+     "steps": [
+      {
+       "t": "Sit quietly for two minutes. Find your pulse. Your helper watches the clock and says 'start' and 'stop' 30 seconds apart. Count the taps. Double the number: that is your beats in a minute, at rest."
+      },
+      {
+       "t": "Now march or jog on the spot for one minute, chanting 'kabaddi' if you like. Stop, find your pulse at once, count for 30 seconds and double it."
+      },
+      {
+       "t": "Sit down. After two minutes of rest, count once more."
+      },
+      {
+       "t": "The balloon. A grown-up blows it up once and lets the air out, to soften it. Breathe quietly, and at the end of an ordinary breath in, breathe that one ordinary breath out into the balloon. Pinch the neck. Your helper passes the string round the widest part and measures the string on the ruler.",
+       "pic": {
+        "k": "draw",
+        "w": 130,
+        "h": 72,
+        "items": [
+         [
+          "paper",
+          "M20 34A20 20 0 1 0 60 34A20 20 0 1 0 20 34Z"
+         ],
+         [
+          "dark",
+          "M38 54L42 54L43 59L37 59Z"
+         ],
+         [
+          "red",
+          "M19.4 34A20.6 20.6 0 1 0 60.6 34A20.6 20.6 0 1 0 19.4 34Z"
+         ],
+         [
+          "paper",
+          "M88 38A12 12 0 1 0 112 38A12 12 0 1 0 88 38Z"
+         ],
+         [
+          "dark",
+          "M98.5 50L101.5 50L102.5 54L97.5 54Z"
+         ],
+         [
+          "red",
+          "M87.4 38A12.6 12.6 0 1 0 112.6 38A12.6 12.6 0 1 0 87.4 38Z"
+         ]
+        ],
+        "text": [
+         [
+          40,
+          8,
+          "deepest breath"
+         ],
+         [
+          100,
+          20,
+          "quiet breath"
+         ],
+         [
+          66,
+          66,
+          "the string goes round the widest part"
+         ]
+        ],
+        "caption": "Two balloons, each filled with one breath. The bigger one holds the deepest breath out, the smaller one a quiet breath. A string goes round the widest part of each to measure it."
+       }
+      },
+      {
+       "t": "Let the air out. Now take the deepest breath you can and blow all of it into the balloon in one go. Pinch, and measure round it again."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Pulse at rest",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseAfter",
+       "label": "Pulse just after one minute of jogging",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseTwo",
+       "label": "Pulse after two minutes of rest",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "balloonQuiet",
+       "label": "Round the balloon, one quiet breath",
+       "unit": "cm"
+      },
+      {
+       "k": "balloonDeep",
+       "label": "Round the balloon, one deepest breath",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Never breathe air in from the balloon, and stop if you feel dizzy. Anyone who has asthma or reacts to rubber should skip the balloon and use the other way: a grown-up fills a plastic bottle with water, turns it upside down in a bucket of water, and you blow through a bendy tube into its mouth and watch how much water your breath pushes out. Keep balloons and broken bits away from babies."
+    },
+    {
+     "type": "predict",
+     "q": "Two minutes after you stop jogging, where will your pulse be?",
+     "options": [
+      "Still as fast as when you stopped",
+      "Most of the way back down to resting, but not quite there",
+      "Lower than it was before you started"
+     ],
+     "answer": 1,
+     "why": "For most people the pulse drops quickly in the first minute and then more slowly, so after two minutes it is close to resting but still a little above. Your muscles are still paying back what they used. How fast the pulse comes down is one of the things doctors and coaches look at: with regular exercise over weeks, it tends to come down faster."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Heartbeats in one minute",
+      "min": 50,
+      "max": 200,
+      "start": 85,
+      "unit": "beats",
+      "show": [
+       {
+        "at": [
+         50,
+         69
+        ],
+        "say": "A slow, resting pulse. Many grown-ups who train hard for years rest in this range: each beat of a trained heart pumps more blood, so fewer beats are needed."
+       },
+       {
+        "at": [
+         70,
+         110
+        ],
+        "say": "Where most children's hearts beat at rest. Younger children's hearts beat faster than grown-ups', because a smaller heart pumps less with each beat."
+       },
+       {
+        "at": [
+         111,
+         150
+        ],
+        "say": "Brisk walking, easy jogging, a game of lagori. You can still talk in full sentences."
+       },
+       {
+        "at": [
+         151,
+         185
+        ],
+        "say": "Hard work: a raid, a kho-kho chase. Talking comes in short bursts. Muscles are taking oxygen from the blood as fast as it arrives."
+       },
+       {
+        "at": [
+         186,
+         200
+        ],
+        "say": "Close to as fast as a young heart will go. Nobody stays here for long, and there is no need to try."
+       }
+      ]
+     },
+     "do": "Slide to your resting pulse, then to your pulse just after jogging, then to your pulse two minutes later.",
+     "see": "Your heart changed its speed within seconds to match what your muscles asked for, and nobody told it to. Sensors in your blood vessels and your brainstem do this for you all day and all night."
+    },
+    {
+     "type": "know",
+     "title": "What a raid asks of your body",
+     "unit": "sci.body.heart-blood-breath",
+     "text": "Muscles work by burning fuel from your food, and for that they need oxygen. The harder they work, the more they need, and the more carbon dioxide they make as waste.\n\nAir goes down your windpipe into tubes that branch again and again, like a tree upside down, and end in hundreds of millions of tiny air sacs. Each sac is wrapped in blood vessels so narrow that red blood cells pass through in single file. Oxygen crosses from the air into the blood there, and the red blood cells pick it up. They carry it to every muscle. Carbon dioxide travels the other way and leaves in the breath you blow out. A sheet of muscle under your lungs, the diaphragm, pulls down to draw air in.\n\nYour heart is a muscle about the size of your fist. It pumps the blood round: to the lungs to load oxygen, then to the body. When you jogged, your heart beat faster and your breaths came deeper and quicker, to move more oxygen each minute.\n\nYour two balloons showed two amounts. A quiet breath moves only a small part of the air your lungs can hold. The deepest breath out moves many times more. Even after that, some air stays in the lungs: they never empty completely. A raider chanting on one breath is spending the big amount slowly.\n\nWarming up before a game means a few minutes of easy moving: jogging, arm circles, gentle lunges. It raises the heartbeat step by step and warms the muscles, and warm muscle stretches and contracts more easily. In 2008 a large study of girls' football teams in Norway found about a third fewer injuries in the teams that did a planned warm-up before every session. Cooling down, a few minutes of easy walking at the end, lets the heartbeat come down gently."
+    },
+    {
+     "type": "know",
+     "title": "How a body mends",
+     "unit": "sci.body.how-bodies-build-themselves",
+     "text": "Games on the ground mean scrapes, bruises and now and then a twisted ankle. Your body starts repairs within seconds.\n\nA scrape. Where skin is broken, tiny pieces of cells in your blood called platelets stick to the edges and to each other. Sticky threads form among them and trap red blood cells: a clot. Dried, it is a scab. Under it, white blood cells arrive and deal with any bacteria who got in, and skin cells at the edges divide and move inwards until they meet. Wash a scrape with clean water and leave the scab alone: it is a roof over a building site.\n\nA bruise. A knock can break tiny blood vessels under the skin without breaking the skin. Blood leaks out and shows through as red or purple. Over the next days, cells clear away the leaked blood. As they take the red colouring apart it turns green and then yellow. A bruise that changes colour is a bruise that is being cleaned up.\n\nA sprain. Joints are held together by tough bands called ligaments. A twist can stretch or tear one. The joint swells and hurts, which makes you protect it. Ligaments mend, but slowly, over weeks.\n\nThe rule on the ground: if something hurts sharply, swells, or will not take your weight, stop playing and tell a grown-up. A knock to the head always means stop for the day and tell a grown-up, even if you feel fine."
+    },
+    {
+     "type": "math",
+     "title": "Beats, breaths and balloons",
+     "text": "Counting for 30 seconds and doubling gives the count for a minute. And a balloon holds a surprise about size.",
+     "worked": [
+      {
+       "t": "Ammu counted 44 taps in 30 seconds at rest.",
+       "eq": "44 × 2 = 88 beats a minute"
+      },
+      {
+       "t": "Just after jogging she counted 70 taps in 30 seconds.",
+       "eq": "70 × 2 = 140 beats a minute"
+      },
+      {
+       "t": "How much did her pulse rise?",
+       "eq": "140 − 88 = 52 beats a minute"
+      },
+      {
+       "t": "At 88 beats a minute, how many beats in an hour of rest?",
+       "eq": "88 × 60 = 5,280 beats"
+      },
+      {
+       "t": "Her quiet-breath balloon measured 20 cm round and her deep-breath balloon 40 cm round: twice as far round. A ball twice as far round is twice as wide, twice as deep and twice as tall.",
+       "eq": "2 × 2 × 2 = 8 times the air"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your pulse went from {pulseRest} at rest to {pulseAfter} after jogging. How many beats a minute did it rise?",
+       "a": "Take your resting pulse from your jogging pulse.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "After two minutes your pulse was {pulseTwo}. How far above resting was it still?",
+       "a": "Take your resting pulse from the two-minute pulse. For most people the answer is small, perhaps 5 to 20.",
+       "hint": "Two-minute pulse − resting pulse."
+      },
+      {
+       "q": "Your balloons measured {balloonQuiet} cm and {balloonDeep} cm round. If the deep one were exactly 3 times as far round, how many times as much air would it hold?",
+       "a": "3 × 3 × 3 = 27 times.",
+       "hint": "Multiply the number by itself, and by itself again."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The Bajau sea people; the haenyeo divers of Jeju; Melissa Ilardo",
+     "when": "Study published in 2018",
+     "where": "Sulawesi, Indonesia; Jeju Island, Korea",
+     "text": "Some people spend their working lives on one breath. The haenyeo of Jeju Island in Korea are women who dive for shellfish and seaweed without air tanks, many of them into old age. The Bajau people of Indonesia, Malaysia and the Philippines have lived from the sea for centuries, diving for fish again and again through the day.\n\nIn 2018 Melissa Ilardo and her colleagues measured the spleens of Bajau villagers with a portable scanner. The spleen stores red blood cells, and when a person dives it squeezes and sends extra ones into the blood. Bajau spleens were about half as large again as those of a neighbouring farming people, and this was true even of Bajau people who did not dive. The team found a difference in the villagers' DNA that seems to be linked to it. A way of life kept up over very many generations had changed bodies.",
+     "credit": "The Bajau villagers of Jaya Bakti in Sulawesi gave their time, their scans and their DNA samples. Divers' knowledge of breath, passed from mother to daughter among the haenyeo, is far older than any laboratory study of it."
+    },
+    {
+     "type": "open",
+     "q": "A twisted ankle: ice and rest, or gentle movement?",
+     "views": [
+      {
+       "who": "Gabe Mirkin, the sports doctor who made 'RICE' famous in 1978: Rest, Ice, Compression, Elevation",
+       "view": "For decades this was the standard advice. In 2015 he wrote that he had changed his mind: ice eases pain, but it and long rest may slow healing, since swelling is part of how the body repairs itself."
+      },
+      {
+       "who": "Blaise Dubois and Jean-François Esculier, physiotherapists in Canada (British Journal of Sports Medicine, 2020)",
+       "view": "Protect the joint for the first few days and raise it, but avoid long rest. Then load it gently and get moving again as pain allows."
+      },
+      {
+       "who": "Many doctors and first-aid courses today",
+       "view": "Ice for a short time is still a safe way to dull pain, and the studies comparing the methods are few and small. For anything more than a mild twist, have it looked at."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Draw a bar graph of your three pulse counts: at rest, just after jogging, and two minutes later. Write your two balloon measurements. Then draw a scrape in three pictures: the clot, the scab with new skin growing under it, and the mended skin."
+    }
+   ]
+  },
+  {
+   "id": "gilli",
+   "n": 7,
+   "title": "The gilli: two levers and a flight",
+   "minutes": 35,
+   "question": "How does a tap on the end make a gilli jump into the air, and what decides how far it flies?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A gilli is a short piece of wood, about as long as your hand, cut to a point at both ends. A danda is a stick about as long as your arm. That is the whole kit. The player taps one tip of the gilli with the danda. The gilli leaps up, spinning, and before it comes down the player hits it as far as it will go. Look at the picture: because the ends are cut to points, the tips do not touch the ground.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M6 58L124 58"
+       ],
+       [
+        "paper",
+        "M30 54L38 50L62 50L70 54L62 58L38 58Z"
+       ],
+       [
+        "dark",
+        "M60 20L64 18L74 46L70 48Z"
+       ],
+       [
+        "red",
+        "M78 36L71 49M73.5 47.4L71 49L71 46"
+       ],
+       [
+        "cut",
+        "M34 46L28 30M27.6 33L28 30L30.3 32"
+       ],
+       [
+        "fold",
+        "M62 58L62 66"
+       ]
+      ],
+      "text": [
+       [
+        50,
+        46,
+        "gilli"
+       ],
+       [
+        60,
+        14,
+        "danda"
+       ],
+       [
+        92,
+        34,
+        "tap the tip"
+       ],
+       [
+        26,
+        24,
+        "this end flies up"
+       ],
+       [
+        62,
+        73,
+        "turning point"
+       ]
+      ],
+      "caption": "A gilli, a short stick with both ends cut to a point, lies on the ground. A longer stick, the danda, taps one pointed tip downwards. The gilli turns about the place where its body meets the ground and its other end flies up."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A paper gilli and a ruler",
+     "need": "Two sheets of paper, sticky tape, a 30 cm ruler, a round pencil, and open space outdoors with nobody in front of you.",
+     "steps": [
+      {
+       "t": "First the lever. Scrunch a small piece of paper into a ball. Lay the ruler across the pencil so that the pencil is under the middle. Put the ball on one end and tap the other end sharply with one finger. See how high the ball goes, measured against your own body: knee, waist, chest?",
+       "pic": {
+        "k": "draw",
+        "w": 130,
+        "h": 72,
+        "items": [
+         [
+          "thin",
+          "M6 60L124 60"
+         ],
+         [
+          "dark",
+          "M42 56A4 4 0 1 0 50 56A4 4 0 1 0 42 56Z"
+         ],
+         [
+          "paper",
+          "M14 56L110 44L110 47L14 59Z"
+         ],
+         [
+          "soft",
+          "M14 51A4 4 0 1 0 22 51A4 4 0 1 0 14 51Z"
+         ],
+         [
+          "red",
+          "M104 28L104 42M105.4 39.4L104 42L102.6 39.4"
+         ],
+         [
+          "cut",
+          "M18 44L18 26M16.6 28.6L18 26L19.4 28.6"
+         ]
+        ],
+        "text": [
+         [
+          46,
+          69,
+          "pencil"
+         ],
+         [
+          104,
+          22,
+          "tap here"
+         ],
+         [
+          18,
+          20,
+          "paper ball"
+         ],
+         [
+          76,
+          40,
+          "ruler"
+         ]
+        ],
+        "caption": "A ruler rests across a pencil. A paper ball sits on one end. A tap on the other end sends the ball up."
+       }
+      },
+      {
+       "t": "Move the pencil so that it is close to the end you tap, with a long piece of ruler on the ball's side. Tap just as you did before. How high now?"
+      },
+      {
+       "t": "Make the gilli. Roll a sheet of paper as tightly as you can into a stick about as long as your hand. Tape it. Pinch and twist both ends into points."
+      },
+      {
+       "t": "Lay the paper gilli on hard ground. Tap one tip downwards with the edge of the ruler. Practise until it jumps."
+      },
+      {
+       "t": "When it jumps, swing the flat of the ruler and bat it away. Measure your best hit by laying the ruler end over end from where you stood to where the gilli landed."
+      }
+     ],
+     "record": [
+      {
+       "k": "flipMid",
+       "label": "Ball height, pencil in the middle (knee, waist, chest…)",
+       "unit": ""
+      },
+      {
+       "k": "flipNear",
+       "label": "Ball height, pencil near your hand",
+       "unit": ""
+      },
+      {
+       "k": "gilliBest",
+       "label": "Best gilli hit",
+       "unit": "ruler lengths"
+      }
+     ],
+     "safety": "Use the paper gilli only. A wooden gilli is hard and pointed, flies fast, and has caused eye injuries. Nobody stands in front of the hitter or within two arm-lengths at the sides."
+    },
+    {
+     "type": "predict",
+     "q": "You moved the pencil close to the end you tap. What happened at the ball's end?",
+     "options": [
+      "The ball's end moved a shorter way, and the ball went lower",
+      "The ball's end moved a longer way, faster, and the ball went higher",
+      "Nothing changed"
+     ],
+     "answer": 1,
+     "why": "With the turning point near your finger, your finger moves the short arm a little way, and the long arm on the other side sweeps a long way in the same instant. A longer way in the same time is a higher speed, so the ball leaves faster and goes higher. There is a price: the tap has to be harder. A lever cannot give you more speed and more force at once."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "lever",
+      "load": [
+       1,
+       10,
+       2
+      ],
+      "pivot": [
+       0.1,
+       0.9,
+       0.5
+      ]
+     },
+     "do": "Keep the load small, like a paper ball. Slide the pivot towards the load, then towards the pushing end, and read how hard you must push each time.",
+     "see": "Pivot near the load: an easy push, and the load moves only a little. This is how a lever lifts something heavy. Pivot near the pushing end: a hard push, and the load end moves far and fast. This is how a lever throws. The gilli and the danda are both the second kind."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       15
+      ],
+      "drag": true
+     },
+     "do": "This is the gilli after the hit. Set a little drag. Keep the speed the same and try 20, 45 and 70 degrees, keeping the trails. Then find the angle that goes farthest.",
+     "see": "A flat hit lands soon. A steep hit climbs high and drops close by. In between is the best angle, near 45 degrees when the air matters little and lower as the drag grows. Once the gilli has left the danda only two things act on it: Earth's pull, straight down, and the air, pushing against its motion. A real gilli tumbles as it flies, so the air's push keeps changing and its path wobbles more than this one."
+    },
+    {
+     "type": "know",
+     "title": "Two levers in one game",
+     "unit": "sci.forces.simple-machines",
+     "text": "A lever is anything stiff that turns about a point. That point is the pivot. Push one side and the other side moves.\n\nThe first lever is the gilli itself. Because its ends are cut to points, each tip hangs just above the ground. When the danda knocks one tip down, the gilli turns about the place where its body meets the ground, close to that tip. The short tip goes down a little way. The long rest of the gilli swings up a long way, fast, and carries the whole gilli into the air, spinning. Without the pointed ends there would be nothing to knock down and no lever.\n\nThe second lever is the player's arm and the danda together. The shoulder and wrist are the turning points, the muscles pull close to them, and the far tip of the danda sweeps round a much bigger circle than the hand does. In the same time it travels much farther, so it moves much faster. That is why the gilli is hit with the end of the stick and not the part near the hand.\n\nAfter the hit comes the flight, and you already know it from your throws: gravity pulls the gilli down all the time, the air slows it, and the angle and speed at the start decide the rest.\n\nThe lever is one of the oldest machines there is. Archimedes of Syracuse wrote down its rule more than 2,200 years ago, but people had been using digging sticks, oars and balance scales long before anyone wrote a rule for them."
+    },
+    {
+     "type": "math",
+     "title": "Measured in dandas",
+     "text": "In many versions of the game the score is the distance from the hitting spot to where the gilli lands, measured by laying the danda end over end. The stick is the ruler. To turn dandas into metres you need the length of one danda.",
+     "worked": [
+      {
+       "t": "Thangam's gilli landed 14 dandas away. Her danda is 45 cm long.",
+       "eq": "14 × 45 = 630 cm"
+      },
+      {
+       "t": "In metres.",
+       "eq": "630 ÷ 100 = 6.3 m"
+      },
+      {
+       "t": "Her cousin Joseph's danda is 60 cm long and his gilli landed 11 dandas away.",
+       "eq": "11 × 60 = 660 cm = 6.6 m"
+      },
+      {
+       "t": "Thangam counted more dandas, but Joseph's hit went farther. Counts can only be compared when the measuring sticks are the same length."
+      },
+      {
+       "t": "The tip of a danda is 3 times as far from the shoulder as the elbow is. In one swing it travels 3 times as far in the same time.",
+       "eq": "3 times the distance = 3 times the speed"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your best hit was {gilliBest} ruler lengths. Your ruler is 30 cm. How far is that in centimetres, and in metres?",
+       "a": "Multiply your ruler lengths by 30 for centimetres, then divide by 100 for metres. Ten ruler lengths is 300 cm, or 3 metres.",
+       "hint": "Ruler lengths × 30."
+      },
+      {
+       "q": "One player scores 9 dandas with a 50 cm danda. Another scores 8 dandas with a 60 cm danda. Whose gilli went farther?",
+       "a": "9 × 50 = 450 cm; 8 × 60 = 480 cm. The second player's.",
+       "hint": "Turn both into centimetres first."
+      },
+      {
+       "q": "How could the two players make the game fair?",
+       "a": "Measure every hit with the same danda, or with a tape.",
+       "hint": "What was different about their rulers?"
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "One game, a hundred names",
+     "when": "Names in use today; the age of the game is not known",
+     "text": "In Hindi and Punjabi it is gilli-danda or gulli-danda. In Tamil it is kitti-pul. In Malayalam, kuttiyum kolum. In Kannada, chinni-kolu or chinni-dandu. In Telugu, gooti-billa or karra-billa in Andhra Pradesh and chirra-gonay in Telangana. In Marathi, vitti-dandu. In Bengali, danguli. In Odia, guli-badi. In Assamese, tang guti. In Nepal, dandi biyo.\n\nAnd it does not stop at India's borders. In Iran children play alak-dolak. In Turkey, çelik-çomak. In the Philippines, syatong. In Cambodia, kon ko. In Italy, lippa. In England it was called tip-cat. The kit is two sticks, and sticks are everywhere.\n\nHow old is the game? You will read 2,500 years in one place and 5,000 in another. No one has shown the evidence for either number. You will also read that gilli-danda is the ancestor of cricket. The oldest sure records of cricket come from England, and nobody has shown a link. What can be said honestly is that a game needing only two sticks is likely to be very old, and may have been invented in many places, more than once."
+    },
+    {
+     "type": "open",
+     "q": "Did stick-and-peg games spread from one place, or were they invented many times?",
+     "views": [
+      {
+       "who": "Writers who call gilli-danda the ancestor of cricket and of tip-cat",
+       "view": "The games are so alike, down to hitting a small thing with a stick and measuring the distance, that one must have come from another, carried by traders and travellers."
+      },
+      {
+       "who": "Collectors of children's games, such as Iona and Peter Opie, who recorded street games in Britain in the twentieth century",
+       "view": "Children's games travel without books and leave almost no records. Similar games turn up among children who could never have met. Likeness alone does not prove a journey."
+      },
+      {
+       "who": "Historians who ask for evidence",
+       "view": "Until someone finds an old picture, a dated text or a preserved gilli, both answers are guesses. It is fine to say: we do not know."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Draw the gilli on the ground with the danda about to tap it. Mark the turning point, the short arm and the long arm. Write the name for this game in your own language, and ask at home for one more name from another part of India. Write your best hit in ruler lengths and in metres."
+    }
+   ]
+  },
+  {
+   "id": "lagori",
+   "n": 8,
+   "title": "Seven stones and the maths of chance",
+   "minutes": 35,
+   "question": "If I hit the pile six times out of ten today, will I hit it six times out of ten tomorrow?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Seven flat stones in a pile, a ball, and two teams. One team throws the ball to knock the pile down, then tries to build it up again while the other team tries to tag them with the ball. That is lagori. Look at how the pile is built: every stone flat, the widest at the bottom. Remember the centre of gravity from session 3? A pile stands while its centre of gravity is above its base, so a good pile is hard to knock over and quick to rebuild.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M10 64L110 64"
+       ],
+       [
+        "paper",
+        "M43 64H77V58H43Z"
+       ],
+       [
+        "soft",
+        "M45 58H75V52H45Z"
+       ],
+       [
+        "paper",
+        "M46.5 52H73.5V46H46.5Z"
+       ],
+       [
+        "soft",
+        "M48 46H72V40H48Z"
+       ],
+       [
+        "paper",
+        "M50 40H70V34H50Z"
+       ],
+       [
+        "soft",
+        "M51.5 34H68.5V28H51.5Z"
+       ],
+       [
+        "paper",
+        "M53.5 28H66.5V22H53.5Z"
+       ],
+       [
+        "dark",
+        "M96 56A4 4 0 1 0 104 56A4 4 0 1 0 96 56Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "seven flat stones"
+       ],
+       [
+        100,
+        46,
+        "soft ball"
+       ],
+       [
+        60,
+        72,
+        "biggest at the bottom"
+       ]
+      ],
+      "caption": "Seven flat stones stacked in a pile, the biggest at the bottom and the smallest on top. A soft ball lies beside the pile."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ten throws from three lines",
+     "need": "Seven flat things that stack and cannot break (bottle caps, flat stones, coasters, jar lids), a soft ball or a ball made of rolled socks, chalk or three slippers, a coin, paper and pencil.",
+     "steps": [
+      {
+       "t": "Stack the seven things in a pile on the ground. Mark three throwing lines: 3 big steps from the pile, 5 steps and 7 steps."
+      },
+      {
+       "t": "From the 3-step line, throw the ball underarm at the pile 10 times. After each throw make a tally mark under 'hit' if any part of the pile fell, or under 'miss'. Rebuild the pile each time."
+      },
+      {
+       "t": "Do 10 throws from the 5-step line and 10 from the 7-step line. Tally each."
+      },
+      {
+       "t": "Now the coin. Toss it 20 times. Tally heads and tails. Make every fifth tally mark a stroke across the other four, so you can count in fives."
+      }
+     ],
+     "record": [
+      {
+       "k": "hit3",
+       "label": "Hits out of 10 from 3 steps",
+       "unit": "hits"
+      },
+      {
+       "k": "hit5",
+       "label": "Hits out of 10 from 5 steps",
+       "unit": "hits"
+      },
+      {
+       "k": "hit7",
+       "label": "Hits out of 10 from 7 steps",
+       "unit": "hits"
+      },
+      {
+       "k": "heads20",
+       "label": "Heads in 20 tosses",
+       "unit": "heads"
+      }
+     ],
+     "safety": "A soft ball only, thrown underarm, with nobody behind the pile. When you play the full game, tags are below the waist and gentle."
+    },
+    {
+     "type": "predict",
+     "q": "You toss a fair coin 20 times. How many heads will you get?",
+     "options": [
+      "Exactly 10, every time",
+      "Usually somewhere near 10, but often not exactly 10",
+      "It could be anything from 0 to 20, all equally likely"
+     ],
+     "answer": 1,
+     "why": "Near 10, but exactly 10 happens less than one time in five. Getting 8, 9, 11 or 12 is very common. Getting 0 or 20 is possible, but so rare that you could toss all your life and not see it. Chance does not keep accounts: the coin does not know that it 'owes' you a tail. Look at your own tally: how far from 10 were you?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "toss",
+      "sides": [
+       "Heads",
+       "Tails"
+      ],
+      "pick": "A coin that tosses itself. Each press adds tosses to the tally."
+     },
+     "do": "Toss a real coin 20 times and count the heads. Then press 'Toss once' on the screen a few times, and 'Toss 100' a few times. Watch the share of heads and the longest run in a row.",
+     "see": "Twenty real tosses will probably give between 6 and 14 heads, and a second set of twenty will probably be different. That spread is what chance looks like in a small number of tries. On the screen, a few tosses can leave the share far from half. As the tosses pile up the share settles close to half, but it never has to land exactly on half, and in a hundred tosses a run of six or seven the same can turn up."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       30
+      ],
+      "speed": [
+       5,
+       40,
+       12
+      ],
+      "drag": true
+     },
+     "do": "Pretend the pile is where your first throw lands. Keep the trail. Now find a different angle, with a different speed, that lands on the same spot.",
+     "see": "There are two ways to reach the same spot: a low, hard throw and a high, soft lob. The low one gets there sooner and hits harder. The lob drops from above. Lagori players choose: the flat throw scatters the pile, the lob is easier to aim."
+    },
+    {
+     "type": "know",
+     "title": "Chance is a fraction",
+     "unit": "math.probability.likely-and-unlikely",
+     "text": "If you hit the pile 6 times in 10 throws, your hits are 6 out of 10, written 6/10. That fraction is a measurement of something real: how likely you are to hit from that line, today, with that ball.\n\nIt is a measurement with a wobble. Throw another 10 and you might get 5 or 8. The fewer the tries, the bigger the wobble. Ten throws tell you something. A hundred throws tell you a good deal more.\n\nA chance of 0 means it never happens. A chance of 1 means it always happens. Everything interesting is in between. From 3 steps your fraction was probably near 1. From 7 steps it was probably much smaller. Somewhere in between is the line that makes a good game: far enough that a hit is not certain, near enough that it is not hopeless.\n\nGames use chance on purpose to be fair. Before a kabaddi match a coin is tossed, and the side that wins the toss chooses a half of the court or the first raid. Neither captain can control the coin, so neither can complain. A way of choosing is fair when each side has the same chance, and that is something you can test, as you did, by tossing many times and counting."
+    },
+    {
+     "type": "math",
+     "title": "Fractions of hits, and three tries",
+     "text": "Write each result as a fraction: hits over throws. To compare fractions with the same bottom number, compare the tops.",
+     "worked": [
+      {
+       "t": "Fathima hit 8 times out of 10 from 3 steps, 4 out of 10 from 5 steps and 1 out of 10 from 7 steps.",
+       "eq": "8/10, 4/10, 1/10"
+      },
+      {
+       "t": "From 3 steps she is twice as likely to hit as from 5 steps.",
+       "eq": "8 ÷ 4 = 2"
+      },
+      {
+       "t": "In many versions of lagori a thrower gets three tries. Suppose each try is a hit half the time. Write H for hit and M for miss and list every way three tries can go.",
+       "eq": "HHH HHM HMH HMM MHH MHM MMH MMM"
+      },
+      {
+       "t": "That is 8 ways, all equally likely. Only one of them, MMM, has no hit at all.",
+       "eq": "8 − 1 = 7"
+      },
+      {
+       "t": "So the chance of at least one hit in three tries is 7 out of 8, even though each single try is only 1 out of 2.",
+       "eq": "7/8"
+      },
+      {
+       "t": "In a kho-kho turn, 9 runners came in and 6 were touched. The fraction caught:",
+       "eq": "6/9 = 2/3"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Write your three results as fractions: {hit3} out of 10, {hit5} out of 10, {hit7} out of 10. From which line would the game be best: not too easy, not too hard?",
+       "a": "There is no single right answer. Many players would pick the line where they hit about half the time, 4 to 6 out of 10.",
+       "hint": "Which fraction is nearest to 5/10?"
+      },
+      {
+       "q": "You got {heads20} heads in 20 tosses. How many tails? How far was your heads count from 10?",
+       "a": "Tails = 20 − heads. The distance from 10 is the difference between your heads and 10. Anything up to about 4 away is quite ordinary.",
+       "hint": "20 − heads."
+      },
+      {
+       "q": "With two tries, each a hit half the time, list every way they can go. What is the chance of at least one hit?",
+       "a": "HH, HM, MH, MM: four ways, and three of them have a hit. The chance is 3/4.",
+       "hint": "Only MM has no hit."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Seven stones, many tongues",
+     "when": "Names in use today",
+     "text": "In Karnataka and Maharashtra the game is lagori. In Maharashtra it is also lingorcha. In Tamil Nadu it is ezhu kallu, which simply means seven stones. In Andhra Pradesh it is yedu penkulata, seven tiles. In Telangana, lingoj. In Kerala, dabba kali. Across much of the North it is pittu or pithu, and in Himachal Pradesh pithu garam. In Rajasthan and Madhya Pradesh it is sitoliya, and in Gujarat satodiyu. In Bangladesh it is sat chara, and in Iran haft sang, which also means seven stones.\n\nRules change from street to street: how many tries the thrower gets, whether a catch on the first bounce puts the thrower out, whether the tagging side may run with the ball. Agreeing the rules before the game starts is part of the game.\n\nIt is often said that the Bhagavata Purana, a Hindu text, tells of the child Krishna playing this game with his friends. Treat this as something people say. Ball games are described in old stories, but matching an old description to one modern game is very hard to do with certainty."
+    },
+    {
+     "type": "open",
+     "q": "Is a tossed coin really fifty-fifty?",
+     "views": [
+      {
+       "who": "Susan Holmes, Persi Diaconis and Richard Montgomery, mathematicians at Stanford and Santa Cruz (2007)",
+       "view": "They worked out the physics of a flipping coin and concluded that a coin tossed by hand and caught lands the same way up as it started slightly more often than not: about 51 times in 100. A real coin wobbles as it spins, and the wobble favours the starting side."
+      },
+      {
+       "who": "František Bartoš and 47 other people, who tossed coins 350,757 times and recorded every toss (2023)",
+       "view": "The measurement agreed with the prediction: the coin landed on its starting side about 50.8 times in 100. They found no sign that heads itself is luckier than tails."
+      },
+      {
+       "who": "Referees and players",
+       "view": "If nobody knows which side was up at the start, or the captain calls while the coin is in the air, the tiny lean helps neither side. For starting a game, the toss is fair enough. For a scientist, 'fair enough' and 'exactly fair' are different claims."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "measure",
+     "prompt": "Copy your tally marks for the three throwing lines and write each as a fraction of 10. Draw a bar for each. Copy your coin tally. Then write the rules of lagori as your street plays them, or as you would like to play them, in five short lines."
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "n": 9,
+   "title": "Lines in the dust: the geometry of the grounds",
+   "minutes": 40,
+   "question": "How do you draw a court with nothing but a stick and a string, and how big are the real ones?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every one of these games begins the same way: somebody draws lines on the ground. A kabaddi court is a rectangle cut in half by a midline, with more lines across each half. All the lines across are parallel: they run side by side and would never meet. All the corners are right angles. Find the midline, a baulk line, a bonus line and a lobby in the picture.",
+     "pic": {
+      "k": "draw",
+      "w": 132,
+      "h": 108,
+      "items": [
+       [
+        "paper",
+        "M18 10H122V90H18Z"
+       ],
+       [
+        "soft",
+        "M18 10H122V18H18Z"
+       ],
+       [
+        "soft",
+        "M18 82H122V90H18Z"
+       ],
+       [
+        "dark",
+        "M70 10L70 90"
+       ],
+       [
+        "thin",
+        "M40 18L40 82"
+       ],
+       [
+        "thin",
+        "M100 18L100 82"
+       ],
+       [
+        "fold",
+        "M32 18L32 82"
+       ],
+       [
+        "fold",
+        "M108 18L108 82"
+       ]
+      ],
+      "text": [
+       [
+        70,
+        6,
+        "13 m"
+       ],
+       [
+        9,
+        52,
+        "10 m"
+       ],
+       [
+        70,
+        15,
+        "lobby"
+       ],
+       [
+        70,
+        87,
+        "lobby"
+       ],
+       [
+        82,
+        50,
+        "midline"
+       ],
+       [
+        47,
+        30,
+        "baulk"
+       ],
+       [
+        25,
+        70,
+        "bonus"
+       ],
+       [
+        70,
+        102,
+        "a men's kabaddi court from above"
+       ]
+      ],
+      "caption": "A men's kabaddi court from above: a rectangle 13 metres long and 10 metres wide. A midline cuts it into two halves. In each half a baulk line runs across, and a bonus line lies one metre beyond it. A strip one metre wide along each long side is the lobby."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw a court that is true",
+     "need": "Chalk or a stick, a string at least 4 metres long, a measuring tape or ruler, a large book or a newspaper sheet for its square corner, and for the second part a sheet of paper, a ruler and a pencil.",
+     "steps": [
+      {
+       "t": "You are going to draw a kabaddi court at one fifth of its real length and width: 2.6 metres long and 2 metres wide. Stretch the string tight on the ground and draw along it for 2.6 metres. A tight string is a straight line."
+      },
+      {
+       "t": "At one end, lay the corner of the book against the line and draw a second line at a right angle, 2 metres long. Do the same at the other end. Join the two free ends."
+      },
+      {
+       "t": "Now the test that builders use. Measure one diagonal with the string, corner to opposite corner, and pinch the string where it ends. Without letting go, lay it along the other diagonal. Do they match? Measure both in centimetres.",
+       "pic": {
+        "k": "draw",
+        "w": 118,
+        "h": 88,
+        "items": [
+         [
+          "paper",
+          "M20 14H98V74H20Z"
+         ],
+         [
+          "red",
+          "M20 14L98 74"
+         ],
+         [
+          "red",
+          "M98 14L20 74"
+         ],
+         [
+          "cut",
+          "M20 66H28V74"
+         ],
+         [
+          "cut",
+          "M90 74V66H98"
+         ]
+        ],
+        "text": [
+         [
+          59,
+          10,
+          "2.6 m"
+         ],
+         [
+          10,
+          46,
+          "2 m"
+         ],
+         [
+          59,
+          84,
+          "the two diagonals must match"
+         ]
+        ],
+        "caption": "A rectangle 2.6 metres by 2 metres with both diagonals drawn from corner to corner. If the corners are square, the two diagonals are the same length."
+       }
+      },
+      {
+       "t": "If they do not match, your shape is leaning. Nudge two corners until the diagonals are equal, and redraw. Then draw the midline: across the middle, 1.3 metres from each end."
+      },
+      {
+       "t": "Walk once all the way round your court, heel to toe, counting your foot-lengths."
+      },
+      {
+       "t": "On paper, draw the real court to scale, 1 centimetre for each metre: a rectangle 13 cm by 10 cm, the midline at 6.5 cm, a strip 1 cm wide along each long side for the lobbies, a baulk line 3.75 cm from the midline in each half, and a bonus line 1 cm beyond each baulk line."
+      }
+     ],
+     "record": [
+      {
+       "k": "diagA",
+       "label": "First diagonal of your court",
+       "unit": "cm"
+      },
+      {
+       "k": "diagB",
+       "label": "Second diagonal of your court",
+       "unit": "cm"
+      },
+      {
+       "k": "courtFeet",
+       "label": "Foot-lengths all the way round",
+       "unit": "feet"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Your four sides are the right lengths, but the two diagonals are not equal. What is wrong?",
+     "options": [
+      "The court is too big",
+      "The corners are not right angles: the shape leans, like a pushed-over box",
+      "Nothing: diagonals of a rectangle are usually different"
+     ],
+     "answer": 1,
+     "why": "A shape with the right four sides can still lean over, the way a cardboard box with no lid squashes sideways. The sides stay the same length, but one diagonal gets longer and the other shorter. Only when every corner is a right angle are the two diagonals equal. So two measurements with a string check all four corners at once. For your court each diagonal should come out very close to 328 centimetres."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Width of a court that is 13 metres long",
+      "min": 6,
+      "max": 16,
+      "start": 10,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         6,
+         7
+        ],
+        "say": "13 × 6 = 78 square metres. 13 × 7 = 91. A narrow court: little room to dodge, good for the defenders."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "13 × 8 = 104 square metres. This is the men's court without its two lobbies. A raider must stay inside this until a touch or a struggle begins."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "13 × 9 = 117 square metres."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "13 × 10 = 130 square metres: the full men's court with both lobbies. The distance all the way round is 13 + 10 + 13 + 10 = 46 metres."
+       },
+       {
+        "at": [
+         11,
+         12
+        ],
+        "say": "13 × 11 = 143. 13 × 12 = 156 square metres. Each extra metre of width adds one more strip of 13 square metres."
+       },
+       {
+        "at": [
+         13,
+         13
+        ],
+        "say": "13 × 13 = 169 square metres. Length and width are equal: the rectangle has become a square."
+       },
+       {
+        "at": [
+         14,
+         16
+        ],
+        "say": "13 × 14 = 182, 13 × 15 = 195, 13 × 16 = 208 square metres. A kho-kho field is 16 metres wide too, but 27 metres long: 27 × 16 = 432 square metres."
+       }
+      ]
+     },
+     "do": "Slide the width from 6 to 16 and watch the area. How much is added each time the width grows by 1 metre?",
+     "see": "Every extra metre of width adds exactly 13 square metres, one strip as long as the court. Area is length times width: so many strips, each so many squares long."
+    },
+    {
+     "type": "know",
+     "title": "Rectangles, and the real sizes",
+     "unit": "math.shapes-2d.recognising-shapes",
+     "text": "A rectangle has four straight sides and four right angles. Its opposite sides are equal and parallel, and its two diagonals are equal. A court needs all of this for one reason: fairness. If the corners leaned, one team's half would be a different shape from the other's.\n\nAt the time of writing, the rules of standard kabaddi give a court 13 metres by 10 metres for men and 12 metres by 8 metres for women. A midline divides it into two equal halves. Along each long side runs a strip 1 metre wide called the lobby. The lobbies only become part of the playing area once a raider and a defender have touched. In each half a baulk line runs across, 3.75 metres from the midline on the men's court. A raider who turns back without crossing it or touching anyone is out. One metre beyond it is the bonus line.\n\nA kho-kho field is 27 metres by 16 metres. The central lane between the two poles is 24 metres long. Behind each pole is a strip called the free zone, where a chaser may turn.\n\nRules are changed from time to time, and younger age groups use smaller courts. If you mark out a real court, check the federation's current rule book first."
+    },
+    {
+     "type": "math",
+     "title": "Area and the way round",
+     "text": "The area of a rectangle is its length times its width, in square metres. The perimeter is the distance all the way round: add the four sides.",
+     "worked": [
+      {
+       "t": "Men's kabaddi court.",
+       "eq": "13 × 10 = 130 square metres"
+      },
+      {
+       "t": "Women's kabaddi court.",
+       "eq": "12 × 8 = 96 square metres"
+      },
+      {
+       "t": "Kho-kho field.",
+       "eq": "27 × 16 = 432 square metres"
+      },
+      {
+       "t": "One half of the men's court holds seven defenders. Area of the half:",
+       "eq": "6.5 × 10 = 65 square metres"
+      },
+      {
+       "t": "Shared among seven, that is a little over 9 square metres each: a patch about 3 metres by 3 metres.",
+       "eq": "65 ÷ 7 = about 9.3"
+      },
+      {
+       "t": "The kho-kho lane is 24 metres and the field 27. What is left is shared between the two free zones.",
+       "eq": "27 − 24 = 3;  3 ÷ 2 = 1.5 metres each"
+      },
+      {
+       "t": "Your court was one fifth as long and one fifth as wide as the real one. Its area:",
+       "eq": "2.6 × 2 = 5.2 square metres"
+      },
+      {
+       "t": "How many of yours fit into the real one? One fifth each way makes one twenty-fifth of the area.",
+       "eq": "130 ÷ 5.2 = 25"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the perimeter of the women's kabaddi court?",
+       "a": "12 + 8 + 12 + 8 = 40 metres.",
+       "hint": "Add all four sides."
+      },
+      {
+       "q": "Your diagonals measured {diagA} cm and {diagB} cm. How far apart are they?",
+       "a": "Take the smaller from the bigger. Within 2 or 3 centimetres is good work with a string.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "You walked {courtFeet} foot-lengths round a court whose perimeter is 2.6 + 2 + 2.6 + 2 = 9.2 metres, or 920 cm. About how long is your foot?",
+       "a": "Divide 920 by your number of foot-lengths. Most children's feet come out between 17 and 23 cm.",
+       "hint": "920 ÷ foot-lengths."
+      },
+      {
+       "q": "How many men's kabaddi courts would cover a kho-kho field, by area?",
+       "a": "432 ÷ 130 is a little more than 3: three courts and a bit.",
+       "hint": "130 × 3 = 390."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Cords, pegs and powder",
+     "when": "Roughly 800 to 500 BCE for the oldest Sulbasutras; the dates are uncertain",
+     "text": "Stretching a cord between pegs to lay out a true rectangle is one of the oldest pieces of mathematics we have from India. The Sulbasutras are texts that told builders how to set out brick platforms with cords. The word sulba means cord. The oldest of them, linked with the name Baudhayana, states that the cord stretched along the diagonal of a rectangle makes an area equal to the areas made by its two sides together. Schoolbooks call this the theorem of Pythagoras, though the same fact was known in Mesopotamia and China as well.\n\nWith that rule your court's diagonal can be worked out before any string is laid: 2.6 × 2.6 and 2 × 2 added together make 10.76, and the number which multiplied by itself gives 10.76 is about 3.28. That is where the 328 centimetres came from.\n\nFor most of their history these games were played on bare earth, with the lines scratched by a stick or laid in white powder. The people who marked the ground on a village festival morning were doing cord-and-peg geometry, whether or not anyone called it that."
+    },
+    {
+     "type": "open",
+     "q": "The women's kabaddi court is smaller than the men's, and the halves are shorter. Should it be?",
+     "views": [
+      {
+       "who": "The kabaddi federations' rules, at the time of writing",
+       "view": "Men play on 13 by 10 metres for two halves of 20 minutes. Women play on 12 by 8 metres for two halves of 15 minutes. The reasoning usually given is average body size and reach."
+      },
+      {
+       "who": "Football and badminton",
+       "view": "Women and men play on the same pitch and the same court, for the same length of game. The rules make no difference between them."
+      },
+      {
+       "who": "Volleyball",
+       "view": "The court is the same, but the women's net is set at 2.24 metres and the men's at 2.43. The one thing that is changed is the one thing that depends directly on height."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "draw",
+     "prompt": "Paste or copy your scale drawing of the kabaddi court, 1 cm for each metre, and label the midline, the baulk lines, the bonus lines and the lobbies. Write its area and its perimeter. Beside it write your two diagonal measurements and what they told you."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "n": 10,
+   "title": "How old is kabaddi, really?",
+   "minutes": 30,
+   "question": "People say these games are thousands of years old. How does anyone know?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the timeline. From 1914 onwards there are dates we can check: printed rule books, newspaper reports, photographs. To the left the line goes dotted. Nobody doubts that people played chasing and holding games long before 1914. The trouble is knowing which games, where and how. Today you are a historian, and a historian starts with the oldest person in the house.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M10 40L130 40"
+       ],
+       [
+        "dark",
+        "M16 35L16 45"
+       ],
+       [
+        "dark",
+        "M40 35L40 45"
+       ],
+       [
+        "dark",
+        "M62 35L62 45"
+       ],
+       [
+        "dark",
+        "M88 35L88 45"
+       ],
+       [
+        "dark",
+        "M110 35L110 45"
+       ],
+       [
+        "dark",
+        "M126 35L126 45"
+       ],
+       [
+        "fold",
+        "M2 40L10 40"
+       ],
+       [
+        "cut",
+        "M40 14L110 14M107.4 12.6L110 14L107.4 15.4"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        54,
+        "1914"
+       ],
+       [
+        40,
+        30,
+        "1936"
+       ],
+       [
+        62,
+        54,
+        "1955"
+       ],
+       [
+        88,
+        30,
+        "1990"
+       ],
+       [
+        110,
+        54,
+        "2014"
+       ],
+       [
+        126,
+        30,
+        "2025"
+       ],
+       [
+        8,
+        20,
+        "?"
+       ],
+       [
+        70,
+        10,
+        "written records"
+       ],
+       [
+        46,
+        68,
+        "before this: stories and claims"
+       ]
+      ],
+      "caption": "A timeline from 1914 to 2025 with marks at 1914, 1936, 1955, 1990, 2014 and 2025. To the left of 1914 the line is dotted and marked with a question mark: before the written records there are only stories and claims."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Interview an elder",
+     "need": "Paper and a pencil, and the oldest person you can reach: a grandparent, a great-aunt, a neighbour. A phone call is fine.",
+     "steps": [
+      {
+       "t": "Ask: what games did you play outdoors when you were my age? Write every name exactly as they say it, in their language."
+      },
+      {
+       "t": "Pick one game and ask: where did you play it? Who played: girls and boys together, or apart? Until what age? Who taught you?"
+      },
+      {
+       "t": "Ask for the rules. Listen for one rule that is different from the way you play or from what you have learnt in these sessions. Write that rule down."
+      },
+      {
+       "t": "Ask: about what year was that, and in which village or town? Write it down. You have just made a historical record: a named witness, a place, a date and a description."
+      }
+     ],
+     "record": [
+      {
+       "k": "elderGame",
+       "label": "The game, in their words",
+       "unit": ""
+      },
+      {
+       "k": "elderWhere",
+       "label": "Where and about when they played it",
+       "unit": ""
+      },
+      {
+       "k": "elderRule",
+       "label": "One rule that was different",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of these is the most honest answer to 'How old is kabaddi?'",
+     "options": [
+      "Exactly 4,000 years",
+      "Nobody knows. Games like it are surely very old; the written rules are about a hundred years old",
+      "It was invented for television in 2014"
+     ],
+     "answer": 1,
+     "why": "The second. You will see '4,000 years' written in many places, but always without the evidence that would let anyone check it. What can be checked is that the rules were written down in Maharashtra in the 1920s. And 2014 is when a league began, not the game: your elder may well have played it decades before that."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1900,
+      "max": 2025,
+      "start": 1914,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1900,
+         1919
+        ],
+        "say": "1914: the first kho-kho matches under written rules are played at the Deccan Gymkhana, a sports club in Pune."
+       },
+       {
+        "at": [
+         1920,
+         1935
+        ],
+        "say": "The 1920s: kabaddi rules are written down in Maharashtra, and the kho-kho rules are printed in 1924. In 1928 India's hockey team wins a first Olympic gold."
+       },
+       {
+        "at": [
+         1936,
+         1949
+        ],
+        "say": "1936: a group of 35 from the Hanuman Vyayam Prasarak Mandal, a physical-training institute in Amravati, shows kabaddi, kho-kho and mallakhamb in Berlin at the time of the Olympic Games."
+       },
+       {
+        "at": [
+         1950,
+         1981
+        ],
+        "say": "1950: the All India Kabaddi Federation is formed. 1955: the Kho Kho Federation of India. 1959 and 1960: the first national kho-kho championships, for men at Vijayawada and then for women at Kolhapur."
+       },
+       {
+        "at": [
+         1982,
+         1989
+        ],
+        "say": "1982: kho-kho is shown as a demonstration at the Asian Games in New Delhi."
+       },
+       {
+        "at": [
+         1990,
+         2009
+        ],
+        "say": "1990: kabaddi becomes a medal sport at the Asian Games in Beijing, for men only. 1996: the first Asian Kho Kho Championship, in Kolkata."
+       },
+       {
+        "at": [
+         2010,
+         2013
+        ],
+        "say": "2010: women's kabaddi joins the Asian Games, twenty years after the men's. 2012: the first women's Kabaddi World Cup, at Patna."
+       },
+       {
+        "at": [
+         2014,
+         2024
+        ],
+        "say": "2014: the Pro Kabaddi League begins with eight city teams. 2016: a short women's event is played alongside. 2022: a professional kho-kho league begins."
+       },
+       {
+        "at": [
+         2025,
+         2025
+        ],
+        "say": "2025: the first Kho Kho World Cup, in New Delhi, and the second women's Kabaddi World Cup, in Dhaka. India wins all three titles."
+       }
+      ]
+     },
+     "do": "Slide from 1900 to 2025. Find the year your elder was a child and see what had happened by then.",
+     "see": "Everything on this slider can be checked against a document. Notice how often the women's date comes after the men's, and how late the leagues are. Then notice what is missing: every year before 1914."
+    },
+    {
+     "type": "know",
+     "title": "A claim is not a record",
+     "unit": "sci.how-we-know.fair-tests",
+     "text": "Here are things you will read or hear about kabaddi. That it began about 4,000 years ago. That the story of Abhimanyu in the Mahabharata, who broke alone into a ring of enemy warriors and could not get out, describes a raid. That Krishna played it with his friends, and that the young Siddhartha Gautama, who became the Buddha, was good at it. The historian Ronojoy Sen, who has written a history of sport in India, places the game's roots in the Vedic period, between about 1500 and 500 BCE.\n\nWhat should you do with these? Sort them. A story that looks like a raid is a likeness, not a record of a game: Abhimanyu was in a battle. A statement that a famous person played is only as good as the oldest text it can be traced to, and for the Krishna and Buddha stories that text is rarely named. A historian's estimate is a careful judgment, and worth more, but it is still an estimate.\n\nThen ask why the records are so thin. Games of kings and courts, such as chess and dice, were written about, painted and carved. A game that needs no board, no pieces and no building, played by village children and working people, leaves nothing in the ground for anyone to dig up, and for most of history nobody with a pen thought it worth describing. The silence tells you about who did the writing. It does not tell you the game was not there.\n\nSo the honest statement is: kabaddi and kho-kho are very probably old, perhaps very old. How old, and where they first took shape, is not known."
+    },
+    {
+     "type": "math",
+     "title": "Sums on a timeline",
+     "text": "To find how long ago, or how long between, take the earlier year from the later one.",
+     "worked": [
+      {
+       "t": "From the first written-rule kho-kho matches to the first league kabaddi match.",
+       "eq": "2014 − 1914 = 100 years"
+      },
+      {
+       "t": "From men's kabaddi to women's kabaddi at the Asian Games.",
+       "eq": "2010 − 1990 = 20 years"
+      },
+      {
+       "t": "In the first league auction, in 2014, the highest price for a player was 12.8 lakh rupees. In 2023 the highest was 2.6 crore, which is 260 lakh.",
+       "eq": "260 ÷ 12.8 = about 20 times"
+      },
+      {
+       "t": "The league grew from 8 teams to 12.",
+       "eq": "12 − 8 = 4 new teams;  4 ÷ 8 = half as many again"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many years passed between the Berlin display of 1936 and kabaddi becoming a medal sport at the Asian Games in 1990?",
+       "a": "1990 − 1936 = 54 years.",
+       "hint": "Later year − earlier year."
+      },
+      {
+       "q": "Your elder played {elderGame}. If that was in 1965, how many years before the first league match of 2014 was it?",
+       "a": "2014 − 1965 = 49 years. Use your elder's real year if you have it.",
+       "hint": "2014 − the year."
+      },
+      {
+       "q": "The first men's national kho-kho championship was in 1959 and the first World Cup in 2025. How long did players wait?",
+       "a": "2025 − 1959 = 66 years.",
+       "hint": "Later − earlier."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Berlin, 1936",
+     "when": "1936",
+     "text": "In 1936 the Olympic Games were held in Berlin. A group of 35 people from the Hanuman Vyayam Prasarak Mandal, a physical-training institute in Amravati in Maharashtra, travelled there. One of the institute's leaders, Siddhanath Kane, had written to the chief organiser of the Games, Carl Diem, to ask for the chance. They showed kabaddi, kho-kho and mallakhamb, the art of gymnastics on a pole.\n\nYou will often read that kabaddi 'was a demonstration sport at the 1936 Olympics'. The Olympic movement's own account is more careful: the displays were given at a gathering on physical education held alongside the Games, and they were never an official part of them. The group was not part of India's Olympic team.\n\nThose Games were staged by the Nazi government of Germany, which used them to show itself off to the world while it was already persecuting Jewish people and others. The visitors from Amravati went to show their games to the world, and the history of where they showed them should be told whole."
+    },
+    {
+     "type": "history",
+     "title": "The league: what it brought and what it changed",
+     "when": "From 26 July 2014",
+     "text": "The first Pro Kabaddi League match was played on 26 July 2014. There were eight city teams, and Jaipur Pink Panthers won the first title. It was reported that about 43 crore people watched some part of that first season. In 2017 the league grew to twelve teams.\n\nWhat it brought: players, many of them from villages and small towns and from families with little money, could for the first time earn a living, and some a fortune, from kabaddi. Children began to know raiders' and defenders' names.\n\nWhat it changed: the game moved from earth to mats and from bare feet to shoes. A 30-second raid clock went up on the screen. New rules were added to keep every raid tense. After two raids in a row with no points, a team's next raid is 'do-or-die': score or be out. A 'super tackle' gives an extra point when three or fewer defenders bring down a raider. The league's technical director, E. Prasad Rao, has described trying such rules in small local tournaments first.\n\nWhat it has not yet done, at the time of writing, is the same for women. A short women's event with three teams was played in 2016."
+    },
+    {
+     "type": "open",
+     "q": "Did turning kabaddi into a television league make the game better?",
+     "views": [
+      {
+       "who": "The league's organisers and its technical director, E. Prasad Rao",
+       "view": "The new rules were tested before they were used, and each one solves a real problem: slow raids, dull stretches, defenders with no reward for courage."
+      },
+      {
+       "who": "Many players",
+       "view": "Before 2014 even India's best players needed another job. A wage, medical care and a name people know have changed their lives and their families' lives."
+      },
+      {
+       "who": "People who love the older forms",
+       "view": "Kabaddi was many games: on earth, in a circle in Punjab, on beaches, with different rules for bringing players back in. One version on a mat, shaped for the screen, now stands for all of them, and the others get less notice each year."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Write up your interview as a historian would: who told you, when and where they played, the game's name in their words, and the rule that was different. Then make two short lists about kabaddi's past: 'Things we can check' and 'Things people say'. Put at least three items in each."
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "Hockey's long road, and who got to play",
+   "minutes": 35,
+   "question": "How did hockey come to India, and who were the players that people forgot to name?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hockey is a different kind of game from the others in this journey. Kabaddi, kho-kho, lagori and gilli-danda grew here. Hockey in its modern form arrived with the British army, and within fifty years Indians were the best in the world at it. Some of the finest players have come from villages where the first stick was a branch cut from a tree. Today you make a stick of your own.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M8 66L122 66"
+       ],
+       [
+        "paper",
+        "M30 8L34 8L58 56Q60 64 52 64L44 64L44 60L51 60Q54 60 53 56L30 10Z"
+       ],
+       [
+        "dark",
+        "M68 62A4 4 0 1 0 76 62A4 4 0 1 0 68 62Z"
+       ],
+       [
+        "soft",
+        "M92 60L100 60L100 66L92 66Z"
+       ],
+       [
+        "soft",
+        "M106 60L114 60L114 66L106 66Z"
+       ],
+       [
+        "cut",
+        "M72 54Q84 40 96 54"
+       ]
+      ],
+      "text": [
+       [
+        86,
+        22,
+        "rolled newspaper"
+       ],
+       [
+        72,
+        74,
+        "sock ball"
+       ],
+       [
+        112,
+        52,
+        "slippers"
+       ]
+      ],
+      "caption": "A hockey stick made of rolled newspaper with a bent end, a ball made of rolled socks, and slippers set out in a line to weave the ball through."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Newspaper stick, sock ball",
+     "need": "Four or five sheets of newspaper, sticky tape, a pair of socks rolled into a ball, five slippers, and a helper to count seconds.",
+     "steps": [
+      {
+       "t": "Roll the newspaper sheets together into a tight stick as long as from the floor to your hip. Tape it along its length. Bend the last hand-length to one side and tape the bend so that it stays. That is your stick."
+      },
+      {
+       "t": "Set five slippers in a line, two steps apart. With the stick, push the sock ball in and out between them to the end and back. Small taps, ball close to the stick. Your helper counts the seconds. This is try number 1."
+      },
+      {
+       "t": "Do it five more times. Do not hurry: aim to keep the ball close. Your helper counts the seconds on the last one, try number 6."
+      },
+      {
+       "t": "Compare the two times. Then try it once with your other hand lower on the stick, and see how strange it feels."
+      }
+     ],
+     "record": [
+      {
+       "k": "drib1",
+       "label": "Weave with the ball, first try",
+       "unit": "s"
+      },
+      {
+       "k": "drib6",
+       "label": "Weave with the ball, sixth try",
+       "unit": "s"
+      }
+     ],
+     "safety": "Keep the stick below your knees at all times, and play on a floor with nothing breakable nearby."
+    },
+    {
+     "type": "predict",
+     "q": "Is hockey India's official national game?",
+     "options": [
+      "Yes, it is written in the Constitution",
+      "No. The government has said that it has not declared any sport to be the national game",
+      "Yes, since the gold medal of 1928"
+     ],
+     "answer": 1,
+     "why": "Almost everyone is taught that hockey is the national game, and many quiz books say so. In 2012 a schoolgirl from Lucknow, Aishwarya Parashar, wrote to the government under the Right to Information Act to ask for the order that made it so. The sports ministry replied that no sport has been declared the national game. It is a good example of a 'fact' repeated so often that nobody checks it. Hockey earned its place in people's hearts through eight Olympic gold medals, without needing any official title."
+    },
+    {
+     "type": "people",
+     "who": "Dhyan Chand, Roop Singh and Jaipal Singh Munda",
+     "when": "Dhyan Chand lived 1905 to 1979; the Olympic golds were in 1928, 1932 and 1936",
+     "where": "Allahabad and Jhansi; Amsterdam, Los Angeles, Berlin",
+     "text": "Dhyan Chand joined the army as a teenager in 1922 and learnt his hockey there. The story told about his name is that he practised at night, after duty, by the light of the moon, and his friends began to call him Chand, which means moon. He played in three Olympic Games and India won gold at all three. In the 1936 final India beat Germany 8 goals to 1. Newspapers gave him more goals in that match than he claimed for himself: in his own book he says he scored three. His younger brother Roop Singh played beside him in 1932 and 1936. Dhyan Chand's birthday, 29 August, is India's National Sports Day.",
+     "credit": "The captain of the 1928 team, the first to win gold, was Jaipal Singh Munda, an adivasi from a village near Khunti in what is now Jharkhand, who had studied at Oxford. He did not play in the last matches of that tournament, and accounts differ about why. He went on to lead the movement for adivasi rights and for a state of Jharkhand, and sat in the assembly that wrote India's Constitution. He is far less remembered as a hockey player than he should be."
+    },
+    {
+     "type": "people",
+     "who": "Rani Rampal and the Indian women's team",
+     "when": "Born 1994; the Tokyo Olympic Games were played in 2021",
+     "where": "Shahabad Markanda, Haryana; Tokyo",
+     "text": "Rani Rampal grew up in Shahabad Markanda, a small town in Haryana. Her father pulled a cart for a living and the family struggled to pay for her hockey. She first played for India at 14. In 2021 she captained the team at the Tokyo Olympic Games. They lost their first three matches, then fought their way into the quarter-final and beat Australia, one of the strongest teams in the world, 1 goal to 0. They finished fourth, one match short of a medal: the best an Indian women's team had done since women's hockey first entered the Olympics in 1980, when India also came fourth.",
+     "credit": "Indian women had been winning for a long time with little notice. A team captained by Suraj Lata Devi of Manipur won the Commonwealth Games gold in 2002. The 1974 team finished fourth at the women's World Cup, and few people today can name one of its players."
+    },
+    {
+     "type": "people",
+     "who": "Salima Tete, Nikki Pradhan, Deep Grace Ekka; Dilip Tirkey, Michael Kindo, Sylvanus Dung Dung",
+     "when": "1970s to today",
+     "where": "Simdega and Khunti in Jharkhand; Sundargarh in Odisha",
+     "text": "Three districts in the forested hills where Jharkhand and Odisha meet have sent a remarkable number of players to India's teams, most of them from adivasi families: Munda, Oraon, Kharia and others. In the Tokyo women's team were Salima Tete from a village in Simdega, Nikki Pradhan from Khunti, the first woman hockey player from Jharkhand to play at an Olympics, and Deep Grace Ekka from Sundargarh. Salima Tete later captained India. Reports about several of these players say they began on rough ground with sticks cut from bamboo or branches.\n\nAmong the men, Dilip Tirkey of Sundargarh played in three Olympic Games, captained India and later became the head of the national hockey body. Michael Kindo was in the team that won the World Cup in 1975, and Sylvanus Dung Dung of Simdega in the team that won Olympic gold in 1980.\n\nWhy there? Many accounts say that mission schools set up in the region in the 1800s took up hockey early, and that village tournaments, some with a goat or a rooster as the prize, kept it alive. People who live there often add something simpler: everyone plays, so everyone learns. Since 2018 the state of Odisha has been the sponsor of India's national hockey teams.",
+     "credit": "For much of the last century players from these districts were picked late, paid little and written about less than players from big cities. The school teachers and village organisers who ran the tournaments are almost entirely unnamed."
+    },
+    {
+     "type": "history",
+     "title": "How hockey took root",
+     "when": "1885 to today",
+     "text": "Stick-and-ball games are old and were played in many parts of the world. The game with today's rules took shape in England in the 1800s and came to India with the British army. A hockey club was formed in Calcutta in 1885. Two tournaments that are still remembered began soon after: the Beighton Cup in Calcutta in 1895 and the Aga Khan Cup in Bombay in 1896. Indian soldiers, railway workers and students took up the game. The Indian Hockey Federation was formed in 1925.\n\nThree years later India sent a team to the Amsterdam Olympics and won gold without letting in a single goal. India's men won the Olympic gold eight times between 1928 and 1980. For a country under foreign rule until 1947, beating the world, and from 1948 beating Britain itself, at a game the rulers had brought, mattered far beyond sport.\n\nThen the medals stopped. From 1976 the Olympic game was played on artificial turf, not grass. Many players and writers hold that this hurt India, whose skills had been formed on grass and whose players had few turf fields to train on. Others point to poor organisation. India's men returned to the Olympic podium with bronze medals in 2021 and 2024."
+    },
+    {
+     "type": "history",
+     "title": "Who got to play",
+     "when": "Look at the gaps",
+     "text": "Go back to the dates you have met. Men's national kho-kho: 1959. Women's: 1960. Men's kabaddi at the Asian Games: 1990. Women's: 2010. A men's kabaddi league: 2014. A women's league of the same size: not yet, at the time of writing. In each case the women were already playing. What came late was the tournament, the money and the notice.\n\nThink about what your elder told you. In many places small girls and boys played lagori and kho-kho together in the lane, and then, at an age that the grown-ups decided, the girls were called indoors and the boys were not. Nothing about the games had changed, and nothing about the girls' skill. If your elder's story was different, write that down too: it is evidence.\n\nOther players have been left at the edge as well. A National Para Kabaddi Championship, for players with limb disabilities, was held for the third time in January 2026 at Visakhapatnam, with teams from twenty states. So far it has been for men only. And every harvest season there are village tournaments in kabaddi and kho-kho all over India that no newspaper covers, where most of India's players actually play."
+    },
+    {
+     "type": "open",
+     "q": "Should girls and boys play in the same team?",
+     "views": [
+      {
+       "who": "Korfball, a ball game invented in 1902 by the Amsterdam school teacher Nico Broekhuysen",
+       "view": "Every team must have equal numbers of women and men: it is written into the rules. The game was designed from the start so that the two play together."
+      },
+      {
+       "who": "Most sports federations, including those of kabaddi, kho-kho and hockey",
+       "view": "Separate events for women and men from the teenage years on. The reason usually given is that after puberty average differences in size and strength would shut most women out of mixed top-level teams in contact and sprinting games."
+      },
+      {
+       "who": "Many coaches of children's sport, and most streets",
+       "view": "Before the teenage years the differences between one child and another are far bigger than any difference between girls and boys. Children's teams can be mixed, and street games nearly always have been."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "Write your two weaving times and one sentence about what five tries of practice did. Then make a page for one player who is seldom remembered: someone from today's session, or the elder you interviewed, or a player from your own town. Write their name, where they are from, what they did, and why you think they were left out of the usual story."
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "n": 12,
+   "title": "Your street, your game",
+   "minutes": 40,
+   "question": "Where can we still play, and can I make an old game fairer for everyone who joins?",
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stand at your window or your gate and look at the ground outside as a player would. Where could eight children play lagori? Where is there a clear run of twenty steps? What is in the way: parked scooters, a drain, a busy road? Your elder may have told you that the whole lane was once a playground. Today you find out what is left, and then you put a game back into it.",
+     "pic": {
+      "k": "draw",
+      "w": 140,
+      "h": 96,
+      "items": [
+       [
+        "paper",
+        "M6 6H134V84H6Z"
+       ],
+       [
+        "soft",
+        "M6 36H134V48H6Z"
+       ],
+       [
+        "soft",
+        "M60 6H72V84H60Z"
+       ],
+       [
+        "fill",
+        "M12 12H52V30H12Z"
+       ],
+       [
+        "fill",
+        "M80 12H126V30H80Z"
+       ],
+       [
+        "fill",
+        "M12 54H52V78H12Z"
+       ],
+       [
+        "thin",
+        "M80 54H126V78H80Z"
+       ],
+       [
+        "red",
+        "M8 42L132 42"
+       ],
+       [
+        "fold",
+        "M66 8L66 82"
+       ],
+       [
+        "dark",
+        "M101 66A2 2 0 1 0 105 66A2 2 0 1 0 101 66Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        22,
+        "homes"
+       ],
+       [
+        103,
+        22,
+        "shop"
+       ],
+       [
+        32,
+        67,
+        "homes"
+       ],
+       [
+        103,
+        60,
+        "open ground"
+       ],
+       [
+        103,
+        74,
+        "play here?"
+       ],
+       [
+        26,
+        34,
+        "busy road"
+       ],
+       [
+        66,
+        91,
+        "quiet lane"
+       ]
+      ],
+      "caption": "A simple map from above: a busy road crossing a quiet lane, blocks of homes, a shop, and one open piece of ground marked as a place where children might play."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Map where you can play",
+     "need": "A grown-up to walk with you, paper on something stiff, a pencil, and three colours.",
+     "steps": [
+      {
+       "t": "Walk your street or your building's compound with the grown-up. Draw it from above, as a bird would see it: the road, the lanes, the buildings, any open ground, any big tree."
+      },
+      {
+       "t": "Colour each open place. Green: children could play here now. Yellow: only with a grown-up watching, or only at some times of day. Red: traffic, never."
+      },
+      {
+       "t": "For the biggest green or yellow place, pace out its length and its width in big steps and write the numbers on the map."
+      },
+      {
+       "t": "Stand somewhere safe beside the nearest road for five minutes and tally every vehicle that passes. If you can, do it again at a different time of day."
+      }
+     ],
+     "record": [
+      {
+       "k": "placesGreen",
+       "label": "Green places on your map",
+       "unit": "places"
+      },
+      {
+       "k": "bigLong",
+       "label": "Biggest play place: length",
+       "unit": "steps"
+      },
+      {
+       "k": "bigWide",
+       "label": "Biggest play place: width",
+       "unit": "steps"
+      },
+      {
+       "k": "vehicles5",
+       "label": "Vehicles passing in five minutes",
+       "unit": "vehicles"
+      }
+     ],
+     "safety": "Do the walk and the vehicle count with a grown-up, standing well back from the road."
+    },
+    {
+     "type": "try",
+     "title": "Teach a game, change one rule",
+     "need": "At least three other people (family counts), your biggest green or yellow place, and the kit for one game: seven stackable things and a soft ball for lagori, or chalk for a small kho-kho lane or a kabaddi midline, or paper gillis and rulers.",
+     "steps": [
+      {
+       "t": "Choose one game from this journey. Gather your players. Some of them will never have played it: good."
+      },
+      {
+       "t": "Teach it in three sentences and one showing: what you are trying to do, how you get out, how you score. Then play one slow practice round and answer questions."
+      },
+      {
+       "t": "Play five rounds by the old rules. Keep a tally of which side won each round, and watch closely: who never gets a turn? Who is always out first? Who stops smiling?"
+      },
+      {
+       "t": "Now change ONE rule to make the game fairer. Some ideas: smaller players throw from a nearer line. The side that lost the last round chooses first. Every player must raid once before anyone raids twice. A tag counts only below the knee. Agree the change with everyone."
+      },
+      {
+       "t": "Play five more rounds with the new rule. Tally again. Afterwards ask each player one question: was that fairer, and was it still fun?"
+      }
+     ],
+     "record": [
+      {
+       "k": "gameTaught",
+       "label": "The game you taught",
+       "unit": ""
+      },
+      {
+       "k": "ruleChanged",
+       "label": "The one rule you changed",
+       "unit": ""
+      },
+      {
+       "k": "oldWins",
+       "label": "Rounds won by the stronger side, out of 5, old rules",
+       "unit": "rounds"
+      },
+      {
+       "k": "newWins",
+       "label": "Rounds won by that same side, out of 5, new rule",
+       "unit": "rounds"
+      }
+     ],
+     "safety": "A soft ball, open space, no vehicles. Kabaddi for today is touch only: a raider who is touched by a defender is caught, with no holding and no pulling. A grown-up stays nearby."
+    },
+    {
+     "type": "predict",
+     "q": "You want to know whether your new rule made the game fairer. Which plan will tell you?",
+     "options": [
+      "Change three rules at once and see whether people like it",
+      "Change one rule, play the same number of rounds both ways with the same players, and compare the tallies",
+      "Ask the side that won"
+     ],
+     "answer": 1,
+     "why": "If you change three things you can never tell which one made the difference. If you ask only the winners you will hear that everything is fine. One change, the same players, the same number of rounds, and a count: that is a fair test, the same idea as the car and the box in session 5, where you changed the mass and nothing else. Asking everyone how it felt matters as well, because a game can be perfectly even and no fun at all."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Length of your biggest play place, in big steps",
+      "min": 3,
+      "max": 45,
+      "start": 12,
+      "unit": "steps",
+      "show": [
+       {
+        "at": [
+         3,
+         6
+        ],
+        "say": "Room for the paper gilli and the ruler lever, for the coin game of kho-kho on the ground, and for chanting practice. Small games are still games."
+       },
+       {
+        "at": [
+         7,
+         12
+        ],
+        "say": "Room for lagori with a throwing line five steps from the pile, if nothing breakable stands behind it."
+       },
+       {
+        "at": [
+         13,
+         20
+        ],
+        "say": "Room for a half-size kabaddi court for touch kabaddi, or a kho-kho lane with four sitters and one pole made from a water bottle."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "About the length of a full kabaddi court, which is 13 metres. A child's big step is roughly half a metre to two thirds of a metre, so measure with a tape if you want to be sure."
+       },
+       {
+        "at": [
+         31,
+         45
+        ],
+        "say": "Getting on for a full kho-kho field, 27 metres long. Space like this in a town is rare and precious. Who looks after it, and who decides who may use it?"
+       }
+      ]
+     },
+     "do": "Slide to the length of your own biggest play place and read which games fit there.",
+     "see": "Most of these games can be shrunk to fit the space you have. The rules that matter, one breath, no turning back, seven stones, do not need a full-size ground."
+    },
+    {
+     "type": "know",
+     "title": "Where did the street games go?",
+     "unit": "sci.me-and-others.playing-fair",
+     "text": "Ask in almost any Indian town and older people will say that children played in the lanes far more than they do now. Nobody kept a count, so be careful with that claim. But the reasons people give are easy to see on your own map. There are many more vehicles, moving and parked. Open plots have been built on. Children's days hold more school, more tuition and more screens. And many parents are more afraid of traffic and of strangers than their own parents were.\n\nThese games ask for almost nothing: a ball of rags, seven stones, a stick, a line in the dust. What they cannot do without is ground and other children. When the ground goes, the game goes, however cheap the kit.\n\nSome people are putting the ground back. In Bristol in England in 2009, two neighbours, Alice Ferguson and Amy Rose, closed their street to cars for a few hours so that the children could play, and the idea, called Playing Out, spread to hundreds of streets. In Gurugram in Haryana, from November 2013, a main road was closed to motor traffic on Sunday mornings for walking, cycling and games. It was called Raahgiri Day, and other Indian cities copied it. The United Nations Convention on the Rights of the Child, which India agreed to in 1992, says in Article 31 that every child has the right to play.\n\nA game is fair when everyone who joins has a real chance and knows the rules beforehand. Street games have always been adjusted to make that true: a nearer line for the small ones, a second try for the newcomer. Changing a rule for fairness is not cheating. It is the oldest tradition these games have."
+    },
+    {
+     "type": "math",
+     "title": "Was it fairer? Does it fit?",
+     "text": "A perfectly even game between two sides would be won half the time by each. Count how far each tally is from even.",
+     "worked": [
+      {
+       "t": "Under the old rules the older children's side won 5 rounds out of 5. Meenakshi's new rule: the younger side throws from a line two steps nearer. Then the older side won 3 out of 5.",
+       "eq": "5/5 before, 3/5 after"
+      },
+      {
+       "t": "The nearest to even that 5 rounds can come is 3 against 2. Her rule moved the game from as uneven as possible to as even as possible."
+      },
+      {
+       "t": "Five rounds is a small number: remember the coin. Over 20 rounds with the new rule the older side won 11.",
+       "eq": "11/20, just over half"
+      },
+      {
+       "t": "Her play place is 18 big steps long. One of her steps is 60 cm.",
+       "eq": "18 × 60 = 1,080 cm = 10.8 m"
+      },
+      {
+       "t": "Does a full kabaddi court, 13 metres, fit? How far short is it?",
+       "eq": "13 − 10.8 = 2.2 m too short"
+      },
+      {
+       "t": "So she marks a court at three quarters of full size.",
+       "eq": "13 × 3 ÷ 4 = 9.75 m long;  10 × 3 ÷ 4 = 7.5 m wide"
+      }
+     ],
+     "ask": [
+      {
+       "q": "With the old rules the stronger side won {oldWins} rounds out of 5. With your new rule they won {newWins}. Which tally is closer to even?",
+       "a": "Even would be 2 or 3 out of 5. Whichever of your numbers is nearer to that is the fairer game, as far as five rounds can show.",
+       "hint": "How far is each number from 2½?"
+      },
+      {
+       "q": "Your place is {bigLong} steps long. Measure one of your big steps in centimetres. How long is the place in metres?",
+       "a": "Steps × centimetres in one step, then divide by 100.",
+       "hint": "Multiply first, then turn centimetres into metres."
+      },
+      {
+       "q": "You counted {vehicles5} vehicles in five minutes. At that rate, how many would pass in an hour?",
+       "a": "An hour is 12 lots of five minutes, so multiply your count by 12.",
+       "hint": "60 ÷ 5 = 12."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Who does a street belong to?",
+     "views": [
+      {
+       "who": "Playing Out in Britain and the organisers of Raahgiri Day in India",
+       "view": "A street is public space. For a few hours a week it can be given to the people who live on it, children first, and traffic can go round."
+      },
+      {
+       "who": "People who must get through: drivers, delivery workers, shopkeepers, ambulance crews",
+       "view": "Streets carry people to work, goods to shops and the sick to hospital. A closed street moves the traffic onto someone else's street."
+      },
+      {
+       "who": "Town planners who study how children get about",
+       "view": "Closing a street for a morning is a start. The lasting answer is slower traffic, footpaths and small open grounds within walking distance of every home, and in most Indian cities these are being lost faster than they are made."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "The last pages of your games book. Paste in your play map. Write up your game as a report: the game you taught, the players, the old rule, the one rule you changed and why, both tallies, and what the players said. Finish with your verdict: would you keep the new rule?"
+    },
+    {
+     "type": "notebook",
+     "kind": "write",
+     "prompt": "One more page: 'Questions nobody has answered yet'. Start with three from this journey, such as how old kabaddi is, whether bare feet or shoes are better, and whether a coin is exactly fair, and add at least two of your own."
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Games",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: how many times they can say 'kabaddi' on one breath, their own sprint speed and which half of the dash was faster, a drawing of their centre of gravity, the kho-kho chain with every order of three toys listed, a table from the car-and-box test, a pulse graph and two balloon measurements, a labelled gilli lever with their best hit in metres, tallies of throws and coin tosses written as fractions, a kabaddi court drawn to scale and checked by its diagonals, an interview with an elder written up as a historical record, a page for a player who is seldom remembered, and a map of where the children of their street can play. Last comes the real thing they made: an old game taught to new players, one rule changed for fairness, and a report with tallies showing what the change did. They also have a list of questions that nobody has answered yet."
+ }
+}

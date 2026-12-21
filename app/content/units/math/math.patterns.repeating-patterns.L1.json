@@ -124,7 +124,8 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The part that repeats",
@@ -160,7 +161,8 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "How to work out what comes next",
@@ -182,7 +184,8 @@
      "🍃🍃🌼🍃🍃🌼🍃"
     ],
     "answer": "?"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The same pattern in different things",
@@ -237,7 +240,8 @@
       "B"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "A part can have the same thing twice",
@@ -289,7 +293,11 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Finding a wrong piece or a missing piece",
@@ -325,7 +333,8 @@
       "🔵"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Patterns in time: day and night, the week, the year",
@@ -351,7 +360,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Other living beings make patterns too",
@@ -396,7 +406,8 @@
       "tuk"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Can you ever be sure what comes next?",
@@ -426,7 +437,8 @@
      "🔴🔵🔴🔵"
     ],
     "answer": "?"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3045,7 +3057,8 @@
    ],
    "a": 1,
    "why": "Ta, ki, ta. It is 3 sounds long and it comes twice. Picking 'ta, ki' leaves out the last ta of each part.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",

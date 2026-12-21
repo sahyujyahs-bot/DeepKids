@@ -165,7 +165,7 @@
    "term": "Strength",
    "meaning": "How much pulling or weight a material can take before it breaks or tears.",
    "example": "Brown paper bags hold more than tissue paper before they tear.",
-   "art": "A brown paper bag full of fruit beside a torn tissue."
+   "art": "A brown paper bag full of fruit sitting on a table, holding firm. Beside it a torn tissue with a ragged edge, a few fruit spilled. Simple, bright, clear."
   },
   {
    "term": "Stretchy (elastic)",
@@ -195,7 +195,7 @@
    "term": "Polymer",
    "meaning": "A material made of very long chain-like molecules, like strings of beads. Rubber, plastic, cotton and silk are polymers.",
    "example": "A rubber band is made of long, tangled chains that straighten out when you pull it.",
-   "art": "A zoom from a rubber band into a tangle of long bead chains, like cooked noodles."
+   "art": "A rubber band at the left, with a zoom circle leading to a magnified tangle of long bead chains, like cooked noodles. Arrows show the chains stretching out. Simple and clear."
   },
   {
    "term": "Crack",
@@ -207,7 +207,7 @@
    "term": "Standard",
    "meaning": "An agreed way of testing, or an agreed size, that everyone uses. Then tests in different places can be compared.",
    "example": "Helmets for scooters in India must pass tests and carry the ISI mark.",
-   "art": "A scooter helmet with a small ISI mark sticker on the back."
+   "art": "A scooter helmet seen from behind, with a small ISI mark sticker on its back shell. The mark is clear and drawn large enough to see. Bright colours, plain background."
   },
   {
    "term": "Atom",
@@ -229,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "A planning board with three columns, drawn as pictures: a hand swapping cloths (change), a padlock over a cup, spoon and timer (keep the same), and a measuring cup with a number (measure).",
-   "context": "This card explains the main idea of the whole unit: how to make a test of materials fair, so you can trust what it tells you."
+   "context": "This card explains the main idea of the whole unit: how to make a test of materials fair, so you can trust what it tells you.",
+   "tier": "req"
   },
   {
    "concept": "Writing results in a table",
@@ -284,7 +285,8 @@
      ]
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why we repeat a test three times",
@@ -322,7 +324,8 @@
      }
     ]
    },
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "Measuring, not just saying",
@@ -336,7 +339,8 @@
    ],
    "perspectives": [],
    "art": "A ruler, a medicine cup with millilitre lines, and a neat stack of identical one-rupee coins, beside an old Indus Valley brick and a little cube-shaped stone weight.",
-   "context": "Words like 'strong' and 'quite wet' mean different things to different people. This card explains why scientists turn them into numbers."
+   "context": "Words like 'strong' and 'quite wet' mean different things to different people. This card explains why scientists turn them into numbers.",
+   "tier": "req"
   },
   {
    "concept": "Why we need units, and why hand spans are not enough",
@@ -349,7 +353,8 @@
     "A tailor in a village shop uses a measuring tape in centimetres, so the cloth is the same length for every customer."
    ],
    "perspectives": [],
-   "art": "A child and a grown-up each measuring the same table with their hand spans and getting different numbers, then a ruler showing the same number of centimetres for both."
+   "art": "A child and a grown-up each measuring the same table with their hand spans and getting different numbers, then a ruler showing the same number of centimetres for both.",
+   "tier": "rec"
   },
   {
    "concept": "Why some materials keep water out",
@@ -364,7 +369,8 @@
    "perspectives": [],
    "art": "A magnified view of three cloths side by side: a loose knitted sweater with big holes, a tight jeans weave with tiny gaps, and a smooth umbrella cloth with one pinhole and a drop under it.",
    "context": "In the umbrella patch test, some cloths let rain through and some keep it out, and thickness is not what matters. This card explains why, down to the tiniest bits of water.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why some materials soak up water",
@@ -378,7 +384,8 @@
    ],
    "perspectives": [],
    "art": "A paper towel strip hanging in coloured water, the colour climbing up it, with a magnified circle of water creeping between fibres.",
-   "context": "In the climbing water test, water creeps up some materials faster than others. This card explains the pull behind it."
+   "context": "In the climbing water test, water creeps up some materials faster than others. This card explains the pull behind it.",
+   "tier": "req"
   },
   {
    "concept": "Three more properties: floating, bending and seeing through",
@@ -392,7 +399,8 @@
     "You can see your hand through a clear plastic bottle, only a blur through butter paper, and nothing through a steel plate."
    ],
    "perspectives": [],
-   "art": "Three small scenes: a wooden stick floating beside a sunk pebble in a tub, a cane strip bending under a coin, and a glass, a butter paper and a card held over a black dot."
+   "art": "Three small scenes: a wooden stick floating beside a sunk pebble in a tub, a cane strip bending under a coin, and a glass, a butter paper and a card held over a black dot.",
+   "tier": "rec"
   },
   {
    "concept": "Why strips of the same paper tear at different numbers",
@@ -407,7 +415,8 @@
    "perspectives": [],
    "art": "A paper napkin held up to the light, its thin bright patches and thick dark patches showing, with three torn strips below it, each torn at a different thin patch.",
    "context": "In the width test, strips cut from the same napkin held different numbers of coins. This card explains why pieces of the same material are not all equally strong.",
-   "how": "e3"
+   "how": "e3",
+   "tier": "rec"
   },
   {
    "concept": "Why things tear where there is a crack",
@@ -420,9 +429,10 @@
     "Engineers drill a small round hole at the end of a crack in metal. A round end stops the pull from crowding at a sharp tip."
    ],
    "perspectives": [],
-   "art": "A milk packet with a 'tear here' notch, and a magnified view of a crack tip with many arrows crowding into its sharp point.",
+   "art": "Left: a milk packet with a 'tear here' notch at the top. Right: a magnified circle of a crack tip, with many arrows crowding into its sharp point. A line joins notch to circle. Simple, clear.",
    "context": "Why does a packet tear easily at its notch but not anywhere else? This card explains what cracks do to the strength of a material.",
-   "how": "a7"
+   "how": "a7",
+   "tier": "rec"
   },
   {
    "concept": "Hard is not the same as strong",
@@ -436,7 +446,8 @@
    ],
    "perspectives": [],
    "art": "A ladder with ten rungs, from a soft chalky lump of talc at the bottom to a sparkling diamond at the top, and a fingernail, a key and a glass bangle placed beside the rungs they reach.",
-   "context": "Is the hardest material also the strongest? This card explains the scratch test, and why hard and strong are different properties."
+   "context": "Is the hardest material also the strongest? This card explains the scratch test, and why hard and strong are different properties.",
+   "tier": "opt"
   },
   {
    "concept": "Why things break after bending again and again",
@@ -461,7 +472,11 @@
     }
    ],
    "art": "A paper clip being bent back and forth by two fingers, with a magnified view of a tiny crack growing a little at each bend.",
-   "context": "A paper clip does not break on the first bend, but it does on the twentieth. This card is about why, and about what scientists still argue over."
+   "context": "A paper clip does not break on the first bend, but it does on the twentieth. This card is about why, and about what scientists still argue over.",
+   "tier": "opt",
+   "quiz": [
+    17
+   ]
   },
   {
    "concept": "Testing without breaking: the tap test",
@@ -475,7 +490,11 @@
    ],
    "perspectives": [],
    "art": "An old railway platform with a wheel tapper in uniform tapping a train wheel with a long hammer, and sound waves drawn coming from the wheel.",
-   "context": "Some tests break the thing being tested. This card is about tests that check materials without harming them, from potters to railways."
+   "context": "Some tests break the thing being tested. This card is about tests that check materials without harming them, from potters to railways.",
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Why materials hold together at all",
@@ -488,7 +507,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps, from a paper strip holding coins, to tangled fibres, to one fibre made of long chains, to chains holding hands with little electric sparks between them.",
-   "context": "Why does a paper strip hold coins at all, instead of falling apart? This card zooms deep inside a material to find out."
+   "context": "Why does a paper strip hold coins at all, instead of falling apart? This card zooms deep inside a material to find out.",
+   "tier": "opt"
   },
   {
    "concept": "Nature's long test: living materials",
@@ -502,7 +522,8 @@
    ],
    "perspectives": [],
    "art": "A spider's web with dew drops, a seashell open to show its rainbow mother-of-pearl, and a close-up of the shell like a brick wall with a crack winding around the bricks.",
-   "context": "People test materials in labs. This card is about materials that nature has been testing for millions of years, inside living things."
+   "context": "People test materials in labs. This card is about materials that nature has been testing for millions of years, inside living things.",
+   "tier": "opt"
   },
   {
    "concept": "The strongest material in the universe?",
@@ -522,8 +543,9 @@
      "explanation": "The models are a good start, but no one can test them directly. Watching neutron stars, and the ripples in space they make when they crash, may one day check the idea."
     }
    ],
-   "art": "A tiny glowing neutron star beside a city skyline for size, with a magnified circle showing its crust shaped like lasagne sheets and spaghetti tubes.",
-   "context": "This card follows the question 'what is strongest?' out into space, to a material nobody can ever test by hand."
+   "art": "A tiny glowing neutron star beside a city skyline for size; a magnified circle shows its crust like lasagne sheets and spaghetti tubes. Dark space background, simple, bright colours.",
+   "context": "This card follows the question 'what is strongest?' out into space, to a material nobody can ever test by hand.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -710,7 +732,7 @@
    "Agnes's home-made instrument: a long tin tray of water, a sliding tin strip across it, and a button hanging from a little balance.",
    "Agnes at the lamp-lit table, frowning at a notebook of jumbled numbers, a cough from the dark doorway.",
    "Agnes sliding the tin strip along the water to sweep it clean, the window shut, everything neatly in its place.",
-   "A printed page of the journal Nature from 1891 with her name on it, beside her notebook open at a page of steady numbers."
+   "A printed page of the journal Nature from 1891 with her name at the foot, lying beside an open notebook showing a page of steady rows of numbers. Wooden desk, simple, warm light."
   ]
  },
  "games": [
@@ -2250,7 +2272,8 @@
      "art": "A square of umbrella cloth over a tumbler with one drop hanging underneath, right below a tiny pinhole.",
      "caption": "4. Make one pinhole in a waterproof cloth. Where does the rain get through?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Umbrella Patch Test: which cloth keeps the rain out?\": 4 kinds of cloth from old clothes, 4 steel tumblers of the same size, 4 rubber bands, small plastic water bottle with its cap, drawing pin, 4 small cups or katoris, medicine cup with millilitre marks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2432,7 +2455,8 @@
      "art": "A child gently placing one-rupee coins into the hanging bag, counting, as the strip begins to tear.",
      "caption": "3. Add coins gently, one at a time. Count until it tears."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Strip Strength Test: which paper holds the most?\": toilet paper, scissors and a ruler, sticky tape, small plastic bag or paper cup with a string handle, paper clip, about 70 coins of one kind, table and a heavy book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2624,7 +2648,8 @@
      "art": "Six torn strips laid side by side on a table, each torn in a different place, with a number of coins written above each.",
      "caption": "3. Add coins until it tears. Note where each one tore."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Width Test: does a strip twice as wide hold twice as much?\": one large paper napkin, ruler, sticky tape, heavy book and a table, small plastic bag with a paper clip opened into a hook, about 60 coins of one kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2816,7 +2841,8 @@
      "art": "A child laying the strips on newspaper and measuring the yellow colour on one with a ruler from the pencil line.",
      "caption": "3. Measure from the line to the top of the colour."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Climbing Water Test: which material soaks up water fastest?\": 3 strips, baking tray or wide dish, few drops of food colouring or ink, long stick, clothes pegs or paper clips, ruler and a timer, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2907,7 +2933,8 @@
      "art": "An empty results table drawn below the boxes, with cloth names down the side and tries across the top.",
      "caption": "3. Draw the results table from your plan."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Planning Board\": sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -3039,7 +3066,8 @@
      "art": "A child placing a one-rupee coin into the tiny cup, counting, the hair stretched thin.",
      "caption": "3. Add coins one at a time until the hair snaps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The One Hair Test\": one long hair from each family member who agrees, pencil, very light paper cup with a thread handle, about 40 one-rupee coins, ruler and a heavy book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -3167,7 +3195,8 @@
      "art": "A child writing the sound meter number in a table with columns for cover and three tries.",
      "caption": "3. Read the number. Do each cover three times."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Muffle Test: which material absorbs sound best?\": phone that can play a steady alarm sound, large steel bowl or a cardboard box, covers, ruler or measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -3299,7 +3328,8 @@
      "art": "A sponge back to full height beside a slice of bread still squashed flat, a ruler beside each.",
      "caption": "3. Lift the books. Wait 1 minute. Did it spring back?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Squash Test: which material springs back?\": things, square of cardboard, three heavy books, ruler, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -3451,7 +3481,8 @@
      "art": "A child dropping a one-rupee coin into the tiny cup, looking closely through a magnifying glass at the knot as the hair snaps there.",
      "caption": "3. Add coins until it snaps. Look where it broke."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Knot Test: does a knot make a hair stronger or weaker?\": six long hairs from one person who agrees, pencil, very light paper cup with a thread handle, about 40 one-rupee coins, ruler, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -3565,7 +3596,8 @@
      "art": "A grown-up's fingers bending a straightened paper clip back and forth, a counter showing 17.",
      "caption": "3. A grown-up bends a clip back and forth. Count until it snaps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tap and Bend: testing without and with breaking\": whole cup and a cracked cup, steel spoon, three paper clips of the same kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -3715,7 +3747,8 @@
      "art": "Close-up of a hanging napkin strip tearing sideways from the tip of its small cut, coins starting to fall.",
      "caption": "3. Watch where each strip tears."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tiny Cut Test: what does one small cut do to a strip?\": one large paper napkin, ruler, sticky tape, small plastic bag with a paper clip opened into a hook, about 40 coins of one kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -3815,7 +3848,8 @@
      },
      "parent": "Make this a real discovery: let your child count first, and do not say why before they see two different numbers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hand Spans or Centimetres?\": table or a desk, 30 cm ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a9",
@@ -3944,7 +3978,8 @@
      ],
      "think": "A glass window is transparent, butter paper is translucent, and a wooden door is opaque. Which one would you put in a window, and which in a door? Why?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a tub of water, six small objects, four strips of different materials, a 30 cm ruler, a one-rupee coin, a book, and a white sheet with a thick black dot. Each apart, bright notebook style."
   }
  ],
  "projects": [
@@ -4127,7 +4162,8 @@
      "art": "A child holding up a colourful report card with a table, stars and rupee signs, the family listening.",
      "caption": "3. Work out the cost per sheet. Share your report card."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Kitchen Towel Report\": kitchen towels of two or three different brands, measuring cup with millilitre marks, bowl of water and a plate, ruler, price and the number of sheets of each roll. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -4216,7 +4252,8 @@
      "art": "Water poured over the covered notebook, then the child holding up a dry tissue from inside, smiling.",
      "caption": "3. Pour the water again. Check the tissue inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Notebook Dry\": old notebook, newspaper, measuring cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -4305,7 +4342,8 @@
      "art": "The twisted toilet paper rope hanging from under the book, holding a heavy bag of coins without breaking.",
      "caption": "3. Hang it and add coins. Can it hold 100?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 100-Coin Strip\": toilet paper, sticky tape, heavy book, about 100 coins of one kind, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c3",
@@ -4383,7 +4421,8 @@
      "kid": "Read how engineers do it. Which of your ideas were close?",
      "think": "Why do you think plane windows have round corners, not sharp ones?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Crack Before It Grows\": old cracked cup or plate and a whole one, spoon, little ink, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -4677,7 +4716,8 @@
    ],
    "a": 0,
    "why": "Testing a few things until they break means the ones people fly in will not break. Picking 'faulty' gets it backwards. The test was to show the wings were good.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -4691,7 +4731,8 @@
    "why": "Hidden flaws differ from clip to clip, so scientists can only say what usually happens. Picking 'always 10' means one try was taken as a rule. That is why we repeat tests.",
    "outcome": 6,
    "how": "a6",
-   "context": "In the tap and bend activity, a grown-up bends three paper clips back and forth and counts the bends until each one snaps."
+   "context": "In the tap and bend activity, a grown-up bends three paper clips back and forth and counts the bends until each one snaps.",
+   "card": 12
   },
   {
    "t": "mcq",

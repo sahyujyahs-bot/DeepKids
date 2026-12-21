@@ -1,0 +1,19 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "The Shivanasamudra falls are near Mysuru. A power station there opened in 1902, one of the first in Asia. It sent power about 140 kilometres to the Kolar Gold Fields."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.opts",
+   "value": [
+    "The flux changes faster, so the push is bigger",
+    "The coil gains extra turns",
+    "The wire gets longer"
+   ]
+  }
+ ]
+}

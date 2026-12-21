@@ -1,0 +1,57 @@
+{
+ "unit": "sci.electricity.static-and-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.concept",
+   "value": "The electric field: a charge changes the space around it, and other charges respond to the field where they are"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.2",
+   "value": "When a charge is suddenly moved, a faraway charge is not affected by the change at once. The change travels outwards through the field at the speed of light."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.hint",
+   "value": "Ask what happens in the gap during the short time after a charge moves and before a faraway charge is affected by the change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.concept",
+   "value": "Unlike charges attract, like charges repel, and the force on each of the two is the same size"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a strip of sticky tape, thread and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil, a few small pieces",
+     "qty": 1,
+     "buy": "b-foil"
+    },
+    {
+     "item": "a steel tumbler or a glass jar to use as a wind shield",
+     "qty": 1
+    },
+    {
+     "item": "a plastic comb",
+     "qty": 1,
+     "buy": "b-comb"
+    },
+    {
+     "item": "something woollen to rub with",
+     "qty": 1
+    },
+    {
+     "item": "a ruler, paper and a pencil",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

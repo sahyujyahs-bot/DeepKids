@@ -1,0 +1,402 @@
+{
+ "unit": "sci.what-is-real.perception-and-reality.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A ball, a steel tumbler and a plate can all throw the same round shadow on a cloth. If the shadow were all you had ever seen, what would you say the world is made of? In this lesson you sit in front of a hung cloth, as Plato's prisoners sit before their wall, and try to name things from their shadows alone. You find out how much a true view can leave out, and how a second view helps. Then you ask the same of your eyes, a bee's eyes and the instruments of science: is the world exactly as we see it?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "The Moon looks about as wide as a small pea held at arm's length. The Moon is about 3,500 kilometres across."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "About 375 BCE the Greek philosopher Plato told this story in Book 7 of his book the Republic. Picture people who have lived all their lives in a cave. They are chained so that they face the back wall and cannot turn their heads. Behind them burns a fire. Between the fire and the prisoners, other people carry objects along a low wall. The prisoners see only the shadows of these objects on the cave wall. They give the shadows names and take them for real things. Then one prisoner is freed. Plato does not say if the prisoner is a man or a woman, and here she is a woman. She turns round, and the firelight hurts her eyes. She climbs out into sunlight and slowly learns to see trees and the Sun. When she goes back to tell the others, they think she has lost her wits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "The things we see and touch are like the shadows. Behind them are perfect, unchanging patterns that he called Forms, such as the Form of a circle. These are grasped by thinking, and not by the senses."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "You can sit where the prisoners sat. Sit in front of a hung cloth, with a torch and a helper behind it, and have the helper hold up things in the beam. A ball throws a round shadow. So does a steel tumbler held end-on, and so does a plate held flat to the wall. From the shadow alone you cannot tell which is there. The shadow is no lie. Light really is blocked in a circle. But an object has length, width and depth, and a shadow keeps only two of these. Many different objects fit one shadow. Now ask for a quarter turn. The ball stays round. The tumbler becomes a rectangle, and the plate becomes a thin line. A second view from another side brings back much of what the first one lost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The cave is closer to home than it seems. Light from the world enters your eye through a small opening. It falls on the retina, a layer at the back of the eye that senses light. The picture on the retina is flat, like a shadow on a wall. It is also upside down. From this flat picture, your eyes and brain work back to a world with depth. They use many clues. Two eyes see from slightly different places. Some things hide other things. And a view changes when you move your head. Moving your head is your quarter turn. So nobody sees the world directly. Everybody sees by working back from the light that arrives. How the brain makes its guesses is taught in the lesson 'Perception as prediction'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A plant can sense when the light reaching one of their leaves has passed through another plant's leaves. The plant may then grow taller to reach open light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Other beings pick up other parts. A honeybee senses ultraviolet light, which people cannot see, and does not sense red. Many flowers that look plain yellow to us carry ultraviolet marks that point to the nectar. A pit viper, such as the Malabar pit viper of the Western Ghats, has a small pit on each side of the face that senses infrared. With these the snake can find a warm-bodied mouse in full darkness. A bat calls and listens to the echoes to find a moth. A mango tree senses the direction of light, the pull of gravity and the length of the night. In 1909 the biologist Jakob von Uexküll gave a name to the world as one kind of being meets it: their umwelt. The lesson 'Perception' takes the umwelt further, from the side of the brain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "A scientific instrument is a tool that detects what our senses cannot, or detects it more exactly. It turns the result into something we can see or hear."
+  },
+  {
+   "op": "set",
+   "path": "terms.23.example",
+   "value": "A telescope shows the craters of the Moon, which the eye alone cannot separate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Press your palm on a table. It feels solid all the way through. Instruments tell another story. The table is made of atoms. Each atom has a tiny centre, the nucleus, and far around it are electrons. Picture an atom as wide as a cricket stadium. Its nucleus would be about the size of a small bead at the centre of the pitch. So nearly all of the atom is space with no matter in it. Your hand does not pass through, because the electrons of your hand and of the table push each other away with electric force. Solidity is that push. In 1927 the astronomer Arthur Eddington said he had two tables: the solid one of everyday life and the nearly empty one of physics."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.context",
+   "value": "This card uses the atom to show that one thing can have two true descriptions at two sizes. It also gives views on which one is 'the real one'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "In practice, scientists treat something as real when different senses, people and instruments all detect it. It must also let them predict what will be found next."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The atom's story shows how checking works. Nobody can step outside all views to compare them with the world itself. What people can do is compare views with each other. Does touch agree with sight? Do other people report the same? Does a second instrument, built on a different principle, give the same answer? Does the idea predict something not yet seen, which then turns up? A mirage fails these tests: you cannot touch the water or drink it. An atom passes them. The lesson 'Real or not?' used one extra check behind a door. Science uses as many as possible. The lesson 'Perception as prediction' lists three checks for one perception, and here we use them for the wider question of what is real. But notice that this is a working test. Science has no final definition of 'real'. What do you think the word should mean?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In 1846 Johann Galle found the planet Neptune within a night of searching. It lay close to where Urbain Le Verrier's sums had said an unseen planet must be."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Push the dream further. Descartes imagined a powerful deceiver feeding him every sight and sound. In 1981 the philosopher Hilary Putnam gave a modern version. It is a brain kept alive in a vat, with a computer sending it signals exactly like those from a body. In 2003 Nick Bostrom argued that our whole world might be a simulation run by some advanced civilisation. The hard part is this. Any test you run would be part of the trick, and so would its result. So these ideas cannot be disproved from inside. That does not make them likely. Most thinkers hold that an idea which no observation could ever count against gives us nothing to work with. Still, it marks an honest limit of certainty."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "These doubts are not only European. Indian thinkers debated them in public for centuries, each school answering the others. They asked which ways of knowing can be trusted, and called a trusted way a pramana. All agreed that perception is one. They disagreed about what perception reaches. A common test case was a coiled rope seen in dim light and taken for a snake. The fear is real. The snake is not there. The rope is. Everyone accepted that. They gave very different accounts of what it shows about the everyday world. The four views below were all argued with care, and all still have followers. The lesson 'Perception as prediction' tells the rope-and-snake story from the side of the brain. Here the question is what it shows about the world."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "In a story told in Jain and Buddhist texts, people who cannot see each touch one part of an elephant. It shows that each view is true of a part."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "The male of one kind of Australian jewel beetle tries to mate with a brown, dimpled beer bottle. The bottle matches the few signs he uses to find a female."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.who",
+   "value": "Donald Hoffman's interface theory, from about 2010"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Biology adds a sharp point to the old debate. Senses came about through evolution. Beings whose senses helped them find food and avoid danger left more young. So senses were shaped to be useful. Is useful the same as true? In 1781 Immanuel Kant had argued that we know things only as they appear to minds like ours, and never as they are in themselves. From the 2000s the scientist Donald Hoffman, working with the mathematician Chetan Prakash, has gone further. In their computer models, beings that sense only what helps them survive do better than beings that sense the world accurately. Hoffman concludes that what we see is like the icons on a phone screen: handy, and nothing like the workings inside. Most perception scientists think this goes too far. The lesson 'Perception as prediction' also weighs this debate, from the side of the brain. Science has working tests for life, and no final definition of it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A display is a device that makes an appearance, such as motion or many colours, from something simpler, such as still pictures or dots of three colours."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "In their computer games of evolution, strategies that sense only what is useful often beat strategies that sense the truth. Much of physics also suggests that space and time may not be basic."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Light takes time to travel. Light from the Sun is a little over 8 minutes old when it reaches your eye. Light from the stars is years to thousands of years old. Even light from the far wall of a room is a few billionths of a second old. Ole Rømer first measured this delay in 1676 from the moons of Jupiter."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "Many birds can see ultraviolet light, and some feathers have patterns that only ultraviolet light shows."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1998 Sarah Hunt and her colleagues measured the blue tit's feathers. They found that the blue crest reflects ultraviolet light strongly, and that males and females differ in it. Later tests showed that blue tits notice these differences when they choose partners."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Different ways of counting atoms agree with each other."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Around 1910 Jean Perrin counted atoms by about a dozen different methods, such as the jiggling of specks in water, the blue of the sky and the charge of the electron. The answers came out close to each other, and this ended most doubt that atoms exist."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "Light bends at the surface of water by a fixed rule that can be measured and predicted."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Ibn Sahl in Baghdad about 984 CE, and Willebrord Snell in the Netherlands in 1621, found the rule for how much light bends. Lens makers have used it ever since, and their lenses behave as it predicts."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "Suppose you could never find out if the world is a dream or a simulation. Should that change how you treat the people and other beings in it?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.hint",
+   "value": "Decide first what you mean by 'red': a property of the tomato, a property of light, or what someone sees."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For many centuries, leading Greek thinkers such as Euclid and Ptolemy taught that we see because rays go out from the eye and touch things. It was somewhat as a hand reaches out. It fitted experience: we 'cast a glance', and a cat's eyes seem to shine in the dark. Between 1011 and 1021 CE, in Cairo, the scholar Ibn al-Haytham wrote his Book of Optics and argued the other way. Looking at the Sun hurts the eye, he noted, and leaves a glow after you look away. So something comes into the eye from outside. He studied light passing through a small hole into a dark room. He held that the eye works by receiving light from each point of an object. He also wrote that much of seeing is judging and comparing, done so fast that we do not notice it. In 1604 Johannes Kepler worked out that the eye's lens must throw an upside-down picture on the retina. Many found that hard to accept, since the world does not look upside down. Within a few decades the picture was seen directly on the back of an ox's eye. After that, seeing was understood as working back from a picture."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Each shadow was true and each left something out, and that held for the eye and for the microscope too. Every view the lesson found was a view from somewhere, taken by someone or something. So the knower cannot be removed from what is known. That is a plain finding about perception, and it points somewhere. The one who looks is made of the same world that is looked at: the same atoms, the same light. Consciousness is the ground from which the seer, the seeing and the seen arise. So when you look at the world, the world is looking at itself. Many scientists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The teacher is pointing to one reality under many forms. The lesson found a small likeness. A tumbler, a hand and a tomato look quite unlike each other, and are all built from the same few kinds of particle. Science has not shown that there is one reality behind everything."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Human senses detect only a small part of the light and sound around us. Every kind of living being that has been studied detects a different part."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "The world exists outside us and is, for the most part, as careful perception shows it. Errors are exceptions, and further looking corrects them. The fact that each view is partial does not mean the knower is part of the known. It means only that we must look from more sides."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "Ask whether a festival or school near you has a shadow puppet show, such as tholpavakoothu in Kerala. If it does, ask to see the puppets from behind the cloth. Notice what each side shows and hides."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.art",
+   "value": "One flower drawn three times: as a person sees it in plain yellow, as a bee senses the flower with dark ultraviolet lines pointing to the centre, and as a heat-sensing snake might detect a warm mouse beside the flower."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.art",
+   "value": "A coiled rope on a dim path with a faint snake's head imagined above the rope, and four small figures looking at the rope from four sides."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you sit in front of a hung cloth, as a prisoner sits before the wall in Plato's cave, and name hidden objects from their shadows. You find that one shadow is true and leaves much out, and a second view brings much of it back."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1.item",
+   "value": "a white or light cotton bedsheet or thin cloth, hung flat over a door or on a rope, in a room that can be made dim"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The same torch, the same cloth and the same distance from the cloth are used for every object. Each object is held about 10 centimetres from the cloth. The guesser sits in front of the cloth and never sees an object before its shadow. Every object is tried once in a fixed first position, and then turned a quarter turn for the second shadow. The guesser has the list of ten names in front of them, and the order of the objects is shuffled."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Some of the ten objects are small, such as a coin or a bangle. A child under 5 can swallow small objects, so keep them away from younger children and put them away when you finish."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0.art",
+   "value": "A child sitting on a low stool in front of a white cloth hung across a doorway, with a torch and a parent behind the cloth."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0.caption",
+   "value": "1. Hang the cloth and dim the room. Put the torch on books about 1.5 metres behind it. The guesser sits in front of the cloth."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.art",
+   "value": "A parent behind the cloth holding a steel tumbler end-on in the torch beam, with a round shadow seen on the front of the cloth."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.caption",
+   "value": "2. Hold each object about 10 centimetres from the cloth. Show the first shadow."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Hang the sheet flat over a door, or on a rope between two chairs. Make the room dim by closing curtains or switching off the light. Put the torch on a stack of books about 1.5 metres behind the sheet, shining at it. The holder stands behind the sheet, between the torch and the sheet. Seat the guesser on a low stool in front of the sheet, about 2 metres away, where nothing behind the sheet can be seen. Write the ten names on a list, and give the guesser a copy. Use a ball, a steel tumbler, a dinner plate, a jar lid and a coin. Add a rolled paper cone, a bangle, a book, a box and a phone. Put the ten objects behind the holder, under a cloth."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.say",
+   "value": "You are a prisoner in a cave and can see only the cloth. I will hold things in the light. What do you think you will be able to tell?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.kid",
+   "value": "Sit facing the cloth. Read the list of ten names. The objects are behind the cloth, where you cannot see them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "If the shadows are faint, use one thin layer of cloth, or bring the torch closer. If the room cannot be made dim, hold each object closer to the cloth. Hold each object by its edge with two fingertips, so that your hand makes only a small shadow. If you are alone with one child, the child plays guesser first and you hold the objects, then swap."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Do one practice with an object that is not on the list, such as a pencil. Hold it about 10 centimetres from the cloth in the beam. Show the first shadow and then a quarter turn."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Keep the object about 10 centimetres from the cloth and the same distance each time. A shadow nearer the cloth is sharper, and one farther away is bigger and blurrier."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "A coin is a small part that a child under 5 can swallow. Keep it away from younger children, and take it out of the bowl when you finish."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.setup.0.caption",
+   "value": "1. Put a steel spoon in a plastic tumbler of water and look from the side."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Stick the coin to the inside bottom of the steel bowl with a little clay or tape. Put it close to the wall nearest the child. Ask for the guess and the reason, and write both. Do not correct it."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Make the puppet move. Tilt it, turn it, walk it along the cloth. Ask the watchers to say when it looks most like a living deer. Ask when it looks like a stick in a hand."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.3.do",
+   "value": "Draw two pictures: the puppet seen from behind, and its shadow seen from the front. Write one sentence on what each view shows and hides."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "The reader's seat moves to the next player. The game ends after all 16 cards. With 3 players, leave out 1 card at random before you start, so each player reads 5. The player with the most points wins. If there is a tie, the tied players share the win."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Cut out the 16 cards from the printed sheet and shuffle them. Make one copy of the list for each player. Read the list aloud together and imagine each as a shadow."
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.0.caption",
+   "value": "1. Cut out the 16 cards and shuffle them. Give each player the list of 16 names."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.10",
+   "value": "11. a box shaped like a tent roof, on the table"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.1",
+   "value": "two white or light cotton sheets to hang as screens, or one sheet and a plain wall, in a room that can be made dim"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.0.art",
+   "value": "A torch on a stack of books behind a hung white cloth, with a tumbler held in the beam and a child watching from the front."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.0.caption",
+   "value": "1. Hang a cloth as a screen and set a torch behind it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.1.art",
+   "value": "Two cloths hung at a right angle, each with its own torch behind, an object near the corner and two shadows seen at once."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.1.caption",
+   "value": "2. Try two cloths at a right angle, each with a torch, so that two shadows show at once."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Use two torches behind two cloths hung at a right angle in a room corner, so that two screens show two views at once."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Hold a torch above the object over a white card on a table, behind a standing book screen, and let the guesser look only at the card, which shows the top view."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Use one torch and a small flat mirror to bounce a second view onto the same cloth."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "Two cloths hung at a right angle, each with its own torch behind, give two shadows at once. A single torch with a quarter turn also works. Size matters too: a coin, a lid and a plate give round shadows of different sizes."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "A dog whistle seems silent to you, and a dog hears the sound. Why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": "Answers vary. A strong answer picks a view, gives an example, and says what the other view still offers."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.why",
+   "value": "Every kind of living being has its own way of sensing, and no one of them senses all of it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Where does the redness of a tomato live: in the tomato, in the light, or in the one who sees?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.views.2.says",
+   "value": "The everyday world is somewhat like the snake seen in the rope. It works, and it is not the final truth."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "A girl pointed her phone at a TV remote and saw a glow on the screen. What did she say?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "'My eyes missed it and my phone caught it. Between us, we saw the whole thing.'"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,22 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 30
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.why",
+   "value": "Everything that has any heat gives out infrared. A telescope with heat of its own would swamp the faint light it is looking for."
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.text",
+   "value": "Hold the back of your hand near a wall that the afternoon Sun has heated, without touching it. Notice the heat, which is infrared reaching your skin. Never look at the Sun."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

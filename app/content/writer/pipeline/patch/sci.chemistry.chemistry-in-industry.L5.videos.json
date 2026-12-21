@@ -1,0 +1,38 @@
+{
+ "unit": "sci.chemistry.chemistry-in-industry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The chemical reaction that feeds the world",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "o1_D4FscMnU",
+    "why": "To see how nitrogen from the air is turned into ammonia to make fertiliser for crops."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How is plastic made?",
+    "channel": "Mystery Science",
+    "mins": 5,
+    "youtube": "6PgjA3HISmw",
+    "why": "To see how plastic is made from crude oil in a factory."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Green Chemistry - Principle 1",
+    "channel": "FuseSchool",
+    "mins": 2,
+    "youtube": "X9GHBdyYcyo",
+    "why": "To see the first rule of green chemistry: prevent waste before it is made."
+   }
+  }
+ ]
+}

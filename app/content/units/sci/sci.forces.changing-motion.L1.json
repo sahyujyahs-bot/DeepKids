@@ -68,7 +68,8 @@
     }
    ],
    "context": "This card is about the Tap Test, where you tapped a still ball and a rolling ball.",
-   "art": "A still ball with a hand tapping it, and next to it a rolling ball meeting a flat hand that stops it."
+   "art": "A still ball with a hand tapping it, and next to it a rolling ball meeting a flat hand that stops it.",
+   "tier": "req"
   },
   {
    "concept": "The side of the push decides: faster or slower",
@@ -91,7 +92,8 @@
     }
    ],
    "context": "This card says what you found in the Tap Test, when you tapped from behind and from the front.",
-   "art": "Two pictures: a ball with a tap from behind and a long arrow ahead, and a ball with a tap from the front and a short arrow ahead."
+   "art": "Two pictures: a ball with a tap from behind and a long arrow ahead, and a ball with a tap from the front and a short arrow ahead.",
+   "tier": "req"
   },
   {
    "concept": "A bigger push makes a bigger change",
@@ -114,7 +116,8 @@
     }
    ],
    "context": "This card is about the Flick Test, where you flicked a bottle cap gently and hard.",
-   "art": "A tiled floor with a bottle cap near a child's fingers after a small flick, and another bottle cap far away after a big flick."
+   "art": "A tiled floor with a bottle cap near a child's fingers after a small flick, and another bottle cap far away after a big flick.",
+   "tier": "rec"
   },
   {
    "concept": "Why a rolling ball stops on its own",
@@ -137,7 +140,8 @@
     }
    ],
    "context": "This card answers why a ball stops when nobody touches it.",
-   "art": "A ball rolling from shiny tiles onto a folded towel, and stopping on the towel."
+   "art": "A ball rolling from shiny tiles onto a folded towel, and stopping on the towel.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -450,7 +454,8 @@
      },
      "parent": "Wait for your child's own claim first. Then say it plainly: a push the same way makes it faster, a push against makes it slower."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tap Test: can one tap make a ball faster, slower or stop?\": ball that rolls well, sheet of newspaper, clear stretch of smooth floor, 3 paper slips: FASTER. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -592,7 +597,8 @@
       "why": "A bigger push makes a bigger change. The hard flick gave the cap more speed, so it went further before the floor slowed it down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Flick Test: does a bigger flick send a bottle cap further?\": plastic bottle cap, tiled floor, small piece of tape or a chalk line. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -696,7 +702,8 @@
       "why": "A moving thing keeps moving until something pushes against it. The air and the rubbing inside the fan are small pushes, so the fan slows down slowly."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a ceiling fan drawn above with a wall switch and a speed knob beside it, and a paper and a pencil to note start, faster, slower and stop."
   },
   {
    "id": "a2",
@@ -781,7 +788,8 @@
      }
     }
    ],
-   "safety": "At a balcony, stay behind the grill or railing and never lean over it."
+   "safety": "At a balcony, stay behind the grill or railing and never lean over it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Watch: who starts and who stops?\": window or a balcony with a view of a road, sheet of paper with 4 boxes drawn on it, pencil or crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -878,7 +886,8 @@
       "why": "To stop a moving ball, something must push against it hard enough. The paper pushed back a little, so the ball only slowed down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft Stop, Hard Stop: catch the rolling ball\": ball, pillow or a folded blanket, big book, sheet of paper folded into a tent. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -915,7 +924,11 @@
       },
       {
        "f": "A ball is lying still. Make it START.",
-       "b": "Push it any way you like: a tap starts it rolling."
+       "b": "Push it any way you like: a tap starts it rolling.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A duck is flying down to the pond. She wants to SLOW DOWN.",
@@ -1020,11 +1033,19 @@
       },
       {
        "f": "CHEETAH",
-       "b": "Walk faster. Push harder with your feet."
+       "b": "Walk faster. Push harder with your feet.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g2-0-01.jpg",
+        "credit": "martin ingemansson, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "SNAIL",
-       "b": "Walk slower. Push less with your feet."
+       "b": "Walk slower. Push less with your feet.",
+       "img": {
+        "src": "media/cards/changing-motion-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "STATUE",
@@ -1181,7 +1202,8 @@
       "why": "Every change in how a thing moves needs a force: starting, stopping, speeding up and slowing down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Start and Stop Book\": 2 sheets of paper, crayons, old newspaper or magazine. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1267,7 +1289,8 @@
       "why": "The rubbing between the towel and the ball pushes against the ball's movement. The bigger rubbing on a towel slows it down sooner. This rubbing is called friction."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a rolling ball, a tray or a big book leaning on two books as a slope, a folded towel and a pillow at the end, and a strip of tape as a stop line."
   }
  ],
  "worksheets": [

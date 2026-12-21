@@ -33,19 +33,19 @@
    "term": "Neuron",
    "meaning": "A nerve cell. It has branches that gather messages, a body, and a long thread that sends the message on. Nerves are bundles of these threads.",
    "example": "Some neurons in a grown-up's leg are about one metre long, from the toe to the lower back.",
-   "art": "A single nerve cell with branches at one end and a very long thread at the other, drawn along a leg."
+   "art": "A single neuron: branching tips at the left (dendrites), a round cell body in the middle, and a very long thread running along a drawn leg to the toe. Labels: branches, body, long thread."
   },
   {
    "term": "Nerve pulse",
    "meaning": "A tiny wave of electricity that travels along a neuron. Every pulse is the same size. A stronger stimulus makes more pulses each second, not bigger ones.",
    "example": "A light touch might send 10 pulses each second. A hard press might send 100.",
-   "art": "Two rows of identical sparks along a nerve thread: a few sparks for a light touch, many sparks for a hard press."
+   "art": "Two rows of identical vertical sparks along a nerve thread. Top row: only a few sparks, labelled light touch. Bottom row: many sparks packed close, labelled hard press. All sparks the same height."
   },
   {
    "term": "Myelin",
    "meaning": "A fatty wrapping around some nerve threads, like the plastic around an electric wire. Pulses move much faster along wrapped threads.",
    "example": "Touch and muscle signals travel along wrapped threads. Slow, dull pain travels along unwrapped ones.",
-   "art": "A nerve thread with white fatty sleeves along it, and a spark jumping from gap to gap."
+   "art": "A nerve thread wrapped in white fatty sleeves like beads, with small gaps between them. A bright spark jumps from gap to gap along the thread. Labels: myelin, gap."
   },
   {
    "term": "Reaction time",
@@ -57,7 +57,7 @@
    "term": "Threshold",
    "meaning": "The smallest amount of a stimulus that a sense can notice. Anything smaller goes unnoticed.",
    "example": "A very faint tick of a wall clock in a quiet room is at your threshold for hearing.",
-   "art": "A staircase with a step labelled 'noticed' and a step below it labelled 'not noticed', and a faint clock tick on the lower step."
+   "art": "A two-step staircase. The upper step is labelled noticed and has a bright speaker icon. The lower step is labelled not noticed and has a very faint wall clock with a tiny tick mark."
   },
   {
    "term": "Just noticeable difference",
@@ -75,7 +75,7 @@
    "term": "Pain",
    "meaning": "A feeling the brain makes to warn you that something may be harming your body. Nerve endings in the skin and body send danger signals, and the brain decides how much it hurts.",
    "example": "A thorn in your foot makes the foot hurt. The warning is made in your brain.",
-   "art": "A foot with a thorn, a nerve thread up the leg, and a brain at the top with a red warning light."
+   "art": "A foot with a thorn in the sole, a nerve thread drawn up the leg to a brain at the top, which has a red warning light flashing. Labels: thorn, nerve, brain."
   },
   {
    "term": "Body map",
@@ -105,7 +105,7 @@
    "term": "Cross-modal",
    "meaning": "Linking one sense with another. People link sounds with shapes, or tastes with colours, in ways that are much the same across the world.",
    "example": "Most people say the made-up word 'bouba' fits a round shape and 'kiki' fits a spiky one.",
-   "art": "A round blobby shape and a spiky star shape, with the words 'bouba' and 'kiki' floating by them."
+   "art": "On the left a round, soft blobby shape with the word bouba beside it. On the right a spiky star shape with the word kiki beside it. Two bright colours, plain background."
   },
   {
    "term": "Magnetoreception",
@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "Three nerve threads side by side with rows of identical sparks: few sparks for a light touch, more for a firmer touch, and a crowd of sparks for a hard press, with a brain at the end of each.",
-   "context": "This card looks closely at what a single nerve signal is, and how the brain can tell a weak stimulus from a strong one."
+   "context": "This card looks closely at what a single nerve signal is, and how the brain can tell a weak stimulus from a strong one.",
+   "tier": "req"
   },
   {
    "concept": "Fast wires and slow wires: why signals take time",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a child's body from eye and toe up to the brain, with a fast thread drawn as a thick wrapped wire and a slow thread drawn as a thin string, and a stopwatch on each.",
-   "context": "A nerve signal is fast but not instant. This card explains how long it takes, why a stubbed toe hurts twice, and why every reaction has a delay."
+   "context": "A nerve signal is fast but not instant. This card explains how long it takes, why a stubbed toe hurts twice, and why every reaction has a delay.",
+   "tier": "req"
   },
   {
    "concept": "The faintest thing a sense can notice: thresholds",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A dark room with a child sitting with eyes adapted, a very faint small light across the room, and a ladder of light brightness steps with one step marked 'just noticed'.",
-   "context": "How small can a stimulus be before you notice it? This card explains thresholds, and why they are not as fixed as they sound."
+   "context": "How small can a stimulus be before you notice it? This card explains thresholds, and why they are not as fixed as they sound.",
+   "tier": "req"
   },
   {
    "concept": "Ratios, not amounts: how big a change must be to notice it",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "Two pairs of bags: a small pair where one bag is slightly bigger and a big pair where the difference is the same size but cannot be noticed, with a ladder of ratios beside them.",
-   "context": "How big does a change have to be before you notice it? This card explains why the answer depends on how much was there to start with."
+   "context": "How big does a change have to be before you notice it? This card explains why the answer depends on how much was there to start with.",
+   "tier": "req"
   },
   {
    "concept": "Tired receptors: why steady things fade",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "Three panels of a child in a kitchen with a cloud of onion smell that shrinks, and a visitor at the door with a surprised nose, and a graph line of pulses falling off.",
-   "context": "Why do you stop noticing a smell after a while? This card explains why steady things fade, and why that is useful."
+   "context": "Why do you stop noticing a smell after a while? This card explains why steady things fade, and why that is useful.",
+   "tier": "rec"
   },
   {
    "concept": "The body map in the brain, and pain that the brain makes",
@@ -203,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A strip of brain with a drawn body spread along it so the lips, tongue and hands are enormous and the back and legs are tiny, beside a normal child's outline.",
-   "context": "Where in the body do touch and pain really happen? This card shows that the brain keeps a map of your body, and that pain is made by the brain."
+   "context": "Where in the body do touch and pain really happen? This card shows that the brain keeps a map of your body, and that pain is made by the brain.",
+   "tier": "rec"
   },
   {
    "concept": "The brain guesses ahead: why you cannot tickle yourself",
@@ -217,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "A child touching her own palm with a feather, with a faded copy of the touch inside her brain cancelling it out, and a friend tickling her with a bright spark of signal.",
-   "context": "Your brain does not wait for signals. This card shows how it guesses ahead, and explains why you cannot tickle yourself."
+   "context": "Your brain does not wait for signals. This card shows how it guesses ahead, and explains why you cannot tickle yourself.",
+   "tier": "rec"
   },
   {
    "concept": "Rewired and cross-wired: senses are less separate than they seem",
@@ -231,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A ferret's brain with the eye nerve redirected into the hearing area, beside a round shape labelled 'bouba' and a spiky star labelled 'kiki'.",
-   "context": "Are the senses locked in separate boxes? This card shows how the brain can be rewired, and how senses link up in surprising ways."
+   "context": "Are the senses locked in separate boxes? This card shows how the brain can be rewired, and how senses link up in surprising ways.",
+   "tier": "opt"
   },
   {
    "concept": "Senses we do not have: magnetism, electricity and heat",
@@ -245,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A shark above sand with faint electric rings from a buried fish, a robin with magnetic field lines and a snake with a glowing warm mouse seen as heat.",
-   "context": "Some animals sense things that humans have no receptors for. This card shows magnetism, electricity and heat, and how scientists found out."
+   "context": "Some animals sense things that humans have no receptors for. This card shows magnetism, electricity and heat, and how scientists found out.",
+   "tier": "rec"
   },
   {
    "concept": "Is there a real world behind the signals?",
@@ -274,7 +283,8 @@
     }
    ],
    "art": "A mango on a table, with three different drawings of it from three viewers: a child in full colour, a bee in ultraviolet patterns and a snake in heat, and a question mark in the middle.",
-   "context": "After following every sense down to nerve pulses, this card asks the big question: how much of the world we experience is really out there, and how much is built by the brain?"
+   "context": "After following every sense down to nerve pulses, this card asks the big question: how much of the world we experience is really out there, and how much is built by the brain?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -452,7 +462,7 @@
   ],
   "art": [
    "An old spice warehouse in Mattancherry, Kochi, with sacks stacked to the roof, a lorry outside and a small girl in school uniform at the door.",
-   "A grandmother in a cotton sari sniffing a handful of cardamom, with a sack of black pepper beside her.",
+   "PERSON: A grandmother in a cotton sari sniffing a handful of cardamom pods held to her nose, with a big open sack of black pepper beside her in a spice warehouse.",
    "A tea stall by the harbour, with a grandmother and a girl drinking tea in the sea breeze, and fishing boats behind them.",
    "Three wet pepper sacks in a dark back corner under a crack in the roof, with a faint green mould and a girl pointing at them."
   ]
@@ -999,7 +1009,8 @@
      },
      "context": "In this step, you find the middle value for each cue and decide what your results say."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ruler Drop: how long does a signal take?\": light 30 centimetre plastic or wooden ruler, table with a flat edge, second person, pencil and paper, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1178,7 +1189,8 @@
      },
      "context": "In this step, you turn the extra water into a share and compare the two sets."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Lift: how big must a change be to feel it?\": 6 identical plastic bottles with caps, measuring cup or jug with millilitre marks, water from the tap, dupatta or soft cloth, small pieces of sticky tape and a pencil, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1328,7 +1340,8 @@
      ],
      "context": "In this step, you say what you found and link it to your own home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tired Nose: how fast does a smell fade, and how fast does the nose wake up?\": small steel katori holding 1, strip of orange or lemon peel, clock, paper and a pencil, window or balcony with fresh air, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1464,7 +1477,8 @@
      ],
      "context": "In this step, you say what you found and link it to how the brain builds a body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubber Hand: can your eyes fool your skin?\": rubber kitchen glove, two soft paintbrushes of the same size, stiff piece of cardboard about 40 by 30 centimetres, small towel or a dupatta, table and a chair, clock with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1580,7 +1594,8 @@
      "parent": "Expected: most people, in many languages, say bouba is round. A few will pick the other way, and that is fine. Scientists found much the same in the USA and in India in 2001. No one knows exactly why. One idea is that the mouth shape for 'bouba' is round and soft, and for 'kiki' is sharp and tight.",
      "context": "In this step, you add up your results and compare them with your guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bouba or Kiki: do sounds have shapes?\": two sheets of plain paper and a thick black pen, at least 10 people, tally sheet with two columns: 'bouba is the round one' and 'bouba is the spiky one', pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1733,7 +1748,8 @@
      },
      "context": "In this step, you test while the catcher is distracted and finish the league table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Reaction Ruler: build a ruler that reads time, and hold a three-day family league\": strip of stiff cardboard about 5 centimetres wide and 35 centimetres long, 30 centimetre ruler, sheet of paper, 2 or more family members as catchers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1873,7 +1889,8 @@
      ],
      "context": "In this step, you link your code to how nerves carry messages."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pulse Talk: send a message using only touch\": pencil and paper, clock or timer with seconds, blindfold or a cloth, partner, table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

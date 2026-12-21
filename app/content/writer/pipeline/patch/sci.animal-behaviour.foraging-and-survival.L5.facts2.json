@@ -1,0 +1,33 @@
+{
+ "unit": "sci.animal-behaviour.foraging-and-survival.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "One answer to danger is company. A pigeon feeding alone must keep lifting her head. In a flock, some head is always up. In 1978 CE, Robert Kenward flew a trained goshawk, a large hawk, at flocks of woodpigeons in England. Against a single pigeon, the hawk made a catch in most attacks. Against the biggest flocks, the hawk caught a pigeon in very few. Bigger flocks took off sooner. Animals of different kinds can share the watching. In Indian forests, chital deer often feed beneath trees where langur monkeys are eating. The langurs see far from the treetops and bark at a leopard or a tiger. The chital have a keen nose, and call when they smell one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Every trick so far invites an answer. In 1979 CE, Richard Dawkins and John Krebs borrowed a line from an old fable. The rabbit runs faster than the fox, because the rabbit is running for life and the fox only for dinner. A fox who fails can try again. A rabbit who fails cannot. So prey are selected harder. Still, predators do answer. In western North America lives the rough-skinned newt, an animal like a small lizard with soft skin. This newt's skin holds a deadly poison. Garter snakes there eat the newts and survive. Edmund Brodie the younger and Edmund Brodie the third measured both animals at many places. In most places, where the newts were most poisonous, the snakes were most resistant. Each had pushed the other on."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Taittiriya Upanishad, Bhrigu section: a page confirms 'never scorn food'; the line that beings come from food and return to it needs a reader of the text (one page places it in the second chapter). Confirmed: Isha Upanishad 1, Tattvartha Sutra 5.21 ('souls render service to one another'), and the sacred groves (kavu, devarakadu).",
+    "Home trials still to run: the Patch Test counts (the model says about 27 beans for Rule A, 36 for Rule B and 34 for Rule C, with Rule B beating Rule A in about 9 of 10 paired runs), the effect of a longer walk (may be too small to see), the slices in the first bowl, and the Giving-Up Test.",
+    "Check that the family's dry beans are labelled for cooking, and that no child puts raw rajma in the mouth (the safety lines say so).",
+    "The One Warning or Five challenge (Set A one pattern, Set B five patterns, decoys) is untested with real volunteers.",
+    "Videos not watched: the OklahomaGardening butterfly clip (check nobody handles butterflies) and the bee clip; titles are right (checked by oEmbed) but content is not seen.",
+    "Details not seen on a page (the studies are real and the details are from standard textbooks): Kenward's counts (the card now says 'most' and 'very few'), Krebs's moving belt and Cowie's pots of sawdust (1977), Ristau's walkers looking at or away from the nest, Wallace's 1865 note on female-only mimicry, grandmothers digging the most tubers among the Hadza and Hawkes's 1998 proposal (a page confirms her 1997 Hadza study of grandmothers), and the Blue Tiger, Dark Blue Tiger and Glassy Tiger as a shared warning.",
+    "The newts and snakes: later work by the same team found some places where the snakes are far ahead of the newts, so the card now says 'in most places'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 17 confirmed, 0 corrected, 2 softened, 7 left. Confirmed among others: chital and langurs, Flower 2014 (drongos change their false alarm calls), Caro 1986 and FitzGibbon and Fanshawe 1988, Lihoreau 2010, Vallin 2005 (1 of 34 butterflies with eyespots killed, 13 of 20 without), Lloyd 1965, Wallace's letter of 24 February 1867, the Mormon's three female forms and the male-like form being common where Roses are absent, moose and salt, and 10 factorial. Softened: Kenward's hawk counts and the newt and snake match."
+  }
+ ]
+}

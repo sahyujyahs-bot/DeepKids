@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "The view from the rocky surface of Mars at dusk, with a tiny blue dot shining low in the sky and a label 'Earth'.",
-   "context": "This card explains the main idea of the unit: the ground under your feet is part of a planet."
+   "context": "This card explains the main idea of the unit: the ground under your feet is part of a planet.",
+   "tier": "req"
   },
   {
    "concept": "The eight planets in order",
@@ -135,7 +136,8 @@
    ],
    "perspectives": [],
    "art": "A long strip with the Sun at one end and the eight planets marked at their real spacing, the first four bunched up near the Sun.",
-   "context": "This card lists the eight planets in order and shows how far apart they are."
+   "context": "This card lists the eight planets in order and shows how far apart they are.",
+   "tier": "req"
   },
   {
    "concept": "Rocky planets and giant planets",
@@ -149,7 +151,8 @@
    ],
    "perspectives": [],
    "art": "The four rocky planets on one side, small and solid, and the four giants on the other side, huge, striped and ringed.",
-   "context": "This card sorts the planets into two families: the small rocky ones and the giants."
+   "context": "This card sorts the planets into two families: the small rocky ones and the giants.",
+   "tier": "req"
   },
   {
    "concept": "Light spreads out as it travels",
@@ -163,7 +166,8 @@
    ],
    "perspectives": [],
    "art": "Beams from the Sun spreading out like a widening cone, falling on one square near the Sun, four squares further out and nine squares further still.",
-   "context": "This card explains what the torch test showed, and what it means for planets far from the Sun."
+   "context": "This card explains what the torch test showed, and what it means for planets far from the Sun.",
+   "tier": "req"
   },
   {
    "concept": "Why the Earth has liquid water",
@@ -177,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "Three bowls of water: one near a fierce Sun boiling, one far away frozen, and one in the middle, labelled Earth, with fish swimming.",
-   "context": "This card explains why the Earth can have rivers, rain and oceans, and why other planets mostly cannot."
+   "context": "This card explains why the Earth can have rivers, rain and oceans, and why other planets mostly cannot.",
+   "tier": "rec"
   },
   {
    "concept": "Why the planets keep going round the Sun",
@@ -191,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "A planet moving along its curved path, with an arrow pointing straight ahead for its motion and an arrow pointing to the Sun for gravity.",
-   "context": "This card explains what keeps the planets on their paths. The marble-and-plate test shows the same idea."
+   "context": "This card explains what keeps the planets on their paths. The marble-and-plate test shows the same idea.",
+   "tier": "rec"
   },
   {
    "concept": "Planets further out take longer to go round",
@@ -205,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "Eight planets on their orbits, with small numbers beside each: 88 days, 225 days, 365 days, 687 days, 12 years, 29 years, 84 years, 165 years.",
-   "context": "This card explains why a year is a different length on each planet."
+   "context": "This card explains why a year is a different length on each planet.",
+   "tier": "rec"
   },
   {
    "concept": "How the solar system was born",
@@ -218,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A flat, spinning disc of glowing dust round a bright young Sun, with small lumps clumping together in it.",
-   "context": "This card tells the best idea scientists have for how the Sun and planets began. It is well supported, but not every part is settled."
+   "context": "This card tells the best idea scientists have for how the Sun and planets began. It is well supported, but not every part is settled.",
+   "tier": "opt"
   },
   {
    "concept": "Is Pluto a planet?",
@@ -240,7 +248,8 @@
     }
    ],
    "art": "Small icy Pluto with its heart-shaped plain, and two speech bubbles from two astronomers: 'dwarf planet' and 'planet'.",
-   "context": "Pluto used to be called the ninth planet. This card is about a real argument among astronomers about what a planet is."
+   "context": "Pluto used to be called the ninth planet. This card is about a real argument among astronomers about what a planet is.",
+   "tier": "rec"
   },
   {
    "concept": "Is there a hidden ninth planet?",
@@ -262,7 +271,8 @@
     }
    ],
    "art": "A dark, faint planet drawn with a dotted outline far beyond Neptune, with a few small icy worlds on long stretched paths round it.",
-   "context": "This card is about an open question: could there be a planet in our solar system that nobody has seen yet?"
+   "context": "This card is about an open question: could there be a planet in our solar system that nobody has seen yet?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -405,9 +415,9 @@
    "If someone on Venus looked at the Earth, what would they see?"
   ],
   "art": [
-   "A dark flat at night with one brass oil lamp glowing on the floor of the hall, a grandmother striking a match.",
+   "PERSON: A grandmother striking a match in a dark flat at night; one brass oil lamp glows on the floor of the hall. Warm light, simple, dark room around.",
    "A small boy sitting very close to the lamp, his face glowing, and a girl far away by the balcony door, squinting at a book.",
-   "A grandmother holding a steel plate between the lamp and a sheet of squared paper, with a patch of light on the paper.",
+   "PERSON: A grandmother holding a steel plate between the lamp and a sheet of squared paper, so a patch of light falls on the paper. Dark room, simple, warm.",
    "A boy wrapped up to his chin in a thick bedsheet, red-faced, while his sister laughs.",
    "A girl and her grandmother on a balcony at dusk, pointing at one bright dot low over coconut trees."
   ]
@@ -877,7 +887,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: light gets weaker the further it travels. What I saw: at 20 cm the light covered 16 squares and was bright. At 40 cm it covered 64 squares and was dim. Why: the same light spreads over a bigger area, so each square gets less. That is why far planets are cold and dark."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light Through a Window: how does light spread out with distance?\": phone with a torch, piece of stiff card about 15 cm by 15 cm, scissors, page from a squared maths notebook with 1 cm squares, ruler or school scale, stack of books, room you can make dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1030,7 +1041,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "A good answer sounds like this. What I think: a moving thing goes straight unless something turns it. What I saw: all 5 times, the marble rolled straight on at the gap. Why: the rim had been pushing it inwards. The Sun's gravity does that for the planets."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Marble and the Missing Rim: what keeps a planet going round?\": paper plate about 20, scissors and tape, glass marble, large sheet of newspaper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1140,7 +1152,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Planet Line-up: how big is the Earth next to the others?\": fist-sized lump of atta dough, old newspaper and tape, ruler or school scale, 8 small paper labels and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1252,7 +1265,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Venus Test: a lamp, a ball and two ideas\": lamp with the shade taken off, light-coloured ball about the size of an orange, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1325,7 +1339,8 @@
      ],
      "think": "Someone standing on that planet could look back and see the Earth as a bright dot too. Would they call the Earth a star or a planet? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spot a Planet from Your Balcony\": phone or computer with Stellarium Web, window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1405,7 +1420,8 @@
       "why": "Light spreads in two directions at once, so 10 times as far means 10 times 10, which is 100 times weaker. Picking '10 times weaker' forgets that the patch grows both wider and taller, as the squares in the torch test showed."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 3-Metre Solar System\": string, measuring tape, 9 paper labels and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1464,7 +1480,8 @@
       "why": "Mars takes longer than the Earth to go round the Sun, so its year is longer. Fewer long years fit into 8 Earth years: 2,920 days divided by 687 is about 4. Picking 'older' means thinking a longer orbit gives more birthdays, but it gives fewer."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Old Would You Be on Mars?\": paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1560,7 +1577,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Planet Guidebook\": 8 sheets of paper, colour pencils or crayons, your results from the torch test and the 3-metre string, planet book from the library. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1634,7 +1652,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunlight for a Spacecraft Going to Jupiter\": squared paper, scissors and tape, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1708,7 +1727,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep an Ice Cube Cool in the Sunshine (if you have a sunny windowsill or balcony)\": 2 ice cubes of the same size, 2 small steel plates or saucers, card, tape, sunny windowsill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

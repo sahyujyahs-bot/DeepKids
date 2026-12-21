@@ -82,7 +82,8 @@
     "A fridge uses electricity to keep curd and milk cold."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a flat with small signs by each appliance: a sun by the light, a music note by the TV, a flame by the iron, a snowflake by the fridge and a spinning arrow by the fan."
+   "art": "A cut-away drawing of a flat with small signs by each appliance: a sun by the light, a music note by the TV, a flame by the iron, a snowflake by the fridge and a spinning arrow by the fan.",
+   "tier": "req"
   },
   {
    "concept": "Mains electricity comes from a power station along wires",
@@ -95,7 +96,8 @@
     "At Pavagada in Karnataka, a huge field of solar panels makes electricity from sunlight."
    ],
    "perspectives": [],
-   "art": "A long picture from left to right: a power station, tall towers with wires, a pole on a city street, a building's meter box and a fan in a flat."
+   "art": "A long picture from left to right: a power station, tall towers with wires, a pole on a city street, a building's meter box and a fan in a flat.",
+   "tier": "req"
   },
   {
    "concept": "A cell is a store of electricity that runs down slowly",
@@ -108,7 +110,8 @@
     "A phone battery runs down faster when the torch and the screen are both on."
    ],
    "perspectives": [],
-   "art": "Three drawings of the same AA cell, side by side, with a level line inside dropping lower each time, and a torch above the first and a clock above the last."
+   "art": "Three drawings of the same AA cell, side by side, with a level line inside dropping lower each time, and a torch above the first and a clock above the last.",
+   "tier": "rec"
   },
   {
    "concept": "Living bodies use electricity too",
@@ -130,7 +133,8 @@
      "explanation": "These scientists say a plant's signal is an automatic response, like a reflex, and needs no feeling."
     }
    ],
-   "art": "A touch-me-not plant with one leaf folding after a child's fingertip touches it, and a faint glowing line running down the stalk."
+   "art": "A touch-me-not plant with one leaf folding after a child's fingertip touches it, and a faint glowing line running down the stalk.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -251,7 +255,7 @@
   ],
   "art": [
    "A girl doing homework under a ceiling fan while her small cousin watches TV and her grandmother runs a mixie.",
-   "The same flat in darkness, with the grandmother holding up a torch whose circle of light falls on a still mixie.",
+   "A dark flat in a power cut: a ceiling fan stopped, a black TV, a still mixie on the kitchen counter, and a circle of torchlight falling on the mixie from a torch held by a hand at the edge.",
    "The girl writing two lists by torchlight, headed 'STOPPED' and 'KEPT GOING', with a wall clock above her.",
    "A grandmother and two children on a balcony looking down at a dark street with wires on poles."
   ]
@@ -430,7 +434,8 @@
       "why": "The clock only ticks if electricity flows from the cell. So the cell still had some, but too little for the torch. 'Completely empty' is a common guess, but the clock shows it is not true."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tired Cell Test: can a cell that fails the torch still run a clock?\": old AA cells from remotes, one or two new AA cells, torch that takes AA cells, wall clock or table clock that takes one AA cell, small paper stickers or masking tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -551,7 +556,8 @@
       "why": "The battery is a store. The bright screen and the torch took electricity out of it faster. A resting phone uses only a little, but it does not fill up again without a charger."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Phone Battery Race: which job uses up the battery faster?\": grown-up's phone with at least half its battery left, timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -640,7 +646,8 @@
       "why": "Electricity turns the fan's blades, so it makes movement. The moving air feels cool on your skin, but the fan does not make the air colder."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Listen to the Electricity: what goes quiet when a switch goes off?\": quiet room near the kitchen, sheet of paper with five boxes: Light, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -723,7 +730,8 @@
       "why": "Mains electricity is made in a power station and comes along wires. The switch only lets it through or stops it. In a power cut, the switch does nothing."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow the Wire: from your fan back to the power station\": window or balcony where you can see poles, long strip of paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -799,7 +807,8 @@
      ],
      "think": "Which of the old ways do people still use today?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Before the Wires: ask an older person about life without electricity\": grandparent, sheet of paper folded in half, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -819,99 +828,195 @@
      "items": [
       {
        "f": "Ceiling fan",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fridge",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mixie",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TV",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tube light",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Geyser",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Iron",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing machine",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water pump",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lift",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wi-Fi box",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Electric kettle",
-       "b": "Plug: stops in a power cut"
+       "b": "Plug: stops in a power cut",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Torch",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wall clock",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TV remote",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toy car",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen weighing scale",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Small radio",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wrist watch",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thermometer for fever",
-       "b": "Cell: keeps working"
+       "b": "Cell: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mobile phone",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Laptop",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Emergency lamp",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Power bank",
-       "b": "Charged battery: keeps working"
+       "b": "Charged battery: keeps working",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1003,67 +1108,131 @@
      "items": [
       {
        "f": "Ceiling fan",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mixie",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing machine",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toy car",
-       "b": "Movement"
+       "b": "Movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Iron",
-       "b": "Heat"
+       "b": "Heat",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Geyser",
-       "b": "Heat"
+       "b": "Heat",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Electric kettle",
-       "b": "Heat"
+       "b": "Heat",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hair dryer",
-       "b": "Heat and movement"
+       "b": "Heat and movement",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fridge",
-       "b": "Cold"
+       "b": "Cold",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air conditioner",
-       "b": "Cold"
+       "b": "Cold",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Doorbell",
-       "b": "Sound"
+       "b": "Sound",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Radio",
-       "b": "Sound"
+       "b": "Sound",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Torch",
-       "b": "Light"
+       "b": "Light",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tube light",
-       "b": "Light"
+       "b": "Light",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TV",
-       "b": "Light and sound"
+       "b": "Light and sound",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Phone ringing",
-       "b": "Sound and light"
+       "b": "Sound and light",
+       "img": {
+        "src": "media/cards/uses-of-electricity-L2-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1209,7 +1378,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Electricity Week: read the meter for five days\": your home's electricity meter, notebook page with five rows, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1299,7 +1469,8 @@
       "why": "The light comes from the phone's battery, which was charged earlier from the wall. The water only spreads the light out. It does not make any."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light the Dinner Table in a Power Cut\": torch or a phone with a torch, clear plastic water bottle filled with water, steel plate or tumbler, white paper or a white wall, thin white cloth or a sheet of butter paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

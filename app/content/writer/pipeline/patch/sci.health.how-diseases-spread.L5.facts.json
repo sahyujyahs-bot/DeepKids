@@ -1,0 +1,40 @@
+{
+ "unit": "sci.health.how-diseases-spread.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Paper Slip Outbreak: simulated by program (100,000 runs). Version 1 usually reaches 20 to 27 of the 30 slips in 7 to 10 rounds. Version 2 usually reaches 1 to 8 slips, and about 1 run in 4 ends with just the first slip. A person should still play both versions by hand.",
+    "R0 values: measles about 12 to 18, seasonal flu a little above 1, first COVID-19 form roughly 2 to 3. Herd immunity threshold arithmetic.",
+    "Kermack and McKendrick 1927 and the Bombay plague data of December 1905 to July 1906. McKendrick's Indian Medical Service years. Ross and Hudson 1916 to 1917. William Farr 1840.",
+    "Ross, Secunderabad 1897.",
+    "Ring vaccination: William Foege, Nigeria, from 1966. India's last smallpox case 1975. Somalia 1977. Search weeks with more than a lakh workers and picture cards. Story detail: last cross dated March 1975 is imagined and should fit the real timeline.",
+    "Polio: Howrah, January 2011. Certification March 2014.",
+    "Lloyd-Smith 2005 pattern of about 20 in 100 causing about 80 in 100.",
+    "Quarantine history: Ragusa 1377 CE, thirty days. Venice forty days. Incubation periods given for flu, measles, rabies.",
+    "Vandalur zoo lions 2021. Tuberculosis passing from people to elephants. Measles origin from a cattle virus. Virchow coining 'zoonosis'. (Taylor 2001 and Jones 2008 both give about 6 in 10; corrected.)",
+    "Kyasanur Forest Disease 1957: villagers' reports, Virus Research Centre Pune, ticks.",
+    "Vultures: diclofenac, 2006 ban, Markandya 2008 estimate.",
+    "Pandemic history: Black Death dates and toll, cholera 1817, 1918 flu tolls for the world and India, Nirala's account, origin of the name 'Spanish flu', David Arnold's and Jeffery Taubenberger's views.",
+    "WHO pandemic declaration 11 March 2020. WHO 2015 naming guidance. Excess deaths: 1.5 crore worldwide, 47 lakh for India against about 4.8 lakh reported. Government of India's objections.",
+    "ASHA: about 10 lakh workers, WHO award 2022, pay disputes. Nightingale 1858. Virchow 1848.",
+    "John Snow 1854: more than 500 deaths in about ten days, brewery workers, pump handle. S. N. De 1959.",
+    "Bombay plague 1896, Epidemic Diseases Act 1897, Haffkine's self-test January 1897, Savitribai Phule's clinic and death in March 1897. Mary Mallon: about 26 years.",
+    "Views attributed to Devi Sridhar, Jean Drèze, Sunetra Gupta, Rajnarayan Chandavarkar, Gagandeep Kang, Marc Lipsitch, John Ioannidis, George Box (about 1976).",
+    "National Institute of Virology, Pune: level 4 laboratory. The link between the virus grown at the institute and an Indian vaccine. Janet Parker 1978.",
+    "Myxoma virus in Australian rabbits from 1950: figures, Fenner. Theobald Smith about 1904. Anderson and May 1982. Delta variant first recorded in India in late 2020.",
+    "Ants (Stroeymeyt 2018, black garden ants), lobsters (Behringer 2006), mandrills, honeybee hygienic behaviour, ant resin use. Sylvia Cremer 2007.",
+    "Text places: Charaka Samhita Vimanasthana 3 (air, water, place, season, and Atreya as speaker). Sushruta Samhita Nidanasthana 5 on diseases that pass by touch and sharing. Isha Upanishad 6. Donne's Meditation 17, 1624. Ibn al-Khatib. Fracastoro. Leeuwenhoek 1670s.",
+    "Stigma examples from 2020 and the 2020 change in law protecting health workers.",
+    "Origin debate for COVID-19: check that both sides are stated as current evidence stands at review time.",
+    "Game 'Cut the Chain' was simulated by program: careful play wins about 86 in 100, cards played at random about 45 in 100, and playing nothing almost never wins. A person should still play it by hand."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The routine parts are to be written from these cards. No card gives diagnosis or treatment advice. The one first-aid line (wash an animal bite with soap and water for 15 minutes and see a doctor the same day) is standard public health guidance and sends the family to a doctor. A whole card says that no person, family or community is to blame for disease. Deaths in history are stated plainly and without frightening detail. The Class 4 lesson on routes, masks, hands and fresh air is pointed to once and not repeated. Laboratory safety is described only in general terms.\n\nFact check 11 Dec 2026: web sources confirmed the Kozhikode 2018 Nipah figures and Lini Puthussery's work at Perambra, the Plowright and Eby study, Mumbai's polio sewage testing since 2001, the Prabhat Jha survey figure (32 lakh deaths, June 2020 to July 2021) and the 2025 World Health Organization advisory group report on the origin of COVID-19. Corrected: the 'about 7 in 10' figure for new diseases (now about 6 in 10), the Paper Slip and game win rates, rabies incubation. Removed: Kishori Mohan Bandyopadhyay (no source found), Pragya Yadav, Rohit Chakravarty and William Karesh by name. Jokes that made a germ or a slip speak or feel were replaced. The worksheet item that repeated the quiz item on laboratory air pressure was replaced. The remaining items in verify still need a person with the sources."
+  }
+ ]
+}

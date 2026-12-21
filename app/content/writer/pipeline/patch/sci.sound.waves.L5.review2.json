@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sound.waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "Raindrops make ripples on a puddle that are only a few centimetres apart. A fingertip tapping a full tumbler makes ripples only a few millimetres apart."
+  }
+ ]
+}

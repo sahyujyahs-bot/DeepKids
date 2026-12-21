@@ -19,6 +19,10 @@
   "src": "media/img/sci.space-time.space.L2/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.space-time.space.L2/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.space-time.space.L2/flow.a1.webp",
   "drawn": true
@@ -58,6 +62,10 @@
  "intro": {
   "src": "media/img/sci.space-time.space.L2/intro.webp",
   "credit": "NASA, public domain"
+ },
+ "roots.0": {
+  "src": "media/img/sci.space-time.space.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.space-time.space.L2/setup.a1.0.webp",
@@ -155,6 +163,10 @@
   "src": "media/img/sci.space-time.space.L2/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.space-time.space.L2/term.10.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.space-time.space.L2/term.2.webp",
   "drawn": true
@@ -177,6 +189,14 @@
  },
  "term.7": {
   "src": "media/img/sci.space-time.space.L2/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.space-time.space.L2/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.9": {
+  "src": "media/img/sci.space-time.space.L2/term.9.webp",
   "drawn": true
  }
 }

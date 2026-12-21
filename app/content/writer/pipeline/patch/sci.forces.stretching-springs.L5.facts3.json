@@ -1,0 +1,30 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "They made steel in small clay pots in what are now Tamil Nadu, Karnataka and Telangana. Their steel was traded across Asia for blades. Their blades were prized in many lands. The makers learned how to make good steel by trial, long before anyone measured a stiffness."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "A thin plastic ruler may dip anything from a few millimetres to 2 centimetres for each newton on this span. Rulers differ a lot, so use your own numbers."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The example band numbers (2.0, 4.8, 6.1, 7.1 centimetres) are illustrative; real bands differ.",
+    "A 30 centimetre plastic ruler across a 20 centimetre gap: by calculation the dip for each newton runs from about 3 millimetres (ruler 2 millimetres thick) to about 2 centimetres (1 millimetre thick); the parent note now gives that range. Not tried.",
+    "Rubber band safety: a thin band, double length at most, faces away from the line of the band (eye injury), latex allergy checked.",
+    "Kayiru kattil as the Tamil name for a rope cot: ask a Tamil speaker."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 0 confirmed, 0 corrected, 2 softened, 4 left. Wootz steel is confirmed for Golconda in Telangana, Karnataka and Tamil Nadu; Andhra Pradesh could not be confirmed and was removed. The ruler note was widened after a beam calculation. The other items need a home trial or a Tamil speaker."
+  }
+ ]
+}

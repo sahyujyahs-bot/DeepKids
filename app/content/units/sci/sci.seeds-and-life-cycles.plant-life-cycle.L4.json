@@ -106,7 +106,7 @@
    "term": "Graft",
    "meaning": "Joining a twig from one plant onto the roots and trunk of another, so that the two grow as one plant.",
    "example": "Most Alphonso mango trees are grafts, not grown from a stone.",
-   "art": "A mango twig tied with tape onto a young rooted mango stem."
+   "art": "A young rooted mango stem in a small pot. A mango twig with leaves is tied onto its cut top with white tape, the join clearly visible. Labels: twig, join, rooted stem."
   },
   {
    "term": "Clone",
@@ -145,7 +145,8 @@
     "A raw mango is sour. A ripe mango is sweet, and you can smell it from across the room."
    ],
    "art": "A raw mango and a ripe mango, each cut open, with labels for hard, sour and green on one and soft, sweet and yellow on the other.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Ethylene: the ripening gas",
@@ -158,7 +159,8 @@
     "A grape picked green will stay sour. It will not ripen in a bag."
    ],
    "art": "A cross-section of a paper bag with a ripe banana, a raw mango and a raw tomato, and wavy lines from the banana to the other fruit.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Ripening at home, and what not to do",
@@ -171,7 +173,8 @@
     "A green tomato on a kitchen shelf ripens in a few days, but in the fridge it stays green and pale."
    ],
    "art": "A cardboard box with a loose lid on a warm shelf, holding mangoes and ripe bananas, and a hand lifting the lid to let in air.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Do plants send messages through the air?",
@@ -192,7 +195,8 @@
      "who": "Some other scientists",
      "explanation": "The damaged plant releases chemicals as a by-product of the damage, and the neighbours happen to overhear. Calling it a warning puts a purpose where there may be none, and some experiments have been hard to repeat."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "A leaf's last job: senescence",
@@ -205,7 +209,8 @@
     "Coriander kept in the fridge next to ripe fruit goes yellow sooner."
    ],
    "art": "A leaf yellow at the tip and green at the stalk, with small arrows showing sugars and minerals moving down the stalk into the stem.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why does an annual plant die after making seeds?",
@@ -226,7 +231,8 @@
      "who": "Scientists who favour the signal idea",
      "explanation": "Developing seeds make a chemical message that tells the leaves to start senescence, even if food is still available. Some plants die after seeding even when they are well fed, which fits a signal."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Annual, biennial and perennial: three ways to spend a life",
@@ -239,7 +245,8 @@
     "Perennial: mango, neem, banyan, coconut, hibiscus and tulsi."
    ],
    "art": "Three rows on a timeline. An annual plant from seed to seed in one year, a carrot over two years, and a mango tree over many years.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "One big flowering or many small ones",
@@ -252,7 +259,8 @@
     "A banana stem flowers once, but the clump lives on through suckers."
    ],
    "art": "An agave plant with a tall flower stalk, next to a mango tree with flowers and fruit and a timeline showing one flowering and many flowerings.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Saving up for the second year",
@@ -265,7 +273,8 @@
     "Ginger and turmeric pieces left in a damp place put out buds and roots."
    ],
    "art": "A carrot, a potato, a ginger root and an onion, each with a green shoot growing, and a small arrow from the food store to the shoot.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How plants tell the season: day length",
@@ -278,7 +287,8 @@
     "Flower growers cover chrysanthemums with dark cloth to bring on blooms for a festival."
    ],
    "art": "Three plants side by side under a long day, a short day and a lamp at night, with flower buds on some and none on others.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Remembering winter: flowering after a cold spell",
@@ -291,7 +301,8 @@
     "In some places, mango trees flower after a cool dry spell."
    ],
    "art": "A bulb under snow, then the same bulb sprouting in spring, with a thermometer showing cold and warm.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Ferns: a life cycle with two bodies",
@@ -304,7 +315,8 @@
     "A moss capsule on a thin stalk releases spores."
    ],
    "art": "A ring with four pictures: a big fern with spore dots, a spore, a tiny heart-shaped plant on damp soil, and a baby fern growing from the heart.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Copies and variety: cuttings, grafts and seedless fruit",
@@ -317,7 +329,8 @@
     "All the bananas of one kind in a plantation are clones from suckers."
    ],
    "art": "A mango twig being tied onto a young mango stem, and next to it a mango tree grown from a stone with different-looking fruit.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How old can a plant be?",
@@ -338,7 +351,8 @@
      "who": "Other tree scientists",
      "explanation": "Big old trees do decline. They have more dead wood, rot in the centre, and carry a huge weight to feed, so they grow more slowly and are easier to kill. They simply decline very slowly."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Tree rings: a diary in wood",
@@ -351,7 +365,8 @@
     "A very narrow ring marks a drought year in the whole area."
    ],
    "art": "A cut log with rings, with a few labelled: wide ring, good rain year; narrow ring, drought year; and the bark at the edge.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -748,83 +763,163 @@
      "items": [
       {
        "f": "Banana",
-       "b": "KEEPS RIPENING. A banana picked green turns yellow and sweet in a few days."
+       "b": "KEEPS RIPENING. A banana picked green turns yellow and sweet in a few days.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango",
-       "b": "KEEPS RIPENING. A raw mango picked hard ripens after picking, and faster with a ripe fruit nearby."
+       "b": "KEEPS RIPENING. A raw mango picked hard ripens after picking, and faster with a ripe fruit nearby.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Papaya",
-       "b": "KEEPS RIPENING. A papaya that is turning yellow at one end ripens fully on the shelf."
+       "b": "KEEPS RIPENING. A papaya that is turning yellow at one end ripens fully on the shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato",
-       "b": "KEEPS RIPENING. A tomato picked pale ripens to red on a warm shelf."
+       "b": "KEEPS RIPENING. A tomato picked pale ripens to red on a warm shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Guava",
-       "b": "KEEPS RIPENING. A hard green guava softens and gets sweeter after picking."
+       "b": "KEEPS RIPENING. A hard green guava softens and gets sweeter after picking.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Apple",
-       "b": "KEEPS RIPENING. An apple gives off a lot of ethylene and ripens fruit around it."
+       "b": "KEEPS RIPENING. An apple gives off a lot of ethylene and ripens fruit around it.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sapota (chikoo)",
-       "b": "KEEPS RIPENING. A hard sapota must be left to soften before it is sweet."
+       "b": "KEEPS RIPENING. A hard sapota must be left to soften before it is sweet.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jackfruit",
-       "b": "KEEPS RIPENING. A jackfruit cut early softens and sweetens as it sits."
+       "b": "KEEPS RIPENING. A jackfruit cut early softens and sweetens as it sits.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Avocado",
-       "b": "KEEPS RIPENING. An avocado stays hard on the tree and ripens only after it is picked."
+       "b": "KEEPS RIPENING. An avocado stays hard on the tree and ripens only after it is picked.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pear",
-       "b": "KEEPS RIPENING. A pear picked hard ripens on the shelf."
+       "b": "KEEPS RIPENING. A pear picked hard ripens on the shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grapes",
-       "b": "DOES NOT. Grapes are picked ripe. A sour grape stays sour."
+       "b": "DOES NOT. Grapes are picked ripe. A sour grape stays sour.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange",
-       "b": "DOES NOT. Oranges are picked ripe and do not get sweeter off the tree."
+       "b": "DOES NOT. Oranges are picked ripe and do not get sweeter off the tree.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sweet lime (mosambi)",
-       "b": "DOES NOT. A mosambi is picked when it is ready and will not sweeten later."
+       "b": "DOES NOT. A mosambi is picked when it is ready and will not sweeten later.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon",
-       "b": "DOES NOT. A picked lemon can turn yellow, but it does not get less sour."
+       "b": "DOES NOT. A picked lemon can turn yellow, but it does not get less sour.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pineapple",
-       "b": "DOES NOT. A pineapple is picked ripe. Its sugar does not rise after picking."
+       "b": "DOES NOT. A pineapple is picked ripe. Its sugar does not rise after picking.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Strawberry",
-       "b": "DOES NOT. Strawberries are picked fully red and do not get sweeter later."
+       "b": "DOES NOT. Strawberries are picked fully red and do not get sweeter later.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Watermelon",
-       "b": "DOES NOT. A watermelon is picked ripe and does not ripen more on a shelf."
+       "b": "DOES NOT. A watermelon is picked ripe and does not ripen more on a shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cucumber",
-       "b": "DOES NOT. A cucumber does not ripen on the shelf. It only ages."
+       "b": "DOES NOT. A cucumber does not ripen on the shelf. It only ages.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pomegranate",
-       "b": "DOES NOT. A pomegranate is picked ripe and does not ripen more later."
+       "b": "DOES NOT. A pomegranate is picked ripe and does not ripen more later.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lychee",
-       "b": "DOES NOT. Lychees are picked ripe and do not get sweeter after picking."
+       "b": "DOES NOT. Lychees are picked ripe and do not get sweeter after picking.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1771,7 +1866,8 @@
      "parent": "A good answer sounds like this. What I think: a ripe banana makes a mango ripen sooner. What I saw: on day 4 the mango with the banana was soft and yellow. The one in the bag alone was firm, and the one in the open was hardest. Why: the banana gave off a gas, which the bag kept close. The gas tells raw fruit to ripen. The gas is called ethylene. Your results may differ. If the gaps were small, say that, and say what you would change.",
      "think": "If a ripe fruit can change a raw fruit through the air, what do you think a ripe fruit does to the fruit hanging on the same tree?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripe in a Bag: does a ripe banana ripen a raw mango?\": 3 hard green mangoes of the same kind and size. Mangoes are in the shops mostly from March, 1 very ripe banana with many brown spots. A very ripe one gives off the most gas, 2 brown paper bags, plate, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1965,7 +2061,8 @@
      "parent": "A good answer sounds like this. What I think: darkness and a ripe banana both make leaves turn yellow sooner. What I saw: the leaves in the light stayed green. The dark leaves went pale. The dark leaves with the banana went yellow first. Why: in the dark a leaf cannot make food, so the plant takes the leaf apart. Ethylene from the banana speeds that up. If your result is different, say so.",
      "think": "Why might it be wise to store palak and coriander away from ripe bananas?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Makes a Leaf Turn Yellow? Darkness, or a ripe banana?\": 15 fresh palak leaves, 3 glasses, 2 boxes with loose lids, 1 very ripe banana, colour scale: with green and yellow crayons or pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2167,7 +2264,8 @@
      "parent": "A good answer sounds like this. What I think: roots grow from nodes, and a leaf helps. What I saw: the cuttings with a node and a leaf grew the longest roots, the ones with a node and no leaf grew a few short roots, and the plain pieces grew none. Why: the node holds the cells that can turn into roots, and the leaf supplies food and a growth message. Each rooted cutting is a clone of the vine. The three cuttings in a jar are three separate new plants. Each one is an exact copy of the vine they came from. If the leafless cuttings rooted as well as the leaf ones, say so. That is a real finding and the explanation about the leaf may be only part of the story.",
      "think": "All three cuttings in jar A came from the same vine. Are they the same plant, or three plants?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Node or No Node? Where does a money plant grow new roots?\": healthy money plant vine about 60 centimetres long with at least 8 leaves, pair of scissors, 3 clear jars or bottles, ruler, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2375,7 +2473,8 @@
      "parent": "A good answer sounds like this. What I think: fruit ripen best in a warm place and not in the fridge. What I saw: the shelf tomato turned pink first, the window tomato was a little behind or ahead, and the fridge tomato stayed green. After warming, it ripened slowly or in patches. Your days and colours will differ. Why: ripening is chemistry, and chemistry runs slowly in the cold. A long spell in the cold can also damage a fruit from a warm place. A ripe fruit can go in the fridge to slow it down.",
      "think": "If you want to keep a ripe mango for another day, where would you put it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shelf, Window or Fridge? Where does a green tomato ripen?\": 3 hard green tomatoes of the same kind and size, 3 brown paper bags, room thermometer or a phone that can show the temperature, labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2530,7 +2629,8 @@
      "parent": "A good answer sounds like this. What I think: a carrot, an onion and a potato are food stores for the plant. What I saw: the shoots grew with just water, using the stored food. Why: in the good season the plant made more food than the plant needed, and saved it so it could restart in the next season. A carrot plant, left alone, spends the savings in the second year to flower and make seeds.",
      "think": "We eat these stores. What would a carrot plant do if we did not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sleeping Pantry: which kitchen foods are a plant's savings?\": cut top of a carrot and of a beetroot, onion, saucers, toothpicks, knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2651,7 +2751,8 @@
      "think": "A fern spore lands on damp soil and grows into a tiny heart-shaped plant. Why do ferns live in damp places?",
      "wait": "Look every week for 4 to 8 weeks"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spore Print: the dust under a fern leaf\": 1 fern frond with dark brown or black dots on the underside. Roadside and garden ferns often have them in the rainy season and after. Many pot ferns in flats have none yet. Ask the owner first, 2 sheets of white paper, bowl or glass, magnifying glass, clear tub with a lid and some damp soil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2751,7 +2852,8 @@
      "think": "If the log's rings fitted tree A's rings from 2016 to 2021, in what year was the log most likely cut?"
     }
    ],
-   "safety": "Handle a real log with care because it can give splinters. A grown-up at a carpenter's or tree-cutting site does any cutting. Do not saw it yourself."
+   "safety": "Handle a real log with care because it can give splinters. A grown-up at a carpenter's or tree-cutting site does any cutting. Do not saw it yourself.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Read a Tree's Diary: ring widths and dry years\": paper, cut log. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2865,7 +2967,8 @@
      "think": "On the strip, a moong plant is a dot and the pine is almost five metres long. What does that tell you about how different plants spend their lives?"
     }
    ],
-   "safety": "Do not leave the strip across a doorway or stairs where someone may trip. Chalk marks wash off with water."
+   "safety": "Do not leave the strip across a doorway or stairs where someone may trip. Chalk marks wash off with water.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lifespan Tape: plants on a very long strip of paper\": long strip of paper 5 metres long: a roll of paper, ruler or a tailor's tape, long hallway or a veranda. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3048,7 +3151,8 @@
      "parent": "A good answer sounds like this. What I think: pinching off old flowers makes marigolds flower for longer. What I saw: the Pinch plants had more flowers than the Let Go plants in the last weeks. Why: a flower that has made seeds tells the plant that the job is nearly done, and the plant spends food on the seeds. When we pinch, the plant tries again with new flowers. A plant that is allowed to make seeds slows down.",
      "think": "If a plant that is allowed to make seeds slows down, what does that tell you about why some plants die after seeding?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pinch or Let Go: do marigolds flower longer if you pinch the old flowers?\": 6 young marigold seedlings of the same size from a nursery, 6 pots, potting soil, sunny spot with at least 5 hours of direct sun, labels P1, bucket or old tub. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3149,7 +3253,8 @@
      "parent": "A rating of 4 is soft, with a good smell and yellow colour. A rating of 5 is very soft and starting to spoil. If none of the mangoes is ripe, say so, and say what you would change. Cut open only the best mangoes and eat them if they smell sweet. If your child has only two days, a good answer is to add a second ripe banana and use the warmest spot. The bag must still be opened once a day for fresh air.",
      "think": "If you had only two days instead of four, what would you change to make the mango ripen faster?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripe on Time: have a mango ready for a family dinner\": 3 or 4 hard green mangoes of the same kind and size, 2 or 3 very ripe bananas or an apple, paper bags, about 1 kilogram of uncooked rice in a big bowl or basket, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3247,7 +3352,8 @@
      "parent": "Designs that work best tend to be cool, damp at the stems, loosely covered so leaves can breathe, and far from ripe fruit. A sealed bag often makes leaves slimy. Your results may differ. Write down what you see.",
      "think": "Why might a shop keep its greens far from its fruit?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Greens Green: store coriander for a week\": 4 fresh bunches of coriander, jars, water, ripe banana, labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

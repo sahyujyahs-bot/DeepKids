@@ -1,0 +1,85 @@
+{
+ "unit": "sci.changes.chemical-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A cut apple turns brown on the plate, an iron gate rusts, and a matchstick burns. Are these three different changes, or one change at three speeds? You test what a slow reaction with the air needs, and you find the same three needs behind every fire: a fuel, oxygen and heat. Then you follow that reaction into rust, into your own cells and into the leaves that make the oxygen. Last, you ask who decides if a reaction is useful or harmful."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.b",
+   "value": "Works, 2 points: leave with everyone and call 101. Works with a risk, 1 point: scrape a bare strip of ground with the spade, but only with a grown-up and while the fire is far off. Does not work, 0 points: blow on it, put a lid on it, close the gas knob. Why: No fuel means no fire, and a strip of bare earth can stop a small grass fire. But a grass fire can move faster than anyone can dig, so the safe choice is to call and move away first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A fire can have some oxygen, but not enough. Then the reaction changes. With plenty of oxygen, a fuel such as cooking gas burns with a blue flame and makes carbon dioxide and water. With too little, some of the fuel is left half burnt. Part of it comes out as soot, which is tiny black specks of carbon. Part comes out as a gas called carbon monoxide. Carbon monoxide has no colour and no smell. In the blood it takes the place of oxygen, and it holds on about two hundred times more strongly. That is why nobody should burn charcoal or run a generator in a closed room."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.art",
+   "value": "A thermometer scale with markers at about 200 degrees for paper, about 300 degrees for dry wood and above 400 degrees for cooking gas, and a thick log beside a thin shaving with one match held to each."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1958 Charles David Keeling began measuring the air on Mauna Loa, a mountain in Hawaii. The carbon dioxide was then roughly 315 parts in a million. It is now above 420. The carbon in the added gas carries the chemical marks of ancient plants. As early as 1856, Eunice Foote showed with glass tubes in sunlight that carbon dioxide traps heat. She wrote that more of it would make the Earth hotter."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Long chains of building blocks, such as the ones that carry instructions in living cells, tend to break apart in water. Picture a necklace of beads in a shaking jar of water: the string snaps faster than new beads can be added. Researchers who favour land pools say that cycles of drying are needed to join them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Vents on the sea floor have tiny rock pores and a steady flow of chemicals. The water in the pores differs in acidity from the sea outside, with a thin wall between. Living cells today still make their energy from a difference like that. It may be a memory of where life began."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.2.explanation",
+   "value": "She worked on potatoes. In their cells she found a helper molecule called cytochrome c, which animal cells, ours too, also use for respiration. Her work helped show that plants and animals, people included, respire by much the same steps."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.1",
+   "value": "I can explain how a fire is put out by taking away one of the three. I can say which one a lid, water or a closed gas knob takes away."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.why",
+   "value": "Enzymes are catalysts, so they are not used up and can do the same job again and again."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "Which sentence describes enzymes?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.0",
+   "value": "Enzymes help a reaction go and are not used up"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.1",
+   "value": "Enzymes are used up as the reaction goes"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.2",
+   "value": "Enzymes work only at a flame's heat"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.why",
+   "value": "Enzymes are a cell's catalysts. They work at body temperature and do their job again and again."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.5.0",
+   "value": "Enzymes are used up each time they speed a reaction."
+  }
+ ]
+}

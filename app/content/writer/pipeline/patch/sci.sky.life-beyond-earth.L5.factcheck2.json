@@ -1,0 +1,33 @@
+{
+ "unit": "sci.sky.life-beyond-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "In the 1970s Fred Hoyle and Chandra Wickramasinghe argued that microbes drift between the stars and fall on to planets. Most scientists doubted it. In 2001 and 2005 a team led by Jayant Narlikar, working with the Indian Space Research Organisation and Indian laboratories, tested one part of it. They flew sterilised steel flasks on balloons from Hyderabad, and opened them between 20 and 41 kilometres up. The flasks came back with living bacteria. Three, found in the 2005 samples, were species new to science. One was named after Hoyle, one after ISRO and one after Aryabhata. So bacteria do live high in the stratosphere. Did they fall from space, or rise from the ground? The experiment could not say. One of the three species was later found in soil too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "On 15 August 1977 a radio telescope in Ohio recorded a strong, narrow signal for 72 seconds. The volunteer who found it on the printout, Jerry Ehman, wrote 'Wow!' beside it. People have pointed telescopes at that spot many times since. It has never come back, and one unrepeated signal cannot be studied. In 2015 Tabetha Boyajian reported a star that dimmed in deep, uneven dips. Volunteers had spotted it. Some wondered about vast structures built round it. Later measurements showed that the dimming is stronger in blue light than in red, as dust would make it. In 2019 a telescope in Australia caught a narrow signal from the direction of the nearest star. Careful checking by Sofia Sheikh and colleagues traced it to electronics on the Earth."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Quiet Seeds test, the dry raw chana and the soaked roasted chana should both do nothing for days. One lot is alive and waiting, and the other is most likely no longer alive. Looking, holding and shaking might show that the two lots differed, yet no look could say which one would sprout. Only water and time can say. So when a search of a world finds no sign of life, the result describes the search, and the world remains unknown."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Needs a reader of the texts: the Tiruvasagam image of universes like specks in a sunbeam, the Yoga Vasistha's worlds within worlds, al-Razi's many worlds (the 'thousand thousand worlds' wording), the Mimamsa and Vedanta Paribhasha teaching on non-perception, and Zhuangzi's fish. The Sagan line is confirmed in its wording; the Monod paraphrase rests on secondary quotations.",
+    "Roasted whole chana sold in shops (bhuna chana) are expected not to sprout when soaked, because of the heat of roasting (commercial roasting is at about 140 to 240 degrees Celsius). No source on soaking bought roasted chana was found in two searches; the unit words it as 'should' and 'most likely', and the quiz item says the test cannot prove they are dead. Has not been tried at home."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 1 confirmed (the Hyderabad balloon flights of 21 January 2001 and 20 April 2005, 20 to 41 km, sponsored by ISRO, with the multi-institution effort led by Jayant Narlikar; Shivaji and others, IJSEM 2009; Nature India 2009), 1 corrected (the three new species came from the 2005 flight; the unit now says so, and names Narlikar as leader), 2 softened (the Wow! signal re-search count is now 'many times', since sources give about 50, about 100 or hundreds; the roasted-chana line in the deep truth now says 'should' and 'most likely'), 2 left."
+  }
+ ]
+}

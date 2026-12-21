@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.describing-motion.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Position/Velocity/Acceleration Part 2: Graphical Analysis",
+    "channel": "Professor Dave Explains",
+    "mins": 8,
+    "youtube": "bqf8m7xNvLg",
+    "why": "To see how the slope of a position-time graph shows speed, and how a curve shows acceleration."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Can You Perceive Acceleration?",
+    "channel": "Veritasium",
+    "mins": 4,
+    "youtube": "YJbKieEC49M",
+    "why": "To see why the inner ear senses starts, stops and turns, but not a steady speed."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How a Smartphone Knows Up from Down (accelerometer)",
+    "channel": "engineerguy",
+    "mins": 4,
+    "youtube": "KZVgKu6v808",
+    "why": "To see the tiny sensor inside a phone that notices when the phone speeds up, slows down or tilts."
+   }
+  }
+ ]
+}

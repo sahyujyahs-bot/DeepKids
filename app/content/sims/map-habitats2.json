@@ -1,0 +1,72 @@
+{
+  "sci.habitats.habitats": [
+    {
+      "id": "forest-layers",
+      "title": "Homes at every level of a forest",
+      "why": "Climb from the dark forest floor to the sunny tree tops and meet who lives at each level."
+    }
+  ],
+  "sci.habitats.adaptations": [
+    {
+      "id": "front-or-side-eyes",
+      "title": "Front eyes or side eyes",
+      "why": "Turn the eyes from the front to the sides and see what a hunter and a prey animal can see."
+    }
+  ],
+  "sci.ecology.biodiversity": [
+    {
+      "id": "two-balconies",
+      "title": "Two balconies: kinds and balance",
+      "why": "Two balconies hold the same number of pots. Change how many kinds and how evenly they are mixed, and see why both counts matter."
+    }
+  ],
+  "sci.ecology.interdependence": [
+    {
+      "id": "crowded-cups",
+      "title": "Crowded cups",
+      "why": "Watch seedlings grow with 4, 16 or 64 neighbours in the same soil and see why crowding makes each one smaller."
+    }
+  ],
+  "sci.ecology.cycles-and-decomposers": [
+    {
+      "id": "cut-it-up",
+      "title": "Why small pieces rot faster",
+      "why": "Cut a heap of leaf into more pieces and watch the fungus finish them sooner, because it works from the outside in."
+    }
+  ],
+  "sci.plants.what-plants-need": [
+    {
+      "id": "short-plank-barrel",
+      "title": "The shortest plank",
+      "why": "Raise or lower each need of a plant and see that the scarcest one sets how much the plant can grow."
+    }
+  ],
+  "sci.plants.colours-of-fruit-and-flowers": [
+    {
+      "id": "mango-ripens",
+      "title": "A mango turns yellow",
+      "why": "Slide the days and watch the green fade and the yellow-orange show, outside and inside a mango."
+    }
+  ],
+  "sci.water.saving-water": [
+    {
+      "id": "mud-and-phitkari",
+      "title": "Why mud sinks, and phitkari",
+      "why": "Watch sand, silt and clay settle in a jar, then add phitkari and see the tiny clay clump and sink."
+    }
+  ],
+  "sci.waste.compost-and-disposal": [
+    {
+      "id": "compost-pot",
+      "title": "Compost pot: greens, browns and air",
+      "why": "Change how much dry brown waste and how much stirring a pot gets, and see why one pot smells of rain and another smells sour."
+    }
+  ],
+  "sci.environment.pollution": [
+    {
+      "id": "smog-lid",
+      "title": "Smog under a lid",
+      "why": "The same smoke gives clear air one day and smog the next. Add a lid of warm air and take the wind away to see why."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+ "unit": "sci.planet-earth.landforms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "South of the plains lies a huge triangle of high land, the Peninsular Plateau. It is among the oldest parts of the Earth's crust in India. The crust is the thin outer skin of rock. The rocks of the plateau are more than 2,500 million years old in places. North of the Narmada river are the Central Highlands. They include the Malwa plateau, the Bundelkhand upland and, on the west, the hills of the Aravalli range. South of the Narmada the plateau widens into the Deccan. The Narmada and the Tapi flow west through two long, straight valleys, with the Vindhya and Satpura hills between them. The whole plateau tilts gently to the east, which is why most of its rivers flow that way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "About 66 million years ago, cracks opened in the ground of western India, and runny lava poured out. It came not once but again and again, over some hundreds of thousands of years. Each flow cooled into a flat sheet of basalt, and the next flow covered it. The layers make a stair on the hillsides, and the name 'traps' comes from the word for stairs. About half a million square kilometres remain, which is larger than the state of Maharashtra, and in places the lava is about two kilometres thick. A very hot spot deep inside the Earth fed this lava. It now lies beneath Réunion island in the Indian Ocean. The Indian plate, a huge slab of the Earth's outer shell, passed over it as it moved north."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The same lava has a second story. About 66 million years ago, three out of every four kinds of living beings died out, including the big dinosaurs. This was also the time of the Deccan eruptions. It was also the time when a huge rock from space, about 10 kilometres wide, struck what is now Mexico, at a place called Chicxulub. In 1980 CE, Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel showed that a layer of clay of this age holds a rare metal, iridium. This metal is common in space rocks. Most scientists say the impact was the main cause. Others, such as Gerta Keller, say that the volcanoes harmed the world's climate before the impact. Newer work that dates the lava very precisely supports them. The volcanoes may have been a major cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The Himalaya blocks the cold, dry winds of Central Asia, so northern India's winters are milder than other places at the same latitude. It also stops the monsoon winds and forces them to rise. When wet wind is pushed up, it cools, and the water vapour in it turns into cloud and rain. So the rain falls on the plains. The Western Ghats lift the monsoon winds from the Arabian Sea. The winds drop heavy rain on the coast and leave the land behind dry, in the rain shadow east of the Ghats. The Khasi hills in Meghalaya funnel the wind from the Bay of Bengal. Mawsynram and Cherrapunji get more than 11,000 millimetres of rain a year, among the wettest places in the world. The Thar is dry, and heats up and draws in the monsoon."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "You will find India on a world map. You will use latitude (how far north or south) and longitude (how far east or west)."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.4",
+   "value": "You will explain why the big rivers of the plateau flow east. You will also find out why the Luni river vanishes in the desert sand."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.10.examples",
+   "after": -1,
+   "item": "This lava makes up much of the Deccan Plateau."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.18.examples",
+   "after": -1,
+   "item": "Height cools the air by about 6 degrees for each 1,000 metres."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -68,13 +68,13 @@
    "term": "Kilowatt-hour",
    "meaning": "The energy a 1,000 watt appliance uses in one hour. An electricity bill calls it one unit. It is 3.6 million joules.",
    "example": "A 1,000 watt iron left on for one hour uses one unit.",
-   "art": "A clothes iron with a clock showing one hour and a bill with the word unit circled."
+   "art": "A clothes iron with its plug in, beside a clock showing one hour, and a bill with the word UNIT circled in red. A small arrow joins the clock to the circled word. Label: 1 UNIT."
   },
   {
    "term": "Energy meter",
    "meaning": "The box on the wall that counts how much electrical energy your home has used. Newer ones have a small light that blinks.",
    "example": "The light on the meter blinks faster when you switch on a geyser.",
-   "art": "A white energy meter box on a wall with a small red light blinking."
+   "art": "A white energy meter box on a wall with a small red light blinking, glowing circle lines round the light. A wire runs into the box from above. Label: ENERGY METER."
   },
   {
    "term": "Rating plate",
@@ -119,7 +119,8 @@
    ],
    "art": "A torch with arrows from the cell (stored), the wire (electrical), the bulb (light) and the warm glass (heat).",
    "perspectives": [],
-   "definition": "Energy is what is needed to make anything happen. Its forms are the different ways we notice it: movement, heat, light, sound, electrical and stored."
+   "definition": "Energy is what is needed to make anything happen. Its forms are the different ways we notice it: movement, heat, light, sound, electrical and stored.",
+   "tier": "req"
   },
   {
    "concept": "The joule: one unit for every form",
@@ -132,7 +133,8 @@
    ],
    "art": "A bottle being lifted one metre on a ruler, with 10 J written, and a chapati with 420 kJ written.",
    "perspectives": [],
-   "definition": "The joule is the unit scientists use for counting energy in every form. One joule is about the energy needed to lift a 100 gram apple up by 1 metre."
+   "definition": "The joule is the unit scientists use for counting energy in every form. One joule is about the energy needed to lift a 100 gram apple up by 1 metre.",
+   "tier": "req"
   },
   {
    "concept": "A ladder of amounts: how much is that?",
@@ -143,9 +145,10 @@
     "One unit of electricity is about as much energy as 9 chapatis.",
     "A litre of petrol holds about 75 times as much energy as one chapati."
    ],
-   "art": "A ladder standing against a wall with rungs labelled with an apple, a bottle, a cell, a phone, a chapati, an electricity unit and a petrol can.",
+   "art": "A ladder standing against a wall, with each rung carrying a small picture: an apple, a bottle, a cell, a phone, a chapati, an electricity unit and a petrol can. Smallest at the bottom, biggest at the top.",
    "perspectives": [],
-   "definition": "Everyday things hold very different amounts of energy, from one joule to millions of joules. If you line them up like the rungs of a ladder, each rung is about ten times the one below."
+   "definition": "Everyday things hold very different amounts of energy, from one joule to millions of joules. If you line them up like the rungs of a ladder, each rung is about ten times the one below.",
+   "tier": "rec"
   },
   {
    "concept": "Power: how fast energy moves",
@@ -158,7 +161,8 @@
    ],
    "art": "A bucket filling under a drip and under a gushing tap, with the words amount and rate.",
    "perspectives": [],
-   "definition": "Power is how fast energy moves or changes form. Its unit is the watt. One watt means 1 joule of energy every second."
+   "definition": "Power is how fast energy moves or changes form. Its unit is the watt. One watt means 1 joule of energy every second.",
+   "tier": "req"
   },
   {
    "concept": "Energy = power × time",
@@ -171,7 +175,8 @@
    ],
    "art": "A fan with a long clock bar of ten hours beside a kettle with a very short clock bar of four minutes, and the two energy totals drawn as boxes.",
    "perspectives": [],
-   "definition": "The energy an appliance uses is its power multiplied by the time it runs. A bigger power or a longer time both mean more energy."
+   "definition": "The energy an appliance uses is its power multiplied by the time it runs. A bigger power or a longer time both mean more energy.",
+   "tier": "rec"
   },
   {
    "concept": "You are a machine of about 100 watts",
@@ -184,7 +189,8 @@
    ],
    "art": "A child sitting on a stool with a faint orange glow around them like a bulb, and a thermal camera style picture beside it.",
    "perspectives": [],
-   "definition": "A resting grown-up uses food energy at about 80 to 100 watts all day, and a child a little less. Hard work makes it more."
+   "definition": "A resting grown-up uses food energy at about 80 to 100 watts all day, and a child a little less. Hard work makes it more.",
+   "tier": "rec"
   },
   {
    "concept": "Useful energy and spread-out energy",
@@ -197,7 +203,8 @@
    ],
    "art": "Two bulbs, a filament one with a thin yellow light arrow and a big red heat arrow, and an LED with a big yellow light arrow and a small red heat arrow.",
    "perspectives": [],
-   "definition": "In every change, some energy does the job you wanted and the rest spreads out as warmth. The useful share is called the efficiency."
+   "definition": "In every change, some energy does the job you wanted and the rest spreads out as warmth. The useful share is called the efficiency.",
+   "tier": "opt"
   },
   {
    "concept": "Energy is never used up",
@@ -210,7 +217,8 @@
    ],
    "art": "A ball bouncing three times, with a bar under each bounce showing the energy split into movement, sound and warmth, always the same total length.",
    "perspectives": [],
-   "definition": "Energy is never made and never destroyed. It moves from one place to another and changes form, and the total stays the same."
+   "definition": "Energy is never made and never destroyed. It moves from one place to another and changes form, and the total stays the same.",
+   "tier": "req"
   },
   {
    "concept": "Almost all the energy we use comes from the Sun",
@@ -223,7 +231,8 @@
    ],
    "art": "The Sun with long rays reaching a flat roof with a square metre marked on it and the number 1,000 W.",
    "perspectives": [],
-   "definition": "The Sun sends out about 380 trillion trillion watts. At noon on a clear day, about 1,000 watts of its light reaches each square metre of the ground."
+   "definition": "The Sun sends out about 380 trillion trillion watts. At noon on a clear day, about 1,000 watts of its light reaches each square metre of the ground.",
+   "tier": "rec"
   },
   {
    "concept": "What is energy, really?",
@@ -245,7 +254,8 @@
      "explanation": "Energy is a real property of matter and fields, like how fast something moves. Mass itself is a store of energy, as E = mc² says."
     }
    ],
-   "definition": "Physicists can count energy exactly and it always adds up. Nobody has a final answer to what energy is underneath."
+   "definition": "Physicists can count energy exactly and it always adds up. Nobody has a final answer to what energy is underneath.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -432,7 +442,11 @@
      "items": [
       {
        "f": "Ceiling fan. 60 watts. Runs for 10 hours.",
-       "b": "60 watts times 10 hours is 600 watt-hours. That is 6 squares. Points: 4."
+       "b": "60 watts times 10 hours is 600 watt-hours. That is 6 squares. Points: 4.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "LED room light. 9 watts. Runs for 10 hours.",
@@ -440,11 +454,19 @@
       },
       {
        "f": "Phone charger. 10 watts. Runs for 3 hours.",
-       "b": "10 watts times 3 hours is 30 watt-hours. That is less than one square, so it counts as 1 square. Points: 2."
+       "b": "10 watts times 3 hours is 30 watt-hours. That is less than one square, so it counts as 1 square. Points: 2.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "LED television. 100 watts. Runs for 3 hours.",
-       "b": "100 watts times 3 hours is 300 watt-hours. That is 3 squares. Points: 2."
+       "b": "100 watts times 3 hours is 300 watt-hours. That is 3 squares. Points: 2.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fridge. 120 watts. Runs for half of 10 hours, which is 5 hours.",
@@ -464,7 +486,11 @@
       },
       {
        "f": "Laptop. 50 watts. Runs for 4 hours.",
-       "b": "50 watts times 4 hours is 200 watt-hours. That is 2 squares. Points: 2."
+       "b": "50 watts times 4 hours is 200 watt-hours. That is 2 squares. Points: 2.",
+       "img": {
+        "src": "media/cards/energy-around-us-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lift. 1,200 watts. Runs for 20 minutes in all, which is one third of an hour.",
@@ -753,7 +779,8 @@
      "think": "You made more watts than a bulb for a few seconds. Why can you not light a bulb all night this way?",
      "context": "In this step, you draw the results and say what they show. You compare your power with a bulb and a fan."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stair Power: how many watts are you?\": staircase with a rail and at least 10 steps, phone or watch with a stopwatch, ruler or tape measure, bathroom scale, phone calculator, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -905,7 +932,8 @@
      "think": "If the meter blinks the same number of times on two different days, was the same energy used on both days?",
      "context": "In this step, you compare your measured watts with the rating plate and say what the blinks showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Meter Blink: how many watts is each appliance?\": your home's energy meter with a blinking light, phone stopwatch, phone calculator, ceiling fan, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1020,7 +1048,8 @@
      },
      "context": "In this step, you work out how many lifts a chapati holds. You guess first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Ladder of Lifts: how many joules is that?\": 1 litre bottle of water, apple or a small fruit of about 100 grams, table or shelf about 80 centimetres high, phone stopwatch and a calculator, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1119,7 +1148,8 @@
      },
      "context": "In this step, you work out the energy each appliance uses in a day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rating Plate Hunt: the watts in our home\": eight appliances in the home, torch, phone calculator, paper with a table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1226,7 +1256,8 @@
      },
      "context": "In this step, you turn your times into litres a minute and link the idea to joules and watts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Litres and Litres a Minute: amount and rate\": 1 litre bottle, tap that you can open a little or a lot, phone stopwatch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1321,7 +1352,8 @@
      },
      "context": "In this step, you say where the warmth comes from and where it goes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does the Rest Go? Feel the warmth\": LED bulb in a lamp, your hand, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1441,7 +1473,8 @@
      "context": "In this step, you turn units into chapatis and pick one change for the family."
     }
    ],
-   "safety": "Only look at the meter. Never open the meter box or touch wires. Keep the bill private and do not share its numbers online."
+   "safety": "Only look at the meter. Never open the meter box or touch wires. Keep the bill private and do not share its numbers online.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bill Detective: where does our electricity go?\": your latest electricity bill, phone calculator, paper and a pencil, your results from the Rating Plate Hunt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1538,7 +1571,8 @@
      "parent": "A good change comes from checking a number, not from guessing. Accept any change with a reason.",
      "context": "In this step, you improve one rung of your ladder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Energy Ladder: ten rungs, each ten times bigger\": long strip of paper, pencils and colours, calculator, your results from the stairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

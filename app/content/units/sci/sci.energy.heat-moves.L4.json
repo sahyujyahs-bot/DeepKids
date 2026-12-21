@@ -126,7 +126,8 @@
    ],
    "art": "A pot on a stove with three coloured arrows: one up the ladle handle, one looping round in the water, and one in wavy lines to a child's face.",
    "perspectives": [],
-   "definition": "Heat travels from a hotter place to a cooler place in three ways. Conduction passes it from part to touching part. Convection carries it in a moving liquid or gas. Radiation sends it as invisible waves that need nothing to travel through."
+   "definition": "Heat travels from a hotter place to a cooler place in three ways. Conduction passes it from part to touching part. Convection carries it in a moving liquid or gas. Radiation sends it as invisible waves that need nothing to travel through.",
+   "tier": "req"
   },
   {
    "concept": "Why warm air and warm water rise",
@@ -139,7 +140,8 @@
    ],
    "art": "Two equal boxes of dots, one with the dots close together and one with them spread out, and a cork-like rising arrow on the spread-out one.",
    "perspectives": [],
-   "definition": "When a liquid or gas is warmed, it expands and becomes less dense. The cooler fluid around it is heavier, so it sinks and pushes the lighter warm fluid up."
+   "definition": "When a liquid or gas is warmed, it expands and becomes less dense. The cooler fluid around it is heavier, so it sinks and pushes the lighter warm fluid up.",
+   "tier": "req"
   },
   {
    "concept": "A convection current is a loop",
@@ -152,7 +154,8 @@
    ],
    "art": "A glass of water over a flame, with a loop of arrows going up the middle, across the top, down both sides and back along the bottom.",
    "perspectives": [],
-   "definition": "A convection current is a loop. Fluid warms and rises in one place, spreads along the top and cools, sinks in another place, and flows back along the bottom to be warmed again."
+   "definition": "A convection current is a loop. Fluid warms and rises in one place, spreads along the top and cools, sinks in another place, and flows back along the bottom to be warmed again.",
+   "tier": "req"
   },
   {
    "concept": "Convection in the big world",
@@ -165,7 +168,8 @@
    ],
    "art": "A coast with a hot land on the left and a cool sea on the right, and a loop of arrows rising over the land, flowing back along the top and sinking over the sea.",
    "perspectives": [],
-   "definition": "The same loop works at every size. On a beach in the day, land warms faster than sea, so air rises over the land and cool sea air flows in as a sea breeze. At night the land cools faster and the wind turns round."
+   "definition": "The same loop works at every size. On a beach in the day, land warms faster than sea, so air rises over the land and cool sea air flows in as a sea breeze. At night the land cools faster and the wind turns round.",
+   "tier": "rec"
   },
   {
    "concept": "Convection inside the Earth and the Sun",
@@ -186,7 +190,8 @@
      "explanation": "The slow currents of rock under the plates drag them along like a conveyor belt. Most geologists today think both ideas are partly true, and they are still working out how much each one counts."
     }
    ],
-   "definition": "Convection also happens in solid-looking rock deep inside the Earth, and in the glowing gas at the Sun's surface. Scientists agree that both happen. They still argue about how much the Earth's slow rock currents move the plates on the surface."
+   "definition": "Convection also happens in solid-looking rock deep inside the Earth, and in the glowing gas at the Sun's surface. Scientists agree that both happen. They still argue about how much the Earth's slow rock currents move the plates on the surface.",
+   "tier": "opt"
   },
   {
    "concept": "Radiation: heat that needs nothing to travel through",
@@ -199,7 +204,8 @@
    ],
    "art": "The Sun and the Earth far apart with wavy lines crossing a dark empty space between them, and a tiny clock showing 8 minutes.",
    "perspectives": [],
-   "definition": "Radiation is energy carried by waves of light, including light our eyes cannot see. All warm things send it out, and it can cross empty space."
+   "definition": "Radiation is energy carried by waves of light, including light our eyes cannot see. All warm things send it out, and it can cross empty space.",
+   "tier": "req"
   },
   {
    "concept": "Dark and light, shiny and dull",
@@ -212,7 +218,8 @@
    ],
    "art": "Sunlight falling on a black roof and a white roof side by side, with most arrows bouncing off the white one and most going into the black one.",
    "perspectives": [],
-   "definition": "When radiation lands on a thing, it can be absorbed, reflected, or pass through. Dark, dull things absorb the most and get warmest. White and shiny things reflect the most and stay coolest."
+   "definition": "When radiation lands on a thing, it can be absorbed, reflected, or pass through. Dark, dull things absorb the most and get warmest. White and shiny things reflect the most and stay coolest.",
+   "tier": "rec"
   },
   {
    "concept": "Which way is the heat really going?",
@@ -225,7 +232,8 @@
    ],
    "art": "A fridge with its door open and arrows of warm room air going in and a cool heavy cloud spilling along the floor.",
    "perspectives": [],
-   "definition": "Heat always moves from a hotter place to a cooler place. There is no cold stuff that moves. When something feels cold, heat is moving out of you into it."
+   "definition": "Heat always moves from a hotter place to a cooler place. There is no cold stuff that moves. When something feels cold, heat is moving out of you into it.",
+   "tier": "rec"
   },
   {
    "concept": "A flame in space is a ball",
@@ -238,7 +246,8 @@
    ],
    "art": "Two candle flames side by side: a tall teardrop flame on Earth and a small round blue ball in a spacecraft.",
    "perspectives": [],
-   "definition": "Convection needs gravity. Where nothing falls, as in a spacecraft, hot air does not rise, so a candle flame becomes a small round ball and many fires go out."
+   "definition": "Convection needs gravity. Where nothing falls, as in a spacecraft, hot air does not rise, so a candle flame becomes a small round ball and many fires go out.",
+   "tier": "opt"
   },
   {
    "concept": "Using all three: keeping cool and keeping warm",
@@ -251,7 +260,8 @@
    ],
    "art": "A cut-away of a courtyard house with cool air flowing in low from the courtyard and hot air rising out through a high ventilator.",
    "perspectives": [],
-   "definition": "To keep a place cool, block radiation with a white or shiny roof and let rising hot air leave through high openings. To keep a place warm, trap still air, because air that cannot move carries heat very slowly."
+   "definition": "To keep a place cool, block radiation with a white or shiny roof and let rising hot air leave through high openings. To keep a place warm, trap still air, because air that cannot move carries heat very slowly.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -403,10 +413,10 @@
    "How could you use this idea to keep your own home cooler on a hot day, without a fan?"
   ],
   "art": [
-   "A very old house in Karaikudi with a long hall, thick walls, a courtyard open to the sky and tall carved wooden ventilators high on the walls.",
+   "A very old house in Karaikudi seen in a cut-away: a long hall, thick plastered walls, a courtyard open to the sky and tall carved wooden ventilators set high on the walls.",
    "A girl holding a glowing agarbatti at a low door, with the smoke leaning in along the floor.",
    "A man on a ladder lifting a sheet of glass off a tall carved ventilator while a girl holds the ladder.",
-   "The agarbatti smoke curling up through the open ventilator, and a cool draught shown by thin arrows along the stone floor from the courtyard."
+   "Agarbatti smoke curling up through an open carved ventilator, and a cool draught shown by thin blue arrows along the stone floor from the courtyard into the hall."
   ]
  },
  "games": [
@@ -529,7 +539,11 @@
       },
       {
        "f": "Beach sand burns your feet at noon.",
-       "b": "More than one. The Sun's radiation warmed the sand, and then conduction passes the heat into your feet."
+       "b": "More than one. The Sun's radiation warmed the sand, and then conduction passes the heat into your feet.",
+       "img": {
+        "src": "media/cards/heat-moves-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tandoor roti sticks to the hot clay wall and cooks.",
@@ -805,7 +819,8 @@
      "think": "If the hot drop went up, where did the cooler water come from to take its place?",
      "context": "This is the last step of Colour Currents. You say what you found out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colour Currents: which way does a hot or cold drop travel?\": clear glass tumbler, 4 small katoris or cups, red food colouring, 4 plastic drinking straws, kettle of hot water, piece of white paper or card, phone or kitchen timer with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -980,7 +995,8 @@
      "think": "If the Sun's warmth reached the black paper through empty space and clear air, what did the paper do with it?",
      "context": "This is the last step of Dark, White and Shiny. You say what you found out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dark, White and Shiny: which wrapping lets the Sun warm a tumbler most?\": 4 identical small glass or steel tumblers, sheet of black paper, 4 rubber bands, 4 lids: a circle cut from the black paper, thermometer that reads between 20 and 60 degrees. A school-lab thermometer is cheapest. A kitchen one also works, jug of room-temperature water, sunny balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1116,7 +1132,8 @@
      "think": "Why can you feel strong warmth above the flame, but only gentle warmth beside it?",
      "context": "This is the last step of Hands Around a Diya. You draw what the heat did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hands Around a Diya: where do you feel the warmth?\": diya or a tea-light candle on a steel plate, matches or a lighter, piece of thin card or a book cover, ruler, pencil and a sheet of paper, phone or kitchen timer with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1242,7 +1259,8 @@
      "think": "If you put the flame in a tall jar with a lid on, what would happen to the spiral?",
      "context": "This is the last step of the Paper Spiral. You draw the loop of moving air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper Spiral: can rising air turn a snake of paper?\": sheet of thin paper, scissors, pencil, thread or thin string, stick or long ruler, diya or 2. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1347,7 +1365,8 @@
      "context": "This is the last step of Draw the Heat's Journey. You explain what you drew."
     }
    ],
-   "safety": "A grown-up pours the hot water, and the child does not carry it. Use water that is hot but not boiling, about 60 degrees. Only the spoon handles are touched, never the water."
+   "safety": "A grown-up pours the hot water, and the child does not carry it. Use water that is hot but not boiling, about 60 degrees. Only the spoon handles are touched, never the water.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Heat's Journey: three ways in one kitchen picture\": big sheet of paper, pencils or crayons in at least three colours, steel spoon and a wooden or plastic spoon of the same length, hot water from the kettle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1461,7 +1480,8 @@
      "think": "Which is warmer in the evening, a rock on the beach or a tub of sea water? Why does that matter for the wind?",
      "context": "This is the last step of Act Out the Sea Breeze. You draw both winds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Act Out the Sea Breeze: land, sea and the Sun\": open floor space, blue sheet or dupatta, 2. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1616,7 +1636,8 @@
      "think": "Why do real solar cookers in India often have a black pot and a curved mirror?",
      "context": "This is the last step of the Foil Sun Oven. You think about what made it work."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Foil Sun Oven: melt a piece of chocolate with sunlight alone\": cardboard box with a lid, kitchen aluminium foil, black paper or a black cloth, clear cling film or a clear plastic bag, tape and scissors, pencil or stick, 2 squares of chocolate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1722,7 +1743,8 @@
      "think": "In a real city, who could paint a roof white, and who might not be able to?",
      "context": "In this step, you improve the design and test again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool Roof: keep a shoebox house coolest in the Sun\": 3 identical shoeboxes with lids, black paper, tape and scissors, room or kitchen thermometer, sunny balcony or terrace, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1834,7 +1856,8 @@
      "think": "Where should the heater go in a pot of water, and where should the ice go in a jug?",
      "context": "This is the last step of the Cool the Jug challenge. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool the Jug Fast: where should the ice go?\": 2 tall identical jugs or glasses, 4 ice cubes in 2 zip bags, steel spoon or a coin, room or kitchen thermometer, timer, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

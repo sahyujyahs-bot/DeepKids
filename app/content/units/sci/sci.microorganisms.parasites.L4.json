@@ -38,7 +38,7 @@
    "term": "Stage",
    "meaning": "One step in a life cycle. A being at different stages can look and live very differently.",
    "example": "A Guinea worm larva is smaller than a grain of sand. The adult female can be as long as an arm.",
-   "art": "A tiny speck beside a grain of sand, and beside them a long coiled worm laid next to a forearm."
+   "art": "Three sizes in a row: a tiny larva speck beside a grain of sand, and a long coiled adult worm laid along a forearm length, with arrows labelled 'young stage' and 'adult stage' between them."
   },
   {
    "term": "Larva (more than one: larvae)",
@@ -62,7 +62,7 @@
    "term": "Intermediate host",
    "meaning": "A host in which a parasite grows through a young stage but does not become an adult.",
    "example": "A copepod is the intermediate host of the Guinea worm. A snail is the intermediate host of the liver fluke.",
-   "art": "A copepod with a tiny curled larva inside her, labelled young stage."
+   "art": "A copepod, a tiny water creature with antennae and egg sacs, drawn large with a small curled worm larva shown inside her body in a window, and a label 'young stage' pointing to the larva."
   },
   {
    "term": "Vector",
@@ -80,7 +80,7 @@
    "term": "Guinea worm",
    "meaning": "A long thin worm that lives under the skin of a person's leg or foot. Her life cycle needs a person and a copepod.",
    "example": "India was certified free of Guinea worm in 2000.",
-   "art": "A thin white worm coming out of a blister on a foot, wound a little round a matchstick."
+   "art": "A foot with a small blister on the ankle and a thin white worm coming out of it, wound a little round a matchstick laid beside the foot, the foot resting on a dry cloth."
   },
   {
    "term": "Filaria",
@@ -92,13 +92,13 @@
    "term": "Fluke",
    "meaning": "A flat, leaf-shaped worm that lives as a parasite. Many flukes use a snail as their first host.",
    "example": "The liver fluke lives in the liver of cattle and buffalo.",
-   "art": "A flat leaf-shaped fluke drawn large, beside a small pond snail."
+   "art": "A flat, leaf-shaped fluke drawn large with a sucker at the front, beside a small pond snail in its spiral shell, with a water plant leaf in the background of a still pond."
   },
   {
    "term": "Mite",
    "meaning": "A tiny eight-legged animal, related to spiders and ticks, often too small to see. Some mites live in the skin.",
    "example": "The scabies mite digs shallow tunnels in the top layer of skin.",
-   "art": "A round mite with eight short legs drawn very large next to a full stop for scale."
+   "art": "A round mite with eight short legs and a soft body, drawn very large in the middle of the picture, with a tiny full stop dot beside it at actual size, and a label 'real size' pointing to the dot."
   },
   {
    "term": "Scabies",
@@ -156,7 +156,8 @@
     "The liver fluke needs a snail, then grass or a water plant, then a cow or buffalo, so she has three homes."
    ],
    "perspectives": [],
-   "art": "Three journeys drawn as arrows: one circle for a louse, a line between a copepod and a person for the Guinea worm, and a line through a snail, a plant and a cow for the liver fluke."
+   "art": "Three journeys drawn as arrows: one circle for a louse, a line between a copepod and a person for the Guinea worm, and a line through a snail, a plant and a cow for the liver fluke.",
+   "tier": "req"
   },
   {
    "concept": "The Guinea worm: a journey through a person and a water animal",
@@ -170,7 +171,8 @@
     "A cloth over the pot holds the copepods back, which breaks the journey at the second link."
    ],
    "perspectives": [],
-   "art": "A circle of five pictures with arrows: a person drinking from a step well, a larva leaving the gut, a long worm under the skin of a foot, a blister touching water, and a copepod swallowing larvae."
+   "art": "A circle of five pictures with arrows: a person drinking from a step well, a larva leaving the gut, a long worm under the skin of a foot, a blister touching water, and a copepod swallowing larvae.",
+   "tier": "req"
   },
   {
    "concept": "Filters: what gets through depends on size, and a finer filter is slower",
@@ -184,7 +186,8 @@
     "A ceramic candle filter has gaps small enough to hold back many bacteria, so it takes much longer to drip."
    ],
    "perspectives": [],
-   "art": "Three squares of mesh, magnified: wide gaps with a large speck passing, medium gaps with the speck caught, and tiny gaps with a speck caught and a water drop passing slowly."
+   "art": "Three squares of mesh, magnified: wide gaps with a large speck passing, medium gaps with the speck caught, and tiny gaps with a speck caught and a water drop passing slowly.",
+   "tier": "rec"
   },
   {
    "concept": "Why a parasite lays so many eggs: the odds multiply",
@@ -198,7 +201,8 @@
     "A louse lives her whole life on one head, so her eggs face few risks, and she lays only a few eggs a day."
    ],
    "perspectives": [],
-   "art": "A funnel with ten thousand dots at the wide top, one hundred in the middle after two gates, and a single dot at the narrow bottom after four gates."
+   "art": "A funnel with ten thousand dots at the wide top, one hundred in the middle after two gates, and a single dot at the narrow bottom after four gates.",
+   "tier": "req"
   },
   {
    "concept": "Filaria: a worm carried by a mosquito that bites at night",
@@ -212,7 +216,8 @@
     "A yearly tablet for everyone stops the mosquitoes picking up baby worms, so the cycle cannot go on."
    ],
    "perspectives": [],
-   "art": "A cycle drawn as a loop: an adult worm in a lymph vessel, baby worms in blood at night, a mosquito biting, larvae growing in the mosquito, and larvae slipping into a new person's skin."
+   "art": "A cycle drawn as a loop: an adult worm in a lymph vessel, baby worms in blood at night, a mosquito biting, larvae growing in the mosquito, and larvae slipping into a new person's skin.",
+   "tier": "rec"
   },
   {
    "concept": "Malaria in more depth: waves of fever, and a sleeping stage",
@@ -226,7 +231,8 @@
     "A blood test can find out which kind of malaria parasite a person has, and the doctor chooses the medicine for that kind."
    ],
    "perspectives": [],
-   "art": "A fever line that rises every second day like waves, with small pictures of red blood cells bursting under each peak."
+   "art": "A fever line that rises every second day like waves, with small pictures of red blood cells bursting under each peak.",
+   "tier": "rec"
   },
   {
    "concept": "The liver fluke: three homes and a snail that makes copies",
@@ -240,7 +246,8 @@
     "Cooking water plants kills the cysts, so raw water plants are the risk, and cooked ones are not."
    ],
    "perspectives": [],
-   "art": "A line of four pictures: a cow's dung falling by a pond, a snail with tiny swimmers coming out, a blade of grass with a tough cyst, and a cow eating the grass."
+   "art": "A line of four pictures: a cow's dung falling by a pond, a snail with tiny swimmers coming out, a blade of grass with a tough cyst, and a cow eating the grass.",
+   "tier": "rec"
   },
   {
    "concept": "Tapeworms: eggs can also pass on hands and food",
@@ -254,7 +261,8 @@
     "A toilet that keeps stool away from pigs and from water breaks the journey at the first link."
    ],
    "perspectives": [],
-   "art": "A loop: a person, stool on the ground, a pig, undercooked pork, and a person again, with a second dotted arrow from the stool to a plate of salad and to a hand."
+   "art": "A loop: a person, stool on the ground, a pig, undercooked pork, and a person again, with a second dotted arrow from the stool to a plate of salad and to a hand.",
+   "tier": "rec"
   },
   {
    "concept": "Mites and scabies: a short life cycle under the skin",
@@ -268,7 +276,8 @@
     "A child with scabies has done nothing wrong. Anyone can catch it from close contact."
    ],
    "perspectives": [],
-   "art": "A magnified drawing of a tunnel in the skin with a mite at one end and a trail of tiny eggs behind her."
+   "art": "A magnified drawing of a tunnel in the skin with a mite at one end and a trail of tiny eggs behind her.",
+   "tier": "rec"
   },
   {
    "concept": "Resting stages: a cyst can wait in water",
@@ -282,7 +291,8 @@
     "A ceramic candle filter holds back cysts, because they are bigger than its tiny gaps."
    ],
    "perspectives": [],
-   "art": "Two drawings: a soft active amoeba in a gut, and a hard-coated cyst floating in a glass of water."
+   "art": "Two drawings: a soft active amoeba in a gut, and a hard-coated cyst floating in a glass of water.",
+   "tier": "opt"
   },
   {
    "concept": "How a parasite finds a host: breath, warmth and smell",
@@ -296,7 +306,8 @@
     "A tick waits for hours on a blade of grass, ready to grip an animal when she senses the animal's breath."
    ],
    "perspectives": [],
-   "art": "A mosquito flying towards a sleeping person with three dotted lines for breath, warmth and smell."
+   "art": "A mosquito flying towards a sleeping person with three dotted lines for breath, warmth and smell.",
+   "tier": "opt"
   },
   {
    "concept": "Breaking a life cycle: find the weakest link",
@@ -310,7 +321,8 @@
     "Cooking water plants breaks the liver fluke's journey, while treating the herd breaks it at a second place."
    ],
    "perspectives": [],
-   "art": "A table of five journeys with a cut mark on the weakest link in each."
+   "art": "A table of five rows, one for each journey (Guinea worm, filaria, malaria, liver fluke, tapeworm), with a small drawn picture at each step in the row and one step in each row crossed by a bold red cut mark.",
+   "tier": "req"
   },
   {
    "concept": "Living as a parasite began many separate times",
@@ -324,7 +336,8 @@
     "A louse has lost her wings, because she does not need them on a head."
    ],
    "perspectives": [],
-   "art": "A family tree of free-living animals with several different branches turning into parasites, each branch marked with a small louse, tick, tapeworm or mosquito."
+   "art": "A family tree of free-living animals with several different branches turning into parasites, each branch marked with a small louse, tick, tapeworm or mosquito.",
+   "tier": "opt"
   },
   {
    "concept": "Should we try to wipe out a whole species of mosquito or parasite?",
@@ -349,7 +362,8 @@
      "explanation": "The people who live where the mosquitoes are should decide, and they should be told the risks. A change that could spread across borders should not be made by one country or one company."
     }
    ],
-   "art": "A mosquito in the centre of a food web, with arrows to fish, a bat and a dragonfly, and a question mark above her."
+   "art": "A mosquito in the centre of a food web, with arrows to fish, a bat and a dragonfly, and a question mark above her.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1249,7 +1263,8 @@
      "think": "A cloth holds back things bigger than its gaps. What else in our home works like a gate with gaps?",
      "context": "In this step you clean up and think about filters."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sari Filter Test: how many layers of cloth does it take to catch a pretend copepod?\": about 70 mustard seeds and about 70 khus khus, steel tea strainer, square of thin, square of tightly woven old cotton about 25 centimetres wide, 2 clear glasses, steel plate, 2 rubber bands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1469,7 +1484,8 @@
      "think": "A wriggler needs about a week to become a mosquito. What would happen in a pot left out for two weeks?",
      "context": "In this step you empty and scrub the pots."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Pots on the Balcony: where do mosquitoes lay their eggs?\": 4 pots or tubs of the same size, tap water, tight lid or a plate that covers one pot completely, piece of fine net or thin cotton cloth, cooking oil, tape and a pen, white plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1559,7 +1575,8 @@
      "context": "In this step you work out the number of days and compare the sizes.",
      "parent": "Real worms are about 60 to 100 centimetres long, and often take weeks to come out. Answers: 80 centimetres takes 40 days at 2 centimetres a day. At 2 or 3 centimetres a day, 60 centimetres takes 30 or 20 days, and 100 centimetres takes 50 or about 34 days. With two to four children, each child winds a worm of a different length and the group compares days. With one child, the parent picks the second length."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wind a Worm: how long does a Guinea worm take to come out?\": 80 centimetres of thick thread, thin pencil or a flat ice-cream stick, ruler and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1681,7 +1698,8 @@
      "think": "Doctors use patterns as clues, but a blood test tells which parasite it is. Why is a test better than a pattern?",
      "context": "In this step you find the chart with waves and ask why the waves happen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fever Chart Detective: which chart looks like malaria?\": sheet of squared paper or plain paper, three made-up charts of numbers in the steps below. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1818,7 +1836,8 @@
      "think": "If you could remove just one gate for a parasite, which one would you pick, and who would it help?",
      "context": "In this step you compare the two runs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Odds Gates: how many eggs does it take to make one adult?\": 40 beans, die from any board game. No die? Write 1, sheet of paper and a pencil, 4 small plates or cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1906,7 +1925,8 @@
      ],
      "context": "In this step you explain your wheel to someone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Life-Cycle Wheel\": 2 paper plates, scissors, pin or a split pin, coloured pencils and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1995,7 +2015,8 @@
      ],
      "context": "In this step you talk about the safety of your own water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look at Our Own Water Filter\": water filter, grown-up, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2071,7 +2092,8 @@
      "wait": "Day 2: draw the final comic and read it aloud.",
      "context": "This is the second day of the project. You finish the comic and read it aloud."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Comic of a Journey: tell a parasite's story in twelve panels\": 3 sheets of plain A4 paper, pencils, younger child. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2179,7 +2201,8 @@
      "say": "What would you change to get fewer seeds through or a faster flow? What did you give up to catch more seeds?",
      "kid": "What would you change? What did you give up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Village Pot Filter\": old cotton cloth, thin loose cloth or net, steel tea strainer, string or rubber bands, bowl or pot, 10 mustard seeds and 10 khus khus seeds, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2267,7 +2290,8 @@
      "kid": "Which design worked? Which link does it cut?"
     }
    ],
-   "safety": "Turmeric stains clothes, fingers and trays yellow, so use an old tray and wash your hands. Wipe up spilt water so nobody slips. Use a plastic or steel tray, not a good dish. Nothing in this model is drunk."
+   "safety": "Turmeric stains clothes, fingers and trays yellow, so use an old tray and wash your hands. Wipe up spilt water so nobody slips. Use a plastic or steel tray, not a good dish. Nothing in this model is drunk.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foot-Soaking Station\": large tray or a baking dish, damp sand or garden soil, small katori sunk in the sand as the well, small bowl as the station, cup of water with half a teaspoon of turmeric stirred in, clay or foil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

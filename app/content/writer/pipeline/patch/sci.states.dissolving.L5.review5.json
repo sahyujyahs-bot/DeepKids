@@ -1,0 +1,10 @@
+{
+ "unit": "sci.states.dissolving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "What happens to salt when it dissolves? In the 1830s Michael Faraday in London showed that salt water carries electricity, and he named the moving charged particles ions. He and most chemists after him held that salt particles stay whole in water. They thought the particles are torn into ions only when an electric current is switched on. It was a reasonable view. Salt is a very stable substance, and water seemed far too gentle to break it. In 1884 a young Swedish student, Svante Arrhenius, argued the opposite in his doctoral thesis at Uppsala. Salt, he said, splits into ions the moment it dissolves, with no current needed. That would explain why salt water conducts and sugar water does not. His examiners were not convinced and gave the thesis a low pass. He sent it to chemists abroad. Wilhelm Ostwald in Riga supported him. In Amsterdam, Jacobus van 't Hoff had found that salt lowers the freezing point of water twice as much as expected. Each piece of salt seemed to count twice. The evidence grew, and in 1903 Arrhenius received the Nobel Prize in Chemistry for the idea his examiners had doubted."
+  }
+ ]
+}

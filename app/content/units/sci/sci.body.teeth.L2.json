@@ -138,7 +138,8 @@
     "Wisdom teeth are the last molars. They may come in at about 17 to 25 years old, or never."
    ],
    "perspectives": [],
-   "art": "A row of four mouths: a baby with no teeth, a child of 3 with 20 small teeth, a child of 7 with a gap and a big new tooth, and a grown-up with 32 teeth."
+   "art": "A row of four mouths: a baby with no teeth, a child of 3 with 20 small teeth, a child of 7 with a gap and a big new tooth, and a grown-up with 32 teeth.",
+   "tier": "req"
   },
   {
    "concept": "How a milk tooth falls out",
@@ -151,7 +152,8 @@
     "Sometimes the adult tooth comes up behind the milk tooth instead of under it. Then a child has two rows for a while, and a dentist may help the milk tooth come out."
    ],
    "perspectives": [],
-   "art": "A drawing of a jaw cut open from the side: a small milk tooth on top with a short, worn-away root, and a big adult tooth growing just under it."
+   "art": "A drawing of a jaw cut open from the side: a small milk tooth on top with a short, worn-away root, and a big adult tooth growing just under it.",
+   "tier": "req"
   },
   {
    "concept": "Four kinds of teeth, four jobs",
@@ -165,7 +167,8 @@
     "When you grind roasted chana, you use your molars. A grown-up uses premolars too."
    ],
    "perspectives": [],
-   "art": "A big friendly drawing of a mouth with the incisors blue, canines yellow, premolars orange and molars green, and a small arrow showing food moving from front to back."
+   "art": "A big friendly drawing of a mouth with the incisors blue, canines yellow, premolars orange and molars green, and a small arrow showing food moving from front to back.",
+   "tier": "req"
   },
   {
    "concept": "Inside a tooth",
@@ -178,7 +181,8 @@
     "A chipped front tooth stays chipped, because enamel does not grow back."
    ],
    "perspectives": [],
-   "art": "A large tooth cut in half from top to bottom, showing white enamel, yellow dentine, pink pulp and two roots inside the jaw bone under the gum."
+   "art": "A large tooth cut in half from top to bottom, showing white enamel, yellow dentine, pink pulp and two roots inside the jaw bone under the gum.",
+   "tier": "rec"
   },
   {
    "concept": "What wears teeth away: acid",
@@ -192,7 +196,8 @@
     "Nobody leaves a tooth in vinegar for a whole day. But think about sipping something sour every hour. Each sip puts acid on your teeth again. Each time, the acid can wear away a tiny bit."
    ],
    "perspectives": [],
-   "art": "A zoom picture: a piece of eggshell in vinegar with bubbles rising, beside a tooth with a thin worn patch on its enamel."
+   "art": "A zoom picture: a piece of eggshell in vinegar with bubbles rising, beside a tooth with a thin worn patch on its enamel.",
+   "tier": "rec"
   },
   {
    "concept": "Where acid in the mouth comes from",
@@ -214,7 +219,8 @@
      "explanation": "Bacteria do sense the world. They detect sugar and other chemicals, signal to each other, and change what they do together when there are many of them."
     }
    ],
-   "art": "A tooth with a thin layer of plaque, and a zoom circle showing tiny bacteria gathered round grains of sugar, with small acid drops around them."
+   "art": "A tooth with a thin layer of plaque, and a zoom circle showing tiny bacteria gathered round grains of sugar, with small acid drops around them.",
+   "tier": "rec"
   },
   {
    "concept": "How teeth are looked after",
@@ -229,7 +235,8 @@
     "A dentist checks teeth and can fill a small cavity before it grows."
    ],
    "perspectives": [],
-   "art": "Three small helpers drawn as pictures: a drop of saliva, a pea-sized blob of toothpaste on a soft brush, and a glass of water, all around a happy tooth."
+   "art": "Three small helpers drawn as pictures: a drop of saliva, a pea-sized blob of toothpaste on a soft brush, and a glass of water, all around a happy tooth.",
+   "tier": "rec"
   },
   {
    "concept": "Too much fluoride",
@@ -242,7 +249,11 @@
     "Some villages with high-fluoride water now get treated water from pipes."
    ],
    "perspectives": [],
-   "art": "Two smiles side by side: one with plain white teeth, and one with small brown spots on the front teeth, with a borewell pump in the background."
+   "art": "Two smiles side by side: one with plain white teeth, and one with small brown spots on the front teeth, with a borewell pump in the background.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Why humans get only two sets",
@@ -264,7 +275,8 @@
      "explanation": "They point out that the jaw seems to keep some of the signals for making new teeth. They are testing whether those signals can be switched on again."
     }
    ],
-   "art": "A shark with rows of teeth, a crocodile, an elephant showing a big flat molar, and a child with a gap-toothed smile, all side by side."
+   "art": "A shark with rows of teeth, a crocodile, an elephant showing a big flat molar, and a child with a gap-toothed smile, all side by side.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -419,19 +431,35 @@
      "items": [
       {
        "f": "Incisors",
-       "b": "Thin, flat front teeth. They bite and cut."
+       "b": "Thin, flat front teeth. They bite and cut.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Canines",
-       "b": "Pointed corner teeth. They grip and tear."
+       "b": "Pointed corner teeth. They grip and tear.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Premolars",
-       "b": "Teeth with two points, behind the canines. They crush. Children don't have them yet."
+       "b": "Teeth with two points, behind the canines. They crush. Children don't have them yet.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Molars",
-       "b": "Wide, bumpy back teeth. They grind."
+       "b": "Wide, bumpy back teeth. They grind.",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -457,7 +485,11 @@
       },
       {
        "f": "Cutting a bite of a cucumber stick",
-       "b": "Incisors"
+       "b": "Incisors",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tearing a piece off a chewy dosa",
@@ -465,23 +497,43 @@
       },
       {
        "f": "Gripping and pulling a strip of dried mango",
-       "b": "Canines"
+       "b": "Canines",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tearing sugarcane fibres off a piece of sugarcane",
-       "b": "Canines"
+       "b": "Canines",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up cracking a roasted peanut",
-       "b": "Premolars"
+       "b": "Premolars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up crushing a piece of chikki",
-       "b": "Premolars"
+       "b": "Premolars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grinding a mouthful of rice and sambar",
-       "b": "Molars"
+       "b": "Molars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grinding roasted chana into a paste",
@@ -489,7 +541,11 @@
       },
       {
        "f": "Chewing a mouthful of poha",
-       "b": "Molars"
+       "b": "Molars",
+       "img": {
+        "src": "media/cards/teeth-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grinding a piece of idli into a soft paste",
@@ -577,27 +633,51 @@
      "items": [
       {
        "f": "Sipping a sweet, fizzy drink slowly all afternoon",
-       "b": "Acid time. The drink gives the bacteria sugar. The drink also has acid. Your teeth get both again and again for hours."
+       "b": "Acid time. The drink gives the bacteria sugar. The drink also has acid. Your teeth get both again and again for hours.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brushing teeth before bed with fluoride toothpaste",
-       "b": "Helper. It takes away plaque and makes enamel harder for acid to wear away."
+       "b": "Helper. It takes away plaque and makes enamel harder for acid to wear away.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Drinking a glass of plain water after lunch",
-       "b": "Helper. Water rinses food away and has no sugar or acid."
+       "b": "Helper. Water rinses food away and has no sugar or acid.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sucking a toffee slowly in class",
-       "b": "Acid time. A toffee keeps sugar on the teeth for a long time."
+       "b": "Acid time. A toffee keeps sugar on the teeth for a long time.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eating raw mango with salt and chilli",
-       "b": "Acid time. Raw mango is sour, so it has acid."
+       "b": "Acid time. Raw mango is sour, so it has acid.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eating a crunchy carrot stick",
-       "b": "Helper. It has little sugar, and chewing makes plenty of saliva."
+       "b": "Helper. It has little sugar, and chewing makes plenty of saliva.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Going to the dentist for a check-up",
@@ -605,11 +685,19 @@
       },
       {
        "f": "Eating payasam at the end of a meal",
-       "b": "Acid time, but only one. Eating a sweet with a meal is better than eating it later on its own."
+       "b": "Acid time, but only one. Eating a sweet with a meal is better than eating it later on its own.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nibbling biscuits one by one all evening",
-       "b": "Acid time. Many small snacks give the bacteria many acid times."
+       "b": "Acid time. Many small snacks give the bacteria many acid times.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your mouth watering when you smell food",
@@ -617,11 +705,19 @@
       },
       {
        "f": "Brushing very hard with a hard brush",
-       "b": "Neither. It does not clean better, and it can hurt the gums. Brush gently."
+       "b": "Neither. It does not clean better, and it can hurt the gums. Brush gently.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Squeezing lemon on your poha",
-       "b": "Acid time. Lemon juice is sour. Eaten with a meal, it is one short acid time."
+       "b": "Acid time. Lemon juice is sour. Eaten with a meal, it is one short acid time.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spitting out the toothpaste foam, and not rinsing with lots of water",
@@ -633,11 +729,19 @@
       },
       {
        "f": "Chewing a piece of sugarcane",
-       "b": "Acid time. Sugarcane juice is full of sugar. The bacteria eat the sugar and make acid."
+       "b": "Acid time. Sugarcane juice is full of sugar. The bacteria eat the sugar and make acid.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ending a meal with a few roasted peanuts",
-       "b": "Helper. Peanuts have little sugar, and chewing them makes plenty of saliva."
+       "b": "Helper. Peanuts have little sugar, and chewing them makes plenty of saliva.",
+       "img": {
+        "src": "media/cards/teeth-L2-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -956,7 +1060,8 @@
      "parent": "Good answers: when you sip something sour, and when bacteria in plaque eat sugar and make acid on your teeth. Both are explained next."
     }
    ],
-   "problem": "Your tooth enamel is hard, and it is made with calcium. An eggshell is hard too, and it is also made with calcium. That is why we use an eggshell as a stand-in for a tooth. If a liquid makes the eggshell soft, it may be able to wear away enamel too."
+   "problem": "Your tooth enamel is hard, and it is made with calcium. An eggshell is hard too, and it is also made with calcium. That is why we use an eggshell as a stand-in for a tooth. If a liquid makes the eggshell soft, it may be able to wear away enamel too.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eggshell Test: which drinks make a hard shell go soft?\": shell of one egg, 5 clear glasses, white vinegar, lemon juice, milk, sugar water: 1 teaspoon of sugar stirred into 3 tablespoons of water, plain water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1107,7 +1212,8 @@
      ]
     }
    ],
-   "problem": "In this test, the dough is a pretend gum, and each pencil is a pretend tooth. A milk tooth wobbles before it falls out because its root has been taken away. We will see if a tooth with a short root stands less firmly than a tooth with a long root."
+   "problem": "In this test, the dough is a pretend gum, and each pencil is a pretend tooth. A milk tooth wobbles before it falls out because its root has been taken away. We will see if a tooth with a short root stands less firmly than a tooth with a long root.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Root Test: why does a milk tooth wobble?\": atta dough, 2 pencils of the same length, ruler with centimetres and a pen, steel plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1214,7 +1320,8 @@
      "say": "Draw one side of your teeth and one side of mine. Colour incisors blue, canines yellow, premolars orange and molars green. Or just point to each kind and name it.",
      "kid": "Show each kind of tooth, by drawing it or by pointing and naming it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Torch Tour: your teeth and a grown-up's teeth\": torch, mirror, grown-up who is happy, paper and four colour pencils: blue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1312,7 +1419,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Tooth in Layers: make one from dough\": atta dough, pinch of turmeric, spoon of beetroot juice, little extra dry atta or maida, butter knife and a plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1390,7 +1498,8 @@
      "parent": "This is not about being good or bad. It is about noticing. A meal with a sweet in it is one acid time. Sipping a sweet drink slowly for an hour keeps acid on the teeth the whole hour."
     }
    ],
-   "problem": "Each time you eat or drink something sweet or sour, your teeth get an acid time. An acid time is a time when acid can work on your teeth. Sour things have acid in them. Sweet things feed the bacteria on your teeth, and the bacteria make acid. For one day, you will count your acid times."
+   "problem": "Each time you eat or drink something sweet or sour, your teeth get an acid time. An acid time is a time when acid can work on your teeth. Sour things have acid in them. Sweet things feed the bacteria on your teeth, and the bacteria make acid. For one day, you will count your acid times.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Sweet and Sour Tally: how many acid times in a day?\": sheet of paper with two columns: 'Sweet' and 'Sour', pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1492,7 +1601,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gap Watch: a new tooth coming in (if you have a wobbly tooth or a gap)\": torch and a mirror, notebook with 7 small boxes drawn on one page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1566,7 +1676,8 @@
      "kid": "Hold the twig next to your toothbrush. Look at both.",
      "parent": "Reaching the back teeth is easier with a small brush head, and toothpaste has fluoride. A twig needs no factory. Scientists still compare how well twigs and brushes clean. Brushing with fluoride toothpaste is what dentists in India advise for children."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Twig Brush: try a datun (if you can get a neem or babool twig)\": fresh neem or babool twig, mirror and a glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1660,7 +1771,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Family Tooth Book\": 4 sheets of paper folded in half and stapled into a small book, pencils and colours, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1736,7 +1848,8 @@
      "say": "Tell us why each thing is in your tiffin.",
      "kid": "Show your plan to whoever cooks at home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pack a Tooth-Kind Tiffin\": paper and colour pencils, tiffin box, tally sheet from the Sweet and Sour Tally activity. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1902,7 +2015,8 @@
    ],
    "a": 1,
    "why": "A pea-sized blob of fluoride toothpaste is enough. Too much fluoride swallowed while teeth are growing can leave spots on them.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",

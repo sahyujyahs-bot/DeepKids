@@ -79,13 +79,13 @@
    "term": "Break down",
    "meaning": "To slowly fall apart into tiny pieces, often because tiny living beings eat the material.",
    "example": "A banana peel in soil breaks down in a few weeks. A plastic bag takes far longer.",
-   "art": "A banana peel going from yellow, to brown, to black and crumbly in soil."
+   "art": "Four pictures of a banana peel in a row from left to right: yellow, brown, black, then crumbly and mixed into dark soil with a small earthworm beside it. Small arrows between the pictures. Bright and simple."
   },
   {
    "term": "Biodegradable",
    "meaning": "Biodegradable means it can be broken down by tiny living things, such as bacteria and fungi, into soil, water and gases. A banana peel is biodegradable, and a plastic bottle is not.",
    "example": "A banana leaf plate left in the garden turns into soil after some weeks, because tiny living things eat it.",
-   "art": "A banana leaf plate slowly turning into dark soil in four steps."
+   "art": "A banana leaf plate in four steps left to right: whole and green, torn with small holes, in small pieces in the soil, then dark soil with a small sapling growing. Small arrows between the steps. Bright and simple."
   }
  ],
  "explanations": [
@@ -101,7 +101,8 @@
     "Clay, sand, stone and salt come from the ground."
    ],
    "perspectives": [],
-   "art": "Three groups: a tree and a cotton plant, a sheep and a silkworm cocoon, and a heap of clay and sand."
+   "art": "Three groups: a tree and a cotton plant, a sheep and a silkworm cocoon, and a heap of clay and sand.",
+   "tier": "req"
   },
   {
    "concept": "Made materials",
@@ -116,7 +117,8 @@
     "Clay becomes brick when it is baked."
    ],
    "perspectives": [],
-   "art": "Four arrows: sand to a bottle, a tree to a notebook, an oil drop to a bucket, a lump of clay to a brick."
+   "art": "Four arrows: sand to a bottle, a tree to a notebook, an oil drop to a bucket, a lump of clay to a brick.",
+   "tier": "req"
   },
   {
    "concept": "How glass is made from sand",
@@ -130,7 +132,8 @@
     "Crushed glass looks white, like sugar, because it has many edges again."
    ],
    "perspectives": [],
-   "art": "Three pictures: a heap of sand, a glowing orange blob of melted glass on a rod, and a clear glass bottle."
+   "art": "Three pictures: a heap of sand, a glowing orange blob of melted glass on a rod, and a clear glass bottle.",
+   "tier": "rec"
   },
   {
    "concept": "How paper is made from plants",
@@ -144,7 +147,8 @@
     "Old paper can be mashed in water and made into new paper."
    ],
    "perspectives": [],
-   "art": "A tree trunk, then a tub of soft grey pulp, then a sheet of wet pulp on a screen, then a stack of paper."
+   "art": "A tree trunk, then a tub of soft grey pulp, then a sheet of wet pulp on a screen, then a stack of paper.",
+   "tier": "rec"
   },
   {
    "concept": "How plastic is made from oil",
@@ -158,7 +162,8 @@
     "In a soil cup test, a plastic bag usually looks the same after two weeks."
    ],
    "perspectives": [],
-   "art": "A drop of black oil deep under the ground, then a factory, then a plastic bucket and a bottle."
+   "art": "A drop of black oil deep under the ground, then a factory, then a plastic bucket and a bottle.",
+   "tier": "rec"
   },
   {
    "concept": "Where is the line between natural and made?",
@@ -188,7 +193,8 @@
      "explanation": "The question that matters most is whether the material can break down and go back into the soil. Banana leaves can. Most plastic cannot, for a very long time."
     }
    ],
-   "art": "A cotton shirt, a paper wasp nest and a bird's nest, with a question mark over each."
+   "art": "A cotton shirt, a paper wasp nest and a bird's nest, with a question mark over each.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -481,7 +487,8 @@
       "why": "In the sugar test, the clear sheet turned white when it was crushed. Light bounces off the edges of all the tiny bits. Crushed glass looks white for the same reason."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sugar Test: can heat turn white grains into a clear sheet?\": white sugar, water, small steel pan or kadai, steel plate, small bowl of cold water, sheet of newspaper, clean cloth and a steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -669,7 +676,8 @@
       "why": "Banana leaf and banana peel are plant materials. Bacteria and fungi in soil eat them easily, and eat plastic only very slowly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Soil Cup Test: which materials break down?\": 4 old cups, soil from a potted plant, pieces about the size of a matchbox of: banana peel, spoon and water, paper labels and sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -754,7 +762,8 @@
       "why": "Cotton cloth is still cotton, spun and woven. A plastic bottle is a new material, made from oil in a factory. So people changed the bottle more."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Changing Line: how much did people change it?\": two sheets of paper: one says 'As nature made it', string, 8 things from home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -833,7 +842,8 @@
      ],
      "parent": "If your child is stuck on why the heap looks white, say this: light bounces off the edges of every grain, in all directions, so very little of it goes straight through. Salt grains are tiny clear cubes. Glass-making sand is made of tiny clear grains too, which is why melted sand can be clear."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Grains Up Close: is one grain white?\": pinch of sugar and a pinch of salt, sheet of dark paper or a dark cloth, torch, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -913,7 +923,8 @@
      ],
      "parent": "After your child answers, say: the soft bits are plant fibres, and paper is made of them pressed together. Toilet paper falls apart fastest. Newspaper takes longer. Throw the mush in the dustbin, not down the sink."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Shake: paper or plastic?\": 2 glass jars or wide bottles with lids, piece of toilet paper or tissue paper, piece of plastic carry bag, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -977,7 +988,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plastic Count: how many plastic things are in one room?\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1126,35 +1138,67 @@
      "items": [
       {
        "f": "A mango",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass window",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pebble",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic comb",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sand on a beach",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut shell",
-       "b": "Natural: stand up"
+       "b": "Natural: stand up",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bamboo pole",
@@ -1166,7 +1210,11 @@
       },
       {
        "f": "A steel plate",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sheep's wool",
@@ -1178,23 +1226,43 @@
       },
       {
        "f": "A plastic bucket",
-       "b": "Made: sit down"
+       "b": "Made: sit down",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bird's nest",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wasp's paper nest",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden chair",
-       "b": "Tricky: stop and talk"
+       "b": "Tricky: stop and talk",
+       "img": {
+        "src": "media/cards/natural-and-made-L2-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1339,7 +1407,8 @@
      "say": "What would make your window better?",
      "kid": "Change one thing. Try again."
     }
-   ]
+   ],
+   "art": "Flat-lay: an open shoebox with a lid and a window cut in it, a small toy, butter paper, a clear plastic packet, white paper, a small bottle of oil, a thin white cloth, scissors, tape and a torch. Each item easy to tell apart."
   }
  ],
  "worksheets": [

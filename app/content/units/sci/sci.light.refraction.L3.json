@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A torch beam going down through air, bending at the water's surface in a glass tank, and carrying on straight in a new direction.",
-   "context": "This card explains the main idea of the whole unit: what refraction, the bending of light, is."
+   "context": "This card explains the main idea of the whole unit: what refraction, the bending of light, is.",
+   "tier": "req"
   },
   {
    "concept": "Why a pencil in water looks broken",
@@ -158,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "A pencil in a glass, with a dotted line showing where the eye thinks the bottom is, and a solid bent line showing the real path of the light.",
-   "context": "This card explains the broken-pencil trick, where a straight pencil in a glass of water looks snapped at the water line."
+   "context": "This card explains the broken-pencil trick, where a straight pencil in a glass of water looks snapped at the water line.",
+   "tier": "req"
   },
   {
    "concept": "Water looks shallower than it is",
@@ -172,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A child on the edge of a temple tank seeing the bottom step higher than it really is, with a dotted line showing where it seems to be.",
-   "context": "This card explains why water looks less deep than it really is, and why that matters for staying safe near ponds and pools."
+   "context": "This card explains why water looks less deep than it really is, and why that matters for staying safe near ponds and pools.",
+   "tier": "req"
   },
   {
    "concept": "Why light bends: it slows down",
@@ -186,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "A line of children holding hands, marching at a slant from shiny tiles onto a soft mattress, with the line swinging round.",
-   "context": "This card explains the reason light bends at the edge of water or glass: it slows down there."
+   "context": "This card explains the reason light bends at the edge of water or glass: it slows down there.",
+   "tier": "req"
   },
   {
    "concept": "How a magnifying glass makes things look big",
@@ -200,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "Side view: an ant, a bulging lens and an eye, with light lines from the ant bending in the lens, and a faint, much bigger ant drawn where the eye thinks the light came from.",
-   "context": "This card explains how a magnifying glass, a hand lens, makes small things look big by bending light."
+   "context": "This card explains how a magnifying glass, a hand lens, makes small things look big by bending light.",
+   "tier": "req"
   },
   {
    "concept": "A lens can throw a picture onto a wall",
@@ -214,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "A magnifying glass held up, throwing a tiny upside-down image of a window with a tree onto a sheet of white paper.",
-   "context": "This card explains how a magnifying glass can make a picture of a window on a sheet of paper, the way a camera does."
+   "context": "This card explains how a magnifying glass can make a picture of a window on a sheet of paper, the way a camera does.",
+   "tier": "opt"
   },
   {
    "concept": "Water drops, marbles and bottles are lenses too",
@@ -228,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "Close-up of round dew drops on a green leaf, with the leaf's veins looking bigger inside each drop.",
-   "context": "This card explains that water drops, marbles and round bottles of water bend light and magnify, like a magnifying glass."
+   "context": "This card explains that water drops, marbles and round bottles of water bend light and magnify, like a magnifying glass.",
+   "tier": "rec"
   },
   {
    "concept": "Inside the glass: light and electrons",
@@ -242,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A zoom-in circle on a glass block, showing a wavy light ripple passing among dots for atoms, each with a tiny jiggling electron sending out small ripples.",
-   "context": "This card looks at the atoms inside glass and water, to explain why light slows down there."
+   "context": "This card looks at the atoms inside glass and water, to explain why light slows down there.",
+   "tier": "opt"
   },
   {
    "concept": "The sky bends sunlight: seeing the Sun after it has set",
@@ -256,7 +264,8 @@
    ],
    "perspectives": [],
    "art": "The Earth's curve with a layer of air, a real Sun just below the horizon, and a bent light line making it appear just above, to a child on a beach.",
-   "context": "This card is about a huge example of refraction: the air around the Earth bending sunlight, so we see the Sun after it has set."
+   "context": "This card is about a huge example of refraction: the air around the Earth bending sunlight, so we see the Sun after it has set.",
+   "tier": "rec"
   },
   {
    "concept": "Gravity bends light too: lenses in space",
@@ -270,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A cluster of glowing yellow galaxies with thin blue arcs of a far galaxy curving around it like a broken ring.",
-   "context": "This card goes out into space: gravity from huge clusters of galaxies bends light, like a giant lens."
+   "context": "This card goes out into space: gravity from huge clusters of galaxies bends light, like a giant lens.",
+   "tier": "rec"
   },
   {
    "concept": "Living lenses: eyes, fish and archerfish",
@@ -284,7 +294,8 @@
    ],
    "perspectives": [],
    "art": "An archerfish under the water's surface spitting a thin jet at a beetle on a mangrove leaf, with a dotted line showing where the beetle looks to be.",
-   "context": "This card is about lenses in living things, and how animals that hunt across water deal with the bend."
+   "context": "This card is about lenses in living things, and how animals that hunt across water deal with the bend.",
+   "tier": "rec"
   },
   {
    "concept": "Who first found the rule of bending?",
@@ -313,8 +324,9 @@
      "explanation": "He did careful experiments on bending light through water and glass, and studied how a glass ball magnifies. He insisted that ideas must be tested by experiments, a habit at the heart of science."
     }
    ],
-   "art": "Four small portraits in a row, with a pencil-in-water drawing in the middle: an old Greek scholar, a scholar in Baghdad with a lens drawing, a scholar in Cairo, and a Dutchman with a measuring tool.",
-   "context": "This card is about the history of the rule that says how much light bends, and the argument about who found it first."
+   "art": "Four small round portraits in a row around a central drawing of a pencil bent in a glass of water: an old Greek scholar, a scholar in Baghdad holding a lens drawing, a scholar in Cairo, and a Dutchman with a measuring tool.",
+   "context": "This card is about the history of the rule that says how much light bends, and the argument about who found it first.",
+   "tier": "opt"
   },
   {
    "concept": "Does light push water forwards or backwards?",
@@ -340,7 +352,8 @@
     }
    ],
    "art": "A beam of light entering a tank of water, with a question mark over two arrows on the water's surface, one pointing in and one pointing out.",
-   "context": "This card is about a real puzzle inside refraction that scientists argued about for a hundred years."
+   "context": "This card is about a real puzzle inside refraction that scientists argued about for a hundred years.",
+   "tier": "opt"
   },
   {
    "concept": "Bending light the wrong way, and invisibility cloaks",
@@ -353,7 +366,8 @@
    ],
    "perspectives": [],
    "art": "Light lines flowing smoothly around a small cylinder, like water flowing around a rock in a stream.",
-   "context": "This card is about new research: scientists are building new materials that bend light in strange ways, maybe even to hide things."
+   "context": "This card is about new research: scientists are building new materials that bend light in strange ways, maybe even to hide things.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -506,8 +520,8 @@
    "Chhaya and Mitali both learned to look from straight above. Why does that work?"
   ],
   "art": [
-   "A black-and-white pied kingfisher sitting on an electric wire over a river ghat at dawn, a ferry in the distance.",
-   "The young kingfisher coming up from the water with weed on her head and an empty beak, crows laughing on the bank.",
+   "A black-and-white pied kingfisher perched on an electric wire above a river ghat at dawn, wide steps going down to the water. A ferry is small in the distance. Soft pink-grey sky.",
+   "A young pied kingfisher rising from the river with green weed on her head and an empty beak. On the bank a few crows stand and seem to laugh. Early light, ripples around her.",
    "A grandmother on wet ghat steps pushing a walking stick into the water at a slant, the stick looking broken at the surface, a girl with a small net staring.",
    "The mother kingfisher hovering, wings blurred, head perfectly still, high over a fish in green water.",
    "The girl lowering her net straight down beside her toes while a young kingfisher hovers above the river behind her."
@@ -1474,7 +1488,8 @@
      "art": "A child's finger running down the pencil under the water, with a puzzled face.",
      "caption": "3. Feel the pencil under the water. Is it broken?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Broken Pencil: is it really bent?\": clear glass tumbler, pencil, water, pen or pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1664,7 +1679,8 @@
      "art": "A child's eye looking straight down at the tiny drop, the letters inside it looking twice as tall as the letters beside it.",
      "caption": "3. Compare the letters inside each drop with the letters beside it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water-Drop Magnifier: which drop makes letters biggest?\": clear plastic ruler, page of newspaper with small print, toothpick and a straw, cup of water, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1782,7 +1798,8 @@
      "art": "A grown-up pouring water slowly into the cup while the child's eyes go wide as the coin comes into view.",
      "caption": "3. Pour in water slowly. Watch the coin appear."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Appearing Coin\": steel or clay cup you cannot see through, one-rupee coin, small blob of clay or dough, jug of water, pile of books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1887,7 +1904,8 @@
      "art": "A tiny water drop on a clear plastic ruler lying on a newspaper, the word under it looking bigger.",
      "caption": "3. Look at a word through one drop."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look Through Water: three strange things\": clear glass or clear plastic bottle, paper with a big arrow drawn on it, page of newspaper, clear plastic ruler or a clear plastic bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1968,7 +1986,8 @@
      "art": "A child with a magnifier lining up a glass marble, a leaf and a rough stone in a row at a table.",
      "caption": "3. Line up three things from smoothest to bumpiest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnifier Safari\": magnifying glass, small things from home: a leaf from a potted plant, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2059,7 +2078,8 @@
      "art": "A tiny sharp upside-down picture of a window with a tree on the white paper.",
      "caption": "3. Look at the picture. Which way up is it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Window: a picture made by a lens\": magnifying glass, sheet of white paper or a white wall, room with one bright window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2148,7 +2168,8 @@
      "art": "The line, now on the mattress, facing a new direction, with an arrow showing the turn.",
      "caption": "3. Watch the whole line turn."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"March Like Light (act it out)\": tiled or smooth floor next, 2 or more people, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2240,7 +2261,8 @@
      "art": "A glass marble on a newspaper, the letters under it looking big.",
      "caption": "3. Try a marble on a newspaper."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Lens and the Flipping Words\": smooth, cards with words written in big letters: KID, clear glass marble. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2329,7 +2351,8 @@
      "art": "A bright ring of light seen through the glass foot, next to a space photo of a galaxy bent into a ring.",
      "caption": "3. Find rings and arcs, like lenses in space."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Galaxy in a Wine Glass: gravity's lens\": wine glass, torch or a phone torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2459,7 +2482,8 @@
      "art": "A child's eye close to the drop, with a magnified onion skin of tiny brick-like cells shown in a circle.",
      "caption": "3. Look through the drop at a hair or onion skin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Leeuwenhoek Drop Microscope\": strip of thin card from a cereal or medicine box, small piece of kitchen foil, sharp pencil, tape and scissors, water and a toothpick, things, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2536,7 +2560,8 @@
      "art": "A home-made magnifier of cling film with a small pool of water over the label, the words looking big.",
      "caption": "3. Invent your own and test it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Tiny Print\": page of tiny print, clear plastic bags, water, marbles and clear plastic toys, card and a pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2622,7 +2647,8 @@
      "art": "A child leaning over the bucket, looking straight down, with a cut bottle pushed into the water as a water telescope.",
      "caption": "3. Try a new way to aim."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spear the Coin\": wide bucket, one-rupee coin, straight stick at least 30 centimetres long, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

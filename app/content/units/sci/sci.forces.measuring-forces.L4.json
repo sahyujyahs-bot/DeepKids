@@ -151,7 +151,8 @@
    ],
    "perspectives": [],
    "art": "A school bag with two arrows drawn on it, a long one pointing down labelled weight, and an equal one pointing up labelled hand, with a ruler showing 1 centimetre for each newton.",
-   "context": "You will draw many forces in this lesson. This card explains why every force needs an arrow, and how to draw one."
+   "context": "You will draw many forces in this lesson. This card explains why every force needs an arrow, and how to draw one.",
+   "tier": "req"
   },
   {
    "concept": "Forces on one line: add, take away or balance",
@@ -165,7 +166,8 @@
    ],
    "perspectives": [],
    "art": "A tug of war with 400 newton and 350 newton arrows, and a small arrow in the middle of the rope showing the 50 newton difference. Below it, a book on a table with two equal arrows.",
-   "context": "A force can be drawn as an arrow. This card shows what happens when several arrows act on one thing along a line."
+   "context": "A force can be drawn as an arrow. This card shows what happens when several arrows act on one thing along a line.",
+   "tier": "req"
   },
   {
    "concept": "Why a line can never be pulled straight",
@@ -209,7 +211,8 @@
       "125 newtons"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "How sure is a number? Reading error and spread",
@@ -273,7 +276,8 @@
       "5.3"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Accurate and precise are not the same",
@@ -287,7 +291,8 @@
    ],
    "perspectives": [],
    "art": "Three targets side by side: darts spread around the bullseye, darts bunched in the outer ring, and darts bunched on the bullseye, labelled accurate only, precise only, and both.",
-   "context": "A scale can give the same number every time and still be wrong. This card explains the two different kinds of mistake in a measurement."
+   "context": "A scale can give the same number every time and still be wrong. This card explains the two different kinds of mistake in a measurement.",
+   "tier": "req"
   },
   {
    "concept": "A calibration graph: reading between the points",
@@ -325,7 +330,8 @@
       "value": 20.5
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Forces change when things move",
@@ -339,7 +345,8 @@
    ],
    "perspectives": [],
    "art": "A bottle hanging still from a gauge reading 5 newtons, and the same bottle swinging past the bottom with the gauge reading about 10 newtons.",
-   "context": "In the Swinging Bottle activity, a moving bottle stretches the band further than a still one. This card explains why."
+   "context": "In the Swinging Bottle activity, a moving bottle stretches the band further than a still one. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a digital scale: how bending becomes a number",
@@ -379,7 +386,8 @@
       "Sugar mill, port, mandi"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A water surface pulls: surface tension and a button on a balance",
@@ -393,7 +401,8 @@
    ],
    "perspectives": [],
    "art": "A button resting on the surface of water in a bowl, with tiny arrows pulling outwards along the surface, hanging from the arm of a small balance with weights in the other pan.",
-   "context": "The pull of a water surface is over a hundred times smaller than an apple's weight. This card explains where the pull comes from and how it was measured with a simple balance."
+   "context": "The pull of a water surface is over a hundred times smaller than an apple's weight. This card explains where the pull comes from and how it was measured with a simple balance.",
+   "tier": "rec"
   },
   {
    "concept": "Light pushes",
@@ -407,7 +416,8 @@
    ],
    "perspectives": [],
    "art": "A thin square shiny sail with sunlight arriving from the left and a small arrow showing the sail being pushed to the right, with a comet tail in the background.",
-   "context": "In the Button and the Water test, you measure a water surface's hold, which is only a few thousandths of a newton. This card goes to an even smaller force, one that comes from sunshine."
+   "context": "In the Button and the Water test, you measure a water surface's hold, which is only a few thousandths of a newton. This card goes to an even smaller force, one that comes from sunshine.",
+   "tier": "rec"
   },
   {
    "concept": "A small magnet beats the whole Earth",
@@ -421,7 +431,8 @@
    ],
    "perspectives": [],
    "art": "A small fridge magnet holding a paper clip upwards, with a huge Earth drawn below it and a small arrow downwards labelled gravity of the whole Earth.",
-   "context": "You compare a magnet's hold with the Earth's pull in the Magnet Against the Earth activity. This card explains why the small magnet wins."
+   "context": "You compare a magnet's hold with the Earth's pull in the Magnet Against the Earth activity. This card explains why the small magnet wins.",
+   "tier": "opt"
   },
   {
    "concept": "Instruments made in India: Anna Mani and checking every copy",
@@ -435,7 +446,8 @@
    ],
    "perspectives": [],
    "art": "A woman scientist in a workshop checking a cup-type wind meter beside a row of identical instruments waiting to be tested.",
-   "context": "Who makes sure instruments agree with each other? This card tells about an Indian scientist who worked on this, and the lesson behind it."
+   "context": "Who makes sure instruments agree with each other? This card tells about an Indian scientist who worked on this, and the lesson behind it.",
+   "tier": "opt"
   },
   {
    "concept": "Is there one true value behind all the readings?",
@@ -461,7 +473,8 @@
     }
    ],
    "art": "Ten dots scattered around a small cross on a number line, and beside it a fuzzy cloud with no sharp edge around a tiny particle.",
-   "context": "Every set of readings has a spread. This card asks a deeper question: is there one true value hiding behind the spread, or not?"
+   "context": "Every set of readings has a spread. This card asks a deeper question: is there one true value hiding behind the spread, or not?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -645,10 +658,10 @@
   "art": [
    "A fishing village on the Tamil Nadu coast, casuarina trees leaning in the wind, a long rope between two poles with heavy wet nets on it and a girl watching with her chin on her knees.",
    "Six men heaving on a wooden lever to tighten a thick rope between two casuarina poles, while an older man plucks the rope.",
-   "A thread tied across a window grill with a water bottle hanging in the middle, a rubber band near one end, and three one-kilo packets of rice hanging on the band, with pencil marks on the wall.",
-   "Thenmozhi and a grandmother in a hut, the bottle hanging in the thread and the band stretched very long when the thread is pulled flat.",
+   "A thread tied tight across a window grill, a plastic water bottle hanging at its middle, and a rubber band in the thread near one end with three one-kilo rice packets hanging from it. Pencil marks on the wall beside it show how far the band stretched.",
+   "A thread pulled nearly flat between two hooks on a hut wall, a water bottle hanging at its middle and a rubber band near one end stretched very long and thin. A pencil mark on the wall shows how far it stretched. No people.",
    "An old man pulling a thread flat on a drying rack while a girl points at the long thin band, and villagers watch.",
-   "The same rope retied with a deep smile-shaped curve and a forked pole in the middle, nets hanging evenly and dry in the evening light."
+   "A long drying rope between two casuarina poles sagging in a deep smile-shaped curve, with a forked pole propping its middle. Rows of fishing nets hang evenly and dry in warm evening light."
   ]
  },
  "games": [
@@ -1082,7 +1095,8 @@
      "think": "Could you ever pull this line perfectly straight? What would the pull be?",
      "context": "In this step, you read the pulls from your graph and write your claim, evidence and reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sagging Line: how hard does each end pull?\": wide rubber band about 6 millimetres wide and about 8 centimetres long when relaxed, 3 sealed 500 gram packets of sugar, carrier bag with handles, 500 millilitre bottle of water with the cap closed tightly, about 2 metres of strong plastic or jute twine, long straight stick about 1 metre long, 30 centimetre ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1278,7 +1292,8 @@
      },
      "context": "In this step, you turn your counts of rice grains into newtons, and compare the pull with an apple."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Button and the Water: how hard does a water surface hold on?\": one-rupee coin, 30 centimetre plastic ruler, about 40 centimetres of thread and a small paper cup or a bottle cap, small blob of modelling clay, 400 grains of dry rice, two wide bowls, little liquid dish soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1402,7 +1417,8 @@
      "think": "A balanced picture does not mean nothing is going on. What is still going on in the balanced pictures?",
      "context": "This is the last step of Draw the Pulls. You sort your pictures into balanced and not balanced."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Pulls: force arrows around the house\": 2 sealed 500 gram packets of sugar or dal, school bag, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1520,7 +1536,8 @@
      "parent": "Line the ten readings up from smallest to largest. The middle value sits between the fifth and sixth. Add them and divide by ten if you would like to find the mean. It will be close to the middle value. Show the answer as 'about 12.3 cm, give or take 0.2'.",
      "context": "In this step, you turn your ten readings into a typical value and a spread."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Readings, One Pull: how much do the numbers spread?\": rubber band, 500 gram packet of sugar or dal and a carrier bag, 30 centimetre ruler, second person who can read a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1638,7 +1655,8 @@
      ],
      "context": "In this step, you find other places where a moving thing pulls harder than its weight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Swinging Bottle: does a moving bottle pull harder?\": rubber band and stick rig from the Sagging Line test, 500 millilitre bottle of water with the cap closed tightly, about 50 centimetres of thread and a pencil, soft cushion and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1738,7 +1756,8 @@
      "context": "In this step, you compare two magnets and turn the counts into newtons.",
      "parent": "Guess first: will a sheet of paper make the pull much weaker? Typically each sheet removes a few clips from a strong magnet, which shows that the pull gets weaker as the distance grows. With 2 to 4 children, each child tests a different magnet, and the group compares."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet Against the Earth: how many clips can it hold?\": 50 or more steel paper clips of the same size, fridge magnet. A thin, kitchen scale that shows grams, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1839,7 +1858,8 @@
      "parent": "Most weighbridges are in busy places with moving lorries. Stay well away from the platform and ask staff first. Look for the seal or stamp from Legal Metrology. If there is no weighbridge near you, a short video of one is a fine replacement.",
      "context": "This is the last step of Be a Weighbridge. If there is one near you, you go and see a real weighbridge."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Weighbridge: weigh twice and take the difference\": bathroom scale, school bag packed with books, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1983,7 +2003,8 @@
      "think": "A digital scale also bends a metal block. What do you think it has that your ruler does not?",
      "context": "This is the last step of the Bending Ruler Scale. You compare your ruler's readings with a kitchen scale and think about how to improve it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bending Ruler Scale: weigh with a ruler that bends\": plastic or thin wooden ruler about 30 centimetres long, heavy book or two, 5 loads of about 100 grams each, small bag or a plastic cup with a loop of thread, second ruler or a tape, 3 mystery objects. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2093,7 +2114,8 @@
      "think": "Can the pull in each half of a sagging line ever be smaller than half the bottle's weight?",
      "context": "This is the last step of the Gentlest Hold. You pick your best design and explain it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gentlest Hold: carry a heavy bottle with the smallest pull\": 1 litre bottle of water with the cap closed tightly, stick, calibrated rubber band gauge and its graph, thread, books, soft cushion, strong plastic or jute twine or thin nylon string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

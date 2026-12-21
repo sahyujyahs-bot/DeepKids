@@ -1,0 +1,25 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "The Shivanasamudra falls, on the Kaveri river near Mysuru, had one of the first hydroelectric stations in Asia. It opened in 1902 and sent power about 140 kilometres to the Kolar Gold Fields."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.p",
+   "value": "A magnet pushed into a joined coil meets resistance. Cut the wire so the ends are apart. What changes, and why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.p",
+   "value": "Two lines carry the same power, one at 11,000 volts and one at 400,000. Which loses less heat?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.p",
+   "value": "A hand-crank torch has its lamp switched off, so no current flows. How does the crank feel?"
+  }
+ ]
+}

@@ -47,7 +47,8 @@
     }
    ],
    "art": "A map of India with a blue arrow from the southwest marked June to September and an orange arrow from the northeast marked October to February.",
-   "context": "This card says what the word monsoon means, so that the rest of the lesson can explain why the wind turns."
+   "context": "This card says what the word monsoon means, so that the rest of the lesson can explain why the wind turns.",
+   "tier": "req"
   },
   {
    "concept": "Land heats up much faster than water, and cools down faster too",
@@ -62,7 +63,8 @@
    "perspectives": [],
    "one_view": "How much heat sand and water need has been measured many times, and scientists agree on it.",
    "art": "Two bowls in sunshine, one of dry sand and one of water, each with a thermometer, the sand's reading much higher.",
-   "context": "This card gives the one fact that starts the monsoon: land and sea do not heat at the same rate."
+   "context": "This card gives the one fact that starts the monsoon: land and sea do not heat at the same rate.",
+   "tier": "req"
   },
   {
    "concept": "Hot land makes the air above it lighter, and heavier air flows in from the cooler sea",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "Air pressure is measured every day at thousands of weather stations, and the flow from high to low pressure is agreed physics.",
    "art": "A side view from the sea to the land: sinking air over a cool sea marked HIGH, rising air over hot land marked LOW, and an arrow of wind between them near the ground.",
-   "context": "This card explains why a difference in heat between land and sea turns into a wind."
+   "context": "This card explains why a difference in heat between land and sea turns into a wind.",
+   "tier": "req"
   },
   {
    "concept": "The summer wind starts south of the Equator and gathers water all the way to India",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "The path of the wind has been tracked by ships, balloons, aircraft and satellites, and scientists agree on it.",
    "art": "A map of the Indian Ocean with a long arrow from near Mauritius, curving past Somalia and across the Arabian Sea to Kerala, with small upward wisps of vapour joining it.",
-   "context": "This card answers the question from the summary: in May, India's rain was still water in an ocean thousands of kilometres away."
+   "context": "This card answers the question from the summary: in May, India's rain was still water in an ocean thousands of kilometres away.",
+   "tier": "req"
   },
   {
    "concept": "The wind arrives from the southwest because the Earth is turning under it",
@@ -115,7 +119,8 @@
     }
    ],
    "art": "A globe seen from the side with three dots at the Equator, Mumbai and Delhi, each with an eastward arrow of a different length, and a wind arrow bending to the right as it goes north.",
-   "context": "This card explains why a wind pulled towards northwest India comes in from the southwest and does not blow straight north."
+   "context": "This card explains why a wind pulled towards northwest India comes in from the southwest and does not blow straight north.",
+   "tier": "rec"
   },
   {
    "concept": "When the wet wind climbs the Western Ghats, the air cools and drops its rain on one side",
@@ -130,7 +135,8 @@
    "perspectives": [],
    "one_view": "Rain gauges on both sides of the Ghats have recorded this pattern for more than a hundred years.",
    "art": "A side view of a mountain range with wet wind climbing the sea side under heavy rain, and thin dry air coming down over brown fields on the far side.",
-   "context": "This card shows why two towns close together can get very different amounts of rain from the same wind."
+   "context": "This card shows why two towns close together can get very different amounts of rain from the same wind.",
+   "tier": "req"
   },
   {
    "concept": "The summer monsoon reaches India in two branches and takes about five weeks to cover the country",
@@ -145,7 +151,8 @@
    "perspectives": [],
    "one_view": "The average dates come from more than a hundred years of rain records kept by the weather office.",
    "art": "A map of India with curved lines showing the average date the monsoon reaches each place, from 1 June at Kerala to 8 July at western Rajasthan, and two arrows for the two branches.",
-   "context": "This card follows the summer wind across India and gives the dates on which it usually arrives."
+   "context": "This card follows the summer wind across India and gives the dates on which it usually arrives.",
+   "tier": "req"
   },
   {
    "concept": "Monsoon rain comes in wet spells and dry breaks",
@@ -167,7 +174,8 @@
     }
    ],
    "art": "A strip calendar of July with rainy days in blue and dry days in yellow, showing two wet spells with a long yellow gap between them.",
-   "context": "This card shows that the monsoon comes in bursts, and that the gaps between bursts matter to crops."
+   "context": "This card shows that the monsoon comes in bursts, and that the gaps between bursts matter to crops.",
+   "tier": "opt"
   },
   {
    "concept": "In autumn the wind reverses, and the northeast monsoon waters Tamil Nadu",
@@ -182,7 +190,8 @@
    "perspectives": [],
    "one_view": "The reversal of the wind and the rain records of Tamil Nadu are measured facts that scientists agree on.",
    "art": "A map of India in November with arrows from the northeast, dry and pale over the land, turning blue as they cross the Bay of Bengal and reach the Tamil Nadu coast.",
-   "context": "This card explains the second monsoon, which matters most to the southeast coast."
+   "context": "This card explains the second monsoon, which matters most to the southeast coast.",
+   "tier": "req"
   },
   {
    "concept": "Is the monsoon a giant sea breeze? Scientists give different answers",
@@ -212,7 +221,8 @@
     }
    ],
    "art": "Three small panels of the same map: one with hot land pulling sea air, one with a belt of clouds sliding north over India, and one with the Himalayas as a wall holding back cold air.",
-   "context": "This card shows that scientists still argue about what drives the monsoon, and gives each view."
+   "context": "This card shows that scientists still argue about what drives the monsoon, and gives each view.",
+   "tier": "rec"
   },
   {
    "concept": "The ocean is the Earth's great store of heat",
@@ -227,7 +237,8 @@
    "perspectives": [],
    "one_view": "The heat held by sea water and the temperatures of the two seas are measured by ships, buoys and satellites.",
    "art": "A cut-away view of the Bay of Bengal with a thin, pale layer of fresh river water on top of darker salty water, the Sun heating the top layer and clouds growing above.",
-   "context": "This card explains why the temperature of the sea surface matters so much to the rain."
+   "context": "This card explains why the temperature of the sea surface matters so much to the rain.",
+   "tier": "req"
   },
   {
    "concept": "The currents of the northern Indian Ocean turn round with the monsoon",
@@ -242,7 +253,8 @@
    "perspectives": [],
    "one_view": "The reversing currents have been measured by ships, drifting buoys and satellites, and no other view is held by scientists.",
    "art": "Two small maps of the Arabian Sea and the Bay of Bengal, one for July and one for January, with current arrows pointing in opposite directions.",
-   "context": "This card shows that the monsoon wind moves the sea as well as the air."
+   "context": "This card shows that the monsoon wind moves the sea as well as the air.",
+   "tier": "opt"
   },
   {
    "concept": "Monsoon winds bring cold, rich water to the surface, and the fish follow",
@@ -265,7 +277,8 @@
     }
    ],
    "art": "A cut-away view of the sea beside a coast: wind pushing surface water away, cold deep water rising, green specks of phytoplankton near the top and a shoal of sardines feeding among them.",
-   "context": "This card connects the monsoon wind to the living beings of the sea and to the people who fish."
+   "context": "This card connects the monsoon wind to the living beings of the sea and to the people who fish.",
+   "tier": "opt"
   },
   {
    "concept": "El Niño: when the Pacific Ocean heats up, India's monsoon is often weaker",
@@ -292,7 +305,8 @@
     }
    ],
    "art": "Two side views of the Pacific Ocean: a normal year with warm water and rain clouds near Indonesia, and an El Niño year with the warm water and clouds moved east and dry sinking air over India.",
-   "context": "This card shows how an ocean on the far side of the world can change the rain over India."
+   "context": "This card shows how an ocean on the far side of the world can change the rain over India.",
+   "tier": "rec"
   },
   {
    "concept": "The Indian Ocean has its own see-saw, called the Indian Ocean Dipole",
@@ -318,7 +332,8 @@
     }
    ],
    "art": "A map of the Indian Ocean with the water near Africa shaded red, the water near Sumatra shaded blue, and an arrow of moist wind bending towards India.",
-   "context": "This card shows that the ocean right beside India has a pattern of its own that can help or hurt the monsoon."
+   "context": "This card shows that the ocean right beside India has a pattern of its own that can help or hurt the monsoon.",
+   "tier": "opt"
   },
   {
    "concept": "Forecasting the monsoon months ahead is hard, and scientists argue about how to do it",
@@ -345,7 +360,8 @@
     }
    ],
    "art": "A bar showing 87 centimetres as the average, with a green band marked normal from 96 to 104 parts in 100 and two red marks below it for 2002 and 2009.",
-   "context": "This card says what a monsoon forecast is, how it has gone wrong, and why scientists disagree about the best method."
+   "context": "This card says what a monsoon forecast is, how it has gone wrong, and why scientists disagree about the best method.",
+   "tier": "rec"
   },
   {
    "concept": "A normal monsoon for all of India can hide a flood in one place and a drought in another",
@@ -360,7 +376,8 @@
    "perspectives": [],
    "one_view": "This is a fact about averages, and the rain records of 2018 are measured.",
    "art": "A map of India coloured normal overall, with a magnifying glass showing one district deep blue with flood and a neighbouring one brown and cracked.",
-   "context": "This card shows why one number for the whole country cannot tell the story of a monsoon."
+   "context": "This card shows why one number for the whole country cannot tell the story of a monsoon.",
+   "tier": "opt"
   },
   {
    "concept": "Farmers plan the year around a rain they cannot be sure of",
@@ -383,7 +400,8 @@
     }
    ],
    "art": "A chain of three tanks on a gentle slope in Tamil Nadu, each spilling into the next, with green paddy below the lowest tank.",
-   "context": "This card shows what the monsoon's uncertainty means for people who grow food, and what they have built to live with it."
+   "context": "This card shows what the monsoon's uncertainty means for people who grow food, and what they have built to live with it.",
+   "tier": "opt"
   },
   {
    "concept": "People in India have recorded and forecast the rains for more than two thousand years",
@@ -410,7 +428,8 @@
     }
    ],
    "art": "An old stone bowl used as a rain gauge beside a palm-leaf manuscript, and a farmer looking up at a line of clouds.",
-   "context": "This card shows that watching and measuring the monsoon is very old in India, and asks fairly how well the old signs work."
+   "context": "This card shows that watching and measuring the monsoon is very old in India, and asks fairly how well the old signs work.",
+   "tier": "opt"
   },
   {
    "concept": "Many living beings time their lives by the monsoon",
@@ -433,7 +452,8 @@
     }
    ],
    "art": "A rain pool at the edge of a forest with a bright yellow bullfrog calling, globe skimmer dragonflies above the water and a teak tree in new leaf.",
-   "context": "This card shows that the monsoon sets the calendar for frogs, dragonflies and trees as well as for people."
+   "context": "This card shows that the monsoon sets the calendar for frogs, dragonflies and trees as well as for people.",
+   "tier": "opt"
   },
   {
    "concept": "The monsoon is changing, and scientists are not sure how it will go on",
@@ -459,7 +479,8 @@
     }
    ],
    "art": "A graph with two lines from 1950 to today, one for heavy rain days rising and one for total seasonal rain wobbling, with a question mark at the right-hand end.",
-   "context": "This card says what has been measured about the changing monsoon and where scientists are still unsure."
+   "context": "This card says what has been measured about the changing monsoon and where scientists are still unsure.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -592,7 +613,7 @@
   ],
   "art": [
    "A slate-grey sea and a beach of upturned boats, with a girl and a boy sitting on a hull and a woman drawing a curved line in the wet sand.",
-   "A cloud of golden-brown dragonflies over the beach, all facing into the wind.",
+   "A cloud of golden-brown dragonflies over the beach, all facing into the wind, with a grey sea and upturned boats below. Small arrows show the wind direction.",
    "A boy's open palm catching the first heavy raindrop, with rain-hidden hills behind."
   ]
  },
@@ -699,11 +720,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give a backup for a day with no sunshine: put both bowls in the fridge for 20 to 30 minutes and compare which cooled more. If a home has no dry sand, dry soil from a pot, rava or salt can stand in for land. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Land and Sea Bowls test (e1) is written as 30 minutes in the sun with a swap of places at 15 minutes, then 30 minutes in the shade, with the fridge as the backup for a day without sun. It has not been tried at home, so its results say 'usually'. The farmer's dice test (a3) uses invented scores and says so. The Year Line game cards (g1) fix each event to one month for the game.",
+  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give a backup for a day with no sunshine: put both bowls in the fridge for 20 to 30 minutes and compare which cooled more. If a home has no dry sand, dry soil from a pot, rava or salt can stand in for land. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Land and Sea Bowls test (e1) is written as 30 minutes in the sun with a swap of places at 15 minutes, then 30 minutes in the shade, with the fridge as the backup for a day without sun. It has not been tried at home, so its results say 'usually'. The farmer's dice test (a3) uses invented scores and says so. The Year Line game cards (g1) fix each event to one month for the game. Fourth fact check 11 Dec 2026: 0 confirmed, 0 corrected, 0 softened, 10 still open, 0 need a home trial.",
   "main_investigation": "The Land and Sea Bowls test: two identical steel bowls, one with a cup of dry sand and one with a cup of water, start at room temperature, stand in the same sunshine for 30 minutes and then in the shade for 30 minutes. The child guesses first, then compares them by touch or with a thermometer at the start, after the sun and after the shade.",
   "verify": [
-   "Checked 2026-12-03: unverified after repeated searches, the air-pressure gap between the Mauritius high and the northwest India low (now worded 'a few parts in every 100') and the exact travel time of the wet wind (now worded 'several days'); the age of the eris (now 'centuries old'); Gadgil's own moving-rain-belt view (only her 2005 failed-forecast paper was seen); Skymet's office being in Noida.",
-   "Checked 2026-12-03: unverified after repeated searches, cultural items: the Sangam poems on clouds, the Tirukkural chapter on rain, the Chandogya five fires, the Tao Te Ching passage on water, and the pied cuckoo's arrival with the rains (left hedged as what people say or believe)."
+   "Fourth check 11 Dec 2026: still unverified: the Mascarene high to northwest India low pressure gap ('a few parts in every 100'), the wind's travel time ('several days'), eris being 'centuries old', Gadgil's own moving-rain-belt view, and Skymet's office in Noida.",
+   "Fourth check 11 Dec 2026: still unverified cultural items: Sangam cloud poems, the Tirukkural rain chapter, the Chandogya five fires, the Tao Te Ching water passage, the pied cuckoo and the rains (all hedged in the text)."
   ],
   "flashcard_words": [
    "monsoon",
@@ -775,19 +796,19 @@
    "term": "Season",
    "meaning": "A part of the year with its own usual weather.",
    "example": "Many families in India talk of a hot season, a rainy season and a cooler season.",
-   "art": "Three small pictures of one street in a hot, a rainy and a cool time of year."
+   "art": "Three small pictures of the same street side by side: a hot season with a bright Sun and dry dust, a rainy season with dark clouds and puddles, and a cooler season with soft light and leaves. Labels: hot, rainy, cool."
   },
   {
    "term": "Southwest",
    "meaning": "The direction halfway between south and west.",
    "example": "A southwest wind comes from the southwest and blows towards the northeast.",
-   "art": "A compass with the southwest arm coloured in."
+   "art": "A compass drawn as a circle with the north, south, east and west marks, and the arm between south and west coloured in orange with an arrow pointing to the northeast. Label: southwest."
   },
   {
    "term": "Northeast",
    "meaning": "The direction halfway between north and east.",
    "example": "A northeast wind comes from the northeast and blows towards the southwest.",
-   "art": "A compass with the northeast arm coloured in."
+   "art": "A compass drawn as a circle with the north, south, east and west marks, and the arm between north and east coloured in blue with an arrow pointing to the southwest. Label: northeast."
   },
   {
    "term": "Heat",
@@ -799,7 +820,7 @@
    "term": "Temperature",
    "meaning": "How hot or cold something is, measured in degrees Celsius.",
    "example": "A cool room is about 25 degrees Celsius and the sea off Kochi is about 30.",
-   "art": "A thermometer with a red column and the numbers 25 and 30 marked."
+   "art": "A thermometer with a red column rising to between two marks, 25 and 30, labelled on its scale in degrees Celsius. A note beside it: cool room, sea off Kochi. Clean notebook drawing."
   },
   {
    "term": "Air pressure",
@@ -829,13 +850,13 @@
    "term": "Evaporation",
    "meaning": "Water turning into an invisible gas called water vapour.",
    "example": "A wet patch on a steel plate gets smaller and smaller, and the water goes into the air.",
-   "art": "A wet patch on a plate with tiny arrows rising from it."
+   "art": "A wet patch on a steel plate, with small curly arrows rising from it into the air, and a second plate with a smaller patch beside it. A label: water goes into the air."
   },
   {
    "term": "Water vapour",
    "meaning": "Water as an invisible gas in the air.",
    "example": "In June in Kochi the air already holds so much water vapour that washing dries slowly.",
-   "art": "A room with faint dots floating in the air above a steaming kettle and a washing line."
+   "art": "A room where faint dots float in the air above a steaming kettle, with a washing line of clothes hanging damp near it. A small label: water vapour. A window shows a rainy Kochi sky."
   },
   {
    "term": "Somali jet",
@@ -853,7 +874,7 @@
    "term": "Windward side",
    "meaning": "The side of a mountain that faces the wind.",
    "example": "The sea side of the Western Ghats is the windward side and gets very heavy rain.",
-   "art": "A cross-section of a mountain with wind arrows hitting the left slope and cloud and rain on it."
+   "art": "A cross-section of a mountain: wind arrows blowing from the left onto the left slope, with cloud and heavy rain falling there, and dry land on the right side. Labels: windward side, rain."
   },
   {
    "term": "Rain shadow",
@@ -883,31 +904,31 @@
    "term": "Onset",
    "meaning": "The start of the rainy season in a place.",
    "example": "The onset of the monsoon over Kerala is usually about 1 June.",
-   "art": "A calendar page with a rain cloud over the first of June."
+   "art": "A calendar page for June with a large rain cloud over the first of June circled, and a map pin showing Kerala at the corner. Label: onset, about 1 June."
   },
   {
    "term": "Active spell",
    "meaning": "A run of days in the monsoon when rain falls over much of the country.",
    "example": "In an active spell, rivers in Odisha can rise within days.",
-   "art": "A sky full of grey cloud over a river that is rising."
+   "art": "A sky full of grey cloud over a swollen brown river that is rising up its banks, with rain falling in streaks and a farm near the water. Label: active spell, rivers rise."
   },
   {
    "term": "Break",
    "meaning": "A run of days in the monsoon season when the rain stops over most of the country.",
    "example": "In a break, the sky over central India is blue and hot for a week or more.",
-   "art": "A blue sky over a dry field with a calendar showing several crossed-out days."
+   "art": "A blue sky over a dry cracked field with a calendar beside it showing several days crossed out in a row. A bright Sun and no cloud. Label: break, no rain."
   },
   {
    "term": "Low",
    "meaning": "A large spinning storm of rain and wind that forms over the sea and moves inland.",
    "example": "Many lows form over the Bay of Bengal in the monsoon and bring rain to central India.",
-   "art": "A satellite-style swirl of cloud over the Bay of Bengal."
+   "art": "A satellite-style view of a white swirl of cloud over the Bay of Bengal, with the coast of India as dark land to the left. Label: low."
   },
   {
    "term": "Depression",
    "meaning": "A low that has grown stronger and can water a path hundreds of kilometres wide.",
    "example": "A depression moving over Odisha can bring a week of rain.",
-   "art": "A bigger swirl of cloud moving over eastern India."
+   "art": "A bigger swirl of cloud drawn as a spiral of thick white bands moving over eastern India, with arrows pointing inland across Odisha and a wide band of rain beneath. Label: depression."
   },
   {
    "term": "Northeast monsoon",
@@ -925,19 +946,19 @@
    "term": "Tibetan Plateau",
    "meaning": "A very high, wide area of land north of the Himalayas, about 4 to 5 kilometres above the sea.",
    "example": "Some scientists say the heat of the Tibetan Plateau helps to drive the monsoon.",
-   "art": "A cross-section from the Indian Ocean up the Himalayas to a flat high plateau."
+   "art": "A cross-section drawing from the Indian Ocean on the left, rising up India and the Himalayas as a tall ridge, to a flat high plateau on the right. Labels: ocean, Himalayas, Tibetan Plateau."
   },
   {
    "term": "Sea surface temperature",
    "meaning": "How warm the top layer of the sea is.",
    "example": "Tall rain clouds form easily over a tropical sea when its surface is warmer than about 28 degrees Celsius.",
-   "art": "A thermometer dipped into the top of a wave."
+   "art": "A thermometer dipped into the top of a sea wave, with the reading near 28 marked, and the Sun above. A boat nearby on the water. Label: sea surface temperature."
   },
   {
    "term": "Fresh water",
    "meaning": "Water with almost no salt in it, such as rain and river water.",
    "example": "River water pouring into the Bay of Bengal floats on top of the salty sea.",
-   "art": "A river mouth with a thin pale layer floating over darker sea."
+   "art": "A river mouth meeting the sea, with a thin pale layer of river water floating over the darker salty sea and a line showing the two layers. Labels: fresh water, salty sea."
   },
   {
    "term": "Ocean current",
@@ -949,31 +970,31 @@
    "term": "Somali Current",
    "meaning": "The strong ocean current along the coast of Somalia that flows north in summer and south in winter.",
    "example": "The Somali Current is among the fastest currents in any open ocean.",
-   "art": "The coast of Somalia with a thick arrow in the sea running north."
+   "art": "The east coast of Africa, Somalia, drawn as a coast on the left, with a thick arrow in the sea beside it running north, and small waves. Label: Somali Current, summer."
   },
   {
    "term": "Upwelling",
    "meaning": "Cold water from deep in the sea rising to the surface when wind pushes the surface water away from a coast.",
    "example": "In summer, upwelling off southwest India brings cold, rich water to the top.",
-   "art": "A cross-section of the sea with wind pushing surface water away and deep water rising."
+   "art": "A cross-section of the sea beside a coast. Wind arrows blow along the surface pushing surface water away from the shore. Deep cold water rises up on arrows. Labels: wind, surface water pushed, deep water rises."
   },
   {
    "term": "Nutrient",
    "meaning": "A substance that a living being needs in order to grow.",
    "example": "Deep sea water holds many nutrients that tiny drifting plants use.",
-   "art": "Tiny dots rising from deep water towards a green layer."
+   "art": "Tiny dots rising on arrows from deep dark water towards a green layer near the sea surface, where small plant cells crowd. A label: nutrients. A boat above."
   },
   {
    "term": "Phytoplankton",
    "meaning": "Tiny plants that drift in the sea and are food for many sea animals.",
    "example": "When phytoplankton multiply, the sea off Kerala looks greener from space.",
-   "art": "A drop of sea water magnified to show tiny green cells."
+   "art": "A single drop of sea water magnified inside a circle, showing many tiny green round cells. A label: phytoplankton. Next to it, a small flask of green sea water."
   },
   {
    "term": "Chakara",
    "meaning": "A calm, muddy patch of sea near the Kerala shore after the first monsoon storms, where fish and prawns crowd.",
    "example": "Fishers near Alappuzha know chakara by its calm water and its fish.",
-   "art": "Fishing boats near the shore around a calm, muddy-brown patch of sea."
+   "art": "Fishing boats near the Kerala shore on a calm, muddy-brown patch of sea, with fish leaping in it and gulls overhead, and coconut palms on the shore. Label: chakara."
   },
   {
    "term": "El Niño",
@@ -1015,13 +1036,13 @@
    "term": "Long-range forecast",
    "meaning": "A forecast made weeks or months ahead of how much rain a season will bring.",
    "example": "Each April the weather office gives a long-range forecast for the June to September rain.",
-   "art": "A calendar with April and June to September marked and an arrow between them."
+   "art": "A calendar with April and June to September marked, with an arrow between them. Labels: April forecast, June to September rain. A small rain cloud over the second block."
   },
   {
    "term": "Average",
    "meaning": "One number that stands for many numbers, found by adding them and dividing by how many there are.",
    "example": "Two children with 10 laddus and 0 laddus have an average of 5 each.",
-   "art": "Two plates with 10 and 0 laddus and the number 5 above."
+   "art": "Two plates side by side: one with 10 laddus, the other with none. Above them a bracket with the number 5 and the label: average. Orange laddus, white plates."
   },
   {
    "term": "Computer model",
@@ -1033,25 +1054,25 @@
    "term": "Kharif crop",
    "meaning": "A crop sown with the summer rains, such as rice, ragi, jowar, bajra, cotton and groundnut.",
    "example": "A farmer sows ragi as a kharif crop when the first lasting rain arrives.",
-   "art": "A field with young ragi plants under a rain cloud."
+   "art": "A field with young green ragi plants in rows under a dark rain cloud, with raindrops falling and a few farmer's tools. Label: ragi, kharif crop."
   },
   {
    "term": "Rain-fed land",
    "meaning": "Farmland with no canal or well, which depends on rain alone.",
    "example": "About half of India's farmland is rain-fed.",
-   "art": "A farm with no canal in sight and a rain cloud above."
+   "art": "A dry farm with a field and no canal or well in sight, under a rain cloud, with a farmer's hut. A label: rain-fed land. A dotted line for a missing canal."
   },
   {
    "term": "Eri",
    "meaning": "A tank, built in Tamil Nadu long ago, that catches monsoon run-off and spills into the next tank.",
    "example": "A chain of eris holds the water of one downpour for the dry months.",
-   "art": "A row of tanks on a slope, each spilling into the next."
+   "art": "A row of village tanks on a slope, each at a lower level than the one before, with water spilling from one into the next by a small channel. Label: eri, chain of tanks."
   },
   {
    "term": "Johad",
    "meaning": "A small earth dam in Rajasthan that holds monsoon run-off so that it soaks down and refills wells.",
    "example": "A village builds a johad across a gully before the rains.",
-   "art": "A curved earth wall across a gully with water behind it."
+   "art": "A curved earth wall across a gully with a pool of water behind it and some grass growing beside. Rain clouds above. A label: johad. Arrows show water soaking down to a well."
   },
   {
    "term": "Millet",
@@ -1075,7 +1096,7 @@
    "term": "Almanac",
    "meaning": "A yearly book of dates and sky signs, used to plan work such as sowing.",
    "example": "Many farmers use the star calendar in an almanac to choose a day for sowing.",
-   "art": "An open book with a calendar and small star drawings."
+   "art": "An open book showing a calendar with rows of dates on the left page and small star drawings on the right. A farmer's seed bag next to it. Label: almanac."
   },
   {
    "term": "Migration",
@@ -1093,19 +1114,19 @@
    "term": "Cloud seeding",
    "meaning": "Putting tiny particles into a cloud, from a plane or the ground, to try to make more rain fall.",
    "example": "Cloud seeding can work only on a cloud that already holds water.",
-   "art": "A small plane releasing a trail of particles into a cloud."
+   "art": "A small plane flying near a cloud, releasing a trail of tiny particles into the cloud, with a few drops forming. A label: cloud seeding, only a cloud that holds water."
   },
   {
    "term": "Mass",
    "meaning": "The amount of material in something, which we measure in kilograms.",
    "example": "A kilogram of sand and a kilogram of water have the same mass, though the sand takes up less room.",
-   "art": "A balance scale with a bag of sand on one side and a bag of water on the other, level."
+   "art": "A balance scale with a bag of sand on one side and a bag of water on the other, level. Labels: 1 kg sand, 1 kg water. The sand bag is smaller than the water bag."
   },
   {
    "term": "Fossil",
    "meaning": "The remains or marks of a living being from long ago, kept in rock.",
    "example": "Scientists read the age of the first monsoon partly from fossil leaves and teeth found in old soils.",
-   "art": "A fossil leaf pressed in a grey stone."
+   "art": "A fossil leaf pressed in grey stone, drawn flat with its veins visible, on a table, with a small magnifier beside it. Label: fossil leaf."
   },
   {
    "term": "Cyclone",
@@ -1465,7 +1486,8 @@
      "think": "If land heats up much more than the sea each day, what do you think happens to the air above each?",
      "parent": "After 30 minutes in the shade the sand has usually cooled most of the way back to where it began. The water changed less to begin with, so it is also close to where it began. If both feel the same, use the fridge backup to see the cooling side more clearly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Land and Sea Bowls: does sand warm up faster than water?\": 2 identical steel bowls, 1 cup of dry sand, 1 cup of tap water at room temperature, cup or small tumbler, sunny window sill, shady spot in the same room, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1584,7 +1606,8 @@
      ],
      "think": "Where did the water go? If you cannot see it, how could you show that it went into the air?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fan or no fan: which wet patch dries first?\": 2 steel plates or trays of the same kind, teaspoon and a small glass of tap water, stiff paper card or a school notebook cover, clock or phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1695,7 +1718,8 @@
      "adult": false,
      "think": "In the real world, what makes the water leave the air? What is doing the squeezing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk the wind: a sponge carries water from the sea to the Ghats\": 7 sheets of paper, 2 steel bowls of water, 1 kitchen sponge, 2 trays or deep plates, towel, 3 cushions or a pile of books, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1773,7 +1797,8 @@
      "adult": false,
      "think": "Over the northern half of the Earth the turn is to the right. What would you expect in the southern half?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A line that curves: drawing on a turning plate\": paper plate, washable marker or a pen, ruler and a flat table, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1844,7 +1869,8 @@
      ],
      "think": "Farmers in dry places often grow millets, or store rain in tanks. How would those choices change the scores?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sow now or wait? A farmer's dice test with the weather\": 1 die, sheet of paper and a pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2015,7 +2041,8 @@
      ],
      "think": "If you could add a second diary from a friend in another town, what would you compare?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The bottle rain gauge and a wind diary: fifteen days of weather\": 1 straight-sided plastic bottle of 1 litre or more, scissors, ruler with millimetres and strong tape, heavy pot or bucket, strip of thin cloth or paper, phone compass, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2111,7 +2138,8 @@
     "Cut shallow channels in the dough that bring the water to the tanks, like the channels that feed an eri.",
     "Cover one tank with a lid or a plate. After an hour, check if it lost less water to the air than an open tank."
    ],
-   "your_turn": "Design your own way to hold one downpour for the dry months, using things at home. What did you change that kept more water? Would your design work for a flat city street, a village field or a hillside? Why?"
+   "your_turn": "Design your own way to hold one downpour for the dry months, using things at home. What did you change that kept more water? Would your design work for a flat city street, a village field or a hillside? Why?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Store the downpour: catch the run-off in a chain of tanks\": large steel tray or a board, plastic cups, lump of atta dough or clay, measuring jug with millilitres and a second large tray, towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

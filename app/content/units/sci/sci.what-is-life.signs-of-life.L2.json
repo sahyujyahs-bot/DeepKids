@@ -61,7 +61,7 @@
    "term": "Chuna water",
    "meaning": "Chuna is the white lime paste used with paan. Chuna water is clear water with a little chuna mixed in. Scientists call it limewater. It turns milky white when carbon dioxide reaches it.",
    "example": "Blow your breath into chuna water through a straw, and in about one minute the water goes milky.",
-   "art": "Two small glasses side by side: one with clear water, one with milky white water, and a straw in the milky one."
+   "art": "Two clear glasses side by side: the left holds clear water, the right holds milky white water with a straw standing in it; labels Before and After blowing."
   },
   {
    "term": "Fair test",
@@ -83,7 +83,8 @@
     "You do all seven every day, except having young, which comes later."
    ],
    "perspectives": [],
-   "art": "A goat and a neem tree side by side, with seven small icons beside each one."
+   "art": "A goat and a neem tree side by side, with seven small icons beside each one.",
+   "tier": "req"
   },
   {
    "concept": "Plants are alive, even though they seem still",
@@ -97,7 +98,8 @@
     "The thin tendril of a karela vine touches a string and curls tightly round it."
    ],
    "perspectives": [],
-   "art": "A karela vine on a balcony grill, with a thin green tendril coiled round a string."
+   "art": "A karela vine on a balcony grill, with a thin green tendril coiled round a string.",
+   "tier": "req"
   },
   {
    "concept": "Tricky cases: one sign is not enough",
@@ -111,7 +113,8 @@
     "A spoon of curd looks like food, but is full of tiny living beings."
    ],
    "perspectives": [],
-   "art": "A table with tricky things in a row: a toy car, a cloud drawn on card, a phone, a dry moong seed, a potato with shoots and a bowl of curd."
+   "art": "A table with tricky things in a row: a toy car, a cloud drawn on card, a phone, a dry moong seed, a potato with shoots and a bowl of curd.",
+   "tier": "rec"
   },
   {
    "concept": "Tiny living beings in curd",
@@ -125,7 +128,8 @@
     "Idli batter rises overnight because of tiny living beings too."
    ],
    "perspectives": [],
-   "art": "A katori of curd with a small circle zooming in to show tiny bacteria."
+   "art": "A katori of curd with a small circle zooming in to show tiny bacteria.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants make choices?",
@@ -147,7 +151,8 @@
      "explanation": "They say feeling needs a brain, which plants do not have, so their actions are automatic, like a door that opens when you step near it."
     }
    ],
-   "art": "A shoebox cut open to show a pale potato shoot winding round two card walls towards a hole of light."
+   "art": "A shoebox cut open to show a pale potato shoot winding round two card walls towards a hole of light.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -295,35 +300,67 @@
      "items": [
       {
        "f": "A toy car",
-       "b": "Seems to: move. Missing: eat, breathe, grow, sense, waste, young. Never alive."
+       "b": "Seems to: move. Missing: eat, breathe, grow, sense, waste, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cloud",
-       "b": "Seems to: grow and move. Missing: eat, breathe, sense, young. Never alive."
+       "b": "Seems to: grow and move. Missing: eat, breathe, sense, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone that answers when you talk",
-       "b": "Seems to: sense sound and touch. Missing: eat, breathe, grow, young. Never alive."
+       "b": "Seems to: sense sound and touch. Missing: eat, breathe, grow, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A robot that cleans the floor",
-       "b": "Seems to: move and sense walls. Missing: eat food, breathe, grow, young. Never alive."
+       "b": "Seems to: move and sense walls. Missing: eat food, breathe, grow, young. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan",
-       "b": "Seems to: move. Missing: the other six signs. Never alive."
+       "b": "Seems to: move. Missing: the other six signs. Never alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry moong seed",
-       "b": "Seems to do nothing. But with water, the seed sprouts and grows. Alive, resting."
+       "b": "Seems to do nothing. But with water, the seed sprouts and grows. Alive, resting.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old potato in the cupboard",
-       "b": "Grows shoots towards light, breathes, can have young. Alive."
+       "b": "Grows shoots towards light, breathes, can have young. Alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of curd",
-       "b": "Full of tiny living bacteria that eat, grow and make more of themselves in milk. Alive inside."
+       "b": "Full of tiny living bacteria that eat, grow and make more of themselves in milk. Alive inside.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sleeping cat",
@@ -335,11 +372,19 @@
       },
       {
        "f": "A whole coconut with the husk on",
-       "b": "Seems to do nothing. Planted in soil, a coconut can grow into a palm. Alive."
+       "b": "Seems to do nothing. Planted in soil, a coconut can grow into a palm. Alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt",
-       "b": "Made from the cotton plant. Cannot eat, grow or breathe now. Once alive."
+       "b": "Made from the cotton plant. Cannot eat, grow or breathe now. Once alive.",
+       "img": {
+        "src": "media/cards/signs-of-life-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fresh mushroom from the shop",
@@ -738,7 +783,8 @@
      "art": "Two small glasses held up in front of a dark cloth: the left one milky white with a skin on top, the right one almost clear.",
      "caption": "3. After three hours, compare the two glasses against a dark cloth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Do Still Sprouts Breathe? The chuna water test\": whole green moong, chuna, jug or bottle of about half a litre of water, two steel dabbas of the same size with tight lids, three small clear glasses or cups, two thin cotton cloths or handkerchiefs, drinking straw. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -911,7 +957,8 @@
      "art": "Two small glasses in front of a dark cloth: one milky, one almost clear, with a small fridge drawn under the clear one.",
      "caption": "3. Compare the two glasses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold Sprouts: do sprouts breathe more slowly in the fridge?\": whole green moong, clear chuna water, two steel dabbas of the same size with tight lids, two small clear glasses, two wet cotton cloths, dark cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1011,7 +1058,8 @@
      "art": "A child and a parent looking at a katori of curd from the bowl, with a small drawing of a plan on paper beside them.",
      "caption": "3. Plan a test for one thing in the bowl."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three paper plates labelled ALIVE, NOT ALIVE and a question mark, an empty bowl, and tricky things to sort: a dry moong seed, a pebble and a leaf."
   },
   {
    "id": "a2",
@@ -1097,7 +1145,8 @@
      "art": "A child with a ticking sheet of seven small pictures, watching an ant carry a sugar grain.",
      "caption": "2. Watch for five minutes. Tick each sign you see."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ant Watch: which signs of life can you see?\": few grains of sugar, small piece of paper, sheet of paper with seven lines, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1157,7 +1206,8 @@
      "art": "The same child with small arrows drawn to the chest, the heart, the eyes and the hair.",
      "caption": "2. Find what kept going inside you."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a simple round kitchen clock or phone timer showing one minute, with a blank sheet of paper and a pencil beside it for noting what keeps going."
   },
   {
    "id": "a4",
@@ -1221,7 +1271,8 @@
      "art": "The same leaf at dusk, lit by a torch, with the small leaflets folded together.",
      "caption": "2. After sunset, look again."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a rain tree in a park with its leaves open in the day and folded at night, drawn as two small panels, with a phone camera and a paper and pencil beside it."
   }
  ],
  "projects": [
@@ -1345,7 +1396,8 @@
      "art": "The open shoebox after three weeks, with a long pale shoot winding round both walls and poking out of the hole.",
      "caption": "3. After three weeks, follow the shoot's path."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sprouted potato, an open shoebox with two card walls standing inside as a maze, tape and scissors, and a small steel katori of damp soil."
   }
  ],
  "challenges": [
@@ -1431,7 +1483,8 @@
      "art": "The same plant the next day, with a second pencil mark a little way from the first.",
      "caption": "2. Mark it again tomorrow and compare."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a potted green plant in the middle, a thin stick standing in its soil, a straw, a sheet of paper and a phone propped to photograph the plant."
   }
  ],
  "worksheets": [

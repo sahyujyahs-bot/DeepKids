@@ -111,7 +111,7 @@
    "term": "Regeneration",
    "meaning": "Regeneration is growing back a lost body part, with the right tissues in the right places.",
    "example": "An axolotl who loses a leg regenerates a new leg with bones, muscles, nerves and toes.",
-   "art": "A pink axolotl with feathery gills, one front leg shorter than the other and tipped with a small pale bud."
+   "art": "A pink axolotl with feathery gills on a pond-bottom, one front leg shorter than the other and tipped with a small pale bud of new growth. Label: regrowing a leg."
   },
   {
    "term": "Blastema",
@@ -138,7 +138,8 @@
     "The 8 cells of a human embryo on day 3 fit inside the same thin coat that held the one egg cell."
    ],
    "perspectives": [],
-   "art": "The same-sized circle drawn five times in a row, holding 1 cell, 2 cells, 4 cells, a solid ball of 16 cells, and a hollow ball with a small clump of cells inside."
+   "art": "The same-sized circle drawn five times in a row, holding 1 cell, 2 cells, 4 cells, a solid ball of 16 cells, and a hollow ball with a small clump of cells inside.",
+   "tier": "req"
   },
   {
    "concept": "Gastrulation: the embryo becomes three layers",
@@ -151,7 +152,8 @@
     "At the end of gastrulation a human embryo is about 2 millimetres long. Most mothers do not yet know that they are pregnant."
    ],
    "perspectives": [],
-   "art": "A flat oval disc seen from above with a groove running from one end to the middle, and beside it a cut-through view showing cells diving through the groove and forming a middle and a bottom layer."
+   "art": "A flat oval disc seen from above with a groove running from one end to the middle, and beside it a cut-through view showing cells diving through the groove and forming a middle and a bottom layer.",
+   "tier": "req"
   },
   {
    "concept": "The three germ layers and what each one makes",
@@ -164,7 +166,8 @@
     "A group of ectoderm cells called the neural crest leaves the back of the embryo and travels far. These cells make much of the face, the colour cells of the skin and the nerves of the gut. Some scientists call them a fourth layer."
    ],
    "perspectives": [],
-   "art": "An outline of a child's body with parts coloured in three colours: blue for skin, brain and nerves, red for bones, muscles and heart, yellow for the food tube, liver and lungs."
+   "art": "An outline of a child's body with parts coloured in three colours: blue for skin, brain and nerves, red for bones, muscles and heart, yellow for the food tube, liver and lungs.",
+   "tier": "req"
   },
   {
    "concept": "Folding: how flat sheets become tubes",
@@ -177,7 +180,8 @@
     "The neural tube closes like two zips, starting in the middle around day 22. The head end closes at about day 25 and the tail end by about day 28."
    ],
    "perspectives": [],
-   "art": "Four cross-sections in a row showing a flat sheet of tall cells, the middle cells turning wedge-shaped, the sheet bent into a deep groove, and a closed tube lying under a new flat covering sheet."
+   "art": "Four cross-sections in a row showing a flat sheet of tall cells, the middle cells turning wedge-shaped, the sheet bent into a deep groove, and a closed tube lying under a new flat covering sheet.",
+   "tier": "req"
   },
   {
    "concept": "Organs begin: the heart works while it is still being built",
@@ -190,7 +194,8 @@
     "A chick embryo's heart can be seen beating through a window cut in the eggshell after about two days of warming. This is how many of these facts were first found."
    ],
    "perspectives": [],
-   "art": "Four small drawings of a heart in a row: two side-by-side tubes, one straight tube, a tube bent into an S-shaped loop, and a four-chambered heart."
+   "art": "Four small drawings of a heart in a row: two side-by-side tubes, one straight tube, a tube bent into an S-shaped loop, and a four-chambered heart.",
+   "tier": "opt"
   },
   {
    "concept": "How cells know where they are: signals from their neighbours",
@@ -208,7 +213,8 @@
      "explanation": "The signal locks onto a receptor, a chain of chemical steps follows, and certain genes switch on. On this view, 'the cell works out where they are' is only a short way of describing that chain of chemistry."
     }
    ],
-   "art": "A paddle-shaped hand bud with a small patch of cells at the little-finger edge, dots spreading from the patch and thinning out, and faint outlines of five fingers with the little finger nearest the patch."
+   "art": "A paddle-shaped hand bud with a small patch of cells at the little-finger edge, dots spreading from the patch and thinning out, and faint outlines of five fingers with the little finger nearest the patch.",
+   "tier": "req"
   },
   {
    "concept": "Hox genes mark each place from head to tail",
@@ -221,7 +227,8 @@
     "A giraffe has seven neck bones, the same number as you and as a mouse. Each bone is just very long."
    ],
    "perspectives": [],
-   "art": "A side view of a mouse embryo with coloured bands along the back from neck to tail, and below it a row of coloured blocks on a strand of DNA in the same order as the bands."
+   "art": "A side view of a mouse embryo with coloured bands along the back from neck to tail, and below it a row of coloured blocks on a strand of DNA in the same order as the bands.",
+   "tier": "rec"
   },
   {
    "concept": "A changed Hox gene: the right part in the wrong place",
@@ -234,7 +241,8 @@
     "The English scientist William Bateson collected hundreds of such cases in animals and plants, and in 1894 he gave them the name 'homeosis'."
    ],
    "perspectives": [],
-   "art": "Two fruit flies side by side seen from above: an ordinary fly with two wings and two tiny knobs behind them, and a fly with four full wings."
+   "art": "Two fruit flies side by side seen from above: an ordinary fly with two wings and two tiny knobs behind them, and a fly with four full wings.",
+   "tier": "rec"
   },
   {
    "concept": "The same switch genes build a fly and you",
@@ -247,7 +255,8 @@
     "A jellyfish, who has no head end or tail end of this kind, has only a few Hox-like genes."
    ],
    "perspectives": [],
-   "art": "A fruit fly above and a human embryo below, each with coloured bands along the body, and between them two rows of coloured blocks in the same colour order."
+   "art": "A fruit fly above and a human embryo below, each with coloured bands along the body, and between them two rows of coloured blocks in the same colour order.",
+   "tier": "rec"
   },
   {
    "concept": "Pax6: one switch that says 'build an eye here'",
@@ -260,7 +269,8 @@
     "A fly's eye has hundreds of tiny lenses and a mouse's eye has one. The same switch gene starts both."
    ],
    "perspectives": [],
-   "art": "A fruit fly seen from the side with one small red eye growing on a leg and another on a wing, as well as the normal eyes on the head."
+   "art": "A fruit fly seen from the side with one small red eye growing on a leg and another on a wing, as well as the normal eyes on the head.",
+   "tier": "opt"
   },
   {
    "concept": "Patterns that nobody draws: how five fingers may be spaced",
@@ -273,7 +283,8 @@
     "Ripples of sand on a beach are evenly spaced too, and nobody places them. Their cause is different, but they also show a pattern with no drawing behind it."
    ],
    "perspectives": [],
-   "art": "A paddle-shaped paw bud with five evenly spaced dark stripes fanning out from the wrist, and beside it a small square showing evenly spaced spots."
+   "art": "A paddle-shaped paw bud with five evenly spaced dark stripes fanning out from the wrist, and beside it a small square showing evenly spaced spots.",
+   "tier": "opt"
   },
   {
    "concept": "Regrowing: how an axolotl replaces a lost leg",
@@ -286,7 +297,8 @@
     "Wild axolotls are close to dying out, because their lakes have been drained and polluted. Many thousands live in laboratories and aquariums."
    ],
    "perspectives": [],
-   "art": "Four small drawings of an axolotl's front leg in a row: just cut at the elbow, covered with skin, tipped with a cone-shaped bud, and regrown with four small toes."
+   "art": "Four small drawings of an axolotl's front leg in a row: just cut at the elbow, covered with skin, tipped with a cone-shaped bud, and regrown with four small toes.",
+   "tier": "rec"
   },
   {
    "concept": "Vitamin A and the legs that grew from a tail",
@@ -299,7 +311,8 @@
     "The right amount of vitamin A, from foods such as carrot, papaya, drumstick leaves and milk, is needed for healthy eyes and for an embryo's normal growth."
    ],
    "perspectives": [],
-   "art": "A frog tadpole seen from above with a cluster of small extra back legs growing from the stump where the tail was cut."
+   "art": "A frog tadpole seen from above with a cluster of small extra back legs growing from the stump where the tail was cut.",
+   "tier": "opt"
   },
   {
    "concept": "Why can an axolotl regrow a leg when a human cannot?",
@@ -325,7 +338,11 @@
      "explanation": "Humans have nearly all the genes that an axolotl uses, and a child's fingertip shows the method still works in us. The ability may be switched off rather than lost, and might be switched on again one day."
     }
    ],
-   "art": "A child's hand with a small plaster on one fingertip next to an axolotl's hand with a regrowing bud, and a question mark between them."
+   "art": "A child's hand with a small plaster on one fingertip next to an axolotl's hand with a regrowing bud, and a question mark between them.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Is the plan of the body written in the DNA?",
@@ -351,7 +368,8 @@
      "explanation": "Much of the shape comes from plain mechanics. Sheets buckle, tubes loop and buds branch because of how they are squeezed and stretched. Genes set the conditions, and physics does the shaping."
     }
    ],
-   "art": "A strand of DNA on the left, a simple recipe card in the middle and a drawn plan of a house on the right, with a tick over the recipe card and a question mark over the house plan."
+   "art": "A strand of DNA on the left, a simple recipe card in the middle and a drawn plan of a house on the right, with a tick over the recipe card and a question mark over the house plan.",
+   "tier": "req"
   },
   {
    "concept": "The building never stops",
@@ -364,7 +382,8 @@
     "The lining of your small intestine is replaced about every five days."
    ],
    "perspectives": [],
-   "art": "A child's hand with a small dot of nail polish halfway up one nail, and a dotted outline near the base of the nail showing where the dot was three weeks earlier."
+   "art": "A child's hand with a small dot of nail polish halfway up one nail, and a dotted outline near the base of the nail showing where the dot was three weeks earlier.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -525,7 +544,7 @@
    "A girl standing outside a barred window, talking to an older girl who lies on a mat inside with spots on her face.",
    "Eight children walking round the pole in two directions, each holding a rope, with a red and white checked braid forming at the top of the pole.",
    "A close view of the braid on the pole with one lump where two red ropes lie side by side, and children looking up at it.",
-   "Seven dancers under festival lamps at night, and on the pole a braid with slanting bands of red and white."
+   "A tall wooden pole at night with strings of festival lamps above it, wound with a braid of ribbons in slanting bands of red and white. Footprints circle the pole on the sandy ground. No people."
   ]
  },
  "games": [
@@ -678,7 +697,11 @@
      "items": [
       {
        "f": "An axolotl loses a front leg.",
-       "b": "1. REGROWS. A full leg grows back, with bones, muscles, nerves and toes."
+       "b": "1. REGROWS. A full leg grows back, with bones, muscles, nerves and toes.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A house gecko drops their tail to escape a cat.",
@@ -694,11 +717,19 @@
       },
       {
        "f": "A chital stag sheds both antlers.",
-       "b": "1. REGROWS. A stag grows a full new pair of antlers, made of bone, every year."
+       "b": "1. REGROWS. A stag grows a full new pair of antlers, made of bone, every year.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A starfish loses one arm.",
-       "b": "1. REGROWS. A new arm grows from the stump over some months."
+       "b": "1. REGROWS. A new arm grows from the stump over some months.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flatworm from a pond is cut in two.",
@@ -710,7 +741,11 @@
       },
       {
        "f": "A zebrafish loses the end of a fin.",
-       "b": "1. REGROWS. The fin grows back with its bony rays, usually within a few weeks."
+       "b": "1. REGROWS. The fin grows back with its bony rays, usually within a few weeks.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up human loses a tooth from the second set.",
@@ -718,11 +753,19 @@
       },
       {
        "f": "A shark loses a tooth.",
-       "b": "1. REGROWS. Sharks grow new teeth all their lives, row behind row."
+       "b": "1. REGROWS. Sharks grow new teeth all their lives, row behind row.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crab loses a claw.",
-       "b": "1. REGROWS. A new claw appears at the next moults, small at first."
+       "b": "1. REGROWS. A new claw appears at the next moults, small at first.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You graze the top layer of skin off your knee.",
@@ -738,7 +781,11 @@
       },
       {
        "f": "A zebrafish loses a piece of the heart.",
-       "b": "1. REGROWS. In about two months the missing heart muscle is replaced."
+       "b": "1. REGROWS. In about two months the missing heart muscle is replaced.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hydra, a tiny pond animal, is cut into three pieces.",
@@ -746,7 +793,11 @@
       },
       {
        "f": "A grown frog loses a back leg.",
-       "b": "3. SCAR. Grown frogs do not regrow legs. In the clawed frog, only a plain spike of cartilage grows."
+       "b": "3. SCAR. Grown frogs do not regrow legs. In the clawed frog, only a plain spike of cartilage grows.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1017,7 +1068,8 @@
      },
      "context": "This is the last step of the Curling Strip Test. Here you explain your results and work out which face of the strip got longer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Curling Strip Test: can a flat strip of cells bend itself?\": spring onions with long, steel tumblers or small bowls, steel plate, cold drinking water, table salt, knife or kitchen scissors, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1205,7 +1257,8 @@
      },
      "context": "This is the last step of the Nail Clock. Here you take the final measurements, draw the graph and say what the moving line shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Nail Clock: is your body still building, and how fast?\": nail polish in a dark colour, toothpick, ruler with millimetre marks, hand lens, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1293,7 +1346,8 @@
      },
      "context": "This is the last step of Seams in the Mirror. Here you draw the lines you found and say what they have in common."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seams in the Mirror: find the places where you were joined\": mirror, torch or a phone light, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1398,7 +1452,8 @@
      },
      "context": "This is the last step of Fold a Body from Three Sheets. Here you name the layers on the cut face and say how the model differs from a real embryo."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold a Body from Three Sheets\": chapati dough or any soft dough, turmeric powder, ragi flour, rolling pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1477,7 +1532,8 @@
      },
      "context": "This is the last step of Body Map. Here you compare the map with your guess, and colour one organ made by all three layers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Body Map: which germ layer made which part of you?\": sheet of plain paper, colour pencils or crayons in three colours, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1558,7 +1614,8 @@
      },
      "context": "This is the last step of the Mirror Wing. Here you work out where the signal must be to make a different hand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Wing: how does a finger know which finger to be?\": sheet of paper and a pencil, coins of the same kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1644,7 +1701,8 @@
      },
      "context": "This is the last step of Regrow the Arm. Here you regrow a strip by rule B, in which the cells forget their place, and compare the two rules."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Regrow the Arm: do the cells at a cut know where they are?\": strips of paper about 3 centimetres wide and 24 centimetres long, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1710,7 +1768,8 @@
      },
      "context": "This is the last step of the Embryo Ruler. Here you write what was being built at each age."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Embryo Ruler: how big were you each week?\": strip of paper about 5 centimetres wide and 30 centimetres long, ruler with millimetre marks and a sharp pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1810,7 +1869,8 @@
      },
      "context": "This is day 3 of My First Eight Weeks. Here you draw the limbs, clip the flip book and show it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My First Eight Weeks: a flip book from one cell to a body\": small sheets of paper all the same size, pencil, stapler or a strong clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1898,7 +1958,8 @@
      },
      "context": "This is the last step of the One-Sheet Body. Here you build your own design and find where the sheet joined."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The One-Sheet Body: make a tube inside a tube without cutting\": sheets of A4 paper or old newspaper, sticky tape, pencil, colour pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1985,7 +2046,8 @@
      },
      "context": "This is the last step of the Rule, Not the Drawing. Here you write final rules, then remove a coin to see whether the pattern still forms."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rule, Not the Drawing: build a pattern that no rule describes\": 12 coins, 4 bottle caps, pencil and paper, small pinch of turmeric or a sticker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2785,7 +2847,8 @@
    ],
    "a": 0,
    "why": "One idea is that mammals close wounds fast with a scar, and scar tissue blocks the signals a blastema needs. Humans do have stem cells and nearly all the genes an axolotl uses.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   }
  ],
  "videos": [
@@ -2891,28 +2954,28 @@
  ],
  "jokes": [
   {
-   "j": "Why are embryos so good at origami?",
-   "a": "They did all their folding practice in week four."
+   "j": "How were you once like a masala dosa?",
+   "a": "You started flat and then got folded. Only with no potato inside!"
   },
   {
    "j": "What did the heart tube say on day 22?",
    "a": "I've got the beat!"
   },
   {
-   "j": "Why did the two cells stop being friends?",
-   "a": "They decided to divide."
+   "j": "I started life as one single cell. How did I make my first friend?",
+   "a": "I split in two and talked to myself."
   },
   {
-   "j": "Why does the axolotl never worry before an arm wrestle?",
-   "a": "She can always grow another arm."
+   "j": "Why does nobody need to lend the axolotl a hand?",
+   "a": "She grows her own."
   },
   {
-   "j": "Why did the fly's legs turn up on the head?",
-   "a": "Someone wrote the wrong address."
+   "j": "A fly grew legs where his feelers should be. What did his Amma say?",
+   "a": "Don't put your feet on your face!"
   },
   {
-   "j": "Why did the thumb grow so far from the little finger?",
-   "a": "The signal was weak over there."
+   "j": "Hox genes put every part in the right place. What if they put your nose on your foot?",
+   "a": "You would smell your own socks all day!"
   },
   {
    "j": "How does an embryo count?",
@@ -2923,8 +2986,8 @@
    "a": "She did not want to be an outsider."
   },
   {
-   "j": "What is the slowest race in your body?",
-   "a": "The fingernail sprint: three millimetres a month."
+   "j": "Teacher: An axolotl can regrow a whole leg. What can you regrow?",
+   "a": "Child: My nails. Amma cuts them every Sunday and they never learn!"
   }
  ],
  "maths": [

@@ -1,0 +1,22 @@
+{
+ "unit": "sci.mind.thinking-and-memory.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The four custom word lists must be tried on several adults to confirm that they produce the left-out word often. The published lists are in American English, and the Indian ones are new.",
+    "Needs a reader from the tradition: the wording on who was taught Vedic recitation (mainly Brahmin boys and men; some women and others today), and the description of the pada, krama, jata and ghana patterns.",
+    "Needs a reader of the texts: the paraphrases of Yoga Sutra 1.6, 1.11 and 1.12 to 1.14, the Nyaya view that memory is not a pramana, the Jain view (Akalanka), the Milindapanha lamp passage, the Theaetetus wax passage, the Phaedrus story and Augustine's Confessions book 10. The places cited are the standard ones.",
+    "Figures not re-read in the papers themselves in the second check (they match the usual published accounts): Ebbinghaus (about four in ten lost at 20 minutes), Loftus and Palmer (about 34 and 41 miles per hour; one in three against one in seven), Roediger and Karpicke (about 61 against 40), Neisser and Harsch (about a quarter)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 19 confirmed, 0 corrected, 0 softened, 4 left. Live source read: the lost-in-the-mall study (24 people, about a quarter, 1995). No text was changed. The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

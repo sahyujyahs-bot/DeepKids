@@ -110,13 +110,13 @@
    "term": "Translation",
    "meaning": "A translation is a slide. The shape moves along without turning or flipping.",
    "example": "Push a book straight along a table without turning it. The book has slid, and that is a translation.",
-   "art": "A book on a table with an arrow showing it sliding along without turning."
+   "art": "A book lying on a table with a long arrow beside it showing the book sliding straight along without turning. A faint ghost copy of the book at the arrow's end. Simple, bright."
   },
   {
    "term": "Tessellation",
    "meaning": "A tessellation is shapes that fit together with no gaps and no overlaps. Floor tiles and honeycombs are tessellations.",
    "example": "The six-sided cells of a honeycomb fit together with no gaps, so they make a tessellation.",
-   "art": "A honeycomb of six-sided cells filling the whole picture."
+   "art": "A honeycomb of six-sided wax cells filling the whole picture, each cell the same size, golden in colour with thin walls. Close view, simple and clear."
   }
  ],
  "explanations": [
@@ -134,7 +134,8 @@
    ],
    "perspectives": [],
    "art": "Four boxes: a butterfly with one dotted line, the letter S with a half-turn arrow, a square kolam with both, and a hand with a question mark.",
-   "context": "This card explains the two kinds of symmetry you test in this lesson: the fold test and the turn test."
+   "context": "This card explains the two kinds of symmetry you test in this lesson: the fold test and the turn test.",
+   "tier": "req"
   },
   {
    "concept": "Counting rotational symmetry: the order",
@@ -149,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A paper star with a bindi on one point, shown five times as it turns, with the numbers 1 to 5.",
-   "context": "This card shows how to count rotational symmetry. You need it for the turn test and the fruit experiment."
+   "context": "This card shows how to count rotational symmetry. You need it for the turn test and the fruit experiment.",
+   "tier": "req"
   },
   {
    "concept": "Why bubbles in a raft become six-sided",
@@ -163,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A plate of squashed bubbles seen from above: neat hexagons in the middle, lopsided cells at the edge, and one meeting point circled to show three walls.",
-   "context": "This card explains what you saw in the bubble raft experiment. Do the experiment first, then read this."
+   "context": "This card explains what you saw in the bubble raft experiment. Do the experiment first, then read this.",
+   "tier": "req"
   },
   {
    "concept": "Why a snowflake has six matching arms",
@@ -177,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "One snowflake falling through bands of air drawn in different colours, with all six arms growing the same branch at the same band.",
-   "context": "This card explains why a snowflake has six matching arms. In most of India, you will meet snowflakes only in pictures or in the hills."
+   "context": "This card explains why a snowflake has six matching arms. In most of India, you will meet snowflakes only in pictures or in the hills.",
+   "tier": "rec"
   },
   {
    "concept": "Why many flowers are symmetrical",
@@ -200,7 +204,8 @@
     }
    ],
    "art": "A bee landing on the lower lip of a tulsi flower, next to a round hibiscus flower with a bee coming in from the side.",
-   "context": "This card is about why flowers have even shapes. It starts with the plant's own problem: she needs bees to visit."
+   "context": "This card is about why flowers have even shapes. It starts with the plant's own problem: she needs bees to visit.",
+   "tier": "rec"
   },
   {
    "concept": "Why animals that move have a left side and a right side",
@@ -214,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "A fish swimming forward with a dotted line along her middle, and a jellyfish from above with spoke lines.",
-   "context": "This card explains why most animals have a left and a right side that match."
+   "context": "This card explains why most animals have a left and a right side that match.",
+   "tier": "rec"
   },
   {
    "concept": "Nothing in nature is perfectly even",
@@ -228,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "A potted plant on a windowsill leaning towards the window, with more leaves on the light side.",
-   "context": "This card is about where symmetry breaks, and what that tells you."
+   "context": "This card is about where symmetry breaks, and what that tells you.",
+   "tier": "rec"
   },
   {
    "concept": "Symmetry in kolams and rangolis",
@@ -242,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "Four stages of a kolam being drawn: dots, one quarter, two quarters, all four quarters.",
-   "context": "This card shows how people make symmetrical art by flipping and turning one part."
+   "context": "This card shows how people make symmetrical art by flipping and turning one part.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -377,9 +385,9 @@
   ],
   "art": [
    "A girl drawing a white kolam of dots and loops outside a flat door in Chennai at dawn, with a younger boy in pyjamas watching from the steps and a shoe rack beside the door.",
-   "A pot of pink periwinkle flowers beside a lift door, each with five even petals.",
+   "A pot of pink periwinkle flowers beside a lift door; each flower has five even petals. Close view, bright colours, simple. No people. Plain, uncluttered background, one clear subject.",
    "Two children bending over a steel plate in a kitchen sink, full of soap bubbles squeezed into six-sided cells.",
-   "A close-up of the bubbles: hexagons in the middle and lopsided cells at the rim of the plate.",
+   "A close-up of soap bubbles on a plate: six-sided cells (hexagons) in the middle and lopsided cells at the rim. Bright rainbow sheen, plain background.",
    "The finished kolam, even on all four sides, with the dots moved away from the shoe rack, and both children smiling."
   ]
  },
@@ -409,11 +417,19 @@
       },
       {
        "f": "star fruit slice",
-       "b": "Order 5"
+       "b": "Order 5",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "apple cut across",
-       "b": "Order 5"
+       "b": "Order 5",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "starfish",
@@ -433,7 +449,11 @@
       },
       {
        "f": "honeycomb cell",
-       "b": "Order 6"
+       "b": "Order 6",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "bubble in the middle of a raft",
@@ -441,35 +461,67 @@
       },
       {
        "f": "hexagonal nut",
-       "b": "Order 6"
+       "b": "Order 6",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "three-bladed ceiling fan",
-       "b": "Order 3"
+       "b": "Order 3",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "cucumber cut across",
-       "b": "Order 3"
+       "b": "Order 3",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "equal-sided triangle",
-       "b": "Order 3"
+       "b": "Order 3",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "banana cut across",
-       "b": "Order 3"
+       "b": "Order 3",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4-quarter kolam",
-       "b": "Order 4"
+       "b": "Order 4",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "square floor tile",
-       "b": "Order 4"
+       "b": "Order 4",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "plus sign",
-       "b": "Order 4"
+       "b": "Order 4",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ixora flower with 4 petals",
@@ -481,19 +533,35 @@
       },
       {
        "f": "letter S",
-       "b": "Order 2"
+       "b": "Order 2",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "letter Z",
-       "b": "Order 2"
+       "b": "Order 2",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "playing card 8 of diamonds",
-       "b": "Order 2"
+       "b": "Order 2",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "rectangle",
-       "b": "Order 2"
+       "b": "Order 2",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "butterfly",
@@ -846,7 +914,8 @@
      },
      "parent": "A strong answer uses the edge bubbles as evidence: same soap, same lid, same size, but a different push around them, and a different shape."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bubble Raft: what shape do crowded bubbles take?\": steel plate with a rim, clear plastic lid from a takeaway box, dishwashing liquid, water, sugar, drinking straw, toothpick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -974,7 +1043,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cut Across and Count: do fruits repeat their pattern?\": bhindi, lemons, cucumbers, tomatoes, any 2 more fruits or vegetables you have: an apple, knife and a chopping board. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1066,7 +1136,8 @@
      "say": "Look at your two columns. Did anything pass both the fold test and the turn test? Which one was it?",
      "kid": "Put each thing in its column. Does anything belong in both?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold or Turn? A home symmetry hunt\": 8 flat things from home: a steel plate, bindi sticker or a small piece of paper, piece of thread as long as your arm. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1153,7 +1224,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw a Pulli Kolam with four matching quarters\": rice flour or chalk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1229,7 +1301,8 @@
       "why": "The paper was folded into twelve stacked layers, so one cut went through all of them. Half of the layers are flipped, so each arm is also a mirror image down its middle. A real snowflake is similar in one way: all six arms meet the same air at the same moment, so each change in the air shapes all six arms together."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Real Snowflake Has Six Arms: fold and cut one\": square of thin paper, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1301,7 +1374,8 @@
      ],
      "parent": "A butterfly has to fly straight to flowers and away from birds. Two matching wings push the same amount of air on each side. Real wings nearly match, but never exactly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blot Butterfly: is a real butterfly this exact?\": sheet of paper, poster paint or thick watercolour, picture of a real butterfly. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1372,7 +1446,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Two Halves: how even is my body?\": ruler or a measuring tape, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1430,7 +1505,8 @@
      ],
      "parent": "Light came from one side only, so the plant grew more on that side and bent towards it. Turning the pot a quarter turn every few days helps her grow more evenly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Window Plant: which way does symmetry break?\": potted plant that has stood beside a window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1538,7 +1614,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Week of Kolams\": rice flour or chalk, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1616,7 +1693,8 @@
      "parent": "Expect it to spin badly or not at all, because the pushes partly cancel. If it still turns a little, that is because the pushes do not cancel perfectly."
     }
    ],
-   "safety": "A pin is sharp. A grown-up pushes it in and presses the tip into the eraser."
+   "safety": "A pin is sharp. A grown-up pushes it in and presses the tip into the eraser.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pinwheel Puzzle: why a spinner needs a twist\": square of paper, scissors, pin, pencil with an eraser, little glue or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1691,7 +1769,8 @@
      }
     }
    ],
-   "safety": "Cut with the scissors pointing away from your fingers. Children under 8 cut with a grown-up beside them."
+   "safety": "Cut with the scissors pointing away from your fingers. Children under 8 cut with a grown-up beside them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Tile the Floor: which shape covers it with no gaps?\": old card, scissors, ruler and pencil, bottle cap, strip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

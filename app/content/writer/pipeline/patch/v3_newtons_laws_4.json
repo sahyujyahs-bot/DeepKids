@@ -1,0 +1,20 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts",
+   "value": [
+    "They were written by a famous person",
+    "They were taught in every school",
+    "Nobody ever tested them",
+    "They predicted what nobody had yet seen, like Neptune"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": 3
+  }
+ ]
+}

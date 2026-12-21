@@ -1,0 +1,22 @@
+{
+ "unit": "sci.order-chaos.order-and-chaos.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Rig Veda 10.190"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rig Veda 10.190: the wording that rta and truth were born from tapas, written from memory of a translation. Three lookups could not open a standard translation. Needs a reader of the text. The Zhuangzi story of Hundun (chapter 7) is confirmed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 3 confirmed, 0 corrected, 1 softened, 1 left. The Rig Veda source no longer gives a verse number."
+  }
+ ]
+}

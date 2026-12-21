@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card says what a habitat is.",
-   "art": "A child pointing from a pond to a tree to a stone, with a fish, a crow and an earthworm in each."
+   "art": "A child pointing from a pond to a tree to a stone, with a fish, a crow and an earthworm in each.",
+   "tier": "req"
   },
   {
    "concept": "Under a stone: dark, damp and cool",
@@ -79,7 +80,8 @@
    ],
    "perspectives": [],
    "context": "This card says why the ground under a stone is a home for small animals.",
-   "art": "A stone lifted on one side, showing dark soil with an earthworm, a curled-up pill bug and ants carrying white young, and dry pale ground in the sun around it."
+   "art": "A stone lifted on one side, showing dark soil with an earthworm, a curled-up pill bug and ants carrying white young, and dry pale ground in the sun around it.",
+   "tier": "req"
   },
   {
    "concept": "One tree is home to many",
@@ -93,7 +95,8 @@
    ],
    "perspectives": [],
    "context": "This card says how one tree can be home to many living beings.",
-   "art": "A big banyan tree with a crow's nest, a squirrel, mynas eating figs, an ant line on the trunk, a spider web and green moss on the bark."
+   "art": "A big banyan tree with a crow's nest, a squirrel, mynas eating figs, an ant line on the trunk, a spider web and green moss on the bark.",
+   "tier": "rec"
   },
   {
    "concept": "A pond is a home in water",
@@ -107,7 +110,8 @@
    ],
    "perspectives": [],
    "context": "This card says who lives in and around a pond.",
-   "art": "A pond with fish below, tadpoles at the edge, a pond skater on top, a dragonfly above, a lotus and an egret standing in the shallows."
+   "art": "A pond with fish below, tadpoles at the edge, a pond skater on top, a dragonfly above, a lotus and an egret standing in the shallows.",
+   "tier": "rec"
   },
   {
    "concept": "A park has many small habitats",
@@ -121,7 +125,8 @@
    ],
    "perspectives": [],
    "context": "This card says how one park is many homes.",
-   "art": "A slice of park: a butterfly on a flower at the top, a grasshopper in the grass in the middle, and earthworm tunnels in the soil below."
+   "art": "A slice of park: a butterfly on a flower at the top, a grasshopper in the grass in the middle, and earthworm tunnels in the soil below.",
+   "tier": "rec"
   },
   {
    "concept": "Do small animals choose their home?",
@@ -143,7 +148,11 @@
     }
    ],
    "context": "This card asks if small animals choose where they live.",
-   "art": "Pill bugs crossing a dry tile floor quickly, with motion lines, and several pill bugs resting together under the edge of a flowerpot."
+   "art": "Pill bugs crossing a dry tile floor quickly, with motion lines, and several pill bugs resting together under the edge of a flowerpot.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   }
  ],
  "agreed": [
@@ -244,8 +253,8 @@
   ],
   "art": [
    "A boy with a new red cycle on a city balcony, looking at an old clay pot of jasmine while his grandmother drinks coffee.",
-   "A grandmother tipping a clay pot on its side, showing a dark wet patch on the floor beneath.",
-   "A grey pill bug rolled into a tiny ball beside a leaf, an earthworm by the pot's drain hole, and ants carrying white young.",
+   "A clay flower pot tipped on its side on a stone floor, a dark wet patch on the floor beneath, with soil and a few small creatures just uncovered.",
+   "A grey pill bug rolled into a tiny ball beside a green leaf, an earthworm by the drain hole of a clay pot, and ants carrying white young along the pot's rim.",
    "The boy with one hand on the sunny floor and one hand on the dark damp patch.",
    "The boy lifting a broken tile on a pot of dark soil in the morning, with two tiny ants underneath."
   ]
@@ -403,31 +412,59 @@
      "items": [
       {
        "f": "The hot floor in the sun",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a flowerpot",
-       "b": "Damp and dark: slow down and rest."
+       "b": "Damp and dark: slow down and rest.",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry newspaper on the balcony",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a pile of wet leaves",
-       "b": "Damp and dark: slow down and rest."
+       "b": "Damp and dark: slow down and rest.",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sunny windowsill at noon",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Under a stone in the park",
-       "b": "Damp and dark: slow down and rest."
+       "b": "Damp and dark: slow down and rest.",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dusty road",
-       "b": "Dry and bright: crawl fast!"
+       "b": "Dry and bright: crawl fast!",
+       "img": {
+        "src": "media/cards/local-environments-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone touches you!",
@@ -675,7 +712,8 @@
       "why": "The plate blocked the sunlight, and the water in the soil could not escape into the air so quickly. The soil in the open dried in the sun."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plate on the Soil: what happens under a cover?\": plant pot with soil, flat clay or ceramic plate, cup of water, two pieces of tissue or newspaper, sunny window or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -744,7 +782,8 @@
      "think": "Our home has many small places. Could each one be home to someone different?"
     }
    ],
-   "safety": "Under the kitchen sink, touch only the floor. Keep away from the cleaning bottles."
+   "safety": "Under the kitchen sink, touch only the floor. Keep away from the cleaning bottles.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Places: damp or dry, dark or bright, cool or warm?\": paper and a pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -807,7 +846,8 @@
      ],
      "think": "If this tree was cut down, where would all these living beings go?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Tree, Many Homes (if a tree is near)\": tick card, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -867,7 +907,8 @@
      "parent": "If your child is stuck: birds eat the small figs of peepal and banyan trees, and the seeds come out in their droppings.",
      "think": "A crack has only a little soil. What does the plant need that the crack gives? A good answer is a little soil to hold their roots, and rainwater that runs into the crack."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plants in the Cracks\": phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -927,7 +968,8 @@
      ],
      "think": "Without the pond, where would the fish and the tadpoles live?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pond Watch (if you pass a pond, a lake or a temple tank)\": tick card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1021,7 +1063,8 @@
      "parent": "Put the tile back the same way."
     }
    ],
-   "safety": "A grown-up lifts the tile and keeps fingers out from under it, in case of a centipede or a scorpion."
+   "safety": "A grown-up lifts the tile and keeps fingers out from under it, in case of a centipede or a scorpion.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Stone Home on the Balcony\": plant pot, flat tile, cup of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1088,7 +1131,8 @@
      "kid": "Watch from inside. Note which birds come.",
      "think": "We made a small new habitat. What else could we add to it? A good answer is a plant pot for shade, or a flat stone to stand on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Water Place for Birds on a Hot Day\": shallow clay plate, stone or a tile, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1564,7 +1608,8 @@
    ],
    "a": 0,
    "why": "Ant young ones are kept in the dark and damp. When the pot was lifted, the ants moved them to a darker place.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

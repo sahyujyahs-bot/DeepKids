@@ -46,6 +46,21 @@ function iamLook(ms = 6000) {
   }, 200);
 }
 // after an answer arrives, he speaks for about as long as it would take to say it
+// the header of every IAm panel (lesson or chat) is the same: his face, the credits left, voice on or off, and under it the chapter
+function iamCredits(el, left, from) {
+  el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, from - left)} used now</span>`;
+}
+// the voice button is the same in both, and one setting (S.tutorMute) turns IAm's voice off everywhere
+function iamMuteDraw(b) {
+  b.setAttribute("aria-pressed", !!S.tutorMute);
+  b.textContent = S.tutorMute ? "🔇" : "🔊";
+  b.setAttribute("aria-label", S.tutorMute ? "Turn IAm's voice on" : "Turn IAm's voice off");
+}
+function iamChapter(d, title) {
+  const p = d.querySelector(".iamchap");
+  p.hidden = !title;
+  p.textContent = title || "";
+}
 function iamSay(el, text) {
   el.classList.remove("iamthink");
   el.classList.add("iamtalk");

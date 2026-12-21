@@ -1,0 +1,52 @@
+{
+  "sci.states.expanding-when-hot": [
+    {
+      "id": "expand-jiggle",
+      "title": "Jiggle and room",
+      "why": "Heat a block of particles and watch each one jiggle harder and need more room."
+    },
+    {
+      "id": "expand-rail",
+      "title": "Rail and wire in the heat",
+      "why": "Slide from a cold night to a hot afternoon and see why railways leave gaps and wires hang lower."
+    },
+    {
+      "id": "expand-bimetal",
+      "title": "Two metals and a stuck lid",
+      "why": "Warm a strip of two metals and see it bend, then see why hot water frees a stuck lid."
+    }
+  ],
+  "sci.states.evaporation-and-condensation": [
+    {
+      "id": "evap-leave-land",
+      "title": "Water leaves and lands",
+      "why": "Watch particles leave and land on a glass of water, and change the warmth, lid, wind and damp air."
+    }
+  ],
+  "sci.weather.clouds-and-rain": [
+    {
+      "id": "cloud-drops",
+      "title": "Tiny drops, big drops",
+      "why": "Change the size of a drop and the speed of rising air to see why a cloud hangs up and rain falls."
+    },
+    {
+      "id": "growing-raindrop",
+      "title": "The growing raindrop",
+      "why": "Drop one drop through a cloud and watch it sweep up tiny drops and grow."
+    }
+  ],
+  "sci.weather.wind-and-air": [
+    {
+      "id": "sea-breeze",
+      "title": "Sea breeze and land breeze",
+      "why": "Slide through a day at the coast and watch the loop of air turn one way, then the other."
+    }
+  ],
+  "sci.water.rivers": [
+    {
+      "id": "river-journey",
+      "title": "A river's journey",
+      "why": "Follow a river like the Ganga from a mountain stream, over the plains, to its delta in the sea."
+    }
+  ]
+}

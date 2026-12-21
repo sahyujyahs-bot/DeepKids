@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "The direction of gravity is measured everywhere on Earth and is agreed. It differs very slightly from the exact centre because the Earth spins and is not evenly dense.",
    "art": "A round Earth with small people standing all the way round it, each with a dropped key and an arrow pointing to the centre.",
-   "context": "This card fixes what 'falling' means before the lesson uses the word for the Moon."
+   "context": "This card fixes what 'falling' means before the lesson uses the word for the Moon.",
+   "tier": "opt"
   },
   {
    "concept": "A thing thrown sideways falls just as fast as a thing dropped",
@@ -55,7 +56,8 @@
     }
    ],
    "art": "A side view of a table with two coin paths, one straight down and one curving out, with dotted level lines showing that both coins are at the same height at each moment.",
-   "context": "This card gives the one fact that the whole idea of an orbit is built on."
+   "context": "This card gives the one fact that the whole idea of an orbit is built on.",
+   "tier": "req"
   },
   {
    "concept": "Newton's mountain: throw fast enough and the ground curves away as fast as you fall",
@@ -69,7 +71,8 @@
    "perspectives": [],
    "one_view": "Every satellite launched since 1957 has confirmed this reasoning.",
    "art": "A small round Earth with a mountain at the top and five cannonball paths, each longer than the last, the fifth going all the way round.",
-   "context": "This card joins the two-coin fact to the round Earth and reaches the idea of an orbit."
+   "context": "This card joins the two-coin fact to the round Earth and reaches the idea of an orbit.",
+   "tier": "req"
   },
   {
    "concept": "Why a satellite must be above the air, and how near that is",
@@ -83,7 +86,8 @@
    "perspectives": [],
    "one_view": "These are engineering facts on which every space agency works.",
    "art": "A cut-away of the Earth's edge with a thin blue skin of air and the space station just above it, drawn to scale so the gap looks small.",
-   "context": "This card corrects the common picture that satellites are very far away."
+   "context": "This card corrects the common picture that satellites are very far away.",
+   "tier": "req"
   },
   {
    "concept": "Gravity at the space station is nearly nine-tenths as strong as on the ground",
@@ -97,7 +101,8 @@
    "perspectives": [],
    "one_view": "The strength of gravity at each height is measured and agreed.",
    "art": "A tall thin tower from the ground to the height of the space station, with a person on a weighing scale at the bottom reading 600 and a person on a scale at the top reading 530.",
-   "context": "This card removes the idea that astronauts float because gravity is missing."
+   "context": "This card removes the idea that astronauts float because gravity is missing.",
+   "tier": "rec"
   },
   {
    "concept": "Astronauts float because they and their spacecraft are falling together",
@@ -119,7 +124,8 @@
     }
    ],
    "art": "An astronaut, a spoon and a ball of water all floating inside a cabin, with small equal arrows on each and on the cabin wall, all pointing towards the Earth below.",
-   "context": "This card answers the lesson's second question: floating is falling, with nothing to land on."
+   "context": "This card answers the lesson's second question: floating is falling, with nothing to land on.",
+   "tier": "req"
   },
   {
    "concept": "What months of free fall do to a body",
@@ -134,7 +140,8 @@
    "perspectives": [],
    "one_view": "These effects are measured on every long flight. How a body would cope with a journey of years is not yet known.",
    "art": "An astronaut exercising on a machine with elastic straps holding her down, beside a small round blue candle flame in a box.",
-   "context": "This card shows that the body treats weight as something to be used, and changes when weight is not felt."
+   "context": "This card shows that the body treats weight as something to be used, and changes when weight is not felt.",
+   "tier": "rec"
   },
   {
    "concept": "A seed in orbit still sprouts, and shows how plants sense which way is down",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "That plants sense gravity through settling grains is well supported. How the cell passes on the message is still being worked out.",
    "art": "A sprouting cowpea seed floating in a small clear box, with the root curling sideways and the shoot bending towards a lamp.",
-   "context": "This card looks at free fall from the side of a plant, who also lives by the direction of gravity."
+   "context": "This card looks at free fall from the side of a plant, who also lives by the direction of gravity.",
+   "tier": "opt"
   },
   {
    "concept": "The Moon is falling too: about 1.4 millimetres each second",
@@ -162,7 +170,8 @@
    "perspectives": [],
    "one_view": "The Moon's distance and speed are measured to within centimetres, and the size of its fall follows from them.",
    "art": "A long straight dotted line past the Earth, and the Moon's real curved path dipping a tiny marked distance below the line.",
-   "context": "This card gives the Moon's fall as a real number, ready for Newton's test."
+   "context": "This card gives the Moon's fall as a real number, ready for Newton's test.",
+   "tier": "req"
   },
   {
    "concept": "Newton's Moon test: the same gravity that pulls an apple holds the Moon",
@@ -184,7 +193,8 @@
     }
    ],
    "art": "An apple falling from a tree with '4.9 metres' beside it, the Moon far off with '1.4 millimetres' beside it, and '÷ 3,600' written between.",
-   "context": "This card shows the calculation that joined the sky and the ground under one rule."
+   "context": "This card shows the calculation that joined the sky and the ground under one rule.",
+   "tier": "req"
   },
   {
    "concept": "An orbit is an oval, and the Moon's distance changes every month",
@@ -198,7 +208,8 @@
    "perspectives": [],
    "one_view": "That orbits are ellipses is measured for every planet, moon and satellite. Small extra wobbles come from the pulls of other bodies.",
    "art": "An ellipse with the Earth off-centre inside it, the Moon drawn large and fast at the near end and small and slow at the far end.",
-   "context": "This card corrects the picture of an orbit as a circle."
+   "context": "This card corrects the picture of an orbit as a circle.",
+   "tier": "rec"
   },
   {
    "concept": "Nilakantha of Kerala had five planets going round the Sun before Europe did",
@@ -220,7 +231,8 @@
     }
    ],
    "art": "A palm-leaf diagram with the Earth at the centre, the Sun circling it, and five small planets circling the Sun.",
-   "context": "This card credits a Kerala astronomer in the long argument over what goes round what."
+   "context": "This card credits a Kerala astronomer in the long argument over what goes round what.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth and the Moon both go round a shared balance point",
@@ -234,7 +246,8 @@
    "perspectives": [],
    "one_view": "The balance point and the Earth's monthly wobble are measured facts.",
    "art": "The Earth and the Moon joined by a line with a cross marked inside the Earth near its edge, and a small circle showing the Earth's own wobble round the cross.",
-   "context": "This card looks again at 'the Moon goes round the Earth' and gives the fuller statement."
+   "context": "This card looks again at 'the Moon goes round the Earth' and gives the fuller statement.",
+   "tier": "rec"
   },
   {
    "concept": "The Moon is slowly moving away, and the Earth's day is growing longer",
@@ -248,7 +261,8 @@
    "perspectives": [],
    "one_view": "The laser measurements and the coral counts agree on the direction of the change. The exact rate in the far past is still studied.",
    "art": "A laser beam from an observatory on the Earth to a small mirror on the Moon, with a ruler in the corner marked 3.8 cm.",
-   "context": "This card shows that an orbit can change slowly, and that falling does not always bring a thing closer."
+   "context": "This card shows that an orbit can change slowly, and that falling does not always bring a thing closer.",
+   "tier": "opt"
   },
   {
    "concept": "A bigger orbit takes longer, by a fixed pattern",
@@ -262,7 +276,8 @@
    "perspectives": [],
    "one_view": "Kepler's pattern is confirmed by every satellite, and Newton's rule explains it.",
    "art": "The Earth with three orbits drawn to show increasing size, labelled 93 minutes, 24 hours and 27 days.",
-   "context": "This card gives the rule that links the size of an orbit to the time it takes."
+   "context": "This card gives the rule that links the size of an orbit to the time it takes.",
+   "tier": "req"
   },
   {
    "concept": "An orbit needs no engine, but a low one slowly decays",
@@ -276,7 +291,8 @@
    "perspectives": [],
    "one_view": "The decay of low orbits is tracked daily by space agencies.",
    "art": "The space station on a slightly spiralling path that sinks, with a small cargo craft docked and firing to lift it.",
-   "context": "This card answers why satellites do not need fuel to stay up, and why some come down anyway."
+   "context": "This card answers why satellites do not need fuel to stay up, and why some come down anyway.",
+   "tier": "opt"
   },
   {
    "concept": "Where two pulls balance: Aditya-L1 and the Lagrange points",
@@ -290,7 +306,8 @@
    "perspectives": [],
    "one_view": "Lagrange points follow from Newton's rule and are used by many spacecraft.",
    "art": "The Sun, the Earth and a small spacecraft on the line between them, with the Moon's orbit drawn small around the Earth for scale.",
-   "context": "This card shows an orbit that depends on two pulls at once, and an Indian mission that uses it."
+   "context": "This card shows an orbit that depends on two pulls at once, and an Indian mission that uses it.",
+   "tier": "opt"
   },
   {
    "concept": "Three bodies pulling on each other: a problem with no general formula",
@@ -312,7 +329,8 @@
     }
    ],
    "art": "Three stars with tangled, looping paths around one another, beside a tidy single ellipse for two bodies.",
-   "context": "This card shows where the clear rule for orbits stops giving clear answers."
+   "context": "This card shows where the clear rule for orbits stops giving clear answers.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein's picture: an orbit is the straightest path through bent space and time",
@@ -338,7 +356,8 @@
     }
    ],
    "art": "A curved grid around the Earth with the Moon rolling along one of the curved grid lines.",
-   "context": "This card gives the second great picture of an orbit and says plainly that the nature of gravity is open."
+   "context": "This card gives the second great picture of an orbit and says plainly that the nature of gravity is open.",
+   "tier": "opt"
   },
   {
    "concept": "Where did the Moon come from? The giant impact and its problems",
@@ -364,7 +383,8 @@
     }
    ],
    "art": "A glowing young Earth struck by a smaller body, with a spray of molten rock curving into orbit.",
-   "context": "This card shows that even the origin of the nearest orbiting body is not settled."
+   "context": "This card shows that even the origin of the nearest orbiting body is not settled.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings keep time by the Moon's orbit",
@@ -378,7 +398,8 @@
    "perspectives": [],
    "one_view": "That these beings follow the Moon is well recorded. How a coral senses the night of the month is still being studied.",
    "art": "A coral reef at night under a nearly full Moon, with clouds of tiny pink egg bundles rising through the water.",
-   "context": "This card shows the Moon's orbit as a clock that much of life reads."
+   "context": "This card shows the Moon's orbit as a clock that much of life reads.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -690,7 +711,7 @@
    "term": "Plumb line",
    "meaning": "A weight on a string. The string hangs along the direction of gravity, which is the direction called down.",
    "example": "A mason holds a plumb line against a wall to check that the wall is upright.",
-   "art": "A mason holding a weight on a thread beside a wall."
+   "art": "A brick wall with a weight on a thread hanging straight beside it, the thread running parallel to the wall's upright edge. A small arrow pointing down is labelled 'down'. Label: 'plumb line'."
   },
   {
    "term": "Sideways speed",
@@ -732,19 +753,19 @@
    "term": "Weightless",
    "meaning": "Feeling no weight, because nothing pushes on you. The word is used for free fall, but gravity still pulls on you.",
    "example": "Astronauts on the space station feel weightless, though the Earth's pull on them is nearly as strong as on the ground.",
-   "art": "An astronaut floating beside a spoon in mid-air."
+   "art": "PERSON: An astronaut floating in the middle of a station cabin with a spoon floating in mid-air beside them and no floor line. Small arrows around. Label: 'weightless'. Simple figure."
   },
   {
    "term": "Astronaut",
    "meaning": "A person who travels to space.",
    "example": "Rakesh Sharma went up in 1984. Sunita Williams spent about nine months on the station from June 2024.",
-   "art": "An astronaut in a suit beside a station window."
+   "art": "PERSON: An astronaut in a white suit and helmet beside a space station window, with the curve of the blue Earth visible outside. Simple figure."
   },
   {
    "term": "Inner ear",
    "meaning": "The small organ deep inside your head that helps you balance. Tiny grains in it press on hair-like sensors and tell your brain which way is down.",
    "example": "In free fall the grains press on nothing, and many astronauts feel sick for a few days.",
-   "art": "A cutaway of an ear showing a coil and tiny grains."
+   "art": "A cut-away of the inner ear: a snail-shaped coil beside three loops, and tiny grains resting on a patch of hair-like sensors with a magnified circle. Label: 'grains'."
   },
   {
    "term": "Ellipse",
@@ -774,7 +795,7 @@
    "term": "Fossil",
    "meaning": "The remains or marks of a living being from long ago, kept in rock.",
    "example": "Fossil corals about 40 crore years old show daily growth lines that can be counted.",
-   "art": "A stone with ridged lines of a fossil coral."
+   "art": "A flat stone with a fossil coral set in it showing fine ridged growth lines, and a magnified circle where the lines are being counted with small tick marks. Label: 'fossil coral'."
   },
   {
    "term": "Eclipse",
@@ -828,31 +849,31 @@
    "term": "Spawning",
    "meaning": "Releasing eggs and sperm into the water, so that new beings can begin.",
    "example": "On the reef, many kinds of coral spawn together on a few nights after the full Moon.",
-   "art": "Small pink dots rising from a reef at night."
+   "art": "A coral reef at night under dark water, with a stream of small pink dots rising from the coral heads, and a pale full moon above the water surface. Label: 'spawning'."
   },
   {
    "term": "Atom",
    "meaning": "A tiny building block of all matter. Everything you can touch is made of atoms.",
    "example": "Samples of Moon rock are made of atoms, and some of them are oxygen atoms.",
-   "art": "A tiny ball with a cloud around it."
+   "art": "A grey chunk of Moon rock with a zoom line to one atom drawn as a small ball with a hazy cloud around it, labelled 'O'. Label for the picture: 'atom'."
   },
   {
    "term": "Particle",
    "meaning": "A very tiny piece of matter or energy, much smaller than a grain of sand.",
    "example": "Quantum physicists describe an electron as a particle, or as a ripple.",
-   "art": "A cloud of dots of different sizes."
+   "art": "A single grain of sand drawn large on the left, and on the right a cloud of dots of very different tiny sizes, all far smaller than the grain. An arrow between them is labelled 'much smaller'."
   },
   {
    "term": "Quantum",
    "meaning": "The word for the rules that govern the very small, such as atoms and particles.",
    "example": "Physicists are looking for a quantum theory of gravity. Nobody has found it yet.",
-   "art": "A glowing speck with ripples around it."
+   "art": "A glowing speck at the centre with rings of ripples spreading around it, and a magnified circle drawn on an atom beside it. Label: 'quantum: the very small'."
   },
   {
    "term": "Electron",
    "meaning": "A very tiny particle with a negative electric charge. Every atom has electrons.",
    "example": "Moving electrons carry the current in a wire.",
-   "art": "A small dot with a minus sign beside an atom."
+   "art": "A small dot with a minus sign in a circle beside an atom drawn as a ball with a few more such dots around it. Label: 'electron'."
   },
   {
    "term": "Model",
@@ -864,7 +885,7 @@
    "term": "Meteor",
    "meaning": "A streak of light made when a small rock rushes into the air and burns.",
    "example": "A shooting star is a meteor.",
-   "art": "A bright streak across a dark sky."
+   "art": "A bright streak with a fiery tail across a dark night sky above a palm tree silhouette, with a few stars, a tiny rock at the head of the streak. Label: 'meteor'."
   },
   {
    "term": "Comet",
@@ -876,7 +897,7 @@
    "term": "Friction",
    "meaning": "The rubbing grip between two things that touch, which slows things.",
    "example": "A car needs its engine because friction and air keep slowing it.",
-   "art": "A car tyre pressing on a road."
+   "art": "A car tyre pressing on a road with a magnified circle showing rough rubber and rough road gripping each other. A small arrow marked 'friction' on the tyre and an arrow of air against the car front."
   },
   {
    "term": "Seed",
@@ -1021,7 +1042,8 @@
      "parent": "A phone video, stepped frame by frame, can check more closely. Air is the reason a feather would behave differently.",
      "think": "If sideways speed does not change the time of the fall, what does it change? What would you use to check more exactly?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Coins, One Thud: does a coin thrown sideways fall faster or slower?\": two coins of the same kind, ruler about 30 centimetres long, table with a straight edge, hard floor such as tiles, tape measure or a second ruler, small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1134,7 +1156,8 @@
      "parent": "The pull of gravity on the bag did not change. What changed is that nothing now holds it up, so the band did not stretch. A real scale in free fall reads zero for the same reason.",
      "think": "The bag's weight is the same all the time. So what changed in the fall?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Falling Scale: does a hanging weight still stretch a rubber band while everything falls?\": rubber band or a loop of thin elastic, small cloth bag or a sock with 8 coins, ruler, pillow or a folded blanket, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1222,7 +1245,8 @@
      "adult": false,
      "think": "If 'down' changes from place to place, what stays the same for everyone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Down Is the Centre: pins in an orange\": orange or a round potato, 8 toothpicks or short matchsticks, marker pen, small paper flags. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1306,7 +1330,8 @@
      "adult": false,
      "think": "Newton's numbers were rough at first, because the size of the Earth was not well known. What would you do if your first test only roughly fitted?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Newton's Moon Sum: how thick is the Moon's fall?\": calculator or paper and pencil, 10 one-rupee coins, ruler marked in millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1401,7 +1426,8 @@
      ],
      "think": "Where on your ellipse would a thing in orbit move fastest, near a pin or far from it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw an Ellipse: two pins and a loop of thread\": piece of thick cardboard, 2 drawing pins, loop of thread about 20 centimetres around, pencil and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1552,7 +1578,8 @@
      "parent": "In orbit, roots follow moisture and light. Plants sense gravity with small heavy grains of starch in the root tip cells. How the cell turns this into growth is still being studied.",
      "think": "If a seed grew in the space station where nothing settles, what would the roots follow? What would you test?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which way is down? Sprouting roots decide\": 2 tablespoons of moong or chana, 2 clear plastic cups, paper towel or tissue, plate or lid, marker pen, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1650,7 +1677,8 @@
     "Tape a strip of paper along the floor and mark it in 10 centimetre steps, so you can see each landing at once.",
     "Make two launchers at different heights and compare how the landing distance changes."
    ],
-   "your_turn": "Invent a way to make the flick more steady, or a way to hit a target that is farther away. There is more than one good answer."
+   "your_turn": "Invent a way to make the flick more steady, or a way to hit a target that is farther away. There is more than one good answer.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hit the Bowl: land a coin in a target with the ruler launcher\": ruler, coin, table with a straight edge, ring of tape or a steel bowl, tape measure. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

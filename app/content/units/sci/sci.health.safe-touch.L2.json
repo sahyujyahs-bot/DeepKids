@@ -42,8 +42,12 @@
      "explanation": "They find not one sense of touch but many kinds of sensors, each for a different thing: pressure, stretch, heat, cold and pain. The body has thousands of kinds of sensors in all, and touch is a group of them."
     }
    ],
-   "art": "A zoomed-in drawing of a fingertip crowded with small dots for sensors, beside a patch of skin from the back with the dots far apart.",
-   "context": "This card explains how skin feels touch, and why a fingertip feels more than the back does."
+   "art": "Two side-by-side patches of skin: left, a fingertip crowded with many small dots for sensors, right, a patch of skin from the back with the dots far apart. Labels: fingertip, back. Bright and simple.",
+   "context": "This card explains how skin feels touch, and why a fingertip feels more than the back does.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Your brain can tell your own touch from someone else's touch",
@@ -62,7 +66,8 @@
    ],
    "art": "A child trying to tickle their own ribs with a bored face, beside the same child laughing as a feather held by another hand comes near.",
    "context": "This card shows that the body itself tells apart its own touch and another person's touch.",
-   "one_view": "Other teams have repeated this kind of test and found the same weaker feeling for self-touch. How the brain does it is still being studied, and no rival explanation is known."
+   "one_view": "Other teams have repeated this kind of test and found the same weaker feeling for self-touch. How the brain does it is still being studied, and no rival explanation is known.",
+   "tier": "opt"
   },
   {
    "concept": "My body belongs to me, every part of it",
@@ -85,7 +90,8 @@
     }
    ],
    "art": "A child greeting four different visitors in four ways: a wave, a namaste, a high five and a hug.",
-   "context": "This card says that the child's body is their own, and that there are many ways to greet without touching."
+   "context": "This card says that the child's body is their own, and that there are many ways to greet without touching.",
+   "tier": "req"
   },
   {
    "concept": "Safe touch keeps you cared for, and nobody needs to hide it",
@@ -100,7 +106,11 @@
    "perspectives": [],
    "one_view": "Doctors, teachers and child-safety workers agree on what makes a touch safe. The three signs are care, comfort and no secrecy.",
    "art": "Three small scenes: a grown-up and child holding hands at a zebra crossing, two friends hugging, and a nurse with a child whose trusted grown-up sits beside them.",
-   "context": "This card says what safe touch is, with examples from an ordinary day."
+   "context": "This card says what safe touch is, with examples from an ordinary day.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Unsafe touch hurts, or touches private parts, or has to be kept secret",
@@ -115,7 +125,8 @@
    "perspectives": [],
    "one_view": "The law in India and people who protect children everywhere agree on this rule, so there is one view here.",
    "art": "A simple outline of a child in a vest and shorts, with the covered areas shaded gently, and a raised hand beside it that means 'stop'.",
-   "context": "This card says plainly what unsafe touch is, and that it is never the child's fault."
+   "context": "This card says plainly what unsafe touch is, and that it is never the child's fault.",
+   "tier": "req"
   },
   {
    "concept": "Some touches are confusing, and an odd feeling is reason enough to tell",
@@ -138,7 +149,8 @@
     }
    ],
    "art": "A child with a puzzled face and a small swirl over the tummy, walking toward a listening grown-up.",
-   "context": "This card names the touches that are hard to sort, and says the child does not have to sort them alone."
+   "context": "This card names the touches that are hard to sort, and says the child does not have to sort them alone.",
+   "tier": "rec"
   },
   {
    "concept": "Your body has an alarm, and freezing is one of the things it does",
@@ -158,7 +170,8 @@
    ],
    "art": "A child standing stiff with a fast-beating heart drawn on the chest, and beside the child a small spotted fawn lying still in grass.",
    "context": "This card explains the body's alarm and why a child who froze is never to blame.",
-   "one_view": "That bodies react to danger by speeding up, running or freezing is well measured. Scientists still study which reaction a body picks and why."
+   "one_view": "That bodies react to danger by speeding up, running or freezing is well measured. Scientists still study which reaction a body picks and why.",
+   "tier": "rec"
   },
   {
    "concept": "No, Go, Tell: three things you can do",
@@ -173,7 +186,8 @@
    "perspectives": [],
    "one_view": "This three-step rule is taught in much the same words by child-safety programmes in India and many other countries.",
    "art": "Three panels: a child with a hand held out saying 'No', the child walking toward a group of people, and the child speaking to a grown-up who is kneeling to listen.",
-   "context": "This card gives the three actions a child can take when a touch feels wrong."
+   "context": "This card gives the three actions a child can take when a touch feels wrong.",
+   "tier": "req"
   },
   {
    "concept": "Tell more than one trusted grown-up, until someone helps",
@@ -188,7 +202,8 @@
    "perspectives": [],
    "one_view": "People who protect children agree on three things. A child should have several trusted adults. They need not be family. And the child should tell again if the first one does not act.",
    "art": "A child's open hand with a different grown-up's face above each finger, and a footpath leading from one face to the next.",
-   "context": "This card helps a child choose trusted grown-ups and says to keep telling until one helps."
+   "context": "This card helps a child choose trusted grown-ups and says to keep telling until one helps.",
+   "tier": "rec"
   },
   {
    "concept": "A secret about touch is always told",
@@ -203,7 +218,8 @@
    "perspectives": [],
    "one_view": "No one who works for children's safety argues that a child should keep a secret about touch.",
    "art": "A wrapped gift with a ribbon labelled 'surprise', and beside it a closed box labelled 'secret' being carried by a child to a grown-up.",
-   "context": "This card tells surprises from secrets, and says that secrets about touch are always told."
+   "context": "This card tells surprises from secrets, and says that secrets about touch are always told.",
+   "tier": "req"
   },
   {
    "concept": "The rule is about what a person does, and not about who the person is",
@@ -218,7 +234,8 @@
    "perspectives": [],
    "one_view": "Studies in many countries agree that a child is more often harmed by someone known than by a stranger. That is why the rule is about actions.",
    "art": "A row of very different-looking people, all smiling, and above them a sign that reads 'Look at what a person does'.",
-   "context": "This card says the body rules hold for everyone, including people the child knows and likes."
+   "context": "This card says the body rules hold for everyone, including people the child knows and likes.",
+   "tier": "opt"
   },
   {
    "concept": "I do not go with anyone I do not know, unless a trusted grown-up is with me",
@@ -241,7 +258,8 @@
     }
    ],
    "art": "A child at a school gate turning back toward the school building while a person beside a parked car beckons.",
-   "context": "This card gives the rule about people the child does not know, and what to do if lost."
+   "context": "This card gives the rule about people the child does not know, and what to do if lost.",
+   "tier": "rec"
   },
   {
    "concept": "The same rules hold for me: I ask before I touch, and I stop when asked",
@@ -264,7 +282,11 @@
     }
    ],
    "art": "A child holding out a hand to a dog sniffing the child's fingers, with a cat with flat ears walking away, and a touch-me-not plant with folded leaves.",
-   "context": "This card turns the rule round: the child also asks before touching people and other animals."
+   "context": "This card turns the rule round: the child also asks before touching people and other animals.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "112 and 1098 are numbers that bring help",
@@ -279,7 +301,8 @@
    "perspectives": [],
    "one_view": "These numbers are set by the Government of India, so there is one answer here.",
    "art": "A card pinned beside a door that reads '112' in large numbers and '1098' below it, with a phone next to it.",
-   "context": "This card teaches the two helpline numbers and what to say when calling."
+   "context": "This card teaches the two helpline numbers and what to say when calling.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -542,13 +565,13 @@
    "term": "Sensor",
    "meaning": "A sensor is a tiny part of the body that notices something and sends a signal about it. Your skin has thousands.",
    "example": "Some sensors in your skin notice a light press. Others notice heat or cold.",
-   "art": "A close-up of skin with small round sensors."
+   "art": "A big close-up cut-through of skin with a layer of small round sensors under the surface, each with a thin thread leading downward. A fingertip sits above. Labels: skin, sensors. Bright and simple."
   },
   {
    "term": "Nerve",
    "meaning": "A nerve is a thin thread in the body that carries signals between the skin and the brain.",
    "example": "When you touch a hot cup, a nerve carries the signal to your brain very fast.",
-   "art": "A thin line from a fingertip to a brain."
+   "art": "A thin bold line (a nerve) running from a fingertip pressing a feather, up the arm to a simple drawn brain, with small arrows along it showing a signal travelling upward. Labels: fingertip, nerve, brain."
   },
   {
    "term": "Signal",
@@ -566,7 +589,7 @@
    "term": "Tickle",
    "meaning": "To tickle is to touch lightly so that the skin feels itchy and a person may laugh. Laughing is something the body does by itself.",
    "example": "A feather stroked on the sole of your foot can tickle.",
-   "art": "A feather near a bare foot."
+   "art": "A soft white feather held just above a bare foot, with the feather touching the sole lightly and small wavy lines around the foot showing the tickly feeling. Plain background, bright and simple."
   },
   {
    "term": "My body",
@@ -656,7 +679,7 @@
    "term": "Consent",
    "meaning": "Consent means a person says yes to a touch, freely. If they say no, or do not answer, the answer is no.",
    "example": "'May I hug you?' 'Not today.' 'Okay.'",
-   "art": "Two friends asking and answering with a smile."
+   "art": "PERSON: Two friends facing each other, one holding out open hands asking with a smiling face, the other answering with a nod and a smile. Simple scene, a small speech bubble marked yes. Plain background."
   },
   {
    "term": "Ask first",
@@ -668,7 +691,7 @@
    "term": "Molecule",
    "meaning": "A molecule is a tiny group of atoms joined together. It is far too small to see.",
    "example": "A smell is made of molecules that float from a flower to your nose.",
-   "art": "A few small balls joined together by short sticks."
+   "art": "Three small coloured balls joined together by short sticks to make one tiny group, with a magnifying circle around it and a label molecule. A single grain of sand drawn beside it much bigger for scale."
   },
   {
    "term": "Pressure",
@@ -959,7 +982,8 @@
       "why": "Two close touches on the back land on the same sensor, because the back has far fewer sensors than a fingertip."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: two pencils with the rubber ends facing up and laid parallel 1 cm apart, a ruler beside them, a sheet of paper with a results table of two columns (one, two), and a third pencil on top of the paper."
   },
   {
    "id": "e2",
@@ -1058,7 +1082,8 @@
       "why": "Your brain sent the order to your own hand, so it expects the touch and makes it feel smaller. A touch from someone else arrives as news."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: one soft feather lying beside a sheet of paper with a table of two columns, My touch and Your touch, with ratings 1 to 5 in boxes, and a pencil. Plain table, bright and simple."
   }
  ],
  "activities": [
@@ -1135,7 +1160,8 @@
       "why": "Your body belongs to you, so you may say no. A wave, a namaste or a smile is a polite greeting too. That is not rude."
      }
     }
-   ]
+   ],
+   "art": "PERSON: Three small pictures in a row showing ways to say hello without a hug: a wave, a namaste with hands joined, and a high five, each with a small smiling child with no detailed face. Notebook style."
   },
   {
    "id": "a2",
@@ -1205,7 +1231,8 @@
      "kid": "Touch each finger. If a grown-up cannot help, go to the next one.",
      "think": "Who would you tell first, and who next?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Trusted Hand: the grown-ups I can tell, and what to do if one is busy\": sheet of paper, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1285,7 +1312,8 @@
       "why": "Each move is something you can do. On the day you may manage only one, and that is fine."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Practise No, Go, Tell with a rolling paper ball\": paper ball, room with other people in it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1360,7 +1388,8 @@
       "why": "You give your name, your place and what is wrong. Then you stay on the phone, and the people whose job is to help know where to come."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: a small blank card with two big numbers written on it, 112 and 1098, and lines for street name and a well-known place, a pen beside it, and a small drawing of a phone. Bright and simple."
   },
   {
    "id": "a5",
@@ -1440,7 +1469,8 @@
       "why": "A police officer, a shop-counter worker or a grown-up with children can help a lost child. A child does not go with a person who offers a ride or asks for a secret."
      }
     }
-   ]
+   ],
+   "art": "A crayon drawing on a sheet of paper of a busy market with stalls of fruit and vegetables, a bus stop and a shop with a sign, and circles marking a shop counter and a police booth to ask. Crayons beside the sheet."
   }
  ],
  "projects": [
@@ -1529,7 +1559,8 @@
      },
      "wait": "Do this the day after"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Body Safety Poster: three days\": big sheet of paper or chart paper, crayons or colour pencils, your trusted hand picture and your help card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1611,7 +1642,8 @@
      "kid": "Which signal would you use?",
      "think": "If you could not say it at the time, how could you tell later?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a sheet of paper with a drawn hand signal sketch beside a coloured card that says STOP, crayons laid in a row, a pencil and a small drawing of a hand held up with a palm. Notebook style."
   }
  ],
  "quiz": [
@@ -1625,7 +1657,8 @@
    ],
    "a": 1,
    "why": "Touch sensors are not spread evenly. The fingertip has many close together, and the back has far fewer, so two close touches land on one sensor.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 1
   },
   {
    "t": "mcq",
@@ -1661,7 +1694,8 @@
    ],
    "a": 1,
    "why": "A safe touch keeps you cared for and is never a secret. An injection hurts for a moment, but it is still safe touch.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1781,7 +1815,8 @@
    ],
    "a": 2,
    "why": "Every body belongs to its owner. So you ask before you touch, and you stop at once if the answer is no.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 13
   }
  ],
  "worksheets": [

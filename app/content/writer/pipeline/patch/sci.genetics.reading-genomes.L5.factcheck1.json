@@ -1,0 +1,50 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "During the Nipah outbreak in Kozhikode, Kerala, in 2018, scientists at the Manipal Centre for Virus Research and the National Institute of Virology read the virus's genome. The virus was later found in fruit bats of the area."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "At Rakhigarhi in Haryana, a city of the Harappan age, scientists tried about sixty skeletons. Only one, a woman who died about 4,500 years ago, gave enough DNA to read."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In 2009 Kumarasamy Thangaraj and Lalji Singh in Hyderabad, with David Reich's group, compared the genomes of people from 25 communities across India. Nearly every community turned out to be a mixture of at least two older populations, in differing shares. No community was unmixed, whatever its language, region or standing. Later work, using old DNA from Central Asia and Iran, proposed three main roots. The first is people who had lived in South Asia for tens of thousands of years. The second is people related to early farmers of Iran. The third is herders from the grasslands north of the Black and Caspian Seas, arriving after about 2000 BCE. The one Rakhigarhi woman carried little or none of the third."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.who",
+   "value": "Most geneticists who have studied this, among them David Reich and Vagheesh Narasimhan"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "He holds that the Rakhigarhi result fits a Harappan culture that grew up in the region itself. He calls the later arrival of Steppe people a movement that was not large. Some co-authors of the same papers do not share all of his conclusions, most of all about language."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "About half of the human genome is made of repeats. If a read comes from inside a long repeat, it fits in hundreds of places equally well. The assembly program cannot tell where it belongs. In 2003 the Human Genome Project was declared complete. In truth about eight letters in every hundred were missing, mostly in the repeat-filled middles and ends of chromosomes. The gaps stayed for nineteen years. In the 2010s new machines appeared that read tens of thousands of letters in one read, long enough to stretch across a repeat. In 2022 a group of about a hundred scientists led by Karen Miga and Adam Phillippy published the first human genome with no gaps, apart from the Y chromosome. It added about 20 crore letters."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "India's IndiGen project read the genomes of 1,029 people by 2020, and the GenomeIndia project read about 10,000 people from more than 80 communities. Both found differences at crores of places that were in no earlier collection."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The Class 4 lesson asks who should be allowed to keep your DNA. Whole genomes sharpen the question. Your genome is closely shared with your biological relatives. So when one person puts their genome in a public collection, they reveal part of the genomes of relatives who were never asked. In 2018 the police in California found a man wanted for old crimes through a distant cousin's entry on a family-history website. A study that year estimated that a large share of Americans of European descent could already be traced through some relative in such collections. Family means the people who care for you. A genome shows only biological links, and sometimes shows ones that people did not know of or did not wish to share."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Before the human genome was read, most biologists expected it to hold about one lakh genes. The reasoning was simple. A tiny worm with fewer than a thousand cells was found in 1998 to have about 19,000 genes. A person, with a large brain and lakhs of crores of cells, would surely need several times as many. In 2000, at a meeting at Cold Spring Harbor in the United States, the scientist Ewan Birney opened a sweepstake. Hundreds of researchers bet on the number. Guesses ran from about 20,000 to well over 100,000. The first drafts in 2001 pointed to between 30,000 and 40,000. As the gaps were filled and false genes were struck off, the count fell. By 2004 it stood at 20,000 to 25,000, and today it is about 20,000. The prize went to Lee Rowen, a genome scientist in Seattle, whose guess of 25,947 was the closest. Even she was too high. People have about as many protein genes as the worm. The difference lies in how genes are switched and how their messages are cut and joined."
+  }
+ ]
+}

@@ -149,7 +149,8 @@
    ],
    "perspectives": [],
    "art": "A tiny Earth next to a curved edge of the Sun that fills most of the page, to show the size.",
-   "context": "This card says what the Sun is, how big it is, and what it is made of."
+   "context": "This card says what the Sun is, how big it is, and what it is made of.",
+   "tier": "req"
   },
   {
    "concept": "How the Sun makes its light",
@@ -162,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "Four small hydrogen dots squeezing together into one helium dot in the Sun's core, with a burst of light spreading outwards.",
-   "context": "This card answers a common question: is the Sun burning? Here is what really makes its light."
+   "context": "This card answers a common question: is the Sun burning? Here is what really makes its light.",
+   "tier": "req"
   },
   {
    "concept": "How long sunlight takes to reach us",
@@ -183,7 +185,8 @@
     }
    ],
    "art": "A wiggly zigzag line inside the Sun from the core to the surface, then one straight arrow across space to a small Earth, labelled 8 minutes.",
-   "context": "This card is about the journey of sunlight. Part of it is measured exactly, and part can only be worked out."
+   "context": "This card is about the journey of sunlight. Part of it is measured exactly, and part can only be worked out.",
+   "tier": "opt"
   },
   {
    "concept": "Sunlight turns into heat where it is absorbed",
@@ -197,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "Sunlight falling on a black road and a white wall side by side: the arrows go into the road with heat lines rising, and bounce off the wall.",
-   "context": "This card answers the puzzle from the start of the unit: where does the warmth of sunlight come from?"
+   "context": "This card answers the puzzle from the start of the unit: where does the warmth of sunlight come from?",
+   "tier": "req"
   },
   {
    "concept": "A lens gathers sunlight into a dot",
@@ -210,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A magnifying glass above black paper, with lines of sunlight bending through it and meeting in a tiny bright dot, and a thin thread of smoke.",
-   "context": "This card explains what happened in the Sun Dot experiment, when a magnifying glass made paper smoke."
+   "context": "This card explains what happened in the Sun Dot experiment, when a magnifying glass made paper smoke.",
+   "tier": "rec"
   },
   {
    "concept": "Why we never look straight at the Sun",
@@ -223,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away eye with the Sun's light entering and meeting in one tiny dot on the retina at the back, next to a magnifying glass making a dot on paper.",
-   "context": "This card explains the rule that matters most in this lesson: never look straight at the Sun, and why."
+   "context": "This card explains the rule that matters most in this lesson: never look straight at the Sun, and why.",
+   "tier": "rec"
   },
   {
    "concept": "The light we cannot see: infrared and ultraviolet",
@@ -236,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow of light from a prism on a table, with thermometers in each colour and one past the red end reading the highest.",
-   "context": "This card is about the parts of sunlight that our eyes cannot see, and what they do."
+   "context": "This card is about the parts of sunlight that our eyes cannot see, and what they do.",
+   "tier": "opt"
   },
   {
    "concept": "Living things use sunlight",
@@ -249,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "A garden lizard flat on a sunlit compound wall, and below it a row of paddy plants with sunlight arrows landing on their leaves.",
-   "context": "This card is about how plants and animals use the Sun's light and warmth."
+   "context": "This card is about how plants and animals use the Sun's light and warmth.",
+   "tier": "rec"
   },
   {
    "concept": "What colour is the Sun?",
@@ -262,7 +270,8 @@
    ],
    "perspectives": [],
    "art": "Three suns in a row: white in a black sky from space, pale yellow at noon in a blue sky, and orange at sunset over the sea.",
-   "context": "This card answers a question children often ask: is the Sun really yellow?"
+   "context": "This card answers a question children often ask: is the Sun really yellow?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -403,7 +412,7 @@
   ],
   "art": [
    "A sunny terrace in Chennai with rows of white rice vadams drying on a white cloth held down by bricks, a grandmother and a girl working, a boy lying on his back looking up.",
-   "A round reading magnifier lying tilted on a brick at the edge of the cloth, with a thin thread of smoke rising from a tiny bright spot.",
+   "A round glass magnifier lying tilted on a small brick at the edge of a white cloth. A thin grey thread of smoke rises from a mustard-seed-sized brown spot with a black rim on the cloth, where the glass focuses a bright point of light. A steel tumbler stands beside it.",
    "A grandmother holding the magnifier over a strip of newspaper on a steel plate, the girl watching from the side as a black letter smokes.",
    "The girl standing in front of her little brother, who wears big sunglasses and has binoculars round his neck.",
    "A dark staircase with a round white spot of sunlight on the far wall, and the boy staring at it while his sister holds a paper-covered mirror in the sunshine outside."
@@ -439,7 +448,11 @@
       },
       {
        "f": "Eclipse glasses marked ISO 12312-2, with no scratches",
-       "b": "SAFE. They are made for looking at the Sun."
+       "b": "SAFE. They are made for looking at the Sun.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking at the round bright spots of light on the ground under a tree",
@@ -455,19 +468,35 @@
       },
       {
        "f": "Welder's glass, shade number 14",
-       "b": "SAFE. It is dark enough to block almost all of the Sun's light."
+       "b": "SAFE. It is dark enough to block almost all of the Sun's light.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ordinary sunglasses",
-       "b": "NOT SAFE. They still let through far too much light."
+       "b": "NOT SAFE. They still let through far too much light.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Two or three pairs of sunglasses worn together",
-       "b": "NOT SAFE. Even many pairs let through far too much light."
+       "b": "NOT SAFE. Even many pairs let through far too much light.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking through binoculars at the Sun",
-       "b": "NOT SAFE. Binoculars gather even more light into the eye."
+       "b": "NOT SAFE. Binoculars gather even more light into the eye.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking through a telescope with no special Sun filter",
@@ -479,7 +508,11 @@
       },
       {
        "f": "Looking through an old X-ray film",
-       "b": "NOT SAFE. It lets through far too much light, and some harmful light we cannot see."
+       "b": "NOT SAFE. It lets through far too much light, and some harmful light we cannot see.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking through a piece of glass blackened with candle smoke",
@@ -495,7 +528,11 @@
       },
       {
        "f": "Eclipse glasses with a scratch or a hole",
-       "b": "NOT SAFE. Sunlight comes straight through the scratch or hole."
+       "b": "NOT SAFE. Sunlight comes straight through the scratch or hole.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking at the Sun when it is half covered in an eclipse",
@@ -503,11 +540,19 @@
       },
       {
        "f": "Looking at the Sun through a camera's eyepiece",
-       "b": "NOT SAFE. The camera's lens gathers the Sun's light into your eye."
+       "b": "NOT SAFE. The camera's lens gathers the Sun's light into your eye.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking at the Sun through a CD",
-       "b": "NOT SAFE. A CD lets through far too much light."
+       "b": "NOT SAFE. A CD lets through far too much light.",
+       "img": {
+        "src": "media/cards/the-sun-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -999,7 +1044,8 @@
      "art": "The tiny dot on a sheet of white paper beside a sheet of black paper with three small burnt holes.",
      "caption": "4. Try the same dot on white paper. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun Dot: when does sunlight make paper smoke?\": magnifying glass at least 5 cm across. Reading glasses, sheet of black chart paper, sheet of plain white paper, steel plate or a steel thali, tumbler of water, clock with a seconds hand, sunny balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1148,7 +1194,8 @@
      "art": "A child touching the dry edge of each paper with the back of a finger.",
      "caption": "3. Feel the edge of each paper. Which is warmer?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice on Black, Ice on White: which paper takes in more sunlight?\": two ice cubes from the same tray, sheet of black chart paper, sheet of white paper the same size, two steel plates that are the same, sunny balcony, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1227,7 +1274,8 @@
      "art": "The girl's palm flat on the floor, half in a sunny patch and half in shade.",
      "caption": "2. Feel the floor in the sun and in the shade."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun Patch, Shade Patch: what does your skin notice?\": patch of sunlight on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1328,7 +1376,8 @@
      "art": "A child measuring the round spot on the wall with a ruler, and a tape measure running back to the mirror.",
      "caption": "3. Measure the spot and the distance."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Sun: a safe picture of the Sun on your wall\": small mirror, piece of paper and tape, scissors, window or balcony door with direct sun, measuring tape and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1415,7 +1464,8 @@
      "art": "A money plant in a pot on a windowsill, leaning towards the light.",
      "caption": "3. Find a plant that uses the light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Has the Sun Changed? A home hunt\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1506,7 +1556,8 @@
      "art": "The child kneeling by the plant, pretending to be sunlight landing on a leaf.",
      "caption": "3. Land, and show what happens."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sunbeam's Long Trip: act it out\": cushions or pillows, potted plant, dark cloth, white sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1616,7 +1667,8 @@
      "art": "The paper on day 6 with the objects lifted off: bright pink shapes of a key, a coin and a leaf on faded paper.",
      "caption": "3. Day 6: lift everything off and see the shapes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun Print: a picture made only by sunlight\": sheet of coloured paper that fades easily, 3 or 4 flat objects with clear shapes: a key, piece of clear glass from an old photo frame, windowsill or balcony ledge that gets several hours of direct sun each day. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1713,7 +1765,8 @@
      "art": "Two small steel bowls of chocolate, one in the cooker and one in the open sun, with a timer beside them.",
      "caption": "3. Race your cooker against the open bowl."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Melt the Chocolate with Only Sunlight\": cardboard box, aluminium foil, black paper, clear plastic wrap or a clear plastic bag, tape, two small steel bowls, two small pieces of chocolate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1800,7 +1853,8 @@
      "art": "A child's drawing of a building terrace with people standing in groups around colanders and a sheet, and a grown-up beside the little ones.",
      "caption": "3. Lay out your plan for the whole building."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Eclipse Party for the Whole Building\": steel colander or a sieve, small mirrors and paper, cardboard and foil, white bedsheet or white chart paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

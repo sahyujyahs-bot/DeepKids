@@ -101,7 +101,8 @@
    ],
    "perspectives": [],
    "art": "An auto-rickshaw from the side, with the view from the front seat and the view from the back seat shown in two small boxes.",
-   "context": "This card is about what a point of view means, for seeing and for thinking."
+   "context": "This card is about what a point of view means, for seeing and for thinking.",
+   "tier": "req"
   },
   {
    "concept": "Picturing what someone else sees",
@@ -115,7 +116,8 @@
    ],
    "perspectives": [],
    "art": "Two children facing each other across a table, each raising their right hand, with arrows showing the hands are on opposite sides of the table.",
-   "context": "This card is about the two steps in picturing another person's view. It goes with the Other Chair Test."
+   "context": "This card is about the two steps in picturing another person's view. It goes with the Other Chair Test.",
+   "tier": "req"
   },
   {
    "concept": "Knowing that others think different things",
@@ -129,7 +131,8 @@
    ],
    "perspectives": [],
    "art": "Two dolls on a table, one with a basket and one with a box, and a marble being moved from the basket to the box while the first doll is turned away.",
-   "context": "This card is about how children learn that other people can believe things that are not true. It goes with the Biscuit Box Surprise."
+   "context": "This card is about how children learn that other people can believe things that are not true. It goes with the Biscuit Box Surprise.",
+   "tier": "req"
   },
   {
    "concept": "Bodies differ in hidden ways",
@@ -149,7 +152,8 @@
     }
    ],
    "art": "A row of five children from one class: one writing left-handed, one squinting through a paper hole with the left eye, one looking at a red and green map with a puzzled face.",
-   "context": "This card is about the hidden ways bodies differ. It goes with the Dominant Eye Test."
+   "context": "This card is about the hidden ways bodies differ. It goes with the Dominant Eye Test.",
+   "tier": "rec"
   },
   {
    "concept": "What friends do",
@@ -163,7 +167,8 @@
    ],
    "perspectives": [],
    "art": "Two girls in school uniform sharing one umbrella in the rain on the way home.",
-   "context": "This card is about what scientists find friends do for each other."
+   "context": "This card is about what scientists find friends do for each other.",
+   "tier": "rec"
   },
   {
    "concept": "Living and working with differences",
@@ -186,7 +191,8 @@
     }
    ],
    "art": "Four children round a table, each holding one piece of a jigsaw map, fitting them together in the middle.",
-   "context": "This card is about what helps different people get on, and where scientists disagree."
+   "context": "This card is about what helps different people get on, and where scientists disagree.",
+   "tier": "rec"
   },
   {
    "concept": "Do animals know what others see?",
@@ -209,7 +215,8 @@
     }
    ],
    "art": "Two chimpanzees in a room with two bananas, one banana hidden from the bigger chimp by a screen, and the smaller chimp reaching for that one.",
-   "context": "This card is about whether animals can tell what others see."
+   "context": "This card is about whether animals can tell what others see.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -325,7 +332,7 @@
    "A small girl's bedroom in a Madurai flat at night, street light through the window, and two big horn-shaped shadows on the wall.",
    "A small trembling creature the size of a cat, with curly horns, claws and big round eyes, sitting on a tiled floor and looking up.",
    "A girl lying flat on the floor with her cheek on the tiles, looking under a cot at giant chappals and a school bag like a hill.",
-   "A folded cotton towel in a dry corner under a cot, and the creature curling up on it.",
+   "A folded cotton towel in a dry corner under a cot, and a small creature curled up on it, asleep, tail wrapped round. Dim warm light, simple close view.",
    "A grandmother and a girl at breakfast, and a small steel plate with one idli on the floor by the window."
   ]
  },
@@ -671,7 +678,8 @@
      "art": "A grown-up holding a phone at eye height from the opposite chair, taking a photo of the table, and the child's drawing beside the photo.",
      "caption": "3. Check your drawing against a photo from that chair."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Other Chair Test: can you draw what someone else sees?\": tall steel tumbler or a steel dabba, banana, lime, table or a mat on the floor, paper and a pencil, phone with a camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -782,7 +790,8 @@
      "art": "The same view with one eye closed and the clock still in the hole, and a second picture with the other eye closed and the clock jumped to the side.",
      "caption": "2. Close each eye in turn. The eye that is open when the clock stays in the hole is the dominant one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dominant Eye Test: does everyone at home look with the same eye first?\": sheet of paper or a postcard with a hole about the size of a one rupee coin cut in the middle, something small, paper and a pencil, as many family members or neighbours as will join. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -860,7 +869,8 @@
      "art": "The same books seen from above with two watchmen at the ends of two walls and a tiny toy hidden in the one corner neither can see.",
      "caption": "2. Hide the toy where neither watchman can see it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide From the Watchmen: Martin Hughes's hiding game\": two books stood up and crossed in a plus shape, two small toys or bottle caps with faces drawn on, one tiny toy. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -945,7 +955,8 @@
      "art": "A grandmother looking at the closed biscuit box with a thought bubble showing biscuits, while the child grins.",
      "caption": "2. Guess what someone who hasn't looked will say, then ask them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Biscuit Box Surprise: what will someone else think is inside?\": empty biscuit packet box, something unexpected, person who has not seen you fill the box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1010,7 +1021,8 @@
      "art": "A family round a kitchen counter, each holding one card, a child stirring a jug of lime drink.",
      "caption": "2. Read your card aloud and make the drink together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Jigsaw Lime Drink: one card each, one drink together\": four instruction cards, lime. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1080,7 +1092,8 @@
      "art": "A child on a mat pretending to be a crocodile, telling the story with their arms like jaws, while a grandmother listens.",
      "caption": "2. Tell it again as the crocodile."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tell It From the Other Side: the crocodile's story\": short telling of the Panchatantra story of the monkey and the crocodile in step 1, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1144,7 +1157,8 @@
      "art": "Two overlapping circles drawn on paper, with words and small drawings in each part.",
      "caption": "2. Fill in what is the same and what is different."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same and Different: a friend interview\": friend, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1211,7 +1225,8 @@
      "art": "A child in a towel costume with paper horns acting in a living room while the family watches and a grown-up records on a phone.",
      "caption": "2. Day 2: act both scenes and record them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Two-Sided Skit: one story, two points of view\": story the child knows with two characters who see things differently, old dupattas, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1278,7 +1293,8 @@
      "art": "A black and white phone photo of the same board, in which the three pieces still look clearly different.",
      "caption": "2. Check with a black and white photo."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Board Game Everyone Can Play\": sheet of paper or card, bottle caps, dice, pencils and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1342,7 +1358,8 @@
      "art": "A turns plan written on paper with three names and counts of swings, stuck on a wall.",
      "caption": "2. Write a plan and act it out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fair Turns Plan: one swing, three children\": paper and pencils, timer or a clock, two or three people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

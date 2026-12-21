@@ -1,0 +1,20 @@
+{
+ "unit": "sci.sound.waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad 6.10 and Rig Veda 10.190: the numbers match standard editions; the exact wording needs a reader of the text. Tao Te Ching chapter 78 checked against translations.",
+    "The ripple tray and the phone-in-a-tin tests depend on the tray, the tapping and the phone's signal (home trial)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 30 confirmed, 0 corrected, 0 softened, 2 left. The tube sums (343 metres each second at 524 hertz for a 30-centimetre tube) and the 440 hertz wavelengths in air and water were re-worked and hold."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

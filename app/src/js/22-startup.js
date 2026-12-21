@@ -9,7 +9,7 @@ addEventListener("pagehide", () => {
   }
 });
 window.addEventListener("dk-needs-credits", needsCredits);
-document.addEventListener("toggle", sgroupOpen, true); // a Settings group built on opening
+document.addEventListener("error", unitPicFallback, true);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -24,7 +24,12 @@ document.addEventListener("change", (e) => {
   }
 });
 document.addEventListener("change", (e) => {
-  if (e.target.dataset?.invpic && e.target.files[0]) invPicture(e.target.dataset.invpic, e.target.files[0]);
+  if (e.target.dataset?.invpic && e.target.files[0]) {
+    const files = [...e.target.files];
+    e.target.value = "";
+    invPicture(e.target.dataset.invpic, files);
+  }
+  if (e.target.dataset?.selfpic && e.target.files[0]) setPhoto(e.target.files[0]);
   if (e.target.id === "wsPhoto") {
     aiCheckPhoto(e.target.dataset.k, [...e.target.files].slice(0, 4));
   }
@@ -81,6 +86,9 @@ document.addEventListener(
   },
   true,
 );
+document.addEventListener("input", motionInput);
+document.addEventListener("input", jnyType);
+document.addEventListener("change", jnyType);
 document.addEventListener("input", (e) => {
   if (e.target.id === "dumpText") {
     const t = e.target;
@@ -131,8 +139,9 @@ document.addEventListener(
   },
   true,
 );
-setTimeout(() => {
-  if (S?.cal?.on) gcSync(false);
+setTimeout(async () => {
+  if (await window.DK_PLATFORM?.gcalReturned?.()) gcSync(true);
+  else if (S?.cal?.on) gcSync(false);
 }, 5000);
 setInterval(() => {
   if (S?.cal?.on && !document.hidden && Date.now() - (S.cal.at || 0) > 15 * 6e4) gcSync(false);
@@ -165,10 +174,6 @@ document.addEventListener("keydown", (e) => {
     findTopic(e.target.value.trim());
   }
 });
-if ("speechSynthesis" in window)
-  speechSynthesis.onvoiceschanged = () => {
-    _vv = null;
-  };
 document.addEventListener(
   "click",
   (e) => {
@@ -217,12 +222,18 @@ document.getElementById("backTop").onclick = goBack;
 document.getElementById("guideBtn").onclick = onGuideBtn;
 addEventListener("resize", guideResize);
 addEventListener("resize", iamReplace);
+addEventListener("resize", () => codeFitText());
 // drag to reorder: the Up next queue and today's list
 initDrag();
 addEventListener("change", yearStartChange);
 addEventListener("input", ptitleInput);
 document.addEventListener("change", (e) => {
-  if (e.target.id === "mbFile") onMyBookFiles(e.target.files);
+  if (e.target.id === "mbFile") onMyBookFiles(e.target);
+  if (e.target.id === "tutPitch" || e.target.id === "tutRate") {
+    voxTune(e.target.id === "tutPitch" ? "pitch" : "rate", +e.target.value);
+    e.target.nextElementSibling.textContent = (+e.target.value).toFixed(2);
+    tutSample("phone");
+  }
 });
 document.addEventListener(
   "input",
@@ -245,32 +256,6 @@ document.addEventListener("change", async (e) => {
     S.mode = t.value;
     S.plus = t.value !== "books";
     sfx("tick");
-    commit();
-    return;
-  }
-  if (t.dataset.remf) {
-    REM()[t.dataset.remf] = t.value;
-    commit();
-    return;
-  }
-  if (t.dataset.remck) {
-    const R = REM(),
-      k = t.dataset.remck;
-    if (k === "notif" && t.checked && typeof Notification !== "undefined") {
-      Notification.requestPermission()
-        .then((p) => {
-          R.notif = p === "granted";
-          if (!R.notif) toast("Pop-ups were not allowed on this phone");
-          commit();
-        })
-        .catch(() => {
-          R.notif = false;
-          toast("Pop-ups aren't available here");
-          commit();
-        });
-      return;
-    }
-    R[k] = t.checked;
     commit();
     return;
   }
@@ -379,19 +364,20 @@ document.addEventListener("change", async (e) => {
   if (t.dataset.over) {
     S.dayOver = {
       ...(S.dayOver || {}),
-      [t.dataset.over]: { ...((S.dayOver || {})[t.dataset.over] || {}), start: t.value },
+      [t.dataset.over]: { ...((S.dayOver || {})[t.dataset.over] || {}), [t.dataset.of || "start"]: t.value },
     };
     S.updatedAt = Date.now();
     save();
     return;
   }
 });
+setInterval(remTick, 30000);
 setInterval(() => {
   const nm = nowMin();
   if (nm === lastMin) return;
   lastMin = nm;
   const al = S.alarm;
-  if (al?.on && clock24(nm) === al.time && !rang[today]) {
+  if (al?.on && clock24(nm) === daySettings(today).wake && !rang[today]) {
     rang[today] = 1;
     let n = 0;
     const ring = () => {
@@ -404,10 +390,22 @@ setInterval(() => {
     toast(greetWord() + (pname() ? ", " + pname() : "") + "! Time to get up");
   }
   const busy = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
-  if (!busy && !(ui.sheet && sheet.open) && (rollDay() || tab === "today")) render();
+  if (!busy && !filePickerOpen() && !(ui.sheet && sheet.open) && (rollDay() || tab === "today")) render();
 }, 20000);
+// a phone's file picker takes the page away; the file box must still be on the page when the choice comes back
+const filePickerOpen = () => Date.now() - (ui.picking || 0) < 120000;
+document.addEventListener(
+  "click",
+  (e) => {
+    if (e.target.type === "file") {
+      ui.picking = Date.now();
+      sessionStorage.setItem("dk-picking", ui.picking); // survives if the phone closes the page while the picker is open
+    }
+  },
+  true,
+);
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible" && !(ui.sheet && sheet.open)) {
+  if (document.visibilityState === "visible" && !(ui.sheet && sheet.open) && !filePickerOpen()) {
     rollDay();
     render();
   }
@@ -450,6 +448,7 @@ document.getElementById("hello").onclick = () => {
   try {
     SAMPLE = (await window.claude?.use?.("sample")) || null;
     ASSETS = (await window.claude?.use?.("assets")) || null;
+    SHOWCASE = (await window.claude?.use?.("showcase")) || null;
     if (SAMPLE) {
       const l = await SAMPLE.limits().catch(() => null);
       IMGOK = !!l?.images;
@@ -463,9 +462,8 @@ document.getElementById("sheetClose").onclick = () => {
 };
 sheet.addEventListener("close", () => {
   if (sheet.open) return;
-  ui.phelp = null;
   sheet.className = "sheet";
-  ui.sheet = null;
+  if (!isPage()) ui.sheet = null; // a page opened from a sheet stays; the sheet only closed under it
   render();
   updBack();
 });
@@ -474,6 +472,7 @@ document.getElementById("nav").addEventListener("click", (e) => {
   if (!b) return;
   fxClose(); // on a big screen a unit sits beside this bar: choosing a section leaves the unit
   playEnter();
+  if (isPage()) ui.sheet = null; // a page (Quick quiz, Progress detail…) is left by choosing a section, never kept on top
   if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
   ui.strmOpen = null; // the Stream tab opens on its list, not on the thing last looked at
@@ -489,11 +488,15 @@ document.getElementById("snd").onclick = () => {
   sfx("tick");
   render();
 };
+document.getElementById("remBtn").onclick = openReminders;
+WIDEMQ.addEventListener("change", () => ui.sheet?.mode === "profile" && renderSheet()); // the Profile is a menu with a page beside it on a wide screen
 document.getElementById("me").onclick = () => {
   sfx("tap");
-  openSheet({ mode: "settings" });
+  ui.prof = "";
+  openSheet({ mode: "profile" });
 };
 document.getElementById("main").addEventListener("click", onAct);
+document.addEventListener("click", tabMenuClose);
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {
@@ -515,27 +518,14 @@ document.addEventListener("input", (e) => {
 });
 document.addEventListener("change", (e) => {
   const t = e.target;
-  if (t.dataset.dt) {
-    const f = t.dataset.dt,
-      v = t.type === "time" ? t.value : +t.value,
-      sc = ui.dts || "all";
+  if (t.dataset.dg && ui.dg) {
+    const v = t.type === "time" ? t.value : +t.value;
     if (!v && t.type === "time") return;
-    if (sc === "all") S.day = { ...dayDefaults(), [f]: v };
-    else if (sc[0] === "w") {
-      const w = sc.slice(1);
-      S.dayW = { ...(S.dayW || {}), [w]: { ...((S.dayW || {})[w] || {}), [f]: v } };
-    } else {
-      const d = sc.slice(2);
-      S.dayOver = { ...(S.dayOver || {}), [d]: { ...((S.dayOver || {})[d] || {}), [f]: v } };
-    }
-    sfx("tap");
-    commit();
+    ui.dg.t[t.dataset.dg] = v;
     return;
   }
-  if (t.id === "dtDate" && t.value) {
-    ui.dts = "d:" + t.value;
-    sfx("tap");
-    render();
+  if (t.dataset.dgalarm !== undefined && ui.dg) {
+    ui.dg.alarm = t.checked;
     return;
   }
   if (t.dataset.rfe) {
@@ -628,7 +618,7 @@ document.addEventListener(
     const b = e.target.closest?.("[data-act=fxopen]");
     if (b) {
       e.stopPropagation();
-      fxOpen(b.dataset.u);
+      fxOpen(b.dataset.u, b.dataset.go === "continue", "", b.dataset.part);
     }
   },
   true,
@@ -696,7 +686,7 @@ document.addEventListener(
     if (b) {
       e.stopImmediatePropagation();
       e.preventDefault();
-      fxOpen(b.dataset.k.slice(5));
+      fxOpen(b.dataset.k.slice(5), fxUnitSt(b.dataset.k) === "learning");
     }
   },
   true,
@@ -722,18 +712,30 @@ document.addEventListener(
     if (!b || !FXU) return;
     e.preventDefault();
     e.stopPropagation();
-    const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {});
-    D["man:" + b.dataset.id] = 1;
-    D["sec:" + b.dataset.id] = 1;
-    fxStamp(FXU.id);
+    const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {}),
+      id = b.dataset.id,
+      undo = D["man:" + id];
+    if (undo) {
+      delete D["man:" + id];
+      delete D["sec:" + id];
+    } else {
+      D["man:" + id] = 1;
+      D["sec:" + id] = 1;
+      // a game played counts on Today too: that game is not offered again
+      if (DATA.units?.[FXU.id]?.games?.some((g) => g.id === id)) triedSt().done["game:" + FXU.id + "|" + id] = today;
+      fxStamp(FXU.id);
+    }
     save();
-    b.textContent = "✔ Marked done";
-    b.disabled = true;
-    toast(
-      b.dataset.fx === "did"
-        ? "Done, well done! It moves to History. Today will show the next one."
-        : "Marked done. It moves to History.",
-    );
+    b.textContent = undo ? "Mark as done" : "✓ Done";
+    b.classList.toggle("green", !undo);
+    b.classList.toggle("soft", !!undo);
+    b.setAttribute("aria-pressed", String(!undo));
+    b.closest(".fxpart")?.classList.toggle("done", !undo);
+    // folded rows: draw the page again so the tick and the "n of m done" counts follow (it keeps its place)
+    if (FXSI < 0 && b.closest(".fxpart")) fxDraw(-1, "");
+    const clk = document.querySelector("#fxDlg .fxclock");
+    if (clk) clk.textContent = fxClock(FXU);
+    toast(undo ? "Marked as not done" : "Marked as done");
   },
   true,
 );
@@ -783,17 +785,6 @@ document.addEventListener(
 document.addEventListener(
   "click",
   (e) => {
-    const b = e.target.closest("[data-fxwt]");
-    if (b) {
-      e.preventDefault();
-      e.stopPropagation();
-      const d = +b.dataset.fxwt,
-        nx = fxWT(d) === "free" ? "full" : "free";
-      S.weekType = { ...(S.weekType || FXWT0), [d]: nx };
-      commit();
-      render();
-      return;
-    }
     const a = e.target.closest("[data-fxai]");
     if (a) {
       e.preventDefault();
@@ -959,16 +950,11 @@ document.addEventListener(
       fxHome();
       return;
     }
-    const c = e.target.closest("[data-fxcr]");
-    if (c) {
+    const cr = e.target.closest("[data-crumb]");
+    if (cr) {
       e.preventDefault();
       e.stopPropagation();
-      if (+c.dataset.fxcr === 0) {
-        if (tab === "today") ui.tday = null;
-        else ui.seg && (ui.seg.week = undefined);
-        render();
-        scrollTo(0, 0);
-      }
+      CRUMBGO[+cr.dataset.crumb]?.();
       return;
     }
     const b = e.target.closest("#backTop");
@@ -977,7 +963,7 @@ document.addEventListener(
       // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
       e.preventDefault();
       e.stopPropagation();
-      FXSI >= 0 ? fxMap() : fxClose(true);
+      FXSI >= 0 && !FXDIRECT ? fxMap() : fxExit(true);
       return;
     }
     if (ob?.quiz) {
@@ -987,15 +973,6 @@ document.addEventListener(
       render();
       scrollTo(0, 0);
       return;
-    }
-    if (!navHist.length) {
-      e.preventDefault();
-      e.stopPropagation();
-      if (ui.tday) {
-        ui.tday = null;
-      } else tab = "today";
-      render();
-      scrollTo(0, 0);
     }
   },
   true,
@@ -1041,10 +1018,31 @@ document.addEventListener(
   true,
 );
 document.addEventListener("visibilitychange", trackVisibleTime);
+document.addEventListener("visibilitychange", tutVisible);
 /* History: every finished part, named clearly (lesson parts of board chapters too, not only whole chapters) */
 // To finish: units show all parts and the core path separately
 boot().then(() => {
+  signInReturn();
+  pickerLost();
   newUnitsFromLink();
   loadReady();
   playEnter();
+});
+
+// remember which folds are open, so a tap inside one does not close it when the page is drawn again
+document.addEventListener(
+  "toggle",
+  (e) => {
+    const d = e.target;
+    if (d?.matches?.("details.planfold[data-fold]")) (ui.folds = ui.folds || {})[d.dataset.fold] = d.open;
+  },
+  true,
+);
+
+// the Save button of the parent page comes alive on the first change
+document.addEventListener("input", (e) => {
+  if (e.target.closest?.(".pform") && !ui.dg) {
+    ui.pdirty = true;
+    document.querySelector('[data-act="psave"]')?.removeAttribute("disabled");
+  }
 });

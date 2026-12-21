@@ -1,0 +1,25 @@
+{
+ "unit": "sci.weather.wind-and-air.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): R. Charles Anderson 2009 on globe skimmer dragonflies crossing the western Indian Ocean: a proposal, as the unit words it.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Hadley 1735 as an English lawyer, Ferrel 1856 as a self-taught teacher, Coriolis 1835 for water wheels.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Edavappathi and Thulavarsham as month names for the monsoon arrivals in Kerala.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Tamil wind names thendral, vaadai, kondal, kodai and their use in Sangam poetry.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Muziris pepper trade and Roman coins; Chola voyages; dhow trade today.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Chennai sea breeze timing and temperature drop; Kozhikode and Visakhapatnam flags; frost pooling at Munnar.",
+    "Partly checked: Findlater's 1969 paper and the jet lying in the lowest 1.5 km were confirmed; the source found gives speeds 'above 12 metres per second' (about 43 km per hour), so the unit's 50 to 100 km per hour is consistent but not confirmed as a range. Not searched: other wind speeds and the flight-time difference Delhi to Tokyo.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Roddam Narasimha's work and Neptune winds as worded.",
+    "For a play-test, not a web search: Home-scale results of e1 (blue within a minute, creeping in 3 to 8 minutes), the balloon size in e2, and a4 cooling numbers depend on the family's box, room and materials."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check 10 Dec 2026: 2 confirmed, 0 corrected, 0 softened, 9 left (the shared web-search limit was reached, so the rest were not searched and the text was not changed). Confirmed: Ooishi (1,288 balloon observations at Tateno, 1923 to 1925, reported in Esperanto in 1926) and Shapiro 1962 (tank left still for 24 hours, drained in about 20 minutes)."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "unit": "sci.motion.speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A home trial of the Meeting Point test: two walkers at a natural steady pace over 5 metres should repeat their own time within about half a second, and the real meeting place should agree with the sum within about half a metre. If not, lengthen the floor or slow the walk.",
+    "The two-speed walk times (about 8 seconds for 2 metres at 0.25 metres per second) and the paper river activity (worked out on paper only).",
+    "Hirt 2017 (474 species), Labonte 2024, Hutchinson 2003, Wilson 2013, Marras 2015, Svendsen 2016, Mischiati 2015, Atamian 2016: citations standard, papers not fetched in the second check. Parker Solar Probe's 6.9 lakh kilometres per hour and the SpaDeX docking date were not on the pages fetched.",
+    "Srinivasan 2000: the number of metres the tunnel bees signalled was not found (the lesson says only 'many times farther').",
+    "Aryabhata's equal-distance statement (the lesson says 'scholars usually read him as saying' and gives no verse) and Varahamihira's objection about birds (no chapter given in the lesson): needs a reader of the text.",
+    "Nyaya Sutra 1.1.5 with Vatsyayana, Aristotle Physics 6.9, and the Charvaka doubt about inference: paraphrases, needs a reader of the text (the Zhuangzi chapter 33 sayings were checked)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 38 confirmed, 0 corrected, 0 softened, 6 left."
+  }
+ ]
+}

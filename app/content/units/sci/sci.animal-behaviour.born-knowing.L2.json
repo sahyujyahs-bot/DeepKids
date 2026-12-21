@@ -78,7 +78,8 @@
     "Olive ridley turtle hatchlings crawl to the sea at night."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a spiderling spinning, a wobbly calf standing beside his mother, a baby drinking milk, and turtle hatchlings on sand."
+   "art": "Four small pictures: a spiderling spinning, a wobbly calf standing beside his mother, a baby drinking milk, and turtle hatchlings on sand.",
+   "tier": "req"
   },
   {
    "concept": "Learned: by trying and by watching",
@@ -93,7 +94,8 @@
     "A child learns to ride a cycle after many falls."
    ],
    "perspectives": [],
-   "art": "A mother cat crouching to pounce on a leaf, with her kitten crouched beside her copying."
+   "art": "A mother cat crouching to pounce on a leaf, with her kitten crouched beside her copying.",
+   "tier": "req"
   },
   {
    "concept": "Most things are both",
@@ -107,7 +109,8 @@
     "A baby is born ready to learn a language, but learns the one she hears."
    ],
    "perspectives": [],
-   "art": "A row of three hanging grass nests on a palm leaf: one messy, one better, one neat, with a yellow-headed baya weaver bird at the neat one."
+   "art": "A row of three hanging grass nests on a palm leaf: one messy, one better, one neat, with a yellow-headed baya weaver bird at the neat one.",
+   "tier": "rec"
   },
   {
    "concept": "Your born-with actions: reflexes",
@@ -121,7 +124,8 @@
     "Pulling your hand back from a hot tawa before you even feel it hurt."
    ],
    "perspectives": [],
-   "art": "A child sitting on a bed edge with legs hanging, a grown-up tapping just below the kneecap, and an arrow showing a message going from the knee to the backbone and back."
+   "art": "A child sitting on a bed edge with legs hanging, a grown-up tapping just below the kneecap, and an arrow showing a message going from the knee to the backbone and back.",
+   "tier": "rec"
   },
   {
    "concept": "Does an instinct need thinking?",
@@ -143,7 +147,8 @@
      "explanation": "An instinct is a set of steps built into the body, and it runs the same way every time it is switched on. They prefer to say that the spider responds, not that she thinks."
     }
    ],
-   "art": "A garden spider in the middle of a round web inside a small metal box floating in a space station, with an astronaut watching through the glass."
+   "art": "A garden spider in the middle of a round web inside a small metal box floating in a space station, with an astronaut watching through the glass.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -426,7 +431,8 @@
      },
      "parent": "A strong answer uses the numbers: 'Relaxed, I kicked 5 times. Trying to stop, I still kicked 3 times, but small. Pulling, I kicked 5 big kicks.' Now read the card called 'Your born-with actions: reflexes'."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Stop Test: can you stop your knee kick by trying?\": bed, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -495,7 +501,8 @@
      "think": "If you saw a round web and a tangle web, were they spun by the same kind of spider?",
      "parent": "Not usually. Each kind of spider spins the web shape of her own kind, so a round web and a tangle web were most likely spun by different kinds of spider."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Web Watch: a web that nobody taught (if you find a web)\": torch, magnifying glass, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -573,7 +580,8 @@
       "why": "Every healthy baby is born with this grip. It is there from the first day, before the baby has learned anything."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Newborn's Grip (only if there is a baby under three months in the family)\": clean. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -652,7 +660,8 @@
      },
      "parent": "Babies a few months old can hear the difference between sounds from many languages. By about one year, they hear best the sounds of the language around them. Scientists like Janet Werker found this."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Born Ready for Any Language: can you say 'zh'?\": family member who speaks Tamil or Malayalam, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1042,7 +1051,8 @@
      }
     }
    ],
-   "problem": "At night, turtle hatchlings crawl towards the brightest light they see. On a dark beach, that is usually the sky over the sea. A bright street light or shop sign on land can lead them the wrong way. You count the lights you can see from your window, and then decide which ones could be switched off near a turtle beach."
+   "problem": "At night, turtle hatchlings crawl towards the brightest light they see. On a dark beach, that is usually the sky over the sea. A bright street light or shop sign on land can lead them the wrong way. You count the lights you can see from your window, and then decide which ones could be switched off near a turtle beach.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Night Light Count: three nights at the window\": notebook and pencil, sheet of paper and colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1128,7 +1138,8 @@
       "why": "A weaver bird is born ready to weave, but practice makes his nests neater. Your second mat was probably better for the same reason."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beak Weaving: weave like a baya\": newspaper or old magazine pages cut into 24 strips, pencil or a steel tumbler, 10 chana or other dry grains, children's scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

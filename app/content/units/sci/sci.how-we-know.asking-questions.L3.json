@@ -113,7 +113,8 @@
     "'Do crows like our balcony?' becomes 'How many times does a crow land on our railing between 7 and 8 in the morning?'"
    ],
    "perspectives": [],
-   "art": "A child's notebook with a big cloud of wonderings at the top, and arrows down to three small, clear questions, each with a tiny picture of what to look at."
+   "art": "A child's notebook with a big cloud of wonderings at the top, and arrows down to three small, clear questions, each with a tiny picture of what to look at.",
+   "tier": "req"
   },
   {
    "concept": "Five ways to find out",
@@ -129,7 +130,8 @@
    ],
    "perspectives": [],
    "context": "This card names the five ways to find out, so a child can choose one for a question.",
-   "art": "Five small pictures in a row: a bird book, two bean pots in sun and shade, a tulsi bud drawn each morning, leaves sorted into two piles, and a calendar with rain clouds on some days."
+   "art": "Five small pictures in a row: a bird book, two bean pots in sun and shade, a tulsi bud drawn each morning, leaves sorted into two piles, and a calendar with rain clouds on some days.",
+   "tier": "req"
   },
   {
    "concept": "Making a plan before you start",
@@ -143,7 +145,8 @@
     "Before the apple test, a child writes, 'I think the water slice will brown fastest, because water makes things go soggy.' The guess turns out to be wrong, and that is useful."
    ],
    "perspectives": [],
-   "art": "A card titled My Plan with seven short lines and small icons: a question mark, a thought bubble, an eye, a balance, a clock, a pencil and a pair of safety gloves."
+   "art": "A card titled My Plan with seven short lines and small icons: a question mark, a thought bubble, an eye, a balance, a clock, a pencil and a pair of safety gloves.",
+   "tier": "req"
   },
   {
    "concept": "Observing over time",
@@ -157,7 +160,8 @@
     "India's weather scientists have written down the day the monsoon reaches Kerala every year for more than a hundred years. That long record shows how much the date changes from year to year."
    ],
    "perspectives": [],
-   "art": "A strip of six photos of the same apple slice, taken from the same spot, getting browner, with times from 0 to 50 minutes underneath."
+   "art": "A strip of six photos of the same apple slice, taken from the same spot, getting browner, with times from 0 to 50 minutes underneath.",
+   "tier": "rec"
   },
   {
    "concept": "How often to look",
@@ -171,7 +175,8 @@
     "The Moon's shape: every evening for a month."
    ],
    "perspectives": [],
-   "art": "A row of three clocks with different gaps marked: a short gap beside an apple slice, a one-day gap beside a banana, a one-week gap beside a growing plant."
+   "art": "A row of three clocks with different gaps marked: a short gap beside an apple slice, a one-day gap beside a banana, a one-week gap beside a growing plant.",
+   "tier": "rec"
   },
   {
    "concept": "Why we write it down at the time",
@@ -185,7 +190,8 @@
     "A doctor writes your temperature on a chart each time, rather than trusting how hot your forehead felt yesterday."
    ],
    "perspectives": [],
-   "art": "Two children arguing with different-coloured thought bubbles about an apple slice, and a notebook between them showing the real colour."
+   "art": "Two children arguing with different-coloured thought bubbles about an apple slice, and a notebook between them showing the real colour.",
+   "tier": "rec"
   },
   {
    "concept": "Why a cut apple turns brown",
@@ -199,7 +205,8 @@
     "A bitten apple browns around the tooth marks first, where the cells were broken."
    ],
    "perspectives": [],
-   "art": "A zoomed-in view of an apple's cut face: whole cells inside, and broken cells at the surface where colourless dots, enzyme dots and oxygen from the air meet and form brown."
+   "art": "A zoomed-in view of an apple's cut face: whole cells inside, and broken cells at the surface where colourless dots, enzyme dots and oxygen from the air meet and form brown.",
+   "tier": "rec"
   },
   {
    "concept": "How might browning help the apple?",
@@ -220,7 +227,8 @@
      "explanation": "Defence is one job, but the enzyme probably has other jobs inside the healthy plant that we don't fully understand yet."
     }
    ],
-   "art": "An apple hanging from a tree branch, with a small bite taken out of the fruit, the bite edge gone brown, and a fly and a speck of mould shown backing away."
+   "art": "An apple hanging from a tree branch, with a small bite taken out of the fruit, the bite edge gone brown, and a fly and a speck of mould shown backing away.",
+   "tier": "opt"
   },
   {
    "concept": "Tycho Brahe's plan: is the new star near or far?",
@@ -233,7 +241,8 @@
     "From a moving train, nearby trees rush past, but a far hill seems to move slowly."
    ],
    "perspectives": [],
-   "art": "A night sky with a W-shaped group of stars and a bright new star beside it, a man measuring with a large wooden instrument, and an inset of a pencil jumping against a wall."
+   "art": "A night sky with a W-shaped group of stars and a bright new star beside it, a man measuring with a large wooden instrument, and an inset of a pencil jumping against a wall.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -386,7 +395,7 @@
   "art": [
    "A rainy Hyderabad balcony with a girl drawing on the floor, a small boy lining up toy autos on the railing, and a father bending to look at a thin crack beside the door.",
    "A grandmother in glasses sitting on a low stool, showing a girl how to draw a short pencil line across the end of a crack in a wall.",
-   "A thin paper strip glued across a crack, with a one-rupee coin taped beside it for size.",
+   "Close-up of a grey wall crack with a thin white paper strip glued across its widest part, one end on each side. A one-rupee coin is taped just beside the crack for size. Plain wall, soft morning light, strip unbroken.",
    "A drawing book open on a table with a hand-drawn table of dates and ticks, and two phone photos of the crack side by side.",
    "A small boy standing straight against a door frame while his sister draws a pencil line at the top of his head."
   ]
@@ -963,7 +972,8 @@
      "art": "A notebook page with seven small drawings of each slice in rows, the plain row going from cream to brown, the lemon row staying cream.",
      "caption": "4. Lay the drawings in a row and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Brown Apple Watch\": one apple, half a lemon, steel bowl with a cup of water in it, white plate, knife and a chopping board, three small paper labels: plain, colour scale card you make: four boxes coloured with crayons or sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1088,7 +1098,8 @@
      "art": "Two rows of small drawings of apple slices with times under them, one row browner than the other.",
      "caption": "3. Score and draw both every 10 minutes. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan Your Own Apple Test\": one apple, for the fridge test: a small plate that fits in the fridge, for the salt test: two steel bowls of water, for the bowl test: a steel bowl, colour card from the brown apple watch, knife, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1157,7 +1168,8 @@
      "art": "A notebook page with five wonderings at the top and arrows to two clear questions below.",
      "caption": "2. Turn two wonderings into questions you can find out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From Wondering to a Question\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1233,7 +1245,8 @@
      "art": "A child holding a leaf up close, with a magnifying glass, drawing its veins.",
      "caption": "2. Draw it again while looking. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw It Twice: memory and looking\": leaf from a potted plant or a curry leaf, paper and pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1310,7 +1323,8 @@
      "art": "A tally sheet with times down the side and tally marks for crows, pigeons, people and vehicles.",
      "caption": "2. Tally what you see. Do it every two hours."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Watch: one minute every two hours\": window or balcony, tally sheet with rows, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1375,7 +1389,8 @@
      "caption": "2. The near pencil jumps. The far tower stays still."
     }
    ],
-   "problem": "When you look at something from two different places, a near thing seems to jump against the things far behind it. A very far thing does not seem to jump at all. In 1572 Tycho Brahe used this to find out whether a new star was near or far. Here you try it with a pencil."
+   "problem": "When you look at something from two different places, a near thing seems to jump against the things far behind it. A very far thing does not seem to jump at all. In 1572 Tycho Brahe used this to find out whether a new star was near or far. Here you try it with a pencil.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pencil Jump: Tycho's near-or-far test\": pencil, window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1477,7 +1492,8 @@
      "art": "Seven small photos of the same tree in a row, labelled Monday to Sunday, with new leaves appearing.",
      "caption": "2. After a week, put them in a row. What changed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Spot, Same Time: a week of photos\": phone camera, piece of tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1592,7 +1608,8 @@
      "art": "A child's bar chart with five bars getting taller, labelled Day 1 to Day 5, Brown spots.",
      "caption": "3. On day 5, draw a bar chart and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Banana, Five Days\": one yellow banana with no brown spots yet, plate and a spot on a table out of direct sun, notebook and pencil, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -1680,7 +1697,8 @@
      "art": "Five drawings of the same tree, labelled Day 1, Day 8, Day 15, Day 22 and Day 29, with new leaves and a bird's nest appearing.",
      "caption": "2. Once a week, answer the same four questions."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Tree From My Window: one month\": tree you can see from home, notebook, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1769,7 +1787,8 @@
      "art": "A sheet of newspaper on the floor with five pencil outlines of the patch in a fan, each labelled with a time.",
      "caption": "2. Mark its edge every 15 minutes, with the time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Sunny Patch\": paper, pencil or crayon, small pieces of tape, clock or phone timer, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1844,7 +1863,8 @@
      "art": "A grown-up reading the plan at the kitchen counter, holding a knife and an apple, looking puzzled at one line.",
      "caption": "2. A grown-up follows it exactly. Where do they get stuck?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plan Swap\": sheet of paper and a pencil, apple, colour scale card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

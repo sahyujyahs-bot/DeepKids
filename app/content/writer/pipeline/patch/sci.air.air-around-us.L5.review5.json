@@ -1,0 +1,30 @@
+{
+ "unit": "sci.air.air-around-us.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Trap some air in an upturned glass over water with a piece of wet iron, and wait. The water climbs about one-fifth of the way up and then stops, however long you leave it. Why one-fifth, and why does it stop? You find out what air is made of, and why it presses on you with the weight of about ten tonnes on every square metre. Then you climb through the layers of the atmosphere and look for the place where the air ends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.definition",
+   "value": "Other planets have atmospheres with very different mixtures and pressures. Comparing them shows that the Earth's air is not what a rocky planet has by default. Earth's air is rich in oxygen and nitrogen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Since about 1913, factories have made fertiliser from the nitrogen in air. Fritz Haber and Carl Bosch developed the method in Germany. By some estimates the crops grown with it feed nearly half the people alive."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In 1974 Mario Molina and Sherwood Rowland warned that gases from spray cans and fridges would destroy ozone. In 1986 and 1987 Susan Solomon led expeditions to Antarctica. They showed how it happens on ice clouds."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Stand the bucket in a bathroom so that the holes face the long part of the floor. Fill the bottle with water up to the 20 centimetre line, and leave the cap off. Stand it at the edge of the bucket. Lay a strip of paper along the floor."
+  }
+ ]
+}

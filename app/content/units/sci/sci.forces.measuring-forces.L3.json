@@ -170,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "A row of bright red gunja seeds beside a row of identical coins, and a notebook pulled by a cup of coins.",
-   "context": "In the coin-pull test, you counted coins to put a number on a pull. This card explains why that works."
+   "context": "In the coin-pull test, you counted coins to put a number on a pull. This card explains why that works.",
+   "tier": "req"
   },
   {
    "concept": "Why two careful people get different numbers",
@@ -184,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A child and a grown-up at the same table, the child's cup holding six big coins and the grown-up's cup holding twelve small ones, both pulling the same notebook.",
-   "context": "Did you and a grown-up get different coin numbers for the same notebook? This card explains why both can be right."
+   "context": "Did you and a grown-up get different coin numbers for the same notebook? This card explains why both can be right.",
+   "tier": "req"
   },
   {
    "concept": "The newton: one unit the whole world shares",
@@ -227,7 +229,8 @@
       "emoji": "🍶"
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "What does a force do?",
@@ -241,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A ball rolling down a wooden slope onto a long smooth floor, and beside it a ball floating among stars with dotted lines showing it getting faster each second.",
-   "context": "What is a force, and how do scientists decide how big one newton is? This card explains what a force does to movement."
+   "context": "What is a force, and how do scientists decide how big one newton is? This card explains what a force does to movement.",
+   "tier": "req"
   },
   {
    "concept": "How a forcemeter works",
@@ -255,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a forcemeter: the fixed top, the spring, the pointer and the hook, shown twice, with 1 N and then 2 N hanging and the spring twice as long.",
-   "context": "A forcemeter turns a pull into a number of newtons. This card shows what is inside, and why it works."
+   "context": "A forcemeter turns a pull into a number of newtons. This card shows what is inside, and why it works.",
+   "tier": "req"
   },
   {
    "concept": "Reading a forcemeter properly",
@@ -279,7 +284,8 @@
     "value": 3.5,
     "unit": "N",
     "label": "The pointer is on 3 and a half newtons."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Weight is a force",
@@ -321,7 +327,8 @@
       "emoji": "🪐"
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Putting a number on a push",
@@ -335,7 +342,8 @@
    ],
    "perspectives": [],
    "art": "A child pressing a bathroom scale with one finger, then with both palms, the dial higher in the second picture.",
-   "context": "A forcemeter shows pulls. This card is about how we put a number on pushes, from bathroom scales to squashed balloons."
+   "context": "A forcemeter shows pulls. This card is about how we put a number on pushes, from bathroom scales to squashed balloons.",
+   "tier": "rec"
   },
   {
    "concept": "What is a push, underneath?",
@@ -349,7 +357,8 @@
    ],
    "perspectives": [],
    "art": "A finger pressing a table, with a zoom circle showing the fuzzy electron clouds of the skin and the table pushing apart, never quite touching.",
-   "context": "When you push something, what is really happening? This card zooms in to the atoms."
+   "context": "When you push something, what is really happening? This card zooms in to the atoms.",
+   "tier": "rec"
   },
   {
    "concept": "Tiny forces and huge forces",
@@ -413,7 +422,8 @@
       "200 million million million"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "The tiniest forces, inside living things",
@@ -427,7 +437,8 @@
    ],
    "perspectives": [],
    "art": "A glowing laser beam holding a tiny bead, tied to a two-legged molecule walking along a thread inside a cell.",
-   "context": "Can we put a number on forces too small to feel at all? This card goes inside your body, to forces a million million times smaller than an apple's pull."
+   "context": "Can we put a number on forces too small to feel at all? This card goes inside your body, to forces a million million times smaller than an apple's pull.",
+   "tier": "opt"
   },
   {
    "concept": "Weighing the Earth with a twisting wire",
@@ -440,7 +451,8 @@
    ],
    "perspectives": [],
    "art": "A dark wooden shed, inside a rod with two small balls hanging on a wire, two big balls beside them, and a telescope poking through the wall.",
-   "context": "How do you put a number on a pull that is smaller than a grain of sand's weight? This card is about how one experiment weighed the Earth."
+   "context": "How do you put a number on a pull that is smaller than a grain of sand's weight? This card is about how one experiment weighed the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Who decides how big a unit is?",
@@ -453,7 +465,8 @@
    ],
    "perspectives": [],
    "art": "A shiny metal cylinder under three glass bell jars, and beside it a tall modern machine with a magnet and a pan.",
-   "context": "Every forcemeter is checked against an agreed kilogram. This card is about who keeps the kilogram, and why that changed in 2019."
+   "context": "Every forcemeter is checked against an agreed kilogram. This card is about who keeps the kilogram, and why that changed in 2019.",
+   "tier": "opt"
   },
   {
    "concept": "Fair weights in India's history",
@@ -467,7 +480,8 @@
    ],
    "perspectives": [],
    "art": "A row of small polished stone cubes of doubling sizes on a cloth, beside a modern digital shop scale with a stamp on it.",
-   "context": "Why do fair weights matter? This card goes back 4,500 years, to India's first standard weights."
+   "context": "Why do fair weights matter? This card goes back 4,500 years, to India's first standard weights.",
+   "tier": "opt"
   },
   {
    "concept": "What is a force, really?",
@@ -492,7 +506,8 @@
     }
    ],
    "art": "A mango falling from a tree, with three thought bubbles: invisible strings, a curved sheet, and tiny particles flying between Earth and mango.",
-   "context": "We can count forces in newtons. This card asks a harder question that scientists still argue about: what is a force?"
+   "context": "We can count forces in newtons. This card asks a harder question that scientists still argue about: what is a force?",
+   "tier": "rec"
   },
   {
    "concept": "Does measuring change what you measure?",
@@ -513,7 +528,8 @@
     }
    ],
    "art": "A tiny glowing cloud of atoms, a laser beam touching it, and a magnifying glass with a question mark.",
-   "context": "Every measurement disturbs things a little. This card follows that idea down to the smallest force ever measured."
+   "context": "Every measurement disturbs things a little. This card follows that idea down to the smallest force ever measured.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -727,7 +743,7 @@
    "Pushpa carrying a heavy cloth bag of salt packets in her arms along the path at dawn.",
    "Ten salt packets laid out on a blanket, the porters bending over them counting.",
    "Kamla Didi's two-pan balance on a rock, five salt packets in one pan and an iron weight in the other, hanging level.",
-   "A new spring balance on a nail in the walnut tree, Pushpa checking the zero while the porters wait."
+   "A new spring balance hanging from a nail in the trunk of a walnut tree, pointer at the zero mark. Behind it a mountain path with a few cloth bundles waiting. Soft hill light. No people."
   ]
  },
  "games": [
@@ -919,39 +935,75 @@
       },
       {
        "f": "A sheet of paper resting on your hand",
-       "b": "About one twentieth of a newton"
+       "b": "About one twentieth of a newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A one-rupee coin resting on your hand",
-       "b": "About three hundredths of a newton"
+       "b": "About three hundredths of a newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tapping a phone screen",
-       "b": "About 1 newton"
+       "b": "About 1 newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small apple on your hand",
-       "b": "About 1 newton"
+       "b": "About 1 newton",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket ball on your hand",
-       "b": "About 1.6 newtons"
+       "b": "About 1.6 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Opening a kitchen drawer",
-       "b": "About 5 newtons"
+       "b": "About 5 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A 1 litre water bottle on your hand",
-       "b": "About 10 newtons"
+       "b": "About 10 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Opening a fridge door",
-       "b": "About 20 newtons"
+       "b": "About 20 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A full school bag on your back",
-       "b": "About 30 newtons"
+       "b": "About 30 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pet cat sitting on your lap",
@@ -975,11 +1027,19 @@
       },
       {
        "f": "A scooter standing on its wheels",
-       "b": "About 1,000 newtons"
+       "b": "About 1,000 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small car resting on the road",
-       "b": "About 10,000 newtons"
+       "b": "About 10,000 newtons",
+       "img": {
+        "src": "media/cards/measuring-forces-L3-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A big saltwater crocodile's bite",
@@ -1346,7 +1406,8 @@
      "context": "This is the last step of the coin-pull investigation. You say what you found, which numbers show it, and why."
     }
    ],
-   "problem": "Nobody can put a number on a push until we choose something to count. You will hang a cup from a notebook by a string, and drop coins in until the notebook starts to slide. One coin is your unit of pull. Then you will find out what happens when someone else counts with different coins."
+   "problem": "Nobody can put a number on a push until we choose something to count. You will hang a cup from a notebook by a string, and drop coins in until the notebook starts to slide. One coin is your unit of pull. Then you will find out what happens when someone else counts with different coins.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Invent a Unit: how many coins to pull a notebook?\": 3 notebooks of the same kind, about 30 coins of one kind, about 20 coins of a lighter kind, light paper or plastic cup, about 1 metre of thin string or thread, table with a straight edge, ruler and a round pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e1",
@@ -1596,7 +1657,8 @@
      }
     ]
    },
-   "problem": "A forcemeter shows a pull as a number of newtons. You will use one to measure how big a pull it takes to open a door, a drawer and other things at home. Then you will compare the numbers with your guesses."
+   "problem": "A forcemeter shows a pull as a number of newtons. You will use one to measure how big a pull it takes to open a door, a drawer and other things at home. Then you will compare the numbers with your guesses.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pull Detective: which pull at home is biggest?\": forcemeter, 30 cm piece of string tied in a loop, six things, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1730,7 +1792,8 @@
      "how": "e2"
     }
    ],
-   "problem": "A bathroom scale shows a number in kilograms, and most people think it shows how much of you there is. You will change how hard you press on the scale without changing yourself, and see what the number does."
+   "problem": "A bathroom scale shows a number in kilograms, and most people think it shows how much of you there is. You will change how hard you press on the scale without changing yourself, and see what the number does.",
+   "art": "A tidy flat-lay on a plain table of everything for \"What Does a Bathroom Scale Really Measure?\": bathroom scale, strong table or kitchen counter, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1906,7 +1969,8 @@
      }
     ]
    },
-   "problem": "Our hands judge how heavy something is, but a forcemeter measures how hard it pulls. You will make a big box and a small box pull the forcemeter by exactly the same amount. Then you will ask people which box feels heavier."
+   "problem": "Our hands judge how heavy something is, but a forcemeter measures how hard it pulls. You will make a big box and a small box pull the forcemeter by exactly the same amount. Then you will ask people which box feels heavier.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Can Your Hands Be Fooled? The Big Box and the Small Box\": forcemeter, small tin or steel container with a lid, big empty cardboard box, coins, string and sticky tape, 3 or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1988,7 +2052,8 @@
      "parent": "A forcemeter can give a number. It has a spring that stretches more when the pull is bigger, and it shows the pull in newtons. You will use one in the next activities."
     }
    ],
-   "problem": "A push or a pull is a force, and we need a way to tell how big it is. A balloon is one simple way, because it squashes more when the push is bigger. You will push five things with a balloon and put the pushes in order."
+   "problem": "A push or a pull is a force, and we need a way to tell how big it is. A balloon is one simple way, because it squashes more when the push is bigger. You will push five things with a balloon and put the pushes in order.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Squash-o-meter: how big is that push?\": balloon, five things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2075,7 +2140,8 @@
      "parent": "No. The Moon pulls about one sixth as hard as the Earth, so the apple would pull with about one sixth of a newton there. The apple itself has not changed."
     }
    ],
-   "problem": "The newton is the unit of force that people everywhere share, but it is hard to imagine. A small apple pulls on your hand with about 1 newton. You will hold things that pull with 1 newton and 10 newtons, so you can feel the size of each."
+   "problem": "The newton is the unit of force that people everywhere share, but it is hard to imagine. A small apple pulls on your hand with about 1 newton. You will hold things that pull with 1 newton and 10 newtons, so you can feel the size of each.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel One Newton\": sealed 100 gram packets, 1 litre bottle of water, 1 kilogram packet of rice, small apple. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2174,7 +2240,8 @@
      "parent": "Because the toothpick stands in front of the scale, it seems to sit on a different mark when you look from above or below. Only the level view is true. A real forcemeter's pointer also stands a little in front of its scale."
     }
    ],
-   "problem": "A forcemeter only gives a true number if you read it with care. You will make a paper forcemeter, and practise reading it at eye level, counting the small marks and saying the unit."
+   "problem": "A forcemeter only gives a true number if you read it with care. You will make a paper forcemeter, and practise reading it at eye level, counting the small marks and saying the unit.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Read It Right: the forcemeter drill\": strip of stiff card, second strip of card, ruler, toothpick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2256,7 +2323,8 @@
      "think": "If you pull on the door with 5 newtons, how hard is the door pulling you?",
      "parent": "The door pulls back with exactly the same force. Every pull comes with an equal pull back. Isaac Newton wrote this as his third law of motion. Another unit, called Pushes and pulls, explores it more."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tug of War on Two Forcemeters\": two forcemeters of the same range, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2366,7 +2434,8 @@
      }
     }
    ],
-   "problem": "Weight is the pull of a planet on a thing, and the Moon pulls less than the Earth. Your hand can feel this difference. You will feel how a tiffin of rice would pull on Earth, on the Moon and on Jupiter."
+   "problem": "Weight is the pull of a planet on a thing, and the Moon pulls less than the Earth. Your hand can feel this difference. You will feel how a tiffin of rice would pull on Earth, on the Moon and on Jupiter.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Tiffin on the Moon\": light plastic tiffin box, 1.5 kilograms of uncooked rice, kitchen scale. No scale? Use sealed packets with their weight printed on them instead, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2439,7 +2508,8 @@
      "parent": "Good answers: people keep coming back to a shop they trust, and cheating your neighbours is unfair."
     }
    ],
-   "problem": "A scale gives a number, but the number is only fair if someone has checked the scale against standard weights. In India, officers do this and put a seal on honest scales. You will visit a market and look for these seals."
+   "problem": "A scale gives a number, but the number is only fair if someone has checked the scale against standard weights. In India, officers do this and put a seal on honest scales. You will visit a market and look for these seals.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Checks the Scales? A market visit\": notebook and pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2560,7 +2630,8 @@
      "context": "This is the last step of the water-pull activity. You think about why water makes a unit anyone can share."
     }
    ],
-   "problem": "A child in another city cannot use your coins, but she can use water. You will start the same notebook sliding with water instead of coins. Then you will turn the millilitres of water into newtons, so your answer means the same to everyone."
+   "problem": "A child in another city cannot use your coins, but she can use water. You will start the same notebook sliding with water instead of coins. Then you will turn the millilitres of water into newtons, so your answer means the same to everyone.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Swap Coins for Water: a unit anyone can share\": notebook, something with millilitre marks: the measuring cap from a cough syrup bottle, jug of water, tray or a towel under the cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2731,7 +2802,8 @@
      "parent": "Two bands side by side stretch less, so the forcemeter can show bigger pulls. A thin band stretches more, so it can show smaller pulls more clearly."
     }
    ],
-   "problem": "A forcemeter is a spring with a scale beside it. You will build one from a rubber band and a strip of card. You will mark its scale with 100 gram packets, which each pull with about 1 newton, and then test it against a kitchen scale."
+   "problem": "A forcemeter is a spring with a scale beside it. You will build one from a rubber band and a strip of card. You will mark its scale with 100 gram packets, which each pull with about 1 newton, and then test it against a kitchen scale.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build Your Own Forcemeter\": strong rubber band, 30 cm strip of stiff card, paper clip, small polythene bag with handles, five sealed 100 gram packets of salt, drawing pin, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2816,7 +2888,8 @@
      "think": "Could you make a tool that shows the pull of one hair? What would you change?",
      "parent": "Good answers: make the ruler longer and thinner, or add a longer pointer, so that even a tiny pull moves it a visible amount."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Pull of a Sheet of Paper\": thin rubber bands or hair elastics, long plastic ruler, drinking straws, thread, pencil and some paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2901,7 +2974,8 @@
      "think": "Who should be allowed to check the scales: the shopkeeper, the buyers, or someone else?",
      "parent": "A good answer says someone who has nothing to gain, because a shopkeeper could cheat and a buyer could complain unfairly. In India, Legal Metrology officers do this with standard weights."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fair Check for Every Scale\": measuring jug with millilitre marks, empty plastic bottles of 500 millilitres and 1 litre, kitchen scale, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

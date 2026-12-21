@@ -1,0 +1,35 @@
+{
+ "unit": "sci.story-of-universe.galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "Picture the Sun as a grain of rava half a millimetre across, in Chennai. The next star would be another grain about 15 kilometres away, in a far suburb. A galaxy is mostly gaps."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The flow maps are least certain behind the dusty plane of the Milky Way, which hides the very region the flow points to. A later study suggested a larger basin and gave its own result only moderate confidence."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Keep the chana away from children under 5. Pick up every one afterwards. If a chana is swallowed and the child chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "Dried beans are a choking danger for children under 5. Keep them in a bowl and count them back at the end. If a bean is swallowed and the child chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.p",
+   "value": "A galaxy's central black hole weighs about a thousandth of its bulge of stars. A bigger bulge has a bigger black hole. Why is that surprising?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.who",
+   "value": "A team working with newer flow maps, in a later study"
+  }
+ ]
+}

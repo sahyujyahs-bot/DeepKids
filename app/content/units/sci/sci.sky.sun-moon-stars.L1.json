@@ -68,7 +68,8 @@
      "explanation": "Honour Surya as the giver of light and life. Astronomers today say the Sun is a star, a ball of gas that burns by joining atoms together."
     }
    ],
-   "art": "Two steel bowls on a floor: one in a sun patch with a small puddle and a tiny piece of ice, one in the shade with an ice cube still nearly whole."
+   "art": "Two steel bowls on a floor: one in a sun patch with a small puddle and a tiny piece of ice, one in the shade with an ice cube still nearly whole.",
+   "tier": "req"
   },
   {
    "concept": "The Moon shines with the Sun's light",
@@ -91,7 +92,8 @@
      "explanation": "Said Moon light is sunlight bouncing off its dust and rock. That is why its bright part always faces the Sun."
     }
    ],
-   "art": "The Sun on the left shining a beam of light onto a grey Moon, and the light bouncing from the Moon down to a girl on a balcony at night."
+   "art": "The Sun on the left shining a beam of light onto a grey Moon, and the light bouncing from the Moon down to a girl on a balcony at night.",
+   "tier": "req"
   },
   {
    "concept": "The stars are in the sky in the daytime too",
@@ -114,7 +116,8 @@
      "explanation": "Can see the planet Venus in the daytime if they know where to look, and telescopes can show bright stars in daylight. The stars never switch off."
     }
    ],
-   "art": "Two pictures of the same sky: a bright blue day sky with the stars drawn very faintly as dotted outlines, and the dark night sky with the same stars shining clearly."
+   "art": "Two pictures of the same sky: a bright blue day sky with the stars drawn very faintly as dotted outlines, and the dark night sky with the same stars shining clearly.",
+   "tier": "rec"
   },
   {
    "concept": "Why a city sky shows fewer stars",
@@ -137,7 +140,8 @@
      "explanation": "Roll their dung balls in straight lines by the light of the Milky Way. Researchers found in 2013 that they lose their way when the sky is too bright. Light pollution affects other living beings."
     }
    ],
-   "art": "Two night skies side by side: over a city of bright tall buildings only three stars, and over a dark village with small huts a sky full of stars."
+   "art": "Two night skies side by side: over a city of bright tall buildings only three stars, and over a dark village with small huts a sky full of stars.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -441,7 +445,8 @@
       "why": "The torch kept shining all the time. By the sunny window there was so much light around it that the small star was hard to see. The real stars are hidden in the day sky in the same way."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Do the Stars Go in the Day? The torch star test\": torch, piece of cardboard from an old box, rubber band or some tape, thin paper, sharp pencil, bright place in the day: next, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -580,7 +585,8 @@
       "why": "Sunshine brings heat from the Sun. The ice in the sunshine gets more heat, so it melts first."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun or Shade: which ice cube melts first?\": two ice cubes of the same size, two small steel bowls or katoris that are the same, sunny spot: a patch of sunshine on the floor, shady spot in the same room or on the same balcony, clock or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -669,7 +675,8 @@
      ],
      "parent": "Do not give answers. Write the guesses down, and check them at the window tonight. The torch star test will help your child find out where the stars are in the day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Is in the Sky Right Now? A window look\": nothing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -748,7 +755,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Star Count: lights on, lights off\": window or a balcony with some open sky, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -836,7 +844,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Loves the Sunshine? A window hunt\": nothing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -861,11 +870,19 @@
       },
       {
        "f": "A bright blue sky",
-       "b": "DAY. Sunlight lights up the air and makes the sky blue."
+       "b": "DAY. Sunlight lights up the air and makes the sky blue.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Many twinkling stars",
-       "b": "NIGHT is when we can see them. The stars are there all day too, but the bright sky hides them."
+       "b": "NIGHT is when we can see them. The stars are there all day too, but the bright sky hides them.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A full Moon",
@@ -877,11 +894,19 @@
       },
       {
        "f": "A pale half Moon",
-       "b": "BOTH. A half Moon can often be seen in the afternoon sky, and in the evening too."
+       "b": "BOTH. A half Moon can often be seen in the afternoon sky, and in the evening too.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clothes drying in the sunshine",
-       "b": "DAY. The Sun's heat dries them."
+       "b": "DAY. The Sun's heat dries them.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An owl hunting",
@@ -901,15 +926,27 @@
       },
       {
        "f": "Street lights switched on",
-       "b": "NIGHT. We switch on lights when the Sun's light is gone."
+       "b": "NIGHT. We switch on lights when the Sun's light is gone.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shadow on the floor from the window",
-       "b": "DAY. Sunlight through the window makes the shadow."
+       "b": "DAY. Sunlight through the window makes the shadow.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clouds",
-       "b": "BOTH. Clouds float in the sky by day and by night."
+       "b": "BOTH. Clouds float in the sky by day and by night.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bat flying",
@@ -921,7 +958,11 @@
       },
       {
        "f": "Fireflies flashing",
-       "b": "NIGHT. Fireflies make their own light. We see it best in the dark."
+       "b": "NIGHT. Fireflies make their own light. We see it best in the dark.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -983,15 +1024,27 @@
      "items": [
       {
        "f": "Sun up!",
-       "b": "Stand tall and stretch your arms wide. Light and heat are coming."
+       "b": "Stand tall and stretch your arms wide. Light and heat are coming.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sun down!",
-       "b": "Crouch down low. It is getting dark."
+       "b": "Crouch down low. It is getting dark.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stars at night!",
-       "b": "Open and close your fingers fast, like twinkling stars."
+       "b": "Open and close your fingers fast, like twinkling stars.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stars in the day!",
@@ -999,11 +1052,19 @@
       },
       {
        "f": "The Moon!",
-       "b": "Make a big circle with your arms. Turn your face towards the paper Sun, because your light comes from the Sun."
+       "b": "Make a big circle with your arms. Turn your face towards the paper Sun, because your light comes from the Sun.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot sunshine!",
-       "b": "Fan your face. Phew, it is warm."
+       "b": "Fan your face. Phew, it is warm.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Into the shade!",
@@ -1011,15 +1072,27 @@
       },
       {
        "f": "Ice in the sun!",
-       "b": "Melt slowly down to the floor."
+       "b": "Melt slowly down to the floor.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crow in the morning sun!",
-       "b": "Puff yourself up and flap once. Warm feathers!"
+       "b": "Puff yourself up and flap once. Warm feathers!",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plant by the window!",
-       "b": "Lean your whole body towards the window, like leaves turning to the light."
+       "b": "Lean your whole body towards the window, like leaves turning to the light.",
+       "img": {
+        "src": "media/cards/sun-moon-stars-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1202,7 +1275,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Day Sky and Night Sky Book\": two sheets of paper, crayons, window or a balcony, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1288,7 +1362,8 @@
       "why": "The roof blocks the sunshine. The ice sits in shade, so less of the Sun's heat reaches it."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Save the Ice Cube from the Sunshine (if you have a sunny spot)\": two ice cubes of the same size, two small steel bowls, sunny spot, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

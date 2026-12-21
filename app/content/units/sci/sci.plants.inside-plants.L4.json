@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That plants are made of cells has been seen under microscopes for more than 350 years and is agreed. Whether the cell or the whole plant is the true unit is argued, and a later card gives both sides.",
    "art": "A hibiscus leaf with a magnifying circle showing it packed with tiny box-shaped rooms, and a second circle showing one room with green dots inside.",
-   "context": "This card says what a cell is and how small it is, so that the rest of the lesson has its main word."
+   "context": "This card says what a cell is and how small it is, so that the rest of the lesson has its main word.",
+   "tier": "req"
   },
   {
    "concept": "Inside a plant cell: a thin skin, a living jelly and a nucleus",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These parts can be seen and photographed, and their jobs have been tested many times. There is one view on what they are.",
    "art": "One plant cell cut open like a box, with labels on the wall, the thin membrane just inside it, the clear cytoplasm with arrows showing it streaming, and a round nucleus.",
-   "context": "This card opens one cell to show that a cell is alive and has working parts."
+   "context": "This card opens one cell to show that a cell is alive and has working parts.",
+   "tier": "req"
   },
   {
    "concept": "Every plant cell lives inside a stiff wall, and animal cells have no wall",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "That plant cells have walls and animal cells do not is seen in every sample and is agreed.",
    "art": "A round soft animal cell beside a box-shaped plant cell, the plant cell drawn as a balloon pressed inside a cardboard box.",
-   "context": "This card gives the main difference between plant and animal cells, and why a plant can stand without bones."
+   "context": "This card gives the main difference between plant and animal cells, and why a plant can stand without bones.",
+   "tier": "req"
   },
   {
    "concept": "The wall is made of cellulose, the same material as paper and cotton",
@@ -80,7 +83,11 @@
    "perspectives": [],
    "one_view": "What cellulose is and how its chains are built is settled chemistry. How the cell lays the threads in exactly the right directions is still being worked out.",
    "art": "A chain of beads becoming a bundle, the bundle becoming a thread, and threads laid crosswise into a sheet, beside a cotton boll, a sheet of paper and a log.",
-   "context": "This card says what the cell wall is made of, and shows that familiar things are made of it."
+   "context": "This card says what the cell wall is made of, and shows that familiar things are made of it.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Water pressing on the walls from inside keeps a plant firm",
@@ -95,7 +102,8 @@
    "perspectives": [],
    "one_view": "Turgor is measured directly with fine glass probes pushed into single cells, and is agreed. How a root takes water in from the soil is taught in another lesson.",
    "art": "Two rows of cells: in the first each cell has a fat blue sac pressing against its wall and the leaf above stands flat, and in the second the sacs are shrunken and the leaf hangs down.",
-   "context": "This card explains why a watered plant is firm and a dry plant droops, using water pressure inside each cell."
+   "context": "This card explains why a watered plant is firm and a dry plant droops, using water pressure inside each cell.",
+   "tier": "req"
   },
   {
    "concept": "Green cells hold chloroplasts, who are descended from free-living bacteria",
@@ -118,7 +126,8 @@
     }
    ],
    "art": "A leaf cell with many green lens-shaped bodies inside, and beside it a free-swimming green bacterium of the same shape, joined by a dotted arrow marked 'very long ago'.",
-   "context": "This card explains what makes a leaf green, and tells how a woman scientist's rejected idea about it turned out to be right."
+   "context": "This card explains what makes a leaf green, and tells how a woman scientist's rejected idea about it turned out to be right.",
+   "tier": "rec"
   },
   {
    "concept": "Cells of one kind, working together, form a tissue",
@@ -141,7 +150,8 @@
     }
    ],
    "art": "A slice across a young stem, with the outer skin layer, the pale packing inside and a ring of darker pipe bundles each labelled.",
-   "context": "This card moves from single cells to groups of cells, and names the three tissue systems."
+   "context": "This card moves from single cells to groups of cells, and names the three tissue systems.",
+   "tier": "req"
   },
   {
    "concept": "Leaf skin under a microscope: cells that lock together like a jigsaw, under a coat of wax",
@@ -156,7 +166,8 @@
    "perspectives": [],
    "one_view": "This is what the skin of a leaf looks like, and anyone with a microscope can check it.",
    "art": "A microscope view of leaf skin: clear wavy-edged cells fitted together like a jigsaw, with five or six pairs of small green bean-shaped cells scattered among them.",
-   "context": "This card describes what you see when leaf skin is looked at under a microscope."
+   "context": "This card describes what you see when leaf skin is looked at under a microscope.",
+   "tier": "opt"
   },
   {
    "concept": "Stomata are pores, and two guard cells open and close each one",
@@ -179,7 +190,8 @@
     }
    ],
    "art": "Two drawings of one stoma: closed, with two straight slack guard cells touching, and open, with two swollen curved guard cells and a gap between them, arrows showing water going in.",
-   "context": "This card explains what a stoma is and how the two guard cells open and shut it."
+   "context": "This card explains what a stoma is and how the two guard cells open and shut it.",
+   "tier": "req"
   },
   {
    "concept": "A leaf cannot take in air without losing water",
@@ -195,7 +207,11 @@
    "perspectives": [],
    "one_view": "Open stomata let water out. This is measured with instruments clipped to leaves, and it is agreed. Whether transpiration is only a cost to the plant, or also useful, is discussed. It cools the leaf and helps carry minerals up.",
    "art": "A cut-away leaf with an open pore, a red arrow of carbon dioxide going in and many blue arrows of water vapour going out.",
-   "context": "This card gives the central trade of a leaf: opening for air means losing water."
+   "context": "This card gives the central trade of a leaf: opening for air means losing water.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Different plants place and time their stomata differently, and old leaves record old air",
@@ -210,7 +226,8 @@
    "perspectives": [],
    "one_view": "These patterns are observed and agreed. How a growing leaf 'knows' how many stomata to make is partly understood. Older leaves on the same plant sense the air and send a signal to the young ones.",
    "art": "Four leaves in a row, a hibiscus with dots underneath, a lotus with dots on top, a rice leaf with dots on both sides and a cactus with a moon above it.",
-   "context": "This card shows that stomata differ from plant to plant, and that old leaves keep a record of the air they grew in."
+   "context": "This card shows that stomata differ from plant to plant, and that old leaves keep a record of the air they grew in.",
+   "tier": "opt"
   },
   {
    "concept": "Xylem is a set of pipes that carries water and minerals up from the roots",
@@ -225,7 +242,8 @@
    "perspectives": [],
    "one_view": "What xylem is and what it carries are agreed. How the water is moved up it is the debate, and a later card gives it.",
    "art": "A stem cut lengthways showing a column of cells with thick ringed walls and no end walls, with blue arrows going up through it.",
-   "context": "This card introduces the water pipes, briefly, because the next cards depend on them."
+   "context": "This card introduces the water pipes, briefly, because the next cards depend on them.",
+   "tier": "rec"
   },
   {
    "concept": "Phloem is a set of living pipes that carries sugar to wherever the plant needs it",
@@ -252,7 +270,8 @@
     }
    ],
    "art": "A stem cut lengthways with a column of living cells joined by sieve plates, orange arrows running both down to a root and up to a fruit.",
-   "context": "This card explains how sugar travels, and says honestly that the accepted explanation is still being tested."
+   "context": "This card explains how sugar travels, and says honestly that the accepted explanation is still being tested.",
+   "tier": "rec"
   },
   {
    "concept": "How does water reach the top of a tall tree? We think the leaves pull it up, and not everyone has agreed",
@@ -279,7 +298,11 @@
     }
    ],
    "art": "A tall tree with a single blue thread running from a root hair to a leaf pore, a small Sun pulling water vapour off the leaf, and a drinking straw beside the trunk marked '10 metres at most'.",
-   "context": "This card gives the main explanation of how water climbs a tree, the evidence, and the scientists who questioned it, including J. C. Bose."
+   "context": "This card gives the main explanation of how water climbs a tree, the evidence, and the scientists who questioned it, including J. C. Bose.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Roots also push water up a little",
@@ -294,7 +317,8 @@
    "perspectives": [],
    "one_view": "Root pressure is measured directly and is agreed to be real and small. Its part in repairing the pipes is still studied.",
    "art": "A grass blade at dawn with a clear drop at the very tip, and a small arrow from the root upward marked 'push'.",
-   "context": "This card adds the second, smaller force that moves water in a plant, and shows where to see it."
+   "context": "This card adds the second, smaller force that moves water in a plant, and shows where to see it.",
+   "tier": "opt"
   },
   {
    "concept": "New cells are made only at growing points, and one plant cell can sometimes rebuild a whole plant",
@@ -309,7 +333,8 @@
    "perspectives": [],
    "one_view": "Where plants make new cells is seen directly and is agreed. What decides the job each new cell takes is partly known and is an active field of study.",
    "art": "A root tip cut lengthways: small square dividing cells at the tip, long stretched cells behind, and further back skin cells each with one long hair reaching into soil.",
-   "context": "This card says where a plant's new cells come from and how one cell can hold the plan of the whole plant."
+   "context": "This card says where a plant's new cells come from and how one cell can hold the plan of the whole plant.",
+   "tier": "opt"
   },
   {
    "concept": "Is a plant many cells, or one body divided into rooms?",
@@ -336,7 +361,8 @@
     }
    ],
    "art": "A row of plant cells with thin threads passing through the walls from one cell to the next, and beside it a long feathery seaweed labelled 'one cell'.",
-   "context": "This card gives a debate that most school books leave out: whether the cell or the whole plant is the true unit."
+   "context": "This card gives a debate that most school books leave out: whether the cell or the whole plant is the true unit.",
+   "tier": "rec"
   },
   {
    "concept": "A plant senses and decides, pore by pore",
@@ -359,7 +385,8 @@
     }
    ],
    "art": "A pair of guard cells drawn large, with four small arrows arriving from a sun, a root, a dry wind and a cloud of carbon dioxide, and the pore half open.",
-   "context": "This card looks at the stoma as a place where a plant takes in information and acts. It gives the old Indian view and the cautious scientific one."
+   "context": "This card looks at the stoma as a place where a plant takes in information and acts. It gives the old Indian view and the cautious scientific one.",
+   "tier": "opt"
   },
   {
    "concept": "When a water thread snaps, a pipe fills with air, and nobody is sure how plants mend it",
@@ -382,7 +409,8 @@
     }
    ],
    "art": "Three xylem pipes side by side, two filled with blue water and the middle one holding a long silver bubble, with a fine mesh drawn in the pits between them.",
-   "context": "This card shows a part of plant science that is not settled: what happens when a water pipe breaks."
+   "context": "This card shows a part of plant science that is not settled: what happens when a water pipe breaks.",
+   "tier": "opt"
   },
   {
    "concept": "People build with plant cell walls, and engineers copy the pipes",
@@ -396,8 +424,9 @@
    ],
    "perspectives": [],
    "one_view": "These uses are facts of craft and industry. People do argue about how much wood and paper can be used while leaving enough forest standing.",
-   "art": "A row of things made of cell walls: a coir rope, a cotton towel, a jute bag, a bamboo ladder, a notebook and a wooden door, each with a small circle showing its fibres.",
-   "context": "This card connects cell walls and pipes to things in the child's home, and to machines built on the same ideas."
+   "art": "A neat row of six things made of cell walls: a coir rope, a cotton towel, a jute bag, a bamboo ladder, a notebook and a wooden door. Each has a small magnified circle showing its fibres. Labels: coir, cotton, jute, bamboo, paper, wood.",
+   "context": "This card connects cell walls and pipes to things in the child's home, and to machines built on the same ideas.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -689,7 +718,7 @@
    "term": "Cell",
    "meaning": "A tiny living room. Every plant is built from cells, and each cell is alive.",
    "example": "The skin of an onion is a sheet of cells laid side by side, like faint bricks.",
-   "art": "A sheet of onion skin with a magnified circle showing rows of small cells."
+   "art": "A sheet of onion skin peeled on a glass slide, with a magnified circle showing rows of small rectangular cells fitted together like faint bricks, each with a dot in the middle. Label: cell."
   },
   {
    "term": "Microscope",
@@ -701,175 +730,175 @@
    "term": "Cell membrane",
    "meaning": "A very thin skin round the living part of a cell. The membrane chooses what may go in and out.",
    "example": "A cell lets water in and keeps many other things out, because of the membrane.",
-   "art": "A cell cut open to show a thin line just inside the wall."
+   "art": "One plant cell cut open: the cell wall on the outside, and just inside it a thin line, the cell membrane, drawn in a different colour hugging the jelly. Small arrows crossing it, some stopped. Label: cell membrane."
   },
   {
    "term": "Cytoplasm",
    "meaning": "The clear living jelly inside a cell, where the cell's work is done.",
    "example": "In the leaf cells of a water plant, the cytoplasm streams slowly round the edge.",
-   "art": "A cell with swirling arrows inside the jelly."
+   "art": "A plant cell with clear jelly inside, with swirling arrows streaming round the edge of the jelly, round the big central sac. Label: cytoplasm."
   },
   {
    "term": "Nucleus",
    "meaning": "A rounded body in a cell that holds the cell's instructions.",
    "example": "Every cell of an orchid leaf has a nucleus.",
-   "art": "A cell with a round body near the middle labelled nucleus."
+   "art": "A plant cell with a round body near the middle drawn in dark colour and a few lines of writing like instructions inside it, with the jelly around it. Label: nucleus."
   },
   {
    "term": "DNA",
    "meaning": "A long molecule that carries the instructions for building and running a living cell.",
    "example": "DNA in the nucleus of a root cell tells the cell how to grow.",
-   "art": "A twisted ladder drawn inside a cell nucleus."
+   "art": "A cell with its nucleus enlarged in a magnified circle, inside which is a long twisted ladder, two spiral strands joined by short rungs. Label: DNA."
   },
   {
    "term": "Molecule",
    "meaning": "A tiny piece of matter made of atoms joined together, far too small to see.",
    "example": "A molecule of water is made of three atoms joined together.",
-   "art": "A water molecule drawn as three joined balls."
+   "art": "A water molecule drawn as three joined balls: one large red ball joined to two small white balls in a V shape. Beside it a drop of water with a tiny circle pointing to the molecule. Label: molecule."
   },
   {
    "term": "Cell wall",
    "meaning": "A stiff layer that a plant cell builds round the outside of the cell membrane.",
    "example": "A raw carrot snaps because its cell walls break.",
-   "art": "A cell like a balloon inside a cardboard box, with the box labelled wall."
+   "art": "A balloon inside a cardboard box, drawn in cross-section, with the balloon pressing against all four sides of the box. Beside it a plant cell in the same arrangement: soft membrane inside, stiff wall outside. Labels: wall, membrane."
   },
   {
    "term": "Cellulose",
    "meaning": "A tough material that plants build from sugar into long threads. Most plant cell walls are made of it.",
    "example": "Cotton is almost pure cellulose.",
-   "art": "A cotton boll with a magnified circle showing long threads."
+   "art": "A cotton boll bursting open with white fluff on the plant, and a magnified circle showing long thin threads lying side by side. Label: cellulose."
   },
   {
    "term": "Lignin",
    "meaning": "A hard material that fills the walls of wood cells and makes them stiff and waterproof.",
    "example": "Lignin makes the trunk of a tree hard.",
-   "art": "A tree trunk cut across with the wood cells shaded dark."
+   "art": "A tree trunk cut across showing rings, with the wood cells in the middle shaded dark brown and a magnified circle of thick-walled dark cells. Label: lignin."
   },
   {
    "term": "Fibre",
    "meaning": "A long, thick-walled plant cell, or a bundle of them, used for making rope, cloth or paper.",
    "example": "Jute and coir are plant fibres.",
-   "art": "A coil of jute rope beside a coir mat."
+   "art": "A coil of jute rope beside a brown coir mat on a floor, each with a magnified circle showing long, thick-walled threads. Label: fibre."
   },
   {
    "term": "Vacuole",
    "meaning": "A large sac of watery sap inside a grown plant cell.",
    "example": "When a plant has enough water, each vacuole is full and presses on the wall.",
-   "art": "A plant cell with a big blue sac filling most of the space."
+   "art": "A plant cell drawn as a box with a big blue sac filling most of the space, and the jelly squeezed into a thin layer at the edge, with the nucleus pressed to one side. Label: vacuole."
   },
   {
    "term": "Turgor",
    "meaning": "The pressing of the full vacuole against the cell wall, which makes the cell tight and firm.",
    "example": "Turgor keeps a fresh coriander stalk standing up.",
-   "art": "A tight cell pressing outwards on its wall, with small arrows."
+   "art": "A tight, plump cell pressing outwards on its wall, with short arrows pointing outward from the blue sap inside to the wall and a few small arrows pointing inward from the wall. Label: turgor."
   },
   {
    "term": "Wilting",
    "meaning": "Drooping of a plant when its cells lose water and go slack.",
    "example": "A coriander bunch left on the counter wilts by evening.",
-   "art": "Two coriander bunches, one standing and one drooping."
+   "art": "Two coriander bunches side by side in glasses, the left standing straight with fresh bright leaves, the right with stalks and leaves drooping over the rim. Label: wilting."
   },
   {
    "term": "Chloroplast",
    "meaning": "A small green body inside a leaf cell where sunlight is used to make sugar.",
    "example": "Chloroplasts make a leaf green.",
-   "art": "A leaf cell with small green ovals in it."
+   "art": "A leaf cell drawn as a box with several small green ovals in the jelly near the wall, and a ray of sunlight arriving at the cell from above. Label: chloroplast."
   },
   {
    "term": "Carbon dioxide",
    "meaning": "A gas in the air that plants use, with water and sunlight, to make sugar. People and other animals breathe it out.",
    "example": "A leaf takes in carbon dioxide through its pores.",
-   "art": "Arrows carrying gas into a leaf, labelled carbon dioxide."
+   "art": "A cross-section of a leaf with arrows carrying invisible gas in through small pores on the underside, labelled carbon dioxide, and a sun above. Arrows are small blue dots."
   },
   {
    "term": "Bacteria",
    "meaning": "Tiny living beings, each a single cell, found almost everywhere.",
    "example": "Bacteria in curd turn milk into curd.",
-   "art": "A bowl of curd with a magnified circle of small cells."
+   "art": "A steel bowl of curd with a spoon, and a magnified circle showing many tiny single cells of bacteria in the curd. Label: bacteria."
   },
   {
    "term": "Tissue",
    "meaning": "A group of similar cells that do one job together.",
    "example": "The strings in a drumstick are tissue that carries water and sugar.",
-   "art": "A group of matching cells outlined together in a leaf drawing."
+   "art": "A leaf drawing in cross-section with a group of matching cells outlined together in one colour, cells all the same size and shape. Label: tissue."
   },
   {
    "term": "Epidermis",
    "meaning": "The skin of a plant, usually one layer of cells thick.",
    "example": "The epidermis of a leaf covers the whole surface.",
-   "art": "A leaf cut across with a thin outer layer coloured."
+   "art": "A leaf cut across in section: the single thin layer of cells at the top and bottom, the epidermis, coloured, and the green middle left pale. Label: epidermis."
   },
   {
    "term": "Cuticle",
    "meaning": "A thin waxy layer over the skin of a leaf that water cannot pass through.",
    "example": "Water rolls off a lotus leaf in drops because of the cuticle.",
-   "art": "Drops of water rolling off a lotus leaf."
+   "art": "A round lotus leaf with drops of water rolling off its surface, and a magnified circle at the surface showing a thin waxy layer on top of the cells. Label: cuticle."
   },
   {
    "term": "Stoma",
    "meaning": "A tiny pore in the skin of a leaf, with two guard cells beside it. More than one are called stomata.",
    "example": "The underside of a leaf can have hundreds of stomata in each square millimetre.",
-   "art": "A leaf skin picture with a pore between two bean-shaped cells."
+   "art": "A magnified picture of a leaf skin: a small pore with two curved bean-shaped cells on either side of it, and ordinary cells around them. Label: stoma."
   },
   {
    "term": "Guard cell",
    "meaning": "One of a pair of bean-shaped cells that open and close a stoma.",
    "example": "In light, the guard cells swell and the pore opens.",
-   "art": "Two bean-shaped cells with a gap between them."
+   "art": "Two bean-shaped cells with a gap open between them, drawn in two states: left, cells slack and pore closed, right, cells swollen and pore wide open. Label: guard cells."
   },
   {
    "term": "Potassium",
    "meaning": "A mineral that moves into guard cells to open a stoma.",
    "example": "Potassium flows into the guard cells and water follows.",
-   "art": "Small dots moving into a guard cell with an arrow."
+   "art": "Two guard cells with a pore between them; small dots of potassium are shown moving into the guard cells with arrows, and drops of water following the dots. Label: potassium."
   },
   {
    "term": "Mineral",
    "meaning": "A solid natural material found in rock and soil, such as salt or potassium compounds. Plants take up minerals in water.",
    "example": "Salt is a mineral, and plants take up other minerals through their roots.",
-   "art": "A grain of salt beside a rock with a root reaching into soil."
+   "art": "A grain of salt on a table beside a lump of rock, and a plant root reaching into soil nearby, with a few dots moving from the soil into the root. Label: mineral."
   },
   {
    "term": "Vapour",
    "meaning": "A substance in the form of a gas, such as water vapour.",
    "example": "Steam above a pot is water vapour that has cooled into tiny drops.",
-   "art": "A pot with a cloud above it."
+   "art": "A steaming pot on a stove with a small cloud of water vapour rising above it, and tiny drops forming at the edge of the cloud. Label: vapour."
   },
   {
    "term": "Evaporate",
    "meaning": "To change from a liquid into a gas.",
    "example": "Wet clothes dry on a line because the water evaporates.",
-   "art": "A wet cloth on a line with small arrows leaving it."
+   "art": "A wet cloth hanging on a line in the sun with small wavy arrows leaving it into the air, and a drying patch at the top. Label: evaporate."
   },
   {
    "term": "Transpiration",
    "meaning": "The loss of water as vapour from a plant, mostly through open stomata.",
    "example": "A large tree gives off many litres of water through its leaves on a hot day.",
-   "art": "A tree with small arrows rising from every leaf."
+   "art": "A big tree in sun with small wavy arrows rising into the air from every leaf. Several arrows come from each leaf, drawn light blue. Label: transpiration."
   },
   {
    "term": "Xylem",
    "meaning": "The tissue that carries water and minerals up from the roots. Its pipes are the empty walls of dead cells.",
    "example": "The wood of a tree is xylem.",
-   "art": "A tree with blue lines running from the roots to the leaves."
+   "art": "A tree in section with blue lines running upward from the roots, through the trunk, to the leaves, with arrows pointing up. Label: xylem."
   },
   {
    "term": "Phloem",
    "meaning": "The tissue that carries sugar from the leaves to the parts that need it. Its pipe cells stay alive.",
    "example": "Phloem carries sugar to a ripening mango.",
-   "art": "A tree with orange lines running from the leaves to the roots and fruit."
+   "art": "A tree in section with orange lines running from the leaves down the trunk to the roots and also to a fruit, with arrows pointing down. Label: phloem."
   },
   {
    "term": "Sap",
    "meaning": "The watery liquid inside a plant.",
    "example": "Clear sap wells up from a cut banana stump.",
-   "art": "A cut stem with a drop of clear liquid at its end."
+   "art": "A cut banana stump with a drop of clear liquid at the cut end, and a magnified circle showing tubes inside full of sap. Label: sap."
   },
   {
    "term": "Cohesion",
    "meaning": "The way water molecules cling to each other.",
    "example": "Cohesion holds the water in a xylem pipe together like a thread.",
-   "art": "A thin thread of water with the molecules shown as linked dots."
+   "art": "A thin thread of water drawn stretched between two points, shown magnified as a chain of linked dots holding on to each other. Label: cohesion."
   },
   {
    "term": "Tension",
@@ -881,73 +910,73 @@
    "term": "Root pressure",
    "meaning": "A gentle push from the roots on the water in the xylem.",
    "example": "Root pressure pushes sap up a short plant at night.",
-   "art": "Roots with small arrows pushing water upwards."
+   "art": "Roots in soil with small arrows at the root tips pushing water gently upwards inside the stem, and a tiny sleeping moon to show night. Label: root pressure."
   },
   {
    "term": "Guttation",
    "meaning": "Drops of water pushed out through special pores at the edge of a leaf, usually at night or very early morning.",
    "example": "Drops stand along the edges of a colocasia leaf at sunrise.",
-   "art": "A leaf edge with a row of small drops."
+   "art": "The edge of a colocasia leaf at sunrise with a row of round water drops standing along the edge, each beside a tiny pore. Label: guttation."
   },
   {
    "term": "Meristem",
    "meaning": "A place in a plant where cells keep dividing to make new cells.",
    "example": "The tip of every root has a meristem.",
-   "art": "A root tip with a few small young cells shaded."
+   "art": "A root tip in section, with a thimble-like cap on the end and a few small young cells shaded in a darker colour just behind it. Label: meristem."
   },
   {
    "term": "Root hair",
    "meaning": "A very thin outgrowth from a root skin cell that reaches into the soil.",
    "example": "Root hairs take up water from the soil.",
-   "art": "A root with fine hairs spreading into soil."
+   "art": "A root in soil with many fine, thin hairs spreading out into the soil crumbs, and a magnified circle showing one hair growing from a root cell. Label: root hair."
   },
   {
    "term": "Cambium",
    "meaning": "A thin layer of dividing cells under the bark that makes a trunk thicker each year.",
    "example": "The cambium adds new xylem inside and new phloem outside.",
-   "art": "A tree trunk cut across with a thin ring coloured."
+   "art": "A tree trunk cut across with a thin ring of cambium coloured bright green just under the bark, with xylem arrow inward and phloem arrow outward. Label: cambium."
   },
   {
    "term": "Plasmodesmata",
    "meaning": "Very fine channels through the walls between plant cells that join their living jelly.",
    "example": "Sugar and signals can pass from one cell to the next through plasmodesmata.",
-   "art": "Two cells with thin threads running through the wall between them."
+   "art": "Two plant cells side by side with a thick wall between them, and several very thin threads of jelly passing through the wall to join the two cells. Label: plasmodesmata."
   },
   {
    "term": "Embolism",
    "meaning": "A bubble of air or vapour that blocks a xylem pipe.",
    "example": "In a drought, a bubble can block a xylem pipe so that no water flows through.",
-   "art": "A xylem pipe with an air bubble in it."
+   "art": "A single xylem pipe in section with water in it, and an air bubble stuck in the middle of the pipe, blocking the flow. Arrow showing water stopped. Label: embolism."
   },
   {
    "term": "Starch",
    "meaning": "A store of sugar that plants keep in their cells, in a form that does not dissolve in water.",
    "example": "A potato is full of starch.",
-   "art": "A cut potato with a magnified circle of small grains."
+   "art": "A cut potato half with a magnified circle showing many small starch grains packed inside the cells. Label: starch."
   },
   {
    "term": "Fossil",
    "meaning": "A trace of old life kept in rock, such as a leaf, a shell or a bone.",
    "example": "A leaf pressed into stone shows a plant who lived long ago.",
-   "art": "A grey rock with the print of a leaf in it."
+   "art": "A grey rock with the print of a leaf in it, a shell print beside it, and a small bone shape. Label: fossil."
   },
   {
    "term": "Energy",
    "meaning": "A word for what lets anything move, grow or change. Science uses it all the time, but has no final definition of what energy is.",
    "example": "A leaf uses the energy of sunlight to make sugar.",
-   "art": "Sunlight falling on a green leaf with an arrow into a small sugar drawing."
+   "art": "Bright sunlight rays falling from a drawn sun onto a green leaf in the centre, with a thick arrow from the leaf to a small sugar cube drawn beside it, and a plain label under the arrow. Label: energy of sunlight to sugar."
   },
   {
    "term": "Pressure",
    "meaning": "A push on a surface or on the inside of something, spread over its area.",
    "example": "Air pressure keeps a balloon firm, and water pressure keeps a plant cell firm.",
-   "art": "A balloon with small arrows pushing outwards."
+   "art": "A balloon with small arrows pushing outwards on its skin from the air inside, and a plant cell with similar arrows pushing outwards from the water. Label: pressure."
   },
   {
    "term": "Sugar",
    "meaning": "A sweet substance that plants make in their leaves from carbon dioxide and water, using sunlight.",
    "example": "Cane juice is rich in sugar, which the plant made in its leaves.",
-   "art": "A leaf with an arrow to a sugarcane stalk."
+   "art": "A green leaf on the left, with a small sugar cube drawn inside it, and a thick arrow running down to a tall sugarcane stalk on the right with a few drops of juice at the cut end. Label: sugar."
   }
  ],
  "games": [
@@ -982,7 +1011,11 @@
      "items": [
       {
        "f": "Part: Cell wall.",
-       "b": "Set 1: Cell wall. This card names the part."
+       "b": "Set 1: Cell wall. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Holds the cell firm. It is built from cellulose.",
@@ -990,11 +1023,19 @@
       },
       {
        "f": "Place: Outside the membrane of every plant cell.",
-       "b": "Set 1: Cell wall. This card gives the place."
+       "b": "Set 1: Cell wall. This card gives the place.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Part: Vacuole.",
-       "b": "Set 2: Vacuole. This card names the part."
+       "b": "Set 2: Vacuole. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Holds watery sap. When it is full, it presses the cell tight.",
@@ -1006,31 +1047,59 @@
       },
       {
        "f": "Part: Chloroplast.",
-       "b": "Set 3: Chloroplast. This card names the part."
+       "b": "Set 3: Chloroplast. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Uses sunlight to make sugar.",
-       "b": "Set 3: Chloroplast. This card gives the job."
+       "b": "Set 3: Chloroplast. This card gives the job.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Place: Small green bodies inside leaf cells.",
-       "b": "Set 3: Chloroplast. This card gives the place."
+       "b": "Set 3: Chloroplast. This card gives the place.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Part: Nucleus.",
-       "b": "Set 4: Nucleus. This card names the part."
+       "b": "Set 4: Nucleus. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Holds the cell's instructions in DNA.",
-       "b": "Set 4: Nucleus. This card gives the job."
+       "b": "Set 4: Nucleus. This card gives the job.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Place: A rounded body in the cytoplasm.",
-       "b": "Set 4: Nucleus. This card gives the place."
+       "b": "Set 4: Nucleus. This card gives the place.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Part: Guard cells.",
-       "b": "Set 5: Guard cells. This card names the part."
+       "b": "Set 5: Guard cells. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Open and close a pore by swelling and going slack.",
@@ -1042,7 +1111,11 @@
       },
       {
        "f": "Part: Xylem.",
-       "b": "Set 6: Xylem. This card names the part."
+       "b": "Set 6: Xylem. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Carries water and minerals up from the roots.",
@@ -1054,7 +1127,11 @@
       },
       {
        "f": "Part: Phloem.",
-       "b": "Set 7: Phloem. This card names the part."
+       "b": "Set 7: Phloem. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Carries sugar to where the plant needs it.",
@@ -1066,7 +1143,11 @@
       },
       {
        "f": "Part: Cuticle.",
-       "b": "Set 8: Cuticle. This card names the part."
+       "b": "Set 8: Cuticle. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: A waxy coat that slows the loss of water.",
@@ -1349,7 +1430,8 @@
       "why": "If sealing the top did not help, little water leaves through the top. So most of the pores are on the underside. If you chose another option, think about what the jelly does. It seals whatever side it covers."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Four Leaves Test: where are a leaf's pores?\": 4 leaves of about the same size from one broad-leaved plant, petroleum jelly, thread about 1 metre long, sticky tape, pencil and 4 small paper labels, place indoors with some moving air and no direct sun, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1455,7 +1537,8 @@
      "parent": "Usually the strips in salty water bend easily, and those in plain water stay stiff, or a little stiffer. If both look alike, leave them for 30 minutes more, or use more salt. This test cannot show how a living plant takes up water. It only shows that cells go slack when water leaves them.",
      "think": "A plant in the sea-side sand or in dry soil faces the same problem. What might it need?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Firm or floppy: potato strips in plain and salty water\": raw potato or a raw carrot, 2 steel tumblers or plastic cups, salt, spoon, water, pencil and 2 paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1537,7 +1620,8 @@
      "adult": false,
      "think": "Why might a plant want to close its pores on a hot dry afternoon?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A guard cell from a balloon: why does a swelling cell bend?\": long thin balloon, strip of sticky tape about 15 centimetres long, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1640,7 +1724,8 @@
      "parent": "The coloured dots are bundles of pipes. This test shows that water travels up through special pipes. It cannot show how the water is pulled up, which is still a topic of argument.",
      "think": "Why do the dots form a ring, and not one single tube in the middle?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colour in the pipes: a stalk in coloured water\": fresh stalk of celery with leaves, food colour, 2 clear plastic cups, water, magnifying glass, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1734,7 +1819,8 @@
      "adult": false,
      "think": "Is a sheet of paper part of a plant, or something the plant made? What do you think?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cell walls you can see: onion skin, torn paper and cotton\": onion, sheet of plain paper, cotton wool, magnifying glass, small plate and a drop of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1858,7 +1944,8 @@
      "parent": "This test shows that water leaves the plant as vapour, but not exactly where. The Four Leaves Test shows the side. It cannot say how much water a whole plant loses.",
      "think": "A leaf loses water every time it opens to take in air. What would happen to a plant in a hot dry place if it kept its pores open all day?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A bag on a branch: does a leafy twig give off water?\": potted plant with a leafy branch, 2 clear plastic bags, string or soft tape, pencil and paper, stick or a hook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1948,7 +2035,8 @@
     "Roll the paper-towel leaf into a tube, with the holes inside the roll, like a leaf that curls in dry weather.",
     "Put the 'pores' in small pits below the surface, like pores sunk below the leaf skin."
    ],
-   "your_turn": "Invent your own covering and test it. What did you give up to keep the water in? Could a plant ever have a leaf that keeps all its water and still takes in air?"
+   "your_turn": "Invent your own covering and test it. What did you give up to keep the water in? Could a plant ever have a leaf that keeps all its water and still takes in air?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A leaf that lets air in but keeps water: design a paper-towel leaf\": 4 squares of paper towel or thick tissue, clean plastic bag, sticky tape, pencil, few dry tissues, bowl of water, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -2118,7 +2206,8 @@
    ],
    "a": 1,
    "why": "Cotton and paper are both mostly cellulose, the material of plant cell walls. The cells that made the walls have died or been removed. Neither is wax.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -2178,7 +2267,8 @@
    ],
    "a": 2,
    "why": "Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. It still makes sugar, and it does not stop taking in air.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2238,7 +2328,8 @@
    ],
    "a": 2,
    "why": "Scientists disagree about whether plants refill pipes blocked by air and how. Water taken in through the roots and given off by leaves is measured and agreed.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 14
   },
   {
    "t": "mcq",

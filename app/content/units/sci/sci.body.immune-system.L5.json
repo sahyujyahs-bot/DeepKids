@@ -174,7 +174,8 @@
     "IgM, the first antibody made in an infection, is five Y shapes joined in a ring, so it has ten tips."
    ],
    "perspectives": [],
-   "art": "A large Y-shaped antibody drawn as four chains, two long and two short, with the two tips coloured and a small scale bar marked ten nanometres."
+   "art": "A large Y-shaped antibody drawn as four chains, two long and two short, with the two tips coloured and a small scale bar marked ten nanometres.",
+   "tier": "req"
   },
   {
    "concept": "What antibodies do to a germ: block, clump and flag",
@@ -187,7 +188,8 @@
     "A bacterium coated in antibodies is swallowed by a phagocyte within minutes."
    ],
    "perspectives": [],
-   "art": "Three small panels: antibodies covering the spikes of a virus at a cell's surface, antibodies tying several bacteria into a lump, and a phagocyte gripping the stems of antibodies on a coated bacterium."
+   "art": "Three small panels: antibodies covering the spikes of a virus at a cell's surface, antibodies tying several bacteria into a lump, and a phagocyte gripping the stems of antibodies on a coated bacterium.",
+   "tier": "req"
   },
   {
    "concept": "Plasma cells and memory cells: how the record is kept",
@@ -200,7 +202,8 @@
     "Your bone marrow holds plasma cells for many different germs and vaccines at the same time."
    ],
    "perspectives": [],
-   "art": "A cut-open bone showing the marrow, with a few egg-shaped plasma cells releasing streams of tiny Y shapes into a blood vessel, and a small calendar marked with many years."
+   "art": "A cut-open bone showing the marrow, with a few egg-shaped plasma cells releasing streams of tiny Y shapes into a blood vessel, and a small calendar marked with many years.",
+   "tier": "req"
   },
   {
    "concept": "Reading the record: how an antibody test works, and when it misses",
@@ -213,7 +216,8 @@
     "Blood banks in India test every lesson of donated blood for HIV, hepatitis B and hepatitis C."
    ],
    "perspectives": [],
-   "art": "A white plastic plate with rows of small wells, some wells yellow and some clear, with a gloved hand adding a drop to one well from a thin dropper."
+   "art": "A white plastic plate with rows of small wells, some wells yellow and some clear, with a gloved hand adding a drop to one well from a thin dropper.",
+   "tier": "req"
   },
   {
    "concept": "Five classes of antibody for five kinds of job",
@@ -226,7 +230,8 @@
     "A person with hay fever has IgE that fits a pollen protein."
    ],
    "perspectives": [],
-   "art": "A body outline with five small antibody shapes placed where each works: IgM and IgG in a blood vessel, IgA in tears and the gut, IgE on a mast cell in the skin, and IgD on a B cell."
+   "art": "A body outline with five small antibody shapes placed where each works: IgM and IgG in a blood vessel, IgA in tears and the gut, IgE on a mast cell in the skin, and IgD on a B cell.",
+   "tier": "rec"
   },
   {
    "concept": "Allergy: a full alarm for a harmless thing",
@@ -239,7 +244,8 @@
     "Antihistamine tablets work by stopping histamine from acting on cells."
    ],
    "perspectives": [],
-   "art": "Two panels: first, a mast cell with IgE antibodies standing on the surface. Second, a peanut protein linking two of the antibodies while dark dots of histamine burst out of the cell."
+   "art": "Two panels: first, a mast cell with IgE antibodies standing on the surface. Second, a peanut protein linking two of the antibodies while dark dots of histamine burst out of the cell.",
+   "tier": "rec"
   },
   {
    "concept": "Why do allergies exist at all?",
@@ -269,7 +275,8 @@
      "explanation": "The gut teaches tolerance. A baby who eats a food early learns to tolerate it. A baby who first meets the food through sore, broken skin may make IgE against that food. The 2015 peanut study supports this."
     }
    ],
-   "art": "A mast cell in the middle with four arrows pointing out to a parasitic worm, a bee and a snake, a child playing in soil with a dog, and a baby being fed a spoon of peanut paste."
+   "art": "A mast cell in the middle with four arrows pointing out to a parasitic worm, a bee and a snake, a child playing in soil with a dog, and a baby being fed a spoon of peanut paste.",
+   "tier": "opt"
   },
   {
    "concept": "Telling self from not-self: the test in the thymus",
@@ -282,7 +289,8 @@
     "Babies born without a working thymus have very few T cells and catch many infections."
    ],
    "perspectives": [],
-   "art": "A cutaway of the thymus as a room where small young T cells file past large cells holding up samples, with most of the T cells fading away and a few leaving through a door into a blood vessel."
+   "art": "A cutaway of the thymus as a room where small young T cells file past large cells holding up samples, with most of the T cells fading away and a few leaving through a door into a blood vessel.",
+   "tier": "req"
   },
   {
    "concept": "Autoimmune disease: the defence attacks the body",
@@ -295,7 +303,8 @@
     "Vitiligo is not catching. You cannot get it by touching someone."
    ],
    "perspectives": [],
-   "art": "A body outline with four places marked: the thyroid in the neck, the pancreas, the gut lining and the joints of a hand, each with a few white blood cells crowding round the body's own cells."
+   "art": "A body outline with four places marked: the thyroid in the neck, the pancreas, the gut lining and the joints of a hand, each with a few white blood cells crowding round the body's own cells.",
+   "tier": "rec"
   },
   {
    "concept": "HIV: a virus who infects the helper T cells",
@@ -308,7 +317,8 @@
     "The body does make antibodies against HIV. That is how the test works. But the virus changes too fast for them to clear the infection."
    ],
    "perspectives": [],
-   "art": "A round virus with knobs fitting onto a matching knob on a large helper T cell, and beside it the same cell later releasing many small new viruses."
+   "art": "A round virus with knobs fitting onto a matching knob on a large helper T cell, and beside it the same cell later releasing many small new viruses.",
+   "tier": "opt"
   },
   {
    "concept": "Living with HIV: medicines, and how HIV does and does not spread",
@@ -321,7 +331,8 @@
     "A pregnant woman in India is offered an HIV test, so that treatment can protect her baby."
    ],
    "perspectives": [],
-   "art": "Two children sharing a tiffin box and laughing in a school yard, with small ticks beside drawings of a hug, a shared tumbler and a mosquito."
+   "art": "Two children sharing a tiffin box and laughing in a school yard, with small ticks beside drawings of a hug, a shared tumbler and a mosquito.",
+   "tier": "rec"
   },
   {
    "concept": "Preventing HIV: what stops it passing on",
@@ -332,7 +343,8 @@
     "A blood bank tests every unit of donated blood for HIV before a patient receives it."
    ],
    "perspectives": [],
-   "art": "Four simple items in a row, each with a tick: a condom, a single-use needle, a drop of blood labelled tested, and a hospital door with a free-test sign."
+   "art": "Four simple items in a row, each with a tick: a condom, a single-use needle, a drop of blood labelled tested, and a hospital door with a free-test sign.",
+   "tier": "rec"
   },
   {
    "concept": "Onesimus, the tikadars and Jenner: protection before anyone knew of antibodies",
@@ -345,7 +357,8 @@
     "We do not know what name Onesimus was given by his parents, because nobody wrote it down."
    ],
    "perspectives": [],
-   "art": "A map of the world with four places marked, West Africa, Bengal, Boston and Gloucestershire in England, joined by dotted lines, with a small scratched arm drawn at each."
+   "art": "A map of the world with four places marked, West Africa, Bengal, Boston and Gloucestershire in England, joined by dotted lines, with a small scratched arm drawn at each.",
+   "tier": "rec"
   },
   {
    "concept": "Down to the atoms: why an antibody sticks",
@@ -358,7 +371,8 @@
     "Scientists now design antibodies as medicines. Their names often end in 'mab'."
    ],
    "perspectives": [],
-   "art": "A close view of the tip of an antibody as a bumpy pocket with small plus and minus signs, and an antigen with matching bumps and opposite signs sitting in the pocket."
+   "art": "A close view of the tip of an antibody as a bumpy pocket with small plus and minus signs, and an antigen with matching bumps and opposite signs sitting in the pocket.",
+   "tier": "opt"
   },
   {
    "concept": "What nobody knows yet",
@@ -376,7 +390,8 @@
      "explanation": "Some think a vaccine must teach the body to make rare antibodies that fit the parts of HIV that cannot change. Others think it must train T cells instead. Neither has worked well enough yet."
     }
    ],
-   "art": "A scientist in a lab coat looking at a wall of question marks, with drawings of a virus, a thyroid gland and a peanut among them."
+   "art": "A scientist in a lab coat looking at a wall of question marks, with drawings of a virus, a thyroid gland and a peanut among them.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -761,7 +776,8 @@
      "parent": "The titre of the first tumbler should be about two steps higher than the titre of the weak one, because you made the weak one about 16 times weaker. Tell your child this is a model. Washing powder is not an antibody. What is real is the method: laboratories do weaken blood serum step by step and report the titre.",
      "context": "This is the last step of the Titre Test. Here you say what you found, check it against the grown-up's secret note and write it down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Titre Test: how much can you weaken a sample before the test misses it?\": washing powder, turmeric powder, glass or steel tumblers, small katoris, tablespoon and a teaspoon, tap water, paper slips or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -935,7 +951,8 @@
      "parent": "The explanation, to give only after your child's own idea: the skin holds mast cells packed with histamine. Firm pressure makes some of them release a little. Histamine widens small blood vessels, which gives the colour, and makes them leaky, which gives the swelling. The doctor Thomas Lewis studied this in London in the 1920s. An allergy uses the same cells and the same chemical. The difference is the trigger, which in an allergy is IgE meeting an allergen.",
      "context": "This is the last step of the Red Line Test. Here you say what you saw and what you think caused it, and then hear the scientists' explanation."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Red Line Test: what does your skin do after one firm stroke?\": something blunt and smooth: the rounded end of a steel spoon handle, clock or phone timer that shows seconds, ruler marked in millimetres, ball pen, torch or a sunny window, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1009,7 +1026,8 @@
      "parent": "The fuller picture: the body makes IgE antibodies against proteins in mosquito saliva. They sit on mast cells in the skin. At the next bite the mast cells release histamine, which gives the bump and the itch. After years of many bites, some people's bodies stop reacting. The rest of the unit explains each of these words.",
      "context": "This is the last step of the Bite Survey. Here you hear what a mosquito bump is, and write down what you wonder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bite Survey: who makes the biggest mosquito bump?\": three or more people of different ages, notebook and pencil, ruler marked in millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1091,7 +1109,8 @@
      "parent": "Real clumping is called agglutination. Doctors use it to find a person's blood group.",
      "context": "This is the last step of Peg Antibodies. Here you compare loose germs with a clump and say what two arms are for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Peg Antibodies: why does an antibody have two arms?\": clothes pegs with springs, rubber bands or short pieces of thread, squares of thick card about as wide as your palm, pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1173,7 +1192,8 @@
      "parent": "About 15 in 100 died after catching smallpox the usual way, and about 2 in 100 after inoculation. That is about six times safer. Boylston's count was one of the first times anyone used numbers to judge a medical treatment. The knowledge came from Onesimus, a West African man enslaved in the house of the minister Cotton Mather. He told Mather he had been inoculated as a boy. Most Boston doctors refused to try it, and one reason was that the knowledge came from Africans.",
      "context": "This is the last step of Boylston's Count. Here you compare the two grids, ask whether the comparison is fair and hear where the knowledge came from."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Boylston's Count: was inoculation safer than catching smallpox?\": squared paper, two colour pencils, pencil and a notebook. A calculator is allowed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1263,7 +1283,8 @@
      "parent": "Say plainly that this is a model with made-up numbers. Real bodies make and lose many millions of helper T cells every day, and people differ. What the model gets right is the long quiet fall, and that the medicine stops the loss while the body does the repair.",
      "context": "This is the last step of the Helper Count. Here you draw both runs as line graphs and say what the medicine changed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Helper Count: a bean model of HIV, with and without medicine\": rajma, two katoris, die, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1324,7 +1345,8 @@
      "parent": "Wheat and milk usually come first. Surprises are common: soya in chocolate, wheat in soy sauce, milk in some crisps, nuts in a biscuit that looks plain. A child with a food allergy and their family read every label, every time.",
      "context": "This is the last step of the Label Hunt. Here you count the allergens, draw a bar chart and look for surprises."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Label Hunt: find the allergens in your kitchen\": packed foods from the kitchen shelf, notebook and pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1391,7 +1413,8 @@
      },
      "context": "This is the last step of Two Meetings. Here you compare your first idea with your comic and explain the first meeting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Meetings: draw what happens in an allergy\": sheet of plain paper folded into four boxes, pencil and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1814,7 +1837,8 @@
      "think": "If nobody has ever caught HIV from a hug, where does the fear of a hug come from?",
      "context": "This is the last part of Hugs Are Safe. Here you show the poster to the people you asked and find out whether it changed anyone's mind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hugs Are Safe: a true-or-false poster about how HIV spreads\": notebook and pencil, large sheet of chart paper, sketch pens or crayons, three grown-ups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1885,7 +1909,8 @@
      "think": "A child with an allergy reads labels and asks questions at every meal. What could the rest of us do to make that easier?",
      "context": "This is the last step of the Allergy-Safe Party. Here you label the dishes and think about what could still go wrong at the table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Allergy-Safe Party: one table that six friends can all eat from\": paper and a pencil, small pieces of card, packets in your kitchen, grown-up who cooks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1956,7 +1981,8 @@
      "parent": "Each time the number of cups doubles, halving needs only one more test: 8 cups need 3 tests, 16 need 4 and 32 need 5. The economist Robert Dorfman suggested mixing blood samples in 1943, to test American soldiers for an infection with fewer tests. In 2020, laboratories in India mixed five samples at a time to test for the coronavirus when test kits were short. It works well only when few people are infected.",
      "context": "This is the last step of Fewer Tests. Here you find the pattern in the number of tests and hear how real laboratories use the same idea."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fewer Tests: find one positive sample among eight\": 8 cups, pinch of washing powder, half a tumbler of turmeric water, 4 small katoris, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

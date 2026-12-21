@@ -26,61 +26,61 @@
    "term": "Planet",
    "meaning": "A big world that goes round a star. The word comes from the Greek for 'wanderer', because planets drift among the fixed stars from night to night.",
    "example": "Mars, Jupiter and Venus are planets that can be seen without a telescope.",
-   "art": "A night sky with fixed stars and a bright planet with a dotted line showing where it was on the nights before."
+   "art": "A night sky with fixed small stars and a bright planet, with a dotted line showing where the planet was on the earlier nights. Labels: fixed stars, planet moves."
   },
   {
    "term": "Retrograde motion",
    "meaning": "The time when a planet seems to stop, slide backwards among the stars for a few weeks, and then go forward again.",
    "example": "Mars seems to move backwards for about two months, about every 26 months.",
-   "art": "A zigzag loop drawn among the stars, with a planet at the middle of the loop."
+   "art": "A zigzag loop drawn among the stars, with a planet at the middle of the loop and an arrow showing forward, backwards, then forward again. Label: retrograde."
   },
   {
    "term": "Epicycle",
    "meaning": "A small circle on a big circle. Ptolemy used epicycles to explain why planets seem to loop in the sky.",
    "example": "In Ptolemy's model, Mars sat on a small circle, and the small circle itself went round the Earth.",
-   "art": "A big circle round the Earth and a small circle riding on it, with a planet on the small circle and a looped path."
+   "art": "The Earth at the centre. A big circle round it, and a small circle riding on the big circle. A planet sits on the small circle and its path forms loops. Labels: big circle, epicycle, planet."
   },
   {
    "term": "Geocentric",
    "meaning": "Having the Earth at the centre. A geocentric model says that the Sun, Moon and planets go round the Earth.",
    "example": "Ptolemy's model of the sky was geocentric.",
-   "art": "The Earth in the middle with the Sun, Moon and planets on circles round it."
+   "art": "The Earth in the middle with the Moon, Sun and planets on circles round it. Labels: Earth in the centre, Sun, Moon, planets."
   },
   {
    "term": "Heliocentric",
    "meaning": "Having the Sun at the centre. A heliocentric model says that the planets, including the Earth, go round the Sun.",
    "example": "Copernicus put the Sun at the centre in 1543.",
-   "art": "The Sun in the middle with the Earth and other planets on circles round it."
+   "art": "The Sun in the middle with the Earth and other planets on circles round it. Labels: Sun in the centre, Earth, planets."
   },
   {
    "term": "Ellipse",
    "meaning": "A shape like a stretched circle, an oval. It has two special points inside it called foci.",
    "example": "Each planet goes round the Sun on an ellipse, with the Sun at one focus.",
-   "art": "An oval with two dots marked inside it and a loop of string round them."
+   "art": "An oval with two dots marked inside it joined by a loop of string. A pencil pulls the string tight and draws the oval. Labels: ellipse, focus, focus."
   },
   {
    "term": "Arcminute",
    "meaning": "A very small angle. There are 60 arcminutes in one degree. The Moon is about 30 arcminutes wide in the sky.",
    "example": "Tycho Brahe measured the places of planets to about one arcminute without a telescope.",
-   "art": "A circle divided into degrees, with one degree enlarged into 60 tiny parts."
+   "art": "A circle divided into degrees, with one degree enlarged into 60 tiny parts in a magnified bubble. Labels: 1 degree, 60 arcminutes."
   },
   {
    "term": "Quadrant",
    "meaning": "A tool for measuring how high something is in the sky. It is a quarter of a circle with a scale of degrees and a way to sight along an edge.",
    "example": "Tycho Brahe had a huge brass quadrant, with a radius of about two metres.",
-   "art": "A quarter-circle of wood and brass with a sighting edge and a hanging weight on a thread."
+   "art": "A quarter-circle of wood and brass with a degree scale, a sighting edge and a plumb weight hanging on a thread. Labels: scale, sight, weight."
   },
   {
    "term": "Astrolabe",
    "meaning": "A round brass instrument, often hand-sized, for measuring the height of the Sun or a star and for working out the time and the direction.",
    "example": "Mahendra Suri wrote the first surviving Sanskrit book on the astrolabe about 1370.",
-   "art": "A round brass disc with a ring to hang it, a rotating pointer and engraved scales."
+   "art": "A round brass disc with a ring at the top to hang it, a rotating pointer across its centre and engraved scales around the rim. Label: astrolabe."
   },
   {
    "term": "Gnomon",
    "meaning": "The part of a sundial that casts the shadow. It can be a stick, a wall or a stone stairway.",
    "example": "The stairway of the great Samrat Yantra in Jaipur is a gnomon.",
-   "art": "A tilted stick on a flat plate with its shadow falling across hour lines."
+   "art": "A tilted stick standing on a flat plate, with its shadow falling across hour lines. Labels: gnomon, shadow, hour lines."
   },
   {
    "term": "Latitude",
@@ -92,7 +92,7 @@
    "term": "Local noon",
    "meaning": "The moment when the Sun is highest in the sky at your place, and shadows point exactly north or south.",
    "example": "Local noon in Kolkata comes about an hour before local noon in Jaipur.",
-   "art": "A stick at midday with its shortest shadow lying along a north-south line."
+   "art": "A vertical stick at midday with its shortest shadow lying along a straight north-south line drawn on the ground. Labels: stick, shortest shadow, north, south."
   },
   {
    "term": "Standard time",
@@ -104,13 +104,13 @@
    "term": "Precision",
    "meaning": "How closely repeated readings of the same thing agree with each other. Small spread means high precision.",
    "example": "Ten readings of an angle that all lie between 26 and 28 degrees are more precise than ten that lie between 20 and 34.",
-   "art": "Two dartboards, one with darts bunched together and one with darts scattered."
+   "art": "Two dartboards. The left with darts bunched together but away from the centre; the right with darts scattered. Labels: close together, spread out."
   },
   {
    "term": "Phases of Venus",
    "meaning": "Venus changes its lit shape like the Moon, from a thin crescent to nearly full, and it also changes its size as it gets closer or farther.",
    "example": "Galileo saw this through his telescope in 1610.",
-   "art": "A row of Venus shapes from a big thin crescent to a small full disc."
+   "art": "A row of Venus shapes from a big thin crescent to a small full disc, with sizes changing across the row. Labels: crescent big, half, full small."
   },
   {
    "term": "Parallax",
@@ -122,13 +122,13 @@
    "term": "Model",
    "meaning": "A way of picturing how something works, which can be tested against what we see. Models can be drawn, built or written as numbers.",
    "example": "Ptolemy's circles and Kepler's ellipses are two models of the planets.",
-   "art": "A small cardboard model of the Sun and planets on circles next to a drawing of the same circles."
+   "art": "A small cardboard model of the Sun and planets on circles, next to a drawing of the same circles on paper. Label: model."
   },
   {
    "term": "Leap year",
    "meaning": "A year with an extra day, 29 February, added to keep the calendar in step with the seasons.",
    "example": "2024 was a leap year. 1900 was not.",
-   "art": "A calendar page for February with a 29th day circled in red."
+   "art": "A February calendar page with the 29th day circled in red. A small sun symbol above shows a year of 365 days with one extra. Label: leap year."
   }
  ],
  "explanations": [
@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A zigzag path of Mars among stars over several months, with arrows to show forward, backward and forward again.",
-   "context": "This card is about the puzzle that started the long argument: why do planets sometimes move backwards?"
+   "context": "This card is about the puzzle that started the long argument: why do planets sometimes move backwards?",
+   "tier": "req"
   },
   {
    "concept": "Who moves? Aryabhata and the boat",
@@ -158,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "A person sitting in a boat on a river looking at trees on the bank that seem to slide backwards, with an arrow showing the boat's own movement.",
-   "context": "This card is about the first clear Indian statement that the Earth spins, and about the objection to it."
+   "context": "This card is about the first clear Indian statement that the Earth spins, and about the objection to it.",
+   "tier": "req"
   },
   {
    "concept": "Why a steady turn cannot be felt",
@@ -172,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A girl calmly drinking tea on an aeroplane with a speed arrow outside, and a cabin with no window.",
-   "context": "This card explains why nobody could feel the Earth turn, and why that did not prove that it stood still."
+   "context": "This card explains why nobody could feel the Earth turn, and why that did not prove that it stood still.",
+   "tier": "rec"
   },
   {
    "concept": "A Sun at the centre: Nilakantha and Copernicus",
@@ -186,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "The Sun in the middle with the planets on circles, and the Earth passing Mars on the inside, with a dotted line to the stars showing Mars's loop.",
-   "context": "This card is about the first models with a Sun at the centre, from India and from Poland."
+   "context": "This card is about the first models with a Sun at the centre, from India and from Poland.",
+   "tier": "req"
   },
   {
    "concept": "Tycho, Kepler and the end of perfect circles",
@@ -200,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "A circle and an ellipse drawn over each other, nearly the same, with a tiny gap marked '8 arcminutes' and the Sun slightly off-centre.",
-   "context": "This card is about how a very small gap in careful readings ended 2,000 years of belief in circles."
+   "context": "This card is about how a very small gap in careful readings ended 2,000 years of belief in circles.",
+   "tier": "req"
   },
   {
    "concept": "Galileo's telescope",
@@ -214,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "A row of Venus shapes from a small full disc to a large crescent, and four tiny dots beside Jupiter on three different nights.",
-   "context": "This card is about the first telescope discoveries and why Venus mattered."
+   "context": "This card is about the first telescope discoveries and why Venus mattered.",
+   "tier": "rec"
   },
   {
    "concept": "Proofs that the Earth moves",
@@ -228,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "A heavy pendulum on a long wire swinging over a floor marked with a circle of pegs, with the swing slowly changing direction.",
-   "context": "This card is about the first direct evidence that the Earth moves, found long after Aryabhata and Copernicus."
+   "context": "This card is about the first direct evidence that the Earth moves, found long after Aryabhata and Copernicus.",
+   "tier": "rec"
   },
   {
    "concept": "Why bigger instruments were built",
@@ -242,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A tiny brass quadrant held in a hand beside a giant stone stairway sundial with a person climbing it.",
-   "context": "This card is about why astronomers built huge instruments, from Tycho's brass to Jai Singh's stone."
+   "context": "This card is about why astronomers built huge instruments, from Tycho's brass to Jai Singh's stone.",
+   "tier": "rec"
   },
   {
    "concept": "Astrolabes and observatories across the Islamic world and India",
@@ -256,7 +264,8 @@
    ],
    "perspectives": [],
    "art": "A brass astrolabe held by a woman at a workbench in Aleppo, with a window showing a night sky.",
-   "context": "This card is about the astronomers and instrument makers of the lands between India and Europe."
+   "context": "This card is about the astronomers and instrument makers of the lands between India and Europe.",
+   "tier": "rec"
   },
   {
    "concept": "What the stars are made of",
@@ -270,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow strip of starlight with dark lines, a young woman at a desk with a notebook and a drawing of the Sun made of hydrogen.",
-   "context": "This card is about how scientists learned what stars are made of, and about Cecilia Payne, who found it out."
+   "context": "This card is about how scientists learned what stars are made of, and about Cecilia Payne, who found it out.",
+   "tier": "rec"
   },
   {
    "concept": "Did old stone circles watch the sky?",
@@ -296,7 +306,8 @@
     }
    ],
    "art": "A ring of tall stones at dawn with the Sun rising between two of them.",
-   "context": "This card is about an open argument: did people who left no writing watch the sky with their stones?"
+   "context": "This card is about an open argument: did people who left no writing watch the sky with their stones?",
+   "tier": "opt"
   },
   {
    "concept": "Did ideas from the Islamic world reach Copernicus?",
@@ -318,7 +329,8 @@
     }
    ],
    "art": "A map with arrows from Maragha and Damascus to Krakow, and a question mark on the road between them.",
-   "context": "This card is about a question that historians are still working out: how astronomy travelled between lands."
+   "context": "This card is about a question that historians are still working out: how astronomy travelled between lands.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -490,7 +502,7 @@
    "A girl, a small boy and their grandmother at the gate of the Jantar Mantar in Jaipur, with huge pale stone stairways and curved bowls behind them.",
    "The great stone sundial with its tall stairway and curved scales, and a woman in a green sari pointing at the sloping edge.",
    "A girl crouching close to a curved stone scale, looking at a dark shadow band with a fuzzy, blurred edge.",
-   "A grandmother holding up her phone, with the shadow's middle touching the noon line on the stone beside her.",
+   "PERSON: A grandmother holding up a phone beside a great curved stone sundial at Jantar Mantar in Jaipur, with the middle of the shadow touching the noon line marked on the stone.",
    "A girl in a lamp-lit room writing in a notebook, and on the page a small drawing of a still stone dial and a turning Earth."
   ]
  },
@@ -1023,7 +1035,8 @@
      "art": "A child pointing at a paper marked TURN and another marked STILL, and a notebook with ticks and crosses.",
      "caption": "3. Say turning or still. Write down whether you were right."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spinning Chair: can you feel a steady turn?\": swivel chair or an office chair that turns smoothly and does not squeak, scarf or a soft cloth, 6 small slips of paper, 5 sheets of paper marked A, phone timer or a clock with a seconds hand, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1225,7 +1238,8 @@
      "art": "A child in the chair looking at a nearly full small ball far behind the lamp, and drawing it in a notebook.",
      "caption": "4. Look from the chair at each stop. Draw what you see."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Venus: can Venus look full if it stays between us and the Sun?\": lamp with a bare LED bulb and no shade, white ball, chair, 2 pieces of string, masking tape, dark room in the evening, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1419,7 +1433,8 @@
      "art": "The quadrant resting on the edge of a table with a long straw, pointing at the sticker.",
      "caption": "4. Rest it on a table and use a long straw. Take ten more readings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tycho's Quadrant: how precisely can you measure an angle?\": piece of stiff card about 25 centimetres square, half-circle protractor, 2 drinking straws, 30 centimetres of thread and a washer, cello tape, coloured sticker or a dot of coloured paper, pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1536,7 +1551,8 @@
      "art": "Five shapes drawn one inside another, from a circle to a flat oval, with the pin spots marked.",
      "caption": "3. Move the pins apart for each shape. Measure the width and height."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kepler's Ellipse: draw a planet's path with string and two pins\": piece of thick corrugated cardboard from a carton, sheet of plain paper, 2 drawing pins or thumb tacks, loop of strong thread that does not stretch, sharp pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1674,7 +1690,8 @@
      "art": "The sundial in sunshine on a balcony with the stick's shadow falling on a line, and a phone clock beside it.",
      "caption": "3. Read the shadow and compare it with the phone's clock."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Sundial for Your City: build a small Samrat Yantra\": square of stiff card, half-circle protractor, new unsharpened pencil or a thick wooden stick, modelling clay and a few books, phone with a compass and a clock, sunny windowsill, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1791,7 +1808,8 @@
      "art": "A phone screen showing a planet's path as a loop among stars with a date scale.",
      "caption": "3. Speed up time in the app and watch the planet's backward loop."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wanderer Watch: catch a planet moving among the stars\": phone or tablet with a free sky-map app, window, notebook and a pencil, your own hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1889,7 +1907,8 @@
      "art": "A table of years with ticks for leap years, 1896, 1900, 1904, 2000, 2024 and 2100.",
      "caption": "2. Test the rule on each year and tick the leap years."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fix the Calendar: why 1900 was not a leap year but 2000 was\": sheet of paper and a pencil, calculator, wall calendar showing a leap year. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2025,7 +2044,8 @@
      "art": "Four drawings of the turntable from above at quarter turns, the table line rotating and the swing arrow staying the same.",
      "caption": "4. Turn four quarter turns. The table line turns, and the swing does not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Pendulum on a Turntable: the idea behind Foucault's proof\": lazy Susan or a turntable from the kitchen, 2 stacks of books, long ruler or a wooden stick, fishing swivel, 50 centimetres of fine, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2118,7 +2138,8 @@
      "kid": "Check against a compass. How close were you?",
      "parent": "A well-done stick shadow finds north to within a few degrees. Mistakes come from a wobbly stick, a blurred shadow tip, and paper that moved. The shadow's tip is blurred because the Sun is a disc and not a point."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find North and Noon with Just a Stick and the Sun\": straight stick or pencil about 20 centimetres tall, large sheet of paper or card, masking tape, watch or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2205,7 +2226,8 @@
       "why": "In 1600 no one had seen a star shift as the Earth moved, and nobody could feel the Earth move. Tycho's model also fitted everything seen in the sky. Choosing it was reasonable on the evidence of the time."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Your Case: Earth-centred or Sun-centred? Choose your year\": sheet of paper and a pencil, table with four columns, evidence list below. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

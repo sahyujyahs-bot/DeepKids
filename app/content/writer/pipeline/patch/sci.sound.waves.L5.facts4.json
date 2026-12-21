@@ -1,0 +1,18 @@
+{
+ "unit": "sci.sound.waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad 6.10, Rig Veda 10.190 and Tao Te Ching 78: the exact wording needs a reader of the text.",
+    "Home trials still needed: Tube Slap (tuner reading a short pop), ripple tray, phone-in-a-tin, domino wave timing, Walk the Wave."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 7 confirmed (Lagrange 1781 to 1786 and the shallow-water rule; Rayleigh 1871; Chennai tide gauge about two and a half hours after the 2004 earthquake; kallakkadal swell taking about five days; mosquito wingbeat; elephant rumbles; Nobel 2014), 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

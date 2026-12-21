@@ -75,7 +75,7 @@
    "term": "Mantle",
    "meaning": "The muscular bag of an octopus's body that holds her organs and gills. It fills with water and squeezes it out.",
    "example": "An octopus breathes by moving water through her mantle.",
-   "art": "An octopus with the mantle drawn as a cutaway showing the gills and a funnel."
+   "art": "An octopus drawn from the side with the mantle shown as a cut-away, showing the gills inside and the funnel below. Arrows show water entering and leaving. Labels: 'mantle', 'gills', 'funnel'."
   },
   {
    "term": "Jet propulsion",
@@ -151,7 +151,8 @@
    ],
    "perspectives": [],
    "art": "Three cards in a row: problem, part and price, with a camel's hump drawn on them.",
-   "context": "This is the big idea of the unit. We will use it for each animal in turn."
+   "context": "This is the big idea of the unit. We will use it for each animal in turn.",
+   "tier": "req"
   },
   {
    "concept": "Teeth and stomachs fit what an animal eats",
@@ -164,7 +165,8 @@
     "A crow eats grain, insects and scraps, so she is an omnivore."
    ],
    "perspectives": [],
-   "art": "Three animals side by side, a cow, a tiger and a human, each with a close-up of its teeth and a food bowl below."
+   "art": "Three animals side by side, a cow, a tiger and a human, each with a close-up of its teeth and a food bowl below.",
+   "tier": "req"
   },
   {
    "concept": "The camel's hump holds fat, not water",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A camel cut through the middle to show fat in the hump and thin skin along the sides, with arrows of heat leaving the sides.",
-   "context": "This explains the Ice Test. It says what the hump holds and why the fat is in one lump."
+   "context": "This explains the Ice Test. It says what the hump holds and why the fat is in one lump.",
+   "tier": "rec"
   },
   {
    "concept": "How a camel saves water",
@@ -192,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A camel with labels: damp nose catches water from breath, temperature goes up by day, oval blood cells.",
-   "context": "This is the second part of the camel story. It shows the camel's other ways of keeping water."
+   "context": "This is the second part of the camel story. It shows the camel's other ways of keeping water.",
+   "tier": "req"
   },
   {
    "concept": "A wide foot floats on soft ground",
@@ -206,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "Two feet on sand: a narrow hoof sunk deep and a wide camel pad on the surface, with small arrows for pressure.",
-   "context": "This explains the Foot Test. It says why a wide foot does not sink."
+   "context": "This explains the Foot Test. It says why a wide foot does not sink.",
+   "tier": "rec"
   },
   {
    "concept": "How a woodpecker climbs, eats and hits wood",
@@ -220,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A woodpecker on a trunk showing the toes, the stiff tail used as a prop, the chisel beak, and the tongue curled around the skull.",
-   "context": "This shows how a woodpecker climbs, eats and hits wood. The next card asks how her head survives."
+   "context": "This shows how a woodpecker climbs, eats and hits wood. The next card asks how her head survives.",
+   "tier": "req"
   },
   {
    "concept": "How does a woodpecker's head survive the hits?",
@@ -247,7 +253,8 @@
     }
    ],
    "art": "Three small drawings of a woodpecker's head: a spongy cushion, a stiff hammer, and a tiny brain in a snug skull.",
-   "context": "This is a question that scientists have not settled. Here are the main ideas."
+   "context": "This is a question that scientists have not settled. Here are the main ideas.",
+   "tier": "rec"
   },
   {
    "concept": "How an octopus moves, breathes and squeezes",
@@ -261,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "An octopus cutaway showing the mantle, funnel, gills, three hearts and the beak between the arms.",
-   "context": "This shows how an octopus moves, breathes and squeezes. The next card asks what it costs her."
+   "context": "This shows how an octopus moves, breathes and squeezes. The next card asks what it costs her.",
+   "tier": "rec"
   },
   {
    "concept": "Every part has a price",
@@ -275,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "Three animals on a balance: a camel, a woodpecker and an octopus, each with a gain on one side and a cost on the other.",
-   "context": "This is the idea that ties the three animals together. Each gain has a cost."
+   "context": "This is the idea that ties the three animals together. Each gain has a cost.",
+   "tier": "rec"
   },
   {
    "concept": "Different bodies, same problem",
@@ -289,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "An octopus eye and a human eye drawn side by side, with the nerve fibres in front for ours and behind for the octopus.",
-   "context": "This shows that two animals can meet the same problem and find different answers."
+   "context": "This shows that two animals can meet the same problem and find different answers.",
+   "tier": "rec"
   },
   {
    "concept": "How a body part comes to exist",
@@ -303,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "Four generations of camels with feet getting slightly wider, with the one with the narrowest feet sinking in sand.",
-   "context": "This says how a body part comes to exist. It also says what 'adapted' means."
+   "context": "This says how a body part comes to exist. It also says what 'adapted' means.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -650,7 +661,11 @@
       },
       {
        "f": "Octopus: a body with no bones.",
-       "b": "Problem: hiding in cracks and gaps. Price: she has no armour and no stiff levers, so she cannot run or swim far."
+       "b": "Problem: hiding in cracks and gaps. Price: she has no armour and no stiff levers, so she cannot run or swim far.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Octopus: a jet of water from a funnel.",
@@ -658,11 +673,19 @@
       },
       {
        "f": "Octopus: three hearts and blue blood.",
-       "b": "Problem: carrying oxygen in cold sea water. Price: blue blood carries less oxygen than red blood in warm water, so she tires easily."
+       "b": "Problem: carrying oxygen in cold sea water. Price: blue blood carries less oxygen than red blood in warm water, so she tires easily.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Octopus: eight arms lined with suckers that taste.",
-       "b": "Problem: finding food in dark cracks by touch. Price: so many arms need a huge number of nerve cells, and nerves cost a lot of food energy."
+       "b": "Problem: finding food in dark cracks by touch. Price: so many arms need a huge number of nerve cells, and nerves cost a lot of food energy.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Giraffe: a very long neck.",
@@ -742,7 +765,11 @@
       },
       {
        "f": "Human: a big brain.",
-       "b": "Problem: learning, planning and making things. Price: the brain is only about 2 percent of the body's weight, but it uses about 20 percent of the body's energy."
+       "b": "Problem: learning, planning and making things. Price: the brain is only about 2 percent of the body's weight, but it uses about 20 percent of the body's energy.",
+       "img": {
+        "src": "media/cards/animal-bodies-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peacock: a long, bright tail.",
@@ -1059,7 +1086,8 @@
      },
      "context": "In this step you read your results and say what they show. You say what you think (claim), what you saw (evidence) and why (reasoning)."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice Test: does it matter where the fat goes?\": 3 identical small plastic cups, 3 identical steel katoris, 2 pieces of dry old cotton cloth or thin hand towel, tall, ruler marked in centimetres and millimetres, timer or a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1232,7 +1260,8 @@
      },
      "context": "In this step you read your results and explain them. You say what you think (claim), what you saw (evidence) and why (reasoning)."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Foot Test: why does a camel not sink in the sand?\": about 1 kilogram of atta, rolling pin and a baking tray or large thali, 1 steel tumbler with 300 millilitres of water in it, bottle cap or jar lid about 3 centimetres wide, flat plate, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1341,7 +1370,8 @@
      "parent": "Many octopuses are caught in jars and pots in the sea because they will go into any space that is wider than their beak. Let the child say what the test shows before you add this.",
      "context": "In this step you think about what the test shows about the octopus."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze Test: how small a hole can a soft body pass?\": piece of stiff cardboard from a carton, ruler, ball of soft atta dough about 4 centimetres wide, marble, small hard ball about 4 centimetres wide. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1448,7 +1478,8 @@
      "parent": "Tell your child that in some woodpeckers the tongue reaches about 10 centimetres past the beak, and that it curls round the skull when it is drawn in.",
      "context": "In this step you look at the results and think about the tongue of a woodpecker."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tongue Tools: reach the raisin in the crack\": tube of stiff paper about 15 centimetres long and 1.2 centimetres wide, 5 raisins or small pieces of jaggery, fork, thin stick or ice-cream stick with fresh clear tape wrapped round the end, timer and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1536,7 +1567,8 @@
      },
      "context": "In this step you match one part of the animal to a problem and a price."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Watch: move, eat and breathe\": window, paper, few grains of rice or a bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1628,7 +1660,8 @@
      "parent": "About two thirds of an octopus's nerve cells are in her arms. How much each arm decides on its own is still being studied. Do not tell the child the answer is settled.",
      "context": "In this step you draw an octopus and think about how she might manage eight arms."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Hands, Two Jobs: why eight arms are hard\": 2 pencils and a sheet of paper, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1732,7 +1765,8 @@
      },
      "context": "This is day 3 of the body book. You finish the book and share it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Body Book: three animals, three problems\": 4 sheets of paper folded into a small book, pencils and colours, window or terrace with a view of birds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1839,7 +1873,8 @@
      "parent": "A good design is not a perfect one. It is one where the child can say honestly where it fails. Two to four children: all pick the same place, design alone, then swap drawings and look for each other's trouble spots.",
      "context": "In this step you share your design and find its weak points."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design an Animal for a Place nobody lives in yet\": paper and pencils, colours, list of places: a high, Part. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

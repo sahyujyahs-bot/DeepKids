@@ -1,0 +1,41 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Formation of the Planets",
+    "channel": "Lincoln Learning Solutions",
+    "youtube": "sCkhEu3lYNc",
+    "mins": 3,
+    "why": "To see how a spinning disk of dust and gas becomes planets.",
+    "check": "Found by search: \"Formation of the Planets\" by Lincoln Learning Solutions, 3 minutes, 29 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Detailed Planet Formation Image Lets ALMA Telescope Show Off",
+    "channel": "Newsy Science",
+    "youtube": "fznYcmL2pwM",
+    "mins": 2,
+    "why": "To see a real telescope picture of a disk of dust around a young star where planets form.",
+    "check": "Found by search: \"Detailed Planet Formation Image Lets ALMA Telescope Show Off\" by Newsy Science, 2 minutes, 8 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Terrestrial Planets vs Gas Giants: What Makes Them So Different?",
+    "channel": "Space Insights",
+    "youtube": "uPy9BqvtJck",
+    "mins": 6,
+    "why": "To see why the rocky planets are small and close to the Sun, and the giant gas planets are far out.",
+    "check": "Found by search: \"Terrestrial Planets vs Gas Giants: What Makes Them So Different?\" by Space Insights, 6 minutes, 17 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

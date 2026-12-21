@@ -1,0 +1,20 @@
+{
+ "unit": "sci.animal-behaviour.migration.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify.4",
+   "value": "New in the rewrite, written from memory: Perdeck 1958 (about 11,000 starlings ringed in the Netherlands, released in Switzerland about 600 km away, young to Spain and southern France, adults to north-west); Shen Kuo 1088 CE and Gilbert 1600 CE; the kamal of Indian Ocean sailors; the co-author of Merlin 2009 is Robert Gegear (the old text said Rachel); monarchs with clear-painted antennae as the control and journeys over 3,000 km; Kramer's cage with six windows (the spring heading is no longer stated); Lohmann 2001 (the card no longer gives compass directions, only that each field turned hatchlings back into the ring); Cochran 2004 field turned 80 degrees east and birds followed by car; Engels 2014 wooden huts lined with earthed aluminium; Earth's field about 30 microtesla near the equator and 60 near the poles; dip above 40 degrees at Delhi and about 70 degrees in northern Europe; Wiltschko coils turning the field 120 degrees; Amur falcons in Nagaland; more than twenty bird kinds with a magnetic compass; a fist at arm's length covers about 10 degrees."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.4",
+   "value": "New in the rewrite, written from memory: Perdeck 1958 (about 11,000 starlings ringed in the Netherlands, released in Switzerland about 600 km away, young to Spain and southern France, adults to north-west); Shen Kuo 1088 CE and Gilbert 1600 CE; the kamal of Indian Ocean sailors; the co-author of Merlin 2009 is Robert Gegear (the old text said Rachel); monarchs with clear-painted antennae as the control and journeys over 3,000 km; Kramer's cage with six windows (the spring heading is no longer stated); Lohmann 2001 (the card no longer gives compass directions, only that each field turned hatchlings back into the ring); Cochran 2004 field turned 80 degrees east and birds followed by car; Engels 2014 wooden huts lined with earthed aluminium; Earth's field about 30 microtesla near the equator and 60 near the poles; dip above 40 degrees at Delhi and about 70 degrees in northern Europe; Wiltschko coils turning the field 120 degrees; Amur falcons in Nagaland; a fist at arm's length covers about 10 degrees."
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Sonnet review 12 Dec 2026: Lohmann 2001 abstract read (three oceanic regions; directions kept the turtles in the gyre; no compass directions given). Softened: Kramer's spring direction, 'dies' to 'may die', 'earliest' account of the needle, the number of bird kinds with a magnetic compass, Olive ridley 'cross' the bay. Every sum and answer key was recomputed by program; the game cards, the Distance Test and the Shadow Stick were read step by step."
+  }
+ ]
+}

@@ -55,6 +55,10 @@
   "src": "media/img/sci.motion.kinds-of-motion.L2/intro.webp",
   "credit": "David Offf, CC BY 2.0, via Wikimedia Commons"
  },
+ "roots.0": {
+  "src": "media/img/sci.motion.kinds-of-motion.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.motion.kinds-of-motion.L2/setup.a1.0.webp",
   "drawn": true
@@ -145,6 +149,10 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.motion.kinds-of-motion.L2/setup.p1.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.motion.kinds-of-motion.L2/story.3.webp",
   "drawn": true
  },
  "summary": {

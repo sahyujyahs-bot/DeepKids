@@ -127,7 +127,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a still pond with lotus, a rushing river over rocks, and the open sea with waves.",
-   "context": "This card says what water habitats are, and how ponds, rivers and seas differ."
+   "context": "This card says what water habitats are, and how ponds, rivers and seas differ.",
+   "tier": "req"
   },
   {
    "concept": "Water holds dissolved air",
@@ -141,7 +142,8 @@
    ],
    "perspectives": [],
    "art": "A glass of water shown three ways: cold with many tiny dots of air inside, warm with bubbles leaving, and boiled with almost no dots.",
-   "context": "This card explains the bubbles in the cold glass test: there is air dissolved in water, and warm water holds less of it."
+   "context": "This card explains the bubbles in the cold glass test: there is air dissolved in water, and warm water holds less of it.",
+   "tier": "req"
   },
   {
    "concept": "How a fish breathes",
@@ -155,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A fish with arrows showing water going in at the mouth, over red gills and out under the gill cover.",
-   "context": "This card explains how a fish gets oxygen out of water."
+   "context": "This card explains how a fish gets oxygen out of water.",
+   "tier": "req"
   },
   {
    "concept": "Why a pond can run short of oxygen",
@@ -169,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A pond at night with fish rising to the surface, and the same pond at noon with algae giving off bubbles in the sun.",
-   "context": "This card explains why a pond can run short of oxygen, especially on hot nights."
+   "context": "This card explains why a pond can run short of oxygen, especially on hot nights.",
+   "tier": "rec"
   },
   {
    "concept": "Frogs: two lives, two ways to breathe",
@@ -183,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A circle of pictures: frog eggs in jelly, a tadpole with gills, a tadpole with legs, a young frog with a short tail, and an adult frog.",
-   "context": "This card is about how a frog breathes in water when young and on land when grown."
+   "context": "This card is about how a frog breathes in water when young and on land when grown.",
+   "tier": "rec"
   },
   {
    "concept": "The lotus: leaves in the air, roots in the mud",
@@ -197,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A lotus plant cut away to show their leaves above water, a long leaf stalk, and a thick stem in the mud, with arrows of air flowing down the tubes inside.",
-   "context": "This card explains how a lotus gets air to their roots, which grow in mud with almost no air."
+   "context": "This card explains how a lotus gets air to their roots, which grow in mud with almost no air.",
+   "tier": "rec"
   },
   {
    "concept": "Algae: the tiny food makers of water",
@@ -211,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A drop of pond water seen through a microscope, full of green algae cells and threads, and a tiny animal eating them.",
-   "context": "This card is about algae, the tiny green living things that make food and oxygen in water."
+   "context": "This card is about algae, the tiny green living things that make food and oxygen in water.",
+   "tier": "rec"
   },
   {
    "concept": "Salt water and fresh water",
@@ -225,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "Two fish side by side: a sea fish drinking water with salt arrows leaving their gills, and a river fish with water arrows soaking in.",
-   "context": "This card explains why most fish can live in only fresh water or only salt water."
+   "context": "This card explains why most fish can live in only fresh water or only salt water.",
+   "tier": "rec"
   },
   {
    "concept": "Holding on in flowing water",
@@ -239,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a rocky stream: flat fish and snails pressed to the rocks, and a streamlined fish facing into the current.",
-   "context": "This card is about how living things stay put in a fast river."
+   "context": "This card is about how living things stay put in a fast river.",
+   "tier": "opt"
   },
   {
    "concept": "Do fish feel pain?",
@@ -264,7 +273,8 @@
     }
    ],
    "art": "A fish in a tank turning away from a net, with a question mark above them.",
-   "context": "This card is about a real argument among scientists: what does a fish feel when they are hurt?"
+   "context": "This card is about a real argument among scientists: what does a fish feel when they are hurt?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -420,10 +430,10 @@
    "Why did the murrel not mind the shortage of oxygen?"
   ],
   "art": [
-   "A village pond near Thanjavur with stone steps, lotus leaves and a low green water level, a house with a tiled roof beside it, on a hot May afternoon.",
+   "A village pond near Thanjavur with stone steps on one side and lotus leaves on the other. The water level is low and green. A tiled-roof house stands beside it. Hot May afternoon, bright sun.",
    "A glass of water on a windowsill at sunrise, its inside covered in tiny silver bubbles, and a girl's finger tapping it.",
    "A grey pond at dawn covered in small rings, with fish mouths opening at the surface, a girl and a boy watching from the steps.",
-   "Green threads of algae near the stone steps at noon, covered in tiny bubbles, with a grandmother in a cotton saree bending to look.",
+   "PERSON: A grandmother in a cotton saree bends over green threads of algae near the stone steps of a pond at noon. Tiny bubbles cover the threads. Bright sun, simple scene.",
    "Heavy rain splashing across a pond in the evening, lotus leaves bouncing, frogs croaking at the edge, two children laughing under the eaves."
   ]
  },
@@ -463,7 +473,11 @@
       },
       {
        "f": "Frog eggs in jelly",
-       "b": "POND. Frogs lay their eggs in still fresh water."
+       "b": "POND. Frogs lay their eggs in still fresh water.",
+       "img": {
+        "src": "media/cards/water-habitats-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green threads of paasi, or algae",
@@ -483,7 +497,11 @@
       },
       {
        "f": "Tadpole",
-       "b": "POND. Tadpoles live in still fresh water until they become frogs."
+       "b": "POND. Tadpoles live in still fresh water until they become frogs.",
+       "img": {
+        "src": "media/cards/water-habitats-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water lily",
@@ -980,7 +998,8 @@
      "art": "A torch shining through the side of glass A, showing many tiny bubbles on its inside, while glass B is clear.",
      "caption": "4. Shine a torch through. Which glass has the most bubbles?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cold Glass Test: is there air hidden in water?\": 3 clear glasses or clear plastic tumblers of the same size, 2 clean plastic bottles with caps, tap water or filter water, pan and a stove, wide basin, warm water: one mug of hot water from a kettle or geyser mixed with two mugs of tap water, 3 paper labels and a pencil: A. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1105,7 +1124,8 @@
      "art": "A child's hand holding a floppy cucumber slice that droops, beside a stiff slice that stands straight.",
      "caption": "3. After 20 minutes, hold each slice by its edge. Which droops?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salty Cucumber: why sea fish and river fish cannot swap homes\": one cucumber, knife and a chopping board, 3 bowls or steel katoris, salt and a teaspoon and a tablespoon, 3 paper labels: plain. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1215,7 +1235,8 @@
      "art": "The tower knocked over, the ball rolled into the sink, and the flat dome still in place with water flowing over it.",
      "caption": "3. Which shape stayed put?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Flat or Tall: which shape stays put in a fast stream?\": lemon-sized ball of atta dough, steel plate or tray, mug of water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1302,7 +1323,8 @@
      "caption": "2. Blow through a piece into water. Bubbles!"
     }
    ],
-   "problem": "A lotus has its leaves in the air and its roots in thick mud at the bottom of a pond. There is almost no air in that mud, yet every part of the plant needs air. You will look inside a lotus stem to find how the air reaches the roots."
+   "problem": "A lotus has its leaves in the air and its roots in thick mud at the bottom of a pond. There is almost no air in that mud, yet every part of the plant needs air. You will look inside a lotus stem to find how the air reaches the roots.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Holes in a Lotus Stem: blow air through it\": piece of lotus stem: thamarai thandu or kamal kakdi, knife, glass of water, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1370,7 +1392,8 @@
      "art": "The six cards in a circle, with 'gills' written beside the tadpoles and 'lungs and skin' beside the frogs.",
      "caption": "2. Put them in order. Write how each one breathes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tadpole to Frog: how the breathing changes\": 6 small cards or pieces of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1451,7 +1474,8 @@
      "caption": "2. Pour coloured fresh water slowly onto the back of a spoon."
     }
    ],
-   "problem": "Where a river meets the sea, fresh water and salty water meet. You will pour coloured fresh water onto very salty water in a glass, to see what the two do when they meet."
+   "problem": "Where a river meets the sea, fresh water and salty water meet. You will pour coloured fresh water onto very salty water in a glass, to see what the two do when they meet.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Where the River Meets the Sea: layers in a glass\": clear glass, salt: 3 tablespoons, cup of cold black tea or water coloured with a pinch of turmeric, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1515,7 +1539,8 @@
      "art": "The same map with brown dots on the Kerala coast, near Chennai and on the Odisha coast.",
      "caption": "2. Mark the mixed, brackish places in brown."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Map India's Waters: fresh, salty or mixed?\": sheet of paper, blue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1598,7 +1623,8 @@
      "caption": "2. After 20 minutes: which sprig makes bubbles?"
     }
    ],
-   "problem": "Water plants and algae make the oxygen that fish breathe, but they need something to do it. You will put one water plant in sunlight and one in a dark cupboard, and look for bubbles of oxygen on each."
+   "problem": "Water plants and algae make the oxygen that fish breathe, but they need something to do it. You will put one water plant in sunlight and one in a dark cupboard, and look for bubbles of oxygen on each.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bubbles from a Water Plant: sun or shade?\": sprig of hydrilla or another aquarium plant, 2 clear glasses of tap water, sunny window and a dark cupboard, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1712,7 +1738,8 @@
      "caption": "2. After three weeks, compare them."
     }
    ],
-   "problem": "Algae are tiny living things that make their own food. They are too small to see one by one, but they are in the air and the soil. You will set up two jars of water, one in the sun and one in the dark, to find out whether algae need light to grow."
+   "problem": "Algae are tiny living things that make their own food. They are too small to see one by one, but they are in the air and the soil. You will set up two jars of water, one in the sun and one in the dark, to find out whether algae need light to grow.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Green Water Jar: grow a tiny pond\": 2 clear glass jars or clear plastic bottles with the top cut off, tap water, pinch of soil from a flower pot, sunny window and a dark cupboard, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1787,7 +1814,8 @@
      "art": "A child squeezing a bottle with holes in its cap, spraying a fountain over the bucket, with bubbles in the water.",
      "caption": "2. Build your idea and watch the surface break."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Put Air Back in the Pond\": bucket half full of water, plastic bottle, drinking straw, mug, pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1860,7 +1888,8 @@
      "art": "The same bucket with deeper water and the leaf still floating, its thread now long and straight.",
      "caption": "2. Add water. Does your leaf stay on top?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rising Pond: keep a leaf on top\": bucket, leaf cut from a foam tray, thread, rubber band, stone or a steel spoon as a weight, mug. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

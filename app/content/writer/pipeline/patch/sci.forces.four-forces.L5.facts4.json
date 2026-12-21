@@ -1,0 +1,36 @@
+{
+ "unit": "sci.forces.four-forces.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "From about 1939, in Kolkata, Bibha Chowdhuri and Debendra Mohan Bose left photographic plates on mountains near Darjeeling, such as Sandakphu. They found tracks of particles far heavier than an electron, of a kind later called mesons. They published in the journal Nature from 1940 to 1942. Wartime shortages stopped them from getting better plates."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until about 1930, physicists knew two forces, gravity and the electromagnetic force, and many hoped those were all. It was a fair belief. Everything people could push, drop or wire up obeyed one or the other. The trouble began inside the atom. In 1896 Henri Becquerel, and soon after Marie Curie, found that some atoms give out rays by themselves. In 1911 Ernest Rutherford's team showed that an atom has a tiny centre, the nucleus, packed with positive charge. By the old two forces, such a centre should burst apart at once. In 1932 James Chadwick found the neutron, and the puzzle sharpened: what holds neutrons, which have no charge, in place? In 1933 Enrico Fermi wrote the first theory of a new, feeble force to explain one kind of radioactivity. In 1935 Hideki Yukawa proposed a second new force, strong and short in reach, and predicted its carrier. Bibha Chowdhuri and Debendra Mohan Bose photographed tracks of heavy particles, of a kind later called mesons, in the early 1940s, and Cecil Powell's group found the pion, the particle Yukawa had predicted, in 1947. By the 1950s the count stood at four."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "Thorium, found in the monazite of India's beach sands, as in Tamil Nadu and Odisha, has 90 protons and is very slowly radioactive."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Reach Test with ordinary ceramic or fridge magnets. A typical gap for one magnet is expected to be 2 to 5 centimetres, and the gap for 2 and 3 magnets should grow by a tenth to a third each, clearly less than double and triple. This range comes from the idea that a clip's pull fades very fast with distance and should be checked. (2) The torch patch widths of about 6, 12 and 18 centimetres (checked by program for a point source) and the compass reach of about 10 to 30 centimetres. (3) Fall times from 10, 50 and 100 centimetres of about 0.14, 0.32 and 0.45 seconds, and the change in the Earth's pull of about 3 parts in 10 million at 100 centimetres, were computed. (4) Gravity at 400 kilometres, the Moon's 1 in 3,600 and the 1 in 44 at 36,000 kilometres were computed. No small, strong magnets are used. No quiz or worksheet answer rests on a fact in the verify list. The Class 4 lesson is pointed to and not repeated. Facts confirmed 13 Dec 2026: 20 confirmed, 2 corrected, 3 open."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Bibha Chowdhuri and D. M. Bose: whether the particles were muons or pions, and the mass they estimated. The sources reachable today call them 'mesotrons' and give no mass, so the text names neither.",
+    "Home trial needed: that the Reach Test gives a gap of about 2 to 5 centimetres with common fridge magnets, and that stacking magnets gives less than proportional growth. It is written on paper and has not been tried at home.",
+    "Home trial needed: the compass reach of about 10 to 30 centimetres in activity a2. It has not been tried at home."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

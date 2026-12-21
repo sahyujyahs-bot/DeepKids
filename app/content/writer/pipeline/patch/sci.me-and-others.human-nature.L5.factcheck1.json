@@ -1,0 +1,102 @@
+{
+ "unit": "sci.me-and-others.human-nature.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Women's average height in South Korea started at about 142 centimetres and rose 20 in a century. Now it is about ____ centimetres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.why",
+   "value": "142 + 20 = 162. These are averages for women born a century apart. Food and health changed, while the genes hardly did."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.a",
+   "value": [
+    "162"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "In a made-up giving game, the tripled pot of ₹360 is shared by 4 players. The free rider kept ₹100. The free rider ends with ₹____"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.why",
+   "value": "The pot holds 4 × 50 = 200, doubled to 400, so each share is 100. Each person keeps 50 and gets 100, which is ₹150. If one player gave nothing and the other three gave ₹50 each, the pot would hold ₹150, doubled to ₹300, and each share would be ₹75. The free rider would end with 100 + 75 = ₹175, and each giver with 50 + 75 = ₹125."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In 1971 Philip Zimbardo turned a basement at Stanford University into a pretend prison. He made 24 students into guards and prisoners by the toss of a coin. Within days some guards were humiliating prisoners. Christina Maslach, a young psychologist, saw it and objected, and the study was stopped on the sixth day. For decades textbooks said: put good people in a bad place and they turn cruel by themselves. The French researcher Thibault Le Texier studied the recordings and papers, and published his findings in 2019. The guards had been coached to be tough. One famous breakdown was, the prisoner later said, partly acted. Many of the guards were not harsh."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.a.3",
+   "value": "Le Texier publishes his study of the prison records (2019)"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.why",
+   "value": "Records showed coaching, and many of the guards were not harsh. The study had no comparison group."
+  },
+  {
+   "op": "set",
+   "path": "terms.16.meaning",
+   "value": "An ape as closely related to people as chimpanzees are. Bonobo females band together, and killing has been recorded among bonobos only very rarely."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In the 1970s Jane Goodall saw the chimpanzees she studied at Gombe in Tanzania split into two groups. Over four years, one group hunted down and killed the males of the other. Many people took this as proof that war is in our blood. But across the Congo River live bonobos. Takayoshi Kano began watching them at Wamba in 1973. Among bonobos, females band together and males are kept from bullying them. Meetings between groups can be tense, and often end in sharing food. Killing has been recorded among bonobos only very rarely, against more than a hundred cases in chimpanzees. People share ancestors equally with both apes. So neither one is the picture of 'the ape inside us'."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.opts.0",
+   "value": "Bonobos, equally related to us, have only very rarely been recorded killing"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.items.1.0",
+   "value": "Females band together and males are kept from bullying them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "In 1651 Thomas Hobbes wrote that life without rulers was a war of all against all. In 1755 Jean-Jacques Rousseau answered that early people were peaceful until property spoilt them. Both men were guessing. Now there is evidence, and it is thin. At Jebel Sahaba in Sudan, a graveyard about 13,000 years old holds many skeletons with wounds from weapons. At Nataruk in Kenya, about 27 people died together about 10,000 years ago, many with signs of violent wounds. Some scientists doubt that it was a battle. Yet many older sites show no violence at all. Finding war in old bones is hard, because most bodies were never buried, and a wound may come from an accident."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "Human babies smile at faces from about six to eight weeks of age, in the many cultures where this has been studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "A tested claim: babies stop crawling at the edge of a drop, shown with a safe glass floor by Eleanor Gibson and Richard Walk in 1960."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A later rat study, in 2014, added a twist. Rats freed trapped strangers of their own kind. They did not free strangers of an unfamiliar kind, unless they had lived with that kind before. Human empathy leans the same way: it flows fastest to those who look or speak like us, and to one face more than to many. In 2007 Deborah Small, George Loewenstein and Paul Slovic asked people to give money. Those who read about one named hungry child gave about twice as much as those who read the numbers for millions. The psychologist Paul Bloom argues from this that empathy is a poor guide to doing good."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Gandhi's 1909 line on history books and acts of care (paraphrase of Hind Swaraj; a reader of the text should confirm).",
+    "Mozi on impartial care, Gaozi's water image (Mencius book), Samkhya Karika, Karaniya Metta Sutta: paraphrases of old texts, no verse numbers; a reader of those texts should confirm.",
+    "Tonga 1965 castaways (15 months, garden, fire, rule for quarrels), as reported by Bregman and others.",
+    "Stanford prison: the coaching of guards and one prisoner saying part of his breakdown was acted (from Le Texier and press reports)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All parts are planned on paper and have never been tried at home. The child is the experimenter in every part: nothing tests the child's own mind or feelings. The Anchor Test asks other people (grown-ups or older children, in person or by phone) one question each, and the experiment must end by telling each person what the test was about, which is itself good research manners. No part may rank groups of people or generalise about any community, sex or religion. The Class 4 lesson already teaches helping, copying, the crowd test, 'us and them', the Robbers Cave camp, making up after fights, village rules for shared things and Mencius against Xunzi. The zero-sum lesson already teaches the prisoner's dilemma, Axelrod's tournament and Tit for Tat, and Kropotkin against Huxley. This lesson gives each of those one line at most. Later parts must not repeat: the Extra Tap Test, the Sharing Game, the Copy Chain, One Game Three Versions, Invent a Hand Sign, Trace a Habit Back, the Add-Up Test, the Swap Market, the Hidden Rule Game (the 2-4-6 task), the Key and Thread Blind Test, the Fancy Label Cups, the Label Test, the Lucky Coin, the Other Chair Test, Catch a Yawn, the Word Nobody Said Test, the Colour Word Race. The story's tally numbers are imagined and must not be used as data. Fact check 8 Dec 2026: 22 items checked; 14 fine (Philpot 91% of 219 fights, Chenoweth and Stephan 53% against 26% of 323 campaigns, South Korean women 20.2 cm, Milgram, Kahneman and Tversky wheel, snakebite, Criminal Tribes Act, Polderman, Khudai Khidmatgar and others); 6 corrected or softened (height start 142 cm, Le Texier year 2019, 'a third of guards' removed, bonobo killing now recorded very rarely, Nataruk doubts added, rat strain study 2014); 4 left open for a reader of old texts."
+  }
+ ]
+}

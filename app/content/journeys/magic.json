@@ -1,0 +1,2970 @@
+{
+ "id": "magic",
+ "name": "Magic tricks",
+ "for": [
+  "Magic Tricks"
+ ],
+ "match": [
+  "magic",
+  "trick",
+  "magician",
+  "illusion"
+ ],
+ "about": "Twelve sittings in which a child learns that the best magic tricks are real: they work because of how eyes and brains see, how air and water push, how colours change, how numbers behave and how chance really works. Each sitting has a trick to make with things from an ordinary home, the true reason it works, and the people, in India and around the world, who found it out; it ends in a short show where the child explains the real reason behind every trick.",
+ "sessions": [
+  {
+   "id": "eyes",
+   "n": 1,
+   "title": "Lines that lie to you",
+   "question": "How can two lines be the same length when one looks longer, even though my eyes are fine?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the two lines below. Each has two little fins at its ends. One line looks longer than the other. Do not measure yet. Just say out loud which one looks longer, and how sure you feel. Every magician starts here: with the fact that what you see and what is really there are not always the same.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M34 22L86 22"
+       ],
+       [
+        "dark",
+        "M27 15L34 22L27 29"
+       ],
+       [
+        "dark",
+        "M93 15L86 22L93 29"
+       ],
+       [
+        "dark",
+        "M34 56L86 56"
+       ],
+       [
+        "dark",
+        "M41 49L34 56L41 63"
+       ],
+       [
+        "dark",
+        "M79 49L86 56L79 63"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "top line"
+       ],
+       [
+        60,
+        44,
+        "bottom line"
+       ]
+      ],
+      "caption": "Two straight lines of the same length. The top line has fins pointing outwards at its ends. The bottom line has fins pointing inwards."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch your eyes in the act",
+     "need": "A pencil, a ruler or a strip of paper, a sheet of paper or a card, and a ruler or your hand to measure with.",
+     "steps": [
+      {
+       "t": "Copy the two lines from the picture onto paper. Make each line exactly 6 cm long. Draw the fins the same way as in the picture: pointing outwards on one line and inwards on the other."
+      },
+      {
+       "t": "Before you measure, say which line looks longer. Write it down."
+      },
+      {
+       "t": "Now tear a strip of paper the length of the top line. Lay it along the bottom line. Is it longer, shorter or the same?"
+      },
+      {
+       "t": "Next, the blind spot. On a card draw a small cross on the left. Draw a dark dot 6 cm to the right of the cross, about as big as a lentil.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "paper",
+          "M8 12H112V48H8Z"
+         ],
+         [
+          "dark",
+          "M22 30L32 30M27 25L27 35"
+         ],
+         [
+          "fill",
+          "M84 30A3 3 0 1 0 90 30A3 3 0 1 0 84 30Z"
+         ],
+         [
+          "thin",
+          "M28 40L86 40"
+         ]
+        ],
+        "text": [
+         [
+          27,
+          22,
+          "cross"
+         ],
+         [
+          87,
+          22,
+          "dot"
+         ],
+         [
+          57,
+          47,
+          "6 cm"
+         ]
+        ],
+        "caption": "A card with a cross on the left and a dark dot on the right, six centimetres apart."
+       }
+      },
+      {
+       "t": "Hold the card at arm's length. Close your left eye. Look only at the cross with your right eye, and do not look at the dot. Slowly bring the card closer to your face. Somewhere on the way, the dot will vanish. Stop there and ask a helper to measure how far the card is from your eye."
+      },
+      {
+       "t": "Keep going closer and the dot comes back. Now swap: close your right eye and look at the cross with your left. Does the dot vanish this time? (It should not, because the blind spot sits on the other side of the picture for your other eye.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "eyesGuess",
+       "label": "Which line looked longer before you measured (top or bottom)",
+       "unit": ""
+      },
+      {
+       "k": "eyesSame",
+       "label": "After measuring, were the two lines the same length (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "eyesGap",
+       "label": "How far from your eye was the card when the dot vanished",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Nothing to be careful about, except do not hold the card so close that it touches your eye."
+    },
+    {
+     "type": "predict",
+     "q": "Your eyes are healthy and the two lines really are the same length. So why does one look longer?",
+     "options": [
+      "Your eyes are damaged and need glasses",
+      "Your brain reads the picture using clues that usually work, and here the clues mislead it",
+      "The light bends the lines"
+     ],
+     "answer": 1,
+     "why": "Nothing is wrong with your eyes. Your eyes catch light, and then the brain builds the picture you see, using guesses that are right almost all the time. The fins look a bit like the corners of a room or a building, and a brain that is used to judging distance from corners gets fooled. This is only one of the explanations scientists have offered, and they still argue about which is best. You will meet that argument at the end of today."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Distance from card to your eye",
+      "min": 10,
+      "max": 50,
+      "start": 30,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         10,
+         17
+        ],
+        "say": "Too close. Light from the dot lands on the part of your eye that catches light, so you can see both the cross and the dot."
+       },
+       {
+        "at": [
+         18,
+         27
+        ],
+        "say": "For a dot 6 cm from the cross, many people lose the dot somewhere around here. The blind spot is a small patch, so it only works in a small range of distances."
+       },
+       {
+        "at": [
+         28,
+         50
+        ],
+        "say": "Too far. The dot lands to the side of the blind spot and you see it again."
+       }
+      ]
+     },
+     "do": "Slide the distance and read what is said. Then try the real thing again with your card and find the range where your dot vanishes.",
+     "see": "The dot only vanishes in a narrow range of distances. These numbers are for a dot 6 cm from the cross, and the exact range is a little different for each person, so do not worry if yours is not the same as the words here. What matters is that you can find your own."
+    },
+    {
+     "type": "know",
+     "title": "Your eye has a hole, and your brain paints over it",
+     "text": "Light enters the eye through the clear front and lands on the back of the eye, the retina. The retina is covered with tiny cells that catch light. They send messages along a thick cable of nerve fibres, the optic nerve, to the brain.\n\nWhere that cable leaves the eye, there is a small patch with no light-catching cells at all. Light that lands there is not noticed. That patch is the blind spot, and everyone has one in each eye. The reason you do not see a black hole is that your brain fills the gap with what is around it, and your other eye covers most of it as well. In your trick, the brain painted over the dot using the empty card around it.\n\nThis is not a fault of humans only. In most backboned animals the nerve fibres run in front of the light-catching cells, so each eye has a blind spot. Octopuses and their relatives are wired the other way round, with the cables behind the light-catching cells, and they do not have one. Different animals solved the same problem differently, and nobody's way is better in every way.\n\nThe lines trick shows something bigger. Seeing is not a camera. The brain keeps guessing what is out there, quickly and mostly correctly, and a magician simply picks the moments where a good guess is wrong.",
+     "unit": "sci.senses.perception",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M32 40A24 24 0 1 0 80 40A24 24 0 1 0 32 40Z"
+       ],
+       [
+        "dark",
+        "M80 40L92 40M92 40L112 46"
+       ],
+       [
+        "thin",
+        "M72 30A24 24 0 0 1 72 50"
+       ],
+       [
+        "red",
+        "M6 40L28 40M25.7 38.9L28 40L25.7 41.1"
+       ],
+       [
+        "fill",
+        "M79 40A2 2 0 1 0 83 40A2 2 0 1 0 79 40Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        32,
+        "light in"
+       ],
+       [
+        92,
+        26,
+        "nerve to brain"
+       ],
+       [
+        84,
+        60,
+        "blind spot"
+       ],
+       [
+        56,
+        40,
+        "eye"
+       ]
+      ],
+      "caption": "A drawing of an eye from above. Light comes in from the left. A nerve cable leaves the back of the eye on the right, and where it leaves is the blind spot."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Measuring beats guessing, and similar triangles",
+     "text": "A ruler gives the same answer every time. Your eyes gave a different answer to the same line, and neither answer is a lie: they answer different questions. The ruler says how long the line is. Your eyes say how long it seems.\n\nThe blind spot trick has a pattern in it. If you double the gap between cross and dot, you also double the distance at which the dot vanishes. Distance and gap grow together, in the same ratio.",
+     "worked": [
+      {
+       "t": "Say your dot vanished with the card 24 cm from your eye, and the dot was 6 cm from the cross. The ratio of distance to gap:",
+       "eq": "24 ÷ 6 = 4"
+      },
+      {
+       "t": "Now draw a new card with the dot 9 cm from the cross. If the ratio stays 4, the dot should vanish at:",
+       "eq": "9 × 4 = 36 cm"
+      },
+      {
+       "t": "With a gap of 3 cm the dot should vanish at:",
+       "eq": "3 × 4 = 12 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your own numbers were {eyesGap} cm distance for a gap of 6 cm. What is your ratio, distance divided by gap?",
+       "a": "Divide your distance by 6. Many people find a ratio between about 3 and 5.",
+       "hint": "Distance ÷ 6."
+      },
+      {
+       "q": "Using your ratio, how far should the card be for a dot 9 cm from the cross? Make the card and test it.",
+       "a": "Multiply your ratio by 9. If the dot vanishes near that distance, your ratio worked.",
+       "hint": "Ratio × 9."
+      },
+      {
+       "q": "If the lines on your drawing are 6 cm long each, what is the difference in length between them, in cm?",
+       "a": "0 cm. They are exactly the same, even though they did not look it.",
+       "hint": "6 − 6."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ibn al-Haytham (also written Alhazen); Edme Mariotte",
+     "when": "Ibn al-Haytham, about 965 to about 1040; Mariotte, about 1620 to 1684",
+     "where": "Ibn al-Haytham worked in Basra and Cairo; Mariotte in France",
+     "text": "Ibn al-Haytham wrote the Book of Optics around the year 1011 to 1021. He showed that we see because light from things enters our eyes, not because our eyes send out rays. He also wrote that seeing involves judging, so the brain can make mistakes about size and distance, which is exactly what your two lines did. Many centuries later, in the 1660s, Edme Mariotte noticed the blind spot with an experiment very like the one you just did.",
+     "credit": "For a long time the story of optics in Europe began with Europeans. Ibn al-Haytham's careful experiments, done in the Arab world a few hundred years earlier, are now widely recognised as a foundation of the science of light and seeing."
+    },
+    {
+     "type": "open",
+     "q": "Why do those fins fool us?",
+     "views": [
+      {
+       "who": "Richard Gregory and other psychologists (from the 1960s)",
+       "view": "The fins look like corners that are near or far in a room, so the brain wrongly 'corrects' the length for distance."
+      },
+      {
+       "who": "Researchers who think the brain averages the whole shape",
+       "view": "The brain judges the whole shape including the fins, not just the line, so the fins pull the sense of length longer or shorter. No distance idea needed."
+      },
+      {
+       "who": "Marshall Segall, Donald Campbell and Melville Herskovits (1966), who compared groups of people in different countries",
+       "view": "People from places with fewer straight-edged buildings were often fooled less, which fits the idea that experience matters. Later studies disagree about how big this effect is."
+      },
+      {
+       "who": "Scientists today",
+       "view": "There is no agreed single answer, and several of these ideas may all be partly true."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your two lines with fins and write under them which one looked longer and what the strip of paper said. Then draw your blind spot card, and write the distance at which your dot vanished. Finish with one sentence beginning 'My eyes are not wrong, but…'.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "attention",
+   "n": 2,
+   "title": "The thing right in front of you",
+   "question": "How can I look straight at something and still not see it?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Next time a magician, or a friend with a trick, asks you to watch closely, notice where your eyes go. They go where the performer's hands move, or where their eyes look, or to the loud, bright, sudden thing. Remember the blind spot from last time: your brain does not show you everything. Today you find out what it chooses.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 40H42V62H10Z"
+       ],
+       [
+        "paper",
+        "M78 40H110V62H78Z"
+       ],
+       [
+        "fill",
+        "M23 36A3 3 0 1 0 29 36A3 3 0 1 0 23 36Z"
+       ],
+       [
+        "red",
+        "M60 12L30 32M32.6 31.6L30 32L31.3 29.8"
+       ],
+       [
+        "cut",
+        "M60 12L90 34M88.8 31.7L90 34L87.4 33.5"
+       ],
+       [
+        "thin",
+        "M55 10A5 5 0 1 0 65 10A5 5 0 1 0 55 10Z"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        70,
+        "coin here"
+       ],
+       [
+        94,
+        70,
+        "coin here too?"
+       ],
+       [
+        60,
+        2,
+        "eyes"
+       ]
+      ],
+      "caption": "A pair of eyes at the top with two arrows, one to each hand. The red arrow shows the hand the performer wants you to watch."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The clap count and the swapped cup",
+     "need": "A helper (a grown-up or a friend), two cups that look alike but are different colours, a table.",
+     "steps": [
+      {
+       "t": "Put one cup on the table, where your helper will see it clearly. Ask your helper to watch you closely and count your claps out loud in their head. Tell them nothing else."
+      },
+      {
+       "t": "Clap slowly 12 times, walking a slow circle around the table as you clap. While you are walking, quietly swap the first cup for the other one, then keep clapping. The point of the trick is that you do something small and easy while their attention is busy."
+      },
+      {
+       "t": "Stop. Ask your helper how many claps they counted. Then ask: did anything on the table change? Write down what they say."
+      },
+      {
+       "t": "Now tell them what you did. Then let them have a turn doing it to you. Being fooled kindly and laughing about it is the whole idea."
+      },
+      {
+       "t": "Try again with someone else, and this time clap only 5 times. Does a busier count make a difference?"
+      }
+     ],
+     "record": [
+      {
+       "k": "attClaps",
+       "label": "Claps your helper counted (you did 12)",
+       "unit": ""
+      },
+      {
+       "k": "attNoticed",
+       "label": "Did the first helper notice the cup change (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "attNoticed2",
+       "label": "Did the second helper (5 claps) notice (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Use plastic or steel cups. Walk slowly and keep chairs out of the way."
+    },
+    {
+     "type": "predict",
+     "q": "In a famous experiment, people watched a short film of two teams passing basketballs and counted the passes made by one team. Halfway through, a person in a gorilla suit walked slowly across the middle, thumped their chest and walked off. How many viewers did not see the gorilla at all?",
+     "options": [
+      "Almost nobody missed it",
+      "About half missed it",
+      "Almost everyone missed it"
+     ],
+     "answer": 1,
+     "why": "In the 1999 study by Daniel Simons and Christopher Chabris, about half of the viewers did not notice the gorilla, even though it was in the middle of the picture for several seconds. Results differ between versions and groups of people, but a large share always miss it. Counting took up their attention, so the gorilla did not reach what they were aware of."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 66H110"
+       ],
+       [
+        "paper",
+        "M26 66L30 40H46L50 66Z"
+       ],
+       [
+        "paper",
+        "M74 66L78 40H94L98 66Z"
+       ],
+       [
+        "fill",
+        "M34 60A4 4 0 1 0 42 60A4 4 0 1 0 34 60Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M0 0Q22 -16 48 0Q22 -16 0 0",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M0 0Q-22 16 -48 0Q-22 16 0 0",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M0 0Q22 -16 48 0Q22 -16 0 0",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "caption": "Two cups swap places and swap back. A ball sits under the left cup and travels with it."
+     },
+     "do": "Watch the left cup and follow the ball under it with your eyes only. Then watch it again while you count out loud backwards from 20 in threes (20, 17, 14...).",
+     "see": "Following one thing is easy when it is slow. Counting at the same time makes the task harder, and some of the cup's moves slip by. Your brain has only so much attention to spend, and a magician arranges for it to be spent somewhere else."
+    },
+    {
+     "type": "know",
+     "title": "Attention is a spotlight, and a magician owns the switch",
+     "text": "Your senses take in far more than you can think about. So the brain picks. Attention is the picking: a spotlight that makes some things clear and lets the rest fade. What you are not attending to can sit in plain sight and not be noticed. Scientists call this inattentional blindness, and the swapped cup, when it worked, was an example. A related effect is change blindness, when a change happens and you do not notice because your attention was elsewhere.\n\nMagicians have used this for centuries, long before scientists measured it. They call it misdirection. They make a big, interesting move with one hand so that the other hand's small move goes unseen. They look at the place they want you to look. They pause, laugh or ask a question at the right moment, because a laugh pulls attention away. Researchers who put eye trackers on people watching magic tricks have found that people can look straight at the secret move and still not see it. Looking is not the same as seeing.\n\nThis is not a weakness. Attention lets you read a book in a noisy room, catch a ball, or hear your name in a crowd. The brain's spotlight is a very good tool. Magic only works because it is so good.",
+     "unit": "sci.mind.brain-habits"
+    },
+    {
+     "type": "math",
+     "title": "Fractions from a small experiment",
+     "text": "You tested a few helpers. A fraction says how many out of how many. If 3 of your 6 helpers noticed the swap, that is 3 out of 6, which is the same as one half.\n\nA small test, like yours, can be misleading. If you tossed a coin 6 times you might get 4 heads, even though a fair coin gives half heads over a long time. So your six helpers cannot tell you the real share for all people. The scientists who did the gorilla study tested many people to get a trustworthy answer.",
+     "worked": [
+      {
+       "t": "Suppose 4 of 8 helpers missed the swapped cup. As a fraction:",
+       "eq": "4 ÷ 8 = 1/2"
+      },
+      {
+       "t": "Suppose 3 of 8 missed it:",
+       "eq": "3 ÷ 8 = 3/8"
+      },
+      {
+       "t": "To compare 3/8 with a half, change the half to eighths:",
+       "eq": "1/2 = 4/8"
+      },
+      {
+       "t": "So 3/8 is a little less than half. How much less?",
+       "eq": "4/8 − 3/8 = 1/8"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many people did you test in all, and how many noticed the cup? Write it as a fraction.",
+       "a": "For example 2 out of 5 is 2/5. A fraction means 'the number that noticed' over 'the number you tested'.",
+       "hint": "Noticed over tested."
+      },
+      {
+       "q": "If you test 20 people and about half miss the swap, how many would that be?",
+       "a": "10 people. Half of 20 is 10.",
+       "hint": "20 ÷ 2."
+      },
+      {
+       "q": "Why would testing 20 people give a more trustworthy answer than testing 4?",
+       "a": "With more people, a few odd results matter less, so the answer is closer to what is true for most people.",
+       "hint": "One odd result in 4 changes a lot. One in 20 changes less."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anne Treisman; Ulric Neisser; Daniel Simons and Christopher Chabris",
+     "when": "Treisman 1935 to 2018; Neisser 1928 to 2012; the gorilla study 1999",
+     "where": "Treisman was born in England and worked in the United States; Neisser in the United States",
+     "text": "Anne Treisman spent her life working out how attention glues together the colour, shape and place of what you see. She and a colleague, Garry Gelade, published an important theory about this in 1980. Ulric Neisser and a colleague did earlier film experiments in the 1970s in which people counting ball passes missed a woman with an umbrella walking through the game. Simons and Chabris later made the gorilla film that made the idea famous.",
+     "credit": "The gorilla is the version everyone remembers, but women and men had been studying the same idea for decades before it. And magicians, many of them never written about, understood attention long before any of them."
+    },
+    {
+     "type": "open",
+     "q": "Is it fair to fool someone's attention?",
+     "views": [
+      {
+       "who": "Magicians who follow the 'honest magician' tradition",
+       "view": "Yes, if the audience knows a trick is coming and the game is to enjoy being fooled. The pleasure of magic is enjoying a puzzle you cannot solve."
+      },
+      {
+       "who": "People who worry about trickery being used on others",
+       "view": "The same skill, used on people who do not know, can cheat or scare them. The skill is neutral; the use is not."
+      },
+      {
+       "who": "Scientists who study attention",
+       "view": "Understanding how attention fails is also how we design safer roads, cockpits and warnings, so knowing about it can protect people too."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a picture of your trick: the table, the cups, and an arrow showing where your helper's eyes went. Write what the helper said they noticed. Then write one place where YOU missed something right in front of you this week.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "flicker",
+   "n": 3,
+   "title": "Two pictures that become one",
+   "question": "How can a bird and a cage, drawn on two sides of a card, join into one picture?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Have you ever waved a torch in the dark, or a glowing stick on a festival night, and seen a trail of light in the air? There is no trail. There is one bright point, moving fast. Your eyes and brain are doing something with the moments that have just passed. Today we use that to make a picture appear from two pictures that are never seen together.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M19 40A3 3 0 1 0 25 40A3 3 0 1 0 19 40Z"
+       ],
+       [
+        "fill",
+        "M20 40A2 2 0 1 0 24 40A2 2 0 1 0 20 40Z"
+       ],
+       [
+        "fold",
+        "M26 40Q60 10 96 40"
+       ],
+       [
+        "red",
+        "M93 40A3 3 0 1 0 99 40A3 3 0 1 0 93 40Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        52,
+        "light now"
+       ],
+       [
+        60,
+        10,
+        "the trail you see"
+       ],
+       [
+        96,
+        52,
+        "light then"
+       ]
+      ],
+      "caption": "A small light moving quickly along a curve. Your eye sees a glowing arc, not a single point."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A spinning card, a flipbook",
+     "need": "A rectangle of card or thick paper about the size of your palm (cut from a cereal box by a grown-up), a pencil, sticky tape, crayons or pens, and some small sticky notes or a pile of small paper squares.",
+     "steps": [
+      {
+       "t": "Take your card. On the front, draw a small bird in the middle. On the back, draw an empty cage in the middle. Important: turn the card over the way a page turns, from side to side, and make sure the cage is the right way up when you do. Test it: flip the card over in your hand and check that the bird would sit inside the cage.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 70,
+        "items": [
+         [
+          "paper",
+          "M8 14H48V54H8Z"
+         ],
+         [
+          "paper",
+          "M72 14H112V54H72Z"
+         ],
+         [
+          "dark",
+          "M20 40L36 40M20 40L20 28M36 40L36 28"
+         ],
+         [
+          "thin",
+          "M23 28A5 5 0 1 0 33 28A5 5 0 1 0 23 28Z"
+         ],
+         [
+          "thin",
+          "M76 24H108M76 36H108M76 48H108M82 18V50M92 18V50M102 18V50"
+         ]
+        ],
+        "text": [
+         [
+          28,
+          62,
+          "front: bird"
+         ],
+         [
+          92,
+          62,
+          "back: cage"
+         ]
+        ],
+        "caption": "The front of the card has a small bird. The back has a cage made of bars. When the card spins quickly, you will see the bird in the cage."
+       }
+      },
+      {
+       "t": "Tape the card by one edge along the side of a pencil, like a flag. The pencil points straight along the card."
+      },
+      {
+       "t": "Hold the pencil between the flat of your two palms. Rub your palms back and forth to spin the pencil quickly, and watch the card. First slowly, then faster."
+      },
+      {
+       "t": "Now the flipbook. Take a pile of small sticky notes. On the last one draw a small dot near the bottom left. On the one before it, draw the dot a little higher and to the right. Keep going backwards, moving the dot a tiny bit each time, until the dot has crossed the pile. Hold the pile at the stuck edge and flick the pages with your thumb."
+      },
+      {
+       "t": "Count the pages in your flipbook. Flick the pages slowly, then quickly. Notice how the dot seems to travel."
+      }
+     ],
+     "record": [
+      {
+       "k": "flickJoined",
+       "label": "Did the bird and cage join into one picture when you spun the card (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "flickPages",
+       "label": "Pages in your flipbook",
+       "unit": "pages"
+      },
+      {
+       "k": "flickWhen",
+       "label": "Did the dot seem to move when you flicked quickly (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Ask a grown-up to cut the card. Keep the pencil blunt end away from your eyes."
+    },
+    {
+     "type": "predict",
+     "q": "You spin the card slowly, so you see the bird, then the cage, then the bird, then the cage, one at a time. What happens as you spin it faster and faster?",
+     "options": [
+      "You see the bird and cage as separate flashes, getting brighter",
+      "At a certain speed the two pictures seem to join into one: a bird in a cage",
+      "The bird gets bigger"
+     ],
+     "answer": 1,
+     "why": "At a certain speed, the two pictures follow each other so quickly that your brain joins them into one. The speed where this happens is a bit different for each person and for each light. That is how the thaumatrope, a card toy sold in London in 1825, worked, and it is also how every film and phone screen works."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Times the card flips each second",
+      "min": 1,
+      "max": 30,
+      "start": 2,
+      "unit": "per second",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Slow. You see the bird, then the cage, one after the other, as two separate pictures."
+       },
+       {
+        "at": [
+         4,
+         9
+        ],
+        "say": "Somewhere around here, for most people, the two pictures start to blur and flicker together. The exact place is different for each person and each light."
+       },
+       {
+        "at": [
+         10,
+         30
+        ],
+        "say": "Fast. Most people see one picture, a bird sitting in a cage, perhaps with a little flicker."
+       }
+      ]
+     },
+     "do": "Slide from slow to fast and read what is said. Then spin your own card and flick your own flipbook and find where your own pictures join.",
+     "see": "There is no single magic speed. The picture joins when your brain stops treating the two pictures as separate events. How fast that happens depends on the light, on the picture, and on you."
+    },
+    {
+     "type": "know",
+     "title": "How a picture joins, and what we still do not know",
+     "text": "You may have been told that your eye 'holds on' to each picture for a short time, and the next picture lands before the old one has faded. This is called persistence of vision, and for about two hundred years it was the usual explanation of how a thaumatrope, a flipbook and a film work.\n\nHere is what we know so far: the old explanation is part of the story, but not all of it. Your retina does take a moment to respond and to settle, so a very fast flicker can look steady. But when you watch a film, your brain also works out motion from the changes between pictures. In 1912 the psychologist Max Wertheimer showed that two lights switched on one after the other, a little apart, look like one light moving. He called it the phi effect. Scientists are still working out exactly how the brain does this.\n\nA film is a long flipbook. For many years films were shot and shown at about 24 pictures each second, and each picture is called a frame. Many phone screens redraw the picture 60 times each second, and some do 120.\n\nThe thaumatrope, in the 1820s, and the phenakistoscope, a spinning disc seen through slits, invented in the 1830s by Joseph Plateau in Belgium and, independently, by Simon Stampfer in Austria, were the toys that made the idea famous. They were toys at first and later became the start of moving pictures.",
+     "unit": "sci.light.light-tricks"
+    },
+    {
+     "type": "math",
+     "title": "Pictures each second",
+     "text": "A film shows pictures one after another. If it shows 24 pictures every second, then 1 second of film needs 24 frames. 1 minute has 60 seconds, so 60 times as many frames.",
+     "worked": [
+      {
+       "t": "Frames in one minute of film at 24 frames a second:",
+       "eq": "24 × 60 = 1,440"
+      },
+      {
+       "t": "Frames in a 90-minute film:",
+       "eq": "1,440 × 90 = 129,600"
+      },
+      {
+       "t": "A flipbook that shows 24 pages a second and has 48 pages lasts how many seconds?",
+       "eq": "48 ÷ 24 = 2 seconds"
+      },
+      {
+       "t": "If a dot moves 2 cm across each page, and the book has 12 pages, the dot moves in total:",
+       "eq": "2 × 12 = 24 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your flipbook has {flickPages} pages. If you could flick it at 12 pages each second, how many seconds would it last?",
+       "a": "Divide your number of pages by 12. For example 36 pages ÷ 12 = 3 seconds.",
+       "hint": "Pages ÷ pages per second."
+      },
+      {
+       "q": "A cartoon is drawn with 12 new drawings each second, and each one is shown twice to make 24 frames. How many drawings are needed for 10 seconds of cartoon?",
+       "a": "12 × 10 = 120 drawings.",
+       "hint": "New drawings each second × seconds."
+      },
+      {
+       "q": "How many frames are in 5 seconds of a 60-frames-a-second phone video?",
+       "a": "60 × 5 = 300 frames.",
+       "hint": "Frames each second × seconds."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Max Wertheimer; John Ayrton Paris; Kamalabai Gokhale and Durgabai Kamat; Saraswatibai Phalke",
+     "when": "1825; 1912; 1913",
+     "where": "London; Germany; Mumbai region, India",
+     "text": "John Ayrton Paris, an English doctor, sold the thaumatrope in 1825 (some say his friend William Fitton thought of it first). Max Wertheimer described the phi effect in 1912. In India, Dadasaheb Phalke made Raja Harishchandra, the first full-length Indian film, in 1913. For his second film, Mohini Bhasmasur, also in 1913, two women acted, Durgabai Kamat and her daughter Kamalabai Gokhale. They are remembered as among the first women to act in Indian films. Phalke's wife Saraswatibai also worked hard on the films, including handling film development and looking after the crew.",
+     "credit": "Film history often names the director and forgets the people who made the film possible. Women actors were at risk of being shunned at that time, and Durgabai Kamat and Kamalabai Gokhale took part when few women would. Some details of who did what in early Indian film differ between books."
+    },
+    {
+     "type": "open",
+     "q": "Is it right to say your eye 'holds on' to a picture?",
+     "views": [
+      {
+       "who": "Old textbooks, and the people who built the first moving-picture toys",
+       "view": "Yes. The eye keeps each picture for a moment, so the next picture arrives before the last one is gone."
+      },
+      {
+       "who": "Many perception scientists today",
+       "view": "That is only part of it. Your brain also decides that separate pictures are one moving thing, and that decision is what makes the movement look smooth."
+      },
+      {
+       "who": "Everyone who has watched a film",
+       "view": "Whatever the answer, it works so well that you forget a film is thousands of still pictures."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw a few pages of your flipbook, or the two sides of your thaumatrope. Write the number of pages and how long your flipbook lasts. Then write, in your own words, why a flipbook is a trick that really works.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "n": 4,
+   "title": "The cup that will not spill",
+   "question": "What holds a card on an upside-down cup of water when nothing is stuck to it?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Fill a cup with water, put a card on top, and turn the cup upside down. A magician would take away the hand holding the card, and the card and the water would stay where they are. It looks like the card is glued on. It is not. Something you cannot see, all around you right now, is pressing on the card. You are about to find out how hard.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M36 10L64 10L70 50L30 50Z"
+       ],
+       [
+        "soft",
+        "M38 14L62 14L67 48L33 48Z"
+       ],
+       [
+        "dark",
+        "M22 50H78V53H22Z"
+       ],
+       [
+        "red",
+        "M50 76L50 58M48.9 60.3L50 58L51.1 60.3"
+       ],
+       [
+        "thin",
+        "M50 16L50 40M51.1 37.7L50 40L48.9 37.7"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        34,
+        "water"
+       ],
+       [
+        78,
+        72,
+        "air pushes up"
+       ],
+       [
+        84,
+        24,
+        "weight down"
+       ]
+      ],
+      "caption": "An upside-down cup full of water with a card under its mouth. A thin arrow shows the weight of the water pushing down. A red arrow shows the air pushing up on the card."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three water tricks that are really air",
+     "need": "A plastic cup, a stiff card or an old plastic card bigger than the mouth of the cup, a basin or the sink, a big bowl of water, a paper tissue, a jug.",
+     "steps": [
+      {
+       "t": "Do this over a basin or in the sink. Fill the plastic cup right to the brim with water."
+      },
+      {
+       "t": "Lay the card flat on top so no air is trapped under it. Press the card with your flat hand."
+      },
+      {
+       "t": "Quickly turn the cup upside down while keeping your hand pressed on the card. Slowly take your hand away. Does the card stay? Count slowly to ten."
+      },
+      {
+       "t": "Try again with the cup only half full. What changes? Write it down."
+      },
+      {
+       "t": "Now the dry tissue trick. Crumple a tissue and push it into the bottom of an empty cup. Fill the big bowl with water. Turn the cup upside down and push it straight down into the water, like a lift going down. Hold it there, then lift it straight up and out. Take out the tissue and feel it."
+      },
+      {
+       "t": "Try it again, but this time tip the cup sideways as you push it down. Watch for bubbles. Is the tissue dry now?"
+      }
+     ],
+     "record": [
+      {
+       "k": "presFull",
+       "label": "Did the card stay on the full cup (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "presHalf",
+       "label": "What happened with the half-full cup (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "presTissue",
+       "label": "Was the tissue dry when you pushed the cup straight down (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "presSide",
+       "label": "What happened when you tipped the cup sideways (a few words)",
+       "unit": ""
+      }
+     ],
+     "safety": "Use a plastic cup, not glass. Do the card trick over a basin or sink and wipe up water so nobody slips."
+    },
+    {
+     "type": "predict",
+     "q": "The card holds the water in. What is pushing the card up against the cup?",
+     "options": [
+      "The water is sticky and glued to the card",
+      "The air under the card is pushing up, harder than the water pushes down",
+      "A force field inside the cup"
+     ],
+     "answer": 1,
+     "why": "Air is made of an enormous number of tiny particles, and the air under the card is pressing up on it. That push is far bigger than the weight of the water inside. The water sticking to the card helps seal the gap so air cannot creep in, but the lifting is done by the air. If you said 'sticky', you were partly right, because the seal really matters: a tiny gap lets a bubble in, and then the trick fails."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Height of water in the cup",
+      "min": 1,
+      "max": 30,
+      "start": 10,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         1,
+         5
+        ],
+        "say": "Water presses down on the card with at most about 500 pascals. The air presses up with about 100,000. The air wins by more than 200 times."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "Water presses down with about 600 to 1,000 pascals. Air wins by about 100 to 200 times."
+       },
+       {
+        "at": [
+         11,
+         20
+        ],
+        "say": "Water presses down with about 1,000 to 2,000 pascals. Air wins by about 50 to 90 times."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "Water presses down with about 2,000 to 3,000 pascals. Air wins by about 35 to 50 times. With a taller column, the air's advantage keeps shrinking."
+       }
+      ]
+     },
+     "do": "Slide the height up. The air's push upward stays the same, because it does not depend on your cup. Watch how the water's push grows.",
+     "see": "A taller column of water pushes down harder. At about 10 metres of water, the push down would equal the push of the air, and the card could not be held. So air alone can hold up a column of water only about 10 metres tall. This is a fact about our world that Evangelista Torricelli worked out in the 1640s."
+    },
+    {
+     "type": "know",
+     "title": "We live at the bottom of an ocean of air",
+     "text": "Air is not nothing. It is made of tiny particles, mostly nitrogen and oxygen, which have weight. Above your head there is a tall column of air reaching up many kilometres. All that air presses on everything below it, in every direction, not only downwards. At sea level that push is about 101,000 pascals. A simpler way to say it: about one kilogram of weight's worth of push on every square centimetre.\n\nYou do not feel it because the inside of your body pushes back with the same pressure, from the inside. A card and a cup are the same: air presses on the top of the card and on the bottom. Inside the cup, the water's weight pushes the card down, but only a little. Underneath, the air pushes up, a lot. The card feels more push from below, so it stays.\n\nWhen you push a cup straight into water, air is trapped inside, and it holds the water out, so the tissue stays dry. When you tip the cup, the trapped air escapes in bubbles and the water rushes in. That is the same idea again: the air is a real thing that takes up space.\n\nHere is what we know so far: air pressure changes with height and with weather. On a mountain there is less air above you, so the pressure is lower. That is one reason water boils at a lower temperature on a high mountain, and why cooking takes longer there.",
+     "unit": "sci.air.air-around-us"
+    },
+    {
+     "type": "math",
+     "title": "How many times stronger?",
+     "text": "To compare a big push with a small one, work out the force on a card. A force is a push, and it is spread across the card's area. One square centimetre of water, 1 cm tall, weighs 1 gram, because 1 cubic centimetre of water weighs 1 gram.\n\nAir pushes with about 1 kilogram of force on every square centimetre, which is 1,000 grams.",
+     "worked": [
+      {
+       "t": "A cup has a mouth 6 cm across each way (call it a square, to keep it simple), so the card is 6 cm × 6 cm. Area of the card covered by the mouth:",
+       "eq": "6 × 6 = 36 cm²"
+      },
+      {
+       "t": "The water is 8 cm tall. Volume of water, and so its weight in grams:",
+       "eq": "36 × 8 = 288 g"
+      },
+      {
+       "t": "The air pushes up with about 1,000 g on each square centimetre:",
+       "eq": "36 × 1,000 = 36,000 g"
+      },
+      {
+       "t": "How many times bigger is the air's push than the water's weight?",
+       "eq": "36,000 ÷ 288 = 125"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your cup's water was 10 cm tall and the mouth was 6 cm by 6 cm. How much did the water weigh, in grams?",
+       "a": "36 cm² × 10 cm = 360 cm³, which weighs about 360 g.",
+       "hint": "Area × height."
+      },
+      {
+       "q": "For that cup, how many times bigger is the air's push (36,000 g) than the weight of the water?",
+       "a": "36,000 ÷ 360 = 100 times bigger.",
+       "hint": "Divide the air's push by the water's weight."
+      },
+      {
+       "q": "If the card got twice as wide each way (12 cm × 12 cm), how many times as big would the air's push be?",
+       "a": "The area is 12 × 12 = 144 cm², which is 4 times 36. So the push is 4 times as big, but the water weighs more too.",
+       "hint": "Work out the area first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Eunice Foote; Evangelista Torricelli and Vincenzo Viviani; Otto von Guericke",
+     "when": "Foote 1819 to 1888; Torricelli 1608 to 1647; Guericke 1602 to 1686",
+     "where": "United States; Italy; Germany",
+     "text": "Eunice Foote, in 1856, put air and other gases in glass tubes with thermometers, put them in sun and shade, and showed that some gases heat up more than others. Her paper was read out at the meeting by a man, Joseph Henry, because women were not expected to speak there. In Italy in 1643, Vincenzo Viviani, working under Evangelista Torricelli's guidance, filled a long glass tube with mercury, a very heavy liquid metal, and stood it upside down in a dish. The mercury sank only part of the way, and what held it up was the weight of the air. Otto von Guericke, in Germany, showed in 1654 how strong air pressure is by pumping the air out of two metal half-balls pressed together. Teams of horses could not pull the half-balls apart.",
+     "credit": "Foote's work was read out by someone else, and for a long time her name was forgotten, while John Tyndall, who did similar work a few years later, is the name usually remembered. Viviani did the actual experiment, and the barometer is usually credited to Torricelli alone. Do not try the mercury experiment yourself: mercury is poisonous."
+    },
+    {
+     "type": "history",
+     "title": "Temple doors that opened by themselves",
+     "text": "Around two thousand years ago in Alexandria, Egypt, a teacher and inventor named Hero wrote a book called Pneumatica, about machines that run on air, water and steam. One of his designs was a pair of temple doors that seemed to open by themselves when a fire was lit on an altar outside. The fire warmed air in a hidden vessel, the air expanded, and it pushed water into a bucket. The bucket became heavy and pulled on ropes that turned the doors. When the fire went out, the air cooled and the doors closed again.\n\nWe know Hero wrote about the designs. We do not know for certain whether any temple really built them, or whether they were mostly clever ideas for showing off. They are an example of magic that a clever engineer can build and a priest or showman can present. (This was done with fire, so a grown-up must never try it with a child. Today you know the same idea with cold water, air and card.)",
+     "when": "About the first century CE, Alexandria"
+    },
+    {
+     "type": "open",
+     "q": "When a trick uses real science, is it still magic?",
+     "views": [
+      {
+       "who": "Hero, as his book suggests",
+       "view": "Cleverness and wonder go together. Showing how a marvel works can be as amazing as the marvel."
+      },
+      {
+       "who": "Some magicians",
+       "view": "The effect is the magic, and the method is the secret. Once you know the method, the wonder changes but does not vanish."
+      },
+      {
+       "who": "Scientists such as Richard Feynman, who wrote that knowing how a flower works can make it more beautiful, not less",
+       "view": "Understanding adds to wonder. A trick with a real reason behind it is a double gift."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the upside-down cup, the card, and two arrows: one for the air pushing up and one for the water pushing down. Make the up arrow much bigger. Write the numbers from your sums. Then write what happened when you tipped the cup in the bowl.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "n": 5,
+   "title": "The cabbage that changes colour",
+   "question": "How can a purple liquid turn pink, blue, green or yellow just by adding kitchen things?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Has a yellow turmeric stain on a white shirt ever turned red when you washed it with soap? Grandmothers know this one. It looks like a magic trick, and some people say the stain has gone bad. It has not. The turmeric is changing colour because of what you added. Today you make a whole set of colour changes with things from the kitchen and then you find the rule behind them.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M18 22L42 22L40 58L20 58Z"
+       ],
+       [
+        "paper",
+        "M54 22L78 22L76 58L56 58Z"
+       ],
+       [
+        "paper",
+        "M90 22L114 22L112 58L92 58Z"
+       ],
+       [
+        "soft",
+        "M20 36L40 36L39 56L21 56Z"
+       ],
+       [
+        "fill",
+        "M57 38L77 38L75 56L57 56Z"
+       ],
+       [
+        "dark",
+        "M93 34L113 34L111 56L93 56Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        70,
+        "lemon"
+       ],
+       [
+        66,
+        70,
+        "water"
+       ],
+       [
+        102,
+        70,
+        "baking soda"
+       ]
+      ],
+      "caption": "Three cups. In each one is the same purple cabbage juice, and then lemon juice, plain water, and baking soda are added to the three cups, one to each."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a rainbow in cups",
+     "need": "A few red cabbage leaves, a jar or bowl, hot water from a kettle (a grown-up pours it), a strainer, 6 clear cups or glasses, lemon juice, vinegar, baking soda, plain water, a little salt, mild soap, and a spoon. Optional: turmeric powder, and a few dried or fresh butterfly pea flowers (called sangu poo in Tamil and shankupushpam in Malayalam).",
+     "steps": [
+      {
+       "t": "Tear three red cabbage leaves into small pieces and put them in the jar. A grown-up pours very hot water over them, enough to cover. Wait 20 minutes. The water turns purple. Pour it through the strainer into a second jar. This is your indicator, a liquid that shows a change by changing colour."
+      },
+      {
+       "t": "Put two spoonfuls of the purple juice into each of six clear cups. Leave the first cup as it is, for comparison."
+      },
+      {
+       "t": "Into the second cup, add a spoon of lemon juice. Into the third, a spoon of vinegar. Into the fourth, half a spoon of baking soda stirred well. Into the fifth, a little salt. Into the sixth, a little mild soap. Stir each one and look at the colours. Do not taste any of them.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "paper",
+          "M6 12L22 12L21 44L7 44Z"
+         ],
+         [
+          "paper",
+          "M26 12L42 12L41 44L27 44Z"
+         ],
+         [
+          "paper",
+          "M46 12L62 12L61 44L47 44Z"
+         ],
+         [
+          "paper",
+          "M66 12L82 12L81 44L67 44Z"
+         ],
+         [
+          "paper",
+          "M86 12L102 12L101 44L87 44Z"
+         ]
+        ],
+        "text": [
+         [
+          14,
+          54,
+          "juice"
+         ],
+         [
+          34,
+          54,
+          "lemon"
+         ],
+         [
+          54,
+          54,
+          "vinegar"
+         ],
+         [
+          74,
+          54,
+          "soda"
+         ],
+         [
+          94,
+          54,
+          "salt"
+         ]
+        ],
+        "caption": "A row of five clear cups to set out in order."
+       }
+      },
+      {
+       "t": "Now try mixing: pour a little of the lemon cup into the baking soda cup. What happens to the colour?"
+      },
+      {
+       "t": "If you have turmeric, stir a pinch into half a cup of warm water. It is yellow. Add a pinch of baking soda. Then add a few drops of lemon juice. Watch the colours."
+      },
+      {
+       "t": "If you have butterfly pea flowers, a grown-up pours hot water over five or six flowers. After 10 minutes the water is a bright blue. Add a few drops of lemon juice. Then, in a second cup, add a little baking soda."
+      }
+     ],
+     "record": [
+      {
+       "k": "colLemon",
+       "label": "Colour of the cabbage juice with lemon",
+       "unit": ""
+      },
+      {
+       "k": "colSoda",
+       "label": "Colour of the cabbage juice with baking soda",
+       "unit": ""
+      },
+      {
+       "k": "colWater",
+       "label": "Colour of the cabbage juice with plain water or salt",
+       "unit": ""
+      },
+      {
+       "k": "colTurmeric",
+       "label": "Colour of the turmeric water with baking soda",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up pours the hot water. Do not taste the test liquids. Keep soap and baking soda away from your eyes, and wash your hands afterwards. Turmeric stains clothes. Do not mix bleach or any cleaning product with these."
+    },
+    {
+     "type": "predict",
+     "q": "You wash a turmeric stain on a white cloth with ordinary bar soap. What do you expect to see?",
+     "options": [
+      "The stain stays yellow",
+      "The stain turns reddish-brown",
+      "The stain disappears at once"
+     ],
+     "answer": 1,
+     "why": "Soap is slightly basic, the opposite of an acid. Turmeric holds a yellow colouring substance, curcumin, which changes to red-orange when it meets a base. If you rinse the cloth in water with a little lemon juice or vinegar, the colour moves back towards yellow. This is the same trick as your cabbage juice, in a different pigment."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How acidic or basic: pH",
+      "min": 1,
+      "max": 14,
+      "start": 7,
+      "unit": "pH",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Strongly acidic, like lemon juice or vinegar. Red cabbage juice turns red to pink."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "Weakly acidic. The juice looks purple."
+       },
+       {
+        "at": [
+         7,
+         8
+        ],
+        "say": "About neutral, like plain water. The juice is violet to blue-purple."
+       },
+       {
+        "at": [
+         9,
+         10
+        ],
+        "say": "Weakly basic, like water with baking soda. The juice turns blue to blue-green."
+       },
+       {
+        "at": [
+         11,
+         12
+        ],
+        "say": "Strongly basic, like some soaps and cleaners. The juice looks green."
+       },
+       {
+        "at": [
+         13,
+         14
+        ],
+        "say": "Very strongly basic. The juice goes yellow. Cleaners at this level can burn skin."
+       }
+      ]
+     },
+     "do": "Slide the pH from 1 up to 14 and match each colour with the cups you made.",
+     "see": "The colours are rough, because they depend on how strong your juice is. But the order of colours is always the same: red at the acid end, then purple, blue, green, and yellow at the basic end."
+    },
+    {
+     "type": "know",
+     "title": "A pigment that changes shape",
+     "text": "Red cabbage's purple colour comes from a family of pigments called anthocyanins. The cabbage makes them in her leaves. Many other plants make them too: purple brinjal skin, blue flowers, red hibiscus petals, the colours of autumn leaves in cold countries.\n\nThe pigment's molecules change shape when the liquid around them changes between acidic and basic. In a different shape, a molecule absorbs different colours of light, so the liquid looks like a different colour. The molecule is the same one in each cup, only bent differently. That is why the change can go back and forth: add acid, then base, and the colour follows.\n\nAn acid, like lemon juice or vinegar, sours the mouth. A base, like baking soda or soap, feels slippery. Chemists measure how acidic or basic a liquid is on the pH scale, usually drawn from 0 to 14. Plain water is about 7. Lemon juice is around 2. A baking soda solution is around 8 or 9. These numbers are rough, because they depend on how strong the liquid is.\n\nHere is a thing from home: kumkum, the red powder, is traditionally made from turmeric mixed with lime, a strong base. The yellow turns red. Many families use kumkum for sacred reasons. Science explains how the colour forms. It does not say anything about what the colour means to the people who use it.",
+     "unit": "sci.chemistry.acids-and-bases"
+    },
+    {
+     "type": "math",
+     "title": "Powers of ten on the pH scale",
+     "text": "The pH scale does not go up by the same amount each step. Each step is ten times. A liquid at pH 3 is ten times more acidic than pH 4, and a hundred times more acidic than pH 5. That is a pattern in multiplying by ten again and again.",
+     "worked": [
+      {
+       "t": "From pH 7 (plain water) down to pH 2 (lemon juice) is 5 steps. Each step is 10 times:",
+       "eq": "10 × 10 × 10 × 10 × 10 = 100,000"
+      },
+      {
+       "t": "So lemon juice is about 100,000 times more acidic than plain water, in the way chemists measure it. From pH 7 up to pH 9 is 2 steps the other way, so a pH 9 liquid is 100 times more basic than plain water.",
+       "eq": "10 × 10 = 100"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many times more acidic is pH 3 than pH 5?",
+       "a": "2 steps, so 10 × 10 = 100 times.",
+       "hint": "Count the steps between them."
+      },
+      {
+       "q": "Lemon juice is around pH 2 and vinegar around pH 3. How many times more acidic is lemon juice?",
+       "a": "One step: 10 times, roughly.",
+       "hint": "How many steps?"
+      },
+      {
+       "q": "You mixed lemon and baking soda in your cups. In which direction did the pH move?",
+       "a": "Towards the middle, 7, because the acid and the base cancel each other out in part.",
+       "hint": "One is on the acid side, one on the basic side."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Asima Chatterjee; Robert Boyle; the cotton dyers and printers of India",
+     "when": "Chatterjee 1917 to 2006; Boyle 1627 to 1691",
+     "where": "Kolkata, India; England",
+     "text": "Asima Chatterjee, born in Kolkata, studied the chemicals made by Indian plants and showed that some of them could be used as medicines, for example for fits and for malaria. In 1944 she became the first Indian woman to earn a Doctor of Science from an Indian university. In the 1600s Robert Boyle found that the juice of violets turned red with acid and green with a base, and this was one of the first uses of plant colour as a chemical test.",
+     "credit": "For many centuries before Boyle, Indian dyers and cloth printers, in places such as Andhra Pradesh and Gujarat, worked with plant colours and with substances called mordants that change or fix a colour. They knew by experience that acidity and different metals change colours. Their chemistry was real, even when no book gave it that name."
+    },
+    {
+     "type": "open",
+     "q": "Why do plants make colours like anthocyanins at all?",
+     "views": [
+      {
+       "who": "Many botanists",
+       "view": "The colour in flowers and fruit attracts bees, birds and other animals that spread pollen and seeds."
+      },
+      {
+       "who": "Other plant scientists",
+       "view": "The colour also protects leaves from too much sunlight, and helps plants cope with cold or injury."
+      },
+      {
+       "who": "Researchers who are still testing this",
+       "view": "It is likely to be several of these at once, and the best answer may be different for different plants."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste, draw or colour in a strip of your cups in order, from red to green, and write what you added to each. Then write one sentence beginning 'The stain turned red because…'.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "n": 6,
+   "title": "Making things move without touching them",
+   "question": "How can a balloon pick up paper, bend water, and a magnet hold a paper clip in the air?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A magician has a wand. Wave it near a paper, and the paper jumps. Wave it near a thin stream of water and the stream bends. You have probably felt a tiny shock after walking on a carpet and touching a door handle, or seen your hair stand up after you pulled off a woolly jumper. Nothing is touching, and yet something is pulling. Today you make that wand.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M66 28A18 18 0 1 0 102 28A18 18 0 1 0 66 28Z"
+       ],
+       [
+        "thin",
+        "M30 6L30 20M30 20L30 70"
+       ],
+       [
+        "fold",
+        "M30 20C38 30 48 30 56 40"
+       ],
+       [
+        "red",
+        "M66 40L48 40M50.3 41.1L48 40L50.3 38.9"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        28,
+        "balloon"
+       ],
+       [
+        30,
+        78,
+        "water"
+       ],
+       [
+        60,
+        56,
+        "pull"
+       ]
+      ],
+      "caption": "A rubbed balloon on the right. A thin stream of water falls on the left and bends towards the balloon."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A wand, a stream and a floating clip",
+     "need": "A balloon (or a plastic comb or pen), a woollen jumper or your dry hair, small bits of torn paper, a tap, a fridge magnet or toy magnet, a paper clip, thread, tape, and some small things from around the house to test (coin, spoon, pencil, key, aluminium foil).",
+     "steps": [
+      {
+       "t": "Blow up the balloon and tie it. Rub it hard on your hair or on a woollen jumper for 20 seconds. Hold it near 10 tiny bits of torn paper on a table. Count how many jump up. Do this three times and write each count."
+      },
+      {
+       "t": "Rub the balloon again and press it to a wall. Let go. How long does it stay?"
+      },
+      {
+       "t": "Turn the tap on so a thin steady stream falls, as thin as a pencil. Rub the balloon (or comb) again. Hold it close to the stream, but not touching. Watch the stream."
+      },
+      {
+       "t": "Now the magnet. Take the fridge magnet and test each small thing from the list. Write which ones it picks up."
+      },
+      {
+       "t": "Tie one end of the thread to the paper clip. Tape the other end to the table so the clip can rise but not fly away. Hold the magnet above the clip, close enough that the clip rises, then slowly pull the magnet away until the clip hangs in the air.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M40 6H80V16H40Z"
+         ],
+         [
+          "paper",
+          "M56 36H64V40H56Z"
+         ],
+         [
+          "thin",
+          "M60 40L60 66"
+         ],
+         [
+          "dark",
+          "M40 66H80V71H40Z"
+         ],
+         [
+          "fold",
+          "M60 18L60 34"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          28,
+          "clip floats"
+         ],
+         [
+          100,
+          10,
+          "magnet"
+         ],
+         [
+          96,
+          68,
+          "table"
+         ]
+        ],
+        "caption": "A magnet held above a paper clip tied to a thread taped to the table. The clip floats between them."
+       }
+      },
+      {
+       "t": "Slide a piece of card between the magnet and the clip. Does the clip still float? Try a sheet of aluminium foil instead."
+      }
+     ],
+     "record": [
+      {
+       "k": "chBits1",
+       "label": "Paper bits picked up, first try with the balloon (out of 10)",
+       "unit": ""
+      },
+      {
+       "k": "chBits2",
+       "label": "Second try",
+       "unit": ""
+      },
+      {
+       "k": "chBits3",
+       "label": "Third try",
+       "unit": ""
+      },
+      {
+       "k": "chWater",
+       "label": "Did the water stream bend towards the balloon (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "chMagnet",
+       "label": "Things the magnet picked up (a list)",
+       "unit": ""
+      }
+     ],
+     "safety": "Use only large fridge or toy magnets that cannot be swallowed. Keep tiny strong magnets away from small children, because swallowing them is very dangerous. Keep the tap on low and wipe the floor."
+    },
+    {
+     "type": "predict",
+     "q": "A rubbed balloon is held near a thin stream of water, not touching it. What does the stream do?",
+     "options": [
+      "Bends towards the balloon",
+      "Bends away from the balloon",
+      "Nothing happens"
+     ],
+     "answer": 0,
+     "why": "It bends towards the balloon. Water is not charged overall, but the water particles have a slightly positive end and a slightly negative end. A charged balloon pulls the near ends of the water's particles closer to itself, so the stream is pulled towards it. A charged balloon of either kind pulls on the water in the same way."
+    },
+    {
+     "type": "know",
+     "title": "Charge, and magnets: two cousins",
+     "text": "Everything is made of tiny particles carrying electric charge, some positive and some negative. Usually the two kinds balance exactly, so a thing has no net charge. Rubbing two different things together can move some charge from one to the other. One thing is left with extra negative charge, and the other with a shortage of it. Charged things pull on neutral things, like bits of paper, and push or pull on each other: opposite charges attract, and the same kind repel.\n\nStatic works best on dry days. In a damp season, like the monsoon in Chennai or Kochi, a thin film of water on things lets the charge leak away, so your balloon does less. In a dry winter in Delhi, woollen jumpers give sparks more easily.\n\nA magnet is a different thing. Only some metals are strongly pulled by magnets: iron, nickel and cobalt, and things made mostly from them, like steel paper clips. Coins, aluminium foil and copper are not much pulled. A magnet's push and pull spreads through thin card, so the paper clip floated. Foil does not stop it. A sheet of steel can stop much of it.\n\nElectric charge and magnets are linked. In the 1860s James Clerk Maxwell showed that electricity and magnetism are two faces of one thing, now called electromagnetism, and that light is also part of it.",
+     "unit": "sci.electricity.static-and-charge"
+    },
+    {
+     "type": "math",
+     "title": "Averages and fair tests",
+     "text": "Your three tries with the balloon gave three counts. To find a number that stands for all three, work out the mean: add them up and divide by how many there are. The mean smooths out lucky and unlucky tries.\n\nA fair test changes only one thing. If you want to compare a balloon with a comb, rub both for the same time, hold both at the same distance, and use the same bits of paper.",
+     "worked": [
+      {
+       "t": "Revathi's balloon picked up 6, 8 and 7 bits of paper in three tries. Total:",
+       "eq": "6 + 8 + 7 = 21"
+      },
+      {
+       "t": "Mean, the total divided by the number of tries:",
+       "eq": "21 ÷ 3 = 7"
+      },
+      {
+       "t": "Her comb picked up 3, 5 and 4. Mean:",
+       "eq": "(3 + 5 + 4) ÷ 3 = 4"
+      },
+      {
+       "t": "How many more bits did the balloon pick up on average?",
+       "eq": "7 − 4 = 3"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What was your mean for the balloon, using {chBits1}, {chBits2} and {chBits3}?",
+       "a": "Add your three counts and divide by 3.",
+       "hint": "Total ÷ 3."
+      },
+      {
+       "q": "Fathima says her comb is better because it picked up 9 once. Revathi's comb picked up 3, 5, 4. What is a fairer way to compare?",
+       "a": "One try is not enough. Compare the means of several tries.",
+       "hint": "Use the average, not the best one."
+      },
+      {
+       "q": "What would you keep the same, in a fair test of a balloon against a wool-rubbed pen?",
+       "a": "The rubbing time, the distance, the paper bits, and the day.",
+       "hint": "Change one thing only."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Laura Bassi; Thales of Miletus; William Gilbert; Shen Kuo",
+     "when": "Bassi 1711 to 1778; Thales about 624 to about 546 BCE; Gilbert 1544 to 1603; Shen Kuo 1031 to 1095",
+     "where": "Italy; Greece; England; China",
+     "text": "Laura Bassi, in Bologna, was one of the first women to hold a university post in science. She taught physics and ran experiments, including, by many accounts, ones on electricity, in her own home and at the university. A Greek tradition says that Thales noticed that amber, rubbed, picks up light things. Our word 'electric' comes from the Greek word for amber, elektron. In 1600 William Gilbert wrote a book separating the pull of rubbed amber from the pull of magnets. In China, Shen Kuo wrote in the 1080s about a needle that points roughly south, and noticed that it is a little off true south.",
+     "credit": "Magnets and compasses were used in China and elsewhere long before Europeans wrote about them. Shen Kuo's careful notes on the needle are among the oldest known. Bassi taught when women were rarely allowed to teach, and she is still much less known than the men of her time."
+    },
+    {
+     "type": "open",
+     "q": "How exactly does rubbing move charge from one thing to another?",
+     "views": [
+      {
+       "who": "Most school books",
+       "view": "Tiny negative particles called electrons jump from one material to the other when they touch and slide."
+      },
+      {
+       "who": "Some researchers, including a 2011 study from the group of Bartosz Grzybowski",
+       "view": "Surfaces seem to have little patches of both kinds of charge, and tiny bits of material may move, not only electrons. The patches look like a mosaic."
+      },
+      {
+       "who": "Scientists who study this today",
+       "view": "It has been used for thousands of years and is still not fully worked out. It is an open question about something you did with a balloon."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your floating paper clip. Write your three balloon counts and their mean. Make two lists: things the magnet picked up, and things it did not. Under them write one guess about what the things in each list have in common.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "numbers",
+   "n": 7,
+   "title": "Think of a number",
+   "question": "How can I know your answer when you chose your own secret number?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Here is a trick that needs nothing but your voice. Think of any number. Add 3. Double the answer. Take away 4. Halve it. Take away the number you first thought of. 'You are left with 1.' It works on a grown-up, a grandparent, or a friend, and it feels like you read their mind. You did not. The numbers did the work, and today you will see exactly how.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M4 22H20V38H4Z"
+       ],
+       [
+        "paper",
+        "M32 22H48V38H32Z"
+       ],
+       [
+        "paper",
+        "M60 22H76V38H60Z"
+       ],
+       [
+        "paper",
+        "M88 22H104V38H88Z"
+       ],
+       [
+        "thin",
+        "M20 30L32 30M29.7 28.9L32 30L29.7 31.1"
+       ],
+       [
+        "thin",
+        "M48 30L60 30M57.7 28.9L60 30L57.7 31.1"
+       ],
+       [
+        "thin",
+        "M76 30L88 30M85.7 28.9L88 30L85.7 31.1"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        32,
+        "?"
+       ],
+       [
+        40,
+        32,
+        "+3"
+       ],
+       [
+        68,
+        32,
+        "×2"
+       ],
+       [
+        96,
+        32,
+        "−4"
+       ]
+      ],
+      "caption": "A chain of boxes. The first box holds a secret number. Each arrow applies a step: add 3, double, take away 4."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three tricks to try on a helper",
+     "need": "Pencil, paper, and a helper (a grown-up or friend) who can add, subtract and halve.",
+     "steps": [
+      {
+       "t": "Trick one, 'always 1'. Ask your helper to think of a number from 1 to 20 and keep it secret. Say: add 3, double it, take away 4, halve it, then take away the number you first thought of. Now say, 'You have 1.' Try it with two more helpers, each with a different number."
+      },
+      {
+       "t": "Trick two, 'the 9 trick'. Choose a two-digit number with two different digits, like 72. Reverse its digits (27). Take the smaller away from the bigger (72 − 27 = 45). Add the digits of the answer (4 + 5). Try five different numbers and write what you get each time."
+      },
+      {
+       "t": "Trick three, 'the missing digit'. Ask a helper to write any four-digit number, like 7352, then scramble its digits into a different number, like 2573. They take the smaller number away from the bigger, which is 4779 here. Ask them to circle one digit that is not zero and then read out the other digits to you, in any order. In the example, circling the 7 leaves 4, 7 and 9, so they read 4, 7, 9. You add: 4 + 7 + 9 = 20. The next number on the 9-times table above 20 is 27, so you say, 'The circled digit is 7.' (27 − 20 = 7.)"
+      },
+      {
+       "t": "Try trick three on two helpers. Each time, check that your answer matches the circled digit. If the digits they read add up to a number already in the 9-times table (9, 18, 27...), the circled digit was 9."
+      }
+     ],
+     "record": [
+      {
+       "k": "numAlways",
+       "label": "Did 'always 1' work on every helper you tried (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "numNine",
+       "label": "The sums of digits you got in trick two (list)",
+       "unit": ""
+      },
+      {
+       "k": "numMissing",
+       "label": "How many times the missing digit trick worked, out of how many tries",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In trick two, you reverse the digits of a two-digit number and take the smaller from the bigger. Which of these answers could never come out?",
+     "options": [
+      "27",
+      "45",
+      "40",
+      "63"
+     ],
+     "answer": 2,
+     "why": "40 can never come out, because the answers are always in the 9-times table (9, 18, 27, 36, 45, 54, 63, 72, 81). 27, 45 and 63 are all there. 40 is not. In the next part you will see why every one of these answers must be a multiple of 9."
+    },
+    {
+     "type": "know",
+     "title": "A box for any number",
+     "text": "Why does 'always 1' work for every number, even ones you have not tried? Because you can put a box in place of the secret number and follow the steps. Whatever is in the box, the same thing happens.\n\nThis idea is called algebra. A letter or a box stands for 'any number'. When the steps are done, the box turns out to cancel itself, so the answer does not depend on it. Testing the trick on ten numbers does not prove it works on every number. The box does prove it, and a proof is a way of being sure for numbers nobody has tried.\n\nThe missing digit trick uses another pattern. Any number and a scrambled version of it leave the same remainder when divided by 9, so their difference is always a multiple of 9. And the digits of a multiple of 9 always add to a multiple of 9. That is why you can work out the one digit your helper hid.\n\nThe tricks are real, not tricks of a lie. You are not pretending to read minds. You are using a fact about numbers, and you can show anyone why it works. That is a kind of magic that gets better when you explain it.",
+     "unit": "math.algebra.balance-and-missing-numbers"
+    },
+    {
+     "type": "math",
+     "title": "The boxes show why",
+     "text": "Let the secret number be a box, written n. Follow each step and write what is in the box.",
+     "worked": [
+      {
+       "t": "Start with the secret number:",
+       "eq": "n"
+      },
+      {
+       "t": "Add 3:",
+       "eq": "n + 3"
+      },
+      {
+       "t": "Double it (both the box and the 3 are doubled):",
+       "eq": "2n + 6"
+      },
+      {
+       "t": "Take away 4:",
+       "eq": "2n + 2"
+      },
+      {
+       "t": "Halve it:",
+       "eq": "n + 1"
+      },
+      {
+       "t": "Take away the number you started with. The box cancels:",
+       "eq": "n + 1 − n = 1"
+      },
+      {
+       "t": "Now the 9 trick. A two-digit number with tens digit a and units digit b is worth 10a + b. Reversed it is 10b + a. Taking the smaller from the bigger gives:",
+       "eq": "(10a + b) − (10b + a) = 9a − 9b = 9 × (a − b)"
+      },
+      {
+       "t": "So the answer is always 9 times something. For 72 and 27, a is 7 and b is 2:",
+       "eq": "9 × (7 − 2) = 9 × 5 = 45"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Change trick one: think of a number, add 5, double it, take away 6, halve it, take away your number. What do you always get?",
+       "a": "n + 5 → 2n + 10 → 2n + 4 → n + 2 → 2. You always get 2.",
+       "hint": "Follow the box. Write what is in it at each step."
+      },
+      {
+       "q": "Make up your own 'always' trick with at least four steps. Check it with a box before trying it on a helper.",
+       "a": "Any trick where the box cancels at the end works. For example: add 4, double it, take away 2, halve it, take away your number. In boxes: n + 4, then 2n + 8, then 2n + 6, then n + 3, then 3. You always get 3.",
+       "hint": "The last step must take away the starting number."
+      },
+      {
+       "q": "Why does reversing digits and subtracting always give a multiple of 9?",
+       "a": "Because the two numbers differ by 9 × (a − b), where a and b are the two digits.",
+       "hint": "Write 72 as 70 + 2 and 27 as 20 + 7."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Shakuntala Devi; Muhammad ibn Musa al-Khwarizmi",
+     "when": "Shakuntala Devi 1929 to 2013; al-Khwarizmi about 780 to about 850",
+     "where": "Bengaluru, India; Baghdad",
+     "text": "Shakuntala Devi was born in Bengaluru and became known as the 'human computer'. She did hard sums in her head, on stage, for audiences around the world. She was reported to have shown her gift as a small child. In 1980 in London she was reported to have multiplied two 13-digit numbers in under half a minute, and she was recorded in the Guinness book of records for it a few years later. What she did was not a trick. It was practised skill, built on patterns like the ones you used today. Muhammad ibn Musa al-Khwarizmi worked in Baghdad in the 800s. His book on solving problems with 'balancing' gave algebra its name, from the Arabic al-jabr, and his name gave us the word 'algorithm'.",
+     "credit": "Al-Khwarizmi also wrote a book explaining the Indian number system, with the digits 0 to 9. That book carried the numbers we use today from India to the Arab world and then to Europe. Many people who built that system, over many centuries in India, are not named in the books."
+    },
+    {
+     "type": "open",
+     "q": "Is quick mental sums a gift, or a skill anyone can learn?",
+     "views": [
+      {
+       "who": "People who watched Shakuntala Devi and called her gifted",
+       "view": "Some minds seem to take to numbers very early, and it is a real talent."
+      },
+      {
+       "who": "Psychologists who study people who calculate very fast",
+       "view": "Many calculators use patterns and shortcuts, and lots of practice. With the right training, others can learn some of these skills."
+      },
+      {
+       "who": "Teachers",
+       "view": "Both can be true. A talent needs practice to grow, and practice needs a reason to keep going. The shortcuts like 'multiply by 11' or 'the 9 trick' are for everyone."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write down the 'always 1' trick with a box beside every step. Then invent a number trick of your own and prove it with a box. Write the trick as a short patter, the words you would say.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "binary",
+   "n": 8,
+   "title": "The cards that read your mind",
+   "question": "How can five cards find any number from 1 to 31 when I only say yes or no?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Show a friend five cards with numbers on. Ask: 'Think of your birthday date, from 1 to 31. Is your number on this card?' After five yes-or-no answers you say the number. Always right. It feels like a miracle, but it is really a clever way to write numbers. It is the same way a phone, a computer and a television write numbers inside.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M4 8H24V34H4Z"
+       ],
+       [
+        "paper",
+        "M28 8H48V34H28Z"
+       ],
+       [
+        "paper",
+        "M52 8H72V34H52Z"
+       ],
+       [
+        "paper",
+        "M76 8H96V34H76Z"
+       ],
+       [
+        "paper",
+        "M100 8H116V34H100Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        24,
+        "1"
+       ],
+       [
+        38,
+        24,
+        "2"
+       ],
+       [
+        62,
+        24,
+        "4"
+       ],
+       [
+        86,
+        24,
+        "8"
+       ],
+       [
+        108,
+        24,
+        "16"
+       ],
+       [
+        60,
+        50,
+        "each card starts with double"
+       ]
+      ],
+      "caption": "Five cards in a row. Their first numbers are 1, 2, 4, 8 and 16. Each is double the one before."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make the five cards and read a mind",
+     "need": "Five pieces of card or paper, a pencil, and a helper who knows a date from 1 to 31 (a birthday day works).",
+     "steps": [
+      {
+       "t": "Make five cards from paper, one for each list below. Copy the numbers carefully, with a grown-up checking each list. A card needs all 16 numbers. Write the first number big at the top of the card, as in the picture."
+      },
+      {
+       "t": "Card 1: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31 | Card 2: 2, 3, 6, 7, 10, 11, 14, 15, 18, 19, 22, 23, 26, 27, 30, 31 | Card 4: 4, 5, 6, 7, 12, 13, 14, 15, 20, 21, 22, 23, 28, 29, 30, 31 | Card 8: 8, 9, 10, 11, 12, 13, 14, 15, 24, 25, 26, 27, 28, 29, 30, 31 | Card 16: 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31"
+      },
+      {
+       "t": "Ask your helper to think of a number from 1 to 31 and keep it secret. Show them one card at a time and ask: 'Is your number on this card?' Do not look at which numbers they look at."
+      },
+      {
+       "t": "For each 'yes', add the first number written at the top of that card. After all five cards, the total is their number. Say it aloud. Do it again with another helper."
+      },
+      {
+       "t": "Now play it without cards. Ask a helper to think of a number from 1 to 31. Ask yes-or-no questions by halving: 'Is it 16 or more?' Keep halving what is left. How many questions did you need? (Five is enough, always.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "binNum",
+       "label": "Your helper's number",
+       "unit": ""
+      },
+      {
+       "k": "binCards",
+       "label": "The first numbers of the cards that said yes",
+       "unit": ""
+      },
+      {
+       "k": "binQs",
+       "label": "How many yes-or-no questions it took by halving",
+       "unit": "questions"
+      }
+     ],
+     "safety": "Check each list with a grown-up. One wrong number ruins the trick."
+    },
+    {
+     "type": "predict",
+     "q": "With five cards you can find any number up to 31. How many cards would you need to find any number up to 100?",
+     "options": [
+      "7 cards",
+      "10 cards",
+      "50 cards"
+     ],
+     "answer": 0,
+     "why": "7 cards. Each new card doubles how far you can reach: 5 cards reach 31, 6 reach 63 and 7 reach 127. So 7 cards cover every number up to 100, and a bit more. Every card you add doubles the number of things you can tell apart. That is why a computer can store so much with so few switches."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of cards in the pack",
+      "min": 1,
+      "max": 10,
+      "start": 5,
+      "unit": "cards",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 card can tell apart 2 numbers, from 0 to 1."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 cards can tell apart 4 numbers, from 0 to 3."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 cards can tell apart 8 numbers, from 0 to 7."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 cards can tell apart 16 numbers, from 0 to 15."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 cards can tell apart 32 numbers, from 0 to 31."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6 cards can tell apart 64 numbers, from 0 to 63."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7 cards can tell apart 128 numbers, from 0 to 127."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 cards can tell apart 256 numbers, from 0 to 255."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "9 cards can tell apart 512 numbers, from 0 to 511."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "10 cards can tell apart 1,024 numbers, from 0 to 1,023."
+       }
+      ]
+     },
+     "do": "Slide the number of cards from 1 up to 10 and watch how many numbers they can tell apart.",
+     "see": "Each new card doubles the reach. Ten cards, which would fit in your hand, can find any number up to 1,023. That doubling is the whole secret."
+    },
+    {
+     "type": "know",
+     "title": "Counting with only two symbols",
+     "text": "We usually write numbers with ten digits, 0 to 9, and each place is worth ten times the one to its right: ones, tens, hundreds. Binary uses only two digits, 0 and 1, and each place is worth two times the one to its right: 1, 2, 4, 8, 16 and so on.\n\nYour cards are binary. The first number on each card is a place value: 1, 2, 4, 8 and 16. A number is on a card when that place is 'on' in its binary writing. Every whole number can be made by adding different numbers from this list in only one way. For 25, you need 16 and 8 and 1, which is 25. So 25 is on the 16 card, the 8 card and the 1 card, and on no others.\n\nComputers use binary because it is easy to build: a tiny switch is either on or off. One binary digit is called a bit. Eight bits in a row can hold any number from 0 to 255. Pictures, music and words are all stored as long strings of bits.\n\nThe halving game is the same idea. Each yes-or-no question cuts the possibilities in half. Five questions cut 32 numbers down to 1.",
+     "unit": "sci.electricity.switches"
+    },
+    {
+     "type": "math",
+     "title": "Powers of two",
+     "text": "Doubling again and again gives the numbers 1, 2, 4, 8, 16, 32, 64 and so on. These are called the powers of two. Any number can be built by adding some of them, each used at most once.",
+     "worked": [
+      {
+       "t": "The five cards together can reach:",
+       "eq": "1 + 2 + 4 + 8 + 16 = 31"
+      },
+      {
+       "t": "Write 25 as a sum of different powers of two. Start with the biggest that fits:",
+       "eq": "25 = 16 + 8 + 1"
+      },
+      {
+       "t": "In binary, put a 1 where a card is used and 0 where it is not, from the 16 place down to the 1 place:",
+       "eq": "25 = 11001"
+      },
+      {
+       "t": "Write 13 as 8 + 4 + 1. In binary, with the 16 place first:",
+       "eq": "13 = 01101"
+      },
+      {
+       "t": "The game of twenty questions: each question halves the possibilities, so 20 questions can tell apart:",
+       "eq": "2 × 2 × ... (20 times) = 1,048,576"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your helper's number was {binNum}. Write it as a sum of 1, 2, 4, 8 and 16. Which cards did you use?",
+       "a": "Take the biggest power of two that fits, then repeat with what is left. The cards you used are the ones in the sum.",
+       "hint": "Start with 16, then 8, then 4, then 2, then 1."
+      },
+      {
+       "q": "What is 100 in binary? Use 64, 32, 16, 8, 4, 2, 1.",
+       "a": "100 = 64 + 32 + 4, so 1100100.",
+       "hint": "64 first. What is left?"
+      },
+      {
+       "q": "How many different numbers can 6 cards tell apart, counting 0?",
+       "a": "2 × 2 × 2 × 2 × 2 × 2 = 64 numbers, from 0 to 63.",
+       "hint": "Each card doubles it."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Pingala; Halayudha; Gottfried Wilhelm Leibniz; Ada Lovelace",
+     "when": "Pingala, dates uncertain, several centuries before the common era; Halayudha, 900s; Leibniz 1646 to 1716; Lovelace 1815 to 1852",
+     "where": "India; Germany; England",
+     "text": "Pingala, an Indian scholar of poetry, wrote the Chandahshastra, a book on the patterns of short and long syllables in verse. Listing every pattern of short and long syllables is very like listing numbers in binary. About a thousand years later, a commentator named Halayudha explained Pingala's method, including a triangle of numbers now called Pascal's triangle. In 1703 Leibniz published a paper on binary numbers. Ada Lovelace wrote notes in 1843 on a planned calculating machine and saw that a machine for numbers might one day work with music and pictures too. Her machine used ordinary decimal numbers, but the idea of a computer doing more than sums began with thinkers like her.",
+     "credit": "Pingala's work in India is much older than Leibniz's, but the 'binary' story is usually told in Europe starting with Leibniz. Indian scholars of metre, whose names we mostly do not have, did this thinking for the sake of poetry and song."
+    },
+    {
+     "type": "open",
+     "q": "Who should be credited with binary numbers?",
+     "views": [
+      {
+       "who": "Historians of Indian mathematics",
+       "view": "Pingala's list of long and short syllables used the same idea, long before Europe. He deserves credit for the pattern."
+      },
+      {
+       "who": "Historians of computing",
+       "view": "Leibniz wrote a full system of binary arithmetic, with addition and multiplication, and saw that it could be used for calculation. That, too, is a real contribution."
+      },
+      {
+       "who": "Historians who study unpublished writings",
+       "view": "Thomas Harriot, in England, used binary in private notes in the early 1600s, and Chinese thinkers had binary-like patterns in the I Ching, which Leibniz later studied. Ideas often appear in many places, and credit is hard to give."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your five cards, with the first numbers at the top. Write your helper's number and show the sum you used to find it. Write 5 numbers in binary, with the places 16, 8, 4, 2, 1.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "squares",
+   "n": 9,
+   "title": "Squares that always add up",
+   "question": "How can a grid of numbers add up to the same total in every direction?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Here is a grid with the numbers 1 to 9, each used once. Add any row. Add any column. Add either diagonal. They all make the same number. Try it. If you can make a square like this yourself, you can make a total for anyone, which is a kind of mind-reading trick, too. Grid puzzles like this are more than 2,000 years old.",
+     "pic": {
+      "k": "draw",
+      "w": 80,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H70V70H10Z"
+       ],
+       [
+        "thin",
+        "M10 10H70M10 10V70M10 30H70M30 10V70M10 50H70M50 10V70M10 70H70M70 10V70"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        24,
+        "4"
+       ],
+       [
+        40,
+        24,
+        "9"
+       ],
+       [
+        60,
+        24,
+        "2"
+       ],
+       [
+        20,
+        44,
+        "3"
+       ],
+       [
+        40,
+        44,
+        "5"
+       ],
+       [
+        60,
+        44,
+        "7"
+       ],
+       [
+        20,
+        64,
+        "8"
+       ],
+       [
+        40,
+        64,
+        "1"
+       ],
+       [
+        60,
+        64,
+        "6"
+       ]
+      ],
+      "caption": "A 3 by 3 grid with the numbers 4, 9, 2 in the top row, 3, 5, 7 in the middle and 8, 1, 6 at the bottom. Every row, column and diagonal adds to 15."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build one, then change its total",
+     "need": "Nine small bits of paper, a pencil, and a sheet to draw a 3 by 3 grid.",
+     "steps": [
+      {
+       "t": "Write the numbers 1 to 9 on the nine bits of paper, one number on each. Draw a 3 by 3 grid big enough to hold them."
+      },
+      {
+       "t": "Without looking at the picture above, try to arrange the bits so that every row, every column and both diagonals add to 15. Tip: think about which number goes in the very middle. Take your time. It is fine to take 10 minutes."
+      },
+      {
+       "t": "When you have found it, check all 8 sums: 3 rows, 3 columns and 2 diagonals. Write the total next to each one."
+      },
+      {
+       "t": "Now the trick. Add 5 to every number in your square. Check the sums again. What is the new total?"
+      },
+      {
+       "t": "Make a square with the total 27. You need to add the same amount to every number. Work out the amount first (try to do the sum before you start moving bits)."
+      },
+      {
+       "t": "With a grown-up, try this 4 by 4 square from a temple in Khajuraho. Check each row, column and diagonal: 7 12 1 14, then 2 13 8 11, then 16 3 10 5, then 9 6 15 4. Also check the four corners and the four middle numbers."
+      }
+     ],
+     "record": [
+      {
+       "k": "sqMid",
+       "label": "The number in the middle of your 3 by 3 square",
+       "unit": ""
+      },
+      {
+       "k": "sqTotal",
+       "label": "The total of every row in your first square",
+       "unit": ""
+      },
+      {
+       "k": "sqPlus",
+       "label": "The total after adding 5 to every number",
+       "unit": ""
+      },
+      {
+       "k": "sqAdd",
+       "label": "The amount you added to get a total of 27",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In a magic square with the numbers 1 to 9, what number must sit in the middle?",
+     "options": [
+      "1",
+      "5",
+      "9"
+     ],
+     "answer": 1,
+     "why": "It must be 5. You will see exactly why in the maths: four lines go through the middle square, and when you add them up the middle counts four times. 5 is the only number that makes the sums work."
+    },
+    {
+     "type": "know",
+     "title": "A very old puzzle, found in many places",
+     "text": "A magic square is a grid of numbers where every row, column and diagonal has the same total. There are stories of one in China, called the Lo Shu, which a legend says was seen on the back of a turtle. The legend is very old, but the first firm written records of the square are later, and historians are still working out the dates.\n\nIn India magic squares were written about for a very long time. Varahamihira, around the year 550 CE, gave a 4 by 4 square in his book on astronomy and other subjects, in a part on mixing perfumes from 16 ingredients. In 1356 Narayana Pandita wrote a whole chapter on how to build magic squares of many sizes. At Khajuraho, in the temple of Parshvanath, built in the 900s CE, a 4 by 4 square is carved in stone, with every row, column and diagonal adding to 34.\n\nArab scholars wrote about them too, and the German artist Albrecht Dürer drew a 4 by 4 square in his engraving 'Melencolia I' in 1514, with the year 1514 hidden in the bottom row. The same shape appears again and again, in different places and times. It is a place where maths, art and tradition meet.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "Why the middle must be 5",
+     "text": "Let us prove it. All the numbers 1 to 9 add up to a total. A magic square has three rows, and each row has the same total, so you can find that total.",
+     "worked": [
+      {
+       "t": "Add 1 to 9:",
+       "eq": "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 45"
+      },
+      {
+       "t": "Three rows share 45 equally, so each row adds to:",
+       "eq": "45 ÷ 3 = 15"
+      },
+      {
+       "t": "Now take the four lines that go through the middle square: the middle row, the middle column and the two diagonals. Their total is:",
+       "eq": "4 × 15 = 60"
+      },
+      {
+       "t": "Those four lines together cover every square once, except the middle, which is counted four times. So the total of all numbers (45), plus 3 extra of the middle number m, is 60:",
+       "eq": "45 + 3 × m = 60"
+      },
+      {
+       "t": "Take 45 from both sides, then divide by 3:",
+       "eq": "3 × m = 15, so m = 5"
+      },
+      {
+       "t": "To change the total, add the same number k to every square. A 3 by 3 square has 3 numbers in a row, so each row's total grows by 3k:",
+       "eq": "15 + 3 × k"
+      },
+      {
+       "t": "To make a total of 27, find k:",
+       "eq": "15 + 3k = 27, so k = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Make a 3 by 3 square with a total of 24. What goes in the middle? (Hint: the middle is always the total divided by 3.)",
+       "a": "24 ÷ 3 = 8 in the middle. Add 3 to every number of the first square: 7 12 5 / 6 8 10 / 11 4 9.",
+       "hint": "Find k first: 15 + 3k = 24."
+      },
+      {
+       "q": "Add 2 to every number of the 4 by 4 square from Khajuraho (every row now has 4 numbers). What is the new total?",
+       "a": "The total grows by 4 × 2 = 8, so 34 + 8 = 42.",
+       "hint": "Each row has four numbers."
+      },
+      {
+       "q": "Can a 3 by 3 magic square of the numbers 1 to 9 have a total of 16? Why or why not?",
+       "a": "No. The total of every row has to be 15, because the three rows share 45.",
+       "hint": "45 ÷ 3."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Varahamihira; Narayana Pandita; Srinivasa Ramanujan; Albrecht Dürer",
+     "when": "Varahamihira about 505 to 587 CE; Narayana, who wrote in 1356; Ramanujan 1887 to 1920; Dürer 1471 to 1528",
+     "where": "India; Erode and Kumbakonam in Tamil Nadu, and Cambridge, for Ramanujan; Germany",
+     "text": "Srinivasa Ramanujan, born in Erode on 22 December 1887, grew up in Kumbakonam. With little money and no university degree, he filled notebooks with discoveries in number theory. In 1913 he wrote to the mathematician G. H. Hardy in Cambridge, who saw how special his work was. Ramanujan went to Cambridge in 1914 and died in 1920, aged 32. He made a magic square with his own birth date across the top row (22, 12, 18, 87), and every row, column and diagonal adds to 139. Hardy once told a story that he visited Ramanujan in hospital and said the taxi number 1729 seemed dull, and Ramanujan said it is the smallest number that is the sum of two cubes in two different ways: 1 + 1,728 = 1,729 and 729 + 1,000 = 1,729.",
+     "credit": "Ramanujan had help from people whose names are less known, such as a district collector, Ramachandra Rao, who supported his early work. Old books on magic squares name very few women, because women were rarely allowed to publish. That is a loss of knowledge, not a sign that women did not do maths."
+    },
+    {
+     "type": "open",
+     "q": "How many different magic squares are there?",
+     "views": [
+      {
+       "who": "Mathematicians, who counted the 4 by 4 squares",
+       "view": "There are exactly 880 different 4 by 4 squares using 1 to 16, when turns and flips of the same square are not counted separately. That count was first made by the French mathematician Frénicle de Bessy in the 1600s."
+      },
+      {
+       "who": "Mathematicians working on bigger squares",
+       "view": "Nobody has counted every 6 by 6 square exactly. Researchers have only estimated the number, using chance and computers."
+      },
+      {
+       "who": "Temple traditions and artists",
+       "view": "Some see in the squares a meaning beyond numbers. Maths says what is true of the numbers, and each tradition decides what the square means to it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your 3 by 3 square and its eight sums. Then draw a second square with a total you choose, and write how you found the amount to add. At the bottom, write a magic square patter: what you would say to a friend as you build one.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "chance",
+   "n": 10,
+   "title": "Cups, coins and coincidences",
+   "question": "When a magician guesses right, is it luck, or is it something else?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A friend says: 'Three cups, one coin. Pick a cup.' You pick one. Then your friend lifts another cup and shows it is empty. 'Do you want to keep your cup, or switch?' Most people say it does not matter. They feel there are two cups and one coin, so it must be fifty-fifty. Today you test that feeling with real cups, and find out where feelings and chance disagree.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M10 20L30 20L32 50L8 50Z"
+       ],
+       [
+        "paper",
+        "M48 20L68 20L70 50L46 50Z"
+       ],
+       [
+        "paper",
+        "M86 20L106 20L108 50L84 50Z"
+       ],
+       [
+        "fill",
+        "M55 54A3 3 0 1 0 61 54A3 3 0 1 0 55 54Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        62,
+        "cup A"
+       ],
+       [
+        58,
+        12,
+        "cup B"
+       ],
+       [
+        96,
+        62,
+        "cup C"
+       ]
+      ],
+      "caption": "Three cups in a row. A coin is hidden under one of them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The cup game and the coin streak",
+     "need": "Three cups that are not see-through, a coin or small button, a helper, paper and pencil. For the second part, a coin.",
+     "steps": [
+      {
+       "t": "Your helper plays the host. They hide the coin under one of the three cups while you cannot see. They know where it is."
+      },
+      {
+       "t": "You pick a cup. Do not lift it. Now the host lifts one of the other two cups that is empty. The host must always choose an empty cup, and must never lift the cup you picked."
+      },
+      {
+       "t": "Round 1 to 10: always STAY with your first cup. After the host's reveal, lift your cup and see if you win. Make a tally of wins."
+      },
+      {
+       "t": "Round 11 to 20: always SWITCH to the other closed cup. Make another tally. Swap roles and play it again if you have time."
+      },
+      {
+       "t": "Now the coin streak. Flip a coin 20 times and write H or T each time. Mark the longest run of the same side in a row."
+      },
+      {
+       "t": "Do the 20 flips again and compare the longest runs."
+      }
+     ],
+     "record": [
+      {
+       "k": "chStay",
+       "label": "Wins out of 10 when you always stayed",
+       "unit": ""
+      },
+      {
+       "k": "chSwitch",
+       "label": "Wins out of 10 when you always switched",
+       "unit": ""
+      },
+      {
+       "k": "chRun1",
+       "label": "Longest run in your first 20 flips",
+       "unit": ""
+      },
+      {
+       "k": "chRun2",
+       "label": "Longest run in your second 20 flips",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You pick a cup. The host, who knows where the coin is, always lifts an empty cup from the other two. Is it better to stay, to switch, or does it make no difference?",
+     "options": [
+      "Stay: your first pick is the lucky one",
+      "Switch: switching wins about 2 times in 3",
+      "No difference: it is 50-50"
+     ],
+     "answer": 1,
+     "why": "Switching wins about 2 times in 3, and staying wins about 1 time in 3. When you first picked, there was a 1 in 3 chance you had the coin, and that stays true. The host's help does not change your first pick's chance, but it moves the other 2 in 3 onto the one cup left. If you wrote that it makes no difference, many people agree with you, and some very clever people said so too. Your counts should show the answer. The host must know where the coin is and must always lift an empty cup. If the host lifted a random cup, the answer would change."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "People in a room",
+      "min": 5,
+      "max": 70,
+      "start": 23,
+      "unit": "people",
+      "show": [
+       {
+        "at": [
+         5,
+         9
+        ],
+        "say": "The chance that two of them share a birthday is between about 3 and 9 in 100."
+       },
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "The chance that two of them share a birthday is between about 12 and 22 in 100."
+       },
+       {
+        "at": [
+         15,
+         19
+        ],
+        "say": "The chance that two of them share a birthday is between about 25 and 38 in 100."
+       },
+       {
+        "at": [
+         20,
+         22
+        ],
+        "say": "The chance that two of them share a birthday is between about 41 and 48 in 100."
+       },
+       {
+        "at": [
+         23,
+         29
+        ],
+        "say": "The chance that two of them share a birthday is between about 51 and 68 in 100."
+       },
+       {
+        "at": [
+         30,
+         39
+        ],
+        "say": "The chance that two of them share a birthday is between about 71 and 88 in 100."
+       },
+       {
+        "at": [
+         40,
+         49
+        ],
+        "say": "The chance that two of them share a birthday is between about 89 and 97 in 100."
+       },
+       {
+        "at": [
+         50,
+         70
+        ],
+        "say": "The chance that two of them share a birthday is between about 97 and 100 in 100, so it is nearly certain."
+       }
+      ]
+     },
+     "do": "Slide the number of people. Each time, read the chance that at least two of them share a birthday.",
+     "see": "With only 23 people in the room, the chance of a shared birthday is already a little over half. Most people expect it to need far more. The reason is in the maths, below."
+    },
+    {
+     "type": "know",
+     "title": "Chance, and how magic uses it",
+     "text": "Chance is how likely something is, written as a fraction like 1 in 3 or as a share of 100. A fair coin has a 1 in 2 chance of heads. Chance does not remember: after five heads in a row, the next flip is still 1 in 2. Yet streaks do happen. In 20 flips, a run of three or more of the same side is likely, and a run of five or more happens about one time in four.\n\nOur feelings about chance are often wrong. We think a run of heads cannot last, or that two cups left means fifty-fifty. A good trick does not depend on luck. It uses the way we misjudge chance. A magician who says 'I predict which card you pick' is not guessing. The trick is built so that the answer does not depend on your choice, or so that the choice is steered without you knowing.\n\nA fair game of chance shows the chance, or at least lets you work it out. A cheat hides it. When a stranger offers a game where you pay to guess a cup, and does not let you check, treat the game as a trick that is there to take your money. The cup game in your try used no hiding and no cheating, and you were able to find the truth by playing.",
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "math",
+     "title": "Fractions of chance",
+     "text": "A chance can be written as a fraction: the number of ways to win over the number of equally likely ways. Three cups, one coin: each cup has 1 chance in 3 to hold the coin.",
+     "worked": [
+      {
+       "t": "Say the coin is under cup A. You pick A (1 in 3). The host lifts B or C. If you switch, you lose.",
+       "eq": "1/3"
+      },
+      {
+       "t": "You pick B (1 in 3). The host must lift C. If you switch to A, you win.",
+       "eq": "1/3"
+      },
+      {
+       "t": "You pick C (1 in 3). The host must lift B. If you switch to A, you win.",
+       "eq": "1/3"
+      },
+      {
+       "t": "Switching wins in two of the three cases:",
+       "eq": "1/3 + 1/3 = 2/3"
+      },
+      {
+       "t": "Now birthdays. With 3 people, the chance that nobody shares is: person 2 avoids person 1's day (364 out of 365 days), and person 3 avoids both (363 out of 365).",
+       "eq": "364/365 × 363/365 = 0.992"
+      },
+      {
+       "t": "So the chance of a shared birthday with only 3 people is about 0.8 in 100. With 23 people, there are many pairs to check:",
+       "eq": "23 × 22 ÷ 2 = 253 pairs"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You played 10 rounds of staying and 10 of switching. What were your wins, {chStay} and {chSwitch}? Which was bigger?",
+       "a": "Switching should win about twice as often as staying. A small test can differ from 2 to 1, but the order is usually right.",
+       "hint": "Compare the two counts."
+      },
+      {
+       "q": "If the coin is under one of 10 cups, you pick one, and the host lifts 8 empty cups, leaving yours and one other. What is the chance that switching wins?",
+       "a": "9 in 10. Your first pick was right 1 time in 10; so the one other cup is right 9 times in 10.",
+       "hint": "Your first pick still has a 1 in 10 chance."
+      },
+      {
+       "q": "A group of 10 children. How many pairs of children could share a birthday?",
+       "a": "10 × 9 ÷ 2 = 45 pairs.",
+       "hint": "Each child pairs with 9 others, but each pair is counted twice."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Marilyn vos Savant; C. R. Rao; Blaise Pascal and Pierre de Fermat",
+     "when": "vos Savant, born 1946; Rao 1920 to 2023; Pascal 1623 to 1662, Fermat about 1607 to 1665",
+     "where": "United States; Hadagali in Karnataka, India; France",
+     "text": "In 1990 Marilyn vos Savant, who wrote a question-and-answer column in a Sunday magazine, answered a reader's question about three doors and a prize. It is the cup game you just played. She said to switch. Many readers wrote in to say she was wrong, among them people with university degrees in maths. She was right. The puzzle itself had been in print since at least 1975, in a letter by Steve Selvin. C. R. Rao, born in a small town in Karnataka in 1920, became one of the great statisticians of the world, and in 2023 was given the International Prize in Statistics. Statistics is how we tell luck from skill. And in 1654, Pascal and Fermat wrote letters about a gambling puzzle and gave us the first ideas of probability.",
+     "credit": "Probability began with gamblers' questions, and came from letters. When Marilyn vos Savant gave the correct answer, she was told by many people with doctorates that she was wrong. She was not."
+    },
+    {
+     "type": "open",
+     "q": "Why do so many people feel sure that staying and switching are equal?",
+     "views": [
+      {
+       "who": "Psychologists",
+       "view": "We see two cups left and picture two equal choices. Our minds like simple patterns and do not follow the host's secret knowledge."
+      },
+      {
+       "who": "Some mathematicians who studied the puzzle",
+       "view": "The puzzle is fair only if the host knows where the coin is and always lifts an empty cup. If this is not said clearly, the answer can really be different."
+      },
+      {
+       "who": "Teachers",
+       "view": "Playing the game many times is the best cure. Your own results are more convincing than an argument."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a tally table for your 20 rounds. Draw the three cups and mark which one you picked and which the host lifted. Write one sentence starting 'The host's help changed…' and one starting 'Chance does not remember…'.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "jadoo",
+   "n": 11,
+   "title": "Street magic, stage magic, and the long story",
+   "question": "Where does magic come from, and how is a stage trick built?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Have you ever stopped at a mela, a beach, a school gate or a festival crowd to watch a street performer? In India there have been performers like this for hundreds of years, who did tricks with cloth, cups, coins and ropes, often with great skill. Today you look at where magic shows come from, who did them, and how a stage trick is built from the same things you used in this journey. First, a ghost.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M60 12L60 66L44 66L44 12Z"
+       ],
+       [
+        "thin",
+        "M44 66L8 66"
+       ],
+       [
+        "thin",
+        "M44 12L8 12"
+       ],
+       [
+        "red",
+        "M100 40L64 40M66.3 41.1L64 40L66.3 38.9"
+       ],
+       [
+        "fill",
+        "M94 40A4 4 0 1 0 102 40A4 4 0 1 0 94 40Z"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        24,
+        "you look this way"
+       ],
+       [
+        26,
+        40,
+        "ghost seems here"
+       ],
+       [
+        104,
+        52,
+        "toy"
+       ]
+      ],
+      "caption": "A clear sheet seen from above. A toy on the right is reflected in the sheet, so a ghost appears to stand behind the sheet on the left."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a ghost with a clear sheet",
+     "need": "A clear plastic sheet (a see-through folder or a clear lid), clay or two books to stand it up, a phone torch, a small bright toy, a small dull toy, a dark room or a corner at dusk, a ruler.",
+     "steps": [
+      {
+       "t": "Stand the plastic sheet upright on a table, held in a little clay. In a dim room, put a small dull toy behind the sheet, on the side away from you. This is the set of the stage."
+      },
+      {
+       "t": "Place the bright toy in front of the sheet, to the side, where you cannot see it directly. Hide it behind a book if you need to. Shine the phone torch on it, but not onto the sheet."
+      },
+      {
+       "t": "Look through the sheet from the front. You should see the bright toy's ghost standing behind the sheet, near the dull toy. Move the bright toy nearer to the sheet and farther away. Where does the ghost go?"
+      },
+      {
+       "t": "Measure with a ruler: how far is the real toy from the sheet, and how far behind the sheet does the ghost seem to be? Check by putting a pencil behind the sheet where the ghost seems to be: if you move your head, does the ghost stay with the pencil?"
+      },
+      {
+       "t": "Bonus at night: stand in a room with the light on and look at the window. Your own reflection seems to float in the garden or street. That is the same ghost."
+      }
+     ],
+     "record": [
+      {
+       "k": "jaReal",
+       "label": "How far in front of the sheet was the real toy",
+       "unit": "cm"
+      },
+      {
+       "k": "jaGhost",
+       "label": "How far behind the sheet did the ghost seem to be",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Use plastic, never glass. Do not use a candle or any flame. A grown-up helps with the dark room."
+    },
+    {
+     "type": "predict",
+     "q": "When the real toy is 10 cm in front of the sheet, where does its ghost seem to stand?",
+     "options": [
+      "On the sheet",
+      "About 10 cm behind the sheet",
+      "About 5 cm behind the sheet"
+     ],
+     "answer": 1,
+     "why": "About 10 cm behind the sheet, as far behind as the real toy is in front. Any flat shiny surface, like a mirror, a window or a sheet of clear plastic, makes a reflection that seems to sit as far behind it as the real thing is in front. The more of the room is dark and the object bright, the more solid the ghost looks."
+    },
+    {
+     "type": "know",
+     "title": "How a stage trick is built",
+     "text": "A stage trick is built from four things, all of which you already used.\n\nFirst, the effect: what the audience sees, like a ghost, a vanishing coin, or a guessed number. Second, the method: the secret thing that really happens. It might be a mirror, a hidden space, a pattern in numbers, a quick hand move, or a way of steering what you choose. Third, misdirection: where the performer sends your attention, as in your clap trick. Fourth, the show: story, patter, timing, a smile and a pause. A trick with a clever method and no show is a puzzle. A show with no method is a story. Together they make wonder.\n\nMany methods are real science or maths. The ghost is reflection. The floating clip is magnetism. The 'always 1' trick is algebra. Some methods are craft, a skill of the hands that needs hundreds of hours of practice. And some are plain arrangement, like a secret helper or a hidden space.\n\nThe Frenchman Jean Eugène Robert-Houdin (1805 to 1871) was a watchmaker who built stage magic with clever machines. He is often quoted as saying a magician is an actor playing the part of a magician. That is the honest point. A good magician does not claim real powers. They agree with their audience to play a game.",
+     "unit": "sci.light.light-tricks"
+    },
+    {
+     "type": "history",
+     "title": "Very old tricks",
+     "text": "Magic is very old. A papyrus now called the Westcar Papyrus, copied around 1600 BCE in Egypt, holds stories about magicians at the court of a king. One tale tells of an old magician named Djedi who could join a bird's head back on. These are stories, not records of a real show. Today we would never hurt an animal for a trick, and no animal should be harmed in yours.\n\nIn Greek Alexandria, around the first century CE, Hero wrote about machines that made temple doors open, statues pour wine and birds sing, with air, water and fire doing the work. In Rome, writers such as Seneca, who lived about 4 BCE to 65 CE, wrote about conjurers who used cups and small stones, a trick we now call cups and balls. It is one of the oldest tricks that people still do.\n\nIn India, the words maya and indrajala, 'Indra's net', appear in old Sanskrit writings for illusion and conjuring. The word indrajalam is still used for magic in Malayalam, Telugu, Kannada and other languages of the south.",
+     "when": "About 1600 BCE onwards"
+    },
+    {
+     "type": "history",
+     "title": "Jadoo, street performers and the stories told about them",
+     "text": "In Hindi and Urdu, the word for magic is jadoo, and a magician is a jadugar. For centuries, families of street performers travelled between villages, towns and fairs, passing their skills from parent to child. People who watched them, including rulers, travellers and ordinary families, enjoyed them. The names of most of those performers were never written down.\n\nIn the 1800s, European writers and showmen turned these performers into a single picture of India as a land of mystery, with snake-charmers, fakirs and a rope that climbs by itself. This picture is part of how a lot of people outside India saw it, and it was not fair. Indian magicians were skilled craftspeople and entertainers, as are magicians anywhere.\n\nThe most famous story is the Indian rope trick, in which a rope stands in the air and a boy climbs it and vanishes. Some travellers, including Ibn Battuta in the 1300s, wrote about a rope trick, in China. A well-known 1890 newspaper story in Chicago, said to be about India, was later admitted to be invented. As far as is known, no one has shown the trick done outdoors as the stories tell it.",
+     "when": "About 1300s to 1900s"
+    },
+    {
+     "type": "people",
+     "who": "P. C. Sorcar; Maneka Sorcar; Gopinath Muthukad",
+     "when": "P. C. Sorcar 1913 to 1971; the others are working today",
+     "where": "Bengal, India, and across the world; Kerala",
+     "text": "Protul Chandra Sorcar, known as P. C. Sorcar, was born in 1913 in the part of Bengal that is now Bangladesh. He took the stage name Sorcar and called his show Indrajal. He took magic to audiences across Europe, the United States and Japan, and he is often said to have performed the 'sawing a woman in half' trick on live BBC television in 1956. He died in 1971 while on a tour in Japan. His family carried on the tradition, and Maneka Sorcar, from the same family, is known as a magician and performer today. Gopinath Muthukad, from Thiruvananthapuram in Kerala, has performed for many years and runs a centre where magic is used to help children with disabilities.",
+     "credit": "The stories of Indian women in magic are told far less than the stories of men. Women have long been the assistants whose skill makes tricks work, and their names are mostly missing. Ask in your family or town if there was a woman who performed, and write her name in your book."
+    },
+    {
+     "type": "people",
+     "who": "Adelaide Herrmann; Henry Dircks; John Henry Pepper; Jean Eugène Robert-Houdin",
+     "when": "Herrmann 1853 to 1932; Dircks 1806 to 1873; Pepper 1821 to 1900; Robert-Houdin 1805 to 1871",
+     "where": "United States; England; France",
+     "text": "Adelaide Herrmann was a magician who, after her husband Alexander died in 1896, kept the show going and went on performing for many years, into old age. The ghost trick you made is called Pepper's ghost. An engineer, Henry Dircks, worked out the idea and shared it, but he could not find a use on the stage. John Henry Pepper improved it and showed it to the public in London in 1862, and his name stuck. Robert-Houdin built clever machines for his Paris theatre in the 1840s and 1850s, and many magicians still learn from him.",
+     "credit": "Dircks had the idea first, and most people only remember Pepper. In magic, as in science, the person who shows an idea to the public often gets the credit, and the people behind the idea can be forgotten."
+    },
+    {
+     "type": "open",
+     "q": "Was the Indian rope trick ever real?",
+     "views": [
+      {
+       "who": "Sceptics, including the magicians who looked hard for it",
+       "view": "No one has been shown doing it in the open air as the stories say. The famous 1890 account was invented, and later tales copied it."
+      },
+      {
+       "who": "Those who collected stories of travellers",
+       "view": "Some old accounts describe rope tricks, but most are told second-hand and describe very different things. They may be about stage tricks with ropes and hidden supports."
+      },
+      {
+       "who": "Performers and historians who want to be fair to Indian magic",
+       "view": "The story became a stereotype, but the many real Indian performers deserve to be remembered for what they actually did."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your ghost, with the real toy on one side of the sheet, the ghost on the other, and your two measurements. Then write the name of one Indian performer, past or present, that you want to learn more about. Add: what do you think a fair picture of Indian magic would be?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "show",
+   "n": 12,
+   "title": "Your show, and the promise of a kind magician",
+   "question": "How do I put on a show where everyone is fooled, and nobody is cheated?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have collected tricks that work: the lines that lie, the swapped cup, the spinning bird, the card on the cup, the cabbage colours, the floating clip, the number tricks, the five cards, the magic square, the cups and the ghost. Today you pick three and put on a show. The rule of this show is the one the best magicians follow: everyone is fooled, and at the end everyone is also taught the real reason.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M10 14H110V54H10Z"
+       ],
+       [
+        "thin",
+        "M10 54L110 54"
+       ],
+       [
+        "fill",
+        "M26 40A4 4 0 1 0 34 40A4 4 0 1 0 26 40Z"
+       ],
+       [
+        "fill",
+        "M56 40A4 4 0 1 0 64 40A4 4 0 1 0 56 40Z"
+       ],
+       [
+        "fill",
+        "M86 40A4 4 0 1 0 94 40A4 4 0 1 0 86 40Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        30,
+        "1"
+       ],
+       [
+        60,
+        30,
+        "2"
+       ],
+       [
+        90,
+        30,
+        "3"
+       ],
+       [
+        60,
+        64,
+        "opening, middle, finish"
+       ]
+      ],
+      "caption": "A stage with three trick markers in order: one, two and three."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan, practise and perform",
+     "need": "Paper and pencil, the things for your three tricks, a mirror or a phone to watch yourself, and an audience of at least three people.",
+     "steps": [
+      {
+       "t": "Choose three tricks from the journey. For the best show, take one from the mind (lines, attention or the flipbook), one from science (the cup, colours, balloon and magnet or ghost) and one from numbers (the always-1 trick, five cards, magic square or cup game)."
+      },
+      {
+       "t": "For each trick, write three short parts. The set-up: what you say to start. The trick: what you do. The real reason: one or two sentences saying what is really happening, in your own words."
+      },
+      {
+       "t": "Choose an order. Start with something quick and sure, put the best one last, and make the middle one the funniest. Write a programme card with the three names."
+      },
+      {
+       "t": "Rehearse each trick at least three times alone, then once in front of a mirror. Count how often it works. Fix what goes wrong."
+      },
+      {
+       "t": "Perform for your audience. Tell them at the start: 'These are real tricks, and after each I will tell you why it works.' After each trick, give the real reason. Ask: did anyone guess it?"
+      },
+      {
+       "t": "Ask your audience two questions at the end: which trick did you like best, and what do you want to know more about?"
+      }
+     ],
+     "record": [
+      {
+       "k": "showTricks",
+       "label": "Your three tricks, in order",
+       "unit": ""
+      },
+      {
+       "k": "showWorked",
+       "label": "How many times out of 10 the hardest one worked in rehearsal",
+       "unit": ""
+      },
+      {
+       "k": "showAudience",
+       "label": "How many people watched",
+       "unit": ""
+      },
+      {
+       "k": "showBest",
+       "label": "Which trick the audience liked best",
+       "unit": ""
+      }
+     ],
+     "safety": "Nothing with flame, knives or swallowing. Keep any hot water for a grown-up. Do not hurt anyone's feelings or fool them in a way that frightens them."
+    },
+    {
+     "type": "predict",
+     "q": "Each of your three tricks works 9 times out of 10 when you have practised it. What is the chance that all three work, one after another, in your show?",
+     "options": [
+      "Still 9 in 10, 90%",
+      "About 73%, or nearly 3 in 4",
+      "About 27%"
+     ],
+     "answer": 1,
+     "why": "About 73%. The chance of each trick working is 9 in 10, which is 0.9. For all three, multiply: 0.9 × 0.9 × 0.9 = 0.729. So about 3 shows in 4 go perfectly, and about 1 in 4 has a small slip. That is why magicians practise a lot and prepare for mistakes. The best shows are the ones where a slip is turned into part of the fun."
+    },
+    {
+     "type": "know",
+     "title": "The kind magician's promise",
+     "text": "A good magic show has a shape. The opening sets the mood, the middle builds, and the finish is the one the audience will remember. The patter, what you say, matters as much as the trick. It tells a story and gives people a reason to look at the right place, or the wrong one.\n\nThere is also a promise, and it is the difference between a magician and a cheat. A magician tells the audience, in one way or another, that what is coming is a trick. The audience agrees to be fooled, for fun. A cheat fools people who do not know, to get their money or to harm them. Here are the rules of a kind magician: say it is a trick; never claim real powers to heal, to foretell or to take money; do not frighten or hurt anyone; use no fire, knives or animals in danger; and when you can, tell the real reason.\n\nThat last rule is the one you are using. Many magicians keep their methods secret, which is a fair choice for a craft that people make a living from. But the reasons behind your tricks are science and maths that everyone is free to know. Telling them makes a better audience, and a better audience asks better questions.",
+     "unit": "sci.what-is-real.perception-and-reality"
+    },
+    {
+     "type": "math",
+     "title": "Timing a show and counting orders",
+     "text": "A show needs a time plan, so it does not run too long or too short. And with three tricks you can choose an order in several ways.",
+     "worked": [
+      {
+       "t": "Say the opening takes 1 minute, each trick takes 3 minutes including the real reason, and the goodbye takes 1 minute. Total show time:",
+       "eq": "1 + 3 + 3 + 3 + 1 = 11 minutes"
+      },
+      {
+       "t": "If each trick takes 4 minutes instead, the total is:",
+       "eq": "1 + 4 × 3 + 1 = 14 minutes"
+      },
+      {
+       "t": "The number of ways to order three tricks: any of 3 can go first, then any of the 2 left, then the 1 left:",
+       "eq": "3 × 2 × 1 = 6 orders"
+      },
+      {
+       "t": "With four tricks:",
+       "eq": "4 × 3 × 2 × 1 = 24 orders"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your show has 3 tricks, an opening and a goodbye. If the whole show should be 15 minutes, and the opening and goodbye are 1 minute each, how long can each trick be?",
+       "a": "15 − 2 = 13 minutes for three tricks, 13 ÷ 3 is about 4 minutes each.",
+       "hint": "Take away the opening and goodbye first."
+      },
+      {
+       "q": "You practised your hardest trick 10 times and it worked {showWorked} times. Write that as a fraction of 10 and as a share of 100.",
+       "a": "If it worked 8 times, that is 8/10, which is 80 out of 100.",
+       "hint": "Out of 10, then multiply by 10."
+      },
+      {
+       "q": "Write all 6 orders of tricks A, B and C. Which order is your favourite, and why?",
+       "a": "ABC, ACB, BAC, BCA, CAB, CBA. Any reason is fine, such as 'quick one first, best one last'.",
+       "hint": "Start with A first, then B first, then C first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Basava Premanand; James Randi",
+     "when": "Premanand 1930 to 2009; Randi 1928 to 2020",
+     "where": "Kerala and Tamil Nadu, India; Canada and the United States",
+     "text": "Basava Premanand, born in Kerala, spent his life showing that the 'miracles' of people who claimed supernatural powers could be done with hand tricks, chemistry and showmanship, so that families would not be cheated. He helped to found rationalist groups in India. James Randi was a stage magician who did the same in the United States. They were both careful to say that their target was fraud, such as people who took money for false cures. They were not trying to argue with anyone's faith.",
+     "credit": "Many people who stood up to false claims in India have not been known outside it. Honest magicians have a long tradition of protecting people from being cheated by the very skills they use for fun."
+    },
+    {
+     "type": "open",
+     "q": "Should a magician tell the secret?",
+     "views": [
+      {
+       "who": "Many professional magicians",
+       "view": "Keep the method secret, so the wonder lasts and the craft can earn a living. Share only after the audience asks properly."
+      },
+      {
+       "who": "Science teachers and some magicians who teach",
+       "view": "Tricks that use science are a gift for learning. Explaining why they work makes people want to learn more."
+      },
+      {
+       "who": "You, after your show",
+       "view": "Your audience told you which they preferred, the wonder or the reason. What did they say?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make your programme card with the name of your show, your three tricks in order, and the real reason for each in one sentence. Then write what you would say to promise your audience that you are a kind magician. Add this to your book as the last page.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of Magic",
+  "closing": "By the end your child has a book of their own: two lines that fooled their eyes and a blind-spot card, the swapped-cup test with a fraction from their audience, a thaumatrope and a flipbook, an upside-down cup with its air and water sums, a strip of cabbage colours, a floating paper clip, three number tricks with a box proof for each, five binary cards, magic squares with a total of their own choosing, a tally of cups and coin streaks, a ghost drawn with two measurements, and a programme card for a three-trick show. They have also performed that show for family or friends, told each audience the real reason behind every trick, and kept a list of questions science has not yet settled."
+ }
+}

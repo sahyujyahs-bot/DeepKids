@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Radioactive clocks date old rocks and meteorites. The same method shows that the oldest solid grains in meteorites are about 4.57 billion years old."
+  }
+ ]
+}

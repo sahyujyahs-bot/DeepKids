@@ -1,0 +1,25 @@
+{
+ "unit": "sci.sound.music.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Halve the Ruler test, halving a string made the note one octave higher. Halving the ruler's free end made it two octaves higher, though the cut was the same. 'Half the length, double the pitch' was never a law of music. It is a fact about strings, and everything else that rings has a rule of its own. To know the rule, you must test the thing. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "She helped keep the kritis of the composer Tyagaraja in use. From 1921 CE she paid for a memorial to him at Thiruvaiyaru, finished in 1925 CE. Women musicians like her were often kept off the stage, and still preserved the songs."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world. They reported 18 features that were common in every region, such as a regular beat and a small set of pitches. None was in every recording."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Listeners in many countries guess better than chance what a song is for. Many cultures use beats and a few pitches."
+  }
+ ]
+}

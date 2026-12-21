@@ -82,7 +82,8 @@
     "Some tiny galaxies near ours have only a few thousand stars."
    ],
    "perspectives": [],
-   "art": "A dark sky full of small glowing galaxies of different shapes, like lit cities seen from a plane at night."
+   "art": "A dark sky full of small glowing galaxies of different shapes, like lit cities seen from a plane at night.",
+   "tier": "req"
   },
   {
    "concept": "Why the Milky Way looks like a band",
@@ -95,7 +96,8 @@
     "From a dark place, dark lanes of dust can be seen splitting the band in two."
    ],
    "perspectives": [],
-   "art": "A side view of a flat disc of stars with a bulge in the middle, a small yellow dot marked 'Sun' inside it, and arrows: along the disc 'many stars', out of it 'few stars'."
+   "art": "A side view of a flat disc of stars with a bulge in the middle, a small yellow dot marked 'Sun' inside it, and arrows: along the disc 'many stars', out of it 'few stars'.",
+   "tier": "req"
   },
   {
    "concept": "Why the band looks milky, not starry",
@@ -108,7 +110,8 @@
     "The Andromeda galaxy looks like one faint smudge to the eye, though it has hundreds of billions of stars."
    ],
    "perspectives": [],
-   "art": "Three views of the same patch of sky: a soft milky glow to the eye, many stars through binoculars, and even more stars through a big telescope."
+   "art": "Three views of the same patch of sky: a soft milky glow to the eye, many stars through binoculars, and even more stars through a big telescope.",
+   "tier": "rec"
   },
   {
    "concept": "The shapes of galaxies",
@@ -121,7 +124,8 @@
     "The Large Magellanic Cloud, a small galaxy close to ours, is irregular."
    ],
    "perspectives": [],
-   "art": "Three galaxy pictures side by side: a pinwheel spiral, a smooth glowing egg, and a patchy shapeless cloud."
+   "art": "Three galaxy pictures side by side: a pinwheel spiral, a smooth glowing egg, and a patchy shapeless cloud.",
+   "tier": "rec"
   },
   {
    "concept": "What holds a galaxy together",
@@ -142,7 +146,8 @@
      "explanation": "There is no dark matter. Gravity works a little differently when it is very weak, far out in a galaxy, and that explains the fast outer stars."
     }
    ],
-   "art": "A spiral galaxy inside a faint, dotted, invisible-looking cloud labelled 'dark matter?'."
+   "art": "A spiral galaxy inside a faint, dotted, invisible-looking cloud labelled 'dark matter?'.",
+   "tier": "rec"
   },
   {
    "concept": "Where we are, and what is at the centre",
@@ -154,7 +159,8 @@
     "Astronomers found the black hole by watching stars race round an unseen object. Andrea Ghez and Reinhard Genzel shared the 2020 Nobel Prize in Physics for this."
    ],
    "perspectives": [],
-   "art": "A view from above of a barred spiral galaxy with a small arrow pointing to 'You are here', about halfway out, and a dark dot at the centre."
+   "art": "A view from above of a barred spiral galaxy with a small arrow pointing to 'You are here', about halfway out, and a dark dot at the centre.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -275,12 +281,12 @@
    "Why did Andromeda stay a smudge, even through the binoculars?"
   ],
   "art": [
-   "Meenakshi, Arjun and their Athai lying on a mat on a flat village roof, looking up at a sky full of stars, with dark hills around.",
-   "A pale band of light across the sky, with a small grey cloud drifting past it and hiding a few stars.",
-   "Meenakshi holding old binoculars to her eyes, and in a circle the band broken into countless tiny stars.",
-   "Athai and Meenakshi standing in the middle of a ragi field, Meenakshi looking across the rows of plants.",
-   "Meenakshi showing Arjun a steel plate of rice with one mustard seed among the grains, Arjun bent down with his eye at the edge of the plate.",
-   "A tiny faint oval smudge of light high in a starry sky, above the roof where the three of them stand."
+   "PERSON: Three people lying on a mat on a flat village roof at night, looking up at a sky crowded with stars, with dark hills all around the horizon. A girl, a small boy and an aunt, seen from behind. Simple scene.",
+   "A night sky with a pale grey-white band of light stretching right across from one side of the horizon to the other, over dark hills. A small grey cloud drifts beside it and hides a few stars; the band itself is unchanged. Short labels: BAND, CLOUD.",
+   "An old pair of binoculars in the foreground. Beside them a large circle inset shows the pale band of the sky broken into countless tiny stars, packed together like grains of sugar spilled on a black cloth.",
+   "A ragi field with long rows of plants stretching to the field's edge under open sky. In a speech-bubble inset: a huge flat round galaxy like a dosa, seen from the side, with a tiny dot marking the Sun inside it. Short label: GALAXY.",
+   "A big steel plate on a table, rice spread flat on it with one mustard seed among the grains. The plate is seen from its edge with a small child's eye line level with it, many grains in a row. Short label: US.",
+   "A tiny faint oval smudge of light high in a starry sky above a flat roof edge. A pair of binoculars rests on the roof ledge below. The smudge is soft and oval and does not break into stars. Short label: ANDROMEDA."
   ],
   "note": "Meenakshi, Arjun and Athai Selvi are made up. The Javadhu Hills are real: India's Vainu Bappu Observatory is at Kavalur, in these hills, because the skies there are dark. The Milky Way and the Andromeda galaxy can both be seen by eye from a dark place on clear December evenings. Through ordinary binoculars Andromeda stays a smudge, because its stars are too far away to split."
  },
@@ -446,7 +452,8 @@
      "caption": "4. Walk back until two lights look like one."
     }
    ],
-   "context": "This is the Pinhole Galaxy experiment. You make tiny lights with a needle and a torch, and find out how far away two lights must be before they look like one. This shows why the Milky Way looks like a glow, not like separate stars."
+   "context": "This is the Pinhole Galaxy experiment. You make tiny lights with a needle and a torch, and find out how far away two lights must be before they look like one. This shows why the Milky Way looks like a glow, not like separate stars.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pinhole Galaxy: when do two lights become one?\": piece of thin cardboard from a biscuit or cereal box, sewing needle, ruler with millimetre marks, eraser or a folded cloth, torch, pile of books on a table, binoculars or a phone with a zoom camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -589,7 +596,8 @@
      "caption": "4. Count again with a short thread."
     }
    ],
-   "context": "This is the Rice Galaxy experiment. You count rice grains from inside a paper galaxy, as the Herschels counted stars, and find out how dust fooled them."
+   "context": "This is the Rice Galaxy experiment. You count rice grains from inside a paper galaxy, as the Herschels counted stars, and find out how dust fooled them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rice Galaxy: can counting stars show where the middle is?\": large newspaper sheet, one heaped tablespoon of raw rice, 25 centimetre piece of thread tied, second thread, small paper circle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -721,7 +729,8 @@
      ],
      "parent": "Astronomers have seen stars go round galaxies too fast, and light bend round galaxy clusters. Something with mass must be there, adding gravity. A few astronomers think gravity itself works differently instead. Scientists still argue about this."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two identical steel dabbas with lids, a 500 g packet of dal wrapped in cloth, two strong rubber bands, two cloth bags, a thick cushion and pencil with paper."
   }
  ],
  "activities": [
@@ -815,7 +824,8 @@
      "caption": "2. Zoom in on the band."
     }
    ],
-   "context": "This is the Notice and Wonder activity. You look at a photo of the Milky Way and ask questions about it. You will find out what the pale band really is."
+   "context": "This is the Notice and Wonder activity. You look at a photo of the Milky Way and ask questions about it. You will find out what the pale band really is.",
+   "art": "A tidy flat-lay on a plain table of everything for \"What Is That Pale Band? Notice and wonder\": large photo of the Milky Way night sky on a phone or tablet, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -904,7 +914,8 @@
      "caption": "2. At this size, the galaxy reaches from Kanyakumari to Delhi."
     }
    ],
-   "context": "This is the Coin activity. You picture the size of the Milky Way using a coin and a map of India. You will find out how huge a galaxy is and how empty."
+   "context": "This is the Coin activity. You picture the size of the Milky Way using a coin and a map of India. You will find out how huge a galaxy is and how empty.",
+   "art": "A tidy flat-lay on a plain table of everything for \"If the Solar System Were a Coin: how big is the Milky Way?\": 1 rupee coin, map of India. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -980,7 +991,8 @@
      "caption": "2. Point just past the tail, towards Mula."
     }
    ],
-   "context": "This is the Centre of the Galaxy activity. If the sky is clear, you find the stars that lie towards the middle of the Milky Way. You will point to the middle of our galaxy."
+   "context": "This is the Centre of the Galaxy activity. If the sky is clear, you find the stars that lie towards the middle of the Milky Way. You will point to the middle of our galaxy.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Point to the Centre of the Galaxy: find Jyeshtha and Mula\": clear evening between June and August, free sky map such as Stellarium Web. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1052,7 +1064,8 @@
      "caption": "2. Talk about the hard ones."
     }
    ],
-   "context": "This is the Sort the Galaxies activity. You sort photos of real galaxies into spiral, elliptical and irregular."
+   "context": "This is the Sort the Galaxies activity. You sort photos of real galaxies into spiral, elliptical and irregular.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the Galaxies: spiral, elliptical or irregular?\": 12 galaxy photos found by a grown-up on a phone, three sheets of paper labelled spiral. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1138,7 +1151,8 @@
      "caption": "2. Day 2: the galaxy from the side."
     }
    ],
-   "context": "This is the Kolam of the Milky Way project, over two days. You make our galaxy from dots, from above and from the side. You will find out why the Milky Way looks like a band across the sky."
+   "context": "This is the Kolam of the Milky Way project, over two days. You make our galaxy from dots, from above and from the side. You will find out why the Milky Way looks like a band across the sky.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Kolam of the Milky Way: our galaxy from above and from the side\": large sheet of dark chart paper, white chalk, small yellow paper circle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1214,7 +1228,8 @@
      "caption": "2. Count the teaspoons, then multiply."
     }
    ],
-   "context": "This is the Katori of Rice challenge. You estimate a big number by counting a small part, as astronomers do with stars."
+   "context": "This is the Katori of Rice challenge. You estimate a big number by counting a small part, as astronomers do with stars.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Count a Katori of Rice Without Counting Every Grain\": katori of raw rice, teaspoon, steel plate, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1230,19 +1245,35 @@
      "items": [
       {
        "f": "My room",
-       "b": "Number 1 of 12, counting from the smallest"
+       "b": "Number 1 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My home",
-       "b": "Number 2 of 12, counting from the smallest"
+       "b": "Number 2 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My street",
-       "b": "Number 3 of 12, counting from the smallest"
+       "b": "Number 3 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My city",
-       "b": "Number 4 of 12, counting from the smallest"
+       "b": "Number 4 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My state",
@@ -1262,19 +1293,35 @@
       },
       {
        "f": "The solar system",
-       "b": "Number 8 of 12, counting from the smallest"
+       "b": "Number 8 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Orion Arm of the Milky Way",
-       "b": "Number 9 of 12, counting from the smallest"
+       "b": "Number 9 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Milky Way galaxy",
-       "b": "Number 10 of 12, counting from the smallest"
+       "b": "Number 10 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Local Group of galaxies",
-       "b": "Number 11 of 12, counting from the smallest"
+       "b": "Number 11 of 12, counting from the smallest",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The universe",
@@ -1296,11 +1343,19 @@
       },
       {
        "f": "The flat or house where your family lives.",
-       "b": "My home"
+       "b": "My home",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The road where you and your neighbours live.",
-       "b": "My street"
+       "b": "My street",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Where thousands or lakhs of people live: your town or city.",
@@ -1320,7 +1375,11 @@
       },
       {
        "f": "The Sun and its eight planets.",
-       "b": "The solar system"
+       "b": "The solar system",
+       "img": {
+        "src": "media/cards/galaxies-L3-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small arm of our galaxy, where the Sun is.",

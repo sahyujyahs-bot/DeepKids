@@ -1,0 +1,38 @@
+{
+ "unit": "sci.india.states-and-features.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Physical division of India | Mountains | Plateaus | Plains | Coasts | Islands",
+    "channel": "Study'n'Learn",
+    "mins": 5,
+    "youtube": "IdZak_mUwf0",
+    "why": "To see India's mountains, plateaus, plains, coasts and islands on a map."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Windward vs Leeward Sides Explained | Rain Shadow Effect",
+    "channel": "Joedelyn Cruz",
+    "mins": 2,
+    "youtube": "UN5XKI-RFfg",
+    "why": "To see how a mountain wall leaves the far side dry, which is the rain shadow in the lesson."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Indian States Map Explained: How India Was Redrawn on 1 Nov 1956",
+    "channel": "Whyndia",
+    "mins": 9,
+    "youtube": "g4vNIk7WCsU",
+    "why": "To see the 1956 redrawing of state lines on a map and why the lines changed."
+   }
+  }
+ ]
+}

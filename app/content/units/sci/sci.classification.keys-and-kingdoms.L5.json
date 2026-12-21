@@ -163,7 +163,8 @@
     "A biologist sorts by relatives. In that sort, the mushroom sits nearer to the fish than to the brinjal."
    ],
    "perspectives": [],
-   "art": "A market stall with mushrooms among the vegetables, beside a small tree diagram where the mushroom's twig joins a fish's twig before a brinjal's."
+   "art": "A market stall with mushrooms among the vegetables, beside a small tree diagram where the mushroom's twig joins a fish's twig before a brinjal's.",
+   "tier": "req"
   },
   {
    "concept": "Two kingdoms: plants and animals",
@@ -177,7 +178,8 @@
     "Bacteria were first put with the plants, mainly because they did not look like animals."
    ],
    "perspectives": [],
-   "art": "An old page with two columns headed Plants and Animals, and a small green swimming cell with a tail drawn on the line between them."
+   "art": "An old page with two columns headed Plants and Animals, and a small green swimming cell with a tail drawn on the line between them.",
+   "tier": "rec"
   },
   {
    "concept": "Cells with a nucleus and cells without one",
@@ -191,7 +193,8 @@
     "An amoeba is one cell with a nucleus, and can be a hundred times as long as a bacterium."
    ],
    "perspectives": [],
-   "art": "A large cell with a labelled nucleus beside a small rod-shaped cell with a loose tangle of thread inside, drawn to the same scale."
+   "art": "A large cell with a labelled nucleus beside a small rod-shaped cell with a loose tangle of thread inside, drawn to the same scale.",
+   "tier": "req"
   },
   {
    "concept": "Fungi: a kingdom of their own",
@@ -205,7 +208,8 @@
     "Iodine turns a cut potato blue-black, because potato cells are full of starch. A slice of mushroom has no starch to stain."
    ],
    "perspectives": [],
-   "art": "A cut-away of a log with a mushroom on top and a web of white threads running through the wood, with small droplets leaving the thread tips."
+   "art": "A cut-away of a log with a mushroom on top and a web of white threads running through the wood, with small droplets leaving the thread tips.",
+   "tier": "req"
   },
   {
    "concept": "Plants and animals, looked at again",
@@ -219,7 +223,8 @@
     "Sargassum, a brown seaweed that washes up on Indian beaches, looks like a plant and is not one."
    ],
    "perspectives": [],
-   "art": "A mossy wall and a mango tree on one side, and a coral, a butterfly and a child on the other, with a brown seaweed lying apart from both."
+   "art": "A mossy wall and a mango tree on one side, and a coral, a butterfly and a child on the other, with a brown seaweed lying apart from both.",
+   "tier": "opt"
   },
   {
    "concept": "Protists: the group of everyone left over",
@@ -233,7 +238,8 @@
     "Water moulds rot potato plants and look just like fungi. Their genes show that they are relatives of the brown seaweeds."
    ],
    "perspectives": [],
-   "art": "A tree diagram of eukaryotes with many branches, three of them labelled Animals, Fungi and Plants, and all the other branches enclosed by one dotted line labelled Protists."
+   "art": "A tree diagram of eukaryotes with many branches, three of them labelled Animals, Fungi and Plants, and all the other branches enclosed by one dotted line labelled Protists.",
+   "tier": "rec"
   },
   {
    "concept": "Bacteria and archaea: two kinds of cell without a nucleus",
@@ -247,7 +253,8 @@
     "Judith Braganca and her students at BITS Pilani in Goa study the archaea of Goa's salt pans."
    ],
    "perspectives": [],
-   "art": "A pink salt pan with heaps of white salt, and a magnified circle showing small square and rod-shaped cells."
+   "art": "A pink salt pan with heaps of white salt, and a magnified circle showing small square and rod-shaped cells.",
+   "tier": "req"
   },
   {
    "concept": "How scientists read a family tree from genes",
@@ -261,7 +268,8 @@
     "Old splits are hard to read. Over a very long time the same letter can change twice, and one change hides the other."
    ],
    "perspectives": [],
-   "art": "Three short rows of letters stacked one above another, labelled Human, Mushroom and Neem, with the letters that differ circled."
+   "art": "Three short rows of letters stacked one above another, labelled Human, Mushroom and Neem, with the letters that differ circled.",
+   "tier": "req"
   },
   {
    "concept": "Two domains or three?",
@@ -287,7 +295,8 @@
      "explanation": "The split happened about two billion years ago. Trees of such old events change with the genes chosen and the method used. More archaea must be found and grown before anyone can be sure."
     }
    ],
-   "art": "Two small tree diagrams side by side: one with three trunks from the root, and one with two trunks where a twig labelled 'us' grows out of the second trunk."
+   "art": "Two small tree diagrams side by side: one with three trunks from the root, and one with two trunks where a twig labelled 'us' grows out of the second trunk.",
+   "tier": "rec"
   },
   {
    "concept": "Is it a tree at all? Branches that join",
@@ -313,7 +322,8 @@
      "explanation": "Mergers are not rare accidents on the tree. Living together and joining has been one of the main ways that new kinds of life have come about."
     }
    ],
-   "art": "A tree diagram whose lower branches are joined by many fine crossing threads, with two thick lines crossing from the bacteria branch to the eukaryote branch."
+   "art": "A tree diagram whose lower branches are joined by many fine crossing threads, with two thick lines crossing from the bacteria branch to the eukaryote branch.",
+   "tier": "rec"
   },
   {
    "concept": "How many kingdoms are there today?",
@@ -339,7 +349,8 @@
      "explanation": "Only clades matter. Whether a branch is called a kingdom, a supergroup or something else is a matter of taste, so the count of kingdoms is not a scientific question."
     }
    ],
-   "art": "Three notebooks open side by side showing the same tree of life, one divided by coloured loops into five groups, one into three and one into seven."
+   "art": "Three notebooks open side by side showing the same tree of life, one divided by coloured loops into five groups, one into three and one into seven.",
+   "tier": "rec"
   },
   {
    "concept": "Where do viruses go?",
@@ -361,7 +372,8 @@
      "explanation": "Some viruses are very old and have their own long history. A full picture of life's history should show them, perhaps as a network drawn around the tree."
     }
    ],
-   "art": "A tree of life with small virus particles drawn around it and thin dotted lines from the viruses to several different branches."
+   "art": "A tree of life with small virus particles drawn around it and thin dotted lines from the viruses to several different branches.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the variety of life is microbes",
@@ -375,7 +387,8 @@
     "All living beings use the same four DNA letters and the same code for reading them. This is the main evidence that all life shares one ancestor."
    ],
    "perspectives": [],
-   "art": "A wide fan-shaped tree of life in which almost every branch is labelled as bacteria or archaea, with one small corner holding tiny drawings of a mushroom, a tree and an elephant."
+   "art": "A wide fan-shaped tree of life in which almost every branch is labelled as bacteria or archaea, with one small corner holding tiny drawings of a mushroom, a tree and an elephant.",
+   "tier": "opt"
   },
   {
    "concept": "Every one of these beings senses and decides",
@@ -397,7 +410,8 @@
      "explanation": "What bacteria, fungi and slime moulds do is automatic chemistry. Words such as 'decide' and 'choose' should be kept for animals with nerve cells."
     }
    ],
-   "art": "A yellow slime mould stretched along the shortest path through a small maze between two heaps of oats."
+   "art": "A yellow slime mould stretched along the shortest path through a small maze between two heaps of oats.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1162,7 +1176,8 @@
      "think": "Over a very long time, the same place in a gene can change twice. How would that spoil the count?",
      "context": "This is the last step of the Hidden Tree Test. Here you write what you found and explain why counting letters worked."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Tree Test: can counting letters rebuild a family tree that nobody shows you?\": sheets of plain paper, pencil and an eraser, scissors, steel tumbler, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1370,7 +1385,8 @@
      },
      "context": "This is the last step of Light or Dark. Here you write what you found and explain where the mould and the seedlings got their food."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light or Dark: does a mould need light the way a seedling does?\": piece of chapati, small clear plastic pouches that seal, methi or mustard seeds, saucers or steel lids, cardboard box or a large steel vessel, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1438,7 +1454,8 @@
      "think": "People used only these two boxes for two thousand years. What do you think made them add more?",
      "context": "This is the last step of the Two-Box Problem. Here you count who did not fit, and write down what you would need to find out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Box Problem: can everything alive at home be a plant or an animal?\": sheet of paper cut into 10 slips, second sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1530,7 +1547,8 @@
      "think": "What tool might redraw the map next?",
      "context": "This is the last step of Four Maps of Life. Here you count the moves and look for what the moving beings have in common."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Maps of Life: sort the same twelve beings in 1735, 1866, 1969 and today\": sheet of paper cut into 12 slips, sheets of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1600,7 +1618,8 @@
      "think": "A key sorts by features you can check. A family tree sorts by ancestors. When might the two disagree?",
      "context": "This is the last step of Six Questions. Here you test the key on three hard cases and mend it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Six Questions: build a key for the big groups of life\": 24 being cards from the game Which Kingdom?, large sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1688,7 +1707,8 @@
      "think": "Plants have the most weight. Microbes have the most kinds. Which is the better way to measure a group's share of life?",
      "context": "This is the last step of the Weight of Life. Here you compare the finished strip with your first guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Weight of Life: a paper strip for every big group\": sheets of plain paper, scissors and sticky tape or glue, ruler marked in millimetres, colour pencils or sketch pens in six colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1776,7 +1796,8 @@
      "think": "If you had to choose one word for this drawing, would it be 'tree', 'web' or something else?",
      "context": "This is the last step of Tree or Web? Here you add genes passed sideways and decide what to call the drawing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tree or Web? Draw the places where branches join\": large sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1888,7 +1909,8 @@
      "parent": "A strong report notices that the method decides the result. A census made by eye finds big beings. A census made by reading genes from soil finds mostly microbes.",
      "context": "This is day 3 of A Census of Our Home. Here you make the poster, count the entries and write what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Census of Our Home: how many of the big groups of life live with us?\": notebook and a pencil, hand lens, chart paper, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1978,7 +2000,8 @@
      "parent": "There is no perfect answer. Real scientists disagree about how to draw this. A good design makes it easy to see what is known, what is a label of convenience and what is still open.",
      "context": "This is the last step of A Chart That Survives a New Discovery. Here you build your new chart and test it with all three discoveries."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Chart That Survives a New Discovery\": sheet of chart paper, pencil and an eraser, small slips of paper and sticky tape, thread or wool, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2059,7 +2082,8 @@
      ],
      "context": "This is the last step of A Fair Tree for the Wall. Here you test the poster on another person and look at what your rule hides."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fair Tree for the Wall\": sheet of chart paper, pencil, paper strip from the Weight of Life. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -105,7 +105,8 @@
     }
    ],
    "art": "A tall thermometer with labels beside it: a freezer at minus 18, ice at 0, a fridge at 4, a room at 30, a child at 37, tea at 60, boiling water at 100.",
-   "context": "This card explains what a temperature number means."
+   "context": "This card explains what a temperature number means.",
+   "tier": "req"
   },
   {
    "concept": "How a liquid thermometer works",
@@ -128,7 +129,8 @@
     }
    ],
    "art": "A thermometer bulb in hot water, with a zoomed-in picture of the narrow tube and the red liquid creeping up it.",
-   "context": "This card explains why the red line moves, and why you must wait before reading it."
+   "context": "This card explains why the red line moves, and why you must wait before reading it.",
+   "tier": "rec"
   },
   {
    "concept": "Two kinds of thermometer",
@@ -151,7 +153,8 @@
     }
    ],
    "art": "A short white digital fever thermometer and a long glass laboratory thermometer lying side by side, with their ranges written underneath.",
-   "context": "This card explains why a fever thermometer will not work for the experiments in this lesson."
+   "context": "This card explains why a fever thermometer will not work for the experiments in this lesson.",
+   "tier": "opt"
   },
   {
    "concept": "Heat moves from warmer to cooler",
@@ -174,7 +177,8 @@
     }
    ],
    "art": "A table with a hot tumbler and a cold tumbler, red arrows going out of the hot one into the air and from the air into the cold one, and a thermometer on the wall.",
-   "context": "This card explains the hot and cold tumbler test: why both tumblers end up at room temperature."
+   "context": "This card explains the hot and cold tumbler test: why both tumblers end up at room temperature.",
+   "tier": "req"
   },
   {
    "concept": "Cold is less heat",
@@ -197,7 +201,8 @@
     }
    ],
    "art": "A child holding an ice cube, with red arrows going from the palm into the ice, and a drop running down the wrist.",
-   "context": "This card explains why there is no such thing as cold flowing into something."
+   "context": "This card explains why there is no such thing as cold flowing into something.",
+   "tier": "rec"
   },
   {
    "concept": "What heat really is: jiggling particles",
@@ -220,7 +225,8 @@
     }
    ],
    "art": "A zoomed-in circle where a hot water particle with long wiggle lines bumps a steel particle with short wiggle lines, and the steel particle starts to wiggle more.",
-   "context": "This card explains what is happening inside a thing when it gets hotter, and when heat moves."
+   "context": "This card explains what is happening inside a thing when it gets hotter, and when heat moves.",
+   "tier": "req"
   },
   {
    "concept": "Heat and temperature are not the same",
@@ -243,7 +249,8 @@
     }
    ],
    "art": "A small katori of hot water with a big ice cube still mostly there, next to a big bucket of warm water where the same ice cube has melted away.",
-   "context": "This card explains why 'hot' and 'a lot of heat' are different."
+   "context": "This card explains why 'hot' and 'a lot of heat' are different.",
+   "tier": "rec"
   },
   {
    "concept": "Why your hand is not a thermometer",
@@ -266,7 +273,8 @@
     }
    ],
    "art": "Two hands in the same middle bowl, one with a little blue 'cold?' bubble and one with a little red 'warm?' bubble, and a thermometer in the bowl showing one number.",
-   "context": "This card explains the two-hands bowl test, and why we need a thermometer."
+   "context": "This card explains the two-hands bowl test, and why we need a thermometer.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -386,10 +394,10 @@
    "Arjun asked why the water did not give cold to the coffee. How would you answer him?"
   ],
   "art": [
-   "A grandmother in a Kumbakonam kitchen pouring frothy coffee high from a steel tumbler into a davara, morning light through the window.",
+   "A Kumbakonam kitchen in morning light: a hand-held steel tumbler pouring frothy coffee in a high arc into a wide davara below. Window behind, steel vessels on a shelf. No people, only the pouring arm cropped.",
    "A girl dipping a long red-liquid thermometer into a steel tumbler of coffee on a window sill, her small cousin peering over her shoulder.",
    "A steel tumbler of coffee standing inside a big steel vessel of water, the girl stirring the water with a spoon and the boy writing numbers in a notebook.",
-   "A notebook page with two columns of numbers, one going down from 70 and one going up from 29, meeting at 38.",
+   "An open notebook with two columns of numbers. The left column steps down from 70, the right column steps up from 29. The two columns meet at 38 at the bottom, circled in red. Pencil beside the page.",
    "The grandmother leaning in the kitchen doorway, smiling, as the two children point at the thermometer."
   ]
  },
@@ -411,23 +419,43 @@
      "items": [
       {
        "f": "A freezer",
-       "b": "minus 18 °C"
+       "b": "minus 18 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ice cube",
-       "b": "0 °C"
+       "b": "0 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Inside a fridge",
-       "b": "4 °C"
+       "b": "4 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ooty on a winter morning",
-       "b": "about 5 °C"
+       "b": "about 5 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tumbler of water with ice in it",
-       "b": "about 2 °C"
+       "b": "about 2 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A room in Chennai in May",
@@ -459,35 +487,67 @@
       },
       {
        "f": "A warm bath",
-       "b": "about 40 °C"
+       "b": "about 40 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot filter coffee",
-       "b": "about 65 °C"
+       "b": "about 65 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiling water at sea level",
-       "b": "100 °C"
+       "b": "100 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water boiling in a pressure cooker",
-       "b": "about 120 °C"
+       "b": "about 120 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An oven baking a cake",
-       "b": "about 180 °C"
+       "b": "about 180 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dosa tawa ready for batter",
-       "b": "about 200 °C"
+       "b": "about 200 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle flame",
-       "b": "about 1,000 °C or more"
+       "b": "about 1,000 °C or more",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Melted iron in a factory",
-       "b": "about 1,500 °C"
+       "b": "about 1,500 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The surface of the Sun",
@@ -507,15 +567,27 @@
       },
       {
        "f": "A Rajasthan desert afternoon in May",
-       "b": "about 45 °C"
+       "b": "about 45 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sea at Kovalam beach",
-       "b": "about 28 °C"
+       "b": "about 28 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd just out of the fridge",
-       "b": "about 6 °C"
+       "b": "about 6 °C",
+       "img": {
+        "src": "media/cards/heat-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -798,7 +870,8 @@
       "why": "Heat moves only when there is a difference in temperature. Once both tumblers were as warm as the room, heat stopped moving in or out. Picking 'the thermometer stopped working' is a fair worry. You can check by dipping it in warm water, and it moves again."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hot Tumbler, Cold Tumbler: where do they both end up?\": laboratory thermometer that reads from about minus 10, two steel tumblers of the same size, hot water: half boiled water and half tap water, cold water from a bottle in the fridge. No fridge? Tap water with four ice cubes, spoon, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -918,7 +991,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "A good answer sounds like this. What I think: the hot tumbler's heat went into the water around it. What I saw: the tumbler went down and the bowl went up, until both read 37. Why: heat moves from hotter to cooler until they are the same. The bowl had more water, so it went up only a little."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tumbler in a Bowl: where does the heat go?\": laboratory thermometer that reads from about minus 10, steel tumbler, big steel vessel or bowl that the tumbler fits inside, hot water, tap water at room temperature, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1033,7 +1107,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "A good answer sounds like this. What I think: when hot and cold water mix, they meet somewhere in between. What I saw: equal amounts met near the middle, and more cold water pulled the mix nearer the cold number. Why: the hot water gives heat to the cold water, and more water needs more heat to warm up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Half and Half: what do you get when you mix hot and cold?\": laboratory thermometer that reads from about minus 10, katori or measuring cup, three steel tumblers, hot water, cold water from the fridge, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1138,7 +1213,8 @@
       "why": "The hand from the ice was cold, so it gained heat in the middle bowl and felt warm. The hand from the warm bowl lost heat and felt cold. The thermometer showed the water was one temperature. Picking 'warm on one side' is a sensible guess, and you can test it: put the hands in the outside bowls the other way round, and the feelings swap."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Hands Bowl: can your hands measure temperature?\": three bowls, warm water, ice water: tap water with a handful of ice cubes, plain tap water, laboratory thermometer that reads from about minus 10, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1221,7 +1297,8 @@
       "why": "Things left together for a long time share heat until they are at the same temperature. Fridge water does not read the same as the air in your room, so 'water always reads the same' cannot be right."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Temperature Hunt: measure five things at home\": laboratory thermometer that reads from about minus 10, steel tumbler, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1331,7 +1408,8 @@
      "kid": "Put the bottle in ice water. Watch the level for 5 minutes.",
      "parent": "The level falls, often below the room mark. Your child now has a thermometer with three marks. A real thermometer was made the same way, with marks for ice and boiling water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Straw Thermometer\": small glass bottle with a cap, clear drinking straw, small ball of atta dough, water with two drops of food colour or a pinch of haldi, two big bowls: one of hot water mixed by a grown-up, marker pen, laboratory thermometer that reads from about minus 10. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1392,7 +1470,8 @@
       "why": "The juice is warmer than the ice, so heat moves from the juice into the ice. That is why the ice melts and the juice gets colder. Picking 'from the ice' is how it can feel, because the drink gets cold, but what really happens is that the juice loses heat."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Is the Heat Going? A home hunt\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1503,7 +1582,8 @@
       "why": "From sunrise, sunlight heats the ground, the walls and the air. By the early afternoon they have taken in the most heat. At night the heat leaks away to the sky, so the morning is cooler. Lunch cooking warms a kitchen, but not the air outside a window."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Temperature Diary: seven days at the window\": laboratory thermometer that reads from about minus 10, shady spot at a window or on a balcony, notebook with a table drawn in it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1585,7 +1665,8 @@
      }
     }
    ],
-   "safety": "A grown-up pours the hot water and does the high pouring. Keep hands clear of the stream and work over a tray."
+   "safety": "A grown-up pours the hot water and does the high pouring. Keep hands clear of the stream and work over a tray.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool the Hot Water Fast\": two steel tumblers and a davara or a wide steel bowl, laboratory thermometer that reads from about minus 10, plate, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1662,7 +1743,8 @@
       "why": "A real thermometer has a tiny bulb, so very little heat warms it to the water's temperature. The bottle holds a lot of water, so it takes much longer to reach the same temperature. This is why real thermometers are thin."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Give Your Straw Thermometer Numbers\": straw thermometer, laboratory thermometer that reads from about minus 10, bowls of water at three different temperatures, strip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

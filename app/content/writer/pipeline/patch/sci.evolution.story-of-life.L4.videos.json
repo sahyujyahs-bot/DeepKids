@@ -1,0 +1,38 @@
+{
+ "unit": "sci.evolution.story-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Is The Geologic Time Scale? 🌎⏳⚖ The Geologic Time Scale with Events",
+    "channel": "Science with Mr. Harris",
+    "mins": 3,
+    "youtube": "XMjkO72KVjE",
+    "why": "To see the history of life laid out along one long time scale, from the first cells to flowers and people."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Endosymbiotic Theory",
+    "channel": "Amoeba Sisters",
+    "mins": 5,
+    "youtube": "FGnS-Xk0ZqU",
+    "why": "To see how mitochondria may have started as bacteria that lived inside other cells."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Tiktaalik and the Fossil Record — HHMI BioInteractive Video",
+    "channel": "biointeractive",
+    "mins": 5,
+    "youtube": "1-_gPU4j7PA",
+    "why": "To see the fossil fish with arm-like fins, and what the fossil tells us about our own arm bones."
+   }
+  }
+ ]
+}

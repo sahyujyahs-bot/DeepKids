@@ -111,7 +111,8 @@
      "explanation": "Built the first pendulum clock, turning the idea into a way to keep time."
     }
    ],
-   "art": "A pendulum with three labels: pivot at the top, string, and bob at the bottom, next to a swing labelled the same way."
+   "art": "A pendulum with three labels: pivot at the top, string, and bob at the bottom, next to a swing labelled the same way.",
+   "tier": "req"
   },
   {
    "concept": "Why a pendulum swings back and forth",
@@ -134,7 +135,8 @@
      "explanation": "Describe the pull of gravity as a restoring force, which always points back to the middle. The bob overshoots because of its speed, so it swings."
     }
    ],
-   "art": "A pendulum drawn at five points of a swing, with long speed arrows at the bottom and no arrow at the two ends."
+   "art": "A pendulum drawn at five points of a swing, with long speed arrows at the bottom and no arrow at the two ends.",
+   "tier": "req"
   },
   {
    "concept": "What changes the swing time: the length",
@@ -157,7 +159,8 @@
      "explanation": "In 1656 built the first pendulum clock. In 1673 he showed that the time is only nearly constant, and that wide swings take slightly longer."
     }
    ],
-   "art": "Three pendulums side by side: a long one swinging slowly, a short one swinging quickly, and a long one with a heavier bob swinging at the same pace as the first."
+   "art": "Three pendulums side by side: a long one swinging slowly, a short one swinging quickly, and a long one with a heavier bob swinging at the same pace as the first.",
+   "tier": "req"
   },
   {
    "concept": "Very wide swings take a little longer",
@@ -179,7 +182,8 @@
      "explanation": "Showed that a very wide swing takes a little longer, and that only small swings are equal."
     }
    ],
-   "art": "Two pendulums of the same length, one with a tiny swing and one swinging up almost level with the pivot, with a clock face next to each."
+   "art": "Two pendulums of the same length, one with a tiny swing and one swinging up almost level with the pivot, with a clock face next to each.",
+   "tier": "opt"
   },
   {
    "concept": "Why a swing slows down and stops",
@@ -201,7 +205,8 @@
      "explanation": "Use an escapement, a part that gives the pendulum a tiny push every swing. It replaces what is lost so the clock keeps going."
     }
    ],
-   "art": "A pendulum with a flat card swinging, with tiny air lines pushing against the card, and a smaller and smaller arc drawn behind it."
+   "art": "A pendulum with a flat card swinging, with tiny air lines pushing against the card, and a smaller and smaller arc drawn behind it.",
+   "tier": "rec"
   },
   {
    "concept": "Pushing at the right moment: resonance",
@@ -224,7 +229,8 @@
      "explanation": "When London's Millennium Bridge opened in 2000, people's steps made it sway, and the sway made people step in time with it. The bridge had to be fixed with dampers."
     }
    ],
-   "art": "A child pushing a swing just as it reaches the back of its path, with a small push arrow and a growing curved path drawn above."
+   "art": "A child pushing a swing just as it reaches the back of its path, with a small push arrow and a growing curved path drawn above.",
+   "tier": "rec"
   },
   {
    "concept": "How pendulums keep time in clocks",
@@ -247,7 +253,8 @@
      "explanation": "The pendulum clock made timekeeping hundreds of times more exact."
     }
    ],
-   "art": "The inside of a wall clock: a long pendulum with a brass disc and a nut underneath, and a toothed wheel at the top that moves one tooth with each swing."
+   "art": "The inside of a wall clock: a long pendulum with a brass disc and a nut underneath, and a toothed wheel at the top that moves one tooth with each swing.",
+   "tier": "rec"
   },
   {
    "concept": "Living things that swing like pendulums",
@@ -269,7 +276,8 @@
      "explanation": "Find that gibbons swing arm over arm through trees like a pendulum, saving energy. Different animals discovered the same swing."
     }
    ],
-   "art": "A hoolock gibbon hanging from a branch by one long arm, swinging forward towards the next branch, with a curved arrow showing the swing."
+   "art": "A hoolock gibbon hanging from a branch by one long arm, swinging forward towards the next branch, with a curved arrow showing the swing.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -401,9 +409,9 @@
    "Arjun said the clock is a swing too. Is he right? What is the same, and what is different?"
   ],
   "art": [
-   "A big old house in Thrissur during Onam, with a flower pookalam at the door and a wooden swing hanging from a mango tree.",
+   "A big old house in Thrissur at Onam with a flower pookalam at the door and a wooden swing hanging from a mango tree. Bright festival colours, simple, shown from the front. No people.",
    "A girl counting on her fingers by an open window while her uncle swings on the oonjal and an old wall clock shows through the window behind her.",
-   "A grandmother in a white and gold Kerala sari sitting carefully on the swing, laughing, holding the ropes.",
+   "PERSON: A grandmother in a white and gold Kerala sari sitting carefully on a swing, laughing, holding the ropes. Mango tree behind. Simple, bright. Plain, uncluttered background, one clear subject.",
    "A small swing on a low branch with short ropes, a boy swinging quickly on it.",
    "A girl turning the small nut under the brass disc of an old pendulum clock, while her grandmother holds the rod still.",
    "A boy lying on a mat in a dark hall at night, listening to a pendulum clock on the wall."
@@ -882,7 +890,8 @@
      "art": "The thread wound round the ruler's tip and taped, so the bag hangs much closer to the ruler.",
      "caption": "4. Make the thread a quarter as long, and time it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Swing Test: what changes how long a swing takes?\": strong sewing thread or thin string, 30 cm ruler, 3 heavy books, small plastic bag, coins of one kind, sticky tape, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1000,7 +1009,8 @@
      "caption": "2. Change the length until 10 swings take 10 seconds."
     }
    ],
-   "problem": "A clock needs a pendulum that takes the same time for every swing. In this experiment you find the thread length that makes each full swing take exactly 1 second."
+   "problem": "A clock needs a pendulum that takes the same time for every swing. In this experiment you find the thread length that makes each full swing take exactly 1 second.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The One-Second Pendulum\": strong sewing thread or thin string, 30 cm ruler, 3 heavy books, small plastic bag, coins of one kind, sticky tape, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1149,7 +1159,8 @@
      "caption": "3. Tape on a card and time it again."
     }
    ],
-   "problem": "A swing does not go on for ever. In this experiment you find out what slows a pendulum down, by taping a card to it so that it has to push through more air."
+   "problem": "A swing does not go on for ever. In this experiment you find out what slows a pendulum down, by taping a card to it so that it has to push through more air.",
+   "art": "A tidy flat-lay on a plain table of everything for \"What Makes a Swing Die Down?\": strong sewing thread or thin string, 30 cm ruler, 3 heavy books, small plastic bag, coins of one kind, sticky tape, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1229,7 +1240,8 @@
      "art": "The keys swinging, with a curved arrow and a speed mark at the bottom of the swing.",
      "caption": "2. Pull them aside and let go. Watch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swinging Keys\": bunch of keys on a ring, shoelace or a piece of thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1306,7 +1318,8 @@
      "caption": "2. Tiny movements in time make a big swing."
     }
    ],
-   "problem": "A small push at the right moment can make a swing go very high. In this activity you make a hanging bag swing high with tiny hand movements. You find out which movements work and which do not. This is called resonance."
+   "problem": "A small push at the right moment can make a swing go very high. In this activity you make a hanging bag swing high with tiny hand movements. You find out which movements work and which do not. This is called resonance.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Push at the Right Time\": coin pendulum from the Swing Test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1395,7 +1408,8 @@
      "caption": "2. Start one. Watch the swing pass to the other."
     }
    ],
-   "problem": "Every pendulum has its own beat, set by its length. In this activity you hang two pendulums of the same length from one string. You start one and watch what happens to the other. Then you change one length and try again."
+   "problem": "Every pendulum has its own beat, set by its length. In this activity you hang two pendulums of the same length from one string. You start one and watch what happens to the other. Then you change one length and try again.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Pendulums Share a String\": two chairs, string, thread, two small bags with 5 coins each. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1474,7 +1488,8 @@
      "art": "A child and a grown-up walking side by side down a corridor, the child taking two small steps for each of the grown-up's long ones.",
      "caption": "2. Count your steps in 20 seconds. Who takes more?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Legs Are Pendulums\": phone stopwatch or a clock with a seconds hand, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1566,7 +1581,8 @@
      "art": "Salt trickling from the swinging cone and drawing a pattern of shrinking ovals on the dark paper.",
      "caption": "2. Let it swing in an oval and watch the pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pendulum Pictures in Salt\": sheet of newspaper or paper, about a cup of fine salt or rava, dark paper or a dark cloth, string, sticky tape and scissors, two chairs and a broom, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1665,7 +1681,8 @@
      "caption": "2. Day 2: let go of all five together and watch the wave."
     }
    ],
-   "problem": "Pendulums of different lengths have different beats, so the shorter ones swing quicker. In this project you hang five pendulums, each a little shorter than the last, and let go of all five together. You watch them drift apart into a wavy pattern, and then line up again."
+   "problem": "Pendulums of different lengths have different beats, so the shorter ones swing quicker. In this project you hang five pendulums, each a little shorter than the last, and let go of all five together. You watch them drift apart into a wavy pattern, and then line up again.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Pendulum Wave\": broom or a long stick, two chairs of the same height, strong thread, 5 small plastic bags, sticky tape, measuring tape, piece of stiff cardboard as long as the broom. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1744,7 +1761,8 @@
      "art": "A child timing a pendulum with a phone, with marks at 5 cm and 20 cm on a ruler below.",
      "caption": "2. Let go from 20 cm. Time until it no longer reaches 5 cm."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Longest Swinger\": thread and string, coins, plastic bags, sticky tape, ruler and books, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1819,7 +1837,8 @@
      "art": "A girl clapping along with the swinging pendulum, a small music book open beside her.",
      "caption": "2. Set the beat and clap along."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Beat for Music Practice\": thread, pencil, ruler and books, small bag of coins, sticky tape, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

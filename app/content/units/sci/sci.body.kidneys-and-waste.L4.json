@@ -99,7 +99,7 @@
    "term": "Sweat gland",
    "meaning": "A tiny coiled tube in the skin that makes sweat and sends it out through a pore.",
    "example": "You have about 2 to 4 million sweat glands. Many are on your palms, soles and forehead.",
-   "art": "A cut through skin showing one coiled tube deep down, with a straight duct rising to a pore on the surface."
+   "art": "A cut through skin showing a coiled tube deep down in the lower layer, with a straight duct rising to a pore on the surface. A single drop of sweat at the pore. Labels: 'coil', 'pore'."
   },
   {
    "term": "Dialysis",
@@ -121,7 +121,8 @@
     "Colour wastes: made when old red blood cells are broken down."
    ],
    "perspectives": [],
-   "art": "A large cell with sugar and oxygen going in, and carbon dioxide, water and a small dot labelled ammonia coming out."
+   "art": "A large cell with sugar and oxygen going in, and carbon dioxide, water and a small dot labelled ammonia coming out.",
+   "tier": "req"
   },
   {
    "concept": "There are three main ways out",
@@ -135,7 +136,8 @@
     "Liver: makes urea, and sends colour wastes out through the gut."
    ],
    "perspectives": [],
-   "art": "A child's body outline with the lungs, the two kidneys and the skin highlighted, and an arrow leaving from each."
+   "art": "A child's body outline with the lungs, the two kidneys and the skin highlighted, and an arrow leaving from each.",
+   "tier": "rec"
   },
   {
    "concept": "Where your kidneys are, and how blood reaches them",
@@ -148,7 +150,8 @@
     "Your lowest ribs cover the top part of each kidney and help to protect it."
    ],
    "perspectives": [],
-   "art": "A child seen from behind with hands on her waist and thumbs on her back, and the two kidneys drawn under the thumbs."
+   "art": "A child seen from behind with hands on her waist and thumbs on her back, and the two kidneys drawn under the thumbs.",
+   "tier": "req"
   },
   {
    "concept": "Step one: the kidney filters the blood by size",
@@ -161,7 +164,8 @@
     "A tea strainer works the same way. It holds back leaves and lets the dissolved tea through."
    ],
    "perspectives": [],
-   "art": "A ball of thin looped blood vessels inside a cup, with tiny dots passing through the walls into the cup and large red discs staying inside the vessels."
+   "art": "A ball of thin looped blood vessels inside a cup, with tiny dots passing through the walls into the cup and large red discs staying inside the vessels.",
+   "tier": "req"
   },
   {
    "concept": "Step two: the kidney takes back what the body needs",
@@ -175,7 +179,8 @@
     "Of 180 litres filtered in a day, an adult passes only about 1 and a half litres as urine."
    ],
    "perspectives": [],
-   "art": "A long winding tube with a net of blood vessels around it, and arrows carrying small dots from the tube back into the vessels."
+   "art": "A long winding tube with a net of blood vessels around it, and arrows carrying small dots from the tube back into the vessels.",
+   "tier": "req"
   },
   {
    "concept": "Urine: what is in it, and where it goes",
@@ -188,7 +193,8 @@
     "Pink urine after beetroot: in some people, the beetroot's colour passes through the kidneys."
    ],
    "perspectives": [],
-   "art": "A side view of the two kidneys, two ureters and the bladder, with small yellow drops moving down the ureters."
+   "art": "A side view of the two kidneys, two ureters and the bladder, with small yellow drops moving down the ureters.",
+   "tier": "rec"
   },
   {
    "concept": "The kidneys change their work from hour to hour",
@@ -201,7 +207,8 @@
     "At night: the kidneys make less urine than by day."
    ],
    "perspectives": [],
-   "art": "Two tumblers side by side, one nearly full of pale liquid and one with a little dark yellow liquid, each under a small drawing of the same child: one drinking, one playing in the sun."
+   "art": "Two tumblers side by side, one nearly full of pale liquid and one with a little dark yellow liquid, each under a small drawing of the same child: one drinking, one playing in the sun.",
+   "tier": "opt"
   },
   {
    "concept": "The lungs remove carbon dioxide, and other things too",
@@ -214,7 +221,8 @@
     "Garlic breath: a smell that comes from the blood, by way of the lungs."
    ],
    "perspectives": [],
-   "art": "A close view of a tiny air bag in a lung with a blood vessel around it, and small dots labelled CO2 crossing from the blood into the air."
+   "art": "A close view of a tiny air bag in a lung with a blood vessel around it, and small dots labelled CO2 crossing from the blood into the air.",
+   "tier": "opt"
   },
   {
    "concept": "Sweat cools you, and carries a little waste",
@@ -227,7 +235,8 @@
     "People who sweat often in hot places make less salty sweat, because their ducts take back more salt."
    ],
    "perspectives": [],
-   "art": "A cut through skin with a coiled sweat gland, a duct with arrows taking salt back, and drops on the surface turning into wavy lines of vapour."
+   "art": "A cut through skin with a coiled sweat gland, a duct with arrows taking salt back, and drops on the surface turning into wavy lines of vapour.",
+   "tier": "rec"
   },
   {
    "concept": "When kidneys stop working: dialysis and transplants",
@@ -240,7 +249,8 @@
     "Some people are born with one kidney and never notice."
    ],
    "perspectives": [],
-   "art": "A simple drawing of blood flowing through a thin tube lying in a tub of water, with small dots passing out through the tube's wall and large red discs staying inside."
+   "art": "A simple drawing of blood flowing through a thin tube lying in a tub of water, with small dots passing out through the tube's wall and large red discs staying inside.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we have two kidneys when one is enough?",
@@ -261,7 +271,8 @@
      "explanation": "A spare kidney helps an animal survive an injury, an illness or old age. Over a long life, each kidney slowly loses nephrons. On this idea, the second kidney is a reserve."
     }
    ],
-   "art": "Two kidneys side by side, one drawn in full colour and one as a faint outline with a question mark."
+   "art": "Two kidneys side by side, one drawn in full colour and one as a faint outline with a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -401,7 +412,7 @@
    "A new kind of rubbish falls on the floor the next day. Why does Yazhini's method still work?"
   ],
   "art": [
-   "A small tailoring stall in a temple lane, every wall lined with shelves, with a large biscuit tin falling and buttons, beads and tiny bells scattering across the floor.",
+   "A small tailoring stall in a temple lane, every wall lined with shelves, with a large biscuit tin falling and buttons, beads and tiny bells scattering across the floor. A sewing machine on one side.",
    "A girl of nine kneeling beside a mixed heap of buttons, thread, sand and cloth snips, holding a paper cone, while a boy of five blows on the heap.",
    "The girl shaking a wide-holed sieve over a white cloth spread on the floor, with spools and a measuring tape left in the sieve and small things falling through.",
    "Six steel tumblers filled with buttons, hooks, studs, sequins, beads and bells, and the girl carrying a bundled white cloth out of the stall."
@@ -439,11 +450,19 @@
      "items": [
       {
        "f": "A red blood cell.",
-       "b": "STOPPED. A red blood cell is far too big for the holes in the filter. It stays in the blood."
+       "b": "STOPPED. A red blood cell is far too big for the holes in the filter. It stays in the blood.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A white blood cell, which fights germs.",
-       "b": "STOPPED. A white blood cell is even bigger than a red one. It stays in the blood."
+       "b": "STOPPED. A white blood cell is even bigger than a red one. It stays in the blood.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A platelet, a tiny piece of a cell that helps blood to clot.",
@@ -459,7 +478,11 @@
       },
       {
        "f": "Sugar, on an ordinary day.",
-       "b": "BACK. Sugar passes the filter. Then the tube takes all of it back, because cells need sugar for energy."
+       "b": "BACK. Sugar passes the filter. Then the tube takes all of it back, because cells need sugar for energy.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar, just after you have eaten a ripe banana.",
@@ -487,7 +510,11 @@
       },
       {
        "f": "Water, on an ordinary day.",
-       "b": "BACK. On an ordinary day about 99 of every 100 parts of the water return to the blood."
+       "b": "BACK. On an ordinary day about 99 of every 100 parts of the water return to the blood.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Urea, the waste from using protein.",
@@ -507,7 +534,11 @@
       },
       {
        "f": "Potassium. You have just drunk two tender coconuts.",
-       "b": "OUT. Tender coconut water is rich in potassium. The tube sends the extra out."
+       "b": "OUT. Tender coconut water is rich in potassium. The tube sends the extra out.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vitamin C. You have just eaten four amla, far more than you need.",
@@ -668,7 +699,11 @@
       },
       {
        "f": "The extra water from three tumblers of buttermilk.",
-       "b": "KIDNEYS. The kidneys take back less water, and you pass more urine."
+       "b": "KIDNEYS. The kidneys take back less water, and you pass more urine.",
+       "img": {
+        "src": "media/cards/kidneys-and-waste-L4-g2-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The mist on a cold steel tumbler when you breathe on it.",
@@ -977,7 +1012,8 @@
      "think": "If no filter can separate salt from water, how might the kidney get its salt back?",
      "context": "This is the last step of the Three Filters Test. You say what the strainer, the cloth and the tissue held back from the salty tea."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three Filters Test: what can a filter hold back?\": drinking water, tea leaves or tea dust, salt, atta or rice flour, steel tea strainer, clean, paper tissues or paper napkins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1150,7 +1186,8 @@
      "parent": "The reason: water goes from the gut into the blood in a few minutes. The brain senses that the blood is more watery and sends less of the messenger ADH. The tubes in the kidneys then take back less water. The extra water reaches the bladder within about half an hour to an hour. If your child was short of water before the test, less comes out. The body kept what it needed. Vitamin tablets can turn urine bright yellow, and beetroot can turn it pink.",
      "context": "This is the last step of After Two Tumblers. You compare your toilet visits on the ordinary afternoon and on the water afternoon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"After Two Tumblers: how soon do your kidneys answer?\": drinking water, clock, notebook page and a pencil, yellow and orange colour pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1240,7 +1277,8 @@
      "parent": "There is no tube from the stomach to the bladder. All water reaches the kidneys through the blood.",
      "context": "This is the last step of Find Your Kidneys. You draw the kidneys, the ureters and the bladder, and trace the path of water through the body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find Your Kidneys: two thumbs on your back\": sheet of paper and a pencil, yellow colour pencil or crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1337,7 +1375,8 @@
      "parent": "The 180 litres are filtered out of only about 3 litres of the watery part of an adult's blood. So that liquid is cleaned about 60 times a day.",
      "context": "This is the last step of Ninety-Nine Back. You ask why the kidneys filter 180 litres a day and take back about 99 parts in every 100."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ninety-Nine Back: one litre and two teaspoons\": one-litre bottle, teaspoon, steel tumbler, bathroom bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1431,7 +1470,8 @@
      "parent": "In most people the smell is weaker after brushing but still clear, and it lasts for hours. The reason: one smelly chemical from garlic passes from the gut into the blood. The body breaks it down slowly. Until then it leaves through the lungs with each breath, and a little leaves through the skin. In 1999 Fabrizis Suarez and his team in the United States measured this in people's breath.",
      "context": "This is the last step of the Garlic Breath Test. You say why the garlic smell stayed on the breath after the teeth were brushed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Garlic Breath Test: can brushing remove a smell from the blood?\": small clove of raw garlic, spoon of curd rice or a piece of bread, toothbrush and toothpaste, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1532,7 +1572,8 @@
      "parent": "The salty plate has a white crust. The plain plate is almost clean, with perhaps a faint ring from minerals in the water. Sweat's main job is cooling. The salt and the trace of urea in it are a small extra way out.",
      "context": "This is the last step of What Sweat Leaves Behind. You compare the dried plate of salty water with the dried plate of plain water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Sweat Leaves Behind: the salt plate\": salt, drinking water, dark or steel plates, teaspoon and a small bowl, fan or a sunny window sill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1622,7 +1663,8 @@
      "parent": "1,000 milligrams make 1 gram. A 50-gram packet with 800 milligrams of sodium in 100 grams holds 400 milligrams of sodium. That is 1 gram of salt. Extra salt leaves through the kidneys with water, which is one reason salty food makes us thirsty.",
      "context": "This is day 2 of the Salt Hunt. You work out the salt in the amount of each food you really eat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salt Hunt: how much salt is in our packets?\": food packets from your kitchen, notebook page and a pencil, salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1730,7 +1772,8 @@
      "parent": "Praise a clear account of what slowed the filter as much as a fast time. Pressing harder is not the answer in the body either. High blood pressure over many years damages the kidney's filters.",
      "context": "This is the last step of Fast and Fine. You compare your filter set-up with the kidney's million tiny filters."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fast and Fine: a filter that is quick and still clears the water\": one tumbler of water with 1 level teaspoon of atta stirred in, paper tissues or paper napkins, thin cotton cloth, tea strainers, steel bowls and tumblers, rubber bands, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

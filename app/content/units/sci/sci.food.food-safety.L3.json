@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A drop of dal under a zoom circle, with bacteria feeding and splitting, and tiny gas bubbles rising.",
-   "context": "This card explains what is really happening when food goes bad."
+   "context": "This card explains what is really happening when food goes bad.",
+   "tier": "req"
   },
   {
    "concept": "What microbes need to grow: food, water and warmth",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A tiny bacterium drifting on a speck of dust towards a warm bowl of rice, with drops of water and wavy warm lines.",
-   "context": "This card looks at food from the microbes' side: what they need, and how spores help them wait."
+   "context": "This card looks at food from the microbes' side: what they need, and how spores help them wait.",
+   "tier": "req"
   },
   {
    "concept": "From a few to millions: why time matters",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A clock face with a few dots at 1 o'clock, more at 3, and a crowd of dots at 7.",
-   "context": "This card explains why a few microbes in food become a problem only after time."
+   "context": "This card explains why a few microbes in food become a problem only after time.",
+   "tier": "req"
   },
   {
    "concept": "Washing and covering: keeping microbes out",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A girl rinsing coriander under a tap into a steel bowl, and a steel plate covering a vessel of rice beside her.",
-   "context": "This card explains two of the food-safety habits: washing and covering."
+   "context": "This card explains two of the food-safety habits: washing and covering.",
+   "tier": "rec"
   },
   {
    "concept": "Cooking and cooling: killing microbes or slowing them",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A thermometer drawn as a tall column: hot zone at the top with a boiling pot, a red danger band in the middle, and a fridge at the bottom.",
-   "context": "This card explains the other two habits: cooking and keeping food cold."
+   "context": "This card explains the other two habits: cooking and keeping food cold.",
+   "tier": "req"
   },
   {
    "concept": "Keep raw and cooked food apart",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Two chopping boards side by side: one with raw fish, one with cucumber slices, with a cross on an arrow between them.",
-   "context": "This card is about a fifth habit: keeping raw and cooked food apart."
+   "context": "This card is about a fifth habit: keeping raw and cooked food apart.",
+   "tier": "rec"
   },
   {
    "concept": "Old ways of keeping food: drying, salt, sugar, oil and sourness",
@@ -217,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "A sunny balcony with vadams drying on a cloth, a jar of lemon pickle, and a string of dried red chillies.",
-   "context": "This card explains how families kept food for months, long before fridges."
+   "context": "This card explains how families kept food for months, long before fridges.",
+   "tier": "rec"
   },
   {
    "concept": "Spoiling and fermenting: microbes we do not want, and microbes we do",
@@ -231,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Two vessels of batter side by side: one risen and bubbly labelled 'next morning', one with a grey film labelled 'three days later'.",
-   "context": "This card explains how fermenting and spoiling are both the work of microbes."
+   "context": "This card explains how fermenting and spoiling are both the work of microbes.",
+   "tier": "opt"
   },
   {
    "concept": "Parts of food and their jobs",
@@ -245,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A banana-leaf meal with each food labelled by its job: energy, building, protecting.",
-   "context": "This card is about what food is made of, and why microbes like the same food we do."
+   "context": "This card is about what food is made of, and why microbes like the same food we do.",
+   "tier": "rec"
   },
   {
    "concept": "Food poisoning: what happens, and what to do",
@@ -259,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "A glass of ORS on a table beside a sick child resting under a sheet, and a parent stirring a spoon.",
-   "context": "This card explains what food poisoning is and what helps."
+   "context": "This card explains what food poisoning is and what helps.",
+   "tier": "opt"
   },
   {
    "concept": "Is the five-second rule true?",
@@ -273,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "A watermelon cube and a dry biscuit on a tiled floor with a stopwatch beside them.",
-   "context": "This card checks a popular idea about food dropped on the floor."
+   "context": "This card checks a popular idea about food dropped on the floor.",
+   "tier": "rec"
   },
   {
    "concept": "How should we wash fruit and vegetables?",
@@ -295,7 +306,8 @@
     }
    ],
    "art": "A bowl of greens soaking in water with a spoon of salt beside it, next to a tap with running water over tomatoes.",
-   "context": "This card is about a question where people disagree: is plain water enough to wash vegetables?"
+   "context": "This card is about a question where people disagree: is plain water enough to wash vegetables?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -442,12 +454,12 @@
   ],
   "art": [
    "A grandmother stirring dark tamarind rice in a big pan in a Madurai kitchen, a girl watching from the kitchen step.",
-   "Four steel tins on a counter: tamarind rice, idlis in red chilli powder, yellow lemon rice and white curd rice.",
+   "Four steel tins on a kitchen counter: tamarind rice, idlis in red chilli powder, yellow lemon rice and white curd rice. The lids are off and each food is visible. Morning light.",
    "The girl tasting a grain of rice, thinking, with small pictures above her head of a lemon, salt and oil.",
-   "A train coach with a slow ceiling fan and fields outside the window.",
+   "A train coach with a slow ceiling fan and fields outside the window. Rows of berths, steel bags on the floor, a flask on a shelf. Daytime sunlight, no people.",
    "A boy opening a small box of old curd rice, his sister holding his hand to stop him.",
    "The family eating tamarind rice from an open tin, peanuts in it.",
-   "A pineapple seller walking through the coach with an open tray and two flies on the fruit.",
+   "A pineapple seller's open tray of cut pineapple pieces held in a train coach, with two flies sitting on the fruit. Berths and a window with green fields behind. No people shown.",
    "In Delhi, the boy explaining to his aunt, counting on his fingers, while his sister smiles."
   ]
  },
@@ -687,7 +699,11 @@
       },
       {
        "f": "Besan, kept dry in a closed tin.",
-       "b": "KEEP. Dry flour has no water for microbes. It stays good while it stays dry."
+       "b": "KEEP. Dry flour has no water for microbes. It stays good while it stays dry.",
+       "img": {
+        "src": "media/cards/food-safety-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -986,7 +1002,8 @@
      "art": "The three dabbas side by side on a kitchen shelf, a child waving the smell towards her nose from one of them.",
      "caption": "4. Look and smell each morning and evening."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Dabbas of Dal Water: which stays fresh longest?\": half a cup of cooked toor dal or moong dal from the day's cooking, 2 cups of water, 3 small steel dabbas or steel tumblers of the same size, pan and a ladle, kettle or pan of just-boiled water, 2 or 3 coriander leaves, strip of paper or tape and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1129,7 +1146,8 @@
      "art": "A row of four small white bowls of water, from brown to light brown to nearly clear to clear.",
      "caption": "2. Pour some water into a white bowl and look. Repeat until clear."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Washes? The coriander test\": one bunch of coriander or spinach from a vegetable seller, big steel bowl, white bowl, measuring cup or a steel tumbler, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1278,7 +1296,8 @@
      "art": "Four foods face up on a white paper plate, the cucumber slices much yellower than the biscuits.",
      "caption": "3. Compare how much yellow stuck."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Five-Second Test: does dropped food pick up dirt?\": big steel plate or tray, teaspoon of turmeric powder, tea strainer, 2 thin slices of cucumber, 2 plain dry biscuits, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1337,7 +1356,8 @@
      "art": "A sheet of paper with four columns headed washing, covering, cooking and keeping cold, with drawings in each.",
      "caption": "2. Write each thing under a heading."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Watch: how does our family keep food safe?\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1418,7 +1438,8 @@
      "art": "A child shining a torch low across a plate, bright dust specks lighting up on it.",
      "caption": "2. In the morning, shine a torch low across each plate."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dust Catcher: what lands on uncovered food?\": 2 dark, big steel bowl or a second plate, torch or a phone light. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1490,7 +1511,8 @@
      "art": "The three circles filled with small drawings: rice in energy, dal and curd in building, beans in protecting.",
      "caption": "2. Put each food in the circle for its main job."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Parts of Food and Their Jobs: sort your meal\": today's lunch or dinner, sheet of paper with three big circles drawn on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1553,7 +1575,8 @@
      "art": "A biscuit packet with the FSSAI logo and number circled.",
      "caption": "2. Find the storage line and the FSSAI mark."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Packet: dates and marks\": 3 or 4 food packets from the kitchen: milk, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1612,7 +1635,8 @@
      "art": "The notebook page with drawings of vadams on a cloth, a pickle jar and a pot of milk on a stove.",
      "caption": "2. Draw what you heard, and sort it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Old Ways: how families kept food before fridges\": phone or a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1670,7 +1694,8 @@
      "art": "The finished drawing with labels: microbe, food, splitting, gas bubble.",
      "caption": "2. Label it and tell its story."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Dabba from a Microbe's Side\": paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1807,7 +1832,8 @@
      "art": "The jar on a sunny windowsill, the lemon pieces now sitting in golden juice.",
      "caption": "3. Shake it every few days and watch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Salt Lemon Pickle, and watch it keep\": 6 lemons, 5 tablespoons of salt, half a teaspoon of turmeric powder, clean, dry steel bowl, knife and a board, dry steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1880,7 +1906,8 @@
      "art": "The covered vessel standing in a bowl of water with a wet cloth draped over it.",
      "caption": "2. Try your plan with one cup of milk."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Milk Without a Fridge\": steel vessel with a lid, stove, clay pot or a big bowl of water, clean wet cotton cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1949,7 +1976,8 @@
      "art": "A child pouring used wash water from a bucket into a potted plant on a balcony.",
      "caption": "2. Count the tumblers, and use the water again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water-Saving Vegetable Wash\": 2 or 3 steel bowls, colander or a sieve, steel tumbler, day's vegetables, bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

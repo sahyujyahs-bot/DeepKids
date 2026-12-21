@@ -76,7 +76,8 @@
     "At the Rath Yatra in Puri, in Odisha, thousands of people pull huge wooden chariots with ropes."
    ],
    "perspectives": [],
-   "art": "A home drawn as a cut-away doll's house, with small labelled pictures of a hand opening a drawer, a fan blowing a paper and a spoon falling."
+   "art": "A home drawn as a cut-away doll's house, with small labelled pictures of a hand opening a drawer, a fan blowing a paper and a spoon falling.",
+   "tier": "req"
   },
   {
    "concept": "We cannot see a force, but we see and feel what it does",
@@ -89,7 +90,8 @@
     "During the monsoon in Kerala, strong winds bend the coconut trees."
    ],
    "perspectives": [],
-   "art": "Clothes flapping on a washing line on a flat's balcony, with wavy lines showing the wind."
+   "art": "Clothes flapping on a washing line on a flat's balcony, with wavy lines showing the wind.",
+   "tier": "req"
   },
   {
    "concept": "Forces can be big or small",
@@ -102,7 +104,8 @@
     "A breeze pushes a feather. A storm can push over a tree."
    ],
    "perspectives": [],
-   "art": "Two hands side by side: one holding a light cloth bag easily, one bent down by a bag with two big water bottles."
+   "art": "Two hands side by side: one holding a light cloth bag easily, one bent down by a bag with two big water bottles.",
+   "tier": "rec"
   },
   {
    "concept": "How your hand feels a pull",
@@ -124,7 +127,8 @@
      "explanation": "Sensing happens all along the way. The nerve cells in your skin notice the pull themselves, and they send fewer signals when a pull stays the same for a while. Your body as a whole feels the bag, not only your brain."
     }
    ],
-   "art": "A close-up drawing of a fingertip with a hanky bundle pressing on it, and tiny dots in the skin lighting up."
+   "art": "A close-up drawing of a fingertip with a hanky bundle pressing on it, and tiny dots in the skin lighting up.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -248,7 +252,7 @@
   "art": [
    "A busy vegetable market with a man pushing an onion cart, a goat tugging at spinach and plastic sheets flapping.",
    "A girl holding a small cloth bag, peering in at a lemon on top of curry leaves, while her little brother giggles behind their grandmother.",
-   "A seller with a two-pan balance, the jute bag on one side dipping down as a lemon drops in.",
+   "A market stall with a two-pan balance: a brass weight on one pan, and on the other a jute bag dipping down as a yellow lemon drops in. Tomatoes in a basket behind, bright and simple.",
    "At home, a girl laying coins on a steel tiffin box full of rice while her brother holds it with his eyes shut."
   ]
  },
@@ -421,7 +425,8 @@
       "why": "The Earth pulls the packet down by the same amount wherever it is. The pull was there. Your hand missed it because the bag was already pulling hard."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Secret Packet: can your hand feel a small extra pull?\": light cloth shopping bag with handles, two full 1-litre water bottles, hanky with 2 big spoons of rice tied up in it, coin, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -543,7 +548,8 @@
       "why": "A whole hand can give a bigger push than one finger, so the scale shows a bigger number."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push the Scale: how big is your push?\": bathroom weighing scale, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -642,7 +648,8 @@
       "why": "The water pushes the boat. A force always has a giver, even when it is not a person."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Is Pushing? A force hunt at home\": sheet of paper with two columns: 'People and other animals' and 'Other givers', pencil, fridge magnet and a steel paper clip, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -710,7 +717,8 @@
       "why": "Your eyes were shut, so you could not see anything. Your skin felt the push or pull. We know forces by what they do and by how they feel."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Eyes Shut: push or pull on your hand?\": nothing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -796,7 +804,8 @@
       "why": "Your fingers press into the lemon. That press is a push, and every push is a force."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Forces: make panakam and name every push and pull\": jaggery, jug of water, one lemon, pinch of cardamom powder or dry ginger powder, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -873,11 +882,19 @@
      "items": [
       {
        "f": "A mango falls from the tree.",
-       "b": "The Earth"
+       "b": "The Earth",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kite flies up high at Uttarayan.",
-       "b": "The wind"
+       "b": "The wind",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel pin jumps across the table to a magnet.",
@@ -889,7 +906,11 @@
       },
       {
        "f": "A paper boat rushes along a rain gutter.",
-       "b": "Running water"
+       "b": "Running water",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grain of rice moves slowly across the floor.",
@@ -897,7 +918,11 @@
       },
       {
        "f": "A soap bubble floats away from your lips.",
-       "b": "Your breath"
+       "b": "Your breath",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band is stretched back with a paper ball in it. Then it is let go, and the ball flies.",
@@ -917,7 +942,11 @@
       },
       {
        "f": "A clothes clip snaps shut on a towel.",
-       "b": "A spring"
+       "b": "A spring",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g1-2-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1022,7 +1051,11 @@
       },
       {
        "f": "A rubber band pulls your arm back.",
-       "b": "Small force. Pull one arm back a little."
+       "b": "Small force. Pull one arm back a little.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crowd pushes you on a busy train platform.",
@@ -1030,7 +1063,11 @@
       },
       {
        "f": "You hold a heavy bag of rice.",
-       "b": "Big force. Bend one arm down low."
+       "b": "Big force. Bend one arm down low.",
+       "img": {
+        "src": "media/cards/push-and-pull-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Still! No new force.",
@@ -1188,7 +1225,8 @@
       "why": "The Earth pulls the bag down, and the bag's straps pull on your shoulders. You feel the pull, though you cannot see it."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Force Diary: three days, three forces a day\": notebook or 3 sheets of paper, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1276,7 +1314,8 @@
       "why": "The packet adds a pull on the left side, so the left side goes down. A balance compares the two sides."
      }
     }
-   ]
+   ],
+   "art": "A plastic clothes hanger hung from a door handle, with two identical carry bags hanging from its two ends and one small packet in one bag, so the hanger tilts. A pencil and paper mark the two resting ends beside it."
   }
  ],
  "worksheets": [

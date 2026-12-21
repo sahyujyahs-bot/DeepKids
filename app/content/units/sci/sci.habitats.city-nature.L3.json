@@ -34,8 +34,9 @@
    ],
    "perspectives": [],
    "one_view": "That cities hold wild life who feed, drink, shelter and breed there can be seen on any street, and is agreed. Whether a city counts as 'nature' is argued, and that question has a card of its own.",
-   "art": "A street scene with four labels pointing to real things: food at a bin, water at a leaking tap, shelter on a ledge, space in a tree.",
-   "context": "This card says what a habitat is and shows that a city gives food, water, shelter and space."
+   "art": "A street scene with four labels pointing to real things: food at a bin, water at a leaking tap, shelter on a ledge, space in a tree. Crows and pigeons visible. Notebook style.",
+   "context": "This card says what a habitat is and shows that a city gives food, water, shelter and space.",
+   "tier": "req"
   },
   {
    "concept": "Some living beings thrive in a city, some manage, and some leave",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "Three columns headed thrive, manage and leave, with a crow, pigeon and myna in the first, a sparrow, squirrel and gecko in the second, and a hornbill and a forest frog walking away in the third.",
-   "context": "This card sorts city wild life by how well each kind does among people, and gives the reason."
+   "context": "This card sorts city wild life by how well each kind does among people, and gives the reason.",
+   "tier": "req"
   },
   {
    "concept": "Food: what people throw away feeds crows and kites",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A fish market at closing time with crows on the ground among scraps and black kites circling above.",
-   "context": "This card shows how city waste becomes food for crows, kites and other scavengers, and what work they do."
+   "context": "This card shows how city waste becomes food for crows, kites and other scavengers, and what work they do.",
+   "tier": "req"
   },
   {
    "concept": "Shelter: to a pigeon, a building is a cliff",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "The descent of city pigeons from tamed rock doves is well supported by history and by studies of their genes.",
    "art": "A sea cliff with rock doves on its ledges drawn beside a block of flats with pigeons on its ledges, the two shapes matching.",
-   "context": "This card explains why pigeons fit so well into buildings."
+   "context": "This card explains why pigeons fit so well into buildings.",
+   "tier": "req"
   },
   {
    "concept": "House sparrows need holes and insects, and nobody is sure why they became fewer",
@@ -123,7 +127,11 @@
     }
    ],
    "art": "A sparrow pair at a hole under a roof tile, one carrying a caterpillar, with a small diagram linking three needs: a hole, grain and insects.",
-   "context": "This card shows what a sparrow family needs and gives the competing explanations for their fall in numbers."
+   "context": "This card shows what a sparrow family needs and gives the competing explanations for their fall in numbers.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Geckos hunt where our lamps gather insects",
@@ -146,7 +154,8 @@
     }
    ],
    "art": "A wall lamp at night with moths around it, a gecko waiting below on the wall, and a zoom-in circle showing the ridged pads under one toe.",
-   "context": "This card shows how a gecko uses a human lamp as a hunting place, and how gecko feet hold on."
+   "context": "This card shows how a gecko uses a human lamp as a hunting place, and how gecko feet hold on.",
+   "tier": "rec"
   },
   {
    "concept": "Ants under the pavement clear the city's crumbs",
@@ -161,7 +170,8 @@
    "perspectives": [],
    "one_view": "How ants find, signal and carry food has been observed and measured many times, and is agreed.",
    "art": "A cut-away drawing of a pavement showing an ant nest below the slabs and a line of ants carrying rice grains home.",
-   "context": "This card shows how ants live under a city's surface and what their work does for the street."
+   "context": "This card shows how ants live under a city's surface and what their work does for the street.",
+   "tier": "opt"
   },
   {
    "concept": "Bats work the night shift",
@@ -188,7 +198,8 @@
     }
    ],
    "art": "A tall tree at dusk with flying foxes leaving from the branches, and below, a small bat near a street lamp with curved lines showing squeaks going out and echoes returning from a moth.",
-   "context": "This card introduces the two kinds of bats in Indian towns, what each eats, and why we never touch a bat."
+   "context": "This card introduces the two kinds of bats in Indian towns, what each eats, and why we never touch a bat.",
+   "tier": "opt"
   },
   {
    "concept": "A street tree is a home, a food shop and a cooler",
@@ -215,7 +226,8 @@
     }
    ],
    "art": "One large banyan beside a road with labels on a parakeet in a hollow, a squirrel eating a fig, a bee at a flower, ants on the bark, and two thermometers showing a lower reading in the shade than in the sun.",
-   "context": "This card shows how much life one street tree supports, and how trees lower a street's heat."
+   "context": "This card shows how much life one street tree supports, and how trees lower a street's heat.",
+   "tier": "req"
   },
   {
    "concept": "Plants find a foothold in cracks and on empty land",
@@ -238,8 +250,9 @@
      "explanation": "Unplanned patches are where much of a city's wild life lives and feeds. A patch can be kept free of rubbish and still be left wild."
     }
    ],
-   "art": "A peepal seedling growing from a crack in a second-floor wall beside a drainpipe, and below, an empty plot with wild grasses, tridax flowers and butterflies.",
-   "context": "This card explains how plants take hold in a city with no gardener, and questions the word 'weed'."
+   "art": "A peepal seedling growing from a crack in a second-floor wall beside a drainpipe. Below it an empty plot with wild grasses, tridax flowers and butterflies. Bright colours.",
+   "context": "This card explains how plants take hold in a city with no gardener, and questions the word 'weed'.",
+   "tier": "opt"
   },
   {
    "concept": "Lakes, tanks and wetlands are the richest wild places in a city",
@@ -262,7 +275,8 @@
     }
    ],
    "art": "A city lake with a heron in the shallows, a kingfisher on a post, ducks on the water, a dragonfly, and blocks of flats behind.",
-   "context": "This card shows what city lakes and wetlands hold, and how one wetland in Kolkata cleans a city's water."
+   "context": "This card shows what city lakes and wetlands hold, and how one wetland in Kolkata cleans a city's water.",
+   "tier": "req"
   },
   {
    "concept": "Water and shelter are found in small places",
@@ -277,7 +291,8 @@
    "perspectives": [],
    "one_view": "These uses of small water and small shelter have been recorded by bird-watchers and scientists in many Indian cities, and are agreed.",
    "art": "Six small pictures in a grid: a myna at a dripping tap, a wasp at a puddle, a crow bathing at a tank, a parakeet in a tree hollow, a myna behind a signboard and a toad under tiles.",
-   "context": "This card shows where city animals find water and shelter when there is no pond or forest."
+   "context": "This card shows where city animals find water and shelter when there is no pond or forest.",
+   "tier": "opt"
   },
   {
    "concept": "How a city helps: heat, food all year and fewer hunters",
@@ -291,8 +306,9 @@
    ],
    "perspectives": [],
    "one_view": "That cities are hotter and have steadier food than their surroundings has been measured in many countries, and is agreed.",
-   "art": "A side view from village to city centre and out again, with a line above showing air heat rising over the city like a hill.",
-   "context": "This card lists what a city gives to the animals who can use it, starting with the city's extra heat."
+   "art": "A side view from village to city centre and out again. A line above shows air heat rising higher over the city like a hill. Low buildings at the village ends, tall towers in the middle.",
+   "context": "This card lists what a city gives to the animals who can use it, starting with the city's extra heat.",
+   "tier": "req"
   },
   {
    "concept": "How a city harms: traffic, glass, lamps, kite string and lost lakes",
@@ -315,7 +331,8 @@
     }
    ],
    "art": "A night street with moths circling a lamp, a bird about to strike a glass tower reflecting clouds, and a kite string across the sky, each marked with a small warning triangle.",
-   "context": "This card lists the main dangers a city holds for wild animals, and what reduces each."
+   "context": "This card lists the main dangers a city holds for wild animals, and what reduces each.",
+   "tier": "req"
   },
   {
    "concept": "Large wild animals live at the city's edge",
@@ -338,7 +355,8 @@
     }
    ],
    "art": "A night scene at a forest edge with flats behind, a leopard walking along a wall in the shadows, and people asleep inside lit homes.",
-   "context": "This card shows that large wild animals also share Indian cities, and how people keep safe beside them."
+   "context": "This card shows that large wild animals also share Indian cities, and how people keep safe beside them.",
+   "tier": "opt"
   },
   {
    "concept": "Do cities change the animals and plants who live in them?",
@@ -365,7 +383,8 @@
     }
    ],
    "art": "A crow standing at a zebra crossing beside a cracked walnut while cars wait at a red signal, and a small inset of a pavement plant dropping heavy seeds straight down.",
-   "context": "This card asks whether city life is changing living beings, and gives the evidence for learning and for inherited change."
+   "context": "This card asks whether city life is changing living beings, and gives the evidence for learning and for inherited change.",
+   "tier": "opt"
   },
   {
    "concept": "We never touch or feed a wild animal",
@@ -380,7 +399,8 @@
    "perspectives": [],
    "one_view": "Wildlife scientists, vets and doctors agree on this rule for children. Whether adults should put out food for birds and street animals is argued, and that is the next card.",
    "art": "A child with binoculars and a notebook sitting several steps from a myna at a puddle, with a dotted line on the ground marking the distance.",
-   "context": "This card gives the rule for meeting wild animals and the four reasons for it."
+   "context": "This card gives the rule for meeting wild animals and the four reasons for it.",
+   "tier": "rec"
   },
   {
    "concept": "If an animal is hurt or a person is bitten, a grown-up takes charge",
@@ -395,7 +415,11 @@
    "perspectives": [],
    "one_view": "Wildlife rescuers, vets and doctors agree on these steps for children.",
    "art": "A child standing well back and pointing a grown-up towards a small bird on the ground, with a dotted line marking the distance.",
-   "context": "This card says what to do when a wild animal is hurt or lost, and when a person is bitten or scratched."
+   "context": "This card says what to do when a wild animal is hurt or lost, and when a person is bitten or scratched.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Is feeding birds and street animals a kindness? People disagree",
@@ -422,7 +446,8 @@
     }
    ],
    "art": "A city square with a large flock of pigeons around scattered grain, a woman scattering it with care, and in the background a doctor and a bird-counter each looking on thoughtfully.",
-   "context": "This card gives three honest views on feeding birds and street animals, and keeps the safe rule for children."
+   "context": "This card gives three honest views on feeding birds and street animals, and keeps the safe rule for children.",
+   "tier": "opt"
   },
   {
    "concept": "What helps: water, native plants, balcony and rooftop gardens, and parks",
@@ -446,7 +471,8 @@
     }
    ],
    "art": "A balcony with pots of curry leaf, lemon and tulsi, a shallow water dish with a stone and a bee on the stone, and a common Mormon butterfly laying an egg on a curry leaf.",
-   "context": "This card gives safe, practical ways to make a home or a neighbourhood better for wild life."
+   "context": "This card gives safe, practical ways to make a home or a neighbourhood better for wild life.",
+   "tier": "rec"
   },
   {
    "concept": "Children's records are real science",
@@ -461,7 +487,11 @@
    "perspectives": [],
    "one_view": "That shared records from many watchers give scientists knowledge they could not gather alone is shown by the published results of these projects.",
    "art": "A child's notebook page with columns for what, how many, where and when, a few entries filled in, and a small pencil drawing of a myna.",
-   "context": "This card shows how a child's careful notes add to what scientists know about city nature."
+   "context": "This card shows how a child's careful notes add to what scientists know about city nature.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Is a city part of nature? There is no agreed answer",
@@ -487,8 +517,9 @@
      "explanation": "The split between people and nature is a town-dweller's idea. People have lived in India's forests for thousands of years as one part of them, shaping them and shaped by them."
     }
    ],
-   "art": "A termite mound, a weaver ant nest and a city skyline drawn in a row at the same height, with a question mark above the city.",
-   "context": "This card asks what we mean by 'nature', and says honestly that science has no single answer."
+   "art": "A termite mound, a weaver ant nest and a city skyline drawn in a row at the same height, with a large question mark above the city. Notebook style.",
+   "context": "This card asks what we mean by 'nature', and says honestly that science has no single answer.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -785,13 +816,13 @@
    "term": "Habitat",
    "meaning": "A place where a living being finds food, water, shelter and enough space to raise young.",
    "example": "A leaking tap, a bin, a ledge and a tree make a street a habitat for a crow.",
-   "art": "A street with four labels: food at a bin, water at a tap, shelter on a ledge, space in a tree."
+   "art": "A street scene with four short labels: food at a bin, water at a tap, shelter on a ledge, space in a tree. A crow stands near the bin. Notebook style, bright colours."
   },
   {
    "term": "Shelter",
    "meaning": "A place that protects a living being from weather and from danger, and where they can rest or nest.",
    "example": "A pigeon uses a ledge under a flyover as shelter from rain and sun.",
-   "art": "A pigeon on a ledge under a flyover in the rain."
+   "art": "A pigeon standing on a concrete ledge under a flyover while rain falls outside the shelter. The ledge is dry. Grey road and traffic blur behind. Label: shelter."
   },
   {
    "term": "Wild",
@@ -821,7 +852,7 @@
    "term": "Urban avoider",
    "meaning": "A kind of living being who cannot live in a city, because they need quiet, clean water or one special food.",
    "example": "A hornbill is an urban avoider and needs tall old trees with big hollows.",
-   "art": "A hornbill in a forest with a city skyline far behind."
+   "art": "A large hornbill perched in a tall old forest tree with a hollow in the trunk. Far behind the trees, a small city skyline stands on the horizon. Label: hornbill."
   },
   {
    "term": "Scavenger",
@@ -911,25 +942,25 @@
    "term": "Wasteland",
    "meaning": "Land that nobody is using, such as an empty plot. Many plants and animals use it well.",
    "example": "An empty plot grows grasses and wild flowers within one monsoon.",
-   "art": "An empty plot with grasses, flowers and butterflies."
+   "art": "An empty plot with tall grasses, wild flowers and a few butterflies. A broken wall edges one side and a city building rises behind. Bright day. Label: wasteland."
   },
   {
    "term": "Wetland",
    "meaning": "Land that is covered by shallow water for all or part of the year.",
    "example": "The East Kolkata Wetlands clean the city's waste water in shallow ponds.",
-   "art": "A shallow wetland with herons and a city behind."
+   "art": "A shallow wetland with herons wading in the water among reeds. A city skyline shows in the distance behind. Calm water reflects the sky. Label: wetland."
   },
   {
    "term": "Tank",
    "meaning": "A lake that people built to store rain.",
    "example": "Many lakes of Bengaluru are tanks built over hundreds of years.",
-   "art": "A tank with stone steps and a chain of tanks beyond it."
+   "art": "A tank with stone steps down to the water, with a second tank beyond it joined by a channel. A line of coconut trees stands at the bank. Label: tank."
   },
   {
    "term": "Larva",
    "meaning": "The young of an insect, such as a caterpillar or a dragonfly's young in water. It looks very different from the adult.",
    "example": "A dragonfly larva in a lake eats mosquito larvae.",
-   "art": "A larva in water beside a grown dragonfly above."
+   "art": "Left, a dragonfly larva swimming underwater in a pond, brown with a stout body. Above it, a grown dragonfly with blue wings above the water. A small arrow runs between them. Label: larva."
   },
   {
    "term": "Hectare",
@@ -941,7 +972,7 @@
    "term": "Migrate",
    "meaning": "To travel a long way each year to find food or a place to breed, and then to return.",
    "example": "Ducks migrate from Central Asia to Indian lakes in winter.",
-   "art": "A line of ducks flying over mountains to a lake."
+   "art": "A line of ducks flying over snow mountains towards a lake. The ducks fly in a V shape, a dotted path behind them. Lake below with reeds. Label: migrate."
   },
   {
    "term": "Heat",
@@ -965,7 +996,7 @@
    "term": "Forest department",
    "meaning": "A government office that cares for forests and wild animals, and that people call when a large wild animal is seen.",
    "example": "A grown-up calls the forest department if a wild animal is in trouble.",
-   "art": "A forest officer with a notebook near a tree."
+   "art": "PERSON: A forest officer in uniform stands near a large tree holding a notebook, looking up at its branches. Simple scene, plain trunk, green ground, a jeep parked far behind."
   },
   {
    "term": "Evolution",
@@ -983,13 +1014,13 @@
    "term": "Caterpillar",
    "meaning": "The young of a butterfly or a moth. It eats leaves and grows before it becomes an adult.",
    "example": "A common Mormon caterpillar eats curry leaves.",
-   "art": "A green caterpillar on a curry leaf."
+   "art": "A green caterpillar with a pale band eating a curry leaf. The leaf has a bite taken from its edge. Close-up on a plant stem. Bright light. Label: caterpillar."
   },
   {
    "term": "Stepping stone",
    "meaning": "A small place that helps a living being cross a bigger place, such as a pot on a balcony between two parks.",
    "example": "A balcony with potted plants is a stepping stone for insects crossing a city.",
-   "art": "Two parks with balconies between them joined by dotted lines."
+   "art": "Two parks seen from above with several balconies between them. Each balcony has potted plants, joined to the next by dotted lines to show a path. Label: stepping stone."
   },
   {
    "term": "Citizen science",
@@ -1013,7 +1044,7 @@
    "term": "Nature",
    "meaning": "A word with no single scientific meaning. Some people use it for everything that people did not make, and some for everything that living beings do.",
    "example": "Some people say a city is not nature, and others say it is a very large nest.",
-   "art": "A termite mound, a weaver ant nest and a city skyline in a row."
+   "art": "A termite mound, a weaver ant nest hanging in a tree and a city skyline in a row, all at the same height. Notebook style, plain background. Label: nature?"
   },
   {
    "term": "Purpose",
@@ -1208,7 +1239,8 @@
      ],
      "think": "Can a thing be 'for' one purpose only, or does each being who meets it find a different one?"
     }
-   ]
+   ],
+   "art": "A window, a notebook or paper, a clock or phone timer and binoculars. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "e2",
@@ -1328,7 +1360,8 @@
      "adult": false,
      "think": "What would a street feel like with a tree at every house?"
     }
-   ]
+   ],
+   "art": "A digital or alcohol thermometer, a balcony railing, chalk or paper and a clock or phone timer. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   }
  ],
  "activities": [
@@ -1407,7 +1440,8 @@
      "adult": false,
      "think": "Does a city that thrives for crows give a good home to every animal?"
     }
-   ]
+   ],
+   "art": "Thirteen small pieces of paper, a pencil and crayons, and three sheets of paper each headed Thrive, Manage or Leave. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "a2",
@@ -1505,7 +1539,8 @@
      ],
      "think": "How can thousands of ants do so much work with no leader?"
     }
-   ]
+   ],
+   "art": "A few crumbs of biscuit or a pinch of sugar on a saucer, a damp cloth or a damp cotton bud, paper and a magnifying glass. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "a3",
@@ -1594,7 +1629,8 @@
      ],
      "think": "If every being has their own map, is there one true map?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A crow's map: draw your street three ways\": 3 sheets of paper, crayons or pencils, your tally sheet from the Second Use Count. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1686,7 +1722,8 @@
      "adult": false,
      "think": "How can you get closer to a bird than any food could?"
     }
-   ]
+   ],
+   "art": "Five small cards or pieces of paper, a pencil and a cardboard phone. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "a5",
@@ -1758,7 +1795,8 @@
      "adult": false,
      "think": "Is a balcony with no visitors still a gift to wild life?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A butterfly balcony: draw a plan that helps wild life\": sheet of paper and crayons, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1930,7 +1968,8 @@
      ],
      "think": "Does a dish with no visitors still help city nature?"
     }
-   ]
+   ],
+   "art": "A shallow dish, a flat stone or a few pebbles, a notebook ruled in four columns with 'what' as the first heading, a pencil and a clock. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   }
  ],
  "challenges": [
@@ -2047,7 +2086,8 @@
     "Use a softer orange or yellow light, which often troubles night animals less than bright white light.",
     "Make a slit in the shade, so that only a stripe of light falls on the path. Then a narrow beam lights just the people on it."
    ],
-   "your_turn": "Design your own lamp shade from things at home. How much lower did the light on the wall go, and could you still see the path? What would a city need to decide to make all its lamps like this?"
+   "your_turn": "Design your own lamp shade from things at home. How much lower did the light on the wall go, and could you still see the path? What would a city need to decide to make all its lamps like this?",
+   "art": "A battery torch, a card or an old cereal box, orange or yellow cellophane, a ruler and a pencil, and a safe pair of scissors. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   }
  ],
  "games": [
@@ -2216,7 +2256,8 @@
    ],
    "a": 2,
    "why": "A sparrow nests in a hole, such as one under a roof tile or in a nest box. A bin gives food, and a smooth wall gives no hole.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -2336,7 +2377,8 @@
    ],
    "a": 0,
    "why": "A bat on the ground may be ill or hurt, and she may carry germs, as any wild animal can. A grown-up can call a wildlife rescue group.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2360,7 +2402,8 @@
    ],
    "a": 2,
    "why": "'No sparrows in 15 minutes' tells scientists where sparrows are not, and is as useful as a count of six.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 21
   },
   {
    "t": "mcq",

@@ -1,0 +1,30 @@
+{
+ "unit": "sci.states.properties-of-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Boiling point falls 1 degree for each 300 metres up. At sea level it is 100. What is it at 1,500 metres?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.why",
+   "value": "1,500 metres is five lots of 300 metres, so water boils about 5 degrees lower. 100 minus 5 is 95 degrees."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "Leh: 3,500 metres holds about 11.7 lots of 300 metres, so 100 minus 11.7 is about 88. Bengaluru: 900 metres is 3 lots of 300 metres, so 100 minus 3 is 97. 97 minus 88 is 9."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The clinging of molecules also gives water a skin. A molecule deep in water is pulled equally from all sides by its neighbours. A molecule at the top has neighbours beside it and below it, and only air above. So it is pulled sideways and inwards. The whole top layer is drawn tight. That is why the surface can hold up a dry steel needle laid flat, though steel is nearly eight times denser than water. It is also why a small drop is round. A ball has the smallest surface for a given amount of liquid, and the inward pull shrinks the surface as far as it can go. Water's surface tension is two to three times that of cooking oil or spirit."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.claim",
+   "value": "Water that starts hot can freeze before water that starts cold."
+  }
+ ]
+}

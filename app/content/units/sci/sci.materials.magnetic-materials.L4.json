@@ -144,7 +144,8 @@
     "Water, copper, gold, wood and your hand are diamagnetic, and are pushed away a tiny bit."
    ],
    "perspectives": [],
-   "art": "Three columns labelled strong pull, very weak pull and very weak push, with an iron nail, an aluminium block and a drop of water below them."
+   "art": "Three columns labelled strong pull, very weak pull and very weak push, with an iron nail, an aluminium block and a drop of water below them.",
+   "tier": "req"
   },
   {
    "concept": "A still magnet ignores aluminium. A moving magnet does not.",
@@ -157,7 +158,8 @@
     "A magnet pulled quickly across an aluminium plate feels a drag."
    ],
    "perspectives": [],
-   "art": "A magnet moving past an aluminium can on a table with a small arrow showing the can following."
+   "art": "A magnet moving past an aluminium can on a table with a small arrow showing the can following.",
+   "tier": "req"
   },
   {
    "concept": "Eddy currents: swirls of electricity in metal",
@@ -170,7 +172,8 @@
     "A bicycle dynamo lights a lamp because a moving magnet makes electricity in a coil."
    ],
    "perspectives": [],
-   "art": "A flat metal plate with a magnet moving above it and curved arrows swirling inside the plate."
+   "art": "A flat metal plate with a magnet moving above it and curved arrows swirling inside the plate.",
+   "tier": "req"
   },
   {
    "concept": "The swirls push back: why the can follows",
@@ -183,7 +186,8 @@
     "A magnet falls slowly in a thick copper pipe, because the pipe pushes up on it."
    ],
    "perspectives": [],
-   "art": "A magnet falling through a copper pipe with swirl arrows in the pipe and an upward arrow on the magnet."
+   "art": "A magnet falling through a copper pipe with swirl arrows in the pipe and an upward arrow on the magnet.",
+   "tier": "req"
   },
   {
    "concept": "Why good conductors show it most",
@@ -196,7 +200,8 @@
     "A copper pipe slows a falling magnet more than a stainless steel pipe does."
    ],
    "perspectives": [],
-   "art": "Two metal plates, one solid with big swirls and one with slits and tiny swirls."
+   "art": "Two metal plates, one solid with big swirls and one with slits and tiny swirls.",
+   "tier": "rec"
   },
   {
    "concept": "How a recycling centre sorts metal",
@@ -209,7 +214,8 @@
     "A waste picker taps a vessel and listens to the ring to tell brass from steel."
    ],
    "perspectives": [],
-   "art": "A conveyor belt with a big magnet above lifting steel cans, and a spinning drum at the end throwing aluminium cans into a separate bin."
+   "art": "A conveyor belt with a big magnet above lifting steel cans, and a spinning drum at the end throwing aluminium cans into a separate bin.",
+   "tier": "rec"
   },
   {
    "concept": "Why an induction stove needs a magnetic pan",
@@ -222,7 +228,8 @@
     "Cast iron and many stainless steel pans work well on induction."
    ],
    "perspectives": [],
-   "art": "A glass induction cooker top with a coil drawn under it, a steel pan above and curved field lines passing into the pan."
+   "art": "A glass induction cooker top with a coil drawn under it, a steel pan above and curved field lines passing into the pan.",
+   "tier": "rec"
   },
   {
    "concept": "Same steel, different answers: bending can change magnetism",
@@ -235,7 +242,8 @@
     "A pan sold for induction cooking is made so that a magnet sticks firmly to its base."
    ],
    "perspectives": [],
-   "art": "A steel tumbler with small dots at the rim and base showing where a magnet sticks, and none on the smooth wall."
+   "art": "A steel tumbler with small dots at the rim and base showing where a magnet sticks, and none on the smooth wall.",
+   "tier": "rec"
   },
   {
    "concept": "Metal detectors find metal that is not magnetic",
@@ -248,7 +256,8 @@
     "A magnet alone cannot find a coin made of copper."
    ],
    "perspectives": [],
-   "art": "A hand holding a metal detector over a coin buried in sand, with field lines and swirl arrows in the coin."
+   "art": "A hand holding a metal detector over a coin buried in sand, with field lines and swirl arrows in the coin.",
+   "tier": "rec"
   },
   {
    "concept": "What the magnet sees in rust",
@@ -261,7 +270,8 @@
     "Black magnetite sand sticks strongly to a magnet."
    ],
    "perspectives": [],
-   "art": "A rusty nail with a cut-away showing a grey iron core under brown flaky rust."
+   "art": "A rusty nail with a cut-away showing a grey iron core under brown flaky rust.",
+   "tier": "rec"
   },
   {
    "concept": "Magnets on Mars: iron in red dust",
@@ -274,7 +284,8 @@
     "Red brick is red because of iron in the clay."
    ],
    "perspectives": [],
-   "art": "A rover on a red plain with a small magnet on its arm covered with dark dust."
+   "art": "A rover on a red plain with a small magnet on its arm covered with dark dust.",
+   "tier": "opt"
   },
   {
    "concept": "Is 'magnetic' something a material has, or something we find by testing?",
@@ -300,7 +311,8 @@
      "explanation": "He said that a road is made by walking on it, and things are so because we call them so. Labels are made by people. They are useful, but they are not the whole of the thing."
     }
    ],
-   "art": "An aluminium can answering a still magnet with a blank bubble and a moving magnet with a rolling arrow."
+   "art": "An aluminium can answering a still magnet with a blank bubble and a moving magnet with a rolling arrow.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -506,11 +518,19 @@
      "items": [
       {
        "f": "A steel nail.",
-       "b": "STICK. Steel is mostly iron, so a still magnet clings to it."
+       "b": "STICK. Steel is mostly iron, so a still magnet clings to it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cast iron dosa tawa.",
-       "b": "STICK. Cast iron is iron with some carbon, so a magnet clings to it."
+       "b": "STICK. Cast iron is iron with some carbon, so a magnet clings to it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The base of a pan made for an induction stove.",
@@ -518,87 +538,171 @@
       },
       {
        "f": "A steel almirah door.",
-       "b": "STICK. The door is steel, so a magnet holds on to it."
+       "b": "STICK. The door is steel, so a magnet holds on to it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rusty iron bolt.",
-       "b": "STICK. The core of the bolt is still iron, even under the rust."
+       "b": "STICK. The core of the bolt is still iron, even under the rust.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel safety pin.",
-       "b": "STICK. Steel is attracted by a magnet."
+       "b": "STICK. Steel is attracted by a magnet.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bicycle chain.",
-       "b": "STICK. The chain is made of steel."
+       "b": "STICK. The chain is made of steel.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tin from a kitchen shelf.",
-       "b": "STICK. A steel tin is steel with a thin coat of tin on it, and the steel is what the magnet feels."
+       "b": "STICK. A steel tin is steel with a thin coat of tin on it, and the steel is what the magnet feels.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The body of an aluminium pressure cooker.",
-       "b": "SLOW. A still magnet ignores aluminium, but a fast-moving magnet makes swirls of electricity in it and feels a drag."
+       "b": "SLOW. A still magnet ignores aluminium, but a fast-moving magnet makes swirls of electricity in it and feels a drag.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An empty aluminium cold-drink can.",
-       "b": "SLOW. The can ignores a still magnet, but rolls after a fast-moving one."
+       "b": "SLOW. The can ignores a still magnet, but rolls after a fast-moving one.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick copper water pot.",
-       "b": "SLOW. Copper carries electricity very well, so a moving magnet is dragged strongly."
+       "b": "SLOW. Copper carries electricity very well, so a moving magnet is dragged strongly.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper pipe.",
-       "b": "SLOW. A magnet dropped down a thick copper pipe falls slowly."
+       "b": "SLOW. A magnet dropped down a thick copper pipe falls slowly.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick brass temple bell.",
-       "b": "SLOW. Brass is mostly copper, so it also drags a moving magnet, though less than copper does."
+       "b": "SLOW. Brass is mostly copper, so it also drags a moving magnet, though less than copper does.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick aluminium tiffin box.",
-       "b": "SLOW. Aluminium carries electricity well, so a moving magnet is slowed above it."
+       "b": "SLOW. Aluminium carries electricity well, so a moving magnet is slowed above it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick aluminium takeaway tray.",
-       "b": "SLOW. A moving magnet is slowed above it, though a still one does nothing."
+       "b": "SLOW. A moving magnet is slowed above it, though a still one does nothing.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brass lamp stand with thick walls.",
-       "b": "SLOW. Brass carries electricity well enough to drag a fast magnet."
+       "b": "SLOW. Brass carries electricity well enough to drag a fast magnet.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden spoon.",
-       "b": "SKIP. Wood does not carry electricity and has no lined-up tiny magnets, so neither a still nor a moving magnet does anything."
+       "b": "SKIP. Wood does not carry electricity and has no lined-up tiny magnets, so neither a still nor a moving magnet does anything.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic water bottle.",
-       "b": "SKIP. Plastic is an insulator, so there are no swirls, and it is not a magnetic material."
+       "b": "SKIP. Plastic is an insulator, so there are no swirls, and it is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass tumbler.",
-       "b": "SKIP. Glass does not carry electricity and is not a magnetic material."
+       "b": "SKIP. Glass does not carry electricity and is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot.",
-       "b": "SKIP. Clay is not a conductor and not a magnetic material."
+       "b": "SKIP. Clay is not a conductor and not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band.",
-       "b": "SKIP. Rubber is an insulator, so a moving magnet does not push it."
+       "b": "SKIP. Rubber is an insulator, so a moving magnet does not push it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper cup.",
-       "b": "SKIP. Paper is an insulator, and it is not a magnetic material."
+       "b": "SKIP. Paper is an insulator, and it is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton shirt.",
-       "b": "SKIP. Cotton does not carry electricity and is not a magnetic material."
+       "b": "SKIP. Cotton does not carry electricity and is not a magnetic material.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cup of tea.",
-       "b": "SKIP. Tea is mostly water. A fast magnet moves it so little that you cannot see it."
+       "b": "SKIP. Tea is mostly water. A fast magnet moves it so little that you cannot see it.",
+       "img": {
+        "src": "media/cards/magnetic-materials-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1033,7 +1137,8 @@
      "parent": "A good answer sounds like this. What I think: steel is a family, and a magnet does not stick to every kind or every spot. What I saw: the spoon stuck at its neck and not at its bowl, and the pan base scored 3. Why: steels are different mixtures, and bending changes the steel inside.",
      "context": "In this last step you say what you think, what you saw and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steel Detectives: where does a magnet stick on kitchen steel?\": ceramic or bar magnet, 2 steel tumblers from different sets, steel spoon, pan, fridge door or an almirah door, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1196,7 +1301,8 @@
      "parent": "A good answer sounds like this. What I think: a moving magnet pushes an aluminium can, though a still magnet does not. What I saw: the can rolled after a fast swish, the bottle did not, and the tin stuck to a still magnet. Why: a moving magnet makes swirling currents in the can, and the currents push back.",
      "context": "In this last step you say what you think, what you saw and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Can That Follows: does a moving magnet push aluminium?\": strong magnet, empty, empty plastic bottle with its cap on, empty steel food tin with a smooth taped edge, smooth, thin cloth or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1353,7 +1459,8 @@
      "parent": "A good answer sounds like this. What I think: metals that carry electricity well stop a swinging magnet. What I saw: the aluminium plate stopped it in a few swings, and the wood and plastic did not. Why: the moving magnet made swirling currents in the aluminium, and those pushed back.",
      "context": "In this last step you say what you think, what you saw and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pendulum That Stops: swing a magnet over four plates\": strong magnet, 40 centimetres of thread, pencil, wooden chopping board and a plastic tray, aluminium plate or the thickest aluminium vessel you have, stainless steel plate or thali that a magnet does not stick to. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1471,7 +1578,8 @@
      "think": "A magnet that sticks says the base is magnetic steel. A magnet that does not stick does not say what the vessel is made of. Why not?",
      "context": "In this last step you think about what the magnet test can and cannot tell you."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Will It Work on an Induction Stove? Test with a magnet\": magnet that is firm enough, 6 or more pans and vessels from the kitchen: a steel pan, sheet of paper with three boxes drawn on it: sticks firmly, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1583,7 +1691,8 @@
      "think": "A sorter and a recycling centre both sort metal. What can the sorter do that the machine cannot?",
      "context": "In this last step you draw the new way you learned."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask a Kabadiwala or Waste Picker: how do you tell metals apart?\": grown-up, notebook and a pencil, magnet in a plastic bag, small bag of four test things: a steel spoon, soap and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1687,7 +1796,8 @@
      "think": "A fridge magnet cannot show the tiny pulls and pushes. A huge magnet can. Are the tiny pulls and pushes there even when nobody measures them?",
      "context": "In this last step you talk about which cards surprised you."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Columns: sort the world by how it answers a magnet\": 20 small cards, big sheet of paper with three columns drawn on it, pencil and a ruler, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1792,7 +1902,8 @@
      "think": "In India, waste pickers often do the sorting by hand. Where on this line would their skill help most?",
      "context": "In this last step you think about the people who work in sorting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan a Sorting Line on Paper\": big sheet of paper and a pencil, 8 small cards, 4 cards, ruler and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1901,7 +2012,8 @@
      "think": "A magnet finds iron that is still iron. Can it find iron that has turned to rust?",
      "context": "In this last step you draw the inside of a rusty nail and think about what the magnet feels."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does Rust Stick? An old nail and its flakes\": old rusty nail, magnet wrapped in a thin plastic bag, sheet of white paper and a spoon, soap and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2029,7 +2141,8 @@
      "think": "Who in your family would find this poster most useful, and why?",
      "context": "In this last step you stick up the poster and teach someone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Kitchen's Metal Map: a poster of what sticks\": magnet that holds firmly on a fridge door, notebook and a pencil, big sheet of paper and markers, few small sticky notes or pieces of tape, grown-up who agrees which things may be tested. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2137,7 +2250,8 @@
      "think": "A magnet is very good at saying yes to iron. It is bad at telling brass from copper. Which test is best for that job?",
      "context": "In this last step you check your flowchart against the answers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Six Mystery Pieces: name them with the fewest tests\": six metal pieces chosen by a helper:, magnet, hard floor or tile, big sheet of paper and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2239,7 +2353,8 @@
      "think": "A good tool says what it cannot do, as well as what it can. Why does that make it more useful?",
      "context": "In this last step you add a line about what the tester cannot tell."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pocket Induction Tester: a card that checks a pan in ten seconds\": flat magnet that holds firmly on a fridge door, stiff card or piece of cardboard, string, 8 or more pans and vessels from your kitchen or neighbours, markers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

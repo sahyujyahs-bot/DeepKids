@@ -94,7 +94,8 @@
     "The mould that grows fuzzy spots on an old chapati is made of microbes."
    ],
    "perspectives": [],
-   "art": "A mustard seed on a fingertip, with a line of tiny bacteria drawn across the seed from one side to the other."
+   "art": "A mustard seed on a fingertip, with a line of tiny bacteria drawn across the seed from one side to the other.",
+   "tier": "req"
   },
   {
    "concept": "Microbes live everywhere",
@@ -108,7 +109,8 @@
     "Even a slice that nobody touched can grow a spot, from microbes that floated in on the air."
    ],
    "perspectives": [],
-   "art": "A cut-away picture of a flat: a child's hand, a flower pot, a katori of curd and the air near a window, each with a zoom circle full of tiny microbes."
+   "art": "A cut-away picture of a flat: a child's hand, a flower pot, a katori of curd and the air near a window, each with a zoom circle full of tiny microbes.",
+   "tier": "req"
   },
   {
    "concept": "How a spot grows",
@@ -122,7 +124,8 @@
     "Spots grow faster in a warm kitchen than in a cold room."
    ],
    "perspectives": [],
-   "art": "Four panels: one tiny cell on a potato slice, then two, then four, then a round spot you can see, with a clock in each panel."
+   "art": "Four panels: one tiny cell on a potato slice, then two, then four, then a round spot you can see, with a clock in each panel.",
+   "tier": "rec"
   },
   {
    "concept": "How curd is made",
@@ -136,7 +139,8 @@
     "Moru, or buttermilk, is curd mixed with water."
    ],
    "perspectives": [],
-   "art": "A steel vessel of warm milk with a spoon of curd going in, a clock, and the same vessel next morning full of thick white curd."
+   "art": "A steel vessel of warm milk with a spoon of curd going in, a clock, and the same vessel next morning full of thick white curd.",
+   "tier": "rec"
   },
   {
    "concept": "Do microbes sense and decide?",
@@ -158,7 +162,8 @@
      "explanation": "Microbes react to chemicals the way the thermostat in an iron box reacts to heat. The thermostat switches the heat off by itself, without any thinking. These are automatic responses, and calling them thinking says too much."
     }
    ],
-   "art": "A single bacterium with a tail, swimming towards a sugar crystal, with small arrows showing the sugar spreading in the water."
+   "art": "A single bacterium with a tail, swimming towards a sugar crystal, with small arrows showing the sugar spreading in the water.",
+   "tier": "opt"
   },
   {
    "concept": "Most microbes are harmless or helpful",
@@ -172,7 +177,8 @@
     "The microbes that cause a cold or a tummy upset are germs."
    ],
    "perspectives": [],
-   "art": "A big crowd of smiling microbes doing jobs, one making curd, one breaking a dead leaf, one in a tummy, and just two grumpy germs at the edge."
+   "art": "A big crowd of smiling microbes doing jobs, one making curd, one breaking a dead leaf, one in a tummy, and just two grumpy germs at the edge.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -288,9 +294,9 @@
    "The third slice grew one spot, though nobody touched it. Where could that spot have come from?"
   ],
   "art": [
-   "Ammamma stirring a spoon of curd into a clay pot of warm milk in a Kerala kitchen at night, Nila and Kannan watching.",
-   "Nila lifting the lid of the clay pot in the morning to find thick white curd.",
-   "Three small boxes with potato slices: one spotty with soil, one with fingertip spots, one almost clean, and Nila pointing at them for Kannan."
+   "PERSON: A grandmother stirring a spoon of curd into a clay pot of warm milk in a Kerala kitchen at night, a small lamp on the shelf and two children watching from the doorway. Simple scene, no detailed faces.",
+   "PERSON: A child lifting the lid of a clay pot on a kitchen shelf in the morning light to find thick white curd, sunlight through the window and the pot tilted a little. Simple scene, no detailed face.",
+   "PERSON: Three small clear boxes in a row on a kitchen counter with a potato slice in each: the first spotty with soil, the second with fingertip marks and the third almost clean. A child points at them. Simple scene."
   ]
  },
  "experiments": [
@@ -522,7 +528,8 @@
      "art": "Three closed clear boxes on a kitchen shelf, day 4: the Soil slice covered in yellow, white and grey-green spots, the Fingers slice with a few round spots, the Nobody slice almost clean.",
      "caption": "3. Keep the boxes closed in a warm place. Count the spots each day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Potato Slices: where do the spots come from?\": one potato, clean knife, three small clear plastic boxes with lids, pinch of soil from a flower pot, three paper labels and a pen: Fingers, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -679,7 +686,8 @@
      "art": "Three katoris tipped a little in the morning: the first with firm white curd, the second with soft curd, the third with runny milk.",
      "caption": "3. In the morning, tip each katori. Which ones set?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Spoon, a Drop or Nothing: how much curd sets the milk?\": milk, fresh plain curd from home or a shop, three steel katoris or small bowls, teaspoon and a toothpick or the handle of a clean spoon, three paper labels and a pen: Spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -794,7 +802,8 @@
      "art": "A hand sprinkling water from a cup over the soil, with small wavy smell lines rising from the wet patches.",
      "caption": "2. Sprinkle water like rain, wait, and smell again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Smell the Soil: a smell made by bacteria\": flower pot with dry soil on top, cup of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -873,7 +882,8 @@
      "art": "The same map covered with red dots at the door handle, the tap, a flower pot, a katori of curd and a toothbrush.",
      "caption": "2. Put a sticker wherever microbes live, then count the stickers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Microbe Map of Our Flat\": pile of small stickers or torn scraps of paper, pencil and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -956,7 +966,8 @@
      "art": "A magnifying glass over the dot, with a zoom circle showing a long row of tiny bacteria lined up across the dot.",
      "caption": "2. Hundreds of bacteria could line up across your dot."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Small? Microbes in a full stop\": sharp pencil and a sheet of paper, few mustard seeds, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1034,7 +1045,8 @@
      "art": "The same vessel in the morning, the batter risen well above the band, with bubbles on top.",
      "caption": "2. In the morning, see how far the batter rose."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rising Batter (if your family makes idli or dosa batter)\": fresh idli or dosa batter in its vessel, rubber band. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1051,11 +1063,19 @@
      "items": [
       {
        "f": "A spoon of curd",
-       "b": "Lots. Millions of curd bacteria in one spoon."
+       "b": "Lots. Millions of curd bacteria in one spoon.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of soil from a flower pot",
-       "b": "Lots. One teaspoon of rich soil can hold about as many bacteria as there are people in India."
+       "b": "Lots. One teaspoon of rich soil can hold about as many bacteria as there are people in India.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your hands, after playing",
@@ -1071,11 +1091,19 @@
       },
       {
        "f": "Fresh idli batter, the next morning",
-       "b": "Lots. Microbes made the batter rise and turn sour."
+       "b": "Lots. Microbes made the batter rise and turn sour.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your toothbrush",
-       "b": "Lots. Microbes from your mouth stay on the bristles."
+       "b": "Lots. Microbes from your mouth stay on the bristles.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in your room",
@@ -1083,19 +1111,35 @@
       },
       {
        "f": "A cloud high in the sky",
-       "b": "A few. Scientists have found living bacteria in clouds."
+       "b": "A few. Scientists have found living bacteria in clouds.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hot spring",
-       "b": "Lots. Thick mats of microbes grow in hot springs, in water too hot to touch."
+       "b": "Lots. Thick mats of microbes grow in hot springs, in water too hot to touch.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water that has just boiled",
-       "b": "Almost none. Boiling kills almost all microbes."
+       "b": "Almost none. Boiling kills almost all microbes.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Food inside a sealed new tin",
-       "b": "Almost none. The food was heated after the tin was sealed, and nothing can get in."
+       "b": "Almost none. The food was heated after the tin was sealed, and nothing can get in.",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1205,19 +1249,35 @@
      "items": [
       {
        "f": "Curd bacteria: turn milk into curd",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Batter microbes: make idli batter rise",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baker's yeast: makes bread dough puff up",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soil bacteria: break dead leaves into new soil",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gut bacteria: help you digest food",
@@ -1229,7 +1289,11 @@
       },
       {
        "f": "Sea microbes: make oxygen from sunlight",
-       "b": "Helper"
+       "b": "Helper",
+       "img": {
+        "src": "media/cards/microbes-everywhere-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Most skin microbes: live quietly on your skin",
@@ -1453,7 +1517,8 @@
      "art": "A paper chart with six rings joined in a chain, each with a word like thick or soft and a little face.",
      "caption": "2. Each night, use a spoon of today's curd to set tomorrow's. Add a link."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Curd Chain: one starter for a whole week\": milk, one spoon of plain curd, one steel katori with a plate, sheet of paper cut into strips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1539,7 +1604,8 @@
      "art": "The same two boxes after four days: the plain slice spotty, the salted slice almost clean.",
      "caption": "2. Count the spots for four days, and compare."
     }
-   ]
+   ],
+   "art": "Flat-lay: a boiled potato with a clean knife, three small clear boxes with lids, a bowl of salt, a lemon cut in half, a small pot of turmeric and a zip bag. Each item easy to tell apart."
   }
  ],
  "worksheets": [

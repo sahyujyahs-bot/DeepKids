@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card explains what happened in the Turning Cup experiment, when the sprouts bent back towards the window.",
-   "art": "A sprout stem drawn large, with the shady side shown with longer cells and the stem bending towards a sun."
+   "art": "A sprout stem drawn large, with the shady side shown with longer cells and the stem bending towards a sun.",
+   "tier": "req"
   },
   {
    "concept": "Plants need water",
@@ -79,7 +80,8 @@
    ],
    "perspectives": [],
    "context": "This card is about water, one of the five needs of a plant.",
-   "art": "A droopy plant in dry soil next to the same plant standing tall after watering."
+   "art": "A droopy plant in dry soil next to the same plant standing tall after watering.",
+   "tier": "req"
   },
   {
    "concept": "Plants need air",
@@ -93,7 +95,8 @@
    ],
    "perspectives": [],
    "context": "This card is about air, one of the five needs of a plant.",
-   "art": "A cut-away pot showing roots in soil, with small air gaps between the soil crumbs, and a drainage hole at the bottom."
+   "art": "A cut-away pot showing roots in soil, with small air gaps between the soil crumbs, and a drainage hole at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Plants need warmth",
@@ -107,7 +110,8 @@
    ],
    "perspectives": [],
    "context": "This card is about warmth, one of the five needs of a plant.",
-   "art": "A map-like picture of India with a coconut palm on the warm coast, a yellow mustard field in the north in winter, and an apple tree in the hills."
+   "art": "A map-like picture of India with a coconut palm on the warm coast, a yellow mustard field in the north in winter, and an apple tree in the hills.",
+   "tier": "rec"
   },
   {
    "concept": "Plants need soil, or what is in it",
@@ -121,7 +125,8 @@
    ],
    "perspectives": [],
    "context": "This card is about soil, one of the five needs of a plant.",
-   "art": "Two cups side by side: rai sprouts on wet tissue, and rai sprouts in soil, both green."
+   "art": "Two cups side by side: rai sprouts on wet tissue, and rai sprouts in soil, both green.",
+   "tier": "rec"
   },
   {
    "concept": "Does a sprout decide to turn?",
@@ -142,7 +147,8 @@
     }
    ],
    "context": "This card is about a question people argue about: what is a sprout doing when they turn?",
-   "art": "A sprout bending towards a window, with two speech bubbles from two scientists."
+   "art": "A sprout bending towards a window, with two speech bubbles from two scientists.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -512,7 +518,8 @@
      "think": "A plant cannot walk to the light. What else could a plant do to reach the light?",
      "parent": "A strong answer: the sprouts bent back towards the window, because they grow towards light. The proof is that cup A changed and cup B did not. The explanation card 'Plants grow towards light' then gives the reason: the shady side of the stem grows faster."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Turning Cup: will the sprouts turn back?\": rai, 2 small cups, soil from a pot plant, spoon and a cup of water, bindi, window where light comes in from one side. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -657,7 +664,8 @@
      ],
      "parent": "Let your child give their own idea first. Then tell them that each seed carries a little food store, and that this store runs out after some days. By day 10 the soil plants usually have new, jagged leaves growing between the first two round ones. The tissue plants often stay small, and their leaves may turn pale. If the two cups still look the same, keep going a few more days. What your child should take away: seeds sprout without soil, but plants need the minerals in soil to keep growing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil or No Soil? Two cups of rai\": 20 rai, 2 small cups the same size, soil from a pot plant, kitchen tissue or cotton wool, spoon and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -721,7 +729,8 @@
      "kid": "Stand by each plant. Point your arm the way the plant leans. Count the plants that lean towards a window.",
      "think": "Did someone push the plants to face the window? Or did they grow that way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Do Our Plants Lean?\": any plants you can see: a pot plant, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -824,7 +833,8 @@
      ],
      "parent": "Heavy bits sink first: small stones, then sand, then fine mud on top. Bits of dead leaves and roots float. Potting mix from a nursery often has lots of brown coco peat floating. Fine mud can keep the water cloudy for a day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil in a Glass: find the air and the bits\": 2 clear glasses or jam jars, dry soil from a pot, water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -889,7 +899,8 @@
      "parent": "Good answers name real places: the window for light, the tap and you for water, the open window for air, the sunny days for warmth, and the pot for soil. Some children add a sixth need: someone who cares for the plant. That is a good thought. For the question at the end, light, air and warmth often come without anyone's help. Water and soil usually need a person.",
      "think": "Which need does your plant get without anyone's help?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Plant's Five Needs: a map on a sheet\": big sheet of paper, plant at home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -906,11 +917,19 @@
      "items": [
       {
        "f": "Light: a sunny window",
-       "b": "Your plant can make food in their leaves."
+       "b": "Your plant can make food in their leaves.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Light: a bright balcony",
-       "b": "Leaves use light to make food, even on a balcony."
+       "b": "Leaves use light to make food, even on a balcony.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Light: morning sun through the grille",
@@ -922,15 +941,27 @@
       },
       {
        "f": "Water: the monsoon rain",
-       "b": "Rain gives water, and the roots take it in."
+       "b": "Rain gives water, and the roots take it in.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water: a drink from a steel tumbler",
-       "b": "Roots take in water from the soil."
+       "b": "Roots take in water from the soil.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air: an open window",
-       "b": "Leaves take in a gas from the air to make food. Roots breathe too."
+       "b": "Leaves take in a gas from the air to make food. Roots breathe too.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air: a pot with a hole at the bottom",
@@ -938,55 +969,107 @@
       },
       {
        "f": "Air: a fresh breeze",
-       "b": "Leaves take in a gas from the air to make food."
+       "b": "Leaves take in a gas from the air to make food.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warmth: a warm day in Chennai",
-       "b": "Your plant grows well in enough warmth."
+       "b": "Your plant grows well in enough warmth.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warmth: a sunny afternoon",
-       "b": "Warmth helps a plant grow."
+       "b": "Warmth helps a plant grow.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warmth: the end of winter",
-       "b": "When it gets warmer, seeds sprout and plants grow faster."
+       "b": "When it gets warmer, seeds sprout and plants grow faster.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soil: a pot of good soil",
-       "b": "Roots hold on and take in minerals."
+       "b": "Roots hold on and take in minerals.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soil: manure from the nursery",
-       "b": "Manure adds minerals to the soil."
+       "b": "Manure adds minerals to the soil.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soil: soil from under a tree",
-       "b": "Roots hold on to the soil and take in minerals."
+       "b": "Roots hold on to the soil and take in minerals.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Light: a sunny verandah",
-       "b": "Leaves use light to make food."
+       "b": "Leaves use light to make food.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water: a watering can on Sunday",
-       "b": "Water keeps the leaves and stem firm."
+       "b": "Water keeps the leaves and stem firm.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air: loose soil with gaps",
-       "b": "The roots breathe the air in the gaps in the soil."
+       "b": "The roots breathe the air in the gaps in the soil.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warmth: a warm morning in Kochi",
-       "b": "Seeds sprout fast and plants grow well in enough warmth."
+       "b": "Seeds sprout fast and plants grow well in enough warmth.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soil: compost made from vegetable peels",
-       "b": "Compost adds minerals to the soil."
+       "b": "Compost adds minerals to the soil.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Trouble: someone shuts your plant in a cupboard",
-       "b": "Give back a Light card. In the dark, a plant cannot make food."
+       "b": "Give back a Light card. In the dark, a plant cannot make food.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Trouble: the family goes to Madurai for a week, and nobody waters",
@@ -998,7 +1081,11 @@
       },
       {
        "f": "Trouble: frost in a cold Shimla winter",
-       "b": "Give back a Warmth card. Frost can kill tender leaves."
+       "b": "Give back a Warmth card. Frost can kill tender leaves.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Trouble: the plant is growing in a cup of plain sand",
@@ -1083,23 +1170,43 @@
      "items": [
       {
        "f": "The Sun shines from the window",
-       "b": "Turn slowly to face the window."
+       "b": "Turn slowly to face the window.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun shines from the door",
-       "b": "Turn slowly to face the door."
+       "b": "Turn slowly to face the door.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun shines from straight above",
-       "b": "Stand up tall and stretch upwards."
+       "b": "Stand up tall and stretch upwards.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Night: the Sun is gone",
-       "b": "Stay still and rest. Sprouts keep growing slowly at night."
+       "b": "Stay still and rest. Sprouts keep growing slowly at night.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cloud covers the Sun",
-       "b": "Stay where you are. Wait for the light to come back."
+       "b": "Stay where you are. Wait for the light to come back.",
+       "img": {
+        "src": "media/cards/what-plants-need-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone turns your pot round, so the light is behind you",
@@ -1294,7 +1401,8 @@
      ],
      "parent": "Mustard sprouts taste a little sharp and peppery, like the seeds. A grown-up does the snipping."
     }
-   ]
+   ],
+   "art": "Flat-lay: two small trays each with a folded wet kitchen tissue sprinkled with rai seeds and standing on a plate, a spoon, a small jug of water, and clean kitchen scissors. A window line behind. Each item clear."
   }
  ],
  "challenges": [
@@ -1372,7 +1480,8 @@
      ]
     }
    ],
-   "safety": "Do not eat a sprouting potato or its shoots. They can make you ill. A grown-up cuts the hole. Wash hands after touching the potato."
+   "safety": "Do not eat a sprouting potato or its shoots. They can make you ill. A grown-up cuts the hole. Wash hands after touching the potato.",
+   "art": "Flat-lay: a shoebox with a hole cut in one end and a cardboard wall taped inside, a sprouting potato with little shoots, a small cup of damp soil, scissors, sticky tape and cardboard strips. Each item easy to tell apart."
   }
  ],
  "worksheets": [

@@ -382,7 +382,8 @@
     }
    ],
    "art": "A line of one person at five ages: a baby being carried, a child with an arm in a sling, a grown-up carrying a parent's bag, and an old person holding an arm on the stairs.",
-   "context": "This card starts the lesson by showing that 'people who need help' includes every one of us."
+   "context": "This card starts the lesson by showing that 'people who need help' includes every one of us.",
+   "tier": "req"
   },
   {
    "concept": "Bodies and minds come in many kinds, and about one person in six lives with a disability",
@@ -397,7 +398,8 @@
    "perspectives": [],
    "one_view": "These are counts. The counts differ because people disagree about what to count, and the next two cards take up that disagreement.",
    "art": "A crowd of people in a market drawn from above, with one in every six shown in a brighter colour, some with a visible aid and some with none.",
-   "context": "This card says what a disability is and how many people it concerns."
+   "context": "This card says what a disability is and how many people it concerns.",
+   "tier": "req"
   },
   {
    "concept": "Which word is right: disabled, differently abled or divyang? People disagree",
@@ -427,7 +429,8 @@
     }
    ],
    "art": "Four name badges on a table, reading 'Divyang', 'Differently abled', 'Disabled person' and, in the largest letters, a person's own name, 'Nandini'.",
-   "context": "This card deals honestly with the words the child will meet, including the one in the school book."
+   "context": "This card deals honestly with the words the child will meet, including the one in the school book.",
+   "tier": "opt"
   },
   {
    "concept": "Is the problem in the person's body, or in the way the world is built?",
@@ -454,7 +457,8 @@
     }
    ],
    "art": "The same woman in a wheelchair drawn twice at the same shop: once stopped at a step, once rolling in by a ramp, with a thought bubble asking 'What changed?'",
-   "context": "This card gives the central idea of the lesson: a 'cannot' may sit in the building and not in the person."
+   "context": "This card gives the central idea of the lesson: a 'cannot' may sit in the building and not in the person.",
+   "tier": "opt"
   },
   {
    "concept": "A ramp turns one hard lift into a long, gentle push",
@@ -469,7 +473,8 @@
    "perspectives": [],
    "one_view": "How a slope reduces the push is measured physics. People who study machines call a ramp an 'inclined plane' and count it among the simple machines.",
    "art": "A side view of a step with a short steep plank and a long gentle plank, a loaded cart on each and a big arrow and a small arrow for the push.",
-   "context": "This card explains the science of a ramp, which the child tests in the main investigation."
+   "context": "This card explains the science of a ramp, which the child tests in the main investigation.",
+   "tier": "req"
   },
   {
    "concept": "A wheelchair ramp must rise no more than 1 for every 12 along",
@@ -483,7 +488,11 @@
    "perspectives": [],
    "one_view": "The figure of 1 in 12 is written in India's Harmonised Guidelines for accessibility and in the rules of many other countries.",
    "art": "A scale drawing of a ramp with a height of 1 block and a length of 12 blocks, a wheelchair user halfway up and a handrail along the side.",
-   "context": "This card gives the real number that decides if a ramp works, so the child can judge the ramps they see."
+   "context": "This card gives the real number that decides if a ramp works, so the child can judge the ramps they see.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "The wheelchair was improved again and again by the people who used it",
@@ -497,7 +506,8 @@
    "perspectives": [],
    "one_view": "These are recorded inventions. The oldest wheeled chairs are known only from pictures, so their dates are approximate.",
    "art": "Three chairs in a row: an old carved Chinese wheeled chair, Farffler's three-wheeled hand-crank chair and a modern folding wheelchair.",
-   "context": "This card tells where the wheelchair came from and credits the users who invented it."
+   "context": "This card tells where the wheelchair came from and credits the users who invented it.",
+   "tier": "opt"
   },
   {
    "concept": "A ramp made for wheelchairs helps almost everyone",
@@ -520,7 +530,8 @@
     }
    ],
    "art": "A footpath edge with a small slope, and a queue using it: a wheelchair user, a parent with a pram, a vegetable seller with a handcart and a child on a cycle.",
-   "context": "This card answers the board point about valuing ramps in schools and public places, and shows why they matter beyond wheelchairs."
+   "context": "This card answers the board point about valuing ramps in schools and public places, and shows why they matter beyond wheelchairs.",
+   "tier": "req"
   },
   {
    "concept": "Braille lets fingers read, and it was invented by a blind boy of fifteen",
@@ -536,7 +547,11 @@
    "perspectives": [],
    "one_view": "How Braille works and who made it are recorded facts. The story of how sighted teachers resisted it is told under 'How we found out'.",
    "art": "A fingertip resting on a Braille cell drawn large, with the six dot positions numbered, beside a strip of tablets with Braille bumps.",
-   "context": "This card introduces aids for people who cannot see, starting with one the child can find at home."
+   "context": "This card introduces aids for people who cannot see, starting with one the child can find at home.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "A sign language is a full language made with the hands, face and body",
@@ -559,7 +574,11 @@
     }
    ],
    "art": "Two children signing to each other across a classroom, hands drawn in motion, with a third child watching and copying.",
-   "context": "This card introduces aids and language for people who cannot hear, and corrects the idea that signing is less than speech."
+   "context": "This card introduces aids and language for people who cannot hear, and corrects the idea that signing is less than speech.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Is deafness something to be fixed? Deaf people and doctors do not all agree",
@@ -585,7 +604,8 @@
     }
    ],
    "art": "A family at a table, a small child with an implant behind one ear, signing 'more' to a parent who is signing back.",
-   "context": "This card shows that the people being helped may disagree with the helpers about what help is."
+   "context": "This card shows that the people being helped may disagree with the helpers about what help is.",
+   "tier": "opt"
   },
   {
    "concept": "The Jaipur Foot: a leg designed for the way people in India really live",
@@ -600,7 +620,8 @@
    "perspectives": [],
    "one_view": "The making of the Jaipur Foot is well recorded. For many years Ram Chandra Sharma's share in it was told less often than Dr Sethi's.",
    "art": "A workshop bench with a rubber foot in a mould, a craftsman's hands shaping the mould, and behind them a farmer squatting comfortably on the new leg.",
-   "context": "This card gives an aid invented in India by a craftsman, built for Indian ways of sitting and walking."
+   "context": "This card gives an aid invented in India by a craftsman, built for Indian ways of sitting and walking.",
+   "tier": "rec"
   },
   {
    "concept": "When one sense is missing, the brain puts that area to other work",
@@ -623,7 +644,8 @@
     }
    ],
    "art": "A side view of a head with the back of the brain glowing, and a hand reading Braille, joined by a dotted line.",
-   "context": "This card shows that a body working differently builds its own complete way of knowing the world."
+   "context": "This card shows that a body working differently builds its own complete way of knowing the world.",
+   "tier": "opt"
   },
   {
    "concept": "Growing old changes the eyes, ears, bones and balance, and old people hold what a family knows",
@@ -650,7 +672,11 @@
     }
    ],
    "art": "An old man holding a newspaper at arm's length with a child fetching his spectacles, and a handrail on the wall behind.",
-   "context": "This card gives the body changes of old age and what the old give to everyone else."
+   "context": "This card gives the body changes of old age and what the old give to everyone else.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A sick person needs rest, water, food and company, and care must not spread the illness",
@@ -677,7 +703,8 @@
     }
    ],
    "art": "A sick woman propped on pillows, a child placing a glass of water within her reach, and a bar of soap by a basin near the door.",
-   "context": "This card says what a sick person needs and how a child can give it safely."
+   "context": "This card says what a sick person needs and how a child can give it safely.",
+   "tier": "rec"
   },
   {
    "concept": "To offer help well: ask first, listen, and do what the person says",
@@ -701,7 +728,8 @@
     }
    ],
    "art": "A girl bending slightly towards an old woman at a road crossing, hand open and not touching, a speech bubble with a question mark, and the woman reaching to take her elbow.",
-   "context": "This card gives the practical rule for offering help, which the board asks every child to learn."
+   "context": "This card gives the practical rule for offering help, which the board asks every child to learn.",
+   "tier": "req"
   },
   {
    "concept": "Dignity: help is a right that people are owed, and pity gets in the way",
@@ -728,7 +756,8 @@
     }
    ],
    "art": "A school with a wide ramp leading to the main door, children of all kinds going in together, one in a wheelchair in the middle of the group.",
-   "context": "This card explains dignity and respect, and shows the difference between pity and rights."
+   "context": "This card explains dignity and respect, and shows the difference between pity and rights.",
+   "tier": "req"
   },
   {
    "concept": "Old bones show that people cared for the sick and hurt tens of thousands of years ago",
@@ -750,7 +779,8 @@
     }
    ],
    "art": "A cave scene from long ago: an older man with one withered arm seated by a fire, a younger woman handing him food, drawn in earth colours.",
-   "context": "This card shows that caring for those who need help is far older than writing, cities or farming."
+   "context": "This card shows that caring for those who need help is far older than writing, cities or farming.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals care for their hurt and sick too",
@@ -777,7 +807,8 @@
     }
    ],
    "art": "A Matabele ant carrying an injured nestmate, an elephant leaning down to a fallen elephant, and a rat pushing open a small cage door for another rat.",
-   "context": "This card shows that care is not only a human thing, and gives the scientists' argument about what the animals feel."
+   "context": "This card shows that care is not only a human thing, and gives the scientists' argument about what the animals feel.",
+   "tier": "opt"
   },
   {
    "concept": "Animals need our care, and the same rule holds: notice what they need, and do not force",
@@ -809,7 +840,8 @@
     }
    ],
    "art": "A balcony wall with a clay water dish, a sparrow and a squirrel drinking, and a child watching from two steps back.",
-   "context": "This card delivers the board point on care and concern for animals, with the oldest known law about it."
+   "context": "This card delivers the board point on care and concern for animals, with the oldest known law about it.",
+   "tier": "rec"
   },
   {
    "concept": "Do other animals feel pain as we do? Most scientists now say many do, and argue about which",
@@ -839,7 +871,8 @@
     }
    ],
    "art": "A dog holding up a paw, a trout near gravel, a hermit crab half out of a shell and a bee, each with a small question mark or exclamation mark above.",
-   "context": "This card gives the evidence and the debate behind the idea that animals deserve care."
+   "context": "This card gives the evidence and the debate behind the idea that animals deserve care.",
+   "tier": "opt"
   },
   {
    "concept": "Caring is real work, most of it is done by women without pay, and carers need care too",
@@ -862,7 +895,8 @@
     }
    ],
    "art": "A kitchen and bedside scene in which a father feeds an old woman, a boy folds washing, and a mother rests in a chair with her feet up.",
-   "context": "This card names who does the caring, and says it is skilled work that should be shared."
+   "context": "This card names who does the caring, and says it is skilled work that should be shared.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1207,7 +1241,8 @@
      "parent": "The test cannot show how tired a person's arms get, how a wet surface grips or how a ramp feels in rain. It also cannot show where a rest place is needed. Wheels, surface and arm strength all matter on a real ramp. The test does show one thing clearly: a longer slope needs a smaller push, and you pay for it with a longer path.",
      "think": "What does this test not tell us about a real ramp for a wheelchair? What else would you test?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: a small toy lorry with a packet of dal taped on its back, a thread tied from lorry to a thick rubber band, a stack of books 10 cm high, a long board, a short thick book, a 30 cm ruler. Label: 10 cm."
   },
   {
    "id": "e2",
@@ -1369,7 +1404,8 @@
      },
      "think": "Why do bathrooms and ramps need a rough surface? Where have you seen a rough mat on the floor?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a smooth plastic tray with an old rubber chappal on it, a rough coir mat or towel beside it, a cup of water, a dry cloth, a 30 cm ruler and an old towel folded under the tray. Each item clearly separate."
   }
  ],
  "activities": [
@@ -1444,7 +1480,8 @@
      "parent": "Notice where the ramp is. A ramp tucked away beside the dustbins tells a person that she was not expected at the front door.",
      "think": "Who is the building made for? What would you change first?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a measuring tape coiled beside a ruler, a short length of string, a pencil and a sheet of paper with a simple table drawn on it: door, steps, ramp. Each item clearly separate on a plain table."
   },
   {
    "id": "a2",
@@ -1531,7 +1568,8 @@
      ],
      "think": "A person who reads Braille reads many words a minute. Why could fingers learn this?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a postcard-sized piece of card with six glue dots in two columns of three and a few green gram (moong) grains stuck in a raised pattern, a small white glue bottle, a pencil, a ruler, and a plate holding loose grains."
   },
   {
    "id": "a3",
@@ -1592,7 +1630,8 @@
      "kid": "Think of a time someone helped without asking. How did it feel?",
      "think": "What would you like a helper to say to you first?"
     }
-   ]
+   ],
+   "art": "Flat-lay of three small scene cards, each with a simple drawing and no faces: a closed door with a bag outside, a wheelchair at the foot of two steps, a stick lying on the floor. A pencil beside them. Notebook style."
   },
   {
    "id": "a4",
@@ -1669,7 +1708,8 @@
      "kid": "Draw a change to make one object easier. Write who it helps.",
      "think": "If a design works for the hands that find it hardest, will it also work for everyone else?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hands full: three jobs and a better design\": school bag or a big bag of shopping, steel tumbler with water in it, door or cupboard with a handle, bottle with a screw cap, sheet of paper and colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1724,7 +1764,8 @@
      "kid": "Tell your family one thing the elder said and one change you could make.",
      "think": "What would we lose if nobody asked the oldest people what they know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask an elder: what they know and what would make their day easier\": older person, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1801,7 +1842,8 @@
      "kid": "Give or send your card.",
      "think": "Is a card enough, or is company better? What does a sick person like best?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A get-well card and soap-and-water hands\": sheet of paper and colours, soap and a tap, clock or a watch with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1871,7 +1913,8 @@
      "kid": "Say one kind thing to do and one thing not to do.",
      "think": "How can you know what an animal needs when she cannot tell you in words?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch one animal for five minutes: what does she need?\": notebook and a pencil, watch or a clock, window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1924,7 +1967,11 @@
       },
       {
        "f": "A lift has flat buttons with no marks.",
-       "b": "Fix: raised numbers and Braille beside each button. Also helps: a person pressing the button in the dark, a person who cannot see, anyone carrying a lot."
+       "b": "Fix: raised numbers and Braille beside each button. Also helps: a person pressing the button in the dark, a person who cannot see, anyone carrying a lot.",
+       "img": {
+        "src": "media/cards/caring-for-others-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A doorway is narrow, and a wheelchair cannot turn through it.",
@@ -2225,7 +2272,8 @@
      "kid": "Count the visitors. Draw one of them. Keep the dish going if you can.",
      "think": "Who else in your neighbourhood might be thirsty? How could you know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A water dish for birds and squirrels\": shallow clay dish, few small stones, notebook and a pencil, shady spot on a balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2316,7 +2364,8 @@
      "kid": "Add up the minutes. Tell your family what you noticed.",
      "think": "Who does the jobs that nobody sees? How could we share them?"
     }
-   ]
+   ],
+   "art": "A fridge door with a paper tally sheet stuck on it: seven empty boxes in a row for the days of the week, three already ticked, and a pencil hanging beside it on a string. A small steel tumbler on the shelf below."
   }
  ],
  "challenges": [
@@ -2415,7 +2464,8 @@
      "kid": "Show your ramp. Say what each part does.",
      "think": "A turn makes the ramp longer. Why is that all right?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a stack of books about 10 cm high as the step, a few sheets of flat card cut into strips beside it, a roll of sticky tape, a 30 cm ruler, a small toy lorry with a packet taped on and a rubber band tied to it."
   },
   {
    "id": "c2",
@@ -2507,7 +2557,8 @@
      "kid": "Ask someone to read your sign by touch.",
      "think": "Which part of the sign helps most people? Which part helps only a few?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a piece of thick card with a plain large black word drawn on it and raised dots of glue beside it, a thick black marker, a ball of string, a small glue bottle and a roll of sticky tape. Each item clearly separate."
   }
  ],
  "worksheets": [
@@ -3024,7 +3075,8 @@
    ],
    "a": 2,
    "why": "15 x 12 = 180. Adding 12 to 15 gives 27, and mixing up the numbers gives 90. For each 1 centimetre up, the ramp must go at least 12 along.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -3036,7 +3088,8 @@
    ],
    "a": 1,
    "why": "The cane gives her news of the ground ahead through touch. It is a tool for finding the way and does not warn others off.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -3048,7 +3101,8 @@
    ],
    "a": 1,
    "why": "Many people in India sit on the floor, squat, and work barefoot in fields. A foot that bends and grips matches how they really live.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -3096,7 +3150,8 @@
    ],
    "a": 0,
    "why": "Falls are a danger in old age, so light, a dry floor and a rough mat prevent them. A smooth floor and things moved around cause trips.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   },
   {
    "t": "mcq",

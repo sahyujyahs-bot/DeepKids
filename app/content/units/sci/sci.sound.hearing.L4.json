@@ -32,25 +32,25 @@
    "term": "Time difference",
    "meaning": "The tiny gap between the moment a sound reaches the nearer ear and the moment it reaches the farther ear.",
    "example": "A clap on your right reaches your right ear about six ten-thousandths of a second before your left ear. That is much too short to notice, yet your brain uses it.",
-   "art": "A head seen from above with a clap on the right, and two arrows of different lengths to the right ear and the left ear."
+   "art": "A head seen from above with a hand clap drawn on the right. Two sound arrows run from the clap: a short arrow to the right ear and a longer arrow to the left ear. Labels: near ear, far ear."
   },
   {
    "term": "Head shadow",
    "meaning": "The way your head blocks some sound from reaching the far ear, so the far ear hears it a little softer.",
    "example": "A whistle on your left sounds a little softer in your right ear, because your head is in the way.",
-   "art": "A head seen from above with a whistle on the left, and a soft area behind the head on the right."
+   "art": "A head seen from above with a whistle on the left. Sound lines come from it to the left ear strongly. Behind the head on the right is a soft grey area where the sound is weaker. Label: head shadow."
   },
   {
    "term": "Pinna",
    "meaning": "The part of the ear you can see on the side of your head, the ear flap. Its folds change sounds a little depending on the direction they come from.",
    "example": "Fold your ear flap forwards, or cup a hand behind it. Sounds from the front are a little louder, and sounds from the back are a little softer.",
-   "art": "A side view of an ear with its folds and an arrow from the front and an arrow from behind."
+   "art": "A side view of an ear with its folds, the ear flap. One arrow comes in from the front and another arrow from behind, bending differently on the folds. Label: pinna."
   },
   {
    "term": "Decibel",
    "meaning": "The unit for how strong a sound is. The short way to write it is dB. Zero decibels is about the faintest sound a young person can hear.",
    "example": "A whisper is about 30 decibels. A normal conversation is about 60. A motorbike passing close is about 95.",
-   "art": "A ladder with a whisper at the bottom, a conversation in the middle and a motorbike near the top, each with its decibel number."
+   "art": "A ladder with three rungs. A whisper at the bottom, a conversation in the middle and a motorbike near the top, each with its decibel number printed beside it. A small ear at the side. Label: decibel, dB."
   },
   {
    "term": "Masking",
@@ -68,19 +68,19 @@
    "term": "Basilar membrane",
    "meaning": "A thin strip inside the cochlea that moves when sound arrives. It is stiff and narrow at the start of the cochlea and soft and wide at the far end.",
    "example": "Unrolled, the basilar membrane is about as long as the width of your thumb.",
-   "art": "A long thin strip that is narrow at one end and wide at the other, with hair cells drawn along it."
+   "art": "A long thin strip, narrow and stiff at one end and wide and soft at the other, with tiny hair cells drawn along it in rows. A curl of the cochlea is drawn lightly round it. Label: basilar membrane."
   },
   {
    "term": "Travelling wave",
    "meaning": "A wave that moves along the basilar membrane when sound arrives. It grows to a peak at one place and then dies away. The place of the peak depends on the pitch.",
    "example": "A high note makes the wave peak near the start of the cochlea. A low note makes it peak near the far end.",
-   "art": "A strip with two waves on it: one peaking near the narrow end and another peaking near the wide end."
+   "art": "A strip with two waves on it. A high-pitch wave peaks near the narrow end and a low-pitch wave peaks near the wide end. Each wave grows to a peak and dies away. Label: travelling wave."
   },
   {
    "term": "Outer hair cells",
    "meaning": "About 12,000 tiny cells in each cochlea that make the wave on the basilar membrane bigger and sharper, so that we can hear very quiet sounds.",
    "example": "When loud noise damages the outer hair cells, quiet sounds become hard to hear, and sounds that are close in pitch become hard to tell apart.",
-   "art": "Rows of tiny hair cells on a strip, with small arrows showing them pushing up on the strip."
+   "art": "Rows of tiny hair cells standing on a strip. Small arrows from the hair cells push up on the strip to make the wave bigger. A big wave shown above a small wave. Label: outer hair cells."
   },
   {
    "term": "Hearing threshold",
@@ -92,19 +92,19 @@
    "term": "Audiogram",
    "meaning": "A chart of a person's hearing threshold at different pitches. Each ear has its own line.",
    "example": "An audiogram of a child with normal hearing is a line near the top of the chart. A line that drops at the right end means high sounds are hard to hear.",
-   "art": "A chart with pitch along the bottom and loudness down the side, with two curved lines marked right ear and left ear."
+   "art": "A chart with pitch along the bottom and loudness down the side. Two curved lines are marked right ear and left ear, the left line dipping lower. A shaded band marks normal hearing. Label: audiogram."
   },
   {
    "term": "Hearing aid",
    "meaning": "A small device worn in or behind the ear that makes sounds louder, using a microphone, an amplifier and a tiny speaker.",
    "example": "A grandfather who hears speech faintly can wear a hearing aid that makes the voices louder.",
-   "art": "A small hearing aid behind an ear with a tiny tube going into the ear canal."
+   "art": "A small hearing aid sitting behind an ear, with a thin tube curving over the ear into the ear canal. Small sound lines go into the aid and larger lines come out through the tube. Label: hearing aid."
   },
   {
    "term": "Cochlear implant",
    "meaning": "A device that is placed in the ear by an operation. It sends signals from a microphone straight to the hearing nerve through about twenty tiny wires, instead of using the hair cells.",
    "example": "A child who was born with no working hair cells can hear speech with a cochlear implant.",
-   "art": "A cutaway of an ear showing a thin wire coiled inside the cochlea and a small round piece behind the ear."
+   "art": "A cutaway of an ear showing a thin wire coiled inside the cochlea and a small round piece sitting behind the ear on the skin. A fine wire joins the two. Label: cochlear implant."
   },
   {
    "term": "Indian Sign Language",
@@ -122,7 +122,7 @@
    "term": "Balance canals",
    "meaning": "Three small fluid-filled loops in the inner ear, one for each way the head can turn. They tell the brain when your head moves.",
    "example": "When you spin around and stop, the fluid keeps moving for a moment, and the world seems to spin.",
-   "art": "An inner ear with three loops at right angles and a snail-shaped cochlea beside them."
+   "art": "An inner ear with three loops at right angles, one for each way the head can turn, and a snail-shaped cochlea beside them. The loops are in different colours. Label: balance canals."
   },
   {
    "term": "Ear stones",
@@ -144,7 +144,8 @@
     "With one ear blocked, you tend to point towards the open ear, because the sound seems louder there."
    ],
    "perspectives": [],
-   "art": "A head seen from above, a clap on the right, a short wave line to the right ear and a longer wave line to the left ear with the head shadow shown."
+   "art": "A head seen from above, a clap on the right, a short wave line to the right ear and a longer wave line to the left ear with the head shadow shown.",
+   "tier": "req"
   },
   {
    "concept": "The ear flap, head turns and the front-back puzzle",
@@ -158,7 +159,8 @@
     "A barn owl has one ear opening higher than the other, so she can tell up from down."
    ],
    "perspectives": [],
-   "art": "A head seen from above turning left with a source in front moving to the right ear and a source behind moving to the left ear."
+   "art": "A head seen from above turning left with a source in front moving to the right ear and a source behind moving to the left ear.",
+   "tier": "opt"
   },
   {
    "concept": "The decibel scale",
@@ -172,7 +174,8 @@
     "Sounds above 120 decibels can hurt at once, because they are far above the loudest comfortable level."
    ],
    "perspectives": [],
-   "art": "A tall ladder of sounds from leaves at the bottom to a firecracker at the top, with decibel numbers and arrows showing ten times steps."
+   "art": "A tall ladder of sounds from leaves at the bottom to a firecracker at the top, with decibel numbers and arrows showing ten times steps.",
+   "tier": "req"
   },
   {
    "concept": "How long is a sound safe?",
@@ -186,7 +189,8 @@
     "Each extra 3 decibels halves the safe time, so 97 decibels gives half the time of 94."
    ],
    "perspectives": [],
-   "art": "A table of decibel levels with a shrinking clock beside each, 8 hours at 85, 4 hours at 88, 2 hours at 91 and 15 minutes at 100."
+   "art": "A table of decibel levels with a shrinking clock beside each, 8 hours at 85, 4 hours at 88, 2 hours at 91 and 15 minutes at 100.",
+   "tier": "req"
   },
   {
    "concept": "Why a sound gets fainter as you move away",
@@ -200,7 +204,8 @@
     "A whisper that is clear at 1 metre can be lost at 5 metres, because it has spread out and is smaller than the noise of the room."
    ],
    "perspectives": [],
-   "art": "A speaker at the left with four rings spreading out, the rings drawn fainter as they get bigger, with the numbers 60, 54, 48 and 42 beside them."
+   "art": "A speaker at the left with four rings spreading out, the rings drawn fainter as they get bigger, with the numbers 60, 54, 48 and 42 beside them.",
+   "tier": "opt"
   },
   {
    "concept": "Masking: why noise hides a voice",
@@ -214,7 +219,8 @@
     "In a crowded hall you can follow one friend's voice by listening only to it."
    ],
    "perspectives": [],
-   "art": "A basilar membrane strip with a large bump from a tap noise and a small whisper bump hidden inside it."
+   "art": "A basilar membrane strip with a large bump from a tap noise and a small whisper bump hidden inside it.",
+   "tier": "rec"
   },
   {
    "concept": "The cochlea sorts high and low pitches along its length",
@@ -228,7 +234,8 @@
     "A sound with many pitches, like a voice, makes many places on the membrane move at once."
    ],
    "perspectives": [],
-   "art": "An unrolled cochlea strip, narrow and stiff at one end and wide and soft at the other, with a high-pitch wave peaking near the narrow end and a low-pitch wave peaking near the wide end."
+   "art": "An unrolled cochlea strip, narrow and stiff at one end and wide and soft at the other, with a high-pitch wave peaking near the narrow end and a low-pitch wave peaking near the wide end.",
+   "tier": "req"
   },
   {
    "concept": "Why the middle ear is needed: air to water",
@@ -242,7 +249,8 @@
     "The stirrup, a bone about 3 millimetres long, is the smallest bone in the body."
    ],
    "perspectives": [],
-   "art": "A cutaway of the ear with a wide eardrum, three small bones and a small window, and an arrow showing a strong push into the fluid."
+   "art": "A cutaway of the ear with a wide eardrum, three small bones and a small window, and an arrow showing a strong push into the fluid.",
+   "tier": "req"
   },
   {
    "concept": "The ear makes sound too",
@@ -256,7 +264,8 @@
     "A damaged cochlea gives no emission, and so the test shows a problem."
    ],
    "perspectives": [],
-   "art": "A baby with a tiny earpiece in one ear connected to a screen showing a small wave line."
+   "art": "A baby with a tiny earpiece in one ear connected to a screen showing a small wave line.",
+   "tier": "rec"
   },
   {
    "concept": "When hearing is lost, and what can help",
@@ -270,7 +279,8 @@
     "A blocked ear from a cold can be treated, and hearing returns."
    ],
    "perspectives": [],
-   "art": "Three small pictures: an ear with wax blocking it, a hearing aid behind an ear, and a cochlear implant with its coil in a cochlea."
+   "art": "Three small pictures: an ear with wax blocking it, a hearing aid behind an ear, and a cochlear implant with its coil in a cochlea.",
+   "tier": "rec"
   },
   {
    "concept": "Living without hearing: sign language and feeling music",
@@ -284,7 +294,8 @@
     "To talk with a person who hears less, face them and cut down the background noise."
    ],
    "perspectives": [],
-   "art": "A percussionist playing a drum barefoot on a stage with wavy lines rising from the floor to her feet and hands."
+   "art": "A percussionist playing a drum barefoot on a stage with wavy lines rising from the floor to her feet and hands.",
+   "tier": "rec"
   },
   {
    "concept": "Ears in unusual places",
@@ -298,7 +309,8 @@
     "A moth hears a hunting bat's call and dives to escape."
    ],
    "perspectives": [],
-   "art": "A cricket with ears on her front legs, a grasshopper with an ear on her side, a mosquito with feathery antennae and an owl with ears at different heights, each with an arrow to the ear."
+   "art": "A cricket with ears on her front legs, a grasshopper with an ear on her side, a mosquito with feathery antennae and an owl with ears at different heights, each with an arrow to the ear.",
+   "tier": "rec"
   },
   {
    "concept": "The ear also senses balance",
@@ -312,7 +324,8 @@
     "Tiny stones on hair cells tell you which way is down, even in the dark."
    ],
    "perspectives": [],
-   "art": "An inner ear with three loops at right angles and two small patches with tiny stones, with arrows for head turns."
+   "art": "An inner ear with three loops at right angles and two small patches with tiny stones, with arrows for head turns.",
+   "tier": "opt"
   },
   {
    "concept": "What is tinnitus, and where does it come from?",
@@ -333,7 +346,8 @@
      "explanation": "The ringing is made in the brain. When the ear sends less signal, the brain turns up its own volume, and then it hears its own noise."
     }
    ],
-   "art": "A person lying in a quiet room with ringing lines near her head and a brain drawn above with a small dial."
+   "art": "A person lying in a quiet room with ringing lines near her head and a brain drawn above with a small dial.",
+   "tier": "opt"
   },
   {
    "concept": "Is a sound in the air, or in the ear?",
@@ -354,7 +368,8 @@
      "explanation": "A sound is what a listener hears. A wave has only energy and a number of squeezes each second. Loudness, pitch and place are made by the ear and brain."
     }
    ],
-   "art": "A drum in an empty forest with a wave in the air, and a girl with a hand to her ear listening to a wave arriving."
+   "art": "A drum in an empty forest with a wave in the air, and a girl with a hand to her ear listening to a wave arriving.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -611,11 +626,19 @@
      "items": [
       {
        "f": "Leaves rustling gently",
-       "b": "About 20 decibels. Very faint, close to the quietest sound a young person can hear. Safe all day."
+       "b": "About 20 decibels. Very faint, close to the quietest sound a young person can hear. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wall clock ticking in a quiet room",
-       "b": "About 30 decibels. Safe all day."
+       "b": "About 30 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whisper",
@@ -623,19 +646,35 @@
       },
       {
        "f": "A quiet bedroom at night",
-       "b": "About 35 decibels. Safe all day."
+       "b": "About 35 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A refrigerator humming",
-       "b": "About 40 decibels. Safe all day."
+       "b": "About 40 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito buzzing near your ear",
-       "b": "About 40 decibels. Safe all day, though it is annoying."
+       "b": "About 40 decibels. Safe all day, though it is annoying.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Birds singing in a garden",
-       "b": "About 45 decibels. Safe all day."
+       "b": "About 45 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "People talking quietly",
@@ -643,7 +682,11 @@
       },
       {
        "f": "A tap running into a steel bucket",
-       "b": "About 55 decibels. Safe all day."
+       "b": "About 55 decibels. Safe all day.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A normal conversation",
@@ -663,47 +706,91 @@
       },
       {
        "f": "A busy city street",
-       "b": "About 80 decibels. Safe for many hours, but it is wise to take quiet breaks."
+       "b": "About 80 decibels. Safe for many hours, but it is wise to take quiet breaks.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mixer-grinder running",
-       "b": "About 85 decibels. The safe time is about 8 hours. Louder than this and the safe time shrinks."
+       "b": "About 85 decibels. The safe time is about 8 hours. Louder than this and the safe time shrinks.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hair dryer on full",
-       "b": "About 90 decibels. The safe time is about 2 and a half hours."
+       "b": "About 90 decibels. The safe time is about 2 and a half hours.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A motorbike passing close by",
-       "b": "About 95 decibels. The safe time is about 45 minutes."
+       "b": "About 95 decibels. The safe time is about 45 minutes.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A roaring crowd in a cricket stadium",
-       "b": "About 100 decibels. The safe time is about 15 minutes."
+       "b": "About 100 decibels. The safe time is about 15 minutes.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Headphones turned up full",
-       "b": "About 105 decibels. The safe time is about 5 minutes. Turn them down."
+       "b": "About 105 decibels. The safe time is about 5 minutes. Turn them down.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A loudspeaker at a wedding, standing near it",
-       "b": "About 110 decibels. The safe time is about 1 and a half minutes."
+       "b": "About 110 decibels. The safe time is about 1 and a half minutes.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thunder very close overhead",
-       "b": "About 115 decibels. A short peal, but loud enough to hurt."
+       "b": "About 115 decibels. A short peal, but loud enough to hurt.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ambulance siren close by",
-       "b": "About 120 decibels. Harm in seconds. Move away."
+       "b": "About 120 decibels. Harm in seconds. Move away.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A jet plane taking off nearby",
-       "b": "About 130 decibels. Can hurt at once."
+       "b": "About 130 decibels. Can hurt at once.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firecracker going off close by",
-       "b": "About 140 decibels. Can hurt at once and cause lasting damage."
+       "b": "About 140 decibels. Can hurt at once and cause lasting damage.",
+       "img": {
+        "src": "media/cards/hearing-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1007,7 +1094,8 @@
      "art": "A table with three rows of tallies for Round A, B and C and a pencil beside it.",
      "caption": "5. Score each round and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sound Clock: can you find a sound with one ear?\": chair, steel katori or a steel tumbler and a steel spoon, scarf or a clean cloth, soft ear cover, 24 small paper slips: 8 marked Front, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1206,7 +1294,8 @@
      "art": "The girl with the scarf off, watching the parent's mouth as the parent whispers, with the tap still running.",
      "caption": "4. Try the helps: watch the mouth, or move closer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hiding a Whisper: how far can a whisper reach in noise?\": long clear space of at least 6 metres, chair, steady noise: a tap running into a steel bucket, list of digits from 0, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1404,7 +1493,8 @@
      "art": "A table with four rows of readings and arrows between the rows showing the drops.",
      "caption": "4. Pick the middle reading and find the drop each time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Doubling the Distance: how fast does a sound fade as you move away?\": steady sound that stays the same, phone with a free sound level meter app, tape measure or a metre stick, long room or corridor with 8 metres of clear floor, tape or paper slips, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1512,7 +1602,8 @@
      "art": "The child opening her eyes and walking towards a ceiling fan to check where its sound came from.",
      "caption": "3. Open your eyes and check where each sound really was."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sound Map: eyes shut, point and draw\": chair in the middle of a room, big sheet of paper with a circle drawn on it, pencil, scarf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1629,7 +1720,8 @@
      "caption": "4. Curl the strip into a snail."
     }
    ],
-   "safety": "A grown-up helps younger children with the scissors. Cut away from your fingers and put the scissors down when you finish."
+   "safety": "A grown-up helps younger children with the scissors. Cut away from your fingers and put the scissors down when you finish.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Snail: build a model of the cochlea\": chart paper or thin card cut into a strip at least 36 centimetres long and 6 centimetres wide, ruler and a pencil, pair of scissors, cello tape, coloured pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1724,7 +1816,8 @@
      "art": "A child pressing a balloon against her cheek while humming, with small wave lines near her mouth.",
      "caption": "2. Press the balloon to your cheek and hum a low note, then a high note."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Music: a balloon and a drum beat\": round balloon, speaker with real bass, table or the floor, scarf or a quiet pair of earmuffs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1815,7 +1908,8 @@
      "art": "The same child with her eyes shut, wobbling, with a parent standing close.",
      "caption": "2. Now shut your eyes and stand on one leg again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stand Like a Flamingo: your ears help you balance\": stopwatch or a phone stopwatch, soft mat or a folded blanket on the floor, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1909,7 +2003,8 @@
      "art": "Two people greeting each other in sign, with their hands raised near their faces and smiles on their faces.",
      "caption": "3. Use your signs for a short silent chat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Few Signs: a first lesson in Indian Sign Language\": phone, parent or friend, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2053,7 +2148,8 @@
      "art": "A bar chart with five bars labelled none, small, medium, large and large pointed away.",
      "caption": "3. On day 2, draw a bar chart of the distances."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ear Trumpets: does a bigger mouth hear more?\": 3 sheets of chart paper or thin card, cello tape, phone playing a very quiet steady high beep from a free tone generator app, long corridor, scarf, pencil and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2157,7 +2253,8 @@
      "think": "Many Deaf people use flashing lights or vibrating alerts at home. What other things in a home use sound to tell us something, and how could each one be changed to use light or touch?",
      "parent": "Good answers include: a smoke alarm, a pressure cooker whistle, a baby's cry, a phone ringing, a kettle, a car horn. Each can be matched with a light, a vibration or a visual signal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Doorbell Without Sound: tell someone who cannot hear that a visitor has come\": battery torch that can be switched on and off, string, phone, tape and scissors, earmuffs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

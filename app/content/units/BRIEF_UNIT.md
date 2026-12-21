@@ -21,7 +21,7 @@ You are writing one DeepKids unit for Indian homeschooling families with childre
 - `why_maths` on every maths problem; maths must grow out of something the child did in this unit.
 - `context` on every card that could be read cold.
 - `roots` with all its parts (PHILOSOPHY.md), led by a `deep_truth` that grows out of this unit's science and names the habit of thinking it breaks (see the founder's SCI Cards, `ideas/scientists.json`, field `fundamental_truth_what_it_whispers`): exact sources, one honest other view, a practice, open questions never answered for the child.
-- `plan.spine`: the default core path, about 2 sessions (Class 3: 80–90 minutes), chosen by our method, not the textbook: intro or a short notice activity, **one real investigation** (an experiment of 20+ minutes whose result the child doesn't know beforehand; a demonstration or act-out does not count), explanations, roots, quiz (SPEC_UNIT.md, "The spine").
+- No spine and no session limit: the build tiers every part as required, recommended or optional (see SPEC_UNIT.md).
 - Every experiment's `predict` asks for a guess **and the reason for it**. The parent's `say` never explains before the child has said what they think and what they saw (WRITING.md rule 17).
 - `how_we_found_out`: the real discovery story, 80–200 words, with an idea people once held that turned out wrong, and how it was shown wrong.
 - No stock lines: the summary leads with the puzzle, never "This unit is about…"; no "Let's finish like real scientists" (WRITING.md rule 18). Questions about meaning come from the science, not from morals (rule 19). At most half the maths problems are just reading or adding measurements (rule 20).
@@ -34,7 +34,7 @@ You are writing one DeepKids unit for Indian homeschooling families with childre
 - **Life and philosophy:** big questions that connect the science to life, fairness and how we know things. Credit to women and underdogs where the evidence supports it.
 - **Original story:** 600–1300 words, literary, the concept hidden as the key to the turn. Real history is welcome; mark what is imagined in `note`. Do not reuse the water-pourer story or themes listed in `app/content/combined/BRIEF.md`.
 - **Accuracy:** real people, dates, books and findings only. If unsure, leave it out. Put the papers behind surprising claims in `sources.science`.
-- **Videos:** exactly 3. Only use a YouTube id you are sure of; otherwise `"youtube": ""` with `"status": "find-id"` and an honest `check` note.
+- **Videos:** as many as fit the unit, with every fitting Khan Academy video included. Only use a YouTube id you are sure of; otherwise `"youtube": ""` with `"status": "find-id"` and an honest `check` note.
 - **Links and buy:** real sites only (homepages or amazon.in search URLs like the example). Places in India with the city.
 - **Song:** `{"topic_level": "<your topic-level id>", "title": "<a title for the topic's song>", "note": "Topic-level song"}`. No lyrics needed; units of the same topic share one song title.
 - **Art briefs:** every `art` field is a one-sentence picture description (pictures are made later). Charts are data, as in WRITING.md.

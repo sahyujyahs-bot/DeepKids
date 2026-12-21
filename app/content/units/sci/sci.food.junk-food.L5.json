@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is the everyday meaning and the official working term. A later card shows that scientists disagree about where exactly the line should fall.",
    "art": "Two steel plates: one with crisps, a cream biscuit and a cola glass tagged 'energy, sugar, salt, fat', one with sundal, a banana and buttermilk tagged with many small nutrient labels.",
-   "context": "This card says what the word junk food is used for, and gives the measured term that India's food authority uses."
+   "context": "This card says what the word junk food is used for, and gives the measured term that India's food authority uses.",
+   "tier": "req"
   },
   {
    "concept": "What 'little else' means: a potato and a packet of crisps compared",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These are measured values that anyone can check on a label and in India's food tables. There is one account.",
    "art": "A potato with an arrow to a thin slice, a pan of oil with steam rising, and a crisp, with a water drop leaving and an oil drop entering, and the numbers 85 and 540 beneath.",
-   "context": "This card shows with numbers what happens to a food when water is taken out and fat and salt are put in."
+   "context": "This card shows with numbers what happens to a food when water is taken out and fat and salt are put in.",
+   "tier": "req"
   },
   {
    "concept": "How much sugar is a lot: counting in teaspoons",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A cola bottle with fifteen level teaspoons of sugar laid in a row in front of it, and a dotted line after the sixth spoon marked 'a child's day'.",
-   "context": "This card gives you a way to see the sugar on a label, and a mark to compare it with."
+   "context": "This card gives you a way to see the sugar on a label, and a mark to compare it with.",
+   "tier": "req"
   },
   {
    "concept": "How much salt is a lot: sodium on the label, and salt hidden in sweet foods",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The sum that turns sodium into salt is plain chemistry. How low salt intake should go is a real argument among scientists.",
    "art": "A nutrition label with the sodium line circled, an arrow marked 'times 2.5', and a level teaspoon of salt with half of it shaded.",
-   "context": "This card shows how to find the salt on a label, where it is printed under another name."
+   "context": "This card shows how to find the salt on a label, where it is printed under another name.",
+   "tier": "req"
   },
   {
    "concept": "Fats are needed, and one factory-made kind turned out to be harmful",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A tin of solid white fat beside a bottle of liquid oil with a factory arrow between them, and an elderly scientist holding a paper with a drawing of a blood vessel.",
-   "context": "This card says that fat itself is needed, and tells how one man's long effort removed a harmful kind from our food."
+   "context": "This card says that fat itself is needed, and tells how one man's long effort removed a harmful kind from our food.",
+   "tier": "opt"
   },
   {
    "concept": "How packet food is made: foods are taken apart and built again",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "These are standard factory methods described in food engineering books. There is one account of how they work.",
    "art": "A cut-away of an extruder: meal going in at one end, a turning screw, a hot nozzle, and puffed curls shooting out, then a tumbling drum of orange powder and a packet being filled with gas.",
-   "context": "This card takes you inside a snack factory, so that you know how a packet food comes to be."
+   "context": "This card takes you inside a snack factory, so that you know how a packet food comes to be.",
+   "tier": "req"
   },
   {
    "concept": "Processing is old and often good: idli batter, curd and pickle are processed foods",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "That these old methods preserve food and can improve it is well measured. The argument over modern factory foods comes in the next card.",
    "art": "A kitchen shelf with a vessel of risen idli batter, a pot of curd, a jar of lime pickle and a tray of vadam drying in the sun.",
-   "context": "This card stops us from blaming processing itself, by showing the careful processing in every Indian kitchen."
+   "context": "This card stops us from blaming processing itself, by showing the careful processing in every Indian kitchen.",
+   "tier": "opt"
   },
   {
    "concept": "'Ultra-processed food': a useful group, or too wide a net? Scientists disagree",
@@ -168,7 +175,8 @@
     }
    ],
    "art": "Four shelves labelled 1 to 4: fresh vegetables and grains, then oil, salt and sugar, then pickle, paneer and bread, then crisps, cola, instant noodles and a boxed cereal with a question mark.",
-   "context": "This card gives the scientists' own word for heavily made foods, the experiment behind it, and the reasons some scientists reject the word."
+   "context": "This card gives the scientists' own word for heavily made foods, the experiment behind it, and the reasons some scientists reject the word.",
+   "tier": "opt"
   },
   {
    "concept": "Why these foods are hard to stop eating: they are tested on people until they are",
@@ -195,7 +203,8 @@
     }
    ],
    "art": "A row of ten small cups of a drink from pale to dark, people tasting and marking score sheets, and a hill-shaped graph above with a star at the top.",
-   "context": "This card explains why a packet is hard to put down: the food was adjusted, by testing on many people, until it was."
+   "context": "This card explains why a packet is hard to put down: the food was adjusted, by testing on many people, until it was.",
+   "tier": "opt"
   },
   {
    "concept": "Is junk food addictive? Scientists do not agree",
@@ -218,7 +227,8 @@
     }
    ],
    "art": "A child's hand reaching into a packet with a thought bubble showing 'one more', and two scientists on either side each holding up a different sign: 'addiction?' and 'habit?'.",
-   "context": "This card asks whether the strong pull of junk food should be called addiction, and gives both sides."
+   "context": "This card asks whether the strong pull of junk food should be called addiction, and gives both sides.",
+   "tier": "rec"
   },
   {
    "concept": "How junk food is sold: adverts, characters, heroes, shelves and five-rupee packs",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "A shop counter seen from a child's height: bright packets with cartoon faces hanging at eye level, a poster of a cricketer holding a drink, and a tray of small packs marked '₹5'.",
-   "context": "This card lists the ways a packet is made to catch your eye and your pocket money, so that you can spot them."
+   "context": "This card lists the ways a packet is made to catch your eye and your pocket money, so that you can spot them.",
+   "tier": "rec"
   },
   {
    "concept": "Reading the front of a packet: what the claims leave out",
@@ -256,7 +267,8 @@
    "perspectives": [],
    "one_view": "What claims may say is set down in food law, and what they leave out can be checked on the back of the same packet.",
    "art": "The front of a biscuit packet with big words 'Multigrain' and 'Goodness of milk' and pictures of wheat ears, and a magnifying glass over the back showing 'refined wheat flour (maida) 62%'.",
-   "context": "This card teaches you to read the front of a packet as an advertisement, before you turn it over."
+   "context": "This card teaches you to read the front of a packet as an advertisement, before you turn it over.",
+   "tier": "opt"
   },
   {
    "concept": "Reading the back of a packet: ingredient order, per 100 grams, serving size and sugar's other names",
@@ -271,7 +283,8 @@
    "perspectives": [],
    "one_view": "The rules for ingredient order and nutrition tables are fixed by FSSAI and are the same for every maker.",
    "art": "The back of a packet with three parts highlighted and numbered: the ingredient list with the first two words circled, the 'per 100 g' column, and the tiny line 'serving size 30 g'.",
-   "context": "This card teaches the steps for reading the back of any packet, which you use in the Sugar Heap Test."
+   "context": "This card teaches the steps for reading the back of any packet, which you use in the Sugar Heap Test.",
+   "tier": "req"
   },
   {
    "concept": "Stars or warning signs on the front? Countries are still arguing over how to label",
@@ -294,7 +307,8 @@
     }
    ],
    "art": "The same cereal box shown twice: once with a row of three stars on the front, once with two black eight-sided signs reading 'HIGH IN SUGAR' and 'HIGH IN SALT'.",
-   "context": "This card shows a live argument about how India should label packets, with the reasons on each side."
+   "context": "This card shows a live argument about how India should label packets, with the reasons on each side.",
+   "tier": "opt"
   },
   {
    "concept": "Teeth: every sweet snack starts an acid attack, so how often matters more than how much",
@@ -309,7 +323,8 @@
    "perspectives": [],
    "one_view": "The acid curve after sugar has been measured many times since the 1940s. There is one accepted account.",
    "art": "A timeline of one afternoon with three small sweets spaced out and three red acid humps on a tooth, above a second timeline with three sweets together and one hump.",
-   "context": "This card explains how sugar harms teeth, and why the number of times you eat it matters most."
+   "context": "This card explains how sugar harms teeth, and why the number of times you eat it matters most.",
+   "tier": "req"
   },
   {
    "concept": "Energy: quick sugar, and the 'sugar rush' that careful tests cannot find",
@@ -332,7 +347,8 @@
     }
    ],
    "art": "Two line graphs over three hours: a steep spike and dip after a bottle of cola, and a low wide hill after a bowl of sundal, with a child's face under each.",
-   "context": "This card says what quick sugar does to the day's energy, and corrects a popular belief about sugar and behaviour."
+   "context": "This card says what quick sugar does to the day's energy, and corrects a popular belief about sugar and behaviour.",
+   "tier": "opt"
   },
   {
    "concept": "Body weight: easy energy, sugar in drinks, and why bodies differ",
@@ -355,7 +371,8 @@
     }
    ],
    "art": "A glass of sweet drink beside a plate with the same energy as two idlis and sambar, with a stomach outline that is nearly empty under the drink and comfortably filled under the plate.",
-   "context": "This card explains how junk food can add to body weight, and says plainly that bodies differ and that no body should be shamed."
+   "context": "This card explains how junk food can add to body weight, and says plainly that bodies differ and that no body should be shamed.",
+   "tier": "opt"
   },
   {
    "concept": "Fat or sugar? A fifty-year argument among scientists, and who paid for one side",
@@ -382,7 +399,8 @@
     }
    ],
    "art": "Two scientists at opposite ends of a table, one holding a pat of butter and one a sugar cube, and behind them a hand passing an envelope to a third person writing a paper.",
-   "context": "This card tells how scientists argued over fat and sugar, and how money bent the argument, so that you learn to ask who paid."
+   "context": "This card tells how scientists argued over fat and sugar, and how money bent the argument, so that you learn to ask who paid.",
+   "tier": "rec"
   },
   {
    "concept": "Traditional snacks and packet snacks: the same nutrients, a different place in life",
@@ -409,7 +427,8 @@
     }
    ],
    "art": "A festival plate with murukku, laddu and Mysore pak beside a row of bright packets, with a calendar above the plate showing two marked festival days and a calendar above the packets with every day marked.",
-   "context": "This card compares traditional and packet snacks without favouring either, and names what truly differs."
+   "context": "This card compares traditional and packet snacks without favouring either, and names what truly differs.",
+   "tier": "rec"
   },
   {
    "concept": "How to choose: often foods and sometimes foods, and no forbidden foods",
@@ -437,7 +456,8 @@
     }
    ],
    "art": "A child pouring a small heap of crisps from a packet into a steel bowl and folding the packet shut, with a banana and a tumbler of buttermilk on the same table.",
-   "context": "This card gives a way to choose snacks that depends on how much and how often, with no food and no person called bad."
+   "context": "This card gives a way to choose snacks that depends on how much and how often, with no food and no person called bad.",
+   "tier": "rec"
   },
   {
    "concept": "Who should decide what is sold? Taxes, school rules and personal choice",
@@ -460,7 +480,8 @@
     }
    ],
    "art": "A balance with a family holding a shopping bag on one side and a government building with a label, a coin and a school gate sign on the other.",
-   "context": "This card asks who is responsible for what we eat, the person or the society, and shows what some places have tried."
+   "context": "This card asks who is responsible for what we eat, the person or the society, and shows what some places have tried.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -871,7 +892,7 @@
    "term": "Flavourist",
    "meaning": "A chemist who mixes flavours.",
    "example": "A flavourist builds the 'tomato' or 'cheese' taste of a snack.",
-   "art": "A simple labelled drawing of this scene: A flavourist builds the 'tomato' or 'cheese' taste of a snack."
+   "art": "A laboratory bench with small glass bottles, a dropper and a strip of paper being sniffed, and beside it a packet of tomato-flavoured chips with a red tomato drawn on it. A tiny arrow from a bottle to the packet. Label: 'flavour'. No people."
   },
   {
    "term": "Microbe",
@@ -895,7 +916,7 @@
    "term": "Ultra-processed food",
    "meaning": "A factory product made mostly from parts taken out of foods, with flavours, colours and other substances that home kitchens do not use. Scientists still argue about how useful this group is.",
    "example": "Many packet snacks and fizzy drinks are called ultra-processed.",
-   "art": "A simple labelled drawing of this scene: Many packet snacks and fizzy drinks are called ultra-processed."
+   "art": "A table showing packet snacks and a fizzy-drink bottle on one side, and on the other side raw foods: a potato, a tomato and a pod of corn. A bracket over the packets with the label 'ultra-processed'. Clear flat colours."
   },
   {
    "term": "Bliss point",
@@ -907,7 +928,7 @@
    "term": "Craving",
    "meaning": "A strong wish for a particular food.",
    "example": "A craving for something salty may come on a long afternoon.",
-   "art": "A simple labelled drawing of this scene: A craving for something salty may come on a long afternoon."
+   "art": "A school bag and a clock showing mid-afternoon, with a small thought bubble above them holding a bowl of salty roasted peanuts, and a drawn empty stomach shape below. Label: 'craving'. Simple notebook style, objects only."
   },
   {
    "term": "Addiction",
@@ -919,13 +940,13 @@
    "term": "Marketing",
    "meaning": "Everything a company does to make people want and buy a product, apart from making it.",
    "example": "Bright packets, cartoons and cricket stars are marketing.",
-   "art": "A simple labelled drawing of this scene: Bright packets, cartoons and cricket stars are marketing."
+   "art": "A brightly coloured snack packet at the centre, with a cartoon face, a cricket bat and a star drawn on it, and small label arrows pointing to each: 'cartoon', 'cricketer', 'bright colours'. Plain background."
   },
   {
    "term": "Advert",
    "meaning": "A message that is paid for, to make you want something.",
    "example": "A cricketer drinking a cola in a TV advert is paid to do it.",
-   "art": "A simple labelled drawing of this scene: A cricketer drinking a cola in a TV advert is paid to do it."
+   "art": "PERSON: A television set showing a cricketer in a blue shirt holding up a bottle of cola, with a small rupee note drawn beside the screen to show he is paid. Label: 'advert'. Simple scene."
   },
   {
    "term": "Claim",
@@ -979,7 +1000,7 @@
    "term": "Saliva",
    "meaning": "The wet liquid in the mouth that washes acid away and puts mineral back on teeth.",
    "example": "Saliva helps your teeth recover between snacks.",
-   "art": "A simple labelled drawing of this scene: Saliva helps your teeth recover between snacks."
+   "art": "A single clean tooth drawn large in cut-away, with a few small drops labelled 'saliva' washing over its surface and tiny mineral dots settling on it. A small arrow from a drop to the tooth. Calm colours."
   },
   {
    "term": "Bacteria",
@@ -1009,7 +1030,7 @@
    "term": "Sweetener",
    "meaning": "A substance that tastes sweet but holds little or no energy, used instead of sugar.",
    "example": "Many 'diet' drinks use a sweetener.",
-   "art": "A simple labelled drawing of this scene: Many 'diet' drinks use a sweetener."
+   "art": "A glass bottle of 'diet' drink beside a small pile of sugar spoonfuls and a tiny pinch of white powder drawn as the sweetener, joined by an equals-like sweet taste symbol (a smiling tongue). Labels: 'sugar', 'sweetener'."
   },
   {
    "term": "Tax",
@@ -1153,7 +1174,8 @@
      "parent": "The test shows how much sugar and salt are in a packet. It does not say a food is bad, how much a person eats, or what else is in the packet. The numbers also vary between brands. Ask what else the child would test, for example the same drink from two makers.",
      "think": "Why is it different to see the sugar than to read a number?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sugar Heap Test: how much sugar and salt is in a packet?\": packets or bottles with labels from your kitchen, sugar, salt, teaspoon and a knife, small katoris or saucers, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1264,7 +1286,8 @@
      "parent": "A company tests many more people, and also tests salt, fat and crunch. The test cannot show whether liking a taste is good or bad, or how taste changes if a person eats less sugar for a while. Ask what else the child would test.",
      "think": "If people can learn to like less sweet food, what would happen to the 'bliss point' over time?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bliss Point Test: how sweet is 'just right'?\": clear plastic glasses or steel katoris, water, juice of one lemon, sugar, teaspoon, paper labels with the letters A, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1343,7 +1366,8 @@
      "parent": "Serving sizes are the maker's choice. Count the servings in the packet and multiply the serving column by that number to get the whole packet. The per 100 grams column is the fair way to compare two packets.",
      "think": "Why would a maker choose a small serving size?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: two packets of biscuits with their back labels turned up and lines of small print visible, a blank sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1424,7 +1448,8 @@
      "parent": "There is no winner. A fair comparison names both likenesses and differences. Tradition does not make a snack light, and a packet does not make it bad. Both can be eaten in a way that suits the day.",
      "think": "What would you want to know before saying which is better for a school lunchbox?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Snack face-off: a home snack and a packet snack, compared fairly\": packet snack with a label, traditional snack that your family knows, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1501,7 +1526,8 @@
      "parent": "A plain version is not a rule. The advert tells how the food will make you feel, and the plain version tells what is in it. Both are true in different ways. The test cannot show how much adverts change what a person chooses.",
      "think": "Is an advert lying if every word is true but it leaves things out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Advert watch: how snacks and drinks try to be noticed\": children's channel or a cricket match, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1582,7 +1608,8 @@
      "parent": "Eating fast or while distracted means a person may notice less. Slow practice is one tool among many, and nobody needs to eat this way every time.",
      "think": "When might you like to eat slowly, and when might you not need to?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slow eating: one piece, five minutes\": one small piece of any snack your family has, clock or a watch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1684,7 +1711,8 @@
      "parent": "Hunger is only one of the reasons that people eat. Boredom, company, the time of day and adverts also matter. The diary cannot show what is good or bad for a child. It shows a pattern, and a pattern is something the family can talk about.",
      "think": "If you could change one small thing about your snack pattern, what would it be, and who might help you?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: an open notebook with a week's grid of empty boxes drawn on the page, and a pencil lying across it, with a few small snack packets and a banana at the edge. Bright, simple, clear notebook style, objects only."
   }
  ],
  "challenges": [
@@ -1790,7 +1818,8 @@
     "Use bars of three different heights side by side for sugar, salt and fat, with a line across at the 'high' level.",
     "Use a face with a mouth that grows wider for more sugar. Test whether children and grown-ups read it the same way."
    ],
-   "your_turn": "Design a sign for a drink instead of biscuits. Test it on three people. Write one thing it does well and one thing it hides."
+   "your_turn": "Design a sign for a drink instead of biscuits. Test it on three people. Write one thing it does well and one thing it hides.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A label a child can read in three seconds\": paper and a ruler, coloured pencils or pens, clock or phone timer, these three packets. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -1878,7 +1907,8 @@
     "Mix puffed rice with sundal and a squeeze of lemon, with a few curry leaves on top.",
     "Make two bowls, a sweet mix and a salty mix, and let each taster choose."
    ],
-   "your_turn": "Design your own mix for a school picnic. Write the ingredients, the cost of a handful, the average score from three tasters and one thing you would change."
+   "your_turn": "Design your own mix for a school picnic. Write the ingredients, the cost of a handful, the average score from three tasters and one thing you would change.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A snack mix that is tasty, cheap and needs no stove\": ready-to-eat ingredients such as roasted chana, bowl and a spoon, paper and a pencil, small kitchen scale or a cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1913,7 +1943,11 @@
      "items": [
       {
        "f": "Idli with sambar for breakfast.",
-       "b": "Often. MADE HOW: the batter is fermented, and the plate brings grain, dal and vegetables together."
+       "b": "Often. MADE HOW: the batter is fermented, and the plate brings grain, dal and vegetables together.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A 600 millilitre bottle of cola, all drunk by one person.",
@@ -1929,7 +1963,11 @@
       },
       {
        "f": "A handful of roasted chana.",
-       "b": "Often. WITH WHAT: protein and fibre come with the energy."
+       "b": "Often. WITH WHAT: protein and fibre come with the energy.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Instant noodles for dinner a few times a week.",
@@ -1937,15 +1975,27 @@
       },
       {
        "f": "A jalebi at a festival.",
-       "b": "Sometimes. OFTEN: a jalebi is fried and soaked in syrup, high in fat and sugar, and its place is the festival."
+       "b": "Sometimes. OFTEN: a jalebi is fried and soaked in syrup, high in fat and sugar, and its place is the festival.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tender coconut water on a hot day.",
-       "b": "Often. It gives water and a little natural sweetness, with no sugar added."
+       "b": "Often. It gives water and a little natural sweetness, with no sugar added.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Murukku made at home for Diwali.",
-       "b": "Sometimes. MADE HOW: fried and salty, like a packet snack by the numbers, and its place is the festival, made and shared."
+       "b": "Sometimes. MADE HOW: fried and salty, like a packet snack by the numbers, and its place is the festival, made and shared.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of murukku from a shop, eaten every afternoon.",
@@ -1953,55 +2003,107 @@
       },
       {
        "f": "Two cream biscuits with tea.",
-       "b": "Sometimes. AMOUNT: two biscuits hold about 2 teaspoons of sugar, so two is different from half a packet."
+       "b": "Sometimes. AMOUNT: two biscuits hold about 2 teaspoons of sugar, so two is different from half a packet.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of sundal at the beach.",
-       "b": "Often. WITH WHAT: pulses bring protein and fibre, and coconut and spices add taste."
+       "b": "Often. WITH WHAT: pulses bring protein and fibre, and coconut and spices add taste.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mango milkshake with sugar added.",
-       "b": "It depends. AMOUNT: ripe mango and milk bring nutrients, and the added sugar is the part to look at."
+       "b": "It depends. AMOUNT: ripe mango and milk bring nutrients, and the added sugar is the part to look at.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ripe mango eaten whole in season.",
-       "b": "Often, in season. WITH WHAT: the sugar comes wrapped in fibre, and the mango brings vitamins."
+       "b": "Often, in season. WITH WHAT: the sugar comes wrapped in fibre, and the mango brings vitamins.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A malt drink powder stirred into milk.",
-       "b": "It depends. WITH WHAT: the milk is nourishing, and many powders are mostly sugar. Read the back of the tin."
+       "b": "It depends. WITH WHAT: the milk is nourishing, and many powders are mostly sugar. Read the back of the tin.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of banana chips.",
-       "b": "Sometimes. MADE HOW: banana chips are fried in oil, so they are high in fat, and they keep for months."
+       "b": "Sometimes. MADE HOW: banana chips are fried in oil, so they are high in fat, and they keep for months.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A groundnut chikki.",
-       "b": "It depends. WITH WHAT: jaggery is a free sugar, and the groundnuts add protein. A small piece is a treat."
+       "b": "It depends. WITH WHAT: jaggery is a free sugar, and the groundnuts add protein. A small piece is a treat.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A boiled egg.",
-       "b": "Often. WITH WHAT: it brings protein and other nutrients with little sugar or salt."
+       "b": "Often. WITH WHAT: it brings protein and other nutrients with little sugar or salt.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gulab jamun at a wedding.",
-       "b": "Sometimes. OFTEN: it is fried and soaked in syrup, high in fat and sugar, and the wedding makes it a celebration."
+       "b": "Sometimes. OFTEN: it is fried and soaked in syrup, high in fat and sugar, and the wedding makes it a celebration.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of carton juice every morning.",
-       "b": "Sometimes. AMOUNT and OFTEN: juice has the sugar of fruit with the fibre taken out, so it is quick sugar. A whole fruit is different."
+       "b": "Sometimes. AMOUNT and OFTEN: juice has the sugar of fruit with the fibre taken out, so it is quick sugar. A whole fruit is different.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A samosa from a street stall.",
-       "b": "Sometimes. MADE HOW: a samosa is fried pastry, so it is high in fat, and one now and then is fine."
+       "b": "Sometimes. MADE HOW: a samosa is fried pastry, so it is high in fat, and one now and then is fine.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of curd rice at lunch.",
-       "b": "Often. WITH WHAT: grain and curd together bring energy, protein and calcium."
+       "b": "Often. WITH WHAT: grain and curd together bring energy, protein and calcium.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chocolate bar as a birthday treat.",
-       "b": "Sometimes. OFTEN: a special-day treat is a small part of a whole pattern of eating."
+       "b": "Sometimes. OFTEN: a special-day treat is a small part of a whole pattern of eating.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bag of puffed corn snack, eaten from the packet in front of a screen.",

@@ -108,7 +108,8 @@
     "A pair of sarus cranes bow and leap together in a wet field."
    ],
    "perspectives": [],
-   "art": "A balcony wall with one pigeon bowing and turning, and another pigeon watching with her head tilted."
+   "art": "A balcony wall with one pigeon bowing and turning, and another pigeon watching with her head tilted.",
+   "tier": "req"
   },
   {
    "concept": "Finding your own species",
@@ -121,7 +122,8 @@
     "A female cricket walks towards the chirp pattern of her own species."
    ],
    "perspectives": [],
-   "art": "A pond at night with two kinds of frog calling, and a female frog swimming towards the one of her own kind."
+   "art": "A pond at night with two kinds of frog calling, and a female frog swimming towards the one of her own kind.",
+   "tier": "req"
   },
   {
    "concept": "Displays of colour and shape",
@@ -134,7 +136,8 @@
     "A fan-throated lizard flicks out a bright throat fan on a stone."
    ],
    "perspectives": [],
-   "art": "A bright yellow male bullfrog with two blue throat sacs sitting in shallow rainwater beside a dull green female."
+   "art": "A bright yellow male bullfrog with two blue throat sacs sitting in shallow rainwater beside a dull green female.",
+   "tier": "req"
   },
   {
    "concept": "Songs and calls",
@@ -147,7 +150,8 @@
     "A pair of sarus cranes call together in a duet."
    ],
    "perspectives": [],
-   "art": "A magpie robin singing on a rooftop water tank at dawn, with a second magpie robin listening from a nearby wire."
+   "art": "A magpie robin singing on a rooftop water tank at dawn, with a second magpie robin listening from a nearby wire.",
+   "tier": "rec"
   },
   {
    "concept": "Dances",
@@ -160,7 +164,8 @@
     "A pair of great crested grebes shake their heads at each other on a lake."
    ],
    "perspectives": [],
-   "art": "Two sarus cranes in a flooded field, one leaping with wings spread and the other bowing low."
+   "art": "Two sarus cranes in a flooded field, one leaping with wings spread and the other bowing low.",
+   "tier": "rec"
   },
   {
    "concept": "Nests and gifts",
@@ -173,7 +178,8 @@
     "A male kingfisher offers a small fish to a female."
    ],
    "perspectives": [],
-   "art": "A male baya weaver with a yellow head hanging under a half-built grass nest, with a brown female perched on the rim looking in."
+   "art": "A male baya weaver with a yellow head hanging under a half-built grass nest, with a brown female perched on the rim looking in.",
+   "tier": "rec"
   },
   {
    "concept": "Who chooses, and what the chooser learns",
@@ -186,7 +192,8 @@
     "A bright female painted-snipe displays to a duller male."
    ],
    "perspectives": [],
-   "art": "A peahen walking along a line of three displaying peacocks, with small footprints showing that she has already passed two of them."
+   "art": "A peahen walking along a line of three displaying peacocks, with small footprints showing that she has already passed two of them.",
+   "tier": "req"
   },
   {
    "concept": "A display has a cost",
@@ -199,7 +206,8 @@
     "A peacock sheds his whole train after the breeding season."
    ],
    "perspectives": [],
-   "art": "A calling frog in a pool at night with a bat swooping down towards the sound."
+   "art": "A calling frog in a pool at night with a bat swooping down towards the sound.",
+   "tier": "rec"
   },
   {
    "concept": "Courtship follows the seasons",
@@ -212,7 +220,8 @@
     "Baya weavers start to weave when the grass grows long."
    ],
    "perspectives": [],
-   "art": "A peacock displaying on a low wall under dark rain clouds, with the first raindrops falling."
+   "art": "A peacock displaying on a low wall under dark rain clouds, with the first raindrops falling.",
+   "tier": "rec"
   },
   {
    "concept": "Many ways to pair and raise young",
@@ -225,7 +234,8 @@
     "A male bronze-winged jacana leads the chicks across lotus leaves."
    ],
    "perspectives": [],
-   "art": "Four small scenes in one frame: a hornbill passing fruit into a slit in a tree, a peahen with chicks, a jacana father with chicks on lotus leaves, and two albatrosses sitting beside one chick."
+   "art": "Four small scenes in one frame: a hornbill passing fruit into a slit in a tree, a peahen with chicks, a jacana father with chicks on lotus leaves, and two albatrosses sitting beside one chick.",
+   "tier": "rec"
   },
   {
    "concept": "Why do choosers like what they like?",
@@ -250,7 +260,8 @@
      "explanation": "A chooser's eyes, ears and brain were already tuned to notice some things, such as the colour of ripe fruit. A display that matches what the senses already notice gets more attention."
     }
    ],
-   "art": "A peahen with three thought bubbles above her: a healthy chick, a shimmering feather, and a bright berry."
+   "art": "A peahen with three thought bubbles above her: a healthy chick, a shimmering feather, and a bright berry.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -397,7 +408,7 @@
   ],
   "art": [
    "A girl of nine holding a palm-leaf box whose bottom has come open, with her grandmother's hand still on one strip.",
-   "A palmyra tree leaning over an old stone well beside green paddy, with six half-built helmet-shaped grass nests hanging from its leaves.",
+   "A palmyra tree leaning over an old stone well beside green paddy, with six half-built helmet-shaped grass nests hanging from its leaves. A weaver bird working at one nest. Warm afternoon light.",
    "A brown female weaver bird inside a half-built nest, pulling a strand with her beak, while a yellow-headed male hangs below and waits.",
    "The girl and her grandmother sitting on a raised veranda with strips of palm leaf, the grandmother laughing."
   ]
@@ -433,27 +444,51 @@
      "items": [
       {
        "f": "Indian bullfrog",
-       "b": "1, 1, 1. One knock, wait, one knock, wait, one knock."
+       "b": "1, 1, 1. One knock, wait, one knock, wait, one knock.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-00.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Field cricket",
-       "b": "3, 3. Three quick knocks, wait, three quick knocks."
+       "b": "3, 3. Three quick knocks, wait, three quick knocks.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-01.jpg",
+        "credit": "Hopeland, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Koel",
-       "b": "2, 2, 2. Two quick knocks, wait, two quick knocks, wait, two quick knocks."
+       "b": "2, 2, 2. Two quick knocks, wait, two quick knocks, wait, two quick knocks.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-02.jpg",
+        "credit": "haemanthus, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "House gecko",
-       "b": "5. Five quick knocks with no wait."
+       "b": "5. Five quick knocks with no wait.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-03.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Magpie robin",
-       "b": "1, 2, 3. One knock, wait, two quick knocks, wait, three quick knocks."
+       "b": "1, 2, 3. One knock, wait, two quick knocks, wait, three quick knocks.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-04.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Tailorbird",
-       "b": "4, 1. Four quick knocks, wait, one knock."
+       "b": "4, 1. Four quick knocks, wait, one knock.",
+       "img": {
+        "src": "media/cards/courtship-and-mates-L4-g1-0-05.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       }
      ]
     },
@@ -864,7 +899,8 @@
      "think": "If you took 8 dots off the 16-spot train, would the same choosers still pick it?",
      "context": "This is the last step of the Eyespot Test. You say what your counts show about spots and choosers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eyespot Test: does one change alter what choosers pick?\": sheets of the same plain paper, round sticker bindis of one size and one colour. You can also draw the dots with one felt pen, table or a clear patch of floor, pencil and a notebook page, choosers: people at home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1068,7 +1104,8 @@
      "think": "A long tail makes flying harder. So why do male widowbirds still grow one?",
      "context": "This is the last step of the Long Tail Test. You compare the middle distances and say what the tail did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Long Tail Test: does a long tail make flying harder?\": sheet of A4 paper or a page from a large notebook, strips of newspaper, sticky tape, longest clear room or corridor in your home, start line, something, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1147,7 +1184,8 @@
      ],
      "context": "This is the last step of Pigeon Watch. You compare the number of bows with the number of times the other pigeon stayed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pigeon Watch: ten minutes at the window\": window, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1236,7 +1274,8 @@
      "parent": "A pair of cranes must take turns on the eggs and guard the chick together. Many scientists think that dancing together helps to keep the pair bond strong.",
      "context": "This is the last step of Dance in Step. You compare your two rounds and say what helped you keep in step."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dance in Step: can two partners learn to move as one?\": clear patch of floor, phone, handkerchief or a small towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1317,7 +1356,8 @@
      "parent": "In a forest there are few blue things: some feathers, berries and flowers. Male bowerbirds also steal blue things from each other. Near towns they now collect blue bottle caps and straws, which are easy to find. In your home blue plastic may be common too. Whatever you found is the result.",
      "context": "This is the last step of the Blue Hunt. You arrange a display of your rarer colour and have it inspected."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blue Hunt: collect like a bowerbird\": mat, timer or a phone, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1412,7 +1452,8 @@
      "parent": "In most places the morning count is clearly higher. Scientists call this the dawn chorus. They have several explanations, and they do not yet agree on one. In the breeding season the difference is largest.",
      "context": "This is day 3 of the Morning Song Count. You compare the morning counts with the midday counts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Morning Song Count: three days at the window\": window or a balcony, clock or a phone timer, notebook page with a table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1515,7 +1556,8 @@
      "parent": "Praise a clear account of what failed as much as a display that worked.",
      "context": "This is the last step of Open and Shut. You improve your display and test it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Open and Shut: build a display that you can hide\": two sheets of paper, crayons, sticky tape, scissors, plain bedsheet or a plain wall, watcher. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2300,11 +2342,10 @@
   {
    "title": "A peacock raising and shaking his train, with the rustling sound",
    "channel": "",
-   "youtube": "",
-   "status": "find-id",
+   "youtube": "LqIGed59qbI",
    "mins": 4,
    "why": "To see and hear the shaking of the train, which a still photo cannot show.",
-   "check": "No address yet. Find a clip from a nature channel or a zoo, filmed with sound. Check that it shows a peahen nearby, and that it does not call the train a tail."
+   "check": "Found by YouTube search: \"Watch: Peacocks Shake and Rattle to Attract Females | ScienceTake\" by The New York Times. Title checked automatically; a parent may still preview it."
   },
   {
    "title": "A white-spotted pufferfish making his circle in the sand",

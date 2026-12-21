@@ -27,7 +27,7 @@
    "term": "Liquid",
    "meaning": "A liquid keeps its size but takes the shape of its container. Its particles touch each other and slide past each other.",
    "example": "Water takes the shape of a tumbler and keeps the same amount.",
-   "art": "Water in a tumbler and in a bowl, with a zoomed-in circle showing close, jumbled particles."
+   "art": "A tumbler of water on the left and a wide bowl of water on the right, the same amount in each, each taking its container's shape. A zoomed-in circle on the tumbler shows round particles touching, packed close and jumbled."
   },
   {
    "term": "Force",
@@ -39,7 +39,7 @@
    "term": "Pressure",
    "meaning": "Pressure is how hard something pushes on each small part of a surface. A big force on a tiny area makes a big pressure.",
    "example": "A pin goes into a notice board easily, because all the push of your thumb is on its tiny point.",
-   "art": "A pin and a thumbtack pushed into a board, with arrows showing the push on the point."
+   "art": "Two items side by side lying on a wooden notice board: a sharp pin and a flat thumbtack, each pushed in. Equal arrows push on their blunt tops, and tiny arrows at the pin tip show all the push on one small point. Label: pressure."
   },
   {
    "term": "Depth",
@@ -63,31 +63,31 @@
    "term": "Level",
    "meaning": "The level of a liquid is the height of its top surface. Water that can flow freely settles to the same level everywhere it is joined.",
    "example": "The water in the spout of a kettle stands as high as the water inside the kettle.",
-   "art": "A kettle with a line across its spout and its body at the same height."
+   "art": "A steel kettle seen from the side with a transparent cut so the water inside shows. The water in the spout stands exactly as high as the water in the body, joined by one level dotted line across both. Label: same level."
   },
   {
    "term": "Overhead tank",
    "meaning": "An overhead tank is a big water tank high on a roof. It sends water down to the taps below by the push of its own water.",
    "example": "Many homes in India have a plastic tank on the terrace.",
-   "art": "A black plastic water tank on a terrace with a pipe going down the side of the building."
+   "art": "A black plastic water tank standing on the flat terrace roof of an Indian apartment building, with a pipe running down the side of the building wall to taps on the floors below. Small blue arrows show water flowing downward. Label: overhead tank."
   },
   {
    "term": "Hydraulic",
    "meaning": "Hydraulic means worked by a liquid in a closed pipe. A push at one end moves something at the other end.",
    "example": "A car's brakes are hydraulic. Your foot pushes a liquid, and the liquid pushes the brakes.",
-   "art": "A foot pressing a brake pedal with a tube of liquid to a wheel."
+   "art": "A side view of a car's brake: a pedal on the left pushed by a foot, a thin tube full of blue liquid running along, and a wheel brake on the right. Arrows show the push moving through the liquid to the wheel. Label: hydraulic."
   },
   {
    "term": "Piston",
    "meaning": "A piston is a plunger that fits tightly in a tube and moves in and out. The plunger of a syringe is a piston.",
    "example": "The plunger of a syringe or a bicycle pump is a piston.",
-   "art": "A syringe with its plunger labelled piston."
+   "art": "A clear plastic syringe seen from the side, with a plunger fitted tight inside the tube and a little water in it. A bracket and label point to the plunger saying piston. A small arrow shows it sliding in and out."
   },
   {
    "term": "Dam",
    "meaning": "A dam is a wall built across a river to hold water back.",
    "example": "Mettur Dam holds back the Kaveri river in Tamil Nadu.",
-   "art": "A concrete dam across a river with water behind it."
+   "art": "A tall concrete dam wall built across a river in a green valley. A big blue lake of water stands behind the wall on one side, and a thin stream runs below on the other. Label: dam, with water held back."
   },
   {
    "term": "Incompressible",
@@ -99,7 +99,7 @@
    "term": "Air pressure",
    "meaning": "Air pressure is the push of the air on everything. We live at the bottom of a deep sea of air, so it pushes on us all the time.",
    "example": "Air pressure pushes the juice up a straw when you drink.",
-   "art": "A glass of juice with a straw and arrows from the air pushing down on the juice."
+   "art": "A glass of orange juice with a straw standing in it. Large arrows from the air above point down onto the surface of the juice in the glass, while the juice rises up the straw. Label: air pressure."
   },
   {
    "term": "Siphon",
@@ -111,7 +111,7 @@
    "term": "Fair test",
    "meaning": "A fair test changes only one thing and keeps everything else the same, so that you know what made the difference.",
    "example": "To test the three holes, the bottle, the water and the stool stay the same, and only the height of the hole changes.",
-   "art": "Three bottles with holes at different heights, standing on the same stool."
+   "art": "Three identical plastic bottles standing on one stool, each with a hole at a different height: low, middle and high. Water jets out of each, the lowest jetting furthest. Label: fair test, with all else the same."
   },
   {
    "term": "Blood pressure",
@@ -123,7 +123,7 @@
    "term": "Mason",
    "meaning": "A mason is a builder who lays bricks and stones. Masons need walls and floors that are level.",
    "example": "A mason uses a water level to check that two ends of a wall are at the same height.",
-   "art": "A mason with a trowel at a wall, holding a clear hose with water in it."
+   "art": "PERSON: A mason in a plain shirt on a building site, standing by a half-built brick wall with a trowel in one hand and holding a long clear hose half full of water in the other, checking two ends are level."
   }
  ],
  "explanations": [
@@ -139,7 +139,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in circle of liquid, with touching particles in a jumble and short arrows showing them sliding.",
-   "context": "This card says what a liquid is like at the level of particles, because the rest of the unit builds on it."
+   "context": "This card says what a liquid is like at the level of particles, because the rest of the unit builds on it.",
+   "tier": "req"
   },
   {
    "concept": "Pressure: the push on each small bit of a surface",
@@ -153,7 +154,8 @@
    ],
    "perspectives": [],
    "art": "A girl standing on one foot and on two feet on soft sand, with deeper footprints for one foot.",
-   "context": "This card explains what pressure means."
+   "context": "This card explains what pressure means.",
+   "tier": "req"
   },
   {
    "concept": "Water pushes on everything it touches, in every direction",
@@ -167,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A bottle with four holes in a ring, and water jets leaving straight out in four directions.",
-   "context": "This card explains that a liquid pushes in every direction, not only downwards."
+   "context": "This card explains that a liquid pushes in every direction, not only downwards.",
+   "tier": "req"
   },
   {
    "concept": "Pressure grows with depth",
@@ -181,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A tall tank with arrows of push on its side, short arrows near the top and long arrows near the bottom.",
-   "context": "This card explains why pressure goes up with depth."
+   "context": "This card explains why pressure goes up with depth.",
+   "tier": "req"
   },
   {
    "concept": "Depth matters, not the amount or the shape",
@@ -195,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A thin tall tube and a wide tank of the same water depth, both showing the same arrow on the bottom.",
-   "context": "This card explains the surprising rule that depth, and not the amount, sets the push."
+   "context": "This card explains the surprising rule that depth, and not the amount, sets the push.",
+   "tier": "rec"
   },
   {
    "concept": "Water finds its own level",
@@ -209,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A U-shaped clear hose with a wide funnel on one end and a thin end on the other and the water at the same height in both.",
-   "context": "This card explains why water settles at the same level."
+   "context": "This card explains why water settles at the same level.",
+   "tier": "rec"
   },
   {
    "concept": "Why the top-floor tap runs slowly",
@@ -223,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "A tall building with a roof tank, and thick arrows of water push at the ground-floor tap and thin ones at the top-floor tap.",
-   "context": "This card explains why taps in tall buildings run at different strengths."
+   "context": "This card explains why taps in tall buildings run at different strengths.",
+   "tier": "rec"
   },
   {
    "concept": "Dams and pipes: stronger at the bottom",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A dam with a thick base and a thin top, and arrows of water pressure that get longer towards the bottom.",
-   "context": "This card explains why the walls of dams are wide at the bottom."
+   "context": "This card explains why the walls of dams are wide at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "A push on trapped liquid goes everywhere",
@@ -251,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "Two syringes joined by a tube of coloured water, a small piston on the left and a wide piston on the right.",
-   "context": "This card explains how a push passes through a closed liquid, and how machines use it."
+   "context": "This card explains how a push passes through a closed liquid, and how machines use it.",
+   "tier": "rec"
   },
   {
    "concept": "Why a liquid passes on a push but a bubble does not",
@@ -265,7 +274,8 @@
    ],
    "perspectives": [],
    "art": "A pipe of liquid with a squashed air bubble in the middle, and a push arrow weaker on the far side of the bubble.",
-   "context": "This card explains why air bubbles spoil a hydraulic machine."
+   "context": "This card explains why air bubbles spoil a hydraulic machine.",
+   "tier": "rec"
   },
   {
    "concept": "Pressure in the body and the deep sea",
@@ -279,7 +289,8 @@
    ],
    "perspectives": [],
    "art": "A diver sinking through the sea with arrows of push getting bigger, and a deep-sea fish at the bottom.",
-   "context": "This card explains how pressure affects living bodies."
+   "context": "This card explains how pressure affects living bodies.",
+   "tier": "rec"
   },
   {
    "concept": "How does a siphon work?",
@@ -302,7 +313,8 @@
     }
    ],
    "art": "A drum with a tube going over its rim and down into a bucket, and a question mark over the top of the tube.",
-   "context": "This card is about a real argument among scientists: is a siphon driven by air pressure, or by the water pulling itself along?"
+   "context": "This card is about a real argument among scientists: is a siphon driven by air pressure, or by the water pulling itself along?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -484,7 +496,7 @@
   ],
   "art": [
    "A tall apartment block in Kochi with a black water tank on the roof, a girl at a fifth-floor window and coconut palms below.",
-   "A thin thread of water from a tap into a bucket on the fifth floor, with a grandmother standing patiently behind.",
+   "PERSON: A fifth-floor flat kitchen. A thin thread of water from a tap falls slowly into a plastic bucket, while a grandmother in a cotton sari stands patiently behind with folded hands. Morning light comes through the window.",
    "A boy on the ground floor opening a tap, with water leaping out and splashing his shirt.",
    "A girl and a tall quiet man looking into a big open black tank on the roof, with only a shallow pool of water at the bottom.",
    "A girl in a meeting hall holding a plastic bottle over a bucket, with three jets of water and a ring of surprised faces."
@@ -914,7 +926,8 @@
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: the push of water is bigger when the water is deeper. What I saw: the lowest hole squirted the farthest, and the jets got shorter when the water was lower. Why: the push comes from the weight of the water above, and deeper holes have more water above them. For the last question: the jets would be the same. Only the depth of the water above each hole matters. The width of the bottle does not change the push.",
      "think": "If the bottle were twice as wide but held the same depth of water, do you think the jets would be longer, shorter or the same? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Jets: how far does water squirt from holes at three heights?\": clear plastic bottle, compass point, masking tape: one strip long enough, stool, tape measure or long ruler, jug of water, bathroom. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1109,7 +1122,8 @@
      "parent": "This is claim, evidence and reasoning. A good answer sounds like this. What I think: water in joined containers settles at the same level, whatever their width. What I saw: the two marks were within a few millimetres, the funnel made no difference, and the bubble spoiled it. Why: water at the same depth has the same push, so if one side were higher it would be pushed down until the push was equal. For the last question: a mason holds one end of the hose at the top of each wall and waits until the water is still. If the water stands at the same height in both ends, the two walls are level. If not, the wall with the lower water level is the higher one.",
      "think": "How could a mason use this hose to check that the tops of two walls in a house are at the same height?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Level: mark a level line on a wall with a hose\": clear plastic hose about 4 metres long, bucket or large bowl of water, kitchen funnel, masking tape, tape measure, helper, long wall with a flat floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1216,7 +1230,8 @@
      "think": "Name two things, besides the height of the tap, that could change how fast it fills a bottle.",
      "parent": "The answer is no, it was not a fully fair test. Taps have pipes of different widths and different designs. Other taps may also be open at the same time. To make it fairer, close all the other taps. Then time the same tap at a busy time and at a quiet time. Two things besides height that change the speed are the width of the pipe and how many other taps are open."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tap Survey: which tap fills a litre the fastest?\": 1 litre bottle or measuring jug, stopwatch or a phone timer, bucket, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1340,7 +1355,8 @@
      },
      "think": "Where else have you seen a push travel through a liquid? Think of a brake, or a syringe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Holes, One Squeeze: does a push spread through water?\": plastic bottle of 500 millilitres with a tight cap, compass point or thick needle, 4 small pieces of masking tape, jug of water, sink or a bathroom floor where water can run away, sheet of newspaper or a tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1443,7 +1459,8 @@
      "think": "Builders a thousand years ago did not know the rule of pressure. Why do you think they made dams thicker at the bottom anyway?",
      "parent": "They learned by experience. When a wall was too thin at the bottom, it cracked and failed there. Builders saw this, and they built the next wall thicker at the bottom. The rule came from many tries long before anyone wrote it down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Push: arrows on a dam wall\": 2 sheets of plain paper and a ruler, pencil, phone or a book with pictures of a dam, your results from the three jets test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1553,7 +1570,8 @@
      "think": "If you had a very long straw, do you think you could drink from a glass on the floor while standing on a roof? Why or why not?",
      "parent": "The air outside pushes the drink up the straw, and this push can lift water only about 10 metres. If the roof is higher than that, you could not drink from the glass on the floor, however hard you suck. On a lower roof it would still work."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straw Trouble: is drinking sucking or pushing?\": 3 straws, glass of water or juice, pin or a needle, small, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1686,7 +1704,8 @@
      "parent": "Fixing the syringe close to the hinge makes the arm swing wider but with less force. Fixing it far from the hinge gives more force but a smaller swing. This is a trade-off: you gain one and give up some of the other. For the big syringe question: the same pressure pushes on a bigger area, so you would push less hard on the small syringe than the big one pushes on the arm. You would have to push the small plunger farther, though.",
      "think": "If you used a big syringe on the arm and a small one for the control, would you need to push harder or less hard?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Syringe Arm: a robot arm worked by water\": 4 plastic syringes of 10 millilitres, 2 pieces of thin, bowl of coloured water, piece of strong cardboard, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1794,7 +1813,8 @@
      "think": "If you wanted to squirt water as far as you could from a tall building, would you rather have a hole near the bottom of the tank, or near the top? Why?",
      "parent": "Near the bottom. The hole near the bottom has the most water above it. So the push is biggest there, and the jet is strongest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Farthest Squirt\": 2 litre bottle with the cap off, compass point or thick needle, stool or upturned bucket, tape measure and strips of newspaper, jug of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

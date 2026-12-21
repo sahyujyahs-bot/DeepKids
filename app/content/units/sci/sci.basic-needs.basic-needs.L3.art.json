@@ -15,6 +15,10 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/expl.3.webp",
   "drawn": true
  },
+ "expl.4": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/expl.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.5": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/expl.5.webp",
   "drawn": true
@@ -31,6 +35,10 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/expl.8.webp",
   "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
  },
+ "flow.a1": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a2.webp",
   "drawn": true
@@ -39,9 +47,25 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a3.webp",
   "credit": "chiragmunje, CC BY, via iNaturalist"
  },
+ "flow.a4": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a5.webp",
+  "drawn": true
+ },
  "flow.a6": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a6.webp",
   "credit": "avocat, CC BY, via iNaturalist"
+ },
+ "flow.c1": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.c2.webp",
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.e1.webp",
@@ -58,6 +82,10 @@
  "intro": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/setup.a1.0.webp",
@@ -171,6 +199,10 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/term.0.webp",
   "drawn": true
  },
+ "term.1": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.10": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/term.10.webp",
   "drawn": true
@@ -187,6 +219,10 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/term.13.webp",
   "credit": "葉子, CC0, via iNaturalist"
  },
+ "term.2": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.3": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/term.3.webp",
   "drawn": true
@@ -199,9 +235,17 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/term.5.webp",
   "drawn": true
  },
+ "term.6": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.7": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/term.7.webp",
   "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/term.9.webp",

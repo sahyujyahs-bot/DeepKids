@@ -1,0 +1,531 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Since the end of 2013, the whole of India's main grid has run as one synchronous machine. The south is joined to the rest of the country. Every generator on it is locked to the same 50 cycles. Each lamp you turn on draws current, and that current makes a push-back in a generator somewhere. The push-back is shared among all the generators, and each one meets a little more resistance on its shaft. If the demand goes up faster than the fuel and water can be increased, all the shafts slow a little, and the frequency falls below 50. So the push-back you felt in your finger is the same push-back that the grid shows as its frequency."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.say",
+   "value": "The marker shows the frequency. When more lamps come on, every generator's shaft meets more push-back and slows a little. What happens to the frequency then?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": "More lamps draw more current, so each generator meets more push-back and its shaft slows a little. A slower shaft makes fewer cycles each second."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "The lamp takes a current from the grid. Each generator then meets a little more push-back on its shaft, so it must be driven a little harder."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "The lamp's current makes a push-back that has an effect on the generator driven by the turbine, so they are linked in one grid."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.concept",
+   "value": "A whole country's generators spin in step as one machine, and every switch you flick shows up in their shafts"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "When you join the wires of a toy motor and turn the shaft, you feel a push back on your hand. That push is the price of the current you make. In a power station the same push is spread over huge shafts, and every lamp in a country adds a little to it. So the lamp in your room and the turbine far away are part of one connected happening. Nothing is switched on in one place without an effect in another."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "Every change in the world is answered by a push-back, from a coil to a tide to a crowd. The world is a place where nothing moves for free, and where each move has an effect on something else."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A generator cannot give without a cost to the hand that turns it. A grid cannot light one lamp without some shaft feeling the load. The more the lesson is followed, the less the lamp looks separate from the turbine. This is a plain finding about wires and shafts, and it points somewhere. If every act has an effect on something else, then separateness is a way of speaking, and the connection is the fact. One view holds that consciousness is the ground in which the lamp, the shaft and the one who switches all arise. On that view the connection is real at the deepest level. Many scientists do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.0",
+   "value": "If every switch changes the load on a far-off shaft, whose lamp is it?"
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.1",
+   "value": "When you switch on a fan, what changes in a power station far away?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Pole transformers are built to this rule, and makers test them with meters before they are installed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A single coil makes a push that rises and falls, and at some moments it is zero. If three coils are spaced a third of a turn apart, then as the magnet turns, the three pushes reach their peaks one after another. At any moment, at least one of the three is strong. The total power delivered does not dip, and a motor on the supply turns smoothly. The three wires can share the job of returning the current, so three wires carry as much as six would. This is why high-voltage lines in India, as elsewhere, are strung in threes. A house usually takes one of the three, and the line along the road carries all three."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Michael Faraday, the son of a blacksmith, learnt his science as a bookbinder's apprentice by reading the books he bound. One of them was Conversations on Chemistry by Jane Marcet, who wrote science books for readers of all ages, and he later said it started him. In 1831 he showed that a changing field makes a current, and described it in a long paper. Joseph Henry, a teacher at a school for girls in Albany, New York, had done similar experiments with coils in 1830. He saw a current when he opened a circuit, but he did not publish it until Faraday's paper had appeared. Historians say both found the effect independently. Faraday studied it more completely, and Henry understood self-induction, the way a coil resists a change in its own current."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Michael Faraday, the son of a blacksmith, learnt his science as a bookbinder's apprentice by reading the books he bound. One of them was Conversations on Chemistry by Jane Marcet, who wrote science books for readers of all ages, and he later said it started him. In 1831 he showed that a changing field makes a current, and described it in a long paper. Joseph Henry, a teacher at the Albany Academy in New York, had done similar experiments with coils in 1830. He saw a current when he opened a circuit, but he did not publish it until Faraday's paper had appeared. Historians say both found the effect independently. Faraday studied it more completely, and Henry understood self-induction, the way a coil resists a change in its own current."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.2.who",
+   "value": "Jane Marcet, writer of science books, 1769 to 1858"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "A meter attached to the coil cannot say whether the magnet moved or the coil moved. It shows the same current."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "The Shivanasamudra falls, on the Kaveri river near Mysuru, had one of the first hydroelectric stations in Asia, opened in 1902, and sent power about 140 kilometres to the Kolar Gold Fields."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.2",
+   "value": "With a grown-up, use the wheel of a bicycle held upside down, with the motor's shaft pressed against the tyre."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "What did the physics teacher say about the magnet resting inside the coil?",
+    "a": "'Nothing changes, so nothing happens.'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.8",
+   "value": "Cloudy, cool afternoon: the marker stays"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.9",
+   "value": "A station holds steady: the marker stays"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.10",
+   "value": "A station holds steady: the marker stays"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.11",
+   "value": "A station holds steady: the marker stays"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.12",
+   "value": "A station holds steady: the marker stays"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.2.items.0",
+   "value": "Draw a strip of 7 boxes in a row and write 47, 48, 49, 50, 51, 52, 53 in them. Colour boxes 49, 50 and 51. Put a coin on 50. If the marker passes the end of the strip during a round, write its number beside the strip. Make 3 paper tokens and write 'blackout' on each."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "If, at the end of a round, the marker is at 47 or below, or at 53 or above, the grid collapses and the team loses. If the team takes the third blackout token, the team also loses."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "Each round, turn over the top demand card and move the marker as it says. Nothing is checked until every player has played. A 'down' card means demand is up and the shafts slow, so the frequency falls."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.ask.0.good.1",
+   "value": "If nothing is played, the marker falls to 47. So the team must play cards that add at least 2, and ideally 3, to get back to 50."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "A small steady push",
+    "A big push, because the magnet is strong",
+    "None, because the flux is not changing"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "Holding both still",
+    "Turning the loop in the field",
+    "Moving the magnet nearer"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "It is about the same",
+    "It is about five times bigger",
+    "It is about five times smaller"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "A gives 4 times the push of B",
+    "B gives the same push as A",
+    "B gives 4 times the push of A"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "It becomes a south pole and pulls the magnet in",
+    "It becomes a north pole and pushes the magnet away",
+    "It has no pole"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "The magnet would speed up and make still more current, from nothing",
+    "The coil would get cold",
+    "The magnet would stop"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "The wires made the shaft heavier",
+    "The wires touched the air",
+    "A current in the loop makes a field that pushes back"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "The lamp takes more current, so there is more push-back",
+    "The crank gets heavier",
+    "The air pushes harder"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "12",
+    "25",
+    "50"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "It travels faster",
+    "The wires get lighter",
+    "For the same power, the current is smaller and far less heat is lost"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "One hundredth",
+    "10 times as much",
+    "The same"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "It does not change",
+    "It falls a little",
+    "It rises a little"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0",
+   "value": {
+    "t": "truefalse",
+    "p": "A strong magnet is taped to the table beside a coil. It makes a steady push in the coil.",
+    "a": "False",
+    "why": "False. The push appears only while the flux through the coil is changing. A magnet that stays put changes nothing.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "A bicycle dynamo lamp glows brighter when you pedal faster. Why?",
+    "opts": [
+     "The magnet turns faster, so the flux changes faster and the push is bigger",
+     "The coil gains extra turns",
+     "The wire gets longer"
+    ],
+    "a": 0,
+    "why": "A faster change of flux makes a bigger push. The coil does not gain turns, and its wire does not grow.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7",
+   "value": {
+    "t": "write",
+    "p": "You push a magnet into a coil whose ends are joined, and it resists. Then you cut the wire so the ends are apart. What changes, and why?",
+    "lines": 3,
+    "a": "With the ends apart, no current can flow, so there is no push-back and the magnet goes in easily. A closed loop carries the current that pushes back.",
+    "why": "Lenz's law needs a current to make the opposing field.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9",
+   "value": {
+    "t": "fill",
+    "p": "A four-pole generator turns 25 times each second. Each turn makes two cycles, so it makes ____ cycles each second.",
+    "a": [
+     "50"
+    ],
+    "why": "Four poles are two pairs, so each turn gives 2 cycles. 25 turns give 50 cycles.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "Two lines carry the same power. Line X is at 11,000 volts and line Y is at 400,000 volts. Which loses less heat in the wire?",
+    "opts": [
+     "Line X",
+     "Line Y",
+     "They lose the same"
+    ],
+    "a": 1,
+    "why": "The higher voltage needs far less current for the same power, and the heat lost depends on the square of the current.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "The lamp of a hand-crank torch is switched off, so no current can flow. How does the crank feel, compared with the lamp on?",
+    "opts": [
+     "Easier, because there is no push-back",
+     "Harder, because the lamp is dark",
+     "The same"
+    ],
+    "a": 0,
+    "why": "With no current there is no push-back, so the crank turns more easily.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.opts",
+   "value": [
+    "The magnet turns faster, so the flux changes faster and the push is bigger",
+    "The coil gains extra turns",
+    "The wire gets longer"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.opts",
+   "value": [
+    "A north pole",
+    "No pole at all",
+    "A south pole"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.opts",
+   "value": [
+    "Line X",
+    "Line Y",
+    "They lose the same"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.opts",
+   "value": [
+    "The air in the pipe",
+    "Swirls of current in the copper that push back",
+    "The copper attracts it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.opts",
+   "value": [
+    "The motor's back voltage is gone, so the current is large",
+    "The motor makes more back voltage",
+    "The wire gets thinner"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.opts",
+   "value": [
+    "Yes, if the wires are short",
+    "Yes, but only with big magnets",
+    "Each step loses some heat, so it slows and stops"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.opts",
+   "value": [
+    "The phone gets lighter",
+    "Less of the field passes through the phone's coil",
+    "The charger switches off"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.opts",
+   "value": [
+    "When it is at full speed",
+    "When it is switched off",
+    "When it starts, because it is still"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.opts",
+   "value": [
+    "Easier, because there is no push-back",
+    "Harder, because the lamp is dark",
+    "The same"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.a",
+   "value": 0
+  }
+ ]
+}

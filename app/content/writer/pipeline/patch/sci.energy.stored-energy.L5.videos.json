@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.stored-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Potential and Kinetic Energy",
+    "channel": "It's AumSum Time",
+    "mins": 4,
+    "youtube": "IqV5L66EP2E",
+    "why": "To see how energy stored by height turns into energy of movement as a thing falls."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Elastic Energy Explained",
+    "channel": "MooMooMath and Science",
+    "mins": 2,
+    "youtube": "nSRD34Hx3C0",
+    "why": "To see how a stretched spring stores energy that it can give back."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How batteries work",
+    "channel": "Adam Jacobson | TED-Ed",
+    "mins": 4,
+    "youtube": "9OVtk6G2TnQ",
+    "why": "To see how energy is stored in the joins of atoms inside a battery."
+   }
+  }
+ ]
+}

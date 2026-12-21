@@ -40,11 +40,6 @@ const SEGS = {
       "Everything to buy or gather for the lessons ahead: tomorrow, this week, this month or this year.",
     ],
     ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
-    [
-      "family",
-      "Plan settings",
-      "Lesson times, subjects, your child's level, how fast each subject goes, and the refresher.",
-    ],
   ],
   tasks: [
     ["going", "Started", "Started and not finished yet: lessons, worksheets, quizzes, projects and more"],
@@ -53,13 +48,23 @@ const SEGS = {
   ],
   journey: [
     ["overview", "Overview", "How each subject is going, chapter by chapter"],
-    ["time", "Hours spent learning", "How many hours of learning, by day, week or month, and everything done"],
-    ["life", "Skills and life", "Classes, sports, music, art, and everything learned outside lessons"],
-    ["work", "Photos and files", "Photos, videos and files of what your child made, and what's still to do"],
-    ["school", "School", "Report, entrance test and a folder to send to a school"],
-    ["history", "History", "Every lesson part, project and experiment finished, newest first"],
+    ["time", "Time", "Hours of learning by day, week or month"],
+    [
+      "life",
+      "Skills and photos",
+      "Classes, skills and learning from life, and photos and files of what your child made",
+    ],
+    ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
+    ["history", "History", "Everything finished, by kind and subject, newest first"],
   ],
 };
+// Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
+const PLANTABS = [
+  ["Planner", ["days"], "Tell DeepKids your plans, and see your classes and to-dos"],
+  ["Calendar", ["cal"], "Your month and each day, and where you add things"],
+  ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
+  ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
+];
 const seg = (k) => {
   ui.seg = ui.seg || {};
   const L = SEGS[k];
@@ -67,8 +72,9 @@ const seg = (k) => {
 };
 function segBar(k) {
   const cur = seg(k),
-    L = SEGS[k];
-  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Each day" : n}</button>`).join("")}</div>`;
+    attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
+  if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs);
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -97,6 +103,7 @@ function navPush() {
 }
 function navBack() {
   if (!navHist.length) return;
+  if (document.getElementById("fxDlg")?.open) fxClose(); // Back from a unit closes the unit first
   const s = navHist.pop();
   navRestoring = true;
   tab = s.tab;
@@ -112,10 +119,15 @@ function navBack() {
       else delete ui.ctab[s.sheet.k];
     }
     ui.sheet = s.sheet;
-    if (!sheet.open) sheet.showModal();
-    renderSheet(true);
+    if (isPage()) {
+      if (sheet.open) sheet.close();
+    } else {
+      if (!sheet.open) sheet.showModal();
+      renderSheet(true);
+    }
     render();
   } else {
+    ui.sheet = null;
     if (sheet.open) sheet.close();
     else render();
   }
@@ -131,21 +143,43 @@ function onPopState() {
   if (!ob || S.setup) return navBack();
   if (!obLeave()) history.pushState({ dk: "ob" }, "");
 }
+// the Today home screen is the one place with nothing to go back to
+const navAtRoot = () =>
+  (!!ob && !ob.quiz) || // set-up has its own steps
+  (!navHist.length &&
+    tab === "today" &&
+    !ui.tday &&
+    !ui.strm &&
+    !ui.strmOpen &&
+    !isPage() &&
+    !sheet.open &&
+    !ob?.quiz &&
+    !document.getElementById("fxDlg")?.open);
+// no earlier step is kept: close what is open, one layer at a time, and the last step is Today
+function navHome() {
+  if (sheet.open) return sheet.close();
+  if (isPage()) ui.sheet = null;
+  else if (ui.strmOpen) ui.strmOpen = null;
+  else if (ui.strm) ui.strm = null;
+  else if (ui.tday) ui.tday = null;
+  else tab = "today";
+  render();
+  scrollTo(0, 0);
+}
 function goBack() {
-  if (!navHist.length) {
-    if (sheet.open) sheet.close();
-    return;
-  }
+  if (!navHist.length) return navHome();
   sfx("tap");
+  const n = navHist.length;
   try {
     history.back();
+    setTimeout(() => navHist.length === n && navBack(), 250); // the browser gave no step back: go back ourselves
   } catch (e) {
     navBack();
   }
 }
 function updBack() {
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !navHist.length || !ACC;
+  if (b) b.hidden = !ACC || navAtRoot();
   const c = document.getElementById("sheetClose"),
     top = navHist[navHist.length - 1];
   if (c && sheet.open) {
@@ -154,49 +188,25 @@ function updBack() {
     c.setAttribute("aria-label", bk ? "Back" : "Close");
   }
 }
-// a group's body can be given as a function: it is built when the group is opened, so a slow one does not hold up opening Settings
-const SGLAZY = {};
-function sgroupOpen(e) {
-  const d = e.target;
-  if (!d.matches?.(".sgrp[data-lazy]") || !d.open || d.dataset.done) return;
-  d.querySelector(".sgbody").innerHTML = SGLAZY[d.dataset.lazy]();
-  d.dataset.done = 1;
-  setSheetTitle("App settings"); // building a group can name the sheet after itself
+// one folding box of settings
+const setGrp = (id, t, sub, body, open) =>
+  `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
+// Profile → App settings: the switches, then the calendar link, what was asked, and the family's data
+function appSetBody() {
+  return `<div class="setstack"><div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
+  ${setGrp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
+  ${setGrp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
+  ${setGrp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
+<p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your claude.ai account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p></div>`;
 }
-function settingsView() {
-  const grp = (id, t, sub, body, open) => {
-    const now = open || ui.sopen === id || typeof body !== "function";
-    if (!now) SGLAZY[id] = body;
-    return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
-  };
-  const R = S.rem || {},
-    out = `${billingCard()}${accountCard()}
-  ${grp(
-    "you",
-    "You and your child",
-    `${pname() ? esc(pname()) : "Your profile"} · ${esc(S.child || "child")}, ${S.age || ""}`,
-    `<section class="card r-you tint"><div class="row" style="flex-wrap:nowrap;gap:12px">${youBlob("", "happy", 'width="48" height="48"')}<div><b class="h5">${pname() ? esc(pname()) : "Your profile"}</b><p class="xs muted">${S.parent?.saved || S.parent?.name ? `Wakes ${clock(toMins((S.alarm || {}).time || "06:30"))} · prep ${clock(toMins(dayDefaults().prepAt))} and ${clock(toMins(dayDefaults().eveAt))}` : "Not set up yet"}</p></div></div><button class="btn soft sm self-start" data-act="parent">Edit my profile</button></section>
-    <div class="field"><label for="sName">Child's name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button>`,
-  )}
-  ${grp(
-    "guide",
-    "Walkthrough",
-    S.guide?.on === false ? "Off" : "On: each screen shows its tips the first time",
-    `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p>`,
-  )}
-  ${grp(
-    "motion",
-    "Animations",
-    S.still ? "Off" : "On",
-    `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
-  )}
-  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Plan settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
-  ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
-  ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
-  ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
-  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
-  ${grp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
-  ${grp(
+// Profile → Subscription: the membership, AI credits and the log-in
+function subBody() {
+  return `<div class="setstack">${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
+  ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}</div>`;
+}
+// the last thing on the Profile: wipe this family and start again
+function delGrp() {
+  return `${setGrp(
     "delete",
     "Delete this profile",
     "Start again from the welcome screens",
@@ -204,29 +214,124 @@ function settingsView() {
       ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes and notes from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
-  )}
-  ${grp("sound", "Sound and reading aloud", `${soundOn ? "Sounds on" : "Sounds off"} · ${S.autoRead ? "reads each step aloud" : "read aloud on tap"}`, `<label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label>`)}
-  <p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your claude.ai account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
-  setSheetTitle("App settings");
-  return out;
+  )}`;
 }
 const sheet = document.getElementById("sheet");
+// these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
+const PAGE_MODES = new Set([
+  "why",
+  "jr",
+  "quizz",
+  "qzs",
+  "refresh",
+  "rfset",
+  "profile",
+  "uwprep",
+  "lens",
+  "more",
+  "uwint",
+  "paper",
+  "chapter",
+  "ws",
+  "wsv",
+  "qgame",
+  "puzzle",
+  "moment",
+  "games",
+  "prep",
+  "night",
+  "showcase",
+  "exam",
+  "track",
+  "school",
+  "wfguide",
+  "player",
+]);
+const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
+// a page: the screen of its sheet, under a heading with the sheet's title
+function pageView() {
+  const v = sheetViews()[ui.sheet.mode](),
+    t = document.getElementById("sheetTitle").textContent;
+  return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
+}
 function openSheet(o) {
+  track("Sheet: " + o.mode);
   navPush();
   ui.sheet = o;
-  if (!sheet.open) sheet.showModal();
-  renderSheet(true);
+  if (PAGE_MODES.has(o.mode)) {
+    if (sheet.open) sheet.close();
+    render();
+    scrollTo(0, 0);
+  } else {
+    if (!sheet.open) sheet.showModal();
+    renderSheet(true);
+  }
   updBack();
 }
 // The open sheet: keeps the reader's scroll place, then the edit layer and edit button
 function renderSheet(top) {
+  if (isPage()) {
+    // a page is drawn in the screen, never in the window: if the window is still open it closes (render would call this again)
+    if (sheet.open) sheet.close();
+    return render();
+  }
   const body = document.getElementById("sheetBody"),
     place = top ? null : scrollSnap(body);
   renderSheetBody(top);
   scrollBack(body, place);
   applyAll();
+  motionStart(body);
+  codeFitText(body);
   editBtn();
 }
+// every sheet by its mode: the screen it shows
+const sheetViews = () => ({
+  why: whyView,
+  more: moreView,
+  pl: plView,
+  jr: jrView,
+  learn: learnView,
+  player: playerView,
+  chapter: chapterView,
+  ws: wsView,
+  todo: todoView,
+  folder: folderView,
+  plus: plusView,
+  qzs: qzsView,
+  quizz: quizzView,
+  rfset: rfsetView,
+  wfguide: wfGuideView,
+  wsv: wsViewSheet,
+  iopts: ioptsView,
+  evpre: evpreView,
+  evdone: evdoneView,
+  exam: examView,
+  told: toldView,
+  reminders: remView,
+  uploads: uploadsView,
+  paper: paperView,
+  qgame: qgameView,
+  puzzle: puzzleView,
+  moment: momentView,
+  interest: interestView,
+  lifeadd: lifeAddView,
+  qadd: qaddView,
+  track: trackView,
+  school: schoolView,
+  refresh: refreshView,
+  prep: prepView,
+  games: gamesView,
+  billing: billingView,
+  night: nightView,
+  uwprep: learnView,
+  uwint: uwIntView,
+  lens: lensView,
+  profile: profileView,
+  showcase: showcaseView,
+  parent: parentView,
+  swap: swapView,
+  jsub: jsubView,
+});
 function renderSheetBody(top) {
   if (!ui.sheet) return;
   {
@@ -245,51 +350,8 @@ function renderSheetBody(top) {
       : m === "chapter" || m === "ws"
         ? " " + subjClass(unitBy(ui.sheet.k)?.subj || "") + (m === "chapter" ? " pagewide" : "")
         : "");
-  const V = {
-    more: moreView,
-    pl: plView,
-    jr: jrView,
-    learn: learnView,
-    player: playerView,
-    chapter: chapterView,
-    ws: wsView,
-    todo: todoView,
-    folder: folderView,
-    plus: plusView,
-    qzs: qzsView,
-    quizz: quizzView,
-    rfset: rfsetView,
-    wfguide: wfGuideView,
-    wsv: wsViewSheet,
-    rem: remView,
-    iopts: ioptsView,
-    evpre: evpreView,
-    evdone: evdoneView,
-    exam: examView,
-    told: toldView,
-    uploads: uploadsView,
-    paper: paperView,
-    qgame: qgameView,
-    puzzle: puzzleView,
-    moment: momentView,
-    interest: interestView,
-    lifeadd: lifeAddView,
-    qadd: qaddView,
-    track: trackView,
-    school: schoolView,
-    refresh: refreshView,
-    prep: prepView,
-    games: gamesView,
-    settings: settingsView,
-    billing: billingView,
-    night: nightView,
-    uwprep: uwPrepView,
-    uwint: uwIntView,
-    parent: parentView,
-    swap: swapView,
-    jsub: jsubView,
-  };
-  const h = (V[m] || settingsView)();
+  const V = sheetViews();
+  const h = (V[m] || profileView)();
   updBack();
   const kept = top ? null : keepInputs(b);
   b.replaceChildren(htmlToEl(h));
@@ -311,12 +373,15 @@ const NAV = [
   ["week", "Plan"],
   ["journey", "Progress"],
   ["library", "Library"],
-  ["stream", "Stream"],
+  ["stream", "Streams"],
 ];
 // The whole screen: the daily profile check, the main view (keeping its scroll place), then the
 // edit layer, the AI button and the way-finding bar
 function render() {
+  // Plan settings are a draft: leaving that page without Update plan puts the plan back as it was
+  if (ui.pkeep && !(isPage() && ui.sheet.mode === "profile" && ui.prof === "plan")) planRevert();
   _planMemo = {};
+  _unitIdx = null;
   try {
     drawAll();
   } finally {
@@ -335,6 +400,8 @@ function drawAll() {
   scrollBack(main, place);
   segIntoView();
   applyAll();
+  motionStart(main);
+  codeFitText(main);
   editBtn();
   try {
     if (ACC) fxFab();
@@ -359,10 +426,10 @@ function renderMain() {
   if (!ACC) {
     nav.hidden = true;
     document.getElementById("me").hidden = true;
+    document.getElementById("remBtn").hidden = true;
     document.getElementById("guideBtn").hidden = true;
     document.getElementById("snd").hidden = true;
-    document.getElementById("hello").innerHTML =
-      `${youBlob("bl bob")}<div><b>Welcome</b><span>DeepKids home planner</span></div>`;
+    document.getElementById("hello").innerHTML = `<div><b>Welcome</b><span>DeepKids home planner</span></div>`;
     m.replaceChildren(
       htmlToEl(`<div class="wrap">${googleFamily() ? `<p class="note">Opening your family…</p>` : loginView()}</div>`),
     );
@@ -377,15 +444,17 @@ function renderMain() {
   if (!S.setup && !ob) return startOnboarding();
   nav.hidden = !!ob;
   document.getElementById("me").hidden = !!ob;
+  document.getElementById("remBtn").hidden = !!ob;
+  remDraw();
   document.getElementById("guideBtn").hidden = !!ob;
   document.getElementById("snd").innerHTML = icon(soundOn ? "sound" : "mute");
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
-  document.getElementById("me").innerHTML = icon("grid");
+  document.getElementById("me").innerHTML = meAvatar();
   document.getElementById("hello").innerHTML =
-    `${youBlob("bl bob")}<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
+    `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
   nav.innerHTML = NAV.map(
     ([k, n]) =>
-      `<button data-tab="${k}" ${tab === k ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
+      `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
   ).join("");
   const sx = [...m.querySelectorAll(".hs")].map((x) => x.scrollLeft);
   const banner =
@@ -397,7 +466,7 @@ function renderMain() {
   ui.lastView = vk;
   m.replaceChildren(
     htmlToEl(
-      `<div class="wrap">${banner}${ob ? viewOnboarding() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`,
+      `<div class="wrap">${banner}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`,
     ),
   );
   if (kept) restoreInputs(m, kept);
@@ -408,28 +477,84 @@ function renderMain() {
 }
 /* onboarding progress reads as steps, not as something to swipe */
 /* topic chips: no "?" when a topic has no chapter number */
-function fxCrumbs() {
-  if (!ACC) return "";
-  if (ob) {
-    return "<b>Set up</b>";
-  }
-  const T = {
+// where the family is, as one trail on every screen: the tab, its section, then whatever is open on top.
+// Each part but the last is a button that goes back to that level; CRUMBGO holds what each one does.
+let CRUMBGO = [];
+function navTrail() {
+  const names = {
       today: "Today",
       week: "Plan",
       journey: "Progress",
       library: "Library",
-      stream: "Stream",
+      stream: "Streams",
       newunits: "New units",
     },
-    parts = [T[tab] || "Today"];
-  if (tab === "today" && ui.tday && ui.tday !== today) parts.push(fmt(ui.tday));
-  if (parts.filter(Boolean).length < 2) return ""; // a main tab on its own is already marked in the tab bar
-  return parts
-    .filter(Boolean)
-    .map((p, i, a) =>
-      i < a.length - 1 ? `<button class="fxcr" data-fxcr="${i}">${esc(p)}</button><i>›</i>` : `<b>${esc(p)}</b>`,
-    )
-    .join("");
+    T = [],
+    leave = () => {
+      if (isPage()) ui.sheet = null;
+      ui.strmOpen = null;
+    },
+    root = (f) => ({
+      t: names[tab] || "Today",
+      go: () => {
+        leave();
+        ui.strm = null;
+        ui.tday = null;
+        f?.();
+        render();
+        scrollTo(0, 0);
+      },
+    }),
+    grouped = (G, L, cur, pick) => {
+      const g = G.find((x) => x[1].includes(cur));
+      if (!g) return;
+      T.push({
+        t: g[0],
+        go: () => {
+          leave();
+          pick(g[1][0]);
+          render();
+          scrollTo(0, 0);
+        },
+      });
+      if (g[1].length > 1) T.push({ t: (L.find((x) => x[0] === cur) || [])[1] || "" });
+    };
+  if (isPage() && ui.sheet.mode === "profile") {
+    const k = PROF[ui.prof] ? ui.prof : WIDEMQ.matches ? "child" : "";
+    T.push({
+      t: "Profile",
+      go: () => {
+        ui.prof = "";
+        render();
+        scrollTo(0, 0);
+      },
+    });
+    if (k) T.push({ t: PROF[k][0] });
+    return T;
+  }
+  T.push(root());
+  if (tab === "today" && ui.tday && ui.tday !== today) T.push({ t: fmt(ui.tday) });
+  if (tab === "week") grouped(PLANTABS, SEGS.week, seg("week"), (v) => ((ui.seg = ui.seg || {}).week = v));
+  if (tab === "journey") T.push({ t: (SEGS.journey.find((x) => x[0] === seg("journey")) || [])[1] || "" });
+  if (tab === "library" && !isPage()) grouped(LIBTABS, LIBT, ui.lt || "topics", (v) => (ui.lt = v));
+  if (tab === "stream" && !isPage()) {
+    const tr = strmTrail();
+    T.length = 0;
+    tr.forEach((c, i) => T.push(i < tr.length - 1 ? { t: c.t, go: () => strmCrumb(c.s || "", c.l) } : { t: c.t }));
+  }
+  if (isPage()) T.push({ t: document.getElementById("sheetTitle")?.textContent || "" });
+  return T;
+}
+function fxCrumbs() {
+  if (!ACC) return "";
+  if (ob) return "<b>Set up</b>";
+  const T = navTrail().filter((c) => c.t);
+  if (T.length < 2) return "";
+  CRUMBGO = T.map((c) => c.go);
+  // the page's own heading names where you are, so the trail holds only the ways back
+  return T.slice(0, -1)
+    .map((c, i) => `<button class="fxcr" data-crumb="${i}">${esc(c.t)}</button>`)
+    .join("<i>›</i>");
 }
 function fxWay() {
   const w = document.querySelector("header.top .wrap");
@@ -448,9 +573,10 @@ function fxWay() {
     c.setAttribute("aria-label", "You are here");
     document.querySelector("header.top").after(c);
   }
-  c.innerHTML = fxCrumbs();
+  const trail = fxCrumbs();
+  c.innerHTML = trail ? `<div class="wrap">${trail}</div>` : "";
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz);
+  if (b) b.hidden = !ACC || navAtRoot();
 }
 const fxHome = () => {
   if (ob && (!obLeave() || !S.setup)) return;
@@ -495,9 +621,9 @@ Object.assign(ACT, {
     }, 50);
   },
   saveset(b, e, a, k) {
-    S.child = document.getElementById("sName").value.trim();
-    const v = document.getElementById("sStart").value;
-    if (v) S.start = v;
+    const g = (id) => document.getElementById(id)?.value;
+    if (g("sName") != null) S.child = g("sName").trim();
+    if (+g("sAge")) S.age = +g("sAge");
     sfx("ok");
     S.updatedAt = Date.now();
     render();
@@ -505,8 +631,35 @@ Object.assign(ACT, {
       toast(ok || !store ? "Saved" : "Couldn't reach your account. Saved on this phone; it will retry."),
     );
   },
-  redo(b, e, a, k) {
-    sheet.close();
-    startOnboarding();
+  trackset(b) {
+    const d = obFromPlan(),
+      way = b.dataset.t;
+    track("Track: " + way);
+    if (way === "board") {
+      d.unschool = false;
+      d.boards = d.boards?.length ? d.boards : ["ncert"];
+      d.board = d.boards[0];
+      d.subjects = obBoardSubjects(d);
+    } else {
+      d.board = "combined";
+      d.unschool = way === "unschool";
+      d.subjects = [...DK_OPEN];
+    }
+    sfx("tap");
+    trackApply(d);
+    if (way === "unschool" && (S.interests || []).length < 3)
+      toast(
+        "Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.",
+        6000,
+      );
+  },
+  trackboard(b) {
+    track("Board: " + b.dataset.b);
+    const d = obFromPlan();
+    d.boards = [b.dataset.b];
+    d.board = b.dataset.b;
+    d.subjects = obBoardSubjects(d);
+    sfx("tap");
+    trackApply(d);
   },
 });

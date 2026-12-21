@@ -1,0 +1,408 @@
+{
+ "unit": "sci.planet-earth.maps-and-directions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A classroom globe 30 centimetres across shows India about 7 and a half centimetres tall. Chennai and Bengaluru are less than a centimetre apart on it, about 7 millimetres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "The surveyors of India used triangles with sides of about 50 kilometres. Their three angles added up to about one and a half thousandths of a degree more than 180, and the surveyors had to correct for it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.3.caption",
+   "value": "4. Stamp the coin on three rings: round the middle, halfway from the middle to the top, and one third of the way from the top. Compare with what a Mercator map does to it."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.title",
+   "value": "Three scales: how small can a map's smallest thing be?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.3",
+   "value": {
+    "item": "thread or thin string, about 12 metres in all",
+    "qty": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.1.setup.0.caption",
+   "value": "1. Choose a target across the room, such as a door handle or a lamp, 4 to 6 metres away. Stick two tapes on the floor 3 metres apart, in a line beside each other. These are A and B. Spread the newspaper between them and the target as the pretend river."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.setup.1.caption",
+   "value": "2. Tape one end of a thread at A. Pull it tight to the target and tape it to the floor about 1 metre from A. Do the same at B with a second thread."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.setup.2.caption",
+   "value": "3. Lay the tape measure from A to B. With the protractor, measure the angle at A between that line and the thread, and the same at B. Draw the triangle at 1 centimetre for every 50 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Stick two tapes on the floor, A and B, exactly 3 metres apart. Choose a target 4 to 6 metres away, such as a door handle. Spread the newspaper or cloth between the baseline and the target as the pretend river. Tape one end of a thread at A, pull it tight to the target and tape it to the floor about 1 metre from A. Do the same at B with a second thread."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.kid",
+   "value": "Mark A and B on the floor, 3 metres apart. Tape a thread at A and pull it tight to the target. Tape it down near A. Do the same at B."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "Do not measure the distance to the target yet. Keep the threads tight, because the lines they make are the angles. A thread is better than a stick, because a short stick is hard to line up and a 2 degree slip changes the answer by half a metre or more. Do not let anyone step on a thread, and mind the pretend river if the floor is slippery."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Lay the tape measure on the floor from A to B. Hold the protractor with its centre on A and its zero line along the tape, and read the angle up to the thread. Do the same at B, measuring from the line B to A. Draw the baseline on paper as 6 centimetres. Draw the two angles from its ends and extend the lines until they cross."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.kid",
+   "value": "Measure the angle at A and at B with the protractor. Draw a 6-centimetre line on paper. From each end, draw lines at the angles you measured. Where they cross is the target."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Measure on your drawing the distance from A to the crossing point. Multiply by 50 to get the distance in centimetres. Then walk across and measure the real distance from A to the target with the tape. Compare."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.ask.0.good.0",
+   "value": "Within about half a metre is good. Up to a metre is usual if an angle is 2 degrees out."
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.0.caption",
+   "value": "1. Cut out the 20 job cards and the 4 map cards. Shuffle the job cards and turn 4 face up in the middle. Every player works on the same 4 jobs."
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.1.caption",
+   "value": "2. Each player lays a set of the 4 map cards face down beside the 4 jobs, one map for each job, using each map once."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.0",
+   "value": "Every player gets their own set of the 4 map cards. Shuffle the job cards and turn 4 face up in the middle, so that every player has the same four jobs. The points are on the backs, which stay hidden. No cards are drawn during play, so there is no draw pile."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "That is one hand. Put the 4 jobs aside and turn 4 new job cards face up for hand 2. The game has exactly two hands, and 12 jobs wait unused."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "Add the points from both hands. The player with the most points wins. Every player has the same jobs, so luck does not decide who wins. If players tie, they share the win and each tells which job was the hardest to choose for."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Turn 4 job cards face up in the middle. Each player gives each job a different map and places it face down. Turn over the job cards together, score and say why. Then turn up 4 new jobs and play a second hand."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.3.f",
+   "value": "Job 4. A ship's officer plots a steady bearing across the Arabian Sea."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.parent",
+   "value": "Each map scores 3 for at least five jobs, so no map is simply the best. A player who always picks the top map for the first job read often loses points on the others. The point of the game is to see this for yourself."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Keep the route inside a school, a park or a place you know well, and go with a grown-up. Do not use the way from your own front door, and do not post the route or the song on the internet. Songlines belong to the Aboriginal peoples who keep them, and their custodians decide who may learn them. So make your own song and do not copy theirs."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "A grown-up walks along. There is no right answer. A map can be read by anyone who finds it. A song must be taught by a person, so its keeper can choose who learns it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "A map of a whole country is drawn with 1 centimetre for 400 kilometres. A surveyor wants to check a triangle with corners at three towns. Whose triangle is more likely to show corners adding up to more than 180 degrees?",
+    "opts": [
+     "A triangle across one school ground",
+     "A triangle between three cities a thousand kilometres apart",
+     "Both, by the same amount",
+     "Neither, because every triangle adds up to 180 degrees"
+    ],
+    "a": 1,
+    "why": "The curve of the Earth shows only in big triangles. A school ground is almost flat, so its corners add up to 180 degrees as closely as anyone can measure.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6",
+   "value": {
+    "t": "truefalse",
+    "p": "A flat map can be drawn that keeps sizes, shapes, distances and directions all true at once.",
+    "a": "False",
+    "why": "False. A ball and a flat page follow different rules, so every flat map must change something. Only a globe keeps all four true.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.items.4.0",
+   "value": "an Arab pilot's book of star positions"
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "Name one way to find the way across the sea without a paper map.",
+    "a": "By stars, by the swells, by sea birds, or by a route held in memory or song."
+   }
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "'There,' she said. 'Now the map has us.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.23",
+   "value": "Mumtaz teacher smiled. 'The map has one place more. How many other pins is it still missing?'"
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "A weather map on the evening news is drawn with a projection. Ask which land is drawn big, which is drawn small, and what the map keeps true."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.used_in",
+   "value": [
+    "e1",
+    "a2"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.2.used_in",
+   "value": [
+    "a2"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "A hiking map shows a lake 3 centimetres long. Its bar scale says 2 centimetres stand for 1 kilometre. How long is the lake?",
+    "opts": [
+     "0.75 kilometres",
+     "1.5 kilometres",
+     "6 kilometres",
+     "3 kilometres"
+    ],
+    "a": 1,
+    "why": "Each 2 centimetres is 1 kilometre, so 3 centimetres is half as long again: 1.5 kilometres. Choosing 6 multiplies when the scale needs dividing.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A student draws a triangle on a ball with corners of 100, 100 and 100 degrees. Is that possible?",
+    "opts": [
+     "No, the corners of every triangle add up to 180 degrees",
+     "No, no corner can be more than 90 degrees",
+     "Only on a flat sheet",
+     "Yes, on a ball the corners can add up to more than 180 degrees"
+    ],
+    "a": 3,
+    "why": "On a curved surface the corners can add up to more than 180 degrees, and these add up to 300. On a flat sheet they could not.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Equal small circles are drawn all over a globe. On a flat map of it, some circles are swollen ovals and others are small and round. What does this show?",
+    "opts": [
+     "The globe has uneven ground",
+     "The circles were drawn unequal",
+     "The map stretches sizes and shapes by different amounts in different places",
+     "The mapmaker made a measuring mistake"
+    ],
+    "a": 2,
+    "why": "This is Tissot's way to see the error of a map. Where the circles swell or turn oval, the flat map is stretching that part of the Earth.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A ship's navigator and a teacher each say their own world map is the best. Why can both be right?",
+    "opts": [
+     "One of them has misread a map",
+     "Each needs a different thing kept true, and no flat map keeps everything",
+     "A map is best when it is the biggest",
+     "Mapmakers never agree about anything"
+    ],
+    "a": 1,
+    "why": "A map is good when its errors do not harm its job. Steering needs true directions and teaching sizes needs true areas.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A surveyor sights a far hill from the two ends of a short baseline. The angles at the ends are 80 degrees and 70 degrees. What is the angle at the hill?",
+    "opts": [
+     "20 degrees",
+     "150 degrees",
+     "10 degrees",
+     "30 degrees"
+    ],
+    "a": 3,
+    "why": "On a small flat triangle the angles add up to 180 degrees. 80 + 70 = 150, and 180 − 150 = 30.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Why did the Survey of India workers build tall towers and haul the heavy theodolite up temple towers?",
+    "opts": [
+     "To get clear lines of sight over forest and plain to the next point",
+     "To measure how old the temple was",
+     "To keep the instrument out of the rain",
+     "To make the angles come out larger"
+    ],
+    "a": 0,
+    "why": "Angles can be measured only between points that can be seen. Height lifts the line of sight above trees and haze.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Which sentence about Peak XV is best supported by the Survey's own tables?",
+    "opts": [
+     "One man worked out exactly 29,000 feet and was told to add two",
+     "George Everest measured it himself from the summit",
+     "Six stations on the plains gave heights near 29,002 feet, worked out by a team of observers and computers",
+     "Nobody had a name for the mountain before 1856"
+    ],
+    "a": 2,
+    "why": "The Survey printed the six heights and their mean. The two-feet story has no support in those tables, and Tibetans had long named the mountain.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A desert ant wanders far in a winding path to find food, then walks almost straight home. What have researchers found about how she does it?",
+    "opts": [
+     "She follows a map drawn by other ants",
+     "She keeps count of her steps and the angle of the Sun",
+     "She retraces every turn exactly",
+     "She cannot do this and always gets lost"
+    ],
+    "a": 1,
+    "why": "Experiments show desert ants keep track of steps and the Sun's angle. Many animals find their way with signs we only partly understand.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "In June the monsoon wind blows towards India from the south-west, and in December it blows the other way. How could sailors use this?",
+    "opts": [
+     "Sail against the wind both ways",
+     "Wait for the Sun to turn the wind",
+     "Sail only when there is no wind",
+     "Sail out with one wind and come home with the other"
+    ],
+    "a": 3,
+    "why": "The same wind pattern that carried ships out in one season carried them home in the other. Sailors held the timing in memory.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Under India's Forest Rights Act, villagers draw a map of a forest they use, with a grazing ground and a sacred tree. What does this show about maps?",
+    "opts": [
+     "A map can help a community show and defend what it uses",
+     "Only the Survey of India may mark land",
+     "Sacred trees cannot be put on maps",
+     "Villagers cannot draw maps"
+    ],
+    "a": 0,
+    "why": "A map is a statement as well as a picture. A village map puts places on paper that official maps often leave blank.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "You find an old world map with south at the top. What is the best first step?",
+    "opts": [
+     "Throw it away, because it is wrong",
+     "Assume the mapmaker was confused",
+     "Check its key and scale, remember that the top is a custom, and ask who made it for what",
+     "Believe north and south have swapped on the Earth"
+    ],
+    "a": 2,
+    "why": "Nothing on a map becomes false when it is turned. The top is a choice, so the reader asks what else was chosen.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "A bus route map draws two stops side by side that are far apart on the road. A rider who walks thinks they are close. What went wrong?",
+    "opts": [
+     "The map is wrong",
+     "The rider used the map for a job it was not made for",
+     "Buses change the distance",
+     "Nothing, because maps show true distances"
+    ],
+    "a": 1,
+    "why": "A route map keeps only the order of stops. It is good for catching a bus and bad for judging how far to walk.",
+    "outcome": 6
+   }
+  }
+ ]
+}

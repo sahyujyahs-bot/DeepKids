@@ -85,19 +85,19 @@
    "term": "Illusion",
    "meaning": "An illusion is when the brain's guess about what it sees or feels is wrong. Your eyes work properly, but the brain fills in the picture in a way that does not match what is really there.",
    "example": "Two lines of the same length can look different when one has arrow tips pointing in and the other has arrow tips pointing out.",
-   "art": "Two lines of the same length, one with arrows pointing in and one with arrows pointing out."
+   "art": "Two horizontal lines of exactly the same length, one above the other: the top with arrow tips pointing in, the bottom with arrow tips pointing out, with a faint ruler beside both."
   },
   {
    "term": "Camouflage",
    "meaning": "Camouflage is when a living thing looks like her background so she is not seen. It helps hunters hide from prey and prey hide from hunters.",
    "example": "A chameleon on a green leaf turns green and almost disappears from the eyes of a hungry bird.",
-   "art": "A green chameleon on a green leaf that is hard to spot."
+   "art": "A green chameleon sitting still on a large green leaf, its skin almost the same green as the leaf, curled tail and one rolled eye, hard to spot against leaves around it."
   },
   {
    "term": "Mimicry",
    "meaning": "Mimicry is when a living thing looks like another animal or thing, often a dangerous one, so that others stay away. The mimic is often harmless.",
    "example": "Some harmless flies have yellow and black stripes like a wasp, so birds leave them alone.",
-   "art": "A wasp and a harmless fly with similar yellow and black stripes side by side."
+   "art": "A wasp on the left and a harmless hoverfly on the right, side by side on a green leaf, both with similar yellow and black stripes, the wasp with a thin waist."
   }
  ],
  "explanations": [
@@ -113,7 +113,8 @@
     "A phone plays a recording of a crow. The phone's speaker is vibrating, and no crow is there."
    ],
    "perspectives": [],
-   "art": "A row of tiny air particles drawn between a tapping tumbler and a child's ear, each one nudging the next."
+   "art": "A row of tiny air particles drawn between a tapping tumbler and a child's ear, each one nudging the next.",
+   "tier": "req"
   },
   {
    "concept": "We know unseen things by what they do",
@@ -128,7 +129,8 @@
     "A stick insect on a twig is really there, but a hungry bird cannot find her, because her body looks like the twig. The bird only learns she is there when she moves."
    ],
    "perspectives": [],
-   "art": "A balcony with clothes flapping on a line and a curved arrow showing the unseen wind."
+   "art": "A balcony with clothes flapping on a line and a curved arrow showing the unseen wind.",
+   "tier": "req"
   },
   {
    "concept": "Air is real, though we cannot see it",
@@ -142,7 +144,8 @@
     "Bubbles come out of a dry sponge when you squeeze it under water."
    ],
    "perspectives": [],
-   "art": "A plastic bottle pushed upside down into a bucket of water, then tipped, with a big bubble escaping from the mouth."
+   "art": "A plastic bottle pushed upside down into a bucket of water, then tipped, with a big bubble escaping from the mouth.",
+   "tier": "rec"
   },
   {
    "concept": "A dream feels real while we are in it",
@@ -156,7 +159,8 @@
     "A pet cat or dog twitches their paws and whiskers while fast asleep."
    ],
    "perspectives": [],
-   "art": "A sleeping girl with a small window above her head showing a dream of her school building inside her own kitchen."
+   "art": "A sleeping girl with a small window above her head showing a dream of her school building inside her own kitchen.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we dream?",
@@ -182,7 +186,8 @@
      "explanation": "In 1977 they said that dreams begin as signals that fire in the sleeping brain. The rest of the brain then makes a story out of them."
     }
    ],
-   "art": "Three thought bubbles over a sleeping boy: a filing cabinet of memories, a girl practising running from a tiger, and sparks turning into a story."
+   "art": "Three thought bubbles over a sleeping boy: a filing cabinet of memories, a girl practising running from a tiger, and sparks turning into a story.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -311,10 +316,10 @@
   "art": [
    "Anju asleep in her bed, with a dream bubble above her showing her crawling under a sofa towards a shining silver anklet.",
    "Anju lying flat on the floor of the hall, looking under the sofa at dust, a marble and a bus ticket.",
-   "Rahul hiding behind a fridge, giggling, holding up a phone, while Anju looks round an empty kitchen.",
+   "PERSON: a kitchen where a boy hides behind the fridge, giggling and holding up a phone, while a girl looks round the empty kitchen; simple cartoon scene.",
    "Anju shaking a bedsheet over a bed piled with dry clothes, with Rahul pointing as he hears the jingle.",
    "Anju pushing a steel tumbler upside down into a bucket of water, with a big bubble bursting up.",
-   "Anju in a dream classroom looking at a wall clock, with the classroom wall turning into coconut palms."
+   "PERSON: a girl in a dream classroom looking at a wall clock, the classroom wall behind her melting into a row of coconut palms; simple scene."
   ]
  },
  "experiments": [
@@ -547,7 +552,8 @@
       "why": "The phone's speaker vibrated and shook the air, so a real sound reached you. Picking 'nothing at all' mixes up a real sound with a pretend tumbler. Picking 'a tumbler that was really clinking' means trusting your guess about what made the sound. Only opening the door could check that guess."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Real or Recorded? Guess what is making the sound behind the door\": phone that can record sound and play it back, steel tumbler and a steel spoon, steel bowl and a little water, one sheet of newspaper, door that closes, 8 small paper slips: write R on 4 of them and P on the other 4, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -731,7 +737,8 @@
       "why": "A dream fades within minutes of waking, especially once you start talking about the day. That is why you told yours before getting up. The other answers are not about remembering."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Dream Notebook: are my dreams made from my own days?\": small notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -801,7 +808,8 @@
      ],
      "parent": "Don't explain dreams yet. The unit comes back to your child's answers later."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Was It Real? Talk about a dream\": nothing but a dream you remember. Any dream will do. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -865,7 +873,8 @@
      ],
      "parent": "Good thinking sounds like: 'the photo is real paper, but the people are not in it'. The balloon holds real air that we cannot see. The cartoon is real pictures shown fast, of a pretend tiger."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Real, Pretend or Puzzling? A sorting mat\": large sheet of paper or three dupattas laid on the floor as circles, eight things: a toy animal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -928,7 +937,8 @@
      ],
      "parent": "Some sounds cannot be checked. That is fine. Say so plainly: 'We heard it, so something made it, but we don't know what.'"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a window with a view of a tree outside, a sheet of paper and a pencil, and a small speaker icon with sound lines to show an unseen sound."
   },
   {
    "id": "a4",
@@ -990,7 +1000,8 @@
      "kid": "In dreams, words and clocks may change. When you are awake, they stay the same. What would you check?",
      "parent": "This is what people report about their own dreams, not a proven rule. Some people learn to notice their dreams this way. Scientists call that a lucid dream."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a card with one word written in big letters, a round clock, and a pencil; the card and clock shown next to each other."
   },
   {
    "id": "old1",
@@ -1087,7 +1098,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three sheets of newspaper, a sheet of coloured paper cut into small bits scattered on a newspaper, a phone timer, a pencil and paper."
   }
  ],
  "games": [
@@ -1104,11 +1116,19 @@
      "items": [
       {
        "f": "Air inside a balloon",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The balloon is round and fat.",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind outside",
@@ -1116,11 +1136,19 @@
       },
       {
        "f": "Clothes on the balcony line are flapping.",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker in the next flat",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You hear a whistle through the wall.",
@@ -1140,15 +1168,27 @@
       },
       {
        "f": "Rain in the night",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The road is wet in the morning.",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air inside an 'empty' bottle",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bubble comes out when you tip the bottle under water.",
@@ -1168,7 +1208,11 @@
       },
       {
        "f": "Someone frying vadas in the kitchen",
-       "b": "Clue Pairs"
+       "b": "Clue Pairs",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You hear sizzling and smell hot oil.",
@@ -1265,11 +1309,19 @@
       },
       {
        "f": "An elephant fits in your pocket.",
-       "b": "Dream sign: an elephant is far too big for a pocket."
+       "b": "Dream sign: an elephant is far too big for a pocket.",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain starts, and soon the road is wet.",
-       "b": "Awake: this happens every monsoon."
+       "b": "Awake: this happens every monsoon.",
+       "img": {
+        "src": "media/cards/perception-and-reality-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drop a steel tumbler and it clangs on the floor.",
@@ -1437,7 +1489,8 @@
      "say": "The feeling in your dream was real. Was the thing in it really there? How do you know?",
      "kid": "Pick a dream. Write one way it was real, and one way it was not."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: four sheets of paper, a box of crayons, and a blown-up balloon on the table to show air you cannot see."
   }
  ],
  "challenges": [
@@ -1526,7 +1579,8 @@
       "why": "The bottle was full of air. When you tipped it, water came in and pushed the air out as a bubble. 'Really empty' is the first guess that this challenge set out to test."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: an empty plastic bottle with its cap beside a bucket of water, a strip of tissue paper, a balloon and a towel, set out in order for the test."
   }
  ],
  "worksheets": [

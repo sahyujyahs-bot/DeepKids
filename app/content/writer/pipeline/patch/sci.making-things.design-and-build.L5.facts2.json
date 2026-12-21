@@ -1,0 +1,28 @@
+{
+ "unit": "sci.making-things.design-and-build.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Laurie Baker was an architect born in England who made his home in Kerala from about 1970. He built low-cost houses from local brick and tile. He used patterns such as holes in brick walls to let air and light in. He held that a good building uses what is nearby and fits its place. Others praise jugaad, the Indian habit of quick, inventive fixes using what is at hand. Critics say that a fix with no testing can be unsafe. The German designer Dieter Rams argued that good design is long-lasting and as simple as possible. These views do not fully agree, and each has a point."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Laurie Baker, architect in Kerala, from about 1970"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Verses: Chandogya Upanishad 6.12, Bhagavad Gita 15.1, Tao Te Ching 76 (needs a reader of the text).",
+    "Home trial of e1 (lift readings) and e2 (tube loads) is still needed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 4 confirmed (Mitticool 2001 earthquake and hedged launch year; root bridges up to 15 years and about 200 to centuries old; Mangalyaan about 450 crore, Vanitha, Veeramuthuvel; Radjou and Prabhu 2012 and Kutch rebuilding by Brinda Somaya), 1 softened (Laurie Baker 'from about 1970', sources say 1969 or 1970), 2 left."
+  }
+ ]
+}

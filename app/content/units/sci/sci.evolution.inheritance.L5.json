@@ -150,7 +150,8 @@
     "The first complete reading of a human genome, with no gaps, was finished in 2022. It has about 3,055 million pairs of letters."
    ],
    "perspectives": [],
-   "art": "A twisted ladder opening down the middle like a zip, with new letters joining each open half."
+   "art": "A twisted ladder opening down the middle like a zip, with new letters joining each open half.",
+   "tier": "req"
   },
   {
    "concept": "From gene to protein: the cell reads three letters at a time",
@@ -163,7 +164,8 @@
     "Since the 1980s, most insulin for people with diabetes has been made by bacteria or yeast that carry the human gene."
    ],
    "perspectives": [],
-   "art": "A strip of DNA letters in groups of three, a small machine sliding along it, and a chain of coloured beads coming out."
+   "art": "A strip of DNA letters in groups of three, a small machine sliding along it, and a chain of coloured beads coming out.",
+   "tier": "req"
   },
   {
    "concept": "One changed letter: the haemoglobin gene",
@@ -176,7 +178,8 @@
     "In July 2023 India began a national mission to test millions of people for sickle cell disease and to care for those who have it."
    ],
    "perspectives": [],
-   "art": "Two rows of ten beads that differ in one bead only, with a round red blood cell under the first row and a curved one under the second."
+   "art": "Two rows of ten beads that differ in one bead only, with a round red blood cell under the first row and a curved one under the second.",
+   "tier": "rec"
   },
   {
    "concept": "Chromosomes: 46 pieces, in 23 pairs",
@@ -189,7 +192,8 @@
     "Modern sugarcane has more than 100 chromosomes, because it carries many sets."
    ],
    "perspectives": [],
-   "art": "A woman scientist at a microscope, with a round inset showing pairs of small rod-shaped chromosomes."
+   "art": "A woman scientist at a microscope, with a round inset showing pairs of small rod-shaped chromosomes.",
+   "tier": "req"
   },
   {
    "concept": "Why sisters and brothers differ",
@@ -202,7 +206,8 @@
     "Any two people already match in about 999 of every 1,000 DNA letters. 'Sharing half' is about which parent's copy you got, not about the letters."
    ],
    "perspectives": [],
-   "art": "Two parents above four children, each child drawn as a different mix of the same four colours."
+   "art": "Two parents above four children, each child drawn as a different mix of the same four colours.",
+   "tier": "req"
   },
   {
    "concept": "XX or XY: the sperm cell settles it",
@@ -216,7 +221,8 @@
     "In honey bees, an egg that is fertilised becomes a female. An egg that is not fertilised becomes a male."
    ],
    "perspectives": [],
-   "art": "An egg cell marked X with two sperm cells swimming towards it, one marked X and one marked Y."
+   "art": "An egg cell marked X with two sperm cells swimming towards it, one marked X and one marked Y.",
+   "tier": "rec"
   },
   {
    "concept": "Two copies of each gene: dominant and hidden versions",
@@ -229,7 +235,8 @@
     "Mendel crossed tall pea plants with short ones. All the young were tall. Short plants appeared again in the next generation."
    ],
    "perspectives": [],
-   "art": "A family tree with blood drops labelled A and B for the parents and A, B, AB and O for four children."
+   "art": "A family tree with blood drops labelled A and B for the parents and A, B, AB and O for four children.",
+   "tier": "opt"
   },
   {
    "concept": "Nature and nurture work together",
@@ -243,7 +250,8 @@
     "In a trial in 12 schools in Guangzhou in China, one extra outdoor class each day lowered the number of children who became short-sighted."
    ],
    "perspectives": [],
-   "art": "A cat with a pale body and dark ears, face, paws and tail, beside a rectangle with its length and width labelled 'genes' and 'surroundings'."
+   "art": "A cat with a pale body and dark ears, face, paws and tail, beside a rectangle with its length and width labelled 'genes' and 'surroundings'.",
+   "tier": "rec"
   },
   {
    "concept": "How can anyone tell what genes do? Twins and adopted children",
@@ -256,7 +264,8 @@
     "In The Twin Clue activity, you read made-up twin results and work out which features go more with genes."
    ],
    "perspectives": [],
-   "art": "Two pairs of twins side by side, one pair looking the same and one pair looking different, with a magnifying glass over a chart between them."
+   "art": "Two pairs of twins side by side, one pair looking the same and one pair looking different, with a magnifying glass over a chart between them.",
+   "tier": "rec"
   },
   {
    "concept": "Switches on the DNA: the same letters, read differently",
@@ -269,7 +278,8 @@
     "Identical twins look most alike as babies. As adults they often differ more in health."
    ],
    "perspectives": [],
-   "art": "Two identical DNA strips, one with flags on some letters and a closed padlock on a gene, one without flags and with the gene glowing."
+   "art": "Two identical DNA strips, one with flags on some letters and a closed padlock on a gene, one without flags and with the gene glowing.",
+   "tier": "rec"
   },
   {
    "concept": "Can what happens to a parent be passed on without changing the DNA letters?",
@@ -294,7 +304,8 @@
      "explanation": "In these living beings, inheritance of tags and of small RNA signals is well shown. It may be a real, if small, second way of inheriting. More work is needed to learn how far it goes in other animals."
     }
    ],
-   "art": "Three generations of a family in a row, with a small flag on a DNA strip above the first and a question mark above the third."
+   "art": "Three generations of a family in a row, with a small flag on a DNA strip above the first and a question mark above the third.",
+   "tier": "opt"
   },
   {
    "concept": "Is DNA a blueprint, or something the cell uses?",
@@ -319,7 +330,8 @@
      "explanation": "DNA does nothing alone. It is read by the cell, and the cell is shaped by the body and the surroundings. He argues that no one level is in charge, neither the gene nor the cell nor the body."
     }
    ],
-   "art": "A rolled building plan on one side and an open recipe book in a busy kitchen on the other, with a DNA strip between them."
+   "art": "A rolled building plan on one side and an open recipe book in a busy kitchen on the other, with a DNA strip between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -466,7 +478,7 @@
   ],
   "art": [
    "A grandmother and a girl beside wooden bee boxes under tall silver oak trees, with coffee bushes and pepper vines around.",
-   "A close view of a comb covered in bees, with one long-bodied queen in a ring of workers.",
+   "A close view of a honeycomb frame covered in bees, with one long-bodied queen in the middle in a ring of workers touching her with their feelers. Label: queen.",
    "A girl with her hand over her mouth beside a closed bee box, her grandmother's hand on her shoulder.",
    "A comb with three long bumpy cells, shaped like groundnut shells, hanging down among flat ordinary cells.",
    "A nurse bee with her head inside a long queen cell.",
@@ -492,7 +504,11 @@
      "items": [
       {
        "f": "Your blood group (A, B, AB or O)",
-       "b": "Genes. Identical twins always match. No food, weather or practice changes it."
+       "b": "Genes. Identical twins always match. No food, weather or practice changes it.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The language you speak at home",
@@ -500,7 +516,11 @@
       },
       {
        "f": "How tall you grow",
-       "b": "Both. Tall parents tend to have tall children. But children who do not get enough food grow less tall than their genes allow."
+       "b": "Both. Tall parents tend to have tall children. But children who do not get enough food grow less tall than their genes allow.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The dark ears, face and paws of a Siamese cat",
@@ -520,7 +540,11 @@
       },
       {
        "f": "Sickle cell disease",
-       "b": "Genes. A person has it if they inherit the changed haemoglobin gene from both parents."
+       "b": "Genes. A person has it if they inherit the changed haemoglobin gene from both parents.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A scar on your knee",
@@ -532,7 +556,11 @@
       },
       {
        "f": "Being short-sighted",
-       "b": "Both. It runs in families. Children who spend more time outdoors are less likely to become short-sighted."
+       "b": "Both. It runs in families. Children who spend more time outdoors are less likely to become short-sighted.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "How well you swim",
@@ -544,7 +572,11 @@
       },
       {
        "f": "The pink colour of a flamingo",
-       "b": "Both. A flamingo's body can store pigment from the food they eat. Without that food the feathers turn pale."
+       "b": "Both. A flamingo's body can store pigment from the food they eat. Without that food the feathers turn pale.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Skin that is darker after a summer in the sun",
@@ -552,11 +584,19 @@
       },
       {
        "f": "Red-green colour blindness",
-       "b": "Genes. It comes from a changed gene on the X chromosome. It is far more common in boys."
+       "b": "Genes. It comes from a changed gene on the X chromosome. It is far more common in boys.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Holes in your teeth",
-       "b": "Both, mostly surroundings. Sugar and brushing matter most. The hardness of enamel is partly inherited."
+       "b": "Both, mostly surroundings. Sugar and brushing matter most. The hardness of enamel is partly inherited.",
+       "img": {
+        "src": "media/cards/inheritance-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your accent when you speak English",
@@ -1019,7 +1059,8 @@
      "think": "Count the red boxes in each child. Red came from the mother's mother. Did every child get the same amount from that grandmother?",
      "context": "This is the last step of the Sibling Share Test. You say what your counts show about how much two children of the same parents share."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sibling Share Test: how much do two children of the same parents share?\": plain or squared paper, colour pencils or crayons: red, coin, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1244,7 +1285,8 @@
      "think": "If you had grown all the cloves only in the fridge, what would you have concluded about the two bulbs?",
      "context": "This is the last step of the Two Bulbs, Two Homes Test. You say what the four bowls show about DNA and surroundings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Bulbs, Two Homes Test: which matters more, the bulb or the place?\": garlic bulbs of two different kinds, small steel bowls or katoris, cotton wool, cardboard box or a large vessel, space in the fridge, paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1382,7 +1424,8 @@
      "think": "Why does a change from GAG to GAA make no difference to the protein?",
      "context": "This is the last step of One Changed Letter. You change one letter of the haemoglobin gene and find out what it does to the protein."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Changed Letter: read a real gene, three letters at a time\": paper and a pencil, two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1454,7 +1497,8 @@
      "parent": "The answer is about 3 million letters. It is a large number and a tiny share at the same time. Most of the differences are found among people of the same region, not between regions. Two neighbours can differ as much as two people from different continents.",
      "context": "This is the last step of One Letter in a Thousand. You work out how many DNA letters differ between two people."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Letter in a Thousand: how different are two people?\": old newspaper or a printed page, pencil and a red pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1566,7 +1610,8 @@
      "parent": "If identical twins are treated more alike, some of their likeness comes from surroundings and gets counted as genes. Scientists argue about how much this matters. It is one reason to check twin results against adopted children.",
      "context": "This is the last step of The Twin Clue. You ask what could make a twin comparison unfair."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Twin Clue: how can anyone tell genes from surroundings?\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1638,7 +1683,8 @@
      "parent": "This is why scientists compare groups. They can ask how much of the differences between plants goes with differences in their genes. They cannot ask how much of one plant is 'due to' genes. The comparison with a rectangle was made by the Canadian psychologist Donald Hebb.",
      "context": "This is the last step of Length or Width. You use the rectangle to think about genes and surroundings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Length or Width? The rectangle argument\": squared paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1719,7 +1765,8 @@
      "parent": "Four XX in a row has a chance of 1 in 16, and so has four XY. So about 1 family of four in 8 has children all of one sex, by chance alone.",
      "context": "This is the last step of X or Y. You look at families of four coin babies and ask which parent's cell made the difference."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"X or Y: twenty coin babies\": coin, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1816,7 +1863,8 @@
      "parent": "A strong explanation says how it could be tested. 'My height is both. My cousins are tall, and my grandmother says she was often hungry as a child and is shorter than her daughters.'",
      "context": "This is day 3 of Me in Two Columns. You make a poster and explain one of your features with evidence."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Me in Two Columns: a nature and nurture portrait\": notebook and a pencil, chart paper and colour pencils, older person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1914,7 +1962,8 @@
      "parent": "Scientists now store photographs and books in DNA made in the laboratory, using codes of this kind. In 2012 a team led by George Church wrote a whole book in DNA.",
      "context": "This is the last step of Four Letters, Twenty-Six Sounds. You improve your code so that it copes with mistakes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Letters, Twenty-Six Sounds: design a DNA code for your name\": paper and a pencil, friend or family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1,0 +1,47 @@
+{
+ "unit": "sci.weather.wind-and-air.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Ooishi's balloon observations and his 1926 report in Esperanto (Lewis 2003 is the listed source).",
+    "R. Charles Anderson 2009 on globe skimmer dragonflies crossing the western Indian Ocean: a proposal, as the unit words it.",
+    "Hadley 1735 as an English lawyer, Ferrel 1856 as a self-taught teacher, Coriolis 1835 for water wheels.",
+    "Shapiro 1962 bath-tub vortex experiment details.",
+    "Edavappathi and Thulavarsham as month names for the monsoon arrivals in Kerala.",
+    "Tamil wind names thendral, vaadai, kondal, kodai and their use in Sangam poetry.",
+    "Muziris pepper trade and Roman coins; Chola voyages; dhow trade today.",
+    "Chennai sea breeze timing and temperature drop; Kozhikode and Visakhapatnam flags; frost pooling at Munnar.",
+    "Wind speeds, Findlater jet speeds of 50 to 100 km per hour, and flight-time difference Delhi to Tokyo.",
+    "Roddam Narasimha's work and Neptune winds as worded.",
+    "Home-scale results of e1 (blue within a minute, creeping in 3 to 8 minutes), the balloon size in e2, and a4 cooling numbers depend on the family's box, room and materials."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The main investigation uses a clear plastic box or large clear plastic container of room-temperature tap water, ice cubes, and two colours (food colour, ink from a sketch-pen refill, or cold strong tea as one colour). No flame, no mains electricity and no hot water. Ice is placed at one end. A drop of the first colour goes on the ice and a drop of the second colour is placed gently at the surface at the far end. The child predicts which way each colour will move, then watches for 10 to 15 minutes from the side. The fair-test part repeats with ice in the middle and with no ice. The water must be still before the colours go in, so wait two minutes after filling and keep the box away from a fan. The deep truth uses blue for the bottom flow and red for the top flow, and the stopping of both when the ice has melted. The colours used in the written investigation must match, or the deep truth wording must be adjusted. Card examples that mention sunshine are observations and not core steps. No family shape is assumed in any card. The story's grandmother and cousin are made-up characters.\n\nFact check 8 Dec 2026: 24 items checked by web search (Boos and Kuang 2010, Koteswaram 1958, Findlater 1969, Morley and Robert 2018, the Periplus and Hippalus, Ibn Majid 1490, Eastgate Centre and the Turner and Soar mound work, Torricelli 1644, Amur falcons, and others). 19 were fine, 2 corrected (what the 2010 mountain model removed and kept; how air moves in a termite mound), 3 softened (Torricelli's 'most scholars', Lorenz's two weeks, Eastgate's savings), 0 removed. 11 items left unverified, listed above."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "A 2010 computer model with the high Tibetan Plateau flattened, but the Himalaya and other narrow mountains kept, still gave a strong monsoon. A model with all the mountains removed gave a much weaker one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Scott Turner, Rupert Soar and other researchers, who measured air inside living mounds in Namibia"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "They found no steady chimney flow. The Sun heats one side of the mound and then another as the day goes on. The air in the tunnels circulates one way at night and the other way by day. It is more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Falcons, dragonflies, spiders, seeds and sailors all travel on the wind. Every breathing being shares one air. Knowing how that air circulates shows how closely living beings are joined, across seas, by something none of them can see."
+  }
+ ]
+}

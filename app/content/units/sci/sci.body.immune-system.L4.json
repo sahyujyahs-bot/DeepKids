@@ -62,7 +62,7 @@
    "term": "T cell",
    "meaning": "A white blood cell that helps run the fight. Helper T cells give orders. Killer T cells destroy body cells that a virus has taken over.",
    "example": "Killer T cells find a cell with a virus hiding inside and break it open.",
-   "art": "A round cell touching a larger cell with a small virus inside, and a small arrow showing the larger cell breaking open."
+   "art": "A round T cell touching a larger body cell with a small virus visible inside it. A small arrow shows the larger cell breaking open. Labels: 'killer T cell', 'infected cell'."
   },
   {
    "term": "Lymph node",
@@ -92,7 +92,7 @@
    "term": "Booster",
    "meaning": "An extra dose of a vaccine that reminds the body, so its memory is stronger or lasts longer.",
    "example": "The extra tetanus dose for older children.",
-   "art": "A calendar with a small arrow and a second syringe, and a taller bar showing stronger memory."
+   "art": "A wall calendar with a small arrow pointing to a later date, a second syringe beside it, and two bars beside it, the second bar taller than the first. Labels: 'booster', 'stronger memory'."
   },
   {
    "term": "Herd protection",
@@ -125,7 +125,8 @@
     "A cold: the quick defence gives you a runny nose, and the learning defence clears the virus a few days later."
    ],
    "perspectives": [],
-   "art": "Two columns. On the left, a quick sprinter with the label minutes to hours. On the right, a slower runner carrying a notebook, with the label days, and a memory shelf."
+   "art": "Two columns. On the left, a quick sprinter with the label minutes to hours. On the right, a slower runner carrying a notebook, with the label days, and a memory shelf.",
+   "tier": "req"
   },
   {
    "concept": "Antigens and antibodies: shapes that fit",
@@ -138,7 +139,8 @@
     "Antibodies sticking to bacteria make them easy for white blood cells to eat."
    ],
    "perspectives": [],
-   "art": "A lock-shaped spike on a virus with a Y-shaped antibody key fitting in, and a different antibody that does not fit beside it."
+   "art": "A lock-shaped spike on a virus with a Y-shaped antibody key fitting in, and a different antibody that does not fit beside it.",
+   "tier": "req"
   },
   {
    "concept": "B cells and T cells: the two kinds of learning cells",
@@ -151,7 +153,8 @@
     "A killer T cell breaks open a cell that has a virus inside it."
    ],
    "perspectives": [],
-   "art": "A B cell sending out Y-shaped antibodies at free-floating germs, and a T cell touching a larger body cell that has a virus hidden inside."
+   "art": "A B cell sending out Y-shaped antibodies at free-floating germs, and a T cell touching a larger body cell that has a virus hidden inside.",
+   "tier": "req"
   },
   {
    "concept": "The body chooses a defender. It does not copy the germ.",
@@ -164,7 +167,8 @@
     "The copies make identical antibodies, and the body starts to win the fight."
    ],
    "perspectives": [],
-   "art": "A shelf of many B cells each with a different Y shape, a germ touching one of them, and that one splitting into a crowd."
+   "art": "A shelf of many B cells each with a different Y shape, a germ touching one of them, and that one splitting into a crowd.",
+   "tier": "rec"
   },
   {
    "concept": "First time slow, second time fast: memory cells",
@@ -177,7 +181,8 @@
     "Colds keep coming back because there are more than 200 different viruses that cause them."
    ],
    "perspectives": [],
-   "art": "A graph with two lines of antibody amounts over days. The first line rises slowly and low. The second line rises quickly and high."
+   "art": "A graph with two lines of antibody amounts over days. The first line rises slowly and low. The second line rises quickly and high.",
+   "tier": "req"
   },
   {
    "concept": "Lymph nodes: where cells meet and learn",
@@ -190,7 +195,8 @@
     "Swelling that goes back down after a week or two."
    ],
    "perspectives": [],
-   "art": "A neck with several bean-shaped nodes joined by thin lymph tubes, with one node swollen and crowded with cells."
+   "art": "A neck with several bean-shaped nodes joined by thin lymph tubes, with one node swollen and crowded with cells.",
+   "tier": "opt"
   },
   {
    "concept": "The two defences talk to each other",
@@ -203,7 +209,8 @@
     "A germ stopped by tears may never reach a lymph node."
    ],
    "perspectives": [],
-   "art": "A scout cell at a cut holding a piece of germ, walking along a thin tube to a lymph node and showing it to a waiting T cell."
+   "art": "A scout cell at a cut holding a piece of germ, walking along a thin tube to a lymph node and showing it to a waiting T cell.",
+   "tier": "opt"
   },
   {
    "concept": "How a vaccine teaches the body",
@@ -216,7 +223,8 @@
     "Hepatitis B vaccine uses a piece of the virus, and tetanus vaccine uses a harmless form of the poison."
    ],
    "perspectives": [],
-   "art": "Four small syringes, each with a different picture inside: a sleepy germ, a crossed-out germ, a single spike, and a tiny curl of instructions."
+   "art": "Four small syringes, each with a different picture inside: a sleepy germ, a crossed-out germ, a single spike, and a tiny curl of instructions.",
+   "tier": "req"
   },
   {
    "concept": "Why some vaccines need boosters, and why flu changes",
@@ -229,7 +237,8 @@
     "Many different cold viruses, so many colds."
    ],
    "perspectives": [],
-   "art": "A row of flu virus pictures with slightly different spikes each year, and a memory key that fits the first one well and the later ones less well."
+   "art": "A row of flu virus pictures with slightly different spikes each year, and a memory key that fits the first one well and the later ones less well.",
+   "tier": "rec"
   },
   {
    "concept": "Herd protection: protecting people who cannot be protected",
@@ -242,7 +251,8 @@
     "A town where a germ dies out after reaching only a few people."
    ],
    "perspectives": [],
-   "art": "A grid of houses where most are green-shielded, and a few unshielded houses in between, with a red germ trail stopping at the shields."
+   "art": "A grid of houses where most are green-shielded, and a few unshielded houses in between, with a red germ trail stopping at the shields.",
+   "tier": "rec"
   },
   {
    "concept": "Babies borrow memory",
@@ -255,7 +265,8 @@
     "The vaccine schedule starting just as borrowed antibodies fade."
    ],
    "perspectives": [],
-   "art": "A mother and a baby, with small Y-shaped antibodies drifting from the mother to the baby along a thin line."
+   "art": "A mother and a baby, with small Y-shaped antibodies drifting from the mother to the baby along a thin line.",
+   "tier": "opt"
   },
   {
    "concept": "When the defence goes wrong: allergies and more",
@@ -268,7 +279,8 @@
     "A person whose body attacks its own insulin cells, as in type 1 diabetes."
    ],
    "perspectives": [],
-   "art": "A child sneezing beside a flower, with a tiny alarm bell ringing in the nose and a thought bubble showing a harmless pollen grain wearing a germ mask."
+   "art": "A child sneezing beside a flower, with a tiny alarm bell ringing in the nose and a thought bubble showing a harmless pollen grain wearing a germ mask.",
+   "tier": "rec"
   },
   {
    "concept": "Down to the genes: how a body makes billions of shapes",
@@ -281,7 +293,8 @@
     "Billions of shapes come from a few hundred pieces."
    ],
    "perspectives": [],
-   "art": "Three bags of coloured pieces, with one piece picked from each and joined in a row to make a Y-shaped antibody."
+   "art": "Three bags of coloured pieces, with one piece picked from each and joined in a row to make a Y-shaped antibody.",
+   "tier": "opt"
   },
   {
    "concept": "What nobody knows yet",
@@ -303,7 +316,8 @@
      "explanation": "The immune system may be better understood as working together with the nervous system and the hormones. It is linked to sleep, stress and the gut, so it is not a separate army on its own."
     }
    ],
-   "art": "A large question mark above a shelf of Y-shaped keys, with a few keys lit and many keys dark."
+   "art": "A large question mark above a shelf of Y-shaped keys, with a few keys lit and many keys dark.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -468,7 +482,7 @@
   "art": [
    "A young woman in a long apron milking a brown cow with a white star on her forehead, in an English cowshed in spring.",
    "A hand with a few blisters held out to a doctor in a dark coat, who holds a small glass.",
-   "Two brown cows with white stars side by side at a gate, one with a small notch in her ear.",
+   "Two brown cows with white stars on their foreheads side by side at a farm gate, one with a small notch in her ear. Green English field and a stone wall behind, a milk pail near the gate.",
    "A young boy rolling up his sleeve, a doctor's hands, and a woman in an apron watching from the doorway."
   ]
  },
@@ -1100,7 +1114,8 @@
      },
      "context": "This is the last step of the Key Shop test. You find the averages and explain what the numbers show about how a body finds a matching defender."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Key Shop: how many random cells until one fits?\": one coin, pencil, 2 sheets of paper, clock or phone timer, grown-up or a sibling. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1267,7 +1282,8 @@
      "parent": "A strong answer says that more shields meant fewer sick squares, and that shields protected some unshielded squares too. Dice are random, so one run can surprise you. Town B and town C can swap places by chance, because the slips decide where the shields go. If your results do not follow the pattern, run towns B and C again with a new draw and add the results together. With siblings, each child runs their own B and C and you compare the totals. After they have said what they saw, explain: real germs differ in how easily they spread. Measles spreads very easily, so almost everyone must be protected to stop it. A germ that spreads less easily needs fewer shields.",
      "context": "This is the last step of the Spread and Shield test. You compare the three towns and explain what the shields did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spread and Shield: does protecting some squares protect all?\": 2 sheets of paper, red pencil or pen, 24 small paper slips, small bowl or a cup, one die. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1354,7 +1370,8 @@
      "parent": "Not every child has a visible scar, and that does not mean the vaccine did not work. If there is no scar, skip the question and move on.",
      "context": "In this step, you look for the scar the BCG vaccine leaves. It connects the card to your own body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the vaccination card\": your family's vaccination card, paper and a pencil, if you have no card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1463,7 +1480,8 @@
      "parent": "The new words will usually take about as long as the first try, or a little less. That shows the speed-up was memory of those very words, as a memory cell remembers one germ. A strong answer says the puzzle is like memory cells because the second time is faster, and the new words are slow again because memory fits one thing. It is different because the body does it with cells and chemicals, not by thinking, and the memory can last for years. With siblings, one solves while another times, and then swap roles with new words.",
      "context": "This is the last step of Faster the second time. You compare the puzzle with the body, and say where the comparison stops working."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Faster the second time: the word puzzle model\": paper and a pencil, clock, six scrambled words in the first step, six new scrambled words. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1537,7 +1555,8 @@
      "parent": "Let your child guess. The explanation comes in the lymph node card: the nodes fill up with dividing B cells and T cells. If your child asks, you can say that they fill with cells that are fighting the germ.",
      "context": "In this step, you draw where the nodes are and wonder why they swell when you are ill."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find your lymph nodes\": your own fingers, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1637,7 +1656,8 @@
      },
      "context": "This is the last step of Once or again. You draw the chart and think about why memory helps for some illnesses and not for others."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Once or again? A family survey\": paper and a pencil, five people, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1746,7 +1766,8 @@
      "parent": "A strong answer says that the body already holds many different B cells, and one of them may happen to fit the changed germ. If the fit is poor, it may take several days. After they have said what they think, link it back to the Key Shop test.",
      "context": "This is the last step of Paper keys. You cut a new antibody and think about where a real body gets one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper keys and a changing germ\": thin card or an old cereal box, scissors, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1851,7 +1872,8 @@
      "parent": "Strong answers say that smallpox only infected people, showed clear spots so cases could be found, and the vaccine gave strong memory. Teams went everywhere, found each case, and vaccinated the people around it. In the end the germ had nobody left to spread to, so the cases stopped.",
      "context": "This is the last step of the smallpox timeline. You finish the poster and explain why smallpox could be stopped."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The long fight against smallpox: a timeline poster\": large sheet of chart paper or four A4 sheets taped together, markers, glue and scissors, timeline facts in the first step. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1955,7 +1977,8 @@
      "context": "This is the last step of the cold box challenge. You build your best box and test it."
     }
    ],
-   "safety": "Use plastic bottles, not glass. Keep the boxes out of the sun and away from the stove."
+   "safety": "Use plastic bottles, not glass. Keep the boxes out of the sun and away from the stove.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The cold box: carry vaccines to a village\": three identical bottles of water kept in the fridge overnight, towels or old cloth, newspaper, thermocol box, frozen water bottle or an ice pack, kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2063,7 +2086,8 @@
      "parent": "A good answer names what was misunderstood and how the new picture fixes it. Improving after testing is what scientists and designers do.",
      "context": "This is the last step of the second dose poster. You change the poster after testing and say what you changed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The second dose poster: explain it without words\": sheet of paper, coloured pencils, ruler, two people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

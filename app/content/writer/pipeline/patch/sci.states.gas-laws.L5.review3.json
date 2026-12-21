@@ -1,0 +1,75 @@
+{
+ "unit": "sci.states.gas-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.p",
+   "value": "Pull a sealed syringe's plunger from 5 to 10 millilitres. The air inside then pushes about twice as hard."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "A friend says a gas pushes only downwards. What could you notice to show it pushes every way?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "A blocked pump holds 100 millilitres of air at 100 kilopascals. The plunger is pushed slowly to 25 millilitres. The pressure is about"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A tyre holds air at 300 kilopascals and 27 degrees Celsius. It warms to 57 degrees Celsius. The pressure is about"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "A balloon holds 6 litres at 100 kilopascals. It rises to 25 kilopascals at the same temperature. Its volume is about"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Sketch pressure against volume for a squeezed gas at one steady temperature. Use points at 10, 5 and 2.5 millilitres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "A tyre holds 2,000 millilitres of air at 100 kilopascals. Each pump stroke adds 100 millilitres at 100. After 5 strokes, what is the pressure, in kilopascals?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "On a high mountain, the air has a much smaller per cent of oxygen than at sea level."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Ria says: 'Each halving doubles the push, so 10 to 5 to 2.5 millilitres gives 3 times the push.' What is wrong?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "Air at 300 kelvin fills 6 litres. It is warmed to 360 kelvin at the same push. It now fills ____ litres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "Which does not make a trapped gas push harder? Warming it, squeezing it, adding air, or giving it twice the room."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "A syringe is squeezed from 10 to 5 millilitres on a cold day. Is the extra push less, the same or more than on a warm day? Explain."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Graph pressure against kelvin temperature for a closed tin of air from 250 to 350 kelvin. It starts at 100 kilopascals at 250."
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.p",
+   "value": "A sealed packet holds 150 millilitres of air at 100 kilopascals. At the same temperature, it goes to 75 kilopascals. The air takes about"
+  }
+ ]
+}

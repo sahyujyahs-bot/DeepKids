@@ -1,0 +1,40 @@
+{
+ "unit": "sci.light.light-in-space.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "At night the space between the Sun and the Moon is full of sunlight, yet it looks black. Why can you see the Moon and not the light on its way there? In this lesson you shine a torch across a dark room and find out what it takes for light to be seen. Then you follow sunlight outwards: how it thins, how each world sends some back, how it heats and pushes, and how it lights other worlds. You also learn why nobody should ever look at the Sun."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.record",
+   "value": "Make a table with four columns. In them write the planet and its distance on the string. Then write how many times as far as the Earth it is, and how strong its sunlight is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "Four things set a planet's brightness in our sky: how much sunlight reaches it, how much it reflects, how big it is, and how far it is from us."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.f",
+   "value": "A moon moves into its planet's shadow. The moon is then: A hidden behind something. B in plain view, but with no sunlight on it. C gone."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.22.b",
+   "value": "C. The burn cannot be felt, so a painless look proves nothing. Nobody should look at the Sun."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.p",
+   "value": "If the Sun went dark now, we would see it go dark after about ____ minutes."
+  },
+  {
+   "op": "set",
+   "path": "terms.37.art",
+   "value": "A branching coral on a reef with small fish around the coral."
+  }
+ ]
+}

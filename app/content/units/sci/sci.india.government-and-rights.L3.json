@@ -146,7 +146,7 @@
    "term": "Import and export",
    "meaning": "An import is something brought into India from another country to sell. An export is something made in India and sold to another country.",
    "example": "India exports rice and medicines. India imports oil and many electronic parts.",
-   "art": "A cargo ship being loaded with sacks of rice at a port."
+   "art": "A big cargo ship at an Indian port quay with sacks of rice being loaded on by a crane, a few sacks stacked on the dock. Arrow pointing out to sea labelled 'export'. Blue sea, bright sky, simple."
   }
  ],
  "explanations": [
@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A row of people of different ages standing in a line, each holding the same small book with a ribbon.",
-   "context": "This card says what a right is, and how it is different from a gift."
+   "context": "This card says what a right is, and how it is different from a gift.",
+   "tier": "req"
   },
   {
    "concept": "Tax and public money",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A bill turning into coins that flow into a big pot, and from the pot into a school, a road and a hospital.",
-   "context": "This card explains tax, and why the government's money comes from almost every family."
+   "context": "This card explains tax, and why the government's money comes from almost every family.",
+   "tier": "rec"
   },
   {
    "concept": "Democracy: the people choose",
@@ -189,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A line of people of many ages outside a polling booth, each with a blue ink mark on a finger.",
-   "context": "This card explains democracy: how people choose the law-makers, and why every vote counts the same."
+   "context": "This card explains democracy: how people choose the law-makers, and why every vote counts the same.",
+   "tier": "req"
   },
   {
    "concept": "Three jobs of government",
@@ -202,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "Three pillars side by side: a building with a dome for Parliament, an office with a desk for officers, and a court with scales.",
-   "context": "This card names the three parts of government and what each one does."
+   "context": "This card names the three parts of government and what each one does.",
+   "tier": "req"
   },
   {
    "concept": "The Centre and the states",
@@ -216,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with a flag over Delhi and a smaller flag over each state, and a village council meeting under a tree in one corner.",
-   "context": "This card explains how the Centre and the states share the work of government, using the CGST and SGST on a bill."
+   "context": "This card explains how the Centre and the states share the work of government, using the CGST and SGST on a bill.",
+   "tier": "req"
   },
   {
    "concept": "The right to go to school",
@@ -230,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "A teacher writing on a blackboard while children of many backgrounds sit together on mats in a bright classroom.",
-   "context": "This card explains the Right to Education Act: what it promises children and what schools may not do."
+   "context": "This card explains the Right to Education Act: what it promises children and what schools may not do.",
+   "tier": "req"
   },
   {
    "concept": "Why school matters, and which schools may teach",
@@ -243,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A girl reading a bill at a shop counter while the shopkeeper watches, with a small school building behind her.",
-   "context": "This card gives five reasons school matters, and says that a school without recognition may not teach."
+   "context": "This card gives five reasons school matters, and says that a school without recognition may not teach.",
+   "tier": "rec"
   },
   {
    "concept": "Lunch at school",
@@ -256,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "Children sitting in a long row on a school verandah with steel plates, as a cook serves rice and sambar.",
-   "context": "This card is about the free lunch in government schools, and where the idea began."
+   "context": "This card is about the free lunch in government schools, and where the idea began.",
+   "tier": "opt"
   },
   {
    "concept": "The right to know",
@@ -270,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "A woman posting a letter at a post office counter, with a calendar behind her showing 30 days circled.",
-   "context": "This card explains the Right to Information Act: who may ask, how to ask, and how soon the answer must come."
+   "context": "This card explains the Right to Information Act: who may ask, how to ask, and how soon the answer must come.",
+   "tier": "rec"
   },
   {
    "concept": "When an office is late, or says no",
@@ -282,8 +291,9 @@
     "An officer answers 4 days late. The fine is 4 times 250 rupees, which is 1,000 rupees."
    ],
    "perspectives": [],
-   "art": "A calendar with the days after day 30 crossed out, and a coin dropping into a box for each day.",
-   "context": "This card explains the fine for a late answer, how to appeal, and what may be kept secret."
+   "art": "A wall calendar with a month's squares. Squares up to day 30 are clear; every square after day 30 is crossed out in red. Beside it a small box with a coin dropping in, and a few coins lying inside. Simple, bright.",
+   "context": "This card explains the fine for a late answer, how to appeal, and what may be kept secret.",
+   "tier": "rec"
   },
   {
    "concept": "Paid work for village families",
@@ -297,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "Village women and men carrying baskets of earth from a half-dug pond, with a small shaded shelter and a water pot nearby.",
-   "context": "This card explains the rural job guarantee: what it promised village families, and how it changed in 2026."
+   "context": "This card explains the rural job guarantee: what it promised village families, and how it changed in 2026.",
+   "tier": "rec"
   },
   {
    "concept": "More promises of the job guarantee",
@@ -310,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A shady corner of a village work site where a woman sits with several small children, while mothers dig nearby.",
-   "context": "This card lists more promises of the rural job guarantee, such as a crèche and free treatment."
+   "context": "This card lists more promises of the rural job guarantee, such as a crèche and free treatment.",
+   "tier": "rec"
   },
   {
    "concept": "Why open records stop cheating",
@@ -322,7 +334,11 @@
    ],
    "perspectives": [],
    "art": "A register lying open on a table in the middle of a village meeting, many hands pointing at one line.",
-   "context": "This card explains why reading records aloud to the people they are about helps catch mistakes and cheating."
+   "context": "This card explains why reading records aloud to the people they are about helps catch mistakes and cheating.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Trade with the whole world",
@@ -344,7 +360,8 @@
     }
    ],
    "art": "A globe with a phone, a sack of rice, a silk sari and a bottle of oil around it, each joined to a different country by a dotted line.",
-   "context": "This card is about trade between countries, and the real argument about whether it helps everyone."
+   "context": "This card is about trade between countries, and the real argument about whether it helps everyone.",
+   "tier": "rec"
   },
   {
    "concept": "Does the job guarantee work?",
@@ -369,7 +386,8 @@
     }
    ],
    "art": "A balance scale with a sack of rice and a happy family on one side, and a late-payment notice and a torn register on the other.",
-   "context": "This card is about a real argument: how well India's rural job guarantee worked."
+   "context": "This card is about a real argument: how well India's rural job guarantee worked.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -504,8 +522,8 @@
    "Who do you think should check the records of work done near your home?"
   ],
   "art": [
-   "A village of red earth near groundnut fields, with a big neem tree and a small panchayat office.",
-   "A grandmother putting a job card in a plastic cover into a steel rice tin, as her granddaughter watches.",
+   "A village of red earth beside green groundnut fields. A big neem tree in the middle, a small whitewashed panchayat office with a flag on its roof, and a mud lane with a hand pump. Warm morning light.",
+   "PERSON: An Indian grandmother in a cotton saree kneeling beside a steel rice tin and slipping a job card sealed in a clear plastic cover inside; her granddaughter stands watching. Simple indoor scene, warm light.",
    "A village meeting under the neem tree, a woman standing with a long register, children sitting in front.",
    "A small girl raising her hand in the crowd while everyone turns to look at her.",
    "At night by a stove, a girl writing letters on a slate while her grandmother copies them carefully."
@@ -690,11 +708,19 @@
      "items": [
       {
        "f": "You buy a packet of biscuits.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a bottle of cooking oil.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a plate of poha at a restaurant.",
@@ -702,27 +728,51 @@
       },
       {
        "f": "You buy a new phone.",
-       "b": "Pay 3 tax coins into the pot."
+       "b": "Pay 3 tax coins into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy fresh vegetables at the market.",
-       "b": "Pay nothing. Fresh vegetables carry no GST."
+       "b": "Pay nothing. Fresh vegetables carry no GST.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy soap and toothpaste.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a cycle.",
-       "b": "Pay 2 tax coins into the pot."
+       "b": "Pay 2 tax coins into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a school bag.",
-       "b": "Pay 1 tax coin into the pot."
+       "b": "Pay 1 tax coin into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy a TV.",
-       "b": "Pay 3 tax coins into the pot."
+       "b": "Pay 3 tax coins into the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You buy loose rice, weighed out at the shop.",
@@ -730,7 +780,11 @@
       },
       {
        "f": "SPEND: Fix the road outside.",
-       "b": "Costs 6 coins from the pot."
+       "b": "Costs 6 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SPEND: Lunch for the school for a week.",
@@ -738,7 +792,11 @@
       },
       {
        "f": "SPEND: New street lights.",
-       "b": "Costs 4 coins from the pot."
+       "b": "Costs 4 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SPEND: A nurse for the health centre.",
@@ -746,11 +804,19 @@
       },
       {
        "f": "SPEND: Clean the lake.",
-       "b": "Costs 5 coins from the pot."
+       "b": "Costs 5 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SPEND: Books for every child.",
-       "b": "Costs 4 coins from the pot."
+       "b": "Costs 4 coins from the pot.",
+       "img": {
+        "src": "media/cards/government-and-rights-L3-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1006,7 +1072,8 @@
      "caption": "3. Fill in the table and line up the bills from most tax to least."
     }
    ],
-   "problem": "GST is a tax, which is money paid to the government. It is added to the price of most things we buy, and it is printed on the bill, often as two lines called CGST and SGST. Here you find the tax on your own family's bills and work out how many rupees of every 100 go to the government."
+   "problem": "GST is a tax, which is money paid to the government. It is added to the price of most things we buy, and it is printed on the bill, often as two lines called CGST and SGST. Here you find the tax on your own family's bills and work out how many rupees of every 100 go to the government.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bill Detective: how much of what we pay is tax?\": 5, handwritten slip from a small kirana shop or vegetable seller, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1159,7 +1226,8 @@
      "art": "A bar chart drawn in a notebook next to a world map with countries circled.",
      "caption": "3. Count the piles, show them as bars, and mark the countries on a map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Made Where? A home survey of 20 things\": 20 things from around the home, notebook and pencil, world map. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1235,7 +1303,8 @@
      "caption": "2. List the shared things, and guess who paid."
     }
    ],
-   "context": "This is a short look out of the window. You list the shared things on your street, and ask who paid for them."
+   "context": "This is a short look out of the window. You list the shared things on your street, and ask who paid for them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Window Walk: what did public money give us today?\": window or balcony with a view of the street, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1316,7 +1385,8 @@
     }
    ],
    "context": "This is a jumping game about the Right to Education Act. You decide what schools may and may not do.",
-   "problem": "The Right to Education Act says what every school must do, and what it may not do, for children aged 6 to 14. Here you hear eight things a school might do. For each one you decide whether the law allows it."
+   "problem": "The Right to Education Act says what every school must do, and what it may not do, for children aged 6 to 14. Here you hear eight things a school might do. For each one you decide whether the law allows it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Is the School Allowed to Do This?\": 8 situations in step 2, two pieces of paper marked ALLOWED and NOT ALLOWED. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1406,7 +1476,8 @@
     }
    ],
    "context": "This is a pretend social audit. You will find out how a fake worker can hide in a register that looks fine, by checking it against job cards and what villagers say.",
-   "problem": "A muster roll is the attendance list at a work site, showing who worked on which days. A social audit checks it by comparing it with the workers' job cards and with what the villagers say. Here you check a pretend muster roll in the same way and find the mistakes."
+   "problem": "A muster roll is the attendance list at a work site, showing who worked on which days. A social audit checks it by comparing it with the workers' job cards and with what the villagers say. Here you check a pretend muster roll in the same way and find the mistakes.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Muster Roll Check: be a social auditor\": pretend muster roll, pencil and a red pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1479,7 +1550,8 @@
     }
    ],
    "context": "This is a practice letter under the Right to Information Act. You ask a real question about public money near your home.",
-   "problem": "Under the Right to Information Act, any citizen may ask a government office for information, and the office must answer within 30 days. The letter goes to the office's Public Information Officer. Here you write a practice letter that asks a real question about public money near your home."
+   "problem": "Under the Right to Information Act, any citizen may ask a government office for information, and the office must answer within 30 days. The letter goes to the office's Public Information Officer. Here you write a practice letter that asks a real question about public money near your home.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Write a Practice RTI Letter\": plain paper and a pen, real local question about public money or a public service. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1550,7 +1622,8 @@
      "caption": "2. Write their answers, and compare them with your school today."
     }
    ],
-   "context": "This is an interview with an elder about school long ago. It shows what has changed since school became a right."
+   "context": "This is an interview with an elder about school long ago. It shows what has changed since school became a right.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask an Elder: what did school cost you?\": grandparent or an older neighbour, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1652,7 +1725,8 @@
      "art": "The notebook table with a total circled at the bottom, and a small drawing of a school next to it.",
      "caption": "3. On day 7, add up the tax for the week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Week of Bills: how much tax does our family pay?\": large envelope or a plastic folder, notebook and pencil, all the printed bills the family gets. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1729,7 +1803,8 @@
      "art": "A grandmother looking at the board on a wall while the child covers the words with her hand.",
      "caption": "2. Test it: can someone understand it without reading?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Notice Board Everyone Can Read\": chart paper or the back of an old calendar, crayons or sketch pens, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1795,7 +1870,8 @@
      "art": "A child and her brother checking the register on the fridge door, one pointing at a thumbprint.",
      "caption": "2. Try it at home, then try to cheat it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Register That Is Hard to Fake\": paper and pencil, ink pad or a little turmeric paste, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1953,7 +2029,8 @@
     "The pond is filled with water",
     "Officers check the sums in secret"
    ],
-   "outcome": 4
+   "outcome": 4,
+   "card": 13
   },
   {
    "t": "mcq",

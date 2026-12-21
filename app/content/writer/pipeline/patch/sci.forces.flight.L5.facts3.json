@@ -1,0 +1,23 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.21.examples.2",
+   "value": "The Vymanika Shastra describes four craft, named Shakuna, Sundara, Rukma and Tripura. The engineers worked out the shape and weight of each, and found that none of them could fly."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A paper dart's glide ratio of about 3 to 5 is an expectation, not tried; each family should measure its own.",
+    "The card-wing walk (activity 1) gives a small push at walking speed and has not been tried; it may feel weak."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 9 confirmed, 0 corrected, 1 softened, 2 left. Softened: no source says which craft in the Vymanika Shastra is cone-shaped, so the example now names the four craft and the engineers' finding. Confirmed: Mary Jackson's special permission from the City of Hampton (NASA), Lilienthal's more than 2,000 glides, Katharine Wright, the bustard (males 8 to about 15 kilograms) and the house crow (245 to 371 grams), Talpade (no record from the time), the five authors of the 1974 study and its dating of the text to 1900 to 1922, Mandvi, ground effect, Brihadaranyaka 3.7.2 and Zhuangzi chapter 1. The two items left need a home trial."
+  }
+ ]
+}

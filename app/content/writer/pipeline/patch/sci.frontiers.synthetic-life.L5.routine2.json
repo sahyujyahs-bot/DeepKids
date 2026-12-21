@@ -1,0 +1,1195 @@
+{
+ "unit": "sci.frontiers.synthetic-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Cell",
+     "meaning": "A tiny bag of water and chemicals with a skin around it, the smallest part of a living being that is alive by itself.",
+     "example": "A bacterium is one single cell.",
+     "art": "A round cell with a skin, a loop of DNA and tiny machines inside."
+    },
+    {
+     "term": "DNA",
+     "meaning": "The long molecule inside living things that carries their instructions, written in the four letters A, C, G and T.",
+     "example": "The DNA of a bacterium is one long loop.",
+     "art": "A twisted ladder of DNA drawn with coloured rungs."
+    },
+    {
+     "term": "Gene",
+     "meaning": "A stretch of DNA that holds the instructions for one job in a living thing.",
+     "example": "One gene in a cow holds the instructions for the milk sugar enzyme.",
+     "art": "A short coloured section marked out along a long DNA strand."
+    },
+    {
+     "term": "Genome",
+     "meaning": "The whole set of DNA instructions in a living thing.",
+     "example": "The genome of the bacterium printed in 2010 is about 1,080,000 letters long.",
+     "art": "A thick coil of DNA labelled as one complete set."
+    },
+    {
+     "term": "Chromosome",
+     "meaning": "One long piece of DNA, with many genes along it.",
+     "example": "Bakers' yeast has sixteen chromosomes, and a bacterium usually has one loop.",
+     "art": "Sixteen coloured rods of different lengths laid in a row."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A molecule that living things build from their DNA instructions, and that does most of the work in a cell.",
+     "example": "Insulin is a protein that signals the cells of the body to take in sugar.",
+     "art": "A folded ribbon shape, like crumpled wire, labelled protein."
+    },
+    {
+     "term": "Molecule",
+     "meaning": "A group of atoms joined together. Molecules are the smallest pieces of a substance that still behave like that substance.",
+     "example": "A water molecule is two hydrogen atoms joined to one oxygen atom.",
+     "art": "Three balls joined in a V shape, two small and one large."
+    },
+    {
+     "term": "Synthetic",
+     "meaning": "Made by joining simpler chemicals, instead of being taken from a living being.",
+     "example": "Synthetic cloth is made from chemicals, and cotton cloth is taken from a plant.",
+     "art": "A bolt of synthetic cloth beside a cotton boll."
+    },
+    {
+     "term": "Synthetic biology",
+     "meaning": "Designing and building new living things, or rebuilding old ones, as an engineer designs a machine.",
+     "example": "Printing a genome from chemicals is synthetic biology.",
+     "art": "A drawing board with a cell sketched on it like an engineering plan."
+    },
+    {
+     "term": "Living factory",
+     "meaning": "A tank of bacteria or yeast carrying an added gene, so that they make something useful.",
+     "example": "Yeast in a tank make human insulin.",
+     "art": "A steel tank with yeast cells drawn inside."
+    },
+    {
+     "term": "Fermenter",
+     "meaning": "A large tank in which yeast or bacteria are grown to make something useful.",
+     "example": "A fermenter can hold thousands of litres of yeast and sugar.",
+     "art": "A tall steel tank with pipes and a round window showing cloudy liquid."
+    },
+    {
+     "term": "Cassette",
+     "meaning": "One short printed piece of DNA, made so that each end matches the end of the next piece.",
+     "example": "The 2010 team ordered 1,078 cassettes of 1,080 letters each.",
+     "art": "Several short paper strips laid in a row with matching ends."
+    },
+    {
+     "term": "Overlap",
+     "meaning": "The part of two pieces that is the same, so that they can be lined up and joined in the right order.",
+     "example": "Each cassette shared 80 letters with the next one.",
+     "art": "Two paper strips sliding together where their printed letters match."
+    },
+    {
+     "term": "Minimal cell",
+     "meaning": "A cell with as few genes as the builders could leave and still have the cell live and divide.",
+     "example": "The stripped-down cell made in 2016 has 473 genes.",
+     "art": "A tiny round cell beside a bigger one, with far fewer coloured sections inside."
+    },
+    {
+     "term": "Quasi-essential gene",
+     "meaning": "A gene a cell can live without for a short time but needs in order to grow well.",
+     "example": "The first designs for the minimal cell left out quasi-essential genes, so the cells did not grow.",
+     "art": "A cell with a few genes shown faded: still alive, but small and slow."
+    },
+    {
+     "term": "Watermark",
+     "meaning": "A message written into a built genome on purpose, so that the builders can show the DNA is theirs.",
+     "example": "The 2010 genome carried four watermarks with names, a web address and quotations.",
+     "art": "A page of letter sequences with a few letters glowing to spell out words."
+    },
+    {
+     "term": "Biosensor",
+     "meaning": "A living thing, or a part of one, designed to give a signal when it meets a chosen chemical.",
+     "example": "Bacteria that change colour near arsenic in water would be a biosensor.",
+     "art": "A clear sample with a drawn colour change from yellow to blue."
+    },
+    {
+     "term": "Biofuel",
+     "meaning": "A fuel made from living things or from what they make.",
+     "example": "Yeast turn sugarcane juice into ethanol, which is mixed into petrol in India.",
+     "art": "A tank of sugarcane juice beside a fuel pump drawn small."
+    },
+    {
+     "term": "DNA storage",
+     "meaning": "Writing information as DNA letters, then reading the letters back with a machine.",
+     "example": "In 2012 a whole book was turned into DNA letters and read back.",
+     "art": "A book beside a tiny tube of DNA."
+    },
+    {
+     "term": "Digital organism",
+     "meaning": "A self-copying computer program, in a made-up computer world, used to study evolution.",
+     "example": "Avida runs thousands of digital organisms that copy and change.",
+     "art": "A grid of coloured blocks on a computer screen, some copying themselves."
+    },
+    {
+     "term": "Biocontainment",
+     "meaning": "Any method that stops a built living thing from surviving outside the laboratory.",
+     "example": "One biocontainment method makes bacteria need a chemical that only a laboratory supplies.",
+     "art": "A sealed glass flask inside a second clear box, with a locked lid."
+    },
+    {
+     "term": "Designer diet",
+     "meaning": "A way of keeping built bacteria in the laboratory by making some of their essential proteins work only with a chemical that people supply.",
+     "example": "Without the laboratory chemical in their food, the bacteria die.",
+     "art": "A bacterium reaching for a dish marked with a chemical symbol."
+    },
+    {
+     "term": "Mirror molecule",
+     "meaning": "A molecule built as the mirror image of a natural one, like a left hand against a right hand.",
+     "example": "A large group of scientists has warned against building mirror bacteria.",
+     "art": "A left hand and a right hand held against a mirror line."
+    },
+    {
+     "term": "Patent",
+     "meaning": "A legal right that lets an inventor stop others from making or selling an invention for a set number of years.",
+     "example": "A company can hold a patent on a built microbe that makes a medicine.",
+     "art": "A folded paper with a stamp and a small drawing of a tank."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "What is a genome?",
+     "opts": [
+      "One instruction for one job",
+      "A protein machine in a cell",
+      "All the DNA of a living being, taken together",
+      "The skin around a cell"
+     ],
+     "a": 2,
+     "why": "One instruction is a gene, and all of them together are the genome.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Bacteria are given the human gene for insulin. Which of the three jobs called building life is this?",
+     "opts": [
+      "Moving a gene",
+      "Rewriting a genome",
+      "Making a genome from chemicals",
+      "None of the three"
+     ],
+     "a": 0,
+     "why": "A gene is moved into a living bacterium that is otherwise unchanged.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why did the 2010 team order 1,078 short pieces of DNA, not one long piece?",
+     "opts": [
+      "Short pieces are cheaper to post",
+      "Yeast cannot hold long DNA",
+      "Long DNA cannot be read",
+      "A machine joins DNA letters accurately only for a short stretch"
+     ],
+     "a": 3,
+     "why": "Each short piece could be checked before the pieces were joined.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The ends of neighbouring printed pieces carried the same 80 letters. What was that for?",
+     "opts": [
+      "To make the DNA longer",
+      "So that the right pieces could be lined up in order",
+      "To hide a watermark",
+      "To keep the pieces from sticking"
+     ],
+     "a": 1,
+     "why": "The shared part is called an overlap.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "In 2010 the printed loop of DNA was started inside what?",
+     "opts": [
+      "An empty bag with no cell",
+      "A machine",
+      "A living cell of a closely related bacterium",
+      "A dish of sugar water"
+     ],
+     "a": 2,
+     "why": "The receiving cell already had her membrane, her proteins and her machinery for reading DNA.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Someone says the 2010 team made life from nothing. Which question helps most?",
+     "opts": [
+      "What exactly did they make, and what did they start from?",
+      "Who paid for it?",
+      "How big was the machine?",
+      "Was the dish clean?"
+     ],
+     "a": 0,
+     "why": "Science has no agreed definition of life, but this plainer question always has a clear answer.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "About how many of the minimal cell's 473 genes have no known job?",
+     "opts": [
+      "Only 4",
+      "149, roughly one in three",
+      "Nearly all of them",
+      "None"
+     ],
+     "a": 1,
+     "why": "Even a very small cell is still not understood.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why did the first paper designs of a small cell fail?",
+     "opts": [
+      "The machine printed badly",
+      "Cells need no genes",
+      "The designs were too long",
+      "Genes needed for healthy growth had been left out"
+     ],
+     "a": 3,
+     "why": "These are called quasi-essential genes, and the cells themselves showed which were missing.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A yeast factory made a malaria medicine, then made none in 2015. Why?",
+     "opts": [
+      "Plant-grown medicine had become cheaper than the factory's running cost",
+      "The yeast died",
+      "The medicine stopped working",
+      "The gene was lost"
+     ],
+     "a": 0,
+     "why": "A living factory has to beat the farm on price.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What changed for insulin after bacteria were given the human gene?",
+     "opts": [
+      "Insulin stopped being used",
+      "Insulin is now only made from plants",
+      "Most insulin now comes from bacteria or yeast, not cows",
+      "Bacteria are used only for tests"
+     ],
+     "a": 2,
+     "why": "Humulin, approved in 1982, was the first medicine made with gene technology.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "In India, who must approve the release of a built living being into the environment?",
+     "opts": [
+      "The tax office",
+      "The local school",
+      "A bus company",
+      "The Genetic Engineering Appraisal Committee"
+     ],
+     "a": 3,
+     "why": "Each institute also has a biosafety committee, and the Department of Biotechnology oversees research.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why should nobody try to make or grow built microbes at home?",
+     "opts": [
+      "Because it is too cheap",
+      "Microbes can spread and mistakes cannot be called back, so the work needs approved laboratories",
+      "Because microbes are never alive",
+      "Because the kitchen is too small"
+     ],
+     "a": 1,
+     "why": "Your work at home in this lesson is with paper, dough and questions.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Building life from parts (core)",
+     "tier": "core",
+     "mins": 25,
+     "items": [
+      {
+       "t": "mcq",
+       "p": "What is the smallest part of a living being that is alive by itself?",
+       "opts": [
+        "A gene",
+        "A cell",
+        "A protein",
+        "A molecule"
+       ],
+       "a": 1,
+       "why": "A bacterium is one single cell.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "The very long molecule that carries a living being's instructions is called ____.",
+       "a": [
+        "DNA",
+        "dna"
+       ],
+       "why": "It is written with the four letters A, C, G and T.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "A bacterium is made of one single cell.",
+       "a": true,
+       "why": "True. That one cell feeds, grows and divides in two.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Why do neighbouring printed pieces of DNA have the same letters at their ends?",
+       "opts": [
+        "To make them heavier",
+        "To make the genome shorter",
+        "To keep them from mixing",
+        "So the right pieces can be lined up in order"
+       ],
+       "a": 3,
+       "why": "This shared part is called an overlap.",
+       "outcome": 1
+      },
+      {
+       "t": "count",
+       "p": "Each short printed piece was about 1,080 letters long. How many letters are in 10 of them?",
+       "a": "10800",
+       "why": "1,080 times 10 is 10,800.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "The cell that received the printed DNA in 2010 was not empty. What did she already have?",
+       "lines": 2,
+       "a": "She was a living cell, with her membrane, her proteins and the machinery that reads DNA.",
+       "why": "The printed instructions were read by machinery the cell already had.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "Nobody has yet made a living cell starting from chemicals alone.",
+       "a": true,
+       "why": "True. Every made cell so far began inside a living cell.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "What is a minimal cell?",
+       "opts": [
+        "A living cell with the fewest genes its builders could leave",
+        "A cell with no DNA",
+        "A cell too small to see",
+        "A cell that cannot divide"
+       ],
+       "a": 0,
+       "why": "The 2016 cell has 473 genes.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each word to its meaning.",
+       "pairs": [
+        [
+         "Gene",
+         "a stretch of DNA with the instructions for one job"
+        ],
+        [
+         "Genome",
+         "all the DNA of a living being"
+        ],
+        [
+         "Chromosome",
+         "one long piece of DNA with many genes"
+        ],
+        [
+         "Cassette",
+         "one short printed piece of DNA"
+        ]
+       ],
+       "a": "pairs as given",
+       "why": "These words are used throughout the lesson.",
+       "outcome": 1
+      },
+      {
+       "t": "order",
+       "p": "Put the 2010 work in order.",
+       "a": [
+        "Short pieces are printed by a company",
+        "Yeast joins the pieces in three rounds",
+        "One loop of about 1,080,000 letters is made",
+        "The loop is started inside a living cell"
+       ],
+       "why": "The pieces came first, then the joined loop, then the living cell.",
+       "outcome": 2
+      },
+      {
+       "t": "sort",
+       "p": "Sort each piece of work into the job it belongs to.",
+       "cats": [
+        "Moving a gene",
+        "Rewriting a genome",
+        "Making a genome from chemicals"
+       ],
+       "items": [
+        [
+         "yeast given plant genes for a malaria medicine",
+         "Moving a gene"
+        ],
+        [
+         "redesigning all sixteen yeast chromosomes",
+         "Rewriting a genome"
+        ],
+        [
+         "the bacterial loop printed in 2010",
+         "Making a genome from chemicals"
+        ],
+        [
+         "bacteria given the human insulin gene",
+         "Moving a gene"
+        ]
+       ],
+       "a": "as given",
+       "why": "Three very different jobs go by one name.",
+       "outcome": 0
+      },
+      {
+       "t": "write",
+       "p": "Name two things that yeast or bacteria are used to make.",
+       "lines": 2,
+       "a": "Insulin, a starting substance for a malaria medicine, fuel such as ethanol, or flavours.",
+       "why": "Living factories make more than medicine.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these should nobody do at home?",
+       "opts": [
+        "Think about the cards",
+        "Bake bread with ordinary food yeast",
+        "Grow or change microbes",
+        "Draw a cell on paper"
+       ],
+       "a": 2,
+       "why": "Yeast in idli batter or bread is ordinary food yeast. Changing microbes is laboratory work.",
+       "outcome": 5
+      },
+      {
+       "t": "draw",
+       "p": "Draw a cell with its skin, a loop of DNA and a few tiny protein machines inside.",
+       "a": "A round cell with a skin, a loop inside and small machine shapes.",
+       "why": "Nothing in this lesson happens without a cell.",
+       "outcome": 0
+      },
+      {
+       "t": "perspective",
+       "p": "Did the 2010 team make new life?",
+       "views": [
+        {
+         "who": "Some people",
+         "says": "Yes. A genome made in a machine started a new kind of cell."
+        },
+        {
+         "who": "Others",
+         "says": "No. They changed the instruction book in a kitchen that was already running and cooking."
+        }
+       ],
+       "ask": "What question would you ask to decide?",
+       "a": "Answers vary. A strong answer asks what exactly was made and what it started from.",
+       "why": "The word life is used in more than one way.",
+       "outcome": 2
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Building life from parts (stretch)",
+     "tier": "stretch",
+     "mins": 25,
+     "items": [
+      {
+       "t": "mcq",
+       "p": "What happened when the first printed loop of 2010 was put in?",
+       "opts": [
+        "It grew at once",
+        "It made a new kind of animal",
+        "It glowed in the dark",
+        "Nothing grew, because one letter was missing"
+       ],
+       "a": 3,
+       "why": "The dishes stayed empty until the single letter was put back.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "How did the team find which large piece held the fault?",
+       "opts": [
+        "They mixed printed and natural pieces to find the failing one",
+        "They read all the letters again",
+        "They guessed",
+        "They asked the company"
+       ],
+       "a": 0,
+       "why": "Ten of the eleven large printed pieces worked with natural partners.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "The minimal cell of 2016 lives with ____ genes.",
+       "a": [
+        "473"
+       ],
+       "why": "The 2010 bacterium had 901.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "A gene a cell can live without for a short time, but needs for healthy growth, is called a ____ gene.",
+       "a": [
+        "quasi-essential",
+        "quasi essential"
+       ],
+       "why": "The first paper designs left such genes out.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "In India, human insulin made by yeast has been sold since 2004.",
+       "a": true,
+       "why": "True. Biocon of Bengaluru launched the brand Insugen in 2004.",
+       "outcome": 4
+      },
+      {
+       "t": "match",
+       "p": "Match each person or place to the work.",
+       "pairs": [
+        [
+         "Kiran Mazumdar-Shaw",
+         "founded Biocon, which makes insulin with yeast"
+        ],
+        [
+         "Jay Keasling",
+         "put plant genes into yeast for a malaria medicine"
+        ],
+        [
+         "Victoria Hale",
+         "led OneWorld Health in taking that medicine to market"
+        ],
+        [
+         "Tu Youyou",
+         "found how to get artemisinin from the plant"
+        ]
+       ],
+       "a": "pairs as given",
+       "why": "Each had a part in the medicine's story.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "Why did the Sanofi factory make none of the medicine in 2015?",
+       "lines": 2,
+       "a": "Plant-grown medicine had become cheaper than the factory's running cost.",
+       "why": "A living factory has to beat the farm on price.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "Why was thinking on paper not enough to design the small cell?",
+       "lines": 2,
+       "a": "The paper designs left out genes needed for healthy growth. The cells themselves showed which genes were missing.",
+       "why": "It took three more rounds of designing, building and testing.",
+       "outcome": 3
+      },
+      {
+       "t": "count",
+       "p": "A crop takes about 150 days and a tank takes 5 days. How many times longer does the crop take?",
+       "a": "30",
+       "why": "150 divided by 5 is 30.",
+       "outcome": 4
+      },
+      {
+       "t": "sort",
+       "p": "Sort each into the committee that deals with it.",
+       "cats": [
+        "Institute biosafety committee and the Department of Biotechnology",
+        "Genetic Engineering Appraisal Committee"
+       ],
+       "items": [
+        [
+         "research in an approved laboratory",
+         "Institute biosafety committee and the Department of Biotechnology"
+        ],
+        [
+         "putting a built bacterium into a lake",
+         "Genetic Engineering Appraisal Committee"
+        ],
+        [
+         "growing built yeast in a sealed tank at an institute",
+         "Institute biosafety committee and the Department of Biotechnology"
+        ],
+        [
+         "releasing a built microbe into a field",
+         "Genetic Engineering Appraisal Committee"
+        ]
+       ],
+       "a": "as given",
+       "why": "A release into the environment needs the GEAC.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put these in the order they happened.",
+       "a": [
+        "Humulin approved",
+        "The bacterial genome is printed",
+        "The cell with 473 genes is reported",
+        "Scientists warn against mirror bacteria"
+       ],
+       "why": "1982, 2010, 2016 and 2024.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a bacterium with a designer diet: a dish with a laboratory chemical, and a bacterium that dies without the chemical.",
+       "a": "A bacterium beside a dish marked with a chemical, and a second bacterium crossed out away from the dish.",
+       "why": "Some of the bacterium's essential proteins work only with that chemical.",
+       "outcome": 5
+      },
+      {
+       "t": "perspective",
+       "p": "Should made microbes be patented?",
+       "views": [
+        {
+         "who": "Supporters",
+         "says": "Yes. Patents pay for costly work."
+        },
+        {
+         "who": "Others",
+         "says": "No. Living beings and their genes should not be owned, and patents keep prices high."
+        }
+       ],
+       "ask": "Which do you agree with more, and why?",
+       "a": "Answers vary. A strong answer weighs who pays and who gains.",
+       "why": "The Berkeley team gave their rights away free.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "The 2010 team wrote a famous quotation into the genome as a watermark. What happened to it?",
+       "opts": [
+        "It was spelled perfectly",
+        "It was never added",
+        "It was written wrongly, and the mistake went into the cells",
+        "It killed the cells"
+       ],
+       "a": 2,
+       "why": "Readers pointed this out, and the team said they would correct the letters.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Who warned in the journal Science in 2024 that mirror bacteria should not be made?",
+       "opts": [
+        "Three farmers",
+        "38 scientists from nine countries",
+        "The makers of insulin",
+        "Nobody has warned"
+       ],
+       "a": 1,
+       "why": "They said not to make them unless strong evidence shows they would be safe.",
+       "outcome": 5
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Building life from parts (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "items": [
+      {
+       "t": "write",
+       "p": "Why do builders use several safety catches, not just one?",
+       "lines": 2,
+       "a": "Any one catch can fail, so with several, one failure still leaves the others holding.",
+       "why": "Real builders also use sealed rooms and trained staff.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these is a designer diet?",
+       "opts": [
+        "Bacteria kept very cold",
+        "Bacteria that cannot divide",
+        "Bacteria that need a laboratory chemical in their food",
+        "Bacteria that eat only plastic"
+       ],
+       "a": 2,
+       "why": "Without the chemical, the bacteria die.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "In 2015, changed bacteria were watched for one to three weeks, and none lived without the laboratory chemical.",
+       "a": true,
+       "why": "True. Ordinary laboratory rules are still used as well.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "Some people call the 2010 work 'a transplant of instructions'. Explain why.",
+       "lines": 2,
+       "a": "The printed genome was started inside a living cell that already had her membrane, proteins and machinery, so only the instruction book was changed.",
+       "why": "Others called it making new life.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Builders often use the word life loosely. What do they usually mean?",
+       "opts": [
+        "A cell that grows and divides",
+        "A being made from nothing",
+        "A thing that cannot die",
+        "A machine that runs by itself"
+       ],
+       "a": 0,
+       "why": "A reader may hear something much larger, as if a being were made from nothing.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "A fuel made from living beings, or from what they make, is called a ____.",
+       "a": [
+        "biofuel"
+       ],
+       "why": "Yeast turn sugarcane juice into ethanol, which India mixes into petrol.",
+       "outcome": 4
+      },
+      {
+       "t": "sort",
+       "p": "Sort each as a living being or not on its own.",
+       "cats": [
+        "Living being",
+        "Not a living being on its own"
+       ],
+       "items": [
+        [
+         "the yeast in idli batter",
+         "Living being"
+        ],
+        [
+         "a stone",
+         "Not a living being on its own"
+        ],
+        [
+         "a seed in a packet",
+         "Living being"
+        ],
+        [
+         "a printed DNA loop in a dish, before it enters a cell",
+         "Not a living being on its own"
+        ]
+       ],
+       "a": "as given",
+       "why": "A made genome needs a living cell to start it.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put the hunt for the 2010 fault in order.",
+       "a": [
+        "The dishes stay empty",
+        "Mixed loops are built, part printed and part natural",
+        "Ten of eleven printed pieces work with natural partners",
+        "One missing letter is found and put back",
+        "Cells grow"
+       ],
+       "why": "One letter in about 1,080,000 cost about three months.",
+       "outcome": 1
+      },
+      {
+       "t": "count",
+       "p": "The 2010 bacterium had 901 genes and the minimal cell has 473. How many fewer genes does the minimal cell have?",
+       "a": "428",
+       "why": "901 minus 473 is 428.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw two printed pieces of DNA with matching ends, and show how they line up.",
+       "a": "Two pieces with the same letters at the meeting ends, joined to make a longer piece.",
+       "why": "Matching overlaps let yeast join the pieces in the right order.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Who should own a living thing that somebody built? Give one view and one reason.",
+       "lines": 2,
+       "a": "Answers vary. A strong answer weighs paying for costly work against owning living beings and their genes.",
+       "why": "People disagree, and some teams give their rights away free.",
+       "outcome": 5
+      },
+      {
+       "t": "match",
+       "p": "Match each Indian place to its work.",
+       "pairs": [
+        [
+         "ICGEB in New Delhi",
+         "a publicly funded biofoundry"
+        ],
+        [
+         "CSIR-CFTRI in Mysuru",
+         "useful substances from engineered yeast"
+        ],
+        [
+         "IISER Pune",
+         "designing RNA to switch cell jobs"
+        ],
+        [
+         "Biocon in Bengaluru",
+         "human insulin made with yeast"
+        ]
+       ],
+       "a": "pairs as given",
+       "why": "Indian laboratories and companies take part in this work.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Which statement about the 2010 experiment is accurate?",
+       "opts": [
+        "A cell was made from chemicals alone",
+        "A new animal was made",
+        "The genome was copied from a virus",
+        "A printed genome was started in a living bacterial cell"
+       ],
+       "a": 3,
+       "why": "Nobody has yet started from chemicals alone.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "Why should nobody put any microbe into water, soil or air?",
+       "lines": 2,
+       "a": "Microbes are living beings who can spread, and a mistake cannot be called back. Releases need approval.",
+       "why": "Even trained teams must get permission before releasing anything.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A yeast factory can work well and still be shut down. Why?",
+       "opts": [
+        "Yeast cannot make medicine",
+        "Another way of making the medicine can become cheaper",
+        "The factory has no gene",
+        "Yeast live only one day"
+       ],
+       "a": 1,
+       "why": "The tanks stood idle in 2015.",
+       "outcome": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments",
+   "value": [
+    {
+     "id": "e1",
+     "title": "Leave It Out: how few parts does a dough recipe need?",
+     "mins": 60,
+     "days": 1,
+     "context": "In this experiment you make small doughs for chapatis, each time leaving out one part of the recipe. You judge each dough against the full recipe. This copies how builders found the smallest set of genes a cell can live with. Some parts turn out not to matter much. Others cannot go. There is no cooking in this test.",
+     "question": "Which parts of a chapati dough recipe can be left out, and which parts cannot?",
+     "predict": "Which part do you think matters least, and which matters most? Write your guess and the reason behind it.",
+     "fair_test": "Use the same amount of flour for every dough, about half a cup each, and the same rolling pin and board. Change one part of the recipe at a time, and never two at once in the first six doughs.",
+     "results_table": [
+      "What was left out",
+      "Did it hold together?",
+      "Could you roll it flat?",
+      "Did it keep its shape?",
+      "Score out of 5"
+     ],
+     "materials": [
+      {
+       "item": "wheat flour, half a kilo",
+       "qty": 1
+      },
+      {
+       "item": "water",
+       "qty": 1
+      },
+      {
+       "item": "salt",
+       "qty": 1
+      },
+      {
+       "item": "cooking oil",
+       "qty": 1
+      },
+      {
+       "item": "a rolling pin and board",
+       "qty": 1
+      },
+      {
+       "item": "small bowls, one for each dough",
+       "qty": 7
+      },
+      {
+       "item": "a clock or phone timer",
+       "qty": 1
+      }
+     ],
+     "safety": "No cooking and no heat in this test. Do not eat the doughs, because raw flour can carry germs that upset the stomach. Wash your hands after touching the flour or dough, and put all the dough in the bin when you finish.",
+     "record": "Fill in one row for each test. Keep a photograph or a drawing of each rolled dough beside the full recipe one.",
+     "setup": [
+      {
+       "caption": "1. Make one full dough first, with flour, water, salt, oil, kneading and ten minutes of resting. Roll it flat. This is the one you compare against.",
+       "art": "A round rolled dough on a steel plate beside a rolling pin and a bowl of dough."
+      },
+      {
+       "caption": "2. Set out six small bowls, one for each test, each with the same amount of flour.",
+       "art": "Six small steel bowls in a row, each holding a little wheat flour."
+      }
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 10,
+       "context": "This is the first step of Leave It Out. You make the full recipe and write your guess.",
+       "do": "Make one dough with everything and roll it flat. Write down the six parts of the recipe and your guess about which can go.",
+       "say": "The full one is your yardstick. Everything else is compared with this.",
+       "kid": "Make the full chapati and write your guess."
+      },
+      {
+       "id": "s2",
+       "mins": 25,
+       "context": "Now you make one chapati for each missing part.",
+       "do": "Make six doughs. Leave out one part each time: salt, then oil, then kneading, then the resting time, then most of the water, then all the water.",
+       "say": "Change one thing at a time, or you will not know which change did what.",
+       "kid": "Make six doughs, each missing one part.",
+       "adult": true
+      },
+      {
+       "id": "s3",
+       "mins": 15,
+       "context": "Now you roll and judge them.",
+       "do": "Roll each dough as flat as you can and press it with a finger. Score each out of five against the full recipe. Do not cook or eat any.",
+       "say": "Salt usually matters least for holding together, and water changes everything. A part like the resting time is like a quasi-essential gene: the dough survives without it but works worse.",
+       "kid": "Roll and score each dough.",
+       "check": {
+        "t": "mcq",
+        "q": "Which part of the recipe is most like a gene a cell cannot lose?",
+        "options": [
+         "The salt",
+         "The resting time",
+         "The water"
+        ],
+        "a": 2,
+        "why": "Without water there is no dough at all, just as without some genes there is no living cell."
+       },
+       "adult": true
+      },
+      {
+       "id": "s4",
+       "mins": 10,
+       "context": "Now you work out your smallest recipe.",
+       "do": "Write the shortest recipe that still gives a dough you would call a chapati dough. Then try leaving out two parts at once.",
+       "say": "Two small changes together can fail where each one alone was fine.",
+       "kid": "Write your smallest recipe and test two changes together.",
+       "ask": [
+        {
+         "q": "Did any two changes fail together although each was fine alone?",
+         "good": [
+          "Possibly. For example, leaving out the oil and the resting time together may make rolling harder than either alone. Your own doughs decide."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "title": "Ten Strips, One Page: do overlaps let you build something long?",
+     "mins": 45,
+     "days": 1,
+     "context": "In this experiment you cut a page of text into strips and rebuild it, once with overlapping ends and once without. You also hunt for a letter a partner removes on purpose. This copies how a genome is built in pieces and how one missing letter is found.",
+     "question": "Do matching overlaps make a long text easier to rebuild from pieces, and easier to check?",
+     "predict": "Which pile do you think you will rebuild faster, the one with overlaps or the one without? Write your reason.",
+     "fair_test": "Use two different pages of the same length, cut into the same number of strips, and shuffle both piles the same way. Different pages matter, because after rebuilding one page you already know its words. A partner times each try. If you repeat on another day, swap which page gets overlaps.",
+     "results_table": [
+      "Pile",
+      "Time to rebuild (minutes)",
+      "Strips in the wrong place",
+      "Was the missing letter found?"
+     ],
+     "materials": [
+      {
+       "item": "two different printed pages of ten short lines each, about the same length",
+       "qty": 2
+      },
+      {
+       "item": "one spare copy of the first page, kept by the partner",
+       "qty": 1
+      },
+      {
+       "item": "scissors",
+       "qty": 1
+      },
+      {
+       "item": "a pen",
+       "qty": 1
+      },
+      {
+       "item": "a phone stopwatch",
+       "qty": 1
+      },
+      {
+       "item": "a large table or floor space",
+       "qty": 1
+      }
+     ],
+     "record": "Write the two times and the number of mistakes. Keep the strip where the missing letter was hiding.",
+     "setup": [
+      {
+       "caption": "1. On the first page, cut between the lines so each strip holds one whole line and the first three words of the next line.",
+       "art": "Ten paper strips laid out, each one ending in a few words repeated at the start of the next strip."
+      },
+      {
+       "caption": "2. On the second page, cut so that no strip shares any words with the next one. Shuffle both piles.",
+       "art": "Two shuffled piles of paper strips side by side on a table."
+      }
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 10,
+       "context": "This is the first step of Ten Strips. You make the two piles.",
+       "do": "Cut the first page with overlapping ends and the second page with none. Shuffle each pile and keep them apart.",
+       "say": "The overlap is the only clue to the order in the first pile.",
+       "kid": "Cut and shuffle both piles."
+      },
+      {
+       "id": "s2",
+       "mins": 12,
+       "context": "Now you rebuild the pile with overlaps.",
+       "do": "A partner times you. Lay the strips in order by matching the repeated words. Count any strip you place wrongly.",
+       "say": "Matching ends tell you what follows what, with no numbering at all.",
+       "kid": "Rebuild the overlapping pile and record the time.",
+       "check": {
+        "t": "mcq",
+        "q": "What tells you which strip comes next in the first pile?",
+        "options": [
+         "The length of the strip",
+         "The repeated words at the ends",
+         "The colour of the paper"
+        ],
+        "a": 1,
+        "why": "The repeated words are the overlap, just like the 80 shared letters in a DNA piece."
+       }
+      },
+      {
+       "id": "s3",
+       "mins": 10,
+       "context": "Now you rebuild the pile with no overlaps.",
+       "do": "A partner times you again on the second page. Count the strips you place wrongly.",
+       "say": "With no overlap you must guess from the meaning, which is slower and less sure.",
+       "kid": "Rebuild the second pile and record the time."
+      },
+      {
+       "id": "s4",
+       "mins": 13,
+       "context": "Now you hunt for a missing letter.",
+       "do": "A partner secretly changes one letter on one strip of the overlapping pile. Using the partner's spare copy, swap about half the strips for untouched ones. If the page now reads right, the wrong strip was among those swapped. Halve the group and repeat until one strip is left.",
+       "say": "The 2010 team narrowed down their fault by swapping printed pieces for natural ones, not by rereading everything.",
+       "kid": "Find the changed letter and say how you narrowed it down.",
+       "ask": [
+        {
+         "q": "Was swapping half the strips at a time faster than reading every strip?",
+         "good": [
+          "Usually yes, because each swap rules out about half the strips at once."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "If you built something that worked and you did not know why, would you trust it?",
+    "What problem near you could a living factory help with, and what would worry you about it?",
+    "Who should own a living thing that someone built?",
+    "Why do you think nobody should grow or change microbes at home, even if it looks easy?",
+    "Why do you think nobody should grow or change microbes at home, even if it looks easy?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths",
+   "value": [
+    {
+     "problem": "Suppose 1,078 printed pieces are joined ten at a time. How many joining jobs are needed in the first round, and how many pieces are in the last job?",
+     "answer": "108 jobs, with 8 pieces in the last one",
+     "explain": "1,078 divided by 10 is 107 with 8 left over. Those 8 still need one job, so 107 plus 1 is 108. This is close to the real count, roughly a hundred and ten.",
+     "math_unit": "math.division.remainders-and-cycles.L5",
+     "how": "e2",
+     "context": "In Ten Strips you joined pieces in rounds, as the yeast did.",
+     "why_maths": "A leftover group still needs its own job, so a remainder changes the real answer."
+    },
+    {
+     "problem": "The parent bacterium had 901 genes. The minimal cell has 473. What percentage of the genes were kept?",
+     "answer": "About 52.5 percent",
+     "explain": "473 out of 901 works out as 0.525. That is 52.5 percent, or just over half.",
+     "math_unit": "math.fractions.percentages.L5",
+     "how": "e1",
+     "context": "In Leave It Out you cut a recipe down and counted what stayed.",
+     "why_maths": "A percentage shows how much was cut, which a bare count does not."
+    },
+    {
+     "problem": "The factory could make nearly 60 tonnes of the medicine a year, which was about one third of what the world needed. How much did the world need in all?",
+     "answer": "180 tonnes a year",
+     "explain": "If 60 tonnes is one third, the whole is 3 times 60, which is 180.",
+     "math_unit": "math.fractions.ratio-and-proportion.L5",
+     "how": "a2",
+     "context": "In Field or Tank you compared a crop with a factory.",
+     "why_maths": "Knowing the share one factory covers tells you how much is still needed elsewhere."
+    },
+    {
+     "problem": "One letter was missing out of 1,080,000. Write that as a decimal fraction of the whole genome.",
+     "answer": "About 0.0000009",
+     "explain": "1 divided by 1,080,000 is roughly nine ten-millionths, which is 0.0000009.",
+     "math_unit": "math.number-sense.small-numbers.L5",
+     "how": "g1",
+     "context": "In the sorting game you met the hunt for the missing letter.",
+     "why_maths": "Very small fractions show how a tiny fault can stop a whole system."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 20
+  }
+ ]
+}

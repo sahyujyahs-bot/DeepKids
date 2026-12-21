@@ -165,7 +165,7 @@
    "term": "Litre",
    "meaning": "A unit for measuring how much liquid something holds. A big water bottle often holds 1 litre.",
    "example": "A bucket often holds about 15 litres.",
-   "art": "A 1-litre bottle next to a bucket, with '1 litre' and '15 litres' labels."
+   "art": "A 1-litre bottle standing next to a bucket on a floor, with labels: 1 LITRE on the bottle and 15 LITRES on the bucket. A small arrow points from bottle to bucket to show the size difference."
   }
  ],
  "explanations": [
@@ -181,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "A map of India's water sources: a Himalayan river, a reservoir behind a dam, a village well, a borewell, a tanker truck and a desalination plant by the sea, each with a pipe to a house.",
-   "context": "Where does the water in your tap really start? This card names all the places our water comes from."
+   "context": "Where does the water in your tap really start? This card names all the places our water comes from.",
+   "tier": "req"
   },
   {
    "concept": "What rain does when it lands",
@@ -195,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: rain soaking into a field, rain running off a road into a drain, and a puddle evaporating under the sun with wavy lines rising.",
-   "context": "When rain falls on your street, where does it go? This card explains the three things rain can do, and why the ground matters."
+   "context": "When rain falls on your street, where does it go? This card explains the three things rain can do, and why the ground matters.",
+   "tier": "req"
   },
   {
    "concept": "Groundwater: water hiding in the gaps",
@@ -209,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of the ground under a village: soil, then sand, then gravel and rock, with blue water filling the gaps in the lower layers, and a well and a borewell reaching down into it.",
-   "context": "Water hides under your feet. This card explains where it hides, and how wells and borewells reach it."
+   "context": "Water hides under your feet. This card explains where it hides, and how wells and borewells reach it.",
+   "tier": "req"
   },
   {
    "concept": "How water reaches your tap",
@@ -223,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "A long picture-strip: river, intake pipe, treatment plant with settling tanks and sand filters, a pump, pipes under a road, an overhead tank on a building, and a tap.",
-   "context": "Water comes out of the tap, but how did it get there? This card follows the water from a river to your kitchen."
+   "context": "Water comes out of the tap, but how did it get there? This card follows the water from a river to your kitchen.",
+   "tier": "req"
   },
   {
    "concept": "Storing water, then and now",
@@ -237,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "Two halves: on the left a stepwell, a tanka and a village pond, and on the right an overhead tank, a steel drum and a big dam.",
-   "context": "Rain comes for a few months, but we need water all year. This card is about how people have stored it, from 4,500 years ago to today."
+   "context": "Rain comes for a few months, but we need water all year. This card is about how people have stored it, from 4,500 years ago to today.",
+   "tier": "rec"
   },
   {
    "concept": "Why a matka keeps water cool",
@@ -252,7 +257,11 @@
    "perspectives": [],
    "art": "A matka cut in half: water inside, tiny channels through the clay, little drops on the outside turning into wavy vapour lines, with red heat arrows leaving the pot.",
    "context": "Matka water feels cool on a hot day, without any electricity. This card explains how a clay pot does it.",
-   "how": "e3"
+   "how": "e3",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Clear is not the same as clean",
@@ -266,7 +275,8 @@
    ],
    "perspectives": [],
    "art": "A glass of clear water with three zoom bubbles: mud bits (crossed out because the water is clear), tiny germs, and dissolved salt particles shown as dots between water molecules.",
-   "context": "Water that looks clear must be clean. Is that true? This card explains three kinds of things water can carry, and why two of them are invisible."
+   "context": "Water that looks clear must be clean. Is that true? This card explains three kinds of things water can carry, and why two of them are invisible.",
+   "tier": "req"
   },
   {
    "concept": "Making water safe to drink",
@@ -280,7 +290,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: a jug of muddy water settling, a cloth filter over a glass, a pot boiling with big bubbles, and a clear bottle lying in the sun on a tin roof.",
-   "context": "There are many ways to clean water. This card explains which way removes which kind of dirt, and what boiling cannot remove."
+   "context": "There are many ways to clean water. This card explains which way removes which kind of dirt, and what boiling cannot remove.",
+   "tier": "req"
   },
   {
    "concept": "How much water a home uses",
@@ -334,7 +345,8 @@
       "emoji": "🥛"
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Too little water",
@@ -377,7 +389,8 @@
       "emoji": "🏜️"
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Too much water, all at once",
@@ -391,7 +404,8 @@
    ],
    "perspectives": [],
    "art": "A Bengaluru street in heavy rain, with water up to the wheels of a bus, a boat carrying people, and a blocked drain with plastic bags in it.",
-   "context": "Water can be too little and also too much. This card is about floods, and why the same city can have both problems."
+   "context": "Water can be too little and also too much. This card is about floods, and why the same city can have both problems.",
+   "tier": "rec"
   },
   {
    "concept": "Saving water at home",
@@ -405,7 +419,8 @@
    ],
    "perspectives": [],
    "art": "A house with a roof pipe leading into a tank, a child pouring rinse water on a potted tulsi on the balcony, and a tap being turned off while a child brushes her teeth.",
-   "context": "After shortage and floods, what can one home do? This card gives three habits, and two ways to use water twice."
+   "context": "After shortage and floods, what can one home do? This card gives three habits, and two ways to use water twice.",
+   "tier": "rec"
   },
   {
    "concept": "Weighing hidden water from space",
@@ -418,7 +433,8 @@
    ],
    "perspectives": [],
    "art": "Two small satellites, one behind the other, orbiting above India, with a faint blue glow under Punjab and Rajasthan fading year by year.",
-   "context": "Nobody can see groundwater from above. This card is about two satellites that measured it by weighing it with gravity."
+   "context": "Nobody can see groundwater from above. This card is about two satellites that measured it by weighing it with gravity.",
+   "tier": "opt"
   },
   {
    "concept": "Why is there arsenic in some well water?",
@@ -443,7 +459,8 @@
     }
    ],
    "art": "A cut-away of river mud under a Bengal village, with tiny arsenic dots stuck to grains, some coming loose into the water around a tubewell pipe.",
-   "context": "Some clear, clean-looking well water carries an invisible poison called arsenic. This card is about where it comes from, which scientists still argue about."
+   "context": "Some clear, clean-looking well water carries an invisible poison called arsenic. This card is about where it comes from, which scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "What a water molecule is, and why water dissolves so much",
@@ -456,7 +473,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a glass of salty water, a drop, water molecules shaped like heads with two ears, and those molecules crowding round tiny salt bits and pulling them apart.",
-   "context": "Why can salt vanish into water, but oil can't? This card zooms in to the tiny molecules that water is made of."
+   "context": "Why can salt vanish into water, but oil can't? This card zooms in to the tiny molecules that water is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Your water is very, very old",
@@ -477,7 +495,8 @@
     }
    ],
    "art": "A glass of water with a swirl behind it going back through a dinosaur, a cloud, a star and a dark cloud of space dust.",
-   "context": "Is the water you drink new? This card follows it back, far beyond the tap, to the stars and the beginning of the universe."
+   "context": "Is the water you drink new? This card follows it back, far beyond the tap, to the stars and the beginning of the universe.",
+   "tier": "rec"
   },
   {
    "concept": "Where did Earth's water come from?",
@@ -502,7 +521,8 @@
     }
    ],
    "art": "A young, rocky Earth being hit by icy comets and asteroids, with a question mark over it.",
-   "context": "Earth is the blue planet. But where did all that water come from? This card shows that scientists are still arguing."
+   "context": "Earth is the blue planet. But where did all that water come from? This card shows that scientists are still arguing.",
+   "tier": "opt"
   },
   {
    "concept": "Water beyond Earth",
@@ -514,8 +534,9 @@
     "Enceladus sprays water into space from cracks near its south pole."
    ],
    "perspectives": [],
-   "art": "The Moon with icy craters at its pole, Mars with white ice caps, and Enceladus spraying a fountain of water into space.",
-   "context": "Is there water anywhere other than Earth? This card is about water on the Moon, Mars and icy moons far away."
+   "art": "The Moon with icy craters at its pole, Mars with white ice caps, and Enceladus spraying a fountain of water into space, drawn side by side against dark space. Short labels: MOON, MARS, ENCELADUS.",
+   "context": "Is there water anywhere other than Earth? This card is about water on the Moon, Mars and icy moons far away.",
+   "tier": "rec"
   },
   {
    "concept": "Water inside living bodies",
@@ -529,7 +550,8 @@
    ],
    "perspectives": [],
    "art": "A child's outline filled mostly with blue water, with two bean-shaped kidneys glowing like tiny cleaning plants.",
-   "context": "Water is not only around us. It is inside us too. This card is about how much of you is water, and how your body cleans it."
+   "context": "Water is not only around us. It is inside us too. This card is about how much of you is water, and how your body cleans it.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -709,8 +731,8 @@
   "art": [
    "A busy London street in 1854 with an iron pump, people queuing with jugs, sunlight glinting on clear water.",
    "Tilly and Mrs Pike on a horse cart going up a green hill to a house with roses, a stone bottle in the straw.",
-   "Tilly staring at the empty stone bottle in the cart, the hill behind her.",
-   "Dr Snow with his notebook at a door, Tilly running up to him.",
+   "An old London street scene: a cast-iron street pump with a long handle beside a stone bottle and cork on a horse cart, a green hill behind, with roses by a distant house door. A single wooden bucket sits on the ground.",
+   "PERSON: A thin man with a notebook knocking at a house door in a 19th-century London street, a small girl running up to him. Simple scene with a pump visible at the end of the lane.",
    "The pump with no handle, Tilly walking beside a small boy, carrying his jug.",
    "An old street map with small black bars clustered around a pump."
   ]
@@ -1912,7 +1934,8 @@
      "art": "A puddle sitting on a tile next to a tub of sand where the water has vanished.",
      "caption": "3. Stop the timer when the puddle is gone. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rain on Four Grounds: soak in or run off?\": mug, jug or bucket of water, three plastic tubs or boxes of the same size, soil from a plant pot, tile or a steel plate, clock or phone with a seconds timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2087,7 +2110,8 @@
      "caption": "3. Pump water up the straw. Mark how far the level falls."
     }
    ],
-   "problem": "This jar is a model of the ground under a village. The gravel is rock with gaps, the sand and soil are the ground above it, and the straw is a well. You pour in 'rain', pump water out, and watch the water level."
+   "problem": "This jar is a model of the ground under a village. The gravel is rock with gaps, the sand and soil are the ground above it, and the straw is a well. You pour in 'rain', pump water out, and watch the water level.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Well in a Jar\": tall clear plastic jar or a big cut-off plastic bottle, small pebbles or gravel, drinking straw, jug of water and a cup, marker pen and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2260,7 +2284,8 @@
      "art": "A child's hand touching the damp outside of the matka, with tiny drops on the clay.",
      "caption": "3. Feel the outsides. Which is damp? Which is coolest?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cool Matka Test\": small unglazed clay pot or matka, two steel bottles of the same size, cotton cloth, thermometer that can go in water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2411,7 +2436,8 @@
      "art": "The dark plate after drying, one spot with a faint ring, one with a thick white ring, one with a light brown mark.",
      "caption": "3. When dry, compare what each spot left behind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Invisible Ring: is clear water clean?\": three clear glasses, salt and a spoon, little soil, dark plate or a black plastic lid, sunny windowsill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2508,7 +2534,8 @@
      "art": "A child's drawn map with arrows from a river and a borewell to a tank, a tap and a drain.",
      "caption": "3. Draw the whole journey, from the source to the drain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow the Pipe\": sheet of paper and coloured pencils, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2673,7 +2700,8 @@
      "art": "A child reading the water level on the ruler and writing in a notebook with a drawing of clouds.",
      "caption": "3. Each morning, read it, write it down and draw the sky."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rain Gauge and Sky Diary\": clear plastic bottle with straight sides, scissors, ruler, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2820,7 +2848,8 @@
      "art": "A child drawing a bar chart of litres for each water job at a table.",
      "caption": "3. Multiply, add up and draw a bar chart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Family Water Count\": 1-litre bottle, your usual mug, big sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2899,7 +2928,8 @@
      "art": "A child pouring the collected water into a measuring cup marked in millilitres.",
      "caption": "3. Measure it. Work out one hour, then one day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Drip Detective\": tap, cup and a measuring cup or a teaspoon, timer or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2986,7 +3016,8 @@
      "art": "A hand-drawn walk map with small green tree and mound symbols marked on the map.",
      "caption": "3. Mark every sign on your map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Land like Varahamihira\": notebook and a pencil, hat and a water bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -3070,7 +3101,8 @@
      "art": "Women and girls walking with steel and clay pots on their heads along a dry village path, a handpump in the distance.",
      "caption": "3. Think about who carries water, and for how long."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Carry the Morning's Water\": two 1-litre bottles of water, path about 50 steps long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3219,7 +3251,8 @@
      "art": "A bucket standing in the open on a balcony on a rainy day, a child with an umbrella measuring the water with a ruler.",
      "caption": "3. On a rainy day, catch real rain in a bucket for 10 minutes. Measure how deep it is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Rain: a model rooftop tank\": shoebox, piece of stiff card, plastic bottle cut in half along its length, clean bottle, watering can, clean straight-sided bucket or tub. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3308,7 +3341,8 @@
      "art": "A child reading two thermometers, one in each bottle, after three hours.",
      "caption": "3. After 3 hours, measure both. Which is cooler?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool Water Without a Fridge\": two steel or plastic bottles of the same size, thermometer, things from home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3393,7 +3427,8 @@
      "art": "A tray of sand with a cup sunk in the middle and foil smoothed around it, water being poured on top.",
      "caption": "3. Build a model in sand and test it with 'rain'."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water for a Desert Home\": paper and coloured pencils, tray of sand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3484,7 +3519,8 @@
    ],
    "a": 1,
    "why": "The cooling comes from water evaporating on the outside of the pot. A shiny glaze blocks the tiny holes, so no water seeps out, and the pot stays as warm as a steel one.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -4328,7 +4364,7 @@
    "If your glass of water carries traces of where it has been, what could it tell a scientist about your city?",
    "Rivers carried salt from rocks on land into the sea. Does that mean some of the salt in the sea once belonged to mountains?"
   ],
-  "art": "A glass of tap water drying on a dark plate into a faint white ring, with a dotted trail behind it going back through a pipe, a borewell, layers of rock and soil, and up to a rain cloud."
+  "art": "A glass of tap water drying on a dark plate into a faint white ring. Behind it a dotted trail goes back through a pipe, a borewell, layers of rock and soil, and up to a rain cloud. Short labels: TAP, BOREWELL, ROCK, RAIN."
  },
  "how_we_found_out": {
   "story": "In the 1970s, many children in West Bengal and Bangladesh fell ill from germs in pond and river water. So governments and UNICEF, a United Nations group that helps children, paid for millions of tubewells. A tubewell is a narrow pipe pushed deep into the ground, with a handpump on top. Its water came from under the ground, away from the germs, and it was clear and cool. Fewer children got ill from germs. Nobody tested the water for anything else. In 1983, a skin doctor in Kolkata, K. C. Saha, saw patients with dark spots and hard, rough patches on their hands and feet. He traced the cause to arsenic, a poison, in their tubewell water. The arsenic had dissolved from the mud under the ground. Later, Dipankar Chakraborti and his team at Jadavpur University tested tens of thousands of wells. Today, wells in many villages are tested and painted green if safe and red if not.",

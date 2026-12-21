@@ -1,0 +1,18 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trials still needed: Clap-Echo Beat (a wall 40 to 120 metres away, keeping a 0.35-second beat), pretend storm, click-and-tell, staircase chirp.",
+    "Taittiriya Upanishad (Brahmananda Valli), Kena Upanishad first section and Tao Te Ching 41: exact wording needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 11 confirmed (Mersenne 448 and Paris 332 metres each second; Vaisheshika, Nyaya and Mimamsa views of sound; Kumarila in the 600s CE; Mars 240 metres each second; GONG at Udaipur; Eisenstein 2005; Penzias and Wilson 1964; Gol Gumbaz; Indian swiftlet clicks; Ganga river dolphin), 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

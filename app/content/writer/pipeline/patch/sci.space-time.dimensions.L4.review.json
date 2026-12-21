@@ -1,0 +1,173 @@
+{
+ "unit": "sci.space-time.dimensions.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A soap film is among the thinnest things you can see, and even that is many atoms thick."
+  },
+  {
+   "op": "set",
+   "path": "terms.33.example",
+   "value": "A soap film is many atoms thick."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "A stack of square sheets of paper rising on a table is a square being lifted into a block."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "In three dimensions there are exactly five perfectly regular solids, such as the cube. How many are there in four? Alicia Boole Stott, born in Ireland in 1860, worked it out for herself. She never went to university. Charles Howard Hinton, who was married to her sister, shared with her a set of small wooden cubes for thinking about higher dimensions. She found that she could picture four-dimensional shapes, and that there are exactly six regular ones. She then cut cardboard models of what each would look like, slice by slice, as it passed through our space. In 1914 the University of Groningen gave her an honorary doctorate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "A hand wrapped round a cup meets its front, back and inside together. Touch meets near things from many sides at once, with no flat picture to start from."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "The story is also a satire. Flatland's rulers rank everyone by the number of their sides and treat women, drawn as plain lines, as lesser. Abbott was mocking the England of his day. He supported the education of girls."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Space by itself and time by itself are like shadows. Only a kind of union of the two will keep a reality of its own."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "Klein estimated that the curled-up circle would be unimaginably smaller than an atom, close to the smallest size that physics talks about."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Ashoke Sen worked for many years at the Harish-Chandra Research Institute in Allahabad, now called Prayagraj. He is one of the world's leading string theorists and showed how different versions of the theory are connected."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A living body is written along a thread of DNA, spread across folded sheets and lived as a solid. Life does not sit in one number of dimensions. A living being is thread, sheet and solid together."
+  },
+  {
+   "op": "set",
+   "path": "story.text.4",
+   "value": "'Devika,' Ambika akka called. 'In today's play the deer must face right. Tell me how to move the puppet. One rule: the puppet stays flat on the cloth, always.'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners, pointing straight out and away from the middle of the cube. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "The 3.5 centimetre sticks run along the diagonals of the big cube, which is why they are short. If the model sags, knead more atta into the dough, or work with every stick half as long. Or draw it instead. Draw a cube as two overlapping squares with their corners joined. Draw a second cube shifted to one side, join the 8 matching corners and count the lines. The stick lengths are for dough balls of about 1.5 centimetres. Small errors are fine."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.ask.0.good.0",
+   "value": "Answers vary. Dough joints grip, so some cubes need fewer than 6 and others a few more."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "String works only when it is pulled tight, because string cannot push. Card corners add stiffness to a joint. A middle ball with sticks to the corners uses 8 extra sticks and is stiff against some pushes. Those sticks must be about 5 centimetres long, because the middle of a cube is about 0.87 of an edge from each corner, so a grown-up cuts them."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "In three dimensions light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.t",
+   "value": "count"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": 9
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.why",
+   "value": "Light spreads over a sphere, and the sphere's area grows with distance times distance. Three times the distance gives 3 times 3, which is 9."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.why",
+   "value": "True. It has 8 cubes, as a square has 4 edges and a cube has 6 square faces."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "Sort each thing by whether it is a real thing or only an idea."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.cats",
+   "value": [
+    "A real thing",
+    "Only an idea"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.items.0",
+   "value": [
+    "a sheet of paper",
+    "A real thing"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.items.1",
+   "value": [
+    "a perfect point",
+    "Only an idea"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.items.2",
+   "value": [
+    "a perfect line",
+    "Only an idea"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.items.3",
+   "value": [
+    "a steel tumbler",
+    "A real thing"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.items.4",
+   "value": [
+    "a line of rice flour in a kolam",
+    "A real thing"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why did the pencil go to the geometry class?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "To get to the point."
+  },
+  {
+   "op": "set",
+   "path": "warmup.4.q",
+   "value": "Which pictures does your brain use to find depth?"
+  }
+ ]
+}

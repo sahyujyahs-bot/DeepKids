@@ -39,7 +39,7 @@
    "term": "Oxygen",
    "meaning": "A gas in the air. We breathe it in, and many chemical changes need it.",
    "example": "A cut apple browns in air, because the air holds oxygen.",
-   "art": "A slice of apple on a plate with small dots of gas drawn drifting onto its cut surface."
+   "art": "A slice of apple on a plate with small dots of gas drifting down onto its cut surface, the surface turning brown in patches. Labels: 'oxygen', 'brown'."
   },
   {
    "term": "Enzyme browning",
@@ -51,7 +51,7 @@
    "term": "Blanch",
    "meaning": "To dip a food in boiling water for a short time and then take it out.",
    "example": "Cooks blanch cut vegetables before freezing, so that they keep their colour.",
-   "art": "A ladle holding slices of vegetable in a pan of boiling water."
+   "art": "A ladle holding slices of vegetable lowered into a pan of boiling water, with steam above. A bowl of ice water beside it. Labels: 'boiling', 'brief dip'."
   },
   {
    "term": "Boiling point",
@@ -87,7 +87,7 @@
    "term": "Carbon dioxide",
    "meaning": "A gas with no colour and no smell. Yeast give off this gas. Baking soda also makes this gas when it meets a sour food.",
    "example": "The bubbles in dhokla batter are carbon dioxide.",
-   "art": "A bowl of batter with small bubbles rising to the top."
+   "art": "A bowl of batter with small bubbles rising to the top. A few bubbles pop at the surface. Labels: 'carbon dioxide'. A plate of dhokla beside it."
   },
   {
    "term": "Ferment",
@@ -105,7 +105,7 @@
    "term": "Tear gland",
    "meaning": "A small organ above each eye that makes tears.",
    "example": "When onion gas reaches your eye, the tear gland sends tears to wash it away.",
-   "art": "A side view of an eye with a small gland drawn above it and drops flowing down over the eye."
+   "art": "A side view of an eye with a small gland drawn above it, and drops flowing down over the eye. A half-cut onion beside it. Labels: 'tear gland', 'tears'."
   }
  ],
  "explanations": [
@@ -120,7 +120,8 @@
     "A bruise on a banana turns brown, because the cells under the peel were crushed."
    ],
    "perspectives": [],
-   "art": "One large plant cell drawn as a box with two closed bags inside, one bag filled with small dots and the other with small scissor shapes."
+   "art": "One large plant cell drawn as a box with two closed bags inside, one bag filled with small dots and the other with small scissor shapes.",
+   "tier": "req"
   },
   {
    "concept": "Why cut fruit turns brown",
@@ -133,7 +134,8 @@
     "A banana slice in a lunch box is brown by lunch time."
    ],
    "perspectives": [],
-   "art": "Three drawings of one apple slice in a row, white, then cream with brown edges, then brown all over, with a clock above each."
+   "art": "Three drawings of one apple slice in a row, white, then cream with brown edges, then brown all over, with a clock above each.",
+   "tier": "req"
   },
   {
    "concept": "How to stop cut fruit browning, and when people want it",
@@ -146,7 +148,8 @@
     "Tea leaves from one bush in the Nilgiris can become green tea or black tea."
    ],
    "perspectives": [],
-   "art": "A bowl of water with pale cut brinjal pieces in it, next to a plate with brown cut brinjal pieces left in the air."
+   "art": "A bowl of water with pale cut brinjal pieces in it, next to a plate with brown cut brinjal pieces left in the air.",
+   "tier": "rec"
   },
   {
    "concept": "Browning by heat",
@@ -159,7 +162,8 @@
     "Onions fried slowly in oil turn brown and sweet."
    ],
    "perspectives": [],
-   "art": "Four pieces of toast in a row, from white to golden to brown to black."
+   "art": "Four pieces of toast in a row, from white to golden to brown to black.",
+   "tier": "rec"
   },
   {
    "concept": "Why wet food stays pale",
@@ -172,7 +176,8 @@
     "A wet patch on a slice of bread stays pale on the tawa until it has dried."
    ],
    "perspectives": [],
-   "art": "A white idli on a plate beside a golden brown dosa, with a steamer behind the idli and a tawa behind the dosa."
+   "art": "A white idli on a plate beside a golden brown dosa, with a steamer behind the idli and a tawa behind the dosa.",
+   "tier": "rec"
   },
   {
    "concept": "Three ways to make the gas that raises dough",
@@ -185,7 +190,8 @@
     "A puri and a grain of popcorn are puffed by steam."
    ],
    "perspectives": [],
-   "art": "Three foods in a row with a small label under each: a pav with tiny oval yeast cells, a square of dhokla with a spoon of white powder, and a puffed puri with a wisp of steam."
+   "art": "Three foods in a row with a small label under each: a pav with tiny oval yeast cells, a square of dhokla with a spoon of white powder, and a puffed puri with a wisp of steam.",
+   "tier": "req"
   },
   {
    "concept": "Gluten: the net that holds the gas",
@@ -198,7 +204,8 @@
     "Maida dough is stretchier than atta dough, because bits of bran in atta cut into the net."
    ],
    "perspectives": [],
-   "art": "A hand holding a small grey stretchy lump over a bowl of milky white water."
+   "art": "A hand holding a small grey stretchy lump over a bowl of milky white water.",
+   "tier": "req"
   },
   {
    "concept": "What heat does to risen dough",
@@ -211,7 +218,8 @@
     "A cake sinks in the middle if the oven door is opened too soon."
    ],
    "perspectives": [],
-   "art": "A loaf drawn twice, smaller and pale on the left and taller and brown on the right, with the bubbles inside drawn larger in the second loaf."
+   "art": "A loaf drawn twice, smaller and pale on the left and taller and brown on the right, with the bubbles inside drawn larger in the second loaf.",
+   "tier": "opt"
   },
   {
    "concept": "Why onions make us cry",
@@ -224,7 +232,8 @@
     "Crushed mustard seeds mixed with water turn sharp after ten minutes, in a similar way."
    ],
    "perspectives": [],
-   "art": "A chopped onion on a board with thin wavy lines rising from it towards a person's eye, and a tear running down the cheek."
+   "art": "A chopped onion on a board with thin wavy lines rising from it towards a person's eye, and a tear running down the cheek.",
+   "tier": "rec"
   },
   {
    "concept": "Do the sting and the brown protect the plant?",
@@ -245,7 +254,8 @@
      "explanation": "Apple trees whose browning enzyme has been switched off still grow and fruit. The enzyme may do other jobs in the cell that nobody has found yet. One result in tomato does not prove what the enzyme does in every plant."
     }
    ],
-   "art": "An onion bulb in the soil with a green shoot, and a small beetle turning away from a bite mark on the bulb."
+   "art": "An onion bulb in the soil with a green shoot, and a small beetle turning away from a bite mark on the bulb.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -438,7 +448,11 @@
       },
       {
        "f": "A dosa turns golden on a hot tawa.",
-       "b": "Heat browning. The dry surface gets far hotter than boiling water."
+       "b": "Heat browning. The dry surface gets far hotter than boiling water.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A puri blows up into a ball in hot oil.",
@@ -502,7 +516,11 @@
       },
       {
        "f": "A grain of maize bursts into popcorn.",
-       "b": "Gas rise. Water inside the grain turns to steam and bursts the hard shell."
+       "b": "Gas rise. Water inside the grain turns to steam and bursts the hard shell.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A blunt knife makes more onion tears than a sharp one.",
@@ -510,7 +528,11 @@
       },
       {
        "f": "A phulka puffs up over the flame.",
-       "b": "Gas rise. Steam forms between the two layers and pushes them apart."
+       "b": "Gas rise. Steam forms between the two layers and pushes them apart.",
+       "img": {
+        "src": "media/cards/kitchen-science-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -938,7 +960,8 @@
      "think": "Tea makers heat fresh leaves in a hot pan to make green tea. What does the heat stop?",
      "context": "This is the last step of Hot Dip, Cold Dip. You say what the brown scores of the three apple slices show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hot Dip, Cold Dip: can heat stop a cut apple turning brown?\": apple, knife, small pan of boiling water, bowl of cold tap water, steel plate, fork, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1125,7 +1148,8 @@
      "think": "Bakers brush milk on buns before baking. What does the milk do?",
      "context": "This is the last step of the Tawa Toast Test. You say what the brown scores of the four bread squares show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tawa Toast Test: which bread square browns most?\": slice of white bread, small cups or katoris, sugar, milk, teaspoon, tawa, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1297,7 +1321,8 @@
      "think": "Idli batter is made of rice and urad dal, with no wheat. What might hold the gas in idli batter?",
      "context": "This is the last step of Wash the Dough. You say what was left of the wheat dough and the rice dough."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wash the Dough: what is left of wheat dough and rice dough?\": wheat flour, rice flour, water, large bowls or vessels, tea strainer or a sieve, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1393,7 +1418,8 @@
      "parent": "A whole onion holds no tear gas. Each cell stores a chemical in one part and an enzyme in another. A knife breaks the cells and the two mix. Within about half a minute they make a gas, and the gas floats up to the eyes. More cuts break more cells, so chopping makes far more gas than one cut.",
      "context": "This is the last step of the Onion Sting. You say why a chopped onion stung your eyes and a whole onion did not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Onion Sting: whole, halved and chopped\": onion, knife and a chopping board, clock that shows seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1520,7 +1546,8 @@
      "parent": "The dhokla with fruit salt usually rises to nearly twice its height and is full of small holes. The plain one stays low and dense. The baking soda met the sour curd and made carbon dioxide gas. The gas made bubbles, and the steam's heat set the batter around them. Both dhoklas are good to eat with chutney.",
      "context": "This is the last step of Two Katori Dhoklas. You measure the two dhoklas and look at the holes inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Katori Dhoklas: with soda and without\": rava, sour curd, water, salt, fruit salt, small steel katoris, idli cooker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1618,7 +1645,8 @@
      "parent": "The raw paste usually turns sharp enough to tingle the nose. The roasted paste stays mild and nutty. A mustard seed stores a chemical and an enzyme in separate cells. Crushing and wetting bring them together, and the enzyme makes the sharp substance. Roasting destroys the enzyme. That is why mustard popped in hot oil for a tadka tastes nutty and not sharp. Cooks in Bengal grind raw mustard with cold water to make a sharp paste for fish.",
      "context": "This is the last step of Wake the Mustard. You compare the smell of the raw mustard paste and the roasted mustard paste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wake the Mustard: raw seeds and roasted seeds\": mustard seeds, mortar and pestle, small katoris, cold water, small pan with a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1721,7 +1749,8 @@
      "think": "A cut fruit is wounded. Why might a plant turn a wound brown?",
      "context": "This is day 3 of Who Turns Brown. You sort all the foods you tested and look for a pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Turns Brown? A three-day kitchen survey\": small pieces of the fruits and vegetables your family cuts each day, plate, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1828,7 +1857,8 @@
      "parent": "Praise a clear account of what was tested and what the times showed. A method that did not help is still a result worth writing down.",
      "context": "This is the last step of Tear-Free Chopping. You compare the times and improve your best method."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tear-Free Chopping: make the cook's eyes last longer\": 2 or 3 onions of the same kind, sharp knife and a board, fridge or freezer, table fan or an open window, clock that shows seconds, anything else your design needs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

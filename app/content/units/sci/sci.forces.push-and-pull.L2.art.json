@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.forces.push-and-pull.L2/expl.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.1": {
   "src": "media/img/sci.forces.push-and-pull.L2/expl.1.webp",
   "drawn": true
@@ -38,6 +42,10 @@
  "intro": {
   "src": "media/img/sci.forces.push-and-pull.L2/intro.webp",
   "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+ },
+ "roots.0": {
+  "src": "media/img/sci.forces.push-and-pull.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.forces.push-and-pull.L2/setup.a1.0.webp",
@@ -119,6 +127,22 @@
   "src": "media/img/sci.forces.push-and-pull.L2/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.forces.push-and-pull.L2/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.forces.push-and-pull.L2/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.forces.push-and-pull.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "summary": {
+  "src": "media/img/sci.forces.push-and-pull.L2/summary.webp",
+  "credit": "National Library NZ on The Commons · Public domain · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.forces.push-and-pull.L2/term.0.webp",
   "drawn": true
@@ -135,6 +159,10 @@
   "src": "media/img/sci.forces.push-and-pull.L2/term.3.webp",
   "credit": "NASA, public domain"
  },
+ "term.4": {
+  "src": "media/img/sci.forces.push-and-pull.L2/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.5": {
   "src": "media/img/sci.forces.push-and-pull.L2/term.5.webp",
   "drawn": true
@@ -142,9 +170,5 @@
  "term.6": {
   "src": "media/img/sci.forces.push-and-pull.L2/term.6.webp",
   "drawn": true
- },
- "summary": {
-  "src": "media/img/sci.forces.push-and-pull.L2/summary.webp",
-  "credit": "National Library NZ on The Commons · Public domain · Wikimedia Commons"
  }
 }

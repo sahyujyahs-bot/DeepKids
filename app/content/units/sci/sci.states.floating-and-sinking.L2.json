@@ -86,7 +86,8 @@
      "explanation": "In 1612 he argued against this, and showed that what matters is how heavy a thing is for its size, not its shape. His view agreed with Archimedes."
     }
    ],
-   "art": "A bucket cut away to show a bottle cap floating high, an ice cube floating low, and a spoon on the bottom."
+   "art": "A bucket cut away to show a bottle cap floating high, an ice cube floating low, and a spoon on the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Weight alone does not decide",
@@ -109,7 +110,8 @@
      "explanation": "Showed that what matters is how heavy a thing is compared with the water it pushes aside. A huge ship floats and a small pebble sinks."
     }
    ],
-   "art": "A balance with a rolling pin on the heavy, low side and a coin on the light, high side, and beside it a bucket with the rolling pin floating and the coin on the bottom."
+   "art": "A balance with a rolling pin on the heavy, low side and a coin on the light, high side, and beside it a bucket with the rolling pin floating and the coin on the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "What it is made of decides",
@@ -132,7 +134,8 @@
      "explanation": "Said it depends on what the thing weighs compared with the water it pushes aside. Galileo defended this against scholars who followed Aristotle."
     }
    ],
-   "art": "Two rows in a bucket: a whole potato and a tiny potato piece on the bottom, and a rolling pin and a matchstick floating on top."
+   "art": "Two rows in a bucket: a whole potato and a tiny potato piece on the bottom, and a rolling pin and a matchstick floating on top.",
+   "tier": "req"
   },
   {
    "concept": "Water pushes up: upthrust",
@@ -155,7 +158,8 @@
      "explanation": "In the 1500s and 1600s showed that pressure in water grows with depth. The bottom of an object is pushed up harder than the top is pushed down, and the difference is the upthrust."
     }
    ],
-   "art": "A ball held under water in a bucket by two small hands, with a big arrow under the ball pointing up."
+   "art": "A ball held under water in a bucket by two small hands, with a big arrow under the ball pointing up.",
+   "tier": "req"
   },
   {
    "concept": "Air inside helps things float",
@@ -178,7 +182,8 @@
      "explanation": "Find that many fish have a swim bladder, a bag of gas. By adding or removing gas, a fish can float or sink without effort."
     }
    ],
-   "art": "An orange with its peel floating, and a peeled orange on the bottom of a glass bowl of water, with a zoom circle showing air pockets in the peel."
+   "art": "An orange with its peel floating, and a peeled orange on the bottom of a glass bowl of water, with a zoom circle showing air pockets in the peel.",
+   "tier": "rec"
   },
   {
    "concept": "Another way to stay on top: the skin of water",
@@ -201,7 +206,8 @@
      "explanation": "Found in 2003 that the insect's long legs are covered in tiny hairs that trap air and dent the surface, so the insect does not break through. It walks on water by using its legs as small oars."
     }
    ],
-   "art": "A steel pin resting on the surface of water in a steel bowl, with the water surface dipping a little under it."
+   "art": "A steel pin resting on the surface of water in a steel bowl, with the water surface dipping a little under it.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -606,7 +612,8 @@
      "think": "A steel spoon sinks. What do you think a steel bowl will do? Try it with a small steel katori, set gently on the water with the open side up.",
      "context": "This is the last step of the bucket test. You count your right guesses and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bucket Test: guess, then find out what floats\": bucket or a big steel vessel, wooden rolling pin, one-rupee coin, lemon, raw potato, steel spoon, plastic bottle cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -752,7 +759,8 @@
      "think": "An apple floats with or without its skin. Where do you think an apple keeps its air?",
      "parent": "An apple has many tiny air spaces between its cells. That is why it floats even without its skin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Orange Test: does the peel help an orange float?\": orange, bucket or a big clear bowl of water, plate, towel, second orange. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -821,7 +829,8 @@
      ],
      "parent": "Do not correct the guess. The bucket test will show that weight alone does not decide."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Heavy in the Hand: line up the kitchen\": wooden rolling pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -914,7 +923,8 @@
       "why": "A full grain is heavier than the water that would fill the same space, so it sinks. A thin husk or an empty grain holds air and floats."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Floats in the Rice Water?\": handful of rice, steel bowl of water, spoon and a white plate, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1004,7 +1014,8 @@
       "why": "Water pushes up on anything put into it. This push is called upthrust. The push on the ball is much bigger than the ball's weight, so the ball shoots up."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push It Down: feel the water push back\": bucket about three-quarters full of water, small plastic ball, lemon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1029,19 +1040,35 @@
      "items": [
       {
        "f": "A wooden rolling pin",
-       "b": "Floats. Wood is lighter than the water that would fill the same space."
+       "b": "Floats. Wood is lighter than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A one-rupee coin",
-       "b": "Sinks. Steel is heavier than the water that would fill the same space."
+       "b": "Sinks. Steel is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lemon",
-       "b": "Floats. It bobs back up when you push it down."
+       "b": "Floats. It bobs back up when you push it down.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A raw potato",
-       "b": "Sinks. Even a tiny piece of potato sinks."
+       "b": "Sinks. Even a tiny piece of potato sinks.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole coconut",
@@ -1053,47 +1080,91 @@
       },
       {
        "f": "An ice cube",
-       "b": "Floats. Most of the ice stays under the water."
+       "b": "Floats. Most of the ice stays under the water.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Sinks. Steel is heavier than the water that would fill the same space."
+       "b": "Sinks. Steel is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A metal key",
-       "b": "Sinks. Metal is heavier than the water that would fill the same space."
+       "b": "Sinks. Metal is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble",
-       "b": "Sinks. Glass is heavier than the water that would fill the same space."
+       "b": "Sinks. Glass is heavier than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An apple",
-       "b": "Floats. An apple has lots of air spaces inside."
+       "b": "Floats. An apple has lots of air spaces inside.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A piece of thermocol",
-       "b": "Floats very high. Thermocol is mostly air."
+       "b": "Floats very high. Thermocol is mostly air.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole orange",
-       "b": "Floats. Its peel is full of tiny air pockets."
+       "b": "Floats. Its peel is full of tiny air pockets.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A peeled orange",
-       "b": "Usually sinks. Without the peel, it has lost its air pockets."
+       "b": "Usually sinks. Without the peel, it has lost its air pockets.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden matchstick",
-       "b": "Floats, just like a big piece of wood."
+       "b": "Floats, just like a big piece of wood.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A short piece of candle",
-       "b": "Floats. Candle wax is lighter than the water that would fill the same space."
+       "b": "Floats. Candle wax is lighter than the water that would fill the same space.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bottle cap",
-       "b": "Floats. Most bottle caps are made of a plastic lighter than water."
+       "b": "Floats. Most bottle caps are made of a plastic lighter than water.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1180,51 +1251,99 @@
      "items": [
       {
        "f": "A wooden rolling pin!",
-       "b": "Float: stand up tall on tiptoe."
+       "b": "Float: stand up tall on tiptoe.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coin!",
-       "b": "Sink: crouch down low and stay there."
+       "b": "Sink: crouch down low and stay there.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut!",
-       "b": "Float: stand tall, even though coconuts are heavy."
+       "b": "Float: stand tall, even though coconuts are heavy.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon!",
-       "b": "Sink: crouch down low."
+       "b": "Sink: crouch down low.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lemon, pushed under!",
-       "b": "Start low, then spring up tall: a floater comes back up."
+       "b": "Start low, then spring up tall: a floater comes back up.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tiny piece of potato!",
-       "b": "Sink: crouch low, just like a whole potato."
+       "b": "Sink: crouch low, just like a whole potato.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ice cube!",
-       "b": "Float low: stand, but bend your knees. Most of the ice stays under water."
+       "b": "Float low: stand, but bend your knees. Most of the ice stays under water.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A piece of thermocol!",
-       "b": "Float high: stand on tiptoe with arms up."
+       "b": "Float high: stand on tiptoe with arms up.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A peeled orange!",
-       "b": "Sink slowly: crouch down very slowly."
+       "b": "Sink slowly: crouch down very slowly.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whole orange!",
-       "b": "Float: stand tall. The peel holds air."
+       "b": "Float: stand tall. The peel holds air.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A key!",
-       "b": "Sink: crouch low."
+       "b": "Sink: crouch low.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A matchstick!",
-       "b": "Float: stand tall, just like the rolling pin."
+       "b": "Float: stand tall, just like the rolling pin.",
+       "img": {
+        "src": "media/cards/floating-and-sinking-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1366,7 +1485,8 @@
      "think": "A big ship is made of steel, and steel sinks. What do you think holds a ship up?",
      "parent": "A ship is hollow and full of air, like the katori. The whole ship with its air weighs less than the water that would fill all the space the ship takes up. That is why a steel ship floats."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rescue the Coin: make a sinker float\": one-rupee coin, bucket of water, sticky tape and a rubber band, things that float: a lemon, small steel katori. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

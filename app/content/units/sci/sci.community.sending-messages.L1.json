@@ -42,7 +42,8 @@
     }
    ],
    "art": "Two children facing each other, one labelled 'sender' and one 'receiver', with a wavy line between them labelled 'carrier'.",
-   "context": "This card says what a message is and names its three parts: sender, carrier and receiver."
+   "context": "This card says what a message is and names its three parts: sender, carrier and receiver.",
+   "tier": "req"
   },
   {
    "concept": "Speaking and signing are both full languages",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "One child speaking with wavy lines going to an ear, and another child signing with dotted lines going to an eye.",
-   "context": "This card shows two ways of sending words, by voice and by hands, and says why a language works."
+   "context": "This card shows two ways of sending words, by voice and by hands, and says why a language works.",
+   "tier": "rec"
   },
   {
    "concept": "A voice fades with distance, so people made louder carriers: drums, bells and flags",
@@ -88,7 +90,11 @@
     }
    ],
    "art": "A woman playing a flat parai drum in a lane, with windows opening, and small pictures of a bell, a conch, a flag and a lighthouse.",
-   "context": "This card explains why people invented loud and far-reaching carriers, and why their messages are short and agreed beforehand."
+   "context": "This card explains why people invented loud and far-reaching carriers, and why their messages are short and agreed beforehand.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Writing lets a message wait, and travel without the sender",
@@ -111,7 +117,8 @@
     }
    ],
    "art": "A rock with carved letters beside a palm-leaf strip and a paper postcard, in a row from old to new.",
-   "context": "This card explains what writing adds: a message that can be kept and can travel alone."
+   "context": "This card explains what writing adds: a message that can be kept and can travel alone.",
+   "tier": "req"
   },
   {
    "concept": "A letter is passed along a chain of post workers, from one door to another",
@@ -134,7 +141,8 @@
     }
    ],
    "art": "A chain of small pictures joined by arrows: a child at a red post box, a sorting table, a train, and a postperson on a cycle at a door.",
-   "context": "This card follows one letter through the post and names the workers who pass it along."
+   "context": "This card follows one letter through the post and names the workers who pass it along.",
+   "tier": "req"
   },
   {
    "concept": "A newspaper prints one message many times, for many readers",
@@ -157,7 +165,8 @@
     }
    ],
    "art": "A reporter with a notebook, a printing machine, and a delivery worker on a cycle with a bundle of papers at dawn.",
-   "context": "This card explains how a newspaper is made and why it is a one-to-many, one-way carrier."
+   "context": "This card explains how a newspaper is made and why it is a one-to-many, one-way carrier.",
+   "tier": "opt"
   },
   {
    "concept": "Radio carries sound through the air on waves we cannot see",
@@ -180,7 +189,8 @@
     }
    ],
    "art": "A radio tower sending rings of waves over rooftops to a radio on a kitchen shelf, a boat at sea and a tea shop.",
-   "context": "This card explains how radio sends one voice to many listeners without wires."
+   "context": "This card explains how radio sends one voice to many listeners without wires.",
+   "tier": "rec"
   },
   {
    "concept": "Television sends moving pictures and sound together",
@@ -195,7 +205,8 @@
    "one_view": "How television works is engineering that is measured and agreed.",
    "art": "A flip-book corner with a running figure, beside a camera, a satellite and a television showing a cricket match.",
    "context": "This card explains how television sends moving pictures, and why the movement is made by your eyes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A phone lets two people talk at once across any distance",
@@ -210,7 +221,8 @@
    "one_view": "How a phone call travels is engineering that is measured and agreed.",
    "art": "Two phones far apart joined by a line that goes phone, tower, cable under the sea, tower, phone.",
    "context": "This card follows a phone call from one phone to another and names the workers behind it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Many messages are sent for joy: songs, stories, games and greetings",
@@ -233,7 +245,12 @@
     }
    ],
    "art": "A child making a greeting card, a radio playing music notes, and two dogs in a play bow.",
-   "context": "This card shows that people and other animals also send messages for play and joy."
+   "context": "This card shows that people and other animals also send messages for play and joy.",
+   "tier": "opt",
+   "quiz": [
+    8,
+    9
+   ]
   },
   {
    "concept": "A message can change each time it is passed on",
@@ -256,7 +273,8 @@
     }
    ],
    "art": "Five children in a row, each with a speech bubble holding a slightly different picture of the same house.",
-   "context": "This card explains why a passed-along message changes without anyone lying, and how to check it."
+   "context": "This card explains why a passed-along message changes without anyone lying, and how to check it.",
+   "tier": "rec"
   },
   {
    "concept": "Some messages are wrong, and some are made to trick",
@@ -279,7 +297,8 @@
     }
    ],
    "art": "A phone screen with a bright 'You have won!' message, and a child turning to show it to a grown-up before touching anything.",
-   "context": "This card says how messages can be misused, gives three checking questions, and says to show a trusted grown-up."
+   "context": "This card says how messages can be misused, gives three checking questions, and says to show a trusted grown-up.",
+   "tier": "rec"
   },
   {
    "concept": "Words can hurt though they touch nothing, so we send messages kindly",
@@ -302,7 +321,8 @@
     }
    ],
    "art": "A child holding a phone and thinking, with a thought bubble showing a friend's face, before pressing send.",
-   "context": "This card explains why unkind messages hurt, what to do about one, and the habits of a kind sender."
+   "context": "This card explains why unkind messages hurt, what to do about one, and the habits of a kind sender.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants send messages? Scientists argue about the word",
@@ -328,7 +348,8 @@
     }
    ],
    "art": "A caterpillar on a leaf, with small scent dots drifting to a neighbouring plant whose leaves are changing.",
-   "context": "This card asks how far the word 'message' reaches, and gives the views of scientists who disagree."
+   "context": "This card asks how far the word 'message' reaches, and gives the views of scientists who disagree.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -493,7 +514,7 @@
    "Which of the things you know did you find out all by yourself?",
    "If every being is sending signals all the time, what decides which ones become messages for you?"
   ],
-  "art": "Three drawings of the same house in a row, each a little different from the one before, with arrows between them."
+  "art": "Three drawings of the same house in a row, each a little different: a door missing in the second, a smaller window in the third, with arrows between them."
  },
  "open_questions": [
   {
@@ -854,16 +875,76 @@
      "kind": "cards",
      "title": "10 carrier cards, to cut out and lay face up on the table",
      "items": [
-      "Voice",
-      "Sign or gesture",
-      "Drum",
-      "Flag or light",
-      "Writing: a note, a card or a book",
-      "Letter by post",
-      "Newspaper",
-      "Radio",
-      "Television",
-      "Phone"
+      {
+       "f": "Voice",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Sign or gesture",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Drum",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Flag or light",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Writing: a note, a card or a book",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Letter by post",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Newspaper",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Radio",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Television",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Phone",
+       "img": {
+        "src": "media/cards/sending-messages-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      }
      ]
     },
     {
@@ -872,51 +953,99 @@
      "items": [
       {
        "f": "Tell the whole village that the water supply will stop tomorrow. Many people must hear it soon.",
-       "b": "Works well: a parai drum announcement, a loudspeaker, a radio or a notice board. Not so good: a letter to each house, because it is too slow."
+       "b": "Works well: a parai drum announcement, a loudspeaker, a radio or a notice board. Not so good: a letter to each house, because it is too slow.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell a cousin in another city, right now, that you are well. Both people want to talk.",
-       "b": "Works well: a phone call or a video call. Could work: a text message. Not so good: a letter, because it takes days."
+       "b": "Works well: a phone call or a video call. Could work: a text message. Not so good: a letter, because it takes days.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell a person who cannot hear that dinner is ready. They are across the table.",
-       "b": "Works well: signing, a gesture or a written note. A drum can be felt through the floor, but it is not a good way to say 'dinner'. Not so good: a radio or a call from another room."
+       "b": "Works well: signing, a gesture or a written note. A drum can be felt through the floor, but it is not a good way to say 'dinner'. Not so good: a radio or a call from another room.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Keep a family recipe so that it is still there after fifty years.",
-       "b": "Works well: writing it in a notebook or a book. Not so good: a spoken message, which is gone once it is said."
+       "b": "Works well: writing it in a notebook or a book. Not so good: a spoken message, which is gone once it is said.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warn fishers far out at sea that a storm is coming. There are many of them.",
-       "b": "Works well: a radio broadcast. Could work: a flag or light signal near the shore. Not so good: a letter."
+       "b": "Works well: a radio broadcast. Could work: a flag or light signal near the shore. Not so good: a letter.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Send a birthday greeting that a friend can keep in a drawer.",
-       "b": "Works well: a card or a letter. Could work: a text message. Not so good: a drum beat."
+       "b": "Works well: a card or a letter. Could work: a text message. Not so good: a drum beat.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell everyone in a city what happened today, with pictures.",
-       "b": "Works well: a newspaper or a television news programme. Could work: a radio programme, which has no pictures."
+       "b": "Works well: a newspaper or a television news programme. Could work: a radio programme, which has no pictures.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ask the neighbour a question in a quiet voice and hear the answer.",
-       "b": "Works well: speaking. Could work: a note passed over the wall. Not so good: a loudspeaker."
+       "b": "Works well: speaking. Could work: a note passed over the wall. Not so good: a loudspeaker.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A railway guard tells the driver to go. The train is long and the platform is noisy.",
-       "b": "Works well: a flag or a whistle. Could work: a light. Not so good: a letter."
+       "b": "Works well: a flag or a whistle. Could work: a light. Not so good: a letter.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tell one friend the plan for a surprise party, so that nobody else hears.",
-       "b": "Works well: a whisper or a sealed letter. Not so good: a radio or a loudspeaker, because everyone would hear."
+       "b": "Works well: a whisper or a sealed letter. Not so good: a radio or a loudspeaker, because everyone would hear.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A singer wants her song to reach many homes at the same moment.",
-       "b": "Works well: radio or television. Could work: a live show for a big crowd. Not so good: a letter to each home."
+       "b": "Works well: radio or television. Could work: a live show for a big crowd. Not so good: a letter to each home.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Send news to a hill village that has no phone signal.",
-       "b": "Works well: a letter by post. Could work: a message carried by someone who is travelling there. Not so good: a phone call."
+       "b": "Works well: a letter by post. Could work: a message carried by someone who is travelling there. Not so good: a phone call.",
+       "img": {
+        "src": "media/cards/sending-messages-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1157,7 +1286,8 @@
       "why": "Every telling is a fresh making, so small changes slip in with nobody meaning them. If you chose that someone lied, look again at what happened to the details."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two pencils and a rubber, plain paper, a folder, two folded paper slips, tape, with a simple drawn house on the first page of a message chain."
   }
  ],
  "activities": [
@@ -1258,7 +1388,8 @@
      "parent": "This is a small game of passing a message. If the pattern changes, say 'Nobody did anything wrong. This is what happens when a message is made again from memory.'",
      "think": "Is a song a message? Who is it from, and who is it to?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a steel spoon resting on a steel plate and a steel pot, a sheet of paper and a pencil, drawn clap marks beside them."
   },
   {
    "id": "a2",
@@ -1341,7 +1472,8 @@
      "adult": false,
      "think": "What would a newspaper be like if nobody ever checked the news?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a newspaper, a sheet of plain paper with a made-up headline, pencils and crayons."
   },
   {
    "id": "a3",
@@ -1419,7 +1551,8 @@
      "parent": "Do not ask your child about messages they have received. Let them know that the door is always open. Say too that 112 is the free number when someone needs help at once, and Childline 1098 is a free helpline for children who are worried. A calm, warm voice matters most.",
      "think": "Who would you show first, and who is the next one to show?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with three question marks numbered 1 to 3, and a pencil."
   }
  ],
  "projects": [
@@ -1598,7 +1731,8 @@
      "parent": "Letters can take a few days or more, and post can vary. If the card never comes, write that down too, and say that it is a good reason to use another carrier next time.",
      "think": "Why might a card from far away take longer than a card from near?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a postcard with a stamp and a postmark, an inland letter, a pen and a pencil, and a sheet of paper for noting the journey."
   }
  ],
  "challenges": [
@@ -1725,7 +1859,8 @@
     "Pass the message through a line of people, and compare the last version with the first.",
     "Tap a code on a table or a pipe, and let the other person listen with an ear on the surface."
    ],
-   "your_turn": "Invent your own way to send 'Dinner is ready' across a room. Draw it, try it three times and count how many times the message arrives. A different way can be just as good."
+   "your_turn": "Invent your own way to send 'Dinner is ready' across a room. Draw it, try it three times and count how many times the message arrives. A different way can be just as good.",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two paper cups joined by a long taut cotton thread, a small battery torch, a coloured paper flag on a stick, paper and a pencil."
   }
  ],
  "worksheets": [
@@ -2252,7 +2387,8 @@
    ],
    "a": 2,
    "why": "A phone carries a voice in both directions. A newspaper and a television send their news one way, and you cannot answer them.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 3
   },
   {
    "t": "mcq",
@@ -2288,7 +2424,8 @@
    ],
    "a": 0,
    "why": "A greeting card is sent to give joy. A notice and a timetable tell people what to do or when to go.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2300,7 +2437,8 @@
    ],
    "a": 1,
    "why": "Fun messages need care too. Eyes and ears rest well when we take breaks and keep the sound low.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

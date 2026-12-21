@@ -99,13 +99,13 @@
    "term": "Semiconductor",
    "meaning": "A material that conducts a little, and whose conducting can be changed by heat, light, a push or tiny amounts of other atoms.",
    "example": "Silicon is a semiconductor. The chips in a phone and the cells in a solar panel are made of it.",
-   "art": "A grey computer chip beside a blue solar panel and a red LED."
+   "art": "A grey computer chip beside a blue solar panel and a red LED, all lying on a table. A small arrow from each to the label showing they share one material. Label: SILICON."
   },
   {
    "term": "Superconductor",
    "meaning": "A material that, when made cold enough, has no resistance at all.",
    "example": "The magnets inside a hospital MRI scanner are coils of superconducting wire kept very cold.",
-   "art": "A small magnet floating above a dark disc in a dish of misty, very cold liquid."
+   "art": "A small magnet floating above a dark disc in a dish of misty, very cold liquid. Cold vapour rises from the dish, and the magnet hovers with nothing touching it. Label: SUPERCONDUCTOR."
   }
  ],
  "explanations": [
@@ -134,7 +134,8 @@
      "explanation": "He also made two boxes, but different ones. Things that pulled dust when rubbed, such as amber and glass, he called electrics. Metals did not, so people thought metals had no electricity in them. Today we know metals are full of free charge."
     }
    ],
-   "art": "A long horizontal scale drawn like a ruler. At the far left a silver ring and a copper wire, then a steel spoon, a pencil, a cup of sea water, a cup of tap water, a wet stick, a fingertip, a dry stick, and at the far right a rubber glove and a glass marble."
+   "art": "A long horizontal scale like a ruler. Far left: a silver ring and copper wire, then a steel spoon, a pencil, a cup of sea water, a cup of tap water, a wet stick, a fingertip, a dry stick. Far right: rubber glove and glass marble.",
+   "tier": "req"
   },
   {
    "concept": "Why metals conduct: electrons that belong to the whole piece",
@@ -157,7 +158,8 @@
      "explanation": "Electrons are not tiny balls. They behave as waves spread through the whole crystal, and only some energies are allowed, in bands. A metal has a band that is partly full, so its electrons can move. An insulator has full bands and a wide gap. This picture also explains semiconductors, which the gas picture cannot."
     }
    ],
-   "art": "Two zoom-in circles. In the first, labelled copper, rows of atoms with loose dots drifting between them. In the second, labelled plastic, atoms joined in chains with every dot held between two atoms."
+   "art": "Two zoom-in circles. In the first, labelled copper, rows of atoms with loose dots drifting between them. In the second, labelled plastic, atoms joined in chains with every dot held between two atoms.",
+   "tier": "req"
   },
   {
    "concept": "Does water conduct? The ions do the carrying",
@@ -184,7 +186,8 @@
      "explanation": "Sea water is a conductor that carries news. Adrianus Kalmijn showed in 1971 that sharks find a hidden flatfish by the tiny electric signals her body sends through the water. For a shark, conducting water is a sense to hunt with."
     }
    ],
-   "art": "Three cups in a row with two wires in each. In the first, labelled pure water, only water molecules. In the second, labelled sugar water, whole sugar molecules with no charge marks. In the third, labelled salt water, plus and minus balls drifting to opposite wires, and a glowing LED above it."
+   "art": "Three cups in a row with two wires in each. In the first, labelled pure water, only water molecules. In the second, labelled sugar water, whole sugar molecules with no charge marks. In the third, labelled salt water, plus and minus balls drifting to opposite wires, and a glowing LED above it.",
+   "tier": "req"
   },
   {
    "concept": "Your body conducts: why 230 volts and wet hands do not mix",
@@ -199,7 +202,8 @@
    ],
    "perspectives": [],
    "one_view": "Doctors and safety engineers have measured this many times, and all agree that a mains current through the chest can kill, so there is no honest second view to give a child here.",
-   "art": "A child's outline with the inside tinted blue to show salty water, a thin dry layer of skin drawn as a dotted line, and a small 1.5 V cell on one side and a 230 V socket with a red cross on the other."
+   "art": "A child's outline with the inside tinted blue to show salty water, a thin dry layer of skin drawn as a dotted line, and a small 1.5 V cell on one side and a 230 V socket with a red cross on the other.",
+   "tier": "rec"
   },
   {
    "concept": "Conductors and insulators working as a team in every appliance",
@@ -214,7 +218,8 @@
    ],
    "perspectives": [],
    "one_view": "This is how appliances are built, and anyone can check it by looking at a plug or opening a torch, so there is only the one honest account.",
-   "art": "A cut-away drawing of a three-pin plug and cord: brass pins, three copper wires in red, black and green coats, and the plastic body around them, with conductors tinted warm orange and insulators tinted cool blue."
+   "art": "A cut-away drawing of a three-pin plug and cord: brass pins, three copper wires in red, black and green coats, and the plastic body around them, with conductors tinted warm orange and insulators tinted cool blue.",
+   "tier": "rec"
   },
   {
    "concept": "In between, and both: graphite, semiconductors and insulators that give way",
@@ -237,7 +242,8 @@
      "explanation": "Conducting is not a fixed label on a material. It is how the material answers a question we put to it, and the answer changes with the push, the heat, the light, the wetness and the purity. One sheet of graphite, called graphene, is among the best conductors known. A stack of such sheets pressed with clay is a pencil lead."
     }
    ],
-   "art": "Four small scenes in a row: a lightning bolt through air, a glass rod glowing red-hot between two wires with a lit bulb, a wet tree in rain, and a solar panel in sunlight, each with a small label saying what changed."
+   "art": "Four small scenes in a row: a lightning bolt through air, a glass rod glowing red-hot between two wires with a lit bulb, a wet tree in rain, and a solar panel in sunlight, each with a small label saying what changed.",
+   "tier": "rec"
   },
   {
    "concept": "Superconductors: when resistance drops to nothing",
@@ -264,7 +270,8 @@
      "explanation": "The pairs in the ceramics are glued by waves of magnetism that pass between the electrons. This is not the same as Anderson's idea, and experiments have not yet settled between them."
     }
    ],
-   "art": "A graph drawn by hand: resistance on the side, coldness along the bottom, and a line that slopes gently down and then falls straight to zero, with a small floating magnet drawn at the zero end."
+   "art": "A graph drawn by hand: resistance on the side, coldness along the bottom, and a line that slopes gently down and then falls straight to zero, with a small floating magnet drawn at the zero end.",
+   "tier": "rec"
   },
   {
    "concept": "Living conductors: nerves, electric senses and signalling plants",
@@ -291,7 +298,8 @@
      "explanation": "All cells, not only nerves, talk to each other with patterns of voltage. In his laboratory, changing these patterns made flatworms grow a head at each end. He argues that bodies use electricity to remember and decide what shape to be."
     }
    ],
-   "art": "A nerve fibre drawn like a wire with fatty beads of insulation along it, next to a real wire with a plastic coat, and below them a touch-me-not with folded leaves and a small wavy signal line running down the stalk."
+   "art": "A nerve fibre drawn like a wire with fatty beads of insulation along it, beside a real wire with a plastic coat. Below, a touch-me-not plant with folded leaves and a wavy signal line running down its stalk.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -479,7 +487,11 @@
       },
       {
        "f": "A steel spoon",
-       "b": "Conductor. Steel is a metal, with electrons free to move through the whole spoon."
+       "b": "Conductor. Steel is a metal, with electrons free to move through the whole spoon.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen foil",
@@ -487,7 +499,11 @@
       },
       {
        "f": "A five-rupee coin",
-       "b": "Conductor. Coins are made of metal."
+       "b": "Conductor. Coins are made of metal.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The lead of a pencil, touched at both ends",
@@ -495,19 +511,35 @@
       },
       {
        "f": "A bucket of sea water",
-       "b": "Conductor. Sea water is full of ions from dissolved salt."
+       "b": "Conductor. Sea water is full of ions from dissolved salt.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold bangle",
-       "b": "Conductor. Gold is one of the best. The tiny contacts inside a phone are coated with it."
+       "b": "Conductor. Gold is one of the best. The tiny contacts inside a phone are coated with it.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The brass pins of a plug",
-       "b": "Conductor. The pins must carry the current from the socket into the cord."
+       "b": "Conductor. The pins must carry the current from the socket into the cord.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron nail",
-       "b": "Conductor. Iron is a metal."
+       "b": "Conductor. Iron is a metal.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tumbler of water with two spoons of salt stirred in",
@@ -515,7 +547,11 @@
       },
       {
        "f": "The plastic coat on a wire",
-       "b": "Insulator. Every electron in the plastic is held in place. The coat keeps the current in the copper."
+       "b": "Insulator. Every electron in the plastic is held in place. The coat keeps the current in the copper.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A line worker's thick rubber glove, dry and tested",
@@ -523,23 +559,43 @@
       },
       {
        "f": "A dry wooden spoon",
-       "b": "Insulator. Dry wood has almost no free charges."
+       "b": "Insulator. Dry wood has almost no free charges.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble at room temperature",
-       "b": "Insulator. Cold glass holds its charges in place."
+       "b": "Insulator. Cold glass holds its charges in place.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry cotton towel",
-       "b": "Insulator. Dry cotton has no free charges."
+       "b": "Insulator. Dry cotton has no free charges.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceramic disc on a power-line tower",
-       "b": "Insulator. The discs hold the bare live wire away from the steel tower."
+       "b": "Insulator. The discs hold the bare live wire away from the steel tower.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The plastic cover of a wall switch",
-       "b": "Insulator. The cover stands between your finger and the live metal behind."
+       "b": "Insulator. The cover stands between your finger and the live metal behind.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Candle wax",
@@ -547,7 +603,11 @@
       },
       {
        "f": "A tumbler of tap water",
-       "b": "It depends on the push and on the minerals in the water. A 3 volt bulb tester stays dark. An LED glows faintly. At 230 volts, tap water carries a deadly current."
+       "b": "It depends on the push and on the minerals in the water. A 3 volt bulb tester stays dark. An LED glows faintly. At 230 volts, tap water carries a deadly current.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in this room",
@@ -555,7 +615,11 @@
       },
       {
        "f": "A branch of a tree",
-       "b": "It depends on water. A dead dry branch insulates. A living branch full of sap, or any wet branch, conducts."
+       "b": "It depends on water. A dead dry branch insulates. A living branch full of sap, or any wet branch, conducts.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your fingertip",
@@ -567,7 +631,11 @@
       },
       {
        "f": "A piece of silicon from a computer chip",
-       "b": "It depends on what the engineers ask of it. Silicon is a semiconductor. A tiny push from a neighbouring part switches it between conducting and not conducting."
+       "b": "It depends on what the engineers ask of it. Silicon is a semiconductor. A tiny push from a neighbouring part switches it between conducting and not conducting.",
+       "img": {
+        "src": "media/cards/conductors-and-insulators-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -666,6 +734,11 @@
      "buy": "b-led"
     },
     {
+     "item": "a 100 ohm resistor (colour bands brown, black, brown) to join in line with the LED",
+     "qty": 1,
+     "buy": "b-resistor"
+    },
+    {
      "item": "a 2.5 volt torch bulb in a holder, or the bulb from an old torch",
      "qty": 1,
      "buy": "b-bulbs"
@@ -687,13 +760,13 @@
      "qty": 1
     }
    ],
-   "safety": "Use only AA cells. Never test water with anything that is joined to a wall socket. Do not drink any water that the wires have been in, because a little metal dissolves into it. Pour it down the sink and wash the cups.",
+   "safety": "Use only AA cells. Never test water with anything that is joined to a wall socket. Do not drink any water that the wires have been in, because a little metal dissolves into it. Pour it down the sink and wash the cups. Always keep the 100 ohm resistor joined in line with the LED. An LED joined straight across two cells passes far too much current and burns out.",
    "record": "Write the three glow scores for each cup. Then draw a bar for each cup, as tall as its usual score. Under the bars, write one line: what I thought, what I saw, and why I think it happened.",
    "context": "In this experiment, you dip a home-made tester into five kinds of water. You find out whether water conducts, and what in the water does the carrying.",
    "setup": [
     {
-     "art": "A cell holder with two AA cells, a red LED with one long leg and one short leg, and three wires. One wire runs from the plus end of the holder to the long leg, one from the short leg to a free end, one from the minus end to a free end.",
-     "caption": "1. Build the tester. The long leg of the LED goes towards the plus end."
+     "art": "A cell holder with two AA cells, a red LED with one long leg and one short leg, a small 100 ohm resistor, and three wires. One wire runs from the plus end of the holder to the long leg. The short leg is twisted onto one end of the resistor, and a second wire runs from the other end of the resistor to a free end. The third wire runs from the minus end to a free end.",
+     "caption": "1. Build the tester. The long leg of the LED goes towards the plus end, and the resistor sits in line after the short leg."
     },
     {
      "art": "A strip of card with the two free wire ends taped to it one finger-width apart, about two finger-widths of bare metal hanging below the edge of the card.",
@@ -731,10 +804,10 @@
     {
      "id": "s2",
      "mins": 8,
-     "do": "Join one wire from the plus end of the cell holder to the long leg of the LED. Join a second wire to the short leg. Join a third wire to the minus end. Tape the two free ends to the card, one finger-width apart. Leave two finger-widths of bare metal below the card.",
-     "say": "Now we build the tester. The long leg of the LED goes towards the plus end. To check it, touch the two free ends together for one second only. Does the LED light?",
+     "do": "Join one wire from the plus end of the cell holder to the long leg of the LED. Twist the short leg onto one end of the 100 ohm resistor. Join a second wire to the other end of the resistor. Join a third wire to the minus end. Tape the two free ends to the card, one finger-width apart. Leave two finger-widths of bare metal below the card.",
+     "say": "Now we build the tester. The long leg of the LED goes towards the plus end. To check it, touch the two free ends together for one second. Does the LED light?",
      "kid": "Build the tester. Long leg to plus. Touch the two ends together for one second. Does the LED light?",
-     "parent": "If the LED stays dark, turn the LED round, because an LED works one way only. Press every joint firmly. Do not hold the two ends together for longer than a second: with nothing in the gap, too much current flows and the LED can burn out. That is why there is a spare. If the wire ends have less than two finger-widths of bare metal, clip or twist each one onto a straightened steel paper clip. The metal is bare, not pointed, but mind eyes with younger children.",
+     "parent": "If the LED stays dark, turn the LED round, because an LED works one way only. Press every joint firmly. The 100 ohm resistor keeps the current small, so touching the two ends together for a second is safe for the LED. Do not hold them together for longer, because that only runs the cells down. Never leave the resistor out: an LED joined straight across two cells passes far too much current and burns out. If you have no resistor, use a ready-made LED torch or an LED sold with its resistor fitted, or do only the bulb tests. If the wire ends have less than two finger-widths of bare metal, clip or twist each one onto a straightened steel paper clip. The metal is bare, not pointed, but mind eyes with younger children.",
      "context": "In this step, you build the LED tester and check that it works."
     },
     {
@@ -824,7 +897,8 @@
      "think": "If a better tester found a tiny current even in the purest water, would any water be an insulator?",
      "context": "This is the last step of the Water Test. You explain your results and clear up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Test: which water lights the LED?\": 2 fresh AA cells in a holder, 3 wires with bare metal ends, red LEDs, 100 ohm resistor, 2.5 volt torch bulb in a holder, 5 small plastic cups or bowls of the same size, drinking water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -833,7 +907,7 @@
    "days": 1,
    "question": "Do a bulb tester and an LED tester sort the same ten things into the same boxes?",
    "predict": "Put the ten things into three piles before you test. Pile one: it will light the bulb. Pile two: it will light only the LED. Pile three: it will light neither. Give a reason for where you put the pencil, the tomato and your fingertip.",
-   "fair_test": "Use the same two cells and the same wires for every thing. Press the two wire ends on firmly, one finger-width apart, each time. Test in the same dim room. Test each thing twice. Always use the bulb first. Use the LED only on things that left the bulb dark, because a good conductor lets through enough current to burn out an LED.",
+   "fair_test": "Use the same two cells and the same wires for every thing. Press the two wire ends on firmly, one finger-width apart, each time. Test in the same dim room. Test each thing twice. Always use the bulb first. Use the LED only on things that left the bulb dark, because a good conductor has already lit the bulb, so the LED has nothing new to say about it. Keep the 100 ohm resistor in line with the LED every time.",
    "results_table": [
     "Thing",
     "My pile (1, 2 or 3)",
@@ -856,6 +930,11 @@
      "item": "a red LED",
      "qty": 1,
      "buy": "b-led"
+    },
+    {
+     "item": "the 100 ohm resistor from the Water Test, which stays joined in line with the LED",
+     "qty": 1,
+     "buy": "b-resistor"
     },
     {
      "item": "a steel spoon, a coin, a strip of kitchen foil, a plastic ruler and an eraser",
@@ -927,8 +1006,8 @@
     {
      "id": "s3",
      "mins": 8,
-     "do": "Put the LED in place of the bulb, long leg towards plus. Test only the things that left the bulb dark. Never test the spoon, coin or foil with the LED. Write bright, faint or dark.",
-     "say": "Now ask again with the LED, but only where the bulb was dark. The spoon, coin and foil would burn the LED out. Dim the room and look closely.",
+     "do": "Put the LED in place of the bulb, long leg towards plus. Test only the things that left the bulb dark. There is no need to test the spoon, coin or foil with the LED, because they already lit the bulb. Keep the resistor in line. Write bright, faint or dark.",
+     "say": "Now ask again with the LED, but only where the bulb was dark. The spoon, coin and foil already lit the bulb, so there is nothing new to ask. Dim the room and look closely.",
      "kid": "Swap in the LED. Test only the things that left the bulb dark.",
      "parent": "Typical results: the pencil is bright. The tomato or potato is faint to clear. Ruler, eraser, dry stick and dry paper are dark. A dry fingertip is usually dark, though a laboratory meter would find a tiny current through it. A dark LED does not prove that nothing at all gets through.",
      "check": {
@@ -963,7 +1042,8 @@
      "think": "If you had a tester a million times more sensitive than the LED, which pile would shrink?",
      "context": "This is the last step of Two Testers. You explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Testers: when the bulb says no, does the LED agree?\": tester from the Water Test: 2 AA cells in a holder and 3 wires, 2.5 volt torch bulb in a holder, red LED, 100 ohm resistor from the Water Test, steel spoon, pencil with the lead showing at both ends, dry ice-cream stick or wooden spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1038,7 +1118,8 @@
      "think": "How would you change the coin train to show salt water, where two kinds of ions move opposite ways?",
      "context": "This is the last step of Coin Train. You say what the model shows and where it fails."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coin Train: charges that are free and charges that are held\": 11 coins of the same size, 2 rulers or 2 books, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1128,7 +1209,8 @@
      "think": "A switch is a small insulating gap that you can close. What is the insulator inside the gap of most switches?",
      "context": "This is the last step of Plug Detectives. You read a torch as a loop of conductors with insulators around it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plug Detectives: find the conductors and the insulators\": three-pin plug on an appliance that a grown-up has switched off and unplugged, torch that opens, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1204,7 +1286,8 @@
      "think": "Which of your rules is about a conductor, and which is about an insulator that might fail?",
      "context": "This is the last step of the Safety Walk. You turn what you found into rules with reasons."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Safety Walk with a Why: the insulators that guard our home\": paper on a hard board, large sheet of paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1316,7 +1399,8 @@
      "think": "The air between the clips is an insulator you did not have to add. What would change if the board were dipped in salt water?",
      "context": "This is the last step of the Quiz Board. You name each part by the job it does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Secret-Wire Quiz Board\": piece of stiff card about the size of a notebook page, kitchen foil, 10 steel paper clips, bulb tester: 2 AA cells in a holder, spare 2.5 volt torch bulb, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1349,7 +1433,7 @@
    ],
    "creative": [
     "Two squares of foil as big as a matchbox, facing each other with a thin piece of dry sponge between. A large area and a small gap let far more current through tap water.",
-    "A floating bottle cap carrying a foil bridge. As the water rises, the bridge lifts and touches two foil pads above. The water never has to conduct. Use the torch bulb for this one, because foil touching foil would burn out an LED.",
+    "A floating bottle cap carrying a foil bridge. As the water rises, the bridge lifts and touches two foil pads above. The water never has to conduct. Use the torch bulb for this one, because foil touching foil is a plain metal contact, which the bulb answers well.",
     "A third cell in the row, for a harder push."
    ],
    "your_turn": "Design a signal for a real place in your home: the overhead tank, a plant saucer, the tray under the fridge. Draw it. Say what the conductors and insulators are. There is more than one good answer. What would rainwater, which holds very few ions, do to your design?",
@@ -1427,7 +1511,8 @@
      "think": "Your signal uses water as a switch. What else in your home is a switch that you never thought of as one?",
      "context": "This is the last step of the Full Bucket Signal. You design one of your own."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Bucket Signal\": LED tester from the Water Test, torch bulb in a holder, kitchen foil, 2 clothes pegs, plastic mug or small bucket, piece of dry sponge or a plastic bottle cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2478,7 +2563,7 @@
    "id": "b-led",
    "item": "Red LEDs, 5 millimetres, a small packet",
    "kind": "material",
-   "why": "For the LED tester. Red LEDs light with the smallest push, so choose red. They cost very little at any electronics shop. Buy several, because one may burn out.",
+   "why": "For the LED tester. Red LEDs light with the smallest push, so choose red. They cost very little at any electronics shop. Buy several. Buy a 100 ohm resistor for each one as well, because the LED must never be joined straight across the cells.",
    "url": "https://www.amazon.in/s?k=5mm+red+led",
    "used_in": [
     "e1",
@@ -2522,6 +2607,18 @@
     "ws-challenge"
    ],
    "plan": "Print the game and the core worksheet before the first session."
+  },
+  {
+   "id": "b-resistor",
+   "item": "100 ohm resistors, a small packet",
+   "kind": "material",
+   "why": "Joined in line with the LED, a 100 ohm resistor keeps the current small enough that the LED is not damaged. Colour bands: brown, black, brown. They cost very little at any electronics shop. Buy a few.",
+   "url": "https://www.amazon.in/s?k=100+ohm+resistor+quarter+watt",
+   "used_in": [
+    "e1",
+    "e2",
+    "c1"
+   ]
   }
  ],
  "warmup": [

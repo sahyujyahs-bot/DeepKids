@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The make-up of living tissue has been measured in thousands of species, and the four families are found in all of them.",
    "art": "A bar divided into coloured parts for one human body: a long blue part for water, then parts for protein, lipid, carbohydrate, nucleic acid and minerals, each labelled.",
-   "context": "This card gives the whole list first: water and four families of large molecules, in every living being."
+   "context": "This card gives the whole list first: water and four families of large molecules, in every living being.",
+   "tier": "req"
   },
   {
    "concept": "Three of the four families are chains: small units joined end to end",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "That these molecules are chains of joined units was settled by chemists in the first half of the 1900s and is measured routinely.",
    "art": "A jasmine garland beside three drawn chains: beads marked 'sugar', beads of twenty colours marked 'amino acid', and beads of four colours marked 'nucleotide', with a small water drop leaving each new link.",
-   "context": "This card gives the building plan shared by three of the four families, and explains digestion as taking chains apart with water."
+   "context": "This card gives the building plan shared by three of the four families, and explains digestion as taking chains apart with water.",
+   "tier": "req"
   },
   {
    "concept": "Carbohydrates begin with sugars, and glucose is the sugar nearly every cell uses for energy",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The structures of the common sugars were worked out by Emil Fischer and others by about 1900 and are not disputed.",
    "art": "A six-cornered ring labelled 'glucose', and beside it pairs of rings labelled 'sucrose: glucose + fructose' and 'lactose: glucose + galactose', with a sugarcane stalk and a tumbler of milk.",
-   "context": "This card introduces the small sugars, the units from which all bigger carbohydrates are made."
+   "context": "This card introduces the small sugars, the units from which all bigger carbohydrates are made.",
+   "tier": "req"
   },
   {
    "concept": "Starch and glycogen are glucose chains for storing fuel",
@@ -78,7 +81,8 @@
    "perspectives": [],
    "one_view": "The structure and role of starch and glycogen are measured and agreed.",
    "art": "A cut potato with a zoom circle showing coiled, branching chains of six-cornered rings, and a small liver with the same kind of chain drawn inside.",
-   "context": "This card shows how plants and animals store glucose by joining the units into chains."
+   "context": "This card shows how plants and animals store glucose by joining the units into chains.",
+   "tier": "rec"
   },
   {
    "concept": "Cellulose is also a glucose chain, but a different link makes a strong fibre instead of a food store",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "The two kinds of link between glucose units are measured facts of chemistry.",
    "art": "Two chains of the same six-cornered rings: one coiled like a spring and labelled 'starch', one straight and stacked in a bundle labelled 'cellulose', with an idli beside the first and a cotton boll beside the second.",
-   "context": "This card pushes against the idea that what a thing is made of decides what it is: the same glucose, joined differently, gives food or fibre."
+   "context": "This card pushes against the idea that what a thing is made of decides what it is: the same glucose, joined differently, gives food or fibre.",
+   "tier": "rec"
   },
   {
    "concept": "Lipids are the molecules that do not mix with water, and fats and oils store the most energy in the least weight",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "The structure of fats and their energy content are measured and agreed. How much of each kind of fat suits a person is a question for the lessons on diet, and nutrition scientists still study it.",
    "art": "A fat molecule drawn as a small head with three long zigzag tails, beside a balance scale on which one gram of fat lifts more than two grams of starch.",
-   "context": "This card introduces lipids through the fats and oils, and explains why living beings choose fat for long-term fuel."
+   "context": "This card introduces lipids through the fats and oils, and explains why living beings choose fat for long-term fuel.",
+   "tier": "req"
   },
   {
    "concept": "Lipids build the thin skin around every cell",
@@ -125,7 +131,8 @@
    "perspectives": [],
    "one_view": "The double-layer structure of membranes has been seen with electron microscopes and is accepted.",
    "art": "A cut-through of a round cell with a zoom on its edge showing two rows of small balls with paired tails pointing inward, water on both sides, and one protein gate sitting in the layer.",
-   "context": "This card shows a second great job of lipids: making the boundary of every cell."
+   "context": "This card shows a second great job of lipids: making the boundary of every cell.",
+   "tier": "opt"
   },
   {
    "concept": "Other lipids work as waterproofing, messengers and vitamins",
@@ -140,7 +147,8 @@
    "perspectives": [],
    "one_view": "The structures and roles of these lipids are measured. What level of cholesterol in the blood is best for health is a medical question that doctors continue to study.",
    "art": "A lotus leaf with round water beads on it, a honeycomb with a bee building a cell, and a small four-ring molecule labelled 'cholesterol' sitting in a strip of cell membrane.",
-   "context": "This card widens the lipid family beyond fat and oil, and corrects the idea that cholesterol is only something bad."
+   "context": "This card widens the lipid family beyond fat and oil, and corrects the idea that cholesterol is only something bad.",
+   "tier": "opt"
   },
   {
    "concept": "Proteins are chains of amino acids, and there are twenty kinds of amino acid to choose from",
@@ -155,7 +163,8 @@
    "perspectives": [],
    "one_view": "The twenty standard amino acids and the chain structure of proteins are established. Two further rare amino acids are used by some living beings, which does not change the picture.",
    "art": "A string of beads in twenty different colours, with three short strings below it using the same colours in different orders, labelled 'silk', 'muscle' and 'an enzyme'.",
-   "context": "This card introduces proteins and shows why twenty different units make so many more molecules possible than one repeated unit."
+   "context": "This card introduces proteins and shows why twenty different units make so many more molecules possible than one repeated unit.",
+   "tier": "req"
   },
   {
    "concept": "A protein works because of its folded shape, and heat or acid can undo the fold",
@@ -182,7 +191,8 @@
     }
    ],
    "art": "A bead chain on the left, the same chain folded into a compact knot with a pocket in the middle, and on the right the chain loosened and tangled over a small flame, with a fried egg beside it.",
-   "context": "This card explains that a protein's shape is what does the work, and shows what the child sees in the kitchen when the shape is lost."
+   "context": "This card explains that a protein's shape is what does the work, and shows what the child sees in the kitchen when the shape is lost.",
+   "tier": "req"
   },
   {
    "concept": "Proteins do most of the work in a cell: speeding reactions, carrying, building, moving, defending and signalling",
@@ -197,7 +207,8 @@
    "perspectives": [],
    "one_view": "These roles of proteins are established by a century of biochemistry.",
    "art": "Six small pictures in a ring around the word 'proteins': a pair of scissors for enzymes, a red blood cell carrying dots, a rope for collagen, an arm bending, a Y-shaped antibody gripping a germ, and a letter being posted for hormones.",
-   "context": "This card lists the main kinds of work proteins do, so the child sees why cells make so many of them."
+   "context": "This card lists the main kinds of work proteins do, so the child sees why cells make so many of them.",
+   "tier": "req"
   },
   {
    "concept": "Enzymes: each one fits one job and makes one reaction go thousands of times faster",
@@ -212,7 +223,8 @@
    "perspectives": [],
    "one_view": "How enzymes work has been measured for thousands of enzymes. The lesson on speeding up and slowing down a change describes catalysts more generally.",
    "art": "A folded protein with a pocket, a starch chain entering the pocket, and two sugar units leaving, with a small counter beside it showing a very large number per second.",
-   "context": "This card looks closely at the proteins that control every reaction in a cell."
+   "context": "This card looks closely at the proteins that control every reaction in a cell.",
+   "tier": "rec"
   },
   {
    "concept": "Protein in food: your body needs nine amino acids from outside, and many kinds of plate supply them",
@@ -227,7 +239,8 @@
    "perspectives": [],
    "one_view": "Which amino acids are essential for humans was established by feeding studies in the 1930s and 1940s and is agreed. How much protein a person needs each day depends on the person, and is covered in the lessons on diet.",
    "art": "A plate of idli with sambar beside a plate with an egg and a piece of fish, and under both the same row of nine coloured beads all ticked.",
-   "context": "This card connects proteins to the dinner plate and states fairly that many kinds of food supply the needed amino acids."
+   "context": "This card connects proteins to the dinner plate and states fairly that many kinds of food supply the needed amino acids.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is built from food that has been taken apart and put together again, and the rebuilding never stops",
@@ -254,7 +267,11 @@
     }
    ],
    "art": "A fountain keeping the same shape while water flows through, and beside it the outline of a child with small coloured dots entering from a plate of food and other dots leaving.",
-   "context": "This card replaces the picture of the body as a fixed thing with the measured fact that its molecules are constantly exchanged with food."
+   "context": "This card replaces the picture of the body as a fixed thing with the measured fact that its molecules are constantly exchanged with food.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Nucleic acids carry the instructions: three letters of DNA or RNA stand for one amino acid",
@@ -268,7 +285,8 @@
    "perspectives": [],
    "one_view": "The genetic code has been read in thousands of species and confirmed by building genes to order.",
    "art": "A strip of letters in groups of three, each group joined by a line to one coloured bead, and the beads joined into a short chain that begins to fold.",
-   "context": "This card introduces the fourth family and adds what the DNA lessons leave out: the code that joins nucleic acids to proteins."
+   "context": "This card introduces the fourth family and adds what the DNA lessons leave out: the code that joins nucleic acids to proteins.",
+   "tier": "req"
   },
   {
    "concept": "One nucleotide, ATP, carries energy around every cell",
@@ -283,7 +301,8 @@
    "perspectives": [],
    "one_view": "The role of ATP as the common energy carrier of cells has been confirmed in every living being studied.",
    "art": "A market with one big note being changed into many small coins marked 'ATP', and the coins being handed over at stalls labelled 'muscle', 'building proteins' and 'copying DNA'.",
-   "context": "This card shows that the nucleotide family also supplies the energy carrier of all cells."
+   "context": "This card shows that the nucleotide family also supplies the energy carrier of all cells.",
+   "tier": "opt"
   },
   {
    "concept": "The ribosome is where instructions become proteins, and is built from both RNA and protein",
@@ -298,7 +317,8 @@
    "perspectives": [],
    "one_view": "The structure and working of the ribosome have been confirmed by several laboratories using different methods.",
    "art": "A two-part blob sitting on a ribbon of letters, with a chain of coloured beads growing out of the top and small carrier molecules bringing single beads in from the side.",
-   "context": "This card shows the place where nucleic acids and proteins meet, and credits the scientists who made its structure visible."
+   "context": "This card shows the place where nucleic acids and proteins meet, and credits the scientists who made its structure visible.",
+   "tier": "opt"
   },
   {
    "concept": "The four families are often joined to one another, as in the sugars that mark your blood group",
@@ -313,7 +333,8 @@
    "perspectives": [],
    "one_view": "The chemistry of the ABO blood groups was worked out in the 1950s and is not disputed.",
    "art": "Three red blood cells with small chains sticking out: one chain ending in a triangle labelled A, one ending in a square labelled B, and one with the tip missing labelled O.",
-   "context": "This card shows that the four families combine, and gives a familiar example in blood groups."
+   "context": "This card shows that the four families combine, and gives a familiar example in blood groups.",
+   "tier": "opt"
   },
   {
    "concept": "Every living being uses the same four families and nearly the same code",
@@ -336,7 +357,11 @@
     }
    ],
    "art": "A tiger, a tamarind tree, a mushroom and a bacterium in the four corners, each joined by a line to the same small set of symbols in the centre: a DNA ladder, a ribosome, a bead chain, a membrane and ATP.",
-   "context": "This card steps back to show that the four families and the code are shared by all known life."
+   "context": "This card steps back to show that the four families and the code are shared by all known life.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Life uses left-handed amino acids and right-handed sugars, and nobody knows why",
@@ -358,7 +383,11 @@
     }
    ],
    "art": "Two hands held up palm to palm with a mirror line between them, and under each hand a small molecule drawn as a mirror image of the other, one ticked 'used by life' and one marked with a question mark.",
-   "context": "This card tells the child about a plain fact of life's molecules that science cannot yet explain."
+   "context": "This card tells the child about a plain fact of life's molecules that science cannot yet explain.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Which came first? Proteins need nucleic acids to be built, and nucleic acids need proteins to be copied",
@@ -384,7 +413,8 @@
     }
    ],
    "art": "A hen and an egg facing each other, relabelled 'protein' and 'nucleic acid', with three thought-bubbles above them showing an RNA strand, a sea-floor vent and a shallow pool in sunlight.",
-   "context": "This card presents a live scientific debate about how the molecules of life first got started."
+   "context": "This card presents a live scientific debate about how the molecules of life first got started.",
+   "tier": "opt"
   },
   {
    "concept": "Are these molecules alive? Science has no agreed definition of life",
@@ -406,7 +436,8 @@
     }
    ],
    "art": "A row from left to right: a single folded protein, a strand of DNA, a virus, a bacterium and a child, with a dotted line labelled 'alive?' that a hand is holding and has not yet placed anywhere.",
-   "context": "This card says plainly that the word 'life' has no final definition and invites the child to place the line."
+   "context": "This card says plainly that the word 'life' has no final definition and invites the child to place the line.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -842,7 +873,7 @@
    "term": "Hormone",
    "meaning": "A messenger molecule that travels in the blood and tells cells what to do.",
    "example": "Insulin is a hormone that tells cells to take in glucose.",
-   "art": "A small molecule travelling in a blood vessel to a cell."
+   "art": "A small hormone molecule drawn as a coloured ball travelling along the inside of a red blood vessel, and arriving at a cell with a matching socket on its surface. Labels: 'hormone', 'blood', 'cell'."
   },
   {
    "term": "Mineral",
@@ -866,7 +897,7 @@
    "term": "Essential amino acid",
    "meaning": "An amino acid that a body cannot make for itself and must get from food.",
    "example": "Milk, eggs, fish, soya and combinations of grains with pulses supply them.",
-   "art": "A plate with a spread of foods with small bead symbols."
+   "art": "A plate with a spread of foods: a bowl of dal, a glass of milk, a boiled egg, a piece of fish, and a small bowl of soya, each with a few small bead symbols drawn above it. Label: 'amino acids'."
   },
   {
    "term": "Fold",
@@ -938,7 +969,7 @@
    "term": "ATP",
    "meaning": "A small molecule that carries energy inside cells from where it is made to where it is used.",
    "example": "ATP is like small change in a market. Big notes of fuel are broken into coins that every stall accepts.",
-   "art": "A coin-like shape passing a small piece to a working molecule."
+   "art": "A coin-like shape (ATP) handing one small piece (a bead) to a large working molecule, with an arrow between them. Labels: 'ATP', 'energy bead', 'working molecule'."
   },
   {
    "term": "Phosphate",
@@ -1017,7 +1048,11 @@
      "items": [
       {
        "f": "Starch in a potato",
-       "b": "Carbohydrate. A chain of glucose that a plant stores as fuel."
+       "b": "Carbohydrate. A chain of glucose that a plant stores as fuel.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Glycogen in your liver and muscles",
@@ -1025,39 +1060,75 @@
       },
       {
        "f": "Cellulose in a cotton shirt",
-       "b": "Carbohydrate. A straight, strong chain of glucose that makes plant fibre."
+       "b": "Carbohydrate. A straight, strong chain of glucose that makes plant fibre.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sucrose in sugarcane juice",
-       "b": "Carbohydrate. One glucose joined to one fructose. It tastes sweet."
+       "b": "Carbohydrate. One glucose joined to one fructose. It tastes sweet.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lactose in milk",
-       "b": "Carbohydrate. One glucose joined to one galactose."
+       "b": "Carbohydrate. One glucose joined to one galactose.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Glucose in your blood",
-       "b": "Carbohydrate. A single sugar that cells use for energy."
+       "b": "Carbohydrate. A single sugar that cells use for energy.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee",
-       "b": "Lipid. A fat that stores energy and does not mix with water."
+       "b": "Lipid. A fat that stores energy and does not mix with water.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil",
-       "b": "Lipid. A liquid fat that stores energy."
+       "b": "Lipid. A liquid fat that stores energy.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The wax on a lotus leaf",
-       "b": "Lipid. A wax that sheds water, so raindrops roll off."
+       "b": "Lipid. A wax that sheds water, so raindrops roll off.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Beeswax in a honeycomb",
-       "b": "Lipid. A wax that worker bees make and build into comb."
+       "b": "Lipid. A wax that worker bees make and build into comb.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The thin skin around a cell",
-       "b": "Lipid. Phospholipids with water-loving heads and water-avoiding tails."
+       "b": "Lipid. Phospholipids with water-loving heads and water-avoiding tails.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cholesterol in a cell's skin",
@@ -1065,7 +1136,11 @@
       },
       {
        "f": "Haemoglobin in red blood cells",
-       "b": "Protein. Carries oxygen from the lungs to the rest of the body."
+       "b": "Protein. Carries oxygen from the lungs to the rest of the body.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Collagen in skin and bone",
@@ -1077,7 +1152,11 @@
       },
       {
        "f": "An antibody",
-       "b": "Protein. Grips one particular germ and marks the germ for removal."
+       "b": "Protein. Grips one particular germ and marks the germ for removal.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Actin and myosin in a muscle",
@@ -1085,15 +1164,27 @@
       },
       {
        "f": "The thread of a silkworm's cocoon",
-       "b": "Protein. Silk is a chain of amino acids spun into a thread."
+       "b": "Protein. Silk is a chain of amino acids spun into a thread.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "DNA in a cell",
-       "b": "Nucleic acid. DNA stores the instructions for making proteins."
+       "b": "Nucleic acid. DNA stores the instructions for making proteins.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An RNA copy of a gene",
-       "b": "Nucleic acid. The copy carries the instruction out to a ribosome."
+       "b": "Nucleic acid. The copy carries the instruction out to a ribosome.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ATP, the cell's small change",
@@ -1105,7 +1196,11 @@
       },
       {
        "f": "A whole ribosome",
-       "b": "Joined. A ribosome is made of RNA and proteins working together."
+       "b": "Joined. A ribosome is made of RNA and proteins working together.",
+       "img": {
+        "src": "media/cards/molecules-of-life-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sugar chain on a red blood cell that makes a blood group",
@@ -1343,7 +1438,8 @@
       "why": "The water dried away, so any lasting spot on the other squares must come from something else in the food. If you chose the second, look at the squares with fat and see that the paper does show spots."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Window Test: which foods leave a see-through spot?\": plain white paper, groundnuts, grated coconut, ghee, cooked rice, boiled dal, piece of banana. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1507,7 +1603,8 @@
       "why": "Acid undoes the working shape of a protein and the chains clump. Nothing is used up and nothing turns into sugar. If you chose the first, ask where the protein went."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Acid and a protein: why hot milk splits\": milk, steel pan, steel katoris or cups of 100 millilitres, fresh lemon juice, vinegar, spoons, clean cloth or a tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1616,7 +1713,8 @@
      ],
      "think": "When you eat starch and make a protein, what stays the same, and what changes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Garland chains: build starch and a protein, take them apart, build again\": beads or small paper circles in 4 colours, thread or string, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1710,7 +1808,8 @@
      ],
      "think": "If an enzyme can cut starch in your mouth, what else might your body use enzymes for?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Chew plain rice for a minute: does an enzyme in your spit make it sweet?\": plain cooked rice, clock or a timer, cup of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1816,7 +1915,8 @@
      ],
      "think": "If a cell's membrane were made of a molecule with no water-loving end, what would go wrong?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil, water and soap: why lipids need a two-ended molecule\": clear plastic bottle with a lid, water, cooking oil, dishwashing liquid, spoon and a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1905,7 +2005,8 @@
      ],
      "think": "A food label groups molecules into three lists. What does it leave out about how the food is made or what the food does for a body?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read a food label: the families on a packet\": three food packets or bottles with labels, paper and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2042,7 +2143,8 @@
      "think": "Hot milk and lemon juice made lumps in minutes. Curd took a whole night. What is the same, and what is different?",
      "wait": "Leave the cloth for one hour."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From milk to curd: bacteria turn milk into acid and proteins clump, three days\": milk, spoon of fresh curd from a shop or a home kitchen, clean steel or glass bowls with lids or plates, pan, clean muslin cloth or a tea strainer, measuring cup with millilitres, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2155,7 +2257,8 @@
     "Roast makhana, which is light, and mix it with roasted chana.",
     "Pack a small packet of roasted gram flour mix that can be shaped into balls with a little water on the trail."
    ],
-   "your_turn": "Make your own trek bag from foods at home. Weigh it or add up the grams from the labels. What did you change to make it lighter or to give more lasting energy? Could a very different bag be as good?"
+   "your_turn": "Make your own trek bag from foods at home. Weigh it or add up the grams from the labels. What did you change to make it lighter or to give more lasting energy? Could a very different bag be as good?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A light trek snack bag with energy that lasts\": food labels or packets from the kitchen, paper and a pencil, calculator or a phone, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2865,7 +2968,8 @@
    ],
    "a": 1,
    "why": "The shared chemistry is strong evidence for a shared origin, but how life began is still an open question. Proves goes further than the evidence, and the same chemistry does not make beings the same.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 19
   },
   {
    "t": "mcq",
@@ -2877,7 +2981,8 @@
    ],
    "a": 0,
    "why": "Nobody knows why life chose one hand of the mirror-image forms. The other two questions have been answered by many tests.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 20
   },
   {
    "t": "mcq",
@@ -2901,7 +3006,8 @@
    ],
    "a": 1,
    "why": "The spot shows that fat is likely present and says nothing about how much. A bigger spot could come from more food or harder rubbing.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   }
  ],
  "cards_mins": 20,

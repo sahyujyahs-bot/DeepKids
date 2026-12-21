@@ -42,7 +42,8 @@
     }
    ],
    "art": "A branching tree with living tips labelled orangutan, gorilla, chimpanzee, bonobo and human, and a question mark at the fork where the human and chimpanzee branches part.",
-   "context": "This card says where humans sit among other animals, and why 'we came from chimpanzees' is not what scientists say."
+   "context": "This card says where humans sit among other animals, and why 'we came from chimpanzees' is not what scientists say.",
+   "tier": "req"
   },
   {
    "concept": "How anyone knows the age of a bone or a tool: layers, volcanic ash and carbon",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "The dating methods are checked against each other and against known ages, and they agree. The arguments are about single sites, where layers may have been disturbed.",
    "art": "A cut-away cliff with coloured layers, two grey ash bands with age labels, and a bone lying between the two bands.",
-   "context": "This card explains how ages of millions of years are worked out, so that the dates in later cards mean something."
+   "context": "This card explains how ages of millions of years are worked out, so that the dates in later cards mean something.",
+   "tier": "req"
   },
   {
    "concept": "The oldest fossils of our branch have all been found in Africa",
@@ -85,7 +87,8 @@
     }
    ],
    "art": "A map of Africa with three marked sites in Chad, Kenya and Ethiopia, each with a small bone drawing and an age in millions of years.",
-   "context": "This card gives the fossil evidence that our branch began in Africa, and the honest doubts about that evidence."
+   "context": "This card gives the fossil evidence that our branch began in Africa, and the honest doubts about that evidence.",
+   "tier": "req"
   },
   {
    "concept": "Our relatives walked on two legs long before their brains grew large",
@@ -109,7 +112,8 @@
     }
    ],
    "art": "A small upright skeleton beside a nine-year-old child for scale, and a trail of footprints across grey ash with a volcano far behind.",
-   "context": "This card shows that upright walking came first and big brains much later, using Lucy and the Laetoli footprints."
+   "context": "This card shows that upright walking came first and big brains much later, using Lucy and the Laetoli footprints.",
+   "tier": "req"
   },
   {
    "concept": "Why did our relatives begin to walk upright? Scientists do not agree",
@@ -139,7 +143,8 @@
     }
    ],
    "art": "Four small panels: a walker carrying fruit, a walker under a midday sun, a walker on a long path, and a walker wading in shallow water, each with a question mark.",
-   "context": "This card lays out the rival explanations for upright walking and the evidence for and against each."
+   "context": "This card lays out the rival explanations for upright walking and the evidence for and against each.",
+   "tier": "opt"
   },
   {
    "concept": "Human relatives form a branching bush, and several kinds lived at the same time",
@@ -162,7 +167,8 @@
     }
    ],
    "art": "A bushy branching diagram with many short twigs ending in small skull drawings, several twigs side by side at the same height, and only one twig reaching the top.",
-   "context": "This card replaces the picture of a single line of marching figures with the branching bush that fossils show."
+   "context": "This card replaces the picture of a single line of marching figures with the branching bush that fossils show.",
+   "tier": "rec"
   },
   {
    "concept": "The oldest stone tools are older than the oldest known humans, and nobody knows who made them",
@@ -190,7 +196,8 @@
     }
    ],
    "art": "Two hands striking one cobble with another, a sharp flake flying off, and beside them a row of flakes with a question mark over three different skull drawings.",
-   "context": "This card describes the first stone tools and the open argument about who made them."
+   "context": "This card describes the first stone tools and the open argument about who made them.",
+   "tier": "rec"
   },
   {
    "concept": "The handaxe: one planned shape, made for more than a million years, also near Chennai",
@@ -214,7 +221,8 @@
     }
    ],
    "art": "A teardrop-shaped handaxe drawn from the front and from the side, beside a map of South India with Attirampakkam and Chennai marked.",
-   "context": "This card explains what a handaxe is, why it shows planning, and where the oldest ones in India were found."
+   "context": "This card explains what a handaxe is, why it shows planning, and where the oldest ones in India were found.",
+   "tier": "opt"
   },
   {
    "concept": "Homo erectus walked out of Africa by about 1.8 million years ago, long before our own kind existed",
@@ -237,7 +245,8 @@
     }
    ],
    "art": "A map from East Africa to Java with a dotted trail, dated dots at Georgia, China and Java, and a tall long-legged skeleton beside it.",
-   "context": "This card tells of the first humans to leave Africa, who were not our own species."
+   "context": "This card tells of the first humans to leave Africa, who were not our own species.",
+   "tier": "req"
   },
   {
    "concept": "When did humans begin to use fire? The traces are hard to read",
@@ -264,7 +273,8 @@
     }
    ],
    "art": "A cut-away cave with a small ash lens deep inside, burnt bone fragments beside it, and outside a lightning-lit grass fire for contrast.",
-   "context": "This card shows how scientists tell a campfire from a wildfire, and why the date of the first fire is argued about."
+   "context": "This card shows how scientists tell a campfire from a wildfire, and why the date of the first fire is argued about.",
+   "tier": "rec"
   },
   {
    "concept": "Cooking may have changed human bodies and brains, but the idea is not proven",
@@ -287,7 +297,8 @@
     }
    ],
    "art": "A balance with a brain on one side and a cooking fire, a pounded root and a cut piece of meat on the other, each with a question mark.",
-   "context": "This card presents the idea that cooking fed our large brains, with the evidence and the weak points."
+   "context": "This card presents the idea that cooking fed our large brains, with the evidence and the weak points.",
+   "tier": "opt"
   },
   {
    "concept": "Our own species, Homo sapiens, appears in Africa by about 3 lakh years ago",
@@ -314,7 +325,8 @@
     }
    ],
    "art": "A map of Africa with three dated skull drawings in Morocco, Ethiopia and South Africa, joined by faint dotted lines that cross a green band and a desert band.",
-   "context": "This card says when and where our own species first appears, and why 'one birthplace' is now doubted."
+   "context": "This card says when and where our own species first appears, and why 'one birthplace' is now doubted.",
+   "tier": "req"
   },
   {
    "concept": "DNA from living people points to Africa too, and shows that all humans are close cousins",
@@ -340,7 +352,8 @@
     }
    ],
    "art": "A world map with a row of jars along a route from Africa to Australia and the Americas, each jar holding fewer colours of beads than the one before.",
-   "context": "This card gives the DNA evidence for an African origin, and the rival 'many regions' view at its strongest."
+   "context": "This card gives the DNA evidence for an African origin, and the rival 'many regions' view at its strongest.",
+   "tier": "req"
   },
   {
    "concept": "Art and symbols began in Africa far earlier than the famous cave paintings of Europe",
@@ -367,8 +380,9 @@
      "explanation": "Body paint, songs, dances, baskets, wooden carvings and drawings in sand leave nothing behind. Stone and shell are a tiny, hard part of what people made. So the first art we find is certainly not the first art."
     }
    ],
-   "art": "A piece of red ochre with criss-cross lines, a string of small shell beads, and a cave wall with a painted pig and three small figures.",
-   "context": "This card dates the beginnings of art and symbols, and shows why the old 'sudden start in Europe' story fell."
+   "art": "A piece of red ochre with criss-cross lines, a string of small shell beads, and a cave wall with a painted pig and three small figures. Each is drawn separately and labelled.",
+   "context": "This card dates the beginnings of art and symbols, and shows why the old 'sudden start in Europe' story fell.",
+   "tier": "opt"
   },
   {
    "concept": "Who painted, and who hunted? Old pictures of early life were partly guesses",
@@ -395,7 +409,8 @@
     }
    ],
    "art": "A cave wall with red hand stencils of different sizes, including a very small one high up, and a question mark where a painter would stand.",
-   "context": "This card asks what evidence there is for who did which work among early people, and shows a debate still running."
+   "context": "This card asks what evidence there is for who did which work among early people, and shows a debate still running.",
+   "tier": "rec"
   },
   {
    "concept": "How people spread from Africa to every continent, a few kilometres in each generation",
@@ -419,7 +434,8 @@
     }
    ],
    "art": "A world map with arrows spreading from East Africa, each arrow labelled with a rough date, and small rafts on the sea between Asia and Australia.",
-   "context": "This card traces the spread of our species across the world with dates, and shows that slow steps add up."
+   "context": "This card traces the spread of our species across the world with dates, and shows that slow steps add up.",
+   "tier": "rec"
   },
   {
    "concept": "When did our species first reach India? Stone tools under volcanic ash started an argument",
@@ -447,7 +463,8 @@
     }
    ],
    "art": "A dig wall at Jwalapuram with a pale band of ash across the middle, stone tools drawn both below and above the band.",
-   "context": "This card shows the Indian evidence for the arrival of our species, and why two careful teams read it differently."
+   "context": "This card shows the Indian evidence for the arrival of our species, and why two careful teams read it differently.",
+   "tier": "opt"
   },
   {
    "concept": "Our species met other kinds of humans on the way, and nobody knows why only we remain",
@@ -474,7 +491,8 @@
     }
    ],
    "art": "A map of Europe and Asia with four different human figures in four regions, and dotted arrows of newcomers arriving from the south-west.",
-   "context": "This card says that our species shared the world with other humans, and gives the main ideas for why they are gone."
+   "context": "This card says that our species shared the world with other humans, and gives the main ideas for why they are gone.",
+   "tier": "opt"
   },
   {
    "concept": "Skin colour and other visible differences are recent and involve few genes. They do not sort people into kinds",
@@ -501,7 +519,8 @@
     }
    ],
    "art": "A world map shaded by strength of sunlight, with a band of children's faces below it whose skin shades change smoothly with no dividing line.",
-   "context": "This card explains why peoples look different, and why those differences do not divide humans into kinds or ranks."
+   "context": "This card explains why peoples look different, and why those differences do not divide humans into kinds or ranks.",
+   "tier": "req"
   },
   {
    "concept": "What makes humans different from other animals? There is no agreed answer",
@@ -524,7 +543,8 @@
     }
    ],
    "art": "A chain of hands passing objects along: a stone flake, a handaxe, a clay pot, a pencil and a phone, with a chimpanzee hand passing a nut and stone at the start.",
-   "context": "This card asks what, if anything, sets humans apart, and shows that every proposed line has been crossed by other animals."
+   "context": "This card asks what, if anything, sets humans apart, and shows that every proposed line has been crossed by other animals.",
+   "tier": "opt"
   },
   {
    "concept": "There was no first human. 'Human' is a word without a sharp edge",
@@ -556,7 +576,8 @@
     }
    ],
    "art": "A long strip shading from red to blue with a child's finger hovering over the middle, unable to find a dividing line.",
-   "context": "This card shows that science cannot point to a first human, and sets out how different traditions answer the question of our beginning."
+   "context": "This card shows that science cannot point to a first human, and sets out how different traditions answer the question of our beginning.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1008,7 +1029,7 @@
    "term": "Neanderthal",
    "meaning": "A kind of human who lived in Europe and western Asia until about 40,000 years ago. Neanderthals were cousins of our species and not our ancestors.",
    "example": "Most people outside Africa carry about 1 to 2 of every 100 parts of their DNA from Neanderthals.",
-   "art": "A sturdy human figure standing in a cold, rocky landscape."
+   "art": "PERSON: a sturdy, short, broad-chested human figure with a heavy brow, wrapped in furs and standing in a cold rocky landscape with snow patches. A wooden spear leans nearby. Label: NEANDERTHAL."
   },
   {
    "term": "Denisovan",
@@ -1038,7 +1059,7 @@
    "term": "ice age",
    "meaning": "A long cold period when huge sheets of ice cover much of the land. The last one ended about 12,000 years ago.",
    "example": "During the last ice age so much water was frozen that the sea stood about 120 metres lower.",
-   "art": "A coastline with thick ice on the north and a lower sea line far out."
+   "art": "A coastline map view with thick white ice on the north and a lower sea line far out beyond the present shore, marked by a dashed line. The land stretches further out. Labels: ICE, OLD SEA LINE."
   },
   {
    "term": "sea level",
@@ -1254,7 +1275,8 @@
      "parent": "This is the point to say what the test cannot tell. It shows what a small group takes with it. It does not show who went where, or when.",
      "think": "If a group from the far end of the journey met a group from home again, what would happen to the variety?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Handful Test: what happens to variety when a group travels on\": 8 kinds of dry seeds that look different, 2 steel bowls or deep plates, cloth or scarf, plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1350,7 +1372,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Layers in a tumbler: when was it buried?\": clear plastic tumbler or jar, about 4 kinds of dry grain or dal, pinch of flour or rava, button or a small piece of folded paper, spoon and two small paper flags on toothpicks or strips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1438,7 +1461,8 @@
      "think": "The Laetoli trail was left about 3.7 million years ago and is still there. What helped it last?"
     }
    ],
-   "safety": "Flour on paper is slippery. Walk slowly with a grown-up beside you and a wall or chair to hold. Skip the hopping if the floor is tiled."
+   "safety": "Flour on paper is slippery. Walk slowly with a grown-up beside you and a wall or chair to hold. Skip the hopping if the floor is tiled.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Trail detectives: what a footprint can tell\": large tray, about 2 cups of flour or atta, ruler or a measuring tape, paper and a pencil, towel and a dustpan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1519,7 +1543,8 @@
      "adult": false,
      "think": "Who taught you the first skill you remember, and who taught them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A handaxe from soap: shaping by taking away\": 1 new bar of soap, plastic spoon, pencil, sheet of newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1597,7 +1622,8 @@
      "adult": false,
      "think": "If our stencils were found in 50,000 years, what would a scientist guess about us, and what would they miss?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A hand stencil: what can a hand show?\": sheets of plain paper, poster paint or watercolour in red or brown, sponge or a small cloth pad, ruler, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1671,7 +1697,8 @@
      "adult": false,
      "think": "If you could leave only one thing for a digger in 50,000 years, what would you leave, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What would still be there in 50,000 years?\": 12 small things or slips of paper, two sheets of paper labelled 'might be found' and 'would be gone'. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1798,7 +1825,8 @@
      "parent": "The dates are 'at least' or 'about', and the dates in India are argued about. Say so.",
      "think": "The walkers never knew they were making a journey round the world. What else do we do in small steps that adds up to something big?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our long walk: a map of the route from Africa\": world map, piece of string or thread about 50 centimetres long, ruler, coloured pencils and paper, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1903,7 +1931,8 @@
     "Wrap a strip of cloth tightly over the thread lashing and tie it off, so the cloth fills the gaps and stops the scraper from rocking.",
     "Weave the thread through two holes in the scraper as well as round it."
    ],
-   "your_turn": "Design your own way to hold the scraper, and test it with the scrape and hang tests. What did you change that made it hold better? Which is more important, the knot or the shape of the join?"
+   "your_turn": "Design your own way to hold the scraper, and test it with the scrape and hang tests. What did you change that made it hold better? Which is more important, the knot or the shape of the join?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hafting: tie a scraper to a handle that does not wobble\": wooden spoon handle, strip of stiff card or a plastic lid about 6 centimetres long as the scraper, about 1 metre of cotton thread or string, lump of atta dough or play dough on a plate, small bag holding roughly 300 grams of rice, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1934,7 +1963,11 @@
      "items": [
       {
        "f": "A skull found in Chad, named Toumaï",
-       "b": "About 7 million years ago"
+       "b": "About 7 million years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leg bones found in Kenya by Brigitte Senut and Martin Pickford",
@@ -1946,7 +1979,11 @@
       },
       {
        "f": "Footprints in damp volcanic ash at Laetoli, Tanzania",
-       "b": "About 3.7 million years ago"
+       "b": "About 3.7 million years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lucy, a small adult who walked upright, from Ethiopia",
@@ -1966,7 +2003,11 @@
       },
       {
        "f": "The oldest handaxes, found in Kenya",
-       "b": "About 1.76 million years ago"
+       "b": "About 1.76 million years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Handaxes in the lowest layers at Attirampakkam, near Chennai",
@@ -1982,7 +2023,11 @@
       },
       {
        "f": "Fire hearths become common across many sites",
-       "b": "About 4 lakh years ago"
+       "b": "About 4 lakh years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The skulls of Jebel Irhoud in Morocco, the oldest placed in our species",
@@ -1990,7 +2035,11 @@
       },
       {
        "f": "Roasted root vegetables at Border Cave, South Africa",
-       "b": "About 1.7 lakh years ago"
+       "b": "About 1.7 lakh years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shell beads from Morocco, reported to be this old",
@@ -2002,7 +2051,11 @@
       },
       {
        "f": "Shell beads and engraved ochre at Blombos Cave",
-       "b": "About 75,000 years ago"
+       "b": "About 75,000 years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A painting of a wild pig on the island of Sulawesi",
@@ -2014,7 +2067,11 @@
       },
       {
        "f": "The painted caves of France",
-       "b": "About 36,000 years ago"
+       "b": "About 36,000 years ago",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "People in the Americas",
@@ -2026,7 +2083,11 @@
       },
       {
        "f": "Voyagers in canoes reach New Zealand",
-       "b": "About 750 years ago, between 1250 CE and 1300 CE"
+       "b": "About 750 years ago, between 1250 CE and 1300 CE",
+       "img": {
+        "src": "media/cards/human-origins-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

@@ -115,7 +115,8 @@
     }
    ],
    "art": "Two thought bubbles over a child: one with six neat faces in boxes, one with many blended colours swirling together.",
-   "context": "This card is about what a feeling is. Scientists agree on a lot, but they still argue about this."
+   "context": "This card is about what a feeling is. Scientists agree on a lot, but they still argue about this.",
+   "tier": "req"
   },
   {
    "concept": "A feeling happens in your whole body",
@@ -129,7 +130,8 @@
    ],
    "perspectives": [],
    "art": "A child jumping at a pressure cooker whistle, with small labels: heart beats faster, breath quickens, muscles ready.",
-   "context": "This card explains what happens in your body when you feel a strong feeling."
+   "context": "This card explains what happens in your body when you feel a strong feeling.",
+   "tier": "req"
   },
   {
    "concept": "How a face shows a feeling",
@@ -143,7 +145,8 @@
    ],
    "perspectives": [],
    "art": "A face drawn three times with arrows: surprise (eyebrows up, eyes wide), fear (eyebrows up and pulled together, lips stretched), anger (eyebrows down and together).",
-   "context": "This card explains how the muscles of the face make the shapes we read as feelings."
+   "context": "This card explains how the muscles of the face make the shapes we read as feelings.",
+   "tier": "rec"
   },
   {
    "concept": "Reading feelings is a guess, so we ask",
@@ -157,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "A girl with a frowning face sitting alone on a school bench, and another girl walking up to her with a speech bubble: 'Are you all right?'",
-   "context": "This card explains why a face is only a clue, and what to do about it."
+   "context": "This card explains why a face is only a clue, and what to do about it.",
+   "tier": "rec"
   },
   {
    "concept": "What keeps you well",
@@ -171,7 +175,8 @@
    ],
    "perspectives": [],
    "art": "A 24-hour circle divided into coloured parts: sleep, school, play, meals, family time.",
-   "context": "This card is about well-being: what your body and your feelings need to stay well."
+   "context": "This card is about well-being: what your body and your feelings need to stay well.",
+   "tier": "req"
   },
   {
    "concept": "Kindness, respect and friendship",
@@ -184,8 +189,9 @@
     "Two friends agree to take turns picking the game."
    ],
    "perspectives": [],
-   "art": "A small toddler handing a dropped clothes peg back to a grown-up who is smiling.",
-   "context": "This card is about kindness, respect and friendship, and what scientists have found about them."
+   "art": "PERSON: A small toddler holds out a dropped clothes peg to a smiling grown-up who bends down to take it. Plain room, a few pegs on the floor. Simple scene.",
+   "context": "This card is about kindness, respect and friendship, and what scientists have found about them.",
+   "tier": "rec"
   },
   {
    "concept": "Do animals have feelings?",
@@ -207,7 +213,8 @@
     }
    ],
    "art": "A happy dog wriggling at a front door as a girl comes home with a school bag.",
-   "context": "This card is about whether other animals have feelings like ours."
+   "context": "This card is about whether other animals have feelings like ours.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -486,7 +493,8 @@
      "think": "If faces can be mixed up so easily, how do you know what a friend is feeling at school?",
      "parent": "A good answer has three parts. What they found: 'Happy is easy, but scared and surprised get mixed up.' What shows it: the ticks and crosses in the table. Why it happened: both faces lift the eyebrows. Let your child say it in their own words."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Face Test: which feelings can we read, and from which half of the face?\": 6 small paper cards, notebook or a thick book, pencil and the results table drawn in a notebook, steel bowl or a cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -583,7 +591,8 @@
      "think": "When you catch someone's yawn, do you decide to do it?",
      "parent": "Most people say no. A caught yawn comes by itself, the way your heart jumps at a loud noise. You do not choose it. That is one reason scientists think yawns link to how our brains copy each other."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch a Yawn: can watching someone yawn make you yawn?\": clock or phone timer, pencil and the table in a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -650,7 +659,8 @@
      ],
      "parent": "Every feeling has a job. Fear keeps us safe, anger tells us something is unfair, sadness tells others we need comfort. The feeling is never wrong. What we do with it can be kind or unkind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Feelings Can You Name?\": sheet of paper and crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -725,7 +735,8 @@
      }
     }
    ],
-   "problem": "People say you can tell a real smile from a polite one by looking at the eyes and cheeks. You will test this. The smiler will hide their mouth behind a notebook, and the guesser will look only at the eyes and cheeks."
+   "problem": "People say you can tell a real smile from a polite one by looking at the eyes and cheeks. You will test this. The smiler will hide their mouth behind a notebook, and the guesser will look only at the eyes and cheeks.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Real Smile or Polite Smile?\": notebook, 10 small paper slips: 5 saying REAL and 5 saying POLITE, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -794,7 +805,8 @@
      ]
     }
    ],
-   "problem": "A feeling is not only in your head. Your body changes too. You will remember four feelings and colour in where in your body you felt each one. Then you will compare your maps with someone else's."
+   "problem": "A feeling is not only in your head. Your body changes too. You will remember four feelings and colour in where in your body you felt each one. Then you will compare your maps with someone else's.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Do You Feel It? A body map of feelings\": 4 simple outlines of a body drawn on paper, red and blue crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -863,7 +875,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Navarasa: nine feelings in Indian dance\": 9 paper slips, mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -938,7 +951,8 @@
      ]
     }
    ],
-   "problem": "When a feeling gets very big, it is hard to think clearly. Scientists have found that putting a feeling into words often makes it smaller. You will practise three steps: stop, name the feeling, and choose what to do."
+   "problem": "When a feeling gets very big, it is hard to think clearly. Scientists have found that putting a feeling into words often makes it smaller. You will practise three steps: stop, name the feeling, and choose what to do.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Stop, Name, Choose: what to do with a big feeling\": strip of paper about 30 cm long, clothes peg, crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1007,7 +1021,8 @@
       "why": "From 10 at night to 6 in the morning is 8 hours. Children aged 6 to 12 need about 9 to 12 hours. Picking 'adults sleep 8 hours' is a common mix-up: growing children need more sleep than adults."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Well-being Circle: one day in 24 hours\": steel plate, paper and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1237,7 +1252,8 @@
      ]
     }
    ],
-   "problem": "Scientists have found that being kind often makes the giver happier. You will test this for one week. Each day you will do one kind act, and rate how you feel before and after it."
+   "problem": "Scientists have found that being kind often makes the giver happier. You will test this for one week. Each day you will do one kind act, and rate how you feel before and after it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Kindness Week\": notebook page with a table, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1304,7 +1320,8 @@
      "think": "When a feeling gets very big, your heart beats fast and your breath is quick. Which part of your calm corner helps your body slow down again?",
      "parent": "A good answer names a part of the corner and says what it does. A soft cushion helps the body relax. A calm bottle gives the eyes something slow to watch. A breathing card reminds you to breathe slowly. Slow breathing tells the body it is safe, so the heart and breath slow down again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Calm Corner in a Small Flat\": bedsheet or dupatta, cushions or a folded blanket, paper and crayons, small plant or a shell, clear plastic bottle with water and a pinch of glitter. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1373,7 +1390,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feelings Without Words\": paper or card, crayons, string or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

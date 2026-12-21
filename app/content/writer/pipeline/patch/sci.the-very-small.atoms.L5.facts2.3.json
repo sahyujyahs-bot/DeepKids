@@ -1,0 +1,34 @@
+{
+ "unit": "sci.the-very-small.atoms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "Fletcher wrote that he left a talk with Millikan thinking he had suggested oil, because oil drops do not dry up as water drops do. He added that it is hard to be sure who said what, and Millikan told it differently. Fletcher built the first working apparatus, with a perfume sprayer and watch oil. His name was left off the main paper. His own account was published in 1982 CE, after his death."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Soddy described his finding to her during a visit to his wife's family, and she suggested the Greek word isotope, 'same place'. The name is hers."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "If the two charges differed even slightly, every atom would carry a small leftover charge. Experimenters sent streams of atoms through strong electric fields and looked for a sideways push. They found none. Others listened for sound in a sealed tank of gas while an electric field was switched on and off. The best tests find no leftover charge down to about a thousandth of a billionth of a billionth of one electron's charge. Nobody has a theory that explains why two such different particles carry exactly opposite charges."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Ancient text that still needs a reader of the text: the Jain Tattvartha Sutra chapter 5 reading (touch, taste, smell and colour; 'smooth' and 'rough'). The Wikipedia pages on the Tattvartha Sutra and on atomism do not give it (one page confirms only 'all atoms of one kind, joined in different ways'). The Heart Sutra line and Democritus as Aristotle reported him (Metaphysics, book 1) are now confirmed.",
+    "Home trials not yet done: a hair wound 30 times should give a coil of about 1.5 to 3 millimetres, the dotted beans should give 6 to 14 dot-up in 20 tosses, and the map scale of 2 kilometres for an atom with a 2 centimetre proton. The oil drop values in the activity are made-up round multiples of 1.6.",
+    "The deep-yellow street lamp is described as a sodium lamp (older low-pressure sodium type); a parent may confirm which lamps near home are of that kind."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check after the rewrite (12 Dec 2026): 33 confirmed, 3 corrected, 0 softened, 3 left. Corrected: who chose the oil (Fletcher's own account is unsure, and Millikan's differs), Margaret Todd's suggestion (a drawing-room talk, not a dinner), and the limit on an atom's leftover charge (about ten to the minus 21 of an electron's charge)."
+  }
+ ]
+}

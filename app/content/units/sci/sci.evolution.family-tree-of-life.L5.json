@@ -137,7 +137,8 @@
     "A rohu fish alive today is no more 'ancient' than you are. Your line and the rohu's line parted about 435 million years ago, and both have changed ever since."
    ],
    "perspectives": [],
-   "art": "The same tree of four animals drawn twice, with one fork flipped in the second drawing and an equals sign between the two."
+   "art": "The same tree of four animals drawn twice, with one fork flipped in the second drawing and an equals sign between the two.",
+   "tier": "req"
   },
   {
    "concept": "Building a tree from bodies: look for shared new features",
@@ -150,7 +151,8 @@
     "Dolphin calves are born with a few whiskers on the snout, which soon fall out. Even this small trace of hair marks the dolphin as a mammal."
    ],
    "perspectives": [],
-   "art": "A table with a shark, a dolphin and a cow down the side and features across the top, with ticks showing that the dolphin and the cow share lungs, milk and hair."
+   "art": "A table with a shark, a dolphin and a cow down the side and features across the top, with ticks showing that the dolphin and the cow share lungs, milk and hair.",
+   "tier": "req"
   },
   {
    "concept": "Choosing between trees: count the changes",
@@ -163,7 +165,8 @@
     "A computer can count changes on millions of possible trees. With 10 groups there are more than 34 million possible trees."
    ],
    "perspectives": [],
-   "art": "Three small trees of a shark, a dolphin and a cow, each with tick marks on the branches and a total written below: 14, 10 and 16."
+   "art": "Three small trees of a shark, a dolphin and a cow, each with tick marks on the branches and a total written below: 14, 10 and 16.",
+   "tier": "req"
   },
   {
    "concept": "Building a tree from DNA",
@@ -176,7 +179,8 @@
     "During the COVID-19 years, scientists read the virus's sequence from patients all over the world. They drew its family tree week by week, and so could see where each new variant had come from."
    ],
    "perspectives": [],
-   "art": "Three rows of DNA letters lined up one above another, with a short coloured block inserted at the same place in two of the rows."
+   "art": "Three rows of DNA letters lined up one above another, with a short coloured block inserted at the same place in two of the rows.",
+   "tier": "req"
   },
   {
    "concept": "The molecular clock: chance mistakes that keep time",
@@ -189,7 +193,8 @@
     "A new baby has some dozens of new mutations that neither parent had. One study of families in Iceland, published in 2012, counted them directly."
    ],
    "perspectives": [],
-   "art": "Two family lines drawn as two rows of squares running away from one starting square, each line gaining a few more coloured squares at every step."
+   "art": "Two family lines drawn as two rows of squares running away from one starting square, each line gaining a few more coloured squares at every step.",
+   "tier": "rec"
   },
   {
    "concept": "Setting the clock: a known date, and an honest range",
@@ -202,7 +207,8 @@
     "The purple frog of the Western Ghats and the tiny frogs of the Seychelles islands split about 131 million years ago, by the clock. India and the Seychelles broke apart about 65 million years ago. So the two frog families were already separate, and both rode the drifting land."
    ],
    "perspectives": [],
-   "art": "A time line with a fossil pinned at one known date, and a bracket around a second, undated fork showing a range of possible dates."
+   "art": "A time line with a fossil pinned at one known date, and a bracket around a second, undated fork showing a range of possible dates.",
+   "tier": "rec"
   },
   {
    "concept": "Fast genes, slow genes and clocks that run at different speeds",
@@ -228,7 +234,8 @@
      "explanation": "Both are partly right. The clock gives a wide range for such old dates, and the range should be stated every time."
     }
    ],
-   "art": "Two strips of twelve squares: one almost completely coloured in, and one with only three coloured squares."
+   "art": "Two strips of twelve squares: one almost completely coloured in, and one with only three coloured squares.",
+   "tier": "rec"
   },
   {
    "concept": "Surprising cousins",
@@ -242,7 +249,8 @@
     "In your kitchen, the tomato's closest relative is the potato. Brinjal comes next and chilli after that. All four belong to one plant family."
    ],
    "perspectives": [],
-   "art": "Four pairs joined by forks: a whale with a hippo, a dugong with an elephant, a crocodile with a crow, and a tomato with a potato."
+   "art": "Four pairs joined by forks: a whale with a hippo, a dugong with an elephant, a crocodile with a crow, and a tomato with a potato.",
+   "tier": "rec"
   },
   {
    "concept": "When genes disagree with each other",
@@ -255,7 +263,8 @@
     "When two splits are far apart in time, nearly every gene gives the same tree."
    ],
    "perspectives": [],
-   "art": "A wide tree of gorilla, chimpanzee and human drawn as a hollow tube, with a thin coloured line inside that joins the human and the gorilla first."
+   "art": "A wide tree of gorilla, chimpanzee and human drawn as a hollow tube, with a thin coloured line inside that joins the human and the gorilla first.",
+   "tier": "rec"
   },
   {
    "concept": "Trees of anything that is copied",
@@ -268,7 +277,8 @@
     "A message passed along a line of whispering children changes a little at each child. The last versions on two branches of the line share the early changes."
    ],
    "perspectives": [],
-   "art": "Three hand-written notebooks open at the same page, with the same odd numbering circled in two of them."
+   "art": "Three hand-written notebooks open at the same page, with the same odd numbering circled in two of them.",
+   "tier": "opt"
   },
   {
    "concept": "Two clocks made of chance: DNA and radioactive atoms",
@@ -281,7 +291,8 @@
     "A tossed coin is chance each time. A thousand tossed coins give very nearly 500 heads."
    ],
    "perspectives": [],
-   "art": "A layer of grey volcanic ash above and below a fossil bone in a cliff, with a small strip of coloured DNA squares drawn beside the bone."
+   "art": "A layer of grey volcanic ash above and below a fossil bone in a cliff, with a small strip of coloured DNA squares drawn beside the bone.",
+   "tier": "opt"
   },
   {
    "concept": "The frontier: the first fork of the animals, and the root of the whole tree",
@@ -303,7 +314,8 @@
      "explanation": "Comb jelly DNA has changed very fast, and fast-changing branches are easily misplaced by tree-building methods. The result should be repeated with more species."
     }
    ],
-   "art": "A tree whose lowest fork is drawn twice in dotted lines, once with a sponge branching first and once with a comb jelly branching first, and a question mark between them."
+   "art": "A tree whose lowest fork is drawn twice in dotted lines, once with a sponge branching first and once with a comb jelly branching first, and a question mark between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -476,15 +488,27 @@
      "items": [
       {
        "f": "A chimpanzee",
-       "b": "About 6.5 million years ago. Chimpanzees and bonobos are our closest living relatives."
+       "b": "About 6.5 million years ago. Chimpanzees and bonobos are our closest living relatives.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-00.jpg",
+        "credit": "Wairambar Rainforest, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A gorilla",
-       "b": "About 8.7 million years ago."
+       "b": "About 8.7 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-01.jpg",
+        "credit": "Tony King, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "An orangutan",
-       "b": "About 15.6 million years ago."
+       "b": "About 15.6 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-02.jpg",
+        "credit": "Pirataber, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A bonnet macaque, the monkey of South Indian towns",
@@ -496,7 +520,11 @@
       },
       {
        "f": "A house rat",
-       "b": "About 84 million years ago. Squirrels and mice share this date, because all rodents are on one branch."
+       "b": "About 84 million years ago. Squirrels and mice share this date, because all rodents are on one branch.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-05.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A street dog",
@@ -504,7 +532,11 @@
       },
       {
        "f": "An elephant",
-       "b": "About 97 million years ago. The dugong shares this date."
+       "b": "About 97 million years ago. The dugong shares this date.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-07.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A kangaroo",
@@ -516,11 +548,19 @@
       },
       {
        "f": "A house crow",
-       "b": "About 319 million years ago. Crocodiles, lizards, snakes and turtles share this date."
+       "b": "About 319 million years ago. Crocodiles, lizards, snakes and turtles share this date.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-10.jpg",
+        "credit": "avocat, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A frog",
-       "b": "About 352 million years ago."
+       "b": "About 352 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-11.jpg",
+        "credit": "Viral joshi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A rohu fish",
@@ -528,15 +568,27 @@
       },
       {
        "f": "A shark",
-       "b": "About 460 million years ago. A rohu is a closer relative of yours than of a shark."
+       "b": "About 460 million years ago. A rohu is a closer relative of yours than of a shark.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-13.jpg",
+        "credit": "Michel Frisch, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A starfish",
-       "b": "About 630 million years ago. The range is wide: about 590 to 660."
+       "b": "About 630 million years ago. The range is wide: about 590 to 660.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-14.jpg",
+        "credit": "Stephanie Tran, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A jellyfish",
-       "b": "About 680 million years ago. The range is wide: about 630 to 730."
+       "b": "About 680 million years ago. The range is wide: about 630 to 730.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-15.jpg",
+        "credit": "Falk Viczian Solarboot-Projekte gGmbH, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A honeybee",
@@ -544,15 +596,27 @@
       },
       {
        "f": "A sea sponge",
-       "b": "About 750 million years ago. The range is about 700 to 800."
+       "b": "About 750 million years ago. The range is about 700 to 800.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-17.jpg",
+        "credit": "Shaunak Modi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A mushroom",
-       "b": "About 1,200 million years ago. The range is wide: about 1,100 to 1,300."
+       "b": "About 1,200 million years ago. The range is wide: about 1,100 to 1,300.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-18.jpg",
+        "credit": "Surya, CC0, via iNaturalist"
+       }
       },
       {
        "f": "A banyan tree",
-       "b": "About 1,450 million years ago. Rice and every other green plant share this date. The range is about 1,200 to 1,700."
+       "b": "About 1,450 million years ago. Rice and every other green plant share this date. The range is about 1,200 to 1,700.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-19.jpg",
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+       }
       }
      ]
     },
@@ -1017,7 +1081,8 @@
      "think": "If you rolled a strip for 500 rounds, nearly every square would be coloured. What could your clock tell you then?",
      "context": "This is the last step of the Dice Clock Test. You say what your counts show about chance and time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dice Clock Test: can chance mistakes tell time?\": one die, squared paper, steel tumbler, scissors, pencil and one colour pencil or sketch pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1183,7 +1248,8 @@
      "think": "Is there one gene that would be a good clock for every question?",
      "context": "This is the last step of Fast Gene, Slow Gene. You compare the two lines and say which gene suits which question."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fast Gene, Slow Gene: is a faster clock always a better clock?\": one die, chits numbered 1, steel tumbler, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1253,7 +1319,8 @@
      "parent": "The answers, with dates from the TimeTree database. 1: the cow. Dolphin and cow split about 57 million years ago, dolphin and shark about 460 million. 2: the crocodile, at about 243 million years. Crow and bat split about 319 million years ago. 3: the elephant, at about 61 million years. Dugong and dolphin split about 97 million years ago. 4: the hen, at about 243 million years, against about 281 million for the lizard. 5: the dog, at about 79 million years, against about 89 million for the rat. 6: the whale, at about 53 million years, against about 59 million for the pig. Keep the page. The rest of the unit answers the question.",
      "context": "This is the last step of Cousins by Looks. Here you compare your guesses with what scientists found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cousins by Looks: six guesses to keep\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1400,7 +1467,8 @@
      "think": "Your eyes and an octopus's eyes work in a similar way. Would you count that as a shared new feature or a lookalike? How could you find out?",
      "context": "This is the last step of Fewest Changes. Here you find out what happens when a tree is built from too few features."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fewest Changes: three possible trees for a shark, a dolphin and a cow\": notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1486,7 +1554,8 @@
      "parent": "2007, an ear from Kashmir. The geologist A. Ranga Rao had collected fossil-bearing rocks at Kalakot in Kashmir years before. After his death, his widow gave the rocks to Hans Thewissen. A skull broke during cleaning and showed a thick ear bone known only from whales. The animal, Indohyus, was a deer-like wader the size of a fox. Sunil Bajpai and B. N. Tiwari were among the Indian scientists on the team. The scientists of 1966 reasoned well from what they had. Teeth were the only evidence then.",
      "context": "This is the last step of the Whale Case. Here you add a fossil from Kashmir and look back at how your answer changed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Whale Case: four pieces of evidence, in the order they arrived\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1563,7 +1632,8 @@
      "parent": "One answer is (orangutan, ((chimpanzee, human), gorilla)). Any order is fine if the same members sit inside each pair of brackets.",
      "context": "This is the last step of Bracket Trees. Here you check that the order of the tips does not change who is related to whom."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bracket Trees: same tree or different tree?\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1652,7 +1722,8 @@
      "think": "A tomato and you are relatives too. On this scale, the fork would be about 14.5 metres to the left of your paper. Why so far?",
      "context": "This is the last step of the Brinjal Family on a Ruler. Here you read your time tree and compare it with your guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Brinjal Family on a Ruler: a time tree from the kitchen\": one tomato, knife and a chopping board, sheet of plain paper turned sideways. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1753,7 +1824,8 @@
      "parent": "On this scale the dog and cat fork is 2.7 centimetres back. The human and bird fork is about 16 centimetres back, and the plant fork is about 73 centimetres back. The recent forks crowd together at the right. That crowding is real: most of the tree's history lies before the animals we know appeared.",
      "context": "This is day 3 of Ten Neighbours on One Time Tree. Here you draw the family tree of your neighbours to scale."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Neighbours on One Time Tree\": old newspaper sheets taped end, ruler or measuring tape, phone or computer, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1849,7 +1921,8 @@
      "parent": "If the threads are made to scale, the crow and crocodile threads are about 24 centimetres long. Many families will prefer 1 centimetre for 20 million years.",
      "context": "This is the last step of the Cousin Mobile challenge. Here you check what spinning does and plan an improvement."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cousin Mobile: a hanging tree that stays true when it turns\": five thin sticks from a coconut-leaf broom, sewing thread, six paper tags and a pencil, tape and scissors, door handle or a hanger. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

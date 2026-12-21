@@ -15,6 +15,14 @@
   "src": "media/img/sci.materials.what-is-it-made-of.L3/expl.11.webp",
   "drawn": true
  },
+ "expl.12": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.13": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/expl.2.webp",
   "drawn": true
@@ -42,6 +50,10 @@
  "expl.8": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/flow.a1.webp",
@@ -101,6 +113,10 @@
  },
  "intro": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/intro.webp",
+  "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/roots.0.webp",
   "drawn": true
  },
  "setup.a1.0": {
@@ -291,6 +307,14 @@
   "src": "media/img/sci.materials.what-is-it-made-of.L3/setup.p1.3.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/story.0.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/story.5.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/summary.webp",
   "drawn": true
@@ -351,8 +375,16 @@
   "src": "media/img/sci.materials.what-is-it-made-of.L3/term.20.webp",
   "drawn": true
  },
+ "term.21": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/term.21.webp",
+  "drawn": true
+ },
  "term.22": {
   "src": "media/img/sci.materials.what-is-it-made-of.L3/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.materials.what-is-it-made-of.L3/term.23.webp",
   "drawn": true
  },
  "term.3": {

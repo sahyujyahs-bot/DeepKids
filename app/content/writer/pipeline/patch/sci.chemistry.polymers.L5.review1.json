@@ -1,0 +1,280 @@
+{
+ "unit": "sci.chemistry.polymers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "'Half of them have no number,' said Mariyamma. 'Close your eyes.' Something crackled sharply beside his ear. 'That is a water bottle. It crackles hard.' Then came a soft, dull rustle. 'Milk packet. It rustles softly.' Then a noise like stiff paper. 'Biscuit wrapper.'"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "Mariyamma, Kaveri and Farhan are made up, and so is this dry waste centre. These facts are real. Bengaluru has dry waste collection centres, many run by waste-pickers, and the city has given identity cards to waste-pickers. Skilled sorters tell plastics apart by sound, feel and whether they float. Bottle plastic sinks in water, and milk-packet plastic floats. Packets made of several layers stuck together, such as most chips packets, are very hard to recycle and fetch little or nothing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "In Bengaluru, the city has given identity cards to waste-pickers. The organisation Hasiru Dala, whose name means 'green force', helps waste-pickers run dry waste centres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Plastic that is collected can be used again, and in India people do most of the collecting by hand. Between about 15 lakh and 40 lakh people work as waste-pickers. Many are women, and many are from Dalit communities. They pull bottles, milk packets and buckets out of mixed rubbish, sort them by kind, and sell them to dealers who sell to recycling factories. Because of their work, India is reported to recycle a larger share of its plastic bottles than many rich countries do. The work is hard and often unsafe. Unions and cooperatives of waste-pickers ask for identity cards, gloves, fair prices and a place in the city's official waste system."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Old cinema film was made of celluloid, which catches fire easily. Many early Indian films have been lost, some of them in fires for this reason."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Writers on the history of plastic, such as Susan Freinkel in her 2011 book 'Plastic: A Toxic Love Story'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "The particles are everywhere, they do not go away, and their amount in the environment keeps rising. Waiting for full proof of harm means that a harm, once proved, could not be undone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Those small bits have a name. In 2004 the marine scientist Richard Thompson called them microplastics. Since then they have been found in snow near the top of Mount Everest and in mud from the deepest sea trench. They have also been found in salt, in tap water and in human blood. A great many come from car tyres wearing down on roads and from synthetic clothes in the wash. What they do inside a body is still being studied. So far there is clear evidence of harm to some small sea animals at high doses, and early signs in people that need checking. Scientists agree that less is better. They do not yet know how much harm there is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "If melting spoils the chains, why not take them apart completely and start again? That is chemical recycling. It works best on polymers with a link that can be cut, such as the polyester of bottles. In 2016 a team in Japan led by Shosuke Yoshida found bacteria living on plastic at a bottle recycling yard in the city of Sakai. These bacteria make two enzymes that cut bottle polyester into its two monomers, and they feed on the monomers. Chemists have since reshaped such enzymes to work much faster. A pilot plant in France has used one to turn old bottles and clothes back into monomers."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The same idea runs through all three parts of this lesson. A protein folds, a membrane closes and a raft gathers because their holds are weak enough to be corrected. A plastic bag lingers for a century because its bonds are too strong for anything alive to undo. So the trouble with plastic is a failure to design for letting go. Living beings show the other way: build so that everything can return. Consciousness is the ground in which forms gather and part, and nothing in it is held for ever. Many scientists would accept the chemistry of letting go and not the ground, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "terms.18.example",
+   "value": "A virus coat is made of many copies of one protein, and the copies fit together on their own."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A banana peel is gone in a few weeks, and a plastic bag dropped on the same day may still be there in a hundred years. Both are made of long chain molecules, so why does one return to the soil and the other stay? In this lesson you compare the chains that living beings make with the chains made in factories. You watch small floating pieces pull themselves into a raft, and learn how molecules can build structures with no builder. Then you look honestly at plastic. You see how much there is and who recycles it in India. You also see how chemists are designing chains that can be taken apart again."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Earlier lessons showed that a polymer is a long chain of small units called monomers. They also showed that tangles, ties and lined-up chains decide how a material behaves. This lesson asks three new questions. How do chains get built, in a leaf and in a factory? How do some molecules put themselves together, with nobody placing them? And what happens at the end, when a chain is no longer wanted? Living beings have good answers to all three. People have good answers to the first, are learning the second and are still struggling with the third."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Production records collected by Roland Geyer's team show output roughly doubling every 15 to 20 years since 1950. So the most recent years outweigh all the earlier ones."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "This was shown for a virus in 1955 and for DNA strands in 1960, by Julius Marmur and Paul Doty. Since then it has been shown for cell membranes and many designed molecules."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2017 Julien Boucher and Damien Friot made an estimate for the International Union for Conservation of Nature. They found that washing synthetic clothes and wearing down tyres cause well over half of the microplastics that go straight into the sea."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1",
+   "value": {
+    "text": "A cell gets the order of amino acids in a protein from the order of units in DNA.",
+    "evidence": "In 1961 Marshall Nirenberg and Heinrich Matthaei gave a cell extract an artificial message made of one kind of unit only. The extract built a protein-like chain made of one kind of amino acid only. Later work worked out the full code."
+   }
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1960s most chemists saw their craft as the making and breaking of strong bonds. The weak attractions between molecules were known, and they were thought too feeble and too changeable to build with. Charles Pedersen changed the picture by accident. He was born in 1904 in Busan, Korea, to a Norwegian father and a Japanese mother. He worked for the DuPont company for 42 years without ever taking a doctorate. In the 1960s, while making something else, he noticed a small amount of silky white crystals as a by-product. He did not throw them away. He found that the molecule was a ring, and that the ring held a potassium ion in its centre by many weak attractions at once. He published the work in 1967. Donald Cram in the United States and Jean-Marie Lehn in France then designed hosts of other shapes for other guests. Lehn gave the field its name. The three shared a Nobel Prize in 1987. The deeper idea was older: in 1894 Emil Fischer had compared an enzyme and the molecule the enzyme acts on to a lock and a key."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Computer programs can now predict the final shape of most proteins from their sequence. The route the chain takes to get there, in a fraction of a second, is still not fully understood. So is why some chains go wrong and clump."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "A grown-up cuts 16 strips of paper, about 8 centimetres long and 2 centimetres wide. On 8 of the strips, stick a small bit of tape on each end, and draw a red dot on the left bit and a blue dot on the right bit, so that the dots peel off. Leave the other 8 plain."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Condensation. Join the 8 dotted strips one at a time. At each join, peel off the blue dot at one end and the red dot at the other end. Put them in the cup. Then tape the two strips together. When the chain has 8 strips, count the pairs of dots in the cup. How many joins did you make?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.kid",
+   "value": "Join 8 dotted strips. At each join, peel off two dots. Count the pairs in the cup."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Small straw rings and puffed rice are a choking danger for children under five. A grown-up uses the scissors. If a child swallows a ring or puffed rice and coughs or struggles, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Keep small beads away from children under five, who may swallow them. If a bead is swallowed and the child coughs or struggles, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A chain is made by letting go of one water molecule at each join. What could break it apart again?",
+    "opts": [
+     "Adding water back at the joins",
+     "Cooling it",
+     "Adding more monomers",
+     "Painting it"
+    ],
+    "a": 0,
+    "why": "Where a join let go of water, adding water can sometimes reverse the join. Your gut does this to starch and protein.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Natural rubber is soft and stretchy. Gutta-percha, from the same monomer, is hard. What differs?",
+    "opts": [
+     "The monomer is different",
+     "Gutta-percha has no chains",
+     "The way each link in the chain bends",
+     "Rubber has more carbon atoms"
+    ],
+    "a": 2,
+    "why": "Both are made of the same monomer. The chains differ only in which way each link bends, and that changes the material.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "A hook-and-loop strip holds firmly and can be peeled off and pressed on again. Why?",
+    "opts": [
+     "Each hook is very strong and cannot come undone",
+     "It is glued every time",
+     "Each hook is a strong chemical bond",
+     "Thousands of weak hooks hold together, and each can come undone and catch again"
+    ],
+    "a": 3,
+    "why": "Many weak holds add up to a firm hold, and each can let go and catch again. Self-assembling molecules and self-healing materials use the same idea.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Feringa's molecule spins in one direction when light shines on it. What is true?",
+    "opts": [
+     "It spins with no energy at all",
+     "Only heat from the Sun can turn it",
+     "Light gives it the energy to turn",
+     "It has a tiny battery inside"
+    ],
+    "a": 2,
+    "why": "A molecular machine needs energy to move in a controlled way. Here the energy comes from light.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Cotton and rayon are both mostly cellulose. How do they differ?",
+    "opts": [
+     "Rayon is made of glucose and cotton is not",
+     "Cotton grows as fibre, and rayon is made by dissolving plant cellulose and spinning threads",
+     "Rayon has no chains",
+     "Cotton is a plastic made from oil"
+    ],
+    "a": 1,
+    "why": "Rayon is semi-synthetic: it starts from a natural polymer, cellulose, and chemistry changes its form. Cotton is used as the plant made it.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Bottle polyester can be cut by enzymes of a bacterium found in Sakai, but polythene cannot. What is the best reason?",
+    "opts": [
+     "Polyester has links in its chain that an enzyme can cut, and polythene has only carbon atoms in the chain",
+     "Polythene is lighter",
+     "Polyester is alive",
+     "Polythene has no chains"
+    ],
+    "a": 0,
+    "why": "An enzyme needs a link where it can take hold. Polyester has such links. The backbone of polythene is one carbon atom after another.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A study found that people with plastic particles in neck artery deposits had more heart attacks later. Why can we not say the plastic caused them?",
+    "opts": [
+     "Plastic is never harmful",
+     "The study counted too few particles",
+     "Heart attacks have no causes",
+     "People with and without particles may differ in other ways, so the study shows a link and not a cause"
+    ],
+    "a": 3,
+    "why": "A link between two things is not proof that one causes the other. More studies and a way by which plastic could harm cells are needed.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "Why does melting plastic again and again make it weaker?",
+    "opts": [
+     "The plastic gains weight each time",
+     "It grows new branches",
+     "Each melting breaks some chains into shorter ones",
+     "The colour fades"
+    ],
+    "a": 2,
+    "why": "Every melting breaks some chains into shorter ones, and shorter chains make a weaker material. A clear bottle usually comes back as fibre, not as a bottle.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Fawcett and Gibson's 1933 polythene, Ziegler's 1953 catalyst, and that natural rubber and gutta-percha share one monomer.",
+    "Titin's roughly 34,000 amino acids, and 249 million base pairs (about 8.5 centimetres) for the longest human DNA molecule.",
+    "Ramachandran and Kartha's collagen model of 1954 and the 1963 chart with Ramakrishnan and Sasisekharan. Pedersen's 42 years at DuPont and no doctorate.",
+    "Nirenberg and Matthaei 1961, Meijer 1997, Leibler 2008, and Shirakawa's mistaken extra catalyst.",
+    "The range of 15 to 40 lakh waste-pickers, KKPKP (1993), SWaCH Pune, Hasiru Dala, and that India recycles a larger share of its plastic bottles than many rich countries.",
+    "The 2024 Italian study of artery deposits, microplastics found in human blood, and the Boucher and Friot 2017 estimate.",
+    "Bertocchini 2017 and the doubts raised about her finding. The pilot enzyme recycling plant in France.",
+    "Vasudevan's plastic roads from 2002, Sikkim's 1998 bag ban, the 2022 ban on some single-use items. The state of the United Nations treaty talks (no agreement by 2025) and which countries led which side.",
+    "The paraphrases of the Mahaparinibbana Sutta, the Isha Upanishad's opening verse, Kimmerer's Honourable Harvest and Monod's view need a reader of those texts.",
+    "Whether small straw rings on still water draw together into rafts (the pull is from the bent water surface), and whether wet paste holds rings to the plate. Nothing has been tried at home."
+   ]
+  }
+ ]
+}

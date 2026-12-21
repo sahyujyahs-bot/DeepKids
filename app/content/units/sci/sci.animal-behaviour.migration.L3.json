@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Two homes on a map joined by a curved arrow going one way and another arrow coming back, a nest at one end and a lake at the other.",
-   "context": "This card says what migration means, and what does not count as migration."
+   "context": "This card says what migration means, and what does not count as migration.",
+   "tier": "req"
   },
   {
    "concept": "Why animals migrate",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "A see-saw with a nest and summer insects on one side, and a warm mudflat full of worms on the other, with a bird flying between them.",
-   "context": "This card says why animals make such long and difficult journeys."
+   "context": "This card says why animals make such long and difficult journeys.",
+   "tier": "req"
   },
   {
    "concept": "What the journey costs",
@@ -152,7 +154,8 @@
    ],
    "perspectives": [],
    "art": "A small bird with a round belly of stored fat, and beside her a fuel gauge reading full.",
-   "context": "This card is about how hard migration is, and why animals do it anyway."
+   "context": "This card is about how hard migration is, and why animals do it anyway.",
+   "tier": "req"
   },
   {
    "concept": "The record travellers",
@@ -165,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "A globe with a long looping line for an Arctic tern, a shorter one in the sea for a whale, and one over America for a monarch.",
-   "context": "This card meets the animals that make the longest journeys."
+   "context": "This card meets the animals that make the longest journeys.",
+   "tier": "rec"
   },
   {
    "concept": "A journey longer than one life",
@@ -178,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "Four butterflies along a map from Mexico to Canada, each a different colour, joined by small eggs between them.",
-   "context": "This card is about journeys that are too long for one life."
+   "context": "This card is about journeys that are too long for one life.",
+   "tier": "rec"
   },
   {
    "concept": "Two ways to find the way: a direction, or a place",
@@ -191,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "Two dotted arrows on a map: one young bird following a straight arrow from a wrong start and missing a lake, and an older bird bending towards the lake.",
-   "context": "This card explains the two ways of finding the way that you tested with the bowl."
+   "context": "This card explains the two ways of finding the way that you tested with the bowl.",
+   "tier": "req"
   },
   {
    "concept": "What tells a bird which way to go?",
@@ -217,7 +223,8 @@
     }
    ],
    "art": "A bird flying at night with the stars above, faint curved magnetic lines around the Earth below, and a coastline far ahead.",
-   "context": "This card is about how birds know which way to fly. Scientists know some answers and still argue about others."
+   "context": "This card is about how birds know which way to fly. Scientists know some answers and still argue about others.",
+   "tier": "rec"
   },
   {
    "concept": "Riding the wind",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A dragonfly flying over the sea with long wind arrows behind her, and a small island ahead.",
-   "context": "This card is about how wind helps travellers, which you tested with a paper butterfly."
+   "context": "This card is about how wind helps travellers, which you tested with a paper butterfly.",
+   "tier": "rec"
   },
   {
    "concept": "People migrate too",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A family of shepherds walking up a mountain path with a flock of sheep and goats, snowy peaks behind.",
-   "context": "This card shows that humans are migrating animals too."
+   "context": "This card shows that humans are migrating animals too.",
+   "tier": "opt"
   },
   {
    "concept": "How we know where they go",
@@ -257,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A bird scientist's hands gently holding a small bird, with a tiny numbered ring on one leg.",
-   "context": "This card says how people find out where migrating animals go."
+   "context": "This card says how people find out where migrating animals go.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -394,7 +404,7 @@
    "A young woman reading from a thick notebook while another holds up a ringed bird, both looking surprised.",
    "A girl tying a dupatta over her little brother's eyes on a verandah, a steel tumbler at the far end.",
    "The boy stopping far to the left of the tumbler, pulling off the dupatta, his sister laughing.",
-   "A huge flock of sandpipers lifting off the mudflat together and turning in the morning light."
+   "A huge flock of small grey sandpipers lifting off a mudflat together and turning in the morning light, with a long thin net and a few mangrove trees along the shore. The sea is pale and the sky pink."
   ]
  },
  "games": [
@@ -1016,7 +1026,8 @@
      "caption": "4. Peek for three seconds, then try again."
     }
    ],
-   "problem": "A young bird on her first journey flies a direction that she was born knowing. A storm can blow her to a new place. In this experiment you learn to walk to a bowl by counting steps. Then a grown-up secretly moves your start, the way a storm can move a bird. You see what happens to your steps."
+   "problem": "A young bird on her first journey flies a direction that she was born knowing. A storm can blow her to a new place. In this experiment you learn to walk to a bowl by counting steps. Then a grown-up secretly moves your start, the way a storm can move a bird. You see what happens to your steps.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Moved in the Night: do your steps still find the bowl from a new start?\": steel bowl, dupatta, two sheets of newspaper or two strips of tape, clear stretch of floor about 3, pencil and the results table in a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1172,7 +1183,8 @@
      "caption": "3. Drop it with the fan behind, and measure from the coin."
     }
    ],
-   "problem": "A butterfly or a dragonfly is tiny and weak compared with the wind. A wind that blows from behind is called a tailwind, and it can carry a small flyer along. In this experiment a fan makes a tailwind for a paper butterfly."
+   "problem": "A butterfly or a dragonfly is tiny and weak compared with the wind. A wind that blows from behind is called a tailwind, and it can carry a small flyer along. In this experiment a fan makes a tailwind for a paper butterfly.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wind at Your Back: how much further does a tailwind carry a paper butterfly?\": square of thin paper, paper clip or a hair clip, table fan or pedestal fan, measuring tape or a 30 cm ruler, coin or bottle cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1254,7 +1266,8 @@
      "art": "A child dropping a slip that says 'barn swallow' into the bowl labelled GO.",
      "caption": "2. Sort them into GO and STAY, and say why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Go or Stay? Sort the travellers\": 12 small slips of paper with an animal written on each, two bowls or two sheets of paper labelled GO and STAY. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1323,7 +1336,8 @@
      "art": "A child's drawing of a map with an arrow from a city to a village, with a small sun and the word 'every summer'.",
      "caption": "2. Draw the journey as a map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask an Elder: who in our family moved with the seasons?\": notebook and pencil, grandparent. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1389,7 +1403,8 @@
      "art": "A child in an auto holding the drawing and ticking a landmark as the bridge goes past.",
      "caption": "2. Tick each landmark on your next trip."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Landmarks on My Way: draw a route you know by heart\": sheet of paper and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1447,7 +1462,8 @@
      "art": "A grey wagtail with a long, bobbing tail walking on a wet rooftop.",
      "caption": "2. Check for winter visitors like the grey wagtail."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Winter Visitors Watch (from October to March)\": window or balcony with a view of a tree, notebook and pencil, bird book or a free bird app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1536,7 +1552,8 @@
      "art": "A child reading her book aloud to her grandfather.",
      "caption": "3. Day 3: how we know, and a mystery. Read it out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Migration Book: one traveller's year\": 4 sheets of paper folded in half and stapled into a book, colour pencils, world map: an atlas. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1632,7 +1649,8 @@
      "art": "Three planes side by side, with clips on the nose, the middle and the tail.",
      "caption": "3. Try the tracker in different places."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lightest Tracker: how much can a flyer carry?\": sheet of A4 paper, 6 paper clips, sticky tape, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1726,7 +1744,8 @@
      "art": "A small cardboard bridge over the road with paper walls leading up to it, and a toy car passing below.",
      "caption": "2. Build a crossing and test it with beans and a car."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Safe Crossing: help travelling crabs cross the road\": long piece of cardboard as the road, small boxes, paper, handful of dried beans or paper crabs, toy car or a small box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3134,7 +3153,7 @@
    "You carry your counted steps with you wherever you stand. But knowing a place only helps once you can see it. Which kind of knowing would you rather have if you were lost?",
    "If a journey takes four butterfly lifetimes to finish, do you think of the journey as one butterfly's, or the whole family's?"
   ],
-  "art": "A small grey sandpiper on wet mud at dawn, with a faint arrow inside her pointing north, and far away over the sea a dim outline of the Arctic coast."
+  "art": "A small grey sandpiper standing on wet mud at dawn with a long thin curved beak and a faint arrow drawn inside her body pointing north. Far away across the sea, a dim outline of a low Arctic coast on the horizon."
  },
  "how_we_found_out": {
   "story": "For a long time, nobody knew where the monarch butterflies of North America went in winter. Every autumn, millions of them flew south from Canada and the United States, and then they seemed to vanish. Many people did not believe that a butterfly, as light as a flower petal, could fly thousands of kilometres. In the 1950s, Norah Urquhart and Fred Urquhart, two scientists in Canada, asked ordinary people for help. Thousands of volunteers stuck tiny paper tags on the wings of monarchs. Each tag had a number and an address. When someone found a tagged butterfly, they posted the tag back and said where they found it. Year by year, the tags pointed further south, towards Mexico. In January 1975, Catalina Aguado, a young woman from Mexico, and Ken Brugger, an American who was helping the Urquharts, climbed into the mountains of central Mexico. There they found fir trees covered in millions of resting monarchs. The local people had known about them for generations. Later, butterflies carrying tags from the United States were found in those forests. A butterfly really could fly that far.",

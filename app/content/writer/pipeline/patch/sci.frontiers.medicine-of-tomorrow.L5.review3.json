@@ -1,0 +1,95 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Sketch the chance of meeting a 1-in-50 harm. Mark 18 out of 100 at 10 volunteers, 95 out of 100 at 150."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.title",
+   "value": "News Watch: five days of loud words and careful words"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you collect one piece of health news each day for five days. You find the loud word in each headline and ask what was really counted behind it."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.0.what",
+   "value": "Rule a table, then choose the first health article with a grown-up and fill in a row."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.1.what",
+   "value": "Choose a second article and fill in a row."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.2.what",
+   "value": "Choose a third article and fill in a row."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.3.what",
+   "value": "Choose a fourth article and fill in a row."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.4.what",
+   "value": "Choose a fifth article, then look at the whole table and write what you found."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "Make a table with five rows and four columns: the loud word in the headline, tried in a dish, mice or people, how many people and for how long, and a careful word that fits. Write a plain answer or 'not said' in each box. On day 5, count the 'not said' boxes."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.0.caption",
+   "value": "1. Rule a table with five rows and four columns."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.1.caption",
+   "value": "2. Each day, cut or print one health article. Circle its loudest word and fill in the row."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.1.art",
+   "value": "A newspaper headline with one loud word circled and a pencil beside a table."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Rule your table. With a grown-up, choose a health news article for day 1. Read it and circle the loudest word in the headline, such as 'cure' or 'proven'. Fill in the row. If the article does not say, write 'not said'."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.say",
+   "value": "The four columns are the same every day. Does the article say what was really counted behind its loud word?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.do",
+   "value": "On day 5, read one more article. Then count how many boxes say 'not said'. Write what you found, and which article used its loud word most fairly."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.say",
+   "value": "Which article's loud word was backed by the most counting? Which was backed by the least?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.think",
+   "value": "If most boxes say 'not said', what would you want the reporter to add?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Do not use real medicines or real illnesses from your own family. These slips are made up, so you can talk freely. The lesson on diseases and medicines has a Claim Collector project with similar questions for packets and adverts. Here the questions are used on news of new treatments."
+  }
+ ]
+}

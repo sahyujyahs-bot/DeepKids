@@ -125,7 +125,8 @@
      "explanation": "Series means one path. If one part breaks, everything in the path stops. So electricians use series only where that is wanted, such as a switch with the light it controls."
     }
    ],
-   "art": "A single loop with a cell and two bulbs, with a thick arrow running all the way round through both bulbs."
+   "art": "A single loop with a cell and two bulbs, with a thick arrow running all the way round through both bulbs.",
+   "tier": "req"
   },
   {
    "concept": "Parallel circuit: more paths, a full push for each",
@@ -143,7 +144,8 @@
      "explanation": "Parallel gives every part the full push, and a fault in one branch does not stop the others. The price is that the cell or supply must give out more current in total."
     }
    ],
-   "art": "A cell with two bulbs on two separate branches, each branch glowing brightly, and arrows splitting and joining at the two ends."
+   "art": "A cell with two bulbs on two separate branches, each branch glowing brightly, and arrows splitting and joining at the two ends.",
+   "tier": "req"
   },
   {
    "concept": "Why a thin filament glows and a thick wire stays cool",
@@ -161,7 +163,8 @@
      "explanation": "The bulb is filled with a gas that does not burn, or has air taken out, so the very hot filament does not burn up. Most of the energy still leaves as heat, and only a small part as light."
     }
    ],
-   "art": "A drawing of a thick copper wire joined to a thin glowing filament, with the same row of dots moving through both."
+   "art": "A drawing of a thick copper wire joined to a thin glowing filament, with the same row of dots moving through both.",
+   "tier": "rec"
   },
   {
    "concept": "Resistance and dimmers",
@@ -179,7 +182,8 @@
      "explanation": "Water in a pipe is only a picture. It helps with the idea of flow. A real wire works through the pushes between charged particles, and in some circuits the water picture gives the wrong answer."
     }
    ],
-   "art": "A bulb in a loop with a long pencil lead, and a clip sliding along the lead with the bulb glowing dim when the clip is far and bright when it is near."
+   "art": "A bulb in a loop with a long pencil lead, and a clip sliding along the lead with the bulb glowing dim when the clip is far and bright when it is near.",
+   "tier": "req"
   },
   {
    "concept": "Circuit diagrams",
@@ -192,7 +196,8 @@
     "A switch is drawn as a gap with a lever, open or closed."
    ],
    "perspectives": [],
-   "art": "A circuit diagram of a cell, a switch and a bulb, with each symbol labelled and a small photo of the real part beside it."
+   "art": "A circuit diagram of a cell, a switch and a bulb, with each symbol labelled and a small photo of the real part beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Which way does electricity flow?",
@@ -210,7 +215,8 @@
      "explanation": "Learn the diagram rule first, because that is what you will see in books and exams. Then remember that the electrons really go the other way."
     }
    ],
-   "art": "A circuit diagram with a large arrow going from the plus end of the cell, and a smaller row of dots going the opposite way."
+   "art": "A circuit diagram with a large arrow going from the plus end of the cell, and a smaller row of dots going the opposite way.",
+   "tier": "rec"
   },
   {
    "concept": "Electrons crawl, but the bulb lights at once",
@@ -228,7 +234,8 @@
      "explanation": "A better picture is that the cell sets up an electric field along the whole wire, and the field pushes all the electrons at once."
     }
    ],
-   "art": "A long glass tube full of marbles with a hand pushing in the first marble at one end and the last marble moving out at the other end."
+   "art": "A long glass tube full of marbles with a hand pushing in the first marble at one end and the last marble moving out at the other end.",
+   "tier": "opt"
   },
   {
    "concept": "Short circuits and fuses",
@@ -246,7 +253,8 @@
      "explanation": "A fuse or an MCB is chosen to match the wire. A thin wire must have a small fuse. Putting in a bigger fuse, or a bit of wire in its place, is dangerous because the house wiring will then overheat first."
     }
    ],
-   "art": "A house wiring box with an MCB switch flipped down, and beside it a melted fuse wire inside a small glass tube."
+   "art": "A house wiring box with an MCB switch flipped down, and beside it a melted fuse wire inside a small glass tube.",
+   "tier": "rec"
   },
   {
    "concept": "Why homes are wired in parallel, and switches in series",
@@ -259,7 +267,8 @@
     "Two switches side by side, either closed, will light a bulb."
    ],
    "perspectives": [],
-   "art": "A simple plan of a room with two supply wires running along the wall, and a light with its switch, a fan and a socket, each on its own branch."
+   "art": "A simple plan of a room with two supply wires running along the wall, and a light with its switch, a fan and a socket, each on its own branch.",
+   "tier": "rec"
   },
   {
    "concept": "Where does the energy of a circuit travel?",
@@ -281,7 +290,8 @@
      "explanation": "The energy travels in the fields around the wire, and the wire guides it to the bulb."
     }
    ],
-   "art": "A wire with two pictures beside it: one with glowing dots moving along inside the wire, and one with soft arrows flowing in from the space around the wire."
+   "art": "A wire with two pictures beside it: one with glowing dots moving along inside the wire, and one with soft arrows flowing in from the space around the wire.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -410,7 +420,7 @@
    "Why must a mains string be unplugged before anyone touches the bulbs?"
   ],
   "art": [
-   "A lane in Madurai at dusk with clay lamps on the steps, kolams at the doors, and a long string of coloured bulbs hung from a neem tree to a tea stall.",
+   "A lane in Madurai at dusk with clay lamps on the steps, kolams at the doors, and a long string of coloured bulbs hung from a neem tree to a tea stall at the far end.",
    "The same lane with the string suddenly dark, a few clay lamps flickering, and a worried man looking along the wire.",
    "A girl and a boy holding bulbs up to a phone torch on the lane, looking inside each one, with the plug lying on a step.",
    "The lane with all forty-six bulbs glowing, a grandmother handing a girl a match, and crows flying out of the neem tree."
@@ -800,7 +810,8 @@
      "think": "If the first bulb in a row does not use up the electricity, what makes the bulbs dim?",
      "context": "This is the last step of Bulb Teams. You explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bulb Teams: bulbs in a row or side by side?\": 2 fresh AA cells in a holder, 3 torch bulbs, about 8 insulated wires with bare ends or crocodile clips, 2 or 3 spare torch bulbs from the same packet, room that can be made dim, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -942,7 +953,8 @@
      "think": "If a bulb works both ways, but an LED works one way, what must be different inside an LED?",
      "context": "This is the last step of Which Way Round. You explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Round? A bulb and an LED\": 2 AA cells in a holder, 1 coin cell of 3 volts, 2 red LEDs, sticky tape, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1026,7 +1038,8 @@
      "parent": "Mistakes are useful. A drawing with a gap, or a cell drawn with no wire to it, will not light. Let them find the fault themselves.",
      "context": "In this step, you build a circuit from someone else's diagram, as an engineer would."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw It Like an Engineer: circuit diagrams\": paper, circuit parts from Bulb Teams. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1110,7 +1123,8 @@
      "parent": "A strong answer says that more lead in the loop holds back the flow more, so less current reaches the bulb. A fan regulator and a light dimmer do the same job, in cleverer ways.",
      "context": "In this step, you explain why the lead made the bulb dim."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pencil Dimmer: slide the clip, change the glow\": soft pencil, 2 AA cells in a holder, craft knife or a blade, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1192,7 +1206,8 @@
      "parent": "A fuse or MCB protects the wires, but it does not protect a person who touches a live wire. Only an adult resets an MCB, and only after finding out why it tripped.",
      "context": "In this step, you find the fuse or MCB box in your home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fuse Test: why a fuse is a thin wire\": fine steel wool, 9 volt battery, metal tray or a steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1285,7 +1300,8 @@
      },
      "context": "In this step, you act out a parallel circuit and break one branch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Festival Lights: a human circuit\": 4 or 5 people, bag of 20 dry beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1399,7 +1415,8 @@
      "think": "What do you have to give up to have a string where every bulb has its own path?",
      "context": "In this step, you compare the string with a series string, and decide which is better for a festival."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Three-Bulb Festival String\": 2 AA cells in a holder, 3 torch bulbs of 2.5 volts in holders, piece of cardboard about 30 centimetres by 20 centimetres, kitchen foil strips, switch, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1513,7 +1530,8 @@
      "parent": "Claude Shannon showed in 1937 that switch circuits like these can do logic. Computer chips join millions of tiny switches in rows and side by side.",
      "context": "In this step, you design your own switch circuit."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Doors, One Bell: switches in a row and side by side\": 2 AA cells in a holder, torch bulb, wires, 2 switches, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2779,7 +2797,7 @@
    "Which things in your own life work like switches in a row, where everything is needed, and which like switches side by side, where any one is enough?",
    "If you join two circuits side by side, where does one end and the other begin?"
   ],
-  "art": "A lane at night with a string of bulbs, and a soft drawn loop of light running from each bulb through the wires back to a single cell."
+  "art": "A lane at night with a string of bulbs hung across it, and a soft drawn loop of light running from each bulb through the wires back to a single cell at one end. The bulbs glow yellow."
  },
  "playtest": "Read as a parent and child in a city flat would use it, but not yet tried at home, so the brightness scores below are what the physics predicts. Bulb Teams: with 2.5 volt bulbs on two fresh AA cells, one bulb is bright, two in a row glow dull orange, three in a row glow faintly or not at all, and bulbs side by side are as bright as one. The steps say what to do if nothing glows, and to score by eye in a dim room. Cells run down fast in the side-by-side layouts, so the steps say to disconnect after each test. Which Way Round: an LED lights from a CR2032 coin cell with no resistor. Never use two AA cells on an LED without a resistor. A grown-up holds the coin cell. Pencil Dimmer: this is the least certain activity. Soft pencils (4B, 6B) carry more current than hard ones. If the bulb never lights, use a softer pencil, and if the glow barely changes, use a harder one. It may need two or three tries. Fuse Test: a grown-up only, with a 9 volt battery and fine steel wool on a metal tray with water nearby. Festival String: keep the two rails apart, or the cells will short out and get hot. Facts to check before this lesson goes live: Latimer's patent number and date, Poynting's paper (1884), the Böhm 2016 flytrap counting result (two touches in about 20 seconds), the 2012 grid failure figure of about 600 million people (reports say 600 to 620 million), the 2013 joining of the southern grid to the national grid, Hertha Ayrton joining the Institution of Electrical Engineers in 1899, Rajeshwari Chatterjee's dates, and the museum addresses. The three videos have no address yet.",
  "how_we_found_out": {

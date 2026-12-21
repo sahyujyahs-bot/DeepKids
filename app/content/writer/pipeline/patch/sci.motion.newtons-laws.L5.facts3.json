@@ -1,0 +1,28 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "On Punnamada Lake in Alappuzha, a snake boat carries about a hundred people, most of them rowers. All the paddles push water backward on the same beat, and the boat is driven forward."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Newton did not start from nothing. In Greece, about 350 BCE, Aristotle taught that a thing moves only while something keeps pushing it. That matched carts and ploughs, and it was believed for many centuries. Others doubted it. In China, a text of the Mohist school from about the 300s BCE says, as the historian Joseph Needham read it, that motion stops because of an opposing force. In India, thinkers of the Vaisheshika school described vega. Vega is a quality given to an arrow by the bow, which keeps the arrow going until something stops it. Ibn Sina in Persia, about 1020 CE, wrote that a thrown thing would never stop in empty space. Galileo in Italy and Descartes in France came closer still in the 1600s. Newton joined these threads and added the second and third laws."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Mohist Canon line on motion (Needham's reading, in 'Science and Civilisation in China', volume 4, part 1) could not be opened online on 12 Dec 2026; the card now says 'as the historian Joseph Needham read it'. Needs a reader of the book. Whether it and vega are early signs of the first law is debated, as the card says.",
+    "The sealed balloon test (balloon does not move) and the two-car band test are calculated and not tried by the writer; the balloon track distances in the maths problem are made up."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 16 confirmed, 0 corrected, 2 softened, 2 left. Softened: a snake boat has 64 to about 128 paddlers by different counts, so the card says 'about a hundred people, most of them rowers'; the Mohist line is now given as Needham's reading. Confirmed: Thumba (21 November 1963, Nike-Apache, Bishop Pereira, magnetic equator), Foucault (28 kilograms, 67 metres, 11.3 degrees an hour, 31.8 hours; Delhi works out at 49 hours 59 minutes), Mysore and Congreve rockets, Moon mirrors (Apollo 11, 14, 15 and Lunokhod 1 and 2), LVM3 at 640 tonnes, Veeramuthuvel of Villupuram, Lepaute, Tsiolkovsky, Goddard 1915, Chandrasekhar 1930 and January 1935, satellite clocks 38 millionths of a second a day, IKAROS and LightSail 2, Ibn Sina, Philoponus and Buridan, Aryabhata's boat line (Gola 9), Isha verse 1 and Tao Te Ching 40."
+  }
+ ]
+}

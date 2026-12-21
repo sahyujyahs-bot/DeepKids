@@ -1,0 +1,10 @@
+{"unit":"sci.light.invisible-light.L5","ops":[
+{"op":"set","path":"explanations.1.examples.1","value":"Ultraviolet from the Sun tans and burns skin, and a tan is a sign that skin has been hurt. Shade, a hat and cloth help. Nobody should ever look at the Sun, and this lesson uses no ultraviolet lamp, no sunbed and no tanning."},
+{"op":"set","path":"explanations.11.examples.1","value":"Mobile phones are kept away from the GMRT site, because one phone can drown out a galaxy."},
+{"op":"set","path":"explanations.12.examples.0","value":"The Event Horizon Telescope joined dishes on four continents into one telescope nearly as wide as the Earth. It observed in 2017, and its first picture came out in 2019."},
+{"op":"set","path":"explanations.15.examples.1","value":"AstroSat was planned to work for five years and has kept observing for years longer."},
+{"op":"set","path":"explanations.22.perspectives.0.explanation","value":"The mountain is sacred and its summit already carries many buildings. State audits in 1998 and 2005 found that the care of the mountain had fallen short. They say the people of the land have the right to refuse."},
+{"op":"set","path":"explanations.22.examples.0","value":"Hanle in Ladakh was made a dark sky reserve in 2022. Villagers there welcome visitors who come for the stars."},
+{"op":"set","path":"playtest.verify.12","value":"Ooty slope of 11 degrees and trough of steel wires; GMRT observing from the late 1990s; the 2023 pulsar-timing result with the GMRT; Aryabhata's X-ray instrument (1975); Hans Wolter 1952; MACE at Hanle; Cherenkov 1934; GRB of October 2022 at about 240 crore light-years."},
+{"op":"set","path":"playtest.verify.14","value":"Webb checks of the star distances by the Riess group; Freedman's values near 70; Penzias and Wilson 1964 and the pigeon droppings; Hanle villagers welcoming visitors to the dark sky reserve; La Palma as the alternative site. State audits of Mauna Kea in 1998 (report 98-6) and 2005 (report 05-13) checked on the Hawaii Auditor's site."}
+]}

@@ -1,0 +1,54 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "To learn which letters go with a condition, scientists compare the genomes of very many people who have the condition with very many who do not. A few conditions come from one changed gene. Most do not. Height, blood pressure and the chance of diabetes are each nudged by thousands of places in the genome. Every one of those places has a tiny effect, and food, work and surroundings add theirs. A sum of those tiny effects is called a risk score. In studies counted up to 2019, about four in every five people had European ancestors. A risk score built from them predicts less well for people of other ancestries. A score never tells what will happen to one person. It also says nothing about anyone's worth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In 1994 a team announced DNA from a dinosaur bone. Other scientists showed that it was most likely human DNA that had got into the sample."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "The Havasupai people of Arizona gave blood for a diabetes study. Their DNA was then used for other studies without their agreement. In 2010 the university returned the samples and paid money to 41 tribal members."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "He holds that the Rakhigarhi result fits a Harappan culture that grew up in the region itself. The paper he co-wrote found that the Rakhigarhi woman had little or no Steppe ancestry. So Steppe ancestry was not found everywhere in north-west South Asia in Harappan times. Other scientists say that DNA alone cannot settle questions of language."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.explanation",
+   "value": "They say the genome is the shared inheritance of all people. They feared that if a company held it, later work would cost more, and poorer countries could be shut out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "They say competition made the reading faster and cheaper. They say the public project sped up after the company appeared, and that private money has paid for much useful science."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Belonging is made by living together: by care, duties, language, land and law. DNA can show who is biologically related, but it cannot settle who belongs to a people. To rest oneness, or any belonging, on molecules gives too much authority to laboratories and too little to the people themselves."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Zhuangzi chapter 2, the Katha Upanishad second part, and Whitman's Song of Myself section 1: for a reader of those texts; no verse numbers or exact quotations are given.",
+    "The views given to John Sulston and Craig Venter (explanations.4.perspectives) are now worded as what their sides 'say' and 'feared'; they were not checked against Sulston's The Common Thread or Venter's A Life Decoded, so a person should check them. Kim TallBear's view and Vasant Shinde's view were checked against summaries of her book and his Cell 2019 paper only; his press-conference claims were removed.",
+    "Mammoth teeth 2021 (more than a million years) and Greenland soil 2022 (about 2 million years; some reports say up to 2.4 million): confirmed from news and abstracts, the primary papers were not opened."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 12 confirmed (Rubins 2016, Needleman and Wunsch 1970, Y chromosome 2023, the 47-person pangenome 2023, the 2022 height study, four in five European, mammoth 2021, Greenland 2022, the 1994 dinosaur claim as contamination, Havasupai, Martin's view, the 2018 relative-tracing estimate), 5 corrected or softened (dinosaur 'someone who touched it', Havasupai payment, Shinde's view, TallBear's view, the four-in-five dating), 2 softened as 'say' (Sulston, Venter), 3 left."
+  }
+ ]
+}

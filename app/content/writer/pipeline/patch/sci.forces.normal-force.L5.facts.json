@@ -1,0 +1,27 @@
+{
+ "unit": "sci.forces.normal-force.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A home trial of the Tilting Scale test: a digital kitchen scale tilted to about 14.5, 30 and 48.6 degrees should read about 97, 87 and 66 parts in 100 of its flat reading (arithmetic checked by program; check on two scales, because some load cells behave badly when tilted), and the packet should stay put on a non-slip mat.",
+    "The tipping-box activity: a 6 by 12 centimetre box should start to tip at about 27 degrees, a raised end of about 18 centimetres on a 40 centimetre tray, and lower with coins on top (worked out on paper only).",
+    "The dates of the Vaisheshika Sutra (given as a range from about the 6th century BCE to the 2nd century CE). The verse 5.1.7 was confirmed against the Sinha translation.",
+    "John Clement 1982; Ibn Sina's 'mayl' about 1020 CE; Philoponus in the 6th century CE; Buridan in the 14th century CE (from reference knowledge, not looked up).",
+    "The Indian accessibility guideline of a ramp slope of no more than 1 in 12.",
+    "The pressure figures (a nine-year-old's soles about 200 square centimetres, toes of one foot about 20, an Asian elephant of 4,000 kilograms on four feet of about 1,250 square centimetres each): rough estimates, not looked up.",
+    "Astronaut bone loss of about 1 to 1.5 parts in 100 of hip bone each month, and about 2 hours a day of exercise on the International Space Station.",
+    "Julius Wolff 1892, Janet Braam 1990, Dyson and Lenard 1967, Pauli 1925, the MICROSCOPE final result of 2022 (about 1 part in 10 to the power 15), Hertz 1894, Lagrange 1788, Mach 1883 (from reference knowledge, not looked up).",
+    "A phone's motion sensor reading about 9.8 at rest and about zero in free fall; Earth's pull of 9.78 and 9.83 newtons per kilogram; land in Sweden and Finland rising by up to about 1 centimetre a year.",
+    "Brihadaranyaka Upanishad 3.6 and 3.8, Udana 1.1, Marcus Aurelius 7.9 and Aristotle's Categories: the wording is paraphrased and the places were not checked against the texts.",
+    "Savandurga as a steep rock that people climb; Karakattam as a pot-balancing dance of Tamil Nadu."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: 21 items were checked. 2 were confirmed against web sources (Vaisheshika Sutra 5.1.7; Piezo1 and Piezo2 in Science, 2010) and 6 were checked by arithmetic and program. 4 were corrected or softened (the date of the Vaisheshika Sutra, the astronaut bone figure, Newton's remark on gravity placed in a later edition, Hooke's springs). 1 claim was removed (tea gardens of Munnar as terraces). The rest come from reference knowledge and are listed above for a person to check."
+  }
+ ]
+}

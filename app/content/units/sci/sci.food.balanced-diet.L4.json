@@ -114,7 +114,8 @@
     "A pregnant woman needs more iron than other adults, so her plate holds more greens, pulses and iron-rich foods."
    ],
    "art": "A week calendar with seven plates, each different, and a ring drawn round all seven to show that the whole week is the plate.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Traditional meals are balanced in their own way",
@@ -126,8 +127,9 @@
     "A Gujarati thali has bajra or wheat roti, dal, kadhi, a vegetable, rice and chaas.",
     "A Hyderabadi biryani with raita joins rice, meat or vegetables, and curd."
    ],
-   "art": "Four plates side by side, a Tamil, a Gujarati, a Bengali and a Naga meal, each with the three food jobs marked by small coloured dots.",
-   "perspectives": []
+   "art": "Four meal plates side by side, labelled Tamil, Gujarati, Bengali, Naga, each holding that region's own dishes in small bowls around a staple. Each dish carries one small coloured dot (orange, red or green) for the three food jobs.",
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Six tastes or five: two ways of sorting what the tongue tells us",
@@ -149,7 +151,8 @@
      "who": "Taste scientists",
      "explanation": "Taste is the work of five kinds of sensor on the taste cells. Chilli heat and the dry feel of tea come from nerves of touch and pain. The six rasas are a useful cook's list, but they are not a map of the tongue's sensors."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "The tongue map is wrong: every taste is sensed everywhere",
@@ -162,7 +165,8 @@
     "When you burn your tongue on hot tea, the taste buds are damaged, and new ones grow back within about two weeks."
    ],
    "art": "A tongue seen from above with five coloured dots on every zone, and a crossed-out old map beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Taste is a signal about what is in the food",
@@ -175,7 +179,8 @@
     "A rotten idli batter tastes sharply sour, which is why we do not eat it."
    ],
    "art": "A tongue in the centre with five arrows pointing to icons: a sugar cube, a salt crystal, a lemon, a bitter gourd with a warning sign, and a bowl of dal.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A taste can be copied without the goodness",
@@ -188,7 +193,8 @@
     "A guava gives sweetness together with fibre and a lot of vitamin C."
    ],
    "art": "Two glasses side by side, a mango lassi with a mango beside it and a fizzy drink with a pile of sugar cubes, both with a big sweet arrow.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Festival foods: made from the season, rich in energy, made to share",
@@ -201,7 +207,8 @@
     "Diwali murukku and laddu, which keep for weeks because they have little water."
    ],
    "art": "A wheel of the year with five festival foods placed on it: Pongal, til-gul, Ugadi pachadi, Onam sadya and Diwali sweets.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Millets: very old grains with new attention",
@@ -214,7 +221,8 @@
     "Samai, thinai and varagu in Tamil Nadu are the names for little millet, foxtail millet and kodo millet."
    ],
    "art": "A dry field with three millet plants, ragi, jowar and bajra, each with their ear of grain, and a cloud of rain far off.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Old ways of preparing food: soaking, sprouting, fermenting and a squeeze of lemon",
@@ -227,7 +235,8 @@
     "A squeeze of lemon on palak or on sprouts."
    ],
    "art": "Four small scenes in a row: moong seeds soaking in a bowl, sprouts in a damp cloth, risen idli batter, and a lemon being squeezed over palak.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Food is not shared equally: too little and too much",
@@ -240,7 +249,8 @@
     "A child in a city who eats packets and fizzy drinks every day can be overweight and short of iron at the same time."
    ],
    "art": "Two children side by side: one eating a midday meal of rice, dal and vegetables on a steel plate, and one holding a packet of chips and a fizzy drink.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "People taste the same food differently",
@@ -253,7 +263,8 @@
     "Two cousins eat the same pachadi, and one calls the neem too bitter while the other asks for more."
    ],
    "art": "Two children tasting the same piece of karela, one wincing and one smiling, with a small DNA strand drawn above each head.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -397,7 +408,7 @@
    "What would you do if you had to make a dish for someone who could not smell?"
   ],
   "art": [
-   "A grandmother sitting on a kitchen cot looking sad at a brass plate holding jaggery, tamarind, salt, neem flowers, black pepper and a raw mango.",
+   "A brass plate on a kitchen cot holding six small heaps, clearly separate: jaggery, tamarind, salt, neem flowers, black pepper and a slice of raw mango. A steel katori and a spoon beside the plate. Soft morning light.",
    "A girl touching a cotton bud to the tongue of her grandmother, who has her eyes shut, with four steel katoris on a tray.",
    "A girl writing six twos in her notebook while her grandmother stirs a big bowl and a small boy watches with a spoon.",
    "The grandmother in the morning holding a steel tumbler of coffee with her eyes closed, and the girl writing in her notebook beside her."
@@ -636,7 +647,8 @@
      "parent": "Most children find that every taste was named correctly in most zones, though some were stronger than others. If nothing is tasted at the back, check that the bud was wet enough, and try again with a bit more liquid on the bud. The tip and the edges are often a little stronger than the middle, because they tend to have more taste buds. The back is often strongest for bitter. These differences are small and vary from person to person. If the dots do not look like that, say so. Messy results are real results. Wet buds, nerves and guessing can all spoil a result. After your child has said what they found, you can explain: taste buds for every taste are spread across the tongue. The old map came from a mistake in the 1940s. The card on the tongue map tells the whole story.",
      "context": "This is the last step of the Blind Taste Test. You mark your results on a tongue and say what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blind Taste Test: does each taste have its own place on the tongue?\": 5 small steel katoris or cups, 20 clean, 1 teaspoon of sugar, small piece of raw karela, about 15 tablespoons of clean water in a tumbler, tablespoon, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -824,7 +836,8 @@
      "parent": "Most families find that the dry moong takes much the longest, the soaked moong is quicker, and the sprouted moong quickest of all. If your numbers do not follow this, say so. After your child has said what they found, explain: soaking lets water in and starts the seed waking up. Sprouting goes further. The seed makes enzymes that break down some of the stored food, and makes a little vitamin C, which dry seeds do not have. The card on old ways of preparing food says more.",
      "context": "This is the last step of Wake Up the Moong. You compare your numbers and say what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wake Up the Moong: what do soaking and sprouting change in a seed?\": 150 grams of whole green moong, kitchen scale that shows grams, 3 bowls, clean, water: 450 millilitres, 3 squares of old thin cotton cloth or muslin, long spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1174,7 +1187,8 @@
      "parent": "Tradition says the pachadi reminds us that a year holds joy, sadness, anger and surprise, and that we should take all of it. There is no single right answer. If the pachadi is hard to eat, a few spoonfuls is enough.",
      "context": "In this step, you taste the finished bowl and think about why it is part of a festival."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Six Tastes in One Bowl: make a mini pachadi\": small piece of jaggery, lump of tamarind the size of a marble, pinch of salt, few drops of karela juice, pinch of black pepper, piece of raw mango, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1316,7 +1330,8 @@
      "parent": "Keep this positive. A thin row is information, not a failure. One change is enough. If the snack row is long, notice it without criticism, and ask what could be added beside it.",
      "context": "In this step, you pick one small change for next week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seven-Day Food Diary: which group goes missing?\": sheet of paper ruled into a table: 7 days across and 4 rows down, pencil, food groups card from Feast Builder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1410,7 +1425,8 @@
      "kid": "Write our everyday meal, item by item. Who cooks each one?",
      "parent": "Keep it to what your family really eats on an ordinary day, not the festival plate. Every answer about who cooks is a fact about your home, so write it as it is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Why This Food, Now? A festival food calendar\": large sheet of paper and coloured pencils, festival list in the steps below, grandparent. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1508,7 +1524,8 @@
      },
      "context": "In this step, you compare the two porridges and think about where millets grow."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Millet Hunt: find, cook and compare\": ragi flour, 2 tablespoons of rice flour, two small pans, pinch of salt or a little jaggery, packet of ragi flour. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1633,7 +1650,8 @@
      "parent": "Let the child lead. If a dish did not work, say so and laugh. A real feast has some surprises. Afterwards, write down which tastes and jobs were there, and what was missing.",
      "context": "This is the last step of Our Family Feast. You serve the meal and explain each dish."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Feast: plan, cook and serve a balanced festival meal\": paper, ingredients, banana leaf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1737,7 +1755,8 @@
      "parent": "A good menu does not make anyone a special case at the table. If every guest can find something from each job on the same table, the meal works. Listen to the child's reasons before suggesting changes.",
      "context": "This is the last step of A Feast for Everyone. You share your menu and listen to another view."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Feast for Everyone: one meal, five guests\": paper and a pencil, your feast mat and dish cards from Feast Builder, list of the five guests and what each needs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card says what an animal is, and why you are one.",
-   "art": "A child and a cat sitting side by side on a doormat, both eating from a small steel bowl."
+   "art": "A child and a cat sitting side by side on a doormat, both eating from a small steel bowl.",
+   "tier": "req"
   },
   {
    "concept": "Every mouth fits a food",
@@ -79,7 +80,8 @@
    ],
    "perspectives": [],
    "context": "This card says what animals eat, and how a mouth fits the food.",
-   "art": "Four mouths side by side: a cow's flat grinding teeth, a gecko's tiny teeth, a pigeon's short beak and a child's teeth."
+   "art": "Four mouths side by side: a cow's flat grinding teeth, a gecko's tiny teeth, a pigeon's short beak and a child's teeth.",
+   "tier": "req"
   },
   {
    "concept": "Every animal has a home place",
@@ -93,7 +95,8 @@
    ],
    "perspectives": [],
    "context": "This card says where the animals in your home live, and why.",
-   "art": "A flat drawn like a doll's house: ants in a kitchen crack, a gecko behind a photo frame, a spider web in a corner, a pigeon on the ledge outside."
+   "art": "A flat drawn like a doll's house: ants in a kitchen crack, a gecko behind a photo frame, a spider web in a corner, a pigeon on the ledge outside.",
+   "tier": "rec"
   },
   {
    "concept": "Animals move in many ways",
@@ -107,7 +110,8 @@
    ],
    "perspectives": [],
    "context": "This card says how the animals around us move.",
-   "art": "A pigeon walking, a sparrow hopping, a gecko climbing a wall and an earthworm stretching, with little arrows showing how each one moves."
+   "art": "A pigeon walking, a sparrow hopping, a gecko climbing a wall and an earthworm stretching, with little arrows showing how each one moves.",
+   "tier": "rec"
   },
   {
    "concept": "Do the animals around us choose?",
@@ -129,7 +133,8 @@
     }
    ],
    "context": "This card asks if the animals in your home make choices.",
-   "art": "A gecko on a wall beside a glowing tube light, looking at a moth, with a small question mark above."
+   "art": "A gecko on a wall beside a glowing tube light, looking at a moth, with a small question mark above.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -411,7 +416,11 @@
       },
       {
        "f": "A dead beetle",
-       "b": "Ants and crows."
+       "b": "Ants and crows.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of dosa",
@@ -547,7 +556,11 @@
       },
       {
        "f": "Pigeon",
-       "b": "Hide: on a low shelf near a window. Why: Pigeons rest on ledges and on air-conditioner boxes."
+       "b": "Hide: on a low shelf near a window. Why: Pigeons rest on ledges and on air-conditioner boxes.",
+       "img": {
+        "src": "media/cards/animals-around-us-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquito",
@@ -884,7 +897,8 @@
      },
      "parent": "Grass is tough, so a cow has to chew a lot. Her wide, flat back teeth grind it small. A good answer says that grass is hard to chew, like the carrot."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chewing Test: which teeth do you use for each food?\": small mirror, slice of banana, stick of raw carrot or cucumber, piece of chapati, curd, few puffed rice, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -956,7 +970,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Else Lives in Our Home?\": paper and a pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1024,7 +1039,8 @@
      "think": "The gecko waits at the same light every night. How might the gecko know that moths come there?",
      "parent": "The gecko most likely learned this. On earlier nights, moths came to this light, and the gecko remembered. Any answer about learning or remembering is a good answer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gecko by the Light (if a gecko lives with you)\": room with a wall light or a tube light. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1094,7 +1110,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk or Hop? Watch a bird on the ledge\": window or balcony where birds come, few grains of rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1173,7 +1190,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Animal Puppet Show: eat, live, move\": old cardboard, crayons or sketch pens, scissors, 3 ice-cream sticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1246,7 +1264,8 @@
      "kid": "Show your animal. Tell your family about them. Answer their question.",
      "think": "Which real animal is most like the one you invented?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Invent an Animal Who Could Live in Our Flat\": atta dough or clay, paper, small things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

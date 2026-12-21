@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Parallel and Series Circuits | Brightness of Bulbs in Series and Parallel Circuits",
+    "channel": "Headstart Learning",
+    "mins": 6,
+    "youtube": "150F5n1_VvE",
+    "why": "To see two lamps in one loop, and how adding a lamp dims the others."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How to DRAW a Simple Circuit | Series and Parallel Circuits | Circuit Symbols & How to Use Them",
+    "channel": "Science Explained",
+    "mins": 5,
+    "youtube": "p_T7aDxtA90",
+    "why": "To see how to read circuit symbols and trace a loop with a finger."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How do fish make electricity?",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "z0M7_HPSi14",
+    "why": "To see how an electric eel stacks many small cells in series to make a strong current."
+   }
+  }
+ ]
+}

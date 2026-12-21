@@ -39,25 +39,25 @@
    "term": "Backbone",
    "meaning": "The chain of small bones down the middle of the back. Each small bone is called a vertebra. The backbone is also called the spine.",
    "example": "Bend forward and run a finger down the middle of your back. The row of bumps is your backbone.",
-   "art": "A side view of a human backbone, a gentle S-shaped chain of small bones from the skull to the hips."
+   "art": "A side view of a human backbone, a gentle S-shaped chain of small bones from the skull to the hips, each bone a small block. Label: 'backbone'. Pale cream on a plain background."
   },
   {
    "term": "Rib cage",
    "meaning": "The cage made by the ribs, the backbone and the breastbone. It protects the heart and the lungs.",
    "example": "Press your fingers on your side and take a deep breath. You can feel your ribs move out.",
-   "art": "A rib cage seen from the front, with the heart and lungs drawn faintly inside."
+   "art": "A rib cage seen from the front, with the heart and lungs drawn faintly inside. Ribs curve from the backbone to the breastbone. Labels: 'ribs', 'breastbone'."
   },
   {
    "term": "Pelvis",
    "meaning": "The ring of hip bones at the bottom of the backbone. It carries the weight of the upper body, and the thigh bones join it.",
    "example": "Put your hands on your hips. The hard edges under your hands are the top of your pelvis.",
-   "art": "A pelvis seen from the front, a bowl-shaped ring of bone with the two thigh bones fitting into its sides."
+   "art": "A pelvis seen from the front, a bowl-shaped ring of bone, with the two thigh bones fitting into its sides. A faint arrow shows weight coming down from above. Label: 'pelvis'."
   },
   {
    "term": "Femur",
    "meaning": "The thigh bone. It runs from the hip to the knee, and it is the longest bone in the body.",
    "example": "A grown-up's femur is about a quarter of their height.",
-   "art": "A leg skeleton with the long thigh bone coloured, from the hip to the knee."
+   "art": "A leg skeleton with the long thigh bone coloured, from the hip to the knee, the rest in pale grey. Label: 'femur'. A small arrow marks its length."
   },
   {
    "term": "Bone marrow",
@@ -75,25 +75,25 @@
    "term": "Muscle",
    "meaning": "A body part that can get shorter and pull. Muscles joined to bones move the skeleton.",
    "example": "The biceps is the muscle at the front of your upper arm. It bends your elbow.",
-   "art": "An arm with the skin drawn see-through, showing the red muscle at the front of the upper arm."
+   "art": "An arm with the skin drawn see-through, showing the red muscle at the front of the upper arm. Label: 'biceps'. The bones in pale cream, the skin as a faint outline."
   },
   {
    "term": "Contract and relax",
    "meaning": "A muscle contracts when it gets shorter and pulls. It relaxes when it stops pulling and can be stretched long again.",
    "example": "When you bend your elbow, your biceps contracts and the muscle at the back of your arm relaxes.",
-   "art": "Two drawings of the same arm: bent with the front muscle short and fat, and straight with the front muscle long and thin."
+   "art": "Two drawings of the same arm. Left: bent with the front muscle short and fat. Right: straight with the front muscle long and thin. Labels: 'contracts', 'relaxes'."
   },
   {
    "term": "Tendon",
    "meaning": "A strong cord that joins a muscle to a bone.",
    "example": "Bend your elbow and press into the bend. The tight cord you feel is the tendon of your biceps.",
-   "art": "A close view of a bent elbow with a white cord running from the muscle to the forearm bone."
+   "art": "A close view of a bent elbow with a white cord running from the muscle to the forearm bone. Label: 'tendon'. Muscle in red, tendon in white, bone in cream."
   },
   {
    "term": "Joint",
    "meaning": "A place where two bones meet. At most joints the bones can move.",
    "example": "Your elbow is a joint between the upper arm bone and the two forearm bones.",
-   "art": "An elbow joint with the three bones that meet there, and a curved arrow showing the bend."
+   "art": "An elbow joint with the three bones that meet there, and a curved arrow showing the bend. Labels: 'upper arm bone', 'two forearm bones', 'joint'."
   },
   {
    "term": "Lever",
@@ -117,7 +117,7 @@
    "term": "Moult",
    "meaning": "To shed an old exoskeleton and grow a bigger one. An animal with an exoskeleton must moult to grow.",
    "example": "A young cockroach moults several times before she is fully grown.",
-   "art": "A pale, soft cockroach climbing out of a split brown shell of her own shape."
+   "art": "A pale, soft cockroach climbing out of a split brown shell of her own shape, the old shell still clinging to a stem. Labels: 'new soft body', 'old shell'."
   }
  ],
  "explanations": [
@@ -132,7 +132,8 @@
     "Sushruta, a surgeon of ancient India, counted 300 bones. His list included teeth and pieces of cartilage, which doctors today do not count as bones."
    ],
    "perspectives": [],
-   "art": "A front view of a human skeleton with twelve labels: skull, lower jaw, collarbone, shoulder blade, breastbone, ribs, backbone, humerus, radius and ulna, pelvis, femur, tibia."
+   "art": "A front view of a human skeleton with twelve labels: skull, lower jaw, collarbone, shoulder blade, breastbone, ribs, backbone, humerus, radius and ulna, pelvis, femur, tibia. Lines run from each label to its bone.",
+   "tier": "req"
   },
   {
    "concept": "What a skeleton is for",
@@ -145,7 +146,8 @@
     "Movement: you can throw a ball because stiff arm bones turn at the shoulder and elbow."
    ],
    "perspectives": [],
-   "art": "Three small pictures in a row: a child standing straight, a rib cage around a heart and lungs, and an arm throwing a ball."
+   "art": "Three small pictures in a row: a child standing straight, a rib cage around a heart and lungs, and an arm throwing a ball.",
+   "tier": "req"
   },
   {
    "concept": "Bone is alive, and it is made of two materials",
@@ -158,7 +160,8 @@
     "A broken arm in a plaster cast mends because bone cells build new bone across the break."
    ],
    "perspectives": [],
-   "art": "A long bone cut open to show the hard outer wall, the spongy bone at the ends and the marrow in the middle, with a small circle zooming in on fibres and crystals."
+   "art": "A long bone cut open to show the hard outer wall, the spongy bone at the ends and the marrow in the middle, with a small circle zooming in on fibres and crystals.",
+   "tier": "req"
   },
   {
    "concept": "How bones grow, and how they change with use",
@@ -171,7 +174,8 @@
     "Mae Jemison, a doctor and astronaut, worked on a study of bone cells in space on her flight in 1992."
    ],
    "perspectives": [],
-   "art": "A child's thigh bone with a thin coloured band near each end marked as the growth plate, and small arrows showing the bone growing longer there."
+   "art": "A child's thigh bone with a thin coloured band near each end marked as the growth plate, and small arrows showing the bone growing longer there.",
+   "tier": "rec"
   },
   {
    "concept": "Muscles pull, and they never push",
@@ -184,7 +188,8 @@
     "Shivering is many muscles contracting quickly, and the heat warms you."
    ],
    "perspectives": [],
-   "art": "An arm shown twice: bent, with the front muscle short and an arrow pulling up, and straight, with the back muscle short and an arrow pulling the other way."
+   "art": "An arm shown twice: bent, with the front muscle short and an arrow pulling up, and straight, with the back muscle short and an arrow pulling the other way.",
+   "tier": "req"
   },
   {
    "concept": "What happens inside a muscle when it contracts",
@@ -197,7 +202,8 @@
     "The meat of a chicken leg pulls apart into strings. Each string is a bundle of muscle fibres."
    ],
    "perspectives": [],
-   "art": "Two rows of thick and thin threads, first only partly overlapping and then slid far together, with the whole length shorter in the second row."
+   "art": "Two rows of thick and thin threads, first only partly overlapping and then slid far together, with the whole length shorter in the second row.",
+   "tier": "opt"
   },
   {
    "concept": "Bones are levers, and muscles pull close to the joint",
@@ -210,7 +216,8 @@
     "A jaw closes hardest at the back teeth, which are nearest the jaw joint. That is why you crack a nut at the back of your mouth."
    ],
    "perspectives": [],
-   "art": "A side view of a bent arm holding a bag, with a short arrow at the muscle's tendon near the elbow and a long line from the elbow to the hand, marked 4 centimetres and 32 centimetres."
+   "art": "A side view of a bent arm holding a bag, with a short arrow at the muscle's tendon near the elbow and a long line from the elbow to the hand, marked 4 centimetres and 32 centimetres.",
+   "tier": "rec"
   },
   {
    "concept": "Three kinds of skeleton: inside, outside and none that is hard",
@@ -223,7 +230,8 @@
     "No hard skeleton: an earthworm, a jellyfish, a slug, an octopus."
    ],
    "perspectives": [],
-   "art": "Three animals side by side, each cut through to show the plan: a fish with bones inside, a crab with a hard coat outside and muscles within, and an earthworm with liquid-filled rings."
+   "art": "Three animals side by side, each cut through to show the plan: a fish with bones inside, a crab with a hard coat outside and muscles within, and an earthworm with liquid-filled rings.",
+   "tier": "rec"
   },
   {
    "concept": "Each kind of skeleton has gains and costs",
@@ -236,7 +244,8 @@
     "An octopus can pass through any hole that is bigger than her beak."
    ],
    "perspectives": [],
-   "art": "A table with three rows for inside skeleton, outside skeleton and no hard skeleton, and columns headed Grows with the body, Protects the outside, Can be very large and Can squeeze through gaps, filled with ticks and crosses."
+   "art": "A table with three rows for inside skeleton, outside skeleton and no hard skeleton, and four columns headed 'Grows with the body', 'Protects the outside', 'Can be very large', 'Can squeeze through gaps', filled with ticks and crosses.",
+   "tier": "rec"
   },
   {
    "concept": "Tricky cases: a tortoise, a shark and a starfish",
@@ -249,7 +258,8 @@
     "A dried starfish on a beach is stiff because of the small plates under the skin."
    ],
    "perspectives": [],
-   "art": "A tortoise skeleton seen from below, showing the backbone and ribs spreading out to form the inside of the shell."
+   "art": "A tortoise skeleton seen from below, showing the backbone and ribs spreading out to form the inside of the shell.",
+   "tier": "opt"
   },
   {
    "concept": "The same bones in an arm, a wing and a flipper",
@@ -262,7 +272,8 @@
     "A giraffe and a mouse each have seven bones in the neck, as you do."
    ],
    "perspectives": [],
-   "art": "Four front limbs drawn side by side with matching bones in matching colours: a human arm, a bat's wing, a whale's flipper and a crow's wing."
+   "art": "Four front limbs drawn side by side with matching bones in matching colours: a human arm, a bat's wing, a whale's flipper and a crow's wing.",
+   "tier": "rec"
   },
   {
    "concept": "Why did animals first make bone?",
@@ -287,7 +298,8 @@
      "explanation": "The first bony plates lay around organs that sense tiny electric signals in the water. Hard mineral may have shielded those organs and helped them work. So on this idea, bone began as a part of an animal's sense of the world around her."
     }
    ],
-   "art": "An early jawless fish with a wide bony head shield and a soft tail, swimming near the sea floor while a large sea scorpion approaches."
+   "art": "An early jawless fish with a wide bony head shield and a soft tail, swimming near the sea floor while a large sea scorpion approaches.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -471,7 +483,11 @@
       },
       {
        "f": "A cockroach, who runs under the kitchen shelf.",
-       "b": "Outside. A young cockroach moults several times as she grows."
+       "b": "Outside. A young cockroach moults several times as she grows.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An earthworm, who comes up from wet soil after rain.",
@@ -491,7 +507,11 @@
       },
       {
        "f": "A rohu fish, who swims in a river.",
-       "b": "Inside. A fish has a skull, a backbone and many fine bones that hold the muscles."
+       "b": "Inside. A fish has a skull, a backbone and many fine bones that hold the muscles.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A black ant, who carries a grain of sugar.",
@@ -507,11 +527,19 @@
       },
       {
        "f": "A garden snail, who climbs a wet wall.",
-       "b": "Outside. The shell is a hard outside part. A snail does not moult, and adds to the rim of the shell while growing."
+       "b": "Outside. The shell is a hard outside part. A snail does not moult, and adds to the rim of the shell while growing.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shark, who swims in the open sea.",
-       "b": "Inside. A shark's skeleton is made of cartilage, the bendy material in your ear, with no bone."
+       "b": "Inside. A shark's skeleton is made of cartilage, the bendy material in your ear, with no bone.",
+       "img": {
+        "src": "media/cards/skeleton-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A house spider, who waits in the corner of a window.",
@@ -982,7 +1010,8 @@
      "parent": "The biceps tendon joins the forearm about 3 centimetres from a child's elbow, and about 4 from a grown-up's. That is like the 5 centimetre place on the ruler, or closer. So the muscle pulls several times harder than the load in the hand.",
      "context": "This is the last step of the Ruler Arm experiment. You find the tendon in your own elbow and compare your arm with the ruler."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ruler Arm: does it matter where the muscle is tied?\": 30 centimetre ruler, second ruler or a measuring tape, thin rubber band, piece of thread or thin string, coins of the same kind, sticky tape, tall water bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1169,7 +1198,8 @@
      "think": "Wet paper alone is floppy, and ice alone shatters. What does that tell you about a bone with too little mineral, or too little collagen?",
      "context": "This is the last step of the Paper Ice Test. You say what the drops show about the plain slab and the paper slab."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Ice Test: why does a bone not shatter?\": small steel plates with a rim, full pages of old newspaper, bowl of water, ruler, freezer with a flat shelf, old towel, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1267,7 +1297,8 @@
      "parent": "The skull protects the brain. The ribs and breastbone protect the heart and lungs. The backbone protects the spinal cord. The pelvis protects the bladder and lower gut. The backbone, pelvis, femur and tibia carry the body's weight.",
      "context": "This is the last step of Bone Labels. You say what each of the twelve labelled bones does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bone Labels: name twelve bones on a real body\": small slips of paper, sticky tape, pencil, grown-up or an older child. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1367,7 +1398,8 @@
      "parent": "This really is done. In the 1950s the American scientist Mildred Trotter measured the bones of several thousand people whose heights were known. She worked out rules for finding height from a thigh bone. Her rules are more exact than 'four times', and they are still used.",
      "context": "This is the last step of Thigh Bone and Height. You look for a pattern in the measurements of three people."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thigh Bone and Height: how many thigh bones tall are you?\": ball of string or wool, scissors, measuring tape or a ruler, three or more people of different heights, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1458,7 +1490,8 @@
      },
      "context": "This is the last step of Lift and Press. You find that a string can pull but not push, and compare it with a muscle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift and Press: two muscles for one elbow\": heavy table, piece of string about 50 centimetres long, matchbox or a small empty tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1574,7 +1607,8 @@
      "parent": "The vinegar bone usually bends easily by day 5. A very thin one can be tied in a loose knot. If it is still stiff, change the vinegar and wait three more days. The bone in water stays stiff.",
      "context": "This is day 5 of Bendy Bone. You compare the bone from the vinegar with the bone from the water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bendy Bone: take the mineral out of a bone (if your family cooks chicken)\": thin chicken bones of the same kind, glass tumblers or jars, vinegar, water, two plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1670,7 +1704,8 @@
      },
      "context": "This is the last step of Shell or Stone. You write down a gain and a cost of a hard part outside and of a hard part inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shell or Stone: where should the hard part go?\": thing with the hard part outside: a groundnut in the shell, thing with the hard part inside: a date, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1764,7 +1799,8 @@
      "parent": "There is no score to reach. The aim is for your child to see that bone is built from food and sunlight, and shaped by use.",
      "context": "This is day 3 of the Bone Builder Diary. You add up three days and choose one thing to change."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bone Builder Diary: three days of bone food, sunlight and jumps\": notebook page, pencil, skipping rope. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1875,7 +1911,8 @@
      },
      "context": "This is the last step of the Quick Hand. You improve your cardboard arm and say what the change cost."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Quick Hand: move a hand 15 centimetres with a 3 centimetre pull\": two strips of thick cardboard from a carton, short piece of string or wire, long piece of strong string, sticky tape, two coins, ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

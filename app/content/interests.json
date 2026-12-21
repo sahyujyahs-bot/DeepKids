@@ -7,6 +7,9 @@
   ],
   "w": [
    "animal"
+  ],
+  "st": [
+   "nature"
   ]
  },
  "Plants": {
@@ -18,6 +21,9 @@
    "plant",
    "flower",
    "seed"
+  ],
+  "st": [
+   "nature"
   ]
  },
  "Evolution": {
@@ -143,7 +149,9 @@
   ]
  },
  "Quantum Physics": {
-  "t": [],
+  "t": [
+   "the-very-small"
+  ],
   "w": [
    "quantum",
    "particle",
@@ -162,6 +170,9 @@
   "w": [
    "chemi",
    "reaction"
+  ],
+  "st": [
+   "kitchen"
   ]
  },
  "Material Science": {
@@ -171,6 +182,9 @@
   ],
   "w": [
    "material"
+  ],
+  "st": [
+   "paper"
   ]
  },
  "Forces, Motion & Speed": {
@@ -183,6 +197,9 @@
    "force",
    "speed",
    "friction"
+  ],
+  "st": [
+   "paper"
   ]
  },
  "Light & Shadows": {
@@ -193,6 +210,9 @@
    "light",
    "shadow",
    "colour"
+  ],
+  "st": [
+   "shadow"
   ]
  },
  "How Things Work": {
@@ -205,13 +225,16 @@
   "w": [
    "machine",
    "how things"
+  ],
+  "st": [
+   "hardware"
   ]
  },
  "Inventions & Inventors": {
   "t": [],
   "w": [
-   "invent",
-   "inventor"
+   "inventor",
+   "invention"
   ]
  },
  "Space": {
@@ -224,6 +247,9 @@
    "space",
    "planet",
    "star"
+  ],
+  "st": [
+   "stars"
   ]
  },
  "Celestial Bodies": {
@@ -232,10 +258,14 @@
   ],
   "w": [
    "moon",
-   "sun",
+   "the sun",
    "planet",
-   "star",
-   "asteroid"
+   "stars",
+   "asteroid",
+   "comet"
+  ],
+  "st": [
+   "stars"
   ]
  },
  "Earth Science": {
@@ -274,6 +304,9 @@
    "waste",
    "recycl",
    "climate"
+  ],
+  "st": [
+   "solarpunk"
   ]
  },
  "Math": {
@@ -283,6 +316,9 @@
   "t": [],
   "w": [
    "number",
+   "maths"
+  ],
+  "st": [
    "maths"
   ]
  },
@@ -294,6 +330,11 @@
    "shape",
    "geometry",
    "symmetry"
+  ],
+  "st": [
+   "maths",
+   "kolam",
+   "origami"
   ]
  },
  "Algebra": {
@@ -310,6 +351,9 @@
   "w": [
    "experiment",
    "scientific"
+  ],
+  "st": [
+   "research"
   ]
  },
  "History of Civilizations": {
@@ -340,6 +384,9 @@
   "w": [
    "culture",
    "festival"
+  ],
+  "st": [
+   "kolam"
   ]
  },
  "Languages": {
@@ -348,6 +395,9 @@
    "language",
    "alphabet",
    "script"
+  ],
+  "st": [
+   "words"
   ]
  },
  "Politics": {
@@ -359,21 +409,22 @@
   ]
  },
  "Art": {
-  "t": [
-   "light"
-  ],
+  "t": [],
   "w": [
-   "art",
    "paint",
-   "colour",
-   "draw"
+   "rainbow",
+   "mixing colour"
   ],
   "a": [
    "art",
    "draw",
    "paint"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "kolam",
+   "books"
+  ]
  },
  "Craft": {
   "t": [
@@ -389,7 +440,11 @@
    "clay",
    "paper"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "paper",
+   "origami"
+  ]
  },
  "Origami": {
   "t": [
@@ -403,16 +458,19 @@
    "origami",
    "fold"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "origami",
+   "paper"
+  ]
  },
  "Stitching": {
-  "t": [
-   "materials"
-  ],
+  "t": [],
   "w": [
    "stitch",
    "thread",
-   "fabric"
+   "fabric",
+   "cloth"
   ],
   "a": [
    "stitch",
@@ -436,7 +494,11 @@
    "build",
    "model"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "paper",
+   "hardware"
+  ]
  },
  "Building Hardware": {
   "t": [
@@ -452,47 +514,53 @@
    "circuit",
    "hardware"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "hardware"
+  ]
  },
  "Animation": {
-  "t": [
-   "light"
-  ],
+  "t": [],
   "w": [
-   "animation",
-   "motion"
+   "animation"
   ],
   "a": [
    "animat",
    "cartoon"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "books"
+  ]
  },
  "Coding": {
   "t": [],
   "w": [
-   "code",
    "coding",
-   "computer",
    "algorithm"
   ],
   "a": [
    "cod"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "coding"
+  ]
  },
  "Photography": {
-  "t": [
-   "light"
-  ],
+  "t": [],
   "w": [
    "camera",
-   "photo"
+   "lens",
+   "how we see"
   ],
   "a": [
    "photograph"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "shadow"
+  ]
  },
  "Music": {
   "t": [
@@ -509,16 +577,15 @@
    "song",
    "bhajan"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "sound"
+  ]
  },
  "Dance": {
-  "t": [
-   "body",
-   "motion"
-  ],
+  "t": [],
   "w": [
-   "dance",
-   "rhythm"
+   "dance"
   ],
   "a": [
    "dance"
@@ -537,17 +604,16 @@
    "puppet",
    "theatre"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "shadow"
+  ]
  },
  "Magic Tricks": {
-  "t": [
-   "senses",
-   "light"
-  ],
+  "t": [],
   "w": [
    "illusion",
-   "magic",
-   "trick"
+   "perception"
   ],
   "a": [
    "magic",
@@ -556,9 +622,7 @@
   "via": "science"
  },
  "Chess": {
-  "t": [
-   "order-chaos"
-  ],
+  "t": [],
   "w": [
    "chess",
    "strategy"
@@ -582,7 +646,11 @@
    "puzzle",
    "tangram"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "codes",
+   "maths"
+  ]
  },
  "Trivia": {
   "t": [],
@@ -593,13 +661,13 @@
   "a": [
    "quiz"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "trivia"
+  ]
  },
  "Debates": {
-  "t": [
-   "what-is-real",
-   "how-we-know"
-  ],
+  "t": [],
   "w": [
    "debate",
    "argue"
@@ -611,15 +679,16 @@
  },
  "Sports & Movement": {
   "t": [
-   "body",
-   "forces",
    "motion"
   ],
   "w": [
    "sport",
-   "run",
-   "jump",
-   "ball"
+   "exercise",
+   "muscle",
+   "skeleton",
+   "bones",
+   "heart, blood",
+   "pant"
   ],
   "a": [
    "sport",
@@ -630,14 +699,14 @@
   "via": "science"
  },
  "Yoga & Martial Arts": {
-  "t": [
-   "body",
-   "health",
-   "mind"
-  ],
+  "t": [],
   "w": [
    "yoga",
-   "breath"
+   "breathe and stretch",
+   "how we breathe",
+   "sleep",
+   "feelings",
+   "exercise"
   ],
   "a": [
    "yoga",
@@ -661,7 +730,10 @@
    "bake",
    "kitchen"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "kitchen"
+  ]
  },
  "Farming": {
   "t": [
@@ -677,7 +749,11 @@
   "a": [
    "farm"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "solarpunk",
+   "nature"
+  ]
  },
  "Gardening": {
   "t": [
@@ -693,7 +769,11 @@
   "a": [
    "garden"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "solarpunk",
+   "nature"
+  ]
  },
  "Pets": {
   "t": [
@@ -718,6 +798,9 @@
   ],
   "w": [
    "why"
+  ],
+  "st": [
+   "research"
   ]
  },
  "Mysteries in Science": {
@@ -733,6 +816,9 @@
   "w": [
    "mystery",
    "unknown"
+  ],
+  "st": [
+   "research"
   ]
  },
  "Comics": {
@@ -740,20 +826,22 @@
   "w": [
    "comic",
    "cartoon"
+  ],
+  "st": [
+   "books"
   ]
  },
  "Fiction": {
   "t": [],
   "w": [
-   "story",
    "fiction"
+  ],
+  "st": [
+   "books"
   ]
  },
  "Sci Fi": {
-  "t": [
-   "space-time",
-   "story-of-universe"
-  ],
+  "t": [],
   "w": [
    "sci-fi",
    "robot",

@@ -117,13 +117,13 @@
    "term": "Nitrogen fixation",
    "meaning": "Turning nitrogen gas from the air into a form that plants can use. Some bacteria do it. Lightning does a little. Factories do it too, to make fertiliser.",
    "example": "A bean plant's root bacteria fix nitrogen. A fertiliser factory also fixes nitrogen, using high heat and pressure.",
-   "art": "Three pictures of nitrogen fixing: a lightning flash, a root nodule with bacteria, and a fertiliser factory."
+   "art": "Three panels in a row, each with an arrow from air to plant food: a lightning flash in a cloud, a bean root nodule full of tiny bacteria, and a fertiliser factory with a chimney. Labels: lightning, bacteria, factory."
   },
   {
    "term": "Mycorrhiza",
    "meaning": "A partnership between a fungus and a plant root. The fungus spreads thin threads through the soil and brings minerals and water to the plant. The plant gives the fungus sugar. The word means 'fungus root'.",
    "example": "Most trees in a forest have fungi living on and inside their roots.",
-   "art": "A tree root wrapped in white fungal threads that spread out through the soil, with arrows of sugar going in and minerals coming out."
+   "art": "A tree root wrapped in white fungal threads that spread through brown soil. Yellow arrows carry sugar from the root into the fungus; blue arrows carry minerals and water from the fungus into the root. Labels: sugar, minerals."
   },
   {
    "term": "Limiting nutrient",
@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A magnified cutaway of soil showing round grains in brown, white gaps between them, and a root hair with a tiny oxygen arrow going in.",
-   "context": "Roots are alive and need to breathe. This card shows where the roots find air in the soil."
+   "context": "Roots are alive and need to breathe. This card shows where the roots find air in the soil.",
+   "tier": "req"
   },
   {
    "concept": "Drowning roots: why too much water kills",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "Two pots side by side. One pot drains freely and has white healthy roots. The other stands in a saucer of water and has brown roots and a drooping plant.",
-   "context": "A drooping plant is often thought to be thirsty. This card shows how too much water can kill a plant from below."
+   "context": "A drooping plant is often thought to be thirsty. This card shows how too much water can kill a plant from below.",
+   "tier": "req"
   },
   {
    "concept": "More than water and light: the mineral nutrients",
@@ -197,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A plant with arrows from the roots to the leaves labelled with N, P, K, Mg and Fe, and a small picture of what each one is used for.",
-   "context": "Plants need light, water and warmth. This card adds the things the roots take from the soil."
+   "context": "Plants need light, water and warmth. This card adds the things the roots take from the soil.",
+   "tier": "req"
   },
   {
    "concept": "Reading the leaves: clues to what is missing",
@@ -211,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A tomato plant with pale yellow lower leaves and green top leaves, and a lemon plant with its top leaves yellow and the veins green.",
-   "context": "A plant cannot tell you what is wrong, but their leaves can. This card shows how to read the clues."
+   "context": "A plant cannot tell you what is wrong, but their leaves can. This card shows how to read the clues.",
+   "tier": "req"
   },
   {
    "concept": "The shortest plank: the limiting nutrient",
@@ -224,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A barrel with five planks of different heights labelled N, P, K, Ca and Fe, with water filling to the shortest plank, N.",
-   "context": "Some minerals can be plentiful while one is short. This card shows why the shortest one decides how well a plant grows."
+   "context": "Some minerals can be plentiful while one is short. This card shows why the shortest one decides how well a plant grows.",
+   "tier": "req"
   },
   {
    "concept": "Growing without soil: the water culture test",
@@ -237,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "A glass jar with a plant held over water by a collar, white roots hanging in the water, with a small bubble stone adding air.",
-   "context": "If the soil only gives minerals and support, a plant should grow without soil. This card shows that it can."
+   "context": "If the soil only gives minerals and support, a plant should grow without soil. This card shows that it can.",
+   "tier": "rec"
   },
   {
    "concept": "Nitrogen: plenty in the air, but hard to use",
@@ -251,7 +257,8 @@
    ],
    "perspectives": [],
    "art": "A bottle of air full of nitrogen dots, with three arrows pointing to a lightning bolt, a bean root with nodules and a fertiliser factory.",
-   "context": "The air is mostly nitrogen, yet plants run short of it. This card explains why, and how nitrogen gets to roots."
+   "context": "The air is mostly nitrogen, yet plants run short of it. This card explains why, and how nitrogen gets to roots.",
+   "tier": "rec"
   },
   {
    "concept": "Beans and their bacteria: root nodules",
@@ -265,7 +272,8 @@
    ],
    "perspectives": [],
    "art": "A groundnut plant pulled from the soil with round nodules on the roots, and one nodule cut in half to show a pink inside and tiny bacteria.",
-   "context": "Some plants make their own nitrogen fertiliser with help. This card shows the trade inside a bean's roots."
+   "context": "Some plants make their own nitrogen fertiliser with help. This card shows the trade inside a bean's roots.",
+   "tier": "rec"
   },
   {
    "concept": "Fungus roots: the underground trade",
@@ -278,7 +286,8 @@
    ],
    "perspectives": [],
    "art": "A tree root wrapped in a white web of fungus threads that spread far out between soil grains, with sugar arrows going down and mineral arrows coming up.",
-   "context": "Roots do not work alone. This card shows the fungus partners that help most plants to feed."
+   "context": "Roots do not work alone. This card shows the fungus partners that help most plants to feed.",
+   "tier": "rec"
   },
   {
    "concept": "Compost and humus: dead things feed the living",
@@ -292,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A heap of dry leaves and peels on the left, earthworms and fungus threads in the middle, and dark crumbly compost in a plant pot on the right.",
-   "context": "Where do the minerals in soil come from? This card shows how dead leaves and dung return to plants."
+   "context": "Where do the minerals in soil come from? This card shows how dead leaves and dung return to plants.",
+   "tier": "opt"
   },
   {
    "concept": "Too much of a good thing: when fertiliser harms",
@@ -305,7 +315,8 @@
    ],
    "perspectives": [],
    "art": "A pot plant with brown crispy leaf edges beside a bottle of fertiliser with a large dose spilling, and a green pond downstream.",
-   "context": "If a little fertiliser helps, more may seem better. This card shows why it is not."
+   "context": "If a little fertiliser helps, more may seem better. This card shows why it is not.",
+   "tier": "rec"
   },
   {
    "concept": "A handful of soil is alive",
@@ -318,7 +329,8 @@
    ],
    "perspectives": [],
    "art": "A cutaway of soil showing an earthworm, fungus threads, beetles, ants, mites and a root, each labelled.",
-   "context": "Soil is more than grains. This card shows the living things that make it work."
+   "context": "Soil is more than grains. This card shows the living things that make it work.",
+   "tier": "opt"
   },
   {
    "concept": "Do roots decide where to grow?",
@@ -339,7 +351,8 @@
     }
    ],
    "art": "A root tip approaching a rock and a patch of rich soil, bending away from the rock and branching into the rich patch.",
-   "context": "A root has no eyes and no brain, and she finds her way with sensors, chemical signals and ion flow. This card shows how scientists describe what a root does, and where they disagree."
+   "context": "A root has no eyes and no brain, and she finds her way with sensors, chemical signals and ion flow. This card shows how scientists describe what a root does, and where they disagree.",
+   "tier": "opt"
   },
   {
    "concept": "Do trees share food through fungus networks?",
@@ -360,7 +373,8 @@
     }
    ],
    "art": "A forest with trees whose roots are joined by white thread-like fungi, with glowing dots moving along the threads, and a question mark above.",
-   "context": "A forest is often described as a connected community. This card shows what has been found and what is still argued."
+   "context": "A forest is often described as a connected community. This card shows what has been found and what is still argued.",
+   "tier": "rec"
   },
   {
    "concept": "The Green Revolution: more food, and new costs",
@@ -381,7 +395,8 @@
     }
    ],
    "art": "Two fields side by side: a tall thin traditional wheat plant bending over, and a short strong modern wheat plant carrying heavy grain, with a fertiliser bag and a water pump in the corner.",
-   "context": "Fertiliser changed how India feeds itself. This card shows what it gave, what it cost and why people still argue about it."
+   "context": "Fertiliser changed how India feeds itself. This card shows what it gave, what it cost and why people still argue about it.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -556,7 +571,7 @@
    "Soil looks solid. What shows you that it is full of gaps?"
   ],
   "art": [
-   "A third-floor balcony in Chennai in heavy rain, with pots of tulsi and curry leaf and a big blue pot holding a brinjal plant with yellow drooping leaves.",
+   "A third-floor balcony in Chennai in heavy sideways rain. Pots of tulsi and curry leaf stand along the rail; in front, a big blue pot holds a brinjal plant with yellowing, drooping lower leaves. A saucer under it overflows.",
    "A girl kneeling on wet tiles pushing a finger into a soaked pot, with a saucer full of green water and a broken tile plugging the hole.",
    "A girl pouring water from a jug onto dry soil in a clear glass, with silver bubbles rising, and her mother watching.",
    "A brinjal plant tipped out on newspaper, the root ball white at the top and brown and slimy at the bottom, with a grandmother, a father and a girl looking on.",
@@ -591,27 +606,51 @@
      "items": [
       {
        "f": "BRIGHT SUN. Every tree takes 3 sugar tokens.",
-       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar."
+       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUN. Every tree takes 3 sugar tokens.",
-       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar."
+       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUN. Every tree takes 3 sugar tokens.",
-       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar."
+       "b": "Strong light makes photosynthesis fast, so the leaves make a lot of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY. Every tree takes 1 sugar token.",
-       "b": "Dim light means slow photosynthesis, so only a little sugar is made."
+       "b": "Dim light means slow photosynthesis, so only a little sugar is made.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY. Every tree takes 1 sugar token.",
-       "b": "Dim light means slow photosynthesis, so only a little sugar is made."
+       "b": "Dim light means slow photosynthesis, so only a little sugar is made.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "GOOD RAIN. Every tree takes 2 sugar tokens.",
-       "b": "Water is no longer short, and there is enough light, so the leaves make a fair amount of sugar."
+       "b": "Water is no longer short, and there is enough light, so the leaves make a fair amount of sugar.",
+       "img": {
+        "src": "media/cards/what-plants-need-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "HOT DRY SPELL. Every tree takes 2 sugar tokens. The fungus pays 1 mineral token of their choice to the pile.",
@@ -1908,7 +1947,8 @@
      "think": "If the gaps are half of the soil, where are most of a plant's roots living: in the grains, or in the gaps?",
      "context": "In this step, you say what you found and link it to the roots of a plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil Breath: how much air is hiding in soil?\": 3 identical clear cups with straight sides, measuring jug marked in millilitres, about 400 millilitres of dry garden soil, about 200 millilitres of dry sand, spoon, pot of water and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2104,7 +2144,8 @@
      "mins": 15,
      "what": "Measure, check the roots and draw the jars. Write what you found, what you saw that shows it, and why it happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seedlings Without Soil: do plants need minerals?\": 3 clear jars or glasses, 9 rajma, 3 squares of thick card or foam, liquid plant fertiliser with a measuring spoon or dropper, about 1.5 litres of low-mineral water: rainwater from a clean bowl, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2301,7 +2342,8 @@
      "mins": 10,
      "what": "Count and measure the roots one last time. Draw a cutting from each jar. Write what you found, what you saw that shows it, and why it happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Roots Need to Breathe: cuttings in boiled water with and without air\": 2 clear glass jars or tall glasses, 10 fresh cuttings of mint, 700 millilitres of water boiled, 1 teaspoon of cooking oil and a clean spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2416,7 +2458,8 @@
      "think": "Soil is mostly tiny rock grains with a little dead leaf. Why does a plant grow better in soil than in pure sand?",
      "context": "In this step, you measure the layers and think about what soil is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil in a Jar: what is soil made of?\": tall clear jar with a lid, about 150 millilitres of garden soil with the stones and twigs picked out, water, ruler and a marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2511,7 +2554,8 @@
      "think": "There are more living things in a spoon of healthy soil than you can count. What do they do while we are not looking?",
      "context": "In this step, you return the soil and think about who does what."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Lives in the Soil? A spoonful of life (if you have a garden or a park nearby)\": white sheet or tray, handful of leaf litter and soil from under a tree or from a compost heap, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2622,7 +2666,8 @@
      "parent": "A pink or red centre shows the nodule is active. A white or green centre shows it is old or not working. A cut nodule can look dry within minutes. If you have no blade, a grown-up can squash one nodule between two clean fingernails and look for a pink smear. Keep the plate in good light.",
      "context": "In this step, a grown-up cuts a nodule and you look inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Pink Factories: nodules on a bean's roots\": whole plant of a bean-family crop with roots, magnifying glass, clean sharp blade or knife, white plate and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2717,7 +2762,8 @@
      "think": "A plant doctor never knows for sure from one look. What else could you check to be more certain?",
      "context": "In this step, you share your guesses and think about what else you would check."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plant Check-up Walk: read the leaves and feel the soil\": notebook, magnifying glass, plant clue chart. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2825,7 +2871,8 @@
      "think": "In a bottle, you can see the lowest notch. A farmer cannot see it in the soil. How could she find it?",
      "context": "In this step, you link the model to a real farmer's problem."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Liebig's Bottle: the shortest plank sets the level\": clean 1-litre plastic bottle, scissors, jug of water, paper labels and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2926,7 +2973,8 @@
      "think": "A mangrove tree grows in salty mud, and sends up pencil-like roots into the air. What might those roots be for?",
      "context": "In this step, you draw what you saw and compare different ways plants get air to their roots."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Air Pipes in a Lotus Stem: how roots in mud get air\": piece of lotus stem or lotus root, bowl of water, clean sharp knife, magnifying glass and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3076,7 +3124,8 @@
      "think": "The heap got smaller. The matter was not destroyed. Where did the carbon in the peels go?",
      "context": "In this step, you check the compost bottle through the weeks and say what the decomposers did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From Peels to Plant Food: a compost bottle\": clear 2-litre plastic bottle, dry leaves or torn newspaper, vegetable and fruit peels from the kitchen, handful of garden soil, spray bottle or cup of water, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3183,7 +3232,8 @@
      "think": "A pot for a cactus and a pot for a rice plant need very different drainage. How would you change your design for each?",
      "context": "In this step, you improve your pot and compare the two tests."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pot That Never Drowns: design a pot that drains well and still holds water\": plastic bottle or tin, garden soil, measuring jug, saucer or a second tray, bricks or blocks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3288,7 +3338,8 @@
      "context": "In this step, you choose your best plan and explain it.",
      "parent": "The highest possible score is 23 (rice, maize, groundnut three times, maize). Two to four children can each plan and compare scores, or work as a team on one field."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rotation Plan: feed the soil for six seasons\": paper and a pencil, 6 small squares of paper, dried beans or buttons, copy of the crop rules. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -4029,7 +4080,7 @@
    "A bean and her root bacteria each need the other. Where does the bean end and the bacteria begin?",
    "What else looks solid but is really mostly gaps, and what lives in the gaps?"
   ],
-  "art": "A cutaway of soil showing grains, white air gaps, a root hair, a nodule with bacteria and a thread of fungus, all sharing the same space."
+  "art": "Cut-away of soil: brown grains, white air gaps between them (nearly half the space), a root with a white root hair, a small round nodule with bacteria dots, and a thread of fungus. All share the same space. Labels: air, nodule, fungus."
  },
  "how_we_found_out": {
   "story": "In the early 1800s, many farm scientists believed in the humus theory: that plants feed on humus, the dark rotting stuff in soil. In 1840, the chemist Justus von Liebig argued that plants take only simple minerals from the soil, and carbon dioxide from the air. A German scientist, Carl Sprengel, had written something similar in 1828, but few listened. Around 1860, two German scientists, Julius Sachs and Wilhelm Knop, tested the idea. They grew plants in glass jars with their roots in water. The water held only a few simple mineral salts, and there was no soil and no humus. The plants grew well, flowered and made seeds. So humus was not the plant's food. The soil gives minerals, water and a place to hold on. The plant makes their own food in their leaves.",

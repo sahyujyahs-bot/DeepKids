@@ -1,0 +1,718 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Electric current",
+     "meaning": "A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell.",
+     "example": "The glow of an LED shows that a current flows through it.",
+     "art": "A simple drawing for: The glow of an LED shows that a current flows through it."
+    },
+    {
+     "term": "Voltage",
+     "meaning": "The push that drives an electric current round a loop.",
+     "example": "One AA cell gives 1.5 volts, and the supply at home gives 230 volts.",
+     "art": "A simple drawing for: One AA cell gives 1.5 volts, and the supply at home gives 230 volts."
+    },
+    {
+     "term": "Volt",
+     "meaning": "The unit for the size of an electric push.",
+     "example": "An AA cell gives about 1.5 volts, and the supply at home is 230 volts.",
+     "art": "A simple drawing for: An AA cell gives about 1.5 volts, and the supply at home is 230 volts."
+    },
+    {
+     "term": "Ampere",
+     "meaning": "The unit for the size of an electric current.",
+     "example": "A small fan takes about a third of an ampere from the supply.",
+     "art": "A simple drawing for: A small fan takes about a third of an ampere from the supply."
+    },
+    {
+     "term": "Circuit",
+     "meaning": "A complete loop of wire that a current can flow round.",
+     "example": "The wires of a toy motor joined together make a circuit.",
+     "art": "A simple drawing for: The wires of a toy motor joined together make a circuit."
+    },
+    {
+     "term": "Electron",
+     "meaning": "A tiny particle that carries electric charge and is already inside every wire.",
+     "example": "When a bulb lights, electrons in the wire all move round the loop together.",
+     "art": "A simple drawing for: When a bulb lights, electrons in the wire all move round the loop together."
+    },
+    {
+     "term": "Atom",
+     "meaning": "One of the tiny particles that everything is built from.",
+     "example": "The heat of a nuclear station comes from splitting atoms.",
+     "art": "A simple drawing for: The heat of a nuclear station comes from splitting atoms."
+    },
+    {
+     "term": "Magnetic field",
+     "meaning": "The space around a magnet or a current where it can push or pull another magnet or a piece of iron.",
+     "example": "A fridge magnet makes a steel pin jump from a finger-width away.",
+     "art": "A simple drawing for: A fridge magnet makes a steel pin jump from a finger-width away."
+    },
+    {
+     "term": "Magnetism",
+     "meaning": "The pulling and pushing of magnets, and of coils that carry a current.",
+     "example": "A magnet's magnetism picks up a pin from a table.",
+     "art": "A simple drawing for: A magnet's magnetism picks up a pin from a table."
+    },
+    {
+     "term": "Electromagnet",
+     "meaning": "A coil with a current in it, which acts as a magnet only while the current flows.",
+     "example": "A crane at a scrapyard drops its steel when the current is switched off.",
+     "art": "A simple drawing for: A crane at a scrapyard drops its steel when the current is switched off."
+    },
+    {
+     "term": "Coil",
+     "meaning": "Wire wound round and round, so that the pushes of its turns add up.",
+     "example": "A coil of 100 turns gives about ten times the push of a coil of 10 turns.",
+     "art": "A simple drawing for: A coil of 100 turns gives about ten times the push of a coil of 10 turns."
+    },
+    {
+     "term": "Induction",
+     "meaning": "Making an electric push in a wire by changing the magnetic field through it.",
+     "example": "Moving a magnet into a coil of wire makes a push in the coil by induction.",
+     "art": "A simple drawing for: Moving a magnet into a coil of wire makes a push in the coil by induction."
+    },
+    {
+     "term": "Induced current",
+     "meaning": "The current driven in a closed loop of wire by induction.",
+     "example": "A meter joined to a coil flickers while a magnet is moved in or out.",
+     "art": "A simple drawing for: A meter joined to a coil flickers while a magnet is moved in or out."
+    },
+    {
+     "term": "Induced voltage",
+     "meaning": "The electric push that appears in a coil when the flux through it changes.",
+     "example": "A coil of 100 turns gives ten times the induced voltage of a coil of 10.",
+     "art": "A simple drawing for: A coil of 100 turns gives ten times the induced voltage of a coil of 10."
+    },
+    {
+     "term": "Faraday's law",
+     "meaning": "The rule that induced voltage grows with how fast the field through a coil changes and with the number of turns.",
+     "example": "A bicycle dynamo lamp glows brighter when you ride faster.",
+     "art": "A simple drawing for: A bicycle dynamo lamp glows brighter when you ride faster."
+    },
+    {
+     "term": "Flux",
+     "meaning": "How much magnetic field passes through a loop, which depends on the field's strength, the loop's size and how squarely it faces the field.",
+     "example": "Rain through a window is the same kind of thing: more rain, a bigger window and facing the rain all let more through.",
+     "art": "A simple drawing for: Rain through a window is the same kind of thing: more rain, a bigger window and facing the rain all let more through."
+    },
+    {
+     "term": "Generator",
+     "meaning": "A machine that makes an electric current when its shaft is turned.",
+     "example": "The small dynamo on a bicycle is a generator that the pedalling turns.",
+     "art": "A simple drawing for: The small dynamo on a bicycle is a generator that the pedalling turns."
+    },
+    {
+     "term": "Motor",
+     "meaning": "A machine that turns a shaft when an electric current flows through it.",
+     "example": "The motor in a ceiling fan turns the blades when the current flows.",
+     "art": "A simple drawing for: The motor in a ceiling fan turns the blades when the current flows."
+    },
+    {
+     "term": "Alternating current",
+     "meaning": "A current that flows one way and then the other, over and over.",
+     "example": "The supply at home is alternating current, and a battery gives direct current.",
+     "art": "A simple drawing for: The supply at home is alternating current, and a battery gives direct current."
+    },
+    {
+     "term": "Direct current",
+     "meaning": "A current that flows one way only.",
+     "example": "A torch cell gives direct current.",
+     "art": "A simple drawing for: A torch cell gives direct current."
+    },
+    {
+     "term": "Cycle",
+     "meaning": "One full forward-and-back swing of the current in a wire.",
+     "example": "The supply at home makes 50 cycles each second.",
+     "art": "A simple drawing for: The supply at home makes 50 cycles each second."
+    },
+    {
+     "term": "Frequency",
+     "meaning": "How many times something repeats each second.",
+     "example": "The electricity supply in India repeats its cycle 50 times each second.",
+     "art": "A simple drawing for: The electricity supply in India repeats its cycle 50 times each second."
+    },
+    {
+     "term": "Hertz",
+     "meaning": "The unit for frequency, where one hertz is one cycle each second.",
+     "example": "The supply in India is 50 hertz.",
+     "art": "A simple drawing for: The supply in India is 50 hertz."
+    },
+    {
+     "term": "Lenz's law",
+     "meaning": "The rule that an induced current always pushes against the change that makes it.",
+     "example": "Pushing a magnet into a closed coil makes the coil push the magnet back.",
+     "art": "A simple drawing for: Pushing a magnet into a closed coil makes the coil push the magnet back."
+    },
+    {
+     "term": "Energy",
+     "meaning": "What lets things move, heat up, glow or change, which science counts with working rules and has no final definition for.",
+     "example": "A generator turns the energy of the moving shaft into the energy of the current.",
+     "art": "A simple drawing for: A generator turns the energy of the moving shaft into the energy of the current."
+    },
+    {
+     "term": "Conservation of energy",
+     "meaning": "The rule that energy is never made from nothing and never lost, and only changes form or moves on.",
+     "example": "A hand-crank torch gives out as much energy as the hand puts in, less a little lost as heat.",
+     "art": "A simple drawing for: A hand-crank torch gives out as much energy as the hand puts in, less a little lost as heat."
+    },
+    {
+     "term": "Load",
+     "meaning": "Whatever takes electricity from a generator, such as lamps, fans and motors.",
+     "example": "On a festival evening the load on the grid is large because so many lamps are lit.",
+     "art": "A simple drawing for: On a festival evening the load on the grid is large because so many lamps are lit."
+    },
+    {
+     "term": "Push-back",
+     "meaning": "The pushing against your hand that you feel when you turn a generator that has a current flowing.",
+     "example": "A hand-crank torch gets harder to crank when the lamp is bright.",
+     "art": "A simple drawing for: A hand-crank torch gets harder to crank when the lamp is bright."
+    },
+    {
+     "term": "Eddy current",
+     "meaning": "A swirl of induced current inside a solid piece of metal when the field through it changes.",
+     "example": "A magnet falls slowly down a copper pipe because eddy currents push back on it.",
+     "art": "A simple drawing for: A magnet falls slowly down a copper pipe because eddy currents push back on it."
+    },
+    {
+     "term": "Rotor",
+     "meaning": "The spinning part of a generator, which in a power station is an electromagnet.",
+     "example": "A power-station rotor can be as long as a bus.",
+     "art": "A simple drawing for: A power-station rotor can be as long as a bus."
+    },
+    {
+     "term": "Stator",
+     "meaning": "The fixed outer coils of a generator, where the large current is made.",
+     "example": "The stator stays still while the rotor spins inside it.",
+     "art": "A simple drawing for: The stator stays still while the rotor spins inside it."
+    },
+    {
+     "term": "Turbine",
+     "meaning": "A wheel with blades that is turned by steam, water or wind and that turns a generator's shaft.",
+     "example": "Water falling through a dam at Mettur turns a turbine.",
+     "art": "A simple drawing for: Water falling through a dam at Mettur turns a turbine."
+    },
+    {
+     "term": "Efficiency",
+     "meaning": "The share of the energy put in that comes out as the useful kind.",
+     "example": "A large generator turns about 98 of every 100 units of work into electricity.",
+     "art": "A simple drawing for: A large generator turns about 98 of every 100 units of work into electricity."
+    },
+    {
+     "term": "Three-phase power",
+     "meaning": "Power from three sets of coils, a third of a turn apart, so that their pushes peak one after another.",
+     "example": "Pylons carry wires in sets of three.",
+     "art": "A simple drawing for: Pylons carry wires in sets of three."
+    },
+    {
+     "term": "Transformer",
+     "meaning": "Two coils on an iron core that raise or lower the voltage of an alternating current.",
+     "example": "The grey box on a street pole is a transformer that lowers the voltage for homes.",
+     "art": "A simple drawing for: The grey box on a street pole is a transformer that lowers the voltage for homes."
+    },
+    {
+     "term": "Power",
+     "meaning": "How fast energy is made or used, which is voltage multiplied by current and is measured in watts.",
+     "example": "A ceiling fan may use 75 watts.",
+     "art": "A simple drawing for: A ceiling fan may use 75 watts."
+    },
+    {
+     "term": "Kilowatt-hour",
+     "meaning": "The energy used by something that uses 1,000 watts for one hour, which is one unit on the electricity bill.",
+     "example": "A 100-watt lamp lit for 10 hours uses one kilowatt-hour.",
+     "art": "A simple drawing for: A 100-watt lamp lit for 10 hours uses one kilowatt-hour."
+    },
+    {
+     "term": "Grid",
+     "meaning": "The linked network of power stations and wires that supplies a whole country.",
+     "example": "The lamp in your room is part of the grid.",
+     "art": "A simple drawing for: The lamp in your room is part of the grid."
+    },
+    {
+     "term": "Synchronous",
+     "meaning": "Running together in step.",
+     "example": "All the generators of India's main grid turn in step with each other.",
+     "art": "A simple drawing for: All the generators of India's main grid turn in step with each other."
+    },
+    {
+     "term": "Back voltage",
+     "meaning": "The push made by a motor's own coil as it spins, which opposes the supply that drives it.",
+     "example": "A fan draws the most current when it starts, because it is still and the back voltage is zero.",
+     "art": "A simple drawing for: A fan draws the most current when it starts, because it is still and the back voltage is zero."
+    },
+    {
+     "term": "Inverter",
+     "meaning": "A box that changes direct current into alternating current.",
+     "example": "A solar panel makes direct current, and an inverter changes it for the grid.",
+     "art": "A simple drawing for: A solar panel makes direct current, and an inverter changes it for the grid."
+    },
+    {
+     "term": "LED",
+     "meaning": "A small light that glows when a small current flows through it in the right direction.",
+     "example": "A torch with a row of tiny white lights has LEDs.",
+     "art": "A simple drawing for: A torch with a row of tiny white lights has LEDs."
+    },
+    {
+     "term": "Perpetual motion machine",
+     "meaning": "An imagined machine that would run for ever, or give out more energy than it takes in.",
+     "example": "No such machine has ever worked when it was measured carefully.",
+     "art": "A simple drawing for: No such machine has ever worked when it was measured carefully."
+    },
+    {
+     "term": "Momentum",
+     "meaning": "The amount of motion something has, which depends on how heavy it is and how fast it goes.",
+     "example": "A heavy truck moving slowly can have as much momentum as a light scooter moving fast.",
+     "art": "A simple drawing for: A heavy truck moving slowly can have as much momentum as a light scooter moving fast."
+    },
+    {
+     "term": "Ether",
+     "meaning": "A still, invisible substance that physicists once imagined filled all of space, and that no test has found.",
+     "example": "Lorentz and others thought that moving through the ether was truly different from standing still in it.",
+     "art": "A simple drawing for: Lorentz and others thought that moving through the ether was truly different from standing still in it."
+    },
+    {
+     "term": "Relativity",
+     "meaning": "Einstein's theory of how space, time and motion look different to people who move differently.",
+     "example": "Einstein started the theory of relativity from the puzzle of the moving magnet and the moving coil.",
+     "art": "A simple drawing for: Einstein started the theory of relativity from the puzzle of the moving magnet and the moving coil."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "Tara joins a cell, a bulb and two wires in a ring and the bulb lights. She lifts one wire off the cell. What happens?",
+     "opts": [
+      "The bulb brightens, because more charge is free",
+      "The bulb stays lit, because the cell has already pushed charge in",
+      "The bulb goes out, because the loop is broken",
+      "The bulb goes out, because the cell is empty"
+     ],
+     "a": 2,
+     "why": "A current flows only round a complete loop. Break the ring anywhere and the flow stops everywhere at once.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these makes a current in a coil with no cell in it?",
+     "opts": [
+      "A magnet being moved in and out of the coil",
+      "A strong magnet resting next to the coil",
+      "A strong magnet resting inside the coil",
+      "A coil resting in the dark"
+     ],
+     "a": 0,
+     "why": "A current appears only while the magnetic field through the coil is changing. A magnet that stays still changes nothing, however strong it is.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A magnet is moved into coil A, and then into coil B, which has 3 times as many turns. The speed is the same. How do the voltages compare?",
+     "opts": [
+      "B gives one third of A's voltage",
+      "They give equal voltages",
+      "B gives 9 times A's voltage",
+      "B gives 3 times A's voltage"
+     ],
+     "a": 3,
+     "why": "Each turn gets its own push and the pushes add up. Three times the turns gives three times the voltage.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A south pole is pushed towards a coil with joined ends. Which pole does the coil show to it?",
+     "opts": [
+      "North, so the two attract",
+      "South, so the two repel",
+      "No pole at all",
+      "Whichever pole is nearer"
+     ],
+     "a": 1,
+     "why": "By Lenz's law the coil pushes against the change. Two south poles repel, so the coil pushes the magnet back.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Imran turns a toy motor by hand. With its wires apart it spins freely. With the wires joined it feels stiff. Why?",
+     "opts": [
+      "Joined wires make the shaft heavier",
+      "Joined wires cool the motor",
+      "The wires rub on the shaft",
+      "A current can flow, and it pushes back against his turning"
+     ],
+     "a": 3,
+     "why": "The turning shaft makes a current in the joined loop, and by Lenz's law the current resists the turning. With the wires apart no current can flow.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A girl cranks a torch and the lamp glows. Where does the energy of the light come from?",
+     "opts": [
+      "From the torch case",
+      "From the work of her arm against the push-back",
+      "From a magnet that gives energy for ever",
+      "From nowhere"
+     ],
+     "a": 1,
+     "why": "Energy is never made from nothing. Her arm pushes against the push-back, and that work comes out as electricity and then light.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a power-station generator spin an electromagnet inside fixed coils?",
+     "opts": [
+      "The huge current need not cross a sliding contact, and the strength can be set",
+      "It makes more energy that way",
+      "Fixed magnets cannot be made",
+      "The coils would melt if they turned"
+     ],
+     "a": 0,
+     "why": "The large current stays in the fixed coils. The spinning electromagnet's own small current can be changed to hold the voltage steady.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A water-driven generator has 20 poles, and a steam generator has 2. Why can the first turn much more slowly?",
+     "opts": [
+      "Water is heavier than steam",
+      "It makes fewer cycles each second",
+      "Each turn gives many cycles, so fewer turns are needed",
+      "Slow turning gives more voltage"
+     ],
+     "a": 2,
+     "why": "Each pair of poles gives one cycle in a turn. With 10 pairs the rotor needs only 5 turns a second to make 50 cycles.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A town far from a dam gets its power at 400,000 volts, not 4,000. What does this save?",
+     "opts": [
+      "Some metal in the generator",
+      "Much of the heat that the wires would waste",
+      "The need for any transformer",
+      "The time the power takes to arrive"
+     ],
+     "a": 1,
+     "why": "For the same power a higher voltage needs a smaller current. The heat lost grows with the square of the current, so it falls a great deal.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A transformer's second coil has 10 times the turns of its first. A steady 1.5 volt cell is joined to the first. What does the second coil give?",
+     "opts": [
+      "15 volts, steadily",
+      "0.15 volts, steadily",
+      "1.5 volts, steadily",
+      "Nothing, because a steady current makes no change in the field"
+     ],
+     "a": 3,
+     "why": "A transformer needs a changing current. A steady cell makes a steady field in the core, so no voltage is induced in the second coil.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Everyone in a state switches on a lamp at the same moment. What do the shafts of the generators feel?",
+     "opts": [
+      "A little more push-back, shared by all of them",
+      "Nothing at all",
+      "Less push-back",
+      "Push-back only in the nearest one"
+     ],
+     "a": 0,
+     "why": "Each lamp draws a little current, and every generator on the grid shares the extra push-back. The shafts slow a little together.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why do grid operators watch the frequency all the time?",
+     "opts": [
+      "It shows the time of day",
+      "It shows the voltage in each home",
+      "It shows whether supply and demand are in balance",
+      "It shows the speed of the wind"
+     ],
+     "a": 2,
+     "why": "If demand outruns supply the shafts slow and the frequency falls below 50. If supply outruns demand it rises. Operators ask stations to adjust.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0",
+   "value": {
+    "t": "fill",
+    "p": "A current can flow only round a complete ____.",
+    "a": [
+     "loop",
+     "circuit",
+     "ring"
+    ],
+    "why": "Break the loop anywhere and the flow stops everywhere at once. A cell pushes the charge round, but only a closed loop lets it flow.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.8",
+   "value": "A steam station: a boiler heats up: the marker moves up 1"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "A team that plays each card so as to bring the marker as near to 50 as it can wins about 67 games in 100 with 2 players, about 90 with 3 and about 97 with 4 (a computer played 40,000 games for each number of players). With the harder rule, losing at the second blackout, the wins fall to about 59, 83 and 91. Your games will differ."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Water turns generators at Mettur in Tamil Nadu, Idukki in Kerala and many other dams. A hydro station has no boiler, so it can waste less than a steam station."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": "end",
+   "item": "An induction cooktop makes a quickly changing field under its glass. Currents swirl in the base of a steel pot, and the pot itself heats. A grown-up uses it, because it runs on the wall socket."
+  },
+  {
+   "op": "insert",
+   "list": "ask_kids",
+   "after": "end",
+   "item": "Faraday's start came from a book by Jane Marcet. Who has helped you learn something, even if their name is not on it?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,10 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Every distant galaxy is moving away from us, and in 1998 two teams found that the moving apart is speeding up. Whatever does the pushing was named dark energy, and nobody knows what it is. A steady push thins everything out. A growing push tears it apart. A fading push lets gravity pull it back, and one unmeasured number decides which. All three futures are tens of thousands of millions of years away, so nothing here changes a day for anyone alive."
+  }
+ ]
+}

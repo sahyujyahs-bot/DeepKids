@@ -85,7 +85,8 @@
     }
    ],
    "context": "This card says what sorting is. You did it in the Yes-or-No Sort.",
-   "art": "A child's room with socks in one open drawer and shirts in another, and a small girl holding up one sock."
+   "art": "A child's room with socks in one open drawer and shirts in another, and a small girl holding up one sock.",
+   "tier": "req"
   },
   {
    "concept": "A question makes the groups",
@@ -108,7 +109,8 @@
     }
    ],
    "context": "This card is about the question you ask when you sort.",
-   "art": "Two circles of dupatta on the floor, one labelled YES and one labelled NO, with a key and a coin in the YES circle and a pencil and a comb in the NO circle."
+   "art": "Two circles of dupatta on the floor, one labelled YES and one labelled NO, with a key and a coin in the YES circle and a pencil and a comb in the NO circle.",
+   "tier": "req"
   },
   {
    "concept": "A key: yes or no questions, one after another",
@@ -123,7 +125,8 @@
    "perspectives": [],
    "context": "This card is about how a row of questions can find one thing.",
    "art": "A signboard with two questions, a yes arrow and a no arrow from each, and each arrow leading to the next question.",
-   "one_view": "A key is a plain sorting tool. Every key works the same way, with yes or no answers, so there is no other view to show here."
+   "one_view": "A key is a plain sorting tool. Every key works the same way, with yes or no answers, so there is no other view to show here.",
+   "tier": "rec"
   },
   {
    "concept": "A test settles a tricky thing",
@@ -146,7 +149,8 @@
     }
    ],
    "context": "This card is about things that are hard to sort, and how to decide where they go.",
-   "art": "A girl tapping a clear bottle with a spoon and listening carefully, with a second clear bottle beside it."
+   "art": "A girl tapping a clear bottle with a spoon and listening carefully, with a second clear bottle beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Why the steel katori floats and the steel spoon sinks",
@@ -169,7 +173,8 @@
     }
    ],
    "context": "This card explains what you saw in the Sink or Float Sort, where the steel spoon and the steel katori did different things.",
-   "art": "Side by side: a steel spoon at the bottom of a bucket, and a steel katori floating with small arrows under it pointing up to show the water pushing."
+   "art": "Side by side: a steel spoon at the bottom of a bucket, and a steel katori floating with small arrows under it pointing up to show the water pushing.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -630,7 +635,8 @@
       "why": "Both are steel. The katori's wide, hollow shape held air, so steel and air together were light enough for the water to hold up. When water filled it, the air was gone and it sank."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sink or Float Sort: does the metal group stay together?\": bucket or a big vessel, steel spoon, light steel katori or small bowl, one-rupee coin, key, wooden spoon, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -751,7 +757,8 @@
      "say": "Each answer tells us which card to read next. Where does the steel spoon end up?",
      "kid": "Read the card. Yes or no? Then go to the next card."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Yes-or-No Sort: is it metal?\": two dupattas, ten safe things from the kitchen, blunt table knife with a steel blade and a plastic handle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -836,7 +843,8 @@
       "why": "A chips packet is shiny, but it is mostly plastic. It is soft and crinkly, and it makes no ting when you tap it. The spoon, the tumbler and the key are metal."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Odd One Out Trays\": two steel plates, small things made of metal, steel tumbler and an empty chips packet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -920,7 +928,8 @@
       "why": "Old paper is soaked and pressed into new paper. Old metal is melted to make new metal. Old plastic is cut and melted too. Each needs its own factory, so they must be sorted first."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Recycling Corner: sort what we throw away\": three old bags or cardboard boxes, paper and crayons, clean dry things from the waste: old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -937,31 +946,59 @@
      "items": [
       {
        "f": "A steel tumbler",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pencil",
-       "b": "Not metal. It is mostly wood."
+       "b": "Not metal. It is mostly wood.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A key",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Not metal. It is cloth."
+       "b": "Not metal. It is cloth.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A one-rupee coin",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bucket",
-       "b": "Not metal. It is plastic."
+       "b": "Not metal. It is plastic.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A safety pin",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
@@ -969,35 +1006,67 @@
       },
       {
        "f": "A steel katori",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass bangle",
-       "b": "Not metal. It is glass."
+       "b": "Not metal. It is glass.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker",
-       "b": "Mostly metal, with a plastic handle and a rubber ring. Both baskets are right."
+       "b": "Mostly metal, with a plastic handle and a rubber ring. Both baskets are right.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden rolling pin",
-       "b": "Not metal. It is wood."
+       "b": "Not metal. It is wood.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen foil",
-       "b": "Metal. It is a very thin sheet of aluminium."
+       "b": "Metal. It is a very thin sheet of aluminium.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chips packet",
-       "b": "Not metal. It is mostly plastic, with a very thin shiny coat inside."
+       "b": "Not metal. It is mostly plastic, with a very thin shiny coat inside.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Metal"
+       "b": "Metal",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chiratta ladle made from a coconut shell",
-       "b": "Not metal. The bowl is coconut shell and the handle is wood."
+       "b": "Not metal. The bowl is coconut shell and the handle is wood.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1089,11 +1158,19 @@
      "items": [
       {
        "f": "A steel spoon",
-       "b": "Metal. Stand stiff and straight, like a steel rod."
+       "b": "Metal. Stand stiff and straight, like a steel rod.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dupatta",
-       "b": "Cloth. Flop and wave your arms softly, like cloth in the wind."
+       "b": "Cloth. Flop and wave your arms softly, like cloth in the wind.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
@@ -1101,23 +1178,43 @@
       },
       {
        "f": "A rubber band",
-       "b": "Rubber. Stretch your arms wide, then spring back in."
+       "b": "Rubber. Stretch your arms wide, then spring back in.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden plank",
-       "b": "Wood. Lie flat and stiff on the floor, like a plank."
+       "b": "Wood. Lie flat and stiff on the floor, like a plank.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bottle",
-       "b": "Plastic. Squeeze in a little, then pop back out."
+       "b": "Plastic. Squeeze in a little, then pop back out.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass bangle",
-       "b": "Glass. Stay very, very still and careful, so you don't break."
+       "b": "Glass. Stay very, very still and careful, so you don't break.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of atta dough",
-       "b": "Dough. Squash down slowly and stay squashed."
+       "b": "Dough. Squash down slowly and stay squashed.",
+       "img": {
+        "src": "media/cards/sorting-materials-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1284,7 +1381,8 @@
       "why": "A cloth rabbit is soft, so it answers yes to the question 'Is it soft?'. It goes in the soft group."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Sorting Book\": three sheets of paper, crayons or sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1392,7 +1490,8 @@
       "why": "In the Sink or Float Sort, wood floated and the coin sank. A raft needs things that float, so the test tells us what to choose."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Raft for a Small Toy\": ice-cream sticks or old pencils, plastic bottle caps, empty plastic bottle with its cap on, sticky tape or rubber bands, small plastic toy or an eraser, bucket half full of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1,0 +1,42 @@
+{
+ "unit": "sci.sky.other-worlds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Can any of this be checked on planets round other stars? Such planets are called exoplanets. They are too far away to visit, and most cannot even be seen as separate dots. But some pass in front of their star as seen from here. During the crossing, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own wavelengths, as the lesson 'Light fingerprints' explains. Astronomers compare the star's light during the crossing with its light before. In 2001 a team led by David Charbonneau reported sodium in the air of a giant planet this way. A later study did not find it again, so that first reading is now doubted. In 2022 the James Webb Space Telescope found clear signs of carbon dioxide in the air of a planet called WASP-39 b."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Two astronomers, James Owen and Yanqin Wu, described such a gap and its cause in 2013, before it was clearly measured."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.who",
+   "value": "Scientists of the MAVEN mission, led until 2021 by Bruce Jakosky"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Venus, Earth, Mars sizes and temperatures; sunlight at Venus about twice and at Mars under half the Earth's; escape speeds 11.2, 10.4 and 5.0 km per second; more than 6,000 confirmed exoplanets by 2025: standard figures, not re-fetched.",
+    "The two families of early-Venus models (Way and others 2016; Turbet and others 2021) and 'perhaps 200 crore years' of possible seas (Wikipedia says only '600 million to several billion years'); the later status of the 2020 phosphine report.",
+    "Mars: lake and river features older than 300 crore years; Olympus Mons about 22 km; Mars Global Surveyor 1997; field lost close to 400 crore years ago; Mars losing close to 100 grams per second (not on the Wikipedia MAVEN page). MAVEN itself fell silent in December 2025 and the mission was ended in June 2026; the lesson does not say it is still working.",
+    "Water boils at about 88 degrees Celsius at Leh and close to 120 in a pressure cooker; liquid water above 250 degrees at Venus's pressure: by calculation, not re-fetched.",
+    "Earth's outer core from about 2,900 km down; magnetic field for at least 350 crore years; Gunell and others 2018; Walker, Hays and Kasting 1981; oxygen rise from close to 240 crore years ago; Tyrrell 2020 and the 'small share of runs' wording (Wikipedia confirmed only his 2013 book).",
+    "Carbon dioxide close to 280 ppm before 1750 and above 420 now; the Sun's brightening in roughly 100 crore years (Wikipedia: about 10 per cent brighter in a billion years; Goldblatt and Watson say a runaway in about 200 crore years, so 'may' is right).",
+    "LHS 3844 b (2019); dimethyl sulphide on a comet (2024); HAT-P-11 b; Zubrin's and Sagan's positions; 'Snowball Earth' about 70 crore years ago; last magnetic reversal about 7.8 lakh years ago; MAVEN's March 2015 storm result ('about ten times').",
+    "How we found out: Arrhenius 1918, Lowell about 1900, Cornell Mayer 1956, Mariner 2 (1962), Mariner 4 (1965), Mariner 9 (1971), Pioneer Venus 1978: usual dates, not re-fetched.",
+    "Thirukkural 20: the last word is read by some as the flow of water and by others as right conduct; the lesson follows the first reading. Taittiriya Upanishad 2.1: paraphrase follows the usual translation, not re-fetched. Both need a reader of the text. Marcus Aurelius 4.40 and Atharva Veda 12.1.12 were confirmed.",
+    "Faint young Sun 'about a quarter dimmer' (Wikipedia: 70 per cent as bright at the start, so a quarter to three tenths).",
+    "Expected results of the Small World Test with real balloons and tap water (melt times of about 5 to 15 minutes for the small lump and 2 to 6 times as long for the big one), and of the eggshell, seashell or limestone test (needs a home trial)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 21 confirmed, 2 corrected, 1 softened, 11 left. Corrected: the 2001 sodium reading on HD 209458 b is now doubted (a later study did not find it), and Bruce Jakosky led MAVEN until 2021. Softened: Owen and Wu 'described' the size gap in 2013. Confirmed from sources: Foote 1856 read by Joseph Henry, Tyndall 1859, Venus 96.5 per cent and about 92 times, Venera 7 (23 minutes) and Venera 13 (127 minutes), ISRO's Venus mission (approved 18 September 2024, launch planned March 2028), Mangalyaan (24 September 2014, about 450 crore rupees, Harinath and Karidhal), K2-18 b (124 light-years, 2.6 widths, 8.6 masses, the disputed 2025 report), Madhusudhan's degree from IIT (BHU) Varanasi, TRAPPIST-1 b and c, WASP-39 b (2022, 700 light-years), Fulton 2017, YZ Ceti 2023, Jakosky and Edwards (7 per cent, NASA), Lovelock and Margulis 1974, Doolittle 1981, Dawkins 1982, Hansen 2009 and Goldblatt and Watson 2012."
+  }
+ ]
+}

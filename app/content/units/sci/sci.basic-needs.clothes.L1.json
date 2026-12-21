@@ -42,7 +42,8 @@
     }
    ],
    "art": "A child putting on a shirt, with small pictures around showing Sun, wind, rain and thorns bouncing off the cloth.",
-   "context": "This card says what clothes are, before we look at each reason for wearing them."
+   "context": "This card says what clothes are, before we look at each reason for wearing them.",
+   "tier": "req"
   },
   {
    "concept": "We change our clothes with the weather",
@@ -57,7 +58,8 @@
    "perspectives": [],
    "one_view": "That thin cloth suits heat, thick cloth suits cold and waterproof cloth suits rain is everyday knowledge that measurements support.",
    "art": "The same child drawn three times: in thin cotton under a hot Sun, in a sweater and cap in the cold, and in a raincoat in the rain.",
-   "context": "This card looks at the first reason for clothes, the weather."
+   "context": "This card looks at the first reason for clothes, the weather.",
+   "tier": "req"
   },
   {
    "concept": "Warm clothes do not make heat. They hold the heat that your body makes",
@@ -80,7 +82,8 @@
     }
    ],
    "art": "A child in a sweater with small red arrows of heat leaving the body and being turned back by the wool.",
-   "context": "This card explains the result of the Sweater and Ice Test: the wrapped ice cube lasts longer."
+   "context": "This card explains the result of the Sweater and Ice Test: the wrapped ice cube lasts longer.",
+   "tier": "req"
   },
   {
    "concept": "Some clothes keep people safe at work",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "What each kind of safety clothing does can be tested, and is agreed.",
    "art": "A row of four people: a firefighter in a suit and helmet, a cook in an apron, a road worker in a bright vest and a farmer with a head cloth.",
-   "context": "This card looks at clothes worn for safety and for work."
+   "context": "This card looks at clothes worn for safety and for work.",
+   "tier": "rec"
   },
   {
    "concept": "Clothes also show custom, belonging and joy",
@@ -117,7 +121,8 @@
     }
    ],
    "art": "Children from different festivals standing together: one in kasavu, one in a bright pavadai, one in a kurta and cap, one in a team shirt.",
-   "context": "This card looks at clothes worn for custom and for joy, and at what clothes say about us."
+   "context": "This card looks at clothes worn for custom and for joy, and at what clothes say about us.",
+   "tier": "rec"
   },
   {
    "concept": "Long ago in India, women wore long wrapped cloths, and clothes differed from place to place",
@@ -139,7 +144,8 @@
     }
    ],
    "art": "A stone carving of two women in wrapped cloth, beside a small clay figure with a tall headdress and many bangles.",
-   "context": "This card shows what we can tell about women's clothes in India long ago, and what we cannot tell."
+   "context": "This card shows what we can tell about women's clothes in India long ago, and what we cannot tell.",
+   "tier": "opt"
   },
   {
    "concept": "A rule about covering a woman's body is a choice when she makes it, and control when others force it on her",
@@ -166,7 +172,11 @@
     }
    ],
    "art": "Three women of different times and places: a woman in a draped cloth, a woman with a head covering, a woman with her hair loose, each looking at a signpost that says 'You choose'.",
-   "context": "This card asks who makes the rules about what women wear, and when a rule takes away a choice."
+   "context": "This card asks who makes the rules about what women wear, and when a rule takes away a choice.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "In Afghanistan, in recent years, women have had to cover their faces in public, whatever the weather",
@@ -192,7 +202,11 @@
     }
    ],
    "art": "A street in a hot Afghan city at noon, with women in full face coverings, and a thermometer showing a very high number.",
-   "context": "This card shows a place where the rules about women's clothes ignore the weather."
+   "context": "This card shows a place where the rules about women's clothes ignore the weather.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Cloth is made of threads, and threads are made of fibres",
@@ -206,7 +220,8 @@
    "perspectives": [],
    "one_view": "How cloth is built from fibres and threads can be seen with a magnifying glass, and is agreed.",
    "art": "A magnified view of woven cloth showing threads going over and under, with one thread untwisting into fine fibres.",
-   "context": "This card shows what cloth is made of, before we ask where each fibre comes from."
+   "context": "This card shows what cloth is made of, before we ask where each fibre comes from.",
+   "tier": "req"
   },
   {
    "concept": "Cotton comes from a plant",
@@ -228,7 +243,8 @@
     }
    ],
    "art": "A cotton plant with an open boll full of white fluff, and beside the boll a cotton seed covered in fine fibres.",
-   "context": "This card follows cotton cloth back to a plant in a field."
+   "context": "This card follows cotton cloth back to a plant in a field.",
+   "tier": "req"
   },
   {
    "concept": "Silk comes from a caterpillar",
@@ -255,7 +271,8 @@
     }
    ],
    "art": "A silkworm on a mulberry leaf, a white cocoon, and a single fine thread being unwound from the cocoon onto a reel.",
-   "context": "This card follows silk cloth back to a caterpillar, and tells honestly what the silk costs the silkworm."
+   "context": "This card follows silk cloth back to a caterpillar, and tells honestly what the silk costs the silkworm.",
+   "tier": "opt"
   },
   {
    "concept": "Wool comes from the coat of a sheep",
@@ -277,7 +294,8 @@
     }
    ],
    "art": "A sheep with a thick curly coat beside the same sheep freshly shorn, and a ball of wool between them.",
-   "context": "This card follows wool back to an animal who grew a coat to keep warm."
+   "context": "This card follows wool back to an animal who grew a coat to keep warm.",
+   "tier": "opt"
   },
   {
    "concept": "Synthetic cloth is made in factories from oil, and it has costs too",
@@ -303,7 +321,11 @@
     }
    ],
    "art": "A washing machine with tiny coloured threads flowing out of its pipe towards a river, and a cotton field with a water pump on the other side.",
-   "context": "This card looks at factory-made cloth and at an open debate about which cloth harms the Earth least."
+   "context": "This card looks at factory-made cloth and at an open debate about which cloth harms the Earth least.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "Different parts of India dress differently, for weather, material and custom",
@@ -318,7 +340,8 @@
    "perspectives": [],
    "one_view": "These clothes are described as they are worn. People inside every region also dress in many other ways, and no single dress stands for a whole state.",
    "art": "A simple map of India with small figures: a veshti and saree in the south, a phiran in Kashmir, a mekhela chador in Assam and a turban and long skirt in Rajasthan.",
-   "context": "This card shows how weather, nearby materials and custom shape the clothes of a place."
+   "context": "This card shows how weather, nearby materials and custom shape the clothes of a place.",
+   "tier": "rec"
   },
   {
    "concept": "Clothes we wear at home, and why no cloth belongs to girls only or boys only",
@@ -341,7 +364,12 @@
     }
    ],
    "art": "A washing line with a frock, shorts, a lungi, a nightie, a T-shirt, a pavadai and a kurta, and children of all kinds choosing from it.",
-   "context": "This card names the clothes worn at home and asks who decided which clothes are for whom."
+   "context": "This card names the clothes worn at home and asks who decided which clothes are for whom.",
+   "tier": "opt",
+   "quiz": [
+    4,
+    11
+   ]
   },
   {
    "concept": "Caring for cotton clothes and silk clothes",
@@ -356,7 +384,8 @@
    "perspectives": [],
    "one_view": "These ways of caring for cotton and silk are followed by weavers, washers and families, and follow from how each fibre behaves in water and Sun.",
    "art": "Cotton shirts drying on a sunny line, and beside them a silk saree drying in the shade and then wrapped in a white cotton cloth.",
-   "context": "This card gives the ways to wash, dry and store cotton and silk so that they last."
+   "context": "This card gives the ways to wash, dry and store cotton and silk so that they last.",
+   "tier": "rec"
   },
   {
    "concept": "Every animal has a covering, and people borrow theirs from other living beings",
@@ -377,7 +406,8 @@
     }
    ],
    "art": "A row of coverings: feathers on a parrot, fur on a bear, scales on a fish, a hermit crab in a shell and a child in a shirt.",
-   "context": "This card looks at clothes as one more kind of animal covering, and at questions about our own bare skin that are still open."
+   "context": "This card looks at clothes as one more kind of animal covering, and at questions about our own bare skin that are still open.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -489,7 +519,7 @@
   ],
   "art": [
    "A fish stall with fish lying on crushed ice, and at the back a big lump wrapped in a grey blanket and a sack.",
-   "Two pieces of ice: one melting to a puddle on a steel plate, one being rolled into the corner of a blanket.",
+   "Two pieces of ice side by side: on the left one melting into a puddle on a steel plate, on the right one rolled up in the corner of a thick woollen blanket, still whole.",
    "Two children walking home with a cloth bag, one of them holding up a steel flask and looking puzzled."
   ]
  },
@@ -1034,7 +1064,8 @@
    ],
    "a": 2,
    "why": "Polyester is a synthetic fibre made in a factory from oil. Wool comes from a sheep and cotton from a plant. Look at the label on your own clothes.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -1046,7 +1077,8 @@
    ],
    "a": 0,
    "why": "Who wears what is a custom, and customs differ and change. Cloth does not know who is wearing it.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -1130,7 +1162,8 @@
    ],
    "a": 0,
    "why": "T-shirts and pyjamas are worn by girls, boys and grown-ups. No cloth belongs to one sex only.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -1154,7 +1187,8 @@
    ],
    "a": 1,
    "why": "The first woman chose, so it is her own decision. The second cannot say no without being punished, so someone else decides for her. If you chose that both have a choice, ask: can each woman say no?",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -1166,7 +1200,8 @@
    ],
    "a": 1,
    "why": "On a hot day, light clothes that let air reach the skin suit the weather. The order ignores the weather. If you chose custom, remember that a custom is followed by choice, but an order is not a choice.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 8
   }
  ],
  "worksheets": [
@@ -1906,7 +1941,8 @@
      "think": "If wool slowed heat getting in to the ice, what is the wool doing for you on a cold day?",
      "parent": "The wool slows the room's heat from reaching the ice, and it slows your body's heat from leaving you. The test used ice, not a body. It does not tell us which cloth holds the most heat. Ask the child to design a test to compare two cloths."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sweater and Ice Test: which ice cube melts first?\": 2 ice cubes of the same size, 2 steel plates of the same size, woollen sock or a woollen cap, clock or a phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2017,7 +2053,8 @@
      "think": "What cloth would be best for a day that is hot and rainy?",
      "parent": "Cotton soaks up sweat so that it can dry and cool us. A raincoat keeps water out, but it also keeps sweat in. The test shows a drop of water, and not a whole rainy day."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three small pieces of cloth in a row, old cotton, raincoat cloth and wool from a sock, three steel plates, a teaspoon, a small cup of water and a phone timer."
   }
  ],
  "activities": [
@@ -2097,7 +2134,8 @@
      "think": "A cloth is just a cloth. Who decides who wears it?",
      "parent": "Who wears what is a custom. Customs differ from place to place and change over time."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with crayons and a pencil, with a drawn row of simple clothes such as a kurta, a shirt and a dupatta that anyone can wear."
   },
   {
    "id": "a2",
@@ -2198,7 +2236,8 @@
      "parent": "Clothes put away damp can grow mould, which is a fungus. Check that the cloth is dry all through, including the hems.",
      "wait": "Leave the cotton cloth to dry for a few hours, then fold it"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small cotton cloth and a silk scrap, a bucket of water with a bar of soap, a hanger and a washing line, a paper with a pencil to write care labels."
   },
   {
    "id": "a3",
@@ -2289,7 +2328,8 @@
      "think": "A shirt is a lot of threads, and each thread is a lot of fibres. What is a shirt made of, really?",
      "parent": "A magnifying glass helps if you have one. Fibres are the thin strands. Twisting them is spinning. Crossing threads is weaving."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two sheets of coloured paper cut into strips and woven in a small paper mat, scissors, ruler, tape, and an old cotton cloth with a frayed edge and a pulled thread."
   },
   {
    "id": "a4",
@@ -2366,7 +2406,8 @@
      "think": "Clothes with a label from a factory still began as oil that came from the ground. What does that tell you?",
      "parent": "Synthetic fibres are made from oil, which is pumped out of the ground. Nothing in a factory begins from nothing."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: five clothes with their labels showing in a row, and three sheets of paper marked Plant, Animal and Made by people, ready for sorting them."
   }
  ],
  "projects": [
@@ -2494,7 +2535,8 @@
      "think": "Do you choose your clothes, or does the weather choose them for you?",
      "parent": "If all five days had the same weather, compare with a different place, as above. The diary shows that people choose clothes for the weather. It does not show everything, because custom and comfort also matter."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a notebook open to a weekly weather and clothes chart, with a pencil and crayons, drawn sun, cloud and rain symbols on the page."
   }
  ],
  "challenges": [
@@ -2596,7 +2638,8 @@
     "A shield of newspaper rubbed with cooking oil, with the edges folded to make a drip line.",
     "A cap with a long peak and a hanging back flap, so that the water runs behind the child."
    ],
-   "your_turn": "Now invent your own rain shield. Test it with the sprinkle. How did you keep the water out, and keep the arms free?"
+   "your_turn": "Now invent your own rain shield. Test it with the sprinkle. How did you keep the water out, and keep the arms free?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A rain shield for a paper child\": paper child about 8 centimetres tall, clear plastic carry bag, newspaper, big leaf, sticky tape and string, tray or a big plate, cup of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

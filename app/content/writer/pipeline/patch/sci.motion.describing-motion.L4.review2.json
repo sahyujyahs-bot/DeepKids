@@ -1,0 +1,30 @@
+{
+ "unit": "sci.motion.describing-motion.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "A train goes from 0 to 24 metres per second in 8 seconds. What is its acceleration?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.why",
+   "value": "24 ÷ 8 = 3. The train gains 3 metres per second in every second, so its acceleration is 3 metres per second each second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "The fact needs explaining. A law that depended on jerk would usually give runaway motions. In them, a thing keeps speeding up with nothing pushing it, and the world does not behave that way. That may be a clue about why nature is built this way. It is not yet a full answer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Add the direction to the speed, and you have the full answer. It is called velocity. Say the boat is going at 20 kilometres per hour, due west. Now you know the boat will be 20 kilometres west of the harbour in one hour. Velocity tells you how position changes. Two autos pass each other on a road in Madurai, both at 30 kilometres per hour. One heads north and one heads south. Their speeds are equal. Their velocities are different, because the directions differ. If either the speed or the direction changes, the velocity has changed. Remember this point, because the cards on acceleration depend on it. On a drawing, velocity is shown by an arrow: longer for faster, pointing the way of travel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "Acceleration is how much the velocity changes in each second. A thing that gains 2 metres per second every second has an acceleration of 2 metres per second each second."
+  }
+ ]
+}

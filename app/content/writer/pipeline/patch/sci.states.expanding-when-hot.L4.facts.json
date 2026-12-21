@@ -1,0 +1,15 @@
+{
+ "unit": "sci.states.expanding-when-hot.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "The Eiffel Tower in Paris is made of iron and is about 330 metres tall. On a hot summer day it stands taller than in deep winter, by a few centimetres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Radhanath Sikdar was the survey's chief computer, the person who did its calculations. He is credited with working out in 1852 that Peak XV was the highest mountain then measured. Peak XV is now called Mount Everest or Sagarmatha. Historians differ on how much of the credit is his."
+  }
+ ]
+}

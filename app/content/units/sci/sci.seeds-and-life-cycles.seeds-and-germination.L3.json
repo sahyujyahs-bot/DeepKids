@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A big labelled drawing of a split bean: the seed coat peeling away, the two fat halves of the food store, and the tiny baby plant with their root and two small folded leaves.",
-   "context": "This card explains the main idea of the first half of the unit: what a seed is, and their three parts."
+   "context": "This card explains the main idea of the first half of the unit: what a seed is, and their three parts.",
+   "tier": "req"
   },
   {
    "concept": "Two kinds of food store: beans and grains",
@@ -159,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "Side by side: a split chana showing two halves with the baby plant between, and a maize kernel cut open showing one pale baby plant beside a big white food store.",
-   "context": "Not every seed is built the same way. This card compares the seeds of beans with the seeds of grains like rice and maize."
+   "context": "Not every seed is built the same way. This card compares the seeds of beans with the seeds of grains like rice and maize.",
+   "tier": "req"
   },
   {
    "concept": "What wakes a seed: water, warmth and air",
@@ -208,7 +210,8 @@
       "emoji": "☀️"
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Most seeds do not need light or soil to start",
@@ -222,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "Moong sprouting happily inside a closed dark tiffin, beside a tiny lettuce seed with a beam of red light shining on them.",
-   "context": "Many people think seeds need sunlight and soil to sprout. This card explains why most of them do not."
+   "context": "Many people think seeds need sunlight and soil to sprout. This card explains why most of them do not.",
+   "tier": "opt"
   },
   {
    "concept": "First the seed drinks: swelling",
@@ -236,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "A bean seed in close-up with a pale oval scar on one side, little arrows of water flowing in through a tiny hole beside it, and the bean drawn twice: small and dry, then big and swollen.",
-   "context": "What is the very first thing that happens when a seed starts to sprout? This card explains how they drink and swell."
+   "context": "What is the very first thing that happens when a seed starts to sprout? This card explains how they drink and swell.",
+   "tier": "req"
   },
   {
    "concept": "A waking seed breathes and makes warmth",
@@ -251,7 +256,8 @@
    "perspectives": [],
    "art": "Two steel flasks with thermometers, the one with live sprouts showing a higher red line and soft warm squiggles, the one with boiled seeds showing a lower line.",
    "context": "Does a seed breathe? This card explains how a sprouting seed uses air, and why a heap of sprouts gets warm.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "The food store turns sweet",
@@ -265,7 +271,8 @@
    ],
    "perspectives": [],
    "art": "Inside a sprouting grain: the baby plant sending a little envelope labelled 'message' to the food store, where tiny scissors cut long chains of starch beads into single sugar beads.",
-   "context": "A seed carries a store of food. This card explains how the baby plant starts using that food, and why sprouts can taste a little sweet."
+   "context": "A seed carries a store of food. This card explains how the baby plant starts using that food, and why sprouts can taste a little sweet.",
+   "tier": "rec"
   },
   {
    "concept": "Root first, then shoot",
@@ -280,7 +287,8 @@
    "perspectives": [],
    "art": "A clear jar lined with wet paper, three chana seeds lying different ways, every root curving down and every shoot curving up, with a small zoom showing tiny grains settled at the bottom of root-tip cells.",
    "context": "When a seed sprouts, which part comes out first, and how does the root know which way to grow? This card explains.",
-   "how": "a4"
+   "how": "a4",
+   "tier": "req"
   },
   {
    "concept": "Rice: the seed that can start under water",
@@ -293,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A rice grain at the bottom of a glass of water, a thin pale shoot rising like a snorkel to the surface, beside a moong seed lying still.",
-   "context": "Seeds need air to sprout. This card is about one famous exception, rice, and the snorkel trick they use."
+   "context": "Seeds need air to sprout. This card is about one famous exception, rice, and the snorkel trick they use.",
+   "tier": "rec"
   },
   {
    "concept": "How long can a seed wait?",
@@ -314,7 +323,8 @@
     }
    ],
    "art": "A young date palm in a pot, beside a glass bottle of old seeds dug out of sand and a lotus flower, with a timeline showing 140 years, 1,300 years and 2,000 years.",
-   "context": "A dry seed is asleep. This card asks how long they can sleep and still wake up."
+   "context": "A dry seed is asleep. This card asks how long they can sleep and still wake up.",
+   "tier": "rec"
   },
   {
    "concept": "Is a dry seed alive?",
@@ -339,7 +349,8 @@
     }
    ],
    "art": "A dry moong seed drawn half as a pebble and half as a sleeping baby plant, with a question mark between them.",
-   "context": "Is a seed in a jar alive or not? This card is about a question that scientists and thinkers still answer in different ways."
+   "context": "Is a seed in a jar alive or not? This card is about a question that scientists and thinkers still answer in different ways.",
+   "tier": "opt"
   },
   {
    "concept": "Deep down: a seed is stored sunlight",
@@ -352,7 +363,8 @@
    ],
    "perspectives": [],
    "art": "A chain of pictures: the Sun shining on a chana plant's leaves, the plant packing tiny glowing parcels into their seeds, and a sprouting seed releasing the glow and little bubbles back into the air.",
-   "context": "This card follows the energy in a seed's food store all the way back to the Sun."
+   "context": "This card follows the energy in a seed's food store all the way back to the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "How a seed knows when to wake",
@@ -376,7 +388,8 @@
     }
    ],
    "art": "Three seeds waiting for different signals: one under snow, one in ash after a fire with a wisp of smoke, one with a hard coat being scratched by sand.",
-   "context": "Water, warmth and air wake most seeds. This card is about seeds that wait for a special sign first."
+   "context": "Water, warmth and air wake most seeds. This card is about seeds that wait for a special sign first.",
+   "tier": "rec"
   },
   {
    "concept": "Seeds in space and on the Moon",
@@ -389,7 +402,8 @@
    ],
    "perspectives": [],
    "art": "A small sealed canister on the grey surface of the Moon, a tiny cotton sprout inside, with the Earth far away in the black sky.",
-   "context": "Could seeds sprout away from Earth? This card is about seeds that went to the Moon."
+   "context": "Could seeds sprout away from Earth? This card is about seeds that went to the Moon.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -558,11 +572,11 @@
    "Faiz said 'Not bad' about the strainer umbrella. How did Noor solve two problems at once?"
   ],
   "art": [
-   "A blue handcart with a big steel bowl of sprouts outside a busy Chennai railway station at dawn.",
-   "A loosely tied white cloth bundle hanging from a nail on window bars, the sea in the distance.",
-   "A steel dabba with a grinding stone on its lid, and cloudy water with grey froth inside.",
+   "A blue handcart with a big steel bowl of sprouts outside a busy Chennai railway station at dawn. Soft morning light, simple. A few commuters in the background.",
+   "A loosely tied white cloth bundle hanging from a nail on window bars, with the sea in the distance beyond. Soft light, simple close view. No people.",
+   "A steel dabba with a grinding stone on its lid, and cloudy water with grey froth inside, seen with the lid slightly open. Simple, close view, no people.",
    "Noor at four in the morning, in the dark, with her hand on the bundle, a steel strainer hanging above it like an umbrella.",
-   "A cloth opened at sunrise, full of green moong with tiny white tails like commas."
+   "A cloth opened at sunrise, full of green moong sprouts with tiny white tails like commas. Soft warm light, close view, simple. No people. Plain, uncluttered background, one clear subject."
   ]
  },
  "games": [
@@ -752,11 +766,19 @@
       },
       {
        "f": "Split moong dal",
-       "b": "Seed, but could not sprout. The coat is off and the seed is split, so the baby plant is usually lost."
+       "b": "Seed, but could not sprout. The coat is off and the seed is split, so the baby plant is usually lost.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rajma",
-       "b": "Seed, could sprout. Each bean holds a living baby plant."
+       "b": "Seed, could sprout. Each bean holds a living baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw peanut",
@@ -768,7 +790,11 @@
       },
       {
        "f": "Roasted peanut",
-       "b": "Seed, but could not sprout. Roasting cooked the baby plant."
+       "b": "Seed, but could not sprout. Roasting cooked the baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice grain with the husk (paddy)",
@@ -780,47 +806,91 @@
       },
       {
        "f": "Polished white rice",
-       "b": "Seed, but could not sprout. Milling took off the husk and the baby plant."
+       "b": "Seed, but could not sprout. Milling took off the husk and the baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rai (mustard seeds)",
-       "b": "Seed, could sprout. Tiny, but the baby plant is alive."
+       "b": "Seed, could sprout. Tiny, but the baby plant is alive.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jeera",
-       "b": "Seed, could sprout, but slowly. Jeera is a tiny dry fruit with a seed inside, and spices are dried and stored for a long time."
+       "b": "Seed, could sprout, but slowly. Jeera is a tiny dry fruit with a seed inside, and spices are dried and stored for a long time.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black pepper",
-       "b": "Seed, but could not sprout. A dry fruit with a seed inside. Pepper is picked unripe and dried, so it usually cannot sprout."
+       "b": "Seed, but could not sprout. A dry fruit with a seed inside. Pepper is picked unripe and dried, so it usually cannot sprout.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Maize kernel",
-       "b": "Seed, could sprout. The small pale patch on one face is the baby plant."
+       "b": "Seed, could sprout. The small pale patch on one face is the baby plant.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Popcorn, already popped",
-       "b": "Seed, but could not sprout. The kernel burst open when it popped."
+       "b": "Seed, but could not sprout. The kernel burst open when it popped.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Potato",
-       "b": "Not a seed. A swollen underground stem. It can grow into a new plant, but it is not a seed."
+       "b": "Not a seed. A swollen underground stem. It can grow into a new plant, but it is not a seed.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Onion",
-       "b": "Not a seed. A bulb, a short stem with fat leaves."
+       "b": "Not a seed. A bulb, a short stem with fat leaves.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Garlic clove",
-       "b": "Not a seed. One part of a bulb. A clove can grow into a new plant, but a clove is not a seed."
+       "b": "Not a seed. One part of a bulb. A clove can grow into a new plant, but a clove is not a seed.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sabudana",
-       "b": "Not a seed. Made from the starch of the tapioca root."
+       "b": "Not a seed. Made from the starch of the tapioca root.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cashew nut",
-       "b": "Seed, but could not sprout. The cashews we buy have been heated to take off the shell."
+       "b": "Seed, but could not sprout. The cashews we buy have been heated to take off the shell.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut",
@@ -832,11 +902,19 @@
       },
       {
        "f": "Methi seeds",
-       "b": "Seed, could sprout."
+       "b": "Seed, could sprout.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar",
-       "b": "Not a seed. Made from sugarcane juice."
+       "b": "Not a seed. Made from sugarcane juice.",
+       "img": {
+        "src": "media/cards/seeds-and-germination-L3-g2-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1738,7 +1816,8 @@
      "parent": "The three sentences your child said on day 3 (what I think, what I saw, why) are called claim, evidence and reasoning. A good answer sounds like this. What I think: moong seeds need water, warmth and air, but not light. What I saw: 9 of 10 sprouted in the damp cups, but none in the dry cup, 1 in the fridge and 2 under water. Why: water wakes the seed, warmth makes them work faster, and they need air to breathe. Most of the fridge seeds and the dry seeds sprout within 2 days of being warmed or wetted. That shows they were alive all along, only waiting. Moong does not like cold, so a few fridge seeds may have been harmed and may not wake. If the dry cup and fridge cup stay asleep, say so honestly and look again after one more day.",
      "think": "The fridge seeds and the dry seeds woke up once they got what was missing. Were they alive all along?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Five-Cup Test: what wakes a seed?\": 50 whole moong seeds, 5 small cups, cotton wool or folded tissue paper, water, 4 steel plates or lids, stickers or slips of paper and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1942,7 +2021,8 @@
       "why": "Live seeds use oxygen to get energy from their stored food. Some of that energy comes out as heat, so the flask warms. Picking 'still cooling down' is a good scientist's worry, which is why we cooled the boiled seeds first. Picking 'in the sun' would mean the test was not fair. Both flasks must be kept in the same place."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Warm Flask: do sprouting seeds breathe?\": 2 cups of whole moong, 2 vacuum flasks or 2 insulated casseroles of the same kind and size. Ordinary steel tumblers will not work, 2 thermometers that can be pushed into the seeds and read from about 10, cotton wool, pan and a stove. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2049,7 +2129,8 @@
       "why": "The seeds drank water and swelled. We patted them dry, so the extra weight is the water inside them. Picking 'new food' usually means thinking the seed is already growing. They haven't made any new food. In fact they start using their food up. Air weighs far too little to add 50 grams."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Swelling Push: how much water does a seed drink?\": kitchen scale, 50 grams of dry whole chana, small plastic box or cup with a snap-on lid, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2161,7 +2242,8 @@
      "think": "The baby plant was already there before you soaked the seed. Who made them?",
      "parent": "The parent plant made the seed. The baby plant grew from a tiny seed-start in the parent's flower, after pollen reached it. The parent also packed in the food store."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Open a Seed: find the baby plant and their food store\": 4 rajma or big white beans, 2 raw peanuts and 2 chana, 1 maize kernel, magnifying glass, paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2249,7 +2331,8 @@
       "why": "Water, warmth and air only wake a seed that is alive. Roasting cooks the baby plant, so there is nothing left to wake. Picking 'more water' means thinking water alone makes seeds grow. 'Peanuts can never sprout' cannot be right, because the raw peanuts did sprout."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Can Dal Sprout? Whole seeds against split and roasted ones\": 10 whole moong and 10 pieces of split moong dal, 5 raw peanuts and 5 roasted peanuts, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2356,7 +2439,8 @@
      "parent": "In space, gravity is tiny, so roots wander in many directions. The root tips bend to point down again. Root tips have cells with tiny heavy grains of starch inside. The grains settle to the bottom, so the root can tell which way is down. A good answer sounds like this. What I think: roots always grow down. What I saw: all 4 roots grew down, and when we turned the jar, they bent down again. Why: roots feel gravity.",
      "think": "Astronauts have grown plants in space. Which way do you think their roots grew?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed Window: which way does the root grow?\": clear plastic jar with a lid, paper towel or blotting paper, 4 chana or rajma, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2430,7 +2514,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sweet Sprouts: a taste test\": few moong seeds soaked overnight, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2496,7 +2581,8 @@
       "why": "The root comes out first, so the seedling can hold on and drink. Picking 'shoot' or 'leaves' is a common guess, because those are the parts we see first above the soil. Underground, the root was there before them."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Seed: act out sprouting\": clear space on the floor and. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2552,7 +2638,8 @@
      "think": "A banyan tree's seed is no bigger than a rai grain. How does a giant tree come from something so small?",
      "parent": "The seed's food only feeds the seedling for the first few days. After that, the green leaves make food from air and water, using sunlight. The tree is built from that food over many years."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Kitchen Seed Hunt\": small amounts of seeds from the kitchen, long strip of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2702,7 +2789,8 @@
      "kid": "Make a table of your measurements. Read your diary to someone. Plant your friend in a bigger pot.",
      "think": "Your bean has used up the food in their seed halves. Where will they get their food now?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Seed Friend: a sprouting diary\": clear plastic cup, soil from a potted plant, 2 rajma beans, ruler with millimetre marks, notebook, bigger pot or tub. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2778,7 +2866,8 @@
      "think": "Farmers who sprout paddy seed before sowing keep them in wet sacks. Why sacks, and not sealed tins?"
     }
    ],
-   "context": "This is a design challenge. You must get 20 moong seeds to sprout as fast as possible, by giving them water, warmth and air."
+   "context": "This is a design challenge. You must get 20 moong seeds to sprout as fast as possible, by giving them water, warmth and air.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Fastest Sprouts\": 20 moong seeds, water and a bowl, cloth, clock, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2850,7 +2939,8 @@
      "parent": "Scientists send seeds to space to find out whether seeds can sprout away from Earth. If they can, astronauts could one day grow their own food on long journeys."
     }
    ],
-   "context": "This is a design challenge. You plan a kit that carries seeds to the Moon and helps them sprout there."
+   "context": "This is a design challenge. You plan a kit that carries seeds to the Moon and helps them sprout there.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Seeds for the Moon Base\": small plastic box or bottle with a lid, moong seeds, cotton or tissue, small water bottle, cloth or a woollen sock, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3755,7 +3845,7 @@
    "Is a sprout the same plant as the seed they came from, or a new one?",
    "A sprout's food was made from sunlight that fell on their parent. Which plants caught the sunlight that made your food?"
   ],
-  "art": "A split banyan seed on a palm, from which a faint golden outline of a great banyan tree rises, with their roots and branches reaching out to other tiny seeds."
+  "art": "A split banyan seed on an open palm, from which a faint golden outline of a great banyan tree rises, its roots and branches reaching out to other tiny seeds. Simple, warm, close view."
  },
  "how_we_found_out": {
   "context": "Why does a root always grow down? This card tells the true story of how scientists found out.",

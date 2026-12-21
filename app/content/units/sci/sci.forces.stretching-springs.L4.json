@@ -117,7 +117,7 @@
    "term": "Buckling",
    "meaning": "The sudden bending or folding of a long thin thing that is pushed from its ends. It stays straight until the push passes a limit, then it folds.",
    "example": "A tape measure stands straight when it is pulled out, and then folds suddenly if you press the end.",
-   "art": "A tape measure pulled out and standing out straight, and another one with a sudden kink."
+   "art": "Two steel tape measures side by side. Left: pulled out and standing straight and stiff. Right: folded sharply with a sudden kink where it was pressed from the end. A small arrow pushes on each end."
   },
   {
    "term": "Balance spring",
@@ -175,7 +175,8 @@
       "2"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Two springs in a row, and two side by side",
@@ -215,7 +216,8 @@
       "5"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "What a bounce is, and how to time it",
@@ -229,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "A bottle on a band shown at the start, lowest point, middle and highest point, joined by an arrow loop, with a stopwatch counting ten bounces.",
-   "context": "In the Bounce Time test, you time bounces carefully. This card explains what a bounce is and how to time it so the number is trustworthy."
+   "context": "In the Bounce Time test, you time bounces carefully. This card explains what a bounce is and how to time it so the number is trustworthy.",
+   "tier": "req"
   },
   {
    "concept": "What sets the bounce time: the load and the stiffness",
@@ -269,7 +272,8 @@
       "1.26"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Why a bigger bounce does not take longer",
@@ -283,7 +287,8 @@
    ],
    "perspectives": [],
    "art": "Two bottles on bands, one with a small bounce and one with a big bounce, each with a clock showing the same time for one bounce, and arrows showing the big one going faster.",
-   "context": "In the Bounce Time test, you may find that a big bounce and a small bounce take the same time. This card explains why."
+   "context": "In the Bounce Time test, you may find that a big bounce and a small bounce take the same time. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "The favourite beat: resonance",
@@ -319,7 +324,8 @@
       "Very small. The bottle hardly moves"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Why bounces die away: damping",
@@ -333,7 +339,8 @@
    ],
    "perspectives": [],
    "art": "A wavy line that gets smaller from left to right, with a shock absorber drawn beside it as a piston in an oil tube.",
-   "context": "In the Bounce Time test, the bag's bounces get smaller and smaller. This card explains where the movement goes."
+   "context": "In the Bounce Time test, the bag's bounces get smaller and smaller. This card explains where the movement goes.",
+   "tier": "req"
   },
   {
    "concept": "A rubber band warms up when you stretch it",
@@ -347,7 +354,8 @@
    ],
    "perspectives": [],
    "art": "A tangled mass of long chains inside a relaxed band, and a straightened set of lined-up chains inside a stretched band with small waves of heat leaving it.",
-   "context": "In the Hot Lip activity, you feel a stretched band warm up. This card explains why it happens."
+   "context": "In the Hot Lip activity, you feel a stretched band warm up. This card explains why it happens.",
+   "tier": "rec"
   },
   {
    "concept": "Tired metal: fatigue",
@@ -361,7 +369,8 @@
    ],
    "perspectives": [],
    "art": "A paper clip bent back and forth at its bend, with a tiny crack growing in three drawings, ending in a break.",
-   "context": "In the Tired Clip activity, you bend a clip again and again. This card explains what happens to the metal."
+   "context": "In the Tired Clip activity, you bend a clip again and again. This card explains what happens to the metal.",
+   "tier": "rec"
   },
   {
    "concept": "Snap-through: how a flytrap closes",
@@ -374,8 +383,9 @@
     "A popper toy, a bendy plastic cup that jumps when turned inside out, uses snap-through."
    ],
    "perspectives": [],
-   "art": "A flytrap leaf open with a curved shape, and the same leaf closed, with an arrow between them and two small hairs touched in turn.",
-   "context": "In the Tape Measure Snap activity, you see a long thin thing fold suddenly. This card explains why, and shows a plant that uses the same trick."
+   "art": "A Venus flytrap leaf open in a curved dome shape, and the same leaf closed with the curve flipped, an arrow between them. On the open leaf two small trigger hairs are marked 1 and 2 in the order touched.",
+   "context": "In the Tape Measure Snap activity, you see a long thin thing fold suddenly. This card explains why, and shows a plant that uses the same trick.",
+   "tier": "opt"
   },
   {
    "concept": "Springs that keep time",
@@ -388,7 +398,7 @@
     "The clocks in satellites that give your phone its place on the map are atomic clocks."
    ],
    "perspectives": [],
-   "art": "A cut-away of a mechanical watch with its balance spring, a quartz crystal like a tiny tuning fork, and a gleaming atomic clock side by side.",
+   "art": "Three clocks side by side: left a cut-away mechanical watch showing a coiled balance spring, middle a quartz crystal drawn like a tiny tuning fork, right a gleaming atomic clock cabinet. Labels: 'spring', 'crystal', 'atoms'.",
    "context": "A spring's bounce time does not change with the size of the bounce. This card shows how that fact became clocks, watches and the definition of the second.",
    "chart": {
     "type": "table",
@@ -415,7 +425,8 @@
       "9,192,631,770"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Weighing without gravity",
@@ -428,8 +439,9 @@
     "A bathroom scale gives a different number on the Moon. A wobble scale gives the same number on the Moon."
    ],
    "perspectives": [],
-   "art": "An astronaut strapped into a spring seat floating in a space station, with a stopwatch beside her, and a ruler with a lump of clay wobbling on a table below.",
-   "context": "In the Wobble Scale project, you find the mass of a lump of clay by timing a wobble. This card explains why that works, even in space."
+   "art": "PERSON: An astronaut strapped into a spring seat floating inside a space station cabin, a stopwatch beside her. Below, a ruler clamped to a table edge with a lump of clay on its free end, wobbling. Simple figure.",
+   "context": "In the Wobble Scale project, you find the mass of a lump of clay by timing a wobble. This card explains why that works, even in space.",
+   "tier": "opt"
   },
   {
    "concept": "Springs in atoms and in the Sun",
@@ -442,7 +454,7 @@
     "The surface of the Sun rises and falls once about every five minutes."
    ],
    "perspectives": [],
-   "art": "A water molecule drawn as three balls joined by springs, an arrow of infrared light, and a huge Sun with ripples rolling across its surface.",
+   "art": "Three parts: a water molecule drawn as three balls (one big, two small) joined by springs with double arrows; a wavy arrow of infrared light going into it; and a huge Sun with rings of ripples rolling across its surface.",
    "context": "A spring has a natural beat, and so does an atom, and so does the Sun. This card looks at springy things from the very small to the very large.",
    "chart": {
     "type": "table",
@@ -473,7 +485,8 @@
       "about a hundredth of a millionth of a millionth of a second"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Singing plates and Sophie Germain",
@@ -487,7 +500,8 @@
    ],
    "perspectives": [],
    "art": "A thin metal plate with sand arranged in a pattern of lines, and a bow drawn along its edge, with a woman in an old library at a desk working on equations.",
-   "context": "A plate, like a spring, has natural beats. This card is about the woman who explained the patterns made by a singing plate."
+   "context": "A plate, like a spring, has natural beats. This card is about the woman who explained the patterns made by a singing plate.",
+   "tier": "opt"
   },
   {
    "concept": "Are the smallest things tiny vibrating strings?",
@@ -513,7 +527,8 @@
     }
    ],
    "art": "A guitar string vibrating in three different patterns, and beside it a zoom-in of a particle drawn as a tiny vibrating loop.",
-   "context": "A spring or a string can have many different beats. This card asks a bold question: could the smallest things in the universe be tiny strings, each with its own beat?"
+   "context": "A spring or a string can have many different beats. This card asks a bold question: could the smallest things in the universe be tiny strings, each with its own beat?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -681,7 +696,7 @@
    "Name another springy thing, other than a swing or a vehicle, where timing the pushes could make a small push build a big movement."
   ],
   "art": [
-   "A narrow lane near a South Indian temple at dusk, wet from rain, a milk van tilted with its back wheel in a muddy hole.",
+   "A narrow lane near a South Indian temple at dusk, wet from rain. A milk van is tilted with its back wheel in a muddy hole where the road was dug up, and a pile of pipes lies beside it. Lit window lamps.",
    "A line of grown-ups pushing at the back of the van, mud splashing, with a girl watching from a verandah and a boy on a wooden swing beside her.",
    "The girl standing on a stone by the wall, one hand raised, calling to the pushers, while the van rocks forward.",
    "The van's back wheel climbing out of the hole while people cheer, and the girl smiling at her grandmother on the verandah."
@@ -1109,7 +1124,8 @@
      "parent": "Divide the 1000 gram time by the 250 gram time. This is the key number. An answer near 2 matches the square root rule, and an answer of 1.5 to 2.1 is typical for rubber. The size of the bounce should change the time very little. If your results are very different, check that every test used the same pull-down and the same bands.",
      "context": "In this step, you find the middle times and write your claim, evidence and reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bounce Time: what changes how fast a spring bounces?\": 2 wide rubber bands, long straight stick about 1 metre long, strong carrier or cloth bag with handles, loads of 250, phone or clock that shows seconds, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1258,7 +1274,8 @@
      "think": "If you shook much harder at the wrong beat, would the bounce grow? Try it.",
      "context": "In this step, you write what you found about the favourite beat and the load."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Favourite Beat: which shake builds the biggest bounce?\": two linked rubber bands and the carrier bag from the Bounce Time test, 500 gram packet and a second 500 gram packet of rice, 30 centimetre ruler, phone with a free metronome app, soft cushion. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1380,7 +1397,8 @@
      "think": "If you hang the same load on two bands side by side, how stiff is the pair?",
      "context": "This is the last step of the Stiffness League. You compare the results with your guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Stiffness League: which stretchy thing is stiffest?\": 4 stretchy things: a wide rubber band, sealed 250 gram packet of rice, hook, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1480,7 +1498,8 @@
      "think": "Why do we use a coin and closed eyes?",
      "context": "In this step of Hot Lip, you check that the warmth is real by a blind test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hot Lip: the band that warms when you stretch it\": 3 or 4 thick rubber bands, clock that shows seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1578,7 +1597,8 @@
      "parent": "A smaller bend usually takes many more bends, often three times as many or more, but the numbers vary a lot. If a clip does not break after 50 bends, stop and write 50 or more. This shows why engineers keep bends small in parts that flex many times.",
      "context": "In this step, you bend a clip by a smaller angle and compare how many bends it takes to break."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tired Clip: how many bends before it breaks?\": 8 steel paper clips of the same size and make, plate or tray, paper and a pencil. Draw a 90 degree corner and a 45 degree line on the paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1677,7 +1697,8 @@
      "parent": "The curve makes the tape like a very shallow tube, and a tube resists bending much more than a flat strip of the same material. Engineers use curved and tubular shapes for the same reason, in bicycle frames, bamboo, drinking straws and aeroplane bodies. A curved tape typically stands out about half a metre to over a metre, depending on its width. A flat card strip droops at about 10 to 15 centimetres. A tape pinched flat folds at once. No tape measure? Roll a sheet of paper into a tube and tape it: stood on end, it holds a few books, while the same flat sheet folds at once.",
      "context": "In this step, you flatten the tape and see how its curve made it stiff."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tape Measure Snap: why a thin strip folds suddenly\": steel tape measure, strip of card about 3 centimetres wide and 30 centimetres long, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1789,7 +1810,8 @@
      ],
      "context": "This is the last step of the One-Second Bouncer. You adjust the load to bring the time to one second."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The One-Second Bouncer: tune a bag to bounce once each second\": rig from the Bounce Time test: the stick, about 1.5 kilograms of rice in a few small bags, kitchen scale that shows grams, phone or clock that shows seconds, soft cushion. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1949,7 +1971,8 @@
      },
      "context": "This is the last step of the Wobble Scale. You change the stiffness of the ruler and see that the beat depends on it, not on gravity."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wobble Scale: weigh a lump of clay without gravity\": plastic or thin wooden ruler about 30 centimetres long, heavy book, modelling clay or plasticine, kitchen scale that shows grams, phone or clock that shows seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2059,7 +2082,8 @@
      "think": "Why is a car seat springy and soft at the same time?",
      "context": "This is the last step of the Soft Landing challenge. You pick your best design and explain why it works."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft Landing: keep a stack of coins standing\": small cardboard box with a lid, pile of coins of the same size, rubber bands, masking tape and scissors, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

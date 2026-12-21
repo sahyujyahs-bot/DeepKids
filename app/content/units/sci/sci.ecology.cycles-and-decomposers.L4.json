@@ -44,7 +44,7 @@
    "term": "Enzyme",
    "meaning": "A tiny tool made by a living being that cuts food into pieces small enough to soak up.",
    "example": "A mould pours enzymes onto a piece of bread, and the bread softens as it is cut up.",
-   "art": "A drawing of a mould thread dripping tiny scissors onto a piece of bread."
+   "art": "A slice of bread with white mould threads on it, each thread dripping tiny scissors onto the bread, which is softening and breaking into small bits. Label: ENZYMES."
   },
   {
    "term": "Respiration",
@@ -74,7 +74,7 @@
    "term": "Leaf litter",
    "meaning": "The layer of fallen leaves, twigs and other dead bits that covers the ground under trees.",
    "example": "In a forest, the leaf litter is full of millipedes, beetles, worms and fungus threads.",
-   "art": "The floor of a forest covered with leaves, with tiny creatures moving among them."
+   "art": "The floor of a forest covered with fallen leaves and twigs, with tiny creatures moving among them: a millipede, a beetle, a worm and white fungus threads. A cut-away shows the layer. Label: LEAF LITTER."
   },
   {
    "term": "Surface",
@@ -107,7 +107,8 @@
     "Moulds, mushrooms and soil bacteria digest the small bits, and are decomposers."
    ],
    "art": "A dead leaf passing through three scenes: a millipede chewing it, then fungus threads covering the bits, then dark soil.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Rotting is a slow, cool kind of burning",
@@ -120,7 +121,8 @@
     "A candle, a fire and a rotting log all join carbon with oxygen to make carbon dioxide."
    ],
    "art": "A burning log and a rotting log side by side, each with arrows showing oxygen going in and carbon dioxide and heat coming out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Where does the log go? Mostly into the air",
@@ -133,7 +135,8 @@
     "Banana plants beside a rotting trunk grow with the minerals it releases."
    ],
    "art": "A rotting log with one arrow going up to the air labelled carbon dioxide, and another going down into soil labelled minerals and humus.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Matter goes round, energy goes through",
@@ -146,7 +149,8 @@
     "A compost heap stays warm for weeks because stored energy is leaving as heat."
    ],
    "art": "A circle of arrows for atoms going round, and a straight arrow from the Sun to a wavy line of heat for energy passing through.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why small pieces rot faster: decomposers work on surfaces",
@@ -159,7 +163,8 @@
     "Worms and millipedes speed up rotting by shredding leaves."
    ],
    "art": "A big cube cut into 64 small cubes, with the new cut faces drawn in colour.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How dead things feed the next plant",
@@ -172,7 +177,8 @@
     "A rainforest recycles its nutrients so fast that the soil below can look poor."
    ],
    "art": "Dead leaves above soil, with arrows showing the nutrients going down and a new plant's roots taking them up.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fast and slow cycles: heat, water and air decide",
@@ -185,7 +191,8 @@
     "A dry wooden door frame in a desert can last for decades."
    ],
    "art": "Three scenes side by side: a warm wet forest floor with a thin leaf layer, a cold forest with a thick layer, and a bog with dark peat.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Termites and fungus farms: decomposers work in teams",
@@ -198,7 +205,8 @@
     "Termite mushrooms are collected and eaten in the rainy season in several states of India."
    ],
    "art": "A cutaway of a termite mound showing chewed plant bits, a grey fungus garden and workers tending it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "When the cleanup crew is missing",
@@ -220,7 +228,8 @@
      "who": "Other scientists",
      "explanation": "Dog numbers also depend on food waste, vaccination and many other things. It is hard to show how much of any rise in rabies came from the loss of vultures alone."
     }
-   ]
+   ],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -364,7 +373,7 @@
   "art": [
    "A tall coconut palm lying across a path in a Kerala yard after a storm, with a man standing over it and a girl with a green notebook.",
    "A girl pushing a stick into a damp log, with white threads, a grub and termite mud tubes visible under the bark.",
-   "An orange mushroom shelf on a soft brown log, with a toad sitting underneath in the rain.",
+   "An orange mushroom shelf growing on a soft brown log, with a small toad sitting underneath it in the rain. Raindrops fall on the mushroom and puddle near the log's foot.",
    "A girl holding out a handful of black crumbly soil to her grandfather, with dark green banana leaves behind them.",
    "A small coconut seedling pushing up through a rotted log, with a man watering it."
   ]
@@ -429,7 +438,11 @@
       },
       {
        "f": "A termite chews a wooden door frame.",
-       "b": "Shredder (detritivore). Termites chew dead wood, and microbes in their guts help to digest it."
+       "b": "Shredder (detritivore). Termites chew dead wood, and microbes in their guts help to digest it.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bacteria in damp soil break down a dead root.",
@@ -437,7 +450,11 @@
       },
       {
        "f": "A glass bottle is thrown into a forest.",
-       "b": "Nobody yet. Glass can last for thousands of years."
+       "b": "Nobody yet. Glass can last for thousands of years.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dung beetle rolls a ball of cow dung and buries it.",
@@ -457,7 +474,11 @@
       },
       {
        "f": "A styrofoam cup is dropped on a beach.",
-       "b": "Nobody yet. Foam breaks into tiny pieces but few microbes digest it."
+       "b": "Nobody yet. Foam breaks into tiny pieces but few microbes digest it.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana peel turns black on the road after rain.",
@@ -772,7 +793,8 @@
      "mins": 15,
      "what": "Look at the limewater in each katori in the evening and the next day. Score it and explain. Look once more on day 3 if the colours are unclear."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Breathing Soil: what comes out of a jar of soil?\": 3 clean glass jars with lids, 3 small cups or katoris that stand inside a jar, edible chuna, soil from a healthy potted plant or a garden, few finely chopped vegetable peels, jug with 1 litre of tap water, marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -952,7 +974,8 @@
      "mins": 8,
      "what": "Look and score. Draw the graph. Say what you thought, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cut It Up: does chopping help the decomposers?\": 1 thick, 3 clear plastic boxes with lids, 3 pieces of kitchen tissue, knife and a grater, spoon of water and a marker, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1065,7 +1088,8 @@
      "think": "If you could look at a spoon of soil from a forest, what would be different?",
      "context": "This is the last step of Soil Detective. You think about what each thing does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil Detective: what is in one spoon of soil?\": soil from a potted plant or from nursery potting soil, white plate or a sheet of white paper, magnifying glass, toothpick or a pencil, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1179,7 +1203,8 @@
      },
      "context": "This is the last step of the Marigold Diary. You compare the two heaps and explain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Marigold Diary: one flower garland, two weeks\": used marigold or jasmine garland, 1 small pot or plastic cup with holes, notebook and pencil, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1276,7 +1301,8 @@
      },
      "context": "This is the last step of Who Eats It? You find the leftovers that nobody can eat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Eats It? Follow one meal's leftovers\": leftovers of one meal, big sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1368,7 +1394,8 @@
      },
      "context": "This is the last step of Street Cleaners. You sort the visitors into the crews."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Street Cleaners: ten minutes at a window\": window, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1497,7 +1524,8 @@
      "think": "Where did the nutrients in the vermicompost come from, before they were in the compost?",
      "context": "This is the last step of the Methi project. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does rot feed the next plant? Methi in three pots\": 3 small pots or cups of about 250 millilitres with holes in the bottom, cocopeat, vermicompost or well-rotted compost, soil from a healthy potted plant, methi, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1586,7 +1614,8 @@
      "think": "What would you change next to make the peels rot even faster?",
      "context": "This is the last step of the Rot Race. You score the jars and explain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rot Race: make the fastest-rotting jar\": 100 grams of fresh vegetable peels, 2 tablespoons of soil, 2 glass jars with lids, knife, marker and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

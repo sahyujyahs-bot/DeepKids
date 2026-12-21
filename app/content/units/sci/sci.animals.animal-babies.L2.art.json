@@ -3,6 +3,10 @@
   "src": "media/img/sci.animals.animal-babies.L2/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.animals.animal-babies.L2/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.animals.animal-babies.L2/expl.2.webp",
   "credit": "Koshy Koshy, CC BY 2.0, via Wikimedia Commons"
@@ -54,6 +58,10 @@
  "intro": {
   "src": "media/img/sci.animals.animal-babies.L2/intro.webp",
   "credit": "Morten Ross, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.animals.animal-babies.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.animals.animal-babies.L2/setup.a1.0.webp",
@@ -130,6 +138,18 @@
  "setup.p1.1": {
   "src": "media/img/sci.animals.animal-babies.L2/setup.p1.1.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.animals.animal-babies.L2/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.animals.animal-babies.L2/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.animals.animal-babies.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.animals.animal-babies.L2/summary.webp",

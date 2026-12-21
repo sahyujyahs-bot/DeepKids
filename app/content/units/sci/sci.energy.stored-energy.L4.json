@@ -114,7 +114,8 @@
     "A lit torch cell turns its chemical energy into light."
    ],
    "perspectives": [],
-   "art": "Three objects in a row, a ball held high, a bent bow and a banana, each with a small label saying what kind of store it is."
+   "art": "Three objects in a row, a ball held high, a bent bow and a banana, each with a small label saying what kind of store it is.",
+   "tier": "req"
   },
   {
    "concept": "Energy stored in height: twice as high, or twice as heavy, stores twice as much",
@@ -127,7 +128,8 @@
     "A coconut falls from the top of a tall palm with more energy than from a low one."
    ],
    "perspectives": [],
-   "art": "Two apples lifted to one metre and two metres on a measuring stick, with a label of one joule and two joules."
+   "art": "Two apples lifted to one metre and two metres on a measuring stick, with a label of one joule and two joules.",
+   "tier": "req"
   },
   {
    "concept": "Energy stored in a stretch or a squash: it grows faster than the stretch",
@@ -140,7 +142,8 @@
     "A bicycle pump gets harder to push as the air inside is squeezed."
    ],
    "perspectives": [],
-   "art": "A rubber band stretched three steps against a ruler, with arrows getting longer to show the pull back growing stronger."
+   "art": "A rubber band stretched three steps against a ruler, with arrows getting longer to show the pull back growing stronger.",
+   "tier": "rec"
   },
   {
    "concept": "A store waits only while something holds it back, and the trigger lets it go",
@@ -153,7 +156,8 @@
     "Pressing a switch closes a circuit and lets out the energy of a cell."
    ],
    "perspectives": [],
-   "art": "A hand holding a pulled-back catapult beside a closed tap on a tank and a match beside a pile of sticks, each labelled with what holds it."
+   "art": "A hand holding a pulled-back catapult beside a closed tap on a tank and a match beside a pile of sticks, each labelled with what holds it.",
+   "tier": "req"
   },
   {
    "concept": "Chemical energy: energy stored in how atoms are joined",
@@ -166,7 +170,8 @@
     "A torch cell is a small chemical store."
    ],
    "perspectives": [],
-   "art": "A banana on one side of a scale and a tiny apple hanging very high above Earth on the other, with a label saying the same energy."
+   "art": "A banana on one side of a scale and a tiny apple hanging very high above Earth on the other, with a label saying the same energy.",
+   "tier": "rec"
   },
   {
    "concept": "Refilling a store: charging, eating and pumping",
@@ -179,7 +184,8 @@
     "The Kadamparai dam in Tamil Nadu pumps water uphill when power is cheap."
    ],
    "perspectives": [],
-   "art": "A phone charging beside a plant in sunlight and a lake with a pump pushing water uphill, all with arrows pointing into a store."
+   "art": "A phone charging beside a plant in sunlight and a lake with a pump pushing water uphill, all with arrows pointing into a store.",
+   "tier": "opt"
   },
   {
    "concept": "Where every store comes from: nearly all of it traces back to the Sun",
@@ -192,7 +198,8 @@
     "A nuclear power station uses uranium made in dead stars."
    ],
    "perspectives": [],
-   "art": "The Sun at the top with arrows going down to a rice plant, a rain cloud over a dam and a wind turbine, and a separate arrow to uranium from an exploding star."
+   "art": "The Sun at the top with arrows going down to a rice plant, a rain cloud over a dam and a wind turbine, and a separate arrow to uranium from an exploding star.",
+   "tier": "rec"
   },
   {
    "concept": "Stores turn into movement and back, but a little always spreads out as heat",
@@ -205,7 +212,8 @@
     "A speeding auto needs a much longer stop than a slow one."
    ],
    "perspectives": [],
-   "art": "A ball bouncing three times, each bounce lower than the last, with wavy lines of heat and sound near the floor."
+   "art": "A ball bouncing three times, each bounce lower than the last, with wavy lines of heat and sound near the floor.",
+   "tier": "rec"
   },
   {
    "concept": "Where is the energy of a lifted ball?",
@@ -231,7 +239,8 @@
      "explanation": "The energy is in the field of gravity between them. In Einstein's theory, nobody has found a way to say exactly where gravity's energy sits, and this is still discussed."
     }
    ],
-   "art": "A ball held above a table and the same ball held in the same place above a floor, with dotted lines showing the two different falls."
+   "art": "A ball held above a table and the same ball held in the same place above a floor, with dotted lines showing the two different falls.",
+   "tier": "rec"
   },
   {
    "concept": "The deepest store: the energy in matter itself",
@@ -244,7 +253,8 @@
     "If all the mass of a paper clip could become energy, it would give as much energy as about 21 000 tonnes of explosive."
    ],
    "perspectives": [],
-   "art": "A small paper clip beside a huge glowing Sun, joined by a line labelled the same kind of store."
+   "art": "A small paper clip beside a huge glowing Sun, joined by a line labelled the same kind of store.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -388,7 +398,7 @@
    "The wheel gave back less energy than the pump took. Where did the missing energy go?"
   ],
   "art": [
-   "A hillside school above a tea garden in the monsoon, with a solar panel on the roof and a black water tank on a rock behind it.",
+   "A hillside school above a tea garden in the monsoon, with a solar panel on the roof and a black water tank on a rock behind it. Grey rain slants across the tea rows.",
    "A girl and her older cousin building a wheel of plastic cups from an old cycle wheel, with a bulb and a dynamo beside them.",
    "The girl turning a big iron valve at the foot of a rock in the evening rain, with the tank above her.",
    "A single bright window on a dark hillside, with children standing in the rain looking at it."
@@ -432,11 +442,19 @@
      "items": [
       {
        "f": "A coconut hangs high on a palm.",
-       "b": "Height store. The trigger is the stalk giving way or a gust of wind. The energy comes out as a fall and a thud."
+       "b": "Height store. The trigger is the stalk giving way or a gust of wind. The energy comes out as a fall and a thud.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bow is pulled back and held.",
-       "b": "Stretch store, in a bend. The trigger is letting go of the string. The energy comes out as the movement of the arrow."
+       "b": "Stretch store, in a bend. The trigger is letting go of the string. The energy comes out as the movement of the arrow.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kitchen gas cylinder with the regulator turned off.",
@@ -444,7 +462,11 @@
       },
       {
        "f": "A phone that shows 100 percent.",
-       "b": "Chemical store, in the battery. The trigger is switching the phone on. The energy comes out as light, sound and a little heat."
+       "b": "Chemical store, in the battery. The trigger is switching the phone on. The energy comes out as light, sound and a little heat.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The water in a roof tank, with the tap closed.",
@@ -460,11 +482,19 @@
       },
       {
        "f": "A door closer with its arm pulled open.",
-       "b": "Stretch or squash store, in a spring. The trigger is letting go of the door. The energy comes out as the door swinging shut."
+       "b": "Stretch or squash store, in a spring. The trigger is letting go of the door. The energy comes out as the door swinging shut.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A heap of firewood in a yard.",
-       "b": "Chemical store. The trigger is a lit match or any strong heat. The energy comes out as heat and light."
+       "b": "Chemical store. The trigger is a lit match or any strong heat. The energy comes out as heat and light.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of rice and sambar in front of you.",
@@ -500,11 +530,19 @@
       },
       {
        "f": "The head of an unlit matchstick.",
-       "b": "Chemical store. The trigger is rubbing it on the box, which makes heat. The energy comes out as flame."
+       "b": "Chemical store. The trigger is rubbing it on the box, which makes heat. The energy comes out as flame.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A camel's hump.",
-       "b": "Chemical store, in fat. The trigger is the body needing energy when food and water are short. The energy comes out as fuel for the camel's body."
+       "b": "Chemical store, in fat. The trigger is the body needing energy when food and water are short. The energy comes out as fuel for the camel's body.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-18.jpg",
+        "credit": "Tejas M, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A catapult (a Y-shaped slingshot) pulled back and held.",
@@ -512,19 +550,35 @@
       },
       {
        "f": "A book lying flat on the floor.",
-       "b": "Not a store, compared with this floor, because the book cannot fall any further. It would store energy if there were a hole below it."
+       "b": "Not a store, compared with this floor, because the book cannot fall any further. It would store energy if there were a hole below it.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A football rolling across a field.",
-       "b": "Not a store. It holds movement energy, which is energy that is already out."
+       "b": "Not a store. It holds movement energy, which is energy that is already out.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band lying loose on a table.",
-       "b": "Not a store, because it is not stretched. Stretch it and it becomes one."
+       "b": "Not a store, because it is not stretched. Stretch it and it becomes one.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hot cup of chai on a table.",
-       "b": "Not a store you can release as a push. The heat is spread among the chai's tiny particles, and it slowly spreads out into the air."
+       "b": "Not a store you can release as a push. The heat is spread among the chai's tiny particles, and it slowly spreads out into the air.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g1-1-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -613,7 +667,11 @@
      "items": [
       {
        "f": "A hot idli on your plate.",
-       "b": "Sunlight, then rice and dal plants that build their grain from light, then the grain, then the idli, then you."
+       "b": "Sunlight, then rice and dal plants that build their grain from light, then the grain, then the idli, then you.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An LED bulb lit by a coal power station.",
@@ -621,7 +679,11 @@
       },
       {
        "f": "An auto-rickshaw running on petrol.",
-       "b": "Sunlight long ago, then tiny sea plants and animals, then oil, then petrol, then the engine."
+       "b": "Sunlight long ago, then tiny sea plants and animals, then oil, then petrol, then the engine.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water falling through a hydro power station, such as the one at Idukki in Kerala.",
@@ -633,19 +695,35 @@
       },
       {
        "f": "A lamp lit by a rooftop solar panel.",
-       "b": "Sunlight, then the panel, then electricity, then the lamp. This is the shortest chain."
+       "b": "Sunlight, then the panel, then electricity, then the lamp. This is the shortest chain.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lit diya of ghee.",
-       "b": "Sunlight, then grass, then a cow, then milk, then butter, then ghee, then the flame."
+       "b": "Sunlight, then grass, then a cow, then milk, then butter, then ghee, then the flame.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You throw a cricket ball.",
-       "b": "Sunlight, then plants, then your food, then your muscles, then the throw."
+       "b": "Sunlight, then plants, then your food, then your muscles, then the throw.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Firewood burning in a chulha.",
-       "b": "Sunlight, then a tree that builds wood, then the dry wood, then the fire."
+       "b": "Sunlight, then a tree that builds wood, then the dry wood, then the fire.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Biogas burning in a village kitchen.",
@@ -653,11 +731,19 @@
       },
       {
        "f": "A migrating bar-headed goose flying over the Himalayas.",
-       "b": "Sunlight, then plants, then seeds and grass, then the goose's fat, then her flight."
+       "b": "Sunlight, then plants, then seeds and grass, then the goose's fat, then her flight.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-10.jpg",
+        "credit": "Aryan K, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A coconut hanging high on a palm.",
-       "b": "Sunlight, then the palm. She uses the light to build her tall trunk and to raise her coconuts high, and that height is where the energy is stored."
+       "b": "Sunlight, then the palm. She uses the light to build her tall trunk and to raise her coconuts high, and that height is where the energy is stored.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A nuclear power station, such as the one at Kudankulam in Tamil Nadu.",
@@ -665,15 +751,27 @@
       },
       {
        "f": "The tide coming in at a beach.",
-       "b": "Not the Sun alone. The tides come mostly from the Moon's pull and the Earth's spinning, and the Sun adds a little. Score 3 for spotting this."
+       "b": "Not the Sun alone. The tides come mostly from the Moon's pull and the Earth's spinning, and the Sun adds a little. Score 3 for spotting this.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hot spring at Manikaran in Himachal Pradesh.",
-       "b": "Not the Sun. The heat comes from inside the Earth, left over from when the Earth formed, and from the slow breakdown of radioactive atoms. Score 3 for spotting this."
+       "b": "Not the Sun. The heat comes from inside the Earth, left over from when the Earth formed, and from the slow breakdown of radioactive atoms. Score 3 for spotting this.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone charging from the mains.",
-       "b": "It depends on the power station. In India most mains electricity comes from coal, which is ancient sunlight. Trace as far as you can."
+       "b": "It depends on the power station. In India most mains electricity comes from coal, which is ancient sunlight. Trace as far as you can.",
+       "img": {
+        "src": "media/cards/stored-energy-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -905,7 +1003,8 @@
      },
      "context": "This is the last step of the Soap Slider. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Soap Slider: does twice the pull-back give twice the slide?\": 2 pencils, 2 lumps of clay or atta dough, 1 rubber band that is just snug when it goes round both pencils 10 centimetres apart, bar of soap of about 75, 30 centimetre ruler, smooth floor of tiles or cement with 2 metres clear in front of the pencils, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1104,7 +1203,8 @@
      },
      "context": "This is the last step of the Bounce Ratio. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounce Ratio: how high does a ball come back from different heights?\": ball that bounces well, ball of dough or clay about the same size as the ball, tailor's tape or a metre stick, masking tape, hard floor beside the wall, helper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1248,7 +1348,8 @@
      },
      "context": "This is the last step of Hanging Water. You draw the graph and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hanging Water: how hard does a band pull back?\": thick rubber band, small empty plastic bottle of 500 millilitres, hook, measuring jug marked in millilitres, ruler or a paper strip taped upright beside the band, towel, tray or a bucket under the bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1361,7 +1462,8 @@
      "context": "This is the last step of Table or Floor. You say what you found."
     }
    ],
-   "safety": "Keep the stool steady and by the wall. Nobody should stand on it. Do not play near glass or fans."
+   "safety": "Keep the stool steady and by the wall. Nobody should stand on it. Do not play near glass or fans.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Table or Floor: the same ball in the same place\": ball from the Bounce Ratio test, low, tailor's tape stuck upright on a wall with zero at the floor, 30 centimetre ruler, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1487,7 +1589,8 @@
      "think": "Why can air act as a spring when water cannot?",
      "context": "In this step, you try the same push with water and see that only air can be squashed and push back."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Syringe Spring: air that pushes back\": 10 millilitre medicine syringe with no needle, small lump of clay, cup of water and a tray or sink. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1616,7 +1719,8 @@
      "think": "The marble stopped short of its start height. Where did the missing energy go?",
      "context": "This is the last step of the Valley Track. You say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Valley Track: can a marble climb higher than it started?\": marble, strip of thin card about 100 centimetres long and 5 centimetres wide, masking tape, 2 stacks of books or boxes, ruler and a pencil, box or towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1739,7 +1843,8 @@
      "think": "Did the two balls make new energy, or share the energy they had?",
      "context": "This is the last step of Beat the Drop. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beat the Drop: make a ball bounce higher than the place it was dropped from\": big ball, small bouncy ball, tailor's tape or a metre stick stuck upright on a wall, masking tape, helper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

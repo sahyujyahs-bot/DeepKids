@@ -1,0 +1,24 @@
+{
+ "unit": "sci.light.colour.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The bottle test really shows blue from the side and orange along the length with an ordinary phone torch and Indian packet milk, and how many drops per litre work best.",
+    "Tyndall 1869 and Raman's 1930s work on bird feathers: standard, not on the pages fetched. Kingfisher, peacock and blue eye structures.",
+    "Thoen 2014 (about 25 nanometres told apart, 12 not): from the paper's table, not re-fetched. Kelber 2002, Roth and Kelber 2004, two kinds of rod in frogs and toads, Winawer 2007, Roberson and Davidoff with Himba speakers, INCOIS fishing advisories, Arago 1809: citations standard, not fetched.",
+    "Chandogya Upanishad 6.4, Shvetashvatara Upanishad 4.1, Democritus fragment 125 and Tao Te Ching 12 (all marked as paraphrase), and the Nyaya and Vaisheshika view of colour: needs a reader of the text.",
+    "Story: indigo cloth leaving the vat yellowish green and turning blue in air (the chemistry was confirmed; the look of the cloth needs a dyer).",
+    "Routine parts, e1: the Long Path Test is set with a phone torch under a standing 1 litre bottle, viewing from the side and from above. Check that 8 drops in 1 litre give a pale blue beam and a yellow to orange lamp, and 16 or 32 drops if not, and the 8 centimetre depth against the full depth. A warm yellow torch may show only a faint blue beam: use a phone torch.",
+    "Routine parts, a2: red squares look dark before blue and white ones as the light fades after sunset. Try it in a room that does not face the setting Sun.",
+    "Routine parts, a3 and the challenge sheet: the idea that mantis shrimps may recognise colours from a stored list and not compare small differences is from the 2014 paper. Check the wording."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 26 confirmed, 0 corrected, 0 softened, 8 left."
+  }
+ ]
+}

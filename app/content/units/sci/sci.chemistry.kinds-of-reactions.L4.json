@@ -3,12 +3,12 @@
  "title": "Kinds of chemical reactions: joining, splitting, swapping and burning",
  "level": 4,
  "summary": {
-  "text": "Squeeze lemon into milk and curds form, and a second squeeze makes no more. Why does it stop? In this lesson you will find out which ran out, heat a powder to see if it splits, and build one reaction each of four kinds.",
+  "text": "Reactions can be sorted by what the atoms do: they join, split, swap or burn with oxygen. In every kind, the atoms stay the same and only change partners. A reaction stops as soon as one reactant is used up. An equation such as 2 H2 + O2 → 2 H2O shows what goes in and what comes out.",
   "art": "A steel bowl of hot milk with white curds forming where a child squeezes half a lemon over it, and a small cup of fresh milk waiting beside the bowl."
  },
  "intro": {
   "hook": "A cook squeezes lemon juice into hot milk to make paneer. The milk was a liquid, and the lemon juice was a liquid. So where did the solid curds come from?",
-  "text": "The curds were in the milk all along, as tiny clusters too small to see. The acid in the lemon juice changed them, so they stuck together and came out as a solid. That is one kind of chemical reaction. In this lesson you meet four kinds. In a joining reaction, two substances become one. In a splitting reaction, one substance becomes two or more. In a swapping reaction, substances exchange parts. In burning, a fuel reacts with oxygen and gives out heat and light. You make curds, heat baking soda under a cold lid, mix plaster and shake soap with vinegar.",
+  "text": "The curds were in the milk all along, as tiny clusters too small to see. The acid in the lemon juice changed them, so they stuck together and came out as a solid. That is one kind of chemical reaction. In this lesson you meet four kinds. In a joining reaction, two substances become one. In a splitting reaction, one substance becomes two or more. In a swapping reaction, substances exchange parts. In burning, a fuel reacts with oxygen and gives out heat and light.",
   "art": "A kitchen counter with four small scenes in a row: plaster setting in a paper cup, white powder in a pan under a steel lid, a bowl of curds and whey, and a candle flame."
  },
  "outcomes": [
@@ -27,19 +27,19 @@
    "term": "Chemical reaction",
    "meaning": "A change in which substances turn into new substances. The atoms stay the same, but they end up with new partners.",
    "example": "Lemon juice and hot milk react. They make curds and whey, which are new substances.",
-   "art": "Two cups labelled 'before' pouring into one bowl labelled 'after', with the contents of the bowl looking different from both cups."
+   "art": "Two cups labelled BEFORE, one holding milk and one holding lemon juice, pouring into one bowl labelled AFTER. The bowl holds white lumps floating in pale liquid, looking different from both cups."
   },
   {
    "term": "Reactant",
    "meaning": "A substance that you start with in a reaction. It is used up as the reaction goes on.",
-   "example": "In making curds, the reactants are the milk protein and the acid in lemon juice.",
-   "art": "A glass of milk and half a lemon on the left of an arrow."
+   "example": "In making curds, the reactants are the milk protein and the acid in lemon juice. In 2 H2 + O2 → 2 H2O, hydrogen and oxygen are the reactants.",
+   "art": "On the left, a steel glass of white milk and half a lemon on a plate, with a big arrow pointing right toward an empty space. These are the starting substances. Label: REACTANTS."
   },
   {
    "term": "Product",
    "meaning": "A new substance that a reaction makes.",
    "example": "When plaster of Paris sets, the product is a hard solid called gypsum.",
-   "art": "An arrow pointing to a hard white block that has been tipped out of a paper cup."
+   "art": "A big arrow pointing from the left to a hard white block, shaped like a paper cup, tipped out of a cup onto a plate. The block is smooth and solid with chalky edges. Label: PRODUCT."
   },
   {
    "term": "Bond",
@@ -50,62 +50,62 @@
   {
    "term": "Joining reaction",
    "meaning": "A reaction in which two or more substances become one new substance. Chemists also call it a combination reaction.",
-   "example": "Plaster of Paris and water join and become one hard solid.",
+   "example": "Quicklime and water join and become one solid: CaO + H2O → Ca(OH)2.",
    "art": "Two different shapes on the left of an arrow, and the same two shapes locked together as one piece on the right."
   },
   {
    "term": "Splitting reaction",
    "meaning": "A reaction in which one substance becomes two or more new substances. Chemists also call it a decomposition reaction.",
-   "example": "Heat splits baking soda into washing soda, water and carbon dioxide.",
+   "example": "Heat splits baking soda into washing soda, water and carbon dioxide: 2 NaHCO3 → Na2CO3 + H2O + CO2.",
    "art": "One piece made of three locked shapes on the left of an arrow, and the three shapes lying apart on the right."
   },
   {
    "term": "Swapping reaction",
    "meaning": "A reaction in which substances exchange parts. Chemists also call it a displacement reaction.",
-   "example": "Soap and vinegar swap parts. They make a white fatty solid and a salt that stays dissolved.",
-   "art": "Two pairs of dancers on the left of an arrow, and the same four dancers with changed partners on the right."
+   "example": "Soap and vinegar swap parts. They make a white fatty solid and a salt that stays dissolved. An iron nail also takes the place of copper in copper sulphate: Fe + CuSO4 → Cu + FeSO4.",
+   "art": "Left, two pairs of partners joined hand in hand, a pair of circles marked A-B and C-D. A big arrow. Right, the same four circles with new partners, A-D and C-B. Label: SWAP."
   },
   {
    "term": "Burning",
    "meaning": "A fast reaction between a fuel and oxygen that gives out heat and light. Chemists also call it combustion.",
-   "example": "Candle wax burns with oxygen from the air and makes carbon dioxide and water.",
-   "art": "A candle flame with arrows of air coming in at the base and arrows of gas rising from the top."
+   "example": "Candle wax burns with oxygen from the air and makes carbon dioxide and water. Propane in cooking gas does the same: C3H8 + 5 O2 → 3 CO2 + 4 H2O.",
+   "art": "A single candle flame in the middle: thin arrows of air curving in at the base of the flame, and wavy arrows of gas rising from the top. A small wax candle below. Labels: AIR IN, GAS OUT."
   },
   {
    "term": "Fuel",
    "meaning": "A substance that can burn. Most fuels contain carbon and hydrogen.",
    "example": "Wax, wood, cooking gas, petrol and dry leaves are fuels.",
-   "art": "A candle, a small pile of firewood, a gas cylinder and a dry leaf in a row."
+   "art": "Four fuels in a row on a table: a candle, a small pile of firewood, a red gas cylinder and a dry leaf. Each stands clear of the others. Label: FUELS."
   },
   {
    "term": "Precipitate",
    "meaning": "A solid that forms inside a liquid during a reaction. It forms because one product does not dissolve in water.",
    "example": "The white bits that appear when vinegar is added to soap water are a precipitate.",
-   "art": "A clear glass of liquid with a cloud of white specks forming in the middle and settling slowly."
+   "art": "A clear glass of liquid at the centre. Inside, a cloud of white specks forms in the middle and some settle slowly to the bottom of the glass. A few specks drawn falling. Label: PRECIPITATE."
   },
   {
    "term": "Curds",
    "meaning": "The soft white solid that comes out of milk when an acid is added. Curds are mostly milk protein and fat.",
    "example": "Paneer is made by pressing the curds from hot milk and lemon juice.",
-   "art": "A cloth strainer holding soft white lumps over a steel bowl."
+   "art": "A cloth strainer held over a steel bowl, with soft white lumps of curds sitting in the cloth. A few drops of thin liquid fall into the bowl below. Label: CURDS."
   },
   {
    "term": "Whey",
    "meaning": "The thin, pale yellow-green liquid left after the curds come out of milk. It is mostly water, with milk sugar and minerals.",
    "example": "After paneer is strained, the liquid left in the bowl is whey.",
-   "art": "A steel bowl of thin, pale yellow-green liquid beside a strainer of white curds."
+   "art": "A steel bowl holding thin, pale yellow-green liquid, with a cloth strainer of white curds placed beside the bowl. A small arrow points to the liquid. Label: WHEY."
   },
   {
    "term": "Casein",
    "meaning": "The main protein in milk. It floats in milk as tiny clusters that are too small to see.",
    "example": "Lemon juice makes the casein clusters stick together, and they become curds.",
-   "art": "A circle showing a zoomed-in view of milk, with many tiny round clusters floating apart from each other."
+   "art": "A glass of milk with a circle zooming into it: inside the circle, many tiny round clusters float well apart from each other in a thin liquid. Each cluster is a pale round blob. Label: CASEIN."
   },
   {
    "term": "Used up",
    "meaning": "A reactant is used up when none of it is left to react. Then the reaction stops.",
    "example": "Once all the casein has become curds, more lemon juice makes no more curds.",
-   "art": "An empty cup beside a half-full cup, with a full stop sign between them."
+   "art": "An empty cup standing beside a half-full cup, with a red stop sign drawn between them. A little arrow from the half-full cup is crossed out. The cups are the same size. Label: USED UP."
   },
   {
    "term": "Plaster of Paris",
@@ -115,9 +115,45 @@
   },
   {
    "term": "Word equation",
-   "meaning": "A short way to write a reaction in words. The reactants go before the arrow and the products go after it.",
+   "meaning": "A short way to write a reaction in words. The reactants go before the arrow and the products go after it. Chemists also write it with symbols, such as 2 H2 + O2 → 2 H2O.",
    "example": "Plaster of Paris + water → gypsum.",
    "art": "A notebook line reading 'plaster of Paris + water → gypsum' in a child's handwriting."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny piece that every substance is made of. It has a nucleus with protons, and electrons in shells around it.",
+   "example": "A water molecule is made of one oxygen atom and two hydrogen atoms.",
+   "art": "A flat atom diagram: a small ball in the middle marked with plus signs, and thin rings around it holding tiny dots, with a few dots on each ring. The centre is tiny next to the rings. Label: ATOM."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny piece of an atom with a minus charge. It moves around the nucleus, and the outer ones make the bonds.",
+   "example": "In water, the oxygen shares two of its electrons, one with each hydrogen.",
+   "art": "An atom diagram with a small centre and two rings. On the outer ring one dot is drawn bigger and bright with a minus sign, and another atom touches it. Label: ELECTRON."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A ring of places around the nucleus where electrons sit. The first holds 2, the second 8 and the third 8 for the first twenty elements.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "An oxygen atom diagram: a small centre with two rings around it. The inner ring holds 2 dots and the outer ring holds 6 dots. Labels: 2, 6."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom. Chemists also call it a valence electron. It decides how the atom bonds.",
+   "example": "Sodium has 1 outer electron, so it gives it away easily. Chlorine has 7, so it takes 1.",
+   "art": "A flat atom diagram: a small centre, an inner ring of grey dots and an outer ring whose dots are coloured red. An arrow points to the red dots. Label: OUTER ELECTRONS."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom with a charge, because it has lost or gained electrons. It has plus charge if it lost electrons, and minus charge if it gained them.",
+   "example": "Calcium loses 2 electrons and becomes the ion Ca2+, which makes hard water.",
+   "art": "A calcium atom with two outer dots flying away on arrows, then a second drawing of the same atom without them, marked 2+ at its top right. Plus signs on the centre. Labels: Ca, Ca2+."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by shared pairs of electrons, which acts as one piece.",
+   "example": "A water molecule is one oxygen and two hydrogens. A carbon dioxide molecule is one carbon and two oxygens.",
+   "art": "A water model made of three balls joined by short sticks: one big red ball in the middle and two small white balls, bent like a boomerang. Labels: O, H, H."
   }
  ],
  "explanations": [
@@ -125,101 +161,1120 @@
    "concept": "A reaction breaks old bonds and makes new ones",
    "status": "defined",
    "definition": "A chemical reaction is a change in which substances turn into new substances. Bonds between atoms break, and new bonds form.",
-   "description": "Everything is made of atoms. In most substances the atoms are joined to each other, and each join is called a bond. In a chemical reaction, some bonds break and new bonds form. The atoms themselves do not change, and none is made or lost. They only end up with new partners. The substances you start with are the reactants. The new substances are the products. Breaking a bond takes energy in. Making a bond gives energy out. That is why some reactions feel warm and others need heating. There are millions of known reactions. Chemists sort them into kinds by what the atoms do. This lesson uses four kinds: joining, splitting, swapping and burning.",
+   "description": "A chemical reaction is a change in which substances turn into new substances. Everything is made of atoms. In most substances the atoms are joined to each other, and each join is called a bond. In a chemical reaction, some bonds break and new bonds form. The atoms themselves do not change, and none is made or lost. They only end up with new partners. The substances you start with are the reactants. The new substances are the products. Hydrogen and oxygen make water like this: 2 H2 + O2 → 2 H2O. The equation shows four hydrogen atoms and two oxygen atoms on each side, only joined differently. Breaking a bond takes energy in. Making a bond gives energy out. That is why some reactions feel warm and others need heating. There are millions of known reactions. Chemists sort them into kinds by what the atoms do. This lesson uses four kinds: joining, splitting, swapping and burning.",
    "examples": [
     "Milk protein and lemon acid are reactants. Curds and whey are products.",
+    "2 H2 + O2 → 2 H2O: the same atoms, in new partnerships.",
     "When plaster sets, new bonds form, and the cup feels warm.",
     "Baking soda splits only when heat is put in."
    ],
    "perspectives": [],
-   "art": "A row of balls joined in pairs on the left, loose balls in the middle, and the same balls joined in new pairs on the right."
+   "art": "A row of balls joined in pairs on the left, loose balls in the middle, and the same balls joined in new pairs on the right.",
+   "tier": "req",
+   "more": [
+    "To see what a reaction does, look inside the atoms. Each atom has a middle called the nucleus, with protons in it. Electrons move around it in shells.",
+    "An atom has as many electrons as protons. Hydrogen has 1 proton, so it has 1 electron. Oxygen has 8 protons, so it has 8 electrons.",
+    "The electrons fill the shells from the inside. The first shell holds 2. The second holds 8. The third holds 8 for the first twenty elements. Oxygen puts 2 in the first shell and 6 in the second.",
+    {
+     "type": "atom",
+     "title": "Hydrogen and oxygen, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. There is room for 1 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. There is room for 2 more."
+      }
+     ]
+    },
+    "A bond is made by the outer electrons. In water, each hydrogen shares one pair of electrons with the oxygen. Here is the water reaction with every atom drawn. Count on each side: 4 hydrogen atoms and 2 oxygen atoms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. The bonds in H2 and O2 break, and the bonds in water form.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Joining: two substances become one",
+   "concept": "Joining reactions",
    "status": "defined",
    "definition": "In a joining reaction, two or more substances join and make one new substance. Chemists call it a combination reaction.",
-   "description": "The pattern of a joining reaction is A + B → AB. Plaster of Paris is a good example. The powder and the water join, and the product is one solid called gypsum. The water does not dry away. It becomes part of the solid, which is why plaster sets hard while it is still wet. Rusting is a joining reaction too. Iron joins with oxygen and water, and the product is rust. Joining reactions make new bonds, so many of them give out heat. A cup of setting plaster feels warm. Quicklime joins with water so strongly that the water can boil. Lime plaster on a wall slowly joins with carbon dioxide from the air, and turns hard.",
+   "description": "In a joining reaction, two or more substances join and make one new substance. Chemists call it a combination reaction. The pattern of a joining reaction is A + B → AB. Plaster of Paris is a good example. The powder and the water join, and the product is one solid called gypsum. In symbols, 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O. The same atoms are on both sides, and the water is now inside the solid. The water does not dry away. It becomes part of the solid, which is why plaster sets hard while it is still wet. Rusting is a joining reaction too. Iron joins with oxygen and water, and the product is rust: 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3, a simple way to write rust. Iron, oxygen and water become one reddish-brown solid. Joining reactions make new bonds, so many of them give out heat. A cup of setting plaster feels warm. Quicklime joins with water so strongly that the water can boil: CaO + H2O → Ca(OH)2. The product is slaked lime. Lime plaster on a wall slowly takes in carbon dioxide from the air and turns hard: Ca(OH)2 + CO2 → CaCO3 + H2O. The product is limestone again, and a little water comes out.",
    "examples": [
-    "Plaster of Paris + water → gypsum.",
-    "Iron + oxygen + water → rust.",
-    "Quicklime + water → slaked lime, which is the chuna used in whitewash."
+    "Plaster of Paris + water → gypsum, written 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O.",
+    "Iron + oxygen + water → rust, written 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3.",
+    "Quicklime + water → slaked lime, which is the chuna used in whitewash, written CaO + H2O → Ca(OH)2."
    ],
    "perspectives": [],
-   "art": "A paper cup of white paste with wavy lines of warmth rising from it, and a child's hand touching the outside of the cup."
+   "art": "A paper cup of white paste with wavy lines of warmth rising from it, and a child's hand touching the outside of the cup.",
+   "tier": "req",
+   "more": [
+    "Quicklime, CaO, is a joining that shows the electrons. A calcium atom has 20 electrons: 2, 8, 8 and 2. Its 2 outer electrons are easy to lose. An oxygen atom has 6 outer electrons and room for 2 more.",
+    {
+     "type": "transfer",
+     "title": "Calcium gives two electrons to oxygen",
+     "from": {
+      "el": "Ca",
+      "z": 20
+     },
+     "to": {
+      "el": "O",
+      "z": 8
+     },
+     "n": 2
+    },
+    "Calcium now has a full outer shell and a charge of 2 plus. Oxygen has a full outer shell and a charge of 2 minus. An atom with a charge is called an ion. The two ions hold together because plus and minus attract.",
+    "Now the joining reactions of this card. The plus and minus charges and the atoms are the same on both sides of each equation.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaO + H2O → Ca(OH)2",
+       "say": "Quicklime and water make slaked lime. One calcium, two oxygens and two hydrogens are on each side."
+      },
+      {
+       "eq": "Ca(OH)2 + CO2 → CaCO3 + H2O",
+       "say": "Slaked lime takes carbon dioxide from the air and makes limestone and water. One calcium, one carbon, four oxygens and two hydrogens are on each side."
+      },
+      {
+       "eq": "2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O",
+       "say": "Plaster powder takes in water and becomes gypsum. Each calcium sulphate holds the water inside it."
+      },
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Iron, oxygen and water make rust. There are 4 iron, 12 oxygen and 12 hydrogen atoms on each side. Iron is beyond the twenty atoms we draw."
+      }
+     ]
+    },
+    "Carbon dioxide appears in the lime plaster reaction. Its carbon shares two pairs with each oxygen.",
+    {
+     "type": "molecule",
+     "title": "A carbon dioxide molecule",
+     "formula": "CO2",
+     "say": "Carbon shares two pairs of electrons with each oxygen. That is a double bond on each side, so carbon has 8 around it and each oxygen has 8.",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ]
+    }
+   ]
   },
   {
-   "concept": "Splitting: one substance becomes two or more",
+   "concept": "Splitting reactions",
    "status": "defined",
    "definition": "In a splitting reaction, one substance breaks into two or more new substances. Chemists call it a decomposition reaction.",
-   "description": "The pattern of a splitting reaction is AB → A + B. Bonds must break, so many splitting reactions need energy put in. The energy can be heat, electricity or light. Heat splits baking soda into three substances: washing soda, water and carbon dioxide. The water leaves as steam, and the carbon dioxide leaves as a gas. That gas is what makes a cake or a dhokla rise. Electricity splits water into hydrogen and oxygen. Heat splits seashells and limestone into quicklime and carbon dioxide. Splitting is the opposite of joining. Heat drives the water out of gypsum and makes plaster of Paris. Adding water joins them again.",
+   "description": "In a splitting reaction, one substance breaks into two or more new substances. Chemists call it a decomposition reaction. The pattern of a splitting reaction is AB → A + B. Bonds must break, so many splitting reactions need energy put in. The energy can be heat, electricity or light. Heat splits baking soda into three substances: washing soda, water and carbon dioxide: 2 NaHCO3 → Na2CO3 + H2O + CO2. The water leaves as steam, and the carbon dioxide leaves as a gas. That gas is what makes a cake or a dhokla rise. Electricity splits water into hydrogen and oxygen: 2 H2O → 2 H2 + O2. Heat splits seashells and limestone into quicklime and carbon dioxide: CaCO3 → CaO + CO2. Splitting is the opposite of joining. Heat drives the water out of gypsum and makes plaster of Paris. Adding water joins them again.",
    "examples": [
-    "Baking soda, heated → washing soda + water + carbon dioxide.",
-    "Water, with electricity → hydrogen + oxygen.",
-    "Limestone, heated strongly → quicklime + carbon dioxide."
+    "Baking soda, heated → washing soda + water + carbon dioxide: 2 NaHCO3 → Na2CO3 + H2O + CO2.",
+    "Water, with electricity → hydrogen + oxygen: 2 H2O → 2 H2 + O2.",
+    "Limestone, heated strongly → quicklime + carbon dioxide: CaCO3 → CaO + CO2."
    ],
    "perspectives": [],
-   "art": "A small steel pan of white powder on a low flame, with a steel lid held above it and drops of water on the underside of the lid."
+   "art": "A small steel pan of white powder on a low flame, with a steel lid held above it and drops of water on the underside of the lid.",
+   "tier": "req",
+   "more": [
+    "A splitting reaction breaks bonds, so energy goes in. Electricity splits water. Every water molecule breaks into two hydrogen atoms and one oxygen atom, and the atoms join in new pairs.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "Two water molecules make two hydrogen molecules and one oxygen molecule. Four hydrogen atoms and two oxygen atoms are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Heat splits baking soda and limestone. In both, one of the products is carbon dioxide, a gas.",
+    {
+     "type": "molecule",
+     "title": "A carbon dioxide molecule",
+     "formula": "CO2",
+     "say": "Carbon shares two pairs with each oxygen. The gas leaves, and in a cake it makes bubbles.",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Baking soda splits into washing soda, water and carbon dioxide. Count: 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen on each side."
+      },
+      {
+       "eq": "CaCO3 → CaO + CO2",
+       "say": "Limestone splits into quicklime and carbon dioxide. One calcium, one carbon and three oxygens are on each side."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Swapping: substances exchange parts",
+   "concept": "Swapping reactions",
    "status": "defined",
    "definition": "In a swapping reaction, substances exchange parts and make new substances. Chemists call it a displacement reaction.",
-   "description": "The pattern of a swapping reaction is AB + CD → AD + CB. Each substance has two parts, and the parts change partners. Soap is made of a long fatty part joined to sodium. Vinegar is an acid, and an acid has hydrogen to give. When they meet, the sodium and the hydrogen change places. The fatty part with hydrogen is a waxy solid that does not dissolve, so the water turns milky. The sodium ends up in a salt that stays dissolved. Sometimes only one part moves. An iron nail in blue copper sulphate water slowly gets a brown coat of copper. The iron takes the place of the copper.",
+   "description": "In a swapping reaction, substances exchange parts and make new substances. Chemists call it a displacement reaction. The pattern of a swapping reaction is AB + CD → AD + CB. Each substance has two parts, and the parts change partners. Soap is made of a long fatty part joined to sodium. Vinegar is an acid, and an acid has hydrogen to give. When they meet, the sodium and the hydrogen change places: C17H35COONa + CH3COOH → C17H35COOH + CH3COONa. The fatty part with hydrogen is a waxy solid that does not dissolve, so the water turns milky. The sodium ends up in a salt that stays dissolved. It is sodium acetate. Sometimes only one part moves. An iron nail in blue copper sulphate water slowly gets a brown coat of copper: Fe + CuSO4 → Cu + FeSO4. The iron takes the place of the copper.",
    "examples": [
     "Soap + vinegar → a white fatty solid + a dissolved salt.",
-    "Stomach acid + an antacid → a salt + water.",
-    "Iron + copper sulphate → copper + iron sulphate."
+    "Stomach acid + an antacid → a salt + water, as in Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O.",
+    "Iron + copper sulphate → copper + iron sulphate: Fe + CuSO4 → Cu + FeSO4."
    ],
    "perspectives": [],
-   "art": "Two pairs of joined shapes, a circle with a square and a triangle with a star, and after an arrow the circle with the star and the triangle with the square."
+   "art": "Two pairs of joined shapes, a circle with a square and a triangle with a star, and after an arrow the circle with the star and the triangle with the square.",
+   "tier": "req",
+   "more": [
+    "Swapping uses ions. Sodium in soap is really a sodium ion. A sodium atom has 11 electrons: 2, 8 and 1. It gives its lone outer electron away and keeps a full shell of 8.",
+    {
+     "type": "atom",
+     "title": "A sodium atom and a sodium ion",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8 and 1. The outer one is easy to lose."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "10 electrons: 2 and 8. It still has 11 protons, so it has a charge of 1 plus."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C17H35COONa + CH3COOH → C17H35COOH + CH3COONa",
+       "say": "Soap and vinegar swap sodium and hydrogen. The carbon, hydrogen, oxygen and sodium counts match on both sides."
+      },
+      {
+       "eq": "Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O",
+       "say": "The antacid and stomach acid make a salt and water. One magnesium, 2 oxygens, 4 hydrogens and 2 chlorines are on each side."
+      }
+     ]
+    },
+    "Stomach acid is hydrogen chloride in water. In the molecule, hydrogen shares one pair with chlorine. Chlorine has 7 outer electrons and needs 1 more.",
+    {
+     "type": "molecule",
+     "title": "A hydrogen chloride molecule",
+     "formula": "HCl",
+     "say": "Hydrogen and chlorine share one pair. Each now has a full outer shell, 2 for hydrogen and 8 for chlorine.",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    "In the nail reaction, iron gives away electrons and copper takes them. Both metals are beyond the twenty atoms we draw, so here it is in words and symbols.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Fe + CuSO4 → Cu + FeSO4",
+       "say": "The iron takes the place of the copper. One iron, one copper, one sulphur and four oxygens are on each side."
+      },
+      {
+       "eq": "Fe → Fe^2+ + 2 e^−",
+       "say": "Each iron atom loses 2 electrons and goes into the water as an ion."
+      },
+      {
+       "eq": "Cu^2+ + 2 e^− → Cu",
+       "say": "Each copper ion takes 2 electrons and becomes a copper atom, the brown coat on the nail."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Precipitation: why milk and lemon make curds",
+   "concept": "Precipitation and curds",
    "status": "defined",
    "definition": "Precipitation is the forming of a solid inside a liquid during a reaction. The solid is called a precipitate.",
-   "description": "Milk looks like one smooth liquid, but it is water with many things in it. The main protein, casein, floats as tiny clusters. Each cluster carries a small electric charge of the same kind. Charges of the same kind repel, so the clusters push each other away and stay spread out. An acid gives hydrogen to the clusters, and the hydrogen cancels their charge. Some calcium leaves the clusters and goes into the liquid. Now nothing keeps the clusters apart. They stick together, trap the fat, and come out as curds. The curds are a precipitate. Hot milk curdles with less acid than cold milk. Sour milk curdles in the same way, because bacteria in the milk have made an acid.",
+   "description": "Precipitation is the forming of a solid inside a liquid during a reaction. The solid is called a precipitate. Milk looks like one smooth liquid, but it is water with many things in it. The main protein, casein, floats as tiny clusters. Each cluster carries a small electric charge of the same kind. Charges of the same kind repel, so the clusters push each other away and stay spread out. An acid gives hydrogen to the clusters, and the hydrogen cancels their charge. Some calcium leaves the clusters and goes into the liquid. Now nothing keeps the clusters apart. They stick together, trap the fat, and come out as curds. The curds are a precipitate. Hot milk curdles with less acid than cold milk. Sour milk curdles in the same way, because bacteria in the milk have made an acid. Other precipitates come from swapping: Pb(NO3)2 + 2 KI → PbI2 + 2 KNO3 makes bright yellow lead iodide, the golden rain.",
    "examples": [
     "Hot milk + lemon juice → curds + whey.",
-    "Soap + hard water → a grey scum on the bucket.",
-    "Dripping water in a cave leaves solid limestone behind, which grows into a stalactite."
+    "Soap + hard water → a grey scum on the bucket: 2 C17H35COONa + Ca2+ → (C17H35COO)2Ca + 2 Na+.",
+    "Dripping water in a cave leaves solid limestone behind, which grows into a stalactite: Ca2+ + 2 HCO3− → CaCO3 + CO2 + H2O."
    ],
    "perspectives": [],
-   "art": "Two zoomed-in circles: in the first, tiny round clusters float apart in milk, and in the second, the clusters have clumped into one large lump with clear liquid around it."
+   "art": "Two zoomed-in circles: in the first, tiny round clusters float apart in milk, and in the second, the clusters have clumped into one large lump with clear liquid around it.",
+   "tier": "rec",
+   "more": [
+    "Hard water holds calcium ions. A calcium atom gives away its 2 outer electrons, and the ion that is left has 18 electrons: 2, 8 and 8.",
+    {
+     "type": "atom",
+     "title": "A calcium atom and a calcium ion",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "note": "20 electrons: 2, 8, 8 and 2. The 2 outer ones are easy to lose."
+      },
+      {
+       "el": "Ca",
+       "z": 20,
+       "charge": 2,
+       "note": "18 electrons: 2, 8 and 8. It still has 20 protons, so it has a charge of 2 plus."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C17H35COONa + Ca^2+ → (C17H35COO)2Ca + 2 Na^+",
+       "say": "Two soap parts and one calcium ion make the grey scum and two sodium ions. The charge is 2 plus on each side."
+      },
+      {
+       "eq": "Ca^2+ + 2 HCO3^− → CaCO3 + CO2 + H2O",
+       "say": "In the cave, a calcium ion and two bicarbonate ions make limestone, carbon dioxide and water. One calcium, 2 carbons, 6 oxygens and 2 hydrogens are on each side."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Burning: a fuel reacts with oxygen",
+   "concept": "Burning",
    "status": "defined",
    "definition": "Burning is a fast reaction between a fuel and oxygen. It gives out heat and light. Chemists call it combustion.",
-   "description": "A fuel is a substance that can burn. Wax, wood, cooking gas and petrol are fuels, and they are made mostly of carbon and hydrogen. When a fuel burns, its bonds break. The carbon joins with oxygen and makes carbon dioxide. The hydrogen joins with oxygen and makes water, which leaves as steam. These new bonds are very strong, so burning gives out a lot of energy. Burning needs three things: a fuel, oxygen and enough heat to start. Water, sand and ash do not burn, because their atoms are already joined with oxygen. Your cells also react sugar with oxygen and make carbon dioxide and water. They do it in many small steps, with no flame.",
+   "description": "Burning is a fast reaction between a fuel and oxygen that gives out heat and light. Chemists call it combustion. A fuel is a substance that can burn. Wax, wood, cooking gas and petrol are fuels, and they are made mostly of carbon and hydrogen. When a fuel burns, its bonds break. The carbon joins with oxygen and makes carbon dioxide. The hydrogen joins with oxygen and makes water, which leaves as steam. Propane, a main part of cooking gas, burns like this: C3H8 + 5 O2 → 3 CO2 + 4 H2O. These new bonds are very strong, so burning gives out a lot of energy. Burning needs three things: a fuel, oxygen and enough heat to start. Water, sand and ash do not burn, because their atoms are already joined with oxygen. Your cells also react sugar with oxygen and make carbon dioxide and water. They do it in many small steps, with no flame.",
    "examples": [
     "Wax + oxygen → carbon dioxide + water, with heat and light.",
-    "Cooking gas + oxygen → carbon dioxide + water.",
-    "Hydrogen + oxygen → water. Some rocket engines burn hydrogen."
+    "Cooking gas + oxygen → carbon dioxide + water: C3H8 + 5 O2 → 3 CO2 + 4 H2O.",
+    "Hydrogen + oxygen → water: 2 H2 + O2 → 2 H2O. Some rocket engines burn hydrogen."
    ],
    "perspectives": [],
-   "art": "A candle flame with a label 'fuel' at the wax, 'oxygen' at arrows of air, and 'carbon dioxide and water' at arrows rising above the flame."
+   "art": "A candle flame with a label 'fuel' at the wax, 'oxygen' at arrows of air, and 'carbon dioxide and water' at arrows rising above the flame.",
+   "tier": "rec",
+   "more": [
+    "Burning breaks the bonds of the fuel and of oxygen, and makes new ones. Start with hydrogen, the simplest fuel. Each water molecule has two new bonds.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Hydrogen burns in oxygen. Four hydrogen atoms and two oxygen atoms are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Methane is a small cousin of cooking gas. Carbon has 4 outer electrons and shares one pair with each of four hydrogens.",
+    {
+     "type": "molecule",
+     "title": "A methane molecule",
+     "formula": "CH4",
+     "say": "Carbon shares one pair with each hydrogen. Carbon has 8 around it and each hydrogen has 2.",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.85,
+       "y": -0.85
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.85,
+       "y": -0.85
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.85,
+       "y": 0.85
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.85,
+       "y": 0.85
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "Methane burns and makes carbon dioxide and water. One carbon, four hydrogens and four oxygens are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.85,
+           "y": -0.85
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.85,
+           "y": -0.85
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.85,
+           "y": 0.85
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.85,
+           "y": 0.85
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "C3H8 + 5 O2 → 3 CO2 + 4 H2O",
+       "say": "Propane burns the same way. There are 3 carbons, 8 hydrogens and 10 oxygens on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A reaction stops when one reactant is used up",
    "status": "defined",
    "definition": "A reaction goes on only while every reactant is present. When one reactant is used up, the reaction stops, however much of the others is left.",
-   "description": "Reactants are used in fixed amounts. A cup of milk holds a fixed amount of casein. Once all of the casein has become curds, extra lemon juice has nothing to work on. The leftover acid stays in the whey. If fresh milk is added, the leftover acid makes new curds, until the acid is used up too. The reactant that runs out first decides how much product is made. Chemists call it the limiting reactant. A candle under a glass goes out for the same reason: the oxygen runs low while wax is still left. Cooks, medicine makers and factory engineers all measure reactants, so that little is wasted.",
+   "description": "A reaction goes on only while every reactant is present. When one reactant is used up, the reaction stops, however much of the others is left. Reactants are used in fixed amounts. A cup of milk holds a fixed amount of casein. Once all of the casein has become curds, extra lemon juice has nothing to work on. The leftover acid stays in the whey. If fresh milk is added, the leftover acid makes new curds, until the acid is used up too. The reactant that runs out first decides how much product is made. Chemists call it the limiting reactant. A candle under a glass goes out for the same reason: the oxygen runs low while wax is still left. In C3H8 + 5 O2 → 3 CO2 + 4 H2O, each propane molecule needs 5 oxygen molecules, so a flame with too little air stops. Cooks, medicine makers and factory engineers all measure reactants, so that little is wasted.",
    "examples": [
     "More lemon in whey makes no new curds, because the casein is used up.",
     "A candle under a glass goes out with wax still left.",
     "Baking soda that has been fully heated gives no more water when it is heated again."
    ],
    "perspectives": [],
-   "art": "Two tumblers of pale whey side by side, one with lemon juice being added and staying clear, the other with milk being added and forming white flecks."
+   "art": "Two tumblers of pale whey side by side, one with lemon juice being added and staying clear, the other with milk being added and forming white flecks.",
+   "tier": "rec"
   },
   {
    "concept": "One reaction can fit two kinds",
    "status": "debated",
    "definition": "",
-   "description": "The four kinds are a way of sorting, and some reactions fit two kinds. A burning candle is an example. The wax comes apart, and its atoms join with oxygen. So this one burning reaction is a splitting and a joining at the same time. When hydrogen burns, two substances become one, so it is a burning and a joining at once. Vinegar and baking soda first swap parts. One product, carbonic acid, then splits into water and carbon dioxide, which makes the fizz. People who study chemistry do not all sort reactions in the same way.",
+   "description": "The four kinds are a way of sorting, and some reactions fit two kinds. A burning candle is an example. The wax comes apart, and its atoms join with oxygen. So this one burning reaction is a splitting and a joining at the same time. When hydrogen burns, two substances become one, so it is a burning and a joining at once: 2 H2 + O2 → 2 H2O. Vinegar and baking soda first swap parts. One product, carbonic acid, then splits into water and carbon dioxide, which makes the fizz: NaHCO3 + CH3COOH → CH3COONa + H2CO3, then H2CO3 → H2O + CO2. People who study chemistry do not all sort reactions in the same way.",
    "examples": [
-    "Hydrogen + oxygen → water is both burning and joining.",
-    "Vinegar and baking soda swap parts, and then one product splits.",
+    "Hydrogen + oxygen → water is both burning and joining: 2 H2 + O2 → 2 H2O.",
+    "Vinegar and baking soda swap parts, and then one product splits: NaHCO3 + CH3COOH → CH3COONa + H2CO3, then H2CO3 → H2O + CO2.",
     "Heating gypsum splits off water. Adding water joins the two again."
    ],
    "perspectives": [
@@ -236,33 +1291,403 @@
      "explanation": "They say every reaction is a chain of small steps. In each step a bond breaks or a bond forms. For them, the kinds are names for common chains of steps."
     }
    ],
-   "art": "A sorting tray with four sections labelled joining, splitting, swapping and burning, and one card lying across the line between two sections."
+   "art": "A sorting tray with four sections labelled joining, splitting, swapping and burning, and one card lying across the line between two sections.",
+   "tier": "rec",
+   "more": [
+    "A reaction can be two kinds, one after the other. Vinegar and baking soda swap parts, and the carbonic acid made then splits.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2CO3",
+       "say": "The swap. Sodium and hydrogen change places. Each side has 1 sodium, 3 carbons, 5 hydrogens and 5 oxygens."
+      },
+      {
+       "eq": "H2CO3 → H2O + CO2",
+       "say": "The split. One carbonic acid breaks into water and carbon dioxide gas, which makes the fizz. Two hydrogens, one carbon and three oxygens are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.6
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "The four kinds inside living bodies",
+   "concept": "Reactions inside living bodies",
    "status": "defined",
-   "definition": "Living cells run thousands of reactions every second. Most of them are joining, splitting or swapping reactions.",
-   "description": "Your body uses every kind of reaction in this lesson. Digestion is mostly splitting. Long chains of starch and protein are cut into small units, and each cut uses one water molecule. Growing is mostly joining. Your cells join small units into long chains of protein, and so build muscle, skin and hair. Your cells also react sugar with oxygen. The products are the same as in burning: carbon dioxide and water. Plants do the reverse. A green leaf joins carbon dioxide and water into sugar, using the energy of light, and gives out oxygen. Living beings make precipitates too. A clam builds their shell from calcium and carbon dioxide dissolved in sea water. Your bone cells lay down a hard solid from substances dissolved in your blood.",
+   "definition": "Living cells run thousands of reactions every second, and use all the kinds in this lesson.",
+   "description": "Living cells run thousands of reactions every second. Your body uses every kind of reaction in this lesson. Digestion is mostly splitting. Long chains of starch and protein are cut into small units, and each cut uses one water molecule. Growing is mostly joining. Your cells join small units into long chains of protein, and so build muscle, skin and hair. Your cells also react sugar with oxygen. The products are the same as in burning: carbon dioxide and water, as in C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. Plants do the reverse. A green leaf joins carbon dioxide and water into sugar, using the energy of light, and gives out oxygen: 6 CO2 + 6 H2O → C6H12O6 + 6 O2. Living beings make precipitates too. A clam builds their shell from calcium and carbon dioxide dissolved in sea water. Your bone cells lay down a hard solid from substances dissolved in your blood.",
    "examples": [
     "Starch + water → sugar, in your mouth and gut.",
-    "Carbon dioxide + water, with light → sugar + oxygen, in a leaf.",
+    "6 CO2 + 6 H2O → C6H12O6 + 6 O2, in a leaf, with light.",
     "A hen builds the shell of each egg from calcium dissolved in her blood."
    ],
    "perspectives": [],
-   "art": "A child eating a banana beside a potted plant in sunlight, with arrows showing oxygen going from the plant to the child and carbon dioxide going back."
+   "art": "A child eating a banana beside a potted plant in sunlight, with arrows showing oxygen going from the plant to the child and carbon dioxide going back.",
+   "tier": "opt",
+   "more": [
+    "A leaf builds sugar from carbon dioxide and water, using light. The equation is balanced, even though the sugar molecule is too large to draw here.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "Six carbon dioxide and six water make one sugar and six oxygen. Each side has 6 carbons, 12 hydrogens and 18 oxygens."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "The four kinds on the Earth and in space",
+   "concept": "Reactions on Earth and in space",
    "status": "defined",
    "definition": "The same kinds of reaction shape rocks, air and the clouds between the stars.",
-   "description": "Rain joins with carbon dioxide from the air and becomes a very weak acid. Over thousands of years this acid dissolves limestone and makes caves. Inside the cave, dripping water loses carbon dioxide, and solid limestone precipitates. It grows into stalactites, as in the Borra Caves in Andhra Pradesh. High above the Earth, sunlight splits oxygen molecules into single atoms. Each atom joins another oxygen molecule and makes ozone, which shields life from harsh sunlight. Astronomers have found more than 200 kinds of molecule in the clouds between the stars, including water. The Sun itself does not burn. Inside the Sun, the centres of atoms join. That is a nuclear reaction, and it changes the atoms themselves.",
+   "description": "Rain joins with carbon dioxide from the air and becomes a very weak acid: CO2 + H2O → H2CO3. Over thousands of years this acid dissolves limestone and makes caves. Inside the cave, dripping water loses carbon dioxide, and solid limestone precipitates. It grows into stalactites, as in the Borra Caves in Andhra Pradesh. High above the Earth, sunlight splits oxygen molecules into single atoms: O2 → 2 O. Each atom joins another oxygen molecule and makes ozone: O + O2 → O3. Ozone shields life from harsh sunlight. Astronomers have found more than 200 kinds of molecule in the clouds between the stars, including water. The Sun itself does not burn. Inside the Sun, the centres of atoms join. That is a nuclear reaction, and it changes the atoms themselves.",
    "examples": [
-    "Carbon dioxide + water → carbonic acid, in rain.",
-    "Sunlight splits oxygen high in the air, and the atoms join to make ozone.",
+    "CO2 + H2O → H2CO3, in rain.",
+    "O2 → 2 O, then O + O2 → O3, high in the air.",
     "Water and other molecules form on dust grains in clouds between the stars."
    ],
    "perspectives": [],
-   "art": "A cave with pointed stalactites hanging from the roof and a drop of water falling from the tip of one."
+   "art": "A cave with pointed stalactites hanging from the roof and a drop of water falling from the tip of one.",
+   "tier": "opt",
+   "more": [
+    "Rain takes in carbon dioxide and becomes a weak acid. Each molecule keeps its atoms and shares the same pairs.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O → H2CO3",
+       "say": "Carbon dioxide and water make carbonic acid. One carbon, two hydrogens and three oxygens are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.6
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "High in the air, light splits an oxygen molecule into two single atoms. A single oxygen atom has 6 outer electrons and is very eager to join something.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "O2 → 2 O",
+       "say": "Light breaks the double bond. Two oxygen atoms are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "O",
+         "z": 8
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8
+        }
+       ]
+      },
+      {
+       "eq": "O + O2 → O3",
+       "say": "A free oxygen atom joins an oxygen molecule and makes ozone. Three oxygen atoms are on each side. The bonds in ozone are shared between the three atoms, so it is not drawn here."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
@@ -414,7 +1839,7 @@
   ],
   "art": [
    "A girl of nine in a dim shed with six tied gunny sacks, rain dripping through one corner of the palm-leaf roof.",
-   "Two clay pots side by side on the ground: in one a white lump sits still in water, in the other a lump is cracking apart under a cloud of steam.",
+   "Two clay pots side by side on sandy ground. In the left pot a white lump sits still in water. In the right pot a white lump is cracking apart, with steam rising from the water around it.",
    "A large mason jumping back from a steaming pot with a coconut shell in his hand, while a girl and her grandmother watch.",
    "A girl with her palm flat on a white plastered wall at dusk, with a small round kiln glowing behind her and the sea beyond."
   ]
@@ -451,7 +1876,11 @@
      "items": [
       {
        "f": "Iron, oxygen and water become rust.",
-       "b": "JOIN. Three substances become one."
+       "b": "JOIN. Three substances become one.",
+       "img": {
+        "src": "media/cards/kinds-of-reactions-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Quicklime and water become slaked lime, and the mixture gets very hot.",
@@ -479,11 +1908,19 @@
       },
       {
        "f": "Hydrogen peroxide becomes water and oxygen.",
-       "b": "SPLIT. One substance becomes two."
+       "b": "SPLIT. One substance becomes two.",
+       "img": {
+        "src": "media/cards/kinds-of-reactions-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Electricity turns water into hydrogen and oxygen.",
-       "b": "SPLIT. One substance becomes two gases."
+       "b": "SPLIT. One substance becomes two gases.",
+       "img": {
+        "src": "media/cards/kinds-of-reactions-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In a kiln, seashells become quicklime and carbon dioxide.",
@@ -814,7 +2251,8 @@
      "think": "A cook has curdled a pot of milk, but the whey still looks milky. Should she add more milk or more lemon juice?",
      "context": "This is the last step of Second Squeeze. You say which reactant was used up in the bowl and in tumbler B."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Second Squeeze: which ran out, the milk or the lemon?\": milk, lemons or limes, small pan, tea strainer or a clean thin cotton cloth, clear glass tumblers, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1016,11 +2454,12 @@
        ]
       }
      ],
-     "parent": "The reason: plaster of Paris joins with water. The two become one new solid called gypsum, and the water is locked inside it. Making the new bonds gives out heat, so the cup felt warm. This is a joining reaction. Sand does not react with water. The water only dried away, and the same sand was left. Stick chalk is often made of gypsum, so it is plaster that has already joined with water.",
+     "parent": "The reason: plaster of Paris joins with water. The two become one new solid called gypsum, and the water is locked inside it. Making the new bonds gives out heat, so the cup felt warm. This is a joining reaction. In symbols: 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O. Plaster and water become gypsum. Sand does not react with water. The water only dried away, and the same sand was left. Stick chalk is often made of gypsum, so it is plaster that has already joined with water.",
      "think": "A doctor wraps a wet plaster bandage round a broken arm. Why does the cast feel warm for a few minutes?",
      "context": "This is the last step of Powder and Water. You say what the warmth, the hardening and the water test show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Powder and Water: which powder joins with the water?\": plaster of Paris, fine dry sand, paper cups, ice cream sticks or old spoons, tablespoon, bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1196,11 +2635,12 @@
        ]
       }
      ],
-     "parent": "The reason: soap has a long fatty part joined to sodium. Vinegar is an acid, and it has hydrogen to give. The sodium and the hydrogen swap places. The fatty part with hydrogen is a waxy solid that does not dissolve, so it shows as white bits. A solid that forms like this is called a precipitate. The sodium stays dissolved as a salt. This is a swapping reaction. Dish wash liquid is made of other substances, which stay dissolved in sour water and in hard water.",
+     "parent": "The reason: soap has a long fatty part joined to sodium. Vinegar is an acid, and it has hydrogen to give. The sodium and the hydrogen swap places. The fatty part with hydrogen is a waxy solid that does not dissolve, so it shows as white bits. A solid that forms like this is called a precipitate. The sodium stays dissolved as a salt. This is a swapping reaction. In symbols: C17H35COONa + CH3COOH → C17H35COOH + CH3COONa. Soap and vinegar swap sodium and hydrogen, and the fatty acid is the white solid. Dish wash liquid is made of other substances, which stay dissolved in sour water and in hard water.",
      "think": "Soap leaves a grey ring on a bucket in homes with hard water. What might be happening to the soap?",
      "context": "This is the last step of Soap and Sour. You say what the foam heights and the white bits show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soap and Sour: what does vinegar do to soap?\": bar of bath soap, dish wash liquid or shampoo, white vinegar, small clear bottles with lids, tumbler of warm drinking water, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1337,7 +2777,8 @@
      "think": "A cake batter with baking soda rises in the oven. Which of the three products lifts the cake?",
      "context": "This is the last step of The Pan and the Lid. You say what the water drops on the lid show about heated baking soda."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pan and the Lid: can heat split a powder?\": cooking soda, small dry steel or aluminium pan, cold, dry spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1441,7 +2882,8 @@
      "think": "Water is made of hydrogen and oxygen, and hydrogen burns very well. So why does water put a fire out?",
      "context": "This is the last step of Will It Burn. You sort the seven things and say what the burning ones share."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Will It Burn? Seven things in a candle flame\": candle fixed on a steel plate, steel tongs, strip of newspaper as long as a finger, small stone or a piece of broken clay pot, bowl of water kept beside the plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1561,7 +3003,8 @@
      "think": "On every plate you broke some bonds and made new ones. Was there any plate where you only did one of these?",
      "context": "This is the last step of Four Plates. You build the burning of methane on plate 4 and count the atoms."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Plates: build one reaction of each kind\": rajma beans, white chana, green moong, groundnut, steel plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1661,7 +3104,8 @@
      "parent": "There is no single right chart. A clear reason for each choice matters more than the column.",
      "context": "This is the last step of The Home Reaction Hunt. You count which kind of reaction is most common in your home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Reaction Hunt: twelve reactions in two days\": notebook and a pencil, large sheet of paper or the back of an old calendar, sketch pens in four colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1772,7 +3216,8 @@
      "parent": "Praise a clear reason as much as a sharp print. Throw all leftover plaster in the dustbin, never in the sink.",
      "context": "This is the last step of The Sharpest Coin Print. You design your own best plaster mix and test it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sharpest Coin Print: find the best plaster mix\": plaster of Paris, 3 bottle caps or small paper cups, 3 coins of the same kind with clear writing, teaspoon, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1884,7 +3329,7 @@
       "Hydrogen and oxygen"
      ],
      "a": 0,
-     "why": "The water leaves as steam and can be caught on a cold lid. The carbon dioxide leaves as a gas you cannot see.",
+     "why": "The water leaves as steam and can be caught on a cold lid. The carbon dioxide leaves as a gas you cannot see. In symbols: 2 NaHCO3 → Na2CO3 + H2O + CO2.",
      "outcome": 2,
      "how": "a1"
     },
@@ -1914,7 +3359,7 @@
       "Nothing changes"
      ],
      "a": 1,
-     "why": "Soap and vinegar swap parts. One product is a waxy solid that does not dissolve, so the water turns milky.",
+     "why": "Soap and vinegar swap parts. One product is a waxy solid that does not dissolve, so the water turns milky. In symbols: C17H35COONa + CH3COOH → C17H35COOH + CH3COONa.",
      "outcome": 3,
      "how": "e3"
     },
@@ -1950,7 +3395,7 @@
      "p": "A cup of setting plaster feels warm. Where does the heat come from?",
      "lines": 3,
      "a": "The plaster and the water join and make new bonds. Making bonds gives out energy, and we feel it as heat.",
-     "why": "A strong answer says that a reaction is happening, and that making new bonds gives out energy.",
+     "why": "A strong answer says that a reaction is happening, and that making new bonds gives out energy. The equation 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O shows the joining.",
      "outcome": 1,
      "how": "e2"
     },
@@ -1994,7 +3439,7 @@
       "Ash"
      ],
      "a": 2,
-     "why": "Wax is made of carbon and hydrogen, which can join with oxygen. Water, sand and ash are already joined with oxygen.",
+     "why": "Wax is made of carbon and hydrogen, which can join with oxygen. Water, sand and ash are already joined with oxygen. Burning hydrogen makes water: 2 H2 + O2 → 2 H2O.",
      "outcome": 5
     }
    ]
@@ -2565,15 +4010,79 @@
    "mins": 4,
    "why": "To see precipitates far brighter than curds, such as the yellow solid called golden rain.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Chemical reactions | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "a9RJZqG9qJo",
+   "mins": 4,
+   "why": "You will see atoms rearranged into new substances.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "All types of reactions: Solved examples",
+   "channel": "Khan Academy India - English",
+   "youtube": "kAKDFNWMixU",
+   "mins": 8,
+   "why": "You will see joining, splitting and swapping reactions worked through with equations.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Combination and decomposition reaction",
+   "channel": "Khan Academy India - English",
+   "youtube": "6esN2vQCwrY",
+   "mins": 13,
+   "why": "You will see joining and splitting reactions written as equations.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Dissolution and precipitation",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "g_snytB7iQ0",
+   "mins": 10,
+   "why": "You will see a solid forming when two clear solutions mix, as curds do in milk.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Combustion",
+   "channel": "Khan Academy India - English",
+   "youtube": "8czI_1mTgeI",
+   "mins": 6,
+   "why": "You will see what burning is, and why it needs oxygen.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Requirements of Combustion",
+   "channel": "Khan Academy India - English",
+   "youtube": "w3th6WckaH0",
+   "mins": 6,
+   "why": "You will see why a flame needs a fuel, oxygen and enough heat.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Chemical changes | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "CT5CVpOVAoY",
+   "mins": 7,
+   "why": "You will see how to tell a chemical change from a physical one.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Chemical equations | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "_c6wm4jl8BU",
+   "mins": 8,
+   "why": "You will see how to write a reaction as an equation with reactants and products.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [
   "Paneer and cheese makers add an acid or an enzyme to milk. They measure it, so that all the casein becomes curds and little acid is left over.",
-  "Doctors set broken bones in casts of plaster of Paris. The wet bandage joins with water and turns hard within minutes.",
-  "Bakers use baking soda because heat splits it and gives off carbon dioxide. The gas makes cakes, dhoklas and biscuits rise.",
+  "Doctors set broken bones in casts of plaster of Paris. The wet bandage joins with water and turns hard within minutes. In symbols: 2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O.",
+  "Bakers use baking soda because heat splits it and gives off carbon dioxide. The gas makes cakes, dhoklas and biscuits rise. The reaction is 2 NaHCO3 → Na2CO3 + H2O + CO2.",
   "Water works add alum to muddy water. The alum forms a fluffy precipitate, which traps the fine mud and sinks. The clear water is drawn off the top.",
   "Shampoos and dish wash liquids were invented because soap swaps parts with hard water and makes scum. These cleaners do not make scum, because they stay dissolved in hard water.",
-  "Engines and stoves are built to mix fuel with enough oxygen. With too little oxygen, burning makes soot and a poisonous gas called carbon monoxide."
+  "Engines and stoves are built to mix fuel with enough oxygen. With too little oxygen, burning makes soot and a poisonous gas called carbon monoxide. With enough oxygen, methane burns as CH4 + 2 O2 → CO2 + 2 H2O. With too little, 2 CH4 + 3 O2 → 2 CO + 4 H2O makes carbon monoxide."
  ],
  "spotted": [
   {

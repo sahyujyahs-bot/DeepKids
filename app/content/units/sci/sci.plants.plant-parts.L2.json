@@ -86,7 +86,8 @@
     "Seed: rice, wheat, toor dal, chana, peanuts."
    ],
    "perspectives": [],
-   "art": "A thali with six small heaps: a carrot, a piece of sugarcane, palak leaves, a cauliflower floret, a tomato and some rice, each with a label for its plant part."
+   "art": "A thali with six small heaps: a carrot, a piece of sugarcane, palak leaves, a cauliflower floret, a tomato and some rice, each with a label for its plant part.",
+   "tier": "req"
   },
   {
    "concept": "Why some plant parts float and others sink",
@@ -101,7 +102,8 @@
     "Palak leaf: floats. It has air spaces inside."
    ],
    "perspectives": [],
-   "art": "Two zoomed-in circles: one showing a potato packed tight with tiny grains of food, one showing a brinjal with many small air gaps."
+   "art": "Two zoomed-in circles: one showing a potato packed tight with tiny grains of food, one showing a brinjal with many small air gaps.",
+   "tier": "req"
   },
   {
    "concept": "A cactus, a lotus and a banyan: same parts, different homes",
@@ -115,7 +117,8 @@
     "Banyan: prop roots that hang from the branches and become new trunks."
    ],
    "perspectives": [],
-   "art": "Three panels side by side: a cactus in dry sand, a lotus in a pond with her stalks going down into the mud, and a banyan tree with roots hanging from her branches."
+   "art": "Three panels side by side: a cactus in dry sand, a lotus in a pond with her stalks going down into the mud, and a banyan tree with roots hanging from her branches.",
+   "tier": "rec"
   },
   {
    "concept": "Does a plant feel what each part is doing?",
@@ -137,7 +140,8 @@
      "explanation": "These are automatic responses to gravity, water and light. They call them 'responses' and do not use the words 'feel' or 'decide'."
     }
    ],
-   "art": "A banyan branch with a thin new root hanging down, and a small arrow showing it growing towards the soil below."
+   "art": "A banyan branch with a thin new root hanging down, and a small arrow showing it growing towards the soil below.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -510,7 +514,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay: a big steel bowl of water with a potato, a carrot, a brinjal, a cucumber, a palak leaf and dry chana on the table beside it, a spoon and a towel. Each vegetable easy to tell apart."
   },
   {
    "id": "e2",
@@ -615,7 +620,8 @@
      ],
      "parent": "Soaked chana are usually a little bigger and softer: the line of 10 often grows by 1 to 3 centimetres, and a soaked chana dents when you press it. Write down what yours really did. A seed is packed with stored food, and the seed takes in water before the baby plant inside starts to grow. This is why we soak chana before cooking."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Do Seeds Drink? Ten chana in water overnight\": dry kabuli chana or kala chana, two small steel bowls or cups, ruler with centimetres, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -705,7 +711,8 @@
       "why": "A part that grew from a flower and holds seeds is a fruit. A cook calls bhindi a vegetable, but a scientist calls it a fruit."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: six sheets of paper labelled root, stem, leaf, flower, fruit and seed, with a carrot, an onion, a palak leaf, a cauliflower, a tomato and a bowl of toor dal laid beside them, and a pen. Easy to tell apart."
   },
   {
    "id": "a2",
@@ -770,7 +777,8 @@
      ],
      "parent": "Answers: mustard and methi are seeds. Dried red chilli is a fruit with seeds inside. Turmeric is an underground stem. Cinnamon is the inner bark of a tree's stem. A clove is a flower bud that was picked and dried before it opened. Leave out jeera: it is a tiny fruit that looks like a seed. A powder such as turmeric or chilli powder cannot be recognised, so use the whole spice if you have it, or tell your child which one it is."
     }
-   ]
+   ],
+   "art": "Flat-lay: a round steel masala box open with its small bowls of spices, a steel plate beside it with a clove, a cinnamon stick and a pepper corn on it, and six paper labels root, stem, leaf, flower, fruit, seed."
   },
   {
    "id": "a3",
@@ -842,7 +850,8 @@
      "kid": "Be a cactus. Be a lotus. Be a banyan. Say one thing about your roots or stem.",
      "parent": "Cactus: stand tall and keep still, holding water in. Lotus: lie flat with arms spread like leaves on the water. Banyan: arms out wide, fingers hanging down like roots reaching for the ground."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Plants, Three Homes: a cactus, a lotus and a banyan\": large sheet of paper or three notebook pages, pencil and crayons, cactus or a succulent in a pot. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -908,7 +917,8 @@
      "kid": "Will the slice float or sink? Say why. Drop it in.",
      "parent": "The holes are air tunnels. They carry air from the leaves above the water down to the stem in the mud. A cut slice is open at both ends, so water can fill the holes. A lotus stem also stores food. So we cannot be sure if your slice will float or sink. Write down what it really did, and ask your child why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Holes in a Lotus Stem (if you can buy one)\": one lotus stem, knife and a board, bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -925,15 +935,27 @@
      "items": [
       {
        "f": "Carrot",
-       "b": "Root"
+       "b": "Root",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Radish (mullangi)",
-       "b": "Root"
+       "b": "Root",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Beetroot",
-       "b": "Root"
+       "b": "Root",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugarcane",
@@ -941,43 +963,83 @@
       },
       {
        "f": "Lotus stem (thamarai thandu)",
-       "b": "Stem"
+       "b": "Stem",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Potato",
-       "b": "Stem. A potato is a stem that grows under the ground."
+       "b": "Stem. A potato is a stem that grows under the ground.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Palak",
-       "b": "Leaf"
+       "b": "Leaf",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curry leaves",
-       "b": "Leaf"
+       "b": "Leaf",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cabbage",
-       "b": "Leaf. A cabbage is many leaves wrapped tight."
+       "b": "Leaf. A cabbage is many leaves wrapped tight.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cauliflower",
-       "b": "Flower. It is a bunch of tiny flower buds."
+       "b": "Flower. It is a bunch of tiny flower buds.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Banana flower (vazhaipoo)",
-       "b": "Flower"
+       "b": "Flower",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clove",
-       "b": "Flower. A clove is a dried flower bud."
+       "b": "Flower. A clove is a dried flower bud.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato",
-       "b": "Fruit. It grew from a flower and has seeds inside."
+       "b": "Fruit. It grew from a flower and has seeds inside.",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bhindi",
-       "b": "Fruit"
+       "b": "Fruit",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Drumstick",
@@ -989,15 +1051,27 @@
       },
       {
        "f": "Rice",
-       "b": "Seed"
+       "b": "Seed",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peanut",
-       "b": "Seed"
+       "b": "Seed",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toor dal",
-       "b": "Seed"
+       "b": "Seed",
+       "img": {
+        "src": "media/cards/plant-parts-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1383,7 +1457,8 @@
      "wait": "Day 14"
     }
    ],
-   "safety": "Money plant sap can upset the stomach and the mouth. Do not chew it, keep it from small children and pets, and wash hands after cutting it. A grown-up cuts the stem, and the bottle if you use one."
+   "safety": "Money plant sap can upset the stomach and the mouth. Do not chew it, keep it from small children and pets, and wash hands after cutting it. A grown-up cuts the stem, and the bottle if you use one.",
+   "art": "A clear glass jar of tap water with a money plant stem standing in it with three leaves above and a bump where a leaf was joined, and thin white roots growing from the bump below. A sprig of mint beside the jar."
   }
  ],
  "challenges": [
@@ -1479,7 +1554,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold Up a Long Branch, the Banyan Way\": 4 sheets of newspaper, sticky tape, steel tumbler, clothes peg, ruler or a measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

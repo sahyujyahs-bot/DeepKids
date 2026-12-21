@@ -25,6 +25,8 @@ function tone(f, t0, d, type = "sine", g = 0.12) {
   o.stop(t + d + 0.02);
 }
 const SFX = {
+  ring: () =>
+    [0, 0.22, 0.44].forEach((t) => (tone(1175, t, 0.18, "sine", 0.12), tone(1568, t + 0.02, 0.14, "sine", 0.08))),
   tap: () => tone(660, 0, 0.07, "triangle", 0.08),
   tick: () => {
     tone(784, 0, 0.08);
@@ -57,8 +59,10 @@ function sfx(k) {
     SFX[k]();
   } catch (e) {}
 }
-// which screen or lesson is open, for the website's visit counts (nothing the family typed is sent; absent elsewhere)
+// which screen or lesson is open, for the website's visit counts and the founder's table of a family's stay
+// (nothing the family typed is sent; absent elsewhere)
 function track(screen, extra) {
+  window.DK_PLATFORM?.visit?.("screen", screen);
   if (window.gtag) window.gtag("event", "screen_view", { screen_name: screen, ...extra });
 }
 // how long the app was on screen, sent each time it goes to the background or is closed (seconds only)
@@ -69,6 +73,7 @@ function trackVisibleTime() {
     return;
   }
   const seconds = Math.round((Date.now() - visibleSince) / 1000);
+  if (seconds >= 3) window.DK_PLATFORM?.visit?.("time", "", seconds);
   if (window.gtag && seconds >= 3) window.gtag("event", "time_on_app", { seconds, transport_type: "beacon" });
 }
 // finishing something: the winning tune and confetti
@@ -171,6 +176,11 @@ const ICONS = {
     '<path d="M4 7h3c3.5 0 5 10 9 10h4M4 17h3c1.5 0 2.6-1.4 3.5-3M20 7h-4c-1.5 0-2.6 1.4-3.5 3M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  dislike:
+    '<path d="M17 3.5h3v10h-3M17 13.5l-4 7a2.4 2.4 0 0 1-2-2.4v-3H6a2 2 0 0 1-2-2.3l1.2-7A2 2 0 0 1 7.2 3.5H17"/>',
+  bell: '<path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21h4"/>',
+  share:
+    '<circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="5.5" r="2.6"/><circle cx="18" cy="18.5" r="2.6"/><path d="M8.3 10.7l7.4-3.9M8.3 13.3l7.4 3.9"/>',
   heart:
     '<path d="M12 20.3S3.6 15 3.6 8.9C3.6 6.2 5.7 4.2 8.2 4.2c1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.5 0 4.6 2 4.6 4.7 0 6.1-8.4 11.4-8.4 11.4z"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
@@ -240,16 +250,52 @@ function streak() {
   return n;
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
-const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18px;--fs-6:22px;--fs-7:28px;--fs-8:34px}";
+const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
+// A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
+// `attrs(v)` gives the data-act attributes that open tab v.
+function pageTabs(L, cur, attrs) {
+  const tabs = (cls, inner) =>
+    L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
+  // a few short tabs all fit on a phone; long names scroll instead of overlapping
+  if (L.length < 5 && L.reduce((n, [, name]) => n + name.length, 0) <= 32)
+    return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`;
+  const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
+  return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
+}
+// Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
+// A group with more than one section shows a small switch between them under the tabs.
+function groupTabs(G, L, cur, attrs) {
+  const sec = (v) => L.find((x) => x[0] === v),
+    mine = G.find((g) => g[1].includes(cur))[1];
+  return (
+    pageTabs(
+      G.map(([n, vs, d]) => [vs[0], n, d]),
+      mine[0],
+      attrs,
+    ) +
+    (mine.length > 1
+      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${sec(v)[1]}</button>`).join("")}</div>`
+      : "")
+  );
+}
+// a tap anywhere else closes the open drop-down of page tabs
+function tabMenuClose(e) {
+  document.querySelectorAll(".tabmenu[open]").forEach((m) => {
+    if (!m.contains(e.target)) m.open = false;
+  });
+}
 function segIntoView() {
+  // measure every strip first, then move them: moving one before measuring the next would redo the page layout each time
+  const moves = [];
   document.querySelectorAll(".seg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');
     if (!on || s.scrollWidth <= s.clientWidth) return;
     const a = s.getBoundingClientRect(),
       b = on.getBoundingClientRect();
-    s.scrollLeft += b.left - a.left - (a.width - b.width) / 2;
+    moves.push([s, b.left - a.left - (a.width - b.width) / 2]);
   });
+  moves.forEach(([s, dx]) => (s.scrollLeft += dx));
 }
 // when the last of the day's DeepKids items is ticked, cheer once for the day
 function dayCheer() {

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.water.water-cycle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "Stream A runs brown in July and is dry by March. Stream B, below forest, runs clear most of the year. Why?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Play the game for 12 rolls each. After each roll, say which step of the water cycle you just did. It may be evaporation, condensation, precipitation or collection, or another step such as transpiration."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Over the Amazon and Congo forests, rain stays high for thousands of kilometres inland. Over land without forest, it falls off quickly. Condensing vapour does lower air pressure."
+  }
+ ]
+}

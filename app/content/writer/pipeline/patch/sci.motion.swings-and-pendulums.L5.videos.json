@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.swings-and-pendulums.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Simple Pendulum",
+    "channel": "Manocha Academy",
+    "mins": 4,
+    "youtube": "fnvGVsxPuLs",
+    "why": "A pendulum's time for one swing is worked out from its length, and the square-root rule is shown."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How clocks work (in 5 easy steps) with Oliver Cooke I Curator's Corner S3 Ep3 #CuratorsCorner",
+    "channel": "The British Museum",
+    "mins": 7,
+    "youtube": "biDxyjwC88I",
+    "why": "The British Museum shows how a clock's anchor and escapement keep a pendulum swinging."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How We Proved Earth Rotates Using a Giant Swinging Ball",
+    "channel": "SciShow",
+    "mins": 5,
+    "youtube": "65nosFGJ1lo",
+    "why": "SciShow explains how a giant swinging pendulum shows that the Earth turns."
+   }
+  }
+ ]
+}

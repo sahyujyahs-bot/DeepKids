@@ -1,0 +1,17 @@
+{
+ "unit": "sci.water.water-cycle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home-scale results, for a play-test and not a web search: the 3 to 12 mm fall of A in the Leaf Pump Test, the drops on the plate in 3 to 8 minutes, and the run-off numbers in a2, depend on the family's materials and the dampness of the air."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 2 confirmed (the Thirukkural verse on the sea and the cloud, verse 17 in chapter 2, matches the paraphrase; the Kaveri is about 800 km long and meets the sea near Poompuhar), 0 corrected, 0 softened, 1 left."
+  }
+ ]
+}

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "How a second is defined is an agreement between countries, written down and used by every laboratory. What the clocks are measuring is a harder question, and it has its own card.",
    "art": "A pendulum clock, a spinning Earth and a small glowing atom side by side, each with a counter under it.",
-   "context": "This card says what a clock is and how exactly a second is counted, before the lesson asks if all clocks agree."
+   "context": "This card says what a clock is and how exactly a second is counted, before the lesson asks if all clocks agree.",
+   "tier": "req"
   },
   {
    "concept": "Felt time stretches and shrinks, and living bodies keep clocks of their own",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A touch-me-not plant in a dark cupboard with leaves open beside a small sun symbol and leaves folded beside a moon symbol.",
-   "context": "This card separates the time we feel from the time clocks count, and shows that living beings keep clocks inside them."
+   "context": "This card separates the time we feel from the time clocks count, and shows that living beings keep clocks inside them.",
+   "tier": "req"
   },
   {
    "concept": "The time on India's clocks is an agreement, and people argue about it",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A map of India with a rising Sun at the eastern tip and a dark sky at the western tip, and one clock face over the whole map.",
-   "context": "This card shows that the time on the clock is partly an agreement between people, before the lesson asks if nature has one time for everyone."
+   "context": "This card shows that the time on the clock is partly an agreement between people, before the lesson asks if nature has one time for everyone.",
+   "tier": "opt"
   },
   {
    "concept": "What is time? Science uses the word every day and has no final definition of it",
@@ -116,7 +119,8 @@
     }
    ],
    "art": "A river labelled 'Newton', a row of beads on a string labelled 'Leibniz', and separate sparks labelled 'moments', each with a small clock beside it.",
-   "context": "This card says plainly that nobody has a final definition of time, and gives the main views from India and elsewhere."
+   "context": "This card says plainly that nobody has a final definition of time, and gives the main views from India and elsewhere.",
+   "tier": "rec"
   },
   {
    "concept": "Light travels at the same speed for every watcher, and this one fact tests Newton's idea of time",
@@ -130,7 +134,8 @@
    "perspectives": [],
    "one_view": "That light's speed is the same for every watcher has been measured again and again for more than a century. Why nature is built this way is not known.",
    "art": "A train with a torch on the front, and two people, one on the train and one on the platform, each holding a card showing the same number for the light's speed.",
-   "context": "This card gives the one measured fact about light from which the slowing of clocks follows."
+   "context": "This card gives the one measured fact about light from which the slowing of clocks follows.",
+   "tier": "req"
   },
   {
    "concept": "A clock made of light shows why a moving clock ticks more slowly",
@@ -153,7 +158,8 @@
     }
    ],
    "art": "Squared paper with two light clocks: a still one with a straight path of 4 squares, and a moving one with a slanted path of 5 squares across a sideways shift of 3.",
-   "context": "This card uses a drawing with real measurements to show where the slowing of a moving clock comes from."
+   "context": "This card uses a drawing with real measurements to show where the slowing of a moving clock comes from.",
+   "tier": "req"
   },
   {
    "concept": "At everyday speeds the slowing is far too small to notice, and near light's speed it is huge",
@@ -168,7 +174,8 @@
    "perspectives": [],
    "one_view": "These numbers come from one formula that has matched every measurement. The astronaut figures are worked out from it and are given as 'about'.",
    "art": "A ladder of speeds from a walker to a rocket near the speed of light, with a pair of clocks beside each step showing a growing gap.",
-   "context": "This card gives the size of the effect, from a plane to a spacecraft near light's speed, so the reader sees why it went unnoticed."
+   "context": "This card gives the size of the effect, from a plane to a spacecraft near light's speed, so the reader sees why it went unnoticed.",
+   "tier": "req"
   },
   {
    "concept": "Tiny particles from the sky show that moving clocks really run slow",
@@ -191,7 +198,8 @@
     }
    ],
    "art": "A shower of particles starting high above a mountain, with a few reaching the ground, and a small clock on one particle ticking slowly.",
-   "context": "This card gives the first strong evidence that a moving clock runs slow, using particles that fall on us all the time."
+   "context": "This card gives the first strong evidence that a moving clock runs slow, using particles that fall on us all the time.",
+   "tier": "rec"
   },
   {
    "concept": "The best clocks now show the slowing at the speed of a bicycle",
@@ -206,7 +214,8 @@
    "perspectives": [],
    "one_view": "These measurements have been repeated by separate teams and agree with the formula.",
    "art": "Two identical clock boxes on a laboratory table, one with its atom shown rocking to and fro, and a cyclist passing the window.",
-   "context": "This card shows that moving clocks run slow at everyday speeds too, once clocks are good enough to measure it."
+   "context": "This card shows that moving clocks run slow at everyday speeds too, once clocks are good enough to measure it.",
+   "tier": "opt"
   },
   {
    "concept": "Each watcher finds the other's clock slow, and the twin puzzle shows how that can be",
@@ -228,7 +237,8 @@
     }
    ],
    "art": "Two paths drawn between the same two meeting points: a straight vertical one for the twin at home with ten clock marks, and a bent one out to a star and back with eight clock marks.",
-   "context": "This card deals with the natural objection 'but who is really moving?' and shows how the twin puzzle is resolved."
+   "context": "This card deals with the natural objection 'but who is really moving?' and shows how the twin puzzle is resolved.",
+   "tier": "opt"
   },
   {
    "concept": "Two things that happen 'at the same moment' for you may not for someone moving past",
@@ -242,7 +252,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the measured fact that light's speed is the same for every watcher. It is built into the working of every particle laboratory.",
    "art": "A train carriage with a lamp in the middle and light reaching both doors together, and below it the same carriage seen from the platform with the light reaching the back door first.",
-   "context": "This card shows that 'at the same time' depends on who is measuring, which is harder to accept than slow clocks."
+   "context": "This card shows that 'at the same time' depends on who is measuring, which is harder to accept than slow clocks.",
+   "tier": "opt"
   },
   {
    "concept": "A clock nearer a big mass ticks more slowly than a clock higher up",
@@ -265,7 +276,8 @@
     }
    ],
    "art": "A tall building beside a mountain, with a clock at the bottom and a clock at the top of each, and the top clocks a hair ahead.",
-   "context": "This card gives the second way a clock can be slowed: by sitting closer to a big mass such as the Earth."
+   "context": "This card gives the second way a clock can be slowed: by sitting closer to a big mass such as the Earth.",
+   "tier": "req"
   },
   {
    "concept": "How we know: clocks one millimetre apart in height have been caught disagreeing",
@@ -279,7 +291,8 @@
    "perspectives": [],
    "one_view": "Separate teams, with different kinds of clock, over more than sixty years, have found the same result.",
    "art": "A tower with a beam going up it, a rocket above the Earth, and a tiny cloud of atoms one millimetre tall, each with a pair of clocks.",
-   "context": "This card gives the evidence that height changes the rate of a clock, from a tower in 1959 to a millimetre in 2022."
+   "context": "This card gives the evidence that height changes the rate of a clock, from a tower in 1959 to a millimetre in 2022.",
+   "tier": "opt"
   },
   {
    "concept": "Satellite navigation would fail within a day without both corrections",
@@ -294,7 +307,8 @@
    "perspectives": [],
    "one_view": "The corrections are written into the published design of each navigation system, and the systems work.",
    "art": "A phone on the ground receiving signals from four satellites, with a small label on each satellite clock: minus 7 for speed, plus 45 for height.",
-   "context": "This card shows an everyday use: maps on phones work only because engineers allow for both kinds of clock slowing."
+   "context": "This card shows an everyday use: maps on phones work only because engineers allow for both kinds of clock slowing.",
+   "tier": "req"
   },
   {
    "concept": "Near a black hole, time slows enormously",
@@ -317,7 +331,8 @@
     }
    ],
    "art": "A dark disc with a glowing ring, a small figure hovering near the edge sending evenly spaced flashes, and the flashes arriving far away spread wide apart.",
-   "context": "This card takes the slowing of clocks by mass to its extreme, and gives the evidence from the centre of our galaxy."
+   "context": "This card takes the slowing of clocks by mass to its extreme, and gives the evidence from the centre of our galaxy.",
+   "tier": "opt"
   },
   {
    "concept": "Space and time are joined, and what they are made of is not known",
@@ -347,7 +362,8 @@
     }
    ],
    "art": "A stretched sheet marked with a grid, a heavy ball making a dip in it, and small clocks on the sheet with those in the dip running behind.",
-   "context": "This card joins space and time into one picture, and says honestly that nobody knows what either is made of."
+   "context": "This card joins space and time into one picture, and says honestly that nobody knows what either is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Why does time run only one way? The best answer so far leaves a deeper puzzle",
@@ -374,7 +390,8 @@
     }
    ],
    "art": "A tumbler of steaming rasam cooling in three steps, and beside it a film strip of two bouncing atoms with arrows pointing both ways.",
-   "context": "This card asks why time has a direction, gives the leading explanation, and shows the question it leaves open."
+   "context": "This card asks why time has a direction, gives the leading explanation, and shows the question it leaves open.",
+   "tier": "rec"
   },
   {
    "concept": "Did time have a beginning? Scientists and old traditions give different answers",
@@ -404,7 +421,8 @@
     }
    ],
    "art": "A line of time ending at a bright point on the left with a question mark before it, and below it a wheel with rising and falling halves.",
-   "context": "This card sets out what is and is not known about a beginning of time, with scientific ideas and old Indian views kept apart."
+   "context": "This card sets out what is and is not known about a beginning of time, with scientific ideas and old Indian views kept apart.",
+   "tier": "rec"
   },
   {
    "concept": "Does time really flow, or do past, present and future all exist together?",
@@ -434,7 +452,8 @@
     }
    ],
    "art": "A thick book with every page visible at once, a finger resting on one page, and a small figure inside the book walking from page to page.",
-   "context": "This card presents the debate over whether the passing of time is a feature of the world or of our experience."
+   "context": "This card presents the debate over whether the passing of time is a feature of the world or of our experience.",
+   "tier": "opt"
   },
   {
    "concept": "Travel to the future is real but tiny, and travel to the past is argued over",
@@ -460,7 +479,8 @@
     }
    ],
    "art": "A rocket making a loop and returning to a calendar many years on, and beside it a tunnel joining two points on a bent sheet with a question mark over it.",
-   "context": "This card separates the kind of time travel that is measured fact from the kind that is still only argued about."
+   "context": "This card separates the kind of time travel that is measured fact from the kind that is still only argued about.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -603,8 +623,8 @@
   ],
   "art": [
    "A four-faced clock tower with stopped hands, a girl looking up, and a woman coming down iron stairs with a canvas bag.",
-   "Inside the tower: still wheels, pigeons on beams, and through the slats a stone sundial in a school yard.",
-   "Three clocks in a column, a sundial, a phone and a satellite, each showing a slightly different time."
+   "The inside of a clock tower: still wheels and gears, pigeons on the wooden beams, and through the slatted wall a stone sundial in a school yard.",
+   "Three clocks stacked in a column: a sundial, a phone and a satellite, each showing a slightly different time on its face. Thin dotted lines link them."
   ]
  },
  "how_we_found_out": {
@@ -768,13 +788,13 @@
    "term": "Time",
    "meaning": "What a clock measures. Science has no final definition of time.",
    "example": "A minute on the clock is sixty seconds, whether it feels long or short.",
-   "art": "A wall clock with a question mark floating beside it."
+   "art": "A wall clock with a second hand and a minute hand. Beside it a sand timer. Small marks 60 seconds then 1 minute, with a double arrow joining them. Label: a minute is sixty seconds."
   },
   {
    "term": "Clock",
    "meaning": "Anything that has a part that repeats steadily and a part that counts the repeats.",
    "example": "A pendulum swings and a wheel counts the swings.",
-   "art": "A pendulum clock with the swinging weight and the counting wheel labelled."
+   "art": "A pendulum clock cut open: a swinging weight on a rod labelled swings, and a toothed counting wheel labelled counts. An arrow from one to the other. Label: a repeat and a counter."
   },
   {
    "term": "Second",
@@ -786,25 +806,25 @@
    "term": "Pendulum",
    "meaning": "A weight that hangs from a string or rod and swings to and fro.",
    "example": "A key on a thread is a pendulum.",
-   "art": "A key on a thread swinging between two dotted lines."
+   "art": "A house key hanging on a thread, swinging between two dotted lines on either side. A curved arrow shows each swing. Label: pendulum. A small child's hand holds the thread's top end at the middle. A small wooden peg on the wall."
   },
   {
    "term": "Atom",
    "meaning": "A tiny piece of matter. Everything around you is made of atoms.",
    "example": "A drop of water holds more atoms than there are grains of sand on a beach.",
-   "art": "A single dot at the centre of a faint cloud, drawn very large."
+   "art": "A single bold dot at the centre of a faint round cloud, drawn very large. The cloud fades at its edges. Label: atom, the dot is far smaller than the cloud."
   },
   {
    "term": "Atomic clock",
    "meaning": "A clock that counts the beats of light given out by atoms.",
    "example": "India's national time is kept by atomic clocks in New Delhi.",
-   "art": "A small steel box with a dial and a tiny glowing atom drawn inside."
+   "art": "A small steel box with a dial on the front and a see-through window showing a tiny glowing atom inside with a beam of light. A flag of India beside it. Label: atomic clock."
   },
   {
    "term": "Caesium",
    "meaning": "A soft, silvery metal whose atoms give out light that beats very steadily. The second is now counted from it.",
    "example": "Many atomic clocks count the beats of caesium atoms.",
-   "art": "A tiny glass tube with a pale metal drop and a beam of light."
+   "art": "A tiny glass tube holding a small pale metal drop, with a beam of light crossing the tube. Little ticking marks beside the beam. Label: caesium."
   },
   {
    "term": "Leap second",
@@ -822,7 +842,7 @@
    "term": "Body clock",
    "meaning": "A tiny clock inside a living being, made of genes switching each other on and off about once a day.",
    "example": "A touch-me-not plant opens their leaves each morning, even in a dark cupboard.",
-   "art": "A plant with open leaves in a dark cupboard and a small clock inside them."
+   "art": "A touch-me-not plant with open leaves inside a dark cupboard, with a small round clock drawn on the inner wall showing the morning hour. Label: body clock."
   },
   {
    "term": "Time zone",
@@ -846,79 +866,79 @@
    "term": "Speed of light",
    "meaning": "How fast light travels in empty space: 299,792 kilometres each second, which is close to 3 lakh kilometres. It is the same for everyone who measures it.",
    "example": "Light could go round the Earth about seven and a half times in one second.",
-   "art": "A beam of light circling a small Earth."
+   "art": "A small Earth in blue with a beam of light drawn circling round it seven and a half times, each loop a thin ring. Label: light speed, seven and a half laps in a second."
   },
   {
    "term": "Light clock",
    "meaning": "A clock imagined from two mirrors with a flash of light bouncing between them. Each crossing is one tick.",
    "example": "A flash bounces between two mirrors 4 squares apart on squared paper.",
-   "art": "Two horizontal mirrors with a flash bouncing between them."
+   "art": "Two horizontal mirrors, one above the other, with a bright flash path zigzagging between them. Small tick marks count each crossing. Labels: mirror, mirror, one tick."
   },
   {
    "term": "Time dilation",
    "meaning": "The slowing of a clock because it moves fast or sits near a big mass.",
    "example": "A clock on a fast spaceship ticks more slowly than a clock on the ground.",
-   "art": "Two clocks, a slow one in a rocket and a normal one on a table."
+   "art": "Two clocks side by side. On the left, a clock in a rocket with speed lines, its hand turned a little behind. On the right, a clock on a table, its hand further ahead. Labels: in the rocket, on the table."
   },
   {
    "term": "Cosmic ray",
    "meaning": "A fast particle from far beyond the Earth that strikes the air high up.",
    "example": "Cosmic rays make showers of tiny particles in the sky above you all the time.",
-   "art": "Streaks of light from the sky striking the air above a mountain."
+   "art": "Streaks of light from far in the sky striking the air above a mountain peak, each one breaking into a small spray of tiny dots. Label: cosmic rays."
   },
   {
    "term": "Muon",
    "meaning": "A tiny particle made when cosmic rays hit the air. A muon breaks up in a very short time.",
    "example": "Muons from the sky pass through your body all day.",
-   "art": "A dot with a streak flying down from a cloud."
+   "art": "A small dot with a bright streak racing down from a dark cloud above towards a mountain below, leaving a straight trail. Label: muon. Small cloud puffs and a faint mountain peak below. Tiny arrows show the direction of travel."
   },
   {
    "term": "Optical clock",
    "meaning": "A very exact clock that counts the beats of visible light from a single atom.",
    "example": "Two optical clocks in a laboratory disagreed when one was raised by about the length of a ruler.",
-   "art": "A glowing single atom held in a small trap, with a beam of light."
+   "art": "A single glowing atom held inside a small trap shown as a pair of tiny plates, with a thin light beam crossing it. Label: optical clock."
   },
   {
    "term": "Gamma rays",
    "meaning": "The most energetic kind of light. Our eyes cannot see it.",
    "example": "Gamma rays were sent up a tower at Harvard University to compare their beat at the top and at the bottom.",
-   "art": "A simple drawing of: Gamma rays were sent up a tower at Harvard University to compare their beat at the top and at the bottom."
+   "art": "A tall brick tower at a university campus with a small gamma-ray source at the bottom sending a thin beam up to a detector at the top. Labels: top, bottom."
   },
   {
    "term": "Simultaneous",
    "meaning": "Happening at the same moment.",
    "example": "Two lamps that switch on at the very same moment are simultaneous.",
-   "art": "Two lamps lighting together with a clock between them."
+   "art": "Two lamps lit at the same moment, shown with bright rays, and a clock between them reading the same time for both. Label: simultaneous. The lamps are on two matching stands, each casting a bright pool of light on the floor."
   },
   {
    "term": "Mass",
    "meaning": "How much matter a thing has. A bigger mass pulls on other things more strongly.",
    "example": "The Earth has far more mass than a stone.",
-   "art": "A stone and a very large Earth on a pair of scales."
+   "art": "A balance scale with a small stone on one pan and a huge Earth on the other, which sinks far lower. Label: more mass. The pans hang from a bar on a central stand, with a dotted level line."
   },
   {
    "term": "Matter",
    "meaning": "The word science uses for what things are made of. Science has no final definition of matter.",
    "example": "Water, stone, air and your own body are made of matter.",
-   "art": "A glass of water with tiny dots drawn inside and a question mark beside it."
+   "art": "A glass of water, with a circle zooming into the water to show a crowd of tiny dots. A question mark beside the glass. Label: matter."
   },
   {
    "term": "Gravity",
    "meaning": "The pull that things with mass have on each other. Science can say how it behaves and has no final account of what it is.",
    "example": "A dropped ball falls to the ground because of gravity.",
-   "art": "A ball falling towards the Earth with arrows."
+   "art": "A ball falling from a hand towards the Earth drawn as a large blue ball, with a bold downward arrow. Label: gravity. A faint curved ground line shows the Earth's surface, with a small arrow showing the speed building."
   },
   {
    "term": "Gravitational time dilation",
    "meaning": "The slowing of a clock that is closer to a big mass.",
    "example": "A clock on the floor ticks a tiny bit more slowly than a clock on the roof.",
-   "art": "Two clocks, one near the ground and one on a roof, with a small Earth below."
+   "art": "Two clocks, one on the floor and one on a roof above it, with the small Earth below. The floor clock's hand is slightly behind. Labels: slower, faster."
   },
   {
    "term": "Satellite",
    "meaning": "A thing that goes round a planet. Some satellites are natural, such as the Moon, and some are built, such as GPS satellites.",
    "example": "A satellite carries an atomic clock and sends out the time.",
-   "art": "A small satellite above a blue Earth with signal lines down to phones."
+   "art": "A small satellite above a blue Earth with a thin signal line running down to a phone and to a ship. A tiny clock on the satellite. Label: GPS satellite."
   },
   {
    "term": "NavIC",
@@ -930,19 +950,19 @@
    "term": "Black hole",
    "meaning": "A place where so much mass is packed together that not even light can leave from inside its edge.",
    "example": "A black hole sits at the centre of our galaxy.",
-   "art": "A dark disc with a bright ring around it in a field of stars."
+   "art": "A dark disc with a bright ring of light around it in a field of stars. Label: black hole. The ring is bright orange and thin, and the middle disc is black. A few bright stars scatter round the edges."
   },
   {
    "term": "Event horizon",
    "meaning": "The edge of a black hole, from inside which nothing can come out.",
    "example": "A clock hovering just outside the event horizon ticks very slowly for a far-away watcher.",
-   "art": "A dark sphere with a thin ring marked as the edge."
+   "art": "A dark sphere with a thin bright ring marked as its edge, and an arrow pointing to the ring. A tiny clock hovering just outside. Label: event horizon."
   },
   {
    "term": "Spacetime",
    "meaning": "The way science joins the three directions of space and time as one four-part stage. Mass bends spacetime.",
    "example": "A heavy ball on a stretched sheet shows how mass bends spacetime.",
-   "art": "A stretched sheet with a heavy ball sinking into it."
+   "art": "A stretched rubber sheet with a heavy ball sinking into it, making a deep dip, with a small marble rolling round it. Label: mass bends spacetime."
   },
   {
    "term": "Space",
@@ -954,55 +974,55 @@
    "term": "Arrow of time",
    "meaning": "The fact that time seems to run one way, from past to future.",
    "example": "A cup of hot rasam cools, and does not heat up again by itself.",
-   "art": "An arrow pointing right with a broken egg after a whole egg."
+   "art": "An arrow pointing to the right. On the left a whole egg; on the right a broken egg with yolk spilled. Label: time runs one way."
   },
   {
    "term": "Entropy",
    "meaning": "A measure of how mixed up or spread out things are. Things tend to go from tidy to mixed.",
    "example": "A drop of ink spreads in water and does not gather back.",
-   "art": "A drop of ink spreading out in a glass of water."
+   "art": "A glass of clear water. A single drop of ink in the first, then spreading thin tendrils in the second, then evenly coloured in the third. Three views in a row with an arrow."
   },
   {
    "term": "Heat",
    "meaning": "The energy that moves from something hotter to something cooler.",
    "example": "Heat moves from a hot cup of rasam into the cooler air.",
-   "art": "A cup of rasam with wavy arrows going out into the air."
+   "art": "A steaming cup of rasam with wavy arrows rising from it and spreading into the cooler air around. Label: heat moves to the cooler air."
   },
   {
    "term": "Energy",
    "meaning": "A word that science uses for what makes things move, glow and change. Science has no final definition of energy.",
    "example": "A battery gives a clock the energy to keep ticking.",
-   "art": "A battery beside a clock, with an arrow between them."
+   "art": "A battery drawn on the left, an arrow in the middle, and a small clock on the right whose hands are ticking. Label: energy keeps it going."
   },
   {
    "term": "Big Bang",
    "meaning": "The name for the hot, dense start of the universe about 13.8 billion years ago, from which it has been expanding and cooling.",
    "example": "Light from the early universe can still be detected today.",
-   "art": "A tiny bright point at the left and a growing cone of space to the right."
+   "art": "A tiny bright point at the left, with a growing cone of space spreading to the right, getting wider with a faint grid inside it. Label: Big Bang, then growing."
   },
   {
    "term": "Block universe",
    "meaning": "The idea that past, present and future all exist together, like all the pages of a book.",
    "example": "A book already holds its last page while you read the first.",
-   "art": "A thick book with pages open to different moments."
+   "art": "A thick book lying open at one page, with several other pages fanned out above and below it, each page showing a different moment. Label: block universe."
   },
   {
    "term": "Wormhole",
    "meaning": "A possible tunnel through spacetime. Nobody has found one.",
    "example": "A tunnel through an apple joining its two sides is a picture of a wormhole.",
-   "art": "An apple with a thin tunnel drawn through it."
+   "art": "An apple with a thin tunnel drawn through it, joining a point on one side to a point on the other. Dots at both ends. Label: wormhole picture."
   },
   {
    "term": "Pulsar",
    "meaning": "A spinning dead star that sends out a regular pulse, like a lighthouse.",
    "example": "A pulsar can turn hundreds of times in one second and keep very steady time.",
-   "art": "A small star with two beams of light sweeping round."
+   "art": "A small star at the centre with two bright beams of light sweeping round like a lighthouse. A dotted circle shows the beams' path. Label: pulsar."
   },
   {
    "term": "Gene",
    "meaning": "A tiny part of a living being's cells that carries a set of instructions.",
    "example": "A set of genes switches on and off about once a day and keeps a body clock.",
-   "art": "A small string of dots inside a cell, with a switch."
+   "art": "A small string of dots inside a round cell, with a switch drawn beside it set to on. A sun and moon icon on either side. Label: gene switch."
   },
   {
    "term": "Galaxy",
@@ -1014,37 +1034,37 @@
    "term": "Particle",
    "meaning": "A very tiny piece of something, such as a muon or a particle of light.",
    "example": "A muon is a particle made high in the sky.",
-   "art": "A dot with a streak of light behind it."
+   "art": "A tiny dot with a long streak of light behind it, moving to the right across a dark background. Label: particle. The streak fades into a faint tail. A thin dashed line marks the path ahead of it."
   },
   {
    "term": "Quantum physics",
    "meaning": "The physics of the very small, such as atoms and particles of light.",
    "example": "Quantum physics explains how a laser or a computer chip works.",
-   "art": "A simple drawing of: Quantum physics explains how a laser or a computer chip works."
+   "art": "A laser pointer with a thin beam on the left and a computer chip on the right, joined by an arrow. A small atom drawn at the centre. Label: quantum physics."
   },
   {
    "term": "Orbit",
    "meaning": "The path of one thing that goes round another, such as a satellite round the Earth.",
    "example": "A satellite in orbit goes round the Earth again and again.",
-   "art": "A small satellite on a ring around a blue Earth."
+   "art": "A small satellite sitting on a thin ring around a blue Earth, with an arrow showing its direction. A second smaller arrow shows it coming round again. Label: orbit."
   },
   {
    "term": "Reflection",
    "meaning": "Light bouncing back off a surface, such as a mirror.",
    "example": "You see your face in a mirror because of reflection.",
-   "art": "A ray of light bouncing off a mirror."
+   "art": "A ray of light coming in from the left, bouncing off a flat mirror and going out to the right at the same angle. Dotted line standing up from the mirror. Label: reflection."
   },
   {
    "term": "Electron",
    "meaning": "A very tiny particle with an electric charge, found in every atom.",
    "example": "Electrons in a wire carry the current that lights a bulb.",
-   "art": "A tiny dot circling the centre of an atom."
+   "art": "A tiny dot circling the centre of an atom, drawn with a faint ring for its path. Beside it, a wire with small dots moving along it to a bulb. Label: electron."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on a surface or on what is next to it.",
    "example": "Water at the bottom of a deep tank pushes harder than water near the top.",
-   "art": "A tank of water with long arrows at the bottom and short arrows at the top."
+   "art": "A tall tank of water. Long arrows pushing sideways at the bottom, short arrows at the top. Label: deeper, stronger push. The tank is clear with a flat water surface, and a small stone sits at the bottom."
   }
  ],
  "experiments": [
@@ -1175,7 +1195,8 @@
      "parent": "This drawing is a thought experiment and shows only the idea. It cannot tell us how fast an everyday clock slows, because it uses slides that are a large part of light's speed. Real tests are given in the lesson cards.",
      "think": "Why does a longer path for light mean a slower clock, and not a faster one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Light Clock on Squared Paper: does sliding sideways change the tick?\": squared paper, ruler, pencil, strip of paper about 15 centimetres long, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1309,7 +1330,8 @@
      "think": "If your minute and the clock's minute are different, which one would you trust to catch a train?"
     }
    ],
-   "safety": "Do not eat the dal, and keep it away from very small children, who may put it in their mouths or noses."
+   "safety": "Do not eat the dal, and keep it away from very small children, who may put it in their mouths or noses.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Guess a minute: does a busy minute feel shorter than an idle one?\": phone with a stopwatch, 2 tablespoons of mixed dal, two small empty bowls, blank wall or a closed door, partner, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1411,7 +1433,8 @@
      "adult": false,
      "think": "Would you rather have a clock that follows your own Sun or a clock you share with everyone you meet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three towns, three clocks: why a country shares one time\": paper and a pencil, ruler, copy of the table of three towns. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1515,7 +1538,8 @@
      "adult": false,
      "think": "If the slide is almost as big as the light's path, how long is the path for the tick? What would the clock do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"More slides on squared paper: 5 across and 12 up\": squared paper, ruler, paper strip about 20 centimetres long, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1610,7 +1634,8 @@
      "adult": false,
      "think": "How could you find out which of the clocks is the most steady?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clock hunt: what is each clock in your home counting?\": paper and a pencil, partner who can help. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1759,7 +1784,8 @@
      "parent": "Drift = (last difference − first difference) ÷ number of days. For example, a clock that moves from −1 to −4 over 5 days drifts by 3 seconds in 5 days. That is 0.6 seconds each day. The phone itself is set from a network of atomic clocks, so it is a good standard. This test cannot say which clock is 'right', only how they differ.",
      "think": "If your clock drifts 0.6 seconds a day, how long before it is a whole minute out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Do two clocks stay together? A six-day log\": phone showing the time with seconds, clock with a second hand, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1878,7 +1904,8 @@
     "Float a small cork in the upper cup and use it as a gauge, so that the level is read at one place.",
     "Make the lower cup narrower at the top than at the bottom. Put the time marks where the level really reaches after each half minute."
    ],
-   "your_turn": "Build a water clock of your own. How steady can you make it? Do you think any clock is ever perfectly steady?"
+   "your_turn": "Build a water clock of your own. How steady can you make it? Do you think any clock is ever perfectly steady?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A water clock that keeps steadier time\": two clear plastic cups or two cut plastic bottles with straight sides, needle, ruler with millimetres, phone with a stopwatch, tray or a sink, waterproof marker or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

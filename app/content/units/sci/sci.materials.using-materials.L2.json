@@ -83,7 +83,8 @@
     "A tray mat must stop tumblers sliding, so rubber is a good choice."
    ],
    "perspectives": [],
-   "art": "A steel tumbler with two labels: 'holds water, does not break' in green, and 'shiny' crossed out in grey."
+   "art": "A steel tumbler with two labels: 'holds water, does not break' in green, and 'shiny' crossed out in grey.",
+   "tier": "req"
   },
   {
    "concept": "Friction: why rubber grips and plastic slips",
@@ -97,7 +98,8 @@
     "Wet tiles are slippery, because a thin layer of water keeps your feet from touching the tiles."
    ],
    "perspectives": [],
-   "art": "A zoom-in picture: soft rubber squashing into the tiny bumps under a steel katori, and beside it a hard plastic sheet touching the katori only at a few bump tops."
+   "art": "A zoom-in picture: soft rubber squashing into the tiny bumps under a steel katori, and beside it a hard plastic sheet touching the katori only at a few bump tops.",
+   "tier": "req"
   },
   {
    "concept": "Cloth bag or plastic bag: more than one thing to think about",
@@ -123,7 +125,8 @@
      "explanation": "A cloth bag must be used many times before it does less harm than a plastic bag. The best bag is the one you already have, used for as long as it lasts."
     }
    ],
-   "art": "A girl at a vegetable stall holding a cloth bag in one hand and a plastic bag in the other, with a thinking bubble above her."
+   "art": "A girl at a vegetable stall holding a cloth bag in one hand and a plastic bag in the other, with a thinking bubble above her.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -465,7 +468,8 @@
      ],
      "parent": "This is the main idea of the unit. The same result, rubber gripping, makes rubber the best for one job and the worst for the other. Let your child say it in their own words before you add anything."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tilt Test: which material makes the best tray mat?\": flat wooden or plastic chopping board, small steel katori, 10 coins, 6 ordinary rubber bands, cotton hanky or a piece of old cotton cloth, sheet of newspaper, plastic sheet: a clear book cover. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -556,7 +560,8 @@
       "why": "A towel's job is to dry you, so it must soak up water. A waterproof towel would leave you wet."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does the Job Need It? Cross out what doesn't matter\": steel tumbler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -623,7 +628,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Grip and Slip Hunt\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -709,7 +715,8 @@
      ],
      "parent": "The heavier katori presses down harder and grips more. But it is also pulled down the slope more. The two balance out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Heavy or Light: does a heavier katori grip better?\": board from the tilt test, steel katori, 20 coins, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -767,7 +774,8 @@
      "kid": "Put a material beside each part. Say what job it does.",
      "parent": "Strong answers include rubber boots and gloves for grip, a cape of plastic or umbrella cloth to keep water out, and a bright colour so that people can see her. Ask: 'Would a slippery material be good anywhere on her suit?' If your child likes, they can also draw the suit."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Suit for a Superhero\": small pieces of different materials from home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -784,27 +792,51 @@
      "items": [
       {
        "f": "A chappal sole",
-       "b": "Grip. Rubber stops you slipping on the road."
+       "b": "Grip. Rubber stops you slipping on the road.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A slide in the park",
-       "b": "Slip. Smooth steel or plastic lets you slide down."
+       "b": "Slip. Smooth steel or plastic lets you slide down.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mat for a tray of tumblers",
-       "b": "Grip. Rubber stops the tumblers sliding."
+       "b": "Grip. Rubber stops the tumblers sliding.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bathroom mat",
-       "b": "Grip. It stops wet feet slipping on the tiles."
+       "b": "Grip. It stops wet feet slipping on the tiles.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kitchen drawer",
-       "b": "Slip. It must slide open easily."
+       "b": "Slip. It must slide open easily.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bicycle handle",
-       "b": "Grip. Rubber or foam stops your hands sliding."
+       "b": "Grip. Rubber or foam stops your hands sliding.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bottom of a sledge on snow in Kashmir",
@@ -812,23 +844,43 @@
       },
       {
        "f": "The feet of a mixie",
-       "b": "Grip. Rubber feet stop the mixie moving."
+       "b": "Grip. Rubber feet stop the mixie moving.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tug-of-war rope",
-       "b": "Grip. A rough rope is easier to hold."
+       "b": "Grip. A rough rope is easier to hold.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A carrom board",
-       "b": "Slip. Smooth wood and powder let the coins glide."
+       "b": "Slip. Smooth wood and powder let the coins glide.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bottom of an iron box",
-       "b": "Slip. Smooth metal glides over the clothes."
+       "b": "Slip. Smooth metal glides over the clothes.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket shoe",
-       "b": "Grip. Its sole stops the player slipping."
+       "b": "Grip. Its sole stops the player slipping.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -905,43 +957,83 @@
      "items": [
       {
        "f": "A window",
-       "b": "Needs: see-through, rigid, waterproof. Good material: glass."
+       "b": "Needs: see-through, rigid, waterproof. Good material: glass.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A towel",
-       "b": "Needs: soaks up water, flexible. Good material: cotton."
+       "b": "Needs: soaks up water, flexible. Good material: cotton.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A raincoat",
-       "b": "Needs: waterproof, flexible. Good material: plastic."
+       "b": "Needs: waterproof, flexible. Good material: plastic.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tray mat",
-       "b": "Needs: grip. Good material: rubber."
+       "b": "Needs: grip. Good material: rubber.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A slide in the park",
-       "b": "Needs: slippery, strong, rigid. Good material: steel or plastic."
+       "b": "Needs: slippery, strong, rigid. Good material: steel or plastic.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water bucket",
-       "b": "Needs: waterproof, strong. Good material: plastic or steel."
+       "b": "Needs: waterproof, strong. Good material: plastic or steel.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An umbrella cover",
-       "b": "Needs: waterproof, flexible, strong. Good material: nylon or polyester umbrella cloth."
+       "b": "Needs: waterproof, flexible, strong. Good material: nylon or polyester umbrella cloth.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bathroom mat",
-       "b": "Needs: grip, waterproof. Good material: rubber or rough plastic."
+       "b": "Needs: grip, waterproof. Good material: rubber or rough plastic.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school bag",
-       "b": "Needs: strong, flexible. Good material: canvas or nylon cloth."
+       "b": "Needs: strong, flexible. Good material: canvas or nylon cloth.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rope to dry clothes",
-       "b": "Needs: strong, flexible. Good material: nylon or coir rope."
+       "b": "Needs: strong, flexible. Good material: nylon or coir rope.",
+       "img": {
+        "src": "media/cards/using-materials-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1092,7 +1184,8 @@
      "wait": "Do this on the third day.",
      "parent": "The wet bathroom floor is the usual answer. A rubber or rough mat, or rough tiles, are good fixes. Look and talk about it. Do not test it by slipping."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Grip Map of Our Home\": big sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1178,7 +1271,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A stiff card slide propped up with a few books, with an empty matchbox holding two coins sitting at the top, a plastic sheet, foil, newspaper, butter paper and an unlit candle laid beside it, with sticky tape and a ruler."
   }
  ],
  "worksheets": [

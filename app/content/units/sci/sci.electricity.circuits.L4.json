@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "What a circuit and a component are is a matter of agreed definition. Why a loop must be complete is in the lesson on simple circuits.",
    "art": "A simple loop with one cell, two wires and one glowing bulb, each part labelled, and the same loop drawn again in circuit signs.",
-   "context": "This card gives the words circuit and component, and states what the lesson will investigate."
+   "context": "This card gives the words circuit and component, and states what the lesson will investigate.",
+   "tier": "req"
   },
   {
    "concept": "A cell pushes charge round the loop, and the strength of the push is measured in volts",
@@ -61,7 +62,8 @@
     }
    ],
    "art": "An AA cell with its plus and minus ends marked and the label '1.5 V', with small arrows showing a push round a loop from one end to the other.",
-   "context": "This card says what a cell does in a circuit, and gives the word voltage and the unit volt."
+   "context": "This card says what a cell does in a circuit, and gives the word voltage and the unit volt.",
+   "tier": "req"
   },
   {
    "concept": "Cells in a row, all facing the same way, add their pushes together",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "The adding of voltages in a row is measured with a meter every day and is agreed.",
    "art": "One, two and three cells laid end to end in the same direction, with '1.5 V', '3 V' and '4.5 V' written above, and a bulb beside each that is brighter each time.",
-   "context": "This card gives the first rule of the lesson: cells facing the same way add their pushes."
+   "context": "This card gives the first rule of the lesson: cells facing the same way add their pushes.",
+   "tier": "req"
   },
   {
    "concept": "A cell turned the other way pushes against the rest and cancels one of them",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "The cancelling of opposed voltages is measured and agreed. It is the same arithmetic as adding, with direction counted.",
    "art": "Two cells nose to nose with opposing arrows and a dark bulb, and beneath them three cells, one reversed, with two arrows one way and one the other and a dimly glowing bulb.",
-   "context": "This card shows that a cell's push has a direction, which explains why a backwards cell makes a torch go dark."
+   "context": "This card shows that a cell's push has a direction, which explains why a backwards cell makes a torch go dark.",
+   "tier": "rec"
   },
   {
    "concept": "Current is how much charge passes a point each second, and it is measured in amperes",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "Current is defined by agreement and measured with meters. That charge goes round and is not used up is in the lesson on simple circuits.",
    "art": "A wire cut open to show it packed with small dots, all nudged one step along by an arrow from a cell, with a marker at one point counting the dots that pass.",
-   "context": "This card gives the word current and the unit ampere, and explains how a bulb lights at once though electrons move slowly."
+   "context": "This card gives the word current and the unit ampere, and explains how a bulb lights at once though electrons move slowly.",
+   "tier": "req"
   },
   {
    "concept": "More push through the same bulb means more current, so more light, up to the bulb's limit",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "The heating of a filament by current and the melting point of tungsten are measured, and there is one agreed account.",
    "art": "The same bulb drawn three times with a filament that is dull orange, then bright white, then broken with a small puff, above one, two and three cells.",
-   "context": "This card joins voltage, current and brightness, and explains why too many cells burn out a bulb."
+   "context": "This card joins voltage, current and brightness, and explains why too many cells burn out a bulb.",
+   "tier": "req"
   },
   {
    "concept": "A loop with no bulb in it is a short circuit, and a fuse is a thin wire made to melt first",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "Short circuits and fuses are understood and measured, and electricians everywhere work by the same account.",
    "art": "A cell with a single bare wire joining its two ends and red heat lines round the wire, beside a second circuit with a small fuse that has melted and a safe, dark bulb.",
-   "context": "This card gives a safety rule for the lesson's tests and explains what a fuse is for."
+   "context": "This card gives a safety rule for the lesson's tests and explains what a fuse is for.",
+   "tier": "rec"
   },
   {
    "concept": "Resistance is how strongly a component holds the current back, and it is measured in ohms",
@@ -155,7 +162,8 @@
     }
    ],
    "art": "A thick straight copper wire with dots flowing easily beside a thin coiled filament with dots crowding and bumping, the filament glowing.",
-   "context": "This card gives the third measuring word, resistance, and explains why a filament gets hot when a wire does not."
+   "context": "This card gives the third measuring word, resistance, and explains why a filament gets hot when a wire does not.",
+   "tier": "rec"
   },
   {
    "concept": "Adding bulbs in a row adds resistance, so the current falls and every bulb is dimmer",
@@ -169,7 +177,8 @@
    "perspectives": [],
    "one_view": "This follows from measured rules that all scientists accept. Bulbs side by side, each on a separate path, are compared in the lesson on bulbs in a row and bulbs side by side.",
    "art": "Three loops with the same two cells: one bulb shining brightly, two bulbs in a row glowing dimly, and three bulbs in a row showing no glow.",
-   "context": "This card gives the second rule of the lesson: each extra bulb in the row makes every bulb dimmer."
+   "context": "This card gives the second rule of the lesson: each extra bulb in the row makes every bulb dimmer.",
+   "tier": "req"
   },
   {
    "concept": "In a single loop every bulb carries the same current, so the first bulb does not use it up",
@@ -191,7 +200,8 @@
     }
    ],
    "art": "A loop with two equally bright bulbs and three small meters reading the same number, beside a bicycle chain passing over two wheels.",
-   "context": "This card tests a common belief, that the first bulb takes most of the current, and replaces it with what measurements show."
+   "context": "This card tests a common belief, that the first bulb takes most of the current, and replaces it with what measurements show.",
+   "tier": "rec"
   },
   {
    "concept": "The cells' total push is shared among the bulbs in the row, so brightness follows cells per bulb",
@@ -205,7 +215,8 @@
    "perspectives": [],
    "one_view": "The sharing of voltage round a loop is the second rule Gustav Kirchhoff wrote down in 1845, and it is measured and agreed.",
    "art": "A small table of circuits with cells along one side and bulbs along the top, each square showing bulbs drawn bright, dull or dark, with the squares on the diagonal all the same.",
-   "context": "This card combines the cell rule and the bulb rule into one rule that predicts brightness."
+   "context": "This card combines the cell rule and the bulb rule into one rule that predicts brightness.",
+   "tier": "req"
   },
   {
    "concept": "A dark bulb is not proof of no current",
@@ -219,7 +230,8 @@
    "perspectives": [],
    "one_view": "Currents too small to light a bulb are measured with meters, and there is one agreed account.",
    "art": "Three dark bulbs in a row on one cell with a meter in the loop showing a small reading, and the same loop below with three cells and all three bulbs glowing.",
-   "context": "This card warns against a wrong conclusion, that a dark bulb means a dead circuit, and shows how to check."
+   "context": "This card warns against a wrong conclusion, that a dark bulb means a dead circuit, and shows how to check.",
+   "tier": "opt"
   },
   {
    "concept": "A longer or thinner path holds the current back more, and that is how a dimmer works",
@@ -233,7 +245,8 @@
    "perspectives": [],
    "one_view": "How resistance depends on length and thickness is measured for every wire that is sold, and there is one agreed account.",
    "art": "A pencil lead in a loop with two cells and a bulb, with one wire clip shown at three places along the lead and the bulb drawn brighter as the clip moves closer.",
-   "context": "This card shows a third way to change brightness, by changing the length of a poor conductor, and names where dimmers are used."
+   "context": "This card shows a third way to change brightness, by changing the length of a poor conductor, and names where dimmers are used.",
+   "tier": "opt"
   },
   {
    "concept": "Brightness depends on the energy a bulb gives out each second, measured in watts",
@@ -247,7 +260,8 @@
    "perspectives": [],
    "one_view": "Power in watts is defined by agreement and measured with meters. What energy finally is has no agreed answer, and that is an open question.",
    "art": "A 60 watt filament bulb and a 9 watt LED lamp giving equal light, each with a bar showing how much of its energy becomes light and how much becomes heat.",
-   "context": "This card says what brightness really measures, and why two lamps of very different watts can be equally bright."
+   "context": "This card says what brightness really measures, and why two lamps of very different watts can be equally bright.",
+   "tier": "opt"
   },
   {
    "concept": "A brighter circuit runs its cells down sooner",
@@ -261,7 +275,8 @@
    "perspectives": [],
    "one_view": "How long cells last at different currents is measured by every maker of cells, and there is one agreed account.",
    "art": "Two see-through cells with a level of 'pushing chemicals' inside: one joined to a bright bulb with the level dropping fast, one joined to a clock with the level hardly moving.",
-   "context": "This card shows the cost of brightness: more current means a shorter life for the cells."
+   "context": "This card shows the cost of brightness: more current means a shorter life for the cells.",
+   "tier": "rec"
   },
   {
    "concept": "A buzzer, a motor and an LED each answer extra cells in their own way",
@@ -275,7 +290,8 @@
    "perspectives": [],
    "one_view": "The behaviour of each of these components is measured and published by their makers, and there is one agreed account.",
    "art": "Three small loops with a buzzer, a motor and an LED, each shown with one cell and with two, and the LED dark on one cell and lit on two.",
-   "context": "This card applies the cell rule to components other than bulbs, and shows that an LED needs a minimum push."
+   "context": "This card applies the cell rule to components other than bulbs, and shows that an LED needs a minimum push.",
+   "tier": "opt"
   },
   {
    "concept": "A battery is several cells joined together, from a 9 volt block to a solar panel",
@@ -289,7 +305,8 @@
    "perspectives": [],
    "one_view": "How batteries are built from cells is a matter of engineering practice that can be checked by opening one, and there is one agreed account.",
    "art": "A 9 volt battery cut open to show six small cells in a row, beside a solar panel with its grid of cells joined by thin lines and a car battery with six chambers.",
-   "context": "This card shows the cell rule at work in the batteries and solar panels of everyday life."
+   "context": "This card shows the cell rule at work in the batteries and solar panels of everyday life.",
+   "tier": "rec"
   },
   {
    "concept": "Some fish stack thousands of living cells in a row to make hundreds of volts",
@@ -311,7 +328,8 @@
     }
    ],
    "art": "An electric eel with a cut-away showing rows of thin coin-like cells stacked along the body, with a zoom-in on four cells each marked with a small plus and minus.",
-   "context": "This card shows that living beings used cells in a row long before people did, and that Volta took the idea from a fish."
+   "context": "This card shows that living beings used cells in a row long before people did, and that Volta took the idea from a fish.",
+   "tier": "opt"
   },
   {
    "concept": "Your eyes are not a fair meter of brightness",
@@ -333,7 +351,8 @@
     }
    ],
    "art": "The same glowing bulb drawn in a dark room, where it dazzles, and in a sunny window, where it looks faint, with a stack of paper sheets and a phone light meter between them.",
-   "context": "This card questions the lesson's own measuring tool, the eye, and offers two fairer ways to compare brightness."
+   "context": "This card questions the lesson's own measuring tool, the eye, and offers two fairer ways to compare brightness.",
+   "tier": "opt"
   },
   {
    "concept": "Water in pipes, a loop of rope, and fields in space: each picture of a circuit helps and each one fails somewhere",
@@ -359,7 +378,8 @@
     }
    ],
    "art": "Three panels showing the same circuit as a pump with pipes, as a loop of rope passing through three pairs of hands, and as a cell and bulb with faint arrows of energy in the space around the wires.",
-   "context": "This card compares three pictures of what happens in a circuit, and says where each one stops working."
+   "context": "This card compares three pictures of what happens in a circuit, and says where each one stops working.",
+   "tier": "opt"
   },
   {
    "concept": "What is electric charge? Science can say what it does, and cannot say what it is",
@@ -381,7 +401,8 @@
     }
    ],
    "art": "A single small dot labelled 'electron' with a minus sign and a large question mark inside it, and around it the things charge does: two dots pushing apart, two pulling together, a glowing bulb.",
-   "context": "This card says where the science of circuits runs out: at the question of what electric charge is."
+   "context": "This card says where the science of circuits runs out: at the question of what electric charge is.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -921,13 +942,13 @@
    "term": "Contact",
    "meaning": "The place where two parts touch, so that charge can pass.",
    "example": "A dirty cell end can make a poor contact, and the torch flickers.",
-   "art": "A cell end touching a bulb tip with a small spark of light."
+   "art": "A cell end touching a bulb tip, with a small spark of light at the point where they meet. Both parts drawn large and clear, the cell silver and the bulb glowing. Label: CONTACT."
   },
   {
    "term": "Net push",
    "meaning": "The push that is left over after pushes that point opposite ways have cancelled.",
    "example": "Three cells with one turned round have a net push of one cell.",
-   "art": "Arrows of three cells with one pointing the other way and one arrow left over."
+   "art": "Three arrows, one for each cell, placed in a row: two pointing right and one pointing left. The left-pointing arrow cancels one of the right ones, leaving one arrow drawn bold and left over. Label: NET PUSH."
   },
   {
    "term": "Mass",
@@ -1132,7 +1153,8 @@
     "Sheets, build 3",
     "Net cells for each bulb"
    ],
-   "safety": "Use cells only and never a wall socket. Never let a foil strip touch both ends of one cell, because it gets hot. Never put three cells on one bulb. Keep each loop joined for 30 seconds or less. Keep button cells away from children under 5."
+   "safety": "Use cells only and never a wall socket. Never let a foil strip touch both ends of one cell, because it gets hot. Never put three cells on one bulb. Keep each loop joined for 30 seconds or less. Keep button cells away from children under 5.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cell Stack Test: what decides how bright a bulb is?\": fresh AA cells, torch bulbs marked 2.5 V, kitchen foil, tape, sheets of thin white paper, dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1271,7 +1293,8 @@
     "Sheets for bulb B",
     "What I noticed"
    ],
-   "safety": "Work with cells only. Keep the loop joined for only a short time, and open it when you are not testing."
+   "safety": "Work with cells only. Keep the loop joined for only a short time, and open it when you are not testing.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Does the first bulb use up the current, and is a dark bulb a dead loop?\": fresh AA cells, torch bulbs marked 2.5 V, kitchen foil strips, tape, sheets of thin white paper, dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1371,7 +1394,8 @@
     }
    ],
    "record": "Keep your drawing of the circuit with the names of the components.",
-   "safety": "Use cells only. Keep the loop joined for only a short time, and take a strip off the cell when you are not testing."
+   "safety": "Use cells only. Keep the loop joined for only a short time, and take a strip off the cell when you are not testing.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build it, name it, draw it: a one-cell circuit with a switch\": fresh AA cell, torch bulb marked 2.5 V, kitchen foil strips, tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1493,7 +1517,8 @@
     }
    ],
    "record": "Write the lap times for each of the four tries. Write which way gave the fastest lap, and what happened with equal pulls.",
-   "safety": "A rope can burn the palms if it slides fast. Use a soft rope, pull steadily and do not jerk."
+   "safety": "A rope can burn the palms if it slides fast. Use a soft rope, pull steadily and do not jerk.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The rope loop: people as cells, and a grip as a bulb\": soft rope or a cloth strip of about 3 metres, bright cloth or ribbon, clock with a second hand or a phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1585,7 +1610,8 @@
     }
    ],
    "record": "Make a table of the machine, the number of cells, the push in volts and how often it gets new cells.",
-   "safety": "Keep button cells away from children under 5, and never open anything that is plugged into a wall socket."
+   "safety": "Keep button cells away from children under 5, and never open anything that is plugged into a wall socket.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cells in a row at home: how many pushes does each machine use?\": 5 things at home that use cells, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1673,7 +1699,8 @@
      "what": "Count the sheets in a dim room and a bright room, and compare."
     }
    ],
-   "record": "Write the counts for both rooms. Write one sentence on how to compare brightness fairly."
+   "record": "Write the counts for both rooms. Write one sentence on how to compare brightness fairly.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Is your eye a fair meter of brightness?\": phone torch or a small torch, sheets of thin white paper, paper and a pencil, light meter app on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1762,7 +1789,8 @@
      "what": "Find the fault, mend it and write the checklist."
     }
    ],
-   "record": "Keep your checklist. Write which fault you tried first and what happened."
+   "record": "Keep your checklist. Write which fault you tried first and what happened.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The torch detective: why will it not light?\": torch that uses 2 cells and fresh cells, dry cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1893,7 +1921,8 @@
     }
    ],
    "record": "Keep your plan and your final drawing. Write the number of sheets for the lamp, and one thing that you changed.",
-   "safety": "Use cells only. Take the cells out of the lamp when it will not be used for a long time."
+   "safety": "Use cells only. Take the cells out of the lamp when it will not be used for a long time.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A cell lamp with a switch and a shade\": fresh AA cells, torch bulb marked 2.5 V, kitchen foil strips, tape, small cardboard box, thin card or paper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2010,7 +2039,8 @@
     "Put a short pencil lead into the loop and slide a foil clip along it. A short stretch of graphite gives a brighter light and a long stretch gives a dimmer one.",
     "Make a flap that can be pressed with a foot, so that a person with full hands can brighten the lamp."
    ],
-   "your_turn": "Design your own two-setting lamp for someone you know. Test it with the sheet count in a dim room. What did you change after your first try, and who would use it?"
+   "your_turn": "Design your own two-setting lamp for someone you know. Test it with the sheet count in a dim room. What did you change after your first try, and who would use it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A lamp with a bright setting and a dim night setting\": 2 fresh AA cells, 2 torch bulbs marked 2.5 V, kitchen foil strips and tape, about 15 sheets of thin white paper, dim room, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2041,7 +2071,11 @@
      "items": [
       {
        "f": "Loop card: 1 cell and 1 bulb.",
-       "b": "Dull. Net cells: 1. Bulbs: 1. One cell for each bulb."
+       "b": "Dull. Net cells: 1. Bulbs: 1. One cell for each bulb.",
+       "img": {
+        "src": "media/cards/circuits-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Loop card: 2 cells the same way and 1 bulb.",

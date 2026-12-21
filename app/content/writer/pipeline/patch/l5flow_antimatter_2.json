@@ -1,0 +1,17 @@
+{
+ "unit": "sci.the-very-small.antimatter.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "In 1905 Albert Einstein showed that mass is a very dense store of energy. The amount is the mass multiplied by the speed of light, and then by the speed of light again. Light travels at about 30 crore metres per second, so the answer is huge. Burning coal releases less than a billionth of the energy stored in its mass. Annihilation releases all of it. If 1 gram of antimatter met 1 gram of matter, a huge amount of energy would come out. It is about what 40,000 homes use in a year, if each used 100 units of electricity a month."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.one_view",
+   "value": "Light with enough energy makes a particle and its twin together. This is measured, and physicists agree. What a particle really is, is argued, as a later card shows."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

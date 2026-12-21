@@ -1,0 +1,187 @@
+{
+ "unit": "sci.motion.physics-of-sport.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The sum made two quiet assumptions, and neither is true for a person. First, it assumed the ball starts at ground level. A hand lets go about 2 metres up. The extra height gives extra time in the air, and a flatter throw uses that time better. For a throw at 12 metres per second from 2 metres up, the best angle is about 42 degrees. Second, the sum assumed the thrower throws equally hard at every angle. No body does. Legs, back and arm can drive much harder forward than steeply upward. So a lower throw leaves faster, and speed matters more than angle. Javelin throwers let go at roughly 30 to 36 degrees, and shot-putters at roughly 34 to 38. Each thrower has her own best angle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "After many overs, one side of the ball is rough and scuffed, and the bowlers keep the other side polished. Bowl this old ball very fast, and something odd happens. The ball swings the opposite way, towards the shiny side. This is called reverse swing. Researchers such as Rabindra Mehta explain it like this. At very high speed the air on the smooth, shiny side is stirred up as well, and it now clings longer there. Over the rough side, the thick stirred-up layer lets go early. So the air is thrown off towards the rough side, and the push on the ball changes sides. The exact details are still studied. The Pakistani bowler Sarfraz Nawaz is often named as an early user in the 1970s. Wasim Akram and Waqar Younis made it famous."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "A steady kite is not moving, so the forces on it must cancel. The wind lifts the kite up and also pushes the kite along. Suppose the lift is 2 newtons and the push along is 1.5 newtons. The kite weighs 0.5 newtons. Weight cancels part of the lift, and 1.5 newtons of upward force is left over. The string must cancel what is left. So the string pulls down with 1.5 newtons and pulls back with 1.5 newtons. Equal pulls down and back mean the string slants at 45 degrees. The pull in your fingers is about 2.1 newtons, the weight of two guavas. Use plain cotton thread only. Glass-coated or nylon manja cuts birds and people, and was banned in India by the National Green Tribunal in 2017 CE, yet still hurts people."
+  },
+  {
+   "op": "set",
+   "path": "terms.29.example",
+   "value": "The National Green Tribunal banned manja in India in 2017 CE, and plain cotton thread is the safe kind."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.why",
+   "value": "False. Manja cuts birds and people, and was banned in India by the National Green Tribunal in 2017 CE. Use plain cotton thread only."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "P. T. Usha of Payyoli in Kerala missed a medal in the 400 metres hurdles at the 1984 Olympic Games by one hundredth of a second. In a sprint, every small push from the ground counts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.3",
+   "value": "The oars of a snake boat in a Kerala vallam kali push against water, which gives far less grip than land. So many rowers pull together, in time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Until 1968 CE, high jumpers went over the bar face down or sideways. Then Dick Fosbury won the Olympic gold by going over backwards, head first, with his back arched. Many coaches doubted that it would work. The physics came later. With the body arched over the bar, the balance point can pass below the bar while every part of the body clears it. Much older knowledge was built in the same way. Teachers of kalaripayattu in Kerala, of silambam in Tamil Nadu and of wrestling in the akharas passed on tested ways of moving for many generations. Today the sums give something back. A coach with a camera and a calculation can suggest a change that a player would never have tried."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "The Olympic motto 'Faster, Higher, Stronger', proposed in 1894 CE, and many athletes who follow it"
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Kite flying at Uttarayan in Gujarat and on 15 August in Delhi should use plain cotton string, which is the safe kind. Look at a kite and find the forces on it: lift, wind push, weight and the string's pull."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A spin bowler makes the ball spin at roughly 20 to 30 turns each second. The spin does two things. In the air, the spinning surface drags the thin layer of air round with it. Air is thrown off to one side, and the ball is pushed to the other. Batters call this drift. Then the ball lands. Its spinning surface grips the pitch for an instant, and the pitch pushes it sideways. The ball leaves in a new direction. That is turn. A dry, rough pitch grips well and gives a lot of turn. A damp or very smooth pitch gives less. One ball is named after another game. The 'carrom ball' is flicked out between thumb and finger, as a carrom player flicks the striker."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Throw Test, a very high throw should hang in the air a long time but go little sideways. A very flat throw should go fast sideways but land soon. The longest throws are usually between the two. The best throw was a balance of two opposite things, and not the most of either."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'the best throw' as if more height or more speed were always better. The test can show that pushing one thing to its limit shortens the throw."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Usually the throws at the middle angle go farther than the throws at the highest angle. If your result differs, that is a result too, and the air and your arm are the likely reasons. In the sums, the 30 and 60 degree pair land in the same place, on either side of the best."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.5.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.6.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.0.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.3.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.5.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.3.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.2.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.materials.0.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.materials.1.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.0.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.4.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.4.buy",
+   "value": "at home"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Shuttlecock about 5 grams; table tennis ball under 3 grams (2.7 grams).",
+    "Deepika Kumari and the 70 metre target.",
+    "Dipa Karmakar (Tripura), Sakshi Malik 2016, Mirabai Chanu lifting about twice her body weight, Manika Batra, Bala Devi (Manipur).",
+    "Sheetal Devi: Paralympic medal in 2024, shoots with her feet.",
+    "Meenakshi Amma of Vadakara, kalaripayattu teacher.",
+    "Jhulan Goswami: 255 one-day wickets, most by a woman.",
+    "Wind-tunnel tests with damp air found no clear change; damp air is not heavier than dry air.",
+    "Amontons 1699.",
+    "Carrom ball flicked between thumb and finger.",
+    "World Athletics 40 millimetre limit dates from 2020.",
+    "Bob Beamon 1968: 8.90 metres, Mexico City at 2,240 metres.",
+    "Mallakhamb players use chalk powder on the hands.",
+    "Runner example: 400 newtons, grip 0.9 gives 360 newtons; half speed gives a bend four times as tight.",
+    "Reverse swing: the explanation follows Mehta (2005) in simple form; a swing specialist should read it.",
+    "Verses: Yoga Sutra 2.46 and Bhagavad Gita 6.16 to 6.17 (needs a reader of the text).",
+    "Typical release angles for javelin and shot put (about 30 to 36 and 34 to 38), spin rates of about 20 to 30 turns a second."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. The Throw Test is described on paper and has not been tried, so results are hedged. Throw only a soft paper ball, in one direction, with nobody in front of the thrower and nobody throwing at people or animals. No unsafe jumping is described or asked for. Kites use plain thread only, never manja, and are flown away from roads, power lines and roof edges. In an emergency call 112. Many names, records and dates are written from memory and are listed for checking. Fact check 11 Dec 2026: about 30 items checked; Satwik 565 km/h (2023) and the 2025 Kho Kho World Cup (both teams won) confirmed; 2017 NGT manja ban confirmed and added; kho-kho pole rule corrected (two poles at the ends of the lane); throw ranges recomputed by program with and without air (paper-ball claims hold); flour only in the grip test (no baby powder); Galileo ink detail and Dutee Chand record softened. Second fact check (11 Dec 2026): 12 confirmed (Neeraj over 89 m, Anju 6.70 m, Sreeshankar 8.08 m, Goswami 255 wickets, Chandrasekhar, Sarfraz, Mehta 2005, Hoogkamer 4 percent and 40 mm, ICC 15 degrees, women's kabaddi golds, Mary Kom, Jhajharia, Usha, Satwik 565 km/h, Kho Kho 2025, NGT 2017), 1 corrected (Asian Games were held in 2023, distance 62.92 m), 0 softened, 2 left. Fable rewrite of the deep parts (12 Dec 2026): the first card was split into the plain idea (two movements) and the worked numbers. The balance point is now explained, with the gilli, before the long jumper uses it. A new card explains friction, the newton and the grip number before the cards on starting and turning. Reverse swing and the weather debate are now two cards. Athletes' names moved out of the physics paragraphs into the examples, with more women and more sports (archery, gymnastics, wrestling, weightlifting, table tennis, football, mallakhamb, silambam, para archery). Review 12 Dec 2026: numbers recomputed by program (ranges at 20 m/s, best angles from 2 m, 3 m roof and 5 m balcony, 4.6 m and 1.15 m bends, kite pull 2.1 N, grip table for a 40 cm board, both connected maths sums) and all match. Corrected: reverse swing explanation (it contradicted the direction of swing), kite pull compared to a large mug, P. T. Usha example, manja ban wording. Softened: javelin angles, Fosbury coaches, Olympic motto date."
+  }
+ ]
+}

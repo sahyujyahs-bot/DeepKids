@@ -62,7 +62,7 @@
    "term": "Mixed waste",
    "meaning": "Wet, dry and dangerous waste thrown together in one bag or bin.",
    "example": "One plastic bag holding sambar, newspaper, a battery and a broken glass.",
-   "art": "A torn plastic bag with sambar leaking out over newspaper, a battery and broken glass."
+   "art": "A torn plastic bag lying on a floor, with sambar leaking out over newspaper, a battery and broken glass. All these mixed waste items are tangled together. Short label: MIXED WASTE."
   },
   {
    "term": "Recycle",
@@ -110,7 +110,7 @@
    "term": "Zero-waste village",
    "meaning": "A village where almost nothing goes to a dump, because everyone sorts, composts and reuses their waste together.",
    "example": "Silluk in Arunachal Pradesh has bamboo dustbins, compost pits and a cleaning morning every week.",
-   "art": "A tidy village lane with a bamboo dustbin and a compost pit."
+   "art": "A tidy village lane in Arunachal hills with a bamboo dustbin by a house and a compost pit beside it, with plants growing near. A broom leans on a wall. Short labels: BAMBOO BIN, COMPOST."
   }
  ],
  "explanations": [
@@ -125,7 +125,8 @@
     "Hazardous: an old battery, a broken tube light, a strip of expired tablets."
    ],
    "art": "Three containers in a row: a green bin with peels, a blue bin with paper and a milk packet, and a small box with a red cross holding a battery and a wrapped tube light.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why mixing spoils dry waste",
@@ -138,7 +139,8 @@
     "A milk packet smeared with curd can be rinsed and dried, and then it is dry waste again."
    ],
    "art": "A close-up drawing of paper fibres like a tangle of threads, with liquid seeping between them, next to a smooth plastic surface where the liquid sits on top.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Mixing is quick, unmixing is slow",
@@ -151,7 +153,8 @@
     "Waste pickers at dumping grounds spend their whole day pulling dry waste out of mixed heaps."
    ],
    "art": "A glass of water with a drop of ink spreading out in curls, and beside it a hand trying to pick tea leaves off a wet newspaper.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What happens to sorted waste and to mixed waste",
@@ -163,8 +166,9 @@
     "Clean newspapers from a sorted blue bin are sold by weight to the kabadiwala.",
     "A bag of mixed waste goes to the dumping ground, where it can rot, smell and burn."
    ],
-   "art": "Three paths from a home: a green bin to a compost pot with a plant growing, a blue bin to a kabadiwala's cart and a paper mill, and a mixed bag to a smoking garbage mountain.",
-   "perspectives": []
+   "art": "Three paths from a home. Top: a green bin leading to a compost pot with a plant growing. Middle: a blue bin leading to a kabadiwala's cart and a paper mill. Bottom: a mixed bag leading to a smoking garbage heap.",
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The best waste is the food we never throw",
@@ -178,7 +182,8 @@
     "Eating yesterday's dal with today's roti, and putting only the peels in the compost pot"
    ],
    "perspectives": [],
-   "art": "A child with a small helping of rice on a plate, a bowl of sabzi passing over a balcony wall to a neighbour, and a compost pot with peels."
+   "art": "A child with a small helping of rice on a plate, a bowl of sabzi passing over a balcony wall to a neighbour, and a compost pot with peels.",
+   "tier": "rec"
   },
   {
    "concept": "Dangerous waste needs its own box",
@@ -191,7 +196,8 @@
     "A box of expired tablets kept aside, not thrown in the bin."
    ],
    "art": "A child's hands wrapping a broken tumbler in thick newspaper, and a grown-up writing 'BROKEN GLASS' on it with a marker.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How waste makes a home or lane unsafe",
@@ -204,7 +210,8 @@
     "A drain blocked by plastic bags floods the road after a heavy shower."
    ],
    "art": "A lane after rain: an overflowing open bin with flies and a crow, a coconut shell full of water, and a drain choked with plastic bags. Beside it, a clean doorstep with a closed bin.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The people who handle our waste",
@@ -217,7 +224,8 @@
     "A thank-you and a sorted bag make a waste collector's day easier."
    ],
    "art": "A woman in a green uniform at a building gate, receiving a blue bag of dry waste from a child, with a cart of sorted sacks behind her.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A village that took charge: Silluk",
@@ -231,7 +239,8 @@
     "A weekly cleaning morning when the whole village comes out"
    ],
    "perspectives": [],
-   "art": "A hill village with clean lanes: bamboo dustbins by the doors, a compost pit, women with sacks of sorted waste, and cows grazing across a river."
+   "art": "A hill village with clean lanes: bamboo dustbins by the doors, a compost pit, women with sacks of sorted waste, and cows grazing across a river.",
+   "tier": "rec"
   },
   {
    "concept": "Whether every home should sort, or machines should do it",
@@ -256,7 +265,8 @@
     "Some cities run sorting plants that pull out metal with magnets.",
     "Even a sorting plant cannot take sambar back out of a newspaper."
    ],
-   "art": "Three speech bubbles over a city: a family sorting at home, an engineer at a sorting machine with a moving belt, and a waste picker with sacks."
+   "art": "Three speech bubbles over a city: a family sorting at home, an engineer at a sorting machine with a moving belt, and a waste picker with sacks.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -397,7 +407,7 @@
    "A girl looking out of a flat window in Kochi at a grey, smoky sky, her mother pushing a towel under the balcony door.",
    "An uncle dropping fish bones, newspaper, a milk packet, a broken glass and a battery into one big plastic bag after dinner.",
    "A woman in a green uniform and a face mask, with gloves on, lifting a curry-soaked newspaper that tears, while a girl and her uncle watch on the landing.",
-   "A kitchen corner with a steel bucket labelled WET, a cardboard box labelled DRY and a biscuit tin with a red cross on the lid.",
+   "A kitchen corner with a steel bucket with a lid labelled WET, a cardboard box labelled DRY, and a biscuit tin with a red cross on its lid. Beside them a bundle of newspaper wrapped around broken glass, labelled BROKEN GLASS.",
    "The uncle proudly handing the woman a bundle of clean newspapers and folded cardboard, while she weighs it on a hanging scale."
   ]
  },
@@ -1485,7 +1495,8 @@
      "wait": "Do this the next day.",
      "parent": "In a warm room the MIXED jar smells sour after a day, and the newspaper may show spots of mould. The DRY ONLY jar smells of nothing. This is why a bag of mixed waste smells and draws flies, while a box of dry waste does not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Jar Test: what does wet waste do to dry waste?\": 2 clean glass jars or steel dabbas of the same size, 2 strips of newspaper, 2 pieces cut from an empty biscuit or cereal box, 2 strips cut from an empty, 2 big spoons of leftover sambar, old plate or newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1619,7 +1630,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sorting Race: sort as you throw, or sort later?\": 10 small dry paper things: bits of newspaper, 10 small plastic or metal things: bottle caps, 10 small wet things: onion peels, 3 bowls or boxes labelled WET, phone or clock that shows seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1721,7 +1733,8 @@
      },
      "parent": "If ants do get into the closed box, the lid was not tight. That is a result too: press it down harder and try again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lid or No Lid: who finds the open bin?\": 2 small dabbas or boxes of the same size, 2 pieces of banana peel, spot on the kitchen counter or balcony floor where you have seen ants. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1813,7 +1826,8 @@
       "why": "The cup is plastic, so it is dry waste. A quick rinse stops the leftover curd from spoiling the paper in the dry box. Picking 'wet bin' is a common mistake: the curd was wet, but the cup will not rot."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Set Up a Sorting Station at Home\": bucket or bin with a lid, cardboard box or a cloth bag, small tin, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1917,7 +1931,8 @@
       "why": "Most sorting mistakes happen because the right bin is not close at hand. Making the right choice the easy choice fixes it. Tea bags are wet waste, though some have a little plastic in them, so check yours."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tally sheet with columns for mistakes, a pencil on a string, stuck on a wall beside three bins, and a pair of gloves and a spoon on the floor."
   },
   {
    "id": "a3",
@@ -1996,7 +2011,8 @@
       "why": "Toilet water goes to drains and, often, to rivers. Many medicines are not removed by water treatment, so they reach fish and other water animals. Keep them in the danger box instead."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Danger Box: find and wrap hazardous waste\": box or tin with a lid, old newspapers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2059,7 +2075,8 @@
       "why": "Mosquitoes lay their eggs in still water, and the young grow there for about a week. Some kinds spread dengue. Emptying the shell and turning it upside down stops this. 'It looks untidy' is true, but it is not the main danger."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean and Safe Walk around the building\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2151,7 +2168,8 @@
       "why": "Wet waste soaks into paper and cardboard and spoils them for good, as the Two-Jar Test showed. Keeping them apart saves the dry waste. Taking waste out only once a week would make wet waste smell and draw flies."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Picture Sorting Guide for Our Building\": large sheet of chart paper, crayons or sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2236,7 +2254,8 @@
       "why": "Wet waste smells as it rots, and the smell draws ants and flies. The Lid or No Lid test showed that a lid keeps them away."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: cardboard boxes, old plastic and steel containers with lids, a roll of tape, string, a ruler and a pencil."
   },
   {
    "id": "c2",
@@ -2309,7 +2328,8 @@
       "why": "Banana leaves are part of a plant, so tiny living things in soil feed on them and they rot. That makes them wet waste, and good for compost. Burning them makes smoke that harms the lungs."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Onam Sadya with No Mixed Waste\": paper and crayons, bins and boxes you have at home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

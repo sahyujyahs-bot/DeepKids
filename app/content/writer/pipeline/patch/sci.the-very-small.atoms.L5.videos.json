@@ -1,0 +1,18 @@
+{
+ "unit": "sci.the-very-small.atoms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "GMRT : World's largest Radio telescope in NCRA Pune.",
+    "channel": "Praveen purohit",
+    "mins": 5,
+    "youtube": "NS13wzbnPDQ",
+    "why": "To see the Giant Metrewave Radio Telescope near Pune, which listens to radio waves from far-off stars and gas."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

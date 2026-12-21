@@ -1,0 +1,31 @@
+{
+ "unit": "sci.health.exercise-and-rest.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Running, mouse or child, has to be paid for. The fuel comes from food. The body breaks food down, and blood carries the fuel to every cell. Scientists count this fuel as energy, in units called kilocalories. Energy is a number that physicists can calculate and track very exactly. What energy finally is, science cannot yet say. A child of about nine uses roughly 1,700 to 2,000 kilocalories a day, a little more or less for each child. Most of this is spent just staying alive: keeping the body's heat, pumping blood and running the brain. Food also gives protein and minerals, the material from which muscle and bone are rebuilt."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "The Sona Sutta, Anguttara Nikaya 6.55, with the story of Sona as the Vinaya also tells it, in the Buddhist Pali Canon"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Kalaripayattu details in the term and the story (leg swings, sunken earth floor, oiled cane staff) need someone who knows the art",
+    "The story of Sona's bleeding feet is the Vinaya's telling (the lute teaching itself is in Anguttara Nikaya 6.55, checked): needs a reader of the text",
+    "Game levels are usual guides and not measured values for any child; the investigations have not been tried by a person (wrist pulse can be hard: backup given)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 9 confirmed, 1 corrected, 1 softened, 3 left. A child's daily energy is now given as 1,700 to 2,000 kilocalories (ICMR-NIN gives about 1,700 for ages 7 to 9); the Sona source line now names the Vinaya. Sources: Wikipedia pages, agency and news reports, and standard translations read online; the research papers themselves were not opened."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -32,7 +32,7 @@ function wbToday() {
 const wbCard = () => {
   const p = wbToday();
   return p
-    ? `<div class="uw wbcard k-event"><button class="plain wbopen" data-act="webgo" data-w="${esc(p.id)}"><span class="eyebrow">From around the web · ${esc(p.site)}</span><b>${esc(p.title)}</b><span class="sm">${esc(p.blurb)}</span><span class="xs muted">Opens ${esc(p.site)} in its own tab. Best with a grown-up.</span></button><button class="link xs uwno" data-act="webno" data-w="${esc(p.id)}">Not for me</button></div>`
+    ? `<div class="uw wbcard k-event"><button class="plain wbopen" data-act="webgo" data-w="${esc(p.id)}"><span class="eyebrow">From around the web · ${esc(p.site)}</span><b>${esc(p.title)}</b><span class="sm">${esc(p.blurb)}</span><span class="xs muted">Opens ${esc(p.site)} in its own tab. Best with a grown-up.</span></button>${noBtn("webno", `data-w="${esc(p.id)}"`, p.title)}</div>`
     : "";
 };
 // at the end of a unit

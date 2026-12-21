@@ -80,7 +80,7 @@
    "term": "Fair test",
    "meaning": "A test where you change only one thing and keep everything else the same, so you know what made the difference.",
    "example": "To compare salt and sugar, use the same amount of water, the same spoon and the same stirring for both.",
-   "art": "Two identical glasses with the same amount of water, the same spoon, and labels saying salt and sugar."
+   "art": "Two identical clear glasses of the same amount of water on a table, the same spoon laid across each, a small heap of salt beside one glass and a small heap of sugar beside the other. Two short labels: SALT, SUGAR."
   }
  ],
  "explanations": [
@@ -105,7 +105,8 @@
     }
    ],
    "art": "A zoomed-in drawing of water particles crowding round the corner of a salt grain and carrying small salt particles away into the water.",
-   "context": "This card explains what is happening when salt or sugar disappears into water."
+   "context": "This card explains what is happening when salt or sugar disappears into water.",
+   "tier": "req"
   },
   {
    "concept": "Some things do not dissolve",
@@ -128,7 +129,8 @@
     }
    ],
    "art": "A row of glasses: clear salt water, cloudy atta water, sand on the bottom, oil floating on top, and yellow turmeric settling.",
-   "context": "This card is about the things in a kitchen that do not dissolve in water, and how to tell."
+   "context": "This card is about the things in a kitchen that do not dissolve in water, and how to tell.",
+   "tier": "req"
   },
   {
    "concept": "Water has a limit for each thing",
@@ -151,7 +153,8 @@
     }
    ],
    "art": "A bar picture: a short bar for salt and a bar five times taller for sugar, both above the same small glass of water.",
-   "context": "This card explains why, in the Full Glass Test, the salt stopped dissolving long before the sugar did."
+   "context": "This card explains why, in the Full Glass Test, the salt stopped dissolving long before the sugar did.",
+   "tier": "req"
   },
   {
    "concept": "Full of salt, but not full of sugar",
@@ -174,7 +177,8 @@
     }
    ],
    "art": "A glass of clear, full salt water with a few salt grains on the bottom, and a spoon of sugar disappearing into the top of it.",
-   "context": "This card explains the last part of the Full Glass Test, when sugar dissolved in water that was already full of salt."
+   "context": "This card explains the last part of the Full Glass Test, when sugar dissolved in water that was already full of salt.",
+   "tier": "opt"
   },
   {
    "concept": "Warm water and dissolving",
@@ -197,7 +201,8 @@
     }
    ],
    "art": "Two glasses: one with ice cubes and sugar grains still on the bottom, the other gently steaming with the sugar already gone.",
-   "context": "This card explains the Cold, Room or Warm test, and why lemonade makers dissolve sugar first."
+   "context": "This card explains the Cold, Room or Warm test, and why lemonade makers dissolve sugar first.",
+   "tier": "req"
   },
   {
    "concept": "A filter catches only what has not dissolved",
@@ -220,7 +225,8 @@
     }
    ],
    "art": "Atta water being poured through a cotton cloth over a bowl, with white atta paste left on the cloth and clearer water in the bowl.",
-   "context": "This card explains the Strain It activity, where a cloth caught the atta but not the salt."
+   "context": "This card explains the Strain It activity, where a cloth caught the atta but not the salt.",
+   "tier": "rec"
   },
   {
    "concept": "Which way of separating fits which mixture",
@@ -243,7 +249,8 @@
     }
    ],
    "art": "Four small pictures: a sieve with stones left on top of dal, a magnet lifting iron pins out of sand, atta water through a cloth, and a dish of sea water drying in the sun into white crystals.",
-   "context": "This card follows the Strain It test and helps with the Clean the Muddy Water challenge."
+   "context": "This card follows the Strain It test and helps with the Clean the Muddy Water challenge.",
+   "tier": "rec"
   },
   {
    "concept": "Salt and sugar dissolve in different ways",
@@ -266,7 +273,8 @@
     }
    ],
    "art": "Two zoomed-in circles: on the left, salt coming apart into plus and minus balls among water particles, on the right, whole sugar molecules floating among water particles.",
-   "context": "This card goes deeper: what happens to salt and sugar when they dissolve, and how the two are different."
+   "context": "This card goes deeper: what happens to salt and sugar when they dissolve, and how the two are different.",
+   "tier": "rec"
   },
   {
    "concept": "Why each thing has its own limit",
@@ -289,7 +297,8 @@
     }
    ],
    "art": "A chemist in a lab coat holding a small flask of crystals next to a computer screen showing a picture of particles.",
-   "context": "This card is about a question scientists are still working on: can we predict how much of a thing will dissolve?"
+   "context": "This card is about a question scientists are still working on: can we predict how much of a thing will dissolve?",
+   "tier": "opt"
   },
   {
    "concept": "Liquids can dissolve too, or not",
@@ -311,8 +320,9 @@
      "explanation": "Point out that the oil-and-water split is useful. The skin of every cell forms by itself, because oily tails hide from water and make a double layer."
     }
    ],
-   "art": "A plastic bottle of water and coconut oil just shaken, full of drops, and the same bottle a minute later with a clear yellow layer on top.",
-   "context": "This card is about liquids: which ones mix into water and which ones stay apart."
+   "art": "Two views of the same clear plastic bottle, side by side. Left: just shaken, water full of small yellow oil drops, labelled JUST SHAKEN. Right: a minute later, clear water below and a smooth clear yellow coconut-oil layer on top, labelled A MINUTE LATER.",
+   "context": "This card is about liquids: which ones mix into water and which ones stay apart.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -509,7 +519,7 @@
    "A close-up of a steel tumbler with a small heap of white salt on the bottom that will not dissolve, and a boy's tired arm stirring.",
    "A girl carefully pouring clear water from a tumbler into a glass, leaving the salt heap behind.",
    "A boy licking his finger and making a face, with a glass of clear water and a sugar dabba beside him.",
-   "A steel tumbler with a sticky note saying DEAD SEA, CHENNAI, sitting in the sun on a balcony rail.",
+   "A steel tumbler of water sitting in the sun on a balcony rail, a white sticky note stuck on its side reading DEAD SEA, CHENNAI. A packet of salt and a spoon stand beside it, with city flats blurred behind.",
    "The inside of a dry tumbler crusted with white salt crystals, and a boy peering in with a big smile."
   ]
  },
@@ -698,7 +708,8 @@
       "why": "Water has a separate limit for each thing it dissolves. Filling it with salt does not use up its limit for sugar. The salt was fine: it was the same salt that dissolved before. And sugar grains are usually bigger than salt grains, not smaller."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Glass Test: how much salt and sugar can water take?\": two clear glasses or clear plastic cups that are exactly the same. Steel tumblers work, third clean glass or cup, tablespoon and a teaspoon from the kitchen, water at room temperature, plain table salt, white sugar, butter knife or a flat stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -846,7 +857,8 @@
       "why": "Each warmer glass needed fewer stirs, so warmth made the sugar dissolve faster. The sugar also dissolves in cold water, but it takes much longer. Stirring was the same every time, so it cannot explain the difference."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold, Room or Warm: which water dissolves sugar fastest?\": three clear glasses or cups that are exactly the same, one cup of water from the fridge, one cup of water at room temperature, one cup of warm water, white sugar and a teaspoon, stirring spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -941,7 +953,8 @@
       "why": "Warm water can hold only a little more salt than cool water. Boiling water holds only about one tenth more. Sugar is the one that changes a lot with heat."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does Warm Water Take More Salt?\": two clear glasses or clear plastic cups that are exactly the same. Steel tumblers work, three tablespoons of cool water and three tablespoons of bath-warm water, plain table salt, stirring spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1037,7 +1050,8 @@
       "why": "Cloudy water means tiny bits are floating in it, and they settle when the water is still. A dissolved thing leaves the water clear, even if coloured. Coffee changed the colour and stayed clear, so it dissolved."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Will It Disappear? A kitchen test\": four clear glasses or clear plastic cups, water, half a teaspoon each of: salt, stirring spoon and a torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1132,7 +1146,8 @@
       "why": "Dissolved salt is in pieces far too small to see, much smaller than the gaps between the threads. The same cloth caught the atta, so it had no big hole. Salt is a solid that has dissolved, not a liquid."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Strain It: can a cloth catch dissolved salt?\": clean, tea strainer and two bowls, glass of water with one spoon of atta stirred in, glass of water with one spoon of salt dissolved in it, two clean teaspoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1227,7 +1242,8 @@
       "why": "Warm water dissolved all the sugar quickly. Dissolved sugar stays dissolved when you add cold water, because the drink is far below its limit for sugar. Cold water dissolves sugar more slowly, not faster. The lemon's acid does not eat the sugar: the drink is still sweet."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lemonade That Is Sweet to the Last Sip\": two lemons, sugar, quarter cup of warm water, three cups of cold water, jug, pinch of salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1301,7 +1317,8 @@
      "kid": "Add one drop of soap. Shake. Does the oil float up as fast?",
      "parent": "The water turns milky and the oil stays spread out much longer as tiny drops. Soap does not dissolve the oil. It lets very small oil drops stay spread through the water, which is how soap washes oil off a kadai."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil and Water: will they ever mix?\": two small clear plastic bottles with tight caps, two tablespoons of cooking or coconut oil, two tablespoons of lemon juice or vinegar, one drop of dish-washing liquid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1360,7 +1377,8 @@
      "kid": "Look at the used powder on the saucer. Is it still here? Why use hot water?",
      "parent": "Most of the powder is still there, paler because its colour has dissolved away. Hot water dissolves the colour and flavour much faster than cold water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coffee or Tea Detective\": cup of filter coffee or tea being made by a grown-up, filter, white saucer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [],
@@ -1406,31 +1424,59 @@
       },
       {
        "f": "Instant coffee",
-       "b": "Dissolves. The water stays clear but turns brown."
+       "b": "Dissolves. The water stays clear but turns brown.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon juice",
-       "b": "Dissolves. It mixes in completely."
+       "b": "Dissolves. It mixes in completely.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rose water",
-       "b": "Dissolves. It mixes in completely."
+       "b": "Dissolves. It mixes in completely.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Dissolves. It sinks at first, then mixes in when you stir."
+       "b": "Dissolves. It sinks at first, then mixes in when you stir.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ORS powder",
-       "b": "Dissolves. The water stays clear."
+       "b": "Dissolves. The water stays clear.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Glucose powder",
-       "b": "Dissolves. The water stays clear."
+       "b": "Dissolves. The water stays clear.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vinegar",
-       "b": "Dissolves. It mixes in completely."
+       "b": "Dissolves. It mixes in completely.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tamarind pulp",
@@ -1438,55 +1484,107 @@
       },
       {
        "f": "Food colour",
-       "b": "Dissolves. The water stays clear but takes the colour."
+       "b": "Dissolves. The water stays clear but takes the colour.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sand",
-       "b": "Does not dissolve. It sinks."
+       "b": "Does not dissolve. It sinks.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rava",
-       "b": "Does not dissolve. It sinks."
+       "b": "Does not dissolve. It sinks.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Atta",
-       "b": "Does not dissolve. The water turns cloudy, then the atta settles."
+       "b": "Does not dissolve. The water turns cloudy, then the atta settles.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice",
-       "b": "Does not dissolve. It sinks."
+       "b": "Does not dissolve. It sinks.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil",
-       "b": "Does not dissolve. It floats."
+       "b": "Does not dissolve. It floats.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee",
-       "b": "Does not dissolve. It floats as a layer."
+       "b": "Does not dissolve. It floats as a layer.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chalk",
-       "b": "Does not dissolve. The water turns cloudy, then the chalk settles."
+       "b": "Does not dissolve. The water turns cloudy, then the chalk settles.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Turmeric powder",
-       "b": "Does not dissolve. It colours the water yellow, then most of it settles."
+       "b": "Does not dissolve. It colours the water yellow, then most of it settles.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Does not dissolve. It sinks."
+       "b": "Does not dissolve. It sinks.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bead",
-       "b": "Does not dissolve. It may float or sink."
+       "b": "Does not dissolve. It may float or sink.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Used filter-coffee grounds",
-       "b": "Do not dissolve. They stay in the filter or sink."
+       "b": "Do not dissolve. They stay in the filter or sink.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud",
-       "b": "Does not dissolve. The water turns cloudy, then the mud settles."
+       "b": "Does not dissolve. The water turns cloudy, then the mud settles.",
+       "img": {
+        "src": "media/cards/dissolving-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1786,7 +1884,8 @@
      "art": "Two glasses of filtered water held in front of a white paper, and a saucer of water drying by a sunny window.",
      "caption": "3. Compare against white paper. Leave a spoon of water on a saucer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean the Muddy Water\": glass of water with a spoon of potting soil or mud, cotton cloth, two clear glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1849,7 +1948,8 @@
      "art": "A child shaking a closed jar of sugar and water while another watches the timer.",
      "caption": "2. Time each idea until every grain has gone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fastest Sweet Drink\": sugar, spoons, phone timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

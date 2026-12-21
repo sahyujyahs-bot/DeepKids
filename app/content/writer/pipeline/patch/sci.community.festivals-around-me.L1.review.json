@@ -1,0 +1,188 @@
+{
+ "unit": "sci.community.festivals-around-me.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "sources.science",
+   "value": [
+    "Émile Durkheim, The Elementary Forms of Religious Life, 1912.",
+    "Scott Wiltermuth and Chip Heath, 'Synchrony and cooperation', Psychological Science, 2009. Scott Wiltermuth, 'Synchrony and destructive obedience', Social Influence, 2012.",
+    "Björn Vickhoff and others, 'Music structure determines heart rate variability of singers', Frontiers in Psychology, 2013.",
+    "Judy Shamoun-Baranes and others, 'Birds flee en mass from New Year's Eve fireworks', Behavioral Ecology, 2011.",
+    "Paul Samuelson, 'The pure theory of public expenditure', Review of Economics and Statistics, 1954. Elinor Ostrom, Governing the Commons, 1990.",
+    "Gift Siromoney, Rani Siromoney and Kamala Krithivasan, 'Array grammars and kolam', Computer Graphics and Image Processing, 1974.",
+    "Robin Dunbar and colleagues, University of Oxford: studies of synchrony, singing, dance and pain threshold, 2010 to 2016.",
+    "Jane Goodall, Reason for Hope, 1999, on the waterfall displays of chimpanzees at Gombe.",
+    "Government of India, Noise Pollution (Regulation and Control) Rules, 2000. Supreme Court of India, Arjun Gopal and others versus Union of India, order of 23 October 2018.",
+    "Eric Hobsbawm and Terence Ranger (editors), The Invention of Tradition, 1983.",
+    "Tirukkural 322. The Sikh teaching of vand chhako. The Quran 76:8-9. Constitution of India, Article 25. Guru Granth Sahib, Ramkali ki Var of Satta and Balwand, on Mata Khivi."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many thinkers held that festivals were only for fun, or only a break from work. It was easy to believe, because a festival looks like play. In 1912 Émile Durkheim, in France, proposed something else. He had read reports of the great gatherings of Aboriginal peoples in Australia. He wrote that when people sing and move together, they feel joined into one body. He could not test this. Nearly a hundred years later, scientists could. In 2009 Scott Wiltermuth and Chip Heath, in the United States, had small groups walk in step or sing together. In a game played afterwards, those groups helped each other more. In 2013 Björn Vickhoff and his team in Sweden put heart monitors on choir singers. When the singers sang long, slow lines together, their heartbeats rose and fell in step. So some of what a festival does can be measured in the body. Why it happens is still open."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Émile Durkheim, Scott Wiltermuth, Chip Heath, Björn Vickhoff"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "1912 to 2013"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Pollution control boards in Indian cities measure fine dust in the air every hour. On nights when a great many firecrackers are burst, their machines record much higher levels than on the nights before."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "That festivals return on days fixed by a calendar is a plain record. How the Sun and the Moon set these days is a question for older children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Navroz is a new year day kept about 21 March, at the start of spring, by many people across Iran and Central Asia and by some Parsi families. Many Parsi families in India keep a new year day in August instead."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "He sorted goods into two kinds. With one kind, such as bread, what one person uses is gone for the next person. With the other kind, one person's use leaves no less for anyone else. Teachers often use a lighthouse beam as an example."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "She studied shared things such as forests, fish and water for fields. Many of them can be used up if too many people take from them, and communities can agree on rules to share them. A song is not used up, but the room to stand and hear it can run out. So a crowded festival ground still needs rules that people agree on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Sound fades by morning. What a festival drops on the ground does not. Flowers, leaf plates and leftover food rot. This means that tiny living beings in the soil, such as fungi and bacteria, break them down as they feed. Within some weeks or months, depending on the weather, they turn into dark, crumbly compost, which feeds plants. Plastic plates, foam cups and shiny glitter do not rot in this way. They stay in the soil and the water for many years. So a festival that uses leaves, steel and cloth leaves little behind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.3",
+   "value": "In Kerala, the state government, helped by an office called the Suchitwa Mission, asks big events and festivals to follow a 'green protocol': steel plates and tumblers, and no throwaway plastic."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings",
+   "value": [
+    {
+     "source": "Tirukkural, verse 322",
+     "teaching": "Tiruvalluvar, the Tamil poet, says that to share your food and to protect the many kinds of living beings is the first of all the good ways that the wise have listed.",
+     "link": "The verse puts sharing food and caring for other living beings into one line. The lesson found the same pair at festivals: people eat together, and at Pongal the cattle and the crows are fed too."
+    },
+    {
+     "source": "A Sikh teaching: kirat karo, vand chhako, naam japo",
+     "teaching": "Earn your living by honest work, share what you have with others, and keep the Name of God in mind.",
+     "link": "The middle part, vand chhako, means to share. The langar puts it into practice every day. It is sharing of the kind that leaves the giver with less, like the pori in the test."
+    },
+    {
+     "source": "The Quran, chapter 76, verses 8 and 9",
+     "teaching": "Good people give food, though they love it themselves, to the poor, the orphan and the prisoner. They say: we feed you for the sake of God alone, and we want no reward from you and no thanks.",
+     "link": "These verses speak of the kind of sharing that does leave the giver with less. In the test, the puffed rice was of this kind. The verses say that giving it anyway, and asking nothing back, is what makes it giving."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Jane Goodall reported chimpanzees swaying and stamping beside waterfalls, and many animals gather in great numbers at set times of year. Scientists can record what the animals do. They have no way yet to find out what the animals sense while they do it."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Keep the tub warm and out of the Sun. In a cold winter, put it on top of a fridge or near a warm cupboard. Do not open the lid. A fuzz may grow, and it is not good to breathe in the fuzz. Never taste anything from the tub. If anyone at home has asthma or a mould allergy, skip this project."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "Why is a kolam a good drawing for beginners?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "Because you can always join the dots!"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why is a murukku good at maths?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "Break it in two and you get halves!"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why is a banana leaf the best plate for the ground?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "It leaves no litter. It just turns into soil!"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Why does a sadya take so long to eat?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "Because the leaf has more than twenty little stops!"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why is a torch inside a paper star safer than a lamp?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "It lights the star from inside, with no flame!"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why is puffed rice always ready for maths class?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "It comes in perfect little counters!"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many thinkers held that festivals were only for fun, or only a break from work. It was easy to believe, because a festival looks like play. In 1912 Émile Durkheim, in France, proposed something else. He had read reports of the great gatherings of Aboriginal peoples in Australia. He wrote that when people sing and move together, they feel joined into one body. He could not test this. Nearly a hundred years later, scientists could. In 2009 Scott Wiltermuth and Chip Heath, in the United States, had small groups walk in step or sing together. In a game played afterwards, those groups helped each other more. In 2013 Björn Vickhoff and his team in Sweden put heart monitors on choir singers, and found that singing together slowed and matched their hearts. So some of what a festival does can be measured in the body. Why it happens is still open."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.who",
+   "value": "Farming families of Tamil Nadu and Punjab"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.who",
+   "value": "Hindu, Buddhist, Jain and Sikh teachers, for whom lamps matter"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.who",
+   "value": "Islamic and Christian teachers on giving in secret"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.2.who",
+   "value": "Hindu, Muslim, Christian and Sikh teachers"
+  }
+ ]
+}

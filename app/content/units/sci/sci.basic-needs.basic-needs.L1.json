@@ -74,7 +74,8 @@
      "explanation": "'Roti, kapda aur makaan': food, clothing, shelter. Many families add health and school to this list."
     }
    ],
-   "art": "A child's open hand with one need drawn on each finger: air, water, food, clothes and a home."
+   "art": "A child's open hand with one need drawn on each finger: air, water, food, clothes and a home.",
+   "tier": "req"
   },
   {
    "concept": "We need air, water and food again and again",
@@ -97,7 +98,8 @@
      "explanation": "Tardigrades, tiny animals, can dry out and live for years with almost no water, until rain comes. So the need for water can be paused, though not forever."
     }
    ],
-   "art": "Three clocks side by side: a breath every few seconds, a tumbler of water a few times a day, a plate of food at breakfast, lunch and dinner."
+   "art": "Three clocks side by side: a breath every few seconds, a tumbler of water a few times a day, a plate of food at breakfast, lunch and dinner.",
+   "tier": "req"
   },
   {
    "concept": "Clothes and a home keep us safe",
@@ -120,7 +122,8 @@
      "explanation": "Birds weave nests, hermit crabs borrow shells, and bees build wax homes. Many animals make or find shelter."
     }
    ],
-   "art": "A house cut open like a doll's house, with arrows showing rain sliding off the roof, wind stopped by a wall, and fresh air coming in at a window."
+   "art": "A house cut open like a doll's house, with arrows showing rain sliding off the roof, wind stopped by a wall, and fresh air coming in at a window.",
+   "tier": "rec"
   },
   {
    "concept": "The rooms of a home and their work",
@@ -138,7 +141,8 @@
      "explanation": "Many families live in a single room. They cook in one corner, sleep on mats in another and wash outside. The work is the same, and the corner does the job of the room."
     }
    ],
-   "art": "A house cut open like a doll's house with four rooms: a kitchen with a pot on the stove, a bedroom with a bed, a bathroom with a bucket and mug, and a living room with a sofa."
+   "art": "A house cut open like a doll's house with four rooms: a kitchen with a pot on the stove, a bedroom with a bed, a bathroom with a bucket and mug, and a living room with a sofa.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe at home and outside",
@@ -156,7 +160,8 @@
      "explanation": "If anything or anyone makes you feel scared or unsafe, you may say no and tell a grown-up you trust. Being safe is your right, and a good grown-up will listen."
     }
    ],
-   "art": "Two pictures: a kitchen with a child standing back while a grown-up lifts a hot pot, and a child holding a grown-up's hand at a road crossing."
+   "art": "Two pictures: a kitchen with a child standing back while a grown-up lifts a hot pot, and a child holding a grown-up's hand at a road crossing.",
+   "tier": "rec"
   },
   {
    "concept": "A wall makes calm air behind it",
@@ -179,7 +184,8 @@
      "explanation": "Wind tunnel tests show that air swirls into eddies behind a building. Some spots are calm and others have gusts. A windbreak made of trees works better than a solid wall because it slows the air without making swirls."
     }
    ],
-   "art": "A box seen from above, with arrows of wind from a fan curving around both sides of the box, and a still tissue flag inside the open side away from the fan."
+   "art": "A box seen from above, with arrows of wind from a fan curving around both sides of the box, and a still tissue flag inside the open side away from the fan.",
+   "tier": "rec"
   },
   {
    "concept": "Other living beings have needs too",
@@ -202,7 +208,11 @@
      "explanation": "Find that all life needs energy, water and a way to take in materials. Some microbes near deep-sea vents need no sunlight and no oxygen. So needs are shared, yet differ in detail."
     }
    ],
-   "art": "A balcony with a crow drinking from a steel bowl, a line of ants carrying crumbs, a pigeon on a ledge and a tulsi plant in a pot."
+   "art": "A balcony with a crow drinking from a steel bowl, a line of ants carrying crumbs, a pigeon on a ledge and a tulsi plant in a pot.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -316,23 +326,43 @@
      "items": [
       {
        "f": "Air",
-       "b": "We breathe air in every few seconds."
+       "b": "We breathe air in every few seconds.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water",
-       "b": "We drink water every day."
+       "b": "We drink water every day.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Food",
-       "b": "Food gives us energy to move, grow and stay warm."
+       "b": "Food gives us energy to move, grow and stay warm.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clothes",
-       "b": "Clothes keep our skin safe from sun, cold and insects."
+       "b": "Clothes keep our skin safe from sun, cold and insects.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A home",
-       "b": "A home keeps us safe from rain, sun, cold and wind."
+       "b": "A home keeps us safe from rain, sun, cold and wind.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -350,11 +380,19 @@
       },
       {
        "f": "A steel tumbler of water",
-       "b": "Water. You drink it."
+       "b": "Water. You drink it.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay matka",
-       "b": "Water. It keeps drinking water cool and covered."
+       "b": "Water. It keeps drinking water cool and covered.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of idli and sambar",
@@ -374,7 +412,11 @@
       },
       {
        "f": "A raincoat",
-       "b": "Clothes. It keeps the rain off your body."
+       "b": "Clothes. It keeps the rain off your body.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A woollen shawl",
@@ -382,11 +424,19 @@
       },
       {
        "f": "A roof",
-       "b": "A home. It keeps off the rain and the hot sun."
+       "b": "A home. It keeps off the rain and the hot sun.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pigeon's nest on a ledge",
-       "b": "A home. It is the pigeon's shelter."
+       "b": "A home. It is the pigeon's shelter.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -457,27 +507,51 @@
      "items": [
       {
        "f": "Rain!",
-       "b": "Get under a roof. Crawl under the table."
+       "b": "Get under a roof. Crawl under the table.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind!",
-       "b": "Get behind a wall. Crouch behind the sofa, on the side away from the fan."
+       "b": "Get behind a wall. Crouch behind the sofa, on the side away from the fan.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot sun!",
-       "b": "Get into the shade. Put a cap or a towel on your head."
+       "b": "Get into the shade. Put a cap or a towel on your head.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold night!",
-       "b": "Wrap up in a shawl or a bedsheet."
+       "b": "Wrap up in a shawl or a bedsheet.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquitoes!",
-       "b": "Pull your sleeves down to your wrists."
+       "b": "Pull your sleeves down to your wrists.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thirsty!",
-       "b": "Pretend to drink a tumbler of water."
+       "b": "Pretend to drink a tumbler of water.",
+       "img": {
+        "src": "media/cards/basic-needs-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -746,7 +820,8 @@
      },
      "parent": "A strong answer: I think the door should face away from the wind. The flag hung still when the wall faced the fan. The wind hit the wall and went around."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wind Box: which way should the door face?\": table fan or a pedestal fan, cardboard carton about as wide and as tall as a ruler, tissue or a paper napkin, pencil, small steel tumbler full of rice or dal, piece of cardboard as big as one open end of the carton, sticky tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -834,7 +909,8 @@
      ],
      "parent": "Children often say food. If they like, let your child hold their breath for a moment and then breathe. They will feel how soon they need air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Needs on Five Fingers\": tumbler of drinking water, small piece of food. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -904,7 +980,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Calm Spots at Home\": tissue flag from the wind box test, 3 small paper stars or bits of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -970,7 +1047,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"When I Was a Baby: what did I need?\": few baby photos of your child. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1067,7 +1145,8 @@
      ],
      "parent": "Air is the one children forget. Point out that the tent is full of it, and fresh air comes in through the open door."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Bedsheet Home: a tent with all five needs\": 2 chairs, old bedsheet or a dupatta, bottle of drinking water, small snack, shawl or a towel, tissue flag from the wind box test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1141,7 +1220,8 @@
      ],
      "parent": "Keep fingers and the tissue away from the fan blades."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Home for the Tissue Flag, Wind From Any Side\": tissue flag from the wind box test, books, sticky tape, table fan or a hand fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [],
@@ -1278,7 +1358,8 @@
    ],
    "a": 2,
    "why": "Humans are animals. Crows, cats, ants and people all need air, water and food. Plants need air, water and light.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",

@@ -1,0 +1,39 @@
+{
+ "unit": "sci.habitats.city-nature.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "How does an adapter adapt? Often by learning within one lifetime. In Britain in the 1920s, small birds called tits began pecking open the tops of milk bottles left on doorsteps, to drink the cream. Over about thirty years the habit spread across the country, as birds watched birds. In the city of Sendai in Japan, crows drop walnuts on roads. Passing cars crack the shells. In Mexico City, sparrows and finches weave cigarette ends into their nests. A study in 2012 found fewer blood-sucking mites in nests with more of this material. Nobody taught these animals. Each habit began with some individual trying something."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "More than half of all people living in towns and cities since about 2007.",
+    "Chennai floods of November and December 2015. Flooded neighbourhoods of Bengaluru and Chennai standing on old tank beds and channels.",
+    "Trees near street lamps opening buds earlier. Geckos hunting at lamps. Number of stars seen from a city and from a dark place.",
+    "Malabar trogon as a forest bird who avoids built-up areas, in the card and the sort items (Blair 1996 and the three group names are confirmed; one search for the trogon gave nothing).",
+    "Peppered moth history and timing. Winchell 2016. Santangelo and Johnson 2022, 160 cities and the direction of change. (Acorn ants in Cleveland are confirmed.)",
+    "London sparrow studies. Absence of good evidence for the phone tower idea.",
+    "Kempe Gowda and the founding of Bengaluru in the 1500s. Harini Nagendra's account of the tanks.",
+    "Shaded road surfaces 10 degrees or more cooler. White roofs in Ahmedabad and Hyderabad.",
+    "Yu Kongjian and China's sponge city programme. Sponge districts flooding in extreme rain. (Tamil Nadu's 2003 rainwater rule is confirmed.)",
+    "East Kolkata Wetlands: about a hundred years of sewage use, and Dhrubajyoti Ghosh's work from the 1980s. (12,500 hectares and the Ramsar listing in 2002 are confirmed.)",
+    "Origins of gulmohar and rain tree. Douglas Tallamy's findings. Akira Miyawaki's method and its Indian critics.",
+    "Canopy bridges for lion-tailed macaques in Valparai. (Singapore's planted bridge of 2013 is confirmed.)",
+    "eBird and SeasonWatch details. (The Great Backyard Bird Count's 15 minutes each February is confirmed.)",
+    "William Cronon 1995. Michael Soulé's position. Michael McKinney on biotic homogenisation.",
+    "Purananuru 192, Sutta Nipata 1.8, Tirukkural 322 and Aristotle's Politics 1.8 (paraphrases).",
+    "Herbert Sukopp's work in West Berlin in the 1970s. Kettlewell's moth work in the 1950s.",
+    "Strips of cloth at the lower edge of a tilted plate reduce run-off more than strips at the upper edge, by a clear amount.",
+    "Ice on black card melting before ice on white card in direct sun."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 5 confirmed, 1 corrected (the first milk bottles opened by tits in 1921 had waxed card tops, so 'foil' was removed), 0 softened, 19 left, 6 of them confirmed in part. Dogs crossing roads with people, from the old list, was not searched and is not in the list now. The items still listed were not searched, because the web search limit was reached, and their text was left as it is."
+  }
+ ]
+}

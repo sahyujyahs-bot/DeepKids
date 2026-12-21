@@ -1,0 +1,78 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "The star's surface is cooler than the Sun's, about 3,500 degrees Celsius compared with about 5,500. But it is so wide that it shines about 100,000 times as bright as the Sun, though estimates run from about 65,000 to 125,000. It has swelled because it is near the end of its life."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "The three bright stars of Orion's belt are less than about 10 million years old, and they will be gone long before the Sun is middle-aged."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In 1006 CE a star brighter than Venus appeared in the south. Astronomers in China, Egypt, Iraq and Europe wrote it down. Ali ibn Ridwan in Cairo said it gave a little more than a quarter of the light of the Moon. In 1054 CE Chinese astronomers recorded a guest star in Taurus. It was seen in daylight for 23 days. Today that star is the Crab Nebula, still growing. In 1572 Tycho Brahe, and in 1604 Johannes Kepler, saw new stars in Europe. Nobody knew these were exploding stars until astronomers saw them in other galaxies and matched the light and the leftover clouds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Records of 1054 are firm from China and Japan. A few from Arab lands and North America are less certain, and none is certain from India or Europe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Atoms heavier than iron cannot be made by ordinary fusion, because fusing iron takes energy. To build gold, nuclei must catch many neutrons very fast. That needs a huge, brief burst. In August 2017, detectors on Earth caught the ripples in space from two neutron stars merging, about 130 million light-years away. Telescopes then saw the afterglow, and its light showed freshly made heavy atoms, including gold and platinum. Estimates say this one crash made gold and platinum equal to about ten times the mass of the Earth, by one estimate. But do such crashes make all the gold we see? Some scientists say other events also add a share."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "In 1785 William Herschel, helped by his sister Caroline, counted stars in many directions. He drew the Milky Way as a flat, ragged shape with the Sun near the middle. He was fooled by dust. Dust grains between the stars dim their light, so he could not see far. In 1918 Harlow Shapley found the centre another way. He measured old, tight clusters that sit above and below the disc, where there is little dust. They were centred on a point far away in Sagittarius, not on the Sun. In the 1950s radio waves, which pass through dust, mapped the gas in the arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has been fixing where more than 1.8 billion stars are."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1785 William Herschel in England counted the stars in many small patches of sky. His sister Caroline wrote down the numbers. His drawing was a flat, ragged shape with the Sun near the middle. Jacobus Kapteyn drew much the same picture in the early 1900s. In 1918 Harlow Shapley used Henrietta Leavitt's way of finding a star's distance to place the old, tight clusters that lie above and below the disc. Those clusters circled a point far off in Sagittarius, and the Sun was not that point. Then in 1930 Robert Trumpler showed that dust between the stars dims their light, and the earlier maps had stopped short because dust hid the rest. After the Second World War, radio waves, which pass through dust, mapped the gas of the spiral arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has measured the positions of more than 1.8 billion stars."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Plot the first 8 stars. Find each column from its temperature and each row from its brightness. Put a dot where they meet. Stack dots that share a square. Sirius B: 24,900 degrees, 0.025 Suns. Rigel: 11,800 degrees, 120,000 Suns. Sirius A: 9,700 degrees, 25 Suns. Vega: 9,300 degrees, 47 Suns. Altair: 7,300 degrees, 11 Suns. Procyon B: 7,500 degrees, 0.0005 Suns. Canopus (the star Agastya): 7,100 degrees, 16,600 Suns. Procyon A: 6,300 degrees, 7 Suns."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Plot the last 8 stars. Colour each dot to match its star. The Sun: 5,500 degrees, 1 Suns. Alpha Centauri A: 5,500 degrees, 1.5 Suns. Epsilon Eridani: 4,800 degrees, 0.33 Suns. Arcturus (the star Swati): 4,000 degrees, 170 Suns. Aldebaran (the star Rohini): 3,600 degrees, 440 Suns. Betelgeuse (the star Ardra): 3,500 degrees, 100,000 Suns. Barnard's Star: 3,100 degrees, 0.0035 Suns. Proxima Centauri: 2,600 degrees, 0.0017 Suns."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.a.4",
+   "value": "Measuring more than 1.8 billion stars with Gaia"
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "The Gaia satellite measures the position of more than 1.8 billion stars. With that map, astronomers can run the motions back and find streams of stars from galaxies that the Milky Way swallowed long ago."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "STILL CONTESTED: Ardra as Betelgeuse (a 2024 paper reads the old star lists as pointing to a star in Gemini). The unit says the match is debated.",
+    "Isha Upanishad invocation, Thirukkural 336 and Dhammapada 277: the numbers match standard editions; the exact wording needs a reader of the text.",
+    "The game's rule (brightness about mass to the power 3.5, life about 10 billion years divided by mass to the power 2.5) is a rounded rule: real exponents run from about 2.3 to 4 with mass, and the Salpeter ratio of about 200 to 1 comes from his slope of 2.35. Kept as stated rough rules.",
+    "Star Lineup values were updated on 12 Dec 2026 to match reference pages (Sirius B 0.025 Suns, Vega 47, Canopus 16,600, Epsilon Eridani 0.33, Betelgeuse 3,500 degrees, Barnard's Star 3,100, Proxima 2,600). Every dot stays in the same square by hand check, so the 9 of 16 count should not change; re-run the program if possible.",
+    "Home trials still needed: a bicycle pump barrel usually warms clearly after 30 strokes into a firm tyre and less with an open outlet."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 26 confirmed, 10 corrected, 3 softened, 5 left. Corrected: Star Lineup table values, the gold from the 2017 neutron star merger (about ten Earth masses, not several), and the Gaia count (more than 1.8 billion)."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

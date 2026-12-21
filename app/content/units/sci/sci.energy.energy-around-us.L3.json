@@ -125,7 +125,8 @@
    ],
    "perspectives": [],
    "art": "A row of four pictures: a marble falling, a bulb glowing, a tumbler of water being warmed by the Sun, a bell ringing.",
-   "context": "This card says what energy is. You will see the same idea in every other card of this lesson."
+   "context": "This card says what energy is. You will see the same idea in every other card of this lesson.",
+   "tier": "req"
   },
   {
    "concept": "Energy shows up in different forms",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "A torch drawn open, with labels: cells (stored energy), wire (electricity), bulb (light and a little heat).",
-   "context": "This card is about the different forms energy can take, and how it changes from one to another."
+   "context": "This card is about the different forms energy can take, and how it changes from one to another.",
+   "tier": "req"
   },
   {
    "concept": "Energy passes from one thing to another",
@@ -153,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "A chain of three pictures linked by arrows: a hand spinning a top, a top spinning on the floor, the top slowing and stopping.",
-   "context": "This card is about energy moving from one thing to another every time something happens."
+   "context": "This card is about energy moving from one thing to another every time something happens.",
+   "tier": "req"
   },
   {
    "concept": "Why a higher drop digs a bigger crater",
@@ -167,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "Three marbles held at 20, 40 and 80 centimetres above a tray of atta, with three craters below getting wider from left to right.",
-   "context": "This card explains what you saw in the Atta Crater Test, where you dropped a marble from three heights."
+   "context": "This card explains what you saw in the Atta Crater Test, where you dropped a marble from three heights.",
+   "tier": "rec"
   },
   {
    "concept": "Energy is never used up",
@@ -181,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A top spinning, then slowing, then lying still, with tiny wavy heat lines spreading into the floor and the air.",
-   "context": "This card is about a surprising rule: energy is never used up, even when it seems to be."
+   "context": "This card is about a surprising rule: energy is never used up, even when it seems to be.",
+   "tier": "rec"
   },
   {
    "concept": "Where our energy comes from",
@@ -195,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "The Sun at the top, with arrows down to a rice plant, a wind turbine, a solar panel, a dam and a gas cylinder, and from each one an arrow to a home.",
-   "context": "This card follows energy back to where it came from. Most of the time, the trail ends at the Sun."
+   "context": "This card follows energy back to where it came from. Most of the time, the trail ends at the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "Energy in living things",
@@ -209,7 +215,8 @@
    ],
    "perspectives": [],
    "art": "A green plant in sunlight, a crow flying with a piece of chapati, and a child eating idli, linked by arrows.",
-   "context": "This card is about how plants, animals and you get and spend energy."
+   "context": "This card is about how plants, animals and you get and spend energy.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy, really?",
@@ -230,7 +237,8 @@
     }
    ],
    "art": "A child holding up a glowing question mark between a bulb, a falling marble and a warm cup of tea.",
-   "context": "This card is about a question that scientists still cannot answer: what energy really is."
+   "context": "This card is about a question that scientists still cannot answer: what energy really is.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -866,7 +874,8 @@
      "art": "Three craters side by side in atta, labelled 20 cm, 40 cm and 80 cm, getting wider from left to right.",
      "caption": "4. Compare the craters from the three heights."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Atta Crater Test: does a higher drop do more?\": wide container at least 4 cm deep and about 25 cm across: a big plastic tub, atta, dark powder, glass marble, 30 cm ruler, tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -999,7 +1008,8 @@
      "art": "A child with one finger dipped in each tumbler at the same time.",
      "caption": "3. Feel both at once. Which is warmer?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunshine in a Tumbler\": two steel tumblers that are the same, tap water, sunny windowsill or balcony, kitchen or aquarium thermometer, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1080,7 +1090,8 @@
      "art": "A child's table drawn on paper: fan, electricity; clock, cell; stove flame, gas; crow, food.",
      "caption": "2. Write each thing and where its energy comes from."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Made It Happen? A home hunt\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1160,7 +1171,8 @@
      "art": "A poster with three chains of arrows from the Sun: one to idli, one through a wind turbine to a fan, one through ancient sea creatures to a gas flame.",
      "caption": "2. Make chains for the fan and the gas flame too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow It Back to the Sun\": large sheet of paper, coloured pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1269,7 +1281,8 @@
      "art": "A grown-up holding a paper spiral by a thread high above a lit diya on a steel plate, with curved arrows of rising warm air.",
      "caption": "2. A grown-up holds it high above a diya. Watch it spin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spinning Paper Snake\": sheet of thin paper, scissors, thread, lit diya or a tea-light candle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1322,7 +1335,8 @@
      "art": "A child calling out an answer with three fingers held up.",
      "caption": "2. Guess the thing, what it does and where its energy comes from."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Energy Charades\": 12 small slips of paper with things written on them, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1401,7 +1415,8 @@
      "art": "A poster with a bar chart of energy sources: wall socket, cells, gas, food, sunlight.",
      "caption": "2. Day 2: count the sources and draw a bar chart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family's Energy Day\": notebook and pencil, large sheet of paper and coloured pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1489,7 +1504,8 @@
      "art": "A chain of books, a ruler ramp, a marble, a pencil and a steel spoon swinging into a steel tumbler.",
      "caption": "2. Build a chain that ends by ringing a tumbler."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chain Reaction Bell\": books, ruler or a strip of card, marble or a toy car, steel spoon and a steel tumbler, thread and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1569,7 +1585,8 @@
      "art": "Four pads in a row on steel plates: a folded towel, cotton wool, a sponge, and a bowl of rice.",
      "caption": "2. Test different pads. Which is quietest?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Soft Landing\": marble and a steel plate, ruler or measuring tape, cloths. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

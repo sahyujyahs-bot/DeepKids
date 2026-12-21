@@ -1,0 +1,35 @@
+{
+ "unit": "sci.chemistry.elements.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Now the table can be read like a map. Go along the second row, from lithium to neon. Lithium is a soft metal, and beryllium is a harder metal. Boron and carbon are hard solids that are not metals. Nitrogen, oxygen, fluorine and neon are gases. So a row runs from metal on the left to non-metal on the right. Each place to the right adds one proton, and the stronger pull draws the electrons in. A lithium atom is nearly three times as wide as a fluorine atom. Now go down group 1, from lithium to caesium. Each atom has one more shell than the atom above, so each is wider. The outer electron is farther from the centre and held less tightly. That is why potassium reacts harder than lithium."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.why",
+   "value": "Each place down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.ask.0.q",
+   "value": "How many places apart are the red dots?"
+  },
+  {
+   "op": "set",
+   "path": "maths.3.problem",
+   "value": "The melting points of the alkali metals are lithium 181 degrees, sodium 98, potassium 63, rubidium 39 and caesium 28.5. Find the fall from each metal to the next. Is the fall the same each time?"
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "181 − 98 = 83. 98 − 63 = 35. 63 − 39 = 24. 39 − 28.5 = 10.5. The falls shrink, so the melting points level off."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.why_maths",
+   "value": "Looking at the size of each fall shows whether a change is steady or slowing. Patterns in the table are often not straight lines."
+  }
+ ]
+}

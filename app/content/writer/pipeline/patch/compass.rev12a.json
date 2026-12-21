@@ -1,0 +1,15 @@
+{"unit":"sci.magnets.compass-and-earth.L5","ops":[
+{"op":"set","path":"explanations.5.examples.1","value":"Large ports have people whose work is to adjust ships' compasses, and many of them learned the job from older adjusters."},
+{"op":"set","path":"explanations.7.examples.1","value":"The inner core is about 1,220 kilometres from its centre to its edge. That is about seven-tenths of the Moon's size from centre to edge."},
+{"op":"set","path":"explanations.8.examples.0","value":"Magnets lose some of their strength if they get very hot, so they are kept away from heat. A fridge magnet should never be put on a stove or a flame."},
+{"op":"set","path":"explanations.11.examples.0","value":"Many of the thick lava layers of the Deccan, under Maharashtra, are magnetised opposite to today's field. They cooled about 66 million years ago."},
+{"op":"set","path":"explanations.22.examples.1","value":"In most careful tests so far, blindfolded people asked to point north do no better than guessing."},
+{"op":"set","path":"challenging.2.against","value":"Venus keeps a thick air with almost no field. Some spacecraft measurements suggest that air also escapes from the Earth near the poles, at rates not far from those at Venus and Mars."},
+{"op":"set","path":"games.0.printables.2.items.0","value":"Draw a grid 20 squares wide and 14 squares tall on a sheet of paper. Mark a start point in the middle, 4 squares up from the bottom. Mark a dot 3 squares north of the start point and write 'Earth' beside it."},
+{"op":"set","path":"activities.1.materials.1.item","value":"6 toothpicks or thin sticks of the same length (not matches)"},
+{"op":"set","path":"projects.0.setup.1.caption","value":"2. Draw a line from the base of the stick to the shortest shadow tip. This line runs along true north and south. Lay the compass beside it."},
+{"op":"set","path":"projects.0.flow.0.say","value":"The shadow is shortest at midday on the Sun's clock. Why do you think it lies along the north-south line at that moment?"},
+{"op":"set","path":"worksheets.2.items.12.p","value":"A needle adds up many fields. Many things people notice are sums too. Give one example, such as the taste of a mango or the noise of a street, and say what goes into it."},
+{"op":"set","path":"worksheets.2.items.12.a","value":"For example, the taste of a mango is a sum of smell, taste and texture. Or the noise of a street is the sum of many sounds from many sources."},
+{"op":"set","path":"quiz.2.opts.0","value":"Steel or a magnet was very close to that one spot"}
+]}

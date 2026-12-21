@@ -1,0 +1,3036 @@
+{
+ "id": "trivia",
+ "name": "Trivia and how we know",
+ "for": [
+  "Trivia",
+  "Why Questions",
+  "Mysteries in Science"
+ ],
+ "match": [
+  "trivia",
+  "quiz",
+  "facts",
+  "fact",
+  "curious",
+  "why",
+  "mystery",
+  "mysteries",
+  "weird",
+  "myth",
+  "questions"
+ ],
+ "about": "Twelve sittings for the child who loves facts: where a fact comes from, why some famous facts are false, how a number is measured, how to make a smart guess, how to check a claim, how memory works and how to remember, and how books of facts are made, with the people, many of them women and many from India, who kept and mended what we know. Each sitting has something to try with things from home, and the last ends with the child writing a fair quiz for the family with a checked source for every answer.",
+ "sessions": [
+  {
+   "id": "source",
+   "n": 1,
+   "title": "Where did that fact come from?",
+   "question": "Somebody told me a fact. How can I find out where it began, and whether it is right?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the last fact you told someone, perhaps 'the blue whale is the biggest animal' or 'peacocks dance when it rains'. Where did you learn it? From a person, a book, a video, a game? Most of the time we cannot say. Over these twelve sittings you will become a person who can follow a fact back to where it began, test whether it holds, remember it well, and write a quiz that is fair. Today you follow one fact back.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M6 22H26V40H6Z"
+       ],
+       [
+        "paper",
+        "M36 22H56V40H36Z"
+       ],
+       [
+        "paper",
+        "M66 22H86V40H66Z"
+       ],
+       [
+        "paper",
+        "M96 22H116V40H96Z"
+       ],
+       [
+        "red",
+        "M96 31L87 31M89.3 32.1L87 31L89.3 29.9"
+       ],
+       [
+        "red",
+        "M66 31L57 31M59.3 32.1L57 31L59.3 29.9"
+       ],
+       [
+        "red",
+        "M36 31L27 31M29.3 32.1L27 31L29.3 29.9"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        52,
+        "you"
+       ],
+       [
+        46,
+        52,
+        "friend"
+       ],
+       [
+        76,
+        52,
+        "video"
+       ],
+       [
+        106,
+        52,
+        "who?"
+       ],
+       [
+        60,
+        10,
+        "a fact travels this way"
+       ]
+      ],
+      "caption": "Four boxes in a row: you, a friend, a video and a question mark. Arrows point back from you to the friend, to the video, and then to a box marked who, because the start of the fact is not known."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Pass the message",
+     "need": "Three or more people (family or friends), paper and a pencil. If there are only two of you, see the last step.",
+     "steps": [
+      {
+       "t": "Write one made-up message with numbers and names in it, about 15 words, for example: 'Seven boats left Kochi at dawn and came back with 120 sardines, two crabs and one very surprised turtle.' Keep the paper face down."
+      },
+      {
+       "t": "Whisper it once, quickly, to the first person. They must not ask you to say it again."
+      },
+      {
+       "t": "That person whispers what they heard to the next, and so on down the line. The last person writes down what they heard."
+      },
+      {
+       "t": "Read out the first message and the last one. Count the words that changed, got lost or appeared from nowhere."
+      },
+      {
+       "t": "Only two people? Take turns: one reads the message for ten seconds, hides it, and writes it from memory. The other reads that copy for ten seconds, hides it, and writes it from memory. Do this four times and compare the first and the last."
+      }
+     ],
+     "record": [
+      {
+       "k": "people",
+       "label": "People in the chain",
+       "unit": "people"
+      },
+      {
+       "k": "changed",
+       "label": "Words that changed, vanished or appeared",
+       "unit": "words"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Three people tell you the same fact. Which one should you trust most?",
+     "options": [
+      "The one who heard it from a cousin, who heard it from a friend",
+      "The one who saw it in a video with no names on it",
+      "The one who can tell you who measured it, how, and when, so that you can look it up"
+     ],
+     "answer": 2,
+     "why": "The third. Every time a fact is passed on, it can lose a word or gain one, as you just saw. A fact that comes with its source lets you skip all the handovers and go straight to the start. That does not make the source always right, but it makes the fact something you can check, which is what we want."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 82,
+      "items": [
+       [
+        "paper",
+        "M16.5 14L15.9 16.2L14.2 17.9L12 18.5L9.8 17.9L8.1 16.2L7.5 14L8.1 11.8L9.7 10.1L12 9.5L14.2 10.1L15.9 11.7Z"
+       ],
+       [
+        "paper",
+        "M16.5 29L15.9 31.2L14.2 32.9L12 33.5L9.8 32.9L8.1 31.2L7.5 29L8.1 26.8L9.7 25.1L12 24.5L14.2 25.1L15.9 26.8Z"
+       ],
+       [
+        "red",
+        "M79.4 33.5H100.4"
+       ],
+       [
+        "paper",
+        "M16.5 44L15.9 46.2L14.2 47.9L12 48.5L9.8 47.9L8.1 46.2L7.5 44L8.1 41.8L9.7 40.1L12 39.5L14.2 40.1L15.9 41.8Z"
+       ],
+       [
+        "red",
+        "M50.2 48.5H59.2"
+       ],
+       [
+        "paper",
+        "M16.5 59L15.9 61.2L14.2 62.9L12 63.5L9.8 62.9L8.1 61.2L7.5 59L8.1 56.8L9.7 55.1L12 54.5L14.2 55.1L15.9 56.8Z"
+       ],
+       [
+        "paper",
+        "M16.5 74L15.9 76.2L14.2 77.9L12 78.5L9.8 77.9L8.1 76.2L7.5 74L8.1 71.8L9.7 70.1L12 69.5L14.2 70.1L15.9 71.8Z"
+       ],
+       [
+        "red",
+        "M38.6 78.5H47.6"
+       ],
+       [
+        "fill",
+        "M14.4 14L14.1 15.2L13.2 16.1L12 16.4L10.8 16.1L9.9 15.2L9.6 14L9.9 12.8L10.8 11.9L12 11.6L13.2 11.9L14.1 12.8Z"
+       ]
+      ],
+      "text": [
+       [
+        30.0,
+        16,
+        "Asha"
+       ],
+       [
+        43.1,
+        16,
+        "saw"
+       ],
+       [
+        54.7,
+        16,
+        "two"
+       ],
+       [
+        69.30000000000001,
+        16,
+        "green"
+       ],
+       [
+        89.9,
+        16,
+        "parrots"
+       ],
+       [
+        30.0,
+        31,
+        "Asha"
+       ],
+       [
+        43.1,
+        31,
+        "saw"
+       ],
+       [
+        54.7,
+        31,
+        "two"
+       ],
+       [
+        69.30000000000001,
+        31,
+        "green"
+       ],
+       [
+        89.9,
+        31,
+        "carrots"
+       ],
+       [
+        30.0,
+        46,
+        "Asha"
+       ],
+       [
+        43.1,
+        46,
+        "saw"
+       ],
+       [
+        54.7,
+        46,
+        "ten"
+       ],
+       [
+        69.30000000000001,
+        46,
+        "green"
+       ],
+       [
+        89.9,
+        46,
+        "carrots"
+       ],
+       [
+        30.0,
+        61,
+        "Asha"
+       ],
+       [
+        43.1,
+        61,
+        "saw"
+       ],
+       [
+        54.7,
+        61,
+        "ten"
+       ],
+       [
+        69.30000000000001,
+        61,
+        "green"
+       ],
+       [
+        89.9,
+        61,
+        "carrots"
+       ],
+       [
+        30.0,
+        76,
+        "Asha"
+       ],
+       [
+        43.1,
+        76,
+        "ate"
+       ],
+       [
+        54.7,
+        76,
+        "ten"
+       ],
+       [
+        69.30000000000001,
+        76,
+        "green"
+       ],
+       [
+        89.9,
+        76,
+        "carrots"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 8,
+        "path": "M12 14L12 29L12 44L12 59L12 74",
+        "dur": 8,
+        "loop": true
+       }
+      ],
+      "caption": "Five people in a row, the first at the top. A red dot is the message, handed from each person to the next. Beside each person is the sentence they heard and passed on. A red line under a word marks a word that changed at that handover."
+     },
+     "do": "Read the sentence beside each person, from the top. Find the red lines: each marks a word that changed at that handover. Then count the handovers if there were ten people in the line.",
+     "see": "Each handover is a chance for something to change. More hands, more chances. A fact that has passed through ten mouths has had nine chances to go wrong. Your own count in the last try is a small version of this."
+    },
+    {
+     "type": "know",
+     "title": "Three places a fact can come from",
+     "text": "First-hand: someone saw it or measured it themselves. A fisher who counted the catch, a doctor who took a temperature, an astronomer who looked through a telescope.\n\nPassed on: someone wrote or told what first-hand people found. A textbook, a news report, a video, a grandparent telling you what they were told. Most of what any of us knows is passed on, and that is fine, because nobody can see everything. But it means the fact has been through hands.\n\n'Everyone knows': no person is named at all. This is the weakest kind. Many famous false facts live here, and you will meet some in the next session.\n\nFour questions open any fact: Who found this out? How did they know, did they see it, measure it, or hear it? Can someone else check it, and has anyone? And when was it found, because some facts change.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "math",
+     "title": "People and handovers",
+     "text": "Count carefully when you count the gaps between things, not the things. A line of people has one fewer handover than it has people.",
+     "worked": [
+      {
+       "t": "Five people stand in a line.",
+       "eq": "5 people"
+      },
+      {
+       "t": "The message is handed on between neighbours only.",
+       "eq": "5 - 1 = 4 handovers"
+      },
+      {
+       "t": "Ten people.",
+       "eq": "10 - 1 = 9 handovers"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many handovers are there in a line of 8 people?",
+       "a": "7",
+       "hint": "Handovers are the gaps, so take one away from the people."
+      },
+      {
+       "q": "In your own try, how many handovers were in your chain, and how many words changed? Write both and the words changed for each handover.",
+       "a": "Your own numbers. Divide the changed words by the handovers.",
+       "hint": "For example 6 changed words over 4 handovers is 1 and a half words per handover."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Venetia Burney (later Venetia Phair), her grandfather Falconer Madan, and Herbert Hall Turner",
+     "when": "March 1930",
+     "where": "Oxford, England, and Lowell Observatory, USA",
+     "text": "When a new planet-sized world was found beyond Neptune in 1930, nobody had named it. Eleven-year-old Venetia Burney, hearing about it at breakfast in Oxford, suggested Pluto. Her grandfather, a retired librarian of the Bodleian Library, passed the idea to the astronomer Herbert Hall Turner, who sent a telegram to the observatory in the USA. The name was chosen. Here a good idea travelled through three people and arrived whole, because each one knew whose idea it was and said so.",
+     "credit": "The name is hers, not her grandfather's and not the astronomers'. She is a good example of a young person whose idea counted because it was passed on with her name attached."
+    },
+    {
+     "type": "open",
+     "q": "Is it reasonable to believe things because a trusted person told us, or should we only believe what we have checked ourselves?",
+     "views": [
+      {
+       "who": "The Nyaya school of Indian philosophy",
+       "view": "Listening to a reliable speaker is itself a way of knowing, alongside seeing, inferring and comparing. What matters is whether the speaker is reliable."
+      },
+      {
+       "who": "The Charvaka (Lokayata) school",
+       "view": "Only what we perceive for ourselves can be trusted. Claims built on inference or on the word of others can mislead."
+      },
+      {
+       "who": "Scientists today, in practice",
+       "view": "Nobody can check everything. Science works because many people check one another's work, so a fact becomes strong when several people who did not copy each other find it separately."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Pick three facts you know. For each one write: who told me, who first found it out if I can tell, and one way I could check it. Draw a small chain of boxes for the one you are least sure about.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "myths",
+   "n": 2,
+   "title": "Famous facts that are not true",
+   "question": "If everyone says it, how can it be wrong, and how do we find out?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have probably heard that we use only a tenth of our brain, that a goldfish remembers for three seconds, and that the Great Wall of China can be seen from space. They appear on posters, in quizzes and in books of 'amazing facts'. All three are false. Today you find out how we know, and why a false fact can live for a hundred years.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M6 12H42V38H6Z"
+       ],
+       [
+        "paper",
+        "M47 12H83V38H47Z"
+       ],
+       [
+        "paper",
+        "M88 12H124V38H88Z"
+       ],
+       [
+        "red",
+        "M14 18L34 32"
+       ],
+       [
+        "red",
+        "M34 18L14 32"
+       ],
+       [
+        "red",
+        "M55 18L75 32"
+       ],
+       [
+        "red",
+        "M75 18L55 32"
+       ],
+       [
+        "red",
+        "M96 18L116 32"
+       ],
+       [
+        "red",
+        "M116 18L96 32"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        48,
+        "10% brain"
+       ],
+       [
+        65,
+        48,
+        "goldfish"
+       ],
+       [
+        106,
+        48,
+        "Great Wall"
+       ]
+      ],
+      "caption": "Three cards, each crossed out with a red X: ten percent of the brain, the goldfish, and the Great Wall seen from space."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ask the family",
+     "need": "Paper, a pencil, and at least five people to ask.",
+     "steps": [
+      {
+       "t": "Write three yes or no questions: 'Do we use only 10 percent of our brain?', 'Does a goldfish forget everything after three seconds?', 'Can you see the Great Wall of China from space with your own eyes?'"
+      },
+      {
+       "t": "Ask at least five people. Do not tell them what you think and do not say the answers. Mark each answer in a table."
+      },
+      {
+       "t": "Also ask each person: 'Where did you hear this?' and note it down if they know."
+      },
+      {
+       "t": "Count how many said yes to each question."
+      }
+     ],
+     "record": [
+      {
+       "k": "brainYes",
+       "label": "Said yes to the 10 percent brain question",
+       "unit": "people"
+      },
+      {
+       "k": "fishYes",
+       "label": "Said yes to the goldfish question",
+       "unit": "people"
+      },
+      {
+       "k": "wallYes",
+       "label": "Said yes to the Great Wall question",
+       "unit": "people"
+      },
+      {
+       "k": "knowSource",
+       "label": "How many could say where they heard it",
+       "unit": "people"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Yang Liwei, China's first astronaut, orbited the Earth in 2003. When he came back, what did he say about the Great Wall?",
+     "options": [
+      "It was easy to see",
+      "He could not see it with his own eyes",
+      "He could see it only at night"
+     ],
+     "answer": 1,
+     "why": "He said he could not see it. Reports at the time said so, and people in China were surprised, and some textbooks were changed afterwards. The wall is very long but not wide, often less than ten metres across, and it is the colour of the land around it. You will work out below how wide a thing has to be for the human eye to see it from the height of a space station."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How high above the ground you are (km)",
+      "min": 0,
+      "max": 400,
+      "start": 100,
+      "unit": "km",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "From here, a person with sharp eyes can tell apart things only a few centimetres to half a metre wide."
+       },
+       {
+        "at": [
+         2,
+         20
+        ],
+        "say": "At the height of a high aeroplane, only things about half a metre to six metres wide can be told apart."
+       },
+       {
+        "at": [
+         20,
+         200
+        ],
+        "say": "Now things must be about six to sixty metres wide to be noticed. A river or a big road starts to count; a wall a few metres wide does not."
+       },
+       {
+        "at": [
+         200,
+         400
+        ],
+        "say": "At about 400 km, where the International Space Station flies, a person must be at least about 60 to 116 metres wide to be told apart. The Great Wall is much narrower than that."
+       }
+      ],
+      "caption": "A slider for height above the ground that tells you how wide a thing must be for sharp human eyes to tell it apart."
+     },
+     "do": "Slide the height from the ground up to 400 km, the height of a space station. Read what changes.",
+     "see": "The higher you go, the wider something must be to be seen at all. These numbers are for a person with sharp sight, looking straight down in clear weather. A very dark thin line, like a power cable, can sometimes be noticed even when narrower, so what colour the thing is matters as well as its width. The wall is the colour of its land, which makes it harder still."
+    },
+    {
+     "type": "know",
+     "title": "Why a false fact can live so long",
+     "text": "A false fact lives when it is surprising, simple and easy to repeat, and when it is hard to check. 'You use only ten percent of your brain' sounds like a secret you could unlock. It also grew from half-true stories, and then nobody who repeated it checked.\n\nHere is what we know. Ten percent of the brain: brain scans over a day show that nearly all parts of the brain are busy at some time, and damage to even a small part causes real problems. The brain is only about 2 percent of the body's weight and uses roughly a fifth of its energy, which would be a strange waste if 90 percent sat idle.\n\nGoldfish: they are someones, not simple machines. In careful experiments they learned to find food, to tell times and places apart, and to remember for at least weeks. People once assumed a small fish could not learn, and the idea stuck. The Great Wall: see the slider. And a quick extra: the 'tongue map' that says sweet is tasted only at the tip and bitter at the back is also wrong. All the tastes can be noticed over the whole tongue. It grew from a small German study from 1901 that was misread and then copied from book to book.\n\nA useful habit: when a fact is thrilling and 'everyone knows' it, check it twice.",
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "math",
+     "title": "How wide must a thing be to be seen?",
+     "text": "Sharp human eyes can just tell apart two points when the angle between them is about one arcminute, which is one sixtieth of a degree. That is about the same as saying a thing must be about 1 part in 3,438 of its distance across. So: width needed = distance divided by 3,438.",
+     "worked": [
+      {
+       "t": "The space station is about 400 km above the ground. Change to metres.",
+       "eq": "400 km = 400,000 m"
+      },
+      {
+       "t": "Divide by 3,438.",
+       "eq": "400,000 ÷ 3,438 ≈ 116 m"
+      },
+      {
+       "t": "Take a stretch of the Great Wall about 6 metres wide. How many times narrower than 116 m is it?",
+       "eq": "116 ÷ 6 ≈ 19 times"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M10 30L118 24"
+       ],
+       [
+        "thin",
+        "M10 30L118 36"
+       ],
+       [
+        "paper",
+        "M116 22H120V38H116Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        20,
+        "eye"
+       ],
+       [
+        110,
+        50,
+        "wall"
+       ],
+       [
+        60,
+        10,
+        "not to scale"
+       ]
+      ],
+      "caption": "A thin pointed wedge from an eye on the left to a small wall on the right. The picture is not to scale: the real angle is far smaller."
+     },
+     "ask": [
+      {
+       "q": "A person looks from an aeroplane 10 km up. How wide must a thing be to be told apart?",
+       "a": "About 3 metres",
+       "hint": "10 km is 10,000 m. Divide 10,000 by 3,438."
+      },
+      {
+       "q": "At 100 km, what width?",
+       "a": "About 29 metres",
+       "hint": "100,000 ÷ 3,438."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Suzana Herculano-Houzel",
+     "when": "2009",
+     "where": "Brazil",
+     "text": "For many years books said the human brain has 100 billion brain cells, called neurons. Nobody had counted. It was a round number that was copied from book to book. Suzana Herculano-Houzel, a Brazilian scientist, worked out a way to count: she turned a brain into a soup of cell centres and counted samples of it, like counting grains of rice in a spoon. Her result for the adult human brain was about 86 billion. A famous number was replaced by a count.",
+     "credit": "She is one of the scientists who showed that a number can be repeated for decades without anyone having measured it."
+    },
+    {
+     "type": "history",
+     "title": "A myth older than spaceflight",
+     "text": "People were saying that the Great Wall of China could be seen from far away in the 1930s, before any person had left the Earth. The claim could not be checked, because no one could go and look. It was repeated for decades. When people did go into orbit, astronauts could finally check, and the answer came back: not with the eyes alone. This is how many myths end, not with an argument, but when a way to check finally arrives.",
+     "when": "1930s to 2003"
+    },
+    {
+     "type": "open",
+     "q": "What is the best way to correct a false fact so that it stays corrected?",
+     "views": [
+      {
+       "who": "Stephan Lewandowsky and John Cook, authors of 'The Debunking Handbook'",
+       "view": "Lead with the true fact, warn clearly that a myth is coming, say why the myth is false, and explain why the myth seemed true. Do not just repeat the myth."
+      },
+      {
+       "who": "Some memory researchers",
+       "view": "A correction can fade with time while the myth returns, so corrections may need repeating. How long corrections last is still being studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a Myth Card for one myth from today. On one side draw and write the myth. On the other write the true fact, how we know it, and who found it out. Put your table from the family survey in your book.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "n": 3,
+   "title": "How do we know a number?",
+   "question": "Someone says a number, how tall, how far, how many seconds. How can they know it, and how sure can they be?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask three people to measure the width of a table by laying one hand down after another along it, using hand spans. You will get three different numbers, even if everyone is careful. Hands are different sizes, and everyone starts and stops a little differently. So what does it mean to say 'the table is 7 spans wide'? Today you find out how numbers are made, and how much to trust them.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M10 10H120V20H10Z"
+       ],
+       [
+        "thin",
+        "M10 28L60 28"
+       ],
+       [
+        "thin",
+        "M10 26L10 30"
+       ],
+       [
+        "thin",
+        "M60 26L60 30"
+       ],
+       [
+        "thin",
+        "M10 38L66 38"
+       ],
+       [
+        "thin",
+        "M10 36L10 40"
+       ],
+       [
+        "thin",
+        "M66 36L66 40"
+       ],
+       [
+        "thin",
+        "M10 48L55 48"
+       ],
+       [
+        "thin",
+        "M10 46L10 50"
+       ],
+       [
+        "thin",
+        "M55 46L55 50"
+       ]
+      ],
+      "text": [
+       [
+        90,
+        32,
+        "me: 7 spans"
+       ],
+       [
+        95,
+        42,
+        "Appa: 6"
+       ],
+       [
+        82,
+        54,
+        "Ammu: 8"
+       ],
+       [
+        65,
+        6,
+        "one table"
+       ]
+      ],
+      "caption": "A table above and three lines of different lengths below it, showing three different hand-span measurements of the same table."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Time ten swings, five times",
+     "need": "A string about 50 cm long, a washer, key or small weight, tape, a table edge, and a clock or phone showing seconds.",
+     "steps": [
+      {
+       "t": "Tie the weight to one end of the string. Tape the other end to the edge of a table so the weight hangs free and does not touch the floor."
+      },
+      {
+       "t": "Pull the weight back about the width of your hand to one side and let it go. One swing is out and back again to the same place. Count ten swings and time them with the clock. Write the time."
+      },
+      {
+       "t": "Do this five times. Let a helper time with the clock while you count, so you can look at the swing."
+      },
+      {
+       "t": "Look at your five numbers. Are they exactly the same?"
+      }
+     ],
+     "record": [
+      {
+       "k": "t1",
+       "label": "Time for ten swings, try 1",
+       "unit": "s"
+      },
+      {
+       "k": "t2",
+       "label": "Try 2",
+       "unit": "s"
+      },
+      {
+       "k": "t3",
+       "label": "Try 3",
+       "unit": "s"
+      },
+      {
+       "k": "t4",
+       "label": "Try 4",
+       "unit": "s"
+      },
+      {
+       "k": "t5",
+       "label": "Try 5",
+       "unit": "s"
+      }
+     ],
+     "safety": "Use a light weight, a washer or a small key, and keep faces away from the swing."
+    },
+    {
+     "type": "predict",
+     "q": "Will your five times be exactly the same?",
+     "options": [
+      "Yes, the same swing takes the same time",
+      "No, they will differ by a little",
+      "No, they will differ by a lot"
+     ],
+     "answer": 1,
+     "why": "They will differ by a little. The swing itself takes nearly the same time each go. The small differences come from you: starting the clock a fraction of a second late, stopping it a fraction early. Every measurement has a little wobble like this. It does not mean you did it badly. It means measuring is something people do, and people are not perfect clocks."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "swing",
+      "length": [
+       0.2,
+       2,
+       1
+      ]
+     },
+     "do": "Slide the length of the string from short to long and watch the swing counter. Compare how many swings happen in ten seconds for a short string and a long one.",
+     "see": "A longer string makes a slower swing. A string 4 times as long swings about half as fast. That is why a short pendulum ticks quickly and a long one swings lazily, and why clocks with pendulums need the length set carefully."
+    },
+    {
+     "type": "know",
+     "title": "A number is a measurement plus a wobble",
+     "text": "Every measured number has some wobble. It comes from the tool, such as a ruler with marks only every millimetre, and from the person using it. Good scientists do three things about this.\n\nFirst, they repeat the measurement, as you did five times. Second, they time many swings at once, as you did ten, so the little starting error is spread out and counts for less. Third, they report the number with its wobble: 'between 15.8 and 16.3 seconds for ten swings', not just one number as if it were perfect.\n\nTwo words help. A set of measurements is close together when the wobble is small, and it is close to the truth when they land near the real value. You can have one without the other, like a clock that ticks steadily but runs fast. A number with no word about how it was measured is only half a fact.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "The middle and the spread",
+     "text": "To make one number from several, add them up and divide by how many there are. This is called the mean. To show the wobble, give the range: the smallest and the largest.",
+     "worked": [
+      {
+       "t": "Imagine five times for ten swings: 15.8, 16.1, 15.9, 16.3 and 15.9 seconds. Add them.",
+       "eq": "15.8 + 16.1 + 15.9 + 16.3 + 15.9 = 80.0"
+      },
+      {
+       "t": "Divide by 5 for the mean.",
+       "eq": "80.0 ÷ 5 = 16.0 s"
+      },
+      {
+       "t": "The range is from the smallest to the largest.",
+       "eq": "15.8 s to 16.3 s"
+      },
+      {
+       "t": "One swing is a tenth of ten swings.",
+       "eq": "16.0 ÷ 10 = 1.6 s per swing"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own five times {t1}, {t2}, {t3}, {t4} and {t5}. What is your mean? What is your range? What is the time for one swing?",
+       "a": "Your own numbers: add the five, divide by 5; range is smallest to largest; divide the mean by 10.",
+       "hint": "Add all five times first. Check your sum twice."
+      },
+      {
+       "q": "Why time ten swings rather than one?",
+       "a": "A start or stop error of a fraction of a second is the same size whether you time one swing or ten, but spread over ten swings it is only a tenth as large for each swing.",
+       "hint": "The error from pressing the clock a little late does not grow with the number of swings."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Eratosthenes of Cyrene",
+     "when": "about 240 BCE",
+     "where": "Alexandria, Egypt",
+     "text": "Eratosthenes was a head of the great library in Alexandria. He heard that at noon on midsummer day in the city of Syene, now Aswan, the Sun shone straight down a deep well, so the sun was overhead there. In Alexandria on that same day, a stick still cast a short shadow, about one fiftieth of a full circle. He reasoned that the Earth is round, so the difference in the shadow must come from the curve of the Earth between the two cities. If one fiftieth of a circle is the distance between them, the whole circle is fifty times that distance. He used the travel distance of about 5,000 stadia and got about 250,000 stadia around the Earth. We are not sure exactly how long his stadion was, so we cannot say how close he got, but it was a very good answer for sticks, shadows and travel distances.",
+     "credit": "The distance between the two cities came from surveyors and travellers who measured it, and their names are mostly lost."
+    },
+    {
+     "type": "history",
+     "title": "Hands, fingers and a metre",
+     "text": "Before common units, people measured with the body. Sanskrit texts name the angula, a finger's width, and the hasta, a forearm or hand, and Tamil measurement words include the adi, a foot, and the muzham, a forearm. The trouble is that bodies differ, so a trader and a buyer could argue. In the 1790s France chose a metre as a fixed length, and in 1983 the metre was defined by how far light travels in a very small slice of a second, so anyone anywhere can find the same length. India moved to metric measures in the late 1950s.",
+     "when": "before 1790 to the 1950s"
+    },
+    {
+     "type": "open",
+     "q": "How fast is the Universe growing? Two good ways of measuring give slightly different answers.",
+     "views": [
+      {
+       "who": "Adam Riess and his team",
+       "view": "Measuring distances to exploding stars and nearby stars gives a faster expansion rate, around 73 in the usual units."
+      },
+      {
+       "who": "The scientists who study the oldest light in the sky, the cosmic microwave background",
+       "view": "Their way gives a slower rate, around 67 or 68, and they are very careful too."
+      },
+      {
+       "who": "Wendy Freedman and her team",
+       "view": "Using another way, they find a value between the two. Whether the gap comes from small errors or from something new in physics is not known yet."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write down your five times, your mean and your range. Then finish this sentence: 'I am fairly sure that ten swings take between ___ and ___ seconds.'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "guess",
+   "n": 4,
+   "title": "Guess like a scientist",
+   "question": "How many grains of rice are in a cup, or hairs on a head, if you cannot count them all?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "How many words are in your favourite book? How many bricks are in a wall of your house? You cannot count them all, and you do not need to. A scientist's guess is not a wild guess. It is built from small things you can count or know, multiplied up. Nobody expects it to be exactly right, but it should be about right.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 50,
+      "items": [
+       [
+        "dark",
+        "M8.3 12A1.7 1.7 0 1 0 11.7 12A1.7 1.7 0 1 0 8.3 12Z"
+       ],
+       [
+        "dark",
+        "M17.3 12A1.7 1.7 0 1 0 20.7 12A1.7 1.7 0 1 0 17.3 12Z"
+       ],
+       [
+        "dark",
+        "M26.3 12A1.7 1.7 0 1 0 29.7 12A1.7 1.7 0 1 0 26.3 12Z"
+       ],
+       [
+        "dark",
+        "M35.3 12A1.7 1.7 0 1 0 38.7 12A1.7 1.7 0 1 0 35.3 12Z"
+       ],
+       [
+        "dark",
+        "M44.3 12A1.7 1.7 0 1 0 47.7 12A1.7 1.7 0 1 0 44.3 12Z"
+       ],
+       [
+        "dark",
+        "M53.3 12A1.7 1.7 0 1 0 56.7 12A1.7 1.7 0 1 0 53.3 12Z"
+       ],
+       [
+        "dark",
+        "M62.3 12A1.7 1.7 0 1 0 65.7 12A1.7 1.7 0 1 0 62.3 12Z"
+       ],
+       [
+        "dark",
+        "M71.3 12A1.7 1.7 0 1 0 74.7 12A1.7 1.7 0 1 0 71.3 12Z"
+       ],
+       [
+        "dark",
+        "M8.3 21A1.7 1.7 0 1 0 11.7 21A1.7 1.7 0 1 0 8.3 21Z"
+       ],
+       [
+        "dark",
+        "M17.3 21A1.7 1.7 0 1 0 20.7 21A1.7 1.7 0 1 0 17.3 21Z"
+       ],
+       [
+        "dark",
+        "M26.3 21A1.7 1.7 0 1 0 29.7 21A1.7 1.7 0 1 0 26.3 21Z"
+       ],
+       [
+        "dark",
+        "M35.3 21A1.7 1.7 0 1 0 38.7 21A1.7 1.7 0 1 0 35.3 21Z"
+       ],
+       [
+        "dark",
+        "M44.3 21A1.7 1.7 0 1 0 47.7 21A1.7 1.7 0 1 0 44.3 21Z"
+       ],
+       [
+        "dark",
+        "M53.3 21A1.7 1.7 0 1 0 56.7 21A1.7 1.7 0 1 0 53.3 21Z"
+       ],
+       [
+        "dark",
+        "M62.3 21A1.7 1.7 0 1 0 65.7 21A1.7 1.7 0 1 0 62.3 21Z"
+       ],
+       [
+        "dark",
+        "M71.3 21A1.7 1.7 0 1 0 74.7 21A1.7 1.7 0 1 0 71.3 21Z"
+       ],
+       [
+        "dark",
+        "M8.3 30A1.7 1.7 0 1 0 11.7 30A1.7 1.7 0 1 0 8.3 30Z"
+       ],
+       [
+        "dark",
+        "M17.3 30A1.7 1.7 0 1 0 20.7 30A1.7 1.7 0 1 0 17.3 30Z"
+       ],
+       [
+        "dark",
+        "M26.3 30A1.7 1.7 0 1 0 29.7 30A1.7 1.7 0 1 0 26.3 30Z"
+       ],
+       [
+        "dark",
+        "M35.3 30A1.7 1.7 0 1 0 38.7 30A1.7 1.7 0 1 0 35.3 30Z"
+       ],
+       [
+        "dark",
+        "M44.3 30A1.7 1.7 0 1 0 47.7 30A1.7 1.7 0 1 0 44.3 30Z"
+       ],
+       [
+        "dark",
+        "M53.3 30A1.7 1.7 0 1 0 56.7 30A1.7 1.7 0 1 0 53.3 30Z"
+       ],
+       [
+        "dark",
+        "M62.3 30A1.7 1.7 0 1 0 65.7 30A1.7 1.7 0 1 0 62.3 30Z"
+       ],
+       [
+        "dark",
+        "M71.3 30A1.7 1.7 0 1 0 74.7 30A1.7 1.7 0 1 0 71.3 30Z"
+       ],
+       [
+        "red",
+        "M2 2L94 2L94 36L2 36L2 2"
+       ]
+      ],
+      "text": [
+       [
+        50,
+        46,
+        "count a few, then multiply"
+       ]
+      ],
+      "caption": "A small grid of grains inside a red outline, labelled count a few, then multiply."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Rice in a cup",
+     "need": "Raw rice or dal, a teaspoon, a cup, a plate.",
+     "steps": [
+      {
+       "t": "Level one teaspoon of rice onto a plate. Spread the grains out. Count them in groups of ten and write the number."
+      },
+      {
+       "t": "Do it a second time with another teaspoon. Do your two numbers match?"
+      },
+      {
+       "t": "Now fill the cup using the teaspoon. Count how many level teaspoons fill the cup."
+      },
+      {
+       "t": "Multiply: grains per teaspoon × teaspoons per cup. That is your estimate."
+      },
+      {
+       "t": "Check your estimate: count one more teaspoon of rice. Is it far from your first count? If it is, your estimate could be a little off in either direction."
+      }
+     ],
+     "record": [
+      {
+       "k": "grainsSpoon",
+       "label": "Grains in one teaspoon",
+       "unit": "grains"
+      },
+      {
+       "k": "spoons",
+       "label": "Teaspoons that fill the cup",
+       "unit": "teaspoons"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "About how many grains of rice are in a cup?",
+     "options": [
+      "About 300",
+      "Several thousand",
+      "About half a million"
+     ],
+     "answer": 1,
+     "why": "Several thousand, usually between five and ten thousand depending on the rice. A grain is very small and a cup holds a lot of them. Check against your own number. If you guessed 300, you probably felt that counting that many would be easy, and the trick is that 'a lot of small things' is bigger than it feels."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🌾",
+      "total": 40,
+      "pick": "Tap each grain and count them in groups of five"
+     },
+     "do": "Count the grains by tapping them in groups of five. Say the running total out loud.",
+     "see": "Counting in groups is quicker and you lose your place less often. Estimation works the same way: count a small group, then repeat the group many times."
+    },
+    {
+     "type": "know",
+     "title": "Breaking a big question into small ones",
+     "text": "The physicist Enrico Fermi (1901 to 1954) loved questions that sound impossible, such as 'how many piano tuners are there in a city?', and showed his students how to get close by breaking them into pieces they could guess. This is now called a Fermi question.\n\nThe steps: write down what you want. Split it into parts you can count or reasonably guess. Round every part to an easy number. Multiply or add. Then say 'about'. Some parts you guess too high and some too low, and these mistakes often cancel each other out, so the answer lands closer than you would expect.\n\nHere is the honest part: a Fermi answer is a range, not a fact. If you can check it, check it. If two people get very different answers, find which part they guessed differently. The disagreement tells you what to look up.",
+     "unit": "sci.how-we-know.asking-questions"
+    },
+    {
+     "type": "math",
+     "title": "Big numbers: lakh, crore and more",
+     "text": "In India we count in lakhs and crores. One lakh is 100,000 and one crore is 100 lakh, that is 10,000,000. Other countries say a million for ten lakh and a billion for a hundred crore. Time is a good way to feel big numbers, because a day has 86,400 seconds.",
+     "worked": [
+      {
+       "t": "Suppose Imran counted 160 grains in a teaspoon, and 40 teaspoons fill his cup.",
+       "eq": "160 × 40 = 6,400 grains"
+      },
+      {
+       "t": "How many cups hold about a lakh of grains?",
+       "eq": "100,000 ÷ 6,400 ≈ 16 cups"
+      },
+      {
+       "t": "A million seconds, how many days?",
+       "eq": "1,000,000 ÷ 86,400 ≈ 11.6 days"
+      },
+      {
+       "t": "A billion seconds, how many years? A year is about 31,500,000 seconds.",
+       "eq": "1,000,000,000 ÷ 31,500,000 ≈ 32 years"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many hours is one lakh seconds?",
+       "a": "About 28 hours, a bit more than a day",
+       "hint": "100,000 seconds ÷ 3,600 seconds in an hour."
+      },
+      {
+       "q": "How many days is one crore seconds?",
+       "a": "About 116 days, almost four months",
+       "hint": "10,000,000 ÷ 86,400."
+      },
+      {
+       "q": "Use your own numbers {grainsSpoon} and {spoons}. How many grains in your cup, and how many cups for a lakh?",
+       "a": "Multiply your two numbers; divide 100,000 by your answer.",
+       "hint": "Round to easy numbers first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Shakuntala Devi",
+     "when": "born 1929, died 2013",
+     "where": "Bengaluru, India",
+     "text": "Shakuntala Devi was famous across the world for working out very large sums in her head. She began showing numbers to audiences as a child, and she did not have a long formal schooling. A record book entry in 1982 recorded her multiplying two 13-digit numbers in her head in seconds. She wrote books of puzzles and maths for children, and wanted people to enjoy numbers. Her work was exact calculation, the opposite of a guess, and it is good to know both skills: the sum you can work out and the guess you can make when no sum is possible.",
+     "credit": "Her talent was not given a classroom. A person with no formal training can still be among the best in the world at a skill."
+    },
+    {
+     "type": "history",
+     "title": "Where our numbers came from",
+     "text": "The way we write numbers, with ten digits and a place for each, and a zero to hold an empty place, was worked out in India. The mathematician Brahmagupta, in the year 628, wrote clear rules for using zero. Arab scholars such as al-Khwarizmi explained the system in Arabic, and from there it spread to Europe. Old Indian texts also name very large numbers, with words for powers of ten that go far past a crore. When you say 'lakh' and 'crore', you are using words that go back to old Sanskrit.",
+     "when": "about 628 CE and before"
+    },
+    {
+     "type": "open",
+     "q": "How many kinds of living things are there on Earth?",
+     "views": [
+      {
+       "who": "Terry Erwin (1982) and others who counted insects on tropical trees",
+       "view": "After counting beetles on a few trees, he estimated tens of millions of kinds of insects and similar animals. Later estimates were lower."
+      },
+      {
+       "who": "Camilo Mora and colleagues (2011)",
+       "view": "A well-known estimate was about 8.7 million kinds of animals, plants, fungi and similar living things, of which only between one and two million have been named. Other scientists thought it too high or too low. Nobody knows. Estimating is the best we can do."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make your own Fermi question: 'How many ___ are there in ___?' Write the parts you will count or guess, do the multiplication, and write your estimate with the word 'about'. Then if you can, count or look up the real number and see how close you were.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "n": 5,
+   "title": "Is it true? Checking a claim",
+   "question": "A claim sounds sure. What can I do, step by step, to find out whether it is true?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Which is the tallest mountain on Earth? Most people say Mount Everest. But a scientist might say Mauna Kea, in Hawaii. Both can be right, because the words 'tallest' and 'highest' can mean different things. Everest is the highest above the sea. Mauna Kea, measured from its base on the sea floor, is more than ten kilometres tall. Before you check whether a claim is true, check what its words mean.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 86,
+      "items": [
+       [
+        "thin",
+        "M2 50L128 50"
+       ],
+       [
+        "paper",
+        "M10 50L30 8L50 50L10 50"
+       ],
+       [
+        "soft",
+        "M75 78L100 30L125 78L75 78"
+       ],
+       [
+        "thin",
+        "M30 8L30 2"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        62,
+        "Everest"
+       ],
+       [
+        30,
+        70,
+        "highest above sea"
+       ],
+       [
+        100,
+        84,
+        "Mauna Kea"
+       ],
+       [
+        100,
+        20,
+        "tallest from its base"
+       ],
+       [
+        116,
+        46,
+        "sea"
+       ]
+      ],
+      "caption": "Two mountains. Everest rises high above the line of the sea. Mauna Kea mostly sits below the sea line, on the sea floor, with only its top above water."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Be the fact-checker",
+     "need": "A claim to check, two different sources (for example a book or atlas, an older person who knows, a grown-up's search), paper and pencil.",
+     "steps": [
+      {
+       "t": "Choose a claim. For example: 'The Ganga is the longest river in India.' Or choose a claim from a snack packet, a book or something your friends say."
+      },
+      {
+       "t": "Write the claim in your exact words. Underline words that could mean two things, like 'longest' or 'biggest'."
+      },
+      {
+       "t": "Look up the claim in the first source. Write what it says, who wrote it, and the date."
+      },
+      {
+       "t": "Look it up in a second source that is not copied from the first. Write what it says."
+      },
+      {
+       "t": "Compare. Do they agree? If not, write one reason they could differ, such as a different date, a different way of measuring, or a mistake."
+      }
+     ],
+     "record": [
+      {
+       "k": "claim",
+       "label": "The claim",
+       "unit": ""
+      },
+      {
+       "k": "src1",
+       "label": "What source 1 says",
+       "unit": ""
+      },
+      {
+       "k": "src2",
+       "label": "What source 2 says",
+       "unit": ""
+      },
+      {
+       "k": "agree",
+       "label": "Do they agree? (yes, partly, no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two good books give the length of a river as 2,500 km and 2,525 km. What is the most likely reason they differ?",
+     "options": [
+      "One author is lying",
+      "They measured or rounded in slightly different ways",
+      "The river grows by a few kilometres every day"
+     ],
+     "answer": 1,
+     "why": "They almost certainly measured or rounded a little differently. A river's length depends on where you say it starts, how carefully you follow every bend, and when you measured, since rivers shift their course over years. A small difference like this is not a lie and not a mistake. It is the wobble you met in the measuring session. A big difference, like 2,500 against 250, is a different matter, and that one would need hunting down."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many separate sources found this fact on their own",
+      "min": 1,
+      "max": 5,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One source. It may be right, but you cannot tell. Be careful."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Two sources, but are they truly separate? If the second only copied the first, you still have one."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "Three or more people or groups who each measured or looked on their own and agree. Now the fact is strong. Scientists call this repeating a finding."
+       }
+      ],
+      "caption": "A slider for the number of separate sources, and what it means for how sure you can be."
+     },
+     "do": "Slide from one source up to five. Read how sure you can be at each number.",
+     "see": "Five copies of one rumour are still one rumour. What matters is how many people found out separately. That is why scientists ask others to repeat their work."
+    },
+    {
+     "type": "know",
+     "title": "Six questions for any claim",
+     "text": "Who says this, and do they know about it? How do they know, did they see it, measure it, or hear it? Can I find it in a second source that did not copy the first? What exactly do the words mean, for example 'tallest' or 'highest'? When was it found, and could it have changed? And how do I feel about it: does it make me very excited or very angry? A claim that makes you feel strongly is the one to check twice, because feelings make us share before we look.\n\nBeing on a screen or in print or on a poster does not make a claim true. Nor does it make it false. A plain, checkable claim with a name, a date and a way to check is worth much more than a grand one with none.\n\nHere is what we know: no check is perfect, and sometimes two good sources really do disagree. Then the honest thing is to say 'sources differ' and tell how.\n\nA word about where a famous fact came from. The height of Everest was worked out by the Great Trigonometrical Survey of India, which measured mountains by sighting angles from far away. In 1852 the Bengali mathematician Radhanath Sikdar, a computer in the survey, is credited with finding that a peak then called Peak XV was higher than any other known. In 1865 it was named Everest, after the survey's former head, George Everest, though the mountain already had names: Chomolungma in Tibetan and Sagarmatha in Nepali. At the time of writing the height agreed by Nepal and China in 2020 is about 8,849 metres.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "math",
+     "title": "Does it add up?",
+     "text": "A quick way to catch a false claim is to see whether its own numbers fit together. Multiply or add the parts and see whether you get the total.",
+     "worked": [
+      {
+       "t": "A packet says: 'Net weight 500 g. Contains 20 biscuits of 30 g each.' Multiply.",
+       "eq": "20 × 30 = 600 g"
+      },
+      {
+       "t": "600 g is more than 500 g, so the packet's numbers cannot all be right.",
+       "eq": "600 > 500"
+      },
+      {
+       "t": "A friend says: 'I walked 30 km in 4 hours at 5 km an hour.' Check.",
+       "eq": "5 × 4 = 20 km, not 30"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A box says '12 pencils, 15 g each, total 150 g'. Does that add up?",
+       "a": "No: 12 × 15 = 180, not 150",
+       "hint": "Multiply 12 by 15."
+      },
+      {
+       "q": "A sign says the river is 2,500 km and that it takes a boat going 10 km an hour 200 hours to go the whole way. Does that fit?",
+       "a": "No: 10 × 200 = 2,000 km, not 2,500",
+       "hint": "Distance is speed times time."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Katherine Johnson",
+     "when": "1918 to 2020",
+     "where": "Hampton, Virginia, USA",
+     "text": "Katherine Johnson was a mathematician at the US space agency NASA. She worked out the paths of spacecraft by hand. When astronaut John Glenn was about to become the first American to go round the Earth in 1962, new electronic computers had worked out his path. He asked for her by name to check the numbers by hand, and was ready to go once she agreed they were right. She had checked, and they were. Checking a result a second, independent way is how we know.",
+     "credit": "She and other Black women who worked as human computers were kept in separate rooms because of the laws of their time. Their names were largely unknown for decades, until a book and film called 'Hidden Figures' told their story."
+    },
+    {
+     "type": "people",
+     "who": "C. V. Raman",
+     "when": "1888 to 1970",
+     "where": "Kolkata and Bengaluru, India",
+     "text": "On a ship back from England in 1921, Raman looked at the deep blue of the sea. The common answer in books was that the sea is blue because it mirrors the blue sky. He tested this with a small prism and found that the sea's own water was scattering light, so the sky's mirror was not the whole story. Today we also know that water takes red light in more than blue, which helps too. He did not accept an easy answer just because it was in the books. In 1928 his work on how light scatters in a liquid led to the Raman effect, and in 1930 he won the Nobel Prize in Physics.",
+     "credit": "His student K. S. Krishnan did the careful experiments with him in 1928, and only Raman received the prize."
+    },
+    {
+     "type": "open",
+     "q": "How do we know whether a scientific result is true when only one lab has found it?",
+     "views": [
+      {
+       "who": "Brian Nosek and the Open Science Collaboration",
+       "view": "In 2015 they repeated 100 psychology studies and fewer than half gave the same result. Repeating work is how science stays honest."
+      },
+      {
+       "who": "Daniel Gilbert and colleagues",
+       "view": "They argued that some of the repeats were not exactly like the original, so the low number did not prove that the original studies were poor. Both groups agree that checking matters. How to do it best is still argued."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a Fact-Check Card for one claim: the claim in exact words, the two sources, whether they agree, which words you looked at closely, and a verdict: true, false, partly true, or 'sources differ'.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "n": 6,
+   "title": "How does a brain keep a fact?",
+   "question": "Why do I remember some things forever and forget others by lunchtime?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of one thing you have known for years, perhaps your own birthday or the way home. Now think of something you learnt last week and cannot find. Both went in through your eyes and ears. Today you find out what your brain does with a fact once it has arrived, and how to give it a better chance of staying.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M26 56C16 30 34 8 64 8C94 8 108 30 100 50L92 58L94 70L70 70L70 60C50 60 34 62 26 56Z"
+       ],
+       [
+        "soft",
+        "M58 34C52 32 66 28 74 34C78 38 76 44 70 44"
+       ],
+       [
+        "thin",
+        "M86 22L76 34"
+       ],
+       [
+        "thin",
+        "M30 22L48 24"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        16,
+        "deep inside:"
+       ],
+       [
+        100,
+        24,
+        "hippocampus"
+       ],
+       [
+        28,
+        16,
+        "thinking and planning"
+       ],
+       [
+        60,
+        76,
+        "head from the side"
+       ]
+      ],
+      "caption": "The side of a head with the brain inside. A curled shape deep in the middle is marked hippocampus, which helps make new memories. The front of the brain is marked thinking and planning."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The tray test",
+     "need": "A tray or cloth, 24 small things from around the home in two sets of 12 (for example, two sets of kitchen things), a cloth, a clock, paper, a pencil, and a helper.",
+     "steps": [
+      {
+       "t": "Set 1: a helper puts the first 12 things on the tray. Look for 30 seconds. They cover the tray. You write as many as you remember in 1 minute. Count how many you got."
+      },
+      {
+       "t": "Set 2: this time, look for 30 seconds and invent a silly story that links the 12 things in the order you see them (the spoon dances with the key, who rides on the bowl). Cover, write for 1 minute, count."
+      },
+      {
+       "t": "Next day, without looking, write all you can remember from either set. Count each separately."
+      },
+      {
+       "t": "To be fair, make sure both sets are equally easy: the same kind of objects. Ask a friend to try it with the sets in the opposite order, so the story set comes first."
+      }
+     ],
+     "record": [
+      {
+       "k": "plain",
+       "label": "Remembered without a story",
+       "unit": "things"
+      },
+      {
+       "k": "story",
+       "label": "Remembered with a story",
+       "unit": "things"
+      },
+      {
+       "k": "dayLaterPlain",
+       "label": "Next day, no-story set",
+       "unit": "things"
+      },
+      {
+       "k": "dayLaterStory",
+       "label": "Next day, story set",
+       "unit": "things"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Will the story help you remember more of the things?",
+     "options": [
+      "Fewer than without a story",
+      "About the same",
+      "More than without a story"
+     ],
+     "answer": 2,
+     "why": "Most people remember more with a story, because a story ties separate things together and gives each a place. But your own numbers decide. If you remembered more without a story, that is also a real result, and you can ask why: was the first set easier? Did you tire? That is how a fair test makes you ask better questions."
+    },
+    {
+     "type": "know",
+     "title": "A memory is built again each time",
+     "text": "A memory is not like a photograph kept in a drawer. Each time you remember, your brain rebuilds the memory from pieces, which is one reason two people remember the same day differently, and why your own memory changes a little each time you tell it.\n\nThere are several kinds. A new fact first sits in short-term memory, where you can keep only a handful of things at once. In 1956 the psychologist George Miller wrote that this was about seven things, and later scientists such as Nelson Cowan found it nearer four 'chunks', where a chunk can be a whole word or a whole phone number group. To keep a fact for longer, the brain strengthens the links between its cells, called neurons. Neurons are living cells, and they connect to each other at tiny junctions. When we learn, these connections change.\n\nSleep helps. The brain seems to go over what it learnt during sleep and settle it. How exactly it does this is still being studied. Here is what we know so far: repeating a fact over several days works much better than repeating it many times in one go.",
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "people",
+     "who": "Brenda Milner and Henry Molaison",
+     "when": "from 1955",
+     "where": "Montreal, Canada",
+     "text": "In 1953 a young man named Henry Molaison, who had very severe seizures, had parts of his brain deep on both sides removed, including most of the hippocampus. After this he could no longer make new memories of facts or events. He could talk, he could remember his childhood, but a conversation he had finished minutes ago was gone. The psychologist Brenda Milner, who began studying him in 1955, discovered something surprising: if he practised drawing while looking in a mirror, he got better day by day, though each day he said he had never done it before. This showed that the brain has separate memory systems, one for facts and events and one for skills.",
+     "credit": "For years the world knew him only as 'H.M.' to protect his privacy. He was a person who gave a great deal to science. Brenda Milner is a founder of the study of memory in the brain."
+    },
+    {
+     "type": "people",
+     "who": "Asima Chatterjee",
+     "when": "1917 to 2006",
+     "where": "Kolkata, India",
+     "text": "Asima Chatterjee studied plants and the medicines that can be made from them. She is widely described as the first Indian woman to receive a Doctor of Science from an Indian university, from the University of Calcutta in 1944. Her work on substances from plants, such as the vinca alkaloids, helped medicines for cancer, and she also worked on plant-based medicines for seizures like those that Henry Molaison had. The plants she studied are living beings with their own chemistry, and she learned from them with care.",
+     "credit": "She worked in a time when very few Indian women were allowed into science labs, and she became a professor and led a department."
+    },
+    {
+     "type": "open",
+     "q": "Where exactly in the brain is a memory kept?",
+     "views": [
+      {
+       "who": "Karl Lashley, a psychologist, 1920s to 1950",
+       "view": "He taught rats mazes, then removed parts of their brains, and could not find one place that held the memory. He concluded that memory is spread out over the brain."
+      },
+      {
+       "who": "Susumu Tonegawa's research group at MIT and others",
+       "view": "They have found groups of cells in mice, which they call engram cells, that seem to be needed for a particular memory, and by switching them on in mice they could bring back a memory. How a whole memory is spread across cells is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a table of your tray test results and a bar graph of the four numbers. Under it write what you think the results tell you, and one thing that might have made your test unfair.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "tricks",
+   "n": 7,
+   "title": "Tricks for remembering a hundred facts",
+   "question": "How do people remember whole poems and long lists? Could I?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Some families teach the Thirukkural, 1,330 two-line poems, and some children learn dozens or more by heart. Others know a whole song after one hearing, or the order of the months from a rhyme. People have used tricks for remembering for thousands of years. Today you test which tricks work, using facts you can check.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M6 18H32V40H6Z"
+       ],
+       [
+        "paper",
+        "M40 18H66V40H40Z"
+       ],
+       [
+        "paper",
+        "M74 18H100V40H74Z"
+       ],
+       [
+        "paper",
+        "M108 18H126V40H108Z"
+       ],
+       [
+        "red",
+        "M33 29L39 29M36.7 27.9L39 29L36.7 30.1"
+       ],
+       [
+        "red",
+        "M67 29L73 29M70.7 27.9L73 29L70.7 30.1"
+       ],
+       [
+        "red",
+        "M101 29L107 29M104.7 27.9L107 29L104.7 30.1"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        50,
+        "door"
+       ],
+       [
+        53,
+        50,
+        "table"
+       ],
+       [
+        87,
+        50,
+        "tap"
+       ],
+       [
+        117,
+        50,
+        "bed"
+       ],
+       [
+        65,
+        10,
+        "walk through a place you know"
+       ]
+      ],
+      "caption": "Four boxes in a row: door, table, tap, bed, joined by arrows. A walk through a place you know, where each stop holds one fact to remember."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ten facts, two ways, and a next-day test",
+     "need": "An atlas or a trusted list of states and capitals, paper cut into 10 cards (folded and torn is fine), a cup, a clock.",
+     "steps": [
+      {
+       "t": "Check these ten from an atlas or a trusted list and write each as a card, state on one side, capital on the other: Tamil Nadu, Chennai. Kerala, Thiruvananthapuram. Karnataka, Bengaluru. Maharashtra, Mumbai. West Bengal, Kolkata. Assam, Dispur. Odisha, Bhubaneswar. Manipur, Imphal. Gujarat, Gandhinagar. Rajasthan, Jaipur."
+      },
+      {
+       "t": "Put the cards face down in a cup and pull out five without looking. These five you will learn by repeating them aloud ten times each. The other five you learn with a story or a walk through your home: put each capital at a different place at home and picture it."
+      },
+      {
+       "t": "After 10 minutes of other things, test yourself on all ten, writing what you remember. Score each set."
+      },
+      {
+       "t": "The next day, test yourself again. Then again in three days. Score each time."
+      }
+     ],
+     "record": [
+      {
+       "k": "saidAloud",
+       "label": "Right after, said-aloud set (out of 5)",
+       "unit": ""
+      },
+      {
+       "k": "placed",
+       "label": "Right after, home-walk set (out of 5)",
+       "unit": ""
+      },
+      {
+       "k": "nextDayAloud",
+       "label": "Next day, said-aloud set (out of 5)",
+       "unit": ""
+      },
+      {
+       "k": "nextDayPlaced",
+       "label": "Next day, home-walk set (out of 5)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You have 30 minutes to learn ten facts for a test a week away. Which plan will leave you remembering more?",
+     "options": [
+      "One 30-minute sitting",
+      "Three 10-minute sittings on three different days",
+      "They are exactly the same"
+     ],
+     "answer": 1,
+     "why": "Three sittings spread out. This has been tested again and again since the 1880s, and the spacing effect is one of the best-known results in the study of memory. Each time you look again just as the memory is fading, your brain has to work to bring it back, and that work makes it stick."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 84,
+      "label": "Days since you learned it",
+      "min": 0,
+      "max": 60,
+      "start": 0,
+      "unit": "days",
+      "items": [
+       [
+        "paper",
+        "M10 12L114 12L114 64L10 64Z",
+        "M10 12L114 12L114 64L10 64Z"
+       ],
+       [
+        "cut",
+        "M10 12L10.9 26.7L11.7 37.3L11.7 12L12.6 18.9L13.5 24.9L14.3 30.1L15.2 34.6L15.2 12L16.1 15.2L16.9 18.1L17.8 20.9L18.7 23.5L19.5 26L20.4 28.3L21.3 30.4L22.1 32.5L22.1 12L23 13.4L23.9 14.8L24.7 16.2L25.6 17.5L26.5 18.7L27.3 20L28.2 21.2L29.1 22.4L29.9 23.5L30.8 24.6L31.7 25.7L32.5 26.7L33.4 27.8L34.3 28.8L35.1 29.7L36 30.7L36 12L36.9 12.6L37.7 13.3L38.6 13.9L39.5 14.5L40.3 15.2L41.2 15.8L42.1 16.4L42.9 16.9L43.8 17.5L44.7 18.1L45.5 18.7L46.4 19.2L47.3 19.8L48.1 20.3L49 20.9L49.9 21.4L50.7 22L51.6 22.5L52.5 23L53.3 23.5L54.2 24L55.1 24.5L55.9 25L56.8 25.5L57.7 26L58.5 26.4L59.4 26.9L60.3 27.4L61.1 27.8L62 28.3L62 12L62.9 12.3L63.7 12.6L64.6 12.9L65.5 13.1L66.3 13.4L67.2 13.7L68.1 14L68.9 14.3L69.8 14.5L70.7 14.8L71.5 15.1L72.4 15.4L73.3 15.6L74.1 15.9L75 16.2L75.9 16.4L76.7 16.7L77.6 16.9L78.5 17.2L79.3 17.5L80.2 17.7L81.1 18L81.9 18.2L82.8 18.5L83.7 18.7L84.5 19L85.4 19.2L86.3 19.5L87.1 19.7L88 20L88.9 20.2L89.7 20.5L90.6 20.7L91.5 21L92.3 21.2L93.2 21.4L94.1 21.7L94.9 21.9L95.8 22.1L96.7 22.4L97.5 22.6L98.4 22.8L99.3 23L100.1 23.3L101 23.5L101.9 23.7L102.7 23.9L103.6 24.2L104.5 24.4L105.3 24.6L106.2 24.8L107.1 25L107.9 25.3L108.8 25.5L109.7 25.7L110.5 25.9L111.4 26.1L112.3 26.3L113.1 26.5L114 26.7",
+        "M10 12L10.9 26.7L11.7 37.3L11.7 12L12.6 18.9L13.5 24.9L14.3 30.1L15.2 34.6L15.2 12L16.1 15.2L16.9 18.1L17.8 20.9L18.7 23.5L19.5 26L20.4 28.3L21.3 30.4L22.1 32.5L22.1 12L23 13.4L23.9 14.8L24.7 16.2L25.6 17.5L26.5 18.7L27.3 20L28.2 21.2L29.1 22.4L29.9 23.5L30.8 24.6L31.7 25.7L32.5 26.7L33.4 27.8L34.3 28.8L35.1 29.7L36 30.7L36 12L36.9 12.6L37.7 13.3L38.6 13.9L39.5 14.5L40.3 15.2L41.2 15.8L42.1 16.4L42.9 16.9L43.8 17.5L44.7 18.1L45.5 18.7L46.4 19.2L47.3 19.8L48.1 20.3L49 20.9L49.9 21.4L50.7 22L51.6 22.5L52.5 23L53.3 23.5L54.2 24L55.1 24.5L55.9 25L56.8 25.5L57.7 26L58.5 26.4L59.4 26.9L60.3 27.4L61.1 27.8L62 28.3L62 12L62.9 12.3L63.7 12.6L64.6 12.9L65.5 13.1L66.3 13.4L67.2 13.7L68.1 14L68.9 14.3L69.8 14.5L70.7 14.8L71.5 15.1L72.4 15.4L73.3 15.6L74.1 15.9L75 16.2L75.9 16.4L76.7 16.7L77.6 16.9L78.5 17.2L79.3 17.5L80.2 17.7L81.1 18L81.9 18.2L82.8 18.5L83.7 18.7L84.5 19L85.4 19.2L86.3 19.5L87.1 19.7L88 20L88.9 20.2L89.7 20.5L90.6 20.7L91.5 21L92.3 21.2L93.2 21.4L94.1 21.7L94.9 21.9L95.8 22.1L96.7 22.4L97.5 22.6L98.4 22.8L99.3 23L100.1 23.3L101 23.5L101.9 23.7L102.7 23.9L103.6 24.2L104.5 24.4L105.3 24.6L106.2 24.8L107.1 25L107.9 25.3L108.8 25.5L109.7 25.7L110.5 25.9L111.4 26.1L112.3 26.3L113.1 26.5L114 26.7"
+       ],
+       [
+        "soft",
+        "M10 12L114 12L114 64L10 64Z",
+        "M114 12L114 12L114 64L114 64Z"
+       ],
+       [
+        "fold",
+        "M10 12L10.9 26.7L11.7 37.3L12.6 44.9L13.5 50.3L14.3 54.2L15.2 57L16.1 59L16.9 60.4L17.8 61.4L18.7 62.1L19.5 62.7L20.4 63L21.3 63.3L22.1 63.5L23 63.6L23.9 63.7L24.7 63.8L25.6 63.9L26.5 63.9L27.3 63.9L28.2 64L29.1 64L29.9 64L30.8 64L31.7 64L32.5 64L33.4 64L34.3 64L35.1 64L36 64L36.9 64L37.7 64L38.6 64L39.5 64L40.3 64L41.2 64L42.1 64L42.9 64L43.8 64L44.7 64L45.5 64L46.4 64L47.3 64L48.1 64L49 64L49.9 64L50.7 64L51.6 64L52.5 64L53.3 64L54.2 64L55.1 64L55.9 64L56.8 64L57.7 64L58.5 64L59.4 64L60.3 64L61.1 64L62 64L62.9 64L63.7 64L64.6 64L65.5 64L66.3 64L67.2 64L68.1 64L68.9 64L69.8 64L70.7 64L71.5 64L72.4 64L73.3 64L74.1 64L75 64L75.9 64L76.7 64L77.6 64L78.5 64L79.3 64L80.2 64L81.1 64L81.9 64L82.8 64L83.7 64L84.5 64L85.4 64L86.3 64L87.1 64L88 64L88.9 64L89.7 64L90.6 64L91.5 64L92.3 64L93.2 64L94.1 64L94.9 64L95.8 64L96.7 64L97.5 64L98.4 64L99.3 64L100.1 64L101 64L101.9 64L102.7 64L103.6 64L104.5 64L105.3 64L106.2 64L107.1 64L107.9 64L108.8 64L109.7 64L110.5 64L111.4 64L112.3 64L113.1 64L114 64",
+        "M10 12L10.9 26.7L11.7 37.3L12.6 44.9L13.5 50.3L14.3 54.2L15.2 57L16.1 59L16.9 60.4L17.8 61.4L18.7 62.1L19.5 62.7L20.4 63L21.3 63.3L22.1 63.5L23 63.6L23.9 63.7L24.7 63.8L25.6 63.9L26.5 63.9L27.3 63.9L28.2 64L29.1 64L29.9 64L30.8 64L31.7 64L32.5 64L33.4 64L34.3 64L35.1 64L36 64L36.9 64L37.7 64L38.6 64L39.5 64L40.3 64L41.2 64L42.1 64L42.9 64L43.8 64L44.7 64L45.5 64L46.4 64L47.3 64L48.1 64L49 64L49.9 64L50.7 64L51.6 64L52.5 64L53.3 64L54.2 64L55.1 64L55.9 64L56.8 64L57.7 64L58.5 64L59.4 64L60.3 64L61.1 64L62 64L62.9 64L63.7 64L64.6 64L65.5 64L66.3 64L67.2 64L68.1 64L68.9 64L69.8 64L70.7 64L71.5 64L72.4 64L73.3 64L74.1 64L75 64L75.9 64L76.7 64L77.6 64L78.5 64L79.3 64L80.2 64L81.1 64L81.9 64L82.8 64L83.7 64L84.5 64L85.4 64L86.3 64L87.1 64L88 64L88.9 64L89.7 64L90.6 64L91.5 64L92.3 64L93.2 64L94.1 64L94.9 64L95.8 64L96.7 64L97.5 64L98.4 64L99.3 64L100.1 64L101 64L101.9 64L102.7 64L103.6 64L104.5 64L105.3 64L106.2 64L107.1 64L107.9 64L108.8 64L109.7 64L110.5 64L111.4 64L112.3 64L113.1 64L114 64"
+       ],
+       [
+        "thin",
+        "M10 12V64H114M11.7 64V67M15.2 64V67M22.1 64V67M36 64V67M62 64V67",
+        "M10 12V64H114M11.7 64V67M15.2 64V67M22.1 64V67M36 64V67M62 64V67"
+       ]
+      ],
+      "text": [
+       [
+        11.733333333333334,
+        74,
+        "1"
+       ],
+       [
+        15.2,
+        74,
+        "3"
+       ],
+       [
+        22.133333333333333,
+        74,
+        "7"
+       ],
+       [
+        36.0,
+        74,
+        "15"
+       ],
+       [
+        62.0,
+        74,
+        "30"
+       ],
+       [
+        62,
+        10,
+        "how much you remember"
+       ]
+      ],
+      "caption": "How much of a fact you remember as days pass. A solid line jumps back up on each review day, marked by the numbers at the bottom, and then falls more slowly each time. A dashed line shows a fact never looked at again, which fades fast. The slider moves through the days. The shape is typical, not exact for any one person.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Day 0: you have just learned the fact. The dashed line shows what happens if you never look at it again: it fades fast."
+       },
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "Day 1: the first quick review, just as it is fading. The line jumps back up, and the next fade is slower."
+       },
+       {
+        "at": [
+         3,
+         6
+        ],
+        "say": "Day 3: a second review. It faded more slowly this time, and falls more slowly again."
+       },
+       {
+        "at": [
+         7,
+         14
+        ],
+        "say": "Day 7: a third review. Each time the fall is gentler."
+       },
+       {
+        "at": [
+         15,
+         29
+        ],
+        "say": "Day 15: a fourth review. The line now stays high for weeks."
+       },
+       {
+        "at": [
+         30,
+         60
+        ],
+        "say": "Day 30: a fifth review. Now the fact fades so slowly that it can last months. The dashed line, never reviewed, is almost gone."
+       }
+      ]
+     },
+     "do": "Slide through the days, from the day you learned the fact to day 60. Watch what happens on each numbered review day, and how the solid line falls afterwards, compared with the dashed line.",
+     "see": "Each review sets the fact deeper, and you need less time each time. The review days here (1, 3, 7, 15 and 30) are only one example. The exact numbers vary from person to person and fact to fact, so this shows the shape and not a promise."
+    },
+    {
+     "type": "know",
+     "title": "Four tricks that work",
+     "text": "Say it aloud, and give it a beat. Rhyme and rhythm help. This is why teaching songs and chants have lasted in every language.\n\nTell a story. Link facts into a short, silly or exciting story. Odd pictures stick better than plain ones.\n\nUse a place. Imagine putting each fact in a different spot along a route you know well, such as your home or your street, and walk through it in your mind. People have done this for over two thousand years. An old Greek story tells of a poet, Simonides, who used it, and it is still the method of memory champions.\n\nTest yourself and space it out. Trying to recall a fact, instead of rereading it, works better than looking again. Researchers such as Henry Roediger and Jeffrey Karpicke have shown this many times. Combine it with spacing and you have the strongest known way to learn.\n\nA warning: some people believe that a child learns best when taught in their 'style', such as seeing, hearing or doing. Careful reviews have not found good evidence that matching a method to a style helps more than using good methods for all.",
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "math",
+     "title": "Planning your reviews on a calendar",
+     "text": "Review a new fact after 1 day, 3 days, 7 days and 14 days. Add those days to the date you first learnt it.",
+     "worked": [
+      {
+       "t": "Learned on the 4th of the month. After 1 day.",
+       "eq": "4 + 1 = 5th"
+      },
+      {
+       "t": "After 3 days.",
+       "eq": "4 + 3 = 7th"
+      },
+      {
+       "t": "After 7 days.",
+       "eq": "4 + 7 = 11th"
+      },
+      {
+       "t": "After 14 days.",
+       "eq": "4 + 14 = 18th"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You learn a set of facts on the 20th of a month with 30 days. On which dates do you review?",
+       "a": "21st, 23rd, 27th, and the 4th of next month",
+       "hint": "20 + 14 = 34, and 34 - 30 = 4."
+      },
+      {
+       "q": "Make your own review calendar for the cards you learnt today.",
+       "a": "Your own dates.",
+       "hint": "Use today's date as the day you learned them."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mary Whiton Calkins",
+     "when": "1863 to 1930",
+     "where": "Massachusetts, USA",
+     "text": "Mary Calkins was a psychologist who studied memory. She invented a way of testing memory using pairs of things, such as a colour and a number, that taught us much about what helps us remember. She finished all the work for a doctorate at Harvard, but the university would not give her the degree because she was a woman. She refused a degree from a women's college instead, because it was not what she had earned. In 1905 she became the first woman president of the American Psychological Association.",
+     "credit": "Harvard never gave her the degree. Her method of pairs, called paired associates, is still used in memory research."
+    },
+    {
+     "type": "history",
+     "title": "A man who tested himself",
+     "text": "In 1885 a German psychologist, Hermann Ebbinghaus (1850 to 1909), wanted to find out how memory works. He made up lists of nonsense syllables, such as ZUB or LEK, so that no meaning could help, and learned them over and over, and tested how many he had forgotten after minutes, hours and days. He found that forgetting is fast at first and then slows. He was also his own test subject, with no helper. His work is the start of the science of memory, and the spacing effect comes from his.",
+     "when": "1885"
+    },
+    {
+     "type": "open",
+     "q": "Why does spacing out your learning work so well?",
+     "views": [
+      {
+       "who": "Robert Bjork and others who write about 'desirable difficulties'",
+       "view": "When it feels a little hard to bring a fact back, that effort strengthens it. Easy repetition teaches less."
+      },
+      {
+       "who": "Researchers who study context",
+       "view": "Studying on different days means you learn the fact in slightly different surroundings, so there are more ways to find it again later. Scientists are still testing which idea is right, or whether both are."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your scores for the two methods and a review calendar. Then write which method you want to use for your family quiz at the end, and why.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "chance",
+   "n": 8,
+   "title": "Can you pass a quiz by guessing?",
+   "question": "If I guess every answer, how often will I still do well? And how many questions make a quiz fair?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Picture a ten-question quiz where each question is true or false. A friend has not read a single question properly and just guesses. What score would you expect? Could they get everything right? Today you find out with a coin and some counting, and learn what it takes to make a quiz that a guesser cannot easily pass.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 50,
+      "items": [
+       [
+        "paper",
+        "M5 22A5 5 0 1 0 15 22A5 5 0 1 0 5 22Z"
+       ],
+       [
+        "paper",
+        "M17 22A5 5 0 1 0 27 22A5 5 0 1 0 17 22Z"
+       ],
+       [
+        "paper",
+        "M29 22A5 5 0 1 0 39 22A5 5 0 1 0 29 22Z"
+       ],
+       [
+        "paper",
+        "M41 22A5 5 0 1 0 51 22A5 5 0 1 0 41 22Z"
+       ],
+       [
+        "paper",
+        "M53 22A5 5 0 1 0 63 22A5 5 0 1 0 53 22Z"
+       ],
+       [
+        "paper",
+        "M65 22A5 5 0 1 0 75 22A5 5 0 1 0 65 22Z"
+       ],
+       [
+        "paper",
+        "M77 22A5 5 0 1 0 87 22A5 5 0 1 0 77 22Z"
+       ],
+       [
+        "paper",
+        "M89 22A5 5 0 1 0 99 22A5 5 0 1 0 89 22Z"
+       ],
+       [
+        "paper",
+        "M101 22A5 5 0 1 0 111 22A5 5 0 1 0 101 22Z"
+       ],
+       [
+        "paper",
+        "M113 22A5 5 0 1 0 123 22A5 5 0 1 0 113 22Z"
+       ],
+       [
+        "thin",
+        "M4 36L126 36"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        46,
+        "ten guesses: how many are right?"
+       ]
+      ],
+      "caption": "Ten coins in a row. Each coin stands for one guess at a true or false question."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ten coin guesses, ten times",
+     "need": "A coin, paper and a pencil.",
+     "steps": [
+      {
+       "t": "A coin stands for a guesser. Heads means the guess is right; tails means wrong. Flip the coin 10 times, a whole 'quiz'. Count the heads. That is the score."
+      },
+      {
+       "t": "Do ten quizzes, 100 flips in all. Write each score in a list."
+      },
+      {
+       "t": "Make a tally: how many quizzes scored 0 to 2, 3 to 4, 5, 6 to 7, and 8 to 10?"
+      },
+      {
+       "t": "Look at your tally. Which scores were the most common? How many were 8 or more?"
+      }
+     ],
+     "record": [
+      {
+       "k": "best",
+       "label": "Highest score in your ten quizzes",
+       "unit": "out of 10"
+      },
+      {
+       "k": "low",
+       "label": "Lowest score",
+       "unit": "out of 10"
+      },
+      {
+       "k": "eightPlus",
+       "label": "Quizzes scoring 8 or more",
+       "unit": "quizzes"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Out of ten guessers each taking a ten-question true or false quiz, about how many would score 8 or more?",
+     "options": [
+      "About half of them",
+      "Hardly any: about one in eighteen guessers",
+      "None, it can never happen"
+     ],
+     "answer": 1,
+     "why": "About 1 in 18, or about 5 or 6 of every 100. It is rare, but it can happen, and that is the important thing. A score of 8 out of 10 on a true or false quiz does not prove the person knew the answers. Your own tally is only 10 quizzes, so it may show none or two."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Questions you got right by guessing",
+      "min": 0,
+      "max": 10,
+      "start": 5,
+      "unit": "right",
+      "items": [
+       [
+        "fill",
+        "M11 63.8L18.6 63.8L18.6 64L11 64Z",
+        "M11 63.8L18.6 63.8L18.6 64L11 64Z"
+       ],
+       [
+        "fill",
+        "M20.6 61.9L28.2 61.9L28.2 64L20.6 64Z",
+        "M20.6 61.9L28.2 61.9L28.2 64L20.6 64Z"
+       ],
+       [
+        "fill",
+        "M30.2 54.7L37.8 54.7L37.8 64L30.2 64Z",
+        "M30.2 54.7L37.8 54.7L37.8 64L30.2 64Z"
+       ],
+       [
+        "fill",
+        "M39.8 39.2L47.4 39.2L47.4 64L39.8 64Z",
+        "M39.8 39.2L47.4 39.2L47.4 64L39.8 64Z"
+       ],
+       [
+        "fill",
+        "M49.4 20.7L57 20.7L57 64L49.4 64Z",
+        "M49.4 20.7L57 20.7L57 64L49.4 64Z"
+       ],
+       [
+        "fill",
+        "M59 12L66.6 12L66.6 64L59 64Z",
+        "M59 12L66.6 12L66.6 64L59 64Z"
+       ],
+       [
+        "fill",
+        "M68.6 20.7L76.2 20.7L76.2 64L68.6 64Z",
+        "M68.6 20.7L76.2 20.7L76.2 64L68.6 64Z"
+       ],
+       [
+        "fill",
+        "M78.2 39.2L85.8 39.2L85.8 64L78.2 64Z",
+        "M78.2 39.2L85.8 39.2L85.8 64L78.2 64Z"
+       ],
+       [
+        "fill",
+        "M87.8 54.7L95.4 54.7L95.4 64L87.8 64Z",
+        "M87.8 54.7L95.4 54.7L95.4 64L87.8 64Z"
+       ],
+       [
+        "fill",
+        "M97.4 61.9L105 61.9L105 64L97.4 64Z",
+        "M97.4 61.9L105 61.9L105 64L97.4 64Z"
+       ],
+       [
+        "fill",
+        "M107 63.8L114.6 63.8L114.6 64L107 64Z",
+        "M107 63.8L114.6 63.8L114.6 64L107 64Z"
+       ],
+       [
+        "red",
+        "M14.8 67L11.8 73L17.8 73Z",
+        "M110.8 67L107.8 73L113.8 73Z"
+       ],
+       [
+        "thin",
+        "M14.8 8V64",
+        "M110.8 8V64"
+       ],
+       [
+        "thin",
+        "M8 64H116",
+        "M8 64H116"
+       ]
+      ],
+      "text": [
+       [
+        14.8,
+        79,
+        "0"
+       ],
+       [
+        62.8,
+        79,
+        "5"
+       ],
+       [
+        110.8,
+        79,
+        "10"
+       ]
+      ],
+      "caption": "A bar graph for a ten-question true-or-false quiz answered by pure guessing. Each bar is how many of the 1,024 equally likely ways to guess give that score. The bars rise to a hill in the middle, at 5 right, and are tiny at 0 and 10. The slider moves a marker along the scores.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 0 right happens in 1 of 1,024: about 1 in 1,000. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 1 right happens in 10 of 1,024: about 1 in 100. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 2 right happens in 45 of 1,024: about 1 in 23. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 3 right happens in 120 of 1,024: about 1 in 9. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 4 right happens in 210 of 1,024: about 1 in 5. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 5 right happens in 252 of 1,024: about 1 in 4, the most common score. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 6 right happens in 210 of 1,024: about 1 in 5. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 7 right happens in 120 of 1,024: about 1 in 9. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 8 right happens in 45 of 1,024: about 1 in 23. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 9 right happens in 10 of 1,024: about 1 in 100. Out of every 1,024 equally likely ways to guess ten questions."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Guessing every answer of a true-or-false quiz: 10 right happens in 1 of 1,024: about 1 in 1,000. Out of every 1,024 equally likely ways to guess ten questions."
+       }
+      ]
+     },
+     "do": "Slide from 0 right to 10 right and read how often each score turns up when every answer on a true-or-false quiz is a blind guess.",
+     "see": "Guessing gives about 5 right far more often than 0 or 10: all ten right by guessing is 1 chance in 1,024. With more choices a lucky guess is rarer still: four choices make all ten right 1 chance in 1,048,576. But four silly choices are no better than two: if three are obviously wrong, a guesser really has a choice of one."
+    },
+    {
+     "type": "know",
+     "title": "What makes a quiz fair",
+     "text": "A fair question has one answer that is clearly right and nothing that makes a correct answer look wrong. It uses plain words, not tricks. Its wrong choices are believable but really wrong, not silly. It never gives away the answer with a clue such as 'always' or 'never' or by making the right choice the longest one. The right answers are spread over A, B, C and D and not always the same letter.\n\nA fair quiz has a source for every answer, written on the answer sheet, so that an argument can be settled by looking, not by shouting. Facts that change, like 'the tallest building' or 'the number of states', carry a date. And a fair quiz has been tried on a friend first: they almost always find a question with two possible answers.\n\nSome big entrance exams take marks off for each wrong answer, so that guessing does not pay on average. A quiz for the family does not need this, but knowing why they do is part of knowing how a number is made.",
+     "unit": "sci.order-chaos.chance"
+    },
+    {
+     "type": "math",
+     "title": "Counting the ways",
+     "text": "With a coin, each question has 2 equally likely results. To count all the possible ways a quiz can go, multiply: 2 for the first question, times 2 for the second, and so on.",
+     "worked": [
+      {
+       "t": "Two true or false questions.",
+       "eq": "2 × 2 = 4 ways"
+      },
+      {
+       "t": "Ten questions.",
+       "eq": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024 ways"
+      },
+      {
+       "t": "Only one of those 1,024 ways has all ten right, so the chance is 1 in 1,024. Now ways to get exactly nine right: it is the one you miss. There are 10 ways to choose it.",
+       "eq": "10 ways"
+      },
+      {
+       "t": "Exactly eight right: choose the two you miss. First 10 choices, then 9, but each pair is counted twice.",
+       "eq": "10 × 9 ÷ 2 = 45 ways"
+      },
+      {
+       "t": "Eight or more: add them up and compare with 1,024.",
+       "eq": "45 + 10 + 1 = 56, and 56 out of 1,024 is about 1 in 18"
+      },
+      {
+       "t": "With four choices per question, ten questions.",
+       "eq": "4 × 4 × ... (ten fours) = 1,048,576, so all right by guessing is 1 in 1,048,576"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [],
+      "text": [
+       [
+        65,
+        10,
+        "1"
+       ],
+       [
+        65,
+        22,
+        "1   1"
+       ],
+       [
+        65,
+        34,
+        "1   2   1"
+       ],
+       [
+        65,
+        46,
+        "1   3   3   1"
+       ],
+       [
+        65,
+        58,
+        "1   4   6   4   1"
+       ]
+      ],
+      "caption": "The first five rows of a triangle of numbers. Each number is the sum of the two above it. These are counts of ways to pick things."
+     },
+     "ask": [
+      {
+       "q": "How many ways can a 5-question true or false quiz go?",
+       "a": "32",
+       "hint": "2 × 2 × 2 × 2 × 2."
+      },
+      {
+       "q": "With 3 true or false questions, how many ways to get exactly 2 right?",
+       "a": "3",
+       "hint": "The one you miss can be the first, the second or the third."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Pingala, Halayudha and the triangle of numbers",
+     "when": "about the 3rd to 2nd century BCE, and 10th century CE",
+     "where": "India",
+     "text": "The triangle in the picture is usually called Pascal's triangle, after a French mathematician of the 1600s. But it was written about in India long before. Pingala, who wrote about poetry rhythms, counted how many ways short and long sounds can be arranged, and the 10th-century commentator Halayudha described a staircase of numbers called the Meru-prastara, the 'steps of the mountain Meru', that gives these counts. The same triangle was also known in Persia and China. Mahavira, a Jain mathematician from about 850 CE, wrote rules for counting the ways of choosing things.",
+     "credit": "The triangle carries a French name, though several countries found it, including India, much earlier."
+    },
+    {
+     "type": "history",
+     "title": "How the multiple-choice quiz began",
+     "text": "Teachers once marked every answer by reading it. In 1914 a teacher and researcher, Frederick Kelly, made reading tests in Kansas where students chose among given answers, so many students could be marked quickly and fairly. It spread worldwide. Pascal and Fermat in France had started the mathematics of chance in 1654, writing letters about a game of dice and money. In India in the 1980s and 90s, quizzes on television, with quizmasters such as Siddhartha Basu and Derek O'Brien, made quizzing a popular pastime.",
+     "when": "1654 to the 1990s"
+    },
+    {
+     "type": "open",
+     "q": "Is a quiz a good way to find out what someone knows?",
+     "views": [
+      {
+       "who": "Researchers such as Henry Roediger and Jeffrey Karpicke",
+       "view": "Taking a quiz makes you remember better than rereading, so quizzing is useful even when nobody is being graded."
+      },
+      {
+       "who": "Many home-learning and unschooling families",
+       "view": "A conversation, or watching a child make something, shows far more about what they understand than a list of questions does."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a bar graph of your ten coin scores. Then write three questions with four answer choices and mark the right one. Make sure the right answers are not all the same letter.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "keepers",
+   "n": 9,
+   "title": "How India kept its knowledge",
+   "question": "Before printing, how did a poem, a word-list or a medicine recipe get from one century to the next without changing?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Imagine there is no printing press, no photocopier and no phone. A wise grandmother knows how to treat a fever with a plant, and a poet has made a thousand verses about the land. How do their words reach your great-great-grandchildren? India has some of the oldest answers in the world: chanting by heart, writing on palm leaves, and verse word-lists. Ask an elder what they learned by heart as a child.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 50,
+      "items": [
+       [
+        "paper",
+        "M10 14H120V32H10Z"
+       ],
+       [
+        "fill",
+        "M16 23A2 2 0 1 0 20 23A2 2 0 1 0 16 23Z"
+       ],
+       [
+        "fill",
+        "M110 23A2 2 0 1 0 114 23A2 2 0 1 0 110 23Z"
+       ],
+       [
+        "thin",
+        "M24 19L106 19"
+       ],
+       [
+        "thin",
+        "M24 23L106 23"
+       ],
+       [
+        "thin",
+        "M24 27L106 27"
+       ],
+       [
+        "thin",
+        "M18 23L112 23"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        8,
+        "a palm-leaf strip"
+       ],
+       [
+        65,
+        44,
+        "two holes for a string"
+       ]
+      ],
+      "caption": "A long strip of palm leaf with three lines of writing on it and a hole at each end for the string that holds a bundle together."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A word web for water",
+     "need": "Paper, a pencil, and as many people to ask as you can find, including elders.",
+     "steps": [
+      {
+       "t": "Ask each person what they call water in their language or at home. Write each word and the language, for example neer (Tamil), neellu (Telugu), neeru (Kannada), vellam (Malayalam), paani (Hindi), jol (Bengali), jala (Sanskrit)."
+      },
+      {
+       "t": "Ask each person for other words that mean water or that mean something nearly the same, such as rain, river, pond or well, and write them too."
+      },
+      {
+       "t": "Sort your words in the order of the alphabet of one language, and group the words by meaning, as old word-lists did."
+      },
+      {
+       "t": "Ask one elder: what is something you learned by heart, and how did you remember it?"
+      }
+     ],
+     "record": [
+      {
+       "k": "words",
+       "label": "Words for water you gathered",
+       "unit": "words"
+      },
+      {
+       "k": "langs",
+       "label": "Languages or ways of speaking",
+       "unit": ""
+      },
+      {
+       "k": "heart",
+       "label": "Something an elder learned by heart",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "For many centuries the Vedas were passed on only by speaking and listening, not writing. How did reciters guard against changes?",
+     "options": [
+      "One person memorised everything and nobody else was allowed to check",
+      "They learned each verse in several set patterns, forwards, in pairs and in a mixed order, so a slipped word would show",
+      "Nobody tried, so the words changed a lot"
+     ],
+     "answer": 1,
+     "why": "The second. A reciter learned each verse in several different patterns, with words in pairs and in set mixed orders, and different reciters checked each other. A word that slipped in one pattern would not fit the others, so the error showed. In 2008 UNESCO listed the tradition of Vedic chanting as part of the world's living heritage. It is an old, careful way of checking a fact."
+    },
+    {
+     "type": "know",
+     "title": "Four ways of keeping knowledge",
+     "text": "By heart, with a check. Chanting patterns as in the Vedas, but also songs, rhymes and counting verses taught in every language of India. The check was part of the method.\n\nOn palm leaf. Leaves of the palmyra and talipot palm were cut, dried, and written on by scratching with an iron stylus, then rubbed with soot or oil so the letters showed. Bundles were tied with string through a hole. Palm leaves last a few hundred years if looked after. Damp, insects and fire destroy them, so important books were copied again by hand, and every copying could add a mistake. Scholars compared several copies to find the best reading.\n\nIn word-lists. The Amarakosha, a Sanskrit word-list written in verse by a scholar called Amarasimha, groups words by topic and gives many words for the same thing. Scholars differ about when it was written, perhaps somewhere between the 4th and the 8th century. Students learned it by heart. Tamil has its own word-lists, called nigandu.\n\nIn poems. The Sangam poems of Tamil, about 2,000 years old, are one of the oldest bodies of poetry in India. About 470 poets, around thirty of them women, are named in them, such as Avvaiyar, Vellivithiyar and Kakkaipadiniyar Nachchellaiyar. They sort poems by landscape: hills, forest, farmland, seashore and dry land. The poems name many plants, birds and animals, and so they also keep knowledge of nature. How exactly they were kept is not fully known; oral keeping and later copying on palm leaf both played a part.",
+     "unit": "sci.india.heritage"
+    },
+    {
+     "type": "history",
+     "title": "The poems nearly lost",
+     "text": "By the 1800s many palm-leaf bundles of Tamil poems lay in homes and temples, forgotten, with their language hardly read. Some had been eaten by insects. Scholars had to find the bundles, read them, work out which words were right by comparing copies, and print them. This work gave us much of what we have today of the Sangam poems. If this effort had not been made, we would know much less of Tamil's early poetry.",
+     "when": "1800s"
+    },
+    {
+     "type": "people",
+     "who": "U. V. Swaminatha Iyer (Uttamadhanapuram Venkatasubramania Swaminatha Iyer)",
+     "when": "1855 to 1942",
+     "where": "Tamil Nadu, India",
+     "text": "Swaminatha Iyer was a Tamil scholar who travelled from village to village, going to old homes and monasteries, asking to see palm-leaf bundles. He copied them, compared copies, wrote notes on the hard words, and began printing them from 1887. Through his work and that of other editors, poems such as the Pattuppattu and the Purananuru came into print. He wrote about how hard it was to read the old letters and to decide between different copies.",
+     "credit": "Other scholars did the same work, including C. W. Damodaram Pillai of Jaffna. The families, temples and monasteries who kept the bundles safe for centuries are rarely named, though without them there would have been nothing to print."
+    },
+    {
+     "type": "people",
+     "who": "Al-Biruni",
+     "when": "973 to about 1050",
+     "where": "Khwarazm (now in Uzbekistan) and north-west India",
+     "text": "Al-Biruni was a scholar who came to India with the court of Mahmud of Ghazni, and stayed for years. He learned Sanskrit and studied what Indian scholars wrote about astronomy, mathematics, geography, religion and customs. His book on India, written around 1030, tried to describe what Indians themselves said, using their own texts and teachers, and not what outsiders imagined. He compared Indian and Greek ideas openly, and wrote of the difficulty of learning from people who did not always want to share. He was also a measurer: he worked out the size of the Earth from a mountain's height and the dip of the horizon, close to today's value.",
+     "credit": "The Indian scholars who taught him are seldom named in his book, although his work depended on them."
+    },
+    {
+     "type": "open",
+     "q": "How old are the oldest Tamil poems, and what does that tell us about writing in Tamil Nadu?",
+     "views": [
+      {
+       "who": "Many scholars of Tamil literature",
+       "view": "The Sangam poems were composed from around the last centuries BCE to the first centuries CE, though they were gathered into books later."
+      },
+      {
+       "who": "Archaeologists such as those who dug at Keezhadi, near Madurai",
+       "view": "Pottery with writing found there has been given dates as early as the 6th century BCE by the Tamil Nadu archaeology department, an earlier date than many expected, though other scholars still discuss how the dates fit and what they say about the poems."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page called 'Our family word-list for water' with the words you collected, in order, with the languages. Under it, write what the elder said they learned by heart, and learn one line yourself.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "n": 10,
+   "title": "Who writes the books of facts?",
+   "question": "A dictionary, an atlas, an encyclopaedia: who wrote them, and whose names are missing?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pull a dictionary, an atlas or a school book off the shelf, or find a reference page on a phone. Look for the author's name. Many have none, or only a long list of small names on a back page. We treat them as if they come from nowhere. But every line was written by a person, and somebody decided what to include and who to leave out.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M8 12H30V48H8Z"
+       ],
+       [
+        "paper",
+        "M34 8H56V48H34Z"
+       ],
+       [
+        "paper",
+        "M60 14H82V48H60Z"
+       ],
+       [
+        "thin",
+        "M4 48L116 48"
+       ],
+       [
+        "red",
+        "M96 20L100 16L104 20L98 26L98 30"
+       ],
+       [
+        "fill",
+        "M96.8 35A1.2 1.2 0 1 0 99.2 35A1.2 1.2 0 1 0 96.8 35Z"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        56,
+        "atlas"
+       ],
+       [
+        45,
+        56,
+        "dictionary"
+       ],
+       [
+        71,
+        56,
+        "school book"
+       ],
+       [
+        100,
+        10,
+        "who wrote it?"
+       ]
+      ],
+      "caption": "Three books on a shelf: an atlas, a dictionary and a school book, with a red question mark beside them asking who wrote them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Names behind the pages",
+     "need": "Three reference books or pages (a dictionary, an atlas, a textbook, or a reference page found with a grown-up), paper and pencil.",
+     "steps": [
+      {
+       "t": "For each book or page, look at the front, the back and the first pages. Find the names of the writers or editors, the date, and whether there is a list of sources."
+      },
+      {
+       "t": "Fill a table: name of the book, how many names you found, date, sources listed (yes or no)."
+      },
+      {
+       "t": "Pick one thing you know a lot about, such as your street, a plant in your garden, a game or a festival your family keeps. Write a four-line 'encyclopaedia entry' about it."
+      },
+      {
+       "t": "Add a line at the bottom: 'Written by: my name. Date. Where I learned it: the names of the people I asked or the books I used.' That is what a real entry has."
+      }
+     ],
+     "record": [
+      {
+       "k": "books",
+       "label": "Reference books or pages looked at",
+       "unit": ""
+      },
+      {
+       "k": "named",
+       "label": "How many had a named writer or editor",
+       "unit": ""
+      },
+      {
+       "k": "sourced",
+       "label": "How many listed their sources",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The Oxford English Dictionary, the great history of English words, was made with help from...",
+     "options": [
+      "A small group of scholars who wrote it all themselves",
+      "Thousands of volunteers who mailed in slips of paper with examples of words in use",
+      "A single man working alone"
+     ],
+     "answer": 1,
+     "why": "Thousands of volunteers. From 1879 the editor, James Murray, asked the public to read books and send slips of paper showing words in use. Readers sent in slips from all over the English-speaking world. Murray and his team sorted them. The dictionary was finished many years after he began. Much of this work was done by people whose names are not on the title page."
+    },
+    {
+     "type": "know",
+     "title": "How a book of facts is made",
+     "text": "A good dictionary does not decide what a word means. People collect examples of how it is really used, and the editors write what the examples show. A good encyclopaedia asks experts, checks against several sources, and is corrected in later editions. The great Chinese encyclopaedia the Yongle Dadian was gathered in the 1400s from thousands of scholars.\n\nWikipedia began in 2001. Anyone can write or fix a page. It has rules: pages must be written from a neutral point of view, and every claim must be backed by a published source that a reader can look up. Every page has a history tab that shows who changed what and when, and a talk page where editors argue. Most people who write and fix pages are volunteers. It often fixes errors fast and is a very good place to begin, because it shows its sources. But it cannot be the last stop, so follow the sources at the bottom of a page to the originals.\n\nHere is what we know: who writes a reference work shapes what is in it. If few people from a group write, that group is left out.",
+     "unit": "sci.how-we-know.stories-of-discovery"
+    },
+    {
+     "type": "history",
+     "title": "Great libraries, told honestly",
+     "text": "The Library of Alexandria in Egypt was started under the Ptolemy kings, probably in the 3rd century BCE, to gather writings from everywhere, and scholars were paid to work there. People often say that it burned in one night. Historians do not think it happened like that. The library seems to have faded over centuries, through lost money, wars, and fires, including damage in 48 BCE in a war of Julius Caesar, and historians still disagree about the details. Nalanda, in Bihar, was a great centre of learning from about the 5th century CE until the 12th century, when it was attacked and ruined. Many Indian libraries survive: the Saraswathi Mahal Library in Thanjavur holds palm-leaf and paper manuscripts that kings, including the Maratha ruler Serfoji II in the early 1800s, took care to gather.",
+     "when": "3rd century BCE to the 1800s"
+    },
+    {
+     "type": "people",
+     "who": "Jessica Wade and Donna Strickland",
+     "when": "2017 to 2018",
+     "where": "London, England, and Canada",
+     "text": "In 2017 a physicist at Imperial College London, Jessica Wade, noticed that Wikipedia had very few pages about women scientists, and started writing them. She has now written hundreds. In 2018 Donna Strickland, a physicist in Canada, won the Nobel Prize in Physics for work on laser light, and at that time she had no Wikipedia page of her own. Pages are written by volunteers, and the volunteers were mostly not writing about women scientists.",
+     "credit": "Strickland shared the prize with Gérard Mourou, and her page now exists. Wade's work shows how a person who sees a gap can fix part of it."
+    },
+    {
+     "type": "people",
+     "who": "Kamala Sohonie",
+     "when": "1911 to 1998",
+     "where": "Bengaluru, Cambridge and Mumbai",
+     "text": "In 1933 Kamala Sohonie applied to the Indian Institute of Science in Bengaluru, to work with C. V. Raman. He refused to take her because she was a woman. She did not accept this, and he then let her in, on conditions. She went on to Cambridge, and in 1939 she became the first Indian woman, as she is widely described, to earn a PhD in a science subject, working on a substance called cytochrome C that she showed was found in plant cells. Back in India she worked on the nutrition of neera, the sap of palm trees, and found it rich in vitamins, an important thing for poor families.",
+     "credit": "Even a great scientist like Raman turned her away at first. Her name is far less known than his. To be in a book of facts, you first have to be let into the room."
+    },
+    {
+     "type": "open",
+     "q": "Should a book of facts be written by anyone, or only by experts?",
+     "views": [
+      {
+       "who": "Jimmy Wales, co-founder of Wikipedia",
+       "view": "Open editing lets many people notice errors and add what an expert alone might miss. The rules and the edit history keep it honest."
+      },
+      {
+       "who": "Larry Sanger, the other co-founder, who left in 2002 and later started another project, Citizendium",
+       "view": "Without experts in charge, errors and disputes can win by being loud. A reference work needs people who know the subject to have the last word."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your encyclopaedia entry neatly with the 'Written by' line and a drawing. Below it, write the name of one person who is not in any book you know of but whose knowledge you rely on, and why.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "changed",
+   "n": 11,
+   "title": "When a true fact was ignored and a wrong one corrected",
+   "question": "Why do true facts sometimes take years to be believed, and how do wrong ones finally change?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "How many planets are in the Sun's family? Eight, says your book. But in 1930 a ninth was found and named Pluto, and every child learned there were nine for 76 years. Pluto did not change. What changed was a decision about what the word 'planet' means. Science is a long conversation, and facts in it are sometimes mended. Today you hear three stories where a true fact waited to be believed.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 40,
+      "items": [
+       [
+        "fill",
+        "M3 20A9 9 0 1 0 21 20A9 9 0 1 0 3 20Z"
+       ],
+       [
+        "dark",
+        "M30 20A2 2 0 1 0 34 20A2 2 0 1 0 30 20Z"
+       ],
+       [
+        "dark",
+        "M39.6 20A2.4 2.4 0 1 0 44.4 20A2.4 2.4 0 1 0 39.6 20Z"
+       ],
+       [
+        "dark",
+        "M50.4 20A2.6 2.6 0 1 0 55.6 20A2.6 2.6 0 1 0 50.4 20Z"
+       ],
+       [
+        "dark",
+        "M62 20A2 2 0 1 0 66 20A2 2 0 1 0 62 20Z"
+       ],
+       [
+        "dark",
+        "M72 20A6 6 0 1 0 84 20A6 6 0 1 0 72 20Z"
+       ],
+       [
+        "dark",
+        "M90 20A5 5 0 1 0 100 20A5 5 0 1 0 90 20Z"
+       ],
+       [
+        "dark",
+        "M104.8 20A3.2 3.2 0 1 0 111.2 20A3.2 3.2 0 1 0 104.8 20Z"
+       ],
+       [
+        "dark",
+        "M114.8 20A3.2 3.2 0 1 0 121.2 20A3.2 3.2 0 1 0 114.8 20Z"
+       ],
+       [
+        "thin",
+        "M124.6 20A1.4 1.4 0 1 0 127.4 20A1.4 1.4 0 1 0 124.6 20Z"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        36,
+        "Sun"
+       ],
+       [
+        78,
+        36,
+        "gas giants"
+       ],
+       [
+        126,
+        10,
+        "Pluto?"
+       ]
+      ],
+      "caption": "The Sun on the left and a row of planets of growing and shrinking size to the right, with a tiny dotted circle labelled Pluto at the far end."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A timeline you can walk along",
+     "need": "A long piece of string or wool about 1 metre 20 cm, a ruler or tape, small paper flags, paper clips, tape.",
+     "steps": [
+      {
+       "t": "Stretch the string on the floor. Let 1 centimetre stand for 1 year. The left end is 1900 and the right end is 2020."
+      },
+      {
+       "t": "Make flags for these events and clip each at the right distance from the left end: 1912 Wegener says the continents move; 1925 Cecilia Payne's thesis; 1930 Pluto found; 1951 Barbara McClintock presents jumping genes; 1983 McClintock wins the Nobel Prize; 2006 Pluto becomes a dwarf planet."
+      },
+      {
+       "t": "Measure the gap between 1951 and 1983, and between 1930 and 2006. These centimetres are years."
+      },
+      {
+       "t": "Add a flag for the year you were born. How far are you from the last flag?"
+      }
+     ],
+     "record": [
+      {
+       "k": "gapMc",
+       "label": "Years from McClintock's talk to her Nobel Prize",
+       "unit": "years"
+      },
+      {
+       "k": "gapPl",
+       "label": "Years Pluto was counted as a planet",
+       "unit": "years"
+      },
+      {
+       "k": "mine",
+       "label": "Years from your birth year to 2006 (or since)",
+       "unit": "years"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In 1925 a young astronomer, Cecilia Payne, found that stars are made mostly of hydrogen. An older, famous astronomer read her thesis. What did he advise?",
+     "options": [
+      "To announce it at once",
+      "To say it was probably not real, because it disagreed with what everyone believed",
+      "To burn the thesis"
+     ],
+     "answer": 1,
+     "why": "He told her it was probably not real, and she wrote in her thesis that the result was probably not real. The belief at the time was that stars were made of the same stuff as Earth. A few years later the famous astronomer found the same result by another way. Being careful about surprising claims is right. The trouble is when a true claim is doubted for the wrong reason, such as who made it."
+    },
+    {
+     "type": "know",
+     "title": "How science corrects itself",
+     "text": "A surprising claim ought to be checked hard, and that is a good thing. But sometimes a true claim is doubted for the wrong reasons: because it comes from someone who is young, or a woman, or from a place that is not thought important, or because it does not yet have a way to explain it.\n\nIn 1912 the German scientist Alfred Wegener said the continents were once joined and have drifted apart. He pointed to matching coastlines and matching fossils and rocks on different continents. He could not explain what pushed them. Most scientists did not accept it, and Wegener died on an expedition to Greenland in 1930. In the 1960s evidence from the sea floor showed that the Earth's outer layer is in moving pieces, called plates. India, once part of an ancient southern landmass, moved north on its plate and met Asia roughly 50 million years ago, and that meeting is still raising the Himalaya by a few millimetres a year. The Indian scientist Birbal Sahni (1891 to 1949) studied fossil plants, which gave evidence for how lands were once connected.\n\nHere is what we know: facts get corrected when evidence piles up and when a way is found to explain it. It is often a slow process and the people who help it along are not always the ones who get the credit.",
+     "unit": "sci.planet-earth.structure-of-earth"
+    },
+    {
+     "type": "history",
+     "title": "What happened to Pluto",
+     "text": "Clyde Tombaugh found Pluto in 1930 at the Lowell Observatory in the USA, and Venetia Burney, the girl you met in the first session, named it. For decades it was the ninth planet. Then, in the 1990s and 2000s, astronomers found many other icy worlds beyond Neptune, and in 2005 a team led by Mike Brown found Eris, which seemed about as big as Pluto. If Pluto was a planet, Eris should be, and so should others, so astronomers had to decide what the word planet means. At a meeting in Prague in August 2006 the International Astronomical Union voted for a definition that a planet must orbit the Sun, be round, and have cleared its path of other objects. Pluto was named a dwarf planet.",
+     "when": "1930 to 2006"
+    },
+    {
+     "type": "people",
+     "who": "Cecilia Payne (later Payne-Gaposchkin)",
+     "when": "1900 to 1979",
+     "where": "England and Harvard, USA",
+     "text": "Cecilia Payne grew up in England, and in 1923 moved to the USA to study stars at Harvard. In her 1925 thesis she showed that stars differ mainly in temperature, not in what they are made of, and that they are made almost entirely of hydrogen and helium. At the time, nearly all astronomers believed stars were like Earth. Her result is now one of the basic facts of astronomy: most of the Sun is hydrogen and helium. In 1929 Henry Norris Russell reached the same result in another way, and he mentioned her work.",
+     "credit": "For years the discovery was mostly credited to Russell. Payne later became a professor at Harvard in 1956, and is widely described as the first woman to lead a department there."
+    },
+    {
+     "type": "people",
+     "who": "Barbara McClintock",
+     "when": "1902 to 1992",
+     "where": "New York, USA",
+     "text": "Barbara McClintock studied maize, or corn, plants, looking closely at the colours of the kernels on each cob. In the 1940s she worked out that some pieces of the plant's genes can move from one place to another, switching other genes on and off. These are now called jumping genes or transposons. In 1951 she told other scientists, and most did not understand or believe her, since people thought genes stayed put. She kept working, and later scientists found jumping genes in bacteria, in people and many other living things. In 1983, at the age of 81, she was given the Nobel Prize in Physiology or Medicine on her own, 32 years after her talk.",
+     "credit": "She worked mostly alone for years because few colleagues followed her. The maize plants she studied were living beings with their own histories, and she learned from watching them."
+    },
+    {
+     "type": "people",
+     "who": "Marie Tharp",
+     "when": "1920 to 2006",
+     "where": "New York, USA",
+     "text": "Marie Tharp drew maps of the sea floor. In the 1950s she worked with a colleague, Bruce Heezen, at Columbia University. Women were not allowed on the research ships then, so she stayed in the office, turning measurements of depth into maps by hand. She noticed that the Mid-Atlantic Ridge, a long underwater mountain chain, had a deep valley down the middle, as if the sea floor was splitting apart. At first Heezen thought she was wrong. Later evidence showed she was right, and it helped scientists accept continental drift. A world map of the ocean floor by Heezen and Tharp came out in 1977.",
+     "credit": "For years the maps carried Heezen's name more than hers. She was later honoured, and her drawings are now seen as one of the key pieces of evidence for plate tectonics."
+    },
+    {
+     "type": "open",
+     "q": "Is Pluto a planet?",
+     "views": [
+      {
+       "who": "Mike Brown, who found Eris",
+       "view": "Pluto belongs with the other icy worlds past Neptune, so calling it a dwarf planet is the fair choice."
+      },
+      {
+       "who": "Alan Stern, who led the mission that flew past Pluto in 2015",
+       "view": "The definition is poor, because Earth and Jupiter have not completely cleared their paths either. Pluto has mountains, ice and weather, and that is what makes a world a planet."
+      },
+      {
+       "who": "The International Astronomical Union vote in 2006",
+       "view": "It was decided by the astronomers present at the meeting, which was a small part of all astronomers, and some say a different vote might have gone another way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write about a fact in your own life that you used to believe and then found was wrong or incomplete. What changed your mind, and who told you? Add your timeline to your book.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "n": 12,
+   "title": "Our family quiz, with sources",
+   "question": "Can I make a quiz that is fair, that a guesser cannot easily pass, and where every answer can be checked?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At a family quiz someone says 'that answer is wrong!' and everyone starts arguing. Who settles it? A source, with a name and a date. Over eleven sittings you have learned how facts are found, measured, checked, remembered and sometimes mended. Today you put it together and make something real: a quiz for your family, with a checked source for every answer.",
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M8 6H102V64H8Z"
+       ],
+       [
+        "thin",
+        "M14 18L96 18"
+       ],
+       [
+        "thin",
+        "M14 26L60 26"
+       ],
+       [
+        "thin",
+        "M14 32L60 32"
+       ],
+       [
+        "thin",
+        "M14 38L60 38"
+       ],
+       [
+        "thin",
+        "M14 44L60 44"
+       ],
+       [
+        "red",
+        "M14 54L96 54"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        14,
+        "Q1"
+       ],
+       [
+        22,
+        26,
+        "A"
+       ],
+       [
+        22,
+        32,
+        "B"
+       ],
+       [
+        22,
+        38,
+        "C"
+       ],
+       [
+        22,
+        44,
+        "D"
+       ],
+       [
+        56,
+        50,
+        "Source: ______ (date)"
+       ]
+      ],
+      "caption": "A quiz card with a question, four answer choices A to D, and a line at the bottom for the source and its date."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Write, check and test the quiz",
+     "need": "10 paper cards (fold sheets and tear them), a pencil, books or a grown-up's help to look up sources, and one willing tester who did not help.",
+     "steps": [
+      {
+       "t": "Choose a theme from anything you learned in the twelve sittings, or anything you love: your family's food, the animals near your home, the stars. Write 10 questions on 10 cards, each with one clearly right answer."
+      },
+      {
+       "t": "On each card write four choices, A to D, one right. Make the wrong ones believable, not silly. Check that the right answers are spread out and not all the same letter."
+      },
+      {
+       "t": "For every card write the source: where you checked it, and a second one if you can. Add the date or the year of the source, and mark any fact that can change, such as 'at the time of writing'."
+      },
+      {
+       "t": "Go through the six questions from the checking session on each card. Fix any question with words that could mean two things."
+      },
+      {
+       "t": "Give the quiz to a tester who did not help. Watch where they pause or argue. Rewrite those cards."
+      },
+      {
+       "t": "Run the quiz for the family. Keep the score of each person. At the end, go back to any wrong answer, show the source, and thank anyone who found a mistake in your quiz."
+      }
+     ],
+     "record": [
+      {
+       "k": "questions",
+       "label": "Questions in your quiz",
+       "unit": ""
+      },
+      {
+       "k": "fixed",
+       "label": "Cards you rewrote after the tester",
+       "unit": "cards"
+      },
+      {
+       "k": "famScore",
+       "label": "The family's best score",
+       "unit": "out of 10"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "When you give your quiz to a tester, what usually happens?",
+     "options": [
+      "Nothing is unclear",
+      "At least one question turns out to have two possible answers or confusing words",
+      "The tester gets every answer right"
+     ],
+     "answer": 1,
+     "why": "Almost every first quiz has a card that makes the tester pause, because the writer already knows the answer and cannot see the confusing part. That is why the test comes before the quiz night. Finding the problem is a success, not a failure."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Questions in the quiz, each with 4 choices",
+      "min": 1,
+      "max": 20,
+      "start": 10,
+      "unit": "questions",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "With 1 to 3 questions a guesser can easily get them all right: from 1 chance in 4 down to 1 in 64."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "With 4 to 6 questions, all right by guessing is from 1 chance in 256 to 1 in 4,096."
+       },
+       {
+        "at": [
+         7,
+         10
+        ],
+        "say": "With 7 to 10, from 1 in 16,384 to 1 in 1,048,576, about one in ten lakh."
+       },
+       {
+        "at": [
+         11,
+         20
+        ],
+        "say": "With 11 to 20 questions, from about one in forty-two lakh to about one in a lakh crore. Nobody gets that by luck."
+       }
+      ],
+      "caption": "A slider for the number of questions in the quiz and how rarely a blind guesser gets them all right."
+     },
+     "do": "Slide the number of questions from 1 to 20 and read the chance of a guesser getting every one right.",
+     "see": "The chances shrink very fast. The more questions a quiz has, the better it shows who really knows. But a long quiz tires people, so a quiz of about ten is a sensible size for a family."
+    },
+    {
+     "type": "know",
+     "title": "Your quiz checklist, from all twelve sittings",
+     "text": "Name the source for every answer (sittings 1 and 5). Ask what the words mean, such as 'highest' and 'tallest' (5). Leave out the famous myths, or use them as 'true or false: myth or fact?' cards, with the source that shows the truth (2). Give a number with its range, or write 'about' for an estimate (3, 4). Put a date on any fact that can change (11). Make wrong answers believable and spread the right ones among the letters (8). Test it on a friend (8). Run it again in three days to help everyone remember, with the spaced reviews you planned (7).\n\nAnd the last rule: when someone finds a mistake in your quiz, say thank you, fix it, and write down who found it. That is how the facts in every book you have read got mended.",
+     "unit": "sci.how-we-know.asking-questions"
+    },
+    {
+     "type": "math",
+     "title": "Making scoring fair",
+     "text": "Some exams take marks off for wrong answers so that guessing does not pay. Work out how much to take off so that the average score of a blind guesser is exactly zero.",
+     "worked": [
+      {
+       "t": "Four choices. A blind guess is right 1 time in 4 and wrong 3 times in 4. Give 1 mark for right and take away 1/3 for wrong. Average gain per question:",
+       "eq": "(1/4) × 1 + (3/4) × (-1/3) = 1/4 - 1/4 = 0"
+      },
+      {
+       "t": "So a guesser who guesses many questions ends up near zero, not near a pass mark.",
+       "eq": "average 0"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A quiz has 5 choices. A right answer gives 1 mark. How much should a wrong answer take off to make the guesser's average zero?",
+       "a": "1/4 of a mark",
+       "hint": "A guess is right 1 time in 5 and wrong 4 times in 5. You need (1/5) × 1 = (4/5) × p."
+      },
+      {
+       "q": "Do you want to take off marks in your family quiz? Why or why not?",
+       "a": "Your own view.",
+       "hint": "Think about the youngest person playing."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "S. R. Ranganathan",
+     "when": "1892 to 1972",
+     "where": "Chennai (Madras) and Bengaluru, India",
+     "text": "Shiyali Ramamrita Ranganathan, born in Shiyali in Tamil Nadu, was a mathematician who became the first librarian of the University of Madras in 1924 and is called the father of library science in India. In 1931 he wrote five laws of library science, the first being that books are for use, and that every reader should find their book and every book its reader, and that the reader's time should be saved. He also designed a way to sort books by their subject, the Colon Classification. His rules are about the same thing you did today: making facts easy to find and fair to use.",
+     "credit": "Behind every library are librarians, many of them women, whose names are rarely known and whose care keeps a quiz's sources findable."
+    },
+    {
+     "type": "open",
+     "q": "What is most of the Universe made of? We can only see a small part of it.",
+     "views": [
+      {
+       "who": "Vera Rubin and Kent Ford, who measured how galaxies spin in the 1970s",
+       "view": "Stars in the outer parts of galaxies move faster than the visible matter can explain, so something unseen must be pulling on them. This unseen matter is called dark matter."
+      },
+      {
+       "who": "Many physicists",
+       "view": "Dark matter may be made of a kind of particle that we have not yet found. Many careful experiments have looked for it, and so far none has found it."
+      },
+      {
+       "who": "Mordehai Milgrom and others who study changed laws of gravity",
+       "view": "Perhaps there is no hidden matter, and gravity itself behaves differently over very large distances. This idea, which he proposed in 1983, explains some galaxies well and others less well."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Put your finished quiz into your book: all cards with their sources, the family's scores, any mistakes people found, and who found them. At the end write three 'we do not know yet' questions that would make good cards for a future quiz.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Book of How We Know",
+  "closing": "By the end your child has a book in their own hand: a pass-the-message test, a myth card, five timed pendulum swings with their mean and range, a Fermi estimate, a fact-check card, tray-test results and a graph, a memory plan with review dates, a coin-guessing tally and bar graph, a family word-list for water, an encyclopaedia entry with its sources, a timeline of facts that changed, and one real thing they made at the end: a ten-question family quiz with a checked source for every answer, the scores, and the mistakes people found. They also have a list of questions that science has not answered yet."
+ }
+}

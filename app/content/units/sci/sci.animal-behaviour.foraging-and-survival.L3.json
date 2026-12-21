@@ -125,7 +125,8 @@
    ],
    "perspectives": [],
    "art": "A wheel of foragers: a sunbird at a flower, a flamingo with her head upside down in water, a goat at a bush, a gecko at a tube light, and a woman gathering greens.",
-   "context": "This card says what foraging means. Every animal, including you, forages every day."
+   "context": "This card says what foraging means. Every animal, including you, forages every day.",
+   "tier": "req"
   },
   {
    "concept": "Grazers and browsers eat for most of the day",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "An elephant pulling a bunch of grass with her trunk, and a sun moving across the sky above her from morning to night.",
-   "context": "This card explains why plant eaters such as cows and elephants spend so much of the day eating."
+   "context": "This card explains why plant eaters such as cows and elephants spend so much of the day eating.",
+   "tier": "req"
   },
   {
    "concept": "Three ways to hunt: chase, ambush and trap",
@@ -153,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "Three small pictures side by side: a pack of dholes running after a deer; a tiger crouched low in grass; a spider waiting in the middle of a web.",
-   "context": "This card is about how predators catch their food. There are three main ways."
+   "context": "This card is about how predators catch their food. There are three main ways.",
+   "tier": "req"
   },
   {
    "concept": "Scavengers and omnivores eat what they find",
@@ -167,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "A kite swooping low over a busy fish market, a crow on the roof edge watching.",
-   "context": "This card is about animals who eat what they find, instead of hunting or grazing."
+   "context": "This card is about animals who eat what they find, instead of hunting or grazing.",
+   "tier": "rec"
   },
   {
    "concept": "Camouflage: a match between a body and a place",
@@ -181,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A grey moth on a tree trunk, half-hidden, next to the same moth on a white wall, where she is easy to see.",
-   "context": "This card explains camouflage, which you test in the Paper Caterpillars experiment. Hiding depends on the place as well as the body."
+   "context": "This card explains camouflage, which you test in the Paper Caterpillars experiment. Hiding depends on the place as well as the body.",
+   "tier": "rec"
   },
   {
    "concept": "What does a deer see when a tiger is near?",
@@ -193,7 +198,8 @@
    ],
    "perspectives": [],
    "art": "The same tiger in grass drawn twice: on the left in bright orange as people see her, on the right in dull greens as a deer might see her.",
-   "context": "This card asks whether other animals see a hunter the way we do. Scientists have ideas, but nobody can look through a deer's eyes."
+   "context": "This card asks whether other animals see a hunter the way we do. Scientists have ideas, but nobody can look through a deer's eyes.",
+   "tier": "opt"
   },
   {
    "concept": "Staying alive: watch, keep still, run and stay together",
@@ -207,7 +213,8 @@
    ],
    "perspectives": [],
    "art": "A flock of pigeons bursting up from a road all at once, a hawk shape high above them.",
-   "context": "This card is about how prey animals stay alive. Hiding is only one of their ways."
+   "context": "This card is about how prey animals stay alive. Hiding is only one of their ways.",
+   "tier": "rec"
   },
   {
    "concept": "Hunters and prey shape each other",
@@ -220,7 +227,8 @@
    ],
    "perspectives": [],
    "art": "A long ribbon of time showing a tiger and a deer changing side by side over many generations, each one turned towards the other.",
-   "context": "This card explains how hunters and prey change each other, very slowly, over many generations."
+   "context": "This card explains how hunters and prey change each other, very slowly, over many generations.",
+   "tier": "rec"
   },
   {
    "concept": "Do animals think and feel while they hunt and hide?",
@@ -241,7 +249,8 @@
     }
    ],
    "art": "A tiger lying in grass with a thought bubble showing a herd of deer, and a deer with raised head and a thought bubble showing the tall grass.",
-   "context": "This card asks what goes on inside a hunter and a hunted animal. Scientists do not all agree."
+   "context": "This card asks what goes on inside a hunter and a hunted animal. Scientists do not all agree.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -381,7 +390,7 @@
   ],
   "art": [
    "A forest jeep stopped on a red mud track in a dry forest, a woman forest watcher at the wheel pointing at the ground, a girl and a boy leaning forward.",
-   "A brown streaky nightjar sitting on dry leaves on a mud track, almost invisible, one dark shining eye open.",
+   "A brown streaky jungle nightjar sitting flat on dry leaves on a red mud track, its feathers matching the leaves so it is almost invisible. One dark shining eye is open. Small stones lie around it. A jeep wheel edge is at the corner.",
    "A meadow with spotted deer grazing under a big tree full of grey langur monkeys, one langur dropping a leafy twig.",
    "Tall golden grass with black stripes of shadow, a tiger's head and round ears just showing among the stems.",
    "A house gecko on a wall beside a glowing tube light at night, a moth fluttering close."
@@ -872,7 +881,8 @@
      "art": "The same strips scattered on a plain white bedsheet, where the newspaper strips now stand out clearly.",
      "caption": "4. Do it again on a plain sheet. What changes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper Caterpillars: which ones does a hungry hunter miss?\": two sheets of old newspaper with lots of small print: one, two sheets of plain paper, plain background the same colour as the plain paper, scissors, small bowl or cup, phone timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -984,7 +994,8 @@
      "art": "The child pointing at a newspaper strip on the newspaper, a phone timer in the grown-up's hand.",
      "caption": "3. Time how long it takes to point. Still, then wriggling."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Still or Moving: which caterpillar do eyes find first?\": newspaper spread on the floor, one newspaper strip, piece of light-coloured thread, pencil, phone timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1079,7 +1090,8 @@
      "caption": "3. Which hand holds more food?"
     }
    ],
-   "problem": "A cow eats grass for most of the day, but a tiger does not eat all day. In this activity you pick rice grains like a grazer, and search for hidden beans like a hunter. You find out why the two eat so differently."
+   "problem": "A cow eats grass for most of the day, but a tiger does not eat all day. In this activity you pick rice grains like a grazer, and search for hidden beans like a hunter. You find out why the two eat so differently.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Graze or Hunt? A one-minute food race\": about 2 tablespoons of raw rice, 5 rajma beans, 2 small cups or bowls, phone timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1179,7 +1191,8 @@
      "caption": "3. Many fish are shaded the same way."
     }
    ],
-   "problem": "Many fish, deer and birds are darker on top and paler underneath. In this activity you use two paper tubes and a light to find out why. Light comes from above, like sunlight, so you will look at how each tube is lit."
+   "problem": "Many fish, deer and birds are darker on top and paler underneath. In this activity you use two paper tubes and a light to find out why. Light comes from above, like sunlight, so you will look at how each tube is lit.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow Belly: why so many animals have a pale belly\": 2 empty toilet roll tubes, pencil or a grey or brown crayon, torch, sheet of plain grey or brown paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1266,7 +1279,8 @@
      "art": "The same paper lizard on a plain blue cushion, easy to see.",
      "caption": "3. Move them to the wrong spot. Time it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide a Paper Animal in Your Home\": sheet of plain paper, crayons, scissors, phone timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1349,7 +1363,8 @@
      "caption": "3. A real antlion waits at the bottom."
     }
    ],
-   "problem": "An antlion is the young of a winged insect. She digs a cone-shaped pit in dry sand and waits at the bottom. In this activity you dig a pit in rava and use a grain of rice as the ant, to see how a pit like this catches food without any chase."
+   "problem": "An antlion is the young of a winged insect. She digs a cone-shaped pit in dry sand and waits at the bottom. In this activity you dig a pit in rava and use a grain of rice as the ant, to see how a pit like this catches food without any chase.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Antlion's Trap: a pit of rava\": deep steel bowl or a small steel plate with a rim, about 2 cups of dry rava, spoon, few grains of raw rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1427,7 +1442,8 @@
      "caption": "3. Count a bird feeding alone. Compare."
     }
    ],
-   "problem": "When animals eat, they cannot watch for danger at the same time. Animals that feed in a group can share the watching. In this activity you count how often birds look up while they feed, in a big group and alone."
+   "problem": "When animals eat, they cannot watch for danger at the same time. Animals that feed in a group can share the watching. In this activity you count how often birds look up while they feed, in a big group and alone.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How Often Do They Look Up? Watch a feeding flock\": window or balcony where pigeons, phone timer or a clock with a seconds hand, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1520,7 +1536,8 @@
      "art": "A biscuit crumb on a balcony ledge, a line of ants and a sparrow nearby.",
      "caption": "Day 3. Put out a crumb. Who comes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Home Hunters Diary\": notebook and pencil, torch, crumb of biscuit or a few grains of cooked rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1612,7 +1629,8 @@
      "art": "A pencil reaching into a hole in the bottle while a thick marker is too wide to fit.",
      "caption": "3. Test both beaks."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Feeder for Small Beaks\": empty plastic bottle with its cap, pencil and a thick marker pen, grain, string, tape, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

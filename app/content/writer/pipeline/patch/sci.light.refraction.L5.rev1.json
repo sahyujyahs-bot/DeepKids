@@ -1,0 +1,338 @@
+{
+ "unit": "sci.light.refraction.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "In several cities of East Asia, most young people finishing school are now short-sighted. Two generations ago few were. Numbers are rising in Indian cities too. Genes cannot change that fast, so something in how children live must matter. In 2008 the Australian researcher Kathryn Rose and her team reported that children who spent more hours outdoors were less likely to be short-sighted, also among those who did a lot of close reading. In a trial reported in 2015 in Guangzhou, China, some schools added a 40 minute outdoor class each day. After three years, fewer of those children had become short-sighted. Why daylight helps is not settled. Spectacles correct short sight fully, and wearing them does no harm. Nobody is to blame for short sight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Since 2010 Taiwan has encouraged its schools to take children outdoors for about two hours a day. Afterwards the share of primary school children with poor eyesight stopped rising and fell for a few years, though it stayed high."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "A lens does not need an eye. Synechocystis are round, blue-green bacteria who live in fresh water and make food from light. Each one is about 3 thousandths of a millimetre across. In 2016 Nils Schuergers, Conrad Mullineaux, Annegret Wilde and their team showed that the whole cell works as a ball lens. Light coming from one side is gathered into a bright spot just inside the opposite wall. The bacterium senses the spot and moves away from it, which carries them towards the light. So a being of one cell gathers light with their own body and acts on what they sense. What this is like for the bacterium, nobody can say."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "A dewdrop on a leaf is a ball lens too. It may have been one of the first magnifiers any person looked through."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "The cell may be the smallest lens-based way of sensing the direction of light that is known. Light from different directions lands on different parts of its inner wall."
+  },
+  {
+   "op": "set",
+   "path": "story.text.6",
+   "value": "Poongodi took off her own spectacles and crouched by the wet ground. The far end of the lane melted into soft colours. But the ground in front of her was perfectly clear. She could see each grain of flour in paati's dots, and the tiny dark gaps between the grains."
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'Grains of rice flour, mostly starch,' said Akila. 'Every dot of that kolam is thousands of them.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.20",
+   "value": "'Every eye has a stretch of distances where things are sharp,' said Poongodi slowly. 'Mine is near. Paati's is far. Akila akka's paper one is nearer than near. A lens does not give you more world. It only moves your sharp place.'"
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "Every eye and every lens has a stretch of distances at which the world is sharp. A lens moves that stretch nearer or farther, and no single eye holds every distance at once."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Water Lens test, a small drop of water should show the ink dots that a printed photograph is made of. The dots were on the paper before the drop. The drop added nothing to the paper. It spread the paper's light over more of the light-sensing cells in your eye. So 'too small to see' is a fact about an eye and its lens. Each stronger lens has shown detail, and living beings, that were present before anyone could look."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Seen through a small water drop, the smooth grey of a newspaper photograph should break into separate ink dots. A smaller, rounder drop should show them larger than a wide, flat drop does."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.21",
+   "value": "Routine parts, a3: the lifeguard path times (58.7, 46.6, 35.8, 26.1, 22.1, 20.9 and 25.2 seconds) were worked out by program for run speed 6 and swim speed 1.5 metres each second."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "The totals are about 58.7, 46.6, 35.8, 26.1, 22.1, 20.9 and 25.2 seconds. The straight line enters at 60 metres and takes about 26.1 seconds. The quickest path enters at about 78 metres and takes about 20.7 seconds."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Make a telescope with a round water bottle as a front lens and a magnifier as an eyepiece, indoors only, and empty the bottle afterwards."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "How do you make a small problem big enough to solve?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "Put a lens on it."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "Why is a telescope good for a school sports day?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "It brings the far end of the field close."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "What did the physicist say about the water bottle?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "'Fill it and it is a lens. Empty it and it is for recycling.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why are two touching lenses stronger than one?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "two magnifying glasses of different strengths",
+     "buy": "b-magnifier",
+     "qty": 2
+    },
+    {
+     "item": "a card tube, a rolled sheet of card or a chart-paper roll, about 40 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "buy": "b-ruler",
+     "qty": 1
+    },
+    {
+     "item": "a sign or a poster across a hall or a field in shade",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "The wide bottle",
+    "Both at the same distance",
+    "The narrow bottle"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "The distance from a lens to where it gathers far light",
+    "The width of the lens",
+    "How bright the focused light is"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "+25 dioptres",
+    "+4 dioptres",
+    "+0.25 dioptres"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "A +3 lens",
+    "A +2 lens",
+    "A +1 lens"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "It makes the thing really larger",
+    "It makes the light brighter",
+    "It lets you hold the thing close and still see it sharply"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "A child's cornea does more of the bending",
+    "The young lens is softer and can bulge more",
+    "A child's eye is bigger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "The lens inside the eye",
+    "The pupil",
+    "The clear front window, the cornea"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Water bends light nearly as much as the cornea, so the cornea loses its power",
+    "Water makes the lens stiff",
+    "Water is too dark to see in"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "It is a gathering lens of power 2 dioptres",
+    "It is a spreading lens of power 2 dioptres",
+    "It is a lens with a focal length of 2 metres"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "One that is thinner in the middle than at its edges",
+    "One that bulges in the middle",
+    "One with flat sides"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "The larger bead",
+    "Both the same",
+    "The smaller bead, because it curves more sharply"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "More magnification would fix it",
+    "Light is a wave and blurs two very close points into one",
+    "Viruses let light pass straight through"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "The 70 millimetre one, which gathers four times the light",
+    "The 35 millimetre one",
+    "Neither, since the magnification is the same"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Short sight cannot be inherited at all",
+    "Genes change too slowly to explain a rise within a few decades",
+    "Genes only matter for adults"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 1
+  }
+ ]
+}

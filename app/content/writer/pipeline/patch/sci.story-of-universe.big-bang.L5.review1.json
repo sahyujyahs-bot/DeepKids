@@ -1,0 +1,237 @@
+{
+ "unit": "sci.story-of-universe.big-bang.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "When one part of the Planck satellite's data is looked at alone, it fits a slightly ball-shaped universe better. Most cosmologists think this is a chance wobble in the data, because other measurements go against it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "A drop of ink in a plate of still water takes many minutes, or longer, to tint the far side. Evenness has to travel, and travelling takes time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Space is flat only if the universe holds one exact amount of matter and energy for its rate of expansion. With a little more, space curves like a ball. With a little less, it curves like a saddle. Robert Dicke pointed out in 1969 that any small difference grows as the universe expands. A pencil balanced on its point tips further the longer you wait, in the same way. Today space is flat to better than one part in a hundred. Counting back, the balance at one second had to be right to better than one part in a crore of crores. The pencil has stood on its point for 1,380 crore years. Was it placed with unbelievable care, or did something force it upright?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "A measurement can only show that any curvature is too small to detect. Eleonora Di Valentino and colleagues argued in 2019 that the Planck data alone favour a slightly ball-shaped universe."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "Ordinary matter is 5 parts in 100 of the universe, and two unrelated methods agree. Why do two methods that never met persuade us more than one very careful measurement?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Still Water test, the colour needed minutes, or longer, to cross one plate, while stirred water took seconds. Evenness had to be carried from place to place, and the carrying took time. Opposite sides of the sky match to one part in a lakh, and in the plain history light never had time to cross between them. So the match is a record. Either those far regions once touched, or they began alike, and nobody yet knows which."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A drop of colour placed at one edge of still water should take minutes or longer to tint the far edge. Stirred water should even out in seconds. When the leftover glow set out, regions more than about two degrees apart on today's sky had not had time to exchange light. Yet the whole sky is at one temperature."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Beans are small and are a choking danger for children under 5. Count them back into the jar afterwards. If a bean is swallowed and the child chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "links.1.url",
+   "value": "https://sci.esa.int/web/planck"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A line that is at 500 nanometres in the laboratory is seen at 525 nanometres in a far galaxy. What has happened to the light?",
+    "why": "525 is one twentieth more than 500, so the wave has been stretched by one twentieth, and every line in the galaxy is moved by the same fraction.",
+    "outcome": 0,
+    "opts": [
+     "Stretched by one twentieth",
+     "Squeezed by one twentieth",
+     "Stretched by one half",
+     "Left alone, and only made brighter"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Vesto Slipher found by 1917 that most galaxies were moving away. Why could he not say what this meant for the universe?",
+    "why": "Speed alone says nothing about a pattern. Hubble had the distances, and he could plot speed against distance.",
+    "outcome": 1,
+    "opts": [
+     "He had too few photographs",
+     "He did not know how far away the galaxies were",
+     "He could not tell red from blue",
+     "Galaxies were not yet known to exist"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Why did the Steady State idea attract careful scientists around 1950?",
+    "why": "The Big Bang's age, as then measured, was younger than the Earth. A universe that had always existed had no age to get wrong.",
+    "outcome": 1,
+    "opts": [
+     "The leftover glow had proved it",
+     "It had been tested on a lake",
+     "Nobody had heard of the Big Bang",
+     "It had no age to get wrong, while the Big Bang's age looked too short"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "The Sun is moving at about 370 kilometres each second compared with the leftover glow. How do astronomers know?",
+    "why": "Motion makes the glow very slightly hotter ahead and cooler behind, by about one part in a thousand. Aircraft, balloons and satellites have measured this.",
+    "outcome": 2,
+    "opts": [
+     "The glow is very slightly hotter on one side of the sky than on the opposite side",
+     "The glow is brightest in the Milky Way",
+     "The glow flickers every few minutes",
+     "The glow is the same in every direction to ten decimal places"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Two pictures, 'space stretches' and 'galaxies move apart', give exactly the same numbers for everything measured. What should a careful physicist say?",
+    "why": "Both pictures are ways to describe the same measurements. Neither is a force that pulls on your arm, so neither should be mistaken for one.",
+    "outcome": 2,
+    "opts": [
+     "Only one is right, and it has been found",
+     "Neither can be used for any sum",
+     "Both describe the same measurements, and a picture should not be mistaken for a force",
+     "The universe must be moving through a fixed space"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "In 1953 Fred Hoyle predicted a special property of carbon before any laboratory had measured it. What was his reasoning?",
+    "why": "Carbon exists and we are made of it, so the way stars make it must work. He worked backwards, and a laboratory then found the property.",
+    "outcome": 3,
+    "opts": [
+     "He had seen it in the glow",
+     "Carbon exists, so the way stars make it must work",
+     "He had read it in an old text",
+     "A computer had told him"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Suppose the early universe had cooled a few times more slowly in its first minutes. What would you expect?",
+    "why": "The longer wait would let more neutrons fall apart before they could join protons, so there would be much less helium.",
+    "outcome": 3,
+    "opts": [
+     "Less helium, because more neutrons would have fallen apart first",
+     "More helium, because there would be more neutrons",
+     "The same helium, since cooling does not matter",
+     "No hydrogen at all"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Heavy hydrogen measured in far gas clouds gives about 5 parts in 100 for ordinary matter. The leftover glow gives the same number by another route. Why does that matter?",
+    "why": "Two routes that share no steps are unlikely to share a mistake, so their agreement is much stronger than either result alone.",
+    "outcome": 3,
+    "opts": [
+     "It means the clouds are made of glow",
+     "The two methods use the same instrument",
+     "Two routes with no steps in common are unlikely to share the same mistake",
+     "It proves that the glow is dust"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A paragraph with Lemaître's expansion rate went missing from the 1931 English translation of his paper. What did Mario Livio find in 2011?",
+    "why": "Livio found Lemaître's own letters. Lemaître had translated the paper himself and left the paragraph out, because newer numbers existed.",
+    "outcome": 4,
+    "opts": [
+     "Hubble had cut it out to protect his fame",
+     "Lemaître had left it out himself",
+     "The journal had lost the page",
+     "The paragraph had been wrong"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Nobody has yet detected the neutrinos left over from the first second. Why not?",
+    "why": "They pass through matter almost without touching it and carry so little energy that no instrument yet built can feel them.",
+    "outcome": 5,
+    "opts": [
+     "They have all decayed",
+     "They are hidden behind the Moon",
+     "They carry so little energy that no instrument yet built can feel them",
+     "They were never made"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.12",
+   "value": {
+    "t": "mcq",
+    "p": "In 1781 Immanuel Kant argued that proofs can be given both that the world began and that it did not. What did he conclude?",
+    "why": "Kant took the matching proofs to show that reasoning without evidence cannot settle the question. Measurement gave it something to test.",
+    "outcome": 6,
+    "opts": [
+     "Reasoning without evidence cannot settle the question",
+     "The world began, as the first proof shows",
+     "The world had no beginning, as the second proof shows",
+     "Science must stop asking the question"
+    ],
+    "a": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Fats do a second job that no living being could do without. Because fatty tails avoid water, fatty molecules in water line up by themselves. They form a sheet two molecules thick, with the tails hidden in the middle. Every cell in every living being is wrapped in such a sheet. It keeps the inside of the cell in and the outside out. In 1925 two Dutch scientists, Evert Gorter and François Grendel, took the fatty molecules from red blood cells and spread them on water. The fatty layer covered about twice the area of the cells' surfaces. So the skin of a cell had to be two layers thick. Your brain is rich in such membranes. About half of the brain's dry weight is fat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "We have met the three families in food. What happens to them inside you? Your gut does not use a dal protein as a dal protein. It cuts every protein into single amino acids, and every starch chain into glucose. The pieces pass into the blood. Your cells then string amino acids together in the orders that your own instructions give. The amino acids from last night's dal may now be part of your hair or your muscle. This rebuilding never stops. In the 1930s Rudolf Schoenheimer and David Rittenberg fed animals amino acids marked with a heavier kind of nitrogen atom. They expected a grown animal to burn the food and pass the nitrogen out. They found that a large share of the marked nitrogen had been built into the body."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than two thousand years, doctors in Greece, Rome and Europe taught that all foods hold one single nourishing substance. Bread, meat and oil were thought to differ only in how much of it they held. The idea was believable. People do stay alive on very different diets, so it seemed that one thing in all foods must be doing the work. In the early 1800s chemists began to take foods apart and weigh what they found. Michel Eugène Chevreul in Paris showed what fats are made of. About 1827 the English doctor William Prout sorted the material of foods into three groups, which he called sugary, oily and albuminous. They are our carbohydrates, fats and proteins. He was guided by milk, which holds all three. In 1838 the Dutch chemist Gerardus Mulder studied the third group. The Swedish chemist Jöns Jacob Berzelius suggested the name protein, from a Greek word meaning 'of first importance'. In the 1890s Emil Fischer in Berlin worked out the shapes of the sugars and showed that proteins are chains of amino acids. In 1954 G. N. Ramachandran in Madras showed how three such chains wind into collagen."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "A scientist feeds animals marked nitrogen in amino acids and finds a large share built into the body. What does this show?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Starch in ordinary white paper (two searches found no source; the unit already says 'often' and 'some'). Groundnut's low starch and the onion having no starch are confirmed.",
+    "Schoenheimer and Rittenberg: the share of marked nitrogen kept in the body (two searches found the experiment but not the figure; the unit now says 'a large share').",
+    "Prout's three groups dated 1827 (two searches did not surface the year; the unit now says 'about 1827'). Mulder and Berzelius, 1838, are confirmed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 29 confirmed, 0 corrected, 3 softened, 3 left. Softened: brain fat is now 'about half' of dry weight, Schoenheimer's result is 'a large share', and Prout is 'about 1827'. The groundnut figures (49 g fat, 26 g protein) match the United States food tables; the Indian tables of 2017 give about 40 g and 24 g."
+  }
+ ]
+}

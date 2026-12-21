@@ -1,0 +1,19 @@
+{
+ "unit": "sci.electricity.electrical-safety.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Brihadaranyaka Upanishad 5.7: that the text calls lightning Brahman. Needs a reader of the text: one search gave no translation, and the unit paraphrases.",
+    "An Indian flying fox's wingspan is more than a metre.",
+    "Dates of Ohm 1827, Galvani 1791, Volta 1800, du Bois-Reymond 1840s; the earth pin of an Indian three-pin plug is longer and connects first; the supply neutral earthed at the transformer. (Indian sockets of 6 and 16 amperes are confirmed from IS 1293.)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 1 confirmed (Wertheimer and Leeper 1979 and the 2002 listing), 0 corrected, 0 softened, 3 left, 1 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is."
+  }
+ ]
+}

@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "The minerals in a rock can be seen with a lens and named by tests, so there is one honest view here. What counts as a mineral at the edges has its own card.",
    "art": "A piece of speckled granite with three arrows to enlarged grains labelled quartz, feldspar and mica.",
-   "context": "This card says what a rock is made of, before we ask how rocks are made."
+   "context": "This card says what a rock is made of, before we ask how rocks are made.",
+   "tier": "req"
   },
   {
    "concept": "Geologists sort rocks by how they were made, and there are three ways",
@@ -52,7 +53,8 @@
    "perspectives": [],
    "one_view": "Geologists everywhere use these three groups. How they came to accept that some rocks were once melted is told in the history part of this lesson.",
    "art": "Three panels: a glowing melt cooling into a speckled rock, grains settling in water into layers, and a layered rock being squeezed and heated into a banded rock.",
-   "context": "This card gives the three groups that the next cards explain one by one."
+   "context": "This card gives the three groups that the next cards explain one by one.",
+   "tier": "req"
   },
   {
    "concept": "Igneous rock: melted rock that cooled and turned solid",
@@ -68,7 +70,8 @@
    "perspectives": [],
    "one_view": "People have watched lava cool into rock at many volcanoes, so there is one honest view of how this group forms.",
    "art": "A cut-away volcano with red magma rising, some stopping underground in a large pocket and some flowing out of the top as lava.",
-   "context": "This card explains the first of the three groups: rocks that were once liquid."
+   "context": "This card explains the first of the three groups: rocks that were once liquid.",
+   "tier": "req"
   },
   {
    "concept": "Crystal size tells how fast a melt cooled: granite and basalt",
@@ -83,7 +86,8 @@
    "perspectives": [],
    "one_view": "Around 1800 the Scottish scientist James Hall melted basalt in a furnace and cooled it at different speeds. The result has been repeated many times since.",
    "art": "Two rock pieces side by side: speckled granite with large clear grains labelled cooled slowly, deep down, and plain dark basalt labelled cooled quickly, at the surface.",
-   "context": "This card shows how to read the cooling history of an igneous rock from its grains."
+   "context": "This card shows how to read the cooling history of an igneous rock from its grains.",
+   "tier": "opt"
   },
   {
    "concept": "The Deccan: lava that covered much of western and central India",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "The extent, thickness and age of the Deccan lava have been measured by many teams, so there is one honest view of these facts. What the eruptions did to life on Earth is debated, and that has its own card.",
    "art": "Flat-topped hills of the Western Ghats in stepped layers of dark rock, with a small map of India showing the Deccan lava area shaded.",
-   "context": "This card shows igneous rock on a huge scale in India."
+   "context": "This card shows igneous rock on a huge scale in India.",
+   "tier": "opt"
   },
   {
    "concept": "The old granite and gneiss of South India",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "The ages of these rocks have been measured in several laboratories with atoms that keep time, as a later card explains.",
    "art": "Rounded grey granite boulders with a carved stone temple among them, and a child's hand resting on the rock.",
-   "context": "This card shows that the ground under much of South India is some of the oldest rock on Earth."
+   "context": "This card shows that the ground under much of South India is some of the oldest rock on Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Sedimentary rock: grains that settled, were buried and stuck together",
@@ -130,7 +136,8 @@
    "perspectives": [],
    "one_view": "Sediment can be watched settling in rivers and lakes today, and drilling into the sea floor shows it hardening with depth.",
    "art": "A river carrying sand into a sea, with a cut-away of the sea floor showing loose sand at the top grading down into solid layered sandstone.",
-   "context": "This card explains the second of the three groups: rocks made of settled grains."
+   "context": "This card explains the second of the three groups: rocks made of settled grains.",
+   "tier": "req"
   },
   {
    "concept": "Layers are pages, with the oldest at the bottom",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A cliff with five coloured layers numbered 1 at the bottom to 5 at the top, with ripple marks in one layer and shells in another.",
-   "context": "This card gives the rule for reading a stack of rock layers, and credits three people who reasoned it out in three countries."
+   "context": "This card gives the rule for reading a stack of rock layers, and credits three people who reasoned it out in three countries.",
+   "tier": "req"
   },
   {
    "concept": "Limestone and coal: rock made by living beings",
@@ -173,7 +181,8 @@
    "perspectives": [],
    "one_view": "Shell pieces can be seen in limestone under a lens, and plant remains in coal under a microscope, so there is one honest view here.",
    "art": "A sea floor with clams, snails and corals above a cut-away that shows shell mud grading down into solid limestone full of shell shapes.",
-   "context": "This card shows that living beings make rock, which blurs the line between the living world and the rock world."
+   "context": "This card shows that living beings make rock, which blurs the line between the living world and the rock world.",
+   "tier": "opt"
   },
   {
    "concept": "Fossils: the shapes of past life kept in rock",
@@ -201,7 +210,8 @@
     }
    ],
    "art": "Four steps in a row: a shelled sea animal on the sea floor, the shell half buried in mud, the shell deep under many layers, and a cliff with the fossil shell showing.",
-   "context": "This card explains how the shape of a living being comes to be kept in stone."
+   "context": "This card explains how the shape of a living being comes to be kept in stone.",
+   "tier": "rec"
   },
   {
    "concept": "Fossils are rare: quick burial is needed, and most beings leave none",
@@ -216,7 +226,8 @@
    "perspectives": [],
    "one_view": "Scientists who study how bodies break down have watched this on beaches, in forests and in laboratories, so there is one honest view here.",
    "art": "A split picture: on the left a leaf on open ground breaking up in rain, on the right the same leaf under a fresh layer of mud with its outline kept.",
-   "context": "This card explains why so few living beings become fossils, and links to the test you do at home."
+   "context": "This card explains why so few living beings become fossils, and links to the test you do at home.",
+   "tier": "rec"
   },
   {
    "concept": "Sea shells on mountain tops: rock is lifted",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "Satellites now measure the movement of the plates and the rise of the Himalaya directly, so there is one honest view of this today.",
    "art": "A mountain peak with a zoom-in circle showing shell fossils in the summit rock, and a small diagram of two slabs of land pushing together with folded layers between them.",
-   "context": "This card answers the puzzle the lesson opened with: how a sea shell comes to be on a mountain."
+   "context": "This card answers the puzzle the lesson opened with: how a sea shell comes to be on a mountain.",
+   "tier": "opt"
   },
   {
    "concept": "Metamorphic rock: changed by heat and squeezing, without melting",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "Laboratories have heated and squeezed rock samples and watched these changes happen, so there is one honest view here.",
    "art": "Four pairs joined by arrows: limestone to marble, sandstone to quartzite, mudstone to slate, granite to banded gneiss.",
-   "context": "This card explains the third of the three groups: rocks that were changed while still solid."
+   "context": "This card explains the third of the three groups: rocks that were changed while still solid.",
+   "tier": "req"
   },
   {
    "concept": "The rock cycle: any rock can become any other",
@@ -273,7 +286,8 @@
     }
    ],
    "art": "A circle of arrows joining three rocks labelled igneous, sedimentary and metamorphic, with small pictures on the arrows: rain and a river, burial and squeezing, melting and cooling.",
-   "context": "This card joins the three groups into one slow cycle."
+   "context": "This card joins the three groups into one slow cycle.",
+   "tier": "req"
   },
   {
    "concept": "Reading a loose stone, and collecting without harm",
@@ -289,7 +303,8 @@
    "perspectives": [],
    "one_view": "The scratch test gives the same order for everyone, and the safety rules come from real injuries, so there is one honest view here.",
    "art": "A child's hands scratching a white stone with a steel spoon on a newspaper, with a small row of stones in an egg tray, each with a paper label.",
-   "context": "This card shows how to study a stone yourself, and how to collect safely and lawfully."
+   "context": "This card shows how to study a stone yourself, and how to collect safely and lawfully.",
+   "tier": "rec"
   },
   {
    "concept": "How old is a rock? Atoms that keep time",
@@ -319,7 +334,8 @@
     }
    ],
    "art": "A zircon crystal drawn three times, at formation, at half time and now, with green dots for uranium slowly replaced by grey dots for lead.",
-   "context": "This card explains how the huge ages in this lesson are measured, and how the answer changed over time."
+   "context": "This card explains how the huge ages in this lesson are measured, and how the answer changed over time.",
+   "tier": "rec"
   },
   {
    "concept": "What killed the dinosaurs: the Deccan lava, a rock from space, or both?",
@@ -345,7 +361,8 @@
     }
    ],
    "art": "A split scene: on the left, lava pouring across a plain under a smoky sky, on the right a bright streak falling towards a sea, with a thin dark layer drawn in a cliff between them.",
-   "context": "This card gives a live debate among scientists, in which India's own rocks are part of the evidence."
+   "context": "This card gives a live debate among scientists, in which India's own rocks are part of the evidence.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth is the source of our materials: stone, sand, salt and metals",
@@ -369,7 +386,8 @@
     }
    ],
    "art": "A kitchen shelf with a steel spoon, an aluminium pressure cooker, a copper wire, a glass tumbler, a clay pot and a phone, each joined by a thin line to a small picture of the rock it came from.",
-   "context": "This card teaches that the Earth is the source of many useful materials, including metals."
+   "context": "This card teaches that the Earth is the source of many useful materials, including metals.",
+   "tier": "rec"
   },
   {
    "concept": "Oil, natural gas and coal: old life, buried and heated",
@@ -385,7 +403,11 @@
    "perspectives": [],
    "one_view": "How fossil fuels form, and that burning them heats the Earth, are both agreed by scientists. What to do about it is a matter of many views.",
    "art": "A cut-away of sea and rock in three time steps: tiny beings sinking to the sea floor, mud burying them, and a drill reaching dark oil held in the pores of a sandstone layer.",
-   "context": "This card teaches that oil and natural gas come from the Earth, how they formed, and why they can run out."
+   "context": "This card teaches that oil and natural gas come from the Earth, how they formed, and why they can run out.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Mining: who digs, who pays the cost, and who decides",
@@ -416,7 +438,8 @@
     }
    ],
    "art": "A stone quarry with workers in masks and helmets cutting stone under a spray of water, and a forested hill with a village behind.",
-   "context": "This card looks honestly at what it costs to take materials from the Earth, with several views and no blame on the family."
+   "context": "This card looks honestly at what it costs to take materials from the Earth, with several views and no blame on the family.",
+   "tier": "opt"
   },
   {
    "concept": "What counts as a rock or a mineral? Ice, coal, glass and the edges of the words",
@@ -443,7 +466,8 @@
     }
    ],
    "art": "A row of five things with question marks above them: an ice cube, a lump of coal, a piece of black volcanic glass, a pearl and a tooth.",
-   "context": "This card shows where the definitions of rock and mineral run out, and invites the child to question them."
+   "context": "This card shows where the definitions of rock and mineral run out, and invites the child to question them.",
+   "tier": "opt"
   },
   {
    "concept": "Did life begin on rock?",
@@ -469,7 +493,8 @@
     }
    ],
    "art": "A split picture: on the left a tall mineral chimney on a dark sea floor with shimmering water rising, on the right a steaming pool on volcanic rock under an early sky.",
-   "context": "This card follows rocks out to one of the biggest open questions in science."
+   "context": "This card follows rocks out to one of the biggest open questions in science.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -747,13 +772,13 @@
    "term": "Rock",
    "meaning": "A solid made of grains or crystals of one or more minerals.",
    "example": "A granite kitchen counter is a rock.",
-   "art": "A speckled stone with a close-up circle of grains."
+   "art": "A speckled grey granite stone with a close-up circle showing its grains of black, pink and clear glassy crystals packed together. A thin line joins the stone to the circle. Label: granite, grains."
   },
   {
    "term": "Mineral",
    "meaning": "A natural solid whose tiny particles are arranged in a regular pattern.",
    "example": "Quartz and salt are minerals.",
-   "art": "A salt crystal drawn as a tiny cube."
+   "art": "A salt crystal drawn as a tiny white cube beside a magnified view showing a neat grid of balls in rows, repeated the same all through. A magnifier sits between. Label: mineral."
   },
   {
    "term": "Crystal",
@@ -765,7 +790,7 @@
    "term": "Grain",
    "meaning": "One small piece of a rock, such as a speck of sand or a crystal.",
    "example": "The grey glassy specks in granite are grains of quartz.",
-   "art": "Grey, pink and black grains magnified."
+   "art": "Three kinds of grain magnified in a circle: grey glassy quartz, pink feldspar and black mica, drawn as small angular chips packed together. Granite's colours labelled. Label: grains."
   },
   {
    "term": "Geologist",
@@ -777,13 +802,13 @@
    "term": "Igneous rock",
    "meaning": "Rock that formed from melted rock that cooled.",
    "example": "Granite and basalt are igneous rocks.",
-   "art": "Molten rock cooling into a speckled stone."
+   "art": "Two panels. Left: glowing red molten rock in a pocket under the ground. Right: the same pocket after cooling, now a speckled grey stone. A wide arrow joins them. Label: igneous rock."
   },
   {
    "term": "Magma",
    "meaning": "Melted rock under the ground.",
    "example": "Magma is lighter than the solid rock around it, so it rises.",
-   "art": "Red melted rock rising under a volcano."
+   "art": "A cross-section of a volcano with red molten rock rising from a chamber beneath, climbing through a pipe towards the crater at the top. Arrows show the rise. Label: magma."
   },
   {
    "term": "Lava",
@@ -801,43 +826,43 @@
    "term": "Basalt",
    "meaning": "A dark igneous rock that cooled quickly from lava, with crystals too small to see.",
    "example": "The hills of the Deccan are made of basalt.",
-   "art": "Dark flat-topped hills of stepped rock."
+   "art": "Dark flat-topped hills of stepped rock on the Deccan, with horizontal layers of black stone like stairs and a pale sky behind. A close-up circle shows tiny fine crystals. Label: basalt."
   },
   {
    "term": "Sediment",
    "meaning": "Loose material such as sand, mud and shells that settles in layers.",
    "example": "A river drops sediment where it slows down.",
-   "art": "A river carrying sand into a sea."
+   "art": "A river carrying sand, mud and a few shells into the sea, with a brown fan of sediment spreading out across the water at the mouth and settling to the bottom. Arrows show the flow. Label: sediment."
   },
   {
    "term": "Sedimentary rock",
    "meaning": "Rock that formed when sediment was buried, pressed and cemented together.",
    "example": "Sandstone and limestone are sedimentary rocks.",
-   "art": "Layers of grains pressed into solid rock."
+   "art": "A cross-section with loose layers of grains at the top, arrows pressing down, and at the bottom the same layers turned to solid banded rock. A wide arrow joins them. Label: sedimentary rock."
   },
   {
    "term": "Layer",
    "meaning": "One flat sheet of material laid down on another.",
    "example": "A road cutting through a hill shows layers as stripes.",
-   "art": "A cliff with coloured stripes."
+   "art": "A road cutting through a hill, with horizontal bands of different colours, red, cream and brown, clearly visible in the cliff face. A white arrow marks one layer. Label: layers."
   },
   {
    "term": "Cement",
    "meaning": "The natural glue of minerals that sticks grains together in a sedimentary rock.",
    "example": "Minerals left by seeping water cement sand grains into sandstone.",
-   "art": "Grains with fine glue between them."
+   "art": "A close-up of sand grains, each a rounded chip, with fine pale glue filling the small spaces between them. Arrows from labels point to a grain and to the glue. Labels: grain, cement."
   },
   {
    "term": "Sandstone",
    "meaning": "A sedimentary rock made of sand grains that have been cemented together.",
    "example": "The Hawa Mahal in Jaipur is built of red and pink sandstone.",
-   "art": "A red sandstone wall with visible grains."
+   "art": "A red sandstone wall with a carved arch like the Hawa Mahal, and a close-up circle showing visible sand grains stuck together. The wall is red and pink. Label: sandstone."
   },
   {
    "term": "Limestone",
    "meaning": "A sedimentary rock made mostly of calcite, much of it from the shells of sea animals.",
    "example": "Cement is made from limestone.",
-   "art": "A hill of white stone with shell shapes."
+   "art": "A hill of white stone with shell shapes visible in the face of it, and a close-up circle showing a spiral shell embedded in the rock. Label: limestone."
   },
   {
    "term": "Coal",
@@ -855,13 +880,13 @@
    "term": "Trace fossil",
    "meaning": "A fossil of what a living being did, such as a track or a burrow, and not the body.",
    "example": "A footprint kept in hardened mud is a trace fossil.",
-   "art": "A row of footprints in stone."
+   "art": "A row of footprints in a slab of hardened grey mud, each showing the print of toes, in a line across the slab. A thin line marks the direction of walking. Label: trace fossil."
   },
   {
    "term": "Mould",
    "meaning": "A hollow of the same shape left in rock after a shell dissolved away.",
    "example": "A shell-shaped hollow in a stone is a mould. It also means a fungus, but here we use the first meaning.",
-   "art": "A hollow in rock shaped like a shell."
+   "art": "A hollow in a piece of rock shaped like a shell, with ridges on its inside surface and no shell inside. A loose real shell of the same shape sits beside it. Label: mould."
   },
   {
    "term": "Amber",
@@ -873,31 +898,31 @@
    "term": "Metamorphic rock",
    "meaning": "Rock that formed when an older rock was heated and squeezed deep in the Earth, without melting.",
    "example": "Marble and slate are metamorphic rocks.",
-   "art": "Banded rock being squeezed and heated."
+   "art": "Banded rock deep underground with big arrows pushing from both sides and a glowing orange region around it, showing heat. The bands bend. The rock is not melted. Label: squeezed and heated."
   },
   {
    "term": "Marble",
    "meaning": "A metamorphic rock made from limestone, with sparkling crystals.",
    "example": "The Taj Mahal is built of white marble from Makrana in Rajasthan.",
-   "art": "A white marble slab with fine veins."
+   "art": "A slab of white marble with fine grey veins running through it, and a small picture of the Taj Mahal's dome beside it. A close-up circle shows sparkling crystals. Label: marble."
   },
   {
    "term": "Slate",
    "meaning": "A metamorphic rock that splits into flat sheets.",
    "example": "Slate covers roofs in the hills of Himachal Pradesh.",
-   "art": "A grey slate splitting into thin sheets."
+   "art": "A grey piece of slate splitting into thin flat sheets, like pages of a book, with a stack of thin sheets beside it. A roof of slate tiles on a small hill house behind. Label: slate."
   },
   {
    "term": "Gneiss",
    "meaning": "A metamorphic rock with its minerals drawn out into bands.",
    "example": "The rock hill in Lalbagh, Bengaluru, is gneiss.",
-   "art": "A banded grey rock with pink and black stripes."
+   "art": "A banded grey rock cut open, with pink and black stripes alternating in neat bands, and a smooth round hill of the same rock in the background. Label: gneiss."
   },
   {
    "term": "Weathering",
    "meaning": "The slow breaking down of rock by rain, heat, cold and plant roots.",
    "example": "A peepal root can split a stone wall.",
-   "art": "A tree root cracking a rock."
+   "art": "A peepal tree root pushing into a crack in a rock and splitting it open, with a gap at the crack and a few broken chips below. Label: weathering."
   },
   {
    "term": "Lichen",
@@ -909,31 +934,31 @@
    "term": "Rock cycle",
    "meaning": "The slow set of changes by which rock is broken down, carried, buried, changed, melted and made again.",
    "example": "Granite can become sand, then sandstone, then quartzite and then granite again.",
-   "art": "A circle of arrows joining three kinds of rock."
+   "art": "A circle of arrows joining three rock pictures: igneous rock, sedimentary rock and metamorphic rock, each with a small label, and arrows between them labelled with steps such as cooling, burying and heating. Label: rock cycle."
   },
   {
    "term": "Plate",
    "meaning": "One of the huge slabs that the Earth's outer shell is broken into, which move a few centimetres a year.",
    "example": "India's plate is pushing into Asia and lifting the Himalaya.",
-   "art": "Two slabs of land pushing together with a mountain rising."
+   "art": "A cross-section of two slabs of land pushing together with a mountain rising at the join, snow on its peak. Big arrows push in from both sides. Label: plates, Himalaya."
   },
   {
    "term": "Hardness",
    "meaning": "How well a mineral resists being scratched.",
    "example": "A steel spoon scratches marble and cannot scratch quartz.",
-   "art": "A spoon scratching a soft white stone."
+   "art": "A steel spoon scratching a soft white stone, leaving a visible line, and then a hard clear quartz crystal, where the spoon leaves no mark. The spoon is drawn twice. Labels: marble scratched, quartz not."
   },
   {
    "term": "Atom",
    "meaning": "A tiny particle, far too small to see, that everything is made of.",
    "example": "Atoms of uranium slowly change into atoms of lead.",
-   "art": "A big dot with a few small dots circling."
+   "art": "A single atom drawn as a big dot in the middle with a few small dots circling it in rings, in blue on a pale ground. Label: atom."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together.",
    "example": "Water is a molecule made of two kinds of atom.",
-   "art": "Three balls joined together."
+   "art": "Three balls joined together into one water molecule: one big red ball and two small white balls attached to it at an angle. A droplet outline beside it for scale. Label: molecule."
   },
   {
    "term": "Billion",
@@ -945,49 +970,49 @@
    "term": "Meteorite",
    "meaning": "A rock that fell from space and reached the ground.",
    "example": "Meteorites are about 4.57 billion years old.",
-   "art": "A dark stone with a burnt surface."
+   "art": "A dark stone with a burnt, melted-looking surface, with a few pits on it, lying on grass. A dotted streak above it shows where it fell from the sky. Label: meteorite."
   },
   {
    "term": "Ore",
    "meaning": "Rock that holds enough of a metal to be worth mining.",
    "example": "Iron ore is a red-brown rock.",
-   "art": "A heap of red-brown rock."
+   "art": "A heap of red-brown rock with a few shiny streaks of iron in it, drawn like a pile of chunky stones in front of a mine. A close-up circle shows metallic grains. Label: iron ore."
   },
   {
    "term": "Metal",
    "meaning": "A shiny material that can be hammered, bent and shaped, and that carries heat and electricity well.",
    "example": "Iron, copper and aluminium are metals.",
-   "art": "A steel spoon, a copper wire and an aluminium cooker."
+   "art": "Three metal objects side by side: a steel spoon, a coil of copper wire and a shiny aluminium cooker. Each has a small arrow of heat or a spark to show it conducts. Label: metals."
   },
   {
    "term": "Mining",
    "meaning": "Digging rock or ore out of the Earth.",
    "example": "Iron ore is mined near Ballari in Karnataka.",
-   "art": "Workers and trucks in a deep open pit."
+   "art": "A deep open pit mine seen from the side, stepped terraces going down, with trucks on the ramps and diggers at the bottom. A reddish ore colour on the walls. Label: mining."
   },
   {
    "term": "Quarry",
    "meaning": "A place where stone is cut out of the ground to be used as a building material.",
    "example": "Sandstone is cut from quarries in Rajasthan.",
-   "art": "A stone quarry with cut steps."
+   "art": "A stone quarry with steps cut into the pink sandstone, flat faces and blocks stacked in rows, and a loading truck at the bottom. Label: quarry."
   },
   {
    "term": "Oil",
    "meaning": "A dark liquid that formed from the remains of tiny sea beings, which is made into petrol and diesel.",
    "example": "The first oil well in India was drilled at Digboi in Assam.",
-   "art": "A drill tower over dark oil."
+   "art": "A drilling tower over dark ground, with a pipe going down through layers to a pocket of black oil under a layer of rock. An arrow shows the oil rising. Label: oil well."
   },
   {
    "term": "Natural gas",
    "meaning": "A gas that formed deep in the Earth from old sea beings, used as cooking and vehicle fuel.",
    "example": "CNG in a bus is natural gas squeezed into a tank.",
-   "art": "A gas pipe going into a cooker."
+   "art": "A gas pipe running into a kitchen cooker with a blue flame burning on the burner. A cutaway of the pipe shows an arrow of gas inside. A small tank labelled CNG sits beside. Label: natural gas."
   },
   {
    "term": "Fossil fuel",
    "meaning": "Coal, oil and natural gas, which formed from old living beings buried in rock.",
    "example": "Burning a fossil fuel adds a gas to the air that heats the Earth.",
-   "art": "A lump of coal, a drop of oil and a flame."
+   "art": "Three fossil fuels in a row: a black lump of coal, a drop of dark oil and a flame for gas, joined by a bracket labelled fossil fuel. A small plant and sea animal drawn above show where they came from."
   },
   {
    "term": "Glacier",
@@ -1017,19 +1042,19 @@
    "term": "Energy",
    "meaning": "What makes things happen, such as heat, light and movement. Scientists use it as a working idea. Nobody has a final definition of what energy is, and you can ask what you would test.",
    "example": "Making a metal from ore takes a great deal of heat energy.",
-   "art": "A furnace heating a lump of ore."
+   "art": "A furnace glowing orange with a lump of red-brown ore inside it, and wavy orange arrows showing heat going in. A trickle of molten metal comes from the bottom. Label: much heat energy."
   },
   {
    "term": "Pressure",
    "meaning": "A steady push on something. Deep underground, the weight of the rock above presses on the rock below.",
    "example": "Pressure squeezes buried sand into sandstone.",
-   "art": "Layers of rock with arrows pressing down from above."
+   "art": "A cross-section of layers of grains deep underground with big arrows pressing down from the rock above, squeezing the grains together at the bottom. Labels: weight above, squeezed."
   },
   {
    "term": "Space",
    "meaning": "The huge place beyond the Earth where the Sun, Moon and stars are. Science uses the word in several ways, and nobody has a final answer to what space itself is.",
    "example": "Meteorites are rocks that fell from space.",
-   "art": "The Earth with stars around it and a meteorite falling."
+   "art": "The Earth as a blue ball with stars around it in black space, and a bright streak of a meteorite falling towards it, glowing orange at the head. A dotted line shows its path. Label: from space."
   }
  ],
  "games": [
@@ -1371,7 +1396,8 @@
      "parent": "What this test cannot tell: it cannot show how minerals replace a shell, how long it takes, or what happens under heat and pressure. It shows only why quick burial matters.",
      "think": "If most beings left no fossil, how can we know who lived long ago?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Buried Print Test: what does it take to keep the shape of a leaf?\": atta, water, steel plate or 3 small plates, leaf with clear veins, rolling pin, teaspoon, small cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1437,7 +1463,8 @@
      ],
      "think": "What else would you want to know about this stone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read a stone at home: grains, specks and stripes\": hand lens or a phone camera with zoom, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1514,7 +1541,8 @@
      ],
      "think": "Where else might slow growth make big crystals?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crystals large and small: salt, sugar and mishri\": pinch of table salt, pinch of fine sugar, piece of mishri or kalkandu, hand lens or a phone camera with zoom, dark plate or a sheet of dark paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1604,7 +1632,8 @@
      "adult": false,
      "think": "How could you tell if a stack of layers had been turned upside down?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Layers like pages: settle sand, soil and gravel in a bottle\": clear plastic bottle of 1 litre with a wide mouth, 1 cup of garden soil, half a cup of sand, quarter cup of small pebbles or aquarium gravel, jug of water and a funnel or a big spoon, second type of soil or sand of a different colour. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1675,7 +1704,8 @@
      "parent": "Steel began as iron ore. Aluminium began as a rock called bauxite. Copper wire began as copper ore. Glass is melted sand. Clay pots are baked clay. Cement is made from limestone. Salt comes from sea water or from the ground. Plastic is made from oil. Cooking fuel and CNG are natural gas, or are made with it. A phone holds more than thirty materials from rock. Mining and drilling take energy and change land and lives. None of this is a child's fault.",
      "think": "Which one thing in your table would be hardest to do without?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From the Earth to your kitchen: trace ten things back\": paper and a pencil, ten things from your kitchen or home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1742,7 +1772,8 @@
      ],
      "parent": "Real rock folds because it is hot and squeezed very slowly. The same rock struck quickly when cold would shatter. The model shows the shape and not the heat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push and fold: a model of how mountains rise\": 4 thin cloths, two hardback books, table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1819,7 +1850,8 @@
      ],
      "think": "What could we use instead of oil and gas?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil in a sponge: how oil and gas sit in rock\": dry kitchen sponge, glazed ceramic tile or a steel plate, tray, half a cup of water with a spoonful of turmeric or a few drops of food colour, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1883,7 +1915,8 @@
      ],
      "think": "How could we get the metal we need while digging less?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who digs, who pays, who decides: a family talk about mining\": four small paper cards, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -1954,7 +1987,8 @@
      "think": "Where do you think this stone has been before it came to this path?"
     }
    ],
-   "safety": "Pick up only small loose stones from open ground. Never hit, break or throw a rock. Never climb a cliff or enter a quarry or a mine. Never take stones from a protected place. Wash your hands afterwards."
+   "safety": "Pick up only small loose stones from open ground. Never hit, break or throw a rock. Never climb a cliff or enter a quarry or a mine. Never take stones from a protected place. Wash your hands afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Collect three loose stones safely, if you have a path or a park nearby\": old egg tray or a small box, paper labels and a pencil, hand lens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2070,7 +2104,8 @@
      ],
      "think": "If time is measured by atoms and clocks, and nobody knows what time is, what do you make of the ribbon?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Earth on a string: 4.54 metres of time\": about 5 metres of string, metre ruler or a tape measure, paper tags, long corridor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2173,7 +2208,8 @@
     "Pour the mix slowly down a tilted tray with water running over it, so the heavy gravel stops first and the mud travels farthest.",
     "Use a cloth as a filter over a bowl, and pour the cloudy water through it to keep the mud."
    ],
-   "your_turn": "Design your own sorter, and test it. What did you change that made it cleaner or faster? How does a river sort its load, and how is it like your sorter?"
+   "your_turn": "Design your own sorter, and test it. What did you change that made it cleaner or faster? How does a river sort its load, and how is it like your sorter?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The river sorter: separate gravel, sand and mud with kitchen tools\": mix of 1 cup of soil or mud, tea strainer, jug of water and a spoon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -2598,7 +2634,8 @@
    ],
    "a": 0,
    "why": "Oil and natural gas formed from tiny sea beings buried over millions of years. People burn them in a few hundred, so the Earth cannot refill them in time.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

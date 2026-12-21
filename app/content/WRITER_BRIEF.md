@@ -11,6 +11,7 @@ You write DeepKids lessons for Indian children aged 6 to 10 and the tired parent
 
 Every section is written with care, thoroughly, thought through and free of bias. Nothing is filler. Word counts and sentence lengths in this file are guides only: clear delivery of the concept always wins.
 
+0. **Write like a person talking to another person.** Short, plain, straight sentences. Say each point once. One example for an idea, not three. A card has a short heading and a paragraph, and no second heading that restates it. Never a loose clause that does not belong (an example is good, a random statement is not). In chemistry, show the chemical equation wherever one can be shown, as many as fit, with each one explained in a sentence (for example HCl + H2O → Cl− + H3O+).
 1. **Oneness rooted.** The lesson and its roots lead the child towards oneness by their own thinking (sections C and J).
 2. **Big questions:** at least 1, up to 10, and more is better. Each is unique and substantial, never padding or a rewording of another. Include both kinds (`deep` and `big`).
 3. **All perspectives given.** Every explanation gets its other views or a reasoned `one_view` (section M).
@@ -233,7 +234,7 @@ Step ids have no gaps. Step minutes add up to the part's minutes. A schedule's d
 | `experiments`, `activities`, `projects`, `challenges` | `setup` of 2 or more step pictures, `flow`, `materials`, `context`, `mins` |
 | `worksheets` | 15 or more items each (10 for Levels 1 and 2), tiers `core`, `stretch`, `challenge` |
 | `quiz` | 10 or more items, mostly `mcq`, each tagged with an `outcome`, every outcome covered |
-| `videos` | exactly 3 |
+| `videos` | every video that fits the unit, with no fixed number; always the Khan Academy videos that teach its ideas |
 | `jokes` | 8 to 10 jokes, each really funny to a child and tied to the idea (section K) |
 | `warmup` | 5 to 10 `{q, a}` |
 | `maths` | `{problem, answer, explain, math_unit, why_maths}` |
@@ -241,7 +242,7 @@ Step ids have no gaps. Step minutes add up to the part's minutes. A schedule's d
 | `links` | real sites only. A place in India says the city |
 | `buy` | `{item, kind, why, url, used_in[], plan}`. The family's shopping list, headed "What to buy or find" in the app. It covers EVERYTHING a family might need to buy or find for every experiment, activity, project, challenge and game, plus printing for the game and worksheets. Each entry says what it is, the approximate price in ₹, where to get it (an amazon.in search link or "any stationery shop"), a cheap alternative, and the ids it is used in. Household things (a steel bowl, a chappal) are not listed. Books are welcome, including ones a parent reads from aloud |
 | `roots` | section J |
-| `plan` | `{start_options[], default_order[], core[], spine[]}` (section I). `default_order` lists EVERY part id: every experiment, activity, project, game, challenge and worksheet. A part missing from it is written but never shown, and the checker treats that as an error |
+| `plan` | `{start_options[], default_order[], core[]}` (section I). `default_order` lists EVERY part id: every experiment, activity, project, game, challenge and worksheet. A part missing from it is written but never shown, and the checker treats that as an error |
 | `sources` | `founder`, `science` |
 | `playtest` | top-level note (section N) |
 
@@ -251,15 +252,14 @@ Every worksheet and quiz item has `a` (answer) and `why`. Item types: `mcq`, `fi
 
 ---
 
-## I. The spine (the default core path)
+## I. Required, recommended and optional parts
 
-A Class 3 year has about 135 hours of science, so the planner teaches each lesson's `plan.spine` by default and offers the rest as "Go deeper".
+Every part of a unit is tiered by the build (`unit_parts` in `app/build/combined/build.py`); nothing is listed by hand and there is no session limit. The app shows a unit until its **required and recommended** parts are done, however many days that takes, and lets families filter to those or to the optional ones.
 
-- It fits **2 sessions** (Class 3: 80 to 90 minutes in all).
-- It is chosen by our method, never by the textbook. It always holds, in order: `intro` or a short notice activity, **one real investigation**, `explanations`, `roots` (with its deep truth) and a short `quiz`. Add the story only if it fits.
-- **One real investigation** is an experiment of 20 minutes or more whose result the child does not know beforehand. A demonstration or act-out does not count.
-- The spine works in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Put lead times in the plan (a plant that must grow two weeks first appears in the schedule two weeks earlier).
-- Everything not in the spine is still fully written. Garden and park activities are welcome outside the spine, marked "if you have a garden or a park nearby".
+- **Required:** `intro`, `explanations`, `quiz`, the first experiment, the first activity, and any part a quiz question needs (its `how`).
+- **Recommended:** `roots` (with its deep truth), `big_questions`, `terms`, `how_we_found_out`.
+- **Optional:** everything else. It is still fully written.
+- What a family does first must work in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Garden and park activities are welcome later, marked "if you have a garden or a park nearby". Put lead times in the plan.
 
 ---
 
@@ -371,9 +371,19 @@ Bad: "Thinking is older than neurons." (another lesson's truth.) "A spring does 
 
 Never put a chart where the reader needs to know what was done. `setup` goes on every experiment, activity, project, challenge and game: 2 or more step pictures, each with a `caption` and either a `scene` (`ramp` or `pull`) or an `art` brief. `how` goes on every question, maths problem or step that refers to one. A results chart needs `how` or `show`. Every `art` field is a one-sentence picture description, since pictures are made later.
 
-**Videos.** Exactly 3, accurate to the lesson, not necessarily made for children. Use a YouTube id only if you are sure of it. Otherwise write `"youtube": ""` with `"status": "find-id"` and an honest `check` note. An unopened video is left out.
+**Videos.** As many as really fit the lesson, with no fixed number, each accurate to the lesson and not necessarily made for children. Every Khan Academy video that teaches the unit's ideas goes in the unit's own `videos` list, embedded, as part of writing the unit. Use a YouTube id only if you are sure of it. Otherwise write `"youtube": ""` with `"status": "find-id"` and an honest `check` note. An unopened video is left out.
 
 ---
+
+### K2. Chemistry: show every electron, bond, ion and equation as a picture
+Wherever a card says electrons are given, taken or shared, a bond forms, or names an ion, element, molecule, compound or reaction, **show it**: the equation, what happens, and the atoms with their shells. Never leave it as a paragraph of words. Explain the fundamentals first (shells hold 2, 8, 8; the outer shell decides what an atom does; why each element has the outer electrons it has).
+Put the pictures in a card's `more` list, which may mix paragraph strings and chart objects, in teaching order. Each picture needs a sentence in the text saying what it shows. Chart types (all drawn by the app from the numbers; never paste a picture):
+- `{"type":"atom","title":"..","atoms":[{"el":"Na","z":11,"note":"11 electrons: 2, 8, 1"}]}`: atoms with shells (add `"charge":1` for an ion).
+- `{"type":"transfer","title":"..","from":{"el":"Na","z":11},"to":{"el":"Cl","z":17},"n":1}`: the equation, before, the electron(s) moving, after, and the charge count. One chart per metal/non-metal pair; for 2:1 ratios (CaCl2) draw one pair and say the metal does this twice.
+- `{"type":"molecule","title":"..","formula":"H2O","atoms":[{"el":"O","z":8,"x":0,"y":0},{"el":"H","z":1,"x":-0.9,"y":0.75}],"bonds":[[0,1,1]],"say":".."}`: shared pairs (`n` pairs per bond: 2 double, 3 triple). x and y are in atom-widths, about 1.1 to 1.2 apart.
+- `{"type":"lattice","title":"..","rows":3,"cols":5,"say":".."}` (ions of a crystal) and `{"type":"metal",...}` (plus ions in a sea of electrons).
+- `{"type":"equation","rows":[{"eq":"2 H2 + O2 \u2192 2 H2O","say":"..","pic":[atomOrMolecule,"+",atomOrMolecule,"\u2192",...]}]}`: write the arrow as the character \u2192, charges as `Na^+`, `Cl^\u2212`, subscripts as plain digits (H2). `pic` shows the atoms (`{"el":"Na","z":11,"charge":1}`) or molecules (same shape as the molecule chart, without title) under the equation. `pic` is ONE flat list (never a list of lists); every item is a string ("+", "\u2192"), an atom with `z`, or a molecule with `atoms`. Use `pic` for every equation that is about electrons or bonding; every reaction equation gets a `say` that explains each part in one sentence, and a balanced count of atoms on each side.
+Every number must be right (shell counts for the first 20 elements only: 2, 8, 8). Where an element beyond 20 is needed, use a plain equation row and say in words, not a drawn atom. Model unit: `sci/sci.chemistry.bonds.L4.json`.
 
 ## L. Safety
 
@@ -428,7 +438,7 @@ Add a short top-level `playtest` note: what you checked, the facts still to veri
 3. Put scripts in your own folder under the scratchpad, never in a shared one. Do not run git. Do not touch the app build or anyone else's files. Never commit live user data, keys or phone numbers.
 4. **Read your own unit as the tired parent, using tests A to H in `REVIEW_BRIEF.md`.** The reviewer uses the same tests once, after you. Anything the checker marks "(to do)" is fixed or has a stated reason. Write it right the first time so the review finds little.
 5. Ask: did I hold any idea back for age? Did I teach anything untrue to simplify? Did I give a second view and a question left open? Did I deny a mind? Is every living being a someone?
-6. **Videos.** The unit's own 3 videos get real, verified ids (`python3 app/build/find_videos.py --apply <file>` finds them and checks each with YouTube's own page), and Khan Academy videos that really teach the unit's ideas are matched and added to `app/content/khan/` in the same format as the other batches: one or more per unit (up to 3), best matches only, each judged on what it actually teaches against the unit's cards and not on a keyword match, and none that teach a different idea or a different level. The unit's own 3 videos are the best matches found on YouTube for its main ideas (not only for the main experiment); a weaker video is left out rather than added. Do this for every unit.
+6. **Videos.** The unit's `videos` list holds every video that really fits, with no fixed number, with real verified ids (`python3 app/build/find_videos.py --apply <file>` finds them and checks each with YouTube's own page). Every Khan Academy video that really teaches the unit's ideas is in that list too, judged on what it teaches against the unit's cards and not on a keyword match, and none that teach a different idea. The video's school level does not matter, only that it explains the concept clearly. A weaker video is left out rather than added. Do this for every unit.
 7. Reply with: file written, title, number of parts, story title, charts added, the new deep truth, and anything you were unsure of or could not check.
 
 **Maths units** also read `MATHS.md` (four threads: maths is subjective, linked to the universe, in every life activity, done by every being). **Board-track chapters** also read `TRACKS.md`: board packs carry the same thinking through `ideas`, `big`, `perspectives` and `challenge`, and a `roots` block in the same format.

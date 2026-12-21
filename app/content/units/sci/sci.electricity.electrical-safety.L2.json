@@ -104,7 +104,8 @@
      "explanation": "Say that it is the current, the amount of electricity through the body, that does the harm, and the path it takes. A small current through the heart can be deadly, and wet skin lets more through."
     }
    ],
-   "art": "One torch cell on one side, and a row of many torch cells stretching across the page on the other side, next to a wall socket."
+   "art": "One torch cell on one side, and a row of many torch cells stretching across the page on the other side, next to a wall socket.",
+   "tier": "req"
   },
   {
    "concept": "Electricity travels through some things and not others",
@@ -127,7 +128,8 @@
      "explanation": "No insulator is perfect. With enough push, such as lightning, even air carries a current."
     }
    ],
-   "art": "A wire cut open, with a label on the copper saying 'conductor' and a label on the plastic saying 'insulator'."
+   "art": "A wire cut open, with a label on the copper saying 'conductor' and a label on the plastic saying 'insulator'.",
+   "tier": "req"
   },
   {
    "concept": "Why water and electricity are a dangerous pair",
@@ -150,7 +152,8 @@
      "explanation": "Pure water is a very poor conductor. Tap water, rain and sweat carry current because of the salts dissolved in them."
     }
    ],
-   "art": "A wet hand with drops falling, reaching towards a switch, and a red cross over it. Beside it, a hand being dried on a towel, with a green tick."
+   "art": "A wet hand with drops falling, reaching towards a switch, and a red cross over it. Beside it, a hand being dried on a towel, with a green tick.",
+   "tier": "rec"
   },
   {
    "concept": "Why a bird can sit on a wire",
@@ -173,7 +176,8 @@
      "explanation": "Find that big birds such as eagles are killed when their wings touch two wires or a wire and a pole. The difference in voltage across the body is what counts."
     }
    ],
-   "art": "A crow sitting on one wire with both feet, and a kite stuck on a wire with a string hanging down to a child, crossed out in red."
+   "art": "A crow sitting on one wire with both feet, and a kite stuck on a wire with a string hanging down to a child, crossed out in red.",
+   "tier": "rec"
   },
   {
    "concept": "What a shock does to a body",
@@ -196,7 +200,8 @@
      "explanation": "Use a shock on purpose. A defibrillator sends a strong electric pulse to stop a heart beating wildly, so that it can start again in step."
     }
    ],
-   "art": "A simple drawing of a child's body with a thin glowing line from the brain down the arm to the hand, showing a nerve message."
+   "art": "A simple drawing of a child's body with a thin glowing line from the brain down the arm to the hand, showing a nerve message.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -520,7 +525,8 @@
       "why": "In the Dry Hands Test, a hand can feel dry but still leave wet prints. A towel dries it properly. Wet skin lets electricity in much more easily."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dry Hands Test: how dry are your hands, really?\": few sheets of old newspaper, steel bowl of water from the tap, dry hand towel, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -661,7 +667,8 @@
      ],
      "parent": "The towel soaks up the water, so the spill stays small. A smooth floor or table lets it run. If your child's spill did not reach the board, move the board one hand span closer and try again. The point is that a spill can travel."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spill Test: how far does one tumbler of water run?\": steel tumbler, water, smooth floor, old towel, paper drawing of an extension board, mop or an old cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -733,7 +740,8 @@
      ],
      "parent": "Big birds with wide wings, such as peacocks or eagles, can be killed if their wings touch two wires at once. Never let your child pull at a kite or string caught on a wire."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Birds on the Wire: a window watch\": window or balcony with a view of electric wires or cables, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -813,7 +821,8 @@
      "say": "Take a photo of each helper we found, or draw it. Tell me what it does, and I will write it down.",
      "kid": "Photograph or draw each safety helper. Say what it does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Safety Helpers in Our Home\": unplugged machine with a plug, torch, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -928,7 +937,8 @@
      ],
      "parent": "Finish by asking your child to say the three steps aloud: do not touch, move away, call a grown-up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Do We Do If...? an act-out\": five small pieces of paper, string or dupatta on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1055,7 +1065,11 @@
      "items": [
       {
        "f": "Someone pokes a key into a socket.",
-       "b": "Danger. Freeze and shout: Never poke anything into a socket."
+       "b": "Danger. Freeze and shout: Never poke anything into a socket.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone dries their hands on a towel, then switches on the light.",
@@ -1067,11 +1081,19 @@
       },
       {
        "f": "Someone changes the cells in the TV remote.",
-       "b": "Safe. Keep moving. Cells are weak and safe to hold."
+       "b": "Safe. Keep moving. Cells are weak and safe to hold.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water is spilled next to the extension board.",
-       "b": "Danger. Freeze and shout: Move away. Call a grown-up."
+       "b": "Danger. Freeze and shout: Move away. Call a grown-up.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up holds the plug by its plastic body to unplug the mixer.",
@@ -1083,7 +1105,11 @@
       },
       {
        "f": "Crows sit on the wire outside.",
-       "b": "Safe for the crows. Keep moving. They touch only one wire."
+       "b": "Safe for the crows. Keep moving. They touch only one wire.",
+       "img": {
+        "src": "media/cards/electrical-safety-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wire is lying in a puddle after the rain.",
@@ -1224,7 +1250,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Safety Picture Book for a Little One\": two sheets of paper, crayons or sketch pens, stapler or a needle and thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1296,7 +1323,8 @@
      "say": "Here are some ideas other people use. Which one would best stop a spill from reaching a plug? Why? Now plan your own corner.",
      "kid": "Pick the idea you like best. Then plan your own corner."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Safe Homework Corner\": paper and a pencil, small paper cut-outs of a lamp. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

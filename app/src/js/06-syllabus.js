@@ -153,28 +153,18 @@ const everyUnit = () =>
       return [...c.board, ...c.gen, ...c.ex];
     }),
   );
-// unitBy is called many times on every screen, so its lookup table is built once for each set-up (track, boards, subjects,
-// levels and mode); a unit in the family's own list wins over the same key in the full list
-let _unitIdx = null,
-  _unitSig = "";
+// unitBy is called many times on every screen, so its lookup table is built once and dropped when the screen is drawn
+// again or the family is saved (the set-up: track, boards, subjects, levels and mode); a unit in the family's own list
+// wins over the same key in the full list
+let _unitIdx = null;
 function unitBy(k) {
-  const sig = [
-    S.board,
-    (S.boards || []).join(),
-    S.subjects.join(),
-    JSON.stringify(S.levels),
-    S.plus ? 1 : 0,
-    S.mode || "",
-    allUnits().length,
-  ].join("|");
-  if (!_unitIdx || sig !== _unitSig) {
+  if (!_unitIdx) {
     _unitIdx = new Map(allUnits().map((u) => [u.k, u]));
     const own = new Set();
     everyUnit().forEach((u) => {
       if (!own.has(u.k)) _unitIdx.set(u.k, u);
       own.add(u.k);
     });
-    _unitSig = sig;
   }
   return _unitIdx.get(k);
 }
@@ -200,10 +190,19 @@ const estHours = (u) =>
           : DEF_UNIT_H[u.board][u.subj];
 const hoursFor = (u) => S.hrs[u.k] ?? estHours(u);
 // what a unit's days are called: a DeepKids unit has parts, and its days are sessions; a chapter's days are its parts
-const pw = (u) => (u?.board === "unit" ? "Session" : "Part");
+// where a lesson is: a DeepKids unit by its parts (it runs until its Required and Recommended parts are done, however many
+// days that takes), a book chapter by its sessions
+const lessonPos = (u, n, tot) => {
+  if (u?.board !== "unit") return `Part ${n} of ${tot}`;
+  const P = DATA.units?.[u.c.unit]?.parts || [],
+    core = fxCoreOf(P),
+    X = fxStates(u.c.unit);
+  return `${core.filter((p) => X[P.indexOf(p)] === "done").length} of ${core.length} parts done`;
+};
+const lessonWord = (u) => (u?.board === "unit" ? "lesson" : "part");
 const sessionsFor = (u) =>
   u.board === "unit"
-    ? fxLogged(u.c.unit) + fxDays(u).length
+    ? fxLogged(u.c.unit) + (fxDays(u).length ? fxDaysLeft(u) : 0)
     : u.c?.p
       ? u.c.p.days.length
       : Math.max(1, Math.ceil(hoursFor(u) / hpdOf(u.subj) - 1e-9));
@@ -221,12 +220,7 @@ function schedule(subj, limitDays = 420, fromTomorrow = false) {
   const doneToday = S.log.some((l) => l.date === today && l.subj === subj);
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
-    if (
-      days.includes(d.getDay()) &&
-      fxWT(d.getDay()) !== "free" &&
-      !S.skips[s + "|" + subj] &&
-      !(s === today && (doneToday || fromTomorrow))
-    )
+    if (days.includes(d.getDay()) && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
       out.push({ date: s, subj, ...fxTake(queue, s) });
     d.setDate(d.getDate() + 1);
   }
@@ -254,7 +248,20 @@ function pinOrder(s, q) {
     ...R.filter((x) => statusOf(x.u.k) !== "learning"),
   ];
 }
+// the opposite of logSession: a lesson ticked off by mistake goes back to not done
+function unlogSession(u, date) {
+  const n = S.log.length;
+  S.log = S.log.filter((l) => !(l.date === date && l.key === u.k && l.kind !== "skipped"));
+  if (u.board === "unit") S.tl[date + "|unticked|" + u.k] = Date.now(); // the unit's clock must not tick it done again
+  if (S.log.length === n) return;
+  const p = u.board !== "unit" && S.progress[u.k];
+  if (!p) return;
+  p.sessions = Math.max(0, (p.sessions || 0) - 1);
+  if (!p.sessions) p.status = "none";
+  else if (p.status === "completed" && p.sessions < sessionsFor(u)) p.status = "learning";
+}
 function logSession(u, kind) {
+  delete S.tl[today + "|unticked|" + u.k];
   if (u.board === "unit") {
     const d = new Date();
     S.log.unshift({

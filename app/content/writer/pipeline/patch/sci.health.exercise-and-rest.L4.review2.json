@@ -1,0 +1,84 @@
+{
+ "unit": "sci.health.exercise-and-rest.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "What is the one drum you carry everywhere?",
+    "a": "Your heart. Two fingers on the wrist are all you need to hear the beat."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why does a pulse graph after star jumps look like a slide?",
+    "a": "It falls fast at the start and slowly at the end, like a slide that flattens out."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why is a pulse graph never perfectly smooth?",
+    "a": "Fingers count whole taps, so the line has small bumps, like a lane with a few potholes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "What is a working muscle's shopping list?",
+    "a": "Oxygen and fuel, delivered by blood, which is the fastest delivery in the body."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "Why does a drop of sweat that dries do more than one that drips?",
+    "a": "The drip takes no heat with it. Only the drop that evaporates carries heat away."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why does fullness seem to arrive late at dinner?",
+    "a": "The signals travel from the stomach to the brain like a slow bus, and the plate is empty before the bus arrives."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why are climbing and sleep a good pair for bones?",
+    "a": "Climbing gives the bone a load, and sleep gives the body time to rebuild."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.8",
+   "value": {
+    "j": "Why is a lazy Sunday not lazy for the brain?",
+    "a": "The resting brain still uses almost as much energy as a working one."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Fan the left square gently with the card for 1 minute. Hold the card 20 centimetres above it and use slow strokes. Fan again for 1 minute at 5 minutes and at 10 minutes. At other times leave both squares alone. Do not touch either square."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The two tissue squares are the same size. Each gets the same number of drops from the same spoon. They lie on two plates of the same kind, about a metre apart, in the same room. Only one thing differs: one is fanned with a card and one is left still. If time allows, the test is repeated once or twice more with new squares, because one try can be a fluke."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Pulse Comeback Test your heart gave one number lying down, another standing and a much higher one after jumping. You did not choose any of these numbers. Each time, the number followed what your legs, your blood and the room needed. So your pulse is a report on your whole body and the place around you, counted at one wrist. Nobody has a pulse that belongs to the heart alone."
+  }
+ ]
+}

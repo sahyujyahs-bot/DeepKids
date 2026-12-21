@@ -1,0 +1,18 @@
+{
+ "unit": "sci.motion.spinning.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Stick-spun potter's wheel running for nearly four minutes (story detail): not found in any page read; needs a potter or a home trial.",
+    "Mohist Canon: the date (late 4th to mid 3rd century BCE) is confirmed, but no page read states what it says on unequal arms or whether it holds a lever rule; needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nFacts confirmed 13 Dec 2026: 18 confirmed, 0 corrected, 2 open. Confirmed from sources: Jupiter about 9.9 hours and 318 Earths in mass, Uranus tilt 97.8 degrees and 42-year poles, Sun about 25 days at the equator, Earth's 21 km bulge and Chimborazo, weight about 0.5 per cent less at the Equator, Coriolis 1835 and cyclones rarely within 5 degrees of the Equator, 30 dishes at the Giant Metrewave Radio Telescope, Uhlenbeck and Goudsmit 1925, Berg and Anderson 1973 and Silverman and Simon 1974, Noether 1918, Richer's clock at Cayenne (2 min 28 s a day), the Lapland expedition of 1736, Tao Te Ching chapter 11 (Legge), Pappus Collection book 8, record skater spins above 5 turns a second."
+  }
+ ]
+}

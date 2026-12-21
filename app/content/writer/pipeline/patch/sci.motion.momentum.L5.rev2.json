@@ -1,0 +1,45 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Two toy cars joined by a stretched rubber band start perfectly still. Let go, and both rush towards each other and meet. Where do they meet, and why is it never at the same spot when one car is heavier? In this lesson you keep ledgers of motion and energy through sticky, bouncy and glancing collisions, then ask why the totals stay the same. The answer, found by the mathematician Emmy Noether, is about sameness: the same rules on any day, in any place and facing any way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "Noether's theorem says that every smooth sameness in the laws of nature gives a conserved quantity. Sameness from place to place gives momentum. Sameness through time gives energy. Sameness of direction gives angular momentum."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.context",
+   "value": "This card turns an account into a method. Add up the momentum before and after, and use the match to find what you do not know."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Experiments show that matter and antimatter are not exactly alike. Chien-Shiung Wu's parity experiment of 1957 CE and the kaon result of Cronin and Fitch in 1964 CE pointed the way. Nobody has yet explained the size of the difference that left us a world made of matter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "If a total ever failed, scientists could invent a new pocket to rescue the law. So the law is partly a rule about how we keep the books, and partly a discovery. Later physics did find such a pocket. In 1930 CE Wolfgang Pauli proposed a tiny new particle to save energy in some decays, and it was found in 1956 CE."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.a",
+   "value": "Two start lines 30 centimetres apart and a band between two cars. An X about 10 centimetres from the heavy left car's line and 20 from the right car's."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.3",
+   "value": "A person at rest gives off roughly a hundred joules of heat each second, which is about the heat of a bright old bulb."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "Physicists calculate a number called energy that does not change when things change, and it works. A 2 kilogram trolley at 3 metres per second, for example, holds 9 joules of it. What energy is, underneath, has no agreed answer."
+  }
+ ]
+}

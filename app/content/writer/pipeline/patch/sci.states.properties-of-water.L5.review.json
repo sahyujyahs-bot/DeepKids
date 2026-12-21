@@ -1,0 +1,353 @@
+{
+ "unit": "sci.states.properties-of-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text",
+   "value": [
+    "It was the third week of Chillai Kalan, the forty coldest days of the Kashmir winter. Zooni, who was ten, woke to find no water in the kitchen tap. Outside, the pipe along the wall had split open down its side like a pea pod.",
+    "Nusrat the plumber came with her bag before the sun was over the hills. She ran a gloved thumb along the split. 'The water in here froze in the night,' she said. 'Ice needs more room than water. The pipe had no room to give.'",
+    "Zooni's cousin Faizan, who was eight, frowned. 'But things get smaller in the cold. Our teacher said so.'",
+    "'Everything in my bag does,' said Nusrat. 'Iron, copper, plastic. Water does too, until it is nearly ice. Then it turns round and swells. It is the one troublemaker I carry.'",
+    "Zooni thought about that all the way down to the lake. Hajra, who sold vegetables from her boat, was breaking the ice at the edge with her paddle. It was as thin as a windowpane. The broken pieces bobbed and floated.",
+    "'Why does it float?' asked Zooni. 'When ghee sets in the pot, the hard part sinks.'",
+    "'Because of what Nusrat told you,' said Hajra. 'The same water, spread out over more room. A bucket of ice has less in it than a bucket of water. The lighter one goes on top.'",
+    "Zooni knelt on the cold stone step. Through a clear patch of ice she saw dark shapes moving slowly, far below. Fish.",
+    "'Why are they not frozen?'",
+    "'Put your hand in here,' said Hajra, where the paddle had opened the water. Zooni did, and pulled it out fast. 'That is the top,' said Hajra. 'It is almost ice. The bottom is not so cold. Water is heaviest a little above freezing, at about four degrees. So that water goes down, and stays down. The colder water is lighter and stays up here, and up here is where the ice forms. The ice is a lid. It keeps the wind off what is below.'",
+    "Zooni tried to turn it round in her head. Suppose ice sank, as hard ghee does. Tonight's ice would go to the bottom. Tomorrow night's would land on top of it. In summer the sun would melt a little water at the top and never reach the rest.",
+    "'The lake would fill up with ice from the bottom,' she said. 'There would be no fish. No nadru either.'",
+    "'And no Hajra selling it to you,' said Hajra.",
+    "Faizan had been looking the other way, at the Zabarwan hills. Grey slopes of broken stone lay under each cliff. 'Our teacher said ice does that too,' he said. 'Water gets into the cracks and freezes and pushes. Like the pipe.'",
+    "'So the swelling breaks our pipe, and breaks the mountain,' said Zooni, 'and puts a roof over the fish.'",
+    "Nusrat had come down to wash her hands at the step. 'In Ladakh they use the swelling on purpose,' she said. 'They spray stream water into the cold night until it freezes into a tall cone. In spring, when the fields are thirsty, the cone melts slowly. The same ice that splits my pipes can feed a field.'",
+    "'Is water being kind to the fish, then?' asked Faizan.",
+    "Hajra laughed and pushed off from the step. 'Ask Nusrat if water is kind. Water does one thing. The fish who live here are the ones who can live with that thing. The pipe could not.'",
+    "By evening Nusrat had fitted a new pipe and wrapped it in old sacking. She left the tap dripping. 'Moving water is slower to freeze,' she said.",
+    "Before bed Zooni filled a steel tumbler to the very brim. She set it on the ledge outside the window. In the morning the water had become ice, and the ice had pushed up into a hump above the rim. Nobody had added anything.",
+    "She had drunk water every day of her life. She had washed in it and spilled it and never once looked at it. Of all the things in the house, this was the one that broke the rule."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.pairs.2.1",
+   "value": "the water under floating ice stays liquid"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "For easy sums, say water swells by one tenth when it freezes. A bottle holds 200 millilitres. How much ice is that?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "Water at 4 degrees is cooled to 1 degree without freezing. What happens to the room it takes?",
+    "opts": [
+     "It takes a little less room",
+     "It takes exactly the same room",
+     "It takes a little more room"
+    ],
+    "a": 2,
+    "why": "Water is densest at about 4 degrees. Cooled below that, it starts to swell, even before it freezes.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "write",
+    "p": "A pond skater stands on the water of a pond. A person wading in goes straight through it. Say why.",
+    "a": "The pond skater is so small and light that the pull of the water's skin is strong compared with her weight, and her fine leg hairs spread the load. A person's weight is far too large for the skin to hold, so the skin breaks.",
+    "why": "The smaller a body is, the more surface tension matters compared with its weight.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "Boiling point falls 1 degree for each 300 metres up, from 100 at sea level. What is it at 1,500 metres?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A glass is full to the brim, with ice cubes floating in it. The ice melts. What happens to the water level?",
+    "opts": [
+     "The water spills over the rim",
+     "The water drops below the rim",
+     "The water stays at the rim"
+    ],
+    "a": 2,
+    "why": "A floating cube pushes aside water that weighs as much as the cube. When it melts, it becomes exactly that much water, so the level stays the same.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "1,000 litres of water freeze, swelling by 9 per cent. How many litres of room does the ice need?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "Odd one out, and why? Dome of water on a tumbler, bead on a leaf, clip on water, floating ice."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "A pan cooks dal in 45 minutes. A cooker takes one third of that time. How many minutes is that?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.p",
+   "value": "Kerosene spreads flat on a steel plate, but water stands up as a bead. What does this suggest?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.p",
+   "value": "Water in a pot is boiling hard, and the cook turns the flame up. What happens to the water's temperature?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.p",
+   "value": "The oil dipped below the line and the water rose above it. What can this test not tell us?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.p",
+   "value": "Two cups freeze, one for 8 hours and one for 2 hours. Why is it unfair to compare them?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Each molecule is coated in glue",
+    "Slightly positive and negative sides attract their neighbours",
+    "The molecules are too heavy to move"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "The mountain air is colder, which pulls heat out",
+    "Water molecules are lighter up there",
+    "Less air presses down, so vapour pushes back sooner"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Trapped steam raises the pressure, so water gets hotter before boiling",
+    "The lid keeps cold air out",
+    "The steam is hotter than the flame"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Every liquid takes up more room as it freezes",
+    "Water and oil both shrink as they freeze",
+    "Most liquids take up less room frozen, but water takes more"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "The same molecules spread over more room, so ice is less dense",
+    "Ice is colder than water",
+    "Ice is made of lighter atoms"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "The fish make heat to melt the ice",
+    "Floating ice forms a lid that keeps cold off the water below",
+    "The ice sinks and is warm at the bottom"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.opts",
+   "value": [
+    "Whether very cold water is a mix of two liquids",
+    "Whether water is made of molecules",
+    "Whether ice floats on water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Water's freezing and boiling points shift with air pressure and with what is dissolved in it, so they are not exact marks. Since 2019 the kelvin is fixed by a constant of nature, and no longer by water. On today's scale, pure water at sea level boils at about 99.97 degrees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Now the other mark, 0. At 0 degrees, ice and water can sit together without either one winning. Take heat away, and a little extra ice forms. Add heat, and a little extra ice melts. But ice needs a place to begin. The first few molecules must lock into the ice pattern, usually on a speck of dust or a scratch. In very clean, still water with no such starting place, the liquid can be cooled several degrees below zero. In small laboratory drops it goes much lower. Tiny clean drops in clouds stay liquid down to about minus 40. Touch supercooled water, or drop in a grain of ice, and it freezes in seconds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "On the Kelvin scale, used by scientists, water freezes at close to 273 and boils at close to 373."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "On the Kelvin scale, water freezes at close to 273."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The last card showed that freezing spreads the same molecules over more space. So a litre of ice has fewer molecules in it than a litre of water. A litre of water has a mass of 1,000 grams. A litre of ice has close to 917 grams. The lighter litre floats on the heavier one. The numbers also say how high it floats. Close to 917 parts in every 1,000 lie below the water line. That is roughly nine-tenths below and one-tenth above. Compare it with other solids in their own liquids, and you see how rare this is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.context",
+   "value": "This card looks at surface tension from the size of an insect, where surface tension is one of the strongest forces in daily life."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Water boils at 100 degrees, but where does that number come from? The number 100 is not a fact about nature. It is a mark that people placed. In 1742 the Swedish astronomer Anders Celsius divided the gap between freezing and boiling water into 100 steps. He put 100 at freezing and 0 at boiling. The scale was turned the other way up within a few years. Water was chosen because it is everywhere and behaves the same in every country. Other scales give other numbers for the same two events. So ask of any temperature: on whose scale?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The 100 degrees was measured at sea level. Climb a mountain and it changes. Air presses down on the water in a pot. To form a bubble, the vapour inside the water must push as hard as the air does. On a mountain there is less air above, so the vapour wins at a lower temperature. The boiling point drops by about 1 degree for every 300 metres you climb. A pressure cooker does the reverse. Its sealed lid traps steam, and the pressure inside rises to about twice that of the room. Water in it boils at about 120 degrees, so dal and rice cook in a third of the time. A grown-up always handles a cooker."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "So far the clinging of molecules has explained heat and ice. It also explains something you can see on a still glass of water: a skin. A molecule deep in water is pulled equally from all sides by its neighbours. A molecule at the top has neighbours beside it and below it, and only air above. So it is pulled sideways and inwards. The whole top layer is drawn tight. That is why the surface can hold up a dry steel needle laid flat, though steel is nearly eight times denser than water. It is also why a small drop is round. A ball has the smallest surface for a given amount of liquid, and the inward pull shrinks the surface as far as it can go. Water's surface tension is two to three times that of cooking oil or spirit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Tsomgo Lake in Sikkim, about 3,750 metres up, freezes over in winter. The water under the ice stays liquid."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "The ice floats on top and shields the water below. Life below the ice stays in liquid water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Bose measured small rhythmic pulses in plant stems. He argued that living cells in the stem squeeze the water upward, a little like a heart. Tests by others, some made before his book, showed that water still rises in stems whose cells have been killed. So his pump is not the main cause. Plants do use living cells to refill tubes that have filled with air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "In repeated tests with small beakers in a home freezer, water that started hot often froze before water that started cooler. They asked others to test it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.2.explanation",
+   "value": "Tools such as X-rays show a loose layer, a few molecules thick, on ice below zero. In 2018 a team in Amsterdam and Mainz reported that ice is most slippery at about minus 7 degrees. The loosely held top molecules roll over the ice. Nearer zero the ice goes soft, and a sliding object digs in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "You might expect a simple answer by now. For a century, books said that a skate's pressure melts the ice under it. The sums do not work. The pressure of a skater lowers the melting point by well under one degree, yet people skate at minus 20. A second answer says that rubbing heats the ice and melts a thin film. That helps once you are moving. It does not explain why you slip while standing still. A third answer is the oldest. In 1850 Michael Faraday proposed that the surface of ice always has a loose, liquid-like layer. The top molecules have no neighbours above to lock them in place."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "They proposed that a hydrogen atom can sit between two molecules and hold them together. This, they said, explains why water behaves so unlike its chemical relatives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "One hypothesis says that liquid water has two possible arrangements of its molecules, an open one and a crowded one. Everyday water would flicker between them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "They argued that the two liquids in the computer were really the model starting to freeze. They said that ordinary hydrogen bonds, bending and stretching, explain water's oddities. Some of their computer results were later found to contain an error, but not all chemists are persuaded by the two-liquid picture."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The sage Sanatkumara tells Narada that water is greater than food. He names the earth, the sky, the mountains, people and other animals, birds, grasses, trees, worms, flies and ants. All of these, he says, are water that has taken solid form."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Water's skin, its ice and its boiling point belong to large groups of molecules, and to no single molecule."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Results differ between laboratories. They depend on how freezing is defined and where the temperature is measured. Several causes have been proposed and none has been shown to be enough."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Day 1. With a marker, draw a line about three-quarters of the way up the outside of each cup, at the same height on both. Check the oil. If cold weather has set it solid, a grown-up stands the closed bottle in a bowl of tap-warm water until it is liquid. Then fill one cup with water exactly to the line. Fill the other with liquid oil exactly to the line. If you use steel tumblers, measure with a ruler how far the surface is below the rim, and write it down."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expect a hump of ice about 3 to 8 millimetres high on 150 millilitres of water, and a dip of about 3 to 10 millimetres in the oil. If the water has not frozen all the way, leave it longer. If the water cup is plastic, the sides may bulge a little. That is the swelling. If your oil is still liquid, the freezer is not cold enough or the oil needs longer, so give it another 2 hours."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule.1.what",
+   "value": "Measure how far each surface has moved from the line, and draw both. Then float an ice cube in water and a lump of solid oil in liquid oil."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Put the coin on a flat table. Use a dropper or a straw to put drops of plain water on the coin, one at a time. Count them until the water spills over the edge. Do this three times. Then do the same with soapy water. Write your counts in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.kid",
+   "value": "Guess what the pepper will do with each finger."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "In this activity you float an ice cube in plain water and in salty water. You look at how much of the cube stays above the surface. It shows that ice floats with most of its body underwater, like an iceberg."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.why_maths",
+   "value": "A floating object sinks until the water it pushes aside has the same weight as the object. So the ratio of densities gives the fraction under water."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The main investigation uses a home freezer, two small steel tumblers or plastic cups (never glass), water and coconut oil. A marker or rubber band marks the level. No flame and no hot water by a child. Day 1: fill both to the same marked line and place in the freezer. Day 2: compare the surfaces with the lines, then float ice in water and a lump of solid coconut oil in liquid coconut oil. In a cold North Indian winter, coconut oil is already solid at room temperature. A grown-up stands the oil bottle in a bowl of tap-warm water until it is liquid. If a home has no freezer, the float part can be done with shop ice and oil hardened in a cool place. The family can ask a neighbour or shop for freezer space for the line part. Boiling-point and pressure-cooker cards describe what happens and do not ask a child to boil anything. The supercooled bottle example is a 'sometimes' result and must not be made a core step. No family shape is assumed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Freezing Line Test: water against coconut oil, each frozen overnight from the same marked line. A float test of each solid in its own liquid follows."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If the celery is old and limp, it still works but slower. If you miss a day, do that day's step the next day. The colour stays in the stalk, so nothing is lost. Write down that a day was missed. If you cannot find celery, use a white flower such as a chrysanthemum, or a thick stem of coriander with its leaves. The coloured water takes about a day to reach the leaves."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Freeze the water in a flexible ice-cube tray, where each cube has room to swell."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "Answers vary. A strong answer says they must first agree on what counts as frozen. They must also agree on the starting temperatures, the container, the amount of water and the place in the freezer. Without that, they could both be right about different tests."
+  }
+ ]
+}

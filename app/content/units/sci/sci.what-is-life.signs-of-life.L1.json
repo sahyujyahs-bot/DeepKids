@@ -64,7 +64,8 @@
    ],
    "perspectives": [],
    "context": "This card says how we can tell if something is alive.",
-   "art": "Five small pictures in a row: a crow eating, a child growing taller, a dog running, a child breathing out, a hen with chicks."
+   "art": "Five small pictures in a row: a crow eating, a child growing taller, a dog running, a child breathing out, a hen with chicks.",
+   "tier": "req"
   },
   {
    "concept": "Once alive and never alive",
@@ -78,7 +79,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the things that are not alive now. Some of them were alive once.",
-   "art": "Two baskets: one with a wooden spoon, a coconut shell and a dry leaf, the other with a steel tumbler, a stone and a spoon of salt."
+   "art": "Two baskets: one with a wooden spoon, a coconut shell and a dry leaf, the other with a steel tumbler, a stone and a spoon of salt.",
+   "tier": "req"
   },
   {
    "concept": "Plants are alive too",
@@ -92,7 +94,8 @@
    ],
    "perspectives": [],
    "context": "This card says why plants are alive, even though they seem to stay still.",
-   "art": "A money plant in a pot on a sunny window, all their leaves turned towards the glass."
+   "art": "A money plant in a pot on a sunny window, all their leaves turned towards the glass.",
+   "tier": "rec"
   },
   {
    "concept": "Is a picked leaf still alive?",
@@ -114,7 +117,8 @@
     }
    ],
    "context": "This card is about the Droopy Mint experiment, where a droopy picked mint sprig stood up again in water.",
-   "art": "Two glasses: one with a droopy mint sprig, one with the same sprig standing firm, and a clock between them showing one hour passing."
+   "art": "Two glasses: one with a droopy mint sprig, one with the same sprig standing firm, and a clock between them showing one hour passing.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants feel?",
@@ -136,7 +140,8 @@
     }
    ],
    "context": "This card is about whether plants feel what is around them.",
-   "art": "A small plant on a windowsill, the leaves turned to the sunlight and the roots in a clear glass pot reaching down towards the water."
+   "art": "A small plant on a windowsill, the leaves turned to the sunlight and the roots in a clear glass pot reaching down towards the water.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -244,7 +249,7 @@
   ],
   "art": [
    "A girl and a small boy bending over a tulsi pot on a wet city balcony, looking at a round brown snail shell on the soil.",
-   "A thin silver trail on the soil from a small stick to the edge of the pot.",
+   "A thin silver trail on the soil running from a small stick to the edge of a flower pot, with a small snail at the start of the trail.",
    "A grandmother, a girl and a boy sitting on a balcony floor, watching a snail with long horns come out to eat a cabbage leaf on a steel plate.",
    "A girl holding an empty white snail shell up to the light."
   ]
@@ -367,7 +372,11 @@
       },
       {
        "f": "Crow chick",
-       "b": "Young. Grows feathers and learns to fly."
+       "b": "Young. Grows feathers and learns to fly.",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mother",
@@ -539,7 +548,11 @@
       },
       {
        "f": "A cotton towel",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A newspaper",
@@ -551,39 +564,75 @@
       },
       {
        "f": "A dry tej patta",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut shell",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An empty snail shell",
-       "b": "Once alive: sit down"
+       "b": "Once alive: sit down",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stone",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The ceiling fan",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble",
-       "b": "Never alive: freeze like a statue"
+       "b": "Never alive: freeze like a statue",
+       "img": {
+        "src": "media/cards/signs-of-life-L1-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -851,7 +900,8 @@
      "art": "The same tumblers an hour later: the mint standing up green and firm, the tej patta unchanged, the paper leaf soggy and bent over.",
      "caption": "3. After one hour, look and touch again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Droopy Mint: is a picked leaf still alive?\": fresh mint, dry tej patta, leaf shape cut from newspaper, steel tumblers or glasses of water, dry plate, kitchen scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -930,7 +980,8 @@
      "art": "A child placing a wooden spoon on the middle plate, with a steel spoon and salt on the third plate and a potato and mint on the first.",
      "caption": "2. Put each thing on a plate. Say why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Plates: sort the kitchen\": three plates, about 10 things from the kitchen: a potato. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1003,7 +1054,8 @@
      "art": "The same plate held in front of a doll's face, with no cloudy patch.",
      "caption": "2. Try the doll. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Breath on a Steel Plate\": steel plate chilled in the fridge, doll or a soft toy. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1080,7 +1132,8 @@
      "art": "A child holding a tiny baby sock next to their own foot and laughing.",
      "caption": "2. Try on a baby sock. Does it fit?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"I Am Growing: my hand now and later\": sheet of paper and a pencil, baby vest. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1165,7 +1218,8 @@
      "art": "A child counting small tomato seeds on a white plate with one finger.",
      "caption": "2. Look at the seeds. Count one spoonful."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Tomato Full of Young\": ripe tomato, knife and a chopping board, spoon and a plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1226,7 +1280,8 @@
      "art": "A sheet of paper with nine pencil marks and a small drawing of a crow.",
      "caption": "2. A mark for each living thing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Watch: what is alive out there?\": window or balcony, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1322,7 +1377,8 @@
      "art": "The same glass two weeks later, with thin white roots growing from the stalks under the water.",
      "caption": "2. Look for white roots in one or two weeks."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mint Grows Roots\": two fresh mint, clear glass or bottle of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1407,7 +1463,8 @@
      "art": "The child pulling the string so the paper snake wiggles across the floor, and a parent watching.",
      "caption": "2. Play with the toy. Check each sign of life."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Toy That Seems Alive\": paper or card from an old box, pencil and crayons, tape or glue, string or wool, straw or a stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

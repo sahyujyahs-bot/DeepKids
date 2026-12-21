@@ -1,0 +1,36 @@
+{
+ "unit": "sci.animal-behaviour.animal-learning.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0.caption",
+   "value": "1. Choose five safe targets. Write them on slips of paper. The learner leaves the room."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0.art",
+   "value": "Five slips of paper with targets written on them, and a child waiting outside a door."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Clap Game: how much does a learner use besides the claps? Materials: a clock or phone timer, a room with five safe targets such as touch the door handle, pick up a cushion, stand on a mat, hold a water bottle, and three people. Steps: one person is the learner and leaves the room. The teacher and an assistant choose one secret target action from the list. The learner comes back and tries to find the action. The teacher may only clap once each time the learner moves closer, and must not speak or point. Round A: the teacher may look anywhere. Round B: the teacher keeps her eyes on one mark on the floor the whole time. Use a different target in each round. Time each round and stop at 5 minutes. Swap roles so that each person is a learner once, and so that one learner does Round A first and the other does Round B first. Expected result: the round with free eyes is usually faster, but the numbers will vary. Then try one extra round where the teacher stops clapping for a minute and see what the learner does. Backup: if a learner finds the target in seconds, choose a harder action, such as put the spoon into the bowl. If the learner gets stuck, the teacher may use the clap more often for small steps. No climbing, no running and no blindfolds."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Dhammapada verses 1 and 2; Bhagavad Gita 2.47; Tao Te Ching chapter 17; Tattvartha Sutra chapter 2: numbers match standard references but the wording of each translation needs a reader of the text.",
+    "That some animal welfare groups in India ask for elephants to be trained without harsh tools: general statement, no group named; a person may name one or leave it.",
+    "Home trials still to run: the Clap Game (the free-eyes round is expected to be faster, but it may come out either way), the Sometimes-Star Test (the now-and-then volunteer is expected to tap longer, but a small test may come out either way), the Hot-and-Cold Grid, and the Crow's Tube numbers (computed: a 5 cm tumbler has a base of about 20 square cm, a 10 cubic cm pebble raises the water 0.5 cm, so 6 pebbles for 3 cm; measure with real tumblers and pebbles)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 30 confirmed, 1 corrected, 0 softened, 3 left. Confirmed from Europe PMC and standard histories: Vieira de Castro and colleagues 2020 (PLoS One; 92 dogs; more stress behaviour, cortisol rise and pessimism with aversive methods), Bird and Emery 2009, Jelbert 2014, Pavlov's 1904 Nobel, Twitmyer 1902 and 1904, Rescorla 1967, Kamin 1969, Rescorla-Wagner 1972, Schultz, Thorndike 1898, Ferster and Skinner 1957, Skinner 1948, Staddon and Simmelhag 1971, Tolman and Honzik 1930, O'Keefe and the Mosers 2014, the Brelands 1961, Pryor 1984, Fisher and Hinde 1949, Dawson and Foss 1965, Kohler 1917, Foerder 2011, Lloyd Morgan 1894, de Waal 1999, Pfungst 1907, Tully and Quinn 1985, Finn and others 2009. Corrected: the Clap Game text now says five safe targets everywhere, as the materials and flow do (caption and art brief). The 3 cm Crow's Tube needs 6 pebbles and the maths card's 4 cm needs 8: both right."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Two quarter turns of a book leave the cover facing the same way, whichever turn comes first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A push has a forward part of 60 newtons and a downward part of 80. How big is the push?"
+  }
+ ]
+}

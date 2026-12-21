@@ -113,7 +113,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with tiny people in different clothes in each state, all looking at one flag in the middle.",
-   "context": "This card says what a national symbol is, and why a country with many languages chooses a few shared things."
+   "context": "This card says what a national symbol is, and why a country with many languages chooses a few shared things.",
+   "tier": "req"
   },
   {
    "concept": "The national flag",
@@ -128,7 +129,8 @@
    ],
    "perspectives": [],
    "art": "India's flag with arrows pointing to each band and the wheel, and the numbers 3 along the length and 2 along the height.",
-   "context": "This card describes India's flag exactly, what each part stands for, and how its design changed from 1921 to 1947."
+   "context": "This card describes India's flag exactly, what each part stands for, and how its design changed from 1921 to 1947.",
+   "tier": "req"
   },
   {
    "concept": "The emblem and the rupee symbol",
@@ -142,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "The Lion Capital beside a large ₹ symbol, with the letters र and R drawn faintly inside the ₹.",
-   "context": "This card is about India's emblem from Sarnath and the story of the ₹ symbol."
+   "context": "This card is about India's emblem from Sarnath and the story of the ₹ symbol.",
+   "tier": "req"
   },
   {
    "concept": "The national anthem and the national song",
@@ -156,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "Rabindranath Tagore, an old man with a long white beard, writing at a desk by a window.",
-   "context": "This card is about who wrote India's anthem and national song, what the anthem names, and how we stand for it."
+   "context": "This card is about who wrote India's anthem and national song, what the anthem names, and how we stand for it.",
+   "tier": "rec"
   },
   {
    "concept": "The national days",
@@ -170,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "Three calendar pages side by side: 15 August with a rising flag, 26 January with a parade, 2 October with a pair of round glasses and a spinning wheel.",
-   "context": "This card says what India's three national days remember, and why the Constitution started on 26 January."
+   "context": "This card says what India's three national days remember, and why the Constitution started on 26 January.",
+   "tier": "rec"
   },
   {
    "concept": "The tiger, the peacock and the lotus in their own lives",
@@ -184,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a tiger crouched low in tall golden grass while a deer grazes nearby, a peacock spreading his train in the rain in front of a peahen, a lotus leaf with round water drops on it.",
-   "context": "This card says how the national animal, bird and flower each solve a problem in their own lives, before they are symbols for us."
+   "context": "This card says how the national animal, bird and flower each solve a problem in their own lives, before they are symbols for us.",
+   "tier": "rec"
   },
   {
    "concept": "How India counts its tigers",
@@ -198,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "Two camera-trap photos of the same tiger's side, taken on different nights, with the same stripe pattern circled on both.",
-   "context": "This card explains why one footprint cannot tell you which tiger walked there, and how stripes and camera traps solved the problem."
+   "context": "This card explains why one footprint cannot tell you which tiger walked there, and how stripes and camera traps solved the problem.",
+   "tier": "rec"
   },
   {
    "concept": "Does India have a national game?",
@@ -229,7 +236,8 @@
     }
    ],
    "art": "A hockey stick, a cricket bat and a kabaddi court drawn in chalk, with a question mark over them.",
-   "context": "This card checks a common claim: that hockey is India's official national game."
+   "context": "This card checks a common claim: that hockey is India's official national game.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -357,8 +365,8 @@
    "A small house at the edge of a forest in Karnataka, a girl at the door and a forest guard holding a sheet of glass with a pugmark traced on it.",
    "A girl pressing her fist into soft mud beside a forest stream, a deep tiger pugmark next to her hand.",
    "A girl measuring two fist prints in mud with a small ruler while her aunt and a forest guard watch.",
-   "A small grey camera trap strapped to a jamun tree trunk at knee height, beside a forest path in the evening.",
-   "Two camera-trap photos of a tigress side by side on a laptop screen, the same hook-shaped stripe circled on both."
+   "A small grey camera trap strapped to a jamun tree trunk at knee height, its lens facing a forest path. Evening light, soft shadows, fallen purple jamuns on the ground. Close and clear.",
+   "A laptop screen showing two camera-trap photos of a tigress side by side, taken from different angles. The same hook-shaped stripe on her flank is circled in red on both photos. Simple desk, laptop in front."
   ]
  },
  "games": [
@@ -383,7 +391,11 @@
       },
       {
        "f": "Pugmark on the dusty path: 11 cm wide",
-       "b": "Kaveri"
+       "b": "Kaveri",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark near the waterhole, in soft mud: 13 cm wide",
@@ -391,15 +403,27 @@
       },
       {
        "f": "Pugmark on the dry road: 10 cm wide",
-       "b": "Tunga"
+       "b": "Tunga",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark on the sandy riverbank: 12 cm wide",
-       "b": "Bhadra"
+       "b": "Bhadra",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark on hard dry ground: 9 cm wide",
-       "b": "Bhadra"
+       "b": "Bhadra",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pugmark in deep mud after rain: 15 cm wide",
@@ -407,7 +431,11 @@
       },
       {
        "f": "Pugmark on the dusty path: 12 cm wide",
-       "b": "Sharavathi"
+       "b": "Sharavathi",
+       "img": {
+        "src": "media/cards/national-identity-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -538,11 +566,19 @@
      "items": [
       {
        "f": "The flag is flown with saffron on top.",
-       "b": "Right"
+       "b": "Right",
+       "img": {
+        "src": "media/cards/national-identity-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The flag is flown with green on top.",
-       "b": "Wrong: it is upside down"
+       "b": "Wrong: it is upside down",
+       "img": {
+        "src": "media/cards/national-identity-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torn, faded flag is flown on the school roof.",
@@ -809,7 +845,8 @@
      "art": "A ruler held just above a fist print in atta, measuring across the four finger marks.",
      "caption": "3. Measure across the four 'toes'. Write it down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paw Print Test: does one hand always leave the same print?\": whole wheat flour, 2 steel plates, small bowl of water and a tablespoon, ruler marked in centimetres, pencil and the results table on paper, sieve. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -916,7 +953,8 @@
      "art": "A whole family standing in a row singing together, a phone stopwatch on the table showing 0:53.",
      "caption": "2. Sing together and time it again. Compare with 52 seconds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Anthem Clock: does everyone sing Jana Gana Mana at the same speed?\": phone stopwatch, words of Jana Gana Mana, pencil and the results table, at least 2 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1027,7 +1065,8 @@
      "art": "A finished paper flag on a wall, a blue 24-spoke wheel in the middle of the white band.",
      "caption": "3. Glue the wheel in the middle. Saffron on top."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make an Exact Tricolour, with a 24-Spoke Wheel\": sheet of white chart paper, ruler and a pencil, orange, circle of white paper about 6 cm across, scissors and glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1090,7 +1129,8 @@
      "art": "The back of a rupee note with its panel of many languages, a finger pointing to the Tamil line.",
      "caption": "2. Turn a note over. Count the languages."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Emblem Hunt: find the lions on our money\": few coins and rupee notes of different values, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1164,7 +1204,8 @@
      "caption": "2. Count the answers. Tell them what the government said."
     }
    ],
-   "problem": "Many books and quiz books say that hockey is India's official national game. In this activity you ask five people what they believe. Then you find out what the government itself said when someone asked."
+   "problem": "Many books and quiz books say that hockey is India's official national game. In this activity you ask five people what they believe. Then you find out what the government itself said when someone asked.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fact Check: is hockey our official national game?\": phone, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1230,7 +1271,8 @@
      "art": "A child pointing at the stars spread from north to south and east to west.",
      "caption": "2. Look at the stars. Why every direction?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Map the Anthem\": map of India, words of Jana Gana Mana, small paper stickers or a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1287,7 +1329,8 @@
      "art": "A child drawing a split hoof print in a notebook, next to a ruler.",
      "caption": "2. Draw one print and say how you knew."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a tray of damp atta with one clear paw print pressed in, a pencil, a sheet of paper and a ruler lying beside it. Each apart and easy to tell. Bright, simple notebook style."
   }
  ],
  "projects": [
@@ -1366,7 +1409,8 @@
      "art": "A girl pointing at the paper flag while two visitors listen.",
      "caption": "2. Guide your visitors round. Answer their questions."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our National Symbols Museum\": flag from 'Make an Exact Tricolour', coin and a note, peacock feather, small paper cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1442,7 +1486,8 @@
      "art": "A girl holding up her coloured flag across the room while a friend draws it from memory.",
      "caption": "2. Show it for 10 seconds. Can they draw it or tell you about it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Flag Anyone Can Remember\": paper, ruler and a pencil, crayons or sketch pens, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2450,12 +2495,12 @@
  ],
  "jokes": [
   {
-   "j": "What does a tiger use to take a selfie?",
-   "a": "A camera trap!"
+   "j": "Why is counting tigers harder than counting sheep?",
+   "a": "If you fall asleep, the tigers start counting you!"
   },
   {
-   "j": "Why did the flag never get bored?",
-   "a": "Because it was always waving at people."
+   "j": "Which wheel has 24 spokes and never gets a puncture?",
+   "a": "The one on our flag!"
   },
   {
    "j": "What do you call a peacock who tells jokes?",
@@ -2466,20 +2511,20 @@
    "a": "To make a good impression."
   },
   {
-   "j": "Why did the lotus never need a bath?",
-   "a": "Because water just rolls off their back."
+   "j": "Which song makes even my naughty little brother stand still?",
+   "a": "The national anthem. Amma wants to play it all day!"
   },
   {
    "j": "What did the camera trap say to the tiger?",
    "a": "Smile! Show me your left side."
   },
   {
-   "j": "What did the forest guard say to the two pugmarks?",
-   "a": "You two look different, but I think you're the same cat!"
+   "j": "I pressed a tiger's footprint into the atta. What did Amma say?",
+   "a": "Lovely. Now tell the tiger to make the rotis!"
   },
   {
-   "j": "Why did the rupee symbol feel so balanced?",
-   "a": "Because it has an equals sign on top."
+   "j": "Our emblem has four lions, but you can see only three. Where is the fourth?",
+   "a": "At the back, like me in the class photo!"
   },
   {
    "j": "What is a tiger's favourite day of the week?",
@@ -2839,7 +2884,7 @@
    "Many people were sure that hockey is India's official national game. It is not. What makes us believe things we have never checked?",
    "The tiger does not know they are our national animal. Who is the symbol really for?"
   ],
-  "art": "A tigress walking along a muddy forest path at night, her line of pugmarks changing size behind her, and a small camera trap on a tree catching her striped side in a flash of light."
+  "art": "A tigress walking along a muddy forest path at night, her line of pugmarks behind her changing in size and shape. A small grey camera trap on a tree catches her striped side in a flash of white light. Dark green forest."
  },
  "playtest": "Every experiment, activity, game, challenge and project was walked through as if at home today, with the materials listed. The Paw Print Test uses only atta, two steel plates, water and a ruler, so it works in any city flat. The damp atta must be crumbly like damp sand, not a dough: the step says to add water one tablespoon at a time, and how to rescue it with dry atta. A rounded fist pressed harder goes deeper, so the print is wider, usually by 1 to 2 cm, and dry atta crumbles at the edges, so the result is clear to a child. If two widths come out the same, the step says that is a real result and to compare the edges too. Washed hands keep the atta usable: the dry atta can be sieved back into the tin, and the damp atta made into chapatis that day. The 24-spoke wheel fold (half, three, half, half) was checked: it gives 24 equal parts. The fold into three needs a grown-up's help. The Anthem Clock needs at least two people and a phone stopwatch. The Emblem Hunt works with any rupee notes and coins. The Fact Check needs a phone and five known people. Count the Tigers works for one child alone. The spine (intro, the flag, the Paw Print Test, the explanation cards, roots and the quiz) fits about 85 minutes.",
  "how_we_found_out": {

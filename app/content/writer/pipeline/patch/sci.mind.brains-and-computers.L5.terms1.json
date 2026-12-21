@@ -1,0 +1,1 @@
+{"unit": "sci.mind.brains-and-computers.L5", "ops": [{"op": "set", "path": "terms.4.meaning", "value": "A number that says how much one input counts, so that a big weight means the input matters a lot."}, {"op": "set", "path": "terms.14.meaning", "value": "The examples used to set a network's weights, so that whatever is missing from them is missing from the network."}]}

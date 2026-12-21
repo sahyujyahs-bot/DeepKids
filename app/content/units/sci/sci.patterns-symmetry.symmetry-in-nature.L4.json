@@ -26,7 +26,7 @@
    "term": "Symmetry",
    "meaning": "A move that leaves a shape looking exactly the same as before. The move can be a flip, a turn, a slide or a glide.",
    "example": "A steel thali looks the same after any turn. So turning is a symmetry of the thali.",
-   "art": "A round steel thali with a small curved arrow showing it being turned, and an identical thali beside it."
+   "art": "A round steel thali drawn from above with a small curved arrow showing it being turned, and an identical thali beside it looking exactly the same. A tick between them. Label: symmetry."
   },
   {
    "term": "Reflection",
@@ -44,19 +44,19 @@
    "term": "Translation",
    "meaning": "A slide of a shape in a straight line without turning or flipping it.",
    "example": "The same flower is printed again and again along a border, each one slid a little to the right.",
-   "art": "A row of identical flowers along a saree border, with an arrow showing each flower slid to the right."
+   "art": "A row of identical flowers printed along a saree border, with a straight arrow showing the first flower slid to the right onto the second. The border runs across the page on a dark red cloth. Label: slide."
   },
   {
    "term": "Glide reflection",
    "meaning": "A flip and a slide done together. The shape is flipped over a line and slid along the line.",
    "example": "Footprints in wet sand: each footprint is the one before it, flipped and slid along the path.",
-   "art": "Footprints on sand, left and right, alternating along a straight path with a dotted line down the middle."
+   "art": "Footprints in wet sand, left and right, alternating along a straight path with a dotted line down the middle. An arrow shows a left print flipped over the line and slid forward to the right print. Label: flip and slide."
   },
   {
    "term": "Identity",
    "meaning": "The do-nothing move. Every shape fits back onto itself if you leave it where it is, so the identity always counts as one symmetry.",
    "example": "Even the letter F, which has no flip or turn that works, has the identity.",
-   "art": "The letter F sitting still inside its own outline with a tick beside it."
+   "art": "The letter F drawn large sitting inside its own outline, with a green tick beside it. Beside it, small crossed-out marks for a flip and a turn that do not work. Label: identity."
   },
   {
    "term": "Mirror image",
@@ -74,25 +74,25 @@
    "term": "Helix",
    "meaning": "A shape that winds round like a spring or a screw thread. A helix can wind one way or the other.",
    "example": "The thread on a jar lid is a helix. So is the shape of DNA.",
-   "art": "A coiled spring drawn from the side, with a thin arrow following the coil upwards."
+   "art": "A coiled spring drawn from the side, with a thin arrow following the coil upwards. Beside it a jar lid showing its thread. A second small spring winds the other way. Label: helix."
   },
   {
    "term": "Border pattern",
    "meaning": "A pattern that repeats along a line, like the border of a saree or a band of carving on a temple wall. Mathematicians call it a frieze pattern.",
    "example": "The row of small temples painted along the edge of a Kanchipuram saree is a border pattern.",
-   "art": "A saree border with a row of small temple shapes repeating along it."
+   "art": "A saree border seen as a long strip, with a row of small temple shapes repeating along it in gold on a deep red ground. A small arrow shows the repeat from one temple to the next. Label: border pattern."
   },
   {
    "term": "Tiling",
    "meaning": "A pattern that covers a flat surface completely with repeating shapes, with no gaps and no overlaps.",
    "example": "A bathroom floor of square tiles is a tiling. So is a honeycomb.",
-   "art": "A floor covered in square and octagonal tiles in two colours."
+   "art": "A floor seen from above, covered in square and octagonal tiles in two colours, blue and cream, fitting together with no gaps. A honeycomb hexagon sketch sits in the corner. Label: tiling."
   },
   {
    "term": "Symmetry breaking",
    "meaning": "When something that starts out perfectly even ends up lopsided. A tiny difference decides which way it goes.",
    "example": "A tall pencil balanced on its tip must fall, and it falls one way, though nothing pushed it.",
-   "art": "A pencil standing on its tip and the same pencil lying on the table, with a curved arrow between them."
+   "art": "Two panels. Left: a pencil standing on its tip, balanced. Right: the same pencil lying on the table, fallen to one side. A curved arrow between the two. Label: it falls one way."
   },
   {
    "term": "Buckle",
@@ -104,25 +104,25 @@
    "term": "Embryo",
    "meaning": "A living being at the very beginning of growth, before the body has taken shape.",
    "example": "A chick embryo inside an egg, in the first days, is a tiny curled body.",
-   "art": "A tiny curled chick embryo shown inside a cut-open egg."
+   "art": "A cut-open hen's egg showing a tiny curled chick embryo, pink and the size of a bean, curled round the yolk in the middle. A dotted ring shows a magnified view of its body. Label: embryo."
   },
   {
    "term": "Crystal",
    "meaning": "A solid whose tiny particles are arranged in a pattern that repeats in every direction.",
    "example": "A grain of salt is a tiny cube-shaped crystal.",
-   "art": "A grain of salt magnified, showing a neat cube."
+   "art": "A grain of salt as a cube, with a magnified circle showing neat rows of tiny balls in a square grid, repeated in every direction. A small magnifier sits between. Label: crystal."
   },
   {
    "term": "Quasicrystal",
    "meaning": "A solid with an orderly pattern of particles that never exactly repeats. The word means 'almost a crystal'.",
    "example": "Some quasicrystals have a five-fold symmetry, which an ordinary crystal can never have.",
-   "art": "A pattern of two kinds of rhombus tiles making a star with five points that never repeats."
+   "art": "A pattern of two kinds of rhombus tiles, one thin and one fat, making a five-pointed star in the middle and never repeating towards the edges. Colour the two shapes blue and orange. Label: quasicrystal pattern."
   },
   {
    "term": "Conserved",
    "meaning": "Kept the same total, never made or lost. Scientists say energy is conserved, because it can move or change form but the total stays the same.",
    "example": "A swinging swing slows down and stops. Its energy has gone into warming the air and the rope, not vanished.",
-   "art": "A swing at the top of its swing and again at rest, with arrows showing energy moving into warm air."
+   "art": "A swing at the top of its swing on the left and the same swing at rest on the right. Wavy orange arrows flowing from the rope and seat into the warm air around show the energy spreading. Label: energy moves, not lost."
   },
   {
    "term": "Virus",
@@ -134,7 +134,7 @@
    "term": "Cilia",
    "meaning": "Tiny hairs on the surface of a cell that wave or spin. Cilia can push fluid along.",
    "example": "The cilia in your windpipe sweep dust and mucus upwards.",
-   "art": "A cell with many tiny hairs along its surface, all bent the same way."
+   "art": "A single round cell with many tiny hairs along its surface, all bent the same way. A thin arrow shows the fluid they sweep. A blue-green background. Label: cilia."
   }
  ],
  "explanations": [
@@ -150,7 +150,8 @@
     "The letter F: only the do-nothing move."
    ],
    "perspectives": [],
-   "art": "Four small drawings of the letter F with arrows: flipped, turned, slid and glided."
+   "art": "Four small drawings of the letter F with arrows: flipped, turned, slid and glided.",
+   "tier": "req"
   },
   {
    "concept": "Counting every way a shape fits back",
@@ -164,7 +165,8 @@
     "Regular hexagon, like a honeycomb cell: 12 ways."
    ],
    "perspectives": [],
-   "art": "A square, a triangle, a rectangle and a hexagon in a row, each with its number of fits written below."
+   "art": "A square, a triangle, a rectangle and a hexagon in a row, each with its number of fits written below.",
+   "tier": "req"
   },
   {
    "concept": "Borders and floors: seven and seventeen",
@@ -178,7 +180,8 @@
     "A tiled floor of squares or hexagons."
    ],
    "perspectives": [],
-   "art": "A saree border pattern, a temple carving band and a tiled floor, each with a small arrow showing how it repeats."
+   "art": "A saree border pattern, a temple carving band and a tiled floor, each with a small arrow showing how it repeats.",
+   "tier": "req"
   },
   {
    "concept": "Left and right: why a hand cannot be turned into its twin",
@@ -192,7 +195,8 @@
     "The letters F, R, G and S: no turning makes them match their mirror images."
    ],
    "perspectives": [],
-   "art": "A left and a right hand cut-out, side by side, with the right one flipped over and now matching."
+   "art": "A left and a right hand cut-out, side by side, with the right one flipped over and now matching.",
+   "tier": "req"
   },
   {
    "concept": "Life uses only one of the two forms of many molecules",
@@ -217,7 +221,8 @@
      "explanation": "Some meteorites, such as the one that fell near Murchison in Australia in 1969, hold amino acids. Some reports say these have slightly more of the left-handed form. The idea is that such rocks seeded the young Earth. Whether this is the cause is not known."
     }
    ],
-   "art": "Two molecule models that are mirror images of each other, like a pair of gloves, with one marked as used by life."
+   "art": "Two molecule models that are mirror images of each other, like a pair of gloves, with one marked as used by life.",
+   "tier": "opt"
   },
   {
    "concept": "Symmetry breaking: an even start, a lopsided end",
@@ -231,7 +236,8 @@
     "A drinking straw bent by squeezing its ends goes one way or the other."
    ],
    "perspectives": [],
-   "art": "A pencil standing on its tip, with a ring of equal arrows pointing round it, and the pencil lying down pointing one way."
+   "art": "A pencil standing on its tip, with a ring of equal arrows pointing round it, and the pencil lying down pointing one way.",
+   "tier": "rec"
   },
   {
    "concept": "How a body gets a left and a right",
@@ -252,7 +258,8 @@
      "explanation": "In some animals, such as frogs and chicks, an earlier difference may be set before the cilia start, perhaps by electrical signals between the first cells. How much this matters in humans is not known."
     }
    ],
-   "art": "A magnified pit in an embryo with tiny spinning hairs sweeping fluid to one side, and an arrow towards the left."
+   "art": "A magnified pit in an embryo with tiny spinning hairs sweeping fluid to one side, and an arrow pointing towards the left. The pit is a round cup drawn in pink with the fluid as small dots. Label: leftward flow.",
+   "tier": "rec"
   },
   {
    "concept": "Asymmetry that helps a living being",
@@ -266,7 +273,8 @@
     "The narwhal's spiral tusk."
    ],
    "perspectives": [],
-   "art": "A flounder lying on the sea floor with both eyes on top, next to a barn owl's face with the ears at different heights."
+   "art": "A flounder lying on the sea floor with both eyes on top, next to a barn owl's face with the ears at different heights.",
+   "tier": "rec"
   },
   {
    "concept": "Symmetry in the smallest things",
@@ -280,7 +288,8 @@
     "A pollen grain: often a round ball with a regular pattern of pores."
    ],
    "perspectives": [],
-   "art": "A grain of salt, a snowflake and a virus shell drawn side by side, each with matching parts marked."
+   "art": "A grain of salt, a snowflake and a virus shell drawn side by side, each with matching parts marked.",
+   "tier": "opt"
   },
   {
    "concept": "Patterns that never repeat: quasicrystals",
@@ -293,7 +302,8 @@
     "Girih tilings on old buildings in Iran and Central Asia, which some scientists say come close to quasicrystal patterns."
    ],
    "perspectives": [],
-   "art": "A Penrose tiling of two kinds of rhombus tile making a five-pointed star in the middle."
+   "art": "A Penrose tiling of two kinds of rhombus tile making a five-pointed star in the middle. The two tiles are coloured orange and blue. The pattern spreads to the page edges without repeating. Label: five-fold symmetry.",
+   "tier": "opt"
   },
   {
    "concept": "Why the laws of nature have symmetry: Emmy Noether",
@@ -306,7 +316,8 @@
     "The same experiment facing any direction: angular momentum is conserved."
    ],
    "perspectives": [],
-   "art": "A scientist doing the same swinging-weight experiment on a Monday calendar page and on a Tuesday calendar page, with the same result written below each."
+   "art": "A scientist doing the same swinging-weight experiment on a Monday calendar page and on a Tuesday calendar page, with the same result written below each.",
+   "tier": "rec"
   },
   {
    "concept": "Nature is not the same in a mirror: Chien-Shiung Wu",
@@ -319,7 +330,8 @@
     "Gravity, electricity and magnetism, in contrast, are the same in a mirror."
    ],
    "perspectives": [],
-   "art": "A cooled block of cobalt inside a magnet coil with a small counter above it and below it, one counting more than the other."
+   "art": "A cooled block of cobalt inside a magnet coil with a small counter above it and below it, one counting more than the other.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -468,7 +480,7 @@
   "art": [
    "A small tailor's shop in Fort Kochi with rolls of cloth and a sewing machine by the door, and an old woman cutting cloth with black shears.",
    "A girl holding black shears in her left hand with the cloth crumpled between the blades, while her cousin watches.",
-   "A paper cut-out of scissors and its flipped twin on a table beside a real pair of scissors.",
+   "A paper cut-out of scissors and its flipped twin on a table beside a real pair of black shears. The paper twin's blades cross the other way round. A pencil and cloth lie nearby.",
    "Twelve small white snail shells in a jar, all coiled the same way, with a girl holding one up."
   ]
  },
@@ -580,11 +592,19 @@
      "items": [
       {
        "f": "A triangle with three equal sides.",
-       "b": "6. Three turns (counting no turn) and three flips."
+       "b": "6. Three turns (counting no turn) and three flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A square.",
-       "b": "8. Four turns and four flips."
+       "b": "8. Four turns and four flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rectangle that is not a square, such as a playing card.",
@@ -592,7 +612,11 @@
       },
       {
        "f": "A regular pentagon, with five equal sides.",
-       "b": "10. Five turns and five flips."
+       "b": "10. Five turns and five flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A regular hexagon, like one cell of a honeycomb.",
@@ -600,7 +624,11 @@
       },
       {
        "f": "A triangle with three sides of different lengths.",
-       "b": "1. Only the do-nothing move. No turn and no flip fits."
+       "b": "1. Only the do-nothing move. No turn and no flip fits.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A triangle with two equal sides, but not three, like a Christmas tree outline.",
@@ -620,31 +648,59 @@
       },
       {
        "f": "A circle, such as a katori lid.",
-       "b": "Endless. Every turn fits, and every flip over a line through the centre fits."
+       "b": "Endless. Every turn fits, and every flip over a line through the centre fits.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A regular octagon, like a stop sign.",
-       "b": "16. Eight turns and eight flips."
+       "b": "16. Eight turns and eight flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plus sign with four equal arms.",
-       "b": "8. Four turns and four flips."
+       "b": "8. Four turns and four flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter H in plain, even lettering.",
-       "b": "4. No turn, a half turn, a flip down the middle and a flip across the middle."
+       "b": "4. No turn, a half turn, a flip down the middle and a flip across the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter A in plain, even lettering.",
-       "b": "2. The do-nothing move and a flip down the middle."
+       "b": "2. The do-nothing move and a flip down the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter F.",
-       "b": "1. Only the do-nothing move. Its mirror twin is a different letter."
+       "b": "1. Only the do-nothing move. Its mirror twin is a different letter.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter S.",
-       "b": "2. The do-nothing move and a half turn. It has no flip that fits."
+       "b": "2. The do-nothing move and a half turn. It has no flip that fits.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A long oval, like a rugby ball seen from the side.",
@@ -652,7 +708,11 @@
       },
       {
        "f": "A five-petalled periwinkle flower with all petals alike.",
-       "b": "10. Five turns and five flips."
+       "b": "10. Five turns and five flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A three-bladed ceiling fan with its blades all twisted the same way.",
@@ -664,11 +724,19 @@
       },
       {
        "f": "A regular five-pointed star.",
-       "b": "10. Five turns and five flips."
+       "b": "10. Five turns and five flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ideal six-armed snowflake with six matching arms.",
-       "b": "12. Six turns and six flips."
+       "b": "12. Six turns and six flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The outline of your right hand with the fingers spread.",
@@ -981,7 +1049,8 @@
      },
      "context": "In this step, you look for the pattern in your table and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fit-Back Count: how many ways does each shape fit its outline?\": sheet of thin card, scissors, ruler and a sharp pencil, plain paper, katori lid or a small steel plate about 7 centimetres across, protractor from a geometry box, fine pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1169,7 +1238,8 @@
      },
      "context": "In this step, you say what you found and why an even push gave a lopsided result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pushed Strip: which way does it bend?\": thin card, scissors and a ruler, pencil with a smooth round side, pen, one-rupee coin, flat table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1305,7 +1375,8 @@
      "parent": "Most simple borders on cloth are slides. Borders with pairs of animals or birds facing each other use a flip across. Alternating up and down shapes use a glide. Do not worry if the real border looks messy. Pick the move that matches best.",
      "context": "In this step, you find the same moves on a real border."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stamp a Border: five moves, five borders\": card stencil of the capital letter F, 5 strips of plain paper, pencil and a ruler, coloured pencils, saree. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1470,7 +1541,8 @@
      },
      "context": "In this step, you link the mirror pattern to the order of rotational symmetry."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Mirrors: how many copies do you see?\": 2 small flat mirrors of the same size, tape, small coloured object, sheet of plain paper, protractor, lump of atta dough or clay. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1613,7 +1685,8 @@
      "parent": "Most snail shells coil one way, so a shell that coils the other way is a rare find. For hair swirls, more people are clockwise than anticlockwise, but both are common. Both directions are normal in people. Report what you find. If you have no shell, search for a picture.",
      "context": "In this step, you look at a shell and at hair swirls."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Left, Right or Both? A handedness hunt\": 2 sheets of plain thin paper that you can see through, scissors and a pencil, as many things with a screw thread as you can find, piece of rope, pair of gloves, snail shell or a shankha. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1751,7 +1824,8 @@
      "parent": "Both moves are slides. A slide keeps every copy the same way up, so bumps and dents always meet. The count of tiles should be about the same as the count of squares, because the piece was moved, not thrown away. Edge tiles that run off the sheet make the count only approximate. With 2 to 4 children: each child cuts and tapes their own tile, then all tile one big sheet together, or swap tiles and try each other's.",
      "context": "In this step, you name the moves that made and covered the tiling."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Tile That Tiles: cut a bump and slide it across\": square of card, scissors and clear tape, pencil, big sheet of plain paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1869,7 +1943,8 @@
      },
      "context": "This is day 4 of the Symmetry Notebook. You find useful lopsidedness."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Symmetry Notebook: four days of finding\": notebook and a pencil, ruler, coloured pencils, phone camera, tracing paper or thin paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1984,7 +2059,8 @@
      ],
      "context": "In this step, you design a badge for a number chosen by a friend."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Badge Designer: exactly the number of symmetries you are asked for\": plain paper and tracing paper, katori lid or compass, pencil and an eraser, coloured pencils, ruler and a protractor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

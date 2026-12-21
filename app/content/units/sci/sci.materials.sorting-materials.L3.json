@@ -187,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A heap of things on a floor, a question-mark card, and two boxes labelled Yes and No with the things divided between them.",
-   "context": "This card explains the main idea of the whole unit: what sorting is, and what its three parts are."
+   "context": "This card explains the main idea of the whole unit: what sorting is, and what its three parts are.",
+   "tier": "req"
   },
   {
    "concept": "One heap, many rules",
@@ -249,7 +250,8 @@
       "metal"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "What makes a good rule",
@@ -263,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "Two question cards: 'Is it shiny?' with a tick, and 'Is it pretty?' with a cross and two children arguing.",
-   "context": "Not every question works for sorting. This card explains what a good sorting rule looks like."
+   "context": "Not every question works for sorting. This card explains what a good sorting rule looks like.",
+   "tier": "req"
   },
   {
    "concept": "The tricky middle",
@@ -277,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "A candle on the line between a Hard box and a Soft box, with a child holding a fingernail over it.",
-   "context": "This card is about things that do not fit neatly in any group, and what to do about them."
+   "context": "This card is about things that do not fit neatly in any group, and what to do about them.",
+   "tier": "req"
   },
   {
    "concept": "Two rules at once: Venn and Carroll",
@@ -311,7 +315,8 @@
       "woollen sock"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The branching key",
@@ -355,7 +360,8 @@
       "32"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Families of rules",
@@ -370,7 +376,8 @@
    ],
    "perspectives": [],
    "art": "Five signposts pointing in five directions, labelled made of, like, used for, came from, and state.",
-   "context": "There are many kinds of sorting rules. This card gives a map of the main families, so you can pick one on purpose."
+   "context": "There are many kinds of sorting rules. This card gives a map of the main families, so you can pick one on purpose.",
+   "tier": "opt"
   },
   {
    "concept": "Sorting a heap for real: people and machines",
@@ -385,7 +392,8 @@
    ],
    "perspectives": [],
    "art": "A conveyor belt with a magnet lifting tins, a camera above it and little air jets blowing plastic bottles into bins, with a waste picker sorting by hand beside it.",
-   "context": "People and machines sort heaps all day. This card shows how, and why each sort uses the rule it does."
+   "context": "People and machines sort heaps all day. This card shows how, and why each sort uses the rule it does.",
+   "tier": "rec"
   },
   {
    "concept": "Solid, liquid, gas: a rule with a fuzzy edge",
@@ -411,7 +419,8 @@
     }
    ],
    "art": "A kitchen shelf with rice, ketchup, toothpaste and jelly each sitting on a line between a stone and a glass of water.",
-   "context": "You might think sorting into solid, liquid and gas is easy. This card is about the things that will not stay in one group."
+   "context": "You might think sorting into solid, liquid and gas is easy. This card is about the things that will not stay in one group.",
+   "tier": "rec"
   },
   {
    "concept": "Sorting the atoms: Mendeleev's gaps",
@@ -424,7 +433,8 @@
    ],
    "perspectives": [],
    "art": "A big grid of cards on a table with a few empty squares, and a hand holding a card that fits into one gap.",
-   "context": "Scientists sorted all the kinds of atoms into one big chart. This card tells how, and how the sort let them predict new elements."
+   "context": "Scientists sorted all the kinds of atoms into one big chart. This card tells how, and how the sort let them predict new elements.",
+   "tier": "rec"
   },
   {
    "concept": "Why the table works: electrons",
@@ -437,7 +447,8 @@
    ],
    "perspectives": [],
    "art": "Three atoms drawn as a nucleus with rings of electrons, the outer ring highlighted, sitting in a column.",
-   "context": "Mendeleev sorted the elements by how they behave, without knowing why his sort worked. This card goes inside the atom to find the reason."
+   "context": "Mendeleev sorted the elements by how they behave, without knowing why his sort worked. This card goes inside the atom to find the reason.",
+   "tier": "opt"
   },
   {
    "concept": "Sorting the stars",
@@ -496,7 +507,8 @@
       "Betelgeuse"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Sorting living things: where does the platypus go?",
@@ -522,7 +534,8 @@
     }
    ],
    "art": "A platypus in a river with arrows pointing to three boxes labelled mammal, bird and reptile, and a question mark.",
-   "context": "Biologists sort plants and animals. This card shows that even experts disagree about where some living things belong."
+   "context": "Biologists sort plants and animals. This card shows that even experts disagree about where some living things belong.",
+   "tier": "rec"
   },
   {
    "concept": "When the boxes break: quasicrystals",
@@ -536,7 +549,8 @@
    ],
    "perspectives": [],
    "art": "A tiled floor with a regular repeating pattern next to a jumbled heap of tiles, and between them a pattern of star-shaped tiles that never repeats, with a scientist looking puzzled.",
-   "context": "This card is about a scientist who found a material that fitted no group, and what happened next."
+   "context": "This card is about a scientist who found a material that fitted no group, and what happened next.",
+   "tier": "opt"
   },
   {
    "concept": "Your body is a sorting machine",
@@ -550,7 +564,8 @@
    ],
    "perspectives": [],
    "art": "A body outline with a kidney sieve, a coiled ear tube with high and low sounds marked along it, and a brain with little boxes.",
-   "context": "Sorting is not only something we do with our hands. This card shows three ways your own body does it."
+   "context": "Sorting is not only something we do with our hands. This card shows three ways your own body does it.",
+   "tier": "opt"
   },
   {
    "concept": "Who decides the rule?",
@@ -575,7 +590,11 @@
     }
    ],
    "art": "A pair of hands holding a ring of string around some objects, and a second pair of hands drawing a different ring around the same objects.",
-   "context": "Every sort needs someone to choose the rule. Are groups found in nature, or made by us? This card also asks what happens when the sorter is unfair."
+   "context": "Every sort needs someone to choose the rule. Are groups found in nature, or made by us? This card also asks what happens when the sorter is unfair.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Other ways to sort the world",
@@ -596,7 +615,8 @@
     }
    ],
    "art": "A row of five lamps for earth, water, fire, air and space, beside the first row of the Devanagari alphabet with a mouth diagram showing the throat.",
-   "context": "People have sorted the world in many different ways. This card gives a few, from India, Greece and China."
+   "context": "People have sorted the world in many different ways. This card gives a few, from India, Greece and China.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -859,9 +879,9 @@
   ],
   "art": [
    "A foundry yard with a heap of old lamps, taps, door handles and bangles, and an old man looking down at them.",
-   "Thatha sorting the heap into pale yellow and red-gold piles by eye, with Hema watching from the doorway.",
-   "The finished bell standing in the sun, the whole foundry gathered round, the mallet raised.",
-   "Hema hanging a small bowl from a thread and tapping it with a pencil, her eyes closed, listening.",
+   "PERSON: An old man sorting a heap of metal scrap into two piles by eye: one pale yellow, one red-gold. A girl watches from a doorway. Foundry yard, warm light, simple.",
+   "A finished big bronze bell standing in the sun in a foundry yard. Workers stand around it in a ring; one holds a wooden mallet raised to strike. Bright, simple, shown from the front.",
+   "PERSON: A girl with eyes closed hangs a small metal bowl from a thread and taps it gently with a pencil, listening. Plain room, soft light, a clear close view.",
    "A bell on a hill above a village, its note shown as rings of light over the fields, and children running."
   ]
  },
@@ -2123,7 +2143,8 @@
      "art": "Two sheets of paper labelled with a shiny sun and a dull cloud, with a child placing a steel spoon on the shiny sheet.",
      "caption": "3. Mix them up and sort again. Rule 2: shiny or dull?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Heap, Three Rules\": twelve things, two sheets of paper, pencil and the results table, phone or camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2269,7 +2290,8 @@
      "art": "A grown-up's hand holding a steel nail and dragging it over a wooden spoon while a child watches closely.",
      "caption": "3. Test two: a grown-up drags a steel nail over the things the fingernail could not mark."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Scratch Ladder\": eight things: a bar of soap, steel nail, phone camera, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2456,7 +2478,8 @@
      "art": "A child holding the key sheet and asking a question aloud while a parent hides a spoon behind their back.",
      "caption": "3. Your helper picks a secret thing. Use the key to find it. Count the questions."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Twenty Questions Race: which key is fastest?\": eight things: a steel spoon, two big sheets of paper and a marker, second person, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2626,7 +2649,8 @@
      "art": "Two groups of the same things drawn side by side, one by looks and one by sound, with an arrow showing the foil container moving to a different group.",
      "caption": "3. Sort by sound. Which things moved to a different group?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort by Sound\": six things: a steel bowl, strong thread, pencil, clock or phone with a stopwatch, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2704,7 +2728,8 @@
      "art": "The same kitchen tools laid out in piles by use: eating, cooking and serving.",
      "caption": "3. Mix and sort again, this time by use."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort the Kitchen Drawer\": cutlery drawer or a tray of kitchen tools, sheets of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2788,7 +2813,8 @@
      "art": "A child swapping a label from Hard to Metal and moving a glass bangle out of the overlap.",
      "caption": "3. Change one label. Which things move?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floor Venn\": two dupattas, ten things made of different materials. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2884,7 +2910,8 @@
      "art": "Three small piles on newspaper: dal, stones and leaf flakes, each with a label.",
      "caption": "3. Three piles. Which rule made each one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dal Detective and the Muram\": cup of clean dal or lentils, pinch of rock salt crystals, spoonful of dry tea leaves, flat tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2972,7 +2999,8 @@
      "art": "A big bowl of water with plastic caps floating on top and chana sunk at the bottom.",
      "caption": "3. Step three: water. What floats? What sinks?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Model Recycling Line\": tray of mixed, fridge magnet or other magnet from home, big bowl of water, three empty bowls and a towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -3061,7 +3089,8 @@
      "art": "A child and a grown-up looking at the night sky with Orion marked, a red star at one corner and a blue-white star at the other.",
      "caption": "3. Find Orion. Look for a red star and a blue-white star."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Star Sorter: be Annie\": seven paper circles in colours blue, marker and a long strip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -3135,7 +3164,8 @@
      "art": "The same family standing again in new places after one label changed to Can ride a bicycle.",
      "caption": "3. Change a rule. Stand again. Who moved?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Circles Are You In?\": two ropes or dupattas, at least two people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -3233,7 +3263,8 @@
      "art": "A ball of oobleck rolling in two hands, then melting into a puddle in the palm when the hands stop.",
      "caption": "3. Roll it in your hands. Then stop."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oobleck: Solid or Liquid?\": two cups of cornflour, one cup of water, big bowl and a spoon, newspaper or a big tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3352,7 +3383,8 @@
      "art": "A visitor following a branching key drawn on a big sheet while the child watches with a notebook.",
      "caption": "3. A visitor uses your key. Watch and fix what confuses them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Home Materials Museum\": fifteen small things from around the house, egg tray or a few small boxes, paper, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3430,7 +3462,8 @@
      "art": "Five small clean piles on a table, one for each kind of thing, and a clock showing the time taken.",
      "caption": "3. Try it, time it, and count the steps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean the Mixed-Up Jar\": jar of the mixed bits, magnet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3507,7 +3540,8 @@
      "art": "A younger child pointing at a picture key and picking up a spoon, with the designer watching quietly.",
      "caption": "3. Test your key on someone who did not help to make it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Key for Everyone\": ten small things from home, paper, younger child or a family member who will help test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3683,7 +3717,8 @@
    ],
    "a": 2,
    "why": "A good pattern can point to things nobody has found yet. Mendeleev left gaps like this, and gallium, scandium and germanium were later found and matched his predictions.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 16
   },
   {
    "t": "mcq",

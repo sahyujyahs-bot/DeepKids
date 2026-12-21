@@ -1,0 +1,25 @@
+{
+ "unit": "sci.senses.more-senses.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "The Buddha is recorded as naming 'the all' as six doors. They are the eye, the ear, the nose, the tongue, the body and the mind, each with what it meets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.concept",
+   "value": "A sense is a living sensor that turns one kind of change into a nerve signal, and each animal has the senses her life needs"
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "As commonly read, this old text groups living beings by how many senses they have, from one to six. Touch comes first and the mind last. It is an old and careful list, and modern biology finds many more."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2006, Julia Simner and colleagues tested over a thousand people in Scotland. About 4 in every 100 had some form of it. The figure depends on how it is counted, and the same person's matches stay the same when tested again after months."
+  }
+ ]
+}

@@ -138,7 +138,8 @@
    ],
    "perspectives": [],
    "art": "A wheel of twelve months with summer, the rains and the cool months coloured round it, and small pictures of a mango, an umbrella and a shawl.",
-   "context": "This card says what a season is, and why the seasons come back every year in the same order."
+   "context": "This card says what a season is, and why the seasons come back every year in the same order.",
+   "tier": "req"
   },
   {
    "concept": "India's seasons",
@@ -152,7 +153,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with small weather pictures: snow in Kashmir, fog over Delhi, rain clouds over Kerala in June, and rain clouds over Chennai in November.",
-   "context": "How many seasons does India have? This card shows that people count them in different ways, and that each place has its own pattern."
+   "context": "How many seasons does India have? This card shows that people count them in different ways, and that each place has its own pattern.",
+   "tier": "rec"
   },
   {
    "concept": "Why summer is hotter than winter",
@@ -166,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures of the same street at noon: in May, the Sun high overhead and short shadows. In December, the Sun lower in the south and longer shadows.",
-   "context": "Why is May so hot and December so cool, when it is the same Sun? This card explains, using the Straight or Slanting torch test."
+   "context": "Why is May so hot and December so cool, when it is the same Sun? This card explains, using the Straight or Slanting torch test.",
+   "tier": "req"
   },
   {
    "concept": "Why many trees drop their leaves in the dry months",
@@ -180,7 +183,8 @@
    ],
    "perspectives": [],
    "art": "A teak tree in three stages: green in the rains, yellow and dropping leaves in the dry season, and bare with a few new leaves just before the monsoon.",
-   "context": "Why does a tree drop leaves in the hottest, driest months? And why do the leaves turn yellow first? This card explains, using the Hidden Colours test."
+   "context": "Why does a tree drop leaves in the hottest, driest months? And why do the leaves turn yellow first? This card explains, using the Hidden Colours test.",
+   "tier": "req"
   },
   {
    "concept": "How plants know the season",
@@ -203,7 +207,8 @@
     }
    ],
    "art": "A sevanthi plant in a pot with a moon and a long dark night drawn above, and a bunch of yellow sevanthi flowers in a market basket.",
-   "context": "How does a plant know when to flower? This card explains how plants use the length of the night."
+   "context": "How does a plant know when to flower? This card explains how plants use the length of the night.",
+   "tier": "rec"
   },
   {
    "concept": "How animals change with the seasons",
@@ -217,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A season wheel of animals: a koel calling on a mango tree in summer, frogs in a monsoon puddle, ducks landing on a lake in winter, and a buffalo lying in mud.",
-   "context": "Why does the koel call in summer, and why do ducks fly to India in winter? This card is about how animals change with the seasons."
+   "context": "Why does the koel call in summer, and why do ducks fly to India in winter? This card is about how animals change with the seasons.",
+   "tier": "rec"
   },
   {
    "concept": "How people change with the seasons",
@@ -232,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A family in three seasons: drinking buttermilk under a fan in summer, a girl with an umbrella and her mother sowing rice in the rains, and the family cooking Pongal in a pot outside on a cool January morning.",
-   "context": "How does your family change through the year? This card is about how people change with the seasons."
+   "context": "How does your family change through the year? This card is about how people change with the seasons.",
+   "tier": "rec"
   },
   {
    "concept": "Are the seasons changing?",
@@ -245,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "An older woman and a girl on a balcony looking at an old diary of flowering dates, with a mango tree in flower below.",
-   "context": "Are the seasons the same as when older people were small? This card says what scientists know and what they are still finding out."
+   "context": "Are the seasons the same as when older people were small? This card says what scientists know and what they are still finding out.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -382,8 +390,8 @@
   ],
   "art": [
    "A neem tree outside a third-floor balcony in Hyderabad, half the branches yellow and dropping leaves, a small boy leaning over the railing with a steel tumbler of water and a girl and grandmother behind him.",
-   "A strip of blotting paper standing in a tumbler, with a green band and a thin yellow stripe above it.",
-   "The same neem tree with soft pale-green new leaves and bunches of tiny white flowers, and the grandmother reaching out with a stick to pull a branch close."
+   "A strip of blotting paper standing upright in a steel tumbler. A wide green band colours the lower part of the strip and a thin yellow stripe lies above it. The tumbler holds a little water at the bottom.",
+   "A neem tree on a balcony, soft pale-green new leaves and bunches of tiny white flowers on its branches. A long stick reaches in from the side and hooks a branch to pull it near. Spring light."
   ]
  },
  "games": [
@@ -403,7 +411,11 @@
      "items": [
       {
        "f": "Mangoes are piled high in the market.",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your noon shadow is so short it hides under your feet.",
@@ -415,7 +427,11 @@
       },
       {
        "f": "Families drink neer mor and tender coconut water.",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vadams dry on the terrace in a few hours.",
@@ -435,7 +451,11 @@
       },
       {
        "f": "Frogs croak all night from the puddles.",
-       "b": "Rainy season"
+       "b": "Rainy season",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Winged termites fly round the street light after a big rain.",
@@ -443,7 +463,11 @@
       },
       {
        "f": "Farmers plant rice seedlings in flooded fields.",
-       "b": "Rainy season"
+       "b": "Rainy season",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hilsa fish swim up the rivers of Bengal, and the fish market is full of them.",
@@ -463,7 +487,11 @@
       },
       {
        "f": "Mushrooms pop up in the park.",
-       "b": "Rainy season"
+       "b": "Rainy season",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pintail ducks swim on the lake, far from Central Asia.",
@@ -471,7 +499,11 @@
       },
       {
        "f": "Sevanthi garlands are cheap in the flower market.",
-       "b": "Winter"
+       "b": "Winter",
+       "img": {
+        "src": "media/cards/seasons-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fog hides the tops of buildings in Delhi in the morning.",
@@ -939,7 +971,8 @@
      "art": "Two dry paper strips side by side: one with a green band and a thin yellow band above it, the other with a strong yellow band and only a little green.",
      "caption": "3. Compare the colours from each leaf."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hidden Colours: is there yellow inside a green leaf?\": two fresh, one yellowing leaf: a palak or coriander leaf kept in a plastic bag in the fridge, two strips of white blotting paper, nail polish remover, one-rupee or two-rupee coin, two small glass or steel tumblers, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1087,7 +1120,8 @@
      "art": "The squared paper with three pencil outlines: a small circle, a bigger oval and a long oval, with the number of squares written in each.",
      "caption": "3. Count the squares in each outline."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straight or Slanting: how far does the same torchlight spread?\": small torch with a narrow beam. A phone torch works too, page of squared paper from a maths notebook, 30 cm ruler, pile of books, room you can make dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1153,7 +1187,8 @@
      "art": "A kitchen counter with seasonal fruit in a basket, a fan above and a wall calendar.",
      "caption": "2. Find more clues inside the home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Season Detectives: what season is it today?\": window or balcony, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1233,7 +1268,8 @@
      "art": "Two bowls side by side: one with white solid oil, one with clear liquid oil, and a child's hands cupping the white one.",
      "caption": "2. Compare them, then warm the cold one in your hands."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coconut Oil Season Test\": liquid coconut oil, two small steel bowls, fridge, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1324,7 +1360,8 @@
      "art": "The same floor with five dated tape marks in a row, getting further from the window.",
      "caption": "2. Mark it again each week at the same time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun Patch on the Floor (if sunlight comes in through a window)\": window that gets sunlight at some time of day, strip of cello tape or masking tape, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1395,7 +1432,8 @@
      "art": "The finished wheel coloured orange, blue and green, with small drawings of a mango, an umbrella, a frog, a kolam and a sugarcane stick.",
      "caption": "2. Colour the seasons and draw what happens in each month."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Season Wheel: India's year in one circle\": paper plate or a circle of card, crayons or sketch pens, pencil and a ruler, calendar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1457,7 +1495,8 @@
      "art": "A notebook page with questions, short answers and a drawing of children playing in the rain long ago.",
      "caption": "2. Write and draw the answers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask an Elder: one season, then and now\": older relative or neighbour, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1516,7 +1555,8 @@
      "art": "A night sky with seven bright stars in a dipper shape and a line from its end stars to a bright star in the north.",
      "caption": "2. Find the Pole Star in the north."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Equal Day and Night: a sky watch\": phone, notebook and pencil, clear evening sky and a rooftop. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1579,7 +1619,8 @@
      "art": "Children at a wall with a finished chart, one pointing at a circled change.",
      "caption": "2. After three weeks, look for patterns."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Wall Chart: spotting patterns\": big sheet of paper or the back of an old calendar, pens and sticky notes, two or three friends. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1682,7 +1723,8 @@
      "art": "Four notebook pages side by side, showing the same tree with fewer leaves, then bare, then with new leaves and flowers.",
      "caption": "2. Do it once a week for four weeks, then compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Season Diary: one tree, four weeks\": tree you can see from a window or balcony, notebook, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1757,7 +1799,8 @@
      "art": "A shallow clay saucer of water with two stones in it, in the shade of a balcony, with a sparrow drinking.",
      "caption": "2. Build it, put it in the shade, and watch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water for the Birds in May\": shallow clay saucer from under a flower pot, few small stones or a brick, cloth, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1832,7 +1875,8 @@
      "art": "The two plates after 30 minutes: a small puddle and a small ice cube from the unshaded box, and a bigger ice cube from the shaded box.",
      "caption": "2. Compare the ice cubes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Shade for Summer: keep the ice in a box (on a sunny balcony)\": two shoeboxes of the same size, two ice cubes of the same size from the freezer, card, cello tape, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

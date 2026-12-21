@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The poles are fixed by the Earth's spin, which can be measured, so there is one view of where they are.",
    "art": "An orange with a knitting needle through it, a curved arrow showing the spin, and the two points where the needle passes through marked North Pole and South Pole.",
-   "context": "This card shows why the poles are the natural starting points for finding places on a round Earth."
+   "context": "This card shows why the poles are the natural starting points for finding places on a round Earth.",
+   "tier": "req"
   },
   {
    "concept": "The equator is the circle halfway between the poles, and it divides the Earth into a Northern and a Southern half",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The equator's place follows from the poles, so there is one view of where it lies.",
    "art": "A globe with the two poles marked and a bold circle round the middle, the top half shaded one colour and labelled Northern Hemisphere, the bottom half another colour and labelled Southern Hemisphere.",
-   "context": "This card places the equator and the two hemispheres, which latitude is measured from."
+   "context": "This card places the equator and the two hemispheres, which latitude is measured from.",
+   "tier": "req"
   },
   {
    "concept": "Latitude tells how far north or south a place is, and its lines run east to west",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Latitude is an angle measured from the equator, which is fixed by the Earth's spin, so there is one view of it.",
    "art": "A cut-away globe showing the angle from the centre of the Earth between the equator and Chennai, and circles of latitude drawn round the globe getting smaller towards the pole.",
-   "context": "This card explains what latitude measures and which way its lines run."
+   "context": "This card explains what latitude measures and which way its lines run.",
+   "tier": "req"
   },
   {
    "concept": "Four special lines of latitude are set by the Sun: the two Tropics and the two polar circles",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "A map of India with the Tropic of Cancer drawn across it, the eight states it crosses lightly shaded, and a small pole with no shadow drawn at Chennai.",
-   "context": "This card names the special lines of latitude and shows where the Tropic of Cancer crosses India."
+   "context": "This card names the special lines of latitude and shows where the Tropic of Cancer crosses India.",
+   "tier": "opt"
   },
   {
    "concept": "You can read your latitude from the sky: the height of the Pole Star",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "Three small scenes side by side: the Pole Star overhead at the North Pole, about a third of the way up at Srinagar, and just above the horizon at Kanyakumari.",
-   "context": "This card shows how latitude can be measured from the night sky without any map."
+   "context": "This card shows how latitude can be measured from the night sky without any map.",
+   "tier": "opt"
   },
   {
    "concept": "Longitude tells how far east or west a place is, and its lines run from pole to pole",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "Once a starting line is fixed, longitude is a measured angle, so there is one view of it. The choice of starting line has more than one view, and the next cards give them.",
    "art": "A globe seen from above the North Pole with lines of longitude spreading out like the segments of an orange, and a side view showing them meeting again at the South Pole.",
-   "context": "This card explains what longitude measures and why its lines meet at the poles."
+   "context": "This card explains what longitude measures and why its lines meet at the poles.",
+   "tier": "req"
   },
   {
    "concept": "The Prime Meridian at 0 degrees passes through Greenwich and divides the Earth into Eastern and Western halves",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "That the world's maps now count from Greenwich is a fact of agreement. Whether it had to be Greenwich is a different question, and the next card takes it up.",
    "art": "A globe with a bold line from pole to pole through England and West Africa labelled 0 degrees, the half to its right labelled Eastern Hemisphere with India in it, and the half to its left labelled Western Hemisphere.",
-   "context": "This card places the 0 degree line and the Eastern and Western Hemispheres."
+   "context": "This card places the 0 degree line and the Eastern and Western Hemispheres.",
+   "tier": "req"
   },
   {
    "concept": "The starting line for longitude is a human choice, and Ujjain, Paris and other places have been used",
@@ -168,7 +175,8 @@
     }
    ],
    "art": "A globe with three different lines from pole to pole drawn in three colours through Ujjain, Paris and Greenwich, each labelled 0 with a question mark.",
-   "context": "This card shows that the place where longitude starts was decided by people, and tells how."
+   "context": "This card shows that the place where longitude starts was decided by people, and tells how.",
+   "tier": "rec"
   },
   {
    "concept": "Latitude and longitude together give every place an address of two numbers",
@@ -191,7 +199,11 @@
     }
    ],
    "art": "A map of South India with a grid of latitude and longitude lines, and a finger tracing along 80 degrees East and up to 13 degrees North to land on Chennai.",
-   "context": "This card puts the two numbers together into an address for any place on Earth."
+   "context": "This card puts the two numbers together into an address for any place on Earth.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "The Earth turns 360 degrees in 24 hours, so the Sun's noon moves west by one degree every 4 minutes",
@@ -206,7 +218,8 @@
    "perspectives": [],
    "one_view": "The 4 minutes come from sharing the 1,440 minutes of a day among the 360 degrees of one turn. So the number is exact, and there is one view.",
    "art": "The Earth seen from above the North Pole with the Sun to one side, lines of longitude marked every 15 degrees, and a small clock on each showing one hour apart.",
-   "context": "This card works out the link between degrees of longitude and minutes of time."
+   "context": "This card works out the link between degrees of longitude and minutes of time.",
+   "tier": "req"
   },
   {
    "concept": "So longitude can be found by comparing two clocks",
@@ -221,7 +234,8 @@
    "perspectives": [],
    "one_view": "That a time difference gives a longitude difference follows directly from the Earth's steady turning, so there is one view.",
    "art": "A traveller on a ship looking at the Sun at its highest while holding a watch that shows 1 o'clock, with an arc on a small globe marking 15 degrees between ship and home.",
-   "context": "This card shows why finding longitude is the same problem as knowing the time somewhere else."
+   "context": "This card shows why finding longitude is the same problem as knowing the time somewhere else.",
+   "tier": "rec"
   },
   {
    "concept": "Every town once kept its own time, until railways and the telegraph made that impossible",
@@ -244,7 +258,8 @@
     }
    ],
    "art": "A railway platform of the 1800s with two station clocks showing different times, one labelled 'local time' and one labelled 'railway time', and a puzzled traveller between them.",
-   "context": "This card explains why people gave up each town's own Sun time for a shared clock."
+   "context": "This card explains why people gave up each town's own Sun time for a shared clock.",
+   "tier": "rec"
   },
   {
    "concept": "Time zones divide the world into bands, and the world's time is counted from Greenwich",
@@ -259,7 +274,8 @@
    "perspectives": [],
    "one_view": "The plan of 24 zones counted from Greenwich is an agreement that nearly every country follows. Each country's own choice within it is a matter of debate, and later cards give the views.",
    "art": "A flat world map cut into 24 coloured vertical bands with a clock above each band, and the band borders bending round country edges.",
-   "context": "This card explains the worldwide plan of time zones and where the counting starts."
+   "context": "This card explains the worldwide plan of time zones and where the counting starts.",
+   "tier": "req"
   },
   {
    "concept": "India keeps one time, set by the line of 82 and a half degrees East close to Mirzapur",
@@ -282,7 +298,8 @@
     }
    ],
    "art": "A map of India with a bold line from north to south through Uttar Pradesh labelled 82 and a half degrees East, a dot for Mirzapur, and the sum 82.5 x 4 = 330 minutes written beside it.",
-   "context": "This card explains where India's one time comes from and works out why it is five and a half hours ahead."
+   "context": "This card explains where India's one time comes from and works out why it is five and a half hours ahead.",
+   "tier": "req"
   },
   {
    "concept": "One time for a wide country has a cost, and scientists debate whether India should have two time zones",
@@ -309,7 +326,8 @@
     }
    ],
    "art": "A map of India with a sunrise drawn at the far eastern edge and a still-dark sky at the far western edge, the same clock time written at both, and a dotted line showing where a second zone might begin.",
-   "context": "This card sets out the costs of India's one time and the debate about changing it."
+   "context": "This card sets out the costs of India's one time and the debate about changing it.",
+   "tier": "rec"
   },
   {
    "concept": "A time zone is a decision, and countries have decided very differently",
@@ -332,7 +350,8 @@
     }
    ],
    "art": "Three wide countries drawn side by side, each with the Sun's five or more natural hour bands shown faintly, and over them China coloured as one zone, Russia as eleven and India as one.",
-   "context": "This card compares how different countries have chosen their time zones."
+   "context": "This card compares how different countries have chosen their time zones.",
+   "tier": "opt"
   },
   {
    "concept": "The International Date Line, near 180 degrees, is where each new date begins",
@@ -347,7 +366,8 @@
    "perspectives": [],
    "one_view": "That a date line must exist follows from the Earth being round and clocks changing with longitude. Where to draw it was a choice, and countries have moved it.",
    "art": "A map of the Pacific Ocean with a zigzag line near 180 degrees, 'Monday' written on one side and 'Sunday' on the other, and a bulge in the line round Kiribati.",
-   "context": "This card explains why the date must change somewhere, and where that place is."
+   "context": "This card explains why the date must change somewhere, and where that place is.",
+   "tier": "opt"
   },
   {
    "concept": "Today, satellites and very exact clocks find latitude and longitude, and time is still the key",
@@ -370,7 +390,8 @@
     }
    ],
    "art": "A phone on the ground with four dotted lines of different lengths reaching up to four satellites, each satellite showing a tiny clock.",
-   "context": "This card shows how positions are found today, and that the method still rests on time."
+   "context": "This card shows how positions are found today, and that the method still rests on time.",
+   "tier": "opt"
   },
   {
    "concept": "The grid is not perfectly fixed: the Earth is slightly flattened, and the ground itself drifts",
@@ -393,7 +414,8 @@
     }
    ],
    "art": "The Earth drawn with its bulge at the equator made larger so that it can be seen, beside a small map of India with an arrow pointing northeast labelled about 5 centimetres a year.",
-   "context": "This card shows that the Earth's shape and the moving ground make the grid slightly less fixed than it looks."
+   "context": "This card shows that the Earth's shape and the moving ground make the grid slightly less fixed than it looks.",
+   "tier": "opt"
   },
   {
    "concept": "The world's clock now runs on atoms, because the Earth's spin is not perfectly steady",
@@ -416,7 +438,8 @@
     }
    ],
    "art": "On one side the turning Earth with a slightly wobbly clock hand, on the other a box labelled atomic clock with a perfectly even ticking line, and a small '+1 second' marked between them.",
-   "context": "This card explains what sets the world's time today and why the Earth's own spin is no longer the standard."
+   "context": "This card explains what sets the world's time today and why the Earth's own spin is no longer the standard.",
+   "tier": "opt"
   },
   {
    "concept": "Other beings find their place on the Earth without numbers, and how they do it is partly unknown",
@@ -439,7 +462,8 @@
     }
    ],
    "art": "A sea turtle swimming across an ocean drawn with faint curved lines of the magnetic field, towards a beach in Odisha where other turtles are coming ashore at night.",
-   "context": "This card shows that other animals solve the problem of place in their own ways, which we only partly understand."
+   "context": "This card shows that other animals solve the problem of place in their own ways, which we only partly understand.",
+   "tier": "opt"
   },
   {
    "concept": "Sun time, clock time and body time are three different things, and science has no final definition of time",
@@ -470,7 +494,8 @@
     }
    ],
    "art": "Three clocks side by side: a sundial with a shadow, a wall clock labelled IST and a sleeping child with a small clock drawn over her heart, with a large question mark above all three.",
-   "context": "This card separates three meanings of time used in the lesson and says plainly that science has not defined time itself."
+   "context": "This card separates three meanings of time used in the lesson and says plainly that science has not defined time itself.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -610,7 +635,7 @@
   ],
   "art": [
    "A grey early morning at a tea garden house, a boy looking from a phone showing 5.20 to a wall clock showing 6.20, and a girl in the doorway pointing at the wall.",
-   "Two gibbons in tall forest trees behind rows of tea bushes, calling with their heads back as the first sunlight touches the treetops.",
+   "Two gibbons in tall forest trees behind rows of tea bushes, calling with their heads back as the first sunlight touches the treetops. Label: dawn.",
    "A map of India with a small sunlit picture at Dibrugarh and a small dark picture at Madurai, and the same clock face showing 6.00 beside both."
   ]
  },
@@ -867,7 +892,7 @@
    "term": "Kamal",
    "meaning": "A small wooden card on a knotted string, used by sailors to measure the height of the Pole Star.",
    "example": "A sailor held the kamal at arm's length and counted the knot that matched the star.",
-   "art": "A sailor with a wooden card and a string held in his teeth, looking at a star."
+   "art": "A kamal: a small rectangular wooden card with a knotted string through its centre, the knots numbered, drawn large on plain paper. Beside it a small night sky with the Pole Star above a horizon. Label: kamal."
   },
   {
    "term": "Horizon",
@@ -1211,7 +1236,8 @@
       "why": "11 degrees times 4 minutes is 44 minutes, and a place to the west has its noon later. Your own numbers will be close to the rule and not exact, because the longitudes are rounded and sunrise times are rounded to the minute. If you chose 11 minutes, remember that each degree is 4 minutes."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Midday Hunt: when is the middle of the day in five cities?\": phone, paper and a pencil, calculator, clock or the phone's clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1364,7 +1390,8 @@
       "why": "A ball turns at a steady rate, so equal gaps round the ball mean equal gaps in time. If you chose longer or random, remember that each sixth of a turn takes the same time."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lamp and Ball: how the Earth's spin makes noon travel\": plain ball or a rubber ball, torch that runs on batteries, marker pen, 6 small paper dots or round stickers, strip of paper about 2 centimetres wide and long enough, scissors, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1466,7 +1493,8 @@
      ],
      "think": "If everyone agreed to start from a different line, what would change on your orange? What would stay the same?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A globe on an orange: poles, equator, Tropic and meridians\": large orange, marker pen, piece of string about 60 centimetres long, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1561,7 +1589,8 @@
      "parent": "Kolkata and Dwarka are close to the line, and with rounded numbers it is a good question. Both lie just south of it, at about 22.6 and 22.2 degrees North. The Tropic crosses the middle of India.",
      "think": "Dwarka and Kolkata are both near the line. Which side of it does each fall on?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where in India? Plot eight cities from two numbers\": sheet of paper, ruler and a pencil, coloured pencils, atlas or a phone map. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1653,7 +1682,8 @@
      ],
      "think": "Why would a family far away be glad to know the time difference before they make a call?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The time-zone ruler: what time is it there?\": long strip of paper, ruler and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1740,7 +1770,8 @@
      ],
      "think": "Is a line that people chose less real than the equator? What does 'real' mean?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Choose the zero line: a vote on where longitude starts\": globe, paper slips, pencil, two or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1901,7 +1932,8 @@
      "parent": "What this cannot tell us: how the Sun's time changes over a whole year, which needs more than a week. A project can take more than seven days. If a day is missed, just look up the missing date later.",
      "think": "If you moved 4 degrees east, how would the middle of your day change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of Sun time: the sunrise and sunset diary\": notebook, pencil, phone or a daily newspaper with sunrise and sunset times, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2009,7 +2041,8 @@
     "Use one clock for trains and flights, and let each state choose its own working hours.",
     "Move the clock by an hour for a few months each year in the east, as some other countries do."
    ],
-   "your_turn": "Make your own plan for a wide country. What would you change first? Who would you ask before you decided?"
+   "your_turn": "Make your own plan for a wide country. What would you change first? Who would you ask before you decided?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a clock for a wide country: one zone, two, or something else?\": paper and a pencil, calculator or paper, map of India. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2113,7 +2146,8 @@
     "A wheel with the faces of six real people who live in the six places and an hour of the day they usually wake up.",
     "A wheel for an imagined planet that turns at a different speed, with the zones rescaled."
    ],
-   "your_turn": "Build your own time-zone wheel. What did you change to make it easier to read? Which of your places surprised you?"
+   "your_turn": "Build your own time-zone wheel. What did you change to make it easier to read? Which of your places surprised you?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a time-zone wheel from two paper plates\": two paper plates, brass paper fastener, pencil and a ruler, coloured pencils, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2417,7 +2451,8 @@
    ],
    "a": 2,
    "why": "Latitude and longitude together fit one point on the Earth. One number alone only gives a line of places.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

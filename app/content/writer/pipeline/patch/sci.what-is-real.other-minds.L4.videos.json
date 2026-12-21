@@ -1,0 +1,38 @@
+{
+ "unit": "sci.what-is-real.other-minds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Is It Like To Be a Bat? Thomas Nagel explained!",
+    "channel": "Quixotic Questions",
+    "mins": 8,
+    "youtube": "ATLQu_040Wg",
+    "why": "To hear Thomas Nagel's question about inner experience, with the bat as the example."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Genius Octopus Can Open Jars | Octopus In My House",
+    "channel": "BBC Earth",
+    "mins": 5,
+    "youtube": "-KS-yI8VTf0",
+    "why": "To see an octopus open a jar for food, and to ask what that behaviour shows and what it does not."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why do the leaves of touch me not plant close as soon as we touch it?",
+    "channel": "Red Dot",
+    "mins": 6,
+    "youtube": "qrigOg5dwEc",
+    "why": "To see the leaves of a touch-me-not plant fold shut within seconds of a touch."
+   }
+  }
+ ]
+}

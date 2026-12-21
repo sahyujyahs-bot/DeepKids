@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That living beings come from parents is seen every day and is agreed. How the very first living beings arose is a separate question, and it is open.",
    "art": "A crow at the bottom of a page with a chain of smaller and fainter crows going up behind her, each joined by a line.",
-   "context": "This card starts with the plain fact the whole tree rests on: every living being has ancestors."
+   "context": "This card starts with the plain fact the whole tree rests on: every living being has ancestors.",
+   "tier": "req"
   },
   {
    "concept": "Two beings are cousins when they share an ancestor",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "This is how the words cousin and ancestor are defined, so there is one view. Families in India name these relatives in many ways, but the idea of a shared ancestor is the same.",
    "art": "Two children at the bottom with lines rising to meet at one grandmother, and the meeting point circled.",
-   "context": "This card explains the one idea you need to read any family tree: the common ancestor."
+   "context": "This card explains the one idea you need to read any family tree: the common ancestor.",
+   "tier": "req"
   },
   {
    "concept": "Go back far enough, and the family lines of different kinds of living beings join",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "A small cat and a tiger at two branch tips, with their branches running down to one fork labelled 'a cat-like ancestor, about one crore years ago'.",
-   "context": "This card takes the cousin idea from one family to whole species: different kinds of animals can share an ancestor."
+   "context": "This card takes the cousin idea from one family to whole species: different kinds of animals can share an ancestor.",
+   "tier": "req"
   },
   {
    "concept": "All living beings on Earth belong to one family, and three kinds of evidence point to it",
@@ -104,7 +107,8 @@
     }
    ],
    "art": "A banyan, a crow, a mushroom, a bacterium and a child, each with a small window showing the same twisted ladder inside.",
-   "context": "This card gives the evidence that all life is related: cells, DNA and one shared code."
+   "context": "This card gives the evidence that all life is related: cells, DNA and one shared code.",
+   "tier": "req"
   },
   {
    "concept": "A family tree of life is a drawing with tips, branches and forks",
@@ -119,7 +123,8 @@
    "perspectives": [],
    "one_view": "This card only explains how the drawing is read. The disagreements about what should be drawn come in later cards.",
    "art": "A sideways tree with three tips labelled lion, tiger and pet cat, two forks marked with dots, and two fingers sliding down to the fork where they meet.",
-   "context": "This card teaches how to read a tree drawing before you make your own."
+   "context": "This card teaches how to read a tree drawing before you make your own.",
+   "tier": "req"
   },
   {
    "concept": "Closeness is read from the forks, and a branch can swing round its fork without changing anything",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "This is a rule for reading the drawing, and tree-makers agree on it. Many readers, including students of biology, get it wrong at first.",
    "art": "The same four-tip tree drawn twice, with one fork swung round in the second drawing and a tick showing that the forks are unchanged.",
-   "context": "This card clears up the most common mistake in reading a tree: judging by which tips sit side by side."
+   "context": "This card clears up the most common mistake in reading a tree: judging by which tips sit side by side.",
+   "tier": "req"
   },
   {
    "concept": "Shared features are clues, and they sort living beings into groups inside groups",
@@ -150,7 +156,8 @@
    "perspectives": [],
    "one_view": "That shared features fall into groups inside groups is a pattern anyone can check, and it is agreed. Which features to trust is debated, and the next cards take that up.",
    "art": "Seven animals inside four nested rings labelled backbone, four limbs, water-bag egg, and hair and milk.",
-   "context": "This card shows how a list of shared features turns into the forks of a tree."
+   "context": "This card shows how a list of shared features turns into the forks of a tree.",
+   "tier": "req"
   },
   {
    "concept": "The same bones lie inside an arm, a wing and a flipper",
@@ -173,7 +180,8 @@
     }
    ],
    "art": "A child's arm, a cat's leg, a bat's wing and a whale's flipper in a row, each bone coloured the same in all four.",
-   "context": "This card shows a strong clue to relatedness: different limbs made from the same bones."
+   "context": "This card shows a strong clue to relatedness: different limbs made from the same bones.",
+   "tier": "opt"
   },
   {
    "concept": "Look-alikes can fool us: some features arise more than once",
@@ -189,7 +197,8 @@
    "perspectives": [],
    "one_view": "Convergence is agreed. What scientists argue about is how often it happens. Some, such as Simon Conway Morris, think that life finds the same answers again and again.",
    "art": "A bat wing and a crow wing side by side with the bones showing, one a spread hand and one a feathered arm.",
-   "context": "This card warns that a shared look is not always a shared ancestor, using the bat puzzle."
+   "context": "This card warns that a shared look is not always a shared ancestor, using the bat puzzle.",
+   "tier": "rec"
   },
   {
    "concept": "DNA has revealed cousins nobody guessed",
@@ -204,7 +213,8 @@
    "perspectives": [],
    "one_view": "These branches are supported by both DNA and fossils, and most scientists accept them. How scientists compare DNA and date the forks is taught in the Class 5 lesson on this subject.",
    "art": "A whale and a hippopotamus joined at a fork, with a small deer-like Indohyus drawn on a short side branch below.",
-   "context": "This card shows that the tree is tested with new kinds of evidence, and gives three surprising pairs of cousins."
+   "context": "This card shows that the tree is tested with new kinds of evidence, and gives three surprising pairs of cousins.",
+   "tier": "opt"
   },
   {
    "concept": "Mushrooms are nearer cousins of animals than of plants",
@@ -219,7 +229,8 @@
    "perspectives": [],
    "one_view": "The closeness of fungi and animals is supported by many genes and is agreed. The shape of the deepest branches is still argued, and a later card says how.",
    "art": "A large tree with three big limbs, one holding a mushroom and a child side by side, another holding a jasmine plant, and the lower part thick with tiny microbes.",
-   "context": "This card steps back to the biggest branches and corrects an old grouping of fungi with plants."
+   "context": "This card steps back to the biggest branches and corrects an old grouping of fungi with plants.",
+   "tier": "opt"
   },
   {
    "concept": "The tree has no top: every living species has been changing for the same length of time",
@@ -250,7 +261,8 @@
     }
    ],
    "art": "On the left a ladder with a bacterium at the bottom and a man at the top, crossed out lightly, and on the right a round bush with every tip touching the same outer circle.",
-   "context": "This card replaces the picture of a ladder of progress with the picture of a tree whose tips are all the same age."
+   "context": "This card replaces the picture of a ladder of progress with the picture of a tree whose tips are all the same age.",
+   "tier": "rec"
   },
   {
    "concept": "People did not come from chimpanzees: living species are cousins, never each other's ancestors",
@@ -265,7 +277,8 @@
    "perspectives": [],
    "one_view": "That living species are cousins follows from what a fork in the tree means. The dates of the forks are estimates, and scientists adjust them as new fossils and DNA arrive.",
    "art": "A fork with an ape-like ancestor at the meeting point, and two branches rising to a chimpanzee and a child, both at the same height.",
-   "context": "This card answers the question about monkeys, using the difference between a cousin and an ancestor."
+   "context": "This card answers the question about monkeys, using the difference between a cousin and an ancestor.",
+   "tier": "rec"
   },
   {
    "concept": "People in many lands have sorted living beings, each by a different feature",
@@ -296,7 +309,8 @@
     }
    ],
    "art": "A set of boxes one inside another, from 'animals' on the outside to 'Panthera tigris' in the centre, with a tiger drawn in the smallest box.",
-   "context": "This card tells how living beings were sorted and named before the tree, in Europe and in India."
+   "context": "This card tells how living beings were sorted and named before the tree, in Europe and in India.",
+   "tier": "opt"
   },
   {
    "concept": "Boxes or branches? Scientists disagree about whether 'fish' and 'reptile' are real groups",
@@ -323,7 +337,8 @@
     }
    ],
    "art": "A branch holding a rohu, a lungfish, a frog and a child, with one dotted loop drawn round only the rohu and lungfish and labelled 'fish?', and a solid loop round all four.",
-   "context": "This card presents a live disagreement about naming: groups by look and habit, or groups by branch only."
+   "context": "This card presents a live disagreement about naming: groups by look and habit, or groups by branch only.",
+   "tier": "rec"
   },
   {
    "concept": "A tree or a web? Genes sometimes pass sideways between branches",
@@ -350,7 +365,8 @@
     }
    ],
    "art": "A tree whose lower branches are joined by many thin sideways threads, and two branches that curve together and fuse into one.",
-   "context": "This card gives the strongest challenge to the tree picture: genes and whole cells have crossed between branches."
+   "context": "This card gives the strongest challenge to the tree picture: genes and whole cells have crossed between branches.",
+   "tier": "rec"
   },
   {
    "concept": "Where is the root, and do viruses belong on the tree? Nobody is sure",
@@ -373,7 +389,8 @@
     }
    ],
    "art": "The bottom of a tree fading into fog, with a question mark at the root and a small virus drawn beside the tree with a dotted line that does not quite touch.",
-   "context": "This card says honestly where the drawing runs out: the root, the deepest branches and the viruses."
+   "context": "This card says honestly where the drawing runs out: the root, the deepest branches and the viruses.",
+   "tier": "opt"
   },
   {
    "concept": "The tips are fuzzy, because science has no single definition of a species",
@@ -400,7 +417,8 @@
     }
    ],
    "art": "The tip of a branch seen close up, fraying into many fine threads, with a hand holding a pencil unsure where to draw the line between two tips.",
-   "context": "This card tells the child that 'species' is a working word, and that the tips of the tree are less sharp than they look."
+   "context": "This card tells the child that 'species' is a working word, and that the tips of the tree are less sharp than they look.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the tree is still unknown, and new twigs are found in India every year",
@@ -415,7 +433,8 @@
    "perspectives": [],
    "one_view": "That most species are unnamed is agreed. The size of the gap is a rough estimate, and published estimates differ very widely.",
    "art": "A plump purple frog with a small pointed snout at the mouth of a burrow in wet soil, with a dotted line across the sea to a tiny island frog.",
-   "context": "This card shows that the tree is still being drawn, with a frog from Kerala as the example."
+   "context": "This card shows that the tree is still being drawn, with a frog from Kerala as the example.",
+   "tier": "opt"
   },
   {
    "concept": "People use family trees of life to track diseases, find medicines and choose what to protect",
@@ -430,7 +449,8 @@
    "perspectives": [],
    "one_view": "These uses are in daily practice. What people still argue about is the last one. Should a species on a lonely branch get more care than a species with many close cousins?",
    "art": "A small branching tree of virus samples on a computer screen, with one new branch coloured red and a scientist pointing to it.",
-   "context": "This card shows what the tree is used for outside the classroom."
+   "context": "This card shows what the tree is used for outside the classroom.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -565,7 +585,7 @@
   "art": [
    "A girl at a low table with a long sheet of paper, drawing rows of boxes that double as they go up.",
    "A crow on a compound wall beside a small heap of rice, with a jasmine creeper behind.",
-   "The sheet of boxes seen from above, with many lines from different boxes bending in to the same few names near the top."
+   "A big sheet of paper seen from above, covered in boxes with names, and many lines from different boxes bending in to the same few names near the top of the sheet. Pencil beside it."
   ]
  },
  "how_we_found_out": {
@@ -1007,11 +1027,19 @@
      "items": [
       {
        "f": "Honeybee. Clue: six legs and no backbone.",
-       "b": "No backbone. A bee is an insect, and an insect's skeleton is a hard shell on the outside."
+       "b": "No backbone. A bee is an insect, and an insect's skeleton is a hard shell on the outside.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L4-g1-1-00.jpg",
+        "credit": "Suhel Quader, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Earthworm. Clue: a soft body made of rings.",
-       "b": "No backbone. She has a soft body of rings and no bones at all."
+       "b": "No backbone. She has a soft body of rings and no bones at all.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L4-g1-1-01.jpg",
+        "credit": "José Garrido, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Garden snail. Clue: a soft body with a shell.",
@@ -1083,7 +1111,11 @@
       },
       {
        "f": "Bat. Clue: has wings and flies at night.",
-       "b": "Hair and milk. A bat has wings, but she also has hair and feeds her baby milk. Her wing is a hand with skin stretched between long fingers."
+       "b": "Hair and milk. A bat has wings, but she also has hair and feeds her baby milk. Her wing is a hand with skin stretched between long fingers.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L4-g1-1-19.jpg",
+        "credit": "sam-rajnikant, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Dolphin. Clue: swims with flippers and a fin on her back.",
@@ -1355,7 +1387,8 @@
      "adult": false,
      "parent": "With wings added, the bat shares 4 with the cat and 4 with the crow. The count ties. Counting features is not enough, because some features, such as wings, arose more than once. The inside of the wing differs: a hand with skin for the bat, a feathered arm for the crow. This test cannot tell us which features arose once and which arose twice. Scientists use DNA, fossils and the inside bones to decide. Ask: what else would you look at?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cousin Tree Test: whose cousin is the bat?\": 2 sheets of plain paper, pencil and an eraser, coloured pencils, ruler, animal picture book or photos on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1440,7 +1473,8 @@
      "parent": "Richard Owen explained the same bones as one ideal pattern. Darwin explained them by descent from one ancestor. Both used the same bones as evidence.",
      "think": "If you had to explain this to a friend, what would you say about the animals who share the plan?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same bones, different jobs: your hand as a wing and a flipper\": 2 sheets of plain paper, pencil, little glue or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1530,7 +1564,8 @@
      ],
      "think": "Why do people draw the same tree in so many different ways?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A tree you can spin: see that swinging a fork changes nothing\": thick card or an old cereal box, 3 paper fasteners, pencil, scissors, 4 small cards or sticky notes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1610,7 +1645,8 @@
      "adult": false,
      "think": "If the number of places keeps growing so fast, what must be true of the ancestors who fill them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold the doubling strip: forwards in time and backwards\": long strip of newspaper or plain paper, pencil, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1691,7 +1727,8 @@
      "adult": false,
      "think": "If you can be fooled by a likeness, how many clues do you want before you decide who is related?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look-alikes or relatives? Two clues for each pair\": 6 small pieces of paper, pencil, animal picture book or photos on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1838,7 +1875,8 @@
      "adult": false,
      "think": "Which being in your tree would you like to know more about, and what would you look up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My window tree: seven days of spotting living beings, and one family tree\": notebook or 6 sheets of paper, pencil, coloured pencils, animal and plant picture book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1942,7 +1980,8 @@
     "Seven children stand in a ring on the floor, each holding a string to the middle, where the root is.",
     "Draw the tree as the delta of a river, with all the mouths reaching the same sea."
    ],
-   "your_turn": "Invent your own way to draw a tree of life with no top. What did you change in the picture to get rid of the ladder? Do you think any drawing can be completely free of a top?"
+   "your_turn": "Invent your own way to draw a tree of life with no top. What did you change in the picture to get rid of the ladder? Do you think any drawing can be completely free of a top?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A tree with no top: draw life so that nobody can read it as a ladder\": 2 or 3 sheets of plain paper, pencil and coloured pencils, ruler, piece of string or wool. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [

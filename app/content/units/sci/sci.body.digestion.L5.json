@@ -181,7 +181,8 @@
     "Water, salt and vitamins are already small. They need no digesting."
    ],
    "perspectives": [],
-   "art": "A body outline with the food tube drawn as a line of seven labelled stations, like stops on a railway map."
+   "art": "A body outline with the food tube drawn as a line of seven labelled stations, like stops on a railway map.",
+   "tier": "req"
   },
   {
    "concept": "Teeth: four kinds, two sets and three layers",
@@ -195,7 +196,8 @@
     "Sticky sweets that stay on the teeth are worse than a sweet that is gone quickly. Rinsing with water after a sweet helps to wash the sugar away."
    ],
    "perspectives": [],
-   "art": "A top view of a lower jaw with the teeth coloured by kind, beside a tooth cut in half to show enamel, dentine, pulp and root."
+   "art": "A top view of a lower jaw with the teeth coloured by kind, beside a tooth cut in half to show enamel, dentine, pulp and root.",
+   "tier": "req"
   },
   {
    "concept": "Saliva: much more than water",
@@ -208,7 +210,8 @@
     "A dry mouth makes dry food very hard to swallow."
    ],
    "perspectives": [],
-   "art": "A side view of a head with the three pairs of saliva glands coloured, and small arrows showing saliva entering the mouth."
+   "art": "A side view of a head with the three pairs of saliva glands coloured, and small arrows showing saliva entering the mouth.",
+   "tier": "rec"
   },
   {
    "concept": "Enzymes: one enzyme, one job",
@@ -222,7 +225,8 @@
     "Washing powders with enzymes use the same idea to cut food stains out of clothes."
    ],
    "perspectives": [],
-   "art": "Three differently shaped clamps, each fitted to its own kind of bead chain, with one clamp that does not fit a fourth chain."
+   "art": "Three differently shaped clamps, each fitted to its own kind of bead chain, with one clamp that does not fit a fourth chain.",
+   "tier": "req"
   },
   {
    "concept": "Every station keeps the conditions its enzymes need",
@@ -236,7 +240,8 @@
     "Lemon juice has a pH of about 2, which is why it can stand in for stomach acid in the Run Test."
    ],
    "perspectives": [],
-   "art": "A food tube drawn as a strip with three coloured zones, labelled mouth pH 7, stomach pH 2 and small intestine pH 7, with a different enzyme shape in each zone."
+   "art": "A food tube drawn as a strip with three coloured zones, labelled mouth pH 7, stomach pH 2 and small intestine pH 7, with a different enzyme shape in each zone.",
+   "tier": "rec"
   },
   {
    "concept": "The stomach: acid, pepsin and a wall that protects itself",
@@ -249,7 +254,8 @@
     "A few kinds of bacteria can live in the stomach. One kind makes a base around themselves to cancel the acid."
    ],
    "perspectives": [],
-   "art": "A zoom-in on the stomach wall showing a pit, a thick layer of mucus over the cells, and drops of acid and enzyme rising into the hollow of the stomach."
+   "art": "A zoom-in on the stomach wall showing a pit, a thick layer of mucus over the cells, and drops of acid and enzyme rising into the hollow of the stomach.",
+   "tier": "req"
   },
   {
    "concept": "The small intestine: three juices finish the cutting",
@@ -263,7 +269,8 @@
     "A person whose gall bladder has been removed still makes bile. The bile drips in slowly, so very fatty meals are harder to digest."
    ],
    "perspectives": [],
-   "art": "The first part of a small intestine with two thin tubes entering it, one from the liver and gall bladder and one from the pancreas, and three kinds of chain being cut inside."
+   "art": "The first part of a small intestine with two thin tubes entering it, one from the liver and gall bladder and one from the pancreas, and three kinds of chain being cut inside.",
+   "tier": "req"
   },
   {
    "concept": "Absorption: from the tube to every cell",
@@ -276,7 +283,8 @@
     "Of 9 litres of water that enter the tube, the body takes back about 8.9 litres."
    ],
    "perspectives": [],
-   "art": "One villus drawn large, with dots passing into its blood vessel, and a long arrow leading to a liver, a heart and a leg muscle."
+   "art": "One villus drawn large, with dots passing into its blood vessel, and a long arrow leading to a liver, a heart and a leg muscle.",
+   "tier": "req"
   },
   {
    "concept": "Milk sugar: why many grown-ups cannot digest milk",
@@ -289,7 +297,8 @@
     "Lactose-free milk has had lactase added at the dairy, so the cutting is already done."
    ],
    "perspectives": [],
-   "art": "A grandmother holding a small steel tumbler of milk in one hand and a bowl of curd rice in the other, with a small drawing of joined and cut sugar pairs above each."
+   "art": "A grandmother holding a small steel tumbler of milk in one hand and a bowl of curd rice in the other, with a small drawing of joined and cut sugar pairs above each.",
+   "tier": "rec"
   },
   {
    "concept": "Fibre and gut microbes: the digesting you cannot do yourself",
@@ -303,7 +312,8 @@
     "A course of antibiotics kills many gut bacteria as well as harmful ones. The numbers usually recover over some weeks."
    ],
    "perspectives": [],
-   "art": "A large intestine with a zoom-in circle showing many kinds of bacteria around a strand of plant fibre, and small dots passing from them into the wall."
+   "art": "A large intestine with a zoom-in circle showing many kinds of bacteria around a strand of plant fibre, and small dots passing from them into the wall.",
+   "tier": "rec"
   },
   {
    "concept": "When digestion goes wrong: indigestion",
@@ -317,7 +327,8 @@
    ],
    "perspectives": [],
    "art": "A kitchen with a covered pot of fresh dal on the stove and a steel glass of chaas, beside a child holding a sore belly and a grown-up with a packet of ORS.",
-   "context": "After the food tube and its microbes, this card shows what happens when digestion is upset. It tells what usually causes it, what helps at home and when a doctor is needed."
+   "context": "After the food tube and its microbes, this card shows what happens when digestion is upset. It tells what usually causes it, what helps at home and when a doctor is needed.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals: the same tube, with different lengths and chambers",
@@ -331,7 +342,8 @@
     "Cow, a plant-eater: about 51 metres of intestine, about 10 metres of it large intestine, with a four-chambered stomach."
    ],
    "perspectives": [],
-   "art": "Four animals in a row, a cat, a child, a rabbit and a cow, each with a coiled line beneath showing how long the intestines are, with the large intestine part drawn in a different colour."
+   "art": "Four animals in a row, a cat, a child, a rabbit and a cow, each with a coiled line beneath showing how long the intestines are, with the large intestine part drawn in a different colour.",
+   "tier": "rec"
   },
   {
    "concept": "Did cooking shrink the human gut?",
@@ -353,7 +365,8 @@
      "explanation": "There is no firm sign of fire as old as the changes in teeth and gut. Cutting and pounding raw food, or eating more meat, could explain them."
     }
    ],
-   "art": "An early human woman pounding roots with a stone beside a small fire, with a faint outline of a short food tube inside her body."
+   "art": "An early human woman pounding roots with a stone beside a small fire, with a faint outline of a short food tube inside her body.",
+   "tier": "opt"
   },
   {
    "concept": "Is the appendix a useless leftover?",
@@ -374,7 +387,8 @@
      "explanation": "People without an appendix stay healthy. Until a clear job is shown in people, the safe store is only an idea."
     }
    ],
-   "art": "The meeting point of the small and large intestine, with a thin finger-like tube hanging below it and a question mark beside it."
+   "art": "The meeting point of the small and large intestine, with a thin finger-like tube hanging below it and a question mark beside it.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -620,7 +634,11 @@
       },
       {
        "f": "Protein in fish curry",
-       "b": "Stomach. Pepsin starts on it. The amino acids are absorbed through the villi into the blood."
+       "b": "Stomach. Pepsin starts on it. The amino acids are absorbed through the villi into the blood.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fat in ghee",
@@ -672,11 +690,19 @@
       },
       {
        "f": "Fibre in rajma skins",
-       "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment it into small acids and gas."
+       "b": "Large intestine. No human enzyme cuts it. Gut bacteria ferment it into small acids and gas.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fibre in wheat bran",
-       "b": "Large intestine. No human enzyme cuts it. Bacteria ferment part of the bran, and the rest holds water."
+       "b": "Large intestine. No human enzyme cuts it. Bacteria ferment part of the bran, and the rest holds water.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fibre in cabbage leaves",
@@ -696,11 +722,19 @@
       },
       {
        "f": "Water in rasam",
-       "b": "Nowhere. Water is already small, so it is not cut. Most of it is absorbed in the small intestine."
+       "b": "Nowhere. Water is already small, so it is not cut. Most of it is absorbed in the small intestine.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt in pickle",
-       "b": "Nowhere. Salt is already small, so it is not cut. It is absorbed in the small intestine."
+       "b": "Nowhere. Salt is already small, so it is not cut. It is absorbed in the small intestine.",
+       "img": {
+        "src": "media/cards/digestion-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1146,7 +1180,8 @@
      "think": "The lemon juice might have changed the paste by itself. What fifth cup would you add to check that?",
      "context": "This is the last step of the Run Test. You compare the four distances and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Run Test: what stops saliva from digesting starch?\": starch paste: 2 level tablespoons of cornflour stirred into 1 steel tumbler, small pan and the stove, small steel cups or katoris of the same size, 2 more small katoris, bowl of just-boiled water, half a lemon, teaspoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1303,7 +1338,8 @@
      "think": "A cow eats almost nothing but fibre. Where must her fibre be cut, and by whom?",
      "context": "This is the last step of Starch or Fibre. You compare the pairs of cups and explain what the enzyme in saliva can and cannot cut."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Starch or Fibre: can saliva thin every thick food?\": 4 tablespoons of cool starch paste, fibre gel: 2 level teaspoons of isabgol husk stirred into half a steel tumbler, small steel cups or katoris of the same size, katori, large steel plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1434,7 +1470,8 @@
      "parent": "After a meal, the stomach and small intestine mix the food steadily, so most people hear more sounds. An empty gut is not idle. About every 90 to 120 minutes, a strong wave of squeezing sweeps from the stomach along the small intestine and clears out leftovers. That wave is one cause of a growling stomach. If your two bellies gave opposite results, say so in your record. Two people are too few to settle the question.",
      "context": "This is the last step of Listen to a Gut. You compare the counts from before and after lunch, and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Listen to a Gut: is the food tube busier before lunch or after?\": family member who agrees, mat or a bed, phone timer or a clock, cardboard tube from a kitchen roll, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1536,7 +1573,8 @@
      "parent": "The glands are switched on by the brain, and the sight and smell of food are enough. This is why saliva is already there when the first bite arrives. The next two experiments show what that saliva does.",
      "context": "This is the last step of Mouth Waters. You compare the two times and say why your mouth made saliva before eating."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mouth Waters: how fast do your saliva glands wake up?\": lemon cut in half, clean tissues, clock or phone timer with seconds, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1674,7 +1712,8 @@
      "think": "A cube of 2 centimetres is cut into eight cubes of 1 centimetre. Has the amount of food changed? Has the amount of outside changed?",
      "context": "This is the last step of Whole or Crushed. You compare the three times and say why chewing helps digestion."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whole or Crushed: why does chewing help the enzymes?\": 3 lumps of kalkandu, clean cloth and a rolling pin, 3 small steel katoris or glasses of the same size, tap water at room temperature, 3 spoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1838,7 +1877,8 @@
      "parent": "The longest strip belongs to the biggest animal, because body size sets most of the length. Scientists used to teach that plant-eaters simply have longer guts. In 2021 a team that gathered measurements from 519 kinds of mammal found this rule weak. Food changes the large intestine most, and the small intestine follows body size more. The cat and the rabbit are the fair pair, because they weigh about the same. The rabbit's microbes live mostly in the caecum, a large side pouch at the start of the large intestine, and in the rest of the large intestine. The cow's microbes live mostly in her rumen, the first chamber of her stomach, which is not on these strips. Each strip stands for a few animals only: a wild cat for the cat, a domestic rabbit, people who had died, and cattle. Real animals vary a lot, so say 'about'.",
      "context": "This is the last step of The Gut Ladder. You say what the long guts have in common and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gut Ladder: string lengths for a cat, a person, a rabbit and a cow\": old newspaper or a roll of string, ruler or a metre tape, scissors, sticky tape and a marker pen, red marker pen, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1949,7 +1989,8 @@
      "think": "What would a strip need to look like for the bent tag to fit it?",
      "context": "This is the last step of Lock and Key Chains. You bend an enzyme and say why the model works and where it fails."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lock and Key Chains: a paper model of why an enzyme cuts only one food\": 3 paper strips of different colours, 3 pieces of thin card, scissors, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2073,7 +2114,8 @@
      },
      "context": "This is day 3 of the Milk Survey. You add up the tallies, draw a bar chart and say what the survey can and cannot show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Milk Survey: how many people say that milk gives them trouble?\": notebook with a page ruled in columns, 10 or more family members, coloured pencils and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2174,7 +2216,8 @@
      "think": "What would you test next, now that you know the answer?",
      "context": "This is the last step of Make It Faster. You race the test cup against the control and say what your change did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make It Faster: speed up the enzyme in saliva\": 4 tablespoons of cool starch paste, small steel cups, saliva collected by each child, teaspoons and a tablespoon, bowl of warm tap water, bowl of cool tap water with a few ice cubes, large plate leaned on books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

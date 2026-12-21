@@ -1,0 +1,42 @@
+{
+ "unit": "sci.magnets.poles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Greek and Roman writers of about 2,000 years ago, among them Plutarch, wrote that a lodestone rubbed with garlic loses its power to draw iron. The claim was copied from book to book for about 1,500 years. It was believable. Respected authors said it, and garlic was known as a powerful plant. It is said that sailors who steered by the compass were told not to eat garlic or onions. In 1269 CE a French scholar, Petrus Peregrinus, wrote the first careful study of magnets based on tests, and described the poles. In 1589 Giambattista della Porta of Naples wrote that he had tried the garlic claim himself. He breathed on a lodestone after eating garlic, and then smeared it with garlic juice. It drew iron exactly as before. In 1600 William Gilbert repeated the test and agreed. In 1785 Charles-Augustin de Coulomb measured the force between magnet poles with a twisting wire, and strength could at last be given as a number."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Greek and Roman writers of about 2,000 years ago, among them Plutarch, wrote that a lodestone rubbed with garlic loses its power to draw iron. The claim was copied from book to book for about 1,500 years. It was believable. Respected authors said it, and garlic was known as a powerful plant. It is said that sailors who steered by the compass were told not to eat garlic or onions. In 1269 CE a French soldier and engineer, Petrus Peregrinus, wrote the first careful study of magnets based on tests, and described the poles. In 1589 Giambattista della Porta of Naples wrote that he had tried the garlic claim himself. He breathed on a lodestone after eating garlic, and then smeared it with garlic juice. It drew iron exactly as before. In 1600 William Gilbert also wrote that the garlic belief was false. In 1785 Charles-Augustin de Coulomb measured the force between magnet poles with a twisting wire, and strength could at last be given as a number."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "For about 1,500 years scholars held that garlic destroys a magnet's strength. It was believed because trusted books said so, and checking a book against a test was not yet the habit. Della Porta showed it false in a few minutes with a lodestone and a clove of garlic."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The three methods with real Indian school bar magnets, ferrite rings and bendy fridge magnets: typical chain lengths, reaches and page counts, and whether rankings differ.",
+    "That a clip magnetised by a strong magnet changes later readings enough to need a fresh clip.",
+    "The kitchen scale method: that an ordinary digital scale is not upset by a magnet held 10 centimetres or more from its body, and typical drops in reading.",
+    "That staples show a visible field pattern as a backup for filings.",
+    "Vaisheshika Sutra 5.1.15 and the meaning of adrishta: needs a reader of the text. Aristotle on Thales is confirmed.",
+    "Chandogya Upanishad 3.14.1, the Huayan image of Indra's net, Faraday's 1844 paper and Prashastapada's view of contact: needs a reader of the text.",
+    "Sushruta Samhita and the magnet: reference pages repeat that the text describes drawing out an arrow with a lodestone, but without a chapter, so the unit says only 'said to mention'. Needs a reader of the Sanskrit text before a chapter number is given.",
+    "Fair Strength Test steps: stacks of 1, 2, 4, 8, 16, 32 and 64 sheets of paper, a clip hung under the stack by the magnet; typical limits for a fridge magnet (about 4 to 8 sheets) and a school bar magnet (16 or more).",
+    "Some stainless steel vessels hold a magnet and some do not.",
+    "A clip held under paper, cloth, a plastic lid and foil hangs from a magnet; a steel plate in the gap weakens or stops the hold.",
+    "Magnet Market job cards: good picks given on the back are suggestions and agree with the lesson's cards on grip and reach. That Gilbert himself tested garlic was not found in two attempts, so the text now says only that he called the belief false."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 17 confirmed, 2 corrected (Peregrinus is called a scholar, since his being a soldier rests on one manuscript note; Gilbert is no longer said to have repeated the garlic test), 0 softened, 11 left (eight home trials, two sets of text paraphrases and the Sushruta chapter). The 2007 pain review was confirmed in PubMed (doi 10.1503/cmaj.061344)."
+  }
+ ]
+}

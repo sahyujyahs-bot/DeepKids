@@ -39,7 +39,7 @@
    "term": "Deficiency disease",
    "meaning": "An illness caused by too little of one nutrient over a long time. Deficiency means not having enough.",
    "example": "Scurvy is a deficiency disease. It comes from too little vitamin C.",
-   "art": "An outline of a body with one small empty gap shaped like a jigsaw piece."
+   "art": "A plain outline of a child's body in side view, filled with soft colour except for one empty gap shaped like a jigsaw piece in the middle of the chest. Beside it the matching loose piece, labelled with a small question mark. Nothing else."
   },
   {
    "term": "Vitamin",
@@ -63,7 +63,7 @@
    "term": "Microgram",
    "meaning": "One millionth of a gram. One thousand micrograms make one milligram, and one thousand milligrams make one gram.",
    "example": "A speck of chalk dust the size of a full stop weighs very roughly 100 micrograms. Specks differ in size, so this is only a rough figure. We use a speck here only because it is small and easy to picture.",
-   "art": "One grain of salt on a fingertip, drawn very large."
+   "art": "Two views side by side: a fingertip with a speck of dust no bigger than a full stop on it, and beside it the same speck drawn hugely enlarged in a circle with a small arrow between them. Label: 'about 100 micrograms'."
   },
   {
    "term": "Hidden hunger",
@@ -105,7 +105,7 @@
    "term": "Rickets",
    "meaning": "A disease in which a child's bones stay soft and the legs bend. It comes from too little vitamin D, and often too little calcium.",
    "example": "A toddler with rickets may have legs that bow outwards.",
-   "art": "A toddler standing in sunlight with slightly bowed legs, and the leg bones shown as curved lines."
+   "art": "PERSON: A toddler standing in bright sunlight with legs bowed outwards, and beside the figure a plain drawing of two leg bones as curved lines to show the bend. Simple outline scene, a few sun rays, no face detail needed."
   },
   {
    "term": "Goitre",
@@ -180,7 +180,8 @@
     "The same full plate every day, with two packets of chips added, is unbalanced the other way."
    ],
    "perspectives": [],
-   "art": "A steel plate divided into parts for a cereal, a pulse, vegetables, curd and fruit, with a tumbler of water beside it."
+   "art": "A steel plate divided into parts for a cereal, a pulse, vegetables, curd and fruit, with a tumbler of water beside it.",
+   "tier": "req"
   },
   {
    "concept": "Grams, milligrams and micrograms: why tiny amounts matter",
@@ -193,7 +194,8 @@
     "India's health survey of 2019 to 2021 found anaemia in more than half of the women tested."
    ],
    "perspectives": [],
-   "art": "A dark plate with four heaps in a row, from a spoonful of sugar down to a speck of chalk dust, each with a label."
+   "art": "A dark plate with four heaps in a row, from a spoonful of sugar down to a speck of chalk dust, each with a label.",
+   "tier": "req"
   },
   {
    "concept": "Vitamins: what goes wrong when one is missing",
@@ -207,7 +209,8 @@
     "Fish oil, such as cod liver oil, holds vitamin D, and so does milk that has vitamin D added. Both help to prevent rickets, along with sunlight."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: an eye at dusk, a leg with wavy nerve lines, a mouth with red gums, and a bent leg bone."
+   "art": "Four small pictures in a row: an eye at dusk, a leg with wavy nerve lines, a mouth with red gums, and a bent leg bone.",
+   "tier": "req"
   },
   {
    "concept": "Minerals: iron, iodine and calcium",
@@ -221,7 +224,8 @@
     "Calcium-rich foods that keep bones strong include milk, curd, ragi, sesame seeds, drumstick leaves and small fish eaten whole with their bones."
    ],
    "perspectives": [],
-   "art": "A red blood cell, a butterfly-shaped gland on a neck and a leg bone, each joined by a line to a food: kala chana, a salt packet and a ragi ball."
+   "art": "A red blood cell, a butterfly-shaped gland on a neck and a leg bone, each joined by a line to a food: kala chana, a salt packet and a ragi ball.",
+   "tier": "req"
   },
   {
    "concept": "Reading the signs on the body",
@@ -234,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Three faces: one with pale gums and nails, one with sores at the corners of the mouth, and one with bleeding gums.",
-   "context": "This card links signs on the body to the nutrients that may be missing."
+   "context": "This card links signs on the body to the nutrients that may be missing.",
+   "tier": "req"
   },
   {
    "concept": "Protein, energy and the most serious malnutrition",
@@ -247,7 +252,8 @@
     "After a long bout of loose motions, a small child needs extra food for two weeks to catch up."
    ],
    "perspectives": [],
-   "art": "An anganwadi worker reading a hanging weighing scale with a small child in a cloth sling, and a growth chart on the wall."
+   "art": "An anganwadi worker reading a hanging weighing scale with a small child in a cloth sling, and a growth chart on the wall.",
+   "tier": "rec"
   },
   {
    "concept": "A baby's first foods",
@@ -260,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A mother feeding a baby from a small bowl of soft rice and dal, with fruit and milk beside.",
-   "context": "This card tells what to feed a baby, from birth to the first year."
+   "context": "This card tells what to feed a baby, from birth to the first year.",
+   "tier": "rec"
   },
   {
    "concept": "Why your eyes need vitamin A",
@@ -273,7 +280,8 @@
     "Vitamin A drops are given to young children in India twice a year to protect their eyes."
    ],
    "perspectives": [],
-   "art": "A side view of an eye with the back layer drawn large, showing thin rod cells and fatter cone cells."
+   "art": "A side view of an eye with the back layer drawn large, showing thin rod cells and fatter cone cells.",
+   "tier": "opt"
   },
   {
    "concept": "Different people need different plates",
@@ -286,7 +294,8 @@
     "Pregnant women in India are given iron and folic acid tablets at the health centre."
    ],
    "perspectives": [],
-   "art": "Six different plates in a row, each a different size and with different foods, with a small figure beside each: a toddler, a girl, a teenage girl, a pregnant woman, a worker and a grandmother."
+   "art": "Six different plates in a row, each a different size and with different foods, with a small figure beside each: a toddler, a girl, a teenage girl, a pregnant woman, a worker and a grandmother.",
+   "tier": "rec"
   },
   {
    "concept": "Cheap ways to make food more nourishing",
@@ -300,7 +309,8 @@
     "In Mexico, people have long soaked maize in lime water before cooking it. This sets free the vitamin niacin, also called vitamin B3, which is otherwise locked in the grain, and it adds calcium."
    ],
    "perspectives": [],
-   "art": "A kitchen counter with soaked moong sprouting in a cloth, a pot of risen idli batter, a bunch of drumstick leaves and a black iron kadai."
+   "art": "A kitchen counter with soaked moong sprouting in a cloth, a pot of risen idli batter, a bunch of drumstick leaves and a black iron kadai.",
+   "tier": "rec"
   },
   {
    "concept": "Seasonal and local food",
@@ -313,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "A year wheel with a mango in summer, a lychee in early summer and a guava and an orange in winter.",
-   "context": "This card tells why seasonal and local food is a good choice."
+   "context": "This card tells why seasonal and local food is a good choice.",
+   "tier": "rec"
   },
   {
    "concept": "Preventing deficiency: food, fortified food, sunlight and tablets",
@@ -326,7 +337,8 @@
     "Polar explorers have been poisoned by the vitamin A in a polar bear's liver."
    ],
    "perspectives": [],
-   "art": "A salt packet marked 'iodised', a child playing in midday sun, and a health worker handing a strip of red tablets to a pregnant woman."
+   "art": "A salt packet marked 'iodised', a child playing in midday sun, and a health worker handing a strip of red tablets to a pregnant woman.",
+   "tier": "rec"
   },
   {
    "concept": "Fibre, water and too much of a good thing",
@@ -339,7 +351,8 @@
     "A child who drinks too little water on a hot day gets a headache and dark yellow urine."
    ],
    "perspectives": [],
-   "art": "A sieve of bran flakes, a tumbler of water and a small heap of six sugar cubes beside a fizzy drink bottle."
+   "art": "A sieve of bran flakes, a tumbler of water and a small heap of six sugar cubes beside a fizzy drink bottle.",
+   "tier": "rec"
   },
   {
    "concept": "What causes kwashiorkor?",
@@ -364,7 +377,8 @@
      "explanation": "They studied 317 pairs of twins in Malawi. In some pairs only one twin got kwashiorkor on the same food. The ill twin's gut microbes were different. Mice given those microbes and the same poor diet lost weight. So gut microbes may be one of the causes."
     }
    ],
-   "art": "Two small twin children side by side, one with swollen feet and one without, eating from the same bowl."
+   "art": "Two small twin children side by side, one with swollen feet and one without, eating from the same bowl.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -521,7 +535,7 @@
    "A school yard on high ground in Kerala with brown flood water below it, and a woman stirring a very wide pot under a blue plastic sheet.",
    "A girl of eleven scraping a ladle level with a spoon, with a long line of people holding steel plates in front of her.",
    "A girl washing plates beside a heavy bucket at night, looking up at a tired woman who sits on the school steps with her head on her knees.",
-   "A notebook page with a line down the middle and names written on both sides, lit by a torch.",
+   "A notebook page with a ruled line down the middle and short names written in two columns, one on each side, held in a small circle of torchlight on a dark table. A steel ladle rests on the page's edge.",
    "A girl ladling a second helping on to the plate of a woman who carries a small baby on her shoulder, while a man in the line watches."
   ]
  },
@@ -996,7 +1010,8 @@
      "think": "Drivers at night are told not to look at the headlights of cars coming towards them. Why?",
      "context": "This is the last step of the Dark Room Test. You say what your times and the one-eye flash show about how eyes see in dim light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dark Room Test: how long do your eyes take to see in dim light?\": room that can be made nearly dark, white towel or white hanky, steel tumbler, book with a dark cover, low stool or a mat, clock or phone that shows seconds, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1202,7 +1217,8 @@
      "think": "Rasam, sambar and kanji all keep the water that the food was cooked in. What does that save?",
      "context": "This is the last step of the Cooking Water Test. You say what your teaspoon counts show about where the vitamin C went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cooking Water Test: where does the vitamin C go when cabbage is boiled?\": fresh cabbage, drinking water, small steel vessel, rice water, povidone-iodine, small white bowls or steel bowls, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1364,7 +1380,8 @@
      "think": "India is a sunny country, yet many people here are short of vitamin D. What might keep the sunlight off their skin?",
      "context": "This is the last step of the Short Shadow Test. You work out at which hours the Sun was high enough for skin to make vitamin D."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Short Shadow Test: when is the Sun high enough for skin to make vitamin D?\": new, lump of atta dough or clay the size of a lemon, ruler or a measuring tape, flat place that gets direct sunlight, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1458,7 +1475,8 @@
      },
      "context": "This is the last step of One Day's Needs. You compare the four heaps and ask what happens when the smallest is missing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Day's Needs: from two spoons of protein to a tiny amount of iodine\": dark plate or a sheet of dark paper, sugar, whole green moong seeds, piece of chalk, knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1628,7 +1646,8 @@
      "kid": "Who at home is like these people? What one change could we make?",
      "context": "This is the last step of Seven People, One Pot. You apply the table to the people in your own family."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seven People, One Pot: who needs what?\": seven paper slips, notebook page and a pencil, menu of tonight's family meal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1706,7 +1725,8 @@
      "parent": "Salt is eaten by rich and poor in nearly the same small amount each day. So nobody gets far too much or far too little. More salt is not better for iodine, and too much salt raises blood pressure.",
      "context": "This is the last step of Find What Was Added. You ask why salt was chosen to carry iodine."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find What Was Added: a hunt for fortified foods\": kitchen's packets of salt, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1854,7 +1874,8 @@
      "parent": "In most Indian kitchens dals, groundnuts, soya and rice come first. Eggs come in the middle. Paneer, milk and packet snacks come last. Prices change, so trust your own numbers.",
      "context": "This is the last step of Protein for Ten Rupees. You put the foods in order and compare the order with your guess."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: six foods in small bowls, namely cooked dal, groundnuts, two eggs, a glass of milk, raw rice and a packet snack; beside them a shop bill, an open notebook with a pencil, and a small calculator. Bright, clear notebook style, objects only."
   },
   {
    "id": "a5",
@@ -1947,7 +1968,8 @@
      "parent": "The unit in shortest supply sets how much the body can build. Units left without a partner are burned for energy. Milk, egg, fish and soya have both units in good amounts.",
      "context": "This is the last step of Rice Bricks and Dal Bricks. You say why rice and dal together build more than either alone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice Bricks and Dal Bricks: why a cereal and a pulse go together\": rajma beans, white chana or groundnuts, four paper slips: write RICE on two and DAL on two, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2050,7 +2072,8 @@
      "parent": "A quick meal to cook: sprouted moong with chopped tomato, onion and lemon. Or ragi dosa with chutney. Praise a plan that was changed after the costing.",
      "context": "This is day 3 of the Good Plate for Less. You cook one meal from your plan and say what you would change."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: a few shop bills, an open notebook with a pencil, and the foods for one meal laid out on a plate and in small bowls, namely rice, dal, a vegetable and a banana. A small steel cooking pot at the top edge. Bright, clear notebook style, objects only."
   }
  ],
  "challenges": [
@@ -2153,7 +2176,8 @@
      "parent": "This test only shows what went into the water. It does not show what heat destroyed. Short cooking with little water, and using the water, saves both.",
      "context": "This is the last step of Keep the Vitamin. You compare your result with boiled cabbage water and improve your method."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Vitamin: cook cabbage and lose the least\": 1 cup of chopped cabbage, steel vessel with a lid, water and a tablespoon, pale blue test liquid from the Cooking Water Test, teaspoon and small bowls, tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2244,7 +2268,8 @@
      "parent": "Mixes like this are given to young children by anganwadis in many states. In Kerala, women's groups make a mix of wheat, soya, chana and groundnut for them. Your child eats this porridge. Do not feed a new food to a real baby without the parents' say.",
      "context": "This is the last step of A Health Mix for a One-Year-Old. You check your porridge against the rules and compare its cost with a packet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Health Mix for a One-Year-Old\": 4 tablespoons of a cereal or millet: ragi, 2 tablespoons of a pulse: moong dal, 1 tablespoon of groundnuts or sesame seeds, thick pan, fine sieve, small tin with a lid, small pan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

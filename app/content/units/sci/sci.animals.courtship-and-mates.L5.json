@@ -57,7 +57,7 @@
    "term": "Sexual selection",
    "meaning": "The way some animals have more young than others because they do better at winning partners. Over many generations it shapes bodies and behaviour.",
    "example": "A blackbuck's long twisted horns came from sexual selection.",
-   "art": "Two male blackbuck with long spiral horns locked together on a dry grassland, with females grazing behind."
+   "art": "Two male blackbuck with long spiral horns locked together, heads down, on dry grassland. A few females graze calmly behind them. Label: sexual selection."
   },
   {
    "term": "Competition for partners",
@@ -69,7 +69,7 @@
    "term": "Mate choice",
    "meaning": "The other part of sexual selection. An animal watches or listens, compares, and accepts or refuses a partner.",
    "example": "A peahen walks past several peacocks before she accepts one.",
-   "art": "A peahen walking past three displaying peacocks, looking at each in turn."
+   "art": "A peahen walking past a row of three peacocks, each with his tail fanned. She turns her head towards the second one while the others wait. Short grass. Label: mate choice."
   },
   {
    "term": "Parental care",
@@ -93,31 +93,31 @@
    "term": "Monogamy (a pair)",
    "meaning": "A family system in which one female and one male stay together for at least one breeding season.",
    "example": "Two sarus cranes hold a patch of wetland together and both sit on the eggs.",
-   "art": "Two tall grey sarus cranes with red heads standing beside a nest mound in a flooded paddy field."
+   "art": "Two tall grey sarus cranes with red heads standing together beside a low nest mound in a flooded paddy field, one bending towards the nest. Label: a pair."
   },
   {
    "term": "Polygyny",
    "meaning": "A family system in which one male has several female partners at the same time.",
    "example": "One silverback gorilla lives with several females and their young.",
-   "art": "A large silverback gorilla sitting with three smaller females and two infants in a forest clearing."
+   "art": "A large silverback gorilla sitting in a forest clearing with three smaller females and two infants close around him. Label: one male, several females."
   },
   {
    "term": "Harem",
    "meaning": "A group of several females who share one male partner, or of several males who share one female partner.",
    "example": "A male elephant seal guards a harem of dozens of females on a beach.",
-   "art": "A beach with one very large seal in the middle of a tight group of many smaller seals."
+   "art": "A beach with one very large elephant seal in the middle of a tight group of many smaller seals lying close around him. Label: harem."
   },
   {
    "term": "Polyandry",
    "meaning": "A family system in which one female has several male partners at the same time.",
    "example": "A female bronze-winged jacana may have up to four mates, and each sits on a clutch of her eggs.",
-   "art": "One large jacana on lotus leaves with three smaller jacanas, each sitting on his own floating nest."
+   "art": "One large female jacana on lotus leaves with three smaller male jacanas, each sitting on his own floating nest of weeds. Label: one female, several males."
   },
   {
    "term": "Promiscuity",
    "meaning": "A family system in which both females and males have several partners and no lasting pair forms.",
    "example": "Chimpanzees live in big groups where females and males each have several partners.",
-   "art": "A group of chimpanzees of mixed ages sitting and grooming each other in a forest."
+   "art": "A group of chimpanzees of mixed ages sitting in a forest, grooming each other, with no pair apart from the rest. Label: no lasting pairs."
   },
   {
    "term": "Cooperative breeding",
@@ -141,7 +141,7 @@
    "term": "Role reversal",
    "meaning": "A family system in which the females compete for partners and the males do the caring. It is the reverse of the more common pattern.",
    "example": "Female jacanas fight each other over patches of pond, and the males raise the chicks.",
-   "art": "Two large female jacanas facing each other with wings raised on lotus leaves, while a smaller male sits on a nest behind."
+   "art": "Two large female jacanas facing each other on lotus leaves with wings raised, while a smaller male sits on a nest of weeds behind them. Label: role reversal."
   },
   {
    "term": "Hermaphrodite",
@@ -162,7 +162,8 @@
     "The tiny power stations inside your cells, called mitochondria, almost always come from the egg cell, so from your mother."
    ],
    "perspectives": [],
-   "art": "A large round egg cell with one tiny sperm touching the edge, and a ruler mark showing a tenth of a millimetre."
+   "art": "A large round egg cell with one tiny sperm touching the edge, and a ruler mark showing a tenth of a millimetre.",
+   "tier": "req"
   },
   {
    "concept": "Why are there two sizes at all?",
@@ -182,7 +183,8 @@
      "explanation": "Other causes may matter too, such as how easily sex cells meet in open water. The question is still being worked on."
     }
    ],
-   "art": "One lump of dough on the left, and on the right the same amount shaped as three big balls on one plate and thirty tiny balls on another."
+   "art": "One lump of dough on the left, and on the right the same amount shaped as three big balls on one plate and thirty tiny balls on another.",
+   "tier": "opt"
   },
   {
    "concept": "Sexual selection: competing and choosing",
@@ -195,7 +197,8 @@
     "Female jacanas compete with each other for mates, so competition is not only something males do."
    ],
    "perspectives": [],
-   "art": "A split picture: on the left two male blackbuck with horns locked, on the right a female blackbuck walking between several males who each stand on a small patch of bare ground."
+   "art": "A split picture: on the left two male blackbuck with horns locked, on the right a female blackbuck walking between several males who each stand on a small patch of bare ground.",
+   "tier": "req"
   },
   {
    "concept": "Parental investment: whoever gives more to each young chooses more carefully",
@@ -208,7 +211,8 @@
     "A pigeon mother and father spend about the same on each chick, and they look alike and court each other."
    ],
    "perspectives": [],
-   "art": "A balance with a cow and her calf on one pan and a bull on the other, with the cow's side much heavier and labelled 'nine months and milk'."
+   "art": "A balance with a cow and her calf on one pan and a bull on the other, with the cow's side much heavier and labelled 'nine months and milk'.",
+   "tier": "req"
   },
   {
    "concept": "Every young has one mother and one father",
@@ -220,7 +224,8 @@
     "In pigeons, who live as pairs, nearly every female and nearly every male raises chicks, so there is little to fight over."
    ],
    "perspectives": [],
-   "art": "Ten seal pups in a row, each joined by one line to a mother and one line to a father. The mothers' lines are spread evenly. Eight of the fathers' lines go to one large male."
+   "art": "Ten seal pups in a row, each joined by one line to a mother and one line to a father. The mothers' lines are spread evenly. Eight of the fathers' lines go to one large male.",
+   "tier": "req"
   },
   {
    "concept": "Five family systems",
@@ -234,7 +239,8 @@
     "Helpers: older sisters and aunts in an elephant family."
    ],
    "perspectives": [],
-   "art": "Five small panels in a row: two cranes, a gorilla with three females, a large jacana with three small ones, a group of chimpanzees, and an elephant calf among several adult females."
+   "art": "Five small panels in a row: two cranes, a gorilla with three females, a large jacana with three small ones, a group of chimpanzees, and an elephant calf among several adult females.",
+   "tier": "req"
   },
   {
    "concept": "A pair you can see is not always the whole story",
@@ -246,7 +252,8 @@
     "A female bird may live with one male and still have a chick fathered by a neighbour."
    ],
    "perspectives": [],
-   "art": "A bird's nest with four chicks, three coloured like the male perched beside the nest and one coloured like a different male on a far branch."
+   "art": "A bird's nest with four chicks, three coloured like the male perched beside the nest and one coloured like a different male on a far branch.",
+   "tier": "opt"
   },
   {
    "concept": "Why most birds are pairs and most mammals are not",
@@ -259,7 +266,8 @@
     "A newborn calf drinks only milk, so only the mother can feed her."
    ],
    "perspectives": [],
-   "art": "On the left a hornbill father passing a fig through a slit in a sealed tree hollow. On the right a cow feeding a calf while the bull grazes far away."
+   "art": "On the left a hornbill father passing a fig through a slit in a sealed tree hollow. On the right a cow feeding a calf while the bull grazes far away.",
+   "tier": "req"
   },
   {
    "concept": "The seahorse: a father who carries the young",
@@ -272,7 +280,8 @@
     "The seahorse mother's eggs cost her a great deal. Making one batch can use up about a third of her body weight."
    ],
    "perspectives": [],
-   "art": "Two seahorses rising belly to belly through green seagrass, the female passing eggs into the open pouch of the male."
+   "art": "Two seahorses rising belly to belly through green seagrass, the female passing eggs into the open pouch of the male.",
+   "tier": "rec"
   },
   {
    "concept": "Why seahorse fathers, and not mothers?",
@@ -296,7 +305,8 @@
      "explanation": "Male fish already guarded eggs on their patch. A pouch is the far end of a long row of small changes."
     }
    ],
-   "art": "Three related fish in a row: a pipefish with eggs stuck under the belly, a pipefish with skin flaps half covering the eggs, and a seahorse with a closed round pouch."
+   "art": "Three related fish in a row: a pipefish with eggs stuck under the belly, a pipefish with skin flaps half covering the eggs, and a seahorse with a closed round pouch.",
+   "tier": "opt"
   },
   {
    "concept": "Fish and frogs: when the eggs are outside, the father often guards",
@@ -316,7 +326,8 @@
      "explanation": "When eggs are fertilised outside the body in front of him, a male is surer that they are his."
     }
    ],
-   "art": "An orange and white clownfish fanning a patch of small orange eggs on a rock beside a sea anemone."
+   "art": "An orange and white clownfish fanning a patch of small orange eggs on a rock beside a sea anemone.",
+   "tier": "opt"
   },
   {
    "concept": "The jacana: a test that the theory passed",
@@ -329,7 +340,8 @@
     "The male, who spends the most on each chick, is the one the females compete for. Trivers's idea predicted this."
    ],
    "perspectives": [],
-   "art": "A small jacana father standing on a lotus leaf with two pairs of long chick legs dangling from under his wings."
+   "art": "A small jacana father standing on a lotus leaf with two pairs of long chick legs dangling from under his wings.",
+   "tier": "rec"
   },
   {
    "concept": "What one animal can guard",
@@ -342,7 +354,8 @@
     "Sarus crane pairs hold a large patch of wetland. One male could not guard two such patches."
    ],
    "perspectives": [],
-   "art": "A beach seen from above with females crowded into one small cove and one large male beside them, and beside it a city map with pigeon nests dotted far apart."
+   "art": "A beach seen from above with females crowded into one small cove and one large male beside them, and beside it a city map with pigeon nests dotted far apart.",
+   "tier": "opt"
   },
   {
    "concept": "Groups that females lead",
@@ -355,7 +368,8 @@
     "In a troop of bonnet macaques or langurs, the daughters stay for life and the sons leave."
    ],
    "perspectives": [],
-   "art": "An old female elephant standing with her ears spread and her trunk raised, with younger females and calves bunched close behind her."
+   "art": "An old female elephant standing with her ears spread and her trunk raised, with younger females and calves bunched close behind her.",
+   "tier": "rec"
   },
   {
    "concept": "Care is paid for in energy",
@@ -368,7 +382,8 @@
     "A turtle mother puts all her investment into the eggs, and none into care afterwards."
    ],
    "perspectives": [],
-   "art": "An emperor penguin father drawn twice: plump at the start of winter, and thin at the end, with the same egg on his feet in both."
+   "art": "An emperor penguin father drawn twice: plump at the start of winter, and thin at the end, with the same egg on his feet in both.",
+   "tier": "rec"
   },
   {
    "concept": "People: many hands raise a child",
@@ -388,7 +403,8 @@
      "explanation": "The bond between mother and father, and the father's help, mattered most. Helpers added to it."
     }
    ],
-   "art": "A child in the middle of a ring of people: a mother, a father, a grandmother, an older sister, an uncle and a neighbour, each handing the child something or holding a hand."
+   "art": "A child in the middle of a ring of people: a mother, a father, a grandmother, an older sister, an uncle and a neighbour, each handing the child something or holding a hand.",
+   "tier": "opt"
   },
   {
    "concept": "Female and male are not always fixed for life",
@@ -401,7 +417,8 @@
     "People who protect turtle nests on Chennai's beaches sometimes measure the warmth of the sand."
    ],
    "perspectives": [],
-   "art": "A sea anemone with three clownfish of different sizes, the largest labelled female and the second labelled male, and beside it a turtle nest in sand with a thermometer."
+   "art": "A sea anemone with three clownfish of different sizes, the largest labelled female and the second labelled male, and beside it a turtle nest in sand with a thermometer.",
+   "tier": "opt"
   },
   {
    "concept": "Does the size of the sex cells decide the roles?",
@@ -425,7 +442,8 @@
      "explanation": "The fruit fly test that started the idea of eager males and choosy females was flawed. Roles vary much more than that idea allowed."
     }
    ],
-   "art": "A seesaw with a large egg cell on one end and a tiny sperm on the other, and around it a pigeon pair, a jacana family and a seal harem."
+   "art": "A seesaw with a large egg cell on one end and a tiny sperm on the other, and around it a pigeon pair, a jacana family and a seal harem.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -587,8 +605,8 @@
   ],
   "art": [
    "A girl with binoculars sitting on the earth bank of a village tank covered in lotus leaves, writing in a notebook, with her aunt on a chair behind her with one bandaged foot on a stool.",
-   "A large jacana running across lotus leaves with both wings raised towards a strange jacana who is taking off.",
-   "A misty dawn: a small jacana standing beside a heap of weeds with one egg, calling with the bill wide open, and a larger jacana walking towards him across the leaves.",
+   "A large jacana running across lotus leaves with both wings raised towards a strange jacana who is taking off. Pond water and round green leaves all around.",
+   "A misty dawn on a pond: a small jacana stands beside a heap of weeds holding one egg, calling with his bill wide open, while a larger jacana walks towards him across the lotus leaves.",
    "A small jacana father walking fast over lotus leaves with four pairs of thin chick legs dangling from under his wings, and the shadow of a kite on the water.",
    "A girl hanging binoculars around the neck of a small boy on the bank at sunset."
   ]
@@ -1024,7 +1042,8 @@
      "parent": "After your child has answered, explain. A cover does not make warmth. It only slows the loss, so whatever warmth leaves in the bare minutes is gone. Your tumbler B usually ends somewhere between A and C. Whether it is nearer to A or to C depends on your room, and either is a fair result. A real bird does add warmth from her or his own body when sitting, which a cloth cannot do. But the bird must first eat to make that warmth, and must warm the eggs up again after every trip away. This is why two pigeons take turns on one nest, and why a hornbill father feeds the mother while she stays inside. If all three tumblers ended almost the same, your room is very warm. Run the test again for 30 minutes, or near a fan that blows on all three equally.",
      "think": "A calf grows inside the mother for nine months. Who keeps the calf warm, and can the father take a turn?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Warm Egg Test: what does an egg lose when the sitter leaves?\": steel tumblers of the same size, jug of warm water, small steel lids or saucers that cover a tumbler, hand towels or kitchen cloths of the same kind, folded newspaper, timer, kitchen thermometer or a digital fever thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1187,7 +1206,8 @@
      "parent": "After your child has answered, explain. Stephen Emlen and Lewis Oring said in 1977 that harems arise where females, or the food and nesting places they need, are gathered closely enough for one animal to guard. Where they are spread out, an animal who tried to guard several partners would lose them all, and does better with one. The coins are a model. Real females are not coins. They move, and they choose, and many female seals also mate with males away from the harem.",
      "think": "The coins could not walk away or choose. What would change if they could?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The One Guard Test: how many can one guard hold on to?\": coins or bottle caps of the same kind, clear patch of floor, dinner plate and a sheet of newspaper, small bowl, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1267,7 +1287,8 @@
      ],
      "parent": "Do not answer the question yet. The Warm Egg Test and the explanation cards answer it. Keep the page, so your child can come back to their question at the end."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Looks After the Young? Guess first\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1358,7 +1379,8 @@
      },
      "parent": "The pattern: the sex that fights for many partners is the heavier one. It is a tendency and not a law. Hyena females lead and are only slightly heavier. In many spiders, fish and insects the females are larger because a bigger body can make more eggs, which has nothing to do with fighting."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Size Detective: what does body size say about a family?\": paper, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1440,7 +1462,8 @@
      ],
      "think": "An elephant calf also has aunts and older sisters. What do elephants and people have in common that might explain it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Many Hands: who looked after you yesterday?\": paper and a pencil, scraps of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1543,7 +1566,8 @@
      ],
      "think": "Scientists could not tell which chicks had which father until they could test DNA. What can watching show, and what can it not show?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two on One Nest: a pigeon nest diary (if pigeons nest near you)\": notebook and a pencil, timer or a clock, binoculars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1668,7 +1692,8 @@
      ],
      "parent": "If the two tumblers feel the same, the nest is probably open at the top or thin underneath. A good nest keeps the water clearly warmer than the bare tumbler after 15 minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Parent Is Away: build a nest that keeps an egg warm alone\": small steel tumblers of the same size, warm water, newspaper, dinner plate and a timer, thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

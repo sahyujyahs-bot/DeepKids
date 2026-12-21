@@ -204,7 +204,7 @@ Step ids have no gaps. Step minutes add up to the part's minutes. A schedule's d
 | `links` | real sites only. A place in India says the city |
 | `buy` | `{item, kind, why, url, used_in[], plan}`. The family's shopping list, headed "What to buy or find" in the app. It covers EVERYTHING a family might need to buy or find for every experiment, activity, project, challenge and game, plus printing for the game and worksheets. Each entry says what it is, the approximate price in ₹, where to get it (an amazon.in search link or "any stationery shop"), a cheap alternative, and the ids it is used in. Household things (a steel bowl, a chappal) are not listed. Books are welcome, including ones a parent reads from aloud |
 | `roots` | section J |
-| `plan` | `{start_options[], default_order[], core[], spine[]}` (section I). `default_order` lists EVERY part id: every experiment, activity, project, game, challenge and worksheet. A part missing from it is written but never shown, and the checker treats that as an error |
+| `plan` | `{start_options[], default_order[], core[]}` (section I). `default_order` lists EVERY part id: every experiment, activity, project, game, challenge and worksheet. A part missing from it is written but never shown, and the checker treats that as an error |
 | `sources` | `founder`, `science` |
 | `playtest` | top-level note (section N) |
 
@@ -215,15 +215,14 @@ Every worksheet and quiz item has `a` (answer) and `why`. Item types: `mcq`, `fi
 ---
 
 
-## I. The spine (the default core path)
+## I. Required, recommended and optional parts
 
-A Class 3 year has about 135 hours of science, so the planner teaches each lesson's `plan.spine` by default and offers the rest as "Go deeper".
+Every part of a unit is tiered by the build (`unit_parts` in `app/build/combined/build.py`); nothing is listed by hand and there is no session limit. The app shows a unit until its **required and recommended** parts are done, however many days that takes, and lets families filter to those or to the optional ones.
 
-- It fits **2 sessions** (Class 3: 80 to 90 minutes in all).
-- It is chosen by our method, never by the textbook. It always holds, in order: `intro` or a short notice activity, **one real investigation**, `explanations`, `roots` (with its deep truth) and a short `quiz`. Add the story only if it fits.
-- **One real investigation** is an experiment of 20 minutes or more whose result the child does not know beforehand. A demonstration or act-out does not count.
-- The spine works in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Put lead times in the plan (a plant that must grow two weeks first appears in the schedule two weeks earlier).
-- Everything not in the spine is still fully written. Garden and park activities are welcome outside the spine, marked "if you have a garden or a park nearby".
+- **Required:** `intro`, `explanations`, `quiz`, the first experiment, the first activity, and any part a quiz question needs (its `how`).
+- **Recommended:** `roots` (with its deep truth), `big_questions`, `terms`, `how_we_found_out`.
+- **Optional:** everything else. It is still fully written.
+- What a family does first must work in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Garden and park activities are welcome later, marked "if you have a garden or a park nearby". Put lead times in the plan.
 
 ---
 

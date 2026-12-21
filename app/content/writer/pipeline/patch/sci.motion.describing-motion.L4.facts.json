@@ -1,0 +1,49 @@
+{
+ "unit": "sci.motion.describing-motion.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "A loaded goods train at full speed needs a very long way to stop, because its brakes can take away only a little velocity each second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "A cheetah can speed up from rest to about 90 kilometres per hour in a few seconds, an acceleration close to 1 g."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "In August 2023 the Chandrayaan-3 lander shed about 6,000 kilometres per hour of horizontal speed in under 20 minutes, and touched the Moon gently."
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "The tea seller came down the aisle with her steel can. Her name tag said Kamala. 'Tiruchi in six minutes,' she said. 'You will hear the long river bridge first.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.15",
+   "value": "'You have to look out,' said Vasuki. 'Those masts that hold the wire are about sixty metres apart on this stretch. Count them for ten seconds.' She held up her watch. Rafi counted aloud. 'One, two, three, four, five.'"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set on a night train from Chennai towards Kanyakumari. The people are imagined. What is real: a hanging bottle swings when a train starts, brakes or turns and hangs straight at steady speed, speed can be found by counting poles against a watch, and trains from Chennai cross long river bridges near Tiruchirappalli. The figure of 60 metres between masts is a round number that the engineer in the story uses."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Zeno's arrow as reported in Aristotle's 'Physics', book 6.",
+    "Bhaskara II's 'speed at that moment' (tatkalika gati) in the Siddhanta Shiromani, 1150 CE.",
+    "Philoponus in the 500s CE on two unequal weights landing almost together."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The cards run in one line: what motion is, position, the reference point, path length against change of position, speed, velocity, recording motion as dots, then as a table and graph, acceleration as speeding up, as slowing down and as turning, falling as the standard example, what a body can sense, other sensors, working back to position, why acceleration strains bodies, the step beyond acceleration, and the two open arguments about position and instants. No step needs flame, heat or mains electricity. Nothing is dropped from a height by a child, and the fall numbers are given, not measured. Fact check 8 Dec 2026: 23 items checked. 14 fine (von Frisch, Chennai's position, Brahmagupta and the Ujjain line, the 1884 conference, Muybridge, Oresme and Merton, Galileo's 1638 rule, fall figures, Einstein's dates, the sensor examples, Wehner's ants, Katherine Johnson, launch loads and the flea, Wilson's cheetah study, Dhammapada 277 and the Cratylus), 2 corrected (Chandrayaan-3 descent under 20 minutes; Leibniz argued with Samuel Clarke for Newton), 3 softened (goods train stopping distance, cheetah acceleration figure, the river and mast details in the story), 1 removed (the Hubble snap example), 3 still unverified."
+  }
+ ]
+}

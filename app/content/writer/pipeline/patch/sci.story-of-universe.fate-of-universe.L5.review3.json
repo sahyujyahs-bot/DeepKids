@@ -1,0 +1,10 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Max Planck and Hans Buchdahl, among others, doubted this. The whole universe has no walls and is growing, so the rule may not apply to it."
+  }
+ ]
+}

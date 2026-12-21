@@ -1,0 +1,10 @@
+{
+ "unit": "sci.chemistry.kinds-of-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. At first the oxygen did not stay in the air. Iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand, mostly over 2.5 billion years old. About 2.4 billion years ago, oxygen at last built up in the air. So the ore in the furnace was most likely oxidised with the help of living beings long ago."
+  }
+ ]
+}

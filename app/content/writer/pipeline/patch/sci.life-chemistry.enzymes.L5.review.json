@@ -1,0 +1,984 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.one_view",
+   "value": "This follows from what a catalyst is, and every measurement agrees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.one_view",
+   "value": "Which enzymes need which partners has been worked out one by one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Heat makes every molecule jiggle faster. At first that helps: substrates find the pocket sooner, and the enzyme works faster. But the jiggling also tugs at the weak bonds holding the fold. Past a certain heat, they let go. The chain opens out and tangles with others. This is called denaturing. Most enzymes in a human body work best near 37 degrees Celsius, and many begin to unfold above about 45. You can see denaturing in a kitchen. Clear egg white starts to turn solid white from about 60 degrees Celsius, because the proteins have unfolded and tangled. Cooling does not make egg white clear again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "A body kept far above its usual heat is in danger, partly because enzymes work best near 37 degrees Celsius and begin to unfold when the heat is much higher."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Lactase is the enzyme who cuts lactose, the sugar in milk. Nearly all human babies make lactase. Most adults in the world make much less."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "In a whole apple, an enzyme called polyphenol oxidase sits in one compartment of each cell. The molecules they work on sit in another. Oxygen is outside the skin. A knife or a bite breaks the cells open, and all three meet. Within minutes brown products form. Each condition matters. Under water there is little oxygen, and browning slows. Lemon juice is acid, which slows the enzyme, and its vitamin C also stops the brown molecules from forming. Cold slows the work. Very hot water unfolds the enzyme for good. Many botanists think the brown layer helps a wounded plant by making the damaged spot harder for insects and fungi to eat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Nobody saw an enzyme until the twentieth century. Yet people have used them for a very long time. They saved a spoon of old curd, a piece of old dough or a dried cake of starter, and added it to the next batch. The Arthashastra, a book on running a kingdom written in India about two thousand years ago, mentions ferment starters called kinva, which liquor makers used. In Sikkim and Darjeeling, families still make dry starter cakes called marcha to turn cooked millet into a drink. In 1833 the French chemists Anselme Payen and Jean-François Persoz took a powder from sprouted barley that turned starch into sugar. Boiling the powder ended its power."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "The enzyme is the same molecule, no calf has to be killed, and the supply is steady. Much of the world's cheese is now made this way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Cheese sold in India with a green dot has no animal rennet. It is often made with chymosin from microbes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "In 2016 a team in Japan, including Shosuke Yoshida and Kohei Oda, reported a bacterium, found near a bottle recycling site, whose enzymes slowly cut the plastic of drink bottles. Laboratories are now breeding faster versions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.who",
+   "value": "Vitalists of the nineteenth century, a view often linked with Louis Pasteur's work on fermenting"
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.1.explanation",
+   "value": "The work of fermenting could be done only by whole living cells, through a force special to life. Yeast juice without cells was shown by Eduard Buchner in 1897 to ferment sugar, and this view was given up."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit comfortably. Hold one palm a little in front of your mouth and breathe out slowly onto it. Feel the heat. That heat is close to the 37 degrees Celsius at which your enzymes are folded and working. Now rest the same palm on the cool floor for a few breaths. Your skin cools and your insides do not. Sit quietly for one minute and notice that the heat of your breath stays the same, breath after breath, without your doing anything."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Enzymes add no new force to chemistry. They only make possible changes happen at the right speed, in the right place, at the right time. Life, seen this way, is ordinary matter arranged so exactly that it keeps itself going. A body heated far above its usual heat is in danger, because the arrangement begins to loosen."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2",
+   "value": {
+    "item": "2 steel bowls of room-heat water, each deep enough to cover a slice",
+    "qty": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "If you have a cold day and the fridge makes no difference, still do it: the fridge slice shows slowing, and slowing is the point. The fridge shelf should be at the normal cold of a home fridge, about 4 degrees Celsius. If you have no fridge, stand slice D on a plate in a bowl of cold tap water, with ice if you have it, in the coolest corner. The cold will be weaker, so say so in the record."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "The milk must not be hot, or the heat will unfold the enzymes of the curd bacteria. The finger test is enough: if the milk is too hot for a finger to rest in it for ten counts, wait a little longer. Use fresh curd, not curd that is very sour. If the weather is cold, curd in A may need 12 hours or more, and the dabba and cloth help. If you have no fridge, stand tumbler B in a bowl of cold tap water in the coolest corner and change the water when it feels warm. The slowing will be weaker, so say so in the record."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.3",
+   "value": {
+    "item": "a vitamin C tablet, crushed by a grown-up, or an amla crushed in water; children do not swallow or taste the tablet",
+    "qty": 1,
+    "buy": "b-vitc"
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.4",
+   "value": {
+    "item": "4 small steel katoris and a cover or cling film",
+    "qty": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.4",
+   "value": "A grown-up cuts the apple. Eat only slices that were kept clean, were not left out for hours and had no vitamin C tablet on them."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "A grown-up cuts the apple into six slices of equal thickness and handles the vitamin C tablet. Make four dips. The first is plain water, as the control. The second is a teaspoon of salt in a katori of water. The third is a spoon of tamarind or raw mango pulp stirred into a katori of water. The fourth is a crushed vitamin C tablet or a spoonful of amla juice in a katori of water. Label the slices plain, salt, tamarind, vitamin C and wrapped. Dip each slice for 1 minute, except the wrapped one, and lay it on the plate."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Score every slice for brownness at 30, 60 and 120 minutes. Then rank the methods by how pale the slices stayed. Put the plain slice at the bottom as the comparison. Taste a slice only if it was kept clean and had no vitamin C tablet on it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.0",
+   "value": "Dip the slices in a mild acid, such as tamarind or raw mango water, to slow the enzyme."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.3",
+   "value": "Keep the slices in the coolest, shadiest corner of the room."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Do the interviews with a grown-up beside you, and thank each person for their time."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.f",
+   "value": "Enzyme washing powder in a tub of water that a grown-up has just boiled."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9.b",
+   "value": "WORKING One degree makes enzymes a little faster. They begin to unfold only above about 45 degrees Celsius."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.22.b",
+   "value": "WORKING or RUINED Both answers can be defended. Most enzymes stay folded at 40 and work a little faster. Some begin to loosen at higher heat. Say your reason aloud."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why is idli batter the slowest dancer in the kitchen?",
+    "a": "On a cold January shelf it takes all night to get moving."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why do enzymes make such good helpers for a tea maker?",
+    "a": "They are not used up, so the tea maker never has to restock them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "Ask for raw papaya or raw pineapple at a market. Notice the milky sap on the papaya. A cook may tell you that it softens meat, because the sap holds an enzyme. Keep the sap away from eyes and mouths."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.example",
+   "value": "Cheese with a green dot in India has no animal rennet, and is often set with chymosin from microbes."
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A notebook can burn, yet one sits safely on a shelf for years. Why does the notebook not burn?",
+     "opts": [
+      "Paper has no energy to give out",
+      "It needs a first push of energy to get over a hill",
+      "Paper is not made of atoms that can react"
+     ],
+     "a": 1,
+     "why": "The notebook could give out energy, but a first push is needed to start. Paper has plenty of energy to give, and paper is made of atoms that react when it burns. A lit match is the push.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Two reactions both give out energy. One finishes in a second and the other takes years. What is the best explanation?",
+     "opts": [
+      "The slow one has no energy to give out",
+      "The fast one has more atoms in it",
+      "The hill in front of the slow one is much higher"
+     ],
+     "a": 2,
+     "why": "How fast a reaction goes depends on the height of the hill in front of it. It does not depend on how much energy comes out at the end. A catalyst lowers the hill.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which sentence about a catalyst is true?",
+     "opts": [
+      "It lowers the hill and is unchanged at the end",
+      "It is used up, so more must be added each time",
+      "It adds energy so that molecules can climb"
+     ],
+     "a": 0,
+     "why": "A catalyst gives the molecules an easier path and is ready to work again. It does not add energy, and it is not used up.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is an enzyme?",
+     "opts": [
+      "A drop of lemon juice on an apple slice",
+      "A strip of platinum in a car's exhaust pipe",
+      "A folded protein chain made by a cell, with a pocket that speeds up one change"
+     ],
+     "a": 2,
+     "why": "An enzyme is a catalyst made by a living cell, and nearly all are proteins. Platinum is a catalyst too, but no cell made it. Lemon juice is an acid, not a catalyst.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An enzyme speeds the change of sugar X into sugar Y. A cell now holds much Y and little X. What can the enzyme do?",
+     "opts": [
+      "Only speed the change of X into Y",
+      "Speed the change of Y back into X as well",
+      "Stop working because it was used up"
+     ],
+     "a": 1,
+     "why": "An enzyme lowers the hill for travellers from both sides. Which way most molecules go depends on which is plentiful. The enzyme is not used up.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A student says a bred enzyme could turn water into petrol if we waited long enough. What is wrong with that?",
+     "opts": [
+      "An enzyme cannot make a change that needs energy from nowhere",
+      "Enzymes can only change sugars",
+      "Bred enzymes only work in water"
+     ],
+     "a": 0,
+     "why": "An enzyme only speeds a change that could already happen. Turning water into petrol needs a large supply of energy from outside, and no enzyme provides it.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "One tumbler of idli batter sat in the fridge overnight. Another was heated until bubbling and cooled. Both go on the counter. What is likely?",
+     "opts": [
+      "Only the heated tumbler will start to rise again",
+      "Both will start to rise again",
+      "Only the fridge tumbler will start to rise again"
+     ],
+     "a": 2,
+     "why": "Cold only slowed the enzymes of the microbes in the fridge tumbler, and their folds stayed whole. Heat unfolded and ruined the others for good.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Egg white is clear and runny. In a hot pan the egg white turns white and solid, and cooling does not make it clear again. What does this show?",
+     "opts": [
+      "Heat can unfold a protein's chain so that it does not fold back",
+      "Cold makes proteins work faster than heat does",
+      "Heat uses up proteins, so no atoms are left"
+     ],
+     "a": 0,
+     "why": "Heat unfolds the chains, and they tangle. Every atom is still there. Enzymes are proteins too, so heat can ruin them in the same way.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A body needs only a few thousandths of a gram of most vitamins and minerals each day. What is the best reason?",
+     "opts": [
+      "The body stores vitamins as fat for ever",
+      "Each partner is used again and again, as the enzyme is",
+      "Cells make most vitamins out of air"
+     ],
+     "a": 1,
+     "why": "A cofactor sits in an enzyme's pocket and is ready to help again, so a tiny amount can help in a very large number of reactions.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A chain of five enzymes makes an amino acid. When enough has built up, the chain slows. How?",
+     "opts": [
+      "The amino acid settles on the first enzyme and changes its shape",
+      "The last enzyme is used up by the amino acid",
+      "The cell makes the chain bigger"
+     ],
+     "a": 0,
+     "why": "This is feedback control. The product slows the first enzyme in the chain. When the product is used up, the spot empties and the chain runs again.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A factory heats half a batch of rolled tea leaf after 30 minutes and half after 90. What differs?",
+     "opts": [
+      "The 30-minute leaf has more enzymes left",
+      "The 90-minute leaf was never heated",
+      "The 90-minute leaf is darker, because the enzymes worked longer"
+     ],
+     "a": 2,
+     "why": "The browning enzymes work until heat unfolds them. The longer they work, the darker the leaf. Both batches were heated in the end.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Washing powder with enzymes works well at 30 to 40 degrees Celsius. Why is boiling water a poor choice?",
+     "opts": [
+      "Enzymes are used up in hot water",
+      "Very hot water can unfold the enzymes in the powder",
+      "Hot water makes stains stick harder"
+     ],
+     "a": 1,
+     "why": "Enzymes work in warm water and lose their fold in very hot water. Cool or warm water also saves the fuel used to heat it.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which question about enzymes do scientists still argue about?",
+     "opts": [
+      "How much of an enzyme's speed comes from tunnelling",
+      "Whether enzymes are made of protein",
+      "Whether heat can unfold an enzyme"
+     ],
+     "a": 0,
+     "why": "Tunnelling is measured, but scientists disagree about how much it adds to an enzyme's speed. The other two questions have been answered by many experiments.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A website says raw food gives the body 'live enzymes' that cooking destroys. Which fact best tests this claim?",
+     "opts": [
+      "Cooked food has no enzymes in it at all",
+      "Enzymes cannot work at body heat",
+      "Stomach acid and the body's own proteases cut food enzymes up"
+     ],
+     "a": 2,
+     "why": "Enzymes in food are proteins, and the gut treats them like any other protein. The body makes its own digestive enzymes. Raw food can still be good for other reasons.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Hills, helpers and heat (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks that you know what an enzyme does, why heat and cold affect it differently, and how enzymes are used in kitchens.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A dry twig needs bending before it snaps. In the hill picture, the bending is most like...",
+       "opts": [
+        "the first push of energy, the activation energy",
+        "the energy that comes out at the end",
+        "the product of the reaction"
+       ],
+       "a": 0,
+       "why": "A reaction needs a first push before it can go. The bending does part of the work before the snap, as a hill does for molecules.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "An enzyme is used up each time they cut a molecule.",
+       "a": false,
+       "why": "False. An enzyme is not used up. The same enzyme can cut thousands more molecules, one after another.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "An enzyme is a catalyst that is made by a ____.",
+       "a": [
+        "living cell",
+        "cell",
+        "living cells",
+        "cells"
+       ],
+       "why": "Enzymes are catalysts made by living cells. A car's platinum is a catalyst that no cell made.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each word to what it means.",
+       "pairs": [
+        [
+         "substrate",
+         "the molecule that the enzyme works on"
+        ],
+        [
+         "active site",
+         "the pocket where the work is done"
+        ],
+        [
+         "product",
+         "what comes out at the end"
+        ],
+        [
+         "enzyme",
+         "a catalyst made by a living cell"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each word names one part of the story: what goes in, where it is held, what comes out, and who helps.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Which statement about an enzyme is true?",
+       "opts": [
+        "It makes any change possible if given time",
+        "It speeds up a change that could already happen",
+        "It pushes molecules uphill with extra energy"
+       ],
+       "a": 1,
+       "why": "An enzyme lowers the hill and adds no energy. A change that could not happen at all, such as water into petrol, stays impossible.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put these in order for the enzymes of a curd bacterium as the milk goes from fridge-cold to boiling hot.",
+       "a": [
+        "Resting slowly in the fridge cold",
+        "Working fast at body heat",
+        "Beginning to unfold at a heat above about 45 degrees",
+        "Ruined by boiling"
+       ],
+       "why": "The enzymes slow in the cold, work best near body heat, start to lose their fold above it, and are ruined when the heat is high.",
+       "outcome": 3
+      },
+      {
+       "t": "sort",
+       "p": "Sort each one by what the cold or the heat has done to the enzyme.",
+       "cats": [
+        "Only resting",
+        "Ruined for good"
+       ],
+       "items": [
+        [
+         "idli batter in the fridge",
+         "Only resting"
+        ],
+        [
+         "egg white in a hot pan",
+         "Ruined for good"
+        ],
+        [
+         "dry ragi grains in a sack",
+         "Only resting"
+        ],
+        [
+         "a tea leaf steamed in a pan",
+         "Ruined for good"
+        ],
+        [
+         "a cut apple under water",
+         "Only resting"
+        ]
+       ],
+       "a": "as given",
+       "why": "Cold, dryness and no air hold the work back and leave the fold whole. High heat unfolds the chain.",
+       "outcome": 3
+      },
+      {
+       "t": "count",
+       "p": "An enzyme in your cells cuts 2,000 molecules each second. How many molecules is that in one minute?",
+       "a": "120000",
+       "why": "There are 60 seconds in a minute. 2,000 × 60 = 120,000 molecules.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Sugar in a dabba stays sugar for years, but a spoonful in your mouth is taken apart quickly. Use the word hill to say why.",
+       "lines": 3,
+       "a": "Sugar can give out energy, but the molecules must first get over a hill. In the dabba nothing helps them over. In the body, enzymes lower the hill, so the sugar is taken apart quickly at body heat.",
+       "why": "A good answer uses the idea of a first push or hill, and says that enzymes lower the hill rather than push.",
+       "outcome": 0
+      },
+      {
+       "t": "draw",
+       "p": "Draw an enzyme with a pocket, a substrate in the pocket, and two products drifting away. Label each part.",
+       "a": "A folded shape with a pocket, a bent molecule sitting in the pocket, and two smaller pieces leaving. The labels are enzyme, active site, substrate and products.",
+       "why": "The picture shows the three steps: the substrate enters the pocket, it is changed, and the products leave.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Why do many enzymes carry a zinc atom or a piece made from a vitamin?",
+       "opts": [
+        "The enzyme would be too heavy without it",
+        "The enzyme would be used up without it",
+        "A small partner does a job the chain cannot do"
+       ],
+       "a": 2,
+       "why": "A cofactor does a key step that the chain alone cannot do. The partner sits in the pocket and is used again and again.",
+       "outcome": 4
+      },
+      {
+       "t": "perspective",
+       "p": "Two cheese makers each use a different rennet.",
+       "views": [
+        {
+         "who": "A maker who keeps to calf rennet",
+         "says": "The rennet holds a second enzyme, and old cheese ripens with a fuller taste."
+        },
+        {
+         "who": "A maker who uses chymosin from microbes",
+         "says": "The enzyme that sets milk is the same molecule, no calf is killed, and the supply is steady."
+        }
+       ],
+       "ask": "Which would you choose for a cheese for your family? What would you want to know first?",
+       "a": "Answers vary. A strong answer says that the setting enzyme is the same molecule in both. Then it says what matters more to the family: taste, no animal, or supply.",
+       "why": "Both makers use the same setting enzyme. They differ in a second enzyme in calf rennet, and in how the rennet is made. Neither is wrong, and the choice depends on what matters most.",
+       "outcome": 5
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? A fridge, a shady cupboard, a boiling pan, a winter night.",
+       "a": "A boiling pan, because it ruins enzymes for good. The other three only slow them down.",
+       "why": "Cold and shade slow enzymes and leave their folds whole. Boiling heat unfolds them.",
+       "outcome": 3
+      },
+      {
+       "t": "label",
+       "p": "Draw a ball in a hollow on top of a hill. Label the first push. Then draw a lower hill and label it 'with a catalyst'.",
+       "a": "A ball in a hollow at the top of a hill, with the hill's rim labelled first push. A second, lower hill labelled with a catalyst.",
+       "why": "The lower hill shows that a catalyst makes the first push smaller. The energy at the end does not change.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "A catalyst makes a reaction give out more energy at the end.",
+       "a": false,
+       "why": "False. A catalyst lowers the hill and leaves the energy at the end unchanged. It only makes the reaction go sooner.",
+       "outcome": 0
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Folds, partners and kitchens (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet asks you to use what you know about folds, partners and heat in tea, cheese and washing, and in a cell's own controls.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A bacterium lives in a hot spring at about 70 degrees Celsius. Her enzymes work there. Why?",
+       "opts": [
+        "Extra bonds hold the fold so the chain stays folded",
+        "Hot water cannot unfold any enzyme",
+        "Her enzymes are not made of protein"
+       ],
+       "a": 0,
+       "why": "Each enzyme has a range of heat in which the fold holds, and the range depends on where the being lives. Her enzymes have extra bonds. Yours would unfold at that heat.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "A cell's chain of enzymes has made plenty of its final product. What happens when the product later runs low?",
+       "opts": [
+        "The cell must build a new chain of enzymes",
+        "The first enzyme speeds up again, and the chain runs again",
+        "The product turns back into the first substrate"
+       ],
+       "a": 1,
+       "why": "In feedback control, the product sits on the first enzyme and slows it. When the product is used up, the spot empties and the enzyme works again.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "An enzyme makes a reaction finish with more product than it would have had without the enzyme.",
+       "a": false,
+       "why": "False. The enzyme speeds the forward and the backward change alike, so the same balance is reached sooner. It does not change where the balance settles.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "Clear egg white turns solid at about ____ degrees Celsius.",
+       "a": "60 || 62 || 65",
+       "why": "Egg white starts to set from about 60 degrees Celsius, as the proteins unfold and tangle.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each food to how an enzyme is used.",
+       "pairs": [
+        [
+         "black tea",
+         "the leaf's enzymes brown it for a time, then heat stops them"
+        ],
+        [
+         "green tea",
+         "heat stops the enzymes at the start"
+        ],
+        [
+         "cheese",
+         "chymosin cuts the coat of the milk-protein balls"
+        ],
+        [
+         "washing powder",
+         "bacterial enzymes cut stains in cool water"
+        ]
+       ],
+       "a": "as given",
+       "why": "Tea makers use heat to choose when the enzymes stop. Cheese makers and washing powder makers use enzymes to cut one kind of molecule.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put the steps of making black tea in order.",
+       "a": [
+        "Pluck the shoot",
+        "Let the leaves wilt",
+        "Roll the leaves so the cells break",
+        "Let the browning enzymes work",
+        "Dry the leaf with hot air"
+       ],
+       "why": "Wilting and rolling break the cells, so the enzymes meet their substrate and the air. Hot drying unfolds the enzymes and fixes the tea.",
+       "outcome": 5
+      },
+      {
+       "t": "sort",
+       "p": "Sort each one by what the heat does.",
+       "cats": [
+        "Strong heat stops an enzyme",
+        "Moderate heat lets an enzyme work"
+       ],
+       "items": [
+        [
+         "steaming a green tea leaf",
+         "Strong heat stops an enzyme"
+        ],
+        [
+         "tinning pineapple at a factory",
+         "Strong heat stops an enzyme"
+        ],
+        [
+         "setting milk with rennet at body heat",
+         "Moderate heat lets an enzyme work"
+        ],
+        [
+         "washing a shirt at 40 degrees Celsius",
+         "Moderate heat lets an enzyme work"
+        ],
+        [
+         "dipping peas in very hot water before freezing",
+         "Strong heat stops an enzyme"
+        ],
+        [
+         "curd bacteria in lukewarm milk",
+         "Moderate heat lets an enzyme work"
+        ]
+       ],
+       "a": "as given",
+       "why": "The same heat that stops one enzyme can be a useful setting for another, and the line depends on how hot.",
+       "outcome": 3
+      },
+      {
+       "t": "count",
+       "p": "A cell's enzyme turns 5 lakh molecules each second. How many crore is that in one minute?",
+       "a": "3",
+       "why": "5 lakh × 60 = 3 crore. A lakh is 1,00,000 and a crore is 1,00,00,000, so 5,00,000 × 60 = 3,00,00,000.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "A vitamin is needed only in tiny amounts, yet people who lack it fall ill. Use the idea of partners to explain.",
+       "lines": 3,
+       "a": "Many enzymes need a small partner made from a vitamin. Each partner is used again and again, so a tiny amount is enough. But if there is none, the enzymes that need it cannot work, and the cell's reactions slow down.",
+       "why": "A good answer says that partners are reused, so little is needed, and that without any, the enzyme cannot work.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw one enzyme in three panels: in the cold, at body heat and in very hot water. Show the fold in each.",
+       "a": "Cold: a folded enzyme with the work slow. Body heat: a folded enzyme with the work fast. Very hot: an open, tangled chain.",
+       "why": "The cold panel keeps the fold and slows the work. The warm panel keeps the fold and speeds the work. The hot panel loses the fold.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "Who makes the tea in a factory? Three views.",
+       "views": [
+        {
+         "who": "An imagined factory owner",
+         "says": "The factory makes the tea, with its machines and its timing."
+        },
+        {
+         "who": "An imagined taster",
+         "says": "The air makes it, because the leaf browns only when air reaches it."
+        },
+        {
+         "who": "An imagined factory floor manager",
+         "says": "The leaf makes it, because the browning is done by the leaf's own enzymes."
+        }
+       ],
+       "ask": "Which view would you defend? What would you say to the other two?",
+       "a": "Answers vary. A strong answer says that the leaf, the air, the heat and the people each matter, and that the question has more than one honest answer.",
+       "why": "The browning needs the leaf's enzymes, oxygen, and a person's timing. Each view names one part of a larger picture.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A friend says 'enzymes force reactions to happen'. What is the best reply?",
+       "opts": [
+        "Yes, enzymes push molecules uphill with extra energy",
+        "Enzymes work only on the changes that cells need",
+        "Enzymes only speed up changes that could already happen"
+       ],
+       "a": 2,
+       "why": "An enzyme lowers a hill and does not add energy. A change that could not happen stays impossible.",
+       "outcome": 2
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? Platinum in a car's exhaust, amylase, carbonic anhydrase, a sheet of paper.",
+       "a": "A sheet of paper, because it is not a catalyst. The other three speed up reactions and are not used up.",
+       "why": "A catalyst speeds a reaction and is unchanged at the end. Platinum is a catalyst that no cell made. Amylase and carbonic anhydrase are enzymes.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "Scientists agree that tunnelling gives most of an enzyme's speed.",
+       "a": false,
+       "why": "False. Tunnelling is measured in some enzymes, but scientists disagree about how much it adds. Others point to the electric charges in the pocket.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A friend says a ruined enzyme has had something taken out. Reply using the slice from the hot water.",
+       "lines": 3,
+       "a": "Nothing was taken out. Every atom is still in the chain. The chain has lost its fold, and so the pocket is gone. The slice from the hot water stayed pale even after it cooled, because the shape could not come back.",
+       "why": "A strong answer says that all atoms are still there, that the shape is gone, and that cooling does not refold it.",
+       "outcome": 3
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Fair tests and open questions (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "context": "This sheet asks you to design fair tests, to check claims, and to weigh the questions that scientists still argue about.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A learner puts the hot-dipped slice in the sun and the cold slice in the shade. What is wrong with the test?",
+       "opts": [
+        "Sun and shade add a second change",
+        "Slices should never be hot-dipped",
+        "Cold slices should be tested in the sun too"
+       ],
+       "a": 0,
+       "why": "A fair test changes only one thing. Putting the slices in different light adds a second change, so you cannot tell which one caused the difference.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "A ball needs a push of height 2 to cross hill A and 1 to cross hill B. Which reaction is faster?",
+       "opts": [
+        "The one with hill A",
+        "The one with hill B",
+        "They are the same speed"
+       ],
+       "a": 1,
+       "why": "A lower hill needs a smaller push, so more molecules get over it at any heat. A catalyst makes the hill lower.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "A jelly made with agar, from seaweed, would still set if fresh pineapple were stirred in.",
+       "a": true,
+       "why": "True. Bromelain cuts proteins, and agar is not a protein. Gelatin is a protein, so fresh pineapple keeps a gelatin jelly runny.",
+       "outcome": 5
+      },
+      {
+       "t": "fill",
+       "p": "An enzyme makes a reaction 1,000 times faster. A reaction that took 1,000 seconds now takes about ____ second or seconds.",
+       "a": [
+        "1",
+        "one"
+       ],
+       "why": "1,000 seconds ÷ 1,000 = 1 second. Real enzymes can be many crores of times faster.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Design a test to find out whether salt only slows the browning enzyme or ruins it.",
+       "lines": 3,
+       "a": "Treat two slices: one with salt water and one plain. When the salt slice stays pale, rinse the salt off and leave it in air. If it browns, the salt only slowed the enzyme. If it stays pale, the enzyme was ruined. Repeat on another day.",
+       "why": "A strong answer includes a way of removing the salt and checking whether the work comes back, and a comparison slice.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put these in order from the lowest hill to the highest hill for one reaction.",
+       "a": [
+        "With an enzyme made for the job",
+        "With a weak catalyst that helps a little",
+        "With no catalyst at all"
+       ],
+       "why": "A better catalyst lowers the hill more. With no catalyst the hill is highest.",
+       "outcome": 0
+      },
+      {
+       "t": "match",
+       "p": "Match each scientist or team to what they found.",
+       "pairs": [
+        [
+         "Hsien Wu, 1931",
+         "heat unfolds a protein's chain"
+        ],
+        [
+         "Christian Anfinsen",
+         "some unfolded enzymes refold by themselves"
+        ],
+        [
+         "Thomas Brock and Hudson Freeze",
+         "a bacterium living in a hot spring"
+        ],
+        [
+         "Frances Arnold",
+         "enzymes can be improved by repeated rounds of change and test"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each one added a piece. One showed why heat ruins an enzyme, one that an enzyme can refold, one that life can live in great heat, and one that people can breed better enzymes.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these is still an open question?",
+       "opts": [
+        "Whether enzymes are used up",
+        "Whether heat can unfold a protein",
+        "Where most of an enzyme's speed comes from"
+       ],
+       "a": 2,
+       "why": "Scientists have measured strain, charges, movement and tunnelling, and they disagree about how much each adds. The other two have been tested many times.",
+       "outcome": 6
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? Zinc, copper, iron, a drop of lemon juice.",
+       "a": "A drop of lemon juice, because it is an acid and not a metal cofactor. The other three are metals that sit in the pockets of some enzymes.",
+       "why": "Zinc, copper and iron are metals that act as cofactors. Lemon juice only changes the enzyme's shape a little.",
+       "outcome": 4
+      },
+      {
+       "t": "sort",
+       "p": "Sort each statement as settled or still argued about.",
+       "cats": [
+        "Settled",
+        "Still argued about"
+       ],
+       "items": [
+        [
+         "heat unfolds an enzyme's chain",
+         "Settled"
+        ],
+        [
+         "tunnelling gives most of an enzyme's speed",
+         "Still argued about"
+        ],
+        [
+         "enzymes are used again and again",
+         "Settled"
+        ],
+        [
+         "the first catalysts of life were made of RNA",
+         "Still argued about"
+        ],
+        [
+         "chymosin cuts milk protein at one spot",
+         "Settled"
+        ]
+       ],
+       "a": "as given",
+       "why": "A settled idea has been tested many times by different scientists. An argued idea has evidence on both sides.",
+       "outcome": 6
+      },
+      {
+       "t": "count",
+       "p": "An enzyme's speed doubles for every 10 degrees Celsius rise below the unfolding heat. How many times faster is it at 25 than at 5?",
+       "a": "4",
+       "why": "From 5 to 25 is 20 degrees, which is two steps of 10. Two doublings give 2 × 2 = 4.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "Does an enzyme do something, or allow something? Argue one side in three sentences.",
+       "lines": 3,
+       "a": "Answers vary. One side says the enzyme does nothing new, because the change could happen anyway, and the enzyme allows it. The other side says the speed is the whole point, and so the enzyme does something real. A strong answer gives a reason and says what the other side would reply.",
+       "why": "A strong answer gives a reason for one side and says what the other side would reply.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw feedback control: three enzymes in a row, with the last product slowing the first. Label each part.",
+       "a": "Three enzymes in a row. A curved arrow runs from the last product back to a spot on the first enzyme.",
+       "why": "The arrow shows the product settling on the first enzyme, which changes its shape and slows the chain.",
+       "outcome": 4
+      },
+      {
+       "t": "perspective",
+       "p": "Two researchers disagree about what gives an enzyme its speed.",
+       "views": [
+        {
+         "who": "Researchers such as Judith Klinman",
+         "says": "The enzyme's own small movements squeeze the molecules together at the right moment, and this makes tunnelling more likely."
+        },
+        {
+         "who": "Researchers such as Arieh Warshel",
+         "says": "Computer models give about the same tunnelling with or without the enzyme. The speed comes mainly from the electric charges in the pocket."
+        }
+       ],
+       "ask": "Which test would you try to settle it? What would you want measured?",
+       "a": "Answers vary. A strong answer asks for a measurement that separates the two ideas, such as changing the pocket's charges and seeing the speed.",
+       "why": "Scientists have not settled this. Each view has measurements behind it, and neither is marked right.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "An advert says its enzyme powder cleans in boiling water. What is the best question to ask?",
+       "opts": [
+        "At what heat do the enzymes unfold?",
+        "How many stains does it make?",
+        "What colour is the powder?"
+       ],
+       "a": 0,
+       "why": "Enzymes lose their fold in very hot water, so a claim about boiling water raises the question of how the enzymes stay folded. Many powders work best at 30 to 40 degrees.",
+       "outcome": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Wolfenden's figure of about 78 million years for the half-time of one uncatalysed step in making DNA building blocks",
+    "Carbonic anhydrase: up to about 10 lakh reactions per second, and one zinc atom in the pocket",
+    "Egg white starts to set from about 60 degrees Celsius, and many human enzymes begin to unfold above about 45",
+    "Thomas Brock and Hudson Freeze, Yellowstone, 1966, and growth of Thermus aquaticus at about 70 degrees Celsius",
+    "Heat-loving microbes reported from Manikaran hot springs",
+    "Edwin Umbarger and feedback control in bacteria in the 1950s",
+    "About two in three adults worldwide make little lactase, and the north-west to south-east pattern within India",
+    "Polyphenol oxidase holds copper, and enzyme and substrate sit in separate compartments of the whole cell",
+    "Arthashastra book 2, chapter 25 (liquor) mentions ferment starters called kinva",
+    "Marcha starter cakes of Sikkim and Darjeeling",
+    "Otto Röhm's 1913 patent and the 1960s bacterial proteases for washing powder",
+    "Chymosin from microbes approved in 1990 and used for much of the world's cheese, and the green dot on Indian cheese",
+    "Paneer doda (Withania coagulans) berries used to set milk in north-west India",
+    "Frances Arnold's 1993 experiment and 2018 Nobel Prize, and the 2016 report by Shosuke Yoshida, Kohei Oda and colleagues",
+    "Hsien Wu 1931, Anfinsen's refolding experiment, David Phillips and the first enzyme structure in 1965, Payen and Persoz 1833, Berzelius 1835, Kühne 1877",
+    "The views given for Judith Klinman, Nigel Scrutton, Arieh Warshel, Dorothee Kern, James Shapiro and David Baker's group are stated as 'researchers such as': confirm each fairly reflects published work",
+    "Tao Te Ching 76 and Tattvartha Sutra 5.21 paraphrases, and the Thich Nhat Hanh passage",
+    "Frozen peas are blanched before freezing to stop enzymes",
+    "The apple test results as stated, on at least two apple varieties and on brinjal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The investigation was planned on paper and has not been tried. It needs one adult step: dipping one slice in just-boiled water. The child never handles the hot water. Apple varieties brown at different speeds, so the steps must give a backup fruit and say 'usually'. The lesson points in one line to the earlier lesson on amylase and does not repeat the saliva test, the lock and glove pictures in detail, or the Pasteur and Buchner story. Lactase and disability-related wording was checked: no body is called faulty. Fact check and review 12 Dec 2026: sock card, doubling and fever claims, no-fridge backups and quiz key positions were fixed."
+  }
+ ]
+}

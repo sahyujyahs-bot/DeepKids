@@ -1,0 +1,34 @@
+{
+ "unit": "sci.energy.transfers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only. Written on paper and not yet tried by a person. The main investigation uses no flame, no heat and no electricity. Track: cut a strip of corrugated card about 1 metre long and 8 centimetres wide, fold it lengthwise into a V-shaped channel, and rest each end on a pile of books about 10 centimetres high so that the middle sags down to the table in a smooth curve. Mark every centimetre along both slopes from the bottom. Round 1: release one marble from the 20 centimetre mark and note the highest mark it reaches on the other side, three tries. Round 2: stand 1, then 3, then 5 marbles touching in a row at the bottom, release from 20 again, and note how high the last marble climbs. The child guesses first. Expected: a lone marble climbs to somewhere between half and three quarters of its release mark, and each added marble lowers the climb a little. Round 3: swap a middle marble for a ball of atta dough of the same size. Expected: the last marble hardly moves. Share passed on is the climb divided by 20. Because both slopes are alike, distance along the slope stands in for height. Risks: a kink in the card, a channel too wide so that marbles wobble, marbles of different sizes. Backup with nothing to build: a carrom board. Flick the striker gently and squarely into a row of 1, 3 and 5 touching coins and measure how far the last coin slides. Second backup: 5 identical coins in the groove between two rulers taped to a table. What the test cannot tell: how the lost share divides between sound, heat in the glass and rolling friction on the card. No instrument at home can measure the tiny heating. Fact check and review 11 Dec 2026: 27 items looked at. 4 checked against web pages and fine (Delhi Metro regenerative braking recovers about 30 to 40 per cent of traction energy, so 'roughly a third' stands; S. S. Wilson's 1973 cyclist ranking; Kalpana Balakrishnan and the Sri Ramachandra team on household smoke; the firefly yield of 88 per cent in 1959 and 41 per cent in 2008). 4 fine by calculation (joule, idli, kilowatt-hour and kilocalorie figures; the LED chain 100 to 10 joules; the 93 kilowatt-hour saving; every one of the 12 Chain Pick answer keys, checked by program). 8 softened or corrected in the text (the tiger's share of sunlight, which is one part in ten thousand and not one in a thousand; the warm water at the end of the mill used to rinse crushed cane and not to wash it; Rillieux's treatment; Samkhya verse 9 with its five reasons; the Anamalai fireflies removed; the Charvaka view; steam temperature; the Sankey diagram wording). Marble Relay physics: a rolling marble keeps some energy as spin when it hits, so the biggest drop is from a lone marble to a row of one, and added marbles lower the climb only a little; the card channel must be thin and bendy so that it can sag, or be taped down in the middle. About 12 items stay listed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Efficiencies: filament bulb about 5 per cent, LED bulb about 30 to 40 per cent to light, large electric motor above 90, petrol engine about a quarter, large transformer about 99, clean bicycle chain above 95. Stove efficiencies: open fire or mud chulha about 10 to 15 per cent, gas about 55 to 60, induction about 85.",
+    "Indian coal power stations about 35 per cent. India's transmission and distribution losses about 15 to 20 per cent.",
+    "Captain Matthew Sankey's diagram of 1898 and that he was Irish. Charles Minard's flow map of 1869. That energy planners in India draw national Sankey diagrams.",
+    "Bagasse cogeneration in sugar mills of Maharashtra, Karnataka, Tamil Nadu and Uttar Pradesh. Stockholm's use of data-centre heat for homes. An electric car gaining charge on the descent from Ooty to Mettupalayam.",
+    "Bureau of Energy Efficiency star labels from 2006. UJALA from 2015, more than 36 crore bulbs. Fan figures of about 75 and about 30 watts.",
+    "Muscle efficiency about 20 to 25 per cent. Plants store about 1 per cent of sunlight. Lindeman 1942. The range of 1 part in 100 to more than 3 parts in 10 for transfer between feeding levels.",
+    "Jevons 1865. Khazzoom, Brookes, Saunders. Gillingham and colleagues 2013: 'well under half'.",
+    "Noether's theorem published 1918. Her unpaid years at Göttingen and lecturing under Hilbert's name. Einstein's 1935 words about her.",
+    "The early-universe glow stretched about 1,100 times. Sean Carroll's 2010 essay. Tamara Davis's 2010 article. Edward Tryon 1973.",
+    "Samkhya Karika verse 9 and its five reasons. The Nyaya and Vaisheshika reply. Lucretius Book 1. Paris Academy of Sciences, 1775, on self-running machines.",
+    "Norbert Rillieux: born in New Orleans, patents in the 1840s, fuel saving of more than half, and the prejudice he met.",
+    "Warm-blooded animals using roughly five to ten times the energy of cold-blooded animals of the same weight. Car energy split: about two thirds or more lost as heat, about one fifth or less to the wheels.",
+    "'s Gravesande 1722. Du Châtelet 1740. Mayer in Java and his 1842 paper. Helmholtz 1847.",
+    "Story figures: steam at about 400 degrees Celsius or more, turbine exhaust about 130, about 15 parts to electricity and 60 to juice, last water about 45 degrees, jaggery shed about 15 parts to the juice.",
+    "Bhagavad Gita 2.16. The Isha Upanishad invocation. The cloud teaching in Thich Nhat Hanh's No Death, No Fear.",
+    "The whole Marble Relay, tried for the first time by a person: the size of the climb for a lone marble (half to nine tenths expected) and the drop for each added marble (small, and the biggest drop from the lone marble to a row of one, because of spin)."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

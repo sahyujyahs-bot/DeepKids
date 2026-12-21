@@ -1,0 +1,28 @@
+{
+ "unit": "sci.senses.perception.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the arrow illusion, two equal lines look unequal because of the fins on their ends. In 1901 and 1902 the British researcher W. H. R. Rivers tested the Toda people of the Nilgiri hills. He reported that they were fooled less by the arrow illusion than people he tested in England. In the 1960s Marshall Segall's team tested well over a thousand people in many societies and found the same pattern. They suggested that people raised among straight walls and square corners learn to read such lines as edges in depth. Other scientists doubt this. The argument is still going on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "In 1861 the Scottish physicist James Clerk Maxwell showed the first colour photo, made from three pictures taken through red, green and blue filters."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Gaudapada's date (the text gives a range, about the 6th to 8th century CE): two searches brought no dated source.",
+    "Segall, Campbell and Herskovits 1966: the exact number of people tested (sources give 1,878 or 'more than 1,300'; the text now says 'well over a thousand')."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 11 confirmed, 1 corrected (Maxwell used colour filters, not coloured glass), 1 softened (the size of Segall's sample), 1 left (Gaudapada's date)."
+  }
+ ]
+}

@@ -143,7 +143,8 @@
     }
    ],
    "art": "Three panels: a clockwork bird with gears, Darwin's branching family tree with a child and a crow on two branches, and a scientist with a notebook watching a dog.",
-   "context": "This card is about what a mind is, and how we can know that animals think and feel."
+   "context": "This card is about what a mind is, and how we can know that animals think and feel.",
+   "tier": "req"
   },
   {
    "concept": "Animals learn",
@@ -157,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a dog at an open fridge, a pigeon pecking a button below a painting, a young crow watching an older crow on a wall.",
-   "context": "This card explains learning, one of the things this lesson shows animals can do."
+   "context": "This card explains learning, one of the things this lesson shows animals can do.",
+   "tier": "req"
   },
   {
    "concept": "Animals remember",
@@ -170,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A grey bird pushing a pine seed into soil, then the same bird in snow digging the seed up, with a dotted line joining the two pictures.",
-   "context": "This card explains memory in animals, with true examples from birds and elephants."
+   "context": "This card explains memory in animals, with true examples from birds and elephants.",
+   "tier": "req"
   },
   {
    "concept": "Animals play",
@@ -184,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A puppy in a play bow, a rat being gently tickled with a fingertip, and a fuzzy bumblebee pushing a tiny yellow ball.",
-   "context": "This card explains play, and the true animals scientists have seen playing."
+   "context": "This card explains play, and the true animals scientists have seen playing.",
+   "tier": "rec"
   },
   {
    "concept": "Why animals play",
@@ -213,7 +217,8 @@
     }
    ],
    "art": "Two lion cubs wrestling, one pouncing on the other's tail, with a mother lion watching.",
-   "context": "Scientists agree that many animals play. This card is about why they do it, which is still argued about."
+   "context": "Scientists agree that many animals play. This card is about why they do it, which is still argued about.",
+   "tier": "opt"
   },
   {
    "concept": "Animals use tools",
@@ -226,8 +231,9 @@
     "Some scientists think mugger crocodiles in India balance sticks on their snouts in the nesting season, to trick birds looking for twigs. Others are not sure yet."
    ],
    "perspectives": [],
-   "art": "A chimpanzee poking a stripped grass stem into a tall termite mound, termites clinging to the stem.",
-   "context": "This card explains tool use, one of the main things this lesson is about."
+   "art": "A chimpanzee sitting at a tall brown termite mound, poking a grass stem stripped of its leaves into a hole in the mound. Several termites cling to the stem as she draws it out. Green forest behind.",
+   "context": "This card explains tool use, one of the main things this lesson is about.",
+   "tier": "req"
   },
   {
    "concept": "Animals solve problems",
@@ -238,8 +244,9 @@
     "A cat learns to pull down a door handle with their paw."
    ],
    "perspectives": [],
-   "art": "A chimpanzee fitting two short sticks together to reach bananas lying on the ground outside their cage.",
-   "context": "This card explains problem solving, and two famous tests of it with chimpanzees and rooks."
+   "art": "A chimpanzee inside a cage, fitting two short sticks end to end through the bars to make one long stick, reaching towards bananas lying on the ground outside the cage. The bananas are just out of reach.",
+   "context": "This card explains problem solving, and two famous tests of it with chimpanzees and rooks.",
+   "tier": "rec"
   },
   {
    "concept": "Dogs read our faces",
@@ -252,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "A girl pointing at one of two upturned steel bowls, and a brown dog looking where she points.",
-   "context": "This card explains how dogs read human faces and pointing, which this lesson covers."
+   "context": "This card explains how dogs read human faces and pointing, which this lesson covers.",
+   "tier": "rec"
   },
   {
    "concept": "Why dogs are so good with people",
@@ -277,7 +285,8 @@
     }
    ],
    "art": "A wolf and a dog side by side, both looking up at a person's pointing hand.",
-   "context": "Dogs are very good at reading people. This card is about why, which scientists still argue about."
+   "context": "Dogs are very good at reading people. This card is about why, which scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Clever Hans: the horse who read faces",
@@ -290,7 +299,8 @@
    ],
    "perspectives": [],
    "art": "A horse in a Berlin courtyard tapping his hoof on a board of numbers, with a man in a hat watching closely.",
-   "context": "This card tells the true story of a horse that seemed to do maths, and what he teaches about fair tests of animal minds."
+   "context": "This card tells the true story of a horse that seemed to do maths, and what he teaches about fair tests of animal minds.",
+   "tier": "rec"
   },
   {
    "concept": "Brains, neurons and tiny sparks",
@@ -304,7 +314,8 @@
    ],
    "perspectives": [],
    "art": "A walnut, a lemon and a small papaya on a kitchen counter labelled crow, dog and human by little drawings, with a zoom-in circle showing tiny neurons sparking.",
-   "context": "This card zooms in to what thinking is made of: neurons, atoms and electricity."
+   "context": "This card zooms in to what thinking is made of: neurons, atoms and electricity.",
+   "tier": "rec"
   },
   {
    "concept": "A mind with eight arms: the octopus",
@@ -316,7 +327,8 @@
    ],
    "perspectives": [],
    "art": "An octopus on the sea floor holding two halves of a coconut shell, one arm curling off to explore a rock on its own.",
-   "context": "This card is about the octopus, a very different kind of clever animal, and what they tell us about how minds came to be."
+   "context": "This card is about the octopus, a very different kind of clever animal, and what they tell us about how minds came to be.",
+   "tier": "opt"
   },
   {
    "concept": "Animals feel",
@@ -345,7 +357,8 @@
     }
    ],
    "art": "An elephant gently touching an old elephant bone with their trunk while two others stand close.",
-   "context": "This card is about animal feelings, and the different views scientists hold about them."
+   "context": "This card is about animal feelings, and the different views scientists hold about them.",
+   "tier": "req"
   }
  ],
  "agreed": [
@@ -1112,7 +1125,8 @@
      "context": "This is the last step of the thirsty crow test. The child says what they think, what they saw, and why."
     }
    ],
-   "problem": "In an old story, a thirsty crow drops pebbles into a pot until the water rises high enough to drink. Real rooks have done this to reach a floating worm. In this test you are the crow. A small piece of thermocol floats on the water as the worm. You drop things in, and count how many it takes to bring the worm up to a line."
+   "problem": "In an old story, a thirsty crow drops pebbles into a pot until the water rises high enough to drink. Real rooks have done this to reach a floating worm. In this test you are the crow. A small piece of thermocol floats on the water as the worm. You drop things in, and count how many it takes to bring the worm up to a line.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Thirsty Crow Test: what raises the water best?\": tall clear glass or plastic tumbler, water, big stones, small stones, 20 small pieces of thermocol, one flat piece of thermocol about the size of a coin, marker pen or a strip of tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1266,7 +1280,8 @@
      "context": "This is the last step of the Clever Hans test. The child says what they think, what they saw, and why."
     }
    ],
-   "problem": "A horse called Clever Hans seemed to do sums. But he was really reading tiny changes in the faces of the people who asked him. In this test you try to find a hidden coin by watching a helper's face. Then you try again when the helper does not know where the coin is. A test where the person giving it does not know the answer is called a blind test."
+   "problem": "A horse called Clever Hans seemed to do sums. But he was really reading tiny changes in the faces of the people who asked him. In this test you try to find a hidden coin by watching a helper's face. Then you try again when the helper does not know where the coin is. A test where the person giving it does not know the answer is called a blind test.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clever Hans Test: can you read a face?\": 3 steel cups or tumblers, coin, guesser and a helper who sits facing the guesser. For the blind round, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1413,7 +1428,8 @@
      "parent": "A good answer sounds like this. What I think: our dog reads pointing. What I saw: 8 right with pointing, 5 without. Why: dogs watch where people look and point, because they live so closely with us. If your dog did not follow pointing, that is a real result too. Some dogs do and some don't.",
      "context": "This is the last step of the pointing test. You draw your results and compare them with what scientists found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pointing Test: does a dog follow your finger?\": 2 identical steel bowls, small dog treats or bits of dosa, calm dog you know well, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1495,7 +1511,8 @@
      "parent": "A good answer: 'What I think: puppies play to practise. What I saw: 9 chases and 4 play bows. Why: they may be practising without hurting each other, though scientists are not sure why animals play.'",
      "context": "This is the last step of Play Spotters. The child looks at their tally and explains it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Play Spotters\": paper with the five play signs listed on it, animals. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1584,7 +1601,8 @@
      "context": "This is the last step of Be a Jay. The child explains how they remembered.",
      "parent": "A good answer is to hide different things, such as a groundnut, a sweet and a raisin. Then ask your child to find the sweet first. That way they must remember what is where, not only where something is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Jay: hide it, then find it tomorrow\": 8 groundnuts in shells, one room of your home, grown-up who secretly writes down where each one is. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1662,7 +1680,8 @@
      "context": "This is the last step of the Training Game. The child says how it felt and links it to animal learning."
     }
    ],
-   "problem": "Animal trainers teach with rewards. They reward every small step towards what they want. In this game a clap is the reward. The learner must find a secret action, using only claps as clues."
+   "problem": "Animal trainers teach with rewards. They reward every small step towards what they want. In this game a clap is the reward. The learner must find a secret action, using only claps as clues.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Training Game: learning with claps\": 2 or more players, small object. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1741,7 +1760,8 @@
      "parent": "In India, children are often around street dogs. This safety habit matters. Any dog bite or scratch needs washing with soap and water for 15 minutes and a doctor the same day, because of rabies.",
      "context": "This is the last step of Reading a Dog. You practise a safety habit for when a dog seems angry."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Reading a Dog: what are they feeling?\": 4 sheets of paper and a pencil, photos of dogs from a phone or a book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1829,7 +1849,8 @@
      "context": "This is the last step of Brain Line-up. The child says what they now think about brain size."
     }
    ],
-   "problem": "A bigger brain is not always a cleverer one. What matters more is how many neurons are packed into it. Neurons are the tiny cells that pass messages in a brain. Here you line up kitchen things that are the size of four animals' brains. Then you find out which small brain holds a surprising amount."
+   "problem": "A bigger brain is not always a cleverer one. What matters more is how many neurons are packed into it. Neurons are the tiny cells that pass messages in a brain. Here you line up kitchen things that are the size of four animals' brains. Then you find out which small brain holds a surprising amount.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Brain Line-up: is bigger cleverer?\": sesame seed, walnut, lemon, medium cauliflower or a medium papaya. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1909,7 +1930,8 @@
      "context": "This is the last step of Mirror, Mirror. It ends with a big question about knowing yourself."
     }
    ],
-   "problem": "Scientists want to know if an animal understands that the animal in a mirror is themself. So they put a mark on the animal's body, where they can only see it in the mirror. If the animal touches the mark on their own body, they know the face in the mirror is theirs. Here you try the same test on yourself."
+   "problem": "Scientists want to know if an animal understands that the animal in a mirror is themself. So they put a mark on the animal's body, where they can only see it in the mirror. If the animal touches the mark on their own body, they know the face in the mirror is theirs. Here you try the same test on yourself.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mirror, Mirror: who is that?\": mirror, small round sticker or a dot of washable paint. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2082,7 +2104,8 @@
      "parent": "A good follow-up: wear a different cap, or let someone else come out at the same time, and see if the crows behave differently.",
      "context": "This is the last step of Crow Friends. The child explains what the crows learned and plans another test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crow Friends: will the crows learn you?\": steel plate, small handful of plain cooked rice, same bright cap or scarf each day, watch or phone timer, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2168,7 +2191,8 @@
      "think": "Is making a tool a sign of thinking? What else could explain it?",
      "context": "This is the last step of Hook It Like Betty. You compare your tool with Betty's."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hook It Like Betty\": tall plastic bottle with the top cut off by a grown-up, tiny paper bucket made from the bottom of a paper cup, sweet, one pipe cleaner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2250,7 +2274,8 @@
      "kid": "Think of a harder puzzle with two steps. Tell your grown-up how it works, or build it. Make sure the animal can still solve it.",
      "context": "This is the last step of Build a Puzzle Feeder. You design a harder puzzle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Puzzle Feeder\": cardboard egg tray or small boxes, towel or old veshti, paper cups, small treats. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

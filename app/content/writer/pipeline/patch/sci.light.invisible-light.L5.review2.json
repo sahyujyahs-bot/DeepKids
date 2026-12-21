@@ -1,0 +1,15 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The air blocks ultraviolet light, so ultraviolet telescopes must fly in space. Very hot young stars give out a lot of it. AstroSat's Ultra Violet Imaging Telescope looks at galaxies in ultraviolet. Its X-ray instruments watch black holes and neutron stars. All of them look at the same time. So a flare in X-rays can be matched with a change in ultraviolet and visible light at the same moment. In 2020, a team led by Kanak Saha reported extreme ultraviolet light from a galaxy called AUDFs01. The team works at the Inter-University Centre for Astronomy and Astrophysics in Pune. The light left it about 9.3 billion years ago, so it is one of the farthest galaxies seen in this way. On 1 January 2024, India launched XPoSat. It studies how the X-rays from black holes and neutron stars are polarised."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, people thought the sky was only what the eye saw. In 1800 CE, William Herschel put a thermometer beyond the red end of a prism's colours and found it grew warm. So there was light we could not see. In 1932 CE, Karl Jansky found radio waves coming from the Milky Way. In 1937 CE, Grote Reber built a dish in his own backyard and made the first radio maps of the sky. Ruby Payne-Scott, in Australia, helped to show that the Sun gives out radio bursts. A rule against married women in permanent jobs ended her post in 1951. In 1967 CE, Jocelyn Bell found the first pulsar in a long paper chart. In 1962, Riccardo Giacconi's rocket found the first X-ray source beyond the Sun. India built the Ooty telescope in 1970, and the GMRT in the 1990s, led by Govind Swarup. Each step came from a person who looked at an odd signal and would not wave it away."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.13.art",
+   "value": "Two hands rubbing together fast, with small wavy lines of heat."
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.text",
+   "value": "In the kitchen, spin a steel plate flat on a counter and see how it slows down. Notice that the plate gets a tiny bit hotter where it rubs. The movement went into heat."
+  }
+ ]
+}

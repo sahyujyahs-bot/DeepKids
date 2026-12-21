@@ -30,9 +30,9 @@ const { chromium } = require("playwright");
   if (dis.join() !== "false,true,true") bad.push("DeepKids: only Science should be open, got " + dis.join());
   if ((await words(p, '[data-oblvl^="sci:"]')).some((x) => /age/.test(x)))
     bad.push("DeepKids level buttons show an age");
-  await p.click('[data-obtrack="board"]');
+  await p.click('[data-obtrack="board"]:visible');
   same(await rows(p), ["Maths", "English", "Hindi", "Science"], "Board subjects");
-  await p.click('[data-way="unschool"]');
+  await p.click('[data-way="unschool"]:visible');
   if (await p.$(".lvrow")) bad.push("Unschooling still lists subjects");
   // Level sits above the interests, and opening a set does not move the screen away from it
   const order = await p.evaluate(
@@ -109,18 +109,17 @@ const { chromium } = require("playwright");
     `({ days: document.querySelectorAll(".uwdays h3")[0]?.textContent, prep: !!document.querySelector(".uwlist .uw-prep") })`,
   );
   if (nx.days === "Today" || !nx.prep) bad.push("Plan day arrows are wrong: " + JSON.stringify(nx));
-  // the parent prep opens with today and tomorrow shut, and each thing to get is listed once
+  // the parent prep is one page: Today and Tomorrow, with its title shown once
   await p.evaluate("openSheet({ mode: 'uwprep' })");
   const pp = await p.evaluate(
-    `(() => { const d = [...document.querySelectorAll("#sheetBody details")]; return { n: d.length, shut: d.every((x) => !x.open), gather: (document.getElementById("sheetBody").innerText.match(/Gather:/g) || []).length }; })()`,
+    `(() => { const h = [...document.querySelectorAll("#main h1,#main h2,#main h3")].map((x) => x.textContent.trim()); return { title: h.filter((x) => x === "Parent prep").length, days: h.filter((x) => x === "Today" || x === "Tomorrow").length }; })()`,
   );
-  if (pp.n !== 2 || !pp.shut || pp.gather) bad.push("parent prep screen is wrong: " + JSON.stringify(pp));
+  if (pp.title !== 1 || pp.days !== 2) bad.push("parent prep screen is wrong: " + JSON.stringify(pp));
   // the interests sit in a bar, which opens the list
   await p.evaluate("goBack?.()");
   await p.evaluate("tab = 'today'; render()");
   await p.evaluate("document.querySelector('.uwbar').click()");
-  if (!(await p.evaluate("!!document.querySelector('#sheetBody .intbox')")))
-    bad.push("interests bar did not open the list");
+  if (!(await p.evaluate("!!document.querySelector('#main .intbox')"))) bad.push("interests bar did not open the list");
   // the Animations switch in App settings stills the whole app
   await p.evaluate("ACT.stilltoggle({ checked: false })");
   if (!(await p.evaluate("document.documentElement.classList.contains('still') && !document.getAnimations().length")))

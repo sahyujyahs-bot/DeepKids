@@ -1,0 +1,22 @@
+{
+ "unit": "sci.sound.noise-and-ears.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Pitch means how high or low a sound is. A mosquito's whine has a high pitch, and a truck's rumble has a low one. A human ear does not hear every pitch equally well. We hear the pitches of speech best, and very low rumbles poorly. So most sound-level meters are set to copy this. Such a reading is called A-weighted and is written dB(A). India's noise rules use it. A phone has a microphone, and free apps turn a phone into a rough meter. In 2014 two American safety scientists, Chucri Kardous and Peter Shaw, tested many such apps. A few read within about 2 decibels of a proper meter, and many were far off. So a phone is good for comparing one place with another, and poor for proving that a law was broken."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Sound goes into the ear canal and shakes the eardrum, a thin skin like the skin of a drum. Three tiny bones pass the shaking on to the cochlea. It is a coiled tube, the size of a pea, filled with liquid. Along the inside stand rows of hair cells, about 15,000 in each ear. They are named for the tuft of very fine, stiff hairs on top of each cell. A sound makes the liquid move, the movement bends the tufts, and each bent cell sends a signal along a nerve. A quiet sound bends the tufts a little. A loud sound bends them a lot. A very loud sound bends them too far. Tufts go limp, break or fuse together. With enough loud sound, over minutes or over years, the hair cells themselves die."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Hearing never switches off, not even in sleep. That served our ancestors well, because a sound in the night could mean danger. So when a lorry passes at night, your heart beats faster and your blood pressure rises, though you may not wake or remember it. If this happens night after night for years, the body pays. In 2018 the World Health Organization reviewed European studies and advised that road traffic noise outside homes should average below 53 decibels over the day and below 45 at night. It judged the evidence strong that road noise raises the risk of heart disease. India's noise rules, which a later card sets out, allow 55 decibels by day and 45 by night outside a home. That is not far from these values, though the two are measured in different ways."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

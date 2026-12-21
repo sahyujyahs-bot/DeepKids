@@ -31,9 +31,10 @@
     "Your voice starts in your throat, where two small folds vibrate as air passes between them."
    ],
    "one_view": "That sounds begin with vibrations is measured and agreed.",
-   "art": "A drum with grains of rice jumping on the skin, and a blurred rubber band stretched over a box.",
+   "art": "A drum with grains of rice jumping on the skin with small motion lines, and beside it a blurred rubber band stretched over a box being plucked, with small curved arrows to and fro. Labels: drum, rubber band.",
    "context": "This card says what a vibration is, so that the next cards can follow the vibration on its journey.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The shake is passed along by the air, and the air stays where it is",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A row of children holding hands with a squeeze marked travelling along the row, above a drum, a line of air dots and an ear.",
-   "context": "This card explains how a vibration gets from a drum to an ear, and why sound needs air or some other matter."
+   "context": "This card explains how a vibration gets from a drum to an ear, and why sound needs air or some other matter.",
+   "tier": "req"
   },
   {
    "concept": "Sound takes time to travel: about 340 metres each second in air",
@@ -71,7 +73,8 @@
    "one_view": "The speed of sound in air has been measured many times, and scientists agree on it.",
    "art": "A lightning flash far away, a child counting 'one, two, three' on her fingers, and the word 'thunder' arriving after.",
    "context": "This card gives the speed of sound in air and shows how to use it to judge how far away lightning is.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sound travels through solid things, often better than through air",
@@ -94,7 +97,8 @@
     }
    ],
    "art": "Two paper cups joined by a tight string between two children, and below it a child with an ear on a table.",
-   "context": "This card shows that solids carry sound, and explains how a string telephone works."
+   "context": "This card shows that solids carry sound, and explains how a string telephone works.",
+   "tier": "req"
   },
   {
    "concept": "Sound travels through water, faster than through air",
@@ -110,7 +114,8 @@
    "one_view": "The speed of sound in water is measured and agreed.",
    "art": "A river dolphin in brown water sending out curved lines of clicks, with a boat on the surface above.",
    "context": "This card shows that water carries sound well, and why many water animals rely on sound.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sound gets fainter as it spreads, and soft things soak it up",
@@ -123,9 +128,10 @@
     "Cupping a hand behind your ear gathers more of a faint sound, as an elephant's large ear flap does."
    ],
    "one_view": "How sound spreads and is absorbed is measured and agreed.",
-   "art": "Two rooms side by side: a bare room with sound lines bouncing everywhere, and a furnished room with sound lines sinking into curtains and cushions.",
+   "art": "Two rooms side by side: left, a bare room with sound lines bouncing everywhere between hard walls, and right, a furnished room with curtains and cushions where sound lines sink in and fade. Labels: bare room, soft room.",
    "context": "This card explains the two reasons a sound gets fainter: spreading out and being absorbed.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "An echo is a sound that has bounced back",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "A child clapping inside a huge dome with curved arrows going to the wall and coming back, and a bat with curved lines bouncing off a moth.",
-   "context": "This card explains what an echo is, how far the wall must be, and how bats and people use echoes."
+   "context": "This card explains what an echo is, how far the wall must be, and how bats and people use echoes.",
+   "tier": "req"
   },
   {
    "concept": "A bigger shake makes a louder sound",
@@ -161,9 +168,10 @@
     "A megaphone, which is a cone held to the mouth, sends more of the voice in one direction, so the voice sounds louder there."
    ],
    "one_view": "Loudness and how to measure it are agreed among scientists.",
-   "art": "A steel plate tapped gently with small waves, and the same plate struck hard with large waves, with a simple decibel scale beside them.",
+   "art": "A steel plate tapped gently with a small hammer showing small waves, and the same plate struck hard showing large waves, with a simple vertical loudness scale beside them with a low and a high mark.",
    "context": "This card says what makes a sound loud or soft, and names the unit for loudness.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A faster shake makes a higher sound",
@@ -185,8 +193,9 @@
      "explanation": "Musicians name pitches sa, ri, ga, ma, pa, da, ni. The singer chooses where sa sits, and every other note is placed by ear from it. Science counts shakes each second. Music listens for how the notes fit together."
     }
    ],
-   "art": "A mosquito with tight, close waves beside a big drum with wide, slow waves.",
-   "context": "This card says what makes a sound high or low, and shows that pitch and loudness are different."
+   "art": "A mosquito with tight close waves coming from her wings, beside a big drum with wide slow waves coming from its skin. A label fast shake, high sound under the mosquito and slow shake, low sound under the drum.",
+   "context": "This card says what makes a sound high or low, and shows that pitch and loudness are different.",
+   "tier": "rec"
   },
   {
    "concept": "The same sound is heard differently in different places",
@@ -209,7 +218,12 @@
     }
    ],
    "art": "The same child singing in a tiled bathroom with many bouncing lines, and in an open field with lines fading away.",
-   "context": "This card explains why one sound is heard differently in different places: the path changes it."
+   "context": "This card explains why one sound is heard differently in different places: the path changes it.",
+   "tier": "opt",
+   "quiz": [
+    7,
+    12
+   ]
   },
   {
    "concept": "Different beings hear different parts of the same sound",
@@ -232,7 +246,8 @@
     }
    ],
    "art": "One drum in the middle with a child, a bat, an elephant and a snake around the drum, each with a different-sized slice of the sound waves reaching them.",
-   "context": "This card shows that each being senses only part of a sound, and that ears are not the only way to sense it."
+   "context": "This card shows that each being senses only part of a sound, and that ears are not the only way to sense it.",
+   "tier": "rec"
   },
   {
    "concept": "Very loud sound can harm ears, and distance is the best protection",
@@ -247,7 +262,8 @@
    "one_view": "That very loud sound damages the hair cells of the ear is measured and agreed.",
    "art": "A child stepping back from a loudspeaker with palms over both ears, and a small inset of tiny hairs inside an ear.",
    "context": "This card explains how loud sound harms ears and gives the habits that protect them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Is sound the shake, or the hearing of it? People use the word both ways",
@@ -271,8 +287,9 @@
      "explanation": "Mimamsa thinkers held that sound always exists, and that speaking or striking only uncovers it for a while. Nyaya thinkers disagreed. They said that each sound is newly made and then ends."
     }
    ],
-   "art": "A tree falling in an empty forest with wavy lines spreading out, and a large question mark where a listener would stand.",
-   "context": "This card shows that the word 'sound' is used in two ways, and that people have argued about it for a very long time."
+   "art": "A tree falling in an empty forest with wavy lines spreading out from the trunk, and a large question mark where a listener would stand, with a tiny empty footprint on the ground. Soft green colours.",
+   "context": "This card shows that the word 'sound' is used in two ways, and that people have argued about it for a very long time.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -533,7 +550,7 @@
    "term": "Eardrum",
    "meaning": "A thin skin deep in the ear that shakes when a sound reaches it.",
    "example": "When a drum is struck, your eardrum shakes in the same pattern as the drum's sound.",
-   "art": "A drawing of an ear with a thin skin drawn across the ear's inside."
+   "art": "A simple cross-section drawing of an ear with the ear canal and a thin skin stretched across the inside of the canal, marked with an arrow and label eardrum, and small wavy lines entering the canal."
   },
   {
    "term": "Air",
@@ -593,7 +610,7 @@
    "term": "Reflect",
    "meaning": "To bounce back from a surface.",
    "example": "A ball reflects off a wall, and a sound reflects off a hard wall too.",
-   "art": "A ball hitting a wall and bouncing back."
+   "art": "A ball hitting a wall and bouncing back along a dotted line, with a second row of three curved sound lines hitting the wall and coming back as an echo, labels: ball, wall, echo."
   },
   {
    "term": "Echo",
@@ -623,13 +640,13 @@
    "term": "Decibel",
    "meaning": "A unit that measures how loud a sound is.",
    "example": "A whisper is a few decibels and a loud road is many more.",
-   "art": "A scale with a whisper at the bottom and a horn at the top."
+   "art": "A tall vertical scale with a whisper at the bottom marked by a tiny speech bubble and a loud horn at the top with big sound lines, with a few ticks between them. Label: decibels. Simple bold picture."
   },
   {
    "term": "Pitch",
    "meaning": "How high or low a sound is. A faster shake gives a higher pitch.",
    "example": "A mosquito's whine is high pitched and thunder is low pitched.",
-   "art": "A mosquito at the top of a ladder and thunder at the bottom."
+   "art": "A mosquito flying at the top of a tall ladder with fast tight waves coming from her wings, and a thundercloud at the bottom with slow wide waves. Labels: high pitch, low pitch."
   },
   {
    "term": "High",
@@ -647,7 +664,7 @@
    "term": "Path",
    "meaning": "The way a sound takes from where it starts to your ear.",
    "example": "A sound can take the path of the air, a table or a string.",
-   "art": "A drum and an ear with three different lines joining them."
+   "art": "A drum on the left and an ear on the right with three different lines joining them: one straight through the air, one through a long string, one through a block of wood. Labels: air, string, wood."
   },
   {
    "term": "Deaf",
@@ -659,13 +676,13 @@
    "term": "Hearing aid",
    "meaning": "A small device worn at the ear that makes sounds bigger for a person who needs more sound.",
    "example": "A hearing aid helps a grandparent hear the voices at the dinner table.",
-   "art": "A small hearing aid behind an ear."
+   "art": "A side view of an ear with a small hearing aid hooked behind it, with a thin tube going into the ear and small sound lines entering a small microphone on the hearing aid. Label: hearing aid."
   },
   {
    "term": "Hair cells",
    "meaning": "Tiny cells deep in the ear that sense shakes and send signals to the brain.",
    "example": "Hair cells in your ear sense a bell's ring and tell the brain.",
-   "art": "A drawing of tiny hairs bending inside a curled ear shape."
+   "art": "A cross-section drawing of a curled snail-shaped part of the ear with rows of tiny hairs inside bending in one direction under wavy sound lines, with small signal arrows leading out. Label: hair cells."
   },
   {
    "term": "Noise",
@@ -689,7 +706,7 @@
    "term": "Sensor",
    "meaning": "A part of a body or a machine that senses something, such as sound, heat or light.",
    "example": "The ear is a sensor for the shakes in the air.",
-   "art": "An ear with an arrow showing sound going in."
+   "art": "A simple ear drawing with a bold arrow showing sound going into the ear canal, and a small sensor symbol marked at the inner end of the canal. Labels: sound, sensor."
   }
  ],
  "games": [
@@ -720,11 +737,19 @@
      "items": [
       {
        "f": "A mosquito near your ear",
-       "b": "The wings shake very fast. Soft and high."
+       "b": "The wings shake very fast. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A big dhol, struck hard",
-       "b": "The drum skin shakes. Loud and low."
+       "b": "The drum skin shakes. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pin dropped on a tiled floor",
@@ -732,23 +757,43 @@
       },
       {
        "f": "Thunder overhead",
-       "b": "The air shakes in a huge way. Loud and low."
+       "b": "The air shakes in a huge way. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cycle bell, rung once",
-       "b": "The metal shakes fast. Loud and high."
+       "b": "The metal shakes fast. Loud and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cat's purr",
-       "b": "The throat shakes slowly. Soft and low."
+       "b": "The throat shakes slowly. Soft and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A guard's whistle",
-       "b": "The air inside the whistle shakes fast. Loud and high."
+       "b": "The air inside the whistle shakes fast. Loud and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tabla's deep drum, tapped gently",
-       "b": "The drum skin shakes slowly. Soft and low."
+       "b": "The drum skin shakes slowly. Soft and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A long, thick string on a veena, plucked gently",
@@ -756,7 +801,11 @@
       },
       {
        "f": "A short, thin string, plucked hard",
-       "b": "The string shakes fast. Loud and high."
+       "b": "The string shakes fast. Loud and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shout across a playground",
@@ -764,31 +813,59 @@
       },
       {
        "f": "A tap dripping into a steel sink",
-       "b": "Drops make the sink shake. Soft and high."
+       "b": "Drops make the sink shake. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A truck's horn",
-       "b": "The horn shakes the air slowly. Loud and low."
+       "b": "The horn shakes the air slowly. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain on a tin roof",
-       "b": "The roof shakes with many drops. Loud. Either high or low is fine, if you give a reason."
+       "b": "The roof shakes with many drops. Loud. Either high or low is fine, if you give a reason.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby bird's peeping",
-       "b": "The throat shakes fast. Soft and high."
+       "b": "The throat shakes fast. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cow's moo",
-       "b": "The throat shakes slowly. Loud and low."
+       "b": "The throat shakes slowly. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler tapped with a spoon",
-       "b": "The steel shakes. Soft and high."
+       "b": "The steel shakes. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bus engine running while the bus waits",
-       "b": "The engine shakes slowly. Loud and low."
+       "b": "The engine shakes slowly. Loud and low.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clap of two hands",
@@ -796,7 +873,11 @@
       },
       {
        "f": "A stretched rubber band, plucked",
-       "b": "The band shakes fast. Soft and high."
+       "b": "The band shakes fast. Soft and high.",
+       "img": {
+        "src": "media/cards/sound-moves-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1039,7 +1120,8 @@
      "parent": "Hold the bag over a sink or a tray in case of leaks. Ratings are our own and not measurements, and the bag is shorter than the other paths, so do not rank it against them. Pour the water out when you finish.",
      "think": "What else would you test to be surer? Would a machine measure it better than your ears?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a steel spoon tied to the middle of a one metre cotton string, a table edge with a ruler, a sealed zip bag of water, a small piece of tape and a pencil, and a sheet of paper with a results table."
   }
  ],
  "activities": [
@@ -1169,7 +1251,8 @@
      "adult": false,
      "think": "Is there a sound with nothing shaking? How would you find out?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a steel tumbler, a steel spoon, a rubber band, a steel plate and ten rice grains on the plate in five small groups, with small wavy lines drawn near each. Each item easy to tell apart."
   },
   {
    "id": "a2",
@@ -1266,7 +1349,8 @@
      "parent": "A corner may weaken the sound. If it still works, the shake went round the bend with the string.",
      "think": "What else could carry a shake from one cup to the other? What about a wire or a long stick?"
     }
-   ]
+   ],
+   "art": "Flat-lay: two paper cups each with a small hole in the base and a long cotton thread running between them, a pencil, a sheet of paper and a 3 metre length marked with a tape measure. Each item clear."
   },
   {
    "id": "a3",
@@ -1368,7 +1452,8 @@
      "parent": "Crackers and loud music also frighten and hurt many animals. A quiet corner helps everyone's ears.",
      "think": "Who else needs a quiet place, such as a baby, a dog or a person who is ill? How could you help?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a pillow, three sheets of paper with ear-care sketches, crayons in a row, and two small room drawings, a bare bathroom with tiles and a bedroom with bed and curtains. Each item easy to tell apart."
   }
  ],
  "projects": [
@@ -1505,7 +1590,8 @@
      "parent": "A quiet corner does not need new things. Cushions, curtains and a rug can help. Respect others' needs for quiet, too.",
      "think": "If you could make one sound disappear from your map, which would it be? What would you miss?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My sound map: four days of listening\": sheet of plain paper, pencils and crayons, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1625,7 +1711,8 @@
     "Use egg trays on the walls, with the hollows facing in.",
     "Hang the ticking source by a string in the middle, so it touches no wall."
    ],
-   "your_turn": "Design your own quiet place and test it with the same ticking source. Draw it, count the steps and say why you think it works. A different design can be just as good."
+   "your_turn": "Design your own quiet place and test it with the same ticking source. Draw it, count the steps and say why you think it works. A different design can be just as good.",
+   "art": "Flat-lay: an open shoebox with a lid, a wind-up kitchen timer, a pillow cover, newspaper, cotton wool, a sponge and an egg tray in a row, tape, scissors, paper and a pencil. Each item easy to tell apart."
   }
  ],
  "worksheets": [
@@ -2167,7 +2254,8 @@
    ],
    "a": 0,
    "why": "Hard, smooth walls bounce sound back again and again. Soft, thick things soak it up.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2227,7 +2315,8 @@
    ],
    "a": 2,
    "why": "What reaches the ear depends on the path. A door lets low sounds through more easily than high ones.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",

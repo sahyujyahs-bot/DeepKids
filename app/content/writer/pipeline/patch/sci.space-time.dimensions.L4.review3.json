@@ -1,0 +1,10 @@
+{
+ "unit": "sci.space-time.dimensions.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "How long is India's coastline? The answer depends on the ruler. Measure with a long ruler and you skip over the small bays. Measure with a shorter one and the length goes up. For decades India's coast was given as about 7,500 kilometres. When the National Hydrographic Office and the Survey of India measured it again, with a different scale and method, the official figure rose to about 11,100 kilometres. The coast had not grown. In 1967 Benoit Mandelbrot explained what is going on. A coastline is more than a one-dimensional line and less than a two-dimensional surface. Using an idea from Felix Hausdorff in 1918, he gave such shapes a dimension between 1 and 2."
+  }
+ ]
+}

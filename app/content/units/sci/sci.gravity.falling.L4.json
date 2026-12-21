@@ -56,7 +56,7 @@
    "term": "Inertia",
    "meaning": "The way a moving thing keeps moving, and a still thing stays still, unless something pushes or pulls it.",
    "example": "You lurch forward when a bus brakes, because your body keeps moving forward.",
-   "art": "Passengers in a bus all leaning forward as the bus brakes."
+   "art": "PERSON: Side view of a bus braking, with arrows at the wheels pointing back and several seated passengers leaning forward, a curved arrow at their heads pointing ahead. Label: 'inertia'. Simple figures."
   },
   {
    "term": "Path",
@@ -131,7 +131,8 @@
       "value": 40
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Terminal speed: the air pushes back harder the faster you fall",
@@ -145,7 +146,8 @@
    ],
    "perspectives": [],
    "art": "A skydiver lying flat with a long arrow down for her weight, an equal arrow up for the push of the air, and the words steady speed beside her.",
-   "context": "Why does a raindrop not hit like a bullet? This card explains how the air sets a top speed for anything that falls."
+   "context": "Why does a raindrop not hit like a bullet? This card explains how the air sets a top speed for anything that falls.",
+   "tier": "req"
   },
   {
    "concept": "A heavier thing of the same shape has a higher top speed",
@@ -159,7 +161,8 @@
    ],
    "perspectives": [],
    "art": "One paper cup and a stack of four paper cups falling side by side, with the stack ahead of the single cup.",
-   "context": "In a vacuum, heavy and light things fall together. This card explains when the air changes that answer."
+   "context": "In a vacuum, heavy and light things fall together. This card explains when the air changes that answer.",
+   "tier": "rec"
   },
   {
    "concept": "Sideways speed and falling are separate",
@@ -173,7 +176,8 @@
    ],
    "perspectives": [],
    "art": "A girl walking along a line of tape and letting go of a ball, with dots showing the ball landing ahead of the spot below her hand.",
-   "context": "Where does a ball land when you let go of it while walking? This card explains why it lands ahead of your hand."
+   "context": "Where does a ball land when you let go of it while walking? This card explains why it lands ahead of your hand.",
+   "tier": "req"
   },
   {
    "concept": "Why a ball tossed up in a moving train comes back to your hand",
@@ -187,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A girl on a train seat tossing a lime straight up, with a dotted line showing the lime moving forward with the train and landing in her hand.",
-   "context": "A ball tossed up in a moving train comes back to your hand. This card explains why, and what it tells us about the Earth."
+   "context": "A ball tossed up in a moving train comes back to your hand. This card explains why, and what it tells us about the Earth.",
+   "tier": "rec"
   },
   {
    "concept": "The old argument about a turning Earth",
@@ -209,7 +214,8 @@
     }
    ],
    "art": "Two astronomers on a stone terrace arguing, one pointing at a boat moving across a river and the other pointing at a bird leaving a nest.",
-   "context": "Long before trains, Indian astronomers argued about whether the Earth turns. This card explains the argument and what was missing from it."
+   "context": "Long before trains, Indian astronomers argued about whether the Earth turns. This card explains the argument and what was missing from it.",
+   "tier": "opt"
   },
   {
    "concept": "Movement energy: twice the speed, four times the dent",
@@ -223,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "A marble above a slab of soft dough at three heights, with a small, a medium and a deep dent beneath, and the speeds 1, 1.4 and 2 beside them.",
-   "context": "Why does a fall from higher up hurt so much more? This card explains how speed and the strength of a hit are linked."
+   "context": "Why does a fall from higher up hurt so much more? This card explains how speed and the strength of a hit are linked.",
+   "tier": "rec"
   },
   {
    "concept": "Why a mouse can fall and a horse cannot",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A mouse, a cat and a horse falling beside a tall wall, with a tiny puff at the mouse's landing and a large crash at the horse's landing.",
-   "context": "Small animals survive falls that would break big ones. This card explains why, using weight and the push of the air."
+   "context": "Small animals survive falls that would break big ones. This card explains why, using weight and the push of the air.",
+   "tier": "rec"
   },
   {
    "concept": "Falling stars: a fall from space",
@@ -250,7 +258,8 @@
    ],
    "perspectives": [],
    "art": "A night sky over a Chennai rooftop with a bright shooting star streak and a faint glowing trail of squeezed hot air behind it.",
-   "context": "A shooting star is a fall from space. This card explains why it glows, using the push of the air."
+   "context": "A shooting star is a fall from space. This card explains why it glows, using the push of the air.",
+   "tier": "opt"
   },
   {
    "concept": "Falling on other worlds",
@@ -292,7 +301,8 @@
       "emoji": "🪐"
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -850,7 +860,8 @@
      "parent": "Listen first. Then say: the air pushes harder the faster a thing falls. A heavier stack must go faster before the push of the air matches its weight. So it has a higher top speed. Four times the weight gives only about twice the top speed. That is why the stack of four falls faster, but not four times faster.",
      "context": "This is the last step of the Liner Stacks test. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Liner Stacks: does a heavier stack fall faster in air?\": 5 paper cupcake or muffin liners, masking tape, phone with a stopwatch, grown-up who can reach about 2 metres up, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1009,7 +1020,8 @@
      "parent": "Listen first. Then say: the ball was moving forward with your hand before you let go. Letting go took away the hold of your hand, but not the forward speed. The fall from shoulder height takes about half a second whatever your pace. So the ball lands about as far ahead of the mark as you walk in half a second.",
      "context": "This is the last step of the Walking Drop. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Walking Drop: where does a ball land if you drop it while walking?\": ball of soft atta dough or modelling clay, masking tape or chalk, about 10 sticky notes or small squares of paper, tape measure or a ruler, phone stopwatch, clear dry floor at least 5 metres long, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1150,7 +1162,8 @@
      "parent": "Listen first. Then say: a marble dropped from 4 times the height lands with twice the speed. In the 1720s, a scientist named Willem 's Gravesande dropped balls into clay, and found that twice the speed made a dent about 4 times as deep. Emilie du Chatelet used this to argue that the strength of a hit grows with speed times speed. Dough is softer and springs back, so in your tray the 40 centimetre dent will probably be about 1.5 to 4 times the 10 centimetre one, not exactly 4. That is normal: real soft things do not follow the neat rule. The sure result is that a faster hit digs deeper. Look for the trend.",
      "context": "This is the last step of Dents in Dough. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dents in Dough: does a faster hit dig deeper?\": heavy glass marble, about 5 cups of atta and some water, tray or thali, 30 centimetre ruler, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1251,7 +1264,8 @@
      "parent": "Listen first. Then say: the ball already moved forward with you before you tossed it. Gravity pulls it down but does not take the forward speed away. If the train braked while the ball was up, the ball would keep its old forward speed and land a little ahead of your hand.",
      "context": "This is the last step of Toss on the Move. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Toss on the Move: does a tossed ball come back to your hand?\": soft ball, clear room or corridor about 5 metres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1349,7 +1363,8 @@
      "parent": "The numbers are about 0.17 for the mouse, 0.33 for the cat and 0.5 for the horse. The air can only push on the outside. A bigger animal has more weight for every bit of outside, so she must fall faster before the push of the air equals her weight. That is why her top speed is higher. If you want to go further, notice that each number is the width of the cube divided by 6. So a cube 10 cubes wide, standing for an elephant, would have a weight of 1000 cubes and 600 outside faces. That is about 1.67 cubes of weight for each outside face.",
      "context": "This is the last step of Cube Animals. You compare the three animals."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cube Animals: a mouse, a cat and a horse made of cubes\": 27 identical cubes: sugar cubes, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1457,7 +1472,8 @@
      "parent": "Listen first. Then say: a swinging washer is falling too. The string stops it falling straight down, so it swings along a curve instead. Heavy and light things fall at the same rate, and they swing at the same rate too. The length of the string decides the swing. A story says Galileo, aged 19, watched a lamp swing in the cathedral at Pisa and timed it with his pulse. His student Viviani told the story, and historians doubt some of its details.",
      "context": "This is the last step of Swings. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swings: does a heavy swing swing faster?\": about 1.2 metres of thin string or strong thread, 3 washers or steel nuts, masking tape, phone with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1595,7 +1611,8 @@
      "parent": "Listen first. Then say: the ball fell farther in every set of five frames, so it was speeding up. The pull of the Earth is steady, so the speeding up is steady. The number you found is close to 9.8 metres a second every second.",
      "context": "This is the last step of Falling on Video. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Falling on Video: find how fast a ball speeds up\": phone that can film video, bright ball that stands out from the wall, tape measure of 2 metres, masking tape, plain wall, phone gallery that can step through a video one frame at a time, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1701,7 +1718,8 @@
      "parent": "The marble leaves the table at a different sideways speed from each mark. The fall from the table takes the same time, because gravity pulls down in the same way. A faster marble travels farther in that time. A higher table gives a longer fall, so the marble lands farther away.",
      "context": "This is the last step of Marble to the Cup. You explain how you chose."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Marble to the Cup: hit a hidden target\": marble or a small steel ball, 30 centimetre plastic ruler with a groove down the middle, 3 or 4 books, table edge and a clear floor, plastic cup or a katori, masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

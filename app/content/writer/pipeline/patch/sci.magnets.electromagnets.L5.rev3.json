@@ -1,0 +1,10 @@
+{
+ "unit": "sci.magnets.electromagnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0.item",
+   "value": "the foil strip, pencils, books, cells, two bulbs and switch from the foil test"
+  }
+ ]
+}

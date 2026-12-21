@@ -1,0 +1,30 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Your band scale reads 1.4 newtons for 150 millilitres of water, which should be about 1.5. What error does it have? What does a reading of 2.0 newtons then mean?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Stretch the band and the hair elastic only a little. Keep every face away from the line of the band, because a snap can hurt an eye. Each thing pushes back against the change. A spoon bends too, but far too little for you to see."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Use a chain of bands for the light things, adding 10 millilitres at a time. Use a bundle of bands side by side for the heavy things."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Use thin bands, never stretched to more than double, and stand to one side. A snap can hurt an eye: stand clear of the line of the band. Check for a latex allergy first, and pick up every broken piece at once."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: stretch, newton, the rule, graph, both ways, the balance, marking, checking, limits, rubber, creep, weight, wires, solids, atoms, energy, history, the open question). Written on paper and not yet tried by a person. The Band Balance uses a wide rubber band, a small plastic cup, water and a ruler, with no flame, no mains electricity and no hot water. Bands differ a lot, so every number given for a band is a guide only. Earlier fact checks (11 Dec 2026) confirmed the anagram ceiiinosssttuv (14 letters), Hooke 1676 and 1678, Young 1807, the Legal Metrology Act 2009, Sona Sutta AN 6.55 and Tao Te Ching 76. New in this pass and still to check: see verify. Fact check 12 Dec 2026: 9 verify items checked. Fine: sthitisthapaka as one of three kinds of samskara in Prashastapada's Padarthadharmasamgraha (Sanskrit text and Sanskrit dictionaries agree; bow and bent branch are his examples; Prashastapada about the 4th to 6th century CE); Hooke's letters to Newton of 1679 to 1680 on an inverse-square pull (Oxford DNB, Trinity College archive); no portrait of Hooke is known (Royal Society); Huygens' 1675 spring watch made in Paris by Thuret and Hooke's earlier claim (Oxford DNB, Antiquarian Horology); equator gravity difference by calculation. Softened: Sona's bleeding feet removed (not in AN 6.55); wootz sword wording; the nylon and cotton thread comparison; Sthitisthapaka now described as a kind of samskara. Still to check: the Tamil word and the Telangana wootz line, and the home trials. Reviewed 12 Dec 2026: 'step' replaced by plain words, eye warning added for stretched bands, two worksheet items made fresh (one repeated a quiz item)."
+  }
+ ]
+}

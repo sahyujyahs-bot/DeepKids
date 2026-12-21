@@ -1,0 +1,15 @@
+{
+ "unit": "sci.health.how-diseases-spread.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "Mary Mallon never felt ill yet passed typhoid germs to others. Why is counting only sick people not enough?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The earliest known cases cluster around one market where live wild mammals were sold, and virus traces were found on stalls that held them. Related viruses live in wild bats, and earlier coronavirus outbreaks came through animals sold for food. In 2025 a World Health Organization advisory group said that the evidence pointed more towards an animal origin. The group could not settle the question, because some information had never been shared."
+  }
+ ]
+}

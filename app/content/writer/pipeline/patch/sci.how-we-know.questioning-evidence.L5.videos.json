@@ -1,0 +1,38 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How To Spot Pseudoscience",
+    "channel": "Seeker",
+    "mins": 3,
+    "youtube": "gaDvroATyjw",
+    "why": "To see the warning signs that help tell tested science from claims that only look like science."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Placebo Effect, Control Groups, and the Double Blind Experiment (3.2)",
+    "channel": "Simple Learning Pro",
+    "mins": 4,
+    "youtube": "GMqrOdCx4Yg",
+    "why": "To see why a double-blind test keeps both the tester and the person from knowing who got the real treatment."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Scientists Build Consensus: Crash Course Scientific Thinking #5",
+    "channel": "CrashCourse",
+    "mins": 11,
+    "youtube": "9wSAeV0xX0M",
+    "why": "To see how scientists reach agreement over time through argument, testing and disagreement."
+   }
+  }
+ ]
+}

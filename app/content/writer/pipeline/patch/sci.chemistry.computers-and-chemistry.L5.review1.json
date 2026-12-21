@@ -1,0 +1,186 @@
+{
+ "unit": "sci.chemistry.computers-and-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Explain the score and do two tries together. Draw each fold and its score. A point goes to each pair of dark counters that touch sides and are not neighbours in the chain."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "Players who tie in a round share the points. After 3 rounds the player with the most points wins. If the totals tie, turn over a fourth card as a tie-breaker, and a fifth if needed, until one player is ahead. If the cards run out, share the win."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "The unused cards wait as tie-breakers. If you want a longer game, shuffle all 6 cards after 3 rounds and play 3 more. No card is drawn twice in one game, so a round always ends."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.parent",
+   "value": "Ties are likely with a short chain, so a tie-break card is kept ready. The best possible score is 4 for four of the chains, 3 for one and 2 for another, so a score of 2 or 3 can still match the best. This shows how a good guess and a checked best are different."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Why is a circuit board a good place to look for gold?",
+    "a": "It has gold on its fingers."
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A list gives the kind and the position of every atom in a molecule. What does the program still need before it can move the atoms?",
+    "opts": [
+     "Which element each atom is",
+     "Where each atom sits",
+     "How many atoms there are",
+     "The rules for how the atoms push and pull on each other"
+    ],
+    "a": 3,
+    "why": "The list is only a model. Rules turn the numbers into new numbers, and the result is only as good as the rules.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Why are ball-and-spring models not enough to show a bond breaking?",
+    "opts": [
+     "Bonds are made of electrons, and springs do not snap and rejoin",
+     "Atoms have no bonds",
+     "Springs are too heavy",
+     "Computers cannot add"
+    ],
+    "a": 0,
+    "why": "For reactions the electrons must be calculated, and electrons follow quantum rules. That makes the sums grow very fast.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "A search that changes one bend at a time and keeps any better fold can get stuck. Why?",
+    "opts": [
+     "Counters wear out",
+     "Squared paper is too small",
+     "A fold can beat all its neighbours and still not be the best of all",
+     "Dark counters repel each other"
+    ],
+    "a": 2,
+    "why": "A fold with no better neighbour is not always the best fold. Only checking every fold, or being given the answer, settles it.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "The paper that describes AlphaFold 2 has more than thirty authors, and the 2024 prize named three people. What does this show?",
+    "opts": [
+     "Prizes always name everyone",
+     "Credit for a discovery can be spread over many more people than a prize names",
+     "The program was written by one person",
+     "The data bank did not matter"
+    ],
+    "a": 1,
+    "why": "The program learned from shapes that thousands of experimenters measured and shared. A prize can name only a few people.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "In the contest called CASP, predictors get proteins whose shapes are measured but not yet published. Why?",
+    "opts": [
+     "The proteins are easier",
+     "Nobody can find the proteins",
+     "To keep the contest short",
+     "So that nobody can peek at the answer"
+    ],
+    "a": 3,
+    "why": "A blind test is how a strong claim is checked fairly. It keeps predictors honest.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "For a long chain, which way of looking for a good fold is wiser?",
+    "opts": [
+     "Use clues, such as moving the dark counters together, and change one bend at a time",
+     "Try every fold in turn",
+     "Wait for luck",
+     "Ask for the answer card"
+    ],
+    "a": 0,
+    "why": "A real protein chain has far too many folds to try one by one, so every method needs clues.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A program picked a molecule called halicin, and it then killed bacteria in dishes and in mice. Which step turned the prediction into knowledge?",
+    "opts": [
+     "Testing it on the real bacteria",
+     "Giving it a name",
+     "A news report",
+     "Running the program again"
+    ],
+    "a": 0,
+    "why": "A prediction becomes knowledge when someone tests it on the real thing. Many more tests in people are still needed for a medicine.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "In the 1960s Sol Spiegelman copied a virus's RNA in a test tube, round after round, keeping the fastest copies. The RNA became short and fast. What does this show?",
+    "opts": [
+     "Molecules decide to hurry",
+     "RNA cannot be copied",
+     "Copies can change over rounds when the fastest are kept",
+     "Viruses are not made of RNA"
+    ],
+    "a": 2,
+    "why": "Copying with a choice of the fastest copies changes the molecule over time, with no plan. It is a small model of evolution.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Designers who support the 'right to repair' say that the best e-waste is a device that was mended. What does this ask of makers?",
+    "opts": [
+     "To make devices that cannot be opened",
+     "To build things so that a battery or a screen can be replaced, and to supply parts",
+     "To sell a new device every year",
+     "To stop making batteries"
+    ],
+    "a": 1,
+    "why": "A device that is mended keeps its atoms in use longer. It also keeps work for repairers like the stall owner in the story.",
+    "outcome": 6
+   }
+  }
+ ]
+}

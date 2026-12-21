@@ -1,0 +1,57 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tamil cloud words mugil, kondal, ezhili, kaar and their senses.",
+    "Kalidasa, Meghaduta: the unit says only 'near the start of the poem' for the cloud as a meeting of smoke, light, water and wind; the verse number was not confirmed.",
+    "Bergeron's frosted-trees fog story is told in many histories but the original source was not found.",
+    "Varahamihira's Brihat Samhita sayings on clouds and rain months ahead (the exact days were removed from the unit).",
+    "Lamarck's French cloud names in 1802.",
+    "Namib beetle fog-basking; fog nets in Morocco and Chile; fog drip under Nilgiris and Palani shola trees.",
+    "Titan methane rain and Cassini darkening; Mars Orbiter Mission cloud pictures.",
+    "Lindzen's iris idea 2001 and the CERN CLOUD cosmic-ray result as worded in the challenging view.",
+    "Anna Mani's instrument work from the 1950s.",
+    "Height bands as rounded for this unit: low below about 2 km, middle about 2 to 7 km, high above about 7 km.",
+    "Cumulonimbus tops of 12 to 16 km over India; Ooty and Coimbatore heights; Kochi July dew point of about 25 degrees."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The main investigation is designed to need no flame, no hot water and no thermometer. It compares steel tumblers of tap water, half tap and half fridge water, and ice water, and times when fog first appears on each. The result depends on the day's dampness, which is the point. In very dry air (a North Indian winter, or an air-conditioned room) even ice water may not fog. The backup is to do the test in a bathroom a few minutes after someone has bathed, or in the kitchen after cooking. The deep truth refers to wiping the fog and watching it return, so the investigation must include that step. Thunder safety is mentioned once. No family shape is assumed in any card.\n\nFact check 8 Dec 2026: 26 specific claims checked by web search (Howard, Aitken, Simpson and Riehl, Schaefer, CAIPEEX IV, US National Research Council 2003, Bear and Thomas, Sands 1982, asperitas and the Cloud Atlas, Chandogya 5.10.5 to 5.10.6, Thirukkural 12, Agumbe and Mawsynram rainfall, and others). 20 were fine, 1 corrected (Cloud Atlas wording, in review), 5 softened (NRC 'fifty years', Varahamihira's six and a half months, Bergeron's trees, the CLOUD result, Lamarck wording), 0 removed. 11 items are left unverified, listed above."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "The panel reviewed decades of trials and found no convincing proof that seeding reliably adds rain over a region. Clouds differ so much from one another that a small gain is hard to tell from chance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Long before the cloud names, farmers and sailors read the sky. About 1,500 years ago in Ujjain, the astronomer Varahamihira wrote the Brihat Samhita. Several of its chapters are about clouds and rain. He describes clouds by colour, shape and the direction they come from. He says that clouds seen in the cool months are a sign of rain many months later. Some old signs agree with what is now known. A ring round the Moon does often come a day before rain, because it shows high ice cloud ahead of a rain system. Many other signs have never been checked against records."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "A cloud lasts minutes to hours, and the air over a place is replaced within days. So signs can reach a day or two ahead. A link across many months has not been found in rainfall records. Old sayings can be tested one by one against rain records, and a few of them hold up for a day or two ahead."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.q",
+   "value": "A ring round the Moon often comes before rain. A sign seen many months ahead has not been found in the records. How should we decide which old weather signs to trust?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Wegener worked out that ice and supercooled water cannot rest together. Bergeron, a Swedish meteorologist working in Norway, is said to have noticed that fog among trees thinned when the trees were frosted. He proposed that all real rain begins as ice. Findeisen then worked out the sums for it."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The same experiment found the effect too small to explain much change in cloud cover. Cloud records do not follow the rise and fall of cosmic rays."
+  }
+ ]
+}

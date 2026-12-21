@@ -60,7 +60,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we need food and drink.",
-   "art": "A banana-leaf meal with rice, sambar, a vegetable, curd and a tumbler of water, with a child's healed knee in the corner."
+   "art": "A banana-leaf meal with rice, sambar, a vegetable, curd and a tumbler of water, with a child's healed knee in the corner.",
+   "tier": "req"
   },
   {
    "concept": "Your body needs water every day",
@@ -74,7 +75,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we drink water every day.",
-   "art": "A simple drawing of a child with blue arrows: water going in from a tumbler, and coming out as sweat on the skin and mist from the mouth."
+   "art": "A simple drawing of a child with blue arrows: water going in from a tumbler, and coming out as sweat on the skin and mist from the mouth.",
+   "tier": "req"
   },
   {
    "concept": "Some water comes in your food",
@@ -88,7 +90,8 @@
    ],
    "perspectives": [],
    "context": "This card says where water hides in our food. It goes with the squeeze test.",
-   "art": "A cucumber cut open, with tiny drops on the cut face, next to a bowl of cooked rice and a heap of dry murmura."
+   "art": "A cucumber cut open, with tiny drops on the cut face, next to a bowl of cooked rice and a heap of dry murmura.",
+   "tier": "rec"
   },
   {
    "concept": "Why we like the foods we like",
@@ -114,7 +117,8 @@
     }
    ],
    "context": "This card is about the foods we like, and why our likes can change.",
-   "art": "A small child tasting a tiny piece of karela with a thoughtful face, while a grown-up smiles at her."
+   "art": "A small child tasting a tiny piece of karela with a thoughtful face, while a grown-up smiles at her.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -443,7 +447,8 @@
      ],
      "parent": "Keep the squeezed foods for eating only if the hanky and hands were clean. Otherwise eat the leftover unsqueezed pieces."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Squeeze Test: which foods have water inside?\": piece of cucumber, piece of watermelon, piece of ripe banana, cooked rice, plain biscuit, roasted chana, clean. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -508,7 +513,8 @@
      "kid": "Guess which has the most water. Squeeze a piece of each over your palm. Which gave the most drops?",
      "parent": "Children often eat more of a food they have touched and chosen themselves."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Feely Bag: guess the fruit or vegetable\": cloth bag, 5 fruits and vegetables from the kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -591,7 +597,8 @@
      "kid": "Eat your salad! Which part is crunchy? Which is juicy? Which is sour?",
      "parent": "If your child does not like one part, that is fine. They can taste a tiny bit and leave the rest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Kosambari: a crunchy salad from Karnataka\": split yellow moong dal, cucumber, carrot, half a lemon, bowl and a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -663,7 +670,8 @@
      ],
      "parent": "There is no right number. You will drink more on hot days. Food gives some water too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Water Tumbler: drops on a chart\": sheet of paper and crayons, your own tumbler or bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -959,27 +967,51 @@
       },
       {
        "f": "You drank a tumbler of water.",
-       "b": "Put in 2 beans."
+       "b": "Put in 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drank a glass of buttermilk.",
-       "b": "Put in 2 beans."
+       "b": "Put in 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drank coconut water.",
-       "b": "Put in 2 beans."
+       "b": "Put in 2 beans.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate slices of cucumber.",
-       "b": "Put in 1 bean."
+       "b": "Put in 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate a big piece of watermelon.",
-       "b": "Put in 1 bean."
+       "b": "Put in 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate curd rice.",
-       "b": "Put in 1 bean."
+       "b": "Put in 1 bean.",
+       "img": {
+        "src": "media/cards/healthy-food-L1-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You ate a biscuit.",
@@ -1182,7 +1214,8 @@
      ],
      "parent": "Many children go from yuck to okay over ten tastes, and some reach nice. Some do not change, and that is a real result too. Everyone has a few foods they never come to like."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Tiny Tastes: can I learn to like a food?\": one food your family often eats that your child does not like yet, sheet of paper with 10 empty circles drawn on it, pencil or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1257,7 +1290,8 @@
      "kid": "Was your tiffin good at lunch? What would you change?",
      "wait": "Pack it on a real school or outing day."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a steel tiffin box and a water bottle, a sheet of paper and a pencil, and foods from the kitchen: a roti, cucumber slices, a banana and curd in a small katori."
   }
  ],
  "worksheets": [

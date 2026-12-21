@@ -1,0 +1,50 @@
+{
+ "unit": "sci.story-of-universe.big-bang.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "On the way to helium, a proton and a neutron first join as deuterium. Almost all of it is then used up to make helium. How much is left over depends sharply on how crowded the ordinary matter was. More crowding means more collisions and less deuterium left. Stars only destroy deuterium and never make it. So whatever deuterium exists is a leftover from the first minutes. In the 1990s David Tytler and Scott Burles measured it in far gas clouds that have hardly been touched by stars. They found about 3 deuterium atoms for every lakh of hydrogen. From that number, ordinary matter makes up about 5 parts in 100 of the universe. The leftover glow gives the same 5, by a wholly separate route."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "After the age crisis, astronomers wanted clocks that do not use the expansion at all. One clock is the stars. A star's mass sets how long its fuel lasts, so the oldest star clusters can be dated from which stars have burned out. They come out at about 1,200 to 1,400 crore years. A second clock is radioactive atoms. In 2001 Roger Cayrel's team found uranium in a very old star and measured how much had decayed. They got about 1,250 crore years, give or take about 300 crore. The third clock is the expansion, read from the leftover glow. It gives about 1,380 crore years. The stars are a little younger than the universe, as they must be."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "After the glow set out, the universe went dark for about 10 to 20 crore years. No stars existed yet. Hydrogen gas gives out a faint radio signal, and the first stars should have changed that signal in a known way. In 2018 a team led by Judd Bowman, with an antenna in the Australian desert, reported the change. It was twice as deep as any theory allowed. Some physicists said dark matter must have cooled the gas. At the Raman Research Institute in Bengaluru, Saurabh Singh, Ravi Subrahmanyan and their team built an antenna called SARAS 3. In 2020 they floated it on lakes in Karnataka, where the water beneath is the same all through. In 2022 they reported that the earlier dip was ruled out at about 95 per cent confidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The glow has slightly hotter and cooler spots. Physicists can work out how wide the commonest spots really were when the light set out. They also know how far the light has travelled. So each spot is one side of a huge, thin triangle with us at the tip. On a flat sheet such a triangle has one fixed angle at its tip. In space curved like a ball, the spot would look bigger. In space curved like a saddle, it would look smaller. In late 1998 a telescope called BOOMERanG hung from a balloon and circled Antarctica. It measured the spots at about one degree across. That is what flat space gives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The evidence in this lesson reaches back to about one second, and with less certainty to a tiny fraction of a second. Earlier than that, there are only proposals. The Class 4 lesson lists four of them. Can any be tested? In 2010 Roger Penrose and Vahe Gurzadyan reported faint rings in the leftover glow. They read them as marks from a universe before ours. Three other teams found that an ordinary sky makes such rings by chance. In 2011 Hiranya Peiris and colleagues searched the glow for bruises left by collisions with other universes, and found no conclusive ones. So far the sky has given no sign of a 'before'. Time, too, is a word that science uses without a final definition, so even the question may need rewording."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "A 2003 proof by Arvind Borde, Alan Guth and Vilenkin shows that a universe that has been expanding on average cannot reach back for ever. Some other physics must describe its edge. He suggests the universe may have arisen from no space and no time at all, by the rules of quantum physics."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "A universe that shrank slowly and then bounced would also be even and flat. It predicts almost no twisting pattern. So finding the pattern would count against such a bounce, and not finding it would leave the bounce standing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.who",
+   "value": "Some historians of cosmology"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "The SARAS 3 experiment from Bengaluru, floating on water, did not find it. Other analysts argued that a small fault in the antenna's surroundings could produce such a dip."
+  }
+ ]
+}

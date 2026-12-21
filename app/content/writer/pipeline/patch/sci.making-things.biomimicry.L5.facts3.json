@@ -1,0 +1,33 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.3",
+   "value": "In 2001 in New York, rescue teams that included Robin Murphy sent small robots on tracks into the rubble of fallen towers. It was the first recorded search of that kind, and the tracks often jammed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A propeller is noisy, stirs up the water and can cut whatever it strikes. A swinging tail is quiet and gentle. In the middle of the 1990s a team at the Massachusetts Institute of Technology, with David Barrett and Michael Triantafyllou, built RoboTuna. It was a metal skeleton in a stretchy skin that swung its tail as a tuna does, built to measure how well such swimming works. In 2018 a team led by Robert Katzschmann and Daniela Rus, also at that institute, went further with SoFi, a soft robot fish. SoFi's tail is rubber with two hollow chambers. A pump pushes water into one chamber and then the other, and the tail bends left and right. SoFi swam among coral reefs in Fiji, as deep as 18 metres. Reef fish swam close by and did not flee."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Their thread was still much weaker than real dragline."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5 (needs a reader of the text).",
+    "Rising's 2017 thread against real dragline: the paper's strength figure was not read (believed to be about a sixth of dragline), so the text now says only 'much weaker'. Check the 2017 paper."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 17 confirmed, 1 corrected, 3 softened, 2 left."
+  }
+ ]
+}

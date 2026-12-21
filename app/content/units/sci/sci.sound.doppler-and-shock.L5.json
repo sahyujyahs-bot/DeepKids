@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That pitch follows the frequency arriving at the ear has been measured since the 1800s and is agreed.",
    "art": "An ear with evenly spaced curved lines arriving at it, and a small counter beside the ear reading '440 each second'.",
-   "context": "This card reminds the child what pitch is and makes the key point that the count is made at the listener's ear."
+   "context": "This card reminds the child what pitch is and makes the key point that the count is made at the listener's ear.",
+   "tier": "req"
   },
   {
    "concept": "Sound leaves a moving thing at the speed the air allows, not faster",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A moving train and a parked train each with a horn, and one curved sound line leaving each horn with the same label '343 metres per second'.",
-   "context": "This card removes the assumption that a moving source throws its sound forward faster, which the next card depends on."
+   "context": "This card removes the assumption that a moving source throws its sound forward faster, which the next card depends on.",
+   "tier": "req"
   },
   {
    "concept": "A moving source squeezes its waves together in front and stretches them out behind",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "This is geometry that can be seen directly in water and measured for sound.",
    "art": "A top view of a moving dot with circles drawn around the places where each wave began, the circles crowded on the right where the dot is heading and far apart on the left.",
-   "context": "This card gives the one picture that explains the Doppler effect: crowded waves ahead, stretched waves behind."
+   "context": "This card gives the one picture that explains the Doppler effect: crowded waves ahead, stretched waves behind.",
+   "tier": "req"
   },
   {
    "concept": "How big is the change? An ambulance at 72 kilometres per hour shifts its note by about two harmonium keys",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "This sum has been checked against measurements many times and is used every day in engineering.",
    "art": "A harmonium keyboard with two keys marked, two apart, joined by a downward arrow, and above it an ambulance with '1,062' written ahead of it and '945' behind.",
-   "context": "This card puts numbers on the effect, so the child can see how the speed of the source sets the size of the drop."
+   "context": "This card puts numbers on the effect, so the child can see how the speed of the source sets the size of the drop.",
+   "tier": "req"
   },
   {
    "concept": "The siren never changes: the note is high and steady while it comes, and drops as it passes",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "Recordings of passing sirens show exactly this pattern, and the sums predict it.",
    "art": "A graph-like strip with a flat high line, a short downward slope in the middle marked 'passing', and a flat low line, drawn above a road with an ambulance at three positions.",
-   "context": "This card corrects the common belief that the pitch climbs as a vehicle approaches. Take a 1,000 hertz siren coming at 72 kilometres per hour. A listener hears one steady 1,062 hertz until it passes, and then one steady 945. The card also separates pitch from loudness."
+   "context": "This card corrects the common belief that the pitch climbs as a vehicle approaches. Take a 1,000 hertz siren coming at 72 kilometres per hour. A listener hears one steady 1,062 hertz until it passes, and then one steady 945. The card also separates pitch from loudness.",
+   "tier": "req"
   },
   {
    "concept": "A moving listener hears a shift too, and for sound it matters who is moving through the air",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "The two cases have been measured and the small difference between them is as the sums predict.",
    "art": "A train window with a child's ear at it, a still bell beside the track, and evenly spaced rings from the bell that the train is running into.",
-   "context": "This card shows that a moving listener also hears a shift, and that for sound the air decides whose motion counts."
+   "context": "This card shows that a moving listener also hears a shift, and that for sound the air decides whose motion counts.",
+   "tier": "opt"
   },
   {
    "concept": "The Doppler effect happens to every kind of wave, and for light it changes the colour",
@@ -140,7 +146,8 @@
     }
    ],
    "art": "A strip of rainbow colours from red to violet, and above it two identical stars with wave lines, the one moving right having closer waves tinted blue on its right side and wider waves tinted red on its left.",
-   "context": "This card carries the idea from sound to light, and tells honestly that Doppler's own first use of it was wrong."
+   "context": "This card carries the idea from sound to light, and tells honestly that Doppler's own first use of it was wrong.",
+   "tier": "req"
   },
   {
    "concept": "For light, there is no air to decide who is moving: only the motion between source and watcher counts",
@@ -162,7 +169,8 @@
     }
    ],
    "art": "Two small spacecraft in empty black space moving apart, each with a lamp and each seeing the other's lamp tinted slightly red, with a crossed-out label 'who is really moving?' between them.",
-   "context": "This card sets light against sound: with no carrying material, only the motion between source and watcher can matter."
+   "context": "This card sets light against sound: with no carrying material, only the motion between source and watcher can matter.",
+   "tier": "opt"
   },
   {
    "concept": "Dark lines in starlight act as fixed marks, so a tiny shift can be measured and a star's speed read off",
@@ -177,7 +185,8 @@
    "perspectives": [],
    "one_view": "Reading speeds from shifted spectral lines is checked against other methods and is standard practice in astronomy.",
    "art": "Two rainbow strips one above the other, each crossed by the same pattern of dark lines, the lower pattern moved a little towards the red end, with small arrows showing the shift.",
-   "context": "This card explains the trick that makes the Doppler effect of light measurable: fixed dark lines used as marks."
+   "context": "This card explains the trick that makes the Doppler effect of light measurable: fixed dark lines used as marks.",
+   "tier": "rec"
   },
   {
    "concept": "Almost every galaxy shows a redshift, and the farther galaxies show more",
@@ -199,7 +208,8 @@
     }
    ],
    "art": "A rubber sheet with galaxies drawn on it being stretched by two hands, and a wavy line of light between two galaxies getting longer as the sheet stretches.",
-   "context": "This card tells how redshift led to the discovery that the universe is expanding, and credits Henrietta Leavitt's ruler."
+   "context": "This card tells how redshift led to the discovery that the universe is expanding, and credits Henrietta Leavitt's ruler.",
+   "tier": "rec"
   },
   {
    "concept": "What is space? Science measures how distances grow and cannot yet say what space is",
@@ -221,7 +231,8 @@
     }
    ],
    "art": "Two galaxies drawn on a stretchy sheet with a ruler between them, and a thought bubble above asking a stretching what?",
-   "context": "This card tells the child plainly that science has no final answer to what space is, and invites them to question."
+   "context": "This card tells the child plainly that science has no final answer to what space is, and invites them to question.",
+   "tier": "opt"
   },
   {
    "concept": "How fast is the universe expanding? Two careful ways of measuring disagree",
@@ -247,7 +258,8 @@
     }
    ],
    "art": "A balance scale with the number 73 on one pan beside a ladder of stars, the number 67 on the other pan beside a speckled map of the early universe, and the scale not level.",
-   "context": "This card presents a debate that is alive today among astronomers who use redshift."
+   "context": "This card presents a debate that is alive today among astronomers who use redshift.",
+   "tier": "rec"
   },
   {
    "concept": "Radar reads speed by bouncing radio waves off a moving thing",
@@ -262,7 +274,8 @@
    "perspectives": [],
    "one_view": "Doppler radar is everyday engineering and its readings are checked against other instruments.",
    "art": "A radar dish on a tower sending curved lines at a spiral cyclone cloud, with the returning lines closer together from one side of the spiral and wider apart from the other.",
-   "context": "This card shows how the Doppler effect is turned into a speed-measuring tool by using echoes."
+   "context": "This card shows how the Doppler effect is turned into a speed-measuring tool by using echoes.",
+   "tier": "rec"
   },
   {
    "concept": "Doctors use the Doppler shift of ultrasound to hear blood moving",
@@ -276,7 +289,8 @@
    "perspectives": [],
    "one_view": "Doppler ultrasound is standard medical practice, checked against direct measurements of blood flow.",
    "art": "A hand holding an ultrasound probe on an arm, a cut-away view of a blood vessel with red cells moving, and wave lines going in evenly and coming back closer together.",
-   "context": "This card shows the Doppler effect at work inside the body."
+   "context": "This card shows the Doppler effect at work inside the body.",
+   "tier": "opt"
   },
   {
    "concept": "Some bats lower their own voice as they fly, so that the echo comes back at the pitch they hear best",
@@ -299,7 +313,8 @@
     }
    ],
    "art": "A horseshoe bat in flight with wave lines going out to a moth and echoes coming back, and a small dial beside the bat's mouth being turned down as the bat speeds up.",
-   "context": "This card shows another being using the Doppler effect with great skill, in a way humans copied much later."
+   "context": "This card shows another being using the Doppler effect with great skill, in a way humans copied much later.",
+   "tier": "opt"
   },
   {
    "concept": "Space agencies track a spacecraft's speed by the Doppler shift of its radio signal",
@@ -313,7 +328,8 @@
    "perspectives": [],
    "one_view": "Doppler tracking is routine in every space programme and is checked against other measurements.",
    "art": "A large dish antenna under a night sky pointing at a tiny spacecraft near the Moon, with wave lines between them drawn slightly stretched.",
-   "context": "This card shows the Doppler effect used to steer and land spacecraft, with Indian examples."
+   "context": "This card shows the Doppler effect used to steer and land spacecraft, with Indian examples.",
+   "tier": "rec"
   },
   {
    "concept": "As a source nears the speed of sound, the waves in front pile up, and engineers count speed in Mach numbers",
@@ -328,7 +344,8 @@
    "perspectives": [],
    "one_view": "The Mach number is a definition used across aeronautics.",
    "art": "Three top-view drawings of a moving dot and its rings: slow with rings slightly off-centre, faster with rings crowded at the front, and at Mach 1 with all rings touching at one point at the nose.",
-   "context": "This card follows the crowding of waves to its limit and introduces the Mach number."
+   "context": "This card follows the crowding of waves to its limit and introduces the Mach number.",
+   "tier": "req"
   },
   {
    "concept": "Faster than sound, the waves cannot get ahead, and they overlap along a cone",
@@ -343,7 +360,8 @@
    "perspectives": [],
    "one_view": "The cone has been photographed around bullets and aircraft, and its angle matches the sum.",
    "art": "A top-view drawing of a fast-moving dot with four circles of growing size behind it, and two straight lines touching all the circles and meeting at the dot to form a V.",
-   "context": "This card shows what replaces the Doppler pattern when a source outruns its waves: a cone of overlapped waves."
+   "context": "This card shows what replaces the Doppler pattern when a source outruns its waves: a cone of overlapped waves.",
+   "tier": "req"
   },
   {
    "concept": "A sonic boom is the cone sweeping past you, and it follows the plane for the whole supersonic flight",
@@ -358,7 +376,8 @@
    "perspectives": [],
    "one_view": "Boom carpets have been mapped with rows of microphones under test flights since the 1950s.",
    "art": "A side view of a jet high above a landscape with a cone trailing back to the ground, three houses in a row under the flight path, and a small label at each house showing a later time of hearing the boom.",
-   "context": "This card corrects the most common wrong belief about sonic booms: that they happen once."
+   "context": "This card corrects the most common wrong belief about sonic booms: that they happen once.",
+   "tier": "rec"
   },
   {
    "concept": "A supersonic thing arrives before its own sound",
@@ -373,7 +392,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the geometry of the cone and is observed.",
    "art": "A child looking up at a jet directly overhead with no sound lines reaching the child yet, and the cone's edge drawn still some way behind on the ground.",
-   "context": "This card draws out a strange consequence of the cone: silence first, then the sound."
+   "context": "This card draws out a strange consequence of the cone: silence first, then the sound.",
+   "tier": "opt"
   },
   {
    "concept": "The 'sound barrier' was never a wall",
@@ -387,7 +407,8 @@
    "perspectives": [],
    "one_view": "The history is well recorded, and supersonic flight has been routine for military aircraft since the 1950s.",
    "art": "A drawing of an imagined brick wall in the sky labelled 'sound barrier' with a cross through it, and beside it a slim rocket plane with thin wings flying on unharmed.",
-   "context": "This card explains where the phrase 'sound barrier' came from and why it misleads."
+   "context": "This card explains where the phrase 'sound barrier' came from and why it misleads.",
+   "tier": "opt"
   },
   {
    "concept": "Who has to hear the boom? Rules, complaints and quieter designs",
@@ -409,7 +430,8 @@
     }
    ],
    "art": "A map view of a coastline with a flight path drawn in a dotted line over land and a solid line over sea, and a shaded strip under the solid part marked 'boom carpet'.",
-   "context": "This card asks who gains and who pays when something flies faster than sound, and shows what engineers are trying."
+   "context": "This card asks who gains and who pays when something flies faster than sound, and shows what engineers are trying.",
+   "tier": "opt"
   },
   {
    "concept": "The same cone appears whenever anything outruns the waves it makes, even with light in water",
@@ -423,7 +445,8 @@
    "perspectives": [],
    "one_view": "Cherenkov light is well measured and its cone angle follows the same sum as the Mach cone.",
    "art": "Three matching V shapes side by side: a boat's wake on water, a jet's cone in air, and a glowing blue cone behind a tiny particle in a pool of water.",
-   "context": "This card shows that the sonic-boom cone is one case of a pattern found in water waves and in light."
+   "context": "This card shows that the sonic-boom cone is one case of a pattern found in water waves and in light.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -706,13 +729,13 @@
    "term": "Pressure",
    "meaning": "How hard the air or water pushes on a surface.",
    "example": "A pumped-up bicycle tyre has more pressure inside than the air outside.",
-   "art": "A bicycle tyre being pumped with a small gauge beside it."
+   "art": "A bicycle tyre being pumped, with a small gauge beside it. Inside the tyre, many arrows pushing out on the walls. Arrows outside are fewer. Label: pressure."
   },
   {
    "term": "Frequency",
    "meaning": "The number of waves that pass a place each second.",
    "example": "If a bell makes 440 waves reach your ear each second, its frequency is 440.",
-   "art": "A row of waves passing a ruler mark with a clock beside it."
+   "art": "A row of waves passing a ruler mark, with a clock beside it showing one second, and tick marks counting crests. Label: frequency. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Hertz",
@@ -778,7 +801,7 @@
    "term": "Radar",
    "meaning": "A way of finding where something is, or how fast it moves, by sending out radio waves and listening for the echo.",
    "example": "A speed gun at a cricket match uses radar to find how fast the ball was bowled.",
-   "art": "A bowler with a speed gun and a ball with echo arrows."
+   "art": "A cricket bowler's hand releasing a ball, a radar speed gun on a tripod beside the pitch, and echo arrows from the ball back to the gun. Label: radar speed gun."
   },
   {
    "term": "Ultrasound",
@@ -844,7 +867,7 @@
    "term": "Hubble tension",
    "meaning": "A disagreement between two careful ways of measuring how fast the universe is expanding. The two give different answers and nobody yet knows why.",
    "example": "One way builds a ladder of distances out from nearby stars, and another starts from the oldest light.",
-   "art": "Two scales showing slightly different numbers."
+   "art": "Two distance ladders: one rising from nearby stars in rungs, the other starting from the oldest light at the sky's edge. Two scales at the top show slightly different numbers. Label: Hubble tension."
   },
   {
    "term": "Mach number",
@@ -916,7 +939,7 @@
    "term": "Relativity",
    "meaning": "The name of Albert Einstein's theory of how motion, time and light fit together. For light, it says that only the motion between two things can be found.",
    "example": "In relativity, a clock that moves very fast ticks a little slower, as seen by a watcher.",
-   "art": "A simple drawing of in relativity, a clock that moves very fast ticks a little slower, as seen by a watcher."
+   "art": "Two clocks, one on the ground and one on a very fast streak labelled very fast, the fast clock with its hand slightly behind. A watcher stands at the side looking at both. Label: relativity."
   },
   {
    "term": "Orbit",
@@ -1013,7 +1036,11 @@
       },
       {
        "f": "The driver sits inside the moving ambulance",
-       "b": "Same. The driver moves with the siren, so the waves arrive at the same rate."
+       "b": "Same. The driver moves with the siren, so the waves arrive at the same rate.",
+       "img": {
+        "src": "media/cards/doppler-and-shock-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A parked ambulance with its siren on, beside you",
@@ -1297,7 +1324,8 @@
       "why": "Each new ring starts nearer to the last one, so the rings in front crowd. If you chose farther apart, check the rings behind the finger instead."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripples from a Moving Finger: where do the waves crowd up?\": wide steel plate, water, battery torch, towel, 30 centimetre ruler, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1440,7 +1468,8 @@
      "parent": "The test cannot tell the exact speed of the ripples, since ratings are rough. In the challenge you will measure the ripple speed itself.",
      "think": "At what speed do you think the rings in front would pile up exactly on the finger, with no gap at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How does the finger's speed change the crowding?\": same tray, 30 centimetre ruler, two strips of paper tape or two pencils, phone stopwatch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1552,7 +1581,8 @@
      ],
      "think": "If the source moved faster still, would the V be wider or narrower? Try drawing it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the crowding: rings from a moving source, slow and supersonic\": two sheets of plain paper in landscape position, school compass, 30 centimetre ruler, protractor, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1666,7 +1696,8 @@
      "parent": "The rule 'speed is the fraction times the speed of light' is only good for small shifts. For big shifts astronomers use a more careful sum. Real shifts are much smaller than the 5 per cent drawn here, and real lines are many, not three.",
      "think": "Why would a very small shift need a very careful measurement of the lines?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A galaxy's barcode: measure a redshift on paper\": sheet of plain paper, coloured pencils in blue, 30 centimetre ruler with millimetres, sharp pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1775,7 +1806,8 @@
      "parent": "A balloon is a model, and a flat surface that stretches. Space has three dimensions, so the model has limits. It shows that when everything stretches, every galaxy sees the others move away, and the farther ones move faster.",
      "think": "If you could stand on one of the dots, how would you know whether the balloon was growing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The balloon universe: dots that drift apart\": balloon, marker pen, piece of string 40 centimetres long, 30 centimetre ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1862,7 +1894,8 @@
      ],
      "think": "If you were riding on one of the vehicles, what would you hear when another vehicle passed you?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Listen for the drop: a pavement watch, if a road is near\": grown-up, paper and a pencil on a clipboard or book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2014,7 +2047,8 @@
      ],
      "think": "If a jet slows down from Mach 2 to Mach 1.2, what happens to its cone? Draw it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Mach chart: how fast are things compared with sound?\": book or a grown-up's phone, calculator or phone, plain paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2133,7 +2167,8 @@
     "Drip a steady drop from a bottle with a tiny hole and count the drops each second. The gap between rings times the drops each second gives the speed.",
     "Make the water deeper and shallower in turn and see whether the ripple speed changes, then try to explain what you find."
    ],
-   "your_turn": "Make your own way of finding the ripple speed. Compare it with another method. How close are the two answers, and why might they differ? Would the speed be the same in a bigger tray?"
+   "your_turn": "Make your own way of finding the ripple speed. Compare it with another method. How close are the two answers, and why might they differ? Would the speed be the same in a bigger tray?",
+   "art": "A tidy flat-lay on a plain table of everything for \"How fast do ripples travel? Find the speed with no special tools\": tray, phone with a stopwatch and a video camera, small plastic bottle with a tiny hole in the cap, paper tape, paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

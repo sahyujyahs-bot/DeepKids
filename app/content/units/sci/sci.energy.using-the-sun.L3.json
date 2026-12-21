@@ -32,7 +32,8 @@
    "perspectives": [],
    "one_view": "Satellites and ground instruments measure every day how much energy sunlight carries across empty space. What energy itself is has no final answer, and a later card says so.",
    "art": "The Sun on the left, the Earth on the right, and a band of light crossing the dark space between them, labelled '15 crore kilometres, about 8 minutes'.",
-   "context": "This card says what sunlight brings to the Earth, before we look at how people and other beings use it."
+   "context": "This card says what sunlight brings to the Earth, before we look at how people and other beings use it.",
+   "tier": "req"
   },
   {
    "concept": "How much energy arrives: about 1,000 watts on every square metre at noon",
@@ -46,7 +47,8 @@
    "perspectives": [],
    "one_view": "This is a measured value. It changes with the hour, the season, the place and the cloud, and scientists agree on how to measure it.",
    "art": "A chalk square one metre wide on a sunny terrace with 100 small bulbs drawn inside it and the label '1,000 watts at noon'.",
-   "context": "This card gives the starting amount for every solar cooker, heater and cell: about 1,000 watts of sunlight on each square metre at noon."
+   "context": "This card gives the starting amount for every solar cooker, heater and cell: about 1,000 watts of sunlight on each square metre at noon.",
+   "tier": "req"
   },
   {
    "concept": "People have used the Sun's heat and light directly for thousands of years",
@@ -68,7 +70,8 @@
     }
    ],
    "art": "A terrace with white vadam drying on a cloth, red chillies on a mat, clothes on a line, and a salt pan with white heaps in the distance.",
-   "context": "This card shows that using the Sun is old and everyday, before we meet the machines made for it."
+   "context": "This card shows that using the Sun is old and everyday, before we meet the machines made for it.",
+   "tier": "opt"
   },
   {
    "concept": "Sunlight turns into heat only where it is absorbed",
@@ -90,7 +93,8 @@
     }
    ],
    "art": "Two squares in sunlight: a black one with light arrows going in and wavy heat lines rising, and a foil one with the light arrows bouncing away.",
-   "context": "This card explains why some parts of a solar cooker are black and some are shiny."
+   "context": "This card explains why some parts of a solar cooker are black and some are shiny.",
+   "tier": "req"
   },
   {
    "concept": "A thing gets hotter only while heat comes in faster than it leaves",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "This is the measured behaviour of every warm thing, from a tumbler to a planet, and scientists agree on it. It follows from energy never being lost, only moved.",
    "art": "A tumbler drawn like a bucket with a tap marked 'sunlight in' and a hole marked 'heat out', and the water level steady between them.",
-   "context": "This card gives the one idea that explains every solar heater: compare the heat coming in with the heat going out."
+   "context": "This card gives the one idea that explains every solar heater: compare the heat coming in with the heat going out.",
+   "tier": "rec"
   },
   {
    "concept": "A solar box cooker does three jobs: it gathers sunlight, absorbs it and keeps the heat in",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "How a box cooker works is ordinary, tested physics. What scientists have argued about is exactly how the clear lid helps, and the next card gives that argument.",
    "art": "A cut-away drawing of a box cooker with four labels: foil flap 'sends in more light', clear lid 'lets light in, keeps warm air in', black pot 'turns light into heat', packed walls 'slow the heat leaving'.",
-   "context": "This card names the parts of a solar box cooker and the single job each part does."
+   "context": "This card names the parts of a solar box cooker and the single job each part does.",
+   "tier": "req"
   },
   {
    "concept": "What the clear lid really does: it mostly stops the warm air from escaping",
@@ -144,7 +150,8 @@
     }
    ],
    "art": "Two identical hot boxes in sunlight with thermometers reading almost the same, one labelled 'glass lid' and one labelled 'rock salt lid'.",
-   "context": "This card corrects a common textbook line about why a glass lid keeps a solar cooker hot."
+   "context": "This card corrects a common textbook line about why a glass lid keeps a solar cooker hot.",
+   "tier": "rec"
   },
   {
    "concept": "A dish cooker uses a curved mirror to bring a wide area of sunlight to one spot",
@@ -170,7 +177,8 @@
     }
    ],
    "art": "A bowl-shaped mirror seen from the side with five parallel rays of sunlight reflecting to one point, where a black pot sits.",
-   "context": "This card explains the second kind of solar cooker, which gathers more light where a box cooker keeps heat in."
+   "context": "This card explains the second kind of solar cooker, which gathers more light where a box cooker keeps heat in.",
+   "tier": "opt"
   },
   {
    "concept": "A solar cooker has real limits, and people disagree about how useful it is",
@@ -196,7 +204,8 @@
     }
    ],
    "art": "A box cooker on a terrace at noon with the family away at work, and the same terrace at night with the family eating by a stove.",
-   "context": "This card gives the honest limits of solar cooking and the open argument about how well it works in real homes."
+   "context": "This card gives the honest limits of solar cooking and the open argument about how well it works in real homes.",
+   "tier": "rec"
   },
   {
    "concept": "A solar water heater: black tubes under glass, with a wrapped tank above",
@@ -210,7 +219,8 @@
    "perspectives": [],
    "one_view": "A solar water heater is a built machine and how it works is not in dispute. It uses the same absorbing and heat-keeping as the box cooker.",
    "art": "A rooftop solar water heater in cut-away: slanted black tubes under glass, a wrapped tank above them, a cold pipe entering at the bottom and a hot pipe leaving at the top.",
-   "context": "This card explains the parts of a solar water heater and how each one helps heat the water or keep it hot."
+   "context": "This card explains the parts of a solar water heater and how each one helps heat the water or keep it hot.",
+   "tier": "rec"
   },
   {
    "concept": "Why the tank sits above the tubes: warm water rises without a pump",
@@ -224,7 +234,8 @@
    "perspectives": [],
    "one_view": "That warm water is lighter and rises is measured and agreed. The same movement happens in a pot of heating water, in the sea and in the air.",
    "art": "A loop of pipe with a tank at the top and slanted tubes below, red arrows of warm water going up into the tank and blue arrows of cold water coming down.",
-   "context": "This card explains how water moves through a solar water heater when nothing is pumping it."
+   "context": "This card explains how water moves through a solar water heater when nothing is pumping it.",
+   "tier": "rec"
   },
   {
    "concept": "A solar cell turns light straight into electricity, with no heating and no moving part",
@@ -238,7 +249,8 @@
    "perspectives": [],
    "one_view": "That a solar cell gives a current in light is a plain measured fact. How it does so is the subject of the next card.",
    "art": "A solar panel on a roof with a wire running to a lit bulb and a fan, and a close-up circle showing one dark blue cell with thin silver lines across it.",
-   "context": "This card says what a solar cell is and how it differs from the two solar heaters."
+   "context": "This card says what a solar cell is and how it differs from the two solar heaters.",
+   "tier": "req"
   },
   {
    "concept": "Inside a solar cell: each packet of light knocks one electron loose",
@@ -264,7 +276,8 @@
     }
    ],
    "art": "A cross-section of a solar cell with two layers, a photon arriving as a small yellow dot, an electron popping free, and an arrow showing electrons going out through a wire to a bulb and back.",
-   "context": "This card explains what happens inside a solar cell when light falls on it."
+   "context": "This card explains what happens inside a solar cell when light falls on it.",
+   "tier": "req"
   },
   {
    "concept": "A solar cell uses the light and not the heat, and it turns about one fifth of the light into electricity",
@@ -278,7 +291,8 @@
    "perspectives": [],
    "one_view": "These are measured values that panel makers and laboratories agree on. How far the share can rise is an open research question, listed with the open questions.",
    "art": "A bar showing 100 squares of sunlight landing on a panel: 20 coloured as electricity, a few bouncing off as reflected light, and the rest rising as wavy heat.",
-   "context": "This card shows that a solar cell and a solar cooker want opposite things from the same sunlight."
+   "context": "This card shows that a solar cell and a solar cooker want opposite things from the same sunlight.",
+   "tier": "req"
   },
   {
    "concept": "Solar electricity in India, and the problem of the night",
@@ -292,7 +306,8 @@
    "perspectives": [],
    "one_view": "These are facts about places and about daylight. Whether large solar parks are the right way to use sunlight is argued, and the card on costs gives that argument.",
    "art": "A map of India with three marked places, Bhadla, Kochi and Modhera, each with a small picture of solar panels, and a moon with a battery beside it.",
-   "context": "This card shows where solar cells are used on a large scale in India and why the night is a problem."
+   "context": "This card shows where solar cells are used on a large scale in India and why the night is a problem.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings used sunlight first: basking bodies, bowl-shaped flowers and leaves",
@@ -318,7 +333,8 @@
     }
    ],
    "art": "A garden lizard side-on to the morning Sun on a wall, a butterfly with open wings on a leaf, and a bowl-shaped flower facing the Sun with a small fly sitting in its middle.",
-   "context": "This card shows that other living beings gather and use the Sun's heat and light, and did so long before people built machines for it."
+   "context": "This card shows that other living beings gather and use the Sun's heat and light, and did so long before people built machines for it.",
+   "tier": "opt"
   },
   {
    "concept": "Is solar energy clean and free? It has costs, and people disagree about who should bear them",
@@ -343,8 +359,9 @@
      "explanation": "They count the mining, making, transport and waste. Even so, solar electricity harms the air many times less than coal electricity. But they warn that old panels will pile up as waste unless recycling is planned now."
     }
    ],
-   "art": "A wide solar park in a desert with a great Indian bustard flying near power lines on one side and a herder with goats on the other, and in a corner a house with panels on its roof.",
-   "context": "This card looks honestly at what solar energy costs, and at the people and other beings who pay for it."
+   "art": "A wide solar park in a desert with a great Indian bustard flying near power lines on one side and a herder with goats on the other, and in a corner a small house with panels on its roof.",
+   "context": "This card looks honestly at what solar energy costs, and at the people and other beings who pay for it.",
+   "tier": "opt"
   },
   {
    "concept": "Where the Sun's energy comes from: hydrogen joining into helium",
@@ -370,7 +387,8 @@
     }
    ],
    "art": "A cut-away Sun with a bright centre where four small hydrogen dots join into one helium dot and a flash of light sets off outward.",
-   "context": "This card traces the energy in every solar cooker, heater and cell back to where it starts."
+   "context": "This card traces the energy in every solar cooker, heater and cell back to where it starts.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy? Science can count it and cannot yet say what it is",
@@ -396,7 +414,11 @@
     }
    ],
    "art": "A child holding a hand in sunlight with a large question mark drawn in the beam, and small labels 'light', 'heat', 'electricity', 'movement' around it.",
-   "context": "This card says honestly that energy, the main word of this lesson, has no final definition in science."
+   "context": "This card says honestly that energy, the main word of this lesson, has no final definition in science.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The Sun as the life of the world: what old texts in India, Egypt and China said",
@@ -426,7 +448,8 @@
     }
    ],
    "art": "A rising Sun over a river with birds lifting off, and three small panels below: a honeycomb hanging from a beam, a carved Egyptian Sun disc with rays ending in hands, and a bronze bowl mirror lighting a wick.",
-   "context": "This card gives what old traditions said about the Sun as the source of life, and where today's science agrees and stops."
+   "context": "This card gives what old traditions said about the Sun as the source of life, and where today's science agrees and stops.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -726,7 +749,7 @@
    "term": "watt",
    "meaning": "A measure of how fast energy arrives or is used.",
    "example": "A small LED bulb uses about 10 watts. Noon sunlight brings about 1,000 watts to every square metre of ground.",
-   "art": "A small LED bulb marked 10 W beside a bright terrace square marked 1,000 W."
+   "art": "A small LED bulb marked 10 W standing beside a bright terrace square in full sun marked 1,000 W. The terrace square is much larger than the bulb. Notebook style. Labels: 10 W, 1,000 W."
   },
   {
    "term": "square metre",
@@ -798,7 +821,7 @@
    "term": "solar water heater",
    "meaning": "A rooftop device that heats water with sunlight and keeps the hot water in a wrapped tank.",
    "example": "Many homes in Bengaluru and Pune get their bathing water from a solar water heater on the roof.",
-   "art": "A slanted rooftop panel with glass tubes and a round tank across the top."
+   "art": "A slanted rooftop panel with a row of glass tubes running down it, and a round wrapped tank lying across its top. Blue sky and a flat roof edge. Label: solar water heater."
   },
   {
    "term": "electricity",
@@ -828,7 +851,7 @@
    "term": "silicon",
    "meaning": "A grey material made from quartz sand. It is used in solar cells and in computer chips.",
    "example": "Most sand on the beach holds quartz, the mineral that silicon is made from.",
-   "art": "A handful of sand beside a shiny grey slice of silicon."
+   "art": "A handful of pale quartz sand heaped on one side. Beside it, a shiny grey slice of silicon with a mirror finish. A small arrow points from the sand to the slice. Label: silicon."
   },
   {
    "term": "solar panel",
@@ -858,7 +881,7 @@
    "term": "solar park",
    "meaning": "A large area covered with solar panels that send electricity into the wires of a region.",
    "example": "Bhadla Solar Park in the Thar desert of Rajasthan covers about 56 square kilometres.",
-   "art": "Rows and rows of solar panels on flat desert land under a bright sky."
+   "art": "Rows and rows of solar panels on flat desert land under a bright sky, running to the horizon, with a few low shrubs between them and a thin wire pole. Label: solar park."
   },
   {
    "term": "basking",
@@ -888,7 +911,7 @@
    "term": "neutrino",
    "meaning": "A very tiny particle made in the Sun's centre that passes through almost everything.",
    "example": "About 6,000 crore neutrinos from the Sun pass through your fingernail every second, and you feel none of them.",
-   "art": "A fingernail with faint dotted lines passing straight through it."
+   "art": "A fingernail drawn large at the end of a fingertip, with faint dotted lines passing straight through it from the Sun side to the other side. Tiny dots show particles. Label: neutrinos."
   },
   {
    "term": "eclipse",
@@ -906,7 +929,7 @@
    "term": "fossil fuel",
    "meaning": "A fuel such as coal, oil or gas that formed from the remains of living beings buried for millions of years.",
    "example": "Cooking gas in a cylinder is a fossil fuel. It holds sunlight that plants caught long ago.",
-   "art": "A gas cylinder beside a plant with an arrow from the Sun to the plant."
+   "art": "A cooking gas cylinder standing beside a green plant. A long arrow runs from the Sun to the plant, and another arrow from the plant to the cylinder. Notebook style. Label: fossil fuel."
   },
   {
    "term": "ultraviolet",
@@ -918,7 +941,7 @@
    "term": "chloroplast",
    "meaning": "A tiny green part inside a plant cell. It uses light to make sugar from air and water.",
    "example": "The green of a leaf is the colour of the chloroplasts inside its cells.",
-   "art": "A cut leaf with one cell enlarged to show small green ovals inside."
+   "art": "A leaf shown cut open, with one cell enlarged in a zoom circle. Inside the cell, many small green ovals are drawn with a pale outline. Notebook style. Label: chloroplast."
   },
   {
    "term": "pigment",
@@ -1142,7 +1165,8 @@
      "parent": "Do not explain yet. Ask the child to say why first. The explanation cards after this test show what the box is doing. The test cannot tell us which part did the most. The cover, the black paper and the foil all changed at once. It also cannot tell us what the water would do on a cloudy day.",
      "think": "If the box adds no heat, what must it be doing to the heat that the Sun brings in?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun Box test: does a box with a clear cover heat water more than the open Sun?\": 2 identical steel tumblers or small steel bowls, cardboard box about 30 centimetres long and 12, matt black paper or black chart paper, clear plastic sheet or the glass of an old photo frame, spare card, aluminium foil, clear tape and a glue stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1290,7 +1314,8 @@
      "adult": false,
      "think": "Could a hose of warm water run downhill by itself, and what would be needed to push it up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where does warm water go? Coloured water in cold and in hand-hot water\": 2 clear plastic tumblers or clear plastic jars, fridge-cold water, hand-hot water from the geyser tap, food colour in two colours, 2 small cups and a teaspoon, tablespoon, steel tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1416,7 +1441,8 @@
      "adult": false,
      "think": "Which colour would you paint the roof of a house in your town, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Black, white or foil: which sheet feels warmest after ten minutes in the Sun?\": sheet of black chart paper, sheet of white paper of the same size, sheet of aluminium foil of the same size, flat board or tray, 4 coins, kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1499,7 +1525,8 @@
      "adult": false,
      "think": "What job could the Sun do that nobody in your family uses it for yet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun detectives: five jobs the Sun does in your home and street today\": pencil and paper, clock or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1598,7 +1625,8 @@
      "adult": false,
      "think": "Why do people dry vadam and fish in the Sun and not in the shade?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The drying race: a wet cloth in the Sun and a wet cloth in the shade\": 2 identical small cloths, bowl of water, 2 clothes pegs or clips, clothes line or a string, clock or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1688,7 +1716,8 @@
      "adult": false,
      "think": "Is a photon like a tiny worker, and how many do you think the cell needs?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cover the solar cell: how much light does a solar calculator need?\": pocket calculator with no battery, sheet of card or a strip of thick paper, torch or a desk lamp. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1769,7 +1798,8 @@
      "adult": false,
      "think": "If the Sun moves, what must a dish cooker do to keep the light at the dot?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold a parabola: draw the curve of a dish cooker's mirror\": sheet of thin paper, ruler and a pencil, coloured pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1977,7 +2007,8 @@
      "parent": "The size of each loss depends on the day, so the order may change on a windy day or a hazy one. Repeat the part that surprised you before you trust it. This test cannot tell us how the parts work together, because each day removes only one.",
      "think": "If a box could have just one of these four parts, which would you keep?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One part at a time: which job of the Sun Box matters most?\": Sun Box and its tumbler from the Sun Box test, second box of the same size, 2 identical steel tumblers wrapped in the same black paper, white paper, newspaper, kitchen thermometer that reads above 80 degrees Celsius, clear tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2116,7 +2147,8 @@
     "Stand the tumbler on a ring of card inside a bigger pot, with a gap of still air all round it.",
     "Bury the tumbler in a bucket of dry rice, which holds a lot of air between its grains."
    ],
-   "your_turn": "Make a design of your own from things at home and test it against the bare tumbler. What slowed the heat most? Is there a design that could keep the water warm for ever, or does heat always find a way out?"
+   "your_turn": "Make a design of your own from things at home and test it against the bare tumbler. What slowed the heat most? Is there a design that could keep the water warm for ever, or does heat always find a way out?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the heat in: keep a tumbler of warm water warm for two hours\": 3 or more identical steel tumblers, kitchen thermometer, thick towel, newspaper, bubble wrap, phone or a watch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2257,7 +2289,8 @@
     "Make a coil of black hose and fill it, so a long thin stream of water absorbs sunlight.",
     "Stand two black bottles on foil under a clear sheet, so reflected light and held-in air both help."
    ],
-   "your_turn": "Build your own heater and test it against the plain bottle. Which part added the most degrees? Could your design heat water all day, or does it have a top temperature?"
+   "your_turn": "Build your own heater and test it against the plain bottle. Which part added the most degrees? Could your design heat water all day, or does it have a top temperature?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A one-bottle water heater: warm a bottle of water with the Sun\": 3 clear 1 litre plastic bottles, black paper or black cloth, aluminium foil, clear plastic bag or a clear plastic sheet, board, kitchen thermometer, measuring jug and tap water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -3162,7 +3195,8 @@
    ],
    "a": 3,
    "why": "With no air between the walls, very little heat can pass through. The water stays hot. The tubes are made to hold heat, not to cool.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 19
   },
   {
    "t": "mcq",

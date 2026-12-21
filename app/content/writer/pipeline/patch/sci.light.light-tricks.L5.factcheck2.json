@@ -1,0 +1,34 @@
+{
+ "unit": "sci.light.light-tricks.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A peacock's tail feathers have brown pigment in them. Their blues and greens come from rows of tiny rods inside each fine branch of the feather. The rows are spaced about 150 nanometres apart. Light reflected from many stacked rows adds for some colours and cancels for others. Tilt the feather, and the paths change length, so the colour shifts. In 1665 CE Robert Hooke in London put water on a peacock feather and saw the colours fade. When the feather dried they came back. In 1934 C. V. Raman in Bengaluru studied the colours of the feathers of the Indian roller, a bird of south India, and found that some come from structure. The lesson on colour tells more about blues with no blue pigment."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.q",
+   "value": "A peacock grows rows of rods spaced to about 150 nanometres, with no ruler. How could a growing feather 'measure' a distance as small as a wave of light?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "By the usual reading, light and heat belong to one element, tejas, which is made of very small particles. Later writers of the school are usually read as describing a ray as a stream of these particles moving very fast. This is close to Newton's picture and far from the field picture."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: which common Indian cloths show a clear cross, and from what distance a phone torch works.",
+    "The Vaisheshika account of light as fast particles of tejas: check the wording against a translation. Needs a reader of the text; the card now says 'by the usual reading'.",
+    "The Avatamsaka Sutra and Huayan source for Indra's net, and the wording of the Isha Upanishad invocation."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a dark or dim room and a light that looks small: a small torch or a phone torch at the far end of a room at least 4 metres away, or a far street lamp seen from a window. A bulb with a frosted cover is too wide and gives no clear pattern. Never use the Sun or a laser. Do not stare at the phone torch from close by. Cloths that should work: umbrella cloth, a thin silk, a thin synthetic dupatta or a fine handkerchief. Thick or fuzzy cotton may show nothing, so try three or four cloths first. Count threads with a ruler and a phone camera zoomed in. Backup if no cloth works: a feather, or two fingers held close for the dark lines. Expected spacing of the spots was worked out from thread spacing of about 0.05 to 0.2 millimetres and comes to about a tenth to half a degree, which is small. The cloth must be held close to the eye.\n\nFact check 8 Dec 2026 (pass 1): 9 items checked. 6 fine (Gregory's 1673 letter, Hopkinson and Rittenhouse 1785 to 1786, Photo 51 in May 1952, Ramachandran and Kartha 1954, the 2019 Vienna result, Pepper's ghost 1862), 3 corrected or softened (the Holometer tested one physicist's model, not the main holographic principle; Hooke and Raman wording; Cobb and Comfort's claim), 3 left for a reader of the texts or a home trial. Second fact check (13 Dec 2026): 2 confirmed (Holometer wording already softened in pass 1, peacock melanin rods and Hooke), 1 corrected (peacock rod spacing is about 150 nanometres, not a few hundred), 1 softened (Vaisheshika tejas wording), 3 left."
+  }
+ ]
+}

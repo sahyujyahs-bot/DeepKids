@@ -1,0 +1,45 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.title",
+   "value": "Three Bands and a Ring: do two pulls of 6 and 6 at a right angle make 12?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Cut a triangle from paper with three sides the same length, about 40 centimetres on a side if you can. Put it on the floor and mark a dot in the middle, and mark each corner. The lines from the middle to the corners are 120 degrees apart."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.f",
+   "value": "The same boat is to land straight across the river. About how many degrees upstream from straight across must it point?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "Why did the teacher draw an arrow on the board?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "To point in the right direction."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Which sport is all about vectors?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "Cricket, because every shot has a speed and a direction."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "A triangle keeps its shape without any help."
+  }
+ ]
+}

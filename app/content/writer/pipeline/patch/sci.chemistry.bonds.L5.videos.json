@@ -1,0 +1,39 @@
+{
+ "unit": "sci.chemistry.bonds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why does ice float in water? - George Zaidan and Charles Morton",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "UukRgqzk-KE",
+    "why": "To see why ice floats: its water molecules hold apart from each other as they freeze."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Gecko Grip: It's Atomic (Really)",
+    "channel": "Deep Look",
+    "mins": 4,
+    "youtube": "r5cqJTU5D5I",
+    "why": "To see how a gecko's foot sticks by the weak pull between atoms, not by glue."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Sticky Water & Soapy Water - Surface Tension",
+    "channel": "funsciencedemos",
+    "mins": 4,
+    "youtube": "xGSF_y-tcOY",
+    "why": "To see how water's surface sticks together, and how soap breaks that hold.",
+    "check": "Shows a home soap test; no hot water or chemicals. Not watched."
+   }
+  }
+ ]
+}

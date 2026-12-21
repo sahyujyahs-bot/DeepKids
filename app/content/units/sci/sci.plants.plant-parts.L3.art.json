@@ -31,6 +31,10 @@
   "src": "media/img/sci.plants.plant-parts.L3/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.plants.plant-parts.L3/expl.16.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.plants.plant-parts.L3/expl.2.webp",
   "drawn": true
@@ -110,6 +114,10 @@
  "intro": {
   "src": "media/img/sci.plants.plant-parts.L3/intro.webp",
   "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.plants.plant-parts.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.plants.plant-parts.L3/setup.a1.0.webp",
@@ -263,6 +271,10 @@
   "src": "media/img/sci.plants.plant-parts.L3/setup.p1.2.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.plants.plant-parts.L3/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.plants.plant-parts.L3/summary.webp",
   "credit": "Ashwin A, CC BY, via iNaturalist"
@@ -350,6 +362,10 @@
  "term.27": {
   "src": "media/img/sci.plants.plant-parts.L3/term.27.webp",
   "drawn": true
+ },
+ "term.28": {
+  "src": "media/img/sci.plants.plant-parts.L3/term.28.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.3": {
   "src": "media/img/sci.plants.plant-parts.L3/term.3.webp",

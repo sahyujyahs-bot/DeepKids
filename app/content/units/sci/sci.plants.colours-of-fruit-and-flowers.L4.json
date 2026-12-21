@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The four pigment families are identified by their chemistry and are agreed.",
    "art": "A vegetable cart seen from above, divided by soft lines into four groups labelled chlorophylls, carotenoids, anthocyanins and betalains.",
-   "context": "This card names the four pigment families that the following cards explain one at a time."
+   "context": "This card names the four pigment families that the following cards explain one at a time.",
+   "tier": "req"
   },
   {
    "concept": "Chlorophyll is green, catches light for making food, and hides the other pigments",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "What chlorophyll is and what light it soaks up is measured and agreed.",
    "art": "A zoom into a leaf cell full of green chloroplasts, with a second picture of the same cell after the green has gone, showing yellow-orange parcels.",
-   "context": "This card explains the green pigment, because every fruit colour begins with chlorophyll being taken away."
+   "context": "This card explains the green pigment, because every fruit colour begins with chlorophyll being taken away.",
+   "tier": "req"
   },
   {
    "concept": "Carotenoids are yellow, orange and red, and they dissolve in oil",
@@ -66,7 +68,8 @@
    "perspectives": [],
    "one_view": "What carotenoids are and that animals get them from food is agreed. One surprising exception among insects is given under what scientists agree on.",
    "art": "A pan of oil turned orange by tomato and chilli beside a bowl of clear water holding tomato pieces, with a mango, a carrot and a marigold above.",
-   "context": "This card explains the yellow-to-red oily pigments and why we need to eat them."
+   "context": "This card explains the yellow-to-red oily pigments and why we need to eat them.",
+   "tier": "req"
   },
   {
    "concept": "Anthocyanins are red, purple and blue, and they dissolve in water",
@@ -82,7 +85,8 @@
    "perspectives": [],
    "one_view": "What anthocyanins are and where they sit in the cell is agreed.",
    "art": "A zoom into a petal cell with a large central bag of purple sap, beside a tumbler of water turning purple around a few jamun fruit.",
-   "context": "This card explains the watery red-to-blue pigments, the ones you test in the main investigation."
+   "context": "This card explains the watery red-to-blue pigments, the ones you test in the main investigation.",
+   "tier": "req"
   },
   {
    "concept": "Betalains colour beetroot and bougainvillea, and never share a plant with anthocyanins",
@@ -105,7 +109,8 @@
     }
    ],
    "art": "A family tree of plants with one branch coloured magenta holding beetroot, amaranth, bougainvillea and a cactus fruit, and all other branches coloured purple.",
-   "context": "This card introduces the fourth pigment family and an unsolved puzzle about it."
+   "context": "This card introduces the fourth pigment family and an unsolved puzzle about it.",
+   "tier": "rec"
   },
   {
    "concept": "Anthocyanin changes colour with acid and base",
@@ -129,7 +134,8 @@
     }
    ],
    "art": "Three clear tumblers of cabbage water in a row: pink with a lemon beside it, purple with nothing beside it, blue-green with a spoon of white powder beside it.",
-   "context": "This card explains the colour change at the centre of the main investigation."
+   "context": "This card explains the colour change at the centre of the main investigation.",
+   "tier": "req"
   },
   {
    "concept": "A plant sets a petal's colour by changing the pigment's surroundings, and for about ninety years scientists argued about how",
@@ -155,8 +161,12 @@
      "explanation": "They measured the sap of single petal cells and worked out the shape of the cornflower's blue. Their results show that plants use both methods, sometimes in the same flower."
     }
    ],
-   "art": "A red rose and a blue cornflower with a line from each to the same small pigment shape, the cornflower's shown clustered with others around four metal dots.",
-   "context": "This card shows how one pigment gives many flower colours, and tells a debate that took ninety years to settle."
+   "art": "A red rose and a blue cornflower with a line from each to the same small pigment shape. The cornflower's line leads to six pigment shapes and six helper shapes around four metal dots, one marked iron. Labels: red rose, blue cornflower.",
+   "context": "This card shows how one pigment gives many flower colours, and tells a debate that took ninety years to settle.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "One kind of plant can be white, pink or deep red, because a pigment is made in steps",
@@ -172,7 +182,8 @@
    "perspectives": [],
    "one_view": "That pigments are made in gene-controlled steps is agreed. It was first shown in flowers by Muriel Wheldale and Rose Scott-Moncrieff, whose work is told in how we found out.",
    "art": "A chain of several small workers passing a ball that deepens in colour, drawn three times: all present giving a red pomegranate, the chain slowed giving a pink one, one worker missing giving a white one.",
-   "context": "This card explains why one kind of fruit or flower can come in white and in deep red."
+   "context": "This card explains why one kind of fruit or flower can come in white and in deep red.",
+   "tier": "rec"
   },
   {
    "concept": "A flower's colour is an advertisement to the animals who carry pollen",
@@ -199,7 +210,8 @@
     }
    ],
    "art": "A bee dusted with yellow pollen flying from one pumpkin flower to another, with a dotted line showing the path of the pollen.",
-   "context": "This card explains what flower colour is for: a message to pollinators."
+   "context": "This card explains what flower colour is for: a message to pollinators.",
+   "tier": "req"
   },
   {
    "concept": "A bee sees ultraviolet and does not see red, so a bee's flower is not our flower",
@@ -226,7 +238,8 @@
     }
    ],
    "art": "The same yellow flower drawn twice: plain yellow under a child's eye, and with a dark bull's-eye centre under a bee's eye.",
-   "context": "This card shows that the main reader of flower colour, the bee, sees colours we cannot, and credits who found out."
+   "context": "This card shows that the main reader of flower colour, the bee, sees colours we cannot, and credits who found out.",
+   "tier": "rec"
   },
   {
    "concept": "Red for birds, pale and scented for moths and bats: flower colours hint at who visits",
@@ -253,7 +266,8 @@
     }
    ],
    "art": "A red silk cotton flower with a sunbird by day on the left, and a white night-blooming flower with a moth under a Moon on the right.",
-   "context": "This card links flower colour to birds, moths and bats, and gives the debate about how far the link can be trusted."
+   "context": "This card links flower colour to birds, moths and bats, and gives the debate about how far the link can be trusted.",
+   "tier": "rec"
   },
   {
    "concept": "Some flowers change colour after a visit, to tell pollinators the nectar is finished",
@@ -268,7 +282,8 @@
    "perspectives": [],
    "one_view": "Weiss's butterfly tests have been repeated with other plants and pollinators, and the finding is agreed.",
    "art": "A close view of one lantana bunch, yellow flowers at the centre and pink at the rim, with a butterfly's tongue in a yellow one.",
-   "context": "This card shows a plant changing colour to pass a message, flower by flower, day by day."
+   "context": "This card shows a plant changing colour to pass a message, flower by flower, day by day.",
+   "tier": "opt"
   },
   {
    "concept": "What happens inside a fruit as it ripens",
@@ -283,7 +298,8 @@
    "perspectives": [],
    "one_view": "The changes in a ripening fruit have been measured step by step and are agreed. Whom the message is for is taken up in a later card.",
    "art": "One mango drawn four times from green to yellow, with a strip below each showing chlorophyll falling, carotenoid rising, starch grains shrinking and sugar rising.",
-   "context": "This card explains ripening as work done by the fruit's cells when the seeds are ready."
+   "context": "This card explains ripening as work done by the fruit's cells when the seeds are ready.",
+   "tier": "req"
   },
   {
    "concept": "Ethylene, a gas that fruit gives off, tells the fruit and its neighbours to ripen",
@@ -298,7 +314,8 @@
    "perspectives": [],
    "one_view": "That ethylene starts ripening in these fruits has been tested for ninety years and is agreed.",
    "art": "A paper bag cut open to show one yellow banana and three mangoes, with small wavy lines of gas drifting from the banana to the mangoes.",
-   "context": "This card explains the gas that carries the message to ripen, and how families already use it."
+   "context": "This card explains the gas that carries the message to ripen, and how families already use it.",
+   "tier": "rec"
   },
   {
    "concept": "A ripe fruit's colour is aimed at the animals who will carry the seeds",
@@ -321,7 +338,8 @@
     }
    ],
    "art": "A split scene: by day a bulbul taking a small red berry from a green bush, by night a fruit bat hanging at a dull green, strongly scented fruit drawn with wavy scent lines.",
-   "context": "This card asks whom a fruit's ripe colour is for, and gives the evidence."
+   "context": "This card asks whom a fruit's ripe colour is for, and gives the evidence.",
+   "tier": "opt"
   },
   {
    "concept": "Colour is not always a sign of ripeness, and not always a sign of sickness",
@@ -335,8 +353,9 @@
    ],
    "perspectives": [],
    "one_view": "These examples are everyday observations that anyone can check. Why young leaves are red is debated, and has its own card next.",
-   "art": "A basket holding a green Langra mango, a green orange and a guava, each with a small tick and the word 'ripe', beside a mango twig with coppery red new leaves.",
-   "context": "This card warns against reading colour as a simple sign of ripe or unripe, healthy or sick."
+   "art": "A basket holding a green Langra mango, a green orange and a green guava, each with a small tick and the word ripe, beside a mango twig with coppery red new leaves marked healthy. Labels: ripe, healthy.",
+   "context": "This card warns against reading colour as a simple sign of ripe or unripe, healthy or sick.",
+   "tier": "rec"
   },
   {
    "concept": "Why are young leaves and autumn leaves red? Scientists disagree",
@@ -363,7 +382,8 @@
     }
    ],
    "art": "A mango tree in March with a flush of coppery red new leaves at the branch tips, and three thought bubbles: a sunshade umbrella, a warning sign, and an insect looking confused.",
-   "context": "This card gives a live debate about a plant colour that has nothing to do with flowers or fruit."
+   "context": "This card gives a live debate about a plant colour that has nothing to do with flowers or fruit.",
+   "tier": "rec"
   },
   {
    "concept": "Why do people see red and green as different? Perhaps because of fruit, perhaps because of leaves",
@@ -389,7 +409,8 @@
     }
    ],
    "art": "A forest branch drawn twice: with red fruit and red young leaves standing out from green, and the same scene in dull yellows and blues as a two-sensor animal sees the scene.",
-   "context": "This card asks why human eyes see fruit colours at all, and gives three views from scientists."
+   "context": "This card asks why human eyes see fruit colours at all, and gives three views from scientists.",
+   "tier": "opt"
   },
   {
    "concept": "What colour is a flower: the colour a bee sees, or the one a child sees?",
@@ -415,7 +436,8 @@
     }
    ],
    "art": "A sunflower in the centre with three bubbles around it: a child's plain yellow flower, a bee's two-toned flower, and a graph line of light labelled 'what the meter reads'.",
-   "context": "This card asks the lesson's big question and says plainly where the science runs out."
+   "context": "This card asks the lesson's big question and says plainly where the science runs out.",
+   "tier": "opt"
   },
   {
    "concept": "People in India have bred, cooked and dyed with plant colours for thousands of years",
@@ -430,8 +452,9 @@
    ],
    "perspectives": [],
    "one_view": "These uses are recorded history and living practice. What old Indian texts say about changing a plant's colour is given under the challenging views.",
-   "art": "A dyer's courtyard with pots of blue, red and yellow dye, cloth drying on lines, and baskets of indigo leaves, madder roots and turmeric.",
-   "context": "This card shows how people in India have used and shaped plant colours for a very long time."
+   "art": "A dyer's courtyard with three big pots of blue, red and yellow dye, cloth drying on lines, and baskets of indigo leaves, madder roots and turmeric. A cart of coloured carrots in purple, yellow and orange. Labels: indigo, madder, turmeric.",
+   "context": "This card shows how people in India have used and shaped plant colours for a very long time.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers and plant scientists now build with plant pigments",
@@ -453,8 +476,9 @@
      "explanation": "They ask who owns the new seeds, and what happens to old local varieties. They point out that drumstick leaves, carrots, papaya and red amaranth already supply vitamin A, and that helping families grow these may do more good."
     }
    ],
-   "art": "A laboratory bench with a blue chrysanthemum, a purple tomato cut open, a bowl of golden rice and a milk packet with a small colour-changing label.",
-   "context": "This card shows how knowledge of pigments is used in engineering today, and the questions it raises."
+   "art": "A laboratory bench with a blue chrysanthemum in a vase, a purple tomato cut open, a bowl of golden rice grains, and a milk packet with a small colour-changing label, as four separate objects. Labels: blue, purple, golden, label.",
+   "context": "This card shows how knowledge of pigments is used in engineering today, and the questions it raises.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -782,37 +806,37 @@
    "term": "Pigment",
    "meaning": "A substance that soaks up some colours of light and sends back the rest. The colour you see is the part sent back.",
    "example": "The green of a palak leaf is the light that the leaf's pigment does not soak up.",
-   "art": "A beam of white light hitting a green leaf, with red and blue arrows going in and a green arrow coming out."
+   "art": "A beam of white light hitting a green palak leaf. Red and blue arrows go into the leaf and are absorbed; one green arrow bounces out towards the viewer. Leaf in the centre, arrows clearly coloured. Label: pigment."
   },
   {
    "term": "Chlorophyll",
    "meaning": "The green pigment in leaves and unripe fruit. It catches light that the plant uses to make sugar.",
    "example": "A raw banana is green because its peel is full of chlorophyll.",
-   "art": "A leaf cut open to show tiny green parcels inside each cell."
+   "art": "A palak leaf cut open in cross-section, with a close-up circle showing one cell full of tiny green oval parcels, and a raw green banana beside it. Label: chlorophyll."
   },
   {
    "term": "Chloroplast",
    "meaning": "A tiny green parcel inside a plant cell that holds the chlorophyll.",
    "example": "A leaf is green because each cell holds many chloroplasts.",
-   "art": "One plant cell with a dozen green oval parcels around the edge."
+   "art": "One plant cell drawn as a rounded box, with about a dozen green oval parcels spread around the edge of the cell inside it, and a bracket pointing to one. Label: chloroplast."
   },
   {
    "term": "Carotenoid",
    "meaning": "A yellow, orange or red pigment that dissolves in oil and not in water.",
    "example": "The orange of carrot, mango and marigold is carotenoid.",
-   "art": "A bowl of carrot, mango and marigold with a drop of orange oil beside it."
+   "art": "A bowl holding a sliced carrot, a mango and a marigold flower, all orange, with a drop of orange oil beside the bowl and a drop of water that stays clear. Label: carotenoid."
   },
   {
    "term": "Beta-carotene",
    "meaning": "The orange carotenoid in carrot and mango. Your body cuts it in two to make vitamin A.",
    "example": "Eating a ripe papaya gives you beta-carotene.",
-   "art": "A carrot with a small arrow splitting it into two halves."
+   "art": "A carrot with a small arrow splitting a drawing of one orange molecule into two equal halves, drawn as two matching shapes. Ripe papaya beside it. Label: beta-carotene."
   },
   {
    "term": "Lycopene",
    "meaning": "The red carotenoid in tomato, watermelon and pink guava.",
    "example": "A red tomato cooked in oil gives the oil an orange tint from its lycopene.",
-   "art": "A sliced tomato with a red glow around the seeds."
+   "art": "A sliced red tomato with a red glow around the seeds, a pink guava and a watermelon slice beside it, all with the same red shade. Label: lycopene."
   },
   {
    "term": "Vitamin A",
@@ -830,55 +854,55 @@
    "term": "Vacuole",
    "meaning": "The big bag of watery sap in the middle of a plant cell.",
    "example": "The purple of a cabbage leaf sits in the vacuoles of its cells.",
-   "art": "A plant cell with a large central bag coloured purple."
+   "art": "A plant cell drawn as a box, with a very large central bag, the vacuole, coloured purple and filling most of the cell, and the rest of the cell thin around it. Label: vacuole."
   },
   {
    "term": "Sap",
    "meaning": "The watery liquid inside plant cells and tubes.",
    "example": "When you squeeze a purple cabbage, the sap that runs out is purple.",
-   "art": "A cabbage leaf being squeezed with purple drops falling."
+   "art": "A purple cabbage leaf being squeezed in a hand-like press, with purple drops falling into a small bowl. A dotted outline of a cell showing the purple sap inside. Label: sap."
   },
   {
    "term": "Betalain",
    "meaning": "A magenta or yellow pigment that dissolves in water. It is found only in one large group of related plants.",
    "example": "Beetroot, red amaranth and bougainvillea are coloured by betalains.",
-   "art": "A beetroot, a red amaranth bunch and a pink bougainvillea side by side."
+   "art": "A beetroot, a bunch of red amaranth leaves and a pink bougainvillea flower laid side by side on a table, all in magenta tones, with the same small molecule shape under each. Label: betalain."
   },
   {
    "term": "Acid",
    "meaning": "A sour substance. Lemon juice, vinegar and tamarind water are acids.",
    "example": "A drop of lemon makes purple cabbage water turn pink.",
-   "art": "A lemon half over a tumbler of pink liquid."
+   "art": "A lemon half held over a clear tumbler of pink liquid; one drop falling from the lemon into it. A small sour face drawn on the lemon. Label: acid."
   },
   {
    "term": "Base",
    "meaning": "The chemical opposite of an acid. Baking soda in water and soap in water are bases.",
    "example": "Baking soda stirred into cabbage water turns it blue-green.",
-   "art": "A spoon of baking soda over a tumbler of blue-green liquid."
+   "art": "A spoon of white baking soda above a clear tumbler of blue-green liquid, powder falling in, with a small soap bar beside the tumbler. Label: base."
   },
   {
    "term": "pH",
    "meaning": "A number from 0 to 14 that says how acid or how base a liquid is. Below 7 is acid, 7 is pure water and above 7 is base.",
    "example": "Lemon juice is about pH 2 and baking soda in water is about pH 8.",
-   "art": "A number line from 0 to 14 with a lemon at 2, water at 7 and baking soda at 8."
+   "art": "A number line from 0 to 14 with a tick mark at each number. A lemon sits at 2, a tumbler of water at 7 and a spoon of baking soda at 8. Left end marked acid, right end marked base."
   },
   {
    "term": "Indicator",
    "meaning": "A substance that shows by its colour whether a liquid is acid or base.",
    "example": "Purple cabbage water is an indicator. It turns pink in acid and blue-green in base.",
-   "art": "Three tumblers of cabbage water: pink, purple and blue-green."
+   "art": "Three tumblers of cabbage water in a row: pink with a lemon beside it, purple with plain water, blue-green with baking soda. Labels: acid, pure water, base."
   },
   {
    "term": "Dissolve",
    "meaning": "To mix into a liquid so completely that the pieces cannot be seen.",
    "example": "Salt dissolves in water, and the red of a chilli dissolves in oil.",
-   "art": "A spoon of salt vanishing into a tumbler of water in three small pictures."
+   "art": "Three small pictures left to right: a spoon of salt over a tumbler of water, the grains getting smaller and fewer in the water, and then a clear tumbler with no grains visible. Arrows between. Label: dissolve."
   },
   {
    "term": "Gene",
    "meaning": "A short piece of instructions inside every cell that tells the cell how to build one protein. Parents pass genes to their young.",
    "example": "One gene helps decide whether a hibiscus makes red pigment or none.",
-   "art": "A strip of coiled thread inside a cell with one section lit up."
+   "art": "A strip of coiled thread inside a cell shown in section, with one short section lit up in yellow to show a single gene, and an arrow from it to a red hibiscus flower. Label: gene."
   },
   {
    "term": "Protein",
@@ -890,7 +914,7 @@
    "term": "Variety",
    "meaning": "One of the different forms of the same kind of plant.",
    "example": "Purple, green and white brinjal are three varieties of one plant.",
-   "art": "Three brinjals, purple, green and white, on one plate."
+   "art": "Three brinjals on one plate, one purple, one green and one white, all the same shape and size, with a stalk and leaves of the same plant behind them. Label: three varieties."
   },
   {
    "term": "Pollen",
@@ -902,7 +926,7 @@
    "term": "Nectar",
    "meaning": "A sweet liquid that flowers make as food for the animals that visit them.",
    "example": "A sunbird pushes her thin beak into a hibiscus to reach nectar.",
-   "art": "A sunbird at a red flower with a drop of nectar at its base."
+   "art": "A sunbird perched at a red hibiscus flower, her thin curved beak pushed into the flower, with a drop of nectar at the base of the petals shown in a magnified circle. Label: nectar."
   },
   {
    "term": "Pollinator",
@@ -914,13 +938,13 @@
    "term": "Ultraviolet light",
    "meaning": "Light with waves too short for human eyes to see. Bees and many other animals can see it.",
    "example": "A sunflower has a dark centre in ultraviolet light, and you cannot see it.",
-   "art": "A yellow flower shown twice, once plain and once with a dark target in the middle."
+   "art": "Two copies of the same yellow sunflower side by side: left plain yellow as we see it, right with a dark target pattern in the middle as a bee sees under ultraviolet. Label: ultraviolet."
   },
   {
    "term": "Nectar guide",
    "meaning": "A mark on a petal, often seen only in ultraviolet light, that points a visitor to the nectar.",
    "example": "The dark centre of a sunflower is a nectar guide for a bee.",
-   "art": "A flower with a dark target in the middle and an arrow pointing in."
+   "art": "A sunflower with a dark target in the middle, a bee on a straight arrow flying towards the centre and a drop of nectar shown at the middle. Label: nectar guide."
   },
   {
    "term": "Colour sensor",
@@ -932,31 +956,31 @@
    "term": "Ripen",
    "meaning": "To go through the changes that make a fruit ready to eat: new colour, sweeter, softer and scented.",
    "example": "A green mango ripens into a soft, sweet, yellow mango in a few days.",
-   "art": "Four mangoes from green to yellow in a row."
+   "art": "Four mangoes in a row on a table, changing from deep green to light green to yellow-green to yellow, with an arrow marked days under them. Label: ripen."
   },
   {
    "term": "Starch",
    "meaning": "A food store that plants make from sugar. It is not sweet. Ripening fruit cuts it back into sugar.",
    "example": "A raw banana is full of starch and tastes chalky. A ripe one tastes sweet.",
-   "art": "A raw banana and a ripe banana with a drawing of starch chains breaking into pieces."
+   "art": "Left: a raw green banana with a magnified circle of long starch chains. Right: a ripe yellow banana with a magnified circle where the chains are broken into small sugar pieces. Arrow between them. Label: starch to sugar."
   },
   {
    "term": "Ethylene",
    "meaning": "A gas with no colour that plants make. A little of it tells fruit to start ripening.",
    "example": "A ripe banana gives off ethylene and hurries the fruit next to her.",
-   "art": "A ripe banana in a bag with small dots drifting to green mangoes."
+   "art": "A ripe banana in a paper bag with small dots drifting out and across to a few green mangoes next to it, with the mangoes turning yellow at the edges. Label: ethylene."
   },
   {
    "term": "Control",
    "meaning": "A set-up where you change nothing, so you can see what the other set-ups did to the result.",
    "example": "The bag of tomatoes with no banana is the control. It shows what the bag alone does.",
-   "art": "Three paper bags side by side, one with a banana, one empty and one open on a plate."
+   "art": "Three paper bags side by side, each holding green tomatoes. Bag 1 also holds a ripe banana, bag 2 holds only tomatoes, bag 3 is open on a plate with tomatoes. Labels under them: banana, control, open."
   },
   {
    "term": "Seed dispersal",
    "meaning": "Seeds being carried away from the parent plant, for example inside an animal that eats the fruit.",
    "example": "A bulbul eats a lantana berry and drops the seed far from the bush.",
-   "art": "A bulbul flying off from a tree with a berry in her beak."
+   "art": "A bulbul flying away from a lantana bush with a small berry in her beak, and a dotted line to the far side of the picture where a seed lands in the ground. Label: seed dispersal."
   },
   {
    "term": "Signal",
@@ -968,7 +992,7 @@
    "term": "Dye",
    "meaning": "A pigment taken from one thing and fixed onto another, such as cloth.",
    "example": "Indigo leaves have been used in India to dye cloth deep blue for over 2,000 years.",
-   "art": "A blue cloth hanging beside an indigo plant."
+   "art": "A length of deep blue cloth hanging on a line beside an indigo plant with its green leaves, and a bowl of crushed leaves. Label: dye."
   },
   {
    "term": "Coevolution",
@@ -986,31 +1010,31 @@
    "term": "Nutrient",
    "meaning": "A substance that a living being needs from outside to grow and stay healthy.",
    "example": "A plant takes up nutrients such as nitrogen from the soil, and a leaf that lacks them turns yellow.",
-   "art": "Roots in soil with arrows carrying small dots up to a leaf."
+   "art": "A plant drawn with roots in soil and arrows carrying small dots up the stem to a green leaf, with a yellow leaf on the side marked short of nutrients. Label: nutrients."
   },
   {
    "term": "Mineral",
    "meaning": "A solid substance that is not made by living beings. Plants take in tiny amounts from the soil.",
    "example": "Iron and magnesium are minerals that a plant needs, and magnesium sits in the middle of every chlorophyll molecule.",
-   "art": "A handful of soil with a few shining grains and an arrow to a root."
+   "art": "A handful of soil with a few shining grains, an arrow from the grains to a root hair, and a small magnesium dot inside a chlorophyll shape in a magnified circle. Label: mineral."
   },
   {
    "term": "Atom",
    "meaning": "One of the tiny pieces that everything is built from. It is too small to see even with a school microscope.",
    "example": "A metal atom of aluminium joins the pigment in a hydrangea and turns the flower blue.",
-   "art": "A flower petal zoomed in to show dots joined together."
+   "art": "A hydrangea flower petal zoomed in to show tiny round dots joined to each other in a pattern, with one metal dot, aluminium, in the middle of the group. Label: atom."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together. A pigment is a molecule.",
    "example": "One chlorophyll molecule catches light, and a leaf holds billions of them.",
-   "art": "A cluster of coloured balls joined by sticks."
+   "art": "A cluster of coloured balls of two kinds joined by sticks, drawn as one pigment molecule, with a leaf in the background showing billions of them as dots. Label: molecule."
   },
   {
    "term": "Fossil",
    "meaning": "The remains or print of a living being from long ago, kept in rock.",
    "example": "A leaf print pressed into old rock is a fossil of a leaf that lived millions of years ago.",
-   "art": "A leaf print in a grey rock."
+   "art": "A leaf print pressed into a flat grey rock, the veins clearly visible in the stone, with a living leaf of the same shape beside it. Label: fossil."
   }
  ],
  "experiments": [
@@ -1205,7 +1229,8 @@
      },
      "think": "A pigment's colour depends on what it is mixed with. So is the colour in the pigment, or in the meeting of the pigment and its surroundings?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Pigments, Three Cups\": quarter of a purple cabbage, 1 teaspoon of turmeric powder, piece of beetroot about as big as a small fist, 1 lemon, 2 teaspoons of baking soda, 9 clear plastic cups or small steel katoris, sheet of white paper or a white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1348,7 +1373,8 @@
      },
      "think": "If one ripe fruit hurries its neighbours, what would that do to the way a shopkeeper stacks a basket?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does a ripe banana hurry the tomatoes beside her?\": 6 firm tomatoes that are still mostly green or pale, 1 very ripe banana, 2 paper bags, 1 plate, pen and 3 paper labels, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1449,7 +1475,8 @@
      "parent": "The yellow and orange bands are carotenoids that were in the green leaf all along. The test cannot tell us exactly which carotenoids or how much. It shows only that the green was covering other pigments.",
      "think": "If a green leaf hides yellow and orange, what else in the world might be hiding colours we cannot see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pulling the green apart: the colours hidden in a leaf\": 6 spinach leaves or a handful of coriander leaves, 2 strips of coffee filter paper or thick white blotting paper, 2 tablespoons of surgical spirit or isopropyl alcohol from a chemist, tall clear plastic cup or small bottle with a wide mouth, 2 pencils and tape, steel spoon or a coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1533,7 +1560,8 @@
      "parent": "Red tomato goes to carotenoid. Red amaranth and beetroot go to betalain. Jamun, brinjal skin, purple cabbage and hibiscus go to anthocyanin. Palak goes to chlorophyll. Kokum rind is anthocyanin.",
      "think": "Why do you think plants use four different families to make colour, when one might do?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen colour sort: which family is it?\": 8, white tissue paper or kitchen towel, little cooking oil in a katori, little water in a katori, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1621,7 +1649,8 @@
      "parent": "Vinegar and tamarind water go pink. Soapy water goes green. Curd water is slightly acid and may go pinkish. Plain tap water leaves the paper purple or slightly blue.",
      "think": "You made the colour appear with your own hand. Where was it before you wrote?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cabbage-paper messages: writing with lemon and baking soda\": quarter of a purple cabbage steeped in warm water, plate or tray with a rim, 2 sheets of thick white kitchen towel or plain thick paper, lemon and a little baking soda in water, 2 cotton buds or thin paintbrushes, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1690,7 +1719,8 @@
      "parent": "People who cannot tell red from green are often very good at finding ripe fruit, because they learn to use smell and softness. Colour is only one clue. A ripe guava is green outside, and smell tells you.",
      "think": "If a different animal sees a different bowl, which bowl is the real one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The fruit bowl in grey: what a two-sensor animal misses\": bowl with 4, phone with a black-and-white photo mode or a photo editor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1772,7 +1802,8 @@
      "parent": "Visitors are not guaranteed. If no one comes in the time, that is a fair result too. Try another time of day.",
      "think": "If most flowers have many kinds of visitor, why do their colours look so different from each other?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the flower: guess the visitor\": 3 different flowers, paper and pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1846,7 +1877,8 @@
      "parent": "A real flower is never designed from nothing. Over many generations, the flowers that were found and visited made more seeds.",
      "think": "Is the flower designing the visitor, or the visitor designing the flower?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a flower for one visitor\": paper, coloured pencils or crayons, scissors and glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1915,7 +1947,8 @@
      "parent": "There is no single answer. One idea is that visitors who are cheated learn to stay away, so the plant loses visits.",
      "think": "Is telling the truth good for the plant, the butterfly or both?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lantana and madhumalti: the flowers that change colour\": lantana bush, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2080,7 +2113,8 @@
      "parent": "The result will differ with temperature, so do not worry if it differs from what you expected. The lesson is that colour is one clue among several.",
      "think": "If a fruit's colour does not tell you when it is ripe, what is it telling the animals it was made for?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of ripening: colour, softness, smell and starch\": 1 green banana, 1 hard, 1 green guava or a green mango, plate, coloured pencils, notebook, tincture of iodine from a chemist. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2223,7 +2257,8 @@
      "parent": "Do not expect a clear, neat order. Some pigments change colour as well as fade. Do not guess the order for your child. Whatever the order, write it down and compare it with other families.",
      "think": "Plants keep their colours alive by making new pigment all the time. What would happen to a flower if it stopped?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which plant colours fade in sunlight? A week on the window sill\": 5 plant colours: turmeric water, 5 strips of thick white paper or watercolour paper, thin paintbrush or cotton buds, piece of dark card or foil, clips or tape, sunny window sill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2317,7 +2352,8 @@
     "Paint a rainbow strip using cabbage water with different amounts of lemon and baking soda to make the whole chart in one go.",
     "Use a second indicator, such as turmeric, to extend the chart into the strong base end."
    ],
-   "your_turn": "Design your own indicator chart from a different plant, such as hibiscus or red onion skin, and compare it with the cabbage chart. Which gives more colours?"
+   "your_turn": "Design your own indicator chart from a different plant, such as hibiscus or red onion skin, and compare it with the cabbage chart. Which gives more colours?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Which kitchen liquid is the most sour? Build a colour chart with cabbage water\": cabbage water from a quarter of a cabbage, 6 liquids such as lemon juice, clear plastic cups, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2391,7 +2427,8 @@
     "Use a small card with the ripe colour in a safe texture, such as raised dots, so it can be felt.",
     "Make a paper ruler that measures how far a thumb sinks in."
    ],
-   "your_turn": "Design a ripeness check for a fruit that is green even when ripe, such as a guava, and test it on a friend."
+   "your_turn": "Design a ripeness check for a fruit that is green even when ripe, such as a guava, and test it on a friend.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A ripeness check for a fruit seller who cannot tell red from green\": 3 or 4 fruits at different stages, paper and pencil, small kitchen scale if you have one, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2426,43 +2463,83 @@
      "items": [
       {
        "f": "Palak leaf",
-       "b": "Chlorophyll. The green of leaves."
+       "b": "Chlorophyll. The green of leaves.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange carrot",
-       "b": "Carotenoid. The orange is beta-carotene, which dissolves in oil."
+       "b": "Carotenoid. The orange is beta-carotene, which dissolves in oil.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red ripe tomato",
-       "b": "Carotenoid. The red is lycopene, which dissolves in oil."
+       "b": "Carotenoid. The red is lycopene, which dissolves in oil.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jamun skin that stains your tongue",
-       "b": "Anthocyanin. It dissolves in water, so it washes off."
+       "b": "Anthocyanin. It dissolves in water, so it washes off.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Magenta beetroot",
-       "b": "Betalain. It looks like purple cabbage but is a different family."
+       "b": "Betalain. It looks like purple cabbage but is a different family.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Marigold garland",
-       "b": "Carotenoid. Yellow and orange carotenoids colour the petals."
+       "b": "Carotenoid. Yellow and orange carotenoids colour the petals.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Purple cabbage",
-       "b": "Anthocyanin. It turns pink with lemon and green with baking soda."
+       "b": "Anthocyanin. It turns pink with lemon and green with baking soda.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pink bougainvillea 'petals'",
-       "b": "Betalain. The papery pink parts are leaves coloured by betalain."
+       "b": "Betalain. The papery pink parts are leaves coloured by betalain.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red thandu keerai, also called red amaranth",
-       "b": "Betalain. It colours the dal pink."
+       "b": "Betalain. It colours the dal pink.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw banana peel",
-       "b": "Chlorophyll. The green hides carotenoids that show when it ripens."
+       "b": "Chlorophyll. The green hides carotenoids that show when it ripens.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red oil floating on a rasam",
@@ -2470,39 +2547,75 @@
       },
       {
        "f": "Purple brinjal skin",
-       "b": "Anthocyanin. A green or white brinjal makes less or none."
+       "b": "Anthocyanin. A green or white brinjal makes less or none.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red pomegranate seeds",
-       "b": "Anthocyanin. If one step fails, the seeds stay pale."
+       "b": "Anthocyanin. If one step fails, the seeds stay pale.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pink dragon fruit",
-       "b": "Betalain. A cactus fruit, like prickly pear."
+       "b": "Betalain. A cactus fruit, like prickly pear.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange papaya flesh",
-       "b": "Carotenoid. Mostly beta-carotene and relatives."
+       "b": "Carotenoid. Mostly beta-carotene and relatives.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red hibiscus flower",
-       "b": "Anthocyanin. Pink, red and white hibiscus are one kind of plant."
+       "b": "Anthocyanin. Pink, red and white hibiscus are one kind of plant.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green curry leaf",
-       "b": "Chlorophyll. The yellow carotenoids show when the leaf falls."
+       "b": "Chlorophyll. The yellow carotenoids show when the leaf falls.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kokum rind in sol kadhi",
-       "b": "Anthocyanin. It dissolves in water and makes the drink pink."
+       "b": "Anthocyanin. It dissolves in water and makes the drink pink.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red watermelon flesh",
-       "b": "Carotenoid. The red is lycopene, like tomato."
+       "b": "Carotenoid. The red is lycopene, like tomato.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "New red leaf of a mango tree",
-       "b": "Anthocyanin. The red is temporary and the leaf is healthy. Scientists still argue about why."
+       "b": "Anthocyanin. The red is temporary and the leaf is healthy. Scientists still argue about why.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -2637,7 +2750,11 @@
       },
       {
        "f": "Sunflower, plain yellow to a child",
-       "b": "Bees. A bee sees two tones, with a dark middle."
+       "b": "Bees. A bee sees two tones, with a dark middle.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lantana bunch with yellow flowers in the middle and pink round the edge",
@@ -2661,7 +2778,11 @@
       },
       {
        "f": "Jasmine that begins to smell in the evening",
-       "b": "Moths. Jasmine is pale and gives out its scent after dark."
+       "b": "Moths. Jasmine is pale and gives out its scent after dark.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red hibiscus held out from the bush with plenty of nectar",
@@ -3465,7 +3586,8 @@
    ],
    "a": 1,
    "why": "Some patterns hold, such as red for birds, but most flowers have many visitors. A clue is not a rule.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "mcq",

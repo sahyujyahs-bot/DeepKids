@@ -45,13 +45,13 @@
    "term": "Sample",
    "meaning": "A sample is a small part that you count or measure, so that you can work out the whole.",
    "example": "You count the chana in one spoonful. That spoonful is your sample of the whole tumbler.",
-   "art": "One level tablespoon of chana tipped onto a steel plate, next to a full tumbler of chana."
+   "art": "One level tablespoon of chana tipped onto a steel plate, drawn as a small heap of pale chickpeas, standing beside a full steel tumbler of chana. Labels: 'sample' on the plate and 'whole' on the tumbler."
   },
   {
    "term": "Red blood cell",
    "meaning": "A red blood cell is a small disc-shaped cell that carries oxygen in your blood. A grown red blood cell has no nucleus.",
    "example": "More than 8 out of every 10 of your own cells are red blood cells.",
-   "art": "A stream of red disc-shaped cells with dimpled centres moving through a narrow tube."
+   "art": "Red blood cells drawn as dimpled red discs, thin in the middle, flowing in a line through a narrow tube with arrows showing the direction. One cell enlarged on the side to show its shape and no nucleus. Label: 'red blood cell'."
   },
   {
    "term": "Cell division",
@@ -75,19 +75,19 @@
    "term": "Capillary",
    "meaning": "A capillary is the thinnest kind of blood tube. Its wall is one cell thick, so food and oxygen can pass through to the cells nearby.",
    "example": "Press your fingernail and it goes pale, because you pushed the blood out of the capillaries under it.",
-   "art": "A very thin tube with red blood cells passing through in single file, and body cells packed close on both sides."
+   "art": "A very thin tube running across the page, with red blood cells passing through one by one in single file. On both sides, body cells packed tightly against the tube wall. A small arrow marks oxygen and food passing through the wall. Label: 'capillary'."
   },
   {
    "term": "Microbe",
    "meaning": "A microbe is a living being too small to see with your eyes alone. Most microbes are a single cell.",
    "example": "Bacteria and yeasts are microbes.",
-   "art": "A drop of water with three kinds of tiny single cells in it: rods, balls and an oval yeast with a bud."
+   "art": "A round drop of water drawn large and clear, with three kinds of single cells inside it: rod-shaped cells, round ball cells and one oval yeast cell with a small bud on its side. A label for each: 'rod', 'ball', 'yeast'."
   },
   {
    "term": "Bacterium",
    "meaning": "A bacterium is a single-celled living being with no nucleus. Many are called bacteria. Most bacteria are about ten times smaller across than your own cells.",
    "example": "The bacteria in curd turn milk sour and thick.",
-   "art": "A group of rod-shaped and ball-shaped bacteria next to a much larger human cheek cell, to show the difference in size."
+   "art": "A group of rod-shaped and ball-shaped bacteria drawn small, beside a much larger flat human cheek cell with its nucleus. A bar under both with ten bacteria across the cell width. Labels: 'bacteria', 'cheek cell'."
   },
   {
    "term": "Microbiome",
@@ -99,25 +99,25 @@
    "term": "Large intestine",
    "meaning": "The large intestine is the wide last part of your food tube. Food that your own body could not digest ends up there. Most of your microbes live in it.",
    "example": "The fibre from a banana or from sambar vegetables reaches your large intestine, and bacteria there feed on it.",
-   "art": "A simple drawing of the food tube inside a body, with the wide last loop coloured and labelled 'large intestine'."
+   "art": "A simple outline of a body with the whole food tube drawn inside it, from the mouth to the end. The wide last loop round the edge is coloured orange and labelled 'large intestine'. The rest of the tube is pale pink."
   },
   {
    "term": "Fibre",
    "meaning": "Fibre is the part of plant food that your own body has no way to break down. Many gut bacteria can break it down.",
    "example": "Whole ragi, dal, banana, guava and vegetables are rich in fibre.",
-   "art": "A banana-leaf plate with ragi mudde, dal, a guava and beans poriyal."
+   "art": "A banana-leaf plate on a plain table with ragi mudde in the middle, a heap of dal, a ripe guava cut in half, and beans poriyal. Each food drawn large and distinct, with warm colours. A single label: 'fibre-rich foods'."
   },
   {
    "term": "Plaque",
    "meaning": "Plaque is the soft, sticky coat that grows on teeth. It is made of living bacteria and the glue they make.",
    "example": "The furry feeling on your teeth in the morning is plaque.",
-   "art": "A close view of two front teeth with a pale, soft layer along the gum line."
+   "art": "A close view of two front teeth at the gum line, with a pale, soft, slightly fuzzy layer along the edge at the gum. A tiny magnified circle beside it shows many bacteria in a sticky coat. Label: 'plaque'."
   },
   {
    "term": "Biofilm",
    "meaning": "A biofilm is a layer of microbes who stick to a surface and to each other, inside a slime that they make themselves.",
    "example": "Plaque on teeth and the slippery layer inside a water bottle that is not washed are both biofilms.",
-   "art": "A side view of a surface with bacteria of several shapes packed in layers inside a clear slime."
+   "art": "A side view of a surface with bacteria of several shapes, rods, balls and curved ones, packed in layers inside a clear slime. A thin glassy line shows the slime edge. A small water bottle icon in the corner. Label: 'biofilm'."
   },
   {
    "term": "Germ-free",
@@ -129,7 +129,7 @@
    "term": "Micrometre",
    "meaning": "A micrometre is one thousandth of a millimetre. Scientists use it to measure cells.",
    "example": "A red blood cell is about 8 micrometres across. A bacterium is about 1 or 2.",
-   "art": "A ruler's one-millimetre gap zoomed in and divided into a thousand tiny parts, with a red blood cell covering eight of them."
+   "art": "A ruler's one-millimetre gap zoomed in, the gap divided into one thousand tiny equal parts shown as fine ticks. A red blood cell drawn on top covering eight of the parts. A small bracket marks one micrometre. Labels: '1 millimetre', 'red blood cell'."
   }
  ],
  "explanations": [
@@ -144,7 +144,8 @@
     "17 trillion is 17,000,000,000,000. In the Indian system that is 17 lakh crore."
    ],
    "perspectives": [],
-   "art": "A child's outline filled with tiny dots, with a magnifying circle on one fingertip showing a small square of counted cells and a multiplication sign."
+   "art": "A child's outline filled with tiny dots, with a magnifying circle on one fingertip showing a small square of counted cells and a multiplication sign.",
+   "tier": "req"
   },
   {
    "concept": "Each of your cells is alive",
@@ -166,7 +167,8 @@
      "explanation": "A cell takes in many signals at once, weighs them and acts. That is what deciding means, even when it is done with chemicals and not with a brain."
     }
    ],
-   "art": "A white blood cell with a wavy edge crawling between round red blood cells towards a small dark bacterium."
+   "art": "A white blood cell with a wavy edge crawling between round red blood cells towards a small dark bacterium.",
+   "tier": "req"
   },
   {
    "concept": "The kinds of cells in you, by number",
@@ -179,7 +181,8 @@
     "A human egg cell is about a tenth of a millimetre across. It is one of the few human cells that sharp eyes can just see."
    ],
    "perspectives": [],
-   "art": "A pie chart drawn as a round plate, with a very large red slice labelled 'red blood cells' and a few thin slices labelled 'platelets' and 'all the rest'."
+   "art": "A pie chart drawn as a round plate, with a very large red slice labelled 'red blood cells' and a few thin slices labelled 'platelets' and 'all the rest'.",
+   "tier": "opt"
   },
   {
    "concept": "A body grows by making more cells",
@@ -192,7 +195,8 @@
     "A banyan grows from a seed smaller than a mustard seed to a tree that covers a field, by adding cells."
    ],
    "perspectives": [],
-   "art": "A branching drawing in which one cell becomes two, then four, then eight, with the bottom row fading into a crowd too large to draw."
+   "art": "A branching drawing in which one cell becomes two, then four, then eight, with the bottom row fading into a crowd too large to draw.",
+   "tier": "req"
   },
   {
    "concept": "Staying the same size: new cells in, old cells out",
@@ -205,7 +209,8 @@
     "Your fingernail grows about 3 millimetres a month, because cells at its root keep dividing."
    ],
    "perspectives": [],
-   "art": "A bucket with a tap running in at the top and a hole at the bottom, the water level steady, labelled 'new cells in' and 'old cells out'."
+   "art": "A bucket with a tap running in at the top and a hole at the bottom, the water level steady, labelled 'new cells in' and 'old cells out'.",
+   "tier": "req"
   },
   {
    "concept": "The cells in you that are not yours",
@@ -218,7 +223,8 @@
     "The smell of a sweaty shirt is made by skin bacteria feeding on sweat. Fresh sweat has almost no smell."
    ],
    "perspectives": [],
-   "art": "An outline of a body with a thick band of coloured dots in the large intestine, some in the mouth and on the skin, and none in the heart, muscles and brain."
+   "art": "A body outline with a thick band of coloured dots in the large intestine, a few dots in the mouth and on the skin, and no dots in the heart, muscles or brain. A small key: one dot is bacteria. Pale body colour so dots stand out.",
+   "tier": "rec"
   },
   {
    "concept": "What your microbes do for you, and what you do for them",
@@ -231,7 +237,8 @@
     "Idli, dosa, curd, kanji and dhokla are made by microbes, and each brings living microbes or the things they made into your gut."
    ],
    "perspectives": [],
-   "art": "A cut-away view of the gut wall, with bacteria on the inside breaking long plant threads into small pieces that pass into the wall's cells."
+   "art": "A cut-away of the gut wall. On the inside, bacteria are breaking long plant threads into short small pieces. The small pieces pass into the wall cells through arrows. Labels: 'fibre', 'bacteria', 'gut wall cell'.",
+   "tier": "rec"
   },
   {
    "concept": "Where your microbes came from",
@@ -244,7 +251,8 @@
     "A child who moves from Chennai to Shillong and eats different food will slowly carry a somewhat different gut community."
    ],
    "perspectives": [],
-   "art": "A newborn baby held by her mother, with small coloured dots passing from the mother's skin, from milk, from a grandmother's hands and from a family dog."
+   "art": "A newborn baby held by her mother, with small coloured dots passing from the mother's skin, from milk, from a grandmother's hands and from a family dog.",
+   "tier": "opt"
   },
   {
    "concept": "The coat on your teeth is a city of bacteria",
@@ -257,7 +265,8 @@
     "A neem or babool twig, a brush and a finger with tooth powder all work in the same way, by wiping the coat off."
    ],
    "perspectives": [],
-   "art": "A greatly enlarged side view of a tooth surface near the gum, with rod-shaped and ball-shaped bacteria stacked in a soft layer."
+   "art": "A greatly enlarged side view of a tooth surface near the gum, with rod-shaped and ball-shaped bacteria stacked in a soft layer.",
+   "tier": "rec"
   },
   {
    "concept": "Are you one living being or many?",
@@ -283,7 +292,8 @@
      "explanation": "The body treats its microbes as neighbours to be managed. It feeds them, keeps them on the surfaces, and attacks any that cross into the blood. That looks like a border between two sides who mostly get on."
     }
    ],
-   "art": "A child's outline made of many small different figures: round cells, rod-shaped bacteria and a few yeasts, all inside one outline."
+   "art": "A child's outline made of many small different figures: round cells, rod-shaped bacteria and a few yeasts, all inside one outline.",
+   "tier": "rec"
   },
   {
    "concept": "Down to atoms, and out to the whole Earth",
@@ -296,7 +306,8 @@
     "Bacteria live in hot springs, in Antarctic ice, in clouds and in rock deep under the sea floor."
    ],
    "perspectives": [],
-   "art": "A zoom drawing in three steps: the Earth, then a child standing on it, then one cell of her hand filled with tiny dots for atoms."
+   "art": "A zoom drawing in three steps: the Earth, then a child standing on it, then one cell of her hand filled with tiny dots for atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Do your gut microbes change how you feel?",
@@ -308,7 +319,8 @@
     "Shops sell 'probiotic' drinks that promise a better mood. The evidence for such promises is weak so far."
    ],
    "perspectives": [],
-   "art": "A simple body outline with a dotted line running both ways between the brain and the gut, and a question mark beside it."
+   "art": "A simple body outline with the brain and the gut drawn in colour. A dotted two-way line runs along the vagus nerve between them with small arrows both ways. A large question mark beside the line. Label: 'vagus nerve'.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -475,9 +487,9 @@
   "art": [
    "A woman in an 1880s dress at a wooden table, drawing with a fine pen beside a brass microscope, with glass plates stacked near her.",
    "A glass plate held up to a sunny window by a man's hand, its jelly melted into a grey puddle that runs to one edge.",
-   "A kitchen shelf by a window with a row of red and gold fruit jellies standing firm in bright sun.",
-   "Two dishes on a window sill in full sun: one with a melted runny layer, one with a firm red jelly keeping its shape.",
-   "A clear firm plate seen from above with separate small round dots, white, yellow and one pale pink.",
+   "A kitchen shelf by a sunny window in 1881 with a row of red and gold fruit jellies in flat glass dishes, each standing firm and holding its shape in bright light. A pot and a wooden spoon beside it. Warm sunlight.",
+   "Two shallow dishes on a window sill in full sun. In the left dish a melted, runny layer of gelatine, in the right dish a firm red jelly keeping its shape. Hot sun rays from the window, labels 'melted' and 'firm'.",
+   "A clear firm jelly plate seen from above with separate small round dots spread over it, white, yellow and one pale pink, each dot a bacterial colony. A drawn ring marks the plate edge, a small pen beside it. Labelled 'one dot, one colony'.",
    "A modern laboratory worker in Chennai wiping a cotton swab across a round plate of clear jelly."
   ]
  },
@@ -507,15 +519,27 @@
       },
       {
        "f": "The days one red blood cell lives",
-       "b": "About 120 days, which is four months."
+       "b": "About 120 days, which is four months.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bones in a grown-up's body",
-       "b": "206."
+       "b": "206.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The kinds of bacteria found in human mouths",
-       "b": "About 700 kinds. One mouth holds a few hundred of them."
+       "b": "About 700 kinds. One mouth holds a few hundred of them.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The grains of rice in a 1 kilogram bag",
@@ -539,7 +563,11 @@
       },
       {
        "f": "The nerve cells in one human brain",
-       "b": "About 86 billion, which is 8,600 crore. Suzana Herculano-Houzel's team counted them in 2009."
+       "b": "About 86 billion, which is 8,600 crore. Suzana Herculano-Houzel's team counted them in 2009.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The new cells a grown-up's body makes in one day",
@@ -547,7 +575,11 @@
       },
       {
        "f": "The trees on Earth",
-       "b": "About 3 trillion, which is 3 lakh crore."
+       "b": "About 3 trillion, which is 3 lakh crore.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The cells of your own in a ten-year-old's body",
@@ -555,11 +587,19 @@
       },
       {
        "f": "The bacteria living on and in one grown-up",
-       "b": "About 38 trillion, which is 38 lakh crore."
+       "b": "About 38 trillion, which is 38 lakh crore.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The atoms in one human cell",
-       "b": "About 100 trillion. One cell has more atoms than your body has cells."
+       "b": "About 100 trillion. One cell has more atoms than your body has cells.",
+       "img": {
+        "src": "media/cards/cells-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The ants on Earth",
@@ -669,15 +709,27 @@
      "items": [
       {
        "f": "A red blood cell in your finger",
-       "b": "My own living cell. She has no nucleus, but she is alive and carries oxygen."
+       "b": "My own living cell. She has no nucleus, but she is alive and carries oxygen.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bacterium in the coat on your teeth",
-       "b": "A living guest. She is a single cell with her own instructions."
+       "b": "A living guest. She is a single cell with her own instructions.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The hard white enamel of a tooth",
-       "b": "Not alive. Cells built it before the tooth came through, and it has no cells in it."
+       "b": "Not alive. Cells built it before the tooth came through, and it has no cells in it.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hair, above the skin",
@@ -685,11 +737,19 @@
       },
       {
        "f": "A nerve cell in your brain",
-       "b": "My own living cell. Most of them are as old as you are."
+       "b": "My own living cell. Most of them are as old as you are.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A yeast cell on your scalp",
-       "b": "A living guest. Yeasts are single-celled fungi, and they live on everyone's skin."
+       "b": "A living guest. Yeasts are single-celled fungi, and they live on everyone's skin.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bacterium in your large intestine, breaking down fibre",
@@ -697,11 +757,19 @@
       },
       {
        "f": "The white tip of a fingernail",
-       "b": "Not alive. That is why cutting it does not hurt."
+       "b": "Not alive. That is why cutting it does not hurt.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A white blood cell chasing a bacterium",
-       "b": "My own living cell. She senses, follows and swallows."
+       "b": "My own living cell. She senses, follows and swallows.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mite in a hair root on a grown-up's face",
@@ -709,7 +777,11 @@
       },
       {
        "f": "The water in your blood",
-       "b": "Not alive. More than half of your body is water, and your cells live in it."
+       "b": "Not alive. More than half of your body is water, and your cells live in it.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flake of skin falling off your arm",
@@ -717,11 +789,19 @@
       },
       {
        "f": "A piece of bone",
-       "b": "Argue it. Bone is hard mineral, which is not alive, with living bone cells sitting inside it."
+       "b": "Argue it. Bone is hard mineral, which is not alive, with living bone cells sitting inside it.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mitochondrion inside a muscle cell",
-       "b": "Argue it. It is part of your cell. But its ancestors were free bacteria, and it still has its own instructions."
+       "b": "Argue it. It is part of your cell. But its ancestors were free bacteria, and it still has its own instructions.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby's cell still living in the mother's blood years later",
@@ -733,7 +813,11 @@
       },
       {
        "f": "A curd bacterium you swallowed at lunch",
-       "b": "Argue it. She is a living guest, but she may only be passing through."
+       "b": "Argue it. She is a living guest, but she may only be passing through.",
+       "img": {
+        "src": "media/cards/cells-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A virus resting inside one of your gut bacteria",
@@ -1023,7 +1107,8 @@
      },
      "context": "This is the last step of the Morning Coat test. Here you compare the two charts and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Morning Coat: how much of the bacteria coat on your teeth grows back in one night?\": liquid food colour, teaspoon and a small katori, coconut oil or lip balm, toothbrush and toothpaste, mirror and a torch or a phone light, tumbler of water, old towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1215,7 +1300,8 @@
      },
      "context": "This is the last step of Count Without Counting. Here you use the method on rice, which is too many to count."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count Without Counting: can one spoonful tell you how many are in the whole tumbler?\": dry kabuli chana or rajma, small steel tumbler, tablespoon, steel plate, teaspoon and about a tumbler of uncooked rice, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1315,7 +1401,8 @@
      },
      "context": "This is the last step of Pink Again. Here you explain why the cold finger turned pink more slowly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pink Again: does blood reach a cold fingertip as fast as a warm one?\": mug of cold water, mug of warm water, towel, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1440,7 +1527,8 @@
      },
      "context": "This is the last step of Count the Doublings. Here you write down the pattern and check what it means."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Doublings: from one cell to seventeen trillion\": phone calculator, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1537,7 +1625,8 @@
      },
      "context": "This is the last step of Where Would You Live? Here you say what the map shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Would You Live? A microbe map of your own body\": large sheet of paper, colour pencils: blue, two small pieces of thin tissue paper or newspaper, mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1616,7 +1705,8 @@
      },
      "context": "This is the last step of A Day as One Cell. Here you share the comic and compare the cell's life with your own."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Day as One Cell: a comic in six boxes\": sheet of paper folded into six boxes, pencil and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1734,7 +1824,8 @@
      },
      "context": "This is the last step of the Nail March. Here you take the final measurement and explain it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Nail March: how fast do your cells build a fingernail and a toenail?\": nail polish in a dark colour, ruler marked in millimetres, strip of white paper and a sharp pencil, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1827,7 +1918,8 @@
      },
      "context": "This is the last step of Feed Every Cell. Here you test your design against a blocked tube."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feed Every Cell: design the blood tubes for a patch of body\": maths notebook with squared paper, red pencil and an ordinary pencil, eraser. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

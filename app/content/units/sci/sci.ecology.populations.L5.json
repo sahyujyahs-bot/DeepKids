@@ -155,7 +155,8 @@
     "India's tiger numbers are worked out one forest at a time, because each forest holds its own population."
    ],
    "perspectives": [],
-   "art": "A circle of forest with four arrows: young born inside, old animals fading inside, one animal walking in and one walking out."
+   "art": "A circle of forest with four arrows: young born inside, old animals fading inside, one animal walking in and one walking out.",
+   "tier": "req"
   },
   {
    "concept": "Doubling: why growth by multiplying is so fast",
@@ -168,7 +169,8 @@
     "Milk left out on a warm day turns sour within hours, because the bacteria in it double again and again."
    ],
    "perspectives": [],
-   "art": "A row of squares with rice heaps doubling from one grain to a heap spilling over its square."
+   "art": "A row of squares with rice heaps doubling from one grain to a heap spilling over its square.",
+   "tier": "req"
   },
   {
    "concept": "Limiting factors: what holds a number down",
@@ -181,7 +183,8 @@
     "Under a thick banyan, almost no seedlings grow, because the limiting factor there is light."
    ],
    "perspectives": [],
-   "art": "A potted plant with a full watering can and bright sun beside it, but pale small leaves, and an empty bag labelled 'nitrogen'."
+   "art": "A potted plant with a full watering can and bright sun beside it, but pale small leaves, and an empty bag labelled 'nitrogen'.",
+   "tier": "req"
   },
   {
    "concept": "Carrying capacity and the S-shaped curve",
@@ -194,7 +197,8 @@
     "On the half island, the forest levelled off near 18 trees, because there were only 18 squares."
    ],
    "perspectives": [],
-   "art": "A line graph shaped like a stretched S that flattens under a dotted line labelled K, beside a grid of 36 squares full of beans."
+   "art": "A line graph shaped like a stretched S that flattens under a dotted line labelled K, beside a grid of 36 squares full of beans.",
+   "tier": "req"
   },
   {
    "concept": "Why growth is fastest in the middle",
@@ -207,7 +211,8 @@
     "A bamboo clump spreads fastest after it is well grown but before the clumps touch each other."
    ],
    "perspectives": [],
-   "art": "A hill-shaped graph of 'new trees added' against 'trees on the island', with the top of the hill above the number 18."
+   "art": "A hill-shaped graph of 'new trees added' against 'trees on the island', with the top of the hill above the number 18.",
+   "tier": "opt"
   },
   {
    "concept": "Limits that press harder in a crowd",
@@ -220,7 +225,8 @@
     "In the Meadow Game, disease struck only herds of nine or more."
    ],
    "perspectives": [],
-   "art": "Two pens of hens, one crowded and one with few hens, with wavy lines showing an illness spreading quickly through the crowded pen."
+   "art": "Two pens of hens, one crowded and one with few hens, with wavy lines showing an illness spreading quickly through the crowded pen.",
+   "tier": "req"
   },
   {
    "concept": "Overshoot and crash",
@@ -242,7 +248,8 @@
      "explanation": "The winter was one of the worst on record, with deep snow and strong winds. They argue that the weather was the main cause, and that many reindeer would have died even with more lichen."
     }
    ],
-   "art": "A line graph climbing steeply past a dotted limit line and then dropping almost to zero, above a bare island with a few reindeer."
+   "art": "A line graph climbing steeply past a dotted limit line and then dropping almost to zero, above a bare island with a few reindeer.",
+   "tier": "rec"
   },
   {
    "concept": "Carrying capacity is not one fixed number",
@@ -255,7 +262,8 @@
     "On the half island, the capacity fell from 36 to 18 when half the squares were taken away."
    ],
    "perspectives": [],
-   "art": "The same hillside drawn twice, green and thick in the monsoon with many deer, and brown and thin in the dry season with few."
+   "art": "The same hillside drawn twice, green and thick in the monsoon with many deer, and brown and thin in the dry season with few.",
+   "tier": "rec"
   },
   {
    "concept": "Predator and prey: why the numbers rise and fall",
@@ -268,7 +276,8 @@
     "Ladybird beetles arrive on a rose bush after the aphids have multiplied, and leave after the aphids are eaten."
    ],
    "perspectives": [],
-   "art": "Two wavy lines on one graph, a taller one for rats and a lower one for snakes, with each snake peak a little to the right of a rat peak."
+   "art": "Two wavy lines on one graph, a taller one for rats and a lower one for snakes, with each snake peak a little to the right of a rat peak.",
+   "tier": "rec"
   },
   {
    "concept": "What really causes the waves?",
@@ -294,7 +303,8 @@
      "explanation": "Neither alone explains it. Food and predators together had a much bigger effect than either one. The cycle comes from three levels acting on each other: plants, hares and predators."
     }
    ],
-   "art": "A fenced square of snowy forest with hares inside and a lynx outside the fence looking in."
+   "art": "A fenced square of snowy forest with hares inside and a lynx outside the fence looking in.",
+   "tier": "opt"
   },
   {
    "concept": "Why hunter and hunted do not wipe each other out",
@@ -307,7 +317,8 @@
     "A tank with one big fish and a few small ones needs plants, or the small fish are all eaten."
    ],
    "perspectives": [],
-   "art": "A tray of oranges with tiny mites on some of them and thin lines of petroleum jelly between the oranges."
+   "art": "A tray of oranges with tiny mites on some of them and thin lines of petroleum jelly between the oranges.",
+   "tier": "rec"
   },
   {
    "concept": "Counting a population you cannot see all at once",
@@ -320,7 +331,8 @@
     "To estimate the ants of a nest, scientists mark some with a dot of paint and count the share of marked ants later."
    ],
    "perspectives": [],
-   "art": "A camera strapped to a tree on a forest path taking a picture of a passing tiger, with two photos beside it showing the same stripe pattern."
+   "art": "A camera strapped to a tree on a forest path taking a picture of a passing tiger, with two photos beside it showing the same stripe pattern.",
+   "tier": "rec"
   },
   {
    "concept": "How many people can the Earth carry?",
@@ -350,7 +362,8 @@
      "explanation": "There is no single number. It depends on what people eat, what they throw away, and how fairly they share. Those are choices, so science alone cannot answer the question."
     }
    ],
-   "art": "A world map with a rising line graph across it that begins to flatten at its right-hand end."
+   "art": "A world map with a rising line graph across it that begins to flatten at its right-hand end.",
+   "tier": "opt"
   },
   {
    "concept": "Under every limit: energy and atoms",
@@ -363,7 +376,8 @@
     "The open ocean far from land holds little life, because the water there has very little iron and nitrogen."
    ],
    "perspectives": [],
-   "art": "Sunlight falling on a patch of grass, with a wide band of grass, a narrower band of deer and one tiger drawn as steps of a pyramid."
+   "art": "Sunlight falling on a patch of grass, with a wide band of grass, a narrower band of deer and one tiger drawn as steps of a pyramid.",
+   "tier": "opt"
   },
   {
    "concept": "Bacteria sense how crowded they are",
@@ -376,7 +390,8 @@
     "Bacteria on your teeth build a slimy coat together, and signals between them help them do it."
    ],
    "perspectives": [],
-   "art": "A flask of sea water drawn twice, dark with a few bacteria in it and glowing blue-green when crowded with many."
+   "art": "A flask of sea water drawn twice, dark with a few bacteria in it and glowing blue-green when crowded with many.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -534,7 +549,7 @@
    "A girl of ten sitting on a doorstep with an open maths notebook, while her mother in a forest watcher's uniform pulls off her boots.",
    "Sand-coloured tahr kids jumping on grey rocks on a steep green hillside, with mist behind.",
    "A mother and two children climbing through knee-high grass on a high slope, with rolling hills behind them.",
-   "An old female tahr with a grey muzzle lying under a rock ledge beside a stream.",
+   "An old female Nilgiri tahr with a grey muzzle lying under a rock ledge beside a stream, steep grassy slope behind, mist on the hills.",
    "Three people sitting on a rock eating from a steel box, looking down at a herd of tahr on a very steep slope.",
    "A notebook page with the word TAHR crossed out and WHAT THE HILL CAN FEED written under it."
   ]
@@ -1087,7 +1102,8 @@
      "think": "Real trees die of age and storms. If two trees fell in every round, would the forest stay at 36?",
      "context": "This is the last step of the Full Island Test. Here you think of your own change to the island and what it would do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Island Test: does a forest keep doubling for ever?\": sheet of plain A4 paper, ruler and a pencil, dice, rajma, squared or graph paper, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1338,7 +1354,8 @@
      "think": "What if the rats had a burrow where five of them were always safe? Would the waves be bigger or smaller?",
      "context": "This is the last step of the Rats and Snakes Game. Here you compare your guess with your graph and explain the delay."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rats and Snakes Game: what happens to hunters and hunted over many rounds?\": hand towel or a piece of cloth, rajma or other large beans, squares of thin cardboard, scissors and a ruler, squared or graph paper, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1431,7 +1448,8 @@
      "think": "A bacterium can double every 20 minutes. Why has the kitchen not filled up with bacteria?",
      "context": "This is the last step of Doubling Rice. Here you carry on the doubling on paper and find where a packet of rice runs out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Doubling Rice: on which square does the rice run out?\": sheet of plain A4 paper, ruler and a pencil, raw rice, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1530,7 +1548,8 @@
      "think": "What would go wrong with the estimate if the marked beans were stickier and clumped together?",
      "context": "This is the last step of Count Without Counting. Here you count every bean to check your estimate."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count Without Counting: how many beans are in the bowl?\": pale beans such as lobia or white chana, large bowl and a small cup, sketch pen or a marker, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1646,7 +1665,8 @@
      "think": "Is there anything people are using up faster than it grows back?",
      "context": "This is the last step of the Island Graph. Here you plot the real 1966 count and explain the fall."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Island Graph: plot the reindeer of St Matthew Island\": sheet of squared or graph paper, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1730,7 +1750,8 @@
      "think": "What is the limiting factor for the plants in a pot on your balcony?",
      "context": "This is the last step of Limit Detective. Here you plan a way to test one of your ideas."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Limit Detective: what holds the number down?\": notebook and a pencil, window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1813,7 +1834,8 @@
      "parent": "Forest A: 500 prey, so about 1 tiger. Forest B: 6,000 prey, so about 12 tigers. The real study found from 3 to 17 tigers in 100 square kilometres, and more tigers where there were more prey.",
      "context": "This is the last step of How Many Tigers Can a Forest Feed? Here you compare a forest with few prey and one with many."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Tigers Can a Forest Feed?\": notebook and a pencil, small beans or buttons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1933,7 +1955,8 @@
      "think": "A deer herd is slowed by hunger. People are slowing their own number mostly by choice. Is that the same kind of limit?",
      "context": "This is the last step of the Human Curve. Here you add the expected peak and look at the shape of the whole curve."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Human Curve: eight billion and slowing\": sheet of squared or graph paper, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2060,7 +2083,8 @@
      "wait": "Leave the cups for 7 more days, watering them the same.",
      "context": "This is the last day of Crowded Cups. Here you compare the three harvests and explain the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crowded Cups: does sowing more seeds give more methi?\": paper cups or steel tumblers of the same size, garden soil or potting soil, methi seeds from the kitchen, tablespoon, bright windowsill or balcony ledge, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2195,7 +2219,8 @@
      "think": "Real fishers cannot see how many fish are in the sea. How could they find out?",
      "context": "This is the last step of the Fishing Rule. Here you write and test your own rule, and think about a bad year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fishing Rule: the biggest catch that can go on for ever\": growth table: a pond of 6 fish adds 5, paper and a pencil, 36 beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2292,7 +2317,8 @@
      "think": "Mosquitoes fly in from other houses. What does that tell you about who needs to join the plan?",
      "context": "This is the last step of Fewer Mosquitoes Without Spray. Here you start your plan and set a day to check it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fewer Mosquitoes Without Spray: lower the limit\": notebook and a pencil, torch, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

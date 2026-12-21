@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.water.saving-water.L3/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.water.saving-water.L3/expl.1.webp",
   "drawn": true
@@ -19,6 +23,10 @@
   "src": "media/img/sci.water.saving-water.L3/expl.3.webp",
   "credit": "US Environmental Protection Agency, Public domain, via Wikimedia Commons"
  },
+ "expl.4": {
+  "src": "media/img/sci.water.saving-water.L3/expl.4.webp",
+  "drawn": true
+ },
  "expl.5": {
   "src": "media/img/sci.water.saving-water.L3/expl.5.webp",
   "drawn": true
@@ -27,8 +35,16 @@
   "src": "media/img/sci.water.saving-water.L3/expl.6.webp",
   "drawn": true
  },
+ "expl.7": {
+  "src": "media/img/sci.water.saving-water.L3/expl.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.8": {
   "src": "media/img/sci.water.saving-water.L3/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.water.saving-water.L3/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {
@@ -38,6 +54,10 @@
  "flow.a2": {
   "src": "media/img/sci.water.saving-water.L3/flow.a2.webp",
   "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
+ },
+ "flow.a3": {
+  "src": "media/img/sci.water.saving-water.L3/flow.a3.webp",
+  "drawn": true
  },
  "flow.a4": {
   "src": "media/img/sci.water.saving-water.L3/flow.a4.webp",
@@ -49,6 +69,14 @@
  },
  "flow.a6": {
   "src": "media/img/sci.water.saving-water.L3/flow.a6.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.water.saving-water.L3/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.water.saving-water.L3/flow.c2.webp",
   "drawn": true
  },
  "flow.e1": {
@@ -70,6 +98,10 @@
  "intro": {
   "src": "media/img/sci.water.saving-water.L3/intro.webp",
   "credit": "Willem van Aken, CSIRO, CC BY 3.0, via Wikimedia Commons"
+ },
+ "roots.0": {
+  "src": "media/img/sci.water.saving-water.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.water.saving-water.L3/setup.a1.0.webp",
@@ -207,6 +239,10 @@
   "src": "media/img/sci.water.saving-water.L3/term.10.webp",
   "drawn": true
  },
+ "term.11": {
+  "src": "media/img/sci.water.saving-water.L3/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.12": {
   "src": "media/img/sci.water.saving-water.L3/term.12.webp",
   "drawn": true
@@ -214,6 +250,10 @@
  "term.13": {
   "src": "media/img/sci.water.saving-water.L3/term.13.webp",
   "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.water.saving-water.L3/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.water.saving-water.L3/term.2.webp",
@@ -229,6 +269,10 @@
  },
  "term.5": {
   "src": "media/img/sci.water.saving-water.L3/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.water.saving-water.L3/term.6.webp",
   "drawn": true
  },
  "term.7": {

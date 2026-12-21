@@ -1,0 +1,15 @@
+{
+ "unit": "sci.mind.brains-and-computers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Draw two cards that score 6 or more but are clearly not bananas. A long, thin yellow crescent moon scores 3 plus 2 plus 2, which is 7. Then draw two bananas that score under 6, such as a green banana or one seen from the end. Score each card."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Speaking is also movement, of the lips, tongue and throat. In 2023 Pat Bennett, who had lost clear speech to a nerve illness, took part in a trial at Stanford University. Tiny sensors had been placed in the part of her brain that drives the muscles of speech. When she tried to say a sentence, a network turned the firing patterns into words on a screen. The words came at 62 a minute. Ordinary talk is roughly 160 words a minute. About one word in four was wrong. In 2025 the same group reported picking up a little silent 'inner speech' in four volunteers, with many errors. They also tested a password that the person thinks, to switch the reader on. Today's implants cannot read thoughts in general. The question of who may see brain signals has still become real."
+  }
+ ]
+}

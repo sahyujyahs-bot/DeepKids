@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Three circles side by side: the Earth spinning, the Moon's shapes in a ring, and the Earth going round the Sun.",
-   "context": "This card is about the three repeats in the sky that every calendar is built from."
+   "context": "This card is about the three repeats in the sky that every calendar is built from.",
+   "tier": "req"
   },
   {
    "concept": "Calendars from the Sun and from the Moon",
@@ -141,7 +142,8 @@
    ],
    "perspectives": [],
    "art": "Two wheels side by side, one with a Sun in the middle and 12 seasons, one with a Moon in the middle and 12 Moon shapes, with a small extra slice added to the Moon wheel.",
-   "context": "This card is about the two kinds of calendar, and why Moon months need an extra month added now and then."
+   "context": "This card is about the two kinds of calendar, and why Moon months need an extra month added now and then.",
+   "tier": "req"
   },
   {
    "concept": "Clocks before machines",
@@ -155,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A copper bowl floating in a large brass pot of water, beside a sundial stick on a stone, under a half-day, half-night sky.",
-   "context": "This card is about how people told the time before clocks with gears: sundials by day and water clocks by night."
+   "context": "This card is about how people told the time before clocks with gears: sundials by day and water clocks by night.",
+   "tier": "rec"
   },
   {
    "concept": "The Babylonians: writing the sky down",
@@ -169,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A woman pressing a reed into a wet clay tablet by lamplight, with the Moon and a bright planet outside a doorway.",
-   "context": "This card is about the Babylonians, who kept written records of the sky for centuries."
+   "context": "This card is about the Babylonians, who kept written records of the sky for centuries.",
+   "tier": "req"
   },
   {
    "concept": "The Greeks: asking why, and measuring the Earth",
@@ -183,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A stick casting a short shadow in Alexandria and a well with sunlight going straight down in Syene, with a curved Earth drawn between them.",
-   "context": "This card is about the Greek sky-watchers, who asked why the sky moves and measured the Earth with a shadow."
+   "context": "This card is about the Greek sky-watchers, who asked why the sky moves and measured the Earth with a shadow.",
+   "tier": "req"
   },
   {
    "concept": "India: Jyotisha, nakshatras and the Kerala astronomers",
@@ -197,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A palm-leaf manuscript with star diagrams beside an oil lamp, and behind it the outline of the Jaipur Jantar Mantar under stars.",
-   "context": "This card is about sky-watching in India: the nakshatras, Aryabhata, the Kerala astronomers and Jantar Mantar."
+   "context": "This card is about sky-watching in India: the nakshatras, Aryabhata, the Kerala astronomers and Jantar Mantar.",
+   "tier": "rec"
   },
   {
    "concept": "China: the longest records of the sky",
@@ -211,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A Chinese astronomer at night on a tiled roof, brush in hand, looking up at an unusually bright new star.",
-   "context": "This card is about Chinese astronomers, who kept records of the sky for over 2,000 years."
+   "context": "This card is about Chinese astronomers, who kept records of the sky for over 2,000 years.",
+   "tier": "rec"
   },
   {
    "concept": "The Maya: counting Venus",
@@ -225,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A painted Maya book page with dots and bars for numbers, and a bright Venus low over a stone pyramid at dawn.",
-   "context": "This card is about the Maya, who counted the cycles of the planet Venus."
+   "context": "This card is about the Maya, who counted the cycles of the planet Venus.",
+   "tier": "rec"
   },
   {
    "concept": "Why people checked their clocks and calendars against the sky",
@@ -239,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A copper water bowl next to a night sky with the Moon partly in shadow, and an astronomer comparing a palm-leaf table with the eclipse.",
-   "context": "This card explains why clocks and calendars were always corrected by watching the sky."
+   "context": "This card explains why clocks and calendars were always corrected by watching the sky.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we count minutes in sixties?",
@@ -265,7 +274,8 @@
     }
    ],
    "art": "A child's two hands, the right thumb touching the joints of the right fingers, and the left hand holding up fingers to keep count.",
-   "context": "This card is about why we count 60 minutes in an hour. Nobody knows for sure, so here are the main ideas."
+   "context": "This card is about why we count 60 minutes in an hour. Nobody knows for sure, so here are the main ideas.",
+   "tier": "opt"
   },
   {
    "concept": "Did sky-watchers learn from each other?",
@@ -291,7 +301,8 @@
     }
    ],
    "art": "A map with arrows between Babylon, Greece, India, China and Baghdad, and the Maya lands far away across the ocean with no arrow.",
-   "context": "This card is about whether sky-watchers in different lands learned from each other. Historians argue, and here are the sides."
+   "context": "This card is about whether sky-watchers in different lands learned from each other. Historians argue, and here are the sides.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -448,7 +459,7 @@
   "art": [
    "A balcony in Madurai at night, a grandmother on a swing, two children, and a nearly full Moon rising beside temple towers.",
    "A grandmother holding her fist out at arm's length towards the Moon, one eye closed, the children copying her.",
-   "A small plastic cup floating in a big steel vessel of water, with a tiny jet of water coming up through a hole in its bottom.",
+   "A small plastic cup floating in a big steel vessel of water, with a tiny jet of water coming up through a hole in the cup's bottom. Simple, clear, close side view, no people.",
    "A boy making tally marks on a paper while his sister lifts a dripping cup out of the vessel.",
    "A mother with a travel bag in the doorway, laughing, and the boy asleep on the swing holding his paper of marks."
   ]
@@ -592,19 +603,35 @@
      "items": [
       {
        "f": "Your heartbeat",
-       "b": "About 1 second"
+       "b": "About 1 second",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your breath",
-       "b": "About 4 seconds"
+       "b": "About 4 seconds",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One nazhigai, the ghati bowl sinking",
-       "b": "24 minutes"
+       "b": "24 minutes",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Day and night, one turn of the Earth",
-       "b": "24 hours"
+       "b": "24 hours",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon coming back to the same star group, a nakshatra",
@@ -616,15 +643,27 @@
       },
       {
        "f": "Full Moon to full Moon",
-       "b": "About 29 and a half days"
+       "b": "About 29 and a half days",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun's year and the seasons",
-       "b": "About 365 days"
+       "b": "About 365 days",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Venus back in the morning sky",
-       "b": "About 584 days"
+       "b": "About 584 days",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Indian calendars adding an extra month",
@@ -632,11 +671,19 @@
       },
       {
        "f": "A similar eclipse coming back",
-       "b": "About 18 years"
+       "b": "About 18 years",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Halley's Comet coming back",
-       "b": "About 76 years"
+       "b": "About 76 years",
+       "img": {
+        "src": "media/cards/history-of-astronomy-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -891,7 +938,8 @@
      "art": "The cup tipping under the water at the rim, and a child pressing stop on the stopwatch and writing in a table.",
      "caption": "3. Stop the timer when the rim goes under. Repeat three times."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sinking Cup Clock: does it sink in the same time every round?\": light plastic cup, two coins of the same kind, big steel vessel, drawing pin or a thick sewing needle, phone stopwatch, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1024,7 +1072,8 @@
      "art": "A measuring tape across a child's knuckles, and another from her eye to her outstretched fist.",
      "caption": "3. Measure your fist and your arm."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fist Ruler: does a child's fist measure the same piece of sky as a grown-up's?\": two pieces of paper or sticky notes, measuring tape or a long ruler, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1166,7 +1215,8 @@
      "art": "The empty bottle with marks on the tape, the marks wide apart at the top and close together near the bottom, a ruler beside it.",
      "caption": "3. Measure the gaps between the marks."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaking Bottle Clock: does water run out at the same speed all the way?\": clear plastic bottle, drawing pin, permanent marker or a strip of cello tape, kitchen sink, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1240,7 +1290,8 @@
      "art": "A notebook with three times written in it, 47 seconds, 52 seconds and 74 seconds, and the 52 circled.",
      "caption": "2. Write your three times. Which was closest to 60?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Long Is a Minute? Test your own sense of time\": phone stopwatch or a clock with a seconds hand, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1312,7 +1363,8 @@
      "art": "A paper circle divided into 60 small parts with every fifth line dark, and the bottom half coloured dark blue for night.",
      "caption": "2. Split it into 60 nazhigai. Colour the night."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Day of 60 Nazhigai: draw the old Indian day wheel\": steel plate or a lid, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1380,7 +1432,8 @@
      "caption": "2. Each finger on the other hand is one lot of 12."
     }
    ],
-   "problem": "The Babylonians counted in sixties, and nobody is sure why. One idea is that they counted on their fingers. You will try that idea and see whether it gets you to 60."
+   "problem": "The Babylonians counted in sixties, and nobody is sure why. One idea is that they counted on their fingers. You will try that idea and see whether it gets you to 60.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Count to 60 on Two Hands, perhaps the Babylonian way\": your two hands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1458,7 +1511,8 @@
      "caption": "2. Compare with someone far north or south."
     }
    ],
-   "problem": "At noon, a stick makes a shadow. Is the shadow the same length in two cities that are far apart from north to south? Eratosthenes found it was not, and he used that to measure the Earth. You will check with someone in another city."
+   "problem": "At noon, a stick makes a shadow. Is the shadow the same length in two cities that are far apart from north to south? Eratosthenes found it was not, and he used that to measure the Earth. You will check with someone in another city.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Eratosthenes on the Phone: compare noon shadows with someone in another city\": pencil or a stick exactly 30 cm long, ruler, phone call or message with a relative or friend in another city. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1513,7 +1567,8 @@
      "art": "A palm-sized flat dough tablet with wedge-shaped marks pressed in by an ice-cream stick.",
      "caption": "2. Press your record into the dough."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Babylonian Sky-Writer: tonight's sky on a dough tablet\": ball of atta dough, ice-cream stick or a pencil with a flat end. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1616,7 +1671,8 @@
      "art": "The same window with five dated tape marks in a row along the skyline, spreading to one side.",
      "caption": "2. Weeks 2 to 4: mark it again. Which way does it move?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Window Calendar: does the Sun set in the same place every day?\": window or balcony facing west, small pieces of masking tape or paper stickers, chair or a mark on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1697,7 +1753,8 @@
      "art": "A child pointing proudly at a stopwatch showing 3 minutes 2 seconds as a cup goes under.",
      "caption": "2. Three rounds near 3 minutes? You did it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a 3-Minute Water Clock\": two or three plastic cups, coins and cello tape, drawing pin and a pen refill, big steel vessel or bucket of water, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1768,7 +1825,8 @@
      "art": "A paper calendar for Kuyil with month names and three extra days shaded as a festival.",
      "caption": "2. Design a calendar that keeps festivals in their season."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Calendar for Planet Kuyil\": paper cut into strips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

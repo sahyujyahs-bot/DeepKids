@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.expanding-when-hot.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How does a liquid-in-glass thermometer work?",
+    "channel": "tec-science",
+    "mins": 3,
+    "youtube": "4ZcQ1HQbQwo",
+    "why": "To see how a liquid in a thin glass tube grows a little when heated and climbs up the tube."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Thermal Expansion - Why are gaps left between railway tracks? | #aumsum #kids #science",
+    "channel": "It's AumSum Time",
+    "mins": 5,
+    "youtube": "9JuKqkZVgTU",
+    "why": "To see why railway tracks have gaps, because steel grows on a hot day."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Anomalous Behaviour of Water | How Ice Supports Life on Earth | BYJU'S NOW WE KNOW",
+    "channel": "BYJU'S",
+    "mins": 6,
+    "youtube": "nd9nlgxDTw0",
+    "why": "To see how water shrinks as it warms from zero to four degrees, which is why lakes freeze from the top."
+   }
+  }
+ ]
+}

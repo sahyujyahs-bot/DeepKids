@@ -1,0 +1,48 @@
+{
+ "unit": "sci.sound.sound-moves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Speed of sound in air 331 m/s at 0 °C, rising about 0.6 m/s per degree. (343 m/s, about 1,235 km per hour, is confirmed.)",
+    "Speed in steel more than 5,000 m/s. In wood along the grain about 3,000 to 4,000 m/s.",
+    "Helium about 1,000 m/s. Carbon dioxide about 270 m/s. Lead less than half the speed in steel. Diamond about 12,000 m/s or more.",
+    "Steel is about 6,000 times denser than air and more than a million times harder to squash.",
+    "Newton's 1687 calculation about 15 percent low. Laplace's correction, 1816.",
+    "Mersenne's echo timing in the 1630s. Paris Academy cannon measurements, 1738.",
+    "Perseus cluster sound waves, Fabian and others, 2003, about 57 octaves below the middle of a piano.",
+    "Robert Hooke's stretched-wire sound experiments in the 1660s.",
+    "Laennec, 1816, rolled paper and then a wooden stethoscope.",
+    "A speaking voice puts out about a hundred-thousandth of a watt.",
+    "About one part in a thousand of sound energy passes from air into water.",
+    "A distinct echo needs a wall about 17 metres or more away, and the card says about 20.",
+    "The Ganges river dolphin is nearly blind and echolocates.",
+    "Jackwood for veena and mridangam, spruce for violin tops.",
+    "Manamadurai as a centre of ghatam making.",
+    "Richard Oldham 1906 (core) and Inge Lehmann 1936 (inner core). Deepest drilling is less than one five-hundredth of the way to the centre (about 12 km of 6,371 km).",
+    "Moonquake instruments from Apollo, and the InSight lander on Mars.",
+    "The deep sound layer at about one kilometre. Ewing and Worzel in the 1940s. Payne and Webb 1971.",
+    "Katy Payne 1984, Asian elephants at a zoo. Caitlin O'Connell-Rodwell's ground-vibration playback work. Snakes sensing ground vibration through the jaw. Treehopper stem signals.",
+    "Evelyn Glennie has been profoundly deaf since childhood and performs barefoot.",
+    "Appel and Cocroft 2014 (cress plants, Missouri). Gagliano and others 2017 (pea roots).",
+    "Aristotle, On the Soul, book 2, chapter 8. Vitruvius, On Architecture, book 5, chapter 3.",
+    "The Acoustical Society of America's two definitions of sound. George Berkeley, 1710. The Nyaya view of sound as a quality grasped by the ear.",
+    "Claudia Fritz's blind violin tests in 2010 and 2012.",
+    "Tao Te Ching chapter 41.",
+    "Ship noise in the ocean is far louder than a century ago.",
+    "Boyle and Hooke, 1660: the tick faded almost to nothing (Boyle reported a faint tick remaining); Kircher, 1650, a bell in a mercury-made vacuum struck by a magnet.",
+    "Gol Gumbaz, Vijayapura: the whispering gallery is about 38 metres across; accounts differ on how many echoes are heard, and the completion year was not confirmed so it was removed.",
+    "Leopold Auenbrugger, 1761, chest tapping; the wine-barrel story about his father is tradition and is marked 'by tradition'.",
+    "The Vitthala temple, Hampi: some of the 56 granite pillars give notes; not all do.",
+    "Brihadaranyaka Upanishad 2.4.7 to 2.4.9 (drum, conch, veena). Needs a reader of the text: the passage was not found in this pass or the last, and the unit paraphrases.",
+    "Payne and Webb 1971 on fin whale calls across oceans."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 3 confirmed (Colladon and Sturm 1826, the Perseverance speeds, Krakatoa heard at Rodrigues), 0 corrected, 0 softened, 32 left, 1 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is."
+  }
+ ]
+}

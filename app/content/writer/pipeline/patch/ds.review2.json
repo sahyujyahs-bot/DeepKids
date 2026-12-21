@@ -1,0 +1,21 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Why should pulls add like walks? Picture a puck on smooth ice, pulled east by one string and north by another. In one second the east pull moves the puck east exactly as far as it would alone. The north pull moves the puck north exactly as far as it would alone. Neither pull disturbs the other. Put the two movements together, tip to tail, and the puck has gone along the diagonal. A ruler and two coins show the same idea for sideways motion and falling: try the first example."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.10.examples",
+   "after": -1,
+   "item": "Try it with a ruler and two coins. Let the ruler stick out over a table edge, with coin 1 on the part that sticks out. Put coin 2 on the table, touching the ruler near the edge. Swing the ruler sharply sideways along the edge. Coin 2 is knocked off sideways, and coin 1 drops straight down. They should land with one click, because moving sideways does not change the fall."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "At the Aazhi Ther festival in Thiruvarur, Tamil Nadu, thousands of people pull a huge wooden temple car. It weighs about three hundred and fifty tonnes. They pull on four very long, thick ropes."
+  }
+ ]
+}

@@ -3,6 +3,10 @@
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L1/expl.1.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/expl.2.webp",
   "drawn": true
@@ -23,6 +27,10 @@
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.a3.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/flow.e1.webp",
   "credit": "Shobha Tai Gaydhane, CC0, via Wikimedia Commons"
@@ -38,6 +46,10 @@
  "intro": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/intro.webp",
   "credit": "SUBHASHGHULE, CC0, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L1/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.a1.0.webp",
@@ -118,6 +130,18 @@
  "setup.p1.1": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/setup.p1.1.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L1/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L1/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.how-we-know.stories-of-discovery.L1/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.how-we-know.stories-of-discovery.L1/summary.webp",

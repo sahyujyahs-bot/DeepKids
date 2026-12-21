@@ -1,0 +1,17 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 35
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.7",
+   "value": "How could anyone find out what a robin's magnetic sense is like, when she cannot say?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -71,7 +71,8 @@
    ],
    "perspectives": [],
    "context": "This card says what every bird has, and no other animal alive today has.",
-   "art": "A hen with feathers on one side, and a bat with furry body and thin skin wings on the other."
+   "art": "A hen with feathers on one side, and a bat with furry body and thin skin wings on the other.",
+   "tier": "req"
   },
   {
    "concept": "Feathers do many jobs",
@@ -85,7 +86,8 @@
    ],
    "perspectives": [],
    "context": "This card says what feathers do for a bird.",
-   "art": "A pigeon fluffed up round on a cold ledge, next to the same pigeon thin and sleek on a hot day."
+   "art": "A pigeon fluffed up round on a cold ledge, next to the same pigeon thin and sleek on a hot day.",
+   "tier": "rec"
   },
   {
    "concept": "A beak is a tool for the food",
@@ -99,7 +101,8 @@
    ],
    "perspectives": [],
    "context": "This card says how a bird's beak fits the bird's food.",
-   "art": "Four bird heads side by side: a sparrow, a sunbird, a kingfisher and a crow, each with their food beside them."
+   "art": "Four bird heads side by side: a sparrow, a sunbird, a kingfisher and a crow, each with their food beside them.",
+   "tier": "req"
   },
   {
    "concept": "Nests are for eggs and chicks",
@@ -115,7 +118,8 @@
    ],
    "perspectives": [],
    "context": "This card says why birds build nests, and how different birds build them.",
-   "art": "Five nests: a crow's stick nest in a tree, a tailorbird's leaf cone, a pigeon's few twigs on a window ledge, a baya weaver's hanging grass bag, and a woodpecker's round hole in a tree trunk."
+   "art": "Five nests: a crow's stick nest in a tree, a tailorbird's leaf cone, a pigeon's few twigs on a window ledge, a baya weaver's hanging grass bag, and a woodpecker's round hole in a tree trunk.",
+   "tier": "rec"
   },
   {
    "concept": "Bird calls are messages",
@@ -137,7 +141,8 @@
     }
    ],
    "context": "This card asks what birds are saying when they call.",
-   "art": "Three crows on a wire calling loudly at a cat on a wall below, with sound lines from their beaks."
+   "art": "Three crows on a wire calling loudly at a cat on a wall below, with sound lines from their beaks.",
+   "tier": "rec"
   },
   {
    "concept": "Feeding birds safely",
@@ -151,7 +156,8 @@
    ],
    "perspectives": [],
    "context": "This card says how to help birds near your home without harming them.",
-   "art": "A shallow clay bowl of water on a balcony floor with a myna drinking, and a small plate of grains beside it."
+   "art": "A shallow clay bowl of water on a balcony floor with a myna drinking, and a small plate of grains beside it.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -254,7 +260,7 @@
   "art": [
    "Two bulbuls carrying grass into a money plant on a city balcony, with a girl and a small boy watching from the doorway.",
    "A bulbul calling on the railing while a cat walks along the balcony wall, and the other bulbul pressed flat on the nest.",
-   "Two fluffy bulbul chicks on the edge of a grass nest, flapping short wings, with the parents calling from a neem tree."
+   "Two fluffy bulbul chicks on the edge of a small grass nest, flapping short stubby wings, while two bulbul parents with black crests call from the branches of a neem tree behind them."
   ]
  },
  "games": [
@@ -771,7 +777,8 @@
      },
      "parent": "Nobody can be sure what each call means. Good answers are 'Where are you?', 'I am here' or 'Danger'. Any answer that treats the call as a message is a good one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bean for Every Call: when do birds call most?\": 3 steel cups or katoris, dried beans such as rajma or chana, phone or clock, window that opens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -854,7 +861,8 @@
      "think": "A pigeon fluffs up her feathers on a cold morning. What is she doing, and why?",
      "parent": "She is holding warm air close to her skin, to keep warm. The fluffed-up feathers trap the warm air, like the soft fluff you just blew on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Feather Up Close: unzip it and zip it back\": clean feather, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -951,7 +959,8 @@
       "why": "A long, thin, curved beak reaches deep into a flower, like the straw reached the bottom of the bottle. A short, thick beak is for cracking seeds."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Sunbird: reach the juice at the bottom\": tall, little juice or water, drinking straw, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1045,7 +1054,8 @@
      "parent": "Birds may take a few days to find a new bowl. If no bird comes on day 2, that is still a real result. Keep the bowl out and look again. Mosquitoes can breed in water left for a few days, so change it daily.",
      "wait": "Come back tomorrow"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bird Café: what is good for birds, and what is not?\": shallow bowl, pinch of grains such as broken rice, green paper and a red paper, few kitchen foods. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1120,7 +1130,8 @@
      "art": "A boy holding a clothes peg like a beak, building a small nest of twigs and grass on a mat.",
      "caption": "2. Build the nest with the peg as your beak."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Nest: with what a bird can find\": dry grass, 2 small stones or 2 chana as eggs, clothes peg. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1211,7 +1222,8 @@
      "say": "Tell me about your book. What did you find out about the birds at our window?",
      "kid": "Show your book. Tell about each page."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Window Bird Book\": 3 sheets of paper, pencil and crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1286,7 +1298,8 @@
      "say": "Now we test it. Tip the cradle a little.",
      "kid": "Do the chana stay in? If not, change one thing and try again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stitch a Cradle Like a Tailorbird\": 2 leaf shapes cut from paper, scissors, wool or thick thread, pencil, 2 chana or small beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

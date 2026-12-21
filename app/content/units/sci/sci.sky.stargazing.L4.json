@@ -32,7 +32,7 @@
    "term": "Pole Star",
    "meaning": "The bright star closest to the north celestial pole. In English it is called Polaris. In Sanskrit it is Dhruva, which means fixed or firm. It seems to stay still while all other stars circle it.",
    "example": "You can find the Pole Star by following a line from Pulaha through Kratu, the two pointer stars of the Saptarishi.",
-   "art": "The seven stars of the Saptarishi with a dotted line through the two end stars of the bowl pointing to a single star."
+   "art": "The seven stars of the Saptarishi drawn as a big dipper-shaped bowl with a handle. A dotted line passes through the two end stars of the bowl and points up to one single bright star, labelled Pole Star (Dhruva)."
   },
   {
    "term": "Horizon and altitude",
@@ -56,7 +56,7 @@
    "term": "Ecliptic",
    "meaning": "The path the Sun seems to follow through the stars during a year. The Moon and the planets stay close to this path too. The constellations along it are the zodiac.",
    "example": "In January the Sun lies in front of the stars of Sagittarius, so those stars are hidden by daylight.",
-   "art": "A great circle drawn across the sky with twelve constellation pictures along it and the Sun at one point on it."
+   "art": "A large tilted ring drawn across a dark starry sky. Twelve small constellation pictures sit evenly along the ring. A bright yellow Sun sits at one point on the ring. Labels: ecliptic, zodiac."
   },
   {
    "term": "Parallax",
@@ -68,7 +68,7 @@
    "term": "Baseline",
    "meaning": "The distance between the two places you look from when you measure parallax. A longer baseline gives a bigger shift, which is easier to measure.",
    "example": "For your thumb, the baseline is the gap between your eyes, about 6 centimetres. For a star, it is the width of the Earth's orbit, about 300 million kilometres.",
-   "art": "A long line between two dots labelled eye and eye for a thumb, and a much longer line across the Earth's orbit for a star."
+   "art": "Two small drawings. Top: a thumb held out with two eyes and a short baseline between them. Bottom: the Sun with the Earth at two opposite places on its orbit, a very much longer baseline between them and a star far above. Label: baseline."
   },
   {
    "term": "Triangulation",
@@ -86,13 +86,13 @@
    "term": "True brightness",
    "meaning": "How much light a star really gives out, whatever its distance. Astronomers call this luminosity and compare it with the Sun's.",
    "example": "Sirius gives out about 25 times as much light as the Sun. Rigel gives out tens of thousands of times as much.",
-   "art": "A row of stars of different sizes, each with a number below showing how many Suns of light it gives out."
+   "art": "A row of five stars of clearly different sizes standing on a line, from a small one to a large blue one. Under each star is a number saying how many Suns of light it gives out. A small yellow Sun at the left marked 1 for comparison."
   },
   {
    "term": "Magnitude",
    "meaning": "A number for how bright a star looks. A smaller number means a brighter star. About 130 years before the Common Era, the Greek astronomer Hipparchus put stars into six classes, from 1 for the brightest to 6 for the faintest.",
    "example": "The Pole Star has a magnitude of about 2. The faintest stars you can see in a dark place are about 6.",
-   "art": "A scale from 1 to 6 with bright and faint stars along it, and a downward arrow from bright to faint."
+   "art": "A scale printed as a horizontal ruler numbered 1 to 6. Bright stars sit near the 1 end and faint stars near the 6 end. A downward arrow under the ruler runs from bright to faint. Labels: brightest, faintest."
   },
   {
    "term": "Star colour and temperature",
@@ -116,7 +116,7 @@
    "term": "Precession",
    "meaning": "The slow wobble of the Earth's axis, like the wobble of a spinning top. It makes the north celestial pole trace a circle in the sky once in about 26,000 years.",
    "example": "About 4,700 years ago, a star called Thuban was nearest the north pole. In about 12,000 years it will be Vega.",
-   "art": "A spinning top tilted and wobbling, with its axis drawing a circle against a background of stars."
+   "art": "A spinning top tilted to one side and wobbling. The top of its axis traces a circle in the air above it, drawn against a background of small stars. A curved arrow shows the slow circling."
   }
  ],
  "explanations": [
@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A long-exposure photograph of the night sky with concentric star trails round a bright centre, and a note that each arc is 15 degrees per hour.",
-   "context": "This card explains the main idea behind the turning sky: it is the Earth that turns."
+   "context": "This card explains the main idea behind the turning sky: it is the Earth that turns.",
+   "tier": "req"
   },
   {
    "concept": "The Pole Star and the point the sky turns round",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "The Saptarishi with a line through its two pointer stars, a measuring hand showing five gaps, and the Pole Star at the end with a stick marking the north horizon.",
-   "context": "This card explains what the Pole Star is and how to find it."
+   "context": "This card explains what the Pole Star is and how to find it.",
+   "tier": "req"
   },
   {
    "concept": "The height of the Pole Star equals your latitude",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A globe with a long line along its axis towards the Pole Star, and small observers at the pole, the equator and Chennai, each with a flat horizon card and a pointing straw.",
-   "context": "This card explains why the Pole Star stands higher the further north you go. The ball-and-straw model shows the same idea."
+   "context": "This card explains why the Pole Star stands higher the further north you go. The ball-and-straw model shows the same idea.",
+   "tier": "req"
   },
   {
    "concept": "Stars that never set, and stars you never see",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A circle on a star map round the Pole Star, its size equal to the observer's latitude, with stars inside labelled never sets and stars far outside labelled sets.",
-   "context": "This card explains why some stars are up all night and others are never seen from where you live."
+   "context": "This card explains why some stars are up all night and others are never seen from where you live.",
+   "tier": "req"
   },
   {
    "concept": "Why the evening sky changes with the seasons",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "The Sun at the middle, the Earth at four points on its orbit, and for each point an arrow showing which group of stars is straight behind the Earth at midnight.",
-   "context": "This card explains why different stars are up in different months. The lamp-and-cards activity shows the same idea."
+   "context": "This card explains why different stars are up in different months. The lamp-and-cards activity shows the same idea.",
+   "tier": "rec"
   },
   {
    "concept": "Parallax: measuring distance with two viewpoints",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A thumb in front of a face seen from two eyes, beside the Sun with the Earth at opposite points of its orbit seeing a star shift against faraway stars.",
-   "context": "This card explains how distances to stars are measured. The thumb and wall experiment shows the same idea."
+   "context": "This card explains how distances to stars are measured. The thumb and wall experiment shows the same idea.",
+   "tier": "rec"
   },
   {
    "concept": "How bright a star looks and how bright it really is",
@@ -216,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A near small lamp and a far huge lamp that look equally bright, with a ruler beside them, and a second picture where the far one is shown to be much bigger.",
-   "context": "This card explains why bright-looking stars are not always the nearest or the most powerful."
+   "context": "This card explains why bright-looking stars are not always the nearest or the most powerful.",
+   "tier": "rec"
   },
   {
    "concept": "A star's colour shows its temperature",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "Orion with red Betelgeuse at one shoulder and blue-white Rigel at one foot, and a row of five star colours below with temperatures from cool to hot.",
-   "context": "This card explains how astronomers learn a star's temperature from its colour alone."
+   "context": "This card explains how astronomers learn a star's temperature from its colour alone.",
+   "tier": "rec"
   },
   {
    "concept": "Planets and stars: who wanders, and who twinkles",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Starlight passing through bumpy layers of air to a child's eye and flickering, next to a planet's wider disc of light that stays steady.",
-   "context": "This card explains how to tell a planet from a star, and why twinkling happens."
+   "context": "This card explains how to tell a planet from a star, and why twinkling happens.",
+   "tier": "rec"
   },
   {
    "concept": "The Pole Star will not always be the Pole Star",
@@ -258,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A spinning top wobbling, with a circle in the sky traced by its axis and small labels for Thuban, Polaris and Vega along the circle with their years.",
-   "context": "This card explains why even the Pole Star changes over thousands of years."
+   "context": "This card explains why even the Pole Star changes over thousands of years.",
+   "tier": "opt"
   },
   {
    "concept": "How did the people of the Pacific find tiny islands?",
@@ -280,7 +290,8 @@
     }
    ],
    "art": "A double-hulled canoe under a sky full of stars, with a navigator at the steering paddle looking at a star near the horizon and a bird flying ahead.",
-   "context": "This card is about a real argument: how did the first Pacific voyagers find their way across the open ocean?"
+   "context": "This card is about a real argument: how did the first Pacific voyagers find their way across the open ocean?",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -927,7 +938,8 @@
      "kid": "Say or write three things. What I think. What I saw. Why.",
      "parent": "A good answer sounds like this. What I think: a nearer thing jumps more, so the jump can tell the distance. What I saw: at 25 centimetres the jump was about 60, at 50 about 28, at 100 about 11. Why: each eye sees the pencil from a slightly different place, so it lines up with a different spot on the wall, and the nearer it is, the more the two views differ. For the stars, the jump is so tiny from the gap between our eyes that nobody can see it. Astronomers look from opposite sides of the Earth's orbit, 300 million kilometres apart, and measure a tiny shift."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Jump of Your Thumb: can a pencil's jump tell you how far away it is?\": long piece of masking tape, marker pen, pencil with a pointed tip, string about 1.2 metres long and a ruler or tape measure, bare wall with a clear 3 metre space in front of it, grown-up helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1095,7 +1107,8 @@
      "kid": "Say or write three things. What I think. What I saw. Why.",
      "parent": "A good answer sounds like this. What I think: the sky turns at a steady rate of about one and a half fists an hour. What I saw: at the start the star was 3 fists from the roof edge, and at the end 1 and a half. Why: the Earth spins, so the stars seem to turn. The sum is 360 divided by 15, which is 24 hours. A full turn takes a day, because the Earth spins once a day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Turning Sky: how far does a star move in one hour?\": balcony, chalk or tape, bright star or planet, watch or phone clock, red torch, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1279,7 +1292,8 @@
      "kid": "Is your answer close to your city's latitude? Say what you think, what you saw and why.",
      "parent": "A good answer sounds like this. What I think: the Pole Star's height is the same as how far north I am. What I saw: I measured 14 degrees, and Chennai's latitude is 13. Why: the Pole Star is so far away that its light comes in parallel to the Earth's axis everywhere, so the angle between the star and the ground depends only on how far north you are."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How High Is the Pole Star? Measure your latitude from the sky\": plastic protractor from a geometry box, drinking straw and a strip of tape, thread about 30 centimetres long and a small weight such as a coin, piece of stiff card or cardboard about the size of a postcard, place at home with a clear view, phone with Stellarium Web. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1420,7 +1434,8 @@
      ],
      "context": "This is the last step of The Year in a Room. You use the room to place the full Moon among the stars."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Year in a Room: a lamp, a ring of star cards and a walk round the Sun\": table lamp with the shade taken off, 12 pieces of paper about the size of a postcard, masking tape, room about 3 metres across with clear floor, list of twelve groups of stars written out by a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1548,7 +1563,8 @@
      "kid": "Say or write three things. What I think. What I saw. Why.",
      "parent": "A good answer sounds like this. What I think: the further north, the higher the Pole Star. What I saw: the angle was near 0 at the equator, near 13 for Chennai, and 90 at the pole. Why: the star is so far away that the line to it is the same direction everywhere, and the ground turns away from that line as you travel north. So the angle between ground and star equals the latitude. A graph of angle against latitude (a straight line up) is a good extra to draw if there is time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ball, Straw and Far Star: why the Pole Star stands higher as you go north\": ball about 20 centimetres across, bowl or a ring of clay, sticker or paper star, 5 drinking straws, string about 40 centimetres long, protractor from a geometry box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1681,7 +1697,8 @@
      "kid": "Say or write three things. What I think. What I saw. Why.",
      "parent": "A good answer sounds like this. What I think: a point of light flickers more than a small disc. What I saw: the pinhole light shimmered and the wider one was steadier. Why: moving air bends a point of light as a whole, but for a disc the wobbles of many points cancel out. Stars are points and planets are tiny discs. Colour shows temperature: the bluer a star, the hotter."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Twinkle and Colour: why stars flicker and what their colours show\": phone with a torch, piece of kitchen foil about 10 centimetres square with a tiny pinhole pricked by a grown-up with a pin, heavy steel tawa or pan with a handle, gas stove flame and a lit diya, phone or computer with Stellarium Web. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1822,7 +1839,8 @@
      },
      "parent": "From day 1 to day 29 is 28 days, so the line should have moved about 28 degrees, which is about 4 to 5 minute-marks. Being a mark out is fine. The line moves because the stars rise about 4 minutes earlier each day, which adds up to about 2 hours of turning in a month."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dhruva's Clock: a month-long sky diary\": notebook or sheets of paper, round plate or bowl, clear view, red torch, phone with Stellarium Web, thread about 40 centimetres long with a coin or washer tied on. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1940,7 +1958,8 @@
      ],
      "parent": "Any answer within 20 percent is a good result for the first attempt. If your answer was far out, check that the board did not turn between sights and that the baseline was measured straight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Measure the Unreachable: how far is a tree you cannot walk to?\": flat board or a hard book, ruler, measuring tape or a long string with knots every metre, shoe or a cone, friend or a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

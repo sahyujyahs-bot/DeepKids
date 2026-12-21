@@ -73,7 +73,7 @@
    "term": "Air resistance",
    "meaning": "Air resistance is the push of air against something that moves through it. It slows the moving thing down. The wider the thing is, the more air it pushes against.",
    "example": "A sheet of paper falls slowly because the air pushes up against its wide flat shape. The same sheet crumpled into a ball drops fast.",
-   "art": "A flat sheet of paper and a crumpled ball falling side by side, with small arrows pushing up on the flat sheet."
+   "art": "Two things falling side by side from the same height: a flat sheet of paper and a tightly crumpled paper ball. Small upward arrows under the flat sheet show air pushing up, and none under the ball. Labels: flat, crumpled."
   }
  ],
  "explanations": [
@@ -89,7 +89,8 @@
     "The wind pushes a kite up into the sky."
    ],
    "perspectives": [],
-   "art": "Three small pictures in a row: a hand squashing foil, a ball racing down a ramp, and a ball turning at a wall, each with an arrow for the force."
+   "art": "Three small pictures in a row: a hand squashing foil, a ball racing down a ramp, and a ball turning at a wall, each with an arrow for the force.",
+   "tier": "req"
   },
   {
    "concept": "A force can change a thing's shape",
@@ -108,7 +109,8 @@
      "explanation": "He gave a name to the way some things go back to their shape after a push. He called it sthitisthapaka, which means 'putting back the state'."
     }
    ],
-   "art": "A hand crumpling foil into a ball next to a hand letting go of a squeezed sponge that springs back."
+   "art": "A hand crumpling foil into a ball next to a hand letting go of a squeezed sponge that springs back.",
+   "tier": "rec"
   },
   {
    "concept": "A force can change a thing's speed",
@@ -122,7 +124,8 @@
     "A football slows down when it rolls onto grass."
    ],
    "perspectives": [],
-   "art": "A ball rolling down a board propped on three books, with the ball drawn three times, further apart each time, to show it going faster."
+   "art": "A ball rolling down a board propped on three books, with the ball drawn three times, further apart each time, to show it going faster.",
+   "tier": "req"
   },
   {
    "concept": "A force can change a thing's direction",
@@ -136,7 +139,8 @@
     "A crow pushes the air with her wings and tail to turn in the sky."
    ],
    "perspectives": [],
-   "art": "A ball rolling at a slant towards a wall and bouncing off at a slant the other way, with arrows for its path."
+   "art": "A ball rolling at a slant towards a wall and bouncing off at a slant the other way, with arrows for its path.",
+   "tier": "rec"
   },
   {
    "concept": "Going round a bend needs a push all the way round",
@@ -150,7 +154,8 @@
     "The Earth's gravity pulls the Moon all the time, so the Moon goes round the Earth instead of flying off straight."
    ],
    "perspectives": [],
-   "art": "A top view of a curved wall with a marble's path following the curve and then a straight dotted line where the wall ends."
+   "art": "A top view of a curved wall with a marble's path following the curve and then a straight dotted line where the wall ends.",
+   "tier": "rec"
   },
   {
    "concept": "Why does a moving thing keep going straight?",
@@ -171,7 +176,8 @@
      "explanation": "He suggested that the way things keep moving might depend on all the stars and other matter in the universe. Scientists still argue about this idea."
     }
    ],
-   "art": "A small space probe far out in black space, with a long straight dotted line behind it and stars all around."
+   "art": "A small space probe far out in black space, with a long straight dotted line behind it and stars all around.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -303,7 +309,7 @@
   "art": [
    "A grandmother in a cotton saree sprinkling white powder on a square carrom board on the floor of a small Chennai flat, while rain streams down the window behind her.",
    "A boy of 8 flicking the striker hard, with black and white coins scattering across the board.",
-   "A top view of a carrom board, with the striker's path drawn as an arrow going to the side frame and bouncing off at a slant to a black coin near a pocket, past the red queen.",
+   "A top view of a carrom board with four pockets: the striker's path drawn as an arrow going to the side frame, bouncing off at a slant to a black coin near a pocket and passing the red queen in the centre.",
    "A girl and a boy at a window in the evening, watching an auto-rickshaw turn left at a wet street corner."
   ]
  },
@@ -474,7 +480,8 @@
       "why": "Nothing pushes it sideways after the wall ends, so it goes straight on. If you picked 'keeps curving', try the Bend Wall again and watch the very end of the wall."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: a steel plate with a rim, a marble, a long curved strip of card standing as a wall held by steel tumblers on a sheet of newspaper, a roll of cellotape and scissors. Each item easy to tell apart."
   },
   {
    "id": "e2",
@@ -609,7 +616,8 @@
       "why": "Gravity pulls everything down. On a slope, it pulls the ball down the slope and speeds it up. The cloth did the opposite: it slowed the ball down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ramp Race: does a steeper ramp make a faster ball?\": ramp about 40 centimetres long: a wooden chopping board, 3 books of the same thickness, small ball that rolls well, bedsheet, small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -696,7 +704,8 @@
      "parent": "Foil keeps its new shape. The rubber band springs back. Both changed shape because of a push or a pull."
     }
    ],
-   "safety": "Let go of the stretched band with your hand pointing away from faces."
+   "safety": "Let go of the stretched band with your hand pointing away from faces.",
+   "art": "Flat-lay: a squashed ball of kitchen foil, a foil sheet bent in half, a hair rubber band stretched between two fingertips at the table edge, and a paper with two columns labelled STAYS and SPRINGS BACK."
   },
   {
    "id": "a2",
@@ -762,7 +771,8 @@
      "kid": "Which sprang back to its shape: cap on or cap off?",
      "parent": "With the cap on, the squeezed air pushes outwards on the plastic, so the bottle springs back at once. Air is invisible, but it can push."
     }
-   ]
+   ],
+   "art": "Two empty thin plastic water bottles side by side on a table: one open with the cap off beside it, one capped and slightly squashed with small arrows pressing in. Plain table, bright simple notebook style."
   },
   {
    "id": "a3",
@@ -851,7 +861,8 @@
      "kid": "Tell your grown-up what you think pushed the ball.",
      "parent": "The wall pushed the ball. A wall pushes back on anything that pushes it."
     }
-   ]
+   ],
+   "art": "Flat-lay seen from above: a rubber ball by a wall, two arrows on the floor marked with paper slips and tape, one straight and one at a slant, bouncing off the wall at the other slant, and a steel tumbler lying on its side as a target."
   },
   {
    "id": "a4",
@@ -914,7 +925,8 @@
      "say": "Which column has the most marks? What pushed or pulled each thing?",
      "kid": "Count the marks in each column."
     }
-   ]
+   ],
+   "art": "Flat-lay: a sheet of paper with three columns headed SHAPE, SPEED and DIRECTION with a few tally marks in each, a pencil, and a small drawing of a kitchen window with a pot on the stove beside it."
   }
  ],
  "games": [
@@ -943,7 +955,11 @@
       },
       {
        "f": "You squeeze half a lemon over your rasam.",
-       "b": "Shape. Your squeeze squashes the lemon and pushes out the juice."
+       "b": "Shape. Your squeeze squashes the lemon and pushes out the juice.",
+       "img": {
+        "src": "media/cards/changing-motion-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cyclist squeezes the brakes before the signal.",
@@ -951,7 +967,11 @@
       },
       {
        "f": "An auto-rickshaw turns left at the corner.",
-       "b": "Direction. The turned front wheel pushes on the road, and the road pushes the auto round."
+       "b": "Direction. The turned front wheel pushes on the road, and the road pushes the auto round.",
+       "img": {
+        "src": "media/cards/changing-motion-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A football rolls onto a rug and slows down.",
@@ -1259,7 +1279,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay: a small hand-made book of two folded sheets with three page labels Shape, Speed, Direction, crayons beside it, a ball, a crumple of foil and a rolled newspaper stick. Each item easy to tell apart."
   },
   {
    "id": "p1x",
@@ -1386,7 +1407,8 @@
       "why": "A bigger bend stores more spring energy. The spoon pushes the ball harder, so the ball starts faster and goes further."
      }
     }
-   ]
+   ],
+   "art": "A spoon catapult on a table: a plastic spoon fixed on a stack of ice-cream sticks with rubber bands, a small paper ball in the spoon bowl, a measuring tape laid out in front, and a sheet of chart paper with a pencil beside it."
   }
  ],
  "challenges": [
@@ -1467,7 +1489,8 @@
       "why": "After the last wall, nothing pushes the ball sideways, so it goes straight. Move the last wall so that its straight path points into the tumbler."
      }
     }
-   ]
+   ],
+   "art": "Top view on a floor: a steel tumbler lying on its side at the top right, a big book standing up in the straight path between it and a rolling ball at the bottom left, and curved strips of card held by small books forming a bend."
   }
  ],
  "worksheets": [

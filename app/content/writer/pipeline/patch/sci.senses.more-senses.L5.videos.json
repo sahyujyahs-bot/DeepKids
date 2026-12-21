@@ -1,0 +1,38 @@
+{
+ "unit": "sci.senses.more-senses.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Sharks Find Food With Electricity!",
+    "channel": "SciShow Kids",
+    "mins": 5,
+    "youtube": "my4_gpefD7w",
+    "why": "To see how a shark finds a hidden fish by sensing the faint electric signals of its muscles."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Do Turtles Use The Earth's Magnetic Field For Navigation?",
+    "channel": "BBC Earth Science",
+    "mins": 3,
+    "youtube": "STp7MTKUcY8",
+    "why": "To see how sea turtles may use the Earth's magnetic field to find their way across the ocean."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Your Eyes Make Sense of the World",
+    "channel": "Decoder | National Geographic",
+    "mins": 4,
+    "youtube": "hsh2kPdgazo",
+    "why": "To see how the eyes and brain turn incoming signals into a picture of the world."
+   }
+  }
+ ]
+}

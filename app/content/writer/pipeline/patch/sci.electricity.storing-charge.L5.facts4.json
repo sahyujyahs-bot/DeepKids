@@ -1,0 +1,50 @@
+{
+ "unit": "sci.electricity.storing-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "The ground carries a negative charge and a layer of the upper air, tens of kilometres up, carries a positive one, with about 300,000 to 400,000 volts between them. Measurements from ships, balloons and mountain stations since the 1920s show that this voltage rises and falls each day in step with the world's thunderstorm activity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The oldest capacitors are alive. Every living cell is wrapped in a membrane made of fats. Fat is an insulator. The salty liquids inside and outside the cell are conductors. That makes two conductors with an insulator between. The cell's own pumps, which are large molecules in the membrane, move ions across. They leave the inside slightly negative compared with the outside. The difference is small, about 70 thousandths of a volt in a nerve cell. But the membrane is only about 7 to 8 millionths of a millimetre thick. So the strain across it is about 10 million volts for each metre, which is more than the strain that makes lightning. When a nerve cell sends a signal, gates open, ions rush through, and that patch of the capacitor empties and is refilled."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Your brain uses up to a fifth of your body's energy. Much of that goes to the pumps that keep recharging the membranes of its cells."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Stored charge also matters between living beings. A flying bee rubs against the air and against dust, and she loses electrons. She becomes positively charged. A flower stands in the ground and tends to carry a small negative charge. When the bee lands, pollen can jump from the flower onto her hairy body before she touches it, drawn by the attraction of unlike charges. In 2013 Dominic Clarke, Daniel Robert and their team in Bristol, England, showed that bumblebees can also sense a flower's electric field. They trained bees to choose between artificial flowers that differed only in their charge. After a bee's visit, the flower's field is changed. That may tell the next bee that the nectar has just been taken."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Uddalaka asks his son to break open a fig from the banyan tree, and then one of its fine seeds, and say what is inside. The boy sees nothing. From that fine essence which you cannot see, says the father, this great tree stands."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The hands-on parts are written on paper and not yet tried at home. The glow times in the Borrowed Glow Test and the challenge are calculated and have not been tried. For a typical red LED, 3 volts and a 1,000 ohm resistor, a calculation gives a glow of about 10 to 20 seconds for one 4,700 microfarad capacitor, depending on how dim a glow you can still see, and about twice that for two. With 330, 1,000 and 2,200 ohms the calculated glows are about 8, 14 and 20 seconds for one capacitor. Real times depend on the LED, the cells and the room, so the times must be checked at home. Check also that the charging time makes no difference. Energy figures were computed from half times capacitance times voltage squared: 0.021 joules at 3 volts, 5.4 joules for 120 microfarads at 300 volts. The story was trimmed to about 715 words. Only two pencil cells are used. Nothing is connected to the mains, no device is opened, no flash or fan capacitor is touched and no Leyden jar is built. Facts confirmed 13 Dec 2026: 12 confirmed, 5 corrected, 7 open."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Faraday 1837 on insulators raising capacitance: the date is the standard one, but none of the pages opened today (Wikipedia on Faraday, dielectrics, permittivity and capacitors) gave it and Britannica refused the request.",
+    "Lightning voltage ('perhaps a hundred million volts or more'): no page opened gave a lightning voltage. The energy of about a billion joules and air breakdown at about 3 million volts a metre were confirmed.",
+    "A working-memory bit holding some tens of thousands of electrons: Wikipedia gives the formula but no cell capacitance or electron count. The 64 thousandths of a second refresh is confirmed.",
+    "Feynman on energy and on where field energy sits: the Feynman Lectures site refused the request, so both remarks are unchecked.",
+    "Heraclitus fragment 51 as paraphrased: the pages opened give the bow and lyre image but not the Diels-Kranz number.",
+    "Home trial needed: that the Borrowed Glow Test gives a glow of about 10 to 20 seconds with a 4,700 microfarad capacitor, a red LED and 1,000 ohms from 3 volts, that the glow times in the project and challenge follow, and that the One Wire check gives no glow. The glow times are calculated and not tried.",
+    "Home trial needed: the rubber band ball distances in activity a1."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

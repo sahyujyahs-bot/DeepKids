@@ -107,6 +107,10 @@
   "src": "media/img/sci.light.colour.L3/intro.webp",
   "credit": "Thomas Heins from Friesenheim, Deutschland, CC BY 4.0, via Wikimedia Commons"
  },
+ "roots.0": {
+  "src": "media/img/sci.light.colour.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.light.colour.L3/setup.a1.0.webp",
   "drawn": true
@@ -245,6 +249,10 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.light.colour.L3/setup.p1.2.webp",
+  "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.light.colour.L3/story.0.webp",
   "drawn": true
  },
  "summary": {

@@ -95,6 +95,10 @@
  },
  "flow.p1": "media/img/sci.forces.flight.L3/flow.p1.webp",
  "intro": "media/img/sci.forces.flight.L3/intro.webp",
+ "roots.0": {
+  "src": "media/img/sci.forces.flight.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.forces.flight.L3/setup.a1.0.webp",
   "drawn": true

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How do vaccines work? - Kelwalin Dhanasarnsombut",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "rb7TVW77ZCs",
+    "why": "To see how a vaccine trains the body's own defence without causing the illness."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How do axolotls regrow limbs? Harvard's Jessica Whited looks for answers",
+    "channel": "Harvard University",
+    "mins": 4,
+    "youtube": "7cLaU_agj6k",
+    "why": "To see how axolotls grow back a lost limb, and what scientists are learning from them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What are stem cells? - Craig A. Kohn",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "evH0I7Coc54",
+    "why": "To see what stem cells are and what they can grow into."
+   }
+  }
+ ]
+}

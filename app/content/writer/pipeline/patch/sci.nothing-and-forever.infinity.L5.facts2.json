@@ -1,0 +1,20 @@
+{
+ "unit": "sci.nothing-and-forever.infinity.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Needs a reader of the text: the Buddhist teaching that sets aside whether the world is endless (the arrow parable) and the Isha Upanishad peace prayer (purnam) are given as paraphrases, with no verse number.",
+    "Videos: watch the Numberphile and Veritasium videos once for age 10 and for the counting-versus-uncountable wording; the Bhaskara video was dropped because its contents could not be checked.",
+    "Rajma pairing, the Diagonal Hunt and the 16-card game each take about the time written; try once at home.",
+    "Rajma packet: check that a half kilo packet runs out near square 11 of the Doubling Week (about 1,200 beans)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 37 confirmed, 0 corrected, 0 softened, 4 left."
+  }
+ ]
+}

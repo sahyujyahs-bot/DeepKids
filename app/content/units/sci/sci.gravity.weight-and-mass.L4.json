@@ -150,7 +150,8 @@
     "A goldsmith's tiny balance weighs gold the same way, by comparing it with small standard weights."
    ],
    "art": "A two-pan balance on Earth and on the Moon, level in both pictures, with arrows showing the pull on each pan.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A spring scale measures a pull, so the place matters",
@@ -163,7 +164,8 @@
     "A forcemeter in a school laboratory is a spring scale marked in newtons."
    ],
    "art": "A mango on a spring scale on Earth showing 3 newtons and on the Moon showing 0.5 newtons.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Hooke's law: the stretch grows evenly with the pull",
@@ -176,7 +178,8 @@
     "A weighing scale in a vegetable shop has evenly spaced marks, because its spring follows Hooke's law."
    ],
    "art": "A graph with stretch along the bottom and load up the side, showing a straight line for a spring and a bent line for a rubber band.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How strongly a world pulls: newtons for each kilogram",
@@ -189,7 +192,8 @@
     "At the surface of the Sun, a bag of 1 kilogram would weigh about 274 newtons, which is what a 28-kilogram bag weighs on Earth."
    ],
    "art": "A table of six worlds with their pull in newtons for each kilogram, and a small bag shown on each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Weight equals mass times the pull of the world",
@@ -202,7 +206,8 @@
     "A 1-kilogram bag on Jupiter would feel like a bag of about 2.5 kilograms on Earth."
    ],
    "art": "Three children of the same size, labelled Earth, Moon and Mars, each with a different weight in newtons and the same mass of 30 kilograms.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The centre of gravity: one point for all the weight",
@@ -215,7 +220,8 @@
     "A high jumper who arches their back can pass over the bar while their centre of gravity passes under it."
    ],
    "art": "A cardboard ring, a crescent and a blob, each hanging from a pin, with plumb lines crossing at a dot, and the dot for the ring in the middle of the hole.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Steady or toppling: low, wide and over the feet",
@@ -228,7 +234,8 @@
     "A cricket bat stood on one end falls over easily, but a bat lying flat cannot fall at all."
    ],
    "art": "A bus tilted on a bend with a plumb line from its centre of gravity falling outside the wheels, and a low wide bucket tilted but safe.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Heavy things are hard to start and hard to stop",
@@ -241,7 +248,8 @@
     "An astronaut in orbit still needs a hard push to move a heavy crate, even though it weighs nothing."
    ],
    "art": "An empty handcart and a loaded handcart, with the same-sized arrow for a push and a short and a long arrow for the speed gained.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Mass is not lost: dissolving, melting, fizzing",
@@ -254,7 +262,8 @@
     "Rust makes an iron nail heavier, because the iron joins with oxygen from the air."
    ],
    "art": "A sealed bottle on a scale before and after fizzing, with the same number, and an open cup on a scale where the number drops.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Where does a tree's mass come from?",
@@ -267,7 +276,8 @@
     "The carbon in a chapati was carbon dioxide in the air once, taken in by a wheat plant."
    ],
    "art": "A willow tree in a pot with arrows of air and water going in and a small arrow of soil going in, and a balance showing the soil nearly unchanged.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Weighing the Earth, and looking inside it",
@@ -280,7 +290,8 @@
     "Earthquake waves bend and speed up in the core, which is how Inge Lehmann found the solid inner core."
    ],
    "art": "A cut-away of the Earth showing rock on the outside and a large iron core in the middle, and a torsion balance with two lead balls in the corner of the picture.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How scales and the kilogram work today",
@@ -293,7 +304,8 @@
     "A litre of water has a mass of about 1 kilogram. The kilogram was first meant to match a litre of water."
    ],
    "art": "A bathroom scale cut open to show a metal bar with a small grid of wire on it, and a cylinder in a glass bell jar beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Big G: the number scientists cannot agree on",
@@ -315,7 +327,8 @@
      "who": "A few physicists",
      "explanation": "The differences may be real, and be a clue to something new about gravity. Nobody has shown this, and most scientists think it is unlikely."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -468,7 +481,7 @@
    "How could you check a kitchen scale at home without any weights?"
   ],
   "art": [
-   "A busy spice lane in Mattancherry, Kochi, at dawn, with sacks of pepper and cardamom, and a brass balance on a counter.",
+   "A spice lane in Mattancherry at dawn: leaning sacks of pepper and cardamom, small heaps of cloves and ginger, and a brass balance with two shallow pans and iron weights on a wooden counter. Warm light.",
    "A ten-year-old girl placing a plastic water bottle on a shiny digital kitchen scale while a retired man in spectacles frowns, and an old woman watches.",
    "A brass balance with an iron one-kilogram weight and an empty bottle in the left pan, and a full bottle of water in the right pan, the pointer straight up.",
    "The old woman handing a paper cone of cardamom to the man, with the girl smiling beside the balance."
@@ -518,7 +531,11 @@
       },
       {
        "f": "The weight of that same bag of rice.",
-       "b": "Different. It is about 20 newtons on Earth and about 3 newtons on the Moon."
+       "b": "Different. It is about 20 newtons on Earth and about 3 newtons on the Moon.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The reading of a digital kitchen scale for 500 grams of sugar.",
@@ -538,7 +555,11 @@
       },
       {
        "f": "The balance point of a cardboard ring.",
-       "b": "Same on the Moon. It depends on the shape of the ring, not on how hard the world pulls."
+       "b": "Same on the Moon. It depends on the shape of the ring, not on how hard the world pulls.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The angle at which a tall vase tips over.",
@@ -558,7 +579,11 @@
       },
       {
        "f": "The mass of a shopkeeper's iron one-kilogram weight.",
-       "b": "Same on the Moon. It is still 1 kilogram of iron."
+       "b": "Same on the Moon. It is still 1 kilogram of iron.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "What a bathroom scale shows when you stand on it, in kilograms.",
@@ -570,7 +595,11 @@
       },
       {
        "f": "How long a pendulum takes to swing once.",
-       "b": "Different. With less pull, it swings back more slowly, about 2.5 times as long."
+       "b": "Different. With less pull, it swings back more slowly, about 2.5 times as long.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The size of the dent a ball makes in dough when it is dropped.",
@@ -578,7 +607,11 @@
       },
       {
        "f": "The mass of a litre of water.",
-       "b": "Same on the Moon. It is still about 1 kilogram of water."
+       "b": "Same on the Moon. It is still about 1 kilogram of water.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The weight of an astronaut wearing a heavy space suit.",
@@ -594,11 +627,19 @@
       },
       {
        "f": "The sugar in a cup of tea.",
-       "b": "Same on the Moon. Sugar does not change with the world."
+       "b": "Same on the Moon. Sugar does not change with the world.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "How fast a dropped pencil reaches the floor.",
-       "b": "Different. It falls more slowly on the Moon, so it takes longer to land."
+       "b": "Different. It falls more slowly on the Moon, so it takes longer to land.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -608,35 +649,67 @@
      "items": [
       {
        "f": "Earth",
-       "b": "about 9.8 newtons for each kilogram"
+       "b": "about 9.8 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon",
-       "b": "about 1.6 newtons for each kilogram"
+       "b": "about 1.6 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mars",
-       "b": "about 3.7 newtons for each kilogram"
+       "b": "about 3.7 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Venus",
-       "b": "about 8.9 newtons for each kilogram"
+       "b": "about 8.9 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jupiter, at the cloud tops",
-       "b": "about 25 newtons for each kilogram"
+       "b": "about 25 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Saturn, at the cloud tops",
-       "b": "about 10 newtons for each kilogram"
+       "b": "about 10 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mercury",
-       "b": "about 3.7 newtons for each kilogram"
+       "b": "about 3.7 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The surface of the Sun",
-       "b": "about 274 newtons for each kilogram"
+       "b": "about 274 newtons for each kilogram",
+       "img": {
+        "src": "media/cards/weight-and-mass-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -926,7 +999,8 @@
      },
      "context": "In this step, you use your graph to weigh three unknown things and check your answers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubber Band Scale: how does the stretch grow with the load?\": one wide, hook, plastic tub that holds at least 600 millilitres, 30-centimetre ruler, measuring jug marked in millilitres, tray, three things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1071,7 +1145,8 @@
      "parent": "The blob balances on the pencil at the crossing point. Balancing on an eraser is fiddly and may take several tries. The crossing lines are the real result, so do not worry if the shape keeps sliding off. The ring and the crescent cannot balance on a pencil, because their crossing point is in the air. You can balance the ring across a finger or a pencil laid under its middle, or show that it rests level on a thread stretched across the hole. A good answer sounds like this. What I think: the centre of gravity is where the plumb lines cross, and it may not be on the shape. What I saw: for the ring and the crescent, the lines crossed where there was no cardboard. Why: gravity pulls on every part, and the pulls add up to one pull at a point.",
      "context": "In this step, you test the balance points and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does It Balance? Finding the centre of gravity\": piece of cardboard from a cereal box, scissors, pin, about 40 centimetres of thread with a nut or a washer tied, blunt pencil with an eraser, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1259,7 +1334,8 @@
      "parent": "A good answer sounds like this. What I think: mass is not lost when things dissolve, melt or fizz, but it can move into gas that escapes. What I saw: the sugar water, the sealed bag and the closed bottle all kept their mass, but the open cup lost about 3 grams. Why: in the open cup the gas left, and gas has mass.",
      "context": "In this step, you explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does the Mass Go? Weighing before and after\": digital kitchen scale that reads in whole grams, two cups or small jars, 2 tablespoons of sugar, zip-lock bag, strong plastic bottle from a fizzy drink, 1 teaspoon of baking soda, 2 tablespoons of white vinegar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1410,7 +1486,8 @@
      "parent": "A good answer sounds like this. What I think: a balance compares masses, so it would work on the Moon. What I saw: water in millilitres matched the tomato's mass in grams, and swapping the pans caught the cheat. Why: gravity pulls both pans in the same way, so only the masses matter.",
      "context": "In this step, you think about where the balance would work."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Balance, and catch a cheat\": straight 30-centimetre ruler or a thin stick, two small cups or steel katoris, hook, measuring jug marked in millilitres, tomato or a lemon, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1510,7 +1587,8 @@
      "think": "If you lived on the Moon, would your bones get stronger or weaker than on Earth? Why do you think so?",
      "context": "In this step, you think about what changes from world to world, and what does not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel Another World: how heavy would one kilogram be?\": two 1-litre bottles of water, carry bag with strong handles, measuring cup marked in millilitres, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1625,7 +1703,8 @@
      "parent": "A football typically gains about 3 to 6 grams, and a volleyball less. A scale that reads whole grams shows this only roughly, so pump 30 more strokes and see if the number grows. If nothing changes, the ball leaked or the scale rounds too much. Say so honestly, and trust the answer you worked out for the room instead. Roles: one child pumps, one weighs, one writes.",
      "context": "In this step, you weigh a ball before and after pumping air into it, to see air itself add mass."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Heavy Is the Air in Our Room?\": long measuring tape, calculator, football and a bicycle or ball pump. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1738,7 +1817,8 @@
      "think": "A jar of salt has about 35 times the mass of a jar of cotton. How many times as much matter is in the salt jar?",
      "context": "In this step, you explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Heavy for Its Size: same jar, different mass\": four identical plastic tubs or wide-mouth bottles with lids, rice, balance from Build a Balance, kitchen scale in grams, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1895,7 +1975,8 @@
      "think": "Van Helmont thought all of the tree's mass came from water. Today we know a plant's dry mass is built mostly from carbon dioxide in the air. How could you test that?",
      "context": "In this step, you weigh the dried soil and seedlings and compare them with the start."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Van Helmont's Pot: where does a plant's mass come from?\": 400 grams of dry garden soil or potting soil, two identical plastic cups or small pots with two or three small drainage holes, 8 moong seeds, kitchen scale in grams, sunny window sill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2020,7 +2101,8 @@
      "parent": "The centre of gravity of the whole stack must lie over the table. The overhang looks as if it should fall, but the boxes on the table side hold the balance. A good answer is that the whole stack, taken as one thing, has its centre of gravity above the table.",
      "context": "In this step, you compare your stacks and explain why they stay up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Overhang Challenge: how far can a stack stick out?\": 8 identical empty matchboxes, table with a straight edge, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

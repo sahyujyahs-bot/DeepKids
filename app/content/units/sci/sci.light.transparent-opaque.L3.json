@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: light arrows going straight through glass, zigzagging through butter paper, and stopping at a steel plate.",
-   "context": "This card explains the main idea of the whole unit: what light can do when it meets a material."
+   "context": "This card explains the main idea of the whole unit: what light can do when it meets a material.",
+   "tier": "req"
   },
   {
    "concept": "Transparent: light goes straight through",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "A child looking through a window at a sharp tree, with straight light lines from the tree passing through the glass to the eye.",
-   "context": "This card is about transparent materials, the ones you can see clearly through."
+   "context": "This card is about transparent materials, the ones you can see clearly through.",
+   "tier": "req"
   },
   {
    "concept": "Translucent: light gets through, but scattered",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing of butter paper as a tangle of threads, with a light arrow bouncing between them and coming out in many directions.",
-   "context": "This card is about translucent materials, the ones that let light through but not a clear picture."
+   "context": "This card is about translucent materials, the ones that let light through but not a clear picture.",
+   "tier": "req"
   },
   {
    "concept": "Opaque: light is stopped",
@@ -168,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A torch beam hitting a wooden door, with a few arrows bouncing back and the rest fading into the wood, and darkness behind.",
-   "context": "This card is about opaque materials, the ones that do not let light through."
+   "context": "This card is about opaque materials, the ones that do not let light through.",
+   "tier": "req"
   },
   {
    "concept": "Many tiny edges make things cloudy",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "Three bowls: a pile of white sugar, a spoon stirring it into water, and a clear glass of sugar water with sparkles fading.",
-   "context": "This card explains why some things are cloudy or white even when they are made of clear materials."
+   "context": "This card explains why some things are cloudy or white even when they are made of clear materials.",
+   "tier": "rec"
   },
   {
    "concept": "Why glass is see-through but metal is not",
@@ -196,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "Two zoomed-in panels: on the left, light arrows passing between the atoms of glass untouched; on the right, loose electrons in a metal catching light arrows and sending them back.",
-   "context": "This card zooms in to the atoms, to explain why glass is see-through and metal is not."
+   "context": "This card zooms in to the atoms, to explain why glass is see-through and metal is not.",
+   "tier": "opt"
   },
   {
    "concept": "See-through depends on the kind of light",
@@ -210,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A brick wall with sunlight bouncing off it while wavy radio waves pass right through to a phone inside.",
-   "context": "This card is about a surprise: whether something is see-through depends on which kind of light is shining on it."
+   "context": "This card is about a surprise: whether something is see-through depends on which kind of light is shining on it.",
+   "tier": "rec"
   },
   {
    "concept": "Which side is brighter",
@@ -224,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures of the same window with a thin curtain: by day a girl inside is hidden and the street is bright; by night her lamp is on and her shape shows to the street.",
-   "context": "This card explains why a thin curtain hides you in the day but not at night."
+   "context": "This card explains why a thin curtain hides you in the day but not at night.",
+   "tier": "rec"
   },
   {
    "concept": "Using the three kinds: windows, curtains and sunglasses",
@@ -238,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A house cut in half showing a clear window, a frosted bathroom window, a thick bedroom curtain, a kandil lantern, and a child in sunglasses on the balcony.",
-   "context": "This card is about how people use transparent, translucent and opaque materials in daily life."
+   "context": "This card is about how people use transparent, translucent and opaque materials in daily life.",
+   "tier": "req"
   },
   {
    "concept": "See-through animals",
@@ -252,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A glass frog asleep on a leaf, their body pale and see-through, with a small shiny liver visible inside.",
-   "context": "This card is about animals that are almost see-through, and how it helps them."
+   "context": "This card is about animals that are almost see-through, and how it helps them.",
+   "tier": "opt"
   },
   {
    "concept": "Light that takes thousands of years to leave the Sun",
@@ -273,7 +283,11 @@
     }
    ],
    "art": "A cut-away Sun with a tiny light dot zigzagging through a crowd of particles from the centre to the edge.",
-   "context": "This card is about how the inside of the Sun is not see-through, and how long light takes to escape it."
+   "context": "This card is about how the inside of the Sun is not see-through, and how long light takes to escape it.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "The universe was once a glowing fog",
@@ -286,7 +300,11 @@
    ],
    "perspectives": [],
    "art": "A timeline from left to right: a bright foggy glow, then a clearing where light rays shoot freely across to a tiny modern Earth.",
-   "context": "This card follows the idea of opaque and transparent all the way out to the whole universe."
+   "context": "This card follows the idea of opaque and transparent all the way out to the whole universe.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Matter that is perfectly see-through: dark matter",
@@ -307,7 +325,8 @@
     }
    ],
    "art": "A spiral galaxy inside a faint, see-through cloud drawn with dotted lines, with light rays passing straight through it.",
-   "context": "This card goes out into space, to matter that light passes straight through."
+   "context": "This card goes out into space, to matter that light passes straight through.",
+   "tier": "opt"
   },
   {
    "concept": "Nothing is perfectly transparent",
@@ -328,7 +347,11 @@
     }
    ],
    "art": "A window at night faintly showing the lit room, with a few tiny light dots bouncing back and most passing through.",
-   "context": "This card is about how even clear glass is not perfectly see-through, and the chance involved."
+   "context": "This card is about how even clear glass is not perfectly see-through, and the chance involved.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   }
  ],
  "agreed": [
@@ -481,11 +504,11 @@
    "Ammi looked at her curtain from the lane at night. What did she see that she had never seen before?"
   ],
   "art": [
-   "A narrow old Lucknow lane with a jalebi stall, a goat and a window above a cloth shop, covered by a white embroidered curtain.",
-   "Meenu at night at her desk, cutting red kite paper by lamplight, the curtain beside her.",
+   "A narrow old Lucknow lane with a jalebi stall, a goat, and a shop; above the shop a window covered by a white embroidered curtain with flowers. Warm day light, brick walls, simple and clear.",
+   "PERSON: A girl at her desk at night, cutting red kite paper with scissors by lamplight. A white embroidered curtain hangs beside her at the window. Warm lamp glow, dark room.",
    "From the lane at night: a glowing curtain with a child's dark dancing shadow and dark embroidered flowers all over it.",
-   "Meenu hanging a thick patchwork quilt over the window while Zoya watches.",
-   "Diwali night: the window glowing red, a lantern's shape in the middle, dark flowers all around, Abba, Ammi and neighbours looking up."
+   "PERSON: A girl hanging a thick patchwork quilt over a window as another child watches, in a plain room. The quilt covers the whole window; the room is dim. Simple, clear.",
+   "A night view from the lane: a window glowing red, a lantern shape in the middle, dark flowers of embroidery all around it. Below, a family and neighbours stand looking up at it. Diwali, warm dark blue sky."
   ]
  },
  "games": [
@@ -1012,7 +1035,8 @@
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: cling film is the most see-through. What I saw: the word never blurred with cling film, but with tissue it blurred at 1 cm. Why: the tissue has lots of tiny threads that scatter the light, and cling film is smooth all through.",
      "context": "This is the last step of the gap test. You say what you found, the evidence, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gap Test: how far until the words blur?\": card with the word LIGHT written on it in big letters, pieces of 5 materials, ruler, stack of books about 30 cm high, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1149,7 +1173,8 @@
      "parent": "A good answer: What I think: oil makes paper more see-through, and it lasts. What I saw: the oil spot scored 3 and stayed 3. The water spot scored 2, then went back to 1. Why: oil and water fill the air gaps, so light scatters less. Water dries away, oil does not.",
      "context": "This is the last step of the oil spot experiment. You say what you found, the evidence and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Oil Spot Window\": sheet of plain white paper, cooking oil, spoon of water, dropper or a cotton bud, newspaper or a printed page, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1258,7 +1283,8 @@
      "parent": "A good answer: What I think: sunglasses help in bright sun, but not indoors. What I saw: outside I read row 5 with sunglasses and row 4 without. Inside I read row 4 without and only row 2 with them. Why: they let only part of the light through. That cuts glare in sun, but leaves too little light indoors.",
      "context": "This is the last step of the sunglasses lab. You say what you found, the evidence and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunglasses Lab: when do they help?\": pair of sunglasses from home, letter chart: six rows of letters on white paper, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1348,7 +1374,8 @@
      "kid": "Look at your trays. Which thing was hardest to sort? Why?",
      "context": "This is the last step of the hunt. You look back at the trays and the tricky things."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Glowing Hands and the See-Through Hunt\": torch, three bowls or trays labelled TRANSPARENT. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1434,7 +1461,8 @@
      "think": "Imagine a plate of this sugar water drying in the sun. What would be left on the plate?",
      "context": "This is the last step of the sugar activity. You taste the water to check whether the sugar is still there."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Did the Sugar Go?\": clear glass of water from the tap, two teaspoons of sugar, spoon, small dark plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1533,7 +1561,8 @@
      "think": "Where else have you seen a clear thing turn white when it is broken into tiny pieces?",
      "context": "This is the last step of the ice activity. You crush clear ice and see it turn white."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cloudy Ice, Clear Ice\": two small steel bowls or ice trays, tap water, water that a grown-up has boiled and let cool, freezer, clean cloth and a rolling pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1628,7 +1657,8 @@
      "think": "Why do many homes have two curtains, one thin and one thick?",
      "context": "This is the last step of the curtain activity. You add a thick, opaque quilt and look again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Day Curtain, Night Curtain\": thin curtain, room lamp or torch, thick quilt or blanket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1707,7 +1737,8 @@
      "think": "In which material did the light walk straight through?",
      "context": "This is the last step of the Light Party drama. You act out light being stopped by a steel plate."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Act It Out: The Light Party\": open space, three paper signs: GLASS. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1819,7 +1850,8 @@
      "parent": "Near the torch, the hand blocks more of the light, so the shadow is big and blurry. Near the wall it is small and sharp. Tholu bommalata puppets are thin leather that lets coloured light through, so they are translucent. Ravana chhaya puppets are thick, unpainted deer skin. They are opaque, so their shadows are solid black.",
      "context": "This is the last step of the hand shadow animals activity. You change the size of a shadow, and meet India's own shadow-puppet plays."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hand Shadow Animals\": torch, plain, room you can make dark, 1930 hand shadow chart. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1929,7 +1961,8 @@
      "parent": "Good answers: clear for bright reading light, butter paper for a soft night light, the jaali for a pretty pattern. Some children want to make the lantern with all translucent sides next.",
      "context": "This is the last step of the lantern project. You decide which kind of light suits which job."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three-Light Lantern\": sheet of thick card or a cereal box, butter paper or tracing paper, piece of clear plastic from a used food box, glue, battery LED tealight. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2021,7 +2054,8 @@
      "think": "Can something be both opaque and easy to check? What did you have to give up to get both?",
      "context": "This is the last step of the container challenge. Someone checks whether your design lets them tell how full it is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Light Out, Let Me See In\": empty clear plastic bottle, black paper, torch, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2112,7 +2146,8 @@
      "think": "Why are so many lampshades made of translucent materials?",
      "context": "This is the last step of the night-light challenge. You share your night-light and think about what to improve."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Soft Night-Light\": LED tealight, butter paper, tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2759,7 +2794,8 @@
    "a": 2,
    "why": "A hand can wobble, or someone can say 'stop' too late. Three tries, and taking the middle result, give a fairer answer.",
    "outcome": 1,
-   "how": "e1"
+   "how": "e1",
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2771,7 +2807,8 @@
    ],
    "a": 2,
    "why": "The rough surface has many tiny bumps with air between them, and each edge scatters light. Water fills the gaps, so light is scattered less and the patch looks clearer.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2843,7 +2880,8 @@
    ],
    "a": 1,
    "why": "Everyone agrees glass is transparent and can break. But glass is stiff like a solid while its atoms are jumbled like a liquid's, and scientists still study what kind of material that makes it.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",

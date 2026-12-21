@@ -1,19 +1,12 @@
 {
- "sci.classification.keys-and-kingdoms.L4": [],
  "sci.habitats.habitats.L4": [
-  "Edexcel 5: Habitats and microhabitats differ in temperature, light and water, and these conditions shape which living things can live there."
+  "Habitats and microhabitats differ in temperature, light and water, and these conditions shape which living things can live there."
  ],
- "sci.electricity.electrical-safety.L4": [],
- "sci.weather.clouds-and-rain.L4": [],
  "sci.community.community-and-helpers.L4": [
-  "NCERT 4: Banks keep money safe and help families save; an ATM gives cash at any time, and phones now send money online.",
-  "NCERT 4: Money was invented to replace barter, the swapping of goods, because finding a trade partner and a fair exchange was hard."
+  "Banks keep money safe and help families save; an ATM gives cash at any time, and phones now send money online.",
+  "Money was invented to replace barter, the swapping of goods, because finding a trade partner and a fair exchange was hard."
  ],
- "sci.states.properties-of-water.L5": [],
- "sci.changes.chemical-reactions.L5": [],
- "sci.energy.heat.L5": [],
  "sci.electricity.circuits.L5": [
-  "Cambridge 5: Diagrams and models can represent and describe science phenomena and ideas."
- ],
- "sci.senses.perception.L5": []
+  "Diagrams and models can represent and describe science phenomena and ideas (teach circuit diagrams and models as representations of ideas)."
+ ]
 }

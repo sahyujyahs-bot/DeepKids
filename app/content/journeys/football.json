@@ -1,0 +1,3427 @@
+{
+ "id": "football",
+ "name": "Football",
+ "for": [
+  "Sports & Movement"
+ ],
+ "match": [
+  "football",
+  "soccer",
+  "goal",
+  "kick"
+ ],
+ "about": "Twelve sittings that take a child who loves football through everything inside the game: why a ball bends and bounces, the angle of a pass, grip and collisions, the geometry of the pitch and of the ball, chance and league tables, the working body, eyes and ears, and the game's long history and overlooked people in India and across the world. Each sitting has something real to try and measure with things found at home, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "curve",
+   "n": 1,
+   "title": "Why a kicked ball bends in the air",
+   "question": "How can a ball start off going one way and then curl round a wall of players into the goal?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a free kick from behind the kicker, or a corner kick that swings towards the goal. The ball sets off wide, and then bends, as if a hand you cannot see were pushing it sideways all the way. Nothing touches the ball after the foot. Only air is there. Today you find out how air can push a ball sideways.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M40 10H80M40 10V5M80 10V5"
+       ],
+       [
+        "dark",
+        "M50 40A2 2 0 1 0 54 40A2 2 0 1 0 50 40ZM55 40A2 2 0 1 0 59 40A2 2 0 1 0 55 40ZM60 40A2 2 0 1 0 64 40A2 2 0 1 0 60 40ZM65 40A2 2 0 1 0 69 40A2 2 0 1 0 65 40Z"
+       ],
+       [
+        "fold",
+        "M60 70L60 44"
+       ],
+       [
+        "red",
+        "M60 67C82 56 84 30 72 12"
+       ],
+       [
+        "fill",
+        "M57 70A3 3 0 1 0 63 70A3 3 0 1 0 57 70Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        3,
+        "goal"
+       ],
+       [
+        38,
+        42,
+        "wall"
+       ],
+       [
+        98,
+        40,
+        "the ball bends"
+       ]
+      ],
+      "caption": "A free kick seen from above. A straight kick would hit the wall of players. The kicked ball curves round the wall and into the goal."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The paper tube that swerves",
+     "need": "One sheet of paper, sticky tape, a big hardcover book or a tray, and a table. For the last step, a soft ball and open space.",
+     "steps": [
+      {
+       "t": "Roll the sheet of paper into a tube about as wide as a cup, and tape it so it stays round. A light, wide tube works best."
+      },
+      {
+       "t": "Make a slope on the table with the book. The low end of the book should sit right at the edge of the table.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 40H70V44H10Z"
+         ],
+         [
+          "thin",
+          "M66 44V76M4 76H116"
+         ],
+         [
+          "paper",
+          "M30 24L70 38V40H30Z"
+         ],
+         [
+          "fill",
+          "M32 21A4 4 0 1 0 40 21A4 4 0 1 0 32 21Z"
+         ],
+         [
+          "fold",
+          "M72 38C84 46 92 62 96 74"
+         ],
+         [
+          "red",
+          "M72 38C80 50 74 66 62 74"
+         ]
+        ],
+        "text": [
+         [
+          38,
+          10,
+          "paper tube"
+         ],
+         [
+          104,
+          60,
+          "no spin"
+         ],
+         [
+          48,
+          60,
+          "with spin"
+         ],
+         [
+          24,
+          50,
+          "table"
+         ]
+        ],
+        "caption": "A paper tube rolls down a book and off the edge of a table. A thing with no spin would fall forwards in an arch. The spinning tube curves back under the table."
+       }
+      },
+      {
+       "t": "Let the tube roll down the slope and off the edge. Do not push it. Watch from the side. Does it land in front of the table edge, straight below it, or back under the table? Do it five times."
+      },
+      {
+       "t": "Now scrunch another sheet into a ball and slide it down the same slope so that it hardly spins. Where does it land?"
+      },
+      {
+       "t": "Outdoors, with a soft ball: kick the ball with the inside of your foot, a little to one side of its middle, so that it spins like a top. Ask a helper standing behind you to say which way it bends. Then try the outside of your foot."
+      }
+     ],
+     "record": [
+      {
+       "k": "tubeLand",
+       "label": "Where the rolling tube landed (in front, below, or under the table)",
+       "unit": ""
+      },
+      {
+       "k": "ballLand",
+       "label": "Where the sliding paper ball landed",
+       "unit": ""
+      },
+      {
+       "k": "kickBend",
+       "label": "Which way your inside-foot kick bent (left, right, or not at all)",
+       "unit": ""
+      }
+     ],
+     "safety": "Kick only a soft ball, in an open space, away from people, windows and roads."
+    },
+    {
+     "type": "predict",
+     "q": "The tube was spinning as it left the table: its top was turning forwards and its front was turning downwards. Which way did the air push it?",
+     "options": [
+      "Forwards, farther from the table",
+      "Backwards, in under the table",
+      "No way at all: air cannot push sideways"
+     ],
+     "answer": 1,
+     "why": "Backwards, under the table. A spinning thing moving through air is pushed the way its front is turning. The front of your tube was turning down and back, so its path curled back under the table. If you guessed that air cannot push sideways, you were thinking like most people before 1742. It took careful tests to show that it can."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "curve",
+      "speed": [
+       10,
+       40,
+       25
+      ],
+      "spin": [
+       0,
+       10,
+       0
+      ]
+     },
+     "do": "Slide the spin up from none and watch the path bend. Then speed the ball up and watch it straighten. This is a simple picture of the idea.",
+     "see": "With no spin the ball goes straight. More spin bends the path more, and a faster ball bends less. A ball follows its nose: it swerves the way its front is turning. Real balls are messier, but the pattern holds."
+    },
+    {
+     "type": "know",
+     "title": "How spinning air pushes a ball",
+     "text": "When a ball flies, air has to flow round it and close up again behind it. Behind the ball the air is left swirling. That swirling trail is called the wake.\n\nA spinning ball drags a thin skin of air round with it. On the side of the ball that is turning the same way as the air going past, the air clings on a little longer before it lets go. On the other side, where the ball's skin is moving against the air, the air lets go sooner. So the wake does not leave straight behind the ball. It is thrown off to one side.\n\nThe ball has pushed air one way, so the air pushes the ball the other way. Every push has an equal push back. That sideways push on a spinning ball is called the Magnus effect.\n\nThe easy rule: a ball follows its nose. Look at the front of the ball. Whichever way the front is turning, that is the way the ball will swerve. Spin with the front turning left, and it curls left. Topspin, with the front turning down, makes it dip. Backspin, with the front turning up, holds it up longer.\n\nHere is what we know so far, and where it stops. Many books say only 'the air moves faster on one side, so the pressure is lower there'. That is part of the story, but it does not say why the air behaves differently on the two sides, and the wake is the fuller answer. Also, the rule can fail. A very smooth ball at some speeds swerves the opposite way, which scientists call the reverse Magnus effect. The seams and panels of a football roughen the air enough to keep the usual rule working at the speeds people kick.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "paper",
+        "M46 40A14 14 0 1 0 74 40A14 14 0 1 0 46 40Z"
+       ],
+       [
+        "cut",
+        "M53 36A8 8 0 0 1 67 36M64.5 32.5L67 36L63 36.6"
+       ],
+       [
+        "thin",
+        "M8 24H38Q60 12 82 30L106 46M8 56H38Q58 66 78 58L106 64"
+       ],
+       [
+        "red",
+        "M60 24L60 8M58.6 10.6L60 8L61.4 10.6"
+       ],
+       [
+        "cut",
+        "M94 48L104 60M103.4 57.1L104 60L101.2 58.9"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        18,
+        "air"
+       ],
+       [
+        84,
+        8,
+        "push on the ball"
+       ],
+       [
+        92,
+        72,
+        "wake"
+       ],
+       [
+        60,
+        46,
+        "spin"
+       ]
+      ],
+      "caption": "A spinning ball with air flowing past from left to right. The air leaves the ball bent downwards, so the wake goes down. The ball is pushed up, the opposite way."
+     },
+     "unit": "sci.motion.spinning"
+    },
+    {
+     "type": "math",
+     "title": "Counting the turns",
+     "text": "Spin is counted in turns each second. Time in the air is the distance divided by the speed. Multiply the two and you know how many times the ball turned on its way. The numbers below are examples to practise with, not records.",
+     "worked": [
+      {
+       "t": "Kavya's free kick travels 20 metres at 20 metres each second. How long is it in the air?",
+       "eq": "20 ÷ 20 = 1 second"
+      },
+      {
+       "t": "The ball spins 8 turns each second. How many turns on the way?",
+       "eq": "8 × 1 = 8 turns"
+      },
+      {
+       "t": "A corner kick flies for 2 seconds, spinning 6 turns each second.",
+       "eq": "6 × 2 = 12 turns"
+      },
+      {
+       "t": "The wall must stand 9.15 metres from the ball. At 20 metres each second the ball reaches the wall in under half a second.",
+       "eq": "9.15 ÷ 20 ≈ 0.46 seconds"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A kick travels 30 metres at 15 metres each second, spinning 5 turns each second. How many turns does the ball make?",
+       "a": "30 ÷ 15 = 2 seconds in the air, and 5 × 2 = 10 turns.",
+       "hint": "First find the seconds, then multiply."
+      },
+      {
+       "q": "A ball makes 9 turns in a flight of 1 and a half seconds. How many turns each second?",
+       "a": "9 ÷ 1.5 = 6 turns each second.",
+       "hint": "Turns ÷ seconds."
+      },
+      {
+       "q": "Which gets more time to bend: a kick from 18 metres or one from 30 metres at the same speed? Why do you think long free kicks can bend so far?",
+       "a": "The 30 metre kick is in the air longer, so the sideways push has more time to move it.",
+       "hint": "Longer in the air means more time for the push to act."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Benjamin Robins, and later Heinrich Gustav Magnus",
+     "when": "Robins lived 1707 to 1751; Magnus 1802 to 1870",
+     "where": "London, England; Berlin, Germany",
+     "text": "In 1672 Isaac Newton wrote that he had often seen a tennis ball struck with a slanting racket fly in a curve, and guessed that spin was the reason. In 1742 Benjamin Robins, an English engineer who studied guns, tested it. He showed that musket balls swerve off line because they spin, and that the swerve follows the direction of the spin. In 1852 Heinrich Magnus in Berlin blew air across a spinning cylinder in his laboratory and measured the sideways push. Footballers knew it with their feet long before anyone wrote it down. On 3 June 1997 in Lyon, France, the Brazilian defender Roberto Carlos struck a free kick against France that set off so wide that a ball boy beside the goal ducked, and then it bent in off the post.",
+     "credit": "The effect carries Magnus's name, though Robins showed it 110 years earlier and is seldom named. And the players, children among them, who learned to bend a ball by feel on streets and beaches all over the world are not named in any science book."
+    },
+    {
+     "type": "open",
+     "q": "Why does a ball kicked with almost no spin wobble and dart about?",
+     "views": [
+      {
+       "who": "Caroline Cohen, Baptiste Darbois Texier, Christophe Clanet and their group in France (2016)",
+       "view": "At certain speeds the air flow round a ball keeps switching between two patterns. On a ball that is not spinning, the switch happens unevenly round the ball, so the sideways push keeps changing direction and the ball zigzags."
+      },
+      {
+       "who": "Takeshi Asai and colleagues at the University of Tsukuba, Japan",
+       "view": "From wind tunnel and kicking-robot tests: the shape, number and direction of the panels and seams change how a slowly turning ball flies. Balls with different panels wobble differently."
+      },
+      {
+       "who": "Goalkeepers at the 2010 World Cup in South Africa",
+       "view": "Several said that the new eight-panel ball moved in the air in ways they could not read. Its makers said it was the roundest and most tested ball so far. Both could be true."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your football book. Draw your tube test from the side: the table, the slope, and the path the tube took. Then draw a ball from above with a spin arrow and the path it will take. Write the rule in your own words: 'A spinning ball swerves…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "kick",
+   "n": 2,
+   "title": "The squash and the spring",
+   "question": "What happens in the tiny moment when a foot meets a ball, and why does a soft ball not fly?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A kick looks like one sharp tap. Slow-motion film shows something else. For about one hundredth of a second the ball is squashed nearly flat against the foot. Then it springs back to round and leaps away. Press your thumbs into a football and you can feel that spring. Today you measure it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H114"
+       ],
+       [
+        "paper",
+        "M28 30L40 30L46 56L70 60Q74 66 68 68L26 68Z"
+       ],
+       [
+        "fill",
+        "M74 44Q70 56 74 68Q92 72 96 56Q92 40 74 44Z"
+       ],
+       [
+        "cut",
+        "M98 56L114 50M111.0 49.6L114 50L112.0 52.3"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        24,
+        "foot"
+       ],
+       [
+        88,
+        36,
+        "squashed ball"
+       ],
+       [
+        60,
+        77,
+        "about 1/100 second"
+       ]
+      ],
+      "caption": "A foot kicking a ball. Where the foot meets the ball, the ball is squashed flat. An arrow shows the ball about to spring away."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The drop test",
+     "need": "A football or any bouncy ball, a wall beside a hard floor, paper tape or chalk, a measuring tape or ruler, and a helper. If you have a pump, keep it near.",
+     "steps": [
+      {
+       "t": "On the wall, mark three heights from the floor: 50 centimetres, 100 centimetres and 150 centimetres.",
+       "pic": {
+        "k": "draw",
+        "w": 100,
+        "h": 86,
+        "items": [
+         [
+          "thin",
+          "M20 4V80M6 80H94"
+         ],
+         [
+          "cut",
+          "M16 56H24M16 32H24M16 8H24"
+         ],
+         [
+          "fill",
+          "M41 27A5 5 0 1 0 51 27A5 5 0 1 0 41 27Z"
+         ],
+         [
+          "fold",
+          "M46 34V72M58 72V52"
+         ],
+         [
+          "soft",
+          "M53 45A5 5 0 1 0 63 45A5 5 0 1 0 53 45Z"
+         ]
+        ],
+        "text": [
+         [
+          10,
+          59,
+          "50"
+         ],
+         [
+          10,
+          35,
+          "100"
+         ],
+         [
+          10,
+          11,
+          "150"
+         ],
+         [
+          76,
+          46,
+          "bounce"
+         ],
+         [
+          46,
+          18,
+          "drop"
+         ]
+        ],
+        "caption": "A wall with marks at 50, 100 and 150 centimetres. A ball is dropped from the 100 mark, hits the floor and bounces up to a lower height."
+       }
+      },
+      {
+       "t": "Hold the ball so that its bottom is level with the 100 mark. Let go. Do not throw or push."
+      },
+      {
+       "t": "Your helper crouches with eyes level with the bounce and marks how high the bottom of the ball rises. Do it three times and keep the middle result."
+      },
+      {
+       "t": "Do the same from 50 and from 150."
+      },
+      {
+       "t": "If you have a pump: ask a grown-up to let a little air out of the ball with the pump needle. Drop it from 100 again. Then pump it back up."
+      }
+     ],
+     "record": [
+      {
+       "k": "b50",
+       "label": "Bounce height when dropped from 50",
+       "unit": "cm"
+      },
+      {
+       "k": "b100",
+       "label": "Bounce height when dropped from 100",
+       "unit": "cm"
+      },
+      {
+       "k": "b150",
+       "label": "Bounce height when dropped from 150",
+       "unit": "cm"
+      },
+      {
+       "k": "bSoft",
+       "label": "Bounce from 100 with some air let out",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Drop the ball away from anything that can break. A grown-up handles the pump needle."
+    },
+    {
+     "type": "predict",
+     "q": "You drop a ball from 100 centimetres on to a hard floor. Nobody pushes it. How high can it bounce?",
+     "options": [
+      "Higher than 100",
+      "Exactly 100",
+      "Always lower than 100"
+     ],
+     "answer": 2,
+     "why": "Always lower. The falling ball has a certain amount of energy. When it squashes on the floor, part of that energy turns into a little warmth and into the sound you hear. That part does not come back as bounce. If a ball ever bounced higher than it was dropped from, it would be making energy out of nothing, and nobody has ever seen that happen."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How hard the ball is pumped",
+      "min": 0,
+      "max": 100,
+      "start": 60,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Nearly flat. The ball squashes and stays squashed for a long time. Most of the kick's energy goes into bending the skin, and the ball flops a few metres."
+       },
+       {
+        "at": [
+         21,
+         50
+        ],
+        "say": "Soft. It bounces to well under half its drop height. Easy on bare feet, good for a small space, but it will not travel far."
+       },
+       {
+        "at": [
+         51,
+         85
+        ],
+        "say": "Match firm. Your thumbs can press it in a little. Dropped on a hard floor it comes back more than half way. The squash is short and most of the energy comes back as speed."
+       },
+       {
+        "at": [
+         86,
+         100
+        ],
+        "say": "Rock hard. It bounces high and fast, hurts the foot, is hard to control, and puts more strain on the stitching."
+       }
+      ]
+     },
+     "do": "Slide from flat to rock hard. At each stop, say what a pass with that ball would feel like.",
+     "see": "More air makes a shorter, springier squash, so more of the energy comes back as movement. But the best ball is not the hardest one. The Laws of the Game give a range of pressure, and players choose within it."
+    },
+    {
+     "type": "know",
+     "title": "Where the energy goes",
+     "text": "Energy is what makes things happen. It is never made from nothing and never disappears. It only moves from one place to another or changes its form.\n\nFollow the energy of a kick. It starts in your food. Your muscles turn some of that food energy into the movement of your leg. Your foot meets the ball, and for a hundredth of a second the movement energy is stored in the squashed ball, the way it is stored in a pressed spring. Then the ball springs back and the stored energy becomes the movement of the ball. A little becomes warmth and the thud you hear.\n\nSpeed matters more than you would think. A ball moving twice as fast carries four times the energy, and a ball moving three times as fast carries nine times.\n\nThis is why the place you strike with matters. The top of your foot, where the laces are, is a broad, firm, bony surface. Hit the middle of the ball with it and nearly all the energy goes into sending the ball forwards. Your toes are small and they bend, so energy is lost in bending them, and it hurts. Strike off the middle and part of the energy goes into spin, which is what you wanted in the last session, but it leaves less for speed.",
+     "unit": "sci.energy.transfers"
+    },
+    {
+     "type": "know",
+     "title": "What the air inside is doing",
+     "text": "A ball is a skin full of air. Air is made of a huge number of tiny molecules, always moving, always hitting each other and the inside of the skin. All those hits together push the skin outwards. That push is called pressure.\n\nA pump forces more air molecules into the same space. More molecules mean more hits each second, so the pressure rises and the ball feels harder. When the ball is squashed in a kick, the air inside is squeezed into less room, pushes back harder, and helps the ball spring back to round.\n\nWarmth changes it too. In a warm ball the molecules move faster and hit harder, so the pressure is higher. Leave a ball out on a cold night and it feels softer in the morning, though no air has leaked.\n\nThe Laws of the Game say a full-size ball, called size 5, must measure 68 to 70 centimetres round, weigh 410 to 450 grams at the start of a match, and be pumped to a pressure between 0.6 and 1.1 times the pressure of the air around us, counted on top of that outside pressure. Children usually play with a smaller, lighter size 3 or size 4 ball.",
+     "unit": "sci.air.air-around-us"
+    },
+    {
+     "type": "math",
+     "title": "What fraction comes back?",
+     "text": "To compare bounces from different heights, write each bounce as a fraction of its drop. Bounce height goes on top, drop height underneath.",
+     "worked": [
+      {
+       "t": "Meenakshi's ball, dropped from 100 centimetres, bounces to 60.",
+       "eq": "60 ÷ 100 = 6 tenths"
+      },
+      {
+       "t": "If the same fraction holds from 150, how high should it bounce?",
+       "eq": "150 × 6 ÷ 10 = 90"
+      },
+      {
+       "t": "And from 50?",
+       "eq": "50 × 6 ÷ 10 = 30"
+      },
+      {
+       "t": "The second bounce starts from 60, so it reaches 6 tenths of 60.",
+       "eq": "60 × 6 ÷ 10 = 36"
+      },
+      {
+       "t": "Each bounce is the same fraction of the one before: 100, 60, 36, and so on. The ball never quite reaches zero in the sums, but in real life it soon stops."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your ball bounced to {b100} from 100. What fraction is that, in tenths, to the nearest tenth?",
+       "a": "Divide your bounce by 10 and round. A bounce of 58 is close to 6 tenths. A bounce of 43 is close to 4 tenths.",
+       "hint": "100 centimetres is ten tens."
+      },
+      {
+       "q": "Use your fraction to work out what the bounce from 150 should be. You measured {b150}. How close was it?",
+       "a": "Multiply 150 by your tenths and divide by 10. Real balls give a slightly smaller fraction from greater heights, so a little under is normal.",
+       "hint": "For 6 tenths: 150 × 6 ÷ 10."
+      },
+      {
+       "q": "With air let out, your ball bounced to {bSoft}. How many centimetres of bounce did the missing air cost?",
+       "a": "Take the soft bounce away from {b100}.",
+       "hint": "Firm bounce − soft bounce."
+      },
+      {
+       "q": "A ball kicked at 10 metres each second carries some energy. About how many times as much does it carry at 30 metres each second?",
+       "a": "3 times the speed, so 3 × 3 = 9 times the energy.",
+       "hint": "Multiply the number of times by itself."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Émilie du Châtelet, with Willem 's Gravesande",
+     "when": "Du Châtelet lived 1706 to 1749; 's Gravesande 1688 to 1742",
+     "where": "Cirey, France; Leiden, the Netherlands",
+     "text": "How do we know that twice the speed means four times the energy? Around 1720 the Dutch teacher Willem 's Gravesande dropped brass balls into soft clay. A ball that hit twice as fast did not sink twice as deep. It sank four times as deep. Émilie du Châtelet, a French mathematician, saw what this meant, repeated the reasoning, and argued in her 1740 book that the energy of a moving thing grows with its speed multiplied by itself. Many followers of Newton at the time said it grew with speed alone. She was right. She also made the French translation of Newton's great book, with her own explanations, which is still the standard one.",
+     "credit": "For a long time du Châtelet was written about mainly as the friend of the writer Voltaire, and her own work was left out of textbooks. Her translation was published ten years after she died."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your wall with its three marks and the three bounces. Write your four results. Then draw the energy story of a kick as a chain of pictures with arrows: food, leg, squashed ball, flying ball, and the small part that becomes warmth and sound.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "pass",
+   "n": 3,
+   "title": "The long pass",
+   "question": "What angle sends a ball farthest, and how do you pass to where a runner is going to be?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch three kinds of pass. A driven pass skims low and fast. A goal kick climbs high and comes down far away. A chip pops steeply up and drops just behind a defender. The kicker chose a different slope for each one. The slope at the start is an angle, and today you test which angle does what.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 70H124"
+       ],
+       [
+        "red",
+        "M10 70Q40 56 80 70"
+       ],
+       [
+        "fold",
+        "M10 70Q65 -6 120 70"
+       ],
+       [
+        "cut",
+        "M10 70Q26 -10 44 70"
+       ]
+      ],
+      "text": [
+       [
+        52,
+        58,
+        "driven"
+       ],
+       [
+        96,
+        22,
+        "goal kick"
+       ],
+       [
+        30,
+        12,
+        "chip"
+       ],
+       [
+        65,
+        78,
+        "ground"
+       ]
+      ],
+      "caption": "Three paths from the same spot. The driven pass stays low. The goal kick makes a long high arch. The chip goes steeply up and lands close by."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three angles, two ways",
+     "need": "A soft ball, a square of paper, a helper, and open space about 20 big steps long.",
+     "steps": [
+      {
+       "t": "Make an angle card. The corner of a paper square is a right angle, 90 degrees. Fold the square corner to corner: the folded corner is 45 degrees. Fold once more for 22 and a half degrees.",
+       "pic": {
+        "k": "draw",
+        "w": 100,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 10H80V70H20Z"
+         ],
+         [
+          "fold",
+          "M20 70L80 10M20 70L80 45.1"
+         ],
+         [
+          "cut",
+          "M20 62H28V70"
+         ]
+        ],
+        "text": [
+         [
+          88,
+          12,
+          "45"
+         ],
+         [
+          64,
+          62,
+          "22 and a half"
+         ],
+         [
+          24,
+          77,
+          "corner: 90"
+         ]
+        ],
+        "caption": "A paper square. Its corner is 90 degrees. One fold from corner to corner gives 45 degrees. A second fold gives 22 and a half."
+       }
+      },
+      {
+       "t": "First, throw-ins. Hold the ball in both hands behind your head, both feet on the ground, as in a real throw-in. Your helper holds the card beside you so you can see the slope. Throw low, at about 22 degrees. Count your steps to where the ball first lands."
+      },
+      {
+       "t": "Throw just as hard at 45 degrees, and then steeply at about 70 degrees. Count each one. Do each angle three times and keep the middle result."
+      },
+      {
+       "t": "Now kicks from the ground, if you have room. Kick low, middle and high, as near the same strength as you can, and see which goes farthest before the first bounce. Just notice. Kicks are hard to keep the same."
+      }
+     ],
+     "record": [
+      {
+       "k": "throwLow",
+       "label": "Throw-in at about 22 degrees",
+       "unit": "steps"
+      },
+      {
+       "k": "throwMid",
+       "label": "Throw-in at 45 degrees",
+       "unit": "steps"
+      },
+      {
+       "k": "throwHigh",
+       "label": "Throw-in at about 70 degrees",
+       "unit": "steps"
+      }
+     ],
+     "safety": "Soft ball, open space, and nobody standing where the ball will land."
+    },
+    {
+     "type": "predict",
+     "q": "With no air, and the same launch speed every time, 45 degrees goes farthest. When researchers measured real players taking throw-ins, which angle went farthest?",
+     "options": [
+      "About 60 degrees",
+      "Exactly 45 degrees",
+      "About 30 degrees"
+     ],
+     "answer": 2,
+     "why": "About 30 degrees. The reason is in the body more than in the air. Your arms and back can fling a ball faster when you throw it flatter. At 45 degrees the angle is better but the speed is lower, and speed wins. The rule '45 is best' is true only when the speed stays the same. Look at your own three numbers: did your low throw or your middle throw win?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       20
+      ],
+      "drag": true
+     },
+     "do": "Set the drag to nothing. Throw at 30, 45 and 60 degrees with the same speed and keep the trails. Then give the 30 degree throw a little more speed than the 45 degree throw, as your arms do in real life. Last, turn the drag up and hunt for the best angle again.",
+     "see": "With no drag and equal speed, 45 goes farthest, and 30 and 60 land in the same place as each other. Give the flatter throw a bit more speed and it wins. With drag turned up, the best angle slides below 45. The low path is your driven pass, the middle path your goal kick, the steep path your chip."
+    },
+    {
+     "type": "know",
+     "title": "Two movements at once",
+     "text": "A ball in the air is doing two things at the same time. It is moving along, and it is moving up or down. Once it has left your foot, nothing pushes it along any more, so in still air its forward speed would stay the same. But Earth pulls it down all the time. Its upward speed drains away to nothing at the top, and then it falls faster and faster.\n\nPut the steady forward movement and the changing up-and-down movement together and you get an even arch. Mathematicians call that curve a parabola. A water jet from a hose makes the same shape.\n\nThe angle decides how the kick's speed is shared out. A low kick puts nearly all of it into going along, so it arrives fast but lands soon. A steep kick puts most of it into going up, so it stays in the air a long time but does not get far. Near the middle, the two are balanced.\n\nReal air changes the picture in two ways. Drag slows a fast ball, which pulls the best angle for a hard kick a little below 45 degrees. And spin matters: remember the Magnus effect from session 1. A goal kick struck under the ball carries backspin. Its front is turning upwards, so the air holds it up, and it floats farther than a ball without spin would.\n\nOne honest note. Science describes very exactly how Earth's pull acts on a ball. Why masses pull on each other at all is still not fully explained, and physicists have more than one way of picturing it.",
+     "unit": "sci.gravity.falling"
+    },
+    {
+     "type": "math",
+     "title": "Passing to where she will be",
+     "text": "A good pass is aimed at the place the runner will reach, not the place she is now. To find it you need two sums: how long the ball takes, and how far the runner goes in that time.",
+     "worked": [
+      {
+       "t": "Yazhini passes along the ground to a spot 20 metres away. The ball travels at 10 metres each second.",
+       "eq": "20 ÷ 10 = 2 seconds"
+      },
+      {
+       "t": "Her teammate Diya runs at 5 metres each second. In 2 seconds she covers:",
+       "eq": "5 × 2 = 10 metres"
+      },
+      {
+       "t": "So Yazhini must aim at a spot 10 metres ahead of where Diya is when the ball is kicked."
+      },
+      {
+       "t": "A harder pass at 20 metres each second takes half the time, so Diya needs only half the lead.",
+       "eq": "20 ÷ 20 = 1 second, and 5 × 1 = 5 metres"
+      },
+      {
+       "t": "Angles: half of a square corner, and half again.",
+       "eq": "90 ÷ 2 = 45, and 45 ÷ 2 = 22½"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A pass travels 30 metres at 15 metres each second to a runner moving at 6 metres each second. How far ahead of her must it be aimed?",
+       "a": "30 ÷ 15 = 2 seconds, and 6 × 2 = 12 metres ahead.",
+       "hint": "Seconds first, then the runner's distance."
+      },
+      {
+       "q": "Your three throw-ins went {throwLow}, {throwMid} and {throwHigh} steps. Put them in order. By how many steps did the best beat the worst?",
+       "a": "Take the smallest from the biggest. For most people the low or the middle throw wins and the steep one comes last.",
+       "hint": "Biggest − smallest."
+      },
+      {
+       "q": "With no air, a throw at 30 degrees and one at 60 degrees land in the same place. What do 30 and 60 add up to? Which angle pairs with 20? With 10?",
+       "a": "30 + 60 = 90. 20 pairs with 70, and 10 pairs with 80. Any two angles that add up to 90 land together, when the speed is the same and there is no air.",
+       "hint": "Each pair makes a square corner."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Nicholas Linthorne and David Everett",
+     "when": "published in 2006",
+     "where": "Brunel University, near London, England",
+     "text": "These two sports scientists filmed a player taking throw-ins at many different angles and measured the speed of the ball as it left the hands. The steeper the throw, the slower the ball left. Putting the measurements together, they worked out that the throw that goes farthest leaves at about 30 degrees, a long way under 45. The same thing had been found for the shot put and the long jump: bodies are not machines that push equally hard in every direction.",
+     "credit": "The study measured one trained male player, and the researchers said so. Whether the best angle is the same for children, or for women, is a fair question that you can test yourself."
+    },
+    {
+     "type": "history",
+     "title": "Who thought of passing?",
+     "when": "1860s and 1870s",
+     "text": "Early football in English schools was mostly a dribbling game. One player ran with the ball at their feet and the rest followed in a pack to back them up. Passing to a teammate in open space was close to unknown.\n\nThe first match between two countries was played in Glasgow on 30 November 1872: Scotland against England, ending 0-0. The Scottish players, all from the Queen's Park club, were lighter than the English, and accounts from the time say they passed the ball to each other in pairs instead of charging. The passing game spread from there, and Scottish players who moved south were nicknamed the Scotch Professors.\n\nHistorians do not fully agree on who was first. Some point to a team of army engineers in England, and some to clubs in Sheffield, who were described as playing a combination game at about the same time or earlier. What is clear is that passing was an invention, and it changed football from a game of one runner into a game of angles and timing."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the three passes: driven, goal kick and chip, each with its starting angle written beside it. Underneath, write your three throw-in results and which angle won for you. Then draw a 'leading pass' from above: the passer, the runner, and a cross on the spot where the ball and the runner meet.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "grip",
+   "n": 4,
+   "title": "Grip, stop and bump",
+   "question": "Why can I turn sharply on grass but slide on a wet floor, and what happens when two moving things bump?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a player sprint, stop dead and dart off the other way. Now look only at the feet. Every start, stop and turn is a foot pushing on the ground and the ground pushing back. Take the grip away, as on wet tiles, and the same legs can do nothing. Then watch two things collide: a ball on a boot, a ball on a ball, a shoulder on a shoulder. Something is handed over each time. This session is about both.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M6 62H114"
+       ],
+       [
+        "paper",
+        "M40 30L56 30L60 48L86 52Q90 58 84 60L38 60Z"
+       ],
+       [
+        "dark",
+        "M44 60V65M54 60V65M64 60V65M76 60V65"
+       ],
+       [
+        "red",
+        "M70 70L44 70M46.6 71.4L44 70L46.6 68.6"
+       ],
+       [
+        "cut",
+        "M50 22L84 22M81.4 20.6L84 22L81.4 23.4"
+       ]
+      ],
+      "text": [
+       [
+        86,
+        76,
+        "foot pushes back"
+       ],
+       [
+        66,
+        16,
+        "ground pushes you on"
+       ],
+       [
+        100,
+        58,
+        "studs"
+       ]
+      ],
+      "caption": "A football boot with studs pressed into the ground. The foot pushes backwards on the ground. The ground pushes the player forwards."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The tilting board",
+     "need": "A shoe you play in, a tray or a large hardcover book, a ruler, a towel, a little water, and a sock.",
+     "steps": [
+      {
+       "t": "Put the shoe flat on the tray, heel towards you. Slowly lift the far end of the tray, keeping the near end on the table. Stop the moment the shoe starts to slide.",
+       "pic": {
+        "k": "draw",
+        "w": 110,
+        "h": 76,
+        "items": [
+         [
+          "thin",
+          "M6 66H104"
+         ],
+         [
+          "paper",
+          "M14 66L96 30L97 33L16 68Z"
+         ],
+         [
+          "fill",
+          "M50 49L70 40L72 44L66 47L52 53Z"
+         ],
+         [
+          "cut",
+          "M96 34V66M93 34H99M93 66H99"
+         ]
+        ],
+        "text": [
+         [
+          102,
+          52,
+          "measure"
+         ],
+         [
+          50,
+          34,
+          "shoe"
+         ],
+         [
+          34,
+          74,
+          "table"
+         ]
+        ],
+        "caption": "A tray lifted at one end to make a slope, with a shoe on it. A ruler measures how high the raised end is when the shoe starts to slide."
+       }
+      },
+      {
+       "t": "Hold the tray there. Your helper measures how high the raised end is above the table. That height is your grip number: higher means more grip."
+      },
+      {
+       "t": "Lay the towel over the tray, holding it at the top so that it cannot slip, and test again. The towel stands in for grass."
+      },
+      {
+       "t": "Take the towel off, wet the bare tray a little, and test again."
+      },
+      {
+       "t": "Dry the tray. Put the sock over the shoe and test once more."
+      }
+     ],
+     "record": [
+      {
+       "k": "gripDry",
+       "label": "Raised height, shoe on the dry tray",
+       "unit": "cm"
+      },
+      {
+       "k": "gripTowel",
+       "label": "Raised height, shoe on the towel",
+       "unit": "cm"
+      },
+      {
+       "k": "gripWet",
+       "label": "Raised height, shoe on the wet tray",
+       "unit": "cm"
+      },
+      {
+       "k": "gripSock",
+       "label": "Raised height, sock over the shoe",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Wipe up the water afterwards so nobody slips."
+    },
+    {
+     "type": "try",
+     "title": "Coin football",
+     "need": "Five coins of the same kind, one bigger or heavier coin, and a smooth table.",
+     "steps": [
+      {
+       "t": "Lay one coin still on the table. Flick a second coin of the same kind so that it slides and hits the first one full in the middle. Watch both coins. What does each do after the bump?"
+      },
+      {
+       "t": "Put three coins in a row, touching. Flick a fourth coin into the end of the row. Which coins move?"
+      },
+      {
+       "t": "Flick a small coin into the big coin. Then flick the big coin into a small one. What is different?"
+      }
+     ],
+     "record": [
+      {
+       "k": "coinSame",
+       "label": "Same coins: what the flicked coin did after the bump",
+       "unit": ""
+      },
+      {
+       "k": "coinBig",
+       "label": "Small coin into big coin: what happened",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A sliding coin hits a still coin of the very same kind, full in the middle. What does the sliding coin do?",
+     "options": [
+      "Carries on behind the other at the same speed",
+      "Stops, or nearly stops, and the other coin goes on",
+      "Bounces straight back"
+     ],
+     "answer": 1,
+     "why": "It stops, or nearly, and the coin that was still slides away with almost the speed the first one had. The first coin handed over its movement. When the still coin is heavier, the flicked coin bounces back. When the still coin is lighter, both move forward. You saw all three if you did the last step."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "A 30 kilogram child running at this speed",
+      "min": 0,
+      "max": 8,
+      "start": 3,
+      "unit": "m/s",
+      "show": [
+       {
+        "at": [
+         0,
+         1.9
+        ],
+        "say": "Walking pace. Momentum up to 30. One small step stops you. Even a smooth floor has enough grip."
+       },
+       {
+        "at": [
+         2,
+         3.9
+        ],
+        "say": "A jog. Momentum 60 to 90, already about ten times that of a hard-kicked ball. You need a step or two and decent grip to stop."
+       },
+       {
+        "at": [
+         4,
+         5.9
+        ],
+        "say": "A run. Momentum 120 to 150. To stop quickly, your feet must push the ground hard, and on a wet floor the ground cannot push back enough: you slide."
+       },
+       {
+        "at": [
+         6,
+         8
+        ],
+        "say": "A full sprint. Momentum 180 to 240. Stopping takes several steps even on grass. This is why you never tackle or bump someone at a sprint: all of that has to go somewhere."
+       }
+      ]
+     },
+     "do": "Slide the speed up. At each stop, multiply 30 by the speed in your head before you read the words.",
+     "see": "Momentum is mass multiplied by speed. The faster you go, the more there is to get rid of before you can stop or turn, and only the grip of your feet on the ground can do it."
+    },
+    {
+     "type": "know",
+     "title": "Friction: the grip between two surfaces",
+     "text": "Rub your palms together. The force that resists the rubbing is friction. It acts wherever two surfaces touch and try to slide. Under a magnifying glass even a smooth sole and a smooth floor are covered in tiny bumps that catch on each other, and the materials also cling a little where they touch.\n\nFriction is the only thing that lets you start, stop or turn. To run forward, your foot pushes backwards on the ground, and friction lets the ground push you forwards. Your tray test measured it: the higher you could tilt before the shoe slid, the stronger the grip.\n\nWater on a hard floor gets between the two surfaces and keeps the bumps apart, so the grip falls. Grass is different. On grass, studs sink into the soil, so the boot is not only rubbing. It is hooked in. Studs are short for hard dry ground and longer for soft wet ground.\n\nMore grip is not always better. If the boot is locked into the turf and the body above it twists, the knee and ankle take the strain. Doctors who study football injuries think that too much grip is one of the causes of knee injuries, though they are still working out how much is too much. And players in Kolkata, Kerala and many other places played barefoot for generations: bare skin grips dry ground well, and toes can spread and curl in a way no boot can.",
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "know",
+     "title": "Momentum: what a moving thing carries",
+     "text": "A moving thing is hard to stop. How hard depends on two things: how much stuff is in it, which is its mass, and how fast it is going. Multiply them and you get its momentum. A slow lorry and a fast cricket ball can both be hard to stop, for different reasons.\n\nIn a collision, momentum is handed from one thing to another, and the total is the same after as before. That is what your coins did. When the two coins matched, the first gave all its momentum to the second and stopped. This is one of the most carefully tested rules in all of science, and no exception has been found.\n\nA kick is a collision. Your leg is heavy and the ball is light, so the ball leaves faster than your foot was moving. A goalkeeper catching a hard shot does the reverse: she has to take all the ball's momentum away. If she holds her hands stiff, it happens in an instant and stings. If she lets her hands travel back with the ball, the same momentum is taken away over a longer time, and the force is much gentler. That is why keepers have 'soft hands', and why you bend your knees when you land from a jump.",
+     "unit": "sci.motion.momentum"
+    },
+    {
+     "type": "math",
+     "title": "Momentum sums",
+     "text": "Momentum = mass × speed. Use kilograms for mass and metres each second for speed.",
+     "worked": [
+      {
+       "t": "A football has a mass of about 0.43 kilograms. Kicked at 20 metres each second:",
+       "eq": "0.43 × 20 = 8.6"
+      },
+      {
+       "t": "Akhila has a mass of 30 kilograms and jogs at 3 metres each second:",
+       "eq": "30 × 3 = 90"
+      },
+      {
+       "t": "A jogging child carries about ten times the momentum of a hard-kicked ball.",
+       "eq": "90 ÷ 8.6 ≈ 10"
+      },
+      {
+       "t": "A 400 gram ball at 10 metres each second meets a still ball of the same mass, full on. Before: 0.4 × 10 = 4 and 0. After: the first stops and the second moves at 10.",
+       "eq": "4 + 0 = 0 + 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is your own momentum when you run at 5 metres each second? (Use your own mass in kilograms.)",
+       "a": "Your mass × 5. For 25 kilograms it is 125.",
+       "hint": "Mass × speed."
+      },
+      {
+       "q": "Your grip numbers were {gripDry} dry, {gripTowel} on the towel, {gripWet} wet and {gripSock} with the sock. Put the four surfaces in order from most grip to least.",
+       "a": "Highest raised height first. For most shoes the towel or the dry tray comes first and the sock or the wet tray last.",
+       "hint": "The higher the tilt, the more the grip."
+      },
+      {
+       "q": "A 0.4 kilogram ball arrives at 15 metres each second and the keeper stops it dead. How much momentum did she take away?",
+       "a": "0.4 × 15 = 6.",
+       "hint": "All of it."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Is heading the ball safe?",
+     "views": [
+      {
+       "who": "Dawn Astle, in England",
+       "view": "Her father Jeff Astle, a famous header of the ball, died in 2002 with brain damage that a coroner linked to years of heading. She has campaigned ever since for research and for care for former players, women and men."
+      },
+      {
+       "who": "Willie Stewart and his team at the University of Glasgow (2019 and 2021)",
+       "view": "They compared the health records of thousands of former Scottish professional players with other people of the same age. The former players had died of brain diseases such as dementia about three and a half times as often. The study cannot prove that heading was the cause, but goalkeepers, who seldom head the ball, were less affected."
+      },
+      {
+       "who": "Football associations in the United States, England and Scotland",
+       "view": "They decided not to wait for certainty. They have stopped or limited heading in children's football and in practice."
+      },
+      {
+       "who": "Other coaches and researchers",
+       "view": "Heading is part of the game, modern balls do not soak up water and grow heavy as old leather ones did, and there is still little direct evidence about children. They ask for more studies before the rule is changed for everyone."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a grip table with your four tray results in order. Draw the coin collisions as before-and-after pictures with arrows: long arrows for fast, short for slow. One rule for this journey to write at the bottom: we do not head the ball. Say in your own words why scientists are being careful.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "pitch",
+   "n": 5,
+   "title": "The pitch is a maths drawing",
+   "question": "Where is the best place to shoot from, and why are the lines where they are?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at one end of a football pitch from above. There is a small box inside a big box, a spot, and an arc that looks like a slice of a circle stuck on the big box. None of it is decoration. Every line is a measured distance from the goal or from the spot. And one of the oddest facts in sport: the lines near the goal are the same everywhere, but the pitch itself can be many different sizes.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10.6 10H119.4M10.6 10V76M119.4 10V76"
+       ],
+       [
+        "paper",
+        "M32.7 10H97.3V36.4H32.7Z"
+       ],
+       [
+        "soft",
+        "M50.3 10H79.7V18.8H50.3Z"
+       ],
+       [
+        "dark",
+        "M59.1 10V6H70.9V10M64.1 27.6A0.9 0.9 0 1 0 65.9 27.6A0.9 0.9 0 1 0 64.1 27.6Z"
+       ],
+       [
+        "red",
+        "M53.3 36.4A14.64 14.64 0 0 0 76.7 36.4"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        3,
+        "goal"
+       ],
+       [
+        65,
+        15.5,
+        "goal area"
+       ],
+       [
+        100,
+        30,
+        "penalty area"
+       ],
+       [
+        65,
+        25,
+        "spot"
+       ],
+       [
+        65,
+        56,
+        "arc"
+       ]
+      ],
+      "caption": "One end of a football pitch from above: the goal, the small goal area, the large penalty area with the penalty spot inside it, and the arc outside the penalty area."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A paper pitch and the string angle",
+     "need": "A large sheet of paper or the back of a calendar page, a ruler, a pencil, two pieces of thread, sticky tape, a coin, and your angle card from session 3 (or a protractor).",
+     "steps": [
+      {
+       "t": "Draw one end of the pitch at a scale of 1 centimetre for every metre. Draw the goal line. Mark the goal on it: 7.3 centimetres wide."
+      },
+      {
+       "t": "Draw the goal area: start 5.5 centimetres outside each post, go 5.5 centimetres into the pitch, and join up. Draw the penalty area the same way with 16.5 centimetres. Mark the penalty spot 11 centimetres out from the middle of the goal."
+      },
+      {
+       "t": "Tape one end of a thread to each goalpost. Put the coin on the penalty spot: the coin is the shooter. Pull both threads tight to the coin. The opening between the two threads is how wide the goal looks from there.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M10 14H110"
+         ],
+         [
+          "dark",
+          "M48 14V9H72V14"
+         ],
+         [
+          "red",
+          "M48 14L60 54L72 14"
+         ],
+         [
+          "fold",
+          "M48 14L104 54L72 14"
+         ],
+         [
+          "fill",
+          "M57 54A3 3 0 1 0 63 54A3 3 0 1 0 57 54Z"
+         ],
+         [
+          "soft",
+          "M101 54A3 3 0 1 0 107 54A3 3 0 1 0 101 54Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          5,
+          "goal"
+         ],
+         [
+          60,
+          64,
+          "from the spot"
+         ],
+         [
+          100,
+          66,
+          "from out wide"
+         ],
+         [
+          60,
+          36,
+          "wide angle"
+         ],
+         [
+          98,
+          40,
+          "thin"
+         ]
+        ],
+        "caption": "A goal with a thread from each post to a coin. From in front of goal the two threads open wide. From out to the side, the same distance from the goal line, they open only a little."
+       }
+      },
+      {
+       "t": "Measure the opening with your angle card. Is it more or less than 45 degrees? More or less than 22 and a half? If you have a protractor, read the number."
+      },
+      {
+       "t": "Slide the coin 15 centimetres sideways, keeping it 11 centimetres from the goal line. Measure the opening again. Then try a few places of your own, and hunt for places where the opening is exactly a right angle."
+      }
+     ],
+     "record": [
+      {
+       "k": "angSpot",
+       "label": "Opening from the penalty spot",
+       "unit": "degrees"
+      },
+      {
+       "k": "angWide",
+       "label": "Opening from 15 cm out to the side",
+       "unit": "degrees"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two shooters are both 11 metres from the goal line. One is in the middle. One is 15 metres out to the side. Who has the wider goal to aim at?",
+     "options": [
+      "The one in the middle, by a lot",
+      "They are the same: both are 11 metres out",
+      "The one at the side"
+     ],
+     "answer": 0,
+     "why": "The one in the middle, by a lot. From the spot the goal opens to about 37 degrees. From 15 metres to the side it opens to under 14 degrees, as if the goal had shrunk to less than half. The goal has not changed. You are seeing it side-on, the way a door looks thin when you stand beside the wall."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 84,
+      "label": "Distance straight out from the middle of the goal",
+      "min": 1,
+      "max": 40,
+      "start": 11,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "The goal fills your view: about 150 degrees at 1 metre and 100 degrees at 3 metres. But the keeper is right on top of you."
+       },
+       {
+        "at": [
+         4,
+         8
+        ],
+        "say": "Inside or at the edge of the goal area. About 67 degrees at 5.5 metres, about 49 degrees at 8 metres."
+       },
+       {
+        "at": [
+         9,
+         13
+        ],
+        "say": "Around the penalty spot. Just under 37 degrees at 11 metres: a little less than half a square corner."
+       },
+       {
+        "at": [
+         14,
+         20
+        ],
+        "say": "The edge of the penalty area. Exactly 25 degrees at 16.5 metres, about 21 degrees at 20 metres."
+       },
+       {
+        "at": [
+         21,
+         40
+        ],
+        "say": "A long shot. About 14 degrees at 30 metres and 10 and a half degrees at 40 metres. The goal is a thin slot, and the ball must also stay in the air all that way."
+       }
+      ],
+      "items": [
+       [
+        "thin",
+        "M10 8H110",
+        "M10 8H110"
+       ],
+       [
+        "soft",
+        "M26 8V36.1H94V8",
+        "M26 8V36.1H94V8"
+       ],
+       [
+        "soft",
+        "M44.4 8V17.4H75.6V8",
+        "M44.4 8V17.4H75.6V8"
+       ],
+       [
+        "fill",
+        "M53.8 5h12.4 v3 h-12.4 Z",
+        "M53.8 5h12.4 v3 h-12.4 Z"
+       ],
+       [
+        "cut",
+        "M53.8 8L60 9.7L66.2 8",
+        "M53.8 8L60 76L66.2 8"
+       ],
+       [
+        "fill",
+        "M58 9.7C58 8.6 58.9 7.7 60 7.7C61.1 7.7 62 8.6 62 9.7C62 10.8 61.1 11.7 60 11.7C58.9 11.7 58 10.8 58 9.7Z",
+        "M58 76C58 74.9 58.9 74 60 74C61.1 74 62 74.9 62 76C62 77.1 61.1 78 60 78C58.9 78 58 77.1 58 76Z"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        5,
+        "goal line"
+       ]
+      ],
+      "caption": "The end of a pitch seen from above, with the goal at the top and its penalty area and goal area drawn faintly. A shooter stands straight out from the middle of the goal. Two lines run from the shooter to the two posts, and the gap between them is the opening."
+     },
+     "do": "Slide the shooter outward from the goal and watch the two lines to the posts close together. Before you read each line, guess: is the opening more or less than your 45 degree fold?",
+     "see": "The opening shrinks quickly at first and then slowly. Going from 3 metres to 11 costs more than 60 degrees. Going from 20 metres to 40 costs only about 10. The shooter here stays on the line straight out from the middle of the goal; a shooter off to the side sees a different, smaller opening."
+    },
+    {
+     "type": "know",
+     "title": "The angle is what you shoot at",
+     "text": "A shooter does not see 7.32 metres of goal. She sees an opening: the angle between the line to one post and the line to the other. A wide angle is a big target. A thin angle is a small one. Two things shrink it: going farther out, and going off to the side.\n\nHere is a beautiful fact you can check with your threads. Draw any circle that passes through both goalposts. From every point on that circle, on the pitch side, the goal opens to exactly the same angle. So places with equally wide views of the goal lie on arcs, not on straight lines. If you found several places where the threads made a right angle, look at them: they sit on a half circle with the goal as its diameter.\n\nThis is why a winger near the corner flag passes the ball back towards the middle instead of shooting. A cut-back to a teammate swaps a thin angle for a wide one.\n\nAngle is not everything. The keeper stands in the opening, defenders block part of it, and a shot from close in gives the keeper less time. People who study thousands of recorded shots find that distance and angle together explain a great deal of which shots become goals, but far from all.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M10 20H110"
+       ],
+       [
+        "dark",
+        "M48 20V15H72V20"
+       ],
+       [
+        "fold",
+        "M38.4 38A21.6 21.6 0 1 0 81.6 38A21.6 21.6 0 1 0 38.4 38Z"
+       ],
+       [
+        "red",
+        "M48 20L60 59.6L72 20"
+       ],
+       [
+        "cut",
+        "M48 20L80.5 45L72 20"
+       ],
+       [
+        "fill",
+        "M58 59.6A2 2 0 1 0 62 59.6A2 2 0 1 0 58 59.6ZM78.5 45A2 2 0 1 0 82.5 45A2 2 0 1 0 78.5 45Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        11,
+        "goal"
+       ],
+       [
+        60,
+        70,
+        "same angle"
+       ],
+       [
+        98,
+        46,
+        "same angle"
+       ]
+      ],
+      "caption": "A circle drawn through both goalposts. Two shooters stand at different points on the circle. Lines from each shooter to the two posts open to the same angle."
+     },
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "The numbers behind the lines",
+     "text": "The Laws were first written in England in yards. One yard is 0.9144 metres. Turned into metres and rounded, the neat yard numbers became the odd-looking ones we use.",
+     "worked": [
+      {
+       "t": "The goal is 8 yards wide.",
+       "eq": "8 × 0.9144 ≈ 7.32 m"
+      },
+      {
+       "t": "The penalty spot is 12 yards out.",
+       "eq": "12 × 0.9144 ≈ 10.97, written as 11 m"
+      },
+      {
+       "t": "The penalty area starts 18 yards (16.5 m) outside each post. Its width:",
+       "eq": "16.5 + 7.32 + 16.5 = 40.32 m"
+      },
+      {
+       "t": "Its area: width × depth.",
+       "eq": "40.32 × 16.5 = 665.28 square metres"
+      },
+      {
+       "t": "The goal area starts 6 yards (5.5 m) outside each post.",
+       "eq": "5.5 + 7.32 + 5.5 = 18.32 m wide"
+      },
+      {
+       "t": "The goal is 2.44 m high (8 feet). The opening the keeper guards:",
+       "eq": "7.32 × 2.44 ≈ 17.86 square metres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "The centre circle, the arc outside the penalty area, and the distance a wall must stand from a free kick are all 10 yards. How many metres is that?",
+       "a": "10 × 0.9144 = 9.144, written as 9.15 m. The arc is part of a circle drawn round the penalty spot, so that everyone except the kicker stays 9.15 m from the ball at a penalty.",
+       "hint": "Multiply by 0.9144."
+      },
+      {
+       "q": "The Laws allow a pitch to be 90 to 120 metres long and 45 to 90 metres wide. What are the areas of the smallest and the largest pitch allowed?",
+       "a": "90 × 45 = 4,050 square metres and 120 × 90 = 10,800 square metres. The largest is more than two and a half times the smallest. For matches between countries the range is narrower: 100 to 110 metres by 64 to 75.",
+       "hint": "Length × width, twice."
+      },
+      {
+       "q": "You measured {angSpot} degrees from the spot and {angWide} from the side. How many times as wide was the opening from the spot?",
+       "a": "Divide the bigger by the smaller. The exact answers are about 37 and about 14, which is a bit more than two and a half times.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "How much of the penalty area is the goal area? Work out the goal area's size and compare.",
+       "a": "18.32 × 5.5 = 100.76 square metres. 665.28 ÷ 100.76 is about 6.6, so the penalty area is more than six times as large.",
+       "hint": "Width × depth, then divide."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Why there is a spot at all",
+     "when": "1863 to 1902",
+     "text": "When the Football Association wrote its first rules in London in 1863, a pitch had no markings inside it at all, only flags at the corners. Goals had no crossbar. Lines were added one problem at a time.\n\nThe penalty kick was the idea of William McCrum, a goalkeeper and linen mill owner's son from the village of Milford in County Armagh, Ireland. He proposed it in 1890 to stop defenders from deliberately fouling or handling to prevent a certain goal. Many gentlemen players in England were offended: the rule assumed that a player might cheat on purpose. It was adopted in 1891 all the same.\n\nAt first the kick could be taken from anywhere along a line 12 yards out. The penalty area, the goal area and the spot took the shapes you drew today in 1902. The arc on the edge of the area came later, in 1937."
+    },
+    {
+     "type": "open",
+     "q": "Can numbers tell you how good a chance was?",
+     "views": [
+      {
+       "who": "Match analysts who build 'expected goals' models",
+       "view": "Yes, roughly. Take many thousands of recorded shots, note where each was taken from and whether it went in, and you can say that a shot from a given place is scored, say, one time in ten. Adding up a team's chances tells you more about how well they played than the final score does."
+      },
+      {
+       "who": "Many coaches and players",
+       "view": "The models miss what matters most in the moment: where the keeper was standing, how the ball arrived, who was shooting and with which foot. A number made from other people's shots cannot say what this player would do."
+      },
+      {
+       "who": "Researchers who study women's football",
+       "view": "Most early models were built from men's matches. Women's matches have been recorded in far less detail for far fewer years, so nobody can yet be sure the same numbers fit. Several groups are now building models from women's matches alone."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or redraw your scale drawing of the penalty area in your book and write every measurement on it. Mark three shooting places with the angle you measured at each. Draw one circle through both posts and write what is special about it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "chance",
+   "n": 6,
+   "title": "Twenty penalties and a coin",
+   "question": "If I score 6 out of 10 today, will I score 6 out of 10 tomorrow?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A penalty looks certain: one kicker, one keeper, 11 metres. Yet the best players in the world miss them, and nobody, not even the kicker, knows beforehand which ones. When you cannot say what will happen once, you can still say something true about what happens over many tries. That is what chance means. Today your own kicks are the numbers.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M6 60H114"
+       ],
+       [
+        "dark",
+        "M24 60V20H96V60"
+       ],
+       [
+        "fold",
+        "M48 20V60M72 20V60"
+       ],
+       [
+        "fill",
+        "M57 70A3 3 0 1 0 63 70A3 3 0 1 0 57 70Z"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        42,
+        "left"
+       ],
+       [
+        60,
+        42,
+        "middle"
+       ],
+       [
+        84,
+        42,
+        "right"
+       ],
+       [
+        84,
+        72,
+        "ball"
+       ]
+      ],
+      "caption": "A goal divided into three parts: left, middle and right. A ball sits in front of it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Twenty kicks, called before you kick",
+     "need": "A soft ball, four markers (bottles, slippers or bags), open space or a wall you are allowed to kick against, a coin, and paper and pencil for a tally.",
+     "steps": [
+      {
+       "t": "Make a goal three big steps wide with two markers. Put the other two markers inside it so that it is split into three equal parts: left, middle, right. Mark a kicking spot six big steps back."
+      },
+      {
+       "t": "Before each kick, say out loud which part you are aiming for. Then kick. If the ball goes through the part you called, a helper makes a tally mark under 'hit'. If not, under 'miss'."
+      },
+      {
+       "t": "Take ten kicks. Rest. Take ten more, on a separate line of the tally.",
+       "pic": {
+        "k": "draw",
+        "w": 110,
+        "h": 60,
+        "items": [
+         [
+          "cut",
+          "M20 12V26M26 12V26M32 12V26M38 12V26M16 24L42 14M52 12V26M58 12V26"
+         ],
+         [
+          "cut",
+          "M20 38V52M26 38V52M32 38V52"
+         ]
+        ],
+        "text": [
+         [
+          92,
+          20,
+          "hit: 7"
+         ],
+         [
+          92,
+          46,
+          "miss: 3"
+         ]
+        ],
+        "caption": "A tally. Seven marks for hits, drawn as a bundle of five with a stroke across and two more. Three marks for misses."
+       }
+      },
+      {
+       "t": "Now the coin. Toss it 20 times and tally heads and tails."
+      }
+     ],
+     "record": [
+      {
+       "k": "pen1",
+       "label": "Hits in your first ten kicks",
+       "unit": "of 10"
+      },
+      {
+       "k": "pen2",
+       "label": "Hits in your second ten kicks",
+       "unit": "of 10"
+      },
+      {
+       "k": "heads",
+       "label": "Heads in 20 tosses",
+       "unit": "of 20"
+      }
+     ],
+     "safety": "Soft ball, and nobody standing behind the goal."
+    },
+    {
+     "type": "predict",
+     "q": "A fair coin lands heads half the time. You toss it 20 times. How many heads will you get?",
+     "options": [
+      "Exactly 10, every time",
+      "Usually somewhere near 10, but often not exactly 10",
+      "Anything from 0 to 20 is equally likely"
+     ],
+     "answer": 1,
+     "why": "Usually near 10, but not often exactly 10. If you did the 20 tosses over and over, you would get exactly 10 heads less than one time in five. About three times in four you would get something from 8 to 12. Getting 2 or 18 is possible but very rare. Chance does not promise the exact number. It tells you what is common and what is rare."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "⚽",
+      "total": 20,
+      "pick": "the kicks that hit the part you called"
+     },
+     "do": "Tap one ball for every hit in your 20 kicks: first ten, then second ten.",
+     "see": "The running total is your hits out of 20. Look at how the first ten and the second ten differ. The kicker was the same person both times."
+    },
+    {
+     "type": "know",
+     "title": "What chance can and cannot tell you",
+     "text": "Chance is written as a fraction. If you hit 12 kicks out of 20, your best guess for the chance of hitting the next one is 12 out of 20, which is the same as 6 out of 10.\n\nBut it is only a guess, and a wobbly one. Your two sets of ten probably did not match. Nothing about you changed in between. Small numbers of tries swing about a lot, just as your coin did not give exactly 10 heads. The more tries you count, the steadier the fraction becomes. Twenty kicks tell you a little. Two hundred, spread over weeks, would tell you much more.\n\nThis matters whenever anyone uses numbers about sport. A striker who scores in three matches running may be no better than last month, and one who misses three chances may be no worse. Short runs happen by chance alone.\n\nFor penalties in top matches, people who keep count find that roughly three out of every four are scored. The counts differ a little from league to league and year to year. So even for the best, a miss is ordinary: about one in four.",
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "math",
+     "title": "From a tally to a graph to a chance",
+     "text": "A tally becomes a fraction, a fraction becomes a number out of 100, and numbers out of 100 are easy to compare and to draw as bars.",
+     "worked": [
+      {
+       "t": "Sharanya hit 7 of her first ten and 5 of her second ten.",
+       "eq": "7 + 5 = 12 out of 20"
+      },
+      {
+       "t": "12 out of 20 is the same as 6 out of 10, or 60 out of 100.",
+       "eq": "12 ÷ 20 = 0.6"
+      },
+      {
+       "t": "The chance of hitting two in a row: multiply.",
+       "eq": "6/10 × 6/10 = 36/100"
+      },
+      {
+       "t": "So she would hit two in a row only about 36 times in 100 pairs, a good deal less than her chance for one."
+      },
+      {
+       "t": "A top player who scores 3 penalties in 4. Chance that five such players all score in a shoot-out:",
+       "eq": "¾ × ¾ × ¾ × ¾ × ¾ ≈ 24 in 100"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 8V66H112"
+       ],
+       [
+        "fill",
+        "M32 66V24H50V66Z"
+       ],
+       [
+        "soft",
+        "M62 66V36H80V66Z"
+       ],
+       [
+        "paper",
+        "M92 66V30H110V66Z"
+       ]
+      ],
+      "text": [
+       [
+        41,
+        74,
+        "first 10"
+       ],
+       [
+        71,
+        74,
+        "next 10"
+       ],
+       [
+        101,
+        74,
+        "coin ÷ 2"
+       ],
+       [
+        12,
+        26,
+        "7"
+       ],
+       [
+        12,
+        38,
+        "5"
+       ],
+       [
+        12,
+        66,
+        "0"
+       ]
+      ],
+      "caption": "A bar graph with three bars: 7 hits in the first ten kicks, 5 hits in the next ten, and a third bar for half the number of heads in 20 coin tosses."
+     },
+     "ask": [
+      {
+       "q": "You hit {pen1} and then {pen2}. What is your total out of 20, and what is that out of 100?",
+       "a": "Add them, then multiply by 5. For example 6 + 8 = 14 out of 20, which is 70 out of 100.",
+       "hint": "20 × 5 = 100."
+      },
+      {
+       "q": "You got {heads} heads in 20 tosses. How far from 10 is that? Would you say the coin is unfair?",
+       "a": "Anything from 7 to 13 is quite ordinary for a fair coin. Only a result far outside that, repeated over many more tosses, would make you doubt the coin.",
+       "hint": "Take the smaller from the bigger."
+      },
+      {
+       "q": "A kicker scores 3 in 4. What is the chance she misses? And the chance she misses twice in a row?",
+       "a": "1 in 4. Twice in a row: ¼ × ¼ = 1 in 16.",
+       "hint": "Scoring and missing together make the whole."
+      },
+      {
+       "q": "Draw a bar graph with three bars: your first ten, your second ten, and half your number of heads. Which bar is tallest?",
+       "a": "Each bar's height is the number out of 10. Halving the heads puts the coin on the same scale as the kicks.",
+       "hint": "One square for each hit."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Florence Nightingale, and Prasanta Chandra Mahalanobis",
+     "when": "Nightingale lived 1820 to 1910; Mahalanobis 1893 to 1972",
+     "where": "Britain; Kolkata, India",
+     "text": "Turning counts into pictures so that people can see what the numbers say is a fairly new idea. Florence Nightingale, who ran army hospitals during a war in the 1850s, counted why soldiers were dying and found that far more died from dirty conditions than from wounds. She drew her counts as coloured wedge diagrams in 1858 because she knew that people in power would not read tables. Rules were changed because of those drawings. In Kolkata in 1931, Prasanta Chandra Mahalanobis founded the Indian Statistical Institute, which began in a single room at Presidency College. He showed how to learn about a whole country by carefully counting a small sample of it, the same idea as judging your penalty-taking from 20 kicks, done properly.",
+     "credit": "Nightingale worked with the statistician William Farr, who is seldom mentioned. The surveys Mahalanobis designed were carried out by hundreds of field workers walking from village to village, whose names were not recorded."
+    },
+    {
+     "type": "history",
+     "title": "Before the shoot-out there was a coin",
+     "when": "1968 to 1982",
+     "text": "For most of football's history a drawn knockout match was replayed. When there was no time for that, the winner was chosen by tossing a coin or drawing lots. On 5 June 1968 the semi-final of the European Championship between Italy and the Soviet Union ended 0-0 in Naples, and Italy went through on the toss of a coin in the dressing room.\n\nMany people thought that was absurd. In 1970 the body that keeps the Laws of the Game approved kicks from the penalty mark, five for each side, as the way to decide. More than one person is credited with the idea, among them Yosef Dagan of Israel, whose Olympic team had gone out by drawing lots in 1968, and Karl Wald, a referee in Germany. The first World Cup match settled by a shoot-out came in 1982.\n\nA shoot-out is still partly chance, as your sums showed. But it is chance that the players take part in."
+    },
+    {
+     "type": "open",
+     "q": "Is there such a thing as a 'hot streak', or do we imagine it?",
+     "views": [
+      {
+       "who": "Thomas Gilovich, Robert Vallone and Amos Tversky (1985)",
+       "view": "They studied basketball shots and found that a player who had just scored was no more likely to score the next one. They said the 'hot hand' is a pattern that people see in what is really chance."
+      },
+      {
+       "who": "Joshua Miller and Adam Sanjurjo (2018)",
+       "view": "They found a hidden counting mistake in the 1985 method. With the mistake corrected, the same data show a small but real hot hand."
+      },
+      {
+       "who": "Players and coaches",
+       "view": "Most say they have felt it: days when everything goes in. Feeling confident may change how a player moves. The argument is about how big the effect is, and it is not finished."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your tally and draw your bar graph. Under it, write your chance of hitting your target as a fraction and as a number out of 100. Then write one sentence beginning: 'Twenty kicks cannot tell me for sure because…'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 7,
+   "title": "Your body in a match",
+   "question": "Why does my heart thump after a sprint, why do I get a stitch, and how do players keep running for a whole match?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Put two fingers on the side of your neck, just under the jaw, or on your wrist below the thumb. That steady tap is your heart pushing blood. Now think of a match: walking, jogging, a sudden sprint, a stop, a jump, and again, for an hour or more. Football asks the body for two different things: a quick burst, and the stamina to keep going. Your body has a different way of supplying each.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M11 40A13 13 0 1 0 37 40A13 13 0 1 0 11 40ZM83 40A13 13 0 1 0 109 40A13 13 0 1 0 83 40Z"
+       ],
+       [
+        "fill",
+        "M50 40A10 10 0 1 0 70 40A10 10 0 1 0 50 40Z"
+       ],
+       [
+        "red",
+        "M37 33L50 36M47.8 34.0L50 36L47.1 36.8M70 36L83 33M80.1 32.2L83 33L80.8 35.0"
+       ],
+       [
+        "cut",
+        "M83 47L70 44M72.2 46.0L70 44L72.9 43.2M50 44L37 47M39.9 47.8L37 47L39.2 45.0"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        42,
+        "lungs"
+       ],
+       [
+        60,
+        42,
+        "heart"
+       ],
+       [
+        96,
+        42,
+        "muscles"
+       ],
+       [
+        60,
+        18,
+        "blood carrying oxygen"
+       ],
+       [
+        60,
+        68,
+        "blood coming back"
+       ]
+      ],
+      "caption": "Lungs, heart and muscles joined in a loop. The heart pumps blood carrying oxygen from the lungs to the muscles, and the blood comes back to be filled again."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Four pulses",
+     "need": "A clock or phone that shows seconds, a helper, a little room to run on the spot, and drinking water.",
+     "steps": [
+      {
+       "t": "Sit quietly for two minutes. Find your pulse. Your helper times 15 seconds while you count the beats. Multiply by 4 to get beats in a minute."
+      },
+      {
+       "t": "Jog gently on the spot for one minute, as if walking back to your position in a match. Count your pulse for 15 seconds straight away and multiply by 4."
+      },
+      {
+       "t": "Now sprint on the spot as fast as you can, knees high, for 20 seconds. Count your pulse straight away. Notice your breathing too."
+      },
+      {
+       "t": "Sit down. After exactly two minutes of rest, count once more. Have a drink of water."
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Pulse at rest",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseJog",
+       "label": "Pulse after one minute of jogging",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseSprint",
+       "label": "Pulse after a 20 second sprint",
+       "unit": "beats a minute"
+      },
+      {
+       "k": "pulseBack",
+       "label": "Pulse after two minutes of rest",
+       "unit": "beats a minute"
+      }
+     ],
+     "safety": "Stop if you feel dizzy, sick or have any pain in the chest. A child with a heart or breathing condition should ask their doctor about hard sprints first."
+    },
+    {
+     "type": "predict",
+     "q": "You stopped sprinting, but you went on puffing and your heart went on thumping. Why, when the work was over?",
+     "options": [
+      "The body is slow to notice that you stopped",
+      "The muscles borrowed energy during the sprint, and it is being paid back now",
+      "Breathing hard cools the lungs"
+     ],
+     "answer": 1,
+     "why": "The work is not over inside. During a sprint your muscles spend energy faster than breathing can supply it, drawing on small stores kept ready inside the muscle cells. Afterwards those stores have to be refilled and the leftovers cleared, and that needs extra oxygen. So you keep breathing hard for a while. How fast your pulse comes back down is one of the simplest signs of fitness."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How hard you are working",
+      "min": 0,
+      "max": 100,
+      "start": 30,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Standing or walking. Pulse near resting. You can sing. Muscles run almost entirely on oxygen, mostly burning fat. You could do this all day."
+       },
+       {
+        "at": [
+         21,
+         55
+        ],
+        "say": "Jogging. Pulse clearly up, breathing deeper. You can talk in full sentences. Oxygen still meets the need. Most of a football match is spent here or below."
+       },
+       {
+        "at": [
+         56,
+         85
+        ],
+        "say": "Running hard. You can say only a few words at a time. Muscles are using sugar fast, and making lactate faster than it is cleared. You can hold this for minutes, not for a match."
+       },
+       {
+        "at": [
+         86,
+         100
+        ],
+        "say": "Flat-out sprint. No talking. The muscle cells are spending their ready stores, which last around ten seconds. Then you must slow down whether you want to or not."
+       }
+      ]
+     },
+     "do": "Slide from rest to a full sprint. At each stop try the talking test for real: can you sing, speak, or only gasp at that effort?",
+     "see": "A match is not played at one setting. Players spend most of it low on the slider and jump to the top for a few seconds at a time. Fitness for football is mostly about how quickly you can come back down, ready for the next burst."
+    },
+    {
+     "type": "know",
+     "title": "Two ways to power a muscle",
+     "text": "Every movement you make is done by muscle cells, and every muscle cell runs on one small molecule called ATP. The cells keep only a few seconds' worth ready, so they must keep making more. They have two main ways.\n\nThe quick way needs no oxygen. The cells have a small ready store that can rebuild ATP at once, and they can also split sugar quickly. This gives great power immediately: a sprint, a jump, a hard shot. But the ready store is spent in about ten seconds, and the quick splitting of sugar cannot be kept up for long.\n\nThe steady way uses oxygen to burn sugar and fat completely. It gives far more energy from the same fuel and can go on for hours, but it cannot be hurried. It depends on the lungs taking in oxygen, the heart pumping blood, and tiny blood vessels carrying that blood right up against the muscle cells. Training makes the heart pump more with each beat and grows more of those tiny vessels.\n\nPlayers who wear trackers in top matches are found to cover roughly ten kilometres, most of it walking and jogging, with only a small part at a sprint. Those few sprints often decide the match.\n\nOne thing that used to be taught wrongly: for most of the last century people blamed 'lactic acid' for tired, burning muscles. From the 1980s the physiologist George Brooks and others showed that lactate is a fuel which muscles and the heart take up and burn. What exactly makes a muscle tire is still being worked out, and it is more than one thing.",
+     "unit": "sci.body.heart-blood-breath"
+    },
+    {
+     "type": "know",
+     "title": "Water, sweat and heat",
+     "text": "Working muscles make a great deal of heat. Your body gets rid of it mainly by sweating. Sweat does not cool you by being wet. It cools you when it dries: as the water turns to vapour it carries heat away from your skin.\n\nThat is why a sticky day in Chennai, Kochi or Kolkata feels so much harder than a dry day at the same temperature. When the air is already full of water vapour, sweat dries slowly, so it runs off you without cooling you much.\n\nSweat is water with some salt in it, and what you lose has to be put back. For children playing, plain water is enough, drunk before, during breaks, and after. Thirst is a good guide, and pale yellow urine is a sign that you have had enough. In hot months, play early in the morning or in the evening, rest in shade, and stop if you feel dizzy, sick, or have a headache.\n\nHow much an athlete should drink is still argued over. For years many sports bodies advised drinking by a schedule, ahead of thirst. The South African scientist Tim Noakes and others showed that drinking far too much during long events can itself be dangerous, and argued that thirst is the better guide. Most advice today sits in between.",
+     "unit": "sci.body.how-we-breathe"
+    },
+    {
+     "type": "math",
+     "title": "Heartbeats in a match",
+     "text": "Counting for 15 seconds and multiplying by 4 works because 15 seconds is a quarter of a minute.",
+     "worked": [
+      {
+       "t": "Anjali counts 22 beats in 15 seconds at rest.",
+       "eq": "22 × 4 = 88 beats a minute"
+      },
+      {
+       "t": "After her sprint she counts 41.",
+       "eq": "41 × 4 = 164 beats a minute"
+      },
+      {
+       "t": "How many more beats each minute?",
+       "eq": "164 − 88 = 76"
+      },
+      {
+       "t": "If her heart averages 150 beats a minute over a 40 minute game:",
+       "eq": "150 × 40 = 6,000 beats"
+      },
+      {
+       "t": "Sitting still for the same 40 minutes:",
+       "eq": "88 × 40 = 3,520 beats"
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 8V66H112"
+       ],
+       [
+        "red",
+        "M30 52L54 40L78 18L102 44"
+       ],
+       [
+        "fill",
+        "M28.2 52A1.8 1.8 0 1 0 31.8 52A1.8 1.8 0 1 0 28.2 52ZM52.2 40A1.8 1.8 0 1 0 55.8 40A1.8 1.8 0 1 0 52.2 40ZM76.2 18A1.8 1.8 0 1 0 79.8 18A1.8 1.8 0 1 0 76.2 18ZM100.2 44A1.8 1.8 0 1 0 103.8 44A1.8 1.8 0 1 0 100.2 44Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        74,
+        "rest"
+       ],
+       [
+        54,
+        74,
+        "jog"
+       ],
+       [
+        78,
+        74,
+        "sprint"
+       ],
+       [
+        102,
+        74,
+        "2 min later"
+       ],
+       [
+        10,
+        20,
+        "160"
+       ],
+       [
+        10,
+        54,
+        "90"
+       ]
+      ],
+      "caption": "A line graph of four pulse counts: low at rest, higher after jogging, highest after sprinting, and partly back down two minutes later."
+     },
+     "ask": [
+      {
+       "q": "Your pulse went from {pulseRest} at rest to {pulseSprint} after sprinting. How many more beats a minute is that?",
+       "a": "Take your resting pulse away from your sprint pulse.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "Two minutes later it was {pulseBack}. How far had it come back down from {pulseSprint}?",
+       "a": "Sprint pulse − pulse after rest. The bigger this drop, the quicker your body recovers. Measure it again in a month and compare.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "A top player covers about 10 kilometres in a 90 minute match. About how many metres is that each minute?",
+       "a": "10,000 ÷ 90 is about 111 metres each minute, which is a brisk walk on average, made of standing, jogging and sprints.",
+       "hint": "10 kilometres is 10,000 metres."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Marie Krogh and August Krogh",
+     "when": "Marie lived 1874 to 1943; August 1874 to 1949; their lung papers appeared in 1910",
+     "where": "Copenhagen, Denmark",
+     "text": "How does oxygen get from the air in your lungs into your blood? Around 1900 many leading scientists believed the lungs had to pump it across actively. Marie Krogh, a doctor, and her husband August measured the gases in the lungs and in the blood very exactly, partly with instruments they built themselves, and showed in 1910 that oxygen simply spreads across the thin lung wall from where there is more of it to where there is less. Marie worked out a way to measure how easily a person's lungs let gas through, and a form of her test is still used in hospitals. August later showed that the tiny blood vessels in a muscle open up when the muscle works, which is how a sprinting leg gets so much more blood than a resting one.",
+     "credit": "August Krogh alone received the Nobel Prize in 1920. Marie Krogh's share in the lung work, and her own measuring method, were long left out when the story was told."
+    },
+    {
+     "type": "open",
+     "q": "What causes a stitch, the sharp pain in the side when you run?",
+     "views": [
+      {
+       "who": "Darren Morton and Robin Callister, University of Newcastle, Australia",
+       "view": "After surveying and testing many athletes, they think the most likely cause is rubbing or irritation of the thin lining of the belly wall. It fits the facts that a stitch is commoner after a big meal or a sweet drink, and commoner in young people."
+      },
+      {
+       "who": "An older view, still found in many books",
+       "view": "The breathing muscle under the lungs, the diaphragm, is short of blood or is cramping. Tests have not found the breathing trouble this idea predicts."
+      },
+      {
+       "who": "A third view",
+       "view": "The organs in the belly hang from the diaphragm by bands of tissue, and the jolting of running tugs on them. This may explain why a stitch is common in running and riding but rare in cycling."
+      },
+      {
+       "who": "What everyone agrees on",
+       "view": "Nobody has proved any of these. A stitch is not dangerous, it fades when you slow down and breathe deeply, and waiting a couple of hours after a big meal before hard running makes it less likely."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a line graph of your four pulse counts: rest, jog, sprint, two minutes later. Write how you felt at each. Add your own recovery number (sprint pulse minus the pulse after two minutes) and today's date, so you can measure again later.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "eyes",
+   "n": 8,
+   "title": "Faster than seeing",
+   "question": "How does a goalkeeper save a penalty when the ball arrives before anyone could react?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a penalty and look only at the goalkeeper. She starts to move at almost the same instant the ball is struck, sometimes a touch before. She is not waiting to see where the ball goes. There is not enough time for that, and today you will measure why. Then watch a midfielder just before the ball reaches her: her head swings left and right. She is taking pictures of the pitch while she still can.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 52H122"
+       ],
+       [
+        "dark",
+        "M112 52V22H120"
+       ],
+       [
+        "fill",
+        "M13 49A3 3 0 1 0 19 49A3 3 0 1 0 13 49Z"
+       ],
+       [
+        "cut",
+        "M22 49L104 34M101.2 33.1L104 34L101.7 35.9"
+       ],
+       [
+        "paper",
+        "M100 52V34H106V52Z"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        62,
+        "spot"
+       ],
+       [
+        60,
+        30,
+        "11 metres, under half a second"
+       ],
+       [
+        103,
+        62,
+        "keeper"
+       ]
+      ],
+      "caption": "A ball on the penalty spot and a goalkeeper on the goal line 11 metres away. An arrow shows the ball's flight, which takes less than half a second."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ruler drop and the side-vision test",
+     "need": "A 30 centimetre ruler, three or four pencils or pens of different colours, and a helper.",
+     "steps": [
+      {
+       "t": "Rest your arm on a table with your hand over the edge, thumb and finger open about two centimetres. Your helper holds the ruler so that its zero hangs level with your fingers.",
+       "pic": {
+        "k": "draw",
+        "w": 100,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M46 6H54V64H46Z"
+         ],
+         [
+          "thin",
+          "M46 16H50M46 26H50M46 36H50M46 46H50M46 56H50"
+         ],
+         [
+          "fill",
+          "M20 56H42V62H20ZM58 56H80V62H58Z"
+         ],
+         [
+          "cut",
+          "M64 20L64 40M65.4 37.4L64 40L62.6 37.4"
+         ]
+        ],
+        "text": [
+         [
+          78,
+          30,
+          "falls"
+         ],
+         [
+          30,
+          72,
+          "finger"
+         ],
+         [
+          70,
+          72,
+          "thumb"
+         ],
+         [
+          50,
+          76,
+          "0"
+         ]
+        ],
+        "caption": "A ruler hanging between an open finger and thumb, with its zero mark level with them. An arrow shows that it is about to fall."
+       }
+      },
+      {
+       "t": "Without warning, the helper lets go. Catch the ruler as fast as you can. Read the number where your fingers are. Do it five times and keep the middle result."
+      },
+      {
+       "t": "Now side vision. Sit and stare at one spot on the wall straight ahead. Do not move your eyes. Your helper stands behind you and slowly brings a coloured pencil round one side of your head, at arm's length, wiggling it."
+      },
+      {
+       "t": "Say 'now' the moment you see something moving. Your helper notes where the pencil was: level with your ear, your cheek, or in front. Keep staring ahead. Say the colour as soon as you are sure of it, and note where the pencil was then."
+      }
+     ],
+     "record": [
+      {
+       "k": "rulerCm",
+       "label": "Ruler catch, middle of five",
+       "unit": "cm"
+      },
+      {
+       "k": "seeMove",
+       "label": "Where the pencil was when you first saw it move",
+       "unit": ""
+      },
+      {
+       "k": "seeColour",
+       "label": "Where the pencil was when you knew its colour",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A hard penalty takes about 0.4 seconds to reach the goal. Seeing it and starting to move takes a keeper about 0.2 seconds, and a full dive to the corner takes well over half a second more. Can she wait to see which way the ball goes?",
+     "options": [
+      "Yes, if she is quick enough",
+      "No: she must choose, or read the kicker, before the ball is struck",
+      "Yes, the ball slows down a lot on the way"
+     ],
+     "answer": 1,
+     "why": "No. Add the times: 0.2 to react and more than 0.5 to dive is more than 0.7 seconds, and the ball arrives in about 0.4. A keeper who waits can only reach balls near the middle. To reach a corner she must start early, using what the kicker's body tells her, or simply guess. A ball barely slows over 11 metres."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Speed of the penalty",
+      "min": 30,
+      "max": 130,
+      "start": 80,
+      "unit": "km/h",
+      "show": [
+       {
+        "at": [
+         30,
+         49
+        ],
+        "say": "A gentle kick. About 1.3 seconds at 30 and 1 second at 40. A keeper can watch the ball and still get across."
+       },
+       {
+        "at": [
+         50,
+         74
+        ],
+        "say": "A firm kick. About 0.66 seconds at 60. Now reacting and diving use up nearly all of it."
+       },
+       {
+        "at": [
+         75,
+         104
+        ],
+        "say": "A hard kick. About half a second at 80 and 0.4 seconds at 100. Too quick to wait for: the keeper must start early."
+       },
+       {
+        "at": [
+         105,
+         130
+        ],
+        "say": "A very hard kick. About 0.3 seconds at 130. But the harder the kick, the more often it flies over or wide."
+       }
+      ]
+     },
+     "do": "Slide the speed up. At each stop, clap twice with that much time between the claps, as nearly as you can.",
+     "see": "Past about 60 kilometres an hour the ball beats a keeper who waits. The kicker pays for speed with accuracy, which is why many penalty takers choose a firm, placed kick over the hardest one they can hit."
+    },
+    {
+     "type": "know",
+     "title": "Seeing takes time, and you see less than you think",
+     "text": "Light from the ball enters your eye. Cells at the back of the eye turn it into signals. The signals travel along nerves to the back of the brain and then forward to the parts that decide and the parts that move you. Out go more signals, down the spinal cord to the muscles. Each step is quick, but together they take about a fifth of a second, a little more in children. Your ruler measured it: the farther the ruler fell before you caught it, the longer your reaction.\n\nSo a skilled player does not rely on reacting. She reads ahead. Researchers who filmed goalkeepers' eyes found that the experienced ones look less at the kicker's face and more at the legs, the standing foot and the ball in the last steps of the run-up. The angle of the standing foot and the turn of the hips give the direction away a moment before the kick.\n\nYour side-vision test showed something else. The sharp, coloured part of your sight is only a small patch in the middle, about as wide as your thumbnail held at arm's length. Around it, sight is blurry and poor at colour, but very good at catching movement. You saw the pencil move well before you could name its colour. The brain fills in the rest so smoothly that we feel we see everything clearly.\n\nThat is why good players keep looking round. The Norwegian researcher Geir Jordet counted how often players turn their heads to look away from the ball in the seconds before they receive it. The best passers look round more often. They are stitching quick glances together into a map of where everyone is.",
+     "unit": "sci.mind.brain-and-nerves"
+    },
+    {
+     "type": "math",
+     "title": "Centimetres into seconds",
+     "text": "A falling ruler speeds up, so the centimetres do not turn into time evenly. Use this table, worked out from how fast things fall: 5 cm is 0.10 seconds, 11 cm is 0.15, 20 cm is 0.20, 31 cm is 0.25, 44 cm is 0.30.",
+     "worked": [
+      {
+       "t": "Deepika catches the ruler at 20 centimetres.",
+       "eq": "20 cm → 0.20 seconds"
+      },
+      {
+       "t": "A penalty at 25 metres each second (90 kilometres an hour) travels 11 metres in:",
+       "eq": "11 ÷ 25 = 0.44 seconds"
+      },
+      {
+       "t": "Time left for her to move after reacting:",
+       "eq": "0.44 − 0.20 = 0.24 seconds"
+      },
+      {
+       "t": "To turn kilometres an hour into metres each second, divide by 3.6.",
+       "eq": "90 ÷ 3.6 = 25"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You caught the ruler at {rulerCm} centimetres. Which line of the table is nearest? What is your reaction time?",
+       "a": "Pick the nearest row. Between 11 and 20 centimetres means between 0.15 and 0.20 seconds. Past 20 means a little over 0.20, which is usual.",
+       "hint": "Find the two rows your number sits between."
+      },
+      {
+       "q": "A ball is kicked at 72 kilometres an hour. How many metres each second is that, and how long does it take to cover 11 metres?",
+       "a": "72 ÷ 3.6 = 20 metres each second. 11 ÷ 20 = 0.55 seconds.",
+       "hint": "Divide by 3.6, then distance ÷ speed."
+      },
+      {
+       "q": "Notice that the ruler falls 5 cm in the first tenth of a second but 15 more in the second tenth. Why are the gaps not equal?",
+       "a": "A falling thing keeps gaining speed, so in each tenth of a second it covers more distance than in the one before: 5, then 15, then 24 centimetres.",
+       "hint": "Is the ruler moving at a steady speed?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Aditi Chauhan",
+     "when": "born 1992; retired in 2025",
+     "where": "Born in Chennai; played in India, England and Iceland",
+     "text": "Aditi Chauhan kept goal for India for many years. In August 2015, while she was studying in England, she joined West Ham United's women's team, and is widely described as the first woman from India to play league football in England. She later kept goal for Gokulam Kerala in Kozhikode, who won the Indian Women's League, and had a season in Iceland. In 2023 she founded the She Kicks Football Academy in Delhi, which coaches children whose families could not otherwise afford training. A goalkeeper's work is mostly done before the shot: where she stands, what she has noticed, and what she has told her defenders.",
+     "credit": "Goalkeepers are remembered for the goals that get past them and seldom for the many shots that never happened because of where they stood. Women goalkeepers in India have had almost no specialist coaches until very recently."
+    },
+    {
+     "type": "open",
+     "q": "Should a goalkeeper dive at a penalty, or stand still in the middle?",
+     "views": [
+      {
+       "who": "Michael Bar-Eli and colleagues in Israel (2007)",
+       "view": "They studied 286 penalties in top matches. Keepers almost always dived left or right. By their count, a keeper who stayed in the middle would have saved more. They think keepers dive because doing something feels better than standing still and being beaten."
+      },
+      {
+       "who": "Ignacio Palacios-Huerta, an economist who has studied thousands of penalties",
+       "view": "Kickers and keepers are in a guessing game with each other. If keepers began to stand still, kickers would stop shooting down the middle. The best plan for both is to mix their choices so that nobody can predict them, and top players do very nearly that."
+      },
+      {
+       "who": "Goalkeeping coaches",
+       "view": "Numbers from other people's penalties are a starting point. A keeper who has studied this kicker's habits and reads the run-up can do better than any fixed rule."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your ruler result and your reaction time. Draw your head from above and mark two lines: where you first saw movement, and where you first knew the colour. Then draw a penalty with three times written on it: the ball's time, a keeper's reaction time, and what is left.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "ball",
+   "n": 9,
+   "title": "Pentagons, hexagons and a pig's bladder",
+   "question": "Why is a football made of five-sided and six-sided pieces, and what was a ball made of before plastic?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask anyone to draw a football and they will draw black five-sided patches among white six-sided ones. Look closely at such a ball if you have one. Every black pentagon is ringed by white hexagons. No two pentagons touch. At every corner exactly three pieces meet. That is not a pattern somebody painted on. It is a shape with a name, known to mathematicians for more than two thousand years, and it was chosen for a reason.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M26 40A34 34 0 1 0 94 40A34 34 0 1 0 26 40Z"
+       ],
+       [
+        "thin",
+        "M79.4 22.4L78.3 32.9L68.6 37.2L60.0 31.0L61.1 20.5L70.8 16.2ZM82.7 53.0L72.3 55.2L65.3 47.3L68.5 37.2L78.9 35.0L85.9 42.9ZM54.7 65.6L49.4 56.4L54.7 47.2L65.3 47.2L70.6 56.4L65.3 65.6ZM34.1 42.9L41.1 35.0L51.5 37.2L54.7 47.3L47.7 55.2L37.3 53.0ZM49.2 16.2L58.9 20.5L60.0 31.0L51.4 37.2L41.7 32.9L40.6 22.4Z"
+       ],
+       [
+        "dark",
+        "M60.0 31.0L68.6 37.2L65.3 47.3L54.7 47.3L51.4 37.2Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "one pentagon, five hexagons"
+       ]
+      ],
+      "caption": "A football. In the middle is one black pentagon with five hexagons drawn round it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Why flat hexagons need a pentagon",
+     "need": "Paper, a cup to draw round, scissors, a pencil, sticky tape, and a classic football with pentagons and hexagons if there is one in the house or at a neighbour's.",
+     "steps": [
+      {
+       "t": "Make three hexagons. Draw round the cup and cut out the circle. Fold it in half twice to find the centre, and open it. Fold the edge in so that it just touches the centre. Do this six times round the circle, each fold meeting the last, and you have a six-sided shape. Make three."
+      },
+      {
+       "t": "Push three hexagon corners together at one point on the table. Do they fit with no gap? Could you go on adding hexagons for ever, like bathroom tiles?"
+      },
+      {
+       "t": "Make a pentagon. Cut a straight strip of paper about two fingers wide. Tie it in a simple loose knot, as you would a string, and gently flatten the knot while pulling the ends. Cut off the two tails. The flat knot is a five-sided shape."
+      },
+      {
+       "t": "Now push one pentagon corner and two hexagon corners together at a point. There is a thin gap. Tape the pieces so that the gap is closed. What has happened to the paper?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 86,
+        "items": [
+         [
+          "paper",
+          "M83.6 22.4L82.3 35.3L70.4 40.6L60.0 33.0L61.3 20.1L73.2 14.8ZM87.8 59.8L75.1 62.5L66.5 52.9L70.4 40.6L83.1 37.9L91.7 47.5ZM53.5 75.3L47.1 64.1L53.5 52.9L66.5 52.9L72.9 64.1L66.5 75.3ZM28.3 47.5L36.9 37.9L49.6 40.6L53.5 52.9L44.9 62.5L32.2 59.8ZM46.8 14.8L58.7 20.1L60.0 33.0L49.6 40.6L37.7 35.3L36.4 22.4Z"
+         ],
+         [
+          "dark",
+          "M60.0 33.0L70.5 40.6L66.5 52.9L53.5 52.9L49.5 40.6Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          6,
+          "thin gaps"
+         ],
+         [
+          60,
+          84,
+          "close the gaps: a bowl"
+         ]
+        ],
+        "caption": "A pentagon laid flat with a hexagon on each of its five sides. Thin wedge-shaped gaps are left between the hexagons. Closing the gaps pulls the flat paper up into a bowl."
+       }
+      },
+      {
+       "t": "If you have a classic ball, count. Put a small sticker or a finger on each pentagon as you count it, then count the hexagons. Check three corners: how many pieces meet at each?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pentCount",
+       "label": "Pentagons you counted on the ball",
+       "unit": ""
+      },
+      {
+       "k": "hexCount",
+       "label": "Hexagons you counted on the ball",
+       "unit": ""
+      },
+      {
+       "k": "gapSeen",
+       "label": "What the paper did when you closed the gap",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up helps with the scissors if they are sharp."
+    },
+    {
+     "type": "predict",
+     "q": "Could you stitch a closed ball out of hexagons alone, with three meeting at every corner?",
+     "options": [
+      "Yes, with enough of them",
+      "No: hexagons alone lie flat and never close up",
+      "Yes, but only with exactly 20"
+     ],
+     "answer": 1,
+     "why": "No. Three hexagon corners fill the space round a point exactly, so hexagons can only make a flat sheet, like a honeycomb. To curve round and close, some pieces must leave a gap, and pentagons do that. It can be proved that a ball of pentagons and hexagons with three at each corner needs exactly 12 pentagons, however many hexagons it has. The classic football has 12 pentagons and 20 hexagons."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "⬡",
+      "total": 32,
+      "pick": "the panels of a classic football: 12 pentagons, then 20 hexagons"
+     },
+     "do": "Tap 12 panels for the pentagons and stop to check the total. Then tap the rest for the hexagons.",
+     "see": "12 and 20 make 32 panels. Each pentagon has 5 sides and each hexagon 6, and you will use those numbers in a moment to count every edge and corner of the ball without touching it.",
+     "wish": "A classic football shape (a truncated icosahedron) that the child turns with a finger. Tapping a panel colours it and adds to one of two counters, pentagons and hexagons. A second mode lights up edges or corners as they are tapped, with a running count."
+    },
+    {
+     "type": "know",
+     "title": "A shape with a long name",
+     "text": "Start with a solid made of 20 equal triangles, five meeting at each of its 12 corners. It is called an icosahedron. Now slice off every corner. Where each corner was, you get a small five-sided face, because five triangles met there. And each triangle, with its three corners cut off, becomes a six-sided face. Twelve pentagons and twenty hexagons: that is the classic football. Its full name is a truncated icosahedron. Truncated means 'cut short'.\n\nThe shape is not a sphere. It is a solid with flat faces and 60 corners. It only becomes round when the ball is pumped up and the panels bulge and stretch. Makers chose it because, of the solids that can be stitched from simple flat pieces, it comes close to round, and its pieces are nearly the same size, so the stitching wears evenly.\n\nBe careful with the picture in your head, though. Most match balls today are not made this way. From 2006 the World Cup balls used fewer, curved panels joined by heat instead of stitches: 14 panels in 2006, 8 in 2010, 6 in 2014. The 32-panel ball was the match ball for only about forty years. The drawing has outlasted the thing.",
+     "unit": "math.shapes-3d.solid-shapes"
+    },
+    {
+     "type": "math",
+     "title": "Counting what you cannot see",
+     "text": "You can count every edge and corner of the ball from the panels alone. The trick is to count too many on purpose, and then divide by how many times each one was counted.",
+     "worked": [
+      {
+       "t": "Sides of all the pentagons.",
+       "eq": "12 × 5 = 60"
+      },
+      {
+       "t": "Sides of all the hexagons.",
+       "eq": "20 × 6 = 120"
+      },
+      {
+       "t": "Every edge of the ball is a seam where two panels meet, so each edge was counted twice.",
+       "eq": "(60 + 120) ÷ 2 = 90 edges"
+      },
+      {
+       "t": "The panels have 180 corners between them. At each corner of the ball, three panels meet, so each was counted three times.",
+       "eq": "180 ÷ 3 = 60 corners"
+      },
+      {
+       "t": "Now a famous check. Corners − edges + faces:",
+       "eq": "60 − 90 + 32 = 2"
+      },
+      {
+       "t": "Try a cube: 8 corners, 12 edges, 6 faces.",
+       "eq": "8 − 12 + 6 = 2"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {pentCount} pentagons and {hexCount} hexagons. Do they match 12 and 20? If not, what might have gone wrong with the count?",
+       "a": "It is easy to count a panel twice or miss one on a round ball. That is why stickers help, and why the sums above are a useful check.",
+       "hint": "Count again with a mark on each."
+      },
+      {
+       "q": "An icosahedron has 20 triangle faces and 12 corners. How many edges does it have? Then check corners − edges + faces.",
+       "a": "20 × 3 = 60 sides, each edge shared by two faces, so 30 edges. 12 − 30 + 20 = 2.",
+       "hint": "Count the sides of all the triangles and halve."
+      },
+      {
+       "q": "Each corner of a hexagon is 120 degrees and each corner of a pentagon is 108. Add up the three corners that meet at one point on the ball. How far short of a full turn, 360, is it?",
+       "a": "108 + 120 + 120 = 348. It is 12 degrees short. That 12 degree gap is the thin gap you closed with tape.",
+       "hint": "Three hexagon corners make 360 exactly."
+      },
+      {
+       "q": "There are 60 corners and each is 12 degrees short. What is the total shortfall for the whole ball?",
+       "a": "60 × 12 = 720 degrees, which is exactly two full turns. This comes out the same for every closed solid of this kind, whatever its faces.",
+       "hint": "Multiply."
+      }
+     ]
+    },
+    {
+     "type": "know",
+     "title": "From bladder to plastic",
+     "text": "For centuries a football was the bladder of a pig, blown up by mouth and often sewn inside a leather cover. The pig had been killed for meat, and the bladder was the part of their body nobody ate. Such balls were never quite round, and no two were the same size.\n\nRubber changed that. Natural rubber goes sticky in heat and brittle in cold. In 1839 Charles Goodyear in the United States found that heating it with sulphur makes it tough and springy in all weathers, and he made a football of this rubber in 1855. Rubber bladders could be made to one size and shape, and that made it possible to write a rule saying how big a ball must be.\n\nThe cover stayed leather for another hundred years, cut from the skin of a cow or buffalo. Leather soaks up water. On a wet day the ball grew heavier through the match, and a laced slit, where the bladder went in, made a hard lump. From the 1960s makers coated the leather, and by the 1980s the covers were made of layers of plastic that take in almost no water.\n\nSomeone still has to make each ball. A large share of the world's hand-stitched footballs come from the city of Sialkot in Pakistan, and many are made in Jalandhar and Meerut in India. The stitching is skilled, slow work, often done at home, much of it by women, for low pay. In the 1990s reporters showed that many children were stitching too, and the makers were pushed into an agreement in 1997 to end child labour in the trade. Whether the people who make footballs are now paid fairly is a question still asked.",
+     "unit": "sci.materials.using-materials"
+    },
+    {
+     "type": "people",
+     "who": "Archimedes; Leonhard Euler; and Harold Kroto, Richard Smalley, Robert Curl, James Heath and Sean O'Brien",
+     "when": "about 250 BCE; the 1750s; 1985",
+     "where": "Syracuse in Sicily; Berlin; Houston, United States",
+     "text": "Archimedes is said to have described thirteen solids built from more than one kind of regular face, this one among them. His own writing on them is lost, and we know of it through Pappus of Alexandria, who lived about five hundred years later. In the 1750s Leonhard Euler noticed the rule you checked above: for any such solid, corners minus edges plus faces makes 2. In 1962 Eigil Nielsen, a former Danish goalkeeper who made footballs, brought out a 32-panel ball, and the black and white version made for television became famous at the 1970 World Cup. Then in 1985 chemists firing a laser at carbon found a molecule of exactly 60 carbon atoms. Its atoms sit at the 60 corners of a football. Nature had been making the shape all along: it has since been found in candle soot and in space.",
+     "credit": "The 1996 Nobel Prize for the carbon football went to the three professors, Kroto, Smalley and Curl. The graduate students James Heath and Sean O'Brien, who ran the machine night after night and were authors of the paper, were not included. And the stitchers who have sewn the shape by hand millions of times are not in any history of geometry."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a pentagon with its five hexagons round it, and write the three sums: 90 edges, 60 corners, and corners − edges + faces = 2. Tape your paper bowl, or a drawing of it, into the book. Then write a short 'life story of a ball' in four pictures: bladder, rubber, leather, plastic.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "n": 10,
+   "title": "Who kicked the first ball?",
+   "question": "Where did football come from, and how did it become India's game too?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Give a small child anything round and sooner or later a foot swings at it. People have been kicking balls for far longer than there has been a game called football, in places that had never heard of each other. So 'who invented football?' turns out to be the wrong question. A better one is: who played what, where, and how do we know? Today you make the kind of ball most of those players used, and follow the game to India.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 40H122"
+       ],
+       [
+        "dark",
+        "M14 40A2 2 0 1 0 18 40A2 2 0 1 0 14 40ZM42 40A2 2 0 1 0 46 40A2 2 0 1 0 42 40ZM68 40A2 2 0 1 0 72 40A2 2 0 1 0 68 40ZM94 40A2 2 0 1 0 98 40A2 2 0 1 0 94 40ZM114 40A2 2 0 1 0 118 40A2 2 0 1 0 114 40Z"
+       ],
+       [
+        "fold",
+        "M16 40V26M44 40V54M70 40V26M96 40V54M116 40V26"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        20,
+        "rubber balls, Mexico"
+       ],
+       [
+        44,
+        62,
+        "cuju, China"
+       ],
+       [
+        70,
+        20,
+        "kemari, Japan"
+       ],
+       [
+        94,
+        62,
+        "rules, 1863"
+       ],
+       [
+        112,
+        20,
+        "1911"
+       ]
+      ],
+      "caption": "A timeline with five marks: rubber balls in ancient Mexico, cuju in China, kemari in Japan, the written rules of 1863, and Mohun Bagan's win in 1911."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a rag ball and play keep-up",
+     "need": "Old socks or cloth scraps, a plastic bag or newspaper for the middle, string, and a small clear space. Also: an older person to ask.",
+     "steps": [
+      {
+       "t": "Scrunch the bag or newspaper into a tight lump about the size of an orange. Wrap cloth round it, layer over layer, pulling tight, turning as you go so that it stays round."
+      },
+      {
+       "t": "Push the whole thing into the toe of a sock, twist the sock, fold it back over the ball, and do it again until the sock is used up. Bind it with string, criss-cross, like the lines on a globe."
+      },
+      {
+       "t": "Play keep-up the way kemari is played: the aim is to keep the ball in the air with your feet, on your own or passing in a circle with others. Nobody wins. Count the longest run of kicks before the ball touches the ground. Have ten tries."
+      },
+      {
+       "t": "Ask a grandparent or an older neighbour: what did you play football with when you were small? Where? What were the rules? Who was allowed to play?"
+      }
+     ],
+     "record": [
+      {
+       "k": "keepUps",
+       "label": "Your longest run of keep-ups with the rag ball",
+       "unit": "kicks"
+      },
+      {
+       "k": "elderBall",
+       "label": "What the older person played with",
+       "unit": ""
+      }
+     ],
+     "safety": "A rag ball is soft, but still play away from anything that breaks."
+    },
+    {
+     "type": "predict",
+     "q": "The oldest balls ever found that were made to bounce are rubber ones dug out of a bog at El Manatí in Mexico. About how old are they?",
+     "options": [
+      "About 500 years",
+      "About 1,500 years",
+      "About 3,500 years"
+     ],
+     "answer": 2,
+     "why": "About 3,500 years, though dates that old always carry some doubt. The peoples of ancient Mexico and Central America made rubber from the sap of a tree, and played a ball game in stone courts for well over two thousand years. If you guessed younger, that is natural: school books usually start the story of football in England in 1863."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Years before today",
+      "min": 0,
+      "max": 3600,
+      "start": 115,
+      "unit": "years ago",
+      "show": [
+       {
+        "at": [
+         0,
+         60
+        ],
+        "say": "Football in your grandparents' lifetime and yours. Women's football returns after long bans, India's women finish second in Asia in 1980 and 1983, and the game is on every screen."
+       },
+       {
+        "at": [
+         61,
+         170
+        ],
+        "say": "The Football Association writes rules in London in 1863. The game travels with soldiers, sailors, traders and teachers. Mohun Bagan is founded in Kolkata in 1889 and wins the IFA Shield in 1911."
+       },
+       {
+        "at": [
+         171,
+         900
+        ],
+        "say": "Rough village football in Britain, with any number of players and few rules. Kings ban it more than once. Kemari is played at the court in Japan. Aboriginal peoples in south-east Australia are playing Marn Grook, though nobody wrote down how long they had been."
+       },
+       {
+        "at": [
+         901,
+         2400
+        ],
+        "say": "Cuju is played in China: first as soldiers' training, later as a city pastime with an air-filled ball. Greek and Roman writers describe team ball games of their own."
+       },
+       {
+        "at": [
+         2401,
+         3600
+        ],
+        "say": "In Mexico and Central America people are making bouncing rubber balls and building courts to play in. Nothing written survives from the players. We know from the balls, the courts and carved pictures."
+       }
+      ]
+     },
+     "do": "Slide back through time from today. At each stop, ask: how do we know this? From writing, from pictures, from things dug up, or from stories handed down?",
+     "see": "Kicking games are thousands of years old and come from many peoples. The game with today's rules is a recent layer on top, only about 160 years old."
+    },
+    {
+     "type": "history",
+     "title": "Many games, not one",
+     "when": "from about 1600 BCE",
+     "text": "In China, a game called cuju, which means 'kick ball', is mentioned in writings more than two thousand years old. Players kicked a leather ball stuffed with feathers or hair through an opening in a net, and soldiers trained with it. Later the ball was filled with air. Paintings and poems show that women played too. FIFA has called cuju the earliest form of football for which there is evidence, but that is a judgement about written records. It does not mean nobody kicked a ball earlier somewhere else.\n\nKemari reached the court of Japan perhaps 1,400 years ago and is still played at some shrines. There are no sides and no winner: the players stand in a circle and work together to keep a deerskin ball in the air.\n\nIn ancient Mexico and Central America, teams played with a solid rubber ball in long stone courts. Players struck the ball mostly with their hips. The game carried deep religious meaning, and versions of it are still played.\n\nIn south-eastern Australia, Aboriginal peoples played Marn Grook with a ball of possum skin. Possums are tree-living animals, and their skins were used for cloaks as well. European settlers described the game in the 1840s. Whether it helped to shape Australian rules football is argued over by historians to this day.\n\nIn Britain, whole villages played a rough game across fields and streets. In 1863 a group of clubs met in a London tavern and wrote one set of rules, mainly to separate the kicking game from the carrying game that became rugby. Those rules spread round the world along the routes of the British Empire, which is one reason they, and not cuju's or kemari's, are the ones on your pitch."
+    },
+    {
+     "type": "people",
+     "who": "Dorothy Hosler, Sandra Burkett and Michael Tarkanian",
+     "when": "published in 1999",
+     "where": "Massachusetts Institute of Technology, United States, working with rubber makers in Chiapas, Mexico",
+     "text": "Raw tree sap makes a poor ball: sticky when warm, brittle when cold. In the last session you read that Charles Goodyear solved this in 1839. He was about three thousand years late. Dorothy Hosler, who studies ancient materials, wondered how the old rubber balls of Mexico could bounce at all. Her team learned from people in Chiapas who still make rubber the old way: they mix the tree sap with juice squeezed from a morning glory vine. Tested in the laboratory, the mixture turned out tough and springy, and the team found the chemical reason. The ancient ball makers had worked out the chemistry of rubber by careful trial, and matched different mixtures to different uses.",
+     "credit": "Goodyear is still named in most books as the person who first made rubber usable. The ball makers of ancient Mexico and Central America, whose names are not known, did it thousands of years before, and their descendants kept the knowledge alive."
+    },
+    {
+     "type": "history",
+     "title": "How football became Indian",
+     "when": "1870s to 1962",
+     "text": "British soldiers and sailors played football in Indian port cities and army camps from the middle of the 1800s. A story often told in Kolkata is that in 1877 a schoolboy, Nagendra Prasad Sarbadhikari, kicked a ball back to some British players, took the game to his classmates, and went on to start Indian clubs. The Durand Cup, first played in Shimla in 1888, is the oldest football tournament in Asia. Mohun Bagan was founded in north Kolkata in 1889.\n\nOn 29 July 1911, in front of a vast crowd in Kolkata, Mohun Bagan played the East Yorkshire Regiment, a British army team, in the final of the IFA Shield. The Bengali players played barefoot. Accounts say one of them wore boots. The soldiers scored first. Mohun Bagan's captain Shibdas Bhaduri equalised, and Abhilash Ghosh scored the winner near the end: 2-1. It was the first time an Indian team had won the Shield. Under a government that taught that Indians were the weaker people, eleven barefoot men had beaten the army at its own game, and the news travelled across the country.\n\nAfter independence, India's first match at the Olympics was against France in London in 1948. The captain was Talimeren Ao, a doctor from the Naga Hills. Most of the team played barefoot, and they lost only 2-1. Under the coach Syed Abdul Rahim of Hyderabad, India won the Asian Games gold in 1951 and again in 1962, and came fourth at the 1956 Olympics, where Neville D'Souza of Mumbai scored three goals in one match against Australia."
+    },
+    {
+     "type": "history",
+     "title": "A map of football India",
+     "when": "today",
+     "text": "Football in India has never belonged to one place. In Kolkata, the meeting of Mohun Bagan and East Bengal is one of the oldest rivalries in Asian football, and Mohammedan Sporting won the Calcutta league five years running in the 1930s. In Kerala, the districts of Malappuram and Kozhikode fill bamboo stands for 'sevens' tournaments, seven players a side on small grounds after the harvest, and I. M. Vijayan, who sold soda bottles at the Thrissur stadium as a boy, became one of India's finest forwards. In Goa the game runs through village clubs and church grounds. Hyderabad and Secunderabad gave the national team Rahim and many of his players. Bengaluru, Chennai, Punjab and Kashmir all have long club histories.\n\nAnd the Northeast, with a small share of India's people, supplies a large share of its players. Manipur, Mizoram, Meghalaya, Sikkim and Nagaland have sent players to the national teams for generations. In 2017 Aizawl FC from Mizoram won India's top league of the time against far richer clubs.\n\nThe gully is a football place too: a lane, two slippers for goalposts, and rules agreed on the spot. More Indian footballers began there than on any marked pitch."
+    },
+    {
+     "type": "open",
+     "q": "Why did India not play in the 1950 World Cup, the only one in which the men's team has ever had a place?",
+     "views": [
+      {
+       "who": "The popular story",
+       "view": "India withdrew because FIFA would not let the players play barefoot. This is repeated in many books and quiz questions."
+      },
+      {
+       "who": "The reasons the Indian federation gave at the time",
+       "view": "The cost and length of the sea journey to Brazil, too little time to practise, and disagreements over choosing the team."
+      },
+      {
+       "who": "Sailen Manna, who was India's captain in those years",
+       "view": "He is reported to have said later that the barefoot story was not the reason, and that the federation simply valued the Olympics far above the World Cup, which was then a young and little-known tournament."
+      },
+      {
+       "who": "Boria Majumdar and Kausik Bandyopadhyay, historians of Indian football",
+       "view": "In their 2006 history of the Indian game they treat the barefoot explanation as a myth and look to the federation's own choices. The full record of who decided, and why, has not been found."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a timeline across two pages from 3,500 years ago to today, and put at least six things on it, with one from India. Beside each, write a small letter for how we know: W for writing, P for pictures, D for dug up, S for stories told. Then write down what your older person told you about the football of their childhood. That is history too, and you are the one recording it.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "Who gets to play?",
+   "question": "Why were girls and women kept out of football, and how do people play who cannot see?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Football needs less than almost any other game: a ball and some space. Yet for long stretches people have been told that it was not for them: women, the poor, people with a disability, people of the wrong colour or caste. Every one of those groups played anyway. This session is about them, and it begins with a way of playing that most people never try: with your ears.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M8 62H112"
+       ],
+       [
+        "dark",
+        "M96 62V30H104"
+       ],
+       [
+        "fill",
+        "M36 58A4 4 0 1 0 44 58A4 4 0 1 0 36 58Z"
+       ],
+       [
+        "cut",
+        "M48 52A10 10 0 0 1 48 64M54 48A16 16 0 0 1 54 68M60 44A22 22 0 0 1 60 72"
+       ],
+       [
+        "paper",
+        "M20 62V40H26V62Z"
+       ]
+      ],
+      "text": [
+       [
+        23,
+        34,
+        "player"
+       ],
+       [
+        42,
+        46,
+        "ball that rattles"
+       ],
+       [
+        100,
+        24,
+        "guide calls"
+       ]
+      ],
+      "caption": "A player facing a ball that sends out sound, shown as curved lines. Behind the goal a guide calls out to tell the player where to shoot."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Football by ear",
+     "need": "A soft ball, a thin plastic carry bag that rustles (or a ball with a bell in it), a scarf to cover the eyes, two markers for a goal, a helper, and a clear, flat space with nothing to trip on.",
+     "steps": [
+      {
+       "t": "Tie the ball inside the carry bag so that it rustles when it rolls. Make a goal two big steps wide. Your helper stands behind the goal as your guide."
+      },
+      {
+       "t": "First, with eyes open, take five shots from five steps away. Count your goals."
+      },
+      {
+       "t": "Now cover your eyes with the scarf. Your helper rolls the ball gently towards you. Listen, find it with your feet, and stop it. Walk only: no running."
+      },
+      {
+       "t": "Your guide taps the two goal markers and calls 'here, here' from behind the goal. Shoot towards the voice. Five shots. Count your goals."
+      },
+      {
+       "t": "Swap places. Whenever you move towards the ball, say 'voy' out loud, as blind footballers must, so that nobody walks into anybody."
+      }
+     ],
+     "record": [
+      {
+       "k": "goalsOpen",
+       "label": "Goals with eyes open",
+       "unit": "of 5"
+      },
+      {
+       "k": "goalsEar",
+       "label": "Goals with eyes covered",
+       "unit": "of 5"
+      },
+      {
+       "k": "earHelp",
+       "label": "What helped you most with eyes covered",
+       "unit": ""
+      }
+     ],
+     "safety": "Walking pace only, soft ball, a clear floor, and a helper watching the whole time."
+    },
+    {
+     "type": "predict",
+     "q": "On 26 December 1920, two women's teams played a charity match in Liverpool, England. How many people came to watch?",
+     "options": [
+      "About 500",
+      "About 5,000",
+      "About 53,000, with thousands more shut outside"
+     ],
+     "answer": 2,
+     "why": "About 53,000 inside the ground, and thousands more could not get in. Women's football was hugely popular. The next year the men who ran English football banned it from their grounds. If you guessed low, it is because the crowds were later written out of the story."
+    },
+    {
+     "type": "history",
+     "title": "The fifty-year ban",
+     "when": "1917 to 1971",
+     "text": "During the First World War, women took over the work in Britain's factories, and factory teams began to play football at dinner time. The most famous were the Dick, Kerr Ladies, workers at a factory in Preston. From 1917 they played matches that raised large sums for wounded soldiers. Their winger Lily Parr, who joined at fourteen, went on to score hundreds of goals.\n\nOn 5 December 1921, the Football Association declared the game 'quite unsuitable for females' and told its clubs not to let women use their grounds. No medical evidence was given. The ban lasted until 1971. Other countries had bans of their own: in Brazil, women were forbidden by law to play from 1941 to 1979, and in West Germany the football association kept women out from 1955 to 1970.\n\nThe Dick, Kerr Ladies went on playing on any field they could find, until 1965. When people say women's football is 'new' or 'catching up', this is what they leave out: it was stopped, on purpose, for two generations."
+    },
+    {
+     "type": "people",
+     "who": "Shanti Mullick, Oinam Bembem Devi, Ngangom Bala Devi, Manisha Kalyan and the Indian women's team",
+     "when": "1975 to today",
+     "where": "Bengal, Manipur, Punjab, Kerala and all over India",
+     "text": "Women in India organised their own football from 1975, under their own federation, because the national association took no part in it until the early 1990s. In January 1980 the Asian championship was held in Kozhikode, Kerala, and India finished as runners-up. They were runners-up again in 1983. Shanti Mullick of Bengal, a star of that team, became the first woman footballer to receive the Arjuna Award, in 1983.\n\nOinam Bembem Devi, born in Imphal in 1980, began training at a local club when she was eight and played for India from 1995 to 2016. People called her the Durga of Indian football. She received the Arjuna Award in 2017 and the Padma Shri in 2020, and now coaches. Manipur has won the national women's championship far more often than any other state, and often supplies a large part of the national team.\n\nNgangom Bala Devi, also from Manipur and India's highest scorer, signed for Rangers in Scotland in 2020, the first Indian woman to play as a professional in Europe. Manisha Kalyan from Punjab became in 2022 the first Indian to play in Europe's Champions League for women. In July 2025 India beat Thailand 2-1 to reach the 2026 Asian Cup, the first time the team had earned its place through qualifying matches. At the tournament in Australia in March 2026 they lost all three matches. India's national league for women is still young: its first season was played in 2016-17.",
+     "credit": "The women who ran the game from 1975 with no money from the national association, and the players of 1980 and 1983, are barely mentioned in histories of Indian football."
+    },
+    {
+     "type": "people",
+     "who": "Marta Vieira da Silva, and Sam Kerr",
+     "when": "Marta born 1986; Kerr born 1993",
+     "where": "Dois Riachos, Brazil; East Fremantle, Australia",
+     "text": "Marta grew up in a small, poor town in the dry north-east of Brazil, only a few years after it had become legal for women there to play. She learned in the street, usually the only girl among boys, and left home at fourteen to join a club far away in Rio de Janeiro. At the time of writing she has scored 17 goals at World Cups, more than any other player, woman or man, and has been named the world's best player six times.\n\nSam Kerr grew up playing Australian rules football and moved to soccer at twelve, when she could no longer play in the boys' teams. Her father was born in Kolkata, to an English father and an Indian mother who played basketball. Kerr became Australia's highest scorer and has been the leading scorer in leagues on three continents.",
+     "credit": "Both began in games that had no place for girls and found the gap. Neither had a women's professional league in her own country to aim for as a child."
+    },
+    {
+     "type": "know",
+     "title": "Football without sight, and other ways to play",
+     "text": "Blind football is played five a side on a small pitch with boards along the sides to keep the ball in. The ball has a rattle inside. The four outfield players all wear eyeshades, so that those who can see a little have no advantage. The goalkeeper can see, fully or partly, and stays in a small area. A guide stands behind the goal the team is attacking and calls directions. The crowd must stay silent during play, and cheer only when the ball is dead. A player going for the ball must say 'voy', which is Spanish for 'I am going'.\n\nYou felt how it works. With your eyes covered, the brain turns to the ears. Sound reaches one ear a tiny moment before the other and a little louder, and from that small difference the brain works out direction. Blind players build a map of the pitch from the rattle, the voices and the echo off the boards. Studies of blind people who find their way by sound show that parts of the brain normally used for seeing take on this work.\n\nBlind football has been in the Paralympic Games since 2004. Brazil won every men's gold until France won in Paris in 2024. In India the game is organised by the Indian Blind Football Federation, based in Kochi, Kerala, which runs a women's national team as well as a men's. India's women finished fourth at the first women's world championship, held in Birmingham, England, in 2023, and Kochi hosted the next one in 2025.\n\nThere are other forms too: amputee football, played on crutches, with goalkeepers who have one arm; football for players with cerebral palsy; powerchair football; and deaf football, where the referee uses a flag as well as a whistle. None of these is a lesser version. Each is football with a different problem to solve.",
+     "unit": "sci.sound.hearing"
+    },
+    {
+     "type": "history",
+     "title": "The street is a football school",
+     "when": "1930 to today",
+     "text": "Most of the world's football has never been played on a marked pitch. It is played in lanes, on beaches, on school verandahs and on the flat roofs of buildings, with rules the players make themselves: no hitting above the knee near the windows, the wall counts as a teammate, last goal wins when someone's mother calls. Small spaces and uneven teams force players to invent, and many of the greatest, Marta and I. M. Vijayan among them, learned there.\n\nIn 1930 a teacher in Montevideo, Uruguay, named Juan Carlos Ceriani wrote rules for a five-a-side game on a basketball court, for young people who had nowhere else to play. It became futsal. In Nagpur in 2001 the teacher Vijay Barse, having watched children kick a broken bucket about in the rain, started a tournament for children from the city's poorest neighbourhoods, which grew into the organisation Slum Soccer. In villages near Ranchi in Jharkhand, girls in the Yuwa programme have played in their own teams since 2009, and older girls coach the younger ones."
+    },
+    {
+     "type": "open",
+     "q": "Should women's and men's World Cups pay the same prize money?",
+     "views": [
+      {
+       "who": "The players of the United States women's team",
+       "view": "They took their own federation to court for equal pay, and in 2022 won an agreement that pays the women's and men's national teams on the same terms, with World Cup prize money shared between them."
+      },
+      {
+       "who": "FIFA",
+       "view": "The prize fund for the 2023 Women's World Cup was about a quarter of the fund for the men's tournament of 2022. FIFA has said it aims for equal prize money, and that the men's tournament currently earns far more."
+      },
+      {
+       "who": "Historians of the women's game",
+       "view": "The gap in earnings is not natural. Women's football drew huge crowds before it was banned for fifty years, and it has had far less money put into it since. You cannot hold a runner back and then point out that she is behind."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a page for a footballer who is seldom remembered: one of the women of 1980, a blind footballer, a player from your own state, or an older person you know. Draw them. Write three true things about them and one question you would ask them. Then write what you learned from playing by ear.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "game",
+   "n": 12,
+   "title": "Your own game, your own league",
+   "question": "Can I design a fair game, referee it, and keep its table and its numbers?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every session so far has given you something a game designer needs. You know how a ball flies and bounces, what grip and a bump do, where the good shooting angles are, how to count chances, how a body tires, how eyes and ears work, and that people have always changed the rules to fit their space and their players. Now you put it together: you invent a small-sided game, run a league of it, and referee. A league needs one more piece of maths, the table.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 72,
+      "items": [
+       [
+        "paper",
+        "M14 10H116V62H14Z"
+       ],
+       [
+        "thin",
+        "M65 10V62M58 36A7 7 0 1 0 72 36A7 7 0 1 0 58 36Z"
+       ],
+       [
+        "dark",
+        "M14 28V44M116 28V44"
+       ],
+       [
+        "fill",
+        "M37.5 26A2.5 2.5 0 1 0 42.5 26A2.5 2.5 0 1 0 37.5 26ZM43.5 46A2.5 2.5 0 1 0 48.5 46A2.5 2.5 0 1 0 43.5 46ZM27.5 38A2.5 2.5 0 1 0 32.5 38A2.5 2.5 0 1 0 27.5 38Z"
+       ],
+       [
+        "soft",
+        "M87.5 26A2.5 2.5 0 1 0 92.5 26A2.5 2.5 0 1 0 87.5 26ZM81.5 46A2.5 2.5 0 1 0 86.5 46A2.5 2.5 0 1 0 81.5 46ZM97.5 38A2.5 2.5 0 1 0 102.5 38A2.5 2.5 0 1 0 97.5 38Z"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        6,
+        "your pitch"
+       ],
+       [
+        34,
+        56,
+        "3"
+       ],
+       [
+        96,
+        56,
+        "3"
+       ],
+       [
+        65,
+        70,
+        "your rules"
+       ]
+      ],
+      "caption": "A small pitch seen from above with a halfway line, a small goal at each end, and three players on each side."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Design it, play it, referee it",
+     "need": "A soft ball, markers for goals and corners, your football book, a pencil, and at least three people. With only two or three of you, each person is a 'team' of one and you play one against one.",
+     "steps": [
+      {
+       "t": "Choose your space and pace it out. Write its length and width in steps. Decide the goal width. Remember session 5: a narrow goal makes the shooting angle small from everywhere, a wide one makes scoring too easy."
+      },
+      {
+       "t": "Write your rules, no more than eight. Decide: how many a side, how long a match, how the ball comes back into play, whether there is a keeper, what counts as a foul, and at least one rule of your own invention. Two rules are fixed: soft ball only, and no heading."
+      },
+      {
+       "t": "Make three or four teams and give them names. Draw up the fixture list so that every team plays every other team once."
+      },
+      {
+       "t": "Play the league. Take turns as referee. The referee keeps the time, decides, explains each decision in one sentence, and writes the score. Nobody argues with the referee during the match. Afterwards, anybody may say what they would change."
+      },
+      {
+       "t": "During each match, someone keeps a stats sheet: shots, goals, and from where. After the last match, fill in the table."
+      }
+     ],
+     "record": [
+      {
+       "k": "teamsN",
+       "label": "Number of teams in your league",
+       "unit": "teams"
+      },
+      {
+       "k": "matchesN",
+       "label": "Matches played",
+       "unit": "matches"
+      },
+      {
+       "k": "champ",
+       "label": "Team at the top of your table",
+       "unit": ""
+      },
+      {
+       "k": "champPts",
+       "label": "Their points",
+       "unit": "points"
+      },
+      {
+       "k": "shotsAll",
+       "label": "All shots in the league",
+       "unit": "shots"
+      },
+      {
+       "k": "goalsAll",
+       "label": "All goals in the league",
+       "unit": "goals"
+      }
+     ],
+     "safety": "Soft ball, open space, no heading, no sliding tackles, water at hand, and stop for anyone who is hurt."
+    },
+    {
+     "type": "predict",
+     "q": "Four teams each play every other team once. How many matches is that?",
+     "options": [
+      "16",
+      "12",
+      "6"
+     ],
+     "answer": 2,
+     "why": "Six. The first team plays 3 matches. The second has already played the first, so it has 2 new ones. The third has 1 new one. The fourth has none left: 3 + 2 + 1 = 6. If you said 12, you counted every match twice, once for each team in it. If you said 16, you also let each team play itself."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Teams in the league, each playing every other once",
+      "min": 2,
+      "max": 20,
+      "start": 4,
+      "unit": "teams",
+      "show": [
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "2 teams: 1 match. 3 teams: 3 matches. 4 teams: 6 matches."
+       },
+       {
+        "at": [
+         5,
+         8
+        ],
+        "say": "5 teams: 10. 6 teams: 15. 7 teams: 21. 8 teams: 28 matches."
+       },
+       {
+        "at": [
+         9,
+         12
+        ],
+        "say": "9 teams: 36. 10 teams: 45. 11 teams: 55. 12 teams: 66 matches."
+       },
+       {
+        "at": [
+         13,
+         20
+        ],
+        "say": "14 teams: 91. 16 teams: 120. 18 teams: 153. 20 teams: 190 matches, or 380 if everyone plays everyone twice, home and away."
+       }
+      ]
+     },
+     "do": "Slide the number of teams up one at a time. Before you read the answer, work it out: the number of teams, times one less than that, divided by 2.",
+     "see": "Each extra team adds more matches than the one before: the totals go 1, 3, 6, 10, 15. A league of 20 needs 190 matches for one round, which is why a big league lasts most of a year."
+    },
+    {
+     "type": "know",
+     "title": "How a table decides",
+     "text": "A league table turns a pile of results into an order. In almost every league today, a win is worth 3 points, a draw 1 point, and a loss nothing. The team with the most points is top.\n\nWhen two teams have the same points, a tie-breaker is needed, and here leagues differ. Many use goal difference first: goals scored minus goals let in. Others first look at the result of the match between the two teams. Decide yours before you start, and write it in your rules. Changing a rule after you see who it helps is not fair, and everyone knows it.\n\nGoal difference can go below zero. A team that has scored 4 and let in 7 has a goal difference of 4 − 7, which is 3 below zero, written −3. Numbers below zero are called negative numbers. On a number line they sit to the left of zero, and −1 is higher than −3, just as owing one rupee is better than owing three.\n\nA table is honest about what it measures and silent about the rest. It cannot show a team that played beautifully and lost, a referee's mistake, or a side that was missing its best player. Your stats sheet shows a little more. Remember session 6: over six matches, chance still has a loud voice.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M8 16H122M8 30H122M8 44H122M8 58H122M44 6V72M60 6V72M76 6V72M92 6V72M108 6V72"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        12,
+        "Team"
+       ],
+       [
+        52,
+        12,
+        "W"
+       ],
+       [
+        68,
+        12,
+        "D"
+       ],
+       [
+        84,
+        12,
+        "L"
+       ],
+       [
+        100,
+        12,
+        "GD"
+       ],
+       [
+        115,
+        12,
+        "Pts"
+       ],
+       [
+        26,
+        26,
+        "Kites"
+       ],
+       [
+        52,
+        26,
+        "2"
+       ],
+       [
+        68,
+        26,
+        "1"
+       ],
+       [
+        84,
+        26,
+        "0"
+       ],
+       [
+        100,
+        26,
+        "+4"
+       ],
+       [
+        115,
+        26,
+        "7"
+       ],
+       [
+        26,
+        40,
+        "Tigers"
+       ],
+       [
+        52,
+        40,
+        "2"
+       ],
+       [
+        68,
+        40,
+        "0"
+       ],
+       [
+        84,
+        40,
+        "1"
+       ],
+       [
+        100,
+        40,
+        "+1"
+       ],
+       [
+        115,
+        40,
+        "6"
+       ],
+       [
+        26,
+        54,
+        "Stars"
+       ],
+       [
+        52,
+        54,
+        "1"
+       ],
+       [
+        68,
+        54,
+        "1"
+       ],
+       [
+        84,
+        54,
+        "1"
+       ],
+       [
+        100,
+        54,
+        "−1"
+       ],
+       [
+        115,
+        54,
+        "4"
+       ],
+       [
+        26,
+        68,
+        "Waves"
+       ],
+       [
+        52,
+        68,
+        "0"
+       ],
+       [
+        68,
+        68,
+        "0"
+       ],
+       [
+        84,
+        68,
+        "3"
+       ],
+       [
+        100,
+        68,
+        "−4"
+       ],
+       [
+        115,
+        68,
+        "0"
+       ]
+      ],
+      "caption": "A league table for four teams with columns for wins, draws, losses, goal difference and points. Kites are top with 7 points and Waves are last with none."
+     },
+     "unit": "math.number-sense.comparing-ordering"
+    },
+    {
+     "type": "math",
+     "title": "Filling in the table",
+     "text": "Points = wins × 3 + draws. Goal difference = goals for − goals against. Check the table in the picture as you go: every win in one row must be a loss in another, and all the goal differences must add up to zero.",
+     "worked": [
+      {
+       "t": "Kites won 2, drew 1, lost 0.",
+       "eq": "2 × 3 + 1 = 7 points"
+      },
+      {
+       "t": "Tigers won 2 and lost 1.",
+       "eq": "2 × 3 + 0 = 6 points"
+      },
+      {
+       "t": "Stars scored 5 and let in 6.",
+       "eq": "5 − 6 = −1"
+      },
+      {
+       "t": "Check: wins and losses in the whole table.",
+       "eq": "2 + 2 + 1 + 0 = 5 wins, and 0 + 1 + 1 + 3 = 5 losses"
+      },
+      {
+       "t": "Check: draws must be an even number, because each drawn match gives a draw to two teams.",
+       "eq": "1 + 0 + 1 + 0 = 2"
+      },
+      {
+       "t": "Check: goal differences add up to zero, because every goal for one team is a goal against another.",
+       "eq": "4 + 1 − 1 − 4 = 0"
+      },
+      {
+       "t": "Six matches: 5 were won and 1 was drawn.",
+       "eq": "5 + 1 = 6"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You had {teamsN} teams. How many matches should there be? You played {matchesN}. Do they agree?",
+       "a": "Teams × (teams − 1) ÷ 2. For 3 teams it is 3, for 4 teams 6, for 5 teams 10.",
+       "hint": "Or add: for 4 teams, 3 + 2 + 1."
+      },
+      {
+       "q": "Add up all the points in the picture's table. A won match gives out 3 points in all and a drawn match 2. Does the total fit 5 wins and 1 draw?",
+       "a": "7 + 6 + 4 + 0 = 17, and 5 × 3 + 1 × 2 = 17. It fits.",
+       "hint": "3 for each won match, 1 + 1 for each draw."
+      },
+      {
+       "q": "In your league there were {goalsAll} goals from {shotsAll} shots. About what fraction of shots were goals? How does that compare with your penalty fraction from session 6?",
+       "a": "Goals ÷ shots. In open play far fewer shots go in than from penalties, because of angles, defenders and hurry. One goal in every five or six shots would be high for a real match.",
+       "hint": "Smaller ÷ bigger."
+      },
+      {
+       "q": "Under the old rule a win was worth 2 points. Work out the picture's table with 2 for a win. Does the order change?",
+       "a": "Kites 5, Tigers 4, Stars 3, Waves 0. The order stays the same here, but the gaps shrink. With other results the order can change, which is why the rule matters.",
+       "hint": "Wins × 2 + draws."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Leagues, three points and coloured cards",
+     "when": "1888 to 1981",
+     "text": "For its first twenty-five years, organised football had cups and friendly matches but no leagues, and clubs never knew how many games they would get. In 1888 William McGregor, a shopkeeper from Scotland who helped to run a club in Birmingham, wrote to other clubs proposing that twelve of them play each other home and away through a season. That was the first football league. Kolkata had a league of its own by 1898, among the oldest in Asia.\n\nA win was worth 2 points for nearly a century. In 1981 the English league raised it to 3, on the urging of the former player and broadcaster Jimmy Hill, to make teams try to win instead of settling for a draw. The World Cup followed in 1994, and now nearly every league uses it.\n\nThe yellow and red cards you may use as referee were thought up by the English referee Ken Aston. After a 1966 World Cup match in which a player and a referee had no language in common and the player did not understand that he had been sent off, Aston, waiting at a traffic light, saw the answer: yellow for 'careful', red for 'stop'. Cards were first used at the 1970 World Cup. In 2022 Stéphanie Frappart of France, with Neuza Back of Brazil and Karen Díaz Medina of Mexico running the lines, became the first all-women team to referee a match at the men's World Cup."
+    },
+    {
+     "type": "open",
+     "q": "Did three points for a win make football more attacking?",
+     "views": [
+      {
+       "who": "Jimmy Hill and the league officials who brought it in",
+       "view": "Yes. A draw became worth much less than half a win, so teams have more reason to push for a goal late in a level match."
+      },
+      {
+       "who": "Luis Garicano and Ignacio Palacios-Huerta, economists who studied the Spanish league before and after the change",
+       "view": "Not simply. They found that teams attacked more when level, but once ahead they defended harder and fouled more to protect the bigger prize, and the number of goals did not rise."
+      },
+      {
+       "who": "You, as a league organiser",
+       "view": "You have a league and a table. You could play it once with 2 points for a win and once with 3, and see what your own players do. Small numbers, as you know, but a real test."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The rules page. Give your game a name. Draw the pitch from above with its measurements in steps and the goal width. Write your rules, numbered, with your own invented rule marked with a star. Underneath write the tie-breaker, and one rule you would change after playing and why.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The stats page. Draw the final league table with columns for played, won, drawn, lost, goals for, goals against, goal difference and points, and run the three checks from the maths. Add a bar graph of goals by each team, the fraction of shots that became goals, and a referee's report: your hardest decision and how you explained it. This is the last page of your football book. Sign it and date it.",
+     "kind": "measure"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Football Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: the path of a spinning paper tube, bounce heights and the fraction that comes back, throw-in distances at three angles, a grip table, coin collisions, a penalty area drawn to scale with shooting angles measured by thread, a tally and bar graph of their own twenty penalties, a pulse graph, their reaction time, the edges and corners of a football counted by reasoning, a timeline of kicking games with an older person's memories written down, a page for a footballer who is seldom remembered, and one real thing they made at the end: a small-sided game of their own design, with its rules, the league table they kept and checked, and their report as referee. They also have a list of questions that science and history have not yet settled."
+ }
+}

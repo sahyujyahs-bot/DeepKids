@@ -1,0 +1,156 @@
+{
+ "unit": "sci.order-chaos.counting-ways.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A bus can go from Tambaram to Guindy by 3 different roads, and from Guindy to Adyar by 4 different roads. How many different ways are there to travel from Tambaram to Adyar by way of Guindy?",
+    "why": "Each of the 3 roads to Guindy can be followed by any of the 4 roads on. That is 3 × 4 = 12. If you chose 7, you added the choices, which is what we do when only one leg is chosen.",
+    "outcome": 0,
+    "opts": [
+     "7",
+     "12",
+     "16",
+     "24"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A class of 8 children must send a pair to a quiz. How many different pairs are possible?",
+    "why": "8 × 7 = 56 if the order of choosing mattered. A pair is the same pair either way round, so every pair was counted twice: 56 ÷ 2 = 28.",
+    "outcome": 2,
+    "opts": [
+     "16",
+     "56",
+     "28",
+     "14"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "A magazine says: 'Pingala invented the binary numbers used by computers.' Which reply is fairest?",
+    "why": "Pingala gave a true system for listing patterns of two kinds, the first known, made for poetry. Writing numbers that way and calculating with them came later. The link to computers is a likeness that later readers noticed.",
+    "outcome": 3,
+    "opts": [
+     "He ordered patterns of two kinds in a fixed order, but did not do arithmetic with them",
+     "He did invent them, exactly as computers use them",
+     "He never studied patterns of two kinds",
+     "Nobody before Europe used patterns of two kinds"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A drop of ink spreads in a glass of water and never gathers into a drop again. Which counting idea explains this best?",
+    "why": "The gathered arrangements exist, but they are far, far fewer than the spread-out ones. With so many molecules, the spread look covers nearly all the arrangements, so that is what turns up.",
+    "outcome": 4,
+    "opts": [
+     "Ink is pushed away by water",
+     "Ink gathers again only when it is watched",
+     "Ink prefers the corners",
+     "Nearly all arrangements look evenly spread, and the gathered ones are a vanishing share"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Anil's password is 8 small letters. Rani's is 12 small letters. Whose password has more possibilities, and by about how much?",
+    "why": "Each extra place multiplies the count by 26. Four extra places multiply it by 26 × 26 × 26 × 26, which is 4,56,976. If you chose 4 times, you added places and did not multiply.",
+    "outcome": 0,
+    "opts": [
+     "They have the same number",
+     "Anil's, 4 times as many",
+     "Rani's, about 4 and a half lakh times as many",
+     "Rani's, 4 times as many"
+    ],
+    "a": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A drawer of kolams may choose from 4 moves at each of 6 dots. About how many different move-lists are possible, before dropping those that do not close into a loop?",
+    "why": "Each of the 6 dots has 4 choices, so 4 × 4 × 4 × 4 × 4 × 4 = 4,096. If you chose 24, you multiplied 4 by 6, which counts the moves and not the places.",
+    "outcome": 1,
+    "opts": [
+     "4,096",
+     "24",
+     "1,296",
+     "10"
+    ],
+    "a": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A photograph of a plain blue sky makes a small computer file, and a photograph of gravel makes a large one. Why?",
+    "why": "A tidy picture can be described in a few words, so its file is small. Gravel has no short description, so you must list almost all of it. This is the idea of 'tidy' as 'briefly describable'.",
+    "outcome": 4,
+    "opts": [
+     "Gravel has a short description",
+     "The blue sky can be described briefly, and gravel has no short description",
+     "Files are sorted by colour",
+     "The sky is brighter"
+    ],
+    "a": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Which shuffle needs the most rounds to mix a pack of 52 cards?",
+    "why": "In the overhand shuffle clumps of cards stay together, so the old order fades very slowly. The riffle works fast because it weaves the two halves together.",
+    "outcome": 5,
+    "opts": [
+     "The riffle shuffle, which needs about 7",
+     "They all need exactly 7",
+     "Spreading the cards and swirling them, which needs about a minute",
+     "The overhand shuffle, which needs thousands of rounds"
+    ],
+    "a": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Points are only a tally of who found which pattern. The first players have a better chance, because many new patterns are still waiting early on, so nobody wins or loses a prize: the whole family wins together when all 13 are found. Playing alone, count the tosses you needed to find all 13."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Use three wheels of 26 letters and one wheel of 10 digits: 26 × 26 × 26 × 10 = 1,75,760 codes."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Use 4 wheels of 20 symbols each, such as 10 digits and 10 small pictures: 20 × 20 × 20 × 20 = 1,60,000 codes."
+  }
+ ]
+}

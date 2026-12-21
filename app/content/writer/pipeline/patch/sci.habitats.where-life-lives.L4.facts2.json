@@ -1,0 +1,32 @@
+{
+ "unit": "sci.habitats.where-life-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The new kinds on islands often share one feature, and it is a loss. Flying costs a bird a great deal of food. On the mainland, flying pays, because it saves a bird from cats, foxes and snakes. On an island that no such hunter has reached, a bird who flies less and nests on the ground can do just as well. Over many generations, wings shrink. The dodo of Mauritius was a flightless bird less than one metre tall. DNA shows that dodos belonged to the pigeon family. Their closest living relative is the Nicobar pigeon of India's Nicobar Islands and nearby coasts. Dodos had never met a hunter on land. When sailors, dogs, pigs and rats arrived, the dodos did not flee. The last dodos died within about a hundred years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.who",
+   "value": "Georges-Louis Leclerc, Comte de Buffon, in France about 1761"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many naturalists in Europe held one idea. All animals had spread out from a single place, and each had settled in the climate that suited them. In the 1700s Carl Linnaeus pictured that place as one high mountain on an island. The idea was believable, because camels do live in deserts and reindeer in snow. Then explorers' reports piled up. About 1761 the Comte de Buffon pointed out that the hot lands of Africa and America share a climate and almost no animals. Climate could not be the whole answer. In the 1850s Alfred Russel Wallace spent eight years in the islands of Indonesia and Malaysia, with a young Malay man named Ali as his chief collector. Between Bali and Lombok they found the birds change completely across a narrow strait. Wallace reasoned that the history of the land and sea, and not the climate, had drawn that line. In 1912 Alfred Wegener said that whole continents had moved. Geologists rejected this until the 1950s and 1960s, when Marie Tharp's maps of the ocean floor showed where the sea bed was splitting. In 1967 Robert MacArthur and Edward O. Wilson added the mathematics of islands."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Buffon's statement dated 1761 (the usual date given for 'Buffon's law', Histoire Naturelle volume 9). Three searches on 10 Dec 2026 (two web searches and an encyclopedia lookup) did not surface a source for the year, so the unit now says 'about 1761'. Linnaeus's mountain island is confirmed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 21 confirmed, 0 corrected, 2 softened, 1 left. Softened: the dodo is now 'less than one metre tall' (sources give 0.6 to 1 metre) and Buffon's date is 'about 1761'. Note for a later writer: wallabies in New Zealand now number more than ten lakh, not thousands; the unit gives no number."
+  }
+ ]
+}

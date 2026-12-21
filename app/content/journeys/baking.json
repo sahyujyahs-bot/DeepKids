@@ -1,0 +1,3166 @@
+{
+ "id": "baking",
+ "name": "Baking",
+ "for": [
+  "Cooking & Food"
+ ],
+ "match": [
+  "baking",
+  "bake",
+  "cake",
+  "bread",
+  "pancake",
+  "biscuit",
+  "oven",
+  "dough"
+ ],
+ "about": "Twelve sittings that take a child who loves baking through everything inside a batter and a dough: the gas that puffs a pancake, how to tell a real chemical change from a look-alike, gluten and yeast, the holes in a crumb, what each ingredient does, how heat reaches the middle, the fractions and ratios of a recipe, the first bakers and the people who bake before dawn, and what bread does in a body. Nearly everything is made on a tawa or in a steamer, so no oven is needed, and a grown-up baking partner does every step with a flame, steam or hot pan while the child measures, mixes, times and records.",
+ "sessions": [
+  {
+   "id": "puff",
+   "n": 1,
+   "title": "Why a pancake puffs",
+   "question": "A flat spoon of batter lands on the tawa and grows thick and soft. Who blew it up?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Next time someone makes a pancake, a dhokla, a soft appam or an uthappam, watch the wet batter for a minute. Small bubbles appear in the top, grow, and pop, and each leaves a little hole. Nobody stirred those bubbles in just then. Something inside the batter is making a gas. Today you make that gas yourself, in a glass, with two things from the kitchen shelf.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 52Q60 30 106 52V58H14Z"
+       ],
+       [
+        "dark",
+        "M8 58H112V62H8Z"
+       ],
+       [
+        "thin",
+        "M31.5 48A2.5 2.5 0 1 0 36.5 48A2.5 2.5 0 1 0 31.5 48ZM45.5 43A2.5 2.5 0 1 0 50.5 43A2.5 2.5 0 1 0 45.5 43ZM59.5 41A2.5 2.5 0 1 0 64.5 41A2.5 2.5 0 1 0 59.5 41ZM73.5 44A2.5 2.5 0 1 0 78.5 44A2.5 2.5 0 1 0 73.5 44ZM85.5 49A2.5 2.5 0 1 0 90.5 49A2.5 2.5 0 1 0 85.5 49Z"
+       ],
+       [
+        "soft",
+        "M39.6 50A1.4 1.4 0 1 0 42.4 50A1.4 1.4 0 1 0 39.6 50ZM54.6 47A1.4 1.4 0 1 0 57.4 47A1.4 1.4 0 1 0 54.6 47ZM68.6 48A1.4 1.4 0 1 0 71.4 48A1.4 1.4 0 1 0 68.6 48ZM80.6 51A1.4 1.4 0 1 0 83.4 51A1.4 1.4 0 1 0 80.6 51Z"
+       ],
+       [
+        "fill",
+        "M40 78L44 68L48 78ZM56 78L60 68L64 78ZM72 78L76 68L80 78Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        24,
+        "bubbles pop, holes stay"
+       ],
+       [
+        100,
+        70,
+        "tawa"
+       ]
+      ],
+      "caption": "A pancake cooking on a tawa over a flame. Bubbles show in the wet top of the pancake. Some have popped and left small holes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make the gas in a glass",
+     "need": "Three clear glasses or steel tumblers, cooking soda (baking soda), a lemon or a spoon of vinegar, a spoon of curd, water, a teaspoon. A plate underneath, because one glass may froth over.",
+     "steps": [
+      {
+       "t": "Pour two fingers of plain water into the first glass. In the second, squeeze half a lemon into two fingers of water. In the third, stir a big spoon of curd into two fingers of water.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M12 30H34L32 70H14Z"
+         ],
+         [
+          "paper",
+          "M49 30H71L69 70H51Z"
+         ],
+         [
+          "paper",
+          "M86 30H108L106 70H88Z"
+         ],
+         [
+          "soft",
+          "M13 52H33L32 70H14Z"
+         ],
+         [
+          "soft",
+          "M50 52H70L69 70H51Z"
+         ],
+         [
+          "soft",
+          "M87 52H107L106 70H88Z"
+         ]
+        ],
+        "text": [
+         [
+          23,
+          24,
+          "water"
+         ],
+         [
+          60,
+          24,
+          "lemon"
+         ],
+         [
+          97,
+          24,
+          "curd"
+         ]
+        ],
+        "caption": "Three glasses in a row, each with a little liquid: plain water, lemon water and curd water."
+       }
+      },
+      {
+       "t": "Guess first: which glass will fizz the most when soda goes in? Say your guess aloud."
+      },
+      {
+       "t": "Drop a quarter teaspoon of soda into each glass, one at a time. Do not stir. Watch from the side and listen with your ear near the glass."
+      },
+      {
+       "t": "When the lemon glass goes quiet, add one more pinch of soda. Does the fizz start again? Keep adding pinches until a pinch does nothing. Count the pinches."
+      },
+      {
+       "t": "Smell each glass. Do not drink them: soda water tastes soapy and too much upsets a stomach."
+      }
+     ],
+     "record": [
+      {
+       "k": "fizzMost",
+       "label": "The glass that fizzed most (water, lemon or curd)",
+       "unit": ""
+      },
+      {
+       "k": "pinches",
+       "label": "Extra pinches of soda before the lemon glass stopped fizzing",
+       "unit": "pinches"
+      }
+     ],
+     "safety": "Nothing here is hot or sharp. Keep soda away from eyes, and do not drink the glasses."
+    },
+    {
+     "type": "predict",
+     "q": "Why did the plain-water glass hardly fizz at all?",
+     "options": [
+      "The soda was too old",
+      "Soda needs something sour to meet before the gas is made",
+      "Water is too cold"
+     ],
+     "answer": 1,
+     "why": "Soda needs something sour. In plain water soda only dissolves, with perhaps a bubble or two. The gas is made when soda meets an acid, which is the family of sour things: lemon juice, curd, buttermilk, vinegar, tamarind. 'Too old' is a fair guess, because old soda does grow weak, and cooks test a tin exactly the way you just did: a pinch in lemon water. If nothing fizzes, the tin is finished."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 30H110V70H10Z"
+       ],
+       [
+        "dark",
+        "M6 70H114V74H6Z"
+       ],
+       [
+        "thin",
+        "M28 62A2 2 0 1 0 32 62A2 2 0 1 0 28 62Z"
+       ],
+       [
+        "thin",
+        "M49.5 64A2.5 2.5 0 1 0 54.5 64A2.5 2.5 0 1 0 49.5 64Z"
+       ],
+       [
+        "thin",
+        "M72 62A2 2 0 1 0 76 62A2 2 0 1 0 72 62Z"
+       ],
+       [
+        "thin",
+        "M91.5 64A2.5 2.5 0 1 0 96.5 64A2.5 2.5 0 1 0 91.5 64Z"
+       ],
+       [
+        "red",
+        "M40.8 60A1.2 1.2 0 1 0 43.2 60A1.2 1.2 0 1 0 40.8 60Z"
+       ],
+       [
+        "red",
+        "M82.8 60A1.2 1.2 0 1 0 85.2 60A1.2 1.2 0 1 0 82.8 60Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M30 62L28 34",
+        "dur": 4,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M52 64L55 34",
+        "dur": 5,
+        "loop": true
+       },
+       {
+        "item": 4,
+        "path": "M74 62L72 34",
+        "dur": 3.5,
+        "loop": true
+       },
+       {
+        "item": 5,
+        "path": "M94 64L96 34",
+        "dur": 4.5,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 6,
+        "dur": 1.5
+       },
+       {
+        "item": 7,
+        "dur": 1.5
+       }
+      ],
+      "caption": "A slice through pancake batter on a hot tawa. Red dots are the places where soda meets something sour. Bubbles of gas form there, swell and rise through the batter to the top."
+     },
+     "do": "Watch one bubble from the bottom to the top. Then look at a real pancake or dosa and find the holes the bubbles left.",
+     "see": "The gas is made inside the batter, everywhere at once, wherever a grain of soda meets a little acid. Each bubble pushes the batter around itself outward. Thousands of them together lift the whole pancake.",
+     "wish": "A cross-section of batter on a tawa. Grains of soda (dots) meet drops of acid (another colour); at each meeting a small bubble appears, grows as it warms and rises; some bubbles pop at the top and leave a hole; the whole batter slowly gets taller. A slider for 'how much soda' would be ideal: none (stays flat), right amount (rises), too much (rises, then turns yellowish with a 'soapy' label)."
+    },
+    {
+     "type": "know",
+     "title": "A new gas, made on the spot",
+     "text": "Cooking soda has a longer name: sodium bicarbonate. In Tamil homes the tin may be called appa soda, in Hindi khane ka soda. Soda is a base, the opposite family to acids. If you did the Cooking journey, you met both families when turmeric turned red.\n\nWhen a base and an acid meet in water, they change each other. Soda and lemon juice become three new things: water, a kind of salt that stays dissolved, and a gas called carbon dioxide. Carbon dioxide is the same gas that you breathe out and that fizzes in a soda bottle. The gas was not hiding in the powder like air in a balloon. The gas was made, right there, out of the soda and the acid.\n\nYour pinch count shows something more. Each pinch of soda used up some of the lemon's acid. When the acid was all gone, more soda could do nothing. A recipe has to match the two: enough acid for the soda, enough soda for the acid.\n\nThis is why batters raised with soda nearly always hold something sour: curd in dhokla and in many eggless cakes, buttermilk in pancakes, lemon or a fruit salt in instant rava idli. Jaggery and honey are a little acid too.",
+     "unit": "sci.chemistry.acids-and-bases"
+    },
+    {
+     "type": "know",
+     "title": "Baking powder, and why too much soda tastes of soap",
+     "text": "Baking powder is soda that carries its own acid. In the tin, cooking soda is mixed with a dry, powdered acid and a little starch that keeps both dry. Dry, the two cannot reach each other. Add water and they meet. So baking powder works even in a batter with nothing sour in it. Many baking powders are 'double acting': they hold two acids, one that works as soon as the batter is wet and one that waits for the heat of the pan.\n\nFruit salt, the fizzy powder many families add to dhokla and rava idli batter, works the same way: soda with a dry form of the acid that makes lemons sour.\n\nWhat if there is soda and no acid? Heat can break soda up by itself, above about 80 degrees, and that also gives some carbon dioxide. But what is left behind is washing soda, a stronger base, which tastes bitter and soapy. Left-over base also turns turmeric from yellow to red, the very change from the Cooking journey. If you have ever seen red spots in a yellow dhokla or a reddish, soapy bhatura, you have seen too much soda and not enough acid.\n\nSo the rule cooks follow is: soda needs an acid partner, baking powder brings its own, and more is not better.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 20H54V60H10Z"
+       ],
+       [
+        "paper",
+        "M66 20H110V60H66Z"
+       ],
+       [
+        "red",
+        "M19 34A3 3 0 1 0 25 34A3 3 0 1 0 19 34ZM33 46A3 3 0 1 0 39 46A3 3 0 1 0 33 46ZM41 32A3 3 0 1 0 47 32A3 3 0 1 0 41 32Z"
+       ],
+       [
+        "red",
+        "M75 34A3 3 0 1 0 81 34A3 3 0 1 0 75 34ZM91 48A3 3 0 1 0 97 48A3 3 0 1 0 91 48Z"
+       ],
+       [
+        "fill",
+        "M83 32A3 3 0 1 0 89 32A3 3 0 1 0 83 32ZM97 36A3 3 0 1 0 103 36A3 3 0 1 0 97 36ZM77 50A3 3 0 1 0 83 50A3 3 0 1 0 77 50Z"
+       ],
+       [
+        "thin",
+        "M88.5 40A1.5 1.5 0 1 0 91.5 40A1.5 1.5 0 1 0 88.5 40ZM102.5 50A1.5 1.5 0 1 0 105.5 50A1.5 1.5 0 1 0 102.5 50ZM72.5 42A1.5 1.5 0 1 0 75.5 42A1.5 1.5 0 1 0 72.5 42Z"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        14,
+        "soda"
+       ],
+       [
+        88,
+        14,
+        "baking powder"
+       ],
+       [
+        32,
+        68,
+        "needs an acid"
+       ],
+       [
+        88,
+        68,
+        "soda + dry acid"
+       ]
+      ],
+      "caption": "Two tins. The soda tin holds only soda. The baking powder tin holds soda, grains of a dry acid and a little starch between them."
+     }
+    },
+    {
+     "type": "math",
+     "title": "How much raising for how much flour?",
+     "text": "Many recipes use about 1 teaspoon of baking powder for each cup of flour. Soda is roughly three to four times as strong, so a recipe with curd or buttermilk uses only about a quarter teaspoon of soda for each cup of flour. These are cooks' rules of thumb, not laws, and recipes differ.",
+     "worked": [
+      {
+       "t": "Baking powder for 3 cups of flour.",
+       "eq": "3 × 1 = 3 teaspoons"
+      },
+      {
+       "t": "Soda for 2 cups of flour, in a curd batter.",
+       "eq": "2 × ¼ = ½ teaspoon"
+      },
+      {
+       "t": "Soda for 4 cups.",
+       "eq": "4 × ¼ = 1 teaspoon"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A dhokla recipe uses 3 cups of besan and has curd in the batter. About how much soda?",
+       "a": "3 × ¼ = ¾ teaspoon.",
+       "hint": "Three quarters, one for each cup."
+      },
+      {
+       "q": "Your lemon glass stopped fizzing after {pinches} extra pinches. If you had squeezed a whole lemon and not half, about how many pinches would it have taken?",
+       "a": "About twice as many: twice the acid can use up twice the soda.",
+       "hint": "Twice the lemon, twice the acid."
+      },
+      {
+       "q": "A cake recipe has 2 cups of flour, no curd, no lemon, and says '2 teaspoons soda'. What is likely to go wrong?",
+       "a": "There is no acid for the soda to meet, and 2 teaspoons is far too much. The cake will taste soapy. The recipe probably meant baking powder.",
+       "hint": "What does soda need to meet?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Elizabeth Bird and Alfred Bird; Eben Horsford",
+     "when": "Bird's powder 1843; Horsford's patent 1856",
+     "where": "Birmingham, England; Massachusetts, USA",
+     "text": "Before powders, a cake or loaf was raised by yeast, by beaten eggs, or by a batter left to ferment, as idli and appam batters still are. Elizabeth Bird of Birmingham could eat neither eggs nor yeast without falling ill. Her husband Alfred, a chemist who kept a shop, mixed soda with a dry acid for her in 1843 so that she could have bread and cake. That mixture was one of the first baking powders. He made an egg-free custard powder for her too.\n\nIn America Eben Horsford, a chemistry professor, patented a different dry acid for the job in 1856. A baking powder tin today still follows the same plan: a base, a dry acid, and starch to keep them apart.",
+     "credit": "Elizabeth Bird is the reason the powder exists, and she is usually left out of the story. Cooks had also used base-rich salts to lighten doughs long before: the papad khar and sajji khar of western India, and the ash water used in parts of the Northeast, come from that older knowledge, kept mostly by women whose names were not written down."
+    },
+    {
+     "type": "open",
+     "q": "Is a batter raised overnight by microbes better than one raised in a minute by soda?",
+     "views": [
+      {
+       "who": "Many idli, dosa and appam makers",
+       "view": "Yes. Fermenting gives a sour, deep taste that soda cannot give, and instant mixes taste flat beside it."
+      },
+      {
+       "who": "Food scientists who measure grains before and after fermenting",
+       "view": "Fermenting does change the food: microbes break down a substance in grains and dals called phytic acid, which otherwise holds on to iron and zinc, so the body can take up more of those minerals. Soda does not do this."
+      },
+      {
+       "who": "Cooks short of time, and families in cold places where batter is slow to rise",
+       "view": "Soda and fruit salt make a soft dhokla or rava idli in twenty minutes with no planning the night before. Both ways are real cooking."
+      },
+      {
+       "who": "What is not settled",
+       "view": "How much the extra minerals matter to the health of a person who already eats a mixed plate is hard to measure, and studies do not all agree."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Start your Baking Book. Draw your three glasses and how much each one fizzed. Write in your own words: what two things must meet to make the gas, and what the gas is called. Then look at the back of a baking powder tin or a fruit salt sachet and copy the ingredients.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "signs",
+   "n": 2,
+   "title": "Five clues and one question",
+   "question": "When batter turns into a pancake, has a new thing been made, or is it the same stuff in a new shape?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A science teacher cooks a pancake in front of her class and asks: is this a chemical change? The class checks five signs. Did the colour change? Did the temperature change? Is there a new smell? Did a gas come out? Can the change be undone? These five are worth learning. But each of them can fool you, and today you find out how. Scientists treat the five as clues. Under them sits one question that decides the matter: was a new substance made?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M12 8H108V72H12Z"
+       ],
+       [
+        "thin",
+        "M22 20H30V28H22ZM22 32H30V40H22ZM22 44H30V52H22ZM22 56H30V64H22Z"
+       ],
+       [
+        "red",
+        "M23 24L26 27L31 18M23 36L26 39L31 30M23 48L26 51L31 42"
+       ]
+      ],
+      "text": [
+       [
+        66,
+        25,
+        "colour changed?"
+       ],
+       [
+        66,
+        37,
+        "hotter or colder?"
+       ],
+       [
+        66,
+        49,
+        "new smell? gas?"
+       ],
+       [
+        66,
+        61,
+        "can we undo it?"
+       ]
+      ],
+      "caption": "A checklist of the signs of a chemical change: colour, temperature, new smell, gas, and whether the change can be undone. Some boxes are ticked."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Test the five clues on a real pancake, then on three tricksters",
+     "need": "For the journey pancake: 1 cup atta or maida, 1 cup thin buttermilk (half curd, half water), 1 tablespoon sugar or powdered jaggery, a quarter teaspoon cooking soda, a pinch of salt, a little oil or ghee, a tawa, and a grown-up to do the cooking. For the tricksters: an ice cube, a glass of water, a pinch of turmeric or a drop of ink.",
+     "steps": [
+      {
+       "t": "Mix the flour, sugar, salt and buttermilk in a bowl until smooth. Look at the raw batter, smell it and write down its colour and smell. Stir in the soda last. Watch for a minute."
+      },
+      {
+       "t": "Your grown-up heats the tawa and pours one small pancake. You stand back one big step and call out what you see: when the first bubble shows, when the edge looks dry, when the smell changes. Your grown-up flips the pancake and takes it off.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M24 50Q60 36 96 50V56H24Z"
+         ],
+         [
+          "dark",
+          "M10 56H110V60H10Z"
+         ],
+         [
+          "dark",
+          "M110 56H118V59H110Z"
+         ],
+         [
+          "thin",
+          "M42 47A2 2 0 1 0 46 47A2 2 0 1 0 42 47ZM58 44A2 2 0 1 0 62 44A2 2 0 1 0 58 44ZM74 47A2 2 0 1 0 78 47A2 2 0 1 0 74 47Z"
+         ],
+         [
+          "red",
+          "M60 34L60 14M58.6 16.6L60 14L61.4 16.6"
+         ],
+         [
+          "red",
+          "M46 36L40 18M39.5 21.0L40 18L42.2 20.0"
+         ],
+         [
+          "red",
+          "M74 36L80 18M77.8 20.0L80 18L80.5 21.0"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "steam and smell"
+         ],
+         [
+          60,
+          70,
+          "bubbles first, then a dry edge"
+         ]
+        ],
+        "caption": "A pancake on a tawa. Arrows rise from it to show steam and smell leaving. Bubbles show on the top."
+       }
+      },
+      {
+       "t": "When the pancake has cooled, break it open. Fill in the five clues for batter-to-pancake: colour, temperature, smell, gas, can it be undone? Count how many clues say 'yes'."
+      },
+      {
+       "t": "Trickster one: hold an ice cube in a spoon over a plate until the cube melts. Which of the five clues say 'yes'?"
+      },
+      {
+       "t": "Trickster two: stir a pinch of turmeric or a drop of ink into a glass of water. Which clues say 'yes'?"
+      },
+      {
+       "t": "Trickster three: your grown-up boils a little water in a pan and holds a cool steel lid high above the steam for a few seconds. Look at the underside of the lid. Which clues say 'yes'?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pancakeClues",
+       "label": "Clues that said 'yes' for the pancake (out of 5)",
+       "unit": "clues"
+      },
+      {
+       "k": "iceClues",
+       "label": "Clues that said 'yes' for the melting ice (out of 5)",
+       "unit": "clues"
+      },
+      {
+       "k": "boilClues",
+       "label": "Clues that said 'yes' for the boiling water (out of 5)",
+       "unit": "clues"
+      }
+     ],
+     "safety": "The tawa, the flame, the flipping and the boiling water are your grown-up's jobs. Your jobs are the mixing, the watching and the record."
+    },
+    {
+     "type": "predict",
+     "q": "Boiling water is full of bubbles of gas. Is boiling a chemical change?",
+     "options": [
+      "Yes, because a gas is released",
+      "No, because the gas is still water",
+      "Yes, because the water got hot"
+     ],
+     "answer": 1,
+     "why": "No. The bubbles in boiling water are water that has become a gas, called steam. You saw the proof on the lid: the steam cooled and became drops of water again. No new substance was made. 'A gas is released' is a natural answer, and that is exactly why this clue cannot be trusted alone. The gas from your soda and lemon was different: carbon dioxide was not there before, and cooling does not turn carbon dioxide back into soda and lemon."
+    },
+    {
+     "type": "know",
+     "title": "Clues, not proof",
+     "text": "A physical change gives the same substance in a new form: ice to water, water to steam, a rice grain to rice flour, sugar stirred into tea. A chemical change makes one or more new substances, with their own colour, smell, taste and behaviour, that were not there before.\n\nThe five signs are good clues because new substances often show themselves that way. But every clue has a trickster. Colour: ink in water changes the colour, and nothing new is made. Temperature: melting ice changes temperature, and so does a pan on a flame. New smell: open a jar of pickle and a new smell reaches you, though nothing in the jar changed. Gas: boiling. Cannot be undone: nobody can put a broken glass or ground flour back together, and both are still glass and flour.\n\nThe clues can fail the other way too. Iron rusts so slowly that you see nothing happening for days, and yet a new substance is forming.\n\nSo scientists ask the question under the clues: was a new substance made? Several clues pointing the same way make a strong case. One clue alone does not. For your pancake you counted {pancakeClues} clues; for the ice, {iceClues}; for the boiling water, {boilClues}. The pancake wins on clues. The next block asks what new substances were really made.",
+     "unit": "sci.changes.chemical-reactions"
+    },
+    {
+     "type": "know",
+     "title": "What really happens to the batter",
+     "text": "A cooking pancake is many changes happening together, some physical and some chemical. Sorting them is real science.\n\nPhysical: the water in the batter turns to steam and leaves, which is why the pancake weighs less than the batter that made it. The ghee melts. The gas bubbles swell as they warm.\n\nChemical: the soda and the acid of the buttermilk made carbon dioxide, water and a salt. The proteins of the flour, and of an egg if you used one, changed shape and joined into a firm net, which is why the pancake holds together. On the hot surface, sugars and proteins joined into hundreds of new brown, good-smelling substances. Those are the new colour and the new smell. (The Cooking journey spends a whole sitting on that browning.)\n\nNow the fifth clue. 'It cannot be undone' is true of the pancake: no cooling or stirring brings back batter. But be careful with this clue as well. Some chemical changes can be undone: turmeric turned red by soap goes yellow again with lemon. And some physical changes cannot. The honest rule is this: most changes that cannot be undone in a kitchen are chemical, most that can are physical, and the real test is still the new substance.",
+     "unit": "sci.changes.reversible-and-irreversible"
+    },
+    {
+     "type": "know",
+     "title": "The temperature clue, done properly",
+     "text": "With the pancake, the temperature clue is muddled, because the flame was heating everything. The clue means something sharper: does the change itself give out heat or take heat in, with no flame helping?\n\nTry it cleanly. Put a heaped teaspoon of soda in a steel katori and rest the katori in your palm. Add two tablespoons of lemon juice or vinegar. As the fizz runs, the katori may feel a little cooler. A thermometer shows the drop clearly; a palm sometimes does not. This change takes heat in from whatever is around, including your hand.\n\nOther changes give heat out. Burning is the one everyone knows. A compost heap warms from the inside as microbes break down peels and leaves. Changes that give out heat and changes that take heat in are both common, and both are clues that something new is being made.",
+     "unit": "sci.chemistry.reaction-energy"
+    },
+    {
+     "type": "people",
+     "who": "Marie-Anne Paulze Lavoisier and Antoine Lavoisier",
+     "when": "She lived 1758 to 1836; he lived 1743 to 1794",
+     "where": "Paris, France",
+     "text": "How can anyone be sure a new substance was made, and that nothing simply vanished? In the 1770s and 1780s the Lavoisiers answered by weighing. They ran changes inside sealed glass vessels on the best balances of their time, and weighed everything before and after, the gases as well. The total never changed. In a chemical change the stuff is rearranged into new substances; none of it is lost and none appears from nowhere.\n\nYour pancake weighs less than its batter only because steam and carbon dioxide left the pan. Catch those and the weights would match.\n\nMarie-Anne Paulze Lavoisier worked in the laboratory beside Antoine, kept the notebooks, and drew the precise pictures of the apparatus printed in their 1789 book. She had learned English, which he could not read, and translated the work of British chemists for him, adding her own notes on where they were wrong.",
+     "credit": "Her name did not appear as an author. The Russian scientist Mikhail Lomonosov had argued, about thirty years earlier, that matter is kept in such changes, and his work was little read outside Russia. In India, makers of dyes, medicines and metals had worked by careful weighing for many centuries; the teachers of rasashastra wrote their proportions down, though the workers who did the heating and grinding are not named."
+    },
+    {
+     "type": "open",
+     "q": "When salt dissolves in water, is that a physical change or a chemical one?",
+     "views": [
+      {
+       "who": "Most school textbooks",
+       "view": "Physical. Leave the salt water in the sun and the same salt comes back, as it did on the plate in the Cooking journey."
+      },
+      {
+       "who": "Some chemists and chemistry teachers, who have argued this in their journals for years",
+       "view": "It has a chemical side. In a salt crystal the particles are held to each other by strong bonds. Water pulls them apart and surrounds each one. Bonds are broken and new attachments form, and that is what chemical changes do."
+      },
+      {
+       "who": "Other chemists",
+       "view": "The trouble is the two boxes. 'Physical' and 'chemical' are useful sorting words made by people, and nature has changes that sit between them. Saying exactly what happened to the particles is better than arguing over the label."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Rule a table with six rows (pancake, melting ice, ink in water, boiling water, soda with lemon, grinding rice) and six columns (the five clues, and 'new substance made?'). Fill in every box. Under it, write the name of one change in your home that you are not sure about, and say why.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "ratio",
+   "n": 3,
+   "title": "Half a recipe, double a recipe",
+   "question": "The recipe makes six pancakes. How do I make three, or twelve, and have them taste the same?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look again at the journey pancake from the last sitting: 1 cup flour, 1 cup buttermilk, 1 tablespoon sugar, a quarter teaspoon soda. A recipe is more than a list. A recipe is a set of amounts that keep in step with each other: for every cup of flour, one cup of buttermilk. Keep them in step and you can make the batch as small or as large as you like. Let one fall out of step and you get a different food.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 34H32V60H10Z"
+       ],
+       [
+        "soft",
+        "M40 34H62V60H40Z"
+       ],
+       [
+        "fill",
+        "M72 50H86V56H72Z"
+       ],
+       [
+        "fill",
+        "M98 52H106V55H98Z"
+       ],
+       [
+        "thin",
+        "M86 53H94M106 53.5H112"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        28,
+        "1 cup flour"
+       ],
+       [
+        51,
+        68,
+        "1 cup buttermilk"
+       ],
+       [
+        80,
+        44,
+        "1 tbsp sugar"
+       ],
+       [
+        102,
+        66,
+        "¼ tsp soda"
+       ]
+      ],
+      "caption": "The pancake recipe drawn as measures in a row: one cup of flour, one cup of buttermilk, one tablespoon of sugar and a quarter teaspoon of soda."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make exactly half",
+     "need": "The pancake ingredients from the last sitting, one cup or steel tumbler to use as 'the cup' every time, a tablespoon, a teaspoon, two bowls, and a grown-up for the tawa.",
+     "steps": [
+      {
+       "t": "Before you touch anything, write the half recipe on paper: half of 1 cup, half of 1 tablespoon, half of a quarter teaspoon. The last one is the hard one."
+      },
+      {
+       "t": "To find half a cup without a half-cup measure: fill the cup with water, pour the water into two matching glasses until both stand at the same height, then pour one glass back and mark the level on the cup with a finger or a rubber band.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 24H40L38 66H16Z"
+         ],
+         [
+          "paper",
+          "M52 34H70L68 66H54Z"
+         ],
+         [
+          "paper",
+          "M82 34H100L98 66H84Z"
+         ],
+         [
+          "soft",
+          "M53 48H69L68 66H54Z"
+         ],
+         [
+          "soft",
+          "M83 48H99L98 66H84Z"
+         ],
+         [
+          "fold",
+          "M46 48H106"
+         ]
+        ],
+        "text": [
+         [
+          27,
+          18,
+          "one cup"
+         ],
+         [
+          76,
+          28,
+          "same height"
+         ],
+         [
+          76,
+          74,
+          "two halves"
+         ]
+        ],
+        "caption": "One full cup poured out into two matching glasses. The water stands at the same height in both, so each holds half a cup."
+       }
+      },
+      {
+       "t": "Half of a quarter teaspoon is an eighth of a teaspoon. Measure a quarter teaspoon of soda on to a plate, pat it into a little square, and divide it in two with the handle of the spoon. Use one half."
+      },
+      {
+       "t": "Mix the half batter. Your grown-up cooks it in pancakes the same size as last time. Count them."
+      },
+      {
+       "t": "Taste one. Is it the same pancake as last time? Decide what you would say if someone asked 'how do you know you halved it properly?'"
+      }
+     ],
+     "record": [
+      {
+       "k": "halfCount",
+       "label": "Pancakes from the half recipe",
+       "unit": "pancakes"
+      }
+     ],
+     "safety": "Your grown-up does the tawa and the flipping. You measure, mix and count."
+    },
+    {
+     "type": "predict",
+     "q": "You double the recipe and pour all of the batter into the pan as ONE huge thick pancake. What happens?",
+     "options": [
+      "It cooks the same, only bigger",
+      "The outside burns while the middle is still raw",
+      "It cooks faster because there is more of it"
+     ],
+     "answer": 1,
+     "why": "The outside burns before the middle is done. Doubling a recipe doubles the amounts. It does not double how fast heat can travel into the middle of the batter. So a doubled recipe is cooked as twice as many pancakes, not as one giant one. If you guessed 'the same, only bigger', that is how doubling works for the bowl, just not for the pan. A later sitting follows the heat into the batter."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Doubling the batch",
+      "steps": [
+       0,
+       6,
+       0
+      ],
+      "start": 6,
+      "factor": 2,
+      "step": "doublings",
+      "unit": "pancakes"
+     },
+     "do": "One recipe makes about 6 pancakes. Slide to double the recipe, then double it again. Stop at the number that would feed your whole street.",
+     "see": "Each doubling needs twice the flour of the one before: 1 cup, 2, 4, 8, 16. Five doublings from one cup is 32 cups of flour. Doubling grows much faster than adding one cup at a time."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Halving a cup",
+      "steps": [
+       0,
+       5,
+       0
+      ],
+      "start": 1,
+      "factor": 0.5,
+      "step": "halvings",
+      "unit": "cup"
+     },
+     "do": "Now go the other way. Start with one cup and halve it again and again.",
+     "see": "A half, a quarter, an eighth, a sixteenth. The names tell you how many of that piece make the whole: four quarters, eight eighths, sixteen sixteenths. A sixteenth of a cup has an everyday name that you will meet in a later sitting."
+    },
+    {
+     "type": "know",
+     "title": "A recipe is a ratio",
+     "text": "A ratio says how much of one thing there is for each bit of another. In the journey pancake, flour and buttermilk are in the ratio 1 to 1. Flour and sugar are 1 cup to 1 tablespoon. As long as every amount is multiplied by the same number, all the ratios stay the same, and the food tastes the same.\n\nTo halve a recipe, multiply everything by a half. To double, multiply everything by 2. To make one and a half times, multiply everything by one and a half. The one rule: whatever you do to one ingredient, do to every ingredient.\n\nBreak the rule on purpose and you have invented a new recipe. Double only the buttermilk and the batter runs thin: you are on the way to a dosa. Double only the flour and you have a dough. Much of the difference between a pancake, a dosa, a roti dough and a biscuit dough is a difference of ratio.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "Scaling with fractions",
+     "text": "Your half recipe made {halfCount} pancakes. Use that number in the last question.",
+     "worked": [
+      {
+       "t": "Half of 1 cup.",
+       "eq": "1 × ½ = ½ cup"
+      },
+      {
+       "t": "Half of ¼ teaspoon.",
+       "eq": "¼ × ½ = ⅛ teaspoon"
+      },
+      {
+       "t": "Double ¼ teaspoon.",
+       "eq": "¼ + ¼ = ½ teaspoon"
+      },
+      {
+       "t": "One and a half times ¼ teaspoon: one quarter, and half a quarter more.",
+       "eq": "¼ + ⅛ = ⅜ teaspoon"
+      },
+      {
+       "t": "One recipe makes 6. Nine people want 2 pancakes each.",
+       "eq": "9 × 2 = 18, and 18 ÷ 6 = 3 recipes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Three recipes: how much soda?",
+       "a": "3 × ¼ = ¾ teaspoon.",
+       "hint": "Three quarters."
+      },
+      {
+       "q": "A quarter of the recipe, for one hungry child: how much flour, and how much sugar?",
+       "a": "¼ cup flour. A quarter of a tablespoon of sugar, which is a little less than 1 teaspoon, because 3 teaspoons make a tablespoon.",
+       "hint": "A quarter of 3 teaspoons is ¾ teaspoon."
+      },
+      {
+       "q": "Your half recipe made {halfCount} pancakes. How many would four full recipes make, with pancakes the same size?",
+       "a": "A full recipe makes twice your number, and four recipes make four times that: your number × 8.",
+       "hint": "Half to whole is × 2. Then × 4."
+      },
+      {
+       "q": "Kavya doubles everything in her recipe but forgets to double the soda. Will her pancakes be flatter or puffier than usual?",
+       "a": "Flatter. The same soda now has twice as much batter to lift.",
+       "hint": "The gas-maker stayed the same while everything else grew."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "history",
+     "title": "Recipes you can carry in your head",
+     "when": "From the 1700s to today",
+     "text": "For most of history most cooks could not read, and no one owned a printed recipe. Recipes that lasted were often ones built on a ratio easy to remember.\n\nThe English pound cake of the 1700s is the best-known: one pound each of flour, butter, sugar and eggs. Four ingredients, ratio 1 to 1 to 1 to 1, and the name is the whole recipe. In Tamil, Telugu and Kannada homes, idli batter is still handed down as a ratio and nothing more: 'four of rice to one of urad', or three to one, or two to one, each family sure that theirs is correct.\n\nBakers who make bread for a living use the idea in its sharpest form. They call the flour 100, and write every other ingredient as a number out of that hundred: water 65, salt 2. A baker who knows those numbers can make one loaf or a thousand."
+    },
+    {
+     "type": "open",
+     "q": "Does a recipe scale up perfectly for ever, or does something change when the batch gets very big?",
+     "views": [
+      {
+       "who": "Bakers who work by weight and by 'out of a hundred' numbers",
+       "view": "The ratios hold. A dough for a thousand loaves has the same numbers as a dough for one."
+      },
+      {
+       "who": "Many writers of home cookbooks",
+       "view": "Not everything doubles neatly. They often advise going gently on salt, chilli and raising agents in a big batch, then tasting and adjusting. This is experience more than measurement."
+      },
+      {
+       "who": "Food engineers",
+       "view": "The ratios stay true, and what changes is everything around them: a big pot loses less steam for its size, a big batch of dough keeps itself warmer and rises faster, and mixing takes longer. The recipe is the same but the timing is not."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the journey pancake three times, side by side: the half recipe, the full recipe and the double recipe. Then write your own family's ratio for one thing made at home (idli batter, roti dough, tea, rice and water) by asking the person who makes it.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "gluten",
+   "n": 4,
+   "title": "The stretch in the dough",
+   "question": "Why can roti dough be pulled like rubber, when rice-flour dough just breaks?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Take a small ball of roti dough and pull it slowly. The dough stretches into a rope, and if you let go, creeps back a little. Now ask why rotis are rolled soon after the dough has rested and not straight after kneading, and why a bhakri of jowar or a rice-flour roti is patted flat by hand and never pulled. Wheat dough has something the others do not. Today you wash that something out of the dough and hold it in your hand.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 36Q30 26 46 36Q30 46 14 36Z"
+       ],
+       [
+        "paper",
+        "M74 36Q90 26 106 36Q90 46 74 36Z"
+       ],
+       [
+        "paper",
+        "M44 34Q60 30 76 34V38Q60 42 44 38Z"
+       ],
+       [
+        "red",
+        "M20 56L6 56M8.6 57.4L6 56L8.6 54.6"
+       ],
+       [
+        "red",
+        "M100 56L114 56M111.4 54.6L114 56L111.4 57.4"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        20,
+        "wheat dough stretches"
+       ],
+       [
+        60,
+        68,
+        "and springs back a little"
+       ]
+      ],
+      "caption": "Two hands pulling a ball of wheat dough apart. The dough stretches into a thin rope between them without breaking."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Knead, rest, stretch and wash",
+     "need": "Half a cup of atta or maida, about a quarter cup of water, half a cup of rice flour (or ragi or jowar flour), a ruler, a damp cloth, a big bowl of water, a clock.",
+     "steps": [
+      {
+       "t": "Mix the wheat flour with water, a little at a time, until the flour just holds together. Knead for only one minute. Pinch off a piece the size of a marble, roll it into a short rope, and pull slowly along the ruler until the rope tears. Write the length."
+      },
+      {
+       "t": "Knead the rest for five full minutes: push away with the heel of your hand, fold back, turn. Feel the dough change from rough and sticky to smooth. Pull a marble-sized rope again and write the length."
+      },
+      {
+       "t": "The windowpane test. Take a piece the size of a lemon slice and stretch it gently outward with your fingertips, turning as you go. Can you make a patch thin enough for light to show through before the dough tears? (Maida does this more easily than atta: the bran flakes in atta cut the sheet.)",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30 14H90V66H30Z"
+         ],
+         [
+          "soft",
+          "M42 40A18 18 0 1 0 78 40A18 18 0 1 0 42 40Z"
+         ],
+         [
+          "thin",
+          "M51 40A9 9 0 1 0 69 40A9 9 0 1 0 51 40Z"
+         ],
+         [
+          "cut",
+          "M20 30L32 36M20 50L32 44M100 30L88 36M100 50L88 44"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "light shows through"
+         ],
+         [
+          60,
+          76,
+          "thin in the middle"
+         ]
+        ],
+        "caption": "A piece of dough stretched between fingertips into a sheet. The middle is so thin that light shows through, like a window pane."
+       }
+      },
+      {
+       "t": "Cover the dough with the damp cloth for twenty minutes. Meanwhile, press a small piece flat right away and watch whether the piece shrinks back. After the rest, press another piece flat. Which one stays where you put it?"
+      },
+      {
+       "t": "The wash. Hold a lemon-sized ball of the wheat dough under the water in the bowl and squeeze and knead gently for three or four minutes. The water turns white. Keep going with fresh water until what is left in your hand is a small, pale, rubbery lump. Pull the lump. Let go."
+      },
+      {
+       "t": "Make a dough of rice flour and water and wash that the same way."
+      }
+     ],
+     "record": [
+      {
+       "k": "stretch1",
+       "label": "Rope length before tearing, after 1 minute of kneading",
+       "unit": "cm"
+      },
+      {
+       "k": "stretch5",
+       "label": "Rope length before tearing, after 5 minutes of kneading",
+       "unit": "cm"
+      },
+      {
+       "k": "riceLeft",
+       "label": "What was left of the rice-flour dough after washing",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You wash the rice-flour dough just as you washed the wheat dough. What is left in your hand?",
+     "options": [
+      "The same rubbery lump",
+      "Nothing: the dough all washes away as white water",
+      "A hard little stone of rice"
+     ],
+     "answer": 1,
+     "why": "Nothing is left. Rice flour is nearly all starch, and starch grains simply float away into the water, where they will settle as a white layer if you leave the bowl. Rice has proteins too, but they do not join into a stretchy net. Guessing 'the same lump' is reasonable, because the two doughs look alike before the wash. The wash shows what your eyes could not."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 8H114V72H6Z"
+       ],
+       [
+        "cut",
+        "M16 22Q30 10 42 26T70 20T104 26"
+       ],
+       [
+        "cut",
+        "M14 40Q34 52 50 36T82 44T106 38"
+       ],
+       [
+        "cut",
+        "M16 58Q28 46 46 60T76 54T104 60"
+       ],
+       [
+        "thin",
+        "M27.8 32A2.2 2.2 0 1 0 32.2 32A2.2 2.2 0 1 0 27.8 32ZM55.8 30A2.2 2.2 0 1 0 60.2 30A2.2 2.2 0 1 0 55.8 30ZM83.8 34A2.2 2.2 0 1 0 88.2 34A2.2 2.2 0 1 0 83.8 34ZM37.8 50A2.2 2.2 0 1 0 42.2 50A2.2 2.2 0 1 0 37.8 50ZM69.8 50A2.2 2.2 0 1 0 74.2 50A2.2 2.2 0 1 0 69.8 50ZM91.8 50A2.2 2.2 0 1 0 96.2 50A2.2 2.2 0 1 0 91.8 50Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M0 0L0 3L0 0",
+        "dur": 3,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M0 0L0 -3L0 0",
+        "dur": 3,
+        "loop": true
+       }
+      ],
+      "pulses": [
+       {
+        "item": 4,
+        "dur": 2
+       }
+      ],
+      "caption": "Inside kneaded dough. Long gluten strands run side by side like the threads of a cloth, with round starch grains and gas bubbles held between them."
+     },
+     "do": "Look at the long strands and the round grains between them. Then press and fold your real dough ten more times and picture the strands lining up.",
+     "see": "Before kneading the strands lie in a tangle, like a heap of wool. Each push and fold pulls them straighter and lays them beside each other, like wool combed and woven into cloth. Cloth can hold what a heap of wool cannot. A kneaded dough can hold gas.",
+     "wish": "Two-stage picture of dough under a 'kneads' slider. At 0 kneads: short curly protein strands in a random tangle with starch grains between them. As the slider rises: strands uncurl, link end to end and line up into parallel sheets. A second control 'rest' lets the stretched strands relax (slightly wavy again). Finally gas bubbles appear and the sheet stretches round each bubble without breaking."
+    },
+    {
+     "type": "know",
+     "title": "Gluten: a net made by water and work",
+     "text": "The rubbery lump you washed out is called gluten. Dry wheat flour does not contain gluten ready-made. The flour holds two groups of proteins, glutenins and gliadins, which the wheat seed stores as food for the young plant she will grow into. When water reaches them and the dough is worked, they link up into a net. The glutenins join into very long chains and give the spring: the pull-back you felt. The gliadins let the chains slide, and give the stretch.\n\nKneading does two jobs. It brings water to every grain of flour, and it pulls the chains out and lays them side by side into thin sheets. That is why your five-minute rope went further than your one-minute rope: {stretch5} cm against {stretch1} cm.\n\nResting does a third job. Freshly kneaded gluten is like a stretched rubber band: push it flat and it pulls back. Leave the dough under a damp cloth and the chains slowly loosen their grip and settle. The flour also goes on soaking up water. A rested dough rolls out and stays rolled. That is the reason behind every 'keep it aside for half an hour' in a roti or paratha recipe.\n\nRice, ragi, jowar, bajra, maize and besan have no gluten-forming proteins. Their doughs cannot be pulled thin, so cooks pat them (bhakri, akki rotti), press them (idiyappam), or make them into batters that are steamed or poured.",
+     "unit": "sci.materials.testing-materials"
+    },
+    {
+     "type": "know",
+     "title": "Yeast: the bakers inside the bread",
+     "text": "A net is only useful with something to hold. In pav, naan, kulcha and loaf bread, the gas comes from yeast. Yeasts are fungi, each one a single living cell far too small to see. A pinch of dried yeast holds many millions of them, asleep. In warm, wet dough they wake, feed on the sugars in the flour, and breathe out carbon dioxide, the same gas your soda made. They work slowly, so yeast dough needs an hour or more where a soda batter needs a minute.\n\nIf you did the Cooking journey you met the wild microbes who raise idli batter. Yeast in a packet is one chosen kind of fungus, raised in huge numbers and dried. Before packets, bakers kept a piece of yesterday's dough to start today's, or used the living froth from toddy, as you will read in a later sitting.\n\nYeasts like the warmth of a hand, about 30 to 40 degrees. In cold dough they slow down. Above about 55 to 60 degrees they die, so the heat of baking ends their work, and by then the gas they made has already shaped the bread.\n\nA roti has no yeast and no soda. Steam alone puffs a roti, and the gluten sheet is what holds that steam in for the few seconds needed.",
+     "unit": "sci.microorganisms.helpful-microbes"
+    },
+    {
+     "type": "math",
+     "title": "How much further?",
+     "text": "Your one-minute rope tore at {stretch1} cm and your five-minute rope at {stretch5} cm.",
+     "worked": [
+      {
+       "t": "Thenmozhi's ropes: 4 cm after 1 minute, 10 cm after 5 minutes. How many centimetres further?",
+       "eq": "10 − 4 = 6 cm"
+      },
+      {
+       "t": "How many times as far?",
+       "eq": "10 ÷ 4 = 2½ times"
+      },
+      {
+       "t": "Her roti dough: 2 cups of atta to about 1 cup of water. What is the ratio of flour to water?",
+       "eq": "2 to 1"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many centimetres further did your five-minute rope go than your one-minute rope?",
+       "a": "Five-minute length − one-minute length.",
+       "hint": "Subtract the smaller from the bigger."
+      },
+      {
+       "q": "For 6 cups of atta at 2 to 1, about how much water?",
+       "a": "About 3 cups. Add the last half cup slowly, because some flours drink more water than others.",
+       "hint": "Half as much water as flour."
+      },
+      {
+       "q": "One measurement of each rope is not much to go on. How could you make your result more trustworthy?",
+       "a": "Pull three ropes from each dough, the same thickness each time, and compare the middle value of each three.",
+       "hint": "What do scientists do when one try might be a fluke?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jacopo Bartolomeo Beccari, and the Buddhist cooks of China before him",
+     "when": "Beccari lived 1682 to 1766; he described his test in 1728",
+     "where": "Bologna, Italy; China",
+     "text": "In 1728 Jacopo Beccari, a doctor and professor in Bologna, told his academy about the experiment you did today. He washed wheat dough in water and separated two things: a white powder that settled, which was starch, and a sticky, stretchy mass, which was later named gluten, from the Latin word for glue. He noticed that the sticky part behaved like substances from animals, such as meat, more than like other plant matter. It was one of the first times anyone had pulled a protein out of a plant, long before the word protein existed. His report was printed in 1745.",
+     "credit": "Cooks in China had been washing dough for the same stretchy mass for centuries before Beccari. The mass is called mian jin, 'the muscle of flour', and Chinese writings from around a thousand years ago mention it. Buddhist monastery cooks, who ate no meat, turned mian jin into a food of their own. European science books usually begin the story of gluten with Beccari and leave them out."
+    },
+    {
+     "type": "open",
+     "q": "Does dough really need long, hard kneading?",
+     "views": [
+      {
+       "who": "Most bakers and roti makers taught by their elders",
+       "view": "Yes. Knead until the dough is smooth and passes the windowpane test. A dough not kneaded enough makes heavy bread and rotis that tear."
+      },
+      {
+       "who": "Raymond Calvel, a French baking teacher, in the 1970s",
+       "view": "Mix only flour and water and let them rest before kneading. During the rest the flour soaks up water and the gluten begins to form with no work at all, so far less kneading is needed afterwards."
+      },
+      {
+       "who": "Jim Lahey, a New York baker whose 'no-knead' loaf was printed in a newspaper in 2006 and copied all over the world",
+       "view": "Time can replace kneading altogether. A very wet dough left for twelve hours or more forms its own gluten net as bubbles of gas from the yeast gently stretch the dough."
+      },
+      {
+       "who": "What you can test",
+       "view": "Whether a rested, barely kneaded roti dough makes a roti as soft as a well kneaded one. Families argue about this. Two doughs and one honest taster would settle it for your kitchen."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the two things you separated from wheat dough: the white starch water and the gluten lump. Write your two rope lengths. Then explain to someone who has never made a roti why the dough is rested before rolling.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "n": 5,
+   "title": "How much of a loaf is air?",
+   "question": "Bread, idli, dhokla and cake are full of holes. If I could take the holes out, how much would be left?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Break open a piece of bread, an idli, a dhokla or a slice of cake and look closely at the inside. Bakers call the inside the crumb. The crumb is a web of thin walls round hundreds of holes. Some foods have many tiny holes of the same size, like a sponge. Others have a few big, uneven ones. Every hole was once a bubble of gas. Today you measure them: you count them, you squash them, and you work out what fraction of your bread is not bread at all.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M16 60V30Q16 12 36 12H84Q104 12 104 30V60Z"
+       ],
+       [
+        "dark",
+        "M16 60H104V64H16Z"
+       ],
+       [
+        "soft",
+        "M26 26A4 4 0 1 0 34 26A4 4 0 1 0 26 26ZM42 22A4 4 0 1 0 50 22A4 4 0 1 0 42 22ZM60 26A4 4 0 1 0 68 26A4 4 0 1 0 60 26ZM78 22A4 4 0 1 0 86 22A4 4 0 1 0 78 22ZM88 34A4 4 0 1 0 96 34A4 4 0 1 0 88 34ZM34 40A4 4 0 1 0 42 40A4 4 0 1 0 34 40ZM52 38A4 4 0 1 0 60 38A4 4 0 1 0 52 38ZM70 40A4 4 0 1 0 78 40A4 4 0 1 0 70 40ZM24 50A4 4 0 1 0 32 50A4 4 0 1 0 24 50ZM44 52A4 4 0 1 0 52 52A4 4 0 1 0 44 52ZM62 52A4 4 0 1 0 70 52A4 4 0 1 0 62 52ZM84 50A4 4 0 1 0 92 50A4 4 0 1 0 84 50Z"
+       ],
+       [
+        "soft",
+        "M36.4 30A1.6 1.6 0 1 0 39.6 30A1.6 1.6 0 1 0 36.4 30ZM70.4 30A1.6 1.6 0 1 0 73.6 30A1.6 1.6 0 1 0 70.4 30ZM58.4 46A1.6 1.6 0 1 0 61.6 46A1.6 1.6 0 1 0 58.4 46ZM78.4 48A1.6 1.6 0 1 0 81.6 48A1.6 1.6 0 1 0 78.4 48ZM38.4 48A1.6 1.6 0 1 0 41.6 48A1.6 1.6 0 1 0 38.4 48Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        74,
+        "the crumb: thin walls round holes"
+       ]
+      ],
+      "caption": "A slice of bread seen from the front. The inside is full of round holes of different sizes with thin walls between them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count the holes, then squash them",
+     "need": "Four slices of bread (or four idlis, or four pieces of dhokla or cake), one more bake of a different kind to compare, a ruler, a sheet of paper, scissors with a grown-up nearby, a flat plate, a few heavy books, a glass of water.",
+     "steps": [
+      {
+       "t": "Make a counting window: cut a square hole 2 cm by 2 cm in the middle of the paper. Lay the window on the cut face of your bread and count every hole you can see inside the square. Move the window to two more places and count again. Do the same on your second bake.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 10H100V70H20Z"
+         ],
+         [
+          "soft",
+          "M46 26H74V54H46Z"
+         ],
+         [
+          "dark",
+          "M50 32A2 2 0 1 0 54 32A2 2 0 1 0 50 32ZM60 30A2 2 0 1 0 64 30A2 2 0 1 0 60 30ZM66 40A2 2 0 1 0 70 40A2 2 0 1 0 66 40ZM52 44A2 2 0 1 0 56 44A2 2 0 1 0 52 44ZM62 48A2 2 0 1 0 66 48A2 2 0 1 0 62 48ZM56 38A2 2 0 1 0 60 38A2 2 0 1 0 56 38Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          20,
+          "paper"
+         ],
+         [
+          60,
+          64,
+          "2 cm window: count inside"
+         ]
+        ],
+        "caption": "A sheet of paper with a small square window cut in it, laid on a slice of bread. Holes in the crumb show through the window, ready to be counted."
+       }
+      },
+      {
+       "t": "Stack four slices (or four idlis) neatly. Stand the ruler beside the stack and measure the height."
+      },
+      {
+       "t": "Put the plate on the stack, pile the books on the plate, and lean on them with both hands for a slow count of thirty. Take the books off and measure the height of the squashed stack straight away."
+      },
+      {
+       "t": "The float test. Drop a small piece of fresh crumb into the glass of water, and beside it a pinch of the squashed crumb rolled into a tight ball. Which floats?"
+      }
+     ],
+     "record": [
+      {
+       "k": "holesA",
+       "label": "Most holes counted in one 2 cm window, first bake",
+       "unit": "holes"
+      },
+      {
+       "k": "tall",
+       "label": "Height of the stack before squashing",
+       "unit": "cm"
+      },
+      {
+       "k": "flat",
+       "label": "Height of the stack after squashing",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up helps with the scissors."
+    },
+    {
+     "type": "predict",
+     "q": "Where do the holes in bread and cake begin?",
+     "options": [
+      "The yeast or soda makes each new bubble out of nothing",
+      "As tiny air bubbles beaten in during mixing and kneading, which the gas then blows up",
+      "They are cut by steam at the very end"
+     ],
+     "answer": 1,
+     "why": "As tiny air bubbles that were folded in during mixing. Carbon dioxide from yeast or soda dissolves in the wet dough and then moves into the nearest air bubble and swells it, much as breath swells a balloon that already exists. Starting a brand new bubble inside a thick dough is very hard. Bakery scientists showed this in the 1940s by mixing dough with the air pumped out: the bread came out heavy, with few, coarse holes. 'Yeast makes the bubbles' is what nearly everyone thinks, and is half right: yeast fills them. The mixing spoon, the whisk and the kneading hand make them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       10
+      ],
+      "brushes": [
+       [
+        "Hole",
+        "cdf"
+       ],
+       [
+        "Wall",
+        "cdgoal"
+       ]
+      ],
+      "mirror": false,
+      "cell": 1,
+      "unit": "squares"
+     },
+     "do": "Hold a real slice beside the screen. Paint the grid to look like the crumb: 'Hole' wherever your slice has a hole, 'Wall' wherever there is bread. Fill all 100 squares.",
+     "see": "There are 100 squares, so the number of 'Hole' squares is the number of hundredths of your slice that are holes. If 60 squares are holes, then 60 out of every 100 parts of the slice face are air. Laying a grid over something and counting squares is how scientists measure the area of shapes too ragged for a ruler, such as leaves, lakes and forests."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "float",
+      "dens": [
+       0.2,
+       2,
+       1.1
+      ],
+      "what": "How heavy the batter is for its size"
+     },
+     "do": "Water is 1 on this slider. Batter with no gas in it is a little heavier than water for its size. Slide down as the batter fills with gas, and find the point where the batter starts to float.",
+     "see": "Gas weighs almost nothing and takes up room, so every bubble makes the batter lighter for its size. Once the batter is lighter than water for its size, a drop of batter floats. Many bakers use exactly this test to know when a bread starter is ready: a spoonful dropped in water should float. Try it with a drop of well-risen idli batter."
+    },
+    {
+     "type": "know",
+     "title": "A foam that sets",
+     "text": "A foam is a liquid full of gas bubbles: soap froth, the top of filter coffee, whipped cream. A batter or dough that has risen is a foam. Baking or steaming turns a wet foam, which would collapse, into a solid one that stands up.\n\nTwo things happen as the heat arrives. First the gas in every bubble swells, because all gases take up more room when they are warmed, and some of the water turns to steam and swells the bubbles further. Bakers call this last quick rise 'oven spring'. Then the walls set. In bread the walls are gluten and starch. In cake they are egg and starch. In idli they are starch from the rice with the proteins and sticky gums of urad dal, which is why urad is in the batter at all.\n\nTiming is everything. If the walls set before the gas has swelled, the bake is small and dense. If the gas swells and escapes before the walls set, the bake rises and then sinks in the middle. A cake that falls when the cooker is opened too early is a foam whose walls were not yet firm.\n\nThe size of the holes tells the story of the dough. Many small even holes: a batter mixed well, with many small starting bubbles (sponge cake, sandwich bread, idli). A few large uneven holes: a wet dough, handled gently, with long slow rising (naan, some country breads).",
+     "unit": "sci.states.expanding-when-hot"
+    },
+    {
+     "type": "math",
+     "title": "The fraction that is air",
+     "text": "Your stack stood {tall} cm tall and {flat} cm after squashing. The part that disappeared was air pushed out of the holes. (Some air always stays, and bread springs back a little, so your answer is a low estimate.)",
+     "worked": [
+      {
+       "t": "Ammu's four slices: 8 cm tall, 2 cm when squashed. How much height was air?",
+       "eq": "8 − 2 = 6 cm"
+      },
+      {
+       "t": "What fraction of the stack was air?",
+       "eq": "6 out of 8 = 6⁄8 = ¾"
+      },
+      {
+       "t": "So what fraction was bread?",
+       "eq": "1 − ¾ = ¼"
+      },
+      {
+       "t": "A dough that doubles as it rises: what fraction of the risen dough is gas?",
+       "eq": "1 part dough + 1 part gas, so ½"
+      },
+      {
+       "t": "A dough that trebles?",
+       "eq": "1 part dough + 2 parts gas, so ⅔ is gas"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many centimetres of your stack were air?",
+       "a": "Height before − height after.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "Write your air as a fraction of the whole stack. Is it more or less than a half?",
+       "a": "Air height over full height. If the squashed stack is less than half as tall as before, more than half of your bread was air.",
+       "hint": "Compare the squashed height with half the full height."
+      },
+      {
+       "q": "A window 2 cm by 2 cm has an area of 4 square centimetres. You counted {holesA} holes in it. About how many holes would show on a whole slice 10 cm by 10 cm?",
+       "a": "The slice is 100 square centimetres, which is 25 windows. So about 25 × your count.",
+       "hint": "How many 4s make 100?"
+      },
+      {
+       "q": "An idli batter stands 6 cm high at night and 10 cm high in the morning. What fraction of the morning batter is gas?",
+       "a": "10 − 6 = 4 cm of gas out of 10 cm: 4⁄10, which is ⅖.",
+       "hint": "The gas is the rise."
+      }
+     ],
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "open",
+     "q": "Why does bread go stale?",
+     "views": [
+      {
+       "who": "What most people think",
+       "view": "Bread goes stale because it dries out."
+      },
+      {
+       "who": "Jean-Baptiste Boussingault, a French chemist, in 1852",
+       "view": "He sealed bread so that no water could leave, and the bread went stale all the same. So drying cannot be the whole reason. Warming the stale bread made it soft again for a while."
+      },
+      {
+       "who": "Cereal scientists today",
+       "view": "In fresh bread the starch is loose and soft. Over hours and days the starch chains slowly pack back into tight, hard, crystal-like order, and water moves from the crumb to the crust. This is also why bread goes stale faster in the fridge than on the shelf, and why toasting refreshes old bread."
+      },
+      {
+       "who": "What is still argued",
+       "view": "How much of the hardening is the starch re-ordering, how much is water moving between starch and gluten, and how to slow it without additives. Bakeries fund this research because stale bread is thrown away in enormous amounts."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the crumb of two different bakes side by side, as carefully as you can, hole by hole. Under each write your hole count. Then write your squash result as a sentence: 'About ___ of my bread was air.'",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "jobs",
+   "n": 6,
+   "title": "Every ingredient has a job",
+   "question": "What would happen if I left out the sugar, or the fat, or the egg? How can I find out for certain?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Flour, sugar, fat, egg, something to raise the batter, a pinch of salt. Bakers do not put any of them in by habit. Each one does a job, and most do more than one. The surest way to learn an ingredient's job is to change that ingredient and nothing else, and see what happens. Scientists call this a fair test. Today you run one on a pancake.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 22H30V52H8Z"
+       ],
+       [
+        "soft",
+        "M36 22H58V52H36Z"
+       ],
+       [
+        "fill",
+        "M64 22H86V52H64Z"
+       ],
+       [
+        "paper",
+        "M92 38A10 13 0 1 0 112 38A10 13 0 1 0 92 38Z"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        16,
+        "flour"
+       ],
+       [
+        47,
+        16,
+        "sugar"
+       ],
+       [
+        75,
+        16,
+        "fat"
+       ],
+       [
+        102,
+        16,
+        "egg"
+       ],
+       [
+        19,
+        62,
+        "walls"
+       ],
+       [
+        47,
+        62,
+        "soft, brown"
+       ],
+       [
+        75,
+        62,
+        "tender"
+       ],
+       [
+        102,
+        62,
+        "sets, lifts"
+       ]
+      ],
+      "caption": "Four ingredients in a row with their main jobs written underneath: flour builds the walls, sugar keeps the crumb soft and helps browning, fat makes it tender, and egg sets and lifts."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Change ONE thing",
+     "need": "A double batch of the journey pancake's dry things, three bowls, a tablespoon, a ruler or a toothpick and pen, and a grown-up for the tawa.",
+     "steps": [
+      {
+       "t": "Choose the one thing you will change. Ideas: leave out the sugar; add 2 tablespoons of oil or melted ghee; swap the buttermilk for plain water (this takes away the acid); leave out the soda. Choose only one. Write your guess of what will happen."
+      },
+      {
+       "t": "Mix batter A exactly by the recipe. Mix batter B the same in every way except your one change. Mix batter C exactly like A again."
+      },
+      {
+       "t": "Your grown-up cooks one pancake from each bowl: the same spoonful, the same tawa, the same heat, the same time on each side. You are the timekeeper. Mark each pancake's plate A, B or C."
+      },
+      {
+       "t": "When they are cool, measure each. Height: push a toothpick straight down through the thickest part, pinch it at the surface, and measure against the ruler in millimetres. Look at the colour. Break each open and look at the holes. Taste a piece of each.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M24 46Q60 30 96 46V56H24Z"
+         ],
+         [
+          "dark",
+          "M14 56H106V59H14Z"
+         ],
+         [
+          "cut",
+          "M60 14V56"
+         ],
+         [
+          "red",
+          "M74 37L62 37M64.6 38.4L62 37L64.6 35.6"
+         ]
+        ],
+        "text": [
+         [
+          90,
+          34,
+          "pinch here"
+         ],
+         [
+          60,
+          70,
+          "then measure the toothpick"
+         ]
+        ],
+        "caption": "A toothpick pushed straight down through the thickest part of a pancake. An arrow shows where to pinch the toothpick at the surface so that its depth can be measured on a ruler."
+       }
+      },
+      {
+       "t": "Compare A with C first. They were made the same way. Are they exactly the same height? That difference is how much pancakes vary by chance. Only then compare A with B."
+      }
+     ],
+     "record": [
+      {
+       "k": "changed",
+       "label": "The one thing I changed",
+       "unit": ""
+      },
+      {
+       "k": "hA",
+       "label": "Height of pancake A",
+       "unit": "mm"
+      },
+      {
+       "k": "hB",
+       "label": "Height of pancake B (the changed one)",
+       "unit": "mm"
+      },
+      {
+       "k": "hC",
+       "label": "Height of pancake C (the repeat of A)",
+       "unit": "mm"
+      }
+     ],
+     "safety": "Your grown-up does all the cooking. Let the pancakes cool before measuring."
+    },
+    {
+     "type": "try",
+     "title": "A foam with no egg in it",
+     "need": "The water in which chickpeas (kabuli chana) were boiled, or the liquid from a tin of chickpeas, cooled: about 4 tablespoons. A clean dry bowl and a whisk or fork. A spoon of sugar.",
+     "steps": [
+      {
+       "t": "Look at the chickpea water. It is a little thick and slippery. Pour 4 tablespoons into the bowl."
+      },
+      {
+       "t": "Whisk hard. Take turns with someone, because it takes several minutes by hand. Watch the liquid turn to white froth and then to a thick foam."
+      },
+      {
+       "t": "When the foam holds a soft peak, whisk in the sugar a little at a time. See how many times as much room the foam takes up as the liquid did."
+      }
+     ],
+     "record": [
+      {
+       "k": "foamMin",
+       "label": "Minutes of whisking until the foam held a peak",
+       "unit": "min"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Pancakes A and C were made in exactly the same way. Will they be exactly the same height?",
+     "options": [
+      "Yes, to the millimetre",
+      "Probably not: there will be a small difference",
+      "C will always be taller"
+     ],
+     "answer": 1,
+     "why": "Probably not. The spoonful is never quite the same, the tawa is hotter in one place, one batter waited a little longer. Every experiment has this kind of small, chance difference. It matters a great deal: if A and C differ by 2 millimetres, then a 2 millimetre difference between A and B tells you nothing about your change. Only a difference clearly bigger than the A-to-C gap is worth believing. Expecting 'the same to the millimetre' is natural, and finding out otherwise is the most useful thing in this whole sitting."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "scoop",
+      "share": 0.3,
+      "sizes": [
+       5,
+       20,
+       50
+      ]
+     },
+     "do": "The bowl holds 100 dots, and 30 of them are coloured. Take several scoops of 5. Then several of 20. Then several of 50. Watch where each scoop lands beside the true share.",
+     "see": "Small scoops land all over the place: a scoop of 5 can easily say 'none are coloured' or 'most are coloured'. Big scoops land close to the truth. One pancake is a small scoop. If you really want to know what sugar does, cook three of A and three of B and compare the middle one of each."
+    },
+    {
+     "type": "know",
+     "title": "What makes a test fair",
+     "text": "A fair test changes one thing, keeps everything else the same, and measures the result. If you had left out the sugar and also used a hotter tawa, and the pancake came out pale, you could not say which change did it.\n\nThe things kept the same have a name: controls. In your test they were the spoonful, the tawa, the heat, the time and the cook. Pancake C was a special kind of control, a repeat, and it showed you how much difference chance alone can make: for you, the gap between {hA} mm and {hC} mm.\n\nNow read your result honestly. You changed: {changed}. A was {hA} mm and B was {hB} mm. If that gap is bigger than the A-to-C gap, you have found something. If not, you have still found something true: 'with one pancake each, I cannot tell'. Scientists write that sentence often. The cure is always the same: repeat more times.",
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "know",
+     "title": "The jobs, one by one",
+     "text": "Flour builds the walls. The starch in flour swells with water and sets when hot, and the proteins of wheat flour make the gluten net from the earlier sitting. More mixing means more gluten, which is good in bread and bad in cake. That is why cake and pancake recipes say 'mix only until just combined'.\n\nSugar is sweet, and that is the least of its jobs. Sugar holds on to water, so a sweet bake stays soft longer. Sugar gets between the proteins and slows their joining, so the crumb is tender. Sugar helps the surface brown. And in yeast dough, a little sugar is food for the yeast.\n\nFat makes things tender in another way. Oil, ghee or butter coats the flour and keeps water from some of it, so less gluten forms and the strands stay short. Bakers call fat 'shortening' for this reason. A nankhatai, which is mostly flour, ghee and sugar, crumbles in the mouth because the gluten there never had a chance.\n\nEgg has three jobs. Setting: egg proteins are folded-up chains; heat unfolds them and they join into a firm net, beginning at roughly 60 degrees. Foaming: beaten egg white traps air in thousands of tiny bubbles, and a sponge cake is raised mostly by that air. Binding: egg yolk holds fat and water together, which do not otherwise mix.\n\nNone of egg's jobs belongs to egg alone. Indian kitchens have baked and steamed without eggs for a very long time: curd with soda lifts and sets an eggless cake, besan sets a dhokla or a chilla, mashed banana binds, and ground flaxseed soaked in water makes a gel that binds as well. The foam you whisked from chickpea water does the foaming job.\n\nSalt is the last. A pinch makes sweetness taste fuller, and in bread dough salt tightens the gluten and slows the yeast a little, so that the dough rises steadily.",
+     "unit": "sci.changes.kitchen-science"
+    },
+    {
+     "type": "people",
+     "who": "Joël Roessel and Goose Wohlt, and the home cooks who tested with them",
+     "when": "2014 and 2015",
+     "where": "France and the United States",
+     "text": "The foam you made is new knowledge, only about as old as you are. In December 2014 Joël Roessel in France, who was trying to make egg-free desserts, wrote on his blog that the liquid from tinned beans and chickpeas could be whipped into a foam. In March 2015 Goose Wohlt, an American software engineer, showed that chickpea liquid and sugar alone made a firm meringue, with nothing else added. He gave the liquid a name from two Latin words, aqua for water and faba for bean: aquafaba.\n\nNeither was a food scientist. They shared what they found freely on the internet, and thousands of home cooks tested it, reported failures and improved it within months. Laboratory studies came afterwards. They point to proteins and to soapy substances called saponins that pass from the chickpea into the water and hold the bubbles, and the details are still being worked out.",
+     "credit": "For as long as chickpeas have been boiled, cooks have skimmed the froth off the pot and thrown the water away or added it to gravies. Nobody had thought the froth worth a second look. Asking about a thing everybody throws away is how this discovery began."
+    },
+    {
+     "type": "open",
+     "q": "Is jaggery better for a body than white sugar?",
+     "views": [
+      {
+       "who": "Many families, and Ayurveda's teachers",
+       "view": "Yes. Jaggery is less refined and is given after meals and in winter as a wholesome food. This is a long tradition's teaching."
+      },
+      {
+       "who": "Nutrition scientists who have measured both",
+       "view": "Jaggery keeps small amounts of iron and other minerals that white sugar loses in refining. But jaggery is still mostly the same sugar, sucrose, and a body handles the sweetness of both in nearly the same way."
+      },
+      {
+       "who": "The World Health Organization (guideline of 2015)",
+       "view": "What matters most is the total. It advises keeping all 'free sugars', which include white sugar, jaggery, honey and syrups, to less than a tenth of a day's food energy."
+      },
+      {
+       "who": "Bakers",
+       "view": "They choose for other reasons: jaggery brings its own taste and colour and a little acid, which also helps soda do its work."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write up your fair test like a scientist: what I changed, what I kept the same, what I measured (the three heights), and what I can honestly say. Then draw the chickpea-water foam and write how long the whisking took.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "cups",
+   "n": 7,
+   "title": "Three quarters of a cup",
+   "question": "The recipe says three quarters of a cup, and I need half of that. How do I measure it?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Baking recipes are full of fractions: half a cup, a third of a cup, three quarters of a teaspoon. A cook who halves or doubles a recipe has to add, halve and double those fractions in her head, with batter on her hands. There is a trick that makes it easy: change the cups into spoons. Spoons can be counted, and counting is easier than fractions. Today you find out how many spoons are hiding in your cup.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 22H38V60H8Z"
+       ],
+       [
+        "paper",
+        "M46 34H68V60H46Z"
+       ],
+       [
+        "paper",
+        "M76 44H92V60H76Z"
+       ],
+       [
+        "paper",
+        "M100 50H110V60H100Z"
+       ],
+       [
+        "thin",
+        "M8 60H112"
+       ]
+      ],
+      "text": [
+       [
+        23,
+        16,
+        "1 cup"
+       ],
+       [
+        57,
+        28,
+        "½"
+       ],
+       [
+        84,
+        38,
+        "¼"
+       ],
+       [
+        105,
+        44,
+        "⅛"
+       ]
+      ],
+      "caption": "Four measures in a row, each half the size of the one before: one cup, half a cup, a quarter cup and an eighth of a cup."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How many spoons in a cup?",
+     "need": "A measuring cup, or the steel tumbler or katori your family measures with. A tablespoon and a teaspoon (measuring spoons if you have them). A jug of water, a tray to catch spills, paper and pencil.",
+     "steps": [
+      {
+       "t": "First the spoons. Fill the teaspoon level with water and tip it into the tablespoon. How many teaspoons fill one tablespoon?"
+      },
+      {
+       "t": "Now the cup. Guess how many tablespoons of water will fill your cup to the brim. Write the guess."
+      },
+      {
+       "t": "Fill the cup one level tablespoon at a time. Make a tally mark for each spoon, in bundles of five, so that you cannot lose count."
+      },
+      {
+       "t": "Work out from your total how many tablespoons make half of your cup, and a quarter. Check the quarter by measuring it out and seeing whether four of them fill the cup."
+      },
+      {
+       "t": "If your cup has millilitres printed on it, write the number. Cups sold in India are often 200 or 250 millilitres, and an American recipe means about 240."
+      }
+     ],
+     "record": [
+      {
+       "k": "tspInTbsp",
+       "label": "Teaspoons that filled one tablespoon",
+       "unit": "tsp"
+      },
+      {
+       "k": "tbspInCup",
+       "label": "Tablespoons that filled my cup",
+       "unit": "tbsp"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A recipe needs ¾ cup of milk and you are making half the recipe. Using a 16-tablespoon cup, how much milk is that?",
+     "options": [
+      "4 tablespoons",
+      "6 tablespoons",
+      "8 tablespoons"
+     ],
+     "answer": 1,
+     "why": "6 tablespoons. Three quarters of 16 tablespoons is 12, and half of 12 is 6. As a fraction that is ⅜ of a cup, which no measuring set has, and that is exactly why cooks switch to spoons. If you chose 8, you probably halved the whole cup and not the three quarters. It is a very easy slip."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 4
+     },
+     "do": "Think of the four lamps as four measures, counted in tablespoons: 8 is the half cup, 4 is the quarter cup, 2 is the eighth of a cup, and 1 is one tablespoon. Switch lamps on to make 6 tablespoons. Then 11. Then 13. Then every number from 1 to 15.",
+     "see": "With only four measures, each used once, you can measure out every whole number of tablespoons from 1 to 15. This works because each measure is double the one below it. The same doubling idea runs every computer, and, if you did the Cooking journey, you saw it in the old stone weights and the padi measures."
+    },
+    {
+     "type": "know",
+     "title": "The measures and how they fit together",
+     "text": "A measuring teaspoon is 5 millilitres and a tablespoon is 15, so 3 teaspoons make 1 tablespoon. (Your own count was {tspInTbsp}. Eating spoons from the drawer are not measuring spoons, and may differ.)\n\nA cup of 240 millilitres holds 16 tablespoons, because 16 × 15 = 240. From that one fact comes the whole table: half a cup is 8 tablespoons, a quarter cup is 4, an eighth of a cup is 2, and a sixteenth of a cup is exactly 1 tablespoon. That is the everyday name promised in an earlier sitting.\n\nYour own cup held {tbspInCup} tablespoons. If that is not 16, nothing is wrong. A 250 millilitre cup holds 16 tablespoons and two teaspoons more; a 200 millilitre cup holds 13 and one teaspoon. Inside one recipe, any cup works as long as every ingredient is measured with the same cup, because the ratios stay the same. The size matters only for the spoon-measured things like soda, and when you copy a recipe written for a different cup.\n\nA fraction of a cup is a fraction of a whole: the bottom number says how many equal parts the cup is cut into, the top number says how many of those parts you take. Three quarters is three of the four quarter cups: 4 + 4 + 4 = 12 tablespoons.",
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "know",
+     "title": "A cup measures room, not heaviness",
+     "text": "A cup tells you how much room something fills. It does not tell you how heavy that something is. A cup of water weighs about 240 grams. A cup of sugar weighs less, around 200 grams. A cup of flour weighs much less, somewhere around 120 to 130 grams, because flour is fine and fluffy with air between the grains.\n\nFlour is the tricky one. Scoop a cup straight from the tin and the flour packs down; spoon it in lightly and level it with a knife's flat back and you may have a fifth less. Bakers who want the same cake every time weigh their flour for this reason. If your home has a kitchen scale, weigh a scooped cup and a spooned cup and see.",
+     "unit": "math.weight-capacity.weight"
+    },
+    {
+     "type": "math",
+     "title": "Fractions into spoons",
+     "text": "Use a 16-tablespoon cup for these, then try the last one with your own cup of {tbspInCup} tablespoons.",
+     "worked": [
+      {
+       "t": "¾ cup in tablespoons.",
+       "eq": "¾ of 16 = 12 tablespoons"
+      },
+      {
+       "t": "Half of ¾ cup.",
+       "eq": "12 ÷ 2 = 6 tablespoons"
+      },
+      {
+       "t": "⅓ cup in tablespoons and teaspoons.",
+       "eq": "16 ÷ 3 = 5 tablespoons and 1 teaspoon"
+      },
+      {
+       "t": "Half of 1 tablespoon.",
+       "eq": "3 teaspoons ÷ 2 = 1½ teaspoons"
+      },
+      {
+       "t": "¼ cup + ½ cup, as a fraction and as spoons.",
+       "eq": "¼ + ½ = ¾ cup, and 4 + 8 = 12 tablespoons"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Double ⅜ cup. Give the answer as a fraction and in tablespoons.",
+       "a": "¾ cup, which is 12 tablespoons.",
+       "hint": "⅜ cup is 6 tablespoons."
+      },
+      {
+       "q": "A recipe needs ¼ cup of oil. You are making one and a half times the recipe. How many tablespoons?",
+       "a": "¼ cup is 4 tablespoons. Half of that is 2. So 4 + 2 = 6 tablespoons.",
+       "hint": "One lot, plus half a lot."
+      },
+      {
+       "q": "You have only a tablespoon and need 1 cup and 3 tablespoons of flour. How many spoonfuls?",
+       "a": "16 + 3 = 19 tablespoons.",
+       "hint": "Change the cup into spoons first."
+      },
+      {
+       "q": "How many tablespoons make half of YOUR cup? And a quarter?",
+       "a": "Your count ÷ 2, and your count ÷ 4. If your cup held 13 tablespoons, half is 6½ and a quarter is 3¼.",
+       "hint": "Halve, and halve again."
+      }
+     ],
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "people",
+     "who": "Fannie Farmer",
+     "when": "1857 to 1915",
+     "where": "Boston, USA",
+     "text": "Until about 130 years ago most printed recipes said things like 'butter the size of an egg', 'a teacup of sugar' and 'flour enough to make a stiff dough'. A cook who had grown up watching that dish being made could follow them. A stranger could not.\n\nFannie Farmer had a stroke as a teenager and could not walk for some years. She learned to cook at home, later trained at the Boston Cooking School and became its head. In her cookbook of 1896 she insisted that every measure be level, a cup or spoon filled and then scraped flat, and she wrote amounts for everything. A recipe became something a person could follow exactly without ever having seen the dish. The publisher doubted the book would sell and made her pay for the printing. It sold in millions.",
+     "credit": "Measuring exactly was not her invention. Sweet-makers, vaidyas preparing medicines and temple kitchens in India had long worked to fixed proportions, mostly passed on by word of mouth. And the cooks who measure by hand and eye, by andaaz, are not being careless: their measure is the look and feel of the dough itself, which adjusts for a damp day or a new bag of flour in a way a cup cannot."
+    },
+    {
+     "type": "open",
+     "q": "How exact does baking really need to be?",
+     "views": [
+      {
+       "who": "Pastry chefs",
+       "view": "Very exact. They weigh everything, even water and eggs, to the gram, because cakes and biscuits are sensitive to small changes in the ratio."
+      },
+      {
+       "who": "Elders who make perfect rotis, bhakris and dosas without ever measuring",
+       "view": "The measure is in the hands. Flour changes with the season and the mill, so a fixed amount of water is sometimes wrong, and a hand that knows how the dough should feel is never wrong."
+      },
+      {
+       "who": "Food scientists",
+       "view": "Both are right about different ingredients. The raising agent and the salt need care, because a small error in a small amount is a large error. Flour and water forgive, because flour's own dampness varies anyway."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a measures page for your own kitchen: how many teaspoons in your tablespoon, how many tablespoons in your cup, and from those, how many tablespoons in ½, ¼ and ¾ of your cup. Draw your cup and mark the half and the quarter levels on the drawing.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "n": 8,
+   "title": "From the edge to the middle",
+   "question": "Why is a cake sometimes burnt outside and raw in the middle? And why is an idli white when a dosa from the same batter is brown?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Two puzzles. A thick cake can be dark and dry on the outside while a toothpick pushed into the middle comes out wet. And one bowl of batter gives a white, soft idli in the steamer and a brown, crisp dosa on the tawa. Both puzzles have the same answer: heat has to travel into food from the outside, the journey takes time, and how hot the outside gets decides what happens there.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 56V34Q14 20 34 20H86Q106 20 106 34V56Z"
+       ],
+       [
+        "dark",
+        "M10 56H110V60H10Z"
+       ],
+       [
+        "soft",
+        "M44 56V44Q44 36 60 36Q76 36 76 44V56Z"
+       ],
+       [
+        "red",
+        "M18 12L30 26M29.4 23.1L30 26L27.2 24.9"
+       ],
+       [
+        "red",
+        "M102 12L90 26M92.8 24.9L90 26L90.6 23.1"
+       ],
+       [
+        "red",
+        "M60 76L60 62M58.6 64.6L60 62L61.4 64.6"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        48,
+        "still wet"
+       ],
+       [
+        60,
+        14,
+        "set outside"
+       ]
+      ],
+      "caption": "A thick cake cut through the middle. The outer part is set and the centre is still wet. Arrows show heat coming in from the top, the sides and the bottom."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Thin against thick, in the steamer",
+     "need": "One batch of the journey pancake batter with one extra tablespoon of sugar, two matching steel katoris greased with a little oil, a ruler, toothpicks, an idli steamer or a big pot with a lid and a stand (or a pressure cooker used with its weight taken off), a clock, and a grown-up.",
+     "steps": [
+      {
+       "t": "Pour batter into the first katori to a depth of 1 cm and into the second to a depth of 3 cm. Measure with the ruler held upright against the inside."
+      },
+      {
+       "t": "Your grown-up gets the water boiling, sets both katoris on the stand and shuts the lid. Start the clock."
+      },
+      {
+       "t": "Every five minutes your grown-up lifts the lid, facing the steam away, and pushes one toothpick into the middle of each cake and another near the edge, then hands the toothpicks to you. Wet batter on the pick means not done. A clean pick means set. Write the time each place came out clean.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 44H50V60H20Z"
+         ],
+         [
+          "paper",
+          "M70 28H100V60H70Z"
+         ],
+         [
+          "soft",
+          "M22 54H48V58H22Z"
+         ],
+         [
+          "soft",
+          "M72 38H98V58H72Z"
+         ],
+         [
+          "cut",
+          "M35 30V56"
+         ],
+         [
+          "cut",
+          "M85 14V54"
+         ],
+         [
+          "dark",
+          "M10 60H110V63H10Z"
+         ]
+        ],
+        "text": [
+         [
+          35,
+          72,
+          "1 cm deep"
+         ],
+         [
+          85,
+          72,
+          "3 cm deep"
+         ],
+         [
+          35,
+          24,
+          "toothpick"
+         ]
+        ],
+        "caption": "Two steel katoris side by side, one with a shallow layer of batter and one with a deep layer. A toothpick goes into the middle of each to test whether the centre is cooked."
+       }
+      },
+      {
+       "t": "When both are done and cool, turn them out. Look at the colour of the tops. Compare with the colour of a pancake made from the same batter on the tawa."
+      }
+     ],
+     "record": [
+      {
+       "k": "thinMin",
+       "label": "Minutes until the middle of the 1 cm cake was clean",
+       "unit": "min"
+      },
+      {
+       "k": "thickMin",
+       "label": "Minutes until the middle of the 3 cm cake was clean",
+       "unit": "min"
+      }
+     ],
+     "safety": "Steam burns faster and deeper than hot water. Only your grown-up opens the lid, tests the cakes and lifts the katoris. A pressure cooker is used here only as a pot, with its weight off. You measure, time and read the toothpicks."
+    },
+    {
+     "type": "predict",
+     "q": "The second cake is three times as deep as the first. About how long will its middle take to cook?",
+     "options": [
+      "The same time",
+      "Three times as long",
+      "A good deal more than three times as long"
+     ],
+     "answer": 2,
+     "why": "More than three times. Heat creeping through something does not keep a steady pace like a walker. The further in it has to go, the more the layers behind it slow things down. In the simplest case, twice as deep takes about four times as long, and three times as deep takes about nine times as long. A real cake is not the simplest case, because steam also heats the top and the sides, so your own number will be less than nine. 'Three times' is the sensible first guess, and your clock will show how far off it is."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature inside the batter",
+      "min": 20,
+      "max": 200,
+      "start": 20,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         20,
+         34
+        ],
+        "say": "Room-warm batter. Soda and acid are already making gas. Yeast, if there are any, are feeding and breathing out gas."
+       },
+       {
+        "at": [
+         35,
+         54
+        ],
+        "say": "Ghee and butter melt. The gas in every bubble swells as it warms, and the batter rises. Yeast work at their fastest near the bottom of this range."
+       },
+       {
+        "at": [
+         55,
+         84
+        ],
+        "say": "The setting begins. Yeast die. Starch grains swell with water, from about 60 degrees. Egg and flour proteins join into a net. Wet batter is turning into crumb."
+       },
+       {
+        "at": [
+         85,
+         100
+        ],
+        "say": "Water is turning to steam, pushing the last rise. As long as the crumb is wet, the inside cannot get hotter than about 100 degrees, however hot the pan."
+       },
+       {
+        "at": [
+         101,
+         139
+        ],
+        "say": "Only a surface that has dried out can pass 100 degrees. A crust is forming: dry, firm, still pale."
+       },
+       {
+        "at": [
+         140,
+         180
+        ],
+        "say": "Browning. On the hot, dry surface, sugars and proteins join into hundreds of new substances: golden colour and the smell of baking."
+       },
+       {
+        "at": [
+         181,
+         200
+        ],
+        "say": "Too far. The brown turns dark and bitter, and near 200 degrees the surface begins to burn."
+       }
+      ]
+     },
+     "do": "Slide slowly from 20 to 200 degrees and read each stage. Then slide back to the stage where you think the middle of your thick cake was at ten minutes.",
+     "see": "A bake is a row of changes, each waiting for its own temperature. The outside of a cake runs through all of them while the middle is still at the beginning. Baking well means giving the middle time to reach the setting stage before the outside reaches 'too far'."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 16H100V64H20Z"
+       ],
+       [
+        "soft",
+        "M34 26H86V54H34Z"
+       ],
+       [
+        "fill",
+        "M48 34H72V46H48Z"
+       ],
+       [
+        "red",
+        "M8 40L18 40M15.4 38.6L18 40L15.4 41.4"
+       ],
+       [
+        "red",
+        "M112 40L102 40M104.6 41.4L102 40L104.6 38.6"
+       ],
+       [
+        "red",
+        "M60 6L60 14M61.4 11.4L60 14L58.6 11.4"
+       ],
+       [
+        "red",
+        "M60 76L60 66M58.6 68.6L60 66L61.4 68.6"
+       ]
+      ],
+      "pulses": [
+       {
+        "item": 2,
+        "dur": 3
+       },
+       {
+        "item": 1,
+        "dur": 4
+       }
+      ],
+      "caption": "A block of batter heated from all sides. The outer layer is set, the next layer is setting, and the small centre is still wet batter. The wet centre shrinks as heat arrives."
+     },
+     "do": "Watch the wet middle. Which part of the cake sets last?",
+     "see": "The cooked zone grows inward from every side that touches heat, and the raw zone shrinks toward the centre. The last raw spot is always the point furthest from every hot surface. That spot is where the toothpick goes.",
+     "wish": "A cake cross-section with a 'minutes' slider and a 'thickness' control (thin, thick). Colour shows temperature creeping inward from every heated face; a boundary line marks where the batter has set (about 80 degrees) and moves toward the centre; the surface turns brown only after it dries. With the thick setting the surface browns and then darkens before the boundary reaches the centre, showing why thick bakes need gentler heat for longer."
+    },
+    {
+     "type": "know",
+     "title": "Why the middle is last",
+     "text": "Heat always moves from hotter to cooler. Into a batter, heat moves mostly by conduction: each warm layer passes heat on to the cooler layer next to it. Nothing carries the heat straight to the middle.\n\nBatter is slow at this, and gets slower as it bakes. A risen batter is a foam, and the gas in its bubbles is a poor carrier of heat. The same trapped air that makes a cake light also keeps the heat out of the middle, in the way a woollen blanket full of trapped air keeps heat in a body.\n\nThis explains several kitchen rules at once. Thick bakes are cooked gently and for longer, so the outside does not race ahead. Thin things, a dosa, a pancake, a roti, are cooked fast and hot. A cake pan with a hollow tube in the centre, or an idli plate with its shallow cups, puts every part of the batter close to a hot surface. And a doubled recipe is cooked in two pans, not in one pan twice as deep.\n\nYour own numbers: {thinMin} minutes for 1 cm and {thickMin} minutes for 3 cm.",
+     "unit": "sci.energy.heat-moves"
+    },
+    {
+     "type": "know",
+     "title": "White idli, brown dosa",
+     "text": "Now the second puzzle. Your steamed cake came out pale, and the pancake from the same batter was brown. Steam at kitchen pressure is at about 100 degrees, and a steamed cake stays wet all over. Nothing in a steamer gets hot enough or dry enough to brown.\n\nA tawa is far hotter than 100 degrees. Where batter touches the hot metal, the water at the surface boils away in seconds, the dry surface climbs past about 140 degrees, and browning begins. The top of an oven-baked cake browns for the same reason: hot dry air dries the surface first.\n\nBrowning is a chemical change, with new substances, a new colour and a new smell: check it against the five clues. The Cooking journey gives that change a whole sitting, with its name and the people who worked it out. Here, notice one thing: the brown part of any bake is only a thin skin. Under the crust of every loaf, the crumb is as pale as an idli, because the wet inside never went above the boiling point of water.\n\nPav shows this beautifully. The buns are set to rise touching each other in the tray. Their tops brown; the sides where bun pressed against bun stay white and soft, because no dry heat could reach them.",
+     "unit": "sci.changes.kitchen-science"
+    },
+    {
+     "type": "math",
+     "title": "Twice as deep, four times as long",
+     "text": "In the simplest picture of heat creeping into a slab, the time grows with the depth multiplied by itself. Scientists call that 'the square' of the depth. Then check the picture against your real katoris: {thinMin} and {thickMin} minutes.",
+     "worked": [
+      {
+       "t": "Suppose 1 cm of batter takes 5 minutes. For 2 cm, multiply by 2 × 2.",
+       "eq": "5 × 4 = 20 minutes"
+      },
+      {
+       "t": "For 3 cm, multiply by 3 × 3.",
+       "eq": "5 × 9 = 45 minutes"
+      },
+      {
+       "t": "For half a centimetre, multiply by ½ × ½.",
+       "eq": "5 × ¼ = 1¼ minutes"
+      }
+     ],
+     "ask": [
+      {
+       "q": "By the simple picture, how many times as long should a 4 cm cake take as a 1 cm cake?",
+       "a": "4 × 4 = 16 times.",
+       "hint": "The depth, multiplied by itself."
+      },
+      {
+       "q": "Divide your thick time by your thin time. How many times as long did the 3 cm cake really take? Was it 3, 9, or in between?",
+       "a": "Thick minutes ÷ thin minutes. Most kitchens get something between 3 and 9, because steam heats the cake from the top and sides as well as from below, and the picture counts only one direction.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "A dosa is about 2 millimetres thick and a thick uthappam about 8 millimetres. By the simple picture, how many times as long does the uthappam need?",
+       "a": "It is 4 times as thick, so about 4 × 4 = 16 times as long. That is why an uthappam is cooked on a low flame under a lid.",
+       "hint": "First find how many times as thick."
+      },
+      {
+       "q": "When a simple picture and a real measurement disagree, which one is wrong?",
+       "a": "The measurement is what happened. The picture left something out. A scientist's next job is to find what: here, the heat coming from the sides and top, and the steam inside.",
+       "hint": "Which one did you actually see?"
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "What is the best fire to bake on: wood, charcoal, gas, electricity or the Sun?",
+     "views": [
+      {
+       "who": "Tandoor and wood-oven bakers",
+       "view": "Wood and charcoal give a heat and a taste nothing else matches, and a clay oven holds its heat for hours."
+      },
+      {
+       "who": "The World Health Organization and doctors who study lungs",
+       "view": "Smoke from wood, dung and charcoal burned indoors harms the people who cook, most of them women, and the children beside them. It is linked to millions of early deaths in the world every year. Cleaner fuel saves lives."
+      },
+      {
+       "who": "The women solar-cooker engineers of the Barefoot College at Tilonia in Rajasthan, and other solar-cooking groups",
+       "view": "A curved mirror can gather enough sunlight to cook and bake with no fuel and no smoke. It works only while the Sun is out, and cooks must change their timing to suit the Sun."
+      },
+      {
+       "who": "What is not settled",
+       "view": "Which fuel is kindest overall depends on how the gas or electricity is made, what the cooker costs, and what a family can rely on every day. Engineers, health workers and cooks do not weigh these the same way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your thick cake cut through the middle at ten minutes, as you imagine it: the set part, the wet part, and arrows for the heat. Write your two times. Then write one sentence each for the two puzzles: why the middle cooks last, and why steamed things stay pale.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "n": 9,
+   "title": "The first bakers",
+   "question": "Who baked the first bread, and how did India come to have so many kinds?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Count the breads and bakes of one country: roti, phulka, paratha, puri, naan, kulcha, bhakri, thalipeeth, akki rotti, ragi rotti, makki ki roti, pathiri, appam, idli, dosa, dhokla, pitha, pav, bun, khari, nankhatai, plum cake. Some are rolled and some are patted. Some are raised by steam, some by microbes, some by soda and some not at all. Some cook on a tawa, some on a clay wall, some in steam. Each one is somebody's answer to two questions: which grain grows here, and what fire do we have?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 26A12 12 0 1 0 34 26A12 12 0 1 0 10 26Z"
+       ],
+       [
+        "soft",
+        "M46 14H70V38H46Z"
+       ],
+       [
+        "paper",
+        "M84 18Q98 8 110 24Q104 38 90 36Q80 30 84 18Z"
+       ],
+       [
+        "paper",
+        "M12 60Q22 46 34 60Q22 66 12 60Z"
+       ],
+       [
+        "soft",
+        "M48 58A10 10 0 1 0 68 58A10 10 0 1 0 48 58Z"
+       ],
+       [
+        "fill",
+        "M86 50H108V66H86Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        44,
+        "roti"
+       ],
+       [
+        58,
+        44,
+        "pav"
+       ],
+       [
+        97,
+        44,
+        "naan"
+       ],
+       [
+        22,
+        74,
+        "idli"
+       ],
+       [
+        58,
+        74,
+        "appam"
+       ],
+       [
+        97,
+        74,
+        "dhokla"
+       ]
+      ],
+      "caption": "Six Indian breads and bakes drawn in two rows: a round roti, a square pav, a tear-shaped naan, an idli, a bowl-shaped appam and a block of dhokla."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A bread hunt, and a bhakri patted by hand",
+     "need": "Paper and pencil, an elder to ask, half a cup of jowar, bajra, ragi or rice flour, hot water, a pinch of salt, a plate, and a grown-up with a tawa.",
+     "steps": [
+      {
+       "t": "Rule five columns: name, grain, what raises the bread (nothing, steam, microbes, yeast, soda), how it is shaped (rolled, patted, poured, pressed), and what cooks it (tawa, tandoor, steam, oven, oil). Fill in a row for every bread and bake eaten in your home in a week."
+      },
+      {
+       "t": "Ask the oldest person you can reach, in person or by phone, which breads they ate as a child that you have never eaten, and who made them. Add those rows. Write the person's name beside them."
+      },
+      {
+       "t": "Now make one. Your grown-up pours hot water, a little at a time, on to the flour and salt and mixes with a spoon until it is cool enough to touch. You knead it into a soft ball."
+      },
+      {
+       "t": "Try to roll a piece into a thin rope and stretch it, as you did with wheat dough. Then pat the ball flat on a plate with wet fingertips, turning the plate as you go, as bhakri and akki rotti makers do.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M14 60H106V64H14Z"
+         ],
+         [
+          "paper",
+          "M30 60Q60 46 90 60Z"
+         ],
+         [
+          "cut",
+          "M48 30L52 48M60 26V46M72 30L68 48"
+         ],
+         [
+          "red",
+          "M96 40L104 52M103.7 49.0L104 52L101.3 50.6"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          18,
+          "pat with wet fingers"
+         ],
+         [
+          60,
+          74,
+          "turn the plate as you go"
+         ]
+        ],
+        "caption": "A ball of millet dough being patted flat on a plate with the fingertips. An arrow shows the plate being turned a little after every few pats."
+       }
+      },
+      {
+       "t": "Your grown-up roasts it on the tawa. Eat it hot."
+      }
+     ],
+     "record": [
+      {
+       "k": "breadCount",
+       "label": "Different breads and bakes on my list",
+       "unit": "kinds"
+      },
+      {
+       "k": "elderBread",
+       "label": "A bread an elder told me about that I have never eaten",
+       "unit": ""
+      }
+     ],
+     "safety": "Your grown-up pours the hot water and does the roasting. You knead only when the dough is comfortably warm."
+    },
+    {
+     "type": "predict",
+     "q": "Which came first: farming, or bread?",
+     "options": [
+      "Farming. Nobody could bake before there were fields of grain",
+      "Bread. People baked with wild grain thousands of years before anyone farmed",
+      "They began together"
+     ],
+     "answer": 1,
+     "why": "Bread, as far as we know so far. The oldest bread found is about 14,400 years old, and the first farming of wheat and barley is about 4,000 years younger. The bakers gathered wild grain. 'Farming first' was what most archaeologists thought too, until 2018, so it is a guess in good company. One find changed the answer, and another find could change it again."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Years ago",
+      "min": 0,
+      "max": 15000,
+      "start": 15000,
+      "unit": "years",
+      "show": [
+       {
+        "at": [
+         13500,
+         15000
+        ],
+        "say": "About 14,400 years ago, in what is now north-eastern Jordan. People who hunted and gathered made flat bread from wild grain and the ground roots of a water plant, and baked it at a stone fireplace. The oldest bread yet found."
+       },
+       {
+        "at": [
+         9500,
+         13499
+        ],
+        "say": "About 11,000 to 10,000 years ago, in West Asia. People begin to sow and harvest wheat and barley. Bread is already thousands of years old."
+       },
+       {
+        "at": [
+         6000,
+         9499
+        ],
+        "say": "About 9,000 years ago, at Mehrgarh in Balochistan. Farmers on the edge of the Indian subcontinent are growing wheat and barley."
+       },
+       {
+        "at": [
+         4000,
+         5999
+        ],
+        "say": "About 5,000 to 4,500 years ago. At Kalibangan in Rajasthan, in the oldest layers, houses have clay ovens that look much like the tandoors used in the region today. In Egypt, bakeries make raised bread for the workers who build the pyramids."
+       },
+       {
+        "at": [
+         1500,
+         3999
+        ],
+        "say": "About 2,000 years ago. Bakers in the Roman town of Pompeii sell round loaves marked into eight wedges; some were buried by the volcano and can still be seen. In old Tamil poems of about this age, the food historian K. T. Achaya found appam named."
+       },
+       {
+        "at": [
+         300,
+         1499
+        ],
+        "say": "About 500 years ago. Portuguese ships reach Goa, and with them come wheat loaves raised with yeast and baked in a domed oven. The chilli, the potato and the tomato arrive in the same centuries."
+       },
+       {
+        "at": [
+         0,
+         299
+        ],
+        "say": "The last 300 years. Bakeries and biscuit factories open in Indian towns, sliced bread comes to city shops, and home bakers make cakes in pressure cookers."
+       }
+      ]
+     },
+     "do": "Start at 15,000 years ago and slide toward today. Stop at each change and read it aloud.",
+     "see": "Bread is older than farming, older than pottery and older than writing. Most of the breads on your list are far older than the oven, and the newest way of baking in the house, the box oven, is only a small step at the end of a very long line."
+    },
+    {
+     "type": "know",
+     "title": "Why the grain decides the bread",
+     "text": "Put your bread hunt beside what you learned about gluten, and the map of India's breads begins to make sense.\n\nWhere wheat grows well, in Punjab, Haryana, Uttar Pradesh, Madhya Pradesh and Rajasthan, dough can be stretched, so breads are rolled thin and puffed with steam (roti, phulka), folded in layers (paratha), or raised and slapped on a tandoor wall (naan, kulcha).\n\nWhere millets grow, on the dry Deccan in Maharashtra, north Karnataka and Telangana, the dough has no gluten and cannot be rolled thin or pulled. So it is patted by hand with hot water, as you did: jowar and bajra bhakri, ragi rotti. Maize in the Punjab winter gives makki ki roti, patted the same way.\n\nWhere rice grows, across the South, the East and the Northeast, cooks found other answers: grind the rice wet with urad dal and let microbes raise the batter (idli, dosa), ferment rice batter for appam, press rice dough into strings and steam it (idiyappam), or steam rice flour in leaves and bamboo (puttu, the pithas of Assam and Bengal).\n\nNo bread here is a poor copy of another. Each fits its grain, and each grain fits its soil and rain.",
+     "unit": "sci.food.where-food-comes-from"
+    },
+    {
+     "type": "people",
+     "who": "Amaia Arranz-Otaegui, Lara González Carretero and Tobias Richter",
+     "when": "Found 2012 to 2015; published 2018",
+     "where": "Shubayqa 1, in the Black Desert of Jordan",
+     "text": "At a place called Shubayqa 1, a team led by the archaeologist Tobias Richter dug out a round stone fireplace last used about 14,400 years ago. In its ashes were hundreds of charred scraps of food. Amaia Arranz-Otaegui, a scientist who studies ancient plant remains, noticed that two dozen of them were not seeds or roots. Under a powerful microscope they showed the tiny holes of a crumb, like the ones you counted in your own bread. Lara González Carretero, who had studied what burnt bread and porridge look like when magnified, helped to confirm it: these were crumbs of flat bread.\n\nThe bakers were hunters and gatherers, people of a culture archaeologists call Natufian. They had collected wild grain, taken off the husks, ground and sieved the flour, mixed a dough and baked it. That is a great deal of work for a little food. The team think bread may at first have been a special food, made for gatherings.",
+     "credit": "The discovery rested on scraps that earlier digs would have thrown out as bits of charcoal. And the bakers themselves, 14,400 years ago, have no names at all. Nobody can know who among them gathered, ground and baked."
+    },
+    {
+     "type": "people",
+     "who": "K. T. Achaya",
+     "when": "1923 to 2002",
+     "where": "Born in Kollegal, Karnataka; worked in Hyderabad, Mumbai and Mysuru",
+     "text": "Much of what can be said with any confidence about the history of Indian food was gathered by one man in his retirement. K. T. Achaya was a chemist who spent his working life studying oils and oilseeds. Then he turned to a question no scientist had taken seriously: what did people in India eat, and when? He read old poems, medical texts, temple inscriptions, travellers' diaries and reports from archaeological digs, in several languages, and noted every mention of a food. His books, the best known printed in 1994, are still where food writers begin.\n\nHe was careful to say where the evidence ran out, and some of his suggestions are still argued over. You will meet one in the open question at the end of this sitting.",
+     "credit": "Achaya himself pointed out how little the old books say about the people who actually cooked. Texts were written by poets, priests and doctors. The women at the grinding stone and the bakers at the tandoor appear in them only in passing."
+    },
+    {
+     "type": "history",
+     "title": "Baking without an oven",
+     "when": "Old ways still in use",
+     "text": "A box oven with a dial is a recent thing in Indian homes, and countless excellent bakes have never needed one. Each older way is a different answer to the problem you studied in the last sitting: how to bring heat to every side of the food.\n\nSteam surrounds the food completely and cannot burn it: idli, dhokla, puttu, momos in the hills. The tawa heats from below only, so what goes on it is thin. The tandoor is a clay jar with a fire at the bottom; breads are slapped on to its hot inner wall and cook from the wall and from the fire's glow at once. The word itself has travelled a long way: it comes through Persian from a word used in ancient Mesopotamia.\n\nAnd there is 'dum': a heavy pot is sealed and set on embers, and more live embers are heaped on the lid, so that heat comes from below and from above. That is an oven made out of a pot. Goa's layered sweet bebinca was traditionally baked this way, one thin layer at a time, with heat on the lid. Home bakers all over India do the same today when they bake a cake in a pressure cooker used as a dry, closed pot."
+    },
+    {
+     "type": "open",
+     "q": "Where did the idli come from?",
+     "views": [
+      {
+       "who": "K. T. Achaya",
+       "view": "A Kannada work of about 920 CE names a food called iddalige, and a Sanskrit text of about 1130 CE describes it, but these early descriptions do not mention rice, or souring the batter overnight, or steaming. He suggested that the steamed, fermented idli we know may have taken shape later, perhaps with ideas brought by cooks who travelled between South India and Indonesia."
+      },
+      {
+       "who": "Other food writers and many cooks",
+       "view": "They doubt this. Steaming and fermenting are both very old in South India, there is no clear record of such a dish in Indonesia at the time, and the simplest story is that the idli changed slowly at home."
+      },
+      {
+       "who": "What nobody has",
+       "view": "A recipe, a steamer or any direct evidence from the centuries in between. Old texts name foods far more often than they explain how to make them."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your bread hunt table into your book. Circle every bread made from a grain that has no gluten. Then draw an outline of India and write three breads where they belong, each with its grain.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "pav",
+   "n": 10,
+   "title": "Pav, and the bakers awake before dawn",
+   "question": "Who bakes the bread that is in the shop by morning, and where did pav come from?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In a Goan village the day begins with a horn: a rubber-bulb horn on a bicycle, squeezed by the poder, the bread seller, with a big basket of warm bread tied behind the seat. In Srinagar people walk to the kandur's shop before sunrise for flat breads straight from the tandoor. In Mumbai, trays of pav reach the stalls before the first trains fill. Bread that is fresh at six in the morning was shaped at three. Somebody was awake.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 58A12 12 0 1 0 40 58A12 12 0 1 0 16 58Z"
+       ],
+       [
+        "thin",
+        "M74 58A12 12 0 1 0 98 58A12 12 0 1 0 74 58Z"
+       ],
+       [
+        "dark",
+        "M28 58L50 34H76L86 58M50 34L58 58H28M76 34L72 26H80"
+       ],
+       [
+        "paper",
+        "M80 20H108V40H80Z"
+       ],
+       [
+        "soft",
+        "M83 20A4 4 0 1 0 91 20A4 4 0 1 0 83 20ZM90 20A4 4 0 1 0 98 20A4 4 0 1 0 90 20ZM97 20A4 4 0 1 0 105 20A4 4 0 1 0 97 20Z"
+       ]
+      ],
+      "text": [
+       [
+        94,
+        10,
+        "basket of pav"
+       ],
+       [
+        56,
+        76,
+        "the poder's cycle"
+       ]
+      ],
+      "caption": "A bicycle with a large basket of bread tied behind the seat: the cycle of a Goan bread seller."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Shape a tray of pav, and ask a baker",
+     "need": "A cup of maida or atta made into a soft dough (with a quarter teaspoon of dried yeast and a pinch of sugar if you have yeast; without if you do not), a small steel plate or tin with a rim, a little oil, a damp cloth, paper and pencil. A grown-up with an oven or a lidded heavy pan if you want to bake them.",
+     "steps": [
+      {
+       "t": "Divide the dough into six equal pieces. How will you make them equal? Halve the dough, then cut each half into three, and compare the pieces in your two palms."
+      },
+      {
+       "t": "Roll each piece into a smooth ball by cupping your hand over it on the table and moving your hand in small circles."
+      },
+      {
+       "t": "Oil the plate. Set the balls on it in two rows of three, a finger's width apart. Cover with the damp cloth. If your dough has yeast, leave the plate somewhere warm for an hour and look every twenty minutes: the balls swell until they press against each other.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M22 14H98V66H22Z"
+         ],
+         [
+          "soft",
+          "M27.5 30A10.5 10.5 0 1 0 48.5 30A10.5 10.5 0 1 0 27.5 30ZM49.5 30A10.5 10.5 0 1 0 70.5 30A10.5 10.5 0 1 0 49.5 30ZM71.5 30A10.5 10.5 0 1 0 92.5 30A10.5 10.5 0 1 0 71.5 30ZM27.5 52A10.5 10.5 0 1 0 48.5 52A10.5 10.5 0 1 0 27.5 52ZM49.5 52A10.5 10.5 0 1 0 70.5 52A10.5 10.5 0 1 0 49.5 52ZM71.5 52A10.5 10.5 0 1 0 92.5 52A10.5 10.5 0 1 0 71.5 52Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          76,
+          "rising until they touch"
+         ]
+        ],
+        "caption": "Six balls of dough in two rows of three on a tray. They have risen until each one presses against its neighbours."
+       }
+      },
+      {
+       "t": "Baking is optional. Your grown-up may bake the tray in an oven, or in a closed heavy pan on a low flame. Look for the white sides where bun touched bun."
+      },
+      {
+       "t": "Find a baker to ask: at a bakery near you with a grown-up, or the person who makes the rotis or bread in your own home. Ask three things. What time do you start? Who taught you? What is the hardest part? Write the answers in their words."
+      }
+     ],
+     "record": [
+      {
+       "k": "bakerStart",
+       "label": "The time my baker starts work",
+       "unit": ""
+      },
+      {
+       "k": "bakerTaught",
+       "label": "Who taught my baker",
+       "unit": ""
+      }
+     ],
+     "safety": "The oven or the hot pan is your grown-up's job."
+    },
+    {
+     "type": "predict",
+     "q": "When bread baking began in Goa about 500 years ago, there were no packets of yeast. What did the bakers use to raise the dough?",
+     "options": [
+      "Cooking soda",
+      "Fresh toddy from the coconut palm",
+      "Nothing: the bread was flat"
+     ],
+     "answer": 1,
+     "why": "Toddy. The sweet sap tapped from the flower stalk of a coconut palm begins to ferment within hours, because wild yeasts settle in the sap and multiply. A splash of that living, frothing sap in the dough did the work of a packet of yeast. Soda is a sensible guess, but baking soda as a kitchen powder is less than 200 years old."
+    },
+    {
+     "type": "math",
+     "title": "Counting backwards from six o'clock",
+     "text": "Bread must be on the cycle at 6:00 in the morning. A baker plans by counting backwards from that time. Your own baker starts at {bakerStart}.",
+     "worked": [
+      {
+       "t": "Baking takes 20 minutes. When must the trays go into the oven?",
+       "eq": "6:00 − 20 min = 5:40"
+      },
+      {
+       "t": "The shaped buns rise for 45 minutes before baking.",
+       "eq": "5:40 − 45 min = 4:55"
+      },
+      {
+       "t": "Cutting and shaping takes 30 minutes.",
+       "eq": "4:55 − 30 min = 4:25"
+      },
+      {
+       "t": "The first rise takes 2 hours, and mixing and kneading 25 minutes before that.",
+       "eq": "4:25 − 2 h = 2:25, and 2:25 − 25 min = 2:00"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How long is it altogether from the start of mixing to the bread leaving at 6:00?",
+       "a": "From 2:00 to 6:00 is 4 hours.",
+       "hint": "Or add: 25 + 120 + 30 + 45 + 20 minutes = 240 minutes."
+      },
+      {
+       "q": "On a cold morning the first rise takes 3 hours, not 2. When must the baker start?",
+       "a": "One hour earlier: 1:00 in the night.",
+       "hint": "Everything before the rise moves back by the extra hour."
+      },
+      {
+       "q": "An oven holds 4 trays, and each tray holds 6 rows of 5 buns. How many buns come out of one baking?",
+       "a": "6 × 5 = 30 on a tray, and 4 × 30 = 120 buns.",
+       "hint": "One tray first."
+      },
+      {
+       "q": "The village needs 600 buns. How many bakings is that, and how many minutes of oven time at 20 minutes each?",
+       "a": "600 ÷ 120 = 5 bakings, and 5 × 20 = 100 minutes. The first batch must go in well before 5:40.",
+       "hint": "How many 120s make 600?"
+      }
+     ],
+     "unit": "math.time.daily-time"
+    },
+    {
+     "type": "people",
+     "who": "Jaswantiben Popat and the women of Lijjat; Prema Purao and the women of the khanavals",
+     "when": "Lijjat from 1959; Annapurna Mahila Mandal from 1975",
+     "where": "Mumbai",
+     "text": "Most of the bread of India has never come from a bakery. It is rolled and roasted at home, every day, mostly by women, and is counted in no record. Two groups of Mumbai women turned that unpaid skill with dough into income on their own terms.\n\nIn March 1959 seven women in a crowded building in Girgaum, Jaswantiben Popat among them, borrowed 80 rupees, bought flour and spices, and rolled papads on their terrace to sell. They ran the work as a cooperative: every woman who rolls is a co-owner. Lijjat grew to tens of thousands of member-owners across India. A papad is dried in the sun and not baked, but the skill is a dough-maker's skill: the right flour, the right base-rich salt, an even hand with the rolling pin.\n\nThe city's mill workers, mostly men living far from their families, ate at khanavals: home kitchens where a woman cooked rotis, bhakris and meals for dozens of paying boarders. The women were always in debt to moneylenders. In 1975 Prema Purao helped them form the Annapurna Mahila Mandal, which gave small loans the women guaranteed for each other.",
+     "credit": "Women who feed a neighbourhood from a home kitchen are rarely called bakers or businesswomen, and their names are seldom written down. If the person who answered your questions today makes bread at home, the name you wrote is a record that did not exist before."
+    },
+    {
+     "type": "people",
+     "who": "Bernardino Ramazzini, and the bakers he listened to",
+     "when": "1633 to 1714; his book was printed in 1700",
+     "where": "Modena and Padua, Italy",
+     "text": "Bernardino Ramazzini was a doctor who did something other doctors of his time did not: he visited workplaces and asked sick people, 'What is your work?' His book on the diseases of workers, printed in 1700, has a chapter on bakers and millers. He described their coughs and shortness of breath from breathing flour dust, their swollen hands from kneading, and the strain of working through the night while others slept.\n\nDoctors now call the breathing illness baker's asthma. It is still one of the more common lung illnesses caused by work, in every country. It can be prevented with good air flow, covered mixers, and less dust thrown into the air.\n\nBakers still work while others sleep, so that the bread is fresh by morning. When a food is cheap, plain and everywhere, the people who make it are easy to forget.",
+     "credit": "Ramazzini is called the founder of the study of work and health. What he wrote down, the workers already knew. The bakers were the ones who told him."
+    },
+    {
+     "type": "history",
+     "title": "How pav came to India",
+     "when": "From the 1500s",
+     "text": "The Portuguese took Goa in 1510. In Portugal, bread meant a wheat loaf raised with yeast and baked in a domed oven, and their word for it was pão. Goa had rice, coconut and fish, and almost no wheat bread. Accounts of Goan food history say that priests of the Jesuit order taught baking to Goan families in the middle of the 1500s, first in the villages of Salcete in south Goa.\n\nThose families made the bread their own. With no yeast to buy, they raised the dough with coconut toddy. They built wood-fired ovens of mud and laterite stone. The baker came to be called the poder, from the Portuguese word padeiro. Goan bakers still make many shapes: the soft square pao, the round poi made with wheat bran, the crusty undo, and the hard, ring-shaped kankon, named after a bangle.\n\nGoan bakers and cooks went to work in Bombay and other port cities, and the bread travelled with them. There the name became pav. In the 1960s a Mumbai street-food seller put a fried potato vada inside one; the vada pav is usually credited to Ashok Vaidya, who had a stall near Dadar station.\n\nYou may hear other stories of the name: that pav means 'a quarter', because the buns are sold in fours, or that the dough was kneaded by foot, 'pav' in Hindi. People who study words say these were made up afterwards. The word is the Portuguese pão."
+    },
+    {
+     "type": "history",
+     "title": "Bakeries with stories",
+     "when": "1800s and 1900s",
+     "text": "Thalassery, Kerala. Mambally Bapu learned biscuit-making in Burma, came home, and opened the Royal Biscuit Factory in 1880. The story told in Thalassery and by his family is that in 1883 a British planter, Murdoch Brown, gave him a slice of plum cake from England and asked whether he could make one. Bapu had a mould made by a local blacksmith, used local ingredients, and delivered the cake that December. It is remembered as the first Christmas cake baked in India. No paper from the time proves the story, and the bakeries of north Kerala have kept it alive.\n\nMumbai, Pune and Hyderabad. Zoroastrian families from Iran, known as Iranis, arrived through the 1800s and early 1900s and opened cafés and bakeries. Their hard-crusted brun pav, soft bun with butter, and biscuits baked in wood-fired ovens became part of each city.\n\nSurat, Gujarat. A Parsi bakery there, Dotivala, says in its own family history that its founder took over the ovens of a bakery first run by Dutch traders. Surat is known for nankhatai, the crumbly ghee biscuit.\n\nSrinagar, Kashmir. The neighbourhood baker, the kandur, bakes a different tandoor bread for each time of day: girda and lavasa in the morning, and others, such as the sesame-topped tsochwor, in the afternoon."
+    },
+    {
+     "type": "open",
+     "q": "Pav came with the Portuguese. Is it an Indian food?",
+     "views": [
+      {
+       "who": "Writers on Goan food history, among them the historian Fátima da Silva Gracias",
+       "view": "Their accounts show that Goans did not simply copy a foreign bread. They changed the leavening, the oven, the shapes and the way it is eaten, with xacuti and with chana, until it was a Goan food."
+      },
+      {
+       "who": "People who look at where ingredients began",
+       "view": "By that test very little is 'purely' from anywhere. The chilli, potato, tomato, groundnut and maize in today's Indian cooking all came from the Americas in the same centuries as pav."
+      },
+      {
+       "who": "Many cooks",
+       "view": "A food belongs to the people who make it, feed their children with it and miss it when they are away. Vada pav is as much Mumbai's as the idli is Madurai's."
+      },
+      {
+       "who": "What stays open",
+       "view": "The bread arrived together with conquest, and people in Goa were punished for keeping older ways. Whether the history of how a food came should change how people feel about it has no single answer."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write down your baker's three answers, with their name and the date you asked. Draw your tray of six buns before and after rising. Then draw a clock face showing the time your baker starts, and beside it a clock showing the time you get up.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 11,
+   "title": "What bread does inside you",
+   "question": "What does my body do with a roti, and why can some people not eat wheat at all?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A roti is mostly starch, with some protein, a little fat, and, if it is made from atta, the bran of the grain. A body takes each of these apart in a different place and uses them for different things. For most people wheat is good food. For some people one part of it, the gluten you washed out of the dough, sets their body's defences against their own gut. Both of these are true, and today you look at both.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 40A16 16 0 1 0 40 40A16 16 0 1 0 8 40Z"
+       ],
+       [
+        "red",
+        "M44 40L56 40M53.4 38.6L56 40L53.4 41.4"
+       ],
+       [
+        "soft",
+        "M62.6 28A3.4 3.4 0 1 0 69.4 28A3.4 3.4 0 1 0 62.6 28ZM70.6 28A3.4 3.4 0 1 0 77.4 28A3.4 3.4 0 1 0 70.6 28ZM78.6 28A3.4 3.4 0 1 0 85.4 28A3.4 3.4 0 1 0 78.6 28ZM86.6 28A3.4 3.4 0 1 0 93.4 28A3.4 3.4 0 1 0 86.6 28ZM94.6 28A3.4 3.4 0 1 0 101.4 28A3.4 3.4 0 1 0 94.6 28Z"
+       ],
+       [
+        "thin",
+        "M69.4 28H70.6M77.4 28H78.6M85.4 28H86.6M93.4 28H94.6"
+       ],
+       [
+        "cut",
+        "M64 50Q72 44 80 50T96 50T108 50"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        64,
+        "a roti"
+       ],
+       [
+        84,
+        18,
+        "starch: a chain of sugars"
+       ],
+       [
+        86,
+        62,
+        "protein: a folded chain"
+       ]
+      ],
+      "caption": "A roti, and an arrow to what it is mostly made of: starch, drawn as a chain of sugar beads, and protein, drawn as a long folded chain."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The sweet roti, and a label hunt",
+     "need": "A piece of plain roti, bread or idli with nothing on it, a clock, five packets from the kitchen shelf (biscuits, noodles, rava, a sauce, a snack), paper and pencil.",
+     "steps": [
+      {
+       "t": "Take a bite of the plain roti. Notice the taste. Now chew, and keep chewing without swallowing, counting your chews: thirty, forty, fifty. Does the taste change? Write the count at which you first noticed a faint sweetness, or write 'none' if you noticed nothing."
+      },
+      {
+       "t": "Turn each packet over and read the ingredients. Look for the words wheat, wheat flour, maida, atta, rava, sooji, semolina, barley, malt and gluten. Tick the packets that hold any of them."
+      },
+      {
+       "t": "Sort the grains and flours in your kitchen into two groups. Wheat family: atta, maida, rava or sooji, dalia, vermicelli, barley. No-gluten group: rice and rice flour, ragi, jowar, bajra, maize, besan, all the dals, sabudana, potato.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M8 16H56V68H8Z"
+         ],
+         [
+          "soft",
+          "M64 16H112V68H64Z"
+         ],
+         [
+          "thin",
+          "M8 28H56M64 28H112"
+         ]
+        ],
+        "text": [
+         [
+          32,
+          24,
+          "wheat family"
+         ],
+         [
+          88,
+          24,
+          "no gluten"
+         ],
+         [
+          32,
+          40,
+          "atta, maida"
+         ],
+         [
+          32,
+          52,
+          "rava, dalia"
+         ],
+         [
+          88,
+          40,
+          "rice, ragi"
+         ],
+         [
+          88,
+          52,
+          "jowar, besan"
+         ]
+        ],
+        "caption": "Two boxes for sorting kitchen grains. The wheat family holds atta, maida, rava and dalia. The no-gluten box holds rice, ragi, jowar and besan."
+       }
+      },
+      {
+       "t": "Count how many things your family ate yesterday that came from the wheat family."
+      }
+     ],
+     "record": [
+      {
+       "k": "chews",
+       "label": "Chews before the roti tasted faintly sweet",
+       "unit": "chews"
+      },
+      {
+       "k": "wheatPackets",
+       "label": "Packets out of five that had wheat, barley or gluten",
+       "unit": "packets"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of these has gluten in it?",
+     "options": [
+      "Rice flour",
+      "Rava (sooji)",
+      "Ragi flour"
+     ],
+     "answer": 1,
+     "why": "Rava. Rava, or sooji, is wheat ground coarse, so upma, rava idli, rava dosa and sooji halwa all hold gluten. So do maida, dalia, vermicelli and most biscuits, noodles and breads. This surprises many people, because rava does not look or feel like flour. For a person who must avoid gluten, knowing which foods are wheat in another form matters every single day."
+    },
+    {
+     "type": "know",
+     "title": "Starch: a chain your body unbuttons",
+     "text": "Starch is how a wheat plant stores food for her seed. A starch molecule is a very long chain of sugar units joined end to end, hundreds or thousands of them. Whole, the chain does not taste sweet, because it is too big to fit the sweet-sensing spots on your tongue.\n\nYour saliva holds an enzyme called amylase. Enzymes are proteins that do one job very fast; this one snips starch chains into short pieces, and the shortest pieces are sugars. That is the faint sweetness after long chewing. Not everyone notices it, and people differ in how much amylase their saliva holds.\n\nMost of the work happens further on, in the small intestine, where more amylase finishes the cutting. The single sugar units pass through the gut wall into the blood, which carries them to every cell. Cells use that sugar as fuel, to move, to keep warm, to think and to grow.\n\nAtta keeps the bran and the germ of the grain; maida has had them sifted out. Bran is fibre, which human enzymes cannot cut. It slows the rush of sugar into the blood, and it travels on to the large intestine, where it feeds the microbes who live there.",
+     "unit": "sci.body.digestion"
+    },
+    {
+     "type": "know",
+     "title": "Protein: taken apart and built again",
+     "text": "About a tenth of wheat flour is protein, and most of that is the gluten-forming proteins. Proteins are chains too, made of twenty kinds of small units called amino acids. Your stomach and small intestine cut food proteins down to single amino acids, and your cells join those up again in new orders to build your own proteins: muscle, skin, hair, enzymes such as amylase.\n\nA body can make some amino acids for itself and must get the others from food. Wheat is short of one of these, called lysine. Dals have plenty of lysine and are short of a different one that wheat has. Eaten in the same day, the two fill each other's gap. Roti with dal, idli with sambar, rice with rajma, bhakri with pithla: the pairings that Indian kitchens settled on long ago are the ones nutrition science recommends.",
+     "unit": "sci.food.nutrients"
+    },
+    {
+     "type": "know",
+     "title": "Coeliac disease: when gluten sets off the body's defences",
+     "text": "Human enzymes cannot cut gluten proteins up completely. Some tough fragments are always left in the gut. In most people those fragments pass along and do no harm.\n\nIn a person with coeliac disease, the body's defence system mistakes those fragments for a danger. The defence cells who normally fight germs attack the lining of the person's own small intestine. That lining is covered in millions of tiny finger-like folds called villi, which is where food passes into the blood. Under attack the villi shrink and flatten, and less and less food can be taken in, however much the person eats.\n\nThe signs differ from person to person: stomach pain, loose motions, a swollen belly, tiredness, blood short of iron, a child who is not growing as expected. Some people have very few signs. The disease runs in families. A person needs certain genes to get it, but about a third of all people carry those genes and nearly all of them stay well, and nobody yet knows exactly what makes the difference.\n\nDoctors find coeliac disease with a blood test, often followed by a look at a tiny piece of the gut lining. The testing must be done while the person is still eating wheat, or it shows nothing. So anyone who suspects it should see a doctor before giving wheat up. So far there is one treatment: no gluten at all, for life. No wheat, barley or rye, not even crumbs. On that food the lining heals and the villi grow back.\n\nCoeliac disease is not a food fashion and not fussiness. It is also different from wheat allergy, which is another kind of reaction. Across much of the world about one person in a hundred has it. In India, a study of about 23,000 adults published in 2016 found it in roughly one in a hundred people in the North, where wheat is the daily grain, and in about one in a thousand in the South. Doctors think most people in India who have it have not yet been told.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 50H54V64H8Z"
+       ],
+       [
+        "paper",
+        "M10 50V28Q13 22 16 28V50ZM20 50V26Q23 20 26 26V50ZM30 50V28Q33 22 36 28V50ZM40 50V26Q43 20 46 26V50Z"
+       ],
+       [
+        "paper",
+        "M66 50H112V64H66Z"
+       ],
+       [
+        "paper",
+        "M68 50V46Q74 42 80 46V50ZM84 50V45Q90 41 96 45V50ZM98 50V46Q103 43 108 46V50Z"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        16,
+        "healthy: tall villi"
+       ],
+       [
+        89,
+        16,
+        "coeliac: flattened"
+       ],
+       [
+        60,
+        76,
+        "the lining of the small intestine"
+       ]
+      ],
+      "caption": "The lining of the small intestine in two pictures. On the left, tall finger-like villi stand up from the lining. On the right, in coeliac disease, the villi are short and flattened."
+     },
+     "unit": "sci.body.immune-system"
+    },
+    {
+     "type": "know",
+     "title": "Baking without gluten",
+     "text": "For a family that must cook without gluten, Indian kitchens start with an advantage: a great many of the country's oldest breads never had any. Idli, dosa, appam, idiyappam, puttu, pathiri, akki rotti, ragi rotti, jowar and bajra bhakri, makki ki roti, dhokla, besan chilla, the rice pithas of the East. Look back at the circles on your bread hunt.\n\nEach of them holds its gas or its shape by some other means than a gluten net: the sticky gums of urad dal, a batter thickened by fermenting, starch set quickly by steam, or simply being patted thin.\n\nA loaf of gluten-free bread that rises like wheat bread is harder, because nothing else stretches quite like gluten. Bakers add things that hold water and form a soft gel. One of the best is the husk of isabgol, the seed coat of a small plant grown mostly in Gujarat and Rajasthan, which swells into a stretchy gel when wet. Egg helps too.\n\nThe real difficulty is not the cooking. It is the hidden wheat: flour dusted on a board, the same oil used for puris, a spoon that stirred the upma. If someone at your table has coeliac disease, the careful cook is part of their treatment."
+    },
+    {
+     "type": "people",
+     "who": "Willem-Karel Dicke, with J. H. van de Kamer and H. A. Weijers",
+     "when": "Dicke lived 1905 to 1962; his thesis was presented in 1950",
+     "where": "The Hague and Utrecht, the Netherlands",
+     "text": "For centuries doctors knew of children who wasted away while eating plenty, and did not know why. In 1888 the London doctor Samuel Gee wrote that if such a child could be cured at all, it would have to be by food. He did not know which food.\n\nWillem-Karel Dicke, a children's doctor in The Hague, suspected wheat from the 1930s. Then came the last winter of the Second World War, 1944 to 1945, when the west of the Netherlands was starving and there was almost no bread. Dicke saw that the children in his care with this illness did not get worse in the famine as he feared. Several got better. When bread returned, they fell ill again. After the war he tested this carefully with the chemist J. H. van de Kamer and the children's doctor H. A. Weijers, who measured exactly how much of their food the children were taking in on different diets. Wheat and rye made the children ill; rice and maize did not. The culprit was traced to gluten.",
+     "credit": "The first clear description of the illness is nearly two thousand years old, by the Greek doctor Aretaeus of Cappadocia, whose word for it gives us 'coeliac'. In India the disease was long said to be rare or absent. Children's doctors in the North reported it in the 1960s, and it took surveys led by Indian researchers, among them B. S. Ramakrishna and Govind Makharia, to show how common it is."
+    },
+    {
+     "type": "open",
+     "q": "Some people without coeliac disease say they feel better when they stop eating wheat. Is gluten the cause?",
+     "views": [
+      {
+       "who": "Many of those people, and some of their doctors",
+       "view": "The bloating, pain and tiredness are real and they ease without wheat. Doctors have a name for it: non-coeliac gluten sensitivity, or wheat sensitivity."
+      },
+      {
+       "who": "Jessica Biesiekierski, Peter Gibson and colleagues at Monash University in Australia",
+       "view": "Their first trial, in 2011, found that gluten did seem to bring on symptoms. When they repeated it more strictly in 2013, the gluten itself made little difference. Their findings pointed instead at certain sugars in wheat, also found in onion, garlic and some beans, that the gut's microbes ferment into gas."
+      },
+      {
+       "who": "Coeliac specialists",
+       "view": "Whatever the cause turns out to be, nobody should drop wheat without being tested for coeliac disease first, because the test stops working once the wheat stops."
+      },
+      {
+       "who": "What is not known",
+       "view": "Whether there is one condition here or several, what in wheat sets each one off, and why it seems to be reported more now than fifty years ago."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the journey of one bite of roti: the mouth (and what amylase does there), the stomach, the small intestine with its villi, and the blood. Write your chew count. Then write a short note for a cook who is about to feed a guest with coeliac disease: three things to do.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "bake",
+   "n": 12,
+   "title": "Bake for your family",
+   "question": "Can I plan, scale and bake something real for everyone at home, and write the recipe so that anyone could follow it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at what you now know. You know who blows up a batter and what a raising agent needs. You can tell a clue from proof. You can halve and double a recipe and turn cups into spoons. You know what gluten is, where the holes come from, what each ingredient is doing, how heat gets to the middle, who baked first and who is baking tonight. Today all of it goes into one bake, made by you, for your family, with a grown-up as your partner at the fire. Then you write the recipe. A recipe in your own hand, tested by you, is a real thing to add to the world.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M22 50Q60 40 98 50V54H22Z"
+       ],
+       [
+        "paper",
+        "M26 42Q60 32 94 42V46H26Z"
+       ],
+       [
+        "paper",
+        "M30 34Q60 24 90 34V38H30Z"
+       ],
+       [
+        "dark",
+        "M12 56H108V60H12Z"
+       ],
+       [
+        "paper",
+        "M86 8H110V26H86Z"
+       ],
+       [
+        "thin",
+        "M90 13H106M90 17H106M90 21H100"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        72,
+        "your bake, your recipe"
+       ]
+      ],
+      "caption": "A stack of three pancakes on a plate, with a small handwritten recipe card beside it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan it, scale it, bake it, serve it",
+     "need": "Your Baking Book, a pencil, the ingredients for the bake you choose, your measures, and your grown-up. Ideas that need no oven: a stack of journey pancakes; steamed katori cakes; dhokla; rava idli; a banana pancake. With an oven, if you have one: a simple cake or a tray of nankhatai.",
+     "steps": [
+      {
+       "t": "Choose your bake. Count the people who will eat and decide how many pieces each will get. Multiply. That is the number you must make."
+      },
+      {
+       "t": "Find how many pieces one recipe makes, and work out how many times to multiply the recipe. Round up to the next easy amount (a half or a whole). Write the scaled amount of every ingredient, and change awkward fractions of a cup into spoons."
+      },
+      {
+       "t": "Decide your one improvement, from your fair test or your own idea: a little more jaggery, a mashed banana, a pinch of cardamom, ragi flour for a quarter of the flour. Change only one thing from the recipe, so that you will know what made the difference."
+      },
+      {
+       "t": "Set everything out, measured, before any heat goes on. Read your plan to your grown-up and agree who does what: you measure, mix, pour into cold katoris and call the timings; your grown-up does every step with a flame, steam, hot tawa or oven."
+      },
+      {
+       "t": "While it cooks, watch for the five clues and say them aloud. Ask your grown-up to test the middle with a toothpick, and you read the toothpick."
+      },
+      {
+       "t": "Serve it yourself. Ask each person for one honest word about it and write every word down, the unkind ones too."
+      }
+     ],
+     "record": [
+      {
+       "k": "eaters",
+       "label": "People I baked for",
+       "unit": "people"
+      },
+      {
+       "k": "times",
+       "label": "How many times I multiplied the recipe",
+       "unit": "times"
+      },
+      {
+       "k": "pieces",
+       "label": "Pieces I made",
+       "unit": "pieces"
+      }
+     ],
+     "safety": "Every step with heat, steam or hot oil belongs to your grown-up: lighting, pouring on to a tawa, flipping, opening a steamer, putting trays in and out of an oven. Wash your hands before you start, tie back long hair, and let the bake cool before you cut and serve."
+    },
+    {
+     "type": "predict",
+     "q": "Seven people, two pancakes each. One recipe makes six. What is the most sensible amount to make?",
+     "options": [
+      "2 recipes",
+      "2⅓ recipes exactly",
+      "2½ recipes"
+     ],
+     "answer": 2,
+     "why": "Two and a half recipes. Seven people need 14 pancakes. Two recipes make only 12. Exactly 2⅓ recipes would make 14, but a third of a quarter teaspoon of soda cannot be measured in any kitchen. Two and a half recipes make 15, the amounts are easy to measure, and there is one pancake over for the cook. Choosing 2⅓ is the right arithmetic. A cook also has to choose numbers that hands and spoons can manage."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 3,
+      "depth": [
+       1,
+       4,
+       2
+      ],
+      "what": "Choices in your recipe"
+     },
+     "do": "Each level is one choice with three options. Level 1: the flour (atta, maida, or part ragi). Level 2: the sweetener (sugar, jaggery, banana). Add level 3: the flavour (cardamom, cinnamon, vanilla). Add level 4: the topping (honey, fruit, nothing).",
+     "see": "Three choices of flour and three of sweetener already make 9 different pancakes. A third choice makes 27 and a fourth makes 81. Each new choice multiplies the number of recipes by three. From a handful of ingredients come more recipes than a family could bake in a year, and nobody has tried them all."
+    },
+    {
+     "type": "know",
+     "title": "How to write a recipe that works",
+     "text": "A recipe is a set of instructions for another person, who cannot see into your head or your kitchen. The tests of a good one are the tests of any good piece of science writing: could someone else do exactly what you did, and get what you got?\n\nSay what and how much, in order of use, with the measure named: '1 cup atta (my steel tumbler, 13 tablespoons)'. Say how many pieces it makes. Write the steps in the order they happen, one action in each.\n\nGive signs as well as times. 'Cook for 2 minutes' fails on a different stove. 'Cook until bubbles cover the top and the edge looks dry' works anywhere, and you know now why those signs mean what they mean. 'Steam until a toothpick from the middle comes out clean' is the heat lesson in one line.\n\nSay which steps are for a grown-up. Say what you changed from the recipe you started with, and who gave you that recipe. And add one line that most cookbooks leave out: what went wrong the first time, and what you did about it.",
+     "unit": "sci.changes.kitchen-science"
+    },
+    {
+     "type": "math",
+     "title": "Scaling for real",
+     "text": "You baked for {eaters} people and multiplied your recipe {times} times to make {pieces} pieces. Here is the same working for a family of seven.",
+     "worked": [
+      {
+       "t": "Pancakes needed.",
+       "eq": "7 × 2 = 14"
+      },
+      {
+       "t": "Recipes needed, if one makes 6.",
+       "eq": "14 ÷ 6 = 2 and 2 left over, so round up to 2½"
+      },
+      {
+       "t": "Flour: 1 cup × 2½.",
+       "eq": "1 + 1 + ½ = 2½ cups"
+      },
+      {
+       "t": "Sugar: 1 tablespoon × 2½.",
+       "eq": "2½ tablespoons = 2 tablespoons and 1½ teaspoons"
+      },
+      {
+       "t": "Soda: ¼ teaspoon × 2½.",
+       "eq": "¼ + ¼ + ⅛ = ⅝ teaspoon: a half, and half a quarter"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many pieces did each person get from your bake, and how many were left over?",
+       "a": "Pieces ÷ people. If 15 pieces went to 7 people, each had 2 and 1 was left.",
+       "hint": "Share them out equally, then count what is left."
+      },
+      {
+       "q": "A dhokla recipe for 4 people uses 1½ cups of besan. How much for 10 people?",
+       "a": "10 is 2½ times 4. So 1½ × 2½ = 3¾ cups.",
+       "hint": "1½ twice is 3. Half of 1½ is ¾."
+      },
+      {
+       "q": "Your steamed cake takes 12 minutes in small katoris. You have 15 katoris and the steamer holds 5 at a time. How long will all the steaming take?",
+       "a": "15 ÷ 5 = 3 rounds, and 3 × 12 = 36 minutes, plus the time to change them over.",
+       "hint": "How many rounds?"
+      },
+      {
+       "q": "Next time you want half of what you made today. Write the multiplier.",
+       "a": "Half of your number: if you multiplied by 2½ today, next time multiply by 1¼.",
+       "hint": "Halve the multiplier, not each ingredient twice."
+      }
+     ],
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "open",
+     "q": "Who owns a recipe?",
+     "views": [
+      {
+       "who": "The law in many countries, India and the United States among them",
+       "view": "A plain list of ingredients and steps generally cannot be owned by anyone. Only the particular words, stories and photographs a writer adds are protected. Anyone may cook, change and share the dish."
+      },
+      {
+       "who": "Many cooks and chefs",
+       "view": "Even if the law allows copying, fairness asks for credit. Say whose recipe you began from, as a scientist names the people whose work she built on."
+      },
+      {
+       "who": "Communities known for one food",
+       "view": "A food can belong to a place. India's Geographical Indication tags, given to foods such as the Tirupati laddu and the Dharwad pedha, say that only makers from that place may sell under that name."
+      },
+      {
+       "who": "What stays open",
+       "view": "Most recipes were worked out over generations by women whose names nobody recorded. No law gives them credit. What each cook can do is write down the names she does know."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your recipe on a fresh page, by every rule in 'How to write a recipe that works': its name, how many it serves, the ingredients with your own measures, numbered steps with signs to look for, the grown-up steps marked, where the recipe came from, your one change, and what you would do differently next time. Stick in or copy the words your family gave you.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Last page. Draw your bake, cut through the middle, and label everything you can now explain: the holes and who made them, the walls and what they are made of, the brown skin and the pale crumb. Then write three questions about baking that you still cannot answer. Keep the page: some of them nobody can answer yet.",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Baking Book",
+  "closing": "By the end your child has a baking book in their own hand: three fizzing glasses, a table that sorts real chemical changes from look-alikes, one recipe written at half, full and double size, a lump of gluten washed out of dough and two measured stretches, a crumb drawn hole by hole with the fraction of bread that is air, a fair test written up honestly, a page of their own kitchen's measures, a cake drawn half-cooked with the heat arriving, a table of the family's breads and the grains behind them, a baker's answers in the baker's own words, the journey of a bite of roti, and one real bake made for the family with its recipe written, scaled and credited. Keep the book in the kitchen. The last page holds three questions about baking that your child could not answer, and some of them nobody can answer yet."
+ }
+}

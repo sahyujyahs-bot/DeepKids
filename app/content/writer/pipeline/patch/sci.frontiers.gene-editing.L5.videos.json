@@ -1,0 +1,27 @@
+{
+ "unit": "sci.frontiers.gene-editing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Genome Editing with CRISPR-Cas9",
+    "channel": "McGovern Institute",
+    "mins": 4,
+    "youtube": "2pp17E4E-O8",
+    "why": "To see how a protein finds a place in DNA and cuts it, and how a cell mends the cut."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Dolly the Sheep was cloned",
+    "channel": "Understanding Animal Research",
+    "mins": 3,
+    "youtube": "uAOmyOGELAA",
+    "why": "To see how a body cell was used to make a lamb with the same DNA."
+   }
+  }
+ ]
+}

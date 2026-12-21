@@ -27,7 +27,7 @@
    "term": "Combustion",
    "meaning": "The scientific word for burning. A fuel joins with oxygen very fast and gives out heat and light.",
    "example": "The flame on a gas stove is the combustion of LPG.",
-   "art": "A blue ring of flame on a gas stove burner."
+   "art": "A blue ring of flame on a gas stove burner, seen from above with the steel pan removed. The ring of small blue tongues. Label: 'combustion'."
   },
   {
    "term": "Chemical reaction",
@@ -57,37 +57,37 @@
    "term": "Soot",
    "meaning": "Tiny black bits of unburnt carbon. They glow yellow inside a flame, and settle as a black powder when the flame meets something cold.",
    "example": "A diya held under a steel plate leaves a black patch on it.",
-   "art": "A steel plate with a black soot patch over a small oil lamp."
+   "art": "A steel plate held over a small oil lamp, with a black soot patch over the flame area. A diya with a yellow flame at the bottom. Label: 'soot'."
   },
   {
    "term": "Complete burning",
    "meaning": "Burning with plenty of oxygen, so that all the carbon turns into carbon dioxide. The flame is blue and makes no soot.",
    "example": "A gas stove with clean burners burns with a blue flame.",
-   "art": "A gas stove burner with a clean blue flame under a steel pan."
+   "art": "A gas stove burner with a clean blue flame under a steel pan, with no black on the pan. Air arrows entering at the burner. Label: 'plenty of oxygen'."
   },
   {
    "term": "Incomplete burning",
    "meaning": "Burning without enough oxygen, so some carbon is left as soot or as the poisonous gas carbon monoxide. The flame is yellow.",
    "example": "A candle flame is yellow, and a steel plate held in it gets sooty.",
-   "art": "A yellow candle flame with a black patch on a spoon held in it."
+   "art": "A yellow candle flame in a holder, with a steel spoon held in the flame and a black soot patch on the spoon. Small labels: 'yellow flame', 'soot'. A dark plain background to show the glow."
   },
   {
    "term": "Carbon monoxide",
    "meaning": "A poisonous gas with no colour and no smell. It forms when something carbon-rich burns without enough oxygen.",
    "example": "A coal fire in a closed room can fill the room with carbon monoxide.",
-   "art": "A closed room with a glowing coal angithi in the middle and a warning sign on the door."
+   "art": "A closed room with a glowing coal angithi in the middle and a warning sign on the door. Windows and door shut, a faint cloud of invisible gas drawn as dotted air. Label: 'carbon monoxide'."
   },
   {
    "term": "Surface area",
    "meaning": "The total area of the outside of something. Cutting a thing into small pieces gives it more surface area for the same weight.",
    "example": "Thin shavings of wood have more surface than a whole log of the same weight.",
-   "art": "A whole log and a heap of wood shavings side by side on a table."
+   "art": "A whole log and a heap of wood shavings of the same weight placed side by side on a table, the shavings spread wide. Labels: 'one log', 'same wood, shavings'."
   },
   {
    "term": "Kindling",
    "meaning": "Small, thin, dry pieces of fuel used to start a fire, because they catch quickly.",
    "example": "Dry twigs and coconut fronds are used to light a chulha.",
-   "art": "A small pile of dry twigs and coconut fronds under a larger log."
+   "art": "A small pile of dry twigs and coconut fronds placed under a larger log in the mouth of a clay chulha, ready to light. Labels: 'kindling', 'log'. Bricks and soil floor around."
   },
   {
    "term": "Oxide",
@@ -105,7 +105,7 @@
    "term": "Phlogiston",
    "meaning": "An invisible substance that chemists in the 1700s believed escaped from every burning thing. We now know it does not exist.",
    "example": "People said wood burns because phlogiston leaves it.",
-   "art": "An old drawing of a burning log with a made-up cloud rising from it labelled phlogiston, crossed out."
+   "art": "An old-style ink drawing of a burning log with a made-up cloud rising from it labelled 'phlogiston', with a bold cross over the cloud. Parchment paper look."
   },
   {
    "term": "Respiration",
@@ -132,7 +132,8 @@
     "Rusting is also a reaction with oxygen, only very slow."
    ],
    "art": "Wax atoms and oxygen atoms on the left, drawn as coloured balls, rearranging into carbon dioxide and water on the right, with a flame between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "What a flame makes: water, carbon dioxide and soot",
@@ -145,7 +146,8 @@
     "The carbon dioxide from a flame is invisible, but it is in the air above it."
    ],
    "art": "A candle flame with a cold plate above it, and arrows showing water drops and soot collecting, and an invisible gas drifting up and spreading out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Nothing is lost: burning swaps partners",
@@ -158,7 +160,8 @@
     "A sealed jar with a burning candle weighs the same before and after."
    ],
    "art": "A balance with a log and a jar of air on one side and ash, water and carbon dioxide in jars on the other side, both pans level.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How fast something burns depends on how fast oxygen reaches it",
@@ -171,7 +174,8 @@
     "Flour dust in a mill burns far faster than a heap of flour."
    ],
    "art": "A thick log and a pile of thin twigs on a fire, with arrows of air reaching many more places on the twigs.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Complete and incomplete burning: blue flames and yellow flames",
@@ -184,7 +188,8 @@
     "A coal fire in a shut room can make carbon monoxide."
    ],
    "art": "A blue stove flame with air arrows at the base next to a yellow candle flame with black soot specks glowing in the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Where the heat and light of a fire come from, and how your body does the same thing slowly",
@@ -197,7 +202,8 @@
     "Breathing makes carbon dioxide and water, as burning does."
    ],
    "art": "A sun, a tree, a log on a fire and a child breathing out, joined by arrows that show the same energy passing along.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A flame's colour tells which atoms are burning",
@@ -210,7 +216,8 @@
     "Light from a star shows which elements are in it."
    ],
    "art": "Four flames in a row coloured yellow, green, red and blue, each labelled with a metal, and a spectrum band below.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Carbon dioxide puts fires out, and water can make some fires worse",
@@ -223,7 +230,8 @@
     "Water cools a burning wood fire."
    ],
    "art": "A child tilting a jar to pour an invisible gas over a candle flame in a bowl, and the flame going out, with a lid on a pan beside them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The Sun is not burning",
@@ -236,7 +244,8 @@
     "Nearly all the fuel on Earth is stored sunlight."
    ],
    "art": "The Sun with a cut-away showing hydrogen atoms joining into helium in the centre, and a small candle beside it for comparison.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fire in space: flames that are round and blue",
@@ -249,7 +258,8 @@
     "Cool flames burn fuel without a visible flame."
    ],
    "art": "An astronaut inside a space station looking at a small round blue flame floating in the air, next to an Earth candle with a teardrop flame.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "What is a flame made of?",
@@ -271,7 +281,8 @@
      "who": "Many physicists",
      "explanation": "Any gas with charged particles that respond to electric fields is a plasma. A flame has them, so it counts as a weakly charged plasma, although a very cool one."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -451,7 +462,11 @@
      "items": [
       {
        "f": "A candle burns on a table.",
-       "b": "Fast burning. The wax gas joins with oxygen fast, and gives out heat and light."
+       "b": "Fast burning. The wax gas joins with oxygen fast, and gives out heat and light.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron nail rusts in a damp corner over a year.",
@@ -459,15 +474,27 @@
       },
       {
        "f": "Wax melts in a warm diya.",
-       "b": "No new substance. Melting only changes the state. The wax is still wax."
+       "b": "No new substance. Melting only changes the state. The wax is still wax.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cut apple turns brown on a plate.",
-       "b": "Slow joining with oxygen. Substances in the apple join with oxygen from the air, slowly."
+       "b": "Slow joining with oxygen. Substances in the apple join with oxygen from the air, slowly.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water boils in a pan.",
-       "b": "No new substance. The water becomes steam, which is still water."
+       "b": "No new substance. The water becomes steam, which is still water.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You run, and your cells use food and oxygen to make energy.",
@@ -475,15 +502,27 @@
       },
       {
        "f": "A gas stove burns LPG under a pan.",
-       "b": "Fast burning. LPG joins with oxygen and gives out heat and light."
+       "b": "Fast burning. LPG joins with oxygen and gives out heat and light.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wet cloth dries in the sun.",
-       "b": "No new substance. The water becomes vapour and leaves the cloth. It is still water."
+       "b": "No new substance. The water becomes vapour and leaves the cloth. It is still water.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sparkler spits white sparks.",
-       "b": "Fast burning. Tiny bits of metal burn very fast in the air."
+       "b": "Fast burning. Tiny bits of metal burn very fast in the air.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tuft of steel wool glows and turns grey.",
@@ -495,19 +534,35 @@
       },
       {
        "f": "An ice cube melts in a glass.",
-       "b": "No new substance. Ice is only water in its solid state."
+       "b": "No new substance. Ice is only water in its solid state.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An electric heater's wire glows red.",
-       "b": "No new substance. Electricity heats the wire so that it glows, but the wire is not burning."
+       "b": "No new substance. Electricity heats the wire so that it glows, but the wire is not burning.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torch bulb glows white.",
-       "b": "No new substance. The thin wire inside glows because it is hot. The bulb has no oxygen to burn in."
+       "b": "No new substance. The thin wire inside glows because it is hot. The bulb has no oxygen to burn in.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar dissolves in a glass of tea.",
-       "b": "No new substance. The sugar mixes with the water. It is still sugar."
+       "b": "No new substance. The sugar mixes with the water. It is still sugar.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Camphor burns on an arati plate and leaves nothing behind.",
@@ -523,7 +578,11 @@
       },
       {
        "f": "Salt dissolves in a bowl of water.",
-       "b": "No new substance. The salt is only spread out in the water. It is still salt."
+       "b": "No new substance. The salt is only spread out in the water. It is still salt.",
+       "img": {
+        "src": "media/cards/fire-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper pot turns dark and dull over many months.",
@@ -798,7 +857,8 @@
      "parent": "A strong answer says that the flame needs air to reach the paper, and the more of the paper is open to the air, the faster it burns. The tight roll has little air inside it. After they have said what they saw, explain: burning goes only where oxygen touches the fuel. Many families find the roll slowest and the others faster, but yours may differ. The flat sheet and the loose ball can come out in either order, because a flat sheet burns fast but a loose ball keeps smouldering. Whatever you find, that is a real result: ask what in the shape could explain it.",
      "context": "This is the last step of Same Paper, Three Shapes. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Paper, Three Shapes: which burns fastest?\": 6 pieces of old newspaper, ruler and a pair of scissors, pencil, pair of metal kitchen tongs or a steel chimta, empty steel kitchen sink or a big steel tray, bucket of water and a damp cloth, phone or clock with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -961,7 +1021,8 @@
      },
      "context": "This is the last step of Lighter or Heavier? You look at the balance and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lighter or Heavier? Burning steel wool on a homemade balance\": fine steel wool, wooden skewer or thin stick about 30 centimetres long, thread, small ball of modelling clay or sticky tape, steel tray or thali, gas lighter or a lit tea-light candle, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1129,7 +1190,8 @@
      "parent": "A strong answer says that the candle made water and soot, so the wax changed into new things. After they have said what they saw, explain: wax is made of carbon and hydrogen. In the flame, the hydrogen joins with oxygen from the air and makes water vapour. The carbon makes invisible carbon dioxide, and a little is left as soot.",
      "context": "This is the last step of Catch What a Flame Makes. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch What a Flame Makes: water and soot from a candle\": tea-light candle in its metal cup, two identical steel katoris or small steel bowls, ice cubes and cold water, steel spoon, cloth, steel plate chilled in the fridge, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1249,7 +1311,8 @@
      "parent": "The flame near the spoon should flash a bright yellow-orange for a few seconds. That is the colour of sodium, one of the atoms in salt. If you see little colour, use a few more grains and a wetter spoon, and try the edge of the flame. After they have answered, tell them that every element gives its own colour of light when it is heated. Fireworks use this for their colours.",
      "context": "In this step, you see how salt changes the colour of the flame."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Blue or Yellow? Read the stove flame\": gas stove with a burner, two long-handled steel spoons, tea-light candle, paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1363,7 +1426,8 @@
      "parent": "Practise this twice a year. Stick the card with the steps and numbers beside the kitchen door. Children who have practised a drill remember it far better in a real moment.",
      "context": "In this step, you practise the drill like a fire drill, twice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gas Smell Drill: what to do if you smell LPG\": cardboard sign or paper with the words stove, paper and a pencil, your home's gas regulator and a window or door. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1504,7 +1568,8 @@
      "parent": "A strong answer says that the gas was heavier than air, so it poured into the bowl and pushed the air, and the oxygen, away from the flame. After they have said what they saw, explain: carbon dioxide does not burn, and it is heavier than air.",
      "context": "This is the last step of Pour Out a Fire. You explain what you saw."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pour Out a Fire: make carbon dioxide and put out a candle\": tall clear glass jar with a wide mouth, 3 level tablespoons of cooking soda, 100 millilitres of white vinegar, tea-light candle, tray, matches. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1618,7 +1683,8 @@
      "art": "Two lids side by side with their times written below, one with 20 seconds and one with 3 minutes.",
      "caption": "3. Change one thing at a time, and compare the times."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Flame Going: design a lid with holes for a jar\": glass jar, tea-light candle, kitchen foil, scissors and a pencil, stopwatch on a phone, incense stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

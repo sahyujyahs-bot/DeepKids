@@ -69,7 +69,7 @@
    "term": "Enzyme",
    "meaning": "A substance made by living cells that cuts or joins other substances. Microbes pour enzymes on to food to digest it outside their bodies.",
    "example": "Enzymes from bacteria cut the protein in fish, and the cut pieces smell bad.",
-   "art": "A zoom-in of a rod-shaped cell beside a long chain being snipped into short pieces."
+   "art": "Two parts side by side: on the left a magnified rod-shaped bacterium; on the right a long chain of linked beads (protein) with a pair of small scissors-like enzyme shapes cutting it into short pieces. Arrow from the cell to the chain. Label: 'enzyme'."
   },
   {
    "term": "Toxin",
@@ -176,7 +176,8 @@
     "A soft biscuit in the monsoon has taken in water from the air."
    ],
    "perspectives": [],
-   "art": "A kitchen shelf with five things in a row: a bowl of frothy dal, a sprouting onion, a jar of atta with small beetles, an open jar of groundnuts and a bent, soft biscuit."
+   "art": "A kitchen shelf with five things in a row: a bowl of frothy dal, a sprouting onion, a jar of atta with small beetles, an open jar of groundnuts and a bent, soft biscuit.",
+   "tier": "req"
   },
   {
    "concept": "How microbes spoil food: they digest it from outside",
@@ -190,7 +191,8 @@
     "A soft, wet patch on a tomato appears because microbes cut the glue between the cells."
    ],
    "perspectives": [],
-   "art": "A zoom-in of rod-shaped cells on a food surface, with small arrows going out from the cells to chains in the food and other arrows bringing small pieces back."
+   "art": "A zoom-in of rod-shaped cells on a food surface, with small arrows going out from the cells to chains in the food and other arrows bringing small pieces back.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria, yeasts and moulds: which spoils which food",
@@ -203,7 +205,8 @@
     "A lemon grows a blue-green mould patch after a week or more. It almost never turns slimy."
    ],
    "perspectives": [],
-   "art": "Three clear bags in a row holding wet rice with slime, a bread slice with fuzzy spots and a lemon slice with a blue-green patch."
+   "art": "Three clear bags in a row holding wet rice with slime, a bread slice with fuzzy spots and a lemon slice with a blue-green patch.",
+   "tier": "rec"
   },
   {
    "concept": "One microbe after another: how milk spoils in turns",
@@ -216,7 +219,8 @@
     "After that, bacteria that eat protein take over, and the smell turns rotten."
    ],
    "perspectives": [],
-   "art": "Three bowls of milk in a row labelled first, next and last: one set and sour, one with a mould skin, one grey and broken."
+   "art": "Three bowls of milk in a row labelled first, next and last: one set and sour, one with a mould skin, one grey and broken.",
+   "tier": "opt"
   },
   {
    "concept": "Spoiled food and unsafe food are not the same",
@@ -229,7 +233,8 @@
     "Groundnuts that are shrivelled, mouldy or bitter should be thrown away."
    ],
    "perspectives": [],
-   "art": "Two bowls of rice that look exactly the same, one with a small clock showing 1 hour and one with a clock showing 10 hours."
+   "art": "Two bowls of rice that look exactly the same, one with a small clock showing 1 hour and one with a clock showing 10 hours.",
+   "tier": "req"
   },
   {
    "concept": "Time and temperature: why two hours",
@@ -242,7 +247,8 @@
     "The two hours add up: one hour on the table at lunch and one hour at dinner make two."
    ],
    "perspectives": [],
-   "art": "A line graph with three lines from the same starting point: one shooting steeply up, one rising gently and one staying flat, each with a small thermometer."
+   "art": "A line graph with three lines from the same starting point: one shooting steeply up, one rising gently and one staying flat, each with a small thermometer.",
+   "tier": "req"
   },
   {
    "concept": "Why a big pot stays warm in the middle",
@@ -255,7 +261,8 @@
     "Cooks who make food for hundreds divide it into shallow trays to cool."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a deep pot of rice with the middle coloured red and the edges blue, beside a flat tray of rice coloured blue all over."
+   "art": "A cut-away drawing of a deep pot of rice with the middle coloured red and the edges blue, beside a flat tray of rice coloured blue all over.",
+   "tier": "rec"
   },
   {
    "concept": "Cooling, storing and reheating cooked food",
@@ -268,7 +275,8 @@
     "Soup from the fridge is safe to serve when it bubbles all over, and the middle is hot too."
    ],
    "perspectives": [],
-   "art": "A deep cooker of rice with an arrow pointing to three flat steel boxes of rice with lids beside a fridge."
+   "art": "A deep cooker of rice with an arrow pointing to three flat steel boxes of rice with lids beside a fridge.",
+   "tier": "rec"
   },
   {
    "concept": "A place for each food",
@@ -282,7 +290,8 @@
     "Keep cooking oil in a closed bottle away from the stove, because warmth and light turn oil rancid."
    ],
    "perspectives": [],
-   "art": "A kitchen drawn in cross-section with a steel dabba on a dry shelf, a basket of potatoes in a dark corner, a fridge with milk and covered bowls, and an oil bottle in a closed cupboard."
+   "art": "A kitchen drawn in cross-section with a steel dabba on a dry shelf, a basket of potatoes in a dark corner, a fridge with milk and covered bowls, and an oil bottle in a closed cupboard.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping grain and dal for a year",
@@ -295,7 +304,8 @@
     "A sealed bag of cowpeas in which the weevils stopped feeding within days."
    ],
    "perspectives": [],
-   "art": "A woman spreading rice on a cloth on a sunny terrace, with a tall steel grain bin with a tight lid standing in the doorway behind her."
+   "art": "A woman spreading rice on a cloth on a sunny terrace, with a tall steel grain bin with a tight lid standing in the doorway behind her.",
+   "tier": "rec"
   },
   {
    "concept": "Chemical preservatives: a dose that helps, a dose that harms",
@@ -309,7 +319,8 @@
    ],
    "perspectives": [],
    "art": "A glass jar of lime pickle on a kitchen shelf, with a small spoon of salt beside it.",
-   "context": "This card is about chemical preservatives, which are added to food to keep it safe for longer."
+   "context": "This card is about chemical preservatives, which are added to food to keep it safe for longer.",
+   "tier": "rec"
   },
   {
    "concept": "Pasteurised milk, UHT milk, tins and the cold chain",
@@ -322,7 +333,8 @@
     "Ice cream that has melted and frozen again has ice crystals in it, a sign that the cold chain broke."
    ],
    "perspectives": [],
-   "art": "A woman in a village pouring a can of milk into a steel cooling tank, with an insulated milk tanker waiting outside."
+   "art": "A woman in a village pouring a can of milk into a steel cooling tank, with an insulated milk tanker waiting outside.",
+   "tier": "rec"
   },
   {
    "concept": "When to take extra care",
@@ -335,7 +347,8 @@
     "For a feast, food cooked the night before is the usual cause of trouble."
    ],
    "perspectives": [],
-   "art": "A family table with a baby, a pregnant woman, a grandmother and a child, and a plate of hot idlis being served."
+   "art": "A family table with a baby, a pregnant woman, a grandmother and a child, and a plate of hot idlis being served.",
+   "tier": "rec"
   },
   {
    "concept": "Hot food: straight into the fridge, or cool it first?",
@@ -360,7 +373,11 @@
      "explanation": "Both are right about a different pot. A big pot must never go in whole, because its middle stays warm in any fridge. Divide it, stand the trays in cold water for half an hour, and then chill them."
     }
    ],
-   "art": "A woman holding a pot of steaming dal in front of an open fridge, looking at a clock on the wall."
+   "art": "A woman holding a pot of steaming dal in front of an open fridge, looking at a clock on the wall.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -549,7 +566,11 @@
       },
       {
        "f": "Raw sprouted moong salad, for a pregnant aunt.",
-       "b": "CHANGE. Steam or boil the sprouts first. Sprouting is warm and wet, so bacteria multiply on sprouts too."
+       "b": "CHANGE. Steam or boil the sprouts first. Sprouting is warm and wet, so bacteria multiply on sprouts too.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yesterday's rice, chilled within an hour of cooking, for a healthy child of ten.",
@@ -577,7 +598,11 @@
       },
       {
        "f": "A tin of food with a swollen lid.",
-       "b": "STOP. The gas inside was made by living microbes. Do not open the tin and do not taste the food."
+       "b": "STOP. The gas inside was made by living microbes. Do not open the tin and do not taste the food.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sambar for 300 guests, cooked last night and left in the big vessel.",
@@ -712,55 +737,107 @@
      "items": [
       {
        "f": "Cooked dal on the kitchen counter in summer",
-       "b": "About 2 hours. Warm, wet food that is not sour is where bacteria multiply fastest."
+       "b": "About 2 hours. Warm, wet food that is not sour is where bacteria multiply fastest.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiled milk, covered, on the counter in summer",
-       "b": "About 6 hours. Boiling kills most microbes, but spores survive and the milk stays warm."
+       "b": "About 6 hours. Boiling kills most microbes, but spores survive and the milk stays warm.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spinach leaves on the counter in summer",
-       "b": "About 12 hours. The leaves are alive and lose water fast, so they wilt and turn yellow."
+       "b": "About 12 hours. The leaves are alive and lose water fast, so they wilt and turn yellow.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fresh fish in the fridge",
-       "b": "About 1 day. Some bacteria on sea fish can multiply even in the cold."
+       "b": "About 1 day. Some bacteria on sea fish can multiply even in the cold.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An opened pouch of milk in the fridge",
-       "b": "About 2 days. Pasteurising leaves some microbes alive, and cold only slows them."
+       "b": "About 2 days. Pasteurising leaves some microbes alive, and cold only slows them.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ripe bananas on the counter",
-       "b": "About 3 days. The fruit is alive and goes on ripening until the skin is black."
+       "b": "About 3 days. The fruit is alive and goes on ripening until the skin is black.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of bread on the shelf",
-       "b": "About 5 days. Bread is too dry for most bacteria, so moulds spoil it slowly."
+       "b": "About 5 days. Bread is too dry for most bacteria, so moulds spoil it slowly.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Home-made curd in the fridge",
-       "b": "About 1 week. Curd is sour, which holds back most bacteria, but yeasts and moulds grow in time."
+       "b": "About 1 week. Curd is sour, which holds back most bacteria, but yeasts and moulds grow in time.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ripe tomatoes in the fridge",
-       "b": "About 2 weeks. Cold slows the tomato's own ripening and the moulds on the skin."
+       "b": "About 2 weeks. Cold slows the tomato's own ripening and the moulds on the skin.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Potatoes in a cool, dark, airy basket",
-       "b": "About 3 weeks in a warm kitchen. After that they sprout, because they are alive."
+       "b": "About 3 weeks in a warm kitchen. After that they sprout, because they are alive.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eggs in the fridge",
-       "b": "About 5 weeks. The shell and the cold keep most bacteria out."
+       "b": "About 5 weeks. The shell and the cold keep most bacteria out.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Onions in a dry, airy basket",
-       "b": "About 2 months. Their dry outer skins keep water in and microbes out."
+       "b": "About 2 months. Their dry outer skins keep water in and microbes out.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Whole wheat atta in an airtight dabba",
-       "b": "About 3 months. The little oil in the wheat germ slowly turns rancid."
+       "b": "About 3 months. The little oil in the wheat germ slowly turns rancid.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An unopened carton of UHT milk on the shelf",
@@ -768,27 +845,51 @@
       },
       {
        "f": "Ghee in a closed jar on the shelf",
-       "b": "About 9 months. Ghee has almost no water, so microbes cannot grow. Air slowly turns it rancid."
+       "b": "About 9 months. Ghee has almost no water, so microbes cannot grow. Air slowly turns it rancid.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango pickle under a layer of oil",
-       "b": "About 1 year. Salt, sourness and the oil cover each hold microbes back."
+       "b": "About 1 year. Salt, sourness and the oil cover each hold microbes back.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "White rice in a dry, airtight bin",
-       "b": "About 2 years. Dry grain gives microbes no free water, and the bin keeps pests out."
+       "b": "About 2 years. Dry grain gives microbes no free water, and the bin keeps pests out.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An unopened tin of beans",
-       "b": "About 3 years. The tin was heated after sealing, so nothing alive is inside."
+       "b": "About 3 years. The tin was heated after sealing, so nothing alive is inside.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey in a closed jar",
-       "b": "More than 10 years. The sugar holds the water so tightly that microbes cannot use it."
+       "b": "More than 10 years. The sugar holds the water so tightly that microbes cannot use it.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry salt in a jar",
-       "b": "For ever. Salt is a mineral, and no microbe can live on dry salt."
+       "b": "For ever. Salt is a mineral, and no microbe can live on dry salt.",
+       "img": {
+        "src": "media/cards/food-safety-L5-g2-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1107,7 +1208,8 @@
      "think": "Why do many families cool a baby's kanji by pouring it on to a plate?",
      "context": "This is the last step of Deep or Shallow. You say what your readings show about how hot food cools."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Deep or Shallow: how long does the middle of hot rice stay hot?\": freshly cooked hot rice, deep steel bowl that holds 2 cups when full, wide steel plate with a rim, cup, digital fever thermometer, clock or a phone timer, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1311,7 +1413,8 @@
      "think": "Idli batter is wet and warm, yet it turns sour and safe. Which microbes got there first?",
      "context": "This is the last day of Three Sealed Bags. You say what the four bags show about which microbes spoil which food."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Sealed Bags: which microbes spoil which food?\": clear zip bags, slice of bread, cooked rice, thick slice of lemon, piece of bread toasted until hard and dry, water and a teaspoon, sticky tape and a marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1477,7 +1580,8 @@
      "think": "Why do many families spread their rice and dal in the sun after the monsoon?",
      "context": "This is the last step of Dry Enough. You read the three jars and say what the salt shows about the grain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dry Enough? The salt jar test for stored rice\": small glass jars or bottles with lids, raw rice from the dabba, third dry food from the shelf, salt, dry pan and a stove, teaspoon, labels or a marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1553,7 +1657,8 @@
      "parent": "The five ways: microbes eat the food. The food's own life goes on, as in sprouting, ripening and wilting. Pests get in. Air, light and warmth change the food, as in rancid oil. Water moves in or out, as in a soft biscuit or a hard chapati.",
      "context": "This is the last step of the Lost Food Hunt. You sort the foods by the way each was lost."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lost Food Hunt: how was each food lost?\": your kitchen shelves, notebook and a pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1647,7 +1752,8 @@
      "parent": "The waiting time is called the lag time. With a lag of one hour, ten bacteria become about 80 by two hours. That is why two hours in the danger zone is the limit, and one hour on very hot days.",
      "context": "This is the last step of Three Clocks. You draw the three lines and find where the two-hour rule comes from."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Clocks: ten bacteria at three temperatures\": notebook page, pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1737,7 +1843,8 @@
      },
      "context": "This is the last step of Tiffin Timeline. You find what protected the food and plan two changes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tiffin Timeline: how many hours does one meal spend warm?\": long strip of paper, pencil, lunch box or a meal from your own week. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1829,7 +1936,8 @@
      "parent": "If you can, ask the person who sells your milk how the packets are kept cold on the way. Milk left on a doorstep for two hours in summer has used up its two hours.",
      "context": "This is the last step of Two Milks. You draw the cold chain of pouch milk and look for its weakest link."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Milks: why one needs the fridge and one does not\": pouch of pasteurised milk, carton of UHT milk, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1907,7 +2015,8 @@
      "parent": "Why these four: a baby has less stomach acid and a small body that loses water fast. A pregnant woman's defences are turned down a little, and some bacteria can reach her baby. Old people and people who have just been ill have weaker defences.",
      "context": "This is the last step of Five at the Table. You find what the dishes that are safe for everyone have in common."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five at the Table: who needs extra care?\": notebook page and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2030,7 +2139,8 @@
      "parent": "In many homes the tallest bars are 'forgotten' and 'cooked too much', and microbes only finish the job. The challenge The Eat-Me-First Shelf builds one answer. You can keep the sheet up for a second week to see whether the change worked.",
      "context": "This is day 7 of One Week of Lost Food. You add up the week, chart the reasons and choose one change."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Week of Lost Food: measure it, find the causes, change one thing\": sheet of paper stuck on the fridge or the kitchen wall, pencil on a string, katori, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2133,7 +2243,8 @@
      "parent": "Kitchens that cook for hundreds do exactly these things: shallow trays, cold water baths and stirring. The cooled rice is safe to eat, since far less than two hours have passed.",
      "context": "This is the last step of Cool the Feast Pot. You compare your time with the bowl in Deep or Shallow and improve your design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool the Feast Pot: thick hot food below 43 degrees in 15 minutes\": 2 cups of hot cooked rice or thick upma, steel plates, tub or a wide vessel of cold tap water, hand fan or a table fan, clean thin cloth or a mesh cover, digital fever thermometer, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2232,7 +2343,8 @@
      },
      "context": "This is the last step of the Eat-Me-First Shelf. You explain your system and plan how to check that it works."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eat-Me-First Shelf: make sure no food is forgotten\": your fridge and one kitchen shelf, box or a tray that fits on a fridge shelf, paper, rubber bands or clothes pegs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2990,7 +3102,8 @@
    ],
    "a": 1,
    "why": "A large amount cooked hours ahead cools slowly, and many people will eat it. The other three are fresh and hot, or protected by a peel, or dry.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   },
   {
    "t": "mcq",

@@ -1,0 +1,62 @@
+{
+ "unit": "sci.classification.keys-and-kingdoms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "People in India named and grouped living beings long before two-part names. More than a thousand years ago, the Tamil text Tolkappiyam asked one kind of question again and again. Does this being have the sense of touch only? Then they are with grass and trees. Touch and taste? Then they are with snails. Add smell, and they are with termites and ants. Add sight, and they are with crabs and some insects. Add hearing, and they are with four-legged animals. The text gives people one more, the mind, and says a few animals have it too. This is a branching scheme with clear steps, like a key. Its answers are questioned today, as the views below show."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Scholars do not agree on the Tolkappiyam's date. Estimates run from a few centuries BCE to about the 10th century CE."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Old texts hold one part of India's knowledge. The larger part lived in people. In the 1670s the Dutch governor of Malabar, Hendrik van Rheede, wanted a book of Malabar's plants. He could not identify them. Itty Achudan could. He was a physician of the Ezhava community, which was treated as a low caste at the time. He named the plants, described how to tell them apart and gave their uses. Three physicians named Ranga Bhat, Vinayaka Pandit and Appu Bhat, who were scholars of local medicine, vouched for his account. The books describe about 740 plants and print their Malayalam names. Linnaeus later relied on these books when he named the plants of tropical Asia."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, naming a plant from a book was work for a trained scholar. Herbals listed hundreds of plants with long descriptions, often in the order of the alphabet. To name a plant you had to read until something matched. It seemed natural that only people with years of study could do it. In Malabar, between 1678 and 1693, the physician Itty Achudan and three colleagues identified about 740 plants for the Hortus Malabaricus, from their own long knowledge. Their skill lived in people and was learned over many years. In 1689 the English naturalist Richard Waller showed the Royal Society tables that led a reader to a plant by pictures in steps. In 1735 Carl Linnaeus made plant names quick to find by counting flower parts. In 1778 the French naturalist Jean-Baptiste Lamarck printed a guide to the plants of France built from pairs of opposite statements. He wrote that the method would help any beginner reach a name step by step. The method spread to animals, to bacteria in the 1900s, and to computers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In 2016 a team who compared giraffe DNA proposed that giraffes are four species and not one. Conservation lists went on counting one species until 2025, when the giraffe specialists of the IUCN, the main world conservation group, recognised four."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "About 1,350 kinds of birds have been recorded in India. Eleven well-chosen answers in a row would be enough to separate that many, because eleven doublings make 2,048."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "She writes that names are the way people build relationship with the living world, and that some people stop exploring who a being is once a scientific label is attached. Learning a plant's name begins a relationship. It does not complete one."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "The animal kingdom. She takes in other living beings as food. Staying in one place is no test, because plants and fungi also stay in one place."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tattvartha Sutra chapter 2 on one-sensed to five-sensed beings, and earth, water, fire and air bodies as one-sensed.",
+    "Chandogya Upanishad 6.3.1: three origins (egg, living parent, sprout). Chandogya 6.1.4: the clay teaching.",
+    "Gram stain, 1884. Bergey's Manual first printed 1923.",
+    "Darwin's wording on the term species as given 'for convenience'.",
+    "Plato, Phaedrus 265e. Analects book 13 on the rectification of names. Tao Te Ching 1.",
+    "S. D. Biju's team describing new Western Ghats frogs."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only. The main investigation is planned so that its three results are certain in any home: a key for 8 things always has 7 questions, a vague question ('small') splits two users, and a ninth item always lands on an occupied branch end. Use dry whole kitchen seeds. Any eight that the home has will do. Seeds are small parts: keep them away from children under five. No explanation card depends on a fact in the verify list for its main point. Fact check 8 Dec 2026: 25 items checked. 12 were fine, 5 corrected (Tolkappiyam groups and date, Salim Ali size comparison, giraffe lists now four species since 2025, India bird count about 1,350, Kimmerer wording), 2 softened (Lamarck claim, amaranth story detail), 0 removed, 6 left unverified because no source could be reached."
+  }
+ ]
+}

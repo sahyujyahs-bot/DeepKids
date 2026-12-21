@@ -1,0 +1,20 @@
+{
+ "unit": "sci.electricity.current-and-resistance.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "The electricity came from the two different metals, and the frog's leg only showed that it was there. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.10",
+   "value": "India's 400,000 and 765,000 volt lines. Raigarh to Pugalur at 800,000 volts and about 1,800 kilometres (published figures run from 1,765 to 1,830)."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all. The routine parts add a push and path test, draining cups, a label-reading activity, a pencil-lead dimmer, a model house project, a festival-lights challenge and the Ohm Trios card game. All are written on paper and need a family trial. Review 11 Dec 2026: safety audit passed (AA cells only, a bulb in every loop, no mains, phone, charger or button cells); the Fork Test, push-and-path test, model house and festival challenge were recomputed with Ohm's law for 2.5 volt and 3.8 volt bulbs on two and three cells; the step that said bulb A stays brighter than B after C is unscrewed was wrong (they are then in a row and glow equally) and is corrected; the story's leaf counts now show the total falling when the plank is added; the Ohm Trios game was simulated (about 2 to 4 trios a game, so ties are common; tie rule changed)."
+  }
+ ]
+}

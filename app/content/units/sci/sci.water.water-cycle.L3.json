@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "A simple circle picture: the sea with wavy arrows going up, a cloud, rain falling on hills, a river running down to the sea, each step labelled with its name.",
-   "context": "Water in a puddle, a cloud and a river is the same water at different moments. This card names the four big steps of its round journey."
+   "context": "Water in a puddle, a cloud and a river is the same water at different moments. This card names the four big steps of its round journey.",
+   "tier": "req"
   },
   {
    "concept": "Evaporation: water going into the air as a gas",
@@ -183,7 +184,8 @@
    "perspectives": [],
    "art": "A zoomed-in puddle surface with tiny molecules jiggling, and a few fast ones flying up and away, blown by a little breeze.",
    "context": "Wet clothes dry even when nothing heats them to boiling. This card explains how water slips into the air by itself, and what makes it faster.",
-   "how": "e5"
+   "how": "e5",
+   "tier": "req"
   },
   {
    "concept": "Water vapour is invisible, and so is real steam",
@@ -197,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A kettle spout with a clear gap labelled 'invisible steam', then a white curl labelled 'tiny drops: a little cloud'.",
-   "context": "Many people think the white 'steam' over a kettle is water vapour. This card shows where the invisible vapour really is."
+   "context": "Many people think the white 'steam' over a kettle is water vapour. This card shows where the invisible vapour really is.",
+   "tier": "opt"
   },
   {
    "concept": "Condensation: water coming back out of the air",
@@ -212,7 +215,8 @@
    "perspectives": [],
    "art": "A cold steel tumbler with ice inside, and arrows showing invisible vapour from the air sticking to the outside as shiny drops.",
    "context": "A tumbler of ice gets wet on the outside, though no water leaked through. This card explains where those drops come from.",
-   "how": "e4"
+   "how": "e4",
+   "tier": "req"
   },
   {
    "concept": "Clouds: tiny drops on specks of dust",
@@ -227,7 +231,8 @@
    "perspectives": [],
    "art": "A puffy white cloud with a zoom-in circle showing tiny drops, each with a dark speck of dust or salt in its middle.",
    "context": "Clouds look soft and weightless. This card explains what they are really made of, and how heavy they are.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "How cloud drops become raindrops",
@@ -253,7 +258,8 @@
     }
    ],
    "art": "A cloud cut open: tiny drops bumping and joining into bigger drops at the bottom, and ice crystals growing at the cold top.",
-   "context": "A cloud drop is far too small and light to fall as rain. This card is about how a million of them become one raindrop, which scientists are still working out."
+   "context": "A cloud drop is far too small and light to fall as rain. This card is about how a million of them become one raindrop, which scientists are still working out.",
+   "tier": "req"
   },
   {
    "concept": "Rain, drizzle, hail and snow",
@@ -267,7 +273,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: fine drizzle, round and bun-shaped raindrops, a hailstone cut open showing rings, and a six-sided snowflake.",
-   "context": "Rain, drizzle, hail and snow all fall from clouds. This card explains what makes them different, and the real shape of a raindrop."
+   "context": "Rain, drizzle, hail and snow all fall from clouds. This card explains what makes them different, and the real shape of a raindrop.",
+   "tier": "opt"
   },
   {
    "concept": "Why rain is fresh but the sea is salty",
@@ -282,7 +289,8 @@
    "perspectives": [],
    "art": "A cut-away of the sea with water molecules rising as vapour into a cloud, while little salt cubes stay behind in the water.",
    "context": "Most rain rises from the salty sea, yet rain is not salty. This card explains why, and how salt pans and solar stills use the same trick.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "rec"
   },
   {
    "concept": "Plants put water into the air",
@@ -297,7 +305,8 @@
    "perspectives": [],
    "art": "A leafy tree with blue arrows going up the trunk from the roots and faint wavy lines rising from the leaves into a cloud above.",
    "context": "Plants are part of the water cycle too. This card is about how leaves put water into the air.",
-   "how": "e3"
+   "how": "e3",
+   "tier": "rec"
   },
   {
    "concept": "The Sun's energy drives the water cycle",
@@ -311,7 +320,8 @@
    ],
    "perspectives": [],
    "art": "The Sun shining on the sea, glowing arrows rising inside vapour, and a tall thundercloud where the glow comes out as heat, with a lightning flash.",
-   "context": "Something has to lift all that water into the sky. This card explains where the energy comes from, and where it goes."
+   "context": "Something has to lift all that water into the sky. This card explains where the energy comes from, and where it goes.",
+   "tier": "rec"
   },
   {
    "concept": "The monsoon: India's giant water cycle",
@@ -326,7 +336,8 @@
    "perspectives": [],
    "art": "A map of India with arrows of wet wind blowing in from the Arabian Sea and the Bay of Bengal, rain clouds piled against the Western Ghats and the Meghalaya hills, and a dry rain shadow beyond.",
    "context": "Most of India's water arrives in about four months of the year. This card explains the monsoon as the water cycle at its biggest.",
-   "how": "a5"
+   "how": "a5",
+   "tier": "rec"
   },
   {
    "concept": "What really drives the monsoon",
@@ -351,7 +362,8 @@
     }
    ],
    "art": "A globe showing a band of rain clouds sliding north over India in summer, with the hot Tibetan plateau glowing behind the Himalaya.",
-   "context": "Why does the wind turn wet and blow onto India every June? This card is about the different answers scientists have given."
+   "context": "Why does the wind turn wet and blow onto India every June? This card is about the different answers scientists have given.",
+   "tier": "rec"
   },
   {
    "concept": "How long water stays in each place",
@@ -366,7 +378,8 @@
    "perspectives": [],
    "art": "A time strip: a cloud labelled '9 days', a river labelled 'weeks', the sea labelled '3,000 years', and a block of Antarctic ice labelled '800,000 years'.",
    "context": "Some water whizzes round the cycle and some waits for ages. This card shows how long a drop usually stays in each place.",
-   "how": "a6"
+   "how": "a6",
+   "tier": "opt"
   },
   {
    "concept": "People are part of the water cycle now",
@@ -380,7 +393,8 @@
    ],
    "perspectives": [],
    "art": "A water cycle picture that includes a dam, a borewell, a farm with sprinklers and a city of cement, with the arrows passing through them.",
-   "context": "Most water cycle pictures leave people out. This card shows how people now change the water cycle."
+   "context": "Most water cycle pictures leave people out. This card shows how people now change the water cycle.",
+   "tier": "opt"
   },
   {
    "concept": "Living things in the clouds",
@@ -392,7 +406,8 @@
    ],
    "perspectives": [],
    "art": "A cloud with a zoom-in showing a tiny rod-shaped bacterium inside a growing ice crystal, and leaves far below.",
-   "context": "Clouds are not only water and dust. This card is about tiny living things that may help make rain and snow."
+   "context": "Clouds are not only water and dust. This card is about tiny living things that may help make rain and snow.",
+   "tier": "opt"
   },
   {
    "concept": "Rain on other worlds",
@@ -405,7 +420,8 @@
    ],
    "perspectives": [],
    "art": "Titan's orange, hazy sky with a dark methane lake, pebbles on the shore, and slow fat drops falling.",
-   "context": "Earth is not the only world with rain. This card visits a moon where the rain is not water."
+   "context": "Earth is not the only world with rain. This card visits a moon where the rain is not water.",
+   "tier": "rec"
   },
   {
    "concept": "How people found out that rain feeds rivers",
@@ -418,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "A 17th-century man in a long coat reading a rain gauge beside a river, with a notebook of numbers.",
-   "context": "Today everyone learns that rain feeds rivers. This card tells how people found that out, and who said it first."
+   "context": "Today everyone learns that rain feeds rivers. This card tells how people found that out, and who said it first.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -600,10 +617,10 @@
    "The sailors listened to a ten-year-old girl. Has anyone ever listened to an idea of yours? What happened?"
   ],
   "art": [
-   "A wooden dhow with one great curved sail hanging limp on a flat, shining sea under a hot sky.",
+   "A wooden dhow with one great curved melon-slice sail hanging limp, floating on a flat, shining sea under a hot, bright sky. Rope coils and a few sacks of rice and cloth sit on deck. No wind lines.",
    "A woman cook stirring a big copper pot over a small fire in a sand box on the deck, a girl watching beside her.",
    "A girl tasting a drop from the underside of a brass plate, her eyes wide.",
-   "Salt pans at Kutch with white heaps of salt and the sun overhead, shown as a memory in a soft circle.",
+   "A soft circle memory picture: salt pans in Kutch with long flat shallow ponds, white heaps of salt taller than a man, and the sun high above sending up faint wavy lines of vapour from the ponds.",
    "Sailors at night around the pot, one tilting a brass plate, the girl holding a cup under the dripping edge.",
    "Tall golden clouds building over the sea at sunset, and the girl at the rail with the cup.",
    "Rain pouring on the dhow at night, sailors with their faces turned up and mouths open."
@@ -1715,7 +1732,8 @@
      "art": "A child tasting a drop from the cup with a surprised smile, the bowl of salty water beside them.",
      "caption": "4. Taste a drop from the cup. Is it salty?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sea in a Bowl: fresh water from salty water\": big wide bowl, small, cling film, small pebble or a coin, 2 teaspoons of salt and 2 cups of warm water, sunny spot. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1841,7 +1859,8 @@
      "art": "A hand lifting the plate as a wisp of white cloud floats up out of the jar.",
      "caption": "4. Lift the plate and let your cloud go."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Cloud in a Jar\": clear glass jar, hot water from a kettle or a pan, steel plate or the jar's metal lid, 6, agarbatti, dark cloth or dark paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1979,7 +1998,8 @@
      "art": "The bag on the leaves fogged with mist and drops at the bottom, next to the clear empty bag.",
      "caption": "3. After an hour, which bag is misty?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaves in a Bag: do plants give off water?\": 2 clear plastic bags, 2 rubber bands or pieces of string, leafy plant in the sun: a bush, teaspoon, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2084,7 +2104,8 @@
      "art": "A fingertip wiping a clear drop from the icy tumbler onto white paper, next to a yellow drop from inside for comparison.",
      "caption": "3. Wipe a drop on white paper. Is it coloured?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cold Tumbler: where do the drops come from?\": 2 steel tumblers of the same kind, ice cubes, few drops of food colour, pinch of salt, dry cloth or tissue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e5",
@@ -2247,7 +2268,8 @@
      "art": "A child checking a clock and writing a time in a table, next to a now-dry sunny plate.",
      "caption": "3. Check every 15 minutes. Write down when each one is dry."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Evaporation Race\": 3 identical steel plates, 1 narrow glass or tumbler, teaspoon, sunny spot, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2339,7 +2361,8 @@
      "art": "A child breathing a small misty patch onto a steel plate held near their face.",
      "caption": "3. Breathe on a cold steel plate. Watch the mist come and go."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vanishing Handprint\": bowl of water, dry floor tile, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2419,7 +2442,8 @@
      "art": "The same patch of grass two hours later, dry, with the Sun higher in the sky.",
      "caption": "3. Come back 2 hours later. Where has the dew gone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Morning Dew Walk\": torch or phone light, small dark cloth or a piece of black paper, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2500,7 +2524,8 @@
      "art": "Three small sky pictures: puffy cumulus, flat grey stratus and wispy cirrus, each with its name.",
      "caption": "3. Name the clouds you see: cumulus, stratus or cirrus."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cloud Watch: is it growing or shrinking?\": place, notebook and pencils, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2579,7 +2604,8 @@
      "art": "Children floating together as a cloud, then one leaping down like a raindrop.",
      "caption": "3. Float as a cloud, gather, then fall as rain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Rainstorm in the Room: clap and dance the water cycle\": your hands and feet, steel plate and a spoon, space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2679,7 +2705,8 @@
      "caption": "3. Put a blue note on the wet sea side and a yellow note on the dry rain shadow."
     }
    ],
-   "problem": "The monsoon is wet wind that blows from the sea onto the land. When it meets mountains, it is pushed up and cooled, and it rains. In this activity, a kettle is the warm sea, its steam is the wet wind, and a cold plate is the mountain. Then you follow the monsoon across a map of India."
+   "problem": "The monsoon is wet wind that blows from the sea onto the land. When it meets mountains, it is pushed up and cooled, and it rains. In this activity, a kettle is the warm sea, its steam is the wet wind, and a cold plate is the mountain. Then you follow the monsoon across a map of India.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Monsoon: the kettle and the mountain\": electric kettle or a pan of water on the stove, cold steel plate or tray, kitchen towel, big map of India, piece of string or wool. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2763,7 +2790,8 @@
      "art": "A child walking along the line from the air card to the ice card.",
      "caption": "3. Walk from the fastest stay to the slowest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Long Does a Drop Stay? The washing line of time\": long string or a washing line across a room, 6 clothes pegs, 6 cards, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2889,7 +2917,8 @@
      "art": "The inside of the jar's glass covered in fine drops, with small drops running down into the soil.",
      "caption": "3. Watch the drops form and run down. The water goes round and round."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Rain Forest in a Jar: a water cycle that runs by itself\": big clear glass jar with a lid, small pebbles or gravel, handful of charcoal from a cooking fire or a shop, garden soil or potting soil, 2 or 3 small plants that like shade and damp: moss from a wall, spray bottle or a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2982,7 +3011,8 @@
      "art": "A child counting spoons of water from a bowl into a cup in the evening light.",
      "caption": "3. In the evening, count the spoons left in each."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beat the Sun: keep the water from evaporating\": 3 or 4 small steel bowls of the same size, teaspoon, things from home: a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3074,7 +3104,8 @@
      "art": "Big drops running down the threads of the net and dripping into the tray.",
      "caption": "3. Count the drops in the tray. Which net catches most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fog Catcher: water for a dry hill\": spray bottle that makes a fine mist, table fan, things, tray or a bowl, measuring spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

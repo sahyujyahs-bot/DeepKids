@@ -53,9 +53,10 @@ create table if not exists public.invites (
 alter table public.invites enable row level security;    -- no policies: manage it in the dashboard
 
 -- 5. Photos and files: a private bucket; each family can only reach its own folder (<user id>/...).
-insert into storage.buckets (id, name, public, file_size_limit)
-values ('uploads', 'uploads', false, 20971520)
-on conflict (id) do update set public = false, file_size_limit = 20971520;
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('uploads', 'uploads', false, 20971520, array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf'])
+on conflict (id) do update set public = false, file_size_limit = 20971520,
+  allowed_mime_types = array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf'];
 drop policy if exists "own uploads read" on storage.objects;
 drop policy if exists "own uploads add" on storage.objects;
 drop policy if exists "own uploads remove" on storage.objects;
@@ -250,3 +251,129 @@ create policy "own chats can be deleted" on public.iam_chats for delete using (a
 -- What families ask about most, as totals (no names):
 -- select left(lower(question), 60) as asked, count(*) as times, count(distinct user_id) as families
 --   from public.iam_chats group by 1 order by families desc, times desc limit 50;
+
+-- Showcases: a parent picks photos of the child's work and gets a private link (app.deepkids.in/show/#<token>) to send to family.
+-- A row says which of the parent's own photos the link shows. Only the parent can add, see or remove their rows. The page
+-- reads a showcase through the function "showcase", which knows the token and hands out links to the photos that last an hour.
+create table if not exists public.showcases (
+  token      text primary key check (length(token) >= 20),
+  owner      uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  title      text not null,
+  child      text,
+  items      jsonb not null,                           -- [{ id: "<owner>/<file>", cap: "what the photo is" }]
+  created_at timestamptz not null default now()
+);
+alter table public.showcases enable row level security;
+drop policy if exists "own showcases are readable" on public.showcases;
+drop policy if exists "own showcases can be added" on public.showcases;
+drop policy if exists "own showcases can be removed" on public.showcases;
+create policy "own showcases are readable" on public.showcases for select to authenticated using (owner = auth.uid());
+create policy "own showcases can be added" on public.showcases for insert to authenticated with check (owner = auth.uid());
+create policy "own showcases can be removed" on public.showcases for delete to authenticated using (owner = auth.uid());
+revoke all on public.showcases from anon;
+grant select, insert, delete on public.showcases to authenticated;
+
+-- what a thing the family owns is, found on the web once and kept (edge function lookup); only the server reads it
+create table if not exists public.item_lookups (
+  q text primary key,
+  result jsonb not null,
+  created_at timestamptz not null default now()
+);
+alter table public.item_lookups enable row level security;
+
+-- What each signed-in family opens and for how long, so the founder can see how a new sign-up used the app.
+-- One row per screen opened (kind 'screen', name = the screen, unit, lesson, board or track) and one per time the app
+-- goes to the background (kind 'time', seconds on screen). Nothing the family typed is stored. A family can add rows
+-- for itself and cannot read them back; only the founder reads them (with the service key or the SQL editor).
+create table if not exists public.visits (
+  id      bigint generated always as identity primary key,
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  visit   text not null,                                   -- one per opening of the app, so a stay can be followed
+  at      timestamptz not null default now(),
+  kind    text not null check (kind in ('screen', 'time')),
+  name    text,
+  seconds integer
+);
+create index if not exists visits_user_at on public.visits (user_id, at);
+alter table public.visits enable row level security;
+drop policy if exists "own visits can be added" on public.visits;
+create policy "own visits can be added" on public.visits for insert to authenticated with check (user_id = auth.uid());
+revoke all on public.visits from anon;
+grant insert on public.visits to authenticated;
+-- One family's stay: select at, kind, name, seconds from public.visits
+--   where user_id = (select id from auth.users where email = '<their email>') order by at;
+
+-- 12. Where each family's AI credits went: one row per AI call, written by the claude edge function (what it was for and what it cost,
+-- never the words); a family can read its own rows.
+create table if not exists public.ai_ledger (
+  id         bigint generated always as identity primary key,
+  user_id    uuid not null references auth.users(id) on delete cascade,
+  at         timestamptz not null default now(),
+  kind       text not null,           -- tutor, iam, or other
+  place      text not null default '', -- the unit for a lesson, or what the call was for
+  credits    int  not null,
+  in_tokens  int  not null default 0,
+  out_tokens int  not null default 0,
+  model      text not null default ''
+);
+create index if not exists ai_ledger_user_at on public.ai_ledger (user_id, at desc);
+alter table public.ai_ledger enable row level security;
+create policy "own ledger is readable" on public.ai_ledger for select using (auth.uid() = user_id);
+revoke all on public.ai_ledger from anon;
+revoke insert, update, delete on public.ai_ledger from authenticated;
+
+-- 13. AI Tutor credits: their own wallet, apart from the AI credits for doubts, notes checking and the like.
+-- IAm's replies and his voice are charged by what they really cost, so a part of a credit not yet charged is kept in tutor_owed.
+create table if not exists public.tutor_credits (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  credits int not null default 0,
+  updated_at timestamptz not null default now()
+);
+create table if not exists public.tutor_owed (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  part real not null default 0
+);
+alter table public.tutor_credits enable row level security;
+alter table public.tutor_owed enable row level security;
+create policy "own tutor credits are readable" on public.tutor_credits for select using (auth.uid() = user_id);
+revoke all on public.tutor_credits from anon;
+revoke insert, update, delete on public.tutor_credits from authenticated;
+revoke all on public.tutor_owed from anon, authenticated;
+alter table public.ai_ledger alter column credits type numeric(10,2);
+
+create or replace function public.add_tutor_credits(p_user uuid, p_n integer)
+returns integer language plpgsql security definer set search_path to 'public' as $$
+declare total int;
+begin
+  insert into public.tutor_credits (user_id, credits) values (p_user, p_n)
+  on conflict (user_id) do update set credits = public.tutor_credits.credits + p_n, updated_at = now() returning credits into total;
+  return total;
+end $$;
+
+-- charge p_amt credits (a part of one is fine): whole credits are taken, the rest is kept for next time; returns the credits left
+create or replace function public.charge_tutor(p_user uuid, p_amt real)
+returns integer language plpgsql security definer set search_path to 'public' as $$
+declare owed real; due int; left_ int;
+begin
+  insert into public.tutor_owed (user_id, part) values (p_user, p_amt)
+  on conflict (user_id) do update set part = public.tutor_owed.part + p_amt returning part into owed;
+  due := floor(owed);
+  if due > 0 then
+    update public.tutor_owed set part = part - due where user_id = p_user;
+    update public.tutor_credits set credits = greatest(credits - due, 0), updated_at = now() where user_id = p_user returning credits into left_;
+  else
+    select credits into left_ from public.tutor_credits where user_id = p_user;
+  end if;
+  return coalesce(left_, 0);
+end $$;
+revoke all on function public.add_tutor_credits(uuid, integer) from public, anon, authenticated;
+revoke all on function public.charge_tutor(uuid, real) from public, anon, authenticated;
+
+-- 14. Google Calendar link: the long-lasting key Google gives a family that links its calendar (read only). Only the gcal function reads it.
+create table if not exists public.gcal_links (
+  user_id uuid primary key references auth.users on delete cascade,
+  refresh_token text not null,
+  updated_at timestamptz not null default now()
+);
+alter table public.gcal_links enable row level security;
+revoke all on public.gcal_links from anon, authenticated;

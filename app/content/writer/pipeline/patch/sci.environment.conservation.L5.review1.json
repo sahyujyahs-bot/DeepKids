@@ -1,0 +1,252 @@
+{
+ "unit": "sci.environment.conservation.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.materials.5",
+   "value": {
+    "item": "a plate or tray for each biscuit",
+    "qty": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "A forest grows slowly from seeds, roots and soil, and its living beings depend on each other. Mined biscuits have been handled with toothpicks and have touched the table, so they are not eaten and not given to animals. Use stale or broken biscuits so that no good food is wasted. Any spare unmined biscuits from the packet can be eaten as usual afterwards."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Biscuit Mine, the crumbs pushed back inside the outline should weigh almost what the biscuit weighed, and the heap should not be a biscuit. A cleared forest replanted with one kind of tree is green again from above. Scientists who count the living beings inside usually find far fewer kinds than before. So a forest is the joining of many members, and the same amount of material does not bring that joining back."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "After mining, the crumbs should fill the traced outline of the biscuit but should not lift as one piece. The deeper chips should also cost more broken biscuit than the first ones did."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.2.b",
+   "value": "+1 for each pair of Mine and Road, Solar farm and Village, Solar farm and Road, or Dam and Village. Minus 1 for each pair of Forest and Solar farm."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "Add the three role scores together. If the total is 10 or more, the whole hill works for everyone, and everyone wins together. If it is less than 10, the player whose role scored the most wins, and the others say what they would change."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "The tile that helps one role often hurts another. The group can reach 10 only by looking at all three roles when placing."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.say",
+   "value": "Did the hill reach 10? What would we change in a second game?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.kid",
+   "value": "Count the pairs. Add the scores. Did you reach 10?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.ask.0.q",
+   "value": "Did choosing only for your own role reach 10?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.ask.0.good.0",
+   "value": "It is hard to reach 10 that way. Looking at all three roles when placing helps most."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.parent",
+   "value": "In computer runs with simple placing rules, three players who each looked at all three roles reached 10 or more in about 8 or 9 games out of 10. Players who each placed only for their own role reached 10 in about 1 game in 5. The three roles scored about the same, so none is much favoured. This is a rough guide for a model, not a fact about real hills."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "The forest and the Soligas shaped each other. Their gentle fires kept the forest open and kept lantana down. Official counts reported more tigers while the Soligas stayed. They say this shows that people with rights can be the forest's guards."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "Some restorations work well when they copy the old community. In the Anamalai hills of Tamil Nadu, a team has replanted scraps of rainforest among tea estates with many local kinds of trees."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.0",
+   "value": {
+    "item": "a window, or a balcony or roof with a grown-up, with a view of the sky and trees",
+    "qty": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Count each bird once if you can tell them apart, and do your best if you cannot. Never lean out of a window or stand near the edge of a balcony or roof. Do not put out food, because fed birds lose the habit of finding their own, and keep any water bowl for a grown-up to decide. If you have no view of birds, count the insects or trees you can see from the window instead."
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What is a tiger reserve?",
+    "a": "A protected area managed under Project Tiger, which India began in 1973."
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "India pumps more water from under the ground than any other country. Why is deep groundwater sometimes called non-renewable?",
+    "opts": [
+     "It is too dirty to use",
+     "It cannot be pumped",
+     "Some of it fell as rain thousands of years ago and refills very slowly",
+     "It falls only in winter"
+    ],
+    "a": 2,
+    "why": "River water is replaced by each monsoon. Some deep groundwater took thousands of years to collect, so pumping it faster than it refills empties it for a very long time.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Scientists drilled into old bogs in the Nilgiri hills and studied the pollen in each layer. What did they find?",
+    "opts": [
+     "Only young pollen from recent farms",
+     "Grass pollen in layers more than 20,000 years old, so the grassland is natural",
+     "No pollen at all",
+     "Pollen from pine trees planted long ago"
+    ],
+    "a": 1,
+    "why": "The grass has been there for more than 20,000 years. Calling it wasteland and planting trees on it hid an old community.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Why do scientists photograph tigers again and again on different nights?",
+    "opts": [
+     "How often the same tigers reappear helps them estimate the tigers never photographed",
+     "To make each tiger easier to feed",
+     "Because a tiger's stripes change each night",
+     "To scare the tigers away"
+    ],
+    "a": 0,
+    "why": "If many tigers are photographed again, few were missed. If most are new each time, many are still unseen. That is why the answer is a range.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Making a can from recycled aluminium takes about one-twentieth of the energy of making it from bauxite. What does this suggest?",
+    "opts": [
+     "Mining will never be needed again",
+     "Recycling can cut how much new ore must be mined",
+     "Recycled metal is weaker",
+     "Aluminium cannot be melted"
+    ],
+    "a": 1,
+    "why": "Metal already mined can be melted and used again. Recycling cannot end mining, but it can reduce how many new hills are needed.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "A new highway will cut across an old elephant path. Which is the best way to reduce harm without stopping the road?",
+    "opts": [
+     "Remove all fences",
+     "Build the road higher with no gaps",
+     "Build an underpass or bridge that animals can find, with fences guiding them to it",
+     "Let animals cross anywhere"
+    ],
+    "a": 2,
+    "why": "Real crossings work only if animals can find and trust them. Crossings and fences reduce harm and do not end it.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "At Mangalajodi, men who had hunted water birds for sale became their guards and guides after 2000. What does this show?",
+    "opts": [
+     "Protection can come from local people when their livelihoods change too",
+     "Birds never need protection",
+     "Only governments can protect birds",
+     "Hunters cannot learn new work"
+    ],
+    "a": 0,
+    "why": "Community conservation works best when the people nearby gain from the animals being alive.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "Why is it hard to count the species of bacteria?",
+    "opts": [
+     "They are too large to see",
+     "Bacteria swap genes between kinds, so the lines between their species are not sharp",
+     "They are all the same",
+     "They live only in water"
+    ],
+    "a": 1,
+    "why": "For much of the living world, counting 'kinds' may be the wrong way to describe variety. That is one reason estimates vary so widely.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "One scientist says tigers breed well only where left undisturbed. A task force says protection that makes enemies of neighbours cannot hold. Which statement fits both?",
+    "opts": [
+     "Tigers need no protection",
+     "Families should always be removed",
+     "A reserve works best with quiet core forest and fair treatment of nearby families",
+     "Tigers prefer villages"
+    ],
+    "a": 2,
+    "why": "Both views have real evidence. A fair plan has to respect the needs of the tigers and of the people who live nearby.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.13",
+   "value": {
+    "t": "mcq",
+    "p": "A wild bird is found hurt on the ground. What should a grown-up do?",
+    "opts": [
+     "Call the forest department or a wildlife rescue group",
+     "Keep her as a pet",
+     "Feed her rice",
+     "Hide her in a box for a week"
+    ],
+    "a": 0,
+    "why": "Wild animals are kept away from the people, and almost all of them may not be kept by law. Trained people can help an animal who is hurt.",
+    "outcome": 7
+   }
+  }
+ ]
+}

@@ -145,7 +145,8 @@
    ],
    "perspectives": [],
    "art": "A torch shining through three aligned cards with holes onto a wall spot, and a second picture with the middle card moved so the light stops.",
-   "context": "Before we can understand how light gets into the eye, we need to know how light travels. This card gives the first rule."
+   "context": "Before we can understand how light gets into the eye, we need to know how light travels. This card gives the first rule.",
+   "tier": "req"
   },
   {
    "concept": "Rays and ray diagrams",
@@ -159,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "A lamp, a mango and an eye with three straight arrows drawn with a ruler.",
-   "context": "Ray diagrams are how scientists draw light. This card explains the drawing."
+   "context": "Ray diagrams are how scientists draw light. This card explains the drawing.",
+   "tier": "req"
   },
   {
    "concept": "Every point of a thing sends rays in all directions",
@@ -173,7 +175,8 @@
    ],
    "perspectives": [],
    "art": "A mango with rays going out from its top, middle and bottom in all directions, and one eye catching a few of them.",
-   "context": "We know light goes straight. This card explains why a plain surface cannot show a picture."
+   "context": "We know light goes straight. This card explains why a plain surface cannot show a picture.",
+   "tier": "req"
   },
   {
    "concept": "A hole or a lens sorts the rays into a picture",
@@ -187,7 +190,8 @@
    ],
    "perspectives": [],
    "art": "A candle, a lens and a screen with an upside-down candle picture, and straight rays from the flame tip bent to meet at one point.",
-   "context": "The eye makes a picture on the retina. This card explains how a lens does that."
+   "context": "The eye makes a picture on the retina. This card explains how a lens does that.",
+   "tier": "req"
   },
   {
    "concept": "Focusing: the lens changes shape",
@@ -201,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "A thick rounded lens focusing a near pencil, and a thinner flat lens focusing a far tree, both on the same retina.",
-   "context": "A lens bends light. This card explains how the eye adjusts the lens for near and far."
+   "context": "A lens bends light. This card explains how the eye adjusts the lens for near and far.",
+   "tier": "req"
   },
   {
    "concept": "Short sight and long sight",
@@ -215,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "Two eyes, one with rays meeting in front of the retina and a glasses lens fixing it, and one with rays meeting behind and a reading lens fixing it.",
-   "context": "Sometimes the picture is not sharp. This card explains why, and how glasses help."
+   "context": "Sometimes the picture is not sharp. This card explains why, and how glasses help.",
+   "tier": "opt"
   },
   {
    "concept": "Why far things look small",
@@ -229,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "Two children, one close and one far, with straight lines from their heads and feet to an eye, making a wide angle and a narrow angle.",
-   "context": "Things that are far away look small. This card says exactly why."
+   "context": "Things that are far away look small. This card says exactly why.",
+   "tier": "rec"
   },
   {
    "concept": "Two eyes and depth",
@@ -243,7 +250,8 @@
    ],
    "perspectives": [],
    "art": "A child's two eyes seeing a pencil against a wall, with the left view and right view overlapped, and the jump marked.",
-   "context": "In the Near Pencil, Far Pencil test, you swap eyes and a pencil seems to jump. This card explains what the jump is and what it tells the brain."
+   "context": "In the Near Pencil, Far Pencil test, you swap eyes and a pencil seems to jump. This card explains what the jump is and what it tells the brain.",
+   "tier": "req"
   },
   {
    "concept": "Depth with one eye",
@@ -257,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "A painting of a road with converging lines, a house overlapping a tree, and smaller far hills drawn in haze, with labels for each clue.",
-   "context": "You might think depth needs two eyes. This card says what happens when there is only one."
+   "context": "You might think depth needs two eyes. This card says what happens when there is only one.",
+   "tier": "rec"
   },
   {
    "concept": "Hunters and hunted: where the eyes sit",
@@ -271,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "A top-down drawing of an owl with two forward wedges of view overlapping, and a deer with two wide side wedges covering almost a full circle.",
-   "context": "Different animals put their eyes in different places. This card explains why."
+   "context": "Different animals put their eyes in different places. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "The sharp spot and the edges",
@@ -285,7 +295,8 @@
    ],
    "perspectives": [],
    "art": "A person looking at a word with a small bright circle showing the sharp spot, and the surrounding view blurred.",
-   "context": "Cone cells see colour, and rod cells work in dim light. This card says where they are in the retina, and what that means for what you see."
+   "context": "Cone cells see colour, and rod cells work in dim light. This card says where they are in the retina, and what that means for what you see.",
+   "tier": "opt"
   },
   {
    "concept": "What you see is a moment old",
@@ -298,7 +309,8 @@
    ],
    "perspectives": [],
    "art": "A fielder running towards a spot on the ground ahead of a falling ball, with a dotted line to where the ball will land.",
-   "context": "What you see seems to be happening right now. This card says that it is slightly old."
+   "context": "What you see seems to be happening right now. This card says that it is slightly old.",
+   "tier": "opt"
   },
   {
    "concept": "The Moon looks bigger near the horizon",
@@ -324,7 +336,8 @@
     }
    ],
    "art": "The Moon near a row of trees and a house on the horizon looking large, and the Moon high above in empty sky looking small, with a lentil at arm's length covering each.",
-   "context": "The Moon looks different sizes at different times. This card gives the main ideas about why, and says that scientists do not agree."
+   "context": "The Moon looks different sizes at different times. This card gives the main ideas about why, and says that scientists do not agree.",
+   "tier": "rec"
   },
   {
    "concept": "Why we have a blind spot and an octopus does not",
@@ -338,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "A cutaway human eye with nerve fibres in front of the retina and a blind spot, beside an octopus eye with the nerve fibres behind.",
-   "context": "Each of your eyes has a blind spot, a place with no light-catching cells. This card says why it is there."
+   "context": "Each of your eyes has a blind spot, a place with no light-catching cells. This card says why it is there.",
+   "tier": "rec"
   },
   {
    "concept": "Two pictures that join in the eye",
@@ -364,7 +378,8 @@
     }
    ],
    "art": "A thaumatrope disc spinning, with a bird and a cage joining into a single picture of a bird in a cage.",
-   "context": "You will make a card that joins two pictures. This card says what scientists think is going on."
+   "context": "You will make a card that joins two pictures. This card says what scientists think is going on.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -532,7 +547,7 @@
    "A beach at a fishing village near Kanyakumari at sunset, with fishing boats pulled up, children playing cricket on hard sand, palm trees and an orange sky.",
    "A ten-year-old girl in a faded frock standing alone at the edge of the beach, hands on her knees, watching the match.",
    "A rubber ball high in an orange sky, a tiny dark dot, and a tall girl with her hands up looking confused.",
-   "Thamarai swaying her head from side to side with a palm tree far behind, and the ball falling.",
+   "PERSON: A girl swaying her head from side to side with a palm tree far behind her and a ball falling in front. Small arrows show the sway and the tree seeming to shift. Simple figure.",
    "Thamarai catching the ball in both hands with the beach cheering, and later a young man holding up one finger against a palm tree."
   ]
  },
@@ -1571,7 +1586,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: light goes in straight lines and does not go round corners. What I saw: the spot vanished when the middle card was moved a few millimetres, and the bent straw showed no lamp. Why: the light could only pass if the holes were on one straight line.",
      "context": "In this step, you say what you think, what you saw and why it happened. Scientists call this claim, evidence and reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Cards, Three Holes: can light go round a corner?\": 3 pieces of stiff card, hole punch, 3 lumps of clay or atta dough, torch, ruler, plain wall or a white card, bendy drinking straw and a straight stiff straw. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1772,7 +1788,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: two eyes help the brain to judge how far away things are. What I saw: the nearer pencil jumped more, and touching the pencil tips was harder with one eye. Why: the two eyes see from different places, and the brain uses the difference.",
      "context": "In this step, you say what you think, what you saw and why it happened. Scientists call this claim, evidence and reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Near Pencil, Far Pencil: the finger jump and the depth test\": strip of paper about 1 metre long, tape, 2 pencils with blunt tips, chair placed 2 metres from the wall, helper, ruler, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1955,7 +1972,8 @@
      "parent": "A good answer sounds like this. What I think: a lens makes an upside-down picture of a bright thing. What I saw: a small upside-down window on the card, and the card had to move for a nearer thing. Why: the lens bends the rays from each point of the thing so that they meet again on the card.",
      "context": "In this step, you say what you think, what you saw and why it happened. Scientists call this claim, evidence and reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Lens Makes a Window Picture: where is the sharp place?\": magnifying glass, sheet of white card about the size of a postcard, book or a lump of clay, ruler or a measuring tape, room with a window that does not show the Sun, phone with the screen at full brightness, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2055,7 +2073,8 @@
      "think": "Most people favour one eye, as they favour one hand. Who in your family favours the left eye?",
      "context": "In this step, you find which of your eyes leads."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hole in Your Hand: two eyes, two pictures\": sheet of plain paper, tape, plain wall or a window, pencil and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2174,7 +2193,8 @@
      "think": "You can see a lot without turning your head, but you see colour well only in a smaller part of it. How much of the world do you really see in colour at one time?",
      "context": "In this step, you test the left side of your view and compare your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Wide Can You See? The clock-face test\": 12 sheets of paper, chair, string 1 metre long, bright red pen, sticker or a mark on the wall in front, helper, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2305,7 +2325,8 @@
      "think": "The lens gets stiffer with age. How does that change the near point?",
      "context": "In this step, you look for the pattern and think about what it means."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Near Point: how close can you focus?\": card with a line of small writing on it, ruler or a measuring tape, at least two family members of different ages, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2438,7 +2459,8 @@
      "think": "If you wanted a sign to look the same size from twice as far away, how big would you have to make it?",
      "context": "In this step, you look for the pattern in the numbers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Big Does It Look? A ruler at arm's length\": 30 centimetre ruler, friend or family member who can stand still, corridor, tape measure, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2590,7 +2612,8 @@
      "parent": "A good answer sounds like this. What I think: pictures that come quickly join in my eye and brain. What I saw: the bird was inside the cage when the disc spun fast, and the ball seemed to move in the flip book. Why: the brain joins pictures that come close together in time.",
      "context": "In this step, you say what you think, what you saw and why it happened. Scientists call this claim, evidence and reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bird in a Cage: pictures that join in your eye\": stiff card from an old cereal box, pencil and a mug or glass, felt pens or colour pencils, glue or tape, two pieces of string or wool, small notepad of at least 15 pages, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2727,7 +2750,8 @@
      "think": "Road signs for fast drivers have very big letters. Why must they be so much bigger than the letters on a sign in a corridor, to be read in time?",
      "context": "In this step, you compare the signs and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Readable From the Far End: design the best sign\": chart paper or A4 sheets, thick felt pens in black, ruler, corridor, tape measure or a string with knots every metre, friend or family member, pencil and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

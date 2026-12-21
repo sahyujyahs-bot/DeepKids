@@ -41,7 +41,8 @@
     }
    ],
    "art": "A circle of different hands, big and small, old and young, each holding the wrist of the next.",
-   "context": "This card says what a family is, in the plainest way, before we look at the many kinds."
+   "context": "This card says what a family is, in the plainest way, before we look at the many kinds.",
+   "tier": "req"
   },
   {
    "concept": "Families come in many shapes, and every shape is a real family",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "That children grow up well in many shapes of family is seen all over the world and is agreed.",
    "art": "Six small houses in a row, each with a different family at the door: one parent and a child, grandparents and two children, two mothers and a baby, a big joint family, an older sister with a small brother, a father with twins.",
-   "context": "This card shows the many shapes a family can have, so every child can find their own."
+   "context": "This card shows the many shapes a family can have, so every child can find their own.",
+   "tier": "req"
   },
   {
    "concept": "A human child needs care for many years",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "How slowly human children grow compared with other animals has been measured and is agreed.",
    "art": "A newborn calf standing on shaky legs beside their mother, next to a human baby of the same age lying on a mat and looking up.",
-   "context": "This card explains why human children need a family at all: we grow slowly."
+   "context": "This card explains why human children need a family at all: we grow slowly.",
+   "tier": "req"
   },
   {
    "concept": "A child is raised by many carers, not by one",
@@ -96,7 +99,11 @@
     }
    ],
    "art": "A baby in the middle with five pairs of hands around: one feeding, one bathing, one rocking, one holding a picture book, one waving a rattle.",
-   "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys."
+   "context": "This card shows that raising a child is shared by many carers of every age, women and men, girls and boys.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Care goes both ways: I am cared for, and I care",
@@ -110,7 +117,8 @@
    "perspectives": [],
    "one_view": "Children can check this for themselves on their own family map.",
    "art": "A small girl holding an umbrella over a tall grandfather, who is carrying her school bag.",
-   "context": "This card shows that even a six-year-old is a carer in the family, and not only someone who is cared for."
+   "context": "This card shows that even a six-year-old is a carer in the family, and not only someone who is cared for.",
+   "tier": "req"
   },
   {
    "concept": "Each person in a family has a word, and every language has its own words",
@@ -125,7 +133,8 @@
    "perspectives": [],
    "one_view": "These are the everyday words of each language. Families may use others, and all are correct.",
    "art": "A mother figure in the centre with speech bubbles around her from children in different clothes: Amma, Aai, Ma.",
-   "context": "This card gives the words for mother, father and grandparents in several Indian languages."
+   "context": "This card gives the words for mother, father and grandparents in several Indian languages.",
+   "tier": "rec"
   },
   {
    "concept": "Some languages have separate words for older and younger, and for the mother's side and the father's side",
@@ -148,7 +157,11 @@
     }
    ],
    "art": "Two grandmothers on either side of a child, one labelled Nani and Ammamma, the other labelled Dadi and Nanamma, with the English word 'grandmother' under both.",
-   "context": "This card shows how languages sort family members in different ways, with words a child can try."
+   "context": "This card shows how languages sort family members in different ways, with words a child can try.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "What is the same in every family, and what is different",
@@ -162,7 +175,12 @@
    "perspectives": [],
    "one_view": "These are things a child can see by visiting a friend's home.",
    "art": "Two homes side by side at dinner time: a family of three eating idli at a table, and a family of ten eating rice and fish on the floor, both with someone serving and someone laughing.",
-   "context": "This card helps a child sort what all families share from what makes each family its own."
+   "context": "This card helps a child sort what all families share from what makes each family its own.",
+   "tier": "opt",
+   "quiz": [
+    10,
+    11
+   ]
   },
   {
    "concept": "A family is made by caring, and not only by birth",
@@ -176,7 +194,8 @@
    "perspectives": [],
    "one_view": "That adopted, step and foster families are real families is agreed by those who study children.",
    "art": "A neighbour grandmother at her doorway handing a plate of murukku to a child from the next house, both smiling.",
-   "context": "This card shows that family can be chosen and grown, and not only given at birth."
+   "context": "This card shows that family can be chosen and grown, and not only given at birth.",
+   "tier": "rec"
   },
   {
    "concept": "An animal or a plant at home can be family too",
@@ -198,7 +217,8 @@
     }
    ],
    "art": "A family sitting on a doorstep in the evening: a child leaning on a brown dog, a cat on the wall, and a tulsi plant in a pot beside them.",
-   "context": "This card asks if family stops at people, and lets the child decide."
+   "context": "This card asks if family stops at people, and lets the child decide.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals have families too",
@@ -212,7 +232,8 @@
    "perspectives": [],
    "one_view": "These family lives of animals have been watched for many years by field scientists and are agreed.",
    "art": "An elephant herd walking in a line with a calf in the middle, an old female in front, and a hornbill passing a fruit into a slit in a tree trunk above them.",
-   "context": "This card shows that families are found among many animals, and not only among people."
+   "context": "This card shows that families are found among many animals, and not only among people.",
+   "tier": "rec"
   },
   {
    "concept": "Families change, and they go on",
@@ -226,7 +247,8 @@
    "perspectives": [],
    "one_view": "Every family goes through changes like these, and a child can see it in their own.",
    "art": "The same family doorway drawn three times over the years: first with a baby, then with a schoolchild and a new aunt, then with a framed photo of a grandfather on the wall.",
-   "context": "This card helps a child understand that changes in a family are part of every family's life."
+   "context": "This card helps a child understand that changes in a family are part of every family's life.",
+   "tier": "opt"
   },
   {
    "concept": "I belong to bigger families too",
@@ -248,7 +270,8 @@
     }
    ],
    "art": "Rings like a ripple in a pond: a child at the centre, then a home, a street, a school, a map of India, the Earth, and a ring of animals and trees.",
-   "context": "This card widens the idea of family from the home to all living beings, and leaves the child to think how far it goes."
+   "context": "This card widens the idea of family from the home to all living beings, and leaves the child to think how far it goes.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -601,7 +624,8 @@
    ],
    "a": 2,
    "why": "Many Indian languages mark older and younger, and the mother's side and the father's side, in their words. English marks it less. Neither is wrong, they are different habits.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -613,7 +637,8 @@
    ],
    "a": 1,
    "why": "Families differ in food, size and language. But every one feeds, shelters and teaches its children. If you chose food or size, those change from home to home.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -625,7 +650,8 @@
    ],
    "a": 2,
    "why": "A custom is a way a group does things. Different does not mean wrong. The Khasi people of Meghalaya follow the mother's line.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -1868,7 +1894,8 @@
      ],
      "parent": "Do not worry about spelling. Write the word the way it sounds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Map: do more lines of care come in or go out?\": one big sheet of paper, pencil, two crayons or pens of different colours, second sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1954,7 +1981,8 @@
       "why": "Anyone can cook, comfort or carry. Care is not tied to one kind of person."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a clear patch of floor with a sheet of paper and a pencil, and drawn cards showing cares such as feeding, hugging and mending to act out."
   },
   {
    "id": "a2",
@@ -2024,7 +2052,8 @@
      "adult": false,
      "think": "You gave a care today. Who gave you one?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with a pencil and a drawn heart, a bowl of water and a spoon as a simple care to give."
   },
   {
    "id": "a3",
@@ -2118,7 +2147,8 @@
      ],
      "think": "People are animals too. What is the same, and what is different, in how people care for their young?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three animal families: be the elephants, the hornbills and the dholes\": chappals or soft toys as the calves, large cloth or a bed sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2191,7 +2221,8 @@
      "think": "Who is just outside your line? Could you ever move the line?",
      "parent": "Some children draw the line at home, some include far-off relatives, some include neighbours or pets. All of these are honest answers."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a big sheet of paper with three drawn circles, one inside the other, for family, friends and neighbours, a pencil and two crayons."
   }
  ],
  "projects": [
@@ -2323,7 +2354,8 @@
      "think": "The diary counts the cares you noticed. What cares did it not count?",
      "parent": "The diary cannot show cares that nobody noticed, and cannot tell how big each care was. If the totals differ, that is a finding and not a mistake."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small notebook of five pages tied with thread, a pencil and a row of sticker stars to mark care given and received."
   }
  ],
  "challenges": [
@@ -2441,7 +2473,8 @@
     "Make a 'care box' of a drawing, a dried flower and a paper seed packet. Leave the box at the door with a note."
    ],
    "your_turn": "Invent your own way to send care without buying anything. Try it with a real person. What did you change when the first try did not work well? Is there one best way, or does it depend on the person?",
-   "safety": "A grown-up makes the holes in the cups with a sharp pencil. Keep the string off the floor where people walk, so nobody trips."
+   "safety": "A grown-up makes the holes in the cups with a sharp pencil. Keep the string off the floor where people walk, so nobody trips.",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two paper cups joined by about three metres of taut string, a pencil with a sharp tip to make the holes, a sheet of paper and a crayon."
   },
   {
    "id": "ch2",
@@ -2549,7 +2582,8 @@
     "Keep one roti aside for a neighbour or a person who is late.",
     "Let each person say how much they want, and share so that everyone is happy."
    ],
-   "your_turn": "Invent your own rule for sharing. Say who it is fair to, and whether anyone might think it is not fair. Is there one best rule, or does it depend on the group?"
+   "your_turn": "Invent your own rule for sharing. Say who it is fair to, and whether anyone might think it is not fair. Is there one best rule, or does it depend on the group?",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper cut as three round paper rotis, a pencil, and a few bottle caps and beans to share equally among a group."
   }
  ],
  "games": [
@@ -2584,7 +2618,11 @@
      "items": [
       {
        "f": "I am thirsty after school.",
-       "b": "A glass of water from a neighbour, a friend, a teacher, or anyone near."
+       "b": "A glass of water from a neighbour, a friend, a teacher, or anyone near.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I lost my slipper on the road.",
@@ -2628,7 +2666,11 @@
       },
       {
        "f": "My plant looks dry.",
-       "b": "Anyone who waters it, gives shade or moves it to a better place."
+       "b": "Anyone who waters it, gives shade or moves it to a better place.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I have a fever and cannot go out.",
@@ -2644,7 +2686,11 @@
       },
       {
        "f": "My friend's pet dog is hungry.",
-       "b": "Anyone who gives food, even a little."
+       "b": "Anyone who gives food, even a little.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old neighbour cannot reach the top shelf.",
@@ -2660,7 +2706,11 @@
       },
       {
        "f": "I broke a cup and feel bad.",
-       "b": "Someone who says it is all right, and helps to clean up."
+       "b": "Someone who says it is all right, and helps to clean up.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I have nobody to eat with.",
@@ -2672,7 +2722,11 @@
       },
       {
        "f": "A stray puppy is shivering in the rain.",
-       "b": "Anyone who gives a dry cloth, some food and a dry corner."
+       "b": "Anyone who gives a dry cloth, some food and a dry corner.",
+       "img": {
+        "src": "media/cards/my-family-L1-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I do not understand the sum.",

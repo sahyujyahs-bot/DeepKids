@@ -42,7 +42,8 @@
     }
    ],
    "art": "Two cups, one of rice and one of toor dal, with arrows to a third bowl where the grains are mixed, and a zoom circle showing each grain unchanged.",
-   "context": "This card says what a mixture is, which is the word the whole lesson stands on."
+   "context": "This card says what a mixture is, which is the word the whole lesson stands on.",
+   "tier": "req"
   },
   {
    "concept": "A material keeps its own properties inside a mixture",
@@ -70,7 +71,8 @@
     }
    ],
    "art": "A magnet lifting iron pins out of a bowl of sand, beside a tumbler of clear salt water with a child's tongue tasting a drop from a spoon.",
-   "context": "This card shows why a mixture can be taken apart: each part still behaves as itself."
+   "context": "This card shows why a mixture can be taken apart: each part still behaves as itself.",
+   "tier": "req"
   },
   {
    "concept": "Mixing that makes a new material is not a mixture any more",
@@ -93,7 +95,8 @@
     }
    ],
    "art": "Two plates side by side: salt water drying to white salt crystals with a tick, and curdled milk with lumps and a cross showing it cannot go back.",
-   "context": "This card marks the edge of the lesson: the methods here work on mixtures, and not on materials that have changed into new ones."
+   "context": "This card marks the edge of the lesson: the methods here work on mixtures, and not on materials that have changed into new ones.",
+   "tier": "rec"
   },
   {
    "concept": "Every way of separating uses one difference between the parts",
@@ -109,7 +112,8 @@
    "one_view": "This is a description of how every separating method works, and no tradition or scientist proposes a method that separates parts with no difference between them.",
    "art": "A chart with four rows, each showing a mixture, the difference between its parts in one word (size, magnet, dissolving, wind) and a small picture of the method.",
    "context": "This card gives the one idea behind all the methods that follow, so that each method is easy to understand and to choose.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Picking by hand uses a difference the eyes or fingers can tell",
@@ -133,7 +137,8 @@
     }
    ],
    "art": "A steel plate of rice with a child's finger flicking out a small grey stone, and a few picked stones in a row at the rim.",
-   "context": "This card explains the oldest and simplest method, and when it stops working."
+   "context": "This card explains the oldest and simplest method, and when it stops working.",
+   "tier": "req"
   },
   {
    "concept": "Sieving uses a difference in size",
@@ -156,7 +161,8 @@
     }
    ],
    "art": "A round atta sieve held over a plate, with fine flour falling through and brown bran left on the mesh, and a zoom circle showing one hole with a small grain passing and a big flake stopped.",
-   "context": "This card explains sieving and why the size of the holes must sit between the sizes of the two parts."
+   "context": "This card explains sieving and why the size of the holes must sit between the sizes of the two parts.",
+   "tier": "req"
   },
   {
    "concept": "Winnowing uses a difference in how moving air carries the parts",
@@ -179,7 +185,8 @@
     }
    ],
    "art": "A woman in a field pouring grain from a flat muram held high, with heavy grain falling straight into a heap and pale husk drifting sideways in the breeze.",
-   "context": "This card explains a method that uses wind, which most Indian families have seen even if they have never named it."
+   "context": "This card explains a method that uses wind, which most Indian families have seen even if they have never named it.",
+   "tier": "opt"
   },
   {
    "concept": "Settling and pouring off use a difference in how fast the parts sink",
@@ -206,7 +213,8 @@
     }
    ],
    "art": "Three views of one glass jar of muddy water: just stirred and brown all through, after ten minutes with a layer forming, and next morning clear on top with mud at the bottom.",
-   "context": "This card explains what happens each time rice is washed, and names the two steps."
+   "context": "This card explains what happens each time rice is washed, and names the two steps.",
+   "tier": "opt"
   },
   {
    "concept": "Filtering holds back solid pieces and lets the liquid through",
@@ -234,7 +242,8 @@
     }
    ],
    "art": "A funnel lined with folded filter paper over a tumbler: muddy water going in at the top, brown residue on the paper, clear drops falling, with labels 'residue' and 'filtrate'.",
-   "context": "This card explains filtering, names its two products, and says plainly what a filter cannot remove."
+   "context": "This card explains filtering, names its two products, and says plainly what a filter cannot remove.",
+   "tier": "req"
   },
   {
    "concept": "A magnet uses a difference in being attracted",
@@ -257,7 +266,8 @@
     }
    ],
    "art": "A magnet inside a small plastic bag lifted from a bowl of rice with steel pins clinging to the outside of the bag.",
-   "context": "This card explains separating with a magnet and reminds the reader that it works for only a few materials."
+   "context": "This card explains separating with a magnet and reminds the reader that it works for only a few materials.",
+   "tier": "rec"
   },
   {
    "concept": "Evaporation takes the water away as vapour and leaves the dissolved solid behind",
@@ -285,7 +295,8 @@
     }
    ],
    "art": "A steel plate on a sunny windowsill shown twice: with a thin pool of salt water and wavy arrows of vapour rising, and later dry with white salt crystals.",
-   "context": "This card explains how to get back a solid that has dissolved and cannot be filtered out."
+   "context": "This card explains how to get back a solid that has dissolved and cannot be filtered out.",
+   "tier": "req"
   },
   {
    "concept": "Choosing a method: find the difference, decide what you want to keep, then put the steps in order",
@@ -312,7 +323,8 @@
     }
    ],
    "art": "A flow chart of five boxes joined by arrows (magnet, sieve, add water, filter, evaporate), with a small picture under each box of the part that leaves at that step.",
-   "context": "This card brings the methods together and shows how to plan a separation with more than one step."
+   "context": "This card brings the methods together and shows how to plan a separation with more than one step.",
+   "tier": "req"
   },
   {
    "concept": "Chromatography separates materials that differ only a little, such as the colours in one ink",
@@ -335,7 +347,8 @@
     }
    ],
    "art": "A strip of white paper standing in a shallow dish of water, with a black dot near the bottom that has spread upward into separate blue, pink and yellow bands.",
-   "context": "This card shows that the idea of using a difference still works when the difference is very small."
+   "context": "This card shows that the idea of using a difference still works when the difference is very small.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings separate mixtures all day, using the same differences",
@@ -359,7 +372,8 @@
     }
    ],
    "art": "A flamingo feeding with head upside down in shallow water, with a zoom circle of the comb-like plates in the beak holding back tiny green specks while water flows out.",
-   "context": "This card shows that separating mixtures is not only a human skill: bodies and cells do it to stay alive."
+   "context": "This card shows that separating mixtures is not only a human skill: bodies and cells do it to stay alive.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth separates mixtures too: rain, rivers and salt lakes",
@@ -382,7 +396,8 @@
     }
    ],
    "art": "A side view from mountains to sea: a river dropping boulders, then pebbles, then sand, then fine mud at the delta, with vapour rising from the sea to a cloud and rain falling on the mountains.",
-   "context": "This card shows the lesson's methods happening on the scale of the whole Earth, with no person doing them."
+   "context": "This card shows the lesson's methods happening on the scale of the whole Earth, with no person doing them.",
+   "tier": "opt"
   },
   {
    "concept": "Some mixtures look like one material: air, sea water, milk, steel and gold jewellery",
@@ -406,7 +421,8 @@
     }
    ],
    "art": "Four pictures in a row (a plate of bhel puri, a glass of milk, a glass of salt water, a gold bangle stamped 916), each with a zoom circle showing the parts inside.",
-   "context": "This card warns that many things we call by one name are mixtures, and that eyes alone cannot tell."
+   "context": "This card warns that many things we call by one name are mixtures, and that eyes alone cannot tell.",
+   "tier": "opt"
   },
   {
    "concept": "How pure is 'pure'? Purity is a number, and it is never quite 100",
@@ -433,7 +449,8 @@
     }
    ],
    "art": "A gold bar stamped 999, a bottle of drinking water with its mineral label enlarged, and a silicon disc, each with a tiny dot marked 'the rest'.",
-   "context": "This card looks hard at the word 'pure' and shows that it means different things in a shop and in a laboratory."
+   "context": "This card looks hard at the word 'pure' and shows that it means different things in a shop and in a laboratory.",
+   "tier": "rec"
   },
   {
    "concept": "Is water just H2O? Even one 'pure' substance is a mixture on a closer look",
@@ -459,7 +476,8 @@
     }
    ],
    "art": "A drop of water with a zoom circle showing many identical small molecules, one drawn slightly bigger and darker and labelled 'heavy', and two broken pieces with plus and minus signs.",
-   "context": "This card takes the question of purity as far down as it goes and shows that the answer depends on what we count as the same."
+   "context": "This card takes the question of purity as far down as it goes and shows that the answer depends on what we count as the same.",
+   "tier": "opt"
   },
   {
    "concept": "Mixing happens by itself, but separating always needs work",
@@ -482,7 +500,11 @@
     }
    ],
    "art": "Three tumblers in a row: a blue drop just entering clear water, the blue spreading in threads, and the whole tumbler pale blue, with a crossed-out arrow pointing back from the third to the first.",
-   "context": "This card explains why unmixing is so much harder than mixing, with a real number for the cost."
+   "context": "This card explains why unmixing is so much harder than mixing, with a real number for the cost.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Why does mixing go only one way? Science has a partial answer and then runs out",
@@ -508,7 +530,11 @@
     }
    ],
    "art": "A film strip of an ink drop spreading in water, with a second strip below showing the same frames in reverse order and a large question mark between them.",
-   "context": "This card says plainly what science can explain about one-way mixing and where it has no answer."
+   "context": "This card says plainly what science can explain about one-way mixing and where it has no answer.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Is 'mixed' a fact about the materials, or about what a test can tell apart?",
@@ -534,7 +560,8 @@
     }
    ],
    "art": "Two pairs of tumblers: red and blue poured into one purple tumbler labelled 'mixed', and two clear tumblers poured into one clear tumbler labelled 'mixed?'.",
-   "context": "This card asks a question that scientists still argue about: who or what decides that two things are different enough to be a mixture."
+   "context": "This card asks a question that scientists still argue about: who or what decides that two things are different enough to be a mixture.",
+   "tier": "opt"
   },
   {
    "concept": "Joining and parting in old Indian thought: samyoga and vibhaga",
@@ -560,7 +587,8 @@
     }
    ],
    "art": "A palm-leaf manuscript page beside a drawing of small dots coming together to form a clay pot and drifting apart again.",
-   "context": "This card gives what old Indian schools said about joining and parting. It says honestly how their views differ from modern chemistry and from each other."
+   "context": "This card gives what old Indian schools said about joining and parting. It says honestly how their views differ from modern chemistry and from each other.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -919,7 +947,7 @@
    "term": "Pressure",
    "meaning": "How hard something pushes on each small part of a surface.",
    "example": "Press a thumb on a table, then press with a fingertip. The fingertip pushes harder on each small spot.",
-   "art": "A thumb and a fingertip pressing on a table, with arrows of different sizes."
+   "art": "Two panels. Left: a whole thumb pressed flat on a table with one short small arrow pushing down. Right: a sharp fingertip pressed on the table with one short arrow but a tiny contact patch, shown with a much longer, bolder arrow, labelled 'thumb' and 'fingertip'."
   },
   {
    "term": "Filtrate",
@@ -1733,7 +1761,8 @@
      "parent": "If your tap water is hard, plate B leaves a faint ring of dissolved minerals. Plate A should leave far more, because the filtered water also holds the added salt. This test cannot tell us if the crust is only salt. Some soil colour may also have dried on the plate. It also cannot tell what else is in the plain water, and plate B shows only what a spoon of it leaves.",
      "think": "The filter paper found no second material in the water, and drying found one. What does that say about the word 'clear'? What else would you test?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The mud, salt and water test\": 2 clear plastic tumblers, 2 level tablespoons of fine soil from a plant pot, 2 level tablespoons of table salt, 1 cup of tap water, coffee filter paper, steel bowl, steel tea strainer or a plastic funnel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1863,7 +1892,8 @@
      "parent": "The test shows that some inks are mixtures of colours. The colours climb at different speeds because they cling to the paper in different amounts. A band that did not split could still hold more than one thing. A different liquid, such as rubbing alcohol, might split it. That links to the idea that a test can only find what it can catch.",
      "think": "If a pen stayed one band in water, could you be sure it holds only one colour? What else would you try?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The black pen test: is black one colour?\": white coffee filter or white kitchen tissue, black washable water-based sketch pen, green or brown water-based sketch pen, black ballpoint pen, wide-mouthed tumbler or small steel bowl that holds a pencil across the top, water, pencil and cellotape or paper clips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2003,7 +2033,8 @@
      "parent": "The soil water may be clearer at the top but still slightly cloudy. Clay bits are among the smallest and sink slowest. The sand will be a clean layer, and the salt water stays clear. This test cannot tell us how long the soil takes to clear completely. A filter holds back sand and soil, and cannot take out the dissolved salt.",
      "think": "Sand sinks quickly, soil sinks slowly and salt does not sink at all. What does this tell you about the pieces of each?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sand, soil and salt in water: which one leaves first?\": clear plastic tumblers, water, 1 level tablespoon of clean fine sand, 1 level tablespoon of fine soil from a plant pot, 1 level tablespoon of table salt, spoon, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2114,7 +2145,8 @@
      "parent": "Sand and water, and sand and salt, are mixtures that keep each part. Milk with lemon and baking soda with vinegar are new materials. The test to use is: can I get each thing back just by picking, sieving, filtering or letting the water leave?",
      "think": "A new material is not a mixture any more. What would you look for to tell the difference between a mixture and a new material?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Can we unmix it? Four mixtures tested\": plate with a spoon of clean fine sand and a spoon of salt, clear plastic tumblers, clean cloth or a coffee filter, half a cup of milk at room temperature, 2 tablespoons of lemon juice or vinegar, 1 teaspoon of baking soda and 3 tablespoons of vinegar, hand magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2214,7 +2246,8 @@
      "parent": "Iron and steel are magnetic. A magnet can separate only the magnetic part, and it cannot separate two materials that are both not magnetic. Not all steel behaves the same, which is itself a fact worth noting.",
      "think": "Why does a magnet only separate some mixtures? What difference between the parts must there be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The magnet in the bag: which things does it pick?\": steel bowl or plate, 2 cups of rice, 10 steel pins or paper clips, magnet, small plastic bag, plate, 8 small things from around the house. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2325,7 +2358,8 @@
      "parent": "The colander's holes are far bigger than the atta pieces, so everything falls through and nothing is separated. A tool works only if it uses a difference the parts really have.",
      "think": "Every tool uses one difference. What would you do for two things with no difference at all, such as two grains of the same size, colour and weight?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sieve, winnow and pour: which tool for which mess?\": 1 cup of rice with a handful of torn paper bits about the size of a grain, 1 cup of atta mixed with a tablespoon of chana, steel colander with holes of about 3, flour sieve with fine holes, table fan on its lowest setting, large tray or sheet, bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2431,7 +2465,8 @@
      "parent": "The colour mixed by itself, but it cannot be gathered back by waiting. Taking it out needs work, such as filtering through charcoal or evaporating the water. Pour both tumblers down the drain when you finish.",
      "think": "Mixing happens by itself, but unmixing never does. Where do you think that one-way direction comes from?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A drop of colour in still water: mixing by itself\": clear plastic tumblers, cold tap water, very warm tap water, food colour or ink, spoon, clock or phone timer, sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2517,7 +2552,8 @@
      "parent": "Water vapour changes into liquid at a higher temperature than nitrogen or oxygen do. So a cold surface catches the water and leaves the other gases in the air.",
      "think": "Fog on a plate, dew on a leaf and rain from a cloud all catch water out of air. What do they have in common?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the water out of your breath\": steel plate or the flat lid of a steel box, fridge or freezer, steel tumbler of cold water with ice, dry cloth, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2665,7 +2701,8 @@
      "parent": "This project cannot tell us how much of the crust is salt and how much is dissolved minerals from the tap water. Real salt pans lead the water through a series of ponds. A chalky mineral called gypsum comes out before the salt does. A bitter liquid called bittern is left at the end.",
      "think": "The Sun takes the water and leaves the salt. Who owns the salt in a salt pan, the people who rake it, the land or the sea? What would you say?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A salt pan on your windowsill: how fast does the sea dry?\": 2 wide steel plates or thalis with a rim about 1.5 centimetres high, 1 litre of tap water in a jug, 6 level teaspoons of table salt, thin wooden skewer or a strip of stiff paper, ruler with millimetres, hand magnifying glass, sunny windowsill or terrace corner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2805,7 +2842,8 @@
      "parent": "This project cannot show us what happens to the waste after it leaves your home. In most cities that depends on the system. Waste pickers are usually the ones who do the final separating. Some groups, such as SWaCH in Pune and Hasiru Dala in Bengaluru, are organised so that waste pickers are paid and respected.",
      "think": "If your family's waste went out mixed, who would have to sort it, and what would that job be like for them? What would make it fairer?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of keeping waste apart\": 3 containers or boxes with lids, paper labels and a pen, notebook, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2906,7 +2944,8 @@
     "Rinse the sand over the filter with a little extra water, so no salt stays on the sand. Add the rinse water to the plate you dry in the sun.",
     "Pass the magnet through twice, once before the sieve and once after, in case a pin hid under a chana."
    ],
-   "your_turn": "Make a new mixture of four things from your kitchen, plan how to separate it, and try it. Which of your steps used a difference you had not thought of at first? Is there a mixture that you could not separate at all?"
+   "your_turn": "Make a new mixture of four things from your kitchen, plan how to separate it, and try it. Which of your steps used a difference you had not thought of at first? Is there a mixture that you could not separate at all?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Four things in one bowl: plan the steps and get them all back\": bowl with 1 spoon each of pins, magnet, tumbler of water and a coffee filter or clean cloth, four plates and a steel plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -3002,7 +3041,8 @@
     "Use two filters in a row. A coarse one goes first to catch the big bits. A fine one goes second to catch the rest, so it does not clog.",
     "Run the water through a tall narrow tube of sand instead of a wide one, to give the water a longer path."
    ],
-   "your_turn": "Design your own filter from things at home and test it with the cross. What did you change that made the water clearer? What would you need to test to know the water is safe?"
+   "your_turn": "Design your own filter from things at home and test it with the cross. What did you change that made the water clearer? What would you need to test to know the water is safe?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Clear the muddy water: build a filter and test how clear it gets\": muddy water made with 2 tablespoons of soil in a litre of water, clean cotton cloth, washed sand, clear plastic bottle with the bottom cut off by an adult, tall clear tumbler and a sheet of paper with a black cross drawn on it, clock or phone timer and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -3051,19 +3091,35 @@
       },
       {
        "f": "Salt dissolved in water. Get the salt back.",
-       "b": "Evaporation. Salt cannot turn into vapour at these temperatures, so it stays when the water goes."
+       "b": "Evaporation. Salt cannot turn into vapour at these temperatures, so it stays when the water goes.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud mixed in water. Take the mud out.",
-       "b": "Filtering. A cloth or paper holds the mud back. Settling and pouring off also works, but the finest mud stays in the water."
+       "b": "Filtering. A cloth or paper holds the mud back. Settling and pouring off also works, but the finest mud stays in the water.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Small stones in dal. Take the stones out.",
-       "b": "Picking. Stones and dal are close in size, so a sieve does not work well. Tossing the dal in a winnowing tray can also work, since stones are heavier."
+       "b": "Picking. Stones and dal are close in size, so a sieve does not work well. Tossing the dal in a winnowing tray can also work, since stones are heavier.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bran flakes in atta. Take out the bran.",
-       "b": "Sieving. The flour is finer than the holes and the bran flakes are bigger."
+       "b": "Sieving. The flour is finer than the holes and the bran flakes are bigger.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The colours in one black ink. Part the colours.",
@@ -3075,11 +3131,19 @@
       },
       {
        "f": "Iron filings in sugar. Take out the iron.",
-       "b": "Magnet. Iron is attracted and sugar is not. Do not dissolve the sugar first, because the dry methods come first."
+       "b": "Magnet. Iron is attracted and sugar is not. Do not dissolve the sugar first, because the dry methods come first.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tea leaves in tea. Take out the leaves.",
-       "b": "Filtering. A strainer holds the leaves back and lets the tea pass."
+       "b": "Filtering. A strainer holds the leaves back and lets the tea pass.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chana in a bowl of rice. Take out the chana.",
@@ -3103,7 +3167,11 @@
       },
       {
        "f": "Pulp in orange juice. Make the juice clear.",
-       "b": "Filtering. A strainer or cloth holds the pulp back."
+       "b": "Filtering. A strainer or cloth holds the pulp back.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Needles dropped into a box of cotton. Take them out.",
@@ -3111,7 +3179,11 @@
       },
       {
        "f": "Sugar dissolved in water. Get the sugar back.",
-       "b": "Evaporation. Let the water leave slowly and the sugar is left."
+       "b": "Evaporation. Let the water leave slowly and the sugar is left.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The colours in a green food dye. Part them.",
@@ -3127,7 +3199,11 @@
       },
       {
        "f": "Curd lumps in whey. Take out the lumps.",
-       "b": "Filtering. A muslin cloth holds the lumps back and lets the whey through."
+       "b": "Filtering. A muslin cloth holds the lumps back and lets the whey through.",
+       "img": {
+        "src": "media/cards/separating-mixtures-L4-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud in a pond after rain. Make the water clear without a filter.",
@@ -3931,7 +4007,8 @@
    ],
    "a": 2,
    "why": "Mixing happens by itself, but taking things apart needs effort from a hand, a machine or the Sun.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 19
   },
   {
    "t": "mcq",
@@ -3979,7 +4056,8 @@
    ],
    "a": 1,
    "why": "Physicists can explain why mixing is likely, but not yet why the universe began so orderly.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 20
   },
   {
    "t": "mcq",

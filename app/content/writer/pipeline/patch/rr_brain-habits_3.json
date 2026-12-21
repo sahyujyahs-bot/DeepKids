@@ -1,0 +1,720 @@
+{
+ "unit": "sci.mind.brain-habits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "The busy resting brain, scans and habits (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks what a resting brain does, what a scan shows, what the default network seems to do, and what a habit is made of.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which is the best sentence about a resting brain?",
+       "opts": [
+        "It switches off",
+        "It uses almost no fuel",
+        "It stays busy and uses a large share of the body's fuel",
+        "It works only when you think hard"
+       ],
+       "a": 2,
+       "why": "A resting brain uses about 20 parts per 100 of the body's fuel. A hard task raises this by less than 5 parts per 100.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "Doing a hard sum raises the brain's fuel use by less than 5 parts in ____.",
+       "a": [
+        "100",
+        "a hundred"
+       ],
+       "why": "Nearly all the brain's work goes on whether or not anyone has given you a job.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "A brain scan shows what a person is thinking.",
+       "a": false,
+       "why": "False. A scan shows where blood flow has changed. It shows where something is happening, not what the person thinks.",
+       "outcome": 1
+      },
+      {
+       "t": "sort",
+       "p": "Sort each job into focus network or default network.",
+       "cats": [
+        "Focus network",
+        "Default network"
+       ],
+       "items": [
+        [
+         "copying a word from the board",
+         "Focus network"
+        ],
+        [
+         "remembering last Pongal",
+         "Default network"
+        ],
+        [
+         "picturing tomorrow's match",
+         "Default network"
+        ],
+        [
+         "solving a hard sum",
+         "Focus network"
+        ],
+        [
+         "wondering what a friend is thinking",
+         "Default network"
+        ]
+       ],
+       "a": "as given",
+       "why": "Often when the focus network becomes more active, the default network becomes less active. The see-saw is only part of the story.",
+       "outcome": 2
+      },
+      {
+       "t": "match",
+       "p": "Match each part of a habit to its example.",
+       "pairs": [
+        [
+         "cue",
+         "the school bell rings"
+        ],
+        [
+         "action",
+         "you pack the bag"
+        ],
+        [
+         "reward",
+         "you go out to play"
+        ],
+        [
+         "automatic",
+         "your hands pack the bag unasked"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each time the three happen together, the link between them grows stronger.",
+       "outcome": 6
+      },
+      {
+       "t": "order",
+       "p": "Put the steps of finding the reading areas in order.",
+       "a": [
+        "The person lies still in the scanner and reads",
+        "The person lies still in the scanner and rests",
+        "A computer draws a picture of each",
+        "The two pictures are compared"
+       ],
+       "why": "The areas that change between the two pictures are the ones used in reading.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Why does a practised task leave more room for the mind to wander?",
+       "opts": [
+        "It needs less attention, so the mind has room",
+        "The mind is switched off",
+        "The task becomes harder",
+        "Practice makes the mind quiet"
+       ],
+       "a": 0,
+       "why": "A habit saves attention. The walk to school that you have made a hundred times leaves your mind free to visit yesterday or tomorrow.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "Name two things that wandering is good for, and one time when it costs something.",
+       "lines": 3,
+       "a": "Good for planning ahead, such as practising what to say to a friend, and for letting new ideas come. It costs when the mind wanders during a lesson or on a busy road.",
+       "why": "The useful skill is to notice where your mind is.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw a habit loop with three boxes joined by arrows: cue, action and reward. Use a habit you make up.",
+       "a": "Three boxes with arrows going round: cue, such as the alarm rings, action, such as you stretch, and reward, such as a bright feeling.",
+       "why": "A habit has a cue, an action and a reward, and the link between them grows each time.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "Is a wandering mind a problem?",
+       "views": [
+        {
+         "who": "Matthew Killingsworth and Daniel Gilbert",
+         "says": "A wandering mind was linked to feeling less happy, though the unhappiness seemed to follow the wandering more than the other way round."
+        },
+        {
+         "who": "Benjamin Baird and Jonathan Schooler",
+         "says": "Letting the mind wander on an easy task gave hidden ideas time to come up."
+        }
+       ],
+       "ask": "When is wandering a help to you and when is it not?",
+       "a": "Answers vary. A strong answer says that wandering helps with planning and ideas, and costs during a lesson or while crossing a road.",
+       "why": "Both studies are real, and a link between two things does not show that one causes the other.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Which is one of the four jobs that the default network seems to help with?",
+       "opts": [
+        "Hearing a sudden bang",
+        "Copying words",
+        "Counting",
+        "Thinking about other people"
+       ],
+       "a": 3,
+       "why": "The four jobs are remembering your own past, picturing the future, working out what another person may be thinking, and thinking about yourself.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "If a friend finds it hard to pay attention, you should decide for yourself what is wrong with her.",
+       "a": false,
+       "why": "False. Only a doctor or psychologist can decide, after meeting the person and the family. A trusted grown-up is the one to tell.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "A phone app found the mind away at about 47 of every 100 beeps. About how many of 200 beeps?",
+       "a": "94",
+       "why": "47 + 47 = 94. So nearly half the time, the mind is away from what the person is doing.",
+       "outcome": 4
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out: a diary of cue and action, one breath, a kind helper, scolding yourself each time.",
+       "a": "Scolding yourself each time, because the three kind tools are for noticing a habit and not for scolding.",
+       "why": "None of the tools is for scolding yourself.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "What happens in the default network when a reading task begins?",
+       "opts": [
+        "It becomes more active",
+        "It becomes less active, and the reading areas become more active",
+        "It stops for ever",
+        "It does not change"
+       ],
+       "a": 1,
+       "why": "Whenever a task began, the default areas went quieter. This is how the pattern was found.",
+       "outcome": 2
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Networks, wandering and the story of 'me' (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet asks you to use the findings about the default network, to weigh claims about wandering, and to compare four views of the self.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A team checked nine studies and found the same areas more active at rest each time. Why did this matter?",
+       "opts": [
+        "It showed the areas are huge",
+        "It showed the pattern was not a fluke of one study",
+        "It proved thoughts are blood",
+        "It showed rest scans are bad"
+       ],
+       "a": 1,
+       "why": "One surprising result may be a fluke. The same areas in nine studies pointed to a standing activity of the brain.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "When people think of new ideas, the default and focus networks work together. What does this show?",
+       "opts": [
+        "The see-saw picture is the whole story",
+        "Networks never work together",
+        "The default network is useless",
+        "The see-saw picture is only part of the story"
+       ],
+       "a": 3,
+       "why": "Often the two networks take turns, and sometimes they work together. The picture is not simple.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "The phone-app study proves that a wandering mind makes people unhappy.",
+       "a": false,
+       "why": "False. The unhappiness seemed to follow the wandering more than the other way round, and a link does not show cause.",
+       "outcome": 4
+      },
+      {
+       "t": "fill",
+       "p": "Scans showed more default network activity during the ____ blocks of the task.",
+       "a": [
+        "practised",
+        "practiced"
+       ],
+       "why": "A practised task needs less attention, so the mind fills the gap.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each thinker to a view of the self.",
+       "pairs": [
+        [
+         "Daniel Dennett",
+         "the self is a helpful story that a brain builds"
+        ],
+        [
+         "Galen Strawson",
+         "many people live well with no story running through life"
+        ],
+        [
+         "the Buddha",
+         "no fixed self can be found"
+        ],
+        [
+         "Advaita Vedanta",
+         "the self is awareness itself"
+        ]
+       ],
+       "a": "as given",
+       "why": "Science cannot yet settle this, and thoughtful people disagree.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put the steps of the practised-task study in order.",
+       "a": [
+        "People learn a task with a fixed order",
+        "Some blocks are practised for days and others are new",
+        "People report their thoughts during each block",
+        "More wandering is reported in the practised blocks"
+       ],
+       "why": "The practised blocks needed less attention, so the mind had room to wander.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "A headline says 'scientists find the brain's love centre'. Explain the mistake in it.",
+       "lines": 3,
+       "a": "It reasons backwards from 'this area is active' to 'this thought is happening'. Nearly every brain area takes part in many tasks, so a scan cannot tell what a person thinks. This is called reverse inference.",
+       "why": "Today's map of the brain is a first draft.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Two cousins remember the same wedding differently. Use what you learned to explain how this can happen.",
+       "lines": 3,
+       "a": "The brain does not keep one finished picture. Each time you are asked, it builds an answer from memories, so the answer can come out a little differently, and each cousin can be sure.",
+       "why": "The story of the past can drift, and a diary written on the day can differ from memory.",
+       "outcome": 5
+      },
+      {
+       "t": "draw",
+       "p": "Draw a diary page for one harmless habit, with columns for cue, action and feeling after. Fill it with a made-up example.",
+       "a": "A page with three columns. For example: cue, putting on chappals at the door. Action, left foot first. Feeling, ready to go.",
+       "why": "Noticing comes before changing, and nobody is to blame for a habit.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "Is the 'me' only a story?",
+       "views": [
+        {
+         "who": "Daniel Dennett, a philosopher",
+         "says": "The self is a helpful story that a brain builds, like a centre of gravity, with no inner owner to find."
+        },
+        {
+         "who": "Galen Strawson, a philosopher",
+         "says": "Many people do not live their lives as a story at all, and they live well."
+        },
+        {
+         "who": "Advaita Vedanta",
+         "says": "The self is real and is awareness itself. The stories change and the one who sees them does not."
+        }
+       ],
+       "ask": "Which view fits what you notice best? What would you ask the others?",
+       "a": "Answers vary. A strong answer gives a reason and does not claim that science has settled the question.",
+       "why": "Science cannot yet settle this, and thoughtful people disagree.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "After a break with an easy task, people did best at thinking of unusual uses for a brick. What does this suggest?",
+       "opts": [
+        "Letting the mind wander on an easy task can help ideas come",
+        "Hard tasks always help ideas",
+        "Rest helps nothing",
+        "Bricks are useful"
+       ],
+       "a": 0,
+       "why": "The group who did the easy task improved most. A hard task did not give hidden ideas the same time to come up.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Why can you hardly remember a journey that you make every day?",
+       "opts": [
+        "The journey is short",
+        "The mind was switched off",
+        "The habit ran with little attention, so little was kept",
+        "The roads change"
+       ],
+       "a": 2,
+       "why": "A habit saves attention, and the mind goes elsewhere. What you did not attend to is not remembered well.",
+       "outcome": 3
+      },
+      {
+       "t": "count",
+       "p": "The mind was away at 47 of every 100 beeps. At how many of every 100 was it on the task?",
+       "a": "53",
+       "why": "100 − 47 = 53. So a little over half the time, the mind is on what the person is doing.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "A resting scan can tell what a person is thinking.",
+       "a": false,
+       "why": "False. A resting scan tells far more about groups of people than about one person. No scan can read a person's thoughts.",
+       "outcome": 1
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out: remembering last Pongal, picturing tomorrow's match, working out what a friend thinks, copying a word from the board.",
+       "a": "Copying a word from the board, because it uses the focus network. The other three are jobs of the default network.",
+       "why": "The default network seems to take you away from what is in front of you.",
+       "outcome": 2
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Evidence, doubt and kindness (challenge)",
+     "tier": "challenge",
+     "mins": 35,
+     "context": "This sheet asks you to judge claims about the brain and to see what studies do and do not show. You also think about caring for yourself and others without blame.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "The same area is active in remembering and imagining. Why can a scan not tell which a person is doing?",
+       "opts": [
+        "Scans are broken",
+        "Memory and imagination are the same thing",
+        "One area takes part in many tasks",
+        "The scanner is too loud"
+       ],
+       "a": 2,
+       "why": "Reverse inference reasons from an active area to a thought. It fails because areas have many jobs.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A big trial in British schools followed about 8,000 pupils. What did it find about mindfulness lessons?",
+       "opts": [
+        "No added benefit over ordinary lessons, as taught",
+        "They cured worry",
+        "They harmed pupils",
+        "They were better in every way"
+       ],
+       "a": 0,
+       "why": "This does not rule out benefits for some students or for other ways of teaching. A quiet minute of breathing can be pleasant, and nobody should call it a cure.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "Anyone who reads about attention differences can tell if a friend has one.",
+       "a": false,
+       "why": "False. Only a doctor or psychologist can decide, after meeting the person and the family.",
+       "outcome": 7
+      },
+      {
+       "t": "fill",
+       "p": "Putting a feeling into words, such as 'I feel nervous', is called affect ____.",
+       "a": [
+        "labelling",
+        "labeling"
+       ],
+       "why": "Naming a feeling does not make the feeling wrong. It is a way of noticing it.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A friend's mind wanders a lot and it bothers her. Give two kind things to do and one not to do.",
+       "lines": 3,
+       "a": "Listen kindly, and suggest she tells a trusted grown-up who can arrange help. Do not decide for her what is wrong, and do not tease her.",
+       "why": "Many people need help with attention, and needing it is no failure.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "Why would a scientist not call mindfulness a cure, even if some studies find a small benefit?",
+       "lines": 3,
+       "a": "Studies are mixed. Many adult studies find a modest easing of worry, but a large school trial found no added benefit. Scientists still argue about whom it helps.",
+       "why": "A quiet minute of breathing can be pleasant, and that is reason enough to try it.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw a see-saw with focus network on one end and default network on the other. Add a note on its limit.",
+       "a": "A see-saw with two labelled ends, and a note that the two networks sometimes work together, for example when people think of new ideas.",
+       "why": "Pictures of the brain are simple maps of a difference.",
+       "outcome": 2
+      },
+      {
+       "t": "perspective",
+       "p": "Does mindfulness help?",
+       "views": [
+        {
+         "who": "Jon Kabat-Zinn and teachers of mindfulness",
+         "says": "It is a skill built by practice, and a short course is not enough to judge it."
+        },
+        {
+         "who": "The MYRIAD trial team, led by Willem Kuyken",
+         "says": "The school programme as taught gave no added benefit, though this does not rule out benefits for some students."
+        }
+       ],
+       "ask": "What would you want to know before a school used it? Whose voice is missing?",
+       "a": "Answers vary. A strong answer asks who took part, for how long and how it was taught, and may name pupils themselves as missing.",
+       "why": "The results so far are mixed.",
+       "outcome": 6
+      },
+      {
+       "t": "order",
+       "p": "Put the steps of a thought habit in order.",
+       "a": [
+        "A cue such as a test paper appears",
+        "The thought 'I will do badly' starts",
+        "A feeling follows",
+        "With practice the thought comes faster"
+       ],
+       "why": "A habit can be a thought. A looping thought says nothing bad about the person who has it, and a heavy worry is for a trusted grown-up.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "A diary shows three late days and forty days on time. What does this show about the story 'I am always late'?",
+       "opts": [
+        "The story is exactly true",
+        "Diaries cannot show anything",
+        "The days were miscounted",
+        "A story about oneself can be checked against a diary"
+       ],
+       "a": 3,
+       "why": "The brain builds a story of 'me' out of memories, and it can drift. A diary kept on the day is a way to check.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A child cannot see the board well and seems to drift in class. What might help?",
+       "opts": [
+        "Telling her to try harder",
+        "Checking her eyes, because glasses may fix it",
+        "Scolding her",
+        "Nothing can be done"
+       ],
+       "a": 1,
+       "why": "Tiredness, hunger, worry and trouble seeing the board change how well any child pays attention. These should be looked at first.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "Practised rounds had 4 and 4 'off' taps. New rounds had 2 and 3. How many more were practised?",
+       "a": "3",
+       "why": "4 + 4 = 8 and 2 + 3 = 5, and 8 − 5 = 3. With so few taps, a small gap could be luck.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "A friend remembers a festival differently from you, so one of you must be lying.",
+       "a": false,
+       "why": "False. Two people can remember the same day differently, and each can be sure, because memory is built again each time.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "A rat's brain cells fired in the order of one path, then the other. What does this show, and not show?",
+       "lines": 3,
+       "a": "It shows a measurement of nerve cells firing in order, as if rehearsing paths. It cannot tell what the rat experiences, or whether she has anything like a daydream.",
+       "why": "Measurements of cells are not reports of a thought or a picture.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "Thinking about yourself, such as 'I am good at drawing', is called self-____.",
+       "a": [
+        "reference"
+       ],
+       "why": "Areas along the middle of the brain, which belong to the default network, were more active for questions about oneself.",
+       "outcome": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A brain is 2 parts per 100 of body weight but uses 20 parts per 100 of fuel at rest. What does this show?",
+     "opts": [
+      "The brain rests when no task is set",
+      "The resting brain is busy and uses much fuel",
+      "The brain is too small to matter",
+      "The brain uses fuel only at work"
+     ],
+     "a": 1,
+     "why": "The brain uses ten times more fuel than its weight alone would suggest. A hard task raises this by less than 5 parts per 100.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Researchers scanned people at rest as a dull comparison. What surprise did they find?",
+     "opts": [
+      "Rest scans showed nothing at all",
+      "Every area went quieter at rest",
+      "The brain stopped using fuel",
+      "A few areas used more fuel at rest than during tasks"
+     ],
+     "a": 3,
+     "why": "Those areas went quieter whenever a task began. Researchers later named the pattern the default mode of the brain.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A newspaper shows a brain picture with a bright red patch and says 'the worry centre found'. What is the best reply?",
+     "opts": [
+      "A scan shows where blood flow changed, not what a person thinks",
+      "A red patch is a photograph of a thought",
+      "The picture proves there is a worry centre",
+      "Scans can read minds"
+     ],
+     "a": 0,
+     "why": "A scan is a map of a difference in blood flow. One area takes part in many tasks, so seeing it active cannot tell what a person thinks.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these makes the default network more active, according to scans?",
+     "opts": [
+      "Copying a word from the board",
+      "Hearing a sudden bang",
+      "Picturing what a friend may be thinking",
+      "Counting steps"
+     ],
+     "a": 2,
+     "why": "The four jobs are remembering your own past, picturing the future, working out what others think, and thinking about yourself. Copying a word uses the focus network.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "The default network is more active when a person remembers last Pongal. Which other task does it also help with?",
+     "opts": [
+      "Adding numbers quickly",
+      "Holding the breath",
+      "Reading a hard sentence",
+      "Picturing something that has not happened yet"
+     ],
+     "a": 3,
+     "why": "Remembering and picturing the future both take you away from what is in front of you. Scientists still do not agree on exactly what the network does.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Some blocks of a task were practised for days, and some were new. In which blocks did people report more wandering thoughts?",
+     "opts": [
+      "The new blocks",
+      "The practised blocks",
+      "Both the same",
+      "Neither"
+     ],
+     "a": 1,
+     "why": "A practised task needs less attention, so the mind fills the gap with thoughts of its own. Scans showed more default network activity then.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A tailor who has stitched the same hem for years thinks about a wedding while she sews. Why can she?",
+     "opts": [
+      "The cloth is soft",
+      "Her mind is switched off",
+      "Her practised stitching needs little attention, so the mind has room",
+      "The wedding is near"
+     ],
+     "a": 2,
+     "why": "A habit saves attention, and the mind fills the gap. A new, hard job would hold her whole attention.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A phone app beeped at random moments and asked what people were thinking. About how often was the mind off the task?",
+     "opts": [
+      "About 47 in every 100 beeps",
+      "About 1 out of 100",
+      "About 99 out of 100",
+      "Only when people were bored"
+     ],
+     "a": 0,
+     "why": "This held for nearly every activity. A wandering mind is ordinary, and nearly everyone has one.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "People felt less happy when their minds wandered to unpleasant or neutral things. Why can we not say that wandering causes unhappiness?",
+     "opts": [
+      "Wandering is always happy",
+      "The study was only on children",
+      "A link does not show that one thing causes the other",
+      "Phones cannot measure thoughts"
+     ],
+     "a": 2,
+     "why": "The people were adult phone users, mostly in rich countries. The unhappiness seemed to follow the wandering more than the other way round.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Two cousins remember the same wedding differently, and each is sure. What does this fit?",
+     "opts": [
+      "One cousin is lying",
+      "The brain builds each memory again, a little differently each time",
+      "Weddings cannot be remembered",
+      "Only one brain works well"
+     ],
+     "a": 1,
+     "why": "The brain does not keep one finished picture in a drawer. Each time you are asked, it builds an answer from memories.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a kind way to notice a habit?",
+     "opts": [
+      "Keep a diary of cue, action and feeling",
+      "Scold yourself each time",
+      "Hide it from everyone",
+      "Hope that it goes away"
+     ],
+     "a": 0,
+     "why": "A diary, a pause and a kind helper are three tools for noticing. None of them is for scolding.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A friend finds it hard to hold her attention and is worried. Who can decide if she needs help?",
+     "opts": [
+      "You, after reading about it",
+      "Another friend",
+      "A scan picture on the internet",
+      "A doctor or psychologist, with a trusted grown-up's help"
+     ],
+     "a": 3,
+     "why": "Only a doctor or psychologist can decide, after meeting the person and the family. Needing help with attention is no failure.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

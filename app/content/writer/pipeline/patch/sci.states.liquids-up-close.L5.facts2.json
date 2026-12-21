@@ -1,0 +1,22 @@
+{
+ "unit": "sci.states.liquids-up-close.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Try the Drop Count with a medicine dropper and with a 5 millilitre syringe: are the counts for soapy water and for oil clearly higher than for water, on every try? Does oil that wets the outside of the tip give a lower count? Does oil leave a film that changes later counts?",
+    "Does a crumb of camphor dart on tap water in a steel plate in every home, and does one touch of soap stop it?",
+    "Try the paper Y for the froth angle: does folding the half-circle into three and marking every second crease give a good 120 degree Y?",
+    "Needs a reader of the texts: Vaisheshika Sutra 2.1.6 and 2.1.7 (fluidity of ghee, lac and beeswax from contact with fire), Gita 5.10, Diamond Sutra section 32, and the Kabir doha (given as 'attributed to')."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 4 confirmed, 0 corrected, 0 softened, 4 left. The drop ratios were worked again from Tate's rule (drop volume goes with surface tension divided by density): oil about 2 times and soapy water about 2.5 times the count for water, as the unit says. Live source read: Katherine Clerk Maxwell kept the fire stoked for the gas experiments. No text was changed. The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

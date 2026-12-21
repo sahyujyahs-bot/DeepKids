@@ -73,7 +73,7 @@
    "term": "Treat",
    "meaning": "A treat is a food we have now and then, in a small amount. Treats have lots of sugar, fat or salt, and very little that helps you grow or stay well.",
    "example": "A laddu at Diwali, a piece of mysorepak, or a packet of chips on a trip.",
-   "art": "A small plate with one laddu, one piece of mysorepak and a few chips."
+   "art": "A small steel plate holding one laddu, one piece of mysorepak and a few chips, with a small label Treat. Shown close from above on a plain table, bright and simple."
   }
  ],
  "explanations": [
@@ -89,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card says what food does for your body.",
-   "art": "A child-sized thali divided into three coloured parts: rice and chapati in yellow, dal and curd in red, greens and fruit in green."
+   "art": "A child-sized thali divided into three coloured parts: rice and chapati in yellow, dal and curd in red, greens and fruit in green.",
+   "tier": "req"
   },
   {
    "concept": "Food families, and food that mends",
@@ -102,7 +103,8 @@
    ],
    "perspectives": [],
    "context": "This card names the food families and says how food repairs the body.",
-   "art": "A table with piles of rice, wheat, dal, a guava, a bowl of vegetables and a glass of milk, each with a name card."
+   "art": "A table with piles of rice, wheat, dal, a guava, a bowl of vegetables and a glass of milk, each with a name card.",
+   "tier": "req"
   },
   {
    "concept": "How energy foods give us energy",
@@ -116,7 +118,8 @@
    ],
    "perspectives": [],
    "context": "This card says how rice and chapati turn into energy. It goes with the Spit Test experiment.",
-   "art": "A long chain of round beads in a mouth, being snipped into short pieces by small scissors labelled amylase."
+   "art": "A long chain of round beads in a mouth, being snipped into short pieces by small scissors labelled amylase.",
+   "tier": "req"
   },
   {
    "concept": "Treats in small amounts",
@@ -130,7 +133,8 @@
    ],
    "perspectives": [],
    "context": "This card says why some foods are treats.",
-   "art": "A banana leaf at an Onam feast, with rice, vegetables and dal, and one small cup of payasam at the edge."
+   "art": "A banana leaf at an Onam feast, with rice, vegetables and dal, and one small cup of payasam at the edge.",
+   "tier": "rec"
   },
   {
    "concept": "One food can do more than one job",
@@ -152,7 +156,8 @@
     }
    ],
    "context": "This card is about foods that do more than one job.",
-   "art": "A glass of milk in the middle, with three arrows to a growing child, a running child and a strong white tooth."
+   "art": "A glass of milk in the middle, with three arrows to a growing child, a running child and a strong white tooth.",
+   "tier": "rec"
   },
   {
    "concept": "Water, the drink your body needs",
@@ -165,7 +170,8 @@
    ],
    "perspectives": [],
    "context": "This card says what water does, which no food group does.",
-   "art": "A child drinking from a steel glass after play, with arrows showing water going into the blood and out as sweat."
+   "art": "A child drinking from a steel glass after play, with arrows showing water going into the blood and out as sweat.",
+   "tier": "rec"
   },
   {
    "concept": "Different ages need different food",
@@ -178,7 +184,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a baby, a child and a grandparent do not eat the same things.",
-   "art": "Three bowls on a table: mashed banana for a baby, a full thali for a child, and soft khichdi for a grandmother."
+   "art": "Three bowls on a table: mashed banana for a baby, a full thali for a child, and soft khichdi for a grandmother.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -302,51 +309,99 @@
      "items": [
       {
        "f": "Dal",
-       "b": "Grow. Dal is rich in protein, which builds muscle and skin."
+       "b": "Grow. Dal is rich in protein, which builds muscle and skin.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk",
-       "b": "Grow, and energy too. Milk also has calcium for bones."
+       "b": "Grow, and energy too. Milk also has calcium for bones.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd",
-       "b": "Grow. Curd is milk thickened by helpful bacteria."
+       "b": "Grow. Curd is milk thickened by helpful bacteria.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Egg",
-       "b": "Grow. An egg is full of protein."
+       "b": "Grow. An egg is full of protein.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish",
-       "b": "Grow. Fish is full of protein."
+       "b": "Grow. Fish is full of protein.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Paneer",
-       "b": "Grow. Paneer is the protein and fat of milk, pressed together."
+       "b": "Grow. Paneer is the protein and fat of milk, pressed together.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Groundnuts",
-       "b": "Grow, and lots of energy from their oil."
+       "b": "Grow, and lots of energy from their oil.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice",
-       "b": "Go. Rice is mostly starch, which becomes sugar for energy."
+       "b": "Go. Rice is mostly starch, which becomes sugar for energy.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ragi mudde",
-       "b": "Go. Ragi is mostly starch. It also has lots of calcium."
+       "b": "Go. Ragi is mostly starch. It also has lots of calcium.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chapati",
-       "b": "Go. Wheat flour is mostly starch."
+       "b": "Go. Wheat flour is mostly starch.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Idli",
-       "b": "Go. Idli is made from rice and urad dal, so it gives some grow food too."
+       "b": "Go. Idli is made from rice and urad dal, so it gives some grow food too.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Potato",
-       "b": "Go. A potato is a store of starch."
+       "b": "Go. A potato is a store of starch.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spinach or keerai",
@@ -358,7 +413,11 @@
       },
       {
        "f": "Carrot",
-       "b": "Protect. Carrots help your body make vitamin A, for your eyes."
+       "b": "Protect. Carrots help your body make vitamin A, for your eyes.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Guava",
@@ -378,7 +437,11 @@
       },
       {
        "f": "Tomato",
-       "b": "Protect. Tomatoes give vitamins and water."
+       "b": "Protect. Tomatoes give vitamins and water.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Banana",
@@ -390,11 +453,19 @@
       },
       {
        "f": "Jalebi",
-       "b": "Treat. Jalebi is fried and soaked in sugar syrup."
+       "b": "Treat. Jalebi is fried and soaked in sugar syrup.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Packet of chips",
-       "b": "Treat. Chips are fried, with lots of salt and oil."
+       "b": "Treat. Chips are fried, with lots of salt and oil.",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -486,59 +557,115 @@
      "items": [
       {
        "f": "Sambar",
-       "b": "Grow"
+       "b": "Grow",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rajma",
-       "b": "Grow"
+       "b": "Grow",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chana sundal",
-       "b": "Grow"
+       "b": "Grow",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong dal",
-       "b": "Grow"
+       "b": "Grow",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiled egg",
-       "b": "Grow"
+       "b": "Grow",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish fry",
-       "b": "Grow"
+       "b": "Grow",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd rice",
-       "b": "Go"
+       "b": "Go",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dosa",
-       "b": "Go"
+       "b": "Go",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thepla",
-       "b": "Go"
+       "b": "Go",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Puttu",
-       "b": "Go"
+       "b": "Go",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jowar roti",
-       "b": "Go"
+       "b": "Go",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sweet potato",
-       "b": "Go"
+       "b": "Go",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Beans thoran",
-       "b": "Protect"
+       "b": "Protect",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Palak",
-       "b": "Protect"
+       "b": "Protect",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Papaya",
@@ -550,7 +677,11 @@
       },
       {
        "f": "Cucumber",
-       "b": "Protect"
+       "b": "Protect",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bhindi",
@@ -562,31 +693,59 @@
       },
       {
        "f": "Orange",
-       "b": "Protect"
+       "b": "Protect",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Payasam",
-       "b": "Treat"
+       "b": "Treat",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gulab jamun",
-       "b": "Treat"
+       "b": "Treat",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rasgulla",
-       "b": "Treat"
+       "b": "Treat",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Murukku",
-       "b": "Treat"
+       "b": "Treat",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fizzy drink",
-       "b": "Treat"
+       "b": "Treat",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Samosa",
-       "b": "Treat"
+       "b": "Treat",
+       "img": {
+        "src": "media/cards/healthy-food-L2-g2-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -857,7 +1016,8 @@
      },
      "parent": "A strong answer has a claim, evidence and a reason. For example: 'Spit changes starch. The spit paste dripped off in 1 count, but the water paste took 7. The curd did not change, so spit works on starch.'"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spit Test: what does saliva do to thick rice paste?\": rice flour, water, small pan and the stove, thick curd, 3 small steel katoris or bowls, 3 teaspoons, piece of lemon or tamarind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -940,7 +1100,8 @@
      ],
      "parent": "This is the most important step. Most foods are a mix, and the three sheets are a helpful sort, not exact boxes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Grow, Go or Protect? Sort your lunch\": your lunch on a plate, three sheets of paper or three plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1035,7 +1196,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Poha: one breakfast, three jobs\": thick poha, handful of groundnuts, handful of green peas, 1 small onion, half a lemon and some coriander leaves, sieve. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1117,7 +1279,8 @@
      ],
      "parent": "A level teaspoon of sugar is about 4 grams. Many sweet fizzy drinks have about 10 grams of sugar in every 100 ml, so a 200 ml glass has about 20 grams. Pour the sugar back in the jar after."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Spoons? Nimbu pani made two ways\": 2 steel tumblers of water, 1 lemon, sugar and a teaspoon, pinch of salt, small white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1220,7 +1383,8 @@
      ],
      "parent": "Most Indian meals have plenty of yellow, because rice, chapati, ragi and millets are the base. That is normal. Look for days with no red or no green, and talk about one easy change."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Week of Plates: colour the three jobs\": 7 sheets of paper, red. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1293,7 +1457,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Festival Plate with a Treat\": paper and crayons, family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

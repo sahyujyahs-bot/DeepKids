@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.liquids-up-close.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is Surface Tension? | Richard Hammond's Invisible Worlds | Earth Science",
+    "channel": "BBC Earth Science",
+    "mins": 3,
+    "youtube": "5NCOnr3VSAY",
+    "why": "Surface tension pulls a drop into a round shape, and this BBC film shows it at work."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Plateau's Law of Soap Films Explained",
+    "channel": "Explified Labs",
+    "mins": 2,
+    "youtube": "9z39D_xl_Wg",
+    "why": "Soap films meet in threes at angles of about 120 degrees, as the Plateau law describes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "VISCOSITY RACES  investigating the flow of liquids experiment",
+    "channel": "Kids Fun Science (Kids Fun Science)",
+    "mins": 3,
+    "youtube": "ubGxkWWWiIg",
+    "why": "Liquids are raced down a slope to show that thicker liquids, like honey, flow more slowly."
+   }
+  }
+ ]
+}

@@ -56,7 +56,7 @@
    "term": "Glucose",
    "meaning": "The simple sugar that travels in your blood and feeds your cells. Your body makes it from the food you eat.",
    "example": "Rice, rotis and fruit are all turned into glucose.",
-   "art": "A small bowl of rice and a roti with dotted arrows leading to a red blood vessel carrying tiny sugar cubes."
+   "art": "A small bowl of rice and a roti, with dotted arrows leading to a red blood vessel carrying tiny sugar cubes along it. Label: 'glucose' on the cubes. Simple plate on a table."
   },
   {
    "term": "Insulin",
@@ -74,7 +74,7 @@
    "term": "Pancreas",
    "meaning": "A gland behind the stomach that makes insulin, glucagon and digestive juices.",
    "example": "The pancreas is about the size of a banana in a grown-up.",
-   "art": "An outline of a body with the stomach and a long, flat, leaf-shaped pancreas behind it."
+   "art": "An outline of a body with the stomach drawn, and a long flat leaf-shaped pancreas behind it, partly showing. Labels: 'stomach', 'pancreas'. The pancreas is yellow, the stomach pink."
   },
   {
    "term": "Hormone",
@@ -98,7 +98,7 @@
    "term": "Carbon dioxide",
    "meaning": "A gas your cells make when they use food for energy. You breathe it out. It is the main signal that tells you to breathe.",
    "example": "When you run, your cells make more carbon dioxide, and you breathe faster.",
-   "art": "Tiny grey molecules leaving a cell, entering the blood and leaving the nose in a breath."
+   "art": "Three small steps in a row: tiny grey molecules leaving a cell, entering the blood, and leaving the nose in a breath. Arrows between the steps. Label: 'carbon dioxide'."
   },
   {
    "term": "Pupil",
@@ -110,7 +110,7 @@
    "term": "Reflex",
    "meaning": "A fast automatic response that happens without you deciding.",
    "example": "Your pupils shrink when a bright light comes on.",
-   "art": "An eye, a small arrow to the brain stem and a small arrow back to the eye muscle."
+   "art": "A close side view of an eye. An arrow runs from the eye to the brain stem and a second arrow runs back to the eye muscle that shrinks the pupil. Labels: 'light', 'brain stem', 'pupil shrinks'."
   },
   {
    "term": "Overshoot",
@@ -131,7 +131,8 @@
     "The sugar in your blood, which stays near one level while meals come and go."
    ],
    "art": "A bottle with a trickle entering at the top and a jet leaving a hole near the bottom, with arrows of equal length for 'in' and 'out' and a dotted level line.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Negative feedback: the bigger the change, the bigger the push back",
@@ -144,7 +145,8 @@
     "A pressure cooker lifts its whistle higher when the steam pushes harder, and lets out more steam."
    ],
    "art": "Two bottles side by side: a low level with a thin leak, and a high level with a strong jet, with a bar showing 'bigger change, bigger push back'.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why the body uses opposing pairs",
@@ -157,7 +159,8 @@
     "The biceps bends your elbow and the triceps straightens it."
    ],
    "art": "A see-saw with a body outline in the middle, insulin pushing down on one side and glucagon pushing up on the other, and a small ball (the sugar level) resting near the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Blood sugar: who puts it in, who takes it out",
@@ -170,7 +173,8 @@
     "During a long walk, muscles use up glucose and the liver keeps topping it up."
    ],
    "art": "A cutaway body: food entering the gut, glucose in the blood as tiny cubes, the pancreas sending a down-arrow (insulin) and an up-arrow (glucagon) to the liver and cells.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "When the loop breaks: diabetes",
@@ -183,7 +187,8 @@
     "A glucose meter or a sensor measures the sugar, and the person then takes insulin. Together they make the loop."
    ],
    "art": "A girl wearing a small round sensor on her upper arm, checking a phone with a gentle line graph, with a pen of insulin on the table beside a plate of idli.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What makes you want to breathe",
@@ -196,7 +201,8 @@
     "While you sleep, your brainstem keeps your breathing going without your attention."
    ],
    "art": "A cell sending grey carbon dioxide molecules into a blood vessel, a small sensor in the brainstem, and a nose breathing out the extra carbon dioxide.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Pulse and breathing: speeding up and slowing back down",
@@ -209,7 +215,8 @@
     "A fitter person's pulse comes back to rest sooner."
    ],
    "art": "A line graph of pulse against time: low at rest, a sharp rise during exercise, a steep fall in the first minute and a slow fall back to rest.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Pupils: a fast loop the brain runs without you",
@@ -222,7 +229,8 @@
     "Your pupils widen when you see something that interests you."
    ],
    "art": "Two close-up eyes: a bright-light eye with a tiny pupil, ring muscles drawn around it, and a dark eye with a wide pupil and spoke-like muscles drawn outward.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Delay and overshoot: why corrections swing",
@@ -235,7 +243,8 @@
     "A cyclist who swerves left and right when learning to steer."
    ],
    "art": "A graph of temperature against time, wobbling above and below a target line and slowly settling, beside a hand on a shower tap.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Set points can move: fever, sleep and the clock",
@@ -257,7 +266,8 @@
      "who": "Allostasis (Peter Sterling and Joseph Eyer, 1988)",
      "explanation": "The body changes its set points to match what is coming, such as the day, a meal, a run or an illness. Steady means steady enough for what is needed."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "When a loop pushes the same way: positive feedback",
@@ -270,7 +280,8 @@
     "A nerve cell firing a signal."
    ],
    "art": "A cut on a finger with tiny platelets snowballing into a plug, and a circle of arrows labelled 'more, more, more' ending at a small 'stop' sign.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The same two pushes outside the body",
@@ -283,7 +294,8 @@
     "Deer and tigers keeping each other's numbers in range, with swings."
    ],
    "art": "Three small panels: a leaf pore with two guard cells, a glowing star with arrows pulling in and pushing out, and a forest with deer and a tiger and a looping arrow between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -498,7 +510,11 @@
       },
       {
        "f": "You eat one laddu. Move up 4.",
-       "b": "A laddu is mostly sugar and fat. The sugar enters the blood fast."
+       "b": "A laddu is mostly sugar and fat. The sugar enters the blood fast.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a bowl of plain curd. Move up 1.",
@@ -530,7 +546,11 @@
       },
       {
        "f": "You eat one guava. Move up 1.",
-       "b": "A guava has little sugar and a lot of fibre, which slows the rise."
+       "b": "A guava has little sugar and a lot of fibre, which slows the rise.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a big plate of biryani. Move up 4.",
@@ -538,7 +558,11 @@
       },
       {
        "f": "You play cricket all afternoon. Move down 3.",
-       "b": "Hours of running burn a lot of sugar."
+       "b": "Hours of running burn a lot of sugar.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You feel scared before a test. Move up 2.",
@@ -574,7 +598,11 @@
       },
       {
        "f": "You eat one banana. Move up 2.",
-       "b": "A banana has natural sugar, so the level rises."
+       "b": "A banana has natural sugar, so the level rises.",
+       "img": {
+        "src": "media/cards/keeping-balance-L4-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You swim for an hour. Move down 3.",
@@ -1578,7 +1606,8 @@
      "think": "Your blood sugar is like this level. What do you think does the job of the hole?",
      "context": "This is the last step of the Level Bottle test. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Level Bottle: a bottle that keeps its own water level\": clear plastic bottle, compass point or a sharp pin, ruler and some tape, cup or tumbler marked in millilitres. If yours has no marks, clock with seconds, kitchen sink with a tap, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1762,7 +1791,8 @@
      "think": "The urge to breathe came sooner after the stepping. What do you think was different in your blood?",
      "context": "This is the last step of the Recovery Race. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Recovery Race: how fast do my pulse and breathing come back?\": low stool or the bottom stair, clock with seconds, chair, helper, glass of water, results table and a pencil, pen and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1919,7 +1949,8 @@
      "think": "If a loop can run in under a second without you deciding, what else in your body might be running without you?",
      "context": "This is the last step of the Pupil Gauge test. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pupil Gauge: how fast do my pupils change with the light?\": strip of white card, ordinary room lamp that can be switched on and off, clock with seconds, phone, helper, results table and a pencil, small mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2037,7 +2068,8 @@
      "think": "Which other things in your body might look still but be working all the time?",
      "context": "This is the last step of One-Leg Wobble. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One-Leg Wobble: how still is 'still'?\": wall or a chair, clock with seconds, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2152,7 +2184,8 @@
      "think": "What would happen to the blood if the sugar kept going in and nothing took it out?",
      "context": "This is the last step of One Teaspoon. You think about how the body keeps the amount steady."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Teaspoon: the sugar in all your blood\": about 100 grams of sugar, saucer and a plate, three food or drink packs with nutrition labels, kitchen weighing scale, paper and a pencil, tray or plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2265,7 +2298,8 @@
      "think": "Why might a pair be better than a single control?",
      "context": "This is the last step of Push-Pull Pairs. You find the pattern in many parts of the body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push-Pull Pairs: why the body uses two\": sturdy table or desk with a flat underside, full water bottle, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2378,7 +2412,8 @@
      "think": "What would a body need, to avoid swinging when its messages are slow?",
      "context": "This is the last step of Late Warmer-Colder. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Late Warmer-Colder: what delay does to a correction\": coin or a small stone, room with a clear floor, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2473,7 +2508,8 @@
      "think": "Why might the body's set points change through the day?",
      "context": "This is the last step of My Daily Rhythm. You look for a pattern in your numbers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Daily Rhythm: a 3-day pulse diary\": clock with seconds, notebook and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2600,7 +2636,8 @@
      "think": "What in a body works like the second hole?",
      "context": "This is the last step of the challenge. You say what worked and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steady-Level Tank: keep the level between two marks\": clear plastic bottle, compass point or a fine nail, ruler and tape, sink with a tap, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

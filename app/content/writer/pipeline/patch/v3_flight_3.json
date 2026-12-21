@@ -1,0 +1,15 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "A pilot keeps raising the nose. The air tumbles over the top and the lift drops suddenly. What is this called?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "Flaps make the wing bigger, with a deeper curve, so it makes enough lift at the slow landing speed. They add a lot of drag, so the pilots draw them in once the plane has climbed away."
+  }
+ ]
+}

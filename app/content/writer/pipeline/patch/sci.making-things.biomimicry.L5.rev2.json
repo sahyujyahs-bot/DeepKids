@@ -1,0 +1,110 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A robot with wheels gets stuck on rubble, while a cockroach runs straight over it. A spider spins a thread as strong as steel from a drop of liquid, with no heat and no factory. How do engineers learn from living beings like these, and what do they have to work out for themselves? In this lesson you test why three feet keep a stand firm on any floor. You follow robots that walk like insects and swim like fish. You read the story of spider silk, from a thread in a web to a thread made in a laboratory. Along the way you ask whether nature is really a great engineer, and who deserves the credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "A paper reporting a robot names the researchers, and the living beings who inspired the design."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say a robot 'copies' an insect, as if the idea belonged to the insect and the engineer took the idea away. The test shows that the rule belongs to the floor, and each builder found it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "Answers vary. A strong answer says both can be true, because the insect showed the idea and the floor's rule makes it work."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.q",
+   "value": "Will a robot ever walk, swim or fly as efficiently as the animals it copies?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "In the alternating tripod gait, an insect lifts three legs together: two on one side and one on the other. The other three stay on the ground. The three on the ground form a triangle that holds the body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "Springy legs store and return energy. Part of the steadying in a fast run is done by the legs themselves, within about a hundredth of a second, before the nerves can answer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "In the early 2000s, teams of engineers built a robot called RHex, with six curved, springy legs and one motor for each leg. A clock turns the legs in two groups of three, as in the insect's tripod. The robot has no plan for each step. It simply turns its springy legs, and the legs flex over the ground and bounce. It crosses sand, mud and rubble where wheeled robots stop. Biologists led by Robert Full at the University of California studied cockroach running. They found that a running cockroach is steadied in part by the springiness of her legs. The legs respond to a bump faster than the nerves can. A robot can use a spring where an animal uses her body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "When a body gets longer in every direction, its weight grows with the cube of its length. The strength of its legs grows only with the square. So bigger bodies are weaker for their weight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Look at a spider's web in a garden. The spokes and the frame are one silk, which is strong and stiff. The spiral is another silk, which is sticky and stretchy, and catches insects. A third silk wraps prey. A fourth is for the egg sac, and another is for the safety line that the spider drops behind her as she walks. An orb-weaving spider can have up to seven kinds of silk glands. The biologist Cheryl Hayashi, of the American Museum of Natural History, studies the genes behind each kind of silk. She has shown that the different silks come from different genes. The line the spider uses as a lifeline and as the frame of the web is called dragline silk. Engineers most want to copy this one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "A gene is the instruction for making a protein. If a spider's silk gene is put into another living cell, such as a bacterium, the cell makes the silk protein. The protein can be collected and spun into a thread."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A silkworm, the caterpillar of a moth, spins a cocoon from one long thread, which can be several hundred metres long. Karnataka is India's largest producer of mulberry silk, and Kanchipuram in Tamil Nadu is famous for the weaving. Assam has two silks that few other places make. Eri is spun and woven after the moth has left the cocoon. Golden muga is native to Assam. Weaving in Assam has long been the work of women, and women weavers in places such as Sualkuchi have kept the craft alive. People hold different views about silk. For some, killing the pupa in the cocoon is wrong, and eri silk, made after the moth has left, is their choice. Others hold that traditional silk-making is part of a livelihood they value."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "Nacre, or mother-of-pearl, is the shiny lining of some shells. It is about 95 percent chalk. It is much tougher than chalk alone, because the chalk is laid in thin layers separated by a thin film of protein."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A pearl oyster, such as those of the Gulf of Mannar near Thoothukudi in Tamil Nadu, lines her shell with nacre. The nacre is made of tiny flat tablets of chalk, laid like bricks, with a stretchy protein between them like mortar. A crack that starts in one brick is stopped when it meets the soft layer. The work needed to break nacre is reported to be about 3,000 times that of plain chalk. The oyster builds it from the sea water, at the temperature of the sea. No kiln is used. Bone and wood also have layered designs. People make bricks and ceramics at very high temperature. The materials that grow in living things are made from common ingredients, using the chemistry of water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Janine Benyus, who founded the modern biomimicry movement, calls nature a model, a measure and a mentor, with 3.8 billion years of trying behind it. Evolutionary biologists remind us that living beings did not plan anything. The beings whose bodies worked well left more young, and over very long times their shapes changed. The result need not be the best possible. In the human eye, the light-sensing cells face backwards, with nerve fibres in front of them, which makes a blind spot. An octopus eye has no such blind spot. The biologist Steven Vogel argued in 1998 CE that living designs and human designs differ because their materials and ways of making differ. He did not say one is better. Jain teaching holds that all living beings support one another."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The best natural silk has a long, very repetitive protein that is hard to make in a cell. Spinning it as a spider does has also been difficult. Some firms have scaled back."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1709 CE, a magistrate in Montpellier, France, named Francois-Xavier Bon, made stockings and gloves from spider silk. He sent them to the Academy of Sciences in Paris. He had the same hope that many people have had since: that spiders could be farmed for silk, as silkworms are. The Academy asked a naturalist, Rene-Antoine Ferchault de Reaumur, to report on it. In 1710 CE he found that the silk was fine and strong. But spiders kept together fought and ate each other, and each spider gave very little silk. He judged that farming spiders would never pay. For about three hundred years, nobody found a way round this. The idea that spiders could be farmed was believable, because silkworms had been farmed for thousands of years and a spider's thread is so much stronger. The first real way round came when scientists in the 1990s CE began to put silk genes into other living cells."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Biologists offer reasons, such as the lack of a way to connect blood and nerves across an axle. None has been tested well enough to settle the matter."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "A stool with three legs, or four legs with a springy foot. A note says three points make one plane, or that the soft foot lets all feet touch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The liquid in the gland is runny. The spider pulls it with a leg or with her own weight as she drops. In the duct, the proteins are squeezed and lined up like pencils in a box. The liquid becomes a solid thread without any heat. All of this happens in water, at the spider's body temperature. Compare this with how people make strong fibres. Nylon is made from oil, at high heat. Kevlar is spun from a solution in concentrated sulphuric acid, which is dangerous. The biologists Fritz Vollrath and David Knight, at Oxford, described how the spider spins in 2001 CE. Engineers want to copy it because it uses no harsh chemicals and little energy."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "Researchers who follow Pierre-Paul Grasse's work of 1959"
+  }
+ ]
+}

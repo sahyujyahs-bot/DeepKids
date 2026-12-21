@@ -3,12 +3,12 @@
  "title": "Air, sea water and soil: what each is made of, and how smoke turns rain into acid rain",
  "level": 4,
  "summary": {
-  "text": "The rivers that fill the sea are fresh, so why is the sea salty? In this lesson you will mix a bottle of sea water by its recipe, count out one hundred grains of air, and test which stones a drop of acid marks.",
+  "text": "In this lesson you will mix a bottle of sea water by its recipe, count out one hundred grains of air, and test which stones a drop of acid marks.",
   "art": "A wide steel plate on a sunny windowsill with a thin white film of salt on it, and through the window a river running down to the sea under a rain cloud."
  },
  "intro": {
   "hook": "River water is fresh. Every river runs into the sea, all day and all night. So why is the sea salty?",
-  "text": "People asked this question for a very long time. The answer starts in the air, passes through a raindrop and ends in the sea. In this lesson you mix a bottle of sea water by its recipe. You count out the recipe of air in rice and dal. You dry fresh-tasting water on a plate for five days, and then taste the plate. You also find out what smoke does to rain, and what that rain does to marble.",
+  "text": "People asked this question for a very long time. The answer starts in the air, passes through a raindrop and ends in the sea. You dry fresh-tasting water on a plate for five days, and then taste the plate. You also find out what smoke does to rain, and what that rain does to marble.",
   "art": "A girl standing where a river meets the sea, holding a steel tumbler of river water in one hand and tasting a wet finger of sea water from the other."
  },
  "outcomes": [
@@ -45,18 +45,18 @@
    "term": "Argon",
    "meaning": "A gas that makes up nearly 1 part in every 100 parts of air. It reacts with nothing at all.",
    "example": "Welders blow argon over hot metal to keep the oxygen of the air away from it.",
-   "art": "A welder's torch with a small cloud of gas drawn around the bright spot."
+   "art": "A close view of a welder's torch at a steel joint. A bright spot glows at the tip, and a soft pale-blue cloud of gas spreads around it, covering the hot metal. Small arrows show air kept away. Label: ARGON."
   },
   {
    "term": "Carbon dioxide",
    "meaning": "A gas made when things burn and when living beings use food. Only about 4 parts in every 10,000 parts of air are carbon dioxide.",
-   "example": "The bubbles in soda water are carbon dioxide.",
+   "example": "The bubbles in soda water are carbon dioxide. Your body makes it from food: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O.",
    "art": "A glass of soda water with bubbles rising from the bottom."
   },
   {
    "term": "Dissolve",
    "meaning": "To spread through a liquid as particles too small to see. A gas can dissolve in water, just as salt can.",
-   "example": "Carbon dioxide from the air dissolves in a falling raindrop.",
+   "example": "Carbon dioxide from the air dissolves in a falling raindrop: CO2 + H2O ⇌ H2CO3.",
    "art": "A large raindrop falling, with small dots of gas passing into it from the air around."
   },
   {
@@ -104,7 +104,7 @@
   {
    "term": "Sulfur dioxide",
    "meaning": "A sharp-smelling gas made when anything that holds sulfur burns. Coal, oil and match heads all hold sulfur.",
-   "example": "The sharp smell just after a match is struck is mostly sulfur dioxide.",
+   "example": "The sharp smell just after a match is struck is mostly sulfur dioxide: S + O2 → SO2.",
    "art": "A match just struck, with a small puff of smoke rising from its head."
   },
   {
@@ -116,49 +116,395 @@
   {
    "term": "Neutralise",
    "meaning": "To use up an acid by reacting it with a base or with limestone. The liquid is then no longer acid.",
-   "example": "Powdered limestone spread on a sour lake neutralises the acid in the water.",
+   "example": "Powdered limestone spread on a sour lake neutralises the acid in the water: CaCO3 + 2 H+ → Ca2+ + H2O + CO2.",
    "art": "A small boat on a lake with a person scattering white powder on the water."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny building block of everything. It has a centre with protons and neutrons, and electrons around it. It has as many electrons as protons.",
+   "example": "One atom of oxygen has 8 protons and 8 electrons.",
+   "art": "A flat atom diagram: a small dark centre marked with plus signs, and rings around it with dots on them, as many dots as plus signs. The centre is tiny. Label: ATOM."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with minus charge that sits around the centre of an atom. Atoms join by moving or sharing electrons.",
+   "example": "The 1 outer electron of sodium is the one it gives to chlorine in salt.",
+   "art": "A flat atom diagram with one dot highlighted: a small centre, rings around it, and one outer dot drawn large and bright with a minus sign, an arrow pointing off to a second atom. Label: ELECTRON."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A ring around the centre of an atom where electrons sit. The first shell holds 2 electrons, the second holds 8 and the third holds 8 for the first 20 atoms.",
+   "example": "Argon has 2, 8 and 8 electrons, so its three shells are full.",
+   "art": "An argon atom diagram: a small centre and three circles around it, with 2 dots on the first, 8 on the second and 8 on the third, evenly spaced. All three circles drawn full. Labels: 2, 8, 8."
+  },
+  {
+   "term": "Bond",
+   "meaning": "A pair of electrons shared by two atoms, or a pull between a plus ion and a minus ion. It holds the atoms together.",
+   "example": "In water, each hydrogen shares one pair with oxygen.",
+   "art": "Two round atoms touching, with two dots drawn in the space between them, the pair circled by a small ring. One atom red, one white. Label: BOND."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by shared pairs of electrons. It acts as one piece.",
+   "example": "A water molecule is one oxygen and two hydrogen atoms.",
+   "art": "A water molecule model: one large red ball in the middle and two small white balls joined to it by short sticks, bent like a boomerang. Labels: O, H, H."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or group of atoms that has gained or lost electrons, so it carries a charge.",
+   "example": "Sodium loses 1 electron and becomes the plus ion Na+.",
+   "art": "Two atoms side by side: the left one is shown with one fewer dot and a bold plus sign at its top right, the right one with one extra dot and a minus sign. A small arrow shows a dot moving from left to right. Labels: Na+, Cl-."
   }
  ],
  "explanations": [
   {
-   "concept": "Air is a mixture of gases with a fixed recipe",
+   "concept": "Air: a mixture with a fixed recipe",
    "status": "defined",
    "definition": "Dry air is 78 parts nitrogen, 21 parts oxygen and nearly 1 part argon in every 100 parts. All the other gases together make up far less than 1 part.",
-   "description": "Air looks like nothing, but it is a mixture of gases. The recipe is almost the same everywhere on the Earth, because winds keep stirring it. Nitrogen is the largest part. Your body breathes nitrogen in and breathes it out again unchanged. Oxygen is the part that humans and other animals use, and that a flame uses. Argon is a gas that reacts with nothing. The air you breathe out has a different recipe. It still holds about 78 parts nitrogen, but only about 16 parts oxygen. It holds about 4 parts carbon dioxide, which is 100 times as much as the air you breathed in. Nitrogen is the largest part of air for a simple reason. It reacts with very few things, so once it is in the air it stays for millions of years.",
+   "description": "Dry air is 78 parts nitrogen, 21 parts oxygen and nearly 1 part argon in every 100 parts. Air looks like nothing, but it is a mixture of gases. The recipe is almost the same everywhere on the Earth, because winds keep stirring it. Nitrogen is the largest part. Your body breathes nitrogen in and breathes it out again unchanged. Oxygen is the part that humans and other animals use, and that a flame uses. Argon is a gas that reacts with nothing. The air you breathe out has a different recipe. It still holds about 78 parts nitrogen, but only about 16 parts oxygen. It holds about 4 parts carbon dioxide, which is 100 times as much as the air you breathed in. Your body makes that carbon dioxide when it uses food with oxygen: C6H12O6 + 6 O2 → 6 CO2 + 6 H2O. This equation shows sugar and oxygen turning into carbon dioxide and water, and giving you energy. Nitrogen is the largest part of air for a simple reason. It reacts with very few things, so once it is in the air it stays for millions of years.",
    "examples": [
     "In One Hundred Grains of Air, 78 grains of rice stand for nitrogen. The 21 grains of dal stand for oxygen.",
     "On a high mountain the air is thinner, but its recipe is the same.",
     "Factories get oxygen for hospitals by cooling air until it turns to liquid, and then separating it."
    ],
    "perspectives": [],
-   "art": "A square of 100 dots: 78 pale dots, 21 red dots and 1 black dot, with a child breathing in beside it."
+   "art": "A square of 100 dots: 78 pale dots, 21 red dots and 1 black dot, with a child breathing in beside it.",
+   "tier": "req",
+   "more": [
+    "Everything in air is made of atoms. An atom has a centre with protons, which carry plus charge. Around the centre are electrons, which carry minus charge.",
+    "An atom has as many electrons as protons, so the plus and minus cancel. The electrons sit in shells around the centre. The first shell holds 2 electrons. The second holds 8, and so does the third. A shell fills up before the next one starts.",
+    "The electrons in the outermost shell decide what an atom does. Here are three atoms of the air, with every electron counted.",
+    {
+     "type": "atom",
+     "title": "Nitrogen, oxygen and argon",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 protons, so 7 electrons: 2, then 5. Room for 3 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6. Room for 2 more."
+      },
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "18 electrons: 2, 8 and 8. Every shell is full."
+      }
+     ]
+    },
+    "Argon has full shells, which is why argon reacts with nothing. Nitrogen and oxygen have room left, so they join with other atoms by sharing electrons.",
+    "Two atoms can each put one electron into a shared pair. A shared pair holds the two atoms together, and it is called a bond. A group of atoms joined by bonds is a molecule.",
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas: a triple bond",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Each nitrogen needs 3 more electrons, so the two atoms share 3 pairs. This holds them so tightly that nitrogen hardly reacts."
+    },
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Each oxygen needs 2 more electrons, so the two atoms share 2 pairs. Each oxygen now has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon has 4 outer electrons and shares 2 pairs with each oxygen. Every atom ends with 8 around it."
+    },
+    {
+     "type": "molecule",
+     "title": "Water: two single bonds",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The pairs of dots on top are oxygen's own electrons, not shared."
+    },
+    "The breath equation joins these molecules. Sugar is too big to draw atom by atom, since one sugar molecule holds 24 atoms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "One sugar molecule and 6 oxygen molecules go in. 6 carbon dioxide and 6 water molecules come out. Every atom on the left is on the right too."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "The small parts of air that matter a great deal",
+   "concept": "The small parts of air that matter",
    "status": "defined",
    "definition": "Air also holds water vapour, carbon dioxide, ozone and floating dust. Their shares are small, but weather, plants and rain depend on them.",
-   "description": "Water vapour is water as a gas. Its share changes from place to place. Desert air may hold almost none, and the air of a Kerala monsoon day may hold 4 parts in 100. Clouds and rain come from it. Carbon dioxide is only about 4 parts in 10,000. Yet green plants build their bodies from this gas. Carbon dioxide also dissolves in rain, and this makes rain a weak acid. Ozone is a form of oxygen. A thin layer of ozone high above us stops most of the Sun's harmful ultraviolet light. The Indian scientist Anna Mani built instruments in the 1960s to measure ozone over India. Air also carries dust, soot, salt spray from the sea, pollen and living microbes. Water vapour turns into cloud drops around these tiny specks.",
+   "description": "Some gases make up only a small share of air, yet weather, plants and rain depend on them. Water vapour is water as a gas. Its share changes from place to place. Desert air may hold almost none, and the air of a Kerala monsoon day may hold 4 parts in 100. Clouds and rain come from it. Carbon dioxide is only about 4 parts in 10,000. Yet green plants build their bodies from this gas: 6 CO2 + 6 H2O → C6H12O6 + 6 O2. This shows carbon dioxide and water, with light from the Sun, becoming sugar and oxygen. Carbon dioxide also dissolves in rain, and this makes rain a weak acid. Ozone, O3, is a form of oxygen. A thin layer of ozone high above us stops most of the Sun's harmful ultraviolet light. The Indian scientist Anna Mani built instruments in the 1960s to measure ozone over India. Air also carries dust, soot, salt spray from the sea, pollen and living microbes. Water vapour turns into cloud drops around these tiny specks.",
    "examples": [
     "A cold steel tumbler mists over because water vapour from the air turns to drops on it.",
     "A sunbeam in a dark room shows dust floating in the air.",
     "A mango tree builds wood and leaves from the carbon dioxide in air."
    ],
    "perspectives": [],
-   "art": "A sunbeam crossing a dim room with specks of dust shining in it, and a misted steel tumbler on the table."
+   "art": "A sunbeam crossing a dim room with specks of dust shining in it, and a misted steel tumbler on the table.",
+   "tier": "rec",
+   "more": [
+    "Ozone is a molecule of three oxygen atoms.",
+    {
+     "type": "molecule",
+     "title": "Ozone, O3",
+     "formula": "O3",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.1,
+       "y": 0.7,
+       "valence": 7
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0,
+       "valence": 5
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.1,
+       "y": 0.7
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "The bonds are really the same two, in between a single and a double. A flat picture can show only one way of drawing them."
+    },
+    "Plants join carbon dioxide and water into sugar. This is the breath equation run the other way.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "Carbon dioxide and water, with light from the Sun, become one sugar molecule and 6 oxygen molecules. The atoms are only moved into new groups."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Sea water is water with salts dissolved in it",
+   "concept": "Sea water: water with salts in it",
    "status": "defined",
    "definition": "A litre of sea water holds about 35 grams of dissolved salts. That is about 3 and a half parts in every 100. The rest is water.",
-   "description": "Most of the salt in the sea is common salt, the salt we eat. Its proper name is sodium chloride. About 85 grams in every 100 grams of sea salt are sodium chloride. The rest holds magnesium, sulfur, calcium and potassium. The magnesium salts taste bitter. That is why sea water tastes harsher than salty water made at home. In 1884 the chemist William Dittmar tested 77 samples of sea water. A ship called HMS Challenger had collected them from every ocean. Some samples were saltier than others, but the recipe of the salts was the same in all of them. This shows that the oceans are one body of water that keeps mixing. Sea water also holds dissolved gases. Fish breathe the dissolved oxygen. Sea water is slightly basic, with a pH of about 8.",
+   "description": "A litre of sea water holds about 35 grams of dissolved salts, and the rest is water. Most of the salt in the sea is common salt, the salt we eat. Its proper name is sodium chloride. About 85 grams in every 100 grams of sea salt are sodium chloride. In water it splits into particles that carry charge: NaCl → Na+ + Cl−. This shows one grain of salt becoming two kinds of particle, too small to see. The rest holds magnesium, sulfur, calcium and potassium. The magnesium salts taste bitter. That is why sea water tastes harsher than salty water made at home. In 1884 the chemist William Dittmar tested 77 samples of sea water. A ship called HMS Challenger had collected them from every ocean. Some samples were saltier than others, but the recipe of the salts was the same in all of them. This shows that the oceans are one body of water that keeps mixing. Sea water also holds dissolved gases. Fish breathe the dissolved oxygen. Sea water is slightly basic, with a pH of about 8.",
    "examples": [
     "In A Bottle of Sea, 3 level teaspoons of salt in half a litre of water match the sea.",
     "The Dead Sea holds about 340 grams of salts in a litre, so no fish can live there.",
     "Your tears and your blood hold about 9 grams of salt in a litre, a quarter of the sea's share."
    ],
    "perspectives": [],
-   "art": "A one-litre bottle of sea water beside a small heap of salt on a kitchen scale reading 35 grams."
+   "art": "A one-litre bottle of sea water beside a small heap of salt on a kitchen scale reading 35 grams.",
+   "tier": "req",
+   "more": [
+    "Salt is made of sodium and chlorine atoms that have passed an electron between them. Sodium has 11 electrons, with 1 alone in its outer shell. Chlorine has 17, with 7 in its outer shell and room for 1 more.",
+    {
+     "type": "atom",
+     "title": "Sodium and chlorine",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8 and 1 alone in the outer shell."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8 and 7. Room for 1 more."
+      }
+     ]
+    },
+    "Sodium hands its outer electron to chlorine. Then sodium has a full second shell, and chlorine has a full third shell.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "An atom that has gained or lost electrons is called an ion. Its protons no longer match its electrons, so it has a charge. Sodium lost 1 electron and is Na+. Chlorine gained 1 and is Cl−.",
+    "Plus and minus pull together. In dry salt the ions sit in rows, and each plus ion has minus ions around it.",
+    {
+     "type": "lattice",
+     "title": "A crystal of salt",
+     "rows": 3,
+     "cols": 5,
+     "say": "The small circles are plus ions of sodium. The large circles are minus ions of chlorine. Rows like this make one grain of salt."
+    },
+    "In water, the rows come apart into single ions. No electron moves in this step.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl → Na^+ + Cl^−",
+       "say": "One pair of ions in the crystal becomes two free ions in the water. The count of atoms and the charge are the same on both sides.",
+       "pic": [
+        {
+         "formula": "NaCl",
+         "atoms": [
+          {
+           "el": "Na",
+           "z": 11,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.15,
+           "y": 0,
+           "valence": 8
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why the sea is salty and rivers are not",
@@ -171,98 +517,2799 @@
     "Pink rock salt is called induppu or sendha namak. A sea that dried up over 500 million years ago left it behind."
    ],
    "perspectives": [],
-   "art": "A river running from hills to the sea with small dots in the river, wavy arrows of vapour rising from the sea without dots, and a cloud raining on the hills."
+   "art": "A river running from hills to the sea with small dots in the river, wavy arrows of vapour rising from the sea without dots, and a cloud raining on the hills.",
+   "tier": "req"
   },
   {
-   "concept": "Soil has four parts, and it is full of life",
+   "concept": "Soil: four parts, full of life",
    "status": "defined",
    "definition": "Soil is a mixture of mineral grains, humus, water and air. In every 100 parts of good garden soil, about 45 are minerals, 25 water, 25 air and 5 humus.",
-   "description": "The mineral grains are rock broken very small. They are called sand, silt or clay, from the largest to the smallest. Humus is what microbes leave when they break down dead plants and animals. It is dark and holds water well. The gaps between the grains hold water and air. So about half of a handful of good soil is not solid at all. Roots, earthworms and microbes breathe the air in the gaps. They breathe out carbon dioxide, so soil air holds far more carbon dioxide than the air above. Soil water is not pure either. It holds dissolved minerals such as nitrogen, potassium and calcium, which roots drink in. Clay and humus hold on to these minerals, so that rain does not wash them all away. Soil can be acid or basic. Most crops grow best when the soil pH is between 6 and 7 and a half.",
+   "description": "Soil is a mixture of mineral grains, humus, water and air. In every 100 parts of good garden soil, about 45 are minerals, 25 water, 25 air and 5 humus. The mineral grains are rock broken very small. They are called sand, silt or clay, from the largest to the smallest. Humus is what microbes leave when they break down dead plants and animals. It is dark and holds water well. The gaps between the grains hold water and air. So about half of a handful of good soil is not solid at all. Roots, earthworms and microbes breathe the air in the gaps. They breathe out carbon dioxide, so soil air holds far more carbon dioxide than the air above. Soil water is not pure either. It holds dissolved plant foods such as nitrates, potassium and calcium, which roots drink in. Clay and humus hold on to these, so that rain does not wash them all away. Soil can be acid or basic. Most crops grow best when the soil pH is between 6 and 7 and a half. Lime, which is powdered limestone, raises the pH of sour soil: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. This shows limestone using up acid, and giving off carbon dioxide gas.",
    "examples": [
     "In Hundred Squares, 45 squares of the soil grid are minerals and 25 squares are left empty for air.",
     "The red laterite soil of Kerala and the Konkan coast is red with iron, like rust.",
     "Farmers spread lime on sour soil to raise its pH."
    ],
    "perspectives": [],
-   "art": "A magnified view of soil showing grains of three sizes, dark crumbs of humus, a film of water around the grains, air gaps and a root hair."
+   "art": "A magnified view of soil showing grains of three sizes, dark crumbs of humus, a film of water around the grains, air gaps and a root hair.",
+   "tier": "rec",
+   "more": [
+    "Limestone is made of calcium ions and carbonate ions side by side. Calcium has 20 electrons: 2, 8, 8 and 2. It loses its 2 outer electrons and becomes Ca2+.",
+    {
+     "type": "atom",
+     "title": "Calcium and hydrogen, as atoms and as ions",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "note": "20 electrons: 2, 8, 8 and 2 in the outer shell."
+      },
+      {
+       "el": "Ca",
+       "z": 20,
+       "charge": 2,
+       "note": "Lost 2 electrons. Now 18: 2, 8 and 8, with a charge of 2+."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "Lost its only electron, so it is a bare centre with a charge of 1+."
+      }
+     ]
+    },
+    "Acid is water with H+ ions in it. A carbonate ion is a carbon atom and three oxygen atoms with 2 extra electrons, so its charge is 2−.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 H^+ → Ca^2+ + H2O + CO2",
+       "say": "The 2 H+ ions take an oxygen from the carbonate. They make water and carbon dioxide gas. The calcium ion goes free.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Clean rain is a weak acid, and it slowly turns rock into soil",
+   "concept": "Clean rain is a weak acid",
    "status": "defined",
    "definition": "Carbon dioxide from the air dissolves in rain and makes a weak acid called carbonic acid. So clean rain has a pH of about 5.6, a little below 7.",
-   "description": "Many people think clean rain is pure water with a pH of 7. It is not. A raindrop falls through air, and some carbon dioxide dissolves in it. Soda water is sour for the same reason, though it holds far more of the gas. The weak acid in rain cannot hurt your skin or a leaf. But it never stops falling. Over thousands of years it dissolves limestone and makes caves. It slowly changes the hard minerals of granite into soft clay. This slow change is called chemical weathering. The parts that dissolve are carried away by rivers to the sea. The parts that do not dissolve stay behind as soil. In the heavy rain of the Kerala coast, almost everything that can dissolve has been washed out. What stays is rich in iron and aluminium, and it forms the red rock called laterite. Francis Buchanan gave laterite its name in 1807, at Angadipuram in Kerala.",
+   "description": "Carbon dioxide from the air dissolves in rain and makes a weak acid called carbonic acid, so clean rain has a pH of about 5.6, a little below 7. Many people think clean rain is pure water with a pH of 7. It is not. A raindrop falls through air, and some carbon dioxide dissolves in it: CO2 + H2O ⇌ H2CO3. This shows carbon dioxide and water making carbonic acid. The two-way arrow means the change runs both ways, so only a little acid is there at any time. Soda water is sour for the same reason, though it holds far more of the gas. The weak acid in rain cannot hurt your skin or a leaf. But it never stops falling. Over thousands of years it dissolves limestone and makes caves: CaCO3 + CO2 + H2O → Ca2+ + 2 HCO3−. This shows solid limestone changing into dissolved particles that a river can carry away. It slowly changes the hard minerals of granite into soft clay. This slow change is called chemical weathering. The parts that dissolve are carried away by rivers to the sea. The parts that do not dissolve stay behind as soil. In the heavy rain of the Kerala coast, almost everything that can dissolve has been washed out. What stays is rich in iron and aluminium, and it forms the red rock called laterite. Francis Buchanan gave laterite its name in 1807, at Angadipuram in Kerala.",
    "examples": [
     "The Borra Caves in Andhra Pradesh were hollowed out of limestone by water.",
     "Granite hills slowly crumble into the sandy, clay soil at their feet.",
     "Lightning makes a little nitric acid in rain. It reaches the soil as food for plants."
    ],
    "perspectives": [],
-   "art": "A raindrop falling through air with small dots entering it, landing on a rock whose surface is crumbling into grains."
+   "art": "A raindrop falling through air with small dots entering it, landing on a rock whose surface is crumbling into grains.",
+   "tier": "req",
+   "more": [
+    "Carbon dioxide and water can join into carbonic acid. All three are molecules, drawn here with their shared pairs.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O ⇌ H2CO3",
+       "say": "Carbon dioxide and water join into carbonic acid. The two-way arrow means the change runs both ways. All the atoms of the two molecules are in the acid.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H2CO3",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.9,
+           "y": 1.4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Rain then dissolves limestone. The carbonate ion takes a hydrogen and becomes a hydrogen carbonate ion, HCO3−.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + CO2 + H2O → Ca^2+ + 2 HCO3^−",
+       "say": "Limestone, carbon dioxide and water become a calcium ion and 2 hydrogen carbonate ions. The 2+ and the two 1− charges cancel.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How smoke makes acid rain",
    "status": "defined",
    "definition": "Burning coal and fuel puts sulfur dioxide and nitrogen oxides into the air. In clouds these gases turn into sulfuric acid and nitric acid, which fall in rain.",
-   "description": "Coal and oil hold a little sulfur. When they burn, the sulfur joins with oxygen and makes the gas sulfur dioxide. Very hot flames, as in engines and furnaces, also make the nitrogen and oxygen of the air join. The gases they make are called nitrogen oxides. Both kinds of gas rise from chimneys and exhaust pipes. In the air they react with oxygen and water over a few days. They become sulfuric acid and nitric acid, which are strong acids. Clean rain has a pH of about 5.6. Acid rain often has a pH between 4 and 5. A rain of pH 4.6 is ten times as acid as clean rain. The wind can carry the gases for hundreds of kilometres before they fall. So acid rain often falls far from the chimney that made it, sometimes in another country. Volcanoes also give out sulfur dioxide. But in the last 150 years, most of the extra acid has come from people burning coal and oil.",
+   "description": "Burning coal and fuel puts sulfur dioxide and nitrogen oxides into the air, and in clouds they turn into strong acids that fall in rain. Coal and oil hold a little sulfur. When they burn, the sulfur joins with oxygen and makes the gas sulfur dioxide: S + O2 → SO2. This shows sulfur becoming sulfur dioxide gas. Very hot flames, as in engines and furnaces, also make the nitrogen and oxygen of the air join: N2 + O2 → 2 NO. The gases they make are called nitrogen oxides. Both kinds of gas rise from chimneys and exhaust pipes. In the air they react with oxygen and water over a few days. They become sulfuric acid and nitric acid, which are strong acids. Sulfur dioxide becomes sulfuric acid in two steps: 2 SO2 + O2 → 2 SO3, then SO3 + H2O → H2SO4. Nitrogen oxide becomes nitric acid: 2 NO + O2 → 2 NO2, then 3 NO2 + H2O → 2 HNO3 + NO. Clean rain has a pH of about 5.6. Acid rain often has a pH between 4 and 5. A rain of pH 4.6 is ten times as acid as clean rain. The wind can carry the gases for hundreds of kilometres before they fall. So acid rain often falls far from the chimney that made it, sometimes in another country. Volcanoes also give out sulfur dioxide. But in the last 150 years, most of the extra acid has come from people burning coal and oil.",
    "examples": [
     "In Smoke in the Jar, the gas from five match heads turns purple indicator water pinker.",
     "In the 1960s, smoke from other countries in Europe fell as acid rain on Sweden and Norway.",
     "The clouds of the planet Venus are made of drops of sulfuric acid."
    ],
    "perspectives": [],
-   "art": "A power station chimney on the left, an arrow of wind carrying its smoke across a border to a cloud on the right, and rain falling on a forest lake."
+   "art": "A power station chimney on the left, an arrow of wind carrying its smoke across a border to a cloud on the right, and rain falling on a forest lake.",
+   "tier": "rec",
+   "more": [
+    "In each picture below, a dot and a cross between two atoms are one shared pair. Sulfur has 16 electrons: 2, 8 and 6, so it needs 2 more.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "S + O2 → SO2",
+       "say": "One sulfur atom and one oxygen molecule make one sulfur dioxide molecule. Sulfur shares 2 pairs with each oxygen.",
+       "pic": [
+        {
+         "el": "S",
+         "z": 16
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "N2 + O2 → 2 NO",
+       "say": "In a very hot flame the strong nitrogen bond breaks. The atoms regroup into 2 nitrogen oxide molecules. Each has one lonely electron on nitrogen.",
+       "pic": [
+        {
+         "formula": "N2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 SO2 + O2 → 2 SO3",
+       "say": "Two sulfur dioxide molecules take one more oxygen molecule each. They make 2 sulfur trioxide molecules.",
+       "pic": [
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "SO3",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "SO3",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "SO3 + H2O → H2SO4",
+       "say": "Sulfur trioxide and water join into sulfuric acid. All 6 atoms are in the acid.",
+       "pic": [
+        {
+         "formula": "SO3",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2SO4",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           5,
+           6,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 NO + O2 → 2 NO2",
+       "say": "Two nitrogen oxide molecules and one oxygen molecule make 2 nitrogen dioxide molecules.",
+       "pic": [
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "3 NO2 + H2O → 2 HNO3 + NO",
+       "say": "Three nitrogen dioxide molecules and water make 2 nitric acid molecules and 1 nitrogen oxide. The count of every atom is the same on both sides.",
+       "pic": [
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "NO2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "HNO3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HNO3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "What acid rain harms, and why some places are protected",
+   "concept": "What acid rain harms",
    "status": "defined",
    "definition": "Acid rain harms lakes, soils, forests and buildings of limestone or marble. Ground that holds limestone neutralises the acid, and ground of granite does not.",
-   "description": "In a lake, acid water kills fish eggs and young fish first. Snails and other animals with shells cannot build their shells. In soil, acid rain washes away calcium and magnesium, which trees need. It also sets free aluminium, which harms roots and fish. On buildings, acid reacts with marble and limestone and dissolves the surface. Carvings lose their sharp edges. Not every place suffers alike. Limestone is calcium carbonate, and it reacts with acid and uses the acid up. A lake on limestone can take acid rain for years and stay healthy. A lake on granite has nothing to neutralise the acid. This is why the lakes of Sweden and Norway, which lie on granite, lost their fish. In India, dust from dry soil is rich in calcium. It floats in the air and neutralises much of the acid before the rain falls. In 1989 L. T. Khemani and his team in Pune reported that rain over most of India was not acid, for this reason. They did find acid rain near some factories and power stations.",
+   "description": "Acid rain harms lakes, soils, forests and buildings of limestone or marble. Ground that holds limestone neutralises the acid, and ground of granite does not. In a lake, acid water kills fish eggs and young fish first. Snails and other animals with shells cannot build their shells. In soil, acid rain washes away calcium and magnesium, which trees need. It also sets free aluminium, which harms roots and fish. On buildings, acid reacts with marble and limestone and dissolves the surface: CaCO3 + H2SO4 → CaSO4 + H2O + CO2. This shows calcium carbonate and sulfuric acid making calcium sulfate, water and carbon dioxide gas. Carvings lose their sharp edges. Not every place suffers alike. Limestone is calcium carbonate, and the same reaction uses the acid up. A lake on limestone can take acid rain for years and stay healthy. A lake on granite has nothing to neutralise the acid. This is why the lakes of Sweden and Norway, which lie on granite, lost their fish. In India, dust from dry soil is rich in calcium. It floats in the air and neutralises much of the acid before the rain falls. In 1989 L. T. Khemani and his team in Pune reported that rain over most of India was not acid, for this reason. They did find acid rain near some factories and power stations.",
    "examples": [
     "In the Lemon Drop Test, a sour drop dulls polished marble and leaves granite unmarked.",
     "In Two Lakes, crushed shell turns pink sour water back to purple, and glass marbles do not.",
     "The granite carvings of the Brihadisvara temple at Thanjavur are over 1,000 years old and still sharp."
    ],
    "perspectives": [],
-   "art": "Two lakes side by side in the rain: one on pale limestone with fish and water plants, and one on grey granite with clear, empty water."
+   "art": "Two lakes side by side in the rain: one on pale limestone with fish and water plants, and one on grey granite with clear, empty water.",
+   "tier": "rec",
+   "more": [
+    "Marble and limestone are calcium ions next to carbonate ions. Sulfuric acid takes the carbonate apart.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + H2SO4 → CaSO4 + H2O + CO2",
+       "say": "Acid and limestone make calcium sulfate, water and carbon dioxide. The calcium ion stays and takes the sulfate ion's place beside it. Every atom is counted on both sides.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2SO4",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           5,
+           6,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "SO4^2−",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How acid rain was cut",
    "status": "defined",
    "definition": "Acid rain falls when sulfur dioxide and nitrogen oxides go into the air. Where laws and machines stopped those gases at the source, the rain became less acid.",
-   "description": "For many years, factories built taller chimneys so that the smoke would blow away. This kept the town's air cleaner, but the acid only fell somewhere else. The lasting answer was to stop the gases. A machine called a scrubber sprays powdered limestone and water into the smoke of a power station. The limestone reacts with the sulfur dioxide and holds it. The solid that is left is gypsum, and builders use it for wall boards and cement. Oil companies now take most of the sulfur out of petrol and diesel. Since April 2020, fuel sold in India must hold very little sulfur. Cars also carry a part called a catalytic converter, which breaks down nitrogen oxides. In North America and Europe, power stations now give out far less sulfur dioxide. It is less than one tenth of what they gave out in 1990. Rain there is less acid, and fish have come back to some lakes. Soils recover far more slowly. In parts of Asia, where more coal is burned each year, acid rain is still a danger.",
+   "description": "Where laws and machines stopped the gases at the source, the rain became less acid. For many years, factories built taller chimneys so that the smoke would blow away. This kept the town's air cleaner, but the acid only fell somewhere else. The lasting answer was to stop the gases. A machine called a scrubber sprays powdered limestone and water into the smoke of a power station. The limestone reacts with the sulfur dioxide and holds it: CaCO3 + SO2 → CaSO3 + CO2. This shows limestone holding the sulfur dioxide as a solid. With air and water, the solid becomes gypsum: 2 CaSO3 + O2 + 4 H2O → 2 CaSO4·2H2O. Builders use it for wall boards and cement. Oil companies now take most of the sulfur out of petrol and diesel. Since April 2020, fuel sold in India must hold very little sulfur. Cars also carry a part called a catalytic converter, which breaks down nitrogen oxides: 2 NO → N2 + O2. This shows the harmful gas going back to the two harmless gases of air. In North America and Europe, power stations now give out far less sulfur dioxide. It is less than one tenth of what they gave out in 1990. Rain there is less acid, and fish have come back to some lakes. Soils recover far more slowly. In parts of Asia, where more coal is burned each year, acid rain is still a danger.",
    "examples": [
     "Sweden has spread powdered limestone on thousands of lakes to neutralise the acid.",
     "In 1996 the Supreme Court of India ordered factories near the Taj Mahal to stop burning coal or move away.",
     "Some of India's coal power stations have been fitted with scrubbers."
    ],
    "perspectives": [],
-   "art": "A power station with a tall chimney and a box-shaped scrubber beside it, with pale powder being sprayed inside and a lorry carrying away white boards."
+   "art": "A power station with a tall chimney and a box-shaped scrubber beside it, with pale powder being sprayed inside and a lorry carrying away white boards.",
+   "tier": "rec",
+   "more": [
+    "A scrubber uses limestone to catch sulfur dioxide, so the gas does not reach the sky.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + SO2 → CaSO3 + CO2",
+       "say": "Limestone takes in sulfur dioxide and gives out carbon dioxide. The sulfur stays behind in the solid.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "SO2",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.75
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "SO3^2−",
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 CaSO3 + O2 + 4 H2O → 2 CaSO4·2H2O",
+       "say": "With oxygen and water, the solid becomes gypsum. Gypsum holds 2 water molecules for every calcium sulfate in its crystal. Gypsum is too big to draw here atom by atom."
+      },
+      {
+       "eq": "2 NO → N2 + O2",
+       "say": "The catalytic converter splits 2 nitrogen oxide molecules. Their atoms regroup into one nitrogen and one oxygen molecule, which are harmless.",
+       "pic": [
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        {
+         "formula": "NO",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "N2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The sea takes in carbon dioxide too",
    "status": "defined",
    "definition": "The sea dissolves about a quarter of the carbon dioxide that people put into the air. This makes sea water slightly less basic, a change called ocean acidification.",
-   "description": "A gas from the air dissolves in the sea just as it dissolves in a raindrop. People began burning coal in large amounts about 250 years ago. Since then the pH of the sea surface has fallen from about 8.2 to about 8.1. The sea is still basic, not acid. But a fall of 0.1 means about 30 parts in 100 more acid than before. Corals, clams, snails and many tiny floating beings build shells from calcium carbonate. In less basic water, building a shell takes them more work. In 1955 the Japanese chemist Katsuko Saruhashi worked out a way to find the carbon dioxide in sea water. It used the water's temperature, its pH and its saltiness. Her tables were used around the world for many years. Scientists now measure the sea's pH at fixed stations every month. They do not yet know how well each kind of shell builder will cope.",
+   "description": "The sea dissolves about a quarter of the carbon dioxide that people put into the air, and this makes sea water slightly less basic, a change called ocean acidification. A gas from the air dissolves in the sea just as it dissolves in a raindrop: CO2 + H2O ⇌ H2CO3. This shows the gas and water making carbonic acid. People began burning coal in large amounts about 250 years ago. Since then the pH of the sea surface has fallen from about 8.2 to about 8.1. The sea is still basic, not acid. But a fall of 0.1 means about a quarter more acid than before. Corals, clams, snails and many tiny floating beings build shells from calcium carbonate: Ca2+ + CO32− → CaCO3. Extra carbon dioxide takes away the carbonate that they build with: CO2 + CO32− + H2O → 2 HCO3−. So in less basic water, building a shell takes them more work. In 1955 the Japanese chemist Katsuko Saruhashi worked out a way to find the carbon dioxide in sea water. It used the water's temperature, its pH and its saltiness. Her tables were used around the world for many years. Scientists now measure the sea's pH at fixed stations every month. They do not yet know how well each kind of shell builder will cope.",
    "examples": [
     "A coral reef is built from calcium carbonate that coral animals take out of sea water.",
     "Cold sea water dissolves more carbon dioxide than warm sea water.",
     "A station near Hawaii has measured the sea's pH falling every year since 1988."
    ],
    "perspectives": [],
-   "art": "A coral reef under water with small dots of gas passing from the air down through the surface of the sea."
+   "art": "A coral reef under water with small dots of gas passing from the air down through the surface of the sea.",
+   "tier": "opt",
+   "more": [
+    "The sea takes in carbon dioxide in the same way a raindrop does.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O ⇌ H2CO3",
+       "say": "Carbon dioxide and water make carbonic acid, and the change runs back too.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H2CO3",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.9,
+           "y": 1.4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Ca^2+ + CO3^2− → CaCO3",
+       "say": "A calcium ion and a carbonate ion pull together, plus to minus, and build solid shell.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CO2 + CO3^2− + H2O → 2 HCO3^−",
+       "say": "Extra carbon dioxide uses up carbonate and makes hydrogen carbonate. Then less carbonate is left for shell builders.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.4
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Air, seas and soils on other worlds",
    "status": "defined",
    "definition": "Other planets and moons have air, seas and soils too, but each has a different recipe from the Earth's.",
-   "description": "The air of Venus is about 96 parts carbon dioxide in every 100, and it is very thick. High in that air are clouds made of drops of sulfuric acid. These drops fall as rain. But the air below is so hot that the drops evaporate before they reach the ground. The air of Mars is 95 parts carbon dioxide, but it is more than 100 times thinner than ours. Titan, a moon of Saturn, has air that is mostly nitrogen, like ours. Enceladus is a small icy moon of Saturn with a sea under its ice. In 2009 the Cassini spacecraft found grains of ice from that sea, and they held sodium salts. So that sea is salty too. In 2023 India's Chandrayaan-3 rover, Pragyan, tested the Moon's soil near its south pole and found sulfur in it. The Earth's own recipe is unusual in one way. So much oxygen is in our air only because plants, algae and bacteria keep making this gas.",
+   "description": "Other planets and moons have air, seas and soils too, but each has a different recipe from the Earth's. The air of Venus is about 96 parts carbon dioxide in every 100, and it is very thick. High in that air are clouds made of drops of sulfuric acid. These drops fall as rain. But the air below is so hot that the drops evaporate before they reach the ground. The air of Mars is 95 parts carbon dioxide, but it is more than 100 times thinner than ours. Titan, a moon of Saturn, has air that is mostly nitrogen, like ours. Enceladus is a small icy moon of Saturn with a sea under its ice. In 2009 the Cassini spacecraft found grains of ice from that sea, and they held sodium salts. So that sea is salty too. In 2023 India's Chandrayaan-3 rover, Pragyan, tested the Moon's soil near its south pole and found sulfur in it. The Earth's own recipe is unusual in one way. So much oxygen is in our air only because plants, algae and bacteria keep making this gas.",
    "examples": [
     "On Venus, acid rain falls from the clouds, but it evaporates before it reaches the ground.",
     "The sea inside Enceladus holds salts, as the Earth's sea does.",
     "Moon soil has no humus, no water between its grains and no air."
    ],
    "perspectives": [],
-   "art": "Four circles in a row showing Venus with thick yellow clouds, the Earth with blue sea, Mars with a thin haze and the icy moon Enceladus with a jet of spray."
+   "art": "Four circles in a row showing Venus with thick yellow clouds, the Earth with blue sea, Mars with a thin haze and the icy moon Enceladus with a jet of spray.",
+   "tier": "opt"
   },
   {
    "concept": "Where did the Earth's water come from?",
@@ -288,7 +3335,27 @@
      "explanation": "Icy comets brought the water. But in 2014 the Rosetta spacecraft found that one comet's water held three times too much heavy hydrogen. So comets were probably a small part."
     }
    ],
-   "art": "The young Earth glowing red, with a rocky asteroid and an icy comet both heading towards it."
+   "art": "The young Earth glowing red, with a rocky asteroid and an icy comet both heading towards it.",
+   "tier": "opt",
+   "more": [
+    "Both kinds of hydrogen atom have 1 electron and behave the same in chemistry. The heavy kind has an extra particle in its centre, called a neutron, so it weighs about twice as much.",
+    {
+     "type": "atom",
+     "title": "Light hydrogen and heavy hydrogen",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "Light hydrogen. 1 proton and 1 electron."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "note": "Heavy hydrogen, or deuterium. 1 proton, 1 neutron and 1 electron."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
@@ -506,7 +3573,11 @@
       },
       {
        "f": "I am water.",
-       "b": "All three. Air holds water vapour, the sea is mostly water, and soil holds water in its gaps."
+       "b": "All three. Air holds water vapour, the sea is mostly water, and soil holds water in its gaps.",
+       "img": {
+        "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am carbon dioxide.",
@@ -522,7 +3593,11 @@
       },
       {
        "f": "I am soot from a diesel engine, floating.",
-       "b": "Air. Soot and dust float in air and settle slowly on leaves, walls and lungs."
+       "b": "Air. Soot and dust float in air and settle slowly on leaves, walls and lungs.",
+       "img": {
+        "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am sulfur dioxide, fresh from a coal chimney.",
@@ -546,7 +3621,11 @@
       },
       {
        "f": "I am a microbe.",
-       "b": "All three. Microbes float in air, fill the sea and crowd the soil."
+       "b": "All three. Microbes float in air, fill the sea and crowd the soil.",
+       "img": {
+        "src": "media/cards/chemistry-of-earth-and-space-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I am sodium. Rain washed me out of rock long ago, and I have stayed for millions of years.",
@@ -981,11 +4060,12 @@
        ]
       }
      ],
-     "parent": "Most families find jar B clearly pinker than jar A. Jar C is the same as jar A, or a little pinker. Write down what you really see. The reason: a match head holds sulfur. Burning sulfur makes the gas sulfur dioxide, which dissolves in water and makes an acid. Burning wood makes carbon dioxide, which makes only a weak acid. If jar B did not change, your water may be hard, because hard water uses up acid. Make fresh indicator water with bottled drinking water and use eight matches.",
+     "parent": "Most families find jar B clearly pinker than jar A. Jar C is the same as jar A, or a little pinker. Write down what you really see. The reason: a match head holds sulfur. Burning sulfur makes the gas sulfur dioxide: S + O2 → SO2. It dissolves in water and makes an acid: SO2 + H2O ⇌ H2SO3. Burning wood makes carbon dioxide: it dissolves to make carbonic acid, CO2 + H2O ⇌ H2CO3. The acid from carbon dioxide is much weaker. If jar B did not change, your water may be hard, because hard water uses up acid. Make fresh indicator water with bottled drinking water and use eight matches.",
      "think": "A match head is tiny. A power station burns thousands of tonnes of coal a day. Where does all its sulfur dioxide go?",
      "context": "This is the last step of Smoke in the Jar. You compare the colours of jars A, B and C and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Smoke in the Jar: which part of a match makes water sour?\": clean, indicator water. Chop a quarter of a small red cabbage. A grown-up boils it, box of safety matches with at least 12 matches, candle or a diya, small bowl of water, tablespoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1164,11 +4244,12 @@
        ]
       }
      ],
-     "parent": "Marble, shell, eggshell and kadappa stone are all calcium carbonate. Acid reacts with calcium carbonate, makes bubbles of carbon dioxide and dissolves a little of the surface. The spot turns rough, so it loses its shine. Cement and brick mortar react too. Granite is made of minerals that acid hardly touches. A glazed tile has a skin of glass, and steel plates are made to resist acid. So acid rain harms buildings and statues of marble and limestone most.",
+     "parent": "Marble, shell, eggshell and kadappa stone are all calcium carbonate. Acid reacts with calcium carbonate: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. This shows the stone dissolving a little and giving off bubbles of carbon dioxide gas. The spot turns rough, so it loses its shine. Cement and brick mortar react too. Granite is made of minerals that acid hardly touches. A glazed tile has a skin of glass, and steel plates are made to resist acid. So acid rain harms buildings and statues of marble and limestone most.",
      "think": "Acid rain is far weaker than lemon juice. But it falls for a hundred years. What would it do to a marble carving?",
      "context": "This is the last step of the Lemon Drop Test. You say which surfaces the lemon juice marked, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lemon Drop Test: which stones does acid mark?\": lemon, piece of polished marble: an offcut from a tile shop, piece of polished granite: an offcut, old glazed ceramic tile, steel plate, seashell or a piece of clean eggshell. If you have them, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1370,11 +4451,12 @@
        ]
       }
      ],
-     "parent": "The crushed shell is calcium carbonate. It reacted with the acid and used it up, so the water went back to purple. This is called neutralising. The glass marbles did not react, so Lake Granite stayed pink. Real lakes on limestone were protected in the same way. Lakes on granite in Sweden and Norway lost their fish. Sweden has spread powdered limestone on thousands of lakes.",
+     "parent": "The crushed shell is calcium carbonate. Vinegar is acetic acid, and the shell reacted with it: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2. This shows the acid being used up, so the water went back to purple. This is called neutralising. The glass marbles did not react, so Lake Granite stayed pink. Real lakes on limestone were protected in the same way. Lakes on granite in Sweden and Norway lost their fish. Sweden has spread powdered limestone on thousands of lakes.",
      "think": "Each shower of acid uses up a little of the shell. What happens to a limestone lake if acid rain falls for 200 years?",
      "context": "This is the last step of Two Lakes. You look at both lakes the next morning and explain the difference."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Lakes: which lake bed neutralises acid rain?\": clear glass tumblers of the same size, indicator water. Chop a quarter of a small red cabbage. A grown-up boils it, drinking water, for the limestone bed: the washed and dried shells of 2 eggs, for the granite bed: 6 glass marbles, vinegar, two spoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1488,7 +4570,8 @@
      "parent": "Do not give the answer. The Plate That Got Saltier tests one idea over five days. Pour the Bottle of Sea down the sink afterwards. Do not water plants with it.",
      "context": "This is the last step of A Bottle of Sea. You compare your guess with the recipe and ask where the sea's salt comes from."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bottle of Sea: mix sea water by its recipe\": half-litre bottle of drinking water, table salt, teaspoon, small bowl of plain drinking water, slip of paper and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1608,7 +4691,8 @@
      "think": "Nitrogen reacts with almost nothing. Could that be why so much of it is in the air?",
      "context": "This is the last step of One Hundred Grains of Air. You find out how rare carbon dioxide is, and compare your guess with the plate."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Hundred Grains of Air: count out the recipe of air\": raw rice, toor dal or chana dal, mustard seeds, steel plate, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1708,7 +4792,8 @@
      "parent": "In One Hundred Grains of Air, 78 grains of rice stood for nitrogen and 21 grains of dal for oxygen. That plate showed dry air. Real air also holds up to 4 parts in 100 of water vapour.",
      "context": "This is the last step of Hundred Squares. You compare the recipes of sea water, soil and air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hundred Squares: draw the recipes of sea water and soil\": squared paper, colour pencils or crayons: blue, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1869,7 +4954,8 @@
      "think": "A lake with a river flowing out of it stays fresh. Why?",
      "context": "This is day 6 of The Plate That Got Saltier. You taste the plate after five days of fresh-tasting river water, and explain the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plate That Got Saltier: can fresh-tasting water make something salty?\": one-litre bottle of filtered or bottled drinking water, table salt: one small pinch, wide steel plate with a rim, tablespoon, sunny windowsill or balcony, thin cloth or a wire sieve, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1979,7 +5065,8 @@
      "parent": "Scientists use a catcher with a lid moved by a small motor. A sensor feels the first drops and opens the lid, and it closes the lid when the rain stops. Praise a clear account of what failed as much as a pass.",
      "context": "This is the last step of the Rain Catcher. You improve your design and compare it with the catchers scientists use."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rain Catcher: collect rain with nothing else in it\": plastic bottle of 1 or 2 litres, second plastic bottle, steel bowl or mug, string, upturned bucket or a stool, pinch of turmeric powder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2106,7 +5193,7 @@
       "The gas turns into acid in a cloud",
       "Acid rain falls on a lake"
      ],
-     "why": "The sulfur in coal becomes sulfur dioxide gas. Wind carries it, it turns into acid in the cloud, and the acid falls in rain.",
+     "why": "The sulfur in coal becomes sulfur dioxide gas (S + O2 → SO2). Wind carries it, it turns into acid in the cloud, and the acid falls in rain.",
      "outcome": 5
     },
     {
@@ -2119,7 +5206,7 @@
       "A glazed tile"
      ],
      "a": 0,
-     "why": "Marble is calcium carbonate, which reacts with acid and dissolves. Granite, glass and glazed tiles hardly react.",
+     "why": "Marble is calcium carbonate, which reacts with acid and dissolves: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. Granite, glass and glazed tiles hardly react.",
      "outcome": 6
     },
     {
@@ -2152,7 +5239,7 @@
      "t": "write",
      "p": "In Smoke in the Jar, the match-head jar turned pinkest. What does that tell you about coal smoke and rain?",
      "lines": 3,
-     "a": "Match heads hold sulfur, and burning sulfur makes a gas that turns water acid. Coal holds sulfur too. So the smoke of burning coal can make rain acid.",
+     "a": "Match heads hold sulfur, and burning sulfur makes a gas that turns water acid: S + O2 → SO2. Coal holds sulfur too. So the smoke of burning coal can make rain acid.",
      "why": "A strong answer links sulfur in the match head to sulfur in coal, and the jar of water to rain.",
      "outcome": 5,
      "how": "e1"
@@ -2344,7 +5431,7 @@
       "It reacts with the acid, using it up"
      ],
      "a": 3,
-     "why": "Shell is calcium carbonate. It reacts with the acid, so less acid is left and the indicator goes back to purple.",
+     "why": "Shell is calcium carbonate. It reacts with the acid: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. So less acid is left and the indicator goes back to purple.",
      "outcome": 6,
      "how": "e3"
     },
@@ -2472,7 +5559,7 @@
       "Rivers bring more salt"
      ],
      "a": 2,
-     "why": "Carbon dioxide dissolves in the sea, as it does in a raindrop, and makes carbonic acid. The pH of the sea surface has fallen from about 8.2 to 8.1.",
+     "why": "Carbon dioxide dissolves in the sea, as it does in a raindrop, and makes carbonic acid: CO2 + H2O ⇌ H2CO3. The pH of the sea surface has fallen from about 8.2 to 8.1.",
      "outcome": 4
     },
     {
@@ -2773,15 +5860,79 @@
    "title": "The Other Carbon Dioxide Problem",
    "channel": "NOAAVisualizations",
    "mins": 4,
-   "why": "To see that the sea takes in some of the carbon dioxide from the air, and that this makes the water less alkaline, which is the sea-water side of the acid story the unit tells.",
+   "why": "You will see that the sea takes in some of the carbon dioxide from the air, and that this makes its water less basic.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Acid rain | Science | Khan Academy (IN accent)",
+   "channel": "Khan Academy India - English",
+   "youtube": "7HWPyHlHNBg",
+   "mins": 7,
+   "why": "You will see what acid rain is and where it comes from.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Acid Rain| Atmospheric Pollution| AP Environmental science| Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "P4I-abHPa-I",
+   "mins": 8,
+   "why": "You will see how gases from burning fuel turn into the acids of acid rain.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Air | Introduction to Natural Resources | Middle School | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "rJIfJN6jdBo",
+   "mins": 6,
+   "why": "You will see what air is and why it matters.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ocean acidification | Biodiversity and human impacts | High school biology | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "8JUEga3MYsM",
+   "mins": 5,
+   "why": "You will see how carbon dioxide makes sea water less basic and what that does to shell builders.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Layer of soil and its formation | Middle school science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "kyhBLIMzqW0",
+   "mins": 5,
+   "why": "You will see the layers of soil and how rock breaks down to make it.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Soil | Nature's Treasures | Grade 6 | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "JdDOv0HXDpw",
+   "mins": 5,
+   "why": "You will see what soil is made of.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Weathering and Erosion | Physical and Chemical Changes | Grade 7 | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "9QCdK7Wtonk",
+   "mins": 5,
+   "why": "You will see how rain, air and cold break rock slowly, and how water changes it chemically.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Weathering and erosion | The geosphere | Middle school Earth and space science | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "xWWOHttrkWI",
+   "mins": 5,
+   "why": "You will see how weathering breaks rock and how erosion carries it away.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
   }
  ],
  "applications": [
   "Salt makers along the coasts of Gujarat and Tamil Nadu let sea water into shallow pans. The sun evaporates the water, and they rake up the salt.",
-  "Scrubbers on power stations spray limestone into the smoke to catch sulfur dioxide. The gypsum that is left is made into wall boards.",
+  "Scrubbers on power stations spray limestone into the smoke to catch sulfur dioxide: CaCO3 + SO2 → CaSO3 + CO2. The gypsum that is left is made into wall boards.",
   "Oil companies take sulfur out of petrol and diesel, so that engines give out far less sulfur dioxide.",
-  "Farmers test the pH of their soil. If it is too acid, they spread lime, which is powdered limestone, to neutralise it.",
+  "Farmers test the pH of their soil. If it is too acid, they spread lime, which is powdered limestone, to neutralise it: CaCO3 + 2 H+ → Ca2+ + H2O + CO2.",
   "Factories cool air until it turns to liquid, and then separate it. Hospitals use the oxygen, food packers use the nitrogen and welders use the argon.",
   "Chennai makes drinking water from sea water at plants in Minjur and Nemmeli. They push the water through very fine filters that hold back the salts.",
   "Scientists around the world collect rain and measure its pH every week. The records show where acid rain is growing and where it is shrinking."

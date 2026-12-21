@@ -43,7 +43,8 @@
     }
    ],
    "art": "A mint stem in a plastic tumbler of water with white roots growing from the lower end, beside a small pot holding a bushy mint plant.",
-   "context": "This card says what vegetative reproduction is, using a mint stem that grows roots in water."
+   "context": "This card says what vegetative reproduction is, using a mint stem that grows roots in water.",
+   "tier": "req"
   },
   {
    "concept": "A seed is the other way: sexual reproduction joins cells from two parents",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "These are the two agreed meanings of the words, used the same way by botanists everywhere.",
    "art": "A split picture: on the left a flower, a bee and a seed marked 'two parents', on the right a stem piece growing roots marked 'one parent'.",
-   "context": "This card sets seeds beside pieces, so the two ways of making new plants can be compared."
+   "context": "This card sets seeds beside pieces, so the two ways of making new plants can be compared.",
+   "tier": "req"
   },
   {
    "concept": "A piece can become a plant only if it has a bud",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "That a bud is needed can be tested at home with a blade and a tumbler of water, and gardeners and botanists agree on it. A later card shows what laboratories can do without a bud.",
    "art": "A mint stem with the nodes circled, cut into two kinds of piece: one with a node growing roots and shoots, one bare piece with nothing.",
-   "context": "This card explains what a piece of plant must have before it can grow into a new plant."
+   "context": "This card explains what a piece of plant must have before it can grow into a new plant.",
+   "tier": "req"
   },
   {
    "concept": "Stems above the ground: cuttings of rose, hibiscus, sugarcane and tapioca",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "How cuttings are taken and rooted is practical knowledge that growers and botanists share.",
    "art": "A sugarcane piece with three buds lying in a furrow with shoots rising from each bud, beside a rose cutting in a pot.",
-   "context": "This card gives the most common way of growing a plant from a stem: the cutting."
+   "context": "This card gives the most common way of growing a plant from a stem: the cutting.",
+   "tier": "req"
   },
   {
    "concept": "Runners and suckers: plants that spread by sending stems sideways",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A banana plant cut away at ground level to show the underground stem with three small suckers rising around the parent, and doob grass with a runner rooting at each node.",
-   "context": "This card shows plants that spread sideways without any help from people, and how a seedless banana plant continues."
+   "context": "This card shows plants that spread sideways without any help from people, and how a seedless banana plant continues.",
+   "tier": "opt"
   },
   {
    "concept": "Underground stems that store food and carry buds: potato, ginger, onion and garlic",
@@ -127,7 +132,8 @@
    "perspectives": [],
    "one_view": "Which parts these are can be checked by finding the buds and the leaf scars, and botanists agree.",
    "art": "A potato with shoots from the eyes, a ginger rhizome with green tips, and an onion cut in half to show the base disc and the central bud.",
-   "context": "This card shows how potato, ginger, onion and garlic make new plants, and why their stored food matters."
+   "context": "This card shows how potato, ginger, onion and garlic make new plants, and why their stored food matters.",
+   "tier": "opt"
   },
   {
    "concept": "Roots that make new plants: sweet potato and dahlia, and the truth about a carrot top",
@@ -150,7 +156,8 @@
     }
    ],
    "art": "A sweet potato in a tumbler of water with leafy shoots on top and roots below, beside a carrot top in a saucer with green leaves and an arrow marking the crown.",
-   "context": "This card covers roots that sprout new plants, and corrects a common textbook claim about the carrot."
+   "context": "This card covers roots that sprout new plants, and corrects a common textbook claim about the carrot.",
+   "tier": "opt"
   },
   {
    "concept": "Leaves that make new plants: Bryophyllum and begonia",
@@ -165,7 +172,8 @@
    "perspectives": [],
    "one_view": "That these leaves grow plantlets can be seen at home in two weeks, and there is no disagreement about it.",
    "art": "A thick Bryophyllum leaf lying on soil with a tiny plant, complete with roots and two leaves, in each notch of the edge.",
-   "context": "This card shows the rarest kind of vegetative reproduction: a whole plant from a leaf."
+   "context": "This card shows the rarest kind of vegetative reproduction: a whole plant from a leaf.",
+   "tier": "rec"
   },
   {
    "concept": "A piece can rebuild the whole because every living plant cell carries the full set of instructions",
@@ -187,7 +195,8 @@
     }
    ],
    "art": "A carrot root with a tiny cube cut from it, an arrow to a flask of cloudy liquid, and an arrow to a whole carrot plant with leaves and flowers.",
-   "context": "This card explains why a piece of a plant is able to grow the parts it lacks."
+   "context": "This card explains why a piece of a plant is able to grow the parts it lacks.",
+   "tier": "req"
   },
   {
    "concept": "What the new plant inherits: the same genes as the parent, which makes it a clone",
@@ -202,7 +211,8 @@
    "perspectives": [],
    "one_view": "That plants grown from pieces share the parent's genes has been confirmed by reading the genes directly. The next cards look at how far 'the same' really goes.",
    "art": "One red hibiscus plant with ten dotted arrows to ten smaller plants, all with the same red flower.",
-   "context": "This card answers what a plant grown from a piece inherits from the parent."
+   "context": "This card answers what a plant grown from a piece inherits from the parent.",
+   "tier": "req"
   },
   {
    "concept": "A plant grown from seed differs from both parents, which is why mango growers do not trust the stone",
@@ -217,7 +227,8 @@
    "perspectives": [],
    "one_view": "That seeds mix genes from two parents is settled science, first worked out with garden peas by Gregor Mendel in the 1860s.",
    "art": "A sweet yellow mango with an arrow from its stone to a grown tree bearing small green mangoes of a different shape.",
-   "context": "This card shows why growing from seed does not keep a favourite variety, using a mango stone."
+   "context": "This card shows why growing from seed does not keep a favourite variety, using a mango stone.",
+   "tier": "req"
   },
   {
    "concept": "Grafting joins a piece of a chosen tree onto the roots of another",
@@ -240,7 +251,8 @@
     }
    ],
    "art": "A mango seedling with its top cut off and a shoot from another tree bound onto it with tape, with the join circled.",
-   "context": "This card explains grafting, the method that keeps fruit varieties the same for hundreds of years."
+   "context": "This card explains grafting, the method that keeps fruit varieties the same for hundreds of years.",
+   "tier": "rec"
   },
   {
    "concept": "Same genes, different lives: a clone is not a copy in everything",
@@ -255,7 +267,8 @@
    "perspectives": [],
    "one_view": "Both effects have been measured, so this is agreed. What they mean for the question 'is it the same plant?' is taken up on the last card.",
    "art": "Two hibiscus plants from the same parent: a short flowering one in sun and a tall pale one in shade, and a third bush with one branch of different-coloured flowers.",
-   "context": "This card shows the limits of the word clone: the same genes do not give the same plant in every way."
+   "context": "This card shows the limits of the word clone: the same genes do not give the same plant in every way.",
+   "tier": "rec"
   },
   {
    "concept": "Why growers choose pieces: speed, sameness and seedless plants",
@@ -270,7 +283,8 @@
    "perspectives": [],
    "one_view": "These are practical reasons that growers themselves give, and there is no dispute about them. What they cost is on the next two cards.",
    "art": "A potato field with every plant the same height, and an inset comparing a 40-gram seed potato with a tiny true seed on a fingertip.",
-   "context": "This card gives the reasons gardeners and farmers grow plants from pieces instead of seeds."
+   "context": "This card gives the reasons gardeners and farmers grow plants from pieces instead of seeds.",
+   "tier": "opt"
   },
   {
    "concept": "What a seed can do that a piece cannot: travel, wait, and leave diseases behind",
@@ -285,7 +299,8 @@
    "perspectives": [],
    "one_view": "These differences have been measured by seed scientists and by plant doctors, and are agreed.",
    "art": "A coconut floating towards an island and a dandelion-like seed in the wind on one side, and on the other a crate of potatoes marked with a small virus symbol.",
-   "context": "This card compares the two ways of reproducing by what each can and cannot do."
+   "context": "This card compares the two ways of reproducing by what each can and cannot do.",
+   "tier": "opt"
   },
   {
    "concept": "When every plant is the same, one disease can take them all",
@@ -308,7 +323,8 @@
     }
    ],
    "art": "Two banana gardens: one with rows of the same plant, all wilting, and one with five different kinds of banana plant where only one kind is wilting.",
-   "context": "This card shows the danger of growing only clones, with the story of the banana the world lost."
+   "context": "This card shows the danger of growing only clones, with the story of the banana the world lost.",
+   "tier": "rec"
   },
   {
    "concept": "Plant breeders use both ways together: a seed to make a new variety, pieces to multiply it",
@@ -323,7 +339,8 @@
    "perspectives": [],
    "one_view": "This is how breeding of these crops is done, and breeders describe it the same way.",
    "art": "A flow picture: two sugarcane flowers joined by an arrow, a tray of many different seedlings, one seedling circled, and then a field of identical canes.",
-   "context": "This card shows how seeds and pieces are used together to make and keep a new crop variety."
+   "context": "This card shows how seeds and pieces are used together to make and keep a new crop variety.",
+   "tier": "opt"
   },
   {
    "concept": "Tissue culture grows thousands of plants from one small shoot tip",
@@ -343,7 +360,8 @@
    ],
    "art": "A row of glass jars on a shelf, each with small green banana shoots on clear jelly, and an inset showing a tiny shoot tip on a fingertip.",
    "context": "This card describes the laboratory form of vegetative reproduction and credits the Delhi scientists who grew plants from pollen.",
-   "one_view": "Tissue culture itself is well tested and agreed. The one view given is a caution about how widely one clone is planted."
+   "one_view": "Tissue culture itself is well tested and agreed. The one view given is a caution about how widely one clone is planted.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings copy themselves too: hydra, aphids, twins and Dolly the sheep",
@@ -358,7 +376,8 @@
    "perspectives": [],
    "one_view": "These examples have all been observed directly, and biologists agree on them.",
    "art": "Four small pictures: a hydra with a bud on the side, an aphid with a line of small daughters, two identical twin children, and a sheep.",
-   "context": "This card looks beyond plants to animals and other beings that make young from one parent."
+   "context": "This card looks beyond plants to animals and other beings that make young from one parent.",
+   "tier": "opt"
   },
   {
    "concept": "Can a line of clones go on for ever? Biologists disagree",
@@ -384,7 +403,8 @@
     }
    ],
    "art": "A long chain of identical plants fading towards the right, with a question mark at the end, beside a single ancient shrub on a hillside.",
-   "context": "This card gives the scientists' argument about whether copying without mixing can last for ever."
+   "context": "This card gives the scientists' argument about whether copying without mixing can last for ever.",
+   "tier": "opt"
   },
   {
    "concept": "What counts as one plant? Biology has no single answer",
@@ -411,7 +431,8 @@
     }
    ],
    "art": "A wide aspen forest with one shared root system drawn underground, beside a banyan with many trunks and an empty space in the middle where the first trunk stood.",
-   "context": "This card asks where one plant ends and another begins, and shows that science has no final answer."
+   "context": "This card asks where one plant ends and another begins, and shows that science has no final answer.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -543,7 +564,7 @@
   "art": [
    "An old woman at a garden gate cutting pieces from a tall hibiscus bush with papaya-coloured flowers, while two children watch.",
    "Two small pots on a balcony, each with a short stick bearing a few new red-brown leaves.",
-   "A balcony wall at dusk with a row of small clay lamps being lit one from the next, and two potted cuttings between them."
+   "A balcony wall at dusk with a row of small clay lamps being lit one from the next, and two potted cuttings of sticks with fresh green leaves between them. Warm light, a railing and a pot."
   ]
  },
  "how_we_found_out": {
@@ -736,7 +757,7 @@
    "term": "Pollen",
    "meaning": "The yellow dust made by the stamens of a flower. It carries the male cells.",
    "example": "The yellow powder on your finger after you touch a hibiscus.",
-   "art": "A fingertip with yellow dust on it."
+   "art": "A fingertip with yellow dust on it beside a hibiscus flower, the powder drawn enlarged in a circle as tiny round grains. A small arrow from the finger to the circle. Label: pollen."
   },
   {
    "term": "Egg cell",
@@ -1603,7 +1624,8 @@
      },
      "parent": "This is one plant and one set of pieces. It cannot say what other plants do. If your bare pieces did root, say so, and ask whether the cut end can sometimes start roots too. Scientists treat a surprise as a new question."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"With a Bud, Without a Bud: which piece can become a plant?\": fresh green bunch of mint from a vegetable seller, 2 clear plastic cups, water, clean knife and a board, ruler in millimetres, hand lens or phone camera with zoom, paper and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1773,7 +1795,8 @@
      },
      "parent": "Pieces that did not sprout may be treated, too young, or too cold. Write down the reason you think, and ask what you would change to test it. A carrot grown from a root usually shows only leaves."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which kitchen pieces wake up? Potato, ginger, onion, garlic and a carrot top\": potato, finger of ginger with a small bud at the tip, onion, garlic clove, carrot with its green top, sweet potato, saucers or small plastic cups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1879,7 +1902,8 @@
      "parent": "Each plantlet has the same genes as the leaf, so it is a clone of the parent plant. If nothing has grown by day 14, wait another week, because cool weather slows this down.",
      "think": "What would happen to all those plantlets if they were planted in separate pots?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A leaf that grows plants: Bryophyllum\": 2 thick Bryophyllum leaves, cocopeat or damp fine soil in a flat plastic box, clear lid or clear polythene bag, spray bottle or a spoon, ruler and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1976,7 +2000,8 @@
      "parent": "Potato, ginger and onion carry buds on their bodies. A carrot grows new leaves only from the top when it is kept in water.",
      "think": "Which would you plant if you wanted a new potato plant, and which part of the carrot is the only one that could grow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which part of the plant is it? Sort the kitchen pieces\": potato, finger of ginger, onion, garlic bulb, carrot with the top still on, clean knife, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2049,7 +2074,8 @@
      "parent": "This links to the card on why a field of identical plants is at risk from one disease. Many kinds is safer, but one kind is easier to grow and sell.",
      "think": "Is it safer to grow many kinds or one? What would you lose by growing many?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the kinds: how many varieties of one fruit?\": notebook and a pencil, fruit stall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2176,7 +2202,8 @@
      },
      "think": "If these two cuttings grew up, would you say they are the same plant, or two plants?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same genes, different lives: money plant cuttings in sun and in shade\": 4 pieces of money plant vine, 4 clear plastic cups, water, ruler and string, notebook and a pencil, bright windowsill and a dim corner of a room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2276,7 +2303,8 @@
     "Make a cloth wick from a water bottle to the cocopeat so that the cocopeat stays damp with no daily watering.",
     "Put some of the pieces in a cup with a small amount of water and some in a deeper cup, and compare."
    ],
-   "your_turn": "Design your own station and test it with three pieces. Draw it and write how many pieces rooted."
+   "your_turn": "Design your own station and test it with three pieces. Draw it and write how many pieces rooted.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The rooting station: get the most cuttings to root in 10 days\": 12 money plant pieces, clear plastic cups, cocopeat, water, ruler and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2372,7 +2400,8 @@
     "Plant a fourth variety, a cheap plant that the disease cannot use, in a strip between blocks.",
     "Plant a different mix each year so that no disease can settle."
    ],
-   "your_turn": "Design your own plan and test it with three starting squares. Write your score and say what you gave up to be safe."
+   "your_turn": "Design your own plan and test it with three starting squares. Write your score and say what you gave up to be safe.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan a farm that one disease cannot empty\": squared paper or a grid drawn by hand, three coloured pencils, 25 small paper slips numbered 1, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -92,7 +92,8 @@
      "explanation": "Measure many properties of a material in turn, such as strength, hardness and how it carries heat. Only the full list tells you what it will do."
     }
    ],
-   "art": "A steel tumbler, a polythene bag and a rubber band, each with a small list of property words beside it."
+   "art": "A steel tumbler, a polythene bag and a rubber band, each with a small list of property words beside it.",
+   "tier": "req"
   },
   {
    "concept": "Why some materials keep water out",
@@ -115,7 +116,8 @@
      "explanation": "Make rain jackets with holes smaller than a water drop but bigger than a puff of vapour. Water cannot get in, yet sweat can get out. A waterproof material may have gaps."
     }
    ],
-   "art": "A close-up drawing: water drops slipping through the gaps between cloth threads, and a drop sitting on a smooth sheet of polythene."
+   "art": "A close-up drawing: water drops slipping through the gaps between cloth threads, and a drop sitting on a smooth sheet of polythene.",
+   "tier": "req"
   },
   {
    "concept": "Transparent, translucent and opaque",
@@ -138,7 +140,8 @@
      "explanation": "See ultraviolet light, which we cannot. A flower that looks plain to us shows patterns to a bee, so what seems opaque or plain depends on the eyes."
     }
    ],
-   "art": "Three panels: a window seen clearly through polythene, a glowing blur through a hanky, and darkness behind foil."
+   "art": "Three panels: a window seen clearly through polythene, a glowing blur through a hanky, and darkness behind foil.",
+   "tier": "rec"
   },
   {
    "concept": "How light gets through solid plastic",
@@ -161,7 +164,8 @@
      "explanation": "Thought light is a stream of tiny particles. Einstein and quantum physics later showed light acts as a wave and as a particle, both."
     }
    ],
-   "art": "Two side-by-side drawings: water stopped on top of a sheet of plastic while light rays pass through it, and water and light both passing through the holes of a steel tea strainer."
+   "art": "Two side-by-side drawings: water stopped on top of a sheet of plastic while light rays pass through it, and water and light both passing through the holes of a steel tea strainer.",
+   "tier": "rec"
   },
   {
    "concept": "Strong and stretchy are different properties",
@@ -184,7 +188,8 @@
      "explanation": "Find that spider silk is both very strong and very stretchy, a rare mix. Spiders make it from protein at room temperature."
     }
    ],
-   "art": "A child pulling a toy car on a thread across the floor, and the same thread crumpled up when pushed."
+   "art": "A child pulling a toy car on a thread across the floor, and the same thread crumpled up when pushed.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -518,7 +523,8 @@
      "think": "Can you think of something else that lets light in but keeps water out?",
      "context": "This is the last step of the light and water test. You compare the polythene and the tea strainer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light and Water: what gets through?\": square of clear polythene, square of kitchen foil, square of old thin cotton cloth, square of newspaper, steel tea strainer, glass tumbler, rubber band that fits round the top of the tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -593,7 +599,8 @@
      ],
      "parent": "Every row is different. Each material has many properties, and its own mix of them."
     }
-   ]
+   ],
+   "art": "Flat-lay: a steel tumbler, a polythene bag, a rubber band and a cotton hanky in a row, and below them a sheet of paper with a grid of four rows and four columns headed see-through, waterproof, stretchy, strong, plus a pencil."
   },
   {
    "id": "a2",
@@ -693,7 +700,8 @@
       "why": "A rope is strong when pulled, so it can lift a bucket. Pushed, it bends, so it cannot hold up a roof from below or push a car."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pull, Not Push: which way is a thread strong?\": piece of cotton thread or string, small toy car, sticky tape, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -779,7 +787,8 @@
      ],
      "parent": "The rubber band was stretched round the bundle. When pencils came out, it shrank back and stayed tight. A thread hardly stretches, so it stays the same length and goes loose. This is why hair bands, waistbands and fruit sellers' bands are stretchy."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tight Bundle: why a hair band holds\": 20 pencils, rubber band, piece of cotton thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -806,67 +815,131 @@
      "items": [
       {
        "f": "A glass tumbler",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear polythene bag",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear plastic water bottle",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spectacles",
-       "b": "See-through, keeps water out"
+       "b": "See-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tea strainer",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito net",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An atta sieve",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An onion net bag",
-       "b": "See-through, lets water through. Its holes let both through."
+       "b": "See-through, lets water through. Its holes let both through.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel plate",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen foil",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A black umbrella",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber chappal",
-       "b": "Not see-through, keeps water out"
+       "b": "Not see-through, keeps water out",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Newspaper",
-       "b": "Not see-through, lets water through"
+       "b": "Not see-through, lets water through",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Not see-through, lets water through"
+       "b": "Not see-through, lets water through",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kitchen sponge",
-       "b": "Not see-through, lets water through"
+       "b": "Not see-through, lets water through",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot (matka)",
-       "b": "Not see-through, lets water through, very slowly. That is how a matka keeps water cool."
+       "b": "Not see-through, lets water through, very slowly. That is how a matka keeps water cool.",
+       "img": {
+        "src": "media/cards/properties-L2-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1142,7 +1215,8 @@
      "say": "Look at the dots to see where the water came in. What one thing will you change?",
      "kid": "Change one thing. Test again."
     }
-   ]
+   ],
+   "art": "Flat-lay: an open shoebox with a window cut in its lid, a sheet of paper with sketch pen dots as the floor, clear polythene, foil, a mosquito net piece and a tea strainer, sticky tape, scissors, a teaspoon, a cup of water and a tray."
   }
  ],
  "worksheets": [

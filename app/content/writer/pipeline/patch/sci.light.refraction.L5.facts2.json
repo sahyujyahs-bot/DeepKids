@@ -1,0 +1,41 @@
+{
+ "unit": "sci.light.refraction.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.30.example",
+   "value": "Rice flour is mostly starch grains. Under a strong microscope the starch grains of rice have an angular outline."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Salt grains usually look like tiny cubes. Rice flour usually looks like rough bits of different sizes. A hair looks like a thick rod with a rough edge."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.ask.0.good",
+   "value": [
+    "The salt grains had flat sides and corners.",
+    "The rice flour was rough bits of different sizes."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Water Lens Rule Test: real focus distances for common Indian water bottles and jars. The ray trace and ball-lens sum give a paraxial focus at half the width and nearer for wide beams, so 'a third to a half' is a fair range. Check with three smooth real bottles.",
+    "A water drop on a plastic sheet really shows newspaper photo dots, and the small drop magnifies more. A drop on a 5 millimetre hole should give about 5 to 10 times. Two magnifiers should make a usable but blurry telescope.",
+    "What rice flour looks like under a water drop and under a Foldscope: single rice starch grains are only a few thousandths of a millimetre across, so the lesson now says only that the flour looks like rough bits and that starch grains look angular under a strong microscope. The drawing notes still show angular grains. Check with a real Foldscope.",
+    "Eye: about 60 dioptres in all, cornea about 40; focusing range by age: textbook figures, not on the pages fetched.",
+    "Rose 2008 and the Guangzhou trial of 2015 (40 minutes outdoors); Gislen's training study (about a month of practice); how seals and penguins see in air and water; Oettler 2013; Schuergers 2016 (cell size, focused spot, movement away from the spot); Lynnerup 2008; Clarkson and Levi-Setti 1975; Foucault 1850: citations standard, papers not fetched.",
+    "Sushruta Samhita's cataract operation as described; the Sanskrit words mriga-trishna and gandharva-nagara; the Nyaya and Advaita accounts of the mirage; Chandogya Upanishad 6.12 and Zhuangzi chapter 17 (marked as paraphrase): needs a reader of the text.",
+    "A standard plastic lens after cataract surgery gives clear far sight and needs reading spectacles for near (usual, but depends on the lens chosen)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 36 confirmed, 0 corrected, 3 softened, 7 left."
+  }
+ ]
+}

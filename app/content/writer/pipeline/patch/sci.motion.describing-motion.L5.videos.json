@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.describing-motion.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Distance vs Time Graphs explained (GCSE Physics)",
+    "channel": "Cognito",
+    "mins": 4,
+    "youtube": "RM02SnuJ0MY",
+    "why": "To see how the slope of a distance-time graph shows speed, and a flat line shows rest."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Galileo used Odd Numbers to prove that Aristotle was wrong",
+    "channel": "IQ Labs",
+    "mins": 4,
+    "youtube": "6nvSYiK2Odg",
+    "why": "To see how Galileo's rolling balls covered 1, 3, 5 and 7 parts in equal times."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What is Zeno's Dichotomy Paradox? - Colm Kelleher",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "EfqVnj-sgcc",
+    "why": "To meet Zeno's puzzle about halving a journey, and the sums that close in on a limit."
+   }
+  }
+ ]
+}

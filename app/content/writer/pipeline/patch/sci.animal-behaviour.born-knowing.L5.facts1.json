@@ -1,0 +1,20 @@
+{
+ "unit": "sci.animal-behaviour.born-knowing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Bhagavata Purana 7.7 (Prahlada) and the Abhimanyu story; Tirukkural 396; Bhagavad Gita 3.33; Yoga Sutras 2.42; Nidana Samyutta: chapter and verse numbers match standard references but the paraphrases need a reader of the text.",
+    "Home trials still to run: the Wristband Test and the Repeat-and-Change Test (ratings should fall within ten minutes for most people, the knot or new spot should bring the feeling back, and the control rise should be small; the rounds in e2 may show no fall in only 12 taps)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 18 confirmed, 0 corrected, 0 softened, 2 left. Confirmed: Arnold's coastal and inland garter snakes with crosses in between (Evolution 1981), Giurfa 1995, Simion 2002, Fantz late 1950s, William James 1890, Tinbergen 1948 and Schleidt 1960, Drent and Dingemanse 2002, Rosenzweig and Diamond, Levi and Hess, Nicaraguan Sign Language (Managua schools from 1977, about 50 children then 100 by 1979), Plato's Meno, sea turtle, spider and rooting examples, guide dog breeding and amblyopia treatment. Videos: the two blank slots stay blank; the prenatal video is human babies only by title."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

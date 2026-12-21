@@ -109,7 +109,8 @@
     "A giraffe and you both have 7 bones in the neck. The giraffe's neck bones are just much longer."
    ],
    "perspectives": [],
-   "art": "A side view of a person's backbone, a curving chain of small bones from the skull to the hips, with soft pads between them."
+   "art": "A side view of a person's backbone, a curving chain of small bones from the skull to the hips, with soft pads between them.",
+   "tier": "req"
   },
   {
    "concept": "Vertebrates and invertebrates",
@@ -122,7 +123,8 @@
     "Invertebrates: an ant, a prawn, a crab, a snail, an earthworm, a butterfly."
    ],
    "perspectives": [],
-   "art": "A crow and a cat on one side with their backbones drawn as dotted lines, and an ant and a prawn on the other side with no backbone."
+   "art": "A crow and a cat on one side with their backbones drawn as dotted lines, and an ant and a prawn on the other side with no backbone.",
+   "tier": "req"
   },
   {
    "concept": "Fish",
@@ -137,7 +139,8 @@
     "A shark, who is a fish too."
    ],
    "perspectives": [],
-   "art": "A silver sardine with labels pointing to the gill flap, the fins, the scales and the tail."
+   "art": "A silver sardine with labels pointing to the gill flap, the fins, the scales and the tail.",
+   "tier": "rec"
   },
   {
    "concept": "Amphibians",
@@ -152,7 +155,8 @@
     "A caecilian, who looks like a big earthworm but has a backbone."
    ],
    "perspectives": [],
-   "art": "A row: frog eggs in jelly, a tadpole, a tadpole with back legs, a young frog with a short tail, and a grown frog."
+   "art": "A row: frog eggs in jelly, a tadpole, a tadpole with back legs, a young frog with a short tail, and a grown frog.",
+   "tier": "rec"
   },
   {
    "concept": "Reptiles",
@@ -167,7 +171,8 @@
     "The mugger crocodile in rivers and lakes."
    ],
    "perspectives": [],
-   "art": "A mother olive ridley turtle digging a nest in the sand of a beach at night."
+   "art": "A mother olive ridley turtle digging a nest in the sand of a beach at night.",
+   "tier": "rec"
   },
   {
    "concept": "Birds",
@@ -182,7 +187,8 @@
     "A peacock, India's national bird."
    ],
    "perspectives": [],
-   "art": "A crow on a window ledge with labels on the feathers, beak, wing and two legs."
+   "art": "A crow on a window ledge with labels on the feathers, beak, wing and two legs.",
+   "tier": "opt"
   },
   {
    "concept": "Mammals",
@@ -197,7 +203,8 @@
     "You."
    ],
    "perspectives": [],
-   "art": "A mother goat feeding her kid, next to a mother holding her baby."
+   "art": "A mother goat feeding her kid, next to a mother holding her baby.",
+   "tier": "rec"
   },
   {
    "concept": "Tricky animals: check more than one clue",
@@ -213,7 +220,8 @@
     "Flying lizard of the Western Ghats: glides on skin flaps, but a reptile."
    ],
    "perspectives": [],
-   "art": "An Indian pangolin walking, with big brown scales, and a baby pangolin riding on her tail."
+   "art": "An Indian pangolin walking, with big brown scales, and a baby pangolin riding on her tail.",
+   "tier": "req"
   },
   {
    "concept": "Are there really five groups?",
@@ -234,7 +242,8 @@
      "explanation": "A group should hold animals who are related to each other. Birds and crocodiles came from the same ancestors, so birds belong inside the reptile family. In the same way, the word 'fish' covers several different families, so it does not name one true group."
     }
    ],
-   "art": "A simple family tree with branches ending in a shark, a sardine, a frog, a lizard, a crocodile, a bird and a cow."
+   "art": "A simple family tree with branches ending in a shark, a sardine, a frog, a lizard, a crocodile, a bird and a cow.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -514,7 +523,8 @@
       "why": "In the Bendy Backbone test, more pieces made a rounder curve. A snake has a few hundred vertebrae, so a snake can coil tightly. If you chose 'no bones', remember that snakes are vertebrates: they have a backbone."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bendy Backbone: how many pieces does a backbone need to bend?\": paper or plastic drinking straw, piece of wool or thick thread, little sticky tape, steel tumbler, children's scissors, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -652,7 +662,8 @@
       "why": "Only mammal mothers make milk. Lizards also live on land and have four legs, so those clues cannot tell a pangolin from a lizard."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clue Test: which clue sorts animals into their groups?\": 18 small pieces of paper, crayons or sketch pens in blue, 5 sheets of old paper or newspaper, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -712,7 +723,8 @@
      ],
      "parent": "Most children feel 10 to 20 bumps. The backbone has 33 vertebrae in all, but some are hard to feel. The bumps stand out more when the back bends, because the bones tilt apart a little."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find Your Own Backbone\": grown-up or an older child. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -784,7 +796,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seven Neck Bones: a paper chain giraffe and you\": strips of old newspaper or paper, glue or sticky tape, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -847,7 +860,8 @@
      ],
      "parent": "Most fish have a few dozen vertebrae. A child may lose count, and that is fine. The thin bones sticking out are ribs and spines that held the fish's muscles and fins."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Real Fish Backbone (if your family eats fish)\": cooked fish with the bones still in, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -907,7 +921,8 @@
      ],
      "parent": "Let your child choose the animals. Help with the writing if needed. Keep the hand chart on the wall to look at."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Hand of Five: a five-finger chart\": sheet of paper, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1352,7 +1367,8 @@
      ],
      "wait": "Cover the five animals with a damp cloth overnight, so the dough stays soft for pressing scales."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Dough Animals on One Backbone\": ball of atta dough, drinking straws, wool or thread, pen cap, few scraps of paper, few strands of wool. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1427,7 +1443,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Backbone That Bends and Stands Up\": 8 short straw pieces, wool or thread, 2 or 3 rubber bands, sticky tape, small pieces of eraser, one-rupee coin, steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2104,16 +2121,16 @@
  ],
  "jokes": [
   {
-   "j": "Why did the snake never lose an argument?",
-   "a": "Because they had a few hundred bones to back them up!"
+   "j": "Why does a snake never say, 'Only my back hurts'?",
+   "a": "She is nearly all back!"
   },
   {
    "j": "What do you call a fish with no eyes?",
    "a": "A fsh!"
   },
   {
-   "j": "Why are frogs so happy in the monsoon?",
-   "a": "They just love to croak about the rain!"
+   "j": "Why does the frog never show her baby photos?",
+   "a": "She had a tail and no legs. Nobody believes it is her!"
   },
   {
    "j": "What did the backbone say to the vertebra?",
@@ -2124,16 +2141,16 @@
    "a": "The fish, because they have so many scales!"
   },
   {
-   "j": "Why did the bat go to the bird party?",
-   "a": "Nobody checked for feathers at the door!"
+   "j": "Why was the bat sent home from bird school?",
+   "a": "He had fur, no feathers, and he kept asking for milk."
   },
   {
-   "j": "What do you call a turtle who takes photos?",
-   "a": "A snapping turtle!"
+   "j": "A cow, a bat, a whale and you are all mammals. What did all your mothers say?",
+   "a": "Finish your milk!"
   },
   {
-   "j": "Why did the giraffe count their neck bones?",
-   "a": "To check they had just seven, like everyone else!"
+   "j": "If my backbone were one long bone, what could I never do?",
+   "a": "Bend down and hide under the bed at bath time!"
   }
  ],
  "maths": [

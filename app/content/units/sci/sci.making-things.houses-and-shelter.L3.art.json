@@ -47,6 +47,10 @@
   "src": "media/img/sci.making-things.houses-and-shelter.L3/flow.a5.webp",
   "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist"
  },
+ "flow.a6": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/flow.a6.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/flow.c1.webp",
   "drawn": true
@@ -67,6 +71,10 @@
   "src": "media/img/sci.making-things.houses-and-shelter.L3/flow.e3.webp",
   "drawn": true
  },
+ "flow.old1": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/flow.old1.webp",
+  "drawn": true
+ },
  "flow.p1": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/flow.p1.webp",
   "drawn": true
@@ -74,6 +82,10 @@
  "intro": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.a1.0.webp",
@@ -183,6 +195,14 @@
   "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.g2.1.webp",
   "drawn": true
  },
+ "setup.old1.0": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.old1.0.webp",
+  "drawn": true
+ },
+ "setup.old1.2": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.old1.2.webp",
+  "drawn": true
+ },
  "setup.p1.0": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.p1.0.webp",
   "drawn": true
@@ -193,6 +213,10 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/setup.p1.2.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/story.2.webp",
   "drawn": true
  },
  "summary": {
@@ -213,6 +237,22 @@
  },
  "term.11": {
   "src": "media/img/sci.making-things.houses-and-shelter.L3/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.making-things.houses-and-shelter.L3/term.15.webp",
   "drawn": true
  },
  "term.2": {

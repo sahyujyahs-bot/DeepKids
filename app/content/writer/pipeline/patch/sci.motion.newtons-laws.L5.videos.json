@@ -1,0 +1,38 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "STEMonstrations: Newton's Third Law of Motion",
+    "channel": "NASA Johnson",
+    "mins": 3,
+    "youtube": "dCF--YOjiOw",
+    "why": "To see a push and a push back shown with real objects, in a clear NASA demonstration."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Make a Balloon Rocket",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "KMX7zgaLC0w",
+    "why": "To see a balloon shoot forward as the air rushes out of its neck."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Newton's 3 Laws of Motion! Science For Kids",
+    "channel": "National Science Foundation News",
+    "mins": 3,
+    "youtube": "WSDcYUrGODE",
+    "why": "To see all three of Newton's laws in one short video, with the third law as a push and a push back."
+   }
+  }
+ ]
+}

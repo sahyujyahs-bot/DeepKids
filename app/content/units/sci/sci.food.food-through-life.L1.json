@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That food changes with age is seen in every family and in many animals. The reasons, and the arguments about them, come in the cards that follow.",
    "art": "One long table with a baby, a child, a grown-up and an old person in a row, each with a different plate.",
-   "context": "This card states the puzzle of the whole lesson: one family, many kinds of food."
+   "context": "This card states the puzzle of the whole lesson: one family, many kinds of food.",
+   "tier": "opt"
   },
   {
    "concept": "A new baby has no teeth and a stomach about the size of a marble",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "That a newborn's stomach is small and feeds are frequent is agreed. The exact size is an estimate, and some newer studies find it a little larger.",
    "art": "A marble, a ber fruit and a hen's egg in a row, labelled day 1, day 3 and day 10, beside a sleeping newborn.",
-   "context": "This card explains why a new baby's food must be liquid and given many times a day."
+   "context": "This card explains why a new baby's food must be liquid and given many times a day.",
+   "tier": "req"
   },
   {
    "concept": "Mother's milk is made inside the mother's body, from her own food and blood",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "What milk is made of, and where it is made, has been measured many times. Views differ on what to do when mother's milk is not there, and that has its own card.",
    "art": "A mother feeding a baby, with a small zoom-in circle showing round cells drawing from a red blood tube and letting out white drops.",
-   "context": "This card says what milk is and where it comes from."
+   "context": "This card says what milk is and where it comes from.",
+   "tier": "req"
   },
   {
    "concept": "The first milk is thick and yellow, and milk keeps changing as the baby grows",
@@ -90,7 +93,8 @@
     }
    ],
    "art": "Two small steel cups side by side, one with a little thick yellow milk and one filled with thinner white milk, labelled day 1 and day 10.",
-   "context": "This card shows that milk is not one fixed food, and tells of a custom that changed when people learned what the first milk holds."
+   "context": "This card shows that milk is not one fixed food, and tells of a custom that changed when people learned what the first milk holds.",
+   "tier": "opt"
   },
   {
    "concept": "Mother's milk carries protection, and food for friendly bacteria",
@@ -112,7 +116,8 @@
     }
    ],
    "art": "A zoom-in of a baby's gut drawn as a soft pink tunnel, with Y-shaped antibodies holding germs and small friendly bacteria eating chains of sugar beads.",
-   "context": "This card shows that milk does more than fill a stomach."
+   "context": "This card shows that milk does more than fill a stomach.",
+   "tier": "req"
   },
   {
    "concept": "Every mammal makes milk, and each kind of milk fits that animal's baby",
@@ -136,7 +141,8 @@
     }
    ],
    "art": "A seal pup on ice, a whale calf, a human baby and a pair of pigeons with a chick, each with a small glass showing how thick that milk is.",
-   "context": "This card places human milk among the milks of other animals, and shows that fathers feed babies too in some species."
+   "context": "This card places human milk among the milks of other animals, and shows that fathers feed babies too in some species.",
+   "tier": "opt"
   },
   {
    "concept": "When a mother's milk is not there, babies are fed in other ways",
@@ -162,7 +168,11 @@
     }
    ],
    "art": "A father feeding a baby from a small steel paladai cup, and beside them a row of labelled bottles in a hospital milk bank fridge.",
-   "context": "This card shows that there is more than one honest way to feed a baby, and what each needs to be safe."
+   "context": "This card shows that there is more than one honest way to feed a baby, and what each needs to be safe.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "At about six months a baby is ready for the first soft foods",
@@ -188,7 +198,8 @@
     }
    ],
    "art": "A baby sitting in a parent's lap, mouth open for a spoon of mashed rice, with family members watching and a banana leaf of small dishes in front.",
-   "context": "This card gives the three body changes that make six months the usual time for first foods."
+   "context": "This card gives the three body changes that make six months the usual time for first foods.",
+   "tier": "req"
   },
   {
    "concept": "First foods are soft, mashed and local: ragi, rice, dal and banana",
@@ -203,7 +214,8 @@
    "perspectives": [],
    "one_view": "These are the foods families use. They differ by place, and all of them meet the same needs: soft, rich and easy to digest.",
    "art": "A map of India with small bowls placed on it: ragi porridge in the south, banana porridge in Kerala, khichdi in the west, rice and payesh in Bengal.",
-   "context": "This card shows what first foods are, with examples from many parts of India and beyond."
+   "context": "This card shows what first foods are, with examples from many parts of India and beyond.",
+   "tier": "req"
   },
   {
    "concept": "Spoon-fed mash or the baby's own hands? Parents and scientists compare two ways",
@@ -230,7 +242,8 @@
     }
    ],
    "art": "Two high stools side by side: on one, a parent's hand offers a spoon of mash, and on the other a baby grips a stick of steamed carrot.",
-   "context": "This card gives a present-day debate about how to give first foods, with what a careful trial found."
+   "context": "This card gives a present-day debate about how to give first foods, with what a careful trial found.",
+   "tier": "opt"
   },
   {
    "concept": "Doctors once said to keep peanuts away from babies, and then the advice turned round",
@@ -253,7 +266,8 @@
     }
    ],
    "art": "A calendar page turning from the year 2000, with a crossed-out peanut, to 2015, with a spoon of smooth peanut paste going into porridge.",
-   "context": "This card shows medical advice about babies' food being tested, found wrong and changed."
+   "context": "This card shows medical advice about babies' food being tested, found wrong and changed.",
+   "tier": "opt"
   },
   {
    "concept": "Teeth arrive one by one, and food gets harder as they come",
@@ -268,7 +282,8 @@
    "perspectives": [],
    "one_view": "The order and timing of teeth are well measured, with small differences from child to child.",
    "art": "A row of four smiling mouths: no teeth, two bottom teeth, a full set of small teeth, and a six-year-old's grin with a gap.",
-   "context": "This card links what a child can eat to the teeth the child has."
+   "context": "This card links what a child can eat to the teeth the child has.",
+   "tier": "rec"
   },
   {
    "concept": "A growing child is building a new body out of food",
@@ -291,7 +306,8 @@
     }
    ],
    "art": "A child standing against a door frame with two pencil marks a hand-width apart, and a faint stream of small food pictures flowing into the gap.",
-   "context": "This card explains why children eat so much for their size."
+   "context": "This card explains why children eat so much for their size.",
+   "tier": "req"
   },
   {
    "concept": "Grown-ups have stopped getting taller, but their bodies are rebuilt all the time",
@@ -306,7 +322,8 @@
    "perspectives": [],
    "one_view": "The renewal of body parts has been measured by following marked atoms and cells. The debated question is why renewal slows with age, which has its own card.",
    "art": "A grown-up drawn in outline, with small circular arrows on the skin, the gut and the blood to show renewal.",
-   "context": "This card explains why a body that has finished growing still needs building food."
+   "context": "This card explains why a body that has finished growing still needs building food.",
+   "tier": "opt"
   },
   {
    "concept": "Most adult mammals cannot digest milk, and many people cannot either",
@@ -329,7 +346,8 @@
     }
    ],
    "art": "A calf walking away from the mother cow towards grass, and beside them a steel tumbler of milk and a clay pot of curd.",
-   "context": "This card shows that milk is a food for one stage of life, and that people differ in how long they can use it."
+   "context": "This card shows that milk is a food for one stage of life, and that people differ in how long they can use it.",
+   "tier": "opt"
   },
   {
    "concept": "In old age chewing, tasting and feeling thirsty all become weaker",
@@ -344,7 +362,8 @@
    "perspectives": [],
    "one_view": "These changes are measured in studies of ageing, and they vary a great deal from one person to another.",
    "art": "An old woman with a kind, lined face eating soft idli soaked in sambar, a glass of water placed within her reach by a child.",
-   "context": "This card gives the body changes behind soft food for the old."
+   "context": "This card gives the body changes behind soft food for the old.",
+   "tier": "rec"
   },
   {
    "concept": "Soft food for an old person must still be rich food",
@@ -370,7 +389,11 @@
     }
    ],
    "art": "Two bowls of kanji that look the same from above, with a side view showing one is plain rice water and the other has dal, greens and a spoon of curd.",
-   "context": "This card pushes against the idea that old people need little, and shows where scientists disagree."
+   "context": "This card pushes against the idea that old people need little, and shows where scientists disagree.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Why do human grandmothers live so long? One answer is: to feed grandchildren",
@@ -397,7 +420,8 @@
     }
    ],
    "art": "A grandmother of the Hadza people digging a root with a pointed stick while a small child waits beside her, and in a corner an old orca leading younger ones.",
-   "context": "This card turns the usual picture round: old people are fed by the young, and they may also be why the young were fed."
+   "context": "This card turns the usual picture round: old people are fed by the young, and they may also be why the young were fed.",
+   "tier": "opt"
   },
   {
    "concept": "A sick body often wants light food, and scientists ask if it should be given more or less",
@@ -427,7 +451,11 @@
     }
    ],
    "art": "A child in bed with a cloth on the forehead, and beside the bed a tray with a bowl of rasam rice, a banana and a glass of water.",
-   "context": "This card names foods for the sick and shows that the reason a sick body refuses food is still argued over."
+   "context": "This card names foods for the sick and shows that the reason a sick body refuses food is still argued over.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Water with a little sugar and salt saves the lives of people with bad loose motions",
@@ -449,7 +477,8 @@
     }
    ],
    "art": "A one-litre steel jug of water with six small spoons of sugar and half a spoon of salt drawn beside it, and a parent giving a child sips from a tumbler.",
-   "context": "This card gives the one food for the sick that every family should know how to make, and credits the Indian doctors behind it."
+   "context": "This card gives the one food for the sick that every family should know how to make, and credits the Indian doctors behind it.",
+   "tier": "rec"
   },
   {
    "concept": "Why do bodies grow old at all? Nobody knows for certain",
@@ -476,7 +505,8 @@
     }
    ],
    "art": "A mouse, an elephant, a Greenland shark and a tiny hydra on a line, each with a number of years above, and a question mark over the hydra.",
-   "context": "This card says honestly that science has not settled why bodies age, which is the reason old people need different food at all."
+   "context": "This card says honestly that science has not settled why bodies age, which is the reason old people need different food at all.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1280,7 +1310,8 @@
      "think": "This test shows what is soft. It does not show if the food is full of goodness. Does a soft food always have enough goodness in it? How would you find out?",
      "parent": "Say honestly what the test cannot tell us. It tests chewing only. Many old people have strong teeth, and a very soft food can still be thin in goodness. Scientists who study old people's meals ask both questions."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a ripe banana, cooked rice, a plain idli, a small piece of idli in a katori of sambar, a plain biscuit, a raw carrot and three soft cooked carrot slices on a plate."
   }
  ],
  "activities": [
@@ -1376,7 +1407,8 @@
      "think": "Why do you think the sugar is in the drink, if it is for a sick tummy?",
      "parent": "Say the real reason if your child asks. The sugar is there to help the salt and water get in. It is not a treat. Use the mixed ORS the same day, and make a fresh jug for the next day."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a jug that holds one litre, a steel tumbler, sugar and salt, a spoon and a flat-edged knife, and a bottle of boiled and cooled water."
   },
   {
    "id": "a2",
@@ -1455,7 +1487,8 @@
      "think": "If you were to give a first food to a baby, what would you choose, and why?",
      "parent": "Different families will give very different answers. That is the point. There is no best first food, only foods that are soft and local."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with crayons, a drawn bottle, a bowl of dal, and a simple drawn question mark for the first food."
   },
   {
    "id": "a3",
@@ -1543,7 +1576,8 @@
      "think": "Why is milk, which is a liquid that needs no chewing, the right food for a stomach this small?",
      "parent": "Tell your child plainly that this is why a new baby asks for milk so often. Mother's milk is made in small amounts at first, which fits."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a clean teaspoon, a small steel katori, a tumbler of water, a marble, a hen's egg and a large steel bowl lined up from small to large."
   },
   {
    "id": "a4",
@@ -1640,7 +1674,8 @@
      "think": "Soft food is easy to eat. What else must it have for an old person?",
      "parent": "Old muscles need feeding and using, so a small bowl must carry a lot. Stir in dal, egg or curd, or ground nuts cooked soft."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a large pot with a lid, a katori of rice, a katori of cooked dal, a small pinch of salt and a spoon of ghee, two steel katoris."
   },
   {
    "id": "a5",
@@ -1721,7 +1756,8 @@
      "think": "If your front teeth were gone, how would eating an apple change?",
      "parent": "Chewing makes food small and mixes it with saliva, so the stomach has less work to do. Use a soft food. Do not give hard pieces to a child who has a wobbly tooth."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a hand mirror, a plain idli, a tumbler of water, a paper and a pencil, and a drawn picture of front cutting and back grinding teeth."
   }
  ],
  "projects": [
@@ -1824,7 +1860,8 @@
      "think": "A grown-up has stopped getting taller. So why does a grown-up still eat so much?",
      "parent": "The marks of the grown-up stay together. The grown-up's food goes to energy and to repair. Say this plainly if your child asks."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a pencil, a strip of masking tape stuck on a door frame, and a flat hard-cover book resting at the top of a ruler line."
   },
   {
    "id": "p2",
@@ -1974,7 +2011,8 @@
      "think": "Is there a baby in the notebook who feeds themselves?",
      "parent": "Many baby animals find their own food soon after birth, and many are fed for a long time. Ask what humans do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who feeds whom: a week of looking at baby animals\": notebook or four folded sheets of paper, crayons or a pencil, picture book or a phone with pictures of baby animals. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1995,99 +2033,195 @@
      "items": [
       {
        "f": "Mashed ripe banana",
-       "b": "All three mats. It is soft enough for a baby, a child and an elder with few teeth."
+       "b": "All three mats. It is soft enough for a baby, a child and an elder with few teeth.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Smooth ragi porridge",
-       "b": "All three mats. It is soft, and ragi has iron and calcium."
+       "b": "All three mats. It is soft, and ragi has iron and calcium.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Khichdi cooked very soft, with ghee",
-       "b": "All three mats. Rice and dal cooked soft need no teeth."
+       "b": "All three mats. Rice and dal cooked soft need no teeth.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Idli soaked in warm dal, then mashed",
-       "b": "All three mats. Soaking and mashing make it paste."
+       "b": "All three mats. Soaking and mashing make it paste.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd rice, mashed",
-       "b": "All three mats. It is soft and gentle on the tummy."
+       "b": "All three mats. It is soft and gentle on the tummy.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thick kanji with dal stirred in",
-       "b": "All three mats. It is soft and has body-building food in it."
+       "b": "All three mats. It is soft and has body-building food in it.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mashed boiled potato",
-       "b": "All three mats. It is soft and easy to swallow."
+       "b": "All three mats. It is soft and easy to swallow.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soft cooked pumpkin, mashed",
-       "b": "All three mats. Cooking makes it soft."
+       "b": "All three mats. Cooking makes it soft.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mashed boiled egg",
-       "b": "All three mats, for people who eat eggs. It is soft and full of body-building food."
+       "b": "All three mats, for people who eat eggs. It is soft and full of body-building food.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ripe papaya in soft pieces",
-       "b": "Child and elder. A baby gets this fruit mashed, not in pieces."
+       "b": "Child and elder. A baby gets this fruit mashed, not in pieces.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw carrot in thin sticks",
-       "b": "Child mat only. A baby has no teeth, and an elder with few teeth cannot crush a raw carrot."
+       "b": "Child mat only. A baby has no teeth, and an elder with few teeth cannot crush a raw carrot.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw apple, a big bite",
-       "b": "Child mat. An elder with strong teeth can have it too. Both answers are worth defending."
+       "b": "Child mat. An elder with strong teeth can have it too. Both answers are worth defending.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Crunchy murukku",
-       "b": "Child mat. Some elders with strong teeth enjoy it. Both answers are worth defending."
+       "b": "Child mat. Some elders with strong teeth enjoy it. Both answers are worth defending.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crisp papad",
-       "b": "Child mat. An elder may soften it in dal, and then it goes on more mats."
+       "b": "Child mat. An elder may soften it in dal, and then it goes on more mats.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry chapati torn in pieces",
-       "b": "Child mat. Soaked in dal or curd, it can go on the other mats too."
+       "b": "Child mat. Soaked in dal or curd, it can go on the other mats too.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chapati soaked in warm dal",
-       "b": "All three mats once it is mashed. Soaking makes it soft."
+       "b": "All three mats once it is mashed. Soaking makes it soft.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stick of sugarcane to chew",
-       "b": "Child mat only. Sugarcane is hard and stringy, so a baby and an elder with few teeth cannot chew the stick."
+       "b": "Child mat only. Sugarcane is hard and stringy, so a baby and an elder with few teeth cannot chew the stick.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey stirred into porridge",
-       "b": "Child and elder mats. Never for a baby under one year, because honey can carry a germ a baby's gut cannot stop."
+       "b": "Child and elder mats. Never for a baby under one year, because honey can carry a germ a baby's gut cannot stop.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tender coconut water",
-       "b": "Child and elder mats. A young baby gets milk only."
+       "b": "Child and elder mats. A young baby gets milk only.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sattu drink, stirred in water",
-       "b": "Child and elder mats. It is full of body-building food. A baby of seven months does not start with this drink."
+       "b": "Child and elder mats. It is full of body-building food. A baby of seven months does not start with this drink.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warm ragi malt, thin",
-       "b": "Child and elder mats. It is a good drink, but too thin to be a baby's first food."
+       "b": "Child and elder mats. It is a good drink, but too thin to be a baby's first food.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "ORS drink for loose motions",
-       "b": "All three mats. A sick person of any age needs sips of ORS. A baby gets ORS only as a doctor or health worker advises, and milk feeds go on."
+       "b": "All three mats. A sick person of any age needs sips of ORS. A baby gets ORS only as a doctor or health worker advises, and milk feeds go on.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soft moong dal, cooked until it melts",
-       "b": "All three mats. It is soft and has body-building food."
+       "b": "All three mats. It is soft and has body-building food.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiled and mashed sweet potato",
-       "b": "All three mats. It is soft and sweet."
+       "b": "All three mats. It is soft and sweet.",
+       "img": {
+        "src": "media/cards/food-through-life-L1-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -2370,7 +2504,8 @@
      "think": "Is there more than one good way to make a bowl for an elder?",
      "parent": "There is no single right set of three bowls. Different families will make very different ones."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One pot, three bowls: a family meal for everyone\": pot of cooked khichdi, three steel katoris, fork, curd, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2449,7 +2584,8 @@
      "think": "Is a reminder that the elder helps design better than one we make for them?",
      "parent": "The best reminders respect the person. If you can, ask an elder what would feel good to them."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a steel tumbler, a coloured string tied round it as a mark, a paper with a pencil, a roll of tape."
   }
  ],
  "worksheets": [
@@ -3030,7 +3166,8 @@
    ],
    "a": 1,
    "why": "Formula is made to be close to human milk. Plain cow's milk is made for a calf, and is not right for a young baby.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -3078,7 +3215,8 @@
    ],
    "a": 2,
    "why": "Soft only means easy to eat. Old muscles need body-building food as much as before. Dal, egg or curd makes a small bowl rich.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -3114,7 +3252,8 @@
    ],
    "a": 1,
    "why": "Light foods like kanji and khichdi are easy to digest. A sick person must keep drinking. Scientists still argue about how much food is best.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

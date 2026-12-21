@@ -73,7 +73,7 @@
    "term": "Diffusion",
    "meaning": "Diffusion is tiny pieces of something spreading out by themselves, from where there are many to where there are few. Nobody has to stir it.",
    "example": "When someone fries onions in the kitchen, the smell reaches the next room without any wind. Tiny bits of smell spread out by themselves.",
-   "art": "A kitchen with onion smell dots spreading from the pan into the next room."
+   "art": "A kitchen with a pan on the stove giving off small dots of onion smell, spreading from many dots at the pan to fewer dots through the door into the next room, with a small label diffusion. Bright and simple."
   }
  ],
  "explanations": [
@@ -90,7 +90,8 @@
     "Steel tumblers stacked one inside another"
    ],
    "perspectives": [],
-   "art": "On the left, a neat kolam of loops around five rows of dots. On the right, a heap of rajma beans scattered on a plate."
+   "art": "On the left, a neat kolam of loops around five rows of dots. On the right, a heap of rajma beans scattered on a plate.",
+   "tier": "req"
   },
   {
    "concept": "Why a falling leaf never lands in the same place twice",
@@ -105,7 +106,8 @@
     "A sheet of newspaper sliding off a table and gliding across the floor"
    ],
    "perspectives": [],
-   "art": "Two paths from the same hand: a short straight line for the paper ball, and a long zig-zag for the flat paper leaf, each ending at a cross on the floor."
+   "art": "Two paths from the same hand: a short straight line for the paper ball, and a long zig-zag for the flat paper leaf, each ending at a cross on the floor.",
+   "tier": "req"
   },
   {
    "concept": "Why no two splashes are the same",
@@ -120,7 +122,8 @@
     "Milk splashing as it is poured into a tumbler"
    ],
    "perspectives": [],
-   "art": "Four splash prints in yellow on white paper, each a round middle with little dots around it, all a different shape."
+   "art": "Four splash prints in yellow on white paper, each a round middle with little dots around it, all a different shape.",
+   "tier": "rec"
   },
   {
    "concept": "Messy things still follow rules",
@@ -135,7 +138,8 @@
     "Smoke curling up from an agarbatti"
    ],
    "perspectives": [],
-   "art": "A falling paper leaf with two small arrows on it: one pointing down marked gravity, and one pointing up marked air."
+   "art": "A falling paper leaf with two small arrows on it: one pointing down marked gravity, and one pointing up marked air.",
+   "tier": "rec"
   },
   {
    "concept": "Is anything truly random?",
@@ -161,7 +165,8 @@
      "explanation": "They say that even the tiniest particles may follow hidden rules that we have not found yet. Nobody has settled this."
     }
    ],
-   "art": "A girl looking at a falling leaf through a magnifying glass, with a question mark beside her."
+   "art": "A girl looking at a falling leaf through a magnifying glass, with a question mark beside her.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -468,7 +473,8 @@
      },
      "parent": "A strong answer uses the crosses as evidence: the red ones are bunched, the blue ones are spread out. Then it gives a reason about the shape and the air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Leaf Test: where will it land?\": two sheets of newspaper, one sheet of notebook paper or printer paper, steel plate, two crayons or sketch pens of different colours, pencil and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -652,7 +658,8 @@
      ],
      "parent": "Any reason about tiny differences in the drop or the paper is a good start. The card explains the rest."
     }
-   ]
+   ],
+   "art": "Flat-lay: a small cup of yellow haldi water with a medicine dropper beside it, two sheets of white paper on top of newspaper, a 30 cm ruler laid along the edge and a pencil. Each item easy to tell apart."
   }
  ],
  "activities": [
@@ -742,7 +749,8 @@
      "think": "What rule did you use to make the row?",
      "parent": "The row has order: there is a rule, so it can be made again. The heap is messy: no rule we can use decides where each bean goes."
     }
-   ]
+   ],
+   "art": "Flat-lay: ten rajma beans in a steel tumbler, a steel plate beside it with a scattered heap of beans on it and a second plate with the beans in a neat row, with a sheet of paper and a pencil."
   },
   {
    "id": "a2",
@@ -815,7 +823,8 @@
      ],
      "parent": "The second kolam should look much like the first. Order means there is a rule, so the same thing can be made again. Compare this with the beans or the falling leaf."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw a Kolam: a pattern with a rule\": two sheets of paper, pencil or sketch pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -881,7 +890,8 @@
      ],
      "parent": "Many dripping taps drip with a steady beat, but each splash is different. Use the water for a plant afterwards so none is wasted."
     }
-   ]
+   ],
+   "art": "A steel plate in a kitchen sink under a dripping tap, with a single drop falling and rings of splash on the plate, small dots showing each drop, and a bucket lid beside it. Close view, bright and simple."
   }
  ],
  "games": [
@@ -898,11 +908,19 @@
      "items": [
       {
        "f": "A paper ball dropped over a circle",
-       "b": "Same again. It lands near the same spot every time."
+       "b": "Same again. It lands near the same spot every time.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry leaf falling from a tree",
-       "b": "Never twice. The air pushes it somewhere new."
+       "b": "Never twice. The air pushes it somewhere new.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kolam drawn around nine dots",
@@ -914,23 +932,43 @@
       },
       {
        "f": "A raindrop splashing on a step",
-       "b": "Never twice. Each splash breaks into different dots."
+       "b": "Never twice. Each splash breaks into different dots.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pencils lined up from short to long",
-       "b": "Same again. The rule tells you where each pencil goes."
+       "b": "Same again. The rule tells you where each pencil goes.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rajma beans tipped out of a tumbler",
-       "b": "Never twice. They land in a new heap each time."
+       "b": "Never twice. They land in a new heap each time.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun rising in the east",
-       "b": "Same again. It rises in the east every morning."
+       "b": "Same again. It rises in the east every morning.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The shape of a cloud",
-       "b": "Never twice. Clouds keep changing shape."
+       "b": "Never twice. Clouds keep changing shape.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clap pattern: clap, clap, stamp",
@@ -938,7 +976,11 @@
       },
       {
        "f": "Smoke curling up from an agarbatti",
-       "b": "Never twice. The smoke swirls a new way each moment."
+       "b": "Never twice. The smoke swirls a new way each moment.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steel tumblers stacked one inside another",
@@ -946,11 +988,19 @@
       },
       {
        "f": "Milk splashing as it is poured",
-       "b": "Never twice. Every splash is different."
+       "b": "Never twice. Every splash is different.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A saree border: red, blue, red, blue",
-       "b": "Same again. The pattern repeats."
+       "b": "Same again. The pattern repeats.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A feather drifting down",
@@ -958,11 +1008,19 @@
       },
       {
        "f": "A clock ticking every second",
-       "b": "Same again. It ticks at the same beat."
+       "b": "Same again. It ticks at the same beat.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Waves on the beach at Marina in Chennai",
-       "b": "Never twice. No two waves are exactly the same."
+       "b": "Never twice. No two waves are exactly the same.",
+       "img": {
+        "src": "media/cards/order-and-chaos-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1225,7 +1283,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay: a little hand-made diary of three folded sheets with two columns headed same every time and never twice, with a few small drawings in them, and pencils and crayons beside it."
   }
  ],
  "challenges": [
@@ -1310,7 +1369,8 @@
      ],
      "parent": "Designs that stop the leaf swinging make it easier to predict. In the same way, a heavy coconut drops straight down. A light seed with a wing swings and drifts far away."
     }
-   ]
+   ],
+   "art": "Flat-lay: several flat paper leaves cut from notebook paper, a few paper clips, scissors, a sheet of newspaper with a plate-sized circle drawn on it as the target, and crayons. Each item easy to tell apart."
   }
  ],
  "worksheets": [

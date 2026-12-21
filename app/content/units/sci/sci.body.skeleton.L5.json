@@ -123,7 +123,7 @@
    "term": "Chitin",
    "meaning": "A tough, light material that insects, spiders, crabs and prawns make. Their exoskeleton is built mostly from chitin.",
    "example": "The thin clear shell you peel off a prawn is mostly chitin.",
-   "art": "A peeled prawn shell held up to the light, thin and clear."
+   "art": "A peeled prawn shell held up against the light, thin and clear, curved in the shape of the prawn's back. Label: chitin."
   },
   {
    "term": "Moulting",
@@ -162,7 +162,8 @@
     "Your heart is a muscle. It squeezes blood out by getting shorter all round. Blood coming back in stretches it again."
    ],
    "perspectives": [],
-   "art": "A hand pulling a bucket up on a rope beside an arm muscle pulling a forearm up, with the word 'pull' on both."
+   "art": "A hand pulling a bucket up on a rope beside an arm muscle pulling a forearm up, with the word 'pull' on both.",
+   "tier": "req"
   },
   {
    "concept": "Muscles you choose and muscles that work alone",
@@ -174,7 +175,8 @@
     "Involuntary: your heart beating, and your intestines squeezing food along."
    ],
    "perspectives": [],
-   "art": "A child's hand reaching for a roti, with arrows showing the finger muscles, and beside it a heart and a gut drawn with a small sleeping moon."
+   "art": "A child's hand reaching for a roti, with arrows showing the finger muscles, and beside it a heart and a gut drawn with a small sleeping moon.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a muscle: threads that slide",
@@ -187,7 +189,8 @@
     "Gerty Cori and Carl Cori worked out how muscles and the liver pass fuel between them. In 1947 Gerty Cori became the first woman to win the Nobel Prize in Physiology or Medicine."
    ],
    "perspectives": [],
-   "art": "Thick threads with tiny bent arms gripping thin threads, drawn in two frames: threads overlapping a little, then overlapping a lot, with the threads themselves the same length in both."
+   "art": "Thick threads with tiny bent arms gripping thin threads, drawn in two frames: threads overlapping a little, then overlapping a lot, with the threads themselves the same length in both.",
+   "tier": "req"
   },
   {
    "concept": "Antagonistic pairs: every muscle needs a partner",
@@ -201,7 +204,8 @@
     "Lowering a bucket into a well slowly: the same arm muscles that lift it are working to let it down."
    ],
    "perspectives": [],
-   "art": "An arm drawn twice. In one the front muscle is short and the back muscle is long. In the other the back muscle is short and the front muscle is long."
+   "art": "An arm drawn twice. In one the front muscle is short and the back muscle is long. In the other the back muscle is short and the front muscle is long.",
+   "tier": "req"
   },
   {
    "concept": "Counting your bones: the longest and the smallest",
@@ -213,7 +217,8 @@
     "The smallest bone is in the ear, inside your head, where you cannot feel it at all."
    ],
    "perspectives": [],
-   "art": "A child's skeleton standing beside a ruler, the thigh bone coloured long and orange, with a tiny ear bone drawn big in a circle beside the head."
+   "art": "A child's skeleton standing beside a ruler, the thigh bone coloured long and orange, with a tiny ear bone drawn big in a circle beside the head.",
+   "tier": "rec"
   },
   {
    "concept": "Six kinds of moving joint",
@@ -229,7 +234,8 @@
     "Gliding: between the small bones of the wrist and the ankle."
    ],
    "perspectives": [],
-   "art": "Six small drawings in a row, each showing a joint beside an everyday object: a door hinge, a ball in a cup, a key in a lock, a rider on a saddle, an egg in a spoon and two flat tiles sliding."
+   "art": "Six small drawings in a row, each showing a joint beside an everyday object: a door hinge, a ball in a cup, a key in a lock, a rider on a saddle, an egg in a spoon and two flat tiles sliding.",
+   "tier": "req"
   },
   {
    "concept": "Inside a moving joint: cartilage, fluid and ligaments",
@@ -242,7 +248,8 @@
     "Collagen's rope of three strands was worked out in Madras, which is now Chennai, in 1954."
    ],
    "perspectives": [],
-   "art": "A knee joint cut open from the side, showing two bone ends with pale caps, a thin layer of fluid between them, a bag round the joint and bands at the sides."
+   "art": "A knee joint cut open from the side, showing two bone ends with pale caps, a thin layer of fluid between them, a bag round the joint and bands at the sides.",
+   "tier": "req"
   },
   {
    "concept": "Muscles can be far from the part they move",
@@ -255,7 +262,8 @@
     "The index finger and the little finger each have an extra muscle of their own for straightening. The ring finger has none."
    ],
    "perspectives": [],
-   "art": "A forearm and hand with the skin shown clear, muscles bunched near the elbow and long thin cords running through the wrist to the fingertips."
+   "art": "A forearm and hand with the skin shown clear, muscles bunched near the elbow and long thin cords running through the wrist to the fingertips.",
+   "tier": "opt"
   },
   {
    "concept": "An exoskeleton: muscles inside a tube",
@@ -268,7 +276,8 @@
     "The coconut crab is the largest arthropod living on land. A big one weighs about 4 kilograms. Coconut crabs have been recorded on India's Nicobar Islands."
    ],
    "perspectives": [],
-   "art": "A crab claw drawn as if made of glass, with a large muscle and a small muscle inside it, each fixed to a flat plate that leads to the moving finger of the claw."
+   "art": "A crab claw drawn as if made of glass, with a large muscle and a small muscle inside it, each fixed to a flat plate that leads to the moving finger of the claw.",
+   "tier": "rec"
   },
   {
    "concept": "Growing inside armour: moulting",
@@ -281,7 +290,8 @@
     "A caterpillar moults several times before becoming a pupa."
    ],
    "perspectives": [],
-   "art": "A cicada half out of a split brown skin on a tree trunk, pale and soft, with wings still crumpled."
+   "art": "A cicada half out of a split brown skin on a tree trunk, pale and soft, with wings still crumpled.",
+   "tier": "rec"
   },
   {
    "concept": "A spider's leg: a muscle on one side, liquid pressure on the other",
@@ -294,7 +304,8 @@
     "Here the antagonistic pair is a muscle and a liquid."
    ],
    "perspectives": [],
-   "art": "A spider's leg drawn in two frames, bent with a small muscle pulling inside the joint, and straight with arrows showing liquid pressing outward inside the leg."
+   "art": "A spider's leg drawn in two frames, bent with a small muscle pulling inside the joint, and straight with arrows showing liquid pressing outward inside the leg.",
+   "tier": "opt"
   },
   {
    "concept": "A hydrostatic skeleton: the earthworm",
@@ -308,7 +319,8 @@
     "A caterpillar is an insect with a soft body. Their body is held firm by liquid under pressure."
    ],
    "perspectives": [],
-   "art": "An earthworm in soil with some segments long and thin and others short and fat, and a close-up ring showing circular muscle outside, lengthwise muscle inside and liquid in the middle."
+   "art": "An earthworm in soil with some segments long and thin and others short and fat, and a close-up ring showing circular muscle outside, lengthwise muscle inside and liquid in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "A tongue, a trunk and an octopus arm: muscle that is its own skeleton",
@@ -321,7 +333,8 @@
     "An octopus can bend her arm at any point along it, because the arm has no bones to limit it."
    ],
    "perspectives": [],
-   "art": "A tongue, an elephant's trunk and an octopus arm, each drawn short and fat and then long and thin, with the same amount of colour filling both shapes."
+   "art": "A tongue, an elephant's trunk and an octopus arm, each drawn short and fat and then long and thin, with the same amount of colour filling both shapes.",
+   "tier": "rec"
   },
   {
    "concept": "Thinner by half, longer by four",
@@ -334,7 +347,8 @@
     "It works backwards too. A worm segment that shortens a little gets much fatter, and grips the burrow wall."
    ],
    "perspectives": [],
-   "art": "Three dough rolls made from equal lumps, one short and wide, one four times as long and half as wide, and one very long and thin, with a ruler under them."
+   "art": "Three dough rolls made from equal lumps, one short and wide, one four times as long and half as wide, and one very long and thin, with a ruler under them.",
+   "tier": "rec"
   },
   {
    "concept": "Water skeletons in plants",
@@ -347,7 +361,8 @@
     "A crisp cucumber is crisp because the cells are full of water under pressure."
    ],
    "perspectives": [],
-   "art": "A sprig of coriander drawn twice, drooping on a counter and standing up in a tumbler of water, with a close-up of slack cells and full cells."
+   "art": "A sprig of coriander drawn twice, drooping on a counter and standing up in a tumbler of water, with a close-up of slack cells and full cells.",
+   "tier": "opt"
   },
   {
    "concept": "Why are there no giant insects on land?",
@@ -376,7 +391,8 @@
      "explanation": "Large insects are easy food for birds and bats, who fly better and are warm-blooded. On this view insects stay small because the place of the large flying animal is already taken."
     }
    ],
-   "art": "A beetle on a child's palm beside a faint outline of the same beetle drawn as big as a dog, with a question mark."
+   "art": "A beetle on a child's palm beside a faint outline of the same beetle drawn as big as a dog, with a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -542,7 +558,7 @@
   ],
   "art": [
    "A row of tall wooden fishing-net frames on a shore at sunset in Kochi, each with a wide net hanging over the water and stones on ropes on the shore side.",
-   "Two crew members walking out along a great tilted beam over green water with their arms spread, while seven stones rise on ropes behind them.",
+   "A great wooden beam tilted out over green water, seven stones of different rope lengths rising on ropes behind it, with a half-raised net and oiled wooden pulleys. No people.",
    "A rope snapped high on a wooden frame, with three large stones half buried in wet sand below and a girl of ten on an upturned boat, staring.",
    "Two people pushing bent bamboo poles up against a heavy beam that does not move, with a full net sagging in the water.",
    "A woman with her foot in a loop of hanging rope and a girl holding the rope above her, as strangers from a sea wall run to join them.",
@@ -693,7 +709,11 @@
       },
       {
        "f": "Turn a key in a lock.",
-       "b": "Pivot joint, near the elbow. One forearm bone rolls over the other to turn the palm."
+       "b": "Pivot joint, near the elbow. One forearm bone rolls over the other to turn the palm.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bend your arm to scratch your shoulder.",
@@ -749,15 +769,27 @@
       },
       {
        "f": "Bite into a guava.",
-       "b": "The jaw joint. It works as a hinge, and it can also slide forward and sideways."
+       "b": "The jaw joint. It works as a hinge, and it can also slide forward and sideways.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tap the top of your head.",
-       "b": "No movement. The skull bones meet at fixed joints called sutures."
+       "b": "No movement. The skull bones meet at fixed joints called sutures.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Twist the lid off a jar.",
-       "b": "Pivot joint near the elbow, helped by the shoulder. The forearm bones roll to turn the hand."
+       "b": "Pivot joint near the elbow, helped by the shoulder. The forearm bones roll to turn the hand.",
+       "img": {
+        "src": "media/cards/skeleton-L5-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1021,7 +1053,8 @@
      "think": "To stick your tongue out twice as far, would it have to become half as wide, or less narrow than that?",
      "context": "This is the last step of the Dough Worm. You say what you found and why halving the width gave about four times the length."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dough Worm: if a body gets half as wide, how much longer does it get?\": firm chapati dough: about 1 cup of atta mixed with water and a few drops of oil. It must not stick, clean steel plate, ruler marked in centimetres, piece of card about the size of a postcard, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1185,7 +1218,8 @@
      "think": "A veena player or a typist trains for years. Do you think practice can change these links, or only the control?",
      "context": "This is the last step of the Finger Lift. You chart the heights and say why one finger lifts less than the others."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Finger Lift: which finger can lift highest all alone?\": table, ruler marked in centimetres and millimetres, helper, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1264,7 +1298,8 @@
      "think": "Your tongue got narrower as it got longer. Could those two changes be connected?",
      "context": "This is the last step of the Tongue Puzzle. You draw what you think happens inside a tongue when it goes out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tongue Puzzle: what pushes a tongue out?\": mirror, ruler, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1358,7 +1393,8 @@
      "think": "When you write with a pencil, do the partners in your hand take turns, or do both pull at once?",
      "context": "This is the last step of Who Is Working Now. You feel both muscles of a pair pulling at once to hold a joint stiff."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Is Working Now? Three pairs and one surprise\": chair, steel tumbler full of water, table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1437,7 +1473,8 @@
      },
      "context": "This is the last step of Joint Hunt. You find gliding joints in the wrist and fixed joints in the skull."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Joint Hunt: find six kinds of joint on your own body\": notebook and a pencil, door. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1534,7 +1571,8 @@
      },
      "context": "This is the last step of the Water Balloon Worm. You compare the water in the balloon with the bone in your arm."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Balloon Worm: feel a skeleton made of water\": round party balloon, tap, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1609,7 +1647,8 @@
      "think": "This animal could not grow without throwing the whole shell away. What would that be like for you?",
      "context": "This is the last step of Armour Up Close. You draw an exoskeleton and where its pair of muscles would be."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Armour Up Close: find the joints in an exoskeleton\": shell of a cooked prawn or a crab leg from the kitchen, hand lens, toothpick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1704,7 +1743,8 @@
      },
      "context": "This is the last step of Droop and Rise. You see whether water alone can make a limp stalk firm again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Droop and Rise: a water skeleton in a plant\": fresh coriander, steel tumbler of water, scissors and a plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1813,7 +1853,8 @@
      "parent": "In large studies, joints do tend to bend a little less with age, as ligaments and other tissues stiffen. In a survey of 8 people the pattern may not show, and one supple grandparent can reverse it. That is a real finding about small surveys. Write what you found.",
      "context": "This is day 3 of the Bend Survey. You chart your results and say what a small survey can and cannot show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bend Survey: do young joints bend further than old ones?\": protractor from a geometry box, ruler, 8 or more family members, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1911,7 +1952,8 @@
      "think": "A real crab's closing muscle is far bigger than the opening muscle. Why might that be?",
      "context": "This is the last step of Build a Crab Claw. You test your claw, improve one thing and compare it with a real claw."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Crab Claw: open and close it with threads that only pull\": thin card, sticky tape, strong thread, scissors, pencil, crumpled ball of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

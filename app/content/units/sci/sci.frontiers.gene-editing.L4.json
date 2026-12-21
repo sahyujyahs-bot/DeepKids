@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That DNA carries inherited instructions is settled. The exact edges of the word 'gene' are argued over, as the definition says.",
    "art": "A long ribbon of letters A, T, G and C with one short stretch highlighted and an arrow from it to a small folded protein.",
-   "context": "This card says what a gene is, so that the rest of the lesson can talk about changing one."
+   "context": "This card says what a gene is, so that the rest of the lesson can talk about changing one.",
+   "tier": "req"
   },
   {
    "concept": "Genes change by themselves in every generation",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Mutation rates have been measured directly by reading the DNA of parents and children.",
    "art": "A family of three drawn simply, with long letter ribbons beside each person and a few letters in the child's ribbon marked in a different colour.",
-   "context": "This card shows that DNA is never still, which matters for judging what counts as 'natural'."
+   "context": "This card shows that DNA is never still, which matters for judging what counts as 'natural'.",
+   "tier": "rec"
   },
   {
    "concept": "Farmers have changed the genes of plants and animals for about 10,000 years by choosing the parents",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A thin teosinte ear with ten seeds beside a full cob of maize, and below them a woman pouring rice seed into a clay storage pot.",
-   "context": "This card shows the oldest way of changing genes, done by farmers without knowing that genes exist."
+   "context": "This card shows the oldest way of changing genes, done by farmers without knowing that genes exist.",
+   "tier": "req"
   },
   {
    "concept": "Since the 1920s breeders have scrambled genes with radiation and chemicals, and nobody labels those foods",
@@ -93,8 +96,9 @@
      "explanation": "Mutation breeding has a record of about a hundred years of use. Newer tools have a short record and should earn trust in the same way, over time."
     }
    ],
-   "art": "A tray of seeds under a beam, and beside it a field with thousands of seedlings and one taller plant circled.",
-   "context": "This card describes a widely used method that is older and rougher than genetic engineering, and that most people have never heard of."
+   "art": "Left: a tray of seeds under a beam of rays. Right: a field with thousands of small seedlings in rows and one taller plant circled in red. A label above the beam: 'many random changes at once'.",
+   "context": "This card describes a widely used method that is older and rougher than genetic engineering, and that most people have never heard of.",
+   "tier": "rec"
   },
   {
    "concept": "Nature moves genes between species too: a soil bacterium and the sweet potato",
@@ -108,8 +112,9 @@
    ],
    "perspectives": [],
    "one_view": "Natural gene transfer between species has been shown directly by reading DNA. How common it is in animals is still being measured.",
-   "art": "A sweet potato vine with a cut on the stem, tiny bacteria at the wound, and an arrow showing a short piece of DNA passing from a bacterium into a plant cell.",
-   "context": "This card shows that moving a gene between species was not invented by humans."
+   "art": "A sweet potato vine with a cut on the stem, tiny rod-shaped bacteria crowded at the wound, and a magnified plant cell with a short DNA piece passing in from one bacterium along an arrow.",
+   "context": "This card shows that moving a gene between species was not invented by humans.",
+   "tier": "opt"
   },
   {
    "concept": "Genetic engineering began in 1973, when two scientists moved a gene from one bacterium to another",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "The dates and methods are well recorded. Whether scientists should set their own rules is a question taken up later in this lesson.",
    "art": "Two bacteria drawn large, with scissors cutting a coloured segment from one ring of DNA and pasting it into the other's ring.",
-   "context": "This card marks the start of laboratory gene transfer and the first time scientists paused to set safety rules."
+   "context": "This card marks the start of laboratory gene transfer and the first time scientists paused to set safety rules.",
+   "tier": "req"
   },
   {
    "concept": "Engineered microbes make medicines: the insulin story",
@@ -145,7 +151,8 @@
     }
    ],
    "art": "A tall steel tank with bacteria drawn inside, each holding a tiny bottle, and a pipe leading to a row of insulin vials.",
-   "context": "This card gives the most widely accepted use of gene changing, and asks why a cheap method does not always mean a cheap medicine."
+   "context": "This card gives the most widely accepted use of gene changing, and asks why a cheap method does not always mean a cheap medicine.",
+   "tier": "opt"
   },
   {
    "concept": "The green glow of a jellyfish became a lamp for seeing inside living cells",
@@ -158,8 +165,9 @@
    ],
    "perspectives": [],
    "one_view": "The science is agreed. The story is also a reminder that prizes name three people at most, and that discoveries need more hands than that.",
-   "art": "A glowing green jellyfish at the top, an arrow to a short DNA ribbon, and an arrow to a tiny see-through worm with a few bright green cells.",
-   "context": "This card explains where the glow in glowing fish comes from, and who was left out of the prize."
+   "art": "A glowing green jellyfish at the top, an arrow to a short DNA ribbon, and an arrow to a tiny see-through worm with a few bright green cells. Short labels: 'jellyfish', 'gene', 'worm'.",
+   "context": "This card explains where the glow in glowing fish comes from, and who was left out of the prize.",
+   "tier": "rec"
   },
   {
    "concept": "Glowing fish: zebrafish from India's rivers, a jellyfish gene, and an argument about pets",
@@ -185,7 +193,8 @@
     }
    ],
    "art": "A dark aquarium with green, red and orange glowing zebrafish, and outside the tank a child and a striped wild zebrafish in a paddy stream.",
-   "context": "This card covers glowing fish, one of the two examples this lesson must teach, with the reasons for and against."
+   "context": "This card covers glowing fish, one of the two examples this lesson must teach, with the reasons for and against.",
+   "tier": "opt"
   },
   {
    "concept": "Crops that protect themselves: the Bt gene from a soil bacterium",
@@ -206,8 +215,9 @@
      "explanation": "A spray is used now and then. A Bt crop makes the protein all season on crores of plants, which pushes the insects to become resistant much faster and could spoil Bt for everyone."
     }
    ],
-   "art": "A cotton boll with a caterpillar approaching, a cut-away leaf showing tiny protein shapes inside, and a small soil bacterium below linked by an arrow.",
-   "context": "This card explains how an insect-resistant crop works, the second example this lesson must teach."
+   "art": "A cotton boll with a caterpillar approaching, a cut-away leaf showing tiny protein shapes inside it, and a small soil bacterium below linked to the leaf by an arrow. Labels: 'protein', 'soil bacterium'.",
+   "context": "This card explains how an insect-resistant crop works, the second example this lesson must teach.",
+   "tier": "rec"
   },
   {
    "concept": "Bt cotton in India: twenty years of evidence, read in two ways",
@@ -232,8 +242,9 @@
      "explanation": "Whatever the harvest, farmers became dependent on bought seed each year and lost their own cotton varieties, including the native desi cottons that suited dry land."
     }
    ],
-   "art": "A cotton field split in two halves, one side labelled 2005 with full white bolls and few spray cans, the other labelled 2018 with pink caterpillars in the bolls and more spray cans.",
-   "context": "This card looks at India's own long experience with a gene-altered crop, where careful people read the evidence differently."
+   "art": "A cotton field split down the middle. Left half labelled 2005: full white open bolls and one spray can. Right half labelled 2018: pink caterpillars in the bolls and many spray cans.",
+   "context": "This card looks at India's own long experience with a gene-altered crop, where careful people read the evidence differently.",
+   "tier": "rec"
   },
   {
    "concept": "Bt brinjal, mustard and golden rice: three food crops stalled between hope and doubt",
@@ -259,8 +270,9 @@
      "explanation": "Hunger and poor diets come from poverty. A varied plate and fair wages address the cause, and one altered grain does not."
     }
    ],
-   "art": "Three plates in a row, holding a purple brinjal, yellow mustard flowers and a bowl of golden-yellow rice, each with a small pause sign above.",
-   "context": "This card presents three crops where both the hopes and the worries are serious, and where India had to decide."
+   "art": "Three plates in a row on a table, holding a purple brinjal, yellow mustard flowers and a bowl of golden-yellow rice. Each plate has a small pause sign (two bars) above it.",
+   "context": "This card presents three crops where both the hopes and the worries are serious, and where India had to decide.",
+   "tier": "opt"
   },
   {
    "concept": "CRISPR: a defence system of bacteria turned into a tool for editing any DNA",
@@ -286,7 +298,8 @@
     }
    ],
    "art": "A bacterium at the top with a small protein holding a strip of letters, and below it the same protein cutting a long DNA ribbon at one matching spot.",
-   "context": "This card tells how the best-known gene-editing tool was found, and why its credit is still argued over."
+   "context": "This card tells how the best-known gene-editing tool was found, and why its credit is still argued over.",
+   "tier": "req"
   },
   {
    "concept": "How Cas9 finds one place among billions of letters, and what happens after the cut",
@@ -301,7 +314,8 @@
    "perspectives": [],
    "one_view": "The mechanism is measured in detail. How often off-target cuts happen in real use, and how much they matter, is still being studied.",
    "art": "A long DNA ribbon with a protein sliding along it holding a 20-letter card, one bright spot where the card matches, and a faint second spot marked 'nearly'.",
-   "context": "This card explains the search that the Guide Length Test models, and the main technical risk of editing."
+   "context": "This card explains the search that the Guide Length Test models, and the main technical risk of editing.",
+   "tier": "req"
   },
   {
    "concept": "Edited or genetically modified? The difference, and why countries write different rules",
@@ -327,7 +341,8 @@
     }
    ],
    "art": "Two rice plants side by side: one with a coloured piece of foreign DNA shown in its ribbon, the other with a single changed letter in its own ribbon.",
-   "context": "This card explains a distinction that now shapes the law in India and elsewhere."
+   "context": "This card explains a distinction that now shapes the law in India and elsewhere.",
+   "tier": "req"
   },
   {
    "concept": "Gene editing as medicine: the first approved treatment, and who can reach it",
@@ -349,8 +364,12 @@
      "explanation": "Most people with sickle cell disease live where even basic care is hard to get. A treatment that costs crores of rupees will not reach them unless public bodies make it cheaply."
     }
    ],
-   "art": "A hospital scene with a bag of cells going from a patient to a small laboratory bench and back again, and outside the window a distant forest village.",
-   "context": "This card describes gene editing as a real medicine, and the gap between those it could help and those who can get it."
+   "art": "PERSON: A hospital scene. A seated patient with a tube to a bag of cells, an arrow to a small laboratory bench with a flask and an arrow back again. Through a window, a distant forest village with huts. Simple figures.",
+   "context": "This card describes gene editing as a real medicine, and the gap between those it could help and those who can get it.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Changes that end with one body, and changes that are passed on: the 2018 case of edited babies",
@@ -380,7 +399,8 @@
     }
    ],
    "art": "Two family trees: in one, a single person is coloured and the colour stops there, and in the other the colour flows down to children and grandchildren.",
-   "context": "This card explains the most serious line in gene editing, between changing one person and changing the generations that follow."
+   "context": "This card explains the most serious line in gene editing, between changing one person and changing the generations that follow.",
+   "tier": "req"
   },
   {
    "concept": "Gene drives: an edit designed to spread through a whole wild species",
@@ -410,7 +430,8 @@
     }
    ],
    "art": "Two family trees of mosquitoes: one where a marked gene reaches half the young each time, and one where it reaches nearly all and fills the bottom row.",
-   "context": "This card describes the most far-reaching use of gene editing proposed so far, where the decision affects whole species and many countries."
+   "context": "This card describes the most far-reaching use of gene editing proposed so far, where the decision affects whole species and many countries.",
+   "tier": "opt"
   },
   {
    "concept": "Editing farm animals and pigs for organs: what is gained, and what the animals bear",
@@ -439,8 +460,9 @@
      "explanation": "Each edit should be judged by what it does to the animal's own life. Hornlessness and disease resistance may help the animal. Edits for faster growth often harm."
     }
    ],
-   "art": "A pig in a clean indoor pen looking at the viewer, and on the wall behind a waiting list of names beside a drawing of a kidney.",
-   "context": "This card sets the hopes of patients beside the lives of the animals who are changed for them."
+   "art": "A pig in a clean indoor pen looking straight out at us. On the wall behind it hangs a waiting-list board with rows of names, and next to it a drawing of a kidney.",
+   "context": "This card sets the hopes of patients beside the lives of the animals who are changed for them.",
+   "tier": "opt"
   },
   {
    "concept": "Who owns a seed, who decides, and who is left out?",
@@ -470,7 +492,8 @@
     }
    ],
    "art": "A round meeting table with chairs for a scientist, a company officer and a minister, and around the edge of the room farmers, a seed keeper, a child and a bee looking in.",
-   "context": "This card asks the question that runs under every earlier card: who has the power to decide about changing genes."
+   "context": "This card asks the question that runs under every earlier card: who has the power to decide about changing genes.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -671,7 +694,7 @@
    "Is there anything you would never change in a living being, even if you could?",
    "What do we owe to people who are not born yet?"
   ],
-  "art": "A single grain of rice on an open palm, with a faint line of figures behind it: a wild grass, rain, and farmers of many generations."
+  "art": "PERSON: A single grain of rice on an open palm, drawn large. Behind it, faint fading images: a wild grass at a marsh edge, rain falling, and rows of farmer silhouettes from many generations. Simple scene."
  },
  "open_questions": [
   {
@@ -809,19 +832,19 @@
    "term": "Variety",
    "meaning": "One kind of a crop, with its own traits, such as Pokkali rice or Mattu Gulla brinjal.",
    "example": "India's farmers have bred more than two thousand kinds of brinjal.",
-   "art": "A row of brinjals of many colours and shapes."
+   "art": "A row of five brinjals of different colours and shapes: long purple, round green-white, small striped, big dark purple and small round. Each rests on a leaf. Label: 'varieties'."
   },
   {
    "term": "Hybrid",
    "meaning": "A plant or animal whose parents were two different varieties. Saved seed from a hybrid often does not grow true.",
    "example": "Bt cotton seed is a hybrid, so farmers buy fresh seed each year.",
-   "art": "Two different flowers with an arrow to a third."
+   "art": "Two different flowers, one purple and one yellow, each with an arrow pointing to a third flower between them in a mixed colour. A small seed packet beside the third flower is marked 'hybrid'."
   },
   {
    "term": "Radiation",
    "meaning": "Energy that travels as rays or tiny particles. Strong radiation can break DNA.",
    "example": "Gamma rays on seeds can cause many mutations at once.",
-   "art": "Small rays touching a seed."
+   "art": "A tray of dry seeds below a boxy machine sending down a beam of wavy rays that touch the seeds. One seed shows a small spark mark. Label: 'radiation'."
   },
   {
    "term": "Mutation breeding",
@@ -887,7 +910,7 @@
    "term": "Bt",
    "meaning": "Short for Bacillus thuringiensis, a soil bacterium whose protein kills certain caterpillars.",
    "example": "Bt cotton makes the protein in every leaf.",
-   "art": "A cotton plant with a small leaf and a caterpillar stopping to eat."
+   "art": "A cotton plant with a leaf and bolls, a pink caterpillar stopped still beside a bitten leaf, and a tiny rod-shaped bacterium in the soil with an arrow to the leaf. Label: 'Bt'."
   },
   {
    "term": "Caterpillar",
@@ -899,19 +922,19 @@
    "term": "Resistance",
    "meaning": "The ability of a living being to survive something that once harmed them, such as a poison or a protein.",
    "example": "Pink bollworms in India became resistant to the Bt protein.",
-   "art": "A caterpillar chewing a leaf unharmed."
+   "art": "Two cotton leaves side by side, each with a small protein symbol. Left: a caterpillar curled and still. Right: a caterpillar chewing happily. Labels: 'harmed', 'resistant'."
   },
   {
    "term": "Refuge",
    "meaning": "A patch of plants that do not make the Bt protein, planted near Bt plants so that susceptible insects survive and mate with resistant ones.",
    "example": "Where refuges were planted, resistance was slowed for many years.",
-   "art": "A field with a border of different green plants."
+   "art": "A field seen from above: a large block of dark green Bt cotton plants surrounded by a border strip of light green plants that do not make the protein. Labels: 'Bt', 'refuge'."
   },
   {
    "term": "Transgenic",
    "meaning": "Carrying a gene that was added from another species.",
    "example": "Bt cotton is transgenic, and a plant with letters changed in the plant's own genes is not.",
-   "art": "A plant with a small gene piece from another organism drawn on its leaf."
+   "art": "A plant with a leaf. A magnified circle on the leaf shows a DNA ribbon in one colour with a short piece in another colour inserted, and an arrow from a small bacterium icon to the piece. Label: 'added gene'."
   },
   {
    "term": "Gene editing",
@@ -977,7 +1000,7 @@
    "term": "Somatic",
    "meaning": "Of the body cells, other than eggs and sperm. A somatic edit ends with one person.",
    "example": "Editing a patient's blood cells is a somatic edit.",
-   "art": "A body outline with a few cells highlighted."
+   "art": "A body outline with a few cells in the blood highlighted in orange and a magnified circle showing them. Below, tiny egg and sperm cells are drawn with a cross over them. Label: 'body cells'."
   },
   {
    "term": "Germline",
@@ -995,7 +1018,7 @@
    "term": "Gene drive",
    "meaning": "A genetic change built so that nearly all of an animal's young inherit the change, instead of the usual half.",
    "example": "A gene drive in mosquitoes could spread through a wild population within dozens of generations.",
-   "art": "A mosquito with a spreading wave of dots behind it."
+   "art": "Two rows of mosquito young. Top: half of the young are marked with the change. Bottom: nearly all are marked. Labels: 'usual: half', 'gene drive: nearly all'."
   },
   {
    "term": "Ecosystem",
@@ -1007,13 +1030,13 @@
    "term": "Patent",
    "meaning": "A legal right that lets only the inventor sell an invention for about 20 years.",
    "example": "The cutting tool of CRISPR is covered by patents, fought over in courts.",
-   "art": "A certificate with a seal and a small seed."
+   "art": "A formal certificate with a gold seal and ribbon, a tiny seed on a small stand beside it, and a small calendar with the words 'about 20 years'. Plain background."
   },
   {
    "term": "Royalty",
    "meaning": "A payment made to the owner of a patent each time the invention is used.",
    "example": "A public institute can give seed to farmers without royalty.",
-   "art": "A coin with an arrow to a certificate."
+   "art": "A seed packet with an arrow to a coin and a second arrow from the coin to a certificate, labelled 'patent owner'. Beside it a second packet with a crossed-out coin, labelled 'public institute: no royalty'."
   },
   {
    "term": "Consent",
@@ -1025,7 +1048,7 @@
    "term": "Regulation",
    "meaning": "Rules made by a government to decide what may be done, by whom, and how it is checked.",
    "example": "Countries disagree on whether edited crops need the same rules as other gene-altered crops.",
-   "art": "A scale with a stamp and a list of rules."
+   "art": "A government desk with a rubber stamp, an open rule book with a list of tick-boxes, and two crates labelled 'edited crop' and 'gene-altered crop' with a question mark between them."
   },
   {
    "term": "Biotechnology",
@@ -1174,7 +1197,8 @@
      ],
      "think": "The same guide found places on the rice and the fish strip. What does that say about the letters in rice and in fish?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Guide Length Test: how long must a guide be to find one place?\": two sheets of squared paper, die, pencil and a ruler, strip of plain paper 1 centimetre wide and 8 centimetres long, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1293,7 +1317,8 @@
      ],
      "think": "If slips pile up in every copy, how did the variety of life ever come to be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Copying Chain: how do changes pile up?\": strip of 100 random letters written in 5 rows of 20, 4 sheets of paper, pencil and a ruler, phone or clock, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1381,7 +1406,8 @@
      "adult": false,
      "think": "Nature changed genes long before people did. What is new about people changing them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who changed it? Sort ten changes into four groups\": ten small slips of paper, pencil, five sheets of paper labelled Nature did it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1467,7 +1493,8 @@
      "adult": false,
      "think": "Who should decide whether a new crop is grown, and who should have a say?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The brinjal hearing: a family role-play\": six small cards, pencil, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1570,7 +1597,8 @@
      "adult": false,
      "think": "Who decides which genes may be edited, and in which beings?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cut and repair a paper gene\": strip of paper 40 centimetres long, small strip of paper, scissors, paper tape, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1656,7 +1684,8 @@
      "adult": false,
      "think": "If farmers changed these genes over a thousand years, what is different when scientists change one letter in a week?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One wild plant, many vegetables: look at four cousins\": piece of cabbage, paper and coloured pencils, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1779,7 +1808,8 @@
      ],
      "think": "If a gene is found in an old farmers' rice, and a company uses it, what does the company owe the farmers?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The variety count: how many kinds does your plate hold?\": notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1876,7 +1906,8 @@
     "Pick the target at a place where the letters are unusual, so that a short guide is enough.",
     "Make a rule of thumb: how many letters are needed for each extra 100 letters of text?"
    ],
-   "your_turn": "Design your own method for finding a unique guide. Predict how many letters it will need for a paragraph of 400 letters, test it on a paragraph of your choice, and write what you found."
+   "your_turn": "Design your own method for finding a unique guide. Predict how many letters it will need for a paragraph of 400 letters, test it on a paragraph of your choice, and write what you found.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The shortest unique guide: find one place in a page of text\": paragraph of about 400 letters from a book or a newspaper, pencil and a ruler, paper, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2704,7 +2735,8 @@
    ],
    "a": 2,
    "why": "A patient can be told the risks and agree. An embryo cannot, and a germline edit is in every cell and inherited, so a mistake would be passed on.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 16
   },
   {
    "t": "mcq",

@@ -1,0 +1,40 @@
+{
+ "unit": "sci.weather.climate-change.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Is the Greenhouse Effect?",
+    "channel": "NASA Space Place",
+    "mins": 2,
+    "youtube": "SN5-DnOHQmE",
+    "why": "To see how the air holds the Earth's warmth, the way a blanket does."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Ice Stupa Glaciers - Receding Himalayan Woes",
+    "channel": "Sonam Wangchuk",
+    "mins": 2,
+    "youtube": "7dChiLpYifs",
+    "why": "To hear about Ladakh's glaciers shrinking and the ice stupas built to hold water.",
+    "check": "Speaker's own channel. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Keeling's Curve – The Story of CO2",
+    "channel": "American Museum of Natural History",
+    "mins": 4,
+    "youtube": "0Z8g-smE2sk",
+    "why": "To see how one scientist's measurements of carbon dioxide, year after year, showed the air is changing.",
+    "check": "Museum video; check it is shown as a story, not a graph to memorise. Not watched."
+   }
+  }
+ ]
+}

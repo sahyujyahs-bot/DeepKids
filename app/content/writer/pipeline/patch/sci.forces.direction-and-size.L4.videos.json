@@ -1,0 +1,38 @@
+{
+ "unit": "sci.forces.direction-and-size.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Forces for Kids | Balanced and Unbalanced | Science Lesson for Grades 3-5 | Mini-Clip",
+    "channel": "GenerationGenius",
+    "mins": 2,
+    "youtube": "rnlHxAYwCbg",
+    "why": "To see forces pulling in the same and opposite directions, and what the net force does to a thing."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Adding and Subtracting Vectors Made Simple",
+    "channel": "Math By The Pixel",
+    "mins": 2,
+    "youtube": "Emphi2zDMTo",
+    "why": "To see how two arrows are joined tip to tail to find the one arrow that does the same job as both."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Cable Stayed Bridges [How they work] [Cable Stayed vs Suspension Bridges]",
+    "channel": "Engineering Concepts",
+    "mins": 10,
+    "youtube": "vHASuGfYZdc",
+    "why": "To see the slanting cables of a bridge, and how their sideways pulls cancel while their upward pulls hold the road."
+   }
+  }
+ ]
+}

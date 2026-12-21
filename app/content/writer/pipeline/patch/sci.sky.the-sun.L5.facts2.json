@@ -1,0 +1,47 @@
+{
+ "unit": "sci.sky.the-sun.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "A hydrogen nucleus is a single proton. All protons carry the same kind of electric charge, so they push each other away. To fuse, two must get very close. At 15 million degrees, protons move at hundreds of kilometres each second, and even that is not quite enough. They get through by a quantum trick called tunnelling. George Gamow worked out tunnelling in 1928, and in 1929 Robert Atkinson and Fritz Houtermans applied it to stars. Tunnelling is a matter of chance. In the core, one proton waits on average about 9 billion years before it fuses. But the core holds so many protons that a huge number fuse each second. Outside the core it is too cool for fusion."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The boiling gas of the Sun's outer layers makes sound waves that bounce about inside it, as a drum or a bell rings. The Sun's surface rises and falls, in rhythm, about once every five minutes. Robert Leighton and his colleagues found this in the early 1960s. The pattern is made of millions of waves at once. How fast each wave travels depends on how hot and dense the gas is where it passes. So reading the pattern shows what is inside, as a doctor reads a scan. It showed that the boiling layer starts about 70 percent of the way out from the centre. It also showed that below that layer the Sun turns almost like one solid ball."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In 1826 Heinrich Schwabe, a pharmacist in the town of Dessau in Germany, began to count sunspots on every clear day. He hoped to catch a planet crossing the Sun inside the orbit of Mercury. He found no planet. After 17 years, he found a rhythm instead. The number of spots rose and fell about every ten years. In the 1840s and 1850s, Rudolf Wolf in Switzerland made a daily number from the counts and traced it back to the first telescope records. Cycles are numbered from the one that began in 1755. Cycle 25 began in December 2019, and its busiest years were around 2024 and 2025. Some peaks have been below 100 in the smoothed count, and one, in 1958 CE, went above 280."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The Kepler space telescope watched tens of thousands of Sun-like stars for years and found superflares on some of them. Studies disagree. Early work with Kepler said a star like the Sun might have one every several hundred years. Some later studies gave waits of thousands of years, and a 2024 study gave about once in a hundred years. Has the Sun had one? In 2012 Fusa Miyake, a Japanese physicist, studied rings of Japanese cedar trees. The rings from the year 774 or 775 CE held a sudden jump in carbon-14. It was as if a huge burst of radiation had struck the Earth in a single year. Other jumps have been found since. What caused them? A giant solar flare is one idea, and there are others."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Rudolf Wolf in the 1850s, who noticed that Jupiter's year is close to 11, and some researchers since, such as Frank Stefani and colleagues"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Aditya-L1 launch video (RBAlcAl_Leg): needs a person to watch it and confirm that it shows no one looking at the Sun.",
+    "Rig Veda 3.62.10, Bhagavad Gita 15.12 and the Great Hymn to the Aten (about 1340 BCE, in the tomb of Ay at Amarna): numbers match standard editions; the exact wording needs a reader of the text.",
+    "Cycle 25 peaked in about October 2024 on the smoothed count, but a peak is only certain afterwards; the highest smoothed count on record (cycle 19, 1958) is about 285 on one scale and nearer 295 on another, so the unit says 'above 280'. The Aten date is approximate.",
+    "Home trials still needed: steel tumblers usually ring lower with more water; a 30-step random walk usually ends about 5 or 6 squares from the start."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 30 confirmed, 5 corrected, 3 softened, 4 left. Corrected: a proton waits about 9 billion years (not 10), the superflare waiting-time claim now shows the studies disagree, the highest sunspot count, and Wolf's date."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

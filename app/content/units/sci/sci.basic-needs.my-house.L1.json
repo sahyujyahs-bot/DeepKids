@@ -41,7 +41,8 @@
     }
    ],
    "art": "A small house in heavy rain with a hot Sun drawn on one side and wind lines on the other, and a child dry and calm inside.",
-   "context": "This card says what a house is for, before we look at its rooms and windows."
+   "context": "This card says what a house is for, before we look at its rooms and windows.",
+   "tier": "req"
   },
   {
    "concept": "Each part of a home has a job",
@@ -64,7 +65,8 @@
     }
    ],
    "art": "A one-room home drawn three times, as morning kitchen, afternoon study and night bedroom, with the same window in each.",
-   "context": "This card looks at rooms and shows that the jobs of a home matter more than the number of walls."
+   "context": "This card looks at rooms and shows that the jobs of a home matter more than the number of walls.",
+   "tier": "rec"
   },
   {
    "concept": "Light comes in through openings, and it travels in straight lines",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "That light travels in straight lines and enters through openings is measured and agreed. What light is, deep down, is a harder question that scientists still study.",
    "art": "A room seen from the side with straight yellow rays coming through a window, a bright floor near the window and a dim far corner.",
-   "context": "This card explains why some parts of a room are bright and others are dim."
+   "context": "This card explains why some parts of a room are bright and others are dim.",
+   "tier": "req"
   },
   {
    "concept": "Air comes in only if air can also go out",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "Two box houses side by side: one with a single window and still air inside, one with two windows and an arrow of air passing through.",
-   "context": "This card explains what you saw in the Two Windows Test: one opening is not enough for a breeze."
+   "context": "This card explains what you saw in the Two Windows Test: one opening is not enough for a breeze.",
+   "tier": "req"
   },
   {
    "concept": "Why a house needs fresh air",
@@ -117,7 +121,11 @@
    "perspectives": [],
    "one_view": "That smoke, damp and breathed-out air build up in a closed room has been measured many times and is agreed.",
    "art": "A closed room with grey smoke, steam and a patch of mould on the wall, beside the same room with windows open and the air clear.",
-   "context": "This card says what is in stale air and why a house must let it out."
+   "context": "This card says what is in stale air and why a house must let it out.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "Houses are built from what is near",
@@ -132,7 +140,11 @@
    "perspectives": [],
    "one_view": "That people built with nearby materials is plain from old houses in every region. The debate about which material is better comes in a later card.",
    "art": "Four small houses in a row, of bamboo, of stone, of mud with a thatch roof and of red laterite blocks, each with the material lying beside it.",
-   "context": "This card explains why old houses in different parts of India are made of different things."
+   "context": "This card explains why old houses in different parts of India are made of different things.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Houses are shaped for the weather of their place",
@@ -155,7 +167,8 @@
     }
    ],
    "art": "A steep tiled roof under heavy rain, a flat desert roof with a cot on top, and a bamboo stilt house above floodwater.",
-   "context": "This card shows how rain, heat, cold and floods decide the shape of a house."
+   "context": "This card shows how rain, heat, cold and floods decide the shape of a house.",
+   "tier": "req"
   },
   {
    "concept": "Some houses move: tents and houseboats",
@@ -174,7 +187,8 @@
    ],
    "art": "A dark yak-hair tent on a high plain with yaks nearby, and a wooden houseboat on a calm lake.",
    "context": "This card shows that a house can travel, on land or on water.",
-   "one_view": "That a tent and a houseboat are houses that can move is plain from the families who live in them today, and it is agreed."
+   "one_view": "That a tent and a houseboat are houses that can move is plain from the families who live in them today, and it is agreed.",
+   "tier": "opt"
   },
   {
    "concept": "An igloo is a house of snow, and snow keeps warmth in",
@@ -188,7 +202,8 @@
    "perspectives": [],
    "one_view": "How an igloo keeps warmth in has been measured and is agreed.",
    "art": "A cut-open igloo with people sitting inside near a small lamp, and blowing snow outside.",
-   "context": "This card looks at a house from far outside India, built from the one material that the place has."
+   "context": "This card looks at a house from far outside India, built from the one material that the place has.",
+   "tier": "opt"
   },
   {
    "concept": "Other beings build houses too: the nest, the burrow and the hive",
@@ -211,7 +226,8 @@
     }
    ],
    "art": "A hanging baya weaver nest with a bird at the door tube, a honeycomb with bees, and a burrow in the ground with a mongoose looking out.",
-   "context": "This card shows that people are one of many animals who build a home."
+   "context": "This card shows that people are one of many animals who build a home.",
+   "tier": "rec"
   },
   {
    "concept": "Your house is also home to other beings",
@@ -233,7 +249,8 @@
     }
    ],
    "art": "A room at night with a gecko near a tube light, a spider web in a corner, a line of ants and a sparrow's nest in a roof hole, each circled.",
-   "context": "This card asks you to count everyone who lives in your house, and people are only some of them."
+   "context": "This card asks you to count everyone who lives in your house, and people are only some of them.",
+   "tier": "rec"
   },
   {
    "concept": "Mud house or cement house: which is better?",
@@ -259,7 +276,12 @@
     }
    ],
    "art": "A mud house and a cement house side by side at noon, with a thermometer in each and a child thinking between them.",
-   "context": "This card gives both sides of a question that builders and families in India still argue about."
+   "context": "This card gives both sides of a question that builders and families in India still argue about.",
+   "tier": "opt",
+   "quiz": [
+    9,
+    10
+   ]
   },
   {
    "concept": "A house and a home are not the same thing",
@@ -284,7 +306,8 @@
     }
    ],
    "art": "A child holding two drawings, one of a city flat and one of a village house, with a dotted line joining them.",
-   "context": "This card asks what makes a house a home, a question with no single answer."
+   "context": "This card asks what makes a house a home, a question with no single answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -814,7 +837,8 @@
    ],
    "a": 2,
    "why": "The room is already full of air, so new air can come in only when old air can go out. If you chose the door or the dark, try the Two Windows Test again with a second hole.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -850,7 +874,8 @@
    ],
    "a": 2,
    "why": "For most of history, people built with what was near. Bamboo grows well in Assam, so it is at hand. It does not mean bamboo is best everywhere. Try finding what grows near you.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -886,7 +911,8 @@
    ],
    "a": 2,
    "why": "A thick wall takes a long time to heat through, so the inside stays cooler for hours. The wall is not wet and does not make cold. Try touching a thick wall and a thin tin sheet in the Sun.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -898,7 +924,8 @@
    ],
    "a": 1,
    "why": "Making cement gives off a great deal of carbon dioxide, a gas that is warming the Earth. Cement is strong, and it does not wash away. So each kind of house has gains and costs.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -1660,7 +1687,8 @@
      "think": "A real house is bigger than a box. What else could you test to find out how air moves through a real room?",
      "parent": "This is a small box with a fan, so it shows the idea, but it does not tell us how air moves through a real room. Scientists often use smoke or measuring tools to follow the air in real buildings. Ask the child what they would test next, such as the size of the holes, or two holes on the same side."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a shoebox with a lid and two small round windows, one covered with clear plastic, a strip of tissue taped inside, a table fan, a ruler, paper and a pencil."
   },
   {
    "id": "e2",
@@ -1774,7 +1802,8 @@
      "think": "Light cannot go round a corner. So how can light ever reach a dark corner of a room?",
      "parent": "The test shows that light goes straight and is stopped by the card. It does not tell us about light that bounces off walls, which is how a white wall helps. Ask the child what test could show that."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three cards of the same size each with a hole in the middle standing upright on clay in a line, a torch at one end and a wall or paper screen at the other, a ruler."
   }
  ],
  "activities": [
@@ -1855,7 +1884,8 @@
      "think": "What would change in your home if the kitchen were next to the sleeping place?",
      "parent": "Smoke and steam need a way out. Cooking jobs often have a window or a chimney nearby."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Jobs in my home: a walk and a map\": sheet of paper, crayons or pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1934,7 +1964,8 @@
      "think": "Both a sloping roof and a flat roof can be the right one. Which weather is each one made for?",
      "parent": "Real houses use what is nearby, and they suit the weather of the place. Both a sloping roof and a flat roof are right for their own place."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: four sheets of paper each with a simple drawn house, one for hot weather, one for rain, one for cold and one for wind, with crayons and pencils."
   },
   {
    "id": "a3",
@@ -1999,7 +2030,8 @@
      "think": "A gecko, a spider and you use the same walls. Whose house is it?",
      "parent": "There is no single answer. Some people feel the house belongs to the family, and others feel it belongs to all who live in it. Let the child decide."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with a pencil and a drawn small house with a gecko, a spider and an ant near it as a house safari checklist."
   }
  ],
  "projects": [
@@ -2114,7 +2146,8 @@
      "think": "If you had a window on the other side of the room, where would the patch go?",
      "parent": "The patch moves because the Sun appears to move across the sky. The light still goes in a straight line through the window each time."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sunny window with a bright patch of light on the floor, small sticky notes marking the patch at three times, a torch, a pencil and a notebook."
   }
  ],
  "challenges": [
@@ -2224,7 +2257,8 @@
     "A house on stilts of rolled paper, as in a flooded place.",
     "A jaali screen made of card with many small holes, so air passes through and the Sun is shaded."
    ],
-   "your_turn": "Now invent your own way to keep the rain out and let the air through. Try it. Which of your ideas worked best?"
+   "your_turn": "Now invent your own way to keep the rain out and let the air through. Try it. Which of your ideas worked best?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the paper child dry, and let a breeze through\": box or a shoe box and cardboard pieces, sticky tape and clay, paper child, tray or a plate, steel bowl of water and a steel spoon, tissue strip, fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

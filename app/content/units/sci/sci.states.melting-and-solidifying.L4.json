@@ -27,67 +27,67 @@
    "term": "Melting",
    "meaning": "Melting is a solid turning into a liquid when it takes in heat.",
    "example": "A spoon of ghee turns clear and runny on a warm dosa.",
-   "art": "A spoon of white ghee sitting on a hot dosa, with a clear golden pool spreading from its edge."
+   "art": "A round black iron tava with a dosa on it, seen from above at a slant. A spoon of white ghee sits on the dosa, and from its edge a clear golden pool spreads outward. Light wisps of warmth rise from the tava."
   },
   {
    "term": "Solidifying",
    "meaning": "Solidifying is a liquid turning into a solid when it gives out heat. It is also called setting.",
    "example": "Melted candle wax turns hard again a minute after it drips.",
-   "art": "A drop of clear melted wax on a steel plate, turning cloudy and hard from its edge inwards."
+   "art": "A shiny steel plate with one drop of melted wax on it. The drop is clear in the centre and cloudy white at the edges, where the wax has hardened. A small arrow points from the edge inwards. A candle stands behind."
   },
   {
    "term": "Freezing",
    "meaning": "Freezing is another word for solidifying. People use it most for water, but scientists use it for any liquid, even melted iron.",
    "example": "Water freezes into ice in the freezer. Melted bronze freezes while it is still glowing red.",
-   "art": "An ice tray half frozen on the left and a glowing red bronze figure cooling in a broken clay mould on the right."
+   "art": "Two scenes side by side. Left: a plastic ice tray half filled with ice and half water. Right: a glowing red bronze figure cooling inside a cracked open clay mould. A label under both says freezing."
   },
   {
    "term": "Melting point",
    "meaning": "The melting point is the temperature at which a solid melts. Each pure substance has its own.",
    "example": "Ice melts at 0 degrees Celsius. Gold melts at 1,064 degrees.",
-   "art": "A number line of temperatures with an ice cube at 0, a coconut at 24, a candle at 60 and a gold bangle at 1,064."
+   "art": "A horizontal number line of temperatures with four marked points: an ice cube at 0, a coconut at 24, a lit candle at 60, and a gold bangle at 1,064. The spaces are drawn in order, with short labels melting point under each."
   },
   {
    "term": "Freezing point",
    "meaning": "The freezing point is the temperature at which a liquid can turn solid. For a pure substance it is the same number as the melting point.",
    "example": "Water can freeze at 0 degrees, the same temperature at which ice melts.",
-   "art": "A thermometer showing 0 with an arrow pointing up labelled melting and an arrow pointing down labelled freezing."
+   "art": "A glass thermometer with its liquid at 0 and an upward arrow on the left labelled melting. A downward arrow on the right is labelled freezing. A small ice cube and a drop of water sit at the thermometer's base."
   },
   {
    "term": "Boiling point",
    "meaning": "The temperature at which a liquid boils and turns into a gas, such as steam.",
    "example": "At sea level, pure water boils at 100 degrees Celsius, so a pan of water with big bubbles is at 100.",
-   "art": "A steel pan of water with big bubbles rising, a cloud of steam above it, and a thermometer in the pan reading 100 degrees."
+   "art": "A steel pan of water on a gas flame with big bubbles rising and a white cloud of steam above it. A thermometer stands in the water and reads 100 degrees. Label: boiling point."
   },
   {
    "term": "Particle",
    "meaning": "A particle is a very tiny piece that a substance is made of, far too small to see.",
    "example": "One small ice cube holds far more water particles than there are grains of sand on Marina Beach.",
-   "art": "An ice cube with a zoomed-in circle showing tiny round particles in neat rows."
+   "art": "An ice cube on a plate, with a zoomed-in circle beside it. Inside the circle are tiny round particles of the same size arranged in neat rows. A thin line joins the circle to the ice cube. Label: particles."
   },
   {
    "term": "Pure substance",
    "meaning": "A pure substance is made of only one kind of particle. It melts at one exact temperature.",
    "example": "Pure water and pure gold are pure substances.",
-   "art": "A zoomed-in circle with particles that are all the same colour and size."
+   "art": "A zoomed-in circle that holds many tiny round particles, all the same colour (blue) and the same size, packed neatly. Beside it a small glass of pure water. One label: pure substance, one kind of particle."
   },
   {
    "term": "Mixture",
    "meaning": "A mixture is two or more substances together. A mixture often melts bit by bit over a range of temperatures.",
    "example": "Ghee is a mixture of many fats, so it goes soft and grainy before it turns fully clear.",
-   "art": "A zoomed-in circle with particles of three colours and sizes, beside a jar of grainy ghee."
+   "art": "A zoomed-in circle holding particles of three colours and three sizes, mixed together. Beside it stands a small steel katori with grainy, half-set ghee in it. Label: mixture."
   },
   {
    "term": "Reversible change",
    "meaning": "A reversible change is a change that can be undone, so that you get the same substance back.",
    "example": "Melted coconut oil sets again in the fridge and is still coconut oil.",
-   "art": "Two arrows in a loop between a bowl of clear oil and a bowl of white set oil."
+   "art": "A bowl of clear coconut oil on the left and a bowl of white set coconut oil on the right. Two curved arrows form a loop between them: one marked warm, one marked cool. The same oil in both."
   },
   {
    "term": "Hidden heat",
    "meaning": "Hidden heat is the heat a solid takes in while it melts without getting any warmer. Scientists call it latent heat.",
    "example": "Ice in a tumbler of water stays at 0 degrees until the last piece has melted.",
-   "art": "A tumbler of ice and water with a thermometer in it reading 0, and arrows of warmth going in from the room."
+   "art": "A tumbler of ice cubes in water with a thermometer in it reading 0. Small arrows of warmth go in from the room into the glass. Some ice has melted, some remains. Label: hidden heat going in."
   },
   {
    "term": "Supercooled",
@@ -99,25 +99,25 @@
    "term": "Seed of ice",
    "meaning": "A seed is the first tiny group of particles that line up in the pattern of the solid. Freezing spreads out from a seed.",
    "example": "A speck of dust in water can help a seed of ice to form.",
-   "art": "A zoomed-in circle of loose water particles, with one small group in a neat six-sided pattern at the centre."
+   "art": "A zoomed-in circle full of loose, scattered blue water particles. At the very centre, one small group of particles has lined up in a neat six-sided pattern. A label points to the group: seed of ice."
   },
   {
    "term": "Brine",
    "meaning": "Brine is water with a lot of salt dissolved in it. Brine freezes at a lower temperature than plain water.",
    "example": "The salty meltwater in a kulfi seller's pot of ice and salt is brine.",
-   "art": "A clay pot packed with ice and salt, with metal kulfi cones standing in the salty water."
+   "art": "A large clay pot packed with crushed ice and salt, with a few metal kulfi cones standing upright in the salty water. A little salty meltwater pools at the bottom. Label: brine."
   },
   {
    "term": "Glass (a solid without a pattern)",
    "meaning": "Glass is a solid whose particles are jumbled, not in rows. Scientists call this an amorphous solid. It has no exact melting point.",
    "example": "A glass bangle softens slowly when a bangle maker heats it, and can be bent into a ring.",
-   "art": "Two zoomed-in circles side by side: one with particles in neat rows labelled crystal, one with particles jumbled labelled glass."
+   "art": "Two zoomed-in circles side by side. The left shows round particles in neat rows, labelled crystal. The right shows the same sort of particles jumbled with no rows, labelled glass. A glass bangle sits below the right."
   },
   {
    "term": "Casting",
    "meaning": "Casting is making an object by pouring a melted substance into a hollow shape and letting it solidify.",
    "example": "Bronze figures in Swamimalai are cast by pouring melted metal into a clay mould.",
-   "art": "Glowing orange metal being poured from a clay pot into the hole of a clay mould."
+   "art": "A potter's clay mould, with a hole at the top. Glowing orange melted metal pours from a small clay pot into the hole, in a thin bright stream. A bronze figure shape is faintly visible inside. Label: casting."
   }
  ],
  "explanations": [
@@ -146,7 +146,8 @@
      "explanation": "They listed ghee, lac and beeswax, and then tin, lead, iron, silver and gold, as solids that become fluid when they meet fire. They said the flowing of water is its own nature, but the flowing of ghee or gold is caused by fire. Today we would say water is only a liquid because the Earth is warm enough."
     }
    ],
-   "art": "A long temperature line from minus 39 to 1,538 degrees with small pictures above it: a silver drop of mercury, an ice cube, a coconut, a pat of butter, a candle and a red-hot iron rod."
+   "art": "A long temperature line from minus 39 to 1,538 degrees with small pictures above it: a silver drop of mercury, an ice cube, a coconut, a pat of butter, a candle and a red-hot iron rod.",
+   "tier": "req"
   },
   {
    "concept": "Solidifying, and the freezing point",
@@ -169,7 +170,8 @@
      "explanation": "Ice always melts at 0 degrees, but water does not always freeze at 0. Clean, still water can be cooled several degrees below 0 and stay liquid. Freezing has to get started, and melting does not. So the melting point is the dependable number."
     }
    ],
-   "art": "A steel jar of ghee cut open to show hard white ghee along the walls and clear liquid ghee still in the middle."
+   "art": "A steel jar of ghee cut open to show hard white ghee along the walls and clear liquid ghee still in the middle.",
+   "tier": "req"
   },
   {
    "concept": "What the particles do when a solid melts",
@@ -196,7 +198,8 @@
      "explanation": "Drawings show particles as little balls. Real particles have no sharp edge, and they never stop moving, even in the coldest solid. The picture is useful and a little wrong."
     }
    ],
-   "art": "Three zoomed-in circles in a row: particles in neat rows shaking a little, the same rows shaking hard with the outer particles breaking away, and loose particles sliding past each other."
+   "art": "Three zoomed-in circles in a row: particles in neat rows shaking a little, the same rows shaking hard with the outer particles breaking away, and loose particles sliding past each other.",
+   "tier": "req"
   },
   {
    "concept": "A melting solid takes in heat but does not get warmer",
@@ -219,7 +222,8 @@
      "explanation": "Heat is not a fluid. It is energy moving from a warmer thing to a cooler one. While ice melts, the energy goes into pulling the particles apart from their places against the pulls between them. It is stored in how the particles are arranged, and it comes back out on freezing."
     }
    ],
-   "art": "A graph drawn on notebook paper: temperature rises, then runs flat at 0 degrees while a small picture shows ice and water together, then rises again once only water is left."
+   "art": "A graph drawn on notebook paper: temperature rises, then runs flat at 0 degrees while a small picture shows ice and water together, then rises again once only water is left.",
+   "tier": "req"
   },
   {
    "concept": "Why ghee and coconut oil are solid on cool mornings",
@@ -246,7 +250,8 @@
      "explanation": "A coconut palm lives where it is warm, and makes a fat that is solid at 24 degrees. Mustard and flax grow through cold winters, and make oils that stay liquid near 0. Researchers have found this pattern in many seed oils, and think this helps seeds to use their stored oil in the weather they sprout in."
     }
    ],
-   "art": "Two pictures of the same kitchen shelf: at 7 in the morning with a thermometer showing 19 degrees and white set coconut oil, and at 2 in the afternoon showing 30 degrees and clear oil."
+   "art": "Two pictures of the same kitchen shelf: at 7 in the morning with a thermometer showing 19 degrees and white set coconut oil, and at 2 in the afternoon showing 30 degrees and clear oil.",
+   "tier": "rec"
   },
   {
    "concept": "Why salt melts ice, and makes it colder",
@@ -273,7 +278,8 @@
      "explanation": "People froze sweet milk with ice and salt long before anyone drew a particle. In a home with no freezer, this is still the way to make kulfi. The practice came first and the explanation came centuries later."
     }
    ],
-   "art": "A zoomed-in view of the wet surface of an ice cube: water particles leaving the neat rows of ice, a few returning, and larger salt particles in the liquid getting in the way of the returning ones."
+   "art": "A zoomed-in view of the wet surface of an ice cube: water particles leaving the neat rows of ice, a few returning, and larger salt particles in the liquid getting in the way of the returning ones.",
+   "tier": "rec"
   },
   {
    "concept": "Supercooling: liquid water below zero",
@@ -300,7 +306,8 @@
      "explanation": "The fish make proteins that cling to tiny ice seeds and stop them from growing, as Arthur DeVries found in the 1960s. Wood frogs do the opposite. They let ice form between their cells in winter and thaw alive in spring, as Janet Storey and Kenneth Storey have studied for many years."
     }
    ],
-   "art": "A clear plastic bottle of water held at an angle, the top third white with needle-like ice spreading downwards into clear water."
+   "art": "A clear plastic bottle of water held at an angle, the top third white with needle-like ice spreading downwards into clear water.",
+   "tier": "opt"
   },
   {
    "concept": "Glass: a solid with no melting point",
@@ -327,7 +334,8 @@
      "explanation": "The honest answer depends on how long you watch. Over a day, pitch is a solid. Over ten years, it is a liquid. Nobody has yet shown whether glass is a true state of matter of its own, or a liquid that has simply become too slow to move."
     }
    ],
-   "art": "A woman bangle maker holding a glowing soft glass rod over a small furnace and winding it around an iron rod, with finished bangles beside her."
+   "art": "A woman bangle maker holding a glowing soft glass rod over a small furnace and winding it around an iron rod, with finished bangles beside her.",
+   "tier": "rec"
   },
   {
    "concept": "Melting and solidifying are reversible changes",
@@ -350,7 +358,8 @@
      "explanation": "The substance comes back but the form does not. How a liquid is cooled decides the grain, the shine and the strength of the solid. Fast-cooled and slow-cooled steel are the same substance and behave very differently."
     }
    ],
-   "art": "A loop of four pictures: a gold bangle, a small pot of glowing liquid gold, a mould being filled, and a pair of gold earrings."
+   "art": "A loop of four pictures: a gold bangle, a small pot of glowing liquid gold, a mould being filled, and a pair of gold earrings.",
+   "tier": "rec"
   },
   {
    "concept": "Melting is not the same as dissolving",
@@ -365,7 +374,8 @@
    ],
    "perspectives": [],
    "one_view": "This is a definition that scientists agreed on so that the two words always mean two different things, and no one disputes it. The one tricky case, salt on ice, has its own card.",
-   "art": "Two tumblers side by side: an ice cube shrinking in plain water labelled melting, and a spoon of sugar vanishing into water labelled dissolving."
+   "art": "Two tumblers side by side: an ice cube shrinking in plain water labelled melting, and a spoon of sugar vanishing into water labelled dissolving.",
+   "tier": "opt"
   },
   {
    "concept": "Shrink or grow: what happens to the size",
@@ -380,7 +390,8 @@
    ],
    "perspectives": [],
    "one_view": "Anyone can measure this with a marked tumbler and get the same result, and no group of scientists reads it differently. The reason, the open ring pattern of ice, is seen directly with X-rays.",
-   "art": "Two plastic tumblers with a marker line on each: one with ice bulging above the line, one with set coconut oil dipping below the line."
+   "art": "Two plastic tumblers with a marker line on each: one with ice bulging above the line, one with set coconut oil dipping below the line.",
+   "tier": "opt"
   },
   {
    "concept": "Some solids skip the liquid",
@@ -403,7 +414,8 @@
      "explanation": "Every one of these substances has a liquid form. We do not see it, because the air on Earth does not press hard enough. Deep inside the Earth the pressure is so great that the iron core is solid, though it is about as hot as the surface of the Sun. Inge Lehmann found this solid inner core in 1936 from earthquake waves."
     }
    ],
-   "art": "A tin of white camphor tablets with one tablet much smaller than the rest, and faint dotted lines rising from it into the air."
+   "art": "A tin of white camphor tablets with one tablet much smaller than the rest, and faint dotted lines rising from it into the air.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -748,7 +760,8 @@
      },
      "parent": "Read the card 'Why salt melts ice, and makes it colder' only after your child has written the three lines."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salt Test: which ice melts most, and which bowl gets coldest?\": ice cubes of the same size, small steel bowls, table salt, sugar, measuring teaspoon and one more spoon, empty tumbler, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -924,7 +937,8 @@
       "why": "While any ice is left, the heat coming in is used for melting. Only when the ice has gone can the heat make the water warmer. It depends on the ice, not on the clock or the room."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Flat Line: does melting ice get warmer?\": digital kitchen thermometer with a metal probe, plastic or steel tumblers of the same size, ice cubes, cold water from the fridge, table salt, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1024,7 +1038,8 @@
      "kid": "Is it the same ghee as at the start? What changed? What made it change?",
      "think": "The ghee got grainy and the oil did not. What might be different inside them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ghee There and Back\": ghee, coconut oil, small steel bowls, wider bowls, ice cubes, warm water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1122,7 +1137,8 @@
      "kid": "One grew and one shrank. Nothing was added. What changed inside? A grown-up warms the oil to pour it back.",
      "think": "Ice floats on water. Would a lump of solid coconut oil float or sink in melted coconut oil?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dip or Bump? What happens to the size\": plastic tumblers of the same size, water, coconut oil, marker pen or two rubber bands, space in the freezer and in the fridge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1200,7 +1216,8 @@
      "kid": "Pour the cold water slowly onto an ice cube. Watch what grows. What was the water waiting for?",
      "think": "The slush is not a hard block. Why did only part of the water freeze?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Flash Freeze: can you catch water below zero?\": small sealed plastic bottles of packaged drinking water, space in the freezer where the bottles can lie flat and not touch, steel bowl and one ice cube, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1290,7 +1307,8 @@
      "kid": "Wipe the tumblers and taste both milks. Only one froze. What did the salt do to the ice?",
      "think": "A kulfi seller keeps adding salt and ice all afternoon. Why does the pot need more of both?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Kulfi Maker's Trick: freeze sweet milk without a freezer\": ice cubes, salt, small steel tumblers, bowls deep enough, milk, teaspoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1321,7 +1339,11 @@
      "items": [
       {
        "f": "Helium, used in party balloons",
-       "b": "About minus 272, and only when squeezed hard. In the open it stays liquid down to the coldest temperature there is."
+       "b": "About minus 272, and only when squeezed hard. In the open it stays liquid down to the coldest temperature there is.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Oxygen, the part of air we breathe in",
@@ -1333,23 +1355,43 @@
       },
       {
        "f": "The alcohol in hand sanitiser",
-       "b": "Minus 114"
+       "b": "Minus 114",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mercury, the silver liquid in old thermometers",
-       "b": "Minus 39"
+       "b": "Minus 39",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea water, as ice",
-       "b": "About minus 2. The salt lowers it."
+       "b": "About minus 2. The salt lowers it.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ice, made from plain water",
-       "b": "0"
+       "b": "0",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil",
-       "b": "About 24"
+       "b": "About 24",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gallium, a metal",
@@ -1357,15 +1399,27 @@
       },
       {
        "f": "Ghee",
-       "b": "From about 28 to about 40. Ghee is a mixture, so it melts bit by bit. Any place between coconut oil and candle wax is right."
+       "b": "From about 28 to about 40. Ghee is a mixture, so it melts bit by bit. Any place between coconut oil and candle wax is right.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Candle wax",
-       "b": "About 60"
+       "b": "About 60",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sulphur, a yellow solid",
-       "b": "115"
+       "b": "115",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tin, used to join wires",
@@ -1373,23 +1427,43 @@
       },
       {
        "f": "Lead, the metal in car batteries",
-       "b": "327"
+       "b": "327",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Zinc, the coating on iron buckets",
-       "b": "420"
+       "b": "420",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Aluminium, as in foil",
-       "b": "660"
+       "b": "660",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Window glass",
-       "b": "No exact melting point. It softens from about 600 to 1,000. Any place between zinc and gold is right. Say why it has no single place."
+       "b": "No exact melting point. It softens from about 600 to 1,000. Any place between zinc and gold is right. Say why it has no single place.",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Table salt, heated alone",
-       "b": "801"
+       "b": "801",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Silver",
@@ -1397,23 +1471,43 @@
       },
       {
        "f": "Gold",
-       "b": "1,064"
+       "b": "1,064",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Copper",
-       "b": "1,085"
+       "b": "1,085",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Iron",
-       "b": "1,538"
+       "b": "1,538",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sand (quartz)",
-       "b": "About 1,700"
+       "b": "About 1,700",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tungsten, the wire in old light bulbs",
-       "b": "3,422, the highest of any metal"
+       "b": "3,422, the highest of any metal",
+       "img": {
+        "src": "media/cards/melting-and-solidifying-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1578,7 +1672,8 @@
      "kid": "Lift out the new casting. Draw every stage. Write what stayed the same and what changed.",
      "think": "A caster in Swamimalai melts an old lamp to make a new figure. Is the figure the lamp?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cast It Twice: one substance, two shapes\": stiff atta dough kneaded with a few drops of oil, small hard objects, coconut oil, water, steel plate, small steel bowl and a wider bowl of warm water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1675,7 +1770,8 @@
      "kid": "Invent your own way, or join two ways. Guess its time. Freeze another coin for tomorrow.",
      "think": "Salt gave the ice no heat at all. So where did the heat come from when the salt melted the ice?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Free the Coin: the fastest rescue from ice\": 3 ice blocks, salt, tumbler of tap water and a wide bowl, steel plate, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

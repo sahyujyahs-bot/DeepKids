@@ -180,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A rubber ball dropped ten times, with ten different bounce marks on a wall ruler and a few of the tiny causes drawn as little labels: finger, dust, spin, spot on the floor.",
-   "context": "In the Class 3 unit you repeated a test three times and took the middle value. This card explains why three was only a start, and why the numbers are never the same."
+   "context": "In the Class 3 unit you repeated a test three times and took the middle value. This card explains why three was only a start, and why the numbers are never the same.",
+   "tier": "req"
   },
   {
    "concept": "Spread, range and the dot plot",
@@ -221,7 +222,8 @@
      ]
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Is the difference real? Compare the gap with the wobble",
@@ -260,7 +262,8 @@
      }
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "How many tries are enough?",
@@ -273,8 +276,9 @@
     "If the ruler taped to the wall sits 1 centimetre too high, a hundred drops of a ball will all be wrong by 1 centimetre."
    ],
    "perspectives": [],
-   "art": "A scale balancing three tries on one side and ten tries on the other, with a thumb pressing the scale down on a side marked 'ruler with a chipped end'.",
-   "context": "A test with ten tries is better than one with three. This card explains how many tries are enough and what repeating cannot fix."
+   "art": "A balance scale. On the left pan three small ticks, on the right ten small ticks, nearly level. Beside it, a ruler with a chipped end at its zero, labelled 'chipped ruler', with an arrow showing every measure is pushed the same way.",
+   "context": "A test with ten tries is better than one with three. This card explains how many tries are enough and what repeating cannot fix.",
+   "tier": "req"
   },
   {
    "concept": "Measuring is rough: error, zero error and resolution",
@@ -288,7 +292,8 @@
    ],
    "perspectives": [],
    "art": "Two targets drawn side by side: one with arrows tightly grouped near the edge, and one with arrows scattered around the centre, each labelled with its word.",
-   "context": "Two people read the same bounce and wrote different numbers. This card explains rough measuring, a chipped ruler and why we check our tools."
+   "context": "Two people read the same bounce and wrote different numbers. This card explains rough measuring, a chipped ruler and why we check our tools.",
+   "tier": "rec"
   },
   {
    "concept": "Hopes fool us: bias and the blind test",
@@ -302,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "A horse in a courtyard tapping his hoof while a man in a long coat stands very still, with a small arrow showing a tiny nod of the man's head.",
-   "context": "You may think your own eyes would never be unfair. This card shows how hopes get into a test, and how scientists keep the tester from knowing which sample is which."
+   "context": "You may think your own eyes would never be unfair. This card shows how hopes get into a test, and how scientists keep the tester from knowing which sample is which.",
+   "tier": "req"
   },
   {
    "concept": "A fair order: why we draw lots",
@@ -316,7 +322,8 @@
    ],
    "perspectives": [],
    "art": "Four folded chits in a steel bowl, a hand drawing one, and four cloths in a row with the numbers 1 to 4 written beside them in the order drawn.",
-   "context": "The order you test things in can quietly change the results. This card explains how a random draw protects a test."
+   "context": "The order you test things in can quietly change the results. This card explains how a random draw protects a test.",
+   "tier": "rec"
   },
   {
    "concept": "A test must match the job: wear tests and valid tests",
@@ -330,7 +337,8 @@
    ],
    "perspectives": [],
    "art": "A cloth stretched over a weighted katori being slid along sandpaper, next to a school bag being rubbed on a bench by a child.",
-   "context": "A test can be fair and repeated but still not tell you what you wanted. This card is about tests that copy real life, and what they miss."
+   "context": "A test can be fair and repeated but still not tell you what you wanted. This card is about tests that copy real life, and what they miss.",
+   "tier": "rec"
   },
   {
    "concept": "A control: do nothing, and watch",
@@ -344,7 +352,8 @@
    ],
    "perspectives": [],
    "art": "Two identical cloth squares on a table, one rubbed on sandpaper and one lying untouched under a small card labelled control.",
-   "context": "After a test, how do you know your test caused the change? This card explains the sample that does nothing, called a control."
+   "context": "After a test, how do you know your test caused the change? This card explains the sample that does nothing, called a control.",
+   "tier": "rec"
   },
   {
    "concept": "Why a ball bounces, and why no two bounces are equal",
@@ -359,7 +368,8 @@
    "perspectives": [],
    "art": "A rubber ball squashing flat against the floor, with a tiny spring drawn inside it, then jumping up, with small labels for sound and warmth leaving the ball.",
    "context": "In the Bounce Test, you drop balls and see a different height each time. This card explains why a ball bounces at all and why no two bounces are the same.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "opt"
   },
   {
    "concept": "Standard tests: so that labs can agree",
@@ -373,7 +383,8 @@
    ],
    "perspectives": [],
    "art": "Three different labs in three countries, each pulling a steel bar of the same size, with the same speed written on each test machine.",
-   "context": "Two labs can test the same thing and get different numbers. This card explains how standards let people agree."
+   "context": "Two labs can test the same thing and get different numbers. This card explains how standards let people agree.",
+   "tier": "opt"
   },
   {
    "concept": "Design for the weakest piece, not the average",
@@ -387,7 +398,8 @@
    ],
    "perspectives": [],
    "art": "A bridge with a tiny car on it and a ghostly row of many heavier lorries drawn faintly on top, showing how much more it could hold.",
-   "context": "The weakest piece sets how safe a thing is. This card explains why engineers look at the spread and not just the middle."
+   "context": "The weakest piece sets how safe a thing is. This card explains why engineers look at the spread and not just the middle.",
+   "tier": "rec"
   },
   {
    "concept": "Can a test ever prove that a material is safe?",
@@ -413,7 +425,8 @@
     }
    ],
    "art": "A row of white swans with one black swan swimming at the edge of the picture, and a question mark above the row.",
-   "context": "We keep saying a test makes us more sure. This card asks whether any test can ever make us completely sure."
+   "context": "We keep saying a test makes us more sure. This card asks whether any test can ever make us completely sure.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1256,7 +1269,8 @@
      },
      "context": "In this step, you decide which differences are real and which are not, and you write it as a scientist would."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounce Test: ten drops, four balls\": rubber ball or a cricket-tennis ball that bounces well, table-tennis ball or any small hollow ball that bounces, marble, ball of modelling clay or crumpled kitchen foil, tailor's tape measure or a long paper strip marked in centimetres, 4 folded paper chits, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1426,7 +1440,8 @@
      "parent": "Be honest about what you see. With five people, the dots may be messy. If the open round sits mostly above zero and the blind round is spread around zero, the label pushed the scores. If both rows look alike, you have found no push. Both results are fine. Do not delete anyone's score.",
      "context": "In this step, you turn the scores into differences and draw them, so you can see whether labels made a push."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Secret Code Test: does a label change what we feel?\": one soft piece of old cotton cloth, scissors, 2 small paper labels: one that says 'Premium' with a star drawn in gold or yellow, tape or a rubber band, coin, scarf, at least 5 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1625,7 +1640,8 @@
      "parent": "With only two runs per cloth, many pairs will overlap, and that is a good result to talk about. Ask: how many more runs would you want before you told a friend which cloth to buy?",
      "context": "In this step, you draw the results and write what you can honestly say."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rub Test: which cloth wears through first?\": 4 kinds of old cloth, 3 sheets of the coarsest sandpaper you can find, flat-bottomed steel katori, about 30 one-rupee coins, strong rubber band or a hair band, masking tape and a pencil, 4 paper chits and a bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1752,7 +1768,8 @@
      ],
      "context": "In this step, you calibrate the faulty ruler against a good one and find its zero error."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Rulers, One Strip: how rough is our measuring?\": strip of paper about 25 centimetres long and 2 centimetres wide, school ruler, tailor's cloth tape measure, second strip of stiff paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1870,7 +1887,8 @@
      "parent": "A good claim may be: the long rice is longer than the short rice, because the ranges do not touch. The control tells us how big a gap can be by chance alone.",
      "context": "In this step, you write what you can honestly say about the two kinds of rice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice Lengths: are two kinds of rice really different?\": spoonful of basmati rice, spoonful of ponni rice, second spoonful from the same packet of the short-grain rice, school ruler marked in millimetres, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2002,7 +2020,8 @@
      },
      "context": "In this step, you compare your hands with luck. A result near the luck row means you are no better than guessing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eight Matchboxes: is your hand better than luck?\": 8 matchboxes or small identical boxes, 40 one-rupee coins, bowl, paper and pencil, helper who fills the boxes and does not tell, screen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2085,7 +2104,8 @@
      },
      "context": "In this step, you plan a test for one claim, ready for the Family Test Report project."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Claim Detective: how was that number made?\": 3 or 4 labels, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2185,7 +2205,8 @@
      "kid": "Read your rule aloud.",
      "context": "In this step, you share your rule and talk about what a scientist loses by deleting odd results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep or Chuck? Six odd results\": paper and pencil, dot plots from the Bounce Test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2319,7 +2340,8 @@
      "context": "In this step, you write your result honestly, with its limits."
     }
    ],
-   "safety": "Water on the floor is slippery, so work over a tray and wipe up spills. Scissors only with a grown-up."
+   "safety": "Water on the floor is slippery, so work over a tray and wipe up spills. Scissors only with a grown-up.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wet or Dry? Does the strongest paper stay the strongest?\": strips 1 centimetre wide and 20 centimetres long, 2 clothes pegs, small paper cup or plastic katori, jug of water, scissors and a ruler, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2456,7 +2478,8 @@
      "context": "In this step, you write and share the report. This is how real scientists end a test."
     }
    ],
-   "safety": "Use only safe things to test: no flame, hot water, chemicals, blades or foods that someone is allergic to. A grown-up checks the plan and cuts anything sharp."
+   "safety": "Use only safe things to test: no flame, hot water, chemicals, blades or foods that someone is allergic to. A grown-up checks the plan and cuts anything sharp.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Test Report: a claim, tested properly\": claim you chose in Claim Detective, at least 10 pieces of each of two things, secret code labels: small paper tags marked with letters, measuring tool such as a medicine cup, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2563,7 +2586,8 @@
      },
      "context": "In this step, you compare and improve."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steady Hands: shrink the wobble of a drop\": ball that bounces well, cardboard tube, masking tape, scissors, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2664,7 +2688,8 @@
      },
      "context": "In this step, you compare and fix the recipe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pass the Recipe: can another family get your answer?\": simple test, paper and pencil, friend or a cousin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

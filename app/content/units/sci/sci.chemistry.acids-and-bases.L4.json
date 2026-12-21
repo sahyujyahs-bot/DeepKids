@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "After a big wedding feast, a grown-up chews a white tablet, and the burning in their chest goes away within minutes. The burning is in the chest, but the tablet goes down into the stomach. So how did it stop the burn?",
-  "text": "A burning in the chest after a meal is called heartburn. It has nothing to do with the heart. Acid from the stomach has splashed up into the food pipe, and the food pipe has no shield against it. A tablet that stops the burning must change that acid. In this lesson you make a glass of 'stomach acid' with vinegar and cabbage water. Then you race different powders to see which one beats it. You also learn to read the pH scale with real numbers, and you find out why the stomach does not burn itself.",
+  "text": "A burning in the chest after a meal is called heartburn. It has nothing to do with the heart. Acid from the stomach has splashed up into the food pipe, and the food pipe has no shield against it. A tablet that stops the burning must change that acid. In this lesson you make a glass of 'stomach acid' with vinegar and cabbage water. You also learn to read the pH scale with real numbers, and you find out why the stomach does not burn itself.",
   "art": "A grown-up at a wedding feast table with a banana-leaf plate, holding a hand to the chest and chewing a white tablet, with a glass of water nearby."
  },
  "outcomes": [
@@ -31,7 +31,7 @@
   {
    "term": "Hydrogen ion",
    "meaning": "A tiny hydrogen particle that carries an electric charge and floats free in a watery liquid. The more hydrogen ions a liquid has, the more acidic it is.",
-   "example": "Lemon juice holds about 100,000 times more hydrogen ions than pure water.",
+   "example": "Lemon juice holds about 100,000 times more hydrogen ions than pure water. Hydrochloric acid in water gives hydrogen ions and chloride ions: HCl + H2O → H3O+ + Cl−.",
    "art": "A glass of lemon juice zoomed in to show many small particles marked H plus, and a glass of water zoomed in to show very few."
   },
   {
@@ -54,63 +54,93 @@
   },
   {
    "term": "Neutral",
-   "meaning": "Neither acidic nor basic. A neutral liquid has equal amounts of acid-type and base-type particles.",
-   "example": "Pure water is neutral, at pH 7.",
+   "meaning": "Neither acidic nor basic. A neutral liquid has equal amounts of hydrogen ions and hydroxide ions.",
+   "example": "Table salt dissolved in water is neutral, at about pH 7.",
    "art": "A balance with two equal piles of tiny particles, one marked acid and one marked base."
   },
   {
    "term": "Stomach acid",
    "meaning": "A strong acid, called hydrochloric acid, that cells in the stomach wall make on purpose. It starts the digestion of protein and kills many germs that arrive with food.",
    "example": "The acid in an empty stomach is about pH 1 to 2, strong enough to sting a cut.",
-   "art": "A cut-open stomach showing a pool of acid in the middle and a thick layer of slimy mucus along the wall."
+   "art": "A cut-open stomach showing a pool of acid in the middle and a thick layer of slimy mucus along the wall. Labels: 'acid', 'mucus', 'wall'. Yellow acid, clear mucus, pink wall."
   },
   {
    "term": "Enzyme",
    "meaning": "A natural helper made by living cells that speeds up one kind of change, such as breaking food into smaller pieces. Each enzyme works best at its own pH.",
    "example": "The enzyme pepsin, in the stomach, breaks the protein in dal, egg and paneer into smaller pieces.",
-   "art": "A big protein chain being cut into small pieces by a pair of scissors labelled pepsin."
+   "art": "A big protein chain being cut into small pieces by a pair of scissors labelled 'pepsin'. The chain in colour, the cut pieces drifting away. A bowl of dal at the edge."
   },
   {
    "term": "Mucus",
    "meaning": "A thick, slippery, wet coating made by cells. Mucus protects the soft inside of the stomach, the nose and the throat.",
    "example": "The mucus in the stomach holds a little base, so the stomach wall stays close to neutral even when the middle of the stomach is full of acid.",
-   "art": "A thin slice of stomach wall with a coloured layer of mucus between the wall and the acid."
+   "art": "A thin slice of stomach wall with a coloured layer of mucus between the wall and the acid. Labels: 'acid', 'mucus', 'wall'. A small base marker in the mucus layer."
   },
   {
    "term": "Heartburn",
    "meaning": "A burning feeling in the chest that happens when stomach acid splashes up into the food pipe, which has no mucus shield.",
    "example": "A very big, oily meal can make acid splash up when you lie down straight after eating.",
-   "art": "A body outline with a food pipe and a stomach, and a few drops of acid splashing up into the pipe."
+   "art": "A body outline with a food pipe and a stomach, and a few drops of acid splashing up into the pipe. A small person-free burning mark on the chest. Labels: 'acid', 'food pipe'."
   },
   {
    "term": "Antacid",
    "meaning": "A medicine or powder that is a base. It reacts with stomach acid and uses some of it up.",
-   "example": "Milk of magnesia, cooking soda and many chewable tablets work as antacids.",
+   "example": "Milk of magnesia and many chewable tablets work as antacids: Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O.",
    "art": "A white tablet dropping into a pool of acid, with the acid level getting lower."
   },
   {
    "term": "Neutralise",
    "meaning": "To use up acid by adding a base, or use up a base by adding acid, until the mixture moves towards neutral.",
-   "example": "Cooking soda neutralises vinegar and makes fizzing carbon dioxide gas.",
+   "example": "Cooking soda neutralises vinegar and makes fizzing carbon dioxide gas: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2.",
    "art": "A glass of pink liquid turning purple as a scoop of white powder is added."
   },
   {
    "term": "Bicarbonate",
-   "meaning": "A gentle base. Cooking soda is sodium bicarbonate. Your own body also makes bicarbonate to protect the stomach wall and to neutralise acid after the stomach.",
+   "meaning": "A gentle base, with the formula HCO3−. Cooking soda is sodium bicarbonate. Your own body also makes bicarbonate to protect the stomach wall and to neutralise acid after the stomach.",
    "example": "Fruit salt such as Eno holds bicarbonate and a dry acid. It fizzes in water, because the two meet and react.",
-   "art": "A packet of cooking soda and a tiny drawing of the stomach wall releasing bubbles of bicarbonate."
+   "art": "A packet of cooking soda beside a spoon, and a tiny drawing of the stomach wall releasing bubbles of bicarbonate on its inner side. Labels: 'cooking soda', 'bicarbonate'."
   },
   {
    "term": "Helicobacter pylori",
    "meaning": "A spiral-shaped bacterium that lives in the stomachs of more than half of all people. Most of the time it does no harm. Sometimes it causes sore patches, called ulcers.",
    "example": "Barry Marshall and Robin Warren showed in the 1980s that this bacterium causes most stomach ulcers.",
-   "art": "A spiral-shaped bacterium drawn big, burrowing into the mucus of a stomach wall."
+   "art": "A spiral-shaped bacterium drawn large, burrowing into the clear mucus layer of a stomach wall, drawn as a cut-away. Wall in pink, mucus in pale blue. Labels: 'Helicobacter pylori', 'mucus', 'wall'."
   },
   {
    "term": "Ulcer",
    "meaning": "A sore patch in the stomach wall or the first part of the small intestine, where the protective layer has worn away.",
-   "example": "Most ulcers are caused by the bacterium Helicobacter pylori or by some painkillers.",
-   "art": "A cut-away of the stomach wall with a small crater-shaped sore in the lining."
+   "example": "Some painkillers, taken often on an empty stomach, can thin the mucus until an ulcer forms.",
+   "art": "A cut-away of the stomach wall with a small crater-shaped sore in the lining, the mucus layer worn away at that spot. Labels: 'ulcer', 'mucus gone'."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The smallest piece of an element. It has a middle called the nucleus, with electrons moving around it.",
+   "example": "One atom of hydrogen has 1 proton and 1 electron.",
+   "art": "An atom drawn as a small dot in the middle with two rings around it and tiny dots on the rings, as a simple diagram on a plain background. Labels: 'nucleus', 'electrons', 'shells'."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a minus charge that moves around the middle of an atom.",
+   "example": "A chlorine atom has 17 electrons. An atom has as many electrons as protons.",
+   "art": "A nucleus drawn in the middle with rings around it, and tiny dots marked with a minus sign on the rings. Labels: 'nucleus', 'electron, minus'."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around an atom's middle where electrons are. The first shell holds 2 electrons, the second 8, and the third up to 8 in the first 20 elements.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "Three rings around a small nucleus, drawn for sodium, with two dots on the inner ring, eight on the middle ring and one on the outer ring. A number beside each ring. Label: 'sodium'."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or group of atoms that has gained or lost electrons, so it carries a charge.",
+   "example": "Chlorine gains 1 electron and becomes the chloride ion, Cl−. A hydrogen atom that loses its electron is a hydrogen ion, H+.",
+   "art": "A chlorine atom with 17 dots, next to a chloride ion with 18 dots and a small minus sign. An arrow shows one dot added. Labels: 'chlorine', 'chloride'."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Atoms joined by sharing electrons, so that they move as one piece.",
+   "example": "A water molecule is 1 oxygen and 2 hydrogens, sharing 2 pairs of electrons.",
+   "art": "A water molecule drawn as a big circle with two small circles on it and dots in between them as shared pairs. Labels: 'oxygen', 'hydrogen', 'shared'."
   }
  ],
  "explanations": [
@@ -119,126 +149,3007 @@
    "status": "defined",
    "context": "Last year you used red cabbage water to sort liquids by colour, from sour to soapy. This card says what the pH number is really counting.",
    "definition": "pH is a number that tells how many free hydrogen ions a watery liquid holds. The more hydrogen ions, the lower the pH.",
-   "description": "Acids give out tiny charged particles of hydrogen when they dissolve in water. Those are hydrogen ions, and pH counts them. Even pure water has a very few of them. About one water particle in every 550 million splits in two. It makes one hydrogen ion and one partner particle called a hydroxide ion, always in equal numbers. So pure water is balanced, and its pH is 7. An acid adds hydrogen ions, so the pH falls below 7. A base takes hydrogen ions out of the water or adds hydroxide ions, so the pH rises above 7. Most everyday liquids lie between 0 and 14. Very strong acids go below 0, and very strong bases go above 14.",
+   "description": "pH is a number that tells how many free hydrogen ions a watery liquid holds. The more hydrogen ions, the lower the pH. Acids give out tiny charged particles of hydrogen when they dissolve in water. Those are hydrogen ions, and pH counts them. For example, hydrochloric acid does this: HCl + H2O → H3O+ + Cl−. The hydrogen ion rides on a water particle as H3O+, and the acid leaves behind chloride, Cl−. Even pure water has a very few hydrogen ions. About one water particle in every 550 million splits in two: 2 H2O ⇌ H3O+ + OH−. The two-way arrow ⇌ means the change runs both ways all the time. It makes one hydrogen ion and one partner particle called a hydroxide ion, OH−, always in equal numbers. So pure water is balanced, and its pH is 7. An acid adds hydrogen ions, so the pH falls below 7. A base takes hydrogen ions out of the water or adds hydroxide ions, so the pH rises above 7. Most everyday liquids lie between 0 and 14. Very strong acids go below 0, and very strong bases go above 14.",
    "examples": [
     "Lemon juice has a pH of about 2. It holds a great many hydrogen ions.",
     "Pure water has a pH of 7. Its hydrogen ions and hydroxide ions are equal in number.",
     "Soapy water has a pH of about 9 or 10. It holds very few hydrogen ions and many hydroxide ions."
    ],
    "perspectives": [],
-   "art": "Three zoomed-in glasses: lemon juice with many red dots, water with a few red dots and a few blue dots in equal numbers, and soapy water with mostly blue dots."
+   "art": "Three zoomed-in glasses: lemon juice with many red dots, water with a few red dots and a few blue dots in equal numbers, and soapy water with mostly blue dots.",
+   "tier": "req",
+   "more": [
+    "Here is what is inside a particle first. Every atom has a middle called the nucleus. It holds protons, which carry a plus charge. Electrons, which carry a minus charge, move around it in layers called shells.",
+    "An atom has as many electrons as protons, so the plus and minus cancel. The first shell holds 2 electrons. The second holds 8. The third holds up to 8 more in the first 20 elements. Electrons fill the inner shells first.",
+    {
+     "type": "atom",
+     "title": "Three atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron, alone in the first shell."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, then 8, then 7 in the third shell. Room for 1 more."
+      }
+     ]
+    },
+    "A hydrogen atom has 1 proton and 1 electron. Take that electron away, and only the proton is left. That bare proton is the hydrogen ion, H+. It has no shell at all.",
+    "An atom that gains an electron becomes a minus ion. Chlorine has room for 1 more, so it can take one and become chloride, Cl−. Its outer shell is then full with 8.",
+    {
+     "type": "atom",
+     "title": "Chlorine and its ion, chloride",
+     "atoms": [
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 plus and 17 minus. No charge."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "17 plus and 18 minus: 2, 8, 8. The extra electron makes it minus 1."
+      }
+     ]
+    },
+    "Hydrochloric acid, HCl, is a hydrogen atom sharing one pair of electrons with chlorine. In water, the hydrogen leaves as an ion and does not take the shared electron. The chlorine keeps it and becomes Cl−. The ion lands on a water particle, and together they are H3O+.",
+    {
+     "type": "molecule",
+     "title": "Hydrochloric acid",
+     "formula": "HCl",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "One shared pair joins hydrogen and chlorine. Chlorine keeps 6 more outer electrons, in 3 pairs."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCl + H2O → H3O^+ + Cl^−",
+       "say": "The acid gives its hydrogen ion to a water particle. The water becomes H3O+, and the chlorine becomes the chloride ion. Each side has 1 chlorine, 3 hydrogens and 1 oxygen.",
+       "pic": [
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "2 H2O ⇌ H3O^+ + OH^−",
+       "say": "In pure water, one water particle gives a hydrogen ion to another. This makes H3O+ and hydroxide, OH−, in equal numbers. Each side has 4 hydrogens and 2 oxygens.",
+       "pic": [
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Every step on the pH scale is ten times bigger",
+   "concept": "Each pH step is ten times",
    "status": "defined",
    "context": "The pH scale looks like a ruler from 0 to 14. This card says why it does not work like a ruler.",
    "definition": "When the pH goes down by one number, the liquid has ten times as many hydrogen ions. When the pH goes up by one number, it has ten times fewer.",
-   "description": "On a ruler, every step is the same size. The pH scale is different. Each step multiplies by ten. Vinegar at pH 3 has ten times as many hydrogen ions as a drink at pH 4. Lemon juice at pH 2 has ten times as many as vinegar, and a hundred times as many as the drink at pH 4. From lemon juice at pH 2 up to pure water at pH 7 is five steps. That is ten times ten times ten times ten times ten, which is 100,000. So lemon juice has 100,000 times as many hydrogen ions as pure water. Scientists use scales like this when the numbers they measure run from very small to very large. The small numbers on the pH scale hide huge differences. Earthquake magnitudes work in a similar way, because each whole number is about ten times more shaking.",
+   "description": "On a ruler, every step is the same size. The pH scale is different. Each step multiplies by ten. Vinegar at pH 3 has ten times as many hydrogen ions as a drink at pH 4. Lemon juice at pH 2 has ten times as many as vinegar, and a hundred times as many as the drink at pH 4. From lemon juice at pH 2 up to pure water at pH 7 is five steps. That is ten times ten times ten times ten times ten, which is 100,000. So lemon juice has 100,000 times as many hydrogen ions as pure water. In symbols, pH = −log10[H+], where [H+] is the amount of hydrogen ions in a litre of liquid, in moles. At pH 2 that is 0.01 mole, and at pH 7 it is 0.0000001 mole. Scientists use scales like this when the numbers they measure run from very small to very large. The small numbers on the pH scale hide huge differences. Earthquake magnitudes work in a similar way, because each whole number is about ten times more shaking.",
    "examples": [
     "pH 3 holds 100 times as many hydrogen ions as pH 5.",
     "The acid in an empty stomach, at pH 2, holds about 250,000 times as many hydrogen ions as blood, at pH 7.4.",
-    "A tiny drop of strong acid in a glass changes the pH of plain water by many steps at once."
+    "pH 4 holds 1,000 times as many hydrogen ions as pH 7, because it is three steps lower."
    ],
    "perspectives": [],
-   "art": "A ladder with rungs numbered 2 to 7 and a pile of dots beside each rung, each pile ten times bigger than the one above it."
+   "art": "A ladder with rungs numbered 2 to 7 and a pile of dots beside each rung, each pile ten times bigger than the one above it.",
+   "tier": "req"
   },
   {
    "concept": "Indicators: dyes that show hydrogen ions",
    "status": "defined",
    "context": "You used red cabbage water to sort liquids last year. This card says why a dye can change colour, and what other indicators do.",
    "definition": "An indicator is a dye whose colour changes with the number of hydrogen ions around it.",
-   "description": "A dye particle is made of atoms joined in a shape. When hydrogen ions attach to it, or let go of it, the shape changes a little. A different shape soaks up different colours of light, so we see a different colour. Red cabbage holds a dye called anthocyanin. It is red at pH 1 to 3, purple near pH 6 to 7, blue near pH 8 to 9, green near pH 10 to 12, and yellow above that. Litmus, a dye from lichens, is red in acids and blue in bases. Turmeric is yellow in acids and turns red in bases. That is why kumkum, which is made from turmeric and lime, is red. Universal indicator is a mixture of several dyes, so it gives a different colour at almost every number. Cabbage colours are only rough. They change with the cabbage, the water and the light.",
+   "description": "A dye particle is made of atoms joined in a shape. When hydrogen ions attach to it, or leave it, the shape changes a little: HIn ⇌ H+ + In−. Here HIn is the dye with its hydrogen ion on, and In− is the dye with it off. A different shape soaks up different colours of light, so we see a different colour. Red cabbage holds a dye called anthocyanin. It is red at pH 1 to 3, purple near pH 6 to 7, blue near pH 8 to 9, green near pH 10 to 12, and yellow above that. Litmus, a dye from lichens, is red in acids and blue in bases. Turmeric is yellow in acids and turns red in bases. That is why kumkum, which is made from turmeric and lime, is red. Universal indicator is a mixture of several dyes, so it gives a different colour at almost every number. Cabbage colours are only rough. They change with the cabbage, the water and the light.",
    "examples": [
     "Red cabbage water turns pink in vinegar and green in washing powder water.",
     "Turmeric water turns red when a pinch of cooking soda is stirred in.",
     "Butterfly pea flower tea is blue, turns purple in lemon juice and turns green in soapy water."
    ],
    "perspectives": [],
-   "art": "A dye particle drawn in two shapes with a hydrogen ion attached to one, and two glasses beside them in different colours."
+   "art": "A dye particle drawn in two shapes, one with a hydrogen ion attached and one without, and two glasses beside them in different colours. Arrows between shapes. Labels: 'HIn', 'In-'.",
+   "tier": "req",
+   "more": [
+    "A dye particle is far too big to draw atom by atom here, so we call it HIn. The picture below is the change of its hydrogen ion, H+, going on and coming off.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HIn ⇌ H^+ + In^−",
+       "say": "The dye can hold on to a hydrogen ion or let it go, and the change goes both ways. More hydrogen ions around it push it to HIn. Fewer let it become In−. The two shapes have different colours.",
+       "pic": [
+        "HIn",
+        "⇌",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        "In−"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "pH paper and pH meters: how exact is a reading?",
+   "concept": "pH paper and pH meters",
    "status": "defined",
    "context": "A colour gives only a rough idea of pH. This card is about how scientists get an exact number.",
    "definition": "A pH strip gives a number by matching its colour to a chart. A pH meter gives a number by measuring a tiny electric voltage.",
    "description": "pH paper is a strip soaked in several indicators. You dip it, wait a few seconds, and match its colour to the chart on the pack. Most strips read whole numbers, so they are right to within about one step. A step is ten times, so even that is a very useful reading. A pH meter has a thin glass bulb on a probe. The glass makes a tiny voltage that changes with the number of hydrogen ions in the liquid it is dipped in. The meter turns the voltage into a number, and a good one reads to one hundredth of a step. A dark or coloured liquid can hide a strip's colour, and a dirty probe gives a wrong number. So scientists measure again, rinse between samples, and say how sure they are.",
    "examples": [
     "A strip dipped in lemon juice turns red-orange and reads about 2.",
-    "A school pH meter reads a glass of plain water at 7.1 and a glass of left-open water at 6.4.",
+    "A school pH meter reads a glass of plain water at 7.1 and a glass of left-open water at 6.4. The open glass is lower because carbon dioxide from the air dissolves in it: CO2 + H2O ⇌ H+ + HCO3−.",
     "Cabbage water can tell pink from purple from green, but it cannot tell pH 4 from pH 5."
    ],
    "perspectives": [],
-   "art": "A pH strip dipped in a glass beside its colour chart, and a pH meter with a thin glass probe in a second glass."
+   "art": "A pH strip dipped in a glass beside its colour chart, and a pH meter with a thin glass probe in a second glass.",
+   "tier": "rec",
+   "more": [
+    "The drop in the open glass comes from carbon dioxide, CO2. It is one carbon atom sharing two pairs of electrons with each of two oxygen atoms. In water, a little of it makes a hydrogen ion and a bicarbonate ion.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O ⇌ H^+ + HCO3^−",
+       "say": "Carbon dioxide and water join, then split into a hydrogen ion and bicarbonate. Bicarbonate has 1 hydrogen, 1 carbon and 3 oxygens, and one extra electron, so it is minus 1. Each side has 1 carbon, 2 hydrogens and 3 oxygens.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Stomach acid: an acid made on purpose",
    "status": "defined",
    "context": "The burning in heartburn comes from stomach acid. This card says what that acid is and why the stomach makes it.",
    "definition": "Stomach acid is hydrochloric acid, which cells in the stomach wall make and pour into the stomach.",
-   "description": "Cells in the wall of your stomach pump hydrogen ions and chloride ions into the stomach, so it holds hydrochloric acid. On an empty stomach the pH is about 1 to 2. While food is inside, the pH rises for a while, and then the stomach makes more. The acid does three jobs. It kills many germs that arrive on food. It unfolds the long protein chains in dal, egg and paneer, so they can be cut. And it wakes up pepsin, an enzyme that the stomach makes in a sleeping form. Pepsin cuts protein into smaller pieces. The stomach can start making acid before the food even arrives. The sight and smell of a hot sambar are enough.",
+   "description": "Cells in the wall of your stomach pump hydrogen ions and chloride ions into the stomach, so it holds hydrochloric acid: HCl + H2O → H3O+ + Cl−. On an empty stomach the pH is about 1 to 2. While food is inside, the pH rises for a while, and then the stomach makes more. The acid does three jobs. It kills many germs that arrive on food. It unfolds the long protein chains in dal, egg and paneer, so they can be cut. And it wakes up pepsin, an enzyme that the stomach makes in a sleeping form. Pepsin cuts protein into smaller pieces. The stomach can start making acid before the food even arrives. The sight and smell of a hot sambar are enough.",
    "examples": [
-    "Pepsin works best at about pH 2. In plain water, it hardly works at all.",
+    "Pepsin works best at about pH 2. In plain water, pepsin hardly works at all.",
     "People with too little stomach acid get some infections of the gut more easily.",
     "The sight and smell of food can start the stomach making acid, a few minutes before the first bite."
    ],
    "perspectives": [],
-   "art": "A cut-open stomach with a plate of dal and rice approaching, pump cells in the wall pushing hydrogen ions in, and pepsin scissors cutting a protein chain."
+   "art": "A cut-open stomach with a plate of dal and rice approaching, pump cells in the wall pushing hydrogen ions in, and pepsin scissors cutting a protein chain.",
+   "tier": "req",
+   "more": [
+    "The stomach wall pumps out hydrogen ions and chloride ions. Together they are hydrochloric acid in water. Chloride is a chlorine atom with one extra electron, and a hydrogen ion is a hydrogen atom with its electron gone.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCl + H2O → H3O^+ + Cl^−",
+       "say": "Hydrochloric acid gives its hydrogen ion to water. The water becomes H3O+ and the chlorine becomes chloride, Cl−.",
+       "pic": [
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why the stomach does not burn itself",
    "status": "defined",
    "context": "The stomach holds an acid that can sting a cut. This card is about how it avoids being burnt.",
    "definition": "The stomach wall is protected by a coat of mucus that holds a base, and by cells that are replaced every few days.",
-   "description": "The stomach wall has three defences. First, a thick coat of mucus covers the wall, like a wet gel. Second, the mucus traps bicarbonate, which is a base. The middle of the stomach is at about pH 2, but the layer touching the wall is close to pH 7. The acid is neutralised on its way through the coat. Third, the cells of the wall live only a few days. New cells keep replacing the worn ones. So the stomach is not safe because it is tough. It is safe because it is being made again, all the time. If the coat thins or the cells are damaged, acid reaches them, and a sore patch called an ulcer can form.",
+   "description": "The stomach wall has three defences. First, a thick coat of mucus covers the wall, like a wet gel. Second, the mucus traps bicarbonate, which is a base. The middle of the stomach is at about pH 2, but the layer touching the wall is close to pH 7. The acid is neutralised on its way through the coat: HCO3− + H3O+ → 2 H2O + CO2. The bicarbonate takes the hydrogen ions, and they end up as water and carbon dioxide. Third, the cells of the wall live only a few days. New cells keep replacing the worn ones. So the stomach is not safe because it is tough. It is safe because it is being made again, all the time. If the coat thins or the cells are damaged, acid reaches them, and a sore patch called an ulcer can form.",
    "examples": [
     "Painkillers such as aspirin can thin the mucus, which is why a doctor says to take them after food.",
     "A small crack in the mucus lets acid reach the cells, and an ulcer can start there.",
     "The mucus coat is a thin gel layer, less than a millimetre thick."
    ],
    "perspectives": [],
-   "art": "A slice of stomach wall: acid at the top at pH 2, a mucus layer with bubbles of bicarbonate in the middle, and the wall at the bottom at pH 7."
+   "art": "A slice of stomach wall: acid at the top at pH 2, a mucus layer with bubbles of bicarbonate in the middle, and the wall at the bottom at pH 7.",
+   "tier": "rec",
+   "more": [
+    "Bicarbonate is a group of atoms with one extra electron, so it is a minus ion. A hydrogen ion joins it, and then a second hydrogen ion joins in the form of H3O+. The pieces then rearrange into two waters and carbon dioxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCO3^− + H3O^+ → 2 H2O + CO2",
+       "say": "Bicarbonate takes a hydrogen ion from the acid. The minus and plus charges cancel. Each side has 4 hydrogens, 4 oxygens and 1 carbon.",
+       "pic": [
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Heartburn and antacids",
    "status": "defined",
    "context": "A tablet stops the burning in minutes. This card says what the tablet does and what it cannot do.",
    "definition": "An antacid is a base. It reacts with acid and uses some of it up, so the pH rises.",
-   "description": "At the top of your stomach, a ring of muscle works like a door. It lets food in and keeps acid down. Sometimes it opens when it should not, and a little acid splashes up into the food pipe. The food pipe has no mucus shield, so it burns. That is heartburn. An antacid is a base such as sodium bicarbonate, calcium carbonate, magnesium hydroxide or aluminium hydroxide. It reacts with the acid and makes a salt and water. The carbonates also make carbon dioxide gas, which may bring a burp. Antacids do not stop the stomach making acid. They only use up what is already there, so the relief lasts from less than an hour to a few hours. Heartburn that comes often needs a doctor, because it can hide other problems. Children should not be given medicines without asking a doctor.",
+   "description": "At the top of your stomach, a ring of muscle works like a door. It lets food in and keeps acid down. Sometimes it opens when it should not, and a little acid splashes up into the food pipe. The food pipe has no mucus shield, so it burns. That is heartburn. An antacid is a base such as sodium bicarbonate, calcium carbonate, magnesium hydroxide or aluminium hydroxide. It reacts with the acid and makes a salt and water: NaHCO3 + HCl → NaCl + H2O + CO2 for sodium bicarbonate, CaCO3 + 2 HCl → CaCl2 + H2O + CO2 for calcium carbonate, Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O for magnesium hydroxide, and Al(OH)3 + 3 HCl → AlCl3 + 3 H2O for aluminium hydroxide. With a hydroxide, the real change is H3O+ + OH− → 2 H2O: the hydrogen ions of the acid are taken up by the base. The carbonates also make carbon dioxide gas, which may bring a burp. Antacids do not stop the stomach making acid. They only use up what is already there, so the relief lasts from less than an hour to a few hours. Heartburn that comes often needs a doctor, because it can hide other problems. Children should not be given medicines without asking a doctor.",
    "examples": [
     "Cooking soda in water, milk of magnesia and chewable tablets all work as antacids.",
-    "Eno fruit salt holds bicarbonate and a dry acid. In water, it fizzes, and the liquid left is usually a little basic.",
+    "Eno fruit salt holds bicarbonate and a dry acid. In water, they react and fizz: H+ + HCO3− → H2O + CO2. The liquid left is usually a little basic.",
     "Lying down straight after a big meal makes it easier for acid to splash up."
    ],
    "perspectives": [],
-   "art": "A stomach with its top door slightly open and a few drops of acid rising into the food pipe, and a white tablet dissolving in the acid below."
+   "art": "A stomach with its top door slightly open and a few drops of acid rising into the food pipe, and a white tablet dissolving in the acid below.",
+   "tier": "rec",
+   "more": [
+    "Many antacids are salts or bases made of ions. A sodium atom has 11 electrons: 2, 8 and 1. Sodium gives its 1 outer electron to chlorine, which had 7 and now has 8. Sodium becomes Na+ and chlorine becomes Cl−. The two ions pull together and make the salt, sodium chloride.",
+    {
+     "type": "transfer",
+     "title": "Making the salt in an antacid reaction",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "Calcium has 20 electrons: 2, 8, 8 and 2. It gives 2 and becomes Ca2+. Magnesium has 12: 2, 8 and 2. It gives 2 and becomes Mg2+. Aluminium has 13: 2, 8 and 3. It gives 3 and becomes Al3+. Then each has a full shell of 8 below.",
+    {
+     "type": "atom",
+     "title": "Three metal ions in the antacids",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "charge": 2,
+       "note": "Lost 2 of its 20. Now 18 electrons: 2, 8, 8."
+      },
+      {
+       "el": "Mg",
+       "z": 12,
+       "charge": 2,
+       "note": "Lost 2 of its 12. Now 10 electrons: 2, 8."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "Lost 3 of its 13. Now 10 electrons: 2, 8."
+      }
+     ]
+    },
+    "Here is each reaction, drawn with the ions it makes. The salt is shown as its separate ions, as it is in water. Each equation has the same atoms on both sides.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + HCl → NaCl + H2O + CO2",
+       "say": "Sodium bicarbonate gives a bicarbonate ion to the acid. Sodium becomes Na+ with chloride, Cl−, as salt. The rest is water and carbon dioxide gas.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CaCO3 + 2 HCl → CaCl2 + H2O + CO2",
+       "say": "Calcium carbonate gives its 2 minus carbonate ion to two acids. Calcium becomes Ca2+ and meets two chlorides. The carbonate ends as water and carbon dioxide.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O",
+       "say": "Magnesium hydroxide is Mg2+ with two hydroxide ions, OH−. Each hydroxide takes a hydrogen from an acid and makes a water. Magnesium meets two chlorides.",
+       "pic": [
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Al(OH)3 + 3 HCl → AlCl3 + 3 H2O",
+       "say": "Aluminium hydroxide is Al3+ with three hydroxide ions. Each makes a water with a hydrogen from an acid. Aluminium meets three chlorides.",
+       "pic": [
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "H3O^+ + OH^− → 2 H2O",
+       "say": "This is the real change in every hydroxide base. A hydrogen ion from H3O+ joins the hydroxide and both become water. The charges cancel.",
+       "pic": [
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "H^+ + HCO3^− → H2O + CO2",
+       "say": "This is the change in Eno fruit salt when it fizzes. The hydrogen ion joins bicarbonate, and the pieces make water and carbon dioxide gas.",
+       "pic": [
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "The body keeps different places at different pH",
+   "concept": "Different places, different pH",
    "status": "defined",
    "context": "Acids and bases are not good or bad in the body. This card is about how the body uses both.",
    "definition": "Different parts of the body are held at different pH, because each part does a job that needs its own pH.",
-   "description": "Saliva in your mouth is close to neutral. The stomach is a pool of acid, at pH 1 to 3. Just after the stomach, the pancreas and the gut wall pour out bicarbonate. It neutralises the acid, so the small intestine is near neutral or slightly basic. The enzymes of the intestine work best there. They would stop working in the stomach's acid, and pepsin stops working in the intestine. Your blood is held between pH 7.35 and 7.45. That is a very narrow range, and the lungs, the kidneys and chemicals called buffers all work to keep it there. The skin is a little acidic, at about pH 5, and that keeps many germs down. So the body does not have one pH. It is like a row of rooms, each held at the pH its job needs.",
+   "description": "Saliva in your mouth is close to neutral. The stomach is a pool of acid, at pH 1 to 3. Just after the stomach, the pancreas and the gut wall pour out bicarbonate. It neutralises the acid: HCO3− + H3O+ → 2 H2O + CO2. So the small intestine is near neutral or slightly basic. The enzymes of the intestine work best there. They would stop working in the stomach's acid, and pepsin stops working in the intestine. Your blood is held between pH 7.35 and 7.45. That is a very narrow range, and the lungs, the kidneys and chemicals called buffers all work to keep it there. One buffer is carbon dioxide and bicarbonate: CO2 + H2O ⇌ H+ + HCO3−. Breathing out more carbon dioxide pulls hydrogen ions out of the blood, and breathing less lets them build up. The skin is a little acidic, at about pH 5, and that keeps many germs down. So the body does not have one pH. It is like a row of rooms, each held at the pH its job needs.",
    "examples": [
     "Pepsin is at work in the stomach at pH 2 and stops working in the intestine at about pH 7.",
     "A person whose blood pH falls to 7.0 or rises to 7.8 is seriously ill.",
     "The pancreas releases bicarbonate into the first part of the small intestine. It is the body's own antacid."
    ],
    "perspectives": [],
-   "art": "A body outline with labelled rooms: mouth near 7, stomach near 2, small intestine near 7 to 8, blood 7.4 and skin near 5, each with a colour."
+   "art": "A body outline with labelled rooms: mouth near 7, stomach near 2, small intestine near 7 to 8, blood 7.4 and skin near 5, each with a colour.",
+   "tier": "rec",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCO3^− + H3O^+ → 2 H2O + CO2",
+       "say": "In the gut, bicarbonate takes a hydrogen ion from the stomach acid. They end as water and carbon dioxide. Each side has 4 hydrogens, 4 oxygens and 1 carbon.",
+       "pic": [
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CO2 + H2O ⇌ H^+ + HCO3^−",
+       "say": "In blood, carbon dioxide and water make a hydrogen ion and bicarbonate, and the change runs both ways. Breathing out more carbon dioxide pulls this to the left, so there are fewer hydrogen ions.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A bacterium with an antacid of her own",
    "status": "defined",
    "context": "Doctors once thought no living being could survive stomach acid. This card is about a bacterium that does.",
    "definition": "Helicobacter pylori is a spiral-shaped bacterium that lives in the mucus of the stomach and makes a base to protect herself from the acid.",
-   "description": "Helicobacter pylori swims through the mucus until she reaches the layer near the wall, where the pH is close to neutral. On the way, she makes an enzyme called urease. Urease breaks down urea, a chemical that is always present in the stomach, into ammonia. Ammonia is a base. It makes a little cloud of neutral liquid around her. More than half of all people carry this bacterium, and most people notice nothing. Sometimes she irritates the wall, and the damage can become an ulcer. Other living beings also thrive in acid. The bacteria that make curd work at pH 4. Some tiny microbes live in volcanic hot springs at a pH close to 0.",
+   "description": "Helicobacter pylori swims through the mucus until she reaches the layer near the wall, where the pH is close to neutral. On the way, she makes an enzyme called urease. Urease breaks down urea, a chemical that is always present in the stomach, into ammonia: (NH2)2CO + H2O → 2 NH3 + CO2. Urea and water become ammonia and carbon dioxide. Ammonia is a base that takes up hydrogen ions: NH3 + H+ → NH4+. It makes a little cloud of neutral liquid around her. More than half of all people carry this bacterium, and most people notice nothing. Sometimes she irritates the wall, and the damage can become an ulcer. Other living beings also thrive in acid. The bacteria that make curd work at pH 4. Some tiny microbes live in volcanic hot springs at a pH close to 0.",
    "examples": [
-    "The urea breath test looks for Helicobacter pylori by checking a person's breath for the gas that her urease makes.",
+    "The urea breath test looks for Helicobacter pylori by checking a person's breath for the carbon dioxide that her urease makes.",
     "Lactic acid bacteria in curd grow at pH 4, and their own acid slows them down.",
     "Picrophilus, a microbe from hot volcanic soil in Japan, grows best at a pH of about 0.7."
    ],
    "perspectives": [],
-   "art": "A spiral-shaped bacterium inside a layer of mucus with a small bubble of ammonia around her and the acid kept outside."
+   "art": "A spiral-shaped bacterium inside a layer of mucus with a small bubble of ammonia around her and the acid kept outside.",
+   "tier": "rec",
+   "more": [
+    "Urea is one carbon with a double bond to oxygen and a single bond to each of two NH2 groups. Her urease cuts it with water. Ammonia, NH3, is one nitrogen sharing a pair with each of 3 hydrogens. It keeps one pair to itself, and that pair can grab a hydrogen ion.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "(NH2)2CO + H2O → 2 NH3 + CO2",
+       "say": "Urea and water become two ammonias and carbon dioxide. Each side has 2 nitrogens, 6 hydrogens, 1 carbon and 2 oxygens.",
+       "pic": [
+        {
+         "formula": "(NH2)2CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": -1.05,
+           "y": 0.6
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.05,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.05,
+           "y": 1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           2,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           3,
+           7,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "NH3 + H^+ → NH4^+",
+       "say": "Ammonia takes a hydrogen ion onto its spare pair and becomes ammonium, NH4+. The acid has lost a hydrogen ion, so it is less sour around her.",
+       "pic": [
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "formula": "NH4^+",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why is human stomach acid so strong?",
@@ -261,35 +3172,347 @@
      "explanation": "The acid may be more about digesting protein and protecting against the many microbes on all food, and not about eating old meat."
     }
    ],
-   "art": "A vulture beside a human at a table, each with a drawing of a very acidic stomach, and a question mark between them."
+   "art": "A vulture beside a human at a table, each with a drawing of a very acidic stomach, and a question mark between them.",
+   "tier": "opt"
   },
   {
    "concept": "Hydrogen ions power every living cell",
    "status": "defined",
    "context": "Hydrogen ions do more than make things sour. This card is about the job they do in all living cells, including yours.",
    "definition": "Living cells keep a difference in hydrogen ions across a thin wall, and use it like a battery.",
-   "description": "Inside every cell of your body, tiny parts called mitochondria pump hydrogen ions across a thin wall. There are more hydrogen ions on one side than on the other, like water held behind a dam. The ions can flow back only through a tiny machine in the wall, called ATP synthase. As they pour through, they turn the machine like a mill wheel, and it makes ATP. ATP is the small packet of energy that every cell spends. Peter Mitchell worked out this idea in 1961. His colleague Jennifer Moyle did many of the experiments that proved it. Mitchell won the Nobel Prize in 1978. Your stomach cells use a similar pump to make stomach acid. Some scientists think the first living cells may have used a difference in pH at warm vents on the sea floor. That idea is not settled.",
+   "description": "Inside every cell of your body, tiny parts called mitochondria pump hydrogen ions across a thin wall. There are more hydrogen ions on one side than on the other, like water held behind a dam. The ions can flow back only through a tiny machine in the wall, called ATP synthase. As they pour through, they turn the machine like a mill wheel, and it makes ATP: ADP + phosphate → ATP + H2O. ATP is the small packet of energy that every cell spends. Peter Mitchell worked out this idea in 1961. His colleague Jennifer Moyle did many of the experiments that proved it. Mitchell won the Nobel Prize in 1978. Your stomach cells use a similar pump to make stomach acid. Some scientists think the first living cells may have used a difference in pH at warm vents on the sea floor. That idea is not settled.",
    "examples": [
     "Every breath you take feeds a hydrogen ion pump in each of your cells.",
     "The pump in your stomach wall, which makes acid, is the target of some heartburn medicines.",
     "Plants use a hydrogen ion difference in their leaves to turn sunlight into stored energy."
    ],
    "perspectives": [],
-   "art": "A tiny cell with a mitochondrion, a wall with many red dots on one side, and a small water wheel turning as dots pour through it."
+   "art": "A tiny cell with a mitochondrion, a wall with many red dots on one side, and a small water wheel turning as dots pour through it.",
+   "tier": "opt",
+   "more": [
+    "ADP and ATP are large molecules made of many atoms, so this equation is written as words and letters only. The energy to build ATP comes from the hydrogen ions rushing back through the machine.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "ADP + phosphate → ATP + H2O",
+       "say": "ADP takes up one phosphate group and gives out one water. The result is ATP, the energy packet of the cell."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Acids and bases in soil and in dye vats",
+   "concept": "Soil and dye vats",
    "status": "defined",
    "context": "pH matters outside the body too. This card is about soil, flowers and the dyer's vat.",
    "definition": "Soil and dye vats each have a pH, and the plants and microbes that live in them do best in a certain range.",
-   "description": "Tea plants grow best in acidic soil, at about pH 4.5 to 5.5, and the hills of the Nilgiris and Assam have soil like that. Many vegetables do better in soil closer to pH 6 to 7. A farmer can spread lime on soil that is too acidic, and the lime acts as an antacid for the soil. The hydrangea flowers of Ooty and Kodaikanal are blue in acidic soil and pink in less acidic soil, because soil acidity changes how much aluminium the roots can take up. A traditional indigo dye vat is kept basic, at about pH 10 to 11, and the dye stops working if the vat turns sour. Dyers add lime to keep it right.",
+   "description": "Tea plants grow best in acidic soil, at about pH 4.5 to 5.5, and the hills of the Nilgiris and Assam have soil like that. Many vegetables do better in soil closer to pH 6 to 7. A farmer can spread lime on soil that is too acidic, and the lime acts as an antacid for the soil: CaCO3 + 2 H+ → Ca2+ + H2O + CO2. The hydrangea flowers of Ooty and Kodaikanal are blue in acidic soil and pink in less acidic soil, because soil acidity changes how much aluminium the roots can take up. A traditional indigo dye vat is kept basic, at about pH 10 to 11, and the dye stops working if the vat turns sour. Dyers add slaked lime to keep it right, which gives hydroxide ions: Ca(OH)2 → Ca2+ + 2 OH−.",
    "examples": [
     "Tea in the Nilgiris grows in acidic soil, at about pH 5.",
     "Blue hydrangeas grow where the soil is acidic. Pink ones grow where it is less acidic.",
     "A dyer adds lime to an indigo vat when its pH has fallen."
    ],
    "perspectives": [],
-   "art": "A tea garden on a hill with a pH ruler stuck into the soil, a blue hydrangea beside a pink one, and an indigo vat with a lime bag next to it."
+   "art": "A tea garden on a hill with a pH ruler stuck into the soil, a blue hydrangea beside a pink one, and an indigo vat with a lime bag next to it.",
+   "tier": "opt",
+   "more": [
+    "Lime in soil is calcium carbonate. Calcium has given away 2 electrons, and carbonate has gained 2, so the two ions hold together. Hydrogen ions from the acid soil react with the carbonate, and the lime is used up.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 H^+ → Ca^2+ + H2O + CO2",
+       "say": "Lime meets two hydrogen ions of the acid soil. The carbonate becomes water and carbon dioxide, and Ca2+ is left. Each side has 1 calcium, 1 carbon, 3 oxygens and 2 hydrogens, and the charge is plus 2.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Slaked lime is Ca(OH)2. It is already made of Ca2+ and two OH−. In water, the ions come apart and float free. The free hydroxide ions make the vat basic.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Ca(OH)2 → Ca^2+ + 2 OH^−",
+       "say": "The solid lime comes apart in water. One Ca2+ and two OH− float free, so the plus 2 and the two minus 1s add up to no charge, as before.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
@@ -518,7 +3741,7 @@
    "If pure water holds acid and base in equal balance, what does it mean to call water neutral?",
    "Is a balance something that just stays still, or does it take work to keep bringing things back?"
   ],
-  "art": "A body outline split into rooms of different colours, with a glass of plain water at the centre holding equal red and blue dots."
+  "art": "A body outline split into rooms of different colours: stomach, blood, small intestine. A glass of plain water at the centre holding equal red and blue dots. Labels: 'stomach', 'blood', 'water'."
  },
  "games": [
   {
@@ -573,7 +3796,11 @@
      "items": [
       {
        "f": "Toilet cleaner, which holds a strong acid",
-       "b": "0 to 1. A strong acid. Never touch it. Never mix it with bleach, because the mixture makes a poison gas."
+       "b": "0 to 1. A strong acid. Never touch it. Never mix it with bleach, because the mixture makes a poison gas.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stomach acid in an empty stomach",
@@ -581,31 +3808,59 @@
       },
       {
        "f": "Lemon juice",
-       "b": "2 to 3. Citric acid. Lemon juice holds about 100,000 times as many hydrogen ions as pure water."
+       "b": "2 to 3. Citric acid. Lemon juice holds about 100,000 times as many hydrogen ions as pure water.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vinegar",
-       "b": "2 to 3. Acetic acid. Vinegar is a weak acid, so it is safe on food, but it stings in a cut."
+       "b": "2 to 3. Acetic acid. Vinegar is a weak acid, so it is safe on food, but it stings in a cut.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fizzy cold drink",
-       "b": "2 to 3. The fizz and the acids in the drink make it sour, and sugar hides the taste."
+       "b": "2 to 3. The fizz and the acids in the drink make it sour, and sugar hides the taste.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange juice",
-       "b": "3 to 4. Citric acid and other fruit acids."
+       "b": "3 to 4. Citric acid and other fruit acids.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato juice",
-       "b": "4 to 5. A mild acid, which is why tomatoes taste a little sour."
+       "b": "4 to 5. A mild acid, which is why tomatoes taste a little sour.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buttermilk",
-       "b": "4 to 5. Lactic acid, made by bacteria that turned milk into curd."
+       "b": "4 to 5. Lactic acid, made by bacteria that turned milk into curd.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black coffee",
-       "b": "4 to 5. Coffee holds several mild acids."
+       "b": "4 to 5. Coffee holds several mild acids.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The surface of healthy skin",
@@ -613,11 +3868,19 @@
       },
       {
        "f": "Rainwater in the open air",
-       "b": "5 to 6. Rain takes in carbon dioxide from the air, which makes it a little acidic."
+       "b": "5 to 6. Rain takes in carbon dioxide from the air, which makes it a little acidic.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fresh milk",
-       "b": "6 to 7. Very close to neutral, and a little acidic."
+       "b": "6 to 7. Very close to neutral, and a little acidic.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Saliva, the water in your mouth",
@@ -625,7 +3888,11 @@
       },
       {
        "f": "Tap water",
-       "b": "7 to 8. Close to neutral, and a little basic in many places because it carries minerals from rock."
+       "b": "7 to 8. Close to neutral, and a little basic in many places because it carries minerals from rock.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blood in your body",
@@ -633,19 +3900,35 @@
       },
       {
        "f": "Sea water",
-       "b": "8 to 9. A little basic, because the sea holds salts from rock."
+       "b": "8 to 9. A little basic, because the sea holds salts from rock.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking soda stirred into water",
-       "b": "8 to 9. Sodium bicarbonate, a gentle base that is used as an antacid."
+       "b": "8 to 9. Sodium bicarbonate, a gentle base that is used as an antacid.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soapy water",
-       "b": "9 to 10. Soap is a base, which is why soap feels slippery."
+       "b": "9 to 10. Soap is a base, which is why soap feels slippery.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk of magnesia, a medicine for heartburn",
-       "b": "10 to 11. A white liquid of magnesium hydroxide, a base that uses up stomach acid."
+       "b": "10 to 11. A white liquid of magnesium hydroxide, a base that uses up stomach acid.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L4-g1-1-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The clear water above slaked lime, or lime water",
@@ -867,7 +4150,7 @@
        ]
       }
      ],
-     "parent": "Eggshell powder reacts slowly and may need all 8 scoops. Stir every glass for the same 30 seconds, because giving one glass longer would not be fair. Antacid powder may stay cloudy, so judge the colour of the liquid. If a glass has not matched after 8 scoops, write 'more than 8'. Salt should do nothing at all. The colour changes slowly, step by step, and not in one jump. Vinegar is a weak acid, so its pH moves only a little at a time as the base uses it up. Match the target as closely as you can, and ask a second person to judge. Typical numbers are 2 to 3 scoops for cooking soda, 2 to 5 for antacid, and 4 to more than 8 for eggshell. Your numbers will differ, and that is a result, not a mistake.",
+     "parent": "Eggshell powder reacts slowly and may need all 8 scoops. Stir every glass for the same 30 seconds, because giving one glass longer would not be fair. Antacid powder may stay cloudy, so judge the colour of the liquid. If a glass has not matched after 8 scoops, write 'more than 8'. Salt should do nothing at all. The colour changes slowly, step by step, and not in one jump. Vinegar is a weak acid, so its pH moves only a little at a time as the base uses it up. Match the target as closely as you can, and ask a second person to judge. Typical numbers are 2 to 3 scoops for cooking soda, 2 to 5 for antacid, and 4 to more than 8 for eggshell. Your numbers will differ, and that is a result, not a mistake. What is happening: the vinegar acid is used up by the base. Cooking soda: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2. Eggshell is calcium carbonate: CaCO3 + 2 CH3COOH → Ca(CH3COO)2 + H2O + CO2. The bubbles are the carbon dioxide.",
      "check": {
       "t": "mcq",
       "q": "Salt is added to glass D and the colour stays pink. What does this show?",
@@ -888,7 +4171,7 @@
      "say": "Now we go past the target. Add two more scoops. What colour is it now?",
      "kid": "Add two more scoops to the purple glass. What colour is it now?",
      "think": "Is too much base better than just enough?",
-     "parent": "A glass that was purple often turns blue or blue-violet after two more scoops. That means the mixture is now a base, and not an acid. If nothing changes, write that down. Cooking soda and eggshell can only push a glass a little way.",
+     "parent": "A glass that was purple often turns blue or blue-violet after two more scoops. That means the mixture is now a base, and not an acid. If nothing changes, write that down. Cooking soda and eggshell can only push a glass a little way. What is happening: when all the acid is used, the leftover bicarbonate is a mild base, so the colour goes blue.",
      "context": "In this step you add too much powder on purpose, to see what happens when the base goes past the target."
     },
     {
@@ -898,10 +4181,11 @@
      "say": "Tell me three things. What did you think would happen? What did you see? Why do you think it happened?",
      "kid": "Line up one bean for each scoop, for each powder. Say what you thought, what you saw, and why.",
      "think": "A person takes two tablets for heartburn. Another takes ten. Why might ten be worse than two?",
-     "parent": "A strong answer names the powder that needed the fewest scoops, says that salt did nothing, and says that extra scoops pushed the colour past purple. After they speak, explain: the powders that worked are bases. A base uses up acid until the mixture is neutral. Past that, more base makes the mixture basic. Scoop counts depend on how fine the powder is, so your numbers may differ from someone else's. That is also a result.",
+     "parent": "A strong answer names the powder that needed the fewest scoops, says that salt did nothing, and says that extra scoops pushed the colour past purple. After they speak, explain: the powders that worked are bases. A base uses up acid until the mixture is neutral. Past that, more base makes the mixture basic. Scoop counts depend on how fine the powder is, so your numbers may differ from someone else's. That is also a result. The same change in words and symbols: a base takes the hydrogen ion from the acid, as in HCO3− + H+ → H2O + CO2.",
      "context": "This is the last step of the Antacid Showdown. You draw your results and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Antacid Showdown: which powder beats the acid with the fewest scoops?\": 5 clear glasses or small white cups, about 150 millilitres of vinegar, red cabbage water: 3 big red cabbage leaves blended with 2 cups of hot water, tablespoon and a small scoop that you use, cooking soda, 4, eggshell powder: the shells of 3 eggs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1040,10 +4324,11 @@
      "say": "Tell me three things. What did you think would happen? What did you see? Why do you think it happened?",
      "kid": "Count the steps to the last cup you can see. How many times weaker is it?",
      "think": "Lemon juice is pH 2 and pure water is pH 7. How many steps of this ladder would that be?",
-     "parent": "If the colour was last visible in cup 4, that is 4 steps, so 10 x 10 x 10 x 10 = 10,000 times weaker. After they speak, explain: pH works in the same way. Each step is ten times as much. Lemon juice to water is 5 steps, so 100,000 times. The dye is a stand-in for hydrogen ions. Typically a strong food colour can still be seen in cups 3 or 4 and is gone by cup 5 or 6. Your cups may fade sooner or later, depending on the dye. That is also a result.",
+     "parent": "If the colour was last visible in cup 4, that is 4 steps, so 10 x 10 x 10 x 10 = 10,000 times weaker. After they speak, explain: pH works in the same way. Each step is ten times as much. Lemon juice to water is 5 steps, so 100,000 times. The dye is a stand-in for hydrogen ions. Typically a strong food colour can still be seen in cups 3 or 4 and is gone by cup 5 or 6. Your cups may fade sooner or later, depending on the dye. That is also a result. In symbols, pH 7 is 10 × 10 × 10 × 10 × 10 times weaker than pH 2 in hydrogen ions, 10^5 = 100,000.",
      "context": "This is the last step of the Ten-Times Ladder. You count the steps and link them to the pH scale."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ten-Times Ladder: how far can a colour be made weaker?\": 7 small clear cups or glasses, small bottle of dark food colour, teaspoon, sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1153,7 +4438,8 @@
      "parent": "A good answer says that water lets the acid and the base particles move and meet. Without water, they stay apart. In the stomach, the tablet's base meets the acid in the same way.",
      "context": "This is the last step of the Eno Mystery. You think about why water makes the powder fizz."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eno Mystery: is fruit salt an acid or a base?\": 1 level teaspoon, half a cup of red cabbage water, 2 clear glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1271,7 +4557,8 @@
      "parent": "Stomach acid is more acidic than lemon juice, and blood is just above plain water. They are about five steps apart, which is more than 100,000 times.",
      "context": "This is the last step of the pH Strip Survey. You place the stomach and the blood in your table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The pH Strip Survey: what are the real numbers?\": booklet or roll of pH paper that reads from 1, 8 clear cups with 2 tablespoons of each liquid: lemon juice, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1367,7 +4654,8 @@
      "parent": "Bacteria on teeth make acid from sugar. A base in toothpaste helps neutralise it. Brushing also removes the bacteria and the leftovers they eat.",
      "context": "This is the last step of the Label Hunt. You link toothpaste to what you have learned."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Label Hunt: find the base\": packaging with ingredient lists: an antacid packet, sheet of paper split into three columns: Acid, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1508,7 +4796,8 @@
      "think": "Why might a tea garden need acidic soil, while a vegetable bed does not?",
      "context": "This is the last step of the Water Diary. You draw your results and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Diary: how does the pH of water change?\": pH paper that reads from 1, 6 clear cups with 3 tablespoons each of: tap water, labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1631,7 +4920,8 @@
      "context": "This is the last step of the Shield the Shell challenge. You rank the coats and explain what you found."
     }
    ],
-   "safety": "Vinegar is mild, but keep it away from eyes. For the wax coat, rub a candle stub on the shell. If you melt wax, a grown-up does it, because hot wax and a flame can burn. Do not taste anything, and check for allergies before you rub aloe or okra slime on skin. Wash your hands afterwards."
+   "safety": "Vinegar is mild, but keep it away from eyes. For the wax coat, rub a candle stub on the shell. If you melt wax, a grown-up does it, because hot wax and a flame can burn. Do not taste anything, and check for allergies before you rub aloe or okra slime on skin. Wash your hands afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shield the Shell: design a coat that keeps acid out\": pieces of clean eggshell about the size of a one-rupee coin, vinegar and small cups, petroleum jelly, pinch of cooking soda, clock and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1773,7 +5063,7 @@
       "It adds acid to wash the food pipe"
      ],
      "a": 1,
-     "why": "An antacid is a base. It reacts with the acid already in the stomach and uses it up. It does not stop the stomach making more, which is why the relief wears off.",
+     "why": "An antacid is a base. It reacts with the acid already in the stomach and uses it up. It does not stop the stomach making more, which is why the relief wears off. For example: NaHCO3 + HCl → NaCl + H2O + CO2. The acid is used up, and the antacid makes a salt, water and carbon dioxide.",
      "outcome": 4
     },
     {
@@ -1789,7 +5079,7 @@
      "a": [
       "bicarbonate"
      ],
-     "why": "Cooking soda is sodium bicarbonate, a gentle base. It fizzes with vinegar and uses up acid.",
+     "why": "Cooking soda is sodium bicarbonate, a gentle base. It fizzes with vinegar and uses up acid. It reacts with an acid: NaHCO3 + HCl → NaCl + H2O + CO2.",
      "outcome": 4
     },
     {
@@ -2061,7 +5351,7 @@
       "To make a base around herself that protects her from acid"
      ],
      "a": 2,
-     "why": "Ammonia is a base. The bacterium breaks down urea into ammonia, and the ammonia makes a little cloud of neutral liquid around her. It protects her from the acid.",
+     "why": "Ammonia is a base. The bacterium breaks down urea into ammonia, and the ammonia makes a little cloud of neutral liquid around her. It protects her from the acid. The reaction is (NH2)2CO + H2O → 2 NH3 + CO2.",
      "outcome": 6
     },
     {
@@ -2337,7 +5627,7 @@
     "The food neutralises the wall"
    ],
    "a": 0,
-   "why": "Mucus traps bicarbonate, a base. It neutralises acid as it creeps through, so the wall stays close to neutral.",
+   "why": "Mucus traps bicarbonate, a base. It neutralises acid as it creeps through, so the wall stays close to neutral. The reaction is HCO3− + H3O+ → 2 H2O + CO2.",
    "outcome": 3
   },
   {
@@ -2413,7 +5703,7 @@
    "a": [
     "base"
    ],
-   "why": "An antacid is a base. It reacts with stomach acid and uses some of it up.",
+   "why": "An antacid is a base. It reacts with stomach acid and uses some of it up. For example: NaHCO3 + HCl → NaCl + H2O + CO2.",
    "outcome": 4
   }
  ],
@@ -2441,13 +5731,69 @@
    "mins": 4,
    "why": "To see the colours of cabbage water and pH paper across the scale.",
    "check": "Id confirmed with YouTube (title and channel match). A parent should preview it first."
+  },
+  {
+   "title": "The pH scale | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "qCDSfihEhno",
+   "mins": 8,
+   "why": "You will see how the pH numbers from 0 to 14 line up with acids, neutral liquids and bases.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to pH | Biology | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "oda2K4IFBaE",
+   "mins": 5,
+   "why": "You will see how hydrogen ions in water give the pH number.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Neutralization Reaction | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "sra__tR7QZE",
+   "mins": 6,
+   "why": "You will see an acid and a base cancel each other, as an antacid does.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Properties of acids and bases | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "028VyNbK2bY",
+   "mins": 7,
+   "why": "You will see how acids and bases differ and how they behave.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Litmus paper as an Indicator | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "vpnRKp6Yn0k",
+   "mins": 5,
+   "why": "You will see a paper indicator change colour in acids and bases.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Turmeric and Red Rose as Indicators | Exploring substances| Grade 7 | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "PmjT6Z_Cz5c",
+   "mins": 4,
+   "why": "You will see turmeric and red rose petals change colour with acids and bases.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Intro to acids and bases | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "ja7p_tzTTEA",
+   "mins": 12,
+   "why": "Introduction to acids and bases.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "applications": [
-  "Doctors use antacids to give quick relief from heartburn, and use antibiotics to cure ulcers caused by Helicobacter pylori.",
-  "Farmers test soil with pH paper and spread lime on soil that is too acidic.",
+  "Doctors use antacids to give quick relief from heartburn, and use antibiotics to cure ulcers caused by Helicobacter pylori. An antacid works like this: Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O.",
+  "Farmers test soil with pH paper and spread lime on soil that is too acidic: CaCO3 + 2 H+ → Ca2+ + H2O + CO2.",
   "Swimming pool workers test the water's pH and keep it near neutral, so that eyes do not sting.",
-  "Bakers and cooks use cooking soda, a base, to cancel the sourness in batters.",
+  "Bakers and cooks use cooking soda, a base, to cancel the sourness in batters: NaHCO3 + H+ → Na+ + H2O + CO2. The gas makes the batter rise.",
   "Dyers keep indigo vats at the right pH so that the dye works.",
   "Toothpaste holds a base that helps to cancel the acid made by bacteria on teeth.",
   "Doctors test blood and urine pH to find out whether the lungs and kidneys are working.",

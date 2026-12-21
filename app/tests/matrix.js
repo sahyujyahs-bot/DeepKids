@@ -37,7 +37,7 @@ const { chromium } = require("playwright");
         await p.click(`[data-age="${age}"]`);
         await p.waitForTimeout(200);
         if (["ncert", "cambridge", "nios"].includes(board)) {
-          await p.click('[data-obtrack="board"]');
+          await p.click('[data-obtrack="board"]:visible');
           await p.waitForTimeout(150);
           if (board !== "ncert") {
             await p.click('[data-obb="' + board + '"]');
@@ -47,7 +47,7 @@ const { chromium } = require("playwright");
           }
         } else
           await p
-            .click(`[data-way="${board === "unschool" ? "unschool" : "deep"}"]`)
+            .click(`[data-way="${board === "unschool" ? "unschool" : "deep"}"]:visible`)
             .catch(() => errs.push("no way button " + board));
         if (board === "unschool") {
           // one interest from each of the three sets, as Unschooling asks

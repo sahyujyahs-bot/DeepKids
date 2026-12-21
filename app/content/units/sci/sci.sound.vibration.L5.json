@@ -80,7 +80,7 @@
    "term": "Reed",
    "meaning": "A thin strip of cane or metal that flaps quickly when air is blown past it. It starts the air column vibrating.",
    "example": "A nadaswaram and a shehnai have reeds made of cane. A harmonium has metal reeds.",
-   "art": "A close-up of the cane reed at the top of a nadaswaram, with wavy lines beside it."
+   "art": "A close-up of the cane reed at the top of a nadaswaram, the thin strip flapping with wavy lines beside it, the tube of the instrument below. Label: reed."
   },
   {
    "term": "Soundboard",
@@ -104,7 +104,7 @@
    "term": "Eardrum",
    "meaning": "A thin skin about 9 millimetres across, at the inner end of the ear hole. Sound makes it vibrate.",
    "example": "When a mridangam is played, your eardrum vibrates at the same frequency as the drum skin.",
-   "art": "A cut-away drawing of an ear with the eardrum shown as a small tight skin and three tiny bones behind it."
+   "art": "A cut-away drawing of an ear with the eardrum shown as a small tight skin about 9 mm across, and three tiny bones behind it. Wavy sound lines arriving. Labels: eardrum, bones."
   },
   {
    "term": "Damping",
@@ -143,7 +143,8 @@
     "A mosquito's wings beat several hundred times a second, which is why the whine is so high."
    ],
    "perspectives": [],
-   "art": "A string shown as a blur, with one arrow marking the amplitude from the middle line to the edge, and a stopwatch counting the trips in one second."
+   "art": "A string shown as a blur, with one arrow marking the amplitude from the middle line to the edge, and a stopwatch counting the trips in one second.",
+   "tier": "req"
   },
   {
    "concept": "Why a thing keeps vibrating",
@@ -156,7 +157,8 @@
     "The low strings of a guitar or a violin are wound with fine wire. The wire adds weight, so a tight string can still vibrate slowly."
    ],
    "perspectives": [],
-   "art": "Four small pictures of a string in a row: pulled up and still, passing the middle with a long speed arrow, pulled down and still, passing the middle again."
+   "art": "Four small pictures of a string in a row: pulled up and still, passing the middle with a long speed arrow, pulled down and still, passing the middle again.",
+   "tier": "req"
   },
   {
    "concept": "How separate pushes become a note",
@@ -169,7 +171,8 @@
     "A cat's purr is about 25 pushes a second. That is slow enough to feel each one with your hand."
    ],
    "perspectives": [],
-   "art": "A comb and a card at the top, and below it three rows of dots: far apart labelled 'ticks', closer labelled 'rattle', and crowded labelled 'note'."
+   "art": "A comb and a card at the top, and below it three rows of dots: far apart labelled 'ticks', closer labelled 'rattle', and crowded labelled 'note'.",
+   "tier": "req"
   },
   {
    "concept": "Strings, skins and air columns",
@@ -182,7 +185,8 @@
     "Instruments with an air column include the bansuri, the nadaswaram, the shehnai, the conch and the trumpet. In the Palm Pipe, the air in a cardboard tube gave a note when you slapped the end."
    ],
    "perspectives": [],
-   "art": "Three instruments side by side, a veena, a mridangam and a bansuri, each with the vibrating part coloured: the string, the skin and the air inside."
+   "art": "Three instruments side by side, a veena, a mridangam and a bansuri, each with the vibrating part coloured: the string, the skin and the air inside.",
+   "tier": "rec"
   },
   {
    "concept": "Your voice, and the voices of other animals",
@@ -196,7 +200,8 @@
     "With your eyes shut, you can often tell the source. A cricket's chirp comes from rubbing wings. A dog's bark comes from vocal folds. A bird's song comes from the syrinx, deep in the chest."
    ],
    "perspectives": [],
-   "art": "A view down a throat showing two pale folds, drawn once open and once closed, with small puffs of air rising between them."
+   "art": "A view down a throat showing two pale folds, drawn once open and once closed, with small puffs of air rising between them.",
+   "tier": "rec"
   },
   {
    "concept": "How the vibration reaches your ear",
@@ -209,7 +214,8 @@
     "A whale's song travels through sea water for many kilometres."
    ],
    "perspectives": [],
-   "art": "A drum on the left, a row of air particles with one crowded band moving to the right, and an ear on the right with the eardrum and three small bones."
+   "art": "A drum on the left, a row of air particles with one crowded band moving to the right, and an ear on the right with the eardrum and three small bones.",
+   "tier": "rec"
   },
   {
    "concept": "Where the vibration goes",
@@ -222,7 +228,8 @@
     "A mixer-grinder stands on rubber feet, so that less of its vibration passes into the kitchen counter."
    ],
    "perspectives": [],
-   "art": "A plucked string whose blur gets thinner from left to right, with small arrows carrying energy away into the air and into a wooden board."
+   "art": "A plucked string whose blur gets thinner from left to right, with small arrows carrying energy away into the air and into a wooden board.",
+   "tier": "rec"
   },
   {
    "concept": "Is everything vibration?",
@@ -253,7 +260,8 @@
      "explanation": "A ripple in a field, the jiggling of particles and the swing of a string are different things. Calling them all 'vibration' uses one word for many ideas. The word should not be stretched until it explains nothing."
     }
    ],
-   "art": "A veena string, a wristwatch with a small crystal drawn inside, the Earth with faint ripples round it, and the Sun, in a row from small to large."
+   "art": "A veena string, a wristwatch with a small crystal drawn inside, the Earth with faint ripples round it, and the Sun, in a row from small to large.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -548,11 +556,19 @@
       },
       {
        "f": "You pluck the same string much harder.",
-       "b": "THE SAME. The amplitude is bigger and the sound is louder, but the frequency does not change."
+       "b": "THE SAME. The amplitude is bigger and the sound is louder, but the frequency does not change.",
+       "img": {
+        "src": "media/cards/vibration-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You strike the same drum more gently.",
-       "b": "THE SAME. The amplitude is smaller and the sound is softer, but the frequency does not change."
+       "b": "THE SAME. The amplitude is smaller and the sound is softer, but the frequency does not change.",
+       "img": {
+        "src": "media/cards/vibration-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler is tapped empty, then filled with water and tapped again.",
@@ -663,11 +679,19 @@
      "items": [
       {
        "f": "A finger plucks the veena string.",
-       "b": "Chain A (Veena), link 1 of 5"
+       "b": "Chain A (Veena), link 1 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The veena string vibrates.",
-       "b": "Chain A (Veena), link 2 of 5"
+       "b": "Chain A (Veena), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bridge passes the vibration to the hollow wooden body of the veena.",
@@ -687,7 +711,11 @@
       },
       {
        "f": "The air column inside the bansuri vibrates.",
-       "b": "Chain B (Bansuri), link 2 of 5"
+       "b": "Chain B (Bansuri), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The vibrating air column pushes the air outside through the open holes.",
@@ -703,11 +731,19 @@
       },
       {
        "f": "A helper taps the hanging spoon.",
-       "b": "Chain C (Spoon on a string), link 1 of 5"
+       "b": "Chain C (Spoon on a string), link 1 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The spoon vibrates.",
-       "b": "Chain C (Spoon on a string), link 2 of 5"
+       "b": "Chain C (Spoon on a string), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The particles of the string pass the spoon's vibration along.",
@@ -727,7 +763,11 @@
       },
       {
        "f": "The folds in the whale's voice box vibrate.",
-       "b": "Chain D (Whale), link 2 of 5"
+       "b": "Chain D (Whale), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The vibration passes through the whale's body into the sea.",
@@ -743,11 +783,19 @@
       },
       {
        "f": "A wooden spoon strikes the steel thali.",
-       "b": "Chain E (Thali), link 1 of 5"
+       "b": "Chain E (Thali), link 1 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The thali vibrates.",
-       "b": "Chain E (Thali), link 2 of 5"
+       "b": "Chain E (Thali), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air particles pass the pushes across the gap from the thali to the bowl.",
@@ -755,11 +803,19 @@
       },
       {
        "f": "The cling-film skin on the bowl vibrates.",
-       "b": "Chain E (Thali), link 4 of 5"
+       "b": "Chain E (Thali), link 4 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The grains of rava on the skin jump.",
-       "b": "Chain E (Thali), link 5 of 5"
+       "b": "Chain E (Thali), link 5 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1041,7 +1097,8 @@
      "think": "A mosquito's wings beat several hundred times a second. What does the comb tell you about the mosquito's whine?",
      "context": "This is the last step of the Comb Test. You say what your table shows about ticks and notes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Comb Test: when do ticks become a note?\": plastic comb with at least 40 teeth of the same size, stiff card about 5 cm by 8 cm, sketch pen or a dab of nail polish, phone stopwatch, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1237,7 +1294,8 @@
      "think": "The grains needed a loud clang. Your eardrum picks up a whisper. What does that tell you about how little the eardrum needs to move?",
      "context": "This is the last step of the Thali and the Skin. You say what your scores show about how a sound crosses the air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Thali and the Skin: how far can a sound shake a skin?\": steel bowl or a wide steel tumbler, cling film, strong rubber band that fits round the bowl, rava, steel plate, ruler or a measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1430,7 +1488,8 @@
      "think": "Doctors listen to a heart through a stethoscope. Which idea from this test does a stethoscope use?",
      "context": "This is the last step of the Spoon on a String. You say what your counts show about sound in solids, liquids and gases."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spoon on a String: does the ring travel better through air or through a solid?\": steel tablespoon, cotton string, knitting wool, rubber bands, plastic bucket or a large steel vessel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1525,7 +1584,8 @@
      "parent": "Keep your child's answer to the last question. The Slow String activity answers it.",
      "context": "This is the last step of the Blur and the Pinch. You ring a steel tumbler and stop the sound by pinching the rim."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blur and the Pinch: what is a humming thing doing?\": rubber band, steel tumbler and a steel spoon, strip of paper about as long and as wide as a finger. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1650,7 +1710,8 @@
      "think": "A veena player presses a string against a fret to play a higher note. Which of your three changes is that?",
      "context": "This is the last step of the Slow String. You pluck a short part of the tight chain of rubber bands and hear a clear note."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow String: watch one vibration\": rubber bands, chair, clothes peg. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1744,7 +1805,8 @@
      "parent": "The short tube gives the higher note. With the tube at your ear you hear a faint steady hum, picked out of the noise of the room. It drops lower when a palm closes the far end. This last part is faint, so try it in a room with a fan running.",
      "context": "This is the last step of the Palm Pipe. You compare the notes of a long tube and a short tube when each is slapped with a palm."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Palm Pipe: play an air column with a slap\": cardboard tubes from kitchen foil or cling film, scissors or a knife, empty plastic bottle with its cap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1824,7 +1886,8 @@
      "parent": "The voice box rises a little for high notes. Muscles stretch the folds longer, thinner and tighter, so they open and close more times each second.",
      "context": "This is the last step of Sss and Zzz. You slide a hum from low to high and feel your voice box move."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sss and Zzz: find the vibration in your throat\": your own voice and fingers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1953,7 +2016,8 @@
      "parent": "The voice pushes the air, the air pushes the skin, and the mirror shows the movement. A microphone works in the same way: a thin skin moves with the sound, and the movement is turned into an electric signal.",
      "context": "This is the last step of the Dancing Light Spot. You say what the moving spot of light shows about a skin and a voice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dancing Light Spot: a skin that shows your voice\": paper cup, balloon, rubber band, small flat mirror about 1 cm across, glue or double-sided tape, torch or a phone torch, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2049,7 +2113,8 @@
      "parent": "Look for the same idea at home: rubber feet under a mixer-grinder, a mat under a washing machine, and rubber pads where a ceiling fan hangs.",
      "context": "This is the last step of Quiet the Buzz. You compare your stands for the buzzing phone and say why the best one worked."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Quiet the Buzz: a stand for a buzzing phone\": phone set, steel plate, kitchen sponge, bottle caps, handful of rice in a shallow lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -52,7 +52,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the Let-Go Test, where you let go of ten things, one at a time.",
-   "art": "A row of things falling side by side: a spoon, a lemon, a bottle cap, grains of rice and a feather, with the feather a little higher than the rest."
+   "art": "A row of things falling side by side: a spoon, a lemon, a bottle cap, grains of rice and a feather, with the feather a little higher than the rest.",
+   "tier": "req"
   },
   {
    "concept": "A thing stays up only while something holds it",
@@ -66,7 +67,8 @@
    ],
    "perspectives": [],
    "context": "This card is about Take Away the Holder, where a tumbler sat on a book until the book was pulled away.",
-   "art": "A grown-up's hands sliding a book sideways from under a steel tumbler, and the tumbler starting to fall towards a cushion."
+   "art": "A grown-up's hands sliding a book sideways from under a steel tumbler, and the tumbler starting to fall towards a cushion.",
+   "tier": "req"
   },
   {
    "concept": "Things fall straight down",
@@ -80,7 +82,8 @@
    ],
    "perspectives": [],
    "context": "This card is about Right on the Dot, where you dropped a lemon onto a dot on a newspaper.",
-   "art": "A lemon falling in a straight line from a child's fingers onto a big chalk dot on a sheet of newspaper."
+   "art": "A lemon falling in a straight line from a child's fingers onto a big chalk dot on a sheet of newspaper.",
+   "tier": "rec"
   },
   {
    "concept": "Some things fall slowly, but they still fall",
@@ -94,7 +97,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the slow fallers in the Let-Go Test: the feather, the cotton and the balloon.",
-   "art": "A feather and a blown-up balloon drifting slowly down beside a steel spoon that has already landed on a plate."
+   "art": "A feather and a blown-up balloon drifting slowly down beside a steel spoon that has already landed on a plate.",
+   "tier": "rec"
   },
   {
    "concept": "What is gravity, really?",
@@ -116,7 +120,8 @@
     }
    ],
    "context": "This card is about a question scientists are still working on: what gravity really is.",
-   "art": "The Earth with a spoon falling towards it, and a bedsheet behind with a heavy ball making a dip in the middle."
+   "art": "The Earth with a spoon falling towards it, and a bedsheet behind with a heavy ball making a dip in the middle.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -236,43 +241,83 @@
      "items": [
       {
        "f": "Let go of a steel spoon",
-       "b": "FAST. It falls straight down, clang."
+       "b": "FAST. It falls straight down, clang.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let go of a feather",
-       "b": "SLOW. It rocks from side to side, then lands."
+       "b": "SLOW. It rocks from side to side, then lands.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ripe mango comes off the tree",
-       "b": "FAST. It falls straight down to the ground."
+       "b": "FAST. It falls straight down to the ground.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let go of a ball of cotton wool",
-       "b": "SLOW. The air slows it, but it lands."
+       "b": "SLOW. The air slows it, but it lands.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A raindrop leaves the cloud",
-       "b": "FAST. Rain falls all the way down to the ground."
+       "b": "FAST. Rain falls all the way down to the ground.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let go of a balloon you blew up",
-       "b": "SLOW. It drifts down and bumps on the floor."
+       "b": "SLOW. It drifts down and bumps on the floor.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let go of a flat sheet of paper",
-       "b": "SLOW. It swings about, then lands."
+       "b": "SLOW. It swings about, then lands.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let go of a lemon",
-       "b": "FAST. It falls straight down."
+       "b": "FAST. It falls straight down.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let go of a soap bubble",
-       "b": "SLOW. It sinks slowly, or pops on the way."
+       "b": "SLOW. It sinks slowly, or pops on the way.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Smoke rises from an agarbatti",
-       "b": "UP. The hot smoky air is lighter than the air around it, and the heavier air pushes it up."
+       "b": "UP. The hot smoky air is lighter than the air around it, and the heavier air pushes it up.",
+       "img": {
+        "src": "media/cards/falling-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Let go of a helium balloon from a fair",
@@ -962,7 +1007,8 @@
      },
      "parent": "Wait for your child's own words first. Then say it plainly: everything falls when we let go. The Earth pulls everything down. Scientists call this pull gravity."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Let-Go Test: does everything fall?\": steel spoon, plastic bottle cap, lemon, sheet of paper, ball of cotton wool, feather, balloon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1108,7 +1154,8 @@
      },
      "parent": "Say it plainly after your child has spoken: a lemon falls straight down, to the spot right under your hand. A flat paper is pushed about by the air, but it still falls."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Right on the Dot: where does it land?\": big sheet of newspaper, marker, lemon or a small ball, bottle cap, sheet of paper, few small coins or buttons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1235,7 +1282,8 @@
       "why": "The hook was the towel's support. Without a support, the Earth's pull makes the towel fall."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Take Away the Holder\": steel tumbler or a plastic cup, hardback book or a steel plate, cushion or a pillow, key or a hair clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1329,7 +1377,8 @@
       "why": "The Earth pulls the leaf down. The leaf sways because the air pushes it about, but it always lands."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Falling Watch: the tap and the window\": kitchen or bathroom tap, window or a balcony, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1413,7 +1462,8 @@
       "why": "The Earth pulls you down, so every jump ends back on the ground."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fall Like a Leaf, Fall Like a Stone\": mat, little space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1549,7 +1599,8 @@
       "why": "The Earth pulls the marble down. The tubes only change the path it takes on the way down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wall Marble Run\": 4, masking tape or sticky tape, marble, cupboard door, bowl or a box, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1639,7 +1690,8 @@
       "why": "The string was the teddy's support. Without it, the Earth's pull makes the teddy fall."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold Up a Toy Without Your Hands\": small soft toy, dupatta or a long scarf, string or wool, clothes pegs, clothes hanger, cloth bag, door with a handle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

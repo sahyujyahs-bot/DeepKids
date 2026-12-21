@@ -1,0 +1,39 @@
+{
+ "unit": "sci.motion.spinning.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The Moon's pull raises two bulges of water in the Earth's seas, which we see as tides. The Earth turns faster than the Moon goes round it. So the turning Earth drags the bulges a little ahead of the Moon. The Moon pulls back on them, and that pull is a turning force against the Earth's spin. So the day is slowly getting longer, by about 2 thousandths of a second every hundred years. But the amount of spin cannot vanish. The same bulges pull the Moon forward, and it moves to a wider path. It is moving away by about 3.8 centimetres a year. The Earth and Moon share one stock of spin, and it is passing from one to the other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.2.explanation",
+   "value": "Einstein was inspired by Mach. His theory says that a large spinning mass drags space round with it, very slightly. A satellite experiment, whose final results came in 2011, measured this dragging near the Earth. But in the theory an empty universe still has a meaning for 'not rotating'. So Mach's idea is only partly built in, and physicists disagree about how much of it is true."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Paul Boyer proposed in the 1970s that this enzyme works by rotating, and John Walker's team mapped its shape in 1994. In 1997 a team in Japan fixed a tiny glowing rod to the enzyme's central stalk. They watched the stalk turn under a microscope. Later tests showed that it turns in steps of a third of a circle. Boyer and Walker shared a Nobel Prize in 1997."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "It describes a balance beam. It notes that when the two arms are unequal, a weight on the longer arm goes down even if the weights are the same. It also describes sliding a weight along the beam. It gives no rule in numbers, as Archimedes did. But the working of unequal arms was written down in China at about the same time, or a little earlier."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The story's detail that a traditional stick-spun potter's wheel runs for nearly four minutes: needs a potter or a home trial.",
+    "The Mohist Canon: needs a reader of the text. Scholars date it to about 300 BCE and agree it describes a balance with unequal arms, but they disagree on how much of the lever rule it holds; the lesson now says it gives no rule in numbers.",
+    "Not re-fetched in the second check, standard textbook figures: skater's spin rates; Jupiter under 10 hours, Uranus's 98 degree tilt and 42-year polar day, the Sun's 25 days; Earth's radii, the half part in a hundred weight change and Chimborazo; Coriolis 1835 and no cyclones within 5 degrees of the Equator; the Giant Metrewave Radio Telescope's 30 dishes; Uhlenbeck and Goudsmit 1925; Berg and Anderson 1973, Silverman and Simon 1974; Noether 1918; Richer's clock losing two and a half minutes a day and the Lapland date of 1736; Tao Te Ching chapter 11; Pappus's book number."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check (12 Dec 2026): 12 confirmed, 3 corrected, 1 softened, 8 left (grouped as 3). Confirmed from sources: the 2004 Sumatra earthquake (NASA, 2.68 millionths of a second), Shvetashvatara Upanishad 1.4 and 1.6 (Müller), Raman and Bhagavantam 1931, Jocelyn Bell Burnell (1967, 1.337 seconds, 1974 prize, 2018 gift), the 716 turns a second pulsar, Wells 1963, the Moon's 3.8 centimetres a year, Gravity Probe B, Borelli 1680 and 1681, Correia and Laskar on Venus, the 2011 bicycle, the 1735 expedition and Maldonado, the Tamil word ettram for the well lever. Corrected: the day-lengthening sentence, the Gravity Probe B date, the enzyme's steps. No number in a drawing was changed."
+  }
+ ]
+}

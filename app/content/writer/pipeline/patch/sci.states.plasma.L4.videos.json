@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.plasma.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is Plasma?",
+    "channel": "NASA Goddard",
+    "mins": 3,
+    "youtube": "E3T2ldsdtMg",
+    "why": "To see plasma explained as a gas of charged pieces, found in lightning and the Sun."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Discharge Tubes and Emission Spectra",
+    "channel": "Caroline Odden",
+    "mins": 3,
+    "youtube": "m69GjvN3n0M",
+    "why": "To see the light of a glowing tube split into its colours, which shows the gas inside it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "AdityaL1: India's Solar Mission Explained (3D Animation)",
+    "channel": "Professor Of How",
+    "mins": 9,
+    "youtube": "9nvQdcoQkMk",
+    "why": "To meet India's Sun-watching spacecraft and see how its instruments study the Sun's plasma."
+   }
+  }
+ ]
+}

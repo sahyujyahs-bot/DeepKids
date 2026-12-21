@@ -1,0 +1,38 @@
+{
+ "unit": "sci.nothing-and-forever.zero.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "When zero was first discovered",
+    "channel": "Science Museum",
+    "mins": 4,
+    "youtube": "D-oxsEknlIc",
+    "why": "To see how the first written zeros appeared, as a placeholder and then as a number."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Absolute Zero: Absolute Awesome",
+    "channel": "SciShow",
+    "mins": 3,
+    "youtube": "TNUDBdv3jWI",
+    "why": "To hear why there is a lowest possible temperature, and what it means for moving atoms."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Empty Space is NOT Empty",
+    "channel": "Veritasium",
+    "mins": 4,
+    "youtube": "J3xLuZNKhlY",
+    "why": "To hear why physicists say empty space still has energy, with the Casimir effect as proof."
+   }
+  }
+ ]
+}

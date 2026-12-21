@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That air is made of molecules, and what these three numbers measure, has been tested for more than a hundred years. The older views come in the next cards.",
    "art": "A sugar-cube-sized box of air drawn large, full of tiny dots flying in all directions, with three labels: how fast, how much water, how hard a push.",
-   "context": "This card says what weather is and names the three measurements the lesson is about."
+   "context": "This card says what weather is and names the three measurements the lesson is about.",
+   "tier": "req"
   },
   {
    "concept": "Temperature tells how fast the molecules are moving",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "Two boxes of dots with motion trails: short trails marked 'cooler', long trails marked 'hotter', and a thermometer in each.",
-   "context": "This card explains what a temperature really measures, down at the size of molecules."
+   "context": "This card explains what a temperature really measures, down at the size of molecules.",
+   "tier": "req"
   },
   {
    "concept": "Heat and temperature are two different things",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "Physicists agree on the difference between heat and temperature. In everyday speech 'hot' is used for both, which is where the muddle comes from.",
    "art": "A tiny bright spark labelled '1,000 degrees, very little heat' beside a steaming bucket labelled '60 degrees, a lot of heat'.",
-   "context": "This card separates heat from temperature, because the two words are often used as if they meant the same."
+   "context": "This card separates heat from temperature, because the two words are often used as if they meant the same.",
+   "tier": "rec"
   },
   {
    "concept": "Temperature scales are agreements, but the coldest possible temperature is a fact",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "Which numbers to use is an agreement, and absolute zero is measured. Nobody argues for a different lowest temperature.",
    "art": "A tall thermometer with marks at minus 273 (absolute zero), minus 89 (Vostok), 0 (ice), 37 (body), 51 (Phalodi) and 100 (boiling water).",
-   "context": "This card shows which part of a temperature reading people chose, and which part nature fixed."
+   "context": "This card shows which part of a temperature reading people chose, and which part nature fixed.",
+   "tier": "opt"
   },
   {
    "concept": "Temperature belongs to a crowd of molecules, and one molecule has none",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A crowd of dots with arrows of different lengths, and one bracket over all of them labelled 'one temperature'. Beside it a single dot with one arrow labelled 'a speed, but no temperature'.",
-   "context": "This card shows that temperature is an average, and what odd things follow from that."
+   "context": "This card shows that temperature is an average, and what odd things follow from that.",
+   "tier": "opt"
   },
   {
    "concept": "Humidity: the air always has water in it, as a gas you cannot see",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "That water vapour is an invisible gas mixed into the air is measured and agreed.",
    "art": "A room cut open to show blue water molecules scattered among grey air molecules, with a one-litre bottle beside it marked 'this much water is in the air'.",
-   "context": "This card says what humidity is and where the water from a drying cloth goes."
+   "context": "This card says what humidity is and where the water from a drying cloth goes.",
+   "tier": "req"
   },
   {
    "concept": "Hot air can have much more water vapour in it than cold air, and relative humidity says how near the limit it is",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "Four equal boxes marked 10, 20, 30 and 40 degrees, with 9, 17, 30 and 51 blue dots, and one box at 30 degrees half full marked '50 per cent'.",
-   "context": "This card explains the humidity percentage in a weather report, and questions the phrase 'air holds water'."
+   "context": "This card explains the humidity percentage in a weather report, and questions the phrase 'air holds water'.",
+   "tier": "req"
   },
   {
    "concept": "Cool the air enough and the vapour turns back into drops: the dew point",
@@ -164,7 +171,8 @@
    "perspectives": [],
    "one_view": "Condensation at the dew point is measured every day at weather stations, and scientists do not disagree about it.",
    "art": "A cold steel tumbler with drops on the outside and arrows showing water molecules arriving from the air around.",
-   "context": "This card explains why cold things get wet on the outside, and prepares for how clouds form."
+   "context": "This card explains why cold things get wet on the outside, and prepares for how clouds form.",
+   "tier": "req"
   },
   {
    "concept": "Humid air is lighter than dry air",
@@ -186,7 +194,8 @@
     }
    ],
    "art": "A balance with a box of dry air on one side and a box of humid air on the other, the humid side slightly higher, with small molecule pictures marked 18, 28 and 32.",
-   "context": "This card corrects a common guess about humid air and shows how the idea is tested in cricket."
+   "context": "This card corrects a common guess about humid air and shows how the idea is tested in cricket.",
+   "tier": "opt"
   },
   {
    "concept": "Evaporation takes heat away, and that is how sweat cools a body",
@@ -202,7 +211,8 @@
    "perspectives": [],
    "one_view": "Cooling by evaporation is measured and agreed. How much heat and humidity a body can bear is argued over, and has its own card next.",
    "art": "An arm with sweat drops: on the left, in dry air, arrows of vapour leaving and a 'cooler' label. On the right, in humid air, drops running down and no arrows.",
-   "context": "This card connects humidity to how hot a day feels, through sweat."
+   "context": "This card connects humidity to how hot a day feels, through sweat.",
+   "tier": "opt"
   },
   {
    "concept": "How much heat and humidity can a human body bear? Scientists disagree on the number",
@@ -228,7 +238,8 @@
     }
    ],
    "art": "Two thermometers side by side, one with a wet cloth on its bulb, shown in dry air (readings far apart) and in humid air (readings close together).",
-   "context": "This card takes sweat and humidity to their limit and shows a real disagreement among scientists."
+   "context": "This card takes sweat and humidity to their limit and shows a real disagreement among scientists.",
+   "tier": "rec"
   },
   {
    "concept": "Air has weight, and air pressure is the push of all the air above us",
@@ -243,7 +254,8 @@
    "perspectives": [],
    "one_view": "That air has weight and presses on everything has been measured since the 1640s. The older view is told in the next card.",
    "art": "A child standing at the bottom of a tall see-through column of air reaching far up, with a fingernail-sized square on the shoulder marked '1 kilogram'.",
-   "context": "This card says what air pressure is and how large it is."
+   "context": "This card says what air pressure is and how large it is.",
+   "tier": "req"
   },
   {
    "concept": "The air pushes from every side, which is why we are not crushed and why a straw works",
@@ -266,7 +278,8 @@
     }
    ],
    "art": "A notebook page with equal arrows pushing down from above and up from below, and beside it a tumbler with a straw showing the outside air pushing the drink up.",
-   "context": "This card answers the question a sharp child asks next: if the air presses so hard, why do we not feel it?"
+   "context": "This card answers the question a sharp child asks next: if the air presses so hard, why do we not feel it?",
+   "tier": "rec"
   },
   {
    "concept": "A barometer measures air pressure, and India makes its own",
@@ -281,7 +294,8 @@
    "perspectives": [],
    "one_view": "How a barometer works is agreed. The card shows the instrument and the people who made it for India.",
    "art": "A glass tube of mercury standing in a dish with a ruler showing 76 centimetres, beside a small round dial barometer and a phone.",
-   "context": "This card shows how air pressure is measured and who built India's instruments."
+   "context": "This card shows how air pressure is measured and who built India's instruments.",
+   "tier": "opt"
   },
   {
    "concept": "The higher you climb, the less air is above you, so the pressure falls",
@@ -297,7 +311,8 @@
    "perspectives": [],
    "one_view": "The fall of pressure with height is measured everywhere and agreed. It was first shown in 1648, as the discovery story in this lesson tells.",
    "art": "A mountain side with four heights marked, sea level, Ooty, Leh and Everest, each with a column of air above it getting shorter, and a chips packet that is flat at the bottom and puffed at the top.",
-   "context": "This card shows how pressure changes with height, with examples from Indian hill towns."
+   "context": "This card shows how pressure changes with height, with examples from Indian hill towns.",
+   "tier": "rec"
   },
   {
    "concept": "Air that spreads out cools, and that is why hill towns are cool",
@@ -312,7 +327,8 @@
    "perspectives": [],
    "one_view": "Cooling of rising air is measured by weather balloons every day. The misconception about being nearer the Sun is common, but no scientist holds it.",
    "art": "A parcel of air drawn as a small circle at the foot of a hill and a larger, bluer circle higher up, with thermometers showing 30 degrees below and 18 degrees above.",
-   "context": "This card joins pressure to temperature and explains why high places are cold."
+   "context": "This card joins pressure to temperature and explains why high places are cold.",
+   "tier": "rec"
   },
   {
    "concept": "Air flows from high pressure towards low pressure, and the turning Earth bends its path",
@@ -335,7 +351,8 @@
     }
    ],
    "art": "A weather map of India with an 'H' and an 'L', arrows curving from the high and spiralling anticlockwise into the low, and clouds over the low.",
-   "context": "This card shows how pressure differences make wind and storms, and credits a self-taught scientist."
+   "context": "This card shows how pressure differences make wind and storms, and credits a self-taught scientist.",
+   "tier": "opt"
   },
   {
    "concept": "The three numbers work together: how rising air makes a cloud",
@@ -350,7 +367,8 @@
    "perspectives": [],
    "one_view": "The way rising air cools and forms cloud is measured and agreed. What happens to clouds as the Earth heats up is still an open question.",
    "art": "A side view of the ground, a rising bubble of air growing larger as it goes up, and a flat-bottomed cloud starting at a dotted line marked '1,000 metres: temperature meets dew point'.",
-   "context": "This card joins temperature, humidity and pressure in one story: the making of a cloud."
+   "context": "This card joins temperature, humidity and pressure in one story: the making of a cloud.",
+   "tier": "req"
   },
   {
    "concept": "Bodies, plants and old calendars read the same air without instruments",
@@ -373,7 +391,8 @@
     }
    ],
    "art": "A strip of everyday humidity signs: a long hair on a small frame with a pointer, a damp salt dish, a swollen wooden door and a page of an old calendar.",
-   "context": "This card shows how hair, salt, wood and old calendars respond to the same three measurements."
+   "context": "This card shows how hair, salt, wood and old calendars respond to the same three measurements.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -507,9 +526,9 @@
    "A body feels the air without numbers. What does a number let you do that a feeling cannot? What does a feeling tell you that a number cannot?"
   ],
   "art": [
-   "A split picture: Ammu on a tiled terrace in Fort Kochi with damp clothes on a line, and Stanzin in the sun in Leh with bare brown mountains behind, both holding phones and thermometers that read 29.",
+   "PERSON: A split picture. Left: Ammu on a tiled terrace in Fort Kochi with damp clothes on a line. Right: Stanzin in the sun in Leh with bare brown mountains behind. Both hold phones and thermometers that read 29.",
    "Mariamma chechi at her fish stall pointing at the sky with one hand and pressing her knee with the other.",
-   "Aunty Angmo in a Ladakhi kitchen lifting the lid of a pressure cooker, with a puffed-up packet of banana chips on the shelf."
+   "PERSON: Aunty Angmo in a Ladakhi kitchen lifting the lid of a pressure cooker on the stove, with a puffed-up packet of banana chips on the shelf behind her. Warm wooden kitchen."
   ]
  },
  "how_we_found_out": {
@@ -663,37 +682,37 @@
    "term": "Weather",
    "meaning": "What the air is like at one place at one time: how hot, how wet, how still or windy.",
    "example": "The weather in Madurai at noon today is hot, dry and still.",
-   "art": "A street scene at noon with a hot sky, a few clouds and washing hanging still."
+   "art": "A street scene at noon with a hot bright sky, a few white clouds, and washing hanging still on a line between two houses, with no wind. A thermometer at the corner. Label: weather, here and now."
   },
   {
    "term": "Gas",
    "meaning": "A kind of matter with no shape of its own, made of tiny particles that fly about and spread out to fill whatever holds them.",
    "example": "The air in a balloon spreads out to fill the whole balloon.",
-   "art": "A balloon with tiny dots flying around inside it."
+   "art": "A balloon with many tiny dots flying around inside it, drawn with short arrows showing they move in all directions, filling the whole balloon. Label: gas particles."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, far too small to see. Air is made of molecules.",
    "example": "One molecule of water is two hydrogen atoms and one oxygen atom joined together.",
-   "art": "A tiny three-ball model of a water molecule beside a sugar cube for scale."
+   "art": "A tiny three-ball model of one water molecule, one large oxygen ball with two small hydrogen balls, drawn beside a sugar cube for scale. Labels: water molecule, sugar cube. The molecule is far smaller."
   },
   {
    "term": "Nitrogen",
    "meaning": "The gas that makes up about 78 of every 100 molecules in air.",
    "example": "Nitrogen fills most of the air in your room, and you breathe it in and out without using it.",
-   "art": "A room with a large share of the air dots coloured blue to show nitrogen."
+   "art": "A room drawn as a box, full of air dots, with most of the dots coloured blue, about 78 of every 100, to show nitrogen, and a few other colours. Label: nitrogen, most of the air."
   },
   {
    "term": "Oxygen",
    "meaning": "The gas that makes up about 21 of every 100 molecules in air, and the one most living beings use to breathe.",
    "example": "Your body takes oxygen from each breath, and a leaf gives it back to the air.",
-   "art": "A small share of the air dots coloured red inside a lung, and the same red dots leaving a leaf."
+   "art": "A small share of the air dots coloured red, about 21 of every 100, inside a lung drawn on the left, and the same red dots leaving a green leaf on the right. Labels: oxygen, lung, leaf."
   },
   {
    "term": "Temperature",
    "meaning": "A number for how fast the molecules of something are moving, on average. Faster molecules mean a higher temperature.",
    "example": "A cup of hot tea has a higher temperature than a cup of cool water, because its molecules move faster.",
-   "art": "Two cups side by side with fast and slow arrows on their molecules."
+   "art": "Two cups side by side: a hot tea cup with long fast arrows on its molecules, and a cool water cup with short slow arrows. Labels: hot, fast; cool, slow."
   },
   {
    "term": "Heat",
@@ -705,25 +724,25 @@
    "term": "Energy",
    "meaning": "A word scientists use for a number they can calculate, which stays the same through every change. Science has no final answer yet to what energy is.",
    "example": "A moving cricket ball, a hot cup of tea and a stretched spring all have energy, in different forms.",
-   "art": "A cricket ball, a hot cup and a stretched spring with the word energy joining them."
+   "art": "A cricket ball, a hot cup of tea and a stretched spring, drawn in a row, each joined by a line to the word energy in the centre. A small label under each object: moving, hot, stretched."
   },
   {
    "term": "Degree Celsius",
    "meaning": "The unit on most thermometers in India. Water freezes at 0 degrees Celsius and boils at 100 degrees Celsius at sea level.",
    "example": "A weather report says 33 degrees Celsius in Chennai, and your body stays near 37 degrees.",
-   "art": "A thermometer with marks for 0, 37 and 100 degrees and the words freezing, body and boiling."
+   "art": "A thermometer with marks for 0, 37 and 100 degrees and the words freezing, body and boiling beside them. A small drop of ice at the bottom and steam at the top. Clean notebook drawing."
   },
   {
    "term": "Absolute zero",
    "meaning": "The lowest temperature there can be, about minus 273 degrees Celsius, where molecules move as slowly as they ever can.",
    "example": "Nothing has ever been cooled all the way to absolute zero, though scientists have come very close.",
-   "art": "A thermometer going down to the bottom, with a line labelled the lowest possible."
+   "art": "A thermometer going down to the very bottom of its scale, with a line at the bottom labelled the lowest possible, about minus 273 degrees. A small sleeping molecule with a slow arrow beside it."
   },
   {
    "term": "Kelvin",
    "meaning": "A temperature scale that starts at absolute zero, so it has no minus numbers. Water freezes at about 273 kelvin.",
    "example": "A scientist writing 300 kelvin for a warm room, which is about 27 degrees Celsius.",
-   "art": "Two thermometers side by side, one in degrees Celsius and one in kelvin."
+   "art": "Two thermometers side by side. The left one in degrees Celsius reads 27, the right one in kelvin reads about 300. Labels: degrees Celsius, kelvin. A small warm room in between."
   },
   {
    "term": "Average",
@@ -735,25 +754,25 @@
    "term": "Water vapour",
    "meaning": "Water in the form of a gas. It is single water molecules flying about in the air, and you cannot see it.",
    "example": "The air in your room has water vapour in it right now, even though the room looks dry.",
-   "art": "A room with a few blue dots of water molecules among the air dots."
+   "art": "A room box with a few blue dots of water molecules scattered among the many pale air dots. A small label: water vapour. A glass of water sits on a table in the room."
   },
   {
    "term": "Humidity",
    "meaning": "The amount of water vapour in the air.",
    "example": "In Kochi in July the humidity is high, so wet clothes stay wet for days.",
-   "art": "A damp coastal street and a dry desert street with different numbers of blue dots in the air."
+   "art": "A damp coastal street on the left with many blue dots in the air, and a dry desert street on the right with only a few blue dots. Labels: humid, dry. A palm tree and a camel."
   },
   {
    "term": "Evaporation",
    "meaning": "The change of a liquid into a gas, as the fastest molecules at the surface escape into the air.",
    "example": "A wet floor dries because its water evaporates into the air.",
-   "art": "A wet patch on a floor with small blue dots rising from it."
+   "art": "A wet patch on a floor with small blue dots rising from it and drifting into the air, with a smaller patch beside it a little later. Label: evaporation."
   },
   {
    "term": "Relative humidity",
    "meaning": "The amount of water vapour in the air, written as a percentage of the most that the air could hold at that temperature.",
    "example": "At 50 per cent relative humidity the air holds half of the vapour it could hold.",
-   "art": "A box of air with a measuring jug filled halfway."
+   "art": "A box of air with a measuring jug filled halfway beside it, to show half of the most the air could hold. Labels: 50 per cent, the most it could hold."
   },
   {
    "term": "Cubic metre",
@@ -765,13 +784,13 @@
    "term": "Dew point",
    "meaning": "The temperature to which air must be cooled for its water vapour to begin turning into liquid drops.",
    "example": "If a room's dew point is 22 degrees, a steel tumbler colder than 22 degrees will get drops on the outside.",
-   "art": "A tumbler of cold water with drops on the outside and a thermometer note saying below the dew point."
+   "art": "A tumbler of cold water with drops on its outside, standing on a table, with a thermometer beside it. A note on the thermometer: below the dew point. Label: dew point."
   },
   {
    "term": "Condensation",
    "meaning": "The change of a gas into a liquid, as the molecules slow down and stick together. It is the opposite of evaporation.",
    "example": "The drops on the outside of a cold tumbler are water vapour that has condensed.",
-   "art": "A cold tumbler with drops, and arrows showing vapour coming in from the air."
+   "art": "A cold tumbler with drops on its outside, and arrows showing vapour coming in from the air onto the glass. A small label: vapour condenses on the cold glass."
   },
   {
    "term": "Sweat",
@@ -783,19 +802,19 @@
    "term": "Wet-bulb temperature",
    "meaning": "The lowest temperature that a wet surface can be cooled to by evaporation in moving air, shown by a thermometer wrapped in wet cloth.",
    "example": "In very dry air the wet thermometer reads far below the ordinary one, and in very humid air they read almost the same.",
-   "art": "Two thermometers, one bare and one wrapped in a wet cloth, with different readings."
+   "art": "Two thermometers side by side, one bare with a high reading and one with its bulb wrapped in a wet cloth with a lower reading. Labels: bare, wet cloth. The difference is clear."
   },
   {
    "term": "Air pressure",
    "meaning": "The push of air on a surface. At sea level it is about the weight of 1 kilogram on every square centimetre.",
    "example": "The air pressing on a notebook page is why the page is hard to lift flat off a table.",
-   "art": "Arrows of air pressing in on all sides of a notebook lying on a table."
+   "art": "Arrows of air pressing in on all sides of a notebook lying on a table, drawn as many thin arrows pointing in from above and the sides. Label: air pressure. A pencil beside the notebook."
   },
   {
    "term": "Square centimetre",
    "meaning": "The area of a square that is one centimetre long and one centimetre wide, about the size of a fingernail.",
    "example": "A fingernail covers about one square centimetre, and a page of a long notebook covers about 620.",
-   "art": "A fingernail drawn beside a one-centimetre square."
+   "art": "A fingernail drawn beside a one-centimetre square of the same size, with a ruler beneath marking one centimetre, and a long notebook page drawn small beside them. Labels: fingernail, 1 square centimetre."
   },
   {
    "term": "Barometer",
@@ -807,25 +826,25 @@
    "term": "Mercury",
    "meaning": "A heavy, silvery metal that is liquid at room temperature and is poisonous. The first barometers used it.",
    "example": "Torricelli's tube held mercury about 76 centimetres high.",
-   "art": "A long glass tube standing in a dish of mercury, drawn in a book."
+   "art": "A long glass tube standing in a dish of mercury, with the mercury column inside at about 76 centimetres, drawn in a book illustration style. Labels: mercury, 76 cm."
   },
   {
    "term": "Hectopascal",
    "meaning": "The unit that weather reports use for air pressure. Average pressure at sea level is about 1013 hectopascals.",
    "example": "A weather report may say the pressure is 1008 hectopascals in Chennai.",
-   "art": "A dial with the number 1013 marked at the middle."
+   "art": "A round dial with a needle, with the number 1013 marked at the middle and the unit hectopascal printed on its face. A label: average at sea level."
   },
   {
    "term": "Sea level",
    "meaning": "The height of the sea's surface, from which the heights of land are measured.",
    "example": "Kochi is at about sea level, and Leh is about 3,500 metres above it.",
-   "art": "A coast with a flat line at the sea's surface and a mountain town marked high above it."
+   "art": "A coast with a flat line at the sea's surface, labelled sea level, and a mountain town marked high above it by a long arrow with its height in metres. Labels: Kochi, Leh."
   },
   {
    "term": "Pressure cooker",
    "meaning": "A pot with a tight lid that traps steam, so the pressure inside rises and the water gets hotter than 100 degrees Celsius.",
    "example": "Dal cooks quickly in a pressure cooker, and cooks slowly in an open pot in Leh.",
-   "art": "A pressure cooker with a whistle and arrows of steam pushing against the lid."
+   "art": "A pressure cooker with a whistle on its lid and arrows of steam pushing against the lid from inside, on a gas stove, with a small label: steam trapped, water hotter than 100."
   },
   {
    "term": "High and low pressure",
@@ -849,25 +868,25 @@
    "term": "Cloud base",
    "meaning": "The flat bottom of a cloud, at the height where rising air has cooled to its dew point.",
    "example": "On a summer afternoon, a row of heaped clouds all have flat bottoms at about the same height.",
-   "art": "A row of clouds with a flat bottom line, and a measuring arrow from the ground."
+   "art": "A row of puffy clouds in the afternoon sky, all with flat bottoms along one straight line, and a long measuring arrow from the ground up to that line. Labels: cloud base, height."
   },
   {
    "term": "Hygrometer",
    "meaning": "An instrument that measures humidity.",
    "example": "A hair hygrometer uses a stretched hair that gets a little longer in humid air.",
-   "art": "A hair held on a frame with a pointer on a scale."
+   "art": "A single hair held on a frame, with one end fixed and the other attached to a pointer moving over a scale. Labels: hair, pointer, humidity scale. Notebook style."
   },
   {
    "term": "Forecast",
    "meaning": "A statement about what the weather will probably be in the coming hours or days, made from measurements of the air today.",
    "example": "A forecast says there is a good chance of rain tomorrow in Mangaluru.",
-   "art": "A phone screen showing a week of small weather pictures."
+   "art": "A phone screen showing a week of small weather pictures in a row, Monday to Sunday, with a sun, a cloud and a raincloud, with small numbers for temperature. Label: forecast."
   },
   {
    "term": "Gravity",
    "meaning": "The pull that makes things fall towards the Earth, and that holds the air to the planet. Science can measure it very exactly, but has no final answer yet to what gravity is.",
    "example": "Gravity pulls the whole column of air above you down, and that weight is the air pressure.",
-   "art": "A thin layer of air around the Earth, with arrows pointing down towards the ground."
+   "art": "A thin layer of air drawn as a pale blue band round a round Earth, with small arrows pointing down towards the ground, showing gravity holding it. A label: air, held by gravity."
   }
  ],
  "experiments": [
@@ -1028,7 +1047,8 @@
      "parent": "Many families will see that cloth C dried first, cloth A was still damp or only just dry, and cloth B stayed wet. If the vessel is cool, you may see a mist or small drops on its inside. If you see none, the result still counts. The test cannot tell us how much water vapour was in each pocket of air, only that the closed pocket stopped taking water. It also cannot tell us how hot a day would feel to a body. Ask: what else could you change, for example the room, the cloth or the time of day?",
      "think": "The cloth did not decide by itself. What else has a say in how quickly a wet thing dries?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drying Race: does the air decide how fast a wet cloth dries?\": old thin cotton cloth, teaspoon, cup of tap water, 3 flat plates or trays of the same kind, large steel pot or patila with a mouth wider than the cloth, clock or a phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1153,7 +1173,8 @@
      "parent": "The tissue stays white, so the drops are not the tea, and the water did not come through the steel. The test cannot tell us the exact dew point of the room, because we have no thermometer in the water. It does show that colder surfaces get drops sooner. Ask: what could you measure to find the temperature at which the mist starts?",
      "think": "Is there water in the air of your room right now? How could you show it without a tumbler?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cold Tumbler Test: where does the water on the outside come from?\": steel tumblers of the same size, water from the tap, cold water that has been in the fridge, ice cubes, dry tissue or paper napkins, white tissue and a spoonful of strong cold tea, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1247,7 +1268,8 @@
      "parent": "A model is a picture that explains and also leaves things out. Real air molecules are much smaller, there are billions of billions of them, and they keep moving by themselves.",
      "think": "If a faster crowd pushes harder, what does that say about why a hot tyre feels harder than a cool one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the Box: a loud model of temperature and pressure\": steel dabba or a plastic box with a tight lid, dry chana or whole moong, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1348,7 +1370,8 @@
      "parent": "The key idea is that air pushes in every direction. We are not crushed, and a card or a finger can hold water, because pushes on opposite sides cancel or one beats the other.",
      "think": "If air pushes on you all the time, why do you not feel it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Card and the Straw: which way does air push?\": plastic tumbler, postcard or a piece of a stiff file cover, drinking straw, sink or a large basin, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1442,7 +1465,8 @@
      "parent": "Hill towns are cooler because rising air spreads out as the pressure falls, not because they are farther from the Sun. Most weather apps show pressure adjusted to the sea, so the two towns may show nearly the same number. That is how the app reports it, and not a mistake. Only a station reading would show Ooty about a quarter lower. A gap that does not match the rule is a result, not a mistake. Ask what could explain it.",
      "think": "What would you expect the gap to be on a clear cold night, and why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hill Town Detectives: two towns on the same day\": phone with a weather app, paper and a pencil, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1585,7 +1609,8 @@
       "why": "Humid air has less room for more water, so evaporation is slower. If you chose that temperature does not matter, remember we did not hold the temperature steady, so the graph cannot say that. Try picking only days of the same temperature."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drying Diary: seven days of one wet cloth\": 1 square of thin cotton cloth, teaspoon, string and a clothes clip, clock or a phone timer, phone weather app or a newspaper weather page, saucer and a teaspoon of ordinary salt, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1687,7 +1712,8 @@
     "Put two layers of damp cloth around the tumbler, with a gap of air between the layers.",
     "Use a damp cloth over a covered pot and test whether the pot's neck also stays cool."
    ],
-   "your_turn": "Design your own cooler from things at home and test it with a helper. What did you change that made the difference bigger? On what kind of day would it stop working?"
+   "your_turn": "Design your own cooler from things at home and test it with a helper. What did you change that made the difference bigger? On what kind of day would it stop working?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool the water without a fridge: use evaporation\": 2 steel tumblers of the same size, thin cotton cloth or a hand towel, shallow dish or a plate with a rim, tap water, folded newspaper, thermometer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

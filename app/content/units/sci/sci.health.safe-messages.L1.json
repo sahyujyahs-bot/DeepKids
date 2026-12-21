@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This card only says what the word 'message' means in this lesson, so there is no second view to give.",
    "art": "Two children across a street, one waving, with labels 'sender', 'message' and 'receiver' and an arrow between them.",
-   "context": "This card says what a message is, and names the sender and the receiver."
+   "context": "This card says what a message is, and names the sender and the receiver.",
+   "tier": "req"
   },
   {
    "concept": "Messages reach you in person, on paper, by phone and on screens",
@@ -50,7 +51,11 @@
    "perspectives": [],
    "one_view": "These are the plain, known ways that messages travel. People only differ in which ones they use most.",
    "art": "Four panels: a person speaking to a child, a letter with a stamp, a phone showing a text, and a tablet with a pop-up box.",
-   "context": "This card lists the four ways a message can reach a child, and which ones can hide the sender."
+   "context": "This card lists the four ways a message can reach a child, and which ones can hide the sender.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Other living beings send messages too",
@@ -73,7 +78,8 @@
     }
    ],
    "art": "A honeybee dancing in a figure of eight on a comb while other bees watch, and an ant following a dotted smell trail.",
-   "context": "This card shows that animals and plants send messages, so messages are part of all life."
+   "context": "This card shows that animals and plants send messages, so messages are part of all life.",
+   "tier": "opt"
   },
   {
    "concept": "A message can be true, a mistake, or false on purpose",
@@ -96,7 +102,8 @@
     }
    ],
    "art": "Three identical speech bubbles saying 'School is closed tomorrow', labelled 'true', 'a mistake' and 'a trick'.",
-   "context": "This card shows that the same words can be true, mistaken or false, and that messages can be misused."
+   "context": "This card shows that the same words can be true, mistaken or false, and that messages can be misused.",
+   "tier": "req"
   },
   {
    "concept": "A message can be kind or unkind",
@@ -111,7 +118,8 @@
    "perspectives": [],
    "one_view": "People who study children's wellbeing agree that unkind messages hurt and that the child who receives one is not to blame.",
    "art": "Two speech bubbles reaching a child: one soft and round with a smiling face, one spiky, and the child walking toward a grown-up holding the spiky one.",
-   "context": "This card says what an unkind message is, and that getting one is never the child's fault."
+   "context": "This card says what an unkind message is, and that getting one is never the child's fault.",
+   "tier": "opt"
   },
   {
    "concept": "The name on a message does not prove who sent it",
@@ -126,7 +134,13 @@
    "perspectives": [],
    "one_view": "That a name can be written or spoken by anyone is a plain fact about how messages are made, and nobody disputes it.",
    "art": "A hand writing 'From: the Moon' at the bottom of a note, with the real Moon looking surprised in the window.",
-   "context": "This card shows why you cannot trust a message only because of the name on it."
+   "context": "This card shows why you cannot trust a message only because of the name on it.",
+   "tier": "opt",
+   "quiz": [
+    5,
+    7,
+    8
+   ]
   },
   {
    "concept": "Your body sends you a message too: the odd feeling",
@@ -149,7 +163,8 @@
     }
    ],
    "art": "A child with a hand on the tummy and small alarm-bell lines near the heart, looking toward a grown-up.",
-   "context": "This card names the odd feeling as the body's alarm, and says what to do with it."
+   "context": "This card names the odd feeling as the body's alarm, and says what to do with it.",
+   "tier": "req"
   },
   {
    "concept": "Three kinds of message always get told: go somewhere, keep a secret, give something",
@@ -165,7 +180,8 @@
    "perspectives": [],
    "one_view": "Child-safety teachers and police in many countries give this same simple rule, because it does not ask a young child to judge who is lying.",
    "art": "Three small signs on a road: a pair of feet (go), a finger on lips (secret), an open hand (give), all pointing to a larger sign: 'Stop. Tell.'",
-   "context": "This card gives one rule for any message that asks a child to go, to keep a secret or to give something."
+   "context": "This card gives one rule for any message that asks a child to go, to keep a secret or to give something.",
+   "tier": "req"
   },
   {
    "concept": "A surprise is told soon. A secret that feels odd is told now",
@@ -180,7 +196,8 @@
    "perspectives": [],
    "one_view": "People who work to keep children safe agree on this difference, and no careful study argues that children should keep such secrets.",
    "art": "A wrapped gift with a small calendar showing 'tomorrow', beside a locked box with a worried face and an arrow to a listening grown-up.",
-   "context": "This card tells a happy surprise from a secret that should be told."
+   "context": "This card tells a happy surprise from a secret that should be told.",
+   "tier": "rec"
   },
   {
    "concept": "A trusted grown-up is any grown-up you trust, and you choose more than one",
@@ -195,7 +212,8 @@
    "perspectives": [],
    "one_view": "Children's lives differ, so the child chooses. People who work in child safety agree that the list should hold several grown-ups, and that they need not be family.",
    "art": "A child's open hand with a different small grown-up face above each finger: a teacher, a neighbour, a bus helper, a carer and a shopkeeper.",
-   "context": "This card helps a child choose their own trusted grown-ups, in and outside the home."
+   "context": "This card helps a child choose their own trusted grown-ups, in and outside the home.",
+   "tier": "opt"
   },
   {
    "concept": "Keep telling until someone helps, and you are never to blame",
@@ -210,7 +228,8 @@
    "perspectives": [],
    "one_view": "Everyone who works with children agrees that a child is never at fault for being tricked, and that telling again is right.",
    "art": "A child walking past a busy grown-up at a stove to a second grown-up who is bending down to listen.",
-   "context": "This card says what to do when the first grown-up does not help, and that the child is never at fault."
+   "context": "This card says what to do when the first grown-up does not help, and that the child is never at fault.",
+   "tier": "req"
   },
   {
    "concept": "112 is the number to call when someone is in danger",
@@ -225,7 +244,8 @@
    "perspectives": [],
    "one_view": "The numbers are set by the Government of India, so there is one answer here.",
    "art": "A phone keypad with the keys 1, 1 and 2 lit up, and beside it a small card that reads '112' and '1098'.",
-   "context": "This card teaches the emergency number 112 and Childline 1098, and what to say on the call."
+   "context": "This card teaches the emergency number 112 and Childline 1098, and what to say on the call.",
+   "tier": "rec"
   },
   {
    "concept": "An advertisement is a message from someone who wants you to buy",
@@ -248,7 +268,11 @@
     }
    ],
    "art": "A shiny advertisement of a giant toy robot beside the real small robot in a child's hand.",
-   "context": "This card shows that sellers also send messages that are made to pull at you, on screens and on packets."
+   "context": "This card shows that sellers also send messages that are made to pull at you, on screens and on packets.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "People invented seals, signatures and passwords to show who really sent a message",
@@ -268,7 +292,8 @@
    ],
    "art": "A small square stone seal carved with a picture of a bull is pressed into clay, beside a handwritten signature and a phone lock screen.",
    "context": "This card shows how people have tried for thousands of years to prove who sent a message.",
-   "one_view": "That people invented seals, signatures and passwords to show who sent something is plain history. Only the signs on the Harappan seals are still unread."
+   "one_view": "That people invented seals, signatures and passwords to show who sent something is plain history. Only the signs on the Harappan seals are still unread.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -377,9 +402,9 @@
   ],
   "art": [
    "A postwoman on a cycle with a brown bag, handing a postcard to a small girl at a gate.",
-   "A close view of a postcard with a round black postmark and the words 'From: Your School'.",
+   "A close view of a white postcard with a round black postmark stamped on it and a printed line From: Your School, a small stamp at the corner.",
    "A girl and a postwoman showing the card to a teacher at a school door.",
-   "A brown postbag seen as if through glass, with many letters inside, some pale and some dark, lying mixed together."
+   "A brown postbag seen as if through glass with many letters inside, some pale and some dark lying mixed together, with a drawn lock at the top."
   ]
  },
  "how_we_found_out": {
@@ -705,7 +730,11 @@
      "items": [
       {
        "f": "Good morning! I like your drawing.",
-       "b": "Fine. A kind message that asks for nothing. Enjoy it."
+       "b": "Fine. A kind message that asks for nothing. Enjoy it.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A friend sends a picture of her new puppy.",
@@ -713,7 +742,11 @@
       },
       {
        "f": "Come to the park gate after school.",
-       "b": "Stop, breathe, tell. It asks you to go somewhere. A trusted grown-up decides."
+       "b": "Stop, breathe, tell. It asks you to go somewhere. A trusted grown-up decides.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "This is our secret. Do not tell anyone.",
@@ -725,15 +758,27 @@
       },
       {
        "f": "Click here to win free coins!",
-       "b": "Stop, breathe, tell. It is an advertisement. Ask a grown-up before you click."
+       "b": "Stop, breathe, tell. It is an advertisement. Ask a grown-up before you click.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thank you for helping me with my bag.",
-       "b": "Fine. A kind message that asks for nothing."
+       "b": "Fine. A kind message that asks for nothing.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Send me a photo of yourself.",
-       "b": "Stop, breathe, tell. It asks you to give something."
+       "b": "Stop, breathe, tell. It asks you to give something.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nobody likes you.",
@@ -741,7 +786,11 @@
       },
       {
        "f": "Dinner is ready!",
-       "b": "Fine. Someone is calling you to eat, and asks for nothing hidden."
+       "b": "Fine. Someone is calling you to eat, and asks for nothing hidden.",
+       "img": {
+        "src": "media/cards/safe-messages-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your grown-up sent me to fetch you.",
@@ -962,7 +1011,8 @@
       "why": "Both kinds of note use the same pencil and the same paper. So the proof must come from somewhere else. You can look for yourself, or ask a trusted grown-up."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: six small slips of paper, a pencil, three small things from home, and six small boxes as hiding places, set out in a line."
   }
  ],
  "activities": [
@@ -1033,7 +1083,8 @@
       "why": "The sender writes every part of a note, including the name. So we check in another way, with a trusted grown-up who can find out."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three small slips of paper, each with a different signature, a pencil and a crayon."
   },
   {
    "id": "a2",
@@ -1113,7 +1164,8 @@
       "why": "You choose. A trusted grown-up listens to you, keeps you safe and does not ask you to keep secrets from others who care for you."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Trusted Hand: the grown-ups I can tell\": sheet of paper, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1188,7 +1240,8 @@
       "why": "112 is for real danger. Usually you tell a trusted grown-up. If nobody is near and someone is in danger, you call 112."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small card with 112 and 1098 written on it in large numbers, a pencil and a pen."
   }
  ],
  "projects": [
@@ -1292,7 +1345,8 @@
      },
      "wait": "Do this the day after"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper folded into three parts, a pencil and crayons, three small drawn messages."
   }
  ],
  "challenges": [
@@ -1369,7 +1423,8 @@
      "kid": "Which plan would you like to use?",
      "think": "What would make it easier for a child to tell when a grown-up is busy?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Busy Grown-up Plan: always someone to tell\": paper and a pencil, your trusted hand picture from the activity, harmless pretend note. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [
@@ -1383,7 +1438,8 @@
    ],
    "a": 1,
    "why": "A note in a bag is written on paper. A phone voice is by phone. A pop-up is on a screen.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",
@@ -1431,7 +1487,8 @@
    ],
    "a": 2,
    "why": "True and false notes are made of the same marks. You find out by going to look or by asking a trusted grown-up.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -1443,7 +1500,8 @@
    ],
    "a": 0,
    "why": "An advertisement is made by a seller to make people want something. Ask a grown-up before you tap.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -1455,7 +1513,8 @@
    ],
    "a": 1,
    "why": "The sender writes every part of a message, including the name. So a name alone proves nothing.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",
@@ -1467,7 +1526,8 @@
    ],
    "a": 2,
    "why": "Anyone can say this. You stay where you are, and a trusted grown-up checks first.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

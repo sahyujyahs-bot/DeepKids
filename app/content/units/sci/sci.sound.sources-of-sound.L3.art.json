@@ -19,6 +19,10 @@
   "src": "media/img/sci.sound.sources-of-sound.L3/expl.12.webp",
   "drawn": true
  },
+ "expl.13": {
+  "src": "media/img/sci.sound.sources-of-sound.L3/expl.13.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.sound.sources-of-sound.L3/expl.2.webp",
   "drawn": true
@@ -102,6 +106,10 @@
  "intro": {
   "src": "media/img/sci.sound.sources-of-sound.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.sound.sources-of-sound.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.sound.sources-of-sound.L3/setup.a1.0.webp",
@@ -267,6 +275,10 @@
   "src": "media/img/sci.sound.sources-of-sound.L3/setup.p1.2.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.sound.sources-of-sound.L3/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.sound.sources-of-sound.L3/summary.webp",
   "drawn": true
@@ -325,6 +337,10 @@
  },
  "term.20": {
   "src": "media/img/sci.sound.sources-of-sound.L3/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.sound.sources-of-sound.L3/term.21.webp",
   "drawn": true
  },
  "term.3": {

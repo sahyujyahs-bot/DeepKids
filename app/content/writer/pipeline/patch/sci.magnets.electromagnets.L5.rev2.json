@@ -1,0 +1,28 @@
+{
+ "unit": "sci.magnets.electromagnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "the foil strip, pencils, books, cells, bulb and switch from the foil test",
+     "qty": 1
+    },
+    {
+     "item": "two ferrite magnets",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil, a few more strips of different widths",
+     "qty": 1,
+     "buy": "b-foil"
+    },
+    {
+     "item": "a ruler, paper and a pencil",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

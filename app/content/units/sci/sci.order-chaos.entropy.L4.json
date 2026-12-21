@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That such changes go one way is everyday experience and nobody disputes it. Why they do is the subject of the lesson.",
    "art": "Four small before-and-after pairs with one-way arrows: sugar heap to clear water, steaming dosa to cold dosa, whole egg to broken egg, thin line of smoke to a hazy room.",
-   "context": "This card collects the one-way changes of daily life that the lesson sets out to explain."
+   "context": "This card collects the one-way changes of daily life that the lesson sets out to explain.",
+   "tier": "req"
   },
   {
    "concept": "Yet the rules for single molecules work equally well backwards",
@@ -58,7 +59,11 @@
     }
    ],
    "art": "A strip of film showing two carrom coins meeting and parting, with arrows under it pointing both ways and a tick under each arrow.",
-   "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea."
+   "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Count the arrangements: mixed rows are far more common than neat ones",
@@ -73,7 +78,8 @@
    "perspectives": [],
    "one_view": "This is counting, and anyone can check it by writing out the rows.",
    "art": "All 16 rows of four coins set out in five piles by number of heads, with the pile sizes 1, 4, 6, 4, 1 written underneath.",
-   "context": "This card does the counting that the whole idea of entropy rests on."
+   "context": "This card does the counting that the whole idea of entropy rests on.",
+   "tier": "req"
   },
   {
    "concept": "With many things, the neat arrangements become so rare that you would never meet one",
@@ -88,7 +94,8 @@
    "perspectives": [],
    "one_view": "These are sums that follow from multiplying by 2 for each coin. They are not disputed.",
    "art": "Three jars: 10 coins labelled '1 in 1,024', 20 coins labelled '1 in about 10 lakh', 100 coins labelled '1 in 1 followed by 30 zeros'.",
-   "context": "This card shows what happens to the counting when the numbers get as big as the numbers of molecules."
+   "context": "This card shows what happens to the counting when the numbers get as big as the numbers of molecules.",
+   "tier": "req"
   },
   {
    "concept": "How you count depends on whether the things can be told apart: Satyendra Nath Bose's discovery",
@@ -102,7 +109,8 @@
    "perspectives": [],
    "one_view": "Bose's way of counting has been confirmed by a century of experiments and is part of standard physics.",
    "art": "Two coins shown as four rows with the middle two bracketed and labelled 'the same, if the coins cannot be told apart', and a letter addressed from Dhaka to Berlin.",
-   "context": "This card shows that even counting has to be done with care, and credits an Indian physicist."
+   "context": "This card shows that even counting has to be done with care, and credits an Indian physicist.",
+   "tier": "opt"
   },
   {
    "concept": "Entropy is a number for how many hidden arrangements look the same from outside",
@@ -129,7 +137,8 @@
     }
    ],
    "art": "A plain tumbler of water on the left, and on the right many small copies of the same tumbler, each with its molecules drawn in a different arrangement, joined by a bracket labelled 'all look the same from outside'.",
-   "context": "This card finally says what entropy is, using the counting from the earlier cards."
+   "context": "This card finally says what entropy is, using the counting from the earlier cards.",
+   "tier": "req"
   },
   {
    "concept": "Mixing happens by itself because 'mixed' covers almost all the arrangements",
@@ -144,7 +153,8 @@
    "perspectives": [],
    "one_view": "The explanation of mixing by counting arrangements is standard physics and is not disputed.",
    "art": "Three tumblers in a row: an ink drop at the top, the ink half spread, the ink fully spread, with a small label under the last: 'nearly every arrangement looks like this'.",
-   "context": "This card applies the counting to the board point: mixing is easy, unmixing is hard."
+   "context": "This card applies the counting to the board point: mixing is easy, unmixing is hard.",
+   "tier": "req"
   },
   {
    "concept": "Heat spreads from hot to cold for the same reason",
@@ -159,7 +169,8 @@
    "perspectives": [],
    "one_view": "That heat flows by itself only from hot to cold has been tested in every engine and fridge ever built.",
    "art": "A hot tumbler with fast red dots inside and slow blue dots outside, and at the boundary a red dot hitting a blue one and both leaving at a medium speed.",
-   "context": "This card shows that cooling is the same kind of event as mixing: energy spreading among more molecules."
+   "context": "This card shows that cooling is the same kind of event as mixing: energy spreading among more molecules.",
+   "tier": "req"
   },
   {
    "concept": "The second law: total entropy does not go down, and this is a law of overwhelming chance",
@@ -181,7 +192,8 @@
     }
    ],
    "art": "A staircase going up labelled 'total entropy' with a figure of the whole world on it, and on one step a tiny dip visible only under a magnifying glass.",
-   "context": "This card states the second law and makes clear what kind of law it is."
+   "context": "This card states the second law and makes clear what kind of law it is.",
+   "tier": "req"
   },
   {
    "concept": "Is entropy 'disorder'? The word helps a little and misleads a lot",
@@ -207,7 +219,8 @@
     }
    ],
    "art": "A jar of oil and water in two neat layers with a label 'looks tidy, entropy went up', next to a tidy pack of cards with a label 'tidy to whom?'.",
-   "context": "This card warns that 'messier' is only a rough picture of entropy, and gives the three main ways scientists put it into words."
+   "context": "This card warns that 'messier' is only a rough picture of entropy, and gives the three main ways scientists put it into words.",
+   "tier": "rec"
   },
   {
    "concept": "Order can be made in one place, but only by spreading more heat somewhere else",
@@ -222,7 +235,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the second law and is checked in the design of every fridge and engine.",
    "art": "A fridge drawn in cut-away with ice cubes inside and large wavy heat arrows leaving from the back, the arrows clearly bigger than the ice tray.",
-   "context": "This card covers the board point that every bit of order made somewhere makes more mess around it."
+   "context": "This card covers the board point that every bit of order made somewhere makes more mess around it.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings keep their order by passing entropy to their surroundings",
@@ -249,7 +263,8 @@
     }
    ],
    "art": "A banana plant with a wide arrow of sunlight coming in from the top and many small wavy arrows of heat and vapour leaving from the leaves.",
-   "context": "This card applies the idea to living beings, and gives three views of how life and the second law fit together."
+   "context": "This card applies the idea to living beings, and gives three views of how life and the second law fit together.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's order is paid for by sunlight: one packet of light in, about twenty out",
@@ -263,7 +278,8 @@
    "perspectives": [],
    "one_view": "The energy balance of the Earth is measured by satellites, and the count of photons follows from the two temperatures.",
    "art": "The Earth with one thick yellow arrow arriving from the Sun on one side and about twenty thin red arrows leaving into dark space on the other.",
-   "context": "This card answers a deep question: if the Earth gives back all the Sun's energy, what does it keep?"
+   "context": "This card answers a deep question: if the Earth gives back all the Sun's energy, what does it keep?",
+   "tier": "opt"
   },
   {
    "concept": "Maxwell's demon: could a clever being sort molecules and beat the law?",
@@ -290,7 +306,8 @@
     }
    ],
    "art": "A box split by a wall with a tiny trapdoor, a small watchful figure at the door holding a notebook full of ticks, fast red dots on one side and slow blue dots on the other.",
-   "context": "This card tells the most famous challenge to the second law and what was learned from it."
+   "context": "This card tells the most famous challenge to the second law and what was learned from it.",
+   "tier": "rec"
   },
   {
    "concept": "Entropy gives time a direction",
@@ -315,8 +332,9 @@
      "explanation": "In his 'Examination of Time' he argues that past, present and future cannot be found as things standing by themselves. Each has meaning only in relation to the others. On his view, time has no being of its own. It depends on the changes we measure it by."
     }
    ],
-   "art": "A footprint in wet sand with a long arrow labelled 'entropy rises' pointing away from it, and two film strips above: an orbiting planet marked 'either way' and milk in tea marked 'one way'.",
-   "context": "This card covers the board point that time has a direction, and gives three different views of why."
+   "art": "A footprint in wet sand with a long arrow labelled entropy rises pointing away from it, and two film strips above. Top strip: an orbiting planet marked either way. Lower strip: milk swirling into tea marked one way.",
+   "context": "This card covers the board point that time has a direction, and gives three different views of why.",
+   "tier": "rec"
   },
   {
    "concept": "The deepest puzzle: why did the universe start with such low entropy?",
@@ -342,7 +360,8 @@
     }
    ],
    "art": "A long slope with a ball rolling down it labelled 'entropy rising', the top of the slope hidden in cloud with a question mark.",
-   "context": "This card follows the arrow of time back to its source and reaches an open question."
+   "context": "This card follows the arrow of time back to its source and reaches an open question.",
+   "tier": "rec"
   },
   {
    "concept": "Where gravity rules, clumping raises entropy, and black holes have the most",
@@ -357,7 +376,8 @@
    "perspectives": [],
    "one_view": "That self-gravitating clouds gain entropy by clumping, and that black holes have entropy, is accepted physics. What the hidden arrangements of a black hole actually are is an open question.",
    "art": "On the left a jar of gas spreading out evenly with an 'entropy up' arrow. On the right a huge gas cloud drawing together into a bright star with rays of light streaming away and the same arrow.",
-   "context": "This card corrects the idea that high entropy always means 'spread out', and credits a student who was right against a famous critic."
+   "context": "This card corrects the idea that high entropy always means 'spread out', and credits a student who was right against a famous critic.",
+   "tier": "opt"
   },
   {
    "concept": "No engine can turn all of its heat into useful work",
@@ -372,7 +392,8 @@
    "perspectives": [],
    "one_view": "Carnot's limit has been confirmed by two centuries of engine building and is not disputed.",
    "art": "A simple engine drawn as a box between a hot red block and a cold blue block, with a large arrow of heat coming in, a medium arrow of work turning a wheel, and a medium arrow of waste heat leaving.",
-   "context": "This card shows the second law at work in engineering."
+   "context": "This card shows the second law at work in engineering.",
+   "tier": "opt"
   },
   {
    "concept": "Thinkers in India and elsewhere made decay and renewal central long before the word entropy",
@@ -399,7 +420,8 @@
     }
    ],
    "art": "A threshold with a fresh white kolam on the left half and the same kolam scattered, with ants carrying grains, on the right half.",
-   "context": "This card sets old teachings on impermanence beside the physics, and is careful about what the likeness means."
+   "context": "This card sets old teachings on impermanence beside the physics, and is careful about what the likeness means.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -544,7 +566,7 @@
   "art": [
    "An old woman bending at dawn to draw a looping rice-flour kolam on a stone threshold, with a phone propped against a gatepost.",
    "Two children crouched over a phone, laughing, with the screen showing sparrows flying tail first.",
-   "A close view at the foot of a wall: a line of ants carrying white grains to a small neat heap under a stone."
+   "A close view at the foot of a stone wall: a line of black ants, each carrying a white rice-flour grain, walking towards a small neat heap of grains under a stone. A few scattered grains lie on the path behind them."
   ]
  },
  "how_we_found_out": {
@@ -700,91 +722,91 @@
    "term": "Irreversible",
    "meaning": "Describes a change that happens by itself in one direction and never by itself in the other.",
    "example": "A broken egg is irreversible, and so is sugar spreading through water.",
-   "art": "An egg breaking, with an arrow pointing one way only."
+   "art": "A cracked egg with yolk and white spilling across a plate on the right, and an unbroken egg on the left. One thick arrow points only from the whole egg to the broken one, with a crossed-out arrow pointing back. Label: one way only."
   },
   {
    "term": "Reversible",
    "meaning": "Describes a motion that could run backwards and still be allowed. The rules for two colliding particles are reversible.",
    "example": "A film of two carrom coins hitting each other looks fine played backwards.",
-   "art": "Two carrom coins colliding, with a two-way arrow."
+   "art": "Two carrom coins, one white and one black, meeting in the middle of a wooden board. A curved arrow shows them bouncing apart, and a matching two-headed arrow beneath shows the same collision played in either direction. Label: both ways."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, far too small to see. Everything you touch is made of atoms and molecules that are always moving.",
    "example": "A drop of tea is made of more than a thousand billion billion molecules.",
-   "art": "A tiny three-ball model of a water molecule beside a speck of dust for scale."
+   "art": "A single water molecule drawn as one large red ball with two small white balls joined to it, drawn big on the left. On the right a tiny dot-sized speck of dust, with a thin line showing the molecule is far smaller still. Label: molecule."
   },
   {
    "term": "Collision",
    "meaning": "A moment when two moving things bump into each other and change direction.",
    "example": "Two carrom coins bounce apart after a collision.",
-   "art": "Two coins hitting each other with small arrows showing their new paths."
+   "art": "Two carrom coins just after touching, in the middle of a board. Each coin has a short arrow pointing away along its new path, in different directions, and a faint dotted line shows where each came from. Label: collision."
   },
   {
    "term": "Arrangement",
    "meaning": "One exact way of setting out a group of things.",
    "example": "HHT, HTH and THH are three different arrangements of three coins.",
-   "art": "Three coins in a row shown in three different arrangements."
+   "art": "Three rows, each holding three coins in a line. Row one shows heads, heads, tails; row two heads, tails, heads; row three tails, heads, heads. Heads are gold-coloured with a number, tails plain grey. Same three coins, three different arrangements. Label: arrangements."
   },
   {
    "term": "Chance",
    "meaning": "How likely something is to happen, when nothing makes it certain.",
    "example": "With a fair coin, the chance of heads on one toss is one in two.",
-   "art": "A coin in the air with a question mark."
+   "art": "A single one-rupee coin spinning in the air above an open hand, with a dotted curve showing its toss. Below it, two equal boxes marked heads and tails side by side, each half shaded. Label: one in two."
   },
   {
    "term": "Likely and unlikely",
    "meaning": "Likely means that something is expected to happen often. Unlikely means that it is expected to happen rarely.",
    "example": "Rain in Kochi in July is likely, and snow in Kochi is very unlikely.",
-   "art": "A scale with two pans, one marked likely and one marked unlikely."
+   "art": "A simple balance scale with two pans. The left pan holds a large pile of rain clouds and drops, tipped low, marked likely. The right pan holds one small snowflake, raised high, marked unlikely. A palm tree stands behind, for Kochi."
   },
   {
    "term": "Entropy",
    "meaning": "A number for how many different hidden arrangements of the tiny particles of something look exactly the same from outside. More arrangements means higher entropy.",
    "example": "A mixed cup of tea and milk has higher entropy than a cup with the milk lying in a neat layer on top.",
-   "art": "A tumbler of tea with a swirl of milk and tiny dots showing hidden arrangements."
+   "art": "A glass tumbler of tea with milk swirled through it, drawn large. Around it, three small circles each show a different tiny pattern of white and brown dots, all looking the same swirled tea from outside. Label: many hidden arrangements, one look."
   },
   {
    "term": "Mixing",
    "meaning": "Two or more things spreading among each other until they are evenly shared.",
    "example": "Milk stirred into tea is mixing.",
-   "art": "Two colours of dots spreading into one another."
+   "art": "Two panels of a glass of water. Left: red dots in one corner and blue dots in the other, separate. Right: the red and blue dots evenly spread through all the water. A wide arrow leads from the left panel to the right. Label: mixing."
   },
   {
    "term": "Heat",
    "meaning": "Energy that passes from a hotter thing to a colder thing.",
    "example": "Heat passes from a hot dosa into the cooler air.",
-   "art": "An arrow of heat going from a hot dosa into the air."
+   "art": "A hot dosa on a tawa on the left, with wavy orange arrows rising from it and drifting to the right into cooler blue air. The tawa is red-orange, the air pale blue. One arrow only, hot to cold. Label: heat."
   },
   {
    "term": "Temperature",
    "meaning": "A measure of how fast the tiny particles of something are moving, on average.",
    "example": "Hot tea has a higher temperature than cool water.",
-   "art": "Two cups with fast and slow arrows on their particles."
+   "art": "Two steel cups side by side. The left cup of hot tea holds tiny dots with long fast arrows; the right cup of cool water holds the same dots with short slow arrows. Steam rises from the left cup only. Labels: hot, cool."
   },
   {
    "term": "Energy",
    "meaning": "A word scientists use for a number they can calculate, which stays the same through every change. Science has no final answer yet to what energy is.",
    "example": "A hot cup of tea, a moving ball and a stretched elastic band all have energy.",
-   "art": "A hot cup, a moving ball and a stretched band joined by the word energy."
+   "art": "Three objects in a row joined by a bracket to one word, energy: a steaming cup of tea, a rolling ball with a motion trail, and a stretched rubber band. Each has a small arrow shape beside it. One plain label: energy."
   },
   {
    "term": "Thermodynamics",
    "meaning": "The science of heat and energy and how they move.",
    "example": "The cooling of a cup of tea is a question for thermodynamics.",
-   "art": "A cup of tea with arrows of heat leaving it."
+   "art": "A cup of tea with steam, and several wavy orange arrows leaving the cup sideways and upward into the air around it. A small thermometer beside the cup shows the heat flowing out. One label: heat leaving."
   },
   {
    "term": "Second law of thermodynamics",
    "meaning": "The law that in any change, the total entropy of everything involved stays the same or rises.",
    "example": "The second law says tea cools in a cool room and does not heat up by itself.",
-   "art": "A cup of tea cooling with a downward arrow of its heat spreading into a room."
+   "art": "Two panels. Left: a steaming hot cup of tea on a table in a room, drawn orange. Right: the same cup now pale and cool, with orange arrows spreading wide through the whole room around it. A downward arrow joins the panels. Label: tea cools, room warms a little."
   },
   {
    "term": "Disorder",
    "meaning": "A word often used for entropy. It can help as a first picture and it can also mislead.",
    "example": "A messy room is a fair picture of disorder, but a neat salt crystal growing from salt water shows how the word can mislead.",
-   "art": "A messy desk beside a neat crystal."
+   "art": "Two items side by side on a table. Left, a messy pile of papers, pens and a cup tipped over. Right, a neat transparent crystal with flat faces and sharp edges, drawn like a salt crystal. Between them a question mark. Label: disorder?"
   },
   {
    "term": "Information",
@@ -796,31 +818,31 @@
    "term": "Crystal",
    "meaning": "A solid with its tiny particles arranged in a neat, repeating pattern. Salt and sugar form crystals with sharp edges.",
    "example": "A grain of salt under a magnifier is a tiny cube.",
-   "art": "A salt crystal drawn as a small cube with sharp edges."
+   "art": "One salt crystal drawn as a small white cube with flat faces and sharp corners, seen at an angle, on a dark background. Beside it a magnified view showing a neat grid of tiny balls in rows. Label: crystal."
   },
   {
    "term": "Surroundings",
    "meaning": "Everything around the thing being talked about, such as the air and objects around a cup.",
    "example": "The kitchen is the surroundings of a fridge.",
-   "art": "A fridge with arrows going out into the kitchen around it."
+   "art": "A fridge in a kitchen seen from the side. Wavy orange arrows leave its back and sides into the kitchen air, a few arrows pointing outwards from all around it. A small cold blue square inside the fridge door. Labels: fridge, surroundings."
   },
   {
    "term": "Photon",
    "meaning": "The smallest packet of light.",
    "example": "Sunlight reaches the Earth as photons.",
-   "art": "A tiny wavy packet of light with an arrow showing its path."
+   "art": "A tiny wave-shaped packet of yellow light, drawn like a short wiggling ribbon with a bright head, travelling along a straight arrow from the Sun on the left to the Earth on the right. Label: photon."
   },
   {
    "term": "Infrared",
    "meaning": "A kind of light with waves longer than visible light, which our eyes cannot see. Warm things give it out.",
    "example": "The Earth sends its heat to space as infrared rays.",
-   "art": "The Earth with long wavy arrows leaving it."
+   "art": "The Earth drawn as a blue-green ball. Several long wavy red-orange arrows leave its surface and run off to the right towards dark space with a few stars. The arrows are labelled infrared. A small eye shape with a cross shows we cannot see it."
   },
   {
    "term": "Maxwell's demon",
    "meaning": "An imagined tiny being at a small door between two boxes of gas. It lets fast molecules through one way and slow ones the other.",
    "example": "Maxwell's demon was imagined in 1867 to test the second law.",
-   "art": "A tiny figure beside a door in a wall between two boxes of dots."
+   "art": "Two boxes side by side with a wall between them and a small door in the wall. Left box has mostly fast red dots, right box slow blue dots. A tiny imagined being, drawn as a small round creature (not a person), stands at the door."
   },
   {
    "term": "Erase",
@@ -832,13 +854,13 @@
    "term": "Arrow of time",
    "meaning": "The difference between the past and the future, the direction in which time seems to run.",
    "example": "You remember yesterday and not tomorrow, which is the arrow of time.",
-   "art": "A line with an arrow going from past to future."
+   "art": "A long horizontal arrow from left to right. At the left a whole egg, in the middle a cracked egg, at the right a broken egg spilled on a plate. Labels: past on the left, future on the right, with the arrow in between."
   },
   {
    "term": "Record",
    "meaning": "Something that keeps a trace of what happened, such as a footprint or a photograph.",
    "example": "A footprint in wet sand is a record of a foot that was there.",
-   "art": "A footprint in wet sand with a small dot of a foot."
+   "art": "A single footprint pressed into wet sand, with a wave edge behind it. Beside it a small dotted outline of a bare foot, ghosted, showing the foot that made it. Label: record."
   },
   {
    "term": "Past Hypothesis",
@@ -850,55 +872,55 @@
    "term": "Gravity",
    "meaning": "The pull between things because of their mass. Science can measure it very exactly, but has no final answer yet to what gravity is.",
    "example": "Gravity pulls a mango to the ground.",
-   "art": "A mango falling with an arrow pointing down."
+   "art": "A ripe mango hanging in mid-air above a patch of ground, with a bold downward arrow from the mango to the earth. A mango tree stands on the left with its fruits. Label: gravity."
   },
   {
    "term": "Black hole",
    "meaning": "A place where gravity is so strong that nothing, not even light, can get out.",
    "example": "A black hole has a very large entropy for its size.",
-   "art": "A dark disc with a ring of light around it."
+   "art": "A solid black disc in the centre of the picture with a bright ring of orange and white light curving around it, bent like a halo. Some stars in the background are stretched near the ring. Label: black hole."
   },
   {
    "term": "Heat engine",
    "meaning": "A machine that turns heat into motion.",
    "example": "A steam engine and a coal power station are heat engines.",
-   "art": "A steam engine with heat going in and waste heat coming out."
+   "art": "A simple steam engine drawn as a boiler with a chimney and a wheel. A thick red arrow of heat enters from the fire at the left, a smaller arrow turns the wheel, and a pale arrow of waste heat leaves at the right. Labels: heat in, waste heat out."
   },
   {
    "term": "Waste heat",
    "meaning": "Heat that an engine passes on to something colder and cannot turn into work.",
    "example": "A scooter's hot exhaust is waste heat.",
-   "art": "A hot exhaust pipe with arrows of heat going out."
+   "art": "The back of a scooter with a hot grey exhaust pipe. Wavy orange arrows and a small cloud rise away from the end of the pipe into the air. A thermometer shape near the pipe. Label: waste heat."
   },
   {
    "term": "Perpetual motion",
    "meaning": "An imagined machine that goes on working for ever without any fuel. No such machine has ever been made.",
    "example": "A wheel that turns for ever without being pushed would be a perpetual motion machine.",
-   "art": "A wheel with a question mark and a cross over it."
+   "art": "A big wheel on a stand with a curved arrow showing it turning. A large red cross is drawn over it, and a question mark above. A small empty fuel can lies beside it with a cross. Label: never made."
   },
   {
    "term": "Impermanence",
    "meaning": "The idea that everything that is made comes apart in time. In Buddhism it is called anicca.",
    "example": "A kolam drawn at dawn is scattered by evening, which is impermanence.",
-   "art": "A kolam at dawn and the same spot scuffed in the evening."
+   "art": "Two panels of the same patch of stone threshold. Left, labelled dawn: a neat white rice-flour kolam of loops round dots. Right, labelled evening: the same spot scuffed, lines broken, a few grains scattered. An arrow between."
   },
   {
    "term": "Boson",
    "meaning": "A kind of particle that is exactly identical to others of its kind. It is named after Satyendra Nath Bose.",
    "example": "Photons, the packets of light, are bosons.",
-   "art": "Two identical glowing dots with the name Bose."
+   "art": "Two perfectly identical glowing yellow dots side by side with an equals sign between them. Under them, the name Bose with a small label: Satyendra Nath Bose. Each dot has the same shape and brightness. Label: bosons."
   },
   {
    "term": "Orbit",
    "meaning": "The curved path of one thing going round another because of gravity.",
    "example": "The Moon goes in an orbit round the Earth.",
-   "art": "The Earth with a ring around it and the Moon on the ring."
+   "art": "The Earth as a blue-green ball in the middle, with a thin ring drawn around it as the Moon's path. A small grey Moon sits on the ring, with a short arrow showing which way it travels. Label: orbit."
   },
   {
    "term": "Quantum physics",
    "meaning": "The physics of the very small, such as atoms and light. It has strange rules and has passed many tests.",
    "example": "Quantum physics explains why atoms are stable and how a phone's chip works.",
-   "art": "An atom with a fuzzy cloud of an electron around it."
+   "art": "One atom drawn as a small dark dot in the centre, surrounded by a soft fuzzy cloud shaded darker nearer the middle and fading outwards. Not a flat orbit ring. Label: electron cloud."
   },
   {
    "term": "Friction",
@@ -910,7 +932,7 @@
    "term": "Pressure",
    "meaning": "The push of something, such as air or water, on a surface.",
    "example": "A pumped-up tyre is hard because the air inside pushes out on the rubber.",
-   "art": "A tyre with arrows pushing out from inside."
+   "art": "A bicycle tyre cut open to show inside. Many arrows in the air pushing outward from the middle against the rubber wall on all sides. A pump with a hose is joined at the valve. Label: air pushes out."
   },
   {
    "term": "Organism",
@@ -1096,7 +1118,8 @@
      "parent": "The test cannot tell us how real molecules move. It shows only that counting is enough. A real cup of tea has so many molecules that going back to a neat arrangement would take longer than the age of the universe. Ask: what else could you try, such as three coins or eight coins?",
      "think": "If no rule pushes the coins to a mix, what makes the row end up mixed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Die and Coins Test: does a row of coins drift to a mix with nothing pushing it?\": 6 coins of the same kind, 6 paper squares numbered 1, die, 12 coins or paper discs, 12 paper chits numbered 1, squared paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1262,7 +1285,8 @@
      "parent": "The ink drop is the coin test with a huge number of coins. Nearly all the arrangements of the colour bits are spread out, so the colour is nearly certain to end up spread. Going back is not forbidden, but with so many particles it is too unlikely ever to be seen. The test cannot show any single molecule. Ask: how could you make the colour gather back? Would that take work from outside?",
      "think": "What would it take to get the colour back into one drop?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ink Drop: does colour spread with nobody stirring, and does it ever gather back?\": 2 clear plastic tumblers of the same size, tap water that has stood in the room, warm tap water, food colouring or a little blue ink, dropper or a drinking straw, steady table away from a fan and from the sun, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1343,7 +1367,8 @@
      "parent": "The comparison is a picture, not the whole story. It shows why a stretched band, which is more straight, has fewer arrangements than a relaxed band. The test cannot tell us how large the effect is. Ask: what else could you stretch and feel?",
      "think": "If the heat came from somewhere, where in the room did it end up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stretch and Feel: a rubber band that gets warm\": wide, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1445,7 +1470,8 @@
      "parent": "With 32 tosses, expect about 2, 8, 12, 8 and 2 for 0 to 4 heads. Your tallies will differ by a few, which is chance. A run of 32 tosses is a small sample. If you want, toss another 32 and add them. The test cannot tell us how any one toss will fall.",
      "think": "With ten coins, would you ever see all heads? What would you need to toss?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Write the Rows: count the ways four coins can fall\": four coins of one kind, paper and a pencil, table of 5 rows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1538,7 +1564,8 @@
       "why": "Each of the 120 orders is just as likely as any other. We say 12345 is neat only because we see a pattern in it. If you chose 12345, ask what makes it special except our own eye."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shuffle Five Slips: how often does the neat order come up?\": 5 paper slips numbered 1, bowl or steel tumbler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1887,7 +1914,8 @@
    ],
    "a": 1,
    "why": "Each single bump could run backwards. But with so many molecules, nearly every arrangement is mixed and almost none is unmixed. If you chose different rules, remember that the rules for single molecules work both ways.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",
@@ -2999,7 +3027,8 @@
      "parent": "The test shows crystals forming and water leaving. It does not show the entropy leaving, which we know from the theory. If the salt plate is still wet, wait up to 10 days. Ask: could the crystals form in a closed box?",
      "think": "Is a neat crystal a break in the rule that things get messier, or part of it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt Garden: neat crystals grow while the water leaves\": coarse sea salt or ordinary table salt, warm tap water, 2 flat steel plates or shallow trays of the same size, spoon, magnifier, paper and a pencil, warm. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3108,7 +3137,8 @@
     "Pour the mix down a long folded paper chute and catch each kind at a different distance.",
     "Put the mix in water and see which grains sink or float, then dry the grains well."
    ],
-   "your_turn": "Design your own way to unmix the three foods. What did you spend, in minutes and effort? Do you think a mix can be unmixed for free?"
+   "your_turn": "Design your own way to unmix the three foods. What did you spend, in minutes and effort? Do you think a mix can be unmixed for free?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Unmix the Mix: separate rice, dal and chana with the least work\": 2 tablespoons of rice, kitchen sieve or strainer with holes of different sizes if you have more than one, steel tray or plate, sheet of paper, clock or phone timer, 3 small bowls, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ]
 }

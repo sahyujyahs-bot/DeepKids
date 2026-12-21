@@ -1,0 +1,65 @@
+{
+ "unit": "sci.body.growing-old.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Some small animals live surprisingly long. A naked mole-rat is about as long as your finger. Naked mole-rats live in underground colonies in East Africa. Each colony has one breeding female, whom biologists call the queen. A mouse of the same size lives 2 or 3 years. A naked mole-rat can live more than 30. Rochelle Buffenstein has kept and studied them for decades. In 2018 she and her colleagues reported something startling. In their colony records, the chance of dying did not rise with age. In nearly every other mammal it does. Some scientists are not convinced. The records come from laboratories and include few very old animals. Bats are another surprise. A small bat in Siberia, weighing only a few grams, was recorded alive at 41 years. This bat was counted as a Brandt's bat then, and the bats of Siberia are now often named Siberian bats."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A small bat of Siberia, long counted as a Brandt's bat, weighs only a few grams, about as much as a ten-rupee coin. One such bat lived at least 41 years."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.6.f",
+   "value": "A small bat of Siberia"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "In a severe drought in Tarangire, Tanzania, in 1993, elephant families who left the park to look for food and water lost far fewer calves than families who stayed. Calves of experienced mothers also lived more often than calves of young mothers."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "In the 1993 drought at Tarangire, calves of experienced mothers lived more often than calves of young mothers. What is the best reading?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.opts.0",
+   "value": "Older elephants may hold knowledge that helps the young"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.opts.3",
+   "value": "Droughts hurt only young mothers"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.why",
+   "value": "Researchers suggest that an older elephant knows more about where to find food and water in a bad year. This is a link, and not yet a proof."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Growing old is not all loss. Researchers have followed the same people for decades to see what changes. The Seattle Longitudinal Study, begun by K. Warner Schaie in 1956, tested thousands of adults every seven years. On average, speed at solving new puzzles begins to slow in middle age. But the number of words a person knows keeps rising or holds steady into the sixties, and falls only slowly after that. So does general knowledge. The psychologist Laura Carstensen found a change in what people care about. Older adults tend to give more of their time to the people and things that matter most to them. In many surveys, older adults also report feeling calmer than younger adults do. These are averages. People differ, and many learn new skills and begin new work late in life."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "The lesson found that knowledge often keeps rising into the sixties. The Analects describe ageing as a stage of growth, not only of loss."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 11 confirmed, 2 corrected, 1 softened, 0 left. Corrected: the bat recorded at 41 years lived in Siberia and such bats are now classed as Siberian bats, not Brandt's bats; the 1993 Tarangire drought study (Foley and colleagues 2008) found that families who left the park and calves of experienced mothers did better, and does not report matriarch age, so the card and the worksheet item now say that. Softened: in the Seattle study word knowledge holds up into the sixties and declines slowly later, so 'and seventies' was removed. Scripture lines were checked against standard translations (Analects 2.4, Gita 2.22 and 2.27, Dhammapada verse 151 in chapter 11)."
+  }
+ ]
+}

@@ -132,7 +132,8 @@
     "A housefly lays eggs on rotting food, where the maggots will have something to eat."
    ],
    "perspectives": [],
-   "art": "Four panels: jelly eggs in a pond, an insect laying eggs on a leaf, a bird on a nest of hard eggs, and a cow with her calf."
+   "art": "Four panels: jelly eggs in a pond, an insect laying eggs on a leaf, a bird on a nest of hard eggs, and a cow with her calf.",
+   "tier": "req"
   },
   {
    "concept": "Mammals: growing inside, then milk",
@@ -146,7 +147,8 @@
     "A bat mother hangs upside down and her single pup clings to her for the first days."
    ],
    "perspectives": [],
-   "art": "A row of four mothers (mouse, dog, woman, elephant) each with a calendar showing longer and longer pregnancy times."
+   "art": "A row of four mothers (mouse, dog, woman, elephant) each with a calendar showing longer and longer pregnancy times.",
+   "tier": "req"
   },
   {
    "concept": "Birds: a hard shell, kept warm",
@@ -160,7 +162,8 @@
     "A peahen sits on her eggs for about four weeks."
    ],
    "perspectives": [],
-   "art": "A hen sitting on eggs with chicks following her, next to a sparrow nest with bare chicks with open beaks."
+   "art": "A hen sitting on eggs with chicks following her, next to a sparrow nest with bare chicks with open beaks.",
+   "tier": "req"
   },
   {
    "concept": "Insects: two ways to grow up",
@@ -183,7 +186,8 @@
      "explanation": "Each stage does one job well. The larva grows fast. The adult flies to find a mate and a new place to lay eggs."
     }
    ],
-   "art": "Two timelines: complete (egg, caterpillar, pupa, butterfly) and incomplete (egg, small wingless grasshopper, bigger wingless one, winged adult)."
+   "art": "Two timelines: complete (egg, caterpillar, pupa, butterfly) and incomplete (egg, small wingless grasshopper, bigger wingless one, winged adult).",
+   "tier": "req"
   },
   {
    "concept": "Amphibians: a life in two places",
@@ -197,7 +201,8 @@
     "A newt lays eggs one by one on water plants."
    ],
    "perspectives": [],
-   "art": "A frog's life in two places: jelly eggs in a stream, a tadpole clinging to a rock, a young frog on a bank and an adult frog on a leaf."
+   "art": "A frog's life in two places: jelly eggs in a stream, a tadpole clinging to a rock, a young frog on a bank and an adult frog on a leaf.",
+   "tier": "opt"
   },
   {
    "concept": "Born ready or born helpless",
@@ -211,7 +216,8 @@
     "A sparrow chick is naked and blind and needs about two weeks of feeding before she can leave the nest."
    ],
    "perspectives": [],
-   "art": "Left: a calf standing beside her mother. Right: a blind newborn kitten curled up, with a mother cat licking her."
+   "art": "Left: a calf standing beside her mother. Right: a blind newborn kitten curled up, with a mother cat licking her.",
+   "tier": "rec"
   },
   {
    "concept": "Many young or few: two different strategies",
@@ -234,7 +240,8 @@
      "explanation": "Many traits move together. Animals with short lives mature early and have many young. Animals with long lives mature late and have few. But real animals are mixed, and the surroundings matter too."
     }
    ],
-   "art": "A scale: on one side a frog with a pile of jelly eggs, on the other an elephant with a single calf, both holding up the same weight."
+   "art": "A scale: on one side a frog with a pile of jelly eggs, on the other an elephant with a single calf, both holding up the same weight.",
+   "tier": "rec"
   },
   {
    "concept": "How long do animals live?",
@@ -248,7 +255,8 @@
     "A Greenland shark is estimated to live about 270 to 500 years."
    ],
    "perspectives": [],
-   "art": "A row of animal pictures from a mayfly to a Greenland shark, with a ruler showing years."
+   "art": "A row of animal pictures from a mayfly to a Greenland shark, with a ruler showing years.",
+   "tier": "rec"
   },
   {
    "concept": "Why do lifespans differ so much?",
@@ -275,7 +283,8 @@
      "explanation": "Bodies that repair their cells and DNA well live longer. Whales and naked mole-rats seem to have special ways to keep their cells safe."
     }
    ],
-   "art": "A mouse, a parakeet, a bat and a naked mole-rat in a line, with a lifespan bar beside each one."
+   "art": "A mouse, a parakeet, a bat and a naked mole-rat in a line, with a lifespan bar beside each one.",
+   "tier": "rec"
   },
   {
    "concept": "The heartbeat pattern",
@@ -298,7 +307,8 @@
      "explanation": "The match is partly a coincidence. Humans, bats and birds do not fit it, and modern medicine has made human lives longer without changing the heart."
     }
    ],
-   "art": "A mouse and an elephant each with a heart and a counter, showing a similar total after a different number of years."
+   "art": "A mouse and an elephant each with a heart and a counter, showing a similar total after a different number of years.",
+   "tier": "rec"
   },
   {
    "concept": "Warm sand, cool sand: when temperature decides",
@@ -312,7 +322,8 @@
     "Mugger crocodile mothers guard the nest and help the hatchlings reach the water."
    ],
    "perspectives": [],
-   "art": "A turtle nest cut open in sand with eggs inside, and a thermometer showing the sand temperature."
+   "art": "A turtle nest cut open in sand with eggs inside, and a thermometer showing the sand temperature.",
+   "tier": "opt"
   },
   {
    "concept": "Can an animal avoid growing old?",
@@ -335,7 +346,8 @@
      "explanation": "Every animal ages, and the ones that seem not to are those we have not watched long enough. Ageing slowly is not the same as not ageing."
     }
    ],
-   "art": "A hydra with new buds, a naked mole-rat in a tunnel and a tortoise with a ring of years around it."
+   "art": "A hydra with new buds, a naked mole-rat in a tunnel and a tortoise with a ring of years around it.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -579,7 +591,11 @@
       },
       {
        "f": "A chick hatches from a hen's egg.",
-       "b": "Ready. A chick walks and pecks at food on the same day."
+       "b": "Ready. A chick walks and pecks at food on the same day.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby tortoise hatches from an egg buried in the ground.",
@@ -595,11 +611,19 @@
       },
       {
        "f": "A tadpole hatches in a pond.",
-       "b": "Ready. Tadpoles swim and eat algae without any help."
+       "b": "Ready. Tadpoles swim and eat algae without any help.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A caterpillar hatches on a curry leaf.",
-       "b": "Ready. She starts to eat the leaf right away."
+       "b": "Ready. She starts to eat the leaf right away.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby grasshopper hatches from an egg in the soil.",
@@ -607,15 +631,27 @@
       },
       {
        "f": "A baby spider hatches from an egg sac.",
-       "b": "Ready. Spiderlings spread out and hunt for themselves."
+       "b": "Ready. Spiderlings spread out and hunt for themselves.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby elephant is born.",
-       "b": "Mostly ready. A calf stands within hours, but she needs her mother's milk and care for years."
+       "b": "Mostly ready. A calf stands within hours, but she needs her mother's milk and care for years.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A duckling hatches.",
-       "b": "Ready. Ducklings walk and swim within hours."
+       "b": "Ready. Ducklings walk and swim within hours.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby mugger crocodile hatches from a nest in the sand.",
@@ -627,7 +663,11 @@
       },
       {
        "f": "A kitten is born.",
-       "b": "Helpless. A kitten is blind and cannot walk. Her eyes open after about a week."
+       "b": "Helpless. A kitten is blind and cannot walk. Her eyes open after about a week.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A human baby is born.",
@@ -635,19 +675,35 @@
       },
       {
        "f": "A puppy is born.",
-       "b": "Helpless. A puppy is blind and deaf for about two weeks and drinks her mother's milk."
+       "b": "Helpless. A puppy is blind and deaf for about two weeks and drinks her mother's milk.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mouse pup is born.",
-       "b": "Helpless. A pup is naked, blind and no bigger than a thumb."
+       "b": "Helpless. A pup is naked, blind and no bigger than a thumb.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pigeon squab hatches.",
-       "b": "Helpless. A squab is naked and blind. Both parents feed her 'pigeon milk'."
+       "b": "Helpless. A squab is naked and blind. Both parents feed her 'pigeon milk'.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kangaroo joey is born.",
-       "b": "Helpless. A joey is the size of a jelly bean and must crawl into her mother's pouch to grow."
+       "b": "Helpless. A joey is the size of a jelly bean and must crawl into her mother's pouch to grow.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A honeybee grub hatches from an egg in the wax.",
@@ -655,7 +711,11 @@
       },
       {
        "f": "A crow chick hatches in a nest.",
-       "b": "Helpless. She is naked and blind, and both parents bring food for weeks."
+       "b": "Helpless. She is naked and blind, and both parents bring food for weeks.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rose-ringed parakeet chick hatches in a tree hole.",
@@ -663,11 +723,19 @@
       },
       {
        "f": "A tiger cub is born in a den.",
-       "b": "Helpless. A cub is born blind and stays hidden for weeks, drinking her mother's milk."
+       "b": "Helpless. A cub is born blind and stays hidden for weeks, drinking her mother's milk.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A swallow chick hatches in a mud nest.",
-       "b": "Helpless. She is naked and blind, and both parents bring insects."
+       "b": "Helpless. She is naked and blind, and both parents bring insects.",
+       "img": {
+        "src": "media/cards/animal-life-cycles-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1091,7 +1159,8 @@
      "think": "A real frog lays thousands of eggs, and a real elephant has one calf every few years. What does each mother have to give to do that?",
      "context": "This is the last step of the Survival Cup. You add up the results and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Survival Cup: many young, or a few cared-for young?\": about 20 small counters such as dry chana, one die from a board game or Ludo set, four plates or bowls, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1245,7 +1314,8 @@
      "think": "If a mouse and an elephant each get about the same number of beats, is a mouse's life shorter, or is it just faster?",
      "context": "This is the last step of the Lifespan Line. You say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lifespan Line: one centimetre of string for every year\": ball of string or wool, ruler, 12 slips of paper and a pen, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1353,7 +1423,8 @@
      "think": "Which group gives its young the least care, and how do their young survive?",
      "context": "This is the last step of the table. You say what the table shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Life Cycles in a Table: sort sixteen animals\": 16 small paper cards, large sheet of paper or the back of a calendar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1447,7 +1518,8 @@
      "context": "In this step you compare the egg numbers of real animals with the rice you counted."
     }
    ],
-   "safety": "Rice grains are small, and children under five may put them in their mouths. Keep the rice on the plate and pour it back into the tin afterwards."
+   "safety": "Rice grains are small, and children under five may put them in their mouths. Keep the rice on the plate and pour it back into the tin afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice-Grain Eggs: how big is a big number of eggs?\": about one cup of raw rice, teaspoon, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1538,7 +1610,8 @@
      "think": "Why must a nymph or a snake shed her skin to grow, when a mammal does not?",
      "context": "In this step you read each find as part of an animal's life cycle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Moult and Shell Hunt (if you have a garden or a park nearby)\": notebook and a pencil, small box or tray, magnifying glass, cracked eggshell from the kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1691,7 +1764,8 @@
      "think": "A fruit fly mother lays many eggs and gives no care. How is her way of having young different from a hen's?",
      "context": "In this step you count the new flies and think about how a few mothers made many young."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Banana Jar Nursery: watch a fly's whole life cycle in about twelve days\": clear jar or plastic bottle with a wide mouth, thin, slice or two of very ripe banana, strip of dry paper, magnifying glass, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1798,7 +1872,8 @@
      "think": "A nest that is too warm gives mostly females and a nest that is too cool gives mostly males. How could you keep a nest at a steady warmth?",
      "context": "In this step you improve the design and test it again, changing one thing at a time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Save the Nests: protect 100 turtle eggs on a model beach\": plastic tub or a deep tray with dry sand or rice, 20 small pebbles or beans, card, small torch, jug of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

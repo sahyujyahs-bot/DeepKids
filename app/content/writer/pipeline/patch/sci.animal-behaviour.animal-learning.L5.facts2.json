@@ -1,0 +1,40 @@
+{
+ "unit": "sci.animal-behaviour.animal-learning.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "So far each learner learned from her own tries. Many animals also learn from others, and 'she copied' can mean three things. In 1921 CE, in England, small birds called tits were first seen opening milk bottles on doorsteps. They tore the caps and drank the cream. Over thirty years the habit appeared in towns all over Britain. Did each bird watch another and copy the pecking move? Or was she only drawn to bottles because others sat on them, and then found the trick alone? A test can tell. Let a watcher see a trained bird use one of two possible moves. If the watcher uses that same move, the move was copied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.who",
+   "value": "Bennett Galef, a Canadian psychologist, in 1992 CE"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.32",
+   "value": "Galef, B. G. (1992). The question of animal culture. Human Nature, 3."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "The crows did well when the cause could be seen and failed when the cause was hidden. They may follow what they see working, without a full picture of why. In a study of 2012 CE, children passed every such test at the first try only from about eight years old."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tattvartha Sutra chapter 2 (living beings grouped by their number of senses, some with a mind): needs a reader of the text. Confirmed against translations: Dhammapada verses 1 and 2, Bhagavad Gita 2.47 and Tao Te Ching 17.",
+    "That some animal welfare groups in India ask for elephants to be trained without harsh tools: general statement, no group named; a person may name one or leave it.",
+    "Home trials still to run: the Clap Game (the free-eyes round is expected to be faster, but it may come out either way), the Sometimes-Star Test (the now-and-then volunteer is expected to tap longer, but a small test may come out either way), the Hot-and-Cold Grid, and the Crow's Tube numbers (computed: a 5 cm tumbler has a base of about 20 square cm, a 10 cubic cm pebble raises the water 0.5 cm, so 6 pebbles for 3 cm; measure with real tumblers and pebbles).",
+    "Not seen on a page (the papers are real, the details are from standard accounts): the octopus carrying shells up to 20 metres (Finn 2009 has no summary online), Kandula failing for 'several sessions', the tubs in Sherry and Galef's chickadee test, and the budgerigar test of Dawson and Foss 1965, of which the card claims little."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 18 confirmed, 3 corrected, 0 softened, 4 left. Confirmed among others: Imo in 1953, Aplin 2015 (two trained birds in each area, the way kept over two generations), Skinner 1948 (six of eight pigeons), Bird and Emery (four rooks), Foerder 2011 (a 7-year-old male and a cube; earlier tests used sticks), Clever Hans 1904 and Pfungst 1907, Köhler 1913 and 1917, Tolman and Honzik (day 11 and day 12), Vieira de Castro 2020 (92 dogs, cortisol, the slower approach). Corrected: Galef's paper is of 1992; the 1921 milk bottle birds are recorded only as 'tits' and the caps then were not foil; children passed the crow tests reliably from about eight years (Cheke 2012)."
+  }
+ ]
+}

@@ -38,6 +38,7 @@ function combinedCard(e) {
     nu = (e.units || []).length,
     n = u.c?.p?.days?.length;
   return unitCard({
+    like: u.k,
     act: `data-act="chapter" data-k="${esc(u.k)}"`,
     pic: unitPic((e.units || []).find((x) => DATA.units?.[x.id]?.pic)?.id || u.subj),
     title: u.title,
@@ -201,25 +202,34 @@ function curatedFor(u) {
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
 const LIBT = [
-  ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
-  ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
-  ["shelf", "Bookshelf", "Good books by age, with a place to keep what you want to read and what you have read"],
-  ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
-  ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
-  ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
+  ["topics", "Lessons"],
+  ["read", "Read online"],
+  ["suggest", "Worth buying"],
+  ["watch", "Watch"],
+  ["games", "Games"],
+  ["science", "Curated resources"],
+  ["research", "Research papers"],
+  ["have", "Books, games & items"],
+  ["mine", "Notes"],
+  ["lens", "Lens"],
+  ["why", "Why questions"],
+  ["liked", "Liked"],
+  ["disliked", "Disliked"],
+];
+// The Library shows four tabs; the small switch under a tab moves between its sections.
+const LIBTABS = [
   [
-    "have",
-    "Home shelf",
-    "Books, games and kits you have at home. Each goes into the plan on the day of the lesson it fits",
+    "Knowledge Base",
+    ["topics", "games", "research", "lens", "why", "liked", "disliked"],
+    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted or turned down",
   ],
   [
-    "mine",
-    "Notes and study material",
-    "Your own notes and study material, put with the matching lessons, with quizzes and refreshers",
+    "HomeShelf",
+    ["have", "mine"],
+    "What you have at home, matched to your lessons, and your own notes and study material",
   ],
-  ["suggest", "Worth buying", "Books, games and kits picked for your child's age and syllabus"],
-  ["read", "Read", "Books and stories to read together"],
-  ["watch", "Watch", "Videos and shows worth watching"],
+  ["Curated", ["watch", "science"], "Videos and free activities we have picked from around the world"],
+  ["Book Recommendations", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -231,10 +241,16 @@ function resChapters(r) {
 const chipK = (u) => `<button class="chip xs" data-act="chapter" data-k="${esc(u.k)}">${esc(unitLabel(u))}</button>`;
 // what the family owns that goes with a lesson: tagged to it when sorted, or (added by hand, untagged)
 // sharing a real word with the lesson's title, like "bar magnets" and "Magnets: …"
+// a name as letters only, so "EscapeGravity", "Escape Gravity" and "escape-gravity" are one name
+const shelfNorm = (t) =>
+  String(t)
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
 const shelfWords = (t) =>
   new Set(
     (
       String(t)
+        .replace(/([a-z])([A-Z])/g, "$1 $2")
         .toLowerCase()
         .match(/[a-z]{4,}/g) || []
     ).map((w) => w.replace(/(es|s)$/, "")),
@@ -255,10 +271,12 @@ const SHELF_SKIP = new Set([
 const shelfFor = (u) =>
   (S.inv || []).filter(
     (i) =>
+      // a game of ours that is owned: the units that hold it, by its name
+      (DATA.units?.[u.k.slice(5)]?.games || []).some((g) => shelfNorm(g.t.split(":")[0]) === shelfNorm(i.name)) ||
       (i.chapters || []).includes(u.k) ||
       (i.concepts || []).some((c) => (RCON[c]?.chapters || []).includes(u.k)) ||
-      (!i.chapters?.length &&
-        !i.concepts?.length &&
+      // a thing whose box was read keeps matching by its name as well as by what the box said
+      ((i.photoRead || (!i.chapters?.length && !i.concepts?.length)) &&
         [...shelfWords(i.name)].some((w) => !SHELF_SKIP.has(w) && shelfWords(u.title).has(w))),
   );
 function invCard() {
@@ -317,6 +335,19 @@ function invLocal(text) {
       keep: true,
     }));
 }
+// what the AI said about a thing the family owns, cut down to what we keep: its details, and the lessons and ideas it goes with
+function invClean(x) {
+  const valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
+  return {
+    name: String(x.name || "").slice(0, 80),
+    by: String(x.by || "").slice(0, 60),
+    kind: String(x.kind || "").slice(0, 40),
+    ages: String(x.ages || "").slice(0, 10),
+    note: String(x.note || "").slice(0, 160),
+    chapters: (x.chapters || []).filter((k) => valid.has(k)).slice(0, 4),
+    concepts: (x.concepts || []).filter((c) => RCON[c]).slice(0, 3),
+  };
+}
 async function runInvSort() {
   const ta = document.getElementById("invText"),
     text = (ta?.value || "").trim(),
@@ -352,21 +383,10 @@ Message:
   try {
     const opt = { modelTier: "quick", cache: false };
     if (D_.files?.length) opt.images = D_.files;
-    const r = await SAMPLE.json(prompt, opt),
-      valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
+    const r = await SAMPLE.json(prompt, opt);
     D_.items = (Array.isArray(r?.items) ? r.items : [])
       .filter((x) => x && x.name)
-      .map((x) => ({
-        name: String(x.name).slice(0, 80),
-        cat: CATS[x.cat] ? x.cat : "other",
-        by: String(x.by || "").slice(0, 60),
-        kind: String(x.kind || "").slice(0, 40),
-        ages: String(x.ages || "").slice(0, 10),
-        note: String(x.note || "").slice(0, 160),
-        chapters: (x.chapters || []).filter((k) => valid.has(k)).slice(0, 4),
-        concepts: (x.concepts || []).filter((c) => RCON[c]).slice(0, 3),
-        keep: true,
-      }));
+      .map((x) => ({ ...invClean(x), cat: CATS[x.cat] ? x.cat : "other", keep: true }));
     if (!D_.items.length) D_.err = "We couldn't find anything in that. Try listing titles.";
     sfx(D_.items.length ? "ok" : "no");
   } catch (e) {
@@ -378,12 +398,12 @@ Message:
 }
 /* the home shelf: each thing a family has is a card with its picture, and tapping it shows the lessons in the plan that use it */
 const SHELFEMOJI = { book: "📚", game: "🎲", electronics: "🔌", equipment: "🧰", tool: "🔧", other: "✨" };
-// item id -> the planned lessons it goes with
+// item id -> the lessons it goes with, whether or not they are in the plan yet
 function shelfUse() {
   const M = {};
-  S.subjects
-    .flatMap((s) => plannedUnits(s))
-    .forEach((u) => shelfFor(u).forEach((i) => (M[i.id] = [...(M[i.id] || []), u])));
+  [...new Map(everyUnit().map((u) => [u.k, u])).values()].forEach((u) =>
+    shelfFor(u).forEach((i) => (M[i.id] = [...(M[i.id] || []), u])),
+  );
   return M;
 }
 function thingCover(i) {
@@ -393,43 +413,59 @@ function thingCover(i) {
     ];
   return `<span class="cover" style="--c:${col}">${i.img ? `<img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="cemo">${SHELFEMOJI[i.cat] || "✨"}</span>`}</span>`;
 }
+// everything DeepKids has on a name, found with no web search: the lessons that list it (listed) and the lessons, streams,
+// lens, games and questions that match its words. Open each one or add it to the plan.
+function thingMatches(name, listed = []) {
+  const seen = new Set(),
+    L = [...listed, ...topicHits(name, 1, 30)]
+      .filter((u) => !seen.has(u.k) && seen.add(u.k))
+      .sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
+    M = contentMatches(name, 8);
+  return `<details class="thingl"><summary class="link pointer">What we have on it · ${L.length + M.n}</summary>${
+    L.length
+      ? L.slice(0, 30)
+          .map(
+            (u) =>
+              `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
+          )
+          .join("")
+      : ""
+  }${contentRows(M)}${L.length + M.n ? "" : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`}</details>`;
+}
 function shelfThing(i, use) {
-  const n = (use[i.id] || []).length;
-  return `<button class="thing" data-act="invsel" data-i="${esc(i.id)}" aria-pressed="${ui.invSel === i.id}">${thingCover(i)}<b>${esc(i.name)}</b><span class="xs muted">${esc(CATS[i.cat] || "Other")}${n ? ` · in ${n} lesson${n > 1 ? "s" : ""}` : ""}</span></button>`;
+  const name = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
+    pic = i.imgs?.length ? "Add more photos" : "Add photos",
+    meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
+  return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
+    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}${ui.readingBox?.[i.id] ? `<p class="xs muted">Reading the box…</p>` : ""}${
+      (i.imgs?.length || 0) > 1
+        ? `<span class="thingpics">${i.imgs.map((m, n) => `<span class="thingph"><img src="${esc(m)}" alt=""><button class="plain" data-act="invpicdel" data-i="${esc(i.id)}" data-n="${n}" aria-label="Remove photo ${n + 1} of ${esc(i.name)}">${icon("close")}</button></span>`).join("")}</span>`
+        : ""
+    }</div>
+    <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
+    ${thingMatches(name, use[i.id] || [])}</div>`;
 }
-function invItem(i, use) {
-  const L = use[i.id] || [];
-  return `<div class="thingd">${thingCover(i)}<div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc([CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · "))}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}<div class="row"><label class="btn soft sm pointer">${icon("plus")}${i.img ? "Change picture" : "Add a picture"}<input type="file" accept="image/*" data-invpic="${esc(i.id)}" hidden></label><button class="btn line sm" data-act="invdel" data-i="${esc(i.id)}">Remove</button></div></div>
-    <div class="thingl"><span class="eyebrow">Lessons in your plan that use it</span>${
-      L.length
-        ? L.slice(0, 6)
-            .map(
-              (u) =>
-                `<button class="plain irow" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>`,
-            )
-            .join("")
-        : `<p class="xs muted">None yet. When a lesson in your plan uses something like this, it shows here.</p>`
-    }</div></div>`;
-}
-// a picture for something the family added, found without AI: a book's cover from Open Library, anything else from its Wikipedia page
+// a picture and a note for something the family added, found without AI: a book's cover from Open Library, the rest from the best web page the server finds
 async function invFindPicture(id) {
   const find = () => (S.inv || []).find((x) => x.id === id),
     i = find();
-  if (!i || i.img || i.noimg) return;
-  const words = (t) =>
+  if (!i || i.looked) return;
+  const spaced = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
+    words = (t) =>
       String(t)
         .toLowerCase()
         .replace(/[^a-z0-9 ]/g, " ")
         .split(/\s+/)
         .filter((w) => w.length > 2),
-    mine = words(i.name),
+    mine = words(spaced),
     fits = (title) => {
       const t = new Set(words(title));
       return mine.filter((w) => t.has(w)).length >= Math.max(1, Math.ceil(mine.length / 2));
     };
-  let url = "";
+  let url = "",
+    about = "";
   try {
-    if (i.cat === "book") {
+    if (i.cat === "book" && !i.img) {
       const r = await (
         await fetch(
           `https://openlibrary.org/search.json?title=${encodeURIComponent(i.name)}${i.by ? `&author=${encodeURIComponent(i.by)}` : ""}&limit=3&fields=title,cover_i`,
@@ -438,35 +474,83 @@ async function invFindPicture(id) {
       const d = (r.docs || []).find((x) => x.cover_i && fits(x.title));
       if (d) url = `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg`;
     }
-    if (!url) {
-      const r = await (
-        await fetch(
-          `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(i.name + (i.cat === "game" ? " game" : ""))}&gsrlimit=3&prop=pageimages&piprop=thumbnail&pithumbsize=300`,
-        )
-      ).json();
-      const p = Object.values(r.query?.pages || {})
-        .sort((a, b) => a.index - b.index)
-        .find((x) => x.thumbnail && fits(x.title));
-      if (p) url = p.thumbnail.source;
-    }
   } catch (e) {}
+  // games and kits: the best page on the web, found by the server with no AI, and only if it names every word of the item
+  if (!about && window.DK_PLATFORM?.lookup) {
+    try {
+      const w = await window.DK_PLATFORM.lookup(
+        `${spaced} ${i.cat === "game" ? "game" : i.cat === "book" ? "book" : ""}`,
+      );
+      if (!w.none)
+        about = `${w.snippet} (${w.site})`
+          .replace(/&quot;/g, '"')
+          .replace(/&#0?39;|&apos;/g, "'")
+          .replace(/&amp;/g, "&");
+    } catch (e) {}
+  }
   const j = find();
   if (!j) return;
+  j.looked = 1;
   if (url) j.img = url;
-  else j.noimg = 1;
+  if (about && !j.note) j.note = about;
   commit();
 }
-// the family's own photo of a thing, shrunk to a small square-ish picture kept with it
-async function invPicture(id, file) {
+// a photo shrunk to fit inside max pixels, as a small JPEG kept with the family
+async function shrinkPhoto(file, max) {
   const b = await createImageBitmap(file),
-    k = Math.min(1, 320 / Math.max(b.width, b.height)),
+    k = Math.min(1, max / Math.max(b.width, b.height)),
     c = document.createElement("canvas");
   c.width = Math.round(b.width * k);
   c.height = Math.round(b.height * k);
   c.getContext("2d").drawImage(b, 0, 0, c.width, c.height);
-  const i = (S.inv || []).find((x) => x.id === id);
+  return c.toDataURL("image/jpeg", 0.7);
+}
+// the family's own photos of a thing (the box from several sides), kept small with it. When AI is on, the photos are read
+// at once, for what the thing is, who it is for, what it teaches and which lessons it goes with
+async function invPicture(id, files) {
+  const F = [...files].slice(0, 6),
+    thumbs = await Promise.all(F.map((f) => shrinkPhoto(f, 320))),
+    i = (S.inv || []).find((x) => x.id === id);
   if (!i) return;
-  i.img = c.toDataURL("image/jpeg", 0.7);
+  i.imgs = [...(i.imgs || []), ...thumbs].slice(0, 6);
+  i.img = i.imgs[0];
+  commit();
+  if (SAMPLE && IMGOK) invReadBox(id, F);
+  else toast("Photos saved. Reading them to match more lessons uses AI credits");
+}
+async function invReadBox(id, files) {
+  const find = () => (S.inv || []).find((x) => x.id === id);
+  if (!find()) return;
+  (ui.readingBox = ui.readingBox || {})[id] = 1;
+  render();
+  const prompt = `You help a parent in India who homeschools ${S.child || "their child"} (age ${S.age}). The photos show one thing they own, from different sides (a box, a book cover, a kit). Read everything printed on it.
+Give: "name" (the real title or product name, as printed), "by" (maker, publisher or author, else ""), "kind" (e.g. board game, science kit, picture book), "ages" (the age on the box, like "8+", else ""), "note" (one plain sentence: what it is, how many play, what a child learns from it), "chapters" (keys of up to 4 lessons it truly helps with, from the list) and "concepts" (up to 3 ideas, only if they truly fit).
+Never invent what you can't read; if unsure leave a field "".
+Chapters (key = label):
+${invContext()}
+Reply with only JSON: {"name":"","by":"","kind":"","ages":"","note":"","chapters":[],"concepts":[]}`;
+  try {
+    const r = await SAMPLE.json(prompt, { modelTier: "quick", cache: false, images: files }),
+      x = invClean(r || {}),
+      i = find();
+    if (i) {
+      i.by = i.by || x.by;
+      i.kind = i.kind || x.kind;
+      i.ages = i.ages || x.ages;
+      i.note = x.note || i.note;
+      i.photoRead = 1;
+      i.chapters = [...new Set([...(i.chapters || []), ...x.chapters])];
+      i.concepts = [...new Set([...(i.concepts || []), ...x.concepts])];
+      toast(
+        x.chapters.length
+          ? `Read the box: it goes with ${x.chapters.length} more lesson${x.chapters.length > 1 ? "s" : ""}`
+          : "Read the box",
+      );
+    }
+  } catch (e) {
+    toast(aiError(e), 4500);
+  }
+  delete ui.readingBox[id];
   commit();
 }
 const RTYPE = {
@@ -677,36 +761,212 @@ function plansTab(u) {
    <h3>Full plans</h3>${O.full.map(card).join("")}
    <h3>Short plans · about 30 minutes</h3>${O.busy.map((o, i) => card(o, i + 3)).join("")}`;
 }
-function topicHits(q) {
+// what a search is looking for: its words, without the little words of a question ("what do we use … for?"), which
+// would otherwise match half of every lesson
+const SEARCHSKIP = new Set(
+  "what whats how why when where who which the and for are was were can could does did you your use used using with from this that these those into about have has not but its our out all any".split(
+    " ",
+  ),
+);
+// "EscapeGravity" is two words; "dreams", "dreaming" and "dream" are one (the plural and -ing are dropped, and a word start finds the rest)
+const stemWord = (w) => w.replace(/(ies|ing|es|s)$/, (m) => (w.length - m.length >= 4 ? "" : m));
+const searchWords = (q) =>
+  String(q)
+    .replace(/([a-z])([A-Z])/g, "$1 $2")
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w.length > 2 && !SEARCHSKIP.has(w))
+    .map((w) => spellFix(stemWord(w)));
+// the words our own content uses (stemmed), found once, so a slip of the keys still finds things
+let _vocab = null;
+function vocab() {
+  const U = allUnits();
+  if (_vocab?.U !== U) {
+    const set = new Set();
+    [...U.map(unitHay), ...strmItems().map((B) => `${B.name} ${B.idea || ""} ${B.need || ""}`.toLowerCase())].forEach(
+      (t) => t.split(/[^a-z0-9]+/).forEach((w) => w.length > 3 && set.add(stemWord(w))),
+    );
+    _vocab = { U, set };
+  }
+  return _vocab.set;
+}
+// a slip of the keys: letters wrong, missing, extra or swapped (one slip, two in a word of 7 or more letters), same first letter
+function nearWord(a, b, max) {
+  if (a[0] !== b[0] || Math.abs(a.length - b.length) > max) return false;
+  const D = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) D[0][j] = j;
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++) {
+      D[i][j] = Math.min(D[i - 1][j] + 1, D[i][j - 1] + 1, D[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1])
+        D[i][j] = Math.min(D[i][j], D[i - 2][j - 2] + 1);
+    }
+  return D[a.length][b.length] <= max;
+}
+function spellFix(w) {
+  if (w.length < 5 || vocab().has(w)) return w;
+  for (const v of vocab()) if (nearWord(w, v, w.length >= 7 ? 2 : 1)) return v;
+  return w;
+}
+// the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
+const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
+function unitHay(u) {
+  const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null;
+  return (
+    u.title +
+    " " +
+    (u.c?.covers || "") +
+    " " +
+    (u.gen?.summary || "") +
+    " " +
+    [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
+  ).toLowerCase();
+}
+function topicHits(q, min = 1, max = 12) {
   q = q.trim().toLowerCase();
   if (!q) return [];
-  const words = q.split(/\s+/).filter((w) => w.length > 2);
+  const words = searchWords(q);
   const chapterBoards = ["ncert", "cambridge", "nios", "combined"];
   return allUnits()
     .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
     .map((u) => {
-      const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null,
-        hay = (
-          u.title +
-          " " +
-          (u.c?.covers || "") +
-          " " +
-          (u.gen?.summary || "") +
-          " " +
-          [X?.topic, X?.subtopic, X?.summary?.text].join(" ")
-        ).toLowerCase();
+      const hay = unitHay(u);
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
-        if (hay.includes(w)) sc++;
+        if (startsWord(hay, w)) sc++;
       });
       if (u.title.toLowerCase().includes(q)) sc += 5;
+      // a word in the title says more than a word in the summary: "vinegar" finds the vinegar unit before one that only uses it
+      const ti = u.title.toLowerCase();
+      words.forEach((w) => {
+        if (startsWord(ti, w)) sc += 4;
+      });
       return { u, sc };
     })
-    .filter((x) => x.sc > 0)
+    .filter((x) => x.sc >= min)
     .sort((a, b) => b.sc - a.sc)
-    .slice(0, 12)
+    .slice(0, max)
     .map((x) => x.u);
 }
+/* The rest of what DeepKids has on a word or a sentence: things to make (Streams), lens moments, games inside units and
+   research papers. Searching a topic, or telling DeepKids "we played badminton", finds these next to the units. */
+function contentMatches(text, n = 3) {
+  const q = String(text || "")
+      .trim()
+      .toLowerCase(),
+    words = q ? searchWords(q) : [];
+  if (!words.length) return { streams: [], lens: [], games: [], papers: [], why: [], n: 0 };
+  const score = (hay, strong = "") => {
+    hay = hay.toLowerCase();
+    let sc = hay.includes(q) ? 4 : 0;
+    words.forEach((w) => {
+      if (startsWord(hay, w)) sc++;
+      if (strong && startsWord(strong.toLowerCase(), w)) sc += 4;
+    });
+    return sc;
+  };
+  const top = (L, f, g) =>
+    L.map((x) => ({ x, s: score(f(x), g ? g(x) : "") }))
+      .filter((r) => r.s > 0)
+      .sort((a, b) => b.s - a.s)
+      .slice(0, n)
+      .map((r) => r.x);
+  const lensRows = lensAll().flatMap((L) => L.moments.map((m, i) => ({ L, m, i })));
+  const gameRows = Object.entries(DATA.units || {}).flatMap(([id, u]) => (u.games || []).map((g) => ({ id, u, g })));
+  const out = {
+    streams: top(
+      strmItems().filter((B) => !triedOut("make:" + B.id)),
+      (B) => [B.name, B.idea, B.about, (B.topics || []).join(" ")].join(" "),
+      (B) => B.name,
+    ),
+    lens: top(
+      lensRows.filter((r) => !triedOut(lensKey(r.L, r.m))),
+      (r) => [r.L.name, (r.L.match || []).join(" "), (r.L.for || []).join(" "), r.m.t, r.m.see].join(" "),
+      (r) => r.L.name + " " + (r.L.match || []).join(" "),
+    ),
+    games: top(
+      gameRows,
+      (r) => [r.g.t, r.u.title, r.u.topic].join(" "),
+      (r) => r.g.t,
+    ),
+    papers: top(
+      rsAll(),
+      (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "),
+      (p) => p.title + " " + (p.tags || []).join(" "),
+    ),
+    why: top(
+      whyAll(),
+      (x) => [x.q, x.c].join(" "),
+      (x) => x.q,
+    ),
+  };
+  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length + out.why.length;
+  return out;
+}
+// one result that is not a unit: its kind above, its name, and where it opens
+const matchRow = (kind, title, act) =>
+  `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
+function contentRows(M) {
+  const rows = [
+    ...M.lens.map((r) =>
+      matchRow(
+        `Learn through ${esc(r.L.name.toLowerCase())}`,
+        r.m.t,
+        `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`,
+      ),
+    ),
+    ...M.streams.map((B) =>
+      matchRow(
+        `Streams › ${esc(strmOf(B).name)} · Level ${B.level}`,
+        B.name,
+        `data-act="strmopen" data-id="${esc(B.id)}"`,
+      ),
+    ),
+    ...M.games.map((r) =>
+      matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`),
+    ),
+    ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
+    ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
+  ];
+  return rows.length
+    ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>`
+    : "";
+}
+/* The one answer to anything a family types or tells us (the search bars, an interest, something they did, an item for the
+   HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
+   and the ways to get a lesson written. Every place that takes such text calls this. o.units false: no unit rows (the
+   caller shows its own); o.ai false: no web or AI offer. */
+// a question that wants an answer ("What is god", "why is the sky blue") rather than a topic to study
+const isQuestion = (q) =>
+  /\?\s*$/.test(q) ||
+  (/^(what|why|how|who|whom|whose|when|where|which|is|are|am|was|were|can|could|does|do|did|should|will|would)\b/i.test(
+    q.trim(),
+  ) &&
+    q.trim().split(/\s+/).length >= 3);
+function matchPanel(q, o = {}) {
+  q = String(q || "").trim();
+  if (!q) return "";
+  // a question: the web and IAm answer it first, then the units that may help. A topic: our content first, then the fall-backs.
+  if (o.ai !== false && isQuestion(q)) {
+    const R = topicHits(q, 5),
+      L = liveHits(q);
+    return (
+      liveCard(q, false, true) +
+      (R.length || L.length
+        ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}`
+        : "") +
+      contentRows(contentMatches(q))
+    );
+  }
+  const U = o.units === false ? [] : topicHits(q),
+    L = liveHits(q),
+    M = contentMatches(q),
+    any = U.length + L.length + M.n > 0;
+  return L.map(liveRow).join("") + U.map(findRow).join("") + contentRows(M) + (o.ai === false ? "" : liveCard(q, any));
+}
+// under a box where something was typed in: what DeepKids has on it (ui.mq says where it was typed)
+const matchAfter = (kind) =>
+  ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "";
 function topicRow(u) {
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
@@ -737,7 +997,7 @@ async function requestLesson(topic, lesson, subj, level) {
     await R.send({ topic, subj, level, lesson });
     S.askedLesson = { ...(S.askedLesson || {}), [topic.toLowerCase()]: today };
     commit();
-    toast("Thank you. DeepKids will write, review and send the full lesson within 24 hours", 4500);
+    toast("Thank you. DeepKids will write, review and send the full lesson within 48 hours", 4500);
     return true;
   } catch (e) {
     toast(e?.code === "rate_limited" ? e.message : "Couldn't send that just now. Please try again in a moment");
@@ -796,11 +1056,7 @@ function topicsTab() {
   let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">Search</button></div>
     <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
   if (q) {
-    h +=
-      liveHits(q).map(liveRow).join("") +
-      hits.map(findRow).join("") +
-      (hits.length || liveHits(q).length ? "" : liveCard(q)) +
-      `</section>`;
+    h += matchPanel(q) + `</section>`;
     return h;
   }
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),
@@ -851,7 +1107,7 @@ function topicsTab() {
    ${levels.length > 1 ? pickRow("c", B === "cambridge" ? "Stage" : B === "nios" ? "Level" : "Class", levels.map((l) => `<button class="chip" aria-pressed="${lv === l}" data-act="bl" data-l="${l}">${lvName(l)}</button>`).join("")) : ""}`,
     sum = [BNAME[B], SUBJ[sj], lvName(lv)].filter(Boolean),
     body = `<p class="xs muted">${units.length} ${B === "cambridge" ? "units" : B === "nios" ? "lessons" : B === "waldorf" ? "blocks" : "chapters"}${units.filter((u) => u.c?.p).length ? ` · ${units.filter((u) => u.c?.p).length} with full day plans` : ""}${units[0] ? " · " + esc(units[0].book) : ""}</p>
-<div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-1)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
+<div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-small)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
   return h + browse({ ctl, sum, count: "", body }) + `</section>`;
 }
 const slug = (s) =>
@@ -883,7 +1139,7 @@ function swapView() {
      .map(({ u, need }, i) => {
        const isCur = cur && cur.u.k === u.k,
          ok = !need.length;
-       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${pw(u)} ${done(u.k)} of ${sessionsFor(u)}` : `${sessionsFor(u)} lesson days`}${
+       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
          ok
            ? ""
            : ` · first: ${need
@@ -1091,11 +1347,16 @@ function newUnitsFromLink() {
 }
 function viewNewUnits() {
   const U = Object.values(DATA.units || {}).filter((x) => x.new),
+    notFable = U.filter((x) => x.nf).sort((a, b) => a.title.localeCompare(b.title)),
     byClass = [1, 2, 3, 4, 5].map((c) => [
       c,
-      U.filter((x) => +x.id.match(/\.L(\d)$/)?.[1] === c).sort((a, b) => a.title.localeCompare(b.title)),
+      U.filter((x) => !x.nf && +x.id.match(/\.L(\d)$/)?.[1] === c).sort((a, b) => a.title.localeCompare(b.title)),
     ]);
-  return `<section class="sec pagetop"><h1>New units to check</h1><p class="sm muted">${U.length} units added lately. Tap one to open it and read every part. Nothing here changes the Library.</p><p class="xs"><button class="link" data-tab="library">Back to the Library</button></p></section>${byClass
+  return `<section class="sec pagetop"><h1>New units to check</h1><p class="sm muted">${U.length} units added lately. Tap one to open it and read every part. Nothing here changes the Library.</p><p class="xs"><button class="link" data-tab="library">Back to the Library</button></p></section>${
+    notFable.length
+      ? `<section class="fxnew"><h3 class="fxsh">Not written by Fable · ${notFable.length} unit${notFable.length === 1 ? "" : "s"}</h3><p class="sm muted">Written by another writer (Sonnet or Duet), then reviewed and fact-checked. Read these first.</p>${fxUnitBtns(notFable)}</section>`
+      : ""
+  }${byClass
     .filter(([, L]) => L.length)
     .map(
       ([c, L]) =>
@@ -1106,10 +1367,12 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1><div class="seg segmain">${LIBT.map(([k, n, d]) => `<button aria-pressed="${t === k}" data-act="lt" data-t="${k}" title="${esc(d)}">${n}</button>`).join("")}</div></section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
-  if (t === "shelf") h += shelfTab();
+  if (t === "disliked") h += dislikedTab();
+  if (t === "lens") h += lensList();
+  if (t === "why") h += whyList();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
@@ -1121,8 +1384,7 @@ function viewLibrary() {
     PREP_KW.forEach((k) => {
       if (doneTasks.some((x) => x.toLowerCase().includes(k.toLowerCase())) && !seen.has(k.toLowerCase())) kw.add(k);
     });
-    const sel = inv.find((i) => i.id === ui.invSel),
-      use = shelfUse(),
+    const use = shelfUse(),
       cat = CATS[ui.invCat] ? ui.invCat : "book";
     h += `<section class="sec"><div class="card"><h3 class="fs5">What you have at home</h3><p class="sm muted">Books, games and things you own. We match them to the lessons in your plan, so you can see which lesson uses what.</p>
      <input class="inp" id="invName" maxlength="60" placeholder="Name, for example Ludo or The Blue Umbrella"><div class="row chips">${Object.entries(
@@ -1132,14 +1394,13 @@ function viewLibrary() {
          ([k, n]) => `<button class="chip" aria-pressed="${cat === k}" data-act="invcat" data-c="${k}">${n}</button>`,
        )
        .join("")}</div><button class="btn self-start" data-act="invnew">Add</button></div>
-     ${sel ? `<div class="card">${invItem(sel, use)}</div>` : ""}
      ${inv.length ? `<div class="shelfgrid">${inv.map((i) => shelfThing(i, use)).join("")}</div>` : `<p class="note">Nothing added yet. Add the first thing above.</p>`}
      ${kw.size ? `<div class="card r-you tint"><span class="eyebrow">From your lesson prep</span><p class="sm">You gathered these for lessons. Add them to your home shelf?</p><div class="row">${[...kw].map((k) => `<button class="chip" data-act="invadd" data-n="${esc(k)}" data-c="equipment">${icon("plus")}${esc(k)}</button>`).join("")}</div></div>` : ""}
      <details class="card"><summary class="link pointer">Add a whole list at once</summary>${invCard()}</details></section>`;
   }
   if (t === "suggest") {
     const have = new Set(inv.map((i) => i.name.toLowerCase()));
-    h += `<section class="sec"><p class="sm muted">Picked for ${esc(S.child || "your child")}'s age and syllabus. Links go to the shop or maker; check the price there.</p>${Object.keys(
+    h += `${shelfTab()}<section class="sec"><div class="sech"><h3>Games, kits and more books</h3></div><p class="sm muted">Picked for ${esc(S.child || "your child")}'s age and lessons. Links go to the shop or maker; check the price there.</p>${Object.keys(
       CATS,
     )
       .map((c) => {
@@ -1354,10 +1615,13 @@ Object.assign(ACT, {
     sfx("tap");
     render();
   },
-  invsel(b, e, a, k) {
-    ui.invSel = ui.invSel === b.dataset.i ? null : b.dataset.i;
-    sfx("tap");
-    render();
+  invpicdel(b, e, a, k) {
+    const i = (S.inv || []).find((x) => x.id === b.dataset.i);
+    if (!i?.imgs) return;
+    i.imgs = i.imgs.filter((m, n) => n !== +b.dataset.n);
+    i.img = i.imgs[0] || "";
+    sfx("flip");
+    commit();
   },
   invdel(b, e, a, k) {
     S.inv = (S.inv || []).filter((i) => i.id !== b.dataset.i);

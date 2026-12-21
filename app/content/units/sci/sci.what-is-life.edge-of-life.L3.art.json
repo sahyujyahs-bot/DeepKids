@@ -51,6 +51,38 @@
   "src": "media/img/sci.what-is-life.edge-of-life.L3/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.a6": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.a6.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.c2.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/flow.e1.webp",
   "drawn": true
@@ -70,6 +102,10 @@
  "intro": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.what-is-life.edge-of-life.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.what-is-life.edge-of-life.L3/setup.a1.0.webp",

@@ -1,0 +1,206 @@
+{
+ "unit": "sci.energy.heat-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A hotter body radiates more. Its rays also change in kind. Iron at room temperature sends out infrared only. At between 500 and 600 degrees Celsius it begins to glow dull red. Hotter, it glows orange, then yellow, then white. A blacksmith judges the heat of iron by this colour. Astronomers do the same with stars. The surface of the Sun is at about 5,500 degrees and shines yellow-white. Betelgeuse, the reddish star at the shoulder of Orion, is cooler, at about 3,500 degrees. Rigel, the blue-white star at Orion's foot, is hotter, at about 12,000 degrees. Wilhelm Wien gave the rule that links colour to temperature in 1893."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "On Earth, air evens things out. In space there is nothing to do that. In August 2023 the Vikram lander of Chandrayaan-3 pushed a heat probe into the soil near the south pole of the Moon. ISRO's first report gave the surface at about 40 to 50 degrees Celsius, and only 8 centimetres down about minus 10. A later study of the whole lunar day found a peak near 82 degrees at that spot, which slopes towards the Sun. Moon soil is a very poor conductor, so the Sun's heat stays in the top layer. Spacecraft face the same problem. Their sunlit side bakes and their shaded side freezes. Engineers wrap them in many thin shiny layers and fit large flat panels, called radiators, to send spare heat out as infrared."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "The inside of a closed car in the sun can become dangerously hot within minutes, hot enough to kill."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Measurements published by doctors in 2005 found that the air in a closed car rose by about 20 degrees Celsius in an hour, most of it in the first half hour, even on a mild day, and opening the windows a little made almost no difference. Sunlight enters as rays, and the heated air cannot convect away. No child or other animal should ever be left in a parked car. If you see one in distress, call 112."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "In the tea estates around Munnar in Kerala, frost can form on some clear, still January nights, even when the air a metre above the grass is above freezing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "A thin shiny emergency blanket, developed from materials made for the American space programme in the 1960s, keeps an injured person from losing heat by radiation. It works best with a dry layer underneath against conduction."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Satellites wear a gold-coloured wrapping of thin shiny sheets. The Class 5 lesson on heat explains why shiny layers work."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "A satellite in space cannot lose heat by air, so it carries large radiator panels that send its spare heat out as infrared rays."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Firefighters use thermal cameras to find hot spots and people through smoke, because the camera makes its picture from infrared rays and not from light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "A clay water pot, the matka, cools its water in the same way. The Class 4 lesson on engines and fridges tells more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Air at 25 degrees Celsius feels pleasant. A pool at 25 degrees feels cold, because water takes heat from skin many times faster."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A hot boiled egg, handled by a grown-up, cools in a few minutes in a bowl of tap water and takes much longer on a plate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In the Kolar gold mines of Karnataka, among the deepest in the world before they closed in 2001, the rock more than 3 kilometres down was so hot that the mines needed cooling for the workers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "For a ladle, a wall or the Earth's crust, Joseph Fourier's rule of 1822 works very well. It treats heat as something that seeps evenly through a material. Underneath, heat in a solid is carried by tiny waves of shaking that run through the particles. In an ordinary lump these waves are scattered so often that the seeping picture is right. In a wire a few hundred atoms wide, or a sheet one atom thick, the waves can run a long way without scattering. Then heat can move far faster than the rule says. In 2019 a team in the United States saw heat cross a piece of graphite, at about minus 160 degrees Celsius, as a travelling pulse, which Fourier's rule does not allow. Physicists have no complete theory of this yet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "The Earth is now dated at an age of 454 crore years, from the steady breakdown of radioactive atoms in rocks and meteorites."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The Sun is about 15 crore kilometres away. The space between holds so few particles that it is a better vacuum than any pump can make. Conduction needs neighbours to knock. Convection needs a fluid to flow. Neither can cross. Rays can. Sunlight makes the crossing in about 8 minutes and 20 seconds. Above the air, each square metre facing the Sun receives about 1,361 watts. The rays do not heat the space they pass through, because there is almost nothing there to take them in. They become heat only where they are absorbed: on your skin, on a road in Ahmedabad, on a leaf. A note on words: science has no final definition of space or of time, though it uses both words all the time. Here 'space' means the place between the stars and planets where there is almost no matter."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You are at about 37 degrees, and you hold that by managing paths: a thin layer of still air, a shirt, sweat, blood sent to the skin or kept from it. What you feel is the pace of heat along the paths. You never feel a temperature by itself. So what you call your comfort is a way of being joined to the air, the floor and the walls."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.2.caption",
+   "value": "3. Stir one bowl slowly in circles. Draw each cube at 5 minutes."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Stir the second bowl slowly, in circles, about one circle each second. Keep the spoon off the cube. Draw each cube at 5 minutes and write the minute when each water cube is gone."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "Stir bowl two slowly. Draw each cube at 5 minutes."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Water conducts heat more than 20 times better than air, and it also carries more heat in each spoonful. The test cannot tell us how much of the difference comes from each of these. Stirring adds a tiny amount of heat too, which this test cannot measure."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0",
+   "value": "three ice cubes of the same size, one for the bare control and two for designs"
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.text",
+   "value": "On a hot afternoon, stand back when a grown-up opens the door of a car that has been parked in the Sun. Notice that the air inside is much hotter than the air outside. Never climb into a car that has stood closed in the Sun, and never leave anyone in one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "After sunset the ground gets no sunlight, and it goes on radiating. If the sky is clear and the air is dry, a large part of those rays passes straight out to space. The ground, the leaves and the roofs then cool below the temperature of the air around them. That is why dew and frost form on still, clear nights, and on surfaces that face the open sky. A layer of cloud works like a lid for infrared. Engineers now use this loss on purpose. In 2014 Aaswath Raman and his colleagues at Stanford University made a thin coating that stayed cooler than the air in full sunlight, by reflecting sunlight and radiating infrared to space. Long ago, ice was made in northern India on clear nights in much the same way. The Class 4 lesson on engines and fridges tells how."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "count",
+    "p": "A cup 80 degrees above the room loses 120 units a minute. A cup 20 above loses how many?",
+    "a": "30",
+    "why": "The pace follows the difference. 20 is a quarter of 80, so the cup loses a quarter of 120, which is 30 units.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.1",
+   "value": {
+    "q": "What is infrared?",
+    "a": "Light of a kind our eyes cannot see. Our skin senses it as heat."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "What did Herschel find just beyond the red end of sunlight?",
+    "a": "A thermometer there rose the most. There are invisible rays that carry heat."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "What is the difference between conduction and a bus conductor?",
+     "a": "A conductor of heat passes on the heat. A bus conductor passes on the change."
+    },
+    {
+     "j": "Why did the physicist stand under a sheet of foil?",
+     "a": "She wanted time to reflect."
+    },
+    {
+     "j": "How do you stop a hot cup of tea losing heat by convection?",
+     "a": "Put a lid on it, and keep your breath for something else."
+    },
+    {
+     "j": "What is the quietest way for heat to travel?",
+     "a": "Radiation. Even across empty space, nobody hears a thing."
+    },
+    {
+     "j": "Why is a wet cloth round a water bottle like a fridge with no plug?",
+     "a": "It takes heat out by evaporation, and the electricity bill stays at zero."
+    },
+    {
+     "j": "What did the scientist say about the foil, the wool and the lid?",
+     "a": "That they were all barriers to entry, for heat."
+    },
+    {
+     "j": "Why does the shaded side of the Moon get so cold?",
+     "a": "There is no air to bring it any heat, and the rays leave without anything coming back."
+    },
+    {
+     "j": "How long does a ray from the Sun take to reach you?",
+     "a": "About 8 minutes and 20 seconds, which is quicker than most breakfasts."
+    },
+    {
+     "j": "Why does a steel spoon feel colder than a wooden one in the same room?",
+     "a": "It is a better conductor, so it takes heat from your finger faster, though both are the same temperature."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Use plastic bowls, never glass. Wipe up spills, as a wet floor is slippery. Keep ice cubes away from children under 5, who could choke on them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Use plastic boxes, never glass. Keep ice cubes away from children under 5, who could choke on them. Foil edges can be sharp, so a grown-up tears it."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

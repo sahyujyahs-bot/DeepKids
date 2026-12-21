@@ -1,0 +1,20 @@
+{
+ "unit": "sci.sky.other-worlds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "A being lives only in water as hot as 80 degrees Celsius. Would she call the Earth's seas just right? Why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "In 2023 the Webb telescope showed that the two inner TRAPPIST-1 planets have thick air."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Choose three round things whose widths are quite different. Good choices are a small lid of about 4 centimetres, a cup base of about 6 and a katori base of about 8. Measure each width across the middle in centimetres and write it in the table. Rest each on squared paper and trace round it with a pencil."
+  }
+ ]
+}

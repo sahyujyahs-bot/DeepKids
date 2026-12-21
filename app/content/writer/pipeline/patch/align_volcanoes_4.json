@@ -1,0 +1,625 @@
+{
+ "unit": "sci.planet-earth.volcanoes-and-earthquakes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Reading the ground (core)",
+     "tier": "core",
+     "mins": 25,
+     "items": [
+      {
+       "t": "mcq",
+       "p": "What happens to soaked sand when it is shaken hard?",
+       "opts": [
+        "It turns to rock",
+        "It acts like a liquid for a while",
+        "It dries out",
+        "It gets colder"
+       ],
+       "a": 1,
+       "why": "Water pushes the grains apart, so the sand flows.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "When shaking makes wet sand flow like a liquid, it is called ____.",
+       "a": [
+        "liquefaction"
+       ],
+       "why": "Liquefaction means turning into a liquid.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "Dry sand on a beach liquefies easily when you stamp on it.",
+       "a": false,
+       "why": "False. Liquefaction needs water filling the gaps between the grains.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Why did many middle-height buildings fall in Mexico City in 1985?",
+       "opts": [
+        "They were the oldest",
+        "They stood on rock",
+        "They were all new",
+        "Their sway matched the ground's beat"
+       ],
+       "a": 3,
+       "why": "Soft clay swayed once every 2 seconds. Blocks of 6 to 15 storeys slowed towards that beat, so each swing added to the last. This is resonance.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each word with what it means.",
+       "pairs": [
+        [
+         "plate",
+         "a huge slab of the Earth's outer shell"
+        ],
+        [
+         "fault",
+         "a crack where two sides can slide past each other"
+        ],
+        [
+         "earthquake",
+         "the shaking when the rock along a fault slips"
+        ],
+        [
+         "epicentre",
+         "the spot on the surface above where the slip began"
+        ]
+       ],
+       "a": "as given",
+       "why": "Rock on a fault sticks and bends. When it slips, the stored energy spreads out as shaking.",
+       "outcome": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each into 'warning sign' or 'not a warning sign' for a volcano.",
+       "cats": [
+        "Warning sign",
+        "Not a warning sign"
+       ],
+       "items": [
+        [
+         "a swarm of small quakes",
+         "Warning sign"
+        ],
+        [
+         "the ground bulging",
+         "Warning sign"
+        ],
+        [
+         "a rumour on phones",
+         "Not a warning sign"
+        ],
+        [
+         "rising sulphur gas",
+         "Warning sign"
+        ]
+       ],
+       "a": "as given",
+       "why": "Signs come from measurements of the volcano itself.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Why did the buried bottle cap rise in the soaked sand?",
+       "lines": 2,
+       "a": "Shaking made the sand act like a liquid, and the light cap floated up through it.",
+       "why": "Light things float up in liquefied sand, as buried pipes did in real quakes.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put the Pinatubo story in order.",
+       "a": [
+        "Steam bursts from the mountain",
+        "Scientists set up seismographs",
+        "The alert is raised to level 3",
+        "People are moved away",
+        "The great eruption"
+       ],
+       "why": "The forecast came before the eruption, so people had time to move.",
+       "outcome": 6
+      },
+      {
+       "t": "count",
+       "p": "A magnitude 6 earthquake and a magnitude 7 earthquake: about how many times more energy does the magnitude 7 release?",
+       "a": "32",
+       "why": "Each whole step up means about 32 times as much energy.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A usual year has 130 earthquakes of magnitude 6. About how many of magnitude 7 would you expect?",
+       "opts": [
+        "About 1,300",
+        "Close to 130",
+        "About 13",
+        "About 1"
+       ],
+       "a": 2,
+       "why": "For each step up there are about 10 times fewer earthquakes, so about 13. The real count is about 15.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these is not a sign of a waking volcano?",
+       "opts": [
+        "A sunny day",
+        "A swarm of small quakes",
+        "The ground bulging",
+        "Rising gas"
+       ],
+       "a": 0,
+       "why": "The others are signs of magma moving. A sunny day tells you nothing about the volcano.",
+       "outcome": 6
+      },
+      {
+       "t": "label",
+       "p": "Label this drawing of the Sinking House test.",
+       "labels": [
+        "the soaked sand",
+        "the house",
+        "the spoon"
+       ],
+       "art": "A box of shiny wet sand with a small bottle leaning over in it and a wooden spoon beside the box.",
+       "a": [
+        "the soaked sand: water fills every gap",
+        "the house: a coin bottle that tips when the sand fails",
+        "the spoon: taps the box to shake it"
+       ],
+       "why": "Each part plays a role in the test.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "Should scientists warn people whenever a volcano is restless?",
+       "views": [
+        {
+         "who": "One view",
+         "says": "Yes. It is better to be safe than sorry."
+        },
+        {
+         "who": "Another view",
+         "says": "No. Too many false alarms make people stop listening."
+        }
+       ],
+       "ask": "Which do you agree with more, and why?",
+       "a": "Answers vary. A strong answer says warnings should match how strong the signs are.",
+       "why": "Both views worry about saving lives.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "What did the Kraffts' film do for people near Pinatubo?",
+       "lines": 2,
+       "a": "It showed what eruptions really do, so officials and others believed the danger and moved.",
+       "why": "Seeing a real eruption convinced doubters.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "An early warning can give people a few seconds before the strong shaking arrives.",
+       "a": true,
+       "why": "True. P waves travel faster than the damaging S waves, so a message can reach a city some seconds before the strong shaking.",
+       "outcome": 5
+      },
+      {
+       "t": "fill",
+       "p": "During shaking, India's NDMA teaches: drop, cover and ____ on.",
+       "a": [
+        "hold"
+       ],
+       "why": "Hold on to your cover until the shaking stops.",
+       "outcome": 4
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Reading the ground (stretch)",
+     "tier": "stretch",
+     "mins": 25,
+     "items": [
+      {
+       "t": "mcq",
+       "p": "What did Omori find about aftershocks?",
+       "opts": [
+        "They grow stronger with time",
+        "They come exactly every hour",
+        "Their number falls roughly in step with time",
+        "They stop after one day"
+       ],
+       "a": 2,
+       "why": "Omori's law says aftershocks fade as one divided by the days since the main earthquake.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Why did damp sand sometimes hold the house up better than dry sand?",
+       "opts": [
+        "Thin films of water hold the grains together",
+        "Damp sand is heavier",
+        "The house was lighter",
+        "Damp sand has no gaps"
+       ],
+       "a": 0,
+       "why": "A little water pulls grains together. Too much fills the gaps and pushes the grains apart when shaken.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "Straight above the focus, where a slip begins, is the spot on the surface called the ____.",
+       "a": [
+        "epicentre",
+        "epicenter"
+       ],
+       "why": "The epicentre is straight above the focus.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "As magma rises, the slopes of a volcano bulge and ____ by amounts that instruments can measure.",
+       "a": [
+        "tilt"
+       ],
+       "why": "A bulge and a tilt of the slopes are signs that something is pushing up from below.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "At Koyna, quakes rise after the monsoon fills the lake.",
+       "a": true,
+       "why": "True. This pattern is strong evidence that the lake triggers quakes.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "A magnitude 5 and a magnitude 7 earthquake: how many times more energy does the magnitude 7 release? Use 32 per step.",
+       "a": "1000",
+       "why": "32 times 32 is 1,024, which is about 1,000.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "In the Swaying Strings test, why did one string swing much more than the others?",
+       "lines": 2,
+       "a": "The shaking was in time with its own sway, so each push made the swing bigger.",
+       "why": "This is resonance.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Why are tall towers sometimes safer than middle-height blocks on soft clay?",
+       "opts": [
+        "They are always built on rock",
+        "Their sway is slower than the clay's 2-second beat",
+        "They are lighter than houses",
+        "They have no storeys"
+       ],
+       "a": 1,
+       "why": "A tall tower's slow sway is out of time with the ground's beat, so the swings do not add up. Matching the beat is what makes a building sway most.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put the Mount St Helens story of 1980 in order.",
+       "a": [
+        "Small earthquakes begin under the mountain",
+        "The north side bulges outwards",
+        "Scientists move people away",
+        "The side slides off and the volcano explodes"
+       ],
+       "why": "The signs came first. People were moved before the great eruption, two months later.",
+       "outcome": 6
+      },
+      {
+       "t": "count",
+       "p": "A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. How many times more is that?",
+       "a": "About 9",
+       "why": "130 divided by 15 is about 8.7, close to 10.",
+       "outcome": 2
+      },
+      {
+       "t": "sort",
+       "p": "Sort each as 'helps people act' or 'stops people acting'.",
+       "cats": [
+        "Helps",
+        "Stops"
+       ],
+       "items": [
+        [
+         "a clear hazard map",
+         "Helps"
+        ],
+        [
+         "a film of a real eruption",
+         "Helps"
+        ],
+        [
+         "a calming message during a swarm",
+         "Stops"
+        ],
+        [
+         "simple alert levels",
+         "Helps"
+        ]
+       ],
+       "a": "as given",
+       "why": "Warnings work when people understand them and trust them.",
+       "outcome": 7
+      },
+      {
+       "t": "draw",
+       "p": "Draw the Bulging Mountain with five toothpicks, showing which ones tilt.",
+       "a": "A small hill of sand with the middle toothpick upright and the side ones leaning outward.",
+       "why": "Tilt is greatest on the slopes of a bulge.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "Was the L'Aquila trial fair?",
+       "views": [
+        {
+         "who": "Many seismologists",
+         "says": "No. Nobody can predict earthquakes, so scientists should not be blamed."
+        },
+        {
+         "who": "Many L'Aquila families",
+         "says": "The calming message was the problem, not the failure to predict."
+        }
+       ],
+       "ask": "What do you think the experts should have said?",
+       "a": "Answers vary. A strong answer suggests honest words about risk with clear advice.",
+       "why": "The trial was about how risk was talked about.",
+       "outcome": 7
+      },
+      {
+       "t": "truefalse",
+       "p": "If the sea pulls far back from the beach, you should wait for a siren before you leave.",
+       "a": false,
+       "why": "False. Leave the beach at once for higher ground. Do not wait for a siren, and do not go to look.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "What made the Niigata buildings tip over?",
+       "opts": [
+        "Their walls cracked",
+        "They were hit by a wave",
+        "A volcano erupted",
+        "The sand under them liquefied"
+       ],
+       "a": 3,
+       "why": "The buildings were strong, but the sand under them lost its strength and flowed.",
+       "outcome": 3
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Reading the ground (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "items": [
+      {
+       "t": "write",
+       "p": "Explain to a younger child why the ground shakes in an earthquake. You may use a stuck almirah.",
+       "lines": 3,
+       "a": "Rock on a fault gets stuck while the plates keep moving, so it bends. Then the grip fails and the two sides jump past each other, and the stored energy spreads out as shaking, as a stuck almirah jerks forward.",
+       "why": "An earthquake is a sudden catching-up of a movement that never stopped.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "A town is built on soft clay. What should engineers check before building a 15-storey block?",
+       "opts": [
+        "The colour of the clay",
+        "Whether its sway matches the clay's beat",
+        "The price of sand",
+        "Whether the ground is flat"
+       ],
+       "a": 1,
+       "why": "Matching beats cause resonance, so engineers compare the building's sway with how the ground shakes.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "Should the Koyna Dam have been built?",
+       "views": [
+        {
+         "who": "An engineer",
+         "says": "Yes. The dam gives water and electricity to millions of people."
+        },
+        {
+         "who": "A Koynanagar family",
+         "says": "Not without knowing it could trigger quakes and making homes strong."
+        }
+       ],
+       "ask": "What would you have wanted to know before building?",
+       "a": "Answers vary. A strong answer mentions studying the faults and building strong houses.",
+       "why": "Big projects weigh benefits against risks.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Which shows that a forecast must reach people to save lives?",
+       "opts": [
+        "Omori's aftershock count",
+        "The Niigata buildings",
+        "The Gutenberg-Richter rule",
+        "The film shown at Pinatubo"
+       ],
+       "a": 3,
+       "why": "The film helped officials and villagers believe the danger and act.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "A swarm of small quakes means a big quake is certain.",
+       "a": false,
+       "why": "False. Most swarms end without a big quake, but some come before one.",
+       "outcome": 7
+      },
+      {
+       "t": "fill",
+       "p": "An early warning is an alert sent after an earthquake has ____, before the strong shaking arrives.",
+       "a": [
+        "begun",
+        "started"
+       ],
+       "why": "It is sent once the quake has started, and cannot name the day beforehand.",
+       "outcome": 5
+      },
+      {
+       "t": "sort",
+       "p": "Sort each scientist by what they found.",
+       "cats": [
+        "Omori",
+        "Gutenberg and Richter",
+        "Punongbayan and Newhall"
+       ],
+       "items": [
+        [
+         "aftershocks fade with time",
+         "Omori"
+        ],
+        [
+         "many small quakes, few big ones",
+         "Gutenberg and Richter"
+        ],
+        [
+         "the Pinatubo forecast",
+         "Punongbayan and Newhall"
+        ],
+        [
+         "a rule from the 1891 Japan quake",
+         "Omori"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each found one pattern or saved lives in one place.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put the Koyna story in order.",
+       "a": [
+        "The dam is built",
+        "The lake begins to fill",
+        "Small quakes begin",
+        "A magnitude 6.3 quake strikes",
+        "Quakes keep rising after each monsoon"
+       ],
+       "why": "The quakes followed the water.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10?",
+       "a": "About 20",
+       "why": "Twice the time means about half as many aftershocks.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw a map of danger places of a volcano with two valleys, one red for hot flows and one yellow for ash.",
+       "a": "A mountain with a red valley and a yellow area, and a safe village marked away from both.",
+       "why": "Maps of danger places show where not to be.",
+       "outcome": 6
+      },
+      {
+       "t": "label",
+       "p": "Label this drawing of a waking volcano.",
+       "labels": [
+        "the swarm",
+        "the bulge",
+        "the gas"
+       ],
+       "art": "A mountain with small zigzag lines below it, a swollen side and a pale plume rising from the top.",
+       "a": [
+        "the swarm: rock cracking as magma rises",
+        "the bulge: ground pushed up",
+        "the gas: sulphur dioxide leaking out"
+       ],
+       "why": "Scientists watch all three together.",
+       "outcome": 6
+      },
+      {
+       "t": "match",
+       "p": "Match each tool with what it watches on a volcano.",
+       "pairs": [
+        [
+         "a seismograph",
+         "the shaking of the ground"
+        ],
+        [
+         "instruments on the slopes",
+         "the bulge and tilt of the mountain"
+        ],
+        [
+         "gas sensors at the vents",
+         "the amount of sulphur dioxide"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each tool watches one sign. Read together, they are the best warning available.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Write one sentence that helps people fear rightly before a possible eruption.",
+       "lines": 2,
+       "a": "Scientists cannot say exactly when, so pack now and be ready to go to the safe place.",
+       "why": "A strong answer gives clear action without false certainty or false calm.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "A building rocks once every 0.6 seconds. Allow one tenth of a second for each storey. How many storeys is it?",
+       "opts": [
+        "About 6",
+        "About 60",
+        "About 16",
+        "Near 600"
+       ],
+       "a": 0,
+       "why": "At one tenth of a second per storey, 0.6 seconds means about 6 storeys.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Bhuj in 2001 was magnitude 7.7 and Latur in 1993 was 6.2. About how many times more energy did Bhuj release?",
+       "opts": [
+        "About 5 times",
+        "About 32 times",
+        "Roughly 180 times",
+        "About 1.5 times"
+       ],
+       "a": 2,
+       "why": "The difference is 1.5 steps, and each step is about 32 times the energy, so roughly 180 times.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "You are at a beach and feel shaking for more than 20 seconds. Write what you do, in order.",
+       "lines": 3,
+       "a": "Drop, cover and hold on until it stops. Then go quickly to higher ground or inland, away from rivers and the beach, without waiting for a siren. Call 112 if someone needs help.",
+       "why": "This follows India's NDMA advice.",
+       "outcome": 4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

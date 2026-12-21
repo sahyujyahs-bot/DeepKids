@@ -49,7 +49,7 @@
    "term": "Rock",
    "meaning": "Rock is the hard, natural material that the land is made of, deep down. Stones and pebbles are small pieces of rock.",
    "example": "Granite is a rock. Many kitchen counters and temple steps are made of granite.",
-   "art": "A big grey granite boulder with a few small pebbles beside it."
+   "art": "A big grey granite boulder sitting on bare ground with a few small pebbles beside it, one pebble held close for scale. Plain background, soft shadows. A label says boulder and another says pebbles."
   },
   {
    "term": "Soil",
@@ -67,13 +67,13 @@
    "term": "Microhabitat",
    "meaning": "A microhabitat is a very small habitat inside a bigger one. Each microhabitat has its own light, damp and food, so it suits different small creatures.",
    "example": "The underside of a leaf in your garden is a microhabitat for tiny insects. The damp soil under a flowerpot is another one, for woodlice and worms.",
-   "art": "A garden with two circles zoomed in, one on the underside of a leaf and one on the soil under a pot."
+   "art": "A garden scene with two zoom circles: one on the underside of a leaf showing a tiny aphid and eggs, the other on the soil under an upturned pot showing a woodlouse and a worm. Labels: leaf underside, under the pot."
   },
   {
    "term": "Condensation",
    "meaning": "Condensation is water in the air turning back into drops of liquid water on a cool surface. The air holds invisible water vapour, and cooling squeezes some of it out as drops.",
    "example": "A steel glass of cold water in the Kerala heat gets drops all over the outside. The drops come from the warm air touching the cold steel.",
-   "art": "A cold steel glass with drops on the outside and small arrows from the air towards the glass."
+   "art": "A cold steel glass of water standing on a table with water drops forming on the outside, and small arrows from the surrounding air towards the glass surface. A label says condensation. Close view."
   }
  ],
  "explanations": [
@@ -89,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card says what a habitat is and what it gives.",
-   "art": "A frog in a pond with labels pointing to the water, an insect, the mud and the shade of a lotus leaf."
+   "art": "A frog in a pond with labels pointing to the water, an insect, the mud and the shade of a lotus leaf.",
+   "tier": "req"
   },
   {
    "concept": "Different habitats, different living beings",
@@ -103,7 +104,8 @@
    ],
    "perspectives": [],
    "context": "This card says why different habitats have different plants and animals.",
-   "art": "Four panels: a pond with fish and a frog, a forest with a hornbill, a desert with a camel, and a seashore with a crab and a coconut palm."
+   "art": "Four panels: a pond with fish and a frog, a forest with a hornbill, a desert with a camel, and a seashore with a crab and a coconut palm.",
+   "tier": "req"
   },
   {
    "concept": "Plants in different habitats",
@@ -126,7 +128,8 @@
     }
    ],
    "context": "This card says how plants grow in different habitats.",
-   "art": "A lotus in a pond, a cactus in sand, moss on a wet wall, and a coconut palm on a beach, side by side."
+   "art": "A lotus in a pond, a cactus in sand, moss on a wet wall, and a coconut palm on a beach, side by side.",
+   "tier": "rec"
   },
   {
    "concept": "Animals in different habitats",
@@ -140,7 +143,8 @@
    ],
    "perspectives": [],
    "context": "This card says how animals live in different habitats.",
-   "art": "A crab by a hole in wet sand, a squirrel high in a tree, a fish in water, and a lizard on a warm rock."
+   "art": "A crab by a hole in wet sand, a squirrel high in a tree, a fish in water, and a lizard on a warm rock.",
+   "tier": "rec"
   },
   {
    "concept": "Rocks in a habitat",
@@ -154,7 +158,8 @@
    ],
    "perspectives": [],
    "context": "This card says how rocks are part of a habitat.",
-   "art": "A rock cut open to show a crack with a lizard, a damp surface with moss, and crumbled grains turning into soil at the bottom."
+   "art": "A rock cut open to show a crack with a lizard, a damp surface with moss, and crumbled grains turning into soil at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Does a seed choose when to start growing?",
@@ -176,7 +181,8 @@
     }
    ],
    "context": "This card asks whether a seed decides when to grow, or simply reacts to water.",
-   "art": "A dry mustard seed in a jar on one side, and the same kind of seed on wet clay with a tiny white root coming out on the other."
+   "art": "A dry mustard seed in a jar on one side, and the same kind of seed on wet clay with a tiny white root coming out on the other.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -310,15 +316,27 @@
      "items": [
       {
        "f": "A fish flapping on desert sand",
-       "b": "A fish breathes with gills, which work only in water. Rescue: the pond."
+       "b": "A fish breathes with gills, which work only in water. Rescue: the pond.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A camel standing in a pond",
-       "b": "A camel lives on dry land. Wide, padded feet help a camel walk on sand. Rescue: the desert."
+       "b": "A camel lives on dry land. Wide, padded feet help a camel walk on sand. Rescue: the desert.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lotus planted in dry sand",
-       "b": "A lotus needs mud under water for the roots, and water for the leaves to float on. Rescue: the pond."
+       "b": "A lotus needs mud under water for the roots, and water for the leaves to float on. Rescue: the pond.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hornbill on a beach with no trees",
@@ -330,11 +348,19 @@
       },
       {
        "f": "A cactus in a pond",
-       "b": "A cactus stores water in a thick stem, and the roots rot if they stay wet. Rescue: the desert."
+       "b": "A cactus stores water in a thick stem, and the roots rot if they stay wet. Rescue: the desert.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A frog in the hot desert sand",
-       "b": "A frog's skin must stay damp, and frog eggs need water. Rescue: the pond."
+       "b": "A frog's skin must stay damp, and frog eggs need water. Rescue: the pond.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lion-tailed macaque in the desert",
@@ -342,11 +368,19 @@
       },
       {
        "f": "A coconut palm in a thick, dark forest",
-       "b": "A coconut palm needs bright sun and grows well in sandy soil near the sea. Rescue: the seashore."
+       "b": "A coconut palm needs bright sun and grows well in sandy soil near the sea. Rescue: the seashore.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moss on a hot, dry desert rock",
-       "b": "Moss drinks water through their leaves, so they need a damp place. Rescue: the forest, on a wet stone."
+       "b": "Moss drinks water through their leaves, so they need a damp place. Rescue: the forest, on a wet stone.",
+       "img": {
+        "src": "media/cards/habitats-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -762,7 +796,8 @@
       "why": "Both stood in the same water. Water climbed up through the clay's tiny holes, so the seeds on top stayed wet. The smooth stone let no water up, so those seeds dried out. Seeds need water to start growing."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Diya and the Stone: can a seed live on a rock?\": clay diya with no paint or shine on it, smooth stone about as tall as the diya, steel plate with a rim, water, mustard seeds, spoon and a small bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -829,7 +864,8 @@
       "why": "The bottle gives the money plant water for the roots, and the window gives light for the leaves. So the bottle is a small habitat."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plant Homes in Our Flat\": notebook and a pencil, any plants in your home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -906,7 +942,8 @@
       "why": "Rubbing breaks off tiny grains of rock. Soil is made of grains like these, mixed with bits of dead plants."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: two rough pieces of brick, a sheet of black paper with a thin line of red dust where they were rubbed, and a pinch of dark soil from a plant pot in a small heap. Each item clearly separate."
   },
   {
    "id": "a3",
@@ -988,7 +1025,8 @@
       "why": "Insects fly in through the window and get caught in the web. A quiet corner means the web is not broken often."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Shares Our Flat?\": notebook and a pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1074,7 +1112,8 @@
       "why": "Moss needs only a damp surface to grow on. A fish needs water all around, and a camel needs open dry land."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: a small hand-made book of folded paper with a pond page open showing a drawing of a pond with a frog, colour pencils and crayons beside it, a glue stick, and a few cut pictures of trees and sea."
   }
  ],
  "challenges": [
@@ -1173,7 +1212,8 @@
       "why": "A frog's skin must stay damp. In hot sun with no water, the skin dries out. Shade and water keep it damp."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Shoebox Home for a Frog\": shoebox or any cardboard box, small steel bowl or bottle lid, few leaves, clay or atta dough. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

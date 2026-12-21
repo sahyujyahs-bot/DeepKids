@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The make-up of nuclei has been measured for every known element.",
    "art": "Two small clusters of red and grey balls side by side, one with 6 red and 6 grey labelled carbon-12 and one with 6 red and 8 grey labelled carbon-14.",
-   "context": "This card gives the parts of the nucleus and the word isotope, which every later card needs."
+   "context": "This card gives the parts of the nucleus and the word isotope, which every later card needs.",
+   "tier": "req"
   },
   {
    "concept": "Some nuclei are unstable and change by themselves, as Henri Becquerel found in a drawer",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "That some nuclei are unstable is measured and agreed. Why a given nucleus changes at the moment it does is a separate question, in a later card.",
    "art": "An open wooden drawer holding a wrapped photographic plate with a small heap of yellow-green crystals on top, and beside it the developed plate with a dark smudge the same shape.",
-   "context": "This card defines radioactivity and tells how it was first noticed."
+   "context": "This card defines radioactivity and tells how it was first noticed.",
+   "tier": "req"
   },
   {
    "concept": "Marie Curie showed that the rays come from inside the atom",
@@ -70,7 +72,8 @@
     }
    ],
    "art": "A woman in a dark dress beside a small brass and glass electric meter on a wooden bench, with jars of grey powder lined up to be tested.",
-   "context": "This card gives the reasoning that moved radioactivity from chemistry into the atom."
+   "context": "This card gives the reasoning that moved radioactivity from chemistry into the atom.",
+   "tier": "rec"
   },
   {
    "concept": "Three kinds of radiation: alpha, beta and gamma",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "The three kinds of radiation and what stops them are measured and agreed.",
    "art": "Three arrows from a small rock: one stopped by a sheet of paper, one passing the paper and stopped by a thin metal sheet, one passing both and fading inside a thick grey block.",
-   "context": "This card names the three kinds of radiation and compares how far each can go."
+   "context": "This card names the three kinds of radiation and compares how far each can go.",
+   "tier": "req"
   },
   {
    "concept": "A radioactive change turns one element into another",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "Transmutation by radioactive change is measured for thousands of isotopes.",
    "art": "A staircase going down from a block marked uranium-238 through small steps to a block marked lead-206, with a tiny particle flying off at each step.",
-   "context": "This card shows that radioactivity changes what an atom is."
+   "context": "This card shows that radioactivity changes what an atom is.",
+   "tier": "req"
   },
   {
    "concept": "Half-life: the time in which half of the nuclei change",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "Half-lives are measured to high accuracy and do not change with heat, pressure or chemical form, apart from very small effects in a few isotopes.",
    "art": "A bar chart with bars of 64, 32, 16, 8 and 4 small squares, each bar half the height of the one before.",
-   "context": "This card gives the rule of radioactive change, which the main investigation models."
+   "context": "This card gives the rule of radioactive change, which the main investigation models.",
+   "tier": "req"
   },
   {
    "concept": "Nobody can say when one nucleus will change",
@@ -138,7 +144,8 @@
     }
    ],
    "art": "Two identical nuclei side by side, one bursting with a small flash and one sitting calm, with a clock face between them that has no hands.",
-   "context": "This card takes the half-life rule down to one nucleus and finds chance at the bottom."
+   "context": "This card takes the half-life rule down to one nucleus and finds chance at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Beta decay seemed to lose energy, and the puzzle led to the neutrino",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "The neutrino is well established. Its exact mass is still unknown and is listed with the open questions.",
    "art": "A neutron changing to a proton with an electron flying one way and a faint dotted particle flying the other, the dotted one passing straight through a drawing of the Earth.",
-   "context": "This card shows a puzzle in the measurements leading to a new particle."
+   "context": "This card shows a puzzle in the measurements leading to a new particle.",
+   "tier": "opt"
   },
   {
    "concept": "Radiation is all around us and inside us, and always has been",
@@ -167,7 +175,8 @@
    "perspectives": [],
    "one_view": "Background radiation is measured all over the world. What very small doses do to health is argued, and has its own card.",
    "art": "A cut-away scene with arrows of radiation from rock below, from the air, from a banana on a plate and from the sky, all reaching a child who is calmly eating.",
-   "context": "This card puts radiation in its ordinary place before the lesson turns to large doses."
+   "context": "This card puts radiation in its ordinary place before the lesson turns to large doses.",
+   "tier": "rec"
   },
   {
    "concept": "What radiation does to living cells depends on the dose",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "The effects of large doses are well known from medicine and from accidents. The effects of very small doses are argued in the next card.",
    "art": "A strand of DNA with one break in it and two small repair molecules moving in to mend the break.",
-   "context": "This card explains calmly why radiation needs care, and that the amount is what matters."
+   "context": "This card explains calmly why radiation needs care, and that the amount is what matters.",
+   "tier": "rec"
   },
   {
    "concept": "Is a very small dose harmful? Scientists disagree",
@@ -207,7 +217,8 @@
     }
    ],
    "art": "A graph with a solid line rising from the top right down towards the corner, which then splits into three dotted lines near zero, each with a question mark.",
-   "context": "This card shows an honest gap in knowledge on a question that affects safety rules everywhere."
+   "context": "This card shows an honest gap in knowledge on a question that affects safety rules everywhere.",
+   "tier": "opt"
   },
   {
    "concept": "Unstable nuclei are clocks: dating old charcoal and the Earth itself",
@@ -221,7 +232,8 @@
    "perspectives": [],
    "one_view": "Radioactive dating is checked against tree rings, layered ice and several isotopes at once, and the methods agree.",
    "art": "A piece of charcoal beside an hourglass in which the top sand is labelled carbon-14 and the bottom sand nitrogen.",
-   "context": "This card shows the half-life rule being used to read the past."
+   "context": "This card shows the half-life rule being used to read the past.",
+   "tier": "opt"
   },
   {
    "concept": "Radioactivity heats the Earth from inside",
@@ -235,7 +247,8 @@
    "perspectives": [],
    "one_view": "That radioactivity supplies a large share of the Earth's inner heat is agreed. The exact share is still being measured.",
    "art": "The Earth cut open with a glowing interior, small sparks scattered through the rock layer, and a volcano and a mountain range on the surface.",
-   "context": "This card shows radioactivity as a force that shapes the whole planet."
+   "context": "This card shows radioactivity as a force that shapes the whole planet.",
+   "tier": "opt"
   },
   {
    "concept": "The energy comes from mass: the pieces weigh less than the whole",
@@ -257,7 +270,8 @@
     }
    ],
    "art": "A balance with one large nucleus on the left pan and its two fragments on the right pan, the right pan slightly higher, and a small burst of light above.",
-   "context": "This card answers the lesson's opening question about where the energy comes from, and marks energy as a word without a final definition."
+   "context": "This card answers the lesson's opening question about where the energy comes from, and marks energy as a word without a final definition.",
+   "tier": "opt"
   },
   {
    "concept": "Fission: a heavy nucleus can split in two, as Lise Meitner worked out",
@@ -279,7 +293,8 @@
     }
    ],
    "art": "A large nucleus drawn as a wobbling drop, pinching in the middle and parting into two smaller drops, with three small neutrons flying out.",
-   "context": "This card explains what splitting an atom means and credits the people the usual account leaves out."
+   "context": "This card explains what splitting an atom means and credits the people the usual account leaves out.",
+   "tier": "req"
   },
   {
    "concept": "A chain reaction: each split can cause more splits, and a reactor keeps this steady",
@@ -294,7 +309,8 @@
    "perspectives": [],
    "one_view": "How a reactor works is established engineering. Whether to build reactors is a matter of judgement, and has its own card.",
    "art": "A branching diagram of one neutron splitting a nucleus, which releases three neutrons, with grey rods catching two of every three.",
-   "context": "This card shows how the energy of fission is released steadily and used."
+   "context": "This card shows how the energy of fission is released steadily and used.",
+   "tier": "req"
   },
   {
    "concept": "Nature built a nuclear reactor roughly 200 crore years ago",
@@ -308,7 +324,8 @@
    "perspectives": [],
    "one_view": "The Oklo reactors are well studied and accepted.",
    "art": "A cross-section of layered rock with a glowing seam of ore, water trickling down into it and steam rising out, under an ancient bare landscape.",
-   "context": "This card shows that a chain reaction is a natural process and not only a human invention."
+   "context": "This card shows that a chain reaction is a natural process and not only a human invention.",
+   "tier": "opt"
   },
   {
    "concept": "Bombs, accidents and waste: is nuclear power wise?",
@@ -335,7 +352,8 @@
     }
    ],
    "art": "A balance with a clear sky and a lit town on one pan and a sealed yellow drum deep underground on the other, with people of different ages looking on.",
-   "context": "This card sets out the gravest uses and risks of the nucleus plainly, and gives each side of the argument its best case."
+   "context": "This card sets out the gravest uses and risks of the nucleus plainly, and gives each side of the argument its best case.",
+   "tier": "rec"
   },
   {
    "concept": "Fusion: light nuclei join, and that is why the Sun shines",
@@ -349,7 +367,8 @@
    "perspectives": [],
    "one_view": "That stars shine by fusion was worked out by Hans Bethe and others by 1939 and is confirmed by neutrinos counted from the Sun's core.",
    "art": "The Sun cut open to its glowing core, with four small hydrogen nuclei joining into one helium nucleus and a ray of light leaving.",
-   "context": "This card explains the second way a nucleus can release energy, and what powers the Sun."
+   "context": "This card explains the second way a nucleus can release energy, and what powers the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "Fusion on Earth: nearly within reach, and still not a power station",
@@ -371,7 +390,8 @@
     }
    ],
    "art": "A ring-shaped machine cut open to show a glowing pink ring of hot gas held away from the walls by curved magnetic field lines.",
-   "context": "This card says honestly where fusion power stands today."
+   "context": "This card says honestly where fusion power stands today.",
+   "tier": "opt"
   },
   {
    "concept": "The uranium in a reactor was forged in the death of stars",
@@ -385,7 +405,8 @@
    "perspectives": [],
    "one_view": "That heavy elements come from such events is agreed. Which kind of event made most of them is still argued.",
    "art": "Two small dense stars spiralling into each other with a burst of light, and from the burst a trail leading across space to a seam of ore in the young Earth.",
-   "context": "This card joins fission and fusion into one story about where the heavy nuclei came from."
+   "context": "This card joins fission and fusion into one story about where the heavy nuclei came from.",
+   "tier": "opt"
   },
   {
    "concept": "Unstable nuclei at work in hospitals, kitchens and farms",
@@ -399,7 +420,8 @@
    "perspectives": [],
    "one_view": "These uses are established and regulated.",
    "art": "A hospital scan picture of a skeleton with a few bright spots, beside a crate of onions on a moving belt passing a shielded source.",
-   "context": "This card shows the everyday good that comes from understanding unstable nuclei."
+   "context": "This card shows the everyday good that comes from understanding unstable nuclei.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -532,7 +554,7 @@
   "art": [
    "An older woman in a long dark coat walking through deep snow between pine trees beside a young man on skis.",
    "Two people sitting on a snowy fallen tree trunk, the woman writing on a scrap of paper on her knee, with a faint drawing above them of a drop stretching into a dumb-bell.",
-   "A pair of small suitcases beside a hotel door, with a letter lying on top."
+   "A pair of small suitcases beside a hotel door in a snowy village, with a letter lying on top of the nearer suitcase. A pine tree and a little snow beside the doorstep. Quiet winter colours."
   ]
  },
  "how_we_found_out": {
@@ -596,7 +618,7 @@
    "An atom of uranium in the ground will one day be lead. Is anything in the world the same for ever?",
    "Some of the atoms in your body were made when stars collided. Does knowing that change what you mean by 'me'?"
   ],
-  "art": "A box of small squares at the bottom, a rock with a faint glow in the middle and the Sun at the top, joined by one thin line, in the notebook and night sky style."
+  "art": "A bottom row of small paper squares, some marked, joined by one thin line up to a dark rock with a faint glow in the middle, and by another line up to the Sun at the top. Notebook-and-night-sky style, no labels."
  },
  "open_questions": [
   {
@@ -696,79 +718,79 @@
    "term": "Atom",
    "meaning": "A tiny building block of all matter. Everything you can touch is made of atoms.",
    "example": "A banana, a brick and your hand are all made of atoms.",
-   "art": "A tiny ball with a dense dot at its centre."
+   "art": "One large pale ball filling the picture, as the atom, with a very small dense dark dot at its exact centre. A short arrow from the dot to a label: nucleus. Soft blue on dark paper, with the ball clearly empty-looking around the dot."
   },
   {
    "term": "Nucleus",
    "meaning": "The tiny, heavy centre of an atom, made of protons and neutrons.",
    "example": "The nucleus of an atom is about a hundred thousand times smaller than the whole atom.",
-   "art": "A large cloud with a tiny dot at the middle."
+   "art": "Side by side: a very large light cloud, the whole atom, with a tiny dark dot at its middle, the nucleus. A thin line shows how small the dot is beside the cloud. Labels: atom, nucleus. Dark blue night-sky page."
   },
   {
    "term": "Proton",
    "meaning": "A particle in the nucleus with a positive electric charge. The number of protons decides which element an atom is.",
    "example": "Six protons make carbon. Ninety-two make uranium.",
-   "art": "A red ball marked with a plus sign."
+   "art": "A single red ball with a bold white plus sign on it, sitting alone on dark paper, and beside it the label: proton. Keep it simple, with a faint ring of glow around the ball."
   },
   {
    "term": "Neutron",
    "meaning": "A particle in the nucleus with no electric charge.",
    "example": "Carbon-12 has 6 neutrons, and carbon-14 has 8.",
-   "art": "A blue ball with no mark."
+   "art": "A single blue ball with no mark on it, sitting alone on dark paper, and beside it the label: neutron. Same size as a proton ball drawn faintly beside it, which has a red plus sign."
   },
   {
    "term": "Electron",
    "meaning": "A very light particle with a negative electric charge. Electrons move around the nucleus.",
    "example": "A beta particle is a fast electron.",
-   "art": "A tiny dot with a minus sign beside a nucleus."
+   "art": "A tiny pale dot with a minus sign beside it, drawn much smaller than the nucleus, which is a small cluster of red and blue balls in the middle. A dotted curved path loops round the cluster. Label: electron."
   },
   {
    "term": "Element",
    "meaning": "A kind of atom with a certain number of protons. Carbon, oxygen, gold and uranium are elements.",
    "example": "Pure gold is made of atoms that all have 79 protons.",
-   "art": "Four labelled boxes: carbon, oxygen, gold and uranium."
+   "art": "Four square tiles in a row, each holding a simple picture and its name: a black lump labelled carbon, a puff of air labelled oxygen, a shiny yellow nugget labelled gold, and a dark ore lump labelled uranium."
   },
   {
    "term": "Isotope",
    "meaning": "One kind of atom of an element, with a certain number of neutrons. Isotopes of one element behave alike in chemistry.",
    "example": "Carbon-12 and carbon-14 are isotopes of carbon.",
-   "art": "Two nuclei, one with 6 and one with 8 neutrons beside 6 protons."
+   "art": "Two nuclei side by side, each a cluster of 6 red balls. The left cluster also has 6 blue balls, the right cluster 8 blue balls. Labels under them: carbon-12 and carbon-14. Count the balls clearly."
   },
   {
    "term": "Stable",
    "meaning": "A nucleus that lasts without any change.",
    "example": "Carbon-12 is stable.",
-   "art": "A nucleus drawn calm with a still outline."
+   "art": "A nucleus of red and blue balls drawn calm, with a smooth, still, steady outline and no marks round it. Soft cool colours on dark paper. A small label beside it: stable."
   },
   {
    "term": "Unstable",
    "meaning": "A nucleus that changes by itself and gives out radiation.",
    "example": "Carbon-14 is unstable and slowly turns into nitrogen.",
-   "art": "A nucleus drawn with small sparks."
+   "art": "A nucleus of red and blue balls with a wobbling, uneven outline and small yellow sparks flying off it. Same size as the calm nucleus, which is drawn faintly beside it for comparison. Label: unstable."
   },
   {
    "term": "Radioactivity",
    "meaning": "The change of an unstable nucleus by itself into another nucleus, with radiation given out.",
    "example": "Henri Becquerel found it in 1896 when uranium crystals darkened a plate in a drawer.",
-   "art": "A nucleus with a ray leaving it."
+   "art": "A nucleus of red and blue balls in the centre of dark paper with one straight glowing ray leaving it to the right, drawn as a bright wavy line ending in an arrow. Label: radiation."
   },
   {
    "term": "Radiation",
    "meaning": "Fast particles or rays that carry energy away from something. It can come from the nucleus, the Sun or a torch.",
    "example": "Sunlight is radiation. So are the rays that come from a nucleus that changes.",
-   "art": "A glowing source with arrows going out."
+   "art": "A small glowing ball at the centre with several arrows going out from it in all directions, each arrow a different colour. A torch and the Sun are drawn small in two corners, also sending arrows. Label: radiation."
   },
   {
    "term": "Alpha particle",
    "meaning": "A small, heavy cluster of two protons and two neutrons that some nuclei throw out. Paper stops it.",
    "example": "A sheet of paper or the dead outer layer of your skin stops an alpha particle.",
-   "art": "A small cluster of four balls leaving a nucleus."
+   "art": "A nucleus of red and blue balls with a small tight cluster of four balls, two red and two blue, leaving it to the right along an arrow. Labels: alpha particle. A sheet of paper stands in the way, stopping it."
   },
   {
    "term": "Beta particle",
    "meaning": "A fast electron thrown out by a nucleus. A thin sheet of aluminium stops it.",
    "example": "In beta decay a neutron turns into a proton, and an electron flies out.",
-   "art": "A single dot with an arrow leaving a nucleus."
+   "art": "A nucleus of red and blue balls with a single tiny dot with a minus sign leaving it along a long arrow. A thin sheet of aluminium stands in the way, stopping the dot. Label: beta particle."
   },
   {
    "term": "Gamma ray",
@@ -780,19 +802,19 @@
    "term": "Transmutation",
    "meaning": "The change of one element into another, as when a uranium nucleus throws out an alpha particle and becomes thorium.",
    "example": "Uranium-238 changes by 14 steps into lead-206.",
-   "art": "A chain of boxes from uranium to lead."
+   "art": "A chain of boxes in a row joined by arrows, from a first box with an ore lump labelled uranium to a last box with a grey metal bar labelled lead. Two small dots between show there are more steps."
   },
   {
    "term": "Half-life",
    "meaning": "The time in which half of the unstable nuclei in a sample change. Each isotope has its own half-life.",
    "example": "The half-life of iodine-131 is 8 days. After 8 days, half of it is left.",
-   "art": "A graph with a curve falling to half."
+   "art": "A simple graph on notebook paper: time across, amount left up. A smooth curve falls from the top-left to exactly half height at a marked point labelled one half-life, then to a quarter. Axes labelled time and amount left."
   },
   {
    "term": "Chance",
    "meaning": "How likely something is to happen, when you cannot say for sure whether it will.",
    "example": "Each paper square has a chance of one half of landing marked side up.",
-   "art": "A square landing in a box with the chance 1 out of 2."
+   "art": "A paper square with one side marked in red landing on a table, with a box beside it divided in two equal halves, one half shaded. The words 1 out of 2 are written under the box."
   },
   {
    "term": "Neutrino",
@@ -822,67 +844,67 @@
    "term": "Millisievert",
    "meaning": "A unit for counting a dose of radiation.",
    "example": "A chest X-ray gives about 0.1 millisievert or less.",
-   "art": "A small gauge with the unit marked on it."
+   "art": "A round dial gauge on a stand, with a needle pointing into a small marked zone and the unit label mSv printed on its face. A little label beside it: millisievert. Clean notebook-style drawing."
   },
   {
    "term": "Ionising radiation",
    "meaning": "Radiation with enough energy to knock electrons out of atoms. It can damage molecules in a living cell.",
    "example": "Alpha, beta and gamma radiation are all ionising radiation.",
-   "art": "A ray knocking an electron out of an atom."
+   "art": "A fast ray shown as an arrow hitting an atom, a ball with a dark centre, and a small electron dot flying out of the atom in another direction. Labels: ray, electron knocked out."
   },
   {
    "term": "DNA",
    "meaning": "The long molecule inside a cell that holds the instructions for building and running a living being.",
    "example": "A hit by radiation can break a strand of DNA, and cells usually mend it.",
-   "art": "A twisted ladder shape with one rung broken."
+   "art": "A twisted ladder shape, DNA, running up the page, with rungs in pairs of colours. One rung in the middle is broken, with a gap and two loose ends. A small label: DNA. A short arrow marks the break."
   },
   {
    "term": "Cell",
    "meaning": "The tiny living unit of which every plant, animal and fungus is made.",
    "example": "Your body has thousands of crores of cells, and each one mends damage to its DNA every day.",
-   "art": "A round cell with a nucleus at its centre."
+   "art": "A round cell outlined in green with soft jelly inside, a dark round nucleus at its centre and a few tiny shapes round it. Labels: cell, nucleus. It looks like a labelled textbook cell on notebook paper."
   },
   {
    "term": "Radiotherapy",
    "meaning": "The treatment of a disease such as cancer with carefully aimed beams of radiation.",
    "example": "A doctor aims a beam at a tumour to kill its cells while sparing the rest.",
-   "art": "A beam aimed at a small dot inside a body outline."
+   "art": "PERSON: a simple side-on outline of a body lying still, with a small dark dot inside it for a tumour. A narrow beam from a machine on one side points straight at the dot. Labels: beam, tumour."
   },
   {
    "term": "Carbon dating",
    "meaning": "A way of finding how old a once-living thing is, by measuring how much carbon-14 is left in it.",
    "example": "Charcoal from Keezhadi, near Madurai, was dated this way.",
-   "art": "A piece of charcoal with a gauge beside it."
+   "art": "A piece of black charcoal on a dish, with a round dial gauge beside it whose needle sits low. Behind, a faint outline of a trench and the label Keezhadi. Labels: charcoal, carbon-14 left."
   },
   {
    "term": "Energy",
    "meaning": "The word for what makes things move, heat or shine. Science has no final definition of it, only rules for calculating it.",
    "example": "The energy given out when a nucleus changes can heat a power station's water.",
-   "art": "A glowing nucleus with arrows of heat."
+   "art": "A glowing nucleus in the centre with wavy red and orange arrows of heat spreading out of it in all directions. A tumbler of water above one arrow shows steam rising. Label: energy."
   },
   {
    "term": "Mass",
    "meaning": "The amount of matter in a thing.",
    "example": "The pieces left after a nucleus splits weigh a little less than the whole, and the missing mass becomes energy.",
-   "art": "Two balances, one holding the whole and one holding the pieces."
+   "art": "Two balance scales side by side. The left holds one whole large ball and sits slightly lower. The right holds two smaller balls, the pieces, and sits slightly higher. Labels: whole, pieces."
   },
   {
    "term": "Fission",
    "meaning": "The splitting of a heavy nucleus into two smaller nuclei, with a large release of energy.",
    "example": "Lise Meitner and Otto Frisch worked out in 1938 that a uranium nucleus had split.",
-   "art": "A drop-shaped nucleus pulling apart into two."
+   "art": "Three steps left to right: a round drop-shaped nucleus, the same nucleus stretched into a dumb-bell with a thin neck, then two smaller round nuclei flying apart with small arrows. Label: fission."
   },
   {
    "term": "Chain reaction",
    "meaning": "A process in which the neutrons from one fission cause more fissions, which cause more.",
    "example": "One split makes two or three neutrons, and each of them may cause another split.",
-   "art": "Arrows branching from one nucleus to two and then four."
+   "art": "A branching picture: one nucleus on the left with an arrow to two nuclei, each with arrows leading to two more, making four on the right. Small neutron dots on the arrows. Label: chain reaction."
   },
   {
    "term": "Reactor",
    "meaning": "A machine in which a chain reaction is held steady so that its heat can be used.",
    "example": "The reactors at Kudankulam in Tamil Nadu make heat that boils water for electricity.",
-   "art": "A reactor building with steam rising."
+   "art": "A reactor building with a round dome and a tall tower, steam rising in a soft white plume from the tower. A small sea or lake beside it. Label: reactor. Calm daytime colours on notebook paper."
   },
   {
    "term": "Control rod",
@@ -894,19 +916,19 @@
    "term": "Turbine",
    "meaning": "A wheel with blades that is turned by steam or water. It turns a generator that makes electricity.",
    "example": "In a nuclear or coal power station, steam turns the turbine.",
-   "art": "A bladed wheel with steam hitting it."
+   "art": "A bladed wheel on a shaft with steam jets blowing from the left onto its blades, and a shaft leading to a small box labelled generator on the right. A label on the wheel: turbine."
   },
   {
    "term": "Radioactive waste",
    "meaning": "Used fuel and other material left over from nuclear work, which stays radioactive for a long time.",
    "example": "Finland has dug a store for used fuel more than 400 metres down in solid rock.",
-   "art": "A steel drum going down a long shaft in rock."
+   "art": "A steel drum riding down in a lift cage inside a vertical shaft cut through solid grey rock, with layers of rock either side and a long tunnel at the bottom. A label: used fuel. Show a depth arrow."
   },
   {
    "term": "Fusion",
    "meaning": "The joining of light nuclei into a heavier one, with energy released. The Sun shines by fusion.",
    "example": "In the Sun's core, hydrogen nuclei join to make helium.",
-   "art": "Four small balls joining into a larger ball with a flash."
+   "art": "Four small balls on the left, hydrogen nuclei, moving together with arrows into one larger ball on the right, helium, with a bright flash between. A small Sun in the corner. Labels: hydrogen, helium."
   },
   {
    "term": "Plasma",
@@ -918,7 +940,7 @@
    "term": "Ore",
    "meaning": "A rock that holds a useful metal or element in large enough amounts to dig out.",
    "example": "Pitchblende is an ore of uranium. Marie Curie worked through tonnes of it.",
-   "art": "A lump of dark ore with a hammer beside it."
+   "art": "A lump of dark ore with a faint yellow-green streak in it, lying on a stone, with a hammer and chisel beside it. A label: pitchblende ore. A small label: uranium inside."
   },
   {
    "term": "X-ray",
@@ -930,19 +952,19 @@
    "term": "Quantum",
    "meaning": "The word for the rules that govern the very small, such as atoms and particles. In these rules some things happen only by chance.",
    "example": "A trapped alpha particle has a small chance in each moment of turning up outside the nucleus.",
-   "art": "A tiny dot with a cloud of chance around it."
+   "art": "A tiny dark dot at the centre, the nucleus, surrounded by a soft faint cloud of dots that thins out towards the edge, with one dot outside it. The words: a small chance. Night-sky colours."
   },
   {
    "term": "Electromagnetic wave",
    "meaning": "A ripple of electric and magnetic fields that travels through space. Light and gamma rays are electromagnetic waves.",
    "example": "A gamma ray and a ray of sunlight are the same kind of wave, with different energy.",
-   "art": "A wavy ray with two arrows crossing it."
+   "art": "A long wavy line drawn as a ripple running left to right, with two small arrows standing across it, one pointing up and down in blue for electric, one pointing in and out in red for magnetic. Label: wave."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on each patch of a surface.",
    "example": "The pressure in the core of the Sun squeezes hydrogen nuclei together.",
-   "art": "Arrows pressing in on a ball from all sides."
+   "art": "A round ball in the middle with many arrows pressing in from all sides towards its centre, drawn in thick red lines. A smaller picture of the Sun in the corner. Label: pressure squeezes it."
   }
  ],
  "experiments": [
@@ -1080,7 +1102,8 @@
      "parent": "Scientists argue about whether the chance in a nucleus is basic to nature. Most think it is. Einstein and David Bohm thought there might be something hidden. Let the child say a view and a reason.",
      "think": "You can say what the crowd will do, and nothing about one square. Is there a cause of a nucleus's change that we have not found, or is there no cause?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Half and Half Again: how fast does a crowd of paper squares disappear?\": 64 stiff paper squares about 2 centimetres wide, 1 extra square with a coloured dot, pencil, shoebox lid or a flat box, tray or a table with a rim, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1166,7 +1189,8 @@
      ],
      "parent": "With only 16 squares the share scatters more. This is expected: a smaller crowd gives a less steady result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake Harder, Start Smaller: does the half-life change?\": 64 squares from the first test, shoebox lid or a flat box, tray or a table with a rim. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1257,7 +1281,8 @@
      "adult": false,
      "think": "A nucleus that throws out an alpha particle loses 2 protons and 2 neutrons. What would it become?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Isotope Beads: build carbon-12 and carbon-14\": clay or dough in two colours, plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1336,7 +1361,8 @@
      "adult": false,
      "think": "Count the steps from Pa-234 to Pb-206. What does one element's journey tell you about 'changeless' atoms?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk the Chain: stepping stones from protactinium to lead\": 13 sheets of paper or card, marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1417,7 +1443,8 @@
      ],
      "think": "Why does a dating result always come with a range, such as '5,000 years, give or take a few hundred'?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Old Is the Pile? Dating with squares\": 64 squares from the first test, shoebox lid, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1488,7 +1515,8 @@
      "parent": "Do not taste, sniff or pick up soil or sand for this. The map is only a drawing.",
      "think": "We live inside a gentle rain of radiation. What do you think a body has learnt to do about it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Radiation Map: where is natural radiation in a normal day?\": sheet of paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1610,7 +1638,8 @@
      "parent": "There is no right answer to the debate. The aim is to say each side fairly. Real people disagree, among them physicists, doctors and the fishing families of Tamil Nadu.",
      "think": "Can a thing be good or bad, or only the way it is used? How would you decide?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Reactor Debate: four days to hear every side\": paper and pencils, notebook, grown-up or friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1700,7 +1729,8 @@
     "Model a different job, such as a smoke alarm that must last for years, and choose a half-life for it.",
     "Draw a cartoon of a patient and a short-lived tracer to explain your choice to a younger child."
    ],
-   "your_turn": "Pick another job for an isotope, such as dating a rock or a smoke alarm, and say what half-life it needs. There is more than one good answer."
+   "your_turn": "Pick another job for an isotope, such as dating a rock or a smoke alarm, and say what half-life it needs. There is more than one good answer.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hospital's Choice: pick a tracer by its half-life\": 64 squares, paper and a pencil, shoebox lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

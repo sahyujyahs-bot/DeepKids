@@ -134,7 +134,8 @@
       "n": 10
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Ten and some more: the numbers from 11 to 19",
@@ -170,7 +171,8 @@
       "n": 6
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Counting in tens",
@@ -200,7 +202,8 @@
     "max": 90,
     "step": 10,
     "title": "Counting in tens"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Two digits: tens on the left, ones on the right",
@@ -236,7 +239,8 @@
       "4"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Zero means no loose ones",
@@ -284,7 +288,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "12 and 21: the same digits, different numbers",
@@ -332,7 +337,11 @@
       "n": 1
      }
     ]
-   }
+   },
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Nine loose and one more: a new ten",
@@ -373,7 +382,8 @@
       "more": 1
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Why ten? People chose it",
@@ -413,7 +423,8 @@
       "n": 12
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Other living beings keep track of amounts too",
@@ -442,7 +453,8 @@
     "max": 10,
     "step": 1,
     "title": "The ants' walk to food: 10 metres"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: ten tens make one hundred",
@@ -480,7 +492,8 @@
       "0"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2935,7 +2948,8 @@
     "15",
     "51",
     "They are equal"
-   ]
+   ],
+   "card": 6
   },
   {
    "t": "truefalse",

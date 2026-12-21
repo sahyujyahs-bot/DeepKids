@@ -1,0 +1,4 @@
+{"unit": "sci.the-very-small.nucleus.L5", "ops": [
+{"op":"set","path":"videos.1","value":{"title":"How Nuclear Reactors Control Power | Control Rods and Moderators","channel":"Quick Why","mins":5,"youtube":"x6IQkjmLl-Y","why":"To see how a reactor's fuel, moderator and control rods keep the chain of splitting steady."}},
+{"op":"set","path":"videos.2","value":{"title":"How does a PET scan work? | Nuclear medicine","channel":"Dr. Paulien Moyaert","mins":5,"youtube":"TresR2wSw40","why":"To see how a short-lived tracer inside the body is used to find the spot where its signal comes from."}}
+]}

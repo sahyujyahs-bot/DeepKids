@@ -1,0 +1,37 @@
+{
+ "unit": "sci.seeds-and-life-cycles.seed-dispersal.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Ants throw the seed away. Some larger animals bury seeds on purpose, to eat later. Squirrels, rats and birds of the crow family hide nuts and large seeds one by one in soil or under leaves. One Eurasian jay may hide more than a thousand acorns in a year. The animal returns for most of them. Some are never collected. Those seeds are already buried at a good depth, away from the parent. So the same animal is an eater of seeds and a planter of seeds. Which one the animal is for a given tree depends on how many buried seeds are left."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Stephen Hubbell's own words on how much the Janzen-Connell effect explains (his 2001 neutral theory, which puts chance first, is confirmed; one lookup found nothing on this effect).",
+    "Tridax, erukku and silk cotton seeds carried on hairs (not looked up; the dandelion study of 2018 and the tufts closing in damp air are confirmed).",
+    "Splash-cup plants (one lookup found nothing). Rhizophora, the two coconut groups and the 1941 coconut test are confirmed.",
+    "Seeds passing through birds in about an hour (not looked up; hornbills ranging over kilometres, Datta's work and the Nyishi nest protectors since 2011 are confirmed).",
+    "Henry Howe as a critic of Janzen and Martin: one search found only that Howe challenged ideas of fruit and animal co-evolution in 1984. Elephants eating chalta is confirmed.",
+    "Nayuruvi and cocklebur burs (not looked up).",
+    "A Eurasian jay's acorns: one source says more than a thousand a year, and the text now says so. Rats and squirrels burying seeds in Indian forests, and Stephen Vander Wall's findings, were not looked up.",
+    "Rubber, green gram, black gram, sesame and Ruellia pods (balsam and castor are confirmed).",
+    "Pine cone scales and wild oat bristles moving with dampness, and building vents that copy them (one lookup failed).",
+    "Tomato, cashew, guava and papaya reaching India after 1498 CE (chilli and potato with the Portuguese are confirmed, as are Parthenium first seen at Pune in 1955, Fuller's one to two thousand years, and Pollan 2001).",
+    "Fruit colour patterns for bird and mammal dispersal (not looked up; the assisted migration debate since 2007 is confirmed).",
+    "Chandogya Upanishad 6.12 and Tao Te Ching 64: needs a reader of the text (Matthew 13:3 to 8 is confirmed). Dawkins 1976 was not looked up.",
+    "Story: the male bringing many fruits in one visit, seedlings under nests, Kadar nest watchers near Valparai, and DNA matching of seedlings (the sealed nest and the diet of figs and wild nutmeg are confirmed).",
+    "Home trial: paper helicopter fall time about twice that of a crumpled ball of the same weight from reach height.",
+    "Home trial: crowded moong seedlings growing thinner, paler and leaning compared with spaced seedlings within six days.",
+    "Home trial: coconut husk and dry coconut floating, and dry rajma and chana sinking."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 7 confirmed, 0 corrected, 1 softened, 16 left, most of them confirmed in part. Confirmed in full: groundnut pegs, orchid seeds and vanilla, elaiosomes, the dodo tree story, Reid 1899 and Clark 1998, the plant mind debate and the touch-me-not test, and Darwin's 82 plants from mud on a partridge's leg. Softened: a jay is now said to hide more than a thousand acorns in a year."
+  }
+ ]
+}

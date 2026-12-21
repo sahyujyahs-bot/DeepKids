@@ -86,7 +86,7 @@
    "term": "Niche",
    "meaning": "A niche is one way of making a living in one kind of place. It covers what a species eats, where they live and when they are active.",
    "example": "Eating leaves from the tops of tall trees is a niche. Giraffes fill that niche in Africa today. Long-necked dinosaurs filled a niche like that once.",
-   "art": "A giraffe eating from a treetop, with a faint outline of a long-necked dinosaur doing the same behind."
+   "art": "A giraffe eating from a treetop, with a faint outline of a long-necked dinosaur doing the same behind her. Labels: giraffe today, dinosaur long ago."
   },
   {
    "term": "Recovery",
@@ -131,7 +131,8 @@
     "Our own species, Homo sapiens, is about 300,000 years old. That is young for a species."
    ],
    "perspectives": [],
-   "art": "A branching bush drawn sideways, with most twigs ending in a small cross and a few reaching the right edge."
+   "art": "A branching bush drawn sideways, with most twigs ending in a small cross and a few reaching the right edge.",
+   "tier": "req"
   },
   {
    "concept": "Mass extinctions: the five great ones",
@@ -146,7 +147,8 @@
     "End of the Cretaceous, about 66 million years ago. An asteroid struck, and the Deccan volcanoes were erupting. About 3 out of 4 species ended."
    ],
    "perspectives": [],
-   "art": "A line graph of the number of kinds of sea animals over 540 million years, rising overall with five sharp dips marked by small red arrows."
+   "art": "A line graph of the number of kinds of sea animals over 540 million years, rising overall with five sharp dips marked by small red arrows.",
+   "tier": "req"
   },
   {
    "concept": "The worst one: the end of the Permian",
@@ -159,7 +161,8 @@
     "Sea life took about 10 million years to become rich again. Land animals with backbones took even longer."
    ],
    "perspectives": [],
-   "art": "A dry, cracked plain under a hazy orange sky, with a stout tusked animal the size of a pig digging at the foot of a dead tree."
+   "art": "A dry, cracked plain under a hazy orange sky, with a stout tusked animal the size of a pig digging at the foot of a dead tree.",
+   "tier": "req"
   },
   {
    "concept": "The end of the Cretaceous: the asteroid and the Deccan volcanoes",
@@ -185,7 +188,8 @@
      "explanation": "The eruptions had already put life under strain, and the asteroid then did most of the killing. Many scientists think both mattered and still argue about the shares."
     }
    ],
-   "art": "A split picture: on the left a glowing streak falling towards a blue sea, on the right long cracks in dark ground pouring out red lava under a smoky sky."
+   "art": "A split picture: on the left a glowing streak falling towards a blue sea, on the right long cracks in dark ground pouring out red lava under a smoky sky.",
+   "tier": "req"
   },
   {
    "concept": "Who lived through the asteroid strike, and why",
@@ -199,7 +203,8 @@
     "The first plants to cover the bare ground were ferns. Fern spores are so common in the rock just above the clay layer that scientists call it the fern spike."
    ],
    "perspectives": [],
-   "art": "A dark, smoky forest floor with fallen trunks, where a small furry mammal looks out of a burrow, a millipede crosses a dead leaf and fern shoots uncurl."
+   "art": "A dark, smoky forest floor with fallen trunks, where a small furry mammal looks out of a burrow, a millipede crosses a dead leaf and fern shoots uncurl.",
+   "tier": "rec"
   },
   {
    "concept": "Recovery: how a nearly empty world fills up again",
@@ -213,7 +218,8 @@
     "Some groups survive a mass extinction and then fade away in the next few million years. Scientists call such a group a 'dead clade walking'. A clade is one branch of the family tree of life."
    ],
    "perspectives": [],
-   "art": "Three panels left to right: a grey plain with ferns and one rat-sized mammal, then young forest with a raccoon-sized mammal, then tall forest with a calf-sized mammal."
+   "art": "Three panels left to right: a grey plain with ferns and one rat-sized mammal, then young forest with a raccoon-sized mammal, then tall forest with a calf-sized mammal.",
+   "tier": "rec"
   },
   {
    "concept": "The last fossil is not the last animal",
@@ -226,7 +232,8 @@
     "The fix is to search more rock, in more places, and to use maths to estimate the likely gap."
    ],
    "perspectives": [],
-   "art": "A cliff of twenty layers with a red line at the top, and five columns of fossil symbols that stop at different heights below the line."
+   "art": "A cliff of twenty layers with a red line at the top, and five columns of fossil symbols that stop at different heights below the line.",
+   "tier": "rec"
   },
   {
    "concept": "Lost and found: Lazarus species",
@@ -239,7 +246,8 @@
     "The dodo is not a Lazarus species. People have searched the small island of Mauritius for more than 300 years. In about 1625, the Mughal court painter Ustad Mansur painted a living dodo. That painting is among the best pictures we have of the bird. DNA from a museum dodo shows that the Nicobar pigeon of India's Nicobar Islands is the closest living relative."
    ],
    "perspectives": [],
-   "art": "A woman in 1930s clothes on a fishing dock lifting a pile of small sharks to show a large blue fish with fleshy fins underneath."
+   "art": "A woman in 1930s clothes on a fishing dock lifting a pile of small sharks to show a large blue fish with fleshy fins underneath.",
+   "tier": "opt"
   },
   {
    "concept": "Extinction today: measuring the rate",
@@ -252,7 +260,8 @@
     "Most of the millions of species on Earth have never been checked. Most insects have not even been named."
    ],
    "perspectives": [],
-   "art": "Two bars side by side on a notebook page: a very short bar labelled 'normal' and a bar about fifty times taller labelled 'since 1900'."
+   "art": "Two bars side by side on a notebook page: a very short bar labelled 'normal' and a bar about fifty times taller labelled 'since 1900'.",
+   "tier": "rec"
   },
   {
    "concept": "Are we in a sixth mass extinction?",
@@ -277,7 +286,8 @@
      "explanation": "The fossil record mostly shows sea animals with shells, counted over millions of years. Today's counts are mostly of birds and mammals over a few hundred years. The two are hard to compare fairly."
     }
    ],
-   "art": "A staircase going down with five deep steps labelled with ancient dates, and a sixth step only just begun, with people standing at its edge holding it up."
+   "art": "A staircase going down with five deep steps labelled with ancient dates, and a sixth step only just begun, with people standing at its edge holding it up.",
+   "tier": "rec"
   },
   {
    "concept": "If life's history ran again, would the same beings appear?",
@@ -298,7 +308,8 @@
      "explanation": "There are only so many good ways to make a living. Eyes, wings and large brains have arisen many times, so something like them would arise again."
     }
    ],
-   "art": "Two branching trees growing from the same seed, the same height but with their branches going different ways."
+   "art": "Two branching trees growing from the same seed, the same height but with their branches going different ways.",
+   "tier": "opt"
   },
   {
    "concept": "Following the idea further: atoms, the sky and what nobody knows",
@@ -310,7 +321,8 @@
     "Soda water turns blue litmus paper red, because dissolved carbon dioxide makes carbonic acid."
    ],
    "perspectives": [],
-   "art": "A zoom from a carbon dioxide molecule beside a water molecule, out to a sea snail shell, out to the Earth with a small rock passing by."
+   "art": "A zoom from a carbon dioxide molecule beside a water molecule, out to a sea snail shell, out to the Earth with a small rock passing by.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -456,7 +468,7 @@
   ],
   "art": [
    "A young woman in a 1930s dress answering a wall telephone in a small museum room, with fossil bones laid out on a table behind her.",
-   "A heap of small sharks and rays on the wooden deck of a fishing boat, with one blue fin showing underneath.",
+   "A heap of small sharks and rays on the wooden deck of a fishing boat, with one blue fin showing underneath. A coil of rope lies beside it.",
    "A large mauve-blue fish with white flecks, armoured scales and four fins on fleshy stalks, lying on the deck beside a kneeling woman.",
    "A taxi driver and the woman lifting the big fish, wrapped in sacking, into the back seat of an old taxi.",
    "The woman at a desk at night, drawing a careful sketch of the fish by lamplight, with an envelope beside her.",
@@ -510,7 +522,11 @@
       },
       {
        "f": "Many reef builders and many armoured fishes ended.",
-       "b": "Late Devonian. The warm shallow seas lost the most species."
+       "b": "Late Devonian. The warm shallow seas lost the most species.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "This one happened about 252 million years ago. It is the worst of all.",
@@ -522,7 +538,11 @@
       },
       {
        "f": "The trilobites ended for ever.",
-       "b": "End of the Permian. Trilobites had lived in the sea for about 270 million years."
+       "b": "End of the Permian. Trilobites had lived in the sea for about 270 million years.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Afterwards, a pig-sized plant-eater named Lystrosaurus was the most common land animal with a backbone. Their fossils lie in the Damodar valley.",
@@ -554,7 +574,11 @@
       },
       {
        "f": "The ammonites and the big dinosaurs ended.",
-       "b": "End of the Cretaceous. Birds, who are small dinosaurs, lived on."
+       "b": "End of the Cretaceous. Birds, who are small dinosaurs, lived on.",
+       "img": {
+        "src": "media/cards/fossils-and-extinction-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crater lies buried in Mexico, and lava of the same age covers much of Maharashtra.",
@@ -1019,7 +1043,8 @@
      "think": "If you ran this world a hundred times, in how many would the mammals end with the most squares?",
      "context": "This is the last step of the Empty Board Test. You say what your two runs show about how a world refills after a mass extinction."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Empty Board Test: after a mass extinction, who fills the world again?\": sheets of plain paper, pencil, coin, die. If you have none. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1210,7 +1235,8 @@
      "think": "Is the first fossil of a species the first animal of that species? What would the die say?",
      "context": "This is the last step of the Last Fossil Test. You say what your cliffs show about reading the end of a species from fossils."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Last Fossil Test: if five species died on the same day, would the rocks show it?\": sheet of plain or ruled paper, pencil, die. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1303,7 +1329,8 @@
      "parent": "Good questions to hear: Did they all die at once? Who was the first? Will we end too? The unit takes up each of these.",
      "context": "This is the last step of the Hundred Squares. You ask why the world is still full of life if nearly every species ends."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hundred Squares: how many of all the species that ever lived are alive today?\": page from a squared maths notebook, pencil and one colour pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1402,7 +1429,8 @@
      "parent": "Things to notice: the gaps are uneven, so extinctions do not come on a timetable. Trilobites crossed two red lines. Ammonites crossed three. Mammals and big dinosaurs began at almost the same time.",
      "context": "This is the last step of Five Marks on a Paper Road. You read the finished strip and say what you notice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Marks on a Paper Road: a time line of the mass extinctions\": sheet of A4 paper, sticky tape or glue, ruler of 30 centimetres, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1496,7 +1524,8 @@
      },
      "context": "This is the last step of Three Rules for Survival. You compare each rule's guesses with what really happened and count how often each rule was right."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Rules for Survival: test them against thirteen real cases\": sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1568,7 +1597,8 @@
      "parent": "A species found again is nearly always very rare. Finding one is the start of the work to protect them.",
      "context": "This is the last step of Gone, Gone From Here, or Found Again? You ask how anyone can be sure that a species is extinct."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gone, Gone From Here, or Found Again? Seven case files\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1650,7 +1680,8 @@
      "parent": "477 divided by 9 is 53. At 8 in each 100 years, 477 losses would take about 60 lots of 100 years, which is 6,000 years. 477 out of 40,000 is about 1 in 84. So the rate is far above normal, and most species are still alive. Both facts matter. A mass extinction means about 3 in 4 gone. That is why some scientists say one has begun, and others say it can still be prevented.",
      "context": "This is the last step of Fifty Times Faster. You compare the real losses with the normal number, and work out what the difference means."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fifty Times Faster: work out today's extinction rate on squared paper\": page from a squared maths notebook, pencil and two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1836,7 +1867,8 @@
      "parent": "Most of the dry seeds should have sprouted, as if nothing had happened. The pale seedlings should be turning green. This is why the first plants after the strike grew from spores and seeds, and why animals who could eat seeds had food.",
      "context": "This is day 8, the last day of the Dark Week. You see which group came through the dark time, and what that says about the months after the asteroid strike."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dark Week: who gets through a time without sunlight?\": whole green moong seeds, small steel plates or bowls, pieces of clean cotton cloth, cardboard box with a lid, paper envelope or a twist of newspaper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1938,7 +1970,8 @@
      "parent": "One good plan can lose to luck in a single try. If there is time, run each plan twice. A real scientist searches the same layer in many cliffs and digs more rock from the layers just below the boundary.",
      "context": "This is the last step of the Thirty-Roll Search. You compare your own search plan with the equal plan and explain the difference."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Thirty-Roll Search: plan a fossil hunt that gets closest to the truth\": die, paper, your results from the Last Fossil Test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

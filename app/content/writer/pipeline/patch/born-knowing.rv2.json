@@ -1,0 +1,15 @@
+{
+ "unit": "sci.animal-behaviour.born-knowing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify.2",
+   "value": "New in the rewrite, written from memory: Laland and colleagues 2011 on proximate and ultimate causes; Lord and colleagues (2020, online 2019; the card now says 2020) on the farm foxes' fur-farm origin; Kandel's Aplysia habituation and the 2000 Nobel Prize; Gagliano 2014 touch-me-not plants (response kept about a month later); Mampe 2009 had 60 newborns; great tit lines selected over four generations; about 20,000 human genes; a calf stands within about an hour; Goren's cards moved past babies minutes old; Schleidt's turkey chicks and the rarely shown circle; koel males call most in the breeding season as day length changes hormone levels."
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Sonnet review 12 Dec 2026: 'dummy' changed to 'pacifier'; 'lean' changed to 'starting guess' in the game and worksheets; the game question 'not a cat yet' was replaced; one worksheet item that repeated a maths problem was changed to 9 of 30. The picture on card 4 (field and dosa batter) says 'a warm spot', so the card keeps those words."
+  }
+ ]
+}

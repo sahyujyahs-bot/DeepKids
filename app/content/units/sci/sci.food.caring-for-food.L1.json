@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only says what the words 'wasted food' mean in this lesson. A later card asks if the word 'waste' always fits.",
    "art": "A plate with three spoons of rice beside a big pot filled by ninety spoons, with an arrow from one to the other.",
-   "context": "This card says what wasted food is, and shows how small leftovers add up."
+   "context": "This card says what wasted food is, and shows how small leftovers add up.",
+   "tier": "req"
   },
   {
    "concept": "Many people worked to bring one plate of food to you",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "This is a plain account of the work behind a meal. People may count the helpers in different ways, but nobody doubts the work was done.",
    "art": "A row of six small pictures joined by arrows: a woman planting paddy, workers cutting it, a mill, a lorry, a shop and a cooking pot.",
-   "context": "This card follows one spoon of rice back to the people who grew, carried, sold and cooked it."
+   "context": "This card follows one spoon of rice back to the people who grew, carried, sold and cooked it.",
+   "tier": "req"
   },
   {
    "concept": "The Sun, the rain, the soil and many small living beings worked too",
@@ -78,7 +80,8 @@
     }
    ],
    "art": "A rice plant in a flooded field with the Sun above, rain falling, an earthworm in the mud and a bee near a pumpkin flower at the field's edge.",
-   "context": "This card shows that food needs helpers who are not people: the Sun, water, soil and other living beings."
+   "context": "This card shows that food needs helpers who are not people: the Sun, water, soil and other living beings.",
+   "tier": "req"
   },
   {
    "concept": "Take a little first, because your tummy answers more slowly than your eyes",
@@ -101,7 +104,8 @@
     }
    ],
    "art": "A child with a thought bubble from the eyes showing a big heap, and a slower thought bubble from the tummy showing a small heap and a clock.",
-   "context": "This card explains why taking a small helping first leaves less food on the plate."
+   "context": "This card explains why taking a small helping first leaves less food on the plate.",
+   "tier": "req"
   },
   {
    "concept": "People show respect for food in many ways",
@@ -132,7 +136,8 @@
     }
    ],
    "art": "Four small scenes: a child washing hands, people seated in rows at a langar, neighbours sharing plates at dusk, and a child saying thank you to a cook.",
-   "context": "This card shows what respect for food looks like, and how people in different places show it."
+   "context": "This card shows what respect for food looks like, and how people in different places show it.",
+   "tier": "rec"
   },
   {
    "concept": "Every home eats in its own way, and no way is better than another",
@@ -147,7 +152,8 @@
    "perspectives": [],
    "one_view": "This card describes how families really live. Every way of eating that keeps people fed and well deserves the same respect, so there is no second side to give.",
    "art": "A round table seen from above with many different plates: a banana leaf meal, a ragi ball, roti and dal, fish and rice, momos and a shop-bought packet meal.",
-   "context": "This card says that homes differ in food, customs and how much they cook, and that none of them is to be looked down on."
+   "context": "This card says that homes differ in food, customs and how much they cook, and that none of them is to be looked down on.",
+   "tier": "opt"
   },
   {
    "concept": "Clean leftover food can be eaten later, if a grown-up keeps it safely",
@@ -171,7 +177,8 @@
     }
    ],
    "art": "A covered steel dabba on a shelf beside a clay pot of rice soaking in water, and a pan with steam rising from it.",
-   "context": "This card says how leftover cooked food is kept safe, and shows new dishes that people make from it."
+   "context": "This card says how leftover cooked food is kept safe, and shows new dishes that people make from it.",
+   "tier": "req"
   },
   {
    "concept": "Extra food can be shared with people, with care and with respect",
@@ -186,7 +193,8 @@
    "perspectives": [],
    "one_view": "People everywhere share food. The only rules here are about safety and respect, and food-safety workers and communities agree on them.",
    "art": "A grown-up and a child at a neighbour's door holding a covered bowl, and the neighbour smiling and holding out another bowl in return.",
-   "context": "This card says how extra food can go to other people safely, without making anyone feel small."
+   "context": "This card says how extra food can go to other people safely, without making anyone feel small.",
+   "tier": "opt"
   },
   {
    "concept": "Some leftovers are safe for other animals, and some make them ill",
@@ -213,7 +221,8 @@
     }
    ],
    "art": "A sparrow and a crow at a small bowl of rice and a bowl of water on a ledge, and beside it a crossed-out plastic bag with food inside.",
-   "context": "This card says which leftovers can go to other animals, and why people disagree about feeding them."
+   "context": "This card says which leftovers can go to other animals, and why people disagree about feeding them.",
+   "tier": "rec"
   },
   {
    "concept": "Food in the bin goes to a dump, where it rots and makes a gas that heats the air",
@@ -227,7 +236,8 @@
    "perspectives": [],
    "one_view": "Scientists have measured methane rising from rubbish dumps many times, and they agree that methane traps heat. What is not settled is the amount of food wasted, which the next card takes up.",
    "art": "A rubbish lorry tipping bags onto a tall heap, with wavy lines of gas rising from the heap toward the Sun.",
-   "context": "This card follows wasted food from the bin to the dump, and says what happens to it there."
+   "context": "This card follows wasted food from the bin to the dump, and says what happens to it there.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody knows exactly how much food is wasted, but every count says it is a great deal",
@@ -249,7 +259,8 @@
     }
    ],
    "art": "Three spoons of rice with one crossed out, beside five spoons with one crossed out, and a question mark between them.",
-   "context": "This card shows that the amount of wasted food is an estimate, and that different teams get different numbers."
+   "context": "This card shows that the amount of wasted food is an estimate, and that different teams get different numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Food is also lost before it reaches any plate, and people long ago found ways to save it",
@@ -265,7 +276,8 @@
    "perspectives": [],
    "one_view": "That drying and salting keep food is tested and agreed. Card after card of kitchen knowledge and food science say the same thing.",
    "art": "A terrace with a white cloth covered in drying vadam and mango slices under the Sun, and jars of pickle on a shelf.",
-   "context": "This card shows that food is lost on the way to the plate too, and how drying and pickling save it."
+   "context": "This card shows that food is lost on the way to the plate too, and how drying and pickling save it.",
+   "tier": "opt"
   },
   {
    "concept": "Riddles, rhymes and songs are another way people care for food",
@@ -281,7 +293,8 @@
    "perspectives": [],
    "one_view": "This card teaches how to make a riddle and a rhyme. There is no debate here, only many songs.",
    "art": "A child holding up an idli behind their back while another child guesses, with music notes around a boiling Pongal pot.",
-   "context": "This card shows how to make a riddle or a rhyme about a food, and why people sing about food."
+   "context": "This card shows how to make a riddle or a rhyme about a food, and why people sing about food.",
+   "tier": "rec"
   },
   {
    "concept": "Is food that nobody ate always 'waste'? It depends on who is looking",
@@ -308,7 +321,8 @@
     }
    ],
    "art": "A banana peel shown three ways: in a compost pot with earthworms, under a tree with ants, and sealed in a plastic bag on a dump.",
-   "context": "This card asks if leftover food is always waste, and shows how peels and scraps go back to the soil."
+   "context": "This card asks if leftover food is always waste, and shows how peels and scraps go back to the soil.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -417,7 +431,7 @@
   ],
   "art": [
    "A girl on a mat with a banana leaf of sweet pongal, and one grain fallen beside the leaf.",
-   "A black ant carrying a grain of rice bigger than her head toward a crack in a wall.",
+   "A black ant carrying a grain of rice much bigger than her head along a wall toward a narrow crack, with other ants following in a line.",
    "A farmer's open hand holding one grain of paddy in a brown husk, with a green paddy field behind.",
    "A cow eating a banana leaf from a child's hands in a shed."
   ]
@@ -713,15 +727,27 @@
      "items": [
       {
        "f": "Dal in a covered pot, kept cool",
-       "b": "Next meal for people. A grown-up keeps it, heats it until it steams and eats it soon."
+       "b": "Next meal for people. A grown-up keeps it, heats it until it steams and eats it soon.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana peel",
-       "b": "Compost pot. Worms and tiny living beings turn peels into food for the soil."
+       "b": "Compost pot. Worms and tiny living beings turn peels into food for the soil.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yesterday's idlis, kept covered",
-       "b": "Next meal for people. A grown-up can make them into idli upma."
+       "b": "Next meal for people. A grown-up can make them into idli upma.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice left on a plate that someone ate from",
@@ -729,7 +755,11 @@
       },
       {
        "f": "A bowl of clean water on a ledge",
-       "b": "Animals, with a grown-up. Clean water in summer helps birds and street dogs."
+       "b": "Animals, with a grown-up. Clean water in summer helps birds and street dogs.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooked rice in an open pot, left in the hot kitchen all day",
@@ -741,15 +771,27 @@
       },
       {
        "f": "Used tea leaves, cooled",
-       "b": "Compost pot. Tea leaves feed the soil."
+       "b": "Compost pot. Tea leaves feed the soil.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spicy, salty curry left on a plate",
-       "b": "Not saved. Salty and spicy food is not good for street animals, and the plate was eaten from."
+       "b": "Not saved. Salty and spicy food is not good for street animals, and the plate was eaten from.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clean chapatis, covered and dry",
-       "b": "Next meal for people. A grown-up can tear them up and cook them with dal."
+       "b": "Next meal for people. A grown-up can tear them up and cook them with dal.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango peel, clean",
@@ -757,7 +799,11 @@
       },
       {
        "f": "Dal that smells sour or odd",
-       "b": "Not saved. If food smells or looks odd, nobody eats it."
+       "b": "Not saved. If food smells or looks odd, nobody eats it.",
+       "img": {
+        "src": "media/cards/caring-for-food-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -965,7 +1011,8 @@
       "why": "A small helping first is a test and a big heap first is a guess. Your slow tummy gets time to answer before you take more."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a steel plate with one small helping of rice and a steel spoon, three more plates in a row, a pencil and a sheet of paper for noting leftovers."
   }
  ],
  "activities": [
@@ -1052,7 +1099,8 @@
       "why": "Rice needs a farmer, rain, sun, a mill, a driver, a shopkeeper and a cook. If any one is missing, there is no meal."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with crayons and a pencil, one grain of rice or one roti on a plate, and drawn steps leading back to a field."
   },
   {
    "id": "a2",
@@ -1145,7 +1193,8 @@
      ],
      "parent": "Any tune is fine. Use a tune your family knows, or just clap the beat. Praise the try, not the perfect rhyme."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Riddles, Rhymes and a Clapping Song about Food\": paper and a pencil, your own hands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1216,7 +1265,8 @@
      "kid": "Hang up your card. Say your thank-you aloud once.",
      "think": "If you cannot meet a helper, how else can you thank them?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper made into a thank-you card with a drawn sun and a crayon, a pencil, ready to give to a helper."
   }
  ],
  "projects": [
@@ -1353,7 +1403,8 @@
       "why": "Peels are food for worms and tiny living beings. They turn the peel into food for the soil, which feeds new plants."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two small pieces of clean fruit peel, a small plate, a katori of soil from a plant pot, a spoon of water, a magnifying glass, paper and a pencil."
   }
  ],
  "challenges": [
@@ -1431,7 +1482,8 @@
      "kid": "Which plan left less? Which plan was kinder?",
      "think": "Is there a plan that works for every home, big or small?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Second-Helping Plan: feed ten children and waste almost nothing\": paper circles or torn paper as pretend rice, ten small paper plates or drawn circles, katori, paper cards and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

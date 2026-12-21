@@ -58,7 +58,8 @@
    ],
    "perspectives": [],
    "context": "This card names the five best-known senses and the body part for each.",
-   "art": "A girl eating a crispy dosa on a banana leaf, with five small labels pointing to her eyes, ears, nose, tongue and fingers."
+   "art": "A girl eating a crispy dosa on a banana leaf, with five small labels pointing to her eyes, ears, nose, tongue and fingers.",
+   "tier": "req"
   },
   {
    "concept": "Some senses reach far, some need touching",
@@ -72,7 +73,8 @@
    ],
    "perspectives": [],
    "context": "This card says which senses work from far away, and which need touching. In the Smell Steps test, you smelled the orange from a few steps away, but you could taste it only when it touched your tongue.",
-   "art": "A child on a balcony: wavy lines of light and sound coming from a crow far away, and a small cloud of smell coming from a kitchen window, while the child's other hand holds a mango to their mouth."
+   "art": "A child on a balcony: wavy lines of light and sound coming from a crow far away, and a small cloud of smell coming from a kitchen window, while the child's other hand holds a mango to their mouth.",
+   "tier": "req"
   },
   {
    "concept": "When you smell a thing, a little of it is in your nose",
@@ -86,7 +88,8 @@
    ],
    "perspectives": [],
    "context": "This card says what a smell really is.",
-   "art": "A peeled orange on a plate with tiny dots floating up from the peel and drifting towards a child's nose, with a big circle showing the dots going inside the nose."
+   "art": "A peeled orange on a plate with tiny dots floating up from the peel and drifting towards a child's nose, with a big circle showing the dots going inside the nose.",
+   "tier": "rec"
   },
   {
    "concept": "Every living being senses the world in their own way",
@@ -108,7 +111,13 @@
     }
    ],
    "context": "This card is about how other living beings sense. Scientists still argue about what each one feels.",
-   "art": "Four small scenes in a row: a dog sniffing a path, an ant touching a sugar grain with her feelers, a fly standing on a sweet, and a touch-me-not plant folding their leaves at a child's finger."
+   "art": "Four small scenes in a row: a dog sniffing a path, an ant touching a sugar grain with her feelers, a fly standing on a sweet, and a touch-me-not plant folding their leaves at a child's finger.",
+   "tier": "opt",
+   "quiz": [
+    8,
+    9,
+    11
+   ]
   }
  ],
  "agreed": [
@@ -242,11 +251,19 @@
      "items": [
       {
        "f": "A rainbow in the sky",
-       "b": "Eyes"
+       "b": "Eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker whistle",
-       "b": "Ears"
+       "b": "Ears",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jasmine flowers",
@@ -258,7 +275,11 @@
       },
       {
        "f": "A spoon of sugar in your mouth",
-       "b": "Tongue"
+       "b": "Tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A soft kitten",
@@ -278,23 +299,43 @@
       },
       {
        "f": "A hot cup of tea",
-       "b": "Skin, nose and tongue"
+       "b": "Skin, nose and tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rain on the window",
-       "b": "Ears and eyes"
+       "b": "Ears and eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lemon cut in half",
-       "b": "Eyes, nose and tongue"
+       "b": "Eyes, nose and tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rough coconut shell",
-       "b": "Skin and eyes"
+       "b": "Skin and eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A temple bell",
-       "b": "Ears"
+       "b": "Ears",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold water on your feet",
@@ -302,11 +343,19 @@
       },
       {
        "f": "Fresh dosa on the tawa",
-       "b": "Nose, ears and eyes"
+       "b": "Nose, ears and eyes",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bitter karela",
-       "b": "Tongue"
+       "b": "Tongue",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The smell of rain on hot ground",
@@ -314,7 +363,11 @@
       },
       {
        "f": "A mango",
-       "b": "All five best-known senses can tell you something"
+       "b": "All five best-known senses can tell you something",
+       "img": {
+        "src": "media/cards/five-senses-L1-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -403,11 +456,19 @@
       },
       {
        "f": "Tear a sheet of newspaper slowly.",
-       "b": "Tearing paper"
+       "b": "Tearing paper",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stir a spoon round inside a steel tumbler.",
-       "b": "A spoon in a tumbler"
+       "b": "A spoon in a tumbler",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shake a closed dabba with a little rice in it.",
@@ -419,7 +480,11 @@
       },
       {
        "f": "Close a door gently.",
-       "b": "A door closing"
+       "b": "A door closing",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brush your hair with a comb near the listener.",
@@ -427,15 +492,27 @@
       },
       {
        "f": "Bite into an apple or a carrot.",
-       "b": "Biting a fruit"
+       "b": "Biting a fruit",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Open and shut a zip on a bag.",
-       "b": "A zip"
+       "b": "A zip",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bounce a ball on the floor three times.",
-       "b": "A bouncing ball"
+       "b": "A bouncing ball",
+       "img": {
+        "src": "media/cards/five-senses-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rub your palms together fast.",
@@ -758,7 +835,8 @@
      },
      "think": "When you smell an orange, is a little bit of the orange inside your nose?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Smell Steps: how close must you come to smell an orange?\": orange, 2 steel plates, steel spoon, dupatta or soft cloth, piece of chalk, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -850,7 +928,8 @@
      },
      "parent": "For touch, many children point to their hands. Tell them that the skin all over the body feels touch, even the skin on their back and feet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Senses Tray: which body part told you?\": tray or a big steel plate, steel tumbler and a spoon, few curry leaves, small piece of jaggery or a pinch of sugar, cotton ball or a soft cloth, bright picture book or a coloured cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -948,7 +1027,8 @@
      },
      "parent": "Your eyes are not switched off in the dark. They need light coming from things to see them. With no light, there is nothing for them to catch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lights Out: which senses still work in the dark?\": room you can make dark, torch or a phone light, something with a smell, steel tumbler and a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1028,7 +1108,8 @@
       "why": "A cotton ball squashes when you press it, so it feels soft. A spoon and a stone are hard."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Touch Words: rough, smooth, soft, hard, warm, cold\": 6, steel tumbler of lukewarm water, dupatta or cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1108,7 +1189,8 @@
      }
     }
    ],
-   "safety": "Close the boxes tightly, with tape if needed, so nothing spills or goes into little mouths."
+   "safety": "Close the boxes tightly, with tape if needed, so nothing spills or goes into little mouths.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shaker Pairs: match them with your ears\": 6 small closed boxes or bottles that look the same, 2 spoons of rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1218,7 +1300,8 @@
       "why": "Jasmine has a strong sweet smell, so the nose page is a good fit. The eyes page could have them too, because jasmine is white and pretty."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Senses Book: one sense each day\": 3 sheets of paper, pencil or crayons, glue or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1310,7 +1393,8 @@
       "why": "A flashing light reaches the eyes, so it uses seeing. It works for someone who cannot hear."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Doorbell for a Neighbour Who Cannot Hear\": paper and crayons, string, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1746,7 +1830,8 @@
    ],
    "a": 1,
    "why": "An ant smells with the two feelers on her head. That is how ants follow a smell trail to food.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1758,7 +1843,8 @@
    ],
    "a": 2,
    "why": "The leaves fold right after a touch, so the plant sensed the touch and answered.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1782,7 +1868,8 @@
    ],
    "a": 0,
    "why": "If every round starts at the same line, a different number of steps means a different distance. That makes the test fair.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 4
   }
  ],
  "applications": [

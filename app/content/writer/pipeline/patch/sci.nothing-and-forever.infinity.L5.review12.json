@@ -1,0 +1,147 @@
+{
+ "unit": "sci.nothing-and-forever.infinity.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Imagine a lodge with a room for every counting number: room 1, room 2, room 3, without end. Every room has a guest. Late at night one more traveller arrives. In any real lodge the answer would be 'no rooms'. Here the manager makes an announcement. 'Each guest, please move to the room numbered one higher than your own.' The guest in room 1 goes to room 2. The guest in room 2 goes to room 3. The guest in room 500 goes to room 501. Every guest has a room to go to, because every number has a next number. Nobody is sent away, and no room is built. Room 1 is now empty, and the traveller takes it. The German mathematician David Hilbert told this story in 1924. He called the building a hotel. This lesson says lodge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "The walk goes 1/1, then 1/2 and 2/1, then 3/1 and 1/3, and onward. The fraction 2/2 is skipped, because 1/1 already has a place."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "He argued that the Jaina scholars were among the first to see that not all infinities are the same, an idea Europe reached only in the 1800s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "Other historians of mathematics"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Infinity also appears in adding. Cut a paper strip in half and lay one half down. Cut the remaining piece in half and lay one piece beside it. Go on. The pieces are one half, one quarter, one eighth, without end. Yet together they never grow longer than the one strip you began with. Endlessly many pieces make a finite total of 1. In Kerala, about 1400 CE, Madhava of Sangamagrama found a remarkable sum of this kind. Take 1, subtract one third, add one fifth, subtract one seventh, and go on. The total comes closer and closer to a quarter of pi. Later scholars of his school wrote the sums down, among them Nilakantha and Jyesthadeva. Europeans found the same sum more than 200 years later."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.who",
+   "value": "Other historians of mathematics"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Share 6 laddus among 2 children, and each gets 3. Now divide 6 by smaller and smaller numbers. Six divided by 1 is 6. Six divided by one tenth is 60. Six divided by one hundredth is 600. As the divider shrinks towards zero, the answer grows without limit. So what is 6 divided by zero itself? Indian mathematicians were the first known to write rules for it, because they were the first to treat zero as a number. Brahmagupta wrote in 628 CE that zero divided by zero is zero. Mahavira, in Karnataka about 850 CE, wrote that a number divided by zero stays unchanged. Bhaskara, about 1150 CE, called the result khahara, an endless quantity. Today none of these rules is kept. Division by zero is left undefined."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Abhay Ashtekar, an Indian-born physicist, and his co-workers"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "The story of the endless lodge was told in a lecture long before it reached the public."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "The historian Helge Kragh traced it to Hilbert's lecture of January 1924, where it was a hotel. The lecture notes were printed only in 2013. George Gamow's book of 1947 spread the story."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.5.why_open",
+   "value": "The sums appear in Kerala more than 200 years earlier, and there was contact through the port of Kochi. No document showing the knowledge being passed on has been found."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.0",
+   "value": "Shuffle the cards and place them face down. With 3 or 5 players, set the pencil card aside so 15 cards go round evenly."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.say",
+   "value": "Note the exact square where real grains gave up. A half kilo packet holds roughly 1,200 beans, so it should run out near square 11."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.do",
+   "value": "1. Count out one hundred grains and weigh them, or weigh them in a spoon and count how many fill it. 2. Work out the weight of the pile on square thirty-two. 3. Compare it with a sack of rice from the shop. No kitchen scale? Ask a shopkeeper to weigh one hundred beans for you."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Cross out any fraction equal to one you numbered already, such as two halves and two quarters, and skip it. Then say which number three fifths received."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "Where did the story of the endless lodge, which Hilbert called a hotel, come from?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "The physicist ____ put Hilbert's lodge story into a book in 1947."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "Hilbert published the lodge story himself."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Galileo, Two New Sciences, 1638: pairing numbers with squares and the words equal, greater, less failing for endless collections.",
+    "John Wallis introduced the sideways eight in 1655.",
+    "Cantor: rationals countable (1870s), uncountability of the reals (1874), diagonal argument (1891).",
+    "Cantor to Dedekind, 1877: 'I see it, but I do not believe it', about points of a line and a square.",
+    "Godel 1940 (continuum hypothesis cannot be disproved) and Cohen 1963 (cannot be proved); Cohen's Fields Medal 1966.",
+    "Godel believed the continuum hypothesis has a definite answer; Woodin (Harvard) works on stronger axioms.",
+    "Kronecker taught Cantor in Berlin and opposed completed infinite sets.",
+    "Hilbert argued for Emmy Noether to be allowed to teach in Gottingen.",
+    "Madhava: dates about 1350 to 1425 (MacTutor; other sources say about 1340), pi series credited via Nilakantha's Tantrasangraha and Jyesthadeva's Yuktibhasha.",
+    "Whether Kerala mathematics reached Europe is disputed, and the unit says so.",
+    "Euclid proved there is no last prime.",
+    "Aristotle's potential versus actual infinity.",
+    "Buddhist teaching that sets aside whether the world is endless (the arrow parable): paraphrase only, no text named.",
+    "Isha Upanishad peace prayer (purnam) as paraphrase, no verse number.",
+    "Jaina five kinds of infinity and the Anuyogadvara Sutra: MacTutor checked; 'about two thousand years' is approximate.",
+    "Bhaskara khahara passage: MacTutor wording checked; the Bijaganita verse number is left out.",
+    "Brahmagupta 628 CE rules on division by zero: MacTutor checked.",
+    "Hilbert's hotel lecture of January 1924, Nordheim's notes printed 2013, Gamow 1947: arXiv paper by Kragh checked.",
+    "Observable universe about 46 billion light years in radius; Planck found space flat within a small error.",
+    "George Ellis's view on untestable parts of the universe.",
+    "Planck's 1900 theory fixed the endless answer for the glow of hot objects.",
+    "Event Horizon Telescope image of M87 in 2019.",
+    "Videos: watch the Numberphile and Veritasium videos once for age 10 and for the counting-versus-uncountable wording; the Bhaskara video was dropped because its contents could not be checked.",
+    "Rajma pairing, the Diagonal Hunt and the 16-card game each take about the time written; try once at home.",
+    "New in the rewrite and written from memory: Dedekind's 1888 definition of an infinite set; Euclid's 'the whole is greater than the part' as a common notion.",
+    "Mahavira (Ganita Sara Sangraha, Karnataka, about 850 CE): a number divided by zero remains unchanged (MacTutor).",
+    "Brahmagupta gave no value for a number divided by zero beyond writing the fraction; zero divided by zero as zero.",
+    "Cantor's theorem on subsets in the 1891 paper; aleph-null; subsets of the counting numbers being the same size as the decimals.",
+    "Fraction 37/1000 lies on slanting line 1036 of the grid (37 + 1000 - 1).",
+    "Jaina example of a huge finite number found by filling pits with mustard seeds; Joseph's claim that the Jainas first saw that not all infinities are the same; Kim Plofker's cautions on reading later maths back, and on Kerala-to-Europe transmission.",
+    "Madhava's series for a quarter of pi, 'about 1400 CE', and the European rediscovery about 250 years later (Gregory 1671, Leibniz 1674).",
+    "Cohen's own leaning that the continuum hypothesis is false; Hamkins's multiverse view.",
+    "Planck 1900 and the infinite answer of the older theory for a hot object's glow.",
+    "Raychaudhuri's equation (1955, Kolkata) and its use in Penrose's 1965 theorem; Chandrasekhar's 1930 result and Eddington's rejection; Ashtekar's bounce (2006, with Pawlowski and Singh); Ashoke Sen as a string theorist.",
+    "Universe's age about 1,380 crore years; visible radius about 4,600 crore light years; Planck 2018 flatness to about half a percent; Luminet's finite wrapped-space proposal and searches.",
+    "Cantor's 1874 paper as the source for 'nearly all decimals are not fractions'.",
+    "A 25 kilogram sack of rice holding about ten lakh grains (at about 25 milligrams a grain).",
+    "Bhaskara's comparison of khahara with the unchanging Infinite: MacTutor wording was checked earlier; this rewrite paraphrases it again.",
+    "Lambert's 1761 proof that pi is not a fraction; pi computed to more than a lakh crore (a trillion) digits.",
+    "Ashtekar's birthplace is left out (Indian-born only). Kim Plofker is no longer named: the cautions on Jaina and Kerala priority are given as 'other historians of mathematics'.",
+    "Rajma packet: check that a half kilo packet runs out near square 11 of the Doubling Week (about 1,200 beans)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep parts rewritten 12 Dec 2026 for clear reading. The cards now run in this order: finite and infinite, infinity is not a number, pairing, the lodge, the bus (new), even numbers, a part matched with its whole (Dedekind, with Bhaskara's echo), fractions, what endless decimals are (new, split from the diagonal card), the diagonal trick (writes 5, or 6 for a 5, and says why), no biggest infinity (new), the Jaina sorting (new card, credited with its difference from Cantor stated), the continuum guess, endless sums (Madhava), dividing by zero (with Mahavira added and the 6, 60, 600 run), the hot-glow infinity (new, split out), singularities (expanded, with Raychaudhuri, Chandrasekhar, Ashtekar and Sen), the size of the universe, and views on whether infinity is real. 'All infinities are equal' is given only as a rejected claim. Written on paper and not yet tried at home. The main investigation is the Diagonal Hunt (e2), with pencil and paper only. Earlier source checks of 11 Dec 2026 stand for the items they covered. Full review 12 Dec 2026: the Jaina five kinds of infinity, Brahmagupta (zero divided by zero as zero) and Madhava (about 1400 CE) were checked against MacTutor; all quiz and worksheet keys were checked by hand and by program; the diagonal trick (5, or 6 for a 5) is right everywhere. Corrected: the word hotel now explained once (Hilbert's word, 'lodge' here); a fraction walk example that numbered 2/2; European rediscovery 'more than 200 years later'; two Jaina and Kerala attributions softened."
+  }
+ ]
+}

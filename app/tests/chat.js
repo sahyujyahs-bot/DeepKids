@@ -30,7 +30,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   });
   await p.waitForTimeout(500);
   const chatOpen = () => p.evaluate(() => !!document.getElementById("fxChat")?.open);
-  await p.click("#sheet .fxfab");
+  await p.click("#fxFab");
   await p.waitForTimeout(300);
   out.push(
     `AI locked: Plus page ${await p.evaluate(() => !!document.querySelector("#fxChat [data-cx=plus]"))} | AI chat box ${await p.evaluate(() => !!document.querySelector("#fxChat textarea"))}`,
@@ -38,7 +38,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   await p.click('#fxChat [data-cx="x"]');
   await p.waitForTimeout(300);
   await p.evaluate(() => (S.aiPlan = "on"));
-  await p.click("#sheet .fxfab");
+  await p.click("#fxFab");
   await p.waitForTimeout(300);
   out.push(`AI on: chat opened ${await chatOpen()}`);
   await p.click('#fxChat [data-cx="x"]');

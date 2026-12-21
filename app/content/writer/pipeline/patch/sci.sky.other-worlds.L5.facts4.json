@@ -1,0 +1,55 @@
+{
+ "unit": "sci.sky.other-worlds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.2",
+   "value": "Olympus Mons on Mars is a dead volcano about 22 kilometres high (some sources say 21), the tallest known on any planet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Mars has no magnetic field round the whole planet today. It had one once. In 1997 a spacecraft found patches of Mars's oldest rock strongly magnetised, like faded stripes. Those rocks formed while a field was on. Rocks younger than about 350 to 400 crore years show none (sources differ). Why did it stop? A field needs churning, and churning needs heat flowing out of the core. Every planet starts hot inside and loses heat through its surface. A small body has a great deal of surface for the amount of matter inside it, so it cools quickly. Mars has only about a tenth of the Earth's mass. Its inside cooled until the churning in its core stopped. Its great volcanoes went quiet for the same reason."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In March 2015 the MAVEN spacecraft was in orbit when a burst of solar particles struck Mars. The rate at which charged atoms left the planet rose sharply for the length of the storm. One model study of the same storm found about ten times."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "The Sun grows slowly brighter. In roughly 100 to 200 crore years (sources differ) it may be bright enough to start the runaway loop on the Earth, whatever people do."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "The Sun is slowly getting brighter. What may happen to the Earth in the next 100 to 200 crore years?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.q",
+   "value": "How was young Mars warm enough for rivers, when the young Sun was about three tenths dimmer than today?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation needs ice frozen the night before, so the plan must show that lead time. It uses only tap water at room temperature and a freezer: no hot water, no flame, no mains electricity handled by the child. A grown-up cuts the balloons off the ice with scissors. Wipe up spilt water so nobody slips, and keep balloon pieces away from children under 5. Use the melt water for plants afterwards. Never look at the Sun. The parts on the Earth's changing climate are stated factually, without fear and without false comfort. Living beings, including cyanobacteria and other microbes, are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined. Fact check 12 Dec 2026: about 28 items checked. Fine after a source check: MAVEN and Mangalyaan arrival dates (NASA, ISRO, Nature India), Hanle's CO2 flask station (IIA and a French laboratory). Worked by hand and by program: the ice-lump surface per millilitre (1.96 and 0.78), the 1.6 and 2.5 sphere ratios, the air-loss sum (about a seventh, not a tenth), the transit fractions, the escape-speed and pressure numbers. Corrected: an answer key (the carbon dioxide order: Mars's thin air still holds several times more than the Earth's, so the order is Earth, Mars, Venus), Mars's disc (6.8 cm, not 6.4), the Earth-transit fraction (about 1 in 11,900), the Moon's field claim, 'within two days' (three), Hansen's later view (now Goldblatt and Watson), four jokes where a lump, compass, thermometer or planet acted like a person. Also added: a seashell or limestone option for families who do not use eggs, a bin line for shell pieces, a rule that a game place holds one card, and 'should' in the deep-truth evidence. Second fact check (12 Dec 2026): 21 confirmed, 2 corrected, 1 softened, 11 left. Corrected: the 2001 sodium reading on HD 209458 b is now doubted (a later study did not find it), and Bruce Jakosky led MAVEN until 2021. Softened: Owen and Wu 'described' the size gap in 2013. Confirmed from sources: Foote 1856 read by Joseph Henry, Tyndall 1859, Venus 96.5 per cent and about 92 times, Venera 7 (23 minutes) and Venera 13 (127 minutes), ISRO's Venus mission (approved 18 September 2024, launch planned March 2028), Mangalyaan (24 September 2014, about 450 crore rupees, Harinath and Karidhal), K2-18 b (124 light-years, 2.6 widths, 8.6 masses, the disputed 2025 report), Madhusudhan's degree from IIT (BHU) Varanasi, TRAPPIST-1 b and c, WASP-39 b (2022, 700 light-years), Fulton 2017, YZ Ceti 2023, Jakosky and Edwards (7 per cent, NASA), Lovelock and Margulis 1974, Doolittle 1981, Dawkins 1982, Hansen 2009 and Goldblatt and Watson 2012. Facts confirmed 13 Dec 2026: 24 confirmed, 5 corrected, 9 open. Corrected: Olympus Mons (about 22 km, some sources say 21), the end of Mars's field (350 to 400 crore years, sources differ), the March 2015 storm (sharp rise; the tenfold figure is from a model study), the Sun's runaway greenhouse for the Earth (100 to 200 crore years, sources differ), and the young Sun (about 30 per cent dimmer, not a quarter). Confirmed from sources: 6,000 exoplanets (NASA, 17 September 2025), Way 2016 (up to 2 billion years of possible seas) and Turbet 2021, Mars Global Surveyor 1997, MAVEN's 100 grams a second, Leh 88 and cooker 120 degrees (worked by program: 88.4 and about 120), outer core from 2,889 km, a field older than 3.45 billion years, Walker, Hays and Kasting 1981, the Great Oxidation (2.46 to 2.43 billion years), Tyrrell 2020, carbon dioxide 280 then 432 ppm in 2026, LHS 3844 b, dimethyl sulphide in comet 67P (2024), HAT-P-11 b water, the last reversal (773,000 to 781,000 years), Mayer 1956, Mariner 2, Mariner 4, Mariner 9, Pioneer Venus, Thirukkural 20's disputed last word, Taittiriya 2.1's order of the elements."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Venus, Earth and Mars sizes and temperatures, sunlight at Venus about twice and at Mars under half the Earth's, and escape speeds 11.2, 10.4 and 5.0 km per second: standard figures; the NASA fact sheet page could not be fetched.",
+    "The later status of the 2020 phosphine report at Venus: not re-checked.",
+    "Mars lake and river features older than 300 crore years: no source read gave the age of the valley networks or deltas (a Jezero rim sample is at least 390 crore years).",
+    "Liquid water above 250 degrees at Venus's surface pressure: needs a steam table, not read.",
+    "Gunell and others 2018 (A&A): the paper could not be found by search or fetch this time.",
+    "Zubrin's and Sagan's positions on Mars: not searched.",
+    "'Snowball Earth' about 70 crore years ago: not found in the sources read.",
+    "Arrhenius 1918 (Venus as a swamp world) and Lowell's canals about 1900: not found in the sources read.",
+    "Expected results of the Small World Test with real balloons and tap water (melt times of about 5 to 15 minutes for the small lump and 2 to 6 times as long for the big one), and of the eggshell, seashell or limestone test (needs a home trial)."
+   ]
+  }
+ ]
+}

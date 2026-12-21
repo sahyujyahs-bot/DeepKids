@@ -226,6 +226,7 @@ function mergeIn(a, b) {
     snz: { ...(b.snz || {}), ...(a.snz || {}) },
     rem: { ...(b.rem || {}), ...(a.rem || {}) },
     parent: { ...keep(b.parent), ...keep(a.parent) },
+    tutor: mergeTutor(a.tutor, b.tutor),
   };
 }
 // wipes this log-in's family (plan, progress, classes, notes), so the welcome slides, sign-in and set-up can be tried afresh
@@ -288,6 +289,7 @@ function writeNow() {
   return p;
 }
 function save() {
+  _unitIdx = null;
   if (!ACC) return;
   lsSet(LSK(), JSON.stringify(S));
   if (!store) return;
@@ -295,6 +297,7 @@ function save() {
   saveTimer = setTimeout(writeNow, 600);
 }
 async function saveNow() {
+  _unitIdx = null;
   if (!ACC) return false;
   lsSet(LSK(), JSON.stringify(S));
   if (!store) return false;

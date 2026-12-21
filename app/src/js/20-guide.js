@@ -21,47 +21,63 @@ const GUIDE = {
       "drag",
     ],
     [".fxtoday", "This week", "Minutes learned this week, and the units your child is working on."],
+    [
+      ".uwbar",
+      "Start from what they love",
+      "Today is built from your child's interests. Tap here to see them and add more.",
+    ],
+    [
+      ".uw-unit",
+      "Today's picks",
+      "A unit for each of two interests. Below are a paper to read, a project and something new.",
+    ],
     [".morebtn", "For spare moments", "Jokes, games, experiments and reading, whenever you have a few minutes."],
     [
       "#nav",
-      "Four places",
-      "Today is the day. Plan is the week and what comes next. Progress shows how it's going. Library has every lesson and book.",
+      "Five places",
+      "Today is the day. Plan is the calendar and what comes next. Progress shows how it's going. Library has every lesson and book. Streams has things to make by hand.",
     ],
     [
       "#guideBtn",
       "Need help again?",
-      "Tap ? any time to see the tips for the screen you're on. Turn the walkthrough off in App settings (the ⚙️ at the top).",
+      "Tap ? any time to see the tips for the screen you're on. Turn the walkthrough off in Profile → App settings (your picture at the top). The bell next to it holds your reminders.",
     ],
-  ],
-  "week:days": [
-    [
-      ".segmain",
-      "Plan has seven tabs",
-      "Planner, Calendar, Up next, To finish, Shopping, Refresher and Plan settings. Each is explained when you open it.",
-    ],
-    [".card.dump", "Plan your days", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
-    [".fxfold", "To-dos and other plans", "Things to get ready for coming lessons, and your own to-dos."],
   ],
   "week:cal": [
-    ['[data-act="pv"]', "See any stretch of time", "Switch between a day, a week, a month or the whole year."],
+    ['[data-act="pv"]', "See any stretch of time", "Switch between a week, a month or the whole year."],
+    [".weeklist", "Calendar", "What is planned for each day. Tap a day to open it."],
   ],
-  "week:next": [
+  "week:days": [
+    [".plangrid", "Add to your plan", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
     [
       ".fxfold",
-      "Are we on track?",
-      "Whether this year's topics fit before the year ends, and this week's shopping for experiments and projects.",
+      "To-dos, and getting ready for lessons",
+      "Things to get ready for coming lessons, and your own to-dos.",
     ],
-    [
-      ".qtypes",
-      "What comes next",
-      "The order of lessons, projects and experiments in each subject. Drag to change it.",
-    ],
+  ],
+  "week:next": [
+    [".qtypes", "What comes next", "Lessons, projects, experiments and activities, each in the order they will come."],
+    [".qlist", "Change the order", "Drag a lesson up or down to do it sooner or later."],
   ],
   "week:finish": [
     [
-      "#finTry",
-      "Two lists",
-      "Keep going: started but not finished, including a quiz left half-way. Still to try: parts of finished lessons not started yet.",
+      ".qtypes",
+      "Started, not finished",
+      "Anything your child began and left half-way, a quiz too, waits here until it is done.",
+    ],
+  ],
+  "week:refresh": [
+    [
+      ".pagetop + .sec",
+      "The refresher",
+      "A few questions each day from units finished earlier, so they stay remembered. The same quiz shows on Today.",
+    ],
+  ],
+  "week:shop": [
+    [
+      ".pagetop + .sec",
+      "Shop once",
+      "Everything coming lessons need. Choose tomorrow, this week, this month or the year, then copy the list.",
     ],
   ],
   "week:family": [
@@ -71,51 +87,144 @@ const GUIDE = {
       "When lessons start, which subjects you do, your child's level, and how fast each subject goes.",
     ],
   ],
-  journey: [
+  "journey:overview": [
     [
-      ".segmain",
-      "Progress",
-      "How each subject is going, time spent, finished work with photos, and reports for a school.",
-    ],
-    [
-      ".skyt",
+      ".progrid",
       "Each subject",
-      "One star for each unit or chapter this year. A star lights up when it is done. Tap a subject to see them all.",
+      "How far each subject has come this year, and how that compares with school. Tap a subject to see every topic.",
     ],
   ],
-  library: [
+  "journey:time": [[".tiles", "Time spent learning", "Minutes and study days, by day, week or month."]],
+  "journey:life": [
     [
-      '[data-act="lt"]',
-      "The Library",
-      "Browse the syllabus, free resources, your own books (Home shelf), what's worth buying, and what to read and watch.",
+      ".pagetop + .sec",
+      "Learning from life",
+      "Write down something your child did, made or asked. Cooking, a trip, a big question: it all counts.",
     ],
+    ["label.drop", "Photos and files", "Keep pictures, videos and files of what your child made."],
+  ],
+  "journey:school": [
+    [
+      ".pagetop + .sec .row",
+      "A record for a school",
+      "A transcript of everything covered at home, to download or print.",
+    ],
+    [".exsec", "Entrance test", "Make a practice paper for the school your child is going to."],
+  ],
+  "library:topics": [
+    [".pagetop + .sec .card", "Search", "Search any topic, or browse every chapter below."],
     [
       ".card.fxnew",
       "Full DeepKids lessons",
       "Each unit is a whole lesson to scroll through: story, activities, games, worksheets and a quiz.",
     ],
   ],
+  "library:shelf": [
+    [
+      ".bkgrid",
+      "Book recommendations",
+      "Tap Want to read to keep a book for later, and Mark as read when you finish. You can unmark any time.",
+    ],
+  ],
+  "library:games": [
+    [
+      ".pzgrid",
+      "Play right here",
+      "Puzzles made from your child's units. Below are quick games that need only paper, and games to print.",
+    ],
+  ],
+  "library:research": [
+    [
+      ".rsgrid",
+      "Real research, made easy",
+      "What scientists found out, as cards a parent and child can read together.",
+    ],
+  ],
+  "library:have": [
+    [
+      ".pagetop + .sec .card",
+      "What you have at home",
+      "Add the books, games and kits you own. Each shows up on the day of the lesson it fits.",
+    ],
+  ],
+  "library:mine": [
+    [
+      ".card.r-you",
+      "Your own notes",
+      "Add a PDF or photos of pages. DeepKids reads them and puts each part with the matching lesson.",
+    ],
+  ],
+  stream: [[".strmlist", "Things to make by hand", "Origami, kolam, secret codes and more. Tap one to open it."]],
+};
+// Tips about a whole page (its tabs): shown with the first of its screens a parent sees, and whenever they tap ?
+const GUIDEPAGE = {
+  week: [
+    [".segmain", "Plan has four tabs", "Calendar, Lessons, Shopping and Settings."],
+    [
+      ".pagetop > .seg:not(.segmain)",
+      "The small switch",
+      "Some tabs hold more than one page. Calendar also has the Planner; Lessons has Up next, To finish and the Refresher.",
+    ],
+  ],
+  journey: [
+    [
+      ".segmain",
+      "Progress has four tabs",
+      "Overview is each subject. Time is the hours and everything finished. Skills and photos is skills, photos and files. School is the report for a school.",
+    ],
+  ],
+  library: [
+    [
+      ".segmain",
+      "The Library has four tabs",
+      "Knowledge Base (lessons, games, research papers, lenses and what you have hearted), HomeShelf (what you have at home, and your notes), Curated and Book Recommendations.",
+    ],
+    [".tabmenu", "See them all", "Tap the arrow for a list of all four tabs and what each holds."],
+    [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
+  ],
 };
 // the screen the parent is on, as a key of GUIDE
 function guideScreen() {
   if (!S.setup || ob || sheet.open || document.getElementById("fxDlg")?.open) return "";
-  if (tab === "week") return "week:" + seg("week");
+  if (tab === "week" || tab === "journey") return tab + ":" + seg(tab);
+  if (tab === "library") return "library:" + (ui.lt || "topics");
+  if (tab === "stream") return ui.strm || ui.strmOpen ? "" : "stream";
   return tab;
 }
-function guideSteps(key) {
-  return (GUIDE[key] || []).filter(([sel]) => document.querySelector(sel));
+const guidePage = (key) => key.split(":")[0];
+// the page's own tips come first when it is new to the parent (or they asked with ?); only parts on screen count
+function guideSteps(key, page = ui.guide ? ui.guide.page : !S.guide?.seen?.[guidePage(key)]) {
+  return [...((page && GUIDEPAGE[guidePage(key)]) || []), ...(GUIDE[key] || [])].filter(
+    ([sel]) => document.querySelector(sel)?.getClientRects().length,
+  );
 }
 // called after every render: shows the tips for a screen the parent hasn't seen yet
+// the walkthrough opens by itself only in a family's first three visits; the help button always opens it
+function visitNo() {
+  try {
+    if (!sessionStorage.getItem("dk-visit")) {
+      sessionStorage.setItem("dk-visit", "1");
+      S.visits = (S.visits || 0) + 1;
+      save();
+    } else if (!S.visits) {
+      S.visits = 1; // this visit began before the family's data was loaded
+      save();
+    }
+  } catch (x) {}
+  return S.visits || 1;
+}
 function guideCheck() {
+  if (visitNo() > 3) return;
   const key = guideScreen();
   if (!key || !(S.guide?.on ?? true) || S.guide?.seen?.[key] || ui.guide) return;
   if (guideSteps(key).length) setTimeout(() => guideStart(key, false), 300);
 }
 // manual: the parent tapped ?, so show the tips even if the walkthrough is off or this screen was seen
 function guideStart(key = guideScreen(), manual = true) {
-  if (!key || guideScreen() !== key || !guideSteps(key).length || ui.guide) return;
+  const page = manual || !S.guide?.seen?.[guidePage(key)];
+  if (!key || guideScreen() !== key || !guideSteps(key, page).length || ui.guide) return;
   if (!manual && (S.guide?.on === false || S.guide?.seen?.[key])) return;
-  ui.guide = { key, i: 0 };
+  ui.guide = { key, i: 0, page };
   guideShow();
 }
 let GUIDERO = null;
@@ -205,13 +314,13 @@ function guideEnd() {
   document.getElementById("guide")?.remove();
   ui.guide = null;
   if (key) {
-    S.guide = { on: S.guide?.on ?? true, seen: { ...(S.guide?.seen || {}), [key]: 1 } };
+    S.guide = { on: S.guide?.on ?? true, seen: { ...(S.guide?.seen || {}), [key]: 1, [guidePage(key)]: 1 } };
     save();
   }
 }
 function onGuideBtn() {
   sfx("tap");
-  if (!guideScreen() || !guideSteps(guideScreen()).length) return toast("No tips for this screen yet.");
+  if (!guideScreen() || !guideSteps(guideScreen(), true).length) return toast("No tips for this screen yet.");
   guideStart();
 }
 function guideToggle(on) {

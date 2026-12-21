@@ -1,0 +1,21 @@
+{
+"unit": "sci.energy.e-mc2.L5",
+"ops": [
+{
+"op": "set",
+"path": "quiz.1",
+"value": {
+"t": "mcq",
+"p": "A heater gives out 1,000 joules in one second. Dividing by c squared, which is 9 followed by 16 zeros, what mass goes with that energy?",
+"opts": [
+"About 11 trillionths of a gram",
+"About 11 billionths of a gram",
+"About 11 grams"
+],
+"a": 0,
+"why": "1,000 divided by 9 followed by 16 zeros is about 1.1 divided by 10 to the power 14 kilograms. In grams that is about 11 trillionths.",
+"outcome": 1
+}
+}
+]
+}

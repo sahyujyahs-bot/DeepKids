@@ -115,6 +115,10 @@
   "src": "media/img/sci.plants.water-transport.L3/intro.webp",
   "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.plants.water-transport.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.plants.water-transport.L3/setup.a1.0.webp",
   "drawn": true
@@ -257,6 +261,10 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.plants.water-transport.L3/setup.p1.2.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.plants.water-transport.L3/story.2.webp",
   "drawn": true
  },
  "summary": {

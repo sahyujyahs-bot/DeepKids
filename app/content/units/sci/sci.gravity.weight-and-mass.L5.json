@@ -132,7 +132,8 @@
     "An Apollo astronaut with suit and backpack had a mass of more than 150 kilograms. On the Moon he felt light, but he was still slow to start, stop and turn."
    ],
    "perspectives": [],
-   "art": "A school bag on a two-pan balance reading 3 kilograms on Earth and on the Moon, and the same bag on a spring scale showing a long stretch on Earth and a short stretch on the Moon."
+   "art": "A school bag on a two-pan balance reading 3 kilograms on Earth and on the Moon, and the same bag on a spring scale showing a long stretch on Earth and a short stretch on the Moon.",
+   "tier": "req"
   },
   {
    "concept": "Gravity pulls towards the centre of the Earth",
@@ -145,7 +146,8 @@
     "The Moon is 384,000 kilometres away, and the Earth's gravity still pulls it. That pull keeps the Moon in its orbit."
    ],
    "perspectives": [],
-   "art": "The Earth cut away to show its centre, with people standing in India and in Peru and an arrow from each pointing to the centre."
+   "art": "The Earth cut away to show its centre, with people standing in India and in Peru and an arrow from each pointing to the centre.",
+   "tier": "req"
   },
   {
    "concept": "Weight on the Moon and the planets",
@@ -158,7 +160,8 @@
     "A two-pan balance gives the same answer on every world, because it compares two masses. A spring scale does not, because it measures a pull."
    ],
    "perspectives": [],
-   "art": "A row of worlds from the Moon to Jupiter, each with the same child and a down arrow whose length matches the child's weight there."
+   "art": "A row of worlds from the Moon to Jupiter, each with the same child and a down arrow whose length matches the child's weight there.",
+   "tier": "req"
   },
   {
    "concept": "A bigger world does not always pull harder",
@@ -172,7 +175,8 @@
     "On a high mountain you are a little further from the Earth's centre. So you weigh very slightly less than at the seashore."
    ],
    "perspectives": [],
-   "art": "Saturn and the Earth drawn side by side to scale, with a long line from Saturn's centre to its cloud tops and a short line from the Earth's centre to its surface."
+   "art": "Saturn and the Earth drawn side by side to scale, with a long line from Saturn's centre to its cloud tops and a short line from the Earth's centre to its surface.",
+   "tier": "rec"
   },
   {
    "concept": "The normal force: the push of a surface",
@@ -185,7 +189,8 @@
     "A ball in mid-air touches no surface, so no normal force acts on it. Only gravity and the air act on the ball."
    ],
    "perspectives": [],
-   "art": "Three small drawings with a normal force arrow in each: a book on a level table, a book on a sloping board and a hand leaning on a wall."
+   "art": "Three small drawings with a normal force arrow in each: a book on a level table, a book on a sloping board and a hand leaning on a wall.",
+   "tier": "req"
   },
   {
    "concept": "How a surface pushes back by the right amount",
@@ -198,7 +203,8 @@
     "A thin shelf sags under a row of heavy books. A thick shelf sags too, by an amount too small to see."
    ],
    "perspectives": [],
-   "art": "A zoomed-in view of a table top under a tumbler, with rows of atoms drawn as balls joined by small springs, pressed slightly closer together under the tumbler."
+   "art": "A zoomed-in view of a table top under a tumbler, with rows of atoms drawn as balls joined by small springs, pressed slightly closer together under the tumbler.",
+   "tier": "opt"
   },
   {
    "concept": "The normal force is not always as big as the weight",
@@ -212,7 +218,8 @@
     "You hang from a bar with your feet off the floor. The floor's normal force on you is zero."
    ],
    "perspectives": [],
-   "art": "Four drawings of the same book: alone on a table, pressed by a hand, at the bottom of a pile and on a slope, each with a normal force arrow of a different length."
+   "art": "Four drawings of the same book: alone on a table, pressed by a hand, at the bottom of a pile and on a slope, each with a normal force arrow of a different length.",
+   "tier": "rec"
   },
   {
    "concept": "Applied forces",
@@ -225,7 +232,8 @@
     "A cricket ball flying to the boundary has two forces on it: gravity and air resistance. The bat's push ended when the ball left the bat."
    ],
    "perspectives": [],
-   "art": "A child pushing a younger child on a swing, with an arrow from the pushing hands, and the same swing a moment later with no hand and no arrow."
+   "art": "A child pushing a younger child on a swing, with an arrow from the pushing hands, and the same swing a moment later with no hand and no arrow.",
+   "tier": "rec"
   },
   {
    "concept": "Force diagrams and balanced forces",
@@ -238,7 +246,8 @@
     "A ball at the top of a throw has only one arrow, which is gravity pointing down. So the ball cannot stay there, and it starts to fall."
    ],
    "perspectives": [],
-   "art": "A notebook page with three neat force diagrams: a packet on a table, a packet lifted partly by a string and a bag held in a hand."
+   "art": "A notebook page with three neat force diagrams: a packet on a table, a packet lifted partly by a string and a bag held in a hand.",
+   "tier": "rec"
   },
   {
    "concept": "Loads are passed down, all the way into the Earth",
@@ -251,7 +260,8 @@
     "Small asteroids are lumpy, like potatoes. Their weight is too small to crush rock into a ball."
    ],
    "perspectives": [],
-   "art": "A cutaway drawing of a pile of books on a table in a flat, with arrows that grow longer level by level, down through the table legs, the floor, the pillars and into the ground."
+   "art": "A cutaway drawing of a pile of books on a table in a flat, with arrows that grow longer level by level, down through the table legs, the floor, the pillars and into the ground.",
+   "tier": "rec"
   },
   {
    "concept": "Worlds with nothing to stand on",
@@ -264,7 +274,8 @@
     "A person floating in a pool has weight, but the pool floor gives no normal force. The water holds the person up with upthrust."
    ],
    "perspectives": [],
-   "art": "A person-sized figure with a long down arrow and no up arrow, sinking through layers of Jupiter's clouds."
+   "art": "A person-sized figure with a long down arrow and no up arrow, sinking through layers of Jupiter's clouds.",
+   "tier": "opt"
   },
   {
    "concept": "Why does mass do two jobs?",
@@ -289,7 +300,8 @@
      "explanation": "Einstein's idea fits every test so far. But it has not been joined with the physics of the very small. So the match may yet fail at some very fine level."
     }
    ],
-   "art": "Two pendulums of the same length swinging side by side, one with a box of gold and one with a box of wheat."
+   "art": "Two pendulums of the same length swinging side by side, one with a box of gold and one with a box of wheat.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -650,31 +662,59 @@
      "items": [
       {
        "f": "Pluto",
-       "b": "0.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 18 newtons."
+       "b": "0.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 18 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Titan, a moon of Saturn",
-       "b": "1.4 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 42 newtons."
+       "b": "1.4 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 42 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon",
-       "b": "1.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 48 newtons."
+       "b": "1.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 48 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Io, a moon of Jupiter",
-       "b": "1.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 54 newtons."
+       "b": "1.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 54 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mars",
-       "b": "3.7 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 111 newtons."
+       "b": "3.7 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 111 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Venus",
-       "b": "8.9 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 267 newtons."
+       "b": "8.9 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 267 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Earth",
-       "b": "9.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 290 newtons."
+       "b": "9.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 290 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Saturn, at the cloud tops (a star: no solid ground)",
@@ -982,7 +1022,8 @@
      },
      "context": "This is the last step of the Dough Stack. Here you explain your results and draw the arrows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dough Stack: which level of a pile is pushed up the hardest?\": eight books or thick notebooks of about the same size, cup of atta and a little water, plain sheet of paper, 30 centimetre ruler with millimetre marks, kitchen scale in grams, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1184,7 +1225,8 @@
      },
      "context": "This is the last step of Lift, Press and Tilt. Here you explain your results and draw the forces."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift, Press and Tilt: does a scale always read the weight?\": kitchen scale that reads in grams, 1 kilogram packet of rice, about 60 centimetres of strong string or thick thread, chopping board, books, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1349,7 +1391,8 @@
      },
      "context": "This is the last step of the Spreading Square. Here you explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spreading Square: why does a pull get weaker with distance?\": phone torch, piece of thick card about 10 centimetres by 10 centimetres, squared paper or a squared notebook page, tape measure or a metre ruler, books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1486,7 +1529,8 @@
      },
      "context": "This is the last step of Be the Table. Here the table takes over from your hand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Table: feel the push that holds a book up\": four books or thick notebooks of about the same size, bed or a sofa, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1605,7 +1649,8 @@
      },
      "context": "This is the last step of Nine Worlds. Here you think about what the bars show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weigh Yourself on Nine Worlds\": bathroom scale that reads in kilograms, calculator, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1737,7 +1782,8 @@
      },
      "context": "This is the last step of Hit the Bottles. Here you explain what mass does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hit the Bottles: the same hit on a full and a nearly empty bottle\": 1 litre plastic bottle with its cap, water, broom handle or long stick, about 1 metre of string, tennis ball, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1867,7 +1913,8 @@
      },
      "context": "This is the last step of Arrows to Scale. Here you check that the forces balance."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Arrows to Scale: weigh it, then draw the forces\": kitchen scale in grams, 500 gram packet of rice or sugar, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1983,7 +2030,8 @@
      },
      "context": "This is the last step of Pull Detective. Here you use the sum to answer a new question."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pull Detective: work out the strength of gravity from mass and width\": calculator, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2112,7 +2160,8 @@
      "context": "This is day 3 of the Load on the Pillar. Here you compare the loads and draw the path of the load.",
      "wait": "Do this on day 3"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Load on the Pillar: how much weight does a ground-floor pillar carry?\": measuring tape or a long piece of string and a ruler, calculator, notebook and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2215,7 +2264,8 @@
      "parent": "The pattern 1, 2, 3 and 4 uses exactly 10 strips. Real buildings do the same in steel and concrete, and engineers also add a safety margin. If you changed the design, ask what you were trying to improve.",
      "context": "This is the last step of the Three-Storey Paper Tower. Here you design, build and test your own tower."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three-Storey Paper Tower: put the strength where the load is\": 6 sheets of A4 paper, stiff card from a cereal box, sticky tape and scissors, 3 equal loads, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2324,7 +2374,8 @@
      "parent": "The pack weighs only 50 newtons but has the mass of a 31 kilogram bag. Mass decides how hard it is to start moving or turn. Astronauts on the Moon found it easy to carry heavy things but hard to stop or turn them quickly.",
      "context": "This is the last step of the 50-Newton Pack. Here you think about what mass does when you move."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 50-Newton Pack: how much can you carry on each world?\": 5 bottles of 1 litre water, calculator, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

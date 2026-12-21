@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Open one sachet of fruit salt. Drop half a teaspoon into cold water from the fridge, and the same amount into warm water. The warm glass finishes fizzing long before the cold one. Why does warmth make the same powder hurry?",
-  "text": "The powder is the same in both glasses, and so is the water. Only the warmth is different, and the warm glass fizzes faster. Reactions are changes that make new substances, and you met fast and slow ones in Class 3. Now you find out how to change the speed. You will time the fizz, race browning apples, and test what stirring, crowding and powder do. Then you meet helpers called catalysts, which speed up a change and come out unchanged.",
+  "text": "The powder is the same in both glasses, and so is the water. Only the warmth is different, and the warm glass fizzes faster. Reactions are changes that make new substances, and you met fast and slow ones in Class 3. Now you find out how to change the speed. You also meet helpers called catalysts, which speed up a change and come out unchanged.",
   "art": "A hand holding a sachet of fruit salt over two glasses, one with a few lazy bubbles and one with a busy stream of bubbles."
  },
  "outcomes": [
@@ -24,20 +24,20 @@
  "terms": [
   {
    "term": "Reaction rate",
-   "meaning": "How fast a reaction goes. It is how much new substance forms in each second, minute or year.",
+   "meaning": "How fast a reaction goes. It is how much new substance forms, or how much old substance is used up, in each second, minute or year.",
    "example": "Fruit salt in warm water makes its bubbles in about 15 seconds. In cold water the same bubbles take much longer, so the rate is lower.",
    "art": "A stopwatch beside a glass of fizzing water with a few bubbles counted."
   },
   {
    "term": "Reactant",
    "meaning": "A substance that goes into a reaction and is used up as it changes.",
-   "example": "In fruit salt, the baking soda and the citric acid are the reactants. They meet in water and are used up.",
+   "example": "In fruit salt, the baking soda and the citric acid are the reactants. They meet in water and are used up. In symbols, 3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2: the two on the left are the reactants.",
    "art": "Two arrows pointing from a spoon of baking soda and a lemon into one glass."
   },
   {
    "term": "Product",
    "meaning": "A new substance that a reaction makes.",
-   "example": "The bubbles in a fizzing glass are carbon dioxide gas, a product of baking soda meeting citric acid.",
+   "example": "The bubbles in a fizzing glass are carbon dioxide gas, a product of baking soda meeting citric acid. Oxygen bubbles on a raw potato slice with peroxide are another: in 2 H2O2 → 2 H2O + O2, water and oxygen are the products.",
    "art": "An arrow leaving a glass with bubbles rising out of it."
   },
   {
@@ -79,7 +79,7 @@
   {
    "term": "Catalyst",
    "meaning": "A substance that makes one kind of reaction go faster and is not used up. It comes out of the reaction the same as it went in.",
-   "example": "The metal inside a car's exhaust pipe helps poisonous gas turn into safer gas, and the metal stays in the pipe for years.",
+   "example": "The metals inside a car's exhaust pipe help poisonous carbon monoxide turn into carbon dioxide, 2 CO + O2 → 2 CO2, and the metals stay in the pipe for years.",
    "art": "A small helper dot sitting between two reactant dots, with an arrow showing the same helper dot afterwards."
   },
   {
@@ -109,8 +109,32 @@
   {
    "term": "Rust",
    "meaning": "The orange-brown flaky substance that forms when iron slowly reacts with oxygen and water.",
-   "example": "A balcony grill in Chennai, near the sea, rusts faster than one in a dry town.",
+   "example": "A balcony grill in Chennai, near the sea, rusts faster than one in a dry town. Simply written, 4 Fe + 3 O2 → 2 Fe2O3: iron and oxygen make iron oxide.",
    "art": "An iron nail half covered with orange-brown rust, beside a bright new nail."
+  },
+  {
+   "term": "Electron shell",
+   "meaning": "A ring around the middle of an atom that holds electrons. The first shell holds 2, the next holds 8, and the third holds 8 for the first 20 atoms.",
+   "example": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
+   "art": "A sodium atom diagram: a small centre marked with a plus sign and three circles around it, holding 2, 8 and 1 dots. The circles are drawn as clear rings. Labels: 2, 8, 1."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny part in the middle of an atom that carries a plus charge. An atom has as many protons as electrons, so its charge is zero.",
+   "example": "Sodium has 11 protons in the middle and 11 electrons around it.",
+   "art": "A flat atom diagram: a small centre filled with plus signs, and minus dots in rings around it, as many dots as plus signs, such as sodium with 11 of each. Labels: PROTON, ELECTRON."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it has a charge. Losing electrons makes it plus, and gaining makes it minus.",
+   "example": "Sodium in baking soda is Na+, a sodium atom that gave away its one outer electron.",
+   "art": "A round sodium atom with a plus sign at its top right and a dot leaving from its outermost ring on an arrow, drifting away to the right. Labels: Na+, ELECTRON."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined by shared pairs of electrons, and moving as one piece.",
+   "example": "Water is a molecule of one oxygen atom and two hydrogen atoms. Oxygen in the air is a molecule of two oxygen atoms.",
+   "art": "A water molecule model: three round atoms joined by short bars, one big red oxygen ball and two small white hydrogen balls, in a bent boomerang shape. Labels: O, H, H."
   }
  ],
  "explanations": [
@@ -118,10 +142,10 @@
    "concept": "A reaction is a meeting of particles",
    "status": "defined",
    "definition": "A chemical reaction happens when particles of different substances meet and rearrange into new substances.",
-   "description": "Dry fruit salt can sit in a sachet for months. Its two powders, baking soda and citric acid, are side by side but locked in dry grains. Add water, and the powders dissolve. Their particles are now free to move and meet. When a baking soda particle meets a citric acid particle in the right way, they rearrange into new particles. One of the new substances is carbon dioxide gas, and that is the fizz. So a reaction is something that happens between substances, not inside one of them. If the particles never meet, nothing happens. So when we ask how fast a reaction goes, we are really asking how often the particles meet, and how well they meet.",
+   "description": "A chemical reaction happens when particles of different substances meet and rearrange into new substances. Dry fruit salt can sit in a sachet for months. Its two powders, baking soda and citric acid, are side by side but locked in dry grains. Add water, and the powders dissolve. Their particles are now free to move and meet. When a baking soda particle meets a citric acid particle in the right way, they rearrange into new particles. One of the new substances is carbon dioxide gas, and that is the fizz. In symbols: 3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2. Three baking soda units and one citric acid unit make a salt called sodium citrate, water and three units of carbon dioxide. So a reaction is something that happens between substances, not inside one of them. If the particles never meet, nothing happens. So when we ask how fast a reaction goes, we are really asking how often the particles meet, and how well they meet.",
    "examples": [
     "Dry fruit salt in a sachet does nothing. In water, it fizzes within seconds.",
-    "A steel grill in a dry cupboard rusts very slowly. On a wet balcony it rusts faster, because water and oxygen reach the iron.",
+    "A steel grill in a dry cupboard rusts very slowly. On a wet balcony it rusts faster, because water and oxygen reach the iron. In symbols, 4 Fe + 3 O2 → 2 Fe2O3 (a simple way to write rust): four iron atoms and three oxygen molecules make iron oxide.",
     "Dry baking soda and dry lime powder can sit together in a jar. Add a few drops of water and they fizz."
    ],
    "art": "Dry grains of two colours sitting still, then dissolved in water with dots of both colours moving and meeting, and a bubble forming.",
@@ -134,27 +158,240 @@
      "who": "Henry Eyring",
      "explanation": "In 1935 he added that particles in a bump form a brief, unstable joined state before turning into the new substances. This transition-state theory explains details that simple collisions cannot."
     }
+   ],
+   "tier": "req",
+   "more": [
+    "Every atom has a middle with protons, and the same number of electrons around it. The electrons sit in shells. The first shell holds 2, the next holds 8, and the third holds 8 for the first 20 atoms.",
+    {
+     "type": "atom",
+     "title": "Four atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, alone in the first shell."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, then 8, then 1 alone in the third shell."
+      }
+     ]
+    },
+    "Baking soda holds sodium as an ion. Sodium gave away its lone outer electron, so it has 11 protons and 10 electrons. That is a plus charge. Hydrogen in an acid can be an ion too, with its one electron gone.",
+    {
+     "type": "atom",
+     "title": "Two ions: sodium and hydrogen",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "11 protons, 10 electrons: 2 and 8. Its full outer shell has 8. The charge is plus 1."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "1 proton and no electrons. This is the plus ion of hydrogen, written H+."
+      }
+     ]
+    },
+    "The fizz gas is carbon dioxide, and the other new substance is water. Here are both, with each shared pair of electrons drawn as a bond.",
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water",
+     "say": "Water has two single bonds. Each shares one pair of electrons between oxygen and a hydrogen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "say": "Carbon dioxide has two double bonds. Each shares two pairs of electrons between carbon and an oxygen."
+    },
+    "The full fruit salt reaction has big pieces, so it is written in symbols below. The salt sodium citrate is a formula only.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2",
+       "say": "Soda and citric acid make a salt, water and gas. The atoms on the left and right match: 3 sodium, 6 carbon, 13 hydrogen, 16 oxygen."
+      }
+     ]
+    },
+    "Rust forms when iron meets oxygen in the air. The oxygen in the air is a molecule of two oxygen atoms sharing two pairs of electrons.",
+    {
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Oxygen, a molecule from the air",
+     "say": "Two oxygen atoms share two pairs of electrons in a double bond."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Four iron atoms and three oxygen molecules make two units of iron oxide, which is rust. Iron has 26 electrons, more than we draw, so this row is shown in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    }
    ]
   },
   {
-   "concept": "Reaction rate: how fast a change goes",
+   "concept": "Reaction rate",
    "status": "defined",
    "definition": "The rate of a reaction is how much new substance it makes, or how much old substance it uses up, in a given time.",
-   "description": "Chemists measure rate with a clock. They might time how long bubbles last, how much gas fills a balloon in a minute, or how quickly a colour fades. A reaction that makes a lot of product in a short time has a high rate. A reaction that takes a year to make a little rust has a low rate. Rates cover an enormous range. A spark in a cracker finishes in a thousandth of a second. A diamond turning into graphite is so slow that nobody has ever seen it happen. The same ideas work all the way along this range.",
+   "description": "The rate of a reaction is how much new substance it makes, or how much old substance it uses up, in a given time. Chemists measure rate with a clock. They might time how long bubbles last, how much gas fills a balloon in a minute, or how quickly a colour fades. A reaction that makes a lot of product in a short time has a high rate. A reaction that takes a year to make a little rust has a low rate. Rates cover an enormous range. A spark in a cracker finishes in a thousandth of a second. A diamond turning into graphite is so slow that nobody has ever seen it happen. The same ideas work all the way along this range.",
    "examples": [
     "Fruit salt in warm water has a high rate. The fizz is over in about 15 seconds.",
-    "An iron gate rusting has a low rate. You can see the change only after months.",
+    "An iron gate rusting has a low rate. You can see the change only after months. In symbols, 4 Fe + 3 O2 → 2 Fe2O3 makes iron oxide.",
     "A banana skin spotting has a middle rate. It takes a few days."
    ],
    "art": "A long line from 'a cracker bang' on the left to 'diamond becoming graphite' on the right, with a kitchen fizz and a rusting gate placed along it.",
    "perspectives": [],
-   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. Rate is a measuring rule, an amount of change divided by time, and every chemist uses it in exactly the same way."
+   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. Rate is a measuring rule, an amount of change divided by time, and every chemist uses it in exactly the same way.",
+   "tier": "req",
+   "more": [
+    "Rust shows a slow reaction. Iron meets the oxygen molecule, and the atoms rearrange into iron oxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust. Iron is past atom 20, so it is drawn in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    },
+    {
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Oxygen, a molecule from the air",
+     "say": "Two oxygen atoms share two pairs of electrons in a double bond."
+    }
+   ]
   },
   {
-   "concept": "A reaction starts fast and then slows down",
+   "concept": "Fast at first, then slower",
    "status": "defined",
    "definition": "In most reactions, the rate is highest at the start and falls steadily as the reactants get used up.",
-   "description": "Watch a glass of fruit salt. At first, the bubbles race up, because there are many fresh particles of both powders to meet. After some seconds, many have already reacted. There are fewer particles left to meet, so fewer bubbles rise each second. In the end, one of the reactants runs out and the fizz stops. If you draw the amount of product against time, you get a curve. It climbs steeply at the start, then bends over and flattens. A flat curve does not mean the reaction is boring. It means one of the reactants is used up.",
+   "description": "In most reactions, the rate is highest at the start and falls steadily as the reactants get used up. Watch a glass of fruit salt. At first, the bubbles race up, because there are many fresh particles of both powders to meet. After some seconds, many have already reacted. There are fewer particles left to meet, so fewer bubbles rise each second. In the end, one of the reactants runs out and the fizz stops. If you draw the amount of product against time, you get a curve. It climbs steeply at the start, then bends over and flattens. A flat curve does not mean the reaction is boring. It means one of the reactants is used up. Lime juice on baking soda shows the same thing: NaHCO3 + H+ → Na+ + H2O + CO2. Each baking soda unit uses one acid unit from the lime, so the fizz fades as either one runs low.",
    "examples": [
     "The bubbles in a glass of fruit salt are fiercest in the first few seconds.",
     "A tea bag colours the water fast at first, and then more slowly.",
@@ -170,17 +407,125 @@
      "who": "Boris Belousov",
      "explanation": "In the 1950s this Soviet chemist found a mixture whose colour kept swinging between yellow and clear, so its rate rose and fell. His work was doubted for years. Not every reaction just slows down."
     }
+   ],
+   "tier": "rec",
+   "more": [
+    "Lime juice holds an acid. An acid gives away hydrogen ions, written H+. This is a hydrogen atom that has lost its one electron.",
+    {
+     "type": "atom",
+     "title": "The hydrogen ion and the sodium ion",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "1 proton and no electrons: the plus ion of hydrogen, H+."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "11 protons and 10 electrons: 2 and 8. This is Na+, the sodium in baking soda."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + H^+ → Na^+ + H2O + CO2",
+       "say": "Baking soda meets a hydrogen ion from the acid. They make a sodium ion, water and carbon dioxide. Each side has 1 sodium, 2 hydrogen, 1 carbon and 3 oxygen."
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water, a product",
+     "say": "Each hydrogen shares one pair of electrons with oxygen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide, the fizz",
+     "say": "Carbon shares two pairs with each oxygen."
+    }
    ]
   },
   {
-   "concept": "Warmth speeds up almost every reaction",
+   "concept": "Warmth speeds things up",
    "status": "defined",
    "definition": "Raising the temperature makes particles move faster, so they meet more often and more forcefully, and the reaction goes faster.",
-   "description": "Temperature is a measure of how fast the particles in a thing are moving. In warm water they zoom around faster than in cold water. Faster particles bump into each other more often. They also bump harder, and a hard bump is more likely to rearrange them into something new. For many reactions near room temperature, a rise of about 10 degrees roughly doubles the rate. That is a rule of thumb, not an exact law. It is why milk goes off faster on a hot day, why a pressure cooker cooks dal quickly, and why a fridge keeps food fresh longer. Warmth is not magic. It just means more meetings, and stronger ones. Dissolving sugar is not a reaction, because no new substance forms, but the same idea of meetings helps explain why hot tea dissolves it faster.",
+   "description": "Raising the temperature makes particles move faster, so they meet more often and more forcefully, and the reaction goes faster. Temperature is a measure of how fast the particles in a thing are moving. In warm water they zoom around faster than in cold water. Faster particles bump into each other more often. They also bump harder, and a hard bump is more likely to rearrange them into something new. For many reactions near room temperature, a rise of about 10 degrees roughly doubles the rate. That is a rule of thumb, not an exact law. It is why milk goes off faster on a hot day, why a pressure cooker cooks dal quickly, and why a fridge keeps food fresh longer. Warmth is not magic. It just means more meetings, and stronger ones. Dissolving sugar is not a reaction, because no new substance forms, but the same idea of meetings helps explain why hot tea dissolves it faster.",
    "examples": [
     "A pressure cooker raises the cooking temperature above that of an open pot, so dal cooks in a fraction of the time.",
     "Milk turns sour much faster on a hot afternoon than in the fridge.",
-    "Sugar dissolves faster in hot tea than in cold water."
+    "Sugar dissolves faster in hot tea than in cold water.",
+    "Fruit salt in warm water finishes fizzing in seconds: 3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2 goes faster when the particles are warm."
    ],
    "art": "Two glasses of water with the same dots, short arrows on the dots in the cold glass and long arrows on the dots in the warm glass, with more bumps marked in the warm one.",
    "perspectives": [
@@ -192,13 +537,102 @@
      "who": "Biologists",
      "explanation": "Note that this fails for living things when heat goes too far. An enzyme, the helper protein in a cell, loses its shape in high heat and stops working. Past a point warmth slows a living reaction."
     }
+   ],
+   "tier": "req",
+   "more": [
+    "Warm particles move faster. Here is the reaction that goes faster in warm fruit salt, with the molecules it makes.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2",
+       "say": "Soda and citric acid make a salt, water and gas. Warmth only makes the meetings faster."
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water",
+     "say": "Two single bonds between oxygen and hydrogen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "say": "Two double bonds between carbon and oxygen."
+    }
    ]
   },
   {
-   "concept": "Stirring and moving: bringing fresh particles together",
+   "concept": "Stirring brings fresh particles",
    "status": "defined",
    "definition": "Stirring makes a reaction faster because it keeps carrying used-up particles away and bringing fresh ones to meet.",
-   "description": "In a still glass, the particles at the bottom of a lump of fruit salt meet only the water that happens to be next to them. After they react, that nearby water is full of the new substance, and new water is slow to arrive. A spoon swirls the water around, so fresh water keeps reaching the powder. Stirring does not make particles move faster. It brings new partners to the meeting. That is a different way to get the same result as warmth, which is more meetings per second.",
+   "description": "Stirring makes a reaction faster because it keeps carrying used-up particles away and bringing fresh ones to meet. In a still glass, the particles at the bottom of a lump of fruit salt meet only the water that happens to be next to them. After they react, that nearby water is full of the new substance, and new water is slow to arrive. A spoon swirls the water around, so fresh water keeps reaching the powder. Stirring does not make particles move faster. It brings new partners to the meeting. That is a different way to get the same result as warmth, which is more meetings per second. For fruit salt, the reaction 3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2 can only go on where unused powder touches fresh water.",
    "examples": [
     "Stirring the sugar in a tumbler of tea dissolves it faster.",
     "Stirring a pot of dal stops the dal at the bottom from burning, because fresh dal keeps moving to the hot bottom of the pot.",
@@ -214,13 +648,102 @@
      "who": "Chemical engineers",
      "explanation": "Find that in big factory tanks, how fast things mix is often the limit, more than the chemistry. They design the stirring and pumps as carefully as the recipe."
     }
+   ],
+   "tier": "req",
+   "more": [
+    "Stirring does not change the reaction. It changes how often fresh powder meets fresh water. Here is the reaction again, with its two gas and liquid molecules.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2",
+       "say": "Soda and citric acid make a salt, water and gas."
+      }
+     ]
+    },
+    {
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Water",
+     "say": "Two single bonds between oxygen and hydrogen."
+    },
+    {
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Carbon dioxide",
+     "say": "Two double bonds between carbon and oxygen."
+    }
    ]
   },
   {
-   "concept": "Smaller pieces mean more surface and faster reactions",
+   "concept": "Smaller pieces, more surface",
    "status": "defined",
    "definition": "A solid can only react where it touches the other substance. Cutting it into small pieces gives it more surface area, so it reacts faster.",
-   "description": "A cube with sides of 2 centimetres has six faces, each 4 square centimetres, so its surface area is 24 square centimetres. Cut it into eight small cubes with sides of 1 centimetre, and each has a surface area of 6 square centimetres. Altogether they have 48 square centimetres, double the surface, from the same amount of material. More of the solid can now touch the air or the liquid. That is why grated apple browns faster than a chunk, why powdered medicine dissolves faster than a pill, and why a heap of fine flour dust in a mill can explode when a lump of flour cannot. Flour dust has so much surface area that the whole cloud of it burns at once.",
+   "description": "A solid can only react where it touches the other substance. Cutting it into small pieces gives it more surface area, so it reacts faster. A cube with sides of 2 centimetres has six faces, each 4 square centimetres, so its surface area is 24 square centimetres. Cut it into eight small cubes with sides of 1 centimetre, and each has a surface area of 6 square centimetres. Altogether they have 48 square centimetres, double the surface, from the same amount of material. More of the solid can now touch the air or the liquid. That is why grated apple browns faster than a chunk, why powdered medicine dissolves faster than a pill, and why a heap of fine flour dust in a mill can explode when a lump of flour cannot. Flour dust has so much surface area that the whole cloud of it burns at once. Coal dust shows the idea in its simplest form: C + O2 → CO2. A lump burns slowly, but a cloud of dust burns almost all at once, because every tiny grain touches oxygen.",
    "examples": [
     "Grated apple browns in minutes. A whole apple takes hours.",
     "A lump of jaggery dissolves slowly in water. Powdered jaggery dissolves fast.",
@@ -236,15 +759,106 @@
      "who": "Flour millers and miners",
      "explanation": "Know that fine dust, such as flour or coal dust, can catch fire and explode, because every tiny grain burns at once. Many accidents have taught this."
     }
+   ],
+   "tier": "rec",
+   "more": [
+    "Coal is mostly carbon. When it burns, each carbon atom joins two oxygen atoms and makes carbon dioxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make one carbon dioxide molecule. The atoms before and after are 1 carbon and 2 oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "atom",
+     "title": "Carbon, with every electron counted",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Room for 4 more."
+      }
+     ]
+    }
    ]
   },
   {
-   "concept": "Crowding: more particles in the same space",
+   "concept": "Crowding: more particles per space",
    "status": "defined",
    "definition": "A higher concentration means more particles in each bit of space, so they meet more often and the reaction goes faster.",
-   "description": "Six people walking about in a hall hardly ever bump into each other. Put sixty people into the same hall, and they bump all the time. It is the same with particles. Lime juice in two spoons of water has many acid particles near each baking soda particle. Lime juice in twelve spoons of water has the same acid particles spread out, so meetings are rarer. Concentration also works for gases. In pure oxygen, a glowing splinter of wood bursts into flame, because oxygen particles are five times more crowded than in air, where only about one particle in five is oxygen. This is why hospitals keep flames far from oxygen cylinders.",
+   "description": "A higher concentration means more particles in each bit of space, so they meet more often and the reaction goes faster. Six people walking about in a hall hardly ever bump into each other. Put sixty people into the same hall, and they bump all the time. It is the same with particles. Lime juice in two spoons of water has many acid particles near each baking soda particle. Lime juice in twelve spoons of water has the same acid particles spread out, so meetings are rarer. Concentration also works for gases. In pure oxygen, a glowing splinter of wood bursts into flame, because oxygen particles are five times more crowded than in air, where only about one particle in five is oxygen. This is why hospitals keep flames far from oxygen cylinders. Burning carbon, C + O2 → CO2, goes much faster in pure oxygen than in air for this reason.",
    "examples": [
-    "Strong vinegar on baking soda fizzes harder than weak vinegar.",
+    "Strong vinegar on baking soda fizzes harder than weak vinegar. In symbols, NaHCO3 + CH3COOH → CH3COONa + H2O + CO2: baking soda and the acid of vinegar make sodium acetate, water and carbon dioxide.",
     "A glowing splinter bursts into flame in pure oxygen, but only glows in air.",
     "Deep inside the Sun, hydrogen particles are squashed so tightly that they sometimes join. Even there, an average particle waits billions of years for its turn. This is a different kind of change, but speed still depends on how often particles meet."
    ],
@@ -258,35 +872,786 @@
      "who": "Cell biologists",
      "explanation": "Point out that the inside of a cell is very crowded with proteins. This crowding changes how fast reactions inside cells go, and so a test tube is a poor copy of a cell."
     }
+   ],
+   "tier": "rec",
+   "more": [
+    "Strong vinegar has more acid particles in each spoon. Vinegar is acetic acid in water. This is one acetic acid molecule.",
+    {
+     "formula": "CH3COOH",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.8,
+       "y": 1.0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.8,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.7,
+       "y": -1.4
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       2
+      ],
+      [
+       4,
+       6,
+       1
+      ],
+      [
+       6,
+       7,
+       1
+      ]
+     ],
+     "type": "molecule",
+     "title": "Acetic acid, the acid of vinegar",
+     "say": "Carbon shares one pair with each of three hydrogens and one pair with the next carbon. The second carbon shares two pairs with one oxygen and one pair with another."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Baking soda and acetic acid make sodium acetate, water and carbon dioxide. Each side has 1 sodium, 3 carbon, 5 hydrogen and 5 oxygen."
+      }
+     ]
+    },
+    "Burning carbon in pure oxygen is the same reaction as in air, only with more oxygen to meet.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make one carbon dioxide molecule. Each side has 1 carbon and 2 oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
-   "concept": "A catalyst makes one reaction faster and is not used up",
+   "concept": "A catalyst speeds up and is not used up",
    "status": "defined",
    "definition": "A catalyst is a substance that lowers the effort a reaction needs, so it goes faster, and the catalyst comes out unchanged.",
-   "description": "Think of a mountain pass. Walkers can climb over the high mountain, which is hard and slow. A catalyst is like a lower pass cut through the same mountain. Many more walkers get across in the same time, and the pass is still there afterwards. In a reaction, the particles need a good bump, and in some cases a lot of energy to start changing. A catalyst gives them an easier path. It does not change which substances you start with or which ones you end up with, and it does not change how much product you finally get. It only changes how fast. Most catalysts also help only one kind of reaction, like a key made for one lock.",
+   "description": "A catalyst is a substance that lowers the effort a reaction needs, so it goes faster, and the catalyst comes out unchanged. Think of a mountain pass. Walkers can climb over the high mountain, which is hard and slow. A catalyst is like a lower pass cut through the same mountain. Many more walkers get across in the same time, and the pass is still there afterwards. In a reaction, the particles need a good bump, and in some cases a lot of energy to start changing. A catalyst gives them an easier path. It does not change which substances you start with or which ones you end up with, and it does not change how much product you finally get. It only changes how fast. Most catalysts also help only one kind of reaction, like a key made for one lock. The catalyst is never written among the reactants or products. It is written over the arrow: 2 H2O2 → 2 H2O + O2 is the same reaction with or without catalase. The enzyme just makes it fast.",
    "examples": [
-    "Catalase, an enzyme in potato, makes hydrogen peroxide break down in seconds instead of months.",
-    "In a car's exhaust, a honeycomb coated with the metals platinum, palladium and rhodium changes poisonous carbon monoxide into carbon dioxide. The metals are not used up.",
-    "In factories, iron helps nitrogen from the air join with hydrogen to make ammonia for fertiliser. Somewhere between four and five in every ten people alive eat food grown with fertiliser made this way."
+    "Catalase, an enzyme in potato, makes hydrogen peroxide break down in seconds instead of months. In symbols, 2 H2O2 → 2 H2O + O2: two peroxide molecules make two water molecules and one oxygen molecule.",
+    "In a car's exhaust, a honeycomb coated with the metals platinum, palladium and rhodium changes poisonous carbon monoxide into carbon dioxide. The metals are not used up. In symbols, 2 CO + O2 → 2 CO2.",
+    "In factories, iron helps nitrogen from the air join with hydrogen to make ammonia for fertiliser. Somewhere between four and five in every ten people alive eat food grown with fertiliser made this way. In symbols, N2 + 3 H2 → 2 NH3."
    ],
    "art": "A mountain with a high path labelled 'no catalyst' and a low tunnel labelled 'with catalyst', and the same walker figures coming out of both ends.",
    "perspectives": [
     {
-     "who": "Jons Jacob Berzelius",
+     "who": "Jöns Jacob Berzelius",
      "explanation": "In 1835 he used the word catalysis for a hidden power that helps reactions along without being used up. He did not know how it worked."
     },
     {
      "who": "Wilhelm Ostwald",
      "explanation": "Defined a catalyst in 1894 as something that speeds a reaction without being used up, and received the Nobel Prize in 1909. Today we say it gives the reaction an easier path."
     }
+   ],
+   "tier": "rec",
+   "more": [
+    "A catalyst changes the speed, not the sum. The same atoms are on both sides. Hydrogen peroxide breaks into water and oxygen, with or without catalase.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Both sides have 4 hydrogen and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The car exhaust catalyst turns carbon monoxide into carbon dioxide. Carbon shares three pairs with oxygen in carbon monoxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CO + O2 → 2 CO2",
+       "say": "Two carbon monoxide molecules and one oxygen molecule make two carbon dioxide molecules. Both sides have 2 carbon and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The factory reaction joins nitrogen from the air with hydrogen. Nitrogen atoms share three pairs, and each ammonia has three single bonds.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "N2 + 3 H2 → 2 NH3",
+       "say": "One nitrogen molecule and three hydrogen molecules make two ammonia molecules. Both sides have 2 nitrogen and 6 hydrogen.",
+       "pic": [
+        {
+         "formula": "N2",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           3
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
-   "concept": "Enzymes: living catalysts that work at body warmth",
+   "concept": "Enzymes: living catalysts",
    "status": "defined",
    "definition": "An enzyme is a catalyst made by a living being. Each enzyme speeds up one job, and most work best in a narrow range of warmth.",
-   "description": "Your body cannot cook its food at a high temperature. It must break down food at about 37 degrees. Enzymes make that possible. One enzyme can speed up a reaction by a huge amount. A famous one, studied by Richard Wolfenden and his team, turns a job that would take about 78 million years into a fraction of a second. Enzymes are folded chains with a special shape, so heat can ruin them. A dip in just-boiled water ruins the enzyme that turns apple brown. That is why a chunk of apple dipped in just-boiled water stays pale. So heat speeds up reactions but also breaks enzymes, and living beings keep their warmth in a narrow, safe range.",
+   "description": "An enzyme is a catalyst made by a living being. Each enzyme speeds up one job, and most work best in a narrow range of warmth. Your body cannot cook its food at a high temperature. It must break down food at about 37 degrees. Enzymes make that possible. One enzyme can speed up a reaction by a huge amount. A famous one, studied by Richard Wolfenden and his team, turns a job that would take about 78 million years into a fraction of a second. Enzymes are folded chains with a special shape, so heat can ruin them. That is why a chunk of apple dipped in just-boiled water stays pale: the heat has broken the enzyme that turns apple brown. So heat speeds up reactions but also breaks enzymes, and living beings keep their warmth in a narrow, safe range. Catalase, the enzyme in potato and in your own body, does 2 H2O2 → 2 H2O + O2 and protects cells from peroxide.",
    "examples": [
     "An enzyme in a cut apple helps oxygen turn some of the apple's own chemicals brown.",
     "Saliva has an enzyme that begins to break down starch in rice.",
@@ -302,17 +1667,222 @@
      "who": "Eduard Buchner (1897)",
      "explanation": "Showed that juice pressed from dead yeast still ferments. Enzymes are chemicals, and cells make them."
     }
+   ],
+   "tier": "rec",
+   "more": [
+    "Catalase does the same job inside your body and in a potato. Peroxide, water and oxygen are the molecules.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Both sides have 4 hydrogen and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
-   "concept": "Slowing a change down on purpose",
+   "concept": "Slowing a change on purpose",
    "status": "defined",
    "definition": "To slow a reaction, do the opposite of speeding it up: cool it, keep the reactants apart, make them less crowded, or block the helper.",
-   "description": "People have been slowing reactions for thousands of years, long before they knew why. A fridge cools food, so changes that spoil it go slowly. A sealed jar keeps out oxygen. Salt, oil and chilli in pickle make it hard for spoiling microbes to live. A coat of paint on an iron gate keeps water and oxygen away from the iron. Lime juice on cut apple is acidic and slows the enzyme that turns it brown. In each case, the aim is the same: fewer, weaker meetings. Some medicines are coated so that they dissolve slowly in the stomach and work for hours.",
+   "description": "To slow a reaction, do the opposite of speeding it up: cool it, keep the reactants apart, make them less crowded, or block the helper. People have been slowing reactions for thousands of years, long before they knew why. A fridge cools food, so changes that spoil it go slowly. A sealed jar keeps out oxygen. Salt, oil and chilli in pickle make it hard for spoiling microbes to live. A coat of paint on an iron gate keeps water and oxygen away from the iron, so less of 4 Fe + 3 O2 → 2 Fe2O3 can happen. Lime juice on cut apple is acidic and slows the enzyme that turns it brown. In each case, the aim is the same: fewer, weaker meetings. Some medicines are coated so that they dissolve slowly in the stomach and work for hours.",
    "examples": [
     "Cut apple dipped in lime juice stays pale for much longer than plain cut apple.",
     "A painted iron gate lasts for years, but a bare one is quickly covered in rust.",
-    "Hydrogen peroxide is sold in brown bottles, because light speeds up its breakdown."
+    "Hydrogen peroxide is sold in brown bottles, because light speeds up its breakdown. (2 H2O2 → 2 H2O + O2)"
    ],
    "art": "Four small pictures: a fridge, a sealed jar, a painted gate and a pickle jar, each with a slow-down arrow.",
    "perspectives": [
@@ -324,13 +1894,255 @@
      "who": "Chemists and food scientists",
      "explanation": "Add substances called inhibitors, such as antioxidants, that block the particles that cause spoiling. It is the same goal reached with different tools."
     }
+   ],
+   "tier": "rec",
+   "more": [
+    "Paint keeps the oxygen molecules away from the iron, so less rust forms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust. Iron is past atom 20, so it is drawn in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    },
+    {
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "type": "molecule",
+     "title": "Oxygen, a molecule from the air",
+     "say": "Two oxygen atoms share two pairs of electrons in a double bond."
+    },
+    "Peroxide in a brown bottle keeps its molecules from breaking down in light.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O2 → 2 H2O + O2",
+       "say": "Two peroxide molecules make two water molecules and one oxygen molecule. Both sides have 4 hydrogen and 4 oxygen.",
+       "pic": [
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0.7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
-   "concept": "Some changes are so slow that we never see them",
+   "concept": "Changes too slow to see",
    "status": "defined",
    "definition": "Every reaction has a rate, but some rates are so low that nothing visible happens in a human lifetime.",
-   "description": "Diamond is made only of carbon. Graphite, the black material in a pencil, is also only carbon. At normal air pressure, graphite is the steadier form. So diamond is always very slowly turning into graphite. But the rate is so low that a diamond ring will not change in a million lifetimes. Slow does not mean stopped. It means rare meetings and a very hard job for each one. The Delhi Iron Pillar shows another way to slow things down. Iron really does keep trying to rust. But a thin skin on the pillar keeps most of the water and air away from the iron below, so the rate is very low.",
+   "description": "Every reaction has a rate, but some rates are so low that nothing visible happens in a human lifetime. Diamond is made only of carbon. Graphite, the black material in a pencil, is also only carbon. At normal air pressure, graphite is the steadier form. So diamond is always very slowly turning into graphite: C (diamond) → C (graphite). But the rate is so low that a diamond ring will not change in a million lifetimes. Slow does not mean stopped. It means rare meetings and a very hard job for each one. The Delhi Iron Pillar shows another way to slow things down. Iron really does keep trying to rust, 4 Fe + 3 O2 → 2 Fe2O3. But a thin skin on the pillar keeps most of the water and air away from the iron below, so the rate is very low.",
    "examples": [
     "Diamond turning into graphite is too slow to see.",
     "The Delhi Iron Pillar has rusted only a little in about 1,600 years.",
@@ -346,13 +2158,46 @@
      "who": "Geologists",
      "explanation": "Find that rocks are slowly changing all the time, as rain and air dissolve and rust them over thousands of years. Slow is not the same as still."
     }
+   ],
+   "tier": "rec",
+   "more": [
+    "Diamond and graphite are both made only of carbon atoms. Only the way the atoms join is different.",
+    {
+     "type": "atom",
+     "title": "Carbon, with every electron counted",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Room for 4 more."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C (diamond) → C (graphite)",
+       "say": "The same carbon atoms, joined in a different pattern. Nothing is added or lost, so the count of carbon is the same on both sides."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust. Iron is past atom 20, so it is drawn in words. Each side has 4 iron and 6 oxygen."
+      }
+     ]
+    }
    ]
   },
   {
-   "concept": "Not every bump makes a reaction",
+   "concept": "Not every bump reacts",
    "status": "idea",
    "definition": "Most bumps between particles change nothing. A reaction needs the particles to bump hard enough, and in the right way.",
-   "description": "At room temperature, one particle in the air bumps into others billions of times in a second. If every bump led to a reaction, everything around us would change in a flash. Most bumps are like two people brushing shoulders in a crowd. Only a rare bump has enough energy, hitting the right way round, to break old links and make new ones. Scientists call the energy needed the activation energy. You can picture it as a hill that particles must get over. Warmth gives more particles enough speed to get over the hill. A catalyst lowers the hill. You will study this picture in more detail in Class 5.",
+   "description": "Most bumps between particles change nothing. A reaction needs the particles to bump hard enough, and in the right way. At room temperature, one particle in the air bumps into others billions of times in a second. If every bump led to a reaction, everything around us would change in a flash. Most bumps are like two people brushing shoulders in a crowd. Only a rare bump has enough energy, hitting the right way round, to break old links and make new ones. Scientists call the energy needed the activation energy. You can picture it as a hill that particles must get over. In 2 H2 + O2 → 2 H2O, hydrogen and oxygen mixed in a jar can sit for years, because the hill is high. A spark gives a few particles enough energy to get over it, and then the rest follow. Warmth gives more particles enough speed to get over the hill. A catalyst lowers the hill. You will study this picture in more detail in Class 5.",
    "examples": [
     "A bump between a baking soda particle and a citric acid particle sometimes does nothing.",
     "Heating a gas makes more of its particles fast enough to get over the hill.",
@@ -367,6 +2212,167 @@
     {
      "who": "Transition-state theory",
      "explanation": "Looks at the short-lived half-formed shape that particles pass through. Chemists use both views."
+    }
+   ],
+   "tier": "opt",
+   "more": [
+    "Hydrogen and oxygen can sit together in a jar. The hill is high, so most bumps do nothing. A spark lets them make water.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. Each side has 4 hydrogen and 2 oxygen.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   }
@@ -681,7 +2687,11 @@
       },
       {
        "f": "A dosa cooks faster on a hotter tawa.",
-       "b": "Warmth. A hotter tawa gives more particles enough energy to react."
+       "b": "Warmth. A hotter tawa gives more particles enough energy to react.",
+       "img": {
+        "src": "media/cards/reaction-speed-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swirling a glass of fruit salt makes the fizz stop sooner.",
@@ -1070,7 +3080,8 @@
      "think": "The powder and the water were the same in every glass. So what was different about the water particles in the warm glass?",
      "parent": "A strong answer says the warm glass finished first and the cold glass last. After they say what they saw, explain: in warm water the particles move faster, so they meet more often and harder. The powder particles meet the water faster too. If the order was not warm, room, cold, say that is also a result. Check the water amounts and whether anyone stirred, and try again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Cups: does warmth hurry the fizz?\": 3 clear glasses or tumblers of the same size, fruit salt such as Eno, half-teaspoon measure, about 8 ice cubes and cold water from the fridge, warm water: hot tap water or kettle water mixed with cold, phone or clock with a stopwatch, kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1231,7 +3242,8 @@
      "think": "Lime juice and a hot dip both kept the apple pale. Do you think they did it in the same way?",
      "parent": "A strong answer says that the grated apple browned fastest because of its large surface, and that cold, lime and heat each slowed it. After they say what they saw, explain: a cut apple has an enzyme that helps oxygen turn some of the apple's own chemicals brown. Small pieces mean more surface. Cold slows the particles. Lime juice is acidic, and the enzyme works poorly in acid. The hot dip breaks the enzyme, so it cannot help any more."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Apple Race: speed up and slow down browning\": 1 apple, 5 small plates, knife and a grater, 1 lime or lemon, cup of just-boiled water, fridge shelf, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1355,7 +3367,8 @@
      "think": "The lime juice is the same amount in all three cups. So what changed about how often acid particles meet baking soda particles?",
      "parent": "A strong answer says that the least watery glass fizzed hardest and finished first, and that in the watery glass the acid was spread out, so meetings were rarer. After they say what they saw, explain: more crowded particles meet more often, so the reaction is faster. The total gas is the same in all three, because the amount of acid is the same. If your order is different, check that each glass got the same baking soda and a single pour."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Lime, More Water: does a crowd speed up the fizz?\": 3 tall narrow glasses of the same size, 3 level teaspoons of baking soda, 1 fresh lime or lemon, teaspoon, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1443,7 +3456,8 @@
      "think": "Stirring does not make the water warmer or the powder smaller. So how can it make a reaction finish sooner?",
      "parent": "A strong answer says that the stirred glasses finished sooner than the still glass. After they say what they saw, explain: stirring keeps bringing fresh water to the powder and carrying the used-up water away, so more meetings happen each second. Stirring does not make particles faster. It brings new partners to the meeting. If the glasses finished together, say that is also a result and try again with a firmer stir."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stir or Stand: does a spoon hurry the fizz?\": 3 glasses of the same size, fruit salt such as Eno, spoon, jug of room-temperature water, stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1535,7 +3549,8 @@
      "think": "A catalyst speeds up one job and comes out the same. What jobs do you think the helpers in your body might be doing?",
      "parent": "Saliva has an enzyme called amylase that breaks starch into sugar. Plain rice may begin to taste a little sweet after one to two minutes. Some children do not notice, and that is fine. After they have shared, explain that a catalyst speeds up one job and is not used up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Helper Hunt at Home: where are the catalysts?\": bottle or packet of washing powder or liquid, paper and a pencil, grown-up who drives or rides a vehicle, spoonful of plain cooked rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1608,7 +3623,8 @@
      "think": "Where in your kitchen could you slow a change down, to make food last longer?",
      "parent": "Good answers include the pressure cooker for warmth, cubes and split dal for smaller pieces, and soaking for letting water in. Stirring and a hotter flame also count. Ask what the family does to slow things down, such as the fridge, a lid or a pickle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Clock: why does the pressure cooker hurry the dal?\": family cook or grown-up who cooks, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1732,7 +3748,8 @@
      "think": "Salty water and paint have opposite effects. What is each one doing to the meeting between iron, water and oxygen?",
      "parent": "A strong answer says salt speeds up rusting, and oil and paint slow it by keeping the iron from water and air. After they say what they saw, explain: rusting is iron meeting oxygen and water. Salt dissolved in the water helps electric charge move around, so rusting is faster. Oil and paint are barriers that keep the meeting from happening. The Delhi Iron Pillar has a thin skin that is a natural barrier of this kind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rust Race: five nails, five conditions\": 5 plain iron nails, 5 clear glasses or jars of the same size, salt, little cooking oil, clear nail polish or a little paint, piece of tissue paper and a small lid or saucer, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1809,7 +3826,8 @@
      "think": "If you had to keep apple pale for two days, what would you try?",
      "parent": "Lime juice and cold usually keep apple pale the longest. A sealed box with little air helps because the cut faces meet less oxygen. If your control stayed pale for four hours, the apple may be a slow-browning kind. Try a banana or another fruit. Do not eat slices that look or smell wrong."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tiffin Apple: keep cut apple pale until lunch\": 1 apple, lime or lemon juice, salt and water, honey, small tiffin box with a lid, cling film or a piece of banana leaf, ice pack or a frozen bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1847,7 +3865,7 @@
       "Steam from the water"
      ],
      "a": 0,
-     "why": "Baking soda and citric acid react and make carbon dioxide. Trapped air would not keep coming for half a minute, and the water is not hot enough to make steam.",
+     "why": "Baking soda and citric acid react: 3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2. The carbon dioxide is the bubbles. Trapped air would not keep coming for half a minute, and the water is not hot enough to make steam.",
      "outcome": 0
     },
     {
@@ -2330,7 +4348,7 @@
       "Brown plastic is cheaper"
      ],
      "a": 0,
-     "why": "Light gives energy that speeds the breakdown of peroxide. A dark bottle keeps light out, so the change goes slowly and the peroxide lasts longer.",
+     "why": "Light gives energy that speeds the breakdown 2 H2O2 → 2 H2O + O2. A dark bottle keeps light out, so the change goes slowly and the peroxide lasts longer.",
      "outcome": 4
     },
     {
@@ -2489,7 +4507,7 @@
     "Lime juice on a cut apple"
    ],
    "a": 0,
-   "why": "Catalase speeds up the breakdown of peroxide and is not used up. Baking soda is used up in the fizz. Lime juice slows a reaction down.",
+   "why": "Catalase speeds up the breakdown 2 H2O2 → 2 H2O + O2 and is not used up. Baking soda is used up in the fizz. Lime juice slows a reaction down.",
    "outcome": 3
   },
   {
@@ -2600,19 +4618,68 @@
    "mins": 3,
    "why": "To see the pillar in the Qutb complex and hear how scientists found its thin protective skin.",
    "check": "Id confirmed with YouTube (title and channel match). A parent should preview it first."
+  },
+  {
+   "title": "Catalysts | Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "8TuPmpNfoX8",
+   "mins": 5,
+   "why": "You will see what a catalyst is and how it speeds up a reaction without being used up.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "You will see iron meet water and oxygen and slowly turn to rust, a reaction that is very slow.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to reaction rates | Kinetics | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "8wIodo1HD4Y",
+   "mins": 9,
+   "why": "What reaction rate means and how it is measured.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Introduction to reaction rates | Chemical Kinetics | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "pIBEOHNj4gw",
+   "mins": 12,
+   "why": "Reactions go at different speeds.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Factors affecting reaction rates | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "CoNHV7786Hg",
+   "mins": 10,
+   "why": "A second, clear explanation of this idea, from Khan Academy. It may go further than the lesson.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Factors affecting reaction rates | Grade 12 | Chemistry | NCERT | Khan Academy (IN accent)",
+   "channel": "Khan Academy India - English",
+   "youtube": "KW2S7vTzVow",
+   "mins": 10,
+   "why": "A second, clear explanation of this idea, from Khan Academy. It may go further than the lesson.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "applications": [
   "Pressure cookers cook dal and rice faster by raising the temperature of the water.",
   "Fridges and freezers slow down the changes that spoil food.",
-  "Catalytic converters in petrol cars change harmful exhaust gases into safer ones.",
+  "Catalytic converters in petrol cars change harmful exhaust gas: 2 CO + O2 → 2 CO2, poisonous carbon monoxide into carbon dioxide.",
   "Washing powders with enzymes break down food stains in cool water.",
-  "Paint, oil and galvanising (a coat of zinc) slow the rusting of iron.",
+  "Paint, oil and galvanising (a coat of zinc) slow the rusting of iron, 4 Fe + 3 O2 → 2 Fe2O3, by keeping water and oxygen away from the iron.",
   "Slow-release medicines are coated so that they dissolve over hours.",
-  "Factories use an iron catalyst to make ammonia for fertiliser from nitrogen and hydrogen.",
+  "Factories use an iron catalyst to make ammonia for fertiliser: N2 + 3 H2 → 2 NH3, nitrogen from the air plus hydrogen.",
   "Mills and grain stores control dust, because fine dust burns almost all at once.",
   "Pickles use salt, oil and chilli to slow spoiling.",
-  "Chemists stir, heat or powder their materials to make a lab reaction finish in time."
+  "Chemists stir, heat or powder their materials to make a lab reaction finish in time.",
+  "A potato slice in hydrogen peroxide foams, because catalase speeds 2 H2O2 → 2 H2O + O2 and the oxygen makes bubbles."
  ],
  "spotted": [
   {

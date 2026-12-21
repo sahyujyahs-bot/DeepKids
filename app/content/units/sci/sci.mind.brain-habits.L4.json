@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the working definition habit researchers share. What habits mean for choice comes in later cards.",
    "art": "A child at a sink, toothbrush already in hand, with a thought bubble showing a cricket match instead of brushing.",
-   "context": "This card says what a habit is and how much of an ordinary day runs on habits."
+   "context": "This card says what a habit is and how much of an ordinary day runs on habits.",
+   "tier": "req"
   },
   {
    "concept": "Every habit has three parts: a cue, an action and a reward",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The three-part pattern has been recorded directly in rats' brains and fits human habits well.",
    "art": "A T-shaped maze with a rat at the start, a bell at the gate and chocolate at one end, and a brain-activity bar that is high only at the start and the end.",
-   "context": "This card gives the three parts of a habit, found by recording the brain cells of rats learning a maze."
+   "context": "This card gives the three parts of a habit, found by recording the brain cells of rats learning a maze.",
+   "tier": "req"
   },
   {
    "concept": "Repeating moves an action from the deciding part of the brain to a part that runs it by itself",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The shift between brain systems has been seen in recordings, in scans and in patients such as H.M.",
    "art": "A side view of a brain with an arrow from the front to a small glowing cluster deep in the middle, and beside it a child tying a shoelace without looking.",
-   "context": "This card explains what repeating does inside the brain, and why a skill can run without you remembering how you learned it."
+   "context": "This card explains what repeating does inside the brain, and why a skill can run without you remembering how you learned it.",
+   "tier": "req"
   },
   {
    "concept": "How long does a habit take to form? Not 21 days",
@@ -78,7 +81,8 @@
    "perspectives": [],
    "one_view": "Lally's is one careful study of 96 people. Its exact numbers may shift with more research, but nothing supports a fixed 21 days.",
    "art": "A wall calendar with 21 circled and crossed out, and a long curve rising slowly over 66 squares.",
-   "context": "This card corrects a popular number and shows what was really measured."
+   "context": "This card corrects a popular number and shows what was really measured.",
+   "tier": "rec"
   },
   {
    "concept": "Dopamine is a messenger chemical made by a small group of brain cells",
@@ -92,7 +96,8 @@
    "perspectives": [],
    "one_view": "That dopamine is a signalling chemical made by a small set of cells is measured and agreed. What the signal means is the subject of the next three cards.",
    "art": "A brain with two small dots deep in the centre and long thin branches spreading out from them like the roots of a banyan.",
-   "context": "This card says what dopamine is and where it is made, before asking what it does."
+   "context": "This card says what dopamine is and where it is made, before asking what it does.",
+   "tier": "req"
   },
   {
    "concept": "In 1954, rats pressed a lever thousands of times to switch on one spot in the brain",
@@ -117,7 +122,8 @@
     }
    ],
    "art": "A rat pressing a small lever again and again, with an untouched dish of food beside them.",
-   "context": "This card tells of the experiment that started the idea of dopamine as a 'pleasure chemical', and what it did and did not show."
+   "context": "This card tells of the experiment that started the idea of dopamine as a 'pleasure chemical', and what it did and did not show.",
+   "tier": "opt"
   },
   {
    "concept": "Dopamine cells signal surprise: 'that was better than I expected'",
@@ -132,7 +138,8 @@
    "perspectives": [],
    "one_view": "The prediction-error pattern has been recorded many times. Scientists now find that different dopamine cells also carry other signals, so this is a main job and not the only one.",
    "art": "Three small graphs of spikes: a burst at a juice drop, a burst at a light with none at the juice, and a dip where the juice should have been.",
-   "context": "This card shows what dopamine cells actually report, using one of the clearest experiments in brain science."
+   "context": "This card shows what dopamine cells actually report, using one of the clearest experiments in brain science.",
+   "tier": "req"
   },
   {
    "concept": "Wanting and liking are separate in the brain, and dopamine mostly drives wanting",
@@ -162,7 +169,8 @@
     }
    ],
    "art": "Two rats: one licking their lips happily at sugar placed in the mouth, the other sitting still with sugar across the cage and no move to fetch it.",
-   "context": "This card corrects the phrase 'pleasure chemical' and shows how wanting can grow while enjoyment does not."
+   "context": "This card corrects the phrase 'pleasure chemical' and shows how wanting can grow while enjoyment does not.",
+   "tier": "rec"
   },
   {
    "concept": "Why sweet things pull so hard: sugar was rare, and both the tongue and the gut report it",
@@ -177,7 +185,8 @@
    "perspectives": [],
    "one_view": "That sugar strongly engages the reward system is well measured. Whether that should be called addiction is argued in a later card.",
    "art": "A forest scene with one ripe jamun tree far off, beside a shop shelf crowded with packets of sweets.",
-   "context": "This card explains the pull of sweets from the history of animals, and shows that other animals taste a different world."
+   "context": "This card explains the pull of sweets from the history of animals, and shows that other animals taste a different world.",
+   "tier": "opt"
   },
   {
    "concept": "Why screens are hard to put down: rewards that come at unpredictable times",
@@ -200,7 +209,8 @@
     }
    ],
    "art": "A pigeon pecking a disc beside a hand pulling down on a phone screen, both with the same question mark above them.",
-   "context": "This card explains the design trick behind scrolling and notifications, using an experiment with pigeons."
+   "context": "This card explains the design trick behind scrolling and notifications, using an experiment with pigeons.",
+   "tier": "rec"
   },
   {
    "concept": "Are sweets and screens 'addictive'? Scientists disagree, and the evidence is mixed",
@@ -226,7 +236,8 @@
     }
    ],
    "art": "A balance scale with a phone on one pan and a stack of research papers on each side, tilting only slightly.",
-   "context": "This card sets out a live argument among scientists, so that a strong word is not taken as settled."
+   "context": "This card sets out a live argument among scientists, so that a strong word is not taken as settled.",
+   "tier": "rec"
   },
   {
    "concept": "An old habit is not erased. A new one is laid over it, and the cue is the easiest part to change",
@@ -241,7 +252,8 @@
    "perspectives": [],
    "one_view": "That old habits persist and return with their cues has been shown in many animals, including humans.",
    "art": "A field with an old worn path fading under new grass and a fresh path beside it, both leading from the same gate.",
-   "context": "This card says what really happens when a habit changes, and gives the two tools with the best evidence."
+   "context": "This card says what really happens when a habit changes, and gives the two tools with the best evidence.",
+   "tier": "req"
   },
   {
    "concept": "The marshmallow test: is waiting a strength inside the child, or a sign of whom the child can trust?",
@@ -267,7 +279,8 @@
     }
    ],
    "art": "Two children at two tables, each with a marshmallow: behind one, an adult returning with the promised crayons, and behind the other, an adult returning empty-handed.",
-   "context": "This card follows a famous experiment through fifty years of rechecking, and shows how a tidy conclusion became a debate."
+   "context": "This card follows a famous experiment through fifty years of rechecking, and shows how a tidy conclusion became a debate.",
+   "tier": "opt"
   },
   {
    "concept": "The storytelling brain: one half of the brain explains what the other half did, and gets it wrong",
@@ -289,7 +302,8 @@
     }
    ],
    "art": "A head seen from above with the two halves of the brain: one half sees snow and guides a hand to a shovel, the other sees a chicken's foot and holds a speech bubble about a chicken shed.",
-   "context": "This card shows the brain inventing a reason after the act, in an experiment where the real cause is known."
+   "context": "This card shows the brain inventing a reason after the act, in an experiment where the real cause is known.",
+   "tier": "opt"
   },
   {
    "concept": "People defend choices they never made: the swapped-photo experiment",
@@ -303,7 +317,8 @@
    "perspectives": [],
    "one_view": "The swapped-choice finding has been repeated with faces, tastes and opinions. It does not mean every reason is invented. It means that feeling sure is not proof.",
    "art": "Two face photographs on a table, a hand sliding one under the other, and a person smiling and explaining with a speech bubble.",
-   "context": "This card shows that healthy people also make up reasons, and that being sure of a reason does not make it the real one."
+   "context": "This card shows that healthy people also make up reasons, and that being sure of a reason does not make it the real one.",
+   "tier": "rec"
   },
   {
    "concept": "Does the brain start an action before 'you' decide? Libet's experiment and the argument about free will",
@@ -333,7 +348,8 @@
     }
    ],
    "art": "A wrist flicking beside a fast clock face, with a slow wave on a graph beginning well before the mark that says 'I decided'.",
-   "context": "This card presents a famous experiment about choosing, the strongest objections to it, and the open question behind it."
+   "context": "This card presents a famous experiment about choosing, the strongest objections to it, and the open question behind it.",
+   "tier": "opt"
   },
   {
    "concept": "Bees, crows and a single-celled slime mould form habits too",
@@ -356,7 +372,8 @@
     }
    ],
    "art": "A bumblebee's flight path joining six flowers in a fixed loop, and below it a yellow slime mould stretching across a small bridge.",
-   "context": "This card shows that building habits is something living beings of many kinds do."
+   "context": "This card shows that building habits is something living beings of many kinds do.",
+   "tier": "opt"
   },
   {
    "concept": "Samskara and abhyasa: an old Indian account of how actions leave grooves in the mind",
@@ -386,7 +403,8 @@
     }
    ],
    "art": "A cart track worn into a red earth road, with a second faint track beginning beside it.",
-   "context": "This card sets a very old Indian account of habit beside the laboratory one, and says honestly how they differ."
+   "context": "This card sets a very old Indian account of habit beside the laboratory one, and says honestly how they differ.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -853,7 +871,7 @@
    "term": "Abhyasa",
    "meaning": "In the Yoga Sutras, steady practice over a long time, without a break.",
    "example": "A Carnatic singer's daily practice of the same scales is abhyasa.",
-   "art": "A singer at dawn with a tanpura and the same line of notes."
+   "art": "A tanpura standing upright on a rug at dawn beside a notebook of written notes, a lamp and a steel cup of tea, with a low sun at the window and a line of the same few notes written many times."
   },
   {
    "term": "Mind",
@@ -1074,7 +1092,8 @@
      "parent": "Reading is one of the deepest habits a child has, so five days of practice usually shrinks the gap only a little. Both outcomes teach the same thing. Scientists have found that the effect, first reported by John Ridley Stroop in 1935, is steady and hard to remove.",
      "think": "If reading began as a choice and now runs by itself, what else in you works like that?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Colour Word Race: does a word read itself?\": 3 sheets of plain paper, sketch pens or crayons in four colours that your child tells apart easily, phone or clock with a stopwatch, ruler, few lines of writing in a script your child cannot read, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1180,7 +1199,8 @@
      "parent": "Children differ. A flat line is a real result. The test is a small version of an idea that scientists studied with recordings from single brain cells in monkeys. Dopamine cells there fired more for a reward that was better than expected, and less for one that was worse.",
      "think": "When you want something a lot and then get it, does it feel as good as you expected?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Star Envelope: does a surprise feel bigger?\": 7 small envelopes, coloured pen, paper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1259,7 +1279,8 @@
      "parent": "This is a gentle look at habits. Never use it to judge or tease a child about their habits.",
      "think": "Which of your habits did you choose, and which did you just pick up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch five of your habits: cue, action, reward\": sheet of paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1374,7 +1395,8 @@
      "adult": false,
      "think": "Which of your daily paths, in your home or on your street, has been worn by many feet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The worn path: wear a groove in flour\": steel plate or a tray with a flat bottom, 2 cups of atta, marble, spoon or a sieve, damp cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1446,7 +1468,8 @@
      "adult": false,
      "think": "If a plan is better than a wish, who is it that makes the plan, and who follows it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"If-then plans: tell your cue what to do\": paper and a pencil, three small sticky notes or slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1536,7 +1559,8 @@
      "parent": "Never use this to tease a child about their answers. The point is that everyone gives reasons that may be built afterwards, and that is why careful tests matter.",
      "think": "Can you think of a time you gave a reason for something and were not sure it was the real one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which card do you like? The swapped choice\": six small cards or squares of paper, coloured pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1675,7 +1699,8 @@
      ],
      "think": "If a habit takes weeks, how many things might you be building without knowing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Move one cue: a ten-day habit record\": sheet of paper and a pencil, ruler, sticky note or a slip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1766,7 +1791,8 @@
     "A card from a friend that says 'Time for a break, see you soon' with a smile.",
     "A page that asks at the start, 'How many will you watch?', and gently reminds at that number."
    ],
-   "your_turn": "Design your own way to help a viewer stop where they planned. Predict how many fewer videos the helper will look at than with Design A, test it three times, and write what you found."
+   "your_turn": "Design your own way to help a viewer stop where they planned. Predict how many fewer videos the helper will look at than with Design A, test it three times, and write what you found.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A paper app that lets you stop: design a page that does not pull\": sheet of card the size of a phone, long paper strip of ten drawn video thumbnails, paper, tape and a ruler, grown-up with scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

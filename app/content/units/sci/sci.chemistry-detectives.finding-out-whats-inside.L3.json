@@ -104,6 +104,54 @@
    "meaning": "A forensic scientist uses science to find out what happened, often to help the police or a court.",
    "example": "A forensic scientist can test the ink on a cheque to see whether someone added a word with a different pen.",
    "art": "A woman scientist looking through a magnifier at handwriting on a cheque, with ink strips beside her."
+  },
+  {
+   "term": "Atom",
+   "meaning": "An atom is a tiny piece of an element. Everything around us is made of atoms.",
+   "example": "A water molecule has 3 atoms: one oxygen and two hydrogen.",
+   "art": "Atom picture on white notebook paper, flat colours. One oxygen atom: a large ball at the centre with two rings around it. Two small dots sit on the inner ring and six on the outer ring. Label: oxygen."
+  },
+  {
+   "term": "Electron",
+   "meaning": "An electron is a tiny particle on the outside of an atom. It carries a minus charge.",
+   "example": "A sodium atom has 11 electrons, and the flame moves the outer one.",
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom: a small ball at the centre with three rings around it, holding 11 dots in all. Label: sodium, 11 electrons."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A shell is a layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, the next two hold 8 each.",
+   "example": "Sodium has 2 electrons, then 8, then 1.",
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom with three rings round a small centre. The inner ring has 2 dots, the middle ring 8 dots, the outer ring 1 dot. Label each ring with its number: 2, 8, 1."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An outer electron is an electron in the last shell of an atom. It decides how the atom joins with others.",
+   "example": "Sodium has 1 outer electron, and chlorine has 7.",
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom with three rings: 2 dots, 8 dots, and a single dot on the outermost ring. The outer ring and its one dot are coloured bright orange, the inner dots grey. Label: outer electron."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An ion is an atom that has gained or lost electrons, so it has a charge, plus or minus.",
+   "example": "In salt, sodium is a plus ion and chlorine is a minus ion.",
+   "art": "Atom picture on white notebook paper, flat colours. Two balls side by side. On the left a sodium ion with a big plus sign beside it. On the right a larger chloride ion with a big minus sign beside it. Dots drawn on the outer ring of each."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A molecule is two or more atoms joined by sharing electrons.",
+   "example": "Water is a molecule of one oxygen and two hydrogen atoms.",
+   "art": "A water molecule on notebook paper: one large red ball for oxygen, joined at an angle to two small white balls for hydrogen by short sticks. The two small balls sit side by side on the same side. Label: H2O."
+  },
+  {
+   "term": "Bond",
+   "meaning": "A bond is what holds atoms together. Atoms can share electrons, or give them to each other.",
+   "example": "The two oxygen atoms in the air we breathe share two pairs of electrons.",
+   "art": "Atom picture on white notebook paper, flat colours. Two oxygen atoms side by side, each a large ball, joined by a double line between them. Four small dots sit along the double line to show shared electrons. Label: bond."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A proton is a tiny particle in the centre of an atom. It carries a plus charge. An atom has as many protons as electrons.",
+   "example": "A sodium atom has 11 protons in its centre and 11 electrons around it.",
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom: in the middle a small circle holding 11 plus signs. Around it three rings holding 11 dots in all. Plus signs coloured red, dots blue. Labels: 11 protons, 11 electrons."
   }
  ],
  "explanations": [
@@ -128,7 +176,105 @@
     }
    ],
    "art": "Three ways to separate a mixture side by side: a sieve over a bowl, a magnet over a plate of iron filings and sand, and a paper strip in a tumbler with colour bands.",
-   "context": "This card explains what a mixture is, and why a mixture can be separated again."
+   "context": "This card explains what a mixture is, and why a mixture can be separated again.",
+   "tier": "req",
+   "more": [
+    "Every substance in a mixture is made of tiny atoms. Atoms that join and share electrons make a molecule. Here are three molecules you meet in rasam and in the air.",
+    {
+     "type": "molecule",
+     "title": "Water: the liquid in rasam",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair of electrons with each hydrogen. The two pairs of dots on top are the oxygen's own electrons, not shared."
+    },
+    "Air is a mixture. Most of it is nitrogen gas and oxygen gas, and the two are only mixed, not joined.",
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas: a triple bond",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Two nitrogen atoms share three pairs of electrons. Nitrogen is most of the air."
+    },
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two oxygen atoms share two pairs. This is the gas that we and other animals breathe in."
+    },
+    "When you separate a mixture, the molecules stay the same. A sieve or a magnet only moves them apart."
+   ]
   },
   {
    "concept": "Why black ink splits into colours",
@@ -151,7 +297,8 @@
     }
    ],
    "art": "A black dot on a wet strip with arrows showing blue, purple and yellow dyes moving up the paper at different speeds.",
-   "context": "This card explains why a black dot turns into other colours on wet paper."
+   "context": "This card explains why a black dot turns into other colours on wet paper.",
+   "tier": "req"
   },
   {
    "concept": "Why some dyes travel further",
@@ -173,7 +320,8 @@
     }
    ],
    "art": "A tall strip with the water line at the top and two bands, one high and one low, with a ruler beside it.",
-   "context": "This card explains why each dye stops at its own height on the strip."
+   "context": "This card explains why each dye stops at its own height on the strip.",
+   "tier": "req"
   },
   {
    "concept": "Some inks do not move in water",
@@ -195,7 +343,8 @@
     }
    ],
    "art": "Two strips side by side: a sketch pen dot spread into colour bands, and a ballpoint dot still a small dark dot.",
-   "context": "This card explains why some pens give no colour bands at all."
+   "context": "This card explains why some pens give no colour bands at all.",
+   "tier": "opt"
   },
   {
    "concept": "Chromatography in labs today",
@@ -217,7 +366,8 @@
     }
    ],
    "art": "A modern lab with a long thin coiled tube in a machine and a screen showing a line with peaks, next to a child's paper strip.",
-   "context": "This card shows how the paper strip idea is used in real labs."
+   "context": "This card shows how the paper strip idea is used in real labs.",
+   "tier": "rec"
   },
   {
    "concept": "Every element has its own flame colour",
@@ -240,7 +390,99 @@
     }
    ],
    "art": "A row of five flames: blue gas flame, yellow-orange with sodium, green with copper, red with strontium and pale lilac with potassium.",
-   "context": "This card explains why salt changes the colour of a flame, and what other colours elements make."
+   "context": "This card explains why salt changes the colour of a flame, and what other colours elements make.",
+   "tier": "rec",
+   "more": [
+    "Inside every atom, tiny particles called electrons move around a centre. An atom has as many electrons as protons, the particles in its centre. The electrons sit in layers called shells.",
+    "The first shell holds 2 electrons. The next two shells hold 8 each. Electrons fill the inner shell first. The electrons in the last shell are the outer electrons, and they decide how the atom behaves.",
+    {
+     "type": "atom",
+     "title": "Three atoms in one family: lithium, sodium and potassium",
+     "atoms": [
+      {
+       "el": "Li",
+       "z": 3,
+       "note": "3 electrons: 2, then 1 in the outer shell."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1 in the outer shell."
+      },
+      {
+       "el": "K",
+       "z": 19,
+       "note": "19 electrons: 2, 8, 8, then 1 in the outer shell."
+      }
+     ]
+    },
+    "Lithium, sodium and potassium each have 1 outer electron. They all give a bright flame colour, and they all hand that one electron away easily.",
+    "In salt, sodium has handed its outer electron to chlorine. Chlorine has 7 outer electrons and has room for 1 more.",
+    {
+     "type": "atom",
+     "title": "Chlorine, the other half of salt",
+     "atoms": [
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8, then 7 in the outer shell. Room for 1 more."
+      }
+     ]
+    },
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "An atom that has gained or lost electrons is called an ion. Sodium is now a plus ion and chlorine a minus ion. Opposite charges pull together, and that holds salt together.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na + Cl → Na^+ + Cl^−",
+       "say": "Sodium gives one electron to chlorine. Sodium becomes a plus ion and chlorine becomes a minus ion.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lattice",
+     "title": "Salt crystal: a flat slice",
+     "rows": 3,
+     "cols": 5,
+     "say": "Blue circles are sodium ions, plus. Orange circles are chloride ions, minus. Each ion is held by the opposite ions around it."
+    }
+   ]
   },
   {
    "concept": "Why heat makes coloured light",
@@ -262,7 +504,23 @@
     }
    ],
    "art": "A sodium atom drawn as a small centre with electrons around it, giving out a yellow-orange ray of light.",
-   "context": "This card looks inside the atom, to see where a flame's colour comes from."
+   "context": "This card looks inside the atom, to see where a flame's colour comes from.",
+   "tier": "rec",
+   "more": [
+    "Look at the sodium atom again. Its 11 electrons sit in three shells, and the flame gives energy to the last one.",
+    {
+     "type": "atom",
+     "title": "Sodium: the atom that makes the yellow-orange flame",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1 alone in the outer shell. The flame's energy moves it first."
+      }
+     ]
+    },
+    "The outer electron takes in the energy of the flame. When it gives that energy back, it comes out as yellow-orange light. Copper and strontium are heavier atoms, so we do not draw them here."
+   ]
   },
   {
    "concept": "Reading what the Sun is made of",
@@ -284,7 +542,54 @@
     }
    ],
    "art": "A band of rainbow colours with thin dark lines in it, and a matching set of bright yellow lines from a salt flame below.",
-   "context": "This card shows how flame colours let scientists find out what the Sun is made of."
+   "context": "This card shows how flame colours let scientists find out what the Sun is made of.",
+   "tier": "rec",
+   "more": [
+    "Hydrogen and helium are the two lightest atoms, and the two most common in the Sun. They have the first shell only, and it holds 2 electrons.",
+    {
+     "type": "atom",
+     "title": "The two main atoms of the Sun",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron. The first shell has room for 1 more."
+      },
+      {
+       "el": "He",
+       "z": 2,
+       "note": "2 electrons. The first shell is full, so helium hardly joins with anything."
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Hydrogen gas on Earth",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "On Earth two hydrogen atoms share one pair of electrons. In the hot Sun the atoms are mostly apart."
+    }
+   ]
   },
   {
    "concept": "Is anything perfectly pure?",
@@ -306,7 +611,41 @@
     }
    ],
    "art": "A glass of tap water with a magnifier showing a few tiny dots of other substances among the water.",
-   "context": "This card asks whether anything is ever made of only one substance."
+   "context": "This card asks whether anything is ever made of only one substance.",
+   "tier": "opt",
+   "more": [
+    "The salts in tap water are made of ions. The orange flash comes from sodium ions. They are sodium atoms that have each given away one electron.",
+    {
+     "type": "atom",
+     "title": "Sodium ion and chloride ion in water",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "10 electrons: 2, 8. The outer shell is full, and the charge is plus 1."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "18 electrons: 2, 8, 8. The outer shell is full, and the charge is minus 1."
+      }
+     ]
+    },
+    "Silicon is a solid that makes chips for phones. In labs it can reach 99.9999 percent pure, and a few other atoms are still there.",
+    {
+     "type": "atom",
+     "title": "A silicon atom",
+     "atoms": [
+      {
+       "el": "Si",
+       "z": 14,
+       "note": "14 electrons: 2, 8, then 4 in the outer shell."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
@@ -428,7 +767,7 @@
    "What could Revathi do if two pens gave exactly the same pattern?"
   ],
   "art": [
-   "A shopping list on an old calendar page stuck to a fridge with a mango-shaped magnet, with 'TWO BIG PACKETS OF MURUKKU' added at the bottom in thick black letters.",
+   "A small kitchen fridge door in a Chennai-style flat. On it an old calendar page held by a mango-shaped magnet, with a handwritten shopping list. The last line reads TWO BIG PACKETS OF MURUKKU in thick black letters.",
    "A girl of nine drawing pencil lines and black dots on strips of kitchen towel at a dining table, her small brother watching.",
    "Four paper strips hanging from a pencil across a steel tumbler, coloured bands creeping up them, a boy lying on the floor watching with his chin in his hands.",
    "A grandmother coming in from a balcony with a watering can, keeping a straight face, while the family turns to look at her.",
@@ -849,7 +1188,8 @@
      "art": "Four dried strips side by side on a plate: one with blue and purple bands, two with matching blue and pink bands, and one with an unmoved dark dot.",
      "caption": "3. Dry the strips and find the match."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Pen Wrote the Note?\": 3 dark pens that look alike: black sketch pens from two different packets or makers, strips of white kitchen towel, two steel tumblers or glasses, two pencils, four clothes clips, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -952,7 +1292,8 @@
      "art": "The six dried strips in a row: yellow stayed one band, green split into yellow and blue, brown into several colours.",
      "caption": "3. Count the colours on each strip."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does Every Colour Split?\": 6 sketch pens of different colours, strips of white kitchen towel, three steel tumblers or glasses, three pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1071,7 +1412,8 @@
      "art": "Three flames drawn side by side: one blue, one blue with a few tiny orange sparks, and one bright yellow-orange.",
      "caption": "3. Compare the colours and find the salt."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Flame Test: which cup has salt in it?\": gas stove, three small steel cups or katoris, half a teaspoon of salt and half a teaspoon of sugar, three clean, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1158,7 +1500,8 @@
      "art": "The strip hanging over the edge of a steel tumbler, its end in water and colours creeping up out of the dot.",
      "caption": "2. Dip the end in water and watch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Dot, Five Minutes\": one black sketch pen, one strip of kitchen towel, steel tumbler with water 1 cm deep. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1235,7 +1578,8 @@
      "art": "The chalk standing in a shallow steel bowl of water, with blue and purple bands creeping up it above the ring.",
      "caption": "2. Stand it in shallow water and watch the colours climb."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Chalk Column, Like Tsvet\": stick of white blackboard chalk, 2 or 3 sketch pens: black, steel bowl or small plate with water about half a centimetre deep. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1317,7 +1661,8 @@
      "art": "A greeting card with three twisted paper flowers in rainbow rings, with green stems drawn on.",
      "caption": "3. Dry, twist and stick your flowers on a card."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ink Flowers for a Festival Card\": circle of kitchen towel or a white paper napkin, sketch pens of several colours, steel tumbler, piece of card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1416,7 +1761,8 @@
      "art": "A grown-up holding a steel spoon of melting brown sugar over a low gas flame, a child standing well back.",
      "caption": "3. A grown-up heats each powder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three White Powders: a detective's tests\": half a teaspoon each of salt, fourth plate with a mystery powder: one of the three, few spoons of water and a little lemon juice, magnifying glass, old steel spoon you do not mind blackening. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1482,7 +1828,8 @@
      "art": "A street at dusk with an old orange street light, and a kitchen stove with a yellow flash where milk has boiled over.",
      "caption": "2. Spot coloured flames and lights all week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Flame Colour Spotter\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1568,7 +1915,8 @@
      "art": "A child holding a mystery strip up next to the chart, finding its match.",
      "caption": "3. Solve the mystery word."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Home Ink Library\": every pen and marker you can find at home: sketch pens, strips of kitchen towel or blotting paper, two or three steel tumblers with water 1 cm deep, big sheet of paper and glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1650,7 +1998,8 @@
      "art": "A ruler held against two strips, measuring the gap between a blue band and a purple band.",
      "caption": "2. Measure the gap between the bands."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sharpest Bands\": same black sketch pen, kitchen towel, steel tumblers, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -42,7 +42,8 @@
     }
    ],
    "art": "A circle drawn round a home, with a shop, a school, a park, neighbours at their doors, a tree full of crows and a street dog all inside the circle.",
-   "context": "This card says what a neighbourhood is, before we visit its places one by one."
+   "context": "This card says what a neighbourhood is, before we visit its places one by one.",
+   "tier": "req"
   },
   {
    "concept": "To say where a place is, you must name other places",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "A simple map seen from above with a home marked by a star, and arrows from the star to a neem tree, a ration shop and a school.",
-   "context": "This card explains the Find-the-Spoon Test: a good direction always names something else nearby."
+   "context": "This card explains the Find-the-Spoon Test: a good direction always names something else nearby.",
+   "tier": "req"
   },
   {
    "concept": "Places for daily needs: shops, the market and the ration shop",
@@ -79,8 +81,9 @@
    ],
    "perspectives": [],
    "one_view": "What these places do is plain to see in any neighbourhood, and no second view is needed.",
-   "art": "A small grocery shop with sacks of rice and jars on the counter, a shopkeeper weighing dal, and a vegetable cart outside.",
-   "context": "This card looks at the places where a neighbourhood gets its food and daily goods."
+   "art": "A small Indian grocery shop front: open sacks of rice and dal and glass jars on the counter, a shopkeeper weighing dal on a two-pan balance, a vegetable cart outside with tomatoes and brinjals, and a signboard reading Shop.",
+   "context": "This card looks at the places where a neighbourhood gets its food and daily goods.",
+   "tier": "req"
   },
   {
    "concept": "Places to learn and to play: school, anganwadi, library and park",
@@ -102,7 +105,11 @@
     }
    ],
    "art": "A school gate with children going in, an anganwadi with small children sitting in a circle, a library shelf, and a park with a swing and a tree.",
-   "context": "This card looks at the places for learning and play, and the people who work in them."
+   "context": "This card looks at the places for learning and play, and the people who work in them.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Places for health: the clinic, the health centre and the medical shop",
@@ -116,7 +123,8 @@
    "perspectives": [],
    "one_view": "Who works in these places and what they do is described as it is. No second view is needed.",
    "art": "A small clinic with a doctor listening to a child's chest, a nurse preparing a bandage, and a health worker in a sari walking to a house with a bag.",
-   "context": "This card looks at where to go when someone is ill or hurt, and who helps there."
+   "context": "This card looks at where to go when someone is ill or hurt, and who helps there.",
+   "tier": "req"
   },
   {
    "concept": "The post office carries letters and parcels, and the PIN code tells it where",
@@ -130,7 +138,11 @@
    "perspectives": [],
    "one_view": "How the post and the PIN code work is a system set by rules, and is agreed.",
    "art": "A red post box, a postal worker on a bicycle with a bag of letters, and an envelope with a six-digit PIN code circled.",
-   "context": "This card shows how a letter finds one home among crores, using a number."
+   "context": "This card shows how a letter finds one home among crores, using a number.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "The police station: people whose work is to keep others safe",
@@ -152,7 +164,8 @@
     }
    ],
    "art": "A police officer bending down to listen to a small child at the gate of a police station, with a second officer on the phone inside.",
-   "context": "This card looks at the police, how they help, and why trust between people and police matters."
+   "context": "This card looks at the police, how they help, and why trust between people and police matters.",
+   "tier": "opt"
   },
   {
    "concept": "The fire station: people who put out fires and rescue the trapped",
@@ -166,7 +179,8 @@
    "perspectives": [],
    "one_view": "What firefighters do, and what a fire needs, is known and agreed.",
    "art": "A red fire engine leaving a fire station with firefighters in helmets, one of them a woman holding a hose.",
-   "context": "This card looks at the fire station and the science of how a fire is put out."
+   "context": "This card looks at the fire station and the science of how a fire is put out.",
+   "tier": "opt"
   },
   {
    "concept": "The bus stop and the station join one neighbourhood to the next",
@@ -180,7 +194,8 @@
    "perspectives": [],
    "one_view": "This card describes transport places as they are. Other lessons look at transport more fully.",
    "art": "A bus stop shelter with people waiting, a bus arriving with its route number showing, and a conductor at the door.",
-   "context": "This card shows how a neighbourhood connects to the rest of the town."
+   "context": "This card shows how a neighbourhood connects to the rest of the town.",
+   "tier": "opt"
   },
   {
    "concept": "The numbers to call for help, and what to say",
@@ -194,7 +209,8 @@
    "perspectives": [],
    "one_view": "These numbers are fixed by the government, and the advice on what to say is the same from every emergency service.",
    "art": "A phone screen showing 112, with four small pictures round it: a police cap, a fire engine, an ambulance and a child.",
-   "context": "This card gives the numbers to remember and the three things to say when you call."
+   "context": "This card gives the numbers to remember and the three things to say when you call.",
+   "tier": "req"
   },
   {
    "concept": "If you are lost: stop, stay, choose a helper, tell",
@@ -213,7 +229,8 @@
    ],
    "art": "A child standing still beside a shop counter in a crowded market, speaking to the shopkeeper, with four small numbered pictures: a stop hand, feet planted, a helper, a speech bubble.",
    "context": "This card gives the four steps to follow if you are lost, and the reason for each.",
-   "one_view": "Child-safety workers agree on these four steps, because each one keeps the child where a searching grown-up can find her."
+   "one_view": "Child-safety workers agree on these four steps, because each one keeps the child where a searching grown-up can find her.",
+   "tier": "rec"
   },
   {
    "concept": "Strangers: most will help you, so how do you choose?",
@@ -236,7 +253,8 @@
     }
    ],
    "art": "A child in a crowd walking towards a woman at a shop counter, while behind the child a man holding out a sweet is left ignored.",
-   "context": "This card gives the old rule about strangers, the newer rule, and the reasons people give for each."
+   "context": "This card gives the old rule about strangers, the newer rule, and the reasons people give for each.",
+   "tier": "rec"
   },
   {
    "concept": "What fear does in your body, and how slow breathing calms it",
@@ -258,7 +276,8 @@
     }
    ],
    "art": "An outline of a child's body with a fast-beating heart, quick breath lines and strong legs marked, and beside it the same child breathing slowly with a calm heart.",
-   "context": "This card explains the feeling of fear as something your body does to protect you, and gives a way to calm it."
+   "context": "This card explains the feeling of fear as something your body does to protect you, and gives a way to calm it.",
+   "tier": "rec"
   },
   {
    "concept": "Neighbours help one another, and that help holds a neighbourhood together",
@@ -281,7 +300,8 @@
     }
    ],
    "art": "A flooded street with a fishing boat full of rescued people, and a neighbour on a doorstep handing a steel tiffin box to another.",
-   "context": "This card looks at the help that comes from neighbours, and asks why people help at all."
+   "context": "This card looks at the help that comes from neighbours, and asks why people help at all.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -911,7 +931,8 @@
      ],
      "think": "How do you tell someone where your home is, if you cannot name any other place?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a steel spoon beside a simple top-view sketch of a room on paper with a chair, a table, a cupboard and a fridge drawn as boxes, and a pencil. A small cross marks where the spoon is hidden."
   },
   {
    "id": "e2",
@@ -1038,7 +1059,8 @@
      "think": "What does the body get ready to do when it is scared?"
     }
    ],
-   "safety": "Star jumps are gentle exercise. If your child has a heart or breathing condition, or feels unwell, use 20 slow steps on the spot, or skip the jumps and only count the heartbeat."
+   "safety": "Star jumps are gentle exercise. If your child has a heart or breathing condition, or feels unwell, use 20 slow steps on the spot, or skip the jumps and only count the heartbeat.",
+   "art": "Flat-lay: a round clock with a second hand, a sheet of paper with a table of three rows (calm, after star jumps, after slow breathing) and a pencil. A folded mat on the floor and a chair stand beside the table."
   }
  ],
  "games": [
@@ -1320,7 +1342,8 @@
      "kid": "Say what surprised you.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our neighbourhood map: eight places and the people who work there\": large sheet of paper, pencils and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1393,7 +1416,8 @@
      "kid": "Put the card in a safe place at home.",
      "adult": false
     }
-   ]
+   ],
+   "art": "Flat-lay: a plain card with five lines in order from top to bottom (door number, street, area, city, PIN code) written as simple boxes, two small landmark drawings, a temple and a shop, and a pencil beside it."
   },
   {
    "id": "a3",
@@ -1467,7 +1491,8 @@
      "kid": "Put the slips away.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Match the place to the worker: eight cards to pair\": 16 small paper slips, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1528,7 +1553,8 @@
      "adult": false,
      "think": "Why does the helper need to know where you are first?"
     }
-   ]
+   ],
+   "art": "A red toy phone and a paper phone cut out from card with its buttons drawn, side by side on a table. Beside them a card with three small icons in a row: a name tag, a house pin, a first-aid cross."
   },
   {
    "id": "a5",
@@ -1601,7 +1627,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Play market set on a floor: four cushions as stalls with toy fruits on them, a small toy doll standing among them, and three paper slips lying in front reading Stop, Stay, Tell. Top-down view, notebook style."
   },
   {
    "id": "a6",
@@ -1668,7 +1695,8 @@
      ],
      "think": "How does telling someone make a big fear smaller?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My trusted grown-ups: a hand with five fingers\": sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1721,7 +1749,8 @@
      "adult": false,
      "think": "When might you use slow breathing this week?"
     }
-   ]
+   ],
+   "art": "A single white tissue floating in the air above a table with a curved dotted arrow showing a slow outbreath towards it, and a second folded tissue lying on the table. Simple clear notebook style."
   },
   {
    "id": "a8",
@@ -1782,7 +1811,8 @@
      "adult": false,
      "think": "Who in your neighbourhood has never been thanked?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a sheet of paper headed Neighbours help with a list of four lines, each with a small drawing: a bucket, a key, a bowl of food, a medicine strip. A pencil and a star beside one line."
   },
   {
    "id": "a9",
@@ -1852,7 +1882,8 @@
      "adult": true,
      "think": "How many people touch a card on the way?"
     }
-   ]
+   ],
+   "art": "Flat-lay: a blank postcard with address lines and six small PIN code boxes, a stamp, a pen, a long white envelope, and a small red Indian letterbox drawn in the corner of the table. Each item clearly separate."
   }
  ],
  "projects": [
@@ -1947,7 +1978,8 @@
      "adult": false,
      "think": "Who works for our lane that we never see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Meet our helpers: five days of asking three questions\": map from Our neighbourhood map, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2033,7 +2065,8 @@
      "adult": false,
      "think": "What would you add to the plan if you were somewhere new?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our family's lost-child plan: a meeting point and a pocket card\": card or a stiff piece of paper, pen, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2120,7 +2153,8 @@
     "Tell the route as a short rhyme so that it is easy to remember.",
     "Give two ways to reach the clinic, so that a blocked road does not stop the visitor."
    ],
-   "your_turn": "Design your own map and directions for a real route from your door to the nearest shop. Use only landmarks, and ask a grown-up to check them."
+   "your_turn": "Design your own map and directions for a real route from your door to the nearest shop. Use only landmarks, and ask a grown-up to check them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A map a stranger can follow: directions with landmarks\": six, toy car or a small toy, paper and pens, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2207,7 +2241,8 @@
     "Draw a tiny map of the meeting point.",
     "Make a bracelet of cloth with the number on it, and check that it stays on."
    ],
-   "your_turn": "Design your own card or bracelet for a real crowded place you will visit, and test it with a grown-up."
+   "your_turn": "Design your own card or bracelet for a real crowded place you will visit, and test it with a grown-up.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A pocket card for a lost child: what must it say?\": card or stiff paper, pen, clock or timer, friend or family member. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -2339,7 +2374,8 @@
    ],
    "a": 1,
    "why": "The post office sends letters, the medical shop gives medicines and the library lends books. If you chose another set, check what each worker does.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 6
   },
   {
    "t": "mcq",

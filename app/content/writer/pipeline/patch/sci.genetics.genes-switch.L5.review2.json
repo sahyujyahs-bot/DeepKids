@@ -1,0 +1,35 @@
+{
+ "unit": "sci.genetics.genes-switch.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.12.p",
+   "value": "A plant has a gene that blocks flowering until she has felt cold. A two-day cold snap does not help her. What does this show?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "In a closed gene, 4 of every 5 of its 50 C letters carry a methyl mark. How many carry a mark?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "Medicines that strip marks from DNA are used for some blood cancers."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.item",
+   "value": "A probe thermometer for sand, with no mercury"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "The study found a difference in the marks on one stress gene. It tested a small group of survivors of the Nazi camps and also their grown children. Mouse studies had reported similar things."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "A study of 2012 found that in India the stay-on version of the lactase switch is more common in the north-west than in the south and east. Neither version is better. Why the versions differ by region is still debated. One idea follows how long people's ancestors kept cattle."
+  }
+ ]
+}

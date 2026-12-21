@@ -1,0 +1,62 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.28",
+   "value": {
+    "term": "Cocoon",
+    "meaning": "The case of silk that a silkworm spins to cover her body before she changes into a moth.",
+    "example": "A single silkworm cocoon unwinds into a thread several hundred metres long.",
+    "art": "A simple drawing for: A single silkworm cocoon unwinds into a thread several hundred metres long."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Pressure",
+    "meaning": "How hard something pushes on a given area.",
+    "example": "Pressing your thumb on a balloon raises the pressure on the rubber under your thumb.",
+    "art": "A simple drawing for: Pressing your thumb on a balloon raises the pressure on the rubber under your thumb."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Both stands are made from card squares of the same size and straws cut to the same length. The same folded paper is put under one leg each time. Each stand is pressed gently on the top, above each leg in turn. Then a press can never tip the three-legged stand over."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.0",
+   "value": {
+    "item": "modelling clay or atta dough, a lump of 250 grams",
+    "qty": 1,
+    "buy": "b-clay"
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Cubes made by hand are not exact. They only need to be within 1 millimetre on each side. If the clay is soft, rest each cube on a plate for a minute. The three cubes hold 99 cubic centimetres of clay in all, which is 150 to 200 grams."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.item",
+   "value": "Modelling clay or atta dough, 250 grams"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "A grown-up lays 2 straws side by side with their ends level. Then the grown-up cuts both together into 4 pieces of 5 centimetres each. Use 7 of the 8 pieces. The cut ends must match."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "The Jaipur foot of 1968 was made by Ram Chandra Sharma, a craftsman, and P. K. Sethi, a surgeon. Its rubber bends like a living foot. It has been fitted free to lakhs of people."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

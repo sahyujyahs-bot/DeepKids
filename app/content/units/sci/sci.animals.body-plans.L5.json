@@ -150,7 +150,8 @@
     "A builder can repaint a house easily. Moving the foundation means pulling the house down."
    ],
    "perspectives": [],
-   "art": "A row of three tiny embryos of a fish, a chick and a mouse that look much alike, with an arrow from each to a very different adult."
+   "art": "A row of three tiny embryos of a fish, a chick and a mouse that look much alike, with an arrow from each to a very different adult.",
+   "tier": "req"
   },
   {
    "concept": "Two layers of cells or three",
@@ -163,7 +164,8 @@
     "A jellyfish is mostly the jelly that lies between her two thin layers."
    ],
    "perspectives": [],
-   "art": "Two cut-open embryos side by side, one with two coloured layers and jelly between, labelled jellyfish, and one with three coloured layers, labelled frog."
+   "art": "Two cut-open embryos side by side, one with two coloured layers and jelly between, labelled jellyfish, and one with three coloured layers, labelled frog.",
+   "tier": "req"
   },
   {
    "concept": "One gut opening or two: the sac and the tube",
@@ -176,7 +178,8 @@
     "An earthworm eats soil at the front end while leaving worm casts from the back end."
    ],
    "perspectives": [],
-   "art": "A sea anemone cut open to show a bag-shaped gut with one opening, beside an earthworm cut open to show a straight tube with an opening at each end."
+   "art": "A sea anemone cut open to show a bag-shaped gut with one opening, beside an earthworm cut open to show a straight tube with an opening at each end.",
+   "tier": "req"
   },
   {
    "concept": "The body cavity: a tube inside a tube",
@@ -189,7 +192,8 @@
     "A flatworm is solid all the way through, like a folded dosa with no air inside."
    ],
    "perspectives": [],
-   "art": "A cross-section of an earthworm as two rings with liquid between, beside a cross-section of a flatworm drawn solid with a small branched gut."
+   "art": "A cross-section of an earthworm as two rings with liquid between, beside a cross-section of a flatworm drawn solid with a small branched gut.",
+   "tier": "req"
   },
   {
    "concept": "Which opening forms first: the mouth or the anus",
@@ -202,7 +206,8 @@
     "An ant, a snail and an earthworm all belong to the other big group."
    ],
    "perspectives": [],
-   "art": "A hollow ball of cells with one side pushed in to form a pocket, shown in three steps, with the first opening labelled and a second opening breaking through at the far end."
+   "art": "A hollow ball of cells with one side pushed in to form a pocket, shown in three steps, with the first opening labelled and a second opening breaking through at the far end.",
+   "tier": "opt"
   },
   {
    "concept": "The nine biggest groups of animals",
@@ -215,7 +220,8 @@
     "Coral reefs in the Gulf of Mannar and in Lakshadweep are built by cnidarians."
    ],
    "perspectives": [],
-   "art": "Nine boxes in a row, each holding one animal: a sponge, a jellyfish, a flatworm, a roundworm, an earthworm, a snail, an ant, a starfish and a crow."
+   "art": "Nine boxes in a row, each holding one animal: a sponge, a jellyfish, a flatworm, a roundworm, an earthworm, a snail, an ant, a starfish and a crow.",
+   "tier": "req"
   },
   {
    "concept": "The chordate body plan: four features you had before you were born",
@@ -228,7 +234,8 @@
     "The bones that carry sound through your ear grew from the same folds that hold up a fish's gills."
    ],
    "perspectives": [],
-   "art": "A small human embryo seen from the side, with four labels: the rod along the back, the nerve cord above it, the folds in the throat and the tail."
+   "art": "A small human embryo seen from the side, with four labels: the rod along the back, the nerve cord above it, the folds in the throat and the tail.",
+   "tier": "req"
   },
   {
    "concept": "Comparative anatomy: comparing bodies to find relatives",
@@ -241,7 +248,8 @@
     "A barnacle looks like a small shell on a rock, but the young swim on jointed legs. Barnacles are relatives of crabs."
    ],
    "perspectives": [],
-   "art": "An old-style drawing of a bird skeleton standing beside a human skeleton, with letters marking the matching bones."
+   "art": "An old-style drawing of a bird skeleton standing beside a human skeleton, with letters marking the matching bones.",
+   "tier": "rec"
   },
   {
    "concept": "The same part, or the same job? Three checks",
@@ -254,7 +262,8 @@
     "The spines of a cactus and the thorns of a rose both protect, but spines are changed leaves and rose thorns grow from the skin of the stem."
    ],
    "perspectives": [],
-   "art": "A human arm, a bat wing, a whale flipper and a mole's hand in a row with matching bones in matching colours, and a butterfly wing set apart with a cross-out of the word 'bones'."
+   "art": "A human arm, a bat wing, a whale flipper and a mole's hand in a row with matching bones in matching colours, and a butterfly wing set apart with a cross-out of the word 'bones'.",
+   "tier": "rec"
   },
   {
    "concept": "One pattern, used twice in you: your arm and your leg",
@@ -267,7 +276,8 @@
     "A prawn's feelers, jaws, walking legs and swimming legs are one repeated limb, changed for each job."
    ],
    "perspectives": [],
-   "art": "A child's arm skeleton beside a leg skeleton, turned to line up, with the one bone, the two bones, the cluster and the five rays coloured to match."
+   "art": "A child's arm skeleton beside a leg skeleton, turned to line up, with the one bone, the two bones, the cluster and the five rays coloured to match.",
+   "tier": "opt"
   },
   {
    "concept": "Leftover parts: vestigial structures",
@@ -280,7 +290,8 @@
     "An ostrich cannot fly, but uses her wings in displays and to keep cool."
    ],
    "perspectives": [],
-   "art": "A child looking closely into a hand mirror at the inner corner of one eye, with a small inset drawing of a crow's third eyelid half closed."
+   "art": "A child looking closely into a hand mirror at the inner corner of one eye, with a small inset drawing of a crow's third eyelid half closed.",
+   "tier": "rec"
   },
   {
    "concept": "Embryos show what adults hide",
@@ -293,7 +304,8 @@
     "The tail of a human embryo shows most clearly at about five weeks, and then shrinks."
    ],
    "perspectives": [],
-   "art": "Three early embryos of a fish, a chick and a human drawn side by side and looking much alike, with the throat folds and the tail labelled on each."
+   "art": "Three early embryos of a fish, a chick and a human drawn side by side and looking much alike, with the throat folds and the tail labelled on each.",
+   "tier": "rec"
   },
   {
    "concept": "The same genes build very different bodies",
@@ -306,7 +318,8 @@
     "An octopus eye and a human eye arose separately, yet both use the Pax6 switch."
    ],
    "perspectives": [],
-   "art": "A fruit fly with a small extra red eye growing on one leg and another on a wing, beside a drawing of a mouse with an arrow from the mouse to the fly."
+   "art": "A fruit fly with a small extra red eye growing on one leg and another on a wing, beside a drawing of a mouse with an arrow from the mouse to the fly.",
+   "tier": "opt"
   },
   {
    "concept": "When bones and DNA disagree",
@@ -319,7 +332,8 @@
     "A swift looks like a swallow, but shares a very short, thick upper wing bone with hummingbirds."
    ],
    "perspectives": [],
-   "art": "A whale's small ankle bone with two rounded ends, like two pulleys, drawn beside the matching ankle bone of a deer, with a hippo and a whale behind."
+   "art": "A whale's small ankle bone with two rounded ends, like two pulleys, drawn beside the matching ankle bone of a deer, with a hippo and a whale behind.",
+   "tier": "rec"
   },
   {
    "concept": "Is an insect built like us, but upside down?",
@@ -341,7 +355,8 @@
      "explanation": "The shared ancestor may have had only a loose net of nerves all over the body. Each group then gathered the net into a cord on a different side. On this view nothing turned over, and the two nerve cords arose separately from shared genes."
     }
    ],
-   "art": "A side view of a prawn with heart on top, gut in the middle and nerve cord below, beside a side view of a fish with nerve cord on top, gut in the middle and heart below, and a curved arrow showing a half turn."
+   "art": "A side view of a prawn with heart on top, gut in the middle and nerve cord below, beside a side view of a fish with nerve cord on top, gut in the middle and heart below, and a curved arrow showing a half turn.",
+   "tier": "opt"
   },
   {
    "concept": "A body is an altered older body, not a new design",
@@ -354,7 +369,8 @@
     "A panda strips bamboo with a 'thumb' that is a wrist bone grown long, because her real thumb was already lined up with the other fingers."
    ],
    "perspectives": [],
-   "art": "A giraffe drawn see-through, with one nerve shown as a coloured line running from the head down the whole neck, round a blood vessel near the heart and back up to the throat."
+   "art": "A giraffe drawn see-through, with one nerve shown as a coloured line running from the head down the whole neck, round a blood vessel near the heart and back up to the throat.",
+   "tier": "rec"
   },
   {
    "concept": "What counts as 'the same part'? Nobody has a complete answer",
@@ -366,7 +382,8 @@
     "The three little bones in your ear match jaw and gill-arch parts in a fish. Are they still 'the same' bones?"
    ],
    "perspectives": [],
-   "art": "A question mark made of three small drawings: a bone, a twisted DNA ladder and a tiny embryo."
+   "art": "A question mark made of three small drawings: a bone, a twisted DNA ladder and a tiny embryo.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -526,7 +543,7 @@
   "art": [
    "A girl and a small boy kneeling beside an open tin trunk under a staircase, with folded cloths piled around them.",
    "A girl holding a piece of bright red silk with a gold mango border up against a sunlit window to look through it from the back.",
-   "A close view of the turned-up hem of a very dark blue skirt, showing a line of tiny locked loops and a row of woven mangoes, one with no stalk.",
+   "A close view of the turned-up hem of a very dark blue skirt: a line of tiny locked loops along the edge, and above it a row of woven mangoes in red thread, one of them drawn with no stalk.",
    "A small boy counting woven mangoes on a tea-coloured cloth with one finger, his face very close to it.",
    "An old woman kneeling on a mat beside three faded cloths laid end to end, her thumb on the edge of the dark skirt, with a bag of jasmine put down beside her."
   ]
@@ -610,11 +627,19 @@
      "items": [
       {
        "f": "Dolphin, shark, cow",
-       "b": "Odd one out: shark. Dolphin and cow breathe air with lungs and feed their young on milk. The dolphin's flipper holds arm and finger bones. The shark is a fish with gills."
+       "b": "Odd one out: shark. Dolphin and cow breathe air with lungs and feed their young on milk. The dolphin's flipper holds arm and finger bones. The shark is a fish with gills.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bat, sparrow, mouse",
-       "b": "Odd one out: sparrow. Bat and mouse have fur and feed their young on milk. A bat's wing is skin stretched over four long fingers. A sparrow's wing is feathers on a short, stiff hand."
+       "b": "Odd one out: sparrow. Bat and mouse have fur and feed their young on milk. A bat's wing is skin stretched over four long fingers. A sparrow's wing is feathers on a short, stiff hand.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Termite, ant, cockroach",
@@ -630,15 +655,27 @@
       },
       {
        "f": "Caecilian, earthworm, frog",
-       "b": "Odd one out: earthworm. A caecilian is an amphibian with no legs who lives in soil, for example in the Western Ghats. They have a skull, teeth and a backbone. An earthworm has none of these."
+       "b": "Odd one out: earthworm. A caecilian is an amphibian with no legs who lives in soil, for example in the Western Ghats. They have a skull, teeth and a backbone. An earthworm has none of these.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spider, ant, scorpion",
-       "b": "Odd one out: ant. Spider and scorpion each have eight legs and no feelers. An ant has six legs and two feelers. All three are arthropods, but the spider and scorpion are closer."
+       "b": "Odd one out: ant. Spider and scorpion each have eight legs and no feelers. An ant has six legs and two feelers. All three are arthropods, but the spider and scorpion are closer.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Octopus, garden snail, jellyfish",
-       "b": "Odd one out: jellyfish. Octopus and snail are molluscs. Both have three cell layers and a tube gut. A jellyfish has two cell layers and a sac gut with one opening."
+       "b": "Odd one out: jellyfish. Octopus and snail are molluscs. Both have three cell layers and a tube gut. A jellyfish has two cell layers and a sac gut with one opening.",
+       "img": {
+        "src": "media/cards/body-plans-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swift, swallow, hummingbird",
@@ -935,7 +972,8 @@
      "parent": "After your child has answered, explain. The cord is the tendon of a muscle called palmaris longus. It helps a little in bending the wrist. Studies find that people with no such muscle grip just as strongly. Surgeons often borrow this tendon to repair another one. Orangutans, who climb with their arms, use the muscle fully. Humans come from ancestors who climbed. In humans the muscle has shrunk, and in some people it is not built at all. A part like this is called vestigial. The ear muscles are the same kind of leftover. Most monkeys turn their ears towards a sound. If every wrist in your survey had the cord, say so plainly. In studies in India, the cord was missing in roughly 1 in 15 to 1 in 5 of the hands or people checked. So a small group often has none missing.",
      "think": "A dolphin's flipper holds finger bones that the dolphin never uses as fingers. How is that like the cord in a wrist?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wrist Tendon Survey: does every human arm have the same parts?\": table near a window, people, results table, phone, hand mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1112,7 +1150,8 @@
      "parent": "After your child has answered, explain. The tube could take in a new ball while five others were still inside, and the oldest ball always left first. In the sock, the oldest ball was at the bottom, so new food had to wait or be taken out again. Counted on paper, one ball at a time takes about 170 counts, five at a time about 80, and the tube about 35. A sea anemone lives well with a sac. She eats a big meal now and then, and rests while she digests.",
      "think": "A sea anemone sits still and waits for food. An earthworm eats all night long. Which gut suits which life?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sac or Tube: which gut can eat while it digests?\": long sock, sheet of newspaper and sticky tape, sheets of scrap paper, pen, timer that shows seconds, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1207,7 +1246,8 @@
      },
      "think": "If a part has lost its old job, what might happen to it over thousands of generations?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Leftovers in the Mirror\": hand mirror, ice cube in a tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1284,7 +1324,8 @@
      "parent": "A long thin body with no legs suits burrowing and sliding, so it has arisen many times. The three worms belong to three different phyla.",
      "think": "The roundworm, earthworm, snail and ant are still in one box. What extra clue could split them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Nested Boxes: sort nine animals by what is inside\": plain paper, pencil, small slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1365,7 +1406,8 @@
      "parent": "Both explanations in your child's answers are held by scientists today. The genes that mark 'back' and 'belly' in flies and frogs match, and work on opposite sides, which supports a turn. But the mouth is on the belly side in both animals. If the body turned over, the mouth must have moved, and nobody is sure how.",
      "think": "Three parts can be stacked in only six orders. How much should a matching order count as evidence?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Upside-Down Test: is a prawn laid out like a fish, turned over?\": small sheets of plain paper, pencil and three colour pencils: blue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1444,7 +1486,8 @@
      "parent": "Differences worth finding: the knee has a kneecap and the elbow has none. The forearm can twist and the shin cannot. The knee and the elbow bend in opposite directions.",
      "think": "A horse walks on one toe on each foot. Which of your bones do you think a horse still has, and which has she lost?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Leg Is a Second Arm: one pattern, used twice\": plain paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1531,7 +1574,8 @@
      },
      "think": "A bat's wing is skin stretched over long fingers. A bird's wing is feathers on a short stiff hand. Which bones would you look at to tell them apart?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wing on the Plate: find your arm in a chicken wing (if your family cooks chicken)\": whole cooked chicken wing, plate and a sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1583,7 +1627,8 @@
      "context": "In this step you match the body of your creature to its way of life, the same way you compared bodies on the nine-animal sheet.",
      "parent": "Many odd-looking body parts are built for one job in water. Return the creatures to the pond after twenty minutes, and wash your hands with soap after you touch pond water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pond Visit: how a creature's mouth and legs match its life\": jar or bowl of pond water, white tray or plate, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1694,7 +1739,8 @@
      "parent": "A missing cord is much more common in some parts of the world than in others, which suggests that genes play a part. How it is passed on has not been fully worked out. A tree of twelve people can hint at a pattern, but it cannot prove one. That is a fair thing for your child to write.",
      "think": "If fewer and fewer people are born with this muscle, what might a wrist look like in a hundred thousand years?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Family Leftover Map: three leftovers across three generations\": large sheet of paper, pencil and two colour pencils, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1825,7 +1871,8 @@
      },
      "think": "Your design can fan air, but can it still hold a pencil? What does a bat give up by having wings for hands?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Old Hand, New Job: turn a five-finger hand into a wing\": thin cardboard, scissors and sticky tape, broomsticks from a coconut-leaf broom, thin plastic carry bag or a sheet of newspaper, ball of tissue paper the size of a lemon, ruler or a measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2567,20 +2614,18 @@
   {
    "title": "Great Transitions: The Origin of Tetrapods",
    "channel": "HHMI BioInteractive",
-   "youtube": "",
-   "status": "find-id",
+   "youtube": "zK8XGEDcTfo",
    "mins": 17,
    "why": "To see how fossils of fish with limb bones were searched for and found, and how the one bone, two bones, many bones pattern links a fin to an arm.",
-   "check": "This film is published by HHMI BioInteractive, features Neil Shubin and runs about 17 minutes, per its DCMP listing. A YouTube address was not found, so a person must find it and preview it."
+   "check": "Found by YouTube search: \"Great Transitions: The Origin of Tetrapods | HHMI BioInteractive Video\" by biointeractive. Title checked automatically; a parent may still preview it."
   },
   {
    "title": "When Whales Walked",
    "channel": "PBS Eons",
-   "youtube": "",
-   "status": "find-id",
+   "youtube": "_OSRKtT_9vw",
    "mins": 5,
    "why": "To follow the fossils from four-legged land animals to whales, including the ankle bone and the ear bone that show who the whale's relatives are.",
-   "check": "The PBS Eons episode \"When Whales Walked\" (about 5 minutes) is listed on pbs.org and its description names Indohyus. A YouTube address was not found, so a person must find it and preview it. Check that it mentions the double-pulley ankle bone."
+   "check": "Found by YouTube search: \"When Whales Walked\" by PBS Eons. Title checked automatically; a parent may still preview it."
   },
   {
    "title": "Your Inner Fish: The Ancient History of the Human Hand",

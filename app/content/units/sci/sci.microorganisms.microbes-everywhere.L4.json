@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is how the word is used by scientists. Later cards show where the word fits badly.",
    "art": "A ruler marked in millimetres with a hair, a salt grain and a tiny dot labelled 'limit of the eye', and below the dot a faint cloud of much smaller shapes.",
-   "context": "This card says what the word microbe means. The word names a size and not a family."
+   "context": "This card says what the word microbe means. The word names a size and not a family.",
+   "tier": "req"
   },
   {
    "concept": "How small is small? A ladder from a hair down to a virus",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These sizes are measured directly with microscopes and are not in dispute.",
    "art": "A staircase going down: a hair at the top step, then a red blood cell, a yeast cell, a bacterium and a virus, each step labelled with a size.",
-   "context": "This card gives real sizes for microbes, so that 'tiny' becomes a number."
+   "context": "This card gives real sizes for microbes, so that 'tiny' becomes a number.",
+   "tier": "req"
   },
   {
    "concept": "A lens makes small things look larger, and every kind of microscope has a limit",
@@ -66,7 +68,8 @@
    "perspectives": [],
    "one_view": "How lenses magnify, and why light cannot show the very smallest things, was worked out in the 1800s and is settled physics.",
    "art": "A drop of water on clear plastic magnifying one letter of a newspaper, beside a folded paper microscope and a tall electron microscope, each labelled with what it can show.",
-   "context": "This card explains how microscopes work and why bacteria can be seen with light while viruses cannot."
+   "context": "This card explains how microscopes work and why bacteria can be seen with light while viruses cannot.",
+   "tier": "req"
   },
   {
    "concept": "Antonie van Leeuwenhoek, a cloth seller, was the first person known to see bacteria",
@@ -94,8 +97,9 @@
      "explanation": "Kircher wrote that he saw tiny 'worms' in the blood of people ill with plague. Some writers call him the first to see microbes. Most historians think his microscope was too weak to show bacteria, and that he saw blood cells or something else."
     }
    ],
-   "art": "A small brass plate with a pinhead-sized glass bead and a pointed screw holding a drop, held close to an eye against a bright window, with a letter and quill on the table.",
-   "context": "This card tells how microbes were first seen, by whom, and how the claim was tested."
+   "art": "A tiny brass plate holding a pinhead-sized glass bead lens and a pointed screw that holds a drop, shown large; beside it, on a table, a letter, a quill and a bolt of cloth, with an eye behind the lens.",
+   "context": "This card tells how microbes were first seen, by whom, and how the claim was tested.",
+   "tier": "rec"
   },
   {
    "concept": "'Microbe' covers several very different groups of beings",
@@ -112,7 +116,8 @@
    "perspectives": [],
    "one_view": "These groups are agreed. How they are related to each other is argued about, and that argument is in the card on archaea.",
    "art": "Five circles in a row, each with one drawing: a rod-shaped bacterium, a round archaeon in a hot spring, a branching mould, an amoeba and a small geometric virus.",
-   "context": "This card lays out the main groups of microbes before the following cards explain each one."
+   "context": "This card lays out the main groups of microbes before the following cards explain each one.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria are single cells who can double their numbers in twenty minutes",
@@ -128,7 +133,8 @@
    "perspectives": [],
    "one_view": "How bacteria divide and how fast they can grow has been measured countless times.",
    "art": "One rod-shaped cell at the top dividing into two, four, eight and sixteen in a widening triangle, with a clock showing 20 minutes between rows.",
-   "context": "This card explains what a bacterium is and why their numbers can rise so fast."
+   "context": "This card explains what a bacterium is and why their numbers can rise so fast.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria sense their surroundings, remember for a few seconds and signal to one another",
@@ -156,7 +162,8 @@
     }
    ],
    "art": "A bacterium with spinning threads swimming up a trail of sugar dots, with a small thought-bubble showing 'more than before?', and a crowd of glowing bacteria inside a squid.",
-   "context": "This card describes what bacteria can sense and do, and the open argument about what to call it."
+   "context": "This card describes what bacteria can sense and do, and the open argument about what to call it.",
+   "tier": "opt"
   },
   {
    "concept": "Archaea look like bacteria and are a separate group, found only in 1977 by reading their molecules",
@@ -184,7 +191,8 @@
     }
    ],
    "art": "Two cells that look almost the same under a microscope, with a second panel showing their inner molecules as two clearly different patterns of coloured beads.",
-   "context": "This card introduces archaea, a whole group of life that looks cannot reveal, and the argument about where they sit on the tree of life."
+   "context": "This card introduces archaea, a whole group of life that looks cannot reveal, and the argument about where they sit on the tree of life.",
+   "tier": "opt"
   },
   {
    "concept": "Fungi: yeasts, moulds and mushrooms digest their food outside the body, and are closer kin to animals than to plants",
@@ -200,7 +208,8 @@
    "perspectives": [],
    "one_view": "How fungi feed and where they sit among living beings is shown by their cells and their DNA, and is agreed.",
    "art": "A cut-away of a slice of bread showing fine branching threads spreading through it from a fuzzy patch on top, with arrows for juices going out and food coming in.",
-   "context": "This card explains what a fungus is and how a fungus feeds, before you grow one."
+   "context": "This card explains what a fungus is and how a fungus feeds, before you grow one.",
+   "tier": "req"
   },
   {
    "concept": "How bread mould grows: from a spore in the air to a fuzzy patch, and how to grow one safely",
@@ -217,7 +226,8 @@
    "perspectives": [],
    "one_view": "The life of a bread mould can be watched from start to finish and is not disputed.",
    "art": "Four stages in a row: a spore landing on bread, a thread branching, a white fuzz of threads, and upright stalks topped with dark spore balls releasing dots into the air.",
-   "context": "This card explains how mould gets onto bread and grows, and gives the safety rules for growing mould at home."
+   "context": "This card explains how mould gets onto bread and grows, and gives the safety rules for growing mould at home.",
+   "tier": "rec"
   },
   {
    "concept": "Protists and tiny algae: single cells with a nucleus who swim, hunt or make food from sunlight",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "A drop of pond water enlarged: an amoeba wrapping around a bacterium, a slipper-shaped paramecium with tiny hairs, a green alga, and a glass-boxed diatom.",
-   "context": "This card introduces the single-celled beings with a nucleus, and shows that half the world's oxygen comes from microbes in water."
+   "context": "This card introduces the single-celled beings with a nucleus, and shows that half the world's oxygen comes from microbes in water.",
+   "tier": "opt"
   },
   {
    "concept": "Viruses are not cells, and whether a virus is alive depends on a definition science does not have",
@@ -269,7 +280,8 @@
     }
    ],
    "art": "A virus shown twice: as a still, crystal-like packet floating outside a cell, and as a busy factory of new packets inside a cell, with a question mark between the two.",
-   "context": "This card says what a virus is and uses viruses to show that 'life' has no final definition in science."
+   "context": "This card says what a virus is and uses viruses to show that 'life' has no final definition in science.",
+   "tier": "req"
   },
   {
    "concept": "Microbes live almost everywhere on Earth: in rock, ice, boiling springs, clouds and salt",
@@ -285,7 +297,8 @@
    "perspectives": [],
    "one_view": "Microbes have been collected and grown, or their DNA read, from all of these places. Where the outer limits of life lie is an open question, listed below.",
    "art": "A cut-away of the Earth's surface with small magnified circles showing microbes in a cloud, a hot spring, a pink salt pan, a block of ice, the deep sea floor and deep rock.",
-   "context": "This card shows how far microbes reach, into places once thought to hold no life."
+   "context": "This card shows how far microbes reach, into places once thought to hold no life.",
+   "tier": "opt"
   },
   {
    "concept": "How many microbes are there? More than the mind can picture, and together they outweigh all animals",
@@ -300,7 +313,8 @@
    "perspectives": [],
    "one_view": "The numbers are estimates with wide error bars, and scientists agree on their rough size.",
    "art": "A balance scale with a small heap of animals including a person on one pan, a much larger heap of rod-shaped bacteria on the other, and a huge tree standing behind both.",
-   "context": "This card gives the count and weight of microbes, to show that they are most of the animal-sized world's neighbours."
+   "context": "This card gives the count and weight of microbes, to show that they are most of the animal-sized world's neighbours.",
+   "tier": "opt"
   },
   {
    "concept": "Most microbes help the living world or leave us alone, and very few cause illness",
@@ -324,7 +338,8 @@
     }
    ],
    "art": "A large crowd of small friendly microbe shapes doing jobs: rotting a leaf, sitting in root bumps of a dal plant, working in a curd pot, with only a few figures in one corner marked as causing illness.",
-   "context": "This card puts disease-causing microbes in proportion, and lists what the great majority of microbes do."
+   "context": "This card puts disease-causing microbes in proportion, and lists what the great majority of microbes do.",
+   "tier": "req"
   },
   {
    "concept": "Microbes made the air we breathe, and the first oxygen was a poison to most life then",
@@ -340,7 +355,8 @@
    "perspectives": [],
    "one_view": "That blue-green bacteria first filled the air with oxygen is supported by rocks and by living bacteria. The exact dates and the reasons for the long delay are still studied.",
    "art": "A split picture of the early sea: on the left an orange hazy sky and brown water with mats of blue-green bacteria bubbling, on the right a blue sky, with rusty red stripes settling on the sea floor between.",
-   "context": "This card shows that microbes changed the whole planet's air, and that 'helpful' and 'harmful' depend on who is asked."
+   "context": "This card shows that microbes changed the whole planet's air, and that 'helpful' and 'harmful' depend on who is asked.",
+   "tier": "rec"
   },
   {
    "concept": "Your own cells carry the descendants of bacteria that moved in long ago",
@@ -364,7 +380,8 @@
     }
    ],
    "art": "A large cell opening to take in a small rod-shaped bacterium, then the same cell later with many bean-shaped mitochondria inside, each holding a tiny ring of DNA.",
-   "context": "This card shows that the line between 'us' and 'microbes' runs through the inside of our own cells."
+   "context": "This card shows that the line between 'us' and 'microbes' runs through the inside of our own cells.",
+   "tier": "opt"
   },
   {
    "concept": "Every microbe comes from a parent microbe, and only the very first cells are unexplained",
@@ -379,8 +396,9 @@
    ],
    "perspectives": [],
    "one_view": "That cells come only from cells has held in every test since the 1860s. The story of how people argued their way to it is told in 'How we found out'.",
-   "art": "A bowl of clear soup with dots falling into it from the air, and behind it a long chain of dividing cells stretching back to a question mark.",
-   "context": "This card answers where the microbes in spoiled food come from, and marks the one place where the rule has no answer."
+   "art": "A bowl of clear soup on a table with a few dots falling in from the air, and behind it a long chain of cells, each dividing into two, stretching back into the distance to a question mark.",
+   "context": "This card answers where the microbes in spoiled food come from, and marks the one place where the rule has no answer.",
+   "tier": "opt"
   },
   {
    "concept": "Most kinds of microbes have never been grown or named, and nobody knows how many kinds there are",
@@ -406,8 +424,9 @@
      "explanation": "Bacteria do not breed in pairs and often pass genes to unrelated bacteria. So 'species' means something looser for them than for birds. The count depends on how alike two bacteria must be to share a name, and that cut-off is chosen by people."
     }
    ],
-   "art": "A microscope view crowded with many different cells, beside a jelly plate where only three small dots have grown, joined by an arrow labelled 'where are the rest?'",
-   "context": "This card shows how little of the microbial world has been studied, and why the number of kinds is still argued about."
+   "art": "Left: a microscope view crowded with many different cells. Right: a jelly plate in a dish with only three small dots grown on it, joined by an arrow labelled 'where are the rest?' between the two panels.",
+   "context": "This card shows how little of the microbial world has been studied, and why the number of kinds is still argued about.",
+   "tier": "rec"
   },
   {
    "concept": "Bacteria pass genes sideways to each other, so their family tree is partly a web",
@@ -430,7 +449,8 @@
     }
    ],
    "art": "A tree whose lower branches are joined by many thin sideways threads like a web, while the upper branches for animals and plants stay clearly separate.",
-   "context": "This card explains how bacteria share genes across kinds, and why that blurs both the idea of a species and the tree of life."
+   "context": "This card explains how bacteria share genes across kinds, and why that blurs both the idea of a species and the tree of life.",
+   "tier": "opt"
   },
   {
    "concept": "Before the microscope, several traditions reasoned that unseen life must exist",
@@ -453,7 +473,8 @@
     }
    ],
    "art": "A Jain nun gently sweeping a path with a soft broom, and a small cloth strainer over a water pot, with faint dots in the air and water around her.",
-   "context": "This card gives old ideas about unseen life from India and Rome, and says honestly how they differ from what the microscope showed."
+   "context": "This card gives old ideas about unseen life from India and Rome, and says honestly how they differ from what the microscope showed.",
+   "tier": "opt"
   },
   {
    "concept": "People put microbes to work: clean water, cooking gas, medicines and tests",
@@ -477,7 +498,8 @@
     }
    ],
    "art": "Four small scenes: a sewage tank with bubbles, a domed gobar gas plant with a pipe to a blue stove flame, a flask of bacteria beside a medicine vial, and an oil slick being eaten by bacteria.",
-   "context": "This card shows how people use microbes, and raises the argument about whether a living being can be owned."
+   "context": "This card shows how people use microbes, and raises the argument about whether a living being can be owned.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -613,7 +635,7 @@
   ],
   "art": [
    "A girl on a stool beside a woman stirring a pan, with pale strips of China grass on the counter and a tray waiting.",
-   "A round glass dish of clear jelly dotted with small coloured spots, each spot grown from one invisible cell.",
+   "A round glass dish of clear jelly, with a few small coloured spots growing on it at separate places, each spot labelled by a pin as grown from one invisible cell, and a lid beside it.",
    "A woman in the dress of the 1880s painting microbes at a table, with a row of jelly moulds on the shelf behind her."
   ]
  },
@@ -807,7 +829,7 @@
    "term": "micrometre",
    "meaning": "One thousandth of a millimetre. It is used to measure microbes.",
    "example": "A hair is about 70 micrometres wide and a bacterium is about 2.",
-   "art": "A ruler with a tiny gap between two millimetre marks cut into a thousand parts."
+   "art": "A ruler showing one millimetre between two marks with the gap shaded and cut into a thousand tiny parts, one part picked out and magnified in a circle, labelled '1 millimetre' and '1 micrometre'."
   },
   {
    "term": "nanometre",
@@ -843,7 +865,7 @@
    "term": "biofilm",
    "meaning": "A thin layer of bacteria stuck together on a surface and held in a slime they make.",
    "example": "The slippery coat on a stone in a stream is a biofilm.",
-   "art": "A stone in water with a slimy green layer."
+   "art": "A smooth stone lying in a shallow stream with a slimy green coat on its top, and a circle zoomed in showing many small rod-shaped bacteria stuck together in a slime layer, labelled 'biofilm'."
   },
   {
    "term": "spore",
@@ -855,13 +877,13 @@
    "term": "archaea",
    "meaning": "A group of single-celled beings with no nucleus who look like bacteria but are a separate group, with different chemistry and a different history.",
    "example": "Some archaea live in very hot springs and some in very salty water.",
-   "art": "A rod-shaped cell beside a hot spring."
+   "art": "A steaming hot spring pool in rock with a vapour cloud, and a zoomed-in circle showing a rod-shaped single cell with no nucleus, labelled 'archaea', beside the water."
   },
   {
    "term": "methane",
    "meaning": "A gas that burns easily and has no smell. Some archaea make it in swamps and in the stomachs of cows.",
    "example": "The gas in a village biogas plant is mostly methane, made by microbes from dung.",
-   "art": "A small bubble rising from a marsh."
+   "art": "A marsh with reeds and still dark water, bubbles rising from the mud to the surface, with a zoomed-in circle showing tiny rod-shaped cells in the mud, and a small flame above one bubble, labelled 'methane'."
   },
   {
    "term": "fungus",
@@ -897,13 +919,13 @@
    "term": "chitin",
    "meaning": "A tough material in the cell walls of fungi and in the shells of insects.",
    "example": "The hard coat of a beetle and the wall of a mushroom cell are both made partly of chitin.",
-   "art": "A beetle shell and a mushroom cell with the same pattern drawn on both."
+   "art": "Two shapes with the same fine pattern drawn on both: a beetle shell in brown, and a mushroom cell wall in pale cream, joined by a bracket labelled 'chitin' with the pattern drawn the same in both."
   },
   {
    "term": "protist",
    "meaning": "A living being, usually of one cell with a nucleus, who is not an animal, a plant or a fungus.",
    "example": "An amoeba and a diatom are protists.",
-   "art": "Three different single cells, one swimming, one flowing and one in a glassy shell."
+   "art": "Three different single cells drawn large side by side: an amoeba with a flowing blobby body, a swimming cell with a whip tail, and a diatom in a glassy shell, each with a label 'protist'."
   },
   {
    "term": "amoeba",
@@ -921,7 +943,7 @@
    "term": "diatom",
    "meaning": "A single-celled alga who lives inside a hard glass-like shell with a pattern on it.",
    "example": "A drop of seawater holds thousands of diatoms in many shapes.",
-   "art": "A tiny round shell with a pattern of fine lines."
+   "art": "One diatom drawn large and round, a glassy shell with a finely ruled pattern of radial lines and dots, with a drop of seawater beside it holding several other small diatoms in different shapes."
   },
   {
    "term": "virus",
@@ -939,7 +961,7 @@
    "term": "electron microscope",
    "meaning": "A microscope that uses beams of electrons and not light. It can show viruses and even single large molecules.",
    "example": "The first clear pictures of viruses came from electron microscopes.",
-   "art": "A tall machine with a screen showing a tiny virus shape."
+   "art": "A tall electron microscope, a column machine on a bench with a screen at its side showing a tiny round virus shape with spikes, drawn simply, with a beam line running down the column."
   },
   {
    "term": "pathogen",
@@ -963,7 +985,7 @@
    "term": "blue-green bacteria",
    "meaning": "Bacteria who make food from sunlight and give out oxygen. Another name is cyanobacteria.",
    "example": "A blue-green layer on a still pond is often made of cyanobacteria.",
-   "art": "A pond with a blue-green film and bubbles rising."
+   "art": "A still pond edge with a blue-green film floating across the surface and small bubbles rising from it, with a zoomed-in circle showing chains of small round cells, labelled 'cyanobacteria'."
   },
   {
    "term": "stromatolite",
@@ -987,7 +1009,7 @@
    "term": "gene",
    "meaning": "A short stretch of DNA that carries one piece of the instructions for a body.",
    "example": "A gene helps a bacterium make a protein that digests sugar.",
-   "art": "A short bright bead on a long DNA thread."
+   "art": "A long DNA thread drawn as a twisting ladder with one short bright stretch coloured gold along it, a small label 'gene' on the gold stretch and a small protein shape coming out of it."
   },
   {
    "term": "horizontal gene transfer",
@@ -999,7 +1021,7 @@
    "term": "species",
    "meaning": "One kind of living being. Naming species of microbes is hard, because many cannot be grown in a dish.",
    "example": "The bacteria in soil may include thousands of species in one handful.",
-   "art": "Several different cells drawn with a name tag on each."
+   "art": "Six different cells in a row: round, rod-shaped, spiral, with whip, in a glassy shell, and an amoeba shape, each with a small name tag tied to it, with a soil handful in the corner."
   },
   {
    "term": "agar",
@@ -1023,25 +1045,25 @@
    "term": "patent",
    "meaning": "A legal right given to an inventor to stop others from making or selling the same invention for a set time.",
    "example": "A scientist asked for a patent on a bacterium that eats oil.",
-   "art": "A paper with a seal and a tiny bacterium drawn beside the seal."
+   "art": "A paper certificate with a gold seal and a ribbon, and a rod-shaped bacterium drawn large beside the seal, with a small oil drop on a dish that the bacterium eats, labelled 'patent'."
   },
   {
    "term": "sewage",
    "meaning": "Used water and waste from homes and factories that is carried away in pipes.",
    "example": "Microbes in a sewage works break down much of the waste before the water goes back to the river.",
-   "art": "A pipe running into a pool with small bubbles."
+   "art": "A large pipe from a town running into a shallow settling pool with small bubbles rising, and a row of microscopic cells inside a zoomed circle at the pool, with a clean outflow channel to a river."
   },
   {
    "term": "insulin",
    "meaning": "A medicine that people with diabetes need, made by the body in healthy people. Today much of this medicine is made by bacteria or yeast that carry the gene for making insulin.",
    "example": "Engineered microbes in large tanks make insulin.",
-   "art": "A small bottle beside a tank with a tiny cell inside."
+   "art": "A small glass bottle of insulin beside a large steel tank in a factory, with a zoomed-in circle showing a tiny single cell inside the tank carrying a short bright gene strip, labelled 'insulin'."
   },
   {
    "term": "estimate",
    "meaning": "A careful guess about a number that cannot be counted exactly.",
    "example": "Nobody can count all the bacteria on Earth, so scientists make an estimate from samples.",
-   "art": "A scale with a question mark and a rough number written beside it."
+   "art": "A large dish of soil with many tiny dots, a small sample spoon taking dots out of it and counted in a small square, with a rough number written beside it and a question mark, labelled 'estimate'."
   },
   {
    "term": "fossil",
@@ -1053,7 +1075,7 @@
    "term": "pressure",
    "meaning": "A push on a surface, such as the weight of water above a deep-sea microbe.",
    "example": "Microbes at the bottom of the sea live under a great pressure of water.",
-   "art": "A diver's depth gauge beside a tiny cell on the sea floor."
+   "art": "A deep-sea scene: a tall column of water above, drawn as a stack of heavy blue layers, a depth gauge dial beside it, and at the sea floor a tiny single cell pressed by short arrows pushing in from all sides."
   },
   {
    "term": "particle",
@@ -1222,7 +1244,8 @@
      "parent": "Do the multiplication on a calculator if needed. 16,777,216 is about 1 crore and 68 lakh, or 1.68 crore, which is more than 1.6 crore. It is a model number. A real dish would have stopped long before.",
      "think": "A mould patch on bread begins from one spore. How could it become big enough to see in a few days?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Doubling Test: from one cell to a crowd, on paper\": squared paper, pencil and 2 colours of pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1369,7 +1392,8 @@
      "parent": "Yeast is a fungus and a single-celled living being. Nothing is tasted. Dispose of the yeast water down the sink.",
      "think": "If the yeast in the sugar bottle ate the sugar, what would happen if you gave the yeast more sugar?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yeast and sugar: do they make gas?\": 2 small clean plastic bottles, 2 balloons of the same size, 2 level teaspoons of dry yeast, 1 level teaspoon of sugar, warm water, string and a ruler, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1538,7 +1562,8 @@
      "parent": "Never open the bags. Spores can be breathed in. Wash your hands after touching the sealed bags.",
      "think": "If every home is full of spores, why does food not go mouldy at once?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spore Map Test: does the same number of spores fall everywhere? An optional extra\": 3 pieces of the same plain bread, 3 clear plastic zip bags, strong tape, marker, clean spoon and a little water, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1614,7 +1639,8 @@
      "parent": "A child 1.3 metres tall becomes 1.3 kilometres tall at this scale.",
      "think": "At this scale a bacterium is 2 millimetres and you are over a kilometre tall. What does that tell you about how small bacteria are?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How small is small? A ladder drawn 1,000 times bigger\": ruler with millimetres, plain paper strips or a sheet of paper, pencil, one of your own hairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1701,7 +1727,8 @@
      "parent": "Light has a limit. The finest detail a light microscope shows is about 0.2 micrometres, which is why most viruses need an electron microscope.",
      "think": "A virus is much smaller than any light microscope can show. Why might a better lens not be the answer?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A water-drop lens: see like Leeuwenhoek\": piece of clear plastic wrap or a clear plastic folder, small cup of water and a spoon or a dropper, newspaper or a page of small print, ruler with millimetre marks, paper towels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1776,7 +1803,8 @@
      "adult": false,
      "think": "Most microbes neither help nor harm us. Which of the beings in your kitchen did you not know were at work?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A kitchen hunt: where are the microbes at work?\": paper and a pencil, kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1843,7 +1871,8 @@
      "parent": "Science still knows much about viruses: what they are made of, how they copy and what they do to cells. It lacks a final word for 'alive'.",
      "think": "If science cannot say what 'alive' means, what does it still know about viruses?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Alive or not? A tick-box debate about viruses\": paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1967,7 +1996,8 @@
      "parent": "The result shows that more starter usually shortens the time. If both set at the same time, say so, and discuss why. Do not taste any of this curd.",
      "think": "If the bacteria double every so often, why might a bigger starting crowd reach 'enough to set the milk' sooner?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Curd in a cup: does more starter set milk faster?\": 2 small clean cups or steel bowls with lids or plates, 2 cups of milk from a sealed packet, fresh plain curd as the starter, teaspoon, towel and a steel box or a closed cupboard, bowl of warm tap water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2075,7 +2105,8 @@
     "Use two lenses, one over the other, and see if the picture gets bigger."
    ],
    "your_turn": "Design your own magnifier and test it. What changed that made it work better? What would you need to see a bacterium? Would a better lens be enough for a virus?",
-   "safety": "Marbles and bottle caps are choking hazards for children under 5, so keep them away. A grown-up does the cutting."
+   "safety": "Marbles and bottle caps are choking hazards for children under 5, so keep them away. A grown-up does the cutting.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A magnifier you build: make a millimetre look bigger\": piece of clear plastic wrap or a clear folder, small cup of water and a spoon or dropper, cardboard, clear plastic bottle cap, ruler with millimetre marks and a page of newspaper print, tape or a rubber band. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

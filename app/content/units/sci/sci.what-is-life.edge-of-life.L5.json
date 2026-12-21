@@ -27,115 +27,115 @@
    "term": "Virus",
    "meaning": "A virus is a set of instructions, called a genome, wrapped in a coat of protein. A virus can be copied only inside a living cell.",
    "example": "The virus that causes a common cold is copied inside the cells that line your nose.",
-   "art": "A small round particle with a coiled thread inside and a coat made of many identical small pieces."
+   "art": "A small round virus particle drawn large, with a coiled thread inside, labelled 'genome', and a coat made of many identical small pieces, labelled 'protein coat'. Pale background, a few contrast colours."
   },
   {
    "term": "Virion",
    "meaning": "A virion is one complete virus particle outside a cell. It is the form in which a virus travels from one cell to the next.",
    "example": "A sneeze carries thousands of virions in tiny drops of water.",
-   "art": "A single virus particle floating inside a tiny drop of water in the air."
+   "art": "A single virus particle floating inside a tiny round water droplet in the air, seen very magnified. The droplet drawn as a thin clear ring with a few cough spray dots near it. Labels: 'virion', 'drop of water'."
   },
   {
    "term": "Genome",
    "meaning": "A genome is the full set of instructions for building a living being or a virus. It is written as a long chain of chemical letters.",
    "example": "Your genome has about 3,000 million letters. The genome of a flu virus has about 13,500.",
-   "art": "A very long ribbon of four repeating colours beside a very short ribbon of the same four colours."
+   "art": "Two ribbons made of four repeating colours, red, blue, green and yellow. A very long ribbon folded in loops labelled 'your genome' and a very short ribbon labelled 'flu virus', with the short one at the same colour scale."
   },
   {
    "term": "DNA and RNA",
    "meaning": "DNA and RNA are the two chemicals that genomes are written in. Each is a long chain made of four kinds of small units, which we call letters.",
    "example": "Your genome is DNA. The genomes of the flu virus and the measles virus are RNA.",
-   "art": "A twisted ladder labelled DNA beside a single wavy strand labelled RNA, each built from four colours of beads."
+   "art": "On the left a twisted ladder labelled 'DNA' with rungs of four colours. On the right a single wavy strand labelled 'RNA' with a row of four colours of beads. Same four colours used in both. Plain background."
   },
   {
    "term": "Protein",
    "meaning": "A protein is a chain of small units called amino acids, folded into a shape that does a job. Cells build proteins by reading genes.",
    "example": "The coat of a virus is made of proteins. So are your muscles and the keratin of your nails.",
-   "art": "A string of coloured beads folding up into a compact, knobbly shape."
+   "art": "A chain of coloured beads at the left, each bead an amino acid, folding up in stages into a compact knobbly shape at the right. A small arrow shows the folding. A label: 'protein'."
   },
   {
    "term": "Capsid",
    "meaning": "A capsid is the protein coat of a virus. It is built from many copies of the same few proteins, and it protects the genome inside.",
    "example": "The capsid of tobacco mosaic virus is a hollow rod made of 2,130 copies of one protein.",
-   "art": "A hollow rod built from identical small blocks arranged in a spiral, with a thread running inside."
+   "art": "A hollow rod built from identical small blocks arranged in a spiral, with a thin thread running inside the hollow, shown in a cut-away end view. Label: 'tobacco mosaic virus capsid'. Blocks in one soft colour."
   },
   {
    "term": "Envelope",
    "meaning": "An envelope is a thin layer of fat that some viruses carry outside their capsid. The virus takes it from the membrane of the cell that made them.",
    "example": "Flu viruses and measles viruses have an envelope. Polio viruses do not.",
-   "art": "A virus capsid wrapped in a thin soft outer layer studded with small spikes."
+   "art": "A virus capsid, drawn as a round shape of small blocks, wrapped in a thin soft outer layer studded with small spikes sticking out. A cut-away edge shows the capsid inside the layer. Labels: 'envelope', 'spike'."
   },
   {
    "term": "Host cell",
    "meaning": "A host cell is a living cell that a virus gets into and that then builds new viruses.",
    "example": "For tobacco mosaic virus, the host cells are the leaf cells of tomato, tobacco and chilli plants.",
-   "art": "A large plant cell with a few small rod-shaped virus particles inside."
+   "art": "A large plant leaf cell with a thick wall and a green nucleus, and inside it a few small rod-shaped virus particles. A leaf icon of a tomato plant beside it. Label: 'host cell'."
   },
   {
    "term": "Receptor",
    "meaning": "A receptor is a molecule on the outside of a cell that has a job for the cell. A virus can enter only a cell whose receptor fits the virus's coat, as a lock fits a key.",
    "example": "The measles virus fits a receptor found on human cells, so measles spreads only among humans.",
-   "art": "A key-shaped spike on a virus fitting into a matching notch on the surface of a cell."
+   "art": "A key-shaped spike on the surface of a virus fitting into a matching notch on a cell surface. Both drawn large in contrasting colours with a small gap before they meet. Labels: 'spike', 'receptor'."
   },
   {
    "term": "Ribosome",
    "meaning": "A ribosome is a tiny machine inside a cell that reads instructions and joins amino acids into proteins. Every cell has ribosomes. No virus has them.",
    "example": "One bacterium holds thousands of ribosomes. They build virus proteins when a virus's instructions arrive.",
-   "art": "A small two-part blob with a ribbon passing through it and a chain of beads growing out of the top."
+   "art": "A small two-part blob, one part larger and one smaller, with a ribbon passing through the middle and a chain of beads growing out of the top. Label: 'ribosome'. Labels on the ribbon: 'instructions'."
   },
   {
    "term": "Mutation",
    "meaning": "A mutation is a change in a genome. Most mutations are copying mistakes, where one letter is swapped, lost or added.",
    "example": "Flu viruses pick up mutations every year, which is why last year's flu vaccine may not fit this year's virus.",
-   "art": "Two rows of coloured letters that match everywhere except one letter, which is circled."
+   "art": "Two rows of coloured letters, the upper row above the lower, matching everywhere except one letter, which is circled in both rows. A small arrow points to the circled letter. Label: 'one letter changed'."
   },
   {
    "term": "Darwinian evolution",
    "meaning": "Darwinian evolution is change over generations that happens when copies differ a little, the differences are passed on, and some copies leave more copies than others.",
    "example": "A virus with a mutation that helps them enter cells leaves more copies, so that mutation becomes common.",
-   "art": "Five rows of small shapes, where one slightly different shape becomes more and more common from the top row to the bottom."
+   "art": "Five rows of small round shapes. The top row has mostly plain shapes and one slightly different coloured shape. Each row down has more of the different one, until the bottom row is mostly the different shape. Label: 'becomes common'."
   },
   {
    "term": "Self-sustaining",
    "meaning": "Self-sustaining means keeping yourself going. A self-sustaining system takes in energy and materials and uses them to build and repair its own parts.",
    "example": "A curd bacterium takes in milk sugar and builds new parts from it. A virus particle on a spoon does not.",
-   "art": "A bacterium with arrows showing sugar going in and new parts being built inside."
+   "art": "A single bacterium cell with an arrow of sugar particles going in on one side, and several new small parts being built inside it, with small arrows. A cut line shows the cell wall. Labels: 'takes in', 'builds'."
   },
   {
    "term": "Working definition",
    "meaning": "A working definition is a rule that people agree to use for now, because it is useful. They expect to change it when they learn more.",
    "example": "NASA's definition of life is a working definition, written to guide the search for life on other worlds.",
-   "art": "A notebook page with a sentence written in pencil and an eraser lying beside it."
+   "art": "A notebook page with a sentence written in pencil and an eraser lying beside it, one word of the sentence half rubbed out and rewritten. A small label: 'a rule we can change'. Simple desk scene."
   },
   {
    "term": "Bacteriophage",
    "meaning": "A bacteriophage, or phage, is a virus whose host cells are bacteria. Phages are the most common viruses on Earth.",
    "example": "The phage called T4 infects the gut bacterium E. coli and looks like a tiny moon lander.",
-   "art": "A virus with an angular head, a straight tail and thin legs standing on the surface of a rod-shaped bacterium."
+   "art": "A bacteriophage like a tiny moon lander, with an angular head, a straight tail and thin legs, standing on the surface of a rod-shaped bacterium. Labels: 'phage', 'bacterium'. Magnified scale."
   },
   {
    "term": "Giant virus",
    "meaning": "A giant virus is a virus as large as a small bacterium, with hundreds or thousands of genes.",
    "example": "Mimivirus has about 1,000 genes. A flu virus has about 12.",
-   "art": "A large many-sided virus particle covered in fine fibres, drawn beside a much smaller flu virus for size."
+   "art": "A large many-sided virus particle covered in fine fibres, drawn beside a much smaller flu virus for size, and a small bacterium of about the same size as the giant virus. Labels: 'giant virus', 'flu virus', 'bacterium'."
   },
   {
    "term": "Viroid",
    "meaning": "A viroid is a short loop of RNA with no coat at all. A viroid carries no instructions for any protein, yet plant cells make copies of them.",
    "example": "A viroid of only 246 letters killed millions of coconut palms in the Philippines.",
-   "art": "A tiny closed loop of thread, drawn beside a much larger virus particle."
+   "art": "A tiny closed loop of RNA thread with no coat, drawn beside a much larger virus particle. A scale hint: the loop is a small fraction of the virus. Labels: 'viroid', 'virus'."
   },
   {
    "term": "Inactivate",
    "meaning": "To inactivate a virus is to damage them so that no cell can copy them any more.",
    "example": "Soap inactivates a flu virus by pulling apart the envelope of fat around them.",
-   "art": "A virus particle whose outer layer is peeling away in a patch of soap bubbles."
+   "art": "A flu virus with a round envelope drawn in bubbly soap foam, its outer layer peeling apart in patches, the core exposed. A few soap bubbles around it. Labels: 'soap', 'envelope torn'."
   },
   {
    "term": "Nanometre",
    "meaning": "A nanometre is a millionth of a millimetre. Scientists measure viruses in nanometres.",
    "example": "A flu virus is about 100 nanometres across. Ten thousand of them in a row would cross one millimetre.",
-   "art": "A ruler's one-millimetre mark magnified again and again until a row of tiny virus particles can be seen."
+   "art": "A ruler's one-millimetre mark magnified in steps, three frames each larger, until the last frame shows a row of tiny round virus particles lined up along the mark. Label: 'millimetre' and 'nanometres'."
   },
   {
    "term": "Astrobiology",
@@ -157,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away virus particle showing three labelled layers: a coiled genome in the middle, a capsid of repeating blocks, and an outer envelope with spikes.",
-   "context": "This card explains the parts of a virus: the genome, the capsid and, in some viruses, an envelope."
+   "context": "This card explains the parts of a virus: the genome, the capsid and, in some viruses, an envelope.",
+   "tier": "req"
   },
   {
    "concept": "What a cell has that a virus particle does not",
@@ -172,7 +173,8 @@
    ],
    "perspectives": [],
    "art": "A bacterium with a labelled membrane, ribosomes and an energy symbol, beside a virus particle with only a genome and a coat labelled.",
-   "context": "This card compares a virus particle with a living cell, part by part."
+   "context": "This card compares a virus particle with a living cell, part by part.",
+   "tier": "req"
   },
   {
    "concept": "How a cell copies a virus",
@@ -185,8 +187,9 @@
     "You can eat a tomato from a plant with mosaic virus. Your cells have no receptor that fits this virus."
    ],
    "perspectives": [],
-   "art": "Six small numbered pictures in a circle around a cell: a virus attaching, entering, shedding the coat, being copied, new particles forming, and the particles leaving.",
-   "context": "This card explains the six steps by which a cell copies a virus, and why each virus has only certain hosts."
+   "art": "Six small numbered pictures in a circle around a cell: 1 a virus attaching, 2 entering, 3 shedding the coat, 4 being copied, 5 new particles forming, 6 the particles leaving. A short word under each picture.",
+   "context": "This card explains the six steps by which a cell copies a virus, and why each virus has only certain hosts.",
+   "tier": "req"
   },
   {
    "concept": "Why viruses evolve, and why some evolve fast",
@@ -199,8 +202,9 @@
     "Coronaviruses have an unusual checking enzyme. It lets them keep a genome of 30,000 letters, which is very long for an RNA virus."
    ],
    "perspectives": [],
-   "art": "A row of virus genomes drawn as strips of letters, each with one or two changed letters, and one changed strip that becomes common in the row below.",
-   "context": "This card explains why viruses change over the years, using the three things that evolution needs."
+   "art": "A row of virus genomes drawn as strips of letters, each with one or two changed letters coloured in red. Below it a second row where one changed strip has become common, appearing three or four times. Labels: 'this year', 'later'.",
+   "context": "This card explains why viruses change over the years, using the three things that evolution needs.",
+   "tier": "req"
   },
   {
    "concept": "NASA's working definition of life, word by word",
@@ -226,7 +230,8 @@
     }
    ],
    "art": "The sentence 'Life is a self-sustaining chemical system capable of Darwinian evolution' written on a board, with its three parts underlined in three colours.",
-   "context": "This card takes NASA's definition of life apart, one part at a time, and shows where it runs into trouble."
+   "context": "This card takes NASA's definition of life apart, one part at a time, and shows where it runs into trouble.",
+   "tier": "req"
   },
   {
    "concept": "The great debate: is a virus alive?",
@@ -252,7 +257,8 @@
     }
    ],
    "art": "One virus particle in the middle of the page with three speech bubbles around it, reading 'a chemical', 'alive when inside a cell' and 'the word has no sharp edge'.",
-   "context": "This card sets out the three main answers scientists give to the question 'Is a virus alive?'"
+   "context": "This card sets out the three main answers scientists give to the question 'Is a virus alive?'",
+   "tier": "rec"
   },
   {
    "concept": "Giant viruses, tiny cells, viroids and prions: the cases in between",
@@ -266,7 +272,8 @@
    ],
    "perspectives": [],
    "art": "A long slope with seven things placed along it from left to right: a stone, a prion, a viroid, a small virus, a giant virus, a tiny bacterium inside another cell, and a free-living bacterium.",
-   "context": "This card is about the things that sit between viruses and cells, and below viruses, which make a sharp line hard to draw."
+   "context": "This card is about the things that sit between viruses and cells, and below viruses, which make a sharp line hard to draw.",
+   "tier": "rec"
   },
   {
    "concept": "Viruses sense, signal and wait",
@@ -287,8 +294,9 @@
      "explanation": "These are chemical switches. A molecule binds a protein, and the protein turns a gene on or off. They would rather not use the word 'decide', because nobody has shown any awareness behind it."
     }
    ],
-   "art": "Phages around a group of bacteria with small dots of signal drifting between them, and one phage curled up asleep inside a bacterium's genome.",
-   "context": "This card is about viruses that send and read signals, and about bacteria that keep a record of the viruses they have met."
+   "art": "Phages around a group of bacteria with small dots drifting between them, as signals. In one bacterium a phage genome sits curled up inside the bacterium's own genome, drawn in a different colour. Labels: 'signal', 'asleep'.",
+   "context": "This card is about viruses that send and read signals, and about bacteria that keep a record of the viruses they have met.",
+   "tier": "opt"
   },
   {
    "concept": "Where did viruses come from?",
@@ -313,8 +321,9 @@
      "explanation": "Things like viruses were copying themselves before the first true cells existed. On this view, viruses did not come from cells. They are as old as life, or older."
     }
    ],
-   "art": "Three small picture-stories side by side: a piece of genome leaving a cell in a coat, a small cell shrinking inside a big one, and loose strands being copied in an ancient pool.",
-   "context": "This card gives the three main ideas about where viruses came from. Nobody knows which is right."
+   "art": "Three small picture-stories side by side. A piece of genome leaving a cell inside a coat. A small cell shrinking inside a big cell. Loose strands being copied in an ancient pool. A caption under each. A question mark over all.",
+   "context": "This card gives the three main ideas about where viruses came from. Nobody knows which is right.",
+   "tier": "opt"
   },
   {
    "concept": "What viruses do in the living world",
@@ -327,8 +336,9 @@
     "Indian farmers spray a virus called HaNPV on chickpea and cotton. The virus infects only the caterpillars of the pod borer moth."
    ],
    "perspectives": [],
-   "art": "A sea scene in cross-section with bacteria bursting open in the water, tiny phages drifting out, and small arrows showing nutrients passing to other microbes.",
-   "context": "This card is about what viruses do in the sea, on farms and in our own genomes, apart from causing illness."
+   "art": "A sea scene in cross-section with bacteria bursting open in the water, tiny phages drifting out, and small arrows showing nutrients passing on to other microbes. A fish and a phytoplankton at the top. Label: 'nutrients recycled'.",
+   "context": "This card is about what viruses do in the sea, on farms and in our own genomes, apart from causing illness.",
+   "tier": "opt"
   },
   {
    "concept": "Life as we do not know it: what could be different on another world?",
@@ -340,8 +350,9 @@
     "Carol Cleland and Shelley Copley asked in 2005 whether a second kind of life might exist on Earth unnoticed, because all our tests look for our own kind."
    ],
    "perspectives": [],
-   "art": "Two imagined cells side by side: one in blue water with a familiar membrane, and one in an orange methane lake under a hazy sky with a differently built membrane.",
-   "context": "This card asks which features of Earth's life are truly needed, and which could be different on another world."
+   "art": "Two imagined cells side by side. Left: a cell in blue water with a familiar membrane. Right: a differently built cell in an orange methane lake under a hazy sky, with a thicker membrane. Labels: 'water', 'methane'.",
+   "context": "This card asks which features of Earth's life are truly needed, and which could be different on another world.",
+   "tier": "rec"
   },
   {
    "concept": "How could we recognise life that is not like ours?",
@@ -362,8 +373,9 @@
      "explanation": "Some minerals and some reactions without life can also make complicated things. A single number is too simple, and it has been tried on too few samples."
     }
    ],
-   "art": "A Viking lander on red soil with a small scoop, and above it a thought bubble showing a simple molecule and a very complicated one with a question mark.",
-   "context": "This card is about how scientists try to test for life without assuming it is built like life on Earth."
+   "art": "A Viking lander standing on red soil with a small sampling scoop, with a thought bubble above showing a simple molecule on one side and a very complicated one with a question mark on the other. Label: 'Viking'.",
+   "context": "This card is about how scientists try to test for life without assuming it is built like life on Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Why the definition matters in practice",
@@ -377,7 +389,8 @@
    ],
    "perspectives": [],
    "art": "Three small scenes: a doctor with a vaccine vial, a technician in a clean suit wiping a space lander, and a scientist reading a genome on a screen.",
-   "context": "This card explains why the definition of life changes real decisions in medicine, in space science and in laboratories."
+   "context": "This card explains why the definition of life changes real decisions in medicine, in space science and in laboratories.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -554,8 +567,8 @@
    "Dr Vasuki changes her mind about once a year. Is that a good or a bad thing in a scientist?"
   ],
   "art": [
-   "Ten tomato plants in grow bags in a straight row along a terrace parapet in Madurai, each bag standing on two bricks, in early morning light.",
-   "A close view of a tomato leaf with patches of light green and dark green side by side, and a few narrow curled leaflets.",
+   "Ten tomato plants in grow bags in a straight row along a terrace parapet in Madurai, each bag standing on two bricks, in early morning light. Small green plants with a few red fruits, a water can at one end.",
+   "A close view of a tomato leaf with patches of light green and dark green side by side, and a few narrow curled leaflets beside it. A fingertip-sized scale not needed. Warm morning light, a green stem at the base.",
    "Ten steel tumblers in a line on a kitchen counter, the first full of brown tamarind water and each one after it paler, with a girl holding a spoon.",
    "A girl on a dark terrace holding a leaf in one hand and looking at the green stain on her own thumb and finger in torchlight.",
    "A girl washing her hands with a cake of soap and a mug of water beside the last pot in the row, while a small boy holds a towel.",
@@ -655,7 +668,11 @@
      "items": [
       {
        "f": "A cold virus particle on a door handle",
-       "b": "C and E. They are chemical and their kind evolves. They do not keep themselves going, so no S."
+       "b": "C and E. They are chemical and their kind evolves. They do not keep themselves going, so no S.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A nose cell that a cold virus has entered",
@@ -663,19 +680,35 @@
       },
       {
        "f": "A bacterium in a bowl of curd",
-       "b": "C, S and E. They take in milk sugar, build their own parts, divide and evolve."
+       "b": "C, S and E. They take in milk sugar, build their own parts, divide and evolve.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle flame",
-       "b": "C and S. A flame is chemical and keeps going while wax lasts. A flame has no instructions to pass on, so no E."
+       "b": "C and S. A flame is chemical and keeps going while wax lasts. A flame has no instructions to pass on, so no E.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A salt crystal growing in a salt pan",
-       "b": "C only. A crystal adds more salt to its outside. It uses no energy to build itself and has no instructions that vary."
+       "b": "C only. A crystal adds more salt to its outside. It uses no energy to build itself and has no instructions that vary.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mule, who cannot have young",
-       "b": "C and S for certain. One mule cannot evolve, but horses and donkeys do. The definition is about a kind over generations. Argue E."
+       "b": "C and S for certain. One mule cannot evolve, but horses and donkeys do. The definition is about a kind over generations. Argue E.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry ragi seed kept in a dabba for a year",
@@ -699,7 +732,11 @@
       },
       {
        "f": "A mimivirus particle with about 1,000 genes",
-       "b": "C and E. Even with 1,000 genes, a mimivirus has no ribosomes and makes no energy. No S."
+       "b": "C and E. Even with 1,000 genes, a mimivirus has no ribosomes and makes no energy. No S.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A Carsonella bacterium, who lives only inside insect cells",
@@ -707,15 +744,27 @@
       },
       {
        "f": "A human red blood cell",
-       "b": "C and S. A red blood cell uses sugar and keeps going for about 120 days. They have no genome and never divide, so no E."
+       "b": "C and S. A red blood cell uses sugar and keeps going for about 120 days. They have no genome and never divide, so no E.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mitochondrion inside one of your cells",
-       "b": "C and E. A mitochondrion has their own small genome and divides, but cannot live outside a cell. Lynn Margulis argued in 1967 that their ancestors were free bacteria, and DNA later showed she was right."
+       "b": "C and E. A mitochondrion has their own small genome and divides, but cannot live outside a cell. Lynn Margulis argued in 1967 that their ancestors were free bacteria, and DNA later showed she was right.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A worker honeybee, who almost never has young",
-       "b": "C and S for certain. She almost never has young of her own, but her hive's kind evolves through her mother, the queen. Argue E."
+       "b": "C and S for certain. She almost never has young of her own, but her hive's kind evolves through her mother, the queen. Argue E.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A robot that builds exact copies of itself from scrap (imagined)",
@@ -731,7 +780,11 @@
       },
       {
        "f": "The Sun",
-       "b": "S only. The Sun keeps itself going for thousands of millions of years, by nuclear reactions and not chemical ones. The Sun makes no copies with small changes."
+       "b": "S only. The Sun keeps itself going for thousands of millions of years, by nuclear reactions and not chemical ones. The Sun makes no copies with small changes.",
+       "img": {
+        "src": "media/cards/edge-of-life-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1163,7 +1216,8 @@
      },
      "context": "This is the last step of the Copying Chain. Here you draw the graph, explain your results and think about who did the copying."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Copying Chain: what happens when copies are copied?\": sheets of A4 paper, ruler marked in millimetres, pencil and an eraser, scissors, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1357,7 +1411,8 @@
      },
      "context": "This is the last step of Two Liquids. Here you look for the pattern and connect it to cells and to other worlds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Liquids: what can water dissolve, and what can oil dissolve?\": small clear glasses or clear plastic cups, drinking water, cooking oil with little colour, table salt, ghee, dry teaspoons, sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1440,7 +1495,8 @@
      },
      "context": "This is the last step of Live, Killed or Inactivated?. Here you sort the words people use for viruses, and see that both kinds are used."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Live, Killed or Inactivated? The words on a vaccination card\": your vaccination card or booklet, pencil and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1525,7 +1581,8 @@
      },
      "context": "This is the last step of Walk the Scale. Here you measure out a grain of salt and yourself at the same scale."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk the Scale: how small is a virus?\": sheet of newspaper and a sheet of plain paper, ruler and a measuring tape, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1610,7 +1667,8 @@
      },
      "context": "This is the last step of Pori Rafts. Here you break the rafts, watch them form again and link this to a virus's coat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pori Rafts: can parts put themselves together?\": wide bowl or a steel plate with a rim, fresh puffed rice, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1703,7 +1761,8 @@
      },
      "context": "This is the last step of Soap and the Fatty Coat. Here you connect the bottles to a virus's envelope, and learn which viruses have none."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soap and the Fatty Coat: why soap inactivates some viruses\": small clear bottles or jars with tight lids, water, cooking oil, liquid soap or dishwashing liquid, clock and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1784,7 +1843,8 @@
      },
      "context": "This is the last step of A Being for Another World. Here you test your invented being against NASA's three parts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Being for Another World: invent a life form and test it\": plain paper and colour pencils, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1863,7 +1923,8 @@
      },
      "context": "This is the last step of Switch Sides. Here you say where the two sides really disagree."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Switch Sides: argue that a virus is alive, then that they are not\": slips of paper, pen and a clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1969,7 +2030,8 @@
      "wait": "Do this on day 3",
      "context": "This is the last step of the Family Verdict. Here you tally the answers, sort the reasons and write the report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Family Verdict: what do people think 'alive' means?\": notebook and a pen, phone, chart paper or a plain sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2065,7 +2127,8 @@
      },
      "context": "This is the last step of Block the Key. Here you design your own blocker, and then the virus key changes shape."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Block the Key: stop a virus entering without harming the cell\": thin cardboard from a cereal or biscuit box, scissors and a pencil, paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2155,7 +2218,8 @@
      },
      "context": "This is the last step of the Mistake-Proof Message. Here you design your own system, test it, and ask whether copying mistakes are always bad."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mistake-Proof Message: design a way to copy without errors\": paper slips and a pencil, clock or timer with a seconds hand, book or card, message: AUGGCAUUCGAAGCUUACGGAUCC. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

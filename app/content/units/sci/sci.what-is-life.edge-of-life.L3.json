@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A checklist on a clipboard with nine ticks: move, energy, sense, grow, young, waste, food, cells, instructions.",
-   "context": "This card gives the list of tests we will use on every tricky case in this lesson."
+   "context": "This card gives the list of tests we will use on every tricky case in this lesson.",
+   "tier": "req"
   },
   {
    "concept": "Fire: it does many things, but it is not alive",
@@ -157,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "A candle flame with arrows: wax going in, air going in, smoke, heat and light coming out, and a red cross over a 'cells' label.",
-   "context": "Fire is the most famous tricky case. This card explains why it passes many tests of life and still fails."
+   "context": "Fire is the most famous tricky case. This card explains why it passes many tests of life and still fails.",
+   "tier": "req"
   },
   {
    "concept": "Your cells do a slow, controlled burning",
@@ -170,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "Split picture: on the left a candle flame, on the right a child's body with a gentle glow inside, and the same three arrows (energy, carbon dioxide, water) coming out of both.",
-   "context": "Fire is not alive. But this card shows how close the chemistry of fire is to the chemistry inside you."
+   "context": "Fire is not alive. But this card shows how close the chemistry of fire is to the chemistry inside you.",
+   "tier": "rec"
   },
   {
    "concept": "Crystals grow from outside, living things grow from inside",
@@ -183,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "Two panels: a salt crystal growing as layers of tiny cubes stack on its outside, and a seedling with arrows showing water and air going in and a new leaf unfolding from inside.",
-   "context": "Crystals grow, so are they alive? This card explains the difference between growing from outside and growing from inside."
+   "context": "Crystals grow, so are they alive? This card explains the difference between growing from outside and growing from inside.",
+   "tier": "req"
   },
   {
    "concept": "Dormant: alive but resting",
@@ -196,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A cut-open karamani seed showing a curled baby plant and their stored food, with a small 'zzz' above the seed.",
-   "context": "This card is about things that seem dead but are only resting. It explains why a dry seed is alive."
+   "context": "This card is about things that seem dead but are only resting. It explains why a dry seed is alive.",
+   "tier": "req"
   },
   {
    "concept": "Water bears: the animals that dry up and wake again",
@@ -221,7 +226,8 @@
     }
    ],
    "art": "A water bear walking on moss, then the same water bear curled into a tiny dry barrel, then waking again in a water drop.",
-   "context": "This card is about water bears, tiny animals that can dry out completely and come back. It asks if a dried water bear is alive."
+   "context": "This card is about water bears, tiny animals that can dry out completely and come back. It asks if a dried water bear is alive.",
+   "tier": "rec"
   },
   {
    "concept": "Viruses: on the edge of life",
@@ -247,7 +253,8 @@
     }
    ],
    "art": "A virus drifting alone, still and grey, then the same virus inside a big cell that glows busily, building many small copies.",
-   "context": "This card explains what a virus is, and why scientists still argue whether viruses are alive."
+   "context": "This card explains what a virus is, and why scientists still argue whether viruses are alive.",
+   "tier": "req"
   },
   {
    "concept": "A virus that hides and waits",
@@ -260,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A bacterium with a small curled strand tucked inside their instruction loop, like a bookmark hidden in a book.",
-   "context": "This card is about viruses that hide inside cells, and about the scientist who discovered one."
+   "context": "This card is about viruses that hide inside cells, and about the scientist who discovered one.",
+   "tier": "opt"
   },
   {
    "concept": "Robots: they move and sense, but are not alive",
@@ -285,7 +293,8 @@
     }
    ],
    "art": "A toy robot and a puppy side by side, each with a checklist: the puppy has nine ticks, the robot has two.",
-   "context": "Robots move and sense. This card explains why they are still not alive, and asks whether one could ever be."
+   "context": "Robots move and sense. This card explains why they are still not alive, and asks whether one could ever be.",
+   "tier": "opt"
   },
   {
    "concept": "Life is made of ordinary atoms",
@@ -298,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "A child made of tiny glowing dots, with arrows linking the dots to a cloud, a river, a coal lump and a star.",
-   "context": "This card goes down to atoms. It asks what living things are really made of."
+   "context": "This card goes down to atoms. It asks what living things are really made of.",
+   "tier": "rec"
   },
   {
    "concept": "Living things keep themselves going",
@@ -310,7 +320,8 @@
    ],
    "perspectives": [],
    "art": "A child drawn as a whirlpool shape, with food and air flowing in and out, and the shape staying the same.",
-   "context": "This card gives a different way to see life: not as a list, but as something that keeps itself going."
+   "context": "This card gives a different way to see life: not as a list, but as something that keeps itself going.",
+   "tier": "opt"
   },
   {
    "concept": "No one agreed definition of life",
@@ -334,8 +345,9 @@
      "explanation": "Maybe life has no sharp edge, like the colours of a rainbow. Red and yellow are clearly different, but nobody can point to where orange begins."
     }
    ],
-   "art": "Three scientists holding three different dictionaries, each one pointing at a different tricky case: a mule, a fire and a seed.",
-   "context": "Scientists do not agree on one sentence that defines life. This card shows some of their best tries."
+   "art": "Three panels side by side, each with one tricky case labelled and a small dictionary open beside it. Left: a mule. Middle: a candle flame. Right: a dry seed. Each dictionary has a different entry.",
+   "context": "Scientists do not agree on one sentence that defines life. This card shows some of their best tries.",
+   "tier": "opt"
   },
   {
    "concept": "How did the first living thing begin?",
@@ -347,7 +359,8 @@
    ],
    "perspectives": [],
    "art": "A young Earth with volcanoes, lightning and a warm pool, and inside the pool a tiny bubble with a coiled strand.",
-   "context": "This card goes back to the very beginning: how the first life came from non-living things. Nobody knows yet."
+   "context": "This card goes back to the very beginning: how the first life came from non-living things. Nobody knows yet.",
+   "tier": "rec"
   },
   {
    "concept": "J.C. Bose: the living and the non-living respond alike",
@@ -368,7 +381,8 @@
     }
    ],
    "art": "J.C. Bose in his Kolkata laboratory beside a touch-me-not plant connected to a fine pointer that draws a wavy line.",
-   "context": "This card is about J.C. Bose, an Indian scientist who asked whether living and non-living things are really so different."
+   "context": "This card is about J.C. Bose, an Indian scientist who asked whether living and non-living things are really so different.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -548,8 +562,8 @@
   "art": [
    "A Dutch brick house in Delft in a dry summer, with a woman on a ladder scraping red-brown dust from a lead gutter.",
    "An old man holding a tiny brass lens very close to his eye, and his daughter beside him with a bowl of dust.",
-   "Seen through the lens: brown lumps swelling in a water drop, and one stretching out a tail with two spinning wheels at their front.",
-   "A glass slip drying on a sunny windowsill, with a jug of rainwater beside it.",
+   "A drop of water seen through a lens with brown lumps swelling in it, and one lump stretching out a tail with two small wheels spinning at the front. Several more lumps around it are beginning to wake.",
+   "A glass slip drying on a sunny windowsill, with a brown stain on it, a jug of rainwater beside it and a small dropper. Warm sunlight comes through the window. Objects only.",
    "Rain drumming on a dark roof at night, and inside the gutter tiny wheel-animals waking up, glowing faintly."
   ]
  },
@@ -1784,7 +1798,8 @@
       "why": "The seeds were dormant: alive but resting. Their life processes went on very slowly all week. Picking 'dead and brought back' is how many people first explain it. But water cannot bring a dead seed back: a boiled seed stays still in water."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sleeping Seeds: is a dry seed alive?\": dry whole moong seeds, small pebbles from a plant pot, 3 small steel plates or saucers, cotton wool or tissue, water in a cup, ruler, hand lens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1944,7 +1959,8 @@
      "parent": "A good answer: What I think: dried yeast is alive but resting. What I saw: the warm yeast balloon grew to 30 cm round, but the no-yeast balloon stayed at 10 cm. Why: the yeast woke up, ate the sugar and gave off gas. Cold slows living things down."
     }
    ],
-   "problem": "Living things take in food and give off waste. If dried yeast is alive, the yeast should eat sugar and give off a waste gas. In this test a balloon on each bottle catches any gas. You compare bottles with and without yeast."
+   "problem": "Living things take in food and give off waste. If dried yeast is alive, the yeast should eat sugar and give off a waste gas. In this test a balloon on each bottle catches any gas. You compare bottles with and without yeast.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balloon Test: is dried yeast alive?\": dried yeast, hand lens, sugar, 3 small empty plastic bottles of the same size, 3 balloons, warm water, funnel or a rolled paper cone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2087,7 +2103,8 @@
      "parent": "A good answer: What I think: the crystal is not alive. What I saw: small crystals grew on the thread (they may be only a few millimetres), but only salt built up on the outside, and it did nothing else. The plain water thread stayed bare. Why: the salt came out of the water as the water evaporated. The crystal has no cells and takes in no food."
     }
    ],
-   "problem": "Salt crystals grow bigger. Growing is one sign of life. You grow salt crystals on a thread. Then you compare how a crystal grows with how a seedling grows."
+   "problem": "Salt crystals grow bigger. Growing is one sign of life. You grow salt crystals on a thread. Then you compare how a crystal grows with how a seedling grows.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crystal Garden: it grows, but is it alive?\": salt, 2 clean glass jars, water from the tap or a filter, cotton thread, hand lens, ruler, dark steel plate or a black paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2181,7 +2198,8 @@
      },
      "think": "Keep your tray. At the end of this lesson, sort it again. Will you change anything?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tray with a pebble, a dry moong seed, a candle, a fresh leaf, a dry leaf, a spoon of salt, a toy car, a thread, a feather and bread, with three paper signs ALIVE, NOT ALIVE and ONCE ALIVE."
   },
   {
    "id": "a2",
@@ -2304,7 +2322,8 @@
      "parent": "A good verdict: 'Not alive. The flame moved, grew, used fuel and oxygen, made waste and started a new flame. But it has no cells and passes on no instructions.' If your child says it is a little bit alive, ask what it would need to be fully alive. Then ask: the flame and you both made the spoon misty and both felt warm. Why might that be?"
     }
    ],
-   "problem": "A candle flame seems to do many things that living things do. In this trial, you test the flame against each sign of life, one at a time. Then you decide whether fire is alive."
+   "problem": "A candle flame seems to do many things that living things do. In this trial, you test the flame against each sign of life, one at a time. Then you decide whether fire is alive.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a short candle on a steel plate, a matchbox, a clear glass tumbler, two steel spoons, a second unlit candle and a card showing the signs of life."
   },
   {
    "id": "a3",
@@ -2401,7 +2420,8 @@
       "why": "They were in the moss all along, dried out and resting. Water woke them. Picking 'the water made them' is the old idea of spontaneous generation. Scientists showed long ago that living things only come from other living things."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a small clump of dry moss, a saucer of water, a dark-bottomed plate, a dropper and a hand lens or phone microscope clip."
   },
   {
    "id": "a4",
@@ -2501,7 +2521,8 @@
       "why": "A virus carries instructions and makes copies, like living things. But they can only do this inside a cell, and alone they make no copies. That is why viruses sit on the edge of life. Picking 'animals' is a common mix-up. Viruses have no cells at all, while every animal is made of many cells."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a cardboard box with a door cut in one side, about twenty building blocks, a folded paper reading MAKE MORE OF ME, and a paper cap or a bowl."
   },
   {
    "id": "a5",
@@ -2582,7 +2603,8 @@
      "kid": "Look at the toy's crosses. For each one, say what the toy would need.",
      "think": "If someone built a robot that could find its own food, repair itself and build copies, would you call it alive?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a battery toy robot, a potted tulsi plant, a sheet of paper and a pencil."
   },
   {
    "id": "a6",
@@ -2662,7 +2684,8 @@
       "why": "Tricky cases sit in between. A virus makes copies but only inside a cell. A dry seed shows no signs, yet wakes later. Picking 'scientists have not tried' is not right. They have tried for hundreds of years, and the tricky cases are exactly what they argue about."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a long piece of string or dupatta stretched across a table, two paper signs reading SURELY ALIVE and SURELY NOT ALIVE at its ends, and twelve small cards in a row beneath."
   }
  ],
  "projects": [
@@ -2745,7 +2768,8 @@
       "why": "The crystal really does grow, so 'Crystals do not really grow' is wrong. But it grows only by stacking more salt on the outside. Living things grow from inside, using food. 'Only animals grow' forgets plants, which grow all their lives."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Museum of Tricky Cases\": big sheet of chart paper or a tray, your crystal thread, colour pencils and small paper label cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2830,7 +2854,8 @@
      }
     }
    ],
-   "safety": "A grown-up heats the soil in a pan. The pan and soil stay hot for a while: let them cool fully before children touch them."
+   "safety": "A grown-up heats the soil in a pan. The pan and soil stay hot for a while: let them cool fully before children touch them.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: paper and colour pencils, a shoebox model robot, two small cups of soil (one heated), two small plastic bottles, two balloons, sugar and a jug of warm water."
   },
   {
    "id": "c2",
@@ -2920,7 +2945,8 @@
      "kid": "Each month, sprout 6 seeds from your jar. Count how many wake up.",
      "think": "A farmer's best seeds grow into plants that suit her fields. If an old kind of seed is lost, nobody can ever grow that kind again. Why might it matter to keep old kinds of seeds alive?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a bowl of moong seeds, small glass jars with lids, a cotton cloth, a sheet of newspaper and dried neem leaves."
   }
  ],
  "videos": [

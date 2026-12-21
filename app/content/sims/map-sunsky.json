@@ -1,0 +1,57 @@
+{
+  "sci.day-night-seasons.sun-appears-to-move": [
+    {
+      "id": "sun-path-shadow",
+      "title": "The Sun's path and a shadow",
+      "why": "Slide through a day and watch the Sun cross the sky while a stick's shadow turns and changes length."
+    },
+    {
+      "id": "spin-or-sun",
+      "title": "Is the Sun moving, or is the Earth?",
+      "why": "Stand on the ground in Delhi and watch the Sun cross the sky, while from space the Earth does the turning."
+    }
+  ],
+  "sci.light.shadows": [
+    {
+      "id": "toy-torch-wall",
+      "title": "Toy, torch and wall",
+      "why": "Move a toy between a torch and a wall: the shadow grows near the torch, doubles with two torches and goes fuzzy with a big one."
+    },
+    {
+      "id": "sun-height-shadow",
+      "title": "The Sun's height and the shadow's length",
+      "why": "Slide the time, the day and the place to see how a high Sun makes a short shadow and a low Sun a long one."
+    }
+  ],
+  "sci.day-night-seasons.time-zones": [
+    {
+      "id": "noon-travels-west",
+      "title": "Noon travels west",
+      "why": "Turn the Earth and see noon reach Dibrugarh long before Dwarka, though every Indian clock shows the same time."
+    },
+    {
+      "id": "pole-star-height",
+      "title": "The Pole Star and your latitude",
+      "why": "The Pole Star's height above the north horizon is the same as your latitude."
+    }
+  ],
+  "sci.sky.stargazing": [
+    {
+      "id": "pole-star-height",
+      "title": "The Pole Star and your latitude",
+      "why": "Slide from Kanyakumari to Srinagar and watch the Pole Star rise while the whole sky turns round it."
+    },
+    {
+      "id": "saptarishi-side",
+      "title": "The Saptarishi from the side",
+      "why": "Fly round the seven stars and see that they are at very different distances, not neighbours."
+    }
+  ],
+  "sci.sky.the-sun": [
+    {
+      "id": "cut-open-sun",
+      "title": "The cut-open Sun",
+      "why": "Slice the Sun open to see its layers, and see why its edge is gas fading into fog, not a solid skin."
+    }
+  ]
+}

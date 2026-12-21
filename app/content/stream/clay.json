@@ -1,0 +1,4454 @@
+[
+ {
+  "id": "pinchpot",
+  "name": "Pinch a small pot from a ball of clay",
+  "level": 1,
+  "idea": "Wet clay keeps the shape your fingers give it. A ball of clay becomes a pot with a thumb, a pinch and a turn. This is one of the oldest ways people have made pots.",
+  "need": "real clay as big as two lemons (from a potter, a plant nursery that sells potter's clay, or a river bank with a grown-up), or air-dry clay if you cannot get real clay; a bowl of water, an old cloth or newspaper to work on, a ruler, a toothpick, a notebook",
+  "about": "You will make a small pot with only your hands, and dry it in the shade and the sun. It takes 30 minutes to make and three days to dry. The pot is sun-dried, not fired, so it is for dry things: seeds, coins, hair clips. It cannot hold water, and you will find out why. Real clay is best for this, because you can feel how water changes it. Air-dry clay works too, but it feels different and has other things mixed in.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M14 32a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+    ],
+    [
+     "thin",
+     "M54 32H70"
+    ],
+    [
+     "soft",
+     "M78 18Q78 48 98 48Q118 48 118 18L109 18Q109 39 98 39Q87 39 87 18Z"
+    ],
+    [
+     "thin",
+     "M126 32H142"
+    ],
+    [
+     "soft",
+     "M148 14Q148 48 170 48Q192 48 192 14L187 14Q187 43 170 43Q153 43 153 14Z"
+    ]
+   ],
+   "text": [
+    [
+     30,
+     64,
+     "a ball"
+    ],
+    [
+     98,
+     64,
+     "a thumb hole"
+    ],
+    [
+     170,
+     64,
+     "a pot"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Get the clay ready. Press and fold it on the cloth 20 times, like chapati dough, until it feels the same all through. Then test it. Roll a piece into a rope as thick as a pencil and wind it round your finger. If the rope bends with no cracks, the clay is ready. If it cracks, wet your hands and knead again. If it sticks to your fingers like paste, leave it on newspaper for 15 minutes to lose some water.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M22 34a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"
+      ],
+      [
+       "thin",
+       "M66 34H86"
+      ],
+      [
+       "soft",
+       "M92 30h50v7h-50Z"
+      ],
+      [
+       "thin",
+       "M148 34H160"
+      ],
+      [
+       "soft",
+       "M163 34a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"
+      ],
+      [
+       "paper",
+       "M168 34a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       68,
+       "knead"
+      ],
+      [
+       112,
+       68,
+       "roll a rope"
+      ],
+      [
+       172,
+       68,
+       "no cracks"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Roll a ball as big as a lemon. Hold the ball in one palm. Push the thumb of your other hand straight down into the middle. Stop when you feel about one finger-width of clay left under your thumb. That is the floor of the pot. If your thumb goes right through, squash the ball and start again. Clay forgives.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M28 38a22 22 0 1 0 44 0a22 22 0 1 0 -44 0"
+      ],
+      [
+       "cut",
+       "M50 2L50 30M51.9 26.5L50 30L48.1 26.5"
+      ],
+      [
+       "thin",
+       "M84 38H104"
+      ],
+      [
+       "soft",
+       "M116 16Q116 58 141 58Q166 58 166 16L149 16Q149 41 141 41Q133 41 133 16Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       74,
+       "thumb in"
+      ],
+      [
+       141,
+       74,
+       "thick walls"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Pinch and turn. Keep your thumb inside and your fingers outside. Pinch gently at the bottom, turn the ball a little, and pinch again. Go round once at the bottom, then once in the middle, then once near the top. The walls get thinner and the pot gets wider. Stop when the wall is about as thick as a pencil all the way round.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M14 18Q14 58 36 58Q58 58 58 18L44 18Q44 44 36 44Q28 44 28 18Z"
+      ],
+      [
+       "thin",
+       "M64 38H76"
+      ],
+      [
+       "soft",
+       "M82 18Q82 58 106 58Q130 58 130 18L121 18Q121 49 106 49Q91 49 91 18Z"
+      ],
+      [
+       "thin",
+       "M136 38H146"
+      ],
+      [
+       "soft",
+       "M150 18Q150 58 173 58Q196 58 196 18L191 18Q191 53 173 53Q155 53 155 18Z"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       74,
+       "bottom"
+      ],
+      [
+       106,
+       74,
+       "middle"
+      ],
+      [
+       173,
+       74,
+       "top"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mend and finish. If the rim cracks, your clay is drying. Dip one finger in water and stroke the crack shut. Do not pour water on the pot: too much water makes it sag. Tap the pot gently on the table to make a flat base so that it stands. Smooth the rim with a damp finger. Scratch your name and the date underneath with a stick.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 14Q70 58 100 58Q130 58 130 14L124 14Q124 52 100 52Q76 52 76 14Z"
+      ],
+      [
+       "thin",
+       "M40 58H160"
+      ],
+      [
+       "cut",
+       "M100 2L100 12M101.9 8.5L100 12L98.1 8.5"
+      ],
+      [
+       "red",
+       "M72 14l5 9"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "flat base, smooth rim"
+      ],
+      [
+       48,
+       20,
+       "a crack"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dry it slowly. Stand the pot on newspaper in the shade, away from the fan, for two days. Turn it upside down on the second day so the base can dry. On the third day, put it in the sun. Each day, hold the pot against your cheek. Damp clay feels cool. Dry clay does not. Notice the colour too: the clay gets lighter as it dries.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day 1: shade, right way up",
+      "day 2: shade, upside down",
+      "day 3: in the sun",
+      "each day: cheek test. cool or not?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Measure how far across the rim is, on day 1 and on day 3. Write both numbers. Did the pot get smaller? Then use your pot for dry things only. A sun-dried pot goes soft again in water. Wash your hands and the bowl outside or over a bucket, not in the sink: clay settles in pipes and blocks them. Let the muddy water stand, pour the clear water on the soil, and put the mud back on the ground.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M60 26Q60 62 100 62Q140 62 140 26L134 26Q134 56 100 56Q66 56 66 26Z"
+      ],
+      [
+       "thin",
+       "M60 18H140M60 14V22M140 14V22"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       10,
+       "measure across the rim"
+      ],
+      [
+       100,
+       77,
+       "day 1: __ cm     day 3: __ cm"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why wet clay keeps its shape",
+    "text": "Clay is rock that water and weather have broken down over a very long time. The grains are far too small to see: each is smaller than two thousandths of a millimetre across. Under a strong microscope, most of them are flat, like tiny plates.\n\nA thin skin of water sits between the plates. The water lets the plates slide past each other when you push, and it also holds them together when you stop. So the clay moves under your thumb and then stays where you left it. Potters call this being plastic.\n\nWith too little water the plates lock and the clay cracks. With too much, the plates float apart and the clay turns to runny mud. Sand is different: sand grains are big and lumpy, so a shape made of wet sand crumbles when it dries. This is what we know so far. Scientists who study clay are still working out exactly how water sits on the plates.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 22h50v5h-50Z"
+      ],
+      [
+       "soft",
+       "M70 34h50v5h-50Z"
+      ],
+      [
+       "soft",
+       "M45 46h50v5h-50Z"
+      ],
+      [
+       "soft",
+       "M80 58h50v5h-50Z"
+      ],
+      [
+       "dark",
+       "M58.4 30.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M82.4 30.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M98.4 42.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M74.4 42.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M68.4 54.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M90.4 54.5a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "cut",
+       "M140 24L165 24M161.5 22.1L165 24L161.5 25.9"
+      ],
+      [
+       "cut",
+       "M165 48L140 48M143.5 49.9L140 48L143.5 46.1"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       76,
+       "clay plates, water between"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 0,
+       "path": "M40 22H62H40",
+       "dur": 3,
+       "loop": true
+      },
+      {
+       "item": 2,
+       "path": "M45 46H25H45",
+       "dur": 3,
+       "loop": true
+      }
+     ],
+     "caption": "Four flat clay plates lie in a stack with small drops of water between them. The top plate slides to the right and back, and the third plate slides to the left and back. The water lets them slide without coming apart."
+    },
+    "wish": "A slider for how much water is in the clay. Dry: the plates touch and do not move, and a crack opens. Damp: the plates slide and stay. Too wet: the plates drift apart.",
+    "unit": "sci.materials.properties"
+   },
+   {
+    "kind": "history",
+    "t": "Pots before farms",
+    "when": "about 20,000 years ago, and still argued",
+    "text": "Who made the first pot? Nobody knows a name, and there was surely more than one first potter. The oldest pieces of pots found so far come from Xianrendong, a cave in southern China. In 2012 a team from China and the United States, with Wu Xiaohong of Peking University as first author, dated them to about 20,000 years ago. The people who made them hunted and gathered food. They did not farm.\n\nThis surprised many archaeologists, who had thought that pots came only after farming began. Some researchers still question the dates, because the layers in the cave floor are hard to read. And older pots may yet be found somewhere else.\n\nIn South Asia, early pots have been found at Mehrgarh, in today's Pakistan, and in the Ganga plain. They are thousands of years older than the Harappan cities. How old exactly is still argued. All of these early pots were built by hand, with no wheel."
+   },
+   {
+    "kind": "maths",
+    "t": "How thick is the wall?",
+    "text": "A pot dries best when the wall is the same thickness everywhere. Thick parts dry slowly and thin parts dry fast, and the pull between them makes cracks. You can measure the wall without cutting the pot. Push a toothpick through the wall, pinch it where it meets the outside, pull it out, and measure from your pinch to the tip. Then smooth the tiny hole shut.",
+    "worked": [
+     {
+      "t": "Yazhini measures the wall near the base",
+      "eq": "9 mm"
+     },
+     {
+      "t": "She measures near the rim",
+      "eq": "5 mm"
+     },
+     {
+      "t": "The difference",
+      "eq": "9 − 5 = 4 mm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Where should Yazhini pinch more: near the base or near the rim?",
+      "a": "Near the base. The wall there is 4 mm thicker.",
+      "hint": "Pinching makes a wall thinner."
+     }
+    ],
+    "unit": "math.length.comparing-length"
+   }
+  ],
+  "try_next": "Make two tiny pots the size of a bottle cap and dry them fully. Fill one with water and watch for ten minutes. Leave the other dry. What happens to the wet one, and how long does it take? This is why the potter fires her pots.",
+  "after": "You can now turn a ball of clay into a pot with your hands, and you know why clay moves when wet and holds when left alone. Here is a question to ask at home. Which things in your kitchen were once wet clay? Look at cups, plates, tiles and the water pot.",
+  "topics": [
+   "sci.materials",
+   "math.length"
+  ],
+  "words": [
+   "material",
+   "propert",
+   "length"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Shape the pot",
+    "text": "Knead the clay, make the ball, pinch the pot, and write your name underneath. Measure across the rim and write the number.",
+    "wait": "Leave it in the shade, away from the fan."
+   },
+   {
+    "day": 2,
+    "t": "Turn it over",
+    "text": "Do the cheek test: is the clay still cool? Turn the pot upside down so the base dries. Look for cracks and write where they are.",
+    "wait": "One more day in the shade."
+   },
+   {
+    "day": 3,
+    "t": "Sun and measure",
+    "text": "Put the pot in the sun for the day. In the evening, do the cheek test again and measure across the rim. Compare with day 1."
+   }
+  ]
+ },
+ {
+  "id": "diya",
+  "name": "Make a diya, a clay lamp",
+  "level": 1,
+  "idea": "A diya is a tiny bowl with a lip. The bowl holds oil and the lip holds a cotton wick. The oil climbs the wick by itself, and the flame feeds on the oil.",
+  "need": "real clay as big as a lemon (from a potter or a river bank with a grown-up; real clay is needed if the lamp will ever be lit), a little water, an old cloth, a stick or the cap of a pen for patterns, a strip of tissue paper and a glass of water with a pinch of turmeric for the test. For lighting, done only by a grown-up: a cotton wick, a spoon of cooking oil, a steel plate.",
+  "about": "You will shape four clay lamps, dry them for three days, and test how a wick lifts liquid, using tissue and turmeric water. Making takes 20 minutes. A lamp is lit only by a grown-up, with you watching. A lamp of air-dry clay is for looking at and is never lit, because air-dry clay can have paper and glue in it. In Tamil the lamp is an agal vilakku, in Telugu a pramida, in Kannada a hanate, in Hindi a diya, in Bengali a pradip.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M60 30Q60 56 100 56Q140 56 140 30L134 30Q134 50 100 50Q66 50 66 30Z"
+    ],
+    [
+     "thin",
+     "M100 50Q125 46 140 30L146 24"
+    ],
+    [
+     "fill",
+     "M146 24C141 17 144 12 148 6C151 12 153 18 146 24Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     66,
+     "bowl, lip, wick"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut the clay into equal lamps. Roll your clay into a thick rope. Cut the rope in half. Cut each half in half again. Now you have four equal pieces, and each is one quarter of the clay. Roll each piece into a ball as big as a small lime.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 14h160v12h-160Z"
+      ],
+      [
+       "red",
+       "M100 8V32"
+      ],
+      [
+       "fold",
+       "M60 8V32M140 8V32"
+      ],
+      [
+       "soft",
+       "M30 54a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M70 54a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M110 54a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M150 54a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "half, then half again: four balls"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the bowl. Press your thumb into the middle of one ball. Pinch and turn, as in the pinch pot, until you have a shallow bowl about as wide as three of your fingers. Keep the wall and the floor as thick as a pencil. A lamp that is too thin breaks when it dries.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M24 36a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "thin",
+       "M62 36H82"
+      ],
+      [
+       "soft",
+       "M92 24Q92 50 127 50Q162 50 162 24L155 24Q155 43 127 43Q99 43 99 24Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       70,
+       "one ball"
+      ],
+      [
+       127,
+       70,
+       "a shallow bowl"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Pinch the lip. Squeeze one side of the rim gently between your thumb and finger to make a small beak. The wick will rest here, with its tip just past the edge. Tap the lamp on the table to flatten the base. Put it down and look from the side: does it sit flat, without rocking?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M36 36a34 24 0 1 0 68 0a34 24 0 1 0 -68 0"
+      ],
+      [
+       "paper",
+       "M43 36a27 18 0 1 0 54 0a27 18 0 1 0 -54 0"
+      ],
+      [
+       "soft",
+       "M100 28L122 36L100 44Z"
+      ],
+      [
+       "thin",
+       "M70 36L120 36"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "from above: lip holds the wick"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Decorate while the clay is soft. Press dots with the end of a stick, or rings with a pen cap, round the outside. Do not press so hard that the wall goes thin. Make the other three lamps. Try a different pattern on each.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M60 20Q60 54 100 54Q140 54 140 20Z"
+      ],
+      [
+       "dark",
+       "M68.5 36a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "dark",
+       "M78.5 42a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "dark",
+       "M90.5 45a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "dark",
+       "M106.5 45a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "dark",
+       "M118.5 42a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "dark",
+       "M128.5 36a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       72,
+       "dots pressed with a stick"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dry the lamps in the shade for two days and in the sun for one day. While you wait, test how a wick works, with no flame. Stir a pinch of turmeric into a glass of water. Hang a strip of tissue paper so that only its bottom end touches the water. Watch for two minutes. The yellow water climbs the paper, against the pull of the Earth.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 30H130L124 72H76Z"
+      ],
+      [
+       "soft",
+       "M74 52H126L124 72H76Z"
+      ],
+      [
+       "paper",
+       "M96 6h8v52h-8Z"
+      ],
+      [
+       "soft",
+       "M96 34h8v24h-8Z"
+      ],
+      [
+       "cut",
+       "M116 46L116 26M114.1 29.5L116 26L117.9 29.5"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       40,
+       "water climbs"
+      ],
+      [
+       58,
+       16,
+       "tissue strip"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Lighting is a grown-up's job, and you watch. Never soak a sun-dried lamp in water: it will turn to mud. The grown-up stands the lamp on a steel plate, on a flat floor, away from curtains, paper and hair. She lays the wick in the lip, pours in one spoon of oil, waits a minute for the oil to climb, and lights the tip. Nobody leaves the room while the lamp burns. Look at the flame from an arm's length away. Where is the oil going?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M50 62a50 5 0 1 0 100 0a50 5 0 1 0 -100 0"
+      ],
+      [
+       "soft",
+       "M72 36Q72 58 100 58Q128 58 128 36L123 36Q123 53 100 53Q77 53 77 36Z"
+      ],
+      [
+       "thin",
+       "M96 54Q116 50 128 36L134 30"
+      ],
+      [
+       "fill",
+       "M134 30C129 23 132 18 136 12C139 18 141 24 134 30Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "on a steel plate, with a grown-up"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How oil climbs a wick",
+    "text": "A cotton wick is made of many thin threads with very narrow gaps between them. Oil clings to the threads, and the oil that climbs pulls more oil up behind it. The narrower the gaps, the higher a liquid can climb. Your tissue strip lifted water in the same way. Plants lift water through narrow tubes too, though a tall tree also uses another pull, from water leaving her leaves.\n\nAt the tip of the wick, the heat of the flame turns the oil into a gas. The gas is what burns. The cotton hardly burns at all while there is oil. When the oil runs out, the wick itself burns and goes black.\n\nSo a lamp is a small machine with no moving parts: a store of oil, a lift, and a place to burn.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 30Q40 60 95 60Q150 60 150 30L144 30Q144 54 95 54Q46 54 46 30Z"
+      ],
+      [
+       "paper",
+       "M52 36H138Q136 52 95 52Q54 52 52 36Z"
+      ],
+      [
+       "thin",
+       "M70 48Q110 46 150 30L158 24"
+      ],
+      [
+       "fill",
+       "M158 24C153 17 156 12 160 6C163 12 165 18 158 24Z"
+      ],
+      [
+       "dark",
+       "M78.2 47.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M98.2 46.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M118.2 43a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       76,
+       "oil climbs the wick to the flame"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 4,
+       "path": "M80 47.5Q118 46 152 28",
+       "dur": 4,
+       "loop": true
+      },
+      {
+       "item": 5,
+       "path": "M100 46.5Q128 44 152 28",
+       "dur": 3,
+       "loop": true
+      },
+      {
+       "item": 6,
+       "path": "M120 43Q140 38 152 28",
+       "dur": 2,
+       "loop": true
+      }
+     ],
+     "pulses": [
+      {
+       "item": 3,
+       "dur": 1.2
+      }
+     ],
+     "caption": "A clay lamp cut in half, with oil in the bowl. A cotton wick lies in the oil and rests on the lip. Three drops of oil travel along the wick, up to the flame at the tip. The flame flickers."
+    },
+    "unit": "sci.changes.fire"
+   },
+   {
+    "kind": "maths",
+    "t": "Halves and quarters of a lump",
+    "text": "Cutting in half, and in half again, is how a potter shares clay fairly with no weighing scale. Each round of cuts doubles the number of pieces.",
+    "worked": [
+     {
+      "t": "One rope, cut once",
+      "eq": "2 halves"
+     },
+     {
+      "t": "Each half cut again",
+      "eq": "4 quarters"
+     },
+     {
+      "t": "Each quarter cut again",
+      "eq": "8 eighths"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Thangam wants 16 small lamps from one rope. How many times must she cut every piece in half?",
+      "a": "4 times: 2, 4, 8, 16.",
+      "hint": "Keep doubling until you reach 16."
+     },
+     {
+      "q": "If she makes 8 lamps from the same rope, is each one bigger or smaller than one of the 16?",
+      "a": "Bigger. Each is twice as much clay.",
+      "hint": "Fewer pieces from the same clay."
+     }
+    ],
+    "unit": "math.fractions.halves-and-quarters"
+   },
+   {
+    "kind": "people",
+    "who": "Potter families across India",
+    "t": "The busiest weeks of the year",
+    "text": "Before Karthigai Deepam in Tamil Nadu, and before Deepavali across India, potter families make clay lamps in very large numbers. A skilled potter shapes each lamp in moments, from a spinning hump of clay. In many families, women dig and knead the clay, dry and stack the lamps, tend the firing and sell at the market. Their names are seldom written anywhere.\n\nMany homes now use electric lights or factory-made lamps instead, and some potters have left the work. Other homes go back to the potter each year. Ask at home: where did your lamps come from last year, and who made them?",
+    "credit": "The women of potter families, whose work on the clay, the firing and the selling is rarely named."
+   }
+  ],
+  "try_next": "Change the wick test. Hang three strips in the turmeric water: tissue paper, newspaper and a strip of cotton cloth. Which lifts the water highest in five minutes? Measure each with a ruler.",
+  "after": "You can now make a lamp that sits flat and holds a wick, and you know that the flame burns oil that the wick has lifted. Here is a question to think about. A lamp gives light and also uses up oil and air. What did people in your family use for light when your grandmother was a child?",
+  "topics": [
+   "sci.changes",
+   "math.fractions"
+  ],
+  "words": [
+   "fire",
+   "halves"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Shape four lamps",
+    "text": "Cut the clay into quarters, make four lamps, and press a pattern on each.",
+    "wait": "Leave them in the shade."
+   },
+   {
+    "day": 2,
+    "t": "Test a wick",
+    "text": "Do the tissue and turmeric water test. Measure how high the yellow climbs in two minutes. Turn the lamps over.",
+    "wait": "One more day in the shade."
+   },
+   {
+    "day": 3,
+    "t": "Sun, then light",
+    "text": "Give the lamps a day in the sun. In the evening, a grown-up lights one on a steel plate while you watch the flame and the oil."
+   }
+  ]
+ },
+ {
+  "id": "leaftile",
+  "name": "Press a leaf into a clay tile",
+  "level": 2,
+  "idea": "Soft clay copies whatever is pressed into it, down to the thinnest vein of a leaf. And as clay dries, the whole tile shrinks. You can measure how much.",
+  "need": "real clay or air-dry clay as big as an orange, a rolling pin or a round bottle, two pencils of the same thickness, an old cloth, a ruler, a blunt butter knife, a fallen leaf with strong veins (peepal, guava, hibiscus), a drinking straw, newspaper, a notebook",
+  "about": "You will roll a flat tile, print a leaf in the clay, and scratch a line exactly 100 millimetres long on the back. Then you will measure the line every day as the tile dries. Making takes 30 minutes and drying takes four or five days. Both kinds of clay work. Real clay usually shrinks more, so the change is easier to measure. Use a fallen leaf, or ask a grown-up which plant can spare one leaf, and take no more.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M60 4h80v54h-80Z"
+    ],
+    [
+     "cut",
+     "M100 10C116 17 121 36 100 54C79 36 84 17 100 10Z"
+    ],
+    [
+     "thin",
+     "M100 12V54M100 24L110 19M100 24L90 19M100 36L112 29M100 36L88 29"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     67,
+     "a leaf printed in clay"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Roll a slab. Lay the cloth on the table so the clay does not stick. Put the two pencils on the cloth, a hand apart, and the clay between them. Roll the bottle over the clay until the bottle rests on both pencils. Now the slab is the same thickness everywhere: as thick as a pencil.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 62H190"
+      ],
+      [
+       "dark",
+       "M35 56a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "dark",
+       "M155 56a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M52 51h96v10h-96Z"
+      ],
+      [
+       "paper",
+       "M30 30h140v20h-140Z"
+      ],
+      [
+       "cut",
+       "M80 20L120 20M116.5 18.1L120 20L116.5 21.9"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "pencils set the thickness"
+      ],
+      [
+       100,
+       12,
+       "roll"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut a square. Measure 12 cm along the slab with the ruler and mark both ends with the knife tip. Cut straight down with the butter knife along the ruler's edge. Do the same for all four sides. Lift away the spare clay and keep it under a damp cloth.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 8Q100 2 160 8Q170 36 160 62Q100 68 40 62Q30 36 40 8Z"
+      ],
+      [
+       "paper",
+       "M76 12h48v48h-48Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       40,
+       "12 cm"
+      ],
+      [
+       100,
+       78,
+       "cut a square, 12 cm each side"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Print the leaf. Look at both sides of your leaf. The veins stand out more on the underside. Lay the leaf on the tile with the veins facing down. Roll the bottle over the leaf once, firmly. Lift the leaf by the stalk and peel slowly. The veins that carried water and food through the leaf are now drawn in the clay.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M62 2h76v62h-76Z"
+      ],
+      [
+       "cut",
+       "M100 8C118 16 124 38 100 58C76 38 82 16 100 8Z"
+      ],
+      [
+       "thin",
+       "M100 10V58M100 22L111 16M100 22L89 16M100 34L114 26M100 34L86 26M100 46L111 38M100 46L89 38"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       77,
+       "veins down, roll once, peel"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the measuring line. Turn the tile over gently, onto newspaper. With the ruler and a pencil point, make two small dots exactly 100 millimetres apart. That is 10 cm. Join the dots with a light scratch. Write 100 beside the line. Push the straw through one corner to make a hole for hanging, and turn the tile face up again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M50 10h100v56h-100Z"
+      ],
+      [
+       "thin",
+       "M60 40H140"
+      ],
+      [
+       "dark",
+       "M58 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M138 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M57 20a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       34,
+       "100 mm"
+      ],
+      [
+       100,
+       76,
+       "on the back: two dots, 100 mm apart"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dry the tile flat and slowly. Lay it on two sheets of newspaper in the shade, with one sheet on top. The edges of a tile dry first, shrink first, and pull the corners up. The paper slows the edges down. Turn the tile over every morning. If a corner lifts, put a book on the top sheet.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 60H180"
+      ],
+      [
+       "paper",
+       "M30 52h140v4h-140Z"
+      ],
+      [
+       "soft",
+       "M50 44h100v8h-100Z"
+      ],
+      [
+       "paper",
+       "M30 40h140v4h-140Z"
+      ],
+      [
+       "red",
+       "M50 20Q100 34 150 20"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "newspaper under and over"
+      ],
+      [
+       100,
+       14,
+       "a tile dried too fast curls"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure the line every morning with the same ruler, in millimetres. Write the number in the table. When the number has stayed the same for two mornings, the tile has stopped shrinking. Give it one day in the sun. How many millimetres did the line lose? Hang your tile by the hole, somewhere dry.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day | line in mm",
+      "day 1 | 100",
+      "day 2 | ___",
+      "day 3 | ___",
+      "day 4 | ___",
+      "day 5 | ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Where the water goes",
+    "text": "Wet clay is tiny flat plates of rock with water between them. As the tile sits in the air, water leaves from the surface, a little at a time, and goes into the air as a gas you cannot see. More water moves out from the middle to take its place.\n\nAs the water between the plates leaves, the plates move closer together. Countless plates each move a tiny bit closer, and the whole tile gets smaller. That is the shrinking you measured.\n\nAt some point the plates touch. After that the tile cannot shrink any more, even though a little water is still leaving the small gaps. That is why your line stopped changing before the tile was fully dry.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 44h44v5h-44Z"
+      ],
+      [
+       "soft",
+       "M78 44h44v5h-44Z"
+      ],
+      [
+       "soft",
+       "M126 44h44v5h-44Z"
+      ],
+      [
+       "soft",
+       "M52 56h44v5h-44Z"
+      ],
+      [
+       "soft",
+       "M104 56h44v5h-44Z"
+      ],
+      [
+       "dark",
+       "M74.2 46a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M122.2 46a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M98.2 58a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "thin",
+       "M20 38H180"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "water leaves, the plates move closer"
+      ],
+      [
+       100,
+       10,
+       "air"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 5,
+       "path": "M76 46V14",
+       "dur": 3,
+       "loop": true
+      },
+      {
+       "item": 6,
+       "path": "M124 46V14",
+       "dur": 4,
+       "loop": true
+      },
+      {
+       "item": 7,
+       "path": "M100 58V14",
+       "dur": 5,
+       "loop": true
+      },
+      {
+       "item": 0,
+       "path": "M30 44H33",
+       "dur": 5,
+       "loop": true
+      },
+      {
+       "item": 2,
+       "path": "M126 44H123",
+       "dur": 5,
+       "loop": true
+      }
+     ],
+     "caption": "Flat clay plates lie side by side with drops of water in the gaps. The three drops rise out of the clay, one after another, into the air above. As they leave, the gaps between the plates close."
+    },
+    "wish": "The plates should move together only as each drop leaves, and stop when they touch, while the last drop still rises.",
+    "unit": "sci.states.evaporation-and-condensation"
+   },
+   {
+    "kind": "maths",
+    "t": "Out of every hundred",
+    "text": "You began with a line of 100 millimetres for a reason. Whatever the line loses, that is how much your clay shrinks out of every hundred. Out of every hundred has a short name: per cent.\n\nDifferent clays shrink by different amounts. Many real clays lose somewhere between 4 and 10 millimetres from a 100 millimetre line as they dry. Your number is the true one for your clay.",
+    "worked": [
+     {
+      "t": "Kaveri's line on day 1",
+      "eq": "100 mm"
+     },
+     {
+      "t": "Her line when the tile is dry",
+      "eq": "93 mm"
+     },
+     {
+      "t": "What the line lost",
+      "eq": "100 − 93 = 7 mm"
+     },
+     {
+      "t": "So her clay shrinks",
+      "eq": "7 out of every 100, or 7 per cent"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Fathima's line went from 100 mm to 95 mm. How much did the line lose, and what is that out of every hundred?",
+      "a": "5 mm, so 5 out of every 100: 5 per cent.",
+      "hint": "Take the dry number away from 100."
+     },
+     {
+      "q": "Whose clay shrinks more, Kaveri's or Fathima's?",
+      "a": "Kaveri's. 7 is more than 5.",
+      "hint": "Compare what each line lost."
+     }
+    ],
+    "unit": "math.length.comparing-length"
+   },
+   {
+    "kind": "history",
+    "t": "Prints nobody meant to leave",
+    "when": "from very old pots to today",
+    "text": "Your leaf print is on purpose. Many prints in old clay are accidents, and archaeologists read them like letters. Potters set wet pots down on woven mats and on cloth, and the weave printed itself on the base. Fingertips left their ridges. Grains and husks fell in and left their shapes.\n\nThe mat and the cloth rotted away long ago, but the fired clay kept their picture. From such prints, people today can tell how a mat was woven thousands of years ago. A print in clay is a record. What would someone learn about you from your tile?"
+   }
+  ],
+  "try_next": "Make two more tiles with 100 mm lines: one from clay with extra water kneaded in, and one from clay that is quite stiff. Which line loses more? Guess before you measure.",
+  "after": "You can now roll an even slab, take a print, and measure how much your clay shrinks out of every hundred. Here is a question to think about. The potter who makes a lid has to make it fit a pot after both have shrunk. How could she do that?",
+  "topics": [
+   "sci.states",
+   "math.length",
+   "sci.plants"
+  ],
+  "words": [
+   "evaporat",
+   "length",
+   "plant parts"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Roll, print, mark",
+    "text": "Roll the slab, cut the square, print the leaf and scratch the 100 mm line on the back.",
+    "wait": "Dry flat in the shade, between sheets of newspaper."
+   },
+   {
+    "day": 2,
+    "t": "Turn and measure",
+    "text": "Turn the tile over. Measure the line in millimetres and write the number. Is the tile still cool against your cheek?",
+    "wait": "Back between the newspaper."
+   },
+   {
+    "day": 3,
+    "t": "Turn and measure",
+    "text": "Measure again. On which day did the line change the most so far?",
+    "wait": "Back between the newspaper."
+   },
+   {
+    "day": 4,
+    "t": "Has it stopped?",
+    "text": "Measure again. If the number is the same as yesterday, the tile may have stopped shrinking. Check again tomorrow to be sure.",
+    "wait": "One more day."
+   },
+   {
+    "day": 5,
+    "t": "Sun and sum",
+    "text": "Give the tile a day in the sun. Work out how many millimetres the line lost from day 1."
+   }
+  ]
+ },
+ {
+  "id": "seedpot",
+  "name": "Make a seed pot that melts into the garden",
+  "level": 2,
+  "idea": "A pot that is dried in the sun and never fired goes back to mud when it stays wet. So you can plant the whole pot, seeds and all. Whether the pot helps the seeds is something you will test, not something to take on trust.",
+  "need": "real clay as big as an orange (from a potter or a river bank with a grown-up; not air-dry clay, which can hold glue), a handful of sieved compost, soil, seeds you can name for this season (methi, moong, marigold, lobia), a pencil, two clear glasses of water, a garden bed or a big pot of soil, a notebook",
+  "about": "You will make three small pots from clay mixed with compost, dry them, sow seeds in two, and bury those two whole in soil. Beside them you will sow the same seeds with no pot, so you can compare. You will also drop a dry piece of clay in water and watch what happens. Making takes 40 minutes, drying takes three days, and the test in the soil runs for two weeks.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "thin",
+     "M10 40H190"
+    ],
+    [
+     "soft",
+     "M34 26Q34 56 52 56Q70 56 70 26L65 26Q65 51 52 51Q39 51 39 26Z"
+    ],
+    [
+     "dark",
+     "M50 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "thin",
+     "M82 40H98"
+    ],
+    [
+     "soft",
+     "M110 30Q128 60 146 30"
+    ],
+    [
+     "cut",
+     "M128 40V16M128 26C121 24 119 19 119 14M128 22C135 20 137 15 137 11"
+    ],
+    [
+     "thin",
+     "M128 44V58M128 48L120 56M128 50L136 58"
+    ]
+   ],
+   "text": [
+    [
+     52,
+     66,
+     "buried"
+    ],
+    [
+     140,
+     66,
+     "pot gone"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Mix three parts clay with one part compost. To measure parts, roll the clay into three balls of the same size, and take a ball of compost as big as one of them. Knead them all together until the colour is even. The compost makes the wall crumbly, so the wall should break up more easily in wet soil. That is the idea, and step 6 tests it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M18 34a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "soft",
+       "M48 34a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "soft",
+       "M78 34a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "dark",
+       "M118 34a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "thin",
+       "M148 34H160"
+      ],
+      [
+       "soft",
+       "M163 34a15 15 0 1 0 30 0a15 15 0 1 0 -30 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       66,
+       "3 clay"
+      ],
+      [
+       130,
+       66,
+       "1 compost"
+      ],
+      [
+       178,
+       66,
+       "mix"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make three pinch pots, each from a ball as big as a lime. Pinch the walls thin, about half as thick as a pencil. Thin walls soften sooner. Push the pencil through the floor of each pot to make a hole, so that extra water can drain and roots have a way out. Keep one lump of the mix, as big as a marble, for the water test.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 20Q20 56 42 56Q64 56 64 20L60 20Q60 52 42 52Q24 52 24 20Z"
+      ],
+      [
+       "soft",
+       "M78 20Q78 56 100 56Q122 56 122 20L118 20Q118 52 100 52Q82 52 82 20Z"
+      ],
+      [
+       "soft",
+       "M136 20Q136 56 158 56Q180 56 180 20L176 20Q176 52 158 52Q140 52 140 20Z"
+      ],
+      [
+       "paper",
+       "M39 51h6v6h-6Z"
+      ],
+      [
+       "paper",
+       "M97 51h6v6h-6Z"
+      ],
+      [
+       "paper",
+       "M155 51h6v6h-6Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "thin walls, a hole in each floor"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dry the three pots and the marble lump in the shade for two days and in the sun for one day. They must be dry all through. A damp pot filled with soil will slump.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day 1: shade",
+      "day 2: shade, turn over",
+      "day 3: sun",
+      "dry = light colour, not cool on the cheek"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Do the water test. Fill the two glasses with water. Drop the dry marble lump into one glass. Drop a fresh, damp lump of the same mix into the other. Do not stir. Watch both for five minutes and write what you see. Which lump falls apart first? Most people guess wrong.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 14H80L76 66H34Z"
+      ],
+      [
+       "thin",
+       "M31 24H79"
+      ],
+      [
+       "paper",
+       "M120 14H170L166 66H124Z"
+      ],
+      [
+       "thin",
+       "M121 24H169"
+      ],
+      [
+       "soft",
+       "M46 54a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "soft",
+       "M132 62Q145 52 158 62Z"
+      ],
+      [
+       "soft",
+       "M137.5 48a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "soft",
+       "M149 44a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M142 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M147.4 32a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       76,
+       "damp lump"
+      ],
+      [
+       145,
+       76,
+       "dry lump"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Sow and bury. Fill two dry pots with soil and compost. Press three seeds into each, as deep as the seed is long, and cover them. Dig two holes in the bed or the big pot and bury each seed pot up to the rim. A step away, sow six of the same seeds straight into the soil at the same depth, with no pot. Mark both places with sticks. Water both gently every morning, the same amount. Keep the third pot dry on a shelf.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 34H190"
+      ],
+      [
+       "soft",
+       "M26 34Q26 60 41 60Q56 60 56 34L53 34Q53 57 41 57Q29 57 29 34Z"
+      ],
+      [
+       "soft",
+       "M66 34Q66 60 81 60Q96 60 96 34L93 34Q93 57 81 57Q69 57 69 34Z"
+      ],
+      [
+       "dark",
+       "M39.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M79.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M128.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M140.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M152.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M164.4 42a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "thin",
+       "M112 14V60"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       76,
+       "6 in pots"
+      ],
+      [
+       150,
+       76,
+       "6, no pot"
+      ],
+      [
+       60,
+       22,
+       "A"
+      ],
+      [
+       150,
+       22,
+       "B"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count and dig. Each morning, count the sprouts in A, the pots, and in B, no pots. Write both numbers. After two weeks, dig beside one buried pot with a spoon and look. Is the wall soft? Is it still there? Have roots gone through the wall or through the hole? Compare with the dry pot from the shelf. Write what you found, even if the pots did not help. Wash your hands with soap after touching soil.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day | sprouts in A (pots) | sprouts in B (no pots)",
+      "3 | ___ of 6 | ___ of 6",
+      "7 | ___ of 6 | ___ of 6",
+      "10 | ___ of 6 | ___ of 6",
+      "14 | ___ of 6 | ___ of 6"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why dry clay falls apart in water",
+    "text": "You might expect the damp lump to fall apart first, since it is already soft. It is the other way round. The dry lump is full of tiny empty gaps where water used to be. When it meets water, water rushes into the gaps from all sides and squeezes the air inside. The air pushes out as bubbles. At the same time the outside of the lump swells before the inside does. The lump flakes and crumbles into a small heap. Potters call this slaking.\n\nIn the damp lump the gaps are already full of water, so nothing rushes in. It softens slowly.\n\nA fired pot does not do this at all. In the potter's kiln the clay gets red-hot, and the tiny plates join to each other for good. Heat changed the clay into a new material, and water cannot change it back. A sun-dried pot has only lost water, and water can return.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 14H80L76 66H34Z"
+      ],
+      [
+       "thin",
+       "M31 24H79"
+      ],
+      [
+       "paper",
+       "M120 14H170L166 66H124Z"
+      ],
+      [
+       "thin",
+       "M121 24H169"
+      ],
+      [
+       "soft",
+       "M46 54a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "soft",
+       "M132 62Q145 52 158 62Z"
+      ],
+      [
+       "soft",
+       "M137.5 48a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "soft",
+       "M149 44a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M141 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M147.4 34a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "paper",
+       "M144.6 46a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       76,
+       "damp: slow"
+      ],
+      [
+       145,
+       76,
+       "dry: crumbles"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 8,
+       "path": "M143 40V26",
+       "dur": 2,
+       "loop": true
+      },
+      {
+       "item": 9,
+       "path": "M149 34V26",
+       "dur": 1.5,
+       "loop": true
+      },
+      {
+       "item": 10,
+       "path": "M146 46V26",
+       "dur": 2.5,
+       "loop": true
+      }
+     ],
+     "caption": "Two glasses of water. On the left, a damp lump of clay sits whole at the bottom. On the right, a dry lump is crumbling into a heap, and three bubbles of air rise from it to the top of the water."
+    },
+    "unit": "sci.changes.reversible-and-irreversible"
+   },
+   {
+    "kind": "maths",
+    "t": "Which group did better?",
+    "text": "You sowed 6 seeds in pots and 6 with no pots. Because both groups have 6, you can compare the counts directly. That is why a fair test gives each group the same number. With so few seeds, a difference of one sprout can be luck. A difference that shows up again when you repeat the test is worth believing.",
+    "worked": [
+     {
+      "t": "Ammu's pots, day 14",
+      "eq": "4 of 6 sprouted"
+     },
+     {
+      "t": "Her seeds with no pot, day 14",
+      "eq": "5 of 6 sprouted"
+     },
+     {
+      "t": "The difference",
+      "eq": "5 − 4 = 1 seed"
+     },
+     {
+      "t": "What she writes",
+      "eq": "No pots did slightly better. Too close to be sure. Repeat."
+     }
+    ],
+    "ask": [
+     {
+      "q": "Ammu repeats the test and gets 2 of 6 in pots and 6 of 6 with no pots. What should she think now?",
+      "a": "The pots seem to hold her seeds back. Twice the result went the same way, and the second gap is big.",
+      "hint": "Is the difference bigger or smaller than before? Did it go the same way?"
+     },
+     {
+      "q": "Why would it be unfair to sow 3 seeds in pots and 9 with no pots?",
+      "a": "The groups would not be the same size, so the counts could not be compared directly.",
+      "hint": "What is the same in a fair test?"
+     }
+    ],
+    "unit": "math.data.sorting-and-tallies"
+   },
+   {
+    "kind": "history",
+    "t": "Clay that is meant to go back",
+    "when": "a long custom, and a present-day argument",
+    "text": "People have long made things from unfired clay on purpose, because they were meant to return to the earth. Many images of Ganesha and Durga are shaped from river clay and placed in water at the end of the festival, where the clay becomes mud again.\n\nIn recent decades many images were made of plaster of Paris instead, which is cheaper and lighter but does not break down in the same way, and of paints that can harm the beings who live in the water. Pollution boards in several states have asked for clay and natural colours. Image makers answer that clay images cost more and break more easily on the road, and their living depends on the season. Both things are true. What would you choose, and what would it cost the maker?"
+   }
+  ],
+  "try_next": "Change one thing and test again: walls twice as thick, or clay with no compost, or the pot buried only halfway. Change only one thing, so you know what made the difference.",
+  "after": "You can now make a pot that returns to the soil, and you have tested with your own count whether it helps a seed. Here is a question to think about. A seed is alive and waiting. What tells them that it is time to wake: the water, the warmth, the dark, or all three?",
+  "topics": [
+   "sci.changes",
+   "sci.seeds-and-life-cycles",
+   "math.data"
+  ],
+  "words": [
+   "reversible",
+   "seed",
+   "tall"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Mix and pinch",
+    "text": "Mix clay and compost, make three thin pots with holes, and keep a marble lump.",
+    "wait": "Dry in the shade."
+   },
+   {
+    "day": 3,
+    "t": "Sun day",
+    "text": "Put the pots and the lump in the sun. Check they are dry: light in colour, and not cool on the cheek.",
+    "wait": "Dry until evening."
+   },
+   {
+    "day": 4,
+    "t": "Water test, then sow",
+    "text": "Drop the dry lump and a damp lump into glasses of water and watch. Then sow seeds in two pots, bury them, and sow six seeds with no pot beside them.",
+    "wait": "Water both every morning."
+   },
+   {
+    "day": 7,
+    "t": "First count",
+    "text": "Count the sprouts in the pots and outside the pots. Write the numbers as, for example, 2 of 6.",
+    "wait": "Keep watering."
+   },
+   {
+    "day": 11,
+    "t": "Second count",
+    "text": "Count again. Which group is ahead? Is the rim of a buried pot still hard?",
+    "wait": "Keep watering."
+   },
+   {
+    "day": 18,
+    "t": "Dig and look",
+    "text": "Count one last time. Dig beside one pot and look at the wall and the roots. Write what you found."
+   }
+  ]
+ },
+ {
+  "id": "coilpot",
+  "name": "Build a pot from coils",
+  "level": 3,
+  "idea": "A pot can grow upward ring by ring, from ropes of clay. Rings laid further out make the pot wider, and rings laid further in close it. Each ring is a circle, and every circle needs a rope a little more than three times as long as the circle is wide.",
+  "need": "real clay as big as two oranges (from a potter or a river bank with a grown-up), or air-dry clay; a small bowl of water, a fork or an old toothbrush, an old cloth, a steel tumbler, a piece of string, a ruler, a metal spoon, a notebook",
+  "about": "You will build a pot about as tall as your hand from a flat base and six or seven rings of clay rope. You will also find, with string, how long a rope must be to go once round a circle. Making takes 45 minutes on the first day and 15 minutes on the second, and drying takes four days. Potters in many parts of India, and many of them women, build large pots this way with no wheel.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M74 52a26 4 0 1 0 52 0a26 4 0 1 0 -52 0"
+    ],
+    [
+     "soft",
+     "M70 44a30 4 0 1 0 60 0a30 4 0 1 0 -60 0"
+    ],
+    [
+     "soft",
+     "M68 36a32 4 0 1 0 64 0a32 4 0 1 0 -64 0"
+    ],
+    [
+     "soft",
+     "M70 28a30 4 0 1 0 60 0a30 4 0 1 0 -60 0"
+    ],
+    [
+     "soft",
+     "M74 20a26 4 0 1 0 52 0a26 4 0 1 0 -52 0"
+    ],
+    [
+     "soft",
+     "M78 12a22 4 0 1 0 44 0a22 4 0 1 0 -44 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     67,
+     "ring on ring"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find the rule of the circle first. Wind the string once round the steel tumbler and pinch where it meets its end. Lay that length flat against the ruler and write it down. Now measure straight across the tumbler's mouth. How many times does the distance across fit into the distance around? Try a plate and a bangle too. You will get a little more than 3 every time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M28 36a22 22 0 1 0 44 0a22 22 0 1 0 -44 0"
+      ],
+      [
+       "red",
+       "M28 36H72"
+      ],
+      [
+       "cut",
+       "M24 36a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
+      ],
+      [
+       "thin",
+       "M100 30H190"
+      ],
+      [
+       "red",
+       "M100 44H128M130 44H158M160 44H188"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       74,
+       "across, around"
+      ],
+      [
+       145,
+       24,
+       "around, laid flat"
+      ],
+      [
+       145,
+       60,
+       "3 across, and a bit"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the base. Press a ball of clay flat on the cloth until it is as thick as a pencil. Stand the tumbler on it and cut round the tumbler with a stick to get a disc. Scratch criss-cross lines all round the top edge of the disc with the fork. Make slip: stir a little clay into a spoon of water until it is like thick curd. Dab slip on the scratches.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 40a40 14 0 1 0 80 0a40 14 0 1 0 -80 0"
+      ],
+      [
+       "thin",
+       "M26 40l6 -4M34 46l6 -5M46 50l5 -5M62 52l4 -5M76 50l3 -5M88 45l2 -5"
+      ],
+      [
+       "paper",
+       "M140 28Q140 52 160 52Q180 52 180 28Z"
+      ],
+      [
+       "soft",
+       "M146 38H174Q172 50 160 50Q148 50 146 38Z"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       70,
+       "scratch the edge"
+      ],
+      [
+       160,
+       70,
+       "slip"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Roll a rope. Roll a lump of clay under your flat fingers, moving your hands outward from the middle, until the rope is as thick as your finger. Work out how long it must be: measure across your base, and multiply by 3, then add a bit. Lay the rope on the scratched edge. Cut both ends on a slant where they overlap and press them together.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 12h160v8h-160Z"
+      ],
+      [
+       "soft",
+       "M54 50a46 14 0 1 0 92 0a46 14 0 1 0 -92 0"
+      ],
+      [
+       "paper",
+       "M64 50a36 8 0 1 0 72 0a36 8 0 1 0 -72 0"
+      ],
+      [
+       "red",
+       "M138 38l8 8"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       8,
+       "a rope as thick as your finger"
+      ],
+      [
+       100,
+       76,
+       "first ring, ends cut on a slant"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Join the ring to the base. Inside the pot, drag the clay of the ring downward onto the base with your finger or the back of a spoon, all the way round, until the line between them is gone. Support the outside with your other hand. This smearing is what holds a coil pot together. A ring that is only sitting on top will come away when the pot dries.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 52h120v8h-120Z"
+      ],
+      [
+       "soft",
+       "M40 44a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M144 44a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M60 34L60 50M61.9 46.5L60 50L58.1 46.5"
+      ],
+      [
+       "cut",
+       "M140 34L140 50M141.9 46.5L140 50L138.1 46.5"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "cut in half: smear down inside"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build up. Scratch the top of the ring, dab slip, add the next rope, and smear down inside. To make the pot wider, lay each rope slightly towards the outside of the ring below. To bring the pot in, lay each rope slightly towards the inside. Add three rings going out, then three coming in. Start each ring at a different place so the joins do not line up. If the pot begins to sag, stop for 20 minutes and let it firm up.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M64 62h72v6h-72Z"
+      ],
+      [
+       "soft",
+       "M56 56a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M132 56a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M50 46a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M138 46a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M46 36a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M142 36a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M50 26a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M138 26a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M56 16a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M132 16a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "cut",
+       "M30 56L30 36M28.1 39.5L30 36L31.9 39.5"
+      ],
+      [
+       "cut",
+       "M170 36L170 16M168.1 19.5L170 16L171.9 19.5"
+      ]
+     ],
+     "text": [
+      [
+       22,
+       66,
+       "out"
+      ],
+      [
+       178,
+       46,
+       "in"
+      ],
+      [
+       100,
+       78,
+       "cut in half: rings step out, then in"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Next day, burnish. The pot should now be firm like hard cheese: it holds its shape, and a fingernail still marks it. Rub the outside with the back of a metal spoon, in small circles, pressing lightly. The dull clay turns smooth and begins to shine. Then dry the pot in the shade for two more days, under a loose sheet of newspaper, and one day in the sun.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 14Q50 40 70 66H130Q150 40 130 14Z"
+      ],
+      [
+       "paper",
+       "M102 38a10 16 0 1 0 20 0a10 16 0 1 0 -20 0"
+      ],
+      [
+       "thin",
+       "M118 52L150 70"
+      ],
+      [
+       "cut",
+       "M92 30a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "rub with the back of a spoon"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Three and a bit",
+    "text": "For every circle, big or small, the distance around is the same number of times the distance across. The number is a little more than 3. It is close to 3.14, and its decimals go on for ever without repeating. Today it is written with the Greek letter π, said pi.\n\nPeople in many places worked on this number. In India, Aryabhata wrote in the year 499 that a circle 20,000 across is close to 62,832 around, which gives 3.1416, and he said this was close, not exact. Around 1400, Madhava of Sangamagrama in Kerala found a way to get as many decimals as you have patience for, by adding and subtracting smaller and smaller fractions.\n\nFor a potter, 3 and a bit is enough: roll the rope a little longer than three times the width.",
+    "worked": [
+     {
+      "t": "Divya's base is 8 cm across",
+      "eq": "8 cm"
+     },
+     {
+      "t": "Three times across",
+      "eq": "3 × 8 = 24 cm"
+     },
+     {
+      "t": "Add a bit for the overlap",
+      "eq": "about 26 cm of rope"
+     }
+    ],
+    "ask": [
+     {
+      "q": "The widest ring of the pot is 12 cm across. About how long a rope does it need?",
+      "a": "A little more than 36 cm. About 40 cm is safe, with the overlap.",
+      "hint": "3 × 12, and a bit."
+     },
+     {
+      "q": "A rope 30 cm long is bent into a ring. About how wide is the ring?",
+      "a": "A little less than 10 cm.",
+      "hint": "Divide by 3 this time."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M26 38a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "red",
+       "M26 38H74"
+      ],
+      [
+       "thin",
+       "M96 38H186"
+      ],
+      [
+       "red",
+       "M96 50H124M126 50H154M156 50H184"
+      ],
+      [
+       "fold",
+       "M184 44V56M186 44V56"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       76,
+       "across"
+      ],
+      [
+       141,
+       30,
+       "around, unrolled"
+      ],
+      [
+       141,
+       68,
+       "3 across, and a bit"
+      ]
+     ]
+    },
+    "unit": "math.shapes-2d.recognising-shapes"
+   },
+   {
+    "kind": "science",
+    "t": "Why scratching, slip and rubbing work",
+    "text": "Two smooth pieces of firm clay pressed together only touch. Their tiny flat plates lie along each surface, like two closed books laid cover to cover. Scratching roughs up both surfaces, and slip, which is clay with a lot of water, fills the scratches. When you press and smear, plates from both pieces mix and overlap. Now the two pieces are one piece.\n\nBurnishing does something else. Pressing and rubbing with a spoon pushes the plates on the surface to lie flat, all facing the same way, and packs them close. A flat, even surface sends light back in one direction, like still water, so it shines. No polish has been added. Potters have used smooth pebbles for this for thousands of years.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 20l10 -6M36 24l12 -4M54 18l10 6M70 24l10 -8M24 34l10 4M44 36l10 -5M62 38l12 2"
+      ],
+      [
+       "thin",
+       "M120 20H134M138 20H152M156 20H170M174 20H186M124 28H138M142 28H156M160 28H174M120 36H134M138 36H152M156 36H170"
+      ],
+      [
+       "cut",
+       "M88 28L110 28M106.5 26.1L110 28L106.5 29.9"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       60,
+       "before: dull"
+      ],
+      [
+       152,
+       60,
+       "after: shiny"
+      ],
+      [
+       50,
+       74,
+       "plates every way"
+      ],
+      [
+       152,
+       74,
+       "plates lie flat"
+      ]
+     ]
+    },
+    "unit": "sci.materials.properties"
+   },
+   {
+    "kind": "history",
+    "t": "Rings of clay at Keeladi",
+    "when": "dates still argued",
+    "text": "Keeladi is a village near Madurai in Tamil Nadu, close to the river Vaigai. Since the middle of the 2010s, archaeologists have dug there and found the remains of an old town: brick walls, a great many pieces of pots, and wells lined with wide rings of fired clay, stacked one on another. A ring well is a coil pot's cousin: the same shape repeated upward. Some pot pieces carry scratched marks, and some carry names written in the Tamil-Brahmi script.\n\nHow old is the town? Tamil Nadu's archaeology department reported in 2019 that charcoal from one deep layer was about 2,600 years old. Other archaeologists say that one date from charcoal is not enough to date the writing on the pots, and that more samples are needed. The first excavator, K. Amarnath Ramakrishna, has argued for an even earlier start, and the Archaeological Survey of India has asked him to revise his report, which he has refused to do. So the finds are real, and their age is still being argued."
+   },
+   {
+    "kind": "people",
+    "who": "The women potters of Andro, and Neelamani Devi",
+    "t": "Pots with no wheel",
+    "text": "In Andro, a village in Manipur, pots are built by hand from coils, with no wheel. By the village's custom, the potters are married women. Neelamani Devi, born in 1938 in Thongjao, also in Manipur, had her first lessons in pottery from her mother and became a master potter. She was given the Padma Shri in 2007.\n\nIn many other places, including villages in Tamil Nadu and Kerala, potters start a pot on the wheel and then women and men beat it thinner and rounder by hand with a wooden paddle and a stone. A wheel is one good way to make a pot. It was never the only way.",
+    "credit": "Women hand-builders, who are often left out when the story of pottery is told as the story of the wheel."
+   }
+  ],
+  "try_next": "Build a second pot and leave the coils showing on the outside, smearing only the inside. Then build one with a narrow neck. How narrow can you bring the rings before your hand no longer fits inside to smear?",
+  "after": "You can now build a pot ring by ring, join clay to clay so that it holds, and work out the length of rope a circle needs. Here is a question to think about. Why might a potter choose to build by hand when a wheel is faster?",
+  "topics": [
+   "math.shapes-2d",
+   "sci.materials"
+  ],
+  "words": [
+   "shape",
+   "material",
+   "propert"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "String, base and rings",
+    "text": "Measure around and across three round things with string. Then make the base and build six or seven rings, smearing each one down inside.",
+    "wait": "Cover loosely with newspaper and leave overnight in the shade."
+   },
+   {
+    "day": 2,
+    "t": "Burnish",
+    "text": "Check the pot is firm but still takes a fingernail mark. Rub the outside with the back of a spoon until it shines.",
+    "wait": "Shade, under loose newspaper."
+   },
+   {
+    "day": 3,
+    "t": "Check for cracks",
+    "text": "Look along each join. A crack along a join means that ring was not smeared down well. Write where the cracks are, for your next pot.",
+    "wait": "One more day in the shade."
+   },
+   {
+    "day": 4,
+    "t": "Sun",
+    "text": "Give the pot a day in the sun. Measure how tall and how wide it is."
+   }
+  ]
+ },
+ {
+  "id": "kulhad",
+  "name": "Make a kulhad, a clay cup",
+  "level": 3,
+  "idea": "A flat slab of clay wrapped into a tube becomes a cup. How much a cup holds depends on how wide and how tall it is, and the answer grows much faster than you would guess. As the cup dries, you can weigh the water leaving.",
+  "need": "real clay as big as an orange (from a potter or a river bank with a grown-up), or air-dry clay; a steel tumbler with straight sides, newspaper, a rolling pin or bottle, two pencils, a blunt butter knife, a fork, a little water, a kitchen weighing scale if you have one, a cup of rice or ragi, a spoon, a ruler, a notebook",
+  "about": "You will roll a slab, wrap it round a tumbler, and join on a base to make a cup. Then you will weigh the cup each day as it dries, and measure how much it holds, using rice. Making takes 40 minutes and drying takes four days. A sun-dried cup is for dry things, such as roasted peanuts. To drink chai from it, the cup must be fired by a potter. Potters make kulhads on the wheel, very fast, and after one use the cup can go back to the soil.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M76 18H124L117 58H83Z"
+    ],
+    [
+     "thin",
+     "M82 26H118"
+    ],
+    [
+     "cut",
+     "M92 14C88 10 96 8 92 3M106 14C102 10 110 8 106 3"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     66,
+     "a cup of clay"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Dress the tumbler. Wrap one sheet of newspaper round the steel tumbler and tuck the spare paper inside the top. The paper stops the clay sticking to the steel. Stand the tumbler upside down.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M80 10h40v56h-40Z"
+      ],
+      [
+       "thin",
+       "M80 22H120M80 34H120M80 46H120M80 58H120"
+      ],
+      [
+       "thin",
+       "M40 66H160"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "tumbler in newspaper, upside down"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Roll and cut the wall. Roll a slab between two pencils, as for the leaf tile. Lay the tumbler on its side at one end of the slab and roll it one full turn, marking where it starts and where it ends. That length is the distance round the tumbler. Add two finger-widths for the join. Cut a rectangle that long and 8 cm tall.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 30h160v30h-160Z"
+      ],
+      [
+       "paper",
+       "M26 20a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "cut",
+       "M52 20L150 20M146.5 18.1L150 20L146.5 21.9"
+      ],
+      [
+       "red",
+       "M36 30V60M164 30V60"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       12,
+       "one full turn"
+      ],
+      [
+       100,
+       74,
+       "round the tumbler, and a bit"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Wrap and join. Stand the slab up and wrap it round the tumbler. Where the two ends overlap, cut through both layers on a slant and take away the scraps. Scratch both cut faces with the fork, dab on slip, and press them together. Smooth across the join with your finger until you cannot see it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 12h60v52h-60Z"
+      ],
+      [
+       "red",
+       "M96 12L104 64"
+      ],
+      [
+       "thin",
+       "M92 20l8 2M93 30l8 2M94 40l8 2M95 50l8 2"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "slant cut, scratch, slip, press"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the base. Stand the tube on the leftover slab and cut round it. Scratch the bottom edge of the tube and the edge of the disc, dab slip on both, and press together. Roll a thin rope of clay, press it into the corner outside where wall meets base, and smear it flat, half up the wall and half onto the base.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 10h6v46h-6ZM124 10h6v46h-6Z"
+      ],
+      [
+       "soft",
+       "M66 56h68v6h-68Z"
+      ],
+      [
+       "dark",
+       "M61 54a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M133 54a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "a thin rope seals the corner"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Take the tumbler out now. Turn the cup the right way up, hold the clay gently, and twist the tumbler out, leaving the newspaper behind. Do this within a few minutes. Clay shrinks as it dries, the steel does not, and a cup left on the tumbler will crack. Peel the paper out when the cup is firmer. Press the base in slightly with your thumbs so the cup is narrower at the bottom, like a kulhad. Smooth the rim with a damp finger: lips will touch it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 22H90L90 64H40Z"
+      ],
+      [
+       "cut",
+       "M65 20L65 4M63.1 7.5L65 4L66.9 7.5"
+      ],
+      [
+       "thin",
+       "M100 42H116"
+      ],
+      [
+       "soft",
+       "M126 22H176L169 64H133Z"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       76,
+       "tumbler out"
+      ],
+      [
+       151,
+       76,
+       "narrow the base"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Weigh and wait. Weigh the cup on the kitchen scale and write the grams. Dry it in the shade for three days and in the sun for one, and weigh it at the same time each day. When it is dry, fill it to the brim with rice, then count how many level spoons of rice you take out. That number is what the cup holds, in spoons.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day | weight in grams",
+      "1 | ___",
+      "2 | ___",
+      "3 | ___",
+      "4 | ___",
+      "5 | ___",
+      "it holds ___ spoons of rice"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Twice as big holds eight times as much",
+    "text": "Suppose you make a second cup that is twice as wide and twice as tall. Does it hold twice as much? Fill both with rice and you will find the big one holds about eight times as much.\n\nHere is why. Twice as wide means the floor of the cup is twice as far across in every direction, so the floor is 4 times as big. Then the cup is also twice as tall, so there are twice as many layers above that floor. 4 times 2 is 8.\n\nFor a cup with straight sides, you can work out what it holds: the size of the floor times the height. The floor is a circle, and the size of a circle is a little more than 3 times half-the-width times half-the-width. The exact number is π, about 3.14.",
+    "worked": [
+     {
+      "t": "Half the width of Divya's cup, inside",
+      "eq": "3 cm"
+     },
+     {
+      "t": "The floor, using 3 for π",
+      "eq": "3 × 3 × 3 = 27 square cm"
+     },
+     {
+      "t": "Times the height, 8 cm",
+      "eq": "27 × 8 = 216 cubic cm"
+     },
+     {
+      "t": "With 3.14 for π it comes to",
+      "eq": "about 226 cubic cm, which is 226 millilitres"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A cup is 3 times as wide and 3 times as tall as Divya's. How many times as much does it hold?",
+      "a": "27 times. The floor is 3 × 3 = 9 times as big, and there are 3 times as many layers: 9 × 3 = 27.",
+      "hint": "Floor first, then height."
+     },
+     {
+      "q": "A cup is twice as tall as Divya's but the same width. How many times as much does it hold?",
+      "a": "Twice as much. Only the height changed.",
+      "hint": "The floor is the same."
+     }
+    ],
+    "pic": {
+     "k": "slider",
+     "label": "How many times wider and taller the cup is",
+     "min": 1,
+     "max": 3,
+     "start": 1,
+     "unit": "times",
+     "show": [
+      {
+       "at": [
+        1,
+        1.2
+       ],
+       "say": "The first cup. It holds 1 measure of rice."
+      },
+      {
+       "at": [
+        1.3,
+        1.7
+       ],
+       "say": "One and a half times as wide and tall. It holds a little over 3 measures."
+      },
+      {
+       "at": [
+        1.8,
+        2.2
+       ],
+       "say": "Twice as wide and tall. It holds 8 measures."
+      },
+      {
+       "at": [
+        2.3,
+        2.7
+       ],
+       "say": "Two and a half times as wide and tall. It holds nearly 16 measures."
+      },
+      {
+       "at": [
+        2.8,
+        3
+       ],
+       "say": "Three times as wide and tall. It holds 27 measures."
+      }
+     ],
+     "caption": "A slider makes a cup wider and taller together. As the cup grows to twice the size it holds 8 measures, and at three times the size it holds 27."
+    },
+    "wish": "Draw the cup growing with the slider, with small blocks of rice stacking inside it: 1, then 8, then 27.",
+    "unit": "math.shapes-3d.solid-shapes"
+   },
+   {
+    "kind": "maths",
+    "t": "A graph of water leaving",
+    "text": "The grams your cup lost are the water that went into the air. Put the days along the bottom of a graph and the grams up the side, and join your dots. Most cups give a line that falls quickly at first and then goes flat. When the line is flat, no more water is leaving, and the cup is as dry as your air can make it.\n\nOne gram of water is one millilitre, so the grams lost tell you how many millilitres of water were hiding in the clay.",
+    "worked": [
+     {
+      "t": "Nasreen's cup on day 1",
+      "eq": "180 g"
+     },
+     {
+      "t": "Days 2, 3, 4 and 5",
+      "eq": "160 g, 150 g, 148 g, 148 g"
+     },
+     {
+      "t": "Water lost in all",
+      "eq": "180 − 148 = 32 g, so 32 ml"
+     },
+     {
+      "t": "Lost on the first day",
+      "eq": "180 − 160 = 20 g, more than half of all the water"
+     }
+    ],
+    "ask": [
+     {
+      "q": "On which day was Nasreen's cup dry? How can you tell from the numbers?",
+      "a": "By day 4. The weight on day 5 is the same as on day 4, so nothing more was leaving.",
+      "hint": "Look for two days with the same weight."
+     },
+     {
+      "q": "Your cup lost 40 g. About how many teaspoons of water is that, if a teaspoon holds 5 ml?",
+      "a": "8 teaspoons.",
+      "hint": "40 g of water is 40 ml. How many fives in 40?"
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 8V62H186"
+      ],
+      [
+       "cut",
+       "M52 14L84 34L116 44L148 46L180 46"
+      ],
+      [
+       "dark",
+       "M49.8 14a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "dark",
+       "M81.8 34a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "dark",
+       "M113.8 44a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "dark",
+       "M145.8 46a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "dark",
+       "M177.8 46a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       72,
+       "1"
+      ],
+      [
+       84,
+       72,
+       "2"
+      ],
+      [
+       116,
+       72,
+       "3"
+      ],
+      [
+       148,
+       72,
+       "4"
+      ],
+      [
+       176,
+       72,
+       "5"
+      ],
+      [
+       192,
+       72,
+       "day"
+      ],
+      [
+       20,
+       16,
+       "180 g"
+      ],
+      [
+       20,
+       48,
+       "148 g"
+      ]
+     ]
+    },
+    "unit": "sci.how-we-know.measuring-things"
+   },
+   {
+    "kind": "science",
+    "t": "What the potter's fire changes",
+    "text": "Drying only takes away the water between the clay plates. Put a dry cup in water and the water goes back in. Drying can be undone.\n\nFiring cannot. In a kiln the clay glows red-hot. The plates themselves give up water that was built into them, and where plates touch they join. The clay has become a different material, called ceramic. No amount of soaking turns a fired kulhad back into mud, though it will crumble back into the soil over a long time once broken.\n\nThe red of terracotta comes from iron in the clay joining with oxygen in the hot air, much as iron does when it rusts. A fired kulhad still has tiny holes all through it, far too small to see. That is why it soaks up a little chai, and why a water pot can cool water.\n\nFiring is a potter's skill. Only clay that is completely dry can go in: water trapped in a damp piece turns to steam and can burst it. If you want your cup fired, ask a neighbourhood potter whether it can go into the next firing. Firing at home is not a job for a child or for a beginner.",
+    "unit": "sci.changes.reversible-and-irreversible"
+   },
+   {
+    "kind": "history",
+    "t": "Should the kulhad come back?",
+    "when": "argued today",
+    "text": "For generations, tea, lassi and curd were sold in small unglazed clay cups: kulhad in Hindi, bhar in Bengali. You drank, and you dropped the cup, and the pieces went back to the earth. Then plastic and paper cups took over, because they are cheaper and lighter to carry.\n\nMore than once, people in government and the railways have proposed bringing kulhads back to station tea stalls. Those in favour say that a kulhad leaves no plastic behind, and that every cup is work for a potter. Those against point out that firing millions of cups burns a great deal of fuel, that the clay is often dug from good farm soil, and that a fired cup takes far longer than a sun-dried one to break down. Potters themselves say the price paid for each cup is too low to live on.\n\nAll of these are true at once. A fair answer needs numbers: how much fuel for each cup, where the clay comes from, and what happens to each kind of cup afterwards."
+   }
+  ],
+  "try_next": "Make a second cup twice as tall but the same width, and a third twice as wide but the same height. Guess how many spoons of rice each will hold, then count. Which change made the bigger difference?",
+  "after": "You can now build a cup from a slab, weigh the water leaving it, and work out what a cup will hold before you make it. Here is a question to think about. A kulhad is used once and returns to the soil. A steel tumbler is washed and used for decades. Which is kinder to the Earth? What would you need to know to decide?",
+  "topics": [
+   "math.shapes-3d",
+   "sci.changes",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "solid",
+   "reversible",
+   "measur"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Build and weigh",
+    "text": "Roll the slab, wrap it, join the base and take out the tumbler. Weigh the cup and write the grams.",
+    "wait": "Dry in the shade."
+   },
+   {
+    "day": 2,
+    "t": "Weigh",
+    "text": "Weigh the cup at the same time as yesterday. Peel out any newspaper. How many grams have gone?",
+    "wait": "Shade."
+   },
+   {
+    "day": 3,
+    "t": "Weigh",
+    "text": "Weigh again. Is the cup losing weight faster or slower than yesterday?",
+    "wait": "Shade."
+   },
+   {
+    "day": 4,
+    "t": "Weigh, then sun",
+    "text": "Weigh again and put the cup in the sun for the day.",
+    "wait": "Sun until evening."
+   },
+   {
+    "day": 5,
+    "t": "Last weight, and rice",
+    "text": "Weigh one last time. Draw your graph. Fill the cup with rice and count the spoons."
+   }
+  ]
+ },
+ {
+  "id": "clayhorse",
+  "name": "Make a clay horse toy",
+  "level": 4,
+  "idea": "A thick rope of clay, cut at both ends, stands up on four legs. A toy animal has to balance, and a body that matches on its left and right sides balances more easily. People in India have made clay animals for children for more than four thousand years.",
+  "need": "real clay as big as an orange (from a potter or a river bank with a grown-up), or air-dry clay; a blunt butter knife, a fork, a little water, a pencil, a ruler, an old cloth, a notebook. For colour when dry: poster paint, or turmeric and rice flour mixed with water.",
+  "about": "You will make a horse about as long as your hand, from one thick rope of clay and a few added parts. You will test whether your horse balances, and change the shape until the toy stands. Making takes 45 minutes and drying takes five days, because the body is thick. Before you start, look closely at a real horse, a picture, or a clay horse at a village shrine or a craft shop. Notice the long neck, the ears and where the legs join the body.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M60 34Q90 26 120 34V44Q90 40 60 44Z"
+    ],
+    [
+     "soft",
+     "M62 42h8v16h-8ZM76 42h8v16h-8ZM98 42h8v16h-8ZM112 42h8v16h-8Z"
+    ],
+    [
+     "soft",
+     "M112 36L124 12L134 14L122 40Z"
+    ],
+    [
+     "soft",
+     "M122 10L146 16L144 24L124 20Z"
+    ],
+    [
+     "soft",
+     "M124 12L126 4L130 12Z"
+    ],
+    [
+     "thin",
+     "M60 36Q50 44 52 54"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     67,
+     "four legs, a long neck"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Roll the body. Knead the clay well. Roll a rope as thick as two of your fingers and as long as your hand. Thinner than this and the legs will be too weak to stand on.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 28H170Q178 36 170 44H30Q22 36 30 28Z"
+      ],
+      [
+       "thin",
+       "M30 56H170M30 52V60M170 52V60"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "as long as your hand"
+      ],
+      [
+       100,
+       20,
+       "two fingers thick"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut the legs. With the butter knife, cut the rope along its length from one end, a third of the way in. Do the same from the other end. Leave the middle third uncut: that is the body. Now there are two legs at the front and two at the back.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 28H170Q178 36 170 44H30Q22 36 30 28Z"
+      ],
+      [
+       "red",
+       "M22 36H76M124 36H178"
+      ]
+     ],
+     "text": [
+      [
+       49,
+       62,
+       "cut"
+      ],
+      [
+       100,
+       62,
+       "body: no cut"
+      ],
+      [
+       151,
+       62,
+       "cut"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Stand the body up. Bend the rope into an arch and open each pair of legs a little, left and right. Press each foot flat on the table. Round the legs between your fingers so they are thick and even. Short thick legs hold up a clay animal. Long thin ones bend.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M50 24Q100 14 150 24V38Q100 30 50 38Z"
+      ],
+      [
+       "soft",
+       "M52 34h10v30h-10ZM68 34h10v30h-10ZM122 34h10v30h-10ZM138 34h10v30h-10Z"
+      ],
+      [
+       "thin",
+       "M30 64H170"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "an arch on four flat feet"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the neck and head. Roll a smaller rope, as long as your finger. Bend the top third forward to make the head. Scratch the bottom of the neck and the front of the body with the fork, dab slip on both, and press them together. Then smear clay across the join, all the way round, until the line is gone. A neck that is only stuck on will fall off when it dries.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 34Q70 26 100 34V44Q70 40 40 44Z"
+      ],
+      [
+       "soft",
+       "M42 42h8v24h-8ZM56 42h8v24h-8ZM78 42h8v24h-8ZM92 42h8v24h-8Z"
+      ],
+      [
+       "soft",
+       "M118 30L130 2L140 4L128 34Z"
+      ],
+      [
+       "soft",
+       "M128 0L152 6L150 14L130 10Z"
+      ],
+      [
+       "cut",
+       "M124 34L106 36M109.7 37.5L106 36L109.3 33.7"
+      ],
+      [
+       "thin",
+       "M96 32l6 4M96 38l6 -2"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       52,
+       "scratch, slip"
+      ],
+      [
+       70,
+       78,
+       "then smear over the join"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add ears, mane and tail, and make the body lighter. Pinch two small ears and a short tail, and join each with a scratch and slip. For a mane, pinch a ridge along the back of the neck. Keep every added part short and thick. Then turn the horse over and push the pencil up into the belly, two or three times, without going through. The holes let the thick body dry from the inside too.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 34Q70 26 100 34V44Q70 40 40 44Z"
+      ],
+      [
+       "soft",
+       "M42 42h8v24h-8ZM56 42h8v24h-8ZM78 42h8v24h-8ZM92 42h8v24h-8Z"
+      ],
+      [
+       "soft",
+       "M92 36L104 8L114 10L102 40Z"
+      ],
+      [
+       "soft",
+       "M102 6L126 12L124 20L104 16Z"
+      ],
+      [
+       "soft",
+       "M104 8L106 0L110 8Z"
+      ],
+      [
+       "thin",
+       "M40 36Q30 44 32 56"
+      ],
+      [
+       "cut",
+       "M70 78L70 46M68.1 49.5L70 46L71.9 49.5"
+      ]
+     ],
+     "text": [
+      [
+       152,
+       58,
+       "holes in the belly"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the balance. Stand your horse on the table and tap the head lightly. If your horse tips forward, the neck and head are too heavy or too far out. You can make the neck shorter, lean it back, or move the front feet forward. Change one thing and test again. Then dry the toy in the shade for four days, under loose newspaper for the first two, and in the sun for one. Paint when fully dry.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 34Q70 26 100 34V44Q70 40 40 44Z"
+      ],
+      [
+       "soft",
+       "M42 42h8v24h-8ZM56 42h8v24h-8ZM78 42h8v24h-8ZM92 42h8v24h-8Z"
+      ],
+      [
+       "soft",
+       "M92 36L104 8L114 10L102 40Z"
+      ],
+      [
+       "soft",
+       "M102 6L126 12L124 20L104 16Z"
+      ],
+      [
+       "soft",
+       "M104 8L106 0L110 8Z"
+      ],
+      [
+       "thin",
+       "M40 36Q30 44 32 56"
+      ],
+      [
+       "thin",
+       "M20 66H180"
+      ],
+      [
+       "fold",
+       "M70 0V66"
+      ],
+      [
+       "red",
+       "M118 0V66"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       76,
+       "over the legs: stands"
+      ],
+      [
+       152,
+       30,
+       "too far: tips"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "people",
+    "who": "The Velar potters of Tamil Nadu, the Kumbhakar potters of Panchmura in West Bengal, and the toymakers of the Harappan cities",
+    "t": "Whose horse is this?",
+    "text": "In villages across Tamil Nadu, potters of the Velar community build clay horses for Ayyanar, the guardian of the village. Some stand taller than a grown-up. They are hollow, built up in stages over many days, and then fired. Pudukkottai district is well known for them.\n\nIn Panchmura, a village in Bankura district of West Bengal, Kumbhakar families make a horse with a very long neck and ears that stand straight up. The parts are shaped hollow on the wheel, then joined and finished by hand, and whole families share the work. The craft was given a Geographical Indication tag in 2018, which says in law that it belongs to that place.\n\nMuch earlier, in the Harappan cities more than four thousand years ago, people made small clay animals, carts with wheels, and bulls whose heads could nod. Archaeologists think many of these were toys.\n\nNot every well-known Indian toy is clay. The toys of Kondapalli in Andhra Pradesh and Channapatna in Karnataka are carved or turned from soft wood. Each place used what its land gave.",
+    "credit": "The Velar and Kumbhakar potters, most of whom are never named on the horses they make, and the women in these families who prepare the clay and finish the work."
+   },
+   {
+    "kind": "science",
+    "t": "Why it stands, and why it tips",
+    "text": "Every bit of your horse is pulled down by the Earth. All those pulls add up as if the whole weight sat at one point, somewhere inside the body. Call it the balance point.\n\nNow look at the four feet. Imagine a string round them on the table. If the balance point is above the space inside that string, the horse stands. If a heavy head carries the balance point out past the front feet, the horse tips forward.\n\nSo there are two ways to mend a tipping horse: bring the weight back, by shortening or leaning the neck, or move the feet out under the weight. A real horse does this all the time. She shifts her feet and neck without stopping to think, and so do you when you carry a heavy bag.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 34Q70 26 100 34V44Q70 40 40 44Z"
+      ],
+      [
+       "soft",
+       "M42 42h8v24h-8ZM56 42h8v24h-8ZM78 42h8v24h-8ZM92 42h8v24h-8Z"
+      ],
+      [
+       "soft",
+       "M92 36L104 8L114 10L102 40Z"
+      ],
+      [
+       "soft",
+       "M102 6L126 12L124 20L104 16Z"
+      ],
+      [
+       "soft",
+       "M104 8L106 0L110 8Z"
+      ],
+      [
+       "thin",
+       "M40 36Q30 44 32 56"
+      ],
+      [
+       "thin",
+       "M20 66H180"
+      ],
+      [
+       "fill",
+       "M71 38a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M74 40L74 62M75.9 58.5L74 62L72.1 58.5"
+      ]
+     ],
+     "text": [
+      [
+       74,
+       79,
+       "balance point above the feet"
+      ]
+     ]
+    },
+    "unit": "sci.forces.balanced-forces"
+   },
+   {
+    "kind": "maths",
+    "t": "A mirror down the middle",
+    "text": "Look at your horse from the front. The left side and the right side match: one ear each side, one front leg each side, the same distance out. If you stood a mirror along the middle, the half you see and the half in the mirror would make a whole horse. This is mirror symmetry, and the middle line is the line of symmetry.\n\nLook from the side and there is no such line. The head end and the tail end are different.\n\nMost animals that walk, swim or fly, including us, have one line of mirror symmetry on the outside. Inside is another matter: your heart sits to one side.\n\nYou can also compare the lengths of parts. Makers in each tradition choose their own: the Panchmura horse is known for a neck much longer than the legs.",
+    "worked": [
+     {
+      "t": "Legs of Nila's horse",
+      "eq": "3 cm"
+     },
+     {
+      "t": "Neck of her horse",
+      "eq": "6 cm"
+     },
+     {
+      "t": "Neck compared with legs",
+      "eq": "6 ÷ 3 = 2. The neck is twice as long as the legs."
+     }
+    ],
+    "ask": [
+     {
+      "q": "Arun's horse has legs of 4 cm and a neck of 4 cm. How does the neck compare with the legs?",
+      "a": "They are the same length: 4 ÷ 4 = 1.",
+      "hint": "Divide the neck by the legs."
+     },
+     {
+      "q": "From which direction can you see your horse's line of symmetry: front, side or above?",
+      "a": "From the front and from above. Not from the side.",
+      "hint": "Where do left and right both show?"
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 84,
+     "items": [
+      [
+       "soft",
+       "M84 30a16 12 0 1 0 32 0a16 12 0 1 0 -32 0"
+      ],
+      [
+       "soft",
+       "M90 22L86 8L96 20Z"
+      ],
+      [
+       "soft",
+       "M110 22L114 8L104 20Z"
+      ],
+      [
+       "soft",
+       "M84 40h10v28h-10ZM106 40h10v28h-10Z"
+      ],
+      [
+       "dark",
+       "M92.4 28a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M104.4 28a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "fold",
+       "M100 2V74"
+      ]
+     ],
+     "text": [
+      [
+       154,
+       36,
+       "left and right"
+      ],
+      [
+       154,
+       48,
+       "match"
+      ],
+      [
+       100,
+       82,
+       "from the front"
+      ]
+     ]
+    },
+    "unit": "sci.patterns-symmetry.symmetry-in-nature"
+   }
+  ],
+  "try_next": "Make another animal you know well, such as a cow, an elephant or a street dog. Watch the living animal first, without disturbing them. Where is the weight? An elephant's head is heavy: how do her legs and neck deal with that, and how will yours?",
+  "after": "You can now build a standing figure, join parts so they stay on, and find why a figure tips. Here is a question to think about. The makers of the Harappan toy animals are not named anywhere. What do their toys tell us about them and about the children they made them for?",
+  "topics": [
+   "sci.forces",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "balanc",
+   "symmetry"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Build and balance",
+    "text": "Make the body, legs, neck and head. Test the balance and change the shape until the toy stands by itself.",
+    "wait": "Shade, under loose newspaper."
+   },
+   {
+    "day": 2,
+    "t": "Check the joins",
+    "text": "Look at the neck, ears and tail. If a crack has opened at a join, press a little soft clay and slip into it now, while the horse is still damp.",
+    "wait": "Shade, under loose newspaper."
+   },
+   {
+    "day": 4,
+    "t": "Uncover",
+    "text": "Take the newspaper away. Do the cheek test on the belly: is the thick part still cool?",
+    "wait": "One more day in the shade."
+   },
+   {
+    "day": 5,
+    "t": "Sun and colour",
+    "text": "Give the horse a day in the sun. In the evening, paint patterns. Make the left side match the right."
+   }
+  ]
+ },
+ {
+  "id": "matka",
+  "name": "Test how a clay pot cools water",
+  "level": 4,
+  "idea": "Water in a fired clay pot gets cooler than the air around it, with no ice and no electricity. A little water seeps through the wall and dries off the outside, and drying takes heat away. How well this works depends on your air, and you can measure it.",
+  "need": "a small unglazed fired clay water pot from a potter (this must be a fired pot: a sun-dried pot turns to mud), a steel vessel with a lid that holds about the same amount, a kitchen or room thermometer (a fever thermometer will not do: it only reads near body temperature), a mug, a clock, two plates, graph paper or squared paper, a notebook. For the lid: real clay as big as a lemon, a rolling pin or bottle, two pencils, a ruler.",
+  "about": "This is the one project where a potter makes the pot. A pot that holds water has to be fired, and firing is a potter's skill. You make a clay lid to fit the pot, allowing for shrinking, and you run the test: the same water in the clay pot and in a steel vessel, side by side, read every hour for five hours. Then you draw the graph and change one thing. The lid takes 20 minutes and three days to dry. The test takes one day at home. The pot has many names: paanai in Tamil, kunda in Telugu, madike in Kannada, kalam in Malayalam, matka or ghada in Hindi.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M84 12H116Q112 20 124 26Q146 40 124 56Q100 64 76 56Q54 40 76 26Q88 20 84 12Z"
+    ],
+    [
+     "thin",
+     "M82 12H118"
+    ],
+    [
+     "dark",
+     "M58.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "dark",
+     "M138.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "dark",
+     "M62.5 48a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "dark",
+     "M134.5 48a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "cut",
+     "M54 30L44 22M45.5 25.7L44 22L47.9 22.7"
+    ],
+    [
+     "cut",
+     "M146 30L156 22M152.1 22.7L156 22L154.5 25.7"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     68,
+     "the pot sweats, the water cools"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Get the pot ready, two days before the test. Rinse the new pot inside and out with plain water, no soap. Fill it and leave it overnight on a plate. A new pot gives a taste of clay to its first water, so pour that water on the soil next morning. Look at the outside: is it darker and damp? Measure across the mouth of the pot and write the number.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M84 10H116Q112 18 124 24Q146 38 124 54Q100 62 76 54Q54 38 76 24Q88 18 84 10Z"
+      ],
+      [
+       "soft",
+       "M56 60a44 4 0 1 0 88 0a44 4 0 1 0 -88 0"
+      ],
+      [
+       "thin",
+       "M84 4H116M84 1V7M116 1V7"
+      ]
+     ],
+     "text": [
+      [
+       138,
+       9,
+       "mouth"
+      ],
+      [
+       100,
+       76,
+       "soak overnight, pour it away"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the lid. The lid must be wider than the mouth by two finger-widths, after it has shrunk. Roll a slab between two pencils. If the mouth is 10 cm, you want a dry lid of about 13 cm. Clay shrinks, so cut the wet disc about 1 cm wider than that: 14 cm. Draw the circle round a plate or a bowl of the right size. Roll a small ball for a knob, scratch and slip both faces, and press the knob onto the middle.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 40a60 10 0 1 0 120 0a60 10 0 1 0 -120 0"
+      ],
+      [
+       "soft",
+       "M93 28a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "thin",
+       "M40 62H160M40 58V66M160 58V66"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "mouth + 3 cm, + 1 cm for shrinking"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dry the lid flat for three days, between sheets of newspaper, turning it every morning, as you did the leaf tile. On the third day measure it. How close did you get to the size you wanted? A sun-dried lid is for the test days only. Damp air inside the pot will soften it over time. For everyday use, ask the potter to fire it, or use a steel plate.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "wet lid: ___ cm across",
+      "dry lid: ___ cm across",
+      "it shrank by: ___ cm",
+      "mouth of pot: ___ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Set up a fair test, in the morning. Stand the clay pot and the steel vessel on plates in the same shady place, a step apart, away from the stove and out of the sun. Fill both from the same bucket at the same time, with the same number of mugs. Put the lids on. Everything is the same except the thing you are testing: the wall.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M44 18H76Q72 26 84 32Q102 44 84 58Q60 64 36 58Q18 44 36 32Q48 26 44 18Z"
+      ],
+      [
+       "soft",
+       "M40 16a20 3 0 1 0 40 0a20 3 0 1 0 -40 0"
+      ],
+      [
+       "paper",
+       "M124 22h40v40h-40Z"
+      ],
+      [
+       "paper",
+       "M122 20a22 3 0 1 0 44 0a22 3 0 1 0 -44 0"
+      ],
+      [
+       "thin",
+       "M10 66H190"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       78,
+       "clay pot"
+      ],
+      [
+       144,
+       78,
+       "steel vessel"
+      ],
+      [
+       102,
+       10,
+       "same water, same shade"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read and write, every hour for five hours. Dip the thermometer in the middle of the water, wait one minute, and read it while it is still in the water. Do the pot first, then the steel vessel. Write both numbers and the time. Each hour, also feel the outside of the pot with the back of your hand and write: dry or damp, warm or cool. With no thermometer, ask someone to pour a little from each into two glasses while your eyes are shut, and say which is cooler. Do it three times.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "time | clay pot °C | steel °C | pot feels",
+      "start | ___ | ___ | ___",
+      "1 hour | ___ | ___ | ___",
+      "2 hours | ___ | ___ | ___",
+      "3 hours | ___ | ___ | ___",
+      "4 hours | ___ | ___ | ___",
+      "5 hours | ___ | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw the graph. Put the hours along the bottom and the degrees up the side. Mark the clay pot's readings with dots and join them. Mark the steel vessel's with crosses and join those. Where is the gap between the lines widest? Then repeat the test on another day with one change: tie a plastic bag snugly round the outside of the clay pot, or stand the pot where a breeze blows, or wait for a damp, rainy day. Before you start, write what you think will happen and why.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 8V62H186"
+      ],
+      [
+       "cut",
+       "M50 20L77 30L104 36L131 40L158 42L185 43"
+      ],
+      [
+       "fold",
+       "M50 20L77 21L104 21L131 22L158 22L185 22"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       14,
+       "steel"
+      ],
+      [
+       150,
+       56,
+       "clay pot"
+      ],
+      [
+       118,
+       76,
+       "hours"
+      ],
+      [
+       20,
+       22,
+       "°C"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How drying takes heat away",
+    "text": "Water is made of tiny particles that never stop moving. Some move faster than others. At the surface, the fastest ones break free and fly off into the air. This is evaporation. Because the fastest have left, the ones that stay are slower on average. Slower particles mean cooler water. You have felt this: a wet hand in a breeze feels cold.\n\nA fired clay pot has tiny holes all through its wall. Water creeps through them to the outside and spreads over the whole surface of the pot. So the pot has a very large wet skin for its size, always drying, always carrying heat away. The cooled wall then cools the water inside.\n\nSteel has no such holes. Water in the steel vessel can only settle to the temperature of the room.\n\nThere is a limit. Air can hold only so much water. On a sticky day the air is nearly full, little water can leave the pot, and the cooling is small. On a hot, dry day with a breeze, it is at its best. So the pot may do less in Chennai or Kochi in the rains than in Hyderabad or Jaipur in May. Your own readings will show what your air allows.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 8h60v60h-60Z"
+      ],
+      [
+       "soft",
+       "M80 8h16v60h-16Z"
+      ],
+      [
+       "dark",
+       "M68 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M68 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M68 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M40 34L74 34M70.5 32.1L74 34L70.5 35.9"
+      ],
+      [
+       "thin",
+       "M80 20H96M80 36H96M80 52H96"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       76,
+       "water"
+      ],
+      [
+       88,
+       76,
+       "wall"
+      ],
+      [
+       150,
+       76,
+       "air outside"
+      ],
+      [
+       46,
+       26,
+       "heat out"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 2,
+       "path": "M70 24H100Q130 20 170 6",
+       "dur": 4,
+       "loop": true
+      },
+      {
+       "item": 3,
+       "path": "M70 40H100Q140 38 180 30",
+       "dur": 5,
+       "loop": true
+      },
+      {
+       "item": 4,
+       "path": "M70 56H100Q130 56 172 46",
+       "dur": 6,
+       "loop": true
+      }
+     ],
+     "pulses": [
+      {
+       "item": 5,
+       "dur": 2
+      }
+     ],
+     "caption": "A slice through the wall of a clay pot. Water is on the left, the wall with its tiny holes is in the middle, and the air is on the right. Three drops of water creep through the wall, one after another, and fly off into the air. An arrow shows heat moving from the water to the wall."
+    },
+    "wish": "A slider for how damp the air is. In dry air many drops leave the wall quickly and a thermometer in the water falls. In damp air few drops leave and the thermometer hardly moves.",
+    "unit": "sci.states.evaporation-and-condensation"
+   },
+   {
+    "kind": "maths",
+    "t": "Reading two lines on one graph",
+    "text": "A table gives you numbers. A graph lets you see their shape. Two things are worth reading from yours: the gap between the lines at each hour, and how steep each line is. A steep line means fast change. A flat line means the water has settled.",
+    "worked": [
+     {
+      "t": "Kaveri's readings at the start",
+      "eq": "clay 30 °C, steel 30 °C. Gap: 0"
+     },
+     {
+      "t": "After 2 hours",
+      "eq": "clay 27 °C, steel 30 °C. Gap: 30 − 27 = 3 degrees"
+     },
+     {
+      "t": "After 5 hours",
+      "eq": "clay 25 °C, steel 29 °C. Gap: 29 − 25 = 4 degrees"
+     },
+     {
+      "t": "Fall in the clay pot in the first 2 hours",
+      "eq": "30 − 27 = 3 degrees, so 1.5 degrees each hour"
+     },
+     {
+      "t": "Fall in the next 3 hours",
+      "eq": "27 − 25 = 2 degrees, so less than 1 degree each hour"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Is Kaveri's clay pot cooling faster at the start or near the end? How does the line show it?",
+      "a": "At the start. The line is steeper there, and it flattens later.",
+      "hint": "Compare the fall each hour."
+     },
+     {
+      "q": "On a rainy day her gap after 5 hours is only 1 degree. Her thermometer can be wrong by half a degree. Can she be sure the pot cooled the water at all?",
+      "a": "Not from one reading. The gap is close to the error of the thermometer. She should repeat the test, or look at whether all five readings point the same way.",
+      "hint": "How big is the gap compared with the error?"
+     }
+    ],
+    "unit": "sci.how-we-know.fair-tests"
+   },
+   {
+    "kind": "people",
+    "who": "Mansukhbhai Prajapati, potter, of Wankaner in Gujarat",
+    "t": "A fridge made of clay",
+    "text": "Mansukhbhai Prajapati comes from a family of potters. In the years after the Gujarat earthquake of 2001, he worked out how to build a small cupboard of fired clay that keeps vegetables, milk and water cool with no electricity. Water held in the top of the cupboard seeps down through the clay walls and dries off them, just as in your pot. He named it Mitticool. Like your pot, it cools by a few degrees. It does not freeze anything, and it works best in dry air.\n\nPotters have also changed the pot itself over time: a tap near the base, a wider mouth for cleaning, a thinner wall. The people who designed these are mostly not recorded.\n\nA clay pot and an electric fridge are not rivals so much as different tools. A fridge makes food cold enough to slow the microbes that spoil it. A pot cannot. But a pot needs no power and costs little. Whichever you use, change the water every day and scrub the pot with a brush and plain water each week, then dry it in the sun.",
+    "credit": "The many potters who improved the water pot over generations and whose names were never written down."
+   }
+  ],
+  "print": [
+   {
+    "t": "The test table. Fill one line every hour.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "time | clay pot °C | steel °C | pot feels",
+      "start | ___ | ___ | ___",
+      "1 hour | ___ | ___ | ___",
+      "2 hours | ___ | ___ | ___",
+      "3 hours | ___ | ___ | ___",
+      "4 hours | ___ | ___ | ___",
+      "5 hours | ___ | ___ | ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "try_next": "Wrap a wet cotton cloth round the steel vessel and run the test again, keeping the cloth wet. Does steel in a wet cloth do as well as the clay pot? What does your answer tell you about where the cooling happens?",
+  "after": "You can now run a fair test over a whole day, draw two lines on one graph, and explain why a clay pot cools water and when it will not. Here is a question to think about. In a hot, dry place, a pot loses water all day to keep the rest cool. Is that water wasted?",
+  "topics": [
+   "sci.states",
+   "sci.energy",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "evaporat",
+   "heat",
+   "fair test"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Soak the pot, make the lid",
+    "text": "Rinse and fill the pot. Measure the mouth. Roll and cut the lid, allowing for shrinking, and add the knob.",
+    "wait": "The pot soaks overnight. The lid dries flat between newspaper."
+   },
+   {
+    "day": 2,
+    "t": "Pour and turn",
+    "text": "Pour the first water on the soil and refill the pot. Turn the lid over. Feel the outside of the pot.",
+    "wait": "The lid keeps drying."
+   },
+   {
+    "day": 3,
+    "t": "Measure the lid",
+    "text": "Turn the lid again and measure across it. Compare with the mouth of the pot. Get the table ready for tomorrow.",
+    "wait": "One more night."
+   },
+   {
+    "day": 4,
+    "t": "The test",
+    "text": "Fill both vessels in the morning and read them every hour for five hours. Draw the graph in the evening."
+   },
+   {
+    "day": 5,
+    "t": "Change one thing",
+    "text": "Run the test again with one change: a plastic bag round the pot, a breeze, or a damp day. Write your guess first, then draw the second graph on the same paper."
+   }
+  ]
+ },
+ {
+  "id": "claywhistle",
+  "name": "Make a clay bird whistle",
+  "level": 5,
+  "idea": "A hollow ball of clay with one sharp edge can sing. Your breath is squeezed into a thin flat stream, the stream hits the edge, and the air inside the hollow starts to shake. The size of the hollow sets the note. Most first whistles stay silent, and finding out why is the real work here.",
+  "need": "real clay as big as an orange (from a potter or a river bank with a grown-up), or air-dry clay; a flat ice-cream stick, a blunt butter knife, a fork, a toothpick, a drinking straw, a little water, a ruler, an old cloth, a notebook. Patience: allow an hour, and expect to try several times.",
+  "about": "You will join two small pinch pots into a hollow egg, add a mouthpiece, and cut an airway and a window so that the egg whistles. Then you will shape the egg into a bird. Making takes about an hour and drying takes four days. Children in the Harappan cities had clay bird whistles more than four thousand years ago, and potters still sell them at fairs. Each whistle is blown by one person only. An unfired whistle goes soft where it gets wet, so wipe the mouthpiece dry after each try.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M62 36a38 22 0 1 0 76 0a38 22 0 1 0 -76 0"
+    ],
+    [
+     "soft",
+     "M129 18a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+    ],
+    [
+     "soft",
+     "M150 16L164 20L150 23Z"
+    ],
+    [
+     "dark",
+     "M141.4 15a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+    ],
+    [
+     "soft",
+     "M64 30L36 20L38 32L62 42Z"
+    ],
+    [
+     "paper",
+     "M66 16h8v6h-8Z"
+    ],
+    [
+     "thin",
+     "M86 36Q100 50 116 36"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     67,
+     "blow at the tail"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make two halves. Roll two balls of clay, each as big as a large lime, and pinch each into a small deep bowl. Make the walls about half as thick as a pencil. Hold the bowls rim to rim and adjust them until the rims are the same size.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 20Q30 56 55 56Q80 56 80 20L76 20Q76 52 55 52Q34 52 34 20Z"
+      ],
+      [
+       "soft",
+       "M120 20Q120 56 145 56Q170 56 170 20L166 20Q166 52 145 52Q124 52 124 20Z"
+      ],
+      [
+       "thin",
+       "M30 12H80M120 12H170"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "two bowls with matching rims"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Join them into an egg. Scratch both rims with the fork, dab on slip, and press the rims together. Smear clay across the seam all the way round until the line is gone. The air trapped inside pushes back and holds the egg up, so you can roll it gently on the table to smooth it. Measure across the egg and write the number.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M56 36a44 26 0 1 0 88 0a44 26 0 1 0 -88 0"
+      ],
+      [
+       "paper",
+       "M62 36a38 20 0 1 0 76 0a38 20 0 1 0 -76 0"
+      ],
+      [
+       "fold",
+       "M100 8V64"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "a hollow egg, seam smeared shut"
+      ],
+      [
+       100,
+       40,
+       "air"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the mouthpiece. Shape a block of clay as long as two finger-widths, as wide as the ice-cream stick and a little more, and as thick as your thumb. Scratch one end of the block and one end of the egg, near the top. Dab on slip, press them together, and smear clay across the join all round.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 44a50 26 0 1 0 100 0a50 26 0 1 0 -100 0"
+      ],
+      [
+       "paper",
+       "M78 44a42 19 0 1 0 84 0a42 19 0 1 0 -84 0"
+      ],
+      [
+       "soft",
+       "M28 22h54v14h-54Z"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       14,
+       "mouthpiece"
+      ],
+      [
+       124,
+       48,
+       "hollow"
+      ],
+      [
+       100,
+       79,
+       "cut in half, from the side"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the airway and the window. Push the ice-cream stick, lying flat, straight through the mouthpiece until its tip just enters the hollow. Leave the stick in. Now cut a small square window down through the top of the egg, right where the stick comes in. Cut until the knife touches the stick. The window is as wide as the stick and about half a finger-width long. Lift out the square of clay with the toothpick.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 44a50 26 0 1 0 100 0a50 26 0 1 0 -100 0"
+      ],
+      [
+       "paper",
+       "M78 44a42 19 0 1 0 84 0a42 19 0 1 0 -84 0"
+      ],
+      [
+       "soft",
+       "M28 22h56v14h-56Z"
+      ],
+      [
+       "paper",
+       "M28 28h58v3h-58Z"
+      ],
+      [
+       "paper",
+       "M84 20H95V31H84Z"
+      ],
+      [
+       "dark",
+       "M10 28h78v3h-78Z"
+      ],
+      [
+       "cut",
+       "M89 2L89 16M90.9 12.5L89 16L87.1 12.5"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       60,
+       "stick stays in"
+      ],
+      [
+       120,
+       12,
+       "window"
+      ],
+      [
+       128,
+       50,
+       "hollow"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Shape the sharp edge. Look at the side of the window that is farthest from the mouthpiece. Press and trim that side into a slope, so that it comes down to a thin sharp edge. The edge must sit exactly level with the top of the stick, so that air sliding along the stick's path hits the edge and is split in two. Slide the stick out without twisting. Pick out every crumb.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 44a50 26 0 1 0 100 0a50 26 0 1 0 -100 0"
+      ],
+      [
+       "paper",
+       "M78 44a42 19 0 1 0 84 0a42 19 0 1 0 -84 0"
+      ],
+      [
+       "soft",
+       "M28 22h56v14h-56Z"
+      ],
+      [
+       "paper",
+       "M28 28h58v3h-58Z"
+      ],
+      [
+       "paper",
+       "M84 22L104 20L96 31H84Z"
+      ],
+      [
+       "red",
+       "M104 20L96 31"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       46,
+       "airway"
+      ],
+      [
+       140,
+       12,
+       "edge level with airway"
+      ],
+      [
+       124,
+       48,
+       "hollow"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Blow, listen, mend. Blow gently and steadily into the mouthpiece. If you hear only breath, work through this list, one change at a time. Crumbs in the airway: clear them with the stick. Edge too high or too low: put the stick back and reset the edge against it. Edge blunt: sharpen the slope. A leak: look for a hole in the seam and smear it shut. When a note comes, stop changing things. Then pinch a head and beak on the far end, scratch wings and eyes, and blow again to check. Dry the whistle in the shade for three days and in the sun for one. Blow one note each day and write whether it sounds higher, lower or the same.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "only breath? check in this order:",
+      "1. crumbs in the airway",
+      "2. edge not level with the airway",
+      "3. edge blunt",
+      "4. a leak in the seam",
+      "change one thing, then blow again"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Where the sound comes from",
+    "text": "Sound is a shaking that travels through the air. In a whistle nothing solid shakes. The air itself does.\n\nThe airway squeezes your breath into a thin, flat stream. The stream crosses the window and meets the sharp edge. It cannot balance there. It tips into the hollow, which squeezes the air inside a little. The squeezed air pushes back and tips the stream outward. Then the air inside is a little thin, and the stream is drawn back in. In, out, in, out, hundreds or thousands of times each second. That shaking is the note you hear.\n\nThe air in the hollow behaves like a spring, and the size of the hollow sets how fast it bounces. A big hollow bounces slowly and gives a low note. A small hollow bounces fast and gives a high note. Opening an extra hole gives the air another way out and raises the note.\n\nBlowing across the mouth of a bottle works in the same way. So does an ocarina, and so does the deep boom from the mouth of a ghatam.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 44a50 26 0 1 0 100 0a50 26 0 1 0 -100 0"
+      ],
+      [
+       "paper",
+       "M78 44a42 19 0 1 0 84 0a42 19 0 1 0 -84 0"
+      ],
+      [
+       "soft",
+       "M28 22h56v14h-56Z"
+      ],
+      [
+       "paper",
+       "M28 28h58v3h-58Z"
+      ],
+      [
+       "paper",
+       "M84 22L104 20L96 31H84Z"
+      ],
+      [
+       "red",
+       "M104 20L96 31"
+      ],
+      [
+       "dark",
+       "M32.2 29.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M32.2 29.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "cut",
+       "M8 29.5L24 29.5M20.5 27.6L24 29.5L20.5 31.4"
+      ]
+     ],
+     "text": [
+      [
+       110,
+       79,
+       "air in the hollow shakes"
+      ],
+      [
+       146,
+       12,
+       "flips in and out"
+      ]
+     ],
+     "moves": [
+      {
+       "item": 6,
+       "path": "M34 29.5H94L112 44",
+       "dur": 1.2,
+       "loop": true
+      },
+      {
+       "item": 7,
+       "path": "M34 29.5H94L108 8",
+       "dur": 1.2,
+       "loop": true
+      }
+     ],
+     "pulses": [
+      {
+       "item": 1,
+       "dur": 0.6
+      }
+     ],
+     "caption": "A clay whistle cut in half. Breath enters the narrow airway on the left as a thin stream and reaches a sharp edge at the window. One puff of air goes down into the hollow and the next goes up and out, again and again. The air inside the hollow shakes."
+    },
+    "wish": "The two puffs should take turns, never together: in, then out. The air in the hollow should swell as a puff goes in and shrink as the next goes out. A slider for the size of the hollow would change how fast it flips, with the note played aloud.",
+    "unit": "sci.sound.volume-and-pitch"
+   },
+   {
+    "kind": "maths",
+    "t": "Big bird, low voice",
+    "text": "Make a second whistle from larger balls of clay and compare the two. Write the distance across each egg, and which note is lower. You are looking for a rule that links size and note.\n\nRemember the cup that was twice as wide and twice as tall and held eight times as much. An egg works the same way: twice as far across in every direction means about eight times as much air inside. So a small change in width is a large change in air. As the whistle dries, the clay shrinks, the hollow gets a little smaller, and the note may creep up. Your daily notes test this.",
+    "worked": [
+     {
+      "t": "Yazhini's first egg, across",
+      "eq": "4 cm"
+     },
+     {
+      "t": "Her second egg, across",
+      "eq": "6 cm"
+     },
+     {
+      "t": "How many times as wide",
+      "eq": "6 ÷ 4 = 1.5 times"
+     },
+     {
+      "t": "How many times as much air, roughly",
+      "eq": "1.5 × 1.5 × 1.5 = about 3.4 times"
+     },
+     {
+      "t": "What she hears",
+      "eq": "The 6 cm bird sings lower."
+     }
+    ],
+    "ask": [
+     {
+      "q": "Yazhini's third egg is 8 cm across, twice as wide as her first. About how many times as much air does it hold?",
+      "a": "About 8 times: 2 × 2 × 2.",
+      "hint": "Twice as far across in three directions."
+     },
+     {
+      "q": "She pokes a hole in the side of a whistle with a straw. Does the note go up or down? Try it on yours before you answer.",
+      "a": "Up. The air inside has another way out, so it bounces faster.",
+      "hint": "Cover and uncover the hole with a finger while you blow."
+     }
+    ],
+    "unit": "sci.sound.volume-and-pitch"
+   },
+   {
+    "kind": "history",
+    "t": "Bird whistles in the Harappan cities",
+    "when": "about 2600 to 1900 BCE",
+    "text": "Archaeologists digging at Harappa, Mohenjo-daro and Chanhu-daro, cities of the Indus valley in today's Pakistan, found small hollow birds of fired clay with a hole near the tail. Blown across the hole, they whistle. They are among the reasons archaeologists believe that Harappan children had toys.\n\nAs far as the finds show, the Harappan whistle is not built like yours. There is one plain hole, and the player's lips aim the stream of air, as when you blow across a bottle. Yours has a built-in airway that aims the stream for you.\n\nWe do not know who made the Harappan birds: a potter between larger jobs, a parent, or a child. The Harappan script has not been read, so nobody from those cities can tell us in their own words."
+   },
+   {
+    "kind": "people",
+    "who": "Meenakshi Kesavan, ghatam maker, of Manamadurai in Tamil Nadu (died 2017)",
+    "t": "The woman who tuned clay",
+    "text": "The ghatam is a clay pot played as a drum in Carnatic music. The player strikes the wall with fingers and palms and opens and closes the mouth of the pot against the body to change the boom of the air inside.\n\nA ghatam must ring true. In Manamadurai, a town on the Vaigai river known for its pottery, Meenakshi Kesavan shaped the tone of each pot by beating the damp wall by hand, with thousands of strokes for a single pot, listening as she went. Well-known ghatam players used pots from her family's workshop. She was given a Sangeet Natak Akademi award for 2013, a rare honour for someone who makes instruments, not one who plays them on stage.",
+    "credit": "Instrument makers, whose names are seldom printed beside the names of the musicians who play their work."
+   }
+  ],
+  "try_next": "Make a whistle with two finger holes of different sizes, cut with a straw and a pencil. With both closed, one open, the other open and both open, how many different notes can you get? Put them in order from lowest to highest and play a tune.",
+  "after": "You can now make air sing with a hollow, a stream and an edge, and you know why a bigger hollow gives a lower note. Here is a question to think about. When your whistle would not sound, you changed one thing at a time. Why does changing two things at once make a problem harder to solve?",
+  "topics": [
+   "sci.sound",
+   "math.shapes-3d"
+  ],
+  "words": [
+   "pitch",
+   "vibrat",
+   "sound"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Build and find the note",
+    "text": "Make the egg, the mouthpiece, the airway and the edge. Work through the list until the whistle sounds. Shape the bird. Measure across the egg.",
+    "wait": "Dry in the shade. Wipe the mouthpiece dry."
+   },
+   {
+    "day": 2,
+    "t": "One note",
+    "text": "Blow one gentle note. Is it higher, lower or the same as yesterday? Hum the note to remember it, or record it on a phone with a grown-up.",
+    "wait": "Shade."
+   },
+   {
+    "day": 3,
+    "t": "One note",
+    "text": "Blow one note again and compare. Measure across the egg. Has the egg shrunk?",
+    "wait": "Shade."
+   },
+   {
+    "day": 4,
+    "t": "Sun and song",
+    "text": "Give the whistle a day in the sun. Blow softly, then harder. What changes when you blow harder?"
+   }
+  ]
+ },
+ {
+  "id": "potfor",
+  "name": "Design and make a pot for one person",
+  "level": 5,
+  "idea": "A good pot begins with a person and a need. A designer asks, measures, draws, makes, tests and asks again. You already know three ways to build and how much your clay shrinks. Now you put them to work for someone at home.",
+  "need": "real clay (from a potter or a river bank with a grown-up) or air-dry clay, as much as two or three oranges; everything you used for the pinch pot, coil pot and slab cup; a ruler, a tape measure or a string, plain paper, scissors, a pencil, a notebook; your shrinking number from the leaf tile, if you made one",
+  "about": "You will choose one person at home, find out what they need a small pot for, measure the things the pot must hold, draw the pot at full size, make it bigger to allow for shrinking, and build it. Then you will test it against what they asked for, give it, and come back in a week to ask how it is working. Allow a week in all. The pot is sun-dried, so plan it for dry things: spectacles, keys, hair clips, pens, seeds. If the person wants it for water or food, plan a visit to a potter to have it fired.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "soft",
+     "M82 8H118Q114 16 124 24Q134 36 124 48Q100 54 76 48Q66 36 76 24Q86 16 82 8Z"
+    ],
+    [
+     "thin",
+     "M42 28H60M140 28H158"
+    ],
+    [
+     "paper",
+     "M16 28a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "thin",
+     "M22 26h1M29 26h1M22 32Q26 35 30 32"
+    ],
+    [
+     "thin",
+     "M166 20H184V38H166Z"
+    ]
+   ],
+   "text": [
+    [
+     26,
+     64,
+     "for whom?"
+    ],
+    [
+     100,
+     64,
+     "the pot"
+    ],
+    [
+     174,
+     64,
+     "for what?"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Ask. Choose one person at home. Ask three questions and write the answers in their words. What small things do you keep losing or wish you had a place for? Where would the pot stand? What do you like: a colour, a plant, an animal, a pattern? Do not suggest answers. Listen, and ask one more question about anything that surprised you.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1. What should it hold?",
+      "2. Where will it stand?",
+      "3. What do you like?",
+      "one more question: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Measure. Collect the things the pot must hold and measure the tallest and the widest. Measure the place where the pot will stand: how wide, how deep, how tall is the space? Measure the person's hand across the open palm, so that they can lift the pot easily. Then write three must-haves, as numbers where you can. For example: holds spectacles 14 cm long, fits a shelf 12 cm deep, does not tip when bumped.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 22h70v20h-70Z"
+      ],
+      [
+       "thin",
+       "M20 52H90M20 48V56M90 48V56"
+      ],
+      [
+       "paper",
+       "M120 14h60v44h-60Z"
+      ],
+      [
+       "thin",
+       "M120 66H180M120 62V70M180 62V70M188 14V58M184 14H192M184 58H192"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       64,
+       "the thing: how long?"
+      ],
+      [
+       150,
+       78,
+       "how wide, how tall?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the pot at full size. Fold a sheet of paper in half. Against the fold, draw half of the pot as seen from the side: the rim at the top, the widest part, the base. Cut along your line through both layers and open the paper. You have a full-size picture whose left and right match exactly. Lay the real things on it. Do they fit inside? Change the drawing until they do, and add one finger-width of room.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fold",
+       "M100 4V74"
+      ],
+      [
+       "cut",
+       "M100 10C100 10 128 10 126 20C122 34 140 40 138 54C136 64 124 68 100 68"
+      ],
+      [
+       "thin",
+       "M100 10C100 10 72 10 74 20C78 34 60 40 62 54C64 64 76 68 100 68"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       78,
+       "draw this half"
+      ],
+      [
+       50,
+       78,
+       "the fold copies"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Allow for shrinking. Your dry pot will be smaller than your wet pot. Look up your shrinking number from the leaf tile: how many millimetres your 100 mm line lost. For every 10 cm on your drawing, add that many millimetres. If you have no number, add 1 cm for every 10 cm. Write the wet sizes beside the dry sizes on the drawing.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "part | dry size wanted | wet size to make",
+      "width | ___ cm | ___ cm",
+      "height | ___ cm | ___ cm",
+      "mouth | ___ cm | ___ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose a way to build, and build. A small round pot: pinch. A tall or wide round pot: coils on a flat base. Straight sides or a box: slabs. You can mix them, such as a pinched base with coils above. Hold your paper shape beside the pot as you work, to check the outline. Keep the walls even, and smear every join. Add the person's mark while the clay is firm but not dry: their name in the script they read most, or the plant or pattern they named.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "small and round: pinch",
+      "tall or wide and round: coils",
+      "straight sides, a box: slabs",
+      "joins: scratch, slip, press, smear"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Dry, test, give, and go back. Dry the pot slowly in the shade for three or four days, then one day in the sun. Test it against your three must-haves with the real things, and write pass or fail for each. Give the pot. After one week, ask the person: what works, what does not, and what would you change? Write their answers. Designers call the next pot version 2, and it is nearly always better.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "must-have 1: pass / not yet",
+      "must-have 2: pass / not yet",
+      "must-have 3: pass / not yet",
+      "after a week, they said: ___",
+      "for version 2, I will change: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Making it bigger so that it shrinks to fit",
+    "text": "Say your clay shrinks 8 out of every 100. You want a dry pot 100 mm wide. If you add 8 and make it 108 mm wet, will it dry to exactly 100? Not quite, because the extra 8 mm shrinks too. Work it out and see.\n\nShrinking by 8 out of every 100 leaves 92 out of every 100. So the dry size is the wet size times 92, divided by 100. To go backwards, from the dry size you want to the wet size you need, divide by 92 and multiply by 100.\n\nFor a small pot the difference is less than a millimetre, and adding the shrinking number is close enough. For a lid that must fit, or a large pot, potters make a test tile first and work it out properly.",
+    "worked": [
+     {
+      "t": "Wet size, the quick way",
+      "eq": "100 + 8 = 108 mm"
+     },
+     {
+      "t": "What 108 mm dries to",
+      "eq": "108 × 92 ÷ 100 = 99.4 mm"
+     },
+     {
+      "t": "Wet size, the exact way",
+      "eq": "100 ÷ 92 × 100 = 108.7 mm"
+     },
+     {
+      "t": "Check",
+      "eq": "108.7 × 92 ÷ 100 = 100.0 mm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Lakshmi's clay shrinks 10 out of every 100. She wants a dry pot 180 mm tall. What does the quick way give for the wet height, and what does that dry to?",
+      "a": "Quick way: 180 + 18 = 198 mm. That dries to 198 × 90 ÷ 100 = 178.2 mm, nearly 2 mm short.",
+      "hint": "10 out of every 100 of 180 is 18. Then 90 out of every 100 is left."
+     },
+     {
+      "q": "What wet height does she need to get exactly 180 mm?",
+      "a": "180 ÷ 90 × 100 = 200 mm.",
+      "hint": "Divide by what is left out of 100, then multiply by 100."
+     }
+    ],
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 84,
+     "items": [
+      [
+       "soft",
+       "M30 14h64v48h-64Z"
+      ],
+      [
+       "thin",
+       "M30 70H94M30 66V74M94 66V74"
+      ],
+      [
+       "cut",
+       "M102 38L122 38M118.5 36.1L122 38L118.5 39.9"
+      ],
+      [
+       "soft",
+       "M132 18h56v42h-56Z"
+      ],
+      [
+       "thin",
+       "M132 70H188M132 66V74M188 66V74"
+      ]
+     ],
+     "text": [
+      [
+       62,
+       40,
+       "wet"
+      ],
+      [
+       160,
+       40,
+       "dry"
+      ],
+      [
+       62,
+       80,
+       "108.7 mm"
+      ],
+      [
+       160,
+       80,
+       "100 mm"
+      ]
+     ]
+    },
+    "unit": "math.fractions.fractions-of-a-whole"
+   },
+   {
+    "kind": "science",
+    "t": "Why a pot from the wheel is round",
+    "text": "Your folded paper gave a shape whose left matches its right. A potter's wheel does something stronger. The clay spins, and the potter's hands stay still. Every bit of clay at one height passes the same fingers at the same distance from the centre, so every bit of wall at that height ends up the same distance out. Seen from above, the pot is a perfect circle at every height.\n\nSuch a shape looks the same however far you turn it. That is turning symmetry. Your paper half-shape, spun round its fold, would sweep out exactly the pot a wheel makes. This is why one side-view drawing is enough to describe a round pot completely.\n\nSpinning also helps the potter in another way. A heavy wheel, once moving, keeps moving, and it stores enough motion for the potter to shape the clay with both hands free.",
+    "pic": {
+     "k": "anim",
+     "w": 200,
+     "h": 84,
+     "items": [
+      [
+       "soft",
+       "M66 40a34 34 0 1 0 68 0a34 34 0 1 0 -68 0"
+      ],
+      [
+       "thin",
+       "M100 6V16M100 64V74M66 40H76M124 40H134M76 16L83 23M117 57L124 64M124 16L117 23M83 57L76 64"
+      ],
+      [
+       "paper",
+       "M86 40a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "soft",
+       "M91 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M146 18A44 44 0 0 1 146 62"
+      ],
+      [
+       "cut",
+       "M146 62l-1 -7M146 62l6 -4"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       80,
+       "clay spins, hands stay still"
+      ]
+     ],
+     "spins": [
+      {
+       "item": 1,
+       "deg": 360,
+       "dur": 3
+      }
+     ],
+     "caption": "A potter's wheel seen from above. The wheel and its marks turn round and round. The ring of clay in the middle turns with it and stays a perfect circle."
+    },
+    "wish": "Show a side view beside the top view: two still fingers touching the spinning clay, and the wall rising as a smooth outline. Let the child drag the fingers in and out to change the outline of the pot.",
+    "unit": "sci.motion.spinning"
+   },
+   {
+    "kind": "history",
+    "t": "When did the wheel arrive?",
+    "when": "between about 6,000 and 4,500 years ago, and argued",
+    "text": "The potter's wheel was not invented in one day. First came a small table that could be turned slowly by hand while coils were added. Later came heavy wheels that spin fast and keep spinning. The oldest signs of both found so far are from West Asia, in and around today's Iraq, where fast wheels were in use more than 5,000 years ago.\n\nIn the Harappan cities, such as Harappa and Mohenjo-daro in today's Pakistan and Dholavira, Lothal and Rakhigarhi in India, a great deal of the pottery from about 2600 BCE onward was made on the wheel, and painted in black on red.\n\nHere views differ. Some archaeologists think the idea travelled east and west along trade routes from one starting place. Others think potters in more than one region worked it out for themselves, since a turning table is a small step from turning a pot on a mat. It is hard to prove either, because wooden wheels rot, and what survives is mostly the marks on the pots.\n\nThe wheel did not replace the hand. Coil building, paddling and pinching carried on beside it and still do."
+   },
+   {
+    "kind": "people",
+    "who": "Potters, and the cooks and water carriers who told them what worked",
+    "t": "Every old pot shape is somebody's design",
+    "text": "Look at the pots people have used for generations and you can read the needs they answer. A water pot carried on the hip or the head has a round body and a narrow neck, so the water does not slop out on the walk. A cooking pot has a wide mouth for stirring and a round base that sits on three stones over a fire. A pot for storing grain is tall with a small mouth that can be sealed.\n\nNo single person invented these. They were worked out over a very long time between the potters and the people who used the pots every day, most of them women, who knew exactly what spilled, what cracked and what was too heavy to lift when full. That is the loop you have just walked: ask, make, test, ask again.",
+    "credit": "The women who carried water and cooked, whose knowledge shaped the pots, and who are almost never named as designers."
+   }
+  ],
+  "print": [
+   {
+    "t": "The design sheet. Fill it in as you go.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "This pot is for: ___",
+      "It must hold: ___",
+      "It will stand: ___",
+      "They like: ___",
+      "Must-have 1: ___",
+      "Must-have 2: ___",
+      "Must-have 3: ___",
+      "Dry size: ___ wide, ___ tall",
+      "Wet size: ___ wide, ___ tall",
+      "After a week, they said: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "try_next": "Make version 2 with the changes the person asked for. Or design for someone who cannot tell you in words: a bird who visits your window, or a plant who needs a home. How will you find out what they need?",
+  "after": "You can now design a thing for a real person: ask, measure, draw, allow for shrinking, build, test and listen. Here is a question to think about. The person may have asked for one thing and turned out to need another. How can a designer find out what someone needs when they do not say it?",
+  "topics": [
+   "sci.making-things",
+   "math.fractions",
+   "sci.motion"
+  ],
+  "words": [
+   "design",
+   "fraction",
+   "spin"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Ask and measure",
+    "text": "Ask your three questions and write the answers. Measure the things, the place and the hand. Write three must-haves."
+   },
+   {
+    "day": 2,
+    "t": "Draw and build",
+    "text": "Cut the folded paper shape, check that the things fit, add the shrinking, and build the pot.",
+    "wait": "Dry in the shade under loose newspaper."
+   },
+   {
+    "day": 3,
+    "t": "Mark and burnish",
+    "text": "While the pot is firm, add the person's name or pattern, and rub the outside with the back of a spoon if you want a shine.",
+    "wait": "Shade."
+   },
+   {
+    "day": 6,
+    "t": "Sun, test and give",
+    "text": "After a day in the sun, test the pot against your three must-haves. Give it.",
+    "wait": "Let them use it for a week."
+   },
+   {
+    "day": 13,
+    "t": "Go back and ask",
+    "text": "Ask what works, what does not, and what they would change. Write a plan for version 2."
+   }
+  ]
+ }
+]

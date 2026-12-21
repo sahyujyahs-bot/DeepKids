@@ -61,7 +61,7 @@
    "term": "Pupil",
    "meaning": "The pupil is the black circle in the middle of your eye that lets light in. It gets smaller in bright light and bigger in dim light.",
    "example": "Look at a friend's eyes in a dark room and again beside a bright window. The black circle shrinks beside the window.",
-   "art": "Two eyes side by side, one with a large black pupil and one with a small pupil."
+   "art": "Two big eyes drawn side by side, left with a large black pupil in dim light and right with a small black pupil in bright light, a small sun above the right and a small moon above the left. Label: pupil."
   }
  ],
  "explanations": [
@@ -77,7 +77,8 @@
    ],
    "perspectives": [],
    "context": "This card says where the Moon's light comes from.",
-   "art": "The Sun on the left, the Moon in the middle with only its left half lit, and the Earth on the right, with arrows of light from the Sun to the Moon and on to the Earth."
+   "art": "The Sun on the left, the Moon in the middle with only its left half lit, and the Earth on the right, with arrows of light from the Sun to the Moon and on to the Earth.",
+   "tier": "req"
   },
   {
    "concept": "White things reflect more light than black things",
@@ -91,7 +92,8 @@
    ],
    "perspectives": [],
    "context": "This card says why white paper made the best paper Moon.",
-   "art": "A torch shining on a white sheet with many arrows bouncing off, and the same torch shining on a black cloth with only one small arrow bouncing off."
+   "art": "A torch shining on a white sheet with many arrows bouncing off, and the same torch shining on a black cloth with only one small arrow bouncing off.",
+   "tier": "req"
   },
   {
    "concept": "Darkness is the absence of light",
@@ -114,7 +116,8 @@
     }
    ],
    "context": "This card says what darkness is.",
-   "art": "A bathroom door half open, a wide band of yellow light coming in from a bright hall and lying across the dark floor."
+   "art": "A bathroom door half open, a wide band of yellow light coming in from a bright hall and lying across the dark floor.",
+   "tier": "rec"
   },
   {
    "concept": "Grey rock that looks bright",
@@ -128,7 +131,8 @@
    ],
    "perspectives": [],
    "context": "This card says how a grey Moon can light up the night.",
-   "art": "A lump of dark grey rock in an astronaut's gloved hand, and behind it the bright full Moon in a black sky."
+   "art": "A lump of dark grey rock in an astronaut's gloved hand, and behind it the bright full Moon in a black sky.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -422,7 +426,8 @@
       "why": "The paper makes no light of its own. It only sends on the torch's light. When the torch goes off, there is no light to send on. The Moon is the same: it shines only with the Sun's light."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Moon Test: can bounced light help you see?\": torch, picture card: a white sheet with 6 pictures drawn with a thick black pen, thick book, sheet of white paper, sheet of newspaper, black cloth, piece of kitchen foil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -533,7 +538,8 @@
      },
      "parent": "Listen for this idea: the light goes into the hole and does not come back out, so almost none reaches your eyes. If your child says only that the hole is black, ask where the light went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blackest Black: a hole in a box\": shoebox with its lid, sheet of black chart paper, glue or tape, pencil, more black paper or a black cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -655,7 +661,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay: a table lamp with a switch beside a small hand mirror, a pencil and a sheet of paper with a two-column table, dim and bright, and a drawn curtain shape at the edge of the table. Plain table, bright and simple."
   }
  ],
  "activities": [
@@ -755,7 +762,8 @@
      ],
      "parent": "Let your child say it in their own words."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Door Test: does the dark come out?\": room you can make dark, sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -841,7 +849,8 @@
       "why": "The bright side of the Moon always faces the Sun, wherever the Sun is. That is because the Moon's light is sunlight bouncing off it."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Is the Sun? Read the bright side of the Moon\": window or balcony where you can see some of the sky, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -915,7 +924,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A big sheet of paper showing a drawing of the Sun, the Moon, the Earth and a window, with a yellow crayon line and arrows showing the path of light from the Sun to the Moon to the window, and a string laid along it. Crayons beside it."
   }
  ],
  "games": [
@@ -932,11 +942,19 @@
      "items": [
       {
        "f": "Moonlight on the terrace floor",
-       "b": "The light starts at the Sun. It bounces off the Moon. Then it lands on the floor."
+       "b": "The light starts at the Sun. It bounces off the Moon. Then it lands on the floor.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shining steel plate in the kitchen",
-       "b": "The light starts at the tube light or the Sun. It lands on the plate, and the plate sends it on."
+       "b": "The light starts at the tube light or the Sun. It lands on the plate, and the plate sends it on.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bright white wall at noon",
@@ -944,7 +962,11 @@
       },
       {
        "f": "A glowing phone screen",
-       "b": "LIGHT SOURCE. The screen makes its own light."
+       "b": "LIGHT SOURCE. The screen makes its own light.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon in the night sky",
@@ -968,7 +990,11 @@
       },
       {
        "f": "A shiny road sign at night",
-       "b": "The light starts at a car's headlights. It lands on the sign, and the sign sends it back."
+       "b": "The light starts at a car's headlights. It lands on the sign, and the sign sends it back.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fireflies flashing in the dark",
@@ -980,15 +1006,27 @@
       },
       {
        "f": "Inside a shut steel dabba",
-       "b": "DARK. No light is getting in, so there is nothing to trace."
+       "b": "DARK. No light is getting in, so there is nothing to trace.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A white kolam on the doorstep at dusk",
-       "b": "The light starts at the Sun, and the evening sky sends it on. It lands on the kolam, and the kolam sends it on to your eyes."
+       "b": "The light starts at the Sun, and the evening sky sends it on. It lands on the kolam, and the kolam sends it on to your eyes.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wet road shining under a street light",
-       "b": "The light starts at the street light. It lands on the wet road, and the road sends it on."
+       "b": "The light starts at the street light. It lands on the wet road, and the road sends it on.",
+       "img": {
+        "src": "media/cards/light-sources-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1248,7 +1286,8 @@
       "why": "The torch is the light source, like the Sun. The paper Moon only sends the light on, like the real Moon."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Moon Night-Light\": sheet of white chart paper, steel plate or bowl, grey crayon or pencil, scissors, tape, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1336,7 +1375,8 @@
       "why": "The mirror makes no light. It only sends on the torch's light. Every way that works starts with a light source."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light the Hidden Picture\": torch, big box or a pile of books, picture, mirror, white paper, kitchen foil, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

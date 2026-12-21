@@ -47,7 +47,8 @@
     }
    ],
    "art": "A tree diagram: many everyday force names at the top (friction, tension, weight, magnet, muscle, wind) with lines running down to only four boxes at the bottom.",
-   "context": "This card gives the main idea of the lesson: the many forces we name all come from only four."
+   "context": "This card gives the main idea of the lesson: the many forces we name all come from only four.",
+   "tier": "req"
   },
   {
    "concept": "Gravity: every thing that has mass attracts every other thing that has mass",
@@ -74,7 +75,8 @@
     }
    ],
    "art": "The Earth with a mango falling towards it, the Moon circling it, and a faint arrow between a bottle and a pencil on a table marked 'far too weak to notice'.",
-   "context": "This card describes the first of the four forces, gravity, and shows that it acts between all things and not only towards the Earth."
+   "context": "This card describes the first of the four forces, gravity, and shows that it acts between all things and not only towards the Earth.",
+   "tier": "req"
   },
   {
    "concept": "Gravity is by far the weakest of the four forces",
@@ -89,7 +91,8 @@
    "perspectives": [],
    "one_view": "The strengths of gravity and the electric force have been measured many times and agree. Why gravity is so much weaker is an open question, given in a later card.",
    "art": "A balance scale with a tiny comb on one side lifting paper scraps and the whole Earth on the other side, the comb's side winning.",
-   "context": "This card shows with a comb and a magnet that gravity, which feels strong, is the weakest force."
+   "context": "This card shows with a comb and a magnet that gravity, which feels strong, is the weakest force.",
+   "tier": "rec"
   },
   {
    "concept": "Electric charge comes in two kinds, and that is why the electric force can cancel",
@@ -112,7 +115,8 @@
     }
    ],
    "art": "An atom drawn with a small centre marked plus and electrons marked minus around it, beside a comb with extra minus signs lifting paper.",
-   "context": "This card explains positive and negative charge, and why most things show no electric force though they are full of charge."
+   "context": "This card explains positive and negative charge, and why most things show no electric force though they are full of charge.",
+   "tier": "req"
   },
   {
    "concept": "Electricity and magnetism are one force, called the electromagnetic force",
@@ -127,7 +131,8 @@
    "perspectives": [],
    "one_view": "That electricity, magnetism and light are one force has been tested for more than 150 years and is not in doubt.",
    "art": "A wire carrying current above a compass whose needle has swung, beside a magnet moving into a coil with a small lamp lit.",
-   "context": "This card tells how two forces that looked separate, electricity and magnetism, were found to be one."
+   "context": "This card tells how two forces that looked separate, electricity and magnetism, were found to be one.",
+   "tier": "req"
   },
   {
    "concept": "Touch is electric: your hand never truly meets the table",
@@ -150,7 +155,8 @@
     }
    ],
    "art": "A zoom-in from a palm on a table to two rows of fuzzy atoms with a tiny gap between them and small arrows pushing apart.",
-   "context": "This card shows that the push of a table, and every contact force, is the electromagnetic force between electrons."
+   "context": "This card shows that the push of a table, and every contact force, is the electromagnetic force between electrons.",
+   "tier": "rec"
   },
   {
    "concept": "Almost every force of daily life is either gravity or the electromagnetic force",
@@ -166,7 +172,8 @@
    "perspectives": [],
    "one_view": "Sorting everyday forces into gravity and the electromagnetic force is agreed by physicists. The names friction and tension are still useful, because they say where we meet the force.",
    "art": "Two large baskets labelled 'gravity' and 'electromagnetic', with picture cards of a falling coconut, a kite, a rubber band, a boat and an arm being sorted into them.",
-   "context": "This card sorts the everyday forces from earlier lessons into just two of the four fundamental forces."
+   "context": "This card sorts the everyday forces from earlier lessons into just two of the four fundamental forces.",
+   "tier": "req"
   },
   {
    "concept": "The puzzle inside the atom: protons repel each other, yet the nucleus holds",
@@ -181,7 +188,8 @@
    "perspectives": [],
    "one_view": "The make-up of the nucleus has been measured since Ernest Rutherford's team found the nucleus in 1911 and James Chadwick found the neutron in 1932.",
    "art": "A cricket ground seen from above with a single grain of sand at the centre, and a zoom-in showing a cluster of red and grey balls with arrows pushing the red ones apart.",
-   "context": "This card sets up the puzzle that led to the third force: why the centre of an atom does not burst."
+   "context": "This card sets up the puzzle that led to the third force: why the centre of an atom does not burst.",
+   "tier": "req"
   },
   {
    "concept": "The strong force holds the nucleus together, and reaches only across a nucleus",
@@ -204,7 +212,8 @@
     }
    ],
    "art": "A nucleus of red and grey balls with short thick bands tying each ball to its neighbours, and a ruler beside it showing the bands are only as long as the nucleus is wide.",
-   "context": "This card introduces the third force, the strong force, which holds the centre of every atom together."
+   "context": "This card introduces the third force, the strong force, which holds the centre of every atom together.",
+   "tier": "req"
   },
   {
    "concept": "Protons and neutrons are made of quarks, held by the strong force",
@@ -219,7 +228,8 @@
    "perspectives": [],
    "one_view": "Quarks and gluons have been confirmed by many experiments since the late 1960s. What mass and energy finally are is not settled by science, and physicists use both words as measured quantities.",
    "art": "A proton drawn as a soft ball with three small dots inside joined by springy coils, labelled up, up and down.",
-   "context": "This card goes one step deeper than the nucleus, to quarks, and shows where most of your mass comes from."
+   "context": "This card goes one step deeper than the nucleus, to quarks, and shows where most of your mass comes from.",
+   "tier": "opt"
   },
   {
    "concept": "The weak force changes one kind of particle into another",
@@ -242,7 +252,8 @@
     }
    ],
    "art": "A neutron shown as a grey ball turning into a red proton, with a small electron and a ghost-like neutrino flying away.",
-   "context": "This card introduces the fourth force, the weak force, which does not push or pull but changes one particle into another."
+   "context": "This card introduces the fourth force, the weak force, which does not push or pull but changes one particle into another.",
+   "tier": "rec"
   },
   {
    "concept": "The weak force lets the Sun shine",
@@ -256,7 +267,8 @@
    "perspectives": [],
    "one_view": "How the Sun makes its energy has been checked by catching neutrinos from the Sun's core, and physicists agree on it.",
    "art": "The Sun in cross-section with two protons meeting in the core, one turning into a neutron, and a ray of light travelling out to a green paddy field.",
-   "context": "This card shows what the weak force is good for: without it the Sun could not shine."
+   "context": "This card shows what the weak force is good for: without it the Sun could not shine.",
+   "tier": "opt"
   },
   {
    "concept": "The weak force can tell left from right, as Chien-Shiung Wu showed",
@@ -278,7 +290,8 @@
     }
    ],
    "art": "A woman scientist beside a tall cold apparatus, and beside her a spinning nucleus and its mirror image with electrons flying out in different directions.",
-   "context": "This card tells how Chien-Shiung Wu found that the weak force is different from the other three in a surprising way."
+   "context": "This card tells how Chien-Shiung Wu found that the weak force is different from the other three in a surprising way.",
+   "tier": "opt"
   },
   {
    "concept": "The four forces compared: how strong, and how far each reaches",
@@ -293,7 +306,8 @@
    "perspectives": [],
    "one_view": "These strengths and ranges are measured. The numbers shift a little with how the comparison is made, which is why they are given here as 'about'.",
    "art": "A chart with four rows, one for each force, showing a bar for strength and an arrow for reach, with a nucleus, an atom, a child and a galaxy drawn along the bottom as size markers.",
-   "context": "This card compares the four forces in one picture: which is strongest, and which reaches farthest."
+   "context": "This card compares the four forces in one picture: which is strongest, and which reaches farthest.",
+   "tier": "rec"
   },
   {
    "concept": "How a force crosses a gap: the field",
@@ -319,7 +333,8 @@
     }
    ],
    "art": "A bar magnet under a sheet of paper with iron filings lining up in curved lines, and a pin sitting on one of the lines.",
-   "context": "This card asks how a force can act across empty space, and gives the idea physicists use, the field."
+   "context": "This card asks how a force can act across empty space, and gives the idea physicists use, the field.",
+   "tier": "opt"
   },
   {
    "concept": "Each force has carrier particles, and they are called bosons after Satyendra Nath Bose",
@@ -341,7 +356,8 @@
     }
    ],
    "art": "Two skaters on ice throwing a ball between them and drifting apart, with four small labelled balls below: photon, gluon, W and Z.",
-   "context": "This card gives the quantum picture of forces as an exchange of carrier particles, and tells where the word boson comes from."
+   "context": "This card gives the quantum picture of forces as an exchange of carrier particles, and tells where the word boson comes from.",
+   "tier": "opt"
   },
   {
    "concept": "Two of the four are already one: the electroweak force",
@@ -355,7 +371,8 @@
    "perspectives": [],
    "one_view": "The electroweak theory has passed tests at particle laboratories for more than forty years. Whether the strong force and gravity can be joined to it is not known, and is covered in the next cards.",
    "art": "Two rivers, labelled electromagnetic and weak, shown separate at the bottom of the picture and merged into one river higher up, where a thermometer reads very hot.",
-   "context": "This card shows that the number four is not fixed: two of the four forces are known to be one at high energy."
+   "context": "This card shows that the number four is not fixed: two of the four forces are known to be one at high energy.",
+   "tier": "opt"
   },
   {
    "concept": "Is gravity a force at all? Einstein's bent space and time",
@@ -381,7 +398,8 @@
     }
    ],
    "art": "A stretched bedsheet with a heavy ball in the centre making a dip and a marble curving round it, beside a small picture of a planet curving round the Sun.",
-   "context": "This card gives Einstein's description of gravity and the open argument about what gravity really is."
+   "context": "This card gives Einstein's description of gravity and the open argument about what gravity really is.",
+   "tier": "opt"
   },
   {
    "concept": "Gravity does not yet fit with quantum physics",
@@ -407,7 +425,8 @@
     }
    ],
    "art": "Two jigsaw pieces labelled 'quantum physics' and 'general relativity', each beautifully patterned, whose edges do not fit, with a question mark between them.",
-   "context": "This card says plainly where science stops: nobody has a tested theory that joins gravity with the other three forces."
+   "context": "This card says plainly where science stops: nobody has a tested theory that joins gravity with the other three forces.",
+   "tier": "rec"
   },
   {
    "concept": "Why four? And could there be a fifth?",
@@ -429,7 +448,8 @@
     }
    ],
    "art": "Four closed doors in a row labelled with the four forces, and a fifth door at the end drawn in dotted lines with a question mark on it.",
-   "context": "This card asks the question the lesson cannot answer: why there are four forces, and whether more are waiting to be found."
+   "context": "This card asks the question the lesson cannot answer: why there are four forces, and whether more are waiting to be found.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -896,13 +916,13 @@
    "term": "Boson",
    "meaning": "A particle that carries a force. The name honours Satyendra Nath Bose of Dhaka University.",
    "example": "The photon is a boson, and so are gluons and the W and Z particles.",
-   "art": "Satyendra Nath Bose at a desk in Dhaka with a paper of numbers and a photon drawn beside him."
+   "art": "PERSON: A man at a desk with a window behind him, a paper covered in numbers in front of him, and a small wavy photon arrow drawn beside the paper. Label: 'Bose, Dhaka'. Simple figure."
   },
   {
    "term": "Carrier particle",
    "meaning": "A particle that two other particles pass between them when they push or pull on each other.",
    "example": "Two skaters tossing a ball to and fro give a rough picture of a carrier particle.",
-   "art": "Two skaters on ice throwing a ball and sliding apart."
+   "art": "PERSON: Two skaters on ice. Top: one tosses a ball to the other. Bottom: the same two skaters have slid apart in opposite directions with a small arrow each. Simple figures."
   },
   {
    "term": "Electroweak force",
@@ -1068,7 +1088,8 @@
      ],
      "think": "Why is almost everything you touched in one of only two piles?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sort ten pushes and pulls from your home\": small slips of paper, pencil, two sheets of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1158,7 +1179,8 @@
      ],
      "think": "Is it odd that one of the four forces can tell left from right when the other three cannot?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which hand is left? Telling a friend on a far planet\": sheet of plain paper, pencil and a pair of scissors, left glove and a right glove. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1256,7 +1278,8 @@
      ],
      "think": "If an atom is mostly space, why does a table feel solid?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The atom to scale: how small is the nucleus?\": measuring tape or a string 10 metres long, paper tape or chalk, fine pencil, sheet of paper, hair from a comb. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1367,7 +1390,8 @@
      ],
      "think": "Why does gravity rule the sky when it is the smallest mark on the string?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four forces on a one-metre string\": string or a tape measure 1 metre long, ruler, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1486,7 +1510,8 @@
      "wait": "Do this on day 3",
      "parent": "If day 3 is missed, do it on the next day. You can draw the poster in two sittings of 10 minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The force diary: follow one push down to the atoms\": notebook, pencil, coloured pencils, large sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1607,7 +1632,8 @@
     "Replace the clip with a small steel washer, or add a second clip, and see how the gap changes."
    ],
    "your_turn": "Make your own hanging toy that uses a magnet to hold something in the air. Draw it, build it, test it and say where the two pulls balance.",
-   "safety": "Keep the magnet and clips away from children under 5. Weigh down the stack of books so it cannot tip over."
+   "safety": "Keep the magnet and clips away from children under 5. Weigh down the stack of books so it cannot tip over.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hang a paper clip in mid-air: a pull that matches the Earth's\": fridge magnet or a small magnet, steel paper clip, about 30 centimetres of sewing thread, sticky tape, hardback book, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -2955,7 +2981,8 @@
      ],
      "think": "If a table's push and a comb's pull are the same force, what else might be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Comb Against the Earth: can a small pull beat the whole Earth?\": plastic comb, dry hair, thin paper such as newspaper, fridge magnet with a strong grip, steel paper clips, ruler about 30 cm long, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -3096,7 +3123,8 @@
      ],
      "think": "What would change if you used a stiffer band?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubber Band Balance: weight against stretch\": wide rubber band or a hair elastic about 10 cm long, cupboard handle or a hook, small plastic carry bag with handles, sealed packets of rice, ruler about 30 cm long, paper flag taped, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -3159,7 +3187,11 @@
       },
       {
        "f": "Wind pushes a kite up into the sky.",
-       "b": "Electromagnetic. The wind's push is air molecules hitting the kite, and each hit is an electric push."
+       "b": "Electromagnetic. The wind's push is air molecules hitting the kite, and each hit is an electric push.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sea rises and falls twice a day at Marina Beach in Chennai.",
@@ -3167,7 +3199,11 @@
       },
       {
        "f": "A gecko walks upside down across a ceiling.",
-       "b": "Electromagnetic. The tiny hairs on her toes attract the ceiling by electric attraction between molecules."
+       "b": "Electromagnetic. The tiny hairs on her toes attract the ceiling by electric attraction between molecules.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-10.jpg",
+        "credit": "R K, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A steel box slides across a floor and slows down and stops.",
@@ -3183,7 +3219,11 @@
       },
       {
        "f": "Sunlight reaches your window after crossing space.",
-       "b": "Electromagnetic. Light is a wave of electric and magnetic force and is carried by photons."
+       "b": "Electromagnetic. Light is a wave of electric and magnetic force and is carried by photons.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A boat floats on the backwaters at Alappuzha. Which force is the water's upward push?",
@@ -3207,7 +3247,11 @@
       },
       {
        "f": "A dosa sticks to an unoiled tava.",
-       "b": "Electromagnetic. The batter's molecules attract the metal's molecules."
+       "b": "Electromagnetic. The batter's molecules attract the metal's molecules.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You throw a ball straight up. It slows down, stops and comes back down.",
@@ -3215,7 +3259,11 @@
       },
       {
        "f": "Raindrops fall from a monsoon cloud.",
-       "b": "Gravity. The Earth attracts every drop. The air pushes up on each drop, and that push is electromagnetic, but the question asks about the fall."
+       "b": "Gravity. The Earth attracts every drop. The air pushes up on each drop, and that push is electromagnetic, but the question asks about the fall.",
+       "img": {
+        "src": "media/cards/four-forces-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gluons hold the three quarks of a neutron together.",

@@ -47,7 +47,8 @@
     }
    ],
    "art": "The Sun drawn large on the left with a row of tiny Earths across it, and an arrow leading far to the right where the same Sun is drawn as one point among other stars.",
-   "context": "This card gives the main idea: every star is a sun, and distance makes the difference in how they look."
+   "context": "This card gives the main idea: every star is a sun, and distance makes the difference in how they look.",
+   "tier": "req"
   },
   {
    "concept": "A light-year is a distance: how far light travels in one year",
@@ -61,7 +62,8 @@
    "perspectives": [],
    "one_view": "The light-year is a defined unit, and the distances to nearby stars have been measured by more than one method that agree.",
    "art": "A long ruler marked in light-years with the Sun at zero, a mark at 4.2 for the nearest star and a mark at 8.6 for Sirius, and a tiny inset showing a grain of rava and a 30 kilometre road.",
-   "context": "This card gives the unit astronomers use for star distances and helps you picture how empty space is."
+   "context": "This card gives the unit astronomers use for star distances and helps you picture how empty space is.",
+   "tier": "req"
   },
   {
    "concept": "Looking far away is looking at the past",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the measured speed of light and the measured distances, and astronomers agree on it.",
    "art": "A child looking up at three stars, each joined to the child's eye by a beam labelled with a different travel time: 8 years, 500 years, 2,000 years.",
-   "context": "This card shows that starlight is old, so the sky you see is made of many different times."
+   "context": "This card shows that starlight is old, so the sky you see is made of many different times.",
+   "tier": "req"
   },
   {
    "concept": "Brightness falls off fast with distance: twice as far means one quarter as bright",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "This rule of spreading light is geometry and has been confirmed by measurement. How astronomers get round the problem and find real distances is described in a later card.",
    "art": "A torch on the left with its beam widening to cover one square at one step, four squares at two steps and nine squares at three steps.",
-   "context": "This card explains the result of the torch test and why a star's brightness cannot tell you its distance."
+   "context": "This card explains the result of the torch test and why a star's brightness cannot tell you its distance.",
+   "tier": "rec"
   },
   {
    "concept": "A star's colour tells its temperature",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "The link between colour and temperature has been measured in laboratories and applies to all glowing hot objects.",
    "art": "Three stars in a row coloured red, yellow-white and blue-white with thermometers beside them reading 3,000, 5,500 and above 10,000 degrees Celsius, and a small picture of Orion with its two coloured corner stars marked.",
-   "context": "This card shows how to tell a hot star from a cooler one just by colour."
+   "context": "This card shows how to tell a hot star from a cooler one just by colour.",
+   "tier": "req"
   },
   {
    "concept": "What stars are made of: Meghnad Saha and Cecilia Payne read the starlight",
@@ -126,7 +131,8 @@
     }
    ],
    "art": "A band of rainbow colours crossed by thin dark lines, with a young woman and a young man at desks on either side, one labelled Kolkata 1920 and one labelled 1925.",
-   "context": "This card tells how people found out what stars are made of without ever going to one, with an Indian equation at the centre of it."
+   "context": "This card tells how people found out what stars are made of without ever going to one, with an Indian equation at the centre of it.",
+   "tier": "opt"
   },
   {
    "concept": "Stars shine by joining small atoms into bigger ones",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "A cut-away Sun with a bright core where four small balls join into one larger ball, releasing a flash, and rays working slowly outward to the surface.",
-   "context": "This card explains what makes a star shine, and how long the Sun can keep doing it."
+   "context": "This card explains what makes a star shine, and how long the Sun can keep doing it.",
+   "tier": "req"
   },
   {
    "concept": "A star is a balance between gravity pulling in and hot gas pushing out",
@@ -162,7 +169,8 @@
    "perspectives": [],
    "one_view": "This balance is the basis of every working model of stars, and the models match what is observed.",
    "art": "A star in cross-section with blue arrows pointing inward from every side labelled gravity and orange arrows pointing outward labelled pressure, equal in size.",
-   "context": "This card shows why a star neither collapses nor flies apart for crores of years."
+   "context": "This card shows why a star neither collapses nor flies apart for crores of years.",
+   "tier": "req"
   },
   {
    "concept": "Stars are born in clouds of gas and dust",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "Telescopes that detect infrared light can see new stars inside these clouds at every stage of forming, and astronomers agree on the outline. Details, such as what first makes a cloud start to collapse, are still studied.",
    "art": "A dark cloud of gas with several bright knots glowing inside it, one knot shown in close-up with a disc of dust around a new star.",
-   "context": "This card describes how stars begin, and points to a star nursery you can see in Orion."
+   "context": "This card describes how stars begin, and points to a star nursery you can see in Orion.",
+   "tier": "req"
   },
   {
    "concept": "Stars end, and Chandrasekhar found the rule that decides how",
@@ -198,7 +207,8 @@
     }
    ],
    "art": "Two paths drawn from left to right: a Sun-like star swelling to a red giant and shrinking to a small white dot, and a large blue star exploding and leaving a tiny dense ball.",
-   "context": "This card tells how stars end, and how a nineteen-year-old from India found the limit that decides it."
+   "context": "This card tells how stars end, and how a nineteen-year-old from India found the limit that decides it.",
+   "tier": "opt"
   },
   {
    "concept": "The atoms in your body were made in stars",
@@ -212,7 +222,8 @@
    "perspectives": [],
    "one_view": "The amounts of each kind of atom seen in stars match what the theory predicts, and astronomers agree on the outline. Exactly which events make the heaviest atoms is still being worked out.",
    "art": "An old star throwing off a glowing shell of gas, with arrows leading from the gas to a new star, a planet, a tree and a child's hand.",
-   "context": "This card connects stars to your own body: nearly every atom in you was made in a star."
+   "context": "This card connects stars to your own body: nearly every atom in you was made in a star.",
+   "tier": "rec"
   },
   {
    "concept": "A constellation is a pattern people draw, and its stars are usually not neighbours",
@@ -234,7 +245,8 @@
     }
    ],
    "art": "Orion as seen from Earth on the left, and on the right a side view showing the same stars strung out at very different distances along the line of sight.",
-   "context": "This card shows that star patterns depend on where you stand, and that most are chance line-ups."
+   "context": "This card shows that star patterns depend on where you stand, and that most are chance line-ups.",
+   "tier": "rec"
   },
   {
    "concept": "The same stars carry different stories in different places",
@@ -257,7 +269,8 @@
     }
    ],
    "art": "The same seven stars drawn three times: as seven seated sages, as a ladle and as a plough, and below them the Pleiades drawn as six women with a baby and as a group of sisters.",
-   "context": "This card gives sky stories from India and around the world for the same stars, and shows that none is the one right picture."
+   "context": "This card gives sky stories from India and around the world for the same stars, and shows that none is the one right picture.",
+   "tier": "rec"
   },
   {
    "concept": "People used the stars as a calendar and a compass",
@@ -271,7 +284,8 @@
    "perspectives": [],
    "one_view": "The way the evening stars shift with the seasons is a plain result of the Earth's yearly path. Historians, and the communities themselves, have recorded the uses described here.",
    "art": "A double-hulled sailing canoe at night steering towards a star rising on the horizon, and beside it a farmer looking at a small star cluster low in a dawn sky.",
-   "context": "This card shows what star patterns were for: keeping track of the year and finding the way."
+   "context": "This card shows what star patterns were for: keeping track of the year and finding the way.",
+   "tier": "opt"
   },
   {
    "concept": "Astronomy and astrology are two different things",
@@ -297,7 +311,8 @@
     }
    ],
    "art": "Two tables side by side: on one a telescope, a notebook of measurements and a predicted eclipse time, and on the other a birth chart, with a clear line between the two tables.",
-   "context": "This card says plainly what astronomy and astrology each are, and why only the first is a science."
+   "context": "This card says plainly what astronomy and astrology each are, and why only the first is a science.",
+   "tier": "rec"
   },
   {
    "concept": "The Milky Way is our galaxy, seen from the inside",
@@ -319,7 +334,8 @@
     }
    ],
    "art": "A night sky over a dark hillside with the pale band of the Milky Way crossing it, and an inset of a flat spiral disc seen from above with a small dot marked 'Sun' well away from the centre.",
-   "context": "This card explains the pale band across a dark sky: it is our own galaxy, seen from within."
+   "context": "This card explains the pale band across a dark sky: it is our own galaxy, seen from within.",
+   "tier": "rec"
   },
   {
    "concept": "A giant black hole sits at the centre of the Milky Way",
@@ -333,7 +349,8 @@
    "perspectives": [],
    "one_view": "The orbits of the stars and the radio picture are independent lines of evidence, and astronomers agree a black hole is there. What happens inside a black hole is not known.",
    "art": "Several stars on tight looping paths round a small dark point, with a ring of glowing orange gas around the point.",
-   "context": "This card tells what lies at the centre of our galaxy and how astronomers found it by watching stars for years."
+   "context": "This card tells what lies at the centre of our galaxy and how astronomers found it by watching stars for years.",
+   "tier": "opt"
   },
   {
    "concept": "The Milky Way is one galaxy among a vast number: Henrietta Leavitt's ruler",
@@ -355,7 +372,8 @@
     }
    ],
    "art": "A woman at a desk examining a glass photographic plate with a magnifier, and above her a spiral galaxy with one pulsing star marked.",
-   "context": "This card tells how people learnt that our galaxy is not the whole universe, using a rule found by Henrietta Leavitt."
+   "context": "This card tells how people learnt that our galaxy is not the whole universe, using a rule found by Henrietta Leavitt.",
+   "tier": "opt"
   },
   {
    "concept": "The galaxies are moving apart, because space itself is stretching",
@@ -377,7 +395,8 @@
     }
    ],
    "art": "A balloon with dots drawn on it shown small and then blown up large, the dots farther apart, beside a row of galaxies with arrows that grow longer for the more distant ones.",
-   "context": "This card shows that the universe is not standing still: galaxies are moving apart as space stretches."
+   "context": "This card shows that the universe is not standing still: galaxies are moving apart as space stretches.",
+   "tier": "opt"
   },
   {
    "concept": "Galaxies spin too fast for the matter we can see: the puzzle of dark matter",
@@ -403,7 +422,8 @@
     }
    ],
    "art": "A spiral galaxy with speed arrows on its stars, all the same length from the middle to the edge, surrounded by a faint dotted halo with a question mark.",
-   "context": "This card says where the science runs out: most of what holds a galaxy together has never been seen, and nobody knows what it is."
+   "context": "This card says where the science runs out: most of what holds a galaxy together has never been seen, and nobody knows what it is.",
+   "tier": "opt"
   },
   {
    "concept": "We are losing the night sky to light, and India has set aside a place to keep it",
@@ -417,7 +437,8 @@
    "perspectives": [],
    "one_view": "The brightening of the night sky has been measured from the ground and from satellites. Field biologists have recorded its effects on turtles and birds.",
    "art": "A split picture: on the left a city street with an orange sky and five stars, and on the right a mountain village with shielded lamps under a sky full of stars and the Milky Way.",
-   "context": "This card explains why city skies show so few stars, and what is being done about it in India."
+   "context": "This card explains why city skies show so few stars, and what is being done about it in India.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -562,7 +583,7 @@
   ],
   "art": [
    "A cold clear night on a high plateau with a small telescope, a girl in two sweaters and three adults looking at a tight knot of stars.",
-   "The Pleiades as seen by eye, six stars, beside the same cluster through a telescope with dozens of blue-white stars.",
+   "On the left, the Pleiades as seen by the eye: six faint stars in a small cluster. On the right the same cluster through a telescope with dozens of blue-white stars in a hazy glow. An arrow joins the two. Labels: by eye, by telescope.",
    "The Milky Way rising over mountains with the dark lanes outlined faintly as a long-necked bird.",
    "An older woman in a shawl and a girl standing together by the telescope, both looking up."
   ]
@@ -673,11 +694,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. A phone torch does not make a sharp-edged circle, so the steps should have the child mark the edge where the bright patch fades and measure the same way each time. The widths should come out roughly doubling, not exactly. The lesson never asks the child to look at the Sun. Star viewing is offered only as an extra, because city skies and monsoon cloud often hide the stars. The astrology card states what tests have found and treats family customs with respect. No sky story is ranked above another.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. A phone torch does not make a sharp-edged circle, so the steps should have the child mark the edge where the bright patch fades and measure the same way each time. The widths should come out roughly doubling, not exactly. The lesson never asks the child to look at the Sun. Star viewing is offered only as an extra, because city skies and monsoon cloud often hide the stars. The astrology card states what tests have found and treats family customs with respect. No sky story is ranked above another. Fourth fact check 11 Dec 2026: 1 confirmed, 0 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "The Spreading Torch: in a darkened room the child shines a phone torch or small torch straight at a wall from 1 step, 2 steps and 3 steps away, first guessing how the bright patch will change. The child marks and measures the width of the patch each time, three times at each distance, and should find it roughly doubles and triples while it gets dimmer. Then, with a second light if the home has one, such as a small LED lamp or another phone, the child finds how far back the brighter light must go to look the same as the dimmer one held near. Backup with one light only: compare the patch at 1 step on one sheet of paper with the patch at 2 steps on another.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, Henrietta Leavitt 'paid very little': hearing loss is well sourced; sources give 30 cents an hour, a little above the usual 25 cents for the women computers, so 'very little' is a judgement. Kept as it now reads, hedged 'by the usual account', by founder decision."
-  ],
+  "verify": [],
   "flashcard_words": [
    "star",
    "gas",
@@ -726,49 +745,49 @@
    "term": "Star",
    "meaning": "A very large ball of very hot gas that makes its own light. The Sun is a star.",
    "example": "Every star you see at night is a sun, far away.",
-   "art": "The Sun and a distant star drawn as two glowing balls, one very near and one very far."
+   "art": "A glowing yellow Sun large and near at the left, and a small bright star far away at the right, both drawn as glowing balls on a dark background. A long dotted line between them. Label: the Sun is a star too."
   },
   {
    "term": "Gas",
    "meaning": "A kind of matter that has no fixed shape and spreads to fill the space it is in.",
    "example": "The air you breathe is a mixture of gases.",
-   "art": "A balloon with small dots spreading out inside."
+   "art": "A glass jar with air drawn as small grey dots spreading out to fill all the space inside it. Light arrows show the dots drifting in every direction. Label: gas fills its container."
   },
   {
    "term": "Light-year",
    "meaning": "The distance that light travels in one year. It is about 9.5 lakh crore kilometres.",
    "example": "The nearest other star is about 4.2 light-years away.",
-   "art": "A beam of light crossing a long ruler marked from the Sun to a far star."
+   "art": "A long ruler across a dark sky, starting at a yellow Sun and ending at a far star. A beam of light with a small clock is part way along. Label: light-year, the distance light goes in a year."
   },
   {
    "term": "Brightness",
    "meaning": "How much light from a thing reaches your eye.",
    "example": "A lamp close to you looks brighter than the same lamp far down the road.",
-   "art": "Two equal lamps, one near and one far, with the far one drawn dimmer."
+   "art": "Two identical street lamps standing on a road. The near one at the left is large and bright with a wide glow. The far one at the right is small with a weak glow. Label: same lamp, different brightness."
   },
   {
    "term": "Temperature",
    "meaning": "How hot or cold something is.",
    "example": "A star with a surface at 5,500 degrees Celsius is hotter than a red star at 3,000 degrees.",
-   "art": "A thermometer with a red mark low down and a blue mark high up."
+   "art": "A tall thermometer with a scale. A blue star marked near the top mark and a red star marked lower down, each with a pointer to its position on the scale. The hotter star is drawn bluer-white and the cooler star red."
   },
   {
    "term": "Spectrum",
    "meaning": "Light spread out into its colours. Thin dark lines in a star's spectrum show which kinds of atoms are in the star.",
    "example": "A rainbow is a spectrum of sunlight.",
-   "art": "A band of colours with thin dark lines across it."
+   "art": "A white sun ray going into a glass prism and coming out as a band of colours from red to violet. Across the band run several thin dark vertical lines. Label: dark lines."
   },
   {
    "term": "Atom",
    "meaning": "A tiny piece of matter. Everything you can touch is made of atoms.",
    "example": "A grain of salt holds more atoms than there are people on Earth.",
-   "art": "A salt grain with a zoom circle showing a tiny ball of dots, the atom."
+   "art": "A grain of salt shown large in the centre as a white cube. A round zoom circle from it opens on a tiny ball made of many dots. Label: atom. The picture shows the grain getting smaller and the atom drawn much larger than real."
   },
   {
    "term": "Hydrogen",
    "meaning": "The lightest kind of atom and the most common in the universe. Most of a star is hydrogen.",
    "example": "A star like the Sun turns hydrogen into helium in its core.",
-   "art": "A single small circle labelled H with one dot beside it."
+   "art": "A single small circle in the middle with the letter H on it and one small dot beside it. Plain white background and a thin ring. Label: hydrogen, the lightest atom."
   },
   {
    "term": "Helium",
@@ -780,37 +799,37 @@
    "term": "Nuclear fusion",
    "meaning": "The joining of the centres of light atoms to make a heavier atom. Fusion in a star's core gives out the energy that becomes starlight.",
    "example": "In the Sun, hydrogen is turned into helium by fusion.",
-   "art": "Four small balls joining into one bigger ball with light rays coming out."
+   "art": "On the left four small balls moving together. In the middle they join into one slightly bigger ball. On the right yellow rays of light spread out from it. Arrows run left to right. Label: fusion."
   },
   {
    "term": "Core",
    "meaning": "The centre of a star or a planet.",
    "example": "The core of the Sun is far hotter than its surface.",
-   "art": "A star cut open to show a small glowing core."
+   "art": "A round star cut open like a cut apple. The outside is yellow and orange gas. In the middle sits a small glowing white-hot core. Label: core."
   },
   {
    "term": "Energy",
    "meaning": "We use the word energy for what lets things move, heat up, shine or change. Science has no single final definition of energy, only working ones that let us do sums. What would you test to find out?",
    "example": "The Sun turns some of its mass into energy, which reaches us as light.",
-   "art": "The Sun with arrows of light leaving it."
+   "art": "A bright yellow Sun with arrows of light leaving it in every direction. Some arrows end on a small plant that grows and others on a warm hand. Label: the Sun gives out energy as light and heat."
   },
   {
    "term": "Mass",
    "meaning": "The amount of matter in a thing, measured in kilograms.",
    "example": "A star has far more mass than a planet.",
-   "art": "A big star and a small planet on the two pans of a balance."
+   "art": "A two-pan balance. On one pan a big glowing star sits low. On the other pan a small blue planet sits high. The balance leans to the star's side. Label: more mass."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between any two things that have mass. We use the word for the pull that holds a star together and keeps the Earth near the Sun. Science has no final answer about what gravity is, and Einstein described it as bent space and time. What would you test to find out?",
    "example": "Gravity pulls all the gas of a star towards its centre.",
-   "art": "A star with arrows pointing inwards from all sides."
+   "art": "A round glowing star with arrows pointing inwards from every side towards its centre. Small outward arrows from inside are shorter. Label: gravity pulls in."
   },
   {
    "term": "Pressure",
    "meaning": "The push that a gas makes on whatever holds it in. Hot gas pushes outward with more pressure.",
    "example": "Air pushes outward inside a bicycle tyre and makes it firm.",
-   "art": "A tyre with small arrows pointing outwards from the inside."
+   "art": "A cycle tyre cut open to show the inside. Small arrows pointing outwards from the inside push on the rubber wall all round. Label: hot gas pushes out."
   },
   {
    "term": "Nebula",
@@ -822,13 +841,13 @@
    "term": "Red giant",
    "meaning": "A star near the end of its life that has swollen to be very large.",
    "example": "In some 500 crore years the Sun is expected to swell into a red giant.",
-   "art": "A huge orange ball beside a much smaller yellow Sun."
+   "art": "Two stars side by side. On the left a huge swollen orange-red star. On the right a much smaller yellow Sun. Labels: red giant, the Sun today."
   },
   {
    "term": "White dwarf",
    "meaning": "A small, dense, dead star left when a star like the Sun runs out of fuel. It is about the size of the Earth.",
    "example": "Sirius has a faint white dwarf as its companion.",
-   "art": "A tiny white dot beside a larger bright star."
+   "art": "A tiny white dot at the left with a short label, beside a larger bright blue-white star at the right. Dots of different sizes show the scale. Labels: white dwarf, Sirius."
   },
   {
    "term": "Supernova",
@@ -846,19 +865,19 @@
    "term": "Black hole",
    "meaning": "A place where so much mass is squeezed into so small a space that its gravity lets nothing leave, not even light.",
    "example": "A giant black hole sits at the centre of the Milky Way.",
-   "art": "A dark disc with bent starlight around it."
+   "art": "A dark round disc in the middle of a starfield. Light from a star behind it bends round its edge in curved lines. No light comes out of the disc. Label: black hole."
   },
   {
    "term": "Constellation",
    "meaning": "A group of stars that people have joined into a picture as seen from the Earth.",
    "example": "Orion is a constellation, and its stars are at very different distances from us.",
-   "art": "Stars joined by dotted lines into a hunter."
+   "art": "Eight stars in a starry sky joined by dotted lines to make the shape of a hunter with a belt of three stars. A small side drawing shows the same stars at very different distances from the Earth. Label: Orion."
   },
   {
    "term": "Nakshatra",
    "meaning": "One of the 27 star groups or patches of the sky that old Indian astronomy used to mark the Moon's path through the year.",
    "example": "Ardra and Rohini are nakshatras.",
-   "art": "A band across the sky divided into patches, each with a few stars."
+   "art": "A wide band across a dark sky divided into patches by thin lines. Each patch holds a few stars. A small Moon sits in one patch. Label: nakshatra, one of 27."
   },
   {
    "term": "Star cluster",
@@ -870,13 +889,13 @@
    "term": "Astronomy",
    "meaning": "The science that studies stars, planets and galaxies by observing, measuring and testing.",
    "example": "Astronomers can predict an eclipse to within a minute or two, years ahead.",
-   "art": "A telescope pointed at a starry sky."
+   "art": "A tall telescope on a hill pointing at a starry sky. Beside it a small notebook with a ruler and a pencil on a table. Label: astronomy observes, measures and tests."
   },
   {
    "term": "Astrology",
    "meaning": "A tradition which holds that the positions of the Sun, Moon and planets at a person's birth shape that person's nature and future. Scientists do not count it as a science.",
    "example": "Many families keep astrology as part of their customs.",
-   "art": "A chart of a circle with symbols for planets."
+   "art": "A round chart with a circle divided into twelve parts, each with a small symbol. Small marks for the Sun, the Moon and planets sit on the circle. Label: astrology chart."
   },
   {
    "term": "Galaxy",
@@ -894,55 +913,55 @@
    "term": "Orbit",
    "meaning": "The curved path of a thing that goes around another because of gravity.",
    "example": "The Earth goes round the Sun in an orbit.",
-   "art": "The Sun with the Earth moving along a ring around it."
+   "art": "A yellow Sun in the middle and a small blue Earth moving along a ring-shaped path round it, with a curved arrow showing the direction. Label: orbit."
   },
   {
    "term": "Telescope",
    "meaning": "An instrument that gathers more light than the eye can, so that faint and far things can be seen.",
    "example": "In 1610 Galileo turned a small telescope on the Milky Way and saw that it is countless faint stars.",
-   "art": "A telescope on a stand pointing at the sky."
+   "art": "A telescope on a stand pointing up at a few stars, with a wide lens at the front end and an eyepiece at the lower end. A star light beam goes into the lens. Label: gathers light."
   },
   {
    "term": "Infrared",
    "meaning": "Light a little longer in wavelength than red. Our eyes do not detect it, but it gets through dust.",
    "example": "Infrared telescopes see through the dust to the centre of the Milky Way.",
-   "art": "A dust cloud with infrared arrows passing through it."
+   "art": "A brown dust cloud in the middle of the picture. Red infrared arrows go through the cloud and come out on the other side to a camera. Visible light arrows, drawn yellow, stop at the cloud edge. Label: infrared."
   },
   {
    "term": "Expanding universe",
    "meaning": "The idea, backed by measurement, that the space between galaxies is stretching, so that nearly all galaxies move away from one another.",
    "example": "Dots on a balloon move apart from each other as the balloon is blown up.",
-   "art": "A balloon with dots drawn on it before and after blowing up."
+   "art": "Two balloons side by side. Left: a small balloon with dots drawn on it close together. Right: the same balloon blown up large with the same dots now far apart. An arrow between them. Label: before and after."
   },
   {
    "term": "Big Bang",
    "meaning": "The hot, dense beginning from which the universe has been expanding for about 1,380 crore years.",
    "example": "Run the expansion backwards and everything was once packed close and hot.",
-   "art": "A small bright point with rays growing into a large circle."
+   "art": "A very small bright point at the left. Rays grow out of it and open into a larger and larger circle on the right, like a spreading cone. An arrow shows time going forward. Label: Big Bang."
   },
   {
    "term": "Dark matter",
    "meaning": "A kind of matter that gives off no light and that has never been seen. Astronomers guess it is there because galaxies spin too fast for the matter we can see.",
    "example": "Stars at the edge of a galaxy go round as fast as those near the middle.",
-   "art": "A galaxy with a faint halo drawn around it."
+   "art": "A spiral galaxy in the middle drawn with a faint blue halo spread round it, much larger than the galaxy. The halo is shown as a soft glow without stars. Label: dark matter halo."
   },
   {
    "term": "Light pollution",
    "meaning": "The brightening of the night sky by lamps on the ground. It hides faint stars.",
    "example": "From the middle of a big city you may count only twenty or thirty stars.",
-   "art": "A city skyline with a bright orange glow in the sky and few stars."
+   "art": "A city skyline in the foreground at night. Above it the sky is a bright orange glow with only a few faint stars. Above the glow the sky is dark with more stars. Label: light pollution."
   },
   {
    "term": "Red dwarf",
    "meaning": "A small, cool, dim star. Red dwarfs are the most common kind of star.",
    "example": "The nearest star, Proxima Centauri, is a red dwarf that you cannot see without a telescope.",
-   "art": "A small red dot beside a larger yellow Sun."
+   "art": "A small red ball at the left beside a larger yellow Sun at the right on a dark background. Both glow. Labels: red dwarf, the Sun."
   },
   {
    "term": "Planet",
    "meaning": "A large ball that goes round a star and does not make its own light. It only reflects the star's light.",
    "example": "Venus and Jupiter are planets that look like bright points.",
-   "art": "A small ball lit on one side by a big star."
+   "art": "A small round planet lit on one side by light from a large star at the left. The side facing the star is bright and the other side is dark. Light arrows run from the star to the planet. Label: planet shines by reflection."
   },
   {
    "term": "Eclipse",
@@ -954,7 +973,7 @@
    "term": "Universe",
    "meaning": "Everything that exists, all of space and everything in it.",
    "example": "The universe holds a vast number of galaxies.",
-   "art": "A dark field with many small spirals of different sizes."
+   "art": "A dark field with many small spiral galaxies of different sizes and tilts scattered all over it. A few are close and large, many are tiny. Label: galaxies in the universe."
   },
   {
    "term": "Space",
@@ -966,19 +985,19 @@
    "term": "Twinkling",
    "meaning": "The way a star's light seems to flicker. It happens because moving layers of air bend the light.",
    "example": "Astronauts above the air see stars shine steadily.",
-   "art": "A star with wavy lines of air in front of it."
+   "art": "A bright star at the top of the picture. Between the star and the viewer, wavy layers of air drawn as soft ripples bend the light into a flickering shape. Label: moving air bends the light."
   },
   {
    "term": "Matter",
    "meaning": "We use the word matter for what things are made of. Nobody knows yet what dark matter is made of. What would you test to find out?",
    "example": "Stars, planets and your own body are made of matter.",
-   "art": "A rock, a leaf and a star drawn side by side, all labelled matter."
+   "art": "A rock, a green leaf and a bright star drawn side by side on a plain background. Each has a label below it saying matter. A thin line joins all three. Label: matter."
   },
   {
    "term": "Microwave",
    "meaning": "Light with a wavelength from about a millimetre to about 30 centimetres, longer than infrared.",
    "example": "The oldest light in the universe has been stretched into microwaves.",
-   "art": "A wave drawn between infrared and radio on a strip."
+   "art": "A strip of the spectrum drawn from left to right. At the left is infrared, then a band marked microwave, then radio at the right. A wave is drawn longer in each step. Label: microwave between infrared and radio."
   },
   {
    "term": "Neutrino",
@@ -990,13 +1009,13 @@
    "term": "Reflection",
    "meaning": "Light bouncing off a surface. Planets shine by the reflection of a star's light.",
    "example": "The Moon shines because it reflects the Sun's light.",
-   "art": "A ray of sunlight hitting the Moon and bouncing to the Earth."
+   "art": "A ray of sunlight from the Sun at the left hits the Moon in the middle. The Moon is bright on the lit side. A second ray leaves the Moon and bounces down to a small Earth at the right. Label: reflection."
   },
   {
    "term": "Particle",
    "meaning": "A very small piece of matter, much smaller than an atom or part of an atom.",
    "example": "Neutrinos and electrons are particles.",
-   "art": "A small dot with a trail of arrows."
+   "art": "A very small dot at the left with a trail of small arrows going out behind it. A comparison atom shown much larger beside it. Label: particle, smaller than an atom."
   }
  ],
  "activities": [
@@ -1087,7 +1106,8 @@
      ],
      "think": "Why do people everywhere join stars into pictures?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Join the dots your own way: no right picture\": two sheets of plain paper, pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1183,7 +1203,8 @@
      ],
      "think": "Why do you think stories helped people remember the stars?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sky stories from many places: tell one, draw one\": sheet of paper, coloured pencils, friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1283,7 +1304,8 @@
      ],
      "think": "Why do stars look so close together when they are so far apart?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun as a grain of rava: a model of the distance to the nearest star\": grain or two of rava or fine sooji, ruler, sheet of dark paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1381,7 +1403,8 @@
      ],
      "think": "Is the night sky one moment, or many different pasts together?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Old light: when did the light you see tonight leave the star?\": long strip of paper, pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1523,7 +1546,8 @@
      "think": "Which part of your book is science and which is story?",
      "wait": "Do this on day 4"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My sky story book: from real stars to my own story\": notebook or folded sheets of paper, pencil and coloured pencils, someone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1639,7 +1663,8 @@
     "Cover one hole with a red sweet wrapper and another with a blue one to make a red and a blue-white star.",
     "Move the cup in a slow circle to show how the sky turns during a night."
    ],
-   "your_turn": "Make your own star group on the ceiling for a story you made up. Draw it, build it, test it and say what is real science and what is story."
+   "your_turn": "Make your own star group on the ceiling for a story you made up. Draw it, build it, test it and say what is real science and what is story.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A ceiling planetarium: project your own star group\": paper cup that does not let light through, phone torch or small torch that runs on cells, pencil tip and a thin pin, red and blue sweet wrappers or coloured plastic, black paper and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -2968,7 +2993,8 @@
      ],
      "think": "How could an astronomer separate how far a star is from how much light it gives out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spreading Torch: why brightness cannot tell you the distance\": phone torch or a small torch that runs on cells, plain wall that is light in colour, measuring tape or a 30 centimetre ruler, masking tape, second light that is clearly brighter or dimmer than the first, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -3130,7 +3156,8 @@
      ],
      "think": "What could a town do to let its children see more stars?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Star Box: why city lights hide the stars\": shoebox or any cardboard box with a lid, pencil, small torch that runs on cells, white paper, second torch or a room light, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

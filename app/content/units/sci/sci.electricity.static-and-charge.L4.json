@@ -132,7 +132,8 @@
     "A comb that pulls paper has taken or given a tiny fraction of its electrons, not made new ones."
    ],
    "art": "A balloon and a hair strand side by side with the same number of small dots drawn moving from the hair to the balloon.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Only a push proves a thing is charged",
@@ -145,7 +146,8 @@
     "A bit of paper jumps to a comb because of polarisation, not because the paper is charged."
    ],
    "art": "A minus balloon with an arrow pulling a neutral hand towards it, and beside it the same balloon with an arrow pushing a minus ruler away.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The charge ladder",
@@ -158,7 +160,8 @@
     "Paper rubbed on cotton: they are neighbours, so the charge is weak and the answer unreliable."
    ],
    "art": "A ladder with twelve rungs from human hair at the top to PVC at the bottom, with an arrow along the side showing electrons moving down.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A material in the middle both gives and takes",
@@ -171,7 +174,8 @@
     "Wool is plus against nearly everything, because it sits near the top."
    ],
    "art": "Three cloths in a column, wool at the top, cotton in the middle and polythene at the bottom, with arrows showing electrons going from wool to cotton and from cotton to polythene.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Plus and minus are names chosen before electrons were found",
@@ -184,7 +188,8 @@
     "Moving electrons are minus charges, even though the name was chosen by guessing."
    ],
    "art": "A portrait-style drawing of a man in 1700s clothes holding a glass rod and a silk cloth, with a small question mark over the rod.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why does rubbing move charge? Scientists still argue",
@@ -210,7 +215,8 @@
      "who": "The material view",
      "explanation": "Tiny bits of one material may be torn off and stick to the other, carrying their charge with them. Some measurements show this happening. In other measurements it does not."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Conductors carry charge away, insulators keep it",
@@ -223,7 +229,8 @@
     "A wet finger removes a charge in an instant."
    ],
    "art": "A steel spoon and a plastic spoon, both with minus marks at the tip, and the steel spoon's marks flowing into a hand while the plastic spoon's stay put.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Earthing: the Earth as a giant store",
@@ -236,7 +243,8 @@
     "A person touching a metal almirah on a dry day may feel a small spark as charge drains away."
    ],
    "art": "A petrol tanker with a metal chain trailing to the road, and below the road a drawing of the large Earth with small dots flowing into it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The push gets weaker quickly with distance",
@@ -249,7 +257,8 @@
     "A torch's light on a wall is a quarter as bright twice as far away."
    ],
    "art": "Three dots in a row at distances 1, 2 and 3 with arrows of decreasing size, and beside them a grid showing light spreading from a torch over 1, 4 and 9 squares.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A sharp point lets charge escape",
@@ -262,7 +271,8 @@
     "A pin held near a charged balloon makes the balloon lose its charge quickly."
    ],
    "art": "A pointed metal rod with a cloud of faint small dots leaving its tip into the air, next to a round metal ball with only a few dots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sparks and lightning",
@@ -275,7 +285,8 @@
     "Thunder is the sound of air heated to about 30,000 degrees Celsius bursting outward."
    ],
    "art": "A storm cloud sending a faint branching feeler down to the ground, and a bright line rising back up the same path to the cloud.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Static at work and static as a danger",
@@ -288,7 +299,8 @@
     "A fuel tanker, a flour mill and a firework factory all earth their metal parts."
    ],
    "art": "A laser printer drum with a pattern of charge and black powder sticking to it, next to a power station chimney with plates catching dust.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Living things and electric fields",
@@ -310,7 +322,8 @@
      "who": "Careful sceptics",
      "explanation": "Some of the animal studies are small, and an animal reacting to a field does not prove she feels it as we feel touch. More careful tests are still being done."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -581,7 +594,11 @@
       },
       {
        "f": "Wool",
-       "b": "Rung 2 of 12. Near the top. It gives electrons to almost everything below it."
+       "b": "Rung 2 of 12. Near the top. It gives electrons to almost everything below it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nylon",
@@ -597,15 +614,27 @@
       },
       {
        "f": "Cotton",
-       "b": "Rung 6 of 12. In the middle. It takes from wool and gives to polythene."
+       "b": "Rung 6 of 12. In the middle. It takes from wool and gives to polythene.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry wood",
-       "b": "Rung 7 of 12. In the lower middle. Damp wood loses its charge quickly."
+       "b": "Rung 7 of 12. In the lower middle. Damp wood loses its charge quickly.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rubber, such as a balloon",
-       "b": "Rung 8 of 12. Tables disagree about where rubber sits, so trust it only against far-away rungs."
+       "b": "Rung 8 of 12. Tables disagree about where rubber sits, so trust it only against far-away rungs.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Polyester",
@@ -613,15 +642,27 @@
       },
       {
        "f": "Polystyrene, such as a clear plastic ruler",
-       "b": "Rung 10 of 12. Near the bottom. It takes electrons from most materials above it."
+       "b": "Rung 10 of 12. Near the bottom. It takes electrons from most materials above it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Polythene, such as a carry bag",
-       "b": "Rung 11 of 12. Near the bottom. It takes electrons from nearly everything above it."
+       "b": "Rung 11 of 12. Near the bottom. It takes electrons from nearly everything above it.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "PVC, such as a water pipe",
-       "b": "Rung 12 of 12. The bottom. It takes electrons from nearly everything. Some tables put Teflon even lower."
+       "b": "Rung 12 of 12. The bottom. It takes electrons from nearly everything. Some tables put Teflon even lower.",
+       "img": {
+        "src": "media/cards/static-and-charge-L4-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -917,7 +958,8 @@
      "parent": "Only after they have said what they saw, explain: each thing can give to the ones lower on the ladder and take from the ones higher. So a thing in the middle is plus with one partner and minus with another. Your ladder may not match a book's. Books disagree about close neighbours, and damp air changes the order.",
      "context": "This is the last step of the Charge Ladder. You build your ladder and use it to predict a pair you have not tried."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Charge Ladder: who gives electrons, and who takes them?\": balloon, pencil and cello tape, dry woollen shawl, clean, five things, damp cloth and a dry cloth, 7 small paper cards and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1074,7 +1116,8 @@
      "parent": "After they have said what they saw, explain: more rubs moved more electrons, so each balloon had more charge and pushed harder. But the gap did not grow as fast as the number of rubs, for two reasons. The push gets weaker as the balloons move apart. And the balloons can hold only so much charge before it leaks into the air as tiny sparks you cannot see.",
      "context": "This is the last step of the Two Balloons test. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Balloons: does twice the rubbing push twice as far?\": 2 balloons blown up, pencil and cello tape, dry woollen shawl or sweater, 30-centimetre ruler or a measuring tape, damp cloth and a dry cloth, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1216,7 +1259,8 @@
      "context": "In this step, you touch the ball with a finger and watch it jump to the balloon again."
     }
    ],
-   "safety": "If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps. Foil edges can be sharp, so fold them in. Keep balloons and bits of burst balloon away from children under three."
+   "safety": "If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps. Foil edges can be sharp, so fold them in. Keep balloons and bits of burst balloon away from children under three.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Ball That Changes Its Mind\": kitchen foil, 30 centimetres of sewing thread, balloon, dry woollen shawl or sweater. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1338,7 +1382,8 @@
      "context": "In this step, you sort the things into two groups."
     }
    ],
-   "safety": "If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps. Keep every plug, socket and wire out of this test. Only use the things on the list, and keep the tray of water away from sockets."
+   "safety": "If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps. Keep every plug, socket and wire out of this test. Only use the things on the list, and keep the tray of water away from sockets.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Charge Walk: which things let charge run away?\": foil ball on a thread, dry woollen shawl or sweater, steel spoon, tray of water, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1466,7 +1511,8 @@
      "context": "In this step, you say where the charge came from."
     }
    ],
-   "safety": "Peel tape gently. Tear it, and use scissors only with a grown-up nearby if you need them."
+   "safety": "Peel tape gently. Tear it, and use scissors only with a grown-up nearby if you need them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Tape Twins: one peel, two charges\": roll of clear cello tape, smooth, pen and a small piece of paper, few small scraps of paper torn from a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1589,7 +1635,8 @@
      "context": "This is the last day of the Home Ladder project. You compare the two days and draw your final ladder."
     }
    ],
-   "safety": "A grown-up must be there on day 2, because wet floors are slippery. Keep away from sockets, geyser switches and plugs. Thermocol beads and cut pieces are choking risks for children under three. If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps."
+   "safety": "A grown-up must be there on day 2, because wet floors are slippery. Keep away from sockets, geyser switches and plugs. Thermocol beads and cut pieces are choking risks for children under three. If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Home Ladder: does the order change on a damp day?\": hanging balloon, four new dry things from your home that are not metal, damp cloth and a dry cloth, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1706,7 +1753,8 @@
      "context": "This is the last step of the challenge. You compare your ideas and improve the best one."
     }
    ],
-   "safety": "Use scissors only with a grown-up nearby. Do not use a flame or a heater. Foil edges can be sharp. If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps."
+   "safety": "Use scissors only with a grown-up nearby. Do not use a flame or a heater. Foil edges can be sharp. If anyone at home has a latex allergy, use foil-wrapped or non-latex balloons or skip the balloon steps.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Stop the Cling: make a charged strip fall off the wall\": clean, dry woollen shawl or sweater, plain wall, kitchen foil, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

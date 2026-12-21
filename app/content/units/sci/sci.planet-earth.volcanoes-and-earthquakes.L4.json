@@ -26,19 +26,19 @@
    "term": "Crust",
    "meaning": "The thin, hard, outer layer of rock that we live on. It is 5 to 10 kilometres thick under the oceans and 30 to 70 kilometres thick under the land.",
    "example": "The granite under Bengaluru is part of the crust.",
-   "art": "A slice of the Earth with the thinnest outer line coloured brown and a tiny house standing on it."
+   "art": "Slice of the Earth drawn as a circle with a wedge cut out. The outermost line is thin and brown, drawn as a very thin skin, with a tiny house standing on it. Label: crust."
   },
   {
    "term": "Mantle",
    "meaning": "The thick layer of hot rock under the crust. It is solid, but over millions of years it creeps like very stiff dough.",
    "example": "The mantle goes down about 2,900 kilometres, which is most of the way to the core.",
-   "art": "A slice of the Earth with the wide middle layer coloured orange, with slow curved arrows inside it."
+   "art": "Slice of the Earth with the wide middle layer coloured orange and filling most of the wedge. Inside it, slow curved arrows turn over in loops. Thin brown crust on top, small yellow core in the middle. Label: mantle."
   },
   {
    "term": "Core",
    "meaning": "The centre of the Earth, made mostly of iron and nickel. The outer core is liquid. The inner core is solid.",
    "example": "The inner core is hotter than 5,000 degrees Celsius, about as hot as the surface of the Sun.",
-   "art": "A slice of the Earth with a yellow liquid ring and a white solid ball at the centre."
+   "art": "Slice of the Earth showing the centre only: a yellow liquid ring around a white solid ball at the middle, with orange mantle around them. Labels: outer core, inner core."
   },
   {
    "term": "Plate",
@@ -50,55 +50,55 @@
    "term": "Plate edge",
    "meaning": "The place where two plates meet. Scientists also call it a plate boundary. Plates move apart, push together or slide past each other there.",
    "example": "The Himalaya stand along the edge where the Indian plate meets the plate that carries most of Asia.",
-   "art": "Two slabs of rock meeting, with three small sketches: arrows apart, arrows together, arrows sliding past."
+   "art": "Two slabs of rock meeting at an edge in the centre. Below, three small sketches in a row: arrows pointing apart, arrows pointing together, arrows sliding past each other in opposite directions. Label: plate edge."
   },
   {
    "term": "Fault",
    "meaning": "A crack in rock where the two sides have moved past each other.",
    "example": "The Bhuj earthquake of 2001 came from a fault hidden deep under Kutch.",
-   "art": "A block of layered rock with a slanting crack, where the layers on one side sit higher than on the other."
+   "art": "A block of layered rock in several colours with a slanting crack through it. Layers on the right of the crack sit higher than the matching layers on the left, with small arrows showing the slip. Label: fault."
   },
   {
    "term": "Earthquake",
    "meaning": "The shaking of the ground when stuck rock suddenly slips along a fault.",
    "example": "Instruments pick up about half a million earthquakes every year. People feel only about one in five of them.",
-   "art": "A street with a wavy line running through the ground under the buildings."
+   "art": "Side view of a street with small houses and shops, with a wavy line running through the ground beneath them. Cracks appear in a wall and short shake lines beside the buildings. Label: earthquake."
   },
   {
    "term": "Focus",
    "meaning": "The place under the ground where the rock first slips in an earthquake.",
    "example": "The focus of the Bhuj earthquake was about 16 kilometres below the ground.",
-   "art": "A side view of the ground with a star deep on a fault and rings spreading out from it."
+   "art": "Side view of the ground with a layer of rock and a fault line deep underneath. A red star sits on the fault, with rings spreading out from it in all directions. Label: focus."
   },
   {
    "term": "Epicentre",
    "meaning": "The place on the surface straight above the focus.",
    "example": "The epicentre of the 2004 earthquake was in the sea, west of the island of Sumatra.",
-   "art": "The same side view with a dot on the surface straight above the star and a dotted line joining them."
+   "art": "The same side view of the ground: a red star deep on the fault and a dot on the surface straight above it, joined to the star by a dotted vertical line. Rings spread from the star. Labels: focus, epicentre."
   },
   {
    "term": "Seismic wave",
    "meaning": "A wave of shaking that travels through the Earth from an earthquake. P waves push and stretch the rock and arrive first. S waves shake it from side to side and arrive second.",
    "example": "P waves from an earthquake in Japan reach India in about ten minutes.",
-   "art": "A spring toy being pushed along its length beside a rope being flicked side to side."
+   "art": "Two toys side by side. On the left a spring toy pushed along its length, with squeezed coils moving along it. On the right a rope flicked side to side with a wiggle running along it. Labels: P wave, S wave."
   },
   {
    "term": "Seismograph",
    "meaning": "An instrument that draws the shaking of the ground as a wiggly line.",
    "example": "A seismograph in Hyderabad can record an earthquake in Indonesia that nobody in Hyderabad feels.",
-   "art": "A drum of paper with a pen drawing a line that turns from flat to tall zigzags."
+   "art": "A seismograph: a drum of paper turning on a stand with a pen drawing a line that begins flat and then turns into tall zigzags, with a small clock beside it. Label: seismograph."
   },
   {
    "term": "Magnitude",
    "meaning": "A number for the size of an earthquake at its source. Each step up of one whole number means ten times more ground movement.",
    "example": "Bhuj in 2001 was magnitude 7.7. The earthquake of 2004 was magnitude 9.1.",
-   "art": "A row of zigzag lines, each ten times taller than the one before, marked 5, 6 and 7."
+   "art": "Three zigzag lines in a row on a grid, marked 5, 6 and 7. Each line is ten times taller than the one before it, so the 7 line runs off the top. Short arrow from the 5 line to the 6 line marked ten times. Label: magnitude."
   },
   {
    "term": "Magma",
    "meaning": "Melted rock under the ground, with gases mixed into it.",
    "example": "Magma collects in a chamber a few kilometres under Barren Island.",
-   "art": "A side view of a volcano with a glowing pool deep below it and a pipe rising from the pool."
+   "art": "Cross-section of a volcano: below it a glowing red-orange pool of magma deep in the rock, and a narrow pipe rising from the pool up to a crater at the top with ash and gas coming out. Label: magma."
   },
   {
    "term": "Lava",
@@ -110,19 +110,19 @@
    "term": "Volcano",
    "meaning": "An opening in the crust where magma, ash and gases come out, and the hill that builds up around it.",
    "example": "Barren Island, 138 kilometres from Port Blair, is India's active volcano.",
-   "art": "A cone-shaped island in the sea with a crater at the top and a plume of ash."
+   "art": "A cone-shaped volcanic island in a blue sea with a crater at the top, a grey plume of ash rising and a little orange glow at the rim. A tiny boat far away for scale. Label: Barren Island."
   },
   {
    "term": "Tsunami",
    "meaning": "A set of very long sea waves made when the sea floor suddenly moves, most often in an undersea earthquake. The word is Japanese for harbour wave.",
    "example": "The tsunami of 26 December 2004 reached the coast of Tamil Nadu about two and a half hours after the earthquake.",
-   "art": "A side view of the sea where a step in the sea floor lifts the whole depth of water into a long low wave that grows tall at the shore."
+   "art": "Side view of the sea: a step in the sea floor lifts the whole depth of water above it, drawn as a long, low wave in open sea that grows tall and steep as it reaches the shore. Label: tsunami."
   },
   {
    "term": "Hot spot",
    "meaning": "A place where volcanoes form far from any plate edge, above rock that is unusually hot.",
    "example": "Hawaii sits on a hot spot in the middle of the Pacific plate.",
-   "art": "A plate sliding over a fixed glowing patch, leaving a line of islands of which only the newest smokes."
+   "art": "A tectonic plate sliding left to right over a fixed glowing red patch below it, leaving a line of islands on top. Only the newest island, over the patch, smokes; the older ones are green and quiet. Label: hot spot."
   }
  ],
  "explanations": [
@@ -151,7 +151,8 @@
      "who": "Scientists who study what the core is made of",
      "explanation": "The core is lighter than pure iron and nickel would be. Something else is mixed in. It may be sulphur, oxygen, silicon or hydrogen. Nobody has a sample, so this is still argued."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Plates: the broken shell that moves",
@@ -179,7 +180,8 @@
      "who": "Scientists who say the creeping mantle does the carrying",
      "explanation": "Hot mantle rock rises, spreads sideways and sinks again, very slowly. In this view the plates are carried along on top. Most scientists now think both things happen, and they still argue about how much each one does."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Three things plates do at their edges",
@@ -203,7 +205,8 @@
      "who": "Geologists who measure the ground with satellites, such as Richard Gordon and Seth Stein",
      "explanation": "Many edges are not lines. They are belts hundreds of kilometres wide. The squeeze between India and Asia is spread from the Himalaya across Tibet and far into China. The Indian plate itself is slowly breaking under the Indian Ocean, and no single line marks the break."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Why the ground shakes: stick, stretch and slip",
@@ -230,7 +233,8 @@
      "who": "Peoples who live with earthquakes",
      "explanation": "In Japan, stories tell of a giant catfish named Namazu who thrashes under the land. The Maori of New Zealand speak of Ruaumoko, the unborn child of the Earth mother, turning over. These stories kept the memory of past earthquakes alive for the people who came later."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Seismic waves, and two ways to measure an earthquake",
@@ -253,7 +257,8 @@
      "who": "Engineers and the people who lived through it",
      "explanation": "For them the number that matters is how hard their own ground shook. A middle-sized earthquake under a city on soft soil can do more harm than a huge one far out at sea. The Latur earthquake of 1993 was only magnitude 6.2, and nearly 8,000 people died, because stone houses fell on sleeping families."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Volcanoes: where melted rock reaches the top",
@@ -280,7 +285,8 @@
      "who": "Scientists who study the early Earth",
      "explanation": "They see volcanoes as makers. Over billions of years, volcanoes brought up gases that helped to build the air, and rock that became the land. Where the Earth's first water came from is still argued."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Why they happen where they do: lines on the map, and places that break the rule",
@@ -306,7 +312,8 @@
      "who": "Seismologists who study earthquakes inside plates, such as Harsh Gupta in India",
      "explanation": "Places like Kutch are old tears in the plate from the time India broke away from other lands. They are weak places. The steady squeeze from the north loads them slowly, perhaps over thousands of years, and then one slips."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "India's journey: from Gondwana to the Himalaya",
@@ -333,7 +340,8 @@
      "who": "People who keep shaligram stones",
      "explanation": "Black stones with a spiral inside are found in the Kali Gandaki river in Nepal. Many Hindus have kept them for centuries as a form of Vishnu. Geologists read the same stones as ammonites, sea animals who lived in the Tethys Sea more than 100 million years ago. One stone carries both meanings."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "The Deccan Traps: a flood of lava",
@@ -356,6 +364,10 @@
      "who": "Farmers of the Deccan",
      "explanation": "For them the Traps are not a disaster of the past. They are regur, the black cotton soil. Farmers know how it swells when wet and cracks when dry, and which crops it suits. The lava is the ground of their living."
     }
+   ],
+   "tier": "opt",
+   "quiz": [
+    8
    ]
   },
   {
@@ -379,7 +391,8 @@
      "who": "Scientists at warning centres, such as the one at INCOIS in Hyderabad",
      "explanation": "Seismographs find the earthquake within minutes. Pressure sensors on the deep sea floor feel the wave pass over them. Computers work out when it will reach each coast. In 2004 the Indian Ocean had no such system. People near the earthquake still have only minutes, so the old knowledge and the new system are both needed."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "What can we know before the ground shakes?",
@@ -405,7 +418,8 @@
      "who": "Scientists who track animals, such as Martin Wikelski",
      "explanation": "In 2020 his team reported that cows, sheep and dogs on a farm in Italy moved about more in the hours before nearby earthquakes. Other scientists say the study was small and the pattern must be tested in many more places."
     }
-   ]
+   ],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -568,7 +582,7 @@
   "art": [
    "A dim control room at night with a wall of screens showing flat lines, a woman at a desk with a steel tumbler of tea, a young man with a notebook, and a girl sitting up on a sofa at the back with a pillow.",
    "A close view of a screen where the top line has leapt into tall zigzags while the two lines below are still flat, and a girl's hand pressed flat on the floor.",
-   "A side view of the sea west of small islands, with a small sensor on the deep sea floor and a very low, long wave passing far above it.",
+   "Side view of the sea west of small islands. A small sensor sits on the deep sea floor, and far above it a very low, long wave passes along the surface, drawn only slightly raised. Depth marked as very deep. Label: sensor.",
    "A girl sitting on stone steps in morning light with both palms pressed on the step, a phone beside her."
   ]
  },
@@ -982,7 +996,8 @@
      "parent": "A good answer says the pull was steady but the box moved in jumps, because friction held it until the band pulled hard enough. It says the waits were roughly alike but never exactly the same. So you could say 'it will jump again, in about 10 counts', but not 'it will jump on count 10'. After your child has said this, give the link. Seismologists can say a fault will slip again, and roughly how often. They cannot say the day. Then say what the model leaves out. A real fault is kilometres deep, nobody can see how stretched it is, and one slip can set off the fault next to it. So real earthquakes are far less regular than your box.",
      "context": "In this step you say what the results show, and you compare your box with a real fault."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sticking Box: can you tell when it will jump?\": shoe box, packets of the same weight, rubber bands of the same kind, string, cotton bedsheet, tailor's measuring tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1100,7 +1115,8 @@
      "parent": "A good answer says the sticky liquid held the air longer and made a taller heap. Then give the link. Runny magma lets its bubbles go, so lava pours out and spreads into wide, low hills or floods, as in Hawaii and the Deccan. Sticky magma traps its bubbles until the push blows it apart into ash, and it piles into a steep cone, as at Krakatau. Then say what the test leaves out. Real magma is hotter than 700 degrees Celsius. Its bubbles are not blown in. They come out of the magma itself when the squeeze on it drops, the way fizz appears when a soda bottle is opened.",
      "context": "In this step you say what the results show and connect them to two kinds of volcano."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Runny or sticky: which one traps the bubbles?\": steel tumblers of the same size, water, atta or besan, drinking straws, flat steel plates, tablespoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1178,7 +1194,8 @@
      "parent": "35 divided by 500 is 0.07 centimetres, or 0.7 millimetres. 12 divided by 500 is 0.024 centimetres. Mount Everest, at nearly 9 kilometres, would stand up by less than a fifth of a millimetre. Do not explain earthquake waves fully here. Leave the question open. The explanation cards answer it.",
      "context": "In this step you find how thin the crust is, and how little of the Earth anyone has reached."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How thin is the ground? Draw the Earth to scale\": sheet of plain paper, ruler of 30 centimetres, pencil with a fine point. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1277,7 +1294,8 @@
      "parent": "The edges catch, the push builds, and then they jerk, with crumbs breaking off. That jerk is a small earthquake. Say that curd and biscuits show the shapes well, but they move in seconds. The real thing takes millions of years.",
      "context": "In this step you slide two plates past each other and feel them stick and slip."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Biscuit plates: three ways for plates to meet\": flat steel plate, thick curd, plain flat biscuits, small bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1362,7 +1380,8 @@
      "parent": "A ring appears around the Pacific, and a belt runs from Indonesia through the Himalaya to Italy. Kilauea sits alone in the Pacific. Bhuj and Latur sit away from the Himalayan line. Do not explain these yet. Ask your child what could cause a volcano or an earthquake away from an edge, and keep the question for the explanation cards.",
      "context": "In this step you look for the pattern and for the places that break it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dots that make lines: map the world's volcanoes and earthquakes\": world map you can draw on: a page from an old atlas, school atlas or a phone map, red and a blue pencil or pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1453,7 +1472,8 @@
      "parent": "In 2004 many people walked out onto the bared sea bed to look. A girl of ten named Tilly Smith, on a beach in Thailand, remembered a school lesson, told her parents, and the beach was cleared in time. The first wave is often not the largest, so stay away for several hours.",
      "context": "In this step you choose a meeting place and learn the sign of a tsunami."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ready at home: a shake drill and a look round the flat\": your own home, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1573,7 +1593,8 @@
      "parent": "Around the world, about 100,000 earthquakes a year are strong enough to be felt, which is roughly 2,000 a week. About 15 a year reach magnitude 7. Your child recorded only 14 of one week's thousands. Ask what the diary leaves out, since it holds only the largest of each day.",
      "context": "On the last day you look for patterns in a week of real earthquakes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seven days of a shaking planet: an earthquake diary\": world map you can draw on, phone or computer with the internet, notebook page ruled into a table, pencil and a green pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1683,7 +1704,8 @@
      "parent": "On the pencils the book and tower stay nearly still while the tray slides beneath, as long as the shaking is along the rolling direction. Say honestly that no building is earthquake-proof. Engineers aim for a building that may be damaged but does not fall, so that the people inside can walk out.",
      "context": "In this step you improve the tower and try the idea of letting the ground move under it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lemon Tower: build something that stands when the ground moves\": 10 sheets of newspaper, 1 metre of sticky tape, lemon, tray, ruler, small book and 6 round pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2428,7 +2450,8 @@
    ],
    "a": 1,
    "why": "A volcano's life is far longer than 300 years. Barren Island was quiet for well over a century before 1991.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

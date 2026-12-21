@@ -1,0 +1,16 @@
+{
+ "unit": "sci.how-we-know.science-and-right-wrong.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The blind men and the elephant | A Story About Perspective.",
+    "channel": "The Story Lamp",
+    "mins": 2,
+    "youtube": "fiosJ3Ewn5w",
+    "why": "To hear the old story of blind men who each touch a different part of an elephant, and why each one is partly right."
+   }
+  }
+ ]
+}

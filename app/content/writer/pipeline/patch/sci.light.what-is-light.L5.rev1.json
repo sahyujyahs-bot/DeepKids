@@ -1,0 +1,332 @@
+{
+ "unit": "sci.light.what-is-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Bose chose not to patent most of his inventions. Some historians hold that a detector of the kind he described in 1899 was used when the first radio signal crossed the Atlantic Ocean in 1901. Who first invented it is still argued."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A small torch gives out roughly a billion billion photons every second. With so many, the light looks like a smooth flow, just as a sack of rice pours like a liquid. To see the grains you need very dim light. In 1942 Selig Hecht, Simon Shlaer and Maurice Pirenne in New York sat people in complete darkness for half an hour and showed them very faint flashes. A person could notice a flash when only about 5 to 14 photons were caught, each by a different light-sensing cell of the eye. Later work showed that a single cell responds to a single photon. A camera sensor in very dim light also records separate dots."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "Poisson meant his bright spot as an objection to the wave theory, and it became the proof. What does that say about how to treat an idea you think is wrong?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "Rehan frowned. 'Then how do the dots end up outside the dark bands? Nothing can tell a dot where the others went.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.23",
+   "value": "'Listen,' said Mahasweta-di. 'Is that taal a thing, or a pattern? Each stroke is one stroke. You can count them. But the taal is not in any stroke. Some of the people I work with say the photon is like the stroke, and the wave is like the taal, and only the stroke is real. Some say only the wave is real. Some say both. And one of my colleagues says we are asking the question in the wrong language, as if we asked whether a taal is heavy or light.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.28",
+   "value": "Titir went back down to the landing. The paste had begun to dry on her finger. She looked at the half-made stem, and set down the next dot, and wondered where, exactly, the pattern was kept."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Cloth and Torch Test, light should pass the gaps in the cloth and make bright spots where a straight path could not reach. That is what waves do. Yet your eye caught that same light one photon at a time, each in a single molecule. 'Wave' is a picture we took from water, and 'particle' is a picture we took from pebbles. Light fits each picture in part and neither in full, and nobody yet knows what light is."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The cross of extra spots that the cloth should show lies in directions that straight-line particles cannot reach. The eye that saw those spots works by single photons changing single molecules."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Rig Veda 10.129, the Hymn of Creation, verses 6 and 7 (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Nagarjuna, Mulamadhyamakakarika, chapter 24, verses 8 to 10, about the 2nd century CE (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Tao Te Ching, chapter 2 (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "Calm lines may be faint. Tilt your head and look at the reflections of a window or a lamp in the water to see them better. If no calm lines show, try a deeper layer or marbles closer together. Marbles are a choking risk for children under 5, so count them before and after, or use two smooth pebbles. Say what this model cannot tell us. Ripples are water waves, and the model only shows how waves add. It does not show what light is."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.why",
+   "value": "False. Only one photon is in the equipment at a time, so none can cancel another. The bands still build up. The sums predict them exactly, and what travels is still disputed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A violet photon carries nearly twice the energy of a red one. Suppose it were exactly twice. How many red photons' worth would 3 violet photons carry?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.why",
+   "value": "Twice as much each, so 3 × 2 = 6 red photons' worth. (With the true figure, nearly twice, the answer is a little under 6.)"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "I told a friend that a torch gives out a billion billion photons every second."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "What did the physics teacher say about the net curtain?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "'It has plenty of gaps, and every gap helps to make a pattern.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "A neighbour asked me how fast light is."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "an old CD or DVD",
+     "qty": 1
+    },
+    {
+     "item": "a small battery torch or a phone torch",
+     "buy": "b-torch",
+     "qty": 1
+    },
+    {
+     "item": "a piece of dark card about 10 centimetres square, with a slit 1 to 2 millimetres wide cut by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a white wall in a room that you can make dark",
+     "qty": 1
+    },
+    {
+     "item": "a blank CD or DVD, if you have no old one",
+     "buy": "b-cd",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Both spread out the same amount",
+    "Marbles spread out more than ripples",
+    "Ripples spread out, marbles go on straight"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "A sharp-edged shadow",
+    "Dark bands where two beams meet",
+    "Light bending round a wall"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Grains of light pile up in the dark bands",
+    "Waves can cancel where a crest meets a trough",
+    "Two streams of grains make the same bands"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Light bends only round very small things, so shadows look sharp",
+    "Light cannot bend round anything",
+    "Light bends round large things easily"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "It was twice the speed of light",
+    "It changed with the colour of the wave",
+    "It matched the speed that people had measured for light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "A thin invisible material carries it",
+    "A changing electric field makes a magnetic one, and the reverse",
+    "The Sun keeps pushing it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Light is too bright to catch",
+    "Space is too crowded",
+    "It would need endless energy"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "It cannot arrive sooner than light would",
+    "A strong enough signal arrives at once",
+    "A radio message travels faster than light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "Red light is weaker only because it is far away",
+    "Each packet needs enough energy, and colour sets the size of a packet",
+    "Brightness alone decides if electrons are freed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "The number of electrons knocked out",
+    "The speed of every electron",
+    "The colour of the light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Two plain bright patches",
+    "A smooth, even glow",
+    "Dots that pile up into bright and dark bands"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Photons carry no energy to cancel",
+    "Only one photon is in the equipment at a time",
+    "The screen makes the dark bands"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "The sums are settled, but what they mean is still debated",
+    "One of them must have made a mistake",
+    "They have not read the experiments"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Only a person looking at the screen",
+    "A detector that records the path, even if nobody reads it",
+    "Only a trained physicist"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 1
+  }
+ ]
+}

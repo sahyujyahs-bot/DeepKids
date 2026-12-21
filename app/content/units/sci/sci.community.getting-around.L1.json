@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "That people use many kinds of transport can be seen on any street, and nobody disputes it.",
    "art": "A row of eight small pictures: a walker, a cycle, a bus, a train, an auto, a boat, a bullock cart and a lorry.",
-   "context": "This card names the ways people and things travel, and gives the word transport."
+   "context": "This card names the ways people and things travel, and gives the word transport.",
+   "tier": "req"
   },
   {
    "concept": "Each way of travelling suits a different job",
@@ -64,7 +65,12 @@
     }
    ],
    "art": "A walker, a bus full of people and a train drawn to scale beside each other, with the number of people each one carries written above.",
-   "context": "This card shows that each kind of transport is good for some trips and poor for others."
+   "context": "This card shows that each kind of transport is good for some trips and poor for others.",
+   "tier": "opt",
+   "quiz": [
+    1,
+    8
+   ]
   },
   {
    "concept": "Something must push or pull every traveller",
@@ -80,7 +86,8 @@
    "perspectives": [],
    "one_view": "That a force is needed to start any movement is measured and agreed. What keeps a mover going afterwards has more than one old view, given in a later card.",
    "art": "Four small drawings with arrows showing the push or pull: legs on pedals, bullocks on a cart, an engine in a bus, wind in a sail.",
-   "context": "This card asks what makes each kind of transport go, and gives the word force."
+   "context": "This card asks what makes each kind of transport go, and gives the word force.",
+   "tier": "req"
   },
   {
    "concept": "A road is shared by many kinds of movers",
@@ -108,7 +115,8 @@
     }
    ],
    "art": "A road in cross-section with a footpath, a cycle track and lanes, showing a walker, a cyclist, an auto, a bus, a lorry and a cow, all keeping left.",
-   "context": "This card shows who uses a road, and gives the words traffic, vehicle, pedestrian and footpath."
+   "context": "This card shows who uses a road, and gives the words traffic, vehicle, pedestrian and footpath.",
+   "tier": "req"
   },
   {
    "concept": "A moving thing cannot stop at once",
@@ -136,7 +144,8 @@
     }
    ],
    "art": "A child, a cyclist, a car and a bus each trying to stop at one line, with a bar on the ground showing how far past the line each one goes.",
-   "context": "This card explains stopping distance, the idea behind most road rules."
+   "context": "This card explains stopping distance, the idea behind most road rules.",
+   "tier": "req"
   },
   {
    "concept": "Keeping safe as a walker",
@@ -152,7 +161,8 @@
    "perspectives": [],
    "one_view": "These are the walking practices that India's road-safety teaching agrees on. How roads should be built for walkers is argued, and that argument has its own card.",
    "art": "A child and a grown-up walking hand in hand at the right edge of a road with no footpath, facing an oncoming auto that has moved over to give them room.",
-   "context": "This card gives the few habits that keep a walker safe, with the reason for each."
+   "context": "This card gives the few habits that keep a walker safe, with the reason for each.",
+   "tier": "opt"
   },
   {
    "concept": "Traffic lights: red, amber and green",
@@ -180,7 +190,8 @@
     }
    ],
    "art": "A traffic signal with red at the top, amber in the middle and green at the bottom, each labelled, and beside it the red standing figure and the green walking figure.",
-   "context": "This card says what each lamp of a traffic signal means, and why amber exists."
+   "context": "This card says what each lamp of a traffic signal means, and why amber exists.",
+   "tier": "rec"
   },
   {
    "concept": "The zebra crossing, and how to cross a road",
@@ -196,7 +207,8 @@
    "perspectives": [],
    "one_view": "These steps are the agreed way to cross a road in India. People do disagree about what kind of crossing is best, and that is given in the challenging views.",
    "art": "A child and a grown-up at the edge of a zebra crossing, with numbered arrows showing look right, look left, look right again, and two vehicles stopped at the line.",
-   "context": "This card says what a zebra crossing is and gives the steps for crossing any road."
+   "context": "This card says what a zebra crossing is and gives the steps for crossing any road.",
+   "tier": "req"
   },
   {
    "concept": "Road signs speak in shapes, colours and pictures",
@@ -220,7 +232,11 @@
     }
    ],
    "art": "Three Indian road signs side by side, labelled: the eight-sided red stop sign, the red triangle with a schoolchild, and a red circle with a speed limit.",
-   "context": "This card shows how a sign gives its message, and teaches the stop sign and the school-ahead sign."
+   "context": "This card shows how a sign gives its message, and teaches the stop sign and the school-ahead sign.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "A road rule works because everyone shares it",
@@ -248,7 +264,8 @@
     }
    ],
    "art": "Two pictures of the same road: in the first, vehicles on both sides choose any lane and are tangled, and in the second, all keep left and two smooth streams pass.",
-   "context": "This card explains why a rule such as keeping left makes a shared road safe."
+   "context": "This card explains why a rule such as keeping left makes a shared road safe.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping safe as a passenger",
@@ -264,7 +281,8 @@
    "perspectives": [],
    "one_view": "These practices follow from stopping distance and are agreed by road-safety bodies. The measurements behind helmets are given under what scientists agree on.",
    "art": "Four small pictures: a child with a seat belt in a car, a child with a strapped helmet on a scooter, a child holding a rail in a bus, and a child in a life jacket in a boat.",
-   "context": "This card gives the safe habits for riding in a bus, car, auto, train or boat, and the reason behind them."
+   "context": "This card gives the safe habits for riding in a bus, car, auto, train or boat, and the reason behind them.",
+   "tier": "rec"
   },
   {
    "concept": "The helpers of the road",
@@ -280,7 +298,8 @@
    "perspectives": [],
    "one_view": "Who does this work is a matter of record. The card is here so that the people behind every safe trip are noticed and thanked.",
    "art": "A woman bus driver at the wheel, a conductor with a ticket machine, a traffic police officer with a raised hand, and a worker painting a white line on the road.",
-   "context": "This card names the people who keep travel safe, including the ones we seldom notice."
+   "context": "This card names the people who keep travel safe, including the ones we seldom notice.",
+   "tier": "opt"
   },
   {
    "concept": "112 is the number for an emergency",
@@ -295,7 +314,8 @@
    "perspectives": [],
    "one_view": "The number and how to use it are set by the Government of India, so there is one view.",
    "art": "A child holding a phone showing 1-1-2, with three speech bubbles: what happened, where, my name.",
-   "context": "This card says what an emergency is, and how to call 112 and what to say."
+   "context": "This card says what an emergency is, and how to call 112 and what to say.",
+   "tier": "rec"
   },
   {
    "concept": "Whom is a road for? People do not agree",
@@ -322,7 +342,11 @@
     }
    ],
    "art": "The same street drawn twice: once with wide fast lanes and a foot overbridge, and once with wide footpaths, trees, a cycle track, vendors and a ground-level crossing.",
-   "context": "This card gives three views on how a street should be shared, and leaves the question open."
+   "context": "This card gives three views on how a street should be shared, and leaves the question open.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   }
  ],
  "agreed": [
@@ -899,7 +923,8 @@
      ],
      "think": "If you could not see the line, how could you know when to start stopping?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a long cloth strip laid across a clear floor as a stop line, a chappal beside it, a pencil, paper and a pencil to mark where the toes stop."
   },
   {
    "id": "e2",
@@ -1027,7 +1052,8 @@
       "why": "A rough or soft ground rubs against a rolling ball more, so the ball slows down sooner. If you chose another answer, remember that the ball and the ramp were the same each time. Only the ground changed."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small ball, a hardback book as a ramp, a folded bath towel and a bare floor patch side by side, a chappal as a marker."
   }
  ],
  "activities": [
@@ -1109,7 +1135,8 @@
      "adult": false,
      "think": "Is there any trip where walking is the best ride?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: six small slips of paper, pencil and crayons, each with a drawn short trip or ride such as walking, cycle, auto, bus, train and boat."
   },
   {
    "id": "a2",
@@ -1182,7 +1209,8 @@
      "adult": false,
      "think": "Why does a bus need amber more than a child does?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three paper lamps in red, amber and green in a row, with a clear floor patch marked four steps long."
   },
   {
    "id": "a3",
@@ -1262,7 +1290,8 @@
      "adult": true,
      "think": "Which sign was the easiest to know from far away? Why?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three sheets of cardboard, a red crayon, safe scissors, with drawn octagonal stop, school-ahead and zebra crossing signs."
   },
   {
    "id": "a4",
@@ -1348,7 +1377,8 @@
      ],
      "think": "What does your hand in the grown-up's hand tell a driver?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: paper tape stripes laid as a zebra crossing on the floor, two toy cars, a small box as a vehicle, a pencil."
   },
   {
    "id": "a5",
@@ -1443,7 +1473,8 @@
      ],
      "think": "Why does a seat belt matter more when a vehicle goes faster?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a flat steel tray with a lemon sitting on it, a steel katori beside it, a clear space marked on the table."
   },
   {
    "id": "a6",
@@ -1526,7 +1557,8 @@
      "adult": false,
      "think": "Which helper do you see on your way every day?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a cardboard rectangle shaped as a pretend phone with 112 written on it, a sheet of paper and a pen."
   }
  ],
  "projects": [
@@ -1635,7 +1667,8 @@
      ],
      "think": "Who on your road has the hardest job? Who needs the most room to stop?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a window looking onto a road, a paper tally sheet with eight rows labelled walkers, cyclists and vehicles, a pencil and a clock."
   }
  ],
  "challenges": [
@@ -1747,7 +1780,8 @@
     "Add a beeping sound, such as a spoon tapped on a katori. Add bumpy tiles on the footpath too. Then a person who cannot see knows when to cross.",
     "Ask a helper to act as a traffic police officer, who holds the cars back with a flat hand and waves the person across."
    ],
-   "your_turn": "Build your own crossing from things at home and test it five times. What did you add that made it safer for everyone? Is there a crossing that is right for every place?"
+   "your_turn": "Build your own crossing from things at home and test it five times. What did you add that made it safer for everyone? Is there a crossing that is right for every place?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A safe crossing for toy people\": paper tape or chalk, 2 or 3 toy cars and a book, small toy, paper, steel spoon and a katori. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1869,7 +1903,8 @@
    ],
    "a": 1,
    "why": "Here the water is the road, so a boat or ferry suits the trip. A cycle or a walker would have to carry the load round by land, which could take very long.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -1905,7 +1940,8 @@
    ],
    "a": 2,
    "why": "The red triangle warns, and the child tells you who may be near. Slowing down gives the driver room to stop. A horn or more speed makes things more dangerous.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -1953,7 +1989,8 @@
    ],
    "a": 1,
    "why": "The best transport is one you can get into. A bus with a ramp and a low floor suits everyone, but a bus with tall steps suits only some people.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",

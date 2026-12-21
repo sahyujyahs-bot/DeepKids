@@ -31,6 +31,10 @@
   "src": "media/img/sci.forces.push-and-pull.L3/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.forces.push-and-pull.L3/expl.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.6": {
   "src": "media/img/sci.forces.push-and-pull.L3/expl.6.webp",
   "drawn": true
@@ -62,6 +66,10 @@
  "flow.a4": {
   "src": "media/img/sci.forces.push-and-pull.L3/flow.a4.webp",
   "credit": "Newton Henry Black, Public domain, via Wikimedia Commons"
+ },
+ "flow.a5": {
+  "src": "media/img/sci.forces.push-and-pull.L3/flow.a5.webp",
+  "drawn": true
  },
  "flow.a6": {
   "src": "media/img/sci.forces.push-and-pull.L3/flow.a6.webp",
@@ -95,6 +103,10 @@
  },
  "flow.p1": "media/img/sci.forces.push-and-pull.L3/flow.p1.webp",
  "intro": "media/img/sci.forces.push-and-pull.L3/intro.webp",
+ "roots.0": {
+  "src": "media/img/sci.forces.push-and-pull.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.forces.push-and-pull.L3/setup.a1.0.webp",
   "drawn": true

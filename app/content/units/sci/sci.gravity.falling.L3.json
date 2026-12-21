@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: a mango falling, a ball thrown up and coming back, a river flowing downhill, rain falling.",
-   "context": "This card explains the main idea of the whole unit: what gravity is."
+   "context": "This card explains the main idea of the whole unit: what gravity is.",
+   "tier": "req"
   },
   {
    "concept": "Down means towards the middle of the Earth",
@@ -181,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "A round Earth with children standing in India, Argentina and on both sides, each with an arrow pointing to the centre, and a plumb line hanging from a mason's hand.",
-   "context": "Why don't people on the other side of the Earth fall off? This card explains what 'down' really means."
+   "context": "Why don't people on the other side of the Earth fall off? This card explains what 'down' really means.",
+   "tier": "req"
   },
   {
    "concept": "Heavy and light fall together",
@@ -195,7 +197,8 @@
    ],
    "perspectives": [],
    "art": "A full and a nearly empty plastic bottle falling side by side from the same height, both just about to touch the floor at the same moment.",
-   "context": "Do heavy things fall faster than light things? This card gives the answer that surprised the world, and explains why."
+   "context": "Do heavy things fall faster than light things? This card gives the answer that surprised the world, and explains why.",
+   "tier": "req"
   },
   {
    "concept": "Air slows some falling things",
@@ -209,7 +212,8 @@
    ],
    "perspectives": [],
    "art": "A flat paper sheet rocking slowly down and a crumpled paper ball dropping straight, with small air arrows pushing up under the flat sheet.",
-   "context": "Why does a feather float down slowly but a stone drops fast? This card explains the part the air plays."
+   "context": "Why does a feather float down slowly but a stone drops fast? This card explains the part the air plays.",
+   "tier": "req"
   },
   {
    "concept": "Who first found that heavy and light fall together?",
@@ -238,7 +242,8 @@
     }
    ],
    "art": "A timeline of falling stones: Aristotle teaching in Athens, Philoponus on a roof in Alexandria, Stevin dropping lead balls from a church tower in Delft, Galileo with a ramp, and an astronaut on the Moon.",
-   "context": "This card is about the history of one question: do heavy things fall faster? Several people found the answer, and they argued about it for centuries."
+   "context": "This card is about the history of one question: do heavy things fall faster? Several people found the answer, and they argued about it for centuries.",
+   "tier": "rec"
   },
   {
    "concept": "Galileo's tied-together stones",
@@ -251,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "Two stones, one big and one small, tied together with a string, falling, with a puzzled question mark above them.",
-   "context": "Can you prove an idea wrong just by thinking? This card shows how Galileo did it with two imaginary stones tied together."
+   "context": "Can you prove an idea wrong just by thinking? This card shows how Galileo did it with two imaginary stones tied together.",
+   "tier": "opt"
   },
   {
    "concept": "Falling things speed up",
@@ -293,7 +299,8 @@
       "value": 80
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Everything pulls everything",
@@ -307,7 +314,8 @@
    ],
    "perspectives": [],
    "art": "A child and the Earth with two equal arrows pulling towards each other, the Earth's arrow labelled with a tiny wobble.",
-   "context": "Is it only the Earth that pulls? This card explains that everything with mass pulls on everything else, even you."
+   "context": "Is it only the Earth that pulls? This card explains that everything with mass pulls on everything else, even you.",
+   "tier": "rec"
   },
   {
    "concept": "Gurutva: old Indian ideas about falling",
@@ -336,7 +344,8 @@
     }
    ],
    "art": "An old palm-leaf manuscript with Sanskrit writing, a stone falling beside it, and the word gurutva glowing.",
-   "context": "This card is about what ancient Indian thinkers wrote about falling. People still argue about how much they knew."
+   "context": "This card is about what ancient Indian thinkers wrote about falling. People still argue about how much they knew.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein's picture: mass bends space and time",
@@ -358,7 +367,11 @@
     }
    ],
    "art": "A dupatta held stretched by four hands, a heavy ball making a deep dent in the middle, a marble curving in towards it.",
-   "context": "Is gravity really a pull? This card gives Einstein's answer: mass bends space and time, and falling things follow the bends."
+   "context": "Is gravity really a pull? This card gives Einstein's answer: mass bends space and time, and falling things follow the bends.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Falling together feels like floating",
@@ -372,7 +385,8 @@
    ],
    "perspectives": [],
    "art": "Astronauts and a floating water bottle inside the space station, with the round Earth below and a dotted line showing the station falling round it.",
-   "context": "Why do astronauts float? This card explains that falling things feel weightless, even when gravity is still strong."
+   "context": "Why do astronauts float? This card explains that falling things feel weightless, even when gravity is still strong.",
+   "tier": "rec"
   },
   {
    "concept": "Can you jump into space? Escape speed",
@@ -413,7 +427,8 @@
       "emoji": "🪐"
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Places that stay in step: Lagrange points",
@@ -426,7 +441,8 @@
    ],
    "perspectives": [],
    "art": "The Sun on the left, the Earth on the right, and a small spacecraft between them on the same line, with dotted circles showing the Earth and the spacecraft going round the Sun together.",
-   "context": "Can a spacecraft stay in one place between the Sun and the Earth? This card is about Lagrange points, and India's Sun-watching spacecraft."
+   "context": "Can a spacecraft stay in one place between the Sun and the Earth? This card is about Lagrange points, and India's Sun-watching spacecraft.",
+   "tier": "opt"
   },
   {
    "concept": "Light falls too",
@@ -439,7 +455,8 @@
    ],
    "perspectives": [],
    "art": "Starlight from a far star curving around the edge of the eclipsed Sun on its way to a telescope on Earth.",
-   "context": "Does gravity pull on light? This card tells how a 1919 eclipse showed that light falls too."
+   "context": "Does gravity pull on light? This card tells how a 1919 eclipse showed that light falls too.",
+   "tier": "rec"
   },
   {
    "concept": "Clocks tick slower lower down",
@@ -452,7 +469,8 @@
    ],
    "perspectives": [],
    "art": "Two clocks, one on a shelf and one on the floor, the higher one ticking a tiny bit faster, with a GPS satellite in the sky above.",
-   "context": "Can gravity change time? This card shows that clocks tick slower lower down, and why phone maps depend on it."
+   "context": "Can gravity change time? This card shows that clocks tick slower lower down, and why phone maps depend on it.",
+   "tier": "opt"
   },
   {
    "concept": "How living things know which way is down",
@@ -474,7 +492,8 @@
     }
    ],
    "art": "A bean seedling planted sideways in a glass jar, the root curving down and the shoot curving up, with a tiny zoom showing starch grains settling at the bottom of a root cell.",
-   "context": "Your body and plants both sense gravity. This card is about how, and what scientists are still unsure of."
+   "context": "Your body and plants both sense gravity. This card is about how, and what scientists are still unsure of.",
+   "tier": "rec"
   },
   {
    "concept": "What is gravity, deep down? Gravitons and the big unknown",
@@ -495,7 +514,8 @@
     }
    ],
    "art": "Two giant black holes spiralling together, sending ripples across a space-time grid, with a tiny question mark among the ripples.",
-   "context": "We know how gravity behaves, but not what it is. This card is about the biggest open question of all, and the hunt for gravitons."
+   "context": "We know how gravity behaves, but not what it is. This card is about the biggest open question of all, and the hunt for gravitons.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -673,7 +693,7 @@
    "A busy harbour market in ancient Alexandria, a weigher under a striped awning with a bronze balance and a box of lead weights, a girl beside him.",
    "A girl on a flat roof at sunset holding a lead weight in each outstretched hand over the edge, a thin man in a dusty cloak beside her.",
    "A copper pan face down on stones in an empty yard, two weights striking it at the same moment.",
-   "A pigeon feather rocking slowly down through the evening air past the edge of the roof.",
+   "A pigeon feather rocking slowly down through the evening air past the edge of a roof. Dotted curve shows its sway. Pale orange sky behind, rooftop and a water tank below.",
    "The girl sitting on the warm roof at dusk, two weights tied together with a thread in her lap, the harbour behind her turning pomegranate red."
   ]
  },
@@ -702,15 +722,27 @@
       },
       {
        "f": "A flat sheet of paper and a coin",
-       "b": "HEAVY FIRST. The coin lands first. The air pushes up on the wide, flat paper and slows it."
+       "b": "HEAVY FIRST. The coin lands first. The air pushes up on the wide, flat paper and slows it.",
+       "img": {
+        "src": "media/cards/falling-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crumpled paper ball and a coin",
-       "b": "TOGETHER. Nearly. The crumpled ball is compact, so the air hardly slows it. The coin may win by a hair."
+       "b": "TOGETHER. Nearly. The crumpled ball is compact, so the air hardly slows it. The coin may win by a hair.",
+       "img": {
+        "src": "media/cards/falling-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A feather and a hammer, on the Moon",
-       "b": "TOGETHER. The Moon has no air, so nothing slows the feather. This really happened in 1971."
+       "b": "TOGETHER. The Moon has no air, so nothing slows the feather. This really happened in 1971.",
+       "img": {
+        "src": "media/cards/falling-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A feather and a bowling ball, in a giant chamber with all the air pumped out",
@@ -1925,7 +1957,8 @@
      "art": "Two bottles hitting a steel thali at the same moment, with one big sound mark drawn above them.",
      "caption": "3. Listen: one thud means they landed together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drop Race: one thud or two?\": two plastic bottles of the same size, big potato and a small lemon or lime, stack of ten coins taped together, flat hardback book, steel thali or tray, phone that can film in slow motion. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2059,7 +2092,8 @@
      "art": "A sheet of paper lying on top of a hardback book, the book and paper falling together.",
      "caption": "3. Lay paper on a book and drop the book. They fall together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper That Falls Like a Stone\": two sheets of the same paper, third sheet torn into a quarter size, hardback book, coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2222,7 +2256,8 @@
      "art": "A small parachute and peg just touching the ground, a child stopping the stopwatch.",
      "caption": "3. Stop the stopwatch when it lands. Write the time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Parachute Test\": thin plastic bags, thread, 3 identical small loads, sticky tape, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2371,7 +2406,8 @@
      "art": "A close-up of the child's thumb on the ruler at the 15 centimetre mark.",
      "caption": "3. Read the number at your thumb. That is how far it fell."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Falling Ruler: catch it if you can\": 30 centimetre ruler, helper, table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2504,7 +2540,8 @@
      "art": "A child measuring between two pencil marks on the paper strip with a ruler.",
      "caption": "3. Measure each jump from your reaching mark."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How High Can You Jump? Can You Jump into Space?\": long strip of paper and sticky tape, pencil, staircase. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2629,7 +2666,8 @@
      "art": "A marble rolling fast in a circle round the heavy ball in the dent, like a planet in orbit.",
      "caption": "3. Roll a marble fast and sideways. It goes round!"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Space Blanket\": bedsheet, four people, heavy ball, lighter ball, 6. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2730,7 +2768,8 @@
      "art": "A child pulling gently on a dupatta tied to the handle of a closed door.",
      "caption": "3. Pull a dupatta tied to the door. The door pulls back just as hard."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Force That Never Gets Tired\": cloth bag with two full half-litre water bottles in it, dupatta, door with a strong handle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2819,7 +2858,8 @@
      "art": "A ball with four paper people on it and four pencils pointing in towards the middle.",
      "caption": "3. Point pencils at the middle. Down is always towards the middle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Is Down?\": piece of thread about as long as your arm, ball or a big round fruit, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2908,7 +2948,8 @@
      "art": "Two real clocks on a shelf and on the floor, the shelf clock a hair ahead, with a magnifying glass over the tiny difference.",
      "caption": "3. In real life the difference is tiny, but it is real."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Four Sisters' Clocks (act it out)\": four paper clock faces, four players, low stool or a step. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2991,7 +3032,8 @@
      "art": "Two piles on a cloth labelled with a fast arrow and a slow feather symbol, seeds sorted into them.",
      "caption": "3. Sort them into fast fallers and slow fallers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Falling Seeds Walk (if you have a park nearby)\": cloth bag or a box, phone stopwatch, balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -3094,7 +3136,8 @@
      "art": "A child as Galileo holding up a spoon and a clothes peg tied together with thread, the jury looking puzzled.",
      "caption": "3. Galileo shows the tied pair. The jury decides."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Aristotle on Trial (act it out)\": your filled-in tables from The Drop Race and Paper That Falls Like a Stone, wooden spoon, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -3161,7 +3204,8 @@
      "art": "The paper clip jumping up to stick on the magnet, a small down arrow showing the Earth's pull losing.",
      "caption": "2. Lower the magnet. The clip jumps up. The magnet wins."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Magnet Beats the Whole Earth\": fridge magnet or any small magnet, few steel paper clips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3309,7 +3353,8 @@
      "art": "Sticky notes along the ramp, the gaps between them getting bigger and bigger towards the bottom.",
      "caption": "3. Mark the marble at each beat. The gaps grow."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Ramp: catching a fall in slow motion\": long smooth board, few books, marble or a small steel ball, small sticky notes or bits of tape, measuring tape, phone metronome app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3398,7 +3443,8 @@
      "art": "A grown-up on a stepladder holding the lander out over newspaper on the floor, a child watching.",
      "caption": "3. A grown-up drops it from about 2 metres. Check the egg."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Egg Lander\": raw egg or a ripe tomato, paper, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3486,7 +3532,8 @@
      "art": "A paper helicopter spinning slowly down beside a real winged seed.",
      "caption": "3. Time each design. Which falls slowest?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slowest Fall\": A4 paper, scissors, 2 paper clips, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3638,7 +3685,8 @@
    "a": 0,
    "why": "The heavy ball bends the sheet and makes a dent, so the marbles roll down into it. This is a model of Einstein's idea that mass bends space.",
    "outcome": 4,
-   "how": "a2"
+   "how": "a2",
+   "card": 10
   },
   {
    "t": "mcq",
@@ -4346,7 +4394,7 @@
    "Everything falls the same way. So does the way a thing falls depend on the thing, or on the place where it falls?",
    "In Heavy hand, light hand, your hand felt the spoon as heavier than the paper ball. Yet both landed together. What does that tell you about heavy things and falling?"
   ],
-  "art": "A full and a nearly empty bottle, a hammer and a feather falling side by side and level with each other, with a gently curved grid of space-time behind them."
+  "art": "A full and a nearly empty bottle, a hammer and a feather falling side by side and level, with a gently curved grid of space-time behind them. Notebook style, flat colours."
  },
  "how_we_found_out": {
   "story": "For about two thousand years, most people believed what the Greek thinker Aristotle taught: a heavy thing falls faster than a light one, and a thing ten times heavier falls ten times faster. It seemed obvious, because a stone does beat a leaf. About 1,500 years ago, John Philoponus, a scholar in Alexandria, dropped two weights from the same height, one many times heavier than the other. He wrote that the difference in time was very small. Few people took notice. In 1586, Simon Stevin and Jan Cornets de Groot dropped two lead balls, one ten times heavier, from a church tower in Delft, about 10 metres up. The two thuds on a board below sounded as one. Then Galileo Galilei slowed falling down by rolling balls along gentle ramps, so that he could measure it. In 1638 he wrote that, without air, all things would fall at the same speed. A leaf lags behind because the air slows it, not because it is light. In 1971, the astronaut David Scott dropped a hammer and a feather on the Moon, where there is no air, and they landed together.",

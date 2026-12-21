@@ -1,0 +1,65 @@
+{
+ "unit": "sci.states.plasma.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "Plasma is a state of matter made of free electrons and ions, often mixed with neutral atoms. It has enough charged particles to change how the whole behaves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "In the CD Rainbow Test, a tube light's reflection in a CD breaks into separate coloured images. A torch bulb gives one smooth smear of rainbow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.one_view",
+   "value": "Gustav Kirchhoff and Robert Bunsen showed in about 1860 CE that each element gives its own set of colours. It has been confirmed for every element since."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Sisir Kumar Mitra began the study of the ionosphere in India at the University of Calcutta in the 1930s. He wrote a major book on the upper air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A tokamak is a ring-shaped machine that holds a very hot plasma away from its walls with strong magnetic fields. Then nuclei in the plasma can fuse."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Fusion power is still being worked on. Other uses of plasma are all around you now. The blinding blue-white light at a roadside welding shop is an electric arc. It is a plasma at several thousand degrees that melts steel so two pieces can join. Never look at it, because its ultraviolet light burns the eyes. A plasma cutter blows a thin jet of plasma that slices thick steel plate. The chips in a phone are carved with plasma: ions steered by electric fields remove material in lines far finer than a hair. Cool plasmas clean and sterilise medical tools without heat. And many satellites move with ion engines, which push ions of xenon gas out at great speed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "An ion engine pushes about as hard as the weight of a sheet of paper on your hand. But it can push for years and uses very little fuel."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Life as we know it needs atoms that keep their electrons. Only whole atoms can join into the long molecules in living beings. That happens in the few cool places of the universe. Nearly every living being on Earth runs on light from a plasma, the Sun. A few, in deep sea vents, run on chemicals from the Earth's own heat. Life is cool matter living on the energy of hot matter."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the CD Rainbow Test, the tube light's glow broke into separate bands of colour. Each glowing gas gives its own bands. Starlight carries such bands too, so we can read what stars hold. The same readings show that stars are plasma. Stars hold most of the matter we can see. So the solids, liquids and gases around you are the less common forms of matter in the universe. The tube light on the wall holds the common one."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Day 2: at dusk, a grown-up stands with you at a window or a doorway. Look in your CD at the nearest street lamps and at any lit shop sign, held as you did in the test. Write what you see for each: smooth, bands or too faint. Draw the colour strip. Never go into the road, and never point the CD at the Sun."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.do",
+   "value": "Day 4: draw a bar chart on squared paper. Put the kind of lamp across the bottom and the number of lamps up the side. Use a different colour for home and for your lane. Write one sentence on what you found, and one new question."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Pick one lamp from each group. Draw the colour strip you expect to see in the CD, from the CD Rainbow Test. Mark which lamps you have already tested."
+  }
+ ]
+}

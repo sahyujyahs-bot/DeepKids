@@ -192,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a clip jumping up to a magnet, a plastic comb unmoved, a fridge magnet holding a drawing on a steel door.",
-   "context": "This card explains the main word of the unit, magnetic: what it means, and what it does not mean."
+   "context": "This card explains the main word of the unit, magnetic: what it means, and what it does not mean.",
+   "tier": "req"
   },
   {
    "concept": "Which materials a magnet attracts",
@@ -206,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Two shelves labelled with a tick and a cross: nails, pins and clips on the tick shelf, and wood, plastic, glass and cloth on the cross shelf.",
-   "context": "After testing many things, what is the pattern? This card gives the answer, which you can check yourself in the Great Magnet Test."
+   "context": "After testing many things, what is the pattern? This card gives the answer, which you can check yourself in the Great Magnet Test.",
+   "tier": "req"
   },
   {
    "concept": "Not every metal is magnetic",
@@ -220,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A row of shiny metal things, a foil ball, a copper water pot, a brass diya, a gold ring, each with a small cross, and a nail with a tick.",
-   "context": "Does a magnet attract all metals? This card gives the surprising answer, and shows that shine does not make a thing magnetic."
+   "context": "Does a magnet attract all metals? This card gives the surprising answer, and shows that shine does not make a thing magnetic.",
+   "tier": "req"
   },
   {
    "concept": "Steel is a mixture, so one steel can differ from another",
@@ -234,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "Two steel bowls with a magnet: one holds the magnet firmly, the other lets it slide off. A magnified circle shows the iron atoms packed in two different patterns.",
-   "context": "Why do two steel things behave differently? This card explains the spoon and the tumbler from the start of the unit."
+   "context": "Why do two steel things behave differently? This card explains the spoon and the tumbler from the start of the unit.",
+   "tier": "rec"
   },
   {
    "concept": "Mixing metals can make a material magnetic, or stop it being magnetic",
@@ -248,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A mixing pot with three grey metals going in, the finished bar attracting a pin, and a question mark above the pot.",
-   "context": "This card shows how mixing metals can give surprises, and why scientists test a new mixture instead of guessing."
+   "context": "This card shows how mixing metals can give surprises, and why scientists test a new mixture instead of guessing.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny magnets inside: why iron is magnetic",
@@ -262,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a nail, a patch of metal, domains as coloured patches with arrows, and then the arrows turning to line up when a magnet comes near.",
-   "context": "Why only iron, nickel and cobalt? This card zooms into the atoms to find the answer."
+   "context": "Why only iron, nickel and cobalt? This card zooms into the atoms to find the answer.",
+   "tier": "req"
   },
   {
    "concept": "Why do iron's tiny magnets line up?",
@@ -287,7 +293,8 @@
     }
    ],
    "art": "Two pictures of a metal: on the left, atoms in a grid, each with a tiny arrow pointing the same way as its neighbours. On the right, electrons moving freely through the grid, most of their arrows pointing one way.",
-   "context": "Scientists agree on which metals are magnetic. This card asks why iron's tiny magnets line up, which scientists explain in more than one way."
+   "context": "Scientists agree on which metals are magnetic. This card asks why iron's tiny magnets line up, which scientists explain in more than one way.",
+   "tier": "opt"
   },
   {
    "concept": "Every material responds to a magnet, a little",
@@ -301,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "A small green frog floating in mid-air inside a tall cylinder magnet, looking very relaxed.",
-   "context": "Is a non-magnetic thing really untouched by a magnet? This card shows that even a frog responds to a strong enough magnet."
+   "context": "Is a non-magnetic thing really untouched by a magnet? This card shows that even a frog responds to a strong enough magnet.",
+   "tier": "req"
   },
   {
    "concept": "Heat can stop a material being magnetic",
@@ -315,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a cold nail stuck to a magnet, a red-hot nail falling away from it, and the cooled nail stuck to it again.",
-   "context": "Can a magnetic material stop being magnetic? This card explains what heat does."
+   "context": "Can a magnetic material stop being magnetic? This card explains what heat does.",
+   "tier": "req"
   },
   {
    "concept": "Magnets without metal: lodestone and ferrite",
@@ -329,7 +338,8 @@
    ],
    "perspectives": [],
    "art": "A dark lodestone rock, a ceramic loudspeaker magnet and a bendy fridge magnet sheet in a row, each with a pin stuck to it.",
-   "context": "Are all magnetic materials metals? This card shows some that are not."
+   "context": "Are all magnetic materials metals? This card shows some that are not.",
+   "tier": "opt"
   },
   {
    "concept": "How did lodestones become magnets?",
@@ -350,7 +360,8 @@
     }
    ],
    "art": "A lightning bolt hitting a dark rock on a hillside, and afterwards iron pins stuck to the rock.",
-   "context": "The first magnets people found were rocks. This card asks how a rock ever became a magnet."
+   "context": "The first magnets people found were rocks. This card asks how a rock ever became a magnet.",
+   "tier": "opt"
   },
   {
    "concept": "A magnet's force acts through things, and weakens with distance",
@@ -364,7 +375,8 @@
    ],
    "perspectives": [],
    "art": "A magnet beneath a table moving a paper clip on top, next to a glass of water with a clip moving up the inside, following a magnet outside.",
-   "context": "Can anything block a magnet? This card explains the results of the Through the Paper experiment."
+   "context": "Can anything block a magnet? This card explains the results of the Through the Paper experiment.",
+   "tier": "rec"
   },
   {
    "concept": "The centre of the Earth is mostly iron",
@@ -378,7 +390,8 @@
    ],
    "perspectives": [],
    "art": "A cut-open Earth showing a solid inner ball, a swirling liquid outer layer, the rocky mantle and the crust, with faint curved lines leaving the Earth.",
-   "context": "Why does a compass work? This card links the iron in your almirah to the iron at the centre of the Earth."
+   "context": "Why does a compass work? This card links the iron in your almirah to the iron at the centre of the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Iron comes from stars",
@@ -391,7 +404,8 @@
    ],
    "perspectives": [],
    "art": "A bright star exploding with iron-coloured sparks flying outward, one spark landing on a young planet and another in a child's hand as a nail.",
-   "context": "Where did iron come from? This card follows the nail in your hand back to a star."
+   "context": "Where did iron come from? This card follows the nail in your hand back to a star.",
+   "tier": "opt"
   },
   {
    "concept": "Living magnets: bacteria, and a debate about birds",
@@ -416,7 +430,8 @@
     }
    ],
    "art": "A string of tiny dark crystals inside a bacterium, lined up with arrows, and a small migrating bird above a landscape with faint curved field lines.",
-   "context": "Do any living things use magnetic materials? This card shows two real stories, one settled and one still argued about."
+   "context": "Do any living things use magnetic materials? This card shows two real stories, one settled and one still argued about.",
+   "tier": "opt"
   },
   {
    "concept": "Super-strong magnets and why they are dangerous",
@@ -429,7 +444,8 @@
    ],
    "perspectives": [],
    "art": "A tiny silver disc magnet lifting a heavy steel spanner, with a big red cross next to a child's mouth.",
-   "context": "Are some magnets much stronger than a fridge magnet? This card is about the strongest ones, and a safety rule."
+   "context": "Are some magnets much stronger than a fridge magnet? This card is about the strongest ones, and a safety rule.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -622,9 +638,9 @@
   "art": [
    "A workshop in Moradabad, brass lamp stands on shelves, a girl with a broom and a small magnet on a string dragging across a floor of pins.",
    "A trader in a white kurta handing a bright yellow metal sheet to an old woman with cloudy eyes, who flicks it with a fingernail.",
-   "A little magnet swinging on a string over a pile of sheets, and snapping onto the top sheet, with small motion lines.",
-   "The old brass diya with the magnet hanging calmly above it, not touching.",
-   "A grandmother and granddaughter on a doorstep at dusk, a moth circling a lamp, the magnet on its string resting in her open palm."
+   "A small magnet on a string swinging over a pile of metal sheets, snapping onto the top sheet with small motion lines. Close view on a table, simple, bright. No people.",
+   "An old brass diya on a table with a small magnet hanging calmly on its string above it, not touching, a small gap between them. Soft evening light, simple close view.",
+   "PERSON: A grandmother and granddaughter on a doorstep at dusk. A moth circles a lamp above; the magnet on its string rests in the grandmother's open palm. Warm, simple scene."
   ]
  },
  "games": [
@@ -1797,7 +1813,8 @@
      "art": "A results table being filled in with a pencil, and two piles of objects beside it.",
      "caption": "3. Write what happened. Sort the objects into two piles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Great Magnet Test: what does a magnet attract?\": one fridge magnet or any ordinary magnet, steel nail, steel bowl, ball of aluminium foil, plastic spoon, two sheets of paper, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1982,7 +1999,8 @@
      "art": "A glass of water with a clip inside, moving up the side to follow a magnet held outside the glass.",
      "caption": "3. Try other things in the gap, like a glass of water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Through the Paper: does a magnet work through things?\": one fridge magnet, one steel paper clip, about 30 sheets of thin paper, piece of cardboard, clear glass of water, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2187,7 +2205,8 @@
      "art": "The nail taken away from the magnet, and the clips falling in a small heap.",
      "caption": "3. Take the nail off the magnet. Watch the clips."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Nail a Magnet: which materials can become magnets?\": one fridge magnet, about 20 steel paper clips, steel nail, thick piece of copper wire, steel sewing needle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2256,7 +2275,8 @@
      "art": "A notebook list of places with ticks and crosses.",
      "caption": "3. Write STICK or SKIP next to each place."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet Hunt at Home\": fridge magnet, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2342,7 +2362,8 @@
      "art": "The two clusters both turning to point the same way as a big paper arrow held by a grown-up.",
      "caption": "3. A magnet comes near. The groups turn to match it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Atoms: the Domain Dance\": 1 or more people, big paper arrow cut from a sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2441,7 +2462,8 @@
      "art": "Three bowls: one with clips and pins, one with foil, copper and brass, one with plastic and rice.",
      "caption": "3. Sort what is left by other ideas."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Kabadiwala's Heap: sort the scrap\": big tray or shallow box, heap of junk, piece of copper wire, magnet in a clear plastic bag, four bowls or sheets of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2536,7 +2558,8 @@
      "art": "A child with a magnifying glass looking at a few round dark beads on white paper.",
      "caption": "3. Look at the specks. Count the round ones."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Star Dust on the Terrace\": magnet inside a clear plastic bag, small tray of fine dust and grit swept from a windowsill, white sheet of paper, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2628,7 +2651,8 @@
      "art": "Tiny black grains clinging to the plastic bag around the magnet, then falling onto the white plate as the magnet is pulled out.",
      "caption": "3. Pull the magnet out. Look at the specks."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hidden Iron in Soil and Sand\": 2 spoons of soil from a plant pot, strong fridge magnet or a bar magnet, clear plastic sandwich bag or zip bag, white plate or a sheet of white paper, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2708,7 +2732,8 @@
      "art": "The bag emptied on the table with the six things, the magnetic ones on the left.",
      "caption": "3. Open the bag and check your guesses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mystery Bag\": opaque cloth bag or a pillowcase, six small things: a steel paper clip, magnet tied. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2797,7 +2822,8 @@
      "art": "A child touching a frozen friend while holding a card with a wooden spoon on it.",
      "caption": "3. A friend with a non-magnetic card can free you."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet Tag\": 3 small cards, safe open space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -2881,7 +2907,8 @@
      "art": "A finished spiral painting in two colours on the plate.",
      "caption": "3. Make swirls and spirals. Let it dry."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet Painting\": thick paper plate or a piece of card, poster paint in two or three colours, handful of steel paper clips or steel nuts, strong fridge magnet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3023,7 +3050,8 @@
      "art": "Paper clips caught on the ramp over the magnet, while rice slides down into a bowl.",
      "caption": "3. Pour the mixture. Count the clips that stay."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Magnetic Sorting Ramp\": stiff cardboard sheet, stack of books, fridge magnet or two, 20 steel paper clips and 20 non-magnetic bits, two bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3093,7 +3121,8 @@
      "art": "A tall jar with a magnet on a string being lowered into it.",
      "caption": "3. Try a harder place. A jar needs a longer reach."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rescue the Pin\": bowl of rice with a steel pin hidden in it, fridge magnet, string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3183,7 +3212,8 @@
      "art": "A child counting how many paper sheets a magnet can hold on the board.",
      "caption": "3. Count how many sheets each fix can hold."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cupboard Door Puzzle\": wooden or plastic board, fridge magnet, steel washers or flat steel lids, double-sided tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

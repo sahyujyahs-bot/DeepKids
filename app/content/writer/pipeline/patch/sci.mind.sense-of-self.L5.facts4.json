@@ -1,0 +1,55 @@
+{
+ "unit": "sci.mind.sense-of-self.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Now a question that joins body and idea: do you know what you look like from outside? In 1972 the American psychologist Beulah Amsterdam tested babies and small children aged 3 months to 2 years. A dot of rouge, a red face colour, was put on each child's nose without the child noticing. Then the child was shown a mirror. The youngest smiled at the mirror child as at a playmate. From about 14 months many became shy or wary of the mirror. From about 20 to 24 months about two in three reached up and touched their own nose. To do that, a child must grasp something large: that moving picture out there is me, seen from outside. About the same age, many children begin to say 'me' and 'mine' and to show shyness when watched."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "Cleaner wrasse run 'cleaning stations' on coral reefs of the Indian Ocean, including reefs off the Indian coast. Large fish queue up and hold still to be cleaned."
+  },
+  {
+   "op": "set",
+   "path": "terms.9.meaning",
+   "value": "A small reef fish who eats loose bits off the skin of other fish. They live on warm coral reefs, including reefs of the Indian Ocean."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "You have seen that the body self is worked out, the doer is inferred, the story is edited, and no brain spot holds any of them. So what is the self? The American philosopher Daniel Dennett said in the early 1990s that the self is a centre of narrative gravity. It is a useful point the story is about, like the balance point of a spinning top. A balance point is real enough to work with and is not a thing you could pick out. Thomas Metzinger goes further: there are no selves, only a self-model that a brain runs. The Scottish philosopher David Hume looked inwards in 1739 and found only passing sensations and never a self. The Upanishads look in the same direction and report something else: a witness that sees the passing thoughts and is not itself one of them. Galen Strawson adds that some people do not live their lives as a story at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "You have seen that the body self is worked out, the doer is inferred, the story is edited, and no brain spot holds any of them. So what is the self? The American philosopher Daniel Dennett said in 1992 that the self is a centre of narrative gravity. It is a useful point the story is about, like the balance point of a spinning top. A balance point is real enough to work with and is not a thing you could pick out. Thomas Metzinger goes further: the self is not a thing but a model that a brain builds and runs. The Scottish philosopher David Hume looked inwards in 1739 and found only passing sensations and never a self. The Upanishads look in the same direction and report something else: a witness that sees the passing thoughts and is not itself one of them. Galen Strawson adds that some people do not live their lives as a story at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "For thirty years only great apes passed. Then the list grew, and each new animal needed a test built for their body. A dolphin has no hands. In 2001 Diana Reiss and Lori Marino marked two bottlenose dolphins with ink. The dolphins swam straight to a mirror and twisted to bring the marked spot into view. In 2006 Joshua Plotnik, Frans de Waal and Diana Reiss gave three Asian elephants a mirror 2.5 metres tall. One, named Happy, touched a white cross on her forehead with her trunk again and again. The other two did not. In 2008 Helmut Prior's team put a coloured sticker on the throats of magpies, below the beak. Two of five birds scratched at the sticker with a foot when they could see a mirror. Birds and mammals last shared an ancestor about 320 million years ago."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in Mylapore, Chennai. All the people and the dog are imagined. What is real: male oriental magpie-robins defend their territory against rivals and even their own reflections, and many birds attack their own reflections in vehicle mirrors and windows, dogs rely far more on smell than on sight, children under about a year and a half do not know the mirror child is themselves, and most people's first memories begin at about three years of age."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Me Words Test with 24 words and the second list. Each list has 6 words with the letter E and 6 without in each half (checked by program), and the 'me' count should usually be higher. The yes and no answers are never opened. (2) The mirror and copy game, the sound-test challenge and the same-day project need a home trial. (3) The sound-test challenge asks only willing people, and nobody is told that their voice sounds odd. (4) The card game has 24 cards with 8 for each layer and was checked by hand. (5) Hard feelings go to a trusted grown-up, and 112 is for emergencies only. No quiz or worksheet answer rests on a fact in the verify list. Facts confirmed 13 Dec 2026: 23 confirmed, 6 corrected, 2 open."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Milindapanha, Nagasena and the chariot: no translation of the text could be opened today (sacred-texts.com refused the request and the Wikipedia pages do not quote the dialogue), so the wording in the lesson is unchecked.",
+    "Home trial needed: that the Me Words Test with 24 words gives a visible difference for children of nine to ten. It is written on paper and has not been tried at home."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

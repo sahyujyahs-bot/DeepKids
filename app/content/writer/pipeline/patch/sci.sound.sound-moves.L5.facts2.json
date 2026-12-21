@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Clap-Echo Beat, the clap came back from the wall 0.35 seconds after it was made. What you heard was the clap as it had been, and the clap itself was over. A wall twice as far gave a report twice as old. This is true of every sound you hear: a drum across a field, thunder, a friend's call. Each reaches you after the event, and the later it arrives, the farther it came. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them."
+  }
+ ]
+}

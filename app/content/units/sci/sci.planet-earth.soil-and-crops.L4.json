@@ -32,7 +32,7 @@
    "term": "Loam",
    "meaning": "A soil with a good mix of sand, silt, clay and humus. Humus is the dark, crumbly part of soil that comes from rotted leaves and roots. Loam drains well and still holds water that roots can use.",
    "example": "Many vegetable gardens and fruit orchards are planted in loam.",
-   "art": "A cut-away of a garden bed with dark crumbly loam, roots running through it and a worm in a gap."
+   "art": "Cut-away side view of a garden bed: dark, crumbly brown loam with visible small gaps and crumbs, several pale roots threading through it, and one earthworm resting in a gap. Soil surface with green seedlings on top. Label: loam."
   },
   {
    "term": "Topsoil",
@@ -62,19 +62,19 @@
    "term": "Evaporation",
    "meaning": "Water turning into an invisible gas and rising into the air.",
    "example": "Wet clothes dry on a line because the water in them evaporates.",
-   "art": "A wet shirt on a line with wavy lines rising from it into the sunlight."
+   "art": "A wet cotton shirt hanging from a washing line in bright sun. Wavy pale lines rise from the shirt into the air, the sun large in the upper corner. The lower half of the shirt looks darker and wetter than the dry top. Label: evaporation."
   },
   {
    "term": "Mulch",
    "meaning": "A cover of straw, dry leaves, husk or similar material laid on top of soil to slow down evaporation.",
    "example": "Farmers lay paddy straw or sugarcane leaves between rows of vegetables.",
-   "art": "A vegetable bed in a line of rows, with golden straw laid between the rows and damp dark soil showing where the straw is lifted."
+   "art": "Side view of a vegetable bed with neat rows of green seedlings. Golden paddy straw is laid thickly between the rows; at one spot the straw is lifted to show dark damp soil beneath, while bare soil in another corner looks pale and dry. Label: mulch."
   },
   {
    "term": "Wilting",
    "meaning": "When a plant droops because her cells have lost water.",
    "example": "A tomato plant in a pot droops in the afternoon sun when the soil is dry.",
-   "art": "A drooping tomato plant on one side of the picture and the same plant upright after watering on the other."
+   "art": "Two matching pots side by side. Left: a tomato plant with limp, drooping leaves in dry, pale soil under strong sun. Right: the same plant with upright leaves after watering, soil dark and damp. Small arrow from left to right. Label: wilting."
   },
   {
    "term": "Nitrogen",
@@ -98,19 +98,19 @@
    "term": "Root nodule",
    "meaning": "A small round swelling on the root of a legume, where helper bacteria live.",
    "example": "On a pulled-up groundnut plant, the nodules look like tiny beads on the roots.",
-   "art": "A pulled-up bean plant with white soil-brown roots and small round bumps on the roots, one cut open to show a pink inside."
+   "art": "A pulled-up groundnut or bean plant held with its roots showing: pale brown roots dotted with small round bumps like beads. One bump is cut open to show a pink inside. Soil crumbs cling to the roots. Label: root nodule."
   },
   {
    "term": "Nitrogen fixation",
    "meaning": "Changing nitrogen gas from the air into a form that plants can use. Some bacteria can do this work. People can do it in factories.",
    "example": "Bacteria in a bean's root nodules fix nitrogen.",
-   "art": "Air nitrogen going into a root nodule as two joined dots and coming out as a loose useful nitrogen taken up by the plant."
+   "art": "Diagram in three parts left to right: air with paired nitrogen atoms drawn as two joined dots, an arrow into a root nodule on a bean root, then single nitrogen taken up into the plant as loose dots drifting up the stem. Label: nitrogen fixation."
   },
   {
    "term": "Crop rotation",
    "meaning": "Growing different crops one after another in the same field, instead of the same crop every time.",
    "example": "A farmer grows rice, then black gram, then rice again.",
-   "art": "Four fields in a circle, each with a different crop, with arrows showing the order year by year."
+   "art": "Four square fields arranged in a circle, each a different crop (rice, black gram, and two others in clear colours), with curved arrows linking them in order around the circle and the labels year 1, year 2, year 3, year 4. Label: crop rotation."
   },
   {
    "term": "Fallow",
@@ -122,7 +122,7 @@
    "term": "Salinity",
    "meaning": "How much salt there is in soil or water.",
    "example": "Seawater has high salinity. Rainwater has almost none.",
-   "art": "A white crust of salt on the surface of a dry field next to a bucket of seawater."
+   "art": "Two things side by side: on the left a dry, cracked field surface with a white crust of salt on top, on the right a steel bucket of seawater with small wave marks. A short matching colour link between them. Label: salinity."
   },
   {
    "term": "Acidic and alkaline",
@@ -134,19 +134,19 @@
    "term": "Intercropping",
    "meaning": "Growing two or more crops together in the same field in the same season.",
    "example": "Many farmers in Karnataka grow ragi with a row of red gram in between.",
-   "art": "A field with rows of ragi and a row of tall red gram plants between them."
+   "art": "Top-down view of a Karnataka field: several rows of low ragi plants with feathery tops, and between each pair of rows a single row of taller red gram plants with yellow flowers. Two crops clearly different in height and colour. Label: intercropping."
   },
   {
    "term": "Alluvial soil",
    "meaning": "A rich soil of sand, silt and clay that rivers carry down and leave on their plains and deltas.",
    "example": "The wheat and rice fields of the Ganga plain grow on alluvial soil.",
-   "art": "A river with brown water spreading silt over a flat green plain."
+   "art": "A wide river with brown, silty water winding across a flat green plain of rice fields. Brown silt spreads out over the plain from the river banks in a fan shape. Small label: silt. Label: alluvial soil."
   },
   {
    "term": "Weed",
    "meaning": "A plant that grows where the farmer did not plant it, and takes water, nutrients and light from the crop.",
    "example": "A farmer cuts weeds from between the rows of young wheat with a khurpi.",
-   "art": "A row of young plants with a few weeds between them and a khurpi beside them."
+   "art": "A row of young wheat plants in dark soil with a few weeds of different shape growing between them, and a small hand hoe, the khurpi, with a curved blade and wooden handle lying on the soil beside the row. Label: weed."
   }
  ],
  "explanations": [
@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a garden: dark topsoil with roots, a worm and leaf bits, paler subsoil below, and a jar beside it with the soil settling into layers.",
-   "context": "What is soil really made of, and where do roots live? This card opens the unit with the parts of a handful of soil."
+   "context": "What is soil really made of, and where do roots live? This card opens the unit with the parts of a handful of soil.",
+   "tier": "req"
   },
   {
    "concept": "Texture decides how soil behaves with water",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "Three jars side by side: coarse sand with big gaps and water draining fast, clay with tiny gaps holding water, and loam in between, with a plant root in each.",
-   "context": "Why do pots of sand, clay and garden soil behave so differently when watered? This card explains it."
+   "context": "Why do pots of sand, clay and garden soil behave so differently when watered? This card explains it.",
+   "tier": "req"
   },
   {
    "concept": "Three kinds of water in soil: water that drains away, water that roots can use, and water held too tightly",
@@ -189,8 +191,9 @@
     "A farmer waters a field after the soil has begun to dry, not while it is still full, so the roots also get air."
    ],
    "perspectives": [],
-   "art": "A soil cross-section showing three sorts of water in three colours: water draining down through big gaps, water as a thin film around grains with a root hair drinking it, and water pressed tight to a clay flake.",
-   "context": "How can a soil have water in it and still not give any to a plant? This card explains the three kinds of water in soil."
+   "art": "Soil cross-section in three coloured zones: big gaps with blue water draining downward with arrows; grains with a thin green film of water and a root hair drinking it; a flat clay flake with orange water pressed tight to its surface. Labels: drains away, roots can use, held tight.",
+   "context": "How can a soil have water in it and still not give any to a plant? This card explains the three kinds of water in soil.",
+   "tier": "opt"
   },
   {
    "concept": "Capillary rise: how water climbs through soil",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three thin glass tubes standing in water, wide, medium and narrow, with the water climbing highest in the narrow tube, and beside them a cup of sand and a cup of fine soil.",
-   "context": "How does water climb up a cloth, or up through soil, with nobody pushing it? This card explains capillary rise."
+   "context": "How does water climb up a cloth, or up through soil, with nobody pushing it? This card explains capillary rise.",
+   "tier": "rec"
   },
   {
    "concept": "Why the top of a field dries, and what mulch does",
@@ -227,7 +231,8 @@
     }
    ],
    "art": "Two soil beds in the Sun: a bare one with arrows of vapour rising and a pale dry top, and one covered in straw with dark damp soil underneath and few arrows.",
-   "context": "Why does the top of bare soil dry out so fast? This card explains evaporation and mulch."
+   "context": "Why does the top of bare soil dry out so fast? This card explains evaporation and mulch.",
+   "tier": "rec"
   },
   {
    "concept": "What plants take from the soil: nitrogen, phosphorus and potassium",
@@ -241,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A young plant with three arrows from the roots labelled N for leaves, P for roots and flowers, K for water and health, beside a fertiliser bag showing three numbers.",
-   "context": "Plants make their own food, so why do farmers spread fertiliser? This card explains what plants take from the soil."
+   "context": "Plants make their own food, so why do farmers spread fertiliser? This card explains what plants take from the soil.",
+   "tier": "req"
   },
   {
    "concept": "Nitrogen from the air: the bean and the bacteria",
@@ -255,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a bean root: nitrogen gas as paired dots going down from the air into a round root nodule with a pink inside, ammonia moving up into the plant and sugar moving down to the bacteria.",
-   "context": "How does a bean get nitrogen from the air when other plants cannot? This card explains the bean and the bacteria."
+   "context": "How does a bean get nitrogen from the air when other plants cannot? This card explains the bean and the bacteria.",
+   "tier": "req"
   },
   {
    "concept": "Why crop rotation works",
@@ -269,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four fields labelled rice, black gram, rice and fallow, with arrows showing the order, and small nitrogen drops going into the soil under the black gram.",
-   "context": "Why do farmers not grow the same crop in the same field every season? This card explains crop rotation."
+   "context": "Why do farmers not grow the same crop in the same field every season? This card explains crop rotation.",
+   "tier": "rec"
   },
   {
    "concept": "Growing crops together: intercropping and mixed fields",
@@ -292,7 +300,8 @@
     }
    ],
    "art": "A mixed field in three layers: tall maize stalks with bean vines climbing them, and broad squash leaves on the ground below, with roots shown at three depths.",
-   "context": "Why do some farmers grow several crops in one field? This card explains intercropping."
+   "context": "Why do some farmers grow several crops in one field? This card explains intercropping.",
+   "tier": "opt"
   },
   {
    "concept": "Weeds: plants that take from the crop",
@@ -306,7 +315,8 @@
    ],
    "perspectives": [],
    "art": "A farmer with a khurpi between rows of young plants, with weeds in her basket, and a thin water channel running along the row.",
-   "context": "Why do farmers pull out weeds soon after sowing? This card explains how weeds take from a crop."
+   "context": "Why do farmers pull out weeds soon after sowing? This card explains how weeds take from a crop.",
+   "tier": "rec"
   },
   {
    "concept": "Salt in the soil",
@@ -320,7 +330,8 @@
    ],
    "perspectives": [],
    "art": "A dry field with a white salt crust on top, irrigation water running in at one side and vapour rising, and a small salty drain at the far end.",
-   "context": "Why can watering a field for years make the soil worse? This card explains how salt builds up."
+   "context": "Why can watering a field for years make the soil worse? This card explains how salt builds up.",
+   "tier": "rec"
   },
   {
    "concept": "Acid and alkaline soils",
@@ -334,7 +345,8 @@
    ],
    "perspectives": [],
    "art": "A pH scale as a colour strip from red acid on the left to purple neutral in the middle to blue-green alkaline on the right, with a tea bush at the acid end and a chalky field at the alkaline end.",
-   "context": "Soils can be acidic or alkaline. What does that mean for plants? This card explains."
+   "context": "Soils can be acidic or alkaline. What does that mean for plants? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "Soils of India and the crops they suit",
@@ -349,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with four small panels: a sugarcane field on dark clay, groundnut on pale sand, wheat on the river plain, and a bare red field with a bag of lime beside it.",
-   "context": "Why do farmers in different places grow different crops? This card links four kinds of soil to the crops that suit them."
+   "context": "Why do farmers in different places grow different crops? This card links four kinds of soil to the crops that suit them.",
+   "tier": "rec"
   },
   {
    "concept": "Who is in charge of the trade between a bean and her bacteria?",
@@ -375,7 +388,8 @@
     }
    ],
    "art": "Two hands exchanging a sugar cube and a small nitrogen drop at a nodule in a bean root, with a question mark above.",
-   "context": "Does a bean choose her bacteria? Scientists disagree, and this card gives their views."
+   "context": "Does a bean choose her bacteria? Scientists disagree, and this card gives their views.",
+   "tier": "opt"
   },
   {
    "concept": "Nitrogen from factories, and what nobody knows yet",
@@ -388,8 +402,9 @@
     "Researchers studying nitrogen-fixing bacteria on the aerial roots of the Oaxaca maize."
    ],
    "perspectives": [],
-   "art": "A fertiliser factory with tall pipes on one side and a bean field with nodules on the other, with a question mark above a rice plant growing its own tiny nitrogen helpers.",
-   "context": "Where does most of the nitrogen in our food come from, and what might change? This card also says what scientists do not know yet."
+   "art": "Split picture. Left: a fertiliser factory with tall pipes and chimneys. Right: a bean field with a pulled-up plant showing root nodules. In the middle a rice plant with a question mark above it and tiny dotted bacteria drawn on its roots. Label: ?",
+   "context": "Where does most of the nitrogen in our food come from, and what might change? This card also says what scientists do not know yet.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -652,99 +667,195 @@
      "items": [
       {
        "f": "RICE. Needs 3 N. Harvest: 6 points.",
-       "b": "A rice crop takes a lot of nitrogen out of the soil, which is why rice fields often get fertiliser or manure."
+       "b": "A rice crop takes a lot of nitrogen out of the soil, which is why rice fields often get fertiliser or manure.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "RICE. Needs 3 N. Harvest: 6 points.",
-       "b": "Rice grows in flooded fields, and azolla ferns with nitrogen-fixing bacteria can be grown on the water to feed the rice."
+       "b": "Rice grows in flooded fields, and azolla ferns with nitrogen-fixing bacteria can be grown on the water to feed the rice.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "WHEAT. Needs 3 N. Harvest: 6 points.",
-       "b": "Wheat is a cereal. Cereals take a lot of nitrogen to fill their grains."
+       "b": "Wheat is a cereal. Cereals take a lot of nitrogen to fill their grains.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "WHEAT. Needs 3 N. Harvest: 6 points.",
-       "b": "In the plains of Punjab and Haryana, wheat often follows rice in the same field."
+       "b": "In the plains of Punjab and Haryana, wheat often follows rice in the same field.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "MAIZE. Needs 3 N. Harvest: 5 points.",
-       "b": "Maize grows tall and fast, and her big leaves need a lot of nitrogen."
+       "b": "Maize grows tall and fast, and her big leaves need a lot of nitrogen.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "MAIZE. Needs 3 N. Harvest: 5 points.",
-       "b": "The Haudenosaunee peoples grew maize with beans, so the beans could climb the stalks and add nitrogen."
+       "b": "The Haudenosaunee peoples grew maize with beans, so the beans could climb the stalks and add nitrogen.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SUGARCANE. Needs 4 N. Harvest: 8 points.",
-       "b": "Sugarcane is a giant grass that stays in the field for many months and takes a lot of nitrogen."
+       "b": "Sugarcane is a giant grass that stays in the field for many months and takes a lot of nitrogen.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "SUGARCANE. Needs 4 N. Harvest: 8 points.",
-       "b": "The dry leaves of sugarcane are used by many farmers as mulch."
+       "b": "The dry leaves of sugarcane are used by many farmers as mulch.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "COTTON. Needs 3 N. Harvest: 5 points.",
-       "b": "Cotton grows well in black soil, which holds water for a long time."
+       "b": "Cotton grows well in black soil, which holds water for a long time.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "COTTON. Needs 3 N. Harvest: 5 points.",
-       "b": "Cotton is often followed by a pulse so the soil is not asked for the same thing twice."
+       "b": "Cotton is often followed by a pulse so the soil is not asked for the same thing twice.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "RAGI. Needs 1 N. Harvest: 3 points.",
-       "b": "Ragi is a millet that grows well in poor soil with little water, and needs less fertiliser."
+       "b": "Ragi is a millet that grows well in poor soil with little water, and needs less fertiliser.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "RAGI. Needs 1 N. Harvest: 3 points.",
-       "b": "In Karnataka, ragi is often grown with a row of red gram in between."
+       "b": "In Karnataka, ragi is often grown with a row of red gram in between.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BAJRA. Needs 1 N. Harvest: 3 points.",
-       "b": "Bajra, or pearl millet, grows in the dry soils of Rajasthan and Gujarat with little water."
+       "b": "Bajra, or pearl millet, grows in the dry soils of Rajasthan and Gujarat with little water.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BAJRA. Needs 1 N. Harvest: 3 points.",
-       "b": "Millets have been grown in India for thousands of years and need fewer inputs than rice or wheat."
+       "b": "Millets have been grown in India for thousands of years and need fewer inputs than rice or wheat.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "GROUNDNUT. Gives 2 N. Harvest: 3 points.",
-       "b": "Groundnut is a legume. Bacteria in the nodules on her roots pull nitrogen out of the air."
+       "b": "Groundnut is a legume. Bacteria in the nodules on her roots pull nitrogen out of the air.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "GROUNDNUT. Gives 2 N. Harvest: 3 points.",
-       "b": "The groundnut flower bends down and pushes the young pod into the soil, where it ripens."
+       "b": "The groundnut flower bends down and pushes the young pod into the soil, where it ripens.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "MOONG. Gives 2 N. Harvest: 2 points.",
-       "b": "Moong, or green gram, is a legume. The nodules on her roots are pink inside when they are working."
+       "b": "Moong, or green gram, is a legume. The nodules on her roots are pink inside when they are working.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "MOONG. Gives 2 N. Harvest: 2 points.",
-       "b": "Moong grows fast, in about two months, which makes her a good crop to grow between two cereals."
+       "b": "Moong grows fast, in about two months, which makes her a good crop to grow between two cereals.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "URAD. Gives 2 N. Harvest: 2 points.",
-       "b": "Urad, or black gram, is called ulundu in Tamil. She is a legume and also fixes nitrogen."
+       "b": "Urad, or black gram, is called ulundu in Tamil. She is a legume and also fixes nitrogen.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "URAD. Gives 2 N. Harvest: 2 points.",
-       "b": "In the Kaveri delta, urad is often sown on the damp soil after the rice harvest."
+       "b": "In the Kaveri delta, urad is often sown on the damp soil after the rice harvest.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CHANA. Gives 2 N. Harvest: 3 points.",
-       "b": "Chana, or chickpea, is a legume that is grown in the cool, dry season."
+       "b": "Chana, or chickpea, is a legume that is grown in the cool, dry season.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CHANA. Gives 2 N. Harvest: 3 points.",
-       "b": "Chana needs less water than wheat, and is often grown after a cereal."
+       "b": "Chana needs less water than wheat, and is often grown after a cereal.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "FALLOW. Rest. Gives 1 N. Harvest: 0 points.",
-       "b": "A fallow field rests for a season. Rain water builds up in the soil and weeds are ploughed in."
+       "b": "A fallow field rests for a season. Rain water builds up in the soil and weeds are ploughed in.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "FALLOW. Rest. Gives 1 N. Harvest: 0 points.",
-       "b": "A bare fallow can lose soil to wind and rain, so a cover of stubble or plants helps."
+       "b": "A bare fallow can lose soil to wind and rain, so a cover of stubble or plants helps.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1309,7 +1420,8 @@
      "art": "A child drawing a marker line at the top of the dark wet part of the sand cup, with a clock beside it.",
      "caption": "4. Mark the wet line at 5, 15, 30 and 60 minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water Climb: how fast does water rise in gravel, sand and fine soil?\": three tall clear plastic cups of the same size, nail and a hammer or pliers, old cotton cloth, dry gravel, dry building sand, dry garden or red soil from outside, flat tray or a wide plate with a rim. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1532,7 +1644,8 @@
      "art": "A child rinsing unsprouted seeds under a tap and putting them on plain wet tissue.",
      "caption": "4. Rinse the seeds that did not sprout. Try them in plain water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salty Seeds: how much salt stops moong from sprouting?\": four small plates or saucers, kitchen tissue or an old thin cotton cloth, 40 whole green moong seeds from the kirana, ordinary table salt, medicine cup or measuring cup marked in millilitres, four cups or glasses, marker pen and four pieces of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1732,7 +1845,8 @@
      "caption": "3. Put the cups in the sun and look each day."
     }
    ],
-   "safety": "Wash hands after touching soil and leaves. Keep the cups where small children or pets will not knock them over."
+   "safety": "Wash hands after touching soil and leaves. Keep the cups where small children or pets will not knock them over.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cover or Bare: does a cover of dry leaves keep the soil damp?\": three clear plastic cups of the same size, garden soil or red soil, water and a tablespoon, dry leaves, fork, sunny windowsill or balcony ledge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1848,7 +1962,8 @@
      "art": "A child's finger and thumb pushing a flat ribbon of clay forward, with a ruler beside it showing five centimetres.",
      "caption": "3. Press a ribbon and measure it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze and Ribbon: how does each soil feel when wet?\": spoon of clean building sand, spoon of garden soil, spoon of wet clay, little water in a cup, ruler and a notebook, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1940,7 +2055,8 @@
      "art": "Three columns on a sheet of paper labelled Takes a lot, Gives and Needs little, with crop cards being placed in them.",
      "caption": "2. Sort the cards into three columns."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Takers and Givers: sort twelve crops by what they do to the soil\": 12 small squares of paper, pencil, sheet of paper folded into three columns, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2051,7 +2167,8 @@
      "art": "A knife cutting a nodule in half, showing a bright pink inside.",
      "caption": "3. A grown-up cuts a nodule open. Look at the colour inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Nodule Hunt: find the nodules on a bean's roots (if you can get a whole plant)\": whole legume plant with roots: a groundnut plant, bowl of water, magnifying glass, small sharp knife or a new blade, white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2135,7 +2252,8 @@
      "art": "A child writing a plan in a notebook with a drawing of a pulse plant and a bag of compost beside it.",
      "caption": "2. Write a plan for the farmer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil Doctor: read a field's soil card and write a plan\": pencil and a notebook, made-up soil card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2239,7 +2357,8 @@
      "art": "The same two plates a day later, the clay plate split into pieces with wide gaps and the sandy plate with only fine lines.",
      "caption": "2. Look at the cracks next day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crack Maker: why does clay crack when it dries?\": two small plates, few tablespoons of multani mitti, few tablespoons of clean sand, water and a spoon, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2347,7 +2466,8 @@
      "art": "Two glasses of purple liquid, one with soil water that stays purple and one with chalk water that has turned blue-green.",
      "caption": "3. Test soil water and chalk water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cabbage Water Test: is the soil acid or alkaline?\": few leaves of red cabbage, hot water from a kettle or pan, seven clear glasses, white vinegar, two spoons of garden soil and a pinch of wood ash from a chulha, spoon and a sieve or tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2441,7 +2561,8 @@
      "art": "Two plastic cups with holes, one with sand and one with soil, standing over two glasses with different amounts of water in them.",
      "caption": "3. Pour water through each soil and measure what drips out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil in a Jar and the Pour Test: what is in soil, and which soil holds water?\": clear glass jar with a lid, cup of garden soil, two old plastic cups, measuring jug marked in millilitres, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2592,7 +2713,8 @@
      "caption": "3. Grow methi in both pots. Compare."
     }
    ],
-   "safety": "Wash hands after touching soil. Keep seeds and scissors away from small children, and do not eat the seeds or the plants from these pots."
+   "safety": "Wash hands after touching soil. Keep seeds and scissors away from small children, and do not eat the seeds or the plants from these pots.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bean Before Methi: does a pot that grew moong feed the next crop?\": two pots of the same size, poor soil: half garden soil from a place where beans have grown and half washed sand. No garden? Use soil from a pot that held a bean or pulse, about 12 whole green moong seeds and about 20 methi seeds, bowl, sunny window or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2699,7 +2821,8 @@
      "art": "A child pulling the pencil out of the soil and looking at the dark, damp soil stuck to it.",
      "caption": "3. Check the soil each day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wick the Pot: water a plant for three days without pouring\": potted plant or a pot of damp soil, one 500 millilitre water bottle, strips of old cotton cloth or thick cotton rope, bucket or a jug, clean pencil, plate, ruler and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2793,7 +2916,8 @@
      "art": "Two players swapping plans and checking each other's sums.",
      "caption": "3. Swap plans and check."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Four-Year Plan: plan a field that never runs out of nitrogen\": crop cards from Soil Bank, sheet of paper with eight rows, pencil and an eraser, nitrogen tokens, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

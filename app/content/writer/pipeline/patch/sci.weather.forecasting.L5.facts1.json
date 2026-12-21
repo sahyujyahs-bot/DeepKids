@@ -1,0 +1,26 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "In 1972 CE Lorenz gave a talk at a meeting of American scientists. The title of the talk, which a colleague suggested, asked: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? It made the 'butterfly effect' a famous phrase."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Forks Test spread of the marble depends on the tray and must be tried once by a parent.",
+    "Tao Te Ching 64 wording and Udana 6.4 summary are paraphrased without verse numbers beyond the chapter; a reader of the text should confirm the paraphrases.",
+    "Ellen Fetter's programming of the 1963 runs is not stated in the unit; if added, source it from the 1963 paper's acknowledgement."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 8 confirmed, 1 corrected, 0 softened, 3 left. Corrected: the 1972 butterfly talk title was suggested by a colleague (Philip Merilees), not chosen by Lorenz. Confirmed: Lorenz 0.506127 rounding, Richardson's six weeks, 64,000 people, ambulance unit and lost papers, ENIAC forecast of 1950 with Klara Dan von Neumann teaching the coding, Udana 6.4 as the elephant story, Laplace 1814, and the 5-day-now like 1-day-1980 claim (Alley and others 2019 Science; ECMWF says 5-day now matches 3-day 25 to 30 years earlier, so the unit's wording is the stronger published one)."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

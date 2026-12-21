@@ -78,7 +78,8 @@
     "A tadpole grows legs and becomes a frog."
    ],
    "perspectives": [],
-   "art": "A row of human stages: a baby lying down, a toddler walking, a child of 7, a teenager, an adult and a grandmother."
+   "art": "A row of human stages: a baby lying down, a toddler walking, a child of 7, a teenager, an adult and a grandmother.",
+   "tier": "req"
   },
   {
    "concept": "Born ready, or born needing care",
@@ -91,7 +92,8 @@
     "A kitten, a puppy, a sparrow chick, a crow chick, a baby mouse and a human baby are all born needing care."
    ],
    "perspectives": [],
-   "art": "Two groups: on the left a calf standing and a chick pecking, on the right a bare sparrow chick in a nest and a human baby in a cradle."
+   "art": "Two groups: on the left a calf standing and a chick pecking, on the right a bare sparrow chick in a nest and a human baby in a cradle.",
+   "tier": "req"
   },
   {
    "concept": "How young animals are cared for",
@@ -106,7 +108,8 @@
     "A grandmother feeds a baby ragi porridge."
    ],
    "perspectives": [],
-   "art": "A langur mother sitting on a temple wall while another female langur holds her baby, and a third langur reaches out to the baby."
+   "art": "A langur mother sitting on a temple wall while another female langur holds her baby, and a third langur reaches out to the baby.",
+   "tier": "rec"
   },
   {
    "concept": "Babies help their own care",
@@ -121,7 +124,8 @@
     "A baby langur clings to fur."
    ],
    "perspectives": [],
-   "art": "A grandmother holding a smiling baby who is gripping her finger tightly."
+   "art": "A grandmother holding a smiling baby who is gripping her finger tightly.",
+   "tier": "rec"
   },
   {
    "concept": "Why are chick mouths so bright?",
@@ -143,7 +147,8 @@
      "explanation": "The colour of the mouth tells the parent something about the chick, such as how hungry or how healthy they are. In some of these birds, parents feed chicks with redder mouths more."
     }
    ],
-   "art": "Two nests side by side: a dark hole in a wall with chicks showing yellow-edged mouths, and an open stick nest in a tree with crow chicks showing red mouths."
+   "art": "Two nests side by side: a dark hole in a wall with chicks showing yellow-edged mouths, and an open stick nest in a tree with crow chicks showing red mouths.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -262,7 +267,7 @@
   "art": [
    "A girl and a younger boy sitting on the top step of a stairway in a Kochi building, looking at a grey electricity box with a gap above it, while a sparrow flies in with grass.",
    "A girl making tally marks in a notebook while a sparrow flies into a gap in the wall.",
-   "A phone screen showing a dark hole with three open chick mouths, each with bright yellow corners.",
+   "A phone held up to a dark hole in a wall, its screen showing three round open chick mouths, each with bright yellow corners, and a mother bird landing with a caterpillar at the hole. Dark background, yellow edges bright.",
    "A brown fluffy sparrow chick on a stair railing with a wide yellow-edged mouth, and the father sparrow, with a black patch under his beak, feeding the chick a moth."
   ]
  },
@@ -425,7 +430,8 @@
       "why": "In the Find the Hungry Mouth experiment, yellow mouths were found and fed more than dark ones in dim light. A parent coming into a dark hole can find bright yellow edges quickly. If you picked warmth, remember that the colour only changed how easy the mouths were to see."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Hungry Mouth: which chick gets fed in a dark nest?\": dark cloth, shoebox, paper, bottle cap or a one-rupee coin, dried chana, children's scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -522,7 +528,8 @@
       "why": "A calf stands within about an hour of birth. A kitten walks at about three weeks, and a human baby at about one year."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Walking Line: how soon can each baby walk?\": long string, 6 small cards with the name of a baby on each: calf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -590,7 +597,8 @@
      "say": "Many people fed you. Is there anyone, or any plant or pet, that you feed now?",
      "kid": "Who fed you? Who do you feed or help now?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My First Food: ask the family\": notebook and pencil, grown-up at home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -659,7 +667,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Nest Watch from the Window (if you can see a nest)\": window or balcony from which you can see a nest, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -725,7 +734,8 @@
       "why": "Humans take about 18 years to grow up. A dog takes one or two years, and a mouse only about two months."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Grows Up Fastest? Baby to grown-up cards\": 5 small cards with one of these written on each: a mouse. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -742,27 +752,51 @@
      "items": [
       {
        "f": "Calf",
-       "b": "Ready. A calf stands within about an hour and follows her mother."
+       "b": "Ready. A calf stands within about an hour and follows her mother.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Goat kid",
-       "b": "Ready. A goat kid stands and drinks milk within about an hour."
+       "b": "Ready. A goat kid stands and drinks milk within about an hour.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hen's chick",
-       "b": "Ready. A chick walks and pecks on the day she hatches. Her mother still keeps her warm."
+       "b": "Ready. A chick walks and pecks on the day she hatches. Her mother still keeps her warm.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Duckling",
-       "b": "Ready. A duckling walks and swims within a day of hatching."
+       "b": "Ready. A duckling walks and swims within a day of hatching.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby gecko",
-       "b": "Ready. A baby gecko hatches and hunts insects alone."
+       "b": "Ready. A baby gecko hatches and hunts insects alone.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby fish",
-       "b": "Ready. Most baby fish swim off and feed alone."
+       "b": "Ready. Most baby fish swim off and feed alone.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Elephant calf",
@@ -774,35 +808,67 @@
       },
       {
        "f": "Baby spider",
-       "b": "Ready. Baby spiders hatch and soon spread out to live alone."
+       "b": "Ready. Baby spiders hatch and soon spread out to live alone.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitten",
-       "b": "Needs help. A newborn kitten has shut eyes and cannot walk properly."
+       "b": "Needs help. A newborn kitten has shut eyes and cannot walk properly.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Puppy",
-       "b": "Needs help. A newborn puppy has shut eyes and drinks only milk."
+       "b": "Needs help. A newborn puppy has shut eyes and drinks only milk.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sparrow chick",
-       "b": "Needs help. A sparrow chick hatches with almost no feathers and shut eyes."
+       "b": "Needs help. A sparrow chick hatches with almost no feathers and shut eyes.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Crow chick",
-       "b": "Needs help. A crow chick is fed by both parents in the nest for weeks."
+       "b": "Needs help. A crow chick is fed by both parents in the nest for weeks.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby mouse",
-       "b": "Needs help. A baby mouse is born pink, with no fur and shut eyes."
+       "b": "Needs help. A baby mouse is born pink, with no fur and shut eyes.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bat pup",
-       "b": "Needs help. A bat pup clings to the mother and drinks her milk."
+       "b": "Needs help. A bat pup clings to the mother and drinks her milk.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honeybee young",
-       "b": "Needs help. A young bee is a tiny grub, fed by older sister bees."
+       "b": "Needs help. A young bee is a tiny grub, fed by older sister bees.",
+       "img": {
+        "src": "media/cards/animal-babies-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Human baby",
@@ -1065,7 +1131,8 @@
       "why": "Children need a lot of care, so they usually get more than they give. But 12 marks show that you care for others too."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Care Count: a three-day diary\": sheet of paper with two columns: 'Someone cared, two pencils or crayons of different colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1150,7 +1217,8 @@
      "art": "A dark nest in a dim room with two paper circles, one plain yellow and one white with a silver edge, and a grown-up's hand reaching in.",
      "caption": "2. Test it against a plain yellow mouth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find Me in the Dark: design the easiest mouth to find\": paper and crayons or sketch pens, bottle cap, glue, silver foil from a chocolate or a food packet, dark nest from the Find the Hungry Mouth experiment. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

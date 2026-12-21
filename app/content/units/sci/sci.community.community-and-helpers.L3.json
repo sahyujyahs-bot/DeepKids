@@ -122,7 +122,7 @@
    "term": "Mela",
    "meaning": "A mela is a big fair where many people gather, often for a festival.",
    "example": "At a mela, an ambulance and a police jeep stand ready.",
-   "art": "A fairground with stalls and a Ferris wheel."
+   "art": "A village mela at dusk: a tall Ferris wheel with small lit cars, several striped stalls with hanging bulbs, and a ground of trodden earth. No crowd drawn. Bright festive colours. Label: Mela."
   },
   {
    "term": "Sanitation worker",
@@ -144,7 +144,8 @@
     "The people who live and work around one market in Guwahati."
    ],
    "perspectives": [],
-   "art": "A street seen from above, with houses, a shop, a school and a tank, joined by dotted lines between the people."
+   "art": "A street seen from above, with houses, a shop, a school and a tank, joined by dotted lines between the people.",
+   "tier": "req"
   },
   {
    "concept": "Why we depend on each other's work",
@@ -159,7 +160,8 @@
     "A school runs because of many people. Teachers teach, the caretaker keeps the building clean and safe, and the bus driver brings children to class. If one is missing, the whole school feels it."
    ],
    "perspectives": [],
-   "art": "A plate of idlis in the middle, with lines out to a farmer, a truck driver, a shopkeeper, a gas delivery man and a tap."
+   "art": "A plate of idlis in the middle, with lines out to a farmer, a truck driver, a shopkeeper, a gas delivery man and a tap.",
+   "tier": "req"
   },
   {
    "concept": "How and why jobs change",
@@ -171,8 +173,9 @@
     "Many tonga drivers in Lucknow now drive autos."
    ],
    "perspectives": [],
-   "art": "A time-line: a lamplighter, a tonga, a handloom weaver, an auto driver, a delivery rider with a phone.",
-   "context": "This card tells why some jobs go and new ones come."
+   "art": "A time-line in five boxes left to right: a lamplighter with a ladder, a tonga with a horse, a handloom weaver at a loom, an auto, a delivery rider on a scooter with a phone. Oldest on the left.",
+   "context": "This card tells why some jobs go and new ones come.",
+   "tier": "rec"
   },
   {
    "concept": "Every job needs skill, and every worker deserves respect",
@@ -186,7 +189,8 @@
     "Ambedkar's father worked in the army, and Ambedkar became a lawyer, an economist and a writer of the Constitution."
    ],
    "perspectives": [],
-   "art": "A row of workers' hands: a hand stringing jasmine, a hand holding an iron, a hand writing, a hand holding a broom."
+   "art": "A row of workers' hands: a hand stringing jasmine, a hand holding an iron, a hand writing, a hand holding a broom.",
+   "tier": "rec"
   },
   {
    "concept": "How people use science at work",
@@ -199,7 +203,11 @@
    ],
    "perspectives": [],
    "art": "A doctor with a thermometer, a farmer with soil in her hand, an engineer with a plan and a scientist with a flask.",
-   "context": "This card names people who use science in their work."
+   "context": "This card names people who use science in their work.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Public services",
@@ -213,7 +221,8 @@
     "The government health centre gives babies their vaccines free."
    ],
    "perspectives": [],
-   "art": "Small pictures of a school, a health centre, a post office, a fire engine, a garbage van and a water pipe, arranged in a circle around a coin marked 'tax'."
+   "art": "A coin marked tax in the centre, with arrows to six small pictures round it in a circle: a school, a health centre, a post office, a fire engine, a garbage van and a water pipe.",
+   "tier": "req"
   },
   {
    "concept": "Public places: use them with care",
@@ -226,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "A park with a bin, a bench, children in a queue for a slide, and families making a flower carpet.",
-   "context": "This card tells about the places everyone shares, and how to keep them clean and safe."
+   "context": "This card tells about the places everyone shares, and how to keep them clean and safe.",
+   "tier": "rec"
   },
   {
    "concept": "The work of the police and courts",
@@ -239,7 +249,11 @@
    ],
    "perspectives": [],
    "art": "A police officer helping a child, and a judge at a desk listening to two people.",
-   "context": "This card explains what the police and the courts do for a community."
+   "context": "This card explains what the police and the courts do for a community.",
+   "tier": "opt",
+   "quiz": [
+    17
+   ]
   },
   {
    "concept": "Who to call in an emergency",
@@ -253,7 +267,8 @@
     "A child is being hurt by a grown-up: call 1098."
    ],
    "perspectives": [],
-   "art": "A card stuck by a door with 112, 108, 101 and 1098 written on it, and a space for the home address."
+   "art": "A card stuck by a door with 112, 108, 101 and 1098 written on it, and a space for the home address.",
+   "tier": "rec"
   },
   {
    "concept": "Services at a mela and in hard times",
@@ -265,8 +280,13 @@
     "A police patrol jeep goes round a neighbourhood at night to keep it safe."
    ],
    "perspectives": [],
-   "art": "A mela with a Ferris wheel, an ambulance, a police jeep, a fire engine and a booth with a 'Lost and Found' board.",
-   "context": "This card shows which services work at a crowd and in hard times."
+   "art": "A mela ground with a Ferris wheel in the back. In front stand an ambulance, a police jeep and a fire engine in a row, and a booth with a board marked Lost and Found. Daytime, bright colours.",
+   "context": "This card shows which services work at a crowd and in hard times.",
+   "tier": "opt",
+   "quiz": [
+    16,
+    20
+   ]
   },
   {
    "concept": "Shared resources",
@@ -280,7 +300,8 @@
     "The fish off the coast of Kerala, caught by many boats."
    ],
    "perspectives": [],
-   "art": "A village tank in Tamil Nadu with a stone sluice, fields around it and several farmers standing at its edge."
+   "art": "A village tank in Tamil Nadu: a wide pond with stone steps and a stone sluice at one end, green fields lying beyond it, and several farmers standing in a line at the water's edge.",
+   "tier": "req"
   },
   {
    "concept": "Why some shared things run out and others last",
@@ -306,7 +327,8 @@
      "explanation": "Both can happen. Small groups who know each other, and can talk, often look after a shared thing well. Very big shared things, like the sea or the air, with millions of strangers, are much harder."
     }
    ],
-   "art": "Two ponds side by side: one dried and cracked with people arguing, one full with people sitting together around a written rule."
+   "art": "Two ponds side by side: one dried and cracked with people arguing, one full with people sitting together around a written rule.",
+   "tier": "rec"
   },
   {
    "concept": "What helps a shared thing last",
@@ -320,7 +342,8 @@
     "Children at a park who agree on turns for the one swing."
    ],
    "perspectives": [],
-   "art": "An old water keeper opening a wooden sluice gate on a village tank while farmers wait their turn."
+   "art": "PERSON: An old water keeper opens a wooden sluice gate at the edge of a village tank, water flowing into a channel. Farmers wait in a line along the channel, each with a hoe. Simple scene.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -452,7 +475,7 @@
   ],
   "art": [
    "An apartment building in Chennai in summer, with a blue water lorry at the gate and a woman caretaker switching on a motor.",
-   "A grandmother on a mat telling a story, and above her a dream picture of a village tank with a stone sluice and green fields.",
+   "A dream picture drawn inside a round cloud: a village tank with a stone sluice and green fields around it. Below the cloud, a grandmother sits on a mat telling a story. Soft colours.",
    "A family on the floor around a steel bowl of chana, each holding a small slip of paper.",
    "A girl in the parking area of a building showing her notebook to a man, while neighbours sit on plastic chairs."
   ]
@@ -483,7 +506,11 @@
       },
       {
        "f": "Smoke is coming out of a flat downstairs.",
-       "b": "The fire service. Call 112 or 101."
+       "b": "The fire service. Call 112 or 101.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A letter must reach a relative in another town.",
@@ -491,11 +518,19 @@
       },
       {
        "f": "The street light outside has stopped working.",
-       "b": "The municipality, which looks after street lights."
+       "b": "The municipality, which looks after street lights.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Garbage bags are piling up at the corner.",
-       "b": "The municipal garbage collectors. Tell the ward office if they have not come."
+       "b": "The municipal garbage collectors. Tell the ward office if they have not come.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chappal strap has broken.",
@@ -523,7 +558,11 @@
       },
       {
        "f": "Someone's bicycle was stolen from the gate.",
-       "b": "The police. A complaint can be made at the police station."
+       "b": "The police. A complaint can be made at the police station.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grandparent wants to save money safely and earn a little extra.",
@@ -531,7 +570,11 @@
       },
       {
        "f": "The village pond is full of plastic.",
-       "b": "The gram panchayat, with the villagers working together."
+       "b": "The gram panchayat, with the villagers working together.",
+       "img": {
+        "src": "media/cards/community-and-helpers-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You have a high fever and a sore throat.",
@@ -845,7 +888,8 @@
      "art": "The family talking together before the second game, with a rule written in a notebook: 'We take 10 in all.'",
      "caption": "4. In the second game, talk and agree a rule first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shared Pond Test: does agreeing a rule keep a pond from running out?\": dried chana, steel bowl, small slips of paper and a pencil, notebook, 2. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -979,7 +1023,8 @@
      "art": "A calendar with 'posted' on one day and 'arrived' a few days later, with the days counted in between.",
      "caption": "3. Count the days until the card arrives."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Postcard Test: how many days does a letter take, and how many people carry it?\": postcard from the post office, pen, full address and PIN code of a relative in another town, calendar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1065,7 +1110,8 @@
      "art": "The same helpers sorted into five boxes drawn on paper, labelled food, water, cleaning, health and safety, messages and things.",
      "caption": "2. Sort them into five groups."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Keeps Our Building Going? A list of the helpers we hardly see\": sheet of paper and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1139,7 +1185,8 @@
      "art": "A child's drawing of the presswala and his iron, with his name and a sentence written underneath.",
      "caption": "2. Draw them with their tool and write what they said."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Meet a Helper: a short interview with a worker near home\": notebook and crayons, little money. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1224,7 +1271,8 @@
      "art": "A child holding a switched-off phone to their ear, speaking slowly, while a parent listens.",
      "caption": "2. Practise a pretend call with the phone off."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Emergency Card: who to call, and what to say\": piece of card from an old box, sketch pen, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1290,7 +1338,8 @@
      "art": "A drawing of a long path: a lake, a water treatment plant, a big pipe under a road, a building and a kitchen tap.",
      "caption": "2. Draw the whole path, from the lake to your tap."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Trail: where does our tap water come from?\": notebook and pencil, phone map. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1352,7 +1401,8 @@
      "art": "A notebook table with columns: shared thing, rule, who made it, why.",
      "caption": "2. Write each rule and why it is there."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rule Hunt: find the rules for our shared things\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1411,7 +1461,8 @@
      "art": "The same map with walking minutes written beside each sign.",
      "caption": "2. Write how far each one is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Public Services Map: what is near our home?\": large sheet of paper, coloured pencils, phone map. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1465,7 +1516,8 @@
      "kid": "Do your job. Tick it when it is done.",
      "parent": "Splitting a task into jobs lets a group finish faster. It also shows how a community works."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Work Chart: split a big task into jobs\": big sheet of paper and a pencil, plant pot. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1567,7 +1619,8 @@
      "art": "Three children by the plant, one ticking the list and one touching the soil with a finger.",
      "caption": "2. Each day, tick the list and check the soil."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Corridor Plant: share one plant for a week with a turn list\": one potted plant in a corridor, mug, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1635,7 +1688,8 @@
      "art": "A sheet of paper with a rule in three parts: what each flat may do, who checks, what happens if it is broken.",
      "caption": "2. Write a rule in three parts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fair Water for Twelve Flats\": paper and a pencil, results of your Shared Pond Test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1701,7 +1755,8 @@
      "art": "A child hanging a cloth bag labelled 'Milk, flat 9' on a door handle.",
      "caption": "2. Make a small change, and ask the helper if it helps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Helper's Work Easier\": paper and pencils, card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1889,7 +1944,8 @@
    ],
    "a": 0,
    "why": "A farmer who tests the soil uses science to choose seeds and care for the crop.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -1928,7 +1984,8 @@
    ],
    "a": 1,
    "why": "A mela has a lost-and-found booth where a lost child is looked after until the family comes.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -1941,7 +1998,8 @@
    ],
    "a": 3,
    "why": "The police bring a matter, and the court decides. The judge listens to both sides.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -1980,7 +2038,8 @@
    ],
    "a": 1,
    "why": "Health workers treated the sick, and sanitation workers kept the streets clean.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   }
  ],
  "worksheets": [

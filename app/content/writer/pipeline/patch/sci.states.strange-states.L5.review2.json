@@ -1,0 +1,21 @@
+{
+"unit": "sci.states.strange-states.L5",
+"ops": [
+{
+"op": "set",
+"path": "quiz.3",
+"value": {
+"t": "mcq",
+"p": "Many insects that winter in a cold place empty their gut in autumn. How does that help them survive?",
+"opts": [
+"It makes them lighter to carry",
+"It makes them warmer",
+"Specks of dust and food that could start ice are gone"
+],
+"a": 2,
+"why": "Ice growing inside a body can tear cells, and any speck of dust or food can start the ice. Clearing the gut removes those specks.",
+"outcome": 1
+}
+}
+]
+}

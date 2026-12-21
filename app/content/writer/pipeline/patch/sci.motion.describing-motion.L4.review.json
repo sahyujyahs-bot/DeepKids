@@ -1,0 +1,231 @@
+{
+ "unit": "sci.motion.describing-motion.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Since bodies sense only acceleration, it is acceleration that can hurt. You are moving with the Earth at an enormous speed at this moment, and you are fine. A sudden stop from a much lower speed can injure. Engineers compare any acceleration with that of a falling stone, about 10 metres per second each second, and call that amount 1 g. Astronauts at launch feel about 3 to 4 g. They lie on their backs so that the blood is not pulled away from the head. A flea's jump starts with roughly 100 g, which a flea's small body withstands easily. Seat belts and airbags work by stretching a stop over a longer time. The same loss of velocity, spread over more time, is a smaller acceleration."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "Speed is the distance travelled in each second, minute or hour, such as metres per second. It has a size and no direction."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "Acceleration is the change of velocity in each second. A thing that gains 2 metres per second of speed every second has an acceleration of 2 metres per second, each second."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.ask.0.good.1",
+   "value": "A longer stop means a smaller acceleration."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "The gaps are the differences: 1, 3, 5, 7. The gaps grow by 2 each time. So the speed grows by 2 every second."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.1.2",
+   "value": "Distance counts the whole path. The change of position compares only where you started and where you ended."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit comfortably and close your eyes. Stay as still as you can for five slow breaths. Notice that 'still' feels like nothing in particular. Now rock your head forward very slowly and stop. Feel the moment of starting and the moment of stopping. Do it once more, even more slowly, and see how slow you can go before you stop feeling the start. Then sit still again. The Earth is carrying you along the whole time. Notice that nothing in you reports it, and wonder why."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Sit and close your eyes. Stay still for five slow breaths. Now rock your head forward very slowly and stop. Feel the start and the stop. Try again even more slowly. Then sit still. The Earth is carrying you along right now. Notice that nothing in you reports it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "The fact needs explaining. A law that depended on jerk would usually give runaway motions, where a thing keeps speeding up with nothing pushing it, and the world does not behave that way. That may be a clue about why nature is built this way. It is not yet a full answer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "Bhaskara used the idea of a planet's speed 'at that moment', found from its change of position over a very short time. Newton and Leibniz built this into a full method, called calculus. Take a stone dropped from rest. Its average speeds over 1 second, 0.1 second and 0.01 second after 3 seconds are 34.3, 29.9 and 29.45 metres per second. They settle on 29.4, the speed at that moment."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "After jerk comes snap, which is how quickly jerk changes. Few everyday problems need it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "Spin round ten times and then sit down. The fluid in your inner ear keeps moving for a while, so you feel that you are still turning when you are not."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Every position needs a reference point. So here is a hard question. If you took away every other thing in the universe, would a single stone still be somewhere? Isaac Newton said yes. He held that space is like a huge, fixed, invisible stage, and that every thing has a true place on it. Gottfried Leibniz said no. He held that space is only the pattern of distances between things. With nothing else around, 'where' would have no meaning. Leibniz argued the point by letter with Samuel Clarke, a friend who spoke for Newton, in 1715 and 1716. They never agreed. Albert Einstein later showed that space bends and stretches near heavy things, so it is not a fixed stage. Physicists still argue about what space is."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Put a tumbler of water on a towel and pull the towel smoothly along a table. The water tilts as you start and tilts the other way as you stop, but it lies flat while the tumbler moves steadily. Why? In this lesson you learn the exact words for any motion: position, velocity and acceleration. Then you find out which of the three a tumbler of water, a phone and your own body can sense."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "You would probably ask where the kite was, how fast it was going and which way. Those three questions describe any motion at one moment. There is a fourth question that matters just as much: was any of that changing? A kite that hangs steady and a kite that dives are doing very different things. Today you will learn the exact word that goes with each question. You will also test which of them can be sensed from inside a moving thing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Add the direction to the speed, and you have the full answer. It is called velocity. 'The boat is going at 20 kilometres per hour, due west.' Now you know the boat will be 20 kilometres west of the harbour in one hour. Velocity tells you how position changes. Two autos pass each other on a road in Madurai, both at 30 kilometres per hour. One heads north and one heads south. Their speeds are equal. Their velocities are different, because the directions differ. If either the speed or the direction changes, the velocity has changed. Remember this point, because the cards on acceleration depend on it. On a drawing, velocity is shown by an arrow: longer for faster, pointing the way of travel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "A phone camera set to take a burst of pictures of a dropped ball shows the ball lower in each picture. Each step down is bigger than the one before."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "A boat that sails due east at 10 kilometres per hour for 3 hours is 30 kilometres east of its start. This is true even with no land in sight."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of two thousand years, scholars followed Aristotle. He taught that each falling thing has a speed that suits its weight. It was believable, because a stone does beat a leaf, and a fall is over too quickly to watch the speed grow. Nobody had a way to record position against time. The first step was in thought. In the 1330s and 1340s CE, William Heytesbury and other scholars at Merton College in Oxford defined a steadily changing speed. They proved a rule about it. About 1350 CE, Nicole Oresme in Paris drew such a motion as a picture, an early graph. Neither tested real falling. Galileo Galilei did. He rolled bronze balls down a grooved, sloping board to slow the motion, and timed them by weighing the water that ran from a vessel. The distances grew as 1, 4, 9, 16 while the times grew as 1, 2, 3, 4. He published this in 1638. In 1878 Eadweard Muybridge's row of cameras showed that fast motion could be recorded position by position, which is how motion has been studied ever since."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Tilting Water test, the water was level in two rows of the table, 'standing still' and 'pulled steadily'. It tilted in the rows for starting, stopping and pulling round a curve."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "A position needs a reference point. A velocity needs a direction and something to measure against. Only acceleration can be found from inside. So most of what we say about where things are and how they move is about things together. It is not about any one thing alone."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The Buddha is teaching about clinging and release, not about tumblers of water. The lesson's science agrees with one small part. Nothing we met had a fixed position by itself. 'Staying in place' was always a description measured against something else that also moves."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "A tumbler of water stands on a towel. Does the water surface tilt when the towel is still, when it starts and when it is pulled steadily? Does it tilt when the towel stops, and when it is pulled round a curve?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.why",
+   "value": "A strong answer says that a change of direction is an acceleration and that it points to the inside. It also says the lean is the body keeping its motion."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "For example, is space a real stage, or only the pattern of distances between things? Or does an electron have an exact position when nobody measures it? These are hard because we cannot take away every other thing and look."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "A strong answer says that the second view lets us work out speeds. It also says the question of what an instant is has been argued for over two thousand years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "Say you know where a thing started, how fast it was going, and each acceleration since. Then you can calculate its velocity and position now. Sailors call this dead reckoning. When a machine does it, it is called inertial navigation."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "A walker goes round a block and ends at her own door. Her change of position is zero. Did she go nowhere?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "A car goes from 0 to 30 metres per second in 6 seconds. Its acceleration is ____ metres per second each second."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "A train goes from 0 to 24 metres per second in 8 seconds. What is its acceleration, in metres per second each second?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A bike slows from 12 metres per second to 0 in 4 seconds. Its acceleration is ____ metres per second each second."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.opts.0",
+   "value": "A longer stop means a smaller acceleration and less sting"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "3, 4 and 5 fit a right-angled triangle. Half of each, 1.5, 2 and 2.5, fit too. Check: 1.5 × 1.5 + 2 × 2 = 2.25 + 4 = 6.25, and 2.5 × 2.5 = 6.25. So the straight line is 2.5 metres."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Keep the walk slow and safe, and pick up all the scraps afterwards so nobody slips. The caller can use a phone stopwatch, or count 'one thousand one, one thousand two' aloud. Do not run."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Mark a start with tape. Measure the length of one of your normal steps: walk 10 steps and divide the length by 10. Then walk a route: 6 steps forward, a right-angle turn to the right, 4 steps, a right-angle turn to the left, 3 steps. Use the book corner to turn. Count the steps. Do not measure the end yet. Draw the route on paper with a scale and find where you should end up, from the counts alone. Then a helper marks where your heels ended with a strip of tape. Leave the tape until the next day, or write down the distance and direction from the start to the tape."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Now check. Find the tape that marks where you ended. Measure the distance and direction from the start to the tape. If the tape has gone, use the numbers you wrote down. Compare it with your prediction. Write the error in centimetres."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Roll a toy car, carrying a small cup with 4 teaspoons of water, down a ramp. Design a stopper for the bottom. Spill as little water as possible. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.2",
+   "value": "Test each design three times and write how many teaspoons of water are left, out of 4."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0",
+   "value": "a toy car or small truck that rolls freely, with a flat top where a small cup can be taped"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.1",
+   "value": "a small plastic or paper cup of about 60 millilitres, with 4 level teaspoons of water in it"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Make a ramp with a hardback book and some books. Tape a small cup to the roof of the toy car and put in 4 teaspoons of water. Put a tray under the end of the ramp. Roll the car down the ramp and let it hit a hard stop, such as a book standing up. Pour what is left into the teaspoon and write how much. Do it three times."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The water should spill at a hard stop. Expect only 1 to 2 teaspoons left."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1",
+   "value": "TRAIL. Dots each second at 6, 4.5, 3, 1.5, 0 metres from the door."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9",
+   "value": "TRAIL. Dots each second at 0, 1.5, 3, 1.5, 0 metres from the door."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.18.examples",
+   "after": "end",
+   "item": "Here we use the word time to mean what a clock counts. Science cannot yet say what time is underneath. Clocks in navigation satellites tick slightly faster than clocks on the ground, and the satellites correct for this."
+  }
+ ]
+}

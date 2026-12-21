@@ -23,9 +23,21 @@
   "src": "media/img/sci.what-is-real.consciousness.L2/expl.5.webp",
   "credit": "avocat, CC BY, via iNaturalist"
  },
+ "flow.a1": {
+  "src": "media/img/sci.what-is-real.consciousness.L2/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.a2.webp",
   "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+ },
+ "flow.a4": {
+  "src": "media/img/sci.what-is-real.consciousness.L2/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.what-is-real.consciousness.L2/flow.c1.webp",
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.e1.webp",
@@ -34,6 +46,10 @@
  "flow.e2": {
   "src": "media/img/sci.what-is-real.consciousness.L2/flow.e2.webp",
   "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+ },
+ "flow.p1": {
+  "src": "media/img/sci.what-is-real.consciousness.L2/flow.p1.webp",
+  "drawn": true
  },
  "intro": {
   "src": "media/img/sci.what-is-real.consciousness.L2/intro.webp",
@@ -139,6 +155,10 @@
   "src": "media/img/sci.what-is-real.consciousness.L2/story.4.webp",
   "credit": "R K, CC BY, via iNaturalist"
  },
+ "summary": {
+  "src": "media/img/sci.what-is-real.consciousness.L2/summary.webp",
+  "credit": "Robert Fludd · Public domain · Wikimedia Commons"
+ },
  "term.0": {
   "src": "media/img/sci.what-is-real.consciousness.L2/term.0.webp",
   "credit": "Vaishnav K V, CC BY, via iNaturalist"
@@ -171,8 +191,8 @@
   "src": "media/img/sci.what-is-real.consciousness.L2/term.7.webp",
   "drawn": true
  },
- "summary": {
-  "src": "media/img/sci.what-is-real.consciousness.L2/summary.webp",
-  "credit": "Robert Fludd · Public domain · Wikimedia Commons"
+ "term.8": {
+  "src": "media/img/sci.what-is-real.consciousness.L2/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

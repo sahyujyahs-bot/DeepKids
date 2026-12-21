@@ -1,0 +1,400 @@
+{
+ "unit": "sci.chemistry.carbon-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Two molecules have the same atoms joined in the same order, yet one smells of spearmint and the other of caraway, a spice like jeera. How can your nose tell them apart? In this lesson you sort carbon molecules into families, such as alcohols and acids, by the small group of atoms each one carries. You build mirror-twin models. You find that some molecules come in a left hand and a right hand, and that living bodies use almost only one of them. Then you see how chemists build new molecules step by step, using reactions named after the people who found them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "The -OH group of an alcohol is attracted to water molecules and to other -OH groups. Water molecules are attracted to each other in the same way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "A carboxylic acid is a carbon compound with a -COOH group. The group is a carbon atom bonded to two oxygen atoms, one of which also holds a hydrogen atom."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "A squeeze of lemon on fried fish dulls the fishy smell. The acid turns the amine into a salt that does not rise into the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "In all known living things, proteins are built from one mirror form of the amino acids. DNA and RNA use one mirror form of their sugars."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "When chemists make amino acids in a flask from simple ingredients, they get both hands in equal amounts. Living cells do not work that way. From bacteria to banyan trees to you, proteins are built from the form of amino acids that chemists call left-handed. The sugars in DNA and in starch are the form called right-handed. A chain needs this. A protein chain folds into a neat shape only if all the links have the same hand. A spiral staircase is the same: every step must turn the same way. Since every living being found so far uses the same hands, this is one more sign that all life on Earth shares one origin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In 2021 Benjamin List and David MacMillan received a Nobel Prize. They showed that small handed carbon molecules, with no metal in them, can also do this work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "A Japanese company makes single-hand menthol on a large scale with a catalyst of Noyori's kind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "A cook plans a wedding meal backwards in the same way. She starts from the time of serving, goes back to when each dish must go on the fire, and ends with the morning's shopping."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Retinol is vitamin A, and it is an alcohol: it ends in -ol and carries an -OH group."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "A chiral molecule is one that cannot be laid exactly over its mirror image, as a left hand cannot be laid over a right hand. The simplest cause is a carbon atom bonded to four different groups."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "There is a kind of difference that even the order of joining does not show. A carbon atom's four bonds point to the four corners of a pyramid. Fix four different groups on them. Now build the mirror image of that model. Every join is the same, and yet no amount of turning will make the two models match. Two groups can be lined up, and the other two will always be swapped. The pair is like your two hands. Chemists call such molecules chiral, from the Greek word for hand. If any two of the four groups are alike, the difference vanishes and the mirror image is the same molecule. This is the simplest case. A molecule with several such carbon atoms can sometimes cancel out, and some handed molecules have no such carbon atom at all."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "A handed thing is one whose mirror image cannot be laid exactly on it by turning. A molecule is usually handed when a carbon atom holds four different groups."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Handedness can decide what a medicine does. In 1957 a company in West Germany began selling thalidomide to help people sleep. Many pregnant women took it for morning sickness. More than 10,000 babies were born with short or missing limbs before it was withdrawn in 1961. Later tests suggested that one hand mostly calms and the other mostly causes the harm. Many books stop there and say that selling one hand alone would have been safe. That is wrong. Inside the body each hand slowly turns into the other. In the United States, the reviewer Frances Oldham Kelsey had refused to approve the medicine, because the safety evidence was thin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Science has no final definition of life, and this question tests the working ones. If every molecule of a bacterium were swapped for the mirror twin of that molecule, would the cell live? The chemistry says the cell should. Chemists have already built mirror forms of some proteins and of short pieces of DNA, and these work on other mirror molecules. A whole mirror cell is far beyond present skill. But in December 2024, 38 scientists from several countries wrote in the journal Science that it should not be attempted. Their worry was that the defences of plants and animals, which recognise germs by their handed molecules, might not notice mirror bacteria. Many researchers have since said that the field should stop and talk before going further."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "Some of the scientists who signed the warning had themselves worked on mirror-image molecules."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "Selvi, Arul, Muthulakshmi and Dr Shanthi are made up. These facts are real. Women near Pamban and Rameswaram in Tamil Nadu dive to gather seaweed. The sacred chank is a sea snail of these waters. A chank shell that opens on the opposite side is called valampuri. It is very rare and highly prized. A marine fisheries research centre works at Mandapam nearby. The direction of a snail's coil is set by the mother's genes. The amino acids in the proteins of every known living being have the same hand. Nobody knows why life has that hand."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the early 1800s, chemists thought that a formula, and later the order of joining, told everything about a molecule. One test did not fit. In 1815 Jean-Baptiste Biot in Paris found that some natural substances twist polarised light. In 1848 Louis Pasteur, then 25, looked at crystals of a salt of tartaric acid, the acid of grapes and tamarind, under a lens. He saw two crystal shapes that were mirror images of each other. He separated them with tweezers, grain by grain. One heap twisted light to the right and the other to the left. He was lucky as well as careful: this salt forms separate mirror crystals only below about 28 degrees Celsius. Pasteur could not say what in the molecule was handed. In 1874 two young chemists, Jacobus van 't Hoff in the Netherlands and Joseph Le Bel in France, each proposed the answer. Neither knew of the other. The answer was a shape. The four bonds of carbon point to the corners of a solid like a pyramid, so four different groups can sit in two mirror ways. The older chemist Hermann Kolbe attacked van 't Hoff in print and called the idea fantasy. Within about ten years it had explained so many puzzles that it was generally accepted."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "In the beginning there was only the Self, alone. It became two halves that fitted each other. The sage Yajnavalkya is quoted as saying that each of us is like one half of a split pea. From the two halves came all the pairs in the world."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "All known living things build proteins from the same mirror form of amino acids. This is strong evidence that all life on Earth shares a common origin."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Since the 1960s, researchers have measured this change in shells, teeth and bones of known age. They use it to estimate the age of some fossils."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "X-ray pictures of enzymes with a molecule held in the pocket show three or more points of contact. Only one twin can touch them all at the same time."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Michel Chevreul in France split fats into glycerol and fatty acids in work published in 1823. The pieces have been rejoined in the laboratory many times since."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "This has held in every reaction tested. It follows because the two routes to the twins are exact mirror images with the same energy."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "A steel bowl, a spoon and a cup with a handle are the same as their reflections. A mirror can cut each into two matching halves. A chappal, scissors and a screw are not. Their reflections are the other hand of the object. Please keep the mirror low and steady."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Carbon makes four bonds, oxygen two and hydrogen one. A real carbon atom's four bonds point to the corners of a stool-like shape. That is why the model in the main test has three legs and one up."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Choose a colour for each atom: carbon, hydrogen, oxygen and one more, such as nitrogen. Make a few of each from dough. A carbon atom needs four sticks: three like the legs of a stool and one pointing up. An oxygen atom needs two. Write down how you will make a bond."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Use a foam ball or a lump of dough as each atom, with pipe cleaners pushed in as bonds. The models can then be taken apart and used again."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": "Answers vary. A strong answer sees that a molecule made in a factory is the same substance as one from a plant. The factory molecule can still change people's lives when it arrives."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.views.0.says",
+   "value": "A factory made a good dye cheaply, and farmers who had been forced to plant indigo were no longer forced to do so."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Toothpicks have pointed ends. A grown-up stays near younger children, and keeps toothpicks, flags and dough pieces away from children under five. If anyone swallows one, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Now change both models. First swap the two flags on B back, so that B is the mirror twin of A again. Then take the green flag off A and the green flag off B, and put a second red flag on each. Now each model has two red flags. Put them side by side and turn B. Do they match without any swap?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.f",
+   "value": "A chappal shaped for the left foot"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.b",
+   "value": "Handed. A left chappal and a right chappal are mirror twins. Some flat chappals fit either foot, so this card means the shaped kind."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.materials.2.item",
+   "value": "household objects: a steel bowl, a spoon, a cup with a handle, a chappal or shoe shaped for one foot, scissors, a screw or a jar with a lid"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Now hold each object up next to the mirror. Look at the object and at its reflection. Is the reflection the same object, or is it a different one? A chappal shaped for one foot reflects as the other foot. Write which objects are their own mirror twins and which have a twin that is different."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Keep the mirror low and steady so that it cannot fall. Use a plastic or framed mirror, and a grown-up deals with any broken glass."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why was the left glove left on the shelf?",
+    "a": "Every hand that came by was a right hand."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "What do you get when an acid and an alcohol join hands?",
+    "a": "An ester, and a drop of water that nobody invited."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Which carbon atom gets a mirror twin that can never take its place?",
+    "a": "The one holding four different groups. The mirror copies it, but no turning makes the copy fit."
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Which of these names tells you the molecule carries an -OH group?",
+    "opts": [
+     "glycerol",
+     "propane",
+     "ethanoic acid",
+     "methanoic acid"
+    ],
+    "a": 0,
+    "why": "The ending -ol marks an alcohol, and an alcohol carries an -OH group. Glycerol has three of them. Propane has none, and the two acids carry -COOH.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Lemons and vinegar both taste sour. What do their main acids share?",
+    "opts": [
+     "Both are alcohols",
+     "Both are hydrocarbons",
+     "Both carry a -COOH group",
+     "Both are esters"
+    ],
+    "a": 2,
+    "why": "Citric acid in lemons and ethanoic acid in vinegar are both carboxylic acids, so both carry the -COOH group. The group, not the size of the molecule, makes them acids.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Fat is glycerol joined to three fatty acids. How many water molecules are let go as one fat molecule forms?",
+    "opts": [
+     "One",
+     "Three",
+     "Two",
+     "None"
+    ],
+    "a": 1,
+    "why": "Each acid and the glycerol join as in an ester, and each join lets one water go. Three joins let go three water molecules.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Butanoic acid is C₄H₈O₂ and methanol is CH₄O. They join to make an ester and water. What is the ester?",
+    "opts": [
+     "C₅H₁₀O₂",
+     "C₅H₁₂O₃",
+     "C₅H₈O",
+     "C₄H₉O"
+    ],
+    "a": 0,
+    "why": "Together the two give C₅H₁₂O₃. Taking out H₂O leaves C₅H₁₀O₂. Choosing C₅H₁₂O₃ forgets the water that leaves.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Which set of four groups on one carbon atom could give a handed molecule?",
+    "opts": [
+     "H, H, Cl and Br",
+     "Cl, Cl, Br and F",
+     "H, Cl, Br and F",
+     "H, H, H and Cl"
+    ],
+    "a": 2,
+    "why": "A mirror twin that cannot be turned into the original needs four different groups. Only H, Cl, Br and F are all different.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A bean plant winds anticlockwise up a post. A mirror-image bean plant would wind which way?",
+    "opts": [
+     "Anticlockwise, since twins always match",
+     "Straight up, with no twist",
+     "It could not grow at all",
+     "Clockwise, the other way round"
+    ],
+    "a": 3,
+    "why": "A mirror turns a spiral the other way. A left-hand spiral and a right-hand spiral are mirror twins, and no turning makes one into the other.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "The two carvones are mirror twins, and one smells of spearmint and the other of caraway. What does this suggest?",
+    "opts": [
+     "The two forms have different atoms",
+     "Smell sensors in the nose are handed",
+     "The two forms weigh different amounts",
+     "One form is a gas and one a liquid"
+    ],
+    "a": 1,
+    "why": "Mirror twins have the same atoms, weight and boiling point. A nose can tell them apart only if its sensing proteins are handed too.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Which test could tell two mirror twins apart?",
+    "opts": [
+     "Shine polarised light through each, and see which way it is twisted",
+     "Weigh a gram of each",
+     "Measure the temperature at which each boils",
+     "Count the atoms in each"
+    ],
+    "a": 0,
+    "why": "Mirror twins weigh the same and boil at the same temperature. Polarised light is turned the opposite way by each twin, as Biot found in 1815.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A recipe has 3 steps that keep 90, 80 and 50 in 100. What share of the start is left?",
+    "opts": [
+     "63 in 100",
+     "73 in 100",
+     "50 in 100",
+     "36 in 100"
+    ],
+    "a": 3,
+    "why": "Multiply, do not average: 0.9 × 0.8 × 0.5 = 0.36, which is 36 in 100.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A chemist finds a route to a medicine in 5 steps instead of 8. Why is this a big gain?",
+    "opts": [
+     "It uses fewer atoms",
+     "Each step loses some material, so fewer steps leave more product",
+     "It makes the medicine lighter",
+     "It makes the medicine handed"
+    ],
+    "a": 1,
+    "why": "Every step loses a share of the material, and the losses multiply. Fewer steps means more product, less waste and lower cost.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Pasteur's 1848 separation and the 28 degree limit for the salt he used. Van 't Hoff and Le Bel in 1874, and Kolbe's printed attack.",
+    "Thalidomide: sold from 1957, withdrawn 1961, more than 10,000 babies harmed, the two hands converting into each other in the body, and Frances Oldham Kelsey's refusal.",
+    "Murchison meteorite 1969 with Cronin and Pizzarello's 1997 report, Soai's 1995 reaction, and Wu's 1957 experiment with the Nobel Prize to Lee and Yang.",
+    "Baker-Venkataraman reaction of the 1930s, that K. Venkataraman was born in Madras and led the National Chemical Laboratory, Irma Goldberg's reaction of 1906, and Barbier's part in the Grignard reaction.",
+    "Asima Chatterjee as the first woman Doctor of Science of an Indian university in 1944.",
+    "The December 2024 warning on mirror life in Science with 38 authors, and that many researchers have since said the field should pause and talk.",
+    "That a Japanese company makes single-hand menthol on a large scale with a Noyori-type catalyst.",
+    "The weaver ant chutney of Bastar and Mayurbhanj, and the valampuri chank being very rare.",
+    "The paraphrases of the Brihadaranyaka Upanishad, the Tao Te Ching chapter 2 and Kant's 1768 essay need a reader of those texts.",
+    "The mirror-twin model and the Twin or Not game have not been tried at home."
+   ]
+  }
+ ]
+}

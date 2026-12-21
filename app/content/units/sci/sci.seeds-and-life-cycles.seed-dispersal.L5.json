@@ -141,7 +141,7 @@
    "term": "Invasive species",
    "meaning": "An invasive species is a living being who was carried to a new place, spreads fast there, and crowds out the beings who lived there before.",
    "example": "Lantana was brought to India as a garden plant about 200 years ago. Now lantana covers large parts of many forests.",
-   "art": "A forest floor covered with lantana bushes in flower, with a bulbul eating the dark berries."
+   "art": "A forest floor covered with lantana bushes in flower, orange and pink clusters, and a bulbul perched on a branch eating a dark berry. A few native saplings crowded in shade beneath. Label: invasive lantana."
   }
  ],
  "explanations": [
@@ -156,7 +156,8 @@
     "A groundnut plant is an exception. The plant pushes the young pods into the soil right beside the parent."
    ],
    "perspectives": [],
-   "art": "A big tree with a crowd of small weak seedlings in the shade below, insects on their leaves, and one healthy seedling growing in a sunny gap far to the side."
+   "art": "A big tree with a crowd of small weak seedlings in the shade below, insects on their leaves, and one healthy seedling growing in a sunny gap far to the side.",
+   "tier": "req"
   },
   {
    "concept": "Reading a fruit: the shape shows how the seeds travel",
@@ -170,7 +171,8 @@
     "A ripe tomato is soft, red and juicy, with small slippery seeds that pass through an animal unharmed."
    ],
    "perspectives": [],
-   "art": "Six small pictures in a grid: a winged seed in the wind, a husked coconut on water, a bird eating a berry, a hooked burr on a sock, a pod bursting, and an ant carrying a seed."
+   "art": "Six small pictures in a grid: a winged seed in the wind, a husked coconut on water, a bird eating a berry, a hooked burr on a sock, a pod bursting, and an ant carrying a seed.",
+   "tier": "req"
   },
   {
    "concept": "How a wing slows a fall",
@@ -183,7 +185,8 @@
     "A person under an open parachute falls at about 5 metres each second, slow enough to land safely."
    ],
    "perspectives": [],
-   "art": "Two falling seeds side by side: a packed one with a long down arrow for weight and a short up arrow for drag, and a winged one with the two arrows equal."
+   "art": "Two falling seeds side by side: a packed one with a long down arrow for weight and a short up arrow for drag, and a winged one with the two arrows equal.",
+   "tier": "req"
   },
   {
    "concept": "The spinning seed: a wing that makes a small whirl of air",
@@ -196,7 +199,8 @@
     "The fruit of the vine called hiptage, or madhavi lata, has three wings and spins as it falls."
    ],
    "perspectives": [],
-   "art": "A one-winged mahogany seed spinning, drawn from the side, with a small swirl of air above the front edge of the wing and an arrow marked lift pointing up."
+   "art": "A one-winged mahogany seed spinning, drawn from the side, with a small swirl of air above the front edge of the wing and an arrow marked lift pointing up.",
+   "tier": "opt"
   },
   {
    "concept": "The parachute of hairs",
@@ -209,7 +213,8 @@
     "The floss of the silk cotton tree drifts across towns in the hot weeks before the monsoon, carrying the seeds."
    ],
    "perspectives": [],
-   "art": "A single dandelion fruit drawn large, falling, with a ring-shaped swirl of air drawn just above the tuft of hairs."
+   "art": "A single dandelion fruit drawn large, falling, with a ring-shaped swirl of air drawn just above the tuft of hairs.",
+   "tier": "rec"
   },
   {
    "concept": "The wind does the carrying",
@@ -222,7 +227,8 @@
     "Many trees with winged seeds drop them in the dry, windy season, when the leaves are off and the wind passes through."
    ],
    "perspectives": [],
-   "art": "A tall tree and a short bush in the same wind, each letting go one winged seed, with a long slanting path from the tree and a short one from the bush."
+   "art": "A tall tree and a short bush in the same wind, each letting go one winged seed, with a long slanting path from the tree and a short one from the bush.",
+   "tier": "req"
   },
   {
    "concept": "The seed shadow: most land near, a few go far",
@@ -235,7 +241,8 @@
     "Peepal seedlings sprout on high walls and temple towers, far from any peepal tree."
    ],
    "perspectives": [],
-   "art": "A bar chart drawn as columns of seeds: a tall column close to a tree, shorter and shorter columns farther away, and one single seed very far to the right."
+   "art": "A bar chart drawn as columns of seeds: a tall column close to a tree, shorter and shorter columns farther away, and one single seed very far to the right.",
+   "tier": "rec"
   },
   {
    "concept": "Carried by water",
@@ -248,7 +255,8 @@
     "The Indian almond tree, common on beaches and city roads, has a corky fruit that floats in the sea."
    ],
    "perspectives": [],
-   "art": "A coconut cut in half to show the skin, the thick fibre husk, the shell and the seed inside, floating on sea water."
+   "art": "A coconut cut in half to show the skin, the thick fibre husk, the shell and the seed inside, floating on sea water.",
+   "tier": "req"
   },
   {
    "concept": "Carried by animals",
@@ -262,7 +270,8 @@
     "A squirrel buries nuts to eat later and forgets some. The forgotten ones can sprout."
    ],
    "perspectives": [],
-   "art": "A great hornbill in flight over a forest with a fruit in the beak, and below, a seedling growing from a dropped seed far from a large fruiting tree."
+   "art": "A great hornbill in flight over a forest with a fruit in the beak, and below, a seedling growing from a dropped seed far from a large fruiting tree.",
+   "tier": "rec"
   },
   {
    "concept": "Thrown by the plant",
@@ -275,7 +284,8 @@
     "Castor capsules dry and snap open in the sun, and the seeds fly out."
    ],
    "perspectives": [],
-   "art": "A balsam pod in three stages: closed and fat, splitting along the seams, and with the five strips curled into tight coils as seeds fly away."
+   "art": "A balsam pod in three stages: closed and fat, splitting along the seams, and with the five strips curled into tight coils as seeds fly away.",
+   "tier": "rec"
   },
   {
    "concept": "Big seed or far seed: a plant has one budget",
@@ -288,7 +298,8 @@
     "A mango seedling can live for weeks in deep shade on the food in the large seed."
    ],
    "perspectives": [],
-   "art": "A balance scale with one huge double-lobed coco de mer seed on one pan and a heap of dust-fine orchid seeds on the other."
+   "art": "A balance scale with one huge double-lobed coco de mer seed on one pan and a heap of dust-fine orchid seeds on the other.",
+   "tier": "opt"
   },
   {
    "concept": "People as seed carriers",
@@ -301,7 +312,8 @@
     "A maize cob is wrapped so tightly in leaves that the kernels have no way out unless someone opens the cob."
    ],
    "perspectives": [],
-   "art": "An old sailing ship on the sea between two coasts, with a line of small pictures above it going one way (chilli, tomato, potato, maize) and another line going the other way (pepper, mango, sugarcane)."
+   "art": "An old sailing ship on the sea between two coasts, with a line of small pictures above it going one way (chilli, tomato, potato, maize) and another line going the other way (pepper, mango, sugarcane).",
+   "tier": "rec"
   },
   {
    "concept": "People as seed savers",
@@ -314,7 +326,8 @@
     "In Telangana, women of the Deccan Development Society keep village seed banks of millets and pulses in clay pots."
    ],
    "perspectives": [],
-   "art": "A woman sitting on a veranda among clay pots and cloth bundles of seeds, each with a label, holding out a handful of seeds to a child."
+   "art": "A woman sitting on a veranda among clay pots and cloth bundles of seeds, each with a label, holding out a handful of seeds to a child.",
+   "tier": "rec"
   },
   {
    "concept": "Does a plant decide when to let a seed go?",
@@ -340,7 +353,8 @@
      "explanation": "The timing was shaped over a very long time, because plants that let go in good winds left more young. Whether you call the result a decision depends on what you mean by the word."
     }
    ],
-   "art": "The same dandelion seed head drawn twice: wide open under a sun with seeds leaving on the wind, and closed tight under a rain cloud."
+   "art": "The same dandelion seed head drawn twice: wide open under a sun with seeds leaving on the wind, and closed tight under a rain cloud.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -576,9 +590,9 @@
    "Doddamma said that most of the seeds would be eaten or dry up. Was it still worth doing? What would you have done?"
   ],
   "art": [
-   "A burnt, brick-red hillside with only stones on it, seen across a stream from a tiled house with a very tall tree beside it.",
+   "A burnt, brick-red hillside with only stones on it, seen across a stream from a tiled house with a very tall tree beside it. Blackened stumps on the slope, a thin curl of smoke. Early morning.",
    "A girl of ten and a small boy on a stream bank throwing flat round pods, which flutter down close to their feet.",
-   "A row of pale marks along the very bottom of a bare red slope, with the huge empty hill rising above them.",
+   "A row of pale green marks along the very bottom of a bare red slope, tiny seedlings in a line, with the huge empty hill rising above them. A stream at the foot. Soft evening light.",
    "A girl sitting under a tall tree looking up as one round winged pod drifts sideways from the topmost branch over a cowshed.",
    "A girl on a black rock ledge high above a valley with one palm raised flat above her head, and a pod just lifting off into the wind.",
    "A woman's hand putting a small leaf with several notched leaflets on a wooden table beside an open science notebook."
@@ -1096,7 +1110,8 @@
      "think": "A tree is ten times as tall as your drop. If the wind blew all the way down, about how much farther would a spinner from the treetop go?",
      "context": "This is the last step of the Fan Lane Test. You say what you found, and what a wing really does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fan Lane Test: same paper, same weight, three shapes. Which travels farthest in the same wind?\": sheet of A4 paper, paper clips of the same size, scissors, table fan or pedestal fan. If you have neither, measuring tape, phone with a stopwatch, small pieces of tape or chalk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1258,7 +1273,8 @@
      "think": "The farthest drop is rare. Why might that one seed matter more to the tree than the twenty that landed together?",
      "context": "This is the last step of the Seed Shadow Test. You say what the pattern of landings shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed Shadow Test: where do 30 drops of the same spinner land?\": long-wing paper spinner from the Fan Lane Test, table fan or pedestal fan, measuring tape, pieces of tape, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1416,7 +1432,8 @@
      "think": "Darwin's friends were sure that sea water kills seeds. Nobody had tried it. What else do people say that nobody has tested?",
      "context": "This is the last step of Darwin's Jar. You compare the two lots and say whether a day in sea water killed the seeds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Darwin's Jar: do seeds still sprout after a day and a night in sea water?\": whole green moong seeds from the kitchen, steel tumblers or glasses, drinking water, salt, small pieces of clean cotton cloth, for the float check: a groundnut in the shell, two labels or slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1596,7 +1613,8 @@
      "parent": "The shape is good evidence, but it is not proof. Scientists check by watching what really happens to the seeds. The groundnut shows that not every plant sends the seeds far.",
      "context": "This is the last step of Read the Shape. You compare your guesses with what the tests showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Shape: how would these kitchen seeds travel with no person to carry them?\": drumstick, coconut with some husk still on, ripe tomato or a ripe red chilli, tamarind pod, groundnuts in the shell, ball of cotton wool or a cotton wick, tumbler of water and a steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1716,7 +1734,8 @@
      "parent": "Many pod halves twist into a loose spiral, and some only curl a little. Write down what yours did. The wall of a bean pod has two layers of stiff fibres that lie at a slant to each other. As they dry, each layer shrinks in a different direction, so the wall twists. Shop beans may twist less than wild ones. For thousands of years farmers have chosen plants whose pods stay shut, so that the seeds do not spill before the harvest.",
      "context": "This is the last step of the Curl Test. You see what shape the pod halves took as they dried."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Curl Test: how can a dry pod throw seeds with no muscles?\": strips of notebook paper, saucer of water, fresh pods of peas, sunny windowsill and a plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1815,7 +1834,8 @@
      "parent": "You may find spear grass with sharp points, burrs with hooks, and seeds with backward-pointing hairs. In 1941 a Swiss engineer, George de Mestral, looked at burrs from his dog's coat under a microscope. He copied their tiny hooks and invented Velcro. To go on, lay the sock in a tray of damp soil and see what comes up in two weeks.",
      "context": "This is the last step of the Sock Walk. You sort the seeds from the sock and look at how each kind holds on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sock Walk: who rides on your feet? (if you have a park or a field nearby)\": old woollen or fluffy sock, hand lens, sheet of white paper and sticky tape, tweezers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1967,7 +1987,8 @@
      "parent": "There is no wrong answer to the last question. A plant can come from far away and still become part of a place.",
      "context": "This is the last step of Where Did My Dinner Come From? You think about who carried each plant, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Did My Dinner Come From? Trace the journeys of ten foods\": notebook and pencil, foods in today's meals, world map or globe. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2063,7 +2084,8 @@
      "parent": "Bananas are a useful example to mention. Most bananas sold across the world are one variety, called Cavendish, and a fungus disease is now spreading through those farms. India grows many banana varieties, which makes Indian banana farming safer.",
      "context": "This is the last step of the Variety Count. You compare the two lists and make a card for one variety."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Variety Count: how many kinds of rice, banana and mango does your family know?\": notebook and pencil, older person, rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2231,7 +2253,8 @@
      "think": "A seed in your jar may wait a year. A seed in a seed bank may wait fifty. Who should decide when a stored seed gets to grow?",
      "context": "This is the last step of Seed Keeper. You work out what share of each kind of seed is alive, and decide which to keep."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seed Keeper: save seeds from your kitchen, and test how many are alive\": fully ripe tomato, whole dry red chilli, methi, tea strainer, clean cotton cloth and a large plate, small paper envelopes, dry glass jar with a tight lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2329,7 +2352,8 @@
      "parent": "Engineers copy these shapes. Around 1905, Igo Etrich in Austria built gliders shaped like the gliding seed of the Javan cucumber vine. In 2021 and 2022, two teams in the United States built tiny sensors shaped like spinning seeds and dandelion fruits. The sensors are dropped from the air and drift down slowly over a wide area.",
      "context": "This is the last step of the Slow Fall Challenge. You time your design and compare it with real seeds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow Fall Challenge: design a paper seed that takes the longest to fall 2 metres\": pieces of paper, paper clips, sticky tape and thread, scissors, phone with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2430,7 +2454,8 @@
      "parent": "In 1941 the Swiss engineer George de Mestral found burrs in his dog's coat after a walk. Under a microscope he saw hundreds of tiny hooks. He spent years copying them in nylon, and the result was Velcro, which closes many shoes and bags today.",
      "context": "This is the last step of the Hitch-hiker Challenge. You test your model and explain how a real hitch-hiker would finally reach the soil."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hitch-hiker Challenge: design a seed that rides on a sock, and gets off again\": rajma beans, old woollen or fluffy sock, paper and sticky tape, five bristles from a coconut-leaf broom, thread and a small piece of wool, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

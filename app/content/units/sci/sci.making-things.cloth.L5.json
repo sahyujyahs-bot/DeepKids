@@ -180,7 +180,8 @@
     "A coir rope from Kerala is made of two or three twisted strands of coconut fibre, twisted together the other way."
    ],
    "perspectives": [],
-   "art": "Three pictures in a row: loose cotton fibres, the same fibres twisted into one yarn, and three yarns twisted together into a thicker thread."
+   "art": "Three pictures in a row: loose cotton fibres, the same fibres twisted into one yarn, and three yarns twisted together into a thicker thread.",
+   "tier": "req"
   },
   {
    "concept": "Weaving: warp, weft and the loom",
@@ -194,7 +195,8 @@
     "A Pattamadai mat from Tirunelveli is woven the same way, with fine korai grass as the weft and cotton as the warp."
    ],
    "perspectives": [],
-   "art": "A simple loom seen from the side: tight warp threads, half of them lifted, a shuttle passing through the gap, and finished cloth rolled at the front."
+   "art": "A simple loom seen from the side: tight warp threads, half of them lifted, a shuttle passing through the gap, and finished cloth rolled at the front.",
+   "tier": "req"
   },
   {
    "concept": "Knitting: one thread in loops",
@@ -208,7 +210,8 @@
     "Many families unravel an outgrown sweater, steam the crinkled wool straight and knit a new one."
    ],
    "perspectives": [],
-   "art": "A close-up drawing of knitted cloth with one row's thread coloured red, looping up and down across the picture, and below it the same red thread pulled out straight and much longer."
+   "art": "A close-up drawing of knitted cloth with one row's thread coloured red, looping up and down across the picture, and below it the same red thread pulled out straight and much longer.",
+   "tier": "req"
   },
   {
    "concept": "Why a cut edge frays, and what stops it",
@@ -221,7 +224,8 @@
     "The inside seams of a ready-made shirt are wrapped in loops of thread by a machine, to stop the cut edges fraying."
    ],
    "perspectives": [],
-   "art": "Four cloth edges side by side: a straight cut with a long fringe, a zigzag cut with a short fringe, a slant cut with almost none, and a neat selvedge."
+   "art": "Four cloth edges side by side: a straight cut with a long fringe, a zigzag cut with a short fringe, a slant cut with almost none, and a neat selvedge.",
+   "tier": "req"
   },
   {
    "concept": "Stitches and seams",
@@ -235,7 +239,8 @@
     "In a running stitch, one thread runs through every stitch. If that thread breaks, the rest of the line can slide loose and come undone."
    ],
    "perspectives": [],
-   "art": "Three seams drawn from the side, cut through the cloth: a running stitch dipping in and out, a backstitch overlapping underneath, and a machine lockstitch with two threads hooked together inside the cloth."
+   "art": "Three seams drawn from the side, cut through the cloth: a running stitch dipping in and out, a backstitch overlapping underneath, and a machine lockstitch with two threads hooked together inside the cloth.",
+   "tier": "rec"
   },
   {
    "concept": "Natural fibres from plants and animals",
@@ -249,7 +254,8 @@
     "A woollen sweater squeezed in the fist shrinks to a small lump, because most of the sweater is air."
    ],
    "perspectives": [],
-   "art": "A map of India with small pictures: a cotton boll on the Deccan, jute stems soaking in a pond in Bengal, coconut husks in Kerala, sheep on the Deccan plateau and a goat high in Ladakh."
+   "art": "A map of India with small pictures: a cotton boll on the Deccan, jute stems soaking in a pond in Bengal, coconut husks in Kerala, sheep on the Deccan plateau and a goat high in Ladakh.",
+   "tier": "rec"
   },
   {
    "concept": "Silk and the life of the silk moth",
@@ -275,7 +281,8 @@
      "explanation": "The moths who come out cannot fly or feed and live only a few days. The silk costs more and is less shiny. So the gain for the moths is small."
     }
    ],
-   "art": "A circle of four pictures joined by arrows: tiny eggs on paper, a pale caterpillar on a mulberry leaf, a cocoon cut open to show the brown pupa, and a cream moth beside an empty cocoon."
+   "art": "A circle of four pictures joined by arrows: tiny eggs on paper, a pale caterpillar on a mulberry leaf, a cocoon cut open to show the brown pupa, and a cream moth beside an empty cocoon.",
+   "tier": "rec"
   },
   {
    "concept": "Synthetic fibres, blends, and what all fibres share",
@@ -288,7 +295,8 @@
     "Most cloth sold as bamboo is viscose made from bamboo, so it is partly natural and partly factory-made."
    ],
    "perspectives": [],
-   "art": "A factory nozzle with many fine holes pushing out shiny filaments, drawn beside a hand pressing idiyappam dough through a brass press."
+   "art": "A factory nozzle with many fine holes pushing out shiny filaments, drawn beside a hand pressing idiyappam dough through a brass press.",
+   "tier": "opt"
   },
   {
    "concept": "Weaving and stitching by other animals",
@@ -301,7 +309,8 @@
     "A leaf nest of weaver ants on a mango or jackfruit tree is white inside with larval silk."
    ],
    "perspectives": [],
-   "art": "A male baya weaver, yellow-headed, hanging under a half-built grass nest with a strip in his beak, while a brown female looks on from a twig."
+   "art": "A male baya weaver, yellow-headed, hanging under a half-built grass nest with a strip in his beak, while a brown female looks on from a twig.",
+   "tier": "rec"
   },
   {
    "concept": "Five ways to put a pattern into cloth",
@@ -315,7 +324,8 @@
     "Natural dye is made by boiling beetroot, hibiscus or marigold in water, straining the liquid, and soaking the cloth in it overnight."
    ],
    "perspectives": [],
-   "art": "Five small cloth squares in a row: a woven check, a blurred ikat diamond, a field of bandhani dots, a block-printed flower and an embroidered star."
+   "art": "Five small cloth squares in a row: a woven check, a blurred ikat diamond, a field of bandhani dots, a block-printed flower and an embroidered star.",
+   "tier": "rec"
   },
   {
    "concept": "Handloom, power loom and khadi",
@@ -341,7 +351,8 @@
      "explanation": "I buy mill cloth for everyday wear and handloom for what I will keep for years. Both have a place, if weavers are paid fairly."
     }
    ],
-   "art": "A split picture: on the left a woman weaving at a wooden handloom, on the right a row of fast power looms in a shed."
+   "art": "A split picture: on the left a woman weaving at a wooden handloom, on the right a row of fast power looms in a shed.",
+   "tier": "opt"
   },
   {
    "concept": "What happens to old cloth",
@@ -367,7 +378,8 @@
      "explanation": "Cloth that reaches us clean, dry and of one fibre becomes yarn again. Blends and dirty cloth mostly become stuffing or waste."
     }
    ],
-   "art": "A ladder with five steps drawn beside a pile of old clothes: wear longer, mend, pass on, remake, recycle."
+   "art": "A ladder with five steps drawn beside a pile of old clothes: wear longer, mend, pass on, remake, recycle.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1040,7 +1052,8 @@
      },
      "context": "This is the last step of Woven or Knitted. Here you explain the stretch, using the lengths of the threads you pulled out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Woven or Knitted: which cloth stretches more, and where does the stretch come from?\": old woven cotton cloth that can be cut, old knitted cotton T-shirt or banian that can be cut, 500 ml bottle full of water with the cap on tight, carry bag with two handles, door handle, scissors, pin or a needle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1228,7 +1241,8 @@
      },
      "context": "This is the last step of the Leaky Seam Test. Here you explain your results, and weigh a tight seam against the time it takes to sew."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaky Seam Test: how small must a stitch be to hold mustard seeds?\": old plain cotton cloth, sewing needle with a large eye, strong sewing thread in a colour that shows on the cloth, mustard seeds, raw rice, steel tumbler about 7 cm across at the mouth, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1402,7 +1416,8 @@
      },
      "context": "This is the last step of the Fray Test. Here you explain why some edges fray, and what a hem is for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fray Test: which cut edge loses the fewest threads?\": thin, scrap of knitted T-shirt cloth, jar or a box with a tight lid, square of paper 6 cm by 6 cm, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1491,7 +1506,8 @@
      "parent": "Keep your child's idea. The experiment Woven or Knitted tests it.",
      "context": "This is the last step of Thread Paths. Here you pull the two cotton cloths and ask why only one stretches."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thread Paths: three cloths under the phone camera\": woven cotton handkerchief, cotton T-shirt or banian, pair of jeans, phone camera, plain paper and two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1594,7 +1610,8 @@
      },
      "context": "This is the last step of Take a Thread Apart. Here you twist a yarn, fold it and watch it turn into a two-ply cord by itself."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Take a Thread Apart: plies, twist and fibres\": thick cotton thread, cotton lamp wick, knitting wool, ruler, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1689,7 +1706,8 @@
      },
      "context": "This is the last step of Paper Ikat. Here you shift some strips to see why ikat patterns have feathered edges."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper Ikat: colour the threads before you weave\": white paper, coloured paper or newspaper, sketch pens in two colours, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1765,7 +1783,8 @@
      },
      "context": "This is the last step of Label Hunt. Here you work out why each fibre was chosen for its job."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Label Hunt: what are our clothes made of?\": clothes, paper and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1862,7 +1881,8 @@
      },
      "context": "This is the last step of One Cocoon, One Thread. Here you compare the whole thread with the broken pieces and talk about how silk is made."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Cocoon, One Thread: a model of silk reeling\": groundnuts in their shells, sewing thread, small pieces of paper, scissors and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1970,7 +1990,8 @@
      },
      "context": "This is the last step of Stitch Sampler. Here you test the two stitches by pulling the layers apart and by cutting the thread ends free."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stitch Sampler: running stitch, backstitch and a kantha row\": old cotton cloth, sewing needle with a large eye, thread in a colour that shows on the cloth, ruler, bar of soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2050,7 +2071,8 @@
      },
      "context": "This is the last step of Old Cloth, New Job. Here you give one old thing its next job."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Old Cloth, New Job: a cupboard check and an interview\": cloth things that nobody uses, paper and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2192,7 +2214,8 @@
      },
      "context": "This is the last step of the Chindi Coaster. Here you cut the weaving off the loom, knot the warp ends and count the crossings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chindi Coaster: weave old cloth on a card loom\": stiff cardboard from a carton, cotton string or thick thread, old T-shirt or banian in one or two colours, scissors, hair pin or a large safety pin, comb or a fork, squared paper from a maths notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2274,7 +2297,8 @@
      },
      "context": "This is the last step of the No-Leak Seam challenge. Here you design your own seam and compare it with the others."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The No-Leak Seam: hold the mustard seeds with the least sewing\": old cotton cloth cut into pieces 10 cm by 8 cm, needle with a large eye, 1 level teaspoon of mustard seeds, steel tumbler, ruler and a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2363,7 +2387,8 @@
      },
      "context": "This is the last step of Wear It Uncut. Here you design and test your own way of wearing one uncut cloth."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: a folded dupatta, a small hand mirror, and a drawing of a clear floor space marked by a square of tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

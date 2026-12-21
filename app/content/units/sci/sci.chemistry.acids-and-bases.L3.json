@@ -3,12 +3,12 @@
  "title": "Acids and bases: how red cabbage water tells sour things from soapy things",
  "level": 3,
  "summary": {
-  "text": "Lemon juice tastes sour and soap feels slippery. How can you tell which is which without tasting? In this lesson you will make a colour-changing liquid from red cabbage, test kitchen liquids with it, and watch lemon juice fizz on cooking soda.",
+  "text": "An acid tastes sour and a base feels slippery, and red cabbage water shows which is which by its colour. Acids give hydrogen ions to water, as in HCl + H2O → Cl− + H3O+. Bases give hydroxide ions or take hydrogen ions. When the two meet they use each other up and make water, as in H3O+ + OH− → 2 H2O. The pH scale puts every watery liquid on one line from 0 to 14.",
   "art": "A row of clear glasses on a white sheet of paper, coloured pink, pink-purple, purple, blue and green, with a lemon at the pink end and a bar of soap at the green end."
  },
  "intro": {
   "hook": "Blend two red cabbage leaves with water and strain it. The water is deep purple. Now squeeze in a few drops of lemon juice. It turns pink at once. Why does a sour lemon change the colour of cabbage water?",
-  "text": "Red cabbage leaves hold a purple colour that changes when it meets something sour or something soapy. In this lesson you make cabbage water and test liquids from your own kitchen. You line them up from pinkest to greenest. You find out what acids and bases are, which living beings make acids, and why strong acids and bases are never used in experiments.",
+  "text": "Red cabbage leaves hold a purple colour that changes when it meets something sour or something soapy. You line them up from pinkest to greenest. You find out what acids and bases are, which living beings make acids, and why strong acids and bases are never used in experiments.",
   "art": "A child's hand squeezing half a lemon over a clear glass of purple cabbage water, with a pink swirl spreading where the drops land."
  },
  "outcomes": [
@@ -25,7 +25,7 @@
   {
    "term": "Acid",
    "meaning": "A substance that tastes sour and turns red cabbage water pink or red. Weak acids are in many foods. Strong acids burn.",
-   "example": "Lemon juice has citric acid in it. That is why it tastes sour.",
+   "example": "Lemon juice has citric acid in it. That is why it tastes sour. In water, hydrochloric acid gives its hydrogen to water: HCl + H2O → Cl− + H3O+. The H3O+ is what makes the liquid acidic.",
    "art": "Half a lemon, a bottle of vinegar and a lump of tamarind on a steel plate."
   },
   {
@@ -37,7 +37,7 @@
   {
    "term": "Alkali",
    "meaning": "A base that dissolves in water. The word comes from Arabic and means 'the ashes', because people once made alkalis from burnt plants.",
-   "example": "Cooking soda dissolved in water makes an alkali.",
+   "example": "Cooking soda dissolved in water makes an alkali. Chuna in water: Ca(OH)2 → Ca2+ + 2 OH−. The OH− is what makes the water an alkali.",
    "art": "A spoon stirring white cooking soda into a glass of water."
   },
   {
@@ -66,15 +66,45 @@
   },
   {
    "term": "Neutralise",
-   "meaning": "To mix an acid and a base so that they use each other up, and the mixture comes closer to neutral.",
+   "meaning": "To mix an acid and a base so that they use each other up, and the mixture comes closer to neutral. The acid's H3O+ and the base's OH− make water: H3O+ + OH− → 2 H2O.",
    "example": "Add soda water to pink, lemony cabbage water, and it turns purple again.",
    "art": "A spoon pouring soda water into a glass of pink cabbage water, with the colour turning purple and tiny bubbles rising."
   },
   {
    "term": "Carbon dioxide",
-   "meaning": "A gas with no colour. It makes the bubbles when an acid meets cooking soda.",
-   "example": "Lemon juice on cooking soda fizzes. The bubbles are carbon dioxide.",
+   "meaning": "A gas with no colour, written CO2. It makes the bubbles when an acid meets cooking soda.",
+   "example": "Lemon juice on cooking soda fizzes. The bubbles are carbon dioxide. Vinegar on cooking soda: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2.",
    "art": "A small heap of cooking soda on a steel plate fizzing with bubbles where lemon juice drips on it."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny piece that everything is built from. It has a centre with protons, and electrons in shells around it.",
+   "example": "A water molecule has three atoms: one oxygen and two hydrogen.",
+   "art": "A hydrogen atom on notebook paper: a small round centre with a plus sign for its proton, and one ring around it carrying one small dot for its electron. Label: hydrogen."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a minus charge. Electrons sit in shells around the centre of an atom.",
+   "example": "A hydrogen atom has one electron. A chlorine atom has 17.",
+   "art": "A small ring drawn around a larger circle, with a single small blue dot sitting on the ring. The centre circle is marked with a plus sign. Label: electron."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A ring around the centre of an atom where electrons sit. The first shell holds 2 electrons, the next holds 8, and the third holds 8 for now.",
+   "example": "Chlorine has 17 electrons: 2 in the first shell, 8 in the second and 7 in the third.",
+   "art": "A chlorine atom on notebook paper: a centre with three rings. The inner ring has 2 dots, the middle ring 8 dots, the outer ring 7 dots. Label each ring with its number: 2, 8, 7."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or a group of atoms with more or fewer electrons than protons, so it has a charge.",
+   "example": "Cl− has 18 electrons and 17 protons, so it is minus. H3O+ has one fewer electron than protons, so it is plus.",
+   "art": "A chlorine atom with three rings of dots, 2, 8 and 8 in all, where the outer ring has one extra dot coloured red. A small minus sign sits beside the atom. Label: Cl minus."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Atoms joined by sharing pairs of electrons.",
+   "example": "Water, H2O, is one oxygen sharing a pair with each of two hydrogens.",
+   "art": "A water molecule: a big oxygen circle in the middle, two small hydrogen circles on either side. Each small circle overlaps the big one, and a shared pair of dots sits in each overlap. Label: H2O."
   }
  ],
  "explanations": [
@@ -83,7 +113,7 @@
    "status": "defined",
    "context": "Why do lemon, vinegar, tamarind and curd all taste sour? This card is about the substances that make food sour.",
    "definition": "An acid is a substance that tastes sour, turns red cabbage water pink or red, and fizzes with cooking soda. In water, an acid gives out tiny charged particles of hydrogen.",
-   "description": "The word acid comes from the Latin word acidus, which means sour. Many foods we eat every day contain weak acids. Lemon juice has citric acid. Vinegar has acetic acid. Tamarind has tartaric acid. Curd and buttermilk have lactic acid. These acids are weak, so they are safe to eat. Strong acids are a different matter. The acid in a car battery and many toilet cleaners can burn skin and eyes. So we never taste or touch a liquid to find out if it is an acid. We use an indicator instead.",
+   "description": "An acid is a substance that gives hydrogen ions to water, which is why it tastes sour and turns red cabbage water pink or red. The word acid comes from the Latin word acidus, which means sour. Many foods we eat every day contain weak acids. Lemon juice has citric acid. Vinegar has acetic acid. Tamarind has tartaric acid. Curd and buttermilk have lactic acid. These acids are weak, so they are safe to eat. Hydrochloric acid shows the idea: HCl + H2O → Cl− + H3O+. Each HCl particle hands a hydrogen ion to a water particle, and the water turns into H3O+, which makes the liquid acidic. Strong acids are a different matter. The acid in a car battery and many toilet cleaners can burn skin and eyes. So we never taste or touch a liquid to find out if it is an acid. We use an indicator instead.",
    "examples": [
     "Rasam tastes sour because of the tamarind and tomato in it.",
     "Raw mango and amla taste sour because they contain acids.",
@@ -100,14 +130,232 @@
      "explanation": "Gave three growing meanings of acid: gives hydrogen ions in water; gives a hydrogen ion to something; takes a pair of electrons. Chemists use whichever fits the job."
     }
    ],
-   "art": "A banana leaf with rasam, a slice of lemon, a piece of raw mango and a small bowl of curd, each with a small label saying which acid it has."
+   "art": "A banana leaf with rasam, a slice of lemon, a piece of raw mango and a small bowl of curd, each with a small label saying which acid it has.",
+   "tier": "req",
+   "more": [
+    "Every atom has a centre with protons, which are plus, and electrons, which are minus. A plain atom has as many electrons as protons, so the plus and minus cancel.",
+    "The electrons sit in shells around the centre. The first shell holds 2, the next holds 8, and the third holds 8 for now. Electrons fill the inner shell first.",
+    {
+     "type": "atom",
+     "title": "Three atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron. It is alone in the first shell."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, then 8, then 7 in the third shell. Room for 1 more."
+      }
+     ]
+    },
+    "Hydrochloric acid, HCl, is a hydrogen atom and a chlorine atom sharing one pair of electrons. Water, H2O, is oxygen sharing one pair with each hydrogen.",
+    {
+     "type": "molecule",
+     "title": "Hydrochloric acid: one shared pair",
+     "formula": "HCl",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "The dot is the hydrogen's electron and the cross is the chlorine's. The pair belongs to both atoms."
+    },
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on top are the oxygen's own."
+    },
+    "In water, the chlorine keeps the shared pair. It now has 18 electrons but 17 protons, so it is Cl−, an ion with a minus charge. The hydrogen goes across as a bare proton, a hydrogen ion with no electron, and water's own pair holds it. Water becomes H3O+.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCl + H2O → Cl^− + H3O^+",
+       "say": "The acid HCl hands its hydrogen ion to water. Chlorine becomes the Cl− ion and water becomes the H3O+ ion. Each side has 3 hydrogens, 1 oxygen and 1 chlorine.",
+       "pic": [
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What a base is",
    "status": "defined",
    "context": "Soap feels slippery and cooking soda tastes bitter. This card is about bases, the opposite of acids.",
    "definition": "A base is a substance that is the opposite of an acid. Bases turn red cabbage water blue, green or yellow. In water, bases feel slippery. A base that dissolves in water is called an alkali.",
-   "description": "Soap, detergent powder and cooking soda are bases. Soapy water feels slippery between your fingers. Bases also taste bitter, but we never taste them to find out. A weak base like cooking soda is safe in small amounts, and we cook with it. Strong bases burn. Chuna, the white lime paste used on betel leaves and for whitewash, is a strong base. Drain cleaners are strong bases too. A strong base can hurt the eyes even more than an acid, so these stay with grown-ups only. Long ago, people made alkalis by soaking the ashes of burnt plants in water. That is where the word alkali comes from: the Arabic al-qaly, the ashes. Cooks in Assam still do this to make khar, a dish of raw papaya and pulses, using water filtered through burnt banana peel.",
+   "description": "A base is a substance that is the opposite of an acid. It turns red cabbage water blue, green or yellow, and it feels slippery in water. Soap, detergent powder and cooking soda are bases. Soapy water feels slippery between your fingers. Bases also taste bitter, but we never taste them to find out. A weak base like cooking soda is safe in small amounts, and we cook with it. Strong bases burn. Chuna, the white lime paste used on betel leaves and for whitewash, is a strong base. In water it gives out hydroxide ions, OH−, which make the water basic: Ca(OH)2 → Ca2+ + 2 OH−. Drain cleaners are strong bases too. A strong base can hurt the eyes even more than an acid, so these stay with grown-ups only. Long ago, people made alkalis by soaking the ashes of burnt plants in water. That is where the word alkali comes from: the Arabic al-qaly, the ashes. Cooks in Assam still do this to make khar, a dish of raw papaya and pulses, using water filtered through burnt banana peel.",
    "examples": [
     "Cooking soda makes bajji and dhokla batter puff up.",
     "Detergent powder in water feels slippery, because it is a base.",
@@ -124,14 +372,135 @@
      "explanation": "A base takes a hydrogen ion from an acid, which is why the two cancel each other."
     }
    ],
-   "art": "A bar of soap, a bowl of detergent water with foam, a small box of cooking soda, and a small tin of white chuna with a red 'grown-ups only' tag."
+   "art": "A bar of soap, a bowl of detergent water with foam, a small box of cooking soda, and a small tin of white chuna with a red 'grown-ups only' tag.",
+   "tier": "req",
+   "more": [
+    "The hydroxide ion, OH−, is an oxygen sharing one pair with a hydrogen, plus one extra electron that the oxygen took. That extra electron gives it a minus charge.",
+    {
+     "type": "molecule",
+     "title": "Hydroxide ion",
+     "formula": "OH^−",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0,
+       "valence": 7
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.1,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Oxygen keeps three pairs of its own and shares one pair with hydrogen, so 8 electrons are around it. One of them is the extra electron, so the whole ion is minus."
+    },
+    "Calcium, Ca, has 20 electrons: 2, 8, 8 and 2 left alone in the outer shell. It gives both away, and then its outer shell of 8 is full. It is left with 20 protons and 18 electrons, so it is Ca2+.",
+    {
+     "type": "atom",
+     "title": "Calcium atom and calcium ion",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "note": "20 electrons: 2, 8, 8, 2."
+      },
+      {
+       "el": "Ca",
+       "z": 20,
+       "charge": 2,
+       "note": "18 electrons: 2, 8, 8. Two more protons than electrons, so 2+."
+      }
+     ]
+    },
+    "In chuna, calcium has already given its two electrons to two OH parts. When chuna dissolves, the ions simply come apart.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Ca(OH)2 → Ca^2+ + 2 OH^−",
+       "say": "Solid chuna breaks into one Ca2+ ion and two OH− ions in water. The OH− ions make the water basic. Each side has 1 calcium, 2 oxygens and 2 hydrogens.",
+       "pic": [
+        "Ca(OH)2",
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "How red cabbage water shows acids and bases",
+   "concept": "Red cabbage water as an indicator",
    "status": "defined",
    "context": "Why does cabbage water change colour? This card is about indicators, and the pigment that does the changing.",
    "definition": "An indicator is a substance whose colour changes with how acidic or basic a liquid is. Red cabbage water is an indicator because of its purple pigment, anthocyanin.",
-   "description": "Red cabbage leaves are full of a purple pigment called anthocyanin. When you blend the leaves with water, the pigment comes out into the water. Each tiny particle of the pigment changes its shape a little when it meets an acid or a base. A particle with a different shape soaks up different colours of light. So the light that reaches your eye has a different colour, and we see a different colour. In a strong acid the water turns red. In a weak acid it turns pink. In plain water it stays purple. In a weak base it turns blue, then blue-green. In a strong base it turns green and then yellow. Turmeric is an indicator too, but it shows only two colours: yellow, or red in a base. Cabbage water shows many.",
+   "description": "An indicator is a substance whose colour changes with how acidic or basic a liquid is, and red cabbage water is one because of its purple pigment, anthocyanin. Red cabbage leaves are full of a purple pigment called anthocyanin. When you blend the leaves with water, the pigment comes out into the water. Each tiny particle of the pigment changes its shape a little when it meets an acid or a base. A particle with a different shape soaks up different colours of light. So the light that reaches your eye has a different colour, and we see a different colour. In a strong acid the water turns red. In a weak acid it turns pink. In plain water it stays purple. In a weak base it turns blue, then blue-green. In a strong base it turns green and then yellow. Turmeric is an indicator too, but it shows only two colours: yellow, or red in a base. Cabbage water shows many.",
    "examples": [
     "Lemon juice turns cabbage water pink.",
     "Cooking soda water turns cabbage water blue or blue-green.",
@@ -147,16 +516,17 @@
      "explanation": "Have long used turmeric, which turns red with soap or lime. The kumkum used in worship is made from turmeric and slaked lime, a chemical test used as a tradition."
     }
    ],
-   "art": "Seven small glasses of cabbage water in a row: red, pink, purple, blue, blue-green, green and yellow."
+   "art": "Seven small glasses of cabbage water in a row: red, pink, purple, blue, blue-green, green and yellow.",
+   "tier": "rec"
   },
   {
-   "concept": "One line from sour to soapy: the pH scale",
+   "concept": "The pH scale",
    "status": "defined",
    "context": "Is every liquid either an acid or a base? This card is about the line that runs between them.",
    "definition": "The pH scale is a line of numbers from 0 to 14. It says how acidic or basic a watery liquid is. 7 is neutral. The smaller the number, the stronger the acid. The bigger the number, the stronger the base.",
-   "description": "People used to sort liquids into two boxes: acids and alkalis. But liquids are not all equally sour or equally soapy. In 1909, a Danish chemist called Søren Sørensen, working at the Carlsberg Laboratory in Copenhagen, gave each liquid a number. He called it pH. Today we know that even plain water holds a tiny number of charged hydrogen particles, which are the acid kind. It also holds a tiny number of another kind of charged particle, which is the base kind. In plain water there are equal amounts of both. An acid adds more of the acid kind. A base adds more of the base kind. So every watery liquid has a place on the line. Lemon juice is about 2. Vinegar is about 3. Buttermilk is about 4 or 5. Milk is about 6 or 7. Pure water is 7. Cooking soda water is about 8. Soapy water is about 9 or 10. Detergent water is about 10 or 11. Red cabbage water lets you see these places as colours.",
+   "description": "The pH scale is a line of numbers from 0 to 14 that says how acidic or basic a watery liquid is. 7 is neutral, the smaller the number the stronger the acid, and the bigger the number the stronger the base. People used to sort liquids into two boxes: acids and alkalis. But liquids are not all equally sour or equally soapy. In 1909, a Danish chemist called Søren Sørensen, working at the Carlsberg Laboratory in Copenhagen, gave each liquid a number. He called it pH. Today we know that even plain water holds a tiny number of charged hydrogen particles, which are the acid kind. It also holds a tiny number of another kind of charged particle, which is the base kind. A few water particles split, in both directions at once: 2 H2O ⇌ H3O+ + OH−. The two arrows mean the change runs both ways. In plain water there are equal amounts of both. An acid adds more H3O+. A base adds more OH−. So every watery liquid has a place on the line. Lemon juice is about 2. Vinegar is about 3. Buttermilk is about 4 or 5. Milk is about 6 or 7. Pure water is 7. Cooking soda water is about 8. Soapy water is about 9 or 10. Detergent water is about 10 or 11. Red cabbage water lets you see these places as colours.",
    "examples": [
-    "Rainwater is a little acidic, about 5 to 6, because it takes in carbon dioxide from the air.",
+    "Rainwater is a little acidic, about 5 to 6, because it takes in carbon dioxide from the air. The reaction is CO2 + H2O ⇌ H2CO3, and H2CO3 is carbonic acid, a weak acid.",
     "Sea water is a little basic, about 8.",
     "Your blood stays very close to 7.4, whatever you eat."
    ],
@@ -170,17 +540,329 @@
      "explanation": "Found that the scale has limits and other ways to say acid. Some definitions, like those of Arrhenius, Bronsted and Lowry, and Lewis, cover different cases."
     }
    ],
-   "art": "A long coloured strip from red at 0 to purple at 7 to yellow at 14, with a lemon at 2, a cup of buttermilk at 4, a glass of water at 7, a box of cooking soda at 8 and a bar of soap at 10."
+   "art": "A long coloured strip from red at 0 to purple at 7 to yellow at 14, with a lemon at 2, a cup of buttermilk at 4, a glass of water at 7, a box of cooking soda at 8 and a bar of soap at 10.",
+   "tier": "rec",
+   "more": [
+    "The split of water is drawn here. Two water molecules swap a hydrogen ion, and give one H3O+ and one OH−. The arrows go both ways, so some of them join up again.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O ⇌ H3O^+ + OH^−",
+       "say": "Two water molecules become one H3O+ and one OH−. Each side has 4 hydrogens and 2 oxygens.",
+       "pic": [
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Rainwater is a little acidic because carbon dioxide from the air joins with water. The new molecule, H2CO3, is carbonic acid.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O ⇌ H2CO3",
+       "say": "One carbon dioxide and one water join to make carbonic acid. Each side has 1 carbon, 2 hydrogens and 3 oxygens.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H2CO3",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.9,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "When an acid meets a base",
    "status": "defined",
    "context": "What happens when you mix a sour thing with a soapy thing? This card is about acids and bases using each other up.",
    "definition": "When an acid and a base are mixed, they react and use each other up. This is called neutralising. The mixture moves towards neutral. Water is made, and so is a new substance called a salt.",
-   "description": "Drop lemon juice on cooking soda and it fizzes. The acid and the base react, and the bubbles are a gas called carbon dioxide. Now try it in cabbage water. Pink lemony cabbage water turns purple again when you add enough soda water. Add more soda water, and it goes on to blue and then green. So you can move a liquid along the colour line in both directions. The acid particles from the lemon join up with base particles from the soda and make water. Later units go further into this, with antacid tablets and the acid in our stomach.",
+   "description": "When an acid and a base are mixed, they react and use each other up. This is called neutralising, the mixture moves towards neutral, and water and a salt are made. Drop lemon juice on cooking soda and it fizzes. The acid and the base react, and the bubbles are a gas called carbon dioxide. Now try it in cabbage water. Pink lemony cabbage water turns purple again when you add enough soda water. Add more soda water, and it goes on to blue and then green. So you can move a liquid along the colour line in both directions. The acid particles from the lemon join up with base particles from the soda and make water: H3O+ + OH− → 2 H2O. Vinegar fizzes on cooking soda in the same way: CH3COOH + NaHCO3 → CH3COONa + H2O + CO2. The acid and the base make a salt, water and carbon dioxide. Later units go further into this, with antacid tablets and the acid in our stomach.",
    "examples": [
     "Lemon juice dripped on cooking soda fizzes for a few seconds.",
-    "Dosa and idli batter sometimes get a pinch of cooking soda. It reacts with the sour batter and makes extra bubbles of gas, so the idlis come out light."
+    "Dosa and idli batter sometimes get a pinch of cooking soda. It reacts with the sour batter and makes extra bubbles of gas, so the idlis come out light. In the batter the reaction is H3O+ + HCO3− → 2 H2O + CO2."
    ],
    "perspectives": [
     {
@@ -192,14 +874,724 @@
      "explanation": "In 1923 each independently said an acid hands a hydrogen ion to a base. This also works in liquids that are not water."
     }
    ],
-   "art": "Two glasses side by side: in the first, pink cabbage water with lemon, and in the second, the same water after soda water is added, purple with tiny bubbles."
+   "art": "Two glasses side by side: in the first, pink cabbage water with lemon, and in the second, the same water after soda water is added, purple with tiny bubbles.",
+   "tier": "rec",
+   "more": [
+    "When an acid meets a base, the H3O+ from the acid and the OH− from the base join. Together they make two water molecules, and both are neutral.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H3O^+ + OH^− → 2 H2O",
+       "say": "The hydrogen ion moves from H3O+ to OH−. Two plain water molecules are left. Each side has 4 hydrogens and 2 oxygens.",
+       "pic": [
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Vinegar and cooking soda do this too. Cooking soda is Na+ ions and HCO3− ions. The acid gives a hydrogen to HCO3−, which breaks into water and carbon dioxide gas. The Na+ ion stays in the liquid as the salt, sodium acetate.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH3COOH + NaHCO3 → CH3COONa + H2O + CO2",
+       "say": "Vinegar acid and cooking soda make a salt, water and the bubbles of carbon dioxide. Each side has 1 sodium, 3 carbons, 5 hydrogens and 5 oxygens. Na+ is the same before and after.",
+       "pic": [
+        {
+         "formula": "CH3COOH",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.3,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.3,
+           "y": 0.3
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           2
+          ],
+          [
+           4,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "formula": "CH3COO^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.3,
+           "y": 0.7,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           4,
+           5,
+           2
+          ],
+          [
+           4,
+           6,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "In idli batter the acid is H3O+ and the soda gives HCO3−. The gas makes the batter light.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H3O^+ + HCO3^− → 2 H2O + CO2",
+       "say": "The acid and the soda ion make water and carbon dioxide. Each side has 4 hydrogens, 4 oxygens and 1 carbon.",
+       "pic": [
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.1,
+           "y": 0.7,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.1,
+           "y": 0.7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Living beings that make acids",
    "status": "defined",
    "context": "Acids are not only in bottles. This card is about living beings who make acids, and how the acid helps their lives.",
    "definition": "Many living beings make acids in their bodies and use them to protect themselves, to keep their food, or to break food down.",
-   "description": "The bacteria who turn milk into curd have a problem. Many other microbes want to eat the same milk. So curd bacteria eat the milk sugar and give out lactic acid. The milk turns sour and thick. Many of the microbes that would spoil milk grow badly in sour milk, so the curd bacteria keep the milk for themselves. That is also why curd keeps longer than milk. Weaver ants, the orange-red ants who build nests of leaves in mango trees, must guard their nests against much bigger animals. They bite, and then they squirt formic acid into the bite. It stings, so the attacker goes away. Formic acid is named after ants: formica is the Latin word for ant. Your own stomach makes a strong acid too. It helps break down food and kills many germs that you swallow.",
+   "description": "Many living beings make acids in their bodies and use them to protect themselves, to keep their food, or to break food down. The bacteria who turn milk into curd have a problem. Many other microbes want to eat the same milk. So curd bacteria eat the milk sugar, lactose, and give out lactic acid: C12H22O11 + H2O → 4 C3H6O3. One lactose and one water make four lactic acid particles. The milk turns sour and thick. Many of the microbes that would spoil milk grow badly in sour milk, so the curd bacteria keep the milk for themselves. That is also why curd keeps longer than milk. Weaver ants, the orange-red ants who build nests of leaves in mango trees, must guard their nests against much bigger animals. They bite, and then they squirt formic acid, HCOOH, into the bite. It stings, so the attacker goes away. Formic acid is named after ants: formica is the Latin word for ant. Your own stomach makes a strong acid too, hydrochloric acid, HCl. It helps break down food and kills many germs that you swallow.",
    "examples": [
     "Curd set overnight in a warm kitchen is more sour than curd set for a few hours.",
     "A weaver ant's bite stings because of the formic acid squirted into it.",
@@ -215,14 +1607,226 @@
      "explanation": "Bacteria that turn milk to curd make lactic acid. The sour acid keeps harmful microbes out, so the curd keeps."
     }
    ],
-   "art": "Three panels: a bowl of curd with tiny rod-shaped bacteria drawn large beside the bowl, a weaver ant on a mango leaf nest, and a simple outline of a child with the stomach shaded."
+   "art": "Three panels: a bowl of curd with tiny rod-shaped bacteria drawn large beside the bowl, a weaver ant on a mango leaf nest, and a simple outline of a child with the stomach shaded.",
+   "tier": "rec",
+   "more": [
+    "Curd bacteria turn the milk sugar, lactose, into lactic acid. Lactose is too big to draw here, with 45 atoms, so the equation is in symbols. Lactic acid is drawn below.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C12H22O11 + H2O → 4 C3H6O3",
+       "say": "One lactose and one water make four lactic acid molecules. Each side has 12 carbons, 24 hydrogens and 12 oxygens."
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Lactic acid, the sour of curd",
+     "formula": "C3H6O3",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -1.2
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.8,
+       "y": 2.1
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.4,
+       "y": -1.2
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 3.4,
+       "y": 0.7
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.4,
+       "y": 0.3
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       4,
+       6,
+       1
+      ],
+      [
+       6,
+       7,
+       1
+      ],
+      [
+       4,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       2
+      ],
+      [
+       8,
+       10,
+       1
+      ],
+      [
+       10,
+       11,
+       1
+      ]
+     ],
+     "say": "Carbon shares four pairs, oxygen two and hydrogen one. The OH end at the right gives away its hydrogen ion, which makes it an acid."
+    },
+    "The weaver ant's formic acid, HCOOH, is a small molecule. Carbon shares two pairs with one oxygen and one pair with each of the other atoms.",
+    {
+     "type": "molecule",
+     "title": "Formic acid",
+     "formula": "HCOOH",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0.9,
+       "y": 0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.9,
+       "y": 1.2
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       2
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ]
+     ],
+     "say": "The right-hand OH is the part that can hand over a hydrogen ion, which is why it is an acid."
+    },
+    "Your stomach's acid is the same HCl that was drawn in the first card. It hands its hydrogen ion to water in the same way."
+   ]
   },
   {
    "concept": "Why red cabbage is purple",
    "status": "idea",
    "context": "Red cabbage plants do not make their purple pigment for our experiments. This card is about what the pigment may do for the cabbage plant.",
    "definition": "Scientists think the purple anthocyanin pigments help protect a plant's leaves from strong sunlight and from cold. They are still studying exactly how.",
-   "description": "Green cabbage and red cabbage are the same kind of plant. Red cabbage makes a lot of anthocyanin. Many plants make more of these pigments when they are in bright sun or cold weather. The pigment sits near the surface of the leaf and seems to work like a light shade. It soaks up some of the strongest light before it reaches the parts of the leaf that make food. It may also help the leaf cope with cold. Anthocyanins also colour many fruits and flowers, such as jamun and black grapes. Those bright colours help call birds and insects. Scientists agree that anthocyanins do several jobs, and they still argue about which job matters most for each plant.",
+   "description": "Scientists think the purple anthocyanin pigments help protect a plant's leaves from strong sunlight and from cold, and they are still studying exactly how. Green cabbage and red cabbage are the same kind of plant. Red cabbage makes a lot of anthocyanin. Many plants make more of these pigments when they are in bright sun or cold weather. The pigment sits near the surface of the leaf and seems to work like a light shade. It soaks up some of the strongest light before it reaches the parts of the leaf that make food. It may also help the leaf cope with cold. Anthocyanins also colour many fruits and flowers, such as jamun and black grapes. Those bright colours help call birds and insects. Scientists agree that anthocyanins do several jobs, and they still argue about which job matters most for each plant.",
    "examples": [
     "Young mango leaves are often reddish-brown before they turn green. Scientists think the red pigment shades the soft new leaf.",
     "Jamun fruit stains your tongue purple with anthocyanin."
@@ -234,10 +1838,11 @@
     },
     {
      "who": "Other ideas",
-     "explanation": "The colour may warn off insects, attract helpers, or act as antioxidant. Scientists have not settled which job matters most."
+     "explanation": "The colour may warn off insects, attract helpers, or act as an antioxidant. Scientists have not settled which job matters most."
     }
    ],
-   "art": "A red cabbage plant in a field in bright winter sun, with a zoomed-in circle showing a purple layer at the top of a leaf."
+   "art": "A red cabbage plant in a field in bright winter sun, with a zoomed-in circle showing a purple layer at the top of a leaf.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -363,7 +1968,7 @@
    "A kadai of cabbage turning from purple to blue, with greenish edges, and the old man frowning over it with a spoon.",
    "Steel plates of rice, rasam and blue-green poriyal, and a woman squeezing a lemon that leaves pink spots on the blue cabbage.",
    "A girl pouring dark purple cabbage water through a tea strainer into a jug, her mother holding the mixie jar.",
-   "A row of clear glasses on a sunny windowsill, from pink through purple to blue-green, with a lemon at one end and a bar of soap at the other.",
+   "A row of seven clear glasses on a sunny windowsill, filled with liquid that shifts from pink through purple to blue-green, left to right. A cut lemon sits beside the pink glass. A bar of soap sits beside the blue-green glass.",
    "The old man writing in a worn recipe notebook while the girl and boy look over his shoulder."
   ]
  },
@@ -393,23 +1998,43 @@
       },
       {
        "f": "Vinegar",
-       "b": "Sour (acid). Cabbage water turns pink."
+       "b": "Sour (acid). Cabbage water turns pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tamarind water",
-       "b": "Sour (acid). Cabbage water turns pink."
+       "b": "Sour (acid). Cabbage water turns pink.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd",
-       "b": "Sour (acid). Cabbage water turns pink-purple."
+       "b": "Sour (acid). Cabbage water turns pink-purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buttermilk",
-       "b": "Sour (acid), a weak one. Cabbage water turns pink-purple."
+       "b": "Sour (acid), a weak one. Cabbage water turns pink-purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato juice",
-       "b": "Sour (acid). Cabbage water turns pinkish."
+       "b": "Sour (acid). Cabbage water turns pinkish.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Amla juice",
@@ -429,43 +2054,83 @@
       },
       {
        "f": "Detergent powder in water",
-       "b": "Soapy (base). Cabbage water turns green."
+       "b": "Soapy (base). Cabbage water turns green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking soda in water",
-       "b": "Soapy (base), a weak one. Cabbage water turns blue."
+       "b": "Soapy (base), a weak one. Cabbage water turns blue.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing soda in water",
-       "b": "Soapy (base). Cabbage water turns green."
+       "b": "Soapy (base). Cabbage water turns green.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chuna (lime paste)",
-       "b": "Soapy (base), a strong one. Grown-ups only: it burns."
+       "b": "Soapy (base), a strong one. Grown-ups only: it burns.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toilet cleaner",
-       "b": "Sour (acid): many are a strong acid. Grown-ups only: it burns."
+       "b": "Sour (acid): many are a strong acid. Grown-ups only: it burns.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plain water",
-       "b": "Neutral. Cabbage water stays purple."
+       "b": "Neutral. Cabbage water stays purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar water",
-       "b": "Neutral. Cabbage water stays purple."
+       "b": "Neutral. Cabbage water stays purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt water",
-       "b": "Neutral. Salty is not sour. Cabbage water stays purple."
+       "b": "Neutral. Salty is not sour. Cabbage water stays purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk",
-       "b": "Neutral. Milk is almost neutral, only a tiny bit acidic. Cabbage water stays purple or lilac."
+       "b": "Neutral. Milk is almost neutral, only a tiny bit acidic. Cabbage water stays purple or lilac.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rainwater",
-       "b": "Sour (acid), but only just. Rainwater takes in carbon dioxide from the air. Cabbage water turns pale pink-purple."
+       "b": "Sour (acid), but only just. Rainwater takes in carbon dioxide from the air. Cabbage water turns pale pink-purple.",
+       "img": {
+        "src": "media/cards/acids-and-bases-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -910,7 +2575,8 @@
      "kid": "Look along your line of glasses. Say what you think, what you saw, and why.",
      "parent": "This is called claim, evidence and reasoning. A strong answer sounds like this: 'Sour things are acids. Lemon and vinegar turned the water pink. Soap and soda turned it green, so they are bases. Buttermilk was only a bit pink, so it is only a bit acidic.' Then colour the strip in the record."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cabbage Colour Line: where does each kitchen liquid sit?\": 3 big red cabbage leaves, mixie, clear glasses or small clear plastic cups, test liquids: lemon juice, plain water, teaspoon, crayons or colour pencils in pink. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1027,7 +2693,7 @@
        "Buttermilk has no acid in it at all"
       ],
       "a": 0,
-      "why": "Each spoon of soda water uses up some acid. The lemon glass needed more spoons, so it had more acid. Buttermilk does have some acid, which is why it turned pink at all, but less than lemon juice."
+      "why": "Each spoon of soda water uses up some acid: H3O+ + HCO3− → 2 H2O + CO2. The water and carbon dioxide are what is made. The lemon glass needed more spoons, so it had more acid. Buttermilk does have some acid, which is why it turned pink at all, but less than lemon juice."
      }
     },
     {
@@ -1038,7 +2704,8 @@
      "kid": "Look at your tally marks. Tell your grown-up what you found.",
      "parent": "A strong answer: 'Lemon juice has more acid than buttermilk. The lemon glass took six spoons to turn purple and the buttermilk took one. The soda water uses up the acid, so more acid needs more soda.'"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lemon or Buttermilk: which needs more soda water to turn purple again?\": 2 big red cabbage leaves, mixie, 3 clear glasses, 1 teaspoon of lemon juice and 1 teaspoon of buttermilk, weak soda water: a quarter teaspoon of cooking soda stirred into half a cup of water, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1165,7 +2832,7 @@
        "The curd bacteria made the acid while they ate the milk sugar"
       ],
       "a": 2,
-      "why": "Curd bacteria eat the sugar in milk and give out lactic acid. That turns milk into sour curd. The katori and the cabbage water were the same for all three, so they cannot explain the difference."
+      "why": "Curd bacteria eat the sugar in milk and give out lactic acid: C12H22O11 + H2O → 4 C3H6O3. That turns milk into sour curd. The katori and the cabbage water were the same for all three, so they cannot explain the difference."
      }
     },
     {
@@ -1176,7 +2843,8 @@
      "kid": "Think about it, then tell your grown-up what you think.",
      "parent": "A good answer: the acid keeps many other microbes away, so the curd bacteria keep the milk for themselves. It is also why curd stays good longer than milk."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Milk to Curd: does the colour change as the curd sets?\": boiled milk, teaspoon of curd from the last batch, 2 small katoris with lids or plates, 2 big red cabbage leaves, mixie, 3 clear glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1256,7 +2924,8 @@
      ],
      "parent": "Write down their questions. The Cabbage Colour Line test will answer many of them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Purple Surprise: make cabbage water\": 2 big red cabbage leaves, mixie, 2 clear glasses and half a lemon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1333,7 +3002,8 @@
       "why": "An unknown liquid could be a strong acid or base that burns. Only a grown-up should handle it. Tasting even a drop of a strong acid or base can burn the mouth."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sour or Slippery? A safe taste and touch test\": small pieces of foods: a slice of lemon, bowl of soapy water made with bath soap, bowl of plain water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1414,7 +3084,8 @@
       "why": "An acid and a base react together. Cooking soda is a base, so it reacted with the lemon's acid and made carbon dioxide bubbles. Salt and sugar are neutral, so there was nothing to react with. All three were equally dry."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fizz Test: lemon on cooking soda\": steel plate, half a teaspoon of cooking soda, half a lemon, pinch of salt and a pinch of sugar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1489,7 +3160,8 @@
       "why": "Strong acids burn. Weak acids, like the ones in lemon and curd, are safe to eat. How strong an acid is matters more than its name."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen and Bathroom Hunt: sour, soapy, neutral or never touch\": sheet of paper divided into four boxes: Sour, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1601,7 +3273,8 @@
       "why": "A faint pink means a weak acid, close to neutral. Bright pink would mean a stronger acid, and blue or green would mean a base."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Your Own Cabbage Test Strips\": 3 big red cabbage leaves, mixie, white kitchen towel, steel plate or tray, cotton buds or a clean matchstick, lemon juice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1684,7 +3357,8 @@
       "why": "Green is further towards the base end than blue, so you need more base. Lemon juice would move it back towards pink. A little plain water mostly makes the colour paler."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Rainbow in Six Glasses\": red cabbage water, 6 clear glasses and a white sheet of paper, lemon juice, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1759,7 +3433,8 @@
       "why": "Beetroot gets its red from a different pigment that does not change colour much with acids and bases. Red cabbage, grapes and butterfly pea have anthocyanin pigments, which do change."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find a Colour Changer Without Cabbage\": things, little hot water and a small bowl, lemon juice and cooking soda water, clear glasses and white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1786,6 +3461,54 @@
    "mins": 9,
    "why": "A plain explanation for children of what acids and bases are, with everyday examples and the pH scale.",
    "check": "Id, title and channel confirmed through YouTube's public oEmbed lookup. A search listing gave the length as about 9 minutes. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Properties of acids and bases | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "028VyNbK2bY",
+   "mins": 7,
+   "why": "You see how sour acids and slippery bases behave, and how to tell them apart.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "The pH scale | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "qCDSfihEhno",
+   "mins": 8,
+   "why": "You see the pH line from 0 to 14 and where everyday liquids sit on it.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Neutralization Reaction | Middle School Science",
+   "channel": "Khan Academy India - English",
+   "youtube": "sra__tR7QZE",
+   "mins": 6,
+   "why": "You see an acid and a base use each other up, as in neutralising with an antacid.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Intro to acids and bases | Chemistry",
+   "channel": "Khan Academy",
+   "youtube": "ja7p_tzTTEA",
+   "mins": 12,
+   "why": "You see what acids and bases do in water, with the hydrogen ions and the equations written out.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Litmus solution (Natural indicator) | Acids, bases, and salts | Chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "uwfSiFlqt10",
+   "mins": 10,
+   "why": "You see how a natural indicator changes colour in an acid and in a base, like cabbage water.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
+  },
+  {
+   "title": "Baking soda | Acids, bases, and salts | Chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "UHRIptTczTI",
+   "mins": 8,
+   "why": "You see what cooking soda is and how it fizzes when it meets an acid.",
+   "check": "Khan Academy video; YouTube's own oEmbed page confirms the title and channel. The description was not read. Length from the search listing."
   }
  ],
  "quiz": [
@@ -1897,7 +3620,7 @@
     "It turns purple, then blue"
    ],
    "a": 2,
-   "why": "The base uses up the acid, so the colour moves back to purple, then on to blue as more base is added.",
+   "why": "The base uses up the acid: H3O+ + OH− → 2 H2O. So the colour moves back to purple, then on to blue as more base is added.",
    "outcome": 4,
    "how": "e2"
   },
@@ -2516,13 +4239,14 @@
  ],
  "applications": [
   "Cooks add lemon, tamarind or curd to give food a sour taste and to help it keep.",
-  "Cooking soda reacts with the sour in batter and makes gas bubbles, so bajji, dhokla and some idlis come out light.",
+  "Cooking soda reacts with the acid in batter and makes carbon dioxide bubbles, as in H3O+ + HCO3− → 2 H2O + CO2. That is why bajji, dhokla and some idlis come out light.",
   "Soap and detergent are bases that help lift grease and dirt off skin and clothes.",
   "Farmers test the pH of their soil, because many crops grow best in soil that is close to neutral.",
   "Water works test drinking water's pH to keep it safe and to stop pipes from rusting.",
   "Swimming pools are checked with indicators every day so the water does not sting eyes.",
   "Doctors measure the pH of blood, because the body must keep it close to 7.4.",
-  "Pickles stay good for months because their acid and salt stop many microbes from growing."
+  "Pickles stay good for months because their acid and salt stop many microbes from growing.",
+  "An antacid tablet for a sour stomach is a weak base that neutralises extra stomach acid. For example, Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O: the base and the acid make a salt and water."
  ],
  "spotted": [
   {

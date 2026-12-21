@@ -46,7 +46,8 @@
     }
    ],
    "art": "Three small pictures: an Indian sage holding a pinch of dust, a Greek thinker pointing at a cut apple, and Dalton's wooden balls on a table.",
-   "context": "This card gives the starting picture, the atom with no parts, which the rest of the lesson takes apart."
+   "context": "This card gives the starting picture, the atom with no parts, which the rest of the lesson takes apart.",
+   "tier": "req"
   },
   {
    "concept": "A rubbed comb picks up paper, which shows that matter holds electric charge",
@@ -60,7 +61,8 @@
    "perspectives": [],
    "one_view": "The two kinds of charge and how they act on each other are measured facts. The open part, what charge is, is said in the card.",
    "art": "A comb held above scraps of paper that are jumping up to it, with small plus and minus signs on comb and paper.",
-   "context": "This card gives the everyday clue that atoms are not plain balls: there is electric charge inside matter."
+   "context": "This card gives the everyday clue that atoms are not plain balls: there is electric charge inside matter.",
+   "tier": "opt"
   },
   {
    "concept": "J. J. Thomson found the electron, a piece far lighter than any atom",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "The electron's charge and mass have been measured many times in many ways, so one view is given.",
    "art": "A glass tube with a thin glowing beam curving downward between two plates, and a zoom circle showing tiny dots labelled 'electrons'.",
-   "context": "This card tells how the first part of the atom was found."
+   "context": "This card tells how the first part of the atom was found.",
+   "tier": "req"
   },
   {
    "concept": "Thomson's guess: the electrons sit in a soft ball of positive charge",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "Two drawings side by side: a bun with raisins labelled 'Thomson', and a ball with a ring round it labelled 'Nagaoka'.",
-   "context": "This card gives the first two pictures of the inside of an atom, and shows that a model is a guess to be tested."
+   "context": "This card gives the first two pictures of the inside of an atom, and shows that a model is a guess to be tested.",
+   "tier": "opt"
   },
   {
    "concept": "The test: fire tiny fast particles at a very thin sheet of gold",
@@ -112,7 +116,8 @@
    "perspectives": [],
    "one_view": "This card describes how a test was done, which is a matter of record.",
    "art": "A small box sending a thin stream of dots at a sheet of gold foil, with a curved screen round it and two people watching in a dark room.",
-   "context": "This card explains the gold foil test before giving its result."
+   "context": "This card explains the gold foil test before giving its result.",
+   "tier": "req"
   },
   {
    "concept": "A few particles bounced straight back, so the atom has a tiny, heavy centre",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The result has been repeated with many metals and is the base of all later work on the atom.",
    "art": "Many straight arrows passing through a row of atoms, with one arrow turning sharply back from a small dot at the centre of one atom.",
-   "context": "This card gives the surprise result of the gold foil test and what it showed."
+   "context": "This card gives the surprise result of the gold foil test and what it showed.",
+   "tier": "req"
   },
   {
    "concept": "How small the nucleus is, and how heavy",
@@ -140,7 +146,8 @@
    "perspectives": [],
    "one_view": "The sizes come from many scattering tests since 1911 and are agreed. What the space outside the nucleus is like is the next card's question.",
    "art": "A cricket ground seen from above with one mustard seed on the pitch, labelled 'nucleus', and the whole ground lightly shaded and labelled 'where the electron is'.",
-   "context": "This card gives a scale a child can picture for the size and weight of the nucleus."
+   "context": "This card gives a scale a child can picture for the size and weight of the nucleus.",
+   "tier": "rec"
   },
   {
    "concept": "Is an atom 'mostly empty space'? It depends what you mean by empty",
@@ -162,7 +169,8 @@
     }
    ],
    "art": "A hand resting on a table with a zoom circle showing two fuzzy clouds, one from the hand and one from the table, pressing against each other without mixing.",
-   "context": "This card looks honestly at the common saying that atoms are mostly empty space."
+   "context": "This card looks honestly at the common saying that atoms are mostly empty space.",
+   "tier": "opt"
   },
   {
    "concept": "The nucleus holds protons, and the number of protons names the element",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "That the proton number fixes the element is measured for all 118 known elements.",
    "art": "Four nuclei in a row with 1, 6, 8 and 79 red balls, labelled hydrogen, carbon, oxygen and gold.",
-   "context": "This card says what is in the nucleus and why it decides what kind of atom it is."
+   "context": "This card says what is in the nucleus and why it decides what kind of atom it is.",
+   "tier": "req"
   },
   {
    "concept": "Neutrons: the particles with no charge that were missing from the count",
@@ -191,7 +200,8 @@
    "perspectives": [],
    "one_view": "The neutron has been measured directly since 1932 and is used every day in science and industry.",
    "art": "Three carbon nuclei with 6 red balls each and 6, 7 and 8 grey balls, labelled as three isotopes of carbon.",
-   "context": "This card completes the list of the three parts of an atom and explains isotopes."
+   "context": "This card completes the list of the three parts of an atom and explains isotopes.",
+   "tier": "rec"
   },
   {
    "concept": "Protons repel each other, so something stronger must hold the nucleus together",
@@ -205,7 +215,8 @@
    "perspectives": [],
    "one_view": "The strong force is measured in many experiments. Why nature has just these forces is an open question, raised later.",
    "art": "A nucleus with small outward arrows between red protons, and thicker inward arrows binding all the balls together.",
-   "context": "This card answers why a nucleus full of positive charges does not fly apart."
+   "context": "This card answers why a nucleus full of positive charges does not fly apart.",
+   "tier": "opt"
   },
   {
    "concept": "The planet picture had a flaw, and Niels Bohr mended it with fixed energy levels",
@@ -227,7 +238,8 @@
     }
    ],
    "art": "A ladder beside a nucleus with an electron dropping from the third rung to the second and a wavy yellow arrow of light coming out.",
-   "context": "This card explains why the planet drawing could not be right as it stood, and what Bohr changed."
+   "context": "This card explains why the planet drawing could not be right as it stood, and what Bohr changed.",
+   "tier": "opt"
   },
   {
    "concept": "An electron in an atom is better pictured as a cloud than as a ball on a track",
@@ -253,7 +265,8 @@
     }
    ],
    "art": "Two drawings: on the left a nucleus with balls on neat rings, crossed lightly and labelled 'simple model', and on the right a fuzzy shaded cloud round a dot, labelled 'cloud model'.",
-   "context": "This card replaces the planet picture with the cloud picture, and shows that scientists still argue about what the cloud means."
+   "context": "This card replaces the planet picture with the cloud picture, and shows that scientists still argue about what the cloud means.",
+   "tier": "req"
   },
   {
    "concept": "Why atoms take up room: no two electrons in an atom can be in the same state",
@@ -267,7 +280,8 @@
    "perspectives": [],
    "one_view": "The exclusion rule is confirmed by the whole of chemistry and by direct tests. Why nature has this rule is a deeper question that physics describes but does not fully explain.",
    "art": "An atom drawn as a small hall with rows of seats round a stage, the front rows full of electrons and new electrons taking seats farther back.",
-   "context": "This card explains why electrons stack in levels, which is why atoms have size."
+   "context": "This card explains why electrons stack in levels, which is why atoms have size.",
+   "tier": "opt"
   },
   {
    "concept": "The outermost electrons are the part of an atom that meets the world",
@@ -281,7 +295,8 @@
    "perspectives": [],
    "one_view": "That the outer electrons decide how atoms behave with each other is the measured base of chemistry.",
    "art": "Two atoms drawn as clouds just touching at their edges, with their small nuclei far apart in the middles.",
-   "context": "This card shows which part of the atom does the everyday work."
+   "context": "This card shows which part of the atom does the everyday work.",
+   "tier": "req"
   },
   {
    "concept": "Some nuclei are unstable and change on their own: radioactivity",
@@ -296,7 +311,8 @@
    "perspectives": [],
    "one_view": "Radioactivity is measured and well understood in how it behaves. The one open point, why a given nucleus changes at one moment and not another, is raised in the open questions.",
    "art": "A large nucleus throwing out a small cluster of two red and two grey balls, with the nucleus labelled before and after with different names.",
-   "context": "This card says what radioactivity is and who found it, as safe general knowledge."
+   "context": "This card says what radioactivity is and who found it, as safe general knowledge.",
+   "tier": "rec"
   },
   {
    "concept": "Radioactive atoms are used as clocks, medicines and a source of heat, always with care",
@@ -319,7 +335,8 @@
     }
    ],
    "art": "Three small pictures: an old pot with a clock face above it, a hospital scanner, and the yellow-and-black radiation warning sign.",
-   "context": "This card gives the main uses of radioactivity and the one safety rule a child needs."
+   "context": "This card gives the main uses of radioactivity and the one safety rule a child needs.",
+   "tier": "rec"
   },
   {
    "concept": "Protons and neutrons have parts too, called quarks",
@@ -333,7 +350,8 @@
    "perspectives": [],
    "one_view": "Quarks inside protons and neutrons are confirmed by many experiments since 1968. Whether quarks have parts is an open question, given in a later card.",
    "art": "A proton drawn as a soft ball with three small dots inside, two labelled 'up' and one labelled 'down', joined by springy lines.",
-   "context": "This card goes one level deeper than the three parts of the atom."
+   "context": "This card goes one level deeper than the three parts of the atom.",
+   "tier": "opt"
   },
   {
    "concept": "Where an atom's mass comes from, and why nobody can yet say what matter finally is",
@@ -359,7 +377,8 @@
     }
    ],
    "art": "A balance with three tiny quark dots on one pan and a much heavier proton on the other, and a label on the gap: 'the rest is energy'.",
-   "context": "This card shows where the science of matter runs out, and invites the child to wonder what matter is."
+   "context": "This card shows where the science of matter runs out, and invites the child to wonder what matter is.",
+   "tier": "opt"
   },
   {
    "concept": "Every particle has an opposite twin, called antimatter",
@@ -373,7 +392,8 @@
    "perspectives": [],
    "one_view": "Positrons are made and used every day in hospitals and laboratories. Nobody knows why the universe holds so much matter and so little antimatter. It is listed with the open questions.",
    "art": "An electron and a positron drawn as a blue dot and a red dot meeting, with two wavy arrows of light flying off in opposite directions.",
-   "context": "This card adds a strange but well-tested fact about the particles in atoms."
+   "context": "This card adds a strange but well-tested fact about the particles in atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a smallest part? Nobody knows if electrons and quarks are made of anything",
@@ -399,7 +419,8 @@
     }
    ],
    "art": "A set of nested boxes labelled atom, nucleus, proton, quark, with the last box closed and a question mark on its lid.",
-   "context": "This card ends the ladder with the question the whole story raises: does the cutting ever stop?"
+   "context": "This card ends the ladder with the question the whole story raises: does the cutting ever stop?",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -692,67 +713,67 @@
    "term": "atom",
    "meaning": "The smallest piece of an element that is still that element. Atoms are far too small to see, and they are made of even smaller parts.",
    "example": "A gold ring is made of gold atoms. About ten million atoms side by side would make a line one millimetre long.",
-   "art": "A gold ring zoomed in step by step until a tiny round shape is seen."
+   "art": "A gold ring on a cloth zoomed in step by step. Three circles in a row each show a closer view: the ring, the metal surface and finally a tiny round shape. Arrows join the circles. Label: atom."
   },
   {
    "term": "element",
    "meaning": "A kind of matter made of only one kind of atom, such as gold, iron or oxygen.",
    "example": "A copper wire is the element copper. Every atom in it has the same number of protons.",
-   "art": "A copper wire next to a row of identical atom dots."
+   "art": "A shiny copper wire lying on a table, with a row of identical round atom dots drawn beneath it in a line. All dots are the same colour and size. A label reads element: copper."
   },
   {
    "term": "particle",
    "meaning": "A very small piece of matter, such as an atom or one of the parts inside an atom.",
    "example": "A grain of smoke is made of many particles. An electron is a particle far smaller than an atom.",
-   "art": "A spray of tiny dots flying out from a bright point."
+   "art": "A bright point with a spray of tiny dots flying out from it in all directions. Short streaks behind each dot show their motion. A label reads particle. Plain dark background."
   },
   {
    "term": "electric charge",
    "meaning": "A property of matter that comes in two kinds, called positive and negative. Scientists can measure charge exactly. What charge finally is, nobody can yet say.",
    "example": "A plastic comb rubbed on dry hair gains charge, and it can lift small bits of paper.",
-   "art": "A comb near bits of paper with a few bits jumping up to it."
+   "art": "A plastic comb held near a few small bits of paper on a table. Some of the bits are jumping up to stick to the comb, with small arrows showing the pull. Label: electric charge."
   },
   {
    "term": "positive",
    "meaning": "One of the two kinds of electric charge. Protons carry it.",
    "example": "The name positive was chosen by Benjamin Franklin in the 1700s. It could just as well have been the other way round.",
-   "art": "A circle with a plus sign inside it."
+   "art": "A single large circle with a bold plus sign inside it, drawn in red. A label under the circle reads positive. Plain white background, nothing else."
   },
   {
    "term": "negative",
    "meaning": "The other kind of electric charge. Electrons carry it.",
    "example": "A comb rubbed on dry hair picks up electrons from the hair, so the comb becomes negative.",
-   "art": "A circle with a minus sign inside it."
+   "art": "A single large circle with a bold minus sign inside it, drawn in blue. A label under the circle reads negative. Plain white background, nothing else."
   },
   {
    "term": "attract",
    "meaning": "To pull towards. Opposite charges attract each other.",
    "example": "A positive and a negative charge pull together, like two opposite ends of a pair of magnets.",
-   "art": "Two circles, one plus and one minus, with arrows pointing at each other."
+   "art": "Two circles, a red one marked plus on the left and a blue one marked minus on the right, with arrows between them pointing at each other. Label: attract."
   },
   {
    "term": "repel",
    "meaning": "To push away. Charges of the same kind repel each other.",
    "example": "Two strips of tape pulled off a table in the same way push each other apart.",
-   "art": "Two circles with plus signs and arrows pointing apart."
+   "art": "Two red circles marked with plus signs, side by side, with arrows pointing apart from each other. A pair of tape strips hangs beside them, pushing apart. Label: repel."
   },
   {
    "term": "electron",
    "meaning": "A very light particle with negative electric charge, found outside the nucleus of an atom.",
    "example": "It takes about 1,800 electrons to weigh as much as the lightest atom. The charge that you move to a comb by rubbing is made of electrons.",
-   "art": "A tiny dot with a minus sign, next to a much larger ball."
+   "art": "A tiny dot with a minus sign drawn beside a much larger ball marked with a nucleus. A scale shows the dot is far smaller, around one eighteen-hundredth of the lightest atom. Label: electron."
   },
   {
    "term": "mass",
    "meaning": "How much matter a thing has. We use the word for how hard a thing is to speed up or slow down.",
    "example": "A full steel tumbler has more mass than an empty one, so it is harder to push along a table.",
-   "art": "An empty tumbler and a full tumbler on a pair of scales."
+   "art": "A balance scale with an empty steel tumbler on one pan and a full steel tumbler of water on the other. The full one sits lower. Label: mass."
   },
   {
    "term": "gravity",
    "meaning": "The pull that every bit of matter has on every other bit of matter. Scientists can measure how gravity acts very exactly. Nobody yet knows what gravity is at its deepest level.",
    "example": "A mango falls to the ground because the Earth and the mango pull on each other. Gravity is far too weak to matter between single atoms.",
-   "art": "A mango falling from a tree with arrows between the mango and the Earth."
+   "art": "A mango falling from a mango tree towards the Earth below. Two arrows between the mango and the Earth show the pull both ways, the Earth's arrow drawn tiny. Label: gravity."
   },
   {
    "term": "model",
@@ -764,49 +785,49 @@
    "term": "plum pudding model",
    "meaning": "J. J. Thomson's guess that an atom is a soft ball of positive charge with electrons dotted through it, like raisins in a bun.",
    "example": "A raisin bun has dough all through it and raisins scattered in the dough. Thomson's atom was soft all the way through.",
-   "art": "A round bun with raisins, labelled as an atom."
+   "art": "A round bun like a soft ball with raisins dotted through it, drawn as a cut-away. A caption beside it labels the dough as positive charge and the raisins as electrons. Label: plum pudding model."
   },
   {
    "term": "radioactive",
    "meaning": "Describes an atom of an unstable kind. Sooner or later it throws out a particle or a ray and becomes a different kind of atom.",
    "example": "Uranium is radioactive. The tiny fast particles that Rutherford used came from a radioactive material.",
-   "art": "A large atom with a small particle flying out of it."
+   "art": "A large unstable atom with a small particle flying out from it, with a streak behind. A radiation warning sign is not shown. A label reads radioactive. The atom is drawn with many dots in its middle."
   },
   {
    "term": "gold foil test",
    "meaning": "The test in which fast particles were fired at a very thin sheet of gold, to find what is inside an atom.",
    "example": "Nearly all the particles went straight through. A few bounced back, which showed that the atom has a tiny heavy centre.",
-   "art": "A thin gold sheet with a stream of dots passing through and a few bouncing back."
+   "art": "A thin gold foil sheet in the middle. A stream of tiny dots comes from the left, most going straight through, and a few bounce back sharply. A small source box on the left. Label: gold foil test."
   },
   {
    "term": "nucleus",
    "meaning": "The tiny, heavy, positively charged centre of an atom. It holds protons and neutrons.",
    "example": "If an atom were as wide as your room, its nucleus would be a speck about as thin as a hair.",
-   "art": "A small bright dot at the middle of a big faint cloud."
+   "art": "A small bright dot at the middle of a big faint cloud, drawn as a circle. The dot is very tiny compared to the cloud, and a thin line points to it. Label: nucleus."
   },
   {
    "term": "proton",
    "meaning": "A particle in the nucleus with one positive charge. The number of protons decides which element an atom is.",
    "example": "An atom with six protons is always carbon. An atom with eight is always oxygen.",
-   "art": "A small ball with a plus sign inside a nucleus."
+   "art": "A nucleus drawn as a cluster of balls, with one small ball marked with a plus sign highlighted in red. A line points to it. Label: proton, with a plus sign."
   },
   {
    "term": "neutron",
    "meaning": "A particle in the nucleus with no electric charge. It weighs about the same as a proton.",
    "example": "A helium nucleus has two protons and two neutrons, which is why it weighs about as much as four protons.",
-   "art": "A small ball with no sign next to two balls with plus signs."
+   "art": "A small plain ball with no sign drawn next to two small balls marked with plus signs. Labels: neutron on the plain ball and proton on the plus balls. They touch each other."
   },
   {
    "term": "isotope",
    "meaning": "One of the kinds of atom of one element. They have the same number of protons and different numbers of neutrons.",
    "example": "Most carbon atoms have six neutrons, a few have seven, and a very few have eight. All of them are carbon.",
-   "art": "Three carbon nuclei with the same protons and different neutrons."
+   "art": "Three carbon nuclei side by side, each with six plus-marked proton balls, but with six, seven and eight plain neutron balls. Labels: carbon with 6, 7 and 8 neutrons. Caption: isotope."
   },
   {
    "term": "strong force",
    "meaning": "The attraction that holds the protons and neutrons of a nucleus together. It is much stronger than the push between protons, and it acts only across a nucleus.",
    "example": "Two magnets with like ends together push apart. The strong force holds protons together against a push like that.",
-   "art": "Protons in a nucleus with short arrows pulling them together."
+   "art": "Several plus-marked protons packed together in a nucleus. Short arrows pull them in towards each other, and small arrows between like charges push apart. Label: strong force."
   },
   {
    "term": "energy",
@@ -818,13 +839,13 @@
    "term": "energy level",
    "meaning": "One of the fixed amounts of energy that an electron in an atom can have. It is like a step of a ladder, with nothing between the steps.",
    "example": "Hot sodium gives out yellow light. The colour is the size of one step in the sodium atom.",
-   "art": "A ladder of four steps with a glowing arrow from the top step to a lower one."
+   "art": "A ladder of four steps with nothing between the steps. A glowing arrow goes from the top step down to a lower one, with a small wave of yellow light given out. Label: energy level."
   },
   {
    "term": "electron cloud",
    "meaning": "A map of where an electron is likely to be found around a nucleus. It is thick where finding the electron is likely and thin where it is unlikely.",
    "example": "A map that shows where a street dog is most often found tells you where to look, and not where she is this minute.",
-   "art": "A fuzzy shaded ball, thick near the middle and thin at the edge."
+   "art": "A fuzzy shaded ball, thick and dark near the middle and thin and pale at the edge, with a small dot at the centre for the nucleus. Label: electron cloud."
   },
   {
    "term": "exclusion principle",
@@ -836,37 +857,37 @@
    "term": "boson",
    "meaning": "A kind of particle that can crowd into one state with any number of others. Light is made of bosons. The name honours Satyendra Nath Bose.",
    "example": "Any number of particles of light can share one state, unlike electrons.",
-   "art": "Many small particles stacked in one place."
+   "art": "Many small particles of light drawn as little glowing balls all stacked together in one place in a bowl-shaped space. Label: bosons, with a small bright arrow. Plain background."
   },
   {
    "term": "ion",
    "meaning": "An atom that has lost or gained one or more electrons, so that it carries an electric charge. It is still the same element, because its protons have not changed.",
    "example": "When salt dissolves in water, its atoms are in the form of ions.",
-   "art": "An atom with one electron flying off, labelled with a plus sign."
+   "art": "An atom drawn as a nucleus with a ring of electrons, and one electron flying off to the right with a streak. A plus sign sits above the atom. Label: ion."
   },
   {
    "term": "radioactivity",
    "meaning": "The change of an unstable nucleus into a different nucleus, in which it throws out particles or rays.",
    "example": "Henri Becquerel noticed in 1896 that uranium fogs a wrapped photographic plate. Marie Curie gave this its name.",
-   "art": "A wrapped photographic plate with a dark patch beside a lump of rock."
+   "art": "A wrapped photographic plate in black paper lying on a table with a dark patch on it, beside a lump of uranium rock. Short rays come from the rock. Label: radioactivity."
   },
   {
    "term": "half-life",
    "meaning": "The time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life.",
    "example": "A radioactive kind of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive.",
-   "art": "A pile of dots that halves in each of three steps."
+   "art": "A pile of dots at the left, halving in three steps to the right: eight dots, four dots, two dots, each pile with the lost dots shown as faint outlines. Label: half-life."
   },
   {
    "term": "radiation warning sign",
    "meaning": "A sign with three black blades on a yellow ground. It means radioactive material. Keep away, and tell a grown-up.",
    "example": "Hospitals and laboratories use the sign on doors and boxes that hold radioactive material.",
-   "art": "A yellow sign with three black blades round a dot."
+   "art": "A yellow square sign with three black blades arranged round a black dot at the centre, hung on a laboratory door. Label: radiation warning sign. Plain background."
   },
   {
    "term": "quark",
    "meaning": "A particle that protons and neutrons are made of. Each proton and each neutron holds three.",
    "example": "A proton holds two 'up' quarks and one 'down' quark. A neutron holds one up and two down.",
-   "art": "A proton shown as a ball with three small dots inside."
+   "art": "A proton drawn as a large ball with three small dots inside it. Two dots are marked up and one is marked down. A label reads quark on one of the dots."
   },
   {
    "term": "matter",
@@ -878,19 +899,19 @@
    "term": "field",
    "meaning": "Something that fills a region of space and can push or pull on things in it. Many physicists think of a particle as a small ripple in a field.",
    "example": "A magnet's pull spreads round it. You can see it when iron filings line up near the magnet.",
-   "art": "Iron filings in curved lines round a magnet."
+   "art": "A bar magnet on a sheet of paper with iron filings lined up in curved lines round it, looping from one end to the other. Label: field. Nothing else on the table."
   },
   {
    "term": "antimatter",
    "meaning": "Matter made of particles that match ordinary particles in mass but have the opposite charge.",
    "example": "A positron is the antimatter twin of an electron. When the two meet, both vanish and light comes out.",
-   "art": "An electron and a positron meeting in a flash of light."
+   "art": "A small blue electron and a small red positron moving towards each other from left and right, meeting in a bright flash of light in the middle. Labels: electron, positron."
   },
   {
    "term": "positron",
    "meaning": "The antimatter twin of the electron. It has the same mass and a positive charge.",
    "example": "A PET scan in a hospital uses a safe, tiny amount of a substance that gives off positrons.",
-   "art": "A small ball with a plus sign next to a small ball with a minus sign."
+   "art": "A small ball with a plus sign drawn next to a small ball with a minus sign, the same size, touching. Labels: positron and electron. A PET scan machine is drawn small beside them."
   },
   {
    "term": "fundamental particle",
@@ -902,13 +923,13 @@
    "term": "evidence",
    "meaning": "Something we can see, measure or test that helps to show whether an idea is right or wrong.",
    "example": "The way marbles bounce is evidence for the shape of the hidden object under the board.",
-   "art": "A magnifying glass over a pencil drawing of a hidden shape."
+   "art": "A flat board with a hidden shape under it, drawn as dotted lines. Marbles roll from the left and bounce off in different directions. A magnifying glass over a pencil sketch of the shape sits beside it. Label: evidence."
   },
   {
    "term": "scatter",
    "meaning": "To send in many directions after a hit. Scientists study how a beam of particles scatters to learn what it hit.",
    "example": "The few particles that bounced straight back from the gold foil told Rutherford that the nucleus is heavy.",
-   "art": "A stream of dots hitting a target and spreading out in several directions."
+   "art": "A stream of dots coming from the left and hitting a small target in the middle. The dots spread out in several directions after the hit, with arrows. Label: scatter."
   }
  ],
  "experiments": [
@@ -1119,7 +1140,8 @@
      "think": "If the object had been a shape with a hole in it, how many more rolls would you have needed?"
     }
    ],
-   "backup": "If you have no marbles, use whole dry chana or small rubber balls. If the marbles stick under the board, raise it on thicker books. If the board bends and touches the object, use a stiffer board."
+   "backup": "If you have no marbles, use whole dry chana or small rubber balls. If the marbles stick under the board, raise it on thicker books. If the board bends and touches the object, use a stiffer board.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Shape: what is under the board?\": large stiff board or tray, 4 books or wooden blocks, one secret object with flat sides, 6 marbles, large sheet of paper, ruler and a pencil, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1263,7 +1285,8 @@
      "think": "If rubbing can move charge, where must charge be before rubbing?"
     }
    ],
-   "backup": "On a damp day, rub a balloon on dry hair and hold it near the paper bits. Or do the tape test only. If nothing works, write 'no effect today' as a real result, and try again on a drier day."
+   "backup": "On a damp day, rub a balloon on dry hair and hold it near the paper bits. Or do the tape test only. If nothing works, write 'no effect today' as a real result, and try again on a drier day.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rubbed things: can you move electric charge, and are there two kinds?\": plastic comb or a plastic ruler, about 20 tiny bits of tissue or paper, roll of clear sticky tape, smooth table, balloon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1594,7 +1617,8 @@
      "parent": "Physicists argue about the word 'empty'. Most of the mass sits in the nucleus. The rest of the atom holds the electron cloud and its electric charge. This is why a hand rests on a table and does not sink into it.",
      "think": "If the nucleus is so small, what does your hand touch when it touches a table?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An atom as wide as your room: how big is the nucleus?\": measuring tape or a ruler, paper and a pencil, phone or a calculator, one hair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1689,7 +1713,8 @@
      "parent": "Most dots should be close to the cross. If yours are all over the place, tap again with a steadier aim. For an electron, scientists disagree about whether there is a hidden exact place. This activity cannot settle that, because here the spread comes from a wobbly hand.",
      "think": "If you could see only the cloud and not the dots one by one, what would you still know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A dot cloud: a map of likely places, not a path\": sheet of paper, blunt pencil, ruler, compass or a round steel lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1787,7 +1812,8 @@
      "parent": "There is no single right answer. Let the child think. You may ask: what would you do if you were the one left out?",
      "think": "Is there someone in your own life who did a lot of work and did not get thanked?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Give the credit: a thank-you card for someone who was left out\": explanation cards in this lesson, sheet of paper or card and a pencil, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1955,7 +1981,8 @@
      "parent": "This is the point of the project. The world's variety comes from number and arrangement of the same few particles. If you miss a day, do two steps in one sitting. Days 1 to 3 can be done in any order.",
      "think": "If everything is built from the same three particles, what makes a spoon different from a crow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The kitchen table of elements: find ten elements at home\": large sheet of paper or the back of a calendar, pencil and coloured pencils, notebook, magnet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2063,7 +2090,8 @@
     "Make a bent wall like a tunnel, so that light cannot slip past the sides.",
     "Use a thick dark cloth with a layer of cardboard, so that a soft wall holds a hard one."
    ],
-   "your_turn": "Design your own wall from what you have at home. Test it three times and write the thickness. What does your wall stop well, and what could still get past it? Do you think any wall could stop everything?"
+   "your_turn": "Design your own wall from what you have at home. Test it three times and write the thickness. What does your wall stop well, and what could still get past it? Do you think any wall could stop everything?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A shield for a beam: how thin can you make a wall that hides a torch?\": torch or a phone with a torch, sheets of newspaper, ruler, tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

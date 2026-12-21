@@ -79,6 +79,10 @@
   "src": "media/img/sci.motion.swings-and-pendulums.L3/intro.webp",
   "credit": "Mschel, Public domain, via Wikimedia Commons"
  },
+ "roots.0": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.motion.swings-and-pendulums.L3/setup.a1.0.webp",
   "drawn": true
@@ -193,6 +197,10 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.motion.swings-and-pendulums.L3/setup.p1.1.webp",
+  "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.motion.swings-and-pendulums.L3/story.0.webp",
   "drawn": true
  },
  "summary": {

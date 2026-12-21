@@ -57,7 +57,7 @@
    "term": "Nystagmus",
    "meaning": "Fast flicking of the eyes from side to side that happens by itself. It happens after spinning, because the brain thinks the head is still turning.",
    "example": "A grown-up can see your eyes flick for a few seconds after you stop spinning.",
-   "art": "A close-up of two eyes with small arrows beside them, flicking left and then slowly drifting right."
+   "art": "Close-up of two eyes. Beside them, arrows show a quick flick to the left, then a slow drift to the right, repeated. Wavy dizzy lines above the head. Label: nystagmus."
   },
   {
    "term": "Body sensors",
@@ -111,7 +111,7 @@
    "term": "Core temperature",
    "meaning": "The heat of the deep parts of your body. It is kept close to 37 degrees Celsius, whether the day is hot or cold.",
    "example": "A thermometer under your tongue reads close to your core temperature.",
-   "art": "A body outline with a warm glowing centre and cooler edges, and a thermometer reading about 37."
+   "art": "A body outline with a warm glowing red centre and cooler blue edges. Beside it a thermometer reading 37 degrees Celsius. Labels: core, cooler edges."
   },
   {
    "term": "Feedback loop",
@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A girl standing upright with three labelled lines from her eyes, her inner ears and her feet joining at her brain, and a fourth line going down to her leg muscles.",
-   "context": "This card explains why balance is not one sense in one place, but three sources of information that the brain mixes."
+   "context": "This card explains why balance is not one sense in one place, but three sources of information that the brain mixes.",
+   "tier": "req"
   },
   {
    "concept": "What happens when one member of the team is taken away",
@@ -177,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "Four small pictures of a child standing: eyes open on floor, eyes shut on floor, eyes open on blanket, eyes shut on blanket, with the wobble drawn as a bigger and bigger shake.",
-   "context": "This card explains the result of the Balance Team test, where you take one sense away at a time."
+   "context": "This card explains the result of the Balance Team test, where you take one sense away at a time.",
+   "tier": "req"
   },
   {
    "concept": "The head-turn reflex: how your eyes stay on target",
@@ -191,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A head turning to the left with the eyes turning to the right and a dotted line showing the eyes staying locked on a distant lamp.",
-   "context": "This card explains the result of the Shake the Head or Shake the Page test."
+   "context": "This card explains the result of the Shake the Head or Shake the Page test.",
+   "tier": "req"
   },
   {
    "concept": "Moving rooms and moving trains: when the senses disagree",
@@ -205,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A toddler standing in a room whose walls are drawn sliding forward, with the toddler leaning backwards and the floor drawn firm and still.",
-   "context": "This card explains the train illusion, and how disagreement between senses can make you feel moved or sick."
+   "context": "This card explains the train illusion, and how disagreement between senses can make you feel moved or sick.",
+   "tier": "rec"
   },
   {
    "concept": "A fingertip that steadies a whole body",
@@ -219,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "A girl on tiptoe in a dark room with one fingertip on a wall, a tiny arrow for the touch and a thick arrow for her weight, labelled much smaller.",
-   "context": "This card explains the Fingertip test and why light touch steadies you."
+   "context": "This card explains the Fingertip test and why light touch steadies you.",
+   "tier": "rec"
   },
   {
    "concept": "Ear crystals that wander",
@@ -233,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a canal with a few white crystals rolling along it, and a doctor's hands gently tilting a patient's head.",
-   "context": "This card is about what goes wrong when ear crystals leave their pouch."
+   "context": "This card is about what goes wrong when ear crystals leave their pouch.",
+   "tier": "opt"
   },
   {
    "concept": "Warm and cold gates in the skin",
@@ -247,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "Three nerve endings with gates drawn as small doors: one opening for a hot cup and a chilli, one for an ice cube and a mint leaf, one for a mustard seed.",
-   "context": "This card explains how mint and chilli fool the skin, and where warm and cold are sensed."
+   "context": "This card explains how mint and chilli fool the skin, and where warm and cold are sensed.",
+   "tier": "req"
   },
   {
    "concept": "More skin, more warmth",
@@ -261,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "A fingertip and a whole hand dipped in two bowls of the same warm water, with a thermometer showing the same reading and a bigger red bar beside the whole hand.",
-   "context": "This card explains the Warm Hand test, where the same water feels different on a finger and on a whole hand."
+   "context": "This card explains the Warm Hand test, where the same water feels different on a finger and on a whole hand.",
+   "tier": "opt"
   },
   {
    "concept": "Keeping warm and cool: sensing is half of a loop",
@@ -275,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four boxes joined by arrows: skin sensors, brain thermostat, sweating or shivering, body temperature, with a child fanning herself in the middle.",
-   "context": "This card explains how the body uses its sense of temperature to keep itself near 37 degrees."
+   "context": "This card explains how the body uses its sense of temperature to keep itself near 37 degrees.",
+   "tier": "req"
   },
   {
    "concept": "Two kinds of pain, and why rubbing helps",
@@ -289,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "A leg with a stubbed toe and two arrows going up it, a fast sharp one arriving at the brain first and a slow thick one arriving later.",
-   "context": "This card explains why a hurt has a sharp part and a throbbing part, and why rubbing helps."
+   "context": "This card explains why a hurt has a sharp part and a throbbing part, and why rubbing helps.",
+   "tier": "rec"
   },
   {
    "concept": "Pain changes with attention and with the situation",
@@ -303,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "A child running in a game with a scraped knee she has not noticed, and a second picture of the same child crying when she looks at the scrape.",
-   "context": "This card explains why the Ice in the Palm test can give different answers when you think about different things."
+   "context": "This card explains why the Ice in the Palm test can give different answers when you think about different things.",
+   "tier": "rec"
   },
   {
    "concept": "Is pain a sense, or something the brain makes?",
@@ -325,7 +336,8 @@
     }
    ],
    "art": "Two pictures side by side: a nerve ending sending a signal up a nerve to a brain, and the same brain with thought bubbles of fear, memory and attention feeding into the pain.",
-   "context": "This card is about a question scientists still argue about: whether pain is a sense like sight, or something the brain builds."
+   "context": "This card is about a question scientists still argue about: whether pain is a sense like sight, or something the brain builds.",
+   "tier": "opt"
   },
   {
    "concept": "Senses that look inward: your own heartbeat",
@@ -339,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "A child sitting quietly with her eyes closed and a hand on her knee, and a glowing heart in her chest with a few small beats drawn around it.",
-   "context": "This card explains the Count Your Own Heartbeat activity and the senses that look inward."
+   "context": "This card explains the Count Your Own Heartbeat activity and the senses that look inward.",
+   "tier": "opt"
   },
   {
    "concept": "Flies steer with tiny clubs",
@@ -353,7 +366,8 @@
    ],
    "perspectives": [],
    "art": "A large crane fly from the side with a circle around one tiny club, and an enlarged picture of the club swinging up and down with a small sideways arrow when the body turns.",
-   "context": "This card is about a balance sense in flies that works like the canals in your ear."
+   "context": "This card is about a balance sense in flies that works like the canals in your ear.",
+   "tier": "rec"
   },
   {
    "concept": "Heat pits, and the same gate tuned differently",
@@ -367,7 +381,8 @@
    ],
    "perspectives": [],
    "art": "A pit viper's head with a small pit between her eye and her nostril, a warm mouse glowing red in front of her, and a dotted cone showing the field of the pit.",
-   "context": "This card is about snakes and bats that sense heat, and how their gates relate to the ones in your own skin."
+   "context": "This card is about snakes and bats that sense heat, and how their gates relate to the ones in your own skin.",
+   "tier": "rec"
   },
   {
    "concept": "Ear stones that keep a diary",
@@ -381,7 +396,8 @@
    ],
    "perspectives": [],
    "art": "A fish drawn with a magnified circle at the back of her head showing an ear stone with growth rings like a cut tree, and a scientist's hand holding a microscope slide.",
-   "context": "This card is about how fish use the same balance idea as you, and how their ear stones record their lives."
+   "context": "This card is about how fish use the same balance idea as you, and how their ear stones record their lives.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -552,7 +568,7 @@
    "A dark passage beside the courtyard lit only by a phone torch, with an older woman standing frozen at the kitchen door with one hand on the frame.",
    "A classroom in which children stand heel to toe with eyes shut, one child touching the wall with a fingertip and a kitchen scale on a shelf nearby.",
    "An older woman walking along a lime-washed wall with one fingertip on it, and a girl holding the torch behind her.",
-   "The same grandmother walking beside the river steps in the morning, holding a stick so lightly that only its rubber foot touches the road."
+   "PERSON: An older woman walking by the river steps in the morning, holding a walking stick so lightly that only its rubber foot touches the road. Ghats, a few flowers and sunlight."
   ]
  },
  "games": [
@@ -1081,7 +1097,8 @@
      "art": "The same girl on the blanket with her eyes shut, a grown-up with a hand ready near her shoulder.",
      "caption": "5. Test D: eyes shut, standing on the blanket."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balance Team: what happens when a helper is taken away?\": clear space on a carpet or a mat, thick blanket or quilt, phone with a stopwatch, grown-up who stands right beside the child as a spotter, sheet of paper and a pencil, clean scarf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1246,7 +1263,8 @@
      "art": "A girl holding her head still while a grown-up shakes the page side to side, the print drawn smeared.",
      "caption": "4. Test 3: your head is still, the page shakes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake the Head or Shake the Page?\": newspaper or a book with large print, six lines of print with eight words each, six small slips of paper numbered 1, chair, phone with a stopwatch, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1404,7 +1422,8 @@
      "art": "The child dropping the cube into a bowl and pointing to a number on the scale.",
      "caption": "4. Drop the cube at 20 seconds and give the ache from 0 to 10."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice in the Palm: does thinking about something else change the ache?\": 4 ice cubes of the same size, 4 thin cotton cloths or handkerchiefs, small bowl, phone with a stopwatch, sheet of paper with a line drawn from 0, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1504,7 +1523,8 @@
      },
      "context": "In this step, you swap places and think about which sense gave the wrong message."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Under the Spinning Umbrella: does the world turn you?\": large umbrella with a pattern or stripes on the inside, steady chair without wheels, grown-up, sticky paper dots or a marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1621,7 +1641,8 @@
      },
      "context": "In this step, you explain how such a light touch can help."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fingertip Lighter than a Tomato\": digital kitchen scale that reads in grams, steady table or counter about as high as your child's hip, small tomato, phone with a stopwatch, grown-up who stands beside the child as a spotter, mat or carpet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1728,7 +1749,8 @@
      },
      "context": "In this step, you compare the scores and explain the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warm Hand, Whole Hand: is the same water warmer on more skin?\": two bowls big enough, lukewarm water, kitchen thermometer, towel, phone with a stopwatch, sheet of paper with a line from 0. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1836,7 +1858,8 @@
      },
      "context": "In this step, you compare the counts and explain the result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count Your Own Heartbeat\": phone with a stopwatch, chair, paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1958,7 +1981,8 @@
      },
      "context": "In this step, you measure again and explain what cooled the water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Matka Magic: how does sweat cool you?\": two identical steel tumblers or two identical glass jars, clean cotton cloth, warm water, thermometer that reads between 30 and 45 degrees: a kitchen thermometer, table fan, phone with a timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2074,7 +2098,8 @@
      },
      "context": "In this step, you compare your score with luck and think about what it means."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Pit Viper: find the warm cup with your eyes shut\": three identical steel tumblers, warm water, room-temperature tap water, tea towel, scarf or a sleep mask, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2185,7 +2210,8 @@
      },
      "context": "This is the last day of the Family Balance Lab. You find averages and draw the pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Family Balance Lab: three days, eight people\": blanket, sheet of paper ruled into a table with a row, pencil and a ruler, sturdy chair or a counter. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2273,7 +2299,8 @@
      "parent": "Hold your child's hand if they feel unsteady. The aim is to see which helpers the path supports.",
      "context": "In this step, you test the path with the lights off."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Night Path for Paati: help a grandparent walk safely in the dark\": paper and pencils, torch or a low night light, strips of rough cloth or cloth tape, cardboard and sticky tape, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2359,7 +2386,8 @@
      "context": "In this step, you improve the cloak by changing one thing and testing again."
     }
    ],
-   "safety": "A grown-up fills the tumblers and tests the warm one with the inside of the wrist, as for a baby's bath. The warm water must never be hotter than 40 degrees Celsius. A grown-up cuts the foil and cloth with the scissors. The pit viper never touches the tumblers."
+   "safety": "A grown-up fills the tumblers and tests the warm one with the inside of the wrist, as for a baby's bath. The warm water must never be hotter than 40 degrees Celsius. A grown-up cuts the foil and cloth with the scissors. The pit viper never touches the tumblers.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Heat Cloak: hide a warm tumbler from a pit viper\": three identical steel tumblers, warm water, aluminium foil, sticky tape and scissors, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

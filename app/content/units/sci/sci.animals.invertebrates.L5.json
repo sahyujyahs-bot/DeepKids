@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A page with six labelled circles: sponges, cnidarians, molluscs, arthropods, echinoderms and chordates, each with two or three small animals inside.",
-   "definition": "A phylum is a very large group of animals who share the same basic body layout, because they all come from the same ancestors."
+   "definition": "A phylum is a very large group of animals who share the same basic body layout, because they all come from the same ancestors.",
+   "tier": "req"
   },
   {
    "concept": "Sponges: a body of cells with no mouth, gut, muscles or nerve cells",
@@ -169,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "A vase-shaped sponge cut open to show canals, with small arrows entering through the side wall and one large arrow leaving at the top.",
-   "definition": "A sponge is an animal whose body is a wall of cells around water canals. Water flows in through many small pores and out through one or a few large openings."
+   "definition": "A sponge is an animal whose body is a wall of cells around water canals. Water flows in through many small pores and out through one or a few large openings.",
+   "tier": "req"
   },
   {
    "concept": "How a sponge acts as one body without nerve cells",
@@ -190,7 +192,8 @@
      "explanation": "Nobody has traced the whole path of the signal from the first cell to the last. Scientists also do not agree on whether the ancestors of sponges once had nerve cells and lost them."
     }
    ],
-   "art": "A tube sponge shown three times in a row: relaxed, squeezed thin with strings of mucus leaving the surface, and relaxed again."
+   "art": "A tube sponge shown three times in a row: relaxed, squeezed thin with strings of mucus leaving the surface, and relaxed again.",
+   "tier": "opt"
   },
   {
    "concept": "Cnidarians: two layers, one opening and stinging cells",
@@ -203,7 +206,8 @@
    ],
    "perspectives": [],
    "art": "A jellyfish tentacle touching a tiny shrimp, with a zoom-in circle showing a capsule firing a thread into the shrimp.",
-   "definition": "A cnidarian is an animal with a soft body built in two layers, one opening that serves as both mouth and exit, and stinging cells."
+   "definition": "A cnidarian is an animal with a soft body built in two layers, one opening that serves as both mouth and exit, and stinging cells.",
+   "tier": "req"
   },
   {
    "concept": "Corals: tiny animals who build reefs",
@@ -216,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "A piece of coral with a zoom-in showing a single polyp sitting in a stony cup, with small green dots inside the polyp's body.",
-   "definition": "A coral is a colony of small cnidarians called polyps. Each polyp builds a cup of limestone under their body, and the cups of many generations make a reef."
+   "definition": "A coral is a colony of small cnidarians called polyps. Each polyp builds a cup of limestone under their body, and the cups of many generations make a reef.",
+   "tier": "rec"
   },
   {
    "concept": "Molluscs: a soft body, a mantle, a foot and a toothed ribbon",
@@ -229,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "A snail, a mussel and an octopus in a row, each with the mantle shaded in one colour and the foot in another.",
-   "definition": "A mollusc is an animal with a soft body that is not divided into segments, covered by a fold of skin called the mantle. Most molluscs have a muscular foot, a shell and a radula."
+   "definition": "A mollusc is an animal with a soft body that is not divided into segments, covered by a fold of skin called the mantle. Most molluscs have a muscular foot, a shell and a radula.",
+   "tier": "req"
   },
   {
    "concept": "Arthropods: armour, segments and jointed limbs",
@@ -242,7 +248,8 @@
    ],
    "perspectives": [],
    "art": "A prawn seen from the side with each kind of limb drawn in a different colour: feelers, jaws, walking legs, paddles and tail fan.",
-   "definition": "An arthropod is an animal with a hard outer skeleton, a body made of segments, and limbs that bend at joints."
+   "definition": "An arthropod is an animal with a hard outer skeleton, a body made of segments, and limbs that bend at joints.",
+   "tier": "req"
   },
   {
    "concept": "Echinoderms: five parts and feet that work by water power",
@@ -255,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "A starfish turned over to show rows of tube feet, with a zoom-in of one tube foot and the bulb that squeezes water into it.",
-   "definition": "An echinoderm is a sea animal whose adult body is arranged in five matching parts, with chalky plates in the skin and many small tube feet worked by water pressure."
+   "definition": "An echinoderm is a sea animal whose adult body is arranged in five matching parts, with chalky plates in the skin and many small tube feet worked by water pressure.",
+   "tier": "rec"
   },
   {
    "concept": "A starfish is a closer relative of yours than a crab is",
@@ -268,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A simple branching tree with sponges at the lowest branch, then cnidarians, then a fork: one side holding molluscs and arthropods, the other holding echinoderms and a child.",
-   "definition": "Echinoderms and animals with backbones belong to the same large branch of the animal family tree. Molluscs and arthropods belong to another branch."
+   "definition": "Echinoderms and animals with backbones belong to the same large branch of the animal family tree. Molluscs and arthropods belong to another branch.",
+   "tier": "opt"
   },
   {
    "concept": "Five ways to carry messages: none, a net, a ring, a chain of knots, and a brain with eight arm cords",
@@ -281,7 +290,8 @@
    ],
    "perspectives": [],
    "art": "Five small body outlines in a row, a sponge, a jellyfish, a starfish, an ant and an octopus, each with the nerve cells drawn in red.",
-   "definition": "A nervous system is all the nerve cells of an animal and the way they are joined. The five phyla in this lesson arrange it in five ways."
+   "definition": "A nervous system is all the nerve cells of an animal and the way they are joined. The five phyla in this lesson arrange it in five ways.",
+   "tier": "opt"
   },
   {
    "concept": "The octopus: a mollusc who gave up the shell",
@@ -294,7 +304,8 @@
    ],
    "perspectives": [],
    "art": "An octopus drawn in side view with the mantle, funnel, eye, beak and arms labelled, and a small nautilus in a coiled shell beside her.",
-   "definition": "An octopus is a cephalopod, a mollusc with eight arms around the mouth, no shell and a large brain."
+   "definition": "An octopus is a cephalopod, a mollusc with eight arms around the mouth, no shell and a large brain.",
+   "tier": "rec"
   },
   {
    "concept": "Three hearts and blue blood",
@@ -307,7 +318,8 @@
    ],
    "perspectives": [],
    "art": "A simple loop diagram: body, two small hearts, two gills, one large heart, and back to the body, with the blood drawn pale before the gills and blue after them.",
-   "definition": "An octopus has two gill hearts, each of which pushes blood through one gill, and one main heart, which pushes the blood from the gills around the body."
+   "definition": "An octopus has two gill hearts, each of which pushes blood through one gill, and one main heart, which pushes the blood from the gills around the body.",
+   "tier": "rec"
   },
   {
    "concept": "Clever arms: most of an octopus's nerve cells are outside her brain",
@@ -320,7 +332,8 @@
    ],
    "perspectives": [],
    "art": "An octopus arm drawn large and cut away to show a cord down the middle with a small knot beside each sucker, and a much thinner line running back to the brain.",
-   "definition": "A common octopus has about 500 million nerve cells. About two thirds of them are in the eight arms, in a nerve cord that runs down each arm."
+   "definition": "A common octopus has about 500 million nerve cells. About two thirds of them are in the eight arms, in a nerve cord that runs down each arm.",
+   "tier": "opt"
   },
   {
    "concept": "Suckers that taste by touch",
@@ -333,7 +346,8 @@
    ],
    "perspectives": [],
    "art": "An octopus arm inside a rock crack touching a small crab, with a zoom-in of one sucker showing two kinds of small cells in its skin.",
-   "definition": "The skin of an octopus sucker has cells that sense touch and other cells that sense chemicals on whatever the sucker touches."
+   "definition": "The skin of an octopus sucker has cells that sense touch and other cells that sense chemicals on whatever the sucker touches.",
+   "tier": "opt"
   },
   {
    "concept": "Who is in charge, the brain or the arms?",
@@ -358,7 +372,8 @@
      "explanation": "If so much sensing and deciding happens in each arm, an octopus might not have one single stream of experience as a human seems to have. She might have several that work together. Nobody knows how to test this yet."
     }
    ],
-   "art": "An octopus with one arm in a clear plastic maze, her eye turned towards the arm, and three other arms each busy with something else."
+   "art": "An octopus with one arm in a clear plastic maze, her eye turned towards the arm, and three other arms each busy with something else.",
+   "tier": "opt"
   },
   {
    "concept": "Where animals came from: single cells who stayed together",
@@ -379,7 +394,8 @@
      "explanation": "The likeness may be only skin deep. A 2019 study led by Shunsuke Sogabe found that the genes switched on in sponge collar cells are not especially like those of choanoflagellates. The first animal cells may have been cells that could change freely from one type to another."
     }
    ],
-   "art": "A single cell with a collar and a thread on the left, a small ball of the same cells in the middle, and a sponge wall lined with collar cells on the right."
+   "art": "A single cell with a collar and a thread on the left, a small ball of the same cells in the middle, and a sponge wall lined with collar cells on the right.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1179,7 +1195,8 @@
      "parent": "After your child has answered, explain. The boss can see the whole plate but is not touching it. The hand is touching it but has no view of it. Way 1 uses only the boss's knowledge and pays for it with many slow orders. Way 3 uses both. An octopus works more like Way 3. Her eyes and brain choose where to send an arm, and the arm's own nerve cord works out the bending, while the suckers tell food from stone. Be honest about the limits of the model. Your child's hand is not an octopus arm, and its moves were still worked out in your child's own brain and backbone. The test shows only why sharing the work is quicker. If Way 2 beat Way 3 on your plate, the plate was small enough to search quickly without help. Say so, and ask what would happen on a plate the size of a room.",
      "think": "Your eyes were shut, yet your fingers knew a coin from a chana at once. How did they know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Boss or Hand? The blind reach test\": big steel plate or tray, chana, one-rupee coin, dupatta or towel, timer, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1340,7 +1357,8 @@
      "parent": "After your child has answered, explain. A filter stops only what is bigger than its gaps. Milk is cloudy because of droplets of fat and grains of protein, and the droplets are a few thousandths of a millimetre across. Bacteria are about that size as well. A sponge's collar cells have a ring of tiny fingers, and the gaps between the fingers are far smaller than the gaps in any cloth, so they catch what passed all your filters. The fine filter also clogs, as your cloth did. A sponge clears the dirt with slime and a slow squeeze.",
      "think": "Your four-layer filter was slow and clogged. A sponge filters all day for years. What would a sponge need that your cloth does not have?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sea Soup: what can a filter catch?\": clear tumblers or glass jars, water, dry tea leaves, turmeric powder, milk, tea strainer, clean white cotton handkerchief or a piece of old cotton cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1476,7 +1494,8 @@
      "parent": "After the walk, explain. Each gill heart pushes blood through the fine tubes of one gill. The blood comes out slow, as the water came out of the cotton. The main heart then gives it a fresh push to the whole body. A fish has one heart for both jobs, so a fish's blood reaches the body with little push left. Your heart has two halves that do these two jobs, the right half for the lungs and the left half for the body. An octopus and a human solved the same problem in two separate ways.",
      "think": "Your heart is one organ with two pumps in it. An octopus has three separate hearts. What might be good or bad about each?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow Sieve: why does an octopus have a heart at each gill?\": funnel, cotton wool, steel tumbler of water, bowl or bucket, timer, three chairs or cushions. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1562,7 +1581,8 @@
      "parent": "Do not explain yet. The explanations and the Boss or Hand test come next. Keep the question about the octopus and the snail open.",
      "think": "An octopus is in the snail's group. A snail has a tiny brain. So how did the octopus come to be so clever?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fifteen Animals, Five Groups\": small slips of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1650,7 +1670,8 @@
      "parent": "For a true scale, a human would need 8,600 beans for every 50 of the octopus. The point here is where the cells are, not how many.",
      "think": "If you had to draw where 'you' are in your body, where would you draw it? Where would an octopus draw it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fifty Beans: where are an octopus's nerve cells?\": plain paper, pencil, chana or other dry beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1734,7 +1755,8 @@
      "parent": "After your child answers, explain. Your fingertip has cells that sense touch, pressure and warmth, but none that sense sugar or salt. Your tongue has both kinds. In 2020, Lena van Giesen's team found both kinds in the skin of an octopus's suckers. So an arm in a dark crack can sense that it has touched a crab.",
      "think": "If your fingers could taste, what would you know about a mango before you ever lifted it to your mouth?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel or Taste? What a fingertip can and cannot tell\": steel tumblers, sugar, salt, spoon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1817,7 +1839,8 @@
      },
      "parent": "In the real capsule the pressure is already stored, and a touch on a tiny trigger hair opens the lid. The real thread is far thinner than a hair and is used only once. Our model is slower, bigger, squeezed from outside, and can be used again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Inside-Out Thread: a model of a stinging cell\": soft empty plastic bottle, balloon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1896,7 +1919,8 @@
      "parent": "After your child answers, explain. The plate carried the message. Each of you felt its pull and tilt and adjusted. A starfish's tube feet are all joined to one body. When some feet pull the body one way, the others feel that pull and step the same way. A ring of nerves and a nerve in each arm help to settle which arm leads. Scientists are still working out how much is done by the nerves and how much by the pull of the body.",
      "think": "Where else do many workers move together with nobody giving orders?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Many Feet, No Boss: carry a plate together without a word\": steel plate, lemon or a small ball, chair, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2009,7 +2033,8 @@
      ],
      "parent": "Most city families find living arthropods, perhaps a snail, and only pictures of the other three. That result is the finding. Sponges, cnidarians and echinoderms live in water, nearly all of them in the sea, and only arthropods and some molluscs have spread widely over land."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Groups Field Book: who can you find in four days?\": notebook, pencil and colour pencils, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2120,7 +2145,8 @@
      "parent": "From 2009, Cecilia Laschi and her team in Pisa in Italy built a soft robot arm of silicone, copied from an octopus arm. Cables and springs inside it did the work of muscles. Because the arm was soft, its own body did part of the work that a computer would otherwise have to plan.",
      "think": "A hard robot hand must be told exactly where its fingers are. Why might a soft arm need fewer orders?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Soft Gripper: lift things with no hard fingers\": pencil, soft things: a sock, balloons, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

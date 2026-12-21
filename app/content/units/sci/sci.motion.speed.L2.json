@@ -83,7 +83,8 @@
     "Rain falls faster than a feather floats down."
    ],
    "perspectives": [],
-   "art": "A snail and a child's cycle side by side at a start line drawn with chalk, both facing a finish line 1 metre away."
+   "art": "A snail and a child's cycle side by side at a start line drawn with chalk, both facing a finish line 1 metre away.",
+   "tier": "req"
   },
   {
    "concept": "Two fair ways to find the faster one",
@@ -97,7 +98,8 @@
     "A school sports day race is judged by who reaches the finish ribbon first."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: on the left, two children crossing the same finish line one after the other; on the right, two children frozen after 4 claps, one further from the start line."
+   "art": "Two pictures side by side: on the left, two children crossing the same finish line one after the other; on the right, two children frozen after 4 claps, one further from the start line.",
+   "tier": "req"
   },
   {
    "concept": "How fast you walk: step length and how often you step",
@@ -111,7 +113,8 @@
     "A paddler in a boat race pulls long strokes in time with the others. Short, splashy strokes push the boat a shorter way."
    ],
    "perspectives": [],
-   "art": "Two footprint trails of the same length: one with 16 tiny footprints and one with 6 ordinary footprints, with a clap count written beside each."
+   "art": "Two footprint trails of the same length: one with 16 tiny footprints and one with 6 ordinary footprints, with a clap count written beside each.",
+   "tier": "rec"
   },
   {
    "concept": "A head start, and how long the race is",
@@ -125,7 +128,8 @@
     "In a relay race, a team with a slow runner can still win if the others make up the gap."
    ],
    "perspectives": [],
-   "art": "A hallway seen from above, with a slow walker ahead and a child behind, a near finish line marked by a slipper and a far one marked by a cushion."
+   "art": "A hallway seen from above, with a slow walker ahead and a child behind, a near finish line marked by a slipper and a far one marked by a cushion.",
+   "tier": "rec"
   },
   {
    "concept": "Speed is always compared with something",
@@ -139,7 +143,8 @@
     "Two cars driving side by side at the same speed look still to each other."
    ],
    "perspectives": [],
-   "art": "A girl sitting in a train looking at her sister beside her, while outside the window a platform rushes past."
+   "art": "A girl sitting in a train looking at her sister beside her, while outside the window a platform rushes past.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings choose their speed",
@@ -161,7 +166,8 @@
      "explanation": "For an ant or a plant, a change of speed happens by itself, without any deciding. Warmth makes the chemistry in their bodies run faster, the way warm honey runs faster than cold honey."
     }
    ],
-   "art": "A crow gliding slowly over a rooftop, and the same crow speeding away from a cat on a wall."
+   "art": "A crow gliding slowly over a rooftop, and the same crow speeding away from a cat on a wall.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -281,8 +287,8 @@
    "Can you think of something else that looks busy but does not go fast?"
   ],
   "art": [
-   "Crowds with umbrellas on the green banks of a wide lake in Kerala, with long narrow boats lined up on the water.",
-   "A blue boat throwing up white sprays from many quick, short oar strokes.",
+   "PERSON: A wide green lake in Kerala with long narrow snake boats lined up on the water, and crowds on the banks holding umbrellas, some sitting in trees. Simple wide scene, people drawn small without faces.",
+   "PERSON: A blue long snake boat on a lake with rowers digging their oars in fast, many short quick strokes throwing up white sprays of water on both sides, a crowd cheering on the bank behind. People small.",
    "A long green boat with a row of women pulling their oars back together, while a singer stands in the boat.",
    "A girl of 7 and a boy of 8 walking to a bus stop gate, the boy taking tiny steps and the girl ahead of him."
   ]
@@ -429,7 +435,8 @@
       "why": "Each tiny step covered only a foot's length. Even many quick steps add up to a short way in each clap."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Step Race: tiny steps, giant steps or my ordinary walk?\": clear path about 4 metres long, 2 chappals, phone stopwatch or a wall clock with a second hand, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -550,7 +557,8 @@
       "why": "The fast walker gains a little every clap. Only after the catch-up place does the fast walker get ahead."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Head-Start Race: can a slow walker win?\": clear path about 5 metres long, 3 chappals or slippers, cushion, second cushion or a paper slip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -627,7 +635,8 @@
      ],
      "parent": "This is one of the two fair ways to judge speed: keep the time the same, and see who goes further."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Freeze Race: who goes furthest in 4 claps?\": clear stretch of floor, chappal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -691,7 +700,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clap Clock: can you count seconds?\": phone stopwatch or a wall clock with a second hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -760,7 +770,8 @@
      ],
      "parent": "Some bamboo can grow almost a metre in one day, the fastest growth of any plant. That is still far slower than a snail crawls, but very fast for a plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Faster Than Me? A card sort\": 14 small cards cut from old paper, two sheets of paper headed FASTER THAN ME and SLOWER THAN ME. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -830,7 +841,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow Race: who can be last without stopping?\": path about 2 metres long, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1223,7 +1235,8 @@
       "why": "Both roots had the same time, one day. The moong root grew more. So it was growing faster."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sprout Race: whose root grows fastest?\": small handful each of whole moong, 3 small bowls or katoris, plate with a wet cotton cloth or a few layers of wet tissue, ruler with centimetres, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1301,7 +1314,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow Lane: make a marble take as long as possible\": tray or a big steel plate with a rim, one book, marble, pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

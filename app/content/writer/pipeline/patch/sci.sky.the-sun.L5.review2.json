@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sky.the-sun.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "About 4 times is expected. Nine times out of ten, the 5-try average of the big box is between 2 and 8 times the small box's. It is below 2 only about once in 20. If your ratio looks odd, add more tries or pool tries with another family."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activity uses only a pencil and the shadow it casts, with a torch backup for a cloudy day. By program, the exact mean number of steps to leave the red box (3 squares from the middle) is about 10.4 and for the blue box (6 squares) about 42.2. A single try varies a lot, from about 3 to 24 steps for the red box and 9 to 100 for the blue box, so each box needs 5 tries averaged. The 5-try ratio of blue to red is about 4 but ranges from about 2 to 8 nine times in ten, and is below 2 only about once in 20 (simulated again on 12 Dec 2026). The tumbler test gives a chance of 1 in 216 for three right rankings. Videos are still to be found. Fact check 11 Dec 2026: 8 groups of claims checked against reference pages; the core size was corrected to a fifth of the way out (the poster core is now 14 centimetres), CME times softened to 'the fastest', the Kepler star count and grand-minima count softened, the older abundance value changed to 1.7 percent, the Moon rocks claim removed, and the rocket and cyclist journey times corrected. Second fact check (12 Dec 2026): 30 confirmed, 5 corrected, 3 softened, 4 left. Corrected: a proton waits about 9 billion years (not 10), the superflare waiting-time claim now shows the studies disagree, the highest sunspot count, and Wolf's date. Review by Sonnet (12 Dec 2026): the Coin Walk ratio range was wrong ('usually 3 to 5.5' held only half the time) and now says 2 to 8; the 1958 sunspot peak is given as a smoothed number (about 285), not a yearly average; quiz item 5 now tests the fusion-rate sum (the old one is covered by the worksheet); two pointers to lessons that may not exist were replaced; two jokes in which the Sun notices or keeps a diary were replaced; Anaxagoras is worded 'is said to'; every sum, journey time and answer key was recomputed by program. Fable rewrite of the deep parts (12 Dec 2026): the 23 cards became 32 single-idea cards in learning order. Atoms, plasma, what the Sun is made of (Cecilia Payne) and a map of the layers now come before fusion. Electric charge has its own card before tunnelling. New cards: the layers, the corona's heat, the solar wind, and today's warming as its own card. The routine parts still point at the old card order and wording and must be aligned."
+  }
+ ]
+}

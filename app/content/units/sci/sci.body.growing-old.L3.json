@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "A winding path through a village with the same person shown at five stages along it, from crawling baby to grandmother with a walking stick.",
-   "context": "This card gives the big picture of the whole unit: the stages of a human life."
+   "context": "This card gives the big picture of the whole unit: the stages of a human life.",
+   "tier": "req"
   },
   {
    "concept": "A baby's body is different",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A baby and an adult drawn side by side, scaled to the same height, showing the baby's much bigger head.",
-   "context": "This card explains how a baby's body differs from a grown-up's body."
+   "context": "This card explains how a baby's body differs from a grown-up's body.",
+   "tier": "req"
   },
   {
    "concept": "Childhood and the teenage growth spurt",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A door frame with pencil marks and ages written beside them, the marks close together low down and then a big jump higher up.",
-   "context": "This card explains how bodies grow during childhood and the teenage years."
+   "context": "This card explains how bodies grow during childhood and the teenage years.",
+   "tier": "req"
   },
   {
    "concept": "The grown-up years",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "An adult woman jogging in a park in the morning, with an older man doing yoga on the grass behind her.",
-   "context": "This card explains what happens to bodies in the grown-up years, between the teenage years and old age."
+   "context": "This card explains what happens to bodies in the grown-up years, between the teenage years and old age.",
+   "tier": "req"
   },
   {
    "concept": "Why hair turns grey",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing of one hair root under the skin, with small pigment cells colouring a dark hair, beside an empty root growing a white hair.",
-   "context": "This card explains why many older people have grey or white hair."
+   "context": "This card explains why many older people have grey or white hair.",
+   "tier": "opt"
   },
   {
    "concept": "Why skin wrinkles",
@@ -203,7 +208,11 @@
    ],
    "perspectives": [],
    "art": "Two drawings of skin cut open: young skin with tight, springy coils, and older skin with thinner, looser coils and soft folds on top.",
-   "context": "This card explains why skin gets wrinkles as people grow old."
+   "context": "This card explains why skin gets wrinkles as people grow old.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Why older eyes hold books far away",
@@ -217,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "Two eyes drawn from the side: a child's eye with a round, soft lens, and an older eye with a flatter, stiffer lens and blurred letters in front.",
-   "context": "This card explains why many older people need reading glasses or hold small print far away."
+   "context": "This card explains why many older people need reading glasses or hold small print far away.",
+   "tier": "rec"
   },
   {
    "concept": "Ears, bones, muscles and joints",
@@ -231,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "An elderly woman lifting a small water bottle like a weight while her grandson counts, both smiling.",
-   "context": "This card explains how ears, bones, muscles and joints change in old age, and what helps."
+   "context": "This card explains how ears, bones, muscles and joints change in old age, and what helps.",
+   "tier": "rec"
   },
   {
    "concept": "What keeps growing as we get older",
@@ -253,7 +264,8 @@
     }
    ],
    "art": "An elderly woman at a kitchen table teaching a child a song from a notebook full of handwritten recipes and songs.",
-   "context": "This card is about the things that can keep growing as people get older, not only the things that get harder."
+   "context": "This card is about the things that can keep growing as people get older, not only the things that get harder.",
+   "tier": "opt"
   },
   {
    "concept": "Your body is always rebuilding itself",
@@ -267,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A child's body outline filled with tiny dots, some glowing new and some staying old, with labels: skin new each month, blood new every four months, eye lens as old as you.",
-   "context": "This card explains that your body is always making new cells, even though you feel like the same person."
+   "context": "This card explains that your body is always making new cells, even though you feel like the same person.",
+   "tier": "req"
   },
   {
    "concept": "Why do bodies age at all?",
@@ -293,7 +306,8 @@
     }
    ],
    "art": "A shoelace with a plastic tip, drawn next to a long gene thread with glowing caps at both ends that get shorter in three steps.",
-   "context": "This card is about one of the big open questions of this lesson: why bodies get old at all."
+   "context": "This card is about one of the big open questions of this lesson: why bodies get old at all.",
+   "tier": "rec"
   },
   {
    "concept": "The end of a life",
@@ -307,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A family sitting together looking through an old photo album, one child pointing at a smiling old man in a photo.",
-   "context": "This card talks gently about the end of a life, the last stage of every life cycle. A grown-up may want to read it with the child."
+   "context": "This card talks gently about the end of a life, the last stage of every life cycle. A grown-up may want to read it with the child.",
+   "tier": "rec"
   },
   {
    "concept": "Why do humans live long after they stop having babies? The grandmother idea",
@@ -329,7 +344,8 @@
     }
    ],
    "art": "A grandmother killer whale leading a small family of whales through blue water towards a shoal of silver salmon.",
-   "context": "This card is about a big question: why women live for so many years after they stop having babies."
+   "context": "This card is about a big question: why women live for so many years after they stop having babies.",
+   "tier": "rec"
   },
   {
    "concept": "People are living longer than ever before",
@@ -343,7 +359,8 @@
    ],
    "perspectives": [],
    "art": "Two bars side by side, a short bar labelled India 1951 about 32 years and a tall bar labelled India today about 70 years, with a water tap and a vaccine bottle beside the tall bar.",
-   "context": "This card explains why people in India and the world live longer than people did long ago."
+   "context": "This card explains why people in India and the world live longer than people did long ago.",
+   "tier": "rec"
   },
   {
    "concept": "Can ageing be slowed? What scientists are still finding out",
@@ -365,7 +382,8 @@
     }
    ],
    "art": "A tiny see-through hydra with waving arms beside a huge slow Greenland shark in dark icy water.",
-   "context": "This card is about what scientists are still finding out: whether ageing could be slowed down."
+   "context": "This card is about what scientists are still finding out: whether ageing could be slowed down.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1712,7 +1730,8 @@
      "context": "This is the last step of the snap-back skin test. Your child explains the result."
     }
    ],
-   "problem": "Inside your skin are stretchy threads called collagen and elastin. They work like tiny springs, and they make skin bounce back when you pinch it. As people get older, the body makes fewer of these threads. So skin should go flat more slowly in an older person. In this test you pinch the skin of people of different ages and find out."
+   "problem": "Inside your skin are stretchy threads called collagen and elastin. They work like tiny springs, and they make skin bounce back when you pinch it. As people get older, the body makes fewer of these threads. So skin should go flat more slowly in an older person. In this test you pinch the skin of people of different ages and find out.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Snap-Back Skin Test\": clock or phone with a seconds timer, 3, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1848,7 +1867,8 @@
      "context": "This is the last step of the near point test. Your child explains what they found."
     }
    ],
-   "problem": "To see something close, the lens inside your eye gets fatter and rounder. A child's lens is soft, so it changes shape easily. As people get older, the lens gets stiffer. A stiff lens cannot focus on things that are very close. In this test you measure the closest distance at which each person can still read tiny print."
+   "problem": "To see something close, the lens inside your eye gets fatter and rounder. A child's lens is soft, so it changes shape easily. As people get older, the lens gets stiffer. A stiff lens cannot focus on things that are very close. In this test you measure the closest distance at which each person can still read tiny print.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How Close Can You Read?\": card or medicine packet with a line of very small print. Use the same one, 30 cm school ruler or a tailor's tape. For longer distances, 3, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1980,7 +2000,8 @@
      "context": "This is the last step of the high sound test. Your child explains what they found."
     }
    ],
-   "problem": "Deep inside your ear are tiny hair cells that pick up sounds. The ones for very high sounds wear out first as people get older. So older people may miss beeps that younger people can hear. The height of a sound is measured in hertz, and a higher number means a higher sound. In this test you play quiet beeps that get higher and higher, and see who hears each one."
+   "problem": "Deep inside your ear are tiny hair cells that pick up sounds. The ones for very high sounds wear out first as people get older. So older people may miss beeps that younger people can hear. The height of a sound is measured in hertz, and a higher number means a higher sound. In this test you play quiet beeps that get higher and higher, and see who hears each one.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The High Sound Test\": phone or computer with an online tone generator, 3, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2061,7 +2082,8 @@
      "context": "This is the last step of Hands Across Time. You draw around hands and write what you noticed.",
      "parent": "The hand did not change on one day. It grew a little every day through childhood and the teenage years, and it stopped growing taller in the late teens. After that, the skin changed slowly, a little each year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hands Across Time\": hands of people of different ages, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2128,7 +2150,8 @@
      "kid": "What surprised you? Did their body change like we learned?",
      "context": "This is the last step of Interview an Elder. You talk about what you learned."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Interview an Elder\": elder you know: a grandparent, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2199,7 +2222,8 @@
      "context": "This is the last step of the Life Stage Parade. You talk about why elders move the way they do.",
      "parent": "Good ideas are a rubber mat in the bathroom, wiping up spills quickly, a handrail, a night light and no loose rugs. Ask the elder what would help most."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Life Stage Parade\": open floor space, music. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2292,7 +2316,8 @@
      "parent": "Gently point out that many elders are proud and capable. Good help means asking first, 'Would you like help?'",
      "context": "This is the last step of Socks on Your Hands. You think of ways to help elders."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Socks on Your Hands: Trying Tasks Like an Elder\": pair of thick socks or woollen gloves, shirt with buttons, 5 coins on a table, old pair of sunglasses with a little petroleum jelly smeared on them, clock or phone with a seconds timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2366,7 +2391,8 @@
      "parent": "There is no single right answer. Some people say it is your memories. Some say it is the way you think and feel. Some say it is your name and your family. The cells in the brain that last a lifetime may be part of it too."
     }
    ],
-   "problem": "Your body makes millions of new cells every second to replace old ones. But not every part is replaced at the same speed. The gut and the skin are replaced fast, blood in a few months, and bones in about ten years. The cells in most of the brain and in the middle of the eye lens are never replaced. In this model, each sticky note stands for a group of cells."
+   "problem": "Your body makes millions of new cells every second to replace old ones. But not every part is replaced at the same speed. The gut and the skin are replaced fast, blood in a few months, and bones in about ten years. The cells in most of the brain and in the middle of the eye lens are never replaced. In this model, each sticky note stands for a group of cells.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sticky-Note Body\": big sheet of paper or newspaper with a body outline drawn on it, about 40 sticky notes or paper squares, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2439,7 +2465,8 @@
      "think": "Where on your elder's line were they exactly your age? What were they doing?",
      "context": "This is the last step of My Life Line. You make a life line for an elder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Life Line\": photos of your child at different ages, long strip of paper, pencil and glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2524,7 +2551,8 @@
      "think": "What will your own Then and Now Book say when you are 70?",
      "context": "This is day 3 of the Then and Now Book. You finish it and give it to the elder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Then and Now Book\": 6, colour pencils or crayons, elder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2605,7 +2633,8 @@
      "kid": "Show it to an elder. Ask: would this help you? What would you change?",
      "context": "This is the last step of Design an Elder-Friendly Room. You test your design with an elder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design an Elder-Friendly Room\": shoebox, cardboard, colour pencils, small things like buttons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2684,7 +2713,8 @@
      "kid": "Which idea won? Make one for an elder you know.",
      "context": "This is the last step of the Easy-Open Jar. You pick the best idea and share it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Easy-Open Jar\": jar with a screw lid, rubber bands. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2778,7 +2808,8 @@
    "a": 1,
    "why": "In a fair test you change only the thing you are testing, here the age. Everything else, like the place and time of the pinch, stays the same.",
    "outcome": 2,
-   "how": "e1"
+   "how": "e1",
+   "card": 6
   },
   {
    "t": "mcq",

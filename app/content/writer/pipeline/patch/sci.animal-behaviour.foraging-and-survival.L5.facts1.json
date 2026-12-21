@@ -1,0 +1,28 @@
+{
+ "unit": "sci.animal-behaviour.foraging-and-survival.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In 1862 CE, the English naturalist Henry Walter Bates reported, after eleven years in the Amazon, that some harmless butterflies looked like bad-tasting ones from other families. He said natural selection explained it, because copies that looked more like the real ones were eaten less. In India, the Common Mormon butterfly is a case. A female Mormon comes in three forms. One looks like the male. Two others look like the toxic Rose butterflies. Wallace noticed in 1865 CE that in some such butterflies only the females mimic. In 2014 CE, Krushnamegh Kunte and colleagues at the National Centre for Biological Sciences in Bengaluru showed that one gene switches the female's wing pattern. The gene is called doublesex."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Sacred groves (devarakadu in Kodagu, kavu in Kerala), the Taittiriya Upanishad (Bhrigu section), Tattvartha Sutra chapter 5 and Isha Upanishad 1: needs a reader of the text.",
+    "Home trials still to run: the Patch Test counts (the model says about 27 beans for Rule A, 36 for Rule B and 34 for Rule C, with Rule B beating Rule A in about 9 of 10 paired runs), the effect of a longer walk (may be too small to see), the slices in the first bowl, and the Giving-Up Test.",
+    "Check that the family's dry beans are labelled for cooking, and that no child puts raw rajma in the mouth (the safety lines say so).",
+    "The One Warning or Five challenge (Set A one pattern, Set B five patterns, decoys) is untested with real volunteers.",
+    "Videos not watched: the OklahomaGardening butterfly clip (check nobody handles butterflies) and the bee clip; titles are right (checked by oEmbed) but content is not seen."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 28 confirmed, 1 corrected, 0 softened, 5 left. Confirmed from standard accounts and by recomputing the sums: MacArthur, Pianka and Emlen 1966, Elner and Hughes 1978, Krebs and others 1977, Charnov 1976 and Cowie 1977 (the bee sum 3.3, 4, 3.8, 3.3 a minute and the 5 against 4 units a second are right), Brown and Kotler gerbils, Lima and Dill 1990, Kacelnik 1984, Healy and Hurly, Hawkes 1998, Brower 1958, Bates 1862, Wallace 1865, Muller 1879 (10 against about 5 losses), Kunte 2014 and doublesex, Common Mormon three forms, Caro 1986, Ristau, Dawkins and Krebs 1979, Brodie, Van Valen 1973, Hardin 1968, Ostrom 2009. Corrected: Bates's 1862 paper reported his findings after eleven years; the book about the years came in 1863."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

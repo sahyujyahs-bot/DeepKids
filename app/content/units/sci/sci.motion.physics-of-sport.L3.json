@@ -121,7 +121,8 @@
    "perspectives": [],
    "art": "A ball shown in three pictures: falling, squashed flat on a floor, and round again, rising.",
    "context": "This card is about bouncing. It says what happens in the moment a ball hits the floor.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why the surface matters",
@@ -136,7 +137,8 @@
    "perspectives": [],
    "art": "Two side views: a ball squashed flat on a hard floor, and a ball sitting in a deep dent in a soft pillow.",
    "context": "This card explains the result of the Bounce Test. It says why a soft surface gives a low bounce.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Why a ball never bounces back all the way",
@@ -150,7 +152,8 @@
    ],
    "perspectives": [],
    "art": "A ball bouncing five times, each bounce lower, with small sound marks at each landing.",
-   "context": "This card is about energy. It says why a ball never bounces back as high as it fell from."
+   "context": "This card is about energy. It says why a ball never bounces back as high as it fell from.",
+   "tier": "req"
   },
   {
    "concept": "Running and the ground",
@@ -165,7 +168,8 @@
    "perspectives": [],
    "art": "A girl running from a hard road onto soft sand, with deep footprints in the sand and shallow ones on the road.",
    "context": "This card is about running. It says what your legs and the ground do with every step.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "rec"
   },
   {
    "concept": "Why a thrown ball flies in a curve",
@@ -180,7 +184,8 @@
    "perspectives": [],
    "art": "A dotted curve from a girl's hand, with small arrows along it: one pointing forward and one pointing down at each point.",
    "context": "This card is about throwing. It explains the curved path of a ball through the air.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "Kicking: where you hit the ball",
@@ -195,7 +200,8 @@
    "perspectives": [],
    "art": "Three footballs seen from above, each with a foot touching it in a different place: the middle, the side and underneath, with arrows showing where each goes.",
    "context": "This card is about kicking. It says why the place where you kick a ball changes how it moves.",
-   "how": "a3"
+   "how": "a3",
+   "tier": "rec"
   },
   {
    "concept": "Why a spinning ball curves in the air",
@@ -218,7 +224,8 @@
     }
    ],
    "art": "A football seen from above, spinning, with streams of air bending round it and the ball's path curving to one side.",
-   "context": "This card is about why a spinning ball bends in the air. Scientists agree that it does, and explain it in two ways."
+   "context": "This card is about why a spinning ball bends in the air. Scientists agree that it does, and explain it in two ways.",
+   "tier": "rec"
   },
   {
    "concept": "Jumping and catching",
@@ -233,7 +240,8 @@
    "perspectives": [],
    "art": "Two pictures: a child mid-jump with arms swung forward, and a child catching a ball with hands moving back towards their chest.",
    "context": "This card is about jumping and catching. It says how arms help a jump, and why soft hands make a gentle catch.",
-   "how": "e3"
+   "how": "e3",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -385,39 +393,75 @@
      "items": [
       {
        "f": "A rubber ball on a stone floor",
-       "b": "Bounce. The floor is hard and the rubber ball is elastic, so the ball squashes and springs back."
+       "b": "Bounce. The floor is hard and the rubber ball is elastic, so the ball squashes and springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber ball on a pillow",
-       "b": "Thud. The pillow squashes instead of the ball, and springs back too slowly to push the ball up."
+       "b": "Thud. The pillow squashes instead of the ball, and springs back too slowly to push the ball up.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tennis ball on a cement road",
-       "b": "Bounce. The cement does not give way, so the ball squashes and springs back."
+       "b": "Bounce. The cement does not give way, so the ball squashes and springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tennis ball on a sofa cushion",
-       "b": "Thud. The cushion squashes instead of the ball."
+       "b": "Thud. The cushion squashes instead of the ball.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of atta dough on the floor",
-       "b": "Thud. Dough does not spring back, so it stays squashed."
+       "b": "Thud. Dough does not spring back, so it stays squashed.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic ball on a steel plate",
-       "b": "Bounce. The steel plate is hard, and the plastic ball springs back."
+       "b": "Bounce. The steel plate is hard, and the plastic ball springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket ball on a hard, dry pitch",
-       "b": "Bounce. A hard, dry pitch does not give way, so the ball squashes and springs back."
+       "b": "Bounce. A hard, dry pitch does not give way, so the ball squashes and springs back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket ball on wet mud",
-       "b": "Thud. Wet mud gives way and stays squashed, so it takes the bounce away."
+       "b": "Thud. Wet mud gives way and stays squashed, so it takes the bounce away.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on soft beach sand",
-       "b": "Thud. Soft sand slides away and does not spring back."
+       "b": "Thud. Soft sand slides away and does not spring back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on wet, hard sand near the waves",
@@ -425,35 +469,67 @@
       },
       {
        "f": "A rubber band ball on the floor",
-       "b": "Bounce. A rubber band ball is elastic, and the floor is hard."
+       "b": "Bounce. A rubber band ball is elastic, and the floor is hard.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rolled-up pair of socks on the floor",
-       "b": "Thud. Rolled socks do not spring back."
+       "b": "Thud. Rolled socks do not spring back.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on a folded quilt",
-       "b": "Thud. A quilt is soft, so it squashes instead of the ball."
+       "b": "Thud. A quilt is soft, so it squashes instead of the ball.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on a trampoline",
-       "b": "Bounce. The trampoline is elastic and springs back fast."
+       "b": "Bounce. The trampoline is elastic and springs back fast.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball on a doormat",
-       "b": "A lower bounce. A doormat gives way a little, so the bounce is lower than on a hard floor."
+       "b": "A lower bounce. A doormat gives way a little, so the bounce is lower than on a hard floor.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A balloon on the floor",
-       "b": "A very low, slow bounce. A balloon is elastic, but it is so light that the air slows it down quickly."
+       "b": "A very low, slow bounce. A balloon is elastic, but it is so light that the air slows it down quickly.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of wet clay on the floor",
-       "b": "Thud. Wet clay squashes and stays squashed."
+       "b": "Thud. Wet clay squashes and stays squashed.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber ball on a thick carpet",
-       "b": "A lower bounce. A thick carpet gives way a little, so the bounce is lower than on a hard floor."
+       "b": "A lower bounce. A thick carpet gives way a little, so the bounce is lower than on a hard floor.",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TEST IT: a ball on your bed. Guess first, then drop it.",
@@ -595,7 +671,11 @@
       },
       {
        "f": "Lagori: throwing the ball at the stones",
-       "b": "Hand pushes the ball, the ball pushes the stones"
+       "b": "Hand pushes the ball, the ball pushes the stones",
+       "img": {
+        "src": "media/cards/physics-of-sport-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tug of war",
@@ -862,7 +942,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: hard surfaces give a high bounce and soft ones give a low bounce. What I saw: on the floor it bounced to about 55 cm, and on the pillow to about 5 cm. Why: on the floor the ball squashed and sprang back up. On the pillow, the pillow squashed instead and did not push the ball back up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounce Test: which surface gives the highest bounce?\": one bouncy ball: a tennis ball, measuring tape or a long ruler, sticky tape, five surfaces: the bare floor, phone that can take a slow-motion video. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1036,7 +1117,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: a faster ball goes further before it lands. What I saw: from 5 cm the marble landed about 30 cm from the table, and from 20 cm about 58 cm. Why: the marble keeps moving forward while gravity pulls it down. The faster one went further forward in the same short time it took to fall."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Table: does a faster ball land further?\": glass marble, 30 cm plastic ruler with a groove down the middle, few thick books, dining table or a study table, large steel plate or a baking tray, key tied, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1160,7 +1242,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: swinging my arms helps me jump further. What I saw: with my arms behind my back I jumped about 95 cm, and with them swinging about 112 cm. Why: my arms swung forward fast, and my body carried that speed with it into the air. Most children jump further with their arms, often by 10 to 20 cm. If your child did not, they may not yet time the swing with the jump. That is a good thing to practise."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Arms or No Arms: does swinging your arms help you jump further?\": clear stretch of floor at least 2 metres long, sticky tape, measuring tape, coin or a small eraser. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1229,7 +1312,8 @@
      ],
      "parent": "Leave the question open for now. The Bounce Test will help your child explain it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Jog on the Spot: hard floor or soft mattress?\": mattress or a thick folded quilt laid flat on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1319,7 +1403,8 @@
       "why": "Each drop keeps moving forward from the squeeze, while gravity pulls it down all the time. That makes the curve. Water does not get tired, and a bucket has no pull of its own on the water."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch the Curve: a toss and a water jet\": soft ball, empty plastic bottle with its cap, pin or a thin nail, bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1401,7 +1486,8 @@
       "why": "A push through the centre moves the ball without turning it. A push to one side of the centre turns it as well, so it spins. If you picked 'spin fast', flick the ball again right at its middle. Draw a dot on the ball with a pen first, so you can see whether it spins."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Not in the Middle: make a ball spin\": light plastic ball or a table tennis ball, smooth floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1477,7 +1563,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft Hands: catch a water balloon\": 3 or 4 small balloons filled with water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1537,7 +1624,8 @@
      "say": "Which did you spot most? Choose one mark and say what pushed on what.",
      "kid": "Count your marks. Pick one thing you spotted, and say what pushed on what."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sport Spotting: watch a match like a scientist\": cricket, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1629,7 +1717,8 @@
      "kid": "Test your ball on all five surfaces from the Bounce Test. Is the order from highest bounce to lowest the same?",
      "wait": "Come back to this tomorrow"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Rubber Band Ball, and test it on every floor\": about 150 rubber bands, crumpled sheet of newspaper, paper ruler on the wall from the bounce test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1709,7 +1798,8 @@
      ],
      "parent": "Both the pillow and the cloth squash when the ball lands. The tight cloth springs back fast, while the ball is still touching it, so it pushes the ball up. The pillow is too slow. A trampoline is softer than the floor, not harder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounciest Floor: make a mini trampoline\": ball, steel vessel or a bucket, old cloth, rubber bands and string, paper ruler from the bounce test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1786,7 +1876,8 @@
       "why": "The bottle weighs the same with any foot. A wide foot spreads that weight over more sand, so each bit of sand is pressed less. So it sinks less. The foot does not make the bottle lighter."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feet for Sand: how not to sink\": tray or plate of dry rava, full 500 ml water bottle, cardboard, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

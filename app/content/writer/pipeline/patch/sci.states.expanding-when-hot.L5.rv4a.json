@@ -1,0 +1,210 @@
+{
+ "unit": "sci.states.expanding-when-hot.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Your hand can tell hotter from colder. Your hand cannot give a number that another hand will agree with. A thermometer can. But a thermometer has no skin to feel with. A thermometer only shows a liquid getting a little bigger. Today you will find out how a little swelling was turned into degrees, and what people had to decide along the way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Equal amounts of cold and warm water, mixed, are halfway between the two in temperature. That gives a test for a thermometer filled with water. Mark the level in ice-cold water. Mark it again in warm water. Then mix equal amounts of the two and stand the thermometer in the mixture. If water grew evenly, the level would stand halfway between the marks. It should not. It should stand far below halfway, somewhere between a tenth and a quarter of the way up. A steel bottle grows a little too, which pulls the level lower still. Cold water hardly expands at all for each degree. Warm water expands much more. So a water thermometer with evenly spaced marks would call a mild 20 degrees something like 4 to 9. Nothing is wrong with the mixing. The liquid in the tube is a poor judge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.2",
+   "value": "Because warm water grows more for each degree, a degree of warming makes a tropical sea swell more than a polar sea, other things being equal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "At the bottom of a deep freshwater lake in winter, the water is at about 4 degrees Celsius, because water at that temperature is the heaviest and sinks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Follow the curve for water down towards freezing and something stranger appears. From 40 degrees down to 4, water shrinks as it cools, as most liquids do. From 4 degrees down to 0, water grows again. The Class 4 lesson on expanding with heat shows this turn. Think what it does to a water thermometer. The level would be the same at 2 degrees as at 6 degrees. Seeing that level, you could not tell which temperature you had. The Class 5 lesson on the properties of water explains why, with the open, ice-like clusters of molecules in cold water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A number that everyone shares does something a hand never could. It can be written down and compared a century later. At the Madras Observatory, founded in 1792, astronomers kept weather readings from about the 1790s onward. That gives Chennai one of the longer temperature records in India. The India Meteorological Department, set up in 1875, gathered such readings from across the country. Scientists today join records like these from thousands of stations. They find that the Earth's surface has warmed by a little over 1 degree Celsius since the late 1800s. Nobody could know this from memory or from the feeling of the weather. Careful people had to write down a small number every day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "Weather offices across India report a maximum and a minimum temperature for each day. For many decades these came from thermometers that remember the highest and the lowest reading."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Weather offices in India record each day's highest and lowest temperatures. For many decades they used thermometers with a small marker that was pushed along by the liquid."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A scale was one problem. Reading the thing was another. A thermometer taken out of a patient's mouth starts to cool at once, and the level falls before anyone can read it. In the mid 1800s makers solved this with a pinch in the glass. The expanding liquid pushes through the pinch. When the bulb cools and the liquid shrinks, the thread breaks at the pinch, and the top part stays where it was. The reading waits until someone shakes it down. In 1780 the English scientist James Six had solved a similar problem for weather. His U-shaped thermometer pushes two tiny markers, one up each arm, and leaves them at the highest and lowest temperatures of the day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Here is a number that almost everyone knows. In 1868 the German doctor Carl Wunderlich published the results of about a million readings from 25,000 patients. He gave 37 degrees Celsius as the normal temperature. In 2020 a team at Stanford University led by Julie Parsonnet compared records from American soldiers of the 1860s with modern health records. They found that the average had fallen, decade by decade, to about 36.6 degrees. Did human bodies cool? Or were the old thermometers at fault? A thermometer of Wunderlich's kind, tested in a museum, read too high. A body also has no single temperature. The mouth, the armpit, the ear and the forehead differ, and all of them rise through the day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "A sweet maker testing sugar syrup at 115 degrees cannot use an alcohol thermometer, which is not made for that heat."
+  },
+  {
+   "op": "set",
+   "path": "story.text.0",
+   "value": "Thenmozhi was ten, and she had carried her little cousin Mani's bag all the way up the hill to the health centre. Mani was seven. He had been hot and cross since the night before. Their grandmother walked beside them with one hand on the back of his neck."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The same bottle, straw and clay stay in place for all three marks. Each bath is big enough that the bottle changes its temperature by only a few degrees, and each wait is the same length. The warm bath cools a little when the cold bottle goes in, so the warm mark is the level in the bath as it then is. The mixture is made from the same cold and warm water as the marks. The test is run a second time with a fresh mixture, this time with the bottle moved in from the ice bath. The bottle shifts a mixture's temperature by a few degrees, up when it comes from the warm side and down when it comes from the cold side, so the average of the two is fairer."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "fridge-cold water with plenty of ice (two trays or more), in a deep, narrow pot or bucket about 15 to 20 centimetres across that holds at least 3 litres"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.5.item",
+   "value": "bath-warm water in a second deep, narrow pot or bucket of the same size, at least 3 litres, poured by a grown-up"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.6.item",
+   "value": "a third deep, narrow pot or bucket of the same size, and a mug for making the mixture"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "A grown-up mixes six mugs of the ice-cold water, with no ice, and six mugs of the warm water, so that the mixture is deep enough to cover the bottle up to its shoulder. Do this in the clean third pot. Move the bottle in for 10 minutes. Mark the level 'mix'."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Usually the mix mark stands far below halfway, somewhere between a tenth and a quarter of the way up from the cold mark. A mixture that is only 2 degrees too warm or too cool moves the result a good deal, so do not worry if your number differs. Anything well below halfway shows the point. Make the mix from the water that is in the other two pots."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "The seal is the main risk. Dry the rim, press firmly and let the level rise 3 to 5 centimetres up the straw. Tape a ruler beside the straw. A thinner straw gives a bigger climb, and a bigger bottle too. Use an ordinary thin clear straw, not a wide smoothie straw. If you cannot get a steel bottle, do not use soft plastic, because it would hide the effect. Do the Three Bowls instead."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "The steel gets warm and grows first, so the space for the water gets bigger. Then the water warms and grows more. If the level reaches the top of the straw, pour a little off with the dropper and note it. About 5 to 10 centimetres of climb is normal for a 400 millilitre bottle and an ordinary thin straw."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "The test shows that water does not grow evenly. It cannot tell us how much a mercury thermometer would differ, since we did not test one. Mixing assumes water needs the same heat for each degree, which is close and not exact. A second mix from the cold side, with fresh water, checks your first. The mixture is only about halfway in temperature, to within a few degrees, since the bottle shifts it."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A water thermometer marked in ice-cold water and in warm water should put a half-and-half mixture somewhere between a tenth and a quarter of the way up, not halfway. A different liquid gives a different place for the same mixture."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Percy Bridgman, in chapter 1 of his book of 1927"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples",
+   "value": [
+    "At the bottom of a deep lake in Kashmir in winter, the water is at about 4 degrees Celsius, because water at that temperature is the heaviest and sinks.",
+    "A thermometer liquid must change in one direction only across the whole range it is used for. Water does not, near freezing."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives",
+   "value": [
+    {
+     "who": "Most scientists who study water",
+     "explanation": "As water cools, molecules slow and draw together, and more of them join into open, ice-like groups. The balance tips at 4 degrees. A bolder idea, that cold water is two liquids, is met under the challenging views."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "It would explain the turn at 4 degrees and other oddities with one idea."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Water that cold freezes within a fraction of a second, so the measurements are extremely hard, and some scientists read them differently. The Class 5 lesson on the properties of water tells more."
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why is a thermometer like a graduate?",
+     "a": "Both have lots of degrees."
+    },
+    {
+     "j": "Why is a water thermometer no good near freezing?",
+     "a": "One reading can mean two temperatures, like a book with two endings."
+    },
+    {
+     "j": "Why did the level in the straw rise to the occasion?",
+     "a": "Because the water in the bottle was getting warmer."
+    },
+    {
+     "j": "Where do Celsius and Fahrenheit finally agree?",
+     "a": "At minus 40, which is far too cold to stay and argue."
+    },
+    {
+     "j": "Why does the kelvin scale have no minus numbers?",
+     "a": "It starts at the coldest possible temperature, so there is nowhere lower to go."
+    },
+    {
+     "j": "How can you tell that ice is lighter than water without a scale?",
+     "a": "It floats, and it does not even need a lifejacket."
+    },
+    {
+     "j": "Why did the scientist take her temperature three times a day?",
+     "a": "To find out how normal 'normal' is."
+    },
+    {
+     "j": "Why is a mercury thermometer a poor choice in a Ladakh winter?",
+     "a": "The mercury would be as frozen as the weather."
+    },
+    {
+     "j": "Why do thermometer makers use melting ice?",
+     "a": "It is a fixed point: it stays at 0 degrees however many times they check."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "What is the bead at the tip of a digital thermometer called?",
+    "a": "A thermistor. Electricity passes through it more easily as it gets hotter."
+   }
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.0",
+   "value": "Why do you think the liquid in a room thermometer is dyed red?"
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.2",
+   "value": "What would you want to know about a number before you trusted it?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

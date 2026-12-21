@@ -1,0 +1,22 @@
+{
+ "unit": "sci.mind.brain-and-nerves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Mirror Star Test: try with two or three children of about nine. Confirm typical first and last times and that a 12-centimetre star with a half-centimetre track is workable.",
+    "Views attributed to Antonio Damasio and Sarah Garfinkel (body and feeling), and to Takao Hensch and Patricia Kuhl: fair to their published work as generally known; a person should confirm.",
+    "Needs a reader of the texts: Charaka Samhita Sutrasthana 30 (heart) and 17 (head), the Bhela Samhita on mind in the head, the Katha Upanishad 'cave of the heart' and 1.3.3 to 1.3.4, Kena Upanishad 1.1 to 1.2, and the Zhuangzi chapter 2 passage on the hundred joints. The places cited are the standard ones.",
+    "Project Prakash start year: sources give 2004 or 2005; the card says 2005."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 21 confirmed, 0 corrected, 0 softened, 4 left. PubMed lists the neuron-count papers (2009, 2014), the 2014 report of a woman living without a cerebellum and the 2013 Utah study. No text was changed. The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

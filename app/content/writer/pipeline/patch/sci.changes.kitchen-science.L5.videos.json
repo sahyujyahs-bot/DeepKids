@@ -1,0 +1,38 @@
+{
+ "unit": "sci.changes.kitchen-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why Do We Eat Spoiled Food?",
+    "channel": "MinuteEarth",
+    "mins": 3,
+    "youtube": "9yswzITbAbA",
+    "why": "Microbes make food go off, and this video explains why people sometimes eat food that has changed."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Science of browning reactions",
+    "channel": "Harvard Online",
+    "mins": 7,
+    "youtube": "oWCrmVMjeds",
+    "why": "The two kinds of browning, the Maillard reaction and caramelisation, are compared side by side."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Taste \\u0026 Smell: Crash Course Anatomy \\u0026 Physiology #16",
+    "channel": "CrashCourse",
+    "mins": 10,
+    "youtube": "mFm3yA1nslE",
+    "why": "The nose and tongue work together to give flavour, and this video shows how."
+   }
+  }
+ ]
+}

@@ -84,7 +84,8 @@
     "A rubber band stretched long"
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a palm squashing dough, hands bending a ruler, hands twisting a towel and fingers stretching a rubber band."
+   "art": "Four small pictures in a row: a palm squashing dough, hands bending a ruler, hands twisting a towel and fingers stretching a rubber band.",
+   "tier": "req"
   },
   {
    "concept": "Reversible changes: changes we can undo",
@@ -99,7 +100,8 @@
     "Ice melting into water, then freezing again"
    ],
    "perspectives": [],
-   "art": "A ball of dough, an arrow to a flat disc, and an arrow back to a ball."
+   "art": "A ball of dough, an arrow to a flat disc, and an arrow back to a ball.",
+   "tier": "req"
   },
   {
    "concept": "Irreversible changes: changes we cannot undo",
@@ -119,7 +121,8 @@
      "explanation": "Faraday gave Christmas lectures for young people at the Royal Institution in London called 'The Chemical History of a Candle', in 1848 and 1860, and they were published as a book in 1861. He showed that a burning candle melts, draws liquid wax up its wick, turns it to gas and burns it, making water and carbon dioxide. Faraday had almost no schooling. He was a blacksmith's son who worked as a bookbinder's apprentice and read the science books he bound, and his explanation of the candle is still correct."
     }
    ],
-   "art": "A soft dough ball, an arrow to a cooked roti, and a crossed-out arrow going back."
+   "art": "A soft dough ball, an arrow to a cooked roti, and a crossed-out arrow going back.",
+   "tier": "rec"
   },
   {
    "concept": "Why some things spring back and others stay bent",
@@ -134,7 +137,8 @@
     "A toothpick snaps when bent too far."
    ],
    "perspectives": [],
-   "art": "A zoom-in drawing: rows of tiny round particles in a ruler pushed slightly apart, and in a paper clip slid into a new pattern."
+   "art": "A zoom-in drawing: rows of tiny round particles in a ruler pushed slightly apart, and in a paper clip slid into a new pattern.",
+   "tier": "rec"
   },
   {
    "concept": "Can every change be undone, if we find the right way?",
@@ -156,7 +160,8 @@
      "explanation": "Some changes are for ever. A cooked dosa or a fired clay pot cannot go back, so you get the shape right before the heat."
     }
    ],
-   "art": "A boiled egg cut in half on one side, and on the other side a small spinning glass tube in a laboratory."
+   "art": "A boiled egg cut in half on one side, and on the other side a small spinning glass tube in a laboratory.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -273,7 +278,7 @@
   "art": [
    "A girl kneeling in a sunny yard, pressing a lump of grey clay into a little pot, with a boy watching.",
    "A woman potter dropping a small grey chip of dried clay into a steel tumbler of water.",
-   "A round mud kiln at the end of a yard, with smoke rising from it at dusk.",
+   "A round mud kiln at the end of a yard, with a stack of pots and small lamps beside it, smoke rising from its top at dusk and a warm orange glow from the fire opening.",
    "A girl holding a small orange-red clay pot up to the light, looking at a fingerprint on its side."
   ]
  },
@@ -514,7 +519,8 @@
      ],
      "parent": "A strong answer uses what your child saw: 'The squashed one and the frozen one became soft balls again. The cooked one tore and went soggy.' Only after that, explain that heat can make a new material."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dough Test: squash it, freeze it, cook it. Can it go back?\": half a cup of atta, steel plate, small piece of cling film, space in the freezer, tawa or a flat pan, rolling pin, small bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -704,7 +710,8 @@
      ],
      "parent": "A strong answer says the size of the bend mattered. Only after your child has said this, explain the tiny particles sliding into new places."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bend Test: does it spring back, stay bent or break?\": plastic ruler, one stick from a coconut-leaf broom, strip of kitchen foil, paper clip, rubber eraser, toothpick, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -774,7 +781,8 @@
      "think": "Can you think of a way to get the lines out?",
      "parent": "The sheet is flat again, but it is covered in crease lines that do not go away. Let your child decide whether the change was undone. Both 'yes' and 'partly' are good answers if they give a reason. Your child may suggest pressing it under a heavy book or ironing it. These can make the lines fainter, but they rarely take them away completely."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crumple and Flatten: can paper go back?\": two sheets of paper of the same kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -867,7 +875,8 @@
      ],
      "parent": "A good answer is that the sponge is springy, but the soft walls of the bread stick together when they are squashed. Two things can look alike and still act very differently when squashed. Then eat the bread, or give it to the crows at the window."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze It: sponge, bread and a ball of foil\": kitchen sponge, slice of bread, piece of kitchen foil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -961,7 +970,8 @@
      ],
      "parent": "Cooling the batter changed it very little. Heating it changed it for good."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Batter to Dosa: watch breakfast change for good\": dosa batter, tawa and the stove, small steel katori. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1036,7 +1046,8 @@
      ],
      "parent": "Most changes that cannot be undone in a home come from heat, or from breaking or tearing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Hunt: can it go back?\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1053,19 +1064,35 @@
      "items": [
       {
        "f": "A ball of dough squashed flat",
-       "b": "Can go back. Roll it into a ball again."
+       "b": "Can go back. Roll it into a ball again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dough cooked into a roti",
-       "b": "Cannot go back. Heat made a new material."
+       "b": "Cannot go back. Heat made a new material.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water frozen into ice cubes",
-       "b": "Can go back. The ice melts into water."
+       "b": "Can go back. The ice melts into water.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dosa batter cooked into a dosa",
-       "b": "Cannot go back. Heat changed the batter for good."
+       "b": "Cannot go back. Heat changed the batter for good.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic ruler bent a little",
@@ -1073,23 +1100,43 @@
       },
       {
        "f": "A toothpick snapped in two",
-       "b": "Cannot go back. The pieces cannot join again."
+       "b": "Cannot go back. The pieces cannot join again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sponge squeezed in your fist",
-       "b": "Can go back. It springs back."
+       "b": "Can go back. It springs back.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A papad roasted until it is crisp",
-       "b": "Cannot go back. It will never be a soft raw papad again."
+       "b": "Cannot go back. It will never be a soft raw papad again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee that went hard in the fridge",
-       "b": "Can go back. It melts when warmed."
+       "b": "Can go back. It melts when warmed.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A raw egg boiled until it is hard",
-       "b": "Cannot go back. Heat changed the egg for good."
+       "b": "Cannot go back. Heat changed the egg for good.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wet towel twisted to squeeze out water",
@@ -1097,23 +1144,43 @@
       },
       {
        "f": "Maize kernels popped into popcorn",
-       "b": "Cannot go back. Popcorn cannot become a kernel again."
+       "b": "Cannot go back. Popcorn cannot become a kernel again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band stretched and let go",
-       "b": "Can go back. It springs back to its length."
+       "b": "Can go back. It springs back to its length.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot fired in a hot kiln",
-       "b": "Cannot go back. Fired clay never becomes soft clay again."
+       "b": "Cannot go back. Fired clay never becomes soft clay again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shirt ironed flat",
-       "b": "Can go back. It creases again when you wear it."
+       "b": "Can go back. It creases again when you wear it.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A matchstick burnt",
-       "b": "Cannot go back. The wood has turned to ash and smoke."
+       "b": "Cannot go back. The wood has turned to ash and smoke.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L2-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1375,7 +1442,8 @@
      "kid": "Find two more changes. Then read your diary to someone at home.",
      "parent": "Praise the reasons more than the neat writing. 'I can't undo it because the heat made it a new thing' is a strong reason."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Change Diary: three days of changes\": three sheets of paper folded into a little book, pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1465,7 +1533,8 @@
      ],
      "parent": "Bending and folding changed only the paper's shape. The new shape made it stiffer. This is why steel sheets for roofs are made wavy."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Folded Paper Bridge: how many coins can it hold?\": sheets of paper of the same size, two steel tumblers of the same height, pile of one-rupee coins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

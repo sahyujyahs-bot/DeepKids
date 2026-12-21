@@ -1,0 +1,15 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "A 0.16 kg ball hits a wall at 10 metres per second and bounces back at 5. What does the wall gain?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.why",
+   "value": "The ball's momentum goes from +1.6 to −0.8. The change is 2.4, and the wall gains exactly that."
+  }
+ ]
+}

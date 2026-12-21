@@ -1,0 +1,53 @@
+{
+ "unit": "sci.forces.four-forces.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The fourth force has a misleading name. Measured at a distance far smaller than its reach, the weak force is about as strong as the electromagnetic force. But its carriers, called the W and Z particles, are very heavy. So, by Yukawa's rule, its reach is tiny. Two particles have to come within about a thousandth of a proton's width for it to act. That almost never happens, so the force looks weak. A particle that feels only the weak force and gravity is called a neutrino. A neutrino can pass through the whole Earth without once coming close enough to anything to be stopped. Trillions of neutrinos from the Sun pass through your body every second, day and night."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Why should one force reach for ever and another stop within a nucleus? In 1935 the Japanese physicist Hideki Yukawa proposed an answer. A force is carried by particles passed to and fro. The electromagnetic force is carried by the photon, the particle of light. The photon has no mass, so the force has no limit of reach. Yukawa reasoned that a carrier with mass cannot travel far before it must be given back. The heavier the carrier, the shorter the reach. From the known reach of the nuclear force he worked out the carrier's mass: about 200 times an electron's. Nobody had seen such a particle. It was found in 1947, with about 270 times an electron's mass, and named the pion."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "From about 1939, in Kolkata, Bibha Chowdhuri and Debendra Mohan Bose left photographic plates on mountains near Darjeeling, such as Sandakphu. They found tracks of particles far heavier than an electron, with a mass they estimated to be near what Yukawa had predicted. They published in the journal Nature from 1940 to 1942. Wartime shortages stopped them from getting better plates."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Three of the forces differ in strength by modest factors. Gravity is out by more than thirty zeros. Physics has no accepted reason. Science also has no final definition of what gravity is. An earlier lesson gave Einstein's picture of bent space and time, and no theory yet joins that picture with quantum physics. One bold idea uses the inverse-square rule. That rule comes from space having three directions. In 1998 and 1999 several physicists, among them Lisa Randall and Raman Sundrum, suggested there may be extra directions too small to notice. Gravity alone would spread into them, and so seem diluted to us. If so, at very short distances gravity should fade faster than the inverse-square rule. A team in Seattle tests this with a delicate twisting balance. Down to about half the width of a hair, the rule holds as exactly as the balance can tell."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Balance experiments find the inverse-square rule holding down to about half the width of a hair, and collisions at CERN show no sign of extra directions."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Coulomb's year of 1785 (his rule was confirmed, the year was not on the page read).",
+    "A magnet's far field falling with the cube of distance. Phobos size and Olympus Mons height (Mimas at about 400 kilometres, the smallest body known to be rounded by gravity, was confirmed).",
+    "Strong force about 100 times the electric force at 1 femtometre (the usual figure; the page read says only that it is stronger within about 1.7 femtometres and negligible beyond about 2.5).",
+    "Bibha Chowdhuri and D. M. Bose: the mass they estimated and whether the particle was the muon or the pion (the text now gives no number). The Nature papers of 1940 to 1942, the plates at Sandakphu and the lack of better plates were confirmed.",
+    "Weak reach of about a thousandth of a proton's width (computed). The count of solar neutrinos through a body: sources give from a trillion to a hundred trillion a second, so the text now says 'trillions'.",
+    "Thorium in the beach sands of Kerala and Tamil Nadu. Kudankulam using uranium fuel. The Sun's lifetime of about 10 billion years.",
+    "Usual relative strengths, and the electromagnetic strength at the energy of the Z particle (one reference gives about 1 in 127, the particle tables about 1 in 128).",
+    "Arkani-Hamed, Dimopoulos and Dvali 1998. Randall and Sundrum 1999. Milgrom 1983. The Bullet cluster evidence.",
+    "Empedocles's date of about 450 BCE.",
+    "Apollo 15 hammer and feather in 1971. The muon wobble result. ALPHA-g 2023.",
+    "Chandrayaan-3 in 2023 and how its path was steered.",
+    "Needs a home trial: that the Reach Test gives a gap of roughly 1 to 4 centimetres with common fridge magnets, that stacking gives less than proportional growth, and the compass reach in activity a2."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 25 confirmed (among them Feynman's wording, Kepler 1604, the Kolar detection of 1965 at about 2.3 kilometres down, published two weeks before the South African team, the Kolar proton decay search of the early 1980s, Chandrasekhar's dates, the Vaisheshika sutras on falling and on the needle, the 52 millionths of a metre test in Seattle), 3 corrected (Yukawa predicted about 200 electron masses and the pion has about 270; the solar neutrino count; the short-distance test reaches half a hair's width), 1 softened (the mass Chowdhuri and Bose estimated), 12 left."
+  }
+ ]
+}

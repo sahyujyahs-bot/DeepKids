@@ -1,0 +1,46 @@
+{
+ "unit": "sci.planet-earth.volcanoes-and-earthquakes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "Barren Island is about 140 kilometres from Port Blair. It erupted in 1991 after nearly 140 quiet years, and has erupted several times since."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "When a large earthquake under the sea lifts the sea floor, all the water above is lifted too. The water spreads out as long, low waves. In the deep ocean they travel at about 700 kilometres an hour, as fast as a jet plane. A ship there would hardly notice them. Near the shore the waves slow down and grow tall. On 26 December 2004 an earthquake of about magnitude 9.1 struck off Sumatra. The waves reached the Andaman and Nicobar Islands in minutes and the coast of Tamil Nadu in about two to two and a half hours. More than 225,000 people died in 14 countries. The Indian Ocean then had no warning system. India now has one, at Hyderabad, working day and night."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "In Aneyoshi in Japan, villagers set up a stone after the tsunami of 1933. It says: do not build your homes below this point. In 2011 the water is reported to have stopped about 100 metres below the stone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Plates build up the strain in rock. People cannot do that. Yet people can give the last small push to a fault that is already close to slipping. The Koyna dam in Maharashtra stands on the Deccan, far from any plate edge, in country once thought to be free of earthquakes. Its reservoir began to fill in 1962. Small earthquakes began soon after. Before dawn on 11 December 1967, an earthquake of about magnitude 6.3 struck. About 180 people died, and the town of Koynanagar was badly damaged. The weight of the water presses on the rock. Water also seeps down into old cracks and makes it easier for the two sides to slide. Earthquakes at Koyna still rise and fall with the level of the reservoir."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Sinking House: soaked sand tips the coin bottle within 60 taps and dry sand clearly takes longer (not tried yet).",
+    "Swaying Strings: a child can shake in time with each string and see one swing more (strings of 10, 25 and 50 cm swing about 16, 10 and 7 times in 10 seconds).",
+    "Month of Earthquakes: the USGS 'Past 30 Days, M4.5+' list opens easily on a phone, and a month gives roughly 100 quakes of magnitude 5 to 5.9, about 10 of 6 to 6.9 and 1 or 2 of 7 or more (expected from yearly counts, not yet counted).",
+    "Hanging Pen: the pen leaves a visible line on a paper strip pulled under it (not tried yet).",
+    "NDMA pages did not load again on 12 Dec 2026 (second fact check). A person should read the NDMA earthquake and tsunami pages for: drop, cover and hold on; do not run out; lifts; windows; wheelchair users; school drills in zones IV and V; and the tsunami numbers (how high, how far inland).",
+    "Atharva Veda 12.1 (Bhumi Sukta): paraphrased; needs a reader of the text.",
+    "Terada's line about fearing rightly: the essay and the year 1935 were not found on an English reference page; a reader of Japanese should confirm.",
+    "Koyna 1967: Indian studies give magnitude 6.3 and some world lists give 6.6; the text says 'about 6.3'.",
+    "The warning of 15 to 20 seconds at 100 kilometres is worked from wave speeds, and no page for the Uttarakhand app gives a figure.",
+    "IS 1893: the 2025 version with Zone VI was withdrawn in February to March 2026 and the 2016 map (zones II to V) is in force; recheck before print."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 35 confirmed (Niigata; Mexico City 1985; Mount St Helens bulge of 1.5 to 1.8 metres a day; Pinatubo levels 4 and 5 and the Aeta families; L'Aquila and what relatives said at the trial; Bhuj and the sand spouts in the Rann; bhungas standing in 2001; Latur; Nepal 2015; Simeulue 60 kilometres and Smong; the Moken; Tilly Smith; the tsunami centre of 2007 and its 10 minutes; Reid; the zone list; the Koyna borehole of 3 kilometres; the Uttarakhand app of 2021; Woith 2018; soft ground in Delhi, Kolkata and Chennai), 2 corrected (Barren Island was quiet from 1852 to 1991, nearly 140 years, not more than 150; the Aneyoshi stone was set up after 1933 and the 2011 water stopped about 100 metres below), 2 softened (Koyna magnitude, tsunami time to Tamil Nadu), 10 left."
+  }
+ ]
+}

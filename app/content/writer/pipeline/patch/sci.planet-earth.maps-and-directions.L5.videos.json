@@ -1,0 +1,6 @@
+{"unit": "sci.planet-earth.maps-and-directions.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "Can You Make an Accurate Map?", "channel": "SciShow", "mins": 5, "youtube": "8I_VpC6IuJs", "why": "To see why every map has to choose what to keep true, and what that choice costs."}},
+{"op": "set", "path": "videos.2", "value": {"title": "How did Polynesian wayfinders navigate the Pacific Ocean?", "channel": "TED-Ed", "mins": 6, "youtube": "m8bDCaPhOek", "why": "To hear how navigators crossed the ocean by stars, swells and birds, with no written map."}}
+],
+"dropped": [{"point": "Peak XV video (slot 1)", "why": "No video from a clearly reliable source that credits Radhanath Sikdar was found; left blank."}],
+"leftover": []}

@@ -138,7 +138,8 @@
     "Physiological: a cactus opens the tiny holes in her skin only at night. The air is cool then, and less water escapes."
    ],
    "perspectives": [],
-   "art": "Three small pictures in a row: a camel's wide foot, a lizard in a burrow, and a cactus at night under the moon."
+   "art": "Three small pictures in a row: a camel's wide foot, a lizard in a burrow, and a cactus at night under the moon.",
+   "tier": "req"
   },
   {
    "concept": "Plants are adapted to dry, wet and cold places",
@@ -153,7 +154,8 @@
     "Snow: a deodar with sloping branches and needle leaves in Himachal Pradesh."
    ],
    "perspectives": [],
-   "art": "Five plants in a row, each in their own place: a cactus on sand, a lotus on a pond, a mangrove on stilt roots, a peepal leaf dripping rain, and a cone-shaped deodar in snow."
+   "art": "Five plants in a row, each in their own place: a cactus on sand, a lotus on a pond, a mangrove on stilt roots, a peepal leaf dripping rain, and a cone-shaped deodar in snow.",
+   "tier": "req"
   },
   {
    "concept": "Animals are adapted to hot, wet and cold places",
@@ -166,7 +168,8 @@
     "Cold: the snow leopard and the yak of Ladakh."
    ],
    "perspectives": [],
-   "art": "Three scenes side by side: a camel on a dune, flamingos wading in a shallow lake, and a snow leopard on a snowy ledge with her tail curled round her."
+   "art": "Three scenes side by side: a camel on a dune, flamingos wading in a shallow lake, and a snow leopard on a snowy ledge with her tail curled round her.",
+   "tier": "req"
   },
   {
    "concept": "Predators are adapted to find, reach and kill prey",
@@ -180,7 +183,8 @@
     "Teamwork: a pack of dholes brings down a sambar deer."
    ],
    "perspectives": [],
-   "art": "A tiger's face seen from the front with both eyes looking straight ahead, and two faint lines from the eyes meeting at a deer in the distance."
+   "art": "A tiger's face seen from the front with both eyes looking straight ahead, and two faint lines from the eyes meeting at a deer in the distance.",
+   "tier": "rec"
   },
   {
    "concept": "Prey are adapted to notice, escape and resist",
@@ -194,7 +198,8 @@
     "A plant resisting: the bitter leaves of a neem tree."
    ],
    "perspectives": [],
-   "art": "A herd of spotted deer feeding under a tree full of langurs, with one deer's head raised and her ears turned towards tall grass."
+   "art": "A herd of spotted deer feeding under a tree full of langurs, with one deer's head raised and her ears turned towards tall grass.",
+   "tier": "rec"
   },
   {
    "concept": "Camouflage: four ways to go unnoticed",
@@ -208,7 +213,8 @@
     "Masquerade: a young common mormon caterpillar who looks like a bird dropping."
    ],
    "perspectives": [],
-   "art": "Four small panels: a nightjar on leaves, a tiger in grass, a fish dark above and pale below, and a butterfly that looks like a dead leaf on a twig."
+   "art": "Four small panels: a nightjar on leaves, a tiger in grass, a fish dark above and pale below, and a butterfly that looks like a dead leaf on a twig.",
+   "tier": "req"
   },
   {
    "concept": "Warning colours: easy to see and easy to remember",
@@ -222,7 +228,8 @@
     "An orange and black blister beetle on a flower."
    ],
    "perspectives": [],
-   "art": "A young bulbul spitting out an orange butterfly, and in a second panel the same bird later turning away from another orange butterfly."
+   "art": "A young bulbul spitting out an orange butterfly, and in a second panel the same bird later turning away from another orange butterfly.",
+   "tier": "rec"
   },
   {
    "concept": "Mimicry: copying a warning",
@@ -236,7 +243,8 @@
     "Two harmful kinds that share stripes: a paper wasp and a rock bee."
    ],
    "perspectives": [],
-   "art": "Two pairs of look-alike butterflies, each pair with one labelled model and one labelled mimic, and a bird looking at both pairs."
+   "art": "Two pairs of look-alike butterflies, each pair with one labelled model and one labelled mimic, and a bird looking at both pairs.",
+   "tier": "rec"
   },
   {
    "concept": "Hunters and hunted shape each other",
@@ -249,7 +257,8 @@
     "Milkweed and plain tiger caterpillar: poison against a body that can store poison."
    ],
    "perspectives": [],
-   "art": "A cheetah at full stretch behind a blackbuck who is turning sharply, with dust flying from her hooves."
+   "art": "A cheetah at full stretch behind a blackbuck who is turning sharply, with dust flying from her hooves.",
+   "tier": "rec"
   },
   {
    "concept": "When a place changes fast, an adaptation can stop fitting",
@@ -262,7 +271,8 @@
     "Indian vultures: a strong stomach was no defence against a new medicine."
    ],
    "perspectives": [],
-   "art": "A great Indian bustard flying low over dry grassland towards thin power lines, with shining flaps hung on one of the wires."
+   "art": "A great Indian bustard flying low over dry grassland towards thin power lines, with shining flaps hung on one of the wires.",
+   "tier": "rec"
   },
   {
    "concept": "Why does a zebra have stripes?",
@@ -287,7 +297,8 @@
      "explanation": "The stripes are camouflage, or they dazzle a lion when a herd runs. Tests have found little support for this, because lions see the stripes only when they are already very close."
     }
    ],
-   "art": "A zebra standing beside a brown horse, with small flies landing on the horse and circling the zebra without landing."
+   "art": "A zebra standing beside a brown horse, with small flies landing on the horse and circling the zebra without landing.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -484,7 +495,11 @@
      "items": [
       {
        "f": "A tiger's two eyes both face forward.",
-       "b": "Catch. Both eyes see the same deer, so the tiger can judge exactly how far to leap."
+       "b": "Catch. Both eyes see the same deer, so the tiger can judge exactly how far to leap.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-00.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A spotted deer's eyes sit on the sides of her head.",
@@ -508,11 +523,19 @@
       },
       {
        "f": "A deodar's branches slope downwards and bend.",
-       "b": "Place. Snow slides off before its weight can snap the branch."
+       "b": "Place. Snow slides off before its weight can snap the branch.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dhole hunts together with her whole pack.",
-       "b": "Catch. Together the pack can tire out a sambar deer who is far bigger than one dhole."
+       "b": "Catch. Together the pack can tire out a sambar deer who is far bigger than one dhole.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-07.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "An Indian pangolin rolls into a ball of hard scales.",
@@ -520,7 +543,11 @@
       },
       {
        "f": "A lotus stem is full of air tubes.",
-       "b": "Place. The air keeps the leaf afloat and carries oxygen down to roots in airless mud."
+       "b": "Place. The air keeps the leaf afloat and carries oxygen down to roots in airless mud.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A Russell's viper has hollow fangs that inject venom.",
@@ -532,7 +559,11 @@
       },
       {
        "f": "A snow leopard has wide, furry paws.",
-       "b": "Place. Wide paws spread her weight on soft snow, and the fur keeps the pads warm."
+       "b": "Place. Wide paws spread her weight on soft snow, and the fur keeps the pads warm.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-12.jpg",
+        "credit": "Biray Pinar, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A crab spider sitting on a yellow flower is yellow too.",
@@ -560,7 +591,11 @@
       },
       {
        "f": "A blackbuck leaps and swerves as she runs.",
-       "b": "Escape. A sharp turn at the last moment makes a faster hunter overshoot."
+       "b": "Escape. A sharp turn at the last moment makes a faster hunter overshoot.",
+       "img": {
+        "src": "media/cards/adaptations-L5-g1-0-19.jpg",
+        "credit": "Biray Pinar, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A female danaid eggfly butterfly looks like the bitter plain tiger.",
@@ -991,7 +1026,8 @@
      "think": "A steep cone sheds snow, but it is narrow and catches less light from above. How could a tree do both?",
      "context": "This is the last step of the Snow Load Test. You compare how much rava stayed on the flat tree, the low cone and the steep cone, and say why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Snow Load Test: which tree shape carries the least snow?\": sheets of stiff paper, small plate or a vessel lid about 18 centimetres across, pencil, dry rava, teaspoon, steel tumbler, large plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1179,7 +1215,8 @@
      "think": "Make 12 new squares with a third pattern. How many of them must be bitter before a hunter gives up on that pattern?",
      "context": "This is the last step of the Copycat Test. You compare the copycats left alive in the two hunts, and say why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Copycat Test: is a copied warning still safe when copycats are common?\": sheets of plain notebook paper, red or orange crayon or sketch pen, pencil, sheet of newspaper, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1268,7 +1305,8 @@
      "parent": "The pattern is strong but not perfect, and the exceptions show what forward eyes are really for: judging distance. Monkeys and humans come from ancestors who leapt between branches.",
      "context": "This is the last step of Front Eyes or Side Eyes. You look for the pattern linking the place of the eyes to what an animal eats."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Front Eyes or Side Eyes: sort twelve animals\": mirror, notebook page and a pencil, any pictures of animals you have. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1368,7 +1406,8 @@
      "parent": "Two ideas come out of the tally. In a group each animal's risk is shared, and the middle is safer than the edge. Fish in a shoal and sheep near a dog both crowd towards the middle.",
      "context": "This is the last step of Edge or Middle. You compare the risk at the edge, in the middle and alone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Edge or Middle: where in a herd is the safest place?\": dry chana, marble, large sheet of paper or newspaper on a smooth floor or table, dice, pencil and a notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1478,7 +1517,8 @@
      "parent": "Leaves make the plant's food, so many plants defend them with bitter chemicals, hairs or thorns. A ripe fruit is different. It is sweet and brightly coloured, and it invites animals who will carry the seeds away. An unripe fruit is sour and green until the seeds are ready. The chilli is a special case. The burning chemical in a chilli hurts the mouths of rats and other mammals, who would crush the seeds. The sensors in a bird's mouth do not respond to that chemical. Birds swallow the seeds whole and spread them.",
      "context": "This is the last step of Bitter Leaf, Sweet Fruit. You work out why a plant makes her leaves unpleasant and her ripe fruit sweet."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bitter Leaf, Sweet Fruit: what a plant lets you eat\": ripe banana, bitter or strong-tasting kitchen leaf or vegetable: a methi leaf, unripe fruit if you have one: a slice of raw mango, plant part with thorns, knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1557,7 +1597,8 @@
      "parent": "People and insects face the same problem: a warning must be seen from far off and remembered. A warning mark also stops working if it is put on harmless things. In the Copycat Test experiment, the hunter ate the dotted squares once most of them proved harmless.",
      "context": "This is the last step of Warning Colours at Home. You tally the colours and compare people's warnings with the warning colours of insects."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warning Colours at Home: who uses red, yellow and black?\": notebook page and a pencil, your home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1637,7 +1678,8 @@
      "parent": "A faster and heavier body needs more room to turn, so the chaser overshoots. Most families find more escapes with turns than without. Scientists who put collars on cheetahs and impalas found the same. The prey escaped by slowing a little and turning sharply.",
      "context": "This is the last step of Turn or Sprint. The slower runner is allowed to swerve, and you compare the result with the straight runs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Turn or Sprint: can a slower runner escape? (if you have a terrace, a corridor or a park)\": clear space about 15 big steps long, two chappals or bottles, faster chaser, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1734,7 +1776,8 @@
      "parent": "Listen for the link between the adaptation and the change. A strong talk says why a feature that once helped no longer does.",
      "context": "This is day 3 of An Animal at Risk. You make a four-box poster and give a three-minute talk about the animal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Animal at Risk: when the place changes faster than the body\": sheets of plain paper, pencils and colour pens, library book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1841,7 +1884,8 @@
      "parent": "Praise a clear account of what failed as much as a tree that stays up.",
      "context": "This is the last step of Stand in the Mud. You improve your roots and compare them with the stilt roots of a real mangrove."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stand in the Mud: build a mangrove that stays up\": pencil, paper circle 10 centimetres wide, tray or a wide vessel with uncooked rice 3 centimetres deep, 8 thin sticks, sticky tape or thread, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1950,7 +1994,8 @@
      "parent": "The wider the shadow, the more light the tree would catch. Most designs gain on one test and lose on the other. Layers of sloping branches do well on both.",
      "context": "This is the last step of Shed the Snow, Catch the Sun. You improve your paper tree and see how one test trades against the other."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shed the Snow, Catch the Sun: design a tree for a snowy hill\": 2 sheets of paper, scissors and sticky tape, steel tumbler or a bottle as the trunk, half a cup of dry rava and a teaspoon, large plate or tray, phone torch, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

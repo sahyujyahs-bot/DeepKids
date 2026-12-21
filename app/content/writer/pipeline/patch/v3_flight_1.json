@@ -1,0 +1,684 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Force",
+     "meaning": "A push or a pull, counted in newtons.",
+     "example": "The air pushing up on a wing is a force.",
+     "art": "A hand pushing a block with an arrow."
+    },
+    {
+     "term": "Newton",
+     "meaning": "The unit of force, where one newton is about the weight of a 100 gram tomato.",
+     "example": "A paper clip weighs about 0.01 newtons.",
+     "art": "A tomato in a hand."
+    },
+    {
+     "term": "Weight",
+     "meaning": "The pull of gravity on something.",
+     "example": "A paper plane with a clip is pulled down by its weight.",
+     "art": "A plane with an arrow pointing down."
+    },
+    {
+     "term": "Mass",
+     "meaning": "How much matter is in something, which stays the same when the thing goes to the Moon.",
+     "example": "A 5 gram paper plane has a mass of 5 grams.",
+     "art": "A paper plane on a small scale."
+    },
+    {
+     "term": "Gravity",
+     "meaning": "The pull between the Earth and everything on it, which science can describe although it has no final answer on what gravity is.",
+     "example": "A dropped paper clip falls because the Earth pulls it down.",
+     "art": "A clip falling to the floor."
+    },
+    {
+     "term": "Lift",
+     "meaning": "The push of moving air on a wing across the flow, which for a plane points up.",
+     "example": "A paper plane that glides is held up by lift.",
+     "art": "A wing with an arrow pointing up."
+    },
+    {
+     "term": "Thrust",
+     "meaning": "The push that moves a plane forward, from a propeller or a jet engine, or from your arm for a paper plane.",
+     "example": "Your throw gives a paper plane its thrust.",
+     "art": "A plane with an arrow pointing forward."
+    },
+    {
+     "term": "Drag",
+     "meaning": "The push of the air against the way something moves, which slows a plane down.",
+     "example": "A postcard held upright as you walk feels drag.",
+     "art": "A hand in the wind with an arrow backward."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A tiny piece of matter, far too small to see.",
+     "example": "Air is made of enormous numbers of particles that move about.",
+     "art": "A box with many tiny dots in it."
+    },
+    {
+     "term": "Wing area",
+     "meaning": "The size of the flat top of a wing, measured in square centimetres or square metres.",
+     "example": "An A4 dart plane has wings of close to 300 square centimetres.",
+     "art": "A wing outlined on squared paper."
+    },
+    {
+     "term": "Density",
+     "meaning": "How much matter is packed into each cubic metre, so thin air has a low density and thick air a high one.",
+     "example": "Air near Leh is thinner than air in Chennai.",
+     "art": "Two boxes with many dots and few dots."
+    },
+    {
+     "term": "Cubic metre",
+     "meaning": "The size of a box one metre long, one metre wide and one metre high.",
+     "example": "Near the sea, one cubic metre of air has a mass of about 1.2 kilograms.",
+     "art": "A box with every side marked 1 metre."
+    },
+    {
+     "term": "Square",
+     "meaning": "A number multiplied by itself, so doubling the speed makes the lift 2 × 2, which is 4 times as big.",
+     "example": "The square of 3 is 9.",
+     "art": "A square of side 3 divided into 9 small squares."
+    },
+    {
+     "term": "Square root",
+     "meaning": "The number that, multiplied by itself, gives the number you started with.",
+     "example": "The square root of 4 is 2, so a plane four times heavier needs twice the speed.",
+     "art": "A square with area 4 and side 2."
+    },
+    {
+     "term": "Wing loading",
+     "meaning": "The weight carried by each square metre of wing.",
+     "example": "An airliner carries close to 570 kilograms on each square metre of wing, and a paper dart carries much less.",
+     "art": "A wing with weight arrows."
+    },
+    {
+     "term": "Runway",
+     "meaning": "A long strip of hard ground that a plane runs along to take off and to land.",
+     "example": "A loaded airliner needs two or three kilometres of runway.",
+     "art": "A plane on a long strip with marks along it."
+    },
+    {
+     "term": "Tonne",
+     "meaning": "A thousand kilograms.",
+     "example": "An airliner weighs about 70 tonnes.",
+     "art": "A scale of kilograms and tonnes."
+    },
+    {
+     "term": "Angle of attack",
+     "meaning": "The angle between a wing and the air meeting it.",
+     "example": "Tilting a card up in the wind raises its angle of attack.",
+     "art": "A card in the wind at a tilt."
+    },
+    {
+     "term": "Stall",
+     "meaning": "A sudden loss of lift when a wing is tilted too far, because the smooth flow breaks away.",
+     "example": "A card tilted too far in the wind feels bumpy and loses its push.",
+     "art": "Smooth air lines on a wing and a messy tumble at a high tilt."
+    },
+    {
+     "term": "Alula",
+     "meaning": "A small group of feathers at the front of a bird's wing that helps at slow speed.",
+     "example": "A bird extends her alula when she lands.",
+     "art": "A bird wing with the alula marked."
+    },
+    {
+     "term": "Camber",
+     "meaning": "A gentle curve along a wing.",
+     "example": "A bird's wing has camber, and a flat card has none.",
+     "art": "A curved wing seen from the side."
+    },
+    {
+     "term": "Wind tunnel",
+     "meaning": "A tube in which air is blown past a model so that people can measure lift and drag.",
+     "example": "The Wright brothers made a small wind tunnel to test wing shapes.",
+     "art": "A tube with air arrows and a model wing."
+    },
+    {
+     "term": "Flap",
+     "meaning": "A movable panel on the back of a wing that makes the wing larger and with more curve.",
+     "example": "Flaps slide out at take-off and landing.",
+     "art": "A wing with a flap lowered."
+    },
+    {
+     "term": "Slat",
+     "meaning": "A movable panel on the front of a wing that helps the air follow the wing at a high tilt.",
+     "example": "Slats open on the front of the wing when a plane flies slowly.",
+     "art": "A wing with a slat at the front."
+    },
+    {
+     "term": "Glide ratio",
+     "meaning": "How far a glider goes forward for each metre it falls, which equals lift divided by drag.",
+     "example": "A glider that falls 100 metres and flies 1,700 metres forward has a glide ratio of 17.",
+     "art": "A slope with forward and down distances."
+    },
+    {
+     "term": "Propeller",
+     "meaning": "A spinning wing that pushes air backward, so the plane is pushed forward.",
+     "example": "A small plane has a propeller on its nose.",
+     "art": "A propeller with arrows pointing backward."
+    },
+    {
+     "term": "Jet engine",
+     "meaning": "An engine that takes in air and throws it out backward fast, so the plane is pushed forward.",
+     "example": "Airliners use jet engines.",
+     "art": "A jet engine with air arrows."
+    },
+    {
+     "term": "Thermal",
+     "meaning": "A rising column of warm air.",
+     "example": "A kite circling above a city is often riding a thermal.",
+     "art": "A bird circling inside rising warm air."
+    },
+    {
+     "term": "Soaring",
+     "meaning": "Flying for a long time without flapping or an engine, by riding rising air.",
+     "example": "A black kite soars above a city in the afternoon.",
+     "art": "A bird in a spiral with rising arrows."
+    },
+    {
+     "term": "Winglet",
+     "meaning": "A small upright fin at the tip of a wing that cuts the swirl of air at the tip.",
+     "example": "Many airliners have winglets.",
+     "art": "A wingtip with a small fin."
+    },
+    {
+     "term": "Sailplane",
+     "meaning": "A plane with long thin wings and no engine, made for gliding for a long time.",
+     "example": "A sailplane can glide a long way on rising warm air.",
+     "art": "A sailplane with long wings."
+    },
+    {
+     "term": "Upthrust",
+     "meaning": "The push upward from a fluid on a thing that sits in it, such as air on a balloon or water on a boat.",
+     "example": "A hot-air balloon is held up by upthrust.",
+     "art": "A balloon with an arrow up."
+    },
+    {
+     "term": "Helium",
+     "meaning": "A very light gas that is far less dense than air.",
+     "example": "A helium balloon at a fair rises because helium is far lighter than air.",
+     "art": "A balloon on a string rising."
+    },
+    {
+     "term": "Hydrofoil",
+     "meaning": "A wing that works under water and lifts the body of a fast boat clear of the waves.",
+     "example": "Some fast ferries ride on hydrofoils.",
+     "art": "A boat with wings under the water."
+    },
+    {
+     "term": "Biplane",
+     "meaning": "A plane with two wings, one above the other.",
+     "example": "Sarla Thakral flew a Gipsy Moth, which was a biplane.",
+     "art": "A plane with two wings stacked above each other."
+    },
+    {
+     "term": "Speed of sound",
+     "meaning": "How fast sound travels, which is about 1,060 kilometres per hour at the height where airliners cruise.",
+     "example": "A plane near this speed meets new problems.",
+     "art": "A plane with waves spreading ahead of its nose."
+    },
+    {
+     "term": "Shock wave",
+     "meaning": "A thin sheet of sudden pressure change that forms where air flow reaches the speed of sound.",
+     "example": "A shock wave forms on the wing of an airliner flying very fast.",
+     "art": "A wing with a thin line of waves."
+    },
+    {
+     "term": "Swept wing",
+     "meaning": "A wing slanted backward, which helps a plane fly near the speed of sound.",
+     "example": "Airliners have swept wings.",
+     "art": "A plane seen from above with wings slanted back."
+    },
+    {
+     "term": "Pressure",
+     "meaning": "How hard air presses on each square centimetre of a surface.",
+     "example": "Gauges set into a test wing read less pressure on top than underneath.",
+     "art": "A wing with small dials on its top and bottom."
+    },
+    {
+     "term": "Circulation",
+     "meaning": "A gentle circling of air around a wing that can be added to a straight stream to describe the flow.",
+     "example": "Kutta and Zhukovsky found a formula for lift from the circulation around a wing.",
+     "art": "A wing with a ring of arrows around it."
+    },
+    {
+     "term": "Vimana",
+     "meaning": "A flying chariot in old Indian stories.",
+     "example": "A reader of the Ramayana meets the Pushpaka vimana, a chariot that carries Rama home.",
+     "art": "A chariot in the sky."
+    },
+    {
+     "term": "Vymanika Shastra",
+     "meaning": "A Sanskrit text about aircraft, written down between about 1900 and 1922, that says its knowledge is ancient.",
+     "example": "Five engineers at the Indian Institute of Science tested its designs in 1974.",
+     "art": "An old book open beside a model aircraft."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "Which gives a wing more extra lift: flying twice as fast, or having wings twice as big?",
+     "opts": [
+      "Wings twice as big, which gives four times the lift",
+      "Both give exactly the same lift",
+      "Flying twice as fast, which gives about four times the lift",
+      "Neither changes the lift"
+     ],
+     "a": 2,
+     "why": "Lift grows with the square of the speed, so twice the speed gives about 4 times the lift. Twice the wing area gives only 2 times.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why do planes at a high, thin-air airport such as Leh need longer take-off runs?",
+     "opts": [
+      "Thin air gives less lift, so they must go faster",
+      "The runway there is steeper",
+      "Planes weigh more at high places",
+      "Mountain winds always blow from behind"
+     ],
+     "a": 0,
+     "why": "Lift depends on how dense the air is. In thin air the same wing makes less lift, so the plane must reach a higher speed before it can leave the ground.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A glider flies at 40 kilometres per hour. At 80, with the same tilt, the lift is about:",
+     "opts": [
+      "2 times as big",
+      "8 times as big",
+      "16 times as big",
+      "4 times as big"
+     ],
+     "a": 3,
+     "why": "Doubling the speed gives 2 × 2 = 4 times the lift. 2 forgets the square, and 8 is the cube.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A glider flies level at a steady speed. Its lift is 300 newtons. How heavy is the glider?",
+     "opts": [
+      "More than 300 newtons",
+      "300 newtons",
+      "Less than 300 newtons",
+      "It cannot be told"
+     ],
+     "a": 1,
+     "why": "In steady level flight, lift equals weight. Bigger lift would make the glider climb, and smaller lift would make it sink.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two planes have the same wings, but one is four times heavier. How much faster must the heavy one fly?",
+     "opts": [
+      "Four times as fast",
+      "The same speed",
+      "Sixteen times as fast",
+      "Twice as fast"
+     ],
+     "a": 3,
+     "why": "Lift grows with the square of the speed, so the speed needed grows with the square root of the weight. The square root of 4 is 2.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A pilot keeps tilting the nose up. At a big tilt the air tumbles over the top and the lift suddenly drops. What is this called?",
+     "opts": [
+      "A stall",
+      "A glide",
+      "A thermal",
+      "A shock wave"
+     ],
+     "a": 0,
+     "why": "At a large angle of attack the smooth flow breaks away from the top of the wing, and lift falls. That is a stall.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A plane has stalled. What should the pilot do first?",
+     "opts": [
+      "Tilt the nose up more",
+      "Turn the engines off",
+      "Lower the nose, to reduce the tilt",
+      "Draw the flaps in"
+     ],
+     "a": 2,
+     "why": "A stall comes from too much tilt, so lowering the nose lets the air flow smoothly again and the lift returns.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A glider falls 500 metres while flying 15 kilometres forward. What is its glide ratio?",
+     "opts": [
+      "15",
+      "30",
+      "0.03",
+      "3"
+     ],
+     "a": 1,
+     "why": "15 kilometres is 15,000 metres, and 15,000 ÷ 500 = 30. 15 mixes kilometres with metres, and 0.03 turns the sum upside down.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Two gliders have the same wings. One carries 20 kilograms of water. Along the same slope, the heavy one will:",
+     "opts": [
+      "Fly slower and go much farther",
+      "Fly slower and drop at once",
+      "Fly at the same speed and go less far",
+      "Fly faster and go about as far"
+     ],
+     "a": 3,
+     "why": "The glide ratio comes from the shape of the wing. More weight needs more lift, which the wing gets by flying faster along the same slope.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says the engines hold an airliner up. What is the best reply?",
+     "opts": [
+      "The wings hold it up, and the engines push it forward against drag",
+      "The engines hold it up, and the wings only steer",
+      "The engines and wings share the weight equally",
+      "Nothing holds it up, because air is too thin"
+     ],
+     "a": 0,
+     "why": "The wings make the lift. The engines send air backward so the plane is pushed forward, and in steady flight they only have to equal the drag.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "An airliner weighs 690,000 newtons and its glide ratio is 17. About how hard do its engines push in steady level flight?",
+     "opts": [
+      "690,000 newtons",
+      "17 newtons",
+      "About 40,000 newtons",
+      "About 11,700,000 newtons"
+     ],
+     "a": 2,
+     "why": "Thrust equals drag, and drag is the weight divided by the glide ratio. 690,000 ÷ 17 is close to 40,000 newtons, about one-seventeenth of the weight.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says only turned air explains lift, and 'lower pressure above' is wrong. What is the best reply?",
+     "opts": [
+      "Both are wrong",
+      "Both describe the same push in different ways",
+      "Pressure is right, and turned air is a myth",
+      "Your friend is right, and pressure is a myth"
+     ],
+     "a": 1,
+     "why": "The wing turns the air down and the pressure differs above and below, and both are true descriptions of one push. People argue about which to teach first.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.p",
+   "value": "Sort each one by whether it makes lift or makes thrust."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.p",
+   "value": "Draw a plane in level flight with four arrows: lift, weight, thrust and drag. Label each."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": "A plane with lift up from the wings, weight down, thrust forward and drag backward, with each arrow labelled."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13",
+   "value": {
+    "t": "write",
+    "p": "Why does an airliner slide out flaps before landing, and draw them in again after take-off?",
+    "lines": 3,
+    "a": "Flaps make the wing bigger and more curved, so it makes enough lift at the slow landing speed. They add a lot of drag, so the pilots draw them in once the plane has climbed away.",
+    "why": "A strong answer says what flaps do for lift at slow speed and what they cost in drag.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "A paper dart carries about 170 grams on each square metre of wing. An airliner carries about 570 kilograms. Which must fly faster, and why?",
+    "opts": [
+     "The paper dart, because it is smaller",
+     "Both fly at the same speed",
+     "Neither, because the engines hold them up",
+     "The airliner, because each square metre of wing carries far more"
+    ],
+    "a": 3,
+    "why": "Each square metre of the airliner's wing must make over three thousand times as much lift, so the plane must fly much faster.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1",
+   "value": {
+    "t": "fill",
+    "p": "A paper plane of 6 grams has 0.04 square metres of wing. Its wing loading is ____ grams on each square metre.",
+    "a": [
+     "150"
+    ],
+    "why": "6 ÷ 0.04 = 150 grams on each square metre.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "An airliner flies at 840 kilometres per hour. Why are its wings swept back?",
+    "opts": [
+     "To look better",
+     "To carry more passengers",
+     "To handle the fast air near the speed of sound",
+     "To keep the engines cool"
+    ],
+    "a": 2,
+    "why": "Near the speed of sound, air flowing over a straight wing forms a shock wave and the drag rises steeply. A swept wing delays this.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": "Answers vary. A strong answer says a claim should be tested. A study in 1974 tested the Vymanika Shastra and found its designs could not fly. The stories can still be valued as stories."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "A plane takes off at Leh, where the air is about seven-tenths as dense as at Chennai. To get the same lift, it must fly:",
+    "opts": [
+     "About 30 percent slower",
+     "At exactly the same speed",
+     "About twice as fast",
+     "About one-fifth faster"
+    ],
+    "a": 3,
+    "why": "Thin air gives less lift at a given speed, so the speed must rise. 1.2 × 1.2 × 0.7 comes to about 1, so a speed of 1.2 times makes up for the thinner air.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12",
+   "value": {
+    "t": "count",
+    "p": "A two-seat glider of 600 kilograms has 15 square metres of wing. How many kilograms does each square metre carry?",
+    "a": "40",
+    "why": "600 ÷ 15 = 40 kilograms on each square metre.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13",
+   "value": {
+    "t": "fill",
+    "p": "A glider has a glide ratio of 25. Its lift is 5,000 newtons. Its drag is ____ newtons.",
+    "a": [
+     "200"
+    ],
+    "why": "The glide ratio is lift divided by drag, so drag is 5,000 ÷ 25 = 200 newtons.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14",
+   "value": {
+    "t": "mcq",
+    "p": "A racing car carries a wing set upside down. What does the wing do?",
+    "opts": [
+     "Pushes the car down onto the track",
+     "Pushes the car up off the track",
+     "Pushes the car forward",
+     "Makes no force at all"
+    ],
+    "a": 0,
+    "why": "A wing pushes across the flow in whichever direction it is set. Upside down it pushes down, so the tyres grip better in corners.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8",
+   "value": {
+    "t": "write",
+    "p": "Sarla Thakral, Mary Jackson and Charles Taylor did real work in flight and were left out of many books. Why might that happen?",
+    "lines": 3,
+    "a": "Answers vary. A good answer says books often tell the story of a few famous people, and that women, Black people and workers such as mechanics were often not given credit. We can look for the others and name them.",
+    "why": "A strong answer is calm, names a reason, and says what we can do now.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "Which wings suit a crow that must dodge between buildings?",
+    "opts": [
+     "Long narrow wings, like an albatross",
+     "Wings with no curve at all",
+     "Swept-back wings, like an airliner",
+     "Short broad wings, which turn quickly"
+    ],
+    "a": 3,
+    "why": "A short broad wing wastes more lift at its tips but is strong and quick to turn. A long narrow wing glides far and turns slowly.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1.qty",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "The aim is not to pick a winner. Scientists use all three and argue about which to teach first. Some books say the air over the top must catch up with the air below. Wind tunnel films show that this is false."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.6",
+   "value": {
+    "f": "At Leh the air is about seven-tenths as dense as at Chennai. About how much faster must a plane fly there to make the same lift?",
+    "b": "About one-fifth faster. 1.2 × 1.2 × 0.7 comes to about 1."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9",
+   "value": {
+    "f": "Two gliders have the same wings, but one carries 10 kilograms of water. Which flies faster along the glide, and which goes farther?",
+    "b": "The heavy one flies faster, and both go about as far. The glide ratio comes from the shape of the wing, and more weight only raises the speed."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.4.b",
+   "value": "3 times as fast. The square root of 9 is 3, so nine times the weight needs three times the speed."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.parent",
+   "value": "Accept either answer on the card that asks you to defend one, if it comes with a reason."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Birds that fly in a V formation use less effort than birds flying alone. Watch a flock of birds or geese in a picture or in the sky, and notice the shape they make."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5",
+   "value": {
+    "text": "Walk along a clear corridor holding a postcard upright, with its face to the wind you make. Notice how it pushes back on your hand.",
+    "art": "A child walking down a corridor holding an upright postcard with a backward arrow."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.1",
+   "value": {
+    "q": "Which gives a wing more lift at the same speed, thick air or thin air?",
+    "a": "Thick air."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What is the angle between a wing and the air meeting it called?",
+    "a": "The angle of attack."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.6",
+   "value": {
+    "q": "What does a wing do to the air, to make lift?",
+    "a": "It sends the air downward."
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "Make a table with a row for each day. Add columns for the time, the weather, the birds you saw, and your count of flaps and glides."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "The dart carries close to 167 grams on each square metre, or 0.17 kilograms. The airliner carries close to 570 kilograms. That is about 3,400 times as much."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "5 ÷ 0.03 is close to 167 grams. 70,000 ÷ 122 is close to 574, so about 570 kilograms. 570 ÷ 0.167 is about 3,400."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "The speed needed goes up as the square root of the weight does. The square roots of 4, 9 and 2 are 2, 3 and 1.41."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The deepest hole ever drilled goes down about 12 kilometres, but the centre is 6,400 kilometres down. How do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Seismometers all over the world record the waves. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham saw that waves reaching the far side of the Earth came late, so the Earth must have a core. The side-to-side waves did not come through it at all. Later this was read as a sign that the outer core is liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there. She showed that inside the liquid lies a solid ball, the inner core."
+  }
+ ]
+}

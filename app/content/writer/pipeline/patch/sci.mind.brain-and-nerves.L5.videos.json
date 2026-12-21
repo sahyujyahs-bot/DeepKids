@@ -1,0 +1,27 @@
+{
+ "unit": "sci.mind.brain-and-nerves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Action Potential",
+    "channel": "Amoeba Sisters",
+    "mins": 11,
+    "youtube": "-uty1gne6zs",
+    "why": "A nerve signal travels down a neuron as a spike of electric charge, and the animation shows how."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Prof. Pawan Sinha and Project Prakash",
+    "channel": "WBUR",
+    "mins": 3,
+    "youtube": "H_M8yK7m5Ts",
+    "why": "Prof. Pawan Sinha explains Project Prakash, where children in India gained sight after operations."
+   }
+  }
+ ]
+}

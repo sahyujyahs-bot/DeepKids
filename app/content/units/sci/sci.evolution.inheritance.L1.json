@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card says that all people are alike in many ways, and that each person is also different.",
-   "art": "A row of five children of different heights, skin colours and hair, all holding hands and laughing."
+   "art": "A row of five children of different heights, skin colours and hair, all holding hands and laughing.",
+   "tier": "req"
   },
   {
    "concept": "Children inherit features from both parents",
@@ -94,7 +95,8 @@
     }
    ],
    "context": "This card says how children get features from their parents.",
-   "art": "A mother, a father and a daughter in a row. A dotted line joins the mother's dimple to the girl's dimple, and another joins the father's eyebrows to the girl's eyebrows."
+   "art": "A mother, a father and a daughter in a row. A dotted line joins the mother's dimple to the girl's dimple, and another joins the father's eyebrows to the girl's eyebrows.",
+   "tier": "req"
   },
   {
    "concept": "Why children of the same parents are not the same",
@@ -117,7 +119,8 @@
     }
    ],
    "context": "This card says why brothers and sisters, and peas from one pod, are not exactly the same.",
-   "art": "A mother cat lying with four kittens of different colours: one black, one ginger, one white and one patchy."
+   "art": "A mother cat lying with four kittens of different colours: one black, one ginger, one white and one patchy.",
+   "tier": "rec"
   },
   {
    "concept": "A seed carries the parent plant's features",
@@ -140,7 +143,8 @@
     }
    ],
    "context": "This card says how a seed or a cut stem grows into a plant like the parent.",
-   "art": "A pea plant with white flowers and green pods climbing a stick in a pot, with a split pea beside the pot showing the tiny baby plant inside."
+   "art": "A pea plant with white flowers and green pods climbing a stick in a pot, with a split pea beside the pot showing the tiny baby plant inside.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -406,7 +410,11 @@
       },
       {
        "f": "Two peas from one pod",
-       "b": "Alike: both green and round. Different: their size."
+       "b": "Alike: both green and round. Different: their size.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cat and her kitten",
@@ -442,7 +450,11 @@
       },
       {
        "f": "A crow and a pigeon",
-       "b": "Alike: both birds, with wings and feathers. Different: their colour and their call."
+       "b": "Alike: both birds, with wings and feathers. Different: their colour and their call.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You and your brother, sister or cousin",
@@ -450,7 +462,11 @@
       },
       {
        "f": "Two street dogs",
-       "b": "Alike: four legs, a tail, a wet nose. Different: their colour and their bark."
+       "b": "Alike: four legs, a tail, a wet nose. Different: their colour and their bark.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mint plant and her cut stem growing roots",
@@ -462,11 +478,19 @@
       },
       {
        "f": "Your two hands",
-       "b": "Alike: five fingers each. Different: one is left and one is right, and their lines differ."
+       "b": "Alike: five fingers each. Different: one is left and one is right, and their lines differ.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hen and her chick",
-       "b": "Alike: both birds, with a beak and two legs. Different: the chick has soft fluff."
+       "b": "Alike: both birds, with a beak and two legs. Different: the chick has soft fluff.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You and your Ammamma, Paati, Nani or Dadi",
@@ -474,7 +498,11 @@
       },
       {
        "f": "Two bananas from one bunch",
-       "b": "Alike: the same colour and taste. Different: their size and their curve."
+       "b": "Alike: the same colour and taste. Different: their size and their curve.",
+       "img": {
+        "src": "media/cards/inheritance-L1-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An elephant mother and her calf",
@@ -742,7 +770,8 @@
      "kid": "Say what you found. Say what you saw. Why do you think it happened?",
      "parent": "A strong answer: the peas are all green and round because they are all babies of pea plants. They are different sizes probably because each pea grew in their own spot and may have got a different share of food. Let your child say it in their own words first. Cook the peas afterwards in a sundal, kurma or poha."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pod Sisters and Brothers: are the peas in one pod all the same?\": 5 fresh green pea pods, sheet of white paper and a pencil, steel plate, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -836,7 +865,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Old Photos: which features came from my family?\": family photos on a phone or in an album: the child, mirror, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -904,7 +934,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Elders: who else in the family has it?\": phone, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1017,7 +1048,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mint Babies: a plant with only one parent\": bunch of mint, clear glass or jar, water, pot of soil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1090,7 +1122,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design Three Babies\": paper, crayons or colour pencils, scissors and old magazines. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

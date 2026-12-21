@@ -62,13 +62,13 @@
    "term": "Detritivore",
    "meaning": "An animal who eats detritus and breaks it into smaller pieces.",
    "example": "An earthworm, a millipede, a dung beetle and a mangrove crab.",
-   "art": "A millipede and an earthworm on a dead leaf, with a dung beetle rolling a ball beside them."
+   "art": "A millipede and an earthworm on a dead brown leaf in the soil, with a dung beetle rolling a round ball of dung beside them. Each is drawn clearly. Label: DETRITIVORES."
   },
   {
    "term": "Decomposer",
    "meaning": "A fungus or a bacterium who digests dead matter outside her body and soaks up the food. She sends the atoms back into the soil, water and air.",
    "example": "The mould that grows on a damp chapati, and the white threads under a fallen log.",
-   "art": "White fungus threads spreading through a rotting log, with tiny bacteria drawn in a zoom-in circle."
+   "art": "White fungus threads spreading through a rotting log, with a zoom-in circle showing tiny round and rod-shaped bacteria. Small arrows show nutrients going back down into the soil. Label: DECOMPOSERS."
   },
   {
    "term": "Respiration",
@@ -104,13 +104,13 @@
    "term": "Chemical energy",
    "meaning": "Energy stored in the way atoms are joined together. Sugar, starch and fat hold a lot of it.",
    "example": "A peanut holds chemical energy, which comes out as heat and light when it burns.",
-   "art": "A peanut drawn as a box with a small spring-like bond picture inside, and a flame and heat waves coming from the peanut."
+   "art": "A peanut drawn as a box with a small spring-like bond picture inside, and a flame with heat waves coming from the peanut held on a pin. Label: CHEMICAL ENERGY."
   },
   {
    "term": "Chemosynthesis",
    "meaning": "Making food from chemicals instead of from sunlight. Some bacteria do this.",
    "example": "Bacteria near hot deep-sea vents use a smelly gas, hydrogen sulfide, to make food for tube worms.",
-   "art": "A tall white and red tube worm beside a black smoky vent on the dark sea floor, with tiny bacteria drawn in a zoom-in circle."
+   "art": "A tall white and red tube worm beside a black smoky vent on the dark sea floor, with a zoom-in circle showing tiny bacteria inside her. No Sun in the picture. Label: CHEMOSYNTHESIS."
   },
   {
    "term": "Energy flow",
@@ -131,7 +131,8 @@
     "In the sea off Kerala: tiny algae (level 1), sardines or mathi (level 2 or 3), tuna (level 4)."
    ],
    "art": "A staircase going up from a rice plant to a snake, with the level number on each step and an arrow from each step to the next.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How little of the Sun a plant catches",
@@ -144,7 +145,8 @@
     "Coal is plant energy stored for about 300 million years. When coal burns, it gives back sunlight that fell on forests long before dinosaurs."
    ],
    "art": "Sunlight arrows falling on a rice field, with most arrows bouncing away or turning into heat, and only a few thin arrows ending in grains of rice.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Three exits: where the energy of a meal goes",
@@ -157,7 +159,8 @@
     "A child grows only a little each month. Most of the food she eats goes to run her body and to keep her warm."
    ],
    "art": "A grasshopper on a leaf with three arrows leaving her: a pile of dung, red heat waves, and a thin arrow into a small egg.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Respiration: why every living body gives off heat",
@@ -170,7 +173,8 @@
     "A crowd of children in a small room warms the room, because each child is making heat."
    ],
    "art": "A cell as a round room, with sugar and oxygen coming in on the left, and carbon dioxide, water and red heat waves going out on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why 'about a tenth', and why it changes",
@@ -183,7 +187,8 @@
     "Plankton in the sea pass on a bigger share than a cow does, because plankton are not warm-blooded."
    ],
    "art": "Two food bowls with arrows: a hen with a thin arrow going to a small egg and thick red heat waves, and a fish with a thicker arrow going to a larger body.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Three pyramids: numbers, biomass and energy",
@@ -196,7 +201,8 @@
     "Any place: the energy bars always shrink upwards, because heat leaves at every step."
    ],
    "art": "Three side-by-side pyramids for the same grass field, labelled numbers, biomass and energy, each drawn from bars of different widths.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Upside-down pyramids",
@@ -209,7 +215,8 @@
     "In many open seas, the weight of tiny animals at one moment is more than the weight of the algae."
    ],
    "art": "Two pyramids side by side: a spindle-shaped banyan numbers pyramid, and an upside-down biomass pyramid for the open sea with tiny algae at the thin bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Food webs and levels that are not whole numbers",
@@ -222,7 +229,8 @@
     "A person who eats mostly rice, dal and vegetables, with a little curd, is a little above 2."
    ],
    "art": "A crow in the middle of a web with a number 2.5 above her head, and arrows from grain, fruit and insects joining at her.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The dead-leaf chain",
@@ -235,7 +243,8 @@
     "Cow dung, then dung beetle, then mynah, then a cat."
    ],
    "art": "A mangrove leaf falling into the mud, with arrows to a crab, a tiny worm, a prawn, a fish and a heron.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Atoms go round, energy goes through",
@@ -248,7 +257,8 @@
     "Satellites measure the light the Earth receives and the heat it gives out, and the two nearly match."
    ],
    "art": "A circle of arrows for atoms going round between air, a leaf, a deer and soil, and a straight arrow of energy going from the Sun through them and out to space.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Who runs a food web: the plants below or the hunters above?",
@@ -274,7 +284,8 @@
      "who": "Both views together",
      "explanation": "Many ecologists today say both are true. Which one is stronger depends on the place. Hunters seem to matter more in lakes and seas, and plants set the limits more on dry land."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "The hidden eaters: parasites, microbes and viruses",
@@ -287,7 +298,8 @@
     "A virus that bursts a sea alga lets bacteria feed on the alga's insides."
    ],
    "art": "A zoom-in circle of seawater with bacteria, viruses and a burst alga, beside a normal food chain of algae, tiny animals and fish.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -437,7 +449,7 @@
   ],
   "art": [
    "A girl and her grandmother on a muddy bund beside a flooded paddy field at dawn, holding up an almost empty net, with white egrets standing in the shallows.",
-   "A canal bend where half the mangrove trees have been cut, with stumps in the mud and a new wooden landing for boats.",
+   "A canal bend where half the mangrove trees have been cut. Stumps stand in the mud, green mangroves remain on the far side, and a new wooden landing for boats juts into the water.",
    "A girl holding an onion bag of brown leaves in a creek, and looking at one slimy brown leaf through a lens, with a small crab pulling a bit of leaf into the mud.",
    "A long line of women pushing long green mangrove seeds into the mud at the canal bend, with the grandmother and the girl watching."
   ]
@@ -1468,7 +1480,8 @@
      },
      "context": "This is the last step of the Peanut test. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Peanut Full of Sunshine: how much of a bite's energy can you catch?\": 8 raw unsalted cashew nuts, small thin metal tin that holds at least 150 millilitres, digital cooking thermometer with a probe, measuring cup or a small tumbler marked at 100 millilitres, jug of cold tap water, steel lid or a small steel plate, kitchen tongs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1631,7 +1644,8 @@
      },
      "context": "This is the last step of the Warm Seeds test. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Warm Seeds: do living things give off heat?\": 2 cups of whole green moong with the skin on, 3 steel boxes or plastic tubs of the same size, digital cooking thermometer with a probe, big cardboard box or a thermocol box that all three tubs fit in, pan and a stove, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1728,7 +1742,8 @@
      "parent": "The weight pyramid is narrow at the very bottom, because the algae are eaten as quickly as they grow. The energy pyramid is wide at the bottom, because the algae make far more food each year than any other level. The numbers are made up to show the pattern.",
      "context": "In this step, you make a pyramid of weights for the open sea. You also make a pyramid of energy. Only one of them can be upside down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pyramid Strips: numbers, weight and energy\": A4 paper, coloured pencils, data cards in the steps. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1831,7 +1846,8 @@
      "context": "In this step, you look at the animals that fell into the jar. These animals eat dead leaves or each other.",
      "think": "Which litter gave the most animals? Why do you think so?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who lives in the dead leaves? A funnel trap for tiny animals\": clear plastic bottle of 1.5 or 2 litres, square of mosquito net or window net, 2 cups of leaf litter, jar or a cup with a little damp tissue paper in the bottom, desk lamp with a bright bulb, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1904,7 +1920,8 @@
      "think": "If you swapped the fish fry for a vegetable, what would your level be?",
      "context": "In this step, you work out your own trophic level for one lunch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Level of My Lunch\": paper and a pencil, plate of your own lunch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1992,7 +2009,8 @@
      "think": "What is the level of your whole family's food? What would change it most?",
      "context": "This is the last step of the project. You draw the poster and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Day of Food, Traced Back to the Sun\": notebook or large paper, coloured pencils and a ruler, calculator, kitchen packets and labels from the day's food. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2078,7 +2096,8 @@
      "think": "Cows eat straw that people cannot digest. Is a cow a waste of energy or a way to use energy that would be wasted?",
      "context": "This is the last step of Feed the Village. You choose a plan and say why it works."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feed the Village: twelve fields, eighty mouths\": 12 paper squares or bottle caps, three colours of pencil: one, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

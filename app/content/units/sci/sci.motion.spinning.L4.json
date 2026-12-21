@@ -26,25 +26,25 @@
    "term": "Circular motion",
    "meaning": "Moving round and round in a circle. A thing in circular motion changes its direction every moment.",
    "example": "A stone whirled on a string, and a car going round a roundabout, are in circular motion.",
-   "art": "A stone on a string moving in a circle, with small arrows along the circle showing the changing direction."
+   "art": "A stone on a string moving in a circle seen from above, with small arrows along the circle showing the direction changing at each point, and the string drawn from the centre to the stone."
   },
   {
    "term": "Centre",
    "meaning": "The middle point of a circle. Every point on the circle is the same distance from it.",
    "example": "The centre of a merry-go-round is the post in the middle.",
-   "art": "A merry-go-round seen from above with a dot at the centre and a line to the edge."
+   "art": "A merry-go-round seen from above as a large circle with a dot at the centre marked 'centre' and a straight line from the dot to the edge, with horses drawn at equal distances around the edge."
   },
   {
    "term": "Radius",
    "meaning": "The distance from the centre of a circle to its edge. A small radius means a tight circle, and a big radius means a wide circle.",
    "example": "A string 40 centimetres long makes a circle with a radius of 40 centimetres.",
-   "art": "A circle with a line from the centre to the edge labelled radius, and a tape measure beside it."
+   "art": "A circle with a line from the centre to the edge labelled 'radius', and a tape measure laid along the line marked '40 centimetres', with a small circle for a tight bend and a wide circle for a wide bend beside it."
   },
   {
    "term": "Tangent",
    "meaning": "A straight line that just touches a circle at one point, and points the way a thing on the circle is moving at that moment.",
    "example": "Sparks from a grinding wheel fly off along tangents.",
-   "art": "A circle with a straight line touching it at one point and a spark flying along that line."
+   "art": "A circle with a straight line touching it at one point and a spark flying along that line, drawn as a grinding wheel with a tool at its edge, labelled 'tangent'."
   },
   {
    "term": "Centripetal force",
@@ -62,7 +62,7 @@
    "term": "Inertia",
    "meaning": "The way every thing keeps doing what it is doing. A moving thing goes in a straight line at the same speed until a force changes it.",
    "example": "A coin on a spinning turntable wants to go straight on, and slides off when the friction is not enough.",
-   "art": "A coin leaving the edge of a turntable along a straight line."
+   "art": "A coin leaving the edge of a turntable along a straight line away from the circle, with a dotted circle for the turntable and a straight arrow for the coin's path, labelled 'goes straight on'."
   },
   {
    "term": "Tension",
@@ -74,31 +74,31 @@
    "term": "Friction",
    "meaning": "The grip between two surfaces that touch. It works against sliding.",
    "example": "Friction between a tyre and the road gives a car the pull it needs to take a bend.",
-   "art": "A car tyre on a road with a small arrow pointing inward at the contact point on a bend."
+   "art": "A car tyre on a road seen from above on a bend, with a small arrow pointing inward at the contact point labelled 'friction' and a dotted curve of the road ahead, with a car body above."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things because they have mass. The Earth's gravity pulls everything towards the ground, and holds the Moon in its path.",
    "example": "Gravity pulls a dropped tumbler down, and holds the Moon near the Earth.",
-   "art": "The Earth with an arrow of gravity pulling the Moon and a stone."
+   "art": "The Earth drawn as a blue ball with an arrow of gravity pulling the Moon towards it and a stone falling towards it, with the Moon drawn in its path and the Sun small in one corner."
   },
   {
    "term": "Orbit",
    "meaning": "The path of one thing going round another because of gravity.",
    "example": "The Moon is in orbit round the Earth, and the Earth is in orbit round the Sun.",
-   "art": "The Sun, the Earth and the Moon, with a ring showing each orbit."
+   "art": "The Sun in the centre, the Earth in a ring around it and the Moon in a smaller ring around the Earth, with orbit rings drawn as dotted circles and each labelled."
   },
   {
    "term": "Mass",
    "meaning": "How much matter a thing has. More mass means a bigger pull is needed to turn it.",
    "example": "A heavy stone on a string pulls harder on your hand than a light one at the same speed.",
-   "art": "A heavy stone and a light bag whirling on equal strings, with a longer arrow for the heavy stone."
+   "art": "A heavy stone and a light bag whirling on equal strings from two hands, with a longer arrow along the string for the heavy stone and a short arrow for the light bag, labelled 'heavy pulls more'."
   },
   {
    "term": "Turn",
    "meaning": "One full trip round a circle, back to the start. Scientists also say a revolution.",
    "example": "A bag that goes round 10 times in 10 seconds makes one turn every second.",
-   "art": "A bag on a string with a dotted circle and a counter showing 1, 2 and 3 turns."
+   "art": "A bag on a string with a dotted circle showing its path, and a small counter beside it showing 1, 2 and 3 turns with an arrow, with a start mark on the circle."
   },
   {
    "term": "Centrifuge",
@@ -110,13 +110,13 @@
    "term": "Banked bend",
    "meaning": "A bend in a road or a railway line that is tilted, with the outside edge higher than the inside edge. The tilt makes part of the push of the ground point towards the middle of the bend.",
    "example": "On many railway curves, the outer rail is raised a little.",
-   "art": "A railway curve seen end-on, with the outer rail higher than the inner rail and a train leaning slightly in."
+   "art": "A railway curve seen end-on, with the outer rail higher than the inner rail and a train leaning slightly in, and a small arrow of the push of the ground pointing towards the middle of the bend."
   },
   {
    "term": "Speed",
    "meaning": "How far a thing moves in a certain time, such as metres every second.",
    "example": "A bag that goes round a circle 2 metres long in 1 second has a speed of 2 metres per second.",
-   "art": "A bag on a circle with a stopwatch showing 1 second and an arrow of its speed."
+   "art": "A bag on a string moving round a circle with a stopwatch beside it showing 1 second, and a short arrow of its speed along the circle, labelled 'one trip in 1 second'."
   }
  ],
  "explanations": [
@@ -133,7 +133,8 @@
    "perspectives": [],
    "art": "Three small pictures in a row: a whirled bag with a string arrow to the centre, a car on a bend with a tyre arrow to the centre, and the Moon with a gravity arrow to the Earth.",
    "context": "This card gives the main idea of the unit: a thing going round needs a pull towards the middle.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Without the pull, a thing flies off in a straight line",
@@ -148,7 +149,8 @@
    "perspectives": [],
    "art": "A circle with a stone moving round it, and three straight lines at different points showing where the stone would go if let go there.",
    "context": "This card explains what happens when the pull towards the middle stops.",
-   "how": "a4"
+   "how": "a4",
+   "tier": "req"
   },
   {
    "concept": "A faster circle needs a much bigger pull",
@@ -163,7 +165,8 @@
    "perspectives": [],
    "art": "Two whirlers side by side: one with 4 coins hanging and the bag going round slowly, and one with 16 coins hanging and the bag going round twice as fast.",
    "context": "This card is about how the pull changes when the speed changes.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "A tighter circle needs a bigger pull",
@@ -178,7 +181,8 @@
    "perspectives": [],
    "art": "A coin near the middle and a coin near the edge of a turntable, with a longer arrow on the outer coin.",
    "context": "This card is about how the pull changes when the circle gets smaller or bigger.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "More mass needs a bigger pull: the whole rule in one sentence",
@@ -193,7 +197,8 @@
    "perspectives": [],
    "art": "A formula card showing mass, speed and radius with three arrows: bigger mass, bigger pull; bigger speed, much bigger pull; bigger radius, smaller pull.",
    "context": "This card puts all three changes into one rule, and gives numbers.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "rec"
   },
   {
    "concept": "The outward feeling on a bend is your own body going straight",
@@ -208,7 +213,8 @@
    "perspectives": [],
    "art": "A top view of a bus turning left, with a girl pressed against the right window, an arrow from the window pointing inward, and a dotted line showing the straight path her body wants.",
    "context": "This card explains the feeling of being pushed outward on a bend.",
-   "how": "a2"
+   "how": "a2",
+   "tier": "rec"
   },
   {
    "concept": "A spin sorts things: the dryer, the cream separator and the centrifuge",
@@ -223,7 +229,8 @@
    "perspectives": [],
    "art": "A spin dryer drum with clothes against the wall and water drops leaving through holes, beside a test tube with settled blood cells at the outer end.",
    "context": "This card is about how spinning separates parts of a mixture.",
-   "how": "a4"
+   "how": "a4",
+   "tier": "rec"
   },
   {
    "concept": "Bends in roads, rails and cycles: friction, tilt and lean",
@@ -238,7 +245,8 @@
    "perspectives": [],
    "art": "Three small pictures: a car sliding straight off a wet bend, a railway curve with the outer rail higher, and a cyclist leaning into a turn.",
    "context": "This card explains why bends are dangerous at speed, and what builders and riders do about it.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "Circles that go up and down: buckets, loops and giant wheels",
@@ -253,7 +261,8 @@
    "perspectives": [],
    "art": "A girl swinging a bucket in a vertical circle, with the bucket at the top upside down and the water staying in it.",
    "context": "This card is about circles that go up and down, such as a swung bucket and a loop.",
-   "how": "a3"
+   "how": "a3",
+   "tier": "opt"
   },
   {
    "concept": "The Moon and the satellites: falling and always missing",
@@ -267,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A very tall mountain on the Earth with three cannonballs fired at different speeds, the fastest going right round the Earth.",
-   "context": "This card applies the same idea to the Moon and to satellites."
+   "context": "This card applies the same idea to the Moon and to satellites.",
+   "tier": "rec"
   },
   {
    "concept": "Is centrifugal force real?",
@@ -296,7 +306,8 @@
     }
    ],
    "art": "A girl in a spinning drum fairground ride pressed against the wall, with two thought bubbles beside her, one saying 'inertia' and one saying 'centrifugal force'.",
-   "context": "This card is about a question scientists still discuss: whether the outward feeling should be called a force."
+   "context": "This card is about a question scientists still discuss: whether the outward feeling should be called a force.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -970,7 +981,8 @@
      "parent": "After your child has said their ideas, tell them: this fits the rule. Twice the speed needs four times the pull. Four times the coins needed only about twice the turns. If the results were messy, say that scientists see that too, and that is why we do each setting three times.",
      "context": "In this step, you say what you found, how you know, and why you think it happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Whirler: how fast must a bag go round for each size of pull?\": plastic ball-pen barrel about 12 centimetres long, strong thin string or cotton thread about 1.5 metres long, very light soft bag: a small cloth or handkerchief tied round 2 one-rupee coins, small pouch, piece of coloured tape, phone or watch with a stopwatch, clear space about 3 metres across. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1172,7 +1184,8 @@
      "parent": "After your child has said their ideas: friction is the pull towards the middle. A coin slides off when the speed is too high for the friction to hold it. The pull needed grows with the distance from the middle and with the square of the speed. The friction available grows with the weight, and so does the pull needed. So the weight cancels, and only the distance and the roughness are left.",
      "context": "In this step, you say what you found, how you know, and why you think it happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coins on the Turntable: which one slides off first?\": turntable you can turn by hand, smooth flat steel plate, 6 one-rupee coins, marker or chalk, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1293,7 +1306,8 @@
      "parent": "After your child has answered: the string pulls the sock inward, towards the middle, and the sock pulls the string outward just as hard. Your fingers feel the outward pull of the sock. The pull on the sock itself is the one that makes it go round.",
      "context": "In this step, you find out which way the string pulls the sock."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Pull: three little tests with one sock\": long shoelace or string about 1 metre long, soft rolled sock, 10 one-rupee coins, clear space about 3 metres across. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1407,7 +1421,8 @@
      "parent": "After your child has answered: the marble presses on the wall because it tries to go straight on. The wall pushes back inward, and that push is what bends the marble's path into a circle. The wall pushes the marble inward. The outward press on the wall comes from the marble itself.",
      "context": "In this step, you find out what pushes the marble inward."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Marble in the Kadai: how high will it climb?\": steel kadai or a wide deep bowl with smoothly curved sides, marble, firm table or a clear floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1522,7 +1537,8 @@
      "parent": "After your child has answered: a thing in a vertical circle must go fast enough at the top, so that gravity alone does not pull it away from the track or the bucket. This is why a roller coaster has to start high, and why a loop must be built carefully.",
      "context": "In this step, you link the bucket to a roller-coaster loop."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water Stays Up: the slowest swing that keeps the water in\": light plastic bucket or a plastic bathroom mug with a strong handle, open outdoor space, helper with a phone or watch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1637,7 +1653,8 @@
      "parent": "After your child has answered: the spin does the work. Whatever is held goes round, and whatever is not held goes straight on. A cream separator and a laboratory centrifuge use the same idea, with heavier parts moving to the outside.",
      "context": "In this step, you find out what does the sorting in a spinner."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch the Dryer: where do the water drops go?\": salad spinner with a few wet washed lettuce or coriander leaves, wet open umbrella, sheet of newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1781,7 +1798,8 @@
      "parent": "After your child has answered: in the solar system, the Sun's gravity is the pull, and it gets weaker with distance. That makes far planets even slower than the bag on the longer string. Mercury goes round the Sun in about 88 days, the Earth in one year, Jupiter in about 12 years, and Neptune in about 165 years.",
      "context": "In this step, you link your result to the planets going round the Sun."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Planets on a String: do far planets go round slower?\": whirler from the main experiment: a plastic pen barrel, 4 one-rupee coins, 3 pieces of tape in different colours, phone or watch with a stopwatch, clear space about 3 metres across. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1898,7 +1916,8 @@
      ],
      "context": "In this step, you compare designs and say what gave the pull towards the middle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Keeper: keep three coins on a plate at one turn a second\": turntable you can turn by hand and a flat steel plate, 3 one-rupee coins, pieces of rough cloth, cardboard strips, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

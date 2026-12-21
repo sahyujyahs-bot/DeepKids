@@ -28,7 +28,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   await p.waitForTimeout(300);
   await p.fill("#obName", "Liri");
   await p.click('[data-age="8"]');
-  await p.click('[data-b="combined"]');
+  await p.click('[data-b="combined"]:visible');
   for (let i = 0; i < 8; i++) {
     await p.evaluate(() => {
       for (let i = 0; i < 12; i++) {
@@ -63,6 +63,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
       const p = P.find((q) => q[0] === FXALL.sections[si].id);
       for (let k = 0; p && p[6] && k < (p[4] || 0); k++) fxMark(FXU, p[6] + k, n++ % 2 === 0, "question " + k);
     }
+    r.push("IAm after opening parts: " + (document.querySelector("#fxDlg #fxFab") ? "still there" : "MISSING"));
     // the first 5 parts were read to the end (the feed sets this when the last card is seen)
     P.slice(0, 5).forEach((p) => (fxSt().done[id]["sec:" + p[0]] = 1));
     fxSt().done[id]["man:" + P[P.length - 1][0]] = 1;

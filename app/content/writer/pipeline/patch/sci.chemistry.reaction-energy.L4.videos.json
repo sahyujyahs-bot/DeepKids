@@ -1,0 +1,38 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Hand Warmers Work (THERMAL IMAGING) - Periodic Table of Videos",
+    "channel": "Periodic Videos",
+    "mins": 5,
+    "youtube": "QfC9kifJyWI",
+    "why": "To see the reaction inside a hand-warmer that gives off heat slowly, as iron takes in oxygen."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The chemistry of cold packs - John Pollard",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "hVh-bpAv4_E",
+    "why": "To see how a salt dissolving in water takes heat in, so the pack turns cold."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Rusting Steel Wool",
+    "channel": "Cardiff University School of Chemistry",
+    "mins": 2,
+    "youtube": "DT69oPtMRfs",
+    "why": "To see steel wool rust slowly in air, a reaction between iron and oxygen."
+   }
+  }
+ ]
+}

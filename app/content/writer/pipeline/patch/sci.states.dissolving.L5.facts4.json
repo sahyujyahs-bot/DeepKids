@@ -1,0 +1,23 @@
+{
+ "unit": "sci.states.dissolving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Sugar about 200 g and salt about 36 g per 100 g of water, and 50 mL water plus 50 mL alcohol giving about 97 mL (not found in the page fetched; chalk at about a thousandth of a gram is confirmed).",
+    "Filter paper pores about a hundredth of a millimetre (not looked up; Tyndall in the 1860s and the colloid size range are confirmed).",
+    "Clearing-nut seeds used in India 'for many centuries' (the use is confirmed, the age is not; Jahn's work in Sudan in the 1970s is confirmed).",
+    "Kannauj perfume distillation in copper pots (not looked up; Maria known through Zosimos, and Tsvet in Warsaw being ignored until about 1930, are confirmed).",
+    "Home RO rejects two to three litres per litre; BIS limit of 500 mg per litre TDS (one search did not reach them).",
+    "Chola bronzes about a thousand years old; grey mangroves at Pichavaram (the page names only the genus Avicennia). Kidneys and Kolff 1943 are confirmed.",
+    "Sambhar Lake; rain slightly acid; sea ice less salty than sea water; blood about 9 g salts per litre (not looked up; Halley 1715, Joly 1899 and the Dead Sea at nearly ten times the ocean are confirmed)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 4 confirmed, 0 corrected, 0 softened, 7 left, each confirmed in part. Confirmed in full: Colwell and Huq 2003, the salt and Dandi dates with Gujarat's share, the ion and water-structure history, and the two Upanishad passages with Madhvacharya."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "unit": "sci.health.how-diseases-spread.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "Bacteria who divide in two every 20 minutes can go from one to more than 10 lakh in under 7 hours. Growth of this kind is how milk turns to curd overnight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "Sent to study a typhus epidemic among very poor people in Upper Silesia, Virchow reported that the cure was better food, housing, schooling and pay. He held that disease in a community is first a question of how fairly people live."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "To stop a disease, someone must find where it is coming from. In 1854, in the Soho area of London, more than 500 people died of cholera in about ten days. Doctors of the time held that disease came from bad-smelling air. A doctor named John Snow doubted it. He noted where each person who died had lived, and later drew the deaths on a street map. They crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not the pump's water, stayed well. Snow took what he had found to the local council, and they took the handle off the pump. Today's detectives use the same method with newer tools."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Every strong tool against an epidemic costs something. Closing markets slows a virus and also stops daily wages. Keeping a person in quarantine protects others and takes away that person's freedom. In 1896 plague reached Bombay. The British government passed the Epidemic Diseases Act of 1897. Soldiers searched homes, burned belongings and took people away by force. Many people thought the searches were worse than the plague, and there were protests. In the same city the scientist Waldemar Haffkine made a plague vaccine and tested it first on himself in January 1897. In Pune, the teacher Savitribai Phule and her son Yashwantrao, a doctor, opened a clinic for plague patients. She caught the disease while bringing a sick child there, and died in March 1897."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "In early 2020 scientists at the National Institute of Virology in Pune, whose director at the time was Priya Abraham, grew the COVID-19 virus from the samples of the first patients in Kerala. India was among the first few countries to do so."
+  },
+  {
+   "op": "set",
+   "path": "story.text.4",
+   "value": "'I was twenty-two then,' said Kamala ajji. 'There was a disease called smallpox. You will never meet it. Nobody will. I walked to every house on this map with a picture card of a child with the rash. I asked one question. Have you seen anyone who looks like this?'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "She folded the map. 'The cross in this corner is the last one I ever drew. After that I walked for two more years and never drew another.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "John Donne, Devotions upon Emergent Occasions, Meditation 17, written while he was himself gravely ill and printed in London in 1624"
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.why",
+   "value": "This one has mixed evidence. The other two are well established."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "R0 of measles is about 15 and R0 of another disease is 2.5. What share must be immune for each so that R falls to 1? Use 1 minus 1 divided by R0."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "Measles about 93 out of 100. The other disease 60 out of 100."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "Measles: 1 − 1/15 = 14/15, which is about 93 out of 100. The other disease: 1 − 1/2.5 = 1 − 0.4 = 0.6, which is 60 out of 100."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "In the Paper Slip Outbreak, a sick slip draws 2 of the 30 slips. How many different pairs of slips can it draw? Then say what share of pairs hold no well slip when 15 slips are protected and the sick slip is unprotected."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Paper Slip Outbreak: simulated by program (100,000 runs). Version 1 usually reaches 20 to 27 of the 30 slips in 7 to 10 rounds. Version 2 usually reaches 1 to 8 slips, and about 1 run in 4 ends with just the first slip. A person should still play both versions by hand.",
+    "Views attributed to named living people (Devi Sridhar, Jean Drèze, Sunetra Gupta, Gagandeep Kang, Marc Lipsitch, John Ioannidis, Mark Harrison, David Arnold, Rajnarayan Chandavarkar): the summaries are fair to their published positions as generally known, but a person should confirm each before publication. George Box's line is from 1976.",
+    "Needs a reader of the texts: the paraphrases of Charaka Samhita Vimanasthana 3, Sushruta Samhita Nidanasthana 5 (touch, breath, eating together, shared beds, clothes and garlands), Isha Upanishad 6 and Donne's Meditation 17. The places cited are the standard ones.",
+    "Story: the years were taken out of Kamala's account, because smallpox cases in southern Karnataka as late as 1975 could not be supported (India's last cases were in May 1975, in the north and east). If a year is wanted, check the state's records.",
+    "Game 'Cut the Chain' was simulated by program: careful play wins about 86 in 100, cards played at random about 45 in 100, and playing nothing almost never wins. A person should still play it by hand."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 20 confirmed, 7 corrected, 3 softened, 5 left. The whole unit was read again for accuracy, safety and tone: nothing in it teaches how to make or handle a germ, and the laboratory card stays general. Corrected: John Snow drew his map after the pump handle was removed, so the card no longer says he showed the map to the council; Virchow's typhus report was about the poor of Upper Silesia, not weavers; Priya Abraham was director of the National Institute of Virology in 2020, not now; Donne's Meditation 17 was printed in 1624; the 'why' of quiz 15 pointed at the wrong option; maths 2 no longer calls an R0 of 2.5 'a flu' (the card gives flu a little above 1); maths 3 asked for one share and answered another. Softened: Savitribai Phule 'bringing' the child (sources differ on carrying), the curd example, the story's years. Live sources read: pages on the 1854 Broad Street outbreak, Virchow, the National Institute of Virology, Savitribai Phule and Haffkine (self-test 10 January 1897); the other confirmed items matched standard reference knowledge."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

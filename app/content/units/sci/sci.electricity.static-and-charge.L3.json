@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "A balloon with a zoomed-in circle showing atoms, each with a plus centre and minus electrons, and a label 'plus and minus in balance'.",
-   "context": "This card is about the charge hidden inside everything, and why most things show no sign of it."
+   "context": "This card is about the charge hidden inside everything, and why most things show no sign of it.",
+   "tier": "req"
   },
   {
    "concept": "Rubbing moves electrons",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A balloon being rubbed on hair, with a zoomed-in circle showing tiny minus dots moving from a hair onto the balloon's surface.",
-   "context": "What actually happens when you rub a balloon on your hair? This card explains."
+   "context": "What actually happens when you rub a balloon on your hair? This card explains.",
+   "tier": "req"
   },
   {
    "concept": "Opposite charges attract, the same charges repel",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A child's hair standing up towards a balloon, with plus signs on the hairs, minus signs on the balloon, and small arrows between the hairs pointing apart.",
-   "context": "Why does hair rise to a balloon, and why do the hairs spread apart? This card explains the rule for charges."
+   "context": "Why does hair rise to a balloon, and why do the hairs spread apart? This card explains the rule for charges.",
+   "tier": "req"
   },
   {
    "concept": "Why a charged balloon attracts things with no charge",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A paper bit under a balloon, with plus signs crowded on the top of the paper nearest the balloon, minus signs on its bottom, and an arrow pointing up.",
-   "context": "A paper bit has no charge, but it still jumps to a rubbed balloon. This card explains why."
+   "context": "A paper bit has no charge, but it still jumps to a rubbed balloon. This card explains why.",
+   "tier": "req"
   },
   {
    "concept": "Why static fails on a damp day",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "Two balloons side by side: one on a dry day with many paper bits clinging, one on a rainy day with water drops on the window and no paper bits.",
-   "context": "Why do balloon tricks work some days and not others? This card explains what water in the air does to static charge."
+   "context": "Why do balloon tricks work some days and not others? This card explains what water in the air does to static charge.",
+   "tier": "rec"
   },
   {
    "concept": "Sparks and static shocks",
@@ -203,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A dark room with a child pulling a sweater over their head, and tiny blue sparks along the sweater.",
-   "context": "Where do the crackles and tiny sparks of static come from? This card explains."
+   "context": "Where do the crackles and tiny sparks of static come from? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "How a storm cloud gets its charge",
@@ -226,7 +232,8 @@
     }
    ],
    "art": "A tall storm cloud cut open, with small ice crystals marked plus rising to the top and bigger hail bits marked minus near the bottom, and a lightning bolt below.",
-   "context": "How does a cloud, made of water and ice, get enough charge to make lightning? This card explains, and says what is still being studied."
+   "context": "How does a cloud, made of water and ice, get enough charge to make lightning? This card explains, and says what is still being studied.",
+   "tier": "opt"
   },
   {
    "concept": "Lightning and thunder",
@@ -240,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A lightning bolt from a cloud to a hilltop, with a zoomed-in circle showing glowing hot air spreading outwards.",
-   "context": "What is the flash, and what is the bang? This card explains lightning and thunder."
+   "context": "What is the flash, and what is the bang? This card explains lightning and thunder.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe from lightning",
@@ -254,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "A family hurrying in from a terrace as a storm cloud gathers, and a red cross over a person standing under a lone tree in a field.",
-   "context": "This card gives the rules for staying safe in a thunderstorm, and the reason for each one."
+   "context": "This card gives the rules for staying safe in a thunderstorm, and the reason for each one.",
+   "tier": "rec"
   },
   {
    "concept": "Electric fields and living things",
@@ -268,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A fuzzy bumblebee hovering by a flower, with faint lines around the flower and tiny pollen grains jumping up to the bee's hairs.",
-   "context": "Static charge is not only in balloons and clouds. This card is about animals who use electric fields to find food and to travel."
+   "context": "Static charge is not only in balloons and clouds. This card is about animals who use electric fields to find food and to travel.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -911,7 +921,8 @@
      "art": "The rubbed balloon held above the plate, with several paper bits leaping up and clinging to it, and a child counting on their fingers.",
      "caption": "3. Count the bits that cling. Take the charge off and try the next thing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubbing Test: which cloth charges a balloon best?\": two round balloons, paper napkin or tissue, things, ruler, dark plate or a sheet of dark paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1083,7 +1094,8 @@
      "art": "A child holding a steel spoon beside the stream, and the stream falling straight down.",
      "caption": "3. Try a rubbed ruler and a rubbed steel spoon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bend the Water: can every rubbed thing do it?\": kitchen or bathroom tap, plastic comb, plastic ruler or a plastic pen, steel spoon, woollen sweater or shawl, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1175,7 +1187,8 @@
      "art": "A child in front of a mirror, lifting a balloon above their head, their hair rising and spreading towards it.",
      "caption": "2. Lift your hair with the balloon in a mirror."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sticky Balloon and the Rising Hair\": round balloon, woollen sweater, mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1257,7 +1270,8 @@
      "art": "The same tassel after rubbing, its strips spread out wide like a fan.",
      "caption": "2. Rub it with wool and let go."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plastic Tassel: charges that push apart\": thin plastic carry bag, scissors, cello tape, woollen sweater. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1335,7 +1349,8 @@
      "art": "A rubbed balloon held just above the plate, with black pepper grains leaping up to it and the white salt staying behind.",
      "caption": "2. Lower a rubbed balloon slowly. Watch the pepper jump."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pepper Jumps, Salt Stays\": round balloon, woollen sweater, half a teaspoon of ground black pepper and one teaspoon of salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1421,7 +1436,8 @@
      "art": "A grown-up pulling a sweater off over their head in the dark, tiny blue sparks along the wool, a child watching.",
      "caption": "2. Pull off a sweater slowly. Watch and listen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sparks in the Dark\": woollen or synthetic sweater, round balloon, room you can make fully dark at night. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1503,7 +1519,8 @@
      "art": "A child walking backwards holding a rubbed balloon just ahead of the can, which rolls after it towards a tape finish line.",
      "caption": "2. Rub the balloon and lead the can to the finish line."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rolling Can\": round balloon, woollen sweater, empty aluminium drink can, smooth floor or table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1568,7 +1585,8 @@
      "art": "A hand-drawn poster stuck by a front door, titled 'When we hear thunder', with five rules and small pictures.",
      "caption": "2. Make a poster with five rules and a reason for each."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Storm Safety Plan\": paper and coloured pencils, phone with the Damini lightning app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1639,7 +1657,8 @@
      "art": "The same children split to two ends of the room, plus signs at one end and minus at the other, all clapping as a parent calls 'Spark!'.",
      "caption": "2. Plus goes to the top, minus to the bottom. Spark!"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Storm Cloud\": paper, space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1748,7 +1767,8 @@
      "art": "A child's bar chart with five bars of different heights, labelled with the days and 'dry' or 'damp'.",
      "caption": "2. On day 5, draw a bar for each day and look for a pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Static Weather Diary\": round balloon, 20 small paper napkin bits on a dark plate, woollen sweater, notebook and pencil, phone weather app that shows humidity. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1827,7 +1847,8 @@
      "art": "A child walking backwards with a balloon held just in front of a rolling can, a parent timing with a phone.",
      "caption": "2. Roll the can with a rubbed balloon and time it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Can Race: how far can a balloon pull?\": empty aluminium drink can, one or two balloons, wool, tape, phone timer or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1905,7 +1926,8 @@
      "art": "A rubbed balloon held near the foil ball on top, and the two strips inside spread apart in a V.",
      "caption": "2. Bring a rubbed balloon near. The strips spread apart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Charge Detector\": clean, piece of thick cardboard bigger than the jar's mouth, steel paper clip, thinnest foil you have, small ball of foil, cello tape, balloon and wool. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

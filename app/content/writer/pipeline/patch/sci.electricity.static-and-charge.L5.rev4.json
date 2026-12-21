@@ -1,0 +1,10 @@
+{
+ "unit": "sci.electricity.static-and-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "Galvani saw a dead frog's leg twitch when two metals touched the leg, and held that living bodies have an electricity of their own, different from the kind made by rubbing. It was a fair guess, because the sources looked so unlike each other."
+  }
+ ]
+}

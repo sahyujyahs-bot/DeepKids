@@ -1,0 +1,29 @@
+{
+ "unit": "sci.chemistry.equilibrium.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "George de Hevesy, a Hungarian chemist, developed the use of marked atoms from about 1913 CE. He received the Nobel Prize in Chemistry in 1943 CE."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "By the usual account, Le Chatelier himself reworded his rule after 1884 CE."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trials: whether the straws really give a settled level about k times higher in B (depends on the straws); starting with all the water in B gives the same settled levels; extra water poured into settled A leaves both levels higher with B still about four times as high; ink added to settled A spreads to B while the levels hold.",
+    "Home trials: whether a 12 millimetre bubble-tea straw holds its water when lifted with a finger on top (a backup with two juice straws is given), and whether a thumb-tip lump of rock salt changes shape visibly in three days in plain tap water in a cool room.",
+    "Not seen on a page (two tries each): the year 1913 for de Hevesy's first marked atoms (pages give his 1943 Nobel Prize and a 1923 plant study; the text now says 'from about 1913') and Le Chatelier's later rewordings (the text now says 'by the usual account')."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 19 confirmed, 0 corrected, 2 softened, 3 left. Confirmed among others: Berthollet in Egypt and his 1803 book, Guldberg and Waage 1864, Bodenstein 1893 to 1899, Braun 1887, Nernst's public criticism in 1907 and Haber and Le Rossignol's 1908 and 1909 work, FACT, the Borra Caves, stalactite growth (about 0.13 millimetre a year), Prigogine 1977, Kleypas 1999, the case that breaks the plain rule, and the three texts against translations (Charaka Samhita Sutrasthana 1.53, Tirukkural 118, Tao Te Ching 77)."
+  }
+ ]
+}

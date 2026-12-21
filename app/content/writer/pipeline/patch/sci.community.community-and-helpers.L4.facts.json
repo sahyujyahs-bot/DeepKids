@@ -1,0 +1,31 @@
+{
+ "unit": "sci.community.community-and-helpers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Purananuru 192 by Kaniyan Pungundranar: the exact wording of the line and the raft image. Tirukkural 211 wording.",
+    "Adam Smith's pin workshop figures (ten workers, about 48,000 pins, hardly 20 alone), Wealth of Nations book 1, chapter 1.",
+    "J. C. Kumarappa from Thanjavur and 'Economy of Permanence' of 1945.",
+    "Honeybee job changes, elephant herd leadership, Wilkinson 1984 (vampire bats), the 1993 drought study of elephants (Foley and others, Tarangire).",
+    "Kropotkin 1902, Hamilton 1964, Dunbar 1992 and Lindenfors and others 2021.",
+    "About 1.5 lakh post offices. ICDS began in 1975, with more than 13 lakh anganwadi centres. About 2.5 lakh gram panchayats and more than ten lakh elected women. Women's reservation of one-third and half in many states.",
+    "Laws of 1993 and 2013 on manual scavenging, Bezwada Wilson's birthplace and movement, the sewer-cleaning robot built in Kerala.",
+    "Sumerian debt tablets about 5,000 years old. Aristotle (Politics book 1), Humphrey 1985, Graeber 2011, Mitchell-Innes 1913, Knapp 1905, Arthashastra book 2 on the mint officer and coin examiner.",
+    "Cowries from the Maldives used in Bengal and Odisha into the early 1800s. Punch-marked silver coins from about the 6th century BCE. Lydian coins about 600 BCE. Yap stone money (Furness 1910). Paper money in China about a thousand years ago. Sher Shah Suri's rupiya about 1540 CE.",
+    "RBI set up in 1935. Indian notes: 15 languages in the language panel, thread and hidden picture. Germany 1923 and Zimbabwe 2008.",
+    "India's first ATM in Mumbai in 1987 and the first cash machine in London in 1967. Cardless cash withdrawal, free-use limits and fees. Payment limits and the countries that accept UPI.",
+    "Banks' rules on children's accounts, including children of ten or older. Typical savings and loan interest rates (check current rates).",
+    "Sweden's rules on banks and cash services: what exactly they require and since when.",
+    "Time Use Survey 2019: about five hours a day of unpaid housework for women and about an hour and a half for men, among those who did it.",
+    "Schmandt-Besserat 1992, Henrich and others 2001, Aldrich on the 2004 tsunami villages, Hobbes 1651, Warneken and Tomasello 2006, Rogoff 2016, Waring 1988, Kuznets in the 1930s, Thich Nhat Hanh 1988."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The main investigation must work with two players as well as with four or more, so it should be built as a table game with trader cards: each card shows what that trader has and what they want, arranged so that no two traders can swap directly. The child first tries to get every trader what they want by direct swaps only and counts the swaps or the stuck traders. Then bottle caps are brought in as tokens that every trader agrees to accept, and the child counts again. Bottle caps are a choking risk for children under five. Figures and rules about banks, ATMs and UPI change. The cards say 'about', 'usually' and 'banks set limits' on purpose, and the later parts should keep that wording. No app or bank brand is named. Children do not make real payments in any step. The emergency number 112 is given first, and 1930 is given for a grown-up to report money taken by a trick. The lines on caste and sanitation work are factual and should not be softened or dramatised. No family shape is assumed anywhere: steps should say 'a grown-up at home'.\n\nFact check 8 Dec 2026: 44 items listed. 12 checked against official sources and fine (deposit insurance of five lakh rupees per depositor per bank, PM Jan Dhan accounts and the share held by women, UPI launch in 2016 and monthly volumes, number of ATMs, the 1930 helpline, the WHO award to ASHA workers in 2022, SEWA Bank in 1974, the 2006 Nobel Peace Prize for Yunus and Grameen Bank, notes printed on cotton paper, Kudumbashree membership). 6 corrected or softened (a 100 rupee note costs about a rupee or two to print, not 'a few'; Kudumbashree began in the late 1990s and has more than 45 lakh women; the dabbawala figures are about 4,500 in 2018 and fewer now; the year of the Swedish cash rule is removed; deposit insurance is written 'at present'; the paper bank example now repays 10 slips so the numbers add up). 0 removed. The rest are listed above for a person to check."
+  }
+ ]
+}

@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "The Earth seen from space, one half in sunlight and one half dark with city lights twinkling, the Sun far to the left.",
-   "context": "This card explains the main idea of the whole unit: what day and night are."
+   "context": "This card explains the main idea of the whole unit: what day and night are.",
+   "tier": "req"
   },
   {
    "concept": "The Earth spins, once in about 24 hours",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A globe with a pencil-line axis through the poles, a curved arrow showing it turning west to east, and a small figure riding on India.",
-   "context": "Why does every place get day and then night? This card explains the Earth's spin."
+   "context": "Why does every place get day and then night? This card explains the Earth's spin.",
+   "tier": "req"
   },
   {
    "concept": "The Sun only seems to move",
@@ -197,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "Two panels: a child on a moving train with trees rushing backwards, and the same child standing on the turning Earth with the Sun seeming to slide across the sky.",
-   "context": "We say the Sun rises and sets. This card explains what is really happening when the Sun crosses the sky."
+   "context": "We say the Sun rises and sets. This card explains what is really happening when the Sun crosses the sky.",
+   "tier": "req"
   },
   {
    "concept": "Aryabhata's boat: an idea from India, 499 CE",
@@ -210,7 +213,8 @@
    ],
    "perspectives": [],
    "art": "A man in a wooden boat on a wide river at night, the trees on the bank drawn with backward motion lines, stars above.",
-   "context": "Who first said that the Earth spins? This card is about an Indian astronomer who said it about 1,500 years ago."
+   "context": "Who first said that the Earth spins? This card is about an Indian astronomer who said it about 1,500 years ago.",
+   "tier": "rec"
   },
   {
    "concept": "Why the Earth's spin goes unnoticed",
@@ -224,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A child on a smooth train tossing a ball straight up and catching it, the countryside blurred outside.",
-   "context": "If the ground is moving so fast, why can't we feel it? This card explains."
+   "context": "If the ground is moving so fast, why can't we feel it? This card explains.",
+   "tier": "req"
   },
   {
    "concept": "How we know the Earth really spins",
@@ -248,7 +253,8 @@
      "art": "The same pendulum swinging in the same direction, but the stool and its chalk line have turned a quarter turn underneath.",
      "caption": "The stool turns. The swing does not."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Sunrise travels across India",
@@ -299,7 +305,8 @@
      ]
     ],
     "note": "Times are rounded and change a little through the year. Delhi comes before Mumbai for two reasons. It is further east, and in June places further north get an earlier sunrise."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "What a day really is: two kinds of day",
@@ -312,7 +319,8 @@
    ],
    "perspectives": [],
    "art": "The Earth shown twice on its curved path round the Sun, a little further along the second time, with a small extra turn arrow.",
-   "context": "Is a day exactly one spin of the Earth? This card shows that there are two kinds of day, 4 minutes apart."
+   "context": "Is a day exactly one spin of the Earth? This card shows that there are two kinds of day, 4 minutes apart.",
+   "tier": "opt"
   },
   {
    "concept": "Why the Earth spins at all",
@@ -333,7 +341,8 @@
     }
    ],
    "art": "A swirling disc of gas and dust around a young glowing Sun, with lumps clumping together, and one small young Earth spinning.",
-   "context": "Why is the Earth spinning in the first place? This card gives scientists' best ideas, which are not all settled."
+   "context": "Why is the Earth spinning in the first place? This card gives scientists' best ideas, which are not all settled.",
+   "tier": "rec"
   },
   {
    "concept": "Days are slowly getting longer",
@@ -367,7 +376,8 @@
       "value": 24
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Days on other worlds",
@@ -404,7 +414,8 @@
       "emoji": "🔴"
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Midnight Sun and long nights near the poles",
@@ -417,7 +428,8 @@
    ],
    "perspectives": [],
    "art": "A snowy Arctic landscape with a small research hut, and a dotted line showing the Sun circling low around the sky without ever touching the horizon.",
-   "context": "Does every place on Earth get a day and a night every 24 hours? This card is about places where they do not."
+   "context": "Does every place on Earth get a day and a night every 24 hours? This card is about places where they do not.",
+   "tier": "opt"
   },
   {
    "concept": "Twilight, and the Sun you see after it has set",
@@ -430,7 +442,8 @@
    ],
    "perspectives": [],
    "art": "A view east just after sunset: a dark blue band of the Earth's shadow along the horizon, a soft pink band above it, and a child pointing.",
-   "context": "Why doesn't it get dark the moment the Sun sets? This card explains twilight."
+   "context": "Why doesn't it get dark the moment the Sun sets? This card explains twilight.",
+   "tier": "opt"
   },
   {
    "concept": "Why the night sky is dark",
@@ -442,7 +455,8 @@
    ],
    "perspectives": [],
    "art": "A child on a rooftop looking at a dark sky full of stars, with a thought bubble showing a sky packed with stars and glowing white.",
-   "context": "Night is dark because we face away from the Sun. But space has billions of other suns. This card asks why they do not light up the night."
+   "context": "Night is dark because we face away from the Sun. But space has billions of other suns. This card asks why they do not light up the night.",
+   "tier": "opt"
   },
   {
    "concept": "Spinning compared with what?",
@@ -467,7 +481,8 @@
     }
    ],
    "art": "A small Earth spinning inside a giant sphere of faint galaxies, with a pendulum on the Earth keeping its swing lined up with the galaxies.",
-   "context": "We say the Earth spins. This card asks a deeper question: spinning compared with what?"
+   "context": "We say the Earth spins. This card asks a deeper question: spinning compared with what?",
+   "tier": "opt"
   },
   {
    "concept": "Living things keep time with the spin",
@@ -480,7 +495,8 @@
    ],
    "perspectives": [],
    "art": "A touch-me-not plant inside a dark cupboard with their leaves open, and a little clock drawn faintly in their stem.",
-   "context": "The Earth has spun every day for billions of years. This card shows that living things have a clock that matches it."
+   "context": "The Earth has spun every day for billions of years. This card shows that living things have a clock that matches it.",
+   "tier": "rec"
   },
   {
    "concept": "Where daylight comes from",
@@ -493,7 +509,8 @@
    ],
    "perspectives": [],
    "art": "A cutaway of the Sun with a bright core, a wiggly path of light working its way out, then a straight beam crossing space to a child's face at sunrise.",
-   "context": "Day happens when sunlight reaches us. This card follows that light back to where it was made."
+   "context": "Day happens when sunlight reaches us. This card follows that light back to where it was made.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -659,8 +676,8 @@
    "Raja learned he was 'the first one who saw it', not 'the one who raised it'. Have you ever thought something happened because of you, and then found out it did not?"
   ],
   "art": [
-   "A proud red rooster on a woodpile in a hill village at dawn, a line of gold behind the dark eastern hills.",
-   "The rooster in a bamboo basket on a train berth, passengers pulling sheets over their heads, the window still black.",
+   "A proud red rooster stands on a woodpile in a hill village at dawn. Behind him, dark hills with a thin line of gold along their eastern edge. A few wooden houses on stilts sit in the shadows.",
+   "A bamboo basket on a train berth with a red rooster looking out of it. Round him, sleeping passengers pull sheets over their heads. The window beside him is still black. Dim blue carriage light.",
    "The rooster sitting sadly on a courtyard wall in Bhuj, and then the Sun rising over flat salty land while he is silent.",
    "A girl on a flat roof at sunset, holding a phone that shows a dark sky with stars.",
    "The girl turning a mausambi on a pencil in front of a torch, two dots on it labelled Dong and Bhuj, the rooster watching closely."
@@ -1720,7 +1737,8 @@
       "Bhuj"
      ]
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Torch and Ball: where does the night come from?\": orange or a mausambi, pencil or a knitting needle, torch, 3 small stickers or bindis, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1885,7 +1903,8 @@
      }
     ],
     "note": "Made-up numbers. In India, the shortest shadow often comes after 12 by the clock, especially in the west of the country."
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shadow Stick: does the Sun really move across the sky?\": straight stick about 30 cm long, flowerpot of soil, big sheet of paper, ruler and a clock, toothpick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2000,7 +2019,8 @@
      "kid": "Now say or write three things. What I think. What I saw. Why.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: a pendulum keeps swinging the same way, so a turning floor shows up. What I saw: the line turned a quarter turn, but the swing stayed pointing at the window. Why: nothing pushed the weight sideways. So Foucault's pendulum shows the Earth turning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Foucault's Pendulum on a Stool\": string about 1 metre long, something heavy and small, round stool you can slide round on the floor, chalk or a strip of paper, broom handle laid across the backs of two chairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2078,7 +2098,8 @@
      "parent": "Go slowly. Spinning makes day and night. Travelling round the Sun takes a year. This helps your child feel the difference.",
      "think": "Which takes longer, one spin or one trip round the Sun?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Earth\": lamp or a grown-up, bit of open space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2152,7 +2173,8 @@
      "think": "If you could not see out, and the ride was perfectly smooth, would you know you were moving?",
      "parent": "The answer is no. We feel changes in speed, such as bumps, brakes and sharp turns. A perfectly smooth ride gives us nothing to feel. This is also why we cannot feel the Earth spin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Train Window Trick\": swivel chair, car. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2248,7 +2270,8 @@
      "say": "Say sunrise was at 6 in the morning and sunset at 6 in the evening. How many hours of light is that? Now, when did the Sun rise in Guwahati and in Ahmedabad today?",
      "kid": "Count the hours from sunrise to sunset. Now find sunrise in a city far east, and far west. Which was first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunrise and Sunset Diary\": notebook and pencil, sunrise and sunset times from a newspaper, window or terrace facing east or west. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2327,7 +2350,8 @@
      "think": "If you call a friend in New York at bedtime, what will they be doing?",
      "parent": "When it is bedtime in India, it is around midday in New York. Your friend is probably at school or at work. The ball shows why. When India turns into the dark, New York is still in the light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Is Happening Around the World Right Now?\": world clock on a phone, Earth ball and the torch from the torch and ball experiment, world map or globe, 4 small paper flags or stickers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2412,7 +2436,8 @@
      "think": "In 24 hours, how far round would the Saptarishi go?",
      "parent": "All the way round, one full circle. The Earth makes one full spin in about 24 hours, so the stars make one full circle too. In 2 hours, they go one twelfth of the way round."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Star Clock: stars turning round Dhruva Tara\": clear night with a view of the northern sky, paper, phone with a night or long-exposure camera mode. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2494,7 +2519,8 @@
       "why": "The Earth blocks the sunlight and casts a shadow, just like a ball under a torch. After sunset, we can see that shadow on the air in the east. Picking 'a cloud' or 'smoke' is a fair guess, but the band is there on clear evenings everywhere, and it always faces away from the Sun."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"See the Earth's Own Shadow\": clear evening and a view of the eastern sky, pencil and blue and pink crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2610,7 +2636,8 @@
      "think": "If every town set its clocks by its own noon, what would happen to train timetables?",
      "parent": "Every town would have a different time, so a train timetable would need a new time at every station. One shared clock time keeps timetables simple, even though the Sun rises at different times in different places."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Sundial and Find Your Own Noon\": stiff paper plate or a round piece of cardboard, pencil or straw, lump of clay or dough, marker and a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2686,7 +2713,8 @@
      "think": "Astronauts see 16 sunrises a day, and the scientists at Himadri see no sunset for weeks. What do both groups need to keep their sleep steady?",
      "parent": "A good answer says that they cannot use the Sun to tell their body clock when it is night. So they need a clock and a set bedtime, and lights or curtains that make a day and a night on purpose."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Morning at the Midnight Sun\": paper and pencils, shoebox, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2754,7 +2782,8 @@
      "parent": "Plants catch sunlight and make food from it, and we get our food from plants. So sunlight brings the energy for almost all of the food on Earth, as well as light and warmth."
     }
    ],
-   "safety": "An old-style bulb gets hot. Keep your hands and the ball a hand's width away from it, and never touch the bulb."
+   "safety": "An old-style bulb gets hot. Keep your hands and the ball a hand's width away from it, and never touch the bulb.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Day and Night You Can Feel\": ball and a pencil, sunshine from a window, bumpy stickers, small bell. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

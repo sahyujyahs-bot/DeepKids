@@ -1,0 +1,277 @@
+{
+"unit": "sci.states.plasma.L5",
+"ops": [
+{
+"op": "set",
+"path": "experiments.0.flow.0.do",
+"value": "Roll two sausages from soft dough on the paper. Make each one 15 centimetres long and 3 centimetres thick. Check with the ruler. If the dough is too sticky, rub on a little dry atta. If it is too stiff, wet your fingers and knead it. Mark three pencil dots on the paper beside each sausage at 3, 7.5 and 12 centimetres from the left end, so that the three bands are evenly spaced."
+},
+{
+"op": "set",
+"path": "experiments.0.flow.0.parent",
+"value": "Backup if the dough will not behave: use soft modelling clay, or dough made with a little more water."
+},
+{
+"op": "set",
+"path": "experiments.0.flow.2.parent",
+"value": "The dough usually bulges between the bands and necks in under each band. Size will differ with your dough. If you see almost no bulge after 2 minutes, wait 3 more minutes in both tests before you trace, and keep the waiting time the same for both."
+},
+{
+"op": "set",
+"path": "experiments.0.flow.3.parent",
+"value": "Crossing bands pin the dough on more sides, so the bulges may be smaller, though the difference can be slight. If your two sausages look alike, that is also a result. Write it down."
+},
+{
+"op": "set",
+"path": "activities.0.materials.1.item",
+"value": "red, blue and green wool or thread, about 80 centimetres of each"
+},
+{
+"op": "set",
+"path": "activities.0.flow.3.do",
+"value": "Unwind the blue thread. Tape it to the pencil and wind it again in 8 close turns, but the other way round the pencil, in the opposite direction from the red thread. Electrons wind one way round a field line, and positive ions wind the opposite way."
+},
+{
+"op": "set",
+"path": "activities.0.flow.3.kid",
+"value": "Wind a thread the other way round the pencil from the red one. Look at the two directions."
+},
+{
+"op": "set",
+"path": "activities.1.flow.2.ask.0.q",
+"value": "Why was the glow seen from Ladakh in May 2024 and not from Chennai?"
+},
+{
+"op": "set",
+"path": "activities.1.flow.3.do",
+"value": "The red glow of the aurora is about 300 kilometres up. On a 24 centimetre orange that is 0.18 centimetres, less than 2 millimetres. Make one upright pen stroke about 2 millimetres tall at the ring to show it. Put your eye level with the Hanle dot and look along the orange towards the ring. The red top is the part of the display that rises above the curve of the Earth. A point 300 kilometres up can be seen over the horizon from about 1,950 kilometres away."
+},
+{
+"op": "set",
+"path": "activities.1.flow.3.kid",
+"value": "Make a 2 millimetre pen stroke at the ring. Look from the Hanle dot along the orange. What do you see?"
+},
+{
+"op": "set",
+"path": "games.0.setup.0.art",
+"value": "A table with four dials drawn on paper, Heat, Density, Time and Leak, each a row of numbers from 0 to 6, with a paper marker on 0 of each."
+},
+{
+"op": "set",
+"path": "games.0.flow.0.parent",
+"value": "Use paper markers, not coins or small things, which a child under five could swallow. There are 25 event cards. Twenty make the Leak worse or lower a dial, and five help. The rules are set so that clever play wins about half the time."
+},
+{
+"op": "set",
+"path": "agreed.0.evidence",
+"value": "The plasma in a tokamak is far thinner than air, so all of it together weighs less than a paper clip. If it touches the wall it cools in a fraction of a second. The danger to the machine is local damage to the wall. The reaction cannot run away, because fusion stops as soon as the plasma cools."
+},
+{
+"op": "set",
+"path": "explanations.3.description",
+"value": "Heat alone does not decide when a gas becomes a plasma. In 1920 Meghnad Saha, then 26 and teaching in Calcutta, worked out the balance. Atoms lose electrons in hard bumps, and ions catch electrons again when they meet. Heat makes more hard bumps. Low pressure means the particles are far apart, so an ion waits a long time for an electron to come by. So a thin gas ionises at a lower temperature than a dense one. At the Sun's visible surface, at about 5,500 degrees Celsius, the equation gives only a very small share of the hydrogen atoms as ionised. Near 10,000 degrees, about half are. The Class 4 lesson tells how Saha and Cecilia Payne used this to read what stars are made of."
+},
+{
+"op": "set",
+"path": "worksheets.1.items.1",
+"value": {
+"t": "fill",
+"p": "About half of hydrogen is ionised near 10,000 degrees. At 5,500 degrees only a very small share is. As heat rises, the ionised share ____.",
+"a": [
+"rises"
+],
+"why": "More heat gives harder bumps, so more atoms lose an electron.",
+"outcome": 2
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.7",
+"value": {
+"t": "mcq",
+"p": "A gust passes Aditya-L1, 15 lakh kilometres away, at 450 kilometres per second. About how long until it reaches Earth?",
+"opts": [
+"About 6 minutes",
+"About 9 hours",
+"About 56 minutes"
+],
+"a": 2,
+"why": "At 450 kilometres every second, 15 lakh kilometres takes about 3,333 seconds, which is about 56 minutes.",
+"outcome": 3
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.12",
+"value": {
+"t": "count",
+"p": "The solar wind near the Earth is about 1 lakh degrees. A fusion machine is at 15 crore degrees. How many times hotter is the machine?",
+"a": "1500",
+"why": "15 crore is 150,000,000 and 1 lakh is 100,000. 150,000,000 divided by 100,000 is 1,500.",
+"outcome": 5
+}
+},
+{
+"op": "set",
+"path": "maths.2.explain",
+"value": "150,000,000 divided by 5,500 is about 27,000. Ten-times steps are 10, 100, 1,000 and 10,000. The ratio passes four of them and is about 2.7 times the fourth, so it is a little more than 4 ten-times steps."
+},
+{
+"op": "set",
+"path": "quiz.0",
+"value": {
+"t": "mcq",
+"p": "A teacher wants a classroom model of a plasma acting as one body. Which model is closer?",
+"opts": [
+"Marbles joined by long elastic strings to many neighbours",
+"Marbles that only bump when they touch",
+"Marbles that never move"
+],
+"a": 0,
+"why": "Each charge in a plasma pushes and pulls on many others without touching, like the strings. Marbles that only bump are a model of an ordinary gas.",
+"outcome": 0
+}
+},
+{
+"op": "set",
+"path": "quiz.1",
+"value": {
+"t": "mcq",
+"p": "A radio pulse is sent straight up, and its echo comes back 0.001 seconds later. Radio travels 300,000 kilometres every second. How high is the reflecting layer?",
+"opts": [
+"About 15 kilometres",
+"About 300 kilometres",
+"About 150 kilometres"
+],
+"a": 2,
+"why": "In 0.001 seconds radio goes 300 kilometres, there and back. The layer is half of that, about 150 kilometres up, inside the ionosphere.",
+"outcome": 1
+}
+},
+{
+"op": "set",
+"path": "quiz.2",
+"value": {
+"t": "mcq",
+"p": "In a tube light a charge is hidden within about 0.1 millimetre. In the thin solar wind it is hidden within about 10 metres. What explains the difference?",
+"opts": [
+"The tube light is brighter",
+"In thin plasma it takes a thicker cloud of opposite charge to cancel a clump",
+"Both are the same"
+],
+"a": 1,
+"why": "Where charges are far apart, the shielding cloud must reach farther to gather enough of them.",
+"outcome": 1
+}
+},
+{
+"op": "set",
+"path": "quiz.3",
+"value": {
+"t": "mcq",
+"p": "The gas between the stars is very cold, yet much of it is ionised. Why?",
+"opts": [
+"It is so thin that an ion almost never meets an electron to catch it",
+"Cold gas always splits into ions",
+"Starlight heats it to the heat of the Sun's surface"
+],
+"a": 0,
+"why": "Ionisation depends on pressure as well as heat. In very thin gas the split pieces seldom meet again.",
+"outcome": 2
+}
+},
+{
+"op": "set",
+"path": "quiz.7",
+"value": {
+"t": "mcq",
+"p": "Kristian Birkeland fired electrons at a magnetised ball in a vacuum and saw two glowing rings. What did he suggest about the aurora?",
+"opts": [
+"Magnets make light by themselves",
+"Electrons guided by the Earth's field strike the air near the poles and make it glow",
+"The Sun's light reflects off ice"
+],
+"a": 1,
+"why": "The ball's rings matched the rings round the poles. He argued that currents from space, guided by the field, feed the aurora.",
+"outcome": 4
+}
+},
+{
+"op": "set",
+"path": "quiz.10",
+"value": {
+"t": "mcq",
+"p": "A laboratory tells the press it has made fusion in a jar of water. Other laboratories cannot repeat it, and none finds the neutrons that fusion would give. What is the best conclusion?",
+"opts": [
+"Fusion in a jar must be right, because it was announced",
+"The claim is probably an error, since it cannot be repeated and the expected neutrons are missing",
+"The other laboratories were jealous"
+],
+"a": 1,
+"why": "A result others cannot repeat, with a missing sign that must go with it, is not accepted. This happened to the cold fusion claim of 1989.",
+"outcome": 6
+}
+},
+{
+"op": "set",
+"path": "quiz.11",
+"value": {
+"t": "mcq",
+"p": "A spacecraft found a steady fast wind from the Sun's poles and a gusty slow wind near its equator. What is still not known?",
+"opts": [
+"Whether the fast wind exists",
+"Whether the wind is a plasma",
+"Where on the Sun the slow wind starts"
+],
+"a": 2,
+"why": "Both winds are measured and both are plasma. The source of the slow wind is still being worked out.",
+"outcome": 6
+}
+},
+{
+"op": "set",
+"path": "jokes.0",
+"value": {
+"j": "Why is a plasma good at group projects?",
+"a": "Every charge in it affects every other charge, so nobody works alone."
+}
+},
+{
+"op": "set",
+"path": "jokes.2",
+"value": {
+"j": "How often is the aurora seen from Ladakh?",
+"a": "About as often as a school bag is tidy: very rarely, and always a surprise."
+}
+},
+{
+"op": "set",
+"path": "jokes.3",
+"value": {
+"j": "What kind of party would a plasma physicist throw?",
+"a": "One with plenty of free charges."
+}
+},
+{
+"op": "set",
+"path": "jokes.5",
+"value": {
+"j": "Why is night the best time to listen for far-off radio stations?",
+"a": "By night the sky has changed from a sponge into a mirror."
+}
+},
+{
+"op": "set",
+"path": "jokes.7",
+"value": {
+"j": "Why do astronomers make good friends?",
+"a": "They give you plenty of space."
+}
+},
+{
+"op": "set",
+"path": "spotted.3.text",
+"value": "Notice the steady daylight on a wall or a street. It comes from the Sun, a ball of plasma held together by its own gravity. Never look at the Sun itself, not even through thin cloud."
+}
+]
+}

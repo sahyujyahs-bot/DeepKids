@@ -32,19 +32,19 @@
    "term": "Mass",
    "meaning": "How much matter a thing has. More mass means the thing is harder to start, stop or turn.",
    "example": "A full water bottle has more mass than an empty one, so it is harder to get moving.",
-   "art": "An empty plastic bottle and a full one side by side on a kitchen counter."
+   "art": "An empty plastic bottle and a full one standing side by side on a kitchen counter, the full one coloured with water up to the top, with a small label 'less mass' and 'more mass'."
   },
   {
    "term": "Weight",
    "meaning": "The pull of the Earth on a thing. Weight is a force. Mass is not a force.",
    "example": "On the Moon, a bottle would weigh about 6 times less than on Earth, but it would still have the same mass.",
-   "art": "A water bottle on the Earth and the same bottle on the Moon, with a short arrow on the Moon and a long arrow on the Earth."
+   "art": "The same water bottle drawn twice: on the Earth with a long downward arrow, and on the Moon with a short downward arrow, both labelled 'same mass', with the Earth and Moon in the background."
   },
   {
    "term": "Kilogram",
    "meaning": "The unit scientists use for mass. A litre of water has a mass of about 1 kilogram.",
    "example": "A 1 litre bottle of water has a mass of about 1 kilogram.",
-   "art": "A 1 litre bottle of water standing next to a kilogram packet of sugar."
+   "art": "A 1 litre bottle of water standing next to a kilogram packet of sugar on a table, both labelled '1 kilogram', with the water level shown and a small balance between them level."
   },
   {
    "term": "Newton",
@@ -62,25 +62,25 @@
    "term": "Acceleration",
    "meaning": "How quickly a thing's speed or direction changes. A cart that goes from 0 to 2 metres per second in 2 seconds gains 1 metre per second every second.",
    "example": "An auto pulling away from a signal has acceleration. So has a bus that is braking.",
-   "art": "A cart at three moments, with speed labels 0, 1 and 2 metres per second under it, one second apart."
+   "art": "A toy cart drawn at three moments in a row on a track, one second apart, with speed labels '0', '1' and '2' metres per second under the three positions and faint dotted arrows between them."
   },
   {
    "term": "Change in motion",
    "meaning": "Any change in a thing's speed or direction. Starting, stopping, speeding up, slowing down and turning are all changes in motion.",
    "example": "A bus that turns a corner changes its motion even if its speed stays the same.",
-   "art": "A bus on a road bending left, with a dotted line showing its path."
+   "art": "A bus seen from above on a road that bends left, a dotted line showing its path, with arrows on the bus showing the direction changing at each point, and a speed label unchanged along the path."
   },
   {
    "term": "Net force",
    "meaning": "All the forces on a thing added together, where a push one way takes away from a push the other way. Only the net force changes motion.",
    "example": "You pull a cart with 5 newtons and friction pulls back with 2 newtons. The net force is 3 newtons forward.",
-   "art": "A cart with a long arrow pulling forward and a short arrow of friction pulling back."
+   "art": "A cart with a long arrow pulling forward labelled '5 newtons' and a short arrow of friction pulling backward labelled '2 newtons', and a bold arrow below labelled '3 newtons net'."
   },
   {
    "term": "Balanced forces",
    "meaning": "Forces on a thing that cancel, so the net force is zero. The thing then keeps the same motion.",
    "example": "A cyclist at a steady speed: the push from the legs matches friction and the push of the air.",
-   "art": "A cyclist on a flat road with two equal arrows, one forward and one backward."
+   "art": "A cyclist on a flat road seen from the side, with two arrows of equal length: one forward from the legs and one backward from friction and air, with a label 'equal, so steady speed'."
   },
   {
    "term": "Newton's second law of motion",
@@ -92,13 +92,13 @@
    "term": "Friction",
    "meaning": "The grip between two surfaces that touch. It works against sliding and rolling.",
    "example": "A cart rolling over a doormat slows down faster than one rolling on a tiled floor.",
-   "art": "A toy cart on a doormat beside a toy cart on shiny tiles."
+   "art": "Two toy carts: one on a rough doormat, stopping soon with a short dotted path, and the other on shiny tiles rolling far with a long dotted path, labelled 'doormat' and 'tiles'."
   },
   {
    "term": "Air resistance",
    "meaning": "The push of the air on a thing that moves through it. It works against the motion.",
    "example": "A flat sheet of paper falls slowly because air resistance pushes up on it.",
-   "art": "A sheet of paper drifting down, with small arrows of air pushing up beneath it."
+   "art": "A flat sheet of paper drifting down, with one up arrow under it labelled air resistance and one down arrow labelled gravity, both the same length because the sheet falls at a steady speed."
   },
   {
    "term": "Load",
@@ -116,7 +116,7 @@
    "term": "Gravity",
    "meaning": "The pull between things because they have mass. The Earth's gravity pulls everything towards the ground.",
    "example": "When you drop a tumbler, Earth's gravity pulls it down.",
-   "art": "A steel tumbler falling from a table with an arrow pointing down."
+   "art": "A steel tumbler falling from the edge of a table, with a downward arrow from it labelled 'gravity' and the Earth drawn as a curve at the bottom of the picture."
   },
   {
    "term": "Thrust",
@@ -139,7 +139,8 @@
    "perspectives": [],
    "art": "Three small pictures in a row: a light bag pulling a cart slowly, a heavy bag pulling the same cart quickly, and the heavy bag pulling a loaded cart slowly.",
    "context": "This card gives the main idea of the unit, which is Isaac Newton's second law of motion.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Acceleration: how quickly the speed changes",
@@ -154,7 +155,8 @@
    "perspectives": [],
    "art": "A cycle at three moments, one second apart, labelled 0, 1 and 2 metres per second, with an arrow showing the speed growing.",
    "context": "This card explains the word acceleration, which the second law uses for 'how much motion changes'.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "A bigger force changes motion more",
@@ -169,7 +171,8 @@
    "perspectives": [],
    "art": "Two carts side by side: one pulled by a short arrow with a speed meter reading 1, and one pulled by an arrow twice as long with a speed meter reading 2.",
    "context": "This card is about the pull test: what happens to a cart when only the size of the pull changes.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "A bigger mass changes motion less",
@@ -184,7 +187,8 @@
    "perspectives": [],
    "art": "A child pushing an empty gas cylinder easily and the same child pushing a full cylinder, which hardly moves.",
    "context": "This card is about the load test: what happens to a cart when only the load changes.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Putting a number on a force: the newton",
@@ -199,7 +203,8 @@
    "perspectives": [],
    "art": "A cart of 3 kilograms with an arrow of 6 newtons and a label showing it gains 2 metres per second every second.",
    "context": "This card puts numbers on the second law and explains the unit of force, the newton.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "rec"
   },
   {
    "concept": "Net force: pushes and pulls that add and cancel",
@@ -214,7 +219,8 @@
    "perspectives": [],
    "art": "A cyclist with two equal arrows, one forward and one back, beside a book on a table with two equal arrows, one down and one up.",
    "context": "This card explains why a push does not always make a thing speed up, because other forces may push back.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "rec"
   },
   {
    "concept": "Why a heavy thing and a light thing fall together",
@@ -229,7 +235,8 @@
    "perspectives": [],
    "art": "A hammer and a feather falling side by side on the grey ground of the Moon, with the Earth in the black sky.",
    "context": "This card uses the second law to answer a puzzle: why heavy things do not fall faster.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "Why heavy vehicles need longer to stop",
@@ -244,7 +251,8 @@
    "perspectives": [],
    "art": "Three vehicles braking on one road: a cycle, a car and a loaded lorry, with brake marks growing longer behind each one.",
    "context": "This card uses the second law to explain stopping distance and road safety.",
-   "how": "p1"
+   "how": "p1",
+   "tier": "rec"
   },
   {
    "concept": "Stopping gently: spreading a stop over more time",
@@ -259,7 +267,8 @@
    "perspectives": [],
    "art": "A cricket fielder with hands moving back as a ball arrives, with a long arrow showing the longer stop.",
    "context": "This card is about the time a stop takes, and why a slower stop is a gentler stop.",
-   "how": "a3"
+   "how": "a3",
+   "tier": "opt"
   },
   {
    "concept": "A rocket speeds up faster as it gets lighter",
@@ -273,7 +282,8 @@
    ],
    "perspectives": [],
    "art": "A rocket with three stages at launch, and the same rocket higher up with one stage left, with longer speed arrows as it gets lighter.",
-   "context": "This card shows the second law at work in a place where the mass keeps changing: a rocket."
+   "context": "This card shows the second law at work in a place where the mass keeps changing: a rocket.",
+   "tier": "rec"
   },
   {
    "concept": "What is a force, and does the law always hold?",
@@ -302,7 +312,8 @@
     }
    ],
    "art": "A child looking at a cart on a table, and behind the child a large galaxy in the night sky, with a faint question mark between the two.",
-   "context": "This card is about what scientists still argue about: what a force is, and whether the second law is always right."
+   "context": "This card is about what scientists still argue about: what a force is, and whether the second law is always right.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1015,7 +1026,8 @@
      "parent": "After your child has said their ideas, tell them: this is Newton's second law. A bigger force changes motion more, and a bigger mass changes it less. The cart also pulls the bag back, which is why the bag falls more slowly than a free bag. If the results were messy, say that scientists see that too, and that is why we do each setting three times.",
      "context": "In this step, you say what you found, how you know, and why you think it happened."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hanging Bag Cart: what changes how quickly the cart speeds up?\": strong toy truck or small cart with wheels that spin freely, 3 plastic bottles of 500 millilitres, strong thin thread or string about 1.5 metres long, small strong plastic bag or cloth bag, smooth ball-pen or a cardboard tube from a tape roll, table about 1 metre long with a smooth top, phone or watch with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1231,7 +1243,8 @@
      "parent": "After they have said their ideas: on the table, the pull was the same bag of water, so more load meant more mass and the same pull. On the ramp, the pull is part of the weight of the cart itself, so a heavier cart is pulled harder along the slope. Force and mass grow together, and the speed changes in the same way. That is why a heavy ball and a light ball fall together.",
      "context": "In this step, you say what surprised you and why you think the ramp and the table gave different results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ramp Surprise: does a heavy cart take longer to roll down?\": smooth board or stiff cardboard about 1 metre long, pile of books, same strong toy truck or cart as in the Hanging Bag Cart test, 3 plastic bottles of 500 millilitres, ruler, phone or watch with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1347,7 +1360,8 @@
      "parent": "This is the feeling behind Newton's second law. In the Hanging Bag Cart test, you measure it.",
      "context": "In this step, you find other times in life when a heavy thing is harder to start and to stop."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Empty or Full: which is harder to get going?\": wheeled suitcase, heavy things, smooth floor with 3 metres of clear space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1465,7 +1479,8 @@
      "parent": "After your child has answered: the Earth pulls the full bottle harder, but the full bottle has more mass, so it needs a bigger force to speed up in the same way. The bigger pull and the bigger mass cancel, so both gain speed at the same rate. This is the second law at work. Without air, a feather and a hammer would fall together too.",
      "context": "In this step, you explain why heavy and light things fall together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Book and Paper: do heavy and light things fall together?\": hardback book or a thick notebook, sheet of paper, 2 identical plastic bottles with tight caps, cushion or a folded towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1579,7 +1594,8 @@
      "parent": "After your child has answered: stopping the same motion over a longer time needs a smaller force. This is why helmets have foam, cars have crumple zones, and a trampoline is kinder than a concrete floor.",
      "context": "In this step, you find what the catch and the jump have in common."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft Hands: why do we pull our hands back to catch?\": soft ball, helper, bottom stair or a low step about 15 centimetres high. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1698,7 +1714,8 @@
      "parent": "No lift? Stand still on the scale at home, then bend your knees quickly: the number dips, then rises above your weight as you stop bending. Film it. With 2 to 4 children: one stands on the scale, one reads, one films, one writes; swap, but only one child rides at a time. After your child has answered: the number changes only while the motion is changing. At a steady speed, the scale pushes up with exactly your weight, so the forces are balanced. This is the second law again. A change in motion needs a net force.",
      "context": "In this step, you find out why the number changed only when the lift started or stopped."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lift Scale: do you weigh more when the lift starts?\": bathroom scale, lift in your building, grown-up, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1853,7 +1870,8 @@
      "parent": "After your child has answered: with a steady braking force, doubling the speed makes the stopping distance about four times as long. That is why speed limits near schools are low. A loaded vehicle also takes longer to stop, because the same brakes slow a bigger mass by less every second.",
      "context": "In this step, you use your test to think about road safety."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Brake Zone: how far does a car go before it stops?\": smooth board about 1 metre long, small toy car that rolls freely, bath towel folded flat, tape, ruler or measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1970,7 +1988,8 @@
      ],
      "context": "In this step, you compare designs and say what they tell you about force and mass."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fastest Cargo Cart: carry a bottle across the table in the shortest time\": cardboard, 4 bottle caps, rubber bands, 500 millilitre bottle of water, phone or watch with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

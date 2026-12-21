@@ -32,13 +32,13 @@
    "term": "Defence chemical",
    "meaning": "A chemical a plant makes to protect themselves from animals, insects, moulds or germs. Many are bitter, smelly, hot or sticky.",
    "example": "Neem leaves taste bitter because of their defence chemicals.",
-   "art": "A caterpillar turning away from a bitter neem leaf towards a hibiscus leaf."
+   "art": "A green caterpillar on a hibiscus leaf turning away from a bitter neem leaf towards a hibiscus leaf. Small bitter-faced mark above the neem leaf. Label: defence chemical."
   },
   {
    "term": "Adaptation",
    "meaning": "A part or a habit that helps a living being live well in its own place.",
    "example": "The breathing roots of a mangrove are an adaptation to mud with little air.",
-   "art": "A mangrove tree in the Sundarbans with pencil-like roots poking up out of the mud."
+   "art": "A mangrove tree standing in the mud of the Sundarbans, with pencil-like roots poking up out of the mud around it and some arching roots below. Water at the base. Label: breathing roots."
   },
   {
    "term": "Traditional knowledge",
@@ -50,31 +50,31 @@
    "term": "Mould",
    "meaning": "A fungus that grows as fuzzy threads on damp food. Moulds digest the food and use it to grow.",
    "example": "Green or white fuzz on an old piece of bread or a forgotten lemon is mould.",
-   "art": "A close-up of white and green fuzzy mould on a piece of bread."
+   "art": "A close-up of white and green fuzzy mould growing on a slice of bread, with threads clearly visible, and a magnified circle showing the fine threads. Label: mould."
   },
   {
    "term": "Spore",
    "meaning": "A tiny cell that a mould or fungus sends out to start a new mould somewhere else. Spores float in the air everywhere.",
    "example": "A puff of green dust from an old orange is millions of mould spores.",
-   "art": "Tiny dots floating in a beam of sunlight from a window, with a few landing on a slice of potato."
+   "art": "Tiny dots floating in a beam of sunlight from a window, with a few landing on a slice of potato on a plate. A magnified circle shows one dot as a tiny cell. Label: spores."
   },
   {
    "term": "Fair test",
    "meaning": "A test where you change only one thing and keep everything else the same, so you know what caused the result.",
    "example": "To test haldi on potato, every potato square is the same size, in the same kind of box, in the same cupboard.",
-   "art": "Four identical boxes in a row, each with a potato square, and only the powder on top different."
+   "art": "Four identical boxes in a row, each holding a square of potato of the same size, sitting in one cupboard. Only the powder on top differs: haldi, clove, rice flour and nothing. Label: same except the powder."
   },
   {
    "term": "Control",
    "meaning": "The part of a test where you add nothing new, so you can compare. It shows what happens anyway.",
    "example": "In the Spice Guard test, the plain potato square is the control.",
-   "art": "A plain potato square in a box labelled A: nothing added."
+   "art": "A plain potato square in a box labelled A, nothing added, with a few spots of mould starting. The box is the same size as the others in the test. Label: control."
   },
   {
    "term": "Placebo",
    "meaning": "Something that looks like a medicine but has nothing in it that should work. People in a trial get it so they cannot tell which group they are in.",
    "example": "A sugar pill that looks just like a real tablet is a placebo.",
-   "art": "Two identical white tablets on a plate, one marked real and one marked placebo."
+   "art": "Two identical white round tablets side by side on a small plate, looking exactly alike, with a small tag under one reading real and a small tag under the other reading placebo. Label: placebo."
   },
   {
    "term": "Dose",
@@ -98,7 +98,7 @@
    "term": "Invasive plant",
    "meaning": "A plant brought from another land who spreads so fast that they crowd out the native plants.",
    "example": "Lantana came from Central and South America and now covers forest floors across India.",
-   "art": "A thick lantana bush spreading over the edge of a forest, with small native plants hidden under it."
+   "art": "A thick lantana bush with pink and yellow flowers spreading over the edge of a forest, and small native plants hidden in its shade underneath. Label: invasive plant."
   },
   {
    "term": "Sacred grove",
@@ -110,31 +110,31 @@
    "term": "Node",
    "meaning": "The place on a stem where a leaf grows out. A node can grow new roots, and it holds a bud for a new shoot.",
    "example": "On a money plant, each node has a leaf and a little brown bump that can become a root.",
-   "art": "A money plant stem with arrows pointing to a leaf and the small root bump at the node."
+   "art": "A money plant stem with an arrow pointing to a leaf and an arrow pointing to the small brown root bump at the node, shown as a magnified circle. Label: node."
   },
   {
    "term": "Cutting",
    "meaning": "A piece cut from a plant that can grow roots and become a whole new plant.",
    "example": "A money plant cutting in a glass of water grows new roots in about two weeks.",
-   "art": "A money plant cutting standing in a glass of water with white roots growing from the node."
+   "art": "A money plant cutting standing in a clear glass of water on a sill, with white roots growing from the node into the water. Label: cutting."
   },
   {
    "term": "Drainage",
    "meaning": "The way extra water flows out of the soil. A pot needs holes at the bottom for drainage.",
    "example": "Water dripping out of the holes under a pot after watering shows good drainage.",
-   "art": "Water dripping out of the holes at the bottom of a clay pot onto a saucer."
+   "art": "Water dripping out of the holes at the bottom of a clay pot onto a saucer, with the pot shown in cross-section and soil inside. Label: drainage."
   },
   {
    "term": "Patent",
    "meaning": "A legal right that lets only the inventor make or sell a new invention for some years.",
    "example": "In 1995 a patent office in America gave a patent for using turmeric on wounds. India showed it was not new.",
-   "art": "A certificate with a seal and the word PATENT, and a spoon of turmeric beside it."
+   "art": "A paper certificate with a gold seal and the word PATENT printed across the top, lying on a table, with a spoon of yellow turmeric powder beside it and a few turmeric roots. Label: patent."
   },
   {
    "term": "Coir",
    "meaning": "The strong brown fibre from the hairy husk of a coconut.",
    "example": "In Kerala, coir is spun into rope and doormats.",
-   "art": "A coconut with its hairy husk beside a coil of brown coir rope."
+   "art": "A coconut with its hairy husk beside a coil of brown coir rope and a coir doormat, the husk fibres leading from one to the other. Label: coir."
   }
  ],
  "explanations": [
@@ -149,7 +149,8 @@
     "Crushed garlic makes allicin in a few seconds. It smells sharp and harms many germs."
    ],
    "art": "A tomato leaf being chewed by a caterpillar, with arrows showing signals running to the plant's other leaves.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A plant's shield, borrowed by us",
@@ -163,7 +164,8 @@
     "In many villages, grain is kept in earthen pots lined with dry neem leaves, or in bamboo baskets coated with cow dung. The bitter neem leaves stop weevils from feeding. The dung dries into a hard skin that closes the gaps, so insects and damp find it harder to get in."
    ],
    "art": "A neem tree, a clove bud, a chilli and a turmeric root in a row, each with an arrow to what people make from them: a crop spray, a dentist's tooth filling, a pain cream and a yellow dye.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Not every shield is a chemical",
@@ -176,7 +178,8 @@
     "The touch-me-not folds their leaves when a finger, or an insect, touches them."
    ],
    "art": "A bael branch with thorns, a bhindi leaf with tiny hairs, and a touch-me-not folding up under a fingertip.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The chilli and the birds",
@@ -189,7 +192,8 @@
     "Capsaicin creams for some kinds of pain use the same chemical that burns your tongue."
    ],
    "art": "A bulbul eating a red chilli on a plant, while a mouse at the bottom sniffs a chilli and backs away.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Shaped for the place they live",
@@ -203,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three plants side by side: a cactus with waxy skin in sand, mangrove trees in the Sundarbans with pencil-like roots above the mud, and a lotus with its hollow stalk cut open to show air tubes.",
-   "context": "Plants make shields, and they also have bodies shaped for where they live. This card shows how a plant's parts suit dry land, salty mud and ponds."
+   "context": "Plants make shields, and they also have bodies shaped for where they live. This card shows how a plant's parts suit dry land, salty mud and ponds.",
+   "tier": "rec"
   },
   {
    "concept": "More things we make from plants",
@@ -217,7 +222,11 @@
    ],
    "perspectives": [],
    "art": "A row of five things: a wooden door, a coil of brown coir rope, a cotton shirt, a jute sack and a rubber tyre, each with an arrow to the plant part it comes from.",
-   "context": "Many things at home start as plant parts. This card shows how wood, coir, cotton, jute and rubber come from plants."
+   "context": "Many things at home start as plant parts. This card shows how wood, coir, cotton, jute and rubber come from plants.",
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Medicines that came from Indian plants",
@@ -230,7 +239,8 @@
     "The Kani people received a share of the money from Jeevani. This was one of the first times a company paid a forest community for their knowledge."
    ],
    "art": "Asima Chatterjee in a 1950s laboratory, holding a flask, with a drawing of the small four-leafed water fern beside her.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How scientists test an old remedy",
@@ -243,7 +253,8 @@
     "James Lind's trial had only 12 sailors. Today a good trial may have hundreds or thousands of people."
    ],
    "art": "Two groups of people sitting on two sides of a table, each with an identical cup, and a doctor holding a clipboard with two columns.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The dose decides: help or harm",
@@ -257,7 +268,8 @@
     "A scraped knee can be washed, dabbed with antiseptic and covered with a bandage from the first-aid box. A cut that bleeds on after ten minutes of firm pressing needs a doctor."
    ],
    "art": "A tiny dropper with one drop next to a large crossed-out bottle, showing a small dose and a dangerous amount.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Does haldi work as a medicine?",
@@ -282,7 +294,8 @@
      "who": "Many Indian grandmothers",
      "explanation": "Our families have used haldi for generations. It is safe in food, and it makes people feel cared for. Even if science has not proved it yet, it does no harm in the kitchen."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Who owns traditional knowledge?",
@@ -307,7 +320,8 @@
      "who": "People who want knowledge to be free",
      "explanation": "Knowledge about plants should belong to everyone, like a public library. No company and no community should be able to lock it away."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Plants found only in India",
@@ -320,7 +334,8 @@
     "Neelakurinji turned the hills of Munnar blue in 2018. The next big bloom there is expected in 2030."
    ],
    "art": "A map of India with three small pictures: red sanders in Andhra Pradesh, a pitcher plant in Meghalaya and blue neelakurinji hills in Kerala and Tamil Nadu.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Plants that wait years to flower",
@@ -333,7 +348,8 @@
     "Strobilanthes kunthiana is the scientific name of neelakurinji."
    ],
    "art": "A hillside of blue neelakurinji flowers beside a tall talipot palm with a giant cream-coloured flower cluster on top.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Native plants and visitors",
@@ -347,7 +363,8 @@
     "Palash is native to India. In February and March it drops its leaves and fills with orange-red flowers, so people call it the flame of the forest. In north India it is also called dhak or tesu, and families have made Holi colour from its flowers."
    ],
    "art": "A street with two trees: a native amaltas with yellow flowers and a gulmohar with red flowers, each with a small flag showing where they came from.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Caring for a pot plant",
@@ -360,7 +377,11 @@
     "In the monsoon, many balcony plants need much less water than in May."
    ],
    "art": "A cut-away drawing of a pot showing soil grains with water and air between them, roots reaching into the gaps, and a drainage hole at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "A new plant from a node",
@@ -373,7 +394,8 @@
     "Tulsi and hibiscus can also grow from cuttings with nodes."
    ],
    "art": "A money plant cutting in a glass of water, with a magnifying circle showing white roots growing out of the node.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Sacred groves: caring for a forest together",
@@ -386,7 +408,8 @@
     "In Mawphlang, people say that nothing may be taken out of the forest, not even a fallen leaf."
    ],
    "art": "Tall old trees around a small stone shrine, with a woman pointing out a rare plant to a girl.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Medicine plants in danger",
@@ -398,7 +421,8 @@
     "Seed banks and medicine plant gardens keep seeds safe for the future."
    ],
    "art": "A forest floor with a few wild sarpagandha plants, and a farm next to it with neat rows of the same plant.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -552,12 +576,12 @@
    "Meenakshi wonders what the neem thinks of us. What might a neem think?"
   ],
   "art": [
-   "A small fourth-floor balcony in Madurai crowded with pots: a red hibiscus, a tulsi, a curry leaf plant and a small neem.",
+   "A small fourth-floor balcony in Madurai crowded with pots: a red hibiscus, a tulsi, a curry leaf plant and a small neem, with a railing and a crow on it. Label: balcony.",
    "A girl in a frock staring at a hibiscus leaf full of holes, with a green caterpillar underneath.",
    "The girl's notebook with a table and three bars: hibiscus tall, tulsi short, neem very short.",
    "A grandmother in a cotton sari holding half a neem leaf out to the girl, who is pulling a face.",
    "A small boy holding a full steel tumbler beside a drooping tulsi in a pot with a flooded saucer.",
-   "The grandmother turning the pot upside down to show there is no hole underneath.",
+   "PERSON: A grandmother in a cotton sari turning a clay pot upside down on a balcony to show there is no hole underneath, a small boy watching, a drooping tulsi beside them.",
    "The boy pushing his finger into the soil of a new pot, with three new pairs of tulsi leaves at the top."
   ]
  },
@@ -620,7 +644,7 @@
    "A plant makes medicine without knowing about us. Does that make the medicine less of a gift, or more?",
    "Who taught the first person that a clove helps a toothache?"
   ],
-  "art": "A clove tree branch with pink flower buds, and from the branch faint lines reaching to a rice tin, a dentist's mirror and a small mould spore being turned away."
+  "art": "A clove tree branch with pink flower buds in the centre. From the branch, faint lines reach to a rice tin, a dentist's mirror and a small mould spore, the spore shown being turned away. Label: clove."
  },
  "games": [
   {
@@ -1255,7 +1279,8 @@
      "kid": "A grown-up throws the boxes away. Wash your hands.",
      "adult": true
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spice Guard: do haldi and clove stop mould on potato?\": 1 large potato, clean knife and chopping board, 4 clean, 4 small pieces of kitchen tissue or a clean cloth, quarter teaspoon of haldi powder, quarter teaspoon of clove powder: crush 8, quarter teaspoon of rice flour. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1413,7 +1438,8 @@
      "kid": "Plant your rooted cutting in a pot. Water the plant gently. Give the plant a name.",
      "parent": "If the rooted cutting is not ready, leave them in water a few more days until the roots are about 3 cm long."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Node Test: which money plant cuttings grow roots?\": healthy money plant, clean scissors, 3 small narrow glasses or clear plastic bottles cut in half, tap water, ruler with millimetres, marker or paper labels and tape, optional: a hand lens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1605,7 +1631,8 @@
      "kid": "Make a row of coins for each cup, one coin for each healthy seedling. Then say what you think, what you saw and why.",
      "parent": "A strong answer: drainage matters more than the amount of water. For example (invented numbers, only to show the shape of an answer), cup C might have 3 healthy seedlings and brown roots, while A and B have 9 and 8. Your family's real numbers count. Roots need air as well as water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Too Much Water? Methi seedlings in three cups\": 3 plastic cups of the same size, skewer, soil from an old pot, 30 methi seeds from the kitchen, tablespoon from the kitchen, 3 old saucers or plate lids, ruler with millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1699,7 +1726,8 @@
       "why": "The grandmother really did get better. But colds usually get better on their own in about a week. Only a fair trial, with some people who drink kadha and some who drink a similar drink without tulsi, can show whether the tulsi helped."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Elders: our family's plant medicines, and how sure we are\": notebook page with a 6-column table, pencil, phone, if no elder is near. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1780,7 +1808,8 @@
       "why": "Tamarind first grew in Africa and reached India long ago. Now tamarind is so common that many people think of the tree as Indian. Even the scientific name, Tamarindus indica, says 'of India'."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Indian or Visitor? Where did the trees near us come from?\": notebook and pencil, list of trees and where they came from, grown-up's phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1866,7 +1895,8 @@
       "why": "Endemic means found naturally in one place only. Nepenthes khasiana is endemic to Meghalaya. If their wild home is lost, the wild plants are lost for good."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Passport for an Indian Plant\": outline map of India: trace one from an atlas or the school book, sheet of paper folded in half like a passport, crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1976,7 +2006,8 @@
       "why": "Damp soil still has water for the roots. Adding more would fill the air gaps and could rot the roots. Checking first is how good gardeners care for a plant."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Finger Test: when does a pot plant really need water?\": pot plant at home with a drainage hole, optional: a kitchen or bathroom scale, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2066,7 +2097,8 @@
       "why": "A sheet with a date and a place is a piece of evidence. Scientists can compare old sheets with plants today to see which plants have disappeared from a place."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Press a Medicine Plant: make a botanist's sheet\": small sprig of tulsi, old newspaper, few heavy books, sheet of thick paper and some tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2208,7 +2240,8 @@
       "why": "Roots grow from the nodes. Stripping the lower leaves put the nodes under water. A bare piece of stem with no node would not root."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Kitchen Herb Pot: grow mint and lemongrass from market stems\": bunch of fresh mint from the vegetable shop, 2 or 3 lemongrass stalks with the white bottom end still on, 2 glasses of water, pot at least 15 cm wide with a drainage hole, ruler with millimetres, notebook, optional: a hand lens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2299,7 +2332,8 @@
       "why": "Water is drawn into narrow gaps, like those between cotton threads, and creeps along them. As the soil dries, more water moves up the string."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Holiday Water: keep a pot plant alive for a week alone\": pot plant with a drainage hole, plastic bottle or a small steel bucket, strip of old cotton vest, nail or skewer, measuring cup, small clay pot or kulhad. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2384,7 +2418,8 @@
       "why": "Feeling cared for can make people feel better. If both groups get a similar drink, any extra difference can only come from the tulsi."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Fair Trial: does tulsi kadha help a cold get better faster?\": paper and a pencil, explanation card 'How scientists test an old remedy'. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -3172,7 +3207,8 @@
    ],
    "a": 0,
    "why": "Water slowly escapes through the walls of a clay pot as well as from the soil surface. So a clay pot dries out faster, and the finger test matters even more.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -3223,7 +3259,8 @@
    ],
    "a": 3,
    "why": "The husk fibre of the coconut is called coir. Jute is a fibre from a stem. Latex is milky sap. Cotton fibre grows round the cotton seed.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

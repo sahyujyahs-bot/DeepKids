@@ -35,6 +35,10 @@
   "src": "media/img/sci.states.dissolving.L3/expl.8.webp",
   "drawn": true
  },
+ "expl.9": {
+  "src": "media/img/sci.states.dissolving.L3/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.states.dissolving.L3/flow.a1.webp",
   "drawn": true
@@ -78,6 +82,10 @@
  "intro": {
   "src": "media/img/sci.states.dissolving.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.states.dissolving.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.states.dissolving.L3/setup.a1.0.webp",
@@ -195,6 +203,10 @@
   "src": "media/img/sci.states.dissolving.L3/setup.g2.1.webp",
   "drawn": true
  },
+ "story.5": {
+  "src": "media/img/sci.states.dissolving.L3/story.5.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.states.dissolving.L3/summary.webp",
   "credit": "Dey.sandip, CC BY 3.0, via Wikimedia Commons"
@@ -233,6 +245,10 @@
  },
  "term.8": {
   "src": "media/img/sci.states.dissolving.L3/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.states.dissolving.L3/term.9.webp",
   "drawn": true
  }
 }

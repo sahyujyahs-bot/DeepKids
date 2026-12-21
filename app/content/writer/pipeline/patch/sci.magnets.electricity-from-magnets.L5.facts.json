@@ -1,0 +1,29 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "One of India's longest direct-current lines runs between Raigarh in Chhattisgarh and Pugalur in Tamil Nadu. It is about 1,800 kilometres long and carries power from the coal fields to the South."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Faraday's dates (iron ring August 1831, magnet and coil October 1831, copper disc 28 October 1831) and Henry's 1830 work published after Faraday: standard histories, not fetched",
+    "Lenz's law 1834 in St Petersburg; Jane Marcet 1769 to 1858 and her role in Faraday's learning; Einstein's 1905 opening; Noether 1918 and the Hilbert remark (paraphrase)",
+    "Roughly three-quarters of India's electricity from coal; steam plants about 35 per cent efficient; large generators about 98 per cent; hydro above 90 per cent: standard values, check against a Central Electricity Authority release",
+    "Southern grid joined to the national synchronous grid at the end of 2013: one government milestones page prints December 2014 in both its 2013 and 2014 rows, so check the date",
+    "Lines at 400,000 and 765,000 volts in India",
+    "Tattvartha Sutra 5.21, Tao Te Ching 42 and Bhagavad Gita chapter 3: paraphrase, no quoted wording",
+    "Transcranial magnetic stimulation described only in general terms",
+    "Home trial still needed: coast times in the Push-Back Test, whether the LED glows or only flashes, and whether motor B turns in the two-motor test"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: 15 items. Confirmed by sources: Shivanasamudra station of 1902 with a line of about 140 km to the Kolar Gold Fields (Kolar Gold Fields page, a centenary report in The Hindu); Raigarh to Pugalur plus or minus 800 kV link of about 1,800 km (Hitachi Energy, Ministry of Power); Joseph Henry taught at the Albany Academy (American Physical Society). Corrected: Henry's school was not a school for girls; Jane Marcet is described as a writer of science books; 'India's longest' direct-current line softened to 'one of the longest'; game rules fixed so the grid can only collapse at the end of a round (simulation: about 67 per cent wins with 2 players, 90 per cent with 3, 97 per cent with 4). Remaining items rest on standard references and are listed for a person to check."
+  }
+ ]
+}

@@ -79,29 +79,42 @@ SUBI = {x['id']: i for i, x in enumerate(SUBL)}   # curriculum order
 data['units'] = {}
 import re, importlib.util as _iu
 _sp = _iu.spec_from_file_location('c3d', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'c3_daily.py')); _m = _iu.module_from_spec(_sp); _sp.loader.exec_module(_m); C3D = _m.X   # NCERT Class 3 chapter extras (jokes and more)
-FXORDER = ("intro", "activities", "experiments", "terms", "explanations", "videos", "how_we_found_out", "story", "games", "worksheets", "quiz", "applications", "maths", "projects", "challenges", "big_questions", "open_questions", "challenging", "roots", "spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy")
+FXORDER = ("intro", "activities", "experiments", "terms", "explanations", "sims", "videos", "how_we_found_out", "story", "games", "worksheets", "quiz", "applications", "maths", "projects", "challenges", "big_questions", "open_questions", "challenging", "roots", "spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy")
 FLOWK = ("games", "experiments", "activities", "projects", "challenges")
-PLAB = {"intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
+PLAB = {"explanations_more": "More core ideas", "sims": "Try it in 3D", "intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
         "challenging": "Is this true?", "big_questions": "Big questions", "roots": "Roots", "videos": "Watch", "quiz": "Quiz", "open_questions": "Nobody knows yet",
         "jokes": "Jokes", "maths": "Maths", "applications": "Where people use it", "photos": "Real pictures", "spotted": "Spot it around you", "did_you_know": "Did you know?",
-        "ask_kids": "Ask during the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find"}
+        "ask_kids": "Questions for the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find"}
 
 
 CHECK_T = ("mcq", "truefalse", "fill")   # the item types the app checks and records
 
 
+SONG_UNITS = {uid for f in glob.glob(os.path.join(APP, 'content', 'songs', '*.json')) for uid in json.load(open(f)).get('units', [])}
+# the Main flow's order in every unit (mirrors FXMAIN in the app): do, think, learn, do, learn, play, think, test. Today and the
+# Plan take a unit's parts in this order, so the parts come first that the unit's Main flow shows: the Required and Recommended
+# ones, the story, and an Optional experiment, activity and game when the unit has no other of that kind
+FXMAIN = ("intro", "activities", "ask_kids", "story", "explanations", "sims", "experiments", "how_we_found_out", "games", "roots", "big_questions", "quiz")
+def main_first(u, out):
+    pick = [p for p in out if p[10] != 'opt' or p[2] == 'story']
+    for k in ('activities', 'experiments', 'games'):
+        if not any(p[2] == k for p in pick) and any(p[2] == k for p in out): pick.append(next(p for p in out if p[2] == k))
+    pick.sort(key=lambda p: FXMAIN.index(p[2]) if p[2] in FXMAIN else FXMAIN.index('games') + .5)
+    return pick + [p for p in out if p not in pick]
 def unit_parts(u):
     """The unit's parts in the order the app's feed shows them (mirrors fxCards/fxSecMeta in the app), each as
-    [id, title, kind, minutes, questions the app checks, days it runs, key prefix of those questions]."""
+    [id, title, kind, minutes, questions the app checks, days it runs, key prefix of those questions, links, schedule, materials, tier]."""
     order = [o for o in u['plan']['default_order'] if o != 'agreed']   # what we know for sure is folded into how it really works
+    tg = [x.get('tier') for x in u.get('explanations', [])]   # a unit that tags its core-ideas cards keeps the optional ones in a part of their own
+    if 'opt' in tg and any(t not in (None, 'opt') for t in tg) and 'explanations' in order and 'explanations_more' not in order: order.insert(order.index('explanations') + 1, 'explanations_more')
     if u.get('roots') and 'roots' not in order: order.append('roots')
     if u.get('how_we_found_out') and 'how_we_found_out' not in order: order.append('how_we_found_out')
-    for k in ("videos", "jokes", "maths", "applications", "photos", "spotted", "did_you_know", "ask_kids", "song", "links", "buy"):
+    for k in ("videos", "jokes", "maths", "applications", "photos", "sims", "spotted", "did_you_know", "ask_kids", "song", "links", "buy"):
         if k not in order: order.append(k)
     ents = {x['id']: (k, x) for k in FLOWK for x in u.get(k, [])}
     ents.update({w['id']: ('worksheets', w) for w in u.get('worksheets', [])})
     # the same teaching order in every unit (mirrors FXORDER in the app): notice, try, explain, practise, apply, go deeper
-    order.sort(key=lambda o: FXORDER.index(k) if (k := ents[o][0] if o in ents else o) in FXORDER else len(FXORDER))
+    order.sort(key=lambda o: FXORDER.index(k) if (k := ents[o][0] if o in ents else o.replace('_more', '')) in FXORDER else len(FXORDER))
     out = []
     for o in order:
         if o in ents:
@@ -113,13 +126,23 @@ def unit_parts(u):
             bl = {b.get('id'): b.get('url', '') for b in u.get('buy', []) if b.get('id')}
             mats = [[m, '', ''] if isinstance(m, str) else [m.get('item', ''), str(m.get('qty', '')), bl.get(m.get('buy'), '')] for m in x.get('materials', [])]
             out.append([o, x['title'], k, x.get('mins') or 10, req, x.get('days') or 1, pre, links, sched, mats]); continue
-        if o not in PLAB or not u.get(o): continue
-        m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "quiz": len(u['quiz']), "big_questions": 10,
+        if o not in PLAB or not u.get(o.replace('_more', '')): continue
+        if o == 'song' and u['id'] not in SONG_UNITS: continue   # a song part only when its song is written (the app draws no card otherwise, and its button would open nothing)
+        m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "explanations_more": 8, "quiz": len(u['quiz']), "big_questions": 10,
              "challenging": 8, "videos": sum(v.get('mins', 0) for v in u['videos']), "roots": (u['roots'].get('practice', {}).get('mins') or 3) + 8}.get(o, 5)
         req, pre = (sum(1 for i in u['quiz'] if i.get('t') in CHECK_T), "quiz.") if o == 'quiz' else (0, "")
         links = [mm['math_unit'] for mm in u.get('maths', []) if mm.get('math_unit')] if o == 'maths' else []
-        out.append([o, PLAB[o], o, m, req, 1, pre, links, [], []])
-    return out
+        out.append([o, PLAB[o], 'explanations' if o == 'explanations_more' else o, m, req, 1, pre, links, [], []])
+    # how much of a unit to do (the app shows it as Required, Recommended or Optional): Required is the way in, the core ideas,
+    # the quiz, the first experiment and first activity, and any part a quiz question needs; Recommended is Roots, big
+    # questions, the questions for the day and how we found out; everything else, flashcards too, is Optional. A unit is done when both are done.
+    need = {q['how'] for q in u.get('quiz', []) if q.get('how')}
+    for kind in ('experiments', 'activities'):
+        first = next((p[0] for p in out if p[2] == kind), None)
+        if first: need.add(first)
+    for p in out:
+        p.append(('opt' if p[0] == 'explanations_more' else 'req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'how_we_found_out', 'ask_kids', 'sims') else 'opt'))
+    return main_first(u, out)
 # the unit's games for the Library: quick ones (12 cards or fewer, or nothing to print) carry their rules and the
 # words to write on paper slips, so they can be played without printing
 def unit_games(u):
@@ -141,6 +164,20 @@ def card_pic(img):
         src = img[k].get('src') if isinstance(img[k], dict) else img[k]
         if src and os.path.exists(os.path.join(APP, 'content', src)): return src
     return ''
+# Trivia (the Streams tab): the units' own quiz questions that make sense with nothing else on the page. A question is
+# left out when it has a picture or a passage with it, or points at the unit's own experiment, story or game.
+import re as _re
+TRIVIA_NOT = _re.compile(r"\b(in the story|in this unit|the activity|the experiment|your (test|chart|table|drawing|model|list|notes|notebook|map|graph|tally)|you (tested|made|did|drew|built|measured|counted|played)|the game|worksheet|the song|the video|the picture|the diagram|shown|above|below)\b", _re.I)
+TRIVIA_NAMED = _re.compile(r"\b[A-Z][a-z]+ (Test|Game|Hunt|Race|Challenge|Walk|Lab|Trial)\b")
+TRIVIA_Q = {}
+def trivia_questions(u):
+    out = []
+    for q in u.get('quiz', []):
+        text = q.get('p', '') + ' ' + (q.get('why') or '')
+        if q.get('t') not in ('mcq', 'truefalse') or any(k in q for k in ('how', 'chart', 'context', 'show', 'art')) or TRIVIA_NOT.search(text) or TRIVIA_NAMED.search(text): continue
+        if q['t'] == 'mcq': out.append([u['id'], q['p'], q['opts'], q['a'], q.get('why', '')])
+        else: out.append([u['id'], q['p'].replace('True or false: ', ''), ['True', 'False'], 0 if q['a'] else 1, q.get('why', '')])
+    return out
 import shutil; shutil.rmtree(os.path.join(APP, 'units'), ignore_errors=True)
 KHAN = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'khan', '*.json'))): KHAN.update(json.load(open(_f))['units'])
@@ -154,6 +191,9 @@ CURATED = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'curated', '[!_]*.json'))):
     for _id, _x in json.load(open(_f))['units'].items():
         for _k in ('videos', 'links'): CURATED.setdefault(_id, {}).setdefault(_k, []).extend(_x.get(_k, []))
+SIMS = {}   # topic id -> its 3D scenes that are built, from app/content/sims/map*.json (one file per group of scenes)
+for _f in sorted(glob.glob(os.path.join(APP, 'content', 'sims', 'map*.json'))):
+    for _t, _l in json.load(open(_f)).items(): SIMS.setdefault(_t, []).extend(_l)
 TICTAC = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'tictaclearn', '*.json'))): TICTAC.update(json.load(open(_f))['units'])
 for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json'))):
@@ -167,6 +207,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
     if os.path.exists(ph): u['photos'] = json.load(open(ph))
     md = f[:-5] + '.models.json'   # free 3D models to turn around (app/build/free_models.py)
     if os.path.exists(md): u['models'] = json.load(open(md))
+    if u['id'].rsplit('.L', 1)[0] in SIMS: u['sims'] = SIMS[u['id'].rsplit('.L', 1)[0]]   # our own 3D scenes (app/content/sims/map.json, app/src/js/12-sims-*.js)
     # jokes in one place: the unit's own, plus those written for the board chapters it covers, each tagged with its source
     for j in u.get('jokes', []): j.setdefault('src', 'unit')
     sub_ = SUB.get(u['id'], {}); chap_ = CUR.get('chapters', {})
@@ -186,6 +227,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
     # the full unit is its own file (app/units/<id>.json, loaded when opened); data.json keeps a small index entry
     os.makedirs(os.path.join(APP, 'units'), exist_ok=True)
     json.dump(u, open(os.path.join(APP, 'units', u['id'] + '.json'), 'w'), ensure_ascii=False, separators=(",", ":"))
+    TRIVIA_Q[u['id']] = trivia_questions(u)
     sub0 = SUB.get(u['id'], {})
     data['units'][u['id']] = {"id": u['id'], "title": u['title'], "topic": t['name'], "subtopic": sub0.get('name', ''), "parts": unit_parts(u), "req": bool(sub0.get("chapters")), "jokes": [[j.get("j", ""), j.get("a", ""), j.get("src", "unit")] for j in u.get("jokes", [])], "order": SUBI.get(u["id"], 9999), "games": unit_games(u), "summary": {"text": u['summary']['text']}, **({"warm": u["warm"]} if u.get("warm") else {}), "song": u.get('song', {}),
                               "pic": card_pic(u.get('img') or {}), "v": hashlib.md5(json.dumps(u, sort_keys=True).encode()).hexdigest()[:10]}
@@ -268,8 +310,11 @@ for subj, byl in plan.items():
                 t = TL.get(x['id'])
                 if t and str(t['level']) == str(lvl): ts[t['id']] = t
             if ts and all(s in LIVE for t in ts.values() for s in t['subtopic_levels']): cdict(it)['full'] = True
-for _id in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'content', 'new_units.json')))['ids']:   # the units added lately, listed on the 'New units' page
+_NEW = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'content', 'new_units.json')))
+for _id in _NEW['ids']:   # the units added lately, listed on the 'New units' page
     if _id in data['units']: data['units'][_id]['new'] = 1
+for _id in _NEW.get('not_fable', []):   # of those, the ones Fable did not write: the page lists them under their own heading
+    if _id in data['units']: data['units'][_id]['nf'] = 1
 print('units:', len(data['units']))
 # the welcome slides before log-in: one list (app/content/welcome.json), also copied next to the website's sign-in page
 data['welcome'] = json.load(open(os.path.join(APP, 'content', 'welcome.json')))
@@ -308,9 +353,45 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     data['life'] = {'tags': tags, 'acts': [a for a in acts if a['links']]}
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
-data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware')}
+data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'arduino', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books', 'clay', 'cloth', 'boardgames', 'maps', 'kinetic')}
+
+# multi-day things to make: how many days they take, and what to check on each day (stream/checkins.json), so the app can send a check-in each day
+CHK = json.load(open(os.path.join(APP, 'content', 'stream', 'checkins.json')))
+for L in data['stream'].values():
+    for B in L:
+        if B['id'] in CHK: B['days'], B['checks'], B['every'] = CHK[B['id']]['days'], CHK[B['id']]['checks'], CHK[B['id']].get('every', 1)
+assert all(any(B['id'] == k for L in data['stream'].values() for B in L) for k in CHK), 'checkins.json names a thing that does not exist'
+# Trivia packs (app/content/trivia.json): each pack's topics, and for each level up to 40 questions, taken in turn from
+# the pack's units so that no one unit fills a round
+def trivia_pack(P):
+    levels = {}
+    for lv in range(1, 6):
+        own = [TRIVIA_Q[i] for i in sorted(TRIVIA_Q) if int(i[-1]) == lv and (i.split('.')[0] == P['subj'] if P.get('subj') else i.split('.')[0] == 'sci' and i.split('.')[1] in P['topics'])]
+        qs = [q for n in range(max([len(x) for x in own] or [0])) for x in own if n < len(x) for q in [x[n]]][:40]
+        if len(qs) >= 10: levels[str(lv)] = qs
+    return {"k": P['k'], "name": P['name'], "about": P['about'], "topics": P.get('topics', []), "levels": levels}
+data['trivia'] = [trivia_pack(P) for P in json.load(open(os.path.join(APP, 'content', 'trivia.json')))]
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
+# Journeys (app/content/journeys/*.json): the deep, many-session version of a lens, in the app only (format: content/JOURNEYS.md)
+data['journeys'] = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(APP, 'content', 'journeys', '*.json')))]
+for J in data['journeys']:
+    for s in J['sessions']:
+        for b in s['blocks']:
+            assert not b.get('unit') or any(i.startswith(b['unit'] + '.L') for i in data['units']), f"journey {J['id']}: no unit {b['unit']}"
+# Interest lenses (app/content/lenses.json): things a child notices in badminton, cooking, music…, each with the unit that explains it
+data['lenses'] = json.load(open(os.path.join(APP, 'content', 'lenses.json')))
+# a journey with no lens of its own (football, chess…) becomes a lens for the app: its sessions are the moments, each with the first unit it links to
+for J in data['journeys']:
+    if any(L['k'] == J['id'] for L in data['lenses']): continue
+    seen, moments = set(), []
+    for ses in J['sessions']:
+        u = next((b['unit'] for b in ses['blocks'] if b.get('unit')), None)
+        if u and u not in seen: seen.add(u); moments.append({'t': ses['title'], 'see': ses['question'], 'why': '', 'try': '', 'unit': u})
+    assert moments, f"journey {J['id']} links to no unit"
+    data['lenses'].append({'k': J['id'], 'name': J['name'], 'about': J['about'], 'for': J['for'], 'match': J['match'], 'moments': moments})
+# the "How and why" questions of the public pages (app/content/seo/howandwhy.json): each is answered by one explanation of one unit
+data['why'] = [{'n': x['n'], 'q': x['q'], 'u': x['unit'], 'c': x['concept']} for x in json.load(open(os.path.join(APP, 'content', 'seo', 'howandwhy.json')))]
 # good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
 lines = {k.rsplit('.L', 1)[0] for k in data['units']}
 cfg = json.load(open(os.path.join(APP, 'content', 'web_picks.json')))

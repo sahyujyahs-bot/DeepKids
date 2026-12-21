@@ -110,7 +110,7 @@
    "term": "Air canals",
    "meaning": "Long hollow tubes inside the stems and roots of some water plants. They carry air down to roots stuck in mud.",
    "example": "Cut a lotus stem across, and you see a ring of large holes. Those are its air canals.",
-   "art": "A slice of lotus stem showing a pattern of round holes, like a wheel."
+   "art": "A lotus stem cut across and shown face-on, a ring of large round holes around a few small ones, like a wheel. Beside it a small side view of the stem running down through water into mud, with arrows for air going down. Label: air canals."
   }
  ],
  "explanations": [
@@ -135,7 +135,8 @@
     }
    ],
    "art": "A sequence of three bottles: a balloon that will not grow inside a sealed bottle, a small hole being made, and the balloon now filling the bottle.",
-   "context": "This card is about the first big idea of the unit: an 'empty' bottle or a 'full' glass of grain is full of air."
+   "context": "This card is about the first big idea of the unit: an 'empty' bottle or a 'full' glass of grain is full of air.",
+   "tier": "req"
   },
   {
    "concept": "Air can be squashed",
@@ -158,7 +159,8 @@
     }
    ],
    "art": "Two syringes side by side, with zoom-in circles: one with air particles far apart being pushed closer, one with water particles touching.",
-   "context": "This card is about why air can be squashed but water cannot."
+   "context": "This card is about why air can be squashed but water cannot.",
+   "tier": "req"
   },
   {
    "concept": "Warm air expands",
@@ -171,7 +173,8 @@
     "A balloon left in a very hot car can swell"
    ],
    "perspectives": [],
-   "art": "A hot-air balloon with a flame below it, and arrows showing warm air spreading out and leaving the open mouth."
+   "art": "A hot-air balloon with a flame below it, and arrows showing warm air spreading out and leaving the open mouth.",
+   "tier": "rec"
   },
   {
    "concept": "Air has weight",
@@ -194,7 +197,8 @@
     }
    ],
    "art": "A small bedroom drawn as a box, with a weighing scale beside it showing that the air inside weighs about the same as a child standing on another scale.",
-   "context": "This card is about the weight of air: very light in a bottle, but heavy in a whole room."
+   "context": "This card is about the weight of air: very light in a bottle, but heavy in a whole room.",
+   "tier": "req"
   },
   {
    "concept": "What air is made of",
@@ -217,7 +221,8 @@
     }
    ],
    "art": "A pie chart of air with a large blue part for nitrogen, a smaller green part for oxygen, and a thin slice for argon, carbon dioxide and water vapour.",
-   "context": "This card is about the gases that air is made of."
+   "context": "This card is about the gases that air is made of.",
+   "tier": "req"
   },
   {
    "concept": "Why we breathe",
@@ -244,7 +249,8 @@
     }
    ],
    "art": "A child with a see-through chest showing the windpipe and two lungs, arrows of air going in and out, and red blood vessels carrying oxygen to the arms and legs.",
-   "context": "This card is about why we breathe, and what happens to the air inside us."
+   "context": "This card is about why we breathe, and what happens to the air inside us.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and air",
@@ -267,7 +273,8 @@
     }
    ],
    "art": "A potted plant drawn twice: in the day with big arrows of carbon dioxide going in and oxygen coming out, and at night with a small arrow of oxygen going in.",
-   "context": "This card is about how plants take from and give to the air."
+   "context": "This card is about how plants take from and give to the air.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping the air we breathe clean",
@@ -281,7 +288,8 @@
     "Planting a neem or a tulsi near the house"
    ],
    "perspectives": [],
-   "art": "A house with windows open and arrows of air going in and out, a neem tree beside the house, and a crossed-out fire of rubbish in the lane."
+   "art": "A house with windows open and arrows of air going in and out, a neem tree beside the house, and a crossed-out fire of rubbish in the lane.",
+   "tier": "rec"
   },
   {
    "concept": "Plants whose roots live in mud",
@@ -304,7 +312,8 @@
     }
    ],
    "art": "A cut-away drawing of a lotus plant in a pond, showing air moving down hollow tubes from the leaf, through the stalk, to the stem in the mud.",
-   "context": "This card is about plants whose roots live in mud, and how they get the air their roots need."
+   "context": "This card is about plants whose roots live in mud, and how they get the air their roots need.",
+   "tier": "opt"
   },
   {
    "concept": "Air carries sound",
@@ -318,7 +327,8 @@
     "Astronauts on the Moon using radios, because there is almost no air to carry sound"
    ],
    "perspectives": [],
-   "art": "A child holding a ringing tumbler to her ear, with curved lines in the air between the tumbler and her ear; beside it, a lightning flash and, later, thunder lines."
+   "art": "A child holding a ringing tumbler to her ear, with curved lines in the air between the tumbler and her ear; beside it, a lightning flash and, later, thunder lines.",
+   "tier": "rec"
   },
   {
    "concept": "Where the oxygen in the air came from",
@@ -338,8 +348,9 @@
      "explanation": "Found hints that small amounts of oxygen appeared earlier, and that it rose in steps. The exact timing is still being studied."
     }
    ],
-   "art": "A timeline from an early Earth with orange skies and green mats of tiny sea life, to today's blue sky with forests and the sea full of plankton.",
-   "context": "This card is about how the air came to have oxygen in it. The main story is agreed, but some numbers are still being worked out."
+   "art": "A timeline left to right in three panels. First, early Earth with an orange sky, bare rock and green mats of tiny bacteria in a shallow sea. Then rusty striped rock and bubbles rising from the sea. Last, a blue sky with forests and a sea full of plankton. Arrows show oxygen rising.",
+   "context": "This card is about how the air came to have oxygen in it. The main story is agreed, but some numbers are still being worked out.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -576,7 +587,11 @@
       },
       {
        "f": "A woollen sweater",
-       "b": "Air is trapped between the woollen fibres."
+       "b": "Air is trapped between the woollen fibres.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bubble wrap",
@@ -588,35 +603,67 @@
       },
       {
        "f": "A fluffy idli",
-       "b": "Gas is in its many holes. That is why it is fluffy."
+       "b": "Gas is in its many holes. That is why it is fluffy.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of water",
-       "b": "A little air is dissolved in the water. Fish take oxygen from that air."
+       "b": "A little air is dissolved in the water. Fish take oxygen from that air.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "No air inside. Air is only around it."
+       "b": "No air inside. Air is only around it.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble",
-       "b": "No air inside. Air is only around it."
+       "b": "No air inside. Air is only around it.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick",
-       "b": "Air is in its tiny holes."
+       "b": "Air is in its tiny holes.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pillow",
-       "b": "Air is between the cotton fibres."
+       "b": "Air is between the cotton fibres.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cycle tyre",
-       "b": "Compressed air is inside."
+       "b": "Compressed air is inside.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mangrove breathing root",
-       "b": "Air goes down the breathing root to the roots in the mud."
+       "b": "Air goes down the breathing root to the roots in the mud.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A leaf",
@@ -628,23 +675,43 @@
       },
       {
        "f": "A balloon",
-       "b": "Air is inside."
+       "b": "Air is inside.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of chips",
-       "b": "Gas is inside, so the chips do not break."
+       "b": "Gas is inside, so the chips do not break.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mattress",
-       "b": "Air is in the foam or coir."
+       "b": "Air is in the foam or coir.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut, before you shake it",
-       "b": "Air is above the water inside, which is why it sloshes when you shake it."
+       "b": "Air is above the water inside, which is why it sloshes when you shake it.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stone",
-       "b": "Very little or no air inside."
+       "b": "Very little or no air inside.",
+       "img": {
+        "src": "media/cards/air-around-us-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -913,7 +980,8 @@
      "art": "Three glasses in a row, filled with chana, moong and mustard seeds, each with water up to the line.",
      "caption": "4. Do the same with moong and mustard seeds. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Glass: how much of a glass of chana is air?\": two clear glasses or plastic tumblers that are exactly the same, dry kabuli chana or kala chana, dry whole green moong, mustard seeds, strip of tape or a sketch pen, ruler marked in centimetres, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1022,7 +1090,8 @@
      "art": "The same syringe full of water, with a finger over the tip and the plunger hardly moving.",
      "caption": "3. Now try it full of water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squash It: can you squeeze air into less space? Can you squeeze water?\": plastic syringe with no needle, glass of water and a bowl, small cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1117,7 +1186,8 @@
      "art": "The balloon still big inside the bottle, the child's finger over the hole and their mouth away from the balloon.",
      "caption": "3. Cover the hole. The balloon stays big."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balloon That Won't Blow Up: a bottle full of nothing?\": empty plastic water bottle, balloon, drawing pin or a safety pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1191,7 +1261,8 @@
      "art": "A straw with a finger on top pushed into the glass, with only a little water inside it compared with the water around it.",
      "caption": "2. Cover first, then push in. Hardly any water gets in."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Straw Water Thief: catch water with air\": clear drinking straw, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1264,7 +1335,8 @@
      "art": "The same girl with a big breath in, her chest wider, and the string laid against a ruler.",
      "caption": "2. Breathe in deeply. Measure again and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The String Round Your Chest: how much bigger does a breath make you?\": piece of string or wool about 1 metre long, ruler and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1346,7 +1418,8 @@
      "art": "The flat bottle and its cap back on the scale showing a slightly smaller number.",
      "caption": "3. Next day, weigh it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Flat Soda Test: does a gas have weight?\": sealed bottle of plain soda water, kitchen weighing scale that shows grams. If you don't have one, pen and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1424,7 +1497,8 @@
      "art": "A child blowing through a straw into one end of a lotus stem held under water in a bowl, with bubbles coming out of the far end.",
      "caption": "2. Blow into a hole under water. Bubbles come out the other end."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Air Canals in a Lotus Stem (if you can buy lotus stem)\": piece of lotus stem, knife and chopping board, bowl of water and a straw. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1496,7 +1570,8 @@
      "art": "A hand squeezing a sponge under water, with a stream of bubbles rising.",
      "caption": "2. Push each under water and look for bubbles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Air Hunt at Home: where is the air hiding?\": big bowl or bucket of water, things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1576,7 +1651,8 @@
      "art": "A notebook page showing 3 × 3 × 3 = 27 and 27 × 1.2 = 32 kg, next to a drawing of a child on a scale.",
      "caption": "2. Day 2: work out the weight of the air and compare it with a person."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Heavy Is the Air in Our Room?\": measuring tape, paper, 5 one-litre bottles of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1652,7 +1728,8 @@
      "art": "A child blowing into the straw while a pile of five books rises on the puffed-up bag.",
      "caption": "2. Blow, and add books one at a time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift the Books With One Breath\": strong plastic bag with no holes, straw, cello tape, 4, flat board or a tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1724,7 +1801,8 @@
      "art": "A child swirling the upside-down bottle so the water forms a spinning funnel with a hole in the middle.",
      "caption": "2. Try swirling it. Time it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Race: empty a bottle of water the fastest\": 1-litre bottle, bucket, clock or phone timer, straw. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

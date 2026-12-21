@@ -1,0 +1,10 @@
+{
+ "unit": "sci.frontiers.human-enhancement.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "When people expect to find a fact later, they spend less effort remembering the fact itself. They spend more effort remembering where it is kept."
+  }
+ ]
+}

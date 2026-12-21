@@ -77,7 +77,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the three paths you hunted for at home: straight, round, and back and forth.",
-   "art": "Three small drawings in a row: a drawer with a straight arrow, a clock face with a curved arrow round it, and a cradle with an arrow pointing both ways."
+   "art": "Three small drawings in a row: a drawer with a straight arrow, a clock face with a curved arrow round it, and a cradle with an arrow pointing both ways.",
+   "tier": "req"
   },
   {
    "concept": "One thing, two paths at once",
@@ -91,7 +92,8 @@
    ],
    "perspectives": [],
    "context": "This card is about things that move in two paths at once, like a cycle.",
-   "art": "A girl riding a cycle along a straight road, with a straight arrow above the cycle and curved arrows round the wheels and pedals."
+   "art": "A girl riding a cycle along a straight road, with a straight arrow above the cycle and curved arrows round the wheels and pedals.",
+   "tier": "req"
   },
   {
    "concept": "Round motion seen from the side",
@@ -105,7 +107,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the keys test, where you watched keys going round on a string from above and from the side.",
-   "art": "Two pictures side by side: keys going round on a string seen from above as a circle, and the same keys seen from the side as a straight line with arrows at both ends."
+   "art": "Two pictures side by side: keys going round on a string seen from above as a circle, and the same keys seen from the side as a straight line with arrows at both ends.",
+   "tier": "rec"
   },
   {
    "concept": "Moving by themselves, or being moved",
@@ -132,7 +135,8 @@
     }
    ],
    "context": "This card is about the Who Starts It? watch, where you sorted moving things by what started them.",
-   "art": "A window with a crow flying off the grille, a curtain blowing in the wind, and a ceiling fan turning inside the room."
+   "art": "A window with a crow flying off the grille, a curtain blowing in the wind, and a ceiling fan turning inside the room.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -244,7 +248,7 @@
   "art": [
    "A dim room in a flat during a power cut, a phone torch on the dining table shining on a white wall, and a girl holding a bunch of keys on a red thread so their shadow falls on the wall.",
    "A boy on a sofa pointing at a shadow of keys on the wall, while the girl looks down at the keys going round below her hand.",
-   "A moth flying round a phone torch, and a small ant walking in a straight line along the wall.",
+   "A kitchen wall at night lit by a phone torch: a small moth flying in a round curved path with a dotted loop around the torch, and a small ant walking in a straight line along the wall towards the kitchen, with a dotted arrow.",
    "A girl lying in bed looking up at a turning ceiling fan, with a little gecko on the wall near the ceiling."
   ]
  },
@@ -441,7 +445,8 @@
      },
      "think": "Where else might something going round look like it goes back and forth?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Round or Back and Forth? Keys on a string, seen from two places\": string or thick thread about as long as your arm, bunch of keys, phone torch or a torch, plain wall in a room you can make dim, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -612,7 +617,8 @@
      },
      "think": "What else, besides your eyes, could tell you that you are starting to turn? A wall that you touch, or a sound that you listen to, could."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Eyes Shut, Walk Straight: can you stay on the line?\": straight line on the floor about 8 small steps long: the line between two rows of tiles, clear floor with no toys or furniture in the way, paper slip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -699,7 +705,8 @@
       "why": "Water falls down along a straight line, so it moves straight."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Path Hunt: straight, round, or back and forth?\": sheet of paper with three columns: STRAIGHT, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -792,7 +799,8 @@
       "why": "An auto has an engine, so fuel starts it, not a push. A leaf is moved by the wind, and a crow moves by herself."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Starts It? Watch from the window and sort\": window that looks out on a road, sheet of paper with three columns: BY THEMSELVES, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -872,7 +880,8 @@
       "why": "Moving back and forth very fast is called vibrating."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Buzz the Ruler: back and forth too fast to see\": ruler or steel scale, table with a hard edge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -889,7 +898,11 @@
      "items": [
       {
        "f": "A Mumbai local train on a straight track",
-       "b": "STRAIGHT"
+       "b": "STRAIGHT",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A seat on a giant wheel at a mela",
@@ -901,31 +914,59 @@
       },
       {
        "f": "A cradle rocking in the hall",
-       "b": "BACK AND FORTH"
+       "b": "BACK AND FORTH",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lift going up",
-       "b": "STRAIGHT"
+       "b": "STRAIGHT",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The tip of a ceiling fan blade",
-       "b": "ROUND"
+       "b": "ROUND",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A toothbrush scrubbing teeth",
-       "b": "BACK AND FORTH"
+       "b": "BACK AND FORTH",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drawer sliding open",
-       "b": "STRAIGHT"
+       "b": "STRAIGHT",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The hands of a clock",
-       "b": "ROUND"
+       "b": "ROUND",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An oar rowing a boat across a river",
-       "b": "BACK AND FORTH"
+       "b": "BACK AND FORTH",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut falling from a tree",
@@ -937,7 +978,11 @@
       },
       {
        "f": "A cycle on a straight road",
-       "b": "STRAIGHT for the cycle, ROUND for the wheels"
+       "b": "STRAIGHT for the cycle, ROUND for the wheels",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sewing machine needle",
@@ -1039,11 +1084,19 @@
       },
       {
        "f": "A football after a kick",
-       "b": "PUSHED"
+       "b": "PUSHED",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan",
-       "b": "MOTOR"
+       "b": "MOTOR",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crow flying off the window grille",
@@ -1055,7 +1108,11 @@
       },
       {
        "f": "A kite in the sky at Sankranti",
-       "b": "PUSHED by the wind, and PULLED by the string"
+       "b": "PUSHED by the wind, and PULLED by the string",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An auto on the road",
@@ -1067,11 +1124,19 @@
       },
       {
        "f": "A door closing in the wind",
-       "b": "PUSHED by the wind"
+       "b": "PUSHED by the wind",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lift going up",
-       "b": "MOTOR"
+       "b": "MOTOR",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fish swimming in a pond",
@@ -1087,7 +1152,11 @@
       },
       {
        "f": "Mustard seedlings leaning to the window",
-       "b": "BY THEMSELVES, very slowly"
+       "b": "BY THEMSELVES, very slowly",
+       "img": {
+        "src": "media/cards/kinds-of-motion-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1306,7 +1375,8 @@
       "why": "Seedlings bend towards the light by themselves, so they turn back towards the window."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seedlings Who Lean to the Light\": pinch of mustard seeds, small steel cup or a paper cup, cotton wool or a folded tissue, water, window that gets daylight. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1392,7 +1462,8 @@
       "why": "A tight string keeps the pencil the same distance from the still middle, and that makes a circle."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw a Round Path Without Tracing\": paper or newspaper, pencil or a sketch pen, string or thread, ruler or a strip of card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

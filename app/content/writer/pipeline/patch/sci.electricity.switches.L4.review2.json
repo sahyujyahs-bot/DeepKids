@@ -1,0 +1,75 @@
+{
+ "unit": "sci.electricity.switches.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.materials.7.item",
+   "value": "cells, bulb and leads, as used in the staircase test"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Quantum physics has some measurements with exactly two possible results. The greatest amount of information a region of space can hold seems to be a countable number of bits. This hints that information may be more basic than matter."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Now rewire the same two switches side by side. Clip a lead from the cells to pin 1 of card 1. Clip a second lead from pin 1 of card 1 to pin 1 of card 2. Clip a third lead from pin 2 of card 1 to pin 2 of card 2. Clip a fourth lead from pin 2 of card 2 to the bulb. Clip a fifth lead from the bulb back to the cells. Guess each of the four positions and try them. Write the results in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Make two new cards. On each, a grown-up pushes three pins into a triangle, about 2 centimetres apart. Call the top pin C and the two lower pins A and B. Hook a paper clip round pin C so that it can swing to touch A or B. Lay one foil strip from pin A on card 1 to pin A on card 2. Put each end under a pin head. Lay a second strip between the two B pins in the same way. Keep the strips apart. Then join the cells and the bulb in a loop. The loop runs from pin C on card 1 to pin C on card 2."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.kid",
+   "value": "Think of one thing that should switch on when tipped. Think of one that should switch off."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A staircase light can be turned on at the bottom and off at the top. So which way is 'on'? In this lesson you build a switch from a paper clip, and then build the two-way switch that staircases use. You find that a switch is a gap you open and close on purpose. You also find that 'up' can mean on at one moment and off at the next. Then you follow the switch outwards: to relays, to the billions of switches inside a phone, and to the gates in living cells."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "A thermostat senses heat and acts to change it. Wiener said this is, in a very small way, what a living body does when it keeps her temperature steady. Wiener studied machines and living beings with the same ideas. Many biologists find this useful. Others say the likeness hides how different a living being is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In a calico cat, patches of orange and black fur show where one of two colour genes has been switched off in the skin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.context",
+   "value": "This card asks whether two-state switching is a deep fact about nature. Or is it a tool that people and cells use? It says plainly that this is not known."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The two-way switch never broke the circuit by itself. It only chose a path, and the light depended on how that choice met another choice made somewhere else. That is a fact about wiring, and it points further. Much of what we call the state of a thing turns out to be a state of the whole that the thing is part of. Think of on, off, working and broken. Consciousness is the ground that every part and every whole arises from, and so the part and the whole are never truly two. Many scientists stop before this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Single ion channels in living cells have been recorded jumping between open and closed. Nerve signals in animals and electrical signals in plants are built from them."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "A switch is matter obeying cause and effect, and so is a cell. A brain is a very large arrangement of such parts. On this view awareness is something that brains produce. It ends when the body ends. There is no need to speak of a ground beneath matter. The likeness between a staircase and a self is a comparison and proves nothing."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": "Answers vary. A strong answer notices that the closed loop catches a cut wire but costs current. The open one saves current, but a cut wire goes unnoticed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "Answers vary. A strong answer says the switch picture helps for many cells, while single cells show bursts. It may suggest watching one cell for a long time."
+  }
+ ]
+}

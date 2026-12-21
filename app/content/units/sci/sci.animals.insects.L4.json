@@ -69,7 +69,7 @@
    "term": "Pollen",
    "meaning": "A fine powder made by flowers. A grain of pollen must reach another flower before seeds can grow.",
    "example": "Touch the middle of a hibiscus flower and yellow pollen comes off on your finger.",
-   "art": "A fingertip with a smear of yellow powder next to the centre of a red hibiscus flower."
+   "art": "A fingertip with a smear of yellow powder next to the centre of a red hibiscus flower, the long stamen tip with yellow pollen visible. Label: 'pollen'. Close-up view."
   },
   {
    "term": "Anther",
@@ -138,7 +138,8 @@
     "A grasshopper in a field with two pairs of wings, the front pair thin and tough"
    ],
    "perspectives": [],
-   "art": "An ant drawn large, with its six legs numbered in three pairs and its two antennae labelled; beside it a spider with eight legs and a cross."
+   "art": "An ant drawn large, with its six legs numbered in three pairs and its two antennae labelled; beside it a spider with eight legs and a cross.",
+   "tier": "req"
   },
   {
    "concept": "A colony is one large family",
@@ -151,7 +152,8 @@
     "Red weaver ants in a mango tree, living in nests of leaves glued together with silk."
    ],
    "perspectives": [],
-   "art": "A family portrait of a honeybee colony: one long queen in the middle, many workers around her, two big-eyed drones at the side, and white larvae in cells below."
+   "art": "A family portrait of a honeybee colony: one long queen in the middle, many workers around her, two big-eyed drones at the side, and white larvae in cells below.",
+   "tier": "req"
   },
   {
    "concept": "How a colony begins, grows and makes new colonies",
@@ -164,7 +166,8 @@
     "A swarm of honeybees hanging from a branch like a brown bag while scouts look for a new home."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: winged ants flying after rain, a queen breaking off her wings, the queen in a sealed hole with eggs, and a nest with many workers."
+   "art": "Four small pictures in a row: winged ants flying after rain, a queen breaking off her wings, the queen in a sealed hole with eggs, and a nest with many workers.",
+   "tier": "rec"
   },
   {
    "concept": "What workers bring home, and what they build",
@@ -177,7 +180,8 @@
     "A ball of mango leaves in a tree, stitched with white silk, with red ants running over it."
    ],
    "perspectives": [],
-   "art": "A honeybee seen from the side with a round yellow lump of pollen on her back leg, next to a piece of comb with six-sided cells."
+   "art": "A honeybee seen from the side with a round yellow lump of pollen on her back leg, next to a piece of comb with six-sided cells.",
+   "tier": "opt"
   },
   {
    "concept": "Pollination: what a flower needs before a fruit can grow",
@@ -190,7 +194,8 @@
     "A maize plant shaking pollen from the top of the stem into the wind, with no insect needed."
    ],
    "perspectives": [],
-   "art": "A flower cut in half and labelled: anthers with yellow pollen, a sticky stigma at the top, and a thin tube running down from one pollen grain to an egg cell."
+   "art": "A flower cut in half and labelled: anthers with yellow pollen, a sticky stigma at the top, and a thin tube running down from one pollen grain to an egg cell.",
+   "tier": "req"
   },
   {
    "concept": "Why insects make good pollen carriers",
@@ -203,7 +208,8 @@
     "A honeybee who visits twenty sunflowers in a row and ignores every other flower."
    ],
    "perspectives": [],
-   "art": "A greatly enlarged bee hair that branches like a feather, with round spiky pollen grains caught among the branches."
+   "art": "A greatly enlarged bee hair that branches like a feather, with round spiky pollen grains caught among the branches.",
+   "tier": "req"
   },
   {
    "concept": "Many pollinators, each suited to some flowers",
@@ -216,7 +222,8 @@
     "A hawkmoth hovering at a jasmine flower after dark with her long tongue unrolled."
    ],
    "perspectives": [],
-   "art": "Four flowers with four visitors: a carpenter bee on a brinjal flower, a green fly on mango flowers, a hawkmoth at a jasmine flower and a butterfly on a red ixora."
+   "art": "Four flowers with four visitors: a carpenter bee on a brinjal flower, a green fly on mango flowers, a hawkmoth at a jasmine flower and a butterfly on a red ixora.",
+   "tier": "rec"
   },
   {
    "concept": "How much of our food needs insect pollinators",
@@ -229,7 +236,8 @@
     "A plate of plain rice, which needed wind and no insect."
    ],
    "perspectives": [],
-   "art": "A dinner plate split in two: on one side rice, roti and a banana, and on the other side mango, pumpkin curry, mustard seeds, cardamom pods and a cup of coffee, with a small bee above that side."
+   "art": "A dinner plate split in two: on one side rice, roti and a banana, and on the other side mango, pumpkin curry, mustard seeds, cardamom pods and a cup of coffee, with a small bee above that side.",
+   "tier": "rec"
   },
   {
    "concept": "Insects as recyclers",
@@ -242,7 +250,8 @@
     "A dung beetle rolling a ball of cow dung along a path."
    ],
    "perspectives": [],
-   "art": "A strip of ground seen from the side: ants carrying a dead beetle, a dung beetle with a dung ball, termites under a dead branch and maggots on a fallen fruit."
+   "art": "A strip of ground seen from the side: ants carrying a dead beetle, a dung beetle with a dung ball, termites under a dead branch and maggots on a fallen fruit.",
+   "tier": "req"
   },
   {
    "concept": "One insect can do two jobs",
@@ -255,7 +264,8 @@
     "A striped hoverfly hanging in the air in front of a coriander flower."
    ],
    "perspectives": [],
-   "art": "A circle of four pictures joined by arrows: fly eggs on a fish head, white maggots, a brown pupa in soil, and a green adult fly on mango flowers."
+   "art": "A circle of four pictures joined by arrows: fly eggs on a fish head, white maggots, a brown pupa in soil, and a green adult fly on mango flowers.",
+   "tier": "rec"
   },
   {
    "concept": "What harms insect workers, and what helps them",
@@ -268,7 +278,8 @@
     "A weaver ant nest left in a mango tree, because the ants hunt fruit-eating insects."
    ],
    "perspectives": [],
-   "art": "A balcony with flowering tulsi, curry leaf and marigold pots, with small bees and a butterfly visiting them."
+   "art": "A balcony with flowering tulsi, curry leaf and marigold pots, with small bees and a butterfly visiting them.",
+   "tier": "rec"
   },
   {
    "concept": "Pests: when insects and animals eat the crop",
@@ -282,7 +293,8 @@
     "A yellow sticky card hung among brinjal plants to catch whiteflies"
    ],
    "perspectives": [],
-   "art": "A farmer at dusk spraying neem on cabbage leaves, a neel gai at the edge of a wheat field with a fence, and a yellow sticky card hanging among plants."
+   "art": "A farmer at dusk spraying neem on cabbage leaves, a neel gai at the edge of a wheat field with a fence, and a yellow sticky card hanging among plants.",
+   "tier": "rec"
   },
   {
    "concept": "Are honeybees enough, or do crops need wild pollinators too?",
@@ -307,7 +319,8 @@
      "explanation": "Very many kept honeybees in one place may take the nectar and pollen that wild bees need. So bringing more hives can sometimes harm the wild pollinators nearby. This is still being tested."
     }
    ],
-   "art": "A field of yellow mustard with a row of white bee boxes on one side and a strip of wild flowering shrubs with different bees and flies on the other."
+   "art": "A field of yellow mustard with a row of white bee boxes on one side and a strip of wild flowering shrubs with different bees and flies on the other.",
+   "tier": "opt"
   },
   {
    "concept": "Is a colony one animal?",
@@ -332,7 +345,8 @@
      "explanation": "Both ways of looking are useful. Your own body is a colony of billions of cells, and each cell is alive. Whether we see one being or many depends on how closely we look."
     }
    ],
-   "art": "A honeybee swarm hanging from a branch, drawn so that the whole swarm has the faint outline of one large animal."
+   "art": "A honeybee swarm hanging from a branch, drawn so that the whole swarm has the faint outline of one large animal.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -996,7 +1010,8 @@
      "think": "The cotton bud did not put all its haldi in box 1. Why is that good for flowers 2 to 15?",
      "context": "This is the last step of the Hairy or Smooth test. You say what your counts show about hairy and smooth carriers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hairy or Smooth: which carrier takes pollen to more flowers?\": haldi, cotton buds. Each bud has two cotton heads, plastic pen with a smooth, sheet of white paper, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1226,7 +1241,8 @@
      "think": "Nobody asked the ants to clean your floor. Why did they do it?",
      "context": "This is the last step of the Clean-up Count. You say what your counts and your graph show about how ants clear food."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clean-up Count: how fast do ants clear 20 crumbs?\": squares of white paper, crumbs of a plain biscuit, steel katori and a steel plate with a rim, place where ants walk: a kitchen corner, clock or phone timer, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1329,7 +1345,8 @@
      },
      "context": "This is the last step of the Kitchen Shelf Test. You check your guesses and find which foods needed an insect."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Kitchen Shelf Test: which foods needed an insect?\": twelve foods from your kitchen. Six of them: rice, other six: mustard seeds, two sheets of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1439,7 +1456,8 @@
      "think": "Why does a real flower keep its nectar at the very bottom?",
      "context": "This is the last step of the Raisin at the Bottom. You visit the second flower and see what your hand left on its white collar."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Raisin at the Bottom: what does a flower visitor carry away?\": tall steel tumblers, raisins, cotton buds, haldi, strip of white paper about 4 centimetres wide and 25 centimetres long, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1521,7 +1539,8 @@
      },
      "context": "This is the last step of From One Queen. You look at your drawing and say what changes when the first workers grow up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From One Queen: draw the first year of an ant colony\": sheet of plain paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1601,7 +1620,8 @@
      "parent": "Rubbing gave the comb an electric charge, and a charged thing attracts light specks. A bee's body picks up a small charge as she flies through the air. Scientists have filmed pollen jumping a gap of a few millimetres onto a bee. In 2013 a team in Britain also showed that bumblebees can sense the electric charge of a flower.",
      "context": "This is the last step of Jumping Pollen. You say how the haldi reached the comb, and what this means for a bee."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Jumping Pollen: can pollen cross a gap without being touched?\": plastic comb or a plastic ruler, pinch of haldi powder and a few bits of tissue paper, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1696,7 +1716,8 @@
      "think": "Which one plant could your family grow to feed bees in the hungry month?",
      "context": "This is day 3 of A Flower Calendar for Our Street. You draw the calendar and find the months with few flowers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Flower Calendar for Our Street: three days\": notebook and a pencil, large sheet of paper or the back of an old calendar, older neighbour. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1806,7 +1827,8 @@
      },
      "context": "This is the last step of the Buzz Flower. You compare the heaps of haldi and invent your own way to shake the tube."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Buzz Flower: get the pollen out of a closed tube\": square of notebook paper, pencil, haldi powder mixed with the same amount of atta, steel plate, phone that can be set, rubber band and a steel tumbler, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

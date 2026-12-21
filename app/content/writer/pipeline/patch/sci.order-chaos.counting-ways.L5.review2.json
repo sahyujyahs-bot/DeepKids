@@ -1,0 +1,10 @@
+{
+ "unit": "sci.order-chaos.counting-ways.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Points are only a tally of who found which pattern. The first players have a better chance, since many patterns are still waiting early on. So nobody wins a prize. The whole family wins together when all 13 are found. Playing alone, count the tosses you needed to find all 13."
+  }
+ ]
+}

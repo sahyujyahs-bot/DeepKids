@@ -1,0 +1,72 @@
+{
+ "unit": "sci.making-things.design-and-build.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Tilt the tube slowly. Imagine a string with a small weight hanging from the balance point. While the string hangs inside the base, the tube rocks back upright. At one moment the string hangs exactly over the edge of the base. A hair more and the tube goes over. That tilt is the tipping angle. Tilt is measured in degrees. Upright is 0 degrees, and lying flat is 90. The sum uses two lengths. Take half the width of the base and divide by the height of the balance point. For the plain tube that is 3.35 divided by 15, about 0.22. A short list of angles turns the ratio into a tilt. The list says: 0.1 is 6 degrees, 0.2 is 11, 0.25 is 14, 0.3 is 17, 0.4 is 22, 0.5 is 27, 1 is 45, 1.3 is 52 and 1.4 is 54. The ratio 0.22 is a little above 0.2, which gives about 13 degrees. With the katori on top, the balance point is at 30 centimetres. The sum gives 0.11, and the tube falls at only about 6 degrees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The second way to make a stand safer is to bring the balance point down. Suppose the stand must fit in a narrow space, so the base cannot be wide. Close the bottom of the plain tube with a card circle and add 100 grams of rice. The rice is twenty times as heavy as the paper, and it sits at the very bottom. The balance point drops to about 2.5 centimetres above the table. Now do the sum. Half the width is still 3.35 centimetres. Divide by 2.5 and you get about 1.34. The list gives about 53 degrees. That is for rice that stays put. Loose rice slides a little as the tube tilts, so a real tube tips somewhat earlier. Even so, it can lean a long way and still swing back. So a designer has two tools for standing up. Widen the base, or lower the weight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "The American writer Janine Benyus made the practice widely known, and made this name popular, in a book of 1997."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "The lesson on biomimicry follows the same moves with other living beings."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "The Reader turns the card over. A right answer scores 1 point. A guess within 5 degrees of the real angle scores 1 bonus point. If any player gives a wrong answer on a card, the card goes to the tricky pile."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "20 divided by 40 is 0.5, and the lift list in the Tube Stand Test gives 30 degrees at a lift of 20 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.why",
+   "value": "The rice is far heavier than the paper and sits at the bottom, so the balance point drops to about 2.5 centimetres. Half the width divided by that small height is large, and, if the rice stayed put, the tube would tip at about 53 degrees. Loose rice shifts a little, so a real tube tips somewhat earlier."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.b",
+   "value": "Harder to topple. It tips at about 53 degrees if the rice stays put. Loose rice shifts a little, so a real tube tips somewhat earlier. The ratio is half the width ÷ the balance height, 3.35 ÷ 2.5."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Verses: Chandogya Upanishad 6.12, Bhagavad Gita 15.1, Tao Te Ching 76 (needs a reader of the text).",
+    "Home trial of e1 (lift readings) and e2 (tube loads) is still needed.",
+    "The rice tube: 100 grams of rice in the bottom of the plain tube, closed with a card circle, balance point about 2.5 centimetres up, tipping at about 53 degrees (3.35 divided by 2.5). A home trial is needed, because the rice shifts as the tube tilts (the text now says so).",
+    "The four-feet stand: 14.7 centimetres across, balance point about 13 centimetres up, about 30 degrees with no load.",
+    "For most A4 copier paper the grain runs along the long side (long-grain): check on the paper actually used, with the tear test.",
+    "Sticky notes beginning with a glue too weak for its first purpose (usual account of Spencer Silver's adhesive, 1968).",
+    "Archimedes's work on balance points of flat shapes, 3rd century BCE.",
+    "Ronald Mace naming universal design in the 1980s, and kerb cuts spreading after disabled people's campaigns in the United States in the 1970s.",
+    "Eastgate building, Harare (opened 1996, architect Mick Pearce), and Scott Turner's finding that termite mounds do not ventilate as the designers believed.",
+    "Steven Vogel's cautions about copying living bodies, and the claim that no large animal has wheels.",
+    "Chandrayaan-3 changes after Chandrayaan-2: stronger legs, more fuel, software able to cope with larger errors, a landing area many times bigger (ISRO statements).",
+    "Mars Orbiter Mission: weeks of loops round the Earth with an engine firing in each loop, because a larger rocket was not available, and a cost close to 450 crore rupees.",
+    "Corrugated board patented as packing material in the 1870s (Albert Jones, 1871).",
+    "Wind-shaken trees growing thicker trunks and roots on the strained sides, and older root bridges having thicker, more joined roots (Ludwig and colleagues, 2019).",
+    "The Great Banyan at Howrah having a crown wider than a football field, Sanganer handmade paper, Thanjavur roly-poly dolls, and Laurie Baker's working years in Kerala (he lived in Kerala from the 1960s and settled in Thiruvananthapuram about 1970).",
+    "Mansukhbhai Prajapati's clay cooler is described here as a clay cupboard that cools by water seeping through its walls: check against the maker's own description."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. The Tube Stand Test is described on paper and has not been tried, so results are hedged. A grown-up does all cutting with scissors, and no child uses a sharp tool. Use only paper, cardboard, tape and sticks. There is no hot glue. Keep tape and small parts from children under five. In an emergency call 112. Fact check 11 Dec 2026: about 25 items checked. Mitticool story reworded (newspaper 'poor man's fridge' caption, retellings differ on launch year); Jaipur foot 1968 and BMVSS confirmed by several sources; Benyus now 'popularised' the name. Tube angles recomputed by program with the corrected katori balance point (about 30 cm): 13, 6, 27, 14 degrees; four-feet card corrected to 30 degrees (tube is 25.7 cm tall once feet are cut); rice card corrected to 53 degrees. Gap and tube set-up in a2 and the e2 tray stability fixed. Second fact check (11 Dec 2026): 4 confirmed (Mitticool 2001 earthquake and hedged launch year; root bridges up to 15 years and about 200 to centuries old; Mangalyaan about 450 crore, Vanitha, Veeramuthuvel; Radjou and Prabhu 2012 and Kutch rebuilding by Brinda Somaya), 1 softened (Laurie Baker 'from about 1970', sources say 1969 or 1970), 2 left. Deep parts rewritten for reading flow on 12 Dec 2026: the design cycle has its own card, the balance point is explained before the tipping angle, and the tipping sum is given in plain steps with the list of angles, one idea a card, 23 cards. New cards: the design cycle as a loop, the balance point, a low balance point (100 grams of rice, about 53 degrees), and the grain of paper as its own card. The four-feet stand is given as about 30 degrees with no load. Angles in the deep parts: 13, 6, 27, 14, 30 and 53 degrees. Review 12 Dec 2026 (Sonnet): the list of angles is now printed on the tipping card; the rice claim is hedged; the game's tricky-pile rule made exact; all 12 stand cards and every tipping angle recomputed by program and correct."
+  }
+ ]
+}

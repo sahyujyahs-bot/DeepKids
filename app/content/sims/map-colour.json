@@ -1,0 +1,52 @@
+{
+  "sci.light.colour": [
+    {
+      "id": "colour-torches",
+      "title": "Torches on a wall",
+      "why": "Switch red, green and blue torches on and off, see what colours they make where they meet, and watch the pencil's coloured shadows."
+    },
+    {
+      "id": "colour-paint",
+      "title": "Paint pots",
+      "why": "Tip drops of paint into a dish, see mixing make darker colours, and see what paint does to white light."
+    },
+    {
+      "id": "colour-prism",
+      "title": "Sunlight and a prism",
+      "why": "Turn a glass or water prism in a beam of sunlight and see white light spread into all its colours."
+    },
+    {
+      "id": "colour-rainbow",
+      "title": "A rainbow in a raindrop",
+      "why": "Follow sunlight into one raindrop and find which way each colour comes out, and why you see a rainbow where you stand."
+    }
+  ],
+  "sci.light.what-is-light": [
+    {
+      "id": "light-wave-fields",
+      "title": "Light is a wave of fields",
+      "why": "Slide from radio waves to light to X-rays, shake a charge to start a wave, and see the electric and magnetic fields wobble together."
+    }
+  ],
+  "sci.magnets.magnets-and-materials": [
+    {
+      "id": "magnet-domains",
+      "title": "The patches inside a nail",
+      "why": "Bring a magnet close to a nail, heat it, hammer it, or cut the magnet in two, and watch the tiny patches inside line up or scatter."
+    }
+  ],
+  "sci.magnets.electricity-from-magnets": [
+    {
+      "id": "magnet-coil",
+      "title": "A magnet and a coil",
+      "why": "Push a magnet in and out of a coil, hold it still, or move the coil instead, and watch the meter and the lamp."
+    }
+  ],
+  "sci.magnets.compass-and-earth": [
+    {
+      "id": "earth-compass",
+      "title": "The Earth is a magnet",
+      "why": "Take a needle to Chennai, Delhi, the Equator or the poles and see how it tilts in the Earth's field."
+    }
+  ]
+}

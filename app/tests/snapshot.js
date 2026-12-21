@@ -57,9 +57,9 @@ const FREEZE = () => {
     await p.click(`[data-age="${age}"]`);
     await shot("1onboard");
     await p.waitForTimeout(200);
-    if (board === "waldorf") await p.click('[data-obtrack="waldorf"]').catch(() => {});
+    if (board === "waldorf") await p.click('[data-obtrack="waldorf"]:visible').catch(() => {});
     else if (board !== "combined") {
-      await p.click('[data-obtrack="board"]');
+      await p.click('[data-obtrack="board"]:visible');
       await p.waitForTimeout(150);
       if (board !== "ncert") {
         await p.click(`[data-obb="${board}"]`);
@@ -96,7 +96,6 @@ const FREEZE = () => {
       ["week", "cal"],
       ["week", "next"],
       ["week", "finish"],
-      ["week", "family"],
       ["journey", null],
       ["library", "topics"],
       ["library", "have"],

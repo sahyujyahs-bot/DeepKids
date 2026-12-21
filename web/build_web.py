@@ -66,10 +66,13 @@ for n, part in enumerate(_parts):
 open(os.path.join(PUB, 'data.json'), 'w').write(json.dumps(_d, separators=(',', ':'), ensure_ascii=False))  # plain JSON: the browser reads it about three times faster than the same thing as script
 shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js'))
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
+os.makedirs(os.path.join(PUB, 'show'), exist_ok=True)
+shutil.copy(os.path.join(WEB, 'src/show.html'), os.path.join(PUB, 'show/index.html'))  # a showcase: photos a parent chose, opened by a private link (app/src/js/15-showcase.js)
 shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html'))  # a public page that says what the app is, for search engines and people
 shutil.copy(os.path.join(WEB, 'src/faq.html'), os.path.join(PUB, 'faq.html'))  # the questions parents ask, answered in plain text
 shutil.copy(os.path.join(WEB, 'src/404.html'), os.path.join(PUB, '404.html'))  # a real 'not found' page: without one the host answers every unknown address with the app's home page
 shutil.copy(os.path.join(WEB, 'src/llms.txt'), os.path.join(PUB, 'llms.txt'))  # a plain summary of the site for AI tools
+shutil.copy(os.path.join(WEB, 'src/consent.js'), os.path.join(PUB, 'consent.js'))  # the cookie choice, loaded before the Google tag
 shutil.copy(os.path.join(WEB, 'src/privacy.html'), os.path.join(PUB, 'privacy.html'))  # linked from Google sign-in's consent screen
 shutil.copy(os.path.join(WEB, 'src/terms.html'), os.path.join(PUB, 'terms.html'))  # the rules for using the app, linked beside the privacy page
 # lesson media (explainer videos) are served as files next to the app
@@ -112,6 +115,7 @@ window.DK_CONFIG = {
 };
 ''')
 
+FIRSTWELCOME = json.load(open(os.path.join(ROOT, 'app/content/welcome.json')))[0][0]  # the first welcome picture is fetched while the page loads
 index = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -120,6 +124,8 @@ index = f'''<!doctype html>
 <meta name="theme-color" content="#FFF6EC">
 <meta name="description" content="Homeschooling in India, Classes 1 to 5: a daily plan, lessons and free printable worksheets for children aged 6 to 10. NCERT, Cambridge and NIOS. Free for the first week.">
 <link rel="canonical" href="https://app.deepkids.in/">
+<link rel="preload" as="image" href="/media/ui/{FIRSTWELCOME}.jpg">
+<link rel="preload" as="fetch" href="/welcome.json" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepKids Gurukul">
 <meta property="og:title" content="DeepKids Gurukul: the homeschooling app for Indian families">
@@ -134,13 +140,13 @@ index = f'''<!doctype html>
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="DeepKids Gurukul">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GYJLZ0FVJE"></script>
+<script src="/consent.js"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{{allow_google_signals:false,allow_ad_personalization_signals:false}})</script>
 {head}
-<style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}</style>
+<style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;height:100dvh;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}#dkLoading .dkwait{{text-align:center;width:max-content;max-width:90vw}}#dkLoading .dkwait i{{display:block;box-sizing:border-box;width:56px;height:56px;margin:0 auto 18px;padding:0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:dkpulse 1.2s ease-in-out infinite}}#dkLoading .dkwait p{{margin:0;padding:0;font:600 18px/1.4 system-ui,sans-serif;color:#1F2440;animation:dkfade 1.2s ease-in-out infinite alternate}}@keyframes dkpulse{{0%,100%{{transform:scale(.82);opacity:.7}}50%{{transform:scale(1.08);opacity:1}}}}@keyframes dkfade{{from{{opacity:.55}}to{{opacity:1}}}}@media(prefers-reduced-motion:reduce){{#dkLoading .dkwait i,#dkLoading .dkwait p{{animation:none}}}}</style>
 </head>
 <body>
-<div id="dkLoading">DeepKids Gurukul is opening…</div>
+<div id="dkLoading"><div class="dkwait"><i></i><p>DeepKids Gurukul is opening…</p></div></div>
 {LANDING}
 {body}
 <script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)}</script>
@@ -164,10 +170,10 @@ manifest = {
     ],
 }
 open(os.path.join(PUB, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: https://app.deepkids.in/sitemap.xml\n')
-# a public preview page for every unit (web/unit_pages.py) and a hub at /learn/, then the 50 how-and-why question pages (web/howandwhy_pages.py); all of them go in the sitemap
+# a public preview page for every unit (web/unit_pages.py) and a hub at /learn/, then the 50 how-and-why question pages (web/howandwhy_pages.py) and the interest lens pages (web/lens_pages.py); all of them go in the sitemap
 sys.path.insert(0, WEB)
-import unit_pages, howandwhy_pages, printables_pages, curriculum_pages, seo_pages, books_pages
-SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB) + curriculum_pages.build(PUB) + seo_pages.build(PUB) + books_pages.build(PUB) + howandwhy_pages.build(PUB) + printables_pages.build(PUB)
+import unit_pages, howandwhy_pages, lens_pages, printables_pages, curriculum_pages, seo_pages, books_pages
+SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB) + curriculum_pages.build(PUB) + seo_pages.build(PUB) + books_pages.build(PUB) + howandwhy_pages.build(PUB) + lens_pages.build(PUB) + printables_pages.build(PUB)
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://app.deepkids.in{u}</loc></url>' for u in SITEMAP) + '</urlset>\n')
 open(os.path.join(PUB, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, indent=1))
 
@@ -187,12 +193,18 @@ _tile(512, 0.68, (255, 246, 236, 255)).save(os.path.join(PUB, 'icons', 'maskable
 for size in (32, 48):
     _tile(size, 1.0, (255, 255, 255, 0)).save(os.path.join(PUB, 'icons', f'favicon-{size}.png'))
 
-open(os.path.join(PUB, '_redirects'), 'w').write('/homeschooling /homeschooling-in-india/ 301\n')  # the short address people try
+open(os.path.join(PUB, '_redirects'), 'w').write(''.join(f'/{w}{end} /{w}-in-india/ 301\n' for w in ('homeschooling', 'unschooling') for end in ('', '/')))  # the short address people try
 open(os.path.join(PUB, '_headers'), 'w').write('''/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(self), microphone=(self), geolocation=()
   X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.razorpay.com https://accounts.google.com https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://wtvsnnlpksicwhcrmkkd.supabase.co wss://wtvsnnlpksicwhcrmkkd.supabase.co https://api.razorpay.com https://lumberjack.razorpay.com https://accounts.google.com https://cdn.jsdelivr.net https://openlibrary.org https://formsubmit.co https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://stats.g.doubleclick.net https://www.google.com https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://sketchfab.com https://api.razorpay.com https://checkout.razorpay.com https://accounts.google.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none'
+
+/show/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: no-referrer
+  Cache-Control: no-cache
 
 /index.html
   Cache-Control: no-cache
@@ -202,6 +214,10 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Cache-Control: no-cache
 /config.js
   Cache-Control: no-cache
+/media/ui/*
+  Cache-Control: public, max-age=86400
+/welcome.json
+  Cache-Control: public, max-age=3600
 /app.js
   Cache-Control: public, max-age=31536000, immutable
 /data*.json

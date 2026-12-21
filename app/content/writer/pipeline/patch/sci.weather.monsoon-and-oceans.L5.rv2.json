@@ -1,0 +1,15 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "They hold that the monsoon is made mainly by India's own land, seas and sunshine, and that El Niño only nudges it. Even in El Niño years the monsoon was often not deficient. For them, 'everything is one whole' is too wide a statement to forecast anything with. They would measure each link and claim no more than the numbers show."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The Pacific also swings the other way. In a La Niña the trade winds blow harder than usual. More warm water is heaped in the west. Also, more cold water rises off Peru. Indonesia and Australia get even more rain, and Peru is drier still. So the Pacific has three states: El Niño, La Niña, and neutral in between. It moves among them every two to seven years, with no regular beat. An El Niño usually lasts 9 to 12 months. A La Niña can last two or three years. La Niña years are often good for India's summer monsoon, though not always. From 2020 to 2022 CE a long La Niña came with three monsoons of normal or good rain."
+  }
+ ]
+}

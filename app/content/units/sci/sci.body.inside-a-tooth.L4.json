@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The crown and the root can be seen directly and on X-ray pictures, so there is one agreed account.",
    "art": "A side view of a lower jaw cut away to show a molar with its crown above the gum line and two long roots in the bone.",
-   "context": "This card gives the two main parts of a tooth, the crown you see and the root you do not."
+   "context": "This card gives the two main parts of a tooth, the crown you see and the root you do not.",
+   "tier": "req"
   },
   {
    "concept": "Teeth come in four shapes, and each shape does a different job",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The four shapes and their jobs can be seen in any mouth. How teeth begin the breaking down of food is in the lessons on digestion.",
    "art": "A half-circle of upper teeth seen from below, coloured in four colours for incisors, canines, premolars and molars, with a knife, a fork and a grinding stone as small symbols.",
-   "context": "This card names the four kinds of teeth, and points out the grooved molars where most cavities begin."
+   "context": "This card names the four kinds of teeth, and points out the grooved molars where most cavities begin.",
+   "tier": "opt"
   },
   {
    "concept": "You grow two sets of teeth: 20 milk teeth, then up to 32 adult teeth",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "An X-ray style drawing of a seven-year-old's jaw showing milk teeth on top with short roots and larger adult teeth waiting below them in the bone.",
-   "context": "This card explains the two sets of teeth, and why the molars that come at about six need special care."
+   "context": "This card explains the two sets of teeth, and why the molars that come at about six need special care.",
+   "tier": "opt"
   },
   {
    "concept": "Enamel is the hardest part of your body, and it has no living cells in it",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "The make-up and hardness of enamel are measured in laboratories, and scientists agree on them.",
    "art": "A zoom-in from a tooth crown to its outer layer, drawn as thousands of long thin rods packed side by side like a bundle of pencils.",
-   "context": "This card describes the first and outer layer of a tooth, enamel, and says why it is so hard and why it cannot feel."
+   "context": "This card describes the first and outer layer of a tooth, enamel, and says why it is so hard and why it cannot feel.",
+   "tier": "req"
   },
   {
    "concept": "Dentine is the yellow living layer under the enamel, full of tiny tubes",
@@ -109,7 +113,8 @@
     }
    ],
    "art": "A tooth cut in half with the yellow dentine layer shown, and a zoom-in on fine tubes running from the centre outward, each with a thin strand inside.",
-   "context": "This card describes the second layer, dentine, and explains why teeth can feel cold and sweet."
+   "context": "This card describes the second layer, dentine, and explains why teeth can feel cold and sweet.",
+   "tier": "req"
   },
   {
    "concept": "The pulp is the soft centre, with blood and nerves",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "The pulp and its blood tubes and nerves are seen in every tooth that is studied, and there is one agreed account.",
    "art": "A tooth cut in half with the pink pulp in the centre, and red and blue tubes and a yellow nerve entering through the tip of the root.",
-   "context": "This card describes the third and innermost layer, the pulp, and explains why a deep toothache hurts so much."
+   "context": "This card describes the third and innermost layer, the pulp, and explains why a deep toothache hurts so much.",
+   "tier": "req"
   },
   {
    "concept": "A tooth is not stuck to the jaw: thousands of tiny fibres hold it like a hammock",
@@ -137,7 +143,8 @@
    "perspectives": [],
    "one_view": "The fibres can be seen under a microscope, and the slow movement of teeth under braces is measured, so there is one agreed account.",
    "art": "A zoom-in on the gap between a root and the bone of its socket, showing many short fibres stretched across like the ropes of a hammock.",
-   "context": "This card corrects the idea that teeth are fixed into the bone, and explains how braces can move them."
+   "context": "This card corrects the idea that teeth are fixed into the bone, and explains how braces can move them.",
+   "tier": "opt"
   },
   {
    "concept": "Teeth are not bones",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "Bone healing and the lack of cells in enamel are both well observed, and scientists agree on the difference.",
    "art": "Two panels: an arm bone with a crack and small cells and blood tubes repairing it, and a tooth with a chip and an enamel layer drawn with no cells at all.",
-   "context": "This card compares teeth with bones, and gives the one difference that matters most for looking after teeth."
+   "context": "This card compares teeth with bones, and gives the one difference that matters most for looking after teeth.",
+   "tier": "opt"
   },
   {
    "concept": "Plaque is a living layer of bacteria that grows on every tooth",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "Plaque can be seen under a microscope and its bacteria counted. How to think about its part in cavities is debated, and that debate has its own card below.",
    "art": "A zoom-in on the surface of a tooth near the gum, showing rods and balls of bacteria of several colours packed together in a pale slime.",
-   "context": "This card introduces plaque, the layer of living bacteria on teeth, which the cards on cavities depend on."
+   "context": "This card introduces plaque, the layer of living bacteria on teeth, which the cards on cavities depend on.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria turn sugar into acid, and acid dissolves enamel",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "The steps from sugar to acid to lost mineral have been measured many times since Willoughby Miller described them in 1890, and scientists agree on them.",
    "art": "Three linked pictures: a sweet, an arrow to a cluster of bacteria giving off small drops marked acid, and an arrow to an enamel surface with crystals coming loose.",
-   "context": "This card gives the cause of cavities in two steps, and makes clear that sugar harms teeth only through bacteria."
+   "context": "This card gives the cause of cavities in two steps, and makes clear that sugar harms teeth only through bacteria.",
+   "tier": "req"
   },
   {
    "concept": "How often you eat sweet things matters more than how much",
@@ -196,7 +206,8 @@
    "perspectives": [],
    "one_view": "Stephan's measurement has been repeated many times with better meters, and the pattern is agreed.",
    "art": "Two timelines of one afternoon: one with a single dip into a red 'acid' zone, the other with five dips, each lasting about half an hour.",
-   "context": "This card uses a real measurement to show why the timing of sweet food matters more than the amount."
+   "context": "This card uses a real measurement to show why the timing of sweet food matters more than the amount.",
+   "tier": "rec"
   },
   {
    "concept": "Saliva puts mineral back, so every tooth loses a little and gains a little each day",
@@ -211,7 +222,8 @@
    "perspectives": [],
    "one_view": "The loss and return of mineral at the enamel surface is measured in the laboratory and in the mouth, and scientists agree on it.",
    "art": "An enamel surface with two sets of small arrows: red arrows carrying crystals away during a meal, and blue arrows from drops of saliva bringing crystals back.",
-   "context": "This card shows that a tooth surface is always losing and regaining mineral, and that saliva does the repairing."
+   "context": "This card shows that a tooth surface is always losing and regaining mineral, and that saliva does the repairing.",
+   "tier": "rec"
   },
   {
    "concept": "A real hole in enamel does not grow back, because the cells who built it are gone",
@@ -233,7 +245,8 @@
     }
    ],
    "art": "Two panels: a cut finger with skin cells closing the gap, and a tooth with a small hole and an empty space where builder cells would be, marked with a question mark.",
-   "context": "This card explains why enamel does not grow back, and says honestly what researchers are trying."
+   "context": "This card explains why enamel does not grow back, and says honestly what researchers are trying.",
+   "tier": "rec"
   },
   {
    "concept": "A cavity grows in stages: white spot, hole in enamel, hole in dentine, infected pulp",
@@ -247,7 +260,8 @@
    "perspectives": [],
    "one_view": "The stages of decay are seen every day in dental clinics and on X-ray pictures, and dentists agree on them.",
    "art": "Four teeth in a row, cut in half: one with a white patch, one with a small hole in the enamel, one with a wide hole in the dentine, and one with the hole reaching a red, swollen pulp.",
-   "context": "This card lays out the four stages of a cavity and explains why waiting for pain is waiting too long."
+   "context": "This card lays out the four stages of a cavity and explains why waiting for pain is waiting too long.",
+   "tier": "opt"
   },
   {
    "concept": "Fluoride makes enamel harder to dissolve, and too much of it marks growing teeth",
@@ -270,7 +284,8 @@
     }
    ],
    "art": "A tumbler with a scale beside it: a small green band marked 'protects teeth' and a taller red band marked 'harms teeth and bones', with a pea-sized dot of toothpaste on a brush.",
-   "context": "This card says how fluoride protects enamel, and why in parts of India the problem is too much fluoride in water."
+   "context": "This card says how fluoride protects enamel, and why in parts of India the problem is too much fluoride in water.",
+   "tier": "rec"
   },
   {
    "concept": "Brushing works by breaking up plaque, and a brush is one of several tools people use",
@@ -297,7 +312,8 @@
     }
    ],
    "art": "A soft toothbrush and a neem twig with one frayed end, side by side, and a zoom-in showing bristles sweeping a layer of bacteria off enamel.",
-   "context": "This card says what cleaning teeth actually does, and compares the brush with the neem datun and the miswak."
+   "context": "This card says what cleaning teeth actually does, and compares the brush with the neem datun and the miswak.",
+   "tier": "req"
   },
   {
    "concept": "Is one germ to blame for cavities, or a whole community out of balance?",
@@ -319,7 +335,8 @@
     }
    ],
    "art": "Two mouths drawn as gardens: one with a single large weed marked as the culprit, the other with a whole garden changed from many kinds of plant to a few.",
-   "context": "This card gives a real debate among scientists about what, exactly, is the cause of a cavity."
+   "context": "This card gives a real debate among scientists about what, exactly, is the cause of a cavity.",
+   "tier": "opt"
   },
   {
    "concept": "What dentists do: look early, protect, patch and straighten",
@@ -334,7 +351,8 @@
    "perspectives": [],
    "one_view": "What dentists do is a matter of practice that can be seen in any clinic. How well each treatment works is tested in trials.",
    "art": "A dentist in a mask showing a child a small mirror, with a tray holding a mirror, a probe, a tube of sealant and an X-ray picture of teeth.",
-   "context": "This card describes what happens at a dentist's, so that a visit holds no surprises."
+   "context": "This card describes what happens at a dentist's, so that a visit holds no surprises.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals have teeth that keep coming, keep growing, or are missing altogether",
@@ -357,7 +375,8 @@
     }
    ],
    "art": "Five jaws in a row: a shark with rows of teeth, a squirrel with long curved front teeth, an elephant with one huge ridged molar and a tusk, a cow with a pad instead of upper front teeth, and a bird's beak with none.",
-   "context": "This card compares teeth across animals, and shows that two sets is only one of several plans."
+   "context": "This card compares teeth across animals, and shows that two sets is only one of several plans.",
+   "tier": "rec"
   },
   {
    "concept": "Did the first teeth start as scales on the skin, or inside the throat?",
@@ -379,7 +398,8 @@
     }
    ],
    "art": "A shark with a zoom-in on the skin showing tiny tooth-shaped scales, beside a zoom-in on a real shark tooth cut in half, both with the same three layers.",
-   "context": "This card shows a debate about where teeth came from, using the tooth-like scales on a shark's skin."
+   "context": "This card shows a debate about where teeth came from, using the tooth-like scales on a shark's skin.",
+   "tier": "opt"
   },
   {
    "concept": "The roof, the mouse and the fairy: what families do with a fallen milk tooth",
@@ -401,7 +421,8 @@
     }
    ],
    "art": "Three small scenes: a child throwing a tooth onto a tiled roof, a mouse carrying a tooth away from under a pillow, and a coin beside a pillow.",
-   "context": "This card looks at beliefs about fallen milk teeth around the world, and what they are for."
+   "context": "This card looks at beliefs about fallen milk teeth around the world, and what they are for.",
+   "tier": "opt"
   },
   {
    "concept": "A tooth keeps a record of the life it grew in",
@@ -415,7 +436,8 @@
    "perspectives": [],
    "one_view": "The growth lines in enamel are seen under microscopes and have been checked against teeth of known age, so scientists agree they are a record.",
    "art": "A thin slice of tooth under a microscope showing fine curved lines like tree rings, with one darker line labelled as the day of birth.",
-   "context": "This card shows a use of the fact that enamel never regrows: a tooth records the time it was made."
+   "context": "This card shows a use of the fact that enamel never regrows: a tooth records the time it was made.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -547,7 +569,7 @@
   ],
   "art": [
    "A girl holding a tiny milk tooth up to a sunlit window in an old house with a courtyard.",
-   "An aunt holding the tooth in her palm under a lamp while two girls and a grandmother lean in to look.",
+   "PERSON: An aunt holding a small tooth in her palm under a lamp, with two girls and a grandmother leaning in to look. A courtyard in Thanjavur at dusk, simple flat scene.",
    "A squirrel on a courtyard wall looking down at a girl with a closed fist."
   ]
  },
@@ -766,7 +788,7 @@
    "term": "Wisdom teeth",
    "meaning": "The last four molars, which come between about 17 and 25 years. Some people never grow them.",
    "example": "A teenager's wisdom teeth come up at the very back of the mouth.",
-   "art": "The back of a jaw with a late tooth just appearing."
+   "art": "A cut view of the back of a jaw with the last molar just appearing through the gum, the tooth only partly out. The other molars already in. Label: 'wisdom tooth'. Pink gum, white teeth."
   },
   {
    "term": "Enamel",
@@ -928,7 +950,7 @@
    "term": "Braces",
    "meaning": "Wires and brackets that push crooked teeth slowly into place.",
    "example": "Braces can move a tooth about a millimetre in a month.",
-   "art": "A smile with a thin wire across the teeth."
+   "art": "A close view of a mouth showing a row of teeth, with a thin metal wire running across the teeth held by small square brackets. A small arrow shows one crooked tooth moving a little. Label: 'braces'."
   },
   {
    "term": "Root canal",
@@ -1176,7 +1198,8 @@
     "Feel at 1 hour",
     "Feel at 24 hours"
    ],
-   "safety": "Do not taste or drink anything in the cups. Wash your hands after touching eggshell, because eggs can carry germs."
+   "safety": "Do not taste or drink anything in the cups. Wash your hands after touching eggshell, because eggs can carry germs.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Eggshell Test: which liquid softens a shell?\": shell of a boiled egg, small clear plastic cups or small steel bowls, 2 teaspoons of sugar, half a lemon, half a cup of white vinegar, spoon, marker and 4 paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1289,7 +1312,8 @@
     "Try",
     "Chews with the front teeth (stop at 40)",
     "Chews with the back teeth"
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Front teeth or back teeth: which ones grind better?\": carrot, tissue, cup of water, paper and a pencil, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1391,7 +1415,8 @@
      "what": "Look, count, draw and bite."
     }
    ],
-   "record": "Keep the map. Write the total number of teeth, the number of milk teeth and the number of adult teeth."
+   "record": "Keep the map. Write the total number of teeth, the number of milk teeth and the number of adult teeth.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Teeth map: count, name and draw your own teeth\": small mirror, torch, paper, coloured pencils: yellow, slice of apple or cucumber. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1490,7 +1515,8 @@
      "what": "Score your teeth four times in one day: morning before brushing, after brushing, after a meal or snack, and at bedtime."
     }
    ],
-   "record": "Make a small chart with four times across and scores up the side. Mark a dot for each score and join the dots."
+   "record": "Make a small chart with four times across and scores up the side. Mark a dot for each score and join the dots.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Furry or smooth: a plaque check through one day\": clean fingernail, mirror, toothbrush, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1607,7 +1633,8 @@
      "what": "Make the model plaque, let it dry, clean the forks and rank them."
     }
    ],
-   "record": "Draw the four forks in the order of cleanest to dirtiest. Under each, write what was used and what was left in the gaps."
+   "record": "Draw the four forks in the order of cleanest to dirtiest. Under each, write what was used and what was left in the gaps.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Plaque on a fork: does rinsing, wiping or brushing clean best?\": tablespoon of besan or atta, 4 steel forks of the same kind, cup of water, old soft toothbrush, neem or babool twig with one end chewed into fibres, small wet cloth, fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1716,7 +1743,8 @@
      "what": "Build the tooth, cut it in half, and make and patch a hole."
     }
    ],
-   "record": "Draw the two halves. Label the enamel, the dentine, the pulp, the root, the crown and the gum."
+   "record": "Draw the two halves. Label the enamel, the dentine, the pulp, the root, the crown and the gum.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a tooth from dough and look inside\": yellow, length of strong thread, plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1831,7 +1859,8 @@
      "what": "Draw three strips, colour them and compare."
     }
    ],
-   "record": "Keep the three strips. Under each, write the total minutes of attack time."
+   "record": "Keep the three strips. Under each, write the total minutes of attack time.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw an acid day: five sweets, two ways to eat them\": long strip of paper, ruler, coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1908,7 +1937,8 @@
      "what": "Ask, write down and sort the customs."
     }
    ],
-   "record": "Write a list of the customs you found, with the place or family each one is from."
+   "record": "Write a list of the customs you found, with the place or family each one is from.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A fallen tooth: what do people do with it?\": paper and a pencil, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2034,7 +2064,8 @@
      "what": "Colour the strips, count the attack time and find the pattern."
     }
    ],
-   "record": "Write the minutes of attack time for each of the four days. Write one sentence about the pattern, and one change to try."
+   "record": "Write the minutes of attack time for each of the four days. Write one sentence about the pattern, and one change to try.",
+   "art": "A tidy flat-lay on a plain table of everything for \"My sweet-time diary: how often do my teeth face an attack?\": paper, ruler, coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2159,7 +2190,8 @@
     "Cover only the grooves and leave the smooth parts bare, as a dentist does, to see if that is enough.",
     "Dust a very thin layer of flour on wet glue for a rough coat that grips the shell."
    ],
-   "your_turn": "Design your own coat from things at home, test it against a bare piece, and say what you changed after the first test. Which gaps did you find, and how would a dentist keep them from showing up?"
+   "your_turn": "Design your own coat from things at home, test it against a bare piece, and say what you changed after the first test. Which gaps did you find, and how would a dentist keep them from showing up?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A coat for a tooth: protect a shell from vinegar\": 6 pieces of eggshell, half a cup of white vinegar and a small cup, wax crayon, little petroleum jelly or coconut oil, school glue or flour paste, paper towel, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

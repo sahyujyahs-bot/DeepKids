@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Find an old silver anklet, toe ring or coin that has gone dark. Next to it, put a gold earring that has been worn for years. Why did the silver go dark, but not the gold?",
-  "text": "Gold, silver, iron and copper are metals that people have used for thousands of years. Each is an element, a substance made of just one kind of atom. Atoms are the tiny pieces that everything is made of, far too small to see. In this lesson you hunt for elements at home, make dark silver shine again, and find out why gold stays shiny.",
+  "text": "Gold, silver, iron and copper are metals that people have used for thousands of years. Each is an element, a substance made of just one kind of atom. Atoms are the tiny pieces that everything is made of, far too small to see.",
   "art": "A girl of seven holding a dark silver anklet in one hand and looking at her grandmother's shiny gold earring."
  },
  "outcomes": [
@@ -59,7 +59,7 @@
   },
   {
    "term": "Tarnish",
-   "meaning": "Tarnish is a dark layer that grows on some metals. On silver, it is silver joined with sulfur.",
+   "meaning": "Tarnish is a dark layer that grows on some metals. On silver, it is silver joined with sulfur, called silver sulfide: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. This shows silver, a sulfur gas (H2S) and oxygen making black silver sulfide and water.",
    "example": "An old silver anklet kept in a drawer slowly turns grey, then black. That is tarnish.",
    "art": "Two silver anklets: one bright and new, one grey-black with tarnish."
   },
@@ -68,6 +68,30 @@
    "meaning": "An alloy is a metal made by melting two or more elements together. An alloy is not an element.",
    "example": "Brass is copper and zinc mixed. Steel is mostly iron, with a little carbon.",
    "art": "A brass lamp and a steel tumbler, each with a zoomed-in circle showing two kinds of balls mixed together."
+  },
+  {
+   "term": "Electron",
+   "meaning": "An electron is a tiny part of an atom that carries a minus charge. Electrons move around the middle of the atom.",
+   "example": "Atoms of every element have electrons, and a spark of static is electrons moving.",
+   "art": "An atom drawn with a small middle in the centre and tiny dots circling around it in rings. Short labels: MIDDLE, ELECTRON."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A shell is a ring around the middle of an atom where electrons sit. The first shell holds 2 electrons and the next holds 8.",
+   "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
+   "art": "An atom drawn with a small middle and two rings around it, two dots on the first ring and more dots on the second. Short labels: SHELL 1, SHELL 2."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A molecule is a group of atoms joined together by sharing electrons.",
+   "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
+   "art": "Three balls joined in a V shape: a big ball in the middle (oxygen) and two small balls (hydrogen) joined to it. Short labels: OXYGEN, HYDROGEN, WATER."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An ion is an atom that has gained or lost electrons, so it has a plus or minus charge.",
+   "example": "In salt, sodium is a plus ion and chlorine is a minus ion.",
+   "art": "Two balls side by side, one marked plus and one marked minus, with arrows pulling them toward each other. Short labels: PLUS ION, MINUS ION."
   }
  ],
  "explanations": [
@@ -75,7 +99,7 @@
    "concept": "Everything is made of atoms",
    "status": "defined",
    "definition": "An atom is the smallest piece of an element. Everything around us is made of atoms.",
-   "description": "If you cut a thin sheet of gold in half, and kept cutting each piece in half, the pieces would get smaller and smaller. The smallest piece that is still gold is one gold atom. Atoms are far too small to see, but your table, the air and you are all made of them.",
+   "description": "An atom is the smallest piece of an element. If you cut a thin sheet of gold in half, and kept cutting each piece in half, the pieces would get smaller and smaller. The smallest piece that is still gold is one gold atom. Atoms are far too small to see, but your table, the air and you are all made of them.",
    "examples": [
     "A drop of water is made of a huge number of atoms.",
     "The air you breathe is atoms flying about, far apart from each other.",
@@ -83,13 +107,14 @@
    ],
    "perspectives": [],
    "context": "This card says what everything is made of.",
-   "art": "A gold sheet being cut in half again and again, each piece smaller, ending in one tiny ball labelled atom."
+   "art": "A gold sheet being cut in half again and again, each piece smaller, ending in one tiny ball labelled atom.",
+   "tier": "req"
   },
   {
-   "concept": "An element has only one kind of atom",
+   "concept": "One kind of atom",
    "status": "defined",
    "definition": "An element is a substance made of just one kind of atom.",
-   "description": "There are many kinds of atoms, and each kind has a name, like gold, iron, oxygen or carbon. A lump of pure gold has only gold atoms, and the oxygen in the air has only oxygen atoms. An iron nail is mostly iron atoms. Scientists know of 118 elements, and about 90 of them are found in nature.",
+   "description": "An element is a substance made of just one kind of atom. There are many kinds of atoms, and each kind has a name, like gold, iron, oxygen or carbon. A lump of pure gold has only gold atoms, and the oxygen in the air has only oxygen atoms. An iron nail is mostly iron atoms. Scientists know of 118 elements, and about 90 of them are found in nature.",
    "examples": [
     "A pure gold coin has only gold atoms in it.",
     "Oxygen is a gas in the air, and it is made only of oxygen atoms.",
@@ -97,27 +122,396 @@
    ],
    "perspectives": [],
    "context": "This card says what an element is.",
-   "art": "Three boxes side by side: gold balls only, grey iron balls only, and small blue oxygen balls only, each labelled with its element name."
+   "art": "Three boxes side by side: gold balls only, grey iron balls only, and small blue oxygen balls only, each labelled with its element name.",
+   "tier": "req",
+   "more": [
+    "Every atom has a middle with plus charges, and electrons around it. The electrons sit in shells, like rings. The first shell holds 2, the next holds 8, and the third holds 8 for the first 20 elements.",
+    "An atom has as many electrons as plus charges in the middle. Each element has its own number of plus charges: hydrogen 1, carbon 6, oxygen 8, aluminium 13. The electrons fill the shells from the inside. Whatever is left over sits in the outer shell.",
+    {
+     "type": "atom",
+     "title": "Four elements, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, alone in the first shell."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "note": "13 electrons: 2, then 8, then 3 in the third shell."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Most things are elements joined together",
+   "concept": "Elements joined together",
    "status": "defined",
    "definition": "Most substances are made of two or more kinds of atoms, joined together.",
-   "description": "Water is not an element. Each tiny bit of water is two hydrogen atoms joined to one oxygen atom. Salt is sodium and chlorine joined, and sugar is carbon, hydrogen and oxygen joined. When elements join, they make something new: oxygen is a gas, but water is a liquid.",
+   "description": "Most substances are made of two or more kinds of atoms, joined together. Water is not an element. Each tiny bit of water is two hydrogen atoms joined to one oxygen atom: 2 H2 + O2 → 2 H2O. This shows two hydrogen molecules and one oxygen molecule joining to make two molecules of water. Salt is sodium and chlorine joined: 2 Na + Cl2 → 2 NaCl. This shows two sodium atoms and one chlorine molecule making two bits of salt. Sugar is carbon, hydrogen and oxygen joined. When elements join, they make something new: oxygen is a gas, but water is a liquid.",
    "examples": [
-    "Water is made of hydrogen and oxygen joined together.",
-    "Salt is made of sodium and chlorine joined together.",
+    "Water is made of hydrogen and oxygen joined together: 2 H2 + O2 → 2 H2O.",
+    "Salt is made of sodium and chlorine joined together: 2 Na + Cl2 → 2 NaCl.",
     "Sugar is made of carbon, hydrogen and oxygen joined together."
    ],
    "perspectives": [],
    "context": "This card says why most things are not elements.",
-   "art": "A glass of water, a heap of salt and a heap of sugar, each with a zoomed-in circle showing two or three kinds of balls joined in small groups."
+   "art": "A glass of water, a heap of salt and a heap of sugar, each with a zoomed-in circle showing two or three kinds of balls joined in small groups.",
+   "tier": "rec",
+   "more": [
+    "The outer shell decides what an atom does. An atom with a nearly full outer shell takes electrons, and an atom with only one or two outer electrons gives them away. Atoms can also share electrons. A bond is the pull that holds joined atoms together.",
+    "A molecule is a group of atoms joined by sharing electrons. Here are the molecules in the equation for water. Each line between atoms is one shared pair of electrons.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen gas: one shared pair",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Two hydrogen atoms share one pair. Each now has 2 electrons around it, which fills its first shell."
+    },
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: two shared pairs",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two oxygen atoms share two pairs, a double bond. Each now has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The oxygen ends with 8 electrons around it and each hydrogen with 2."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. There are 4 hydrogen atoms and 2 oxygen atoms on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Salt is different. Sodium has 1 outer electron and chlorine has 7. Sodium gives its electron to chlorine, and neither atom shares it. Each atom becomes an ion, an atom with a plus or minus charge. The plus and minus ions pull on each other.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Two sodium atoms and one chlorine molecule make two bits of salt. There are 2 sodium and 2 chlorine atoms on each side. Each sodium gives one electron.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lattice",
+     "title": "Salt crystal: a flat slice",
+     "rows": 3,
+     "cols": 5,
+     "say": "Plus sodium ions and minus chloride ions sit in rows. Each ion is held by the opposite ions around it."
+    }
+   ]
   },
   {
-   "concept": "Why silver goes dark and gold does not",
+   "concept": "Silver dark, gold bright",
    "status": "defined",
    "definition": "Some elements join easily with other elements, and some hardly join at all.",
-   "description": "Silver joins with sulfur from the air, eggs and onions, and the black layer that forms is tarnish. Iron joins with oxygen and water and makes orange rust. Gold hardly joins with anything, so pure gold stays shiny for hundreds of years. Aluminium holds on to sulfur more strongly than silver does. So on foil in hot soda water, the sulfur leaves the silver and joins the aluminium. Then the silver shines again.",
+   "description": "Some elements join easily with other elements, and some hardly join at all. Silver joins with sulfur from the air, eggs and onions, and the black layer that forms is tarnish: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. This shows silver, a sulfur gas (H2S) and oxygen making black silver sulfide and water. Iron joins with oxygen and water and makes orange rust, which is mostly iron oxide: 4 Fe + 3 O2 → 2 Fe2O3. This shows iron and oxygen making iron oxide. Gold hardly joins with anything, so pure gold stays shiny for hundreds of years. Aluminium holds on to sulfur more strongly than silver does. So on foil in hot soda water, the sulfur leaves the silver and joins the aluminium: 3 Ag2S + 2 Al → 6 Ag + Al2S3. This shows black silver sulfide and aluminium making bright silver and aluminium sulfide. Then the silver shines again. In water the aluminium sulfide breaks down further, which is why the bowl can smell of eggs.",
    "examples": [
     "Silver anklets and toe rings go grey, then black, over months.",
     "An iron gate goes rusty in the rain.",
@@ -125,13 +519,91 @@
    ],
    "perspectives": [],
    "context": "This card says why some metals change colour and gold does not.",
-   "art": "Three ornaments in a row: a black silver anklet, a rusty iron key and a shiny gold bangle."
+   "art": "Three ornaments in a row: a black silver anklet, a rusty iron key and a shiny gold bangle.",
+   "tier": "rec",
+   "more": [
+    "Each of these changes is a reaction, and each equation has the same number of every kind of atom on both sides. Silver, iron and gold are beyond the first 20 elements, so we draw them as symbols and not as shells. Ag is silver, Fe is iron and S is sulfur.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen sulfide: the egg-smell gas",
+     "formula": "H2S",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Sulfur shares one pair with each hydrogen, as oxygen does in water."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O",
+       "say": "Silver, sulfur gas and oxygen make black silver sulfide and water. There are 4 silver, 4 hydrogen, 2 sulfur and 2 oxygen atoms on each side."
+      },
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust, iron oxide. There are 4 iron and 6 oxygen atoms on each side."
+      },
+      {
+       "eq": "3 Ag2S + 2 Al → 6 Ag + Al2S3",
+       "say": "Aluminium takes the sulfur and leaves the silver bright. There are 6 silver, 3 sulfur and 2 aluminium atoms on each side."
+      }
+     ]
+    },
+    "In aluminium sulfide, each aluminium atom gives away its 3 outer electrons and each sulfur atom takes 2. So 2 aluminium and 3 sulfur balance exactly: 6 electrons given and 6 taken.",
+    {
+     "type": "atom",
+     "title": "The ions in aluminium sulfide",
+     "atoms": [
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "Lost 3 electrons, so 10 are left: 2 and 8. Charge plus 3."
+      },
+      {
+       "el": "S",
+       "z": 16,
+       "charge": -2,
+       "note": "Gained 2 electrons, so 18 are there: 2, 8 and 8. Charge minus 2."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Many metals are mixes of elements",
+   "concept": "Alloys: mixed metals",
    "status": "defined",
    "definition": "An alloy is a metal made by melting two or more elements together.",
-   "description": "Many metals at home are alloys, not elements. Steel is mostly iron with a little carbon, brass is copper and zinc, and bronze is copper and tin. Stainless steel also has chromium, which stops rust. Gold jewellery in India is often 22 carat: 22 parts gold and 2 parts other metals, like copper or silver, to make it harder.",
+   "description": "An alloy is a metal made by melting two or more elements together. Many metals at home are alloys, not elements. Steel is mostly iron with a little carbon, brass is copper and zinc, and bronze is copper and tin. Stainless steel also has chromium, which stops rust. Gold jewellery in India is often 22 carat: 22 parts gold and 2 parts other metals, like copper or silver, to make it harder.",
    "examples": [
     "A steel tumbler is mostly iron, with carbon, chromium and nickel.",
     "A brass lamp is copper and zinc.",
@@ -139,7 +611,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a steel tumbler is not one element.",
-   "art": "A steel tumbler, a brass lamp and a gold chain, each with a small pie of coloured parts showing what it is made of."
+   "art": "A steel tumbler, a brass lamp and a gold chain, each with a small pie of coloured parts showing what it is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Where elements came from",
@@ -161,7 +634,8 @@
     }
    ],
    "context": "This card says where the atoms in gold, iron and oxygen first came from.",
-   "art": "Two glowing stars crashing together in space, with tiny gold sparks flying out."
+   "art": "Two glowing stars crashing together in space, with tiny gold sparks flying out.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -266,7 +740,7 @@
   "art": [
    "A girl of seven in a Tiruchirappalli flat holding up a pair of grey silver anklets, while her small brother points and her father holds a toothbrush.",
    "A grandmother pointing into a steel bowl lined with foil, with steam rising, as a girl drops an anklet in.",
-   "Two silver anklets side by side on a towel: one dark grey and one shining.",
+   "Two silver anklets side by side on a towel: one dark grey and tarnished, one shining silver. A steel pan and a spoon sit behind them, with a tap running at the side. Short labels: BEFORE, AFTER.",
    "A girl walking round a bright kolam on Pongal morning, with shining anklets on her feet."
   ]
  },
@@ -475,12 +949,13 @@
        "Both bowls the same"
       ],
       "a": 0,
-      "why": "The dark layer is silver joined with sulfur. Aluminium holds on to sulfur more strongly than silver does. So on the foil, the sulfur moves from the silver to the aluminium. The silver is left shiny. Without foil, the sulfur has nowhere to go."
+      "why": "The dark layer is silver joined with sulfur. Aluminium holds on to sulfur more strongly than silver does. So on the foil, the sulfur moves from the silver to the aluminium: 3 Ag2S + 2 Al → 6 Ag + Al2S3. This shows black silver sulfide and aluminium making bright silver and aluminium sulfide. The silver is left shiny. Without foil, the sulfur has nowhere to go."
      },
      "parent": "This is the main idea of the unit. Tell your child now: the dark layer was silver joined with sulfur. The foil, which is aluminium, took the sulfur. The same silver atoms stayed on the anklet. Scrubbing rubs a little silver off with the black. The foil bowl keeps all the silver."
     }
    ],
-   "problem": "The black on old silver is silver joined with sulfur from the air. Aluminium foil holds on to sulfur more strongly than silver does. So when dark silver touches foil in hot soda water, the sulfur may leave the silver and join the foil. We will test if the foil makes a difference."
+   "problem": "The black on old silver is silver joined with sulfur from the air. Aluminium foil holds on to sulfur more strongly than silver does. So when dark silver touches foil in hot soda water, the sulfur may leave the silver and join the foil. We will test if the foil makes a difference.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Bowl: can dark silver shine again without rubbing?\": one real silver thing that has gone grey or black, 2 steel bowls, aluminium foil, cooking soda, salt, hot water boiled in a pan with a lid, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -604,7 +1079,8 @@
      "parent": "Here the dull layer is washed away into the tamarind water, so a very thin bit of metal goes with it. In the foil bowl, the silver stayed on the anklet. These are two different ways to get a shine back."
     }
    ],
-   "problem": "Brass and copper go dull because a thin layer forms on them when the metal joins with oxygen and other things in the air. Tamarind is sour, which means it has an acid in it. An acid can dissolve this dull layer. We will test if tamarind brings back the shine."
+   "problem": "Brass and copper go dull because a thin layer forms on them when the metal joins with oxygen and other things in the air. Tamarind is sour, which means it has an acid in it. An acid can dissolve this dull layer. We will test if tamarind brings back the shine.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Tamarind or Water: which brings back the shine on brass?\": one dull brass or copper thing, tamarind, katori of plain water, two small pieces of old cloth, strip of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -698,7 +1174,8 @@
      },
      "parent": "Most homes find many more things in the Two or more column. Elements are usually joined with others. Pure elements like gold, copper and aluminium are mostly things people have made pure on purpose."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Element Hunt: what at home is made of just one element?\": steel plate or tray, sheet of paper split into two columns: One element, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -774,7 +1251,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dot Pictures: draw an element and a mix\": paper, crayons or sketch pens in at least five colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -849,7 +1327,8 @@
      ]
     }
    ],
-   "problem": "People call the black part of a pencil 'lead', as if it were the metal lead. But it is not lead. It is graphite, which is a form of the element carbon. Look at what a pencil leaves on paper, and you will see why people long ago thought it was a metal."
+   "problem": "People call the black part of a pencil 'lead', as if it were the metal lead. But it is not lead. It is graphite, which is a form of the element carbon. Look at what a pencil leaves on paper, and you will see why people long ago thought it was a metal.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pencil Mystery: is there lead in a pencil?\": soft pencil, sheet of paper, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -921,7 +1400,8 @@
       "why": "Gold hardly joins with sulfur, oxygen or water, so it stays shiny for a very long time. Very low-carat gold has more other metals in it, so it can go a little dull."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ornament Survey: which ones go dark?\": sheet of paper with three columns, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -938,7 +1418,11 @@
      "items": [
       {
        "f": "A coin of pure gold",
-       "b": "One element: gold."
+       "b": "One element: gold.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kitchen foil",
@@ -950,51 +1434,99 @@
       },
       {
        "f": "A diamond",
-       "b": "One element: carbon."
+       "b": "One element: carbon.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Copper wire inside a cable",
-       "b": "One element: copper."
+       "b": "One element: copper.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coin of pure silver",
-       "b": "One element: silver."
+       "b": "One element: silver.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yellow sulfur powder",
-       "b": "One element: sulfur."
+       "b": "One element: sulfur.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The helium in a floating balloon",
-       "b": "One element: helium."
+       "b": "One element: helium.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of water",
-       "b": "Two elements: hydrogen and oxygen."
+       "b": "Two elements: hydrogen and oxygen.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of salt",
-       "b": "Two elements: sodium and chlorine."
+       "b": "Two elements: sodium and chlorine.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of sugar",
-       "b": "Three elements: carbon, hydrogen and oxygen."
+       "b": "Three elements: carbon, hydrogen and oxygen.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler",
-       "b": "Many elements: iron, carbon, chromium and nickel."
+       "b": "Many elements: iron, carbon, chromium and nickel.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brass lamp",
-       "b": "Two elements mixed: copper and zinc."
+       "b": "Two elements mixed: copper and zinc.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black tarnish on silver",
-       "b": "Two elements: silver and sulfur."
+       "b": "Two elements: silver and sulfur.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange rust on a nail",
-       "b": "Elements joined: iron, oxygen and hydrogen."
+       "b": "Elements joined: iron, oxygen and hydrogen.",
+       "img": {
+        "src": "media/cards/elements-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana",
@@ -1236,7 +1768,8 @@
      },
      "parent": "The gas is oxygen. The metals are gold, silver and iron. Carbon is neither. It is a black solid that is not a metal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Element Book: one element a day\": 6 sheets of paper, pencils and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1312,7 +1845,8 @@
       "why": "Silver goes dark when it joins with sulfur from the air. A closed box lets in less fresh air, so less sulfur reaches the silver."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Silver Bright: design a better silver box\": two silver things that have just been made bright in the Foil Bowl experiment, small boxes, plastic zip bags, to speed up the test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -1479,7 +2013,7 @@
       "It turns the iron into gold"
      ],
      "a": 1,
-     "why": "Iron joins with oxygen and water to make rust. Paint keeps them away from the iron, so less rust grows."
+     "why": "Iron joins with oxygen and water to make rust: 4 Fe + 3 O2 → 2 Fe2O3. This shows iron and oxygen making iron oxide, which is mostly what rust is. Paint keeps them away from the iron, so less rust grows."
     },
     {
      "t": "write",
@@ -1851,6 +2385,54 @@
    "mins": 4,
    "why": "Shows very old gold objects that still shine, next to old silver or iron objects that have darkened or rusted.",
    "check": "Found by YouTube search: \"Why Doesnt Gold Rust? The Science Behind Its Shine by History of Simple Things\". Title checked automatically; a parent may still preview it."
+  },
+  {
+   "title": "Elements | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "PeNjuIQFd9U",
+   "mins": 5,
+   "why": "Shows what an element is, with pictures of atoms of one kind.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Atoms | Middle school chemistry",
+   "channel": "Khan Academy",
+   "youtube": "KyBgxe-rU48",
+   "mins": 4,
+   "why": "Shows what atoms are and how small they are.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Atoms and Molecules",
+   "channel": "Khan Academy India - English",
+   "youtube": "EXCa58rcIKc",
+   "mins": 6,
+   "why": "Shows atoms joining into molecules, so you see why most things are not elements.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Rusting of iron | Middle school chemistry",
+   "channel": "Khan Academy India - English",
+   "youtube": "5Dq9GEQUNhU",
+   "mins": 6,
+   "why": "Shows iron joining with oxygen and water to make rust.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "The periodic table | Atoms, elements, and the periodic table | High school chemistry | Khan Academy",
+   "channel": "Khan Academy Organic Chemistry",
+   "youtube": "t_f8bB1kf6M",
+   "mins": 9,
+   "why": "The periodic table of elements.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Intro to physical properties of metals | Metals and non metals | Chemistry | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "AdXN2OTBxG0",
+   "mins": 5,
+   "why": "Properties of metals versus non-metals.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "applications": [

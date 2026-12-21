@@ -146,7 +146,8 @@
     }
    ],
    "art": "Four tools in a row: a thermometer, a rain gauge, a wind vane and a cup anemometer, each with a label.",
-   "context": "This card says what weather is, and which tools measure which part of it."
+   "context": "This card says what weather is, and which tools measure which part of it.",
+   "tier": "req"
   },
   {
    "concept": "A thermometer shows its own temperature",
@@ -168,7 +169,8 @@
     }
    ],
    "art": "One thermometer in sunlight with little yellow arrows of light going into it, and one in shade with only the air around it.",
-   "context": "This card explains the surprise in the Sun or Shade test: why one thermometer read so much higher in the sun."
+   "context": "This card explains the surprise in the Sun or Shade test: why one thermometer read so much higher in the sun.",
+   "tier": "req"
   },
   {
    "concept": "Why sunlight warms things more than it warms the air",
@@ -190,7 +192,8 @@
     }
    ],
    "art": "Sunlight shining down through clear air onto a balcony floor, with the floor drawn glowing warm and the air only lightly tinted.",
-   "context": "This card explains why sunny surfaces get so hot, while the air beside them stays cooler."
+   "context": "This card explains why sunny surfaces get so hot, while the air beside them stays cooler.",
+   "tier": "opt"
   },
   {
    "concept": "The weather screen: a shaded house for thermometers",
@@ -212,7 +215,8 @@
     }
    ],
    "art": "A white slatted box on legs, cut open to show two thermometers inside, with arrows of air blowing through the slats and sunlight bouncing off the roof.",
-   "context": "This card explains how real weather stations keep the sun off their thermometers."
+   "context": "This card explains how real weather stations keep the sun off their thermometers.",
+   "tier": "req"
   },
   {
    "concept": "How a rain gauge measures rain",
@@ -235,7 +239,8 @@
     }
    ],
    "art": "A wide steel dabba and a narrow straight glass side by side in the rain, with water at the same height in both and a ruler next to each.",
-   "context": "This card explains how a rain gauge works, and why a wide one and a narrow one give the same reading."
+   "context": "This card explains how a rain gauge works, and why a wide one and a narrow one give the same reading.",
+   "tier": "rec"
   },
   {
    "concept": "Which way the wind blows",
@@ -257,7 +262,8 @@
     }
    ],
    "art": "A wind vane on a bottle with N, E, S, W marked, a child waving a hand fan from the east, and the arrow pointing at the fan.",
-   "context": "This card explains how a wind vane works, and why winds are named for where they come from."
+   "context": "This card explains how a wind vane works, and why winds are named for where they come from.",
+   "tier": "rec"
   },
   {
    "concept": "How strong is the wind?",
@@ -279,7 +285,8 @@
     }
    ],
    "art": "A row of five little pictures from calm to strong wind: still clothes, gently moving leaves, a flapping flag, swaying branches, an umbrella turned inside out.",
-   "context": "This card is about measuring how strong the wind is, with a machine or with your eyes."
+   "context": "This card is about measuring how strong the wind is, with a machine or with your eyes.",
+   "tier": "opt"
   },
   {
    "concept": "The warmest time of day",
@@ -301,7 +308,8 @@
     }
    ],
    "art": "A line chart of one day's temperature rising from dawn, peaking in mid-afternoon, and falling through the night, with a small Sun high at noon.",
-   "context": "This card explains a pattern you can find in your own weather diary: when the air is warmest."
+   "context": "This card explains a pattern you can find in your own weather diary: when the air is warmest.",
+   "tier": "rec"
   },
   {
    "concept": "India's weather watchers",
@@ -322,8 +330,9 @@
      "explanation": "Uses instruments, satellites and computers to forecast. Many sayings are still checked by scientists, and some turn out to hold truth."
     }
    ],
-   "art": "Anna Mani in a sari at a weather station, checking an instrument, with a white weather screen behind her.",
-   "context": "This card is about who measures India's weather, and a scientist from Kerala who helped India make its own instruments."
+   "art": "PERSON: A woman in a sari at a weather station, checking an instrument, with a white wooden weather screen behind her and a rain gauge and a wind vane nearby. Simple scene, labelled IMD.",
+   "context": "This card is about who measures India's weather, and a scientist from Kerala who helped India make its own instruments.",
+   "tier": "opt"
   },
   {
    "concept": "The 'feels like' temperature",
@@ -344,7 +353,8 @@
     }
    ],
    "art": "A phone weather app showing '33 °C, feels like 41 °C', with a sweating child holding a hand fan.",
-   "context": "This card is about a number that weather apps show, and why it is worked out rather than measured."
+   "context": "This card is about a number that weather apps show, and why it is worked out rather than measured.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -918,7 +928,8 @@
      "art": "A folded white paper roof taped to the grill just above the thermometer, which hangs in its shadow while sunlight falls all around.",
      "caption": "3. Tape a white paper roof above it. Wait 5 minutes. Read it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun or Shade: where does a thermometer tell the truth about the air?\": thermometer that reads up, piece of thread or string, sheet of white A4 paper and some sticky tape, balcony or a window grill with a sunny spot and a shady spot close together, phone with a weather app, phone timer or a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1062,7 +1073,8 @@
      "art": "A ruler standing in each container, both showing water about 12 mm deep.",
      "caption": "3. Measure the depth in each with a ruler. Then swap and repeat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wide or Narrow: does a bigger rain gauge catch deeper rain?\": wide container with straight sides, narrow container with straight sides, ruler with millimetre marks, steel chalni, mug and a bucket of water, second bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1193,7 +1205,8 @@
      "art": "A hand-drawn line chart of temperature against time, rising to a peak in the afternoon and falling in the evening, with the top dot circled.",
      "caption": "3. Draw a line chart. Circle the warmest time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"When Is the Air Warmest? One day of readings\": thermometer from the Sun or Shade test, thread, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1266,7 +1279,8 @@
      "art": "The child writing '4 words' and '31 degrees?' in a notebook.",
      "caption": "2. Guess the temperature. Write it down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Is the Weather Doing Now? Senses first\": window or balcony, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1376,7 +1390,8 @@
      "art": "A child waving a hand fan at the vane, with its arrow pointing at the fan.",
      "caption": "3. Test it with a fan. The arrow points into the wind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Wind Vane\": drinking straw, thin card, straight pin, pencil with an eraser on the end, small plastic bottle, sticky tape, phone compass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1440,7 +1455,8 @@
      "art": "A child at a window looking at a coconut tree with swaying leaves, holding the notebook.",
      "caption": "2. Look out. Pick the number that fits."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Strong Is the Wind? Read it from the window\": window with a view of trees, wind strength card from step 1. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1503,7 +1519,8 @@
      "art": "A child's notebook with the report's numbers on one side and the child's own reading on the other.",
      "caption": "2. Compare them with your own readings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Weather Report like a Scientist\": today's newspaper weather box, your notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1565,7 +1582,8 @@
      "art": "The child touching a shaded ledge, with arrows showing the order hottest to coolest in a notebook.",
      "caption": "2. Do the same in the shade. Put them in order."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hot Ledge, Warm Air: what does the sun heat most?\": sunny balcony ledge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1685,7 +1703,8 @@
      "art": "A child's bar chart of seven afternoon temperatures, with one bar circled.",
      "caption": "3. On day 7, draw a bar chart. Find a pattern."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Weather Diary: one week\": thermometer and the white paper roof from the Sun or Shade test, straight-sided plastic jar or steel dabba, wind vane from the Make a Wind Vane activity, notebook and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1756,7 +1775,8 @@
      "art": "Two readings in a notebook, 'my screen in sun' and 'full shade', only one degree apart.",
      "caption": "3. Test it in the sun. Compare with the shade."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Weather Screen for Your Balcony\": cardboard box or a plastic food tub, white paper, scissors, thermometer and thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1827,7 +1847,8 @@
      "art": "A ruler in each jar, the plain one showing 14 mm and the funnel one 18 mm.",
      "caption": "3. Measure both. Which lost less?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rain While You Are Away\": two identical straight-sided plastic jars, top of a plastic bottle, little cooking oil, ruler and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

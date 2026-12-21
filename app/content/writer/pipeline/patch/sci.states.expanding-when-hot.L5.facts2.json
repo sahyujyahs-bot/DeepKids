@@ -1,0 +1,35 @@
+{
+ "unit": "sci.states.expanding-when-hot.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Here is a number that almost everyone knows. In 1868 the German doctor Carl Wunderlich published the results of about a million readings from 25,000 patients. He gave 37 degrees Celsius as the normal temperature. In 2020 a team at Stanford University led by Julie Parsonnet compared records of men who had fought in the American Civil War of the 1860s with modern health records. They found that the average had fallen, decade by decade, to about 36.6 degrees. Did human bodies cool? Or were the old thermometers at fault? A thermometer of Wunderlich's kind, tested in a museum, read too high. A body also has no single temperature. The mouth, the armpit, the ear and the forehead differ, and all of them rise through the day."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Kena Upanishad, first part"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Mercury and alcohol thermometers with even marks differing by several degrees near the middle of the range (De Luc's own tables not opened). Mercury's 0.018 per cent per degree and alcohol's six times are standard figures.",
+    "Dalton's criticism of De Luc. De Luc's superheated water and the Royal Society committee of 1777 with seven members: from Hasok Chang's Inventing Temperature, not opened this pass. (De Luc's 1772 mixing test is confirmed.)",
+    "The pinch in clinical thermometers in the mid 1800s. CSIR National Physical Laboratory, New Delhi. Not opened this pass.",
+    "Weather readings at the Madras Observatory from about the 1790s (the founding in 1792 is confirmed, the start of weather readings was not found).",
+    "Wunderlich's 'about a million readings, 25,000 patients' and the museum test of a thermometer of his kind: the usual account, not found on the pages opened.",
+    "Bismuth, gallium, silicon and antimony expanding on freezing: standard list, not opened this pass.",
+    "Poole, Sciortino, Essmann and Stanley 1992. X-ray experiments on cold drops from 2017. Not opened this pass.",
+    "Tao Te Ching chapter 1, the Kena Upanishad passage (verse numbers differ between editions, so they were taken out) and Bridgman's wording: needs a reader of the text.",
+    "The whole Halfway Test needs a home trial. The numbers were recomputed from the density of water: 1 litre gains 1.6 millilitres from 0 to 20 degrees and 6.0 from 20 to 40, so the mix mark is at about a fifth with no bottle and about a tenth in a steel bottle, and a 400 millilitre bottle gives about 2 millilitres, which is 8 to 11 centimetres in a straw 5 to 6 millimetres wide."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 7 confirmed, 1 corrected (Parsonnet's old records are of Civil War veterans, measured from 1860 to 1940), 1 softened (Kena verse numbers removed), 9 left; the Halfway Test numbers were recomputed and hold."
+  }
+ ]
+}

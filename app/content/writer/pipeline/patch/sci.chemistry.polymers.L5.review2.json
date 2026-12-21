@@ -1,0 +1,32 @@
+{
+ "unit": "sci.chemistry.polymers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "Cotton and rayon are both mostly cellulose. How do they differ?",
+    "opts": [
+     "Rayon is made of glucose and cotton is not",
+     "Cotton grows as fibre, and rayon is made by dissolving plant cellulose and spinning threads",
+     "Rayon has no chains",
+     "Cotton is a plastic made from oil"
+    ],
+    "a": 1,
+    "why": "Rayon is semi-synthetic: it starts from a natural polymer, cellulose, and chemistry changes its form. Cotton is used just as it grows.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "A grown-up cuts 16 strips of paper, about 8 centimetres long and 2 centimetres wide. On 8 of the strips, stick a small bit of tape on each end. Draw a red dot on the left bit and a blue dot on the right bit, so that the dots peel off. Leave the other 8 plain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "Supramolecular chemistry studies structures in which whole molecules are held together by weak attractions, not by strong chemical bonds. Self-assembly is how such structures form by themselves."
+  }
+ ]
+}

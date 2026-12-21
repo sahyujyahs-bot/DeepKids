@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sound.waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Tube Slap test, a long tube gave a low note and a short tube a high note, so each tube set its own beat. For every tube, the note times the wavelength came to about 340 metres each second, which is the air's number. The wavelength was whatever was left when the air's speed was shared among the beats. So no wave number belongs to the wave alone. The source gives one, the place gives another, and the third follows from the two. These numbers were worked out on paper. They have not yet been tried, so a real test should come out close to them."
+  }
+ ]
+}

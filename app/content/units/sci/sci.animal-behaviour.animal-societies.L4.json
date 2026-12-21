@@ -126,7 +126,8 @@
     "A naked mole-rat colony in underground tunnels, with one breeding female and a few breeding males."
    ],
    "perspectives": [],
-   "art": "Four small scenes in a row: a honeybee hive, a paper wasp nest, a termite mound and mole-rat tunnels, each with a queen drawn larger than the rest."
+   "art": "Four small scenes in a row: a honeybee hive, a paper wasp nest, a termite mound and mole-rat tunnels, each with a queen drawn larger than the rest.",
+   "tier": "req"
   },
   {
    "concept": "Division of labour: what sharing the jobs gains, and what it costs",
@@ -139,7 +140,8 @@
     "A kitchen at a wedding, with one person cutting vegetables, one frying and one serving."
    ],
    "perspectives": [],
-   "art": "A line of ten pin-makers each at a different task, next to one person trying to do all the steps alone."
+   "art": "A line of ten pin-makers each at a different task, next to one person trying to do all the steps alone.",
+   "tier": "req"
   },
   {
    "concept": "A honeybee's jobs change as she grows older",
@@ -152,7 +154,8 @@
     "A nurse bee feeding a grub with a creamy food that she makes in her head."
    ],
    "perspectives": [],
-   "art": "A timeline of a worker bee's life from day 1 to day 40, with a small drawing of her job at each stage."
+   "art": "A timeline of a worker bee's life from day 1 to day 40, with a small drawing of her job at each stage.",
+   "tier": "req"
   },
   {
    "concept": "Castes with different bodies: termite soldiers and big-headed carpenter ants",
@@ -165,7 +168,8 @@
     "A termite queen several times longer than a worker, who lays eggs all day."
    ],
    "perspectives": [],
-   "art": "A termite mound cut open, showing tunnels, a queen chamber, a fungus garden, and a soldier guarding a tunnel."
+   "art": "A termite mound cut open, showing tunnels, a queen chamber, a fungus garden, and a soldier guarding a tunnel.",
+   "tier": "opt"
   },
   {
    "concept": "The waggle dance: how a bee tells the others where to go",
@@ -178,7 +182,8 @@
     "A scout dancing on a swarm's surface to describe a hollow tree."
    ],
    "perspectives": [],
-   "art": "A honeybee dancing on the comb with an arrow showing the angle from straight up, next to a picture of the hive, the Sun and the flowers on the ground."
+   "art": "A honeybee dancing on the comb with an arrow showing the angle from straight up, next to a picture of the hive, the Sun and the flowers on the ground.",
+   "tier": "rec"
   },
   {
    "concept": "How a swarm picks a new home with no ruler",
@@ -191,7 +196,8 @@
     "A human committee that waits until enough members agree before it acts."
    ],
    "perspectives": [],
-   "art": "A swarm ball on a branch with scouts dancing on its surface, and three arrows to three different hollow trees, one arrow drawn much thicker than the others."
+   "art": "A swarm ball on a branch with scouts dancing on its surface, and three arrows to three different hollow trees, one arrow drawn much thicker than the others.",
+   "tier": "rec"
   },
   {
    "concept": "Are the resting ants lazy, or are they reserve workers?",
@@ -217,7 +223,8 @@
      "explanation": "Some scientists think that many still ants are checking the nest or sharing smell, or are simply too young or too old to be useful for now. They say that 'idle' is our word for what we cannot see them doing."
     }
    ],
-   "art": "A cutaway ant nest showing a chamber with several ants standing still next to another chamber where ants carry eggs."
+   "art": "A cutaway ant nest showing a chamber with several ants standing still next to another chamber where ants carry eggs.",
+   "tier": "opt"
   },
   {
    "concept": "What holds a society together: scent, shared food and shared warmth",
@@ -230,7 +237,8 @@
     "Bees fanning their wings at the hive door on a hot afternoon."
    ],
    "perspectives": [],
-   "art": "A hive door in cross-section showing a guard bee sniffing an arriving bee, fan bees at the entrance, and a drop of nectar passed between two bees inside."
+   "art": "A hive door in cross-section showing a guard bee sniffing an arriving bee, fan bees at the entrance, and a drop of nectar passed between two bees inside.",
+   "tier": "rec"
   },
   {
    "concept": "Why do workers help instead of having their own young?",
@@ -252,7 +260,8 @@
      "explanation": "Being related is not enough to explain it. The key step is a nest that can be defended and that has a lasting food supply. Animals that live in such a nest stay together, and the helpers come from the group living there."
     }
    ],
-   "art": "A family tree of a honeybee colony showing the queen, her worker daughters, and the lines of shared family."
+   "art": "A family tree of a honeybee colony showing the queen, her worker daughters, and the lines of shared family.",
+   "tier": "opt"
   },
   {
    "concept": "A mammal with a queen: the naked mole-rat",
@@ -265,7 +274,8 @@
     "A worker who carries a sweet potato tuber back to the nest."
    ],
    "perspectives": [],
-   "art": "A cutaway of underground tunnels with naked mole-rats in a digging chain, a nest chamber with a larger queen, and a food store."
+   "art": "A cutaway of underground tunnels with naked mole-rats in a digging chain, a nest chamber with a larger queen, and a food store.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -960,7 +970,8 @@
      "think": "What would go wrong if only one person in a team knew how to do the second step?",
      "context": "This is the last step of Switch or Stay. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Switch or Stay: does splitting a job make it faster?\": 55 small paper squares about 5 centimetres wide, pencil, phone or kitchen timer that counts seconds, notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1140,7 +1151,8 @@
      "think": "If all the people guessed too low, would the middle guess also be too low? What does that tell you about a crowd?",
      "context": "This is the last step of The Jar of Dal. You say what you found and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Glass of Chana: is a crowd's middle guess better than one person's guess?\": two clear glasses or small jars of the same size, about 500 grams of dry kabuli chana, small slips of paper, at least six people, tray or plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1237,7 +1249,8 @@
      },
      "context": "This is the last step of Same Ants, Different Jobs. You say what you noticed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Ants, Different Jobs: ten minutes at an ant trail\": notebook page and a pencil, clock or phone that shows seconds, tiny crumb of sugar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1336,7 +1349,8 @@
      "think": "What might go wrong if a young bee starts foraging much too early?",
      "context": "This is the last step of A Bee's Forty Days. You draw what a hive does when it loses its foragers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bee's Forty Days: lay out the jobs of a honeybee worker\": long strip of paper or two A4 sheets taped together, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1441,7 +1455,8 @@
      "think": "What happens to the message if the Sun moves across the sky while the bee is dancing?",
      "context": "This is the last step of Dance the Map. You try the other role and think about what is hard."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dance the Map: act out the waggle dance\": big sheet of paper and tape, marker pen, small wrapped sweet, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1522,7 +1537,8 @@
      "think": "What does one person's knowledge miss that a whole village's knowledge might have?",
      "context": "This is the last step of Ask the Elders. You collect your findings and mark them on a map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Elders: bees, wasps and termites near us\": notebook page with a 4-column table, pencil, grandparent. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1645,7 +1661,8 @@
      "think": "Honeybees in a cold place shiver their muscles to make heat. Why does it help them to be in a tight ball?",
      "context": "This is the last step of Huddle or Spread. You check the bottles and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Huddle or Spread: how a crowd keeps warm\": 6 small identical bottles with lids, bath-warm water, rubber bands or string, digital fever thermometer, table in the coolest room of the house. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1780,7 +1797,8 @@
      "think": "In a hive, a bee changes jobs as she ages. Do people in your home change jobs as they get older?",
      "context": "This is the last step of Our Home as a Colony. You talk about what the swap showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Home as a Colony: three days of jobs\": notebook and a pencil, coloured pencils, everyone who lives in your home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1901,7 +1919,8 @@
      "think": "A termite mound has no fan. How could a building move air without one?",
      "context": "This is the last step of The Cool Nest. You compare your design with the plain box and say why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cool Nest: keep a shoebox nest cooler on a hot day\": 3 shoeboxes or similar cardboard boxes of the same size, 3 steel katoris, 3 ice cubes of the same size from one ice tray, teaspoon and a small glass, kitchen foil, drinking straws or cardboard tubes, sunny window sill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

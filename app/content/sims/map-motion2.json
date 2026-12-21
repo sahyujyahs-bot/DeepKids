@@ -1,0 +1,36 @@
+{
+  "sci.motion.newtons-laws": [
+    {
+      "id": "pair-pushers",
+      "title": "Two skaters push each other",
+      "why": "Change the weight of two skaters and the strength of the push to see that each pushes the other equally hard, yet the lighter one moves faster."
+    },
+    {
+      "id": "cart-cannon",
+      "title": "A cannon on a cart",
+      "why": "Fire a ball from a cart and see the cart roll the other way, with the same push on each."
+    },
+    {
+      "id": "rocket-gas",
+      "title": "A rocket needs no air to push on",
+      "why": "Throw gas out of a rocket in empty space and see it speed up with no air at all."
+    }
+  ],
+  "sci.motion.describing-motion": [
+    {
+      "id": "runner-speed",
+      "title": "How fast is a runner?",
+      "why": "Race two runners at steady speeds and see that speed is the distance gone divided by the time taken."
+    },
+    {
+      "id": "speedo-average",
+      "title": "Speedometer and average speed",
+      "why": "Drive a bus through a town, a highway and a hill road to see the speed now on the dial against the average speed of the whole trip."
+    },
+    {
+      "id": "walk-graph",
+      "title": "Draw a distance-time graph by walking",
+      "why": "Walk, stop and turn back, and watch the graph of distance against time draw itself."
+    }
+  ]
+}

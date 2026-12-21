@@ -50,7 +50,7 @@
    "term": "Outbreak",
    "meaning": "When several people who shared a food or a place fall ill with the same illness at about the same time.",
    "example": "If eight guests at a wedding have a stomach upset the next day, that is an outbreak.",
-   "art": "A long table at a wedding feast with several guests holding their stomachs."
+   "art": "PERSON: A long wedding-feast table with banana-leaf plates and pots of rice and curry in the middle. Several seated guests hold their stomachs. A ring is drawn around eight of them with the label 'outbreak'. Simple figures."
   },
   {
    "term": "Incubation period",
@@ -155,7 +155,8 @@
     "Physical: small stones in rice, which is why we pick and wash it before cooking."
    ],
    "art": "Three plates side by side: one with rice and tiny bacteria, one with a green potato and a skull mark, and one with rice and a stone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why smell is not a safe test",
@@ -168,7 +169,8 @@
     "Cut fruit left in the sun can look and taste fresh, and still carry harmful bacteria from a hand or a knife."
    ],
    "art": "A smiling plate of food with a cloud of invisible microbes drawn over it, and a nose with a question mark beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Toxins and spores: why boiling does not always fix it",
@@ -181,7 +183,8 @@
     "Groundnuts with grey-green dust on them should be thrown away, because cooking will not remove the toxin."
    ],
    "art": "A pot of rice with a tiny tough seed-like spore inside and a thermometer showing boiling, with the spore still sitting unharmed.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The danger zone: how temperature changes the speed of growth",
@@ -194,7 +197,8 @@
     "A pressure cooker reaches about 120 degrees, so it kills many things that a pot of boiling water would not."
    ],
    "art": "A thermometer from minus 20 to 120 degrees with the freezer, fridge, danger zone, hot holding and boiling marked in different colours.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Carriers: healthy people who can still pass on an illness",
@@ -207,7 +211,8 @@
     "A cook with loose motions should stay away from food preparation until she is well."
    ],
    "art": "A cook with a smiling face and a hidden crowd of tiny bacteria inside her, with a speech bubble that says I feel fine.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How soap works, and why 20 seconds",
@@ -220,7 +225,8 @@
     "Singing a short song twice, or counting to 20, is a way to scrub for long enough."
    ],
    "art": "A magnified drawing of a soap molecule with a water-loving head and an oil-loving tail, lifting a speck of oil with microbes off a fingertip.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How salt, sugar and drying keep food safe",
@@ -233,7 +239,8 @@
     "A pickle covered with a layer of oil, and always taken out with a dry spoon, stays safe for a year."
    ],
    "art": "A thin-skinned cell in salty water with arrows showing water leaving the cell, next to a salted cucumber slice releasing drops of water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Reading a food packet",
@@ -246,7 +253,8 @@
     "Fresh paneer with a use by date should be eaten before that date, and thrown away once the date has passed."
    ],
    "art": "A biscuit packet with arrows pointing to a green dot, the ingredient list, the date, the nutrition table and a licence number.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Finding the cause of an outbreak: who ate what",
@@ -259,7 +267,8 @@
     "If every guest ate the rice, this method cannot say whether the rice was the cause, and other clues are needed."
    ],
    "art": "A table with four foods down one side and four columns across for ate and ill, ate and well, did not eat and ill, did not eat and well, with ticks filled in.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Friend or foe? The same microbe in different places",
@@ -272,7 +281,8 @@
     "A small number of Staphylococcus on your skin does no harm. A large number in a cream cake, kept warm, makes a toxin."
    ],
    "art": "A gut drawn as a garden with many small friendly bacteria, and one bacterium in a salad bowl with a red outline.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Is street food safe?",
@@ -298,7 +308,8 @@
      "who": "Many families",
      "explanation": "Choose carefully. Eat food that is cooked hot in front of you, from a busy stall, with a clean-looking cloth and plates. Avoid cut fruit, salad and ice in the hottest months, and carry your own bottle of boiled or filtered water."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "How strictly should we follow food dates? Best before and use by",
@@ -324,6 +335,10 @@
      "who": "Many food scientists",
      "explanation": "Learn what each date means. Trust the use by date on fresh foods that spoil fast. For dry foods, check how they look and how they have been stored. Always be more careful with food for babies, pregnant women and the old."
     }
+   ],
+   "tier": "opt",
+   "quiz": [
+    8
    ]
   }
  ],
@@ -768,7 +783,11 @@
      "items": [
       {
        "f": "Small stones in a plate of rice.",
-       "b": "PHYSICAL. A hard object that can break a tooth. Pick and wash the rice before cooking."
+       "b": "PHYSICAL. A hard object that can break a tooth. Pick and wash the rice before cooking.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooked rice left in a pot on the counter all night in May.",
@@ -776,7 +795,11 @@
       },
       {
        "f": "Groundnuts with grey-green dust on them.",
-       "b": "CHEMICAL. A mould has made a toxin called aflatoxin, and cooking does not remove it. Throw them away."
+       "b": "CHEMICAL. A mould has made a toxin called aflatoxin, and cooking does not remove it. Throw them away.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pesticide spray still on the skin of an unwashed brinjal.",
@@ -796,7 +819,11 @@
       },
       {
        "f": "A long hair in the dal.",
-       "b": "PHYSICAL. It is rarely harmful, but it shows the cook's hair was not tied back or covered. Tie back or cover the hair."
+       "b": "PHYSICAL. It is rarely harmful, but it shows the cook's hair was not tied back or covered. Tie back or cover the hair.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cook with an uncovered cut on her finger mixing a salad.",
@@ -828,7 +855,11 @@
       },
       {
        "f": "A potato with green patches and sprouts.",
-       "b": "CHEMICAL. The green parts hold a natural poison called solanine. Cut away the green parts and the sprouts, or throw the potato away."
+       "b": "CHEMICAL. The green parts hold a natural poison called solanine. Cut away the green parts and the sprouts, or throw the potato away.",
+       "img": {
+        "src": "media/cards/food-safety-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salad washed with water from a tank that has not been cleaned for years.",
@@ -1095,7 +1126,8 @@
      },
      "parent": "A good answer sounds like this. I thought that warmth would make yeast grow faster, that cold would slow her, and that heat would stop her. I saw that glass C had the most foam, glass A had almost none, and glass D stayed flat. This is because yeast is a living being, and her growth speeds up with warmth until it gets too hot. You can link this to the card called The danger zone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yeast in Four Places: how does temperature change how fast microbes grow?\": 4 clear glasses or jars of the same size, 1 packet of dry baking yeast, 4 level teaspoons of sugar, 800 millilitres of lukewarm water, jug, bowl big enough, 4 rubber bands or strips of tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1269,7 +1301,8 @@
      },
      "parent": "A good answer sounds like this. I thought that soap and 20 seconds of washing would take most microbes off the finger, and that a quick rinse would take fewer. I saw that slice B had the most spots, and slice D had fewer than slice C. This is because soap lifts oily dirt and microbes, and the water carries them away. If your result differs, such as slice C having fewer spots than slice D, write it down. One finger and one potato is a small test. You can link this to the card called How soap works."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Handprints on a Potato: does washing really matter?\": 1 medium potato, 4 clear zip-lock bags, saucepan with a lid, pair of clean tongs or two clean forks, tape, old shoe, shelf at room temperature. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1424,7 +1457,8 @@
      "think": "If salt and sugar keep food safe, why can a pickle still grow mould if you put a wet spoon in it?",
      "parent": "A good answer sounds like this. I thought that salt would pull out the most water, sugar would pull out a little, and the plain slices would keep their water. I saw that the salt plate had a puddle and floppy slices. This is because water moves through the cucumber's thin skin towards the saltier side. You can link this to the card called How salt, sugar and drying keep food safe."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt Pulls Water Out: what a pickle does to a cucumber slice\": 1 firm cucumber, 3 flat plates with a rim, 1 level teaspoon of salt, 1 level teaspoon of fine sugar, teaspoon, folded cloth or a small book, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1545,7 +1579,8 @@
       "why": "A use by date is about safety on foods that spoil easily. Boiling may not remove toxins that bacteria have already made. The right choice is to throw it away. A best before date on a dry biscuit is about quality, and is more flexible."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Packet: five labels, five questions\": 5 different packets or jars of food from the kitchen, sheet of paper and a pencil, magnifying glass, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1662,7 +1697,8 @@
      "think": "If the test does not turn blue, does that prove the milk is perfect?",
      "parent": "The test only finds starch. It does not find water, other additives or microbes. Milk from a reliable shop is usually fine. This activity is about how a test works, not a way to check the family's milk. Do not use iodine on food that will be eaten. Extra round, if there is time: before testing, each child predicts which of bread, cooked rice, a biscuit and a pinch of sugar will turn blue-black, and the grown-up tests them. Bread, rice and biscuit do; sugar does not. With 2 to 4 children, one reads the colour, one records and one draws."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Starch Detective: is there flour hiding in this milk?\": tincture of iodine from a chemist, 3 white saucers or small plates, 4 tablespoons of plain milk, pinch of wheat flour or maida, thin slice of raw potato, 2 teaspoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1756,7 +1792,8 @@
      ],
      "think": "Which foods in our kitchen are safe to leave out, and which are not?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fridge Shelf Puzzle: where does each food go?\": two sheets of paper, colour pens, 12 small paper cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1847,7 +1884,8 @@
      "think": "How could you tell if a big pot of food is still in the danger zone, without a thermometer?",
      "parent": "Optional test (10 minutes extra): a grown-up pours the same amount of hot tap water into a deep katori and into a wide plate. After 10 minutes the children feel both with a finger (or read a thermometer). The plate is cooler, which is why shallow dishes cool food faster."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Temperature Strip: where does each kitchen thing sit?\": two sheets of paper joined by tape, pencil, sticky notes or small paper squares, kitchen or fridge thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2004,7 +2042,8 @@
      },
      "parent": "A good answer sounds like this. I thought that the curd microbes in the starter would turn milk into curd, and that more starter would work faster. I saw that cup 3 set first, and cup 1 did not set. This is because the bacteria in the starter multiply in warm milk and make acid, and the cold in the fridge slows them. You can link this to the card called Friend or foe. Never taste cup 1 or any cup that smells off. Here is an extra test to show that cold does not kill. On day 3, take cup 4 out of the fridge and leave it in the warm cupboard overnight. It will usually start to thicken, which shows the cold only slowed the curd bacteria. Cup 4 may also thicken a little in the fridge by day 3."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Curd Lab: how do the good microbes win?\": 700 millilitres of full-cream milk, 4 small clean steel katoris or cups, 2 tablespoons of fresh plain curd, pan, warm, fridge, marker and labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2100,7 +2139,8 @@
       "why": "Cold slows bacteria but does not kill them. Keeping food below about 5 degrees for as long as possible keeps it out of the danger zone, where bacteria multiply fastest."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Ice: a lunch box that keeps cold\": steel dabba or plastic box with a lid, foil, measuring cup and a teaspoon, ice cubes from one tray, plain box with no wrapping. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2192,7 +2232,8 @@
      "kid": "Swap menus. Find a risk. Fix your menu.",
      "think": "Which of your rules would be hardest to follow on a busy day?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Safe Stall: plan a school fair menu for a hot day\": sheet of paper and a pencil, cards from the Bio, strip you drew in the Temperature Strip activity. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2942,7 +2983,8 @@
    ],
    "a": 2,
    "outcome": 5,
-   "why": "A use by date is about safety on foods that spoil easily. Boiling does not remove toxins. A use by date is a limit, not a guess."
+   "why": "A use by date is about safety on foods that spoil easily. Boiling does not remove toxins. A use by date is a limit, not a guess.",
+   "card": 12
   },
   {
    "t": "mcq",

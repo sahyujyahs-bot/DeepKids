@@ -1,0 +1,11 @@
+{
+  "sci.electricity.simple-circuits": [
+    { "id": "bulb-teams", "title": "Bulbs in a row, bulbs side by side", "why": "Add a bulb, unscrew one, open the switch, and see what happens to the other bulbs and to the flow of charge." }
+  ],
+  "sci.electricity.current-and-resistance": [
+    { "id": "ohms-law-bench", "title": "Push, flow and resistance", "why": "Change the battery's push and the resistance, and watch the flow of charge and the ammeter answer." }
+  ],
+  "sci.electricity.static-and-charge": [
+    { "id": "balloon-and-hair", "title": "Rubbing a balloon on hair", "why": "Rub a balloon on hair to move electrons, stick the balloon to a wall, and hang two balloons side by side." }
+  ]
+}

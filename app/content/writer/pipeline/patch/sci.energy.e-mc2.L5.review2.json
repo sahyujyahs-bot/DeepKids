@@ -1,0 +1,15 @@
+{
+"unit": "sci.energy.e-mc2.L5",
+"ops": [
+{
+"op": "set",
+"path": "worksheets.1.items.11.why",
+"value": "One hour is 3,600 seconds, so 3,600 joules. That is still only about 40 trillionths of a gram."
+},
+{
+"op": "set",
+"path": "worksheets.2.items.6.opts.1",
+"value": "From new atoms made out of nothing"
+}
+]
+}

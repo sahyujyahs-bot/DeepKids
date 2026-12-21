@@ -1,0 +1,18 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The example band from the Band Balance numbers gives a third-band stretch of about 8 centimetres; real bands differ.",
+    "Thin bands must be at least 15 centimetres long flat; backup of 10 and 5 centimetres is given."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 5 confirmed, 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

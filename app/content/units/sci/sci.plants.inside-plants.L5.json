@@ -180,7 +180,8 @@
     "The gritty bits in a pear or a chikoo are tiny groups of cells with very thick, hard walls."
    ],
    "perspectives": [],
-   "art": "A cut stem drawn as a circle with three areas in three colours: a thin skin, a ring of pipe bundles, and packing filling the rest."
+   "art": "A cut stem drawn as a circle with three areas in three colours: a thin skin, a ring of pipe bundles, and packing filling the rest.",
+   "tier": "req"
   },
   {
    "concept": "Two sets of pipes in every vein",
@@ -193,7 +194,8 @@
     "A dried ridge gourd, sold as a loofah scrubber, is the tough net of vascular bundles and fibres left when the soft flesh has gone."
    ],
    "perspectives": [],
-   "art": "One vascular bundle drawn large, with wide blue-edged pipes labelled xylem on the inner side and small gold cells labelled phloem on the outer side."
+   "art": "One vascular bundle drawn large, with wide blue-edged pipes labelled xylem on the inner side and small gold cells labelled phloem on the outer side.",
+   "tier": "req"
   },
   {
    "concept": "Xylem: pipes made of dead cells",
@@ -206,7 +208,8 @@
     "The spiral threads you sometimes see when you snap a lotus stem gently and pull the pieces apart are the wall thickenings of xylem cells."
    ],
    "perspectives": [],
-   "art": "Four drawings in a row showing one cell growing long, thickening the wall in spirals, emptying, and joining others into an open tube with blue water inside."
+   "art": "Four drawings in a row showing one cell growing long, thickening the wall in spirals, emptying, and joining others into an open tube with blue water inside.",
+   "tier": "req"
   },
   {
    "concept": "Phloem: pipes made of living cells",
@@ -219,7 +222,8 @@
     "Cinnamon is the dried inner bark of a tree, and inner bark is phloem tissue."
    ],
    "perspectives": [],
-   "art": "A sieve tube drawn as long cells with strainer-like end plates, a small companion cell beside each, and gold sap flowing through the holes."
+   "art": "A sieve tube drawn as long cells with strainer-like end plates, a small companion cell beside each, and gold sap flowing through the holes.",
+   "tier": "req"
   },
   {
    "concept": "From source to sink: which way the food goes",
@@ -232,7 +236,8 @@
     "Tapioca farmers in Kerala and Tamil Nadu harvest the fat roots, which are sinks packed with starch."
    ],
    "perspectives": [],
-   "art": "A plant with gold arrows going from a sunny leaf up to a fruit and down to a root, and a second small picture of a sprouting potato with the arrow going from the potato up to the shoot."
+   "art": "A plant with gold arrows going from a sunny leaf up to a fruit and down to a root, and a second small picture of a sprouting potato with the arrow going from the potato up to the shoot.",
+   "tier": "req"
   },
   {
    "concept": "What pushes the phloem sap along?",
@@ -254,7 +259,8 @@
      "explanation": "In very tall trees the sieve tubes are long and narrow, and they asked whether pressure alone could push sap that far. Recent measurements suggest it can, but few trees have been measured."
     }
    ],
-   "art": "A sieve tube drawn as a long tube, with sugar dots and water arrows entering at a leaf end marked 'high pressure' and leaving at a root end marked 'low pressure'."
+   "art": "A sieve tube drawn as a long tube, with sugar dots and water arrows entering at a leaf end marked 'high pressure' and leaving at a root end marked 'low pressure'.",
+   "tier": "opt"
   },
   {
    "concept": "Where the pipes sit: centre, ring or arc",
@@ -267,7 +273,8 @@
     "A celery stalk or a cauliflower leaf rib shows its bundles in a curved row. Each is a leaf stalk, not a stem."
    ],
    "perspectives": [],
-   "art": "Three cut faces side by side: a root with a star of pipes in the centre, a stem with a ring of bundles near the edge, and a C-shaped leaf stalk with an arc of bundles."
+   "art": "Three cut faces side by side: a root with a star of pipes in the centre, a stem with a ring of bundles near the edge, and a C-shaped leaf stalk with an arc of bundles.",
+   "tier": "rec"
   },
   {
    "concept": "Meristems: where a plant makes new cells",
@@ -280,7 +287,8 @@
     "A coconut palm has one growing tip at the top. If that tip is destroyed, the palm cannot make another."
    ],
    "perspectives": [],
-   "art": "A tree drawn twice, small and then tall, with a nail in the trunk at the same height both times and glowing dots at every shoot tip."
+   "art": "A tree drawn twice, small and then tall, with a nail in the trunk at the same height both times and glowing dots at every shoot tip.",
+   "tier": "opt"
   },
   {
    "concept": "The cambium: how a trunk gets thicker",
@@ -293,7 +301,8 @@
     "Gardeners make new plants by 'gootee', or air layering. They take a ring of bark off a branch. Food collects above the ring, and roots grow there."
    ],
    "perspectives": [],
-   "art": "A wedge of trunk showing, from inside out: heartwood, sapwood, a thin bright cambium line, inner bark and outer bark, with arrows from the cambium pointing both ways."
+   "art": "A wedge of trunk showing, from inside out: heartwood, sapwood, a thin bright cambium line, inner bark and outer bark, with arrows from the cambium pointing both ways.",
+   "tier": "rec"
   },
   {
    "concept": "Growth rings: how wood records the seasons",
@@ -306,7 +315,8 @@
     "Many trees of the wet evergreen forests of the Western Ghats and the Andaman Islands have faint rings, or none that can be counted."
    ],
    "perspectives": [],
-   "art": "A close view across three rings, each with wide pale cells on the inner side grading to small dark cells, and a sharp line where the next ring starts."
+   "art": "A close view across three rings, each with wide pale cells on the inner side grading to small dark cells, and a sharp line where the next ring starts.",
+   "tier": "rec"
   },
   {
    "concept": "Reading rings: a calendar kept by trees",
@@ -319,7 +329,8 @@
     "A bristlecone pine in California, named Methuselah, has more than 4,800 rings. This pine is one of the oldest known living trees."
    ],
    "perspectives": [],
-   "art": "Three strips of wood with barcode-like ring patterns laid so their matching parts overlap, forming one long calendar."
+   "art": "Three strips of wood with barcode-like ring patterns laid so their matching parts overlap, forming one long calendar.",
+   "tier": "opt"
   },
   {
    "concept": "Sapwood, heartwood and bark: which parts are alive",
@@ -332,7 +343,8 @@
     "Bottle corks and cork notice boards are the thick outer bark of the cork oak, peeled off without cutting into the living layer."
    ],
    "perspectives": [],
-   "art": "A hollow old tamarind tree in leaf, with a cut-away showing a thin green living layer round the hollow."
+   "art": "A hollow old tamarind tree in leaf, with a cut-away showing a thin green living layer round the hollow.",
+   "tier": "rec"
   },
   {
    "concept": "Palms and bamboo: tall plants without rings",
@@ -345,7 +357,8 @@
     "A banana 'trunk' is not a stem at all. It is a roll of leaf stalks wrapped tightly round each other."
    ],
    "perspectives": [],
-   "art": "A coconut palm trunk cut across showing dark dots scattered over the whole face, beside a mango log cut across showing rings."
+   "art": "A coconut palm trunk cut across showing dark dots scattered over the whole face, beside a mango log cut across showing rings.",
+   "tier": "opt"
   },
   {
    "concept": "Pipes changed the world: how plants became tall",
@@ -358,7 +371,8 @@
     "Fossil tree trunks about 20 million years old, turned to stone, can be seen at the National Fossil Wood Park at Tiruvakkarai in Tamil Nadu."
    ],
    "perspectives": [],
-   "art": "A timeline from a tiny moss to a thin leafless stalk to a tall ancient tree, with a lump of coal at the end."
+   "art": "A timeline from a tiny moss to a thin leafless stalk to a tall ancient tree, with a lump of coal at the end.",
+   "tier": "opt"
   },
   {
    "concept": "Do the pipes carry messages too?",
@@ -384,7 +398,8 @@
      "explanation": "Plants plainly sense, decide and remember in their own way, with ion flow, chemical signals and genetic switches. Nerve cells and a brain are one kind of hardware for that job. It is better to study how they do it than to argue about whether animal words fit."
     }
    ],
-   "art": "A plant with a caterpillar on one leaf and a wave of light travelling along the veins to a far leaf."
+   "art": "A plant with a caterpillar on one leaf and a wave of light travelling along the veins to a far leaf.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -526,7 +541,7 @@
    "What would you look for on a tree near your home to check that nothing is choking the bark?"
   ],
   "art": [
-   "A mango tree covered in yellow flower sprays behind a tiled Kerala house, with a clothes wire running from the house to the trunk.",
+   "A mango tree covered in yellow flower sprays behind a tiled Kerala house, with a clothes wire running from the house to the trunk. Bees around the sprays, a yard in front. Warm morning light.",
    "A girl and her younger brother carrying buckets of water to a thin-leaved mango tree in the evening.",
    "A woman with a headlamp cutting a sloping line in the bark of a rubber tree before dawn, with white latex running to a coconut shell.",
    "A girl hanging a shirt on a wire, her other hand resting on a tree trunk that bulges over the wire.",
@@ -708,7 +723,11 @@
       },
       {
        "f": "A teak door is made of this.",
-       "b": "Xylem. Wood is old xylem."
+       "b": "Xylem. Wood is old xylem.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In a tree, this lies in the inner bark.",
@@ -732,7 +751,11 @@
       },
       {
        "f": "Growth rings are made of this.",
-       "b": "Xylem. Each ring is one season's new wood."
+       "b": "Xylem. Each ring is one season's new wood.",
+       "img": {
+        "src": "media/cards/inside-plants-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A complete ring cut in the bark of a mango tree cuts this.",
@@ -1673,7 +1696,8 @@
      },
      "context": "This is the last step of Pipe Maps. Here you say what the three dye patterns were, and think about why they differ."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pipe Maps: where are the pipes in a root, a stem and a leaf stalk?\": fresh carrot, thickest leafy stems from a bunch of coriander or mint, leaf with a thick stalk: an outer leaf of a cauliflower or cabbage with its white rib, food colour, glasses or steel tumblers, kitchen knife and a chopping board, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1855,7 +1879,8 @@
      },
      "context": "This is the last step of Bark or Wood. Here you say which part of the twig carried the coloured water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bark or Wood: which part of a twig carries the water?\": fresh woody twig with leaves, food colour, glass or steel tumbler, kitchen knife or a vegetable peeler, ruler and a magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1956,7 +1981,8 @@
      },
      "context": "This is the last step of String Hunt. Here you compare strings from a banana, an orange and a leaf stalk."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"String Hunt: find the strings in fruits and leaf stalks\": ripe banana, orange or a mosambi, thick leaf stalk: the white rib of a cauliflower or cabbage leaf, if you have one: a dry loofah scrubber. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2052,7 +2078,8 @@
      },
      "context": "This is the last step of the Sweet Ring. Here you count which part of the carrot tasted sweeter and learn which tissue is which."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sweet Ring: taste the two halves of a carrot\": fresh carrots, knife and a chopping board, two small plates marked A and B, glass of drinking water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2147,7 +2174,8 @@
      },
      "context": "This is the last step of Ring or Scatter. Here you link the pattern of pipes in a stem to the pattern of veins in a leaf."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ring or Scatter? Two ways to arrange pipes in a stem\": one of these: a piece of sugarcane, leafy stem of coriander, food colour and two glasses, knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2320,7 +2348,8 @@
      },
      "context": "This is the last step of Read a Tree's Diary. Here you think about which trees keep a diary in rings and which do not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read a Tree's Diary: twelve rings and an old beam\": plain paper, strip of paper about 2 centimetres wide and 10 centimetres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2406,7 +2435,8 @@
      "context": "This is the last step of Wood Hunt. Here you think about where a tree grows, using a puzzle about a nail."
     }
    ],
-   "safety": "A snapped ice cream stick has sharp splinters. Put the pieces in the bin straight away."
+   "safety": "A snapped ice cream stick has sharp splinters. Put the pieces in the bin straight away.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wood Hunt: find rings and grain at home\": wooden things with a bare surface: a chopping board, wooden ice cream sticks, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2504,7 +2534,8 @@
      },
      "context": "This is the last step of Build the Two Pipes. Here you pour rice through paper models of xylem and phloem and compare them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build the Two Pipes: a paper model of xylem and phloem\": sheets of used notebook paper, sticky tape and scissors, sharp pencil, thread or wool, uncooked rice or rava, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2648,7 +2679,8 @@
      },
      "context": "This is the last day of the Gootee project. A branch that grew roots above a ring of removed bark is cut off and planted."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gootee: grow roots on a branch in the air (if you have a woody pot plant or a garden)\": healthy woody plant with a branch as thick as a pencil: hibiscus, sharp clean knife, damp coco peat, piece of clear plastic sheet about 20 centimetres square, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2736,7 +2768,8 @@
      },
      "context": "This is the last step of Tap Without Killing. Here you design and test your own tapping cut on a paper trunk."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tap Without Killing: design a rubber tapper's cut\": sheet of plain paper, bottle or a rolling pin, tape, ruler, pencil and a red pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2834,7 +2867,8 @@
      },
      "context": "This is the last step of Build a Working Stem. Here you improve your model stem and name the tissue each part stands for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Working Stem\": kitchen roll or tissue paper, plain paper, 2 drinking straws, thread and tape, scissors, glass with 3 centimetres of coloured water, 5 rupee coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

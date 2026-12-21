@@ -1,0 +1,20 @@
+{
+ "unit": "sci.changes.chemical-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.b",
+   "value": "Works, 2 points: leave with everyone and call 101. Works with a risk, 1 point: scrape a bare strip with the spade, with a grown-up, while the fire is far off. Does not work, 0 points: blow on it, put a lid on it, close the gas knob. Why: No fuel means no fire, and a strip of bare earth can stop a small grass fire. But a grass fire can move faster than anyone can dig, so the safe choice is to call and move away first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "In a chemical reaction, atoms change partners by sharing or passing electrons. Chemists use the word energy to count what is given out or taken in. Science has no final answer on what energy is."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Long chains of building blocks, such as the ones that carry instructions in living cells, tend to break apart in water. Picture a necklace of beads in a shaking jar of water: a string of 100 beads has 99 links, and any one link that snaps splits it, so it breaks faster than new beads can be added. Researchers who favour land pools say that cycles of drying are needed to join them."
+  }
+ ]
+}

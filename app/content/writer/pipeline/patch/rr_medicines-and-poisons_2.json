@@ -1,0 +1,569 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "What a medicine and a poison are, and how germs resist (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks what makes a medicine or a poison, how medicines are found, how germs resist them, and what to do in an emergency.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Grapes are a snack for people and are poisonous to dogs. What does this show?",
+       "opts": [
+        "Grapes are a poison",
+        "Dogs cannot eat",
+        "What a substance does depends on whose body it enters",
+        "Natural things are always safe"
+       ],
+       "a": 2,
+       "why": "A substance helps or harms depending on whose body, how much and how it gets in.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "A ____ is a substance that harms a body.",
+       "a": [
+        "poison",
+        "toxin"
+       ],
+       "why": "A poison harms a body. A medicine is a substance that helps one. Both words name what happens when a substance meets a body.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "Water is a chemical.",
+       "a": true,
+       "why": "True. Every substance is a chemical, including the water you drink.",
+       "outcome": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each one into natural or made by people.",
+       "cats": [
+        "Natural substance",
+        "Made by people"
+       ],
+       "items": [
+        [
+         "honey",
+         "Natural substance"
+        ],
+        [
+         "a cobra's venom",
+         "Natural substance"
+        ],
+        [
+         "chlorine added to tap water",
+         "Made by people"
+        ],
+        [
+         "an aspirin tablet from a factory",
+         "Made by people"
+        ],
+        [
+         "a poison in a wild mushroom",
+         "Natural substance"
+        ]
+       ],
+       "a": "as given",
+       "why": "Where a substance comes from does not change what it is. Some natural substances are deadly, and some made ones are very safe.",
+       "outcome": 0
+      },
+      {
+       "t": "match",
+       "p": "Match each word to its meaning.",
+       "pairs": [
+        [
+         "screening",
+         "testing thousands of substances for one useful thing"
+        ],
+        [
+         "clinical trial",
+         "a careful test in people who have agreed to take part"
+        ],
+        [
+         "regulator",
+         "an official body that checks tests before a medicine is sold"
+        ],
+        [
+         "traditional remedy",
+         "a treatment handed down among healers and families"
+        ]
+       ],
+       "a": "as given",
+       "why": "A remedy becomes a tested medicine only after screening and trials, and a regulator checks the results.",
+       "outcome": 1
+      },
+      {
+       "t": "order",
+       "p": "Put the path of a new medicine in order.",
+       "a": [
+        "Thousands of substances are screened",
+        "A few are tested again and again",
+        "Tests are done in animals",
+        "Clinical trials are done in people",
+        "The regulator approves it"
+       ],
+       "why": "Most substances drop out at each stage. The whole path often takes ten years or more.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Why do antibiotics do nothing for a cold?",
+       "opts": [
+        "A cold is caused by a virus, and antibiotics act on bacteria",
+        "Colds are too mild",
+        "Antibiotics work only in hospitals",
+        "Viruses are bigger than bacteria"
+       ],
+       "a": 0,
+       "why": "Viruses are different from bacteria, and a medicine that stops bacteria does nothing to a virus.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "In two sentences, explain why an antibiotic that once worked may stop working. Use the words variety, survive and copy.",
+       "lines": 3,
+       "a": "Copies of bacteria are not perfect, so there is variety, and a rare few can survive the antibiotic. The survivors copy themselves and soon nearly all the bacteria are resistant.",
+       "why": "The medicine removes the others, and the few who can survive fill the space.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a dish of bacteria before the medicine, just after the medicine, and after the survivors multiply. Colour the survivors.",
+       "a": "Three dishes. The first has many light bacteria and one dark one. The second has only the dark one. The third is full of dark bacteria.",
+       "why": "The medicine picks out the resistant bacteria, and they multiply.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "Who should gain when a healers' plant becomes a medicine that is sold?",
+       "views": [
+        {
+         "who": "The Kani people of the Agasthyamalai hills",
+         "says": "Knowledge held for generations belongs to the community. If others profit, the community should share the gain and have a say."
+        },
+        {
+         "who": "Scientists and companies who develop medicines",
+         "says": "Finding a safe, tested medicine takes years and large amounts of money. They should be able to protect what they invest."
+        }
+       ],
+       "ask": "What would a fair sharing look like? Who should speak for the community?",
+       "a": "Answers vary. A strong answer weighs both views and notes that people still argue about who spoke for all the Kani.",
+       "why": "Laws now try to protect such knowledge, and the argument is not over.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Someone has swallowed a cleaning liquid by mistake. What is the first thing to do?",
+       "opts": [
+        "Make them vomit",
+        "Give salt water",
+        "Wait to see if they get sick",
+        "Tell a grown-up at once and call 112 or the poisons helpline"
+       ],
+       "a": 3,
+       "why": "A person can look well for hours and still need a doctor. Making a person vomit can do harm. Only a doctor decides the treatment.",
+       "outcome": 7
+      },
+      {
+       "t": "truefalse",
+       "p": "A person who swallowed something harmful but looks well does not need a doctor.",
+       "a": false,
+       "why": "False. They may look well for hours and still need a doctor at once.",
+       "outcome": 7
+      },
+      {
+       "t": "fill",
+       "p": "The free poisons helpline at AIIMS in Delhi is 1800 ____ ____.",
+       "a": [
+        "116 117",
+        "116117"
+       ],
+       "why": "The national poisons helpline is 1800 116 117, and the call is free. For any emergency in India, call 112.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "One bacterium splits into two every 20 minutes. How many bacteria come from one after 1 hour?",
+       "a": "8",
+       "why": "In 1 hour there are 3 splits, and 2 × 2 × 2 = 8.",
+       "outcome": 3
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out: leave an unknown substance alone, never taste it, sniff it closely, tell a grown-up.",
+       "a": "Sniff it closely, because you never smell closely or taste an unknown substance.",
+       "why": "A poison does not have to taste or smell bad, so the safe step is to tell a grown-up and leave the substance alone.",
+       "outcome": 0
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Healers' plants, resistance, venom and poisons that travel (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet asks you to use reasoning and numbers about medicines, germs, venoms and the way a poison travels from one being to another.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "In 1987 Kani guides shared their knowledge of arogyapacha with scientists. What is still argued?",
+       "opts": [
+        "Whether the plant exists",
+        "Whether the sharing was fair, and who spoke for all the Kani",
+        "Whether the plant is a tree",
+        "Whether the Kani live in hills"
+       ],
+       "a": 1,
+       "why": "A tonic was made and the garden gave half the money to a trust run by the Kani. People still argue about whether this was fair.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Careful tests showed that sarpagandha, a root used by healers, lowers high blood pressure. What does this show?",
+       "opts": [
+        "Every healers' root lowers blood pressure",
+        "Healers cannot be trusted",
+        "Tests are not needed for plants",
+        "A healers' remedy becomes a tested medicine only after careful tests"
+       ],
+       "a": 3,
+       "why": "The remedy pointed the way and tests did the rest. A remedy that has not been through trials is still untested.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "An antibiotic makes bacteria resistant by teaching them how to survive it.",
+       "a": false,
+       "why": "False. A few were resistant already. The medicine removes the others and the few multiply.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "Colonies grew in the same places on every dish because resistant bacteria were there ____ the medicine.",
+       "a": [
+        "before"
+       ],
+       "why": "The first dish had never met the antibiotic, yet the colonies in those same places were already resistant.",
+       "outcome": 3
+      },
+      {
+       "t": "sort",
+       "p": "Sort each action by whether it helps slow resistance.",
+       "cats": [
+        "Helps slow resistance",
+        "Does not help"
+       ],
+       "items": [
+        [
+         "handwashing and clean hospital wards",
+         "Helps slow resistance"
+        ],
+        [
+         "taking an antibiotic for a cold",
+         "Does not help"
+        ],
+        [
+         "vaccines that prevent infections",
+         "Helps slow resistance"
+        ],
+        [
+         "sharing leftover tablets with a friend",
+         "Does not help"
+        ],
+        [
+         "keeping medicines made in factories out of rivers",
+         "Helps slow resistance"
+        ]
+       ],
+       "a": "as given",
+       "why": "Every use of an antibiotic gives the rare resistant bacteria their chance, so fewer infections and careful use both help.",
+       "outcome": 4
+      },
+      {
+       "t": "match",
+       "p": "Match each word to what it means.",
+       "pairs": [
+        [
+         "plasmid",
+         "a small ring of genes passed to a neighbour"
+        ],
+        [
+         "colony",
+         "a spot of millions of bacteria from one bacterium"
+        ],
+        [
+         "bacteriophage",
+         "a virus who infects only bacteria"
+        ],
+        [
+         "antimicrobial resistance",
+         "medicines losing power against germs of every kind"
+        ]
+       ],
+       "a": "as given",
+       "why": "Plasmids let resistance spread sideways, and phages are one of three places scientists search for new treatments.",
+       "outcome": 4
+      },
+      {
+       "t": "order",
+       "p": "Put these steps in the order they happen.",
+       "a": [
+        "Copies of bacteria are not perfect, so there is variety",
+        "A rare few can survive the antibiotic",
+        "The medicine removes the many others",
+        "The survivors multiply and pass on the change"
+       ],
+       "why": "Each step follows from the one before. Nobody planned it.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "A cobra's venom acts mostly on nerves, and a Russell's viper's on blood. What does this tell you about snakebite and antivenom?",
+       "lines": 3,
+       "a": "No two kinds of snakebite are alike. India's antivenom is made against four snakes, so it does not work against every snake, and venom differs from region to region.",
+       "why": "Scientists are working on antivenoms that cover more snakes and every region.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "Why do scientists search venoms for medicines, and why is venom itself never given as a medicine?",
+       "lines": 3,
+       "a": "Each venom protein acts on one exact part of a body, as a good medicine must. But venom is a mixture, so a medicine is made as one measured and tested copy in a factory.",
+       "why": "Only a small share of the world's venoms have been studied.",
+       "outcome": 5
+      },
+      {
+       "t": "draw",
+       "p": "Draw a sprayed pond's food chain, from water animals to kingfisher. Show the poison building up.",
+       "a": "Three boxes joined by arrows. A few red dots in the water animals, more in the fish and the most in the kingfisher.",
+       "why": "A poison that does not break down adds up at each step along a food chain.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "Should DDT be used inside homes where malaria is common?",
+       "views": [
+        {
+         "who": "Rachel Carson, in Silent Spring, 1962",
+         "says": "Spraying poisons widely harms many beings besides the target. People should ask what a chemical will do before using it."
+        },
+        {
+         "who": "Malaria scientists and public health workers",
+         "says": "Careful indoor spraying of small amounts of DDT saves many lives. A total ban would be a mistake."
+        }
+       ],
+       "ask": "What would you want to know before you decide? Who else should be asked?",
+       "a": "Answers vary. A strong answer weighs lives saved against harm to birds. It notes that nets and clearing standing water also protect people, so the best choice depends on the place.",
+       "why": "Scientists and health workers still argue about this.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "Why are PM2.5 particles more harmful than bigger dust?",
+       "opts": [
+        "They are smaller, so they pass deep into the lungs and blood",
+        "They are hotter",
+        "They have a strong smell",
+        "They are bigger"
+       ],
+       "a": 0,
+       "why": "PM2.5 particles are about thirty times thinner than a human hair. They get past the nose and throat.",
+       "outcome": 6
+      },
+      {
+       "t": "count",
+       "p": "A micrometre is one thousandth of a millimetre. How many micrometres are in 2 millimetres?",
+       "a": "2000",
+       "why": "Each millimetre holds 1,000 micrometres, so 2 millimetres hold 2,000.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "India's antivenom works against every snake in India.",
+       "a": false,
+       "why": "False. It is made against four snakes. It does not work against every snake, such as the hump-nosed pit viper.",
+       "outcome": 5
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out: DDT in a kingfisher, mercury in a shark, arsenic in a well, DDT in an egg.",
+       "a": "Arsenic in a well, because it comes from the ground itself and not up a food chain.",
+       "why": "The others are poisons that build up from one link of a food chain to the next.",
+       "outcome": 6
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Evidence, doubt and who decides (challenge)",
+     "tier": "challenge",
+     "mins": 35,
+     "context": "This sheet asks you to judge claims about medicines and poisons, to see where evidence ends, and to weigh questions that experts and communities answer differently.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Paracelsus wrote in 1538 that the amount alone makes a thing not a poison. What do doctors add today?",
+       "opts": [
+        "The amount does not matter",
+        "Only the body matters",
+        "The body matters as much as the amount",
+        "Only natural things matter"
+       ],
+       "a": 2,
+       "why": "A baby, a grown-up, a dog and a vulture can respond differently to one substance.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Why do regulators ask for more tests when the evidence for a medicine is thin?",
+       "opts": [
+        "An unsafe medicine can do more harm than waiting",
+        "Tests are fun",
+        "Doctors like delay",
+        "Patients like to wait"
+       ],
+       "a": 0,
+       "why": "They weigh each medicine's help against its harm. Groups of patients argue for faster testing, because waiting costs lives.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "A 1997 US patent on turmeric was cancelled because Indian texts showed the use was old.",
+       "a": true,
+       "why": "True. India's Traditional Knowledge Digital Library now lists old recipes so that patent offices can check them.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "Each venom protein acts on one exact part of a body, which is just what a good ____ must do.",
+       "a": [
+        "medicine",
+        "drug"
+       ],
+       "why": "That is why scientists search venoms for drug leads.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "A farm gives antibiotics to healthy animals. Give one reason for and one reason against.",
+       "lines": 3,
+       "a": "For: farmers say antibiotics keep animals healthy and protect their income. Against: public health doctors say farm use is a major source of resistance and should be limited to sick animals.",
+       "why": "Both views are real. Clean housing, vaccines and support can help farmers use fewer.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "Wells were dug in Bengal to give germ-free water, and some held arsenic. What does this teach about projects made to help?",
+       "lines": 3,
+       "a": "A project made to help can bring a harm that nobody foresaw. Wells should be tested and marked, and people should be listened to.",
+       "why": "The wells were sunk to help and brought a harm nobody had foreseen.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw a card for the fridge with the two emergency numbers and three things never to do.",
+       "a": "A card with 112 and 1800 116 117 in big numbers. Three lines: do not make the person vomit, do not cut or tie a snakebite, do not give salt water or anything to eat or drink.",
+       "why": "Writing down numbers and what not to do helps people act well in an emergency.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "Should medicines that save lives be owned?",
+       "views": [
+        {
+         "who": "Scientists and companies who develop medicines",
+         "says": "Finding a safe, tested and affordable medicine takes years and large amounts of money, so they should be able to protect what they invest."
+        },
+        {
+         "who": "People who argue that medical knowledge should be open to all",
+         "says": "Medicines that save lives should not be owned. Patents have kept prices high in poor countries."
+        }
+       ],
+       "ask": "What would you want to know before deciding? Who is missing from the argument?",
+       "a": "Answers vary. A strong answer weighs cost and access, and may name patients as missing.",
+       "why": "The argument is not over.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "A person is bitten by a snake. Put these in the best order.",
+       "a": [
+        "Tell a grown-up and call 112",
+        "Keep the person calm and as still as possible",
+        "Take off rings, bangles and tight shoes near the bite",
+        "Go straight to a hospital that has antivenom"
+       ],
+       "why": "Movement spreads venom sooner, and the limb may swell. Doctors treat by the signs they see.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "In 2009 a resistance gene was named NDM-1, after New Delhi. Why did India object?",
+       "opts": [
+        "The gene is found only in Delhi",
+        "Gene names are never allowed",
+        "Delhi has no hospitals",
+        "It is found in many places, and a place name blames people"
+       ],
+       "a": 3,
+       "why": "The World Health Organization later advised that new diseases should not be named after places.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A mongoose's muscle receptors have a slightly different shape. What does this do?",
+       "opts": [
+        "It makes her faster than a cobra",
+        "A cobra's nerve venom hardly sticks to them",
+        "It makes her safe from every snake",
+        "It makes her venomous"
+       ],
+       "a": 1,
+       "why": "Even so, a bite can kill a mongoose. A meeting of a cobra and a mongoose is dangerous for both.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "After a snakebite, a tight band above the bite stops the venom.",
+       "a": false,
+       "why": "False. A tight band cuts off the blood and can damage the limb. It does not stop the venom.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "One bacterium in a million survives a medicine. In 100 million bacteria, how many survive?",
+       "a": "100",
+       "why": "100,000,000 ÷ 1,000,000 = 100. A small number of survivors becomes many once the others are gone.",
+       "outcome": 3
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out: peel and boil cassava, pour away the first water, soak and boil rajma, taste the raw root.",
+       "a": "Taste the raw root to check it, because these foods are never tasted raw.",
+       "why": "Old recipes are safety methods. A child never tastes these foods raw.",
+       "outcome": 0
+      },
+      {
+       "t": "write",
+       "p": "A healer's recipe says a plant cures malaria. Why would a scientist test it first?",
+       "lines": 3,
+       "a": "A remedy is not a tested medicine until its useful substance is found and passes trials. Tu Youyou's team tested about two thousand recipes, and one plant worked in some tests and failed in others.",
+       "why": "The old recipe pointed the way, and testing did the rest.",
+       "outcome": 2
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,44 @@
+{
+ "unit": "sci.india.freedom-struggle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Under-fives can choke on rice and beans, so keep them away until the test is over. The model is only a model. Real figures differ by census and by who is counted as British. The 1921 census count of 1,56,637 Europeans and allied races was given in 1930 for British India, which had about 24.7 crore people. That is about 1 in 1,600. The princely states had about 7 crore more people, and the count for them is not known to us. So the round figure of 1 in 2,000 used here is a little low. Either way the share is tiny, and not every European was British."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A story says that weavers' thumbs were cut off by Company officers. Historians find little evidence of thumbs being cut as a punishment. Some writers of the time said that a few weavers harmed their own hands to escape forced work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "The drain was the main cause of India's poverty. Patnaik has put it at about 45 lakh crore dollars from 1765 to 1938 CE, counting the interest it could have earned. This is her own estimate, and other economists dispute it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "Roy argues that each year's drain was about one part in a hundred of India's income, or less. The huge total comes from adding interest over many years, a method that can make any old sum look vast."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Dadabhai Naoroji, a mathematics teacher from Bombay, asked a new question. He set out to measure how poor India was. Using the government's own figures, he worked out from 1867 that an average Indian's income was about 20 rupees a year. He showed that India sold more abroad each year than came back. The gap paid pensions, salaries, interest and profits in Britain. He called it a drain. In 1892 he became the first Indian elected to the British Parliament. Economists have argued about the size of the drain ever since. Angus Maddison estimated that India's share of the world's output fell from about a quarter in 1700 CE to about 4 parts out of every 100 by 1950 CE. Other economists use different methods and get different figures."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The statement about weavers' thumbs: the book by William Bolts (1772) was not found to say it, and the unit now names no source; needs a reader of the book.",
+    "Scripture and old-text paraphrases: the Tirukkural chapter on not doing harm (no verse number is given).",
+    "Maddison's shares of world output (about 24.4 per cent in 1700 CE and 4.2 per cent in 1950 CE as usually quoted): the unit gives them as an estimate only; Patnaik's figure and Roy's wording follow secondary reports, not their texts."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 6 confirmed (Kattabomman hanged 16 October 1799, Vellore 10 July 1806, Maddison figures as usually quoted, Patnaik's 45 trillion dollars for 1765 to 1938 CE, Roy's critique, 156,637 as a British India count), 1 corrected (the census count now stated as British India), 3 softened (Patnaik's figure as her estimate, Roy's wording, Bolts), 3 left."
+  }
+ ]
+}

@@ -51,7 +51,7 @@
    "term": "Oesophagus (food pipe)",
    "meaning": "The tube of muscle that carries food from the throat to the stomach. In a grown-up it is about 25 centimetres long.",
    "example": "A swallowed bite takes less than 10 seconds to pass down the oesophagus.",
-   "art": "A side view of a neck and chest with a narrow tube running from the throat to the stomach."
+   "art": "A side view of a neck and chest outline with a narrow tube running from the throat down to the stomach, drawn in pink, with the stomach as a bag at the bottom. Label: 'oesophagus' beside the tube."
   },
   {
    "term": "Peristalsis",
@@ -126,7 +126,8 @@
     "Fat from groundnut oil is cut into smaller units called fatty acids."
    ],
    "perspectives": [],
-   "art": "A long chain of beads on the left being cut by scissors into single beads, and the single beads passing through a wall on the right."
+   "art": "A long chain of beads on the left being cut by scissors into single beads, and the single beads passing through a wall on the right.",
+   "tier": "req"
   },
   {
    "concept": "Water in digestion, and in removing wastes",
@@ -138,7 +139,8 @@
     "A dry biscuit must be wetted with saliva before the juices of the gut can work on it."
    ],
    "perspectives": [],
-   "art": "A glass of water beside a row of sugar cubes in a gut, with the sugar melting into the water and flowing into a blood vessel."
+   "art": "A glass of water beside a row of sugar cubes in a gut, with the sugar melting into the water and flowing into a blood vessel.",
+   "tier": "rec"
   },
   {
    "concept": "The mouth: teeth, saliva and the bolus",
@@ -151,7 +153,8 @@
     "Your mouth waters when you smell lemon pickle, before you eat any."
    ],
    "perspectives": [],
-   "art": "A side view of a mouth with the front teeth cutting a piece of food and drops of saliva falling on it."
+   "art": "A side view of a mouth with the front teeth cutting a piece of food and drops of saliva falling on it.",
+   "tier": "req"
   },
   {
    "concept": "Swallowing and peristalsis",
@@ -164,7 +167,8 @@
     "A snake moves a whole egg along the body by squeezing behind it."
    ],
    "perspectives": [],
-   "art": "A tube drawn three times, with a lump of food further along each time and the tube pinched narrow just behind the lump."
+   "art": "A tube drawn three times, with a lump of food further along each time and the tube pinched narrow just behind the lump.",
+   "tier": "rec"
   },
   {
    "concept": "The stomach: store, churn, add acid, let out slowly",
@@ -177,7 +181,8 @@
     "A stomach growls when its muscles squeeze gas and liquid along."
    ],
    "perspectives": [],
-   "art": "A stomach cut open to show folds in its wall, a thick liquid inside, a closed ring at the top and a small opening at the bottom."
+   "art": "A stomach cut open to show folds in its wall, a thick liquid inside, a closed ring at the top and a small opening at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "The small intestine: where most digestion happens",
@@ -190,7 +195,8 @@
     "A person whose stomach has been removed by surgeons can still digest food."
    ],
    "perspectives": [],
-   "art": "A stomach leading into a looped tube, with a liver and a small green bag above and a pancreas behind, joined to the tube by one small pipe."
+   "art": "A stomach leading into a looped tube, with a liver and a small green bag above and a pancreas behind, joined to the tube by one small pipe.",
+   "tier": "req"
   },
   {
    "concept": "Absorption: how digested food enters the blood",
@@ -203,7 +209,8 @@
     "A terry towel soaks up more water than a flat cloth, because its loops give it more surface."
    ],
    "perspectives": [],
-   "art": "A close view of three finger-shaped villi with red and blue blood vessels inside them and small dots moving from the gut into the vessels."
+   "art": "A close view of three finger-shaped villi with red and blue blood vessels inside them and small dots moving from the gut into the vessels.",
+   "tier": "rec"
   },
   {
    "concept": "The large intestine: water, bacteria and faeces",
@@ -216,7 +223,8 @@
     "Gas passed from the bottom is made mostly by gut bacteria."
    ],
    "perspectives": [],
-   "art": "A wide tube framing a belly on three sides, and a magnified circle beside the tube showing tiny rod-shaped bacteria."
+   "art": "A wide tube framing a belly on three sides, and a magnified circle beside the tube showing tiny rod-shaped bacteria.",
+   "tier": "rec"
   },
   {
    "concept": "The whole journey: how far and how long",
@@ -229,7 +237,8 @@
     "The small intestine makes up about three quarters of the length of the tube."
    ],
    "perspectives": [],
-   "art": "A long strip divided into four parts of different lengths, labelled oesophagus, stomach, small intestine and large intestine, with a clock above each part."
+   "art": "A long strip divided into four parts of different lengths, labelled oesophagus, stomach, small intestine and large intestine, with a clock above each part.",
+   "tier": "rec"
   },
   {
    "concept": "Who runs the food tube?",
@@ -242,7 +251,8 @@
     "You feel 'butterflies' in your belly before going on stage."
    ],
    "perspectives": [],
-   "art": "A piece of intestine with a fine net of nerve cells drawn in its wall, and one long nerve running up from it to a brain."
+   "art": "A piece of intestine with a fine net of nerve cells drawn in its wall, and one long nerve running up from it to a brain.",
+   "tier": "opt"
   },
   {
    "concept": "Do the microbes in your gut affect how you feel?",
@@ -263,7 +273,8 @@
      "explanation": "A mouse with no microbes at all is very unlike any human. Studies in people are small and often disagree. We do not yet know whether changing gut bacteria changes a person's mood."
     }
    ],
-   "art": "A mouse on one side and a child on the other, each with a small circle showing gut bacteria and a dotted line from the belly to the brain."
+   "art": "A mouse on one side and a child on the other, each with a small circle showing gut bacteria and a dotted line from the belly to the brain.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -915,7 +926,8 @@
      "think": "Why do people in many places eat dry foods such as rusk, khakhra or murukku with tea, buttermilk or chutney?",
      "context": "This is the last step of Dry or Wet. You say what your chew counts show about the biscuit and the carrot."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dry or Wet: what makes a bite ready to swallow?\": plain biscuits, raw carrot, knife, small bowl of drinking water, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1102,7 +1114,8 @@
      "think": "Milk is tiny droplets of fat hanging in water. What might stop those droplets from joining up?",
      "context": "This is the last step of the Oil and Soap Bottles. You say what your results show about soap, oil and water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Oil and Soap Bottles: what does bile do to fat?\": clear bottles or jars of the same size with tight lids, water, cooking oil, dish wash liquid, teaspoon, paper and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1254,7 +1267,8 @@
      "think": "Where else in your body is a large surface folded into a small space?",
      "context": "This is the last step of the Pleated Cloth Test. You say what your results show about flat and folded linings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pleated Cloth Test: does a folded lining soak up more?\": old cotton banian or T-shirt, scissors and a ruler, safety pins or clothes pegs, small steel bowls, teaspoon and a tumbler of water, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1349,7 +1363,8 @@
      "parent": "The food pipe is a tube of muscle. A ring of muscle tightens just behind the bite and pushes it on. The squeezing travels along the tube as a wave, called peristalsis. Your child will model it in Squeeze It Along.",
      "context": "This is the last step of the Head-Down Swallow. You say how a bite could reach the stomach with your head down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Head-Down Swallow: does food need to fall?\": ripe banana, bed, tumbler of water and a drinking straw. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1457,7 +1472,8 @@
      "think": "The longest part is the one where food is absorbed. Why might absorbing need so much length?",
      "context": "This is the last step of the Food Tube on the Floor. You add the time food spends in each part, and ask how the tube fits in a belly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Food Tube on the Floor: lay out 8 metres of wool\": wool or string in four colours if you have them, measuring tape or a ruler, scissors, four slips of paper and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1548,7 +1564,8 @@
      "parent": "In the real food pipe nothing travels along the outside. Each ring of muscle in the wall tightens in turn, and the ring ahead relaxes. In a grown-up the wave takes less than 10 seconds to cover 25 centimetres.",
      "context": "This is the last step of Squeeze It Along. You squeeze the lemon uphill, as the food pipe did in the Head-Down Swallow."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze It Along: a sleeve for a food pipe\": sleeve of an old full-sleeved shirt or T-shirt, lemon or a small ball that fits loosely in the sleeve, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1653,7 +1670,8 @@
      "think": "The skins travelled the whole tube and never crossed its wall. Were they ever inside your body?",
      "context": "This is day 3 of the Sweetcorn Clock. You work out how many hours the sweetcorn skins took to travel the food tube."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sweetcorn Clock: how long does the whole journey take?\": boiled sweetcorn kernels, notebook page and a pencil, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1755,7 +1773,8 @@
      "parent": "The real loops hang from a thin, fan-shaped sheet called the mesentery. The sheet joins every loop to the back wall of the belly. It also carries the blood vessels to the villi. Praise a clear account of what failed as much as a pass.",
      "context": "This is the last step of Six Metres in a Shoebox Lid. You improve your packing and compare it with the real belly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Six Metres in a Shoebox Lid: pack a small intestine\": 6 metres of thick wool or soft string, shoebox lid, sticky tape, pencil, sheet of paper and a little thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

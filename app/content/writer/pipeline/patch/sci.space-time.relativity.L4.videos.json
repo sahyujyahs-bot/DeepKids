@@ -1,0 +1,38 @@
+{
+ "unit": "sci.space-time.relativity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Einstein's twin paradox explained - Amber Stuver",
+    "channel": "TED-Ed",
+    "mins": 6,
+    "youtube": "h8GqaAp3cGs",
+    "why": "To see why a twin who travels fast can age more slowly than the twin who stays home."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "GPS and Relativity | How Time Dilation Affects GPS Accuracy",
+    "channel": "FlightInsight",
+    "mins": 7,
+    "youtube": "C6012z6NmUU",
+    "why": "To see how GPS clocks in space must be corrected for relativity to find your place."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Wormholes Explained - Breaking Spacetime",
+    "channel": "Kurzgesagt - In a Nutshell",
+    "mins": 8,
+    "youtube": "9P6rdqiybaw",
+    "why": "To see what wormholes could do in theory, and what the science says they cannot promise."
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "unit": "sci.mind.thinking-without-brains.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The question in this lesson is not new. Long before microscopes, thinkers sorted living beings by their senses. The Tolkappiyam, an old Tamil grammar, perhaps more than 1,500 years old, has a section that counts senses. Grass and trees know by touch. Snails add taste. Ants add smell. Crabs and bees add sight. Larger animals add hearing, and people add mind. Jain teachers went further. The Tattvartha Sutra says every living being has a soul with awareness, and that plants are beings with one sense, touch. Jains therefore take care not to harm plants more than they must. In Greece, Aristotle, about 350 BCE, gave plants only the powers to feed and grow, and kept sensing for animals and reasoning for people. His ladder shaped European science for about two thousand years."
+  }
+ ]
+}

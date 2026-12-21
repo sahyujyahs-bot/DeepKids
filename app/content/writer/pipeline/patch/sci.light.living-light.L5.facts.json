@@ -1,0 +1,37 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "For hundreds of years, sailors have written about nights when the whole sea turned white. It glowed evenly to the horizon, as if it were covered in snow. Most reports come from the north-west Indian Ocean, including the Arabian Sea, and from waters near Indonesia. For a long time, no scientist saw one. In 2021, Steven Miller and colleagues found one in satellite pictures taken at night, in 2019, south of Java. It covered close to 100,000 square kilometres, more than two and a half times Kerala, and it lasted for at least 45 nights. A ship's sample from a milky sea in 1985 held glowing bacteria on tiny algae. Researchers think that the bacteria shine when they are crowded together. But nobody has watched the start of one from above and below at the same time."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Fluorescence lifetime about a billionth of a second; phosphorescence lasting seconds to hours",
+    "Shimomura's 1960s work with Aequorea victoria and jellyfish collected at Friday Harbor; aequorin needing calcium; GFP chromophore made from three of the protein's own amino acids with oxygen; Chalfie 1994; Tsien's colours; 2008 Nobel Prize in Chemistry",
+    "Glowing zebrafish sold in the United States from the early 2000s (softened from 2003); legal status in different countries; the 2018 fungal pathway paper; the 2020 glowing tobacco paper; the glowing petunia on sale in 2024",
+    "Optical brighteners in detergents and paper; neel as a historic blue rinse",
+    "Chlorophyll fluorescence about one to two per cent of absorbed light; satellite readings since about 2014",
+    "Scorpions, flying squirrels (2019 study), platypus (2020 study), corals, sharks and more than a hundred fluorescent fish species; budgerigar study of 2002",
+    "Burglar alarm experiments with copepods; detaching glowing arm tips of squid; vampire squid mucus; glowing shrimp spit",
+    "Dragonfish red light and the 1998 study of a chlorophyll-derived pigment in the eye",
+    "Brazil fungus experiment 2015 (Stevani); glowing fungi in Meghalaya and the Konkan: reported in news and journals, re-check",
+    "Milky sea of 1985 with glowing bacteria on algae",
+    "Luciferin as an antioxidant: source now named as Rees and others 1998 from memory; check the reference",
+    "Aristotle, On the Soul, book 2, chapter 7; Che Yin story of the 4th century CE; te lapa in the Pacific; fishing families' use of the glow ('some say')",
+    "Bologna stone about 1602 and Vincenzo Casciarolo; radium dial painters of the 1920s, Grace Fryer, the 1928 settlement",
+    "Boyle 1668 on glowing wood and air; Stokes 1852 and the naming of fluorescence",
+    "Brihadaranyaka Upanishad 4.3, Dhammapada 387 and Suhrawardi's Hikmat al-Ishraq: paraphrase, no quoted wording",
+    "Home trial still needed: highlighter, crayon and glow sticker under blue, green and red phone light; a phone screen may charge the sticker only weakly, so keep the 60 second backup"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: 18 items. Confirmed by sources: Douglas Prasher (NPR, Science, The Scientist, Wikipedia): shuttle driver at a Toyota dealership in Huntsville, guest of Chalfie and Tsien at the ceremony, back in research from 2010; the 2019 milky sea south of Java: about 100,000 square kilometres, at least 45 nights (Scientific Reports 2021, NASA Earth Observatory). Corrected: the milky sea paper is in Scientific Reports, not PNAS; the 1928 radium case was settled, not won in court; zebrafish do not glow in the dark (they fluoresce); the burglar alarm paragraph rewritten; plankton size; Aristotle's examples; an unfinished source line replaced; phone-screen safety (no cupboard or closet for children). Softened: GloFish date, Radium Girls wording. Remaining items rest on standard references and are listed for a person to check."
+  }
+ ]
+}

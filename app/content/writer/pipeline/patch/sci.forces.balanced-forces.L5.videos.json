@@ -1,0 +1,27 @@
+{
+ "unit": "sci.forces.balanced-forces.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Force and Net Force",
+    "channel": "Likeable Science",
+    "mins": 2,
+    "youtube": "wnVL34Ck-Bw",
+    "why": "A short lesson adds several pushes and pulls on one object into a single net force."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Tensegrity Explained",
+    "channel": "Steve Mould",
+    "mins": 11,
+    "youtube": "0onncd0_0-o",
+    "why": "Steve Mould shows how sticks can float in a net of tight cables, held by balanced pulls and pushes."
+   }
+  }
+ ]
+}

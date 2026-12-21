@@ -79,13 +79,13 @@
    "term": "Rotation",
    "meaning": "A rotation is one whole spin of something around its own middle. One rotation of the Earth takes about 24 hours, which is one day.",
    "example": "A spinning top turns once round on the floor. The Earth does the same, once every 24 hours, so we get one day and one night.",
-   "art": "The Earth with a curved arrow around its tilted middle line."
+   "art": "The blue and green Earth in the middle, its tilted middle line drawn as a thin pole through it, with one curved arrow circling around that line; a small red top spinning beside it for comparison."
   },
   {
    "term": "Revolution",
    "meaning": "A revolution is one whole trip round something else. One revolution of the Earth round the Sun takes about 365 days, which is one year.",
    "example": "Think of a child walking once round a banyan tree. The Earth walks once round the Sun in about 365 days.",
-   "art": "The Sun in the middle with the Earth on a curved path around it."
+   "art": "A glowing yellow Sun in the centre of the picture and a small blue Earth on a big curved oval path round it, with an arrow along the path; the Earth much smaller than the Sun."
   },
   {
    "term": "Time zone",
@@ -118,7 +118,8 @@
      "explanation": "Time flows evenly by itself, whether anything changes or not. Clocks only try to keep up with it."
     }
    ],
-   "art": "Three thinkers sitting round a big sand timer: a Greek man in a robe, a Buddhist teacher in South Indian robes, and an English man in a wig."
+   "art": "Three thinkers sitting round a big sand timer: a Greek man in a robe, a Buddhist teacher in South Indian robes, and an English man in a wig.",
+   "tier": "req"
   },
   {
    "concept": "Before and after",
@@ -132,7 +133,8 @@
     "A caterpillar becomes a butterfly, never the other way round."
    ],
    "perspectives": [],
-   "art": "Four pictures in a row with arrows: soaking rice, a grinder, a bowl of risen batter, and a plate of idlis."
+   "art": "Four pictures in a row with arrows: soaking rice, a grinder, a bowl of risen batter, and a plate of idlis.",
+   "tier": "req"
   },
   {
    "concept": "What makes a clock",
@@ -147,7 +149,8 @@
     "The Earth spinning once gives us one day."
    ],
    "perspectives": [],
-   "art": "A row of clocks: a salt timer, a floating bowl, a pendulum clock, a wristwatch and the spinning Earth, each with a small arrow showing what moves."
+   "art": "A row of clocks: a salt timer, a floating bowl, a pendulum clock, a wristwatch and the spinning Earth, each with a small arrow showing what moves.",
+   "tier": "req"
   },
   {
    "concept": "Seconds, minutes, hours, days, months and years",
@@ -161,7 +164,8 @@
     "Every fourth year has one extra day, 29 February, to use up the extra quarter days."
    ],
    "perspectives": [],
-   "art": "The Earth spinning beside the Sun, the Moon going round it, and a clock face and a calendar page below."
+   "art": "The Earth spinning beside the Sun, the Moon going round it, and a clock face and a calendar page below.",
+   "tier": "rec"
   },
   {
    "concept": "Many calendars, one day",
@@ -175,7 +179,8 @@
     "The names of the weekdays come from the Sun, the Moon and five planets: Ravivar or Nyayiru is the Sun's day, Somavar or Thingal is the Moon's day."
    ],
    "perspectives": [],
-   "art": "A colourful Indian wall calendar page with big numbers, small Tamil numbers, Moon shapes and festival names."
+   "art": "A colourful Indian wall calendar page with big numbers, small Tamil numbers, Moon shapes and festival names.",
+   "tier": "rec"
   },
   {
    "concept": "A line or a wheel?",
@@ -201,7 +206,8 @@
      "explanation": "Small things repeat, like days and years. But the whole universe has a history that goes one way. It began about 13.8 billion years ago and has been changing ever since."
     }
    ],
-   "art": "On one side a long road with milestones going into the distance, and on the other a big turning wheel with seasons painted on its spokes."
+   "art": "On one side a long road with milestones going into the distance, and on the other a big turning wheel with seasons painted on its spokes.",
+   "tier": "rec"
   },
   {
    "concept": "Who else keeps time?",
@@ -214,7 +220,8 @@
     "Jasmine buds open in the evening."
    ],
    "perspectives": [],
-   "art": "Bean plants lifting their leaves at dawn beside a window, with a crow on the ledge and a sleeping child inside."
+   "art": "Bean plants lifting their leaves at dawn beside a window, with a crow on the ledge and a sleeping child inside.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -324,7 +331,7 @@
   ],
   "art": [
    "Two children in a dark flat during a power cut, one making a shadow bird on the wall with a torch while rain streams down the window.",
-   "A grandmother in a cotton sari holding a paper cone over a steel tumbler, with a thin stream of salt running into it.",
+   "PERSON: a grandmother in a cotton sari sits holding a paper cone above a steel tumbler on a table, a thin stream of white salt running from the cone's tip into the tumbler, simple home scene.",
    "A girl showing her little brother how to fill a paper cone with one full spoon of salt, with a wall calendar behind them."
   ]
  },
@@ -495,23 +502,43 @@
       },
       {
        "f": "Brushing your teeth well",
-       "b": "Minutes: about 2 minutes."
+       "b": "Minutes: about 2 minutes.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Boiling an egg",
-       "b": "Minutes: about 10 minutes."
+       "b": "Minutes: about 10 minutes.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A night's sleep for a child of 7",
-       "b": "Hours or days: about 9 to 12 hours."
+       "b": "Hours or days: about 9 to 12 hours.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warm milk setting into curd",
-       "b": "Hours or days: several hours, often overnight."
+       "b": "Hours or days: several hours, often overnight.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong seeds sprouting in a wet cloth",
-       "b": "Hours or days: about one to two days."
+       "b": "Hours or days: about one to two days.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon going from full moon to the next full moon",
@@ -539,7 +566,11 @@
       },
       {
        "f": "Rice cooking in a pressure cooker",
-       "b": "Minutes: about 10 to 20 minutes."
+       "b": "Minutes: about 10 to 20 minutes.",
+       "img": {
+        "src": "media/cards/time-L2-g2-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -813,7 +844,8 @@
      "think": "What other steady changes could you use as a clock?",
      "parent": "Sand and salt grains run out at nearly the same speed, however much is left above them. Water is different: it runs out more slowly as the bottle empties. That is why sand timers were so useful."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salt Timer: does each spoonful take the same time?\": sheet of notebook paper or newspaper, sticky tape or a hairpin, scissors, steel tumbler or a glass, dry table salt, big spoon, phone with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -955,7 +987,8 @@
      "think": "If you faced the other way, would your cards still go the same way?",
      "parent": "A person who lays out time the way they read turns the cards with their body. A person who lays out time from east to west keeps the cards pointing the same way on the compass, even after turning to face another way."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Does Time Go? The banana card test with your family\": 4 small squares of paper, pencil or crayons, table or a clear patch of floor, 3 or more people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1037,7 +1070,8 @@
      ],
      "parent": "There is no single right answer. Many grown-ups find this hard too. Tell your child that people have argued about it for thousands of years."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Time Clues: what shows that time has passed?\": ice cube on a steel plate, photo of your child as a baby. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1101,7 +1135,8 @@
      ],
      "parent": "Some orders are fixed, because one thing causes or needs the other. Some are only habits. Both are kinds of before and after."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"First, Next, Then, Last: put your morning in four boxes\": sheet of paper folded into four boxes, crayons, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1167,7 +1202,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Dates Does Today Have? The wall calendar hunt\": wall calendar, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1231,7 +1267,8 @@
      ],
      "parent": "Both pictures are true of something. Let your child choose one and give a reason."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Line or Wheel? Lay out your week two ways\": seven small scraps of paper, pencil or crayon, steel plate or a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1291,7 +1328,8 @@
      ],
      "parent": "India's official time is kept by atomic clocks at the National Physical Laboratory in New Delhi. Phones get their time from that kind of clock, through the network."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clock Hunt: do all the clocks at home agree?\": every clock in the flat: wall clock, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1417,7 +1455,8 @@
      "parent": "The chain counted days. Each loop stood for one day, which is one spin of the Earth. So the chain counted time in days, in the same way that the salt timer counted time in spoons of salt.",
      "think": "Could you make a chain for a whole year? How many loops would it need?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Paper-Chain Countdown to a day you are waiting for\": strips of old newspaper or coloured paper, glue or sticky tape, calendar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1508,7 +1547,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fair-Turn Timer: make a salt timer that lasts one minute\": paper cone with a small hole, dry table salt, big spoon, tumbler, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

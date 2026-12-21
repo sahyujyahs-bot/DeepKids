@@ -1,0 +1,15 @@
+{
+ "unit": "sci.classification.keys-and-kingdoms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In 2016 a team that compared giraffe DNA proposed four species, not one. Conservation lists counted one species until 2025. Then the giraffe specialists of the IUCN, the main world conservation group, recognised four."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "She writes that names are the way people build a relationship with the living world. She also notes that some people stop exploring who a being is once a scientific label is attached. Learning a plant's name begins a relationship. It does not complete one."
+  }
+ ]
+}

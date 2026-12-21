@@ -1,0 +1,52 @@
+{
+ "unit": "sci.forces.balanced-forces.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "What holds up the Himalaya? In the 1840s and 1850s surveyors of the Great Trigonometrical Survey of India hung plumb lines near the mountains. A plumb line is a weight on a string, used to mark 'straight down'. The huge mass of the mountains should have pulled the weight a little towards them. It did so, but by only about a third as much as expected. In 1855 John Henry Pratt, a clergyman in Calcutta, and George Airy, an astronomer in England, each offered an explanation. Airy said the mountains have deep roots of light rock, like an iceberg that is mostly under water. Pratt said the rock under mountains is less dense. Later studies of earthquake waves found that the crust under the Himalaya is about 70 kilometres thick, twice the usual. The mountains are held up by a balance, as a boat is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "What holds up the Himalaya? In the 1850s surveyors of the Great Trigonometrical Survey of India hung plumb lines near the mountains. A plumb line is a weight on a string, used to mark 'straight down'. The huge mass of the mountains should have pulled the weight a little towards them. It did so, but by far less than expected, about a third as much or less. In 1855 John Henry Pratt, a clergyman in Calcutta, and George Airy, an astronomer in England, each offered an explanation. Airy said the mountains have deep roots of light rock, like an iceberg that is mostly under water. Pratt said the rock under mountains is less dense. Later studies of earthquake waves found that the crust under the Himalaya is about 70 kilometres thick, twice the usual. The mountains are held up by a balance, as a boat is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.art",
+   "value": "A firm plant cell with arrows pushing out on the cell wall and arrows pulling in, beside a child standing with eyes shut and a small wobbly line showing sway above the head."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.meaning",
+   "value": "The push of water inside a plant cell against the cell wall."
+  },
+  {
+   "op": "set",
+   "path": "terms.29.meaning",
+   "value": "To droop, when a plant loses water and the cells are no longer firm."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A home trial of the Sharing Bands test: with ordinary thin rubber bands and a 60 to 70 gram pouch, the extra stretch should be a centimetre or more and the two band lengths should add to about the same in every row (check with two kinds of band). Nine ten-rupee coins should weigh about 70 grams (check your coins).",
+    "The pencil-tray card-on-cup activity: the card should stay on a plastic tumbler filled to the brim (a wet rim helps).",
+    "The Himalaya plumb-line figures: Pratt's 1855 paper gives 15.885 and 5.236 seconds of arc for the difference between Kaliana and Kalianpur; another source gives 27.8 for the calculated value at one station, so the lesson says only 'far less than expected'. The crust under the Himalaya about 70 kilometres thick.",
+    "Guericke's public demonstrations in 1654 and 1657; Torricelli's barometer in 1643 or 1644; Navier 1826; Bernoulli 1717; d'Alembert 1743; Varignon 1687; Hooke 1675 (first published as a puzzle of letters).",
+    "Gol Gumbaz finished in 1656 with an inner dome diameter of about 38 metres; Kurilpa Bridge opened in 2009; Snelson 1948 and Fuller's name tensegrity (from reference knowledge).",
+    "Sophie Germain's prize of 1816; David Brewster and strained glass about 1815 to 1816; a bent clear plastic ruler seen through polarising sunglasses in front of a screen shows coloured bands (depends on the ruler).",
+    "Cavendish 1798 and Michell; Einstein 1917, Lemaitre 1927, Hubble 1929, Eddington 1930, dark energy 1998; Aditya-L1 reaching its orbit on 6 January 2024 and Nigar Shaji as project director (from reference knowledge).",
+    "Samkhya Karika verses 12 and 13 and the date about the 4th to 5th century CE; Tao Te Ching chapter 42; Tirukkural 118 (wording paraphrased).",
+    "The living root bridge details in the story (areca trunks as guides, bridges lasting many generations, 'Kong' as a respectful Khasi word); how much a root thickens when pulled is little studied.",
+    "Turgor pressure in leaf cells compared with a car tyre; flamingos standing with little muscle effort (Chang and Ting 2017); the India Meteorological Department's use of the Coriolis force; a standing person with eyes shut swaying by a centimetre or two.",
+    "Water pressure of about 1,000 newtons per square centimetre at 1 kilometre depth; air pressure halving about every 5.5 kilometres and a third at the top of Everest."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: 31 items were checked. 1 was checked against web sources (Pratt's 1855 plumb-line figures) and 9 by arithmetic and program. 7 were corrected or softened (Hooke's rule as a puzzle of letters, Navier as one of the first methods, the plumb-line survey years and 'a third', turgor pressure, flamingo 'hours', sway size, the tree that 'knows' in the story). 3 'it' wordings for plant cells were changed. The rest come from reference knowledge and are listed above for a person to check."
+  }
+ ]
+}

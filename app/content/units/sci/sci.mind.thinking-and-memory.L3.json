@@ -131,7 +131,8 @@
      "explanation": "In 1999 Simons and Chabris asked people to watch a short film of players passing basketballs and count the passes made by one team. Partway through, a person in a gorilla suit walks into the middle, thumps their chest and walks off, and about half the viewers did not notice the gorilla at all. The result has been repeated many times and shows that attention is limited. It matters for road safety, because drivers busy with phones can miss people crossing."
     }
    ],
-   "art": "A child crossing a lane carefully, with dotted lines from her eyes and ears to her head, and from her head down to her legs."
+   "art": "A child crossing a lane carefully, with dotted lines from her eyes and ears to her head, and from her head down to her legs.",
+   "tier": "req"
   },
   {
    "concept": "Neurons: how the brain sends messages",
@@ -145,7 +146,8 @@
     "The longest neurons in your body run from the bottom of your back to your toes."
    ],
    "perspectives": [],
-   "art": "A web of neurons, each with a round middle, branches and a tail, joined to each other by tiny glowing gaps."
+   "art": "A web of neurons, each with a round middle, branches and a tail, joined to each other by tiny glowing gaps.",
+   "tier": "req"
   },
   {
    "concept": "How a memory is made",
@@ -159,7 +161,8 @@
     "You can still swim after a whole year without swimming, because skill memories last a long time."
    ],
    "perspectives": [],
-   "art": "Three steps drawn left to right: a child noticing a bright kite, the kite small inside a bubble, then the kite linked by lines to a rooftop and a festival in a bigger bubble."
+   "art": "Three steps drawn left to right: a child noticing a bright kite, the kite small inside a bubble, then the kite linked by lines to a rooftop and a festival in a bigger bubble.",
+   "tier": "req"
   },
   {
    "concept": "How practice changes the brain",
@@ -173,7 +176,8 @@
     "Practising a little every day works better than practising for a long time on one day."
    ],
    "perspectives": [],
-   "art": "Two drawings of the same path between two dots: on the left a faint dotted line labelled 'first try', on the right a thick bold line labelled 'after practice'."
+   "art": "Two drawings of the same path between two dots: on the left a faint dotted line labelled 'first try', on the right a thick bold line labelled 'after practice'.",
+   "tier": "rec"
   },
   {
    "concept": "Why we forget, and what helps us remember",
@@ -187,7 +191,8 @@
     "Trying to say a poem without looking, then checking, works better than reading it again and again."
    ],
    "perspectives": [],
-   "art": "A line that falls steeply then flattens, drawn as a slide in a park, with a child sliding down it, and a small ladder labelled 'recall again' going back up."
+   "art": "A line that falls steeply then flattens, drawn as a slide in a park, with a child sliding down it, and a small ladder labelled 'recall again' going back up.",
+   "tier": "rec"
   },
   {
    "concept": "Who else learns and remembers?",
@@ -201,7 +206,8 @@
     "Slime moulds, which are single-celled, find the shortest way through a maze to their food, and leave a trail that shows where they have already been."
    ],
    "perspectives": [],
-   "art": "A honeybee on a blue flower, a touch-me-not plant with half their leaves folded, and a girl writing in a notebook, side by side."
+   "art": "A honeybee on a blue flower, a touch-me-not plant with half their leaves folded, and a girl writing in a notebook, side by side.",
+   "tier": "rec"
   },
   {
    "concept": "Where is a memory kept?",
@@ -226,7 +232,8 @@
      "explanation": "Awareness comes first, and everything else rests on it. Memory is awareness holding on to what it has experienced. The brain is the way this happens in a human body."
     }
    ],
-   "art": "A girl lying on a mat looking up, with soft lines going from her head out to small pictures of a festival, a grandmother and a kite."
+   "art": "A girl lying on a mat looking up, with soft lines going from her head out to small pictures of a festival, a grandmother and a kite.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -366,9 +373,9 @@
    "At the end, Kavya taught Arjun only one corner on his first day. Why?"
   ],
   "art": [
-   "A grandmother in a cotton saree bending over a white looping kolam on the landing outside a flat door, at dawn, with a steel bowl of rice flour.",
+   "PERSON: A grandmother in a cotton saree bending over a white looping kolam on a landing outside a flat door at dawn, a steel bowl of rice flour beside her. Warm early light, simple.",
    "A girl's tangled kolam line running into the dots, and a small boy in a banian laughing beside it.",
-   "A chart stuck on a fridge with a magnet, showing the minutes going down day by day.",
+   "A paper chart stuck on a fridge door with a magnet, showing a column of numbers for minutes going down day by day. Simple kitchen, bright, close view. No people.",
    "The girl drawing a neat kolam while chatting to a neighbour, and her brother sitting on the step with the flour bowl."
   ]
  },
@@ -839,7 +846,8 @@
      "art": "The girl the next morning at breakfast, counting words on her fingers, while a grown-up ticks a list.",
      "caption": "3. The next day, say all the words you remember."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Story Trick: does a story help you remember a list?\": two word lists on this card, phone stopwatch or a clock with a seconds hand, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1011,7 +1019,8 @@
      "art": "A line graph on squared paper sloping down from left to right.",
      "caption": "3. After three days, draw a graph of your times."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Other Hand: does practice make it easier?\": printed or hand-drawn sheet with eleven rows of ten boxes, one pencil, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1111,7 +1120,8 @@
      "art": "Two bars on a chart, a short one labelled jumble and a tall one labelled words.",
      "caption": "3. Compare your scores."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Letters or Words: how much can you hold at once?\": letter sets on this card. Set 1 jumble: N U P G S O C E P D N U. Set 1 words: DOG SUN CUP PEN. Set 2 jumble: U T N B C A E T S B T A. Set 2 words: CAT BUS NET BAT, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1173,7 +1183,8 @@
      "art": "A notebook page with three columns headed easy, hard and impossible.",
      "caption": "2. Sort the answers into three columns."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yesterday's Breakfast: what does your memory keep?\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1241,7 +1252,8 @@
      "art": "A cloth bag with a one-litre water bottle and a small bottle inside, held up by a girl.",
      "caption": "2. Lift a bag as heavy as a grown-up's brain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Brain in Your Hands: how big and how heavy?\": one-litre plastic water bottle, small bottle of water, cloth bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1309,7 +1321,8 @@
      "art": "Two dough neurons with a tiny gap between a tail and a branch, and a few rava grains in the gap.",
      "caption": "2. Leave a gap. The grains are the message crossing it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Neuron from Dough\": lump of atta dough the size of an orange, pinch of rava or rice grains, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1384,7 +1397,8 @@
      "art": "A spoon tapping the edge of the plate, with one faint line and one deep clear line.",
      "caption": "2. Tap the plate. Which line lasts?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Path in the Flour: a model of practice\": deep steel plate or a steel tray with a rim, steel spoon, sheet of newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1453,7 +1467,8 @@
      "art": "A cartoon elephant stuck in a front door, and a whistling pressure cooker on a shoe rack.",
      "caption": "2. Picture each thing doing something silly in its place."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Memory Walk Through Your Home\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1526,7 +1541,8 @@
      "art": "The girl pointing to a blue crayon and saying 82, with a tick on a notebook page.",
      "caption": "2. See the colour again. Say its number."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colour and Number Pairs: Mary Calkins' test\": 8 crayons, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -1608,7 +1624,8 @@
      ],
      "parent": "The model leaves things out. A real neuron carries the message as a tiny electrical signal along its length, and a chemical crosses the synapse to the next neuron."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Neuron Squeeze: pass a message down a line\": at least 3 people, phone timer that shows seconds, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1723,7 +1740,8 @@
      "art": "A line graph rising from day 1 to day 7.",
      "caption": "3. On day 7, draw a graph of your numbers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My 7-Day Practice Diary\": notebook, phone stopwatch, whatever your skill needs: rice flour. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1803,7 +1821,8 @@
      "art": "A cardboard strip with seven days written on it and a clothes peg clipped on one day.",
      "caption": "2. Build a reminder that shows if today is done."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Help Thatha Remember\": cardboard from a box, paper and coloured pens, clothes pegs or paper clips, cello tape, empty matchbox or small box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1876,7 +1895,8 @@
      "art": "Five circles labelled shelf, fridge, vegetables, fruit and cleaning, each with four small drawings inside.",
      "caption": "2. Use a trick, like grouping, to remember it until tomorrow."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Twenty Things Tomorrow\": list. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

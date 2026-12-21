@@ -1,0 +1,25 @@
+{
+ "unit": "sci.mind.brain-habits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "They describe the networks as taking turns, with the default network quieter during a demanding task. It is livelier at other times."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Beep and Check test, your mind is often away more when you copy words you know by heart. It is away less when you copy them in a new way. Nobody sent it away. Part of you was copying, and another part was making thoughts of its own. So some of your thoughts arrive without being chosen, and you only find them by noticing."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.p",
+   "value": "An imagined organ is 4 percent of body weight and uses 12 percent of the fuel. How many times more fuel per part than average?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "A brain network is a group of brain areas, joined by nerve fibres, that tend to be active together. Example: the areas that light up together when you read a hard sentence."
+  }
+ ]
+}

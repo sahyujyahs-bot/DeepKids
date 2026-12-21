@@ -1,0 +1,169 @@
+{
+ "unit": "sci.planet-earth.volcanoes-and-earthquakes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "Why does the ground shake in an earthquake?",
+     "opts": [
+      "The Moon pulls the rock apart",
+      "Wind pushes on the mountains",
+      "Rock that was stuck and bending suddenly slips",
+      "A volcano always erupts first"
+     ],
+     "a": 2,
+     "why": "Plates keep moving, so the rock near a fault bends. When the grip fails, the two sides jump past each other and the stored energy spreads out as shaking.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Earthquake A is magnitude 6 and earthquake B is magnitude 8. About how much more energy does B release?",
+     "opts": [
+      "About 1,000 times",
+      "About 2 times",
+      "About 10 times",
+      "Roughly 100 times"
+     ],
+     "a": 0,
+     "why": "Each step up is about 32 times the energy. Two steps are 32 times 32, about 1,000.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "For each step down in magnitude, there are roughly...",
+     "opts": [
+      "the same number of quakes",
+      "half as many quakes",
+      "100 times fewer quakes",
+      "10 times more quakes"
+     ],
+     "a": 3,
+     "why": "This is the Gutenberg-Richter pattern.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What happens to aftershocks over time?",
+     "opts": [
+      "They grow stronger",
+      "They fade slowly",
+      "They stop at once",
+      "They repeat every hour"
+     ],
+     "a": 1,
+     "why": "Omori's law says they fade roughly as one over time.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What does liquefaction need?",
+     "opts": [
+      "Dry, hard rock",
+      "Only heavy rain",
+      "Loose sand with water in the gaps, and shaking",
+      "A volcano close by"
+     ],
+     "a": 2,
+     "why": "All three must come together.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "What is resonance?",
+     "opts": [
+      "Swaying that grows when pushed in time",
+      "A kind of rock",
+      "A quake far away",
+      "A wave in the sea"
+     ],
+     "a": 0,
+     "why": "Pushes in time with the sway make it grow.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Where should you go if the sea suddenly pulls far back from the beach?",
+     "opts": [
+      "Down to the beach to look",
+      "Into a boat",
+      "Out on the bare sea floor",
+      "Away from the beach to higher ground"
+     ],
+     "a": 3,
+     "why": "A sea pulling back can be a sign that a tsunami is coming. India's NDMA advises leaving the beach at once for higher ground.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What three steps does India's NDMA teach for when the ground shakes?",
+     "opts": [
+      "Run, shout and jump",
+      "Drop, cover and hold on",
+      "Wait, look and call",
+      "Stand, stretch and watch"
+     ],
+     "a": 1,
+     "why": "Drop to your hands and knees, cover your head and neck under sturdy cover, and hold on until the shaking stops.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these can scientists do today?",
+     "opts": [
+      "Send a warning seconds after a quake begins",
+      "Name the day of the next earthquake in a town",
+      "Say where an earthquake will strike next Tuesday",
+      "Find a sign that works every time"
+     ],
+     "a": 0,
+     "why": "Nobody can predict the day of an earthquake. Instruments near a fault can catch the faster P wave and send a warning before the damaging S wave arrives.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What helped officials near Pinatubo believe the danger?",
+     "opts": [
+      "A rumour",
+      "A song",
+      "A film of real eruptions",
+      "A promise of money"
+     ],
+     "a": 2,
+     "why": "The Krafft film showed what eruptions do.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "What did Pinatubo's level 3 mean?",
+     "opts": [
+      "Eruption now",
+      "All clear",
+      "Eruption possible within a day",
+      "Eruption possible within two weeks"
+     ],
+     "a": 3,
+     "why": "Each level said how soon an eruption might come.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "What went wrong with the message before L'Aquila?",
+     "opts": [
+      "It was too frightening",
+      "It said small quakes were good news",
+      "It was never given",
+      "It named the day of the quake"
+     ],
+     "a": 1,
+     "why": "The calming message made some people feel safe.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

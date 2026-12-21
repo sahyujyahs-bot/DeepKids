@@ -1,0 +1,58 @@
+{
+ "unit": "sci.chemistry.acids-and-bases.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.concept",
+   "value": "The pH number counts hydrogen ions: each whole number lower means ten times more"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Colours say 'acid' or 'base'. A number can say how much. That number is called pH. The pH of a liquid tells how many hydrogen ions the liquid holds. The scale runs backwards: a lower pH means more hydrogen ions. Each whole number lower means 10 times more. Plain water at room temperature is pH 7. A liquid at pH 6 holds 10 times more hydrogen ions than water. A liquid at pH 5 holds 100 times more. Lemon juice is about pH 2, and vinegar about 2.5. Above 7 are the bases, where hydroxide ions outnumber hydrogen ions. Baking soda in water is about pH 8, and soapy water about 10. Søren Sørensen, a chemist in Denmark, invented the pH number in 1909."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "From lemon juice at pH 2 to plain water at pH 7 is five whole numbers. That is 10 × 10 × 10 × 10 × 10, or 1 lakh times fewer hydrogen ions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "Living cells use streams of protons to drive their power machines."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A buffer works best within about ____ whole pH number of the acid's own pH."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.why",
+   "value": "At the acid's own pH, half is acid and half is partner. Within one whole pH number of it, both are in good amounts."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "Each whole number of pH is a factor of 10. The pH differs by 2.87 − 1 = 1.87. 10 to the power 1.87 is about 74."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.why_maths",
+   "value": "Because pH is a power of ten, a tiny change in pH is a large change in hydrogen ions. That is why the body keeps blood pH so tightly."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "A quarter teaspoon is about 1.25 millilitres. Expect about 15 to 30 drops. Close the top of the straw with a finger to hold the liquid. Never suck liquid up with your mouth. Keep the same straw, the same angle and the same finger grip for all three cups, because drop size changes the count."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "How do you stop a cup of cabbage water from changing colour for a long time?",
+    "a": "Give it a good buffer, and a lot of patience."
+   }
+  }
+ ]
+}

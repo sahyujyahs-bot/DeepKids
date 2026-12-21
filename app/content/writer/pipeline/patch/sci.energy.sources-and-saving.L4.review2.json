@@ -1,0 +1,75 @@
+{
+ "unit": "sci.energy.sources-and-saving.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "A coal power station passes on only about a third of its heat as electricity, and a little more is lost in the wires. So each unit not used at home avoids burning about three units' worth of coal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Saving energy is good advice for a home that has plenty. Many homes do not. Energy use is very unequal. A person in the United States uses, on average, many times the electricity of a person in India. Inside India the gap is as wide. One home runs three air conditioners. Another has a single bulb and a fan, and cooks on firewood gathered by hand. A clinic without steady electricity cannot keep vaccines cold. A child without a light cannot study after dark. So the question for a country is larger than 'how do we use less?' It is also who has too little and who has more than they need. And which sources can close the gap without heating the Earth further?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.one_view",
+   "value": "The plant origin of coal is shown by the fossils inside it and by its chemistry, and is agreed. A small number of scientists once argued that oil formed deep in the Earth without life. The evidence is against this for nearly all known oil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "A gas stove gives far less smoke than a wood chulha for the same meal. So moving a kitchen to LPG or biogas protects the lungs of the cook."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.2.explanation",
+   "value": "Scientists, teachers, writers and local people argued that a planned dam would drown a rare rainforest. Among the writers was the poet Sugathakumari. The forest was home to lion-tailed macaques and many others. The project was dropped, and the forest became a national park in 1984."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "They point out that most of the extra carbon dioxide in the air came from the rich countries. Each person in India still uses far less energy than a person in Europe or North America. They argue that those who caused more should cut more and help pay."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The poet says the Sun is the inner self of every moving and unmoving thing. This lesson's science found a narrower fact that points the same way. Nearly every movement on Earth, from wind to a running child, is driven by energy that came from the Sun."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "The speaker greets and thanks, in turn, the waters, the plants, the winds, the thunder, the Sun as elder brother and the Moon as grandmother. After each, the people say that their minds are now one."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Measurements differ widely between rich and poor households, between countries and between kinds of use. It is also hard to know what people would have done without the better machine."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Set up the wheel in the bathroom. Stand two stacks of books on the floor, each about 25 centimetres tall and 12 centimetres apart. Wrap each stack in a plastic bag. Rest the pencil ends on the stacks. The wheel hangs between them, and the spoons must clear the floor and the books. Wrap a ring of masking tape 3 centimetres wide round the pencil, close to one stack, to make a small drum. Tie one end of the thread round the drum with a knot, and press tape over the knot. Bend a paper clip into a hook and tie it to the other end of the thread. Flick the wheel to check that it spins freely for at least 3 turns."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "With a grown-up, find six appliances, such as a fan, an LED bulb, an iron, a mixer, a television and a phone charger. Read the number with W beside it on each label. Write the name and the watts. Do not unplug or lift anything heavy. Some labels list 'power' or 'input'."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try a surprising change. Ask a grown-up to cut the top off a plastic bottle to make a funnel. Use it to aim the whole stream at the cups. Or lean the wheel so that water falls on the bowls near the edge, where they push hardest. Or hang the clips from a pulley made from a bottle cap. Try each three times and write the clips."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Uranium was made in stars that exploded or collided long before the Sun formed."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.ask.0.good.0",
+   "value": "Any guess with a reason, to check against the meter."
+  }
+ ]
+}

@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card says what a light source is.",
-   "art": "A dark room with three glowing things: a torch, a phone screen and a diya flame, and a firefly glowing outside the window."
+   "art": "A dark room with three glowing things: a torch, a phone screen and a diya flame, and a firefly glowing outside the window.",
+   "tier": "req"
   },
   {
    "concept": "Shiny things only send back light",
@@ -90,7 +91,8 @@
     }
    ],
    "context": "This card is about shiny things that look bright but make no light.",
-   "art": "Two pictures: a torch beam on a steel spoon, which shines, and the torch pointed away, with the spoon dark."
+   "art": "Two pictures: a torch beam on a steel spoon, which shines, and the torch pointed away, with the spoon dark.",
+   "tier": "req"
   },
   {
    "concept": "A lamp makes light only while it is working",
@@ -113,7 +115,8 @@
     }
    ],
    "context": "This card says why a lamp stops shining.",
-   "art": "A torch drawn twice: switched on with a bright beam, and switched off with the room dark, and two cells beside it."
+   "art": "A torch drawn twice: switched on with a bright beam, and switched off with the room dark, and two cells beside it.",
+   "tier": "rec"
   },
   {
    "concept": "The Sun is a star, and our biggest light source",
@@ -136,7 +139,8 @@
     }
    ],
    "context": "This card is about the Sun, the light source we need most.",
-   "art": "A huge glowing Sun and the small round Earth far away, with one side of the Earth lit and the other side dark."
+   "art": "A huge glowing Sun and the small round Earth far away, with one side of the Earth lit and the other side dark.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -415,7 +419,8 @@
       "why": "The torch is a light source: it makes its own light. The spoon makes no light. You can see the spoon only when the torch shines on it."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light Maker or Not? The dark room test\": torch that works, phone or tablet whose screen can be switched on, shiny steel spoon or steel tumbler, small mirror, shiny bangle, sheet of white paper, basket or a tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -542,7 +547,8 @@
       "why": "Both are light sources, but a torch makes much more light than a phone screen and sends it forward in a beam. So the torch lights the far toy best."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Light Shows the Far Wall?\": drawing with bright colours, torch, phone with its screen switched on, extra. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -618,7 +624,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow the Light Home\": nothing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -686,7 +693,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Little Lights Hunt at night\": nothing, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -797,7 +805,8 @@
       "why": "A diya makes light only while it has oil to burn. When the oil is gone, the flame goes out."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Diya Up Close\": clay or brass diya with oil and a cotton wick, matchbox. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -830,15 +839,27 @@
       },
       {
        "f": "A torch, switched on",
-       "b": "LIGHT SOURCE. It makes light while its cells send electricity."
+       "b": "LIGHT SOURCE. It makes light while its cells send electricity.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torch, switched off",
-       "b": "NOT NOW. A switched-off torch makes no light."
+       "b": "NOT NOW. A switched-off torch makes no light.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tube light, switched on",
-       "b": "LIGHT SOURCE. It makes light while electricity flows."
+       "b": "LIGHT SOURCE. It makes light while electricity flows.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firefly at night",
@@ -850,39 +871,75 @@
       },
       {
        "f": "Lightning in a storm",
-       "b": "LIGHT SOURCE. Lightning is a giant spark that makes light."
+       "b": "LIGHT SOURCE. Lightning is a giant spark that makes light.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone screen, switched on",
-       "b": "LIGHT SOURCE. The screen makes its own light."
+       "b": "LIGHT SOURCE. The screen makes its own light.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A campfire",
-       "b": "LIGHT SOURCE. Burning wood makes light and heat."
+       "b": "LIGHT SOURCE. Burning wood makes light and heat.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "NOT A LIGHT SOURCE. It only shines when light falls on it."
+       "b": "NOT A LIGHT SOURCE. It only shines when light falls on it.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mirror",
-       "b": "NOT A LIGHT SOURCE. It only sends back light from somewhere else."
+       "b": "NOT A LIGHT SOURCE. It only sends back light from somewhere else.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shiny gold bangle",
-       "b": "NOT A LIGHT SOURCE. In the dark, you cannot see it."
+       "b": "NOT A LIGHT SOURCE. In the dark, you cannot see it.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A white page of a book",
-       "b": "NOT A LIGHT SOURCE. You need a light to read it."
+       "b": "NOT A LIGHT SOURCE. You need a light to read it.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An unlit candle",
-       "b": "NOT NOW. It will make light only when it is lit."
+       "b": "NOT NOW. It will make light only when it is lit.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of water",
-       "b": "NOT A LIGHT SOURCE. Light can pass through it, but it makes none."
+       "b": "NOT A LIGHT SOURCE. Light can pass through it, but it makes none.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A star in the night sky",
@@ -963,11 +1020,19 @@
      "items": [
       {
        "f": "Torch on! Open both hands wide.",
-       "b": "Light is coming out."
+       "b": "Light is coming out.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Torch off! Close both hands into fists.",
-       "b": "The light stops at once."
+       "b": "The light stops at once.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The diya is lit! Wave your fingers up like a flame.",
@@ -975,7 +1040,11 @@
       },
       {
        "f": "Blow out the diya! Blow, then make fists.",
-       "b": "The light is gone."
+       "b": "The light is gone.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun rises! Stand tall and make a big circle with your arms.",
@@ -983,7 +1052,11 @@
       },
       {
        "f": "Night time! Turn your back.",
-       "b": "The Sun still shines on the other side of the Earth."
+       "b": "The Sun still shines on the other side of the Earth.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firefly flashes! Open and close one hand, quick as a blink.",
@@ -991,15 +1064,27 @@
       },
       {
        "f": "Power cut! Freeze with your fists closed.",
-       "b": "Every tube light goes dark."
+       "b": "Every tube light goes dark.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The power is back! Open your hands wide.",
-       "b": "The tube lights make new light again."
+       "b": "The tube lights make new light again.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon! Stand still.",
-       "b": "A spoon makes no light. You can see it only when light from somewhere else falls on it."
+       "b": "A spoon makes no light. You can see it only when light from somewhere else falls on it.",
+       "img": {
+        "src": "media/cards/light-sources-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1173,7 +1258,8 @@
       "why": "The spots are torch light coming through the holes. With the torch off, no light is made, so all the spots vanish at once."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper-Cup Star Lantern\": paper cup that fits over the lit end of your torch, pencil with a sharp point, ball of atta dough or modelling clay, crayons or sketch pens, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1264,7 +1350,8 @@
       "why": "A steel plate is not a light source. It can only send back light that falls on it. In the dark, with no torch, it has no light to send."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read in the Power Cut\": picture book, torch, phone, steel plate, mirror, white sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

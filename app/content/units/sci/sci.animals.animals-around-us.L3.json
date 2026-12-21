@@ -141,7 +141,7 @@
    "term": "Tally",
    "meaning": "A quick way to count by drawing a line for each thing. Every fifth line crosses the other four.",
    "example": "Each time a pigeon lands, you draw one line.",
-   "art": "Tally marks in groups of five next to a little pigeon drawing."
+   "art": "A notebook page with tally marks in groups of five, four upright lines crossed by one slanting line, next to a small drawn grey pigeon. Label the marks: tally. Clean notebook style."
   },
   {
    "term": "Thermometer",
@@ -153,7 +153,7 @@
    "term": "Measuring cylinder",
    "meaning": "A clear tube with lines up its side that shows how much water is in it.",
    "example": "You pour the water from a bird bowl into a measuring cylinder to see how much is left.",
-   "art": "A tall clear tube with lines and numbers up its side, half full of water."
+   "art": "A tall clear measuring cylinder standing upright, with printed lines and numbers up its side, filled halfway with blue water. A small label at the water level: how much is left. A steel bird bowl beside it."
   }
  ],
  "explanations": [
@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A crow shown at three times on a clock face: calling at dawn, panting in the noon shade, flying to a big tree at sunset.",
-   "context": "This card explains the first big idea of this lesson: animals have habits, things they do again and again."
+   "context": "This card explains the first big idea of this lesson: animals have habits, things they do again and again.",
+   "tier": "req"
   },
   {
    "concept": "Day animals, night animals and dawn-and-dusk animals",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A circle split into day and night: a squirrel and a crow on the day side, a gecko and a bat on the night side, mosquitoes at the dusk line.",
-   "context": "This card is about when animals are busy. Some animals work in the day, some at night and some at dawn and dusk."
+   "context": "This card is about when animals are busy. Some animals work in the day, some at night and some at dawn and dusk.",
+   "tier": "req"
   },
   {
    "concept": "Body clocks",
@@ -197,7 +199,11 @@
    ],
    "perspectives": [],
    "art": "A zoom-in from a sleeping fruit fly into one of their cells, where a tiny clock face is drawn inside.",
-   "context": "This card goes deeper. It explains how an animal keeps track of the time of day, even without a watch."
+   "context": "This card goes deeper. It explains how an animal keeps track of the time of day, even without a watch.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Keeping clean is a habit too",
@@ -211,7 +217,11 @@
    ],
    "perspectives": [],
    "art": "Two monkeys on a wall, one picking through the other's fur, and a crow on a branch running a feather through her beak.",
-   "context": "This card shows how monkeys and birds keep clean, and compares it with our own habits."
+   "context": "This card shows how monkeys and birds keep clean, and compares it with our own habits.",
+   "tier": "opt",
+   "quiz": [
+    20
+   ]
   },
   {
    "concept": "What animal homes are for",
@@ -225,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a crow nest with chicks, the same nest empty with a crow sleeping on a nearby branch, a tiger lying in tall grass.",
-   "context": "This card explains why animals have homes, and corrects a common mistake about birds and their nests."
+   "context": "This card explains why animals have homes, and corrects a common mistake about birds and their nests.",
+   "tier": "req"
   },
   {
    "concept": "Kinds of animal homes",
@@ -239,7 +250,8 @@
    ],
    "perspectives": [],
    "art": "A grid of six homes: a weaver nest, a tailorbird's stitched leaves, a honeycomb, a termite mound, a spider web and an owl in a tree hollow.",
-   "context": "This card shows the many ways animals make homes, from weaving and stitching to digging and spinning."
+   "context": "This card shows the many ways animals make homes, from weaving and stitching to digging and spinning.",
+   "tier": "req"
   },
   {
    "concept": "Homes that control heat: the termite mound",
@@ -252,7 +264,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away termite mound with red arrows of air going up the thin outer walls in the sun, and blue arrows going the other way under a night sky.",
-   "context": "This card looks closely at one animal home. It shows how the change from hot day to cool night moves fresh air through a termite mound in India."
+   "context": "This card looks closely at one animal home. It shows how the change from hot day to cool night moves fresh air through a termite mound in India.",
+   "tier": "opt"
   },
   {
    "concept": "Animals on, around and under plants",
@@ -266,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A tulsi plant in a pot with a caterpillar on a leaf, a bee at the flower, and an earthworm and ants in the soil below.",
-   "context": "This card shows that animals live on, around and under plants, including in the soil."
+   "context": "This card shows that animals live on, around and under plants, including in the soil.",
+   "tier": "req"
   },
   {
    "concept": "How animals use a tree",
@@ -280,7 +294,8 @@
    ],
    "perspectives": [],
    "art": "A big tree with a bird eating fruit, a nest in the fork, a squirrel hiding among the leaves and a caterpillar on a leaf.",
-   "context": "This card shows four ways that animals use a tree: food, nests, hiding and rest."
+   "context": "This card shows four ways that animals use a tree: food, nests, hiding and rest.",
+   "tier": "rec"
   },
   {
    "concept": "Why so many animals live near people",
@@ -295,7 +310,8 @@
    ],
    "perspectives": [],
    "art": "A busy Indian market street from above: kites in the sky, a cow at a vegetable stall, crows on the wires and a rat by a drain.",
-   "context": "This card explains why towns and villages are full of animals, not just forests."
+   "context": "This card explains why towns and villages are full of animals, not just forests.",
+   "tier": "rec"
   },
   {
    "concept": "Animals and plants that come into our homes",
@@ -308,7 +324,8 @@
    ],
    "perspectives": [],
    "art": "A child carrying a spider out of the house under a cup, with a card slid underneath.",
-   "context": "This card says what to do when animals and plants come into our homes without being asked: answer with care."
+   "context": "This card says what to do when animals and plants come into our homes without being asked: answer with care.",
+   "tier": "opt"
   },
   {
    "concept": "Animals of towns, villages and forests in India",
@@ -324,7 +341,13 @@
    ],
    "perspectives": [],
    "art": "A wide map-like picture of India in three bands: a town with crows and dogs, a village with egrets and cows, a forest with a tiger and hornbills, and a leopard walking between them.",
-   "context": "This card is a tour of the animals you can meet in Indian towns, villages and forests."
+   "context": "This card is a tour of the animals you can meet in Indian towns, villages and forests.",
+   "tier": "opt",
+   "quiz": [
+    6,
+    22,
+    23
+   ]
   },
   {
    "concept": "Watching an animal like a scientist",
@@ -340,7 +363,8 @@
    ],
    "perspectives": [],
    "art": "A child's notebook open on a windowsill, with a table of times and little drawings of a pigeon, and the real pigeon outside.",
-   "context": "This card explains how to watch an animal for a week, the way real scientists do."
+   "context": "This card explains how to watch an animal for a week, the way real scientists do.",
+   "tier": "rec"
   },
   {
    "concept": "Why some animals travel far: migration",
@@ -361,8 +385,12 @@
      "explanation": "Birds may sense magnetism with tiny bits of iron in their bodies, perhaps in the beak or the ear. Some early studies of this did not hold up. So scientists keep testing this idea."
     }
    ],
-   "art": "A line of geese flying over the Himalayas at night, with faint magnetic field lines and stars drawn in the sky.",
-   "context": "This card is about animals that travel far every year, and the open question of how they find their way."
+   "art": "A line of bar-headed geese flying across a dark sky above jagged white Himalayan peaks at night, faint curved magnetic field lines drawn around the Earth below them and stars above. The geese are in a V shape.",
+   "context": "This card is about animals that travel far every year, and the open question of how they find their way.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Watching kindly",
@@ -377,7 +405,8 @@
    ],
    "perspectives": [],
    "art": "A child watching a nest through binoculars from far away, with a dotted line showing the safe distance.",
-   "context": "This card explains how to watch animals without harming them or their homes."
+   "context": "This card explains how to watch animals without harming them or their homes.",
+   "tier": "rec"
   },
   {
    "concept": "Can city life change animals?",
@@ -389,7 +418,8 @@
    ],
    "perspectives": [],
    "art": "A small bird singing on a streetlight above busy traffic, with musical notes drawn higher than the honking horn lines.",
-   "context": "This card asks a new science question: are cities changing the habits of the animals that live in them?"
+   "context": "This card asks a new science question: are cities changing the habits of the animals that live in them?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -548,10 +578,10 @@
   ],
   "art": [
    "A crow on a windowsill in a hot Chennai flat, a copper wire in their beak and a girl watching from inside.",
-   "A close-up of a stick nest in a neem tree with a toothbrush, hair clips and wire woven in.",
-   "Tara at the window with a notebook full of times, the yard below with a path marked by little crosses.",
+   "A close-up of a messy stick nest in the fork of a neem tree, with a green toothbrush, two hair clips and a loop of white electric wire woven in among the sticks. Neem leaves around it.",
+   "A window sill with an open notebook full of columns of times and a pencil lying on it. Through the window, a yard below with a path marked by small crosses leading to a neem tree.",
    "A rope and a cardboard sign across a path in an apartment yard, people walking round by the scooters.",
-   "Two crows feeding one big, shiny black koel chick in the nest."
+   "Two black house crows standing on the rim of a stick nest, each holding food in their beak, feeding one large, shiny black koel chick with its mouth wide open between them. A neem branch holds the nest."
   ]
  },
  "games": [
@@ -1333,7 +1363,8 @@
      "context": "This is the last step of the Busy Times test. You say your claim, your evidence and your reasoning.",
      "parent": "Scientists call these three things the claim, the evidence and the reasoning. A good answer sounds like this. What I think: birds come to drink mostly in the morning and evening. What I saw: 14 visits in the mornings, 11 in the evenings, but only 3 at noon. Why: noon is very hot, so birds rest in the shade and save energy."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Busy Times: when do birds visit a water bowl?\": shallow steel or clay bowl, fresh water, clock or phone timer, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1450,7 +1481,8 @@
      "context": "This is the last step of the Cool Home Test. You tidy up, then say your claim, your evidence and your reasoning.",
      "parent": "A good answer: What I think: a burrow keeps an animal cool on a hot day. What I saw: the hole was 30 °C, but the open ground was 44 °C. Why: the Sun heats the top of the ground, and the heat moves down slowly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool Home Test: is a burrow cooler than open ground?\": thermometer with a metal probe, small trowel or a big spoon, soil in the sun and soil in the shade: the two biggest, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1581,7 +1613,8 @@
      "context": "This is the last step of the Ant Trail Test. You say your claim, your evidence and your reasoning, then tidy up.",
      "parent": "A good answer: What I think: ants find their way by following a smell on the floor. What I saw: the ants walked on when my hand was above them, but stopped and wandered where I rubbed the floor. After a few minutes the line came back. Why: rubbing wiped away their smell trail, and new ants laid it again. This is how a whole line of ants keeps to one path. Afterwards, wipe up the sugar and wipe the floor with a damp cloth, so the ants stop coming to that spot."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ant Trail Test: how do ants keep to the same path?\": pinch of sugar, small square of paper, clock or phone timer, pencil and the results table, clean dry tissue, damp cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1661,7 +1694,8 @@
       "why": "One watch tells you what happened once. To know what an animal usually does, you need to watch them many times. That is why we watch for a week. Picking 'always sits there' is a guess about a habit made from one look. Picking 'lives on the wire' mixes up sitting somewhere with living there."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten-Minute Window Watch\": notebook and a pencil, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1748,7 +1782,8 @@
      "context": "This is the map step of the Animal Homes Walk. You draw your area and mark the animal homes you found.",
      "think": "Which part of your area had the most homes? Why do you think so?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Animal Homes Walk and Map\": large sheet of paper and crayons, magnifying glass, binoculars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1826,7 +1861,8 @@
      "kid": "Count your ticks. Which clue told you the most about an animal?",
      "context": "This is the last step of Animal Signs Bingo."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Animal Signs Bingo\": sheet of paper with a grid of 9 squares, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1921,7 +1957,8 @@
      "think": "Young weaver birds weave messy nests at first and better ones later. What does that tell you?",
      "parent": "A good answer is that building a nest is partly learned. Young birds weave messy nests at first. They get better with practice, just as you did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Nest with a Beak\": handful of broom sticks broken short, clothes peg or a pair of kitchen tongs, small bowl, marble. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2007,7 +2044,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Town, Village, Forest\": big sheet of paper folded into three parts, 24 small paper cards. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2074,7 +2112,8 @@
      "context": "This is the last step of the Sound Map.",
      "think": "Do the sounds change at night? Try a Sound Map after dark, with a grown-up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sound Map\": sheet of paper with an X in the middle, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2233,7 +2272,8 @@
      "context": "This is the sharing step of My Animal Week. You tell a short story about your animal to a friend.",
      "parent": "The story should use what your child really saw, such as 'He ran up the trunk in jumps and flicked his tail.' If a friend asks something your child does not know, write it down as a question for next week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Animal Week\": notebook, pencil and crayons, clock or phone, binoculars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2328,7 +2368,8 @@
      "context": "This is the last step of the Sparrow Home challenge.",
      "wait": "Check the box once a day for a month. Watch from a distance."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Sparrow Home\": strong cardboard box, scissors, string or wire, dry grass, old plastic sheet or a tile. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2406,7 +2447,8 @@
      "kid": "Show your plan to your family. Then make a plan for another animal.",
      "context": "This is the last step of the Share the Space challenge."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Share the Space\": paper and pencil, pictures of your building. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -3209,7 +3251,8 @@
    ],
    "a": 3,
    "why": "Rubbish feeds stray dogs, and dogs draw leopards. So clearing rubbish is one way to keep leopards away from homes. Wild animals near people usually come for food.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -3315,7 +3358,8 @@
    ],
    "a": 1,
    "why": "Birds may use the Sun, the stars, smells and Earth's magnetism. How they put these together is still being worked out. The other three are well known.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -3393,7 +3437,8 @@
    ],
    "a": 0,
    "why": "Monkeys groom each other to take off dirt and tiny insects. Grooming also keeps friends close, and the monkey being groomed sits calm.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -3419,7 +3464,8 @@
    ],
    "a": 2,
    "why": "The Indian giant squirrel is much bigger than the palm squirrel and lives in forests. The sparrow and the kite are birds.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -3432,7 +3478,8 @@
    ],
    "a": 0,
    "why": "The spectacled monkey, with pale rings round the eyes, is the state animal of Tripura. The tiger is the national animal of all India.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 12
   }
  ],
  "videos": [

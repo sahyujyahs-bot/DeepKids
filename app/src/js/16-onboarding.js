@@ -35,9 +35,9 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this device only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
-   <p class="xs muted">If this device is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
-  return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
+    return `<section class="card col"><b class="h5">Sign in to keep your plan safe</b>
+   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free trial period.</p><button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
+  return `<section class="card col"><span class="eyebrow">Logged in</span><b class="h5">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
      d
@@ -57,25 +57,26 @@ function accountCard() {
        : ""
    }</section>`;
 }
+// the family's set-up as it stands now, to change a part of it (here, or in Plan settings) and build the plan again
+const obFromPlan = () =>
+  JSON.parse(
+    JSON.stringify({
+      child: S.child,
+      age: S.age,
+      board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
+      unschool: !!S.unschool,
+      interests: (S.interests || []).map((x) => x.t),
+      plus: S.plus,
+      subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
+      levels: S.levels,
+      // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
+      picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
+      hpd: S.hpd || DEF_HPD,
+      mode: S.mode || (S.plus ? "booksplus" : "books"),
+    }),
+  );
 function startOnboarding() {
-  ob = {
-    d: JSON.parse(
-      JSON.stringify({
-        child: S.child,
-        age: S.age,
-        board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
-        unschool: !!S.unschool,
-        interests: (S.interests || []).map((x) => x.t),
-        plus: S.plus,
-        subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
-        levels: S.levels,
-        // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
-        picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
-        hpd: S.hpd || DEF_HPD,
-        mode: S.mode || (S.plus ? "booksplus" : "books"),
-      }),
-    ),
-  };
+  ob = { d: obFromPlan() };
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
   if (!S.setup && history.state?.dk !== "ob")
     try {
@@ -128,14 +129,29 @@ const obTrack = (d) => {
     cur = d.unschool ? "unschool" : isB ? "board" : d.board,
     say = cur === "combined" ? TRACK_SAY.combined + " Recommended." : TRACK_SAY[cur];
   // Waldorf is not offered to new families for now; a family already on it keeps its button
-  return `<div class="field"><span>Choose your track</span><div class="seg">${[
+  const CARD = {
+    board: ["Board", "Follow NCERT, Cambridge or NIOS chapter by chapter, made deeper."],
+    combined: ["DeepKids", "Our own lessons by topic and level, planned for every day. Recommended."],
+    unschool: ["Unschooling", "No fixed timetable. Choose what your child is curious about."],
+  };
+  const cards = `<div class="trackcards">${[
+    ["board", 'data-obtrack="board"'],
+    ["combined", 'data-b="combined" data-way="deep"'],
+    ["unschool", 'data-b="combined" data-way="unschool"'],
+  ]
+    .map(
+      ([k, a]) =>
+        `<button type="button" class="trackcard" aria-pressed="${cur === k}" ${a}><b>${CARD[k][0]}</b><span>${CARD[k][1]}</span></button>`,
+    )
+    .join("")}</div>`;
+  return `<div class="field"><span>Choose your track</span>${cards}<div class="seg trackseg">${[
     ["board", 'data-obtrack="board"', "Board"],
     ["combined", 'data-b="combined" data-way="deep"', "DeepKids"],
     ["unschool", 'data-b="combined" data-way="unschool"', "Unschooling"],
     ...(d.board === "waldorf" ? [["waldorf", 'data-b="waldorf"', "Waldorf"]] : []),
   ]
     .map(([k, a, n]) => `<button type="button" aria-pressed="${cur === k}" ${a}>${n}</button>`)
-    .join("")}</div><span class="xs muted">${say}</span></div>
+    .join("")}</div><span class="xs muted tracksay">${say}</span></div>
     ${
       isB
         ? `<div class="field"><span>Which board?</span><div class="row chips">${[
@@ -238,41 +254,70 @@ const OB_AGES = { 1: 6, 2: 7, 3: 8, 4: 9, 5: 10 };
 const obLvlWord = (d) => (d.board === "combined" ? "Level" : "Class");
 // a class or level button; Unschooling also shows the age each level suits, since a level means little by itself
 const obLvlPill = (d, l, age) => `<b>${obLvlWord(d)} ${l}</b>${age ? `<small>age ${OB_AGES[l]}</small>` : ""}`;
+// the interest sets as folding lists of chips, the same in set-up and in Profile; chipAt and headAt give each button its data attributes
+const intSets = (mine, open, chipAt, headAt) => {
+  const chip = (n) =>
+    `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" ${chipAt(n)}>${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
+  return `${OB_SETS.map((set, i) => {
+    const n = obSetNames(set).filter((x) => mine.includes(x)).length;
+    return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" ${headAt(i)}><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
+      open === i
+        ? set[1]
+            .map(
+              ([g, ns]) =>
+                `${g ? `<p class="xs muted obgrp">${g}</p>` : ""}<div class="row chips">${ns.map(chip).join("")}</div>`,
+            )
+            .join("")
+        : ""
+    }</div>`;
+  }).join("")}${(() => {
+    const own = mine.filter((x) => !OB_SETS.some((set) => obSetNames(set).includes(x)));
+    return own.length
+      ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
+      : "";
+  })()}`;
+};
 const obInterests = (d) => {
   const mine = d.interests || [],
-    open = ob.set ?? 0,
-    chip = (n) =>
-      `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" data-obint="${esc(n)}">${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
+    open = ob.set ?? 0;
   const level = `<section class="obcard"><h2 class="obct">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
    <div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l, true)}</button>`).join("")}</div></section>`;
   return `${level}<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
-   ${OB_SETS.map((set, i) => {
-     const n = obSetNames(set).filter((x) => mine.includes(x)).length;
-     return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" data-obcat="${i}"><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
-       open === i
-         ? set[1]
-             .map(
-               ([g, ns]) =>
-                 `${g ? `<p class="xs muted obgrp">${g}</p>` : ""}<div class="row chips">${ns.map(chip).join("")}</div>`,
-             )
-             .join("")
-         : ""
-     }</div>`;
-   }).join("")}
-   ${(() => {
-     const own = mine.filter((x) => !OB_SETS.some((set) => obSetNames(set).includes(x)));
-     return own.length
-       ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
-       : "";
-   })()}
+   ${intSets(
+     mine,
+     open,
+     (n) => `data-obint="${esc(n)}"`,
+     (i) => `data-obcat="${i}"`,
+   )}
    <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
+// wide screens: what has been chosen so far, kept beside the questions
+function obSide(d) {
+  const isB = ["ncert", "cambridge", "nios"].includes(d.board),
+    track = d.unschool ? "Unschooling" : isB ? "Board" : d.board === "combined" ? "DeepKids" : "",
+    day = d.unschool
+      ? "Two topics a day from what your child loves, plus a game, something to make and something new."
+      : isB
+        ? "Your board's chapters, planned day by day, with extra depth, activities and games."
+        : d.board === "combined"
+          ? "Each day: a lesson with its story, an activity or experiment, and a game."
+          : "";
+  return `<span class="eyebrow">Your plan so far</span>
+   <h2 class="obsn">${esc(d.child || "Your child")}${d.age ? ", age " + d.age : ""}</h2>
+   <dl class="obsl"><dt>Track</dt><dd>${track || "Not chosen yet"}</dd>${
+     !d.unschool && d.board && d.board !== "none"
+       ? `<dt>Level</dt><dd>Level ${d.picked?.sci ? d.levels.sci : obCls(d)} in Science</dd>`
+       : ""
+   }${d.unschool && (d.interests || []).length ? `<dt>Curious about</dt><dd>${(d.interests || []).length} picked</dd>` : ""}</dl>
+   ${day ? `<p class="sm"><b>What a day looks like.</b> ${day}</p>` : ""}
+   <p class="sm muted"><b>Why we ask.</b> Age sets the starting level. You can change anything later, any time.</p>`;
+}
 function viewOnboarding() {
   const d = ob.d;
   d.boards = d.boards || (["ncert", "cambridge", "nios"].includes(d.board) ? [d.board] : []);
   d.picked = d.picked || {};
   if (ob.quiz) return fxObQuiz();
-  return `<div class="ob"><h1>Let's plan a year of learning at home</h1>${acctLine()}<div class="field"><label for="obName">Who is learning?</label><input class="inp" id="obName" maxlength="40" value="${esc(d.child || "")}" placeholder="Child's name, like Aarav"></div><div class="field"><span>Age</span><div class="ages">${[5, 6, 7, 8, 9, 10, 11].map((a) => `<button type="button" aria-pressed="${d.age === a}" data-age="${a}">${a}</button>`).join("")}</div></div>${obTrack(d)}${d.unschool ? obInterests(d) : obSubjClass(d)}${fxObNav(`Build my plan${icon("next")}`)}</div>`;
+  return `<div class="ob"><aside class="obside" aria-label="Your plan so far">${obSide(d)}</aside><div class="obmain"><h1>Let's plan a year of learning at home</h1>${acctLine()}<div class="obrow"><div class="field"><label for="obName">Who is learning?</label><input class="inp" id="obName" maxlength="40" value="${esc(d.child || "")}" placeholder="Child's name, like Aarav"></div><div class="field"><span>Age</span><div class="ages">${[5, 6, 7, 8, 9, 10, 11].map((a) => `<button type="button" aria-pressed="${d.age === a}" data-age="${a}">${a}</button>`).join("")}</div></div></div>${obTrack(d)}${d.unschool ? obInterests(d) : obSubjClass(d)}${fxObNav(`Build my plan${icon("next")}`)}</div></div>`;
 }
 // Checks the form, then builds the plan
 function obNext() {
@@ -315,7 +360,7 @@ function obNext() {
   );
 }
 // makes the plan from what was chosen, and goes into the app
-function obBuild() {
+function obBuild(stay) {
   const d = ob.d;
   // a subject whose level was not chosen starts at the class that suits the age
   d.subjects.forEach((x) => {
@@ -338,14 +383,16 @@ function obBuild() {
   d.plus = d.mode !== "books";
   const picks = d.interests || [];
   delete d.interests; // S.interests holds interest records (addInterest), not the names picked here
-  Object.assign(S, d, { setup: true, wk1: { ...(S.wk1 || {}), start: S.wk1?.start || today } });
+  Object.assign(S, d, { setup: true, since: S.since || today });
   picks.forEach(addInterest);
   ob = null;
-  tab = "today";
+  if (!stay) tab = "today";
   commit();
   document.querySelector(".building")?.remove();
-  sfx("win");
-  confetti();
+  if (!stay) {
+    sfx("win");
+    confetti();
+  }
   const f = dayFit();
   if (f.n && f.need > f.have)
     setTimeout(
@@ -507,6 +554,9 @@ Object.assign(ACT, {
   },
   logout(b, e, a, k) {
     logOutNow();
+  },
+  signin() {
+    signInHere();
   },
   checksaved(b, e, a, k) {
     if (!store) {

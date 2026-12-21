@@ -1,0 +1,35 @@
+{
+ "unit": "sci.seeds-and-life-cycles.seed-dispersal.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A neem tree drops thousands of fruits straight down, but almost no young neem trees grow in that shade. So where do new neem trees come from? In this lesson you drop thirty seeds from a pretend tree, map where they land and find which are left after a seed-eater's visit. You learn three reasons why a seed does better away from the parent, and why far is not always best. Then you meet the carriers (wind, water, animals, bursting pods and people) and ask what happens to a forest when they are gone."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Build a model seed around a paperclip. Test it three times in the same way as the baseline. Change one thing and test again. For wind, add wings, a tuft of cotton or a paper parachute. For water, wrap the clip in plastic wrap with air trapped inside. For fur, add small hooks made from folded tape, or a bit of hook-and-loop tape."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.p",
+   "value": "Match each seed feature to what the feature does."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "Match each carrier to what the seed gives the carrier."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.ask.0.q",
+   "value": "Which paper seed drifted sideways while falling?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The far seeds in your test were few. Here is why they count for so much. About ten thousand years ago the last ice age ended, and trees spread north across Europe as the land thawed. In 1899 the British botanist Clement Reid did a sum. An oak drops acorns a few metres. At that rate, oaks would have needed many times longer than they had to reach northern Britain. They had done it in less than ten thousand years. Something was carrying a few acorns very much farther than the rest. In 1998 James Clark and colleagues showed with calculations that such rare long journeys set the speed of spread. Birds who bury acorns are the likely carriers. Today the question is urgent again, as the climate heats."
+  }
+ ]
+}

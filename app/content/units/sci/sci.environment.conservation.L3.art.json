@@ -7,6 +7,18 @@
   "src": "media/img/sci.environment.conservation.L3/expl.1.webp",
   "credit": "Haneesh K M, CC0, via iNaturalist"
  },
+ "expl.10": {
+  "src": "media/img/sci.environment.conservation.L3/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.environment.conservation.L3/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.environment.conservation.L3/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.environment.conservation.L3/expl.2.webp",
   "drawn": true
@@ -31,6 +43,14 @@
   "src": "media/img/sci.environment.conservation.L3/expl.7.webp",
   "drawn": true
  },
+ "expl.8": {
+  "src": "media/img/sci.environment.conservation.L3/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.environment.conservation.L3/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "flow.a1": {
   "src": "media/img/sci.environment.conservation.L3/flow.a1.webp",
   "drawn": true
@@ -45,6 +65,10 @@
  },
  "flow.a4": {
   "src": "media/img/sci.environment.conservation.L3/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.environment.conservation.L3/flow.a5.webp",
   "drawn": true
  },
  "flow.c1": {
@@ -70,6 +94,10 @@
  "intro": {
   "src": "media/img/sci.environment.conservation.L3/intro.webp",
   "credit": "Ankit Shakya, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.environment.conservation.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.environment.conservation.L3/setup.a1.0.webp",
@@ -198,6 +226,22 @@
  "term.10": {
   "src": "media/img/sci.environment.conservation.L3/term.10.webp",
   "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
+ },
+ "term.11": {
+  "src": "media/img/sci.environment.conservation.L3/term.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.12": {
+  "src": "media/img/sci.environment.conservation.L3/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.environment.conservation.L3/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.environment.conservation.L3/term.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.2": {
   "src": "media/img/sci.environment.conservation.L3/term.2.webp",

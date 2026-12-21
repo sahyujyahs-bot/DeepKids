@@ -64,7 +64,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the jobs our body parts help us do.",
-   "art": "A child catching a ball, with small labels on the eyes (watch), the arms (reach) and the hands (close)."
+   "art": "A child catching a ball, with small labels on the eyes (watch), the arms (reach) and the hands (close).",
+   "tier": "req"
   },
   {
    "concept": "Your thumb meets your fingers",
@@ -78,7 +79,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the thumb test, where you taped your thumb down and tried everyday jobs.",
-   "art": "Two hands side by side: one pinching a grain of rice between thumb and first finger, one with the thumb taped down, the grain slipping between two fingers."
+   "art": "Two hands side by side: one pinching a grain of rice between thumb and first finger, one with the thumb taped down, the grain slipping between two fingers.",
+   "tier": "rec"
   },
   {
    "concept": "Joints are where your body bends",
@@ -92,7 +94,8 @@
    ],
    "perspectives": [],
    "context": "This card is about joints, and the straight-arm test, where a newspaper tube stopped the elbow bending.",
-   "art": "An arm drawn with the bones showing faintly inside, bending at the elbow, with a muscle on top drawn shorter and fatter."
+   "art": "An arm drawn with the bones showing faintly inside, bending at the elbow, with a muscle on top drawn shorter and fatter.",
+   "tier": "req"
   },
   {
    "concept": "Bodies are alike, and each body is different",
@@ -106,7 +109,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how people's bodies are the same and how they are different.",
-   "art": "Five hand outlines on one big paper, from a small child's hand to a big grandmother's hand, all with five fingers."
+   "art": "Five hand outlines on one big paper, from a small child's hand to a big grandmother's hand, all with five fingers.",
+   "tier": "rec"
   },
   {
    "concept": "Humans and other animals have many of the same parts",
@@ -120,7 +124,11 @@
    ],
    "perspectives": [],
    "context": "This card is about body parts in humans and in other animals.",
-   "art": "A child with arms out like wings next to a crow with wings open, with the arm bones and the wing bones drawn faintly in matching colours."
+   "art": "A child with arms out like wings next to a crow with wings open, with the arm bones and the wing bones drawn faintly in matching colours.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Does only your brain think?",
@@ -142,7 +150,8 @@
     }
    ],
    "context": "This card is about where in your body sensing and deciding happen.",
-   "art": "A child's hand jumping back from a hot tawa, with a glowing line running from the hand up the arm to the spine and back."
+   "art": "A child's hand jumping back from a hot tawa, with a glowing line running from the hand up the arm to the spine and back.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1061,7 +1070,8 @@
      "art": "The same taped hand trying to lift a coin off a floor, the coin slipping between two fingers.",
      "caption": "4. Do the same jobs again. Say if each one was easy."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thumb Taped: which jobs can your hand still do?\": paper tape, few grains of raw rice on a steel plate, small steel bowl, one-rupee coin, shirt or a kurta with buttons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1201,7 +1211,8 @@
      "art": "A child's hand moving one rajma bean from the full bowl to the empty bowl.",
      "caption": "2. Move one bean at a time for half a minute. Then use the other hand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Quick Hands: which hand moves more beans?\": rajma, two small steel bowls, phone timer or a clock with a second hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1276,7 +1287,8 @@
      "art": "The girl bending to touch her ankle, with the word 'ankle' in a small speech bubble from the mother.",
      "caption": "2. Go down to your toes. Then say what each part helps you do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Head to Toes: touch it, name it, say its job\": mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1369,7 +1381,8 @@
      "art": "A child holding a piece of murukku in the hand of the straight arm, the hand stuck out past her cheek, laughing.",
      "caption": "2. Try to eat the snack with that hand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straight-Arm Snack: what does your elbow do?\": newspaper sheets, tape, small snack. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1445,7 +1458,8 @@
      "art": "A child with mouth open wide in front of a mirror, counting teeth with one finger.",
      "caption": "2. Count your teeth in a mirror."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One, Two or Many? Count your body\": three sheets of paper, mirror, small slips of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1521,7 +1535,8 @@
      "art": "A big sheet with five hand outlines in different colours, from a tiny baby hand to a large grown-up hand.",
      "caption": "2. Count the fingers. Find the biggest and smallest hand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hand Family: draw round every hand at home\": big sheet of paper, crayons or sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1611,7 +1626,8 @@
      "art": "An open page with a child's drawing of herself and labels written by a grown-up: head, arm, hand, knee, foot.",
      "caption": "2. Make one page each day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Body Book: three pages about me\": three sheets of paper, crayons or sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1692,7 +1708,8 @@
      "art": "A clothes peg, two ice-cream sticks with a rubber band, and a spoon laid next to a bowl of beans.",
      "caption": "2. Try your picker on five beans. Change one thing and try again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"No Thumb? Make a Picker\": rajma beans and two small bowls, tape, ice-cream sticks or two pencils, clothes peg, strip of thin card, rubber bands, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1842,7 +1859,8 @@
    ],
    "a": 1,
    "why": "An ant has six legs and two feelers. A crow has two legs and a cat has four.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 5
   }
  ],
  "applications": [

@@ -68,7 +68,7 @@
    "term": "Growth",
    "meaning": "Getting bigger and changing from the inside, by turning food into new parts of the body.",
    "example": "A puppy grows into a dog. A moong seed grows into a plant.",
-   "art": "A row showing a moong seed, a sprout, a seedling and a bushy plant."
+   "art": "A row of four steps left to right: a moong seed, a sprout, a seedling and a bushy plant, each larger than the last, with a small arrow between each. Short label: GROWTH."
   },
   {
    "term": "Movement",
@@ -110,7 +110,7 @@
    "term": "Germinate",
    "meaning": "To start growing. A seed germinates by waking up and growing a root and a shoot.",
    "example": "Moong seeds germinate in a day or two on damp cotton.",
-   "art": "A moong seed splitting open, a white root poking out and curling down."
+   "art": "A moong seed on damp cotton, splitting open, with a white root poking out and curling down and a small shoot coming up. Short label: GERMINATE."
   },
   {
    "term": "Cell",
@@ -122,7 +122,7 @@
    "term": "Yeast",
    "meaning": "A tiny living thing, a kind of fungus, made of just one cell. Bakers use yeast to make bread rise.",
    "example": "Dry yeast from a packet wakes up in warm sugar water.",
-   "art": "A spoon of light brown yeast grains next to a bowl of foamy, bubbling water."
+   "art": "A spoon of light brown yeast grains next to a bowl of warm sugar water, foamy and bubbling. A packet of dry yeast sits behind. Short label: YEAST."
   },
   {
    "term": "Evidence",
@@ -134,7 +134,7 @@
    "term": "Fair test",
    "meaning": "A test where you change only one thing and keep everything else the same.",
    "example": "To test if yeast needs sugar, use the same yeast, water and bottle. Only leave out the sugar.",
-   "art": "Three identical bottles in a row, only one missing a sugar spoon."
+   "art": "Three identical bottles in a row with the same yeast and water. Two have a spoon of sugar placed beside them, and one has no sugar. Short labels: SUGAR, SUGAR, NO SUGAR."
   }
  ],
  "explanations": [
@@ -150,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "Seven picture-icons around a smiling child: a plate, a puff of breath, a growing sprout, running feet, an ear, a falling drop and a hen with a chick.",
-   "context": "This card explains the main idea of the whole unit: the seven signs that tell us something is alive."
+   "context": "This card explains the main idea of the whole unit: the seven signs that tell us something is alive.",
+   "tier": "req"
   },
   {
    "concept": "Nutrition: every living thing needs food",
@@ -163,8 +164,9 @@
     "A mushroom on a rotting log is feeding on the dead wood."
    ],
    "perspectives": [],
-   "art": "An arrow chain: the Sun shining on a leaf, the leaf eaten by a goat, a mushroom feeding on a fallen log nearby.",
-   "context": "This card is about nutrition, the first sign of life: how living things get their food."
+   "art": "An arrow chain: the Sun shining on a green leaf, the leaf eaten by a goat, and a mushroom feeding on a fallen log nearby. Short labels: MAKES OWN FOOD, EATS PLANTS, EATS DEAD LOG.",
+   "context": "This card is about nutrition, the first sign of life: how living things get their food.",
+   "tier": "req"
   },
   {
    "concept": "Respiration is not just breathing",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A child breathing in, with a zoomed-in circle inside the arm showing food and oxygen meeting and giving off a little glow of energy.",
-   "context": "This card explains respiration, one of the seven signs of life. It is a word many people mix up with breathing."
+   "context": "This card explains respiration, one of the seven signs of life. It is a word many people mix up with breathing.",
+   "tier": "req"
   },
   {
    "concept": "Growth: getting bigger from the inside",
@@ -192,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "Split picture: on one side a seedling growing taller with arrows coming from inside the stem. On the other side, a cloud getting bigger with arrows coming in from outside.",
-   "context": "This card is about growth, one of the seven signs of life, and why a growing cloud is different from a growing child."
+   "context": "This card is about growth, one of the seven signs of life, and why a growing cloud is different from a growing child.",
+   "tier": "req"
   },
   {
    "concept": "Movement: plants move too",
@@ -206,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A touch-me-not plant with half their leaves folded where a finger touched, and a young sunflower plant bending towards the Sun.",
-   "context": "This card is about movement, one of the seven signs of life, and the surprising ways plants move."
+   "context": "This card is about movement, one of the seven signs of life, and the surprising ways plants move.",
+   "tier": "rec"
   },
   {
    "concept": "Sensing: noticing and responding",
@@ -220,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A child ducking a ball, a bean plant curling round a stick, and a Venus flytrap with an ant on the trigger hairs.",
-   "context": "This card is about sensing, one of the seven signs of life. It shows that plants and tiny living things sense the world too."
+   "context": "This card is about sensing, one of the seven signs of life. It shows that plants and tiny living things sense the world too.",
+   "tier": "req"
   },
   {
    "concept": "Excretion: getting rid of waste",
@@ -234,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "A child breathing out, a leaf giving off tiny bubbles of gas, and a car's exhaust puffing smoke, with a question mark over the car.",
-   "context": "This card is about excretion, one of the seven signs of life: how living things get rid of the waste they make."
+   "context": "This card is about excretion, one of the seven signs of life: how living things get rid of the waste they make.",
+   "tier": "opt"
   },
   {
    "concept": "Reproduction: making more of the same kind",
@@ -247,8 +254,9 @@
     "A cutting of a money plant grows into a whole new plant."
    ],
    "perspectives": [],
-   "art": "An aak pod bursting with fluffy seeds, a hen with a chick, and a money plant cutting growing roots in a glass bottle.",
-   "context": "This card is about reproduction, one of the seven signs of life: how living things make young ones like themselves."
+   "art": "Three small scenes: an aak pod bursting with fluffy seeds, a hen with a chick, and a money plant cutting growing roots in a glass bottle. Short labels: SEEDS, EGGS, CUTTING.",
+   "context": "This card is about reproduction, one of the seven signs of life: how living things make young ones like themselves.",
+   "tier": "rec"
   },
   {
    "concept": "One sign is not enough: the seed, the cloud and the car",
@@ -261,8 +269,9 @@
     "A dry moong seed shows almost no signs for now, but does all seven once they get water. So the seed is alive."
    ],
    "perspectives": [],
-   "art": "A big table drawn on paper with three columns headed by pictures of a seed, a cloud and a car, and seven rows of ticks and crosses.",
-   "context": "This card explains why we test all seven signs of life, not just one, using a seed, a cloud and a car."
+   "art": "A big table drawn on paper with three columns headed by pictures of a seed, a cloud and a car, and seven rows of ticks and crosses for the seven signs of life.",
+   "context": "This card explains why we test all seven signs of life, not just one, using a seed, a cloud and a car.",
+   "tier": "rec"
   },
   {
    "concept": "Why living things must keep eating: energy and order",
@@ -276,7 +285,8 @@
    ],
    "perspectives": [],
    "art": "A chain from the Sun to a leaf to a goat to a child, with small wavy warmth lines rising from the goat and the child.",
-   "context": "This card goes deeper. It explains why every living thing has to keep taking in food and energy to stay alive."
+   "context": "This card goes deeper. It explains why every living thing has to keep taking in food and energy to stay alive.",
+   "tier": "rec"
   },
   {
    "concept": "Living, once alive and never alive: one world",
@@ -290,7 +300,8 @@
    ],
    "perspectives": [],
    "art": "Three boxes labelled with pictures: a living ant, a once-alive wooden chair and a never-alive steel spoon, with dotted arrows showing atoms moving between them.",
-   "context": "This card is about sorting things into living, once alive and never alive, and how they are all linked."
+   "context": "This card is about sorting things into living, once alive and never alive, and how they are all linked.",
+   "tier": "rec"
   },
   {
    "concept": "Is the line between alive and not alive sharp?",
@@ -324,7 +335,8 @@
     }
    ],
    "art": "A long road that fades gently from a grey stone at one end to a green sprouting seed at the other, with a question mark in the misty middle.",
-   "context": "Scientists agree on the seven signs of life. This card is about a harder question: is there a sharp line between alive and not alive?"
+   "context": "Scientists agree on the seven signs of life. This card is about a harder question: is there a sharp line between alive and not alive?",
+   "tier": "opt"
   },
   {
    "concept": "How did life begin?",
@@ -350,7 +362,8 @@
     }
    ],
    "art": "A young Earth: a steaming pond under a lightning-filled sky on one side, and a deep-sea hot spring puffing black smoke on the other.",
-   "context": "This card is about one of the biggest unanswered questions in science: how the first living thing came from non-living things."
+   "context": "This card is about one of the biggest unanswered questions in science: how the first living thing came from non-living things.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1125,7 +1138,8 @@
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: yeast is alive, and needs food and warmth. What I saw: all three balloons started at 12 cm round. Balloon A grew to 30 cm, but B only reached 14 cm and C 13 cm. Why: the yeast fed on the sugar and gave out gas as waste. In the cold, the yeast was too slow. Without sugar, there was almost no food. For the extra question: bakers keep dough warm because warm yeast makes gas quickly, so the dough rises. In a fridge the yeast works very slowly, just like the yeast in bottle C.",
      "think": "Bakers knead yeast into dough and leave the dough somewhere warm. Why warm? What would happen in the fridge?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balloon Test: is something alive in the yeast packet?\": 3 empty plastic water bottles, 3 balloons, dry yeast, sugar, warm water, cold water from the fridge, piece of string and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1325,7 +1339,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "A good answer sounds like this. What I think: a dry seed is alive, but resting. What I saw: all 5 soaked seeds sprouted, and the dry seeds sprouted after I gave them water. The boiled seeds and the beads never grew. Why: the seed has a living baby plant inside. Water wakes the baby plant up. Boiling kills the baby plant, and beads were never alive."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sleeping or dead? The seed test\": 15 whole green moong seeds from a recent packet, 5 small plastic beads or buttons, 4 small cups or steel bowls, cotton wool, small pan, ruler, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1462,7 +1477,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "A good answer sounds like this. What I think: my body needs more air when it works hard. What I saw: I took 20 breaths a minute sitting, and 44 after jumping. Why: my muscles needed more energy, and respiration uses oxygen to get energy from food."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Breath Counter: does moving need more energy?\": clock or phone with a seconds timer, pencil and the results table, hand mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1554,7 +1570,8 @@
      "parent": "A good answer: the seed is alive. Given water, the seed does all seven signs. The car and the cloud only show some signs, and they never grow from inside or make young of their own kind. For the extra question: a dry seed shows almost no signs right now, and a cat asleep shows only a few. Both are alive.",
      "think": "Can you think of something that shows only one or two signs of life right now, but is alive?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a big sheet of paper and a pencil, a few dry and a few sprouted moong seeds in a saucer, a toy car, and a view of sky through a window."
   },
   {
    "id": "a2",
@@ -1649,7 +1666,8 @@
      "say": "Look at a leaf up close. Can you see the veins? They once carried water through the living leaf.",
      "kid": "Look at a leaf with a magnifying glass. Can you see the lines? They once carried water."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a basket, three shoebox lids, small paper labels reading ALIVE, ONCE ALIVE and NEVER ALIVE, a pencil and a magnifying glass."
   },
   {
    "id": "a3",
@@ -1747,7 +1765,8 @@
      "kid": "Why do you think the plants stopped folding?",
      "think": "Some scientists say the plants learned that the drop was safe, and remembered it. Others say the plants were only tired. What do you think?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shy Plant: does a plant sense touch?\": touch-me-not plant, feather or a soft paintbrush, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1833,7 +1852,8 @@
      "kid": "Tell your grown-up what the living plant gave out into the bag.",
      "parent": "Strictly, most of this water is not waste. The plant lets the water out as they pull up water and minerals from the soil, and it also cools the leaves. True plant waste includes the oxygen they make in sunlight, carbon dioxide from respiration, and waste stored in old leaves that fall."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two clear plastic bags, two rubber bands, a leafy potted plant in the sun and a dry dead twig with a few dry leaves of about the same size."
   },
   {
    "id": "a5",
@@ -1918,7 +1938,8 @@
      },
      "parent": "The answer is reproduction, which means having young. It is fine, because a living thing does all seven signs over a whole life, not all at once."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a 30 cm ruler, a pencil and a wall with a small lightly marked height line beside a doorframe."
   },
   {
    "id": "a6",
@@ -1990,7 +2011,8 @@
      "think": "If all the food starts with sunlight, is some of the Sun inside you right now?",
      "parent": "After your child has guessed, explain: mushrooms and tiny living things in the soil feed on dead leaves and animals, and turn them back into soil and air. For the last question: yes. The energy in your food was first caught from sunlight by plants. So some of the Sun's energy is inside you."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Eats What? Following food back to the Sun\": sheet of paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2126,7 +2148,8 @@
      "parent": "Reproduction will be missing. A moong plant takes about a month or more to flower and grow pods with seeds. They need at least four to six hours of direct sun a day. Keep watching the plant. When the plant makes pods, open one and you will find new seeds. That is the seventh sign. On a shady balcony the plant may not flower. Then look at the moong in your kitchen: every one of those seeds grew in a pod on a moong plant.",
      "think": "When your plant makes new seeds, will they be alive too? What will they need to wake up?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Life Diary: watch a moong plant show the signs of life\": 6 moong seeds, 2 small pots or paper cups with holes, shoebox with a lid, scissors, ruler, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2225,7 +2248,8 @@
      "say": "Now invent your own detector. What tests would you add? What result would make you sure? What could trick you?",
      "kid": "Invent your own life detector. List its tests, or draw it. What would make you shout 'Life!'?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Life Detector for Mars\": 3 small cups with 2 tablespoons of atta or rice flour in each, one and a half cups of warm sugar water, spoon and a timer, little boiling water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2315,7 +2339,8 @@
      "parent": "A good answer is that light comes in from outside. The water and the air go round and round inside the jar. The Earth is the same. Sunlight comes in from space, while water and air go round and round."
     }
    ],
-   "safety": "A glass jar can break. Carry it with both hands."
+   "safety": "A glass jar can break. Carry it with both hands.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a big clear glass jar with lid, small stones, soil from a plant pot, a small plant, a spoon and a little water in a cup."
   }
  ],
  "worksheets": [

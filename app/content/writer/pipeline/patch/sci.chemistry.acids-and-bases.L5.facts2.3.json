@@ -1,0 +1,15 @@
+{
+ "unit": "sci.chemistry.acids-and-bases.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "How strong can an acid be? Far stronger than anything in a kitchen or a school. A superacid is an acid stronger than pure sulphuric acid. In the 1960s CE chemists mixed two very strong substances and made one. George Olah, a Hungarian-born chemist in the United States, worked with it. The story goes that a candle was dropped into it at a party in his laboratory in 1966 CE. The candle dissolved, so the mixture was named magic acid. Olah used superacids to study forms of carbon molecules that last only a split second in water. He received the Nobel Prize in Chemistry in 1994. The strongest known superacid is more than a million million times stronger than pure sulphuric acid. Such acids are made and kept only by trained chemists, in special containers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.who",
+   "value": "The Sushruta Samhita, an Indian medical text composed over many centuries, with its oldest layers dated from about 600 BCE to the last centuries BCE"
+  }
+ ]
+}

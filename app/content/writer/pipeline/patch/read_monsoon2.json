@@ -1,0 +1,32 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In August the line of low air pressure that pulls in the rain sometimes moves north to the foot of the Himalaya. Then central and southern India have a dry break."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Air has weight. The air above you pushes down on you and on the ground, and this push is called air pressure. After the famine and weak monsoon of 1899 CE, Gilbert Walker and the staff of India's weather department began a search. They looked through old weather records from the whole world for a pattern that could forecast the monsoon. They found a see-saw. When air pressure was high over the eastern Pacific, near Tahiti, it was usually low over northern Australia and Indonesia. It was the other way round too. He named it the Southern Oscillation. He also saw that the monsoon was often weak in years when the pressure was high over Indonesia. Today the see-saw is measured as the difference between pressure at Tahiti and at Darwin in Australia."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 2007 CE researchers such as Karumuri Ashok described a second kind of El Niño, with the warmest patch in the middle of the Pacific. In 2006 CE, researchers such as K. Krishna Kumar and Balaji Rajagopalan compared the two kinds. The strong El Niño of 1997 had its warmest water near Peru, and India's monsoon was normal. The El Niño of 2002 had its warmest water in the middle of the Pacific, and the monsoon failed. Warm water in the central Pacific tends to hurt India more than warm water near Peru. A study in 1999 CE found that the link between El Niño and India's rain had weakened since about 1980. Why is debated. Researchers give three reasons, set out below. So even a famous link can change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "The Equator is the imaginary line round the middle of the Earth. Along it, the Pacific Ocean is more than 15,000 kilometres wide, wider than the distance from Chennai to Cape Town. Steady winds, the trade winds, blow along it from east to west. They push the sun-warmed top layer of water the same way. The warm water piles up in the west, near Indonesia and Australia. There the sea is about 29 or 30 degrees Celsius, and it stands about half a metre higher than in the east. In the east, near Peru, the sea is cooler, about 22 to 25 degrees. So a usual Pacific is warm in the west, cool in the east, and tilted. You can see a small copy of this by blowing across a tray of water."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "You will be able to describe the usual Pacific: steady winds, warm water heaped in the west and cool water in the east."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

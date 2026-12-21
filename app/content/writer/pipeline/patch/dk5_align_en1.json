@@ -1,0 +1,1901 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments",
+   "value": [
+    {
+     "id": "e1",
+     "title": "The Ice-Water Engine: does a longer cooling give more lift?",
+     "mins": 40,
+     "days": 1,
+     "question": "A bottle with a balloon on its neck is cooled in ice water and then warms up in the room. Can the warming air lift a coin? Does leaving the bottle in the ice for longer give a bigger lift in each round? Does it give a bigger lift in each minute?",
+     "predict": "Before you start, guess how the lift changes when the bottle spends 1, 3 and 5 minutes in the ice water. Will 5 minutes give 5 times the lift of 1 minute? Say why you think so.",
+     "fair_test": "The bottle, the balloon, the card, the coin, the ice water and the 2-minute warming time stay the same. Only the time in the ice water changes, to 1, 3 and 5 minutes. Let the bottle sit on the table for 3 minutes between rounds, and repeat each round twice, because one try can be a fluke.",
+     "results_table": [
+      "Time in ice water (minutes)",
+      "Lift, try 1 (millimetres)",
+      "Lift, try 2 (millimetres)",
+      "Middle lift (millimetres)",
+      "Time for the whole round (minutes)",
+      "Lift for each minute (millimetres)"
+     ],
+     "materials": [
+      {
+       "item": "a 500-millilitre plastic bottle with the cap off",
+       "qty": 1
+      },
+      {
+       "item": "a balloon blown up once and let down, so it is stretchy",
+       "qty": 1,
+       "buy": "b-balloon"
+      },
+      {
+       "item": "a small square of light card, about 3 centimetres, with a coin of about 5 grams on it",
+       "qty": 1
+      },
+      {
+       "item": "a deep steel bowl of ice and water, with about 12 ice cubes",
+       "qty": 1
+      },
+      {
+       "item": "a steel plate or a heavy water can to hold the bottle down",
+       "qty": 1
+      },
+      {
+       "item": "a ruler in centimetres",
+       "qty": 1
+      },
+      {
+       "item": "a clock or phone timer",
+       "qty": 1
+      }
+     ],
+     "safety": "Use only ice water, room-temperature water and the heat of your hands. Use no hot water. Never put the cap on the bottle and warm it, because the balloon must stay as the only lid. The bottle floats, so hold it down with a plate or a second person. Keep the coin away from children under 5.",
+     "record": "Fill in the table. Work out the whole round as the time in the ice plus 2 minutes of warming, and the lift for each minute as the middle lift divided by the whole round.",
+     "context": "In this experiment you build a tiny engine that runs on a gap between ice water and the warm room, and lift a coin with it. You learn what a long cooling gives in each round, and what it costs in each minute. Here you measure lift, which is work.",
+     "setup": [
+      {
+       "art": "A plastic bottle with a balloon stretched over its neck, standing in a bowl of ice water with a steel plate above to hold it down, with the water at the bottle's shoulder.",
+       "caption": "1. Stretch the balloon over the bottle's neck. Stand the bottle in the ice water with the water at its shoulder."
+      },
+      {
+       "art": "A bottle on a table with a small card and a coin resting on the balloon's top and a ruler held upright beside it.",
+       "caption": "2. Lift the bottle out. Set the card and coin on the balloon's top and hold a ruler beside it."
+      },
+      {
+       "art": "The balloon rising and carrying the card and coin up the ruler as the air in the bottle warms.",
+       "caption": "3. Watch the card rise for 2 minutes and read how far it went."
+      }
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 8,
+       "do": "Blow up a balloon once and let the air out, so it is soft and stretchy. Stretch it over the neck of the empty bottle, with the cap off. Fill the deep bowl with water and about 12 ice cubes, and stir. Weigh the coin on a kitchen scale if you have one. Cut a card square about 3 centimetres wide. Check that the balloon can lift the card by pressing gently on the balloon's top.",
+       "say": "A warm gas grows and pushes. A cold gas shrinks. What do you think will happen to the balloon when the bottle sits in the ice water?",
+       "kid": "Stretch the balloon over the bottle's neck. Fill the bowl with ice water.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Why do we leave the cap off?",
+         "good": [
+          "So that the balloon is the only lid. It lets the air move out and in, and it makes the test safe.",
+          "A cap would trap the air, and warming a sealed bottle can be dangerous."
+         ]
+        }
+       ],
+       "parent": "A pre-stretched balloon matters, because a stiff new balloon will not lift anything. The balloon is the only lid. Never put the cap on. Hold the floating bottle down with a heavy plate resting on the bowl, or ask a second person to hold it by the neck, keeping the water below the balloon."
+      },
+      {
+       "id": "s2",
+       "mins": 7,
+       "do": "Round 1: stand the bottle in the ice water, with the water at its shoulder, for 1 minute. Hold it down. The balloon should sag or be pulled in. Lift it out and set it on the table. Lay the card on the balloon's top, with the coin on the card. Hold the ruler upright beside the card, and read its level. After 2 minutes, read the level again. The difference is the lift in millimetres. Write it. Let the bottle sit for 3 minutes before the next round.",
+       "say": "The ice water cools the air in the bottle for 1 minute. Then the room warms it again. How far do you think the card will rise?",
+       "kid": "Put the bottle in the ice water for 1 minute. Lift it out. Set the card and coin on. Read how far it rises in 2 minutes.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "What does the balloon do in the ice water, and what does it do in the room?",
+         "good": [
+          "It sags in the ice water as the air shrinks, and rises in the room as the air grows again.",
+          "In, then out."
+         ]
+        }
+       ],
+       "parent": "A lift of 5 to 15 millimetres is usual for 1 minute. If the card does not move, press the balloon over the neck more firmly, use a thinner balloon, or warm the bottle in both hands, which is allowed."
+      },
+      {
+       "id": "s3",
+       "mins": 9,
+       "do": "Round 2: the same, but leave the bottle in the ice water for 3 minutes. Lift it out, set the card and coin on the balloon, and read the level at the start and after 2 minutes. Write the lift. Then let it sit for 3 minutes. Repeat rounds 1 and 2 once each, to get two tries.",
+       "say": "A longer time in the ice means colder air. What do you expect the card to do this time?",
+       "kid": "Put the bottle in the ice water for 3 minutes. Then read how far the card rises in 2 minutes.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Is the lift 3 times bigger after 3 minutes in the ice, or less?",
+         "good": [
+          "Less than 3 times. The air cools fast at first and then slowly, so the extra minutes give less.",
+          "A bit bigger but not three times."
+         ]
+        }
+       ],
+       "parent": "Air cools quickly at first and then more slowly, so the first minute does most of the cooling. A family might see 8, 13 and 14 millimetres for 1, 3 and 5 minutes. Your numbers will differ."
+      },
+      {
+       "id": "s4",
+       "mins": 11,
+       "do": "Round 3: leave the bottle in the ice water for 5 minutes and hold it down. Then read the level at the start and after 2 minutes. Write the lift. Then do the second tries for the 3 and 5 minute rounds, as time allows, or on another day.",
+       "say": "Five minutes in the ice is a long time. Will the lift be much bigger than for 3 minutes?",
+       "kid": "Put the bottle in the ice water for 5 minutes. Read how far the card rises.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Why is the lift for 5 minutes not much bigger than for 3?",
+         "good": [
+          "By 3 minutes the air is nearly as cold as the ice water, so more time cools it very little more.",
+          "The air cannot be colder than the ice water."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "s5",
+       "mins": 3,
+       "do": "Work out the whole round. It is the minutes in the ice plus 2 minutes of warming. Then work out the lift for each minute. It is the middle lift divided by the whole round. Which wait gives the biggest lift in a round? Which gives the most lift in each minute?",
+       "say": "A long wait gives more in each round. What does it cost in each minute?",
+       "kid": "Work out the lift for each minute. Circle the best round and the best minute.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which gives the most lift in each minute, and which gives the biggest lift in a round?",
+         "good": [
+          "The short wait gives most in each minute, and the long wait gives most in a round.",
+          "The short round is quick, and the long round is big."
+         ]
+        }
+       ],
+       "parent": "A simple model says the air closes about 63 per cent of its gap in the first minute, 95 per cent by 3 minutes and 99 per cent by 5. So the lift for each minute is about 0.21, 0.19 and 0.14 of the full lift. The short round has the best rate."
+      },
+      {
+       "id": "s6",
+       "mins": 2,
+       "do": "Say what the test cannot tell us. It cannot give the work in joules exactly, because the balloon stretches and rubs. It cannot tell us the best share of heat. Ask what else the child would test.",
+       "say": "What did the test not tell you? What could you change to lift a heavier coin?",
+       "kid": "Say one thing the test cannot show and one more test you would try.",
+       "adult": false,
+       "think": "If the ice were colder still, would a longer wait help more?"
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "title": "The Gap Test: does a smaller gap lift less?",
+     "mins": 30,
+     "days": 1,
+     "question": "The Ice-Water Engine runs on a gap between the cold bath and the warm room. If the cold bath is only a little colder than the room, does the engine lift less? What if there is no gap at all?",
+     "predict": "Before you start, guess which of three baths will lift the most: room-temperature water, fridge-cold water, or ice water. Which will lift nothing? Say why you think so.",
+     "fair_test": "The bottle, the balloon, the card and the coin stay the same, and every round is 3 minutes in the bath and 2 minutes of warming. Only the bath changes. Try each bath twice, because one try can be a fluke.",
+     "results_table": [
+      "Bath",
+      "Lift, try 1 (millimetres)",
+      "Lift, try 2 (millimetres)",
+      "Middle lift (millimetres)"
+     ],
+     "materials": [
+      {
+       "item": "the same bottle, balloon, card and coin kit",
+       "qty": 1
+      },
+      {
+       "item": "a deep steel bowl of room-temperature tap water",
+       "qty": 1
+      },
+      {
+       "item": "a deep steel bowl of water cooled in the fridge overnight",
+       "qty": 1
+      },
+      {
+       "item": "a deep steel bowl of ice water",
+       "qty": 1
+      },
+      {
+       "item": "a steel plate or a heavy water can to hold the bottle down",
+       "qty": 1
+      },
+      {
+       "item": "a ruler and a timer",
+       "qty": 1
+      }
+     ],
+     "safety": "Use only room-temperature water, fridge-cold water, ice water and the heat of your hands. Use no hot water. Never put the cap on the bottle. The bottle floats, so hold it down.",
+     "record": "Fill in the table. Write which bath lifted the most, and whether the room-temperature bath lifted anything. Work out each lift as a share of the ice-water lift.",
+     "context": "In this experiment you change only how cold the cold place is. It shows that an engine needs a gap, and that a bigger gap lifts more.",
+     "setup": [
+      {
+       "art": "Three bowls in a row: room-temperature water, fridge-cold water and ice water, with a bottle standing in the first.",
+       "caption": "1. Set out three bowls: room, fridge-cold and ice water."
+      },
+      {
+       "art": "A ruler beside a bottle with a card and coin on its balloon, showing a small rise.",
+       "caption": "2. After each bath, set the card and coin on the balloon and read the rise."
+      }
+     ],
+     "flow": [
+      {
+       "id": "e2s1",
+       "mins": 5,
+       "do": "Set out the three bowls: room-temperature tap water, water that has been in the fridge overnight, and ice water. Check that the balloon is soft and the bottle is dry. Put the card and coin ready.",
+       "say": "The three baths are different temperatures. Which will make the biggest gap with the room? What will the room bath do?",
+       "kid": "Set out the three bowls. Get the card and coin ready.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which bath will give the biggest gap with the room?",
+         "good": [
+          "The ice water, because it is the coldest.",
+          "Ice water."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "e2s2",
+       "mins": 7,
+       "do": "Stand the bottle in the room-temperature bath for 3 minutes, holding it down. Lift it out. Set the card and coin on the balloon. Read the level at the start and after 2 minutes. Do this twice.",
+       "say": "This bath is the same temperature as the room. What do you think the card will do?",
+       "kid": "Put the bottle in the room-temperature bath for 3 minutes. Read how far the card rises.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Does the card rise in the room-temperature bath?",
+         "good": [
+          "Hardly at all, because there is no gap in temperature.",
+          "Almost nothing."
+         ]
+        }
+       ],
+       "parent": "With no gap, the air does not cool, so nothing lifts. If the card moves a millimetre or two, the room's temperature or your hands changed the air a little."
+      },
+      {
+       "id": "e2s3",
+       "mins": 7,
+       "do": "Do the same with the fridge-cold bath. Put the bottle in for 3 minutes. Then set the card and coin on and read the lift. Do it twice.",
+       "say": "The fridge-cold water is cooler than the room, but not as cold as ice. What lift do you expect?",
+       "kid": "Put the bottle in the fridge-cold bath for 3 minutes. Read how far the card rises.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "How does the fridge-cold lift compare with the ice-water lift?",
+         "good": [
+          "Smaller, since the gap is smaller. It should be about two thirds to three quarters of the ice-water lift.",
+          "Not as big as the ice water."
+         ]
+        }
+       ],
+       "parent": "If the room is 28 degrees Celsius, fridge water at 8 gives a gap of 20 and ice water at 0 gives a gap of 28. The lift should be about 20 out of 28, which is 0.71 of the ice-water lift."
+      },
+      {
+       "id": "e2s4",
+       "mins": 7,
+       "do": "Do the same with the ice-water bath. Read the lift. Do it twice. Then compare the three middle lifts.",
+       "say": "The ice bath has the biggest gap. How much bigger do you expect its lift to be?",
+       "kid": "Put the bottle in the ice bath for 3 minutes. Read how far the card rises.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "What happens to the lift as the gap grows?",
+         "good": [
+          "It grows too. A bigger gap lifts more.",
+          "The lift is bigger with a colder bath."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "e2s5",
+       "mins": 4,
+       "do": "Say what the test cannot tell us. It cannot tell us the exact temperature of each bath, and it cannot separate the gap from the time. Ask what else the child would test.",
+       "say": "How could you check the temperature of each bath?",
+       "kid": "Say one thing the test cannot show and one more test you would try.",
+       "adult": false,
+       "think": "Where else does a gap, and not a store of heat, make things happen?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities",
+   "value": [
+    {
+     "id": "a1",
+     "title": "Draw the Loop: the work of one turn on squared paper",
+     "mins": 15,
+     "days": 1,
+     "context": "In this activity you draw the cycle of a small engine as a loop on a graph, and find its work by counting squares.",
+     "materials": [
+      {
+       "item": "a sheet of squared paper",
+       "qty": 1
+      },
+      {
+       "item": "a ruler and a pencil",
+       "qty": 1
+      },
+      {
+       "item": "a coloured pencil",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 15,
+       "what": "Draw the loop, shade it, count the squares and work out the joules."
+      }
+     ],
+     "record": "Keep your graph. Write the number of squares and the work in joules.",
+     "setup": [
+      {
+       "art": "Squared paper with a line across the bottom for volume in litres and a line up the side for pressure in kilopascals.",
+       "caption": "1. Draw the two edges: volume across and pressure up."
+      },
+      {
+       "art": "A shaded rectangle of 12 squares enclosed by a loop with arrows going round.",
+       "caption": "2. Draw the loop and shade the inside."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a1s1",
+       "mins": 8,
+       "do": "Draw volume across the bottom, from 0.4 to 0.8 litre, with each square standing for 0.1 litre. Draw pressure up the side, from 100 to 250 kilopascals, with each square standing for 50. Draw a high line at 250 kilopascals from 0.4 to 0.8 litre. Draw a low line at 100 kilopascals back from 0.8 to 0.4. Join the ends with straight up and down lines. Draw arrows going round clockwise.",
+       "say": "The gas pushes out along the high line, and the piston pushes it back along the low line. Which has more push?",
+       "kid": "Draw the loop. Put arrows on it going round clockwise.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which line is the push out and which is the push back?",
+         "good": [
+          "The high line is the push out. The low line is the push back.",
+          "High is out and low is back."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "a1s2",
+       "mins": 7,
+       "do": "Shade the inside of the loop. Count the squares. Each square is 0.1 litre times 50 kilopascals, which is 5 joules. Multiply. A loop of 4 squares wide and 3 tall has 12 squares, so the work is 60 joules. Then draw the loop going round the other way, anticlockwise. Say what that would mean.",
+       "say": "The shaded area is the work of one turn. What would a loop going round the other way mean?",
+       "kid": "Count the squares and work out the joules. Draw the loop going the other way.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "What does a loop going round the other way mean?",
+         "good": [
+          "Work is put in and heat is carried from the cold place to the hot place, which is a fridge.",
+          "A fridge, since the engine is run backwards."
+         ]
+        }
+       ],
+       "think": "What would make the loop taller, and what would it do to the work?"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "title": "The Share Ladder: how much of the heat does each engine use?",
+     "mins": 15,
+     "days": 1,
+     "context": "In this activity you draw a bar chart of the share of fuel heat that each engine turns into work, and mark the best possible share for a hot steam engine.",
+     "materials": [
+      {
+       "item": "a sheet of squared paper",
+       "qty": 1
+      },
+      {
+       "item": "a ruler and coloured pencils",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 15,
+       "what": "Draw six bars and a line for the best possible share, and say what you notice."
+      }
+     ],
+     "record": "Keep your chart. Write one sentence on what you notice.",
+     "setup": [
+      {
+       "art": "Six bars of different heights on squared paper, each labelled with an engine.",
+       "caption": "1. Draw the six bars side by side, with 1 square for each 5 per cent."
+      },
+      {
+       "art": "A dotted line across the chart at 65 per cent labelled the best possible share for steam at 565 degrees Celsius.",
+       "caption": "2. Draw a dotted line at 65 per cent."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a2s1",
+       "mins": 9,
+       "do": "Draw bars for these shares of fuel heat turned into work: Newcomen's steam pump of 1712, about 1 per cent. Watt's engines, about 3. A steam locomotive, about 7. A petrol car, about 27. A diesel truck, about 40. A combined-cycle power station, about 60. Let 1 square up stand for 5 per cent. Then draw a dotted line at 65 per cent, the best possible share for an engine with steam at 565 degrees Celsius and cooling water at 20.",
+       "say": "Each engine uses a bigger share than the one before. How far below the dotted line is the best of them?",
+       "kid": "Draw six bars. Draw the dotted line at 65 per cent.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Why can no engine's bar go above the dotted line?",
+         "good": [
+          "The dotted line is the best possible share for those two temperatures, and no engine can beat it.",
+          "It is a limit that no cleverness can get round."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "a2s2",
+       "mins": 6,
+       "do": "Look at your chart. Say which engine is the biggest step up from the one before, and how long the steps took. Say what must be true of the cold place and the hot place to push the dotted line higher.",
+       "say": "What would raise the dotted line, a hotter boiler or a colder cooling place?",
+       "kid": "Say what you notice. Say what would raise the dotted line.",
+       "adult": false,
+       "parent": "The best share is 1 minus the cold kelvin over the hot kelvin. For 565 degrees and 20 degrees, that is 1 minus 293 over 838, about 65 per cent. A hotter boiler or colder cooling water raises it.",
+       "think": "If a new engine used 70 per cent, what would you check first?"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "title": "Gap Sums: how much can a small gap give?",
+     "mins": 10,
+     "days": 1,
+     "context": "In this activity you work out the best possible share of heat for four small gaps from everyday life, to see how little a small gap can give.",
+     "materials": [
+      {
+       "item": "paper and a pencil",
+       "qty": 1
+      },
+      {
+       "item": "a phone calculator",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 10,
+       "what": "Work out four best shares using kelvin and compare them."
+      }
+     ],
+     "record": "A table with the hot place, the cold place, both in kelvin, and the best share.",
+     "setup": [
+      {
+       "art": "A page with a table for four gaps, with columns for hot, cold and share.",
+       "caption": "1. Draw a table with four rows."
+      },
+      {
+       "art": "A phone calculator beside the page showing 1 minus 301 over 343.",
+       "caption": "2. Use the calculator for each sum."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a3s1",
+       "mins": 10,
+       "do": "Work out the best share, which is 1 minus the cold kelvin over the hot kelvin, for each gap. Add 273 to each Celsius number. A cup of tea at 70 degrees Celsius in a room at 28. A tank of water warmed by the Sun on a roof at 45 degrees with night air at 25. The room at 28 as the hot place and ice water at 0 as the cold place. The room at 28 and fridge water at 8. Write all four.",
+       "say": "Which gap gives the biggest best share? Which gives the smallest? What do they have in common?",
+       "kid": "Work out the four shares. Circle the biggest.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "What do all four best shares have in common?",
+         "good": [
+          "They are all small, under about 13 per cent, because the gaps are small.",
+          "None can use even a seventh of the heat."
+         ]
+        }
+       ],
+       "parent": "The answers are about 12.2, 6.3, 9.3 and 6.6 per cent. A real engine would reach only a part of these. A small gap can still run a small engine, such as a Stirling engine on a cup of ice."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games",
+   "value": [
+    {
+     "id": "g1",
+     "title": "Gap Duel: a card game about the best share of heat",
+     "mins": 25,
+     "players": "2 to 4 players. A parent and a child are enough.",
+     "context": "This is a card game about two engines or two coolers on each card. The reader reads a card. The others guess which one is better, or whether they tie.",
+     "setup": [
+      {
+       "art": "Twenty-four duel cards cut out and shuffled into one pile face down, with strips of paper and pencils beside them.",
+       "caption": "1. Cut out the 24 cards and shuffle them into one pile, face down."
+      },
+      {
+       "art": "Players holding strips of paper that say A, B or Same.",
+       "caption": "2. Each player writes A, B and Same on a strip."
+      },
+      {
+       "art": "A reader holding a card while the other players show their strips together.",
+       "caption": "3. The reader reads a card. The others show a strip together."
+      }
+     ],
+     "printables": [
+      {
+       "kind": "cards",
+       "title": "24 duel cards (the answer is on the back)",
+       "items": [
+        {
+         "f": "Engine A has a hot place at 100 degrees Celsius and a cold place at 20. Engine B has 200 and 120. Which has the bigger best share?",
+         "b": "A. A gives 21.4 per cent and B gives 16.9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 400 degrees Celsius and a cold place at 30. Engine B has 600 and 30. Which has the bigger best share?",
+         "b": "B. A gives 55 per cent and B gives 65.3 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 300 degrees Celsius and a cold place at 100. Engine B has 300 and 20. Which has the bigger best share?",
+         "b": "B. A gives 34.9 per cent and B gives 48.9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 227 degrees Celsius and a cold place at 127. Engine B has 127 and 27. Which has the bigger best share?",
+         "b": "B. A gives 20 per cent and B gives 25 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 527 degrees Celsius and a cold place at 27. Engine B has 1027 and 527. Which has the bigger best share?",
+         "b": "A. A gives 62.5 per cent and B gives 38.5 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 87 degrees Celsius and a cold place at 60. Engine B has 27 and 0. Which has the bigger best share?",
+         "b": "B. A gives 7.5 per cent and B gives 9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 70 degrees Celsius and a cold place at 30. Engine B has 50 and 10. Which has the bigger best share?",
+         "b": "B. A gives 11.7 per cent and B gives 12.4 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 127 degrees Celsius and a cold place at minus 73. Engine B has 327 and 27. Which has the bigger best share?",
+         "b": "Same. A gives 50 per cent and B gives 50 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 177 degrees Celsius and a cold place at minus 123. Engine B has 627 and 27. Which has the bigger best share?",
+         "b": "Same. A gives 66.7 per cent and B gives 66.7 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 100 degrees Celsius and a cold place at 40. Engine B has 80 and 20. Which has the bigger best share?",
+         "b": "B. A gives 16.1 per cent and B gives 17 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 565 degrees Celsius and a cold place at 20. Engine B has 565 and 80. Which has the bigger best share?",
+         "b": "A. A gives 65 per cent and B gives 57.9 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 150 degrees Celsius and a cold place at 30. Engine B has 250 and 50. Which has the bigger best share?",
+         "b": "B. A gives 28.4 per cent and B gives 38.2 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 400 degrees Celsius and a cold place at 100. Engine B has 700 and 400. Which has the bigger best share?",
+         "b": "A. A gives 44.6 per cent and B gives 30.8 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 28 degrees Celsius and a cold place at 5. Engine B has 60 and 28. Which has the bigger best share?",
+         "b": "B. A gives 7.6 per cent and B gives 9.6 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 1000 degrees Celsius and a cold place at 500. Engine B has 500 and 250. Which has the bigger best share?",
+         "b": "A. A gives 39.3 per cent and B gives 32.3 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 100 degrees Celsius and a cold place at 50. Engine B has 100 and 0. Which has the bigger best share?",
+         "b": "B. A gives 13.4 per cent and B gives 26.8 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 200 degrees Celsius and a cold place at 27. Engine B has 300 and 127. Which has the bigger best share?",
+         "b": "A. A gives 36.6 per cent and B gives 30.2 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Engine A has a hot place at 40 degrees Celsius and a cold place at 10. Engine B has 40 and 27. Which has the bigger best share?",
+         "b": "A. A gives 9.6 per cent and B gives 4.2 per cent. The best share is 1 minus the cold kelvin over the hot kelvin."
+        },
+        {
+         "f": "Cooler A holds a box at 4 degrees Celsius in a room at 38. Cooler B holds a box at 4 in a room at 30. Which has the better best score?",
+         "b": "B. A scores 8.1 and B scores 10.7. The best score is the cold kelvin over the gap."
+        },
+        {
+         "f": "Cooler A holds a box at 4 degrees Celsius in a room at 30. Cooler B holds a box at minus 18 in a room at 30. Which has the better best score?",
+         "b": "A. A scores 10.7 and B scores 5.3. The best score is the cold kelvin over the gap."
+        },
+        {
+         "f": "Cooler A holds a box at 26 degrees Celsius in a room at 38. Cooler B holds a box at 24 in a room at 38. Which has the better best score?",
+         "b": "A. A scores 24.9 and B scores 21.2. The best score is the cold kelvin over the gap."
+        },
+        {
+         "f": "Cooler A holds a box at 24 degrees Celsius in a room at 38. Cooler B holds a box at 24 in a room at 30. Which has the better best score?",
+         "b": "B. A scores 21.2 and B scores 49.5. The best score is the cold kelvin over the gap."
+        },
+        {
+         "f": "Cooler A holds a box at 5 degrees Celsius in a room at 25. Cooler B holds a box at 5 in a room at 30. Which has the better best score?",
+         "b": "A. A scores 13.9 and B scores 11.1. The best score is the cold kelvin over the gap."
+        },
+        {
+         "f": "Cooler A holds a box at 10 degrees Celsius in a room at 40. Cooler B holds a box at 0 in a room at 40. Which has the better best score?",
+         "b": "A. A scores 9.4 and B scores 6.8. The best score is the cold kelvin over the gap."
+        }
+       ]
+      },
+      {
+       "kind": "score sheet",
+       "title": "Score sheet, to copy by hand: one row for each player, with a box for each card",
+       "items": [
+        "Player names in a column on the left.",
+        "Twenty-four boxes in a row for each player, one for each card.",
+        "A total at the end of each row."
+       ]
+      }
+     ],
+     "rules": [
+      "The best share of an engine is 1 minus the cold kelvin over the hot kelvin. The best score of a cooler is the cold kelvin over the gap. Kelvin is Celsius plus 273.",
+      "Players take turns to be the reader. The reader holds the pile and turns over the top card without showing the back.",
+      "The reader reads the front aloud. Every other player decides if A is bigger, B is bigger, or they are the same, and writes it on a strip. A calculator is allowed after the first four cards.",
+      "On the count of three, everyone shows their strip. The reader reads the back.",
+      "Each player whose strip matches the first word of the back scores 1 point.",
+      "A card stays on the table once it is read. The game ends when all 24 cards are read. With 2, 3 or 4 players, each reads 12, 8 or 6 cards.",
+      "The player with the most points wins. If points are equal, the players share the win."
+     ],
+     "flow": [
+      {
+       "id": "g1s1",
+       "mins": 5,
+       "do": "Cut out the 24 cards and shuffle them. Write A, B and Same on a strip of paper for each player. Choose the first reader.",
+       "say": "In this game you decide which engine or cooler is better. Who reads first?",
+       "kid": "Cut out the cards. Choose the first reader.",
+       "adult": false
+      },
+      {
+       "id": "g1s2",
+       "mins": 15,
+       "do": "Play all 24 cards. After each card, talk about why before you move on. The reader passes the pile to the left after each card.",
+       "say": "Everyone shows a strip together. Why did you choose it? Which number matters, the gap or the ratio?",
+       "kid": "Play the cards. Show your strip when the reader counts to three.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Engine A has a hot place at 127 degrees Celsius and a cold place at 27. Engine B has 227 and 127. Both gaps are 100 degrees. Which has the bigger best share?",
+         "good": [
+          "Engine A, because 1 minus 300 over 400 is 25 per cent, and B has 1 minus 400 over 500, which is 20 per cent.",
+          "The one with the colder cold place, A."
+         ]
+        }
+       ],
+       "parent": "Many cards have the same gap and different shares. The share depends on the ratio of the kelvin numbers, not on the gap alone. Let the child say a reason before the reader turns the card."
+      },
+      {
+       "id": "g1s3",
+       "mins": 5,
+       "do": "Add up the scores. Pick the card that surprised you most, and say why.",
+       "say": "Which card changed your mind about gaps?",
+       "kid": "Add up your points. Pick the card that surprised you.",
+       "adult": false,
+       "think": "Which card made you think of a machine at home?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Loops, cold places and shares (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks that you can read an engine's loop, say why it needs a cold place and use the best share.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "On a graph with volume across and pressure up, the work of one turn of an engine is",
+       "opts": [
+        "the height of the loop",
+        "the width of the loop",
+        "the area inside the loop",
+        "the length of the high line"
+       ],
+       "a": 2,
+       "why": "The push times the change in volume is an area. The area inside the loop is what is left after the return push.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "A gas pushes out at 400 kilopascals while it grows by 0.5 litre. The work done on the piston is ____ joules.",
+       "a": [
+        "200"
+       ],
+       "why": "400 kilopascals × 0.5 litre = 200 joules.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "An engine could turn all of its heat into work if it had no rubbing at all.",
+       "a": false,
+       "why": "False. Even a perfect engine must give heat to a cold place so that the piston can come back.",
+       "outcome": 1
+      },
+      {
+       "t": "sort",
+       "p": "Sort each into the hot place or the cold place at its engine.",
+       "cats": [
+        "Hot place",
+        "Cold place"
+       ],
+       "items": [
+        [
+         "The boiler of a steam locomotive",
+         "Hot place"
+        ],
+        [
+         "The air that cools a car's radiator",
+         "Cold place"
+        ],
+        [
+         "The sea water that cools a coastal power station",
+         "Cold place"
+        ],
+        [
+         "The warm room around the bottle in the Ice-Water Engine",
+         "Hot place"
+        ],
+        [
+         "The ice water around the bottle in the Ice-Water Engine",
+         "Cold place"
+        ]
+       ],
+       "a": "as given",
+       "why": "An engine takes heat from the hot place and gives heat to the cold place. The engine runs on the fall between them.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each engine to the share of fuel heat it usually turns into work.",
+       "pairs": [
+        [
+         "Newcomen's steam pump of 1712",
+         "about 1 per cent"
+        ],
+        [
+         "a steam locomotive",
+         "6 to 8 per cent"
+        ],
+        [
+         "a petrol car on the road",
+         "25 to 30 per cent"
+        ],
+        [
+         "a combined-cycle power station",
+         "about 60 per cent"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each engine uses a bigger share than the one before. All stay below the best share for their two temperatures.",
+       "outcome": 4
+      },
+      {
+       "t": "order",
+       "p": "Put these engines in order of best possible share, from the smallest to the largest.",
+       "a": [
+        "Hot place 100 degrees Celsius, cold place 20",
+        "Hot place 200 degrees Celsius, cold place 20",
+        "Hot place 400 degrees Celsius, cold place 20",
+        "Hot place 600 degrees Celsius, cold place 20"
+       ],
+       "why": "In kelvin, the best shares are about 21, 38, 56 and 66 per cent. A hotter hot place gives a bigger share.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "Why must the gas in an engine be cooled before the piston is pushed back?",
+       "lines": 3,
+       "a": "A gas that stays hot pushes back as hard as it pushed out, so there would be no net work. Cooling lowers its push, so the return costs less than the push out gave.",
+       "why": "The net work is the push out minus the push back, so the push back must be smaller.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "A friend says, 'A perfect engine would be the best one to buy.' What is wrong with that?",
+       "lines": 3,
+       "a": "A perfect engine would run infinitely slowly, so it would give no power in any time. Real engines must run at a pace, which wastes some of the heat.",
+       "why": "The best share belongs to an engine that never hurries, and that gives no work in an hour.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw an engine's loop with volume across and pressure up. Mark the push out and the push back, and shade the work.",
+       "a": "A rectangle with a high line going right and a low line going back left, with arrows going round clockwise, and the inside shaded.",
+       "why": "The area inside the loop is the work of one turn.",
+       "outcome": 0
+      },
+      {
+       "t": "perspective",
+       "p": "Why can no engine turn all its heat into work?",
+       "views": [
+        {
+         "who": "Sadi Carnot's view, from 1824",
+         "says": "A heat engine works by letting heat fall from hot to cold, as water falls over a wheel. It needs both a hot place and a cold place."
+        },
+        {
+         "who": "The particle view of heat",
+         "says": "Work is particles moving together, and heat is particles moving every way. Turning jumble into order always leaves some jumble."
+        }
+       ],
+       "ask": "Which view helps you see why the cold place cannot be left out, and why?",
+       "a": "Answers vary. A strong answer sees that both say the same thing from different sides, and that the cold place receives the leftover jumble.",
+       "why": "The two views agree. One speaks of a fall, the other of order and jumble.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Which engine could in theory use the biggest share of its heat?",
+       "opts": [
+        "A boiler at 600 degrees Celsius with a cold place at 20",
+        "A boiler at 100 degrees Celsius with a cold place at 20",
+        "A boiler at 600 degrees Celsius with a cold place at 500",
+        "A boiler at 100 degrees Celsius with a cold place at 90"
+       ],
+       "a": 0,
+       "why": "The best share grows with the hot kelvin and shrinks as the cold place gets nearer to the hot one. Only the first has a big gap and a high hot place.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "An engine's hot place is 600 kelvin and its cold place is 300 kelvin. What is its best share, in per cent?",
+       "a": "50",
+       "why": "1 − 300 ÷ 600 = 0.5, which is 50 per cent.",
+       "outcome": 2
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? A fridge, an air conditioner, a heat pump, a steam engine.",
+       "a": "A steam engine, because it turns heat into work and the others use work to move heat",
+       "why": "A fridge, an air conditioner and a heat pump all run backwards, using work to carry heat from cold to hot.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "The same fridge in a hotter kitchen has to work harder to keep its box at the same temperature.",
+       "a": true,
+       "why": "True. A bigger gap between the box and the kitchen means each unit of heat costs more electricity.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "A cold place is at 300 kelvin. Which gives more work: 100 joules of heat held at 600 kelvin, or 100 joules held at 330?",
+       "opts": [
+        "The 100 joules at 330 kelvin",
+        "They give the same work",
+        "Neither can give work",
+        "The 100 joules at 600 kelvin"
+       ],
+       "a": 3,
+       "why": "At 600 kelvin up to 50 joules can become work. At 330 kelvin only about 9. Hotter heat is worth more.",
+       "outcome": 7
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Best shares, scores and the quality of heat (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet checks that you can find best shares and best scores in kelvin, and say why real engines fall short and why hotter heat is worth more.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A power station has steam at 565 degrees Celsius and cooling water at 20. Its best share is about",
+       "opts": [
+        "96 per cent",
+        "65 per cent",
+        "35 per cent",
+        "20 per cent"
+       ],
+       "a": 1,
+       "why": "In kelvin they are 838 and 293. 1 − 293 ÷ 838 = 0.65.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "A hot place at 400 kelvin and a cold place at 300 kelvin give a best share of ____ per cent.",
+       "a": [
+        "25"
+       ],
+       "why": "1 − 300 ÷ 400 = 0.25.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "An engine run for its greatest power uses a smaller share of its heat than the best possible share.",
+       "a": true,
+       "why": "To run at a pace, an engine uses gaps in temperature, and gaps waste part of the fall.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Which is not a reason a real engine falls below its best share?",
+       "opts": [
+        "The laws of engines change at high speed",
+        "Heat leaks through the walls",
+        "Parts rub",
+        "Heat takes time to flow across a gap"
+       ],
+       "a": 0,
+       "why": "The laws do not change with speed. Leaks, rubbing and the time heat takes to flow all waste part of the heat.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put these in order of the share of fuel heat they turn into work, from the smallest to the largest.",
+       "a": [
+        "Newcomen's steam pump",
+        "A steam locomotive",
+        "A petrol car",
+        "A combined-cycle power station"
+       ],
+       "why": "The shares are about 1, 7, 27 and 60 per cent.",
+       "outcome": 4
+      },
+      {
+       "t": "match",
+       "p": "Match each machine to what it does.",
+       "pairs": [
+        [
+         "a steam engine",
+         "turns heat into work"
+        ],
+        [
+         "a fridge",
+         "uses work to carry heat out of a cold box"
+        ],
+        [
+         "a heat pump",
+         "uses work to carry heat into a warm place from outside"
+        ],
+        [
+         "an air conditioner",
+         "uses work to carry heat out of a room"
+        ]
+       ],
+       "a": "as given",
+       "why": "An engine turns heat to work. The other three run backwards, using work to move heat from cold to hot.",
+       "outcome": 5
+      },
+      {
+       "t": "sort",
+       "p": "Sort each by the quality of its heat for running an engine.",
+       "cats": [
+        "High quality",
+        "Low quality"
+       ],
+       "items": [
+        [
+         "Heat in a boiler at 640 degrees Celsius",
+         "High quality"
+        ],
+        [
+         "Heat in a bucket of water at 28 degrees",
+         "Low quality"
+        ],
+        [
+         "Heat in the exhaust of a gas turbine at 600 degrees",
+         "High quality"
+        ],
+        [
+         "Heat in a river at air temperature",
+         "Low quality"
+        ]
+       ],
+       "a": "as given",
+       "why": "Heat at a high temperature can give a big share as work. Heat at the same temperature as the surroundings can give none.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "A heat pump gives 3 units of heat for each unit of electricity. Why is no rule broken?",
+       "lines": 3,
+       "a": "Only one unit comes from the electricity. The other two are carried in from the cold air or ground outside. The pump moves heat, and does not make it.",
+       "why": "A heat pump moves heat from a cold place to a warm one, and the electricity pays for the moving.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A fridge next to a hot cooker works harder. Explain using the gap and the best score.",
+       "lines": 3,
+       "a": "The kitchen near the cooker is hotter, so the gap between the box and the room is bigger. The best score is the cold kelvin over the gap, so it is smaller, and each unit of heat costs more electricity.",
+       "why": "A bigger gap means a lower score, so more electricity for the same cooling.",
+       "outcome": 5
+      },
+      {
+       "t": "draw",
+       "p": "Draw the loop of an engine that pushes out at 300 kilopascals and back at 100. Draw it again with the push back at 200. Which gives more work?",
+       "a": "Two rectangles of the same width, the first 200 kilopascals tall and the second 100 tall. The first gives twice the work of the second.",
+       "why": "A bigger gap between the push out and the push back gives a bigger loop and more work.",
+       "outcome": 0
+      },
+      {
+       "t": "perspective",
+       "p": "Should power stations aim for the best share, or for the share at greatest power?",
+       "views": [
+        {
+         "who": "Engineers who aimed at Carnot's limit for about 150 years",
+         "says": "The best share is the target, and every station should come as close to it as it can."
+        },
+        {
+         "who": "Igor Novikov, Pierre Chambadal and later Curzon and Ahlborn",
+         "says": "A station that must hurry cannot reach the best share. The honest target is the share at the pace it runs."
+        }
+       ],
+       "ask": "Which target would you use to compare two power stations, and why?",
+       "a": "Answers vary. A strong answer says the second target is nearer to what real stations do, and the limit still shows the ceiling.",
+       "why": "Both targets are useful. The limit tells what is impossible, and the greatest-power share tells what to expect at speed.",
+       "outcome": 3
+      },
+      {
+       "t": "count",
+       "p": "A fridge box at 5 degrees Celsius sits in a kitchen at 33. What is its best score? Give one decimal place.",
+       "a": "9.9",
+       "why": "In kelvin they are 278 and 306. The gap is 28. 278 ÷ 28 = 9.93.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "On a day of 38 degrees Celsius, one air conditioner holds a room at 22 and another at 26. Which needs less electricity for the same heat moved?",
+       "opts": [
+        "The one at 22, because it is colder",
+        "They need the same",
+        "The one at 26, because it is hotter",
+        "The one at 26, because its gap is smaller"
+       ],
+       "a": 3,
+       "why": "The gap is 16 for 22 and 12 for 26. A smaller gap gives a higher score, so less electricity.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "100 joules of heat at a high temperature can do more work than 100 joules of heat at a low temperature.",
+       "a": true,
+       "why": "The most work from heat is its amount times 1 minus the cold kelvin over the hot kelvin. A higher hot temperature gives a bigger share.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Why must the cold place of an engine be colder than the hot place?",
+       "opts": [
+        "Cold air is heavier",
+        "A cold place is needed to keep the engine safe",
+        "Heat flows only from hot to cold, and the engine runs on that fall",
+        "The engine would be too loud"
+       ],
+       "a": 2,
+       "why": "An engine uses heat as it passes from hot to cold. With no fall, nothing can be turned into work.",
+       "outcome": 1
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Faulty sums and open questions (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "context": "This sheet asks you to spot faulty reasoning about engines and fridges, to use the rules in new places and to think about what nobody can yet answer.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Rani works out a best share of 1 − 27 ÷ 127, or 79 per cent, for a hot place at 127 and a cold place at 27 degrees Celsius. What is wrong?",
+       "opts": [
+        "Nothing is wrong",
+        "She must use kelvin, which gives 1 − 300 ÷ 400, or 25 per cent",
+        "She should use 27 + 127",
+        "She should add 100"
+       ],
+       "a": 1,
+       "why": "Gas and heat sums use kelvin, which starts at the lowest possible temperature. The Celsius numbers give a share far too big.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "A hot place at 900 kelvin and a cold place at 300 give a best share of ____ per cent, to the nearest whole number.",
+       "a": [
+        "67"
+       ],
+       "why": "1 − 300 ÷ 900 = 0.667, which is 67 per cent.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "An engine run for its greatest power gives a share that is lower than the best possible share.",
+       "a": true,
+       "why": "To work quickly, an engine needs gaps in temperature, and gaps waste some of the fall.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Why can no engine be both perfect and useful?",
+       "opts": [
+        "A perfect engine would need too much fuel",
+        "A perfect engine would be too heavy",
+        "A perfect engine would be too noisy",
+        "A perfect engine would run infinitely slowly and give no power"
+       ],
+       "a": 3,
+       "why": "The best share belongs to an engine that never hurries, so it does no work in any time.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "A friend says: 'I will make the cold place as hot as the hot place, so I keep all the heat.' What happens?",
+       "lines": 3,
+       "a": "With no gap, the best share is 1 − 1 = 0. The engine gives no work, so nothing is gained.",
+       "why": "An engine runs on a fall in temperature, and with no fall there is no work.",
+       "outcome": 1
+      },
+      {
+       "t": "odd",
+       "p": "Which does not save electricity in an air conditioner? Setting a warmer dial, closing doors, shading windows, setting a colder dial.",
+       "a": "Setting a colder dial, because it makes the gap bigger",
+       "why": "The first three reduce the heat to move or the gap. A colder dial makes the machine work harder.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "A combined-cycle station gets about 38 per cent from one engine and about 20 more from a second. Why can the second run at all?",
+       "opts": [
+        "It uses new fuel",
+        "It uses the cold of the first engine",
+        "It uses the hot exhaust of the first, which is still much hotter than the air",
+        "It runs backwards on the first engine's work"
+       ],
+       "a": 2,
+       "why": "The exhaust is still at about 600 degrees Celsius, far above the air, so it makes steam for a second engine.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "Why is a cup of tea less useful for running an engine than a boiler, though both hold heat?",
+       "lines": 3,
+       "a": "A boiler is at a much higher temperature than the surroundings, so a big share of its heat can become work. A cup of tea is only a little above the room, so only a small share can.",
+       "why": "Heat has quality as well as size, and a high temperature means high quality.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "A freezer at minus 10 degrees Celsius sits in a kitchen at 32. What is its best score, to one decimal place?",
+       "a": "6.3",
+       "why": "In kelvin they are 263 and 305. The gap is 42. 263 ÷ 42 = 6.26.",
+       "outcome": 5
+      },
+      {
+       "t": "match",
+       "p": "Match each change to its effect on an engine's best share.",
+       "pairs": [
+        [
+         "a hotter hot place, same cold place",
+         "the best share grows"
+        ],
+        [
+         "a colder cold place, same hot place",
+         "the best share grows"
+        ],
+        [
+         "a cold place as hot as the hot place",
+         "the best share is zero"
+        ],
+        [
+         "both sides 50 kelvin hotter, same gap",
+         "the best share falls"
+        ]
+       ],
+       "a": "as given",
+       "why": "The share is 1 minus the cold kelvin over the hot kelvin. Adding the same amount to both makes the ratio nearer to 1, so the share falls.",
+       "outcome": 2
+      },
+      {
+       "t": "perspective",
+       "p": "An electric heater and a heat pump heat water. Which counts better?",
+       "views": [
+        {
+         "who": "Makers of electric heaters",
+         "says": "Nearly all of the electricity becomes heat in the water, so by the count of energy nothing is lost."
+        },
+        {
+         "who": "A heat pump maker",
+         "says": "A heat pump gives 3 or 4 units of heat for each unit of electricity, because it moves heat in from outside."
+        }
+       ],
+       "ask": "Both are true. Which count is fairer for deciding how much electricity to pay for?",
+       "a": "Answers vary. A strong answer says both counts are correct, and the second answers the question that matters, which is the heat delivered for each unit of electricity paid for.",
+       "why": "Both counts are right, but they ask different questions.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Give two reasons a real engine falls below its best share, and one fix for each.",
+       "lines": 3,
+       "a": "Heat leaks through the walls, which a thick lagging can reduce. Parts rub, which oil can reduce. Heat takes time to flow, which a bigger heat-flow area can speed. None of the fixes removes the loss.",
+       "why": "Real engines lose heat and work in several ways, and engineers can cut each loss but never remove it.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a fridge's loop on a pressure and volume graph. Say which way round it goes and what the area means.",
+       "a": "A loop going round the other way, anticlockwise, with the shaded area marked as the work put in by the electricity.",
+       "why": "Running the loop backwards puts work in and carries heat from cold to hot.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "100 joules of heat at 300 kelvin, in a room at 300 kelvin, can do no work.",
+       "a": true,
+       "why": "The best share is 1 − 300 ÷ 300 = 0, so none of it can become work.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "Write one question about engines or fridges that nobody can answer yet. Say how someone might begin to find out.",
+       "lines": 3,
+       "a": "For example, do very small engines obey the same limits as big ones, or can a fridge be made far more efficient? A good answer says what to measure or to try.",
+       "why": "Science grows from open questions. A strong answer names a test.",
+       "outcome": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "An engine's loop is drawn twice as tall, with the same width. What does that mean for the work of each turn?",
+     "opts": [
+      "It is half as big",
+      "It is twice as big",
+      "It is the same, since the width is the same",
+      "It is four times as big"
+     ],
+     "a": 1,
+     "why": "The area of the loop is the work. The same width and twice the height gives twice the area.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A gas pushes a piston out at 200 kilopascals over 0.4 litre. It is pushed back at 80 kilopascals over the same 0.4 litre. What is the net work?",
+     "opts": [
+      "80 joules",
+      "32 joules",
+      "120 joules",
+      "48 joules"
+     ],
+     "a": 3,
+     "why": "The push out does 200 × 0.4 = 80 joules. The push back costs 80 × 0.4 = 32 joules. The net is 80 − 32 = 48.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A gas that stays hot pushes the piston back as hard as it pushed it out. What does this mean for the engine?",
+     "opts": [
+      "There is no net work, so the gas must be cooled before it is pushed back",
+      "There is more work, since the gas stays hot",
+      "The engine runs backwards",
+      "The engine needs more fuel but gives the same work"
+     ],
+     "a": 0,
+     "why": "The work is the push out minus the push back. If they are equal the engine gives nothing.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An engine has steam at 527 degrees Celsius and a cold place at 27. What is its best share?",
+     "opts": [
+      "About 95 per cent",
+      "About 5 per cent",
+      "About 62 per cent",
+      "About 37 per cent"
+     ],
+     "a": 2,
+     "why": "In kelvin they are 800 and 300. 1 − 300 ÷ 800 = 0.625. Using the Celsius numbers gives a wrong 95 per cent.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "An engine has a hot place at 600 kelvin and a cold place at 300. Which change raises its best share the most?",
+     "opts": [
+      "Heating the hot place by 100 kelvin",
+      "Both raise it by the same amount",
+      "Neither changes it",
+      "Cooling the cold place by 100 kelvin"
+     ],
+     "a": 3,
+     "why": "Cooling gives 1 − 200 ÷ 600, which is 67 per cent. Heating gives 1 − 300 ÷ 700, which is 57 per cent. Both are above the starting 50.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a real engine always fall below its best share?",
+     "opts": [
+      "Heat leaks, parts rub and heat needs time to flow",
+      "Engines are made too small",
+      "The laws of nature change at high speed",
+      "Fuel loses its energy in the tank"
+     ],
+     "a": 0,
+     "why": "A real engine loses heat through its walls, loses work to rubbing and cannot keep the gas at one temperature while running. Nothing in nature changes with speed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A petrol car turns about 27 per cent of its fuel heat into work. Where does most of the rest go?",
+     "opts": [
+      "It stays in the tank",
+      "Out as heat, through the radiator and the exhaust",
+      "Into the road as extra speed",
+      "It turns back into fuel"
+     ],
+     "a": 1,
+     "why": "Heat that is not turned to work must go to the cold place. For a car, that is the radiator, the exhaust and the air.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A fridge uses 100 joules of electricity to carry 300 joules of heat out of its box. How much heat goes into the kitchen?",
+     "opts": [
+      "300 joules",
+      "100 joules",
+      "200 joules",
+      "400 joules"
+     ],
+     "a": 3,
+     "why": "The fridge gives the kitchen the heat it took from the box plus the work put in. 300 + 100 = 400.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A fridge box at 5 degrees Celsius in a 33 degree kitchen has a best score of about 10. In a hotter kitchen the best score is",
+     "opts": [
+      "higher, since the kitchen is hotter",
+      "the same, since the box is at the same temperature",
+      "lower, since the gap is bigger",
+      "zero"
+     ],
+     "a": 2,
+     "why": "The best score is the cold kelvin divided by the gap. A bigger gap divides by more, so each unit of heat costs more electricity.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A heat pump gives 3 units of heat for each unit of electricity. Does this break any law?",
+     "opts": [
+      "Yes, because it makes energy from nothing",
+      "No. Most of the heat is carried from the cold outside, not made from electricity",
+      "Yes, but only in winter",
+      "No, because the electricity is multiplied by 3"
+     ],
+     "a": 1,
+     "why": "The heat pump moves heat from a cold place to a warm one. The electricity runs the moving. No energy is made.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A river holds much more heat than a cup of boiling water. In a room at 300 kelvin, which can run an engine better?",
+     "opts": [
+      "The river, because it holds more heat",
+      "Neither, since both have heat",
+      "The cup of boiling water, because it is hotter than the room",
+      "They run it equally"
+     ],
+     "a": 2,
+     "why": "An engine needs a gap, not a store. The river is at the room's temperature, so it gives no gap. The cup could give about 20 per cent.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why can no engine turn all of its heat into work?",
+     "opts": [
+      "Heat is jumbled motion, and some jumble must be handed on to a cold place",
+      "Engines are never made well enough",
+      "Work is always bigger than heat",
+      "A cold place is only needed for safety"
+     ],
+     "a": 0,
+     "why": "Work is particles moving together. Heat is particles moving every way. Turning jumble into order always leaves some jumble to pass on.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "applications",
+   "value": [
+    "Steam locomotives on the Nilgiri Mountain Railway use steam as an engine, with a boiler as the hot place and the open air as the cold place. The railway opened in 1899 and still runs on its rack track.",
+    "Large power stations in India burn coal and use steam turbines. Some use a second engine on the exhaust of the first, which raises the share of fuel heat turned into work.",
+    "Sugar mills in Maharashtra, Karnataka, Uttar Pradesh and Tamil Nadu burn the crushed cane waste, called bagasse, to make steam. They sell some electricity and use the heat to dry the sugar, which is cogeneration.",
+    "A fridge in a kitchen is an engine run backwards. It carries heat out of its box into the kitchen, so keeping it away from the cooker and the wall helps.",
+    "Air conditioners are heat pumps. Setting the dial a little warmer makes the gap between the room and the outside smaller, so each unit of heat moved costs less electricity.",
+    "India's Bureau of Energy Efficiency gives stars to fridges and air conditioners. More stars means more heat moved for each unit of electricity."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "Why does the back of a fridge feel warm when the inside is cold?",
+    "If you could make an engine with a cold place as cold as you liked, what would you build, and what would stop you using all the heat?",
+    "Where have you seen steam, hot air or hot water coming out of a machine that is working?",
+    "Why might an air conditioner set to 26 degrees use less electricity than one set to 20?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why did the engineering student get such good marks?",
+     "a": "She knew how to keep her cool."
+    },
+    {
+     "j": "Why did the girl write 'Carnot' on her fridge?",
+     "a": "It was the coolest idea in physics."
+    },
+    {
+     "j": "Why can you never buy a perfect engine?",
+     "a": "The shop never has enough time to deliver it."
+    },
+    {
+     "j": "Why did the physics teacher bring ice to class?",
+     "a": "She wanted to give her engine a cold shoulder."
+    },
+    {
+     "j": "Why is a heat pump so good at its job?",
+     "a": "It never makes heat. It just moves it to the right place."
+    },
+    {
+     "j": "Why did the student's engine never start the race?",
+     "a": "She was waiting for the perfect cycle."
+    },
+    {
+     "j": "Why do engineers love a cold winter morning?",
+     "a": "It gives their engines a bigger gap to work with."
+    },
+    {
+     "j": "What do you call a student who works hard on engines and fridges?",
+     "a": "Someone with a hot place and a cool side."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths",
+   "value": [
+    {
+     "problem": "A gas pushes out at 250 kilopascals while it grows from 0.4 to 0.8 litre, and is pushed back at 100 kilopascals. Find the net work of the turn in joules, and say how many squares of 5 joules the loop covers.",
+     "answer": "60 joules, which is 12 squares of 5 joules.",
+     "explain": "Out: 250 × 0.4 = 100 joules. Back: 100 × 0.4 = 40 joules. Net = 100 − 40 = 60. 60 ÷ 5 = 12 squares.",
+     "math_unit": "math.area-perimeter.area.L5",
+     "how": "a1",
+     "context": "This problem uses the loop from Draw the Loop to find the work as an area.",
+     "why_maths": "Work is an area on the graph, so finding an area is finding work. Counting squares gives the answer without a formula."
+    },
+    {
+     "problem": "Find the best share, in per cent, of engines with a hot place and a cold place at 100 and 20, 200 and 20, 400 and 20, and 600 degrees Celsius and 20. What pattern do you see as the hot place rises?",
+     "answer": "About 21, 38, 56 and 66 per cent. Each rise of the hot place adds less than the one before.",
+     "explain": "In kelvin the hot places are 373, 473, 673 and 873 over a cold place at 293. 1 − 293 ÷ 373 = 0.21. 1 − 293 ÷ 473 = 0.38. 1 − 293 ÷ 673 = 0.56. 1 − 293 ÷ 873 = 0.66.",
+     "math_unit": "math.algebra.formulas.L5",
+     "context": "This problem uses the best-share formula for four hot places and looks at how the answers grow.",
+     "why_maths": "A formula lets you find any answer from two numbers. Looking at the pattern shows that the best share can never reach 100 per cent."
+    },
+    {
+     "problem": "A fridge box at 4 degrees Celsius sits in kitchens at 25, 30 and 38 degrees. Find the best score in each, to one decimal place, and say what happens as the kitchen gets hotter.",
+     "answer": "About 13.2, 10.7 and 8.1. The score falls as the kitchen gets hotter.",
+     "explain": "The box is 277 kelvin. The gaps are 21, 26 and 34 in turn. 277 ÷ 21 = 13.2. 277 ÷ 26 = 10.7. 277 ÷ 34 = 8.1.",
+     "math_unit": "math.fractions.ratio-and-proportion.L5",
+     "context": "This problem uses the best-score ratio for three kitchens, to see how a bigger gap costs more electricity.",
+     "why_maths": "A ratio shows how the score changes as the gap changes. A small change in the gap makes a large change in the score."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup",
+   "value": [
+    {
+     "q": "What does the area of an engine's loop on a graph stand for?",
+     "a": "The work of one turn."
+    },
+    {
+     "q": "Why does every engine need a cold place?",
+     "a": "So the gas can be cooled and pushed back with less effort than it gave out."
+    },
+    {
+     "q": "Which scale must you use in the best-share sum, Celsius or kelvin?",
+     "a": "Kelvin."
+    },
+    {
+     "q": "Does a fridge make heat or move it?",
+     "a": "It moves heat from the cold box to the warm room."
+    },
+    {
+     "q": "What is the best share of an engine with a hot place at 600 kelvin and a cold place at 300 kelvin?",
+     "a": "50 per cent."
+    },
+    {
+     "q": "What is the difference between work and heat for the particles?",
+     "a": "Work is particles moving together, and heat is particles moving in every direction."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm",
+   "value": {
+    "words": [
+     "ENGINE",
+     "PISTON",
+     "KELVIN",
+     "FRIDGE",
+     "CYCLE"
+    ],
+    "quiz": [
+     [
+      "Every engine must give some heat to a cold place.",
+      true,
+      "The gas must be cooled before the piston returns."
+     ],
+     [
+      "An engine can turn all its heat into work.",
+      false,
+      "Some must go to the cold place."
+     ],
+     [
+      "A fridge makes heat from nothing.",
+      false,
+      "It moves heat, using electricity."
+     ],
+     [
+      "A bigger gap in temperature makes a fridge work harder.",
+      true,
+      "Each unit of heat costs more electricity."
+     ],
+     [
+      "Best-share sums use Celsius.",
+      false,
+      "They use kelvin."
+     ],
+     [
+      "A heat pump can give out more heat than the electricity it uses.",
+      true,
+      "It carries heat in from outside."
+     ]
+    ],
+    "odd": [
+     [
+      [
+       "Steam engine",
+       "Petrol engine",
+       "Diesel engine",
+       "Fridge"
+      ],
+      "Fridge",
+      "The others turn heat into work."
+     ],
+     [
+      [
+       "Boiler",
+       "Radiator",
+       "Exhaust",
+       "Cooling water"
+      ],
+      "Boiler",
+      "The others are on the cold place."
+     ]
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Engine",
+     "meaning": "A machine that turns heat into movement, again and again, using a gas that expands when hot and is cooled to be pushed back.",
+     "example": "A steam engine uses the push of hot steam to turn a wheel.",
+     "art": "A labelled drawing that shows this scene: A steam engine uses the push of hot steam to turn a wheel."
+    },
+    {
+     "term": "Cycle",
+     "meaning": "A set of steps that ends where it started, so it can be repeated.",
+     "example": "An engine's gas is heated, expands, is cooled and is squeezed, and then the cycle begins again.",
+     "art": "A labelled drawing that shows this scene: An engine's gas is heated, expands, is cooled and is squeezed, and then the cycle begins again."
+    },
+    {
+     "term": "Piston",
+     "meaning": "A part that slides in and out of a cylinder, pushed by a gas.",
+     "example": "The piston in a bicycle pump goes in and out as you work the handle.",
+     "art": "A labelled drawing that shows this scene: The piston in a bicycle pump goes in and out as you work the handle."
+    },
+    {
+     "term": "Cylinder",
+     "meaning": "A tube in which a piston slides.",
+     "example": "The barrel of a syringe is a small cylinder.",
+     "art": "A labelled drawing that shows this scene: The barrel of a syringe is a small cylinder."
+    },
+    {
+     "term": "Work",
+     "meaning": "In science, energy moved by a force that pushes something along. It is the useful part of what an engine gives.",
+     "example": "An engine does work when its piston lifts a load.",
+     "art": "A labelled drawing that shows this scene: An engine does work when its piston lifts a load."
+    },
+    {
+     "term": "Heat",
+     "meaning": "The energy of the jostling of very many tiny particles, which flows from hot places to cold places.",
+     "example": "Heat flows from a hot cup of tea into the cooler air.",
+     "art": "A labelled drawing that shows this scene: Heat flows from a hot cup of tea into the cooler air."
+    },
+    {
+     "term": "Pressure",
+     "meaning": "How hard something pushes on each square centimetre of a surface.",
+     "example": "A gas pushes on a piston with pressure.",
+     "art": "A labelled drawing that shows this scene: A gas pushes on a piston with pressure."
+    },
+    {
+     "term": "Volume",
+     "meaning": "The room a thing takes up.",
+     "example": "A balloon takes more volume when it is blown up.",
+     "art": "A labelled drawing that shows this scene: A balloon takes more volume when it is blown up."
+    },
+    {
+     "term": "Kilopascal",
+     "meaning": "A unit of pressure. One kilopascal is 1,000 pascals. Air at sea level pushes with about 101 kilopascals.",
+     "example": "A bicycle tyre may hold about 300 kilopascals.",
+     "art": "A labelled drawing that shows this scene: A bicycle tyre may hold about 300 kilopascals."
+    },
+    {
+     "term": "Joule",
+     "meaning": "The scientific unit of energy and work. Lifting a 1-kilogram bag 10 centimetres takes about 1 joule.",
+     "example": "Lifting a 5-gram coin 1.5 centimetres takes less than one thousandth of a joule.",
+     "art": "A labelled drawing that shows this scene: Lifting a 5-gram coin 1.5 centimetres takes less than one thousandth of a joule."
+    },
+    {
+     "term": "Kelvin",
+     "meaning": "A temperature scale that starts at the lowest temperature there can be. One kelvin step is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin.",
+     "example": "A room at 27 degrees Celsius is 300 kelvin.",
+     "art": "A labelled drawing that shows this scene: A room at 27 degrees Celsius is 300 kelvin."
+    },
+    {
+     "term": "Efficiency",
+     "meaning": "The share of the heat taken in that an engine turns into work. We call it the share of heat used.",
+     "example": "A petrol car turns about 27 out of every 100 units of fuel heat into work.",
+     "art": "A labelled drawing that shows this scene: A petrol car turns about 27 out of every 100 units of fuel heat into work."
+    },
+    {
+     "term": "Exhaust",
+     "meaning": "The used gas that an engine pushes out, still carrying heat.",
+     "example": "The exhaust from a diesel pump set is hot.",
+     "art": "A labelled drawing that shows this scene: The exhaust from a diesel pump set is hot."
+    },
+    {
+     "term": "Steam engine",
+     "meaning": "An engine that uses the push of steam to move a piston or turn a wheel.",
+     "example": "The Nilgiri Mountain Railway has steam locomotives.",
+     "art": "A labelled drawing that shows this scene: The Nilgiri Mountain Railway has steam locomotives."
+    },
+    {
+     "term": "Locomotive",
+     "meaning": "An engine that pulls a train.",
+     "example": "The Fairy Queen is an old steam locomotive still run for tourists.",
+     "art": "A labelled drawing that shows this scene: The Fairy Queen is an old steam locomotive still run for tourists."
+    },
+    {
+     "term": "Turbine",
+     "meaning": "A wheel with blades that is turned by moving steam, gas or water.",
+     "example": "A power station's steam turns a turbine.",
+     "art": "A labelled drawing that shows this scene: A power station's steam turns a turbine."
+    },
+    {
+     "term": "Fridge",
+     "meaning": "A machine that uses work to carry heat out of a cold box into a warmer room.",
+     "example": "A fridge makes the kitchen warmer a little as it cools the box.",
+     "art": "A labelled drawing that shows this scene: A fridge makes the kitchen warmer a little as it cools the box."
+    },
+    {
+     "term": "Heat pump",
+     "meaning": "A machine like a fridge that carries heat from a cold place into a place to be warmed.",
+     "example": "A heat pump can warm a room with about 3 units of heat for each unit of electricity.",
+     "art": "A labelled drawing that shows this scene: A heat pump can warm a room with about 3 units of heat for each unit of electricity."
+    },
+    {
+     "term": "Compressor",
+     "meaning": "The part of a fridge or air conditioner that squeezes a gas, so that it gets hot.",
+     "example": "A fridge's compressor hums when it runs.",
+     "art": "A labelled drawing that shows this scene: A fridge's compressor hums when it runs."
+    },
+    {
+     "term": "Score of a fridge",
+     "meaning": "The heat a fridge moves out of its cold box divided by the electricity it uses.",
+     "example": "A fridge that moves 300 joules of heat with 100 joules of electricity has a score of 3.",
+     "art": "A labelled drawing that shows this scene: A fridge that moves 300 joules of heat with 100 joules of electricity has a score of 3."
+    },
+    {
+     "term": "Air conditioner",
+     "meaning": "A heat pump that moves heat from a room out to the open air.",
+     "example": "An air conditioner has a unit outside that blows out warm air.",
+     "art": "A labelled drawing that shows this scene: An air conditioner has a unit outside that blows out warm air."
+    },
+    {
+     "term": "Cogeneration",
+     "meaning": "Using the leftover heat of an engine for a job that needs heat, such as drying or heating water.",
+     "example": "A sugar mill burns the cane waste, makes electricity and uses the heat to dry the sugar.",
+     "art": "A labelled drawing that shows this scene: A sugar mill burns the cane waste, makes electricity and uses the heat to dry the sugar."
+    },
+    {
+     "term": "Combined cycle",
+     "meaning": "A power station that runs a second engine on the hot exhaust of the first.",
+     "example": "A gas turbine's exhaust makes steam for a second engine.",
+     "art": "A labelled drawing that shows this scene: A gas turbine's exhaust makes steam for a second engine."
+    },
+    {
+     "term": "Stirling engine",
+     "meaning": "An engine that heats and cools air sealed in a cylinder, so it can run on any heat, even sunlight.",
+     "example": "A Stirling engine can run on the gap between a cup of ice and the warm air of a room.",
+     "art": "A labelled drawing that shows this scene: A Stirling engine can run on the gap between a cup of ice and the warm air of a room."
+    },
+    {
+     "term": "Energy",
+     "meaning": "What makes things move, change or heat up. Science has no final definition of it, only ways of measuring it and rules about how it changes form.",
+     "example": "A hot gas holds energy that a piston can turn into movement.",
+     "art": "A labelled drawing that shows this scene: A hot gas holds energy that a piston can turn into movement."
+    },
+    {
+     "term": "Quantum",
+     "meaning": "The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects.",
+     "example": "A single atom held in a trap is studied with quantum rules.",
+     "art": "A labelled drawing that shows this scene: A single atom held in a trap is studied with quantum rules."
+    },
+    {
+     "term": "Mass",
+     "meaning": "How much matter something holds. We measure it in kilograms.",
+     "example": "A coin has a mass of about 5 grams.",
+     "art": "A labelled drawing that shows this scene: A coin has a mass of about 5 grams."
+    },
+    {
+     "term": "Molecule",
+     "meaning": "A tiny group of atoms joined together.",
+     "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
+     "art": "A labelled drawing that shows this scene: A water molecule is one oxygen atom joined to two hydrogen atoms."
+    },
+    {
+     "term": "Time",
+     "meaning": "What clocks measure. Science has no final definition of it, only ways of measuring it, and nobody is sure whether time is basic or comes from something deeper.",
+     "example": "An engine's round of 1 minute and a round of 5 minutes are two different lengths of time.",
+     "art": "A labelled drawing that shows this scene: An engine's round of 1 minute and a round of 5 minutes are two different lengths of time."
+    },
+    {
+     "term": "Hot place",
+     "meaning": "The place an engine takes heat from. In a fridge, the hot place is the room that the heat is carried into.",
+     "example": "The boiler is the hot place of a steam engine.",
+     "art": "A labelled drawing that shows this scene: The boiler is the hot place of a steam engine."
+    },
+    {
+     "term": "Cold place",
+     "meaning": "The place an engine gives its leftover heat to. Every engine needs one.",
+     "example": "The air that cools a car's radiator is the cold place of its engine.",
+     "art": "A labelled drawing that shows this scene: The air that cools a car's radiator is the cold place of its engine."
+    },
+    {
+     "term": "Best share",
+     "meaning": "The most that any engine can turn into work for two given temperatures: 1 minus the cold kelvin over the hot kelvin.",
+     "example": "Steam at 540 degrees Celsius with cooling water at 40 gives a best share of about 61 in every 100.",
+     "art": "A labelled drawing that shows this scene: Steam at 540 degrees Celsius with cooling water at 40 gives a best share of about 61 in every 100."
+    },
+    {
+     "term": "Net work",
+     "meaning": "The work the gas does pushing the piston out, less the work needed to push it back.",
+     "example": "If the push out gives 150 joules and the return costs 50, the net work is 100 joules.",
+     "art": "A labelled drawing that shows this scene: If the push out gives 150 joules and the return costs 50, the net work is 100 joules."
+    },
+    {
+     "term": "Newton",
+     "meaning": "The scientific unit of force. A small apple of about 100 grams is pulled down with about 1 newton.",
+     "example": "A gas that pushes a piston with 3,000 newtons pushes as hard as the weight of 300 kilograms.",
+     "art": "A labelled drawing that shows this scene: A gas that pushes a piston with 3,000 newtons pushes as hard as the weight of 300 kilograms."
+    },
+    {
+     "term": "Pressure-volume graph",
+     "meaning": "A graph with the room a gas takes along the bottom and how hard it pushes up the side. One cycle makes a loop on it.",
+     "example": "The area inside the loop of an engine's cycle is the net work of that cycle.",
+     "art": "A labelled drawing that shows this scene: The area inside the loop of an engine's cycle is the net work of that cycle."
+    },
+    {
+     "term": "Power",
+     "meaning": "How much work is delivered each second.",
+     "example": "An engine tuned for the most power gives work fast but wastes more of the heat.",
+     "art": "A labelled drawing that shows this scene: An engine tuned for the most power gives work fast but wastes more of the heat."
+    },
+    {
+     "term": "Steam",
+     "meaning": "Water as a hot gas.",
+     "example": "The steam from a boiler pushes the piston of a steam engine.",
+     "art": "A labelled drawing that shows this scene: The steam from a boiler pushes the piston of a steam engine."
+    },
+    {
+     "term": "Boiler",
+     "meaning": "A closed tank in which water is heated until it turns to steam.",
+     "example": "Coal burns under the boiler of an old steam locomotive.",
+     "art": "A labelled drawing that shows this scene: Coal burns under the boiler of an old steam locomotive."
+    },
+    {
+     "term": "Condenser",
+     "meaning": "A cold chamber where used steam is cooled back into water.",
+     "example": "James Watt's separate condenser kept the cylinder hot and saved coal.",
+     "art": "A labelled drawing that shows this scene: James Watt's separate condenser kept the cylinder hot and saved coal."
+    },
+    {
+     "term": "Bagasse",
+     "meaning": "The dry stalks left after sugar cane is crushed.",
+     "example": "A sugar mill burns bagasse to make steam for a turbine.",
+     "art": "A labelled drawing that shows this scene: A sugar mill burns bagasse to make steam for a turbine."
+    },
+    {
+     "term": "Absorption fridge",
+     "meaning": "A fridge with no moving parts that is driven by a small source of heat instead of a compressor.",
+     "example": "A fridge of this kind can run in a place where there is a flame or sunlight but no electricity grid.",
+     "art": "A labelled drawing that shows this scene: A fridge of this kind can run in a place where there is a flame or sunlight but no electricity grid."
+    },
+    {
+     "term": "ATP",
+     "meaning": "A small molecule that works as a rechargeable store of energy in every living cell.",
+     "example": "Each step of kinesin uses one molecule of ATP.",
+     "art": "A labelled drawing that shows this scene: Each step of kinesin uses one molecule of ATP."
+    },
+    {
+     "term": "Kinesin",
+     "meaning": "A molecule inside a cell that carries loads along tracks, one tiny step at a time.",
+     "example": "Kinesin takes about a hundred steps each second.",
+     "art": "A labelled drawing that shows this scene: Kinesin takes about a hundred steps each second."
+    },
+    {
+     "term": "Agni",
+     "meaning": "The fire of digestion in the Ayurvedic text the Charaka Samhita, which cooks food a second time and turns it into the body's own tissues.",
+     "example": "Old Indian writers asked what agni was long before anyone measured the heat of a body.",
+     "art": "A labelled drawing that shows this scene: Old Indian writers asked what agni was long before anyone measured the heat of a body."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "count",
+    "p": "Sea water is 28 degrees Celsius at the top and 5 deep down. What is the best share, to the nearest per cent?",
+    "a": "8",
+    "why": "In kelvin they are 301 and 278. 1 − 278 ÷ 301 = 0.076, which is about 8 per cent.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 25
+  }
+ ]
+}

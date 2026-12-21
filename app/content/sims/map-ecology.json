@@ -1,0 +1,54 @@
+{
+  "sci.ecology.food-chains": [
+    {
+      "id": "food-web",
+      "title": "Build and break a food web",
+      "why": "Take one animal or plant out of a grassland web and see who is affected, and see the decomposers at work."
+    },
+    {
+      "id": "energy-pyramid",
+      "title": "One hundred grains: the energy pyramid",
+      "why": "Slide how much energy passes on at each step and see why there are many plants and few hunters."
+    }
+  ],
+  "sci.ecology.populations": [
+    {
+      "id": "rats-and-snakes",
+      "title": "Rats and snakes",
+      "why": "Change how fast rats breed and how well snakes hunt, and watch the waves of numbers, with snakes always a little late."
+    }
+  ],
+  "sci.seeds-and-life-cycles.seed-dispersal": [
+    {
+      "id": "wind-seeds",
+      "title": "Seeds on the wind",
+      "why": "Drop a mango stone, a drumstick, a sal and a madar seed in changing wind and see which travels farthest."
+    }
+  ],
+  "sci.plants.water-transport": [
+    {
+      "id": "sun-shade-fan",
+      "title": "Sun, shade and fan: why water climbs",
+      "why": "Change sun, wind and damp air and watch red water climb a leafy and a bare branch."
+    }
+  ],
+  "sci.plants.plant-senses": [
+    {
+      "id": "shoot-to-light",
+      "title": "Why a shoot turns to the window",
+      "why": "Move the light, change its colour, cover the tip and see how a shoot bends towards light."
+    },
+    {
+      "id": "touch-me-not",
+      "title": "Touch-me-not folds",
+      "why": "Touch a lajvanti leaf and watch the signal run and the leaflets fold; look inside a joint."
+    }
+  ],
+  "sci.seeds-and-life-cycles.plant-life-cycle": [
+    {
+      "id": "seed-to-seed",
+      "title": "A moong plant: seed to seed",
+      "why": "Slide through about seventy days and meet the seven stages of a flowering plant's life."
+    }
+  ]
+}

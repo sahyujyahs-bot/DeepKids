@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The depths of the hole, the mines and the Earth are measured, and scientists agree on them.",
    "art": "An apple cut in half beside a cut-away Earth, with a pin barely pricking the apple's skin and a label on the Earth reading '12 km of 6,400 km'.",
-   "context": "This card shows how little of the Earth anyone has reached, so the reader sees why clues are needed."
+   "context": "This card shows how little of the Earth anyone has reached, so the reader sees why clues are needed.",
+   "tier": "req"
   },
   {
    "concept": "The rock gets hotter the deeper you go",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The temperatures were measured with instruments in mines and boreholes in many countries.",
    "art": "A cut-away of a deep mine shaft with thermometers at three depths showing higher and higher readings, and a steaming hot spring at the surface.",
-   "context": "This card gives the first clue about the inside of the Earth: it is hot, and the heat grows with depth."
+   "context": "This card gives the first clue about the inside of the Earth: it is hot, and the heat grows with depth.",
+   "tier": "req"
   },
   {
    "concept": "The whole Earth is much heavier than its surface rocks can explain",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The mass and size of the Earth have been measured many times since Cavendish, and the figures agree.",
    "art": "Three one-litre cubes on kitchen scales: water reading 1 kg, granite 2.7 kg and iron 7.9 kg, with a small Earth labelled 'average 5.5 kg per litre'.",
-   "context": "This card gives the second clue: the deep Earth must be made of something denser than rock."
+   "context": "This card gives the second clue: the deep Earth must be made of something denser than rock.",
+   "tier": "opt"
   },
   {
    "concept": "People in many lands pictured worlds inside the Earth long before anyone could test the idea",
@@ -94,7 +97,8 @@
     }
    ],
    "art": "Four small pictures side by side: an underground world with palaces, a ball of fire under a thin shell, Halley's nested hollow shells, and a solid ball.",
-   "context": "This card shows how people pictured the inside of the Earth before the modern clues, and which pictures were later ruled out."
+   "context": "This card shows how people pictured the inside of the Earth before the modern clues, and which pictures were later ruled out.",
+   "tier": "opt"
   },
   {
    "concept": "An earthquake sends waves right through the Earth, and instruments far away record them",
@@ -109,7 +113,8 @@
    "perspectives": [],
    "one_view": "Seismic waves are recorded every day, and their speeds in different rocks have been measured in laboratories.",
    "art": "A cut-away Earth with an earthquake marked on one side, curved wave paths passing through the inside, and small seismograph stations on the far side drawing wavy lines.",
-   "context": "This card introduces the main tool for studying the deep Earth: waves from earthquakes."
+   "context": "This card introduces the main tool for studying the deep Earth: waves from earthquakes.",
+   "tier": "req"
   },
   {
    "concept": "There are two main kinds of wave, and only one of them can pass through a liquid",
@@ -124,7 +129,8 @@
    "perspectives": [],
    "one_view": "The two kinds of wave and their behaviour in solids and liquids are tested physics.",
    "art": "Two rows of dots: in the first the dots bunch and spread along the row, labelled P wave, and in the second the dots move up and down across the row, labelled S wave, with the S wave stopping at a pool of blue.",
-   "context": "This card explains the two kinds of earthquake wave, which the next cards use to find the layers."
+   "context": "This card explains the two kinds of earthquake wave, which the next cards use to find the layers.",
+   "tier": "req"
   },
   {
    "concept": "The crust is the thin outer layer of rock, and it comes in two kinds",
@@ -139,7 +145,8 @@
    "perspectives": [],
    "one_view": "The boundary Mohorovičić found has since been detected under every continent and ocean.",
    "art": "A cut-away showing thick pale continental crust with a mountain, thin dark oceanic crust under the sea, and a dotted line beneath both labelled 'the boundary found in 1909'.",
-   "context": "This card describes the crust and tells how its lower edge was found."
+   "context": "This card describes the crust and tells how its lower edge was found.",
+   "tier": "req"
   },
   {
    "concept": "The mantle is the thick layer of hot rock that makes up most of the Earth",
@@ -154,7 +161,8 @@
    "perspectives": [],
    "one_view": "The thickness of the mantle comes from seismic waves, and its rock type from samples brought up by volcanoes. Scientists agree on both.",
    "art": "A cut-away of the Earth with the mantle shaded green and a narrow pipe of kimberlite carrying tiny diamonds from deep in the mantle up to the surface.",
-   "context": "This card describes the mantle and shows that a few real pieces of it reach the surface."
+   "context": "This card describes the mantle and shows that a few real pieces of it reach the surface.",
+   "tier": "req"
   },
   {
    "concept": "Mantle rock is solid, and it still flows, very slowly",
@@ -177,7 +185,8 @@
     }
    ],
    "art": "A cut-away of the mantle with slow looping arrows, red rising from the core and blue sinking from the top, and a fingernail beside it labelled 'the same speed'.",
-   "context": "This card explains the most surprising fact about the mantle: it is solid and it moves."
+   "context": "This card explains the most surprising fact about the mantle: it is solid and it moves.",
+   "tier": "rec"
   },
   {
    "concept": "S waves vanish on the far side of the Earth, which shows that the outer core is liquid",
@@ -192,7 +201,8 @@
    "perspectives": [],
    "one_view": "The missing S waves have been confirmed by every large earthquake recorded since, and scientists agree that the outer core is liquid.",
    "art": "A cut-away Earth with an earthquake at the top, S waves reaching stations around the upper part, and a wide shaded zone at the bottom marked 'no S waves arrive here'.",
-   "context": "This card shows how missing waves revealed a liquid layer that nobody has ever seen."
+   "context": "This card shows how missing waves revealed a liquid layer that nobody has ever seen.",
+   "tier": "req"
   },
   {
    "concept": "Inge Lehmann found a solid inner core inside the liquid one",
@@ -207,7 +217,8 @@
    "perspectives": [],
    "one_view": "Later records, and waves that could only have crossed a solid, confirmed Lehmann's result.",
    "art": "A cut-away of the core with a P wave bouncing off a small solid ball in the centre and reaching a station in the zone where no P wave was expected.",
-   "context": "This card tells how the innermost layer was found, and why it is solid although it is so hot."
+   "context": "This card tells how the innermost layer was found, and why it is solid although it is so hot.",
+   "tier": "req"
   },
   {
    "concept": "Three separate clues say the core is mostly iron",
@@ -229,7 +240,8 @@
     }
    ],
    "art": "Three clue cards in a row: a scale showing the heavy Earth, an iron meteorite with a cut and polished face, and a compass, all with arrows pointing to a metal ball.",
-   "context": "This card shows how scientists can name the metal of a place they cannot sample, and where their knowledge stops."
+   "context": "This card shows how scientists can name the metal of a place they cannot sample, and where their knowledge stops.",
+   "tier": "rec"
   },
   {
    "concept": "The layers formed when the young Earth was hot enough for heavy metal to sink",
@@ -244,7 +256,8 @@
    "perspectives": [],
    "one_view": "Scientists agree that the layers formed by sinking and rising. How much of today's heat is left over and how much is new is still being measured.",
    "art": "Three stages of the young Earth: a mixed ball of rock and metal, a glowing ball with dark drops of iron sinking inwards, and a layered Earth with a metal centre.",
-   "context": "This card explains why the Earth has layers at all, and where its inner heat comes from."
+   "context": "This card explains why the Earth has layers at all, and where its inner heat comes from.",
+   "tier": "opt"
   },
   {
    "concept": "Liquid iron moving in the outer core makes the Earth a magnet",
@@ -271,7 +284,8 @@
     }
    ],
    "art": "A cut-away Earth with swirling arrows in the liquid outer core and curved magnetic field lines looping out from the poles, with a small compass on the surface.",
-   "context": "This card connects the liquid outer core to the compass, and shows that the deep Earth reaches the surface every moment."
+   "context": "This card connects the liquid outer core to the compass, and shows that the deep Earth reaches the surface every moment.",
+   "tier": "opt"
   },
   {
    "concept": "Many living beings sense the Earth's magnetic field and steer by it",
@@ -294,7 +308,8 @@
     }
    ],
    "art": "A flock of geese flying over mountains and a sea turtle swimming below, both crossed by faint curved lines of the magnetic field, with a small inset of a bacterium holding a chain of crystals.",
-   "context": "This card shows that the Earth's core matters to living beings, who use its magnetic field to travel."
+   "context": "This card shows that the Earth's core matters to living beings, who use its magnetic field to travel.",
+   "tier": "opt"
   },
   {
    "concept": "The outer shell of the Earth is broken into stiff plates that ride on softer rock",
@@ -309,7 +324,8 @@
    "perspectives": [],
    "one_view": "The plates and their speeds are measured by satellites and by seismographs, and scientists agree on them.",
    "art": "A cut-away of the top 300 kilometres of the Earth showing a stiff upper slab made of crust and upper mantle, a softer layer beneath, and a world map above with the plate edges drawn in.",
-   "context": "This card joins the layers inside the Earth to the plates on the outside."
+   "context": "This card joins the layers inside the Earth to the plates on the outside.",
+   "tier": "rec"
   },
   {
    "concept": "What moves the plates? Scientists give more than one answer",
@@ -335,7 +351,8 @@
     }
    ],
    "art": "A side view of two plates: on the left, mantle arrows carrying a plate like a belt, and on the right, the heavy edge of a plate sinking into the mantle and pulling the rest behind it.",
-   "context": "This card shows that even the cause of plate movement is still argued about, and gives each view."
+   "context": "This card shows that even the cause of plate movement is still argued about, and gives each view.",
+   "tier": "opt"
   },
   {
    "concept": "India is a plate that broke away from a southern land and is still pushing into Asia",
@@ -358,7 +375,8 @@
     }
    ],
    "art": "Four small globes in a row showing India joined to the southern lands, India alone in the ocean, India touching Asia, and India today with the Himalayas marked.",
-   "context": "This card tells how the moving inside of the Earth carried India to where it is and built the Himalayas."
+   "context": "This card tells how the moving inside of the Earth carried India to where it is and built the Himalayas.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings have been found kilometres down in solid rock",
@@ -381,7 +399,8 @@
     }
    ],
    "art": "A magnified view of a thin crack in dark rock with water in it and a few rod-shaped bacteria, with a depth marker reading '2.8 km below the surface'.",
-   "context": "This card shows that the inside of the Earth is a home for living beings, far below where sunlight reaches."
+   "context": "This card shows that the inside of the Earth is a home for living beings, far below where sunlight reaches.",
+   "tier": "opt"
   },
   {
    "concept": "Much about the deep Earth is still unknown, and scientists say so",
@@ -407,7 +426,8 @@
     }
    ],
    "art": "A cut-away Earth drawn like a blurry scan, with two large fuzzy shapes at the base of the mantle under Africa and the Pacific, and question marks beside them and beside the inner core.",
-   "context": "This card marks the edge of what is known about the inside of the Earth."
+   "context": "This card marks the edge of what is known about the inside of the Earth.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -653,12 +673,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about two measures of cornflour to one of water, adding water a spoon at a time), a backup powder (custard powder or arrowroot), and a clear note that the mix is only a model: the mantle flows because it is hot and under pressure, for a different reason from the mix. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Slow Flow test (e1) uses about two measures of cornflour to one of water, added a spoon at a time, with custard powder or arrowroot as the backup, and says plainly that the mix is a model. It has not been tried at home, so its results say 'usually'. The mix goes in the bin and never down the sink. The mystery tubs (e2) need a second person to fill them. The nail project (p1) says that nail growth varies between people and that a ruler may not show a weekly change.",
+  "note": "Deep fields only. The main investigation is written on paper and has not been tried, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range (about two measures of cornflour to one of water, adding water a spoon at a time), a backup powder (custard powder or arrowroot), and a clear note that the mix is only a model: the mantle flows because it is hot and under pressure, for a different reason from the mix. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Slow Flow test (e1) uses about two measures of cornflour to one of water, added a spoon at a time, with custard powder or arrowroot as the backup, and says plainly that the mix is a model. It has not been tried at home, so its results say 'usually'. The mix goes in the bin and never down the sink. The mystery tubs (e2) need a second person to fill them. The nail project (p1) says that nail growth varies between people and that a ruler may not show a weekly change. Fourth fact check 11 Dec 2026: 7 confirmed, 0 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "The Slow Flow test: a bowl of thick cornflour-and-water mix is tested with quick forces and slow forces. The child first guesses whether it is a solid or a liquid, then taps it fast with a finger and presses a finger in slowly, rolls a ball of it quickly in the hands and then holds the hand still, and rests a coin on it and times how long the coin takes to sink. Each test is done three times.",
-  "verify": [
-   "Checked 2026-12-03: unverified after repeated searches, Heraclitus's sayings as worded in the lesson (fragments vary by translation, left hedged as 'sayings attributed to'); the size of the stiff shell 'about 100 kilometres' (sources give about 50 to 250 km, hedged with 'about'); Chennai and Hyderabad moving 'northeast' (the plate speed of about 5 centimetres a year was confirmed, the exact direction of each city was not); the plate count of 'seven or eight' (counts range from 7 to 15, now worded 'by one count'); the P-wave crossing time 'about twenty minutes' (supported only by a rough sum from average wave speeds, not by a travel-time table).",
-   "Checked 2026-12-03: unverified after repeated searches, cultural items: the Chandogya banyan-seed teaching and the Atharva Veda hymn to the Earth were confirmed to exist, but the lesson's paraphrases were not checked word by word against a translation."
-  ],
+  "verify": [],
   "flashcard_words": [
    "crust",
    "mantle",
@@ -721,55 +738,55 @@
    "term": "Crust",
    "meaning": "The thin outer layer of rock that we live on.",
    "example": "The hills, the sea floor and the ground under your feet are all crust.",
-   "art": "A cut-away Earth with a very thin brown outer skin."
+   "art": "Cut-away Earth as a circle with a wedge removed. The outermost layer is a very thin brown band, drawn thinner than a boiled-egg shell, the interior left pale grey. A tiny house stands on the brown skin. Label: crust."
   },
   {
    "term": "Mantle",
    "meaning": "The thick layer of hot, dense rock between the crust and the core.",
    "example": "Lumps of mantle rock are sometimes torn off by volcanoes and carried to the surface.",
-   "art": "A cut-away Earth with a thick orange layer under the thin crust."
+   "art": "Cut-away Earth with a wedge removed. A thick orange layer fills the space between the thin brown crust and the centre ball; the crust is a thin brown line on top. Label: mantle."
   },
   {
    "term": "Core",
    "meaning": "The metal ball at the centre of the Earth, made of an outer liquid part and an inner solid part.",
    "example": "The core is more than 2,900 kilometres below your feet, and its movement turns a compass needle.",
-   "art": "A cut-away Earth with a grey-white ball at the centre."
+   "art": "Cut-away Earth with a wedge removed: thin brown crust, thick orange mantle, and at the centre one large ball made of two parts, an outer yellow ring and a grey-white ball inside. A bracket around both parts. Label: core."
   },
   {
    "term": "Outer core",
    "meaning": "The layer of liquid metal that surrounds the inner core.",
    "example": "Earthquake waves that shake rock sideways cannot cross the outer core.",
-   "art": "A thick ring of swirling silver liquid around a small ball."
+   "art": "Cut-away Earth centre only: a thick ring of swirling silver-yellow liquid with curved flow arrows, surrounding a small grey-white ball. Orange mantle around the outside. Label: outer core."
   },
   {
    "term": "Inner core",
    "meaning": "The solid ball of metal at the very centre of the Earth.",
    "example": "The inner core stays solid, because the weight of the whole planet presses on it.",
-   "art": "A small bright ball at the centre of a cut-away Earth."
+   "art": "Cut-away Earth centre only: a small bright grey-white solid ball at the very middle, surrounded by a ring of swirling yellow liquid, with inward arrows pressing on the ball from all sides. Label: inner core."
   },
   {
    "term": "Borehole",
    "meaning": "A narrow, deep hole drilled into the ground to take samples or measure temperature.",
    "example": "The deepest borehole in the world goes a little over 12 kilometres down, in northern Russia.",
-   "art": "A tall drilling rig above a thin, very deep hole."
+   "art": "Tall drilling rig standing on flat ground, with a thin vertical hole drawn far below it through grey rock layers, much longer than the rig is tall. A short ruler-like arrow along the hole. Label: borehole."
   },
   {
    "term": "Mine",
    "meaning": "A place dug into the ground to take out rock, metal or gems.",
    "example": "The Kolar Gold Fields in Karnataka were deep mines where the rock was very hot.",
-   "art": "A lift cage going down a mine shaft with rock layers on each side."
+   "art": "Cross-section of ground: a vertical shaft with a lift cage on a cable going down, rock layers in bands on both sides, and a tunnel at the bottom with a lamp. Rock near the bottom shaded red. Label: Kolar mine."
   },
   {
    "term": "Temperature",
    "meaning": "How hot or cold something is, measured in degrees Celsius.",
    "example": "Deep in the Kolar mines the rock was hot enough to burn a hand.",
-   "art": "A thermometer pushed into a hole in rock."
+   "art": "Cross-section of rock with a dial thermometer pushed into a drilled hole, the glass tube reading high with the red liquid near the top. Small wavy heat lines rise from the rock around it. Label: temperature."
   },
   {
    "term": "Heat",
    "meaning": "What passes from a hotter thing to a cooler thing and warms the cooler one.",
    "example": "Heat from deep inside the Earth leaks out slowly through the ground everywhere.",
-   "art": "Wavy arrows rising from the ground through a cut-away hillside."
+   "art": "Cut-away hillside showing orange hot rock deep below and grey rock above. Wavy red arrows rise slowly from the deep rock up through the ground to the surface grass, getting fainter. Label: heat leaking out."
   },
   {
    "term": "Hot spring",
@@ -781,19 +798,19 @@
    "term": "Density",
    "meaning": "How much mass is packed into a given space.",
    "example": "A bottle of sand is much heavier than the same bottle of cotton wool, because sand is denser.",
-   "art": "Two identical jars on a balance, one of sand and one of cotton wool."
+   "art": "Balance scale with two identical glass jars of the same size: the left jar full of sand sits low, the right jar full of cotton wool sits high. Small label under each jar. Label: sand, cotton wool."
   },
   {
    "term": "Mass",
    "meaning": "The amount of material in something, which we measure in kilograms.",
    "example": "A litre of water has a mass of 1 kilogram.",
-   "art": "A one-litre bottle of water beside a 1 kilogram weight on a scale."
+   "art": "A kitchen scale with one 1-litre transparent bottle of water on one pan and a 1 kilogram metal weight on the other pan; the pans level. Bottle marked 1 litre, weight marked 1 kg."
   },
   {
    "term": "Hollow",
    "meaning": "Empty inside, with a space where the middle should be.",
    "example": "A coconut shell with no kernel is hollow and gives a ringing knock.",
-   "art": "A coconut shell cut in half showing an empty space."
+   "art": "A coconut shell cut in half on a table, the cut face showing a brown rim and an empty, hollow inside. A small knock mark with sound lines beside the shell. Label: hollow."
   },
   {
    "term": "Molten",
@@ -805,85 +822,85 @@
    "term": "Earthquake",
    "meaning": "A sudden shaking of the ground when rock deep below breaks and slips.",
    "example": "A strong earthquake in Indonesia can be recorded in Hyderabad a few minutes later.",
-   "art": "A crack in the ground with waves spreading out from it."
+   "art": "Side cross-section of ground with a grey crack, the fault, and rock on one side slipped down. Waves in curved lines spread out from the crack through the rock, and small houses on the surface shake with short lines. Label: earthquake."
   },
   {
    "term": "Seismic wave",
    "meaning": "A shaking that travels through rock from an earthquake.",
    "example": "Seismic waves spread out in all directions like ripples on a pond.",
-   "art": "Circles spreading out from a point deep in a cut-away Earth."
+   "art": "Cut-away Earth with a small red dot deep inside the crust. Several rings spread outward in all directions from the dot, like ripples on a pond, fading as they grow. Label: seismic waves."
   },
   {
    "term": "Seismograph",
    "meaning": "An instrument that records the shaking of the ground as a wavy line.",
    "example": "A seismograph writes down exactly when each wave arrives.",
-   "art": "A drum with paper and a pen drawing a wavy line."
+   "art": "A seismograph: a round paper drum on a stand turning slowly, a pen on an arm touching the paper and drawing a wavy line that starts flat and grows into tall zigzags. Label: seismograph."
   },
   {
    "term": "P wave",
    "meaning": "The faster kind of earthquake wave, which squeezes and stretches rock along its path and can pass through solids and liquids.",
    "example": "A P wave is the first wave to reach a seismograph after an earthquake.",
-   "art": "A row of dots bunching and spreading as a squeeze runs along it."
+   "art": "A long row of evenly spaced dots with the middle bunched tightly and the neighbours spread apart. An arrow shows the bunched part moving along the row, in the same direction as the row. Label: P wave."
   },
   {
    "term": "S wave",
    "meaning": "The slower kind of earthquake wave, which shakes rock from side to side and can pass only through solids.",
    "example": "S waves stop where a liquid begins.",
-   "art": "A rope with a sideways wiggle running along it."
+   "art": "A long rope laid across the page with a single sideways wiggle in it, and an arrow showing the wiggle moving along the rope, while another small arrow shows the rope pieces moving up and down. Label: S wave."
   },
   {
    "term": "Solid",
    "meaning": "A material that keeps its own shape, because its parts stay in place.",
    "example": "A stone, a steel spoon and a table are solids.",
-   "art": "A steel bowl, a stone and a wooden block."
+   "art": "Three solid objects on a table with equal spacing: a steel bowl, a grey stone and a wooden block, each keeping its own shape. A thin outline around each. Label: solids."
   },
   {
    "term": "Liquid",
    "meaning": "A material that flows and takes the shape of its container.",
    "example": "Water poured from a jug takes the shape of the glass.",
-   "art": "Water poured from a jug into a glass."
+   "art": "A clear jug pouring blue water into a tall round glass. The water in the glass takes the glass's shape and stands level at the top, with a few ripple marks at the surface. Label: liquid."
   },
   {
    "term": "Boundary",
    "meaning": "A line where one layer ends and the next begins.",
    "example": "Andrija Mohorovičić found the boundary between the crust and the mantle from earthquake waves.",
-   "art": "A layered cake with a bright line between two layers."
+   "art": "A layered cake cut open, the layers seen in section, with a bright yellow line between two of the layers marking the join. An arrow points to the bright line. Label: boundary."
   },
   {
    "term": "Continental crust",
    "meaning": "The thick, light and often very old part of the crust that makes up the continents.",
    "example": "The grey rock of Lalbagh hill in Bengaluru is old continental crust.",
-   "art": "A cross-section of a continent with a thick grey layer."
+   "art": "Cross-section of a continent: a thick grey layer of crust on top of orange mantle, with hills at the surface; the grey layer clearly thicker than the ocean one. Label: continental crust."
   },
   {
    "term": "Oceanic crust",
    "meaning": "The thin, dark, dense and young part of the crust under the sea floor.",
    "example": "No ocean floor is older than about 200 million years, because old floor sinks back into the Earth.",
-   "art": "A cross-section of an ocean with a thin dark layer on the floor."
+   "art": "Cross-section of an ocean: blue water on top of a thin dark layer on the sea floor, with orange mantle underneath; the thin dark layer drawn about a fifth as thick as the continent's crust beside it (about 7 km against about 35 km). Label: oceanic crust."
   },
   {
    "term": "Granite",
    "meaning": "A light-coloured rock made of large grains, found in many hills of south India.",
    "example": "Many of the round boulders in the hills near Hampi are granite.",
-   "art": "A grey-pink speckled boulder."
+   "art": "A rounded boulder resting on a hillside, grey and pink with large speckled grains clearly visible, shown with a close-up circle of its big grains. Label: granite."
   },
   {
    "term": "Basalt",
    "meaning": "A dark, dense rock that forms when lava cools.",
    "example": "The black rock around Pune and Mumbai is basalt.",
-   "art": "A dark grey rock with a fine smooth grain."
+   "art": "A dark grey rock with a fine, smooth, almost grainless surface, next to a small black lava flow cooling into similar rock. Label: basalt."
   },
   {
    "term": "Mineral",
    "meaning": "A natural solid, made in the ground, from which rocks are built.",
    "example": "Olivine is a green mineral found in mantle rock.",
-   "art": "Three coloured crystals on a table."
+   "art": "Three crystals of different colours (green, white and pink) with flat shining faces standing on a table, each with a small tag. Beside them a piece of rock with crystals visible in its grain. Label: minerals."
   },
   {
    "term": "Olivine",
    "meaning": "A green mineral found in the rock of the mantle.",
    "example": "Pieces of mantle rock brought up by volcanoes are rich in olivine.",
-   "art": "A small green crystal beside a dark rock."
+   "art": "A rock chunk of dark mantle rock held up with small green olivine crystals glittering inside it, and a separate small green crystal in front. Label: olivine."
   },
   {
    "term": "Diamond",
@@ -895,19 +912,19 @@
    "term": "Kimberlite",
    "meaning": "A rock that rises fast from deep in the Earth and can carry diamonds up with it.",
    "example": "Kimberlite is found at Wajrakarur in Andhra Pradesh.",
-   "art": "A pipe of dark rock rising from deep below a hill."
+   "art": "Cross-section of a hill with a narrow carrot-shaped pipe of dark rock rising from deep below it to the surface, with tiny sparkling diamonds drawn in the pipe. Label: kimberlite."
   },
   {
    "term": "Pressure",
    "meaning": "The push of weight pressing on a thing from all sides.",
    "example": "Deep in the Earth the weight of all the rock above presses very hard.",
-   "art": "Arrows pressing in on a small ball buried in rock."
+   "art": "A small ball buried in grey rock, with many arrows pressing in from every side towards the ball, and a thick stack of rock layers above drawn to show weight. Label: pressure."
   },
   {
    "term": "Convection",
    "meaning": "The slow turning over of a material when its hot part rises and its cool part sinks.",
    "example": "The mantle turns over by convection at a few centimetres a year.",
-   "art": "A loop of arrows rising on one side and sinking on the other."
+   "art": "A closed loop of arrows inside the orange mantle: hot red arrow rising on the left, a cooler blue arrow sinking on the right, and a curved arrow joining them across the top and bottom. Label: convection."
   },
   {
    "term": "Glacier",
@@ -919,49 +936,49 @@
    "term": "Iron",
    "meaning": "A heavy, hard metal that is the main metal of the Earth's core.",
    "example": "A litre of iron has a mass of about 7.9 kilograms.",
-   "art": "A grey iron bar with a magnet beside it."
+   "art": "A grey iron bar lying on a table with a small horseshoe magnet pulling a few iron nails towards it. A 1-litre cube beside the bar marked about 7.9 kg. Label: iron."
   },
   {
    "term": "Nickel",
    "meaning": "A silvery metal that is often found mixed with iron.",
    "example": "Some meteorites are lumps of iron mixed with nickel.",
-   "art": "A shiny silver-grey coin-sized piece of metal."
+   "art": "A shiny silver-grey coin-sized piece of metal on a table, with light glints on its surface, drawn beside a small iron lump of similar colour. Label: nickel."
   },
   {
    "term": "Meteorite",
    "meaning": "A stone or lump of metal from space that has fallen to the Earth.",
    "example": "Some meteorites are lumps of iron and nickel, probably from the cores of small worlds that broke apart.",
-   "art": "A dark lump of metal in a field with a small crater."
+   "art": "A dark rough lump of metal lying in a field, partly sunk in a small crater with scorched grass around it. A faint dotted streak across the sky shows where it came from. Label: meteorite."
   },
   {
    "term": "Atom",
    "meaning": "A tiny building block of everything, too small to see.",
    "example": "The iron in your blood is made of the same kind of atom as the iron in the Earth's core.",
-   "art": "A greatly magnified ball with a smaller dot at the centre."
+   "art": "A greatly magnified ball with a small dot at the centre and a faint cloud of tiny dots around it, shown inside a magnifier circle with a little iron nail beside it. Label: atom."
   },
   {
    "term": "Uranium",
    "meaning": "A heavy metal whose atoms slowly break apart and give out heat.",
    "example": "Heat from uranium in the rock helps to keep the inside of the Earth hot.",
-   "art": "A lump of dull metal inside a layer of rock, with wavy lines of heat."
+   "art": "A lump of dull grey-black metal sitting inside a layer of rock, with wavy red lines of heat rising from it through the rock. Label: uranium."
   },
   {
    "term": "Magnetic field",
    "meaning": "The space around a magnet or the Earth where a compass needle is turned.",
    "example": "The Earth's magnetic field turns a compass needle to point roughly north.",
-   "art": "Curved lines going from one pole of the Earth to the other."
+   "art": "Earth as a circle with a small bar magnet inside it; curved field lines run from the south pole round the outside to the north pole, tight at the poles and wider at the equator. Label: magnetic field."
   },
   {
    "term": "Compass",
    "meaning": "An instrument with a magnetised needle that turns to point roughly north.",
    "example": "A phone compass or a ship's compass is turned by the Earth's magnetic field.",
-   "art": "A round compass with a red needle pointing up."
+   "art": "A round compass seen from above with a red needle pointing up toward the letter N and a white end pointing down to S; E and W marked. Label: compass."
   },
   {
    "term": "Electric current",
    "meaning": "A flow of electric charge along a wire or through moving metal.",
    "example": "A current flows in a torch's wire when a cell lights the bulb.",
-   "art": "A torch with a cell, a wire and a lit bulb, and small arrows along the wire."
+   "art": "A simple circuit: a torch cell, a wire loop and a lit bulb, with small arrows along the wire all pointing in the same direction round the loop. Label: electric current."
   },
   {
    "term": "Magnetic pole",
@@ -973,13 +990,13 @@
    "term": "Microbe",
    "meaning": "A living being too small to see without a microscope.",
    "example": "Microbes live in tiny cracks in rock kilometres below the ground.",
-   "art": "A drop of water magnified to show tiny moving cells."
+   "art": "A drop of water on a glass slide, with a magnified circle beside it showing many tiny round and rod-shaped cells, some with small tails. A microscope outline in the corner. Label: microbes."
   },
   {
    "term": "Bacterium",
    "meaning": "A very small living being with one cell, found nearly everywhere on Earth.",
    "example": "Some bacteria grow a chain of tiny magnetic crystals that lines them up with the Earth's field.",
-   "art": "A rod-shaped cell with a chain of small crystals inside."
+   "art": "A rod-shaped bacterium drawn large, with a chain of small dark crystals in a line inside it, and a little arrow showing it pointing along a magnetic field line. Label: bacterium."
   },
   {
    "term": "Crystal",
@@ -1027,7 +1044,7 @@
    "term": "Collision",
    "meaning": "A crash, when two moving things hit each other.",
    "example": "India's collision with Asia pushed up the Himalayas.",
-   "art": "Two large land masses pressing together, with mountains rising between them."
+   "art": "Side view of two large land masses, one on each side, pressing against each other with arrows pointing inward, and between them rock folded upward into tall snow-capped mountains. Label: collision."
   },
   {
    "term": "Model",
@@ -1039,13 +1056,13 @@
    "term": "Magnetism",
    "meaning": "The pull or push that a magnet puts on iron and on other magnets.",
    "example": "A fridge magnet sticks to a steel door because of magnetism.",
-   "art": "A small magnet sticking to a steel fridge door."
+   "art": "A small magnet in the shape of a cartoon fruit sticking flat to the steel door of a fridge, with a few short lines between the magnet and the door showing the pull. Label: magnetism."
   },
   {
    "term": "Gravity",
    "meaning": "The pull that everything with mass has on everything else, which holds us to the ground.",
    "example": "Gravity pulls a dropped stone down, and it also holds the Moon near the Earth.",
-   "art": "A stone falling towards the ground with an arrow pointing down."
+   "art": "A grey stone in mid-air falling towards the ground, with a big arrow pointing down from it and a smaller arrow pointing up from the ground toward the stone. The Moon high in the corner with a curved path. Label: gravity."
   },
   {
    "term": "Energy",
@@ -1057,7 +1074,7 @@
    "term": "Evidence",
    "meaning": "Facts you can check that help to show if an idea is true.",
    "example": "The missing S waves are evidence that the outer core is liquid.",
-   "art": "A magnifying glass over a seismograph trace."
+   "art": "A seismograph trace on paper with tall zigzags where the first waves arrive, then a gap where the S waves are missing, marked with a question mark, and a magnifying glass over the gap. Label: evidence."
   }
  ],
  "games": [
@@ -1091,19 +1108,35 @@
      "items": [
       {
        "f": "Crust",
-       "b": "1. Yes. Mines and boreholes have gone down into it. | 2. Yes, S waves pass through it. | 3. No, it is solid. | 4. No, it is only about 30 to 50 kilometres thick under the land. | 5. No, it is mostly rock. | 6. No, it is a thin skin. | 7. No, but diamonds are carried up through it. | 8. No, it is solid rock. | 9. Yes, we stand on it. | 10. No, it is the coolest layer."
+       "b": "1. Yes. Mines and boreholes have gone down into it. | 2. Yes, S waves pass through it. | 3. No, it is solid. | 4. No, it is only about 30 to 50 kilometres thick under the land. | 5. No, it is mostly rock. | 6. No, it is a thin skin. | 7. No, but diamonds are carried up through it. | 8. No, it is solid rock. | 9. Yes, we stand on it. | 10. No, it is the coolest layer.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mantle",
-       "b": "1. No. No mine or borehole has reached it. | 2. Yes, S waves pass through it, so it is solid. | 3. No, it is solid, though it flows very slowly. | 4. Yes, it is about 2,900 kilometres thick. | 5. No, it is hot rock. | 6. Yes, it makes up most of the planet. | 7. Yes, diamonds form in the deep mantle. | 8. No, the mantle is solid rock. | 9. No, it lies below the crust. | 10. No, it is cooler than the core."
+       "b": "1. No. No mine or borehole has reached it. | 2. Yes, S waves pass through it, so it is solid. | 3. No, it is solid, though it flows very slowly. | 4. Yes, it is about 2,900 kilometres thick. | 5. No, it is hot rock. | 6. Yes, it makes up most of the planet. | 7. Yes, diamonds form in the deep mantle. | 8. No, the mantle is solid rock. | 9. No, it lies below the crust. | 10. No, it is cooler than the core.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Outer core",
-       "b": "1. No. It is far too deep. | 2. No. S waves stop at it. | 3. Yes, it is liquid metal. | 4. Yes, it is about 2,200 kilometres thick. | 5. Yes, it is mostly iron. | 6. No, it is much smaller than the mantle. | 7. No, diamonds form in the mantle. | 8. Yes, its moving liquid iron makes the magnetic field. | 9. No, it is deep inside. | 10. No, the inner core is hotter."
+       "b": "1. No. It is far too deep. | 2. No. S waves stop at it. | 3. Yes, it is liquid metal. | 4. Yes, it is about 2,200 kilometres thick. | 5. Yes, it is mostly iron. | 6. No, it is much smaller than the mantle. | 7. No, diamonds form in the mantle. | 8. Yes, its moving liquid iron makes the magnetic field. | 9. No, it is deep inside. | 10. No, the inner core is hotter.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Inner core",
-       "b": "1. No. It is at the very centre. | 2. Yes, it is solid, and a solid can carry S waves. | 3. No, it is solid, held tight by the pressure. | 4. No, it is about 1,220 kilometres from centre to edge. | 5. Yes, it is mostly iron. | 6. No, it is a small ball. | 7. No, diamonds form in the mantle. | 8. No, its metal is solid. The liquid around it makes the field. | 9. No, it is at the very centre. | 10. Yes, it is the hottest part of the Earth."
+       "b": "1. No. It is at the very centre. | 2. Yes, it is solid, and a solid can carry S waves. | 3. No, it is solid, held tight by the pressure. | 4. No, it is about 1,220 kilometres from centre to edge. | 5. Yes, it is mostly iron. | 6. No, it is a small ball. | 7. No, diamonds form in the mantle. | 8. No, its metal is solid. The liquid around it makes the field. | 9. No, it is at the very centre. | 10. Yes, it is the hottest part of the Earth.",
+       "img": {
+        "src": "media/cards/structure-of-earth-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1338,7 +1371,8 @@
      "think": "Mantle rock rings like a solid when an earthquake wave crosses it, and flows over a million years. Does the answer to 'solid or liquid' depend on how long you watch?",
      "parent": "The mix is only a model. The mantle flows because it is hot and under great pressure. The mix flows slowly because its grains jam when pushed fast."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slow Flow: is a cornflour mix a solid or a liquid?\": about 1 cup of cornflour, about half a cup of water, wide steel bowl or plastic tub, spoon, tray or a sheet of newspaper, coin, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1479,7 +1513,8 @@
      "think": "Nobody can open the Earth. What would be your clues for something inside it?",
      "parent": "Put the rice back in the kitchen and the sand in a pot. Pour the water on a plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mystery tubs: what is inside, without opening?\": 4 identical plastic tubs or jars with lids, water, dry rice or dal, dry sand, crumpled paper, strong tape, labels or paper: A. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1570,7 +1605,8 @@
      "think": "If an earthquake wave reaches the far side of the Earth, and only the squeeze arrives, what could be in the middle?",
      "parent": "A liquid can be squeezed, so a P wave passes through it. Its parts slide past each other, so it cannot hold a sideways wiggle. That is why S waves stop at the liquid outer core."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Push waves and wiggle waves: two ways to send a shake\": 8 flat coins or carrom men, 2 rulers or 2 pencils, skipping rope or a long strip of cloth, chair or table leg, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1662,7 +1698,8 @@
      "think": "The Earth's layers formed from melted rock and iron. What stopped them from mixing again?",
      "parent": "The bottle is a model. Honey, water and oil are not rock and iron, and the Earth's layers formed from molten material that later cooled."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Layers in a bottle: heavy things sink, light things float\": tall clear plastic bottle or cup, 3 tablespoons of honey, 3 tablespoons of water coloured with a pinch of turmeric or a drop of food colour, 3 tablespoons of cooking oil, spoon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1743,7 +1780,8 @@
      "think": "If nobody has seen below the crust, how can we say anything about the layers?",
      "parent": "The mantle is the thickest. We know the rest from clues: waves, weight, space stones and compasses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Earth on a strip of paper: the layers drawn to scale\": strip of paper about 15 centimetres long and 4 centimetres wide, ruler with millimetres, pencil with a sharp point and 3 coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1852,7 +1890,8 @@
      "think": "If your nail kept this speed for a million years, how far would it grow? How far would India move at 5 centimetres a year?",
      "parent": "An example: 2 millimetres in 21 days is about 0.1 millimetre a day, which is about 3.5 centimetres a year. A million years at 5 centimetres a year is 50 kilometres. Do not worry if your answer is higher or lower. The point is that it is the same size as the speed of plates, a few centimetres a year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A slow speed you can measure: your fingernail and India\": fine permanent marker or a dot of nail polish, ruler with millimetres, magnifying glass, notebook and a pencil, calendar or the date on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1957,7 +1996,8 @@
     "Put a tray of dry rice on the base and look at how far the grains jump for a gentle tap and a strong tap.",
     "Tape a mirror to the weight and shine a torch on it, so the spot on the wall swings far for a tiny movement."
    ],
-   "your_turn": "Design your own way to show a tiny shake of the table. What did you change that made the marks clearer? How could you tell a shake that lasts a long time from one that is short?"
+   "your_turn": "Design your own way to show a tiny shake of the table. What did you change that made the marks clearer? How could you tell a shake that lasts a long time from one that is short?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a seismograph: tell a gentle shake from a strong one\": stiff board, cardboard carton or 2 sticks and strong tape, 500 millilitre plastic bottle half full of water or sand, about 40 centimetres of string and a thin marker pen, scissors, table and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

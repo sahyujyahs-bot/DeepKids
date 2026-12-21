@@ -70,7 +70,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the sprout test, where moong sprouts grew on a cloth and on a steel plate.",
-   "art": "The soil under a small plant drawn cut away, showing roots branching into thinner and thinner roots, wrapped round small grains of soil."
+   "art": "The soil under a small plant drawn cut away, showing roots branching into thinner and thinner roots, wrapped round small grains of soil.",
+   "tier": "req"
   },
   {
    "concept": "The stem holds the plant up and carries water",
@@ -84,7 +85,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the stem, the part between the roots and the leaves.",
-   "art": "A plant with a see-through stem, showing blue arrows of water going up and orange arrows of food going down to the roots."
+   "art": "A plant with a see-through stem, showing blue arrows of water going up and orange arrows of food going down to the roots.",
+   "tier": "req"
   },
   {
    "concept": "Leaves make food from sunlight",
@@ -98,7 +100,8 @@
    ],
    "perspectives": [],
    "context": "This card is about leaves, and how a plant makes food.",
-   "art": "A green leaf in sunlight with a soft arrow of air going in and a little heap of sugar drawn beside it."
+   "art": "A green leaf in sunlight with a soft arrow of air going in and a little heap of sugar drawn beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Flowers, fruits and seeds make new plants",
@@ -112,7 +115,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the top part of a plant: flowers, the fruits they grow into, and the seeds inside.",
-   "art": "Four small pictures in a row: a purple brinjal flower, a bee on the flower, a small green brinjal with the flower's cap, and a cut brinjal full of seeds."
+   "art": "Four small pictures in a row: a purple brinjal flower, a bee on the flower, a small green brinjal with the flower's cap, and a cut brinjal full of seeds.",
+   "tier": "rec"
   },
   {
    "concept": "The parts work for the whole plant",
@@ -126,7 +130,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how the six parts of a plant help each other.",
-   "art": "A plant drawn with a blue arrow going up from the roots to the leaves and an orange arrow going down from the leaves to the roots."
+   "art": "A plant drawn with a blue arrow going up from the roots to the leaves and an orange arrow going down from the leaves to the roots.",
+   "tier": "rec"
   },
   {
    "concept": "Do roots feel and choose?",
@@ -148,7 +153,8 @@
     }
    ],
    "context": "This card is about whether roots feel the soil and choose where to grow.",
-   "art": "A root tip under the soil turning round a small stone, with a wet patch of soil nearby that the root is growing towards."
+   "art": "A root tip under the soil turning round a small stone, with a wet patch of soil nearby that the root is growing towards.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -261,7 +267,7 @@
    "Where did the brinjal come from?"
   ],
   "art": [
-   "A city balcony in Kochi in the rain at night, with a tall brinjal plant in a pot bending in the wind.",
+   "A city balcony in Kochi in the rain at night, a tall brinjal plant in a pot bending in the wind, lit windows of a building behind.",
    "A girl bending over a fallen pot, looking at a lump of soil wrapped in a net of thin white roots.",
    "A grandmother showing a father how to lift the plant by the lump of soil, while the girl adds soil to the pot.",
    "A purple brinjal flower with a small bee inside, and a tiny green brinjal with a green cap on the next stem.",
@@ -863,7 +869,8 @@
      "art": "Close-up of the underside of the cloth, with small white root tips poking through between the threads.",
      "caption": "4. Look under the cloth for root tips."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sprouts Hold On: can roots grip?\": whole green moong, small bowl of water, thin, steel plates, two more plates or two lids, big bowl or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -971,7 +978,8 @@
      "art": "A child's drawing of a coriander plant with the words roots, stem and leaves written by a grown-up.",
      "caption": "3. Draw the plant and name the parts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Meet a Whole Plant: a coriander bunch from root to tip\": bunch of coriander, old newspaper, magnifying glass, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1053,7 +1061,8 @@
      "art": "A leaf under a sheet of paper and a child rubbing a crayon on its side across the paper, with the veins appearing.",
      "caption": "2. Rub a crayon over paper on the leaf to print the veins."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold a Leaf to the Light: find the veins\": two or three fresh leaves: palak, thin paper, crayon with the paper peeled off. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1148,7 +1157,8 @@
      "art": "A sheet of paper covered in small painted star prints, with a bhindi round dipped in paint beside it.",
      "caption": "2. Dip the cut bhindi in paint and stamp stars."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bhindi Star Stamps: find the seeds inside a fruit\": bhindi, kitchen knife and a chopping board, little poster paint or watercolour on a plate, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1275,7 +1285,8 @@
      "art": "Two lumps of soil on newspaper: one crumbled flat, one in the shape of a cup, wrapped in white roots, with moong seedlings on top.",
      "caption": "3. On day 14, tip both cups out and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Roots in a Clear Cup: watch roots grow and hold\": two clear plastic cups or two small paper cups, soil from a potted plant, whole green moong, saucer under each cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1378,7 +1389,8 @@
      "art": "A child pulling a paper plant out of the rice by the stem, while a second paper plant with spread-out roots lifts a heap of rice with it.",
      "caption": "2. Pull each plant slowly, the same way. Which one is hardest to pull out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Plant That Stays Put: roots that hold\": deep bowl of dry rice, straws, paper, thin card, tape, string or wool, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.community.community-and-helpers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "By the usual account, the first cash machine opened at a bank in London in 1967. India's first ATM is usually dated to 1987, in Mumbai."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "In 1984 the American biologist Gerald Wilkinson reported on vampire bats who share food. They share with relatives. They share just as much with roost mates who are likely to share back."
+  }
+ ]
+}

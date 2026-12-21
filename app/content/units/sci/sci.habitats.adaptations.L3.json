@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "Four panels, each with a problem and an answer: a dry desert and a fat cactus, a snowy rock and a furry snow leopard, a pond and a duck's webbed foot, a dark cave and a pale fish with no eyes.",
-   "context": "What is an adaptation? This card explains the word, and how to understand any adaptation by asking about the living thing's problem first."
+   "context": "What is an adaptation? This card explains the word, and how to understand any adaptation by asking about the living thing's problem first.",
+   "tier": "req"
   },
   {
    "concept": "Keeping water in a hot, dry place: plants",
@@ -182,7 +183,8 @@
    ],
    "perspectives": [],
    "art": "A fat, round cactus with spines next to a broad, thin banana leaf, with small arrows of water vapour leaving the banana leaf from all over, and only a few leaving the cactus.",
-   "context": "How do plants in deserts keep their water? This card explains, using shape, a waxy coat and tiny holes in the leaves."
+   "context": "How do plants in deserts keep their water? This card explains, using shape, a waxy coat and tiny holes in the leaves.",
+   "tier": "req"
   },
   {
    "concept": "Keeping cool and saving water: desert animals",
@@ -196,7 +198,8 @@
    ],
    "perspectives": [],
    "art": "A camel lying in the sand at noon, a fennec fox with huge ears in the shade of a bush, and a cut-away of a cool burrow under the dunes with a gerbil inside.",
-   "context": "How do animals live in the heat of a desert, with little water? This card explains how the camel, the desert fox and burrowing animals do it."
+   "context": "How do animals live in the heat of a desert, with little water? This card explains how the camel, the desert fox and burrowing animals do it.",
+   "tier": "req"
   },
   {
    "concept": "Keeping warm in the cold",
@@ -210,7 +213,8 @@
    ],
    "perspectives": [],
    "art": "A snow leopard asleep on a snowy rock with their long thick tail wrapped round their face, and behind them a crowd of emperor penguins huddled in a blizzard.",
-   "context": "How do animals keep warm in icy places? This card explains fur, fat, small ears, curling up and huddling."
+   "context": "How do animals keep warm in icy places? This card explains fur, fat, small ears, curling up and huddling.",
+   "tier": "req"
   },
   {
    "concept": "Living through freezing",
@@ -223,7 +227,8 @@
    ],
    "perspectives": [],
    "art": "A frozen frog lying under fallen leaves in snow, and next to them the same frog in spring sunshine, hopping away.",
-   "context": "Can a living thing freeze and still live? This card is about frogs that freeze solid, and plants that hug the ground."
+   "context": "Can a living thing freeze and still live? This card is about frogs that freeze solid, and plants that hug the ground.",
+   "tier": "opt"
   },
   {
    "concept": "Suited to life in water",
@@ -237,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "Under water: a streamlined fish with their fins, a duck's webbed foot paddling, a cut lotus stem showing its holes, and mangrove roots poking up from the mud.",
-   "context": "How are living things suited to water? This card explains gills, fins, webbed feet, oily feathers and air-filled plants."
+   "context": "How are living things suited to water? This card explains gills, fins, webbed feet, oily feathers and air-filled plants.",
+   "tier": "rec"
   },
   {
    "concept": "Living in the dark",
@@ -251,7 +257,8 @@
    ],
    "perspectives": [],
    "art": "A night scene: a slender loris with huge eyes on a branch, an owl turning their head, a cat's eyes shining in a torch beam, and a bat sending out sound waves towards a moth.",
-   "context": "How do animals find their way and their food in the dark? This card explains big eyes, eyeshine, whiskers and echolocation."
+   "context": "How do animals find their way and their food in the dark? This card explains big eyes, eyeshine, whiskers and echolocation.",
+   "tier": "rec"
   },
   {
    "concept": "Cave fish: why did they lose their eyes?",
@@ -277,7 +284,8 @@
     }
    ],
    "art": "Two fish side by side: a silvery river fish with big eyes, and a pale pink cave fish with no eyes, in a dark cave pool.",
-   "context": "Fish that live in dark caves often have no eyes. This card is about why, which scientists still discuss."
+   "context": "Fish that live in dark caves often have no eyes. This card is about why, which scientists still discuss.",
+   "tier": "rec"
   },
   {
    "concept": "Where do adaptations come from?",
@@ -303,7 +311,8 @@
     }
    ],
    "art": "A family tree of camels going back many generations, each one a little different, with the hot sun above them all.",
-   "context": "How did camels, cactuses and snow leopards come to be suited to their homes? This card gives the main answers people have given."
+   "context": "How did camels, cactuses and snow leopards come to be suited to their homes? This card gives the main answers people have given.",
+   "tier": "rec"
   },
   {
    "concept": "The same problem, the same answer",
@@ -316,7 +325,8 @@
    ],
    "perspectives": [],
    "art": "A cactus and a spiny euphorbia standing side by side, and below them a shark and a dolphin swimming in the same direction with the same shape.",
-   "context": "Why do living things that are not related sometimes look alike? This card explains that the same problem can lead to the same answer."
+   "context": "Why do living things that are not related sometimes look alike? This card explains that the same problem can lead to the same answer.",
+   "tier": "opt"
   },
   {
    "concept": "Every adaptation has a cost",
@@ -329,7 +339,8 @@
    ],
    "perspectives": [],
    "art": "A yak looking hot and unhappy on a sunny plain, next to the same yak happy on a snowy mountain.",
-   "context": "Is there a living thing that is suited to everywhere? This card explains why each adaptation fits one place and costs something."
+   "context": "Is there a living thing that is suited to everywhere? This card explains why each adaptation fits one place and costs something.",
+   "tier": "rec"
   },
   {
    "concept": "People adapt mostly with what they make",
@@ -342,7 +353,8 @@
    ],
    "perspectives": [],
    "art": "Three homes side by side: a flat-roofed Ladakhi house with a sunny window, a thick-walled mud hut with a thatched roof in the Thar, and a steep tiled roof in rainy Kerala.",
-   "context": "How do people live in hot, cold and wet places? This card explains how we mostly adapt with what we make."
+   "context": "How do people live in hot, cold and wet places? This card explains how we mostly adapt with what we make.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -919,7 +931,8 @@
      "art": "A child pressing a small square of tissue onto each towel, with the tissue from the flat towel dry and the others showing wet patches.",
      "caption": "3. Every 15 minutes, do the touch test with a dry tissue."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Wet Leaves: which one keeps its water longest?\": 3 paper kitchen towels of the same size. Or 3 same-sized pieces of thin old cotton cloth, bowl of water, 3 plates of the same kind, piece of thin plastic cut from a clean, pin, small squares of dry tissue or newspaper, fan or a sunny windowsill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1062,7 +1075,8 @@
      "art": "Two glasses of meltwater side by side, the one from the spread-out cubes fuller than the one from the huddle.",
      "caption": "3. Pour each plate's water into a glass and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Huddle Test: do ice cubes melt more slowly together?\": 12 ice cubes from the same tray, 2 plates of the same kind, 2 glasses of the same size, spoon, clock or timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1171,7 +1185,8 @@
      "art": "A hand holding two leaves sideways by their stalks: the coated one standing out straight, the plain one hanging limp.",
      "caption": "3. After a few hours, hold each leaf by its stalk."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Jelly Coat: does a waxy skin keep a leaf fresh?\": 2 fresh spinach, about half a teaspoon of petroleum jelly, plate, fan or a sunny windowsill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1250,7 +1265,8 @@
      "art": "The parent moving the spoon further away from the child's hand, with ripples spreading across the bucket.",
      "caption": "2. Say 'now' when you feel the water move."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Ripple: sense the water like a fish in the dark\": bucket or a big bowl, dupatta or scarf, steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1328,7 +1344,8 @@
      "art": "The same child sweeping a long rolled newspaper from side to side, touching a cushion ahead.",
      "caption": "2. Cross again with a paper whisker."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whisker Walk: find your way without your eyes\": dupatta or scarf, sheet of newspaper rolled into a long, few cushions. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1403,7 +1420,8 @@
      "art": "The same hand inside a thin plastic bag, fingers spread like a webbed foot, pushing a wave across the bucket.",
      "caption": "2. Put a bag over your hand and sweep again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Webbed Hand: paddle like a duck\": bucket or a big bowl, thin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1499,7 +1517,8 @@
      "art": "In a dark room, a torch beam lighting up a glowing spot inside the foil cup, while the black cup stays dark.",
      "caption": "2. In the dark, shine a torch at both. Which glows?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shining Eyes: why a cat's eyes glow in the dark\": 2 paper cups or small yoghurt cups of the same kind, small square of aluminium foil, 3 squares of black paper, tape or 2 rubber bands, pencil, torch, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1567,7 +1586,8 @@
      "art": "Round shiny water beads on a cabbage leaf next to a flat wet patch on a spinach leaf.",
      "caption": "2. Do the drops bead up or spread out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Coats in the Kitchen\": 4 or 5 different leaves from the kitchen or a potted plant: a cabbage leaf, spoon of water, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1624,7 +1644,8 @@
      "art": "A child's colourful drawing of a made-up desert animal with big ears, a fat tail and a burrow, each part labelled.",
      "caption": "2. Draw a creature with a feature for each problem."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design an Animal for a Place\": paper and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1718,7 +1739,8 @@
      "art": "An open notebook with ten pages of drawings, each with a problem and a feature written under it.",
      "caption": "3. Day 3: add three from far away and share it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Adaptation Notebook: ten living things near home\": notebook and pencil, window or balcony, vegetable and fish shop. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1797,7 +1819,8 @@
      "art": "Two plates under a fan, one with a plain flat wet towel, one with a pleated wet towel.",
      "caption": "2. Test your leaf beside a plain one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Best Desert Leaf\": 2 paper towels of the same size, bowl of water, 2 plates, piece of milk-packet plastic or cling film, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1864,7 +1887,8 @@
      "art": "A raft of sealed straws taped side by side, floating in a bucket with ten coins spread across it.",
      "caption": "2. Build a raft that holds 10 coins."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Float Like a Water Hyacinth\": drinking straws, aluminium foil, tape, bottle cap, 10 one-rupee coins, bucket of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

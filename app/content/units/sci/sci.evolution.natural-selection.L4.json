@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That members of a species differ is measured and agreed. The open part is the word 'species', which the card notes.",
    "art": "A row of nine peppered moths, running from white with black speckles to fully dark.",
-   "context": "This card names the first thing natural selection needs: differences within one species."
+   "context": "This card names the first thing natural selection needs: differences within one species.",
+   "tier": "req"
   },
   {
    "concept": "Many features pass from parents to their young",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A dark moth and a pale moth, each above a small cluster of eggs, with arrows to young moths of mostly the same colour.",
-   "context": "This card names the second thing natural selection needs: features that young get from their parents."
+   "context": "This card names the second thing natural selection needs: features that young get from their parents.",
+   "tier": "req"
   },
   {
    "concept": "Far more young are born than can live",
@@ -80,7 +82,8 @@
     }
    ],
    "art": "One moth laying a huge heap of eggs, with a thin stream of only two eggs marked as surviving to become moths.",
-   "context": "This card names the third thing natural selection needs: more young than can survive."
+   "context": "This card names the third thing natural selection needs: more young than can survive.",
+   "tier": "req"
   },
   {
    "concept": "Natural selection: put the three together and the group must change",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "Three small pictures joined by plus signs (different moths, parent and young, many eggs and few survivors) leading by an arrow to a group whose colour mix has shifted.",
-   "context": "This card joins the three needs into the one idea called natural selection."
+   "context": "This card joins the three needs into the one idea called natural selection.",
+   "tier": "req"
   },
   {
    "concept": "The peppered moth: from pale to dark in about fifty years",
@@ -116,7 +120,8 @@
    "perspectives": [],
    "one_view": "The dated collections are a record that anyone can recount, and nobody disputes that the change happened. What caused it is taken up in the next cards.",
    "art": "A timeline from 1848 to 1895 with two pie charts: almost all pale at the start, almost all dark at the end, and factory chimneys behind.",
-   "context": "This card gives the record of what happened to the moths, before any explanation."
+   "context": "This card gives the record of what happened to the moths, before any explanation.",
+   "tier": "req"
   },
   {
    "concept": "Why dark? Soot changed the trees, and birds hunt by sight",
@@ -138,7 +143,8 @@
     }
    ],
    "art": "Two tree trunks side by side: a lichen-covered trunk where a pale moth is nearly invisible and a dark moth stands out, and a sooty trunk where it is the other way round.",
-   "context": "This card gives the explanation for the moths' change: hiding from birds on trees that soot had blackened."
+   "context": "This card gives the explanation for the moths' change: hiding from birds on trees that soot had blackened.",
+   "tier": "req"
   },
   {
    "concept": "How strong was the selection? J. B. S. Haldane did the sum",
@@ -152,7 +158,8 @@
    "perspectives": [],
    "one_view": "Haldane's sum is arithmetic from the collectors' record. Later field counts gave figures of a similar size.",
    "art": "A notebook page with a rising curve labelled 'dark moths', from near zero in 1848 to near the top in 1895, and a pencil beside it.",
-   "context": "This card shows that the speed of a change tells us how strongly selection was acting."
+   "context": "This card shows that the speed of a change tells us how strongly selection was acting.",
+   "tier": "opt"
   },
   {
    "concept": "Testing the idea: Bernard Kettlewell's two woods",
@@ -166,7 +173,8 @@
    "perspectives": [],
    "one_view": "This card reports what Kettlewell did and counted. The arguments about whether his method was sound come in the next card.",
    "art": "A man with a moth trap and a notebook between two woods, one sooty and one clean, with tally marks of dark and pale moths recaptured under each.",
-   "context": "This card tells how the moth idea was first tested in the wild, with marked moths in two kinds of wood."
+   "context": "This card tells how the moth idea was first tested in the wild, with marked moths in two kinds of wood.",
+   "tier": "rec"
   },
   {
    "concept": "The doubts about the moth test, and how they were checked",
@@ -188,7 +196,8 @@
     }
    ],
    "art": "A man with binoculars at a window watching a bird take a dark moth from a pale branch, with a tall stack of record sheets beside him.",
-   "context": "This card tells how a famous experiment was doubted, and how scientists settled the doubt by doing it again more carefully."
+   "context": "This card tells how a famous experiment was doubted, and how scientists settled the doubt by doing it again more carefully.",
+   "tier": "rec"
   },
   {
    "concept": "Cleaner air, paler moths: the change ran backwards",
@@ -210,7 +219,8 @@
     }
    ],
    "art": "A line graph of dark moths near Liverpool rising to a peak about 1960 and falling to near zero by 2005, with a factory chimney fading into a clean tree.",
-   "context": "This card shows that the moths changed back when the air was cleaned, so selection has no fixed direction."
+   "context": "This card shows that the moths changed back when the air was cleaned, so selection has no fixed direction.",
+   "tier": "rec"
   },
   {
    "concept": "Where the first dark moth came from: a change in DNA that came before the soot",
@@ -232,7 +242,8 @@
     }
    ],
    "art": "A long strip of DNA letters with one extra block slotted into it, an arrow labelled 'about 1819', and a single dark moth among pale ones.",
-   "context": "This card answers where the dark colour came from, and shows that the change in DNA came before it was of any use."
+   "context": "This card answers where the dark colour came from, and shows that the change in DNA came before it was of any use.",
+   "tier": "rec"
   },
   {
    "concept": "Selection by people: farmers and breeders did it first",
@@ -255,7 +266,8 @@
     }
    ],
    "art": "A woman farmer holding up two ears of paddy, choosing one, with baskets of different rice grains around her and three dogs of different South Indian breeds behind.",
-   "context": "This card shows that people have long used selection on crops and animals, and that this gave Darwin his best evidence."
+   "context": "This card shows that people have long used selection on crops and animals, and that this gave Darwin his best evidence.",
+   "tier": "rec"
   },
   {
    "concept": "Charles Darwin: twenty years of collecting evidence",
@@ -269,7 +281,8 @@
    "perspectives": [],
    "one_view": "These are dated facts from Darwin's own notebooks and letters. The disputes about credit come in the next two cards.",
    "art": "A man at a cluttered desk with barnacle shells, a pigeon on the windowsill, piles of letters and a small ship drawn on a map on the wall.",
-   "context": "This card tells who Darwin was and why he held his idea back for twenty years."
+   "context": "This card tells who Darwin was and why he held his idea back for twenty years.",
+   "tier": "rec"
   },
   {
    "concept": "Alfred Russel Wallace: the same idea, from the other side of the world",
@@ -295,7 +308,8 @@
     }
    ],
    "art": "A man writing under a mosquito net in a bamboo house, with a young Malay assistant beside a table of bird skins, and a letter marked 'To C. Darwin'.",
-   "context": "This card tells how Wallace reached natural selection independently, and how his paper and Darwin's were made public together."
+   "context": "This card tells how Wallace reached natural selection independently, and how his paper and Darwin's were made public together.",
+   "tier": "opt"
   },
   {
    "concept": "Who thought of it first? Older ideas about how living beings fit their places",
@@ -328,7 +342,8 @@
     }
    ],
    "art": "Five small portraits in a row across time, from a Greek thinker to an Arab scholar with a book of animals to two men in Victorian coats, with a dotted line joining them.",
-   "context": "This card looks at older thinkers who wrote about the struggle of living beings, and asks how close they came to natural selection."
+   "context": "This card looks at older thinkers who wrote about the struggle of living beings, and asks how close they came to natural selection.",
+   "tier": "opt"
   },
   {
    "concept": "The peacock's tail: selection by who gets chosen as a mate",
@@ -354,7 +369,8 @@
     }
    ],
    "art": "A peacock with a full fanned train facing two peahens, one looking and one walking away, with a leopard's eyes in the bushes behind.",
-   "context": "This card tells of a feature that seems to harm its owner, and of the disagreement between Darwin and Wallace about it."
+   "context": "This card tells of a feature that seems to harm its owner, and of the disagreement between Darwin and Wallace about it.",
+   "tier": "opt"
   },
   {
    "concept": "Who does selection act on: one animal, a gene, or a whole group?",
@@ -379,8 +395,9 @@
      "explanation": "After years watching animals in Siberia, he wrote that helping one another is as much a part of surviving as competing is. He thought British writers saw only the fight."
     }
    ],
-   "art": "A honeybee stinging a large furry paw at the entrance of a hive, with the queen and rows of eggs shown inside.",
-   "context": "This card asks what natural selection really chooses between, using the worker bee who dies for her hive."
+   "art": "Cut-away of a honeybee hive entrance: outside, a worker bee stinging a large furry bear paw, her sting torn out; inside, a larger queen bee and rows of eggs in wax cells. Labels: 'worker', 'queen'.",
+   "context": "This card asks what natural selection really chooses between, using the worker bee who dies for her hive.",
+   "tier": "opt"
   },
   {
    "concept": "Natural selection is happening now, and you can count it",
@@ -393,8 +410,9 @@
    ],
    "perspectives": [],
    "one_view": "These are counts made by named teams and published. What they mean for the elephants' future is still being studied.",
-   "art": "A herd of African elephants where about half the females have no tusks, and beside them a shelf of twelve glass flasks with dates on labels.",
-   "context": "This card gives examples of natural selection measured in our own time, in elephants and in bacteria."
+   "art": "Two panels. Left: a herd of African elephants where about half the females have no tusks and half have tusks. Right: a shelf holding twelve glass flasks in a row, each with a small dated label. Plain flat colours.",
+   "context": "This card gives examples of natural selection measured in our own time, in elephants and in bacteria.",
+   "tier": "rec"
   },
   {
    "concept": "What natural selection cannot do",
@@ -409,7 +427,8 @@
    "perspectives": [],
    "one_view": "These limits follow from how selection works and are agreed. Whether living beings have other ways to meet change is a separate debate.",
    "art": "A giraffe with a red line showing a nerve looping from head down to the chest and back up to the throat.",
-   "context": "This card sets out the limits of natural selection, so that it is not mistaken for a planner."
+   "context": "This card sets out the limits of natural selection, so that it is not mistaken for a planner.",
+   "tier": "req"
   },
   {
    "concept": "Engineers borrow selection to design things",
@@ -423,7 +442,8 @@
    "perspectives": [],
    "one_view": "That these methods work is shown by the things built with them. No rival account is needed here.",
    "art": "A computer screen showing rows of bent-wire shapes, most crossed out and a few ticked, with one odd twisted antenna held in a hand in front.",
-   "context": "This card shows how people use the steps of selection to design machines and molecules."
+   "context": "This card shows how people use the steps of selection to design machines and molecules.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -715,7 +735,7 @@
    "term": "Species",
    "meaning": "One kind of living being, such as the peppered moth, the house crow or the neem tree. Members of one species can usually have young together.",
    "example": "Ten street dogs in one lane are all one species, though they look different.",
-   "art": "Several street dogs of different sizes and coats standing in one lane."
+   "art": "Five street dogs standing in one mud-walled lane, clearly different from each other: a small brown one, a large black one, a spotted one, a long-haired one and a short-legged one. One bracket over all five with the label 'one species'."
   },
   {
    "term": "Variation",
@@ -835,7 +855,7 @@
    "term": "Mate",
    "meaning": "A partner that an animal chooses to have young with.",
    "example": "A peahen chooses a mate from the peacocks who display.",
-   "art": "Two peafowl facing each other in a clearing."
+   "art": "A peacock in the foreground with his tail fanned wide and eye-spots showing, facing a smaller plain brown-green peahen in a clearing. A curved arrow runs from the peahen towards the peacock. Label: 'she chooses'."
   },
   {
    "term": "Tusk",
@@ -1075,7 +1095,8 @@
      "parent": "What this test cannot tell us: a real bird is not a game player. Real moths choose where to rest, and they fly at night. The test also has only six rounds and no real new colours. What would you test next? You could try a patterned cloth that is half newsprint and half dark.",
      "think": "The same moths were easy to find on one background and hard to find on the other. Was either colour ever 'better' by itself?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Barks Test: does the same hunter change a group of paper moths in opposite ways on two backgrounds?\": old newspaper, dark paper such as brown or black chart paper, dark cloth or bedsheet, scissors with rounded tips, pencil and a 3 centimetre strip of card, plastic cup, phone or clock with a seconds timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1300,7 +1321,8 @@
      "parent": "2 of 6 is one-third live and two-thirds die. In real life, far more die. A pair of peppered moths who lay 2,000 eggs need only two to live to replace them, so about 1,998 do not. Darwin did the same sum for elephants. This gap is why the colour of the survivors matters.",
      "think": "If most young must die, does it matter which ones live?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One pair, six young: how fast a lane fills if everyone lives\": calculator, squared paper or plain paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1388,7 +1410,8 @@
      "parent": "Epigenetic marks are real and have been shown in plants. How much they matter over many generations is still argued. Lamarck's idea, that a body's gains pass on, was a careful idea in 1809, and part of it survives in this small way.",
      "think": "Which would you rather test first: a plant or a dog? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Passed on or not? Sorting what a body gains from what genes hand down\": two plates or two sheets of paper labelled 'In the genes' and 'Gained in life', ten small pieces of paper or ten dried beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1479,7 +1502,8 @@
      "parent": "Tusklessness is inherited. In Gorongosa, tuskless females were about 18 out of 100 before the war and about half among the survivors. The model shows the direction and the model is not the real number. The model cannot tell us how many elephants were hunted from each family, or how the herd is doing today.",
      "think": "People did not choose which elephants had young. Who did?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The tusk model: when hunters choose, who is left?\": 32 beads or buttons of one colour, 8 beads or buttons of another colour, die, bowl, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1598,7 +1622,8 @@
      "parent": "Nobody has measured here whether the colours pass from parent to young. For some pigeon colours, this is known. For natural selection to act, a feature must be inherited, so you cannot tell from counting alone. That is a good thing to say out loud.",
      "think": "You counted differences. What else would you need to know to say natural selection is happening in this group?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of different-ness: how alike are the members of one kind?\": notebook and a pencil, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1692,7 +1717,8 @@
     "Copy a piece of the background's pattern on the wings, so the moth seems to be made of it.",
     "Run a small selection game: make many random designs, test them, keep the best and copy them with changes."
    ],
-   "your_turn": "Invent your own way to hide a paper moth, using only things on the list. Test it three times. Write one sentence about what made it hard to see."
+   "your_turn": "Invent your own way to hide a paper moth, using only things on the list. Test it three times. Write one sentence about what made it hard to see.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide a paper moth: design a camouflage that a hunter cannot find in ten seconds\": patterned background such as a printed cloth, coloured paper, scissors with rounded tips, timer or clock with a seconds hand, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

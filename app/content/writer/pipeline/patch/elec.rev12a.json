@@ -1,0 +1,6 @@
+{"unit":"sci.magnets.electricity-from-magnets.L5","ops":[
+{"op":"set","path":"agreed.1.evidence","value":"Rail and metro operators meter the returned energy. Makers of the Delhi Metro trains and the metro itself report that braking with the motors saves about 30 of every 100 units compared with trains without it. Reports of Kolkata's metro give about 17 to 20. It is the toy motor lighting an LED, at the size of a train."},
+{"op":"set","path":"explanations.15.examples.0","value":"On a festival evening, many lamps come on within the same hour. The load rises quickly, and operators ask stations to add power so that the frequency stays steady."},
+{"op":"set","path":"story.note","value":"A made-up story set in a state power control room and at Shivanasamudra, near Mysuru. The people are imagined. What is real: the grid's frequency is watched all the time and held close to 50 hertz, an evening when many lamps come on raises demand in homes, and the Shivanasamudra station opened in 1902 and sent power to the Kolar Gold Fields."},
+{"op":"set","path":"playtest.verify.10","value":"Delhi Metro regenerative braking 'about 30 of every 100 units' (vendor and project sources, baseline unclear; Kolkata 17 to 20 per cent from its own studies); newer Indian locomotives regenerating."}
+]}

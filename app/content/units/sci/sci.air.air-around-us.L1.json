@@ -72,7 +72,8 @@
      "explanation": "Air is a mixture of gases, mainly nitrogen and oxygen."
     }
    ],
-   "art": "A cut-away drawing of a flat, with tiny dots of air filling every room, under the bed and inside the cupboards, and the Earth wrapped in a thin blue layer in a small circle in the corner."
+   "art": "A cut-away drawing of a flat, with tiny dots of air filling every room, under the bed and inside the cupboards, and the Earth wrapped in a thin blue layer in a small circle in the corner.",
+   "tier": "req"
   },
   {
    "concept": "Why we cannot see air",
@@ -95,7 +96,8 @@
      "explanation": "Air is clear because light passes straight through it. Over many kilometres, air does scatter light, and that makes the sky blue."
     }
    ],
-   "art": "A child looking up at a bright blue sky, with a faint drawing of tiny air bits high up sending blue light down to her eyes."
+   "art": "A child looking up at a bright blue sky, with a faint drawing of tiny air bits high up sending blue light down to her eyes.",
+   "tier": "req"
   },
   {
    "concept": "We feel air when it moves",
@@ -118,7 +120,8 @@
      "explanation": "Say air is a crowd of tiny gas particles, always moving and bumping into us. We feel wind when they push in one direction, but even still air presses on us all the time."
     }
    ],
-   "art": "A child's arm with tiny hairs bending as wavy wind lines pass over it, and a hand fan beside it."
+   "art": "A child's arm with tiny hairs bending as wavy wind lines pass over it, and a hand fan beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Moving air pushes things",
@@ -141,7 +144,8 @@
      "explanation": "Explain that moving air pushes because its particles hit a surface and bounce back, giving it a shove. More speed means more shove."
     }
    ],
-   "art": "A row of pictures: a curtain swaying, a kite in the sky, a windmill turning, and a soap bubble drifting."
+   "art": "A row of pictures: a curtain swaying, a kite in the sky, a windmill turning, and a soap bubble drifting.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings need air",
@@ -165,7 +169,8 @@
      "explanation": "Explain that cells use oxygen from air to release energy from food. Yet some microbes, deep in mud, live without oxygen at all, so not every being needs air."
     }
    ],
-   "art": "A child, a cat, a crow, a fish in a bowl and a potted tulsi plant, each with a soft curl of air going in."
+   "art": "A child, a cat, a crow, a fish in a bowl and a potted tulsi plant, each with a soft curl of air going in.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -291,27 +296,51 @@
      "items": [
       {
        "f": "A stone",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water in a steel tumbler",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My pillow",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An idli",
-       "b": "I can see it and feel it."
+       "b": "I can see it and feel it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air from a fan",
-       "b": "I can feel it, but I can't see it."
+       "b": "I can feel it, but I can't see it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A breeze on my face",
-       "b": "I can feel it, but I can't see it."
+       "b": "I can feel it, but I can't see it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My breath on my hand",
@@ -323,7 +352,11 @@
       },
       {
        "f": "A rainbow",
-       "b": "I can see it, but I can't touch it."
+       "b": "I can see it, but I can't touch it.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "My shadow",
@@ -339,7 +372,11 @@
       },
       {
        "f": "A star at night",
-       "b": "I can see it, but I can't touch it. It is very, very far away."
+       "b": "I can see it, but I can't touch it. It is very, very far away.",
+       "img": {
+        "src": "media/cards/air-around-us-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -632,7 +669,8 @@
       "why": "The flat, twisted bag stayed flat because nothing could get in. The open bag puffed up everywhere because it scooped up air that was already there. Air fills every space that looks empty."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Air: is there air in every corner of our home?\": thin plastic carry bag with no holes, empty bucket, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -731,7 +769,8 @@
      },
      "parent": "Many children feel the air best on the cheek and on the arm, where tiny hairs bend in the moving air. The thick skin on the sole of the foot often feels it least. Your child's results may differ, and that is fine."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does Your Skin Feel Air Best?\": notebook or a folded newspaper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -818,7 +857,8 @@
       "why": "Waving does not make air. It moves the air that was already there. You feel air when it moves against your skin."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Still Air, Moving Air: when can you feel it?\": room with the fan off and the windows closed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -908,7 +948,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Blow Painting: see what air does\": sheet of paper, runny paint: watercolour or poster paint mixed with water, straw, spoon, old newspaper under the paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -992,7 +1033,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bubble Blowing: air inside a bubble\": katori of water with 2 spoons of dishwashing liquid stirred in gently, straw, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1074,7 +1116,8 @@
      ],
      "wait": "Do this the day after"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Air Book: three days\": 3 sheets of paper, crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1155,7 +1198,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sail the Paper Boat Without Touching It\": sheet of paper or newspaper, big plate, straw. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1,0 +1,27 @@
+{
+ "unit": "sci.me-and-others.human-nature.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Waggle Dance | Inside the Animal Mind | BBC",
+    "channel": "BBC Earth",
+    "mins": 3,
+    "youtube": "12Q8FfyLLso",
+    "why": "To see how honeybees tell each other where flowers are, by dancing."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Nicaraguan Sign Language: Past to Present",
+    "channel": "Barnard College",
+    "mins": 2,
+    "youtube": "U1I7IHY6xc4",
+    "why": "To see how a new sign language grew among deaf children in Nicaragua in a few years."
+   }
+  }
+ ]
+}

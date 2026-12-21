@@ -35,7 +35,8 @@
    "one_view": "Scientists agree on what virus particles are made of, and they have measured this for thousands of viruses. Whether a virus is alive is a separate question, answered on another card.",
    "art": "A cut-away virus particle: a coiled thread labelled 'instructions' inside a shell labelled 'protein coat', with an outer layer labelled 'fat wrapping' and spikes.",
    "context": "This card says what a virus is made of, and what a virus lacks compared with a cell.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How small: a ladder of sizes from a hair down to a cold virus",
@@ -50,7 +51,8 @@
    "one_view": "These sizes are measured with electron microscopes and are agreed. A few giant viruses break the pattern, and they have their own card.",
    "art": "A row of five objects with scale bars: a hair, a human cell, a bacterium, a flu virus and a rhinovirus, each inset zooming from the one before.",
    "context": "This card gives the real sizes of viruses, bacteria and cells, and a model to picture them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "An ordinary microscope cannot show most viruses, because light itself is too coarse",
@@ -65,7 +67,8 @@
    "one_view": "The limit of light microscopes follows from the measured length of light waves, and is agreed physics.",
    "art": "A long wavy line passing over a tiny dot without bending, beside a tight short wave that outlines the dot's shape.",
    "context": "This card explains why viruses stayed unseen for so long, and credits the people who first made pictures of them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A virus alone makes no copies: copying happens only inside a living cell",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "Two tumblers of broth side by side: in one, a single bacterium becomes a crowd, and in the other a few virus particles sit unchanged.",
-   "context": "This card gives the central fact about viruses: they are copied only inside cells, and why."
+   "context": "This card gives the central fact about viruses: they are copied only inside cells, and why.",
+   "tier": "req"
   },
   {
    "concept": "Key and lock: each virus can enter only the cells that fit",
@@ -103,7 +107,8 @@
    "one_view": "The matching of virus proteins to cell receptors has been mapped for many viruses and is agreed.",
    "art": "A virus with knob-shaped spikes docking onto a cell whose surface has matching cups, and a second virus with star-shaped spikes bouncing off.",
    "context": "This card explains why each virus infects only certain cells and certain kinds of living being.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Inside the cell: the instructions are read, parts are built, and new viruses leave",
@@ -118,7 +123,8 @@
    "one_view": "The steps have been watched and measured in many viruses, and scientists agree on them.",
    "art": "Six small panels of one cell: a virus sticking, entering, opening, the cell's tools making parts, parts joining, and many new viruses leaving.",
    "context": "This card follows a virus through a cell step by step.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Copying mistakes make viruses change",
@@ -133,7 +139,8 @@
    "one_view": "Mutation in viruses is observed directly by reading their RNA and DNA letter by letter, and is agreed.",
    "art": "A chain of hand-copied letters where one letter changes halfway along, and below it a row of virus particles whose spikes change shape at the same point.",
    "context": "This card explains how viruses change, which the next cards use to explain colds and flu.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The common cold is caused by more than 200 different viruses",
@@ -156,7 +163,8 @@
     }
    ],
    "art": "A shelf of many small jars, each holding a differently patterned virus ball, with a child's hand having ticked off only a few.",
-   "context": "This card explains what a cold is and why people catch colds over and over."
+   "context": "This card explains what a cold is and why people catch colds over and over.",
+   "tier": "rec"
   },
   {
    "concept": "Flu is caused by a different virus and is usually a harder illness than a cold",
@@ -171,7 +179,8 @@
    "one_view": "The differences between colds and flu, and the eight-piece RNA of flu viruses, are well established.",
    "art": "Two children in bed: one sitting up with a tissue and a red nose labelled 'cold', one lying flat with a thermometer and aching limbs labelled 'flu'.",
    "context": "This card separates flu from colds and explains how new kinds of flu arise.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Much of feeling ill is your own body's defence at work",
@@ -194,7 +203,8 @@
     }
    ],
    "art": "A cut-away nose with one cell sending out small alarm arrows to its neighbours, mucus carrying virus dots outward, and a thermometer rising.",
-   "context": "This card explains that fever, mucus and tiredness come mainly from the body's own defence."
+   "context": "This card explains that fever, mucus and tiredness come mainly from the body's own defence.",
+   "tier": "opt"
   },
   {
    "concept": "Antibiotics do not work on viruses",
@@ -209,7 +219,8 @@
    "one_view": "How antibiotics act on bacterial parts is known in detail, and doctors everywhere agree that they do not act on viruses.",
    "art": "A capsule with arrows hitting the wall of a rod-shaped bacterium, and the same capsule's arrows passing straight by a tiny virus inside a body cell.",
    "context": "This card explains why a medicine that kills bacteria has nothing to act on in a virus.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A vaccine shows the body a harmless likeness of a virus in advance",
@@ -236,7 +247,8 @@
     }
    ],
    "art": "A defence cell studying a harmless empty virus coat like a wanted poster, and later the same cell recognising a real virus at once.",
-   "context": "This card explains how vaccines work against viruses, who first used the idea, and the range of views."
+   "context": "This card explains how vaccines work against viruses, who first used the idea, and the range of views.",
+   "tier": "req"
   },
   {
    "concept": "Phages are viruses who infect bacteria",
@@ -259,7 +271,8 @@
     }
    ],
    "art": "A rod-shaped bacterium with several landing-craft-shaped phages gripping the surface, one of them injecting a thread.",
-   "context": "This card shows that bacteria have viruses too, and that these viruses may be used as medicine."
+   "context": "This card shows that bacteria have viruses too, and that these viruses may be used as medicine.",
+   "tier": "opt"
   },
   {
    "concept": "Most viruses never make people ill: the sea, the soil and your own body are full of them",
@@ -274,7 +287,8 @@
    "one_view": "Counts of viruses in seawater and soil have been repeated by many laboratories. How the viruses in a healthy human body affect health is still being studied.",
    "art": "A teaspoon of seawater with a magnified circle showing a few bacteria surrounded by many small virus particles.",
    "context": "This card corrects the idea that viruses are mainly about human illness.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Plants catch viruses too, and insects often carry them",
@@ -289,7 +303,8 @@
    "one_view": "The viruses and their insect carriers named here have been identified by plant scientists in India and elsewhere, and are not disputed.",
    "art": "A bhindi plant with yellow-netted leaves and tiny white insects under one leaf, beside a healthy green plant.",
    "context": "This card shows viruses in plants, with examples from Indian fields.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Giant viruses are bigger than some bacteria",
@@ -312,7 +327,8 @@
     }
    ],
    "art": "A light microscope view of an amoeba with a few dark round dots inside, and an inset showing one dot as a many-sided shell covered in fine hairs.",
-   "context": "This card shows an exception to the size rule, and how a method of sorting hid these viruses for years."
+   "context": "This card shows an exception to the size rule, and how a method of sorting hid these viruses for years.",
+   "tier": "opt"
   },
   {
    "concept": "Old virus instructions are part of your own DNA",
@@ -335,7 +351,8 @@
     }
    ],
    "art": "A long ribbon of DNA with about one-twelfth of its length coloured differently and marked with a small virus symbol.",
-   "context": "This card shows that viruses are also part of where we came from."
+   "context": "This card shows that viruses are also part of where we came from.",
+   "tier": "opt"
   },
   {
    "concept": "Is a virus alive? Scientists do not agree, because 'life' has no final definition",
@@ -362,7 +379,8 @@
     }
    ],
    "art": "A line drawn across a page with 'living' on one side and 'not living' on the other, and a virus particle sitting exactly on the line.",
-   "context": "This card gives the open argument about whether viruses are alive, and says plainly that science has no final definition of life."
+   "context": "This card gives the open argument about whether viruses are alive, and says plainly that science has no final definition of life.",
+   "tier": "rec"
   },
   {
    "concept": "Where did viruses come from? Three ideas, and none is proved",
@@ -385,7 +403,8 @@
     }
    ],
    "art": "Three small pictures side by side: loose strands in an ancient pool, a piece breaking away from a cell's coiled instructions, and a small cell shrinking inside a larger one.",
-   "context": "This card gives the three main ideas about the origin of viruses and says honestly that none is settled."
+   "context": "This card gives the three main ideas about the origin of viruses and says honestly that none is settled.",
+   "tier": "opt"
   },
   {
    "concept": "People now use viruses as tools",
@@ -408,7 +427,8 @@
     }
    ],
    "art": "A virus particle drawn as a small delivery van, with its own cargo taken out and a labelled parcel put in, driving towards a cell.",
-   "context": "This card shows how the skill of viruses at entering cells is used in vaccines, medicine and farming."
+   "context": "This card shows how the skill of viruses at entering cells is used in vaccines, medicine and farming.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -535,7 +555,7 @@
   ],
   "art": [
    "A soft brown slip of paper with faded blue writing, held up to a kitchen window by a girl standing on her toes.",
-   "A tray of orange halwa cooling by a window, with four pencil copies of the recipe being carried to four doorways down a lane.",
+   "A tray of orange halwa cooling on a windowsill, with four pencil copies of a recipe on small paper slips each being carried towards four different doorways down a lane of houses, no people, the slips lifted by a breeze.",
    "A girl holding the old slip beside an open steel tin, looking from the paper to the tray to the lit windows of the lane."
   ]
  },
@@ -741,7 +761,7 @@
    "term": "Instructions",
    "meaning": "The code in DNA or RNA that tells a cell or a virus how to build the parts.",
    "example": "A recipe is a set of instructions that a kitchen can follow.",
-   "art": "A page of a recipe in a kitchen with a cook."
+   "art": "A page of a handwritten recipe with a list of steps, beside a steel kadai and a ladle on a stove; the page has a small DNA ladder drawn at the top to show it stands for instructions, with no cook in view."
   },
   {
    "term": "Protein",
@@ -897,7 +917,7 @@
    "term": "Mucus",
    "meaning": "The slippery fluid made in the nose and throat that traps germs.",
    "example": "A runny nose is extra mucus carrying viruses out.",
-   "art": "A nose with drops of watery mucus."
+   "art": "A close side view of a nose with watery mucus drops falling from it onto a handkerchief, with a few tiny round virus shapes drawn inside the drops."
   },
   {
    "term": "Interferon",
@@ -945,7 +965,7 @@
    "term": "Virome",
    "meaning": "All the viruses that live on and in a healthy body.",
    "example": "Your gut holds a virome of phages among the bacteria.",
-   "art": "A body outline with tiny virus dots in the gut."
+   "art": "A simple body outline with the gut drawn as a coil in the belly, and many tiny virus shapes, tadpole-shaped phages among small rod-shaped bacteria, drawn in a zoomed circle at the gut."
   },
   {
    "term": "Amoeba",
@@ -963,7 +983,7 @@
    "term": "Retrovirus",
    "meaning": "A virus that writes a copy of their instructions into the DNA of the cell they infect.",
    "example": "Old retrovirus instructions make up about 8 parts in every 100 of human DNA.",
-   "art": "A virus inserting a strip into a DNA ladder."
+   "art": "A virus shape on the left with a thin strip of its instructions being inserted into a long DNA ladder on the right, the strip glowing a different colour from the ladder, labelled 'retrovirus' and 'DNA'."
   },
   {
    "term": "Placenta",
@@ -999,7 +1019,7 @@
    "term": "Nutrient",
    "meaning": "A substance a living being needs to grow, such as sugar or a mineral.",
    "example": "The contents of burst bacteria become nutrients for other microbes in the sea.",
-   "art": "A bowl of food scraps feeding tiny microbes."
+   "art": "A heap of burst-open cell scraps and sugar crumbs at the bottom of a sea-water jar, with many tiny microbes gathering round the heap and eating it, an arrow marked 'nutrients' leading to the microbes."
   },
   {
    "term": "Sap",
@@ -1180,7 +1200,8 @@
      "parent": "The tea colour passed every filter, so the water looked clean to the eye and was not. A filter shows only that nothing bigger than its holes remains. In 1892 Dmitri Ivanovsky pressed sap through a filter that held back bacteria. The filtered sap still made plants ill, and the cause was a virus too small for the filter. Never drink water that you have only strained.",
      "think": "What would you need to see something that no filter can catch?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three Filters Test: what gets through, and what a filter cannot tell you\": steel tea strainer with a fine mesh, 2 layers of cotton cloth, 3 paper coffee filters, tablespoon of rava, 3 tumblers, bucket, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1293,7 +1314,8 @@
      "parent": "This shows what soap does to oil. Soap works on a virus's fat wrapping in a similar way, by pushing into the fat and pulling the wrapping to pieces. The bottle has no virus. Viruses without a fat wrapping, such as rhinoviruses, are tougher, and washing mainly lifts them off the skin. Pour the oily water down a drain with plenty of water.",
      "think": "Why might a virus with a fat wrapping be easier to wash off than a virus with a bare coat?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soap and oil: how soap breaks up fat\": 2 clear small plastic bottles or jars with lids, cooking oil, liquid washing-up soap, water, clock or phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1364,7 +1386,8 @@
      ],
      "think": "If a flu virus is the size of a ball here, where would a child be in this picture?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A million times bigger: the size ladder on your floor\": long string or a roll of paper tape of at least 10 metres, metre stick or a measuring tape, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1435,7 +1458,8 @@
      ],
      "think": "If a few changes help a copy spread, what will most copies look like after many rounds?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A copy of a copy: how mistakes build up\": 5 sheets of paper and a pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1511,7 +1535,8 @@
      "adult": false,
      "think": "Is the virus in the slip, in the cell or in the two together?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the cell: the recipe slip and the kitchen\": 2 paper slips and a pencil, sheet of paper, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1575,7 +1600,8 @@
      ],
      "think": "Does the word 'alive' tell us about the world, or about our list?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Is it alive? Test seven things against a list\": sheet of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1692,7 +1718,8 @@
      "adult": false,
      "think": "What would you add to make a better model of a virus in a cell?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A virus museum at a million times bigger\": 2 cups of atta and some water, handful of cloves, drinking straw or a pencil, cardboard or paper, damp cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1790,7 +1817,8 @@
     "Let the water drip slowly through a long strip of cloth, hung from a bowl, so the mud stays behind.",
     "Pour the water over a bed of rice and then through tissue so that the grains hold back the first bits."
    ],
-   "your_turn": "Design your own filter and test it three times. What did you change that made the water clearer? What can your filter never tell you about the water?"
+   "your_turn": "Design your own filter and test it three times. What did you change that made the water clearer? What can your filter never tell you about the water?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a filter that clears muddy water, and find what it cannot clear\": plastic bottle, cotton cloth, clean sand, muddy water made from a spoon of soil in a cup of water, tumblers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -1,0 +1,29 @@
+{
+ "unit": "sci.habitats.city-nature.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Roofs painted white reflect sunlight and keep the rooms below cooler. This has been tried on thousands of low-cost homes in Ahmedabad, and on a few in Hyderabad."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Geckos hunting at lamps, and the number of stars seen from a city and from a dark place (two lookups found no counts; trees near bright lights opening buds up to a week earlier is confirmed).",
+    "Absence of good evidence for the phone tower idea (one search found no clear study either way; the London finding that too few insects limits sparrow chicks is confirmed).",
+    "Douglas Tallamy's findings (not looked up; the origins of gulmohar and rain tree and Miyawaki's method and its critics are confirmed).",
+    "William Cronon 1995, Michael Soulé's position and Michael McKinney on biotic homogenisation (one lookup failed, one found no names).",
+    "Sutta Nipata 1.8 and Aristotle's Politics 1.8: needs a reader of the text (Purananuru 192 and Tirukkural 322 are confirmed).",
+    "Home trial: strips of cloth at the lower edge of a tilted plate reduce run-off more than strips at the upper edge, by a clear amount.",
+    "Home trial: ice on black card melting before ice on white card in direct sun.",
+    "Dogs crossing roads with people (one search found no study; Louis Lefebvre's work on feeding innovations is confirmed)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 10 confirmed, 1 corrected (white roofs were tried on thousands of homes in Ahmedabad but only a few in Hyderabad), 0 softened, 8 left, 5 of them confirmed in part."
+  }
+ ]
+}

@@ -141,7 +141,8 @@
     }
    ],
    "art": "A home with labels on its appliances: a tube light for light, a TV for sound, an iron for heat, a fridge for cold and a fan for movement.",
-   "context": "This card is about the many ways a home uses electricity, and what still works in a power cut."
+   "context": "This card is about the many ways a home uses electricity, and what still works in a power cut.",
+   "tier": "req"
   },
   {
    "concept": "Mains electricity and cells",
@@ -164,7 +165,8 @@
     }
    ],
    "art": "On one side, a power station by a river with tall towers carrying wires towards a town. On the other side, a child's hand holding a single AA cell.",
-   "context": "Where does the electricity in your home come from? And how is it different from the electricity in a cell? This card explains."
+   "context": "Where does the electricity in your home come from? And how is it different from the electricity in a cell? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe with electricity",
@@ -187,7 +189,8 @@
     }
    ],
    "art": "A child drying their hands on a towel before a grown-up switches on a light, and a kite caught on a power line with a red cross beside it.",
-   "context": "This card gives the safety rules for electricity, and the reason behind each rule."
+   "context": "This card gives the safety rules for electricity, and the reason behind each rule.",
+   "tier": "rec"
   },
   {
    "concept": "A complete circuit",
@@ -210,7 +213,8 @@
     }
    ],
    "art": "A torch bulb on an AA cell, with a dotted path drawn from the cell's top through the bulb's tip, round the filament, out of its side, down a wire and into the cell's bottom.",
-   "context": "Why does one wire to a bulb not light it? This card shows the full loop the electricity takes."
+   "context": "Why does one wire to a bulb not light it? This card shows the full loop the electricity takes.",
+   "tier": "req"
   },
   {
    "concept": "Why a broken circuit stops everything",
@@ -233,7 +237,8 @@
     }
    ],
    "art": "Three loops, each with a dark bulb and a gap in a different place: next to the cell, next to the bulb, and in the middle of a wire.",
-   "context": "This card explains why a gap anywhere in a circuit stops the bulb, and how to find the gap."
+   "context": "This card explains why a gap anywhere in a circuit stops the bulb, and how to find the gap.",
+   "tier": "req"
   },
   {
    "concept": "Conductors and insulators",
@@ -256,7 +261,8 @@
     }
    ],
    "art": "A plug cut in half lengthwise, showing copper wires and brass pins inside, wrapped in plastic.",
-   "context": "Why are wires made of copper with plastic around them? This card explains which materials let electricity through and which do not."
+   "context": "Why are wires made of copper with plastic around them? This card explains which materials let electricity through and which do not.",
+   "tier": "rec"
   },
   {
    "concept": "How a switch works",
@@ -279,7 +285,8 @@
     }
    ],
    "art": "A paper clip switch on cardboard, shown twice: open, with a dark bulb, and closed, with a glowing bulb.",
-   "context": "How does a switch turn a light on and off? This card shows what happens inside it, and how to make one."
+   "context": "How does a switch turn a light on and off? This card shows what happens inside it, and how to make one.",
+   "tier": "rec"
   },
   {
    "concept": "What is moving in the wire",
@@ -302,7 +309,8 @@
     }
    ],
    "art": "A zoomed-in circle on a copper wire, showing tiny dots spread all along it, all drifting the same way, next to a cycle chain going round its gears.",
-   "context": "When a bulb lights, what is actually moving inside the wire? This card explains."
+   "context": "When a bulb lights, what is actually moving inside the wire? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "Electricity in living things",
@@ -325,7 +333,11 @@
     }
    ],
    "art": "A touch-me-not plant folding their leaves as a finger touches them, with a faint zig-zag line running along the stem, next to an ECG line on a screen.",
-   "context": "Wires and cells are not the only places with electricity. This card is about the electricity inside living things."
+   "context": "Wires and cells are not the only places with electricity. This card is about the electricity inside living things.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -467,7 +479,7 @@
    "A girl holding an old silver torch in candlelight, pushing its switch, her grandmother's almirah behind her.",
    "Two cells on a table in candlelight, one lying bump first and the other the wrong way round, the girl pointing at them.",
    "A girl scrubbing a crusty spring in a torch cap with an old toothbrush, her mother holding a candle close.",
-   "A circle of white torchlight on the ceiling, a toppled tower of tumblers on the floor, and a grandmother smiling in the doorway."
+   "Inside a dark room, a bright circle of white torchlight on the ceiling. On the floor, a toppled tower of steel tumblers. In the doorway a soft candle glow. A torch lies on its side with new cells beside it."
   ]
  },
  "games": [
@@ -1090,7 +1102,8 @@
      "art": "Two bare wire ends pressed onto a steel spoon, and the bulb glowing.",
      "caption": "3. Press both ends onto each thing. Does the bulb light?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Conductor Test: which things complete the circuit?\": AA cell, small torch bulb marked 1.5 V or 2.5 V, plastic-covered wire, 11 things, pencil sharpened at both ends, cello tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1244,7 +1257,8 @@
      "art": "A long wire looping across a room floor, joined into the circuit, and a child watching the bulb as a grown-up touches the end on.",
      "caption": "3. Put in a 2 metre wire. Does the bulb wait?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Is the Gap? Breaking the loop in different places\": AA cell, small torch bulb marked 1.5 V or 2.5 V, plastic-covered wire, long wire. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1373,7 +1387,8 @@
      "art": "The same two holders with one cell turned round, an arrow on each cell pointing opposite ways, and the bulb dark.",
      "caption": "3. Turn one cell round. What happens?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Cells: brighter, or nothing at all?\": two AA cells, 2.5 V torch bulb in a bulb holder, plastic-covered wire. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1462,7 +1477,8 @@
      "art": "A bulb standing on top of an AA cell with a wire running from the bulb's metal side to the bottom of the cell, the bulb glowing.",
      "caption": "2. The bulb's tip and side must each touch a different end."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Cell, One Wire, One Bulb\": one loose AA cell, small torch bulb marked 1.5 V or 2.5 V, one wire, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1536,7 +1552,8 @@
      "art": "A child pointing at a mixer-grinder's plug in a kitchen, without touching it, while writing on a clipboard.",
      "caption": "2. Find a plug or a cell door. Write it down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Electricity Hunt: wall or cell?\": big sheet of paper and a pencil, coloured pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1610,7 +1627,8 @@
      "art": "A child's poster on a fridge door with five rules and drawings of a wet hand, a kite and a plug.",
      "caption": "2. Make a poster of your rules."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spot the Danger: a safety walk\": notebook and pencil, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1692,7 +1710,8 @@
      "art": "A child's drawing of a torch with a red line looping from the cells, along the case, through the switch and bulb, and back.",
      "caption": "2. Follow the loop the electricity takes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Inside a Torch\": torch that takes AA or D cells and comes apart by unscrewing. An LED torch is fine, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1789,7 +1808,8 @@
      "art": "The switch joined into a circuit with a cell and a bulb, the clip swung across both pins and the bulb glowing.",
      "caption": "2. Close the switch, and the bulb lights."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Paper Clip Switch\": AA cell, small torch bulb marked 1.5 V or 2.5 V, plastic-covered wire, two drawing pins and a plain steel paper clip, piece of thick cardboard. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1864,7 +1884,8 @@
      "art": "The child labelled 'cell' pulling the string hand over hand, with arrows showing the string moving round the whole circle.",
      "caption": "2. The cell pulls. The whole loop moves at once."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Circuit: a string loop\": long piece of string or a dupatta, 2 or more people. With 2 people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1958,7 +1979,8 @@
      "art": "The same room with a small glowing bulb in its roof and a paper clip switch taped to its outside wall, wires running to a cell.",
      "caption": "2. Day 2: wire the light and the switch. Test it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light Up a Shoebox Room\": AA cell, second AA cell in a holder, small torch bulb marked 1.5 V or 2.5 V, plastic-covered wire, paper clip switch you made in Make a Paper Clip Switch, shoebox. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2041,7 +2063,8 @@
      "art": "A child moving the wand carefully along the path, and the bulb flashing as the loop touches the foil.",
      "caption": "2. Touch the foil and the bulb flashes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Steady Hand Game\": AA cell in a holder and a bulb in a holder, two wires, strip of thick cardboard about 30 cm long, aluminium foil and cello tape, plain steel paper clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2122,7 +2145,8 @@
      "art": "A child's foot in a sock pressing on the switch, and a bulb glowing nearby.",
      "caption": "2. Step on it, and the bulb lights."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Step-On Light\": AA cell in a holder and a bulb in a holder, two wires, two pieces of cardboard about 15 cm square, aluminium foil and cello tape, kitchen sponge or a folded piece of thick cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2291,7 +2315,8 @@
    ],
    "a": 1,
    "why": "Electricity appeared with no frog, so the frog was not needed to make it. That pile of discs was the first battery, built in 1799. Galvani was partly right too, because nerves really do use electrical signals. Picking 'frogs make no electricity' goes too far.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 9
   }
  ],
  "worksheets": [

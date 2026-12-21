@@ -1,0 +1,45 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "A dart carries 170 grams on each square metre of wing. An airliner carries 570 kilograms. Which must fly faster?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "At Leh the air has seven-tenths of Chennai's density. To make the same lift, a plane there must fly:"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Sarla Thakral, Mary Jackson and Charles Taylor did real work in flight, yet many books left them out. Why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "Answers vary. A good answer says books often tell the story of a few famous people. Women, Black people and workers such as mechanics were often not given credit. We can look for the others and name them."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "A pilot tilts the nose up more and more. The air tumbles over the top and the lift drops suddenly. What is this called?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9.b",
+   "value": "The heavy one flies faster, and both go about as far. The glide ratio comes from the shape of the wing, and extra weight only raises the speed."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.6.f",
+   "value": "Leh's air is only seven-tenths as dense as Chennai's. About how much faster must a plane fly there to make the same lift?"
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Next time a kite or a pigeon flies overhead, look at the shape of her wings. Notice how they bend from front to back, and how the tips spread like fingers."
+  }
+ ]
+}

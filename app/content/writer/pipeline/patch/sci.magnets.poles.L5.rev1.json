@@ -1,0 +1,144 @@
+{
+ "unit": "sci.magnets.poles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.2",
+   "value": "Joseph, who was nine, had a dark ring as wide as his palm, from the back of a dead loudspeaker. Meenu, who was eleven, had the red and blue bar from her school kit. Ilakkiya, who was ten, had a small old horseshoe magnet from the yard's tool box, red paint worn off at the ends."
+  },
+  {
+   "op": "set",
+   "path": "story.text.4",
+   "value": "'Test it,' said Rahmath akka, without looking up from her weighing scale. 'And keep that horseshoe away from my phone. And from Kamalam.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.6",
+   "value": "Joseph went first. He put an iron nail on the bench and slid his ring towards it. The nail leapt across a gap as wide as four fingers. Meenu's bar made the nail jump from two fingers. Ilakkiya's horseshoe had to come within one finger before the nail moved."
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "'You win at that,' said Ilakkiya. She held up a heavy spanner and touched her horseshoe to it. The spanner hung. She shook her hand, and it still hung. 'Now you.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "Meenu said nothing. She was hanging paper clips from her bar, one below another, and counting. Five. The ring held six. The horseshoe held eight, in a wobbling string."
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "Ilakkiya was looking at her horseshoe and the spanner. She tore a strip from an old newspaper and put it between them. The spanner hung. Two layers. It hung. At six layers it slipped a little. At nine it fell."
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "'My horseshoe is all strength and no reach,' said Ilakkiya slowly. 'Joseph's ring is weaker close up, and it reaches across the bench. If I had to pick iron out of a heap from above, I would want his. If I had to hold a door shut, I would want mine.'"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in a scrap yard in Coimbatore, Tamil Nadu. The people and the yard are imagined. What is real: a small horseshoe magnet can grip harder at its ends than a much larger ferrite ring, the ring moves iron from farther away, the Sanskrit name ayaskanta and the old Chinese name ci shi both describe the lodestone as loving or beloved, and people with pacemakers are advised to keep magnets away from the chest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "A button-sized silver magnet from a broken earphone can hold far more weight than a bar magnet many times its size. Such strong little magnets are not used in this lesson."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Some translations of the Sushruta Samhita, an old Indian book of surgery, are said to mention using a magnet to draw a loose iron point out of a wound."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "Kanada, in the Vaisheshika Sutra 5.1.15 (a paraphrase), from India, in the centuries before the Common Era"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "A thin layer of oil between the dosa batter and the iron tawa helps stop the batter gripping the iron."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "What did the teacher write about the clip that hung through ten sheets of paper?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "'Pulled through, thanks to a strong magnet.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "How do you describe a magnet design that suits one job well and another badly?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "Attractive for one job, and poles apart from the other."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why was the compass lesson so popular?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Everyone wanted to know which way the field was going."
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.text",
+   "value": "With a grown-up, ask a repair shop for an old loudspeaker or a radio they are throwing away. Notice the heavy dark ring inside. That ring is a ferrite magnet, so keep it away from cards and phones."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Keep magnets an arm's length from phones, cards with a dark stripe, hard disks and hearing aids, and from anyone with a pacemaker. Use no neodymium magnets, and keep magnets and clips away from children under 5. Do not take magnets out of a loudspeaker or toy yourself. Ask a grown-up. If a magnet is small, silver and snaps to steel very hard, it may be neodymium: leave it out."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Play 6 rounds, and use 6 of the 12 jobs. The player with the most points wins. If there is a tie, play one more job, with one careful card used again."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Chandogya Upanishad 3.14.1 (a paraphrase, not a quotation)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "The image of Indra's net, taught by Huayan Buddhist teachers in China from about the 7th century CE, who drew on the Avatamsaka Sutra (a retelling, not a quotation)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Michael Faraday, 'A speculation touching Electric Conduction and the Nature of Matter', Philosophical Magazine, 1844 (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. The Fair Strength Test was checked on paper. A family has not yet tried it for this lesson. It needs three different magnets (for example a bar magnet, a ferrite ring or disc and a bendy fridge magnet), a box of steel paper clips of one size, a ruler, smooth paper and a notebook. The three methods may or may not rank a family's magnets differently, and the lesson does not promise that they will. The result is unknown until tried, and both outcomes are worth discussing. Typical numbers given are estimates. Iron filings cost about 50 rupees. They stay on top of paper or sealed in a clear zip bag, never touch the magnet, and are kept from eyes and from children under five. Staples are the home backup. Safety: magnets stay an arm's length from phones, cards with a dark stripe, hard disks, hearing aids and anyone with a pacemaker. The lesson can be done fully without neodymium magnets. If a family uses one, a grown-up handles it, because of pinching and the danger if swallowed. The kitchen scale method keeps the magnet away from the scale's body. The routine parts add a filings test sealed in a bag, a compass map, a magnet storage box, a home magnet survey, a pick-up tool challenge and the Magnet Market card game. All are written on paper and need a family trial. No neodymium magnets are used. Review 11 Dec 2026: safety audit passed (filings only on paper or sealed in a bag, magnets away from phones, cards, hearing aids and pacemakers, no neodymium magnets in any activity); the story's third child no longer carries a small strong silver disc, and now has an old horseshoe magnet; paper clip quantity for the Fair Strength Test raised to 80; all maths and answer keys recomputed; the Sushruta line is softened to 'said to mention'."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1",
+   "value": {
+    "item": "steel paper clips of one size, from one box of 100 (not plastic coated)",
+    "qty": 80,
+    "buy": "b-clips"
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts.2",
+   "value": "The magnet pulls the clip by its own heat"
+  }
+ ]
+}

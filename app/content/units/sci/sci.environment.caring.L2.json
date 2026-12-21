@@ -61,7 +61,7 @@
    "term": "Shelter",
    "meaning": "A shelter is a safe place where a living thing can hide, rest or keep her babies. Different animals use different shelters, such as a nest, a hole or a burrow.",
    "example": "A sparrow carries twigs into a gap above your window to make a shelter for her chicks.",
-   "art": "A small sparrow with a twig beside a nest tucked above a window."
+   "art": "A small brown sparrow standing with a twig in her beak beside a neat grass-and-twig nest tucked into a nook above a window frame. A brick wall and green leaves behind. Side view, bright and simple."
   },
   {
    "term": "Nature reserve",
@@ -84,7 +84,8 @@
     "A woodlouse or an earthworm needs a damp, dark place, such as the underside of a stone or a rotting log, and in hot dry sun she soon dries out."
    ],
    "perspectives": [],
-   "art": "A circle showing a crow, a neem tree, a child, the Sun, a raincloud and soil, with arrows joining them."
+   "art": "A circle showing a crow, a neem tree, a child, the Sun, a raincloud and soil, with arrows joining them.",
+   "tier": "req"
   },
   {
    "concept": "How litter harms animals",
@@ -98,7 +99,8 @@
     "A turtle swallowing a floating plastic bag."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a pigeon caught in string, a cow eating a plastic bag, and a turtle near a floating bag."
+   "art": "Three small pictures: a pigeon caught in string, a cow eating a plastic bag, and a turtle near a floating bag.",
+   "tier": "req"
   },
   {
    "concept": "Why plastic is the most dangerous litter",
@@ -112,7 +114,8 @@
     "A plastic bag can float in a lake for years."
    ],
    "perspectives": [],
-   "art": "A torn wet paper loop next to a whole, stretched plastic loop, beside a bowl of water."
+   "art": "A torn wet paper loop next to a whole, stretched plastic loop, beside a bowl of water.",
+   "tier": "rec"
   },
   {
    "concept": "How long plastic lasts",
@@ -133,7 +136,8 @@
      "explanation": "Some plastics may break down faster than we thought, for example in strong sunlight. The time depends on the kind of plastic and where it is."
     }
    ],
-   "art": "A plastic bag shown at four times: whole, cracked, in pieces, and as tiny bits in sand."
+   "art": "A plastic bag shown at four times: whole, cracked, in pieces, and as tiny bits in sand.",
+   "tier": "opt"
   },
   {
    "concept": "Ways we can care for our environment",
@@ -152,7 +156,8 @@
      "explanation": "Wangari Maathai was a scientist who studied animals' bodies. She saw that women in the Kenyan countryside walked further and further for firewood and water, because the trees had been cut. In 1977 she started the Green Belt Movement, and village women were paid a little for each young tree they grew and planted. Together they planted tens of millions of trees, and in 2004 she became the first African woman to win the Nobel Peace Prize."
     }
    ],
-   "art": "A family at home: one child snipping a rubber band with scissors, a parent holding a cloth bag, and a water bowl on the balcony with a sparrow drinking."
+   "art": "A family at home: one child snipping a rubber band with scissors, a parent holding a cloth bag, and a water bowl on the balcony with a sparrow drinking.",
+   "tier": "rec"
   },
   {
    "concept": "People in India who cared for the places they live",
@@ -172,7 +177,8 @@
      "explanation": "In 1979, when he was a teenager, Jadav Payeng found many snakes dead from the heat on a bare sandbank in the Brahmaputra river, where there was no shade. He began to plant bamboo and then trees, and kept planting almost every day for decades. His forest, now called Molai forest, covers hundreds of hectares, and deer, rhinos, tigers and elephants visit it. Almost nobody knew until 2008, when forest officers following a herd of elephants found it, and in 2015 he received the Padma Shri."
     }
    ],
-   "art": "Women with their arms round a tall tree in a hill village, a stork on a nest in a village tree, and a long road lined with big banyan trees."
+   "art": "Women with their arms round a tall tree in a hill village, a stork on a nest in a village tree, and a long road lined with big banyan trees.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -275,8 +281,8 @@
    "What could Meenakshi's family do at the next Sankranti to keep birds safe?"
   ],
   "art": [
-   "A city sky full of colourful kites over the roofs of Hyderabad on Sankranti.",
-   "A grey pigeon on a balcony railing with kite string wound round one foot and caught on a nail.",
+   "A city sky full of colourful kites over the flat roofs of Hyderabad on Sankranti: red, green and tailed paper kites, strings trailing down to rooftops and a minaret in the distance. Warm evening light.",
+   "A grey pigeon standing on a balcony railing with a long kite string wound round one of her feet, the other end caught on a nail in the wall. Her wings are half open as she pulls. Simple close view.",
    "A woman vet with a towel over the pigeon, gently snipping the string with small scissors.",
    "A girl pulling a wet paper loop that tears, and a plastic loop that only stretches.",
    "A girl and her small brother on a terrace winding found kite string round sticks."
@@ -440,7 +446,8 @@
       "why": "Water soaks into paper and makes it soft, so the wet paper tore. The dry paper held, so the water made the difference. Plastic does not soak up water, so it stayed strong. A bird could pull free from wet paper, but not from plastic."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wet Loop Test: which litter could a bird pull free from?\": strips of old newspaper, strip of old cotton cloth, empty milk packet, steel bowl of water, scissors, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -543,7 +550,8 @@
      }
     }
    ],
-   "safety": "Stay with your child at the bucket. Keep the plastic bag away from faces, and away from babies and pets. Empty the bucket when you finish."
+   "safety": "Stay with your child at the bucket. Keep the plastic bag away from faces, and away from babies and pets. Empty the bucket when you finish.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bag in the Bucket: does a floating plastic bag look like a living animal?\": bucket of water, thin, sheet of newspaper, white cotton handkerchief, long spoon, picture of a jellyfish from a book or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -612,7 +620,8 @@
      "say": "How many traps did we find in one day? How many might we find in a week?",
      "kid": "Count your marks. Put the waste back in the dry bin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Loop Hunt: find the traps in our dry waste\": one day's clean dry waste from your home, child-safe scissors, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -672,7 +681,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spot the Care: three places near home\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -720,7 +730,8 @@
      "say": "How many sticks did we fill? What could this string have done to a bird if we had left the string here?",
      "kid": "Count your sticks. Put the string in the dry waste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Terrace String Sweep (after a kite festival, if you have a terrace)\": few sticks or empty cardboard tubes, bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -836,7 +847,8 @@
      ],
      "parent": "In summer the dish dries up fast, so refill it. In the rainy season, empty it after a heavy shower and cover the hotel. Visitors may take a few days to arrive, and that is normal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water Bowl and Bug Hotel: two homes for small visitors\": shallow clay dish, flat stone, clean plastic bottle, dry sticks, rolled cardboard, sticky tape, child-safe scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -853,51 +865,99 @@
      "items": [
       {
        "f": "A kite string tangle",
-       "b": "Trap card. Birds get caught. Snip it and wind it up."
+       "b": "Trap card. Birds get caught. Snip it and wind it up.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band",
-       "b": "Trap card. A small loop can close round a bird's foot. Snip it."
+       "b": "Trap card. A small loop can close round a bird's foot. Snip it.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mask with ear loops",
-       "b": "Trap card. Snip the loops before you throw it away."
+       "b": "Trap card. Snip the loops before you throw it away.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bag with peels inside",
-       "b": "Swallow card. Cows eat it for the food smell. Empty peels into wet waste."
+       "b": "Swallow card. Cows eat it for the food smell. Empty peels into wet waste.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A floating plastic bag",
-       "b": "Swallow card. A turtle may think the bag is a jellyfish."
+       "b": "Swallow card. A turtle may think the bag is a jellyfish.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bottle cap",
-       "b": "Swallow card. Sea birds may swallow small bright plastic bits."
+       "b": "Swallow card. Sea birds may swallow small bright plastic bits.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A broken glass bottle",
-       "b": "Cut card. A dog or a cow can cut a paw or a foot."
+       "b": "Cut card. A dog or a cow can cut a paw or a foot.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A soggy newspaper",
-       "b": "Safer card. Wet paper tears and rots away soon. Still, put it in the bin."
+       "b": "Safer card. Wet paper tears and rots away soon. Still, put it in the bin.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana peel",
-       "b": "Safer card. Peels rot into soil. They belong in the wet waste or compost."
+       "b": "Safer card. Peels rot into soil. They belong in the wet waste or compost.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old fishing net",
-       "b": "Trap card. Turtles and fish get caught in lost nets."
+       "b": "Trap card. Turtles and fish get caught in lost nets.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chips packet",
-       "b": "Swallow card. Animals lick it for the salt and oil, and may swallow it."
+       "b": "Swallow card. Animals lick it for the salt and oil, and may swallow it.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton thread",
-       "b": "Safer card. Cotton breaks more easily and rots away. Still, pick it up."
+       "b": "Safer card. Cotton breaks more easily and rots away. Still, pick it up.",
+       "img": {
+        "src": "media/cards/caring-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1031,11 +1091,19 @@
       },
       {
        "f": "A cloth bag for shopping",
-       "b": "Take 1 litter token off the lake."
+       "b": "Take 1 litter token off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drain full of plastic",
-       "b": "Move the raincloud 2 steps along the rain track."
+       "b": "Move the raincloud 2 steps along the rain track.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school clean-up day",
@@ -1043,11 +1111,19 @@
       },
       {
        "f": "Kites flown with nylon string",
-       "b": "Move the raincloud 1 step along the rain track."
+       "b": "Move the raincloud 1 step along the rain track.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bins with lids by the lake",
-       "b": "Take 1 litter token off the lake."
+       "b": "Take 1 litter token off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Waste thrown in the lake",
@@ -1055,7 +1131,11 @@
       },
       {
        "f": "Cotton string for kites",
-       "b": "Take 1 litter token off the lake."
+       "b": "Take 1 litter token off the lake.",
+       "img": {
+        "src": "media/cards/caring-L2-g2-2-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1214,7 +1294,8 @@
       "why": "Waste from bins often ends up at open dumps, where cows, dogs and birds search for food. A snipped loop is a strip that cannot close round a foot or a neck."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Loop-Free Week\": child-safe scissors kept by the dry waste bin, tally sheet on the fridge or wall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old2",
@@ -1398,7 +1479,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay: a pot with a hole in its base filled with soil and a tulsi seedling, a shallow dish of water, a bug hotel made of a cut plastic bottle packed with sticks and rolled card, chart paper, a pencil, a card sign and tape."
   }
  ],
  "challenges": [
@@ -1483,7 +1565,8 @@
       "why": "Plain cotton string breaks more easily and rots away. Nylon string is plastic, so it is very strong and lasts a long time. Glass-coated string cuts. India banned nylon kite string in 2017."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Kite Day That Is Safe for Birds\": sheet of paper and colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1,0 +1,10 @@
+{
+ "unit": "sci.motion.describing-motion.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "Acceleration is the change of velocity in one second. A cyclist who gains 2 metres per second every second has an acceleration of 2 metres per second each second."
+  }
+ ]
+}

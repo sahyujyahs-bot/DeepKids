@@ -1,0 +1,16 @@
+{
+  "sci.day-night-seasons.seasons": [
+    {
+      "id": "seasons",
+      "title": "Why we have seasons",
+      "why": "Carry a leaning Earth round the Sun, switch the lean off, and see that the lean, not the distance, makes summer and winter."
+    }
+  ],
+  "sci.gravity.orbits": [
+    {
+      "id": "newtons-mountain",
+      "title": "Newton's mountain",
+      "why": "Throw a ball from a very tall mountain faster and faster until it goes right round the Earth."
+    }
+  ]
+}

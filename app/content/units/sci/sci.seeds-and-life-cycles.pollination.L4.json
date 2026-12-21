@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That seeds need pollen was proved by Rudolf Camerarius in 1694 and has been confirmed in every flowering plant tested.",
    "art": "A hibiscus flower cut in half, with labels on the anthers, the stigma and the ovules at the base, and a dotted arrow from an anther to a stigma.",
-   "context": "This card says what pollination is and why a flower needs it."
+   "context": "This card says what pollination is and why a flower needs it.",
+   "tier": "req"
   },
   {
    "concept": "A plant cannot walk to a mate, so something must carry the pollen",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The need for a carrier follows from plants being rooted. The estimate of animal pollination is one study's count and is marked as such.",
    "art": "Two papaya trees a short distance apart, one with small pollen flowers and one with young fruit, and a dotted path through the air between them with a question mark.",
-   "context": "This card explains why pollen has to travel, and gives the share of plants that use animals, wind and water."
+   "context": "This card explains why pollen has to travel, and gives the share of plants that use animals, wind and water.",
+   "tier": "req"
   },
   {
    "concept": "Wind carries pollen for maize, bajra and the grasses",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The features of wind flowers and the amounts of pollen are measured and agreed.",
    "art": "A maize plant with pollen drifting from the tassel at the top down to the silks of a cob, and a small inset of a cob with a few missing kernels.",
-   "context": "This card describes wind pollination and the kind of flower that uses it."
+   "context": "This card describes wind pollination and the kind of flower that uses it.",
+   "tier": "req"
   },
   {
    "concept": "A few plants send their pollen by water",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "Water pollination is rare and well described. Fewer than 2 in 100 kinds of flowering plant are thought to use it.",
    "art": "A pond in cross-section with tape grass on the bottom, a seed flower on a long stalk at the surface, and tiny boat-like pollen flowers floating towards it.",
-   "context": "This card shows the rarest carrier of pollen, water, with a plant found in Indian ponds."
+   "context": "This card shows the rarest carrier of pollen, water, with a plant found in Indian ponds.",
+   "tier": "rec"
   },
   {
    "concept": "What a bee comes for: nectar and pollen",
@@ -91,7 +95,8 @@
    "perspectives": [],
    "one_view": "What bees collect and how pollen sticks to them have been measured directly. The electric charge was shown in 2013 by Dominic Clarke, Daniel Robert and colleagues.",
    "art": "A honeybee on a flower, magnified, with yellow pollen grains stuck all over her branched hairs and her tongue reaching into the flower's centre.",
-   "context": "This card says why a bee visits flowers and how pollen ends up on her body."
+   "context": "This card says why a bee visits flowers and how pollen ends up on her body.",
+   "tier": "req"
   },
   {
    "concept": "India has more than 700 kinds of bee, and most are not honeybees",
@@ -117,7 +122,8 @@
     }
    ],
    "art": "A row of Indian bees drawn to scale: a large rock bee, a hive bee, a tiny dwarf bee, a very small stingless bee, a big black carpenter bee and a blue-banded bee.",
-   "context": "This card introduces the bees of India and shows that honeybees are a small part of them."
+   "context": "This card introduces the bees of India and shows that honeybees are a small part of them.",
+   "tier": "req"
   },
   {
    "concept": "Buzz pollination: brinjal and tomato pollen comes out only when shaken",
@@ -131,7 +137,8 @@
    "perspectives": [],
    "one_view": "Buzz pollination has been filmed and measured in many plants. Why so many unrelated plants have come to lock their pollen away is discussed in the next card.",
    "art": "A cross-section of a brinjal flower with tube-shaped anthers and a carpenter bee curled round them, with vibration lines and a puff of pollen coming from the tips.",
-   "context": "This card explains why some flowers need a bee who can buzz."
+   "context": "This card explains why some flowers need a bee who can buzz.",
+   "tier": "rec"
   },
   {
    "concept": "Bee and flower want different things from the same pollen",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A bee combing pollen from her body into a yellow ball on her back leg, with a few stray grains circled on her back where her legs cannot reach.",
-   "context": "This card looks at what the bee and the flower each want, and shows that they are not the same."
+   "context": "This card looks at what the bee and the flower each want, and shows that they are not the same.",
+   "tier": "req"
   },
   {
    "concept": "Cheats on both sides: nectar thieves and flowers that give nothing",
@@ -179,7 +187,8 @@
     }
    ],
    "art": "A long tube flower with a carpenter bee biting a slit at its base, and beside it an orchid shaped and coloured like a female bee.",
-   "context": "This card gives cases where a visitor takes without pollinating, or a flower attracts without paying."
+   "context": "This card gives cases where a visitor takes without pollinating, or a flower attracts without paying.",
+   "tier": "opt"
   },
   {
    "concept": "A flower's signs: 'open', 'this way' and 'already visited'",
@@ -193,7 +202,8 @@
    "perspectives": [],
    "one_view": "Colour change after pollination has been recorded in several hundred kinds of plant. Martha Weiss showed in 1991 that pollinators use it.",
    "art": "A lantana flower cluster seen from above with yellow flowers in the centre and pink ones round the rim, and a butterfly's tongue in a yellow one.",
-   "context": "This card shows how a flower signals to visitors, including a signal that a flower has no nectar left."
+   "context": "This card shows how a flower signals to visitors, including a signal that a flower has no nectar left.",
+   "tier": "rec"
   },
   {
    "concept": "How a honeybee tells her sisters where the flowers are",
@@ -215,7 +225,8 @@
     }
    ],
    "art": "A comb with one bee tracing a figure-of-eight path, a dotted waggle line in the middle, and a small diagram showing the same angle between the Sun and a patch of flowers.",
-   "context": "This card explains how honeybees share the location of flowers, and how the idea was tested."
+   "context": "This card explains how honeybees share the location of flowers, and how the idea was tested.",
+   "tier": "opt"
   },
   {
    "concept": "Birds carry pollen for red and orange flowers with deep cups of nectar",
@@ -229,7 +240,8 @@
    "perspectives": [],
    "one_view": "The match between flower features and bird visitors is well recorded. It is a tendency with exceptions, and the card says 'usually'.",
    "art": "A purple-rumped sunbird hanging on a red coral tree flower with yellow pollen on the bird's forehead, and a palm squirrel on a flame of the forest branch behind.",
-   "context": "This card describes bird pollination with Indian birds and trees."
+   "context": "This card describes bird pollination with Indian birds and trees.",
+   "tier": "rec"
   },
   {
    "concept": "The night shift: moths and bats, and a moth who was predicted before anyone found one",
@@ -243,7 +255,8 @@
    "perspectives": [],
    "one_view": "Night pollination and the Madagascar moth are documented. The prediction is a famous case of an idea tested by a later discovery.",
    "art": "A night scene with a hawkmoth hovering at a white tube flower, the long tongue uncoiled, and a fruit bat with a pollen-dusted face at a kapok flower.",
-   "context": "This card describes pollination by moths and bats, and a prediction that came true."
+   "context": "This card describes pollination by moths and bats, and a prediction that came true.",
+   "tier": "opt"
   },
   {
    "concept": "Flies and beetles: mango flowers are visited mostly by flies, and chocolate needs a midge",
@@ -257,7 +270,8 @@
    "perspectives": [],
    "one_view": "The counts of flower visitors come from field studies on several continents and are not disputed.",
    "art": "A spray of tiny mango flowers with several flies and a hoverfly on it, and an inset of a very small midge inside a cocoa flower.",
-   "context": "This card gives credit to flies and other insects that pollinate without being noticed."
+   "context": "This card gives credit to flies and other insects that pollinate without being noticed.",
+   "tier": "opt"
   },
   {
    "concept": "The fig and the fig wasp: neither can have young without the other",
@@ -279,7 +293,8 @@
     }
    ],
    "art": "A cluster fig cut open to show the inside lined with tiny flowers, with a minute wasp entering through the hole at the end.",
-   "context": "This card tells how figs are pollinated, the closest partnership between a plant and an insect that is known."
+   "context": "This card tells how figs are pollinated, the closest partnership between a plant and an insect that is known.",
+   "tier": "req"
   },
   {
    "concept": "Which came first, flowers or pollinators?",
@@ -301,7 +316,8 @@
     }
    ],
    "art": "A timeline with a cone plant and a beetle at 165 and 99 million years, the first small flower at 130 million years, and a bee in amber at 100 million years.",
-   "context": "This card asks whether pollinators are older than flowers, and gives the evidence from fossils and from DNA."
+   "context": "This card asks whether pollinators are older than flowers, and gives the evidence from fossils and from DNA.",
+   "tier": "opt"
   },
   {
    "concept": "People pollinate by hand, and a boy of twelve showed the world how to do vanilla",
@@ -316,7 +332,8 @@
    "perspectives": [],
    "one_view": "These are historical records. The card gives credit where the records place it.",
    "art": "A boy's hands holding a pale green vanilla flower, lifting a small flap inside it with a thin stick.",
-   "context": "This card shows that people act as pollinators too, and tells who discovered how to pollinate vanilla."
+   "context": "This card shows that people act as pollinators too, and tells who discovered how to pollinate vanilla.",
+   "tier": "rec"
   },
   {
    "concept": "What on your plate needed a pollinator?",
@@ -331,7 +348,8 @@
    "perspectives": [],
    "one_view": "The crop list is from one large review that is widely used. The estimate of deaths is one model's figure and is marked as an estimate.",
    "art": "A thali divided in two: on one side rice, roti and a ragi ball, on the other a heap of fruits, vegetables, mustard oil and a cup of coffee, with small bees and flies drawn over the second side.",
-   "context": "This card sorts everyday foods by whether they need animal pollinators."
+   "context": "This card sorts everyday foods by whether they need animal pollinators.",
+   "tier": "opt"
   },
   {
    "concept": "Are pollinators disappearing?",
@@ -353,7 +371,8 @@
     }
    ],
    "art": "Two notebooks side by side: one from Britain full of dated tallies of bees, and one labelled India with nearly empty pages and a pencil lying on it.",
-   "context": "This card gives the evidence and the gaps on the question of pollinator decline."
+   "context": "This card gives the evidence and the gaps on the question of pollinator decline.",
+   "tier": "rec"
   },
   {
    "concept": "Is keeping more honeybees the way to protect pollination?",
@@ -379,7 +398,8 @@
     }
    ],
    "art": "An apple orchard in bloom with a row of bee boxes on one side and, on the other, a rough bank of wild flowers with several different wild bees.",
-   "context": "This card gives the argument about whether honeybees can stand in for wild pollinators."
+   "context": "This card gives the argument about whether honeybees can stand in for wild pollinators.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers and farmers try to do the pollinator's job",
@@ -401,7 +421,8 @@
     }
    ],
    "art": "A person on a ladder in a blossoming pear tree dabbing flowers with a feather brush, and in the corner a child blowing soap bubbles towards a branch of flowers.",
-   "context": "This card shows how people have tried to replace pollinators with hands and machines, and how the attempts compare."
+   "context": "This card shows how people have tried to replace pollinators with hands and machines, and how the attempts compare.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -532,8 +553,8 @@
   ],
   "art": [
    "A hillside of coffee bushes covered in white blossom at dawn, with a girl in a nightdress standing at the edge.",
-   "A close view of a coffee branch thick with white flowers and several large banded bees.",
-   "A very tall forest tree seen from below with dozens of dark half-circle combs hanging from its branches, and two small figures at its foot.",
+   "A close view of a coffee branch thick with white blossom, with several large dark-gold banded rock bees working on the flower clusters. A few petals drift down. Morning light, green leaves.",
+   "PERSON: A very tall forest tree seen from below with more than forty dark half-circle combs hanging from its branches, each as wide as a doorway. At its foot stand two small figures, an older woman and a girl, looking up.",
    "A young woman tying a fine net bag over a flowering coffee branch while a girl holds the notebook.",
    "A girl lying awake beside an open window, with white blossom and a few bees faintly drawn in the dark outside."
   ]
@@ -718,19 +739,19 @@
    "term": "Anther",
    "meaning": "The small bag in a flower where pollen is made.",
    "example": "A hibiscus has many anthers around the stem in the middle.",
-   "art": "A flower cut open to show anthers topped with yellow dust."
+   "art": "A hibiscus flower cut in half lengthways. Many anthers sit on the central stem, each topped with yellow pollen dust. One anther is circled and labelled: anther. Red petals, yellow dust."
   },
   {
    "term": "Stigma",
    "meaning": "The sticky tip in the middle of a flower that catches pollen.",
    "example": "The five red velvety tips of a hibiscus are the stigmas.",
-   "art": "A flower centre with a sticky tip and pollen grains stuck on it."
+   "art": "Close-up of a hibiscus flower centre: five red velvety sticky tips on the stem, each with yellow pollen grains stuck to it. Label: stigma. A small magnified circle shows grains on the sticky surface."
   },
   {
    "term": "Ovule",
    "meaning": "A tiny beginning of a seed, inside the flower below the stigma.",
    "example": "A pea pod holds a row of ovules that grow into peas.",
-   "art": "A flower cut open with small round ovules in a row."
+   "art": "A pea pod cut open lengthways, showing a row of tiny round green ovules attached along the inside. One ovule is circled and labelled: ovule. Beside it a ripe pod with full round peas."
   },
   {
    "term": "Pollination",
@@ -742,31 +763,31 @@
    "term": "Cross-pollination",
    "meaning": "Pollination with pollen from another plant of the same species.",
    "example": "A papaya tree with fruit flowers needs pollen from another tree.",
-   "art": "Two trees with an arrow of pollen going from one to the other."
+   "art": "Two mango trees apart. A curved arrow carries yellow pollen dots from the flowers of one tree to the flowers of the other. Labels: tree 1, tree 2, pollen travels between plants."
   },
   {
    "term": "Self-pollination",
    "meaning": "Pollination with the plant's own pollen.",
    "example": "A groundnut flower pollinates herself, often before the flower opens.",
-   "art": "One flower with an arrow going from her own anther to her own stigma."
+   "art": "One groundnut flower, large. A curved arrow leads from its own anther to its own stigma within the same flower. Yellow pollen dots, small label: own pollen."
   },
   {
    "term": "Species",
    "meaning": "One kind of living being, such as the honeybee or the mango tree.",
    "example": "A brinjal flower needs pollen from a brinjal, not from a mango.",
-   "art": "A brinjal and a mango side by side."
+   "art": "A purple brinjal flower and a mango flower side by side, with the brinjal's pollen arrow reaching a brinjal flower only; a cross over the arrow towards the mango flower. Labels: brinjal, mango."
   },
   {
    "term": "Wind pollination",
    "meaning": "Pollination in which moving air carries the pollen.",
    "example": "Maize, bajra and grasses are pollinated by the wind.",
-   "art": "A maize tassel with pollen drifting in the wind."
+   "art": "A field of maize with feathery tassels on top; yellow pollen dust drifts sideways with the wind towards the silky tips of neighbouring plants. Curved wind lines. Label: wind carries pollen."
   },
   {
    "term": "Tassel",
    "meaning": "The cluster at the top of a maize plant that sheds pollen.",
    "example": "One maize tassel sheds a few million grains.",
-   "art": "A maize plant with a feathery tassel on top."
+   "art": "One tall green maize plant with a feathery tassel at its top, shedding yellow pollen. A cob with silky threads sits lower on the stem. Labels: tassel, cob."
   },
   {
    "term": "Nectar",
@@ -796,7 +817,7 @@
    "term": "Colony",
    "meaning": "A big group of insects of one kind who live and work together in one nest.",
    "example": "A honeybee colony lives in one hive or on one comb.",
-   "art": "A honeycomb crowded with bees."
+   "art": "A honeybee colony on one open comb hanging from a branch: hundreds of golden bees crowded on hexagonal wax cells, a few stored honey cells shining. Label: colony."
   },
   {
    "term": "Comb",
@@ -820,7 +841,7 @@
    "term": "Mutualism",
    "meaning": "A relationship between two species in which each gains. The two do not have to want the same thing.",
    "example": "A fig and a fig wasp are in a mutualism.",
-   "art": "A fig and a tiny wasp with a double arrow between them."
+   "art": "A ripe fig cut open, and a tiny wasp beside it. A double-headed arrow joins them, with words on each side: fig gets pollen carried; wasp gets a place for her eggs. Label: mutualism."
   },
   {
    "term": "Nectar robber",
@@ -844,7 +865,7 @@
    "term": "Ultraviolet",
    "meaning": "Light just beyond blue that people cannot see but bees can.",
    "example": "Lines on a petal that bees see point to the nectar.",
-   "art": "A flower with hidden stripes that only show under ultraviolet."
+   "art": "Two views of the same yellow flower. Left: plain yellow petals as people see them. Right: the same flower with dark stripes pointing to the centre, labelled: seen with ultraviolet by bees."
   },
   {
    "term": "Waggle dance",
@@ -856,7 +877,7 @@
    "term": "Sunbird",
    "meaning": "A small bird with a thin curved beak who drinks nectar from flowers.",
    "example": "A purple sunbird visits the red flowers of the flame of the forest.",
-   "art": "A small shiny sunbird at a red flower."
+   "art": "A small shiny purple sunbird with a thin curved beak hovering at a red flame-of-the-forest flower, drinking nectar. A bit of pollen dusted on its forehead. Label: sunbird."
   },
   {
    "term": "Hawkmoth",
@@ -874,7 +895,7 @@
    "term": "Midge",
    "meaning": "A very small biting fly.",
    "example": "A midge about two millimetres long pollinates cocoa flowers.",
-   "art": "A tiny fly beside a cocoa flower."
+   "art": "A cocoa flower with five pale petals, large, and a tiny midge fly beside it, about two millimetres long; a small scale bar next to the fly. Labels: midge, cocoa flower."
   },
   {
    "term": "Hoverfly",
@@ -886,7 +907,7 @@
    "term": "Fig wasp",
    "meaning": "A wasp only about two millimetres long who pollinates a fig and lays eggs in it.",
    "example": "Each kind of fig has its own kind of fig wasp.",
-   "art": "A tiny wasp pushing into the hole of a fig."
+   "art": "A green fig cut open to show the small hole at its end. A tiny wasp (about 2 mm) pushes her way into the hole, drawn magnified in a circle beside a small scale mark. Label: fig wasp."
   },
   {
    "term": "Fossil",
@@ -898,7 +919,7 @@
    "term": "Amber",
    "meaning": "Hardened tree resin that can keep a trapped animal for millions of years.",
    "example": "A beetle in amber holds the pollen of a cone plant.",
-   "art": "A golden piece of amber with a small beetle inside."
+   "art": "A polished golden piece of amber with a small beetle trapped inside, a few cone-plant pollen grains stuck to its body. A small magnifying circle shows the pollen. Label: amber."
   },
   {
    "term": "Hand pollination",
@@ -910,13 +931,13 @@
    "term": "Vanilla",
    "meaning": "An orchid whose pods are used to flavour food.",
    "example": "Vanilla vines grown outside Mexico need hand pollination.",
-   "art": "A vanilla vine with a pale flower and a green pod."
+   "art": "A vanilla orchid vine climbing a tree trunk, with one pale yellow flower and one long green pod hanging beside it, thick green leaves. Labels: flower, pod. Warm tropical colours."
   },
   {
    "term": "Staple grain",
    "meaning": "A grain, such as rice, wheat, maize or millet, that many people eat every day.",
    "example": "Rice and wheat are staple grains pollinated by themselves or by wind.",
-   "art": "A plate of rice with ears of wheat and maize beside it."
+   "art": "A steel thali with a mound of white rice, with an ear of wheat and a maize cob lying beside it. Labels: rice, wheat, maize. Warm kitchen colours."
   },
   {
    "term": "Protein",
@@ -934,13 +955,13 @@
    "term": "Hive",
    "meaning": "A home for a colony of bees, made by bees or by people.",
    "example": "In some Indian villages the Indian hive bee is kept in a box or a clay pot.",
-   "art": "A wooden box with bees at the entrance."
+   "art": "A wooden box on a stand and a clay pot lying on its side, both with Indian hive bees crowding at the small entrance hole. Labels: box hive, clay pot hive."
   },
   {
    "term": "Greenhouse",
    "meaning": "A closed building of glass or plastic where plants are grown, which keeps insects out.",
    "example": "Tomato growers with greenhouses buy boxes of bumblebees.",
-   "art": "A glass house with tomato plants inside."
+   "art": "A glass greenhouse with tomato plants in rows inside and a box of bumblebees on the floor. Closed glass roof and walls with no insects outside getting in. Labels: greenhouse, bumblebees."
   },
   {
    "term": "Habitat",
@@ -952,7 +973,7 @@
    "term": "Vibration",
    "meaning": "A very fast shaking back and forth.",
    "example": "A buzzing bee makes her flight muscles vibrate and the flower shakes with the vibration.",
-   "art": "A flower drawn with wavy lines around it as it shakes."
+   "art": "A yellow flower held on its stem with short wavy lines on both sides to show fast shaking, and a bee clinging below its anthers. Pollen dust falls out. Label: vibration."
   }
  ],
  "experiments": [
@@ -1111,7 +1132,8 @@
      "parent": "What this test leaves out: real bees move, comb in flight and visit thousands of flowers. A real bee also takes the pollen home to feed her young. What would you test next? You could use a longer row, or a different kind of bee such as a steel spoon.",
      "think": "The bee wants to take the pollen home, and the flower needs some left behind. Are they friends, rivals, or something else?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tidy Bee Test: how many flowers can one load of pollen reach, and does a bee who cleans herself still pollinate?\": 2 cotton buds, 1 spoon of haldi powder in a bottle cap, clear sticky tape, sheet of white paper, old toothbrush or a dry finger, old newspaper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1243,7 +1265,8 @@
      "parent": "What this test leaves out: a real bee also has an electric charge that helps pollen jump on to her. The test shows hairs and fibres hold pollen, and says nothing about the charge.",
      "think": "Why do you think bees are covered in tiny branched hairs, and not a smooth shell?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which body carries pollen best? A hairy bee, a smooth bee and two others\": cotton bud as a hairy bee, back of a steel spoon as a smooth bee, soft old toothbrush as a bee with bristles, plastic straw cut flat at one end as another smooth bee, 1 spoon of haldi powder in a bottle cap, clear sticky tape, 2 sheets of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1450,7 +1473,8 @@
      "parent": "A flower may also use several carriers. A coffee flower can be pollinated by wind and by bees, and does better with bees. The Madagascar orchid, with a nectar tube about 30 centimetres long, is the exact match that Darwin predicted a moth for.",
      "think": "If the clues can fail, what else could you do to find out who carries a flower's pollen?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the flower: guess the carrier from the clues\": paper and a pencil, list of carriers on a sheet: wind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1537,7 +1561,8 @@
      "parent": "A flower of the same kind is the best target for the pollen. A hibiscus holds anthers and stigmas in one flower. A pumpkin vine has two kinds of flower, one with pollen and one with a swelling below the petals that becomes the fruit.",
      "think": "If a bee only visits one hibiscus, will the flower set seeds? What if another plant is near?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A hibiscus up close: find the anther, the stigma and the ovules\": 1 hibiscus flower, sheet of white paper, pencil and coloured pens, table knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1647,7 +1672,8 @@
      "parent": "A review of the world's main crops found that about three-quarters of the kinds of crop give more when animals pollinate them. But those crops make up only about a third of the weight of food grown, because the staple grains do not need them. Your chart may show a different share.",
      "think": "If all the pollinators vanished, would you have enough to eat? Which foods would you miss most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The pollinator plate: five days of meals\": notebook and a pencil, list of foods that need animals and foods that do not, coloured pens and squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1763,7 +1789,8 @@
     "Make a paper cone with a slit at the tip that opens a little when the cone is shaken.",
     "Put a few grains of rice inside to knock the haldi out when the box is shaken."
    ],
-   "your_turn": "Design your own locked-pollen flower with different materials. Predict how many dots three shakes will give, and why. Then test it three times and write what you found."
+   "your_turn": "Design your own locked-pollen flower with different materials. Predict how many dots three shakes will give, and why. Then test it three times and write what you found.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a salt-shaker flower: lock the pollen so that only a buzz releases it\": small plastic bottle cap, pin or needle, 1 spoon of fine haldi powder, sheet of white paper and a cotton bud, paper, pencil and a marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

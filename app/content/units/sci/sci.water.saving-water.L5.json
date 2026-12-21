@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That water is moved and dirtied and never destroyed in daily use is measured and agreed. The views about how to share it come in later cards.",
    "art": "A drop of clean water in a rooftop tank, then the same drop in a drain, a river and the sea, with a long dotted arrow leading back up to a cloud.",
-   "context": "This card says what 'saving water' really means, before any measuring begins."
+   "context": "This card says what 'saving water' really means, before any measuring begins.",
+   "tier": "req"
   },
   {
    "concept": "A slow drip adds up: timing drops for a minute shows the loss for a day",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "This is a measurement and a multiplication. Anyone who repeats it on the same tap gets nearly the same answer.",
    "art": "A tap dripping into a tumbler, a watch showing ten minutes, a row of six tablespoons, and a multiplication sum leading to a drawing of a bucket.",
-   "context": "This card explains the drip-timing measurement, the main investigation of this lesson."
+   "context": "This card explains the drip-timing measurement, the main investigation of this lesson.",
+   "tier": "req"
   },
   {
    "concept": "Most lost water is lost where nobody is looking: in pipes under the road",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A street cut away to show a cracked water pipe underneath with water seeping into the soil, and a worker above pressing a listening rod to the road.",
-   "context": "This card moves from the leak you can see at home to the much larger leaks a city cannot see."
+   "context": "This card moves from the leak you can see at home to the much larger leaks a city cannot see.",
+   "tier": "opt"
   },
   {
    "concept": "Where a home's water goes: bathing, flushing and washing take far more than drinking and cooking",
@@ -95,7 +98,8 @@
     }
    ],
    "art": "A large drum marked 135 litres divided into coloured bands of different heights for bathing, flushing, clothes, vessels, cleaning, cooking and drinking, the drinking band very thin.",
-   "context": "This card shows which uses of water at home are the largest, so that saving starts where it matters."
+   "context": "This card shows which uses of water at home are the largest, so that saving starts where it matters.",
+   "tier": "opt"
   },
   {
    "concept": "Most fresh water is used to grow food, so water is hidden inside what we eat and wear",
@@ -118,7 +122,8 @@
     }
    ],
    "art": "A plate of rice and a folded cotton shirt, each with a tall stack of ghostly buckets drawn behind it.",
-   "context": "This card shows that most water use happens in fields and is carried inside food and cloth."
+   "context": "This card shows that most water use happens in fields and is carried inside food and cloth.",
+   "tier": "req"
   },
   {
    "concept": "Water is shared unequally: some turn a tap, and some walk for an hour",
@@ -141,7 +146,8 @@
     }
    ],
    "art": "A street scene split in two: on one side a child filling a glass at a kitchen tap, on the other a line of plastic pots at a public tap with people waiting.",
-   "context": "This card says plainly that people do not all get water in the same way, and that nobody is to blame for where they were born."
+   "context": "This card says plainly that people do not all get water in the same way, and that nobody is to blame for where they were born.",
+   "tier": "opt"
   },
   {
    "concept": "Groundwater is one shared store under many owners, and it is being pumped faster than rain refills it",
@@ -164,7 +170,8 @@
     }
    ],
    "art": "A cross-section of ground with three wells of different depths reaching into one blue water layer, the water level drawn as a line dipping towards the deepest pump.",
-   "context": "This card explains groundwater and why one person's pumping affects the neighbours."
+   "context": "This card explains groundwater and why one person's pumping affects the neighbours.",
+   "tier": "req"
   },
   {
    "concept": "Rain arithmetic: one millimetre of rain on one square metre is one litre",
@@ -179,7 +186,8 @@
    "perspectives": [],
    "one_view": "This is a matter of units and multiplication, and there is one correct way to do it.",
    "art": "A flat roof marked 10 metres by 10 metres with rain falling on it, a ruler showing 1 millimetre of water on one square, and a one-litre bottle beside that square.",
-   "context": "This card gives the sum that turns rainfall into litres, which every water-harvesting plan uses."
+   "context": "This card gives the sum that turns rainfall into litres, which every water-harvesting plan uses.",
+   "tier": "req"
   },
   {
    "concept": "Rainwater harvesting catches rain where it falls, to store it or to refill the ground",
@@ -202,7 +210,8 @@
     }
    ],
    "art": "A house in cutaway: rain on the roof, a pipe coming down, a small first-flush valve, a filter drum of gravel and sand, then one pipe to a covered tank and another to a recharge well.",
-   "context": "This card explains what rainwater harvesting is, its parts, and why it helps conserve water."
+   "context": "This card explains what rainwater harvesting is, its parts, and why it helps conserve water.",
+   "tier": "req"
   },
   {
    "concept": "Tanks in a chain: South India's eris pass their overflow from one village to the next",
@@ -225,7 +234,8 @@
     }
    ],
    "art": "A gentle slope seen from above with four tanks one below the other, each with a curved bund, a sluice to green fields and an overflow channel leading to the next tank.",
-   "context": "This card explains the traditional tanks of South India and how they are linked."
+   "context": "This card explains the traditional tanks of South India and how they are linked.",
+   "tier": "rec"
   },
   {
    "concept": "Stepwells: stairs that follow the groundwater down as the dry season goes on",
@@ -248,7 +258,8 @@
     }
    ],
    "art": "A deep rectangular stepwell seen from one end, with flights of steps going down past carved pillars to dark water at the bottom, and small figures carrying pots.",
-   "context": "This card explains stepwells and the problem they were designed to solve."
+   "context": "This card explains stepwells and the problem they were designed to solve.",
+   "tier": "rec"
   },
   {
    "concept": "Johads: small earth dams that helped rivers in Rajasthan flow again",
@@ -271,7 +282,8 @@
     }
    ],
    "art": "A dry hillside with a curved earth bank holding a pond of rainwater, blue arrows showing the water sinking down and moving underground towards a village well.",
-   "context": "This card tells how village-level harvesting changed a dry district, and adds a scientist's caution."
+   "context": "This card tells how village-level harvesting changed a dry district, and adds a scientist's caution.",
+   "tier": "opt"
   },
   {
    "concept": "Each region of India invented water systems that fit its own rain, rock and slope",
@@ -294,7 +306,8 @@
     }
    ],
    "art": "A map of India with four small pictures pinned to it: a domed desert kund in Rajasthan, bamboo pipes in Meghalaya, a tunnel in a Kerala hillside and a cone of ice in Ladakh.",
-   "context": "This card shows the variety of India's water systems and the reason for the variety."
+   "context": "This card shows the variety of India's water systems and the reason for the variety.",
+   "tier": "opt"
   },
   {
    "concept": "A watershed is all the land that drains to one point, and it is the natural unit for planning water",
@@ -309,7 +322,8 @@
    "perspectives": [],
    "one_view": "Which way water runs over land is decided by the shape of the land, and can be mapped. Planners and villagers agree on the unit and differ only on what to build in it.",
    "art": "A bowl-shaped valley with a dotted line along the surrounding ridge, trenches and trees high up, bunded fields in the middle and a check dam and village at the low point.",
-   "context": "This card explains the watershed, the unit by which villages and governments plan water."
+   "context": "This card explains the watershed, the unit by which villages and governments plan water.",
+   "tier": "rec"
   },
   {
    "concept": "Big dams store a river's water for millions of people, and their costs are still argued over",
@@ -336,7 +350,8 @@
     }
    ],
    "art": "A large dam across a river valley: a wide blue reservoir behind it with the tops of a few trees showing, canals and green fields below, and a line of people carrying belongings up the hillside.",
-   "context": "This card presents the gains and costs of dams and the debate that continues about them."
+   "context": "This card presents the gains and costs of dams and the debate that continues about them.",
+   "tier": "opt"
   },
   {
    "concept": "How a city plans its water: several sources, storage, recharge, reuse and careful use together",
@@ -359,7 +374,8 @@
     }
    ],
    "art": "A city in the middle with arrows coming in from a lake, a river canal, a well, a rooftop and a seaside plant, and an arrow looping from a treatment plant back to factories.",
-   "context": "This card shows how a city puts storage, recharge and careful use into one plan, using Chennai as the example."
+   "context": "This card shows how a city puts storage, recharge and careful use into one plan, using Chennai as the example.",
+   "tier": "rec"
   },
   {
    "concept": "Who should look after shared water? Three answers, each with evidence",
@@ -386,7 +402,8 @@
     }
    ],
    "art": "One round pond in the centre with three paths leading to it, marked by a rule book, a price tag and a circle of people sitting together.",
-   "context": "This card presents the main views on how water that belongs to everyone can be kept from running out."
+   "context": "This card presents the main views on how water that belongs to everyone can be kept from running out.",
+   "tier": "rec"
   },
   {
    "concept": "Cleaning water means removing three different things: particles, microbes and dissolved chemicals",
@@ -401,7 +418,8 @@
    "perspectives": [],
    "one_view": "What each method removes has been tested many times in laboratories, and the results agree.",
    "art": "Three tumblers of water: one cloudy with mud settling, one clear with tiny microbes drawn in a magnified circle, and one clear with dissolved dots shown in a second magnified circle.",
-   "context": "This card sorts what can be wrong with water into three kinds, so that each cleaning method can be judged honestly."
+   "context": "This card sorts what can be wrong with water into three kinds, so that each cleaning method can be judged honestly.",
+   "tier": "rec"
   },
   {
    "concept": "Boiling kills microbes, and folded cloth removes many of them: what each home method can and cannot do",
@@ -424,7 +442,8 @@
     }
    ],
    "art": "A grown-up at a stove with a covered pot of bubbling water, and beside it a woman pouring pond water into a pot through a folded sari cloth tied over its mouth.",
-   "context": "This card says truthfully what boiling and cloth filtering do, and where each one stops."
+   "context": "This card says truthfully what boiling and cloth filtering do, and where each one stops.",
+   "tier": "opt"
   },
   {
    "concept": "Used water can be cleaned and used again, by machines or by wetlands",
@@ -447,7 +466,8 @@
     }
    ],
    "art": "A loop: a house sends grey water to a treatment tank with bubbles, then to a pond with reeds and fish, and from there a pipe waters a park and a factory.",
-   "context": "This card shows that used water is a source of water, and gives both the promise and the caution."
+   "context": "This card shows that used water is a source of water, and gives both the promise and the caution.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody knows for certain where the Earth's water came from",
@@ -473,7 +493,8 @@
     }
    ],
    "art": "The young Earth glowing red with icy rocks falling towards it on one side, and on the other side a cut-open rock with tiny blue dots of water locked inside.",
-   "context": "This card says honestly that the first source of all the water in this lesson is still unknown."
+   "context": "This card says honestly that the first source of all the water in this lesson is still unknown.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -606,9 +627,9 @@
    "The storks and the fish have no voice at the meeting. Should the meeting think of them, and how?"
   ],
   "art": [
-   "Two girls sitting at the far ends of one school bench, looking away from each other.",
+   "PERSON: Two girls sitting at the far ends of one school bench in a classroom, each looking away from the other, with a gap between them and a window showing a dry tank outside.",
    "A tall woman with an iron key at her waist, her hand on an old stone overflow wall topped with a row of sandbags, a dry cracked channel below and two girls watching.",
-   "A chain of tanks stepping down a gentle slope into the distance, with painted storks wading in the nearest one."
+   "A chain of tanks stepping down a gentle slope into the distance, each with a stone overflow wall, and painted storks wading in the nearest tank. Green fields below the lowest tank, soft evening light."
   ]
  },
  "how_we_found_out": {
@@ -1135,7 +1156,7 @@
    "term": "Sewage",
    "meaning": "Used water that carries waste from toilets.",
    "example": "A treatment plant cleans sewage before the water is released.",
-   "art": "A pipe leading from a toilet to a plant."
+   "art": "A toilet pipe running underground to a sewage treatment plant with three tanks in a row, and a clean water pipe leaving to a river. Labels: 'sewage', 'treatment plant', 'clean water'."
   },
   {
    "term": "Treatment plant",
@@ -1561,7 +1582,8 @@
      "parent": "This test cannot show leaks in pipes under the road. It cannot show what a tap does at other times of day, when the supply changes. Ask your child what else they would measure.",
      "think": "Nobody chose to waste this water. So who is responsible for a drip that nobody sees?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drip Count: how much water does one dripping tap lose in a day?\": tap set, steel or plastic tumbler of about 250 millilitres, level tablespoon of 15 millilitres, watch or phone timer that shows seconds, notebook and pencil, plant or a bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1681,7 +1703,8 @@
      "parent": "A square metre is 10,000 square centimetres. One millimetre deep over that area is 10,000 × 0.1 = 1,000 millilitres, which is 1 litre. This is the rule: 1 millimetre of rain on 1 square metre is 1 litre. The test cannot tell us how much of real rain runs off or soaks in. A roof sheds most of its rain, and soil soaks in much of it.",
      "think": "How many litres of rain fall on the room you are sitting in, if 10 millimetres of rain fell on its roof?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One centimetre of rain: test the rain sum on a box\": box or tray with straight sides and a flat bottom, ruler with millimetres, steel tumbler of about 250 millilitres, level tablespoon, small jug of water, tray or towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1839,7 +1862,8 @@
      "parent": "The correct answer for every cup is that you cannot tell, and they are not to be drunk. A cloth and a wait remove mud and many larger bits. They do not remove dissolved chemicals, and they do not make doubtful water safe. Microbes are too small to see, so clear water may still carry them. A rolling boil kills the microbes that cause illness, and only a grown-up handles it. Boiling cannot take out mud or dissolved chemicals. Pour the used water onto a plant or down the drain.",
      "think": "If water looks perfectly clear, how could anyone find out whether it is safe?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mud, colour and cloth: what settling and a cloth filter can remove\": 6 clear plastic cups or the cut bottoms of bottles, 2 tablespoons of soil, few drops of red or green food colour, old thin cotton cloth, rubber band, tumbler and a spoon, marker and labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1940,7 +1964,8 @@
      "parent": "Many families already use a mug to rinse. You can turn a tap off while soaping hands or brushing teeth. The point is to see the number, and no one should feel bad about the amount they need. Ask your child what they would change.",
      "think": "How much water does a day of washing, cooking and bathing really need?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch it: how much water runs from a tap in 20 seconds?\": bucket or a large jug with litre marks, watch or timer, plant or another use, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2035,7 +2060,8 @@
      "parent": "A realistic need is a guide only, and many families manage on much less. This sum shows how much rain falls on a roof, and how much of it could be stored. The roof's rain is only useful if it is stored, and a tank or a recharge pit is what does that.",
      "think": "If rain is that much water, why do many cities still run short?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your roof, your litres: how much rain falls on one roof in a year?\": measuring tape, notebook and a pencil, newspaper or a weather website, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2137,7 +2163,8 @@
      "parent": "Rani ki Vav in Gujarat and Chand Baori in Rajasthan are famous stepwells. Many stepwells had landings as resting places for travellers. Tell your child that many stepwells are now being cleaned and used again.",
      "think": "Why would people carve beautiful stairs for a well, and not just a hole?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A stepwell in a tub: stairs that follow the water down\": plastic tub or a big steel vessel, 5 or 6 small books or blocks in different sizes, jug of water and a tumbler, small toy figure or a pencil as a walker, tray or towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2232,7 +2259,8 @@
      "parent": "In real valleys, a drought makes the stream smaller and the arguments louder. It is normal for a play like this to end with someone unhappy. That is part of the point.",
      "think": "Who should speak for a river or a fish at a meeting about water?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The river parliament: a role play about sharing one stream\": 6 slips of paper, pencil, 10 small objects, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2328,7 +2356,8 @@
      "parent": "The grown-up lifts the lid, because a ceramic lid is heavy and breaks. Many modern flats have a closed cistern in the wall, so skip this check if there is no lid to lift. A silent cistern leak can lose many litres a day. Tell the plumber about it.",
      "think": "Who looks for leaks that nobody sees, such as those under a road?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leak hunt: three safe checks for a hidden leak at home\": few drops of food colour, dry paper towel or a sheet of newspaper, notebook and a pencil, torch if you have one. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2460,7 +2489,8 @@
      "parent": "Water used twice is water kept near. It also lowers the work of lifting and cleaning more water. This project cannot tell us how much a whole city could reuse, or whether the water is safe for every use. Cities clean used water in plants and wetlands to a higher standard before reuse.",
      "think": "If every home reused a few litres each day, how much would a whole street save?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The reuse bucket: a week of catching water that would go down the drain\": bucket with a lid or a large steel vessel, 1 litre bottle or jug with litre marks, notebook, plant or a mop or a bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2578,7 +2608,8 @@
     "Make a roof of two slopes that meet in a valley, with a single gutter in the middle.",
     "Add a second tank lower down, so that the overflow from the first goes into the second, as in a chain of tanks."
    ],
-   "your_turn": "Design a harvesting model of your own for your own roof or balcony. What would you change? Do you think a family should store the rain or lead it into the ground?"
+   "your_turn": "Design a harvesting model of your own for your own roof or balcony. What would you change? Do you think a family should store the rain or lead it into the ground?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Harvest the rain: build a model roof that catches the most water\": card, 1 litre bottle, piece of old cloth and a rubber band, measuring jug or a tumbler, small bottle with five holes in its cap, torn bits of leaf or paper, tray or a bathroom floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

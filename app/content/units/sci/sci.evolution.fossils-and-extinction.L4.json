@@ -35,7 +35,8 @@
    "one_view": "What counts as a fossil is a matter of definition that palaeontologists share. The age limit of about 10,000 years is a convention and not a sharp line.",
    "art": "Four small fossils in a row: a stone bone, a coiled shell, a three-toed footprint in rock and a leaf print on a split piece of coal.",
    "context": "This card says what a fossil is and separates body fossils from trace fossils.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How a bone turns to stone: burial, water and minerals",
@@ -50,7 +51,8 @@
    "one_view": "The steps of permineralisation have been studied in fossils of every age and copied in laboratories, and are agreed.",
    "art": "Four panels: an animal's body on a riverbank, mud covering the skeleton, layers piling up with water seeping down, and a stone skeleton inside rock.",
    "context": "This card gives the usual way a bone, shell or tree trunk becomes a fossil.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Moulds, casts, footprints, amber and ice: other ways to become a fossil",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A shell-shaped hollow in grey rock beside its stone cast, a lump of golden amber holding an insect, and a mammoth in frozen ground.",
-   "context": "This card describes the other ways fossils form, and a question of right and wrong about one source."
+   "context": "This card describes the other ways fossils form, and a question of right and wrong about one source.",
+   "tier": "rec"
   },
   {
    "concept": "Almost nobody becomes a fossil, so the rocks hold only a small sample of past life",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A wide scene of many animals on land and in water, with only two or three near the muddy river bottom outlined to show who might become fossils.",
-   "context": "This card explains why fossils are rare and why the record favours sea animals with shells."
+   "context": "This card explains why fossils are rare and why the record favours sea animals with shells.",
+   "tier": "rec"
   },
   {
    "concept": "Layers of rock lie in order: the lower layer is the older one",
@@ -111,7 +115,8 @@
    "one_view": "The ordering of layers and the use of index fossils have been tested wherever people have dug and drilled, and are agreed.",
    "art": "A cliff face of four coloured layers, each holding a different shell shape, with a stack of dated newspapers drawn beside it.",
    "context": "This card explains how the order of rock layers gives the order of past life.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Putting years on rocks: clocks made of atoms",
@@ -126,7 +131,8 @@
    "one_view": "The steady rates of these atomic changes have been measured for over a century, and independent methods agree, so the ages are accepted science.",
    "art": "A row of 16 dots, with 8 changed colour after one half-life, 12 after two and 14 after three, beside a layer of grey ash between two fossil layers.",
    "context": "This card explains how scientists know the ages of rocks and fossils in years.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Deep time in plain terms: three great eras of large, visible life",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "A 24-hour clock face with a long plain band for single cells, then three coloured wedges near midnight labelled Paleozoic, Mesozoic and Cenozoic.",
-   "context": "This card places the dinosaurs in the Earth's history, with the three eras and a one-day model."
+   "context": "This card places the dinosaurs in the Earth's history, with the three eras and a one-day model.",
+   "tier": "rec"
   },
   {
    "concept": "Mary Anning read the cliffs of Lyme Regis, and others took the credit",
@@ -176,7 +183,8 @@
     }
    ],
    "art": "A woman in a long dress and bonnet on a stormy beach below grey cliffs, chipping at a long-snouted skeleton in the rock, with a small dog beside her.",
-   "context": "This card tells who Mary Anning was, what she found, and why her name was left out."
+   "context": "This card tells who Mary Anning was, what she found, and why her name was left out.",
+   "tier": "rec"
   },
   {
    "concept": "What a dinosaur is: a land reptile with legs held straight under the body",
@@ -191,7 +199,8 @@
    "one_view": "The features that define the dinosaur group are agreed among palaeontologists, though the exact branching at the base of the family tree is still being revised.",
    "art": "A lizard with legs sprawled to the sides beside a small dinosaur with legs straight under the hips, and outlines of a plesiosaur and a pterosaur marked 'not dinosaurs'.",
    "context": "This card says what makes an animal a dinosaur, and which famous ancient reptiles were not.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "India's dinosaurs and fossil sites",
@@ -206,7 +215,8 @@
    "one_view": "These finds are described in published scientific papers and held in Indian museums and institutes.",
    "art": "A map of India with small drawings at Jabalpur, Telangana, Balasinor, Ariyalur, Thiruvakkarai and the Siwalik hills showing a bone, a long-necked dinosaur, eggs, an ammonite, a stone log and a giant tortoise.",
    "context": "This card names the main dinosaur and fossil sites of India and the people who found them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The same fossils on far-apart lands show that the continents were once joined",
@@ -229,7 +239,8 @@
     }
    ],
    "art": "A map of the southern continents fitted together like puzzle pieces, with a band of tongue-shaped leaves crossing from South America through Africa, India and Antarctica to Australia.",
-   "context": "This card shows how fossils proved that continents move, with India at the centre of the evidence."
+   "context": "This card shows how fossils proved that continents move, with India at the centre of the evidence.",
+   "tier": "opt"
   },
   {
    "concept": "Feathers in stone: the fossils that joined birds to dinosaurs",
@@ -244,7 +255,8 @@
    "one_view": "The feathered fossils are real objects held in museums and studied by many teams, and their meaning is accepted by nearly all palaeontologists. The one well-known dissent is given in the next card.",
    "art": "A slab of pale stone holding a small skeleton with a long tail, clawed hands and clear feather prints fanned out from the arms and tail.",
    "context": "This card tells how fossil finds linked birds to dinosaurs, and who found them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A bird is a living dinosaur",
@@ -271,7 +283,8 @@
     }
    ],
    "art": "A crow and a Velociraptor skeleton drawn in the same pose, with matching colours on the wishbone, the three-fingered hand, the hollow leg bone and the three-toed foot.",
-   "context": "This card gives the shared features that make birds a branch of the dinosaurs, and the other views."
+   "context": "This card gives the shared features that make birds a branch of the dinosaurs, and the other views.",
+   "tier": "rec"
   },
   {
    "concept": "What fossils can and cannot tell us about colour and behaviour",
@@ -293,8 +306,9 @@
      "explanation": "Heat and pressure (the squeezing weight of the rock above) during burial change the shape of the packets. Other colours, such as yellows and greens, come from materials that do not survive. So even the best fossil gives only part of the picture."
     }
    ],
-   "art": "A magnified fossil feather showing tiny sausage-shaped and round packets, beside a small fuzzy dinosaur with a ringed reddish-brown and pale tail.",
-   "context": "This card shows how much, and how little, fossils reveal about how dinosaurs looked and lived."
+   "art": "A magnified fossil feather showing tiny sausage-shaped and round packets, beside a small fuzzy dinosaur with a ringed reddish-brown and pale tail. A scale bar marks the feather's size.",
+   "context": "This card shows how much, and how little, fossils reveal about how dinosaurs looked and lived.",
+   "tier": "rec"
   },
   {
    "concept": "Extinction means every member of a kind has died",
@@ -317,7 +331,8 @@
     }
    ],
    "art": "Three elephant-like skulls side by side labelled Indian elephant, African elephant and mammoth, with their differently shaped teeth drawn below.",
-   "context": "This card explains what extinction is and how people first proved that it happens."
+   "context": "This card explains what extinction is and how people first proved that it happens.",
+   "tier": "req"
   },
   {
    "concept": "Sixty-six million years ago: the evidence for an asteroid",
@@ -332,7 +347,8 @@
    "one_view": "That a large asteroid struck at this time is accepted by almost all scientists. How much of the extinction the asteroid caused is debated, and has its own card.",
    "art": "A cliff section with a thin dark line between lower layers holding dinosaur bones and upper layers without, and a small inset of a crater on the coast of Mexico.",
    "context": "This card gives the evidence that an asteroid struck the Earth at the end of the age of non-bird dinosaurs.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Deccan Traps: India's giant lava flows of the same time",
@@ -347,7 +363,8 @@
    "one_view": "The size and age of the Deccan Traps are measured and agreed. Their part in the extinction is the debated question of the next card.",
    "art": "A stepped hillside of the Western Ghats showing dark horizontal bands of lava rock, with a cave temple cut into one band.",
    "context": "This card describes the Deccan lava flows and why they matter to the story of the extinction.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Asteroid, volcanoes or both? How much each did is debated",
@@ -373,7 +390,8 @@
     }
    ],
    "art": "A balance scale with an asteroid on one pan and a cracked, lava-pouring landscape on the other, and a faint dotted arrow from the asteroid to the lava.",
-   "context": "This card gives the open debate about what caused the extinction of 66 million years ago, with India's Deccan at its centre."
+   "context": "This card gives the open debate about what caused the extinction of 66 million years ago, with India's Deccan at its centre.",
+   "tier": "rec"
   },
   {
    "concept": "Who came through, and why? Mostly small animals, and nobody is sure of the reasons",
@@ -400,7 +418,8 @@
     }
    ],
    "art": "A burnt, fern-covered landscape with a few small animals: a ground bird pecking seeds, a shrew-like mammal at a burrow, a crocodile in a stream and a turtle.",
-   "context": "This card looks at who survived the great dying and gives the main ideas about why."
+   "context": "This card looks at who survived the great dying and gives the main ideas about why.",
+   "tier": "rec"
   },
   {
    "concept": "The fossils of our own time: what will remain of us?",
@@ -423,7 +442,8 @@
     }
    ],
    "art": "A cut-away of future rock layers holding a flattened plastic bottle, a brick, a coin and a chicken's wishbone, with a puzzled future digger above.",
-   "context": "This card turns the idea of fossils towards the present and asks what record our own time is leaving."
+   "context": "This card turns the idea of fossils towards the present and asks what record our own time is leaving.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -554,8 +574,8 @@
   ],
   "art": [
    "A girl at the edge of a pale limestone quarry after rain, lifting a rock that shows a ribbed coil, with a black hen behind her.",
-   "A split view: below, an ancient sea with coiled ammonites swimming, and above, the same place as a dusty village with lorries.",
-   "A coiled stone on a windowsill at night, with a black hen roosting just outside."
+   "A split view: below, an ancient sea with coiled ammonites swimming; above, the same place as a dusty village with lorries carrying limestone on a pale road.",
+   "A coiled stone ammonite lying on a windowsill at night, with a black hen roosting just outside the window on a branch. Moonlight falls on the stone."
   ]
  },
  "how_we_found_out": {
@@ -865,7 +885,7 @@
    "term": "Era",
    "meaning": "A very long stretch of the Earth's history, lasting many tens or hundreds of millions of years.",
    "example": "The Mesozoic era is the era of the great reptiles.",
-   "art": "A long strip split into three coloured parts."
+   "art": "A long strip of time split into three coloured parts, each part marked with a small picture of the life of that time. The parts are of different lengths. Label: ERAS."
   },
   {
    "term": "Paleozoic",
@@ -877,13 +897,13 @@
    "term": "Mesozoic",
    "meaning": "The era from about 250 million years ago to about 66 million years ago. The name means 'middle life'.",
    "example": "The great reptiles, among them the dinosaurs, lived in this era.",
-   "art": "A long-necked dinosaur beside a fern tree."
+   "art": "A long-necked dinosaur standing beside a tall fern tree in a warm swampy land, with the strip of time below marked in the middle. Label: MESOZOIC."
   },
   {
    "term": "Cenozoic",
    "meaning": "The era from 66 million years ago to today. The name means 'recent life'.",
    "example": "Mammals and birds spread into many forms in this era, and you live in it now.",
-   "art": "A mammoth and a pigeon on one strip of time."
+   "art": "A mammoth and a pigeon on one strip of time, both near the right end of the strip with the present marked at the end. Small tick marks along the strip. Label: CENOZOIC."
   },
   {
    "term": "Reptile",
@@ -907,19 +927,19 @@
    "term": "Plesiosaur",
    "meaning": "A sea reptile of the Mesozoic with a long neck and four flippers. She was not a dinosaur.",
    "example": "Mary Anning found the first complete plesiosaur.",
-   "art": "A long-necked sea reptile with four flippers."
+   "art": "A long-necked sea reptile with four flippers swimming through blue water, with her small head up and a school of fish below. Label: PLESIOSAUR."
   },
   {
    "term": "Pterosaur",
    "meaning": "A flying reptile of the Mesozoic whose wing was a sheet of skin. She was not a dinosaur.",
    "example": "A pterosaur's wing was skin stretched over one very long finger, unlike a bird's wing of feathers.",
-   "art": "A pterosaur gliding over a cliff."
+   "art": "A pterosaur with a wing of skin stretched over one very long finger, gliding over a rocky cliff above a sea. Label: PTEROSAUR."
   },
   {
    "term": "Gondwana",
    "meaning": "The great southern continent that held India, Africa, South America, Australia and Antarctica together long ago.",
    "example": "The same Glossopteris leaf fossils lie in India, Africa and Antarctica.",
-   "art": "One big southern land with five labels that later split."
+   "art": "One big southern land drawn as a single shape, with five labels on it for India, Africa, South America, Australia and Antarctica, and thin lines showing where it later split. Label: GONDWANA."
   },
   {
    "term": "Continent",
@@ -937,7 +957,7 @@
    "term": "Wishbone",
    "meaning": "The forked bone in the chest of a bird.",
    "example": "A hen's wishbone is shaped like a letter V.",
-   "art": "A V-shaped bone drawn in the chest of a hen."
+   "art": "A hen's chest bone, the V-shaped wishbone drawn in white inside a hen's outline, with a close-up of the bone beside it. Label: WISHBONE."
   },
   {
    "term": "Descendant",
@@ -949,7 +969,7 @@
    "term": "Ancestor",
    "meaning": "A relative from long ago whose line of children, grandchildren and later relatives leads to you.",
    "example": "Small feathered dinosaurs are ancestors of today's birds.",
-   "art": "A line going back from a pigeon to a small feathered dinosaur."
+   "art": "A line going back in time from a pigeon on the right to a small feathered dinosaur on the left, with a few steps between them marked by small dots. Label: ANCESTOR."
   },
   {
    "term": "Pressure",
@@ -967,7 +987,7 @@
    "term": "Extinct",
    "meaning": "Said of a kind of living being when none of them is left alive anywhere.",
    "example": "The dodo is extinct. Nobody has seen one for more than 300 years.",
-   "art": "An empty nest with a dodo drawn faintly beside it."
+   "art": "An empty nest on a bare branch, with a dodo drawn faintly beside it in pale grey to show she is gone. A small tag says EXTINCT. Label: EXTINCT."
   },
   {
    "term": "Mass extinction",
@@ -1462,7 +1482,8 @@
      "think": "A real bone turns to stone over thousands to millions of years. What is the same in this test, and what is very different?",
      "parent": "What the test cannot tell us: salt crystals are not stone. Real fossils are made by minerals such as silica or calcite, in the ground, over a very long time. This test models only the step in which minerals fill spaces. If all three feel alike, do not change the answer. That is a real result. Try again with three equal folded squares of thick cotton cloth and the same steps, or use thicker pieces and give them extra days. Cloth that holds strong salt usually dries stiffer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salt Sponge Test: what fills the holes of a drying sponge?\": soft kitchen foam sponge, kitchen scissors, plastic cups, table salt, teaspoon and a spoon, tumbler of tap water, plastic plate or tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1590,7 +1611,8 @@
      "think": "Is the cast a fossil of the shell, or a copy of the shell? Does it matter?",
      "parent": "Keep the dough pieces to dry on the plate as a keepsake, or put them in the bin. Do not eat them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mould and cast: make your own fossil copy\": atta, salt, water, plate or a tray, two or three objects with a clear pattern. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1693,7 +1715,8 @@
      "think": "If you wanted to read the story of a place, which layer would you want to dig down to first, and why?",
      "parent": "Do not tilt it more than a little, or the grains slide and spill. Keep the jar on a shelf as a display, or pour the grains back into the kitchen jars if they are still clean."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Layer Jar: the lowest layer is the oldest\": tall clear plastic tumbler or jar, four kinds of dry grain or dal in different colours, small slips of paper labelled A, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1793,7 +1816,8 @@
      "think": "If a crow has the features of a small feathered dinosaur, why do you think people said for so long that dinosaurs had all died?",
      "parent": "Hollow bones and a wishbone are inside the body. A museum skeleton, a book or a clean chicken wishbone from a meal shows them. Skip the wishbone if your family does not eat chicken."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A living dinosaur at your window: look for the features\": window, paper and a pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1889,7 +1913,8 @@
      "think": "Whose names are on the things you use or enjoy at home, and whose are left out?",
      "parent": "This is an open question. Many people help to bring a fossil to a museum, and many were not named in the past. A good label can name more than one person."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A museum label that gives Mary Anning her name\": sheet of paper, pencil and coloured pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1993,7 +2018,8 @@
      "think": "The dinosaur line did not end 66 million years ago. Where would you put the birds on your string?",
      "parent": "We use the word time for how long something lasts, measured by a clock or by the half-lives of atoms. Science has no final answer to what time itself is, and nobody knows yet. Ask your child what they think time is. 0.3 million divided by 10 million is 0.03. A pen dot is about 0.5 millimetres wide, so the dot is bigger than the span of our species on the string."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 4.5-metre time string: where do the dinosaurs fit?\": ball of string or wool, measuring tape or a ruler, six sticky notes or small paper flags and a pen, clear floor or corridor about 5 metres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2160,7 +2186,8 @@
      "think": "What does your tub tell you about what we leave behind, and what a future scientist might think of us?",
      "parent": "This models only part of fossilisation. The tub has air and tiny living beings, which rot soft things. Real fossils form when a body is buried fast and starved of oxygen, and then minerals fill the spaces. Plastic is often found by scientists in river mud, which is why some call it a technofossil."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Buried for twelve days: what would become a fossil?\": clear plastic tub with a lid, soil from a potted plant, small piece of clean eggshell, fresh green leaf, small piece of ordinary paper, small piece cut from a plastic carry bag, spoon and water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2285,7 +2312,8 @@
     "Build a small box with a cloth sling inside, so that the biscuit hangs and is not touched on any side.",
     "Bury the biscuit in a box of puffed rice. The puffs fill every gap and give way slowly when the box is dropped."
    ],
-   "your_turn": "Invent your own way to carry the biscuit and test it with the same drop. What did you change, and why do you think it worked? Is there more than one good way?"
+   "your_turn": "Invent your own way to carry the biscuit and test it with the same drop. What did you change, and why do you think it worked? Is there more than one good way?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The fossil jacket: carry a fragile fossil safely\": 3 plain biscuits, old newspaper, old cotton cloth, 3 tablespoons of atta and water, shoebox or a small box, hard floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

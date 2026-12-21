@@ -63,6 +63,10 @@
   "src": "media/img/sci.what-is-life.signs-of-life.L1/intro.webp",
   "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.a1.0.webp",
   "drawn": true
@@ -97,6 +101,10 @@
  },
  "setup.a5.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.a5.0.webp",
+  "drawn": true
+ },
+ "setup.a5.1": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.a5.1.webp",
   "drawn": true
  },
  "setup.c1.0": {
@@ -138,6 +146,26 @@
  "setup.p1.0": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.p1.0.webp",
   "drawn": true
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/setup.p1.1.webp",
+  "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/story.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L1/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.what-is-life.signs-of-life.L1/summary.webp",

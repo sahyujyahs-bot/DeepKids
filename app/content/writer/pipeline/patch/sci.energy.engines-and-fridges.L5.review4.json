@@ -1,0 +1,15 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.31.example",
+   "value": "The Sun's heat reaches Earth by electromagnetic waves."
+  },
+  {
+   "op": "set",
+   "path": "terms.31.art",
+   "value": "A labelled drawing that shows this scene: The Sun's heat reaches Earth by electromagnetic waves."
+  }
+ ]
+}

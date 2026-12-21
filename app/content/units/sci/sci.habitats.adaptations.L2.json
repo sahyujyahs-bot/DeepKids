@@ -61,7 +61,7 @@
    "term": "Desert",
    "meaning": "A desert is a place that gets very little rain.",
    "example": "The Thar Desert in Rajasthan is hot in the day and can be cold at night.",
-   "art": "Sand dunes of the Thar at sunset with a few thorny bushes."
+   "art": "Sand dunes of the Thar Desert at sunset, golden ridges and long shadows, with a few thorny khejri bushes and a single set of bird footprints. A pale sky with almost no clouds. Wide simple landscape."
   },
   {
    "term": "Spine",
@@ -96,7 +96,8 @@
     "Your sweat cools you on a hot day."
    ],
    "perspectives": [],
-   "art": "Four small boxes: a fish's fin, a camel's eyelashes, a floating lotus leaf, and a child's forehead with drops of sweat."
+   "art": "Four small boxes: a fish's fin, a camel's eyelashes, a floating lotus leaf, and a child's forehead with drops of sweat.",
+   "tier": "req"
   },
   {
    "concept": "Fins: how a fish moves in water",
@@ -110,7 +111,8 @@
     "A pomfret is flat and tall, and turns quickly between rocks."
    ],
    "perspectives": [],
-   "art": "A fish seen from the side and from above, with arrows showing the tail fin pushing water back and the fish moving forward."
+   "art": "A fish seen from the side and from above, with arrows showing the tail fin pushing water back and the fish moving forward.",
+   "tier": "req"
   },
   {
    "concept": "Gills and the swim bladder",
@@ -124,7 +126,8 @@
     "A shark keeps swimming, or sinks slowly to the sea floor."
    ],
    "perspectives": [],
-   "art": "A see-through fish showing red gills behind her head and a pale swim bladder in her belly, hanging still in the middle of the water."
+   "art": "A see-through fish showing red gills behind her head and a pale swim bladder in her belly, hanging still in the middle of the water.",
+   "tier": "rec"
   },
   {
    "concept": "A camel's body for the desert",
@@ -138,7 +141,8 @@
     "A camel can eat thorny babool and khejri branches without hurting her mouth."
    ],
    "perspectives": [],
-   "art": "A camel with labels pointing to her hump, long eyelashes, slit nostrils, thick back fur, knee pads and wide feet."
+   "art": "A camel with labels pointing to her hump, long eyelashes, slit nostrils, thick back fur, knee pads and wide feet.",
+   "tier": "req"
   },
   {
    "concept": "Why is a camel's fat in one hump?",
@@ -159,7 +163,8 @@
      "explanation": "The hump may simply be the best place to carry a big food store while walking long distances. The heat idea may be only part of the answer."
     }
    ],
-   "art": "Two outline drawings: a buffalo with a thin fat layer shaded all round her body, and a camel with the fat shaded only in her hump, with wavy heat lines leaving her sides."
+   "art": "Two outline drawings: a buffalo with a thin fat layer shaded all round her body, and a camel with the fat shaded only in her hump, with wavy heat lines leaving her sides.",
+   "tier": "opt"
   },
   {
    "concept": "Plants suited to their places",
@@ -185,7 +190,8 @@
      "explanation": "These are automatic responses, built into the plant's cells, with no thinking needed."
     }
    ],
-   "art": "A row of four plants: a cactus with spines, an aloe with thick leaves, a lotus leaf floating on water with rain drops rolling off, and a mangrove with breathing roots sticking up out of mud."
+   "art": "A row of four plants: a cactus with spines, an aloe with thick leaves, a lotus leaf floating on water with rain drops rolling off, and a mangrove with breathing roots sticking up out of mud.",
+   "tier": "rec"
   },
   {
    "concept": "Where do adaptations come from?",
@@ -199,7 +205,8 @@
     "A baby fish hatches with fins."
    ],
    "perspectives": [],
-   "art": "A mother camel and her calf walking on sand, both with wide feet, and a faint row of older camels stretching back behind them."
+   "art": "A mother camel and her calf walking on sand, both with wide feet, and a faint row of older camels stretching back behind them.",
+   "tier": "rec"
   },
   {
    "concept": "Humans are animals suited to places too",
@@ -213,7 +220,8 @@
     "Tibetan people live well in thin mountain air."
    ],
    "perspectives": [],
-   "art": "A child running and sweating on a hot day, a Bajau diver swimming under the sea, and a Tibetan woman walking in high mountains."
+   "art": "A child running and sweating on a hot day, a Bajau diver swimming under the sea, and a Tibetan woman walking in high mountains.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -503,7 +511,11 @@
       },
       {
        "f": "Shark!",
-       "b": "A shark has no swim bladder. March on the spot until the next card. If you stop, sink down into a crouch."
+       "b": "A shark has no swim bladder. March on the spot until the next card. If you stop, sink down into a crouch.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hover!",
@@ -511,11 +523,19 @@
       },
       {
        "f": "Sandstorm!",
-       "b": "You are a camel now. Shut your eyes and pinch your nose for a count of three."
+       "b": "You are a camel now. Shut your eyes and pinch your nose for a count of three.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot sand!",
-       "b": "You are a camel. Kneel down on your knee pads."
+       "b": "You are a camel. Kneel down on your knee pads.",
+       "img": {
+        "src": "media/cards/adaptations-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Out of the water!",
@@ -761,7 +781,8 @@
      "art": "A girl pouring water from the bottle into a big spoon over the bucket, and the bottle floating at the top of the water.",
      "caption": "3. Pour out one spoon at a time, and test again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Fish: how much air stops a heavy body sinking?\": clear plastic bottle with a cap, 5 one-rupee coins, bucket, tablespoon, old towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -909,7 +930,8 @@
      "art": "The same two bowls, and a wrinkly hand moving marbles while a phone timer counts down.",
      "caption": "3. Test again and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wrinkly Fingers: do they grip wet things better?\": 15 glass marbles, 2 bowls, basin or a big bowl of warm water, phone or clock, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -999,7 +1021,8 @@
      "art": "The same paintbrush lifted out of the water, its hairs stuck together in a point.",
      "caption": "2. Out of water, the hairs stick together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paintbrush Gill: why a fish needs water\": soft paintbrush, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1078,7 +1101,8 @@
      "art": "A child's drawing of a camel with six arrows and labels: hump, eyelashes, nostrils, back fur, knee pads, wide feet.",
      "caption": "2. Match each camel part to its desert problem."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Camel Close-up: find six desert adaptations\": clear photo of a whole camel, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1157,7 +1181,8 @@
      "art": "A child's hand gently pressing a thick aloe leaf, with a notebook showing 'dry home' and 'wet home' columns.",
      "caption": "2. Feel each leaf, then guess their home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dry Home or Wet Home? Read a plant's leaves\": 3 or 4 plants or leaves, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1236,7 +1261,8 @@
      "art": "A grown-up's hand lifting the gill flap of a fish to show red gills, with a child looking closely.",
      "caption": "2. Look at the gills."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fish at the Market (if your family buys whole fish)\": whole fish, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1339,7 +1365,8 @@
      "art": "A plastic bottle with cardboard fins taped on, floating in a bucket of water.",
      "caption": "2. Day 2: add fins to the bottle fish and float the bottle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Camel and a Fish from Waste\": empty small box or a toilet paper roll, old newspaper, 4 used ice cream sticks or rolled-up newspaper, bottle fish from the Bottle Fish experiment, cardboard from an old box, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1424,7 +1451,8 @@
      "art": "A teaspoon pouring a little water into the bottle, and the bottle hanging in the middle of the bucket.",
      "caption": "2. Add tiny amounts until it hangs in the water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make the Bottle Fish Hover\": bottle fish from the Bottle Fish experiment, bucket of water, teaspoon, few extra coins or small stones, small plastic bag and a rubber band. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

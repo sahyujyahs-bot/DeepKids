@@ -1,0 +1,20 @@
+{
+ "unit": "sci.air.air-around-us.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Trap some air in an upturned glass over water with a piece of wet iron, and the water climbs about one-fifth of the way up and then stops, however long you leave it. Why one-fifth, and why does it stop? In this lesson you find out that air is several gases mixed together. You also find out why the mixture presses on you with the weight of about ten tonnes on every square metre. Then you climb through the layers of the atmosphere and look for the place where the air ends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.definition",
+   "value": "Other planets have atmospheres with very different mixtures and pressures. Comparing them shows that Earth's air, rich in oxygen and nitrogen, is not what a rocky planet has by default."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "The gases may have leaked from the Earth's own rocks through volcanoes. They may have arrived on asteroids and comets. Or both may be true. Measurements of comets and meteorites give mixed evidence, and the shares are not agreed."
+  }
+ ]
+}

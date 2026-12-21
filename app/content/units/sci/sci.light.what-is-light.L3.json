@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A Sun in the middle of the page with straight rays shooting out in all directions, some landing on a planet, a plant and a tumbler.",
-   "context": "This card explains the main idea of the whole unit: what light is."
+   "context": "This card explains the main idea of the whole unit: what light is.",
+   "tier": "req"
   },
   {
    "concept": "How fast light goes",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A race track with a snail, a cyclist, a cricket ball, a jet plane and a beam of light, the beam already looping round a tiny Earth.",
-   "context": "Light seems to arrive instantly. This card is about how fast it really goes."
+   "context": "Light seems to arrive instantly. This card is about how fast it really goes.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight is about 8 minutes old",
@@ -184,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A beam of light leaving the Sun with a clock showing 12:00, arriving at a child on Earth with a clock showing 12:08.",
-   "context": "Light is very fast, but space is very big. This card is about why the sunlight you see left the Sun a few minutes ago."
+   "context": "Light is very fast, but space is very big. This card is about why the sunlight you see left the Sun a few minutes ago.",
+   "tier": "req"
   },
   {
    "concept": "Light needs no air, sound does",
@@ -198,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "Two panels: in one, sound passing through air as a row of particles bumping the next. In the other, a beam of light crossing a starry, empty space.",
-   "context": "Light and sound both carry news to us. This card is about how they are different."
+   "context": "Light and sound both carry news to us. This card is about how they are different.",
+   "tier": "req"
   },
   {
    "concept": "Counting the thunder",
@@ -212,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A child at a window counting on fingers between a flash and a 'BOOM', a map showing the storm 2 kilometres away.",
-   "context": "During a storm, you see the flash before you hear the thunder. This card shows how to use that gap."
+   "context": "During a storm, you see the flash before you hear the thunder. This card shows how to use that gap.",
+   "tier": "rec"
   },
   {
    "concept": "How people found out light is not instant",
@@ -243,7 +248,8 @@
    ],
    "art": "A timeline: Galileo with a lantern on a hill, Rømer at a telescope pointed at Jupiter, Fizeau with a spinning toothed wheel.",
    "context": "Light's speed was argued about for centuries. This card tells how people found out the answer.",
-   "definition": "Light takes time to travel. Ole Rømer first showed this in 1676, by timing one of Jupiter's moons."
+   "definition": "Light takes time to travel. Ole Rømer first showed this in 1676, by timing one of Jupiter's moons.",
+   "tier": "rec"
   },
   {
    "concept": "Nothing goes faster than light",
@@ -257,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "A rocket straining to chase a beam of light, the beam far ahead with a sign 'speed limit 3 lakh km per second'.",
-   "context": "Light is very fast. This card is about why scientists think nothing can ever be faster."
+   "context": "Light is very fast. This card is about why scientists think nothing can ever be faster.",
+   "tier": "opt"
   },
   {
    "concept": "Light can slow down",
@@ -271,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "Three lanes: light racing in space, a little slower in water, slower in glass, and a car overtaking a glowing beam inside a frosty cloud.",
-   "context": "Light is fastest in empty space. This card is about how it slows down inside things like water and glass."
+   "context": "Light is fastest in empty space. This card is about how it slows down inside things like water and glass.",
+   "tier": "opt"
   },
   {
    "concept": "Wave or particle?",
@@ -305,7 +313,8 @@
     }
    ],
    "art": "A split picture: on one side ripples spreading in water, on the other side tiny glowing dots flying like thrown sand, and in the middle a beam of light drawn as a wavy line made of dots.",
-   "context": "Scientists argued for 300 years about whether light is a wave or a stream of tiny particles. This card tells the story."
+   "context": "Scientists argued for 300 years about whether light is a wave or a stream of tiny particles. This card tells the story.",
+   "tier": "rec"
   },
   {
    "concept": "Photons: light comes in packets",
@@ -319,7 +328,8 @@
    ],
    "perspectives": [],
    "art": "A heap of sugar that looks smooth, and a magnifying glass showing it is made of grains, next to a torch beam magnified into separate glowing dots.",
-   "context": "Light looks smooth, like flowing water. This card is about how it is really made of tiny packets."
+   "context": "Light looks smooth, like flowing water. This card is about how it is really made of tiny packets.",
+   "tier": "rec"
   },
   {
    "concept": "Where light comes from",
@@ -333,7 +343,8 @@
    ],
    "perspectives": [],
    "art": "An atom with an electron dropping from an outer ring to an inner ring, a tiny glowing photon flying out, and a blacksmith's glowing rod in the background.",
-   "context": "Light has to start somewhere. This card is about where it comes from, deep inside atoms."
+   "context": "Light has to start somewhere. This card is about where it comes from, deep inside atoms.",
+   "tier": "req"
   },
   {
    "concept": "The long journey out of the Sun",
@@ -351,7 +362,8 @@
     }
    ],
    "art": "A cut-open Sun with a zigzag path wandering from the centre to the surface, labelled 'thousands of years', and a straight line from the surface to Earth labelled '8 minutes'.",
-   "context": "Sunlight takes 8 minutes to reach us. This card is about the much longer trip the energy took inside the Sun first."
+   "context": "Sunlight takes 8 minutes to reach us. This card is about the much longer trip the energy took inside the Sun first.",
+   "tier": "opt"
   },
   {
    "concept": "Light brings us news from space",
@@ -365,7 +377,8 @@
    ],
    "perspectives": [],
    "art": "A child looking up at the night sky, with labels on the Moon '1 second ago', a star '8 years ago' and a faint galaxy '25 lakh years ago'.",
-   "context": "We cannot visit the stars. This card is about how light brings us news of them, and why that news is always old."
+   "context": "We cannot visit the stars. This card is about how light brings us news of them, and why that news is always old.",
+   "tier": "rec"
   },
   {
    "concept": "Gravity can bend light",
@@ -379,7 +392,8 @@
    ],
    "perspectives": [],
    "art": "A heavy galaxy in the middle of space, with light from a far galaxy behind it curving around it into a glowing ring.",
-   "context": "Light goes in straight lines. This card is about how very heavy things in space can bend its path."
+   "context": "Light goes in straight lines. This card is about how very heavy things in space can bend its path.",
+   "tier": "opt"
   },
   {
    "concept": "What is light really?",
@@ -409,7 +423,8 @@
     }
    ],
    "art": "A screen slowly filling with single dots that gradually form bright and dark stripes, with a small detector box beside one slit.",
-   "context": "Light behaves like both a wave and packets. This card is about the puzzle of what it really is."
+   "context": "Light behaves like both a wave and packets. This card is about the puzzle of what it really is.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -596,11 +611,11 @@
   ],
   "art": [
    "A white observatory on a hill above Paris at dusk, a girl carrying a lamp beside her father.",
-   "A long old telescope pointed at Jupiter, a bright disc with four tiny moons, one half in shadow.",
-   "Marthe reading a folded letter with a date at the top, the ocean drawn faintly behind the paper.",
-   "Rømer drawing the Sun, the Earth's circle and Jupiter on a big wall chart, Marthe watching.",
+   "A long old brass telescope pointed at Jupiter in a night sky. Jupiter is a bright disc with four tiny moons in a line; one moon is half in the planet's shadow. Dark blue, simple.",
+   "PERSON: A girl reading a folded letter. At the top of the letter a date is written in ink. Faint ocean waves are drawn behind the paper. Simple close view, candle light.",
+   "PERSON: A man drawing on a large wall chart: the Sun, the Earth's circle and Jupiter's circle, with lines between them. A girl stands beside him watching. Study room, warm light.",
    "A crowd of astronomers in wigs leaning towards the telescope while a clock shows ten minutes past the hour.",
-   "Marthe walking down the hill under a sky full of stars, each star with a tiny envelope beside it."
+   "PERSON: A girl walking down a hill under a sky full of stars. Beside each star floats a tiny envelope, as if light were a letter. Dark blue night, small figure, simple."
   ]
  },
  "games": [
@@ -1630,7 +1645,8 @@
      "kid": "Lightning works the same way. Count the seconds from the flash to the thunder. Divide by 3. That is how many kilometres away it is.",
      "parent": "Safety: if you can hear thunder at all, the storm is close enough to be dangerous. Count from indoors. Never shelter under a tree."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Flash and Bang: does light beat sound?\": two steel plates or two steel lids, helper, long open space with no traffic, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1784,7 +1800,8 @@
      "kid": "Your grown-up will ask you three questions. Answer in your own words.",
      "parent": "A good answer sounds like this. What I think: blue light can make a glow star glow, but red light cannot. What I saw: the red screen left star 1 dark, even for 2 minutes, but the blue screen made star 2 glow in 30 seconds. Why: light comes in packets called photons. Each blue photon has enough energy, but each red photon does not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Glow Star Test: does more light always do more?\": 3 glow-in-the-dark star stickers, phone whose screen can show plain red and plain blue, torch, room you can make dark, red and blue cellophane sheets. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1891,7 +1908,8 @@
      "adult": true,
      "parent": "The full sum: 12 cm × 2,450,000,000 = 29,400,000,000 cm per second. That is 294,000 kilometres per second, close to the real 299,792. Your answer may be a little different, because the spots are blurry. Getting within a tenth is excellent for a kitchen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Chocolate in the Microwave: measure the speed of light\": microwave oven with a turning glass plate you can take out, flat bar of chocolate, ruler, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1992,7 +2010,8 @@
      "think": "Light that already left the torch keeps going. What does it do when it reaches the wall?",
      "parent": "This is a noticing step, so don't explain yet. Write down your child's wonders. The rest of the unit will answer many of them. Light does take time to travel, but across a room it is far too fast to notice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Switch On the Dark: what do you notice about light?\": torch, dark room, little talcum powder or a dusty cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2095,7 +2114,8 @@
      "kid": "The nearest star's light takes over 4 years to reach us. That is more than 20 lakh minutes. Our string is far too short for it!",
      "think": "When you see a star tonight, how old is the light you are seeing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 8-Minute Wait\": phone timer or a clock with a seconds hand, long piece of string or wool, 5 clothes pegs or paper clips, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2205,7 +2225,8 @@
      "kid": "Dance! Wave means flowing arms. Particle means sharp little jumps. Light is both.",
      "think": "Ripples crossing made a pattern. Light through two slits did too. What did Thomas Young decide light is?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripples in an Uruli: what is a wave?\": wide brass uruli, water, 2 marbles or 2 coins, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2310,7 +2331,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Late Moon: act out Rømer's discovery\": chair, torch, paper star, two people: a grown-up who plays Io and the messenger, long corridor or a room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2408,7 +2430,8 @@
      "kid": "Write each thing you saw. Next to it, write how old its light was.",
      "think": "A planet is 4 light-years from the Earth. Someone there looks at us tonight. How old is the light they see?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Old Starlight Walk: look back in time\": clear night and an open place, torch covered with red cellophane, free sky map app on a phone, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2496,7 +2519,8 @@
      "kid": "This pattern shows light is a wave. But light also comes in tiny packets. It is both!",
      "think": "If light is a wave, what is doing the waving?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Street-Light Star: see light's waves in a cloth\": fine cloth with a tight weave, single bright light far away. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2576,7 +2600,8 @@
       "why": "Light travels from the lamp in straight lines. It acts like a wave and arrives in packets called photons. It takes a tiny bit of time. 'Nothing, light is instant' is what many people believed before Rømer. Picking 'a rope' means thinking light joins things, but it flies from one to the other."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw What Light Is: before and after\": paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2690,7 +2715,8 @@
      },
      "parent": "Proxima Centauri is about 4.24 light-years away. That is about 22 lakh light-minutes, so about 22 kilometres on a string with 1 centimetre per minute."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Light-Minute String\": long ball of wool or string, 12 clothes pegs or paper clips, paper cards and crayons, measuring tape or a ruler, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2779,7 +2805,8 @@
      "say": "Now you invent a way. How could you show that light takes time?",
      "kid": "Now invent your own way to show that light takes time. Tell it, act it out or draw it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Lantern Test\": two torches, phone stopwatch, two people, open space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2858,7 +2885,8 @@
      "say": "A scientist called Kapany showed light could be sent along thin glass threads. Today, the internet travels as light flashing in such threads. How could you make your code faster?",
      "kid": "Read about glass threads that carry light. Now make your code faster. Try again!"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Send a Message by Light\": two torches, paper and pencil, watch or clock, two people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1,0 +1,25 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Band Balance uses a wide rubber band, a small plastic cup, water and a ruler, with no flame, no mains electricity and no hot water. Bands differ a lot, so the graph in the lesson is only a guide. Review and fact check 11 Dec 2026: the anagram was spelled with two i's in three places (it has three: ceiiinosssttuv, 14 letters, four Latin words) and is fixed; 'half as thick' made exact; Hooke 1676 and 1678, Young 1807, Legal Metrology Act 2009, Sona Sutta AN 6.55 and Tao Te Ching 76 agree with sources; the Huygens claim is softened to 'some historians'; spring and scale lines that spoke or felt were reworded."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "100 millilitres of water weighs about 1 newton on Earth (100 grams times 9.8 is about 0.98 newtons).",
+    "Huygens showed a spring watch in 1675 CE; the priority quarrel with Hooke is described by historians as unsettled.",
+    "A 1 metre steel wire of 1 square millimetre carrying about 100 newtons stretches about half a millimetre (stiffness near 200 gigapascals); steel about 200, aluminium about 70 gigapascals.",
+    "Heavy hydrogen in hydrogen chloride lowers the vibration pitch to about 0.7.",
+    "Indus Valley weights go in steps of 1, 2, 4, 8, 16, 32 and 64 units in many finds; wootz crucible steel was made in South India from about two thousand years ago or earlier.",
+    "Sthitisthapaka as the Vaisheshika name for elasticity, with its source in Prashastapada's work, should be checked by a Sanskrit scholar.",
+    "The example band numbers (2.0, 4.8, 6.1, 7.1 centimetres) are illustrative; real bands differ.",
+    "A thin 30 centimetre plastic ruler across a 20 centimetre gap should dip about 1 centimetre for each newton by calculation (it may be 1 to 3 centimetres); not tried.",
+    "Rubber band safety: a thin band, double length at most, faces away, latex allergy checked."
+   ]
+  }
+ ]
+}

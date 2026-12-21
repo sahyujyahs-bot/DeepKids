@@ -174,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: a rubber band stretched and back, a sponge squeezed and back, a ruler bent and back, a ball squashed and back.",
-   "context": "This card explains the main idea of the whole unit: what it means for something to be elastic."
+   "context": "This card explains the main idea of the whole unit: what it means for something to be elastic.",
+   "tier": "req"
   },
   {
    "concept": "More pull, more stretch",
@@ -220,7 +221,8 @@
      }
     ],
     "note": "Each 5 coins made the band about 1 cm longer. The line is straight."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The elastic limit: spring back, stay stretched, or snap",
@@ -234,7 +236,8 @@
    ],
    "perspectives": [],
    "art": "Three hands: one pulling a rubber band that springs back, one pulling playdough that stays long, one bending a dry twig that snaps.",
-   "context": "Remember the pen spring that came back from small pulls but stayed long after a big one? This card explains what happened."
+   "context": "Remember the pen spring that came back from small pulls but stayed long after a big one? This card explains what happened.",
+   "tier": "req"
   },
   {
    "concept": "Deep down: a shape is a balance of pulls",
@@ -249,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a pen spring; the wire; rows of atoms held by small arrows that balance; one row slipped along, each atom beside new neighbours.",
-   "context": "This card zooms in far past anything a microscope can show. It explains why things spring back, and why a big pull changes them for good."
+   "context": "This card zooms in far past anything a microscope can show. It explains why things spring back, and why a big pull changes them for good.",
+   "tier": "rec"
   },
   {
    "concept": "A long band is many springs in a row",
@@ -263,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "Two rubber bands hooked in a chain holding a cup of coins, beside two bands side by side holding the same cup, with rulers showing the chain twice as long.",
-   "context": "Why does a long band stretch more than a short one, and a thick band less? This card explains, from coins down to atoms."
+   "context": "Why does a long band stretch more than a short one, and a thick band less? This card explains, from coins down to atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Rubber is different: tangled chains",
@@ -276,7 +281,8 @@
    ],
    "perspectives": [],
    "art": "A bowl of tangled noodles, then the same noodles pulled straight, then rubber chains tangled and straightened beside them.",
-   "context": "A steel spring and a rubber band both spring back, but for different reasons. This card explains rubber's secret."
+   "context": "A steel spring and a rubber band both spring back, but for different reasons. This card explains rubber's secret.",
+   "tier": "opt"
   },
   {
    "concept": "Springs: stretch springs and squash springs",
@@ -290,7 +296,8 @@
    ],
    "perspectives": [],
    "art": "Two springs side by side: a stretch spring with tight coils being pulled, and a squash spring with gaps being pressed.",
-   "context": "Springs are hiding in pens, beds and cycles. This card explains the two main kinds."
+   "context": "Springs are hiding in pens, beds and cycles. This card explains the two main kinds.",
+   "tier": "req"
   },
   {
    "concept": "Stretching stores energy",
@@ -304,7 +311,8 @@
    ],
    "perspectives": [],
    "art": "A child pulling back a bamboo bow, with a glowing band showing energy stored in the bent bow.",
-   "context": "Why does a stretched catapult fling a paper ball? This card explains that stretching stores energy."
+   "context": "Why does a stretched catapult fling a paper ball? This card explains that stretching stores energy.",
+   "tier": "req"
   },
   {
    "concept": "Bouncing is a squash and a spring back",
@@ -317,7 +325,8 @@
    ],
    "perspectives": [],
    "art": "A slow-motion strip: a ball falling, squashing flat on the floor, then springing back up a little lower than it started.",
-   "context": "Why do some balls bounce high and others don't bounce at all? This card explains what a bounce really is."
+   "context": "Why do some balls bounce high and others don't bounce at all? This card explains what a bounce really is.",
+   "tier": "opt"
   },
   {
    "concept": "Springs in living things",
@@ -331,7 +340,8 @@
    ],
    "perspectives": [],
    "art": "A child mid-jump with the Achilles tendon glowing; around them a kangaroo, a flea, a spider web and a mantis shrimp.",
-   "context": "Your body is full of springs. This card looks at the elastic parts of living things, from tendons to flea legs."
+   "context": "Your body is full of springs. This card looks at the elastic parts of living things, from tendons to flea legs.",
+   "tier": "rec"
   },
   {
    "concept": "Bend, don't break: why springy things survive",
@@ -344,7 +354,8 @@
    ],
    "perspectives": [],
    "art": "A tall bamboo bending in a strong wind beside a dry stick snapping.",
-   "context": "Is it better to be stiff or to bend? This card explains why bending and springing back can be stronger than being stiff."
+   "context": "Is it better to be stiff or to bend? This card explains why bending and springing back can be stronger than being stiff.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth is springy: earthquakes and a ringing planet",
@@ -357,7 +368,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of the ground with two blocks of rock bent like a pressed ruler, then springing back with shaking lines above.",
-   "context": "Can the ground stretch and spring back like a rubber band? This card shows how the bending of rock causes earthquakes."
+   "context": "Can the ground stretch and spring back like a rubber band? This card shows how the bending of rock causes earthquakes.",
+   "tier": "rec"
   },
   {
    "concept": "Space itself stretches: gravitational waves",
@@ -370,7 +382,8 @@
    ],
    "perspectives": [],
    "art": "Two black holes spiralling together, sending rings of stretched and squeezed space across a grid towards a tiny Earth.",
-   "context": "Stretching is not only for rubber bands. This card is about space itself stretching and squeezing."
+   "context": "Stretching is not only for rubber bands. This card is about space itself stretching and squeezing.",
+   "tier": "rec"
   },
   {
    "concept": "What is space, that it can stretch?",
@@ -394,7 +407,8 @@
     }
    ],
    "art": "A child holding a stretched rubber band up to a starry sky, with a question mark made of rippling grid lines.",
-   "context": "Scientists have measured space stretching. This card asks a question nobody can yet answer: what is space, that it can stretch?"
+   "context": "Scientists have measured space stretching. This card asks a question nobody can yet answer: what is space, that it can stretch?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -610,7 +624,7 @@
    "An Onam swing decorated with marigolds hanging from a high, thin mango branch, children queueing below.",
    "Ammu staring at the empty swing seat, which now hangs at her shoulder, the branch bent lower than before.",
    "The branch cracking and falling with its ropes and flowers, Biju landing in the mud, Ammu holding her little sister back.",
-   "The swing hung again from the low, thick branch, Ammu watching the seat rise back to the height of her chin."
+   "A swing hung from a low, thick branch with a plank seat. The seat is risen back to about the height of a child's chin. A thinner high branch is seen above and behind. No people."
   ]
  },
  "games": [
@@ -1938,7 +1952,8 @@
      "kid": "Say or write three things. What I think now. What I saw. Why I think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: equal coins give equal stretches, but only up to a limit. What I saw: each 5 coins added about 1 cm, and the band came back. The pen spring came back from small pulls but stayed long after a big one. Why: maybe something inside it moved and couldn't move back. Don't correct the 'why' yet. The next cards test it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coin by Coin: find the pattern, find the limit\": long, small paper cup, 40 coins of the same kind, pencil, 30 cm ruler and some tape, spring from an old clicky ballpoint pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2095,7 +2110,8 @@
       "emoji": "➰"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Band Launch: does a longer stretch send a band further?\": ordinary small rubber band, 30 cm ruler, about 4 metres of clear floor, measuring tape, few coins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2245,7 +2261,8 @@
       "Snapped"
      ]
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Limit\": rubber band, two strips cut from a thin plastic carry bag, rope of playdough or chapati dough, stick of uncooked spaghetti, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2433,7 +2450,8 @@
       "emoji": "🫓"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounce Test\": 3 or 4 different balls, ball of chapati dough, metre scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2498,7 +2516,8 @@
      "parent": "Look for an answer that says what the spring does. A clothes peg made of stiff wood could not squeeze shut on a cloth, because there would be no spring to push the jaws back together. A clicky pen would stay clicked in, because nothing would push the button back out. A cushion would stay flat once you sat on it. The idea to reach: a spring is useful because it pushes back and returns to its shape, so the thing can be used again and again."
     }
    ],
-   "context": "This is a hunt around your home for springs and elastic things. You find out what job each one does."
+   "context": "This is a hunt around your home for springs and elastic things. You find out what job each one does.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Spring Hunt\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2605,7 +2624,8 @@
      "parent": "Made-up example: one band stretched 4 cm, the chain 8 cm, and the pair side by side 2 cm. Your numbers will differ, but the chain is usually about double and the pair about half. If one band stretches less than 1 cm, use 40 coins instead of 20.",
      "think": "A long wire is like many tiny springs in a row. What could the tiny springs be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two in a Row, Two Side by Side\": 3 rubber bands of the same size, coin test cup with its string handle, pencil across two chairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2694,7 +2714,8 @@
      "parent": "After their guess, explain the link to springs. In the flea's leg there is a small pad of a rubbery stuff called resilin. It works like a spring. The flea's muscles squash the pad slowly and lock it, so the pad stores energy, just as a stretched spring does. Then the flea lets go, and the pad springs back all at once. That quick release throws the flea into the air, faster than a muscle could move on its own. The answer to look for: the flea stores energy slowly in a springy pad and releases it all at once, like a catapult."
     }
    ],
-   "context": "In this activity you find out how your own body uses springs. You look at your tendons, your skin and the blood vessel that beats in your wrist."
+   "context": "In this activity you find out how your own body uses springs. You look at your tendons, your skin and the blood vessel that beats in your wrist.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Springs in My Body\": open floor space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2818,7 +2839,8 @@
      "parent": "After your child answers, explain. The rubber between the dots stretched, and dot E has the most rubber between it and dot A. Astronomers think the space between galaxies is stretching in a similar way. From any dot, all the others seem to move away, so there is no centre."
     }
    ],
-   "context": "In this activity you draw dots on a rubber strip and stretch it. It shows how the universe is stretching, with galaxies getting further apart."
+   "context": "In this activity you draw dots on a rubber strip and stretch it. It shows how the universe is stretching, with galaxies getting further apart.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rubber Band Galaxies\": wide rubber band, felt pen and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2917,7 +2939,8 @@
      "think": "Which instruments in your home or temple use something stretched?"
     }
    ],
-   "context": "In this activity you build a box guitar from rubber bands. You find out how stretching a band tighter changes its note."
+   "context": "In this activity you build a box guitar from rubber bands. You find out how stretching a band tighter changes its note.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rubber Band Orchestra\": empty tissue box or an open shoe box, 4 rubber bands of different thicknesses, 2 pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -3005,7 +3028,8 @@
     }
    ],
    "context": "In this activity you bend a green twig and a dry twig to see which springs back. Then you bend a ruler until it slips, which is a tiny copy of an earthquake: something bent slowly lets go all at once. Last, you watch a twig for the warning sign of the elastic limit.",
-   "problem": "An earthquake happens like this. Deep underground, rock is pushed and bent slowly for years. It gets stuck. Then it suddenly slips, springs back, and the ground shakes. In this activity you make a tiny copy of that with a ruler. When you press a ruler down slowly and let your finger slip off, the same thing happens on a small scale. The ruler stores energy as it bends. Then it lets all of that energy go at once, as a twang and a wobble."
+   "problem": "An earthquake happens like this. Deep underground, rock is pushed and bent slowly for years. It gets stuck. Then it suddenly slips, springs back, and the ground shakes. In this activity you make a tiny copy of that with a ruler. When you press a ruler down slowly and let your finger slip off, the same thing happens on a small scale. The ruler stores energy as it bends. Then it lets all of that energy go at once, as a twang and a wobble.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bend or Snap? Twigs and the Ruler Earthquake\": fresh green twig and a dry dead twig of about the same thickness. A twig from a potted plant works. If you have no dry twig, plastic ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3163,7 +3187,8 @@
      "think": "Your arm wound the band. Where did your arm get the energy from?"
     }
    ],
-   "context": "In this 3-day project, you build a little car from a bottle and bottle caps. Its motor is a rubber band that you twist round the back axle. The twisted band stores energy and turns the wheels."
+   "context": "In this 3-day project, you build a little car from a bottle and bottle caps. Its motor is a rubber band that you twist round the back axle. The twisted band stores energy and turns the wheels.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubber Band Car\": small empty plastic bottle or a juice carton, 4 bottle caps, 2 wooden skewers or thin sticks, 2 or 3 rubber bands, tape, measuring tape or a long strip of paper marked every 10 cm. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3266,7 +3291,8 @@
      "think": "A bow, a catapult and a trampoline all store energy by bending. What else does?"
     }
    ],
-   "context": "This is an engineering challenge. You build a catapult from ice-cream sticks and rubber bands. You aim a paper ball into a bowl 1 metre away."
+   "context": "This is an engineering challenge. You build a catapult from ice-cream sticks and rubber bands. You aim a paper ball into a bowl 1 metre away.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Catapult Challenge\": 8, 4 or 5 rubber bands, plastic spoon or bottle cap, tape, paper balls, bowl, ruler or measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3384,7 +3410,8 @@
      "think": "Real bungee jumpers trust their lives to this kind of maths. Why must engineers test cords many times?"
     }
    ],
-   "context": "This is a prediction challenge. A doll on a chain of rubber bands drops from a table. You test, find the pattern, and predict how many bands to use so it gets close to the floor without touching."
+   "context": "This is a prediction challenge. A doll on a chain of rubber bands drops from a table. You test, find the pattern, and predict how many bands to use so it gets close to the floor without touching.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bungee Doll\": small doll or soft toy, 15, table, ruler or measuring tape, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -4298,7 +4325,7 @@
    "If your own shape is held by pulls between atoms, what is holding you together right now?",
    "How could anyone tell that a still rock, or a still bridge, is close to its limit?"
   ],
-  "art": "A pen spring and a rubber band on a table, with a zoom circle showing rows of atoms held by small balancing arrows, and one row slipped along to new neighbours."
+  "art": "A pen spring and a rubber band on a table. A zoom circle shows rows of atoms held by small balancing arrows, and one row slipped along to sit beside new neighbours. Notebook style."
  },
  "how_we_found_out": {
   "context": "Who first found the rule for how springs stretch, and how? This card tells the true story.",

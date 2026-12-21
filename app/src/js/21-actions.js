@@ -25,6 +25,31 @@ function playItem(it, toExperiment) {
 }
 // logging out: on the website it signs out of Google; in the app it forgets the log-in on this device. The family's
 // plan stays with its account
+// a family trying the app signs in right where they are: Google opens at once, and they come back to the same screen
+function signInHere() {
+  try {
+    localStorage.setItem(
+      "dk-return",
+      JSON.stringify({ tab, prof: ui.prof, sheet: ui.sheet ? { mode: ui.sheet.mode, p: ui.sheet.p } : null }),
+    );
+  } catch (e) {}
+  sfx("tap");
+  if (window.DK_PLATFORM?.signIn) window.DK_PLATFORM.signIn();
+  else window.DK_PLATFORM?.signOut?.(); // no direct sign-in here: the welcome screen has it
+}
+// back from Google, signed in: the screen they were on is shown again
+function signInReturn() {
+  let r = null;
+  try {
+    r = JSON.parse(localStorage.getItem("dk-return") || "null");
+    localStorage.removeItem("dk-return");
+  } catch (e) {}
+  if (!r || window.DK_PLATFORM?.guest || !S.setup) return;
+  if (r.tab) tab = r.tab;
+  if (r.prof) ui.prof = r.prof;
+  if (r.sheet?.mode) openSheet(r.sheet);
+  else render();
+}
 function logOutNow() {
   sheet.close();
   if (window.DK_PLATFORM?.signOut) {
@@ -51,6 +76,7 @@ function onAct(e) {
     if (t.dataset.age) d.age = +t.dataset.age;
     if (t.dataset.cls) d.cls = +t.dataset.cls;
     if (t.dataset.b) {
+      track("Board: " + t.dataset.b + (t.dataset.way ? " (" + t.dataset.way + ")" : ""));
       const was = d.board;
       d.board = t.dataset.b;
       d.unschool = t.dataset.way === "unschool";
@@ -103,11 +129,11 @@ Object.assign(ACT, {
     if (act === "iofin") {
       logSession(it.u, "plan");
       sfx("win");
-      toast(`${pw(it.u)} ${it.n} marked done`);
+      toast("Marked as done");
     } else if (act === "ioskip") {
       logSession(it.u, "skipped");
       sfx("flip");
-      toast(`Skipped ${pw(it.u)} ${it.n}`);
+      toast(`Skipped`);
     } else if (act === "iosnz") {
       S.snz = { ...(S.snz || {}), [key]: nowMin() + 60 };
       sfx("flip");
@@ -137,10 +163,12 @@ const pick = document.getElementById("pick");
 function openPicker() {
   document.getElementById("pickList").replaceChildren(
     htmlToEl(
+      // what could have been explored: the chapters of the family's boards, or on the DeepKids and Unschooling tracks the DeepKids topics
       everyUnit()
+        .filter((u) => (onBoardTrack() ? u.board !== "combined" : u.board === "combined"))
         .map(
           (u) =>
-            `<button class="unit ${subjClass(u.subj)}" style="grid-template-columns:44px 1fr" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · Level ${u.level}</span></span></button>`,
+            `<button class="unit ${subjClass(u.subj)}" style="grid-template-columns:44px 1fr" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(SUBJ[u.subj][0])}</span><span><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · Level ${u.level}</span></span></button>`,
         )
         .join(""),
     ),

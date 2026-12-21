@@ -1,0 +1,309 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A paper plane weighs about 5 grams and an airliner weighs about 70 tonnes, and both stay up. What do they have in common, and why does the big one need a long run before it can leave the ground? In this lesson you add paper clips to a paper plane and watch what the extra weight does to it. You find out how lift grows with speed, wing size and tilt, why a wing has the shape it has, and why a plane's engines carry only a small part of its weight. Along the way you meet the people who measured lift, and the arguments that are still open about what it is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "An aeroplane at 11 kilometres up flies in air about 30 percent as thick as at the ground, so it needs much more speed for the same lift."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "If lift grows with the square of speed, the speed needed grows with the square root of the weight. A plane that is 21 percent heavier needs to go only about 10 percent faster, because 1.1 times 1.1 is about 1.21. A plane four times heavier needs twice the speed. A big jet at its heaviest leaves the ground at close to 260 to 290 kilometres per hour, and it needs a runway of two or three kilometres to reach that speed. Thin air needs even more speed. At Leh, about 3,300 metres up, the air is about seven-tenths as thick as at the coast. A plane there must go about 18 percent faster to get the same lift."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.who",
+   "value": "Sarla Thakral, who flew a light Gipsy Moth biplane solo in 1936 CE and earned her pilot's licence in Lahore, then part of British India"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "A plane does not rest on anything. It is held up by the air it moves. A rough sum shows how much. An airliner of 70 tonnes has a weight of close to 690,000 newtons. At cruise it is about 233 metres per second through air about 30 percent as thick as at the ground. Its wings affect a column of air about as wide as the wingspan, 36 metres, which is about 1,000 square metres across. That is roughly 85 tonnes of air each second. To hold the plane, the air must be pushed down at about 8 metres per second. So the plane is carried by a river of air that it throws down, and the sum is only a size guide. In the end, the push of the air on the ground below adds up to the plane's weight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "In 2001 CE an Airbus A330 ran out of fuel over the Atlantic and glided about 120 kilometres, from about 10 kilometres up, to land in the Azores."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.context",
+   "value": "This card gives the surprising result that your main test finds: extra weight needs more speed, not a shorter flight."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "A wing tilted beyond about 15 degrees (often between 12 and 20) to the air stalls, and its lift falls suddenly."
+  },
+  {
+   "op": "set",
+   "path": "roots.context",
+   "value": "You have found how a plane stays up and what the extra weight does to it. Now we ask what that tells us about ourselves and the world."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The story is a tale and not a measurement. But the science agrees with it in a plain way. A bigger flyer needs more air to work with, and thin air needs more speed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Read as a parent and child in a city flat would use it, but not yet tried at home. The main test uses A4 paper, paper clips and tape, and a clear room or corridor at least 5 metres long. It uses no flame, no mains electricity and no hot water. Planes are thrown only along the length of the room, away from people and windows, never towards a face. Paper clips are small parts: collect them afterwards, and keep them away from children under 5. Review and fact check 11 Dec 2026: confirmed from sources: Sarla Thakral 1936 Gipsy Moth, Mary Jackson 1958 (NASA's first Black female engineer, Supersonic Pressure Tunnel), Air Transat 236 on 24 August 2001 (120 km, all 306 survived), Thumba launch 21 November 1963 (land and church from the Bishop of Trivandrum and the coastal community), Vymanika Shastra study of 1974. Corrected: Leh air thickness (about seven-tenths, 18 percent faster, not three-quarters and 16), air at 11 km about 30 percent as thick (the 85 tonne sum needs this), glide start about 10 km not 12. Reworded phrases where weight, air or a kite asked, spoke or was given a wish; quiz answer positions mixed by hand."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.1",
+   "value": "Flying twice as fast, which gives about four times the lift"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.2",
+   "value": "Both give exactly the same lift"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts.0",
+   "value": "Thin air means they must go faster"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts.1",
+   "value": "The runway is steeper"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts.0",
+   "value": "2 times as big"
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts.1",
+   "value": "8 times as big"
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts.2",
+   "value": "4 times as big"
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts.1",
+   "value": "4 times"
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts.2",
+   "value": "Half"
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts.1",
+   "value": "Less than 300 newtons"
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts.2",
+   "value": "300 newtons"
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.1",
+   "value": "A stall"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.2",
+   "value": "A thermal"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts.1",
+   "value": "0.03"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts.2",
+   "value": "30"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.0",
+   "value": "30 kilometres"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.1",
+   "value": "75 metres"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.2",
+   "value": "3 kilometres"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts.0",
+   "value": "Engines are too weak to be heavy"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts.1",
+   "value": "Wings make the lift, and engines push forward"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.1",
+   "value": "It makes the wings lighter"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.2",
+   "value": "It pushes air backward, so the plane is pushed forward"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.0",
+   "value": "Both describe the same push in different ways"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.1",
+   "value": "Your friend is right, and pressure is a myth"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.2",
+   "value": "Pressure is right, and turned air is a myth"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.title",
+   "value": "The Heavy Plane: what does extra weight do to a paper plane?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you add paper clips to a paper plane and throw it gently and firmly along a room. You find what extra weight does to a plane, and you work out how far the best throw went for each metre it fell."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.say",
+   "value": "Today we find out what weight does to a plane. First we make three planes that are the same."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Walk at the same slow speed each time. The push usually rises with tilt and then drops and flutters at a large tilt. At walking speed the push is small, so use a stiff card the size of a notebook cover and walk briskly (never run). If you feel little, call it a trial and not a result."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.opts.2",
+   "value": "The runway is always shorter there"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Mysore rockets were weapons, and the Bishop of Trivandrum and Thumba fishing families gave up land and a church for a rocket station. What do the two say about flight?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.a",
+   "value": "Flight can be used to harm and to explore. People should remember both the harm that rockets caused and the generosity of the bishop and the fishing families who gave up their land and church."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "In the 1700s CE, the rockets of Mysore were used as weapons, and the harm they caused is part of the history. Rockets are also how India reaches space today. The first rocket launches of the Indian space programme took place at Thumba near Thiruvananthapuram in the 1960s CE, on land and a church given up by the Bishop of Trivandrum and the local fishing families, who should be remembered with thanks."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Why was the kite flyer invited to every party?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "How do you start a race for paper planes?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A sheet of A4 paper of 80 grams per square metre weighs about 5 grams; a dart has about 0.03 square metres of wing (rough).",
+    "Take-off speeds of big jets of about 260 to 290 kilometres per hour and runs of two to three kilometres.",
+    "Leh air about 0.7 as thick as at sea level (standard atmosphere), so about 18 percent more speed.",
+    "The sum of about 85 tonnes of air each second at about 8 metres per second assumes air about 30 percent as thick as at the ground, a 36 metre wing column and 233 metres per second; it is a size guide only.",
+    "A typical wing stalls at about 15 degrees; the range is roughly 12 to 20 degrees.",
+    "Airliner glide ratio about 17, good sailplane 40 or more, wandering albatross about 20.",
+    "Air Transat A330 glide of 24 August 2001: about 120 kilometres; the height at which the glide began (about 10 kilometres) should be checked in the accident report.",
+    "Wright wind tunnel of 1901 with close to 200 wing shapes; Handley Page slots 1919 and Lachmann's independent work; Whittle patent 1930 and von Ohain's flight 1939; Busemann 1935 and Jones's independent finding.",
+    "The heaviest flying birds weigh about 15 to 20 kilograms.",
+    "Brihadaranyaka Upanishad 3.7.2 and Zhuangzi chapter 1 are paraphrased.",
+    "A paper dart's glide ratio of about 3 to 5 is an expectation, not tried; each family should measure its own.",
+    "The card-wing walk (activity 1) gives a small push at walking speed and has not been tried; it may feel weak.",
+    "The black kite soaring above Indian cities in the afternoon; the Thumba launches in land and a church given up by the Bishop of Trivandrum and local fishing families; Mysore rockets of the 1700s CE were weapons."
+   ]
+  }
+ ]
+}

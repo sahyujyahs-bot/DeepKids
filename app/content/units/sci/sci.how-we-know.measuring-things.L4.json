@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "That people measure in trade, cooking, health and timekeeping is plain to see in any home or market.",
    "art": "A market stall with a seller weighing onions on a balance, a wall clock behind, a tailor's tape hanging on a hook and a milk packet marked 500 mL.",
-   "context": "This card gives the everyday reasons for measuring, before any units or instruments."
+   "context": "This card gives the everyday reasons for measuring, before any units or instruments.",
+   "tier": "req"
   },
   {
    "concept": "Measuring is comparing with a unit and counting",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "This is what the word measuring means in every science. The harder questions about it come in later cards.",
    "art": "A table with nine identical hand-span outlines laid end to end across it, numbered 1 to 9.",
-   "context": "This card says what measuring is, and why a number without a unit means nothing."
+   "context": "This card says what measuring is, and why a number without a unit means nothing.",
+   "tier": "req"
   },
   {
    "concept": "Body units came first, and they differ from person to person",
@@ -74,7 +76,8 @@
     }
    ],
    "art": "Two weavers of different heights each measuring the same cloth along a forearm, with the cloth ending at different points on each arm.",
-   "context": "This card shows where units began and why body units were not enough."
+   "context": "This card shows where units began and why body units were not enough.",
+   "tier": "req"
   },
   {
    "concept": "Standard units are much older than the metre: the Harappan weights",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "A row of seven polished stone cubes in rising size beside a small two-pan balance, with '1, 2, 4, 8, 16, 32, 64' written under them.",
-   "context": "This card shows that people in India made standard units thousands of years before the metric system."
+   "context": "This card shows that people in India made standard units thousands of years before the metric system.",
+   "tier": "opt"
   },
   {
    "concept": "The metric system: one set of units for the whole world",
@@ -120,7 +124,8 @@
     }
    ],
    "art": "An old brass seer weight and a wooden gaz stick on one side of a shop counter and a modern one-kilogram weight and a metre scale on the other.",
-   "context": "This card tells how the world came to share one system of units, and when India joined."
+   "context": "This card tells how the world came to share one system of units, and when India joined.",
+   "tier": "req"
   },
   {
    "concept": "Kilo, centi and milli: one unit made big or small by tens",
@@ -136,7 +141,8 @@
    "perspectives": [],
    "one_view": "The prefixes are fixed by international agreement and mean the same everywhere.",
    "art": "A ladder of steps labelled milli, centi, the plain unit, and kilo, with 'x10' arrows between the rungs.",
-   "context": "This card explains the three prefixes that make sense of most labels on packets and rulers."
+   "context": "This card explains the three prefixes that make sense of most labels on packets and rulers.",
+   "tier": "req"
   },
   {
    "concept": "Length: the metre and its instruments",
@@ -152,7 +158,8 @@
    "perspectives": [],
    "one_view": "The unit of length and its definition are fixed by international agreement.",
    "art": "A notebook ruler, a tailor's soft tape and a steel roll-up tape laid side by side, each next to the thing it suits: a pencil line, a waist and a room.",
-   "context": "This card covers the unit of length and which instrument fits which job."
+   "context": "This card covers the unit of length and which instrument fits which job.",
+   "tier": "req"
   },
   {
    "concept": "Mass: the kilogram, and what a balance really does",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "The unit of mass and how balances work are agreed. The open question of what matter is belongs to another lesson and is listed among the open questions.",
    "art": "A two-pan balance with tomatoes on one pan and a one-kilogram iron weight on the other, the beam level, beside a digital kitchen scale showing 1000 g.",
-   "context": "This card covers the unit of mass and shows that a balance works by matching."
+   "context": "This card covers the unit of mass and shows that a balance works by matching.",
+   "tier": "req"
   },
   {
    "concept": "Volume: litres and millilitres, and how to measure a stone",
@@ -184,7 +192,8 @@
    "perspectives": [],
    "one_view": "The units of volume, and finding a volume by the rise of water, are agreed and easy to check at home.",
    "art": "A measuring jug with water at the 300 mL mark, and the same jug with a stone lowered in and the water at 350 mL, with '50 mL' marked between.",
-   "context": "This card covers the units of volume and a way to measure the volume of an odd-shaped thing."
+   "context": "This card covers the units of volume and a way to measure the volume of an odd-shaped thing.",
+   "tier": "opt"
   },
   {
    "concept": "Time: the second, and clocks from a sinking bowl to an atom",
@@ -212,7 +221,8 @@
     }
    ],
    "art": "A copper bowl half sunk in a basin of water on the left, the great triangular sundial at Jaipur in the middle and a small box labelled 'atomic clock' on the right.",
-   "context": "This card covers the unit of time, India's old clocks, and the fact that nobody can yet say what time is."
+   "context": "This card covers the unit of time, India's old clocks, and the fact that nobody can yet say what time is.",
+   "tier": "opt"
   },
   {
    "concept": "Temperature: degrees Celsius, and a scale that people chose",
@@ -228,7 +238,8 @@
    "perspectives": [],
    "one_view": "The temperature scales are fixed by agreement and can be converted exactly into each other.",
    "art": "A fever thermometer and a long laboratory thermometer side by side, with the fever thermometer's short range marked as a small band on the long one.",
-   "context": "This card covers the unit of temperature and shows that the numbers on a scale were chosen by people."
+   "context": "This card covers the unit of temperature and shows that the numbers on a scale were chosen by people.",
+   "tier": "opt"
   },
   {
    "concept": "Choosing an instrument: how much can it measure, and how finely?",
@@ -243,7 +254,8 @@
    "perspectives": [],
    "one_view": "Range and smallest division are plain features printed on every instrument.",
    "art": "A bathroom scale with a letter on it showing 0.0, beside a kitchen scale with the same letter showing 20 g.",
-   "context": "This card teaches how to pick the right instrument, and a way to measure something too small for it."
+   "context": "This card teaches how to pick the right instrument, and a way to measure something too small for it.",
+   "tier": "rec"
   },
   {
    "concept": "Reading an instrument: start at zero and look straight on",
@@ -258,7 +270,8 @@
    "perspectives": [],
    "one_view": "These are working rules that every laboratory teaches, and there is nothing in them to dispute.",
    "art": "A measuring cylinder with three eyes drawn at different heights, sight lines to the water level, and only the level sight line reading the true mark.",
-   "context": "This card gives the three habits for reading a ruler, a scale and a jug correctly."
+   "context": "This card gives the three habits for reading a ruler, a scale and a jug correctly.",
+   "tier": "rec"
   },
   {
    "concept": "Estimating: a sensible guess before you measure",
@@ -273,7 +286,8 @@
    "perspectives": [],
    "one_view": "Estimating is a skill, and its use before measuring is taught by scientists and engineers everywhere.",
    "art": "A child holding a finger against a pencil to guess its length, with a thought bubble showing '1 cm' on the finger and '15?' above the pencil.",
-   "context": "This card shows why a guess comes before a measurement, and gives sizes to carry in your head."
+   "context": "This card shows why a guess comes before a measurement, and gives sizes to carry in your head.",
+   "tier": "rec"
   },
   {
    "concept": "Some things have no single true length: India's coast",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "The same stretch of jagged coast three times, measured with a few long straight steps, with more medium steps and with many tiny steps, with the total length written under each and growing.",
-   "context": "This card pushes against the belief that every thing has one true size waiting to be read."
+   "context": "This card pushes against the belief that every thing has one true size waiting to be read.",
+   "tier": "rec"
   },
   {
    "concept": "Units now rest on nature's constants: the kilogram left its vault in 2019",
@@ -313,8 +328,9 @@
    ],
    "perspectives": [],
    "one_view": "The definitions were agreed by the member countries of the metre treaty in 2018 and took effect on 20 May 2019.",
-   "art": "A small shiny metal cylinder under three glass covers on the left, crossed by an arrow leading to a drawing of a balance with a coil of wire and a beam of light on the right.",
-   "context": "This card tells how the units stopped depending on objects, and how a shop's weight is linked to the world's."
+   "art": "Left: a small shiny metal cylinder under three glass covers. An arrow crosses to the right, to a drawing of a balance with a coil of wire and a beam of light. Labels: 'the old kilogram', 'now'.",
+   "context": "This card tells how the units stopped depending on objects, and how a shop's weight is linked to the world's.",
+   "tier": "rec"
   },
   {
    "concept": "Mixing up units can be costly",
@@ -329,7 +345,8 @@
    "perspectives": [],
    "one_view": "These events were investigated and their causes are on public record.",
    "art": "A small spacecraft heading too low towards a red planet, with two speech bubbles from two control rooms, one showing a number with 'pounds' and one showing the same number with 'newtons'.",
-   "context": "This card shows, with real events, why the unit matters as much as the number."
+   "context": "This card shows, with real events, why the unit matters as much as the number.",
+   "tier": "opt"
   },
   {
    "concept": "Measuring what you cannot reach: the Earth and Mount Everest",
@@ -352,7 +369,8 @@
     }
    ],
    "art": "A well with sunlight going straight down on one side, a pillar with a short shadow on the other, and a curved line of the Earth joining them with the angle marked.",
-   "context": "This card shows how people measured things far too large to reach, and names the Indian mathematician behind Everest's height."
+   "context": "This card shows how people measured things far too large to reach, and names the Indian mathematician behind Everest's height.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings measure too",
@@ -379,7 +397,8 @@
     }
    ],
    "art": "Three desert ants on sand heading to a nest hole: one with normal legs stopping at the hole, one on stilts running past it and one with short legs stopping before it.",
-   "context": "This card shows that ants and plants measure, with the experiment that proved it for ants."
+   "context": "This card shows that ants and plants measure, with the experiment that proved it for ants.",
+   "tier": "opt"
   },
   {
    "concept": "Everyday measuring in India: what to read on a packet and at a pump",
@@ -395,7 +414,8 @@
    "perspectives": [],
    "one_view": "These are rules and customs that anyone can check in a shop.",
    "art": "A close-up of a food packet with a finger pointing at 'Net quantity 500 g', beside a petrol pump display showing 0.00 litres.",
-   "context": "This card brings the units into the market, the clinic and the street."
+   "context": "This card brings the units into the market, the clinic and the street.",
+   "tier": "opt"
   },
   {
    "concept": "Can everything be measured?",
@@ -422,7 +442,8 @@
     }
    ],
    "art": "A doctor holding a card with a row of faces from smiling to crying numbered 0 to 10, and two children pointing at different faces.",
-   "context": "This card asks where measuring reaches its limit, with views on both sides."
+   "context": "This card asks where measuring reaches its limit, with views on both sides.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -776,7 +797,7 @@
    "term": "Millimetre",
    "meaning": "A unit of length. One thousandth of a metre. A fingernail is about one millimetre thick.",
    "example": "The rain in India is reported in millimetres.",
-   "art": "A fingernail edge drawn beside the smallest marks of a ruler."
+   "art": "A close-up of a ruler's smallest marks with a fingernail edge placed against them, and a magnified circle showing one small mark equal to the thickness of the nail. Label: '1 millimetre'."
   },
   {
    "term": "Kilometre",
@@ -1172,7 +1193,8 @@
      "parent": "You should see the falls shrink. For example, the first falls may be about 2 centimetres and the last well under 1 centimetre. The exact numbers depend on your bottle. Water pushes out harder when more water sits above the hole. So the bottle runs fast when full and slowly when nearly empty. So it is an uneven clock, even though the water is running all the time. An old Indian water clock was not read by marks along the side. It was judged by one whole sinking of the bowl, which took the same time on each try. Your whole emptying time can be used the same way. What the test cannot tell us is whether the stopwatch is perfectly steady. We trust it because it agrees with other clocks, and those agree with the Sun and with atomic clocks. Ask your child how they could check a clock that they trust.",
      "think": "If you filled the bottle only to half, would it take half as long to empty?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dripping bottle clock test: does a water clock keep steady time?\": clear plastic bottle of 1 litre with straight sides, sewing pin, steel tumbler, sink, strip of paper about 3 centimetres wide and 20 centimetres long, 30 centimetre ruler and a pencil, jug of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1294,7 +1316,8 @@
       "why": "A shorter step follows more of the bends, so the total grows. It grows by a small amount, not by double, because the long bends were already followed. If you chose the same, the edge would have to be smooth."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The wiggly line test: does a smaller step give a longer edge?\": A4 sheet of paper, stiff card from a cereal box, ruler with millimetres and a pencil, scissors, about 60 centimetres of sewing thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1386,7 +1409,8 @@
      "parent": "Hand spans work well inside one family. They break down between people. That is why every trade needed a unit that was the same for all. If you have it, read the story 'How Big Is a Foot?' by Rolf Myller as a follow-up.",
      "think": "Would a number in hand spans help if you were sewing a dress for someone far away?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two hands, one table: why we need units that are the same for everyone\": table, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1486,7 +1510,8 @@
      "parent": "A guess works like a safety net. If it disagrees badly with the instrument, we check the unit, the zero and the reading before we trust either.",
      "think": "Which of your guesses would you trust most if you could not measure it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Guess first, then measure: how close can your guess get?\": ruler or tape, one-litre bottle of water, tumbler and a measuring jug or a 5 millilitre spoon, packet of rice, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1568,7 +1593,8 @@
      "parent": "Water climbs the glass slightly at the edge, so the surface is a shallow curve. Read the flat bottom of the curve. Reading from above or below can shift a reading by 10 or 20 millilitres in a small jug.",
      "think": "Why might two people get different readings from the same jug?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Reading a ruler and a jug: the zero, your eye and the curved water\": ruler and a pencil, clear plastic tumbler or a measuring jug, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1644,7 +1670,8 @@
      "parent": "The water rises by exactly the stone's volume, because the stone pushes water aside to make room. If the stone makes the level rise by less than 5 millimetres, use a bigger stone or a narrower tumbler. A level teaspoon holds about 5 millilitres. If the stone floats, press it under with the thread.",
      "think": "What would happen to the water level if the stone were twice as big?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Too thin, too lumpy: one sheet of paper and a stone\": book with at least 100 leaves, ruler with millimetres, stone or a steel nut or a marble that sinks, tall straight clear tumbler and a pen, 5 millilitre spoon or a medicine cap, thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1726,7 +1753,8 @@
      "parent": "Air, a tray and a wrapper all take up space in a packet. The net quantity is the number to trust, not the size of the packet.",
      "think": "Why is it better to look at the net quantity than at the size of the packet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Packet detective: how much is really inside, and what does it cost for each 100 grams?\": three food packets from the kitchen, strip of tablets from a medicine box, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1814,7 +1842,8 @@
      "parent": "For many centuries hot and cold were only feelings. It took people about two hundred years to make a thermometer that everyone agreed on. A number lets two people in two places agree. If you have no thermometer, skip the reading and discuss the question.",
      "think": "What else do we feel that is hard to turn into a number?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three bowls of water: why hands are poor thermometers\": three steel bowls or large steel tumblers, cold water from the fridge or with ice, thermometer, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a8",
@@ -1892,7 +1921,8 @@
      "parent": "The pulse is a rough clock. It is useful, but it speeds up after exercise or excitement. A clock needs to repeat in a steady way. This is why a better clock was always searched for.",
      "think": "What would you need to make a pulse into a trustworthy clock?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Is your pulse a steady clock?\": phone with a timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2006,7 +2036,8 @@
      "parent": "This is how sundials work. The great sundial at the Jantar Mantar in Jaipur uses the same idea at a size of 27 metres. It was built about 1730 CE. A sundial reads solar time, which can differ from the clock by several minutes through the year.",
      "think": "What would a shadow clock do on a cloudy day, and what could you use at night?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A shadow clock on a sunny sill: does the shadow come back to the same marks?\": sheet of card about the size of a notebook page, pencil and a ball of plasticine or clay, paper tape or sticky tape, window sill, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2102,7 +2133,8 @@
     "A floating-cup scale. Float a plastic cup in a bucket, add 50 millilitres of water at a time, and mark how low the cup sinks each time. Then put your object in the cup and read its mass off the marks.",
     "A seesaw with unequal arms. A long arm with a small amount of water balances a heavy thing on a short arm. Work out the ratio of the arms to find the mass."
    ],
-   "your_turn": "Make your own balance or scale in a way not listed here. How small a difference in mass can it show? What limits it, and how could you test that?"
+   "your_turn": "Make your own balance or scale in a way not listed here. How small a difference in mass can it show? What limits it, and how could you test that?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A home-made balance that can tell a 5 gram difference\": clothes hanger, two small paper cups or plastic cups, thread and tape, 5 millilitre spoon or a syrup cap with marks, water and a tomato or a mango, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2191,7 +2223,8 @@
     "Count sinkings. Each time the cup sinks, a grown-up lifts it out, empties it and floats it again. Twelve sinkings of a 5-minute cup make about an hour. Check this against a clock."
    ],
    "your_turn": "Make a clock of your own design that takes about 10 minutes, using anything at home. How will you check that it keeps the same time on each run?",
-   "safety": "A grown-up makes and widens every hole, with the cup resting on a folded towel, just as in the bottle clock. Use a plastic cup, never glass. Keep the bucket on the floor or in a sink, so that a spill does no harm, and tip the water on a plant afterwards."
+   "safety": "A grown-up makes and widens every hole, with the cup resting on a folded towel, just as in the bottle clock. Use a plastic cup, never glass. Keep the bucket on the floor or in a sink, so that a spill does no harm, and tip the water on a plant afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A sinking-bowl clock like the old Indian ghati bowl\": small plastic cup that holds 150, bucket or large steel vessel at least 15 centimetres deep, sewing pin and a thin nail, ball of plasticine, phone stopwatch, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

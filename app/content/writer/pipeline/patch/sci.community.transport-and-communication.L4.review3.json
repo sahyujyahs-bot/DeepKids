@@ -1,0 +1,20 @@
+{
+ "unit": "sci.community.transport-and-communication.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In 2009 a company in South Africa raced a pigeon carrying a memory card against the company's own internet line, over about 80 kilometres, as the company reported. The pigeon's data arrived first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Seebchunder Nandy worked with O'Shaughnessy from the first tests. He helped lay hundreds of kilometres of line, using fishing boats to carry cable across a wide river. He became one of the first Indian officers of the telegraph service."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A pigeon with a memory card once beat an internet line over less than 100 kilometres. Why can that happen?"
+  }
+ ]
+}

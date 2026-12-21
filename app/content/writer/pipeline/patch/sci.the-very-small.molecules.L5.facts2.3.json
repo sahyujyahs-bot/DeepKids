@@ -1,0 +1,33 @@
+{
+ "unit": "sci.the-very-small.molecules.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The molecules so far had a few atoms each. A protein is a giant, built from thousands of atoms. A protein is a long chain of small pieces called amino acids, joined end to end like beads on a thread. Nearly all living cells build their proteins from the same 20 kinds of amino acid, and some use one or two more. A chain may hold 50 of them, or many thousands. In water the chain does not stay loose. The chain curls and tucks itself into one particular shape, usually within a second. That shape decides what the protein can do. Heat can undo the shape. When an egg is cooked, the proteins in the clear part unfold and tangle together. That is why the clear part turns solid and white, and why it never turns clear again."
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "Lakshmamma laughed. 'The old Ayurvedic books name six tastes. Sweet, sour, salt, bitter, astringent, and katu, the pungent one. By those names, the chilli is katu.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Nagarjuna, a Buddhist philosopher who by the usual account lived in South India, argued that nothing arises from itself, from another, from both, or without a cause. Things arise in dependence on conditions."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not seen on a page: the Ayurvedic six tastes with katu (two pages tried, one missing and one cut short; the list is the standard one), and which Indian groups use protein simulations (the IISc Molecular Biophysics Unit page did not open). Pasteur's tweezers and lens: pages confirm 1848 and sorting the crystals by hand, not the tools.",
+    "Home trials not yet done: the lap-of-string numbers (for a lap of 25 centimetres, a pyramid gap near 7.6 centimetres and a flat square's side 6.25), the marble and hill start heights, the coin walks (averages near 1.5 and 3.1), the rice sweetness within 2 to 3 minutes of chewing, and the straw table that must hold a light notebook (about 200 grams) 20 centimetres up with joined straws. The Hill, Aim, Go dice game is a simple model, since real reactions need far rarer bumps."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check after the rewrite (12 Dec 2026): 14 confirmed, 1 corrected, 2 softened, 2 left. Confirmed among others: Sauvage's 1989 knot, PARAM from 1991, Tao Te Ching 42 and Nagarjuna's first verse against standard translations. Corrected: '20 kinds of amino acid' (a few living beings use one or two more). Softened: Nagarjuna's home, and a story line that had the old books naming the chilli, which reached India much later."
+  }
+ ]
+}

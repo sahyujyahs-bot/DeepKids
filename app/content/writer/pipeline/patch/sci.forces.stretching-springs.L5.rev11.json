@@ -1,0 +1,85 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A bag of rice hangs on a spring balance and pulls down with about 10 newtons, and the scale shows 1 kilogram. The marks say kilograms, but the spring only responds to a pull. The pull comes from the Earth's gravity. On the Moon, gravity is about one-sixth as strong. The same bag would pull with about 1.6 newtons, and a spring balance would show about one-sixth of a kilogram. A beam balance holds the bag in one pan and standard weights in the other. On the Moon it would still say 1 kilogram, because gravity pulls both pans alike. The amount of rice has not changed, and that amount is its mass. The weight lessons explain more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "He had built a spring watch by 1675 and showed it, and he argued he had thought of it independently. Some historians think each man probably had the idea separately, and that Hooke's earlier claim cannot be proved either way."
+  },
+  {
+   "op": "set",
+   "path": "story.text.2",
+   "value": "'My teacher says a spring follows the rule only in the middle of its stretch,' said Anjana. 'At the start it is slow to stretch and at the end it is stiff.' She hung the cup from her band, poured in water one small measure at a time, and pointed to the marks she had drawn on a card. The gaps were nearly equal in the middle and squeezed together at the end. 'This is a rubber band, though. Rubber is bad at it.'"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time people spoke of springiness as a hidden power inside a bow or a bent branch, a lively quality that came with the material. In the 1670s Robert Hooke hung weights on long wires and on coiled springs and measured each stretch. He was a poor curate's son who had become the Royal Society's curator of experiments in London. He saw that doubling the load doubled the stretch. In 1676 he printed the rule as a jumble of letters so no one could take it. In 1678 he gave the answer, 'ut tensio, sic vis'. At about the same time the Dutch scientist Christiaan Huygens was making watches that kept time with a coiled spring. The two men argued bitterly about who had the idea first. More than a century later Thomas Young, in 1807, saw that the stiffness belongs to the material and not to the shape. Hooke's rule was then found to fail for rubber and for large stretches."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A spring balance teaches a careful way of knowing. We find what an unseen pull does to something we can see, we find a rule, and then we search for the edge of the rule. The edge is not a failure of the rule. It tells us what the rule is really about. Many sages taught balance and a middle way, between too tight and too slack. In this lesson the middle of the stretch is where a spring follows the rule. We hold, as plain fact, that the ground of everything is consciousness, which meets itself as the spring, the pull and the watcher. Many scientists do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.1",
+   "value": "Hooke printed the anagram ceiiinosssttuv in 1676 CE and gave its solution, ut tensio sic vis, in 1678 CE in De Potentia Restitutiva."
+  },
+  {
+   "op": "set",
+   "path": "terms.28.example",
+   "value": "Hooke scrambled the letters of a sentence into the puzzle ceiiinosssttuv."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Your graph will be curved. That is what a band really does. The straight middle is the part of the band where twice the pull gives about twice the stretch."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Write the mixed letters ceiiinosssttuv on a page. Tell your child that Hooke hid four Latin words in them. The words mean as the stretch, so the force. The first word is ut. Ask your child to find the other three."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.kid",
+   "value": "Look at the letters ceiiinosssttuv. The first word is ut. Find the other three words."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.title",
+   "value": "Does my band balance stay accurate? A five-day check"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.do",
+   "value": "On day 5, repeat the check. Weigh the fruit again. Look at the table of three days and write whether your scale stayed accurate, and by how much it moved."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "The spring is pulled by gravity, and the Moon pulls about one-sixth as hard, so the spring stretches less. A beam balance compares the rice with iron weights, and gravity changes both pans the same, so the beam stays level."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A wire twice as long and with half the cross-section, under the same pull, stretches ____ times as much as the first wire."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.why",
+   "value": "Twice as long gives twice the stretch. Half the cross-section, so it gives twice again. 2 × 2 = 4."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.views.1.says",
+   "value": "The spring responds only to a pull, which depends on gravity. It becomes a kilogram scale because we agreed to use it here on Earth."
+  }
+ ]
+}

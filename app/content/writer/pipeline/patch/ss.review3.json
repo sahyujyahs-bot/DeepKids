@@ -1,0 +1,10 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "A band scale reads 1.4 newtons for water that should give 1.5. What is its error? What does a reading of 2.0 then mean?"
+  }
+ ]
+}

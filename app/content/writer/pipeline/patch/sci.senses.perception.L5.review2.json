@@ -1,0 +1,143 @@
+{
+ "unit": "sci.senses.perception.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Two boxes weigh exactly the same on a kitchen scale. Lift them, and the small one feels heavier, so where did the extra weight come from? In this lesson you find out that your brain does not wait for the senses and then copy what they send. Your brain predicts what is out there, and the senses report how far the prediction was off. You see why two people can look at one picture and see different colours. Then you work out when a sense can be trusted, and how to check it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The old picture has signals travelling one way, from the eye up to the brain. Brain scientists found something odd. In the pathways for seeing, several times more fibres run back down from the brain than run up to it. What are they for? One answer, now widely studied, is that they carry predictions. The brain sends down its guess about what the eye will report next. The lower level compares guess and signal, and sends up only what the guess got wrong. If the guess was good, little needs to travel. This idea explains many findings. It has not been shown to be how the whole brain works. Prediction looks ahead in time. Here \"time\" only means the order of things, before and after. What time itself is, science cannot yet say fully."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "Predictive processing is the hypothesis that the brain is always predicting the signals it is about to receive. The senses then pass upward mainly the difference between the prediction and the signal. That difference is called the prediction error."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "He calls everyday perception a 'controlled hallucination'. It is the brain's own picture, kept in check by the senses. Critics say the word misleads. Ordinary seeing is tied to the world, and a hallucination is not."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "People held that the eye takes in a finished copy of the world, and the mind simply receives it. It was believable because seeing feels immediate, and nobody notices the guessing. Illusions that stay after we measure, and tests in which expectation changes what is felt and heard, showed that the brain builds what we perceive."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Expectation is the leading explanation. The illusion persists after the hands have learned the true weights. Some researchers argue that the brain is really judging something like density, which is how tightly packed the material in a box is. More than 130 years after Charpentier, the full account is not agreed."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.0",
+   "value": "Use no scale and no phone while you compare. The scale is only for checking at the end."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.1",
+   "value": "The two parcels must be a small box and a large box. The larger one must weigh a hundred grams or so less than the smaller one."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.0.caption",
+   "value": "1. Make the large box a hundred grams or so lighter than the small one, but do not tell the testers which is heavier."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Make the two parcels so that the large one weighs a hundred grams or so less than the small one. Do not tell the tester. Lift them as usual and note which one the tester picks as heavier. Repeat with three people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "A chameleon judges the distance to an insect so well that the tongue, shot out in a fraction of a second, hits the target."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "After years with a cane or a cricket bat, people feel the ground or the ball at the tip of the tool, not in the palm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "For as long as there have been eyes, the Sun has shone from above. So brains treat light as coming from overhead unless something says otherwise. You can catch this rule at work. Look at a photo of an idli plate lit from one side, with its round hollows. The hollows look like hollows. Turn the photo upside down. For most people the hollows now bulge out like domes. The photo has not changed. The shading now fits bumps lit from above better than hollows, so the brain switches its guess. This happens before you can stop to think."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Keep each box under 500 grams. Lift gently and sit down to do the lifting. Wash hands after handling food."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.parent",
+   "value": "Result: with the nose pinched, many people find apple and raw potato hard to tell apart. Some people can tell them apart. This is why food seems tasteless when your nose is blocked by a cold."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.p",
+   "value": "A grain of dal held at arm's length and the far Moon can make pictures of the same size on the retina."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Draw a small near grain of dal and the huge far Moon so that both make the same size picture on a retina."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "An eye with a small grain near and the Moon far, and lines from both reaching the same part of the retina."
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Engine noise hides half the sounds of a friend's sentence in an auto-rickshaw, yet you understand it all. Why?",
+    "opts": [
+     "Ears can hear through any noise",
+     "Your brain fills the gaps with what would make sense",
+     "The engine was not really making noise"
+    ],
+    "a": 1,
+    "why": "The brain uses what would make sense to fill the missing sounds. This is useful, and it sometimes gives a wrong word.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why did the brain bring a ruler to the optical illusion show?",
+    "a": "To check its guesses."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "What do a ruler and a scientist have in common?",
+    "a": "Neither takes your word for it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why is an afterimage a poor ghost?",
+    "a": "It only turns up on a white wall, and it leaves when you blink."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.8",
+   "value": {
+    "j": "How many brains does it take to spot the the?",
+    "a": "One, but it keeps reading past it."
+   }
+  }
+ ]
+}

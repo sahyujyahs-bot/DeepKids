@@ -1,0 +1,118 @@
+{
+ "unit": "sci.light.light-carries-messages.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0.why",
+   "value": "Light from the fish bends at the surface, so the fish seems higher than the spot where the fish really is. The real spot is deeper, along a steeper line."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Bring your eye above the near rim. Look down through the water at the inside of the far wall, at the part just under the water. Look down more steeply than about 30 degrees below level. Slowly lift your head until the wall looks silver, like a mirror."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.concept",
+   "value": "The exact law of bending was found in Baghdad in about 984 CE, and it carries a later man's name"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "For centuries people measured how much light bends and could not find the rule. Ptolemy, in Alexandria in about 150 CE, made tables of angles and no exact law. In about 984 CE Ibn Sahl, in Baghdad, wrote a book on lenses and burning mirrors. In it he used the correct rule to work out lens shapes. His book was forgotten. About 1602 Thomas Harriot in England found the rule again and did not publish it. In 1621 Willebrord Snell in the Netherlands found it and did not publish it either. René Descartes printed it in France in 1637. Today most books call it Snell's law. Ibn Sahl's manuscript was studied again only in about 1990, by the historian Roshdi Rashed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Hold a tumbler of water and look down at its wall. You see silver where nothing touches, and you see your skin where a finger presses, most clearly where it is wet. The mirror is not a wall that light bounces off cleanly. The wave reaches a little way out past the glass, and then turns back. If something dense sits inside that reach, the light goes into it and is lost. In 1897 Jagadish Chandra Bose, in Kolkata, showed this with invisible radio waves only a few centimetres long. He set two prisms face to face with a thin gap of air. With a wide gap, the first prism reflected everything. As he narrowed the gap, more and more of the wave crossed to the second prism."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "In January 2022 a volcano erupted under the sea near Tonga, an island country in the Pacific. It broke the only cable. For about five weeks the people of Tonga could hardly call out or send money. India's islands had no cable at all for many years. Calls and internet went by satellite, which was slow and costly. A cable about 2,300 kilometres long from Chennai to the Andaman and Nicobar Islands began work in August 2020. A cable from Kochi to the Lakshadweep islands began work in January 2024. A long cable costs hundreds to thousands of crores of rupees. The Kochi to Lakshadweep cable cost about 1,072 crore rupees. Companies lay them where many customers are. Governments have to decide whether to pay for cables to small and far places."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Most cable faults, by the cable owners' own counts about 70 to 80 in 100, are caused by fishing gear and ships' anchors."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "In a good long-distance fibre, about half the light is left after 15 kilometres. After another 15, half of that half is left, which is a quarter. After 100 kilometres about one part in a hundred remains. The light never reaches zero by this rule, but it soon becomes too faint to read. In 1966 the glass of the day was far worse. It left one part in a hundred after only 20 metres. Charles Kao, born in Shanghai, and George Hockham, working in England, argued that this was caused by impurities such as iron, and that pure glass could reach kilometres. Many engineers doubted them. In 1970 Robert Maurer, Donald Keck and Peter Schultz, at a glass company in the United States, made a fibre that met Kao's target."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "At its clearest, fibre glass is so pure that a block of it a kilometre thick would still pass about 95 parts in 100 of the light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "The first fibre cable under the Atlantic Ocean began work in 1988 and could carry about 40,000 phone calls at once. It used electronic boosters. Erbium amplifiers came into sea cables in the mid-1990s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Every amplifier adds a little random light of its own, which is noise. In 1948 Claude Shannon, in the United States, proved a rule for any channel. The amount of message that can get through depends on how far the signal stands above the noise. So send brighter flashes? That works up to a point. Then the glass itself changes. Strong light slows itself slightly, an effect of the kind John Kerr first studied in 1875. The colours in the fibre begin to disturb one another. So each cable has a best brightness, neither too faint nor too strong. The lesson before this one says engineers argue over the final limit of a fibre. This is the cause of that limit."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "A fresh fibre is very strong for its thickness. A few scratches or grains of dust on its surface make it break easily. This is why every fibre is coated in plastic within a second of being drawn."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Hollow fibre is hard to make in long lengths and to join. The world has laid an enormous length of solid fibre, and the equipment is built for it. Many engineers expect hollow fibre in special routes only."
+  },
+  {
+   "op": "set",
+   "path": "terms.9.example",
+   "value": "Light in a good long-distance fibre has half left after 15 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "terms.31.example",
+   "value": "A good long-distance fibre loses about 0.2 decibels in each kilometre."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.say",
+   "value": "In a good long-distance fibre, half the light is gone after 15 kilometres. How many squares will be left after 15 kilometres?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "He showed that fibres could carry a picture, named the field and spent his life building it. Fortune magazine in 1999 named him one of seven 'unsung heroes' in its Businessmen of the Century issue. Leaving him out fits a pattern in which scientists from colonised countries are missed."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "A passage in the Tao Te Ching about a wheel and a pot, often numbered chapter 11"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Heraclitus of Ephesus, about 500 BCE, in a saying that later Greek writers passed down"
+  },
+  {
+   "op": "set",
+   "path": "spotted.4.text",
+   "value": "If a shop, office or phone has a fingerprint reader, look at it with a grown-up. Some readers light a small glass plate, and light leaks out only where the ridges of your skin touch it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: the Silver Wall Test with a hard plastic tumbler, how a dry fingertip shows, and the coin backup.",
+    "Mallisena's Syadvadamanjari date, and the wording of the Tao Te Ching passage on the wheel and the pot and the Heraclitus saying."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, smooth-sided tumbler full of water. A hard clear plastic tumbler is safest. A ridged or cloudy disposable cup will not work. The child must look steeply down through the water surface at the inside of the side wall, with the eye close to the rim. From that slant the wall should look silvery, and dry fingers holding the tumbler outside should be hard to see. If the wall does not look silver, lift the head so that you look down more steeply (more than about 30 degrees below level). Backup that needs less skill: put a coin on the table, stand the tumbler of water on it, and look at the coin through the side wall. The coin should be hidden. Wet the bottom of the tumbler and the coin, and the coin should show. Dry hands well before the dry-finger part. Pour the water on a plant afterwards. No light source is needed, and nothing in this lesson uses a laser.\n\nFact check 8 Dec 2026 (pass 1): 9 items checked. 6 fine (Bose 1897 prisms, Kapany's dates and awards and the 1999 Fortune listing, the Chennai to Andaman cable of August 2020 and the Kochi to Lakshadweep cable of 3 January 2024, Tonga's five weeks, Heezen's 14 cases, the 2025 hollow-core fibre at 0.091 decibels per kilometre), 3 corrected or softened (Ibn Sahl 'about 984', the cable-fault share is 70 to 80 in 100 by the owners' counts, Bose's waves were centimetres long). Fibre loss of 0.2 decibels per kilometre is a typical figure; the best fibres reach about 0.14. 2 items left for a reader of the old texts or a home trial."
+  }
+ ]
+}

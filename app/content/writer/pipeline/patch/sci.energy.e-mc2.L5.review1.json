@@ -1,0 +1,326 @@
+{
+"unit": "sci.energy.e-mc2.L5",
+"ops": [
+{
+"op": "set",
+"path": "activities.0.flow.0.parent",
+"value": "Rice grains are small. Keep them away from children under five, and put them back in the jar afterwards."
+},
+{
+"op": "set",
+"path": "activities.0.flow.1.say",
+"value": "Your scale shows a change only after a few dozen grains. What does that tell you about the smallest weight it can see?"
+},
+{
+"op": "set",
+"path": "activities.0.flow.3.do",
+"value": "Now ask how many halvings from 5 grams would give 7 trillionths of a gram, the mass a torch loses in 10 minutes. The answer is roughly 39. Nobody can tear a sheet of paper 39 times. After about 10 tears the piece is smaller than a fingernail and cannot be torn again."
+},
+{
+"op": "set",
+"path": "activities.2.flow.2.parent",
+"value": "The actual ratio depends on the fuels: for real coal, which gives about 3 parts in 10 billion, it is nearer 2 crore, as the card on the ladder says. The gap is so big that coal in a power station is a poor match for nuclear fuel in weight."
+},
+{
+"op": "set",
+"path": "challenges.0.flow.0.parent",
+"value": "Rice grains are small. Keep them away from children under five."
+},
+{
+"op": "set",
+"path": "projects.0.flow.0.do",
+"value": "Lay the strip flat. Mark a line near the left end for 1750. Then mark a line every 5 centimetres, one for each 10 years, up to 1950. That gives 50 centimetres for each century, so the strip is 100 centimetres long. Label every fifth line. Leave room above each line to write."
+},
+{
+"op": "set",
+"path": "projects.0.setup.0.art",
+"value": "A long paper strip with years marked from the 1700s to 1950, each 5 centimetres for 10 years."
+},
+{
+"op": "set",
+"path": "roots.teachings.0.teaching",
+"value": "The opening invocation is read as saying that the ground of all things is whole, that the world arises from it, and that taking the world out of it leaves it whole."
+},
+{
+"op": "set",
+"path": "explanations.18.description",
+"value": "This lesson has treated mass and energy as two measures of one quantity. But one quantity of what? Science does not have a final answer. Energy is a number that stays the same through every change, and the physicist Richard Feynman wrote that physics has no knowledge of what energy is. We use the word 'matter' for things that have mass and take up room, and that word has no final definition either. There is a sharp puzzle here. Quantum physics says empty space itself should hold energy. By E = mc², that energy should have mass and pull on things. The simplest sums predict a pull so large that the universe would be nothing like what we see. It is not known why the real effect is so small. The word 'space' is used here in its working sense, and science has no final definition of space either."
+},
+{
+"op": "set",
+"path": "jokes.1",
+"value": {
+"j": "How much weight does the Sun lose in a second?",
+"a": "42 lakh tonnes, which on the Sun counts as a light snack."
+}
+},
+{
+"op": "set",
+"path": "playtest.verify",
+"value": [
+"Closed Jar Test: a torch of about 1 watt sending out 600 joules in 10 minutes, and 28 lakh years a gram, are rounded (program); not tried at home",
+"One gram: 9 followed by 13 zeros joules, about 2.5 crore units, about 20,000 homes for a year; tumbler of 200 mL heated 60 degrees gains about half a billionth of a gram (program)",
+"Snack of 100 kilocalories is about 4.7 billionths of a gram; a day's 2,000 kilocalories about 93 billionths (program)",
+"Landolt's tests 1893 to 1908 (sensitive to about one part in ten million); Lomonosov about 1756; Marie-Anne Paulze Lavoisier's part",
+"Einstein's 1905 paper (L and V); Planck 1907; von Laue 1911; Klein 1918; Stachel and Torretti 1982",
+"Kelvin's 1862 remark (paraphrased) and Darwin's 30 crore years and its removal",
+"Aston's atomic masses; Cockcroft and Walton's masses and 1932 result; the 2005 test to 4 parts in a crore",
+"The Sun's 3.8 followed by 26 zeros joules a second and 42 lakh tonnes (program)",
+"Meitner proposed for a Nobel Prize dozens of times; Noddack 1934; Meitner's reported words on the bomb; Hiroshima about 0.7 gram; Einstein's reported regret and Oppenheimer's remark (sensitive: stay plain)",
+"Kudankulam protests of 2011 and 2012, the 1974 test, thorium sands (sensitive: stay plain); M. V. Ramana's view (living: confirm)",
+"Higgs about 133 proton masses; CERN protons at about 7,000 times rest energy; Hasenohrl, De Pretto and Bartocci 1999",
+"Mileva Maric and John Stachel's assessment (sensitive); Heraclitus, Isha Upanishad and Bhagavad Gita chapter 2 (paraphrases); Tryon 1973",
+"Heidelberg 2020 rhenium atoms in a trap, weighed with an electron lifted to a higher level (agreed card): confirm the team and the year",
+"Real coal gives about 3 parts in 10 billion of its mass as heat (program from 3 crore joules a kilogram), so the fusion to coal ratio is nearer 2 crore than the 7 crore of the rounded ladder"
+]
+},
+{
+"op": "set",
+"path": "quiz.0",
+"value": {
+"t": "mcq",
+"p": "Einstein imagined a body sending out two equal flashes of light, one each way. Why two flashes?",
+"opts": [
+"So the body would glow brighter",
+"So the pushes of the flashes cancel and the body stays at rest",
+"So the light would be white"
+],
+"a": 1,
+"why": "One flash would push the body and mix its motion into the argument. Two equal flashes leave it at rest, so only its energy and mass are in question.",
+"outcome": 0
+}
+},
+{
+"op": "set",
+"path": "quiz.2",
+"value": {
+"t": "mcq",
+"p": "A leaf takes in sunlight and stores part of the energy in sugar. Apart from the carbon from the air, how does the mass of the leaf change?",
+"opts": [
+"It does not change",
+"It falls a tiny amount, because sunlight was absorbed",
+"It rises a tiny amount, equal to the mass of the energy stored"
+],
+"a": 2,
+"why": "Energy that comes in and stays adds its mass. The Sun, which sent it, is lighter by the same amount.",
+"outcome": 2
+}
+},
+{
+"op": "set",
+"path": "quiz.3",
+"value": {
+"t": "mcq",
+"p": "The Earth takes in sunlight and sends heat out into space, and the two nearly balance. What would happen to the Earth's mass if it took in more energy than it sent out?",
+"opts": [
+"It would fall",
+"It would rise by a tiny amount",
+"It would stay exactly the same"
+],
+"a": 1,
+"why": "Energy that stays adds its mass. Energy that leaves takes its mass with it. Here more stays than leaves.",
+"outcome": 2
+}
+},
+{
+"op": "set",
+"path": "quiz.4",
+"value": {
+"t": "mcq",
+"p": "A proton is much heavier than the three quarks inside it added together. Where does the extra mass come from?",
+"opts": [
+"From extra quarks hidden inside",
+"From a Higgs boson sitting inside the proton",
+"From the energy of the quarks' motion and of the forces between them"
+],
+"a": 2,
+"why": "Energy has mass. The motion and the forces inside a proton hold far more energy than the quarks' own rest energy.",
+"outcome": 3
+}
+},
+{
+"op": "set",
+"path": "quiz.5",
+"value": {
+"t": "mcq",
+"p": "A uranium nucleus and the neutron that hits it hold 236 protons and neutrons together. The nucleus splits in two. How many protons and neutrons are there afterwards?",
+"opts": [
+"236, the same number",
+"118, half as many",
+"None, because they turn into energy"
+],
+"a": 0,
+"why": "Every piece is still there. The pieces together are lighter, because the binding energy that left carried its mass.",
+"outcome": 3
+}
+},
+{
+"op": "set",
+"path": "quiz.6",
+"value": {
+"t": "mcq",
+"p": "Aston found that four hydrogens weigh more than one helium. What guess did Eddington make about the Sun?",
+"opts": [
+"The Sun is a lump of burning coal",
+"The Sun may be building helium from hydrogen, and the missing mass leaves as energy",
+"The Sun is shrinking under its own weight"
+],
+"a": 1,
+"why": "The mass difference, multiplied by c squared, gave enough energy to keep the Sun shining for hundreds of crores of years.",
+"outcome": 4
+}
+},
+{
+"op": "set",
+"path": "quiz.7",
+"value": {
+"t": "mcq",
+"p": "The sunlight that strikes the whole Earth carries energy equal to about 2 kilograms of mass every second. About how much mass is that in one day of 86,400 seconds?",
+"opts": [
+"About 1.7 lakh kilograms",
+"About 2 kilograms",
+"About 86 kilograms"
+],
+"a": 0,
+"why": "2 times 86,400 is 172,800 kilograms, which is about 1.7 lakh. A small share of the Sun's loss lands on the Earth, and the Earth sends heat back out.",
+"outcome": 4
+}
+},
+{
+"op": "set",
+"path": "quiz.8",
+"value": {
+"t": "mcq",
+"p": "In the Closed Jar Test, the scale showed no change while the torch shone. What is the best conclusion?",
+"opts": [
+"Light has no mass",
+"The rule is wrong",
+"The change is too small for the scale, so this test cannot decide"
+],
+"a": 2,
+"why": "The sum says the change is about 7 trillionths of a gram, far below the smallest step of a kitchen scale. A test that cannot see the effect cannot rule it out.",
+"outcome": 5
+}
+},
+{
+"op": "set",
+"path": "quiz.9",
+"value": {
+"t": "mcq",
+"p": "Every test of E = mc² has agreed with it. Why do physicists keep making finer tests?",
+"opts": [
+"A finer test could still find a small departure, so agreement is only as good as the test",
+"Earlier tests were faked",
+"The equation changes from year to year"
+],
+"a": 0,
+"why": "A rule is trusted to the accuracy of its tests. A finer test either holds it to a higher accuracy or finds where it fails.",
+"outcome": 5
+}
+},
+{
+"op": "set",
+"path": "quiz.10",
+"value": {
+"t": "mcq",
+"p": "Earlier workers found that electric energy, light or heat adds mass. What did Einstein add in 1905?",
+"opts": [
+"A formula for heat alone",
+"An argument that every kind of energy has mass",
+"A new kind of balance"
+],
+"a": 1,
+"why": "His argument started from relativity and did not depend on the kind of energy. That general claim is the one that has been tested.",
+"outcome": 6
+}
+},
+{
+"op": "set",
+"path": "quiz.11",
+"value": {
+"t": "mcq",
+"p": "Since 2019 the kilogram has been defined by fixing a constant of nature instead of by a metal cylinder. Why is that better?",
+"opts": [
+"A constant is easier to carry about",
+"The cylinder was too heavy to move",
+"A constant of nature cannot wear away or gather dirt, so anyone can use it"
+],
+"a": 2,
+"why": "A cylinder can lose atoms or gain dirt. A constant is the same everywhere and for everyone.",
+"outcome": 1
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.3",
+"value": {
+"t": "count",
+"p": "A 100 gram apple has a rest energy of 9 followed by 15 zeros joules. One unit of electricity is 36 lakh joules. About how many crore units is that?",
+"a": "250",
+"why": "9 followed by 15 zeros divided by 3.6 million is 2.5 billion units, which is 250 crore.",
+"outcome": 1
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.6",
+"value": {
+"t": "mcq",
+"p": "At a collider, heavy new particles appear that were not inside the protons. Where does their mass come from?",
+"opts": [
+"From the protons being cut in pieces",
+"From energy of the new particles' own making",
+"From the energy of motion of the colliding protons"
+],
+"a": 2,
+"why": "If energy leaving a body lowers its mass, energy gathered in one place can show up as mass. The protons carry huge energy of motion.",
+"outcome": 3
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.9",
+"value": {
+"t": "truefalse",
+"p": "Light has no mass, yet it can push on what it hits.",
+"a": true,
+"why": "True. Light has energy and momentum. A thin sail in space has been pushed by sunlight alone.",
+"outcome": 6
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.10",
+"value": {
+"t": "draw",
+"p": "Draw a leaf in sunlight. Show where the energy goes and what happens to the mass of the leaf and the mass of the Sun.",
+"a": "Arrows of light going into the leaf, some energy stored in sugar and the rest leaving as heat. A note that the leaf's mass rises a tiny amount and the Sun's mass falls.",
+"why": "Energy that stays adds its mass, and energy that leaves takes its mass along.",
+"outcome": 2
+}
+},
+{
+"op": "set",
+"path": "worksheets.1.items.10",
+"value": {
+"t": "write",
+"p": "A friend says fusion gives out only 7 parts in a thousand of the fuel's mass, so it is a small thing. Reply.",
+"lines": 2,
+"a": "A thousand parts is a great deal of energy. A kilogram of fusion fuel gives about 2 crore times the energy of a kilogram of coal, because the share is millions of times larger than in burning.",
+"why": "A good answer compares the shares and not only the size of the number.",
+"outcome": 4
+}
+},
+{
+"op": "set",
+"path": "worksheets.1.items.11",
+"value": {
+"t": "count",
+"p": "A torch gives out 1 joule every second. How many joules does it give out in one hour?",
+"a": "3600",
+"why": "One hour is 3,600 seconds, so 3,600 joules. That is still only about 4 trillionths of a gram.",
+"outcome": 1
+}
+}
+]
+}

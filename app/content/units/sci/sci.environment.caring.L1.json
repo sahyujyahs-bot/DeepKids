@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card says what the word environment means.",
-   "art": "A cut-away picture of a city building with a family inside, a neem tree outside with a squirrel, a crow on the roof, rain falling and a drain at the bottom."
+   "art": "A cut-away picture of a city building with a family inside, a neem tree outside with a squirrel, a crow on the roof, rain falling and a drain at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Why there is litter around us",
@@ -78,7 +79,8 @@
     "A bin by the lane in Indore is full by morning, so the extra rubbish piles up beside it, and a crow pulls a bag open."
    ],
    "perspectives": [],
-   "art": "A lane with a full bin, a dropped wrapper, a crow tearing a bag open, and a sweeper with a broom clearing it all."
+   "art": "A lane with a full bin, a dropped wrapper, a crow tearing a bag open, and a sweeper with a broom clearing it all.",
+   "tier": "req"
   },
   {
    "concept": "Litter does not stay where it is dropped",
@@ -92,7 +94,8 @@
    ],
    "perspectives": [],
    "context": "This card explains what we saw in the Bathroom Rain Test: where rain and wind take litter.",
-   "art": "A wrapper's path drawn as a dotted line: from a hand on a road, along a rainy gutter, into a drain, and out to a river with a fish."
+   "art": "A wrapper's path drawn as a dotted line: from a hand on a road, along a rainy gutter, into a drain, and out to a river with a fish.",
+   "tier": "rec"
   },
   {
    "concept": "How litter hurts living beings and drains",
@@ -106,7 +109,8 @@
    ],
    "perspectives": [],
    "context": "This card explains why litter matters: who it can hurt.",
-   "art": "Three small pictures: a cow sniffing a plastic bag, a drain grill covered in wrappers with water pooling above it, and an old cup holding rainwater."
+   "art": "Three small pictures: a cow sniffing a plastic bag, a drain grill covered in wrappers with water pooling above it, and an old cup holding rainwater.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and small animals near us feel and choose",
@@ -129,7 +133,8 @@
     }
    ],
    "context": "This card is about the plants and small animals who share our home.",
-   "art": "A drooping tulsi plant next to a lifted one after watering, a line of ants walking to a few grains of sugar, and a crow with an open beak in the shade."
+   "art": "A drooping tulsi plant next to a lifted one after watering, a line of ants walking to a few grains of sugar, and a crow with an open beak in the shade.",
+   "tier": "rec"
   },
   {
    "concept": "Planting trees and looking after plants",
@@ -147,7 +152,8 @@
      "explanation": "In 1973, village women in the hills of Uttarakhand hugged trees to stop them being cut down. They knew their forest gave them water, fuel and fodder. Many people now say they showed the world how to care for trees."
     }
    ],
-   "art": "A child watering a small mango sapling at the edge of a school yard, with a big neem tree behind it giving shade, a crow in its branches and arrows of fresh air coming from the leaves."
+   "art": "A child watering a small mango sapling at the edge of a school yard, with a big neem tree behind it giving shade, a crow in its branches and arrows of fresh air coming from the leaves.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -250,7 +256,7 @@
   ],
   "art": [
    "A small boy on a city balcony holding up a red toffee wrapper while the wind lifts it away, his sister and grandmother watching.",
-   "A lane flooded with brown rainwater up to the first step of a yellow building.",
+   "A narrow lane flooded with brown rainwater up to the first step of a yellow building, doors closed, ripples on the water, one floating plastic bottle and a grey rainy sky.",
    "A woman in a green coat clearing a mat of wrappers and plastic bags from a drain grill with a long rake, while water rushes in.",
    "A grandmother putting rice on a banana leaf for a brown cow, holding a plastic bag in her other hand.",
    "A girl pouring a mug of water on a bathroom floor while her brother watches a wrapper slide towards the drain and a pebble stay still.",
@@ -271,15 +277,27 @@
      "items": [
       {
        "f": "Toffee wrapper",
-       "b": "Wind: flies far. Rain: floats away to the drain."
+       "b": "Wind: flies far. Rain: floats away to the drain.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thin plastic bag",
-       "b": "Wind: flies and catches on trees. Rain: floats far."
+       "b": "Wind: flies and catches on trees. Rain: floats far.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Paper cup",
-       "b": "Wind: tumbles along the ground. Rain: floats a little way, then goes soggy and stays."
+       "b": "Wind: tumbles along the ground. Rain: floats a little way, then goes soggy and stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chips packet",
@@ -287,27 +305,51 @@
       },
       {
        "f": "Dry leaf",
-       "b": "Wind: flies. Rain: floats a little way."
+       "b": "Wind: flies. Rain: floats a little way.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Scrap of newspaper",
-       "b": "Wind: flies. Rain: goes soggy and sticks down, so it stays."
+       "b": "Wind: flies. Rain: goes soggy and sticks down, so it stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pebble",
-       "b": "Wind: stays. Rain: stays."
+       "b": "Wind: stays. Rain: stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Banana peel",
-       "b": "Wind: stays. Rain: stays, or slides a tiny bit."
+       "b": "Wind: stays. Rain: stays, or slides a tiny bit.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steel spoon",
-       "b": "Wind: stays. Rain: stays."
+       "b": "Wind: stays. Rain: stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut shell",
-       "b": "Wind: stays. Rain: stays."
+       "b": "Wind: stays. Rain: stays.",
+       "img": {
+        "src": "media/cards/caring-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -699,7 +741,8 @@
      "say": "Litter goes in a bin, where the rain cannot carry it. Wet waste is food and peel that rots. Dry waste is things like paper and plastic. Which bin does the peel go in? Which bin for the wrapper?",
      "kid": "Put each thing in the right bin: wet waste or dry waste."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bathroom Rain Test: where does water carry litter?\": bathroom floor with a drain, water in a mug, clean toffee wrapper or chips packet, piece of a thin plastic bag, two scraps of newspaper, piece of banana peel or any vegetable peel, pebble. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -884,7 +927,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sugar Test: do ants find food left out?\": pinch of sugar on a small square of paper, place where you have seen ants, cloth dipped in soapy water and squeezed out, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -981,7 +1025,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean Corner: make one place better\": phone or camera, wet waste and dry waste bins, broom and a dustpan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1052,7 +1097,8 @@
      "think": "Why does the pot have a hole at the bottom?",
      "parent": "The hole lets extra water run out, so the soil does not stay full of water and the roots can breathe. If you watered a drooping plant, the leaves usually stand up again by the evening. If the soil was damp and you did not water, nothing changes, because the plant already had enough water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Finger Test: does our plant need water? (if you have a potted plant)\": potted plant, small mug or a bottle of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1138,7 +1184,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kind Hands: moving a small visitor outside\": clear cup or a small glass, postcard or a piece of stiff paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1206,7 +1253,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bag in Hand: a trip to the shop with a cloth bag\": cloth bag, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1300,7 +1348,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pocket Bin: a week of keeping our litter with us\": old envelope or a small paper bag, pen, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1380,7 +1429,8 @@
      ]
     }
    ],
-   "safety": "A grown-up does the cutting: plastic bottles and tins have sharp edges. A grown-up also switches the fan on and off, and fingers stay away from the blades."
+   "safety": "A grown-up does the cutting: plastic bottles and tins have sharp edges. A grown-up also switches the fan on and off, and fingers stay away from the blades.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Beat the Fan: a bin that keeps its litter in\": old box, lid, clothes pegs, wrapper and a piece of plastic bag, table fan or a folded newspaper fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [],

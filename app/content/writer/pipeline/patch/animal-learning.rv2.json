@@ -1,0 +1,15 @@
+{
+ "unit": "sci.animal-behaviour.animal-learning.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify.3",
+   "value": "New in the rewrite, written from memory: Imo and potato washing on Koshima from 1953 (Kawai 1965) and Galef's doubt (1990 or 1992); Aplin and colleagues' great tit puzzle boxes near Oxford (Nature 2015, online 2014), two trained birds per area, the local way still used a year later, immigrant birds switching; Sherry and Galef 1984 chickadees; blue tits first seen opening bottles in 1921; Skinner 1948: six of eight pigeons; Bird and Emery tested four rooks; Jelbert: children pass a U-tube style test only at about seven or eight (softened to 'tend to'); octopus carried shells up to 20 metres and two-thirds of nerve cells are in the arms; Kandula is a male, stood with front feet on a cube after several sessions, and earlier elephant tests used sticks; Clever Hans shown in public from 1904, Pfungst's tests 1907; Köhler on Tenerife from 1913; Tolman's group three matched group one by day 12; Vieira de Castro: cortisol in saliva and the slower approach to an uncertain bowl."
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Sonnet review 12 Dec 2026: Aplin and colleagues is dated 2015 in the text (Nature 518, online December 2014). Softened: Kandula fetching the cube, 'twice as hard' for the dopamine rats, the child and the U-tube. The Crow's Tube pebbles must be about 8 cubic cm each; marbles of 1.6 cm are too small for 20 objects to raise the water 3 cm. The Sometimes-Star Test needs about 40 stars when the backup (30 taps) is used."
+  }
+ ]
+}

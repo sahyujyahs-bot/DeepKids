@@ -3,12 +3,12 @@
  "title": "Chemical bonds: how atoms hold on to each other",
  "level": 3,
  "summary": {
-  "text": "Boiling water turns it into steam, but it is still water. What can break water into two different gases? In this lesson you will split water with a pencil and a battery, build models of molecules from chana and toothpicks, and play an atom card game.",
+  "text": "Water can boil into steam and come back as water, so heat does not change what water is made of. A battery can split it into two gases, hydrogen and oxygen. This lesson is about the bonds that hold atoms together in molecules, and how breaking and making bonds gives new substances. You will see this with a pencil and a battery, with melting wax and browning sugar, and with models of molecules.",
   "art": "A glass of water with two pencils standing in it, wires going to a small battery, and streams of tiny bubbles rising from both pencil tips."
  },
  "intro": {
   "hook": "Next time someone cooks rice or boils milk, look under the lid. It is covered in drops. Touch one. It is plain water. The water went up as steam and came back as water.",
-  "text": "So heating moves water around, but it does not change water into something else. Is water a single, simple stuff that can never be broken? People thought so for over two thousand years. In this lesson you will split water yourself, with a pencil and a battery, and find out what it is made of.",
+  "text": "So heating moves water around, but it does not change water into something else. Is water a single, simple stuff that can never be broken? People thought so for over two thousand years.",
   "art": "A steel lid held up over a pot of rice, with drops of water hanging on its underside and a child's finger touching one."
  },
  "outcomes": [
@@ -48,7 +48,7 @@
   {
    "term": "Molecule",
    "meaning": "A group of atoms held together by bonds. It is the smallest piece of a substance like water or sugar.",
-   "example": "A water molecule is one oxygen atom with two hydrogen atoms held on to it.",
+   "example": "A water molecule is one oxygen atom with two hydrogen atoms held on to it. It is written H2O.",
    "art": "A big red ball with two small white balls stuck on, like a head with two ears."
   },
   {
@@ -60,31 +60,31 @@
   {
    "term": "Hydrogen",
    "meaning": "The lightest element. A hydrogen atom usually makes one bond. Hydrogen gas burns easily.",
-   "example": "In the experiment Split Water with a Pencil and a Battery, the bubbles at the pencil joined to the minus side of the battery are hydrogen.",
+   "example": "In the experiment Split Water with a Pencil and a Battery, the bubbles at the pencil joined to the minus side of the battery are hydrogen. Hydrogen gas is written H2.",
    "art": "A tiny white ball with one short stick, like a hand, held out."
   },
   {
    "term": "Oxygen",
    "meaning": "An element. The oxygen gas in air is what we breathe in. An oxygen atom usually makes two bonds.",
-   "example": "Air has oxygen molecules, each made of two oxygen atoms held together.",
+   "example": "Air has oxygen molecules, O2, each made of two oxygen atoms held together.",
    "art": "Two red balls held together by two short sticks."
   },
   {
    "term": "Carbon",
    "meaning": "An element. A carbon atom usually makes four bonds. Diamond and pencil lead are both pure carbon.",
-   "example": "Carbon is in sugar, in wood, in rice and in every living thing.",
+   "example": "Carbon is in sugar, in wood, in rice and in every living thing. Methane, CH4, is one carbon atom holding four hydrogen atoms.",
    "art": "A black ball with four short sticks pointing out, like a jack."
   },
   {
    "term": "Electrolysis",
    "meaning": "Splitting a substance using electricity. Electro means electricity, and lysis means splitting.",
-   "example": "A 9-volt battery and two pencils split water into hydrogen and oxygen.",
+   "example": "A 9-volt battery and two pencils split water into hydrogen and oxygen: 2 H2O → 2 H2 + O2.",
    "art": "A battery joined by wires to two pencils standing in a glass, with bubbles at the tips."
   },
   {
    "term": "Chemical change",
-   "meaning": "A change where atoms let go of their partners and make new bonds, so a new substance is made. It is often hard to undo.",
-   "example": "Sugar heated on a spoon turns into brown caramel, which does not turn back into white sugar.",
+   "meaning": "A change where atoms let go of the atoms they were bonded to and make new bonds, so a new substance is made. It is often hard to undo.",
+   "example": "Sugar heated on a spoon turns into brown caramel, which does not turn back into white sugar. Methane burning is another: CH4 + 2 O2 → CO2 + 2 H2O.",
    "art": "A steel spoon with white sugar on one side and brown caramel on the other, with an arrow between."
   },
   {
@@ -98,6 +98,30 @@
    "meaning": "A soft, grey form of carbon. Its atoms are held in flat sheets that slide over each other. Pencil lead is graphite mixed with clay.",
    "example": "When you write, sheets of graphite slide off the pencil and stay on the paper.",
    "art": "A pencil tip on paper, with a zoomed circle showing flat sheets of carbon rings sliding off."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
+   "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
+   "art": "An oxygen atom on notebook paper: a small centre with two rings around it. The inner ring carries 2 dots and the outer ring carries 6 dots. Label the rings: 2 and 6."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
+   "example": "Sodium has 1 valence electron and chlorine has 7.",
+   "art": "An atom with a small centre and two rings. All the dots on the outer ring are coloured bright orange, and the dots on the inner ring are left plain grey. Label: valence electrons."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it has an electric charge. Losing electrons makes a plus ion. Gaining electrons makes a minus ion.",
+   "example": "A sodium atom that gives away one electron becomes a sodium ion, Na+, with a plus charge.",
+   "art": "Two round balls side by side on notebook paper. On the left a small ball marked Na with a plus sign beside it. On the right a larger ball marked Cl with a minus sign beside it."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle with a plus electric charge, in the centre of every atom. An atom has as many electrons as protons.",
+   "example": "Hydrogen has 1 proton and 1 electron. Oxygen has 8 of each.",
+   "art": "A hydrogen-style atom picture: a small centre with plus signs inside, one plus for each proton. The same number of small dots lie on rings around it, drawn as minus signs. Label: plus inside, minus outside."
   }
  ],
  "explanations": [
@@ -106,97 +130,1448 @@
    "status": "defined",
    "context": "This card says what holds atoms together. In the experiment Split Water with a Pencil and a Battery, the battery had to work to pull water's atoms apart.",
    "definition": "A chemical bond is the way two atoms hold on to each other. It is made by electrons, which are attracted by both atoms at once.",
-   "description": "Every atom has a centre with a positive electric charge, and electrons around it with a negative charge. Opposite charges attract. When two atoms come close, some of their electrons are attracted by both centres at once. So the two atoms stay together. Nothing like glue or hooks is involved. The holding is the electric force.",
+   "description": "A chemical bond is the way two atoms hold on to each other. Every atom has a centre with a positive electric charge, and electrons around it with a negative charge. Opposite charges attract. When two atoms come close, some of their electrons are attracted by both centres at once. So the two atoms stay together. Nothing like glue or hooks is involved. The holding is the electric force. Two hydrogen atoms and one oxygen atom bond like this: 2 H + O → H2O. In words, three separate atoms join into one water molecule.",
    "examples": [
     "In a water molecule, the oxygen atom shares a pair of electrons with each hydrogen atom. Those two shared pairs are the two bonds.",
-    "The oxygen you breathe is two oxygen atoms bonded together. They stay paired as they float in the air."
+    "The oxygen you breathe is two oxygen atoms bonded together: O + O → O2. They stay paired as they float in the air."
    ],
    "perspectives": [],
-   "art": "Two atoms close together, each with a plus sign in the centre, and a pair of small dots between them, with arrows from both centres to the dots."
+   "art": "Two atoms close together, each with a plus sign in the centre, and a pair of small dots between them, with arrows from both centres to the dots.",
+   "tier": "req",
+   "more": [
+    "Before bonds, we need to know where the electrons sit. An atom has a centre with protons, which have a plus charge. It has the same number of electrons, which have a minus charge. Hydrogen has 1 proton, so it has 1 electron. Oxygen has 8 protons, so it has 8 electrons.",
+    "Electrons sit in layers called shells. The first shell holds 2 electrons. The next shell holds 8. Fill the first shell, then put the rest in the next one.",
+    {
+     "type": "atom",
+     "title": "Hydrogen and oxygen, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. There is room for 1 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. There is room for 2 more."
+      }
+     ]
+    },
+    "The outer electrons are the ones that meet other atoms. A bond forms when two atoms both attract the same electrons. Here is how three separate atoms become one water molecule.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H + O → H2O",
+       "say": "Two hydrogen atoms and one oxygen atom join. The oxygen shares one pair of electrons with each hydrogen, so there are two bonds.",
+       "pic": [
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Two oxygen atoms can bond too. They share two pairs of electrons between them.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "O + O → O2",
+       "say": "Two oxygen atoms join and share two pairs of electrons. The two atoms together are one oxygen molecule.",
+       "pic": [
+        {
+         "el": "O",
+         "z": 8
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Molecules: atoms held in a group",
+   "concept": "Molecules: atoms in a group",
    "status": "defined",
    "context": "This card is about the small groups of atoms that make up water, air and sugar.",
    "definition": "A molecule is a group of atoms held together by bonds. It is the smallest piece of a substance like water.",
-   "description": "Scientists write a molecule with letters and small numbers. H stands for hydrogen, O for oxygen, C for carbon and N for nitrogen. H2O means two hydrogen atoms and one oxygen atom. So one drop of water is a huge crowd of H2O molecules. Each molecule is the same, wherever the water came from.",
+   "description": "A molecule is a group of atoms held together by bonds. It is the smallest piece of a substance like water. Scientists write a molecule with letters and small numbers. H stands for hydrogen, O for oxygen, C for carbon and N for nitrogen. H2O means two hydrogen atoms and one oxygen atom. So one drop of water is a huge crowd of H2O molecules. Each molecule is the same, wherever the water came from. Burning methane shows molecules being rebuilt: CH4 + 2 O2 → CO2 + 2 H2O. One methane and two oxygen molecules turn into one carbon dioxide and two water molecules.",
    "examples": [
     "Water is written H2O. One water molecule has 3 atoms: two hydrogen and one oxygen.",
     "Carbon dioxide, the gas you breathe out, is written CO2. One molecule has 3 atoms: one carbon and two oxygen.",
     "Table sugar is written C12H22O11. One sugar molecule has 45 atoms: 12 carbon, 22 hydrogen and 11 oxygen."
    ],
    "perspectives": [],
-   "art": "Three molecule models in a row: a water molecule, a carbon dioxide molecule in a straight line, and a big sugar molecule with many balls."
+   "art": "Three molecule models in a row: a water molecule, a carbon dioxide molecule in a straight line, and a big sugar molecule with many balls.",
+   "tier": "req",
+   "more": [
+    "Here are the molecules named on this card, drawn as atoms with their shared pairs of electrons. Each stick is one shared pair.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "One oxygen atom shares a pair of electrons with each of two hydrogen atoms. That is 3 atoms and 2 bonds."
+    },
+    {
+     "type": "molecule",
+     "title": "A carbon dioxide molecule",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "One carbon atom shares two pairs of electrons with each oxygen atom. That is 3 atoms in a straight line."
+    },
+    "A sugar molecule has 45 atoms, too many to draw here. It is built the same way: every bond is a shared pair of electrons. Now see how burning methane rebuilds molecules.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "One methane and two oxygen molecules turn into one carbon dioxide and two water molecules. There is 1 carbon, 4 hydrogen and 4 oxygen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Each kind of atom has a set number of bonds",
+   "concept": "Bonds are like hands",
    "status": "defined",
    "context": "This card explains why water is H2O, and not HO or H3O.",
    "definition": "Each kind of atom usually makes the same number of bonds. Hydrogen makes 1, oxygen makes 2, nitrogen makes 3 and carbon makes 4.",
-   "description": "Think of bonds as hands. Hydrogen has one hand, oxygen two, nitrogen three and carbon four. In a molecule, every hand is held by another atom's hand. Oxygen has two hands, so it holds two hydrogens. That makes H2O. Sometimes two atoms hold each other with two hands, or even three. This is called a double or triple bond.",
+   "description": "Each kind of atom usually makes the same number of bonds. Think of bonds as hands. Hydrogen has one hand, oxygen two, nitrogen three and carbon four. In a molecule, every hand is held by another atom's hand. Oxygen has two hands, so it holds two hydrogens. That makes H2O, and not HO or H3O. Carbon has four hands, so it holds four hydrogens: C + 2 H2 → CH4. In words, one carbon and four hydrogen atoms make methane. Sometimes two atoms hold each other with two hands, or even three. This is called a double or triple bond.",
    "examples": [
     "Methane is the main gas in biogas and in piped cooking gas. One carbon atom holds four hydrogen atoms, so methane is written CH4.",
     "In carbon dioxide, one carbon atom holds each oxygen atom with two hands. That uses all four of the carbon's hands.",
-    "Most of the air is nitrogen gas. Two nitrogen atoms hold each other with all three of their hands."
+    "Most of the air is nitrogen gas, N2. Two nitrogen atoms hold each other with all three of their hands."
    ],
    "perspectives": [],
-   "art": "Four balls with sticks for hands: white hydrogen with 1, red oxygen with 2, blue nitrogen with 3, black carbon with 4."
+   "art": "Four balls with sticks for hands: white hydrogen with 1, red oxygen with 2, blue nitrogen with 3, black carbon with 4.",
+   "tier": "req",
+   "more": [
+    "The number of hands comes from the outer electrons. An atom shares electrons until its outer shell is full. Hydrogen needs 1 more, oxygen needs 2, nitrogen needs 3 and carbon needs 4. Each shared pair is one bond.",
+    {
+     "type": "atom",
+     "title": "Four atoms, and how many electrons each one needs",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron. It needs 1 more, so it makes 1 bond."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 and 6. It needs 2 more, so it makes 2 bonds."
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2 and 5. It needs 3 more, so it makes 3 bonds."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 and 4. It needs 4 more, so it makes 4 bonds."
+      }
+     ]
+    },
+    "Carbon has four hands, so it holds four hydrogens. Each hydrogen has one hand.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + 2 H2 → CH4",
+       "say": "One carbon atom and two hydrogen molecules make one methane molecule. There is 1 carbon and 4 hydrogen on each side.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "A methane molecule",
+     "formula": "CH4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": -0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.8,
+       "y": -0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": 0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.8,
+       "y": 0.8
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ],
+     "say": "Carbon shares one pair with each of four hydrogens. All four of its hands are held."
+    },
+    "Double and triple bonds share more than one pair between the same two atoms.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide, with double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon holds each oxygen with two shared pairs. That uses all four of carbon's hands."
+    },
+    {
+     "type": "molecule",
+     "title": "Nitrogen gas, with a triple bond",
+     "formula": "N2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Two nitrogen atoms share three pairs of electrons. Each uses all three of its hands."
+    }
+   ]
   },
   {
-   "concept": "Two kinds of holding: inside a molecule and between molecules",
+   "concept": "Inside and between molecules",
    "status": "defined",
    "context": "This card explains the main result of the water-splitting test: why boiling cannot split water, but a battery can.",
    "definition": "Bonds hold the atoms inside a molecule together very strongly. Molecules also pull on each other, but much more weakly.",
-   "description": "When ice melts, or water boils, the weak pulls between molecules give way. The molecules move further apart, but each one is still a whole H2O molecule. That is why steam drips back from a lid as water. Splitting the molecule itself means breaking the strong bonds inside it. That takes several times more energy than boiling the same water away. In the water-splitting test, the battery gave that energy, a little at a time.",
+   "description": "Bonds hold the atoms inside a molecule together very strongly. Molecules also pull on each other, but much more weakly. When ice melts, or water boils, the weak pulls between molecules give way: H2O (liquid) → H2O (steam). The molecules move further apart, but each one is still a whole H2O molecule. That is why steam drips back from a lid as water. Splitting the molecule itself means breaking the strong bonds inside it: 2 H2O → 2 H2 + O2. This turns water into two different gases, hydrogen and oxygen. That takes several times more energy than boiling the same water away. In the water-splitting test, the battery gave that energy, a little at a time.",
    "examples": [
     "Ice, water and steam are all H2O molecules. Only the spacing and the movement of the molecules change.",
-    "Sugar dissolving in water: the sugar molecules move apart among the water molecules, but each sugar molecule stays whole."
+    "Sugar dissolving in water: the sugar molecules move apart among the water molecules, but each sugar molecule stays whole. C12H22O11 (solid) → C12H22O11 (dissolved) shows that nothing new is made."
    ],
    "perspectives": [],
-   "art": "Three boxes: ice with molecules packed in a pattern, water with them close but jumbled, steam with them far apart. Each molecule is a red ball with two white balls."
+   "art": "Three boxes: ice with molecules packed in a pattern, water with them close but jumbled, steam with them far apart. Each molecule is a red ball with two white balls.",
+   "tier": "rec",
+   "more": [
+    "Both changes can be drawn. Melting and boiling only move whole molecules apart. The bonds inside each molecule stay.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O (liquid) → H2O (steam)",
+       "say": "The same water molecule is on both sides. Only the spacing and the movement change. No bond breaks.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "Two water molecules break their bonds. The atoms join in new ways as two hydrogen molecules and one oxygen molecule. There are 4 hydrogen and 2 oxygen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Sugar dissolving is the same as melting: each sugar molecule has 45 atoms, too many to draw, and it stays whole."
+   ]
   },
   {
-   "concept": "Breaking and making bonds makes new substances",
+   "concept": "Breaking and making bonds",
    "status": "defined",
    "context": "This card is about cooking, burning and rusting, and what happens to bonds in them.",
    "definition": "In a chemical change, atoms let go of some partners and make bonds with new ones. The atoms are all still there, but they now form new substances.",
-   "description": "No atom is made or destroyed in a chemical change. The same atoms are just joined in a new way. Breaking bonds takes in energy. Making new bonds gives energy out. A gas flame is hot because the gas's atoms make new, strong bonds with oxygen from the air. The new molecules are carbon dioxide and water.",
+   "description": "In a chemical change, atoms let go of some of the atoms they were bonded to and make bonds with new ones. The atoms are all still there, but they now form new substances. No atom is made or destroyed in a chemical change. The same atoms are just joined in a new way. Breaking bonds takes in energy. Making new bonds gives energy out. A gas flame is hot because the gas's atoms make new, strong bonds with oxygen from the air: CH4 + 2 O2 → CO2 + 2 H2O. In words, methane and oxygen become carbon dioxide and water, and heat is given out. The new molecules are carbon dioxide and water.",
    "examples": [
     "Sugar heated on a spoon breaks down and forms brown caramel. Some of its hydrogen and oxygen atoms leave as steam.",
-    "An iron gate rusts: iron atoms bond with oxygen, with help from water, and make brown rust.",
+    "An iron gate rusts: iron atoms bond with oxygen, with help from water, and make brown rust. 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3 is the simplest way to write it; real rust is a mix of iron oxides and water.",
     "A dosa turns golden brown on the tava, as molecules in the batter break and join in new ways."
    ],
    "perspectives": [],
-   "art": "A pan with a golden dosa, a rusty balcony grill and a blue gas flame, each with a small circle showing atoms joined in new pairs."
+   "art": "A pan with a golden dosa, a rusty balcony grill and a blue gas flame, each with a small circle showing atoms joined in new pairs.",
+   "tier": "rec",
+   "more": [
+    "In a chemical change, bonds break and new bonds form, and every atom is still there. Count the atoms on each side of the gas flame.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "The methane bonds and the oxygen bonds break. The carbon makes two bonds with each of two oxygens, and the hydrogens bond with the other oxygens. Heat is given out. There is 1 carbon, 4 hydrogen and 4 oxygen on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": -0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.8,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Iron is element 26, with more electrons than we draw here. So rusting is shown as a plain equation.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Four iron atoms, three oxygen molecules and six water molecules make four rust units. There is 4 iron, 12 oxygen and 12 hydrogen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Same atoms, different bonds: pencil lead and diamond",
+   "concept": "Pencil lead and diamond",
    "status": "defined",
    "context": "This card shows that how atoms are bonded matters as much as which atoms they are.",
    "definition": "Graphite and diamond are both made only of carbon atoms. They are different because their atoms are bonded in different patterns.",
-   "description": "In diamond, every carbon atom holds four others in every direction, so the whole crystal is one strong frame. Diamond is the hardest natural material. In graphite, each carbon atom holds three others in a flat sheet. The sheets lie on top of each other and hold on only weakly. So they slide apart easily, and leave a grey mark on paper.",
+   "description": "Graphite and diamond are both made only of carbon atoms. They are different because their atoms are bonded in different patterns. In diamond, every carbon atom holds four others in every direction, so the whole crystal is one strong frame. Diamond is the hardest natural material. In graphite, each carbon atom holds three others in a flat sheet. The sheets lie on top of each other and hold on only weakly. So they slide apart easily, and leave a grey mark on paper. Both burn to the same gas: C + O2 → CO2. This shows that both are the same atoms, carbon.",
    "examples": [
     "A pencil leaves a mark because sheets of graphite slide off onto the paper.",
     "Diamond-tipped tools cut glass and stone, because no natural material is harder."
    ],
    "perspectives": [],
-   "art": "Left: a diamond with a zoomed view of a 3D frame of carbon atoms. Right: a pencil with a zoomed view of flat sheets stacked like pages."
+   "art": "Left: a diamond with a zoomed view of a 3D frame of carbon atoms. Right: a pencil with a zoomed view of flat sheets stacked like pages.",
+   "tier": "rec",
+   "more": [
+    "Carbon has 6 electrons: 2 in the first shell and 4 in the second. Diamond and graphite are both made of this same atom.",
+    {
+     "type": "atom",
+     "title": "A carbon atom",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 and 4. It shares its 4 outer electrons, so it makes 4 bonds."
+      }
+     ]
+    },
+    "Both burn to the same gas, because the atoms are the same carbon.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom joins an oxygen molecule and makes one carbon dioxide. There is 1 carbon and 2 oxygen on each side.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Why some water carries electricity",
+   "concept": "Water that carries electricity",
    "status": "defined",
    "context": "This card explains the experiment Plain, Sugar or Soda Water: why soda water made many bubbles but sugar water made very few.",
    "definition": "Water carries the battery's electricity well only when it has charged particles dissolved in it.",
-   "description": "Cooking soda and salt are not made of molecules. They are made of particles with electric charges, held together by their opposite charges. In water, these charged particles move apart and can drift towards the battery's wires. That carries the electricity across. Sugar dissolves as whole molecules with no charge. So sugar water carries almost no electricity, and very little water splits.",
+   "description": "Water carries the battery's electricity well only when it has charged particles dissolved in it. Cooking soda and salt are not made of molecules. They are made of particles with electric charges, held together by their opposite charges. In water, these charged particles move apart: NaCl → Na+ + Cl−. They can drift towards the battery's wires. That carries the electricity across. Sugar dissolves as whole molecules with no charge. So sugar water carries almost no electricity, and very little water splits.",
    "examples": [
     "Soda water makes many bubbles in the water-splitting test. Salt water does too, but it also makes a little chlorine gas, so we do not use it at home.",
     "Pure water, and sugar water, make very few bubbles with a 9-volt battery."
    ],
    "perspectives": [],
-   "art": "Two glasses: one with plus and minus dots drifting towards two pencils and many bubbles, one with plain sugar molecules and almost no bubbles."
+   "art": "Two glasses: one with plus and minus dots drifting towards two pencils and many bubbles, one with plain sugar molecules and almost no bubbles.",
+   "tier": "rec",
+   "more": [
+    "Salt is made of sodium and chlorine. Sodium has 11 electrons: 2, 8 and 1 alone in the outer shell. Chlorine has 17: 2, 8 and 7, so it has room for 1 more.",
+    {
+     "type": "atom",
+     "title": "Sodium and chlorine",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8 and 1. Giving away the 1 leaves a full shell below."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8 and 7. It needs 1 more to fill its outer shell."
+      }
+     ]
+    },
+    "Sodium hands its outer electron to chlorine. Each atom then has a full outer shell, and each has an electric charge.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives one electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "An atom with a charge is called an ion. Sodium lost a minus electron, so it is a plus ion. Chlorine gained one, so it is a minus ion. In a salt crystal, plus and minus ions hold each other in a pattern.",
+    {
+     "type": "lattice",
+     "title": "A salt crystal, as plus and minus ions",
+     "rows": 3,
+     "cols": 5,
+     "say": "Plus and minus ions take turns in rows. Opposite charges hold them together."
+    },
+    "In water, the ions move apart and can carry the electricity.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl → Na^+ + Cl^−",
+       "say": "Salt comes apart in water into a sodium plus ion and a chlorine minus ion. There is 1 sodium and 1 chlorine on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "Na",
+           "z": 11,
+           "charge": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "charge": -1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "NaHCO3 → Na^+ + HCO3^−",
+       "say": "Cooking soda also comes apart into a sodium plus ion and a charged group of hydrogen, carbon and oxygen atoms."
+      }
+     ]
+    },
+    "Sugar stays as whole molecules with no charge, so it carries almost no electricity."
+   ]
   },
   {
-   "concept": "What is a bond, really?",
+   "concept": "Is a bond real?",
    "status": "debated",
    "context": "This card is about a question chemists still argue about: is a bond a real thing, or a way of describing atoms?",
    "description": "We draw bonds as sticks. But no atom has a stick. Electrons spread round atoms as a cloud, not as little dots in a line. Since 2009, special microscopes have made pictures of single molecules where the bonds show up as lines. People still disagree about what those lines are.",
@@ -214,7 +1589,8 @@
      "explanation": "Only atoms and electrons are real. A bond is a useful way of describing where the electrons gather. It is not a separate thing."
     }
    ],
-   "art": "A fuzzy grey picture of a molecule with five rings in a row, next to a drawing of the same molecule with neat stick bonds."
+   "art": "A fuzzy grey picture of a molecule with five rings in a row, next to a drawing of the same molecule with neat stick bonds.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -412,35 +1788,67 @@
      "items": [
       {
        "f": "Water",
-       "b": "2 H and 1 O. 3 points."
+       "b": "2 H and 1 O. 3 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hydrogen gas",
-       "b": "2 H. 2 points."
+       "b": "2 H. 2 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Oxygen gas",
-       "b": "2 O, holding each other with both hands. 2 points."
+       "b": "2 O, holding each other with both hands. 2 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carbon dioxide",
-       "b": "1 C and 2 O. Carbon holds each O with two hands. 3 points."
+       "b": "1 C and 2 O. Carbon holds each O with two hands. 3 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Methane, the gas in biogas",
-       "b": "1 C and 4 H. 5 points."
+       "b": "1 C and 4 H. 5 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ammonia",
-       "b": "1 N and 3 H. 4 points."
+       "b": "1 N and 3 H. 4 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nitrogen gas",
-       "b": "2 N, holding each other with all three hands. 2 points."
+       "b": "2 N, holding each other with all three hands. 2 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hydrogen peroxide",
-       "b": "2 H and 2 O, in a chain H, O, O, H. 4 points."
+       "b": "2 H and 2 O, in a chain H, O, O, H. 4 points.",
+       "img": {
+        "src": "media/cards/bonds-L3-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -561,15 +1969,27 @@
       },
       {
        "f": "Sugar dissolves in tea",
-       "b": "Same stuff. Sugar molecules spread among water molecules."
+       "b": "Same stuff. Sugar molecules spread among water molecules.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee melts in a hot pan",
-       "b": "Same stuff. It turns solid again when cool."
+       "b": "Same stuff. It turns solid again when cool.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steam turns to drops on a lid",
-       "b": "Same stuff. Water molecules come close again."
+       "b": "Same stuff. Water molecules come close again.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle's wax melts and drips",
@@ -581,19 +2001,35 @@
       },
       {
        "f": "Wet clothes dry on the line",
-       "b": "Same stuff. Water molecules leave into the air."
+       "b": "Same stuff. Water molecules leave into the air.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Butter goes soft in the sun",
-       "b": "Same stuff. Its molecules move more freely."
+       "b": "Same stuff. Its molecules move more freely.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar turns brown on a hot spoon",
-       "b": "New stuff. Sugar breaks down and makes caramel."
+       "b": "New stuff. Sugar breaks down and makes caramel.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An agarbatti burns to ash",
-       "b": "New stuff. Its atoms bond with oxygen and make smoke, gases and ash."
+       "b": "New stuff. Its atoms bond with oxygen and make smoke, gases and ash.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron gate goes rusty",
@@ -605,11 +2041,19 @@
       },
       {
        "f": "Milk sets into curd overnight",
-       "b": "New stuff. Bacteria change milk sugar into a new acid, and milk proteins clump."
+       "b": "New stuff. Bacteria change milk sugar into a new acid, and milk proteins clump.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dosa batter turns golden on the tava",
-       "b": "New stuff. Molecules in the batter break and join in new ways."
+       "b": "New stuff. Molecules in the batter break and join in new ways.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gas stove burns with a blue flame",
@@ -621,11 +2065,19 @@
       },
       {
        "f": "A battery splits water into bubbles",
-       "b": "New stuff. The battery makes hydrogen gas and oxygen gas from the water."
+       "b": "New stuff. The battery makes hydrogen gas and oxygen gas from the water.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A green banana turns yellow and sweet",
-       "b": "New stuff. The banana changes starch into sugar."
+       "b": "New stuff. The banana changes starch into sugar.",
+       "img": {
+        "src": "media/cards/bonds-L3-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -815,7 +2267,7 @@
      "do": "1. Watch both tips for a minute. 2. Decide which tip makes more bubbles. 3. Write it in the table, with the colour of its wire.",
      "say": "Do both tips make the same amount of bubbles? Look carefully.",
      "kid": "Watch both tips. Which one makes more bubbles? Which wire is on it? Write it down.",
-     "parent": "The pencil on the black wire, the minus side, usually makes about twice as many bubbles. That gas is hydrogen. The pencil on the red wire makes oxygen. The bubbles are tiny, so the difference can be hard to see. Use the torch and count for 10 seconds on each side. If both look the same, write that down honestly. The oxygen side may also turn the water a little grey, as bits of lead come off. That is normal."
+     "parent": "The pencil on the black wire, the minus side, usually makes about twice as many bubbles. That gas is hydrogen. The pencil on the red wire makes oxygen. Together: 2 H2O → 2 H2 + O2, so two hydrogen molecules form for each oxygen molecule. The bubbles are tiny, so the difference can be hard to see. Use the torch and count for 10 seconds on each side. If both look the same, write that down honestly. The oxygen side may also turn the water a little grey, as bits of lead come off. That is normal."
     },
     {
      "id": "s6",
@@ -841,7 +2293,7 @@
      "do": "Ask your child to say or write three things: what I think, what I saw, and why.",
      "say": "Tell me what you think now, what you saw that shows it, and why it happened.",
      "kid": "Say or write three things: what you think, what you saw, and why it happened.",
-     "parent": "Scientists call these three things claim, evidence and reasoning. A good answer goes like this. What I think: water can be split, but not by heat. What I saw: steam turned back into water, but the battery made bubbles in cool water, with more bubbles on the black wire side. Why: water is made of hydrogen and oxygen held tightly together. The battery pulls them apart, and there are two hydrogens in each molecule."
+     "parent": "Scientists call these three things claim, evidence and reasoning. A good answer goes like this. What I think: water can be split, but not by heat. What I saw: steam turned back into water, but the battery made bubbles in cool water, with more bubbles on the black wire side. Why: water is made of hydrogen and oxygen held tightly together. The battery pulls them apart: 2 H2O → 2 H2 + O2. There are two hydrogens in each molecule."
     }
    ],
    "example_chart": {
@@ -881,7 +2333,8 @@
      "art": "A 9-volt battery with a red wire twisted round one pencil top and a black wire round the other, bubbles rising from both tips, more from the black side.",
      "caption": "3. Join the battery. Which tip makes more bubbles? Then swap the wires."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Split Water with a Pencil and a Battery\": 9-volt battery, 2 ordinary wooden pencils, clear glass or plastic tumbler of tap water, cooking soda, strip of cardboard, steel plate or lid, torch or phone light. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1002,7 +2455,8 @@
      "art": "Two cooled spoons on a steel plate: one with hard white wax, one with a brown glassy lump.",
      "caption": "3. Cool them. Which is the same as before?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wax or Sugar: which comes back the same after heating?\": 2 old steel tablespoons, sugar, candle wax, gas stove, kitchen cloth or tongs, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1065,7 +2519,7 @@
      "say": "Watch the tips. Count roughly: none, few, some or many?",
      "kid": "Put the pencils in the first glass. Join the battery. Watch for one minute. Then do the same with the next glass.",
      "adult": true,
-     "parent": "Plain tap water makes very few bubbles, maybe none. Sugar water makes about the same. Soda water makes many. Tap water has a few dissolved minerals, which is why it may make a few bubbles at all."
+     "parent": "Plain tap water makes very few bubbles, maybe none. Sugar water makes about the same. Soda water makes many. Tap water has a few dissolved minerals, which is why it may make a few bubbles at all. Soda breaks into charged particles in water: NaHCO3 → Na+ + HCO3−. These carry the electricity."
     },
     {
      "id": "s3",
@@ -1095,7 +2549,8 @@
      "art": "The pencil and battery setup in the soda glass with many bubbles, and the sugar glass beside it with almost none.",
      "caption": "2. Test each glass for one minute. Compare the bubbles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plain, Sugar or Soda Water: which splits best?\": battery, 3 clear glasses of tap water, sugar, cooking soda, labels or a marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1156,7 +2611,8 @@
      "art": "A child's hands tugging at a ball of dough, which stretches; a steel spoon beside it.",
      "caption": "2. Try to pull each one apart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pull It Apart: what holds things together?\": steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1235,7 +2691,8 @@
      "art": "A row of models on a plate: water, two chana joined by two toothpicks, and a black chana between two white ones.",
      "caption": "2. Build oxygen gas and carbon dioxide."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build Molecules with Chana and Toothpicks\": kabuli chana, toothpicks, black marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1307,7 +2764,8 @@
      "art": "The two H people holding hands with each other, away from the O person.",
      "caption": "2. Act out the battery splitting water: the H's hold each other."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Atoms: act out melting, boiling and splitting\": at least 3 people, paper labels: O. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1382,7 +2840,8 @@
      "art": "A piece of clear tape held up to a window, with a grey square on it.",
      "caption": "2. Lift it with tape. You picked up sheets of graphite."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pencil Sheets: why graphite writes\": soft pencil, white paper, clear sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1447,7 +2906,8 @@
      "art": "A notebook page with two lists, Same stuff and New stuff.",
      "caption": "2. Sort each change into a list."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"New Stuff Hunt in the Kitchen\": your kitchen while a meal is being cooked, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1530,7 +2990,8 @@
      "art": "A small home-made book open at a page with a drawing of a water molecule and the letters H2O.",
      "caption": "2. Make one page for each molecule."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Molecule Book\": soaked chana and moong, marker in two colours, 6 sheets of paper, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1598,7 +3059,8 @@
      "caption": "2. Change one thing at a time and compare."
     }
    ],
-   "safety": "Do not add salt to the water. It makes a little chlorine gas, which smells like a swimming pool and is not safe to breathe. Use only a 9-volt battery. Keep the wires apart and flames away."
+   "safety": "Do not add salt to the water. It makes a little chlorine gas, which smells like a swimming pool and is not safe to breathe. Use only a 9-volt battery. Keep the wires apart and flames away.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Faster Bubble Machine\": battery, glasses of water, cooking soda, cardboard strips with holes at different distances. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1661,7 +3123,8 @@
      "art": "The pieces fitted together as a water molecule and a methane cross.",
      "caption": "2. Test them: water and methane fit, wrong ones don't."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Atom Puzzle Pieces\": cardboard from a box, scissors, pencil and ruler, colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1688,6 +3151,54 @@
    "mins": 10,
    "why": "For the parent: a fast, detailed tour of the kinds of bond. Too fast for most children.",
    "check": "Id, title and channel confirmed through YouTube's public oEmbed lookup. Length is approximate."
+  },
+  {
+   "title": "Covalent bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "kS5iU4v0QZk",
+   "mins": 6,
+   "why": "You see two atoms share electrons to make a bond, as in water. Faster than our lesson, so it suits the parent.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Ionic bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "FaeAurHnQJs",
+   "mins": 4,
+   "why": "You see one atom give an electron to another, so both become charged and stick together, as in salt.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Molecules, crystals, and diatomic elements | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "thXilnp5UNQ",
+   "mins": 6,
+   "why": "You see how atoms join into molecules and crystals, and why oxygen gas is two atoms joined.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Dissolving substances in water | Middle school chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "DITV5Nhmxas",
+   "mins": 7,
+   "why": "You see why salt and sugar dissolve in water, like the soda and sugar glasses in our test.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Introduction to Atoms and Molecules | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "EXCa58rcIKc",
+   "mins": 6,
+   "why": "A simple start on atoms and molecules, with everyday examples.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Metallic bonds | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "N5MAFQlnu18",
+   "mins": 3,
+   "why": "Metallic bonds in metals.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "quiz": [
@@ -2492,12 +4003,12 @@
  "applications": [
   "Chemists who make medicines design new molecules atom by atom.",
   "When you cook, heat breaks some bonds and makes new ones. That is how food gets new tastes and colours.",
-  "Splitting water with electricity makes hydrogen, which can be used as a fuel. It also makes oxygen, which astronauts on space stations breathe.",
+  "Splitting water with electricity, 2 H2O → 2 H2 + O2, makes hydrogen, which can be used as a fuel. It also makes oxygen, which astronauts on space stations breathe.",
   "Cutting tools for stone and glass use diamond, the hardest natural material.",
   "Pencils use soft graphite, whose sheets slide off onto paper.",
-  "Factories make fertilisers from the nitrogen in the air. To do this, they have to break the strong triple bond that holds two nitrogen atoms together.",
-  "Biogas plants turn cow dung and food waste into methane for cooking.",
-  "Rust-proof paint keeps oxygen from bonding with the iron in gates and grills."
+  "Factories make fertiliser from the nitrogen in the air: N2 + 3 H2 → 2 NH3. To do this, they have to break the strong triple bond that holds two nitrogen atoms together.",
+  "Biogas plants turn cow dung and food waste into methane for cooking. Methane burns as CH4 + 2 O2 → CO2 + 2 H2O.",
+  "Rust-proof paint keeps oxygen and water from reaching the iron in gates and grills, so 4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3 cannot happen."
  ],
  "spotted": [
   {

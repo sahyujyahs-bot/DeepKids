@@ -1,0 +1,15 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Some physicists, such as Max Planck and Hans Buchdahl, doubted this. The whole universe has no walls and is growing, so the rule may not apply to it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Many stars come in pairs that circle each other. Suppose one has become a white dwarf. Its gravity can pull gas across from its partner, so its mass slowly grows. But there is a limit. In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. During the voyage he worked out that a white dwarf cannot hold itself up above a certain mass. His first figure was about 0.9 times the mass of the Sun, and better data later made it about 1.4. A white dwarf that reaches the limit blows itself apart. The explosion is called a supernova. For a few weeks it shines like about 500 crore Suns. And since the limit is always the same, each such explosion gives out nearly the same light. A dimmer one must be farther away."
+  }
+ ]
+}

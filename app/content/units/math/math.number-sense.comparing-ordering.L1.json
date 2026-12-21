@@ -128,7 +128,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Looking can fool you",
@@ -156,7 +157,8 @@
       "n": 8
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Bigger and smaller numbers",
@@ -177,7 +179,8 @@
     "max": 20,
     "step": 1,
     "title": "Find 8 and 12. Which is further along?"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "How many more? Count the ones left over",
@@ -206,7 +209,8 @@
       "more": 3
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Putting numbers in order",
@@ -238,7 +242,8 @@
       "n": 8
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Ten and some more: comparing numbers from 11 to 20",
@@ -274,7 +279,8 @@
       "n": 7
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "More of what? First choose what you compare",
@@ -303,7 +309,8 @@
       "shaded": 0
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Looking fools us in the sky too: the Sun and the Moon",
@@ -338,7 +345,8 @@
       "about 400 times as far"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings compare too",
@@ -374,7 +382,8 @@
       "n": 3
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: comparing two groups that never meet",
@@ -406,7 +415,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

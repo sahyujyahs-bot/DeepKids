@@ -1,0 +1,155 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "The plates do not stand still. Satellite navigation receivers fixed to the ground show that India moves north-east by about 4 to 5 centimetres every year. A fingernail grows about 3 to 4 centimetres in a year, so the plate moves about as fast as a nail. Your body does not notice it. But the time is very long. In 1,000 years the plate moves 50 metres. In a million years it moves 50 kilometres. In 50 million years it moves 2,500 kilometres. This is the sum: 5 centimetres times 50 million years. That is more than the distance from Chennai to the Himalaya, which is about 1,900 kilometres in a straight line. Slow things, added up for long enough, can move a whole land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The Earth acts like a giant magnet, with a north and a south end, because of the iron churning in its core. This is why a compass needle points north. Every few hundred thousand years, on average, its north and south poles swap places. When lava cools into new sea floor, tiny grains of iron mineral in it line up with the field of that time, and freeze. Ships towing instruments found stripes on the sea floor. One strip of rock has its field pointing one way, the next strip points the other way, and then the first way again. The stripes are the same on both sides of a ridge, like a mirror. In 1963 CE Fred Vine, Drummond Matthews and Lawrence Morley explained them: the ridge makes new rock, which records the field, and then moves away. The stripes are a tape recording of the spreading."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Earthquake waves travel faster through cold rock and slower through hot rock. Thousands of earthquakes are recorded at thousands of stations. A computer works out where the waves ran fast and where they ran slow, and builds a picture. The picture shows cold, fast slabs sinking from the trenches into the mantle, some going down more than 2,000 kilometres, nearly to the core. So the old sea floor does not vanish. It can be followed down as a cold sheet. This is how we know without any drill. A sunken plate lies under the edge of Asia, from the long-gone sea that once lay between India and Asia."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "When lava cools, the iron grains in it line up with the Earth's magnetic field and are fixed there. Latitude means how far north or south of the Equator a place is. The field points differently at different latitudes. Near the Equator it lies flat, and near a pole it points steeply down. So the angle of the frozen grains tells the latitude at which the rock cooled. If a rock now in Madurai shows it cooled far south of the Equator, then the rock, and the land beneath it, have travelled north. In this way rocks of India of different ages show the route of the plate. It ran from far south in the southern hemisphere to where India is today. Indian geologists have been mapping this for decades."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "Reading the magnetic direction frozen into old rock is called palaeomagnetism. It shows the latitude where the rock formed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The fit of the coasts of South America and Africa is closest at the edge of the continental shelf, the shallow sea floor just off the coast, and not at the shoreline."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Some volcanoes bring up pieces of the deep mantle. Most diamonds are made 150 kilometres or more down, where the squeeze of the rock above is great enough. Rare, fast eruptions carry them up, in pipes of a rock called kimberlite. India was the world's main source of diamonds for centuries. Golconda in the south and Panna in Madhya Pradesh were famous mines. The Kohinoor is said to have come from a mine at Kollur in what is now Andhra Pradesh. Slices of sea floor called ophiolites can be seen on land. In Ladakh, along the Indus river, a long line of such rocks marks the place where the sea between India and Asia closed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "The centre of the Earth cannot be visited, but it can be copied in a very small way. Deep down, the weight of all the rock above squeezes everything very hard. This squeeze is called pressure. In a diamond-anvil cell, a speck of rock smaller than a grain of salt is placed between the flat tips of two diamonds. Then the diamonds are pressed together. A laser heats the speck through the clear diamond. In this way, laboratories have reached the pressure at the Earth's centre, which is about 3.6 million times the air pressure at the ground. They have also reached heat of thousands of degrees. Scientists then see how the speck behaves, and how fast waves go through it. They compare the results with earthquake waves. Where they match, they have a good guess of what the deep Earth is made of."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The Hawaiian Islands form a line of volcanoes. Only the Big Island at the south-east end is active. The islands to the north-west are older and worn down by rain and waves, which is called erosion, and farther on, they are under the sea. The line was made as the Pacific plate moved north-west over a fixed source of heat. India has a similar trail. About 66 million years ago, the Indian plate passed over the source now beneath Réunion island in the Indian Ocean. Huge floods of lava poured out, and built the Deccan Traps. As the plate moved north, the source left a line of islands and ridges behind: the Laccadive Islands, the Maldives and Chagos. Lakshadweep is a line of coral rings sitting on that old volcanic ridge."
+  },
+  {
+   "op": "set",
+   "path": "outcomes",
+   "value": [
+    "You will be able to name the three layers of the Earth, crust, mantle and core, and say what each is like.",
+    "You will find out what a plate is, and name the three ways plates meet: pulling apart, pushing together and sliding past.",
+    "You will be able to use a speed in centimetres a year to work out how far a plate moves in a very long time.",
+    "You will be able to explain two clues that the sea floor spreads: the age of its rock and the magnetic stripes on it.",
+    "You will be able to say what happens where a plate under the sea sinks, and where two continents push into each other.",
+    "You will be able to describe three kinds of evidence that the continents once moved, such as matching fossils.",
+    "You will find out two ways scientists look inside the Earth without drilling: earthquake waves and squeezing tiny specks of rock."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.outcome",
+   "value": 4
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": -1,
+   "item": {
+    "concept": "The Earth has layers: a thin crust, a thick mantle and a core of iron",
+    "status": "defined",
+    "definition": "The crust is the thin outer skin of rock. The mantle is the thick layer of hot rock under it. The core is the centre, made mostly of iron.",
+    "description": "Think of a mango. It has a thin skin, thick flesh and a hard stone in the middle. The Earth has three layers like that. The crust is the skin, the rock under your feet. It is about 6 kilometres thick under the sea and about 35 under the continents. Under it lies the mantle, about 2,900 kilometres of hot rock. It is solid, but over millions of years it flows very slowly, like thick dough. At the centre is the core, made mostly of iron. Its outer part is liquid and its inner part is solid. The crust and the top of the mantle together make a stiff shell. This shell is broken into pieces called plates.",
+    "examples": [
+     "Cut a mango and you see skin, flesh and stone. They are a small picture of crust, mantle and core.",
+     "The Himalaya and the Deccan both stand on the crust, which is a very thin skin compared with the whole Earth.",
+     "No one has drilled through the crust. The deepest hole ever made is about 12 kilometres, and the mantle begins far deeper."
+    ],
+    "perspectives": [],
+    "one_view": "The three layers are known from earthquake waves, and scientists agree on them.",
+    "art": "A mango cut in half beside the Earth cut in half, with skin, flesh and stone matched to crust, mantle and core.",
+    "context": "This card names the layers first, so that the cards on plates, mantle and core make sense."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

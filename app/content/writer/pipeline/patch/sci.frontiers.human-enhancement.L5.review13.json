@@ -1,0 +1,35 @@
+{
+ "unit": "sci.frontiers.human-enhancement.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.11.meaning",
+   "value": "A part of the body or mind that works in a different way from most, such as a missing limb or low vision. It describes a body and is no fault of the person."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A running blade is a curved strip of carbon fibre worn in place of a lower leg. It bends on landing and springs back, like a plastic ruler bent over a table edge. It has no ankle or foot muscles. Markus Rehm of Germany lost his right leg below the knee as a teenager. In 2014 he won the German long jump title against jumpers with two legs, with 8.24 metres. The federation then left him out of the European team and said the blade might be an advantage. Rehm himself took part in a study with scientists from Germany, the United States and Japan. In 2017 they reported that jumpers with a blade run up more slowly and take off more efficiently. The two effects pull in opposite directions. The researchers estimated that the best jumper with a blade gained at least 13 centimetres from the take-off. They suggested separate classes for jumpers with and without blades."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "An athlete with a device must show that it gives no overall advantage. In 2021 the Court of Arbitration for Sport turned down Rehm's request to enter the Tokyo Olympics. It found he would probably have an overall advantage there."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The 2017 study found a more efficient take-off. It was worth at least 13 centimetres to the best jumper with a blade. In 2021 the Court of Arbitration for Sport turned down Rehm's request to enter the Tokyo Olympics."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.p",
+   "value": "In the Pea Race, why was the spoon so quick when it could scoop many peas at once?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.a",
+   "value": "Because the job suited the tool. It carried many peas at a time."
+  }
+ ]
+}

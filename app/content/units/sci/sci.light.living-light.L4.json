@@ -141,7 +141,7 @@
    "term": "Green fluorescent protein (GFP)",
    "meaning": "A protein from a glowing jellyfish that glows green under blue light. Scientists attach it to other proteins to see where they are inside a living cell.",
    "example": "A scientist adds the gene for GFP to a nerve cell, and the whole nerve cell lights up green under a microscope.",
-   "art": "A microscope picture of a branching nerve cell glowing green on a dark background."
+   "art": "A magnified nerve cell, drawn as a round body with many thin branching arms, glowing bright green against a dark blue-black background, with a small label 'GFP' and a short beam of blue light arriving from one corner."
   },
   {
    "term": "Efficiency",
@@ -163,7 +163,8 @@
     "A glow-in-the-dark star fades slowly over many minutes, so it is stored light."
    ],
    "art": "Four small panels: a candle flame, a firefly, a highlighter under a purple torch and a glow-in-the-dark star, each labelled with how it shines.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A firefly's flash needs four ingredients",
@@ -177,7 +178,8 @@
     "The more ATP there is, the brighter a mixture of firefly luciferin and luciferase glows."
    ],
    "art": "A lantern drawn as a small room: ATP coins, luciferin, luciferase and oxygen all going in, and a flash of light coming out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Enzymes: helpers that speed up one job and are not used up",
@@ -191,7 +193,8 @@
     "Boiling milk stops many of its enzymes, because heat bends them out of shape."
    ],
    "art": "A large enzyme with a groove, a molecule fitting in, two pieces leaving, and then a boiled enzyme with a bent groove that nothing fits into.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Cold light: how much of the energy comes out as light",
@@ -205,7 +208,8 @@
     "A glow stick's light does not need a battery, but the glow ends when the chemicals run out."
    ],
    "art": "Two bars side by side: an old bulb with a tall heat part and a tiny light part, and a firefly with a bigger light part and a smaller heat part.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why most deep-sea light is blue",
@@ -219,7 +223,8 @@
     "A firefly on land makes yellow-green light. Night air does not take in colours the way sea water does, so the light does not have to be blue."
    ],
    "art": "A cross-section of the sea, with coloured light fading from red at the top to deep blue at the bottom and a blue-glowing fish at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How your eyes see in dim light",
@@ -233,7 +238,8 @@
     "Faint stars seem to disappear when you look straight at them, because the middle of your retina has few rod cells."
    ],
    "art": "A cross-section of a retina with tall rod cells and short cone cells, and a ray of light reaching a rod.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Seeing is chemistry too: a firefly's glow in reverse",
@@ -247,7 +253,8 @@
     "Plants also catch light with chemistry, using chlorophyll, and turn it into food."
    ],
    "art": "A firefly on the left, a flash of light across the middle, and an eye on the right, with chemistry labelled at both ends.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Bacteria that count: how quorum sensing works",
@@ -261,7 +268,8 @@
     "Some bacteria that cause disease also wait for a crowd before they attack, which is why scientists study how to block the signal."
    ],
    "art": "On the left, a few bacteria with a thin cloud of signal dots drifting away in the sea. On the right, a crowd with a thick cloud and all glowing.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Two beings, one lamp: the squid and the bacteria",
@@ -275,7 +283,8 @@
     "Your own gut is full of bacteria that live with you, and help you digest food."
    ],
    "art": "A small squid seen from below, with a glowing patch on the underside, and an enlarged picture of the light organ with a lens and a shutter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fireflies that flash together, with no leader",
@@ -289,7 +298,8 @@
     "The pacemaker cells of your heart keep time together with no boss cell, as these fireflies do with no leader."
    ],
    "art": "A line of mangrove trees at night with every tree flashing at the same moment, and a small inner timer drawn inside one firefly.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Where does the luciferin come from?",
@@ -315,7 +325,8 @@
      "who": "Scientists today",
      "explanation": "Nobody has the complete map yet. Each new glowing animal tested may give a different answer."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Light that follows a clock",
@@ -329,7 +340,8 @@
     "You feel sleepy at night even in a room with no windows, because of a clock in your body."
    ],
    "art": "A graph of glow brightness rising and falling over three days in a dark box, with sun and moon icons that are crossed out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sea sparkle, plankton blooms and the Indian seas",
@@ -355,7 +367,8 @@
      "who": "Scientists today",
      "explanation": "Everyone agrees the blooms are worth watching. What causes them and what they do to fish is still being studied."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Living light as a tool: lamps for the invisible",
@@ -369,7 +382,8 @@
     "A water sample is tested with glowing bacteria. If the glow gets dim, something in the water is poisoning them."
    ],
    "art": "A microscope picture with one green glowing branched cell, and next to it a swab touching a counter and a small glowing tube.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Bright nights: light pollution beyond fireflies",
@@ -383,7 +397,8 @@
     "In a big city you can see only a few stars, but in a village far from lights you can see hundreds."
    ],
    "art": "A beach at night with baby turtles crawling towards the sea under a dim sky, and one lost turtle crawling towards a bright street lamp.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -781,11 +796,19 @@
      "items": [
       {
        "f": "A candle flame in a dark room.",
-       "b": "Hot. The flame is very hot, and the heat makes the glow."
+       "b": "Hot. The flame is very hot, and the heat makes the glow.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firefly flashing over a dark field.",
-       "b": "Made by chemistry. Living light needs no light shining on it."
+       "b": "Made by chemistry. Living light needs no light shining on it.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A yellow highlighter line seen under a UV torch.",
@@ -797,7 +820,11 @@
       },
       {
        "f": "The Moon on a clear night.",
-       "b": "Only bounced. The Moon sends back sunlight and makes no light."
+       "b": "Only bounced. The Moon sends back sunlight and makes no light.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glow stick, bent so that it starts to shine.",
@@ -809,7 +836,11 @@
       },
       {
        "f": "A filament bulb in an old lamp.",
-       "b": "Hot. A thin wire is heated until it glows."
+       "b": "Hot. A thin wire is heated until it glows.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The blue sparkle of a wave breaking at night, when the water holds sea sparkle.",
@@ -821,7 +852,11 @@
       },
       {
        "f": "A scorpion lit by a UV torch.",
-       "b": "Sent back at once. Their hard outer skin sends out blue-green light under UV. It stops when the torch is off."
+       "b": "Sent back at once. Their hard outer skin sends out blue-green light under UV. It stops when the torch is off.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The glowing hands of a clock that sat in a bright room all day, now in a dark room.",
@@ -833,7 +868,11 @@
       },
       {
        "f": "A sparkler at Diwali.",
-       "b": "Hot. The burning chemicals glow because they are extremely hot."
+       "b": "Hot. The burning chemicals glow because they are extremely hot.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A reflective strip on a road sign lit by a car's headlights.",
@@ -853,7 +892,11 @@
       },
       {
        "f": "A red-hot iron rod in a blacksmith's fire.",
-       "b": "Hot. Very hot iron glows red."
+       "b": "Hot. Very hot iron glows red.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cat's eyes shining green in a torch beam.",
@@ -877,11 +920,19 @@
       },
       {
        "f": "A tubelight in a classroom.",
-       "b": "Sent back at once. Inside the tube, UV light makes a white powder glow. That is why it is called a fluorescent tube."
+       "b": "Sent back at once. Inside the tube, UV light makes a white powder glow. That is why it is called a fluorescent tube.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun at noon.",
-       "b": "Hot. The Sun's surface is extremely hot, and the heat makes the light."
+       "b": "Hot. The Sun's surface is extremely hot, and the heat makes the light.",
+       "img": {
+        "src": "media/cards/living-light-L4-g2-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1857,7 +1908,8 @@
      "think": "A firefly's flash is faint. What do a watcher's eyes need before they can see it?",
      "context": "In this step, you say what the numbers show, and draw a line graph."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Eyes in the Dark: how much can you see after waiting?\": 1 glow stick of any colour, 12 half-sheets of plain white printer paper, room that can be made completely dark, table, phone or kitchen timer that rings, bright lit room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2047,7 +2099,8 @@
      "think": "A firefly's luciferase is also an enzyme. What do you think would happen to a firefly's glow in very hot water?",
      "context": "In this step, you say what the foam heights show, and draw a bar chart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Helper That Heat Stops: raw potato, boiled potato and a bottle of peroxide\": 1 bottle of hydrogen peroxide solution from a chemist, 4 identical tall clear glasses or jars, 1 raw potato, small pan of water and a stove, bowl of cold water with ice, dish-wash liquid, old clothes or an apron. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2194,7 +2247,8 @@
      "think": "Why does a banknote have parts that glow under UV, and who would want to check this?",
      "context": "In this step, you say what the test showed, and compare it with living light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Glow Detective: what glows under a UV torch, and what keeps glowing?\": 1 UV torch, sheet of plain white printer paper and a sheet of newspaper, yellow highlighter and a blue ballpoint pen, white cotton cloth washed with detergent, green leaf, glow-in-the-dark star, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2303,7 +2357,8 @@
      "think": "A firefly's flash is faint. What could an owl do with their pupils to see it better?",
      "context": "In this step, you say what you saw about pupils, and compare with a cat."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Little Black Windows: watch your pupils change\": bright room, partner, timer or a watch with a second hand, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2411,7 +2466,8 @@
      "parent": "A good answer. What I think: a faint light is easier to see from the corner of the eye. What I saw: I saw the glow through more sheets when I looked beside it. Why: the middle of the eye has cone cells, which need bright light, and the sides have many rod cells.",
      "context": "In this step, you compare the two numbers and say what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look Beside It: a glow seen from the corner of the eye\": glow stick, small piece of tape, completely dark room, pad and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2535,7 +2591,8 @@
      "think": "A squid empties out most of their bacteria at dawn. What would happen to the signal inside their light organ then?",
      "context": "In this step, you compare the counts and say what they show about glowing bacteria."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crowd and the Signal: why bacteria glow only in a crowd\": food colouring, half a cup of water, 1 small glass holding about 200 millilitres of clear water, 1 jug or pot holding about 2 litres of clear water, tablespoon, one more glass of plain water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2643,7 +2700,8 @@
      "parent": "A good answer. What I think: colours fade in very dim light. What I saw: I called the squares greys, and only the white and black were easy. Why: rod cells work in dim light but cannot see colour, and cone cells need more light. It is also why a moonlit garden looks grey.",
      "context": "In this step, you check the colours and say what the test showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colours Go to Sleep: can you name colours in very dim light?\": 6 squares of coloured paper, tray or a plain cloth, phone with a torch, completely dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2777,7 +2835,8 @@
      "think": "Where would you go in your state to see the most stars, and who could tell you?",
      "context": "In this step, you draw a bar chart of your counts and write a short report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Dark Is Our Sky? A star count in three conditions\": piece of card about 25 centimetres square with a 15 centimetre square window cut out by a grown-up, piece of string 60 centimetres long, notebook and pencil, balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2884,7 +2943,8 @@
      "think": "Real fireflies cannot change their code each night. What might happen to a species whose code is copied by a trickster?",
      "context": "In this step, you improve the code and test it again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Unforgeable Flash: invent a signal that a trickster cannot copy\": two torches, red, paper and a pencil, watch or phone with a second hand, dim room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2986,7 +3046,8 @@
      "think": "A firefly that joins every flash flashes at the pace of the fastest one. Is that good or bad for the group?",
      "context": "In this step, you compare the rules and say which worked and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fireflies in Step: invent your own rule for flashing together\": cards, metronome set, paper and a pencil, 2. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

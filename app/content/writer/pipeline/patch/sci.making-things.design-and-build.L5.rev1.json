@@ -1,0 +1,145 @@
+{
+ "unit": "sci.making-things.design-and-build.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Mansukhbhai Prajapati is a potter in Gujarat. In 2001 a large earthquake shook Gujarat and broke much of his stock. Newspaper reports called the broken clay pots the poor man's fridge. This set him thinking of a clay cooler for people with no electricity or no money for a fridge. He made a clay cooler. Water seeps through the clay and evaporates, and the evaporating water takes heat from the inside, so the food stays cooler. It needs no electricity. He started with the people and what they had, and then chose the material and shape. A designer who starts with the shape first often builds something nobody asked for. A designer who starts with people usually finds a better problem to solve."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.f",
+   "value": "The tube with four feet: the tube with four feet bent out, 14.7 cm wide, balance point about 13 cm up (the feet use up 4 cm of the tube's height). Compared with the plain tube (6.7 cm wide, balance point 15 cm up, tips at about 13 degrees), is it harder or easier to topple?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.b",
+   "value": "Harder to topple. It tips at about 30 degrees. The ratio is half the width ÷ the balance height, 7.35 ÷ 13."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.f",
+   "value": "A tube with rice at the bottom: a tube 6.7 cm wide with 100 g of rice in the bottom, closed with a card base, balance point about 2.5 cm up. Compared with the plain tube (6.7 cm wide, balance point 15 cm up, tips at about 13 degrees), is it harder or easier to topple?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.b",
+   "value": "Harder to topple. It tips at about 53 degrees. The ratio is half the width ÷ the balance height, 3.35 ÷ 2.5."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "With feet bent out to about 14.7 centimetres across, expect a fall at a lift of about 16 to 20 centimetres. That is about 24 to 30 degrees, about double the first result. It will not be exact, because the feet are not perfectly flat. For a card base, tape the tube to a 15 centimetre card square. The angle should be at least this big, and a heavier card makes it larger. The stand may slide before it falls, so a rough cover matters."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Put two piles of books 20 centimetres apart. Lay one flat sheet of A4 across the gap with its long side across. Put the katori in the middle and watch."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Roll the second sheet along its short side into a tube about 6.7 centimetres across, and tape the seam. Lay the tube across the gap, tape its ends to the books so it cannot roll, and put the katori on top in the middle. Compare with the flat sheet. Then ask why the same amount of paper behaves so differently."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Use the same side of each sheet and the same number of tape strips for the seam. If a plain tube holds all 6 bottles, use newspaper sheets instead, which are weaker. Tape every tube upright to its own 15 centimetre card square, and let a helper steady the tray lightly with fingertips, so the tube folds and does not topple. If one topples, write 'toppled' and test again."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Make the stand a bell: a wide mouth on the table, narrowing to a short neck at the top, with the katori resting on the neck."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Now try a surprise. You could make a bell shape, wide at the bottom. You could build a tripod of three thin paper tubes. You could make a double cone. Test your surprise three times and compare with your best usual design."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.kid",
+   "value": "Try a surprise: a bell shape, a tripod or a double cone. Test it three times."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "A bell has a wide mouth and a low balance point. This is one solution, not the only one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The writer Janine Benyus made this practice well known, and popularised its name, in her book of 1997 CE. A designer works in four moves. First, watch what the living thing does. Second, ask why it works. Third, find the plain idea behind it, such as spread the base wide, or put a wall across a tube. Fourth, try the idea in your own material and test it. A banyan's wide base becomes a card base for a paper tube. A bamboo's nodes become tape rings. Neither copy looks like the tree or the bamboo. The idea was taken, and a test showed that it worked in paper. An earlier lesson gave examples such as the lotus leaf and the kingfisher."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "What did the engineers say about the wobbly paper stand?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "'Back to the drawing board.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.concept",
+   "value": "A wide base raises the tipping angle, just as the roots of a tree hold the tree up"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Fix the same 30 centimetre tube to a card base 15 centimetres across. The edge of the base is now 7.5 centimetres from the middle. With the balance point at 15 centimetres, the tipping angle is about 27 degrees. It was 13 degrees before. That is more than double. With the katori on top, the angle is about 14 degrees, compared with 6 without a base. The tube did not change at all. A grown-up can also cut four slits about 4 centimetres up from the bottom. Bend the strips out like feet, to make a base from the tube itself. A tree does the same job with roots. They spread out wide around the trunk, so the tree can lean a long way in the wind before falling."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A stronger tube needs thicker paper, which is heavier. A wider base is more stable, but takes more room. Almost every design trades one thing for another. India's Mars Orbiter Mission, launched on 5 November 2013 CE, reached the orbit of Mars on its first attempt in September 2014 CE. It cost close to four hundred and fifty crore rupees, much less than most such missions. The team worked with tight limits on weight and money, and chose simple, tested parts. Women scientists such as Ritu Karidhal and Nandini Harinath were among the leaders of its operations. A strict limit can force a clever idea."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A paper tube rolled from one sheet is strong, and yet it topples at a light tap. Add a wide base, and the same tube stands. Why does a base do so much, and what does a tree's root system have to do with it? In this lesson you follow the whole design cycle, from the person who needs the thing to the failed test that makes the next version better. You see how the numbers behind balance explain a paper tube and a banyan. You see how engineers take ideas from living things and then test every copy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A pavement with a gentle cut in the kerb helps a wheelchair user, a parent with a pram and a child with a school trolley bag. Such cuts were first demanded by disability activists in the United States in the 1970s CE, and now many people use them. In India, many bus steps, stairs and railway bridges are difficult for older people, wheelchair users and people who cannot see well. A designer who talks to the people involved finds out what really helps. Examples are a ramp that is not too steep or a handrail at the right height. A design that suits only the designer's own body leaves others out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Laurie Baker was an architect born in England who made his home in Kerala from 1970. He built low-cost houses from local brick and tile. He used patterns such as holes in brick walls to let air and light in. He held that a good building uses what is nearby and fits its place. Others praise jugaad, the Indian habit of quick, inventive fixes using what is at hand. Critics say that a fix with no testing can be unsafe. The German designer Dieter Rams argued that good design is long-lasting and as simple as possible. These views do not fully agree, and each has a point."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Surveys of forests after Storm Lothar, which crossed Europe in December 1999 CE, recorded which trees fell. Shallow-rooted trees and those on waterlogged ground were among the first to go."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1960s CE, doctors in India saw that many people who lost a leg did not use the artificial limbs they were given. The limbs were made on Western designs for people who wear shoes, walk on pavement and sit on chairs. Many Indian farmers and labourers walk barefoot through wet fields, squat, and sit cross-legged on the floor. The limbs did not bend in those ways, and they rusted in water. In 1968 CE, Ram Chandra Sharma, a craftsman of Jaipur who worked with wood and rubber, joined with the orthopaedic surgeon Dr P. K. Sethi at the Sawai Man Singh Hospital. They built a foot of rubber and wood. It could be put in water and bent at the ankle, and it could be used barefoot for squatting and cross-legged sitting. They tested and mended it with patients. It cost a small fraction of the imported limbs. A Jaipur organisation, Bhagwan Mahaveer Viklang Sahayata Samiti, later fitted it free of charge to many people."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Ask your child to write or say what they think, what they saw and why. Talk about what the test cannot tell. Would the feet also hold in wind? Do a tree's roots do other jobs that paper feet do not?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": "A narrow stand with a low balance point, such as a cone or a tube with a heavy bottom. The balance point is drawn low and inside the base."
+  },
+  {
+   "op": "insert",
+   "list": "experiments.1.materials",
+   "after": "end",
+   "item": {
+    "item": "six squares of card 15 centimetres across, to steady the tube bases",
+    "qty": 6,
+    "buy": "b-card"
+   }
+  }
+ ]
+}

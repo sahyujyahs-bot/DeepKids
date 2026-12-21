@@ -51,6 +51,10 @@
   "src": "media/img/sci.animals.animals-around-us.L2/flow.a6.webp",
   "credit": "Yung-Lun Lin, CC BY, via iNaturalist"
  },
+ "flow.a7": {
+  "src": "media/img/sci.animals.animals-around-us.L2/flow.a7.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.animals.animals-around-us.L2/flow.c1.webp",
   "credit": "Parth Kansara, CC BY, via iNaturalist"
@@ -78,6 +82,10 @@
  "intro": {
   "src": "media/img/sci.animals.animals-around-us.L2/intro.webp",
   "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.animals.animals-around-us.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.animals.animals-around-us.L2/setup.a1.0.webp",
@@ -171,9 +179,17 @@
   "src": "media/img/sci.animals.animals-around-us.L2/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.animals.animals-around-us.L2/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "story.2": {
   "src": "media/img/sci.animals.animals-around-us.L2/story.2.webp",
   "credit": "po-po-pro, CC BY, via iNaturalist"
+ },
+ "story.4": {
+  "src": "media/img/sci.animals.animals-around-us.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.animals.animals-around-us.L2/summary.webp",

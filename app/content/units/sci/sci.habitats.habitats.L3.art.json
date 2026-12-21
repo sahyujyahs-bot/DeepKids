@@ -23,6 +23,10 @@
   "src": "media/img/sci.habitats.habitats.L3/expl.13.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.habitats.habitats.L3/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.habitats.habitats.L3/expl.2.webp",
   "credit": "Tom Field, CC BY, via iNaturalist"
@@ -102,6 +106,10 @@
  "intro": {
   "src": "media/img/sci.habitats.habitats.L3/intro.webp",
   "credit": "University of Washington; NOAA/OAR/OER., Public domain, via Wikimedia Commons"
+ },
+ "roots.0": {
+  "src": "media/img/sci.habitats.habitats.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.habitats.habitats.L3/setup.a1.0.webp",

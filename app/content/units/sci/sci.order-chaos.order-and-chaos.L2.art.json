@@ -19,17 +19,41 @@
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/expl.4.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/flow.a2.webp",
   "credit": "Balaji.B, CC BY 2.0, via Wikimedia Commons"
+ },
+ "flow.a3": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/flow.c1.webp",
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/flow.e1.webp",
   "drawn": true
  },
+ "flow.e2": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/intro.webp",
   "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/setup.a1.0.webp",
@@ -171,6 +195,10 @@
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.3.webp",
   "drawn": true
  },
+ "term.4": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.5": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.5.webp",
   "drawn": true
@@ -182,5 +210,9 @@
  "term.7": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.7.webp",
   "credit": "breic from USA, CC BY 2.0, via Wikimedia Commons"
+ },
+ "term.8": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L2/term.8.webp",
+  "drawn": true
  }
 }

@@ -1,0 +1,12 @@
+{
+ "unit": "sci.energy.transfers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A school buys fans that use half the electricity and runs them in two more rooms. Has energy been saved?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,165 @@
+{
+ "unit": "sci.states.liquids-up-close.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expected: water about 20 drops for each millilitre, and oil clearly more, often about 35 to 45. On paper, oil's weaker surface tension and lower weight for its size should give about twice as many drops. The exact numbers depend on the tip, and oil that wets the outside of the tip can hang in bigger drops and give a lower count. Write down what you really see. Only the comparison counts. If the three counts differ by more than 3, do them again more slowly."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "Count the soapy water last. Soap left in the dropper would change the water count. Expected: clearly more drops than plain water, roughly 30 to 50, like the oil. If soapy water gives about the same as plain water, write that down as a real result and try a little more soap."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.3.item",
+   "value": "a toothpick or a plain wooden stick to place the crumb (never a matchstick)"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.1.caption",
+   "value": "2. Fold a round paper in half, then fold the half into three equal parts like a paper fan. Open it out and mark every second crease arm to make a Y."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Make a paper Y. Fold a round paper in half. Then fold the half into three equal parts, like a paper fan, and open it out flat. Three creases cross at the centre, making six arms. Draw over every second arm in pencil. That is your Y, with three arms about 120 degrees apart. Hold it over a place where films meet. Do the arms line up with the films?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.say",
+   "value": "Which surface does water cling to most? Which does it cling to least? How can you tell?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Drops from the same dropper were round for water, for soapy water and for oil, and differed only in size. The count of drops in one millilitre should usually be clearly higher for soapy water than for plain water, because the soap lowers the surface tension."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Take one cubic centimetre of water, about a fifth of a teaspoon. Shaped as a cube, it would have 6 square centimetres of surface. Shaped as a ball, it has about 4.8. No other shape does better than the ball. Greek mathematicians suspected this more than two thousand years ago, and it was proved only in the 1800s. So when a liquid shrinks its surface as far as it can, it ends as a ball. The round shape of a drop is the result of every surface particle being pulled inwards at once. Nothing outside the drop shapes it. A liquid does have a shape of its own. We rarely see it, because the Earth's gravity flattens any large amount."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "In a heavy monsoon shower, the big drops that sting your arm can be 4 or 5 millimetres across, close to the largest size a raindrop can reach."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Blow through a straw into plain water. Bubbles rise and burst the moment they reach the top. Plain water has nothing in it to steady a thin sheet. The sheet drains and thins within a moment, and a thin spot cannot be mended, so the bubble breaks. Soap changes two things. It lowers the surface tension to well under half, so the sheet pulls on itself less. And it makes the sheet able to mend itself. A soap film is a sandwich: a layer of soap molecules, a thin layer of water, and another layer of soap molecules. If one spot is stretched thin, the soap molecules there are spread farther apart. With less soap, that spot's surface tension rises. The spot pulls harder than the film around it and draws liquid back in. A bubble bursts in the end because its water drains down or dries up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Blow a bubble on a straw and then leave the end of the straw open. The bubble slowly shrinks as its film squeezes the air back out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "So far this lesson has been about the surface of a liquid. Now look at the whole liquid as it flows. Tilt a jar of honey and a jar of water. The water runs at once. The honey creeps. When a liquid flows, its layers slide past one another, and each layer drags on the next. This inner friction is called viscosity. Honey has thousands of times the viscosity of water. People often think that a thick liquid must also have a strong surface. The two are separate. Mercury flows almost as easily as water and has nearly seven times water's surface tension. Honey is very viscous and has about the same surface tension as water. The lesson on thick and runny liquids shows how to race liquids against each other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Water at 20 degrees Celsius has a viscosity of about 1 in the unit scientists use, the millipascal-second. Coconut oil is about 30 to 50 and honey is several thousand to about 10,000, depending on the honey and the heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Air has viscosity too, about one fifty-fifth of water's. You might expect hot air to be thinner still. It is thicker. In a gas the particles are far apart and hardly hold each other. Layers of gas drag on each other in a different way. Particles fly from a fast layer into a slow one and speed it up. Others fly from the slow layer into the fast one and slow it down. Hotter particles fly faster and cross more often, so the layers drag harder. The Scottish physicist James Clerk Maxwell predicted in 1860 that a gas's viscosity would hardly change when the gas is squeezed. The result surprised him, so he wanted to test it. He and Katherine Clerk Maxwell tested them in the attic of their London home in 1865. She kept the fire going to hold the room at the temperatures they needed. The sums were right."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Purcell said that to feel what a bacterium meets, a person would have to swim in a pool of molasses, moving no faster than the hand of a clock."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "Which shape needs no ruler or compass to make?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "A free drop of water. Surface tension draws the ball for you."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "Why does the bubble blower always say that three is the magic number?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "Because in froth the films always meet in threes."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "What is the trouble with a bubble made of plain water?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "It has no staying power: a moment later it is gone."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "What kind of exam do bubble blowers love?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why does a camphor crumb on water look as if it is dancing?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "The surface keeps tugging it first one way and then another."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "What is the fastest way to lose a soap bubble?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Hold it tight in a dry hand."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.5",
+   "value": "Why: Nothing in plain water steadies a thin sheet, so it drains and breaks within a moment."
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.0",
+   "value": "It pops within a moment, because nothing steadies the thin sheet"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.why",
+   "value": "Plain water has nothing to steady a thin sheet and no way to mend a thin spot, so the sheet drains and breaks within a moment."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.2",
+   "value": "Three equal pulls can balance, and a line of four films shifts until it becomes threes"
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.6.2",
+   "value": "A thin sheet of plain water drains and breaks within a moment."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.why",
+   "value": "Plain water cannot steady a thin sheet, soap lowers the pull and mends thin spots, camphor weakens the surface on one side, and soap weakens it all round."
+  }
+ ]
+}

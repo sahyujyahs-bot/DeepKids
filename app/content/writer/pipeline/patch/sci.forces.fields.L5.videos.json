@@ -1,0 +1,5 @@
+{"unit": "sci.forces.fields.L5", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"How Michael Faraday Changed the World with a Magnet","channel":"SciShow","mins":4,"youtube":"32_3Um3a65s","why":"To hear how Faraday came to picture the field as lines in space, and how that changed the world."}},
+{"op":"set","path":"videos.1","value":{"title":"Electromagnetism 101","channel":"National Geographic","mins":3,"youtube":"Elv3WpL32UE","why":"To see how electricity and magnetism are linked, and how a magnet's field reaches out around it."}},
+{"op":"set","path":"videos.2","value":{"title":"What is an Electromagnetic Wave?","channel":"Physics Made Easy","mins":4,"youtube":"hk63uUhkZH4","why":"To see how a moving electric charge sends a wave out into space, the idea behind radio and light."}}
+]}

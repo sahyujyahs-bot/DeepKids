@@ -1,0 +1,20 @@
+{
+ "unit": "sci.chemistry.reaction-speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "A reaction takes 2 hours at 20 degrees. Each 10 degrees of extra heat doubles its speed. How many hours at 40 degrees?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A reaction doubles its speed for each 10 degrees of extra heat. Three such rises make it ____ times as fast."
+  },
+  {
+   "op": "set",
+   "path": "videos.2.why",
+   "value": "To see how heat changes how fast bacteria turn milk to curd."
+  }
+ ]
+}

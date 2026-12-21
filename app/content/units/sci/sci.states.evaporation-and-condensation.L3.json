@@ -111,7 +111,8 @@
     }
    ],
    "art": "A zoomed-in water surface with particles drawn as dots, a few fast ones flying up out of it into the air.",
-   "context": "This card says what evaporation is and why it happens even when water is not boiling."
+   "context": "This card says what evaporation is and why it happens even when water is not boiling.",
+   "tier": "req"
   },
   {
    "concept": "Where the water goes",
@@ -133,7 +134,8 @@
     }
    ],
    "art": "A puddle with arrows rising into the air, the air drawn full of tiny dots, and a cold steel plate above it with drops forming.",
-   "context": "This card answers a puzzle: when a puddle dries, where does its water go?"
+   "context": "This card answers a puzzle: when a puddle dries, where does its water go?",
+   "tier": "req"
   },
   {
    "concept": "What condensation is",
@@ -156,7 +158,8 @@
     }
    ],
    "art": "A cold steel tumbler of ice water with drops on its outside, and dots in the air slowing down and joining into drops on its surface.",
-   "context": "This card says what condensation is, and why drops appear on cold things."
+   "context": "This card says what condensation is, and why drops appear on cold things.",
+   "tier": "req"
   },
   {
    "concept": "Leaving and landing back, at the same time",
@@ -178,7 +181,8 @@
     }
    ],
    "art": "Two boxes side by side, each with a wet cloth: the open one with many arrows going up and away and few coming back, the closed one with equal arrows up and down.",
-   "context": "This card explains the Closed Box Test: why the cloth in the closed box stayed wet."
+   "context": "This card explains the Closed Box Test: why the cloth in the closed box stayed wet.",
+   "tier": "rec"
   },
   {
    "concept": "What makes things dry faster",
@@ -201,7 +205,8 @@
     }
    ],
    "art": "Four drawings in a row: a sun, a fan blowing, a towel spread wide, and a dry desert wind, each with a cloth drying fast.",
-   "context": "This card lists what speeds up drying, and why each one works."
+   "context": "This card lists what speeds up drying, and why each one works.",
+   "tier": "rec"
   },
   {
    "concept": "Boiling, and the white cloud above a pan",
@@ -223,7 +228,8 @@
     }
    ],
    "art": "A kettle spout with a clear gap just in front of it, then a white cloud of drops, then clear air again, each part labelled.",
-   "context": "This card explains boiling, and what the white cloud above a boiling pan really is."
+   "context": "This card explains boiling, and what the white cloud above a boiling pan really is.",
+   "tier": "rec"
   },
   {
    "concept": "Dew and fog",
@@ -245,7 +251,8 @@
     }
    ],
    "art": "A clear starry night over a garden and a parked car, then the same scene at dawn with drops shining on the grass and the car roof.",
-   "context": "This card explains where dew and fog come from."
+   "context": "This card explains where dew and fog come from.",
+   "tier": "rec"
   },
   {
    "concept": "Living things that drink the fog",
@@ -267,7 +274,8 @@
     }
    ],
    "art": "A black beetle standing head-down on the top of an orange sand dune in morning fog, with water drops running down their back to their mouth.",
-   "context": "This card is about a beetle who lives where it almost never rains, and drinks the fog."
+   "context": "This card is about a beetle who lives where it almost never rains, and drinks the fog.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -489,15 +497,27 @@
       },
       {
        "f": "Drops under the lid of an idli steamer",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A puddle shrinking on a sunny road",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A misty bathroom mirror",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mopped floor drying",
@@ -505,7 +525,11 @@
       },
       {
        "f": "A cold bottle wet on the outside",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sweat drying on your arm",
@@ -533,11 +557,19 @@
       },
       {
        "f": "Water dripping from an AC pipe",
-       "b": "C, condensation. The water is coming out of the air."
+       "b": "C, condensation. The water is coming out of the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt left behind in a dry salt pan",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fog on a winter morning",
@@ -565,7 +597,11 @@
       },
       {
        "f": "A wet umbrella drying open on the balcony",
-       "b": "E, evaporation. The water is going into the air."
+       "b": "E, evaporation. The water is going into the air.",
+       "img": {
+        "src": "media/cards/evaporation-and-condensation-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A misty window in a bus on a rainy day",
@@ -1540,7 +1576,8 @@
       "why": "Water kept leaving the cloth, as the drops on the lid showed. But the vapour had nowhere to go, so the air in the box became saturated. Then as many particles landed back as left. When the lid came off, the vapour could drift away, and the same cloth dried. 'Colder' is a fair guess, but both boxes were side by side in the same room."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Closed Box Test: can a wet cloth dry with the lid on?\": 2 clear plastic food boxes or glass jars of the same kind, 2 squares of old cotton cloth, bowl of water, small steel bowl or tumbler with 4 or 5 ice cubes, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1634,7 +1671,8 @@
      }
     }
    ],
-   "problem": "You cannot see water vapour. But a cold steel tumbler can show you where it is. Water vapour in the air turns into drops when it touches the cold steel, so the tumbler goes misty. The more water vapour there is in the air, the faster the tumbler goes misty. In this experiment, you use a cold tumbler as a water vapour detector in different places in your home."
+   "problem": "You cannot see water vapour. But a cold steel tumbler can show you where it is. Water vapour in the air turns into drops when it touches the cold steel, so the tumbler goes misty. The more water vapour there is in the air, the faster the tumbler goes misty. In this experiment, you use a cold tumbler as a water vapour detector in different places in your home.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Damp Air Hunt: which room has the dampest air?\": 1 steel tumbler, jug of ice water: half ice cubes, dry cloth, phone stopwatch or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1701,7 +1739,8 @@
      "adult": true,
      "parent": "Don't explain fully yet. It is enough for your child to say the water came up from the pot. The words evaporation and condensation come later, after the Closed Box Test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Under the Lid: where do these drops come from?\": covered pot of rice or dal that has just been cooking, dry steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1769,7 +1808,8 @@
       "why": "While the bottle was colder than the air, water vapour condensed on it. When it warmed up, the drops evaporated back into the air. The same water went from the air to the bottle and back again."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle That Mists and Then Dries\": steel or glass water bottle from the fridge, steel plate, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1855,7 +1895,8 @@
      }
     }
    ],
-   "problem": "Water particles are far too small to see. So in this activity, you and your family act them out. Each person is one water particle on a wet cloth. You will see what happens when the particles can walk away, and what happens when they cannot."
+   "problem": "Water particles are far too small to see. So in this activity, you and your family act them out. Each person is one water particle on a wet cloth. You will see what happens when the particles can walk away, and what happens when they cannot.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Leave and Land: act out a wet cloth\": few family members or friends, dupatta or a line of chalk, room with a door. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1928,7 +1969,8 @@
      },
      "parent": "On humid days in coastal cities, an AC can drip a lot of water. It is condensed water, but it can pick up dust, and mould can grow inside the AC. So never drink this water. It is fine for mopping or for plants."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The AC Pipe Mystery (if your home or a neighbour's has an AC)\": air conditioner that has been running, measuring jug or a 1-litre bottle, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1989,7 +2031,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Did Older Families Dry Clothes in the Monsoon?\": grandparent, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2047,7 +2090,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Hunt: evaporation or condensation?\": pencil and a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2154,7 +2198,8 @@
       "why": "On a rainy day the air already has a lot of water vapour, and still air doesn't carry the damp away. So water lands back on the cloth almost as fast as it leaves."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drying Diary: one handkerchief, one week\": one cotton handkerchief, peg and a place, notebook and a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2230,7 +2275,8 @@
      "say": "Which towel is drier? Which part of your idea helped most?",
      "kid": "Touch both towels. Which is drier? What helped most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dry in Two Hours: the rainy-day drying challenge\": 2 hand towels of the same kind, hangers, ceiling fan or table fan, dry bath towel, newspapers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2304,7 +2350,8 @@
      },
      "parent": "The warm mirror stays clear only for a few seconds, until it cools down. So breathe on it quickly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Mirror Clear\": small mirror or shiny steel plate, drop of liquid soap or shampoo, dry cloth or tissue, bowl of warm tap water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

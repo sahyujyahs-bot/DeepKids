@@ -19,12 +19,20 @@
   "src": "media/img/sci.materials.properties.L2/expl.4.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.materials.properties.L2/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.materials.properties.L2/flow.a2.webp",
   "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.materials.properties.L2/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.materials.properties.L2/flow.c1.webp",
   "drawn": true
  },
  "flow.e1": {
@@ -42,6 +50,10 @@
  "intro": {
   "src": "media/img/sci.materials.properties.L2/intro.webp",
   "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief"
+ },
+ "roots.0": {
+  "src": "media/img/sci.materials.properties.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.materials.properties.L2/setup.a1.0.webp",

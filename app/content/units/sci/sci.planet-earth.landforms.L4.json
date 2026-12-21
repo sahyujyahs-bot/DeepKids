@@ -38,7 +38,8 @@
    "perspectives": [],
    "one_view": "This card only names the shapes. The different ways of sorting land, and the trouble with the borders between landforms, come in later cards.",
    "art": "One wide side-view drawing of land from left to right: snowy mountains, a high flat plateau, a low green plain with a river, a sandy desert, a coast with waves and an island in the sea, each labelled.",
-   "context": "This card says what a landform is and names the six that the lesson covers."
+   "context": "This card says what a landform is and names the six that the lesson covers.",
+   "tier": "req"
   },
   {
    "concept": "Height is measured from the level of the sea",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "A side view with a blue sea line marked 0 metres and a ruler rising from it, with Chennai just above the line, Bengaluru at 900, Leh at 3,500 and Everest at 8,849.",
-   "context": "This card gives the starting line for every height in the lesson, so the numbers on later cards make sense."
+   "context": "This card gives the starting line for every height in the lesson, so the numbers on later cards make sense.",
+   "tier": "req"
   },
   {
    "concept": "A mountain is land that stands high and steep above the land around",
@@ -85,7 +87,8 @@
     }
    ],
    "art": "A hill and a mountain drawn side by side to the same scale, with a thermometer showing lower temperature higher up and a snow cap on the mountain, and a dotted question mark at the height where 'hill' might become 'mountain'.",
-   "context": "This card says what a mountain is and admits that no fixed height separates a hill from a mountain."
+   "context": "This card says what a mountain is and admits that no fixed height separates a hill from a mountain.",
+   "tier": "req"
   },
   {
    "concept": "A plateau is high land with a wide, fairly flat top",
@@ -101,7 +104,8 @@
    "perspectives": [],
    "one_view": "What a plateau is, and how the Deccan lava and the Tibetan uplift formed, are measured and agreed. The argument about what the Deccan eruptions did to life on Earth is given under the challenging views.",
    "art": "A side view of a plateau drawn like a table, with a city on top, steep edges at the sides, and a cut-away showing stacked layers of dark lava rock like steps.",
-   "context": "This card says what a plateau is and how the Deccan, where much of South India lives, was built."
+   "context": "This card says what a plateau is and how the Deccan, where much of South India lives, was built.",
+   "tier": "req"
   },
   {
    "concept": "A plain is wide, low, flat land, and rivers built most of the large ones",
@@ -124,7 +128,8 @@
     }
    ],
    "art": "A river flowing out of mountains and slowing on flat ground, dropping layers of brown silt, with green fields and villages on the level land on both sides.",
-   "context": "This card says what a plain is and shows that rivers carried the northern plains down from the mountains, grain by grain."
+   "context": "This card says what a plain is and shows that rivers carried the northern plains down from the mountains, grain by grain.",
+   "tier": "req"
   },
   {
    "concept": "A desert is land that gets very little rain, whether hot or cold",
@@ -147,7 +152,8 @@
     }
    ],
    "art": "Three deserts side by side: the Thar with scrub, a khejri tree and a camel, Ladakh with bare brown mountains and a monastery, and Antarctica with ice, each with a small rain gauge showing very little water.",
-   "context": "This card corrects the picture of a desert as hot sand: a desert is defined by how little rain falls."
+   "context": "This card corrects the picture of a desert as hot sand: a desert is defined by how little rain falls.",
+   "tier": "req"
   },
   {
    "concept": "A coast is where land meets sea, and India has coastal plains beside both seas",
@@ -162,7 +168,8 @@
    "perspectives": [],
    "one_view": "The positions of India's two coastal plains are plain map facts. The puzzle of how long a coast is comes in the next card.",
    "art": "A map of peninsular India with a thin green strip down the west coast and a wider green strip down the east coast, the two seas named, and small boats and river mouths on the eastern side.",
-   "context": "This card places India's two coastal plains, one beside the Arabian Sea and one beside the Bay of Bengal."
+   "context": "This card places India's two coastal plains, one beside the Arabian Sea and one beside the Bay of Bengal.",
+   "tier": "req"
   },
   {
    "concept": "A wiggly coast has no single length: the shorter the ruler, the longer the coast",
@@ -185,7 +192,8 @@
     }
    ],
    "art": "The same wiggly coastline drawn three times, stepped along with a long ruler, a medium ruler and a short ruler, with the total length written under each getting larger.",
-   "context": "This card explains the result of the Torn Coast Test, and why India's coast has two published lengths."
+   "context": "This card explains the result of the Torn Coast Test, and why India's coast has two published lengths.",
+   "tier": "rec"
   },
   {
    "concept": "An island has water all round, and India has two island groups in two seas",
@@ -209,7 +217,8 @@
     }
    ],
    "art": "A map of India with the Andaman and Nicobar chain in the Bay of Bengal and the Lakshadweep dots in the Arabian Sea, and a side view showing the Andaman peaks as the tips of an undersea mountain range.",
-   "context": "This card places India's two island groups, one in each sea, and says how each was made."
+   "context": "This card places India's two island groups, one in each sea, and says how each was made.",
+   "tier": "req"
   },
   {
    "concept": "Indira Point, India's southernmost point, shows that the edge of the land can move",
@@ -224,7 +233,8 @@
    "perspectives": [],
    "one_view": "The place of Indira Point and the sinking of the land in 2004 were measured by surveyors and are agreed.",
    "art": "A lighthouse standing in shallow sea at the tip of a forested island, with a small inset map showing Kanyakumari on the mainland and Indira Point far to the south-east.",
-   "context": "This card names India's southernmost point and uses it to show that land can sink or rise within a day."
+   "context": "This card names India's southernmost point and uses it to show that land can sink or rise within a day.",
+   "tier": "rec"
   },
   {
    "concept": "India has six physical divisions, from the northern mountains to the islands",
@@ -248,7 +258,8 @@
     }
    ],
    "art": "A map of India coloured in six shades with a key: mountains in the north, plains below them, a large plateau in the centre and south, desert in the west, thin coastal strips and two island groups.",
-   "context": "This card gives the six physical divisions of India, which sort the whole country by landform."
+   "context": "This card gives the six physical divisions of India, which sort the whole country by landform.",
+   "tier": "rec"
   },
   {
    "concept": "The Himalaya is young, still rising, and made of old sea floor",
@@ -275,7 +286,8 @@
     }
    ],
    "art": "Two blocks of land pushing together with the layers between them crumpling up into high folds, a small arrow labelled 'India moving north', and a coiled fossil shell drawn large near a snowy peak.",
-   "context": "This card tells how the Himalaya was made, and why shells from the sea lie high in the mountains."
+   "context": "This card tells how the Himalaya was made, and why shells from the sea lie high in the mountains.",
+   "tier": "rec"
   },
   {
    "concept": "The Western and Eastern Ghats are the raised edges of the Deccan, and they decide where the rain falls",
@@ -291,7 +303,8 @@
    "perspectives": [],
    "one_view": "The shape of the Ghats and the rain shadow are measured and agreed. How people and other beings live differently on each kind of land is a separate subject.",
    "art": "A side view from west to east across South India: the Arabian Sea, a narrow coast, the tall Western Ghats with rain clouds piling against them, the gently sloping Deccan plateau, the low broken Eastern Ghats, a wide coast and the Bay of Bengal.",
-   "context": "This card places the two Ghats at the edges of the Deccan and shows how a landform decides where rain falls."
+   "context": "This card places the two Ghats at the edges of the Deccan and shows how a landform decides where rain falls.",
+   "tier": "opt"
   },
   {
    "concept": "Mountains have roots: the Earth's crust floats on hotter, softer rock",
@@ -318,7 +331,8 @@
     }
    ],
    "art": "A cut-away of the Earth's outer layers with a mountain range above and a deep downward bulge of crust below it sinking into orange mantle, beside a small picture of an iceberg floating with most of it under water.",
-   "context": "This card shows what lies under a mountain, a discovery that began with a surveying puzzle in India."
+   "context": "This card shows what lies under a mountain, a discovery that began with a surveying puzzle in India.",
+   "tier": "opt"
   },
   {
    "concept": "Every landform is being built up and worn down at the same time",
@@ -341,7 +355,8 @@
     }
    ],
    "art": "One long picture of a river's journey: rock breaking on a high peak, a brown river carrying it across a plain, and a fan-shaped delta with mangrove trees growing into the sea, with arrows labelled 'pushed up' and 'worn down'.",
-   "context": "This card shows that landforms are not finished objects: each is being raised and worn away now."
+   "context": "This card shows that landforms are not finished objects: each is being raised and worn away now.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the Earth's landforms lie under the sea",
@@ -368,7 +383,8 @@
     }
    ],
    "art": "A cut-away of an ocean with the water drawn clear: a long undersea mountain ridge, a flat sea-floor plain, a deep trench with a tiny Everest drawn inside it for scale, and an island shown as the tip of a huge undersea mountain.",
-   "context": "This card looks under the sea, where most landforms are, and shows that 'tallest' depends on the starting line."
+   "context": "This card looks under the sea, where most landforms are, and shows that 'tallest' depends on the starting line.",
+   "tier": "opt"
   },
   {
    "concept": "The six landforms are found across the world, shaped in the same ways",
@@ -384,7 +400,8 @@
    "perspectives": [],
    "one_view": "The landforms named here and the ways they were made are well mapped and agreed by geographers of every country.",
    "art": "A world map with six small picture labels: the Andes, the Tibetan plateau, the Great Plains, the Sahara, the coast of Norway and the islands of Indonesia, each joined by a line to its Indian match on a small map of India.",
-   "context": "This card carries the six landforms from India out to the rest of the world."
+   "context": "This card carries the six landforms from India out to the rest of the world.",
+   "tier": "opt"
   },
   {
    "concept": "Who measures a mountain, and who names it? Radhanath Sikdar, Nain Singh Rawat and Chomolungma",
@@ -407,7 +424,8 @@
     }
    ],
    "art": "A man in pilgrim's clothes walking a mountain path with a string of beads in his hand, a far-off snowy peak labelled with three names (Chomolungma, Sagarmatha, Everest), and a desk with pages of sums beside it.",
-   "context": "This card credits the Indians who measured the Himalaya, and asks whose name for a landform ends up on the map."
+   "context": "This card credits the Indians who measured the Himalaya, and asks whose name for a landform ends up on the map.",
+   "tier": "opt"
   },
   {
    "concept": "The five tinai: how the old Tamil poets sorted land by its whole life, not only its shape",
@@ -434,7 +452,8 @@
     }
    ],
    "art": "Five small landscape panels in a row, each with its flower drawn above: blue kurinji on a mountain, jasmine in a forest pasture, a river plain with paddy, a seashore with a water lily and boats, and a dry cracked land with a lone tree.",
-   "context": "This card gives an old Indian way of sorting land that includes its living beings, beside the modern way that uses shape alone."
+   "context": "This card gives an old Indian way of sorting land that includes its living beings, beside the modern way that uses shape alone.",
+   "tier": "rec"
   },
   {
    "concept": "Other worlds have landforms too, and some are far larger than the Earth's",
@@ -449,7 +468,8 @@
    "perspectives": [],
    "one_view": "The landforms of the Moon and Mars have been photographed and measured by spacecraft from several countries, and the figures are agreed.",
    "art": "Three worlds side by side: the Earth with Everest, Mars with the much taller Olympus Mons to the same scale, and the Moon's cratered ground with a small rover.",
-   "context": "This card takes landforms beyond the Earth and shows the same forces making different shapes on other worlds."
+   "context": "This card takes landforms beyond the Earth and shows the same forces making different shapes on other worlds.",
+   "tier": "opt"
   },
   {
    "concept": "Why does the Earth have moving plates? Nobody knows for certain",
@@ -475,7 +495,8 @@
     }
    ],
    "art": "The Earth drawn with its plates outlined and arrows on them, beside Venus and Mars drawn with smooth unbroken shells, and a large question mark between them.",
-   "context": "This card marks where the science of landforms runs out: the cause behind the cause is still unknown."
+   "context": "This card marks where the science of landforms runs out: the cause behind the cause is still unknown.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -608,9 +629,9 @@
    "If you could watch your own town for a million years in one minute, what do you think you would see the ground do?"
   ],
   "art": [
-   "A split screen: a classroom on a flat coral island with palms and a turquoise lagoon outside, and a classroom in a high brown mountain village with snow peaks outside.",
+   "PERSON: A split screen. Left: a classroom on a flat coral island with children, palms and a turquoise lagoon visible outside. Right: a classroom in a high brown mountain village with children and snow peaks outside.",
    "A girl in a red jacket holding a coiled grey fossil shell up to a camera, with bare mountains behind her.",
-   "A cut-away of a coral island: a thin layer of sand and palms on top, thick pale coral rock below, and a dark old volcano deep underneath, with small corals building at the sunlit edge."
+   "A cut-away of a coral island: a thin layer of sand and palms on top, thick pale coral rock below, and a dark old volcano deep underneath, with small corals building at the sunlit edge. Blue sea on both sides."
   ]
  },
  "how_we_found_out": {
@@ -779,7 +800,7 @@
    "term": "Landform",
    "meaning": "A natural shape of the Earth's surface, such as a mountain, a plateau, a plain, a desert, a coast or an island.",
    "example": "The flat land round Thanjavur and the steep Nilgiris are two different landforms.",
-   "art": "A flat plain on the left and a steep mountain on the right."
+   "art": "A flat green plain on the left and a steep grey mountain with a snow cap on the right, joined in a single wide view. A small tree on the plain for size. Labels: plain, mountain."
   },
   {
    "term": "Geographer",
@@ -791,13 +812,13 @@
    "term": "Sea level",
    "meaning": "The average height of the sea's surface. People use it as the starting line for measuring how high land is.",
    "example": "A beach is at sea level, so its height above sea level is nearly zero.",
-   "art": "A beach with a line at the water's edge marked zero."
+   "art": "A beach with a blue sea on the left. A horizontal line at the water's edge marked zero, with a vertical metre scale rising up the slope from it. Palm trees on the sand. Label: sea level."
   },
   {
    "term": "Altitude",
    "meaning": "How high a place is above sea level, measured in metres. It is also called elevation.",
    "example": "A town high in the mountains has a high altitude, and visitors may feel breathless there.",
-   "art": "A mountain town with a metre scale up the side."
+   "art": "A mountain town on a steep slope with houses on terraces, and a vertical metre scale drawn up the side with a zero at sea level at the bottom and a high mark at the town. Label: altitude."
   },
   {
    "term": "Mountain",
@@ -809,19 +830,19 @@
    "term": "Hill",
    "meaning": "A rise of land with the same shape as a mountain, but lower and gentler. There is no agreed height where a hill becomes a mountain.",
    "example": "Chamundi Hill rises above the city of Mysuru.",
-   "art": "A rounded hill with a temple on top above a city."
+   "art": "A rounded green hill rising above a city of low buildings, with a small temple with a gopuram on its top. The slope is gentle. Label: hill."
   },
   {
    "term": "Range",
    "meaning": "A line of mountains that stand together.",
    "example": "The Western Ghats are a long range along India's west.",
-   "art": "A long line of blue mountains drawn along a coast."
+   "art": "A long line of blue mountains drawn along a coast, with the sea at left and palm trees on a narrow coastal strip. Peaks of equal height line up one after another. Label: range."
   },
   {
    "term": "Peak",
    "meaning": "The highest point of a mountain, where the top is narrow.",
    "example": "Climbers aim to reach the peak of a mountain.",
-   "art": "A mountain peak with a climber near the top."
+   "art": "A mountain peak drawn large and narrow at the top, with snow on the tip and a small flag at its highest point. A dotted line marks the top. Label: peak."
   },
   {
    "term": "Plateau",
@@ -839,31 +860,31 @@
    "term": "Plain",
    "meaning": "A large area of low, nearly level land.",
    "example": "The Ganga plain runs flat for hundreds of kilometres.",
-   "art": "A wide flat field of rice reaching to the horizon."
+   "art": "A wide flat field of rice reaching to a faraway horizon, green with a few palm trees and a narrow channel running through. The sky takes half the picture. Label: plain."
   },
   {
    "term": "Silt",
    "meaning": "Fine mud and sand that a river carries and drops where the water slows down.",
    "example": "After a flood, a thin layer of silt covers the fields.",
-   "art": "A river bank with a smooth brown layer of silt."
+   "art": "A river bank with a thick smooth brown layer of silt on the ground by the water, and a farmer's field behind. A small close-up circle shows the fine grains. Label: silt."
   },
   {
    "term": "Alluvial plain",
    "meaning": "A plain built from the silt that rivers have laid down over a very long time.",
    "example": "The northern plains of India are alluvial plains built by the Indus, the Ganga and the Brahmaputra.",
-   "art": "A river spreading brown silt over a wide plain."
+   "art": "A river spreading brown silt over a wide plain, seen from above, with the river branching into thin streams across green fields. Dark brown shading shows where silt is laid. Label: alluvial plain."
   },
   {
    "term": "Doab",
    "meaning": "The land between two rivers. The word means two waters.",
    "example": "In the northern plains, the land between the Ganga and the Yamuna is a doab.",
-   "art": "Two rivers side by side with the land between them shaded."
+   "art": "A map-like view of two rivers running side by side, blue, with the land between them shaded in pale green. Labels: Ganga, Yamuna, and doab for the shaded land."
   },
   {
    "term": "Desert",
    "meaning": "A region that gets very little rain or snow, so that few plants cover the ground. A desert can be hot or cold.",
    "example": "The Thar is a hot desert and Ladakh is a cold desert.",
-   "art": "A sandy desert on one side and a cold mountain desert on the other."
+   "art": "Two panels. Left: a sandy desert with dunes and a camel. Right: a cold mountain desert with bare brown slopes and a snowy ridge and no plants. Labels: Thar, Ladakh."
   },
   {
    "term": "Dune",
@@ -875,13 +896,13 @@
    "term": "Coast",
    "meaning": "The strip of land along the edge of the sea.",
    "example": "Chennai and Kochi are cities on India's coast.",
-   "art": "A shoreline with waves, a beach and palm trees."
+   "art": "A shoreline with waves arriving, a beach with golden sand, and a row of coconut palms behind. The sea is on the left and land on the right. Label: coast."
   },
   {
    "term": "Coastal plain",
    "meaning": "A belt of low, flat land between the sea and the higher land behind it.",
    "example": "India has a coastal plain beside the Arabian Sea and another beside the Bay of Bengal.",
-   "art": "A strip of flat land between the sea and a line of hills."
+   "art": "A cross-section: sea on the left, a strip of flat land in the middle, and a line of hills on the right. The flat strip is shaded green and labelled coastal plain."
   },
   {
    "term": "Peninsula",
@@ -893,19 +914,19 @@
    "term": "Backwater",
    "meaning": "Calm water behind a beach, joined to the sea by channels.",
    "example": "Kerala has long, quiet backwaters where boats move between the palms.",
-   "art": "A narrow calm channel with palms and a boat."
+   "art": "A narrow calm channel of green water edged with coconut palms, with a Kerala houseboat or small wooden boat in the middle. A thin sand bar and the sea beyond at the far end. Label: backwater."
   },
   {
    "term": "Island",
    "meaning": "A piece of land with water on every side.",
    "example": "Kavaratti in Lakshadweep is an island with sea all round.",
-   "art": "A small green island in a blue sea."
+   "art": "A small green island with a few palms on it, with a sandy rim, surrounded by deep blue sea on every side. A dotted ring shows water all round. Label: island."
   },
   {
    "term": "Archipelago",
    "meaning": "A group or chain of islands.",
    "example": "The Andaman and Nicobar Islands are an archipelago in the Bay of Bengal.",
-   "art": "A chain of small islands in a row across a sea."
+   "art": "A chain of small green islands in a row across a blue sea, seen from above, with a few larger islands among them. A thin dotted line joins them. Label: archipelago."
   },
   {
    "term": "Coral",
@@ -917,7 +938,7 @@
    "term": "Limestone",
    "meaning": "A rock made mostly from the hard cups of corals and shells.",
    "example": "Coral islands are built of limestone.",
-   "art": "A pale rock with tiny shell shapes in it."
+   "art": "A pale rock cut open, with tiny shell shapes and small coral pieces visible in it. A magnified circle shows the shells packed into the stone. Label: limestone."
   },
   {
    "term": "Volcano",
@@ -929,13 +950,13 @@
    "term": "Tsunami",
    "meaning": "A train of huge sea waves, usually made when an earthquake shakes the sea floor.",
    "example": "A great tsunami crossed the Indian Ocean on 26 December 2004.",
-   "art": "A huge wave approaching a coast, with a warning sign."
+   "art": "A huge wave rising and about to hit a coast with palm trees and houses, with a blue-and-white warning sign beside the beach. An arrow shows the wave's direction. Label: tsunami."
   },
   {
    "term": "Earthquake",
    "meaning": "A shaking of the ground when rock deep underground breaks or slips.",
    "example": "Earthquakes along the Himalaya show that two plates are still pressing together.",
-   "art": "A cracked road and a swaying lamp post."
+   "art": "A cracked road with a big crack across it and a street lamp post leaning at an angle beside it. Short wavy lines around show shaking. Label: earthquake."
   },
   {
    "term": "Physical division",
@@ -947,13 +968,13 @@
    "term": "Plate",
    "meaning": "One of the large slabs into which the Earth's hard outer shell is broken. The plates move a few centimetres each year.",
    "example": "The plate that carries India is moving north and pushing into Asia.",
-   "art": "Two plates of the Earth's crust with arrows pushing together."
+   "art": "A cross-section of two plates of the Earth's crust shown as two slabs, with big arrows pushing them together and a crumple at the meeting point. The land above has India on the left. Labels: plate, plate."
   },
   {
    "term": "Fold mountain",
    "meaning": "A mountain made where two plates push together and the rock between them crumples upward.",
    "example": "The Himalaya is a range of fold mountains.",
-   "art": "Layers of rock folded upward like a pushed cloth."
+   "art": "A side view of layers of rock folded upward like a pushed cloth, with the layers coloured in bands. Two arrows push inward from both sides. A snow-capped fold on top. Label: fold mountain."
   },
   {
    "term": "Fossil",
@@ -971,61 +992,61 @@
    "term": "Ghats",
    "meaning": "Two lines of hills and mountains along the western and eastern edges of the Deccan plateau, called the Western Ghats and the Eastern Ghats. The word also means steps.",
    "example": "The Western Ghats rise close behind the coast of Kerala and Karnataka.",
-   "art": "A long dark ridge of hills behind a green coast."
+   "art": "A long dark ridge of hills rising behind a narrow green coast, with a blue sea on the left. Terraced steps are drawn on the hillside to hint at the word steps. Label: Western Ghats."
   },
   {
    "term": "Monsoon",
    "meaning": "The seasonal winds that bring the main rains. In most of India the main rain falls from about June to September.",
    "example": "Monsoon winds from the sea bring heavy rain to the coast each June.",
-   "art": "Dark clouds moving from a sea over a green coast."
+   "art": "Dark rain clouds moving in from the sea at the left over a green coast with palm trees, with slanted rain falling on the land. A bold arrow shows the wind from the sea. Label: monsoon."
   },
   {
    "term": "Rain shadow",
    "meaning": "The dry area on the far side of a mountain range from the rain-bearing wind.",
    "example": "The land east of the Western Ghats is drier because the mountains take the rain from the wind.",
-   "art": "A mountain with rain on one side and dry land on the other."
+   "art": "A mountain seen from the side, with rain falling on the left side with green vegetation and dry brown land on the right. An arrow shows wind carrying clouds from the left. Labels: rain, rain shadow."
   },
   {
    "term": "Crust",
    "meaning": "The hard outer layer of the Earth, which is thin compared with the whole planet.",
    "example": "We live and build on the Earth's crust.",
-   "art": "A cut-away Earth with a thin skin on top."
+   "art": "The Earth cut away in a wedge, with a very thin brown skin drawn on the top over a thick layer below. A magnified edge shows how thin the skin is compared with the whole Earth. Label: crust."
   },
   {
    "term": "Mantle",
    "meaning": "The layer of the Earth below the crust. Its rock is so hot that it flows very slowly.",
    "example": "The crust rests on the mantle, a little like a block of wood floating on water.",
-   "art": "A cut-away Earth with a thick layer under the thin crust."
+   "art": "The Earth cut away in a wedge, with a thin crust on top and a thick orange layer beneath. Slow curved arrows inside the orange layer show it flowing. Labels: crust, mantle."
   },
   {
    "term": "Density",
    "meaning": "How much material is packed into the same space. A dense thing is heavy for its size.",
    "example": "A steel spoon sinks in water while a wooden spoon floats, because steel is denser than wood.",
-   "art": "A steel spoon sinking and a wooden spoon floating in a bowl."
+   "art": "A bowl of water with a steel spoon lying at the bottom and a wooden spoon floating on top. A small arrow shows the steel spoon sinking. Labels: steel, wood."
   },
   {
    "term": "Isostasy",
    "meaning": "The balance by which the crust floats on the mantle, so that high mountains have deep roots.",
    "example": "A tall block of wood floating in a bucket sticks up higher than a thin block and also reaches deeper.",
-   "art": "Two blocks of wood floating in a bucket, one tall and one thin."
+   "art": "A bucket of water with two blocks of wood floating in it, a tall one and a thin one. The tall block sticks higher out of the water and also reaches deeper below it. Dotted line marks the water level."
   },
   {
    "term": "Weathering",
    "meaning": "The slow breaking of rock by sun, frost, water, plant roots and other living beings.",
    "example": "The roots of a peepal growing in a crack widen the crack and break the rock.",
-   "art": "A peepal root splitting an old wall."
+   "art": "An old wall of stone with a green peepal plant growing from a crack, its roots visible inside the crack, widening it so a gap opens. A few broken pieces lie below. Label: weathering."
   },
   {
    "term": "Erosion",
    "meaning": "The carrying away of broken rock and soil by water, wind or ice.",
    "example": "Rain washes loose soil from a bare hillside into a stream.",
-   "art": "Brown water running down a bare hill."
+   "art": "Brown water running down a bare hillside, carrying soil in streaks, into a small stream at the bottom. A few bushes in the corner with their roots exposed. Label: erosion."
   },
   {
    "term": "Deposition",
    "meaning": "The dropping of rock and soil pieces in a new place, when the water or wind carrying them slows down.",
    "example": "A river drops silt where it reaches flat land and slows.",
-   "art": "A river slowing and spreading brown silt."
+   "art": "A river flowing from steep land on the left to flat land on the right, slowing down. Brown silt settles in a fan on the flat ground. Arrows show the slowing water. Label: deposition."
   },
   {
    "term": "Delta",
@@ -1043,7 +1064,7 @@
    "term": "Trench",
    "meaning": "A deep, narrow valley in the ocean floor.",
    "example": "The Mariana Trench in the Pacific Ocean is the deepest place in the sea.",
-   "art": "A deep dark gash in the sea floor."
+   "art": "A cross-section of the sea with a flat sea floor and a deep narrow gash cut into it. The depth gets darker towards the bottom. Labels: sea, trench."
   },
   {
    "term": "Continent",
@@ -1055,7 +1076,7 @@
    "term": "Survey",
    "meaning": "The careful measuring of land so that maps can be made.",
    "example": "Surveyors measured angles to far-off peaks to work out their heights.",
-   "art": "A surveyor with a tripod looking at a distant peak."
+   "art": "A tripod with a surveying instrument on a hillside, pointed at a far peak, with a thin dotted line from the instrument to the peak and an angle marked. No person in the picture. Label: survey."
   },
   {
    "term": "Tinai",
@@ -1067,13 +1088,13 @@
    "term": "Crater",
    "meaning": "A bowl-shaped hollow made when a rock from space strikes the ground, or when a volcano's top collapses.",
    "example": "Lonar lake in Maharashtra fills a crater.",
-   "art": "A round bowl-shaped hollow with water in it."
+   "art": "A round bowl-shaped hollow in the ground, with a lake of green water in the middle, a raised rim around it and a ring of rocks. Seen from above, with a small tree for scale. Label: crater."
   },
   {
    "term": "Plate tectonics",
    "meaning": "The slow movement of the Earth's plates. It builds mountains, opens oceans and causes most earthquakes and volcanoes.",
    "example": "Plate tectonics explains why sea shells are found high in the Himalaya.",
-   "art": "The Earth's plates drawn as puzzle pieces with arrows."
+   "art": "The Earth's plates drawn as jigsaw puzzle pieces covering a globe, each piece coloured differently, with arrows showing which way each piece pushes against its neighbour. Label: plates."
   },
   {
    "term": "Carbon dioxide",
@@ -1085,13 +1106,13 @@
    "term": "Asteroid",
    "meaning": "A rocky body that circles the Sun and is much smaller than a planet.",
    "example": "An asteroid that struck the Earth is thought to have made a huge crater long ago.",
-   "art": "A small rocky asteroid in space near the Sun."
+   "art": "A small grey rocky asteroid, uneven and pitted, in black space with the Sun as a yellow ball at the far left. A dotted orbit line round the Sun passes through the asteroid. Label: asteroid."
   },
   {
    "term": "Tide",
    "meaning": "The slow rise and fall of the sea's surface each day.",
    "example": "At low tide the water retreats and shows more of the beach.",
-   "art": "A beach at low tide and the same beach at high tide."
+   "art": "Two panels of the same beach. Left: at low tide, a wide stretch of wet sand with the sea far off. Right: at high tide, water covering the sand almost up to the palms. A mark on a post shows the level."
   },
   {
    "term": "Map scale",
@@ -1310,7 +1331,8 @@
       "why": "The thread follows every bend, so it measures the most. The longer strips step across the small bends and give shorter totals."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Torn Coast Test: does a wiggly coast have one length?\": sheet of newspaper, sticky tape, ruler marked in centimetres, paper, scissors, piece of cotton thread about 1.5 metres long, pencil and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1420,7 +1442,11 @@
       },
       {
        "f": "The Thar in Rajasthan is a hot one.",
-       "b": "Desert"
+       "b": "Desert",
+       "img": {
+        "src": "media/cards/landforms-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ladakh, high in the Himalaya, is a cold one, because the mountains block the rain clouds.",
@@ -1679,7 +1705,8 @@
      "parent": "Land heights in India are measured above mean sea level, which is the average level of the sea over a long time. Look for a height number on a station name board on your next train journey.",
      "think": "Where would you put zero if you wanted to measure how high your home is?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where is zero? Measuring the same place from two starting lines\": ruler or a measuring tape, paper and a pencil, table, flight of stairs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1776,7 +1803,8 @@
      "adult": false,
      "think": "Which border on your map would you most like to check in a real atlas?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Place India's six divisions on your own map\": atlas, plain paper and coloured pencils, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1888,7 +1916,8 @@
      "parent": "The Ganga plain was built in this way, one thin layer at a time. Pour the muddy water onto a plant or onto the ground outside, so that the mud does not block the sink.",
      "think": "If a river keeps dropping silt for millions of years, what kind of land does it build?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A river drops its silt: a tray model of a plain and a delta\": large steel tray or a baking tray, book or two, jug or a mug, 3 spoons of soil or fine sand, water, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1979,7 +2008,8 @@
      ],
      "think": "Is one way of describing land the right one, or do we need both?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Describe your own place in two ways: by its shape, and by its whole life\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2158,7 +2188,8 @@
      ],
      "think": "Which landform near your home would you add to the map?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A dough map of India: build the six divisions and the islands\": piece of cardboard about 40 centimetres square, atta, salt, water, poster colours or water colours and a brush, pencil, handful of sand or dry used tea leaves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2301,7 +2332,8 @@
     "Ask a farmer or a gardener how they hold soil on a slope, and try their way."
    ],
    "your_turn": "Invent your own way to hold soil on the slope using things from home, and test it against the bare slope. What did you change, what stayed the same and what did you find?",
-   "safety": "A grown-up pierces the bottle cap with a nail, holding the cap on a board and away from the child's hands. Keep plastic bags away from babies and children under five. Work over a tray or near a drain, so that muddy water is easy to wipe up."
+   "safety": "A grown-up pierces the bottle cap with a nail, holding the cap on a board and away from the child's hands. Keep plastic bags away from babies and children under five. Work over a tray or near a drain, so that muddy water is easy to wipe up.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold the hill: stop the rain from washing a slope away\": piece of stiff cardboard covered with a plastic bag, two or three books, steel bowl, two cups of soil or soil and sand mixed, plastic bottle with a cap, water, dry leaves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -105,7 +105,7 @@
    "term": "Monotreme",
    "meaning": "A monotreme is a mammal who lays eggs. There are five kinds alive: the platypus and four kinds of echidna.",
    "example": "A platypus mother lays about two soft-shelled eggs and then feeds the hatched babies on milk.",
-   "art": "A platypus and a spiny echidna side by side, each with a small round egg beside them."
+   "art": "A platypus and a spiny echidna side by side on a plain background, each with one small round soft-shelled egg beside her. Label: monotremes."
   },
   {
    "term": "Placenta",
@@ -123,7 +123,7 @@
    "term": "Vestigial part",
    "meaning": "A vestigial part is a small leftover of a part that was bigger and did more in an animal's ancestors.",
    "example": "Your tailbone is a vestigial part. It is what is left of a tail.",
-   "art": "A human skeleton seen from the side with the small tailbone at the bottom of the backbone circled."
+   "art": "A human skeleton seen from the side, standing, with the small curl of the tailbone at the bottom of the backbone circled in red. Label: tailbone."
   },
   {
    "term": "DNA",
@@ -144,7 +144,8 @@
     "The platypus has fur and milk like other mammals and lays eggs like a reptile or a bird. Her branch split from ours very early."
    ],
    "perspectives": [],
-   "art": "A tree drawn sideways with a time line under it, the five groups at the branch tips, and faint dotted twigs that end early to show relatives who died out."
+   "art": "A tree drawn sideways with a time line under it, the five groups at the branch tips, and faint dotted twigs that end early to show relatives who died out.",
+   "tier": "req"
   },
   {
    "concept": "The features of a group arrived one at a time",
@@ -157,7 +158,8 @@
     "Feathers are a feature of a side branch. In the Feature Ladder only the pigeon had them."
    ],
    "perspectives": [],
-   "art": "A staircase of six steps labelled backbone, lungs, four limbs, amnion, fur and milk, born alive, with one of the seven animals standing on each step and the pigeon beside the crocodile."
+   "art": "A staircase of six steps labelled backbone, lungs, four limbs, amnion, fur and milk, born alive, with one of the seven animals standing on each step and the pigeon beside the crocodile.",
+   "tier": "req"
   },
   {
    "concept": "Why some fish breathe air",
@@ -170,7 +172,8 @@
     "Mudskippers hop over the wet mud at Point Calimere in Tamil Nadu and at Coringa in Andhra Pradesh."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a murrel's head showing the gills and, above them, an air chamber with a bubble of air inside, and an arrow from her mouth at the water surface."
+   "art": "A cut-away drawing of a murrel's head showing the gills and, above them, an air chamber with a bubble of air inside, and an arrow from her mouth at the water surface.",
+   "tier": "rec"
   },
   {
    "concept": "Lungs are older than legs",
@@ -183,7 +186,8 @@
     "When Tiktaalik's relatives moved into shallow water about 375 million years ago, they already had lungs."
    ],
    "perspectives": [],
-   "art": "Three fish in a row cut open to show a lung in a bichir, a lung in a lungfish, and a silver swim bladder in a carp, with an arrow from 'lung' to 'swim bladder'."
+   "art": "Three fish in a row cut open to show a lung in a bichir, a lung in a lungfish, and a silver swim bladder in a carp, with an arrow from 'lung' to 'swim bladder'.",
+   "tier": "req"
   },
   {
    "concept": "From fin to limb: Tiktaalik and Acanthostega",
@@ -196,7 +200,8 @@
     "Five fingers is not the oldest number. Acanthostega had eight."
    ],
    "perspectives": [],
-   "art": "Three limbs in a row with the bones drawn in and matching bones in matching colours: the fleshy fin of a lobe-finned fish, the fin of Tiktaalik with a wrist, and the eight-fingered limb of Acanthostega."
+   "art": "Three limbs in a row with the bones drawn in and matching bones in matching colours: the fleshy fin of a lobe-finned fish, the fin of Tiktaalik with a wrist, and the eight-fingered limb of Acanthostega.",
+   "tier": "req"
   },
   {
    "concept": "Why did animals with limbs first leave the water?",
@@ -222,7 +227,8 @@
      "explanation": "Warm, shallow water holds little oxygen. A flat head and a neck let an animal lift the nose into the air without swimming up. On this idea the body changed for breathing first, and walking was a later use for it."
     }
    ],
-   "art": "A wooded river bank 365 million years ago with a limbed fish-like animal resting half in the water, small millipedes on the mud and tall fern-like plants behind."
+   "art": "A wooded river bank 365 million years ago with a limbed fish-like animal resting half in the water, small millipedes on the mud and tall fern-like plants behind.",
+   "tier": "opt"
   },
   {
    "concept": "Mammals who lay eggs",
@@ -235,7 +241,8 @@
     "Kangaroos and other pouched mammals are on our side of the split. Their babies are born alive, very small, and finish growing in the pouch."
    ],
    "perspectives": [],
-   "art": "A platypus mother curled in a burrow with two small round eggs held between her belly and her tail, and a small drawing of a hatched baby taking milk from the fur on her belly."
+   "art": "A platypus mother curled in a burrow with two small round eggs held between her belly and her tail, and a small drawing of a hatched baby taking milk from the fur on her belly.",
+   "tier": "rec"
   },
   {
    "concept": "Milk is older than birth without an egg, and your DNA shows it",
@@ -248,7 +255,8 @@
     "Broken yolk genes in humans sit beside the same neighbouring genes as the working yolk genes of a hen."
    ],
    "perspectives": [],
-   "art": "Three strips of DNA one above the other, labelled hen, platypus and human: three bright blocks on the hen's, one bright and two faded on the platypus's, and three faded, cracked blocks on the human's."
+   "art": "Three strips of DNA one above the other, labelled hen, platypus and human: three bright blocks on the hen's, one bright and two faded on the platypus's, and three faded, cracked blocks on the human's.",
+   "tier": "opt"
   },
   {
    "concept": "In-between does not mean unfinished",
@@ -261,7 +269,8 @@
     "A snake lost her legs. Losing a feature is evolution too."
    ],
    "perspectives": [],
-   "art": "A platypus swimming under water with eyes closed, her bill sweeping over the mud, and faint ripple lines coming from a small prawn hidden under a stone."
+   "art": "A platypus swimming under water with eyes closed, her bill sweeping over the mud, and faint ripple lines coming from a small prawn hidden under a stone.",
+   "tier": "opt"
   },
   {
    "concept": "Birds are dinosaurs, so what is a reptile?",
@@ -283,7 +292,8 @@
      "explanation": "Others say 'reptile' is still a useful word for scaly animals who take their warmth from outside and lay shelled eggs on land. On this view a group can describe a way of living, as long as we remember that it is not a whole branch."
     }
    ],
-   "art": "A small family tree with three tips, a monitor lizard, a mugger crocodile and a crow, where the crocodile and the crow share a fork that the lizard is not on."
+   "art": "A small family tree with three tips, a monitor lizard, a mugger crocodile and a crow, where the crocodile and the crow share a fork that the lizard is not on.",
+   "tier": "req"
   },
   {
    "concept": "The same feature can arise many times",
@@ -296,7 +306,8 @@
     "A dolphin and a shark have the same smooth shape for fast swimming, but one is a mammal and the other a fish."
    ],
    "perspectives": [],
-   "art": "Four mothers with newborn live young beside them: a viper, a guppy, a shark and a cow, with a small label 'arose separately' under each."
+   "art": "Four mothers with newborn live young beside them: a viper, a guppy, a shark and a cow, with a small label 'arose separately' under each.",
+   "tier": "rec"
   },
   {
    "concept": "Old parts in new bodies",
@@ -309,7 +320,8 @@
     "Some pythons have two tiny claws near the tail, the leftovers of back legs."
    ],
    "perspectives": [],
-   "art": "A whale drawn from the side with the small hip bones shown inside her body, and below her a small four-legged hoofed animal wading in a river."
+   "art": "A whale drawn from the side with the small hip bones shown inside her body, and below her a small four-legged hoofed animal wading in a river.",
+   "tier": "rec"
   },
   {
    "concept": "How scientists check the family tree with DNA",
@@ -322,7 +334,8 @@
     "DNA can also tell which fish a piece of fish in a market came from."
    ],
    "perspectives": [],
-   "art": "Three short strips of letters one above the other, labelled human, cow and hen, with the letters that differ from the human strip circled: few on the cow's, more on the hen's."
+   "art": "Three short strips of letters one above the other, labelled human, cow and hen, with the letters that differ from the human strip circled: few on the cow's, more on the hen's.",
+   "tier": "rec"
   },
   {
    "concept": "Moving continents carried the branches apart",
@@ -335,7 +348,8 @@
     "In rocks about 68 million years old at Dholi Dungri in Gujarat, a fossil snake 3.5 metres long was found coiled round a dinosaur egg, beside a hatchling."
    ],
    "perspectives": [],
-   "art": "A map of the Indian Ocean long ago with India drawn as an island moving north, a small frog on India and a small frog on a fragment labelled Seychelles."
+   "art": "A map of the Indian Ocean long ago with India drawn as an island moving north, a small frog on India and a small frog on a fragment labelled Seychelles.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -499,7 +513,7 @@
    "If you kept a fish, what would you want to find out about her first?"
   ],
   "art": [
-   "A village tank in May shrunk to a small brown pool, with cracked dry mud all round, stone steps high and dry, and villagers wading in with baskets.",
+   "A village tank in May shrunk to a small brown pool, with cracked dry mud all round and stone steps high and dry. On the bottom step stands an empty brass pot. No people.",
    "A crowd of carp hanging just under the surface of muddy water with their mouths open at the top.",
    "A girl of ten kneeling on cracked mud, lifting a curled plate of dried mud to find a long dark fish with a flat head lying in soft mud beneath.",
    "A tall brass pot with a narrow neck, filled to the brim, with a steel plate pressed on top and a stone on the plate, and a cat watching from a wall.",
@@ -535,7 +549,11 @@
       },
       {
        "f": "A fish can drown.",
-       "b": "TRUE. A murrel or a climbing perch must gulp air. Held under water with no way up, she can drown."
+       "b": "TRUE. A murrel or a climbing perch must gulp air. Held under water with no way up, she can drown.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Some snakes give birth to live young.",
@@ -559,7 +577,11 @@
       },
       {
        "f": "A platypus mother has no teats.",
-       "b": "TRUE. Her milk comes out through openings in the skin, and the babies take it from her fur."
+       "b": "TRUE. Her milk comes out through openings in the skin, and the babies take it from her fur.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your DNA holds broken instructions for making egg yolk.",
@@ -575,11 +597,19 @@
       },
       {
        "f": "The platypus stopped evolving millions of years ago.",
-       "b": "FALSE. Her branch gained new features, such as a bill that senses electric signals."
+       "b": "FALSE. Her branch gained new features, such as a bill that senses electric signals.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A snake is a tetrapod, a four-limbed animal.",
-       "b": "TRUE. Her ancestors were lizards with four legs. The group is named for the ancestors."
+       "b": "TRUE. Her ancestors were lizards with four legs. The group is named for the ancestors.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warm water holds more dissolved oxygen than cold water.",
@@ -696,59 +726,115 @@
      "items": [
       {
        "f": "Whale shark",
-       "b": "Backbone > skeleton of cartilage"
+       "b": "Backbone > skeleton of cartilage",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rohu, a carp",
-       "b": "Backbone > bony skeleton > thin fan fins"
+       "b": "Backbone > bony skeleton > thin fan fins",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Seahorse",
-       "b": "Backbone > bony skeleton > thin fan fins"
+       "b": "Backbone > bony skeleton > thin fan fins",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Murrel, an air-breathing fish",
-       "b": "Backbone > bony skeleton > thin fan fins"
+       "b": "Backbone > bony skeleton > thin fan fins",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lungfish",
-       "b": "Backbone > bony skeleton > fleshy fins with bones"
+       "b": "Backbone > bony skeleton > fleshy fins with bones",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bullfrog",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Caecilian, a legless amphibian",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "House gecko",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "King cobra",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mugger crocodile",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > crocodiles"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > crocodiles",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "House crow",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Penguin",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Platypus",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Echidna",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kangaroo",
@@ -756,11 +842,19 @@
       },
       {
        "f": "Fruit bat",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dolphin",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Human",
@@ -1020,7 +1114,8 @@
      },
      "context": "This is the last step of Air in Water. Here you explain your results and link them to fish in a warm pond."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Air in Water: why would a fish ever need to breathe air?\": clear glass tumblers of the same size and shape, clean bottles with caps, drinking water, small pot with a lid, fridge, three paper slips marked COLD, sunny window sill or another warm place. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1183,7 +1278,8 @@
      },
      "context": "This is the last step of Lap or Suck. Here you work out the means and say what the model shows and what it leaves out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lap or Suck: how much does a teat help a baby drink?\": flat steel plate with a rim, clean cotton handkerchief or a piece of clean cotton cloth, drinking straw, tablespoon and two steel tumblers, drinking water, phone timer or a clock with a seconds hand, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1284,7 +1380,8 @@
      },
      "context": "This is the last step of the Feature Ladder. Here you ask what the steps show, and add yourself to the table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Feature Ladder: which features came first?\": sheet of paper, colour pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1382,7 +1479,8 @@
      },
      "context": "This is the last step of Old Parts in Your Body. Here you say what the leftovers have in common."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Old Parts in Your Body: goosebumps, a tailbone and a wrist tendon\": ice cube or a cloth dipped in cold water, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1462,7 +1560,8 @@
      },
      "context": "This is the last step of Count the Differences. Here you turn the counts into a family tree and compare it with the tree from body features."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Differences: reading the family tree from letters\": squared paper or plain paper, colour pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1537,7 +1636,8 @@
      },
      "context": "This is the last step of Gulp Watch. Here you compare the two counts and explain them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gulp Watch: which fish come up for air? (if there is an aquarium or a pet shop near you)\": aquarium with a fighting fish or a gourami, phone timer or a watch, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1616,7 +1716,8 @@
      },
      "context": "This is the last step of Predict the In-between Animal. Here you compare your prediction with the real fossil."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Predict the In-between Animal: what should a fossil between fish and frogs look like?\": sheet of paper and a pencil, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1723,7 +1824,8 @@
      },
      "context": "This is day 3 of Five Hundred Million Years on a String. Here you tell the story of the timeline and measure three gaps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Hundred Million Years on a String: a timeline of the vertebrates\": string or wool, measuring tape or a ruler, paper, clothes pegs or sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1823,7 +1925,8 @@
      },
      "context": "This is the last step of A Fin That Can Do a Push-up. Here you compare the two fins and say what each is good for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Fin That Can Do a Push-up\": thin sticks from a coconut-leaf broom, cardboard from an old carton, rubber bands and sticky tape, scissors, 200 gram packet of salt, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

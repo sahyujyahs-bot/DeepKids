@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.colour.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why Is The Sky Blue? Easy At-Home Experiment",
+    "channel": "The Action Lab",
+    "mins": 3,
+    "youtube": "-Xx7sPPTu3Y",
+    "why": "A home experiment with a torch and water shows why the sky looks blue and the sunset looks red."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "C. V. Raman: The Light That Changed Colour | Why Is the Sea Blue? | Raman Jayanti",
+    "channel": "Orbitra.in_English",
+    "mins": 8,
+    "youtube": "G_Dhtr7TfSk",
+    "why": "C. V. Raman, on a voyage home from England, questioned the old answer for the colour of the sea."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Most Amazing Animal Eyes | The Peacock Mantis Shrimp | Love Nature",
+    "channel": "Love Nature",
+    "mins": 3,
+    "youtube": "eGuZifKr0h4",
+    "why": "The mantis shrimp's many colour sensors are shown, with the animal's eyes described on their own terms."
+   }
+  }
+ ]
+}

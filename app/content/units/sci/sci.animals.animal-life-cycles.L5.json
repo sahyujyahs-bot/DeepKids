@@ -33,7 +33,7 @@
    "term": "Nymph",
    "meaning": "A nymph is the young of an insect that has no pupa stage. A nymph grows by shedding their skin several times.",
    "example": "A cicada nymph lives underground and drinks sap from tree roots.",
-   "art": "A brown, wingless cicada nymph with strong digging front legs, in a small burrow beside a root."
+   "art": "A brown wingless cicada nymph with strong, bent, spade-like front legs in a small burrow in dark soil, beside a pale tree root it drinks sap from. Label: nymph."
   },
   {
    "term": "Periodical cicada",
@@ -156,7 +156,8 @@
     "In Life Bars, the adult part of the cicada's bar was only about one millimetre long."
    ],
    "perspectives": [],
-   "art": "Five bars of equal length for five animals, each split into a 'young' part and an 'adult' part of very different sizes."
+   "art": "Five bars of equal length for five animals, each split into a 'young' part and an 'adult' part of very different sizes.",
+   "tier": "req"
   },
   {
    "concept": "The periodical cicada: seventeen years underground",
@@ -169,7 +170,8 @@
     "In a big emergence there can be more than 300 cicadas for every square metre of ground under the trees."
    ],
    "perspectives": [],
-   "art": "A cutaway of soil under a tree: nymphs of different sizes drinking from roots at different depths, and one nymph digging up towards the surface."
+   "art": "A cutaway of soil under a tree: nymphs of different sizes drinking from roots at different depths, and one nymph digging up towards the surface.",
+   "tier": "req"
   },
   {
    "concept": "How does a cicada count the years?",
@@ -182,7 +184,8 @@
     "The last signal is warmth. The nymphs wait just below the surface until the soil reaches about 18 degrees Celsius."
    ],
    "perspectives": [],
-   "art": "A nymph on a root with a small tally of marks beside them, and above the ground a tree shown four times: in leaf, bare, in leaf, bare."
+   "art": "A nymph on a root with a small tally of marks beside them, and above the ground a tree shown four times: in leaf, bare, in leaf, bare.",
+   "tier": "req"
   },
   {
    "concept": "Safety in a crowd: predator satiation",
@@ -195,7 +198,8 @@
     "Many bamboos flower and seed together once in many years. Rats and birds cannot eat all the seed."
    ],
    "perspectives": [],
-   "art": "A tree trunk covered with hundreds of cicadas, and three birds on a branch with full bellies, not looking at them."
+   "art": "A tree trunk covered with hundreds of cicadas, and three birds on a branch with full bellies, not looking at them.",
+   "tier": "req"
   },
   {
    "concept": "Why 13 and 17, and not 12 or 16?",
@@ -221,7 +225,8 @@
      "explanation": "The cycles seem to change in jumps of four years. Cold periods in the past may have slowed growth and stretched the cycles step by step. On this view, 13 and 17 need no special reason. They may simply be where the jumps happened to stop."
     }
    ],
-   "art": "A number line from 12 to 18 with 13 and 17 circled, and small predator faces under the numbers that 2 or 3 divide exactly."
+   "art": "A number line from 12 to 18 with 13 and 17 circled, and small predator faces under the numbers that 2 or 3 divide exactly.",
+   "tier": "rec"
   },
   {
    "concept": "The salmon: river, sea and home again",
@@ -234,7 +239,8 @@
     "Eels do the opposite. An Indian mottled eel grows up in rivers and ponds, then swims to the sea to spawn once and die."
    ],
    "perspectives": [],
-   "art": "A loop drawn on a map: a stream with eggs in gravel, a lake with small fish, a river to the sea, a big silver fish in the ocean, and a red fish swimming back up the same river."
+   "art": "A loop drawn on a map: a stream with eggs in gravel, a lake with small fish, a river to the sea, a big silver fish in the ocean, and a red fish swimming back up the same river.",
+   "tier": "req"
   },
   {
    "concept": "How a salmon finds home",
@@ -247,7 +253,8 @@
     "Olive ridley turtles also return to the coast where they hatched. They seem to use the Earth's magnetism."
    ],
    "perspectives": [],
-   "art": "A river that forks into two branches, with fish with open noses turning into one branch and fish with small cotton plugs in their noses spreading into both."
+   "art": "A river that forks into two branches, with fish with open noses turning into one branch and fish with small cotton plugs in their noses spreading into both.",
+   "tier": "req"
   },
   {
    "concept": "From fresh water to salt water: the body's salt switch",
@@ -260,7 +267,8 @@
     "Hilsa, salmon and eels can make the switch. Most of the fish in a pond or in the open sea cannot."
    ],
    "perspectives": [],
-   "art": "The same fish drawn twice: in a river with arrows of water going in and drops of urine going out, and in the sea with a small arrow of water going out and salt being pushed out at the gills."
+   "art": "The same fish drawn twice: in a river with arrows of water going in and drops of urine going out, and in the sea with a small arrow of water going out and salt being pushed out at the gills.",
+   "tier": "opt"
   },
   {
    "concept": "Breed once, or breed many times",
@@ -273,7 +281,8 @@
     "Crows, hens, cats, hilsa and humans are iteroparous."
    ],
    "perspectives": [],
-   "art": "Two time lines: one with a single very tall bar at the end labelled 'salmon', one with many small bars spread out labelled 'elephant'."
+   "art": "Two time lines: one with a single very tall bar at the end labelled 'salmon', one with many small bars spread out labelled 'elephant'.",
+   "tier": "rec"
   },
   {
    "concept": "A dead salmon feeds a forest",
@@ -286,7 +295,8 @@
     "Olive ridley eggs that fail to hatch feed crabs, ants and the plants of the dune."
    ],
    "perspectives": [],
-   "art": "A bear dropping a half-eaten salmon under tall trees beside a stream, with small arrows from the fish into the soil and up into the tree roots."
+   "art": "A bear dropping a half-eaten salmon under tall trees beside a stream, with small arrows from the fish into the soil and up into the tree roots.",
+   "tier": "opt"
   },
   {
    "concept": "Why so many young? The egg budget",
@@ -299,7 +309,8 @@
     "A hilsa may lay more than a million eggs in a season and gives them no care."
    ],
    "perspectives": [],
-   "art": "A ball of dough beside two plates: one with four large dough eggs and one with about fifty tiny ones."
+   "art": "A ball of dough beside two plates: one with four large dough eggs and one with about fifty tiny ones.",
+   "tier": "rec"
   },
   {
    "concept": "If every egg lived",
@@ -312,7 +323,8 @@
     "Bacteria in warm milk can double every half hour or so. That is how a spoon of curd sets a whole pot overnight."
    ],
    "perspectives": [],
-   "art": "A drawing of two frogs, then a pond full of frogs, then a whole map covered in frogs, with a large question mark."
+   "art": "A drawing of two frogs, then a pond full of frogs, then a whole map covered in frogs, with a large question mark.",
+   "tier": "opt"
   },
   {
    "concept": "The immortal jellyfish: a life cycle that can run backwards",
@@ -325,7 +337,8 @@
     "The Life Bars drawing has no bar for this jellyfish, because their life has no fixed end to measure to."
    ],
    "perspectives": [],
-   "art": "A circle of stages: egg, swimming larva, polyp on a rock, small medusa, adult medusa, with one extra arrow curving back from the adult medusa to the polyp."
+   "art": "A circle of stages: egg, swimming larva, polyp on a rock, small medusa, adult medusa, with one extra arrow curving back from the adult medusa to the polyp.",
+   "tier": "rec"
   },
   {
    "concept": "Cells that change jobs",
@@ -338,7 +351,8 @@
     "A newt can grow back a lost leg. Cells near the wound go back to a simpler state and then build the new leg."
    ],
    "perspectives": [],
-   "art": "A muscle cell and a nerve cell, each with the same row of switches inside, but with different switches turned on."
+   "art": "A muscle cell and a nerve cell, each with the same row of switches inside, but with different switches turned on.",
+   "tier": "rec"
   },
   {
    "concept": "Why do most bodies wear out?",
@@ -364,7 +378,8 @@
      "explanation": "Animals built like hydra and some jellyfish keep cells that can renew every part of the body. For them, wearing out may not be built in. Other scientists reply that we have not watched these animals for long enough to be sure."
     }
    ],
-   "art": "Three animals on a line marked 'wears out fast' at one end and 'hardly wears out' at the other: a salmon, an elephant and a tiny hydra."
+   "art": "Three animals on a line marked 'wears out fast' at one end and 'hardly wears out' at the other: a salmon, an elephant and a tiny hydra.",
+   "tier": "opt"
   },
   {
    "concept": "More strange timetables",
@@ -377,7 +392,8 @@
     "The purple frog of the Western Ghats lives underground nearly all year. They come up for a few days in the first monsoon rains to breed."
    ],
    "perspectives": [],
-   "art": "Four small pictures: an axolotl with feathery gills, a green aphid giving birth to a tiny aphid, a clownfish in a sea anemone, and fish eggs in cracked dry mud."
+   "art": "Four small pictures: an axolotl with feathery gills, a green aphid giving birth to a tiny aphid, a clownfish in a sea anemone, and fish eggs in cracked dry mud.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -530,11 +546,11 @@
   ],
   "art": [
    "A girl of nine with a small torch crouching under big trees at dusk, looking at a single round hole in the mud.",
-   "A brown wingless cicada nymph gripping tree bark at knee height, with the skin split down the back and a pale soft cicada pulling out.",
-   "An empty brown cicada skin on a tree trunk in morning light, and a black drongo on a wire fence wiping his beak.",
+   "A cicada nymph gripping tree bark at knee height, its brown skin split down the back, while a pale soft cicada with crumpled wings pulls out of it. Warm glow of a small torch.",
+   "An empty brown cicada skin clinging to a tree trunk in morning light, and a black drongo on a wire fence wiping his beak. Label: the empty skin.",
    "An older woman tying bundles of green leaves on a veranda, talking to a worried girl.",
-   "Night under the trees: the ground full of small holes, tree trunks covered in climbing nymphs, villagers with torches, tins and bags.",
-   "Sunrise: a drongo with puffed feathers on a fence ignoring a cicada flying past, and tree trunks still covered in cicadas.",
+   "Night under the trees: the ground full of small round holes, tree trunks covered in climbing brown nymphs, torches glowing in the background, and tins and bags set on the ground. No people.",
+   "Sunrise: a black drongo with puffed feathers on a fence, ignoring a cicada that flies past him. Tree trunks below are still covered in cicadas. Label: too many to eat.",
    "A girl holding a fallen twig with a row of small slits, looking down at the ground under a big tree."
   ]
  },
@@ -1061,7 +1077,8 @@
      },
      "context": "This is the last step of the Crowd Test. Here you explain your results and say what the model leaves out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crowd Test: is it safer to come out alone or all together?\": dry rajma or kabuli chana, bath towel, steel tumbler, phone timer or a clock with a seconds hand, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1233,7 +1250,8 @@
      },
      "context": "This is the last step of the Home Stream Test. Here you explain your results and compare your nose with a salmon's."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Stream Test: how weak a smell can your nose follow?\": liquid with a strong smell: vanilla essence, small steel katoris or cups of the same kind, any other small cups or tumblers, teaspoon, small slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1331,7 +1349,8 @@
      },
      "context": "This is the last step of Life Bars. Here you compare the five bars and think about an animal whose bar cannot be drawn."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Life Bars: how much of a life is spent growing up?\": sheet of paper, colour pencil or crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1423,7 +1442,8 @@
      },
      "context": "This is the last step of Run It Backwards. Here you say what the dough model shows and what it leaves out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Run It Backwards: a dough model of the immortal jellyfish\": atta dough or play clay, plate, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1527,7 +1547,8 @@
      },
      "context": "This is the last step of the Egg Budget. Here you match big eggs and small eggs to the lives of real animals."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Egg Budget: many small eggs or a few big ones?\": atta dough or play clay, plates, one dry chana, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1619,7 +1640,8 @@
      },
      "context": "This is the last step of Three Survival Curves. Here you match each curve to real animals."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Survival Curves: when in life do most animals die?\": squared paper, colour pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1729,7 +1751,8 @@
      },
      "context": "This is the last step of the Salt Switch. Here you explain the results and link them to a fish in the sea."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salt Switch: what does salt water do to living cells?\": potato, knife and a chopping board, steel or glass tumblers, salt, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1903,7 +1926,8 @@
      },
      "context": "This is the last day of the Dal Jar Watch. Here you work out what share of the eggs became adults."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dal Jar Watch: a whole life cycle inside one seed (if you find pulse beetles)\": whole moong, clean whole seeds of the same kind, glass or clear plastic jar, small cup or katori, thin cotton cloth and rubber bands, hand lens, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2002,7 +2026,8 @@
      },
      "context": "This is the last step of the Fish Pass. Here you build, test and improve your own design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fish Pass: get a hilsa past a barrage\": books or boxes, steel katoris, kitchen foil or pieces of cardboard, jug of water and a tumbler, ruler, large tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2088,7 +2113,8 @@
      },
      "context": "This is the last step of Design a Life Cycle. Here you compare your design with real animals and test it in another home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Life Cycle: fit a timetable to a home\": paper and a pencil, colour pencils, your Life Bars drawing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

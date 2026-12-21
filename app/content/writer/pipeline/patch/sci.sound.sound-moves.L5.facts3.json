@@ -1,0 +1,40 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "In its first 380,000 years the universe was packed with a hot gas that glowed. Pushes passed through that gas as sound waves, at close to half the speed of light. Then the gas cooled, and the waves stopped where they were. We can still see their pattern in the oldest light we can detect, and in how galaxies are spread across the sky. Galaxies are slightly more likely to be about 500 million light-years apart, the distance that the earliest sound waves had managed to travel. A light-year is the distance light travels in a year, about 9.5 million million kilometres. Measuring this gap helps astronomers work out how the universe has grown."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries the Sun was thought to be a steady, quiet glow. In the early 1960s at Caltech in California, Robert Leighton and his colleagues measured the movement of the Sun's surface by the tiny shifts in its colour. They found patches rising and falling about every five minutes. At first people thought this was just boiling in the outer gas. In 1970 Roger Ulrich argued that these were sound waves trapped inside the Sun. In 1971 John Leibacher and Robert Stein argued the same. The waves would ring the whole ball like a bell. Then in 1975 Franz-Ludwig Deubner measured the pattern of the waves across the Sun and found it matched what the sound-wave idea predicted. The belief that the Sun was silent and steady gave way, because the instruments kept showing it ringing. Astronomers now use that ringing to study the Sun from the inside."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Robert Leighton, Roger Ulrich, John Leibacher, Robert Stein, Franz-Ludwig Deubner"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.3",
+   "value": "J. W. Leibacher and R. F. Stein, 'A new description of the solar five-minute oscillation', Astrophysical Letters 7, 1971"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Taittiriya Upanishad 2.1, Kena Upanishad 1.2 and Tao Te Ching chapter 41: the numbers match standard editions; the exact wording ('the greatest sound is barely heard' depends on the translation) needs a reader of the text.",
+    "All times and speeds in the experiments are worked out on paper from 343 metres each second (re-checked 12 Dec 2026); a real run should come within about 5 to 7 percent. The wall for the Clap-Echo Beat depends on the family's place."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 24 confirmed, 4 corrected, 1 softened, 2 left. Corrected: the early-universe sound speed (close to half of light's, not 58 percent), and the first name of Leibacher (John, not Christopher)."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

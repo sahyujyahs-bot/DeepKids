@@ -26,43 +26,43 @@
    "term": "Core",
    "meaning": "The very centre of the Sun, where hydrogen joins into helium and makes energy. It is about 15 million degrees Celsius.",
    "example": "Almost all of the Sun's energy is made in its core, which reaches about a quarter of the way out from the centre.",
-   "art": "A cut-open Sun with a small bright orange core in the middle."
+   "art": "A yellow-orange Sun cut open like an orange. In the very middle a small bright orange core. The wider layers around it are paler yellow. Label: core."
   },
   {
    "term": "Radiative zone",
    "meaning": "The thick layer around the core where energy moves outwards as light. The light is taken in and sent out again, over and over.",
    "example": "Energy takes thousands of years to cross this zone, because it keeps changing direction.",
-   "art": "A cut-open Sun with a wide middle layer and a zigzag arrow going outwards."
+   "art": "A Sun cut open. Around the small core a wide middle layer is drawn. A zigzag arrow starts at the core and goes outward through it, turning at each step. Label: radiative zone."
   },
   {
    "term": "Convection",
    "meaning": "Hot material rising, cooling and sinking again, so that it goes round in a loop.",
    "example": "Water in a pot on the stove rises in the middle, spreads out, cools and sinks at the edge.",
-   "art": "A pot of water with arrows rising in the middle and sinking at the sides."
+   "art": "A pot of water on a flame with arrows rising in the middle, bending outward at the top and sinking down at the sides in a loop. Bubbles and steam on top. Label: convection."
   },
   {
    "term": "Convection zone",
    "meaning": "The outer layer inside the Sun, where hot gas boils upwards in huge loops.",
    "example": "The Sun's convection zone is the outer third of the Sun, from the surface down.",
-   "art": "A cut-open Sun with arrows looping in the outer layer."
+   "art": "A Sun cut open. In its outer layer big looping arrows go up in some places and down in others like boiling soup. The inside is a smooth glow. Label: convection zone."
   },
   {
    "term": "Photosphere",
    "meaning": "The layer we call the Sun's surface. It is where the gas becomes clear enough for light to escape into space. It is about 5,500 degrees Celsius.",
    "example": "Every normal picture of the Sun shows the photosphere. It is only a few hundred kilometres thick.",
-   "art": "A close-up of the Sun's bright surface covered in tiny grains."
+   "art": "A close-up of the Sun's bright surface in orange and yellow, covered in tiny grains like a grainy skin. A small ruler on the edge shows the grains are small beside the Sun. Label: photosphere."
   },
   {
    "term": "Granule",
    "meaning": "One bubble of hot gas rising at the Sun's surface. A granule is about 1,000 kilometres wide, and it lasts about ten minutes.",
    "example": "A close-up of the Sun looks like boiling rice or a pot of dal, with thousands of granules.",
-   "art": "A close-up of the Sun's surface like a bubbling pot, with bright bubbles and dark lanes."
+   "art": "A close-up of the Sun's surface like a boiling pot. Bright yellow bubbles rise, each with darker lanes between them. A few arrows show gas rising in the bubbles and sinking in the dark lanes. Label: granules."
   },
   {
    "term": "Chromosphere",
    "meaning": "A thin layer above the photosphere. It glows pinkish red and can be seen only when the Moon covers the Sun in an eclipse.",
    "example": "In a total solar eclipse, a thin red rim shows round the edge of the Moon. That is the chromosphere.",
-   "art": "The black Moon covering the Sun, with a thin pink-red rim showing round it."
+   "art": "A black Moon disc covering the Sun in a total eclipse, with a thin pink-red rim of glow showing all round the edge of the Moon. Dark sky and a few stars. Label: chromosphere."
   },
   {
    "term": "Corona",
@@ -74,7 +74,7 @@
    "term": "Plasma",
    "meaning": "A gas so hot that its atoms are broken apart into tiny charged pieces, so it can carry electricity and is pushed and pulled by magnets.",
    "example": "The Sun is made of plasma. A bolt of lightning also turns the air into plasma for a moment.",
-   "art": "A glowing ball of gas with tiny plus and minus signs inside it."
+   "art": "A glowing ball of hot gas with small plus and minus signs drifting all through it. Small arrows show the pieces moving apart. A magnet beside it bends a thin stream. Label: plasma."
   },
   {
    "term": "Sunspot",
@@ -92,7 +92,7 @@
    "term": "Solar cycle",
    "meaning": "The rise and fall in the number of sunspots, over about 11 years on average.",
    "example": "In a year of many spots, the Sun is busy with flares. In a year of few spots, it is quiet.",
-   "art": "A wavy line graph of sunspot numbers going up and down over many years."
+   "art": "A wavy line graph with years along the bottom and sunspot numbers up the side. The line rises and falls in waves over many years, repeating. A small mark shows the average gap between peaks. Label: solar cycle."
   },
   {
    "term": "Solar flare",
@@ -110,7 +110,7 @@
    "term": "Solar wind",
    "meaning": "A steady stream of charged pieces flowing outwards from the Sun's corona in every direction.",
    "example": "The solar wind passes the Earth at about 400 kilometres in every second.",
-   "art": "Arrows streaming out from the Sun and flowing round the Earth."
+   "art": "A Sun at the left with arrows streaming out of it in every direction, thin and yellow. Some arrows curve round a small blue Earth on the right and pass on. Label: solar wind."
   },
   {
    "term": "Aurora",
@@ -122,19 +122,19 @@
    "term": "Space weather",
    "meaning": "Changes in the Sun's wind and eruptions that can affect the Earth, its satellites and its power lines.",
    "example": "A strong space storm can disturb a compass and radio signals.",
-   "art": "A small satellite near the Earth with a wave of glowing gas heading for it."
+   "art": "A small satellite near a blue Earth. A big wave of glowing gas from the Sun at the left is heading towards it. A small power line on the Earth shows a spark. Label: space weather."
   },
   {
    "term": "Spectrum",
    "meaning": "All the colours that light is made of, spread out in a row.",
    "example": "A rainbow is a spectrum of sunlight made by raindrops.",
-   "art": "A band of colours from red to violet."
+   "art": "A glass prism at the left. A white ray goes in and a band of colours from red to violet comes out on a screen at the right. The colours are evenly spaced. Label: spectrum."
   },
   {
    "term": "Spectral line",
    "meaning": "A thin bright or dark line in a spectrum. Each kind of atom makes its own pattern of lines.",
    "example": "Dark lines in the Sun's spectrum tell us which atoms are in the Sun.",
-   "art": "A rainbow band crossed by many thin dark lines."
+   "art": "A rainbow band from red to violet crossed by many thin dark lines of different widths. Small atom shapes beside some of the lines. Label: spectral lines."
   },
   {
    "term": "Atmosphere",
@@ -154,7 +154,8 @@
     "The chromosphere and corona are easy to see only in a total solar eclipse, when the Moon blocks the bright photosphere."
    ],
    "art": "A cut-open Sun showing six layers in colours from a bright core to a faint outer corona, each labelled.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun has no solid surface: its edge is where light can escape",
@@ -166,7 +167,8 @@
     "From far away, a cloud on a hill looks like a solid shape, but if you walk into it you find only thin mist."
    ],
    "art": "A glass of milky water lit from below, with a black-and-white card lowered into it and fading from sight at one depth.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun boils: granules and giant loops of gas",
@@ -178,7 +180,8 @@
     "In a cup of hot tea, steam rises from the top, and the cooler tea at the edge sinks."
    ],
    "art": "A close-up of the Sun's surface like boiling dal, with bright grains and thin dark lanes, beside a pot of dal on a stove.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Sunspots are cooler patches held by magnetic fields",
@@ -190,7 +193,8 @@
     "Never look at the Sun to find sunspots."
    ],
    "art": "A close-up of the Sun with a dark centre of a sunspot, a lighter ring round it, and a small Earth drawn beside it for size.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun spins, and its middle turns faster than its poles",
@@ -202,7 +206,8 @@
     "From Earth, the Sun seems to take about 27 days to turn, a little longer than 25, because the Earth is moving round the Sun as well."
    ],
    "art": "A ball of the Sun with three spots at different positions on different days and arrows showing movement, faster near the equator.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The sunspot cycle: busy years and quiet years",
@@ -214,7 +219,8 @@
     "More flares and eruptions mean more chance of space weather around the solar maximum."
    ],
    "art": "A wavy graph of sunspot numbers over 60 years with three high peaks and three low valleys, and small pictures of busy and quiet Suns.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Flares and giant eruptions",
@@ -226,7 +232,11 @@
     "Flares can switch off radio signals on the sunlit side of the Earth for a short time."
    ],
    "art": "A bright loop of gas rising above a sunspot group, with a flash of white light and a cloud heading away from the Sun.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The solar wind: the Earth is inside the Sun's atmosphere",
@@ -238,7 +248,8 @@
     "A comet's tail points away from the Sun even when the comet is moving away from it, because the wind pushes the tail."
    ],
    "art": "The Sun in the middle with arrows of wind streaming outwards past all the planets, and a huge faint bubble drawn round the whole solar system.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Aurora: the Earth's magnetic field guides the wind to the poles",
@@ -250,7 +261,8 @@
     "A compass needle can wobble during a strong space storm."
    ],
    "art": "Green and red curtains of light over snowy mountains, and a side view of the Earth with its magnetic field bending the wind round it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Space weather, and how India's Aditya-L1 watches the Sun",
@@ -262,7 +274,8 @@
     "Pigeons and some other animals use the Earth's magnetic field to find their way, and scientists are studying whether storms confuse them."
    ],
    "art": "A small satellite near a small Earth, a spacecraft nearer to the Sun, and arrows of a cloud coming from the Sun.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Reading sunlight: the Sun's barcode of dark lines",
@@ -274,7 +287,8 @@
     "The lines also showed helium in the Sun in 1868, before anyone had found helium on Earth."
    ],
    "art": "A rainbow band of colours crossed by many thin dark lines, with labels pointing to sodium, hydrogen and calcium lines.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The colour of a star tells its temperature",
@@ -286,7 +300,8 @@
     "A blacksmith judges the heat of iron by its colour, from dull red to bright orange to near white."
    ],
    "art": "Three stars side by side, red, yellow-white and blue-white, with a thermometer showing the temperature of each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why is the corona so much hotter than the surface?",
@@ -306,7 +321,8 @@
      "who": "Nanoflare heating",
      "explanation": "The magnetic field lines are tangled and snapped all the time by the churning surface. Each snap is a tiny flare. Billions of them add up to heat the corona."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -476,7 +492,7 @@
   "art": [
    "A dark room at the observatory with a round white table, a bright picture of the Sun on it with three dark spots, and a girl on a stool beside her mother.",
    "A girl holding an orange with a round sticker up to a desk lamp, turning it on a pencil, while a tall man in a grey coat watches.",
-   "A misty hillside at Kodaikanal with the observatory tower rising out of cloud.",
+   "A misty hillside in Kodaikanal with pine trees and clouds rolling in. A white observatory tower with a dome stands out of the cloud on the top of the ridge. The sky is pale grey. Label: Kodaikanal Solar Observatory.",
    "The white table at dawn with a thin dark scratch at the eastern edge of the Sun's picture, and the girl and her mother leaning over it."
   ]
  },
@@ -540,7 +556,7 @@
    "In the Glowing Fog experiment, the edge of the milky water was only how far you could see. What other edges are like that?",
    "Are you inside the Sun's atmosphere, or beside it? Does the answer change how you feel about the Sun?"
   ],
-  "art": "A glass of milky water lit from below with a fuzzy glowing top, beside a picture of the Sun with its wind streaming out past a small Earth."
+  "art": "A glass of milky water lit from below with a fuzzy glowing top, beside a drawing of the Sun with its wind streaming out as faint lines past a small blue Earth. Hand reaching into the glow is not drawn. Labels: glowing fog, solar wind."
  },
  "how_we_found_out": {
   "story": "In the 1950s, many scientists pictured the Sun's outer atmosphere as a calm shell that hung round the Sun and thinned out with distance. Space between the planets was thought to be empty. But comet tails always point away from the Sun, even when the comet is moving away from it. In 1951 Ludwig Biermann said that something must be flowing out from the Sun and pushing them. In 1958 Eugene Parker, a young American physicist, worked out that gas as hot as the corona cannot stay still. It must stream outwards as a wind. Some experts doubted him. Parker later said that two experts who judged his paper advised against publishing it, but the journal's editor, the Indian-born astrophysicist Subrahmanyan Chandrasekhar, decided to publish it. In 1962 the spacecraft Mariner 2 measured a steady wind of charged pieces on its way to Venus. The wind was real, and space was not empty.",
@@ -601,7 +617,11 @@
       },
       {
        "f": "Sunspots are found in this layer.",
-       "b": "The photosphere. Spots are cooler patches held by magnetic fields."
+       "b": "The photosphere. Spots are cooler patches held by magnetic fields.",
+       "img": {
+        "src": "media/cards/the-sun-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In a total eclipse, a thin pink-red rim shows at the edge of the Moon. It comes from this layer.",
@@ -617,7 +637,11 @@
       },
       {
        "f": "The solar wind begins in this layer.",
-       "b": "The corona. It is so hot that its gas streams away."
+       "b": "The corona. It is so hot that its gas streams away.",
+       "img": {
+        "src": "media/cards/the-sun-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Parker Solar Probe flew through this layer in 2021.",
@@ -1232,7 +1256,8 @@
      "think": "The Sun is a ball of gas. Where might its edge be? If you could get there, could you put your hand into it?",
      "context": "In this last step, you say what you found and link it to the Sun."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Glowing Fog: where does a ball of gas end?\": tall clear jar or glass at least 12 cm deep, 500 millilitres of water, strip of white card 3 cm wide and 20 cm long, ruler and a black marker, teaspoon and a small cup of milk, torch, room where you can make it dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1399,7 +1424,8 @@
      "think": "In your pan, one small loop took a few seconds. A granule on the Sun is about 1,000 kilometres wide and lasts about ten minutes. Why would a much bigger loop take longer to go round?",
      "context": "In this last step, you say what you found and link it to the Sun."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Boiling Pot: how the Sun's surface churns\": wide steel pan or kadai, 1 litre of water, half a teaspoon of ground black pepper, gas stove or an induction plate, clock or phone with a seconds timer, sturdy stool. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1584,7 +1610,8 @@
      "think": "If every atom has its own pattern, how could you tell what a faraway star is made of?",
      "context": "In this last step, you say what you found and see how astronomers use it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun's Barcode: split light into colours with a CD\": old CD or DVD that nobody needs, torch with a white light, piece of red cellophane or red sweet wrapper, small candle with a safe holder, 2 pieces of black card, tubelight or CFL bulb that is switched on, tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1663,7 +1690,8 @@
      "think": "The picture shows a sharp edge. If there is no ground, what can that edge be? You will find out in the Glowing Fog experiment.",
      "context": "In this step, you draw the Sun and meet the puzzle this lesson will answer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun in Pictures: what do you notice?\": phone, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1818,7 +1846,8 @@
      "think": "The Sun is gas, not a solid ball. A spot near its pole takes longer to go round than a spot at its middle. What would the orange need to do to copy that?",
      "context": "In this last step, you say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spin the Orange: how a spot proves the Sun turns\": 1 orange, 3 round stickers or bindis, pencil or a thin skewer, clock or phone with a seconds timer, table lamp or window light behind you. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1942,7 +1971,8 @@
      "think": "In space, it is not the solid Earth that makes the Sun's wind bend. What part of the Earth is like the katori?",
      "context": "In this last step, you say what you found and link it to the Earth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Stream Past a Stone: how a wind flows round the Earth\": large tray, jug of water, small steel katori turned upside down, ruler, pinch of turmeric or ground pepper, thick book, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2100,7 +2130,8 @@
      "think": "If your spot reaches the edge on day 12, when will it come back, if it lasts?",
      "context": "In this last step, you say what your diary showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sunspot Diary: how long does the Sun take to turn?\": phone, 5 sheets of paper, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2230,7 +2261,8 @@
      },
      "context": "In this last step, you decide on a tilt for the whole year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun-Facing Stand: find the tilt for solar panels in your city\": sheet of stiff card about 15 cm by 20 cm, straight pencil or a bamboo skewer, small lump of clay or atta dough, protractor, thick book or a box, sunny balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2968,7 +3000,8 @@
    ],
    "a": 2,
    "outcome": 5,
-   "why": "A flash of light moves at the speed of light and takes about 8 minutes. The slower cloud takes a day or more."
+   "why": "A flash of light moves at the speed of light and takes about 8 minutes. The slower cloud takes a day or more.",
+   "card": 7
   },
   {
    "t": "mcq",

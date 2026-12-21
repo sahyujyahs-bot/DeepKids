@@ -1,0 +1,47 @@
+{
+ "unit": "sci.chemistry.kinds-of-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Iron ore is iron already combined with oxygen. To get iron metal, the oxygen must be taken away. This is called reduction. For about three thousand years people have done it with charcoal, which is nearly pure carbon. In a very hot furnace, carbon takes the oxygen from the ore. The ore is 'led back' to metal, which is what the old word reduce meant. Indian smelters were among the best in the world. The iron pillar in Delhi was made about 400 CE. It is over seven metres long, with about one metre of that under the ground, and weighs more than six tonnes. After sixteen centuries in the open it has hardly rusted."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "Steel from South India, later called wootz, was made more than 2,000 years ago. It was sold as far as West Asia and was famous for sword blades."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. For a very long time the oxygen did not stay in the air. Iron dissolved in the old seas was oxidised and sank as rust, layer upon layer. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand, most of which are more than 2.5 billion years old. Most researchers think living beings did this oxidising, though they do not agree on exactly how. About 2.4 billion years ago, oxygen at last began to build up in the air. So the ore in the furnace was most likely oxidised with the help of living beings long ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.0.who",
+   "value": "Indian texts on rasashastra, the study of minerals and metals, such as the Rasaratna Samuccaya written between about the 13th and 16th centuries CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.who",
+   "value": "Antoine Lavoisier and Pierre-Simon Laplace, in 1782 and 1783"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rasaratna Samuccaya: its date is given variously, from the 13th to the 16th century CE (the unit now says so). Its account of zinc made by downward distillation was seen only in secondary sources: needs a reader of the text.",
+    "Banded iron rocks of Karnataka, Odisha and Jharkhand: a review (Mukhopadhyay 2019) dates India's Archean banded iron formations to about 3.5 to 2.6 billion years ago, before the rise of oxygen in the air. The card now says this. What oxidised the iron (oxygen from cyanobacteria, or iron-oxidising bacteria) is debated, so the card says 'most likely' and 'with the help of living beings'. A geologist should read the card once.",
+    "The Agaria as iron smelters and Elwin's book of 1942: the book is real, but the reference page fetched (Wikipedia, Agariya people) says only that they mined and smelted iron near Mirzapur. A second source would help.",
+    "Wootz export to West Asia: no dated source seen for 'more than 2,000 years ago', so the card now dates only the making of the steel.",
+    "Taittiriya Upanishad 3.10 and Heraclitus fragment B90: the paraphrases match the translations usually given, but neither page was fetched with that number: needs a reader of the text. Gita 3.14 to 3.16 was checked against a translation.",
+    "Attar by distillation in Kannauj, and the beta-carotene trials of 1994 and 1996: stated from the unit's own sources; the reference pages fetched did not carry these details."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 15 confirmed, 4 corrected, 2 softened, 6 left. Corrected: India's banded iron rocks are older than the rise of oxygen in the air (the card had the order the other way), the Delhi pillar is over seven metres long with about one metre under the ground, the Rasaratna Samuccaya date is a range, and the ice calorimeter work was in 1782 and 1783. Softened: wootz export date, and who oxidised the iron."
+  }
+ ]
+}

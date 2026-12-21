@@ -164,7 +164,8 @@
     "The Dead Sea, between Jordan and Israel, holds about 340 grams of salts in a litre."
    ],
    "perspectives": [],
-   "art": "Five tumblers in a row labelled rain, river, lagoon, sea and Dead Sea, with a larger heap of salt drawn under each one."
+   "art": "Five tumblers in a row labelled rain, river, lagoon, sea and Dead Sea, with a larger heap of salt drawn under each one.",
+   "tier": "req"
   },
   {
    "concept": "How Earth's water is shared out",
@@ -178,7 +179,8 @@
     "Lake Baikal in Russia alone holds about a fifth of the fresh water in all the world's lakes and rivers."
    ],
    "perspectives": [],
-   "art": "A one-litre bottle beside three small katoris labelled ice, groundwater, and lakes and rivers, holding three and a half teaspoons, one and a half teaspoons and one drop."
+   "art": "A one-litre bottle beside three small katoris labelled ice, groundwater, and lakes and rivers, holding three and a half teaspoons, one and a half teaspoons and one drop.",
+   "tier": "req"
   },
   {
    "concept": "The three forms of water, and where each is found",
@@ -192,7 +194,8 @@
     "A cloud is tiny drops of liquid water or tiny bits of ice. A cloud is water that has condensed from vapour."
    ],
    "perspectives": [],
-   "art": "A mountain glacier, a river flowing from the glacier to the sea, and faint wavy lines rising from the sea into clear air."
+   "art": "A mountain glacier, a river flowing from the glacier to the sea, and faint wavy lines rising from the sea into clear air.",
+   "tier": "req"
   },
   {
    "concept": "What changes water from one form to another",
@@ -206,7 +209,8 @@
     "Drops form on a cold bottle taken from the fridge. Water vapour in the air turns back into liquid on it. That is condensing."
    ],
    "perspectives": [],
-   "art": "A plastic bottle of ice with the ice standing above a band that marks where the water level was."
+   "art": "A plastic bottle of ice with the ice standing above a band that marks where the water level was.",
+   "tier": "req"
   },
   {
    "concept": "Why freezing and evaporation leave the salt behind",
@@ -220,7 +224,8 @@
     "Salt pans at Thoothukudi in Tamil Nadu use evaporation. The water leaves and the salt stays."
    ],
    "perspectives": [],
-   "art": "A magnified view of ice growing into salty water, with water molecules in a neat six-sided pattern and salt particles pushed into the liquid."
+   "art": "A magnified view of ice growing into salty water, with water molecules in a neat six-sided pattern and salt particles pushed into the liquid.",
+   "tier": "req"
   },
   {
    "concept": "Ice on Earth: glaciers, ice sheets, icebergs and sea ice",
@@ -235,7 +240,8 @@
     "In Ice on Land, Ice on Sea, the water level rose when ice above the water melted into it. The level stayed the same when ice that was already floating melted."
    ],
    "perspectives": [],
-   "art": "A glacier ending in an ice cave with a stream flowing out, and two small figures in warm clothes looking at the cave from a safe distance."
+   "art": "A glacier ending in an ice cave with a stream flowing out, and two small figures in warm clothes looking at the cave from a safe distance.",
+   "tier": "rec"
   },
   {
    "concept": "Groundwater: the largest store of liquid fresh water",
@@ -248,7 +254,8 @@
     "Water pumped from deep wells in the Thar desert is often too salty to drink."
    ],
    "perspectives": [],
-   "art": "A cut-away view of land showing rain soaking down through soil into a layer of wet sand, with a borewell pipe reaching into that layer."
+   "art": "A cut-away view of land showing rain soaking down through soil into a layer of wet sand, with a borewell pipe reaching into that layer.",
+   "tier": "rec"
   },
   {
    "concept": "Rivers and lakes, and why some lakes are salty",
@@ -262,7 +269,8 @@
     "Lonar Lake in Maharashtra fills a crater made by a meteorite. The lake has no outlet, and the water is salty."
    ],
    "perspectives": [],
-   "art": "Two lakes side by side: one with a river flowing in and out, and one with a river flowing in only, with a white crust of salt on the shore."
+   "art": "Two lakes side by side: one with a river flowing in and out, and one with a river flowing in only, with a white crust of salt on the shore.",
+   "tier": "opt"
   },
   {
    "concept": "Why we cannot drink sea water",
@@ -275,7 +283,8 @@
     "Sailors in lifeboats are told never to drink sea water."
    ],
    "perspectives": [],
-   "art": "A person's outline with a tumbler of sea water going in, and a larger amount of water shown leaving through the kidneys."
+   "art": "A person's outline with a tumbler of sea water going in, and a larger amount of water shown leaving through the kidneys.",
+   "tier": "rec"
   },
   {
    "concept": "Animals and plants who can drink the sea",
@@ -289,7 +298,8 @@
     "A camel can drink water that is a little salty. A person would find that water too salty to drink."
    ],
    "perspectives": [],
-   "art": "An albatross gliding low over waves with a drop falling from the tip of her beak, and a mangrove leaf with tiny white crystals on the surface."
+   "art": "An albatross gliding low over waves with a drop falling from the tip of her beak, a faint salt gland shown above her eye; and beside it a mangrove leaf with tiny white salt crystals on the surface. Labels: 'albatross', 'salt gland', 'mangrove leaf'.",
+   "tier": "rec"
   },
   {
    "concept": "Where fresh water meets salt water",
@@ -302,7 +312,8 @@
     "At Minjur, north of Chennai, groundwater has turned salty up to about 16 kilometres from the shore."
    ],
    "perspectives": [],
-   "art": "A cut-away view of a small coral island with a thin layer of fresh water floating on sea water under the sand, and a shallow well reaching the fresh layer."
+   "art": "A cut-away view of a small coral island with a thin layer of fresh water floating on sea water under the sand, and a shallow well reaching the fresh layer.",
+   "tier": "rec"
   },
   {
    "concept": "What people use fresh water for",
@@ -315,7 +326,8 @@
     "A family in a flat fills the overhead tank each morning for cooking, washing and the toilet."
    ],
    "perspectives": [],
-   "art": "Three taps drawn side by side, one over a green field, one over a factory and one over a house, with the biggest stream going to the field."
+   "art": "Three taps drawn side by side, one over a green field, one over a factory and one over a house, with the biggest stream going to the field.",
+   "tier": "rec"
   },
   {
    "concept": "Should cities make their drinking water from the sea?",
@@ -341,7 +353,8 @@
      "explanation": "Saving rain, cleaning used water and mending leaking pipes cost far less energy for each litre. A city should do these first, and use the sea last."
     }
    ],
-   "art": "A desalination plant on a coast with a pipe bringing sea water in, a pipe taking fresh water to a city and a pipe returning salty waste to the sea."
+   "art": "A desalination plant on a coast with a pipe bringing sea water in, a pipe taking fresh water to a city and a pipe returning salty waste to the sea.",
+   "tier": "opt"
   },
   {
    "concept": "Is there water deep inside the Earth?",
@@ -353,7 +366,8 @@
     "Volcanoes give off steam, so some water does come up from deep rock."
    ],
    "perspectives": [],
-   "art": "A cut-away view of the Earth with the thin blue ocean at the surface and a band of rock deep below marked with a question mark."
+   "art": "A cut-away view of the Earth with the thin blue ocean at the surface and a band of rock deep below marked with a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -534,15 +548,27 @@
      "items": [
       {
        "f": "The Bay of Bengal",
-       "b": "SALTY. This is sea water, with about 33 grams of salt in a litre. Big rivers make the bay a little less salty than the open ocean."
+       "b": "SALTY. This is sea water, with about 33 grams of salt in a litre. Big rivers make the bay a little less salty than the open ocean.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Arabian Sea",
-       "b": "SALTY. About 36 grams of salt in a litre. Few rivers flow in and a lot of water evaporates, so this sea is a little saltier than the Bay of Bengal."
+       "b": "SALTY. About 36 grams of salt in a litre. Few rivers flow in and a lot of water evaporates, so this sea is a little saltier than the Bay of Bengal.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wular Lake, Kashmir",
-       "b": "FRESH. The Jhelum river flows in at one side and out at the other, and carries the salts onward."
+       "b": "FRESH. The Jhelum river flows in at one side and out at the other, and carries the salts onward.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sambhar Lake, Rajasthan",
@@ -550,27 +576,51 @@
       },
       {
        "f": "Chilika, Odisha",
-       "b": "IN BETWEEN. Chilika is a lagoon. Rivers bring fresh water in and the tide brings sea water in, so the water is brackish."
+       "b": "IN BETWEEN. Chilika is a lagoon. Rivers bring fresh water in and the tide brings sea water in, so the water is brackish.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Loktak Lake, Manipur",
-       "b": "FRESH. Rivers flow in and out. Mats of plants called phumdis float on this lake."
+       "b": "FRESH. Rivers flow in and out. Mats of plants called phumdis float on this lake.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Vembanad backwaters, Kerala",
-       "b": "IN BETWEEN. The backwaters join the sea, so they are brackish. A barrier at Thanneermukkom keeps one part fresher for rice fields."
+       "b": "IN BETWEEN. The backwaters join the sea, so they are brackish. A barrier at Thanneermukkom keeps one part fresher for rice fields.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lonar Lake, Maharashtra",
-       "b": "SALTY. The lake fills a crater made by a meteorite. It has no outlet, so the salts have built up."
+       "b": "SALTY. The lake fills a crater made by a meteorite. It has no outlet, so the salts have built up.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Gangotri glacier, Uttarakhand",
-       "b": "FRESH. A glacier is made from snow, and snow forms from water vapour. The salt stayed in the sea."
+       "b": "FRESH. A glacier is made from snow, and snow forms from water vapour. The salt stayed in the sea.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iceberg near Antarctica",
-       "b": "FRESH. An iceberg is a piece broken off a glacier or an ice sheet. It is made from old snow."
+       "b": "FRESH. An iceberg is a piece broken off a glacier or an ice sheet. It is made from old snow.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea ice that froze from sea water this winter",
@@ -578,11 +628,19 @@
       },
       {
        "f": "Rain falling on Kochi",
-       "b": "FRESH. Only water evaporates from the sea. The salt stays behind."
+       "b": "FRESH. Only water evaporates from the sea. The salt stays behind.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A village well near Thanjavur",
-       "b": "FRESH. This is groundwater: rain and river water that soaked into the soil of the Kaveri delta."
+       "b": "FRESH. This is groundwater: rain and river water that soaked into the soil of the Kaveri delta.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A borewell beside the beach near Chennai, pumped hard for years",
@@ -590,27 +648,51 @@
       },
       {
        "f": "A creek among the mangroves of the Sundarbans",
-       "b": "IN BETWEEN. River water and the sea's tide mix here twice a day."
+       "b": "IN BETWEEN. River water and the sea's tide mix here twice a day.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Dead Sea, between Jordan and Israel",
-       "b": "SALTY. About 340 grams of salt in a litre, nearly ten times as salty as the ocean. No river flows out."
+       "b": "SALTY. About 340 grams of salt in a litre, nearly ten times as salty as the ocean. No river flows out.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lake Baikal, Russia",
-       "b": "FRESH. It is the deepest lake in the world. It holds about a fifth of the fresh water in all the world's lakes and rivers."
+       "b": "FRESH. It is the deepest lake in the world. It holds about a fifth of the fresh water in all the world's lakes and rivers.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Caspian Sea",
-       "b": "IN BETWEEN. It is called a sea, but it is a lake with no outlet. It is less than half as salty as the ocean."
+       "b": "IN BETWEEN. It is called a sea, but it is a lake with no outlet. It is less than half as salty as the ocean.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your tears",
-       "b": "IN BETWEEN. Tears, like blood, hold about 9 grams of salt in a litre. That is about a quarter as salty as the sea."
+       "b": "IN BETWEEN. Tears, like blood, hold about 9 grams of salt in a litre. That is about a quarter as salty as the sea.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Periyar river, Kerala",
-       "b": "FRESH. River water is rain that has run off the land. It holds only a small part of a gram of salts in a litre."
+       "b": "FRESH. River water is rain that has run off the land. It holds only a small part of a gram of salts in a litre.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Rann of Kutch, Gujarat, in summer",
@@ -622,7 +704,11 @@
       },
       {
        "f": "Snow on Kanchenjunga, Sikkim",
-       "b": "FRESH. Snow forms in clouds from water vapour. No salt comes up with the vapour."
+       "b": "FRESH. Snow forms in clouds from water vapour. No salt comes up with the vapour.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Red Sea",
@@ -805,7 +891,11 @@
       },
       {
        "f": "Name the three forms of water.",
-       "b": "Solid ice, liquid water and water vapour, which is a gas."
+       "b": "Solid ice, liquid water and water vapour, which is a gas.",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L5-g2-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "What is brackish water, and where is it found?",
@@ -1131,7 +1221,8 @@
      "think": "People of the Arctic choose old sea ice to melt for drinking, and not new sea ice. Why might old ice be fresher?",
      "context": "This is the last step of Freeze the Sea. You say what the tasting shows about where salt goes when salt water freezes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Freeze the Sea: does ice leave the salt behind?\": small steel bowls or steel dabbas of the same size, 200 ml tumbler, table salt, teaspoon and a tablespoon, small katoris, tea strainer, freezer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1317,7 +1408,8 @@
      "think": "A sea turtle drinks sea water every day. What must her body be able to do that yours cannot?",
      "context": "This is the last step of the Potato Test. You use the result to explain why people cannot drink sea water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Potato Test: what does salty water do to living cells?\": large raw potato, knife and a chopping board, ruler marked in millimetres, tumblers of 200 ml, table salt, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1497,7 +1589,8 @@
      "think": "A glacier slides off the land into the sea. At what moment does it start to raise the sea: when it slides in, or later when it melts?",
      "context": "This is the last step of Ice on Land, Ice on Sea. You say why the floating ice did not raise the water and the ice above the water did."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice on Land, Ice on Sea: which melting ice raises the water?\": clear straight-sided tumblers of the same size, tea strainer wide enough, ice cubes from one tray, measuring cup or a tumbler, two rubber bands or a marker pen, ruler marked in millimetres, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1624,7 +1717,8 @@
      "think": "The sea is nearly the whole bottle. Why can a person with the sea all around them still run out of water to drink?",
      "context": "This is the last step of One Litre Earth. You think about which fresh water people can really use."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Litre Earth: how much of the world's water is fresh?\": clean 1-litre bottle, teaspoon, small steel katori, drinking straw, dark plate, 4 paper labels and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1774,7 +1868,8 @@
      "think": "You have now seen one water as ice, as liquid and as vapour. Which of the three do you think is most of Earth's water?",
      "context": "This is the last step of One Bottle, Three Forms. You find that some water has left the open cup as a gas."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Bottle, Three Forms: freeze it, melt it and find the same water\": clean plastic cup or a small plastic bottle with the top cut off, water, strip of tape or a marker pen, ruler marked in millimetres, freezer, glass of water and one ice cube, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1903,7 +1998,8 @@
      "think": "In The Well That Moved with the Tide, Ayesha's well rose and fell with the tide. What does that tell you about what lies under the sand?",
      "context": "This is the last step of The Island Well. You say why fresh water floats on salt water and why strong pumping spoils the well."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Island Well: take water from a jar of two layers\": clear tall jar or tumbler, table salt, tablespoon and a teaspoon, food colour or ink, drinking straws, white plate, measuring cup or a tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1999,7 +2095,8 @@
      "think": "Ice in the Himalayas melts into rivers that people use. Ice on Antarctica does not. What difference does that make to how much each store helps people?",
      "context": "This is the last step of Pin the Fresh Water. You look at how far the fresh water is from the people who need it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pin the Fresh Water: ten places on a map\": world map or an atlas page, map of India, coloured pencils or stickers in white, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2098,7 +2195,8 @@
      "think": "A fish that lives in Chilika must cope with water that changes from 3 to 15 grams in a litre in one year. What might her body need to do?",
      "context": "This is the last step of Mix a Lagoon. You work out how salty each mix is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mix a Lagoon: make water as salty as Chilika in the monsoon and in summer\": table salt, tumbler of 200 ml, small katoris, teaspoon, tumbler of plain water, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2208,7 +2306,8 @@
      "think": "Rain falls in a few weeks, and the family needs water all year. What would the roof's water need, to be useful in the dry months?",
      "context": "This is the last day of The Roof and the Tap. You compare the rain on your roof with what your family uses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Roof and the Tap: how much water falls on our own home?\": notebook and a pencil, measuring tape, calculator, yearly rain of your town. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2325,7 +2424,8 @@
      "parent": "A second freezing leaves less water but fresher. This is how freeze desalination works, in plants that use cold to take the salt out of sea water. It costs a great deal of energy.",
      "context": "This is the last step of Fresher Ice. You say which design worked best and what it cost."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fresher Ice: use freezing to take more salt out\": salt, 200 ml tumbler, 2 small steel bowls, tea strainer, freezer, small katoris and teaspoons, plain drinking water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2433,7 +2533,8 @@
      "parent": "There is no single right plan. A good plan uses the rain first, keeps the wells below their limit, and runs the plant only for the gap.",
      "context": "This is the last step of A Water Plan for a Small Island. You explain your plan and why the wells must not be over-pumped."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Water Plan for a Small Island\": paper and a pencil, calculator, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

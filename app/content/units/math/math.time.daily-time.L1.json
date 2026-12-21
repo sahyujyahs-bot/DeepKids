@@ -155,7 +155,8 @@
       "dinner, sleep"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Before and after",
@@ -185,7 +186,8 @@
       "wash plate"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "First, next, then, last",
@@ -217,7 +219,8 @@
       "dry"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "The seven days of the week",
@@ -277,7 +280,8 @@
       "Sani"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Yesterday, today and tomorrow",
@@ -307,7 +311,8 @@
       "Thursday"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Why morning and night come",
@@ -333,7 +338,8 @@
       "round": true
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Who chose seven days?",
@@ -371,7 +377,8 @@
       "width": 100
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Other beings keep time too",
@@ -425,7 +432,8 @@
       "night"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

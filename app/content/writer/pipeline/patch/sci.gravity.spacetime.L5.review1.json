@@ -1,0 +1,475 @@
+{
+ "unit": "sci.gravity.spacetime.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The printer's proofs of Hilbert's paper, dated after Einstein's talk, do not show the equation in its final form. Hilbert's published paper cites Einstein's final paper."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Mercury's orbit is an oval, and the oval itself slowly turns. Most of the turning comes from the tugs of the other planets, and Newton's law predicts that part. But a little was left over. In 1859 the French astronomer Urbain Le Verrier showed that Mercury's oval turns slightly faster than it should. With later and better figures, the extra is 43 arcseconds in a century. An arcsecond is a very small angle: a small coin seen from about four kilometres away. Le Verrier had found the planet Neptune by this kind of sum, so he proposed an unseen planet near the Sun and named it Vulcan. Nobody ever found it. In November 1915 Einstein worked out Mercury's orbit with his new equation. The answer was 43."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Einstein wrote to a friend about his good fortune, and later said that the result gave him heart palpitations."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "If the Sun can bend starlight a little, a whole galaxy can bend it far more. In 1936 a Czech engineer and amateur scientist, Rudi Mandl, visited Einstein and urged him to work out what a star would do as a lens. Einstein published the sum and wrote that there was little hope of ever seeing it. The next year the astronomer Fritz Zwicky pointed out that galaxies would make far better lenses than stars. In 1979 astronomers found two images of the same very distant quasar, a bright galaxy core, side by side. A galaxy in between had split its light. Since then thousands of such lenses have been found. Some smear a far galaxy into a complete ring."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Sanjeev Dhurandhar at IUCAA in Pune, with B. S. Sathyaprakash, proposed in 1991 that a faint wave could be found by matching thousands of expected wave patterns against the noisy data."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "From about 1990, Bala Iyer's group at the Raman Research Institute in Bengaluru, with French scientists, helped calculate the shape of the wave from two circling black holes, which the detectors search for."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "Thanu Padmanabhan, who worked in Pune, argued that gravity may arise from countless tiny parts of spacetime, as heat arises from moving atoms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "You may have met this model in the Class 4 lesson on space. Here the point is what it leaves out. Stretch a bedsheet tight and place an orange in the middle. Roll a marble across. The marble curves towards the orange, and with a good push it circles like a planet. This shows one true thing. The marble is not pulled by the orange. It follows the shape of the cloth, and the orange made that shape. But the model misleads in three ways. First, the marble rolls into the dip only because the real Earth pulls it down, so the model uses gravity to explain gravity. Second, it shows space bending and leaves out time, and for slow things time does most of the work. Third, the cloth bends into the room, while real space has nowhere outside to bend into."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Time is what the model leaves out, and the experiments in this lesson put it back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Hilbert's published paper lists Einstein's final paper of 25 November in its references."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.15",
+   "value": "A radar pulse is sent to Venus when Venus is behind the Sun."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Every living being on the Earth grows inside this uneven time. A root turns downward and a shoot turns upward. Each is following the same shape of space and time that guides a falling mango. (Science has no agreed definition of life. Here the word means any living being, such as a root, a shoot or you.)"
+  },
+  {
+   "op": "set",
+   "path": "terms.13.example",
+   "value": "In a total eclipse of the Sun, the Moon covers the Sun and stars near it can be photographed. Never look at the Sun, even in an eclipse, without proper eclipse glasses."
+  },
+  {
+   "op": "set",
+   "path": "terms.13.meaning",
+   "value": "A time when the Moon hides the Sun from where we stand, or the Earth's shadow falls on the Moon."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.why",
+   "value": "Hilbert and Einstein reached the equation within weeks of each other. Hilbert's own paper cites Einstein's final paper, and historians still discuss priority."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "If the pair curves on bare floor, press the lids straight on the pencil or swap one for a lid of the same size. If it still curves, use two identical tape rolls on the pencil with paper wedged in the holes."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Count the lids and clay lumps so that none is left on the floor."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Marbles are small parts. Keep them away from children under 5, who could swallow them. If one is swallowed, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Roll the marbles gently so they do not leave the bowl."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.parent",
+   "value": "Count the marbles so that none rolls under the furniture."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "The marble and any balloon pieces are small parts. Keep them away from children under 5, who could swallow them. If one is swallowed, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Only a grown-up cuts the balloon."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.4.parent",
+   "value": "Check the floor and the tub for the marble before you pack up."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Make a slope with a tray on two books, about 5 centimetres high. Mark a tape line near the top to release from. Lay a tape guide on the floor in a straight line from the foot of the slope, 1.5 metres long. Lay the towel across the guide with its straight edge at a slant of about 45 degrees, about 80 centimetres from the foot of the slope. Use a thin towel or a folded cotton cloth about 5 millimetres thick, so that the lids roll onto it easily. If the pair stops on it, raise the slope with one more book."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "A coconut falls from a palm tree, and an astronaut floats inside the Space Station. What do the two have in common?",
+    "a": 3,
+    "why": "The coconut falls, and the astronaut falls too, round the Earth, as the station does. Neither is held up by anything. Gravity at the station is still about nine-tenths as strong as on the ground.",
+    "outcome": 1,
+    "opts": [
+     "both are beyond the reach of the Earth's gravity",
+     "both are pushed along by air",
+     "both are held up by something below",
+     "both are in free fall, with only gravity acting"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "truefalse",
+    "p": "A gravitational-wave detector finds a ripple by timing laser light in two arms, not by measuring an arm with a ruler.",
+    "a": true,
+    "why": "True. A ripple stretches the arm and the ruler together, so a ruler would show nothing. The detector compares how long light takes to go down each arm and return.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "Le Verrier explained Neptune with an unseen planet, so he explained Mercury's odd orbit the same way. What happened?",
+    "a": 1,
+    "why": "The method worked for Neptune and failed for Mercury. No planet was found, and in 1915 Einstein's equation produced the missing 43 arcseconds a century on its own.",
+    "outcome": 2,
+    "opts": [
+     "the 1919 eclipse teams found the planet Vulcan",
+     "nobody ever found Vulcan, and Einstein's theory gave the extra turn without it",
+     "Neptune turned out not to exist",
+     "Mercury's orbit was found to follow Newton's law exactly"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Why is a detector in India, far from the ones in the United States and Italy, useful?",
+    "a": 0,
+    "why": "A ripple reaches each detector at a slightly different moment. The more detectors, and the wider apart, the better the sky position can be worked out.",
+    "outcome": 4,
+    "opts": [
+     "far-apart detectors can tell from small differences in arrival time which part of the sky a ripple came from",
+     "a ripple is stronger in India",
+     "a ripple needs three detectors before it exists",
+     "India is always quieter than anywhere else"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "Satellite navigation systems such as India's NavIC must correct their clocks for gravity and speed. Why?",
+    "a": 2,
+    "why": "A clock high up ticks faster than one on the ground, and a fast-moving clock ticks slower. The net difference is tens of millionths of a second a day, which would grow into kilometres of position error.",
+    "outcome": 1,
+    "opts": [
+     "satellite clocks are made of different metals",
+     "radio waves slow down in space",
+     "satellite clocks run at a slightly different rate from ground clocks, and the error would grow into kilometres",
+     "the Earth's curve hides the satellites"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "A cluster of galaxies bends the light of a far galaxy into an arc, more than its visible stars could. What may this show?",
+    "a": 3,
+    "why": "The amount of bending tells how much mass the lens holds. A larger bend than the visible stars explain suggests unseen matter, or a different law of gravity, which is still debated.",
+    "outcome": 2,
+    "opts": [
+     "the far galaxy is moving fast",
+     "the cluster is made of glass",
+     "the arc is a fault in the telescope",
+     "the cluster holds more mass than we can see"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "In 1913 Gunnar Nordstrom proposed a theory of gravity in which light does not bend. What ruled it out?",
+    "a": 0,
+    "why": "A theory that gives no bending of light fails when starlight is seen to bend. This is how tests remove rival theories.",
+    "outcome": 5,
+    "opts": [
+     "starlight was seen bending at the 1919 eclipse",
+     "a clock stopped near the Sun",
+     "Mercury's orbit did not turn at all",
+     "a mathematician found a mistake in 1914"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8",
+   "value": {
+    "t": "mcq",
+    "p": "Some physicists think gravity may not be a basic force. What in Einstein's equation hints at this?",
+    "a": 1,
+    "why": "Heat is not basic: it comes from the motion of many atoms. If Einstein's equation looks like the equations of heat, gravity may also come from many tiny parts of spacetime. Nobody has found them.",
+    "outcome": 6,
+    "opts": [
+     "it gives the same answers as Newton's law",
+     "it looks like the equations of heat, which arises from countless tiny moving parts",
+     "it has no numbers in it",
+     "it works only on the Earth"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "Gravitational waves and light from one collision of two dead stars reached the Earth within about two seconds, after 13 crore years. What does this show?",
+    "a": 2,
+    "why": "After a journey of 13 crore years, a difference of two seconds means the two kinds of signal travel at almost exactly the same speed.",
+    "outcome": 4,
+    "opts": [
+     "gravity is stronger than light",
+     "the collision could be heard as sound",
+     "gravitational waves travel at nearly the speed of light",
+     "dead stars never collide"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "What showed, before any direct catch, that gravitational waves carry energy away?",
+    "a": 3,
+    "why": "The orbit of the pair found by Hulse and Taylor shrinks exactly as fast as the lost wave energy predicts. The bars of the 1960s could not be repeated.",
+    "outcome": 4,
+    "opts": [
+     "a metal bar shook in a laboratory in the 1960s",
+     "Einstein's paper of 1936",
+     "the eclipse of 1919",
+     "two dead stars circling each other slowly spiral closer at the predicted rate"
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0",
+   "value": {
+    "id": "p1",
+    "title": "The Wall Timeline: a week of gravity's helpers and tests",
+    "days": 7,
+    "mins": 105,
+    "context": "In this project you build a wall timeline from 1850 to 2030, one step a day. You mark the helpers, the predictions, the tests, and India's part in the story, and you work out how long each idea waited for its test.",
+    "materials": [
+     {
+      "item": "two sheets of A4 paper taped end to end into one long strip",
+      "qty": 2
+     },
+     {
+      "item": "a ruler and a pencil",
+      "qty": 1
+     },
+     {
+      "item": "three coloured pencils",
+      "qty": 3
+     },
+     {
+      "item": "paper tape",
+      "qty": 1,
+      "buy": "b-tape"
+     },
+     {
+      "item": "squared paper, to practise the scale first",
+      "qty": 1,
+      "buy": "b-squared"
+     }
+    ],
+    "schedule": [
+     {
+      "day": 1,
+      "mins": 15,
+      "what": "Draw the line and mark 1859 and 1907."
+     },
+     {
+      "day": 2,
+      "mins": 15,
+      "what": "Mark the helpers above the line."
+     },
+     {
+      "day": 3,
+      "mins": 15,
+      "what": "Mark the first three tests below the line."
+     },
+     {
+      "day": 4,
+      "mins": 15,
+      "what": "Add four predictions and their tests."
+     },
+     {
+      "day": 5,
+      "mins": 15,
+      "what": "Add India's part in a new colour."
+     },
+     {
+      "day": 6,
+      "mins": 15,
+      "what": "Work out how long each idea waited for its test."
+     },
+     {
+      "day": 7,
+      "mins": 15,
+      "what": "Read the whole line and write three sentences. If you missed a day, do its step now and say which day it replaces."
+     }
+    ],
+    "record": "Keep your timeline and write the four waiting times. Then write three sentences: what the line shows, whose name you would add, and which wait was longest.",
+    "setup": [
+     {
+      "art": "Two sheets of A4 taped into a long strip with a line down the middle and ticks every centimetre.",
+      "caption": "1. Day 1: tape the strip and mark a tick every 5 years."
+     },
+     {
+      "art": "The strip with helpers above the line and tests below it in two colours.",
+      "caption": "2. Days 2 to 4: helpers, predictions and tests."
+     },
+     {
+      "art": "The finished strip with India's part in a fourth colour and thin lines joining each prediction to its test.",
+      "caption": "3. Days 5 to 7: India's part, the waiting times and your three sentences."
+     }
+    ],
+    "flow": [
+     {
+      "id": "p1s1",
+      "mins": 15,
+      "do": "Tape two sheets of A4 end to end. Draw a line along the middle. Write 1850 at the left end. Mark a tick every 1 centimetre, each one 5 years later, up to 2030. Mark 1859, when Le Verrier showed Mercury's extra turn, and 1907, Einstein's happiest thought.",
+      "say": "One centimetre is five years. How far apart are 1859 and 1907?",
+      "kid": "Draw the line. Mark 1859 and 1907.",
+      "adult": false,
+      "parent": "1859 to 1907 is 48 years, which is about 9.6 centimetres. Years come from this lesson's cards. Never invent a date."
+     },
+     {
+      "id": "p1s2",
+      "mins": 15,
+      "do": "Above the line, in one colour, mark the helpers. Mark 1912, when Marcel Grossmann taught Einstein the geometry. Mark 1915, when Tullio Levi-Civita corrected his sums by letter. Mark 1918, when Emmy Noether gave her result.",
+      "say": "Who helped Einstein, and who is easy to forget?",
+      "kid": "Mark four helpers above the line.",
+      "adult": false,
+      "parent": "Write each name beside its dot, in short words."
+     },
+     {
+      "id": "p1s3",
+      "mins": 15,
+      "do": "Below the line, in a second colour, mark the first tests: 1919 the eclipse, 1964 the radar echoes from Venus, 1974 the two dead stars of Hulse and Taylor.",
+      "say": "Which test came first, and how long after the theory?",
+      "kid": "Mark three tests below the line.",
+      "adult": false,
+      "parent": "1919 is 4 years after 1915. 1964 is 49 years after."
+     },
+     {
+      "id": "p1s4",
+      "mins": 15,
+      "do": "Mark the predictions above the line in a third colour: 1911 light bends, 1916 gravitational waves, 1918 frame dragging, 1936 Einstein's sums for a lens. Mark their tests below the line in the second colour: 1919 eclipse, 2015 waves, 2011 Gravity Probe B results, 1979 the first lens found.",
+      "say": "Which wait for a test looks longest?",
+      "kid": "Add four predictions and four tests.",
+      "adult": false,
+      "parent": "Join each prediction to its test with a thin line."
+     },
+     {
+      "id": "p1s5",
+      "mins": 15,
+      "do": "In a fourth colour, mark India's part: 1955 Raychaudhuri's equation, 1970 C. V. Vishveshwara and the ringing black hole, 1991 Dhurandhar and Sathyaprakash's matching idea, about 1990 Bala Iyer's wave shapes, and 2023 the approval of LIGO-India.",
+      "say": "Where on the line does India's work sit?",
+      "kid": "Add India's part in a new colour.",
+      "adult": false,
+      "parent": "The dates come from the lesson's cards. Where you are unsure, leave the dot unlabelled."
+     },
+     {
+      "id": "p1s6",
+      "mins": 15,
+      "do": "Work out the waits from prediction to test: waves 1916 to 2015, frame dragging 1918 to 2011, lens 1936 to 1979, light bending 1911 to 1919. Check each with the ruler: 5 years is 1 centimetre.",
+      "say": "Which idea waited longest for its test?",
+      "kid": "Subtract. Check with the ruler.",
+      "adult": false,
+      "parent": "The answers are 99, 93, 43 and 8 years, which is 19.8, 18.6, 8.6 and 1.6 centimetres."
+     },
+     {
+      "id": "p1s7",
+      "mins": 15,
+      "do": "Look at the whole line. Write three sentences: which part is crowded and which is empty, whose name you would add, and which test you think was hardest to make.",
+      "say": "What does the shape of the line tell you about how science grows?",
+      "kid": "Write three sentences. Hang the line on a wall.",
+      "adult": false,
+      "parent": "There is no single right answer. Look for a reason."
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.5.why",
+   "value": "For practising the scale of the timeline before the long strip. About ₹30 to ₹60 for a pad."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.used_in",
+   "value": [
+    "p1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy.1.used_in",
+   "value": [
+    "e1",
+    "ch1",
+    "p1"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "C. V. Vishveshwara's 1970 paper on how a disturbed black hole rings: confirm the year and the claim",
+    "The Class 4 lessons referred to (space, time, relativity) still exist in the form the pointers describe"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only, written on paper and not tried. The main investigation uses two same-sized bottle lids or jar lids fixed firmly to the ends of a pencil, a smooth floor and a towel laid with a straight edge. The lids must not turn separately on the pencil, or the pair will not swing round. A gentle slope made with a tray on a book gives the same starting speed each time. Expected pattern: the pair turns towards the towel when it crosses the edge at a slant, and does not turn when it crosses squarely. It is a comparison for how uneven time bends a path, and the lesson must say that it is not the theory. The stretched-blanket activity should be offered as a second activity with its three faults stated. No safety hazard beyond small lids near children under five. Review 1 and fact check 1, 13 Dec 2026: 10 verify items checked. Fine: MICROSCOPE, Gravity Probe B (launched 20 April 2004, frame dragging to 19 per cent), LIGO-India (approved April 2023, Aundha, 4 km arms), Hilbert and Einstein dates, Cassini and Viking delay, Earth's centre 2.5 years younger (a calculation), Mandl 1936, the Crimea eclipse stopped in 1914, Raychaudhuri's post at IACS and the slow publication of his paper. Corrected: Mercury's 43 arcseconds is now 'with later and better figures', Hilbert's 'credit' lines, Dhurandhar and Iyer lines. The tide project was replaced because two Class 4 units already copy tide tables."
+  }
+ ]
+}

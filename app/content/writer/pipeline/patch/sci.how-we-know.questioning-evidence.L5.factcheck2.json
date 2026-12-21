@@ -1,0 +1,82 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "insert",
+   "list": "explanations.8.examples",
+   "after": "end",
+   "item": "In 2016 a Chennai court found the man guilty of cheating, for selling petroleum products as herbal fuel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The more a claim would overturn, the stronger its evidence must be. In 1996 a man in Tamil Nadu announced that he could turn water into petrol with a herbal mixture. His supporters pointed to his public demonstrations and to the hope of a cheap fuel for ordinary people. If he had been right, the chemistry of fuels would have needed rewriting, because water holds no energy to burn. In a test at IIT Madras, under the scientists' own conditions, he produced no fuel, and they reported that fuel had been slipped in through a hollow stirrer. Nobody found any sign that water had become fuel, and the claim was widely judged a hoax. A video, a stage demonstration or a famous person's praise is small evidence. A result repeated by strangers, with their own equipment, is large evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Centuries of use make a remedy a good place to begin looking, and are not yet evidence that the remedy works. In 1971 the Chinese scientist Tu Youyou was searching old medical books for a malaria cure. A handbook by Ge Hong, from the 4th century CE, described soaking sweet wormwood in water and wringing out the juice. She guessed that heat spoils the medicine, and a gentler method, using a low-boiling liquid, worked. Her medicine has saved millions of lives, and she received the Nobel Prize in 2015. This is history: nobody should try such a mixture at home. In India, the root sarpagandha had long been used to calm patients. In 1949 Dr Rustom Jal Vakil in Mumbai showed by a careful trial that it lowers blood pressure. Other old remedies have been tested and have not passed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.art",
+   "value": "An old handwritten book open beside a sprig of a feathery plant in a beaker of water, and a woman scientist reading the page."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "Tu Youyou read in an old book that a plant was soaked in water and the juice wrung out. Why did this help her?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts.1",
+   "value": "Heat had spoiled the active part in her earlier tests, so the old text pointed to a gentler way, which she then tested"
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts.2",
+   "value": "Water is magic"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "By the 1950s, studies had shown that smoking causes lung cancer. Tobacco companies knew it. They paid for research and advertisements whose aim was to keep the public unsure. A 1969 paper from one tobacco company, Brown and Williamson, says so plainly, in the words 'Doubt is our product'. The method was to demand ever more proof and to insist that scientists were still debating. The same was done with lead. From the 1920s, lead was added to petrol. In 1965 the geochemist Clair Patterson showed, from ancient ice and deep sea water, that lead in the air had risen enormously since then. The lead industry's own experts insisted that such levels were natural, and some funders refused him research contracts. Leaded petrol was banned in India only in 2000."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "People who defend a rejected claim often say that great discoverers were laughed at too. Some were. From 1982 the Australian doctors Robin Warren and Barry Marshall argued that most stomach ulcers are caused by a bacterium. Doctors had long blamed worry and acid, and many dismissed the idea. But being dismissed is not evidence. For every outsider who was right, there are thousands who were simply wrong. What marked out the ones who were right? They said exactly what should be found, and where. They published their methods. Others who tried the method got the same result. Within about ten years, trials in many countries showed that clearing the bacterium cures most ulcers. The two won the Nobel Prize in 2005."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "People who defend a rejected claim often say that great discoverers were laughed at too. Some were. In 1982 the Australian doctors Robin Warren and Barry Marshall proposed that most stomach ulcers are caused by a bacterium. Doctors had long blamed worry and acid, and many dismissed the idea. But being dismissed is not evidence. For every outsider who was right, there are thousands who were simply wrong. What marked out the ones who were right? They said exactly what should be found, and where. They published their methods. Others who tried the method got the same result. Within some years, trials in many countries showed that clearing the bacterium cures most ulcers. The two won the Nobel Prize in 2005."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.who",
+   "value": "Scientists who support the near-ending idea, argued by Stanley Ambrose in 1998"
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Long use cannot detect slow harms, or show whether patients would have recovered anyway. Bloodletting was used for two thousand years. Studies in 2004 and 2008 found lead, mercury or arsenic in about a fifth of the Ayurvedic herbal products sampled."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Nyaya Sutra defines vada, jalpa and vitanda in book 1, and the Canki Sutta is Majjhima Nikaya 95: for a reader of those texts; no verse numbers or exact quotations are given.",
+    "Varahamihira's Brihat Samhita has a chapter on signs of underground water: for a reader of that text.",
+    "Tu Youyou: the unit now says soaking in water and wringing out the juice (Ge Hong, as given by the Nobel Prize and Lasker pages) and a low-boiling liquid; the Nobel Prize lecture itself was not opened, and a person who knows the history may check the wording. Ge Hong's date is given only as the 4th century CE.",
+    "Herbal petrol case: the court outcome (Chennai CBI court, October 2016, three years for cheating) comes from news reports (Business Standard, The News Minute); whether it was appealed was not found. The unit does not name the man.",
+    "Massimo Pigliucci's day-and-night picture is the lesson's own comparison for his 'blurred line' view; his own wording was not checked. Ambrose's 1998 paper was named from standard accounts and not opened. Leaded petrol in India: sources give 1 February 2000 or April 2000, and the unit says only 'in 2000'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 9 confirmed (Laudan 1983, Piltdown 1912 and 1953, polywater, Whewell 1840, India's unleaded petrol in 2000, the power-pose author, Saper 2004 and 2008 about one in five, Patterson's 1965 paper, Warren and Marshall 1982 and the 2005 Nobel), 4 corrected (Tu Youyou's method, Patterson's funding, herbal petrol court outcome added, Warren and Marshall wording), 2 softened (Ambrose, 'Ayurvedic' herbal products), 3 left; Langmuir, BICEP2 and OPERA do not appear in the unit."
+  }
+ ]
+}

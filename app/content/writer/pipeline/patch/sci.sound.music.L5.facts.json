@@ -1,0 +1,35 @@
+{
+ "unit": "sci.sound.music.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "She helped keep the kritis of the composer Tyagaraja in use, and from 1921 CE she paid for a memorial to him at Thiruvaiyaru, which was finished in 1925 CE. Women musicians like her were often kept off the stage, and still preserved the songs."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2015 researchers such as Patrick Savage studied 304 recordings from many parts of the world. They reported 18 features, such as a regular beat and a small set of pitches, that were common in every region, though none was in every recording."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2019 researchers such as Samuel Mehr reported on listeners from many countries. They heard songs in languages they did not know, and guessed what each song was for, such as a dance or a lullaby, more often than chance would give."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "People can guess what some songs from far-off cultures are for, such as a lullaby or a dance song, better than chance."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "Listeners in many countries guess better than chance what a song is for, such as a lullaby or a dance, and many cultures use beats and a few pitches."
+  },
+  {
+   "op": "append_text",
+   "path": "roots.deep_truth.truth",
+   "text": " These numbers were worked out on paper from 343 metres each second and have not yet been tried, so in a real test they should come out close to these."
+  }
+ ]
+}

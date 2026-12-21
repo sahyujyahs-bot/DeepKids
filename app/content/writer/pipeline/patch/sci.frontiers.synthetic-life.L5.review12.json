@@ -1,0 +1,398 @@
+{
+ "unit": "sci.frontiers.synthetic-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.11.example",
+   "value": "The 2010 team ordered about a thousand cassettes."
+  },
+  {
+   "op": "set",
+   "path": "terms.12.example",
+   "value": "Each cassette shared a short stretch of letters with the next one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A machine can join DNA letters one at a time, but only for a short stretch before mistakes creep in. So in 2010 a team in the United States ordered about a thousand short pieces from a company. Builders call each short printed piece a cassette. The ends of neighbouring pieces were made the same, so that the right pieces could be lined up in order. That shared part is called an overlap. The pieces were then joined, in rounds, into longer and longer pieces. At the end there was one loop of about 1,080,000 letters: a whole bacterial genome made from chemicals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.one_view",
+   "value": "Nobody argues about this way of working. The idea of short pieces with matching ends, joined in rounds, is written down in the published paper."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Before that living small cell, the team wrote down on paper the genes they believed a cell must have. They used what biology books said and some early test results. Neither design lived. Better tests then showed why. Some genes are not strictly needed for a cell to stay alive, but are needed for healthy growth. Researchers call them quasi-essential genes. The paper designs had left them out. After three more rounds of designing, building and testing, a living cell appeared. Thinking on paper had not been enough. The cells themselves showed which genes were missing from the designers' lists."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Before that living small cell, the team wrote down on paper the genes they believed a cell must have. They used what biology books said and some early test results. The first designs did not live. Better tests then showed why. Some genes are not strictly needed for a cell to stay alive, but are needed for healthy growth. Researchers call them quasi-essential genes. The paper designs had left them out. After three more rounds of designing, building and testing, a living cell appeared. Thinking on paper had not been enough. The cells themselves showed which genes were missing from the designers' lists."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Living factories make more than medicine. Yeast already turn sugarcane juice and grain into ethanol, and India mixes this fuel into petrol. A fuel made from living beings, or from what they make, is called a biofuel. Researchers have also designed bacteria who change colour near a chemical such as arsenic in water. Such a colour-changing bacterium is called a biosensor. In India, ICGEB in New Delhi runs the first publicly funded biofoundry, where researchers design yeast and bacteria. CSIR-CFTRI in Mysuru works on useful substances made by engineered yeast. At IISER Pune, Amrita Hazra studies the enzymes that microbes use to make chemicals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.who",
+   "value": "Some other researchers"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Some other researchers say the danger is overstated. They say mirror bacteria would compete poorly. They also say a warning this far ahead could stop useful research."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1995 a team including Clyde Hutchison and Craig Venter read all the DNA letters of a very small bacterium. In 1999 Hutchison led work to find which of her genes could be spared. After the printed cell of 2010, with 901 genes, the group asked a plainer question. How few genes can a cell live with? The group wrote designs on paper, from what biology knew, and built them. The first cells did not live. Better tests then found genes that are not strictly needed for life, but are needed for healthy growth. That explained the failures. The team kept those genes and went through three more rounds of designing, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job. Venter later said the work showed how little is known, rather than how much."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1995 a team including Clyde Hutchison and Craig Venter read all the DNA letters of a very small bacterium. In 1999 Hutchison led work to find which of her genes could be spared. After the printed cell of 2010, with 901 genes, the group asked a plainer question. How few genes can a cell live with? The group wrote designs on paper, from what biology knew, and built them. The first cells did not live. Better tests then found genes that are not strictly needed for life, but are needed for healthy growth. That explained the failures. The team kept those genes and went through three more rounds of designing, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job."
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "'Then they are joined in rounds. Little pieces make medium pieces, and medium pieces make big ones.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'And did the cell live?'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.check.why",
+   "value": "The repeated words are the overlap, just like the shared letters at the ends of printed DNA pieces."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.4.f",
+   "value": "A common laboratory bacterium changed to need a laboratory amino acid."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.15.f",
+   "value": "Sourdough kept alive by feeding the mix flour for years."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.p",
+   "value": "A short printed piece of DNA has 1,000 letters. How many letters are in 10 such pieces?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.a",
+   "value": "10000"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.why",
+   "value": "1,000 times 10 is 10,000."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a.1",
+   "value": "The pieces are joined, in rounds"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "Matching overlaps let the pieces be joined in the right order."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.pairs.2.1",
+   "value": "studying the enzymes microbes use to make chemicals"
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.p",
+   "value": "Why did the 2010 team order about a thousand short pieces of DNA, not one long piece?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.p",
+   "value": "The ends of neighbouring printed pieces carried the same letters. What was that for?"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "Suppose a team has 1,075 short printed pieces and puts them in groups of 10. How many groups are needed, and how many pieces are in the last group?"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "108 groups, with 5 pieces in the last one"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "1,075 divided by 10 is 107 with 5 left over. Those 5 still need a group, so 107 plus 1 is 108."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.context",
+   "value": "In Ten Strips you matched pieces and rebuilt a page."
+  },
+  {
+   "op": "set",
+   "path": "links.0.why",
+   "value": "The builders' own account of how the genome was built and the missing letter."
+  },
+  {
+   "op": "set",
+   "path": "warmup.4.a",
+   "value": "Answers vary. Needing something the microbe cannot find outside is one way."
+  },
+  {
+   "op": "set",
+   "path": "projects.0",
+   "value": {
+    "id": "p1",
+    "title": "The Headline Detective: what did they really make?",
+    "days": 5,
+    "mins": 90,
+    "context": "Many news reports say that scientists 'made life'. In this project you read news on five days and ask two questions each time: what exactly did they make, and what did they start from? You sort each story into the kinds from the lesson and write a plainer headline. This is a paper and reading project. Nothing is grown, mixed or tested at home.",
+    "materials": [
+     {
+      "item": "a newspaper, or a news page that a grown-up opens and reads with you",
+      "qty": 1
+     },
+     {
+      "item": "a notebook for the headline table",
+      "qty": 1,
+      "buy": "b-paper"
+     },
+     {
+      "item": "coloured pens, one colour for each kind",
+      "qty": 4,
+      "buy": "b-pens"
+     },
+     {
+      "item": "a ruler",
+      "qty": 1
+     }
+    ],
+    "schedule": [
+     {
+      "day": 1,
+      "mins": 20,
+      "what": "Write the four kinds on a card: moved a gene, rewrote a genome, printed a genome, none of these. Rule the table. Sort the three sample headlines with a grown-up."
+     },
+     {
+      "day": 2,
+      "mins": 15,
+      "what": "Find one real news story about genes, DNA, yeast, bacteria, medicines made in tanks or food made in a laboratory. Fill one row of the table."
+     },
+     {
+      "day": 3,
+      "mins": 15,
+      "what": "Find a second story. Fill a row, and write what the builders started from."
+     },
+     {
+      "day": 4,
+      "mins": 15,
+      "what": "Find a third story. Fill a row, and write a plainer headline for it."
+     },
+     {
+      "day": 5,
+      "mins": 25,
+      "what": "Read all your rows. Pick the headline that promised the most, and write what was really done."
+     }
+    ],
+    "record": "A table with a row for each headline: the date, the headline, what they made, what they started from, which kind it was, and your plainer headline. On day 5, one short paragraph on the headline that promised the most.",
+    "setup": [
+     {
+      "caption": "1. Write the four kinds on a card, one colour for each kind.",
+      "art": "A card with four coloured labels: moved a gene, rewrote a genome, printed a genome, none of these."
+     },
+     {
+      "caption": "2. Rule a table with six columns: date, headline, what they made, what they started from, kind, my plainer headline.",
+      "art": "A hand ruling a table in a notebook, with the column headings written along the top."
+     },
+     {
+      "caption": "3. Cut out or copy a headline into each row, and colour the kind.",
+      "art": "A newspaper page beside a notebook table where one row is filled in and coloured."
+     }
+    ],
+    "flow": [
+     {
+      "id": "p1s1",
+      "mins": 20,
+      "context": "Day 1",
+      "do": "1. Write the four kinds on a card, using a different colour for each. 2. Rule your table with six columns. 3. With a grown-up, read these three sample headlines. 'Scientists create life in a laboratory.' 'Yeast brewed to make malaria medicine.' 'Gene-changed cotton stops caterpillars.' 4. For each, write what they made, what they started from, and which kind it was.",
+      "say": "A headline has to be short, so it often promises more than was done. The two questions show what was really done.",
+      "kid": "Make the card and the table. Fill three rows from the sample headlines.",
+      "ask": [
+       {
+        "q": "The first sample says 'create life'. What did the 2010 team start from?",
+        "good": [
+         "A living cell, and a printed genome.",
+         "They did not start from nothing."
+        ]
+       }
+      ],
+      "parent": "Sit with your child when reading the news. If a story is frightening, put it aside and choose another."
+     },
+     {
+      "id": "p1s2",
+      "mins": 15,
+      "context": "Day 2",
+      "do": "1. With a grown-up, find one real news story about genes, DNA, yeast, bacteria, a medicine made in tanks, or food made in a laboratory. 2. Copy its headline into a new row. 3. Write what they made and what they started from. 4. Colour the kind.",
+      "say": "If the story does not say what they started from, write 'not said'. That is a finding too.",
+      "kid": "Find one story. Fill one row and colour the kind."
+     },
+     {
+      "id": "p1s3",
+      "mins": 15,
+      "context": "Day 3",
+      "do": "1. Find a second story, on a different subject if you can. 2. Fill a new row. 3. Write in your own words what the builders started from. 4. Say whether any living cell or living being was already there.",
+      "say": "Every case in the lesson began with something already alive. See whether your story is the same.",
+      "kid": "Find a second story. Fill a row. What was already alive?",
+      "ask": [
+       {
+        "q": "Did anyone in the story start from chemicals alone?",
+        "good": [
+         "Probably not. Nobody has yet done that.",
+         "If the story says so, ask what the cell or the machine already had."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p1s4",
+      "mins": 15,
+      "context": "Day 4",
+      "do": "1. Find a third story. 2. Fill a new row. 3. Write a plainer headline that says exactly what was done and what it started from. 4. Read your plainer headline to a grown-up and ask whether it is true.",
+      "say": "A plainer headline is longer and less exciting. That is the price of being exact.",
+      "kid": "Find a third story. Write a plainer headline for it."
+     },
+     {
+      "id": "p1s5",
+      "mins": 25,
+      "context": "Day 5",
+      "do": "1. Read all your rows and count how many were in each kind. 2. Pick the headline that promised the most. 3. Write three lines: what it promised, what was really done, and what was already there. 4. Put your best plainer headline at the top of the page.",
+      "say": "Now you can do what the lesson asked: ask what exactly was made, and what it started from.",
+      "kid": "Count the kinds. Pick the headline that promised the most. Write what was really done.",
+      "ask": [
+       {
+        "q": "Why might a headline writer prefer the exciting words?",
+        "good": [
+         "Exciting words make people read.",
+         "Short headlines have no room for the careful details."
+        ]
+       }
+      ]
+     }
+    ],
+    "safety": "Nothing is grown, mixed or tested in this project. Read the news with a grown-up, and let the grown-up choose where to look. Do not search the web alone. If a story is frightening, put it aside and choose another. Nobody should try an idea about growing or changing microbes at home.",
+    "backup": "If you cannot find a real story on a day, use one of the three sample headlines again with new questions, or ask a grown-up to find a story about a medicine made in tanks, a new crop or food made in a laboratory. The story does not need to mention DNA to practise the two questions."
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy",
+   "value": [
+    {
+     "id": "b-flour",
+     "item": "A half kilo packet of wheat flour, about ₹30.",
+     "kind": "household",
+     "why": "For the dough tests in Leave It Out.",
+     "url": "https://www.amazon.in/s?k=atta+wheat+flour+500g",
+     "used_in": [
+      "e1"
+     ]
+    },
+    {
+     "id": "b-bowls",
+     "item": "A set of six small steel bowls, about ₹300.",
+     "kind": "household",
+     "why": "One bowl for each dough test.",
+     "url": "https://www.amazon.in/s?k=small+steel+bowls+set",
+     "used_in": [
+      "e1"
+     ]
+    },
+    {
+     "id": "b-paper",
+     "item": "A ream of plain paper for printing the strips and cards, about ₹300.",
+     "kind": "stationery",
+     "why": "For the strips, the game cards and the design sheets.",
+     "url": "https://www.amazon.in/s?k=a4+paper+ream",
+     "used_in": [
+      "e2",
+      "g1",
+      "c1",
+      "p1"
+     ]
+    },
+    {
+     "id": "b-scissors",
+     "item": "A pair of round-tipped scissors, about ₹80.",
+     "kind": "stationery",
+     "why": "For cutting the strips and cards.",
+     "url": "https://www.amazon.in/s?k=kids+scissors+round+tip",
+     "used_in": [
+      "e2",
+      "g1"
+     ]
+    },
+    {
+     "id": "b-pens",
+     "item": "A set of coloured marker pens, about ₹150.",
+     "kind": "stationery",
+     "why": "For marking the three safety catches and the panel signs.",
+     "url": "https://www.amazon.in/s?k=coloured+marker+pens",
+     "used_in": [
+      "c1",
+      "a1",
+      "p1"
+     ]
+    },
+    {
+     "id": "b-rolling",
+     "item": "A rolling pin and board, about ₹250, if you do not have one.",
+     "kind": "household",
+     "why": "For rolling the test doughs.",
+     "url": "https://www.amazon.in/s?k=chapati+rolling+pin+board",
+     "used_in": [
+      "e1"
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "Leave It Out, the dough test in which a recipe is cut to its bare bones, one part at a time (experiment e1)"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Jain and Advaita Vedanta lines in the card on many views are short paraphrases: a teacher of each tradition should confirm them.",
+    "That Ananda Chakrabarty's 1980 US Supreme Court case concerned a modified bacterium, and that he was born in India.",
+    "That a student or research team has designed an arsenic biosensor bacterium in a laboratory, as the biosensor card says.",
+    "Leave It Out: check that six small doughs can be made and rolled in forty-five minutes.",
+    "Ten Strips: check that ten strips are enough to show the difference, that cutting takes under ten minutes, and that the halving hunt for the changed letter works.",
+    "Should We Build It: check that the six cards can be decided in twenty minutes without the panel losing interest.",
+    "The Headline Detective project (p1): check that a child can find a real story on each day with a grown-up, or can use the three sample headlines.",
+    "Videos: titles, channels and ids were checked, but no helper watched the three videos in full. A parent should watch 'JCVI-syn3.0 Minimal Cell', 'Insulin From Bacteria To You' (NIH) and the UC Berkeley malaria video before the lesson.",
+    "Indian patent law: that microorganisms can be patented in India, and that a patent lasts about twenty years. Thomas Ray's Tierra in the early 1990s and the Avida group's description of their work.",
+    "The 2010 watermark story (46 names, the misquoted Feynman line, Caltech's blackboard photograph) and the claim that Biocon's insulin yeast is Pichia: from memory and press accounts."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written in a Duet session, then reviewed on 11 Dec 2026 with every claim checked against sources. Rewritten on 12 Dec 2026 so that the cards read clearly in order: the lesson now starts with what living things do, what a cell is and what DNA is, then the word synthetic, then the three jobs one at a time, then what the 2010 experiment really showed, then the useful work, then the many views, then who decides, and last why this work belongs only in approved laboratories. Earlier fact check: 36 claims checked against the Science, Nature and Nobel pages, JCVI, Sanofi, PATH, Biocon, ICGEB and India's DBT pages and news reports. 27 were fine; 6 were corrected (the receiving cell was a living cell and not an emptied one; Venter himself said life was not created from scratch; the designer diet counts; the start year of the yeast project; the first failed designs were two teams' designs and the 'missing third' figure was removed; the criticism of the mirror bacteria warning); 2 were softened; 1 was removed. The home yeast jars were removed in the safety audit of 12 Dec 2026: no child culture any microbe at home in this lesson. The project is now a paper and reading task (The Headline Detective). The 2010 assembly method is told only in general terms (short pieces with matching ends, joined in rounds): the exact piece sizes, overlap length and joining steps were taken out. Not yet tried at home."
+  }
+ ]
+}

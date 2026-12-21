@@ -209,6 +209,7 @@ const eventsOn = (date) =>
 const ncertWhere = (u, w) =>
   u.board === "ncert" ? w : w.replace(/ or the NCERT PDF \(ncert\.nic\.in\/textbook\.php\)/, "");
 function prepFor(u, n, tot) {
+  if (u.board === "side") return u.prep;
   if (u.board === "unit") return fxPrep(u, n);
   if (u.c?.p) return packPrep(u, n);
   const kinds = new Set(daySteps(u, n, tot).map((s) => s.kind));
@@ -218,6 +219,102 @@ function prepFor(u, n, tot) {
     if (n === 1) L = [["guide", 1, "Read this chapter's parent guide (3 min)", "Here, at the top of this list"], ...L];
   } else L = (DATA.prepgen.prep[u.subj] || []).map((p) => [p[0], p[1], p[2], ncertWhere(u, p[3])]);
   return L.map((p, i) => ({ id: `p|${u.k}|${n}|${i}`, kind: p[0], lead: p[1], task: p[2], where: p[3] }));
+}
+/* Things planned apart from lessons, as sessions the prep lists read like a unit's: stream builds that were started (or, for
+   Unschooling, the one on the board), the project coming up, a lens moment's unit or journey session, and the buy-and-collect
+   to-dos. Only today and tomorrow. */
+const sideLead = (L) => L.map((p) => ({ ...p, lead: 1 }));
+const BUYTODO = /^(buy|order|get|pick up|collect)\s+(.+)/i;
+// a to-do like "Buy glue" is a thing to buy; ticking it in any list ticks the to-do too
+const todoPrepId = (t) => `p|todo|${t.id}|0`;
+const buyTodos = (date) => todosOn(date).filter((t) => !t.done && BUYTODO.test(t.title));
+function prepTodoSync(ids) {
+  (S.todos || []).forEach((t) => {
+    if (ids.includes(todoPrepId(t)) && t.done !== !!S.prep[todoPrepId(t)]) {
+      t.done = !!S.prep[todoPrepId(t)];
+      t.doneOn = t.done ? today : null;
+    }
+  });
+}
+// journeys with a session finished in the last three days are going; the next session's "You need" goes on the list
+const jnyGoing = () =>
+  (DATA.journeys || []).filter(
+    (J) =>
+      jnyNext(J) &&
+      Object.values(jnySt(J).done).some((d) => d <= today && Math.round((parse(today) - parse(d)) / 864e5) <= 3),
+  );
+const jnyPrep = (J) =>
+  jnyNext(J).blocks.flatMap((b, i) =>
+    b.need
+      ? [
+          {
+            id: `p|jny:${J.id}:${jnyNext(J).id}|1|${i}`,
+            kind: "act",
+            lead: 1,
+            task: "Gather: " + b.need,
+            where: `For “${jnyNext(J).title}”`,
+          },
+        ]
+      : [],
+  );
+// every project going or queued, or the next one
+const projectsNow = () => {
+  const L = workItems(true).filter((x) => x.ty === "proj"),
+    q = new Set(wqList("proj").map((x) => x.ref)),
+    P = L.filter((x) => x.state === "going" || q.has(x.ref));
+  return P.length ? P : [nextProject()].filter(Boolean);
+};
+function sideSessions(date) {
+  if (date < today || date > addDays(today, 366)) return [];
+  const o = Math.round((parse(date) - parse(today)) / 864e5),
+    out = [],
+    add = (key, title, guide, prep) => {
+      if (prep.length)
+        out.push({
+          date,
+          subj: "sci",
+          n: 1,
+          tot: 1,
+          u: { k: "side|" + key, board: "side", subj: "sci", title, guide, prep },
+        });
+    };
+  // Unschooling plans its board a week ahead: each day's thing to make and lens moment
+  const mk = S.unschool && o < 7 ? uwMakeId(dayNo + o) : null,
+    [L, m] = S.unschool && o < 7 ? uwLensPick(dayNo + o) : [],
+    lu = m && unitBy("unit|" + lensUnit(m)),
+    LJ = L && jnyOf(L.k);
+  // what is already going (started builds, projects, lens journeys) is needed from today and tomorrow on
+  const going = o < 2;
+  strmItems()
+    .filter(
+      (B) =>
+        B.id === mk || (going && !triedOut("make:" + B.id) && (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
+    )
+    .forEach((B) => add("make:" + B.id, B.name, B.idea || B.about, strmPrep(B)));
+  if (going)
+    projectsNow().forEach((pj) => {
+      if (!pj.ref?.startsWith("fx:")) return;
+      const [id, pid] = pj.ref.slice(3).split("|"),
+        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
+      if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
+    });
+  [...new Set([...(LJ && jnyNext(LJ) ? [LJ] : []), ...(going ? jnyGoing() : [])])].forEach((J) =>
+    add("jny:" + J.id, J.name, jnyNext(J).question, jnyPrep(J)),
+  );
+  if (lu && !(LJ && jnyNext(LJ))) add("lens:" + L.k + ":" + m.unit, m.t, m.see, sideLead(fxPrep(lu, 1)));
+  add(
+    "todos",
+    "Your to-dos",
+    "Things you noted down to buy or collect.",
+    buyTodos(date).map((t) => ({
+      id: todoPrepId(t),
+      kind: "buy",
+      lead: 1,
+      task: "Get: " + t.title.match(BUYTODO)[2],
+      where: "From your to-dos",
+    })),
+  );
+  return out;
 }
 let _sess = null;
 function upcoming() {
@@ -230,8 +327,9 @@ function upcoming() {
 }
 const LEARNK = new Set(["guide", "read", "learn"]);
 function prepBlock(date, when) {
-  const items = [];
-  upcoming().forEach((x) => {
+  const items = [],
+    seen = new Set();
+  [...upcoming(), ...sideSessions(date), ...sideSessions(addDays(date, 1))].forEach((x) => {
     if (x.date < date) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       const due = addDays(x.date, -p.lead);
@@ -242,7 +340,10 @@ function prepBlock(date, when) {
           (p.lead >= 2 && due === date) ||
           (date === today && due < date && (!S.prep[p.id] || S.prep[p.id] === today));
       else ok = p.lead === 1 && due === date;
-      if (ok && !LEARNK.has(p.kind)) items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      if (ok && !LEARNK.has(p.kind) && !seen.has(p.id)) {
+        seen.add(p.id);
+        items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      }
     });
   });
   return items;
@@ -299,7 +400,7 @@ function buildDayPlan(date) {
     isT = date === today;
   const am = prepBlock(date, "am"),
     pm = prepBlock(date, "pm"),
-    wake = toMins((S.alarm || {}).time || "06:30");
+    wake = toMins(d.wake);
   // the parent's first hour after waking is theirs; morning prep starts after it
   items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
   if (am.length)
@@ -387,24 +488,51 @@ function buildDayPlan(date) {
         pj,
         done: !!S.tl[date + "|project"] || projectDoneOn(pj, date),
       });
-    const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...fxOngoing(date)];
-    if (open.length)
-      items.push({
-        id: "exps",
-        at: place(fxOM(open)),
-        dur: fxOM(open),
-        who: "both",
-        kind: "exps",
-        title: "Daily check-ins",
-        sub:
-          open
-            .map((e) => (e.fx ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
-            .slice(0, 2)
-            .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
-        done: isT && open.every((e) => e.checks.includes(today)),
-      });
     cur += 5;
   }
+  // daily check-ins (a seed sprouting, a multi-day part, a thing to make that takes days) come on any day, with or without lessons
+  const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...ongoingNow(date)];
+  if (open.length)
+    items.push({
+      id: "exps",
+      at: place(fxOM(open)),
+      dur: fxOM(open),
+      who: "both",
+      kind: "exps",
+      title: "Daily check-ins",
+      sub:
+        open
+          .map((e) => (e.of ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
+          .slice(0, 2)
+          .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
+      done: isT && open.every((e) => e.checks.includes(today)),
+    });
+  // the home shelf and the family's notes go with the lessons they match: a book is read a few pages each night, a game is
+  // played at the weekend, anything else fits into the day; a game, a kit and a note are ticked once and then are done
+  const weekend = [0, 6].includes(parse(date).getDay()),
+    night = toMins(d.eveAt) + 30,
+    ticked = (id) => Object.keys(S.tl).some((k) => k.endsWith("|" + id) && k.slice(0, 10) < date),
+    put = (id, dur, x, at) =>
+      !items.some((z) => z.id === id) &&
+      items.push({ id, at: at ?? place(dur), dur, who: "both", done: !!S.tl[date + "|" + id], ...x }),
+    once = (id, dur, x) => ticked(id) || put(id, dur, x),
+    shelfAdd = (u) =>
+      shelfFor(u)
+        .slice(0, 2)
+        .forEach((it) => {
+          const id = "shelf-" + it.id + "-" + u.k,
+            from = "From your home shelf · goes with " + u.title;
+          if (it.cat === "book")
+            put(
+              id,
+              15,
+              { kind: "shelf", title: "Read a few pages: " + it.name, sub: "Tonight, before bed · " + from },
+              night,
+            );
+          else if (it.cat === "game")
+            weekend && once(id, 30, { kind: "shelf", title: "Play: " + it.name, sub: "Weekend game · " + from });
+          else once(id, 15, { kind: "shelf", title: (SHELFDO[it.cat] || "Use") + ": " + it.name, sub: from });
+        });
   lessons.forEach((l, i) => {
     if (l.done && l.at != null) {
       items.push({
@@ -460,7 +588,7 @@ function buildDayPlan(date) {
       sub: l.done
         ? "Done ✓"
         : (late ? `Doesn't fit before your day ends at ${d.endAt || "18:30"} · do it any time, or move it · ` : "") +
-          `${pw(l.u)} ${l.n} of ${l.tot}` +
+          lessonPos(l.u, l.n, l.tot) +
           (l.u.c?.x
             ? ` · ${daySteps(l.u, l.n, l.tot)
                 .map((z) => z.label)
@@ -468,25 +596,13 @@ function buildDayPlan(date) {
             : ""),
       done: !!l.done,
     });
-    // a book, game or kit from the home shelf, and the family's own notes, that go with this lesson: on its days
-    // until each is ticked once
+    // the family's own notes that go with this lesson: on its days until each is ticked once
     if (!l.done) {
-      const add = (id, dur, x) =>
-        Object.keys(S.tl).some((k) => k.endsWith("|" + id) && k.slice(0, 10) < date) ||
-        items.push({ id, at: place(dur), dur, who: "both", done: !!S.tl[date + "|" + id], ...x });
-      shelfFor(l.u)
-        .slice(0, 2)
-        .forEach((it) =>
-          add("shelf-" + it.id + "-" + l.u.k, 15, {
-            kind: "shelf",
-            title: (SHELFDO[it.cat] || "Use") + ": " + it.name,
-            sub: "From your home shelf · goes with " + l.u.title,
-          }),
-        );
+      shelfAdd(l.u);
       myNotesFor(l.u)
         .slice(0, 2)
         .forEach((m) =>
-          add("note-" + m.k + "-" + l.u.k, 20, {
+          once("note-" + m.k + "-" + l.u.k, 20, {
             kind: "mynote",
             mk: m.k,
             title: "From your notes: " + m.title,
@@ -495,6 +611,11 @@ function buildDayPlan(date) {
         );
     }
   });
+  // games from the shelf wait for the weekend, and then also go with what was learnt in the last week
+  if (weekend)
+    S.log
+      .filter((l) => l.kind !== "free" && l.date < date && l.date >= addDays(date, -7))
+      .forEach((l) => unitBy(l.key) && shelfAdd(unitBy(l.key)));
   if (!lessons.length) {
     const rf = rfPlan(date);
     if (rf)
@@ -1096,112 +1217,7 @@ function nudgeCard() {
   if (!P.length) return "";
   return `<section class="card nudge-card"><div class="row" style="flex-wrap:nowrap;gap:10px">${blob("var(--sun)", 6, "wow", "nb", 'width="40" height="40"')}<div><b class="h5">${free >= 120 ? "Free time now" : `${hmin(free)} free now`}. Finish one?</b><p class="xs muted">Nothing else is planned${free < 120 ? " until then" : ""}.</p></div></div>
     ${P.map((p) => `<div class="row nrow"><div style="flex:1;min-width:0"><b class="sm">${esc(p.t)}</b><br><span class="xs muted">${esc(p.sub)} · ≈ ${hmin(p.m)}</span></div><button class="btn sm" ${p.act}>${p.go}</button></div>`).join("")}
-    <div class="row" style="gap:16px"><button class="link sm" data-act="nudgeoff">Not now</button><button class="link sm" data-act="rem">Reminders on my phone</button></div></section>`;
-}
-/* phone reminders go through the phone's own calendar: a repeating event with an alert */
-function freeSlots(days = 7) {
-  const out = [];
-  for (let k = 0; k < days; k++) {
-    const d = addDays(today, k),
-      D0 = daySettings(d),
-      its = dayPlan(d)
-        .filter((i) => i.kind !== "brk" && !i.anytime)
-        .sort((a, b) => a.at - b.at),
-      lo = toMins(D0.start || "09:30"),
-      hi = toMins(D0.eveAt || "20:30") - 30;
-    let cur = lo;
-    const lastL = Math.max(lo, ...its.filter((i) => i.kind === "lesson").map((i) => i.at + i.dur));
-    for (const i of [...its, { at: hi, dur: 0 }]) {
-      if (i.at - cur >= 25 && cur >= lastL) {
-        out.push({ d, at: Math.ceil(cur / 15) * 15 });
-        break;
-      }
-      cur = Math.max(cur, i.at + i.dur);
-    }
-  }
-  return out;
-}
-function suggestRemTime() {
-  const dd = REM().days || [1, 2, 3, 4, 5],
-    S2 = freeSlots(7).filter((x) => dd.includes(parse(x.d).getDay())),
-    c = {};
-  S2.forEach((x) => {
-    c[x.at] = (c[x.at] || 0) + 1;
-  });
-  const best = Object.entries(c).sort((a, b) => b[1] - a[1] || a[0] - b[0])[0];
-  return best ? clock24(+best[0]) : "16:30";
-}
-const BYD = ["SU", "MO", "TU", "WE", "TH", "FR", "SA"];
-function remLinks() {
-  const R = REM(),
-    t = R.time || suggestRemTime(),
-    days = R.days || [1, 2, 3, 4, 5],
-    [h, m] = t.split(":").map(Number),
-    start = new Date(parse(today));
-  start.setHours(h, m, 0, 0);
-  if (start < new Date()) start.setDate(start.getDate() + 1);
-  while (!days.includes(start.getDay())) start.setDate(start.getDate() + 1);
-  const f = (d) =>
-      `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}T${String(d.getHours()).padStart(2, "0")}${String(d.getMinutes()).padStart(2, "0")}00`,
-    end = new Date(start.getTime() + 20 * 6e4),
-    rr = `RRULE:FREQ=WEEKLY;BYDAY=${days.map((x) => BYD[x]).join(",")}`,
-    title = "DeepKids: a few minutes to finish what's open",
-    body = "Open DeepKids to see what's waiting: worksheets, projects and anything you skipped.";
-  let tz = "";
-  try {
-    tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  } catch (e) {}
-  const g = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${f(start)}/${f(end)}&details=${encodeURIComponent(body)}&recur=${encodeURIComponent(rr)}${tz ? "&ctz=" + encodeURIComponent(tz) : ""}`;
-  const ics = [
-    "BEGIN:VCALENDAR",
-    "VERSION:2.0",
-    "PRODID:-//DeepKids//Reminders//EN",
-    "BEGIN:VEVENT",
-    "UID:dk-rem-" + Date.now() + "@deepkids",
-    "DTSTAMP:" + f(new Date()),
-    "DTSTART:" + f(start),
-    "DURATION:PT20M",
-    rr,
-    "SUMMARY:" + title,
-    "DESCRIPTION:" + body,
-    "BEGIN:VALARM",
-    "ACTION:DISPLAY",
-    "DESCRIPTION:" + title,
-    "TRIGGER:PT0M",
-    "END:VALARM",
-    "END:VEVENT",
-    "END:VCALENDAR",
-  ].join("\r\n");
-  return { g, ics, t, days };
-}
-async function saveIcs() {
-  const { ics } = remLinks(),
-    name = "DeepKids reminder.ics";
-  try {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-    a.download = name;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    toast("Saved. Open it to add the reminder to your calendar.");
-  } catch (e) {
-    toast("Couldn't save the file here");
-  }
-}
-function remView() {
-  setSheetTitle("Reminders");
-  const R = REM(),
-    L = remLinks(),
-    NOK = typeof Notification !== "undefined";
-  return `<p class="sm muted">DeepKids reminds you only when the day has free time and something is waiting to be finished.</p>
-  <section class="card"><span class="eyebrow">On your phone</span><b class="h5">A daily reminder in your calendar</b><p class="xs muted">Your phone's calendar alerts you, even when DeepKids is closed. We picked a time that's usually free in your plan.</p>
-    <div class="row" style="gap:10px;align-items:center"><label class="sm">At <input class="inp" type="time" data-remf="time" value="${L.t}" style="width:auto;height:40px"></label></div>
-    <div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${L.days.includes(d)}" data-act="remday" data-d="${d}">${DAYS3[d]}</button>`).join("")}</div>
-    <div class="row" style="gap:10px;flex-wrap:wrap"><a class="btn accent sm" href="${esc(L.g)}" target="_blank" rel="noopener">Add to Google Calendar</a><button class="btn soft sm" data-act="remics">Apple or other calendar</button></div>
-    <p class="xs muted">Google Calendar opens with the reminder filled in: tap Save. Changed the time? Delete the old one in your calendar and add again.</p></section>
-  <section class="card"><span class="eyebrow">While DeepKids is open</span><label class="zrow"><input type="checkbox" data-remck="notif" ${R.notif && NOK && Notification.permission === "granted" ? "checked" : ""} ${NOK ? "" : "disabled"}><span><b class="sm">Pop-up when there's free time</b><br><span class="xs muted">${NOK ? "Even if you've switched to another app, as long as DeepKids is still open." : "This phone or view doesn't allow pop-ups from DeepKids."}</span></span></label>
-    <label class="zrow"><input type="checkbox" data-remck="nudge" ${R.nudge !== false ? "checked" : ""}><span><b class="sm">A card on Today when you open the app</b><br><span class="xs muted">Shows one or two things that fit the free time.</span></span></label></section>`;
+    <div class="row" style="gap:16px"><button class="link sm" data-act="nudgeoff">Not now</button></div></section>`;
 }
 let lastNote = 0;
 function paceFactor() {
@@ -1608,6 +1624,8 @@ function gcMap(o) {
     allDay,
   };
 }
+// the next 60 days, as Google wants them
+const gcSpan = () => [new Date(parse(today)).toISOString(), new Date(parse(addDays(today, 60))).toISOString()];
 async function gcInput(cal) {
   let props = {};
   try {
@@ -1626,8 +1644,7 @@ async function gcInput(cal) {
   if (cid && cal) inp[cid] = cal;
   const a = pick(/^time_?min$/i) || pick(/^(start|from|after)|min_?time|start_?time/i) || "timeMin",
     b = pick(/^time_?max$/i) || pick(/^(end|to|until|before)|max_?time|end_?time/i) || "timeMax";
-  inp[a] = new Date(parse(today)).toISOString();
-  inp[b] = new Date(parse(addDays(today, 60))).toISOString();
+  [inp[a], inp[b]] = gcSpan();
   const mx = pick(/max|limit|page_?size/i);
   if (mx) inp[mx] = 250;
   const se = pick(/single|expand/i);
@@ -1638,8 +1655,10 @@ async function gcInput(cal) {
 }
 async function gcSync(manual) {
   if (!ACC) return;
-  const m = await mcpH();
-  if (!m) {
+  // on the website the gcal function reads the calendar with the key kept when the family allowed it; in claude.ai the connector does
+  const web = window.DK_PLATFORM?.name === "web",
+    m = web ? null : await mcpH();
+  if (!web && !m) {
     S.cal = { ...(S.cal || {}), err: "nomcp" };
     if (manual) render();
     return;
@@ -1647,6 +1666,27 @@ async function gcSync(manual) {
   ui.gcBusy = true;
   if (manual) render();
   try {
+    if (web) {
+      const [timeMin, timeMax] = gcSpan(),
+        r = await window.DK_PLATFORM.gcal({ action: "sync", cals: S.cal?.cals, timeMin, timeMax }),
+        seen = new Set(),
+        all = r.events
+          .map(gcMap)
+          .filter((e) => e && !seen.has(e.id) && seen.add(e.id))
+          .sort((a, b) => (a.date < b.date ? -1 : 1))
+          .slice(0, 400);
+      S.cal = { ...(S.cal || {}), list: r.list, cals: r.cals, on: true, ev: all, at: Date.now(), err: "" };
+      if (manual) {
+        sfx("ok");
+        toast(
+          all.length
+            ? `${all.length} events from Google Calendar`
+            : "Connected. Nothing on your calendar in the next 60 days.",
+        );
+      }
+      commit();
+      return;
+    }
     if (!S.cal?.list) {
       try {
         const r = await m.callTool(GOOGLE_CAL, "list_calendars", {});
@@ -1693,11 +1733,53 @@ async function gcSync(manual) {
     }
     commit();
   } catch (e) {
-    S.cal = { ...(S.cal || {}), err: e?.code || "upstream_error" };
+    // a family that took the access away in Google goes back to the Connect button
+    S.cal = {
+      ...(S.cal || {}),
+      on: web && e?.code === "needs_reauth" ? false : S.cal?.on,
+      err: e?.code || "upstream_error",
+    };
     if (manual) render();
   } finally {
     ui.gcBusy = false;
     if (manual) render();
+  }
+}
+// "Add to Google Calendar" on a class, outing or reminder, once the calendar is linked on the website; a weekly one repeats there too
+const gcAddBtn = (e) =>
+  window.DK_PLATFORM?.name !== "web" || !S.cal?.on || !e.start
+    ? ""
+    : e.gcal
+      ? `<span class="xs muted">✓ In Google Calendar</span>`
+      : `<button class="link sm" data-act="evgcal" data-id="${e.id}" ${ui.gcBusy ? "disabled" : ""}>Add to Google Calendar</button>`;
+async function gcAdd(e) {
+  if (!e || ui.gcBusy) return;
+  const first =
+    e.rep === "weekly"
+      ? [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(today, i)).find((d) => (e.days || []).includes(parse(d).getDay()))
+      : e.date;
+  ui.gcBusy = true;
+  render();
+  try {
+    await window.DK_PLATFORM.gcal({
+      action: "add",
+      title: e.title.replace(/^⏰ /, ""),
+      date: first || today,
+      start: e.start,
+      end: e.end || clock24(toMins(e.start) + 60),
+      days: e.rep === "weekly" ? e.days : [],
+      tz: Intl.DateTimeFormat().resolvedOptions().timeZone,
+    });
+    e.gcal = true;
+    sfx("ok");
+    toast("Added to Google Calendar");
+    commit();
+  } catch (x) {
+    if (x?.code === "needs_reauth") S.cal = { on: false, err: "needs_reauth" };
+    toast(x?.code === "needs_reauth" ? "Connect Google Calendar again to allow adding" : "Couldn't add it. Try again.");
+  } finally {
+    ui.gcBusy = false;
+    render();
   }
 }
 const GCERR = {
@@ -1705,7 +1787,7 @@ const GCERR = {
   server_not_connected: "Add Google Calendar in claude.ai Settings → Connectors, then tap Connect again.",
   selection_required:
     "Pick which Google Calendar account to use in the prompt claude.ai shows, then tap Connect again.",
-  needs_reauth: "Google Calendar needs signing in again: claude.ai Settings → Connectors → Google Calendar.",
+  needs_reauth: "Google Calendar needs connecting again. Tap Connect Google Calendar.",
   not_in_manifest: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
   approval_required: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
   consent_required: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
@@ -1785,9 +1867,6 @@ function parseICS(txt) {
   return out.slice(0, 80);
 }
 function calendarCard() {
-  // on the website, Google Calendar waits for Google sign-in scopes; the artifact links it through claude.ai connectors
-  if (window.DK_PLATFORM?.name === "web")
-    return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Your calendars</h3><p class="xs muted">Live Google Calendar linking is coming soon. For now, bring in a calendar file: you choose what to keep.</p></div></div><p class="xs muted">Google Calendar on a computer: Settings → Import & export → Export, then unzip. Apple Calendar on a Mac: File → Export.</p><label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose an .ics file<input type="file" id="icsFile" accept=".ics,text/calendar" hidden></label></section>`;
   const C = S.cal || {},
     busy = ui.gcBusy,
     err = C.err
@@ -1801,8 +1880,8 @@ function calendarCard() {
     ${L.length > 1 ? `<div class="col" style="gap:6px"><span class="xs muted">Calendars to show</span><div class="row">${L.map((c) => `<button class="chip" aria-pressed="${(C.cals || []).includes(c.id)}" data-act="gccal" data-id="${esc(c.id)}">${esc(c.name)}</button>`).join("")}</div></div>` : ""}
     ${err}<div class="row"><button class="btn soft sm" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Refreshing…" : "Refresh now"}</button><button class="link sm" data-act="gcoff">Unlink</button></div>${ics}</section>`;
   }
-  return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids only reads your calendar; it never changes it.</p></div></div>
-    <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it.</p>${ics}</section>`;
+  return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids reads your calendar and only adds something when you tell it to.</p></div></div>
+    <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">${window.DK_PLATFORM?.name === "web" ? "Google asks once to let DeepKids read your calendar. After that it stays linked." : "First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it."}</p>${ics}</section>`;
 }
 const PREP_KW = [
   "magnifying glass",
@@ -1900,11 +1979,11 @@ async function prepBriefHtml(u, n, tot) {
         `${x.label || ""}${x.title && x.title !== x.label ? ": " + String(x.title).split(/[:—–]/)[0].trim() : ""}${x.mins ? " (" + Math.round(x.mins * 60) + " min)" : ""}`,
     )
     .join(" · ");
-  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${pw(u)} ${n} of ${tot}</span></div><b class="h5">${esc(chT(u))}</b>
+  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${lessonPos(u, n, tot)}</span></div><b class="h5">${esc(chT(u))}</b>
     ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
 }
 function prepFillBriefs() {
-  document.querySelectorAll("#sheet .prepbrief:not([data-done])").forEach(async (el) => {
+  document.querySelectorAll(".prepbrief:not([data-done])").forEach(async (el) => {
     const u = unitBy(el.dataset.k),
       key = el.dataset.k + "|" + el.dataset.n;
     if (!u) return;
@@ -1961,26 +2040,23 @@ function prepView() {
       : "")
   );
 }
-const FXWT0 = { 0: "free", 1: "full", 2: "full", 3: "full", 4: "full", 5: "full", 6: "full" };
-// a lesson day ("full") or a free day with no lessons
-const fxWT = (wd) => ((S.weekType || FXWT0)[wd] === "free" ? "free" : "full");
-function fxWeekRow() {
-  const N = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-    L = { full: "Lessons", free: "Free" };
-  return `<div class="field"><label>Your week (tap a day to change it)</label><div class="row" style="gap:6px;flex-wrap:wrap">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button class="chip fxwt-${fxWT(d)}" data-fxwt="${d}">${N[d]} · ${L[fxWT(d)]}</button>`).join("")}</div><p class="xs muted">Free: no lessons that day.</p></div>`;
-}
 // on the website AI is paid for with credits; elsewhere it can be switched on by hand for testing
 const fxAIRow = () =>
   window.DK_PLATFORM
-    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></div>`
+    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><div class="row"><button class="btn soft sm" data-act="plus" data-r="chat">Top up AI credits</button><button class="btn line sm" data-act="billing">AI Tutor and where credits went</button></div></div>`
     : `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked"}</button><p class="xs muted">For testing.</p></div>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
   gcsync(b, e, a, k) {
-    gcSync(true);
+    // on the website, the first tap goes to Google to ask; coming back, the app syncs by itself (22-startup.js)
+    if (window.DK_PLATFORM?.name !== "web" || S.cal?.on) return gcSync(true);
+    window.DK_PLATFORM.gcalLink
+      ? window.DK_PLATFORM.gcalLink()
+      : toast("Sign in with Google first, then link your calendar.");
   },
   gcoff(b, e, a, k) {
+    window.DK_PLATFORM?.gcal?.({ action: "unlink" }).catch(() => {});
     S.cal = { on: false };
     sfx("flip");
     toast("Calendar unlinked");
@@ -2039,24 +2115,6 @@ Object.assign(ACT, {
   },
   evsave(b, e, a, k) {
     evSave(!!b.dataset.quick);
-  },
-  rem(b, e, a, k) {
-    sfx("flip");
-    openSheet({ mode: "rem" });
-  },
-  remday(b, e, a, k) {
-    const R = REM(),
-      d = +b.dataset.d,
-      set = new Set(R.days || [1, 2, 3, 4, 5]);
-    set.has(d) ? set.delete(d) : set.add(d);
-    if (set.size) {
-      R.days = [...set];
-      sfx("tap");
-      commit();
-    }
-  },
-  remics(b, e, a, k) {
-    saveIcs();
   },
   nudgeoff(b, e, a, k) {
     S.nudgeOff = { ...(S.nudgeOff || {}), [today]: Date.now() + 2 * 36e5 };

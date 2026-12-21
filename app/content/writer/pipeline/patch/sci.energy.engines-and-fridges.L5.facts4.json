@@ -1,0 +1,10 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The Fairy Queen is a steam locomotive built in Leeds in 1855. It has been kept at the rail museum in Delhi and at the steam shed in Rewari, and has been run for visitors. An engine of that kind used about 7 of every 100 joules."
+  }
+ ]
+}

@@ -97,7 +97,7 @@
    "term": "Pup",
    "meaning": "A baby wolf or dog.",
    "example": "In a wolf pack, the older brothers and sisters bring food to the pups.",
-   "art": "Three wolf pups outside a den, an older young wolf bringing them food."
+   "art": "Three small wolf pups with round ears playing outside a den in a grassy bank, and one older young wolf standing over them with a piece of meat in her mouth, bringing it to the pups. Label the small ones: pups."
   },
   {
    "term": "Cooperate",
@@ -124,7 +124,8 @@
     "A street dog group in your neighbourhood may sleep in the same spot every night and chase off strange dogs together."
    ],
    "perspectives": [],
-   "art": "A pigeon crowd at a grain shop on one side, and an elephant family walking close together on the other, with a question mark between them."
+   "art": "A pigeon crowd at a grain shop on one side, and an elephant family walking close together on the other, with a question mark between them.",
+   "tier": "req"
   },
   {
    "concept": "An elephant family is led by the oldest female",
@@ -137,7 +138,8 @@
     "A teenage male elephant starts to wander away from his family, and after a while lives on his own."
    ],
    "perspectives": [],
-   "art": "An Asian elephant family walking in a line through a forest: an old female at the front, younger females, and two small calves in the middle."
+   "art": "An Asian elephant family walking in a line through a forest: an old female at the front, younger females, and two small calves in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "Why the oldest female leads",
@@ -163,7 +165,8 @@
      "explanation": "Asian elephant families there often split into small groups and join up again. So what is true in Africa may not be exactly true in India. We need to study each kind of elephant."
     }
    ],
-   "art": "An old elephant with a trunk raised, listening, while her family waits behind her."
+   "art": "An old elephant with a trunk raised, listening, while her family waits behind her.",
+   "tier": "rec"
   },
   {
    "concept": "An ant colony: a queen and her worker daughters",
@@ -176,7 +179,8 @@
     "Termites live in colonies too, but a termite colony has a king as well as a queen."
    ],
    "perspectives": [],
-   "art": "A cut-away of an ant nest: the queen in a deep room, young workers carrying eggs nearby, older workers walking out of the entrance."
+   "art": "A cut-away of an ant nest: the queen in a deep room, young workers carrying eggs nearby, older workers walking out of the entrance.",
+   "tier": "req"
   },
   {
    "concept": "How ants share news of food",
@@ -189,7 +193,8 @@
     "Ants passing each other on a trail tap antennae. They smell where the other ant has been."
    ],
    "perspectives": [],
-   "art": "A line of ants between a crack in the wall and a piece of laddu, with faint dotted scent marks on the floor."
+   "art": "A line of ants between a crack in the wall and a piece of laddu, with faint dotted scent marks on the floor.",
+   "tier": "rec"
   },
   {
    "concept": "How a colony decides without a leader",
@@ -202,7 +207,8 @@
     "People on a busy railway platform make paths through the crowd without anyone in charge."
    ],
    "perspectives": [],
-   "art": "Two drops of sugar water, one crowded with ants and one with just two, and thick and thin scent trails leading to each."
+   "art": "Two drops of sugar water, one crowded with ants and one with just two, and thick and thin scent trails leading to each.",
+   "tier": "req"
   },
   {
    "concept": "Is a colony one mind?",
@@ -228,7 +234,34 @@
      "explanation": "Both are true at once. Each ant has her own small mind, and the colony has a larger one made of them."
     }
    ],
-   "art": "A drawing of an ant colony shaped like one big ant, made of thousands of small ants."
+   "art": "A drawing of an ant colony shaped like one big ant, made of thousands of small ants.",
+   "tier": "rec"
+  },
+  {
+   "concept": "The first life lived in crowds",
+   "status": "defined",
+   "definition": "The first living things were single cells, and they already lived together in crowds that shared space and signals.",
+   "description": "Animals are not the only ones who live in societies. The first living things were tiny single cells, and even they lived together. Some of the oldest fossils are stromatolites, layered stones built over thousands of years by crowds of cells living in sticky mats. Bacteria still do this today. They stick together in a slimy film called a biofilm, like the green-brown coating on a wet stone, and pass chemical signals so the whole crowd can act together. Some single cells, such as Volvox in ponds, live in balls of hundreds of cells that swim as one. Some scientists think the first animals began from crowds of cells like these, but nobody knows for sure.",
+   "examples": [
+    "A film of bacteria on a wet stone is a crowd of single cells living together and sending signals to each other.",
+    "A Volvox ball rolls through pond water, with its hundreds of cells beating their tiny hairs in step."
+   ],
+   "perspectives": [],
+   "art": "A wet stone with a green-brown film of bacteria beside a Volvox ball swimming in a pond, and a cut stromatolite with its thin layers.",
+   "tier": "rec"
+  },
+  {
+   "concept": "Your body is a team too",
+   "status": "defined",
+   "definition": "Your body is a team of billions of cells and trillions of bacteria, each doing a job that helps the others.",
+   "description": "The same teamwork is inside you. Your body is made of billions of cells, and each kind does a job for all the others. Trillions of bacteria also live in your gut, and they help to break down food that you cannot digest by yourself. Even inside each of your cells, the tiny parts called mitochondria, which make energy, were probably once bacteria that moved in and stayed. The scientist Lynn Margulis argued for this idea for years while many scientists said she was wrong. In the end the evidence showed she was right. So working together is not something only a few animals learned. It is as old as life.",
+   "examples": [
+    "Bacteria in your gut help to digest the fibre in dal, vegetables and fruit, and your body gives them a home and food.",
+    "The mitochondria in your cells were probably once free bacteria. Now your cells and they cannot live without each other."
+   ],
+   "perspectives": [],
+   "art": "A cut-away of a child's belly with gut bacteria among the body's cells, and one cell opened to show its mitochondria.",
+   "tier": "rec"
   },
   {
    "concept": "A wolf pack is a family",
@@ -241,7 +274,8 @@
     "Street dogs in Indian cities are related to wolves. They often live in small groups too."
    ],
    "perspectives": [],
-   "art": "A wolf mother and father lying on a rock, three young wolves playing below, and two pups at the den."
+   "art": "A wolf mother and father lying on a rock, three young wolves playing below, and two pups at the den.",
+   "tier": "rec"
   },
   {
    "concept": "Humans live in societies too",
@@ -254,7 +288,8 @@
     "In many Indian homes, children learn recipes, songs and festival customs from their grandmothers."
    ],
    "perspectives": [],
-   "art": "A grandmother teaching a girl to sort tamarind on a veranda, with an elephant matriarch and calf drawn faintly in the clouds behind them."
+   "art": "A grandmother teaching a girl to sort tamarind on a veranda, with an elephant matriarch and calf drawn faintly in the clouds behind them.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -414,7 +449,7 @@
    "An old female Asian elephant with a torn ear stepping out of the trees, her family behind her and two calves under their mothers.",
    "The old elephant digging in a dry streambed with her foot and trunk, while her family waits.",
    "The grandmother talking quietly to the two children on the roof, as the elephants walk away down a path.",
-   "Hundreds of elephants grazing on green grass beside a wide river, seen through a bus window."
+   "The view through a bus window frame onto a green riverbank, with many grey Asian elephants grazing together on short grass beside a wide river, calves among the tall ones. An old large female stands in front. Forest behind."
   ]
  },
  "games": [
@@ -928,7 +963,8 @@
      "say": "The ants did our experiment with us. Let's clean up gently and let them go home.",
      "kid": "Wipe up the sugar with a damp cloth. Let the ants go home."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weak Sugar or Strong Sugar: which drop does the colony choose?\": sugar, water, two small steel cups or katoris, two squares about 5 cm across, pen, clock or a phone timer, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1031,7 +1067,8 @@
      }
     }
    ],
-   "problem": "An old elephant matriarch leads her family because she remembers the most, such as where to find water in a dry year. In this experiment you ask people of different ages in your family the same questions. You find out whether older people always know more."
+   "problem": "An old elephant matriarch leads her family because she remembers the most, such as where to find water in a dry year. In this experiment you ask people of different ages in your family the same questions. You find out whether older people always know more.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Elders: who remembers the most about our place?\": notebook and a pencil, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1106,7 +1143,8 @@
      "think": "How could thousands of ants agree on where to go, if nobody gives orders?",
      "parent": "After the guess, give this clue: ants leave a smell on the ground as they walk, and the other ants follow that smell. The sugar drop test shows how this lets a whole colony choose a food without a leader."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Is in Charge? Watch an ant road for five minutes\": line of ants in your home, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1181,7 +1219,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build an Elephant Family Tree\": large sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1256,7 +1295,8 @@
      ]
     }
    ],
-   "problem": "In many kinds of ants, the job of a worker changes as she grows older. Young workers look after the eggs inside the nest. Older workers go out to find food. In this activity you compare ant jobs with the jobs that people of different ages do at home."
+   "problem": "In many kinds of ants, the job of a worker changes as she grows older. Young workers look after the eggs inside the nest. Older workers go out to find food. In this activity you compare ant jobs with the jobs that people of different ages do at home.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Jobs by Age: an ant nest and our home\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1322,7 +1362,8 @@
      "parent": "Wolf howls also tell other packs that this area is taken. Keep the howling short if neighbours are close."
     }
    ],
-   "problem": "Wolves howl to find each other when they are apart, and their family howls back. In this activity you play this game in your flat. You see how a call and an answer can bring a family together."
+   "problem": "Wolves howl to find each other when they are apart, and their family howls back. In this activity you play this game in your flat. You see how a call and an answer can bring a family together.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Howl and Find: how a pack keeps together\": two or more people and two or three rooms. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1372,7 +1413,8 @@
      "kid": "Tell your grown-up which dogs stayed close. Or draw a line between them. Are they a group?",
      "parent": "If you can't see any dogs, try crows or pigeons, or try again at a different time of day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Street Dog Watch from the window\": window or balcony with a view of a street. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1465,7 +1507,8 @@
       "why": "The queen stays deep inside the nest, laying eggs. The ants on the road are workers, her daughters. Picking 'at the front of the line' is a natural guess if you think a queen must lead. But no ant leads the line."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ant Road Map: three days with our colony\": large sheet of paper, pencil and a clock, few grains of sugar, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1552,7 +1595,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Living Bridge\": about 30 paper clips, strips of newspaper about 5 cm long, rubber bands, two piles of books, one-rupee coin, ruler, little tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

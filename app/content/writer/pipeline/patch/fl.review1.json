@@ -1,0 +1,93 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "She flew a Gipsy Moth, a light biplane with two wings one above the other. She is remembered as one of the first Indian women to fly an aeroplane alone. Government records name Urmila K. Parikh, in 1932, as the first Indian woman to receive a pilot's licence. Her plane had a great deal of wing for its small weight, so it could leave a grass field after a short run."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "The Air Transat jet covered 12 kilometres for each kilometre of height. That is less than its best, partly because the pilots also had to turn and line up with the runway."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "With those sums, the wings of a bumblebee seemed too small for her weight. People used to joke that science proved bees cannot fly. The bees flew as they always had. The sums were the wrong ones for a flapping wing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.who",
+   "value": "David Anderson, a physicist, and Scott Eberhardt, an aeronautical engineer, in their 2001 book 'Understanding Flight'"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "Many textbooks and pilot manuals, against writers such as David Anderson and Scott Eberhardt"
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Two long swirls of air trail behind a jet. They show up in thin cloud and in coloured smoke, and instruments at airports measure them. So air traffic controllers keep a gap, often several kilometres, behind a heavy aircraft. That way the next plane does not fly into the swirls."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.p",
+   "value": "A plane in level flight is held up by its wings. Why does it still need engines? What would happen if the thrust stopped?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": "The engines make thrust, which pushes the plane forward against drag. If the thrust stopped, drag would slow the plane. Air would then flow past the wings more slowly, so the lift would fall and the plane would start to glide down."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.why",
+   "value": "A strong answer says that thrust only has to match drag, and that lift needs air moving past the wings."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Two paper planes have the same wings, but one weighs 5 grams and the other 8 grams. Which needs the higher speed to stay up, and about how much higher?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": "The 8 gram plane. It is 1.6 times as heavy, and the speed needed grows with the square root of the weight. The square root of 1.6 is about 1.26, so it needs about a quarter more speed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.why",
+   "value": "Lift grows with the square of the speed, so more weight needs more speed, but only by the square root."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.why",
+   "value": "A paper dart has the lowest ratio, only a few. An airliner has about 17 and a wandering albatross about 20. A good sailplane can have 40 or more."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Brihadaranyaka Upanishad 3.7.2 and Zhuangzi chapter 1 are paraphrased.",
+    "A paper dart's glide ratio of about 3 to 5 is an expectation, not tried; each family should measure its own.",
+    "The card-wing walk (activity 1) gives a small push at walking speed and has not been tried; it may feel weak.",
+    "Mary Jackson needed special leave from the City of Hampton to attend classes at the then-segregated Hampton High School; the card says 'special permission from the city'.",
+    "Lilienthal 'about two thousand glides'; Katharine Wright's part (teacher, support, later business help).",
+    "Great Indian bustard male of about 15 kilograms; house crow about 300 grams.",
+    "Talpade 1895: claim only, no record from the time; wording should stay 'unproven'.",
+    "Vymanika Shastra: Pandit Subbaraya Shastry, dictated about 1900 to 1922, attributed to Bharadvaja; five authors of the 1974 study; the cone-shaped craft named in the example is the Shakuna or Sundara design, check which.",
+    "Pushpaka vimana carries Rama back to Ayodhya (Yuddha Kanda).",
+    "Tejas delta wing; winged seed of mahogany; Mandvi shipbuilding about 400 years.",
+    "Ground effect within about one wingspan; wake swirls and airport spacing.",
+    "Buddha's teaching of anicca is given without a sutta number on purpose."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 12 Dec 2026: Sarla Thakral checked (Wikipedia, Government of India aviation timeline, Google doodle notes): she earned her A licence and flew solo in a Gipsy Moth in 1936 at 21, but Urmila K. Parikh is named by the Government of India as the first Indian woman licensed (1932), so the card now says 'one of the first' and names both. Lachmann's idea after a stall crash and hospital stay in 1917 and the Handley Page slot of 1919 to 1921 were confirmed (Handley Page history, Science Museum, Centennial of Flight). Scott Eberhardt is an aeronautical engineer, so the card no longer calls him a physicist. Reviewed 12 Dec 2026: agreed.evidence made plainer; two worksheet items that repeated the quiz were replaced."
+  }
+ ]
+}

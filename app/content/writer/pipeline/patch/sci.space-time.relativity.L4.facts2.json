@@ -1,0 +1,25 @@
+{
+ "unit": "sci.space-time.relativity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Gladys West's part went almost unknown until 2018, when she was honoured for it at the age of 88."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Astronaut ageing figures are calculations (about 25 millionths of a second a day on the station), not published measurements; day counts confirmed (Williams 608, Padalka 878, Kelly 340, Shukla 18).",
+    "Nagarjuna chapter 19 paraphrase and the Weinberg sentence: needs a reader of the text (Gita 8.17 and Quran 22:47 confirmed).",
+    "Raychaudhuri's delay in printing; Maldacena and colleagues since 2017: from memory.",
+    "The 'shared clock error' argument and Ashby's reply are summarised, not quoted."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 5 lines confirmed, 1 corrected (Gladys West, born October 1930, was 88 when honoured in December 2018), 0 softened, 4 left."
+  }
+ ]
+}

@@ -149,31 +149,62 @@ const liveItems = () =>
     .map(liveItem);
 // lessons already written on request that fit what was searched
 function liveHits(q) {
-  const w = q
-    .toLowerCase()
-    .split(/\s+/)
-    .filter((x) => x.length > 2);
+  const w = searchWords(q);
   return Object.values(S.live || {}).filter(
-    (L) => !L.full && w.some((x) => (L.q + " " + L.title).toLowerCase().includes(x)),
+    (L) => !L.full && w.some((x) => startsWord((L.q + " " + L.title).toLowerCase(), x)),
   );
 }
 function liveRow(L) {
   return `<div class="findrow"><div class="topic ${subjClass(L.subj)}"><div class="trow"><span class="no">✎</span><span style="min-width:0;flex:1;overflow-wrap:anywhere"><b>${esc(L.title)}</b><br><span class="xs muted">${SUBJ[L.subj]} · Class ${L.level} · written for you${L.done ? " · done" : ""}</span></span></div></div><div class="row"><button class="btn xs accent" data-act="flive" data-id="${esc(L.id)}">${L.done ? "Open again" : "Do it now"}</button></div></div>`;
 }
 // what the search shows when nothing in DeepKids matches: the offer, the writing animation, or what went wrong
-function liveCard(q) {
+// What the web says about a search no lesson matches: up to three pages found by Brave Search on the server (no AI, strict
+// safe search, signed-in families). Asked once per search and kept for the session; the page is drawn again when they arrive.
+function webAnswer(q) {
+  const A = (ui.webans = ui.webans || {}),
+    k = q.toLowerCase();
+  if (!(k in A) && window.DK_PLATFORM?.websearch) {
+    A[k] = "loading";
+    window.DK_PLATFORM.websearch(q)
+      .then(
+        (r) => (A[k] = r?.results || []),
+        () => (A[k] = []),
+      )
+      .then(() => {
+        if ((ui.fq || ui.libq || "").trim().toLowerCase() === k) render();
+      });
+  }
+  const R = A[k];
+  if (R === "loading") return `<p class="xs muted">Looking on the web…</p>`;
+  return Array.isArray(R) && R.length
+    ? `<section class="card webans"><span class="eyebrow">From the web · found without AI</span>${R.map(
+        (r) =>
+          `<a class="webrow" href="${esc(r.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(r.title)}</b><span class="sm">${esc(r.snippet)}</span><span class="xs muted">${esc(r.site)}</span></a>`,
+      ).join("")}<p class="xs muted">Pages open in their own tab. Best read with a grown-up.</p></section>`
+    : "";
+}
+// What to offer when what was typed has no perfect match: pages from the web (Brave, no AI), the IAm to talk it through,
+// a lesson written right now, or one DeepKids writes and sends within 48 hours. any = something already matched above.
+function liveCard(q, any = false, ask = false) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="h5">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
-  const asked = (S.askedLesson || {})[q.toLowerCase()];
-  return `<p class="sm">Nothing on “${esc(q)}” yet.</p>${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}<div class="row">${
-    SAMPLE
-      ? `<button class="btn sm accent" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
-      : lockBtn("topic", "btn sm accent", "Write this lesson for me")
-  }${
-    asked
-      ? ""
-      : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 24 hours</button>`
-  }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 24 hours.</p>` : ""}`;
+  const asked = (S.askedLesson || {})[q.toLowerCase()],
+    web = !any || ui.webq === q,
+    btns = `<div class="row"><button class="btn sm accent" data-act="iamask" data-q="${esc(q)}">Talk about it with IAm</button>${
+      any && !web ? `<button class="btn sm line" data-act="websearch" data-q="${esc(q)}">Search the web</button>` : ""
+    }${
+      SAMPLE
+        ? `<button class="btn sm line" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
+        : lockBtn("topic", "btn sm line", "Write this lesson for me")
+    }${
+      asked
+        ? ""
+        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 48 hours</button>`
+    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 48 hours.</p>` : ""}`,
+    body = `${any || ask ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
+  return any
+    ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>`
+    : body;
 }
 function liveView(id) {
   const L = (S.live || {})[id];
@@ -187,13 +218,18 @@ function liveView(id) {
    <section class="sec"><section class="card"><b>${esc(l.indian.who)}</b><p class="sm">${esc(l.indian.what)}</p></section><section class="card"><b>${esc(l.underdog.who)}</b><p class="sm">${esc(l.underdog.what)}</p></section></section>
    <section class="card r-you tint">${
      L.requested
-       ? `<b class="h5">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 24 hours.</p>`
-       : `<b class="h5">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 24 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
+       ? `<b class="h5">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 48 hours.</p>`
+       : `<b class="h5">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 48 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
    }${L.done ? "" : `<button class="btn sm soft" data-act="flivedone" data-id="${esc(L.id)}">I did it</button>`}</section>`;
 }
 Object.assign(ACT, {
   async freq(b) {
     if (await requestLesson(b.dataset.q)) render();
+  },
+  websearch(b) {
+    ui.webq = b.dataset.q;
+    sfx("tap");
+    render();
   },
   fgen(b) {
     liveGenerate(b.dataset.q);

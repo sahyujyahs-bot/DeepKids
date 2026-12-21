@@ -1,0 +1,130 @@
+{
+ "unit": "sci.sound.adding-waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "What do two fans humming almost together give you?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "A wobble that neither fan has, and a free counting lesson."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "What do you get from a hum plus its upside-down copy?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "A very quiet sum."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "How do two ripples share one puddle?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "They add up where they meet, and then each carries on."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why does one low note sound huge in a small bathroom?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "Half its wavelength fits between the walls, so the note adds to itself."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Why can you not tune a very quick click?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "It is over before there is time for a note."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why was the party flat?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "A crest met a trough, and the sum came to zero."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why does a tied rope send every wave back upside down?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "So that the sum at the knot comes to zero."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "One phone alone should give a steady note. Both together should give a note that swells and fades, with the swells coming 4 times each second, the gap between 604 and 600."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "They built interferometers so steady and quiet that waves from two black holes merging, more than a billion light-years away, could be seen. They shared the Nobel Prize in 2017."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Barry Barish, Kip Thorne and Rainer Weiss, who helped lead the LIGO project"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "Some laser distance meters compare the light they send with the light that returns, to measure distance."
+  },
+  {
+   "op": "set",
+   "path": "spotted.4.text",
+   "value": "Listen to a tabla tap and then a long tambura note. Notice that a short sound has a blurry pitch and a long one has a clear pitch."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Pluck a rubber band stretched gently between two fingers, with your face turned away and no hard stretching. Then press it at its middle and pluck again. Notice that the note rises. A string fixed at both ends rings only in certain patterns."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.p",
+   "value": "A crest 4 centimetres high meets a trough 1 centimetre deep. What is the water like there?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.why",
+   "value": "A crest of 4 and a trough of minus 1 add to 3, so the water is 3 centimetres high there."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.opts",
+   "value": [
+    "5 centimetres high",
+    "Flat",
+    "3 centimetres high",
+    "3 centimetres deep"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.a",
+   "value": 2
+  }
+ ]
+}

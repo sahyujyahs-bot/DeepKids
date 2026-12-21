@@ -1,0 +1,35 @@
+{
+ "unit": "sci.forces.balanced-forces.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "Tug-of-war trainers"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "The Reds and the Blues pull one rope with 800 newtons. The Reds' shoes can give 900 newtons of grip, and the Blues' shoes only 760. Find the net force on each team, and say which team is dragged and which way."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "Reds: their grip, 900, is more than the 800 pull, so the net force is zero and they hold. Blues: 800 − 760 = 40 newtons towards the Reds, so the Blues are dragged."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "The ground pushes back only as hard as needed, up to the best grip a team has. The Reds need 800 and have 900 to give, so they hold. The Blues can give only 760, so 800 − 760 = 40 newtons is left over. That leftover drags them towards the centre line."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Stand a pencil on its flat end on the table. Nudge it gently. Then try to stand it on its sharp point for a second. Say what happens. Put a marble in a steel bowl and nudge it. Then turn the bowl upside down and try to balance the marble on its top."
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.2.do",
+   "value": "Talk about it. Why does the balance not need a number for the weight of a coin? The cities of the Indus Valley used stone cubes as weights, in doubling steps: 1, 2, 4, 8, 16, 32 and 64. Why might doubling steps be a clever choice?"
+  }
+ ]
+}

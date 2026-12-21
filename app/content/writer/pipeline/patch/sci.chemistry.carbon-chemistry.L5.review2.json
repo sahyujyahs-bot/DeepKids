@@ -1,0 +1,22 @@
+{
+ "unit": "sci.chemistry.carbon-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "The fruity smell of pineapple can come from an ester. Which two families of molecule join to make an ester?",
+    "opts": [
+     "A carboxylic acid and an alcohol",
+     "Two alcohols",
+     "An alcohol and an amine",
+     "Two hydrocarbons"
+    ],
+    "a": 0,
+    "why": "An ester forms when a carboxylic acid and an alcohol join and let go of one water molecule. Fats and many fruit smells are esters.",
+    "outcome": 2
+   }
+  }
+ ]
+}

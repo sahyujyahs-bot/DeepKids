@@ -161,7 +161,8 @@
     "Sweet palm sap, called neera, starts to ferment within a few hours in warm air. Wild yeasts eat the sugar. Kamala Sohonie, the first Indian woman to earn a PhD in science, studied neera as a food."
    ],
    "perspectives": [],
-   "art": "A bowl of dal drawn three times, at lunch, at night and the next morning, with a few dots, then many dots, then froth."
+   "art": "A bowl of dal drawn three times, at lunch, at night and the next morning, with a few dots, then many dots, then froth.",
+   "tier": "req"
   },
   {
    "concept": "What spoiling microbes need",
@@ -174,7 +175,8 @@
     "Milk in the fridge keeps for days. The same milk on a summer counter can spoil within a day."
    ],
    "perspectives": [],
-   "art": "Five small pictures in a row labelled food, free water, warmth, time and not too sour, with a sixth labelled air beside a patch of mould."
+   "art": "Five small pictures in a row labelled food, free water, warmth, time and not too sour, with a sixth labelled air beside a patch of mould.",
+   "tier": "req"
   },
   {
    "concept": "Free water: why honey is too dry for microbes",
@@ -187,7 +189,8 @@
     "Honey mixed with water can ferment, because yeasts now have free water. People have made a drink from honey and water this way for thousands of years."
    ],
    "perspectives": [],
-   "art": "A scale from 0 to 1 drawn like a ruler, with dry biscuit, honey, jam, bread and water placed along it, and marks where moulds and bacteria stop."
+   "art": "A scale from 0 to 1 drawn like a ruler, with dry biscuit, honey, jam, bread and water placed along it, and marks where moulds and bacteria stop.",
+   "tier": "req"
   },
   {
    "concept": "Drying: taking the water away",
@@ -201,7 +204,8 @@
     "Milk powder, instant coffee and the food astronauts carry are dried in factories."
    ],
    "perspectives": [],
-   "art": "A terrace in bright sun with rows of white vadam on a cloth, a string of dried brinjal slices and a rack of drying fish."
+   "art": "A terrace in bright sun with rows of white vadam on a cloth, a string of dried brinjal slices and a rack of drying fish.",
+   "tier": "req"
   },
   {
    "concept": "Salt and sugar: the amount matters",
@@ -214,7 +218,8 @@
     "Lemon pickle in salt needs about one part salt to five or six parts lemon by weight."
    ],
    "perspectives": [],
-   "art": "Five glasses in a row with more and more salt marked on their labels, the first two cloudy and frothy and the last two clear."
+   "art": "Five glasses in a row with more and more salt marked on their labels, the first two cloudy and frothy and the last two clear.",
+   "tier": "req"
   },
   {
    "concept": "Sourness and fermentation: helpful microbes guard the food",
@@ -227,7 +232,8 @@
     "Vinegar onions and kasundi, the mustard sauce of Bengal, are kept by their sourness."
    ],
    "perspectives": [],
-   "art": "A bowl of curd zoomed in to show many curd bacteria filling the space, with a few other microbes outside unable to enter."
+   "art": "A bowl of curd zoomed in to show many curd bacteria filling the space, with a few other microbes outside unable to enter.",
+   "tier": "req"
   },
   {
    "concept": "Cold, heat and sealing",
@@ -242,7 +248,8 @@
     "Farmers in Uttar Pradesh and West Bengal keep their potatoes in big cold stores after the harvest, so families can buy them all through the year."
    ],
    "perspectives": [],
-   "art": "A thermometer drawn tall, marked at minus 18, 4, 30, 72 and 121 degrees, with small pictures of a freezer, a fridge, a kitchen counter, a milk pipe and a tin."
+   "art": "A thermometer drawn tall, marked at minus 18, 4, 30, 72 and 121 degrees, with small pictures of a freezer, a fridge, a kitchen counter, a milk pipe and a tin.",
+   "tier": "rec"
   },
   {
    "concept": "Hurdles: several small barriers together",
@@ -255,7 +262,8 @@
     "Smoked meat and fish in Nagaland hang above the kitchen fire. They are dried by the heat, and the smoke leaves substances that slow microbes."
    ],
    "perspectives": [],
-   "art": "A jar of mango pickle with four arrows pointing to it, labelled salt, sour mango, mustard and chilli, and oil on top."
+   "art": "A jar of mango pickle with four arrows pointing to it, labelled salt, sour mango, mustard and chilli, and oil on top.",
+   "tier": "rec"
   },
   {
    "concept": "Spoiled, fermented, or only changed?",
@@ -268,7 +276,8 @@
     "At the market, fresh fish has clear eyes and a firm body, and fresh leaves are crisp and not slimy."
    ],
    "perspectives": [],
-   "art": "Three plates labelled spoiled, fermented and only changed, holding mouldy bread, a bowl of risen batter and a brown cut apple."
+   "art": "Three plates labelled spoiled, fermented and only changed, holding mouldy bread, a bowl of risen batter and a brown cut apple.",
+   "tier": "rec"
   },
   {
    "concept": "Food that looks fine can still be unsafe",
@@ -281,7 +290,8 @@
     "Unsafe food makes about 600 million people ill every year, by the World Health Organization's count."
    ],
    "perspectives": [],
-   "art": "A plate of rice that looks perfectly fresh, with a magnifying circle showing many bacteria that the eye is unable to see."
+   "art": "A plate of rice that looks perfectly fresh, with a magnifying circle showing many bacteria that the eye is unable to see.",
+   "tier": "opt"
   },
   {
    "concept": "Helpful microbes in your gut",
@@ -295,7 +305,8 @@
     "A bowl of moong sprouts, grown in a damp cloth on the kitchen shelf, counts as one more kind of plant in the week."
    ],
    "perspectives": [],
-   "art": "An outline of a child with the large intestine shown, many colours of bacteria drawn inside, and small arrows from bits of vegetable to the bacteria and from the bacteria to the gut wall."
+   "art": "An outline of a child with the large intestine shown, many colours of bacteria drawn inside, and small arrows from bits of vegetable to the bacteria and from the bacteria to the gut wall.",
+   "tier": "rec"
   },
   {
    "concept": "Do fermented foods and probiotics change your gut microbes?",
@@ -320,7 +331,8 @@
      "explanation": "Fermented foods are good foods, and eating them is sensible. But most studies are small and short. No one should expect curd or a probiotic drink to cure an illness. A healthy child does not need costly capsules."
     }
    ],
-   "art": "A bowl of curd and a small bottle of probiotic drink on a table, with a question mark drawn over an outline of a belly."
+   "art": "A bowl of curd and a small bottle of probiotic drink on a table, with a question mark drawn over an outline of a belly.",
+   "tier": "rec"
   },
   {
    "concept": "Preserving food across India",
@@ -334,7 +346,8 @@
     "East and Northeast: badi in Odisha, kasundi in West Bengal, gundruk in Sikkim, fermented bamboo shoot in Manipur, smoked meat in Nagaland."
    ],
    "perspectives": [],
-   "art": "A simple outline map of India with small pictures placed on it: a pickle jar in Andhra Pradesh, drying fish in Kerala, a string of dried vegetables in Kashmir and a smoking rack in Nagaland."
+   "art": "A simple outline map of India with small pictures placed on it: a pickle jar in Andhra Pradesh, drying fish in Kerala, a string of dried vegetables in Kashmir and a smoking rack in Nagaland.",
+   "tier": "rec"
   },
   {
    "concept": "The same rules keep a mummy, a mammoth and an astronaut's dinner",
@@ -347,7 +360,8 @@
     "Space food is dried, or heated and sealed."
    ],
    "perspectives": [],
-   "art": "Three panels: an Egyptian jar of honey, a mammoth tusk sticking out of frozen ground, and an astronaut holding a sealed food pouch."
+   "art": "Three panels: an Egyptian jar of honey, a mammoth tusk sticking out of frozen ground, and an astronaut holding a sealed food pouch.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -521,59 +535,115 @@
      "items": [
       {
        "f": "Papad (appalam)",
-       "b": "DRY. Also SALT. Keep the tin closed, or the papad takes water from the air."
+       "b": "DRY. Also SALT. Keep the tin closed, or the papad takes water from the air.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Avakaya, the mango pickle of Andhra Pradesh",
-       "b": "SALT. Also SOUR mango and NO AIR under the oil."
+       "b": "SALT. Also SOUR mango and NO AIR under the oil.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mixed fruit jam, unopened",
-       "b": "SUGAR. Also HEAT AND SEAL. Jam is about two-thirds sugar."
+       "b": "SUGAR. Also HEAT AND SEAL. Jam is about two-thirds sugar.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "SUGAR. Honey is about one-sixth water, and the sugar holds almost all of it."
+       "b": "SUGAR. Honey is about one-sixth water, and the sugar holds almost all of it.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dried salted fish from the Kerala coast",
-       "b": "DRY. Also SALT."
+       "b": "DRY. Also SALT.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd in the fridge",
-       "b": "SOUR. Also COLD. Curd bacteria made the acid."
+       "b": "SOUR. Also COLD. Curd bacteria made the acid.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Long-life milk in an unopened carton",
-       "b": "HEAT AND SEAL. Heated to about 140 degrees and packed with no microbes."
+       "b": "HEAT AND SEAL. Heated to about 140 degrees and packed with no microbes.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of pasteurised milk in the fridge",
-       "b": "COLD. The milk was also heated, but a few microbes are left."
+       "b": "COLD. The milk was also heated, but a few microbes are left.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee",
-       "b": "DRY. The water in the butter was boiled away, so almost none is left."
+       "b": "DRY. The water in the butter was boiled away, so almost none is left.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raisins",
-       "b": "DRY. Also SUGAR. A raisin is a grape with most of the water gone."
+       "b": "DRY. Also SUGAR. A raisin is a grape with most of the water gone.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Amla murabba from Uttar Pradesh",
-       "b": "SUGAR. The amla sits in thick sugar syrup."
+       "b": "SUGAR. The amla sits in thick sugar syrup.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon pickle made with salt only",
-       "b": "SALT. Also SOUR lemon."
+       "b": "SALT. Also SOUR lemon.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frozen peas",
-       "b": "COLD. In a freezer there is no liquid water, so microbes stop."
+       "b": "COLD. In a freezer there is no liquid water, so microbes stop.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw rice in a dabba",
-       "b": "DRY. Cook the rice, which adds water, and it spoils in a day."
+       "b": "DRY. Cook the rice, which adds water, and it spoils in a day.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rasgulla in a sealed tin",
@@ -581,7 +651,11 @@
       },
       {
        "f": "Tomato sauce in a bottle",
-       "b": "SOUR vinegar. Also SUGAR, SALT, and HEAT AND SEAL."
+       "b": "SOUR vinegar. Also SUGAR, SALT, and HEAT AND SEAL.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gundruk, the fermented greens of Sikkim",
@@ -593,11 +667,19 @@
       },
       {
        "f": "Milk powder",
-       "b": "DRY. Add water, and it must be used like fresh milk."
+       "b": "DRY. Add water, and it must be used like fresh milk.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kokum from the Konkan coast",
-       "b": "DRY. Also SALT and SOUR."
+       "b": "DRY. Also SALT and SOUR.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chhurpi, the hard cheese of Ladakh and Sikkim",
@@ -605,15 +687,27 @@
       },
       {
        "f": "Idli batter in the fridge",
-       "b": "COLD. Also SOUR, from the bacteria in the batter."
+       "b": "COLD. Also SOUR, from the bacteria in the batter.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Onions in vinegar",
-       "b": "SOUR. Also SALT."
+       "b": "SOUR. Also SALT.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Biscuits in an unopened packet",
-       "b": "DRY. The packet is airtight, so no water gets in from the air."
+       "b": "DRY. The packet is airtight, so no water gets in from the air.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1085,7 +1179,8 @@
      },
      "context": "This is the last step of the Salt Ladder. Here you draw a bar chart of when each glass of dal water spoiled, and explain what the chart shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salt Ladder: how much salt stops dal water from spoiling?\": toor dal or moong dal, water, fine table salt, clear glasses or clean glass jars, saucers or small plates, measuring cup, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1324,7 +1419,8 @@
      "wait": "Check the thinned glass once a day for three more days",
      "context": "This is the last step of Thick or Thin. The thick jaggery syrup did not ferment. So here you add water to one spoon of that syrup and see whether it ferments now."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thick or Thin: can jaggery water be too sweet to spoil?\": jaggery, drinking water at room warmth, hot water, atta, clear glasses or small clean jars, pieces of thin cotton cloth and rubber bands, tablespoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1527,7 +1623,8 @@
      },
      "context": "This is the last step of Sun-Dried Tomato. Here you work out how much water left the dried tomato slices, and explain why the sealed slices spoiled."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun-Dried Tomato: how much of a tomato is water?\": firm, knife and a cutting board, steel plate, thin cotton cloth or a net food cover, small clear jar with a lid, kitchen scale. If you have none, sunny window sill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1629,7 +1726,8 @@
      },
      "context": "This is the last step of the Longest-Lasting Shelf. Here you compare foods that spoil fast with foods that keep, and look for the difference."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Longest-Lasting Shelf: which foods keep, and what are they like?\": your own kitchen shelves and fridge, notebook page and a pencil, food packets with a 'best before' line on the label. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1716,7 +1814,8 @@
      },
      "context": "This is the last step of Count the Hurdles. Here you compare how many hurdles each preserved food uses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Hurdles: read a pickle jar, a jam jar and a sauce bottle\": preserved foods with labels, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1816,7 +1915,8 @@
      },
      "context": "This is the last step of the Snap Test. Here you snap three biscuits that spent the night in a dabba, on a plate and beside a damp cloth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Snap Test: does dry food stay dry?\": crisp, small airtight dabba, two plates and a large bowl, small damp cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1916,7 +2016,8 @@
      },
      "context": "This is the last step of the Preserving Map of India. Here you ask an older person about your own family's preserved foods and add them to the map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Preserving Map of India\": large sheet of paper and pencils or crayons, atlas or a map of India, list of twelve foods in the first step, older person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2014,7 +2115,8 @@
      },
      "context": "This is the last step of Thirty Plants. Here you count the different plants you ate in three days and compare the total with your guess."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: an open notebook page with a grid of thirty empty boxes and a pencil beside it, and a few plant foods in small bowls: lentils, spinach, a banana, nuts and seeds. Bright, simple, clear notebook style, objects only."
   }
  ],
  "projects": [
@@ -2161,7 +2263,8 @@
      },
      "context": "This is the last step of My Own Keeping Trial. Here you rank four jars of grated carrot and write a one-page report on which method kept the carrot best."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Own Keeping Trial: design a test and write a report\": carrot, small clear jars or glasses with covers, kitchen things, tablespoon, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2259,7 +2362,8 @@
      "wait": "Leave the packed item for 12 hours",
      "context": "This is the last step of the Train Tiffin. Here you make one item from your journey plan and check how it keeps for 12 hours without a fridge."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Train Tiffin: food for 33 hours with no fridge\": paper and a pencil, your notes on which hurdles keep which foods, older person who has packed food, for the test: the ingredients. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2361,7 +2465,8 @@
      "wait": "Leave both cloths for one hour",
      "context": "This is the last step of the Fly-Proof Dryer. Here you test your dryer against an open plate, using two equal pieces of wet cloth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fly-Proof Dryer: dry faster than an open plate\": cardboard box or a shoe box, thin cotton cloth, black paper or a black cloth, sticks, tape, two pieces cut from one old cotton cloth, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

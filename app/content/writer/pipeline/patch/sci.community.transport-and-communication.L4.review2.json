@@ -1,0 +1,25 @@
+{
+ "unit": "sci.community.transport-and-communication.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items",
+   "value": [
+    "1. A runner on foot.",
+    "2. A bullock cart.",
+    "3. A barge on a canal or river.",
+    "4. A goods train.",
+    "5. An aeroplane.",
+    "6. A bicycle or walking.",
+    "7. A shout, a knock, a drum, a fire or a torch signal.",
+    "8. A wire, such as the telegraph or a cable.",
+    "9. Radio or a satellite.",
+    "10. The post, by road and rail.",
+    "11. A lorry or van on a road.",
+    "12. A ship, under sail or engine.",
+    "13. Writing cut in stone, clay or metal.",
+    "14. Reading stars, swells and birds, with no instruments."
+   ]
+  }
+ ]
+}

@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Three circles joined like a Venn diagram: a water drop, a Sun with a small rock beside it for energy, and a bundle of building blocks, with a small living cell in the middle.",
-   "context": "This card is about the three things every living thing needs, and why liquid water comes first."
+   "context": "This card is about the three things every living thing needs, and why liquid water comes first.",
+   "tier": "req"
   },
   {
    "concept": "Salt keeps water liquid in deep cold",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "Two zoom circles: on the left, water particles locked in a neat pattern as ice; on the right, water particles with salt particles scattered among them, still moving freely.",
-   "context": "Remember the freezer test, where plain water froze and very salty water did not? This card explains why."
+   "context": "Remember the freezer test, where plain water froze and very salty water did not? This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "Life in water close to boiling",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A steaming hot spring seen from above, with a deep blue centre and rings of yellow, orange and brown at the edges, and a zoom bubble of rod-shaped bacteria.",
-   "context": "This card is about microbes who live in water almost hot enough to boil, and how their bodies deal with the heat."
+   "context": "This card is about microbes who live in water almost hot enough to boil, and how their bodies deal with the heat.",
+   "tier": "req"
   },
   {
    "concept": "Life in ice",
@@ -168,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of Lake Vida: a thick white ice lid, dark salty water beneath, and a scientist in a red coat drilling through the top.",
-   "context": "This card is about microbes who live inside ice and under ice, well below the freezing point of plain water."
+   "context": "This card is about microbes who live inside ice and under ice, well below the freezing point of plain water.",
+   "tier": "rec"
   },
   {
    "concept": "Life in salt and in dry places",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A round crater lake with pink water and a green rim of trees, and beside it a tardigrade curled into a dry ball on a dry moss leaf.",
-   "context": "This card is about life in very salty water, and a tiny animal who survives drying out."
+   "context": "This card is about life in very salty water, and a tiny animal who survives drying out.",
+   "tier": "rec"
   },
   {
    "concept": "Where in our solar system scientists look for life",
@@ -196,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "Three worlds side by side: rusty red Mars with a dry river valley, white cracked Europa with a cut-away ocean, and small Enceladus spraying jets.",
-   "context": "This card is about the three places in our solar system that scientists think are the best bets for life, and why."
+   "context": "This card is about the three places in our solar system that scientists think are the best bets for life, and why.",
+   "tier": "req"
   },
   {
    "concept": "Could aliens exist?",
@@ -223,7 +229,8 @@
     }
    ],
    "art": "A child on a flat's balcony at night looking up at a sky full of stars, with tiny planets drawn round a few of them.",
-   "context": "This card is about the big question of whether aliens exist, and why scientists disagree about it."
+   "context": "This card is about the big question of whether aliens exist, and why scientists disagree about it.",
+   "tier": "rec"
   },
   {
    "concept": "How scientists search for life",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A rover drilling into red rock, a spacecraft flying through jets from an icy moon, and a big radio dish pointing at the stars.",
-   "context": "This card is about how scientists actually look for life on other worlds."
+   "context": "This card is about how scientists actually look for life on other worlds.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -379,7 +387,7 @@
    "A girl and a small boy walking up the stairs of a Chennai flat with sandy feet, the boy proudly holding a plastic bottle of sea water.",
    "An ice tray on a kitchen counter, half hard white cubes and half soft slushy cubes, a small boy pressing one with his finger.",
    "A girl holding a phone on video call, her aunt on the screen in a laboratory coat, the girl holding up the ice tray to the camera.",
-   "A cut-away picture of Antarctic sea ice with thin dark channels running through it, and tiny microbes drawn large in one channel.",
+   "A cut-away of Antarctic sea ice with thin dark channels running through it. In one channel tiny microbes are drawn large. Blue ice, dark water, simple and clear.",
    "Early morning in the kitchen: a girl tilting a steel katori of clear liquid, a small boy with his face close to it, whispering."
   ]
  },
@@ -437,7 +445,11 @@
       },
       {
        "f": "A steel pot of curd at room temperature.",
-       "b": "YES. Curd bacteria live and grow here, in the liquid part of the curd."
+       "b": "YES. Curd bacteria live and grow here, in the liquid part of the curd.",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The inside of your mouth.",
@@ -611,7 +623,11 @@
       },
       {
        "f": "Microbes beside deep-sea vents, growing above 100 degrees",
-       "b": "HOT"
+       "b": "HOT",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The orange and yellow microbe mats round a hot spring",
@@ -619,7 +635,11 @@
       },
       {
        "f": "Bacteria in Lake Vida, Antarctica",
-       "b": "COLD and SALTY. Stand between the two corners."
+       "b": "COLD and SALTY. Stand between the two corners.",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Algae living in the brine channels of sea ice",
@@ -643,7 +663,11 @@
       },
       {
        "f": "Microbes in the dry Atacama Desert in Chile",
-       "b": "DRY"
+       "b": "DRY",
+       "img": {
+        "src": "media/cards/life-beyond-earth-L3-g2-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Emperor penguins in Antarctica",
@@ -907,7 +931,8 @@
      "art": "A child tilting the three katoris next morning: one frozen white, one icy, and one with clear water that moves.",
      "caption": "3. Check after 1 hour, 3 hours and next morning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salt in the Freezer: how cold can water get and stay liquid?\": three small cups that are the same, tap water, table salt, teaspoon, three small paper labels and cello tape, clock or phone timer, optional: a digital kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1018,7 +1043,8 @@
      "art": "A child tasting a piece of ice from a spoon, with a katori of dark leftover water beside her.",
      "caption": "3. Taste the ice and the leftover water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sea Ice in a Cup: does freezing push the salt out?\": plastic cup or small steel bowl, half a cup of tap water, optional: two drops of food colour, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1099,7 +1125,8 @@
      "art": "The ice cube hanging in the air from the thread, held by a child's fingers.",
      "caption": "3. Lift the thread, and the ice comes up with it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift an Ice Cube with a Thread\": two ice cubes from the freezer, cotton thread about 20 cm long, pinch of table salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1175,7 +1202,8 @@
      "art": "A child placing a card that says 'Thermus aquaticus, 70' on the string, with other cards already placed.",
      "caption": "2. Put each place and creature at their temperature."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Life Thermometer: a string from minus 20 to 120 degrees\": long string or a strip of newspaper, 18 small cards or paper slips, cello tape or clothes pegs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1246,7 +1274,8 @@
      "art": "A child's drawing of a round microbe with labels: 'salt inside me', 'eats chemicals from vents', 'anti-ice coat'.",
      "caption": "2. Draw a living thing with one trick for each problem."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Living Thing for Europa\": paper, three world descriptions in step 1. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1319,7 +1348,8 @@
      "art": "A tally chart in a notebook with five rows and tally marks, and a small bar chart beside it.",
      "caption": "2. Tally the answers and draw a bar chart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Would an Alien Look Like? Ask Five People\": notebook and pencil, five people you know. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1381,7 +1411,8 @@
      "art": "A child's painting of a round spring with a blue centre and rings of green, yellow, orange and brown, labelled with temperatures.",
      "caption": "2. Paint the rings and label them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paint a Hot Spring's Rings\": white paper, Grand Prismatic Spring video from the videos in this lesson. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1472,7 +1503,8 @@
      "art": "An open page of the book with a drawing of a tardigrade, and four labelled lines: home, problem, trick, fact.",
      "caption": "2. One page for each creature: home, problem, trick."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Field Guide to Extreme Lives\": four sheets of A4 paper folded in half and stapled into a small book, pencils and colours, explanation cards from this lesson. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1544,7 +1576,8 @@
      "art": "An adult looking puzzled at a child's drawing while the child waits to hear their guess.",
      "caption": "2. Test it on someone who has not seen it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Message for Anyone Out There\": A4 paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1626,7 +1659,8 @@
      "art": "A child using two spoons to lower the paper cup into the box, hands wrapped in plastic bags.",
      "caption": "2. Find a way to move the lander without leaving yellow marks."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Don't Take Earth Germs to Mars\": pinch of turmeric powder, small toy or a paper cup as the lander, clean plastic box with a lid, plastic bags. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1,0 +1,117 @@
+{
+ "unit": "sci.energy.heat-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You are at about 37 degrees, and you hold that by managing paths. These are a thin layer of still air, a shirt, sweat, and blood sent to the skin or kept from it. What you sense is the pace of heat along the paths. A temperature by itself is something you read from an instrument. So what you call your comfort is a way of being joined to the air, the floor and the walls."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set on a tea estate near Munnar, Kerala. The people are imagined. What is real: frost forms there on some clear, still January nights, it forms on surfaces open to the sky while the air just above is still above freezing, covers and tree shade prevent frost, and growers water the soil before a frost night. Some of the infrared leaving the ground on a clear night does escape to space."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "An ice cube sits in the air of a room. A second ice cube sits in water that is at the same temperature as that air. Which melts first, and why should there be any difference at all? In this lesson you race ice cubes in air, in still water and in stirred water. You find that the path heat takes matters as much as the temperatures at each end. You follow conduction, convection and radiation as they work together, and learn how each can be slowed. Then you trace the Sun's heat across 15 crore kilometres of almost empty space."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A person sitting in a room loses heat by all three ways at once. Heat goes to the chair by conduction, to moving air by convection, and to the walls by radiation."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "A solar cooker in Gujarat or Ladakh gathers rays that left the Sun about 8 minutes before. They turn into heat only inside the dark pot."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "With no air around it, an object in space gains heat only from rays that reach it. It loses heat only by sending out rays of its own."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "After sunset the ground gets no sunlight, and it goes on radiating. If the sky is clear and the air is dry, a large part of those rays passes straight out to space. The ground, the leaves and the roofs then cool below the temperature of the air around them. That is why dew and frost form on still, clear nights, and on surfaces that face the open sky. A layer of cloud works like a lid for infrared. Engineers now use this loss on purpose. In 2014 Aaswath Raman and his colleagues at Stanford University made a thin coating that stayed cooler than the air in full sunlight. It reflects sunlight and radiates infrared to space. Long ago, ice was made in northern India on clear nights in much the same way. The Class 4 lesson on engines and fridges tells how."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "In the tea estates around Munnar in Kerala, frost can form on some clear, still January nights. The air a metre above the grass can be above freezing at the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "In 2021 Xiulin Ruan's team at Purdue University made a white paint that reflects about 98 per cent of sunlight. It can cool a roof below the air temperature."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "A trekker in Sikkim puts a foam mat under the sleeping bag. The bag's fluffy filling is squashed flat underneath, and the ground conducts heat away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Termites who grow fungus live in a nest below a tall mound. Millions of termites and their fungus give off heat and carbon dioxide. In 1961 the Swiss scientist Martin Lüscher proposed that the nest's heat drives a steady convection loop through the mound. The loop cools the nest and refreshes the air. Later measurements did not show such a steady loop. In 2015 Hunter King, Samuel Ocko and L. Mahadevan measured mounds near Bengaluru. They found that the thin outer flutes heat up by day and cool by night faster than the thick centre. The air inside flows one way by day and the other way by night, so the mound breathes once a day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Deep mines are hot, so the Earth is losing heat from inside. In 1862 the physicist William Thomson, later Lord Kelvin, made an assumption. He took the Earth to have begun as a ball of melted rock that has cooled ever since by conduction alone. From the heat leaking out, he worked out an age of between 2 crore and 40 crore years, and later settled near the lower figure. Geologists and Charles Darwin needed far longer. In 1895 John Perry, who had once been Kelvin's assistant, showed what a different assumption would do. If the deep rock can flow slowly, convection brings heat up from the depths, and the same surface leak fits an Earth billions of years old."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "The Kolar gold mines of Karnataka were among the deepest in the world before they closed in 2001. The rock more than 3 kilometres down was so hot that the mines needed cooling for the workers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "By the 1890s physicists could measure exactly how much of each kind of ray a hot oven sends out. Their best theories could not match the measurements. The theories said that a hot body should pour out endless energy as ultraviolet rays, which plainly does not happen. In 1900 Max Planck in Berlin found a formula that fitted. To get it, he had to assume that energy is given out in small fixed packets. He thought of this as a trick with numbers. In 1924 Satyendra Nath Bose, teaching at the University of Dhaka, derived Planck's formula in a new way. He counted packets of light that cannot be told apart. He sent his paper to Albert Einstein, who had it published."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "The faint glow left over from the early universe has the mix of rays that Planck's formula gives for a body at about 2.7 degrees above the coldest possible temperature."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "For a ladle, a wall or the Earth's crust, Joseph Fourier's rule of 1822 works very well. It treats heat as something that seeps evenly through a material. Underneath, heat in a solid is carried by tiny waves of shaking that run through the particles. In an ordinary lump these waves are scattered so often that the seeping picture is right. In a wire a few hundred atoms wide, or a sheet one atom thick, the waves can run a long way without scattering. Then heat can move far faster than the rule says. In 2019 a team in the United States saw heat cross a piece of graphite as a travelling pulse. This was at about minus 160 degrees Celsius, and Fourier's rule does not allow it. Physicists have no complete theory of this yet."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Measurements published by doctors in 2005 found that the air in a closed car rose by about 20 degrees Celsius in an hour. Most of the rise came in the first half hour, even on a mild day. Opening the windows a little made almost no difference. Sunlight enters as rays, and the heated air cannot convect away. No child or other animal should ever be left in a parked car. If you see one in distress, call 112."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You began with two ice cubes facing the same temperature and melting at different speeds. The answer was that heat needs a path, and the path sets the pace. Follow the paths far enough and they join everything. They join your skin to the wall, the ground to the night sky, and the Earth to the Sun and to the space beyond. You have never been cut off from any of it, even for a moment. Consciousness is the ground from which the Sun, the space between and the one who feels the sunshine all arise. Many scientists do not take that step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "This lesson kept finding that the gap does the work. Examples are the still layer of air on skin, the vacuum in a flask, and the empty space that only rays can cross. Laozi was speaking of how to live, and the science gives a plain case of his point."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "What a field is, when it carries a wave of light across empty space, has a precise mathematical description. It has no agreed plain meaning."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Each termite seems to follow local signals such as humidity, scent and the flow of air. How millions of such choices add up to a mound suited to its climate is only partly understood. What a termite senses of the whole is not known."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "The slow flow of rock in the mantle cannot be seen directly. Scientists use earthquake waves and computer models. They disagree about whether the mantle turns over as one layer or two, and about how much heat comes up in narrow plumes."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

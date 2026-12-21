@@ -1,0 +1,115 @@
+{
+ "unit": "sci.states.plasma.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Never look at the Sun, or at the Sun's reflection in a CD. A CD can bounce sunlight straight into the eyes. Look only at lamps in a room, at the CD and not straight at the lamp, and look away if a lamp is too bright. Do not touch a lamp that is on, and do not climb to reach one. A grown-up switches the lamps on and off. Use an unbroken disc, because a cracked disc has sharp edges."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Look at each lamp in the CD three times: the torch, the LED bulb or tube, and the tube light or CFL. If you can see a street lamp from a window at dusk, a grown-up can add that too. For each lamp, write whether you saw a smooth rainbow or separate bands. Draw its colour strip with the coloured pencils."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Choose a room with the tube light or CFL and dim other light, for example by closing a curtain. A grown-up switches on the lamp. Stand 2 to 3 metres from it. Hold the CD at chest height with the shiny side towards the lamp. Tilt the CD slowly until you see the lamp's bright reflection on it. Tilt a little more and look for a band of colours beside the reflection. Practise with the torch first. Put it on a shelf 2 metres away, switched on, and look only at the CD. Never shine it into anyone's eyes."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "The model is far from true to scale. If the nucleus were this size, the electrons would be kilometres away. The beads show only the count."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "The four days need not be in a row. If you miss a day, do it the next day. Day 2 needs dusk. Do not reach up high or unscrew anything. Read labels on spare tubes and bulbs."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual fix: make a thin slit. Tape two straight-edged pieces of black card to a base, with a gap about 1 millimetre wide and 4 centimetres tall between them. Stand it in front of the lamp, or fix it in the end of a box. Look at the light from the slit in the CD. Black paper inside the box cuts stray light. Draw what you see."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "No blade is needed. Two straight card edges with a thin gap make the slit. Keep the gap narrow and straight, and the same width along its length."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "How can anyone say what the Sun is made of without going there? By its light. Recall that each element gives its own colours. Astronomers had spread out the light of thousands of stars and found many patterns. They could not explain why stars differed. In 1920 Meghnad Saha, a young physicist from Calcutta, worked out an equation. It tells how many atoms of an element are ionised at a given temperature and pressure. With it, a star's pattern could be read as a thermometer. In 1925 Cecilia Payne used Saha's equation in her research at Harvard. She found that stars are made almost wholly of hydrogen and helium. Her seniors thought this impossible, and she was pressed to call her result doubtful. Within a few years it was confirmed."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries people counted three states of matter. Lightning was a kind of fire, and the Sun was a burning or glowing ball. The idea fitted what could be seen: everything on Earth is solid, liquid or gas. In the 1850s the German glassblower Heinrich Geissler made sealed glass tubes with most of the air pumped out. Electricity passed through them made the thin gas glow. In 1879 William Crookes studied such tubes and argued that the glowing gas was a fourth state, which he called radiant matter. In 1897 J. J. Thomson found the electron in the same kind of tube, which showed that atoms can be split into charged parts. In 1920 Meghnad Saha, a physicist from Calcutta, worked out how heat ionises a gas. In 1925 Cecilia Payne used his equation to show that stars are mostly hydrogen and helium, much of it ionised. In 1928 Irving Langmuir named the state plasma. So the glow in a laboratory tube and the light of the stars were found to be the same kind of matter."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the CD Rainbow Test, the tube light's glow broke into separate bands of colour. Each glowing gas gives its own bands. Starlight carries such bands too, so we can read what stars hold. The same readings show that stars are plasma, and stars hold most of the matter we can see. So the solids, liquids and gases around you are the less common forms of matter in the universe, and the tube light on the wall holds the common one."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Almost every atom in your body, apart from the hydrogen, was put together inside a star, in plasma. You are a cool, quiet arrangement of matter whose atoms began in a glowing one."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Life as we know it needs atoms that keep their electrons. Only whole atoms can join into the long molecules that living beings are built from. That happens in the few cool places of the universe. Nearly every living being on Earth runs on light from a plasma, the Sun. A few, in deep sea vents, run on chemicals from the Earth's own heat. Life is cool matter living on the energy of hot matter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.who",
+   "value": "The Rig Veda and later Indian tradition"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "The vajra is the weapon of Indra, who brings the rains, and it is often understood as lightning. The hymns join lightning to the monsoon storm. That link is real: in India most lightning comes with the storms before and during the rains."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "We have followed matter from ice to quarks. So how many states are there? Ice melts at exactly 0 degrees, and water boils at one fixed temperature for a given pressure. Those changes are sharp. The change from gas to plasma is not sharp. A gas becomes steadily more ionised as it is heated, with no single temperature where it turns over. Some scientists therefore say plasma is a gas in a special condition. And there are other candidates for a state. In 1924 Satyendra Nath Bose in Dhaka found a new way to count particles of light. Albert Einstein extended it and predicted that atoms cooled almost to absolute zero would merge into a single shared state. It was first made in 1995 and is called a Bose-Einstein condensate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Follow the heating one more step. We split molecules into atoms, and atoms into ions and electrons. With far more energy, the nucleus itself comes apart into protons and neutrons. At more than a trillion degrees, protons and neutrons come apart into smaller pieces called quarks. That soup is named quark-gluon plasma. Physicists make tiny drops of it by smashing heavy nuclei together, at CERN in Europe and at a laboratory in the United States. The evidence is that the young universe passed through these stages in reverse as it cooled. For about its first 380,000 years it was a glowing plasma that light could not cross. Then electrons and nuclei joined into atoms, and light travelled freely for the first time. In this card, 'time' means what clocks measure. Science cannot yet say what time is, or what happened before the hot stage."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.one_view",
+   "value": "That stars and the thin gas between them are plasma has been measured with light and radio. What is open is how much of all matter is plasma, because nobody knows what dark matter is."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.1",
+   "value": "I can say what plasma is: a state of matter in which loose charges, ions and free electrons, fill a gas."
+  },
+  {
+   "op": "set",
+   "path": "story.text.0",
+   "value": "The sea at Thumba was flat and pink that evening, and nobody had gone out in the boats. Everyone stood on the sand, facing inland for once, towards the coconut trees where the church used to stand."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Heat ice and it becomes water. Heat water and it becomes steam. What do you get if you keep on heating the steam? In this lesson you learn that atoms can be pulled apart into charged pieces, and that a gas made of such pieces is a fourth state called plasma. You split the light of different lamps with an old CD to see the mark that a glowing plasma leaves. Then you follow plasma from a tube light to lightning, the Sun and most of the visible universe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.2",
+   "value": "On 18 August 1868, during a total eclipse of the Sun watched from Guntur in Andhra Pradesh, the French astronomer Pierre Janssen saw a yellow band in the Sun's light. It matched no known element. The element was later named helium, after the Greek word for the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In 1941 the Swedish astronomer Bengt Edlén showed that a green glow in the corona came from iron atoms that had lost 13 electrons. People had thought it was a new element."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "unit": "sci.story-of-universe.black-holes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "In July 1930 Subrahmanyan Chandrasekhar, aged 19, sailed from Bombay to study in England. He had grown up in Madras and studied at Presidency College. On the ship he went back over Fowler's sum. A heavier white dwarf is squeezed smaller, and its electrons move faster. Chandrasekhar saw that in a heavy one they would approach the speed of light. Nothing can go faster than light. So he added Einstein's rules for very fast particles. The answer changed. Fast electrons push back less strongly for each extra squeeze. Above a certain mass, gravity grows faster than the electrons' push can. His first published figure was a little lower than today's value of about 1.4 Suns."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "The heaviest white dwarf found so far weighs about 1.35 Suns, just under the limit."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A paper tube should hold a growing pile with no visible change and then buckle suddenly at one more book. The heaviest white dwarf found so far weighs about 1.35 Suns, and cores above about 1.4 Suns are found as neutron stars or black holes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "In 1929 Wilhelm Anderson, in Tartu in Estonia, noticed that Fowler's sum must fail when electrons move near the speed of light. He estimated a greatest mass. Later in 1929 and in 1930 Edmund Stoner, in Leeds in England, improved the sum and got a limit not far from today's. Both treated the star as having the same density all through. Chandrasekhar did not know of their work on the ship. His treatment let the density rise towards the centre, as it does in a real star. He went on to build the full theory over the next five years. Many physicists now say the 'Stoner–Anderson–Chandrasekhar' limit. Lev Landau in Russia also reached a limit by himself, and published it in 1932."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.why",
+   "value": "Anderson in Tartu and Stoner in Leeds each found a limit, and Landau published one in 1932. Their names were left off the limit for years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "On 11 January 1935 Chandrasekhar presented his finished theory to the Royal Astronomical Society in London. Eddington spoke next. He accepted the sum and rejected its meaning. A star above the limit, he said, would have to go on shrinking without end. He thought nature must have a law to prevent anything so absurd. He offered his own changed physics to remove the limit. Some leading physicists, among them Niels Bohr and Wolfgang Pauli, approved of Chandrasekhar's method in private and could see no sense in Eddington's argument. None took his side in print. Chandrasekhar wrote up his results, moved to the United States in 1937, and turned to other subjects. His limit was generally accepted only from the 1950s. He shared the Nobel Prize in 1983."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "On 11 January 1935 Chandrasekhar presented his finished theory to the Royal Astronomical Society in London. Eddington spoke next. He accepted the sum and rejected its meaning. A star above the limit, he said, would have to go on shrinking without end. He thought nature must have a law to prevent anything so absurd. He offered his own changed physics to remove the limit. Leading physicists, among them Niels Bohr and Wolfgang Pauli, told Chandrasekhar in private that Eddington was wrong. None would say so in print. Chandrasekhar wrote up his results, moved to the United States in 1937, and turned to other subjects. His limit was accepted only slowly, over the years that followed. He shared the Nobel Prize in 1983."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Suppose the core is heavier than neutrons can hold. In 1938 Bishveshwar Datt, a physicist in Calcutta, solved Einstein's equations for a ball of matter falling in on itself. He died later that year. In 1939 Robert Oppenheimer and his student Hartland Snyder solved the same problem for a star and said what it meant. Seen from far away, the star's surface slows, reddens and fades as it nears a certain size. Riding on the surface, you would pass that size in a fraction of a second and keep falling. No known force stops the fall. The paper appeared on 1 September 1939, the day the Second World War began, and was ignored for twenty years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Suppose the core is heavier than neutrons can hold. In 1938 Bishveshwar Datt, a mathematician in Calcutta, solved Einstein's equations for a ball of matter falling in on itself. He died young. In 1939 Robert Oppenheimer and his student Hartland Snyder solved the same problem for a star and said what it meant. Seen from far away, the star's surface slows, reddens and fades as it nears a certain size. Riding on the surface, you would pass that size in a fraction of a second and keep falling. No known force stops the fall. The paper appeared on 1 September 1939, the day the Second World War began, and was ignored for twenty years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Some physicists now call this the Oppenheimer–Snyder–Datt collapse, giving Datt his place."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "Why do some physicists call the collapse of a heavy star the Oppenheimer–Snyder–Datt collapse?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "The usual rule says that a star born with more than about 20 Suns leaves a black hole. A star born with 8 to 20 leaves a neutron star. Computer models show that the truth is messier. Whether the explosion succeeds depends on fine details of the star's last days. Some lighter stars may fail to explode, and some heavier ones may succeed. A failed explosion would leave a star that simply goes out. In 2009 a giant star in a galaxy about 2.2 crore light-years away brightened slightly. By 2015 it had disappeared from visible light, with no supernova. Christopher Kochanek's team, which had been watching a great many giant stars for exactly this, proposed that it had become a black hole."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "Emma Beasor and colleagues found that the leftover glow matches a merger of two stars wrapped in dust, though they could not rule out a black hole. Kochanek's team said a failed supernova is still the simplest explanation. One case cannot settle it, and further vanished stars must be found."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Stephen Hawking bet Kip Thorne in the 1970s that Cygnus X-1 was not a black hole. He conceded in 1990."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.concept",
+   "value": "A disturbed black hole rings like a bell: predicted in 1970, heard in 2015"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Strike a steel tumbler and it rings with a note that depends on its size. In 1970 C. V. Vishveshwara, an Indian physicist then working in the United States, asked what a black hole does when something disturbs it. His sums showed that it gives off ripples in space with a set pitch that dies away quickly. The pitch depends only on the black hole's mass and spin. On 14 September 2015 the two LIGO detectors in the United States caught ripples from two black holes merging, about 130 crore light-years away. The last part of the signal was a dying ring. Its pitch matched Vishveshwara's sums for a black hole of about 62 Suns."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Strike a steel tumbler and it rings with a note that depends on its size. In 1970 C. V. Vishveshwara, a physicist from Bengaluru then working in the United States, asked what a black hole does when something disturbs it. His sums showed that it gives off ripples in space with a set pitch that dies away quickly. The pitch depends only on the black hole's mass and spin. On 14 September 2015 the two LIGO detectors in the United States caught ripples from two black holes merging, about 130 crore light-years away. The last part of the signal was a dying ring. LIGO scientists found it fits the ring that sums like Vishveshwara's give for a black hole of about 62 Suns."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Eight telescopes do not make a full Earth-sized dish. They are like eight small pieces of a huge mirror, with the rest missing. Many different pictures could fit what they recorded. So how can one be trusted? The team split into four groups that were forbidden to talk to each other. Each built a picture with its own methods. When they met, all four had a ring of the same size. They also fed their programs false data of discs and blobs, to check that the programs did not turn everything into a ring. More than 200 people shared the work. Katie Bouman, a member of the imaging team, said that no single person or method made the image."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "They processed the public data again and argued that the gaps between the telescopes can by themselves produce a ring of about that size. On their reading the true picture might be a core with a jet. The team answered that the reanalysis rested on a flawed understanding of their data. New observations in 2018 showed the same ring again."
+  }
+ ]
+}

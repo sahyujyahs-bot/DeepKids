@@ -1,0 +1,20 @@
+{
+ "unit": "sci.chemistry.reaction-speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are usually much faster than the catalysts people make, and each one is exact about its job. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A reaction doubles its speed for each 10 degrees of warmth. Three such rises make it ____ times as fast."
+  },
+  {
+   "op": "set",
+   "path": "warmup.4.a",
+   "value": "A bond breaking. It takes about 50 femtoseconds, and a fizz takes about a minute."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.nothing-and-forever.infinity.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "He argued that the Jaina scholars were among the first to see that not all infinities are the same. Europe reached that idea only in the 1800s."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body is finite, and your days can be counted. Yet with a pencil and one rule you proved a fact about sets that never end, and you were certain. So you are not limited to what you can hold or finish. A mind can reach, by reasoning, where no counting could ever go."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Jaina scholars sorted numbers into those that can be counted, those beyond counting and those that are endless. They went on to name five different kinds of the endless."
+  }
+ ]
+}

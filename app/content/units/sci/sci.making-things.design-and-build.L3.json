@@ -110,13 +110,13 @@
    "term": "Raw material",
    "meaning": "A raw material is a material taken straight from nature to make something. Clay is the raw material for a pot, and limestone is the raw material for cement.",
    "example": "A potter in a village digs wet clay from the riverbank. The clay is the raw material for her pots.",
-   "art": "Clay in a riverbank with arrows to a finished pot."
+   "art": "A riverbank with wet grey clay in the soil; arrows lead from the clay to a lump on a wheel, then to a finished round red clay pot. Three steps in a row. Simple, clear, bright."
   },
   {
    "term": "Mould (shape)",
    "meaning": "A mould is a hollow shape that soft material is pressed into, so it comes out in that shape. An idli stand is a mould, and so is a brick frame.",
    "example": "The cups of an idli stand are moulds. The soft batter fills them and comes out in the shape of the cup.",
-   "art": "An idli stand with batter filling the round cups and finished idlis beside it."
+   "art": "An idli stand with round cups filled with white batter in the front; beside it two finished white idlis sitting on a plate. Steam rises. Side view on a kitchen counter, simple."
   }
  ],
  "explanations": [
@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A steel tumbler with an arrow pointing to its rolled rim, and a pressure cooker with an arrow to its plastic handle.",
-   "context": "This card explains the first step of any design: knowing what the thing is for and what limits it has."
+   "context": "This card explains the first step of any design: knowing what the thing is for and what limits it has.",
+   "tier": "req"
   },
   {
    "concept": "The design cycle: plan, build, test, improve",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four arrows with small pictures: a pencil drawing, hands folding foil, a boat in a bucket, and a pencil changing the drawing.",
-   "context": "This card explains the loop that engineers follow. You follow the same loop in the foil boat test."
+   "context": "This card explains the loop that engineers follow. You follow the same loop in the foil boat test.",
+   "tier": "req"
   },
   {
    "concept": "Why a boat floats",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A foil boat in water with a blue arrow pushing up from below and a grey arrow for the weight of the coins pushing down.",
-   "context": "This card explains why the foil boat floats, and why it sinks when water comes over the side. Try the foil boat test first."
+   "context": "This card explains why the foil boat floats, and why it sinks when water comes over the side. Try the foil boat test first.",
+   "tier": "rec"
   },
   {
    "concept": "Change one thing at a time",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "Two foil boats side by side that look the same except for the height of their walls, with a big '1 change' label between them.",
-   "context": "This card explains why we change only one thing between tests. It is how you know what really helped."
+   "context": "This card explains why we change only one thing between tests. It is how you know what really helped.",
+   "tier": "req"
   },
   {
    "concept": "Choosing materials",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A Kerala houseboat on a backwater, with a close-up circle showing planks stitched together with coir rope.",
-   "context": "This card explains how a material is chosen to suit the job, and why the joints matter too."
+   "context": "This card explains how a material is chosen to suit the job, and why the joints matter too.",
+   "tier": "rec"
   },
   {
    "concept": "A failed test is useful",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three sinking foil boats, each with a different label: 'low corner', 'tipped over', 'leaky fold', and arrows to a fix for each.",
-   "context": "This card explains how a failed test helps you improve your design."
+   "context": "This card explains how a failed test helps you improve your design.",
+   "tier": "rec"
   },
   {
    "concept": "Do inventions come from one clever idea or from many tries?",
@@ -229,7 +235,8 @@
     }
    ],
    "art": "A thought bubble with a light bulb on one side, and a stack of crumpled foil boats on the other.",
-   "context": "This card is about a real disagreement: how much an invention comes from a clever idea, and how much from testing."
+   "context": "This card is about a real disagreement: how much an invention comes from a clever idea, and how much from testing.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -348,7 +355,7 @@
    "An old man on the front step of a village house near Thanjavur, holding his back, with two empty round steel water pots beside him.",
    "A girl of ten pushing a bicycle with two water pots swinging on ropes from the carrier, one banging into the back wheel and splashing water.",
    "The girl and her younger cousin pouring water into two pots from a steel tumbler, counting.",
-   "The bicycle with two thick yellow cloth bags tied firmly to the carrier, each holding a round pot, rolling straight up a village street.",
+   "A bicycle seen from the side with two thick yellow cloth bags tied firmly to the carrier, each holding a round steel pot; it rolls straight along a village street. Houses and a tap behind. No people.",
    "A boy drawing the bicycle and its bags in a notebook beside a street tap."
   ]
  },
@@ -738,7 +745,8 @@
      "art": "Three foil boats on a towel in a row, each with a paper label showing a number of coins.",
      "caption": "4. Change one thing, build again, and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Boat: build it, test it, make it better\": aluminium kitchen foil, coins all of one kind, bucket, ruler, old towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -868,7 +876,8 @@
      "art": "Two hands pulling a joined paper strip apart, the paper tearing beside the joint.",
      "caption": "3. Next day, pull each joint slowly. Where does it break?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paste Test: which kitchen paste joins paper best?\": old notebook pages or newspaper, 1 spoon of cooked rice, 1 spoon of atta mixed with 1 spoon of water, sticky tape, small bowl of plain water, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -936,7 +945,8 @@
      "art": "A child's finger running along the rolled rim of an upside-down steel tumbler.",
      "caption": "2. Feel the clever parts. Why are they made that way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Is It For? A kitchen design hunt\": steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -998,7 +1008,8 @@
      "art": "A child's fingers holding a small pen spring up to the light.",
      "caption": "2. Ask what each part does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Take Apart a Pen\": old click ball pen that can be unscrewed, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1055,7 +1066,8 @@
      "art": "Two small drawings: a woman carrying a clay pot on her head, and a man with a pole across his shoulders with a pot at each end.",
      "caption": "2. Why did people choose these designs?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Job, Many Designs: carrying water\": steel or plastic bucket. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1125,7 +1137,8 @@
      "art": "A foil boat floating level, with coins spread evenly over its base.",
      "caption": "2. Spread the coins out. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spread the Load: where should the coins go?\": two foil boats folded the same way from two 15 centimetre squares, bucket of water and the coins from the foil boat test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1234,7 +1247,8 @@
      "art": "A crow drinking from the shallow bowl while a child watches from behind a window.",
      "caption": "2. Watch quietly. Who comes? What do they need?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Water Bowl for Birds on the Balcony\": wide, few clean pebbles or a flat stone, water, your notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1307,7 +1321,8 @@
      "art": "A folded card stand holding a phone at a slant on a table over a soft cloth.",
      "caption": "2. Build it and test it for one minute."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Phone Stand from One Card\": one piece of thin card from a box, scissors, ruler and a pencil, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1379,7 +1394,8 @@
      "art": "A line of ants walking along a kitchen shelf towards a bowl of sugar, a child watching.",
      "caption": "2. Watch where the ants come from first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Ants Out of the Sugar\": small bowl with a spoon of sugar in it, wide plate or tray, water, few household items: a steel lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

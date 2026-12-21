@@ -144,7 +144,8 @@
     "Moonlight is sunlight that left the Sun about eight and a half minutes earlier."
    ],
    "perspectives": [],
-   "art": "The Sun on the left sending a wide beam to the Moon, and a much thinner beam going from the Moon down to a child at a window on the Earth."
+   "art": "The Sun on the left sending a wide beam to the Moon, and a much thinner beam going from the Moon down to a child at a window on the Earth.",
+   "tier": "req"
   },
   {
    "concept": "Why the Moon has phases",
@@ -157,7 +158,8 @@
     "At Purnima, the whole lit half of the Moon faces the Earth."
    ],
    "perspectives": [],
-   "art": "The Earth in the middle with eight Moons round it, every Moon lit on the side facing the Sun, and beside each one a small picture of the shape seen from the Earth."
+   "art": "The Earth in the middle with eight Moons round it, every Moon lit on the side facing the Sun, and beside each one a small picture of the shape seen from the Earth.",
+   "tier": "req"
   },
   {
    "concept": "How much of the Moon is lit: the angle rule",
@@ -170,7 +172,8 @@
     "The shares at 60 and 120 degrees add up to 100. So do the shares at 30 and 150 degrees."
    ],
    "perspectives": [],
-   "art": "A half circle with a viewer at its centre and seven balls spaced along it, each ball half bare and half covered in dark cloth, with the percent lit written beside each ball: 0, 7, 25, 50, 75, 93, 100."
+   "art": "A half circle with a viewer at its centre and seven balls spaced along it, each ball half bare and half covered in dark cloth, with the percent lit written beside each ball: 0, 7, 25, 50, 75, 93, 100.",
+   "tier": "req"
   },
   {
    "concept": "The Moon is dark, but it looks white",
@@ -183,7 +186,8 @@
     "The Moon reflects about 12 parts in 100, and charcoal about 4."
    ],
    "perspectives": [],
-   "art": "A full Moon in a black sky looking bright white on the left, and on the right the same Moon as a dull grey disc beside a bright white cloud in a blue sky."
+   "art": "A full Moon in a black sky looking bright white on the left, and on the right the same Moon as a dull grey disc beside a bright white cloud in a blue sky.",
+   "tier": "rec"
   },
   {
    "concept": "A shadow has a dark middle, a pale ring and an end",
@@ -196,7 +200,8 @@
     "The Earth is 12,742 kilometres wide. Its dark shadow is about 1.4 million kilometres long."
    ],
    "perspectives": [],
-   "art": "A wide round lamp on the left and a small ball in the middle, with a dark cone narrowing to a point behind the ball and a paler, widening cone round it."
+   "art": "A wide round lamp on the left and a small ball in the middle, with a dark cone narrowing to a point behind the ball and a paler, widening cone round it.",
+   "tier": "rec"
   },
   {
    "concept": "A solar eclipse is the tip of the Moon's shadow",
@@ -209,7 +214,8 @@
     "Any one town sees a total solar eclipse about once in 375 years, on average."
    ],
    "perspectives": [],
-   "art": "The Moon between the Sun and the Earth, with a thin dark cone from the Moon ending in a tiny spot on the Earth, and a wide pale cone round it covering a large patch of the Earth."
+   "art": "The Moon between the Sun and the Earth, with a thin dark cone from the Moon ending in a tiny spot on the Earth, and a wide pale cone round it covering a large patch of the Earth.",
+   "tier": "req"
   },
   {
    "concept": "Total or ring: the Moon's distance changes",
@@ -222,7 +228,8 @@
     "Another ring eclipse was seen on 15 January 2010 from Kanyakumari and Rameswaram."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a black Moon exactly covering the Sun with a pale glow round it, and a slightly smaller black Moon with a thin bright ring of Sun round it."
+   "art": "Two pictures side by side: a black Moon exactly covering the Sun with a pale glow round it, and a slightly smaller black Moon with a thin bright ring of Sun round it.",
+   "tier": "rec"
   },
   {
    "concept": "A lunar eclipse: the Moon inside the Earth's shadow",
@@ -235,7 +242,8 @@
     "In a penumbral lunar eclipse, the Moon is only in the pale outer shadow."
    ],
    "perspectives": [],
-   "art": "The Earth with a long dark cone behind it, and the Moon drawn three times crossing the cone: entering, fully inside and coloured dull red, and leaving."
+   "art": "The Earth with a long dark cone behind it, and the Moon drawn three times crossing the cone: entering, fully inside and coloured dull red, and leaving.",
+   "tier": "req"
   },
   {
    "concept": "Why the eclipsed Moon turns red",
@@ -248,7 +256,8 @@
     "Astronomers rate the brightness from 0 to 4 on the Danjon scale, made by Andre Danjon in 1921."
    ],
    "perspectives": [],
-   "art": "The Earth seen from the Moon as a black disc with a thin glowing red-orange ring all round its edge, and the Moon's grey ground in the front lit dull red."
+   "art": "The Earth seen from the Moon as a black disc with a thin glowing red-orange ring all round its edge, and the Moon's grey ground in the front lit dull red.",
+   "tier": "rec"
   },
   {
    "concept": "Why there is not an eclipse every month",
@@ -261,7 +270,8 @@
     "The eclipses of 2026 came in February and March, and in August."
    ],
    "perspectives": [],
-   "art": "Two rings tilted slightly against each other and crossing at two marked points, with the Moon drawn above the line at one full Moon and exactly on the line at another."
+   "art": "Two rings tilted slightly against each other and crossing at two marked points, with the Moon drawn above the line at one full Moon and exactly on the line at another.",
+   "tier": "rec"
   },
   {
    "concept": "Eclipses repeat: the saros",
@@ -274,7 +284,8 @@
     "India's Aryabhata gave rules in 499 CE for working out the time and size of an eclipse."
    ],
    "perspectives": [],
-   "art": "A row of three small Earth globes, each with a curved dark eclipse path drawn across a different part of the globe, labelled 2006, 2024 and 2042."
+   "art": "A row of three small Earth globes, each with a curved dark eclipse path drawn across a different part of the globe, labelled 2006, 2024 and 2042.",
+   "tier": "opt"
   },
   {
    "concept": "Measuring the Earth, the Moon and the Sun with eclipses",
@@ -287,7 +298,8 @@
     "Aristarchus's angle was 87 degrees. The true angle is 89.85 degrees."
    ],
    "perspectives": [],
-   "art": "A partly eclipsed Moon with the curved edge of the Earth's shadow on it, and a large faint circle drawn to continue that curve, about 2.6 times as wide as the Moon."
+   "art": "A partly eclipsed Moon with the curved edge of the Earth's shadow on it, and a large faint circle drawn to continue that curve, about 2.6 times as wide as the Moon.",
+   "tier": "opt"
   },
   {
    "concept": "What a total solar eclipse shows: the corona",
@@ -309,7 +321,8 @@
      "explanation": "Millions of tiny explosions, called nanoflares, go off all the time where magnetic lines snap and join again. Together they keep the corona hot. Eugene Parker suggested this in 1988."
     }
    ],
-   "art": "The black disc of the Moon with a row of tiny bright beads along one edge, and pale white streamers of the corona stretching out on both sides."
+   "art": "The black disc of the Moon with a row of tiny bright beads along one edge, and pale white streamers of the corona stretching out on both sides.",
+   "tier": "opt"
   },
   {
    "concept": "Watching an eclipse safely",
@@ -322,7 +335,8 @@
     "A lunar eclipse needs no protection at all."
    ],
    "perspectives": [],
-   "art": "The ground under a leafy tree covered with hundreds of small crescent-shaped patches of light, and a child pointing down at them with their back to the Sun."
+   "art": "The ground under a leafy tree covered with hundreds of small crescent-shaped patches of light, and a child pointing down at them with their back to the Sun.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -758,7 +772,8 @@
      },
      "context": "This is the last step of How Much of the Moon Is Lit. You graph the percent lit at seven places, compare it with your guesses and explain the shape of the line."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Much of the Moon Is Lit? Measure a sock Moon at seven places\": pale ball 6, dark sock, rubber bands, string 1 metre long, ruler marked in centimetres and millimetres, steel tumbler, phone with a camera. If you have none. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -992,7 +1007,8 @@
      "parent": "Expect about 45 to 55 cm for a peppercorn, which gives a number near 100. The true value is 108. That number is the Sun's distance divided by the Sun's width. If no direct sunlight reaches your home, skip this step and use the number 108.",
      "context": "This is the last step of The Shadow That Runs Out, for a sunny day. You measure where a peppercorn's dark shadow ends in sunlight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shadow That Runs Out: where does the dark shadow of a seed end?\": room with one bare round bulb, mustard seeds, small shirt button without a rim, thin sticks from a coconut broom, small lump of dough or a little sticky tape, white paper and a hardback book, ruler marked in millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1186,7 +1202,8 @@
      },
      "context": "This is the last step of A Black Card in the Dark. You show the viewers that the card was black all along, and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Black Card in the Dark: can a black card look white?\": piece of matt black chart paper or black card, strip of white paper, piece of newspaper with small print and no pictures, torch or a phone torch, sheet of paper rolled into a tube about 3 cm wide and 20 cm long, thread and tape, dark room at night. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1299,7 +1316,8 @@
      },
      "context": "This is the last step of The Coin Eclipse. A coin near your eye hid a plate, and a coin a little further away left a ring. Now you use that for the Sun and the Moon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Eclipse: can a coin hide a steel plate?\": round steel plate or lid about 25 cm wide. A round wall clock also works, coin, ruler and a measuring tape, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1403,7 +1421,8 @@
      },
      "context": "This is the last step of Fit the Earth's Shadow. You compare your result, found from the curve of the Earth's shadow, with the real widths of the Earth and the Moon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fit the Earth's Shadow: how wide is the Earth, in Moons?\": photograph of a partial lunar eclipse, round things of different sizes: a bangle, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1569,7 +1588,8 @@
      },
      "context": "This is the last step of Eclipse Detective. You use the gap of 177 days between pairs of eclipses to predict the first eclipse of 2027."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Eclipse Detective: find the pattern in 12 real eclipses\": wall calendar or a phone calendar that shows 2024, paper and a pencil, two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1685,7 +1705,8 @@
      },
      "context": "This is the last step of Aristarchus's Angle. You found that a change from 87 to 89 degrees triples the Sun's distance, and now you judge Aristarchus's result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Aristarchus's Angle: how a small mistake moved the Sun\": protractor, string about 4 metres long, ruler and a measuring tape, chalk, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1774,7 +1795,8 @@
      },
      "context": "This is the last step of Swap Places. You saw that the Earth's phases from the Moon are the opposite of the Moon's. Now you work out how our eclipses look from there."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swap Places: the Earth seen from the Moon\": ball half covered by a dark sock, floor marks E, paper and colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1894,7 +1916,11 @@
       },
       {
        "f": "It is the night of Diwali.",
-       "b": "Place 1. Diwali falls on Amavasya."
+       "b": "Place 1. Diwali falls on Amavasya.",
+       "img": {
+        "src": "media/cards/moon-phases-L5-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is the evening of Karthigai Deepam, or of Buddha Purnima.",
@@ -2309,7 +2335,8 @@
      "parent": "The points should rise slowly at first and then faster, like the line from the sock Moon. Around Purnima the Moon is too far from the sunset point to measure well with fists. That is why the diary stops about 11 days after Amavasya.",
      "context": "This is the last day of The Angle Diary. You plot five evenings of the real Moon on your graph from How Much of the Moon Is Lit. Then you judge how well they match."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Angle Diary: does the real Moon follow your graph?\": place with a view of the western sky: a terrace, notebook and a pencil, your graph from How Much of the Moon Is Lit, wall calendar that marks Amavasya. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2399,7 +2426,8 @@
      },
      "context": "This is the last step of An Eclipse Machine. You compare your sum with the disc that really worked, and learn how spacecraft make their own eclipses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Eclipse Machine: the smallest disc that hides the lamp\": thin card, thin sticks from a coconut broom and sticky tape, white paper with a circle 1 cm wide drawn on it, your numbers from The Shadow That Runs Out. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2506,7 +2534,8 @@
      },
      "context": "This is the lunar eclipse step of A True-Scale Eclipse on a Stick. Earlier the peppercorn Moon's shadow made only a tiny smudge on the Earth ball. Now the Earth ball shadows the Moon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A True-Scale Eclipse on a Stick (needs a sunny window, balcony or terrace)\": straight stick or a strip of stiff card at least 70 cm long, stiff dough or clay, two toothpicks or pins, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

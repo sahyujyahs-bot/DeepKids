@@ -116,13 +116,13 @@
    "term": "Average",
    "meaning": "One middle number for a set of results. Add the results and divide by how many there are.",
    "example": "Bounces of 45, 44 and 46 centimetres add up to 135. Divided by 3, the average is 45 centimetres.",
-   "art": "Three bars of different heights with a dotted line across the middle."
+   "art": "Three vertical bars of different heights in blue, standing on a baseline. A dotted horizontal line crosses all three at the middle height, a short label 'average' at its end. Plain notebook-style chart, no numbers."
   },
   {
    "term": "Evidence",
    "meaning": "What you saw or measured that shows whether an idea is right.",
    "example": "The white lemon slice next to the brown plain slice is evidence that lemon slows browning.",
-   "art": "Two apple slices side by side with a pointing arrow labelled 'evidence'."
+   "art": "Two apple slices side by side on a plate: the left one white with lemon juice, the right one plain and browned. A big arrow points at the white slice, labelled 'evidence'. Bright, simple, clear."
   },
   {
    "term": "Conclusion",
@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "Two balls dropped side by side from the same height, with a big tick, and next to them two balls dropped from different heights, with a cross.",
-   "context": "This card says what a fair test is, and why it must change only one thing."
+   "context": "This card says what a fair test is, and why it must change only one thing.",
+   "tier": "req"
   },
   {
    "concept": "Why changing two things at once spoils a test",
@@ -157,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "Two tumblers of sugar water, one steaming with a spoon in it and one cold with no spoon, and a big question mark between them.",
-   "context": "This card explains what goes wrong when a test changes two things at the same time."
+   "context": "This card explains what goes wrong when a test changes two things at the same time.",
+   "tier": "req"
   },
   {
    "concept": "The control: what happens when you change nothing",
@@ -171,7 +173,8 @@
    ],
    "perspectives": [],
    "art": "A row of apple slices with the plain one circled and labelled 'control: nothing added'.",
-   "context": "This card is about the control, the part of a test where you change nothing, and why every fair test needs one."
+   "context": "This card is about the control, the part of a test where you change nothing, and why every fair test needs one.",
+   "tier": "req"
   },
   {
    "concept": "Checking for hazards",
@@ -185,7 +188,8 @@
    ],
    "perspectives": [],
    "art": "A child at a table with a plan on paper, a short list headed hazards, and a grown-up cutting an apple behind her.",
-   "context": "This card says to look for hazards before a test, and how to deal with them."
+   "context": "This card says to look for hazards before a test, and how to deal with them.",
+   "tier": "rec"
   },
   {
    "concept": "Writing results in a table",
@@ -199,7 +203,8 @@
    ],
    "perspectives": [],
    "art": "A results table drawn with a ruler, with headings 'What we put on it', 'After 10 minutes', 'After 30 minutes', and small coloured squares showing the browning.",
-   "context": "This card explains how to write results in a table, and why we draw the table before we start."
+   "context": "This card explains how to write results in a table, and why we draw the table before we start.",
+   "tier": "req"
   },
   {
    "concept": "Drawing what you see",
@@ -212,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A page with three apple slices drawn side by side, each with a label and shaded from pale to brown, beside a small table.",
-   "context": "This card says how a drawing can show what a table cannot."
+   "context": "This card says how a drawing can show what a table cannot.",
+   "tier": "rec"
   },
   {
    "concept": "Showing results as a block graph",
@@ -226,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "Squared paper with two blocks, underarm up to 7 and overarm up to 4, a numbered scale up the side and labels under each block.",
-   "context": "This card says how to read a block graph and what it shows."
+   "context": "This card says how to read a block graph and what it shows.",
+   "tier": "rec"
   },
   {
    "concept": "Why we repeat a test",
@@ -239,8 +246,9 @@
     "Scientists in different countries repeat each other's tests to check the results."
    ],
    "perspectives": [],
-   "art": "Ten tally marks next to a bucket, with one paper ball that missed off to the side.",
-   "context": "This card explains why scientists test more than once, and what to do with an odd result."
+   "art": "A steel bucket on the floor with ten tally marks drawn on paper beside it. Nine crumpled paper balls lie in or at the bucket's mouth; one ball lies apart on the floor, off to the side. Simple, top-down angle.",
+   "context": "This card explains why scientists test more than once, and what to do with an odd result.",
+   "tier": "rec"
   },
   {
    "concept": "Averaging repeated results",
@@ -252,8 +260,9 @@
     "Two paper planes fly 3, 4 and 3 metres, and 5, 6 and 5 metres. The averages are about 3 and 5 metres, so the second plane is probably better."
    ],
    "perspectives": [],
-   "art": "Three bounce heights marked on a wall beside a ruler, with a dotted line at the middle height labelled average.",
-   "context": "This card says how to turn repeated results into one number to compare."
+   "art": "A wall with a ruler fixed upright beside it. Three horizontal chalk marks at slightly different heights show three bounce heights, close together. A dotted line at the middle mark is labelled 'average'. A small rubber ball sits at the foot.",
+   "context": "This card says how to turn repeated results into one number to compare.",
+   "tier": "rec"
   },
   {
    "concept": "Why a cut apple turns brown, and what lemon does",
@@ -267,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A close-up of the cut face of an apple, with tiny broken cells, oxygen from the air reaching in, and brown appearing at the surface.",
-   "context": "This card explains the science behind the apple test: why a cut apple turns brown, and why lemon slows it down."
+   "context": "This card explains the science behind the apple test: why a cut apple turns brown, and why lemon slows it down.",
+   "tier": "rec"
   },
   {
    "concept": "Can every question be answered with a fair test?",
@@ -289,7 +299,8 @@
     }
    ],
    "art": "An astronomer at a telescope on one side, and a girl doing an apple test at a kitchen table on the other.",
-   "context": "This card is about questions that a fair test cannot answer, and how scientists find things out then."
+   "context": "This card is about questions that a fair test cannot answer, and how scientists find things out then.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -427,9 +438,9 @@
   ],
   "art": [
    "A wet terrace in Kochi after rain, with a shallow stream of water running along a groove towards a spout, and two children holding paper boats.",
-   "One paper boat racing down the middle of the stream while another turns slowly near the wall.",
+   "Top view of a shallow groove of rainwater on a terrace floor. One paper boat speeds down the middle with short straight streaks behind it; a second paper boat turns in a slow swirl near the wall. The spout is at the far end.",
    "A girl drawing a chalk start line across the groove while an older woman with washing on a line watches.",
-   "A notebook page with a table: Boat, Try, Seconds to the spout, filled in with numbers.",
+   "An open notebook page with a hand-drawn table of three columns headed 'Boat', 'Try' and 'Seconds to the spout'. Six rows are filled in with small handwritten numbers, alternating two boats. Pencil beside it, phone timer at the corner.",
    "A boy grinning and holding up a paper boat with a small paper sail."
   ]
  },
@@ -952,7 +963,8 @@
      "art": "Four apple slices on a steel plate beside their labels, the plain one going brown at the edges and the lemon one still white.",
      "caption": "4. Check at 10 and 30 minutes. Score the colour from 0 to 3."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Brown Apple Test: what keeps a cut apple white?\": one apple, knife and a chopping board, half a lemon, small bowl of plain water, small bowl of water with a quarter teaspoon of salt stirred in, empty small bowl, one steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1083,7 +1095,8 @@
      "art": "A notebook with a two-row tally table: underarm and overarm.",
      "caption": "3. Tally every ball that goes in."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ten Throws: underarm or overarm?\": bucket or a big cooking vessel, one sheet of newspaper, strip of tape or a chalk line on the floor, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1193,7 +1206,8 @@
      "art": "Three brinjal pieces side by side: one brown from the plate and two pale from the water.",
      "caption": "3. After 20 minutes, compare them side by side."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Brinjal Bowl: why do cooks keep cut brinjal in water?\": one brinjal, knife and a chopping board, two bowls of water, two flat steel lids or small steel plates that fit inside the bowls, one plate, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1272,7 +1286,8 @@
      "art": "Two hands holding two balls at the same mark on a paper tape on the wall.",
      "caption": "2. The fair drop: same height, same floor."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Unfair Bounce\": two different balls, hard floor next, strip of paper taped. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1352,7 +1367,8 @@
      "art": "A child writing seconds into a table with one row for each family member.",
      "caption": "2. Write each time in the table straight away."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Family Balance Table\": phone timer or a clock with a second hand, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1449,7 +1465,8 @@
      "art": "Two cold tumblers side by side, one being stirred and one still.",
      "caption": "2. Change only one thing at a time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Things at Once: the sugar puzzle\": 3 steel tumblers, warm water from the tap or a flask, cold water, 3 teaspoons of sugar, spoon, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1528,7 +1545,8 @@
      "caption": "2. Fill in Lind's results table."
     }
    ],
-   "problem": "In 1747 many sailors fell ill with scurvy, and nobody knew the cure. The ship's doctor, James Lind, gave six different treatments to twelve sick sailors, two sailors for each. He kept everything else the same. Here you act out his test and see what the results showed."
+   "problem": "In 1747 many sailors fell ill with scurvy, and nobody knew the cure. The ship's doctor, James Lind, gave six different treatments to twelve sick sailors, two sailors for each. He kept everything else the same. Here you act out his test and see what the results showed.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Be James Lind: act out the scurvy test\": 12 small paper slips, 6 labels: cider, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1608,7 +1626,8 @@
      "art": "A child standing beside a results table pinned to the fridge, talking to the family.",
      "caption": "2. Day 2: test, record and present."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Own Fair Test\": plain page, things, notebook, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1688,7 +1707,8 @@
      "art": "Two toy cars stopped on the floor beyond the ramp, with a measuring tape laid out.",
      "caption": "2. Measure how far each car rolls."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fair Car Race\": two toy cars, tray or a flat board, few books, ruler or measuring tape, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1762,7 +1782,8 @@
      "art": "A notebook with ten rows marked right or wrong, and a coin beside it.",
      "caption": "2. Ten tries, order chosen by a coin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fair Taste Test\": 4 identical steel tumblers, tap water, boiled water, cloth, coin, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1,0 +1,1417 @@
+{
+ "unit": "sci.genetics.mutations.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "The orange carrot, the seedless grape and the many colours of hibiscus all began as changes that people noticed and kept."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.who",
+   "value": "Community health workers and doctors in central India"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A cell divides only when signals say so. Some genes act like an accelerator, and others like brakes. One mutation in one of these is not enough to cause harm. Cells have many safeguards. One protein, called p53, senses damaged DNA and halts division while repair is done, and tells a badly damaged cell to retire. Cancer needs several changes in the same line of cells, which usually takes many years. That is why it is mostly an illness of later life. It is not catching. Many cancers can be treated, especially when found early. Avoiding tobacco and protecting skin from strong midday sun lower the chance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Among the thousands of seeds a neem tree scatters, some differ slightly in how they handle drought, long before any drought comes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "How does anything new arise, if a change to a needed gene usually spoils it? One answer is a spare copy. Sometimes a stretch of DNA is copied twice by accident. Now there are two copies of a gene. One keeps doing the old job. The other is free to change. Most spares decay into silence. A few become something new. In 1970 the geneticist Susumu Ohno argued that this is the main source of new genes. Our colour sight is an example. Most mammals have two kinds of colour sensor in the eye. In an ancestor of apes and some monkeys, one sensor gene was copied. The spare changed slightly, and its owners could tell red from green."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "The streaks and speckles on some Japanese morning glories and snapdragons come from elements jumping in and out of colour genes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "The genome is an active, responsive part of the cell that can rearrange itself, especially under shock. She asked how cells sense and respond to what happens to their own DNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Long before anyone knew of DNA, farmers watched for the plant that was different. One ripened early. One stood through a flood. One had a scent. They saved seed from that plant and sowed that seed apart. The rice scientist R. H. Richharia collected many thousands of rice varieties from central India alone, often put at about 19,000, and estimated that India once grew many times that number. Much of this selecting and seed keeping has been the work of women. A variety from Odisha, known to scientists as FR13A, survives two weeks under flood water. In 2006 researchers found the gene responsible, and it has since been bred into widely grown rice. In Odisha the ecologist Debal Deb and farmers working with him keep more than a thousand old varieties growing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In 1927 Hermann Muller showed that X-rays cause mutations in fruit flies. In 1928 Lewis Stadler showed the same in barley. Breeders saw a use. Treat many seeds, grow them, and look for the rare plant with a useful change. Nothing is added from another being. The plant's own DNA is changed, at random, and people choose. In India, the Bhabha Atomic Research Centre in Mumbai has released dozens of crop varieties, many of them made this way, among them groundnut, moong and rice. In 1967 a team led by M. S. Swaminathan treated a Mexican wheat with gamma rays and selected Sharbati Sonora, whose amber grain suited Indian chapati makers better than the red grain of its parent. The food is as safe as any other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.explanation",
+   "value": "If a child's serious illness or pain can be prevented safely, there is a duty to try. Fear of misuse should lead to rules, and should not block treatment."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.art",
+   "value": "Three small scenes: a mountain village, a rice stalk holding on to the grains beside one that has dropped them, and bacteria on a dish with a clear ring around a tablet and a few survivors inside the ring."
+  },
+  {
+   "op": "set",
+   "path": "story.text.0",
+   "value": "The seed plot lay at the edge of the village, a square of rice so even that it looked combed. Rupai, who was ten, had come with five other children from the village school for a field lesson. Their job for the morning was to find any plant that did not match and pull that plant out."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the chain without checking, the sixth strip usually differs from the first in several letters, and each difference can be traced to one copy where it first appeared and was then carried on."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0",
+   "value": {
+    "item": "14 paper strips, each about 40 centimetres by 3 centimetres, for one day: 1 starting strip, 6 copies in chain 1, 6 copies in chain 2 and 1 spare",
+    "qty": 14,
+    "buy": "b-paper-strips-mut"
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.say",
+   "value": "We will see how much 40 seeds of the same kind differ. Is it fair that every seed has the same water and heat? Which seeds do you think will come up first?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.ask.0.good.0",
+   "value": "The water, heat and tray are the same. The seeds themselves might differ."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "After 8 years, add up the points and count the hungry years. The village wins if there is at most 1 hungry year. The village has a great harvest if it also has 28 points or more."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0",
+   "value": {
+    "item": "20 grains of white rice and 20 whole black urad dal grains",
+    "qty": 40
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.think",
+   "value": "A dot on a gene might spoil a protein, and a dot elsewhere may do nothing. What would happen to a being if all the DNA of a being were genes?"
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why did the seed keeper save the odd plant?",
+     "a": "She said it was outstanding in its field."
+    },
+    {
+     "j": "What do you call a copy of a copy of a copy of a joke?",
+     "a": "A very different joke."
+    },
+    {
+     "j": "Why did the copied letter never go back to the first strip?",
+     "a": "Because each copy only looks at the one before."
+    },
+    {
+     "j": "Why did the jumping gene cross the chromosome?",
+     "a": "To get to the other side."
+    },
+    {
+     "j": "Why did the proofreader get a promotion?",
+     "a": "She missed nothing, except the slip in her own job letter."
+    },
+    {
+     "j": "What do you call a change in a third letter that does nothing?",
+     "a": "A silent partner."
+    },
+    {
+     "j": "What did the farmer say about the mixed field?",
+     "a": "'I do not put all my seeds in one basket.'"
+    },
+    {
+     "j": "What do you call two sprouts of very different heights in one tray?",
+     "a": "A growing argument."
+    },
+    {
+     "j": "Why did the farmer plant two kinds of rice in a mixed field?",
+     "a": "To cover all the bases: A, T, G and C."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "spotted",
+   "value": [
+    {
+     "text": "Look at a croton or a money plant and find one branch with leaves of a different colour or a different pattern. Notice that it began as a change in one cell, and that a gardener could grow a cutting from that branch and keep the difference.",
+     "art": "A croton plant with one branch of yellow-streaked leaves among green ones."
+    },
+    {
+     "text": "At a market, look at the kinds of mango, banana or rice for sale. Ask the seller how many kinds there are. Notice that every kind began as a plant that was a little different, which someone noticed and kept.",
+     "art": "A fruit stall with three kinds of banana and a seller pointing to one."
+    },
+    {
+     "text": "Look at hibiscus plants in your lane or on your way to school. Notice how many colours there are. Some began as changes in the colour genes of one plant.",
+     "art": "Several hibiscus flowers in red, pink, yellow and white on one bush or in several gardens."
+    },
+    {
+     "text": "Notice how people protect themselves from strong midday sun with umbrellas, caps and shade. This lowers the damage that ultraviolet light does to the DNA of skin cells.",
+     "art": "People walking under umbrellas on a sunny street at noon."
+    },
+    {
+     "text": "If a grown-up in the family is given a course of antibiotics, notice that the doctor says how long to take it. Taking antibiotics only when needed, as advised, leaves fewer protected bacteria to multiply.",
+     "art": "A strip of tablets on a table beside a glass of water and a small calendar."
+    },
+    {
+     "text": "Look at a packet of grapes with seeds and one without. Notice that the seedless kind began as a change that people noticed and kept, and that it is grown from cuttings, not from seeds.",
+     "art": "Two bunches of grapes side by side, one cut open to show seeds and one without."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "applications",
+   "value": [
+    "Seed keepers and farmers in Koraput and in other parts of India keep many old rice varieties alive, because variety in a field is insurance against the next flood or pest. Ask a seed seller in your town if they know any old local variety, and what it is good for.",
+    "The Bhabha Atomic Research Centre in Mumbai has released dozens of crop varieties, many made by treating seeds with radiation and then choosing the plants with a useful change. These include groundnut, moong and rice.",
+    "INSACOG is a network of laboratories in India that has read virus genomes since 2020 to find new variants, which are viruses with new changes. This helps health workers see how a virus is spreading.",
+    "India began a national programme in 2023 to test for sickle cell disease early and to bring treatment closer to the communities most affected. Ask a doctor or a health worker what a test involves and why early care helps.",
+    "Hospitals keep X-ray doses small and cover the parts of the body that are not being examined. X-rays can damage DNA, and the small risk is worth taking only when the picture is needed.",
+    "Doctors say how long to take antibiotics, because using them too little or too often helps resistant bacteria multiply. A bacterium that carries a protecting mutation is helped by the antibiotic, since the others are killed.",
+    "Scientists compare DNA from tiger droppings and hair to find which tiger populations in central India have exchanged members in recent generations. The differences between populations act as a slow clock."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Mutation",
+     "meaning": "A lasting change in the order of the letters of DNA, passed on when the DNA is copied. The word says nothing about good or bad.",
+     "example": "Every living being, from a crow to a tulsi plant, carries mutations.",
+     "art": "Two rows of DNA letters, identical except for one letter in a different colour."
+    },
+    {
+     "term": "DNA",
+     "meaning": "A very long molecule in every cell that carries the instructions for building and running a living being. DNA is a twisted ladder of four kinds of base.",
+     "example": "A human cell holds about two metres of DNA.",
+     "art": "A twisted ladder with four coloured rungs."
+    },
+    {
+     "term": "Base",
+     "meaning": "One of the four kinds of letter in DNA: A, T, G and C. In RNA the letters are A, U, G and C.",
+     "example": "The rung of a DNA ladder is a pair of bases.",
+     "art": "Four coloured shapes labelled A, T, G and C."
+    },
+    {
+     "term": "Sequence",
+     "meaning": "The order of letters along a strand of DNA or RNA.",
+     "example": "The sequence GAG becomes GTG when one base is swapped.",
+     "art": "A row of coloured letters with a bracket under it."
+    },
+    {
+     "term": "Substitution",
+     "meaning": "A change in which one base is swapped for another.",
+     "example": "A swap of A for T in one gene is the sickle cell change.",
+     "art": "One letter in a row circled in red with an arrow to another letter."
+    },
+    {
+     "term": "Deletion",
+     "meaning": "A change in which one or more bases are lost.",
+     "example": "Losing one letter from a gene's middle changes every codon after it.",
+     "art": "A row of letters with one letter crossed out."
+    },
+    {
+     "term": "Insertion",
+     "meaning": "A change in which one or more bases are added.",
+     "example": "Adding one letter to a gene's middle changes every codon after it.",
+     "art": "A row of letters with a new letter written in a gap."
+    },
+    {
+     "term": "Chromosome",
+     "meaning": "One long DNA molecule wound round proteins into a compact package. A human cell has 46.",
+     "example": "Most people have two copies of chromosome 21, and people with Down syndrome have three.",
+     "art": "An X-shaped chromosome with a thread of DNA unwound from it."
+    },
+    {
+     "term": "Codon",
+     "meaning": "A group of three RNA letters that stands for one amino acid, or for stop.",
+     "example": "GCU is a codon that means alanine.",
+     "art": "A strip of letters with brackets under each group of three."
+    },
+    {
+     "term": "Copying slip",
+     "meaning": "A place where the copy of DNA differs from the DNA copied. A slip is a plain fact about the copy, and it does not say that anyone did wrong.",
+     "example": "About one base in a lakh goes in wrong before checking.",
+     "art": "A strip copied from another, with one letter circled where they differ."
+    },
+    {
+     "term": "DNA polymerase",
+     "meaning": "The enzyme who builds a new DNA strand by adding one letter at a time. The enzyme also checks each new letter.",
+     "example": "A human DNA polymerase adds about 50 letters each second.",
+     "art": "An enzyme sliding along a strand with a new strand behind."
+    },
+    {
+     "term": "DNA damage",
+     "meaning": "A chemical change to a base or a break in a strand. It happens thousands of times a day in every cell.",
+     "example": "Sunlight can join two neighbouring T bases in a skin cell.",
+     "art": "A DNA ladder with small sparks on two rungs."
+    },
+    {
+     "term": "Mutagen",
+     "meaning": "Anything that raises the rate of mutation, such as ultraviolet light, X-rays, tobacco smoke or some chemicals.",
+     "example": "Tobacco smoke holds many mutagens.",
+     "art": "A DNA ladder with a sun, smoke and an X-ray symbol around it."
+    },
+    {
+     "term": "Ultraviolet light",
+     "meaning": "Light from the Sun that we cannot see and that can damage the DNA of skin cells.",
+     "example": "Strong midday sun has more ultraviolet light than the early morning sun.",
+     "art": "The Sun with wavy invisible rays shown as dotted lines."
+    },
+    {
+     "term": "DNA repair",
+     "meaning": "The work of enzymes who find damaged or wrongly paired bases, remove them and rebuild the stretch by reading the other strand.",
+     "example": "A weaver mends a torn sari border by following the unbroken pattern beside it.",
+     "art": "An enzyme cutting out a damaged piece and another filling the gap."
+    },
+    {
+     "term": "Enzyme",
+     "meaning": "A molecule made by a living cell who speeds up one chemical change and is not used up.",
+     "example": "DNA polymerase and ligase are enzymes.",
+     "art": "A folded shape with a pocket cutting a chain."
+    },
+    {
+     "term": "Ligase",
+     "meaning": "The enzyme who seals a gap in a DNA strand by joining the ends.",
+     "example": "After repair, ligase closes the last gap.",
+     "art": "A small enzyme joining two pieces end to end."
+    },
+    {
+     "term": "Double-strand break",
+     "meaning": "A cut through both strands of the DNA at the same place. It is the hardest kind of damage to repair.",
+     "example": "A cell may mend a double-strand break by using an identical copy nearby as a guide.",
+     "art": "A DNA ladder broken in two with a gap between the halves."
+    },
+    {
+     "term": "Gene editing",
+     "meaning": "Changing DNA at a chosen place. Changes in body cells affect one person. Changes in eggs, sperm or early embryos would be inherited.",
+     "example": "In 2023 the first gene-editing medicine was approved, for sickle cell disease.",
+     "art": "A pair of scissors guided to one spot on a DNA ladder."
+    },
+    {
+     "term": "Body cell",
+     "meaning": "Any cell of a body except the ones that become eggs or sperm. A mutation in a body cell stays in that body.",
+     "example": "A skin cell is a body cell.",
+     "art": "A body outline with one small patch of different cells on an arm."
+    },
+    {
+     "term": "Egg and sperm cells",
+     "meaning": "The cells that join to start a new being. A mutation in one of these can be passed on to the next generation.",
+     "example": "A mutation in a cell that becomes an egg may be in every cell of the child.",
+     "art": "An egg and a sperm cell side by side with a small DNA ladder in each."
+    },
+    {
+     "term": "Inherited",
+     "meaning": "Passed from the cells of one generation to the next, in the egg or sperm, or in the seed, pollen or spore.",
+     "example": "The colour of a flower is inherited through its seeds.",
+     "art": "A plant with a seed and a seedling that looks like the plant."
+    },
+    {
+     "term": "Neutral mutation",
+     "meaning": "A mutation that makes no difference to how well a being lives or has young. Most mutations are neutral or nearly so.",
+     "example": "A change from GCU to GCC still gives the amino acid alanine.",
+     "art": "A strip of DNA mostly shaded grey with a few small changes on the grey."
+    },
+    {
+     "term": "Gene",
+     "meaning": "A stretch of DNA that carries the information for one protein or one working RNA.",
+     "example": "A human cell has about 20,000 genes for proteins.",
+     "art": "A short bright stretch marked on a long strand."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A long chain of amino acids, folded into one exact shape. Proteins do most of the work in a cell.",
+     "example": "Haemoglobin is a protein that carries oxygen in red blood cells.",
+     "art": "A bead chain folded into a ball."
+    },
+    {
+     "term": "Amino acid",
+     "meaning": "One of twenty kinds of small piece that are joined in a chain to make a protein.",
+     "example": "Dal, milk and eggs give you amino acids.",
+     "art": "Coloured beads on a thread."
+    },
+    {
+     "term": "Haemoglobin",
+     "meaning": "The protein in red blood cells that carries oxygen from the lungs to every part of the body.",
+     "example": "Haemoglobin is what makes blood red.",
+     "art": "A round red cell with small oxygen dots on a folded protein."
+    },
+    {
+     "term": "Sickle cell disease",
+     "meaning": "A condition in which a person has two changed copies of the haemoglobin gene. Red cells can stiffen into a curved shape and block small blood vessels, which brings pain and tiredness and needs lifelong care.",
+     "example": "In India the sickle cell change is common among many Adivasi communities of central India and the Nilgiris.",
+     "art": "Round red blood cells and a few curved ones in a small blood vessel."
+    },
+    {
+     "term": "Malaria",
+     "meaning": "An illness caused by a tiny living being carried by mosquitoes. It can be deadly, especially for children.",
+     "example": "A person with one changed copy of the sickle cell gene is much less likely to die of malaria.",
+     "art": "A mosquito above a person's arm with tiny dots in the blood."
+    },
+    {
+     "term": "Thalassaemia",
+     "meaning": "A condition in which the body makes too little haemoglobin. About 3 or 4 people in 100 in India carry one changed copy and are well.",
+     "example": "A child with two changed copies needs regular treatment, such as blood transfusions.",
+     "art": "A blood drop with a smaller number of red cells."
+    },
+    {
+     "term": "Genetic condition",
+     "meaning": "A way a body works differently because of a change in DNA. Some bring illness or pain and need medical care. A condition is something a person has, and not what a person is.",
+     "example": "Haemophilia is a genetic condition in which the blood is slow to clot.",
+     "art": "A child and a doctor talking side by side, with a small DNA ladder between them."
+    },
+    {
+     "term": "Disability",
+     "meaning": "A difference in how a body or mind works that, together with barriers in the world around, can make some things hard. The medical model looks at the body and the social model looks at the barriers.",
+     "example": "A child using a wheelchair can enter a school with a ramp and cannot enter a school with steps.",
+     "art": "A school entrance with steps on one side and a ramp on the other."
+    },
+    {
+     "term": "Cancer",
+     "meaning": "A group of illnesses in which a body's own cells divide without the usual limits. It usually needs several changes in the same line of cells, which takes many years.",
+     "example": "Many cancers can be treated, especially when found early.",
+     "art": "A row of cells with one cell passing through three small gates."
+    },
+    {
+     "term": "p53",
+     "meaning": "A protein who senses damaged DNA, halts cell division while repair is done, and tells a badly damaged cell to stop. Elephants have about twenty copies of the gene for p53.",
+     "example": "p53 is one of the safeguards that cells use against cancer.",
+     "art": "A guard-like shape standing at a gate in a row of cells."
+    },
+    {
+     "term": "Beneficial mutation",
+     "meaning": "A mutation that helps a being live or have young in the place where they live. The same change may do nothing, or harm, in another place.",
+     "example": "Many Tibetan and Sherpa people carry a version of a gene that helps them cope with thin mountain air.",
+     "art": "A mountain village with a small DNA mark above it."
+    },
+    {
+     "term": "Antibiotic",
+     "meaning": "A medicine that kills bacteria or stops them from growing. Bacteria who carry a protecting mutation can survive an antibiotic.",
+     "example": "Misusing antibiotics lets resistant bacteria multiply.",
+     "art": "A dish with a clear ring around a tablet and a few survivors inside the ring."
+    },
+    {
+     "term": "Evolution",
+     "meaning": "The slow change of living beings over many generations, as inherited differences are sorted by the places in which beings live.",
+     "example": "The many kinds of rice are the result of mutation and selection by farmers over thousands of years.",
+     "art": "A tree of life branching into crow, neem tree and child."
+    },
+    {
+     "term": "Natural selection",
+     "meaning": "The sorting of beings by their surroundings: those whose inherited differences suit the place leave more young.",
+     "example": "Bacteria who survive an antibiotic leave more young than those who do not.",
+     "art": "Many dishes of bacteria with different numbers of survivors."
+    },
+    {
+     "term": "Random",
+     "meaning": "In the study of mutation, not more likely to happen because it would be useful. It does not mean that every base is equally likely to change.",
+     "example": "A flood does not make a rice plant mutate to survive floods.",
+     "art": "A strip of DNA with dots for mutations spread unevenly."
+    },
+    {
+     "term": "Gene duplication",
+     "meaning": "A mutation that leaves a being with an extra copy of a gene. One copy keeps the old job and the other is free to change.",
+     "example": "Our red-green colour sight arose from a copied gene.",
+     "art": "One bar copied into two, and one of them striped."
+    },
+    {
+     "term": "Jumping gene",
+     "meaning": "A stretch of DNA that can move, or be copied, to a new place in the genome. Barbara McClintock found them in maize.",
+     "example": "Streaks on some flowers come from jumping genes moving in and out of colour genes.",
+     "art": "A maize cob with speckled kernels and a piece of DNA hopping."
+    },
+    {
+     "term": "Virus",
+     "meaning": "A tiny package of DNA or RNA inside a protein coat, who can be copied only inside a living cell.",
+     "example": "The influenza virus carries RNA.",
+     "art": "A small round shape with spikes."
+    },
+    {
+     "term": "RNA",
+     "meaning": "A molecule like DNA, usually a single strand. Some viruses keep their instructions in RNA.",
+     "example": "RNA viruses change fast because the enzymes who copy them do little checking.",
+     "art": "A single wavy strand of letters."
+    },
+    {
+     "term": "Variant",
+     "meaning": "A form of a virus, a gene or a being that differs from others by one or more mutations.",
+     "example": "INSACOG laboratories read virus genomes in India to find new variants.",
+     "art": "Several slightly different virus shapes in a family tree."
+    },
+    {
+     "term": "Vaccine",
+     "meaning": "A medicine that teaches the body's defences to recognise a germ before the germ arrives.",
+     "example": "The influenza vaccine is redesigned each year because the virus changes.",
+     "art": "A small syringe beside a virus drawing."
+    },
+    {
+     "term": "Molecular clock",
+     "meaning": "The idea that neutral mutations build up at a roughly steady rate, so the number of differences between two beings' DNA shows how long ago they shared an ancestor.",
+     "example": "Sarich and Wilson used it in 1967 to estimate when humans and chimpanzees parted.",
+     "art": "A tree of animals with tick marks along each branch and a clock beside it."
+    },
+    {
+     "term": "Landrace",
+     "meaning": "A crop variety developed over many generations by farmers who chose and saved seed from plants with differences they valued.",
+     "example": "Pokkali of Kerala is a landrace of rice that grows in salty water.",
+     "art": "A farmer holding up rice panicles of different colours."
+    },
+    {
+     "term": "Off-type",
+     "meaning": "A plant that differs from the type of the variety in a seed field. A seed company pulls out off-types, and a seed keeper may save one.",
+     "example": "An odd tall plant with a purple stem in a field of green plants is an off-type.",
+     "art": "One tall purple-stemmed plant among rows of green ones."
+    },
+    {
+     "term": "Mutation breeding",
+     "meaning": "Treating seeds with radiation or chemicals to raise the number of mutations, growing them, and choosing any plants with a useful change.",
+     "example": "The Bhabha Atomic Research Centre in Mumbai has released dozens of crop varieties, many made this way.",
+     "art": "A tray of seeds under a lamp, then a field with one plant circled."
+    },
+    {
+     "term": "Radiation",
+     "meaning": "Energy that travels through space or matter, such as light, X-rays and gamma rays. Strong forms can damage DNA.",
+     "example": "A hospital keeps X-ray doses small.",
+     "art": "A lamp with rays passing through a seed."
+    },
+    {
+     "term": "Reference genome",
+     "meaning": "One agreed sequence that scientists compare others against. It is a convenience, and it is not the normal or the best sequence.",
+     "example": "A person's DNA differs from the reference at about 40 to 50 lakh places.",
+     "art": "Many slightly different DNA strips fanned out, with no one on top."
+    },
+    {
+     "term": "Genome",
+     "meaning": "One complete set of a living being's DNA.",
+     "example": "The human genome is about 300 crore base pairs.",
+     "art": "A long bar drawn as a rolled-up thread."
+    },
+    {
+     "term": "Nutrient",
+     "meaning": "A substance in food that a body uses to grow, to mend itself or to get energy.",
+     "example": "The nutrients in a bowl of dal and rice include proteins, starch and minerals.",
+     "art": "A bowl of dal and rice with small labels for protein, starch and minerals."
+    },
+    {
+     "term": "Fossil",
+     "meaning": "The remains or the print of a living being from long ago, kept in rock.",
+     "example": "A fossil of a shell may be millions of years old.",
+     "art": "A stone with the print of a shell in it."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A very small piece of something. A virus is a particle made of RNA or DNA in a coat of protein.",
+     "example": "Crores of virus particles can be made in one infected person.",
+     "art": "A tiny round shape with spikes."
+    },
+    {
+     "term": "Mineral",
+     "meaning": "A simple substance such as iron, zinc or phosphorus that the body needs in small amounts.",
+     "example": "Dal, milk and ragi give the body minerals such as phosphorus, which goes into every DNA strand.",
+     "art": "A bowl of ragi and groundnuts with small labels for iron, zinc and phosphorus."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "buy",
+   "value": [
+    {
+     "id": "b-paper-strips-mut",
+     "item": "A pack of plain A4 paper to cut into strips",
+     "kind": "material",
+     "why": "The Copy of a Copy Test and the checking challenge need many paper strips, about 14 for each day of the test. About Rs 80 to 150 for a ream.",
+     "url": "https://www.amazon.in/s?k=a4+paper+ream",
+     "used_in": [
+      "e1",
+      "ch1",
+      "a3"
+     ],
+     "plan": "Instead, use the back of old printed sheets or newspaper margins."
+    },
+    {
+     "id": "b-moong-mut",
+     "item": "200 grams of whole moong or methi seeds",
+     "kind": "food",
+     "why": "The odd-one-in-the-tray project needs 40 seeds, and the rest can be cooked. About Rs 20 to 40 from any grocery shop.",
+     "url": "https://www.amazon.in/s?k=whole+green+moong+dal",
+     "used_in": [
+      "p1"
+     ],
+     "plan": "Instead, use whole chana or methi seeds. They also sprout in two to four days."
+    },
+    {
+     "id": "b-rice-urad",
+     "item": "A small pack of white rice and whole black urad dal",
+     "kind": "food",
+     "why": "The two-cloths activity needs 20 white rice grains and 20 black urad grains. Most kitchens have both. About Rs 20 to 40 for small packs.",
+     "url": "https://www.amazon.in/s?k=whole+black+urad+dal",
+     "used_in": [
+      "a1"
+     ],
+     "plan": "Instead, use white and black beads, or two kinds of grain of different colours."
+    },
+    {
+     "id": "b-squared-paper",
+     "item": "A squared notebook or squared paper",
+     "kind": "material",
+     "why": "The dots activity is easiest on squared paper. About Rs 30 to 60.",
+     "url": "https://www.amazon.in/s?k=squared+notebook",
+     "used_in": [
+      "a2"
+     ],
+     "plan": "Instead, rule a grid of 10 by 10 squares on plain paper with a ruler."
+    },
+    {
+     "id": "b-timer-mut",
+     "item": "A kitchen timer or a stopwatch (optional)",
+     "kind": "tool",
+     "why": "The copying test needs exact times of 45 and 30 seconds. About Rs 100 to 250. A phone timer also works.",
+     "url": "https://www.amazon.in/s?k=kitchen+timer+digital",
+     "used_in": [
+      "e1",
+      "ch1",
+      "a1"
+     ],
+     "plan": "Instead, use a phone timer or a clock with a second hand."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A gene reading GAGGAG becomes GAGGTG at one place. What is the best name for this change?",
+     "opts": [
+      "A deletion",
+      "A substitution",
+      "An insertion"
+     ],
+     "a": 1,
+     "why": "One letter, an A, has been swapped for a T. A deletion would lose a letter and an insertion would add one.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which is the best meaning of the word mutation in science?",
+     "opts": [
+      "A change in a body that is always harmful",
+      "Damage to DNA that cells always repair",
+      "A lasting change in the order of DNA letters"
+     ],
+     "a": 2,
+     "why": "A mutation is any lasting change in the sequence. The word does not say whether the change is good or bad.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "DNA is copied very exactly, yet a few slips get through. What is a second, ordinary source of change?",
+     "opts": [
+      "Damage from chemistry and sunlight that is copied before it is repaired",
+      "A change that happens only when a person is ill",
+      "A change that a cell chooses to make when the cell needs one"
+     ],
+     "a": 0,
+     "why": "DNA is damaged thousands of times a day in every cell. Most damage is mended, and the little that is copied becomes a mutation.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Slips are more common in a stretch where one short pattern repeats many times. What is the best reason?",
+     "opts": [
+      "The pattern is made of a different kind of base",
+      "The enzyme cannot read short patterns",
+      "The strands can slide out of step with each other"
+     ],
+     "a": 2,
+     "why": "A repeated pattern lets the new strand and the old one pair in the wrong place, so a copy can gain or lose a repeat.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a cell mend a damaged base so well?",
+     "opts": [
+      "The other strand still holds the information to rebuild the stretch",
+      "The damaged strand can rebuild itself",
+      "The cell makes a fresh copy of the whole DNA first"
+     ],
+     "a": 0,
+     "why": "Each strand holds the information to rebuild the other. Repair enzymes cut out the damaged piece and fill the gap by reading the undamaged strand.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Both strands of DNA are cut at the same place. Which is one way a cell can repair this?",
+     "opts": [
+      "Use the RNA message as a guide",
+      "Use an identical sister copy nearby as a guide",
+      "Wait for the strands to join on their own"
+     ],
+     "a": 1,
+     "why": "A cell can copy across the gap from a matching stretch, or can simply join the two ends, which may lose or add a few letters.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A change from GCU to GCC leaves the protein the same. Why?",
+     "opts": [
+      "Both codons mean the same amino acid, alanine",
+      "The change was repaired before it was read",
+      "The change is in a part that is never read"
+     ],
+     "a": 0,
+     "why": "Codons that differ only in the third letter often mean the same amino acid, so many slips change nothing.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Most mutations in human DNA do nothing that anyone can notice. Which is one reason?",
+     "opts": [
+      "Most DNA is never copied",
+      "Cells remove every mutation within a day",
+      "Only 1 to 2 parts in 100 of DNA spells out proteins"
+     ],
+     "a": 2,
+     "why": "Most changes fall in stretches that do not spell out a protein, so they make no noticeable difference.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A mutation protects a child from malaria and gives another child a painful illness. What does this show?",
+     "opts": [
+      "Mutations always do harm in the end",
+      "It can depend on the copies a person has and where they live",
+      "A mutation can only help one person at a time"
+     ],
+     "a": 1,
+     "why": "Helpful and harmful are not fixed properties of a mutation. One changed copy protects against malaria, and two changed copies bring sickle cell disease.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Where there is no malaria, what does a person with one changed sickle cell copy gain from it?",
+     "opts": [
+      "Nothing in particular, because the protection works only against malaria",
+      "Protection against every illness",
+      "A stronger heart"
+     ],
+     "a": 0,
+     "why": "The change protects against malaria. Without malaria there is no protection to gain, and the change only matters for people with two changed copies, who need care.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Luria and Delbrück found that the number of survivors varied wildly from dish to dish. What did this show?",
+     "opts": [
+      "The virus made the bacteria change",
+      "Every dish started with different bacteria",
+      "The protecting changes arose by chance before the virus came"
+     ],
+     "a": 2,
+     "why": "If the virus had caused resistance, every dish would have given about the same number of survivors. The changes were already there, in some dishes and not others.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A seed keeper saves seed from an odd plant that stood through a flood. What is she doing?",
+     "opts": [
+      "Keeping a useful difference so that it can be sown again",
+      "Pulling out a mistake",
+      "Making a mutation happen on purpose"
+     ],
+     "a": 0,
+     "why": "Farmers have noticed and kept differences for thousands of years. The odd plant may carry a change that helps in a flood.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says a person with a genetic condition is a mistake of nature. What is the best reply?",
+     "opts": [
+      "Genetic conditions should never be talked about",
+      "No correct genome exists, and a condition is something a person has",
+      "People with a genetic condition never need any care"
+     ],
+     "a": 1,
+     "why": "Every person carries changes and none has a correct genome. Some conditions bring real hardship that deserves care, and the person is not a mistake.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "What does the social model of disability say?",
+     "opts": [
+      "Disability is always caused by a change in genes",
+      "A body difference never needs medical care",
+      "People are disabled mostly by a world built for one body"
+     ],
+     "a": 2,
+     "why": "The social model looks at barriers such as steps, schools without support and unkind words. Many people hold it together with the medical view that pain and illness deserve treatment.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which question about mutations do scientists still argue about?",
+     "opts": [
+      "Whether DNA can be damaged by sunlight",
+      "How much of the DNA difference between species is due to chance",
+      "Whether mutations can be inherited"
+     ],
+     "a": 1,
+     "why": "The argument is over how many changes are neutral and spread by chance and how many were favoured by selection, and the answer differs between species.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Changes, slips and repair (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks that you know what a mutation is, where changes come from, how cells repair DNA, and how to speak about people with care.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which is the smallest kind of change in DNA?",
+       "opts": [
+        "One base swapped for another",
+        "A whole chromosome copied",
+        "A gene moved to a new place"
+       ],
+       "a": 0,
+       "why": "A substitution swaps one base for another. Larger changes copy, flip or move whole stretches.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "Mutation means a change that is bad.",
+       "a": false,
+       "why": "False. The word means a lasting change in the order of letters. Most mutations do nothing noticeable, a few harm and a few help.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "Ultraviolet light from the ____ can damage the DNA of skin cells.",
+       "a": [
+        "Sun",
+        "sun"
+       ],
+       "why": "Strong sunlight can join two neighbouring T bases, so that the copying enzyme cannot read them.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each change to what it does.",
+       "pairs": [
+        [
+         "substitution",
+         "swaps one base for another"
+        ],
+        [
+         "deletion",
+         "loses one or more bases"
+        ],
+        [
+         "insertion",
+         "adds one or more bases"
+        ],
+        [
+         "duplication",
+         "copies a stretch twice"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each name says what happened to the letters. All four are kinds of mutation.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Why does having two strands make DNA easier to repair?",
+       "opts": [
+        "Two strands are stronger than one",
+        "Each strand holds the information to rebuild the other",
+        "Repair enzymes read the RNA instead"
+       ],
+       "a": 1,
+       "why": "A damaged stretch can be cut out and rebuilt by reading the undamaged partner strand.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put the steps of repairing one damaged base in order.",
+       "a": [
+        "An enzyme finds the damaged base",
+        "The damaged piece is cut out",
+        "A polymerase fills the gap by reading the other strand",
+        "Ligase seals the gap"
+       ],
+       "why": "The cell finds the damage, cuts it out, fills the gap using the partner strand and seals it.",
+       "outcome": 2
+      },
+      {
+       "t": "sort",
+       "p": "Sort each one by whether the mutation can be passed on to children.",
+       "cats": [
+        "Can be passed on",
+        "Stays in that body"
+       ],
+       "items": [
+        [
+         "a change in a cell that becomes an egg",
+         "Can be passed on"
+        ],
+        [
+         "a change in an adult's skin cell",
+         "Stays in that body"
+        ],
+        [
+         "a change in a sperm cell",
+         "Can be passed on"
+        ],
+        [
+         "a change in a liver cell",
+         "Stays in that body"
+        ],
+        [
+         "a change in a pollen grain that makes a seed",
+         "Can be passed on"
+        ]
+       ],
+       "a": "as given",
+       "why": "Only changes in the cells that form eggs, sperm, pollen or spores can be passed on.",
+       "outcome": 1
+      },
+      {
+       "t": "count",
+       "p": "Any two people differ at about 40 lakh places in about 300 crore. About 1 place in how many differs?",
+       "a": "750",
+       "why": "300 crore is 3,000,000,000, and 40 lakh is 4,000,000. 3,000,000,000 ÷ 4,000,000 = 750, so about 1 in 750.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "Why does the sickle cell change protect people in one place and bring hardship in another?",
+       "lines": 3,
+       "a": "One changed copy protects against malaria, so it helps where malaria is common. Two changed copies cause sickle cell disease, which needs care. Where there is no malaria, there is no protection to gain.",
+       "why": "A good answer names malaria, says that one copy protects and two copies bring the illness, and says that place matters.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw a ladder with one damaged rung. Show it being cut out and rebuilt by reading the other strand.",
+       "a": "A DNA ladder with one rung marked in red, a small enzyme snipping out a short piece of one strand, and a polymerase filling the gap by reading the opposite strand.",
+       "why": "The partner strand is the guide for the rebuilt stretch.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Which is a kind and accurate way to speak about someone?",
+       "opts": [
+        "A sickle cell case",
+        "A sickle cell person",
+        "A person with sickle cell disease"
+       ],
+       "a": 2,
+       "why": "A condition is something a person has, and not what a person is. People-first wording says the person first.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "A school has steps at the entrance, and a child who uses a wheelchair cannot enter. Two ways of seeing this.",
+       "views": [
+        {
+         "who": "The medical model",
+         "says": "The child's body works differently, and the response is to treat or help the body."
+        },
+        {
+         "who": "The social model",
+         "says": "The school was built for one kind of body, and the response is to change the building and the attitudes."
+        }
+       ],
+       "ask": "Which would you act on first? Can both be true together?",
+       "a": "Answers vary. A strong answer says that both can be true together: pain and illness need treatment, and barriers need removing.",
+       "why": "Many disabled people and families hold both views together. Neither view is marked right.",
+       "outcome": 6
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? The orange carrot, the seedless grape, hibiscus colours, a bruise.",
+       "a": "A bruise, because it is an injury and not an inherited difference. The other three began as mutations that people noticed and kept.",
+       "why": "The orange carrot, the seedless grape and the colours of hibiscus all began with inherited mutations. A bruise is not inherited.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "A mutation that helps a being in one place helps that being in every place.",
+       "a": false,
+       "why": "False. A change that helps in the mountains of Ladakh gives no advantage on the coast. Help depends on place and way of life.",
+       "outcome": 4
+      },
+      {
+       "t": "label",
+       "p": "Write the strip GAGGAG. Show one substitution, one deletion and one insertion on three copies, and label each.",
+       "a": "A swap such as GAGGTG, a deletion such as GAGAG, and an insertion such as GAGGAAG, each labelled.",
+       "why": "Each edit changes the order of the letters in a different way.",
+       "outcome": 0
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Chance, place and choices (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet asks you to weigh when a change matters, how place decides what helps, and how to speak about conditions with care.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which can matter more: one swapped letter in a key place, or a lakh of letters copied twice in a quiet place?",
+       "opts": [
+        "The lakh of letters always matters more",
+        "The single swap in a key place can matter more",
+        "Neither can matter at all"
+       ],
+       "a": 1,
+       "why": "The size of a change is not the same as its effect. A letter changed in the middle of an important gene can spoil a protein, and a doubled stretch in a quiet region may do nothing.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "A hospital covers the parts of the body that are not being X-rayed. Why?",
+       "opts": [
+        "To lower the DNA damage in cells that are not being examined",
+        "To make the picture clearer",
+        "To keep those parts warm"
+       ],
+       "a": 0,
+       "why": "X-rays can damage DNA. Hospitals keep doses small and protect other parts of the body.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "A mutation arises because the being needs it.",
+       "a": false,
+       "why": "False. Mutations arise without regard to need. Beings whose changes happen to suit the place leave more young.",
+       "outcome": 5
+      },
+      {
+       "t": "fill",
+       "p": "A reference genome is a ____ for comparing sequences, and not the normal human sequence.",
+       "a": [
+        "convenience",
+        "standard"
+       ],
+       "why": "A reference is one agreed sequence used for comparison. No sequence is the original or the best one.",
+       "outcome": 6
+      },
+      {
+       "t": "match",
+       "p": "Match each scientist to what they found.",
+       "pairs": [
+        [
+         "Barbara McClintock",
+         "jumping genes in maize"
+        ],
+        [
+         "Luria and Delbrück",
+         "changes arise before they are needed"
+        ],
+        [
+         "Hermann Muller",
+         "X-rays cause mutations"
+        ],
+        [
+         "Motoo Kimura",
+         "most changes that spread are neutral"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each added a piece to the story of how mutations arise and what happens to them.",
+       "outcome": 7
+      },
+      {
+       "t": "order",
+       "p": "Put these changes in order from the smallest to the largest.",
+       "a": [
+        "One base swapped",
+        "Three bases deleted in a row",
+        "A stretch of a thousand bases copied twice",
+        "A whole extra chromosome"
+       ],
+       "why": "Changes range from one letter to a whole chromosome, but size is not the same as effect.",
+       "outcome": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each by who picked the difference.",
+       "cats": [
+        "People picked it",
+        "Nature picked it"
+       ],
+       "items": [
+        [
+         "the orange carrot",
+         "People picked it"
+        ],
+        [
+         "the Tibetan altitude gene",
+         "Nature picked it"
+        ],
+        [
+         "a rice whose grains stay on the stalk",
+         "People picked it"
+        ],
+        [
+         "a bacterium that survives an antibiotic",
+         "Nature picked it"
+        ],
+        [
+         "the seedless grape",
+         "People picked it"
+        ]
+       ],
+       "a": "as given",
+       "why": "People keep plants with differences they value. In nature, the place sorts the beings.",
+       "outcome": 5
+      },
+      {
+       "t": "count",
+       "p": "A cell divides again and again, with each cell making two. How many cells are there after 10 rounds, from one cell?",
+       "a": "1024",
+       "why": "Each round doubles the number. 2 to the power 10 is 1,024.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Write two sentences about a person with a genetic condition. Use people-first wording and respect both the medical and the social views.",
+       "lines": 3,
+       "a": "A person with a genetic condition may need medical care, and the world also has barriers that should be removed. The person is a whole person, and the condition is one fact about their body.",
+       "why": "A good answer puts the person first, treats the condition as something a person has, and mentions both care and barriers.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw the two ways a cell can repair a cut through both strands.",
+       "a": "One picture with a matching ladder beside it used as a pattern to fill the gap. A second picture with the two ends pressed together and a small gap at the join.",
+       "why": "One way uses an identical copy as a guide, and the other joins the ends and may lose or add a few letters.",
+       "outcome": 2
+      },
+      {
+       "t": "perspective",
+       "p": "A seed company and a seed keeper look at one odd plant in a field of rice.",
+       "views": [
+        {
+         "who": "A seed company",
+         "says": "An off-type spoils the sameness that a farmer is paying for, so the plant is pulled out."
+        },
+        {
+         "who": "A seed keeper",
+         "says": "The odd plant may carry a gift for the next flood or pest, so the plant is saved."
+        }
+       ],
+       "ask": "Which would you be, and why? Could a village do both?",
+       "a": "Answers vary. A strong answer says that both have real reasons, and that a village could keep a uniform field for sale and a seed bank for the future.",
+       "why": "Both have reasons. Neither is marked right, and a village can do both in different places.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Where malaria is common, how does a child with one changed sickle cell copy differ from a child with none?",
+       "opts": [
+        "More likely to die of malaria",
+        "No different from a child with none",
+        "Less likely to die of malaria"
+       ],
+       "a": 2,
+       "why": "One changed copy protects against severe malaria. Two changed copies cause sickle cell disease.",
+       "outcome": 4
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? Ultraviolet light, tobacco smoke, X-rays, a drink of water.",
+       "a": "A drink of water, because the others are mutagens that raise the rate of mutation.",
+       "why": "Ultraviolet light, tobacco smoke and X-rays can all damage DNA. A drink of water does not.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "Scientists agree that cells can choose which mutation to make.",
+       "a": false,
+       "why": "False. Cells can raise or lower the overall rate of mutation, but no one has shown that a cell can pick a helpful change in advance.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "Why do scientists argue about the word random for mutations, and what do they agree on?",
+       "lines": 3,
+       "a": "They agree that need does not call up the right change. They argue about whether cells control when and where changes happen, and about the exceptions.",
+       "why": "A good answer says that the narrow claim is agreed and that the argument is about how much cells control the rate and place.",
+       "outcome": 7
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Fair tests and open questions (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "context": "This sheet asks you to check the Copy of a Copy Test, to design a test of your own, and to weigh questions that scientists still argue about.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "In the Copy of a Copy Test, why is each copy made from the one before and not from the first strip?",
+       "opts": [
+        "So that a slip, once made, is carried on, as in cells",
+        "Because the first strip would wear out",
+        "So that the child can copy faster"
+       ],
+       "a": 0,
+       "why": "In cells, each new DNA is copied from the DNA before. A slip that stays is copied faithfully along with everything else.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "A child's slips come from tired eyes, and a cell's from chemistry. What does this mean for the test?",
+       "opts": [
+        "The test shows nothing at all",
+        "The numbers are exactly a cell's numbers",
+        "The numbers show the pattern, and not a cell's real rates"
+       ],
+       "a": 2,
+       "why": "The paper test shows how slips pile up and how checking helps. A cell's slip rate is much lower and has different causes.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "Deleting three letters in a row from the middle of a gene keeps the reading of all later codons.",
+       "a": true,
+       "why": "True. A whole codon is lost, but the groups of three after it stay the same, so the rest of the protein is nearly whole.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "A person with one changed copy of the sickle cell gene is usually ____.",
+       "a": [
+        "well",
+        "healthy"
+       ],
+       "why": "A person with one changed copy is usually well. A person with two changed copies has sickle cell disease.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "Design a test to find out if an odd rice plant arose from a mutation or a stray seed.",
+       "lines": 3,
+       "a": "Save the seed from the odd plant and sow the seed next year beside ordinary rice. If the difference comes back in the next generation, it is inherited. A laboratory could read the DNA to find a change, or compare it with neighbouring varieties.",
+       "why": "A good answer includes growing the seed for another generation and a comparison plant.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put these discoveries in order from the earliest to the latest.",
+       "a": [
+        "De Vries names mutations",
+        "Muller shows X-rays cause mutations",
+        "Luria and Delbrück show changes arise before need",
+        "Lindahl shows DNA is damaged thousands of times a day"
+       ],
+       "why": "These happened in 1901, 1927, 1943 and the 1970s.",
+       "outcome": 7
+      },
+      {
+       "t": "match",
+       "p": "Match each term to its meaning.",
+       "pairs": [
+        [
+         "medical model",
+         "looks at the body's difference and how to treat it"
+        ],
+        [
+         "social model",
+         "looks at barriers in the world around"
+        ],
+        [
+         "people-first wording",
+         "puts the person before the condition"
+        ],
+        [
+         "reference genome",
+         "one agreed sequence used for comparing others"
+        ]
+       ],
+       "a": "as given",
+       "why": "These words help us speak carefully about people and about DNA.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "Which question about mutations is still open?",
+       "opts": [
+        "Whether mutations can be inherited",
+        "Whether cells influence where mutations happen beyond raising or lowering the rate",
+        "Whether DNA is damaged every day"
+       ],
+       "a": 1,
+       "why": "Scientists agree that cells can change the overall rate. Whether they also influence where mutations fall is argued.",
+       "outcome": 7
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? Substitution, deletion, insertion, repair.",
+       "a": "Repair, because the others are kinds of mutation and repair is the work of mending DNA.",
+       "why": "A substitution, a deletion and an insertion are all changes in the sequence. Repair is what enzymes do to mend damage.",
+       "outcome": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each change by whether it helps in the place named.",
+       "cats": [
+        "Helps there",
+        "Does not help there"
+       ],
+       "items": [
+        [
+         "the sickle cell change where malaria is common",
+         "Helps there"
+        ],
+        [
+         "the sickle cell change where there is no malaria",
+         "Does not help there"
+        ],
+        [
+         "a flood-tolerant rice in a flooded field",
+         "Helps there"
+        ],
+        [
+         "a flood-tolerant rice in a dry field",
+         "Does not help there"
+        ],
+        [
+         "a thin-air gene in Ladakh",
+         "Helps there"
+        ]
+       ],
+       "a": "as given",
+       "why": "Help depends on place. The same change can do good in one place and nothing in another.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "A cell has about 10,000 DNA injuries a day, and repair mends 99.99 in 100. How many are left unmended each day?",
+       "a": "1",
+       "why": "0.01 per cent of 10,000 is 1. So about one injury a day is left, on average.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "Why is mistake a hard word to use for a change in DNA?",
+       "lines": 3,
+       "a": "A mistake needs a right version to compare with, and there is no correct human genome. Every person carries changes. The same change can help in one place and harm in another.",
+       "why": "A good answer says that there is no single correct version and that help and harm depend on place.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw a chain of four strips, each copied from the one before, with one slip that is carried forward.",
+       "a": "Four strips in a row. A letter is changed on the second strip, circled in red, and the same changed letter is shown on the third and fourth strips.",
+       "why": "Each copy is made from the one before, so a slip is carried forward.",
+       "outcome": 0
+      },
+      {
+       "t": "perspective",
+       "p": "Two views on the causes of cancer.",
+       "views": [
+        {
+         "who": "Cristian Tomasetti and Bert Vogelstein, in 2015",
+         "says": "Tissues whose stem cells divide more often get more cancers, so a large share of cancer mutations are plain copying slips."
+        },
+        {
+         "who": "Researchers such as Yusuf Hannun and Song Wu, in 2016",
+         "says": "Cancer rates differ between countries and change when people move, so outside causes such as tobacco, sunlight and infections account for most of the risk."
+        }
+       ],
+       "ask": "Which fact would you want to see before you decided? Does either view say prevention is pointless?",
+       "a": "Answers vary. A strong answer says that both sides accept that chance and outside causes each play a part, and that prevention such as avoiding tobacco still matters.",
+       "why": "Scientists agree that chance and outside causes both matter. They disagree about the shares. Neither view is marked right.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Which sentence about gene editing is best supported?",
+       "opts": [
+        "Inherited editing has been approved everywhere",
+        "Editing is only used on plants",
+        "Editing body cells to treat illness is accepted. Inherited editing is not yet"
+       ],
+       "a": 2,
+       "why": "Scientific academies say that editing body cells to treat illness may go ahead with care. Inherited editing should wait until it is far safer and societies have agreed.",
+       "outcome": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Hugo de Vries 1901 and the Latin root of 'mutation'",
+    "Copying slip rates: about one in a lakh, about one in a hundred crore after checking and repair, and 'a few letters at most' per cell division",
+    "Lindahl's estimate of more than ten thousand injuries per cell per day, and the 2015 Nobel Prize to Lindahl, Sancar and Modrich with Sancar's birthplace",
+    "Excision of about thirty bases, and the light-using repair enzyme being absent in humans",
+    "Doudna and Charpentier 2012, the first gene-editing medicine approved in 2023 for sickle cell disease, and Mary-Claire King's 1990 result",
+    "About 40 to 70 new inherited changes in each baby, and hundreds to thousands of differences between an adult's body cells",
+    "Protein-coding share of 1 to 2 parts in 100, and 40 to 50 lakh differences between any person and the reference",
+    "Kimura 1968 and Ohta 1973, and the views attributed to Ernst Mayr, Andrew Kern and Matthew Hahn",
+    "Sickle cell: the A to T change, Ingram 1956, Allison 1954, Pauling 1949, distribution in central India and the Nilgiris, the 2023 national mission",
+    "Thalassaemia carriers at about 3 to 4 in 100 in India",
+    "Mike Oliver 1983 and the 1970s British origins of the social model, and that the wording on Deaf communities and Indian Sign Language is respectful and accurate",
+    "p53 and about twenty copies of its gene in elephants (2015), and that gutka and chewing tobacco are a leading cause of mouth cancer in India",
+    "Tomasetti and Vogelstein 2015, and the reply by Wu, Hannun and others in 2016",
+    "EPAS1 in Tibetan and Sherpa people, the rice grain-holding gene, and lactase persistence",
+    "Luria and Delbrück 1943, Esther Lederberg's velvet stamping 1952",
+    "Cairns 1988, the views attributed to Susan Rosenberg and James Shapiro, and Monroe and others 2022 with its critics",
+    "Ohno 1970 and the copying of a colour sensor gene in an ancestor of apes and some monkeys",
+    "McClintock's 1951 presentation, 1983 Nobel Prize, 'nearly half' of human DNA from mobile elements, and the jumping gene in Mendel's wrinkled pea",
+    "RNA virus slip rates, the checking enzyme of coronaviruses, yearly influenza vaccine redesign, INSACOG since 2020",
+    "Zuckerkandl and Pauling 1962, Sarich and Wilson 1967 and their estimate of about 50 lakh years",
+    "Richharia's collection, often put at about 19,000 rice varieties (counts differ), Debal Deb's seed keeping in Odisha, FR13A and the 2006 flood gene, and the descriptions of Kattuyanam, Pokkali and Kalanamak",
+    "Muller 1927, Stadler 1928, BARC releasing dozens of crop varieties (79 in all crops by 2026, not all by mutation), Sharbati Sonora 1967",
+    "He Jiankui 2018, India's rules on embryo editing, the joint statements of academies, and the views attributed to Tom Shakespeare and Rosemarie Garland-Thomson",
+    "Reference genome history, the 2023 pangenome from 47 people, GenomeIndia's ten thousand genomes",
+    "Auerbach and Robson, Bruce Ames's test, James Cleaver 1968",
+    "Down syndrome wording, bread wheat's six chromosome sets",
+    "Dhammapada 277, Tattvartha Sutra 5.29 or 5.30, and Darwin's final sentence",
+    "Koraput's rice diversity and the practice of removing off-types from certified seed plots",
+    "'About four hundred crore years' for the age of life's chain of copies"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The investigation was planned on paper and has not been tried. It is a paper model and the steps must say so: it shows how slips pile up along a chain of copies and what checking does, and does not show real DNA. Wording was checked against the group's risks. Mutations are not presented as frightening. The word 'defect' is not used. No person or condition is called a mistake, and the cards on illness and editing give the disability-rights view beside the medical one. Eugenics is named once, as a harm, with no detail. No family shape is assumed, and 'birth parent' is used only where inheritance of DNA is the point. Nothing suggests ranking people. No home activity uses radiation, strong sunlight or chemicals. Later parts must keep jokes, quiz items and 'spot it' activities away from any person's looks, body or condition. Review 12 Dec 2026: Seed Keepers' Year simulated (always ends in 8 years; a mixed field covering all four weathers never goes hungry, so the great-harvest mark was raised to 28 points); story child no longer hired; keys re-spread."
+  }
+ ]
+}

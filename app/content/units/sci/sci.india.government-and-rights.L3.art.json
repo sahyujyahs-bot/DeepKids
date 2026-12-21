@@ -7,6 +7,22 @@
   "src": "media/img/sci.india.government-and-rights.L3/expl.1.webp",
   "credit": "Sohel Patel, CC0, via Wikimedia Commons"
  },
+ "expl.10": {
+  "src": "media/img/sci.india.government-and-rights.L3/expl.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.11": {
+  "src": "media/img/sci.india.government-and-rights.L3/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.12": {
+  "src": "media/img/sci.india.government-and-rights.L3/expl.12.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "expl.14": {
+  "src": "media/img/sci.india.government-and-rights.L3/expl.14.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.2": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.2.webp",
   "credit": "McKay Savage from London, UK, CC BY 2.0, via Wikimedia Commons"
@@ -33,6 +49,10 @@
  },
  "expl.8": {
   "src": "media/img/sci.india.government-and-rights.L3/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.india.government-and-rights.L3/expl.9.webp",
   "drawn": true
  },
  "flow.a1": {
@@ -78,6 +98,10 @@
  "intro": {
   "src": "media/img/sci.india.government-and-rights.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.india.government-and-rights.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.india.government-and-rights.L3/setup.a1.0.webp",
@@ -235,8 +259,20 @@
   "src": "media/img/sci.india.government-and-rights.L3/term.16.webp",
   "drawn": true
  },
+ "term.17": {
+  "src": "media/img/sci.india.government-and-rights.L3/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.18": {
+  "src": "media/img/sci.india.government-and-rights.L3/term.18.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.2": {
   "src": "media/img/sci.india.government-and-rights.L3/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.india.government-and-rights.L3/term.20.webp",
   "drawn": true
  },
  "term.3": {

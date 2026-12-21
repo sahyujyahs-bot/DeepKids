@@ -1,0 +1,90 @@
+{
+ "unit": "sci.motion.physics-of-sport.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Tricky round: shuffle the tricky pile and play it once more in the same way. This time a wrong answer sets the card aside for good. The round ends when the tricky pile is empty."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Suppose all of a runner's weight is pressing on one shoe. If the grip number between the shoe and the track is 0.9, the most the ground can push is 0.9 times her weight. That gives the greatest speeding up of about 0.9 times 9.8, which is about 8.8 metres per second each second. If the shoe is on a wet track and the grip number is 0.5, the limit is about 4.9. A runner who wants to speed up by 4 each second needs a grip number of at least about 0.4. Spikes dig into the track and raise the grip. In 1984 CE at the Los Angeles Olympic Games, P. T. Usha, from Payyoli in Kerala, was fourth in the 400 metres hurdles by one hundredth of a second. Dutee Chand, from Odisha, has held national records in the 100 metres. Earlier lessons showed how friction works."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Galileo reported in his Two New Sciences of 1638 CE that a ball rolled off a table follows a parabola, and his notebooks from about 1608 CE show measurements of balls rolled down a ramp and off a table."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1984 CE, Uwe Hohn of East Germany threw 104.80 metres. In 1986 CE, the men's javelin was redesigned with its balance point moved forward, so that it tips down sooner and lands shorter. The record for the new javelin is 98.48 metres, set by Jan Zelezny in 1996 CE."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Aristotle, in the 300s BCE, taught that a thrown object travels in a straight line until its push runs out, and then falls straight down. It looked right, because a thrown stone seems to hang and then drop. In the 1500s CE, the cannon-maker's mathematician Niccolo Tartaglia drew the path as a straight line, a curve and a straight drop, and told gunners that 45 degrees gave the greatest range. In 1638 CE, Galileo Galilei argued in Two New Sciences that the two movements, forward and downward, do not disturb each other. So a thrown object follows one smooth curve. He tested it by rolling balls off a table and measuring where they landed. Later, with air in the picture, gunners and sports scientists found that real paths are shorter and steeper at the end than Galileo's curve. For sport, the best angle is found for each thrower by measuring, and the sum gives the reason."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Put the board on newspaper. Dust a spoonful of plain flour over the board and spread it with your finger. Put the chappal on it and lift slowly. Do three runs and write the middle lift. Wipe up all the powder."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "A corridor, a park or a flat open terrace well away from its edge works. Keep people and other animals out of the throwing area. If you have no clear space of about 10 metres, use the water-stream backup in the last step."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Good spinners turn the ball at about 20 to 30 turns each second. In the air, the spin bends the path a little, which batters call drift. When the ball lands, its spinning face grips the pitch. The grip acts sideways on the ball and changes its direction. That is turn. A rough, dry pitch gives more grip. A wet or very smooth one gives less. India has a long line of spin bowlers. Bishan Singh Bedi, Erapalli Prasanna and B. S. Chandrasekhar, from Amritsar and Bengaluru, bowled in the 1960s and 1970s, and Chandrasekhar did so with a right arm weakened by polio in childhood. Poonam Yadav, Rajeshwari Gayakwad and Deepti Sharma bowl for India's women. The 'carrom ball' is a delivery named after the finger flick of a carrom player."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why did the paper ball land only five metres away?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "It was too light for the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A runner at 6 metres per second on a surface with grip number 0.8 can go round a bend of radius about 4.6 metres. If she slows to 3 metres per second, the tightest bend is about 1.15 metres. A small drop in speed makes a big difference in how tightly she can turn. This is why a player slows before a sharp cut. In kho-kho, a chaser may not turn back once she is running towards a pole. She can change direction by running round one of the two poles at the ends of the lane. The pole helps her swing round, which her feet alone could not do at speed. In January 2025 CE, India's men and women both won the first Kho Kho World Cup, held in Delhi. A footballer's studs dig into grass and give extra sideways grip."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Watch a kho-kho match or a video. Find the two poles at the ends of the central lane and see how a chaser runs round one to change direction."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A sum says that a ball thrown at 45 degrees goes farthest, yet javelin throwers release much lower. A cricket ball can curve in the air before it bounces, and then turn again after it lands. Runners, kho-kho players and carrom players all depend on grip, and carrom players want less of it. In this lesson you test the best angle for a throw yourself. You take apart the three ways a cricket ball bends. Then you follow grip from a sprinter's shoe to a carrom board and a kite string. Along the way you meet the women and men from many Indian sports who found the best answers with their bodies."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A ball released from a hand 2 metres above the ground at 12 metres per second has the best angle of about 42 degrees. The extra height gives the ball more time to travel before it lands, and a flatter throw uses that time well. Real bodies lower the angle more. A thrower can push harder at a low angle than at a steep angle, because the arm and the legs are better placed for a low push. So javelin throwers usually release at about 30 to 40 degrees, and shot-putters at about 35 to 40 degrees. In kicking sports, a long goal kick in football or a long hit in hockey also tends to leave at a lower angle than 45 degrees. In India, Annu Rani of Uttar Pradesh won the javelin gold at the Asian Games in 2022 CE with a throw of about 63 metres. Neeraj Chopra's throws have passed 89 metres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Bowlers have said for a long time that an overcast, humid day helps the ball to swing. Some scientists have looked for a reason, and have not found a clear one. Rabindra Mehta, a fluid scientist who worked for NASA, wrote in 2005 CE that the effect of the weather was not clear. The state of the ball and the way it is bowled seemed to matter more. Reverse swing is another puzzle. An old, rough ball bowled very fast can swing in the opposite direction to the one a new ball would take. The Pakistani bowler Sarfraz Nawaz is often credited as an early user of it in the 1970s. Imran Khan, Wasim Akram and Waqar Younis made it famous. Among women, Jhulan Goswami, from West Bengal, took more than 250 wickets in one-day internationals."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.2",
+   "value": "Rabindra Mehta, 'An overview of cricket ball swing', Sports Engineering, 2005"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Suppose the wind lifts the kite with a force of 2 newtons and pushes it along with a force of 1.5 newtons. The kite weighs 0.5 newtons. For the kite to stay still, the string must pull back along the ground with 1.5 newtons, and pull down with 1.5 newtons, since 2 minus 0.5 is 1.5. The string is then at 45 degrees. Its pull is about 2.1 newtons, which is about the weight of a large mug. A stronger wind pulls harder, and a flier feels it in the hand. Kite flying is a joy in Gujarat at Uttarayan on Makar Sankranti, and in Delhi on 15 August. Use only plain cotton thread. Never use glass-coated or nylon manja, which cuts birds and people. India's National Green Tribunal banned nylon and synthetic manja in 2017 CE. Fly away from roads, power lines and roof edges."
+  }
+ ]
+}

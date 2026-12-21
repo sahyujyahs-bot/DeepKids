@@ -28,3 +28,9 @@ Idea: do not copy them. Link out as "Also try" next to our own units, give our o
 
 ## Also try links and "From around the web" card: parked (founder, Dec 2026)
 Built and tested but switched off: `"on": false` in `app/content/web_picks.json` (set it to true and run `python3 app/build/combined/build.py` to show them). Only 5 NASA Space Place pages so far. Next: finders for about 150 good pages (Indian sources first), then turn on.
+
+## Arduino (asked for after the usage reset)
+- Nothing on Arduino exists yet (no unit, stream or lens mentions it; about 20 units cover electric circuits).
+- Write a unit on microcontrollers and a Streams set of small hardware projects (blinking light, buzzer, a button), for ages 8 to 10.
+- Ask the founder first: which model, how many helpers, rough cost (helpers never use Opus).
+- Also decide: should a misspelled item name ("Audrino") still match? No spelling matching exists today.

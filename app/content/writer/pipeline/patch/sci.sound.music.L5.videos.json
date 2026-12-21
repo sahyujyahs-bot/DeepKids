@@ -1,0 +1,41 @@
+{
+ "unit": "sci.sound.music.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How sound is produced? Experiment: swinging ruler - explained simply and clearly",
+    "channel": "Digital Physics",
+    "youtube": "PYEsHvezfRY",
+    "mins": 2,
+    "why": "To see that a ruler vibrating faster gives a higher note, in a swinging-ruler test.",
+    "check": "Found by search: \"How sound is produced? Experiment: swinging ruler - explained simply and clearly\" by Digital Physics, 2 minutes, 26 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How to Count Teentaal (16 Beat Indian Rhythm Cycle)",
+    "channel": "Rhythm Made Easy (Sandeep Das)",
+    "youtube": "8_BVZdJN78E",
+    "mins": 3,
+    "why": "To hear how a 16-beat Indian rhythm cycle is counted, the pattern that tabla and many songs are built on.",
+    "check": "Found by search: \"How to Count Teentaal (16 Beat Indian Rhythm Cycle)\" by Rhythm Made Easy (Sandeep Das), 3 minutes, 6 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Science of Sound: Consonance & Dissonance",
+    "channel": "Minnesota Orchestra",
+    "youtube": "7Kk9g3xbMCY",
+    "mins": 3,
+    "why": "To hear why some pairs of notes sound smooth together and others rub against each other.",
+    "check": "Found by search: \"Science of Sound: Consonance & Dissonance\" by Minnesota Orchestra, 2 minutes, 32 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

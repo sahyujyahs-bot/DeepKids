@@ -1,0 +1,144 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "A forecast for 10 days ahead means thousands of short jumps ahead. A small mistake at the start is carried through all of them."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.3.parent",
+   "value": "The answer is 4, since the box is 2 times as long and 2 times as wide. Smaller boxes also need shorter jumps, so the work grows by more than 4 times."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.p",
+   "value": "A forecast for 8 days ahead needs thousands of short jumps. What does that mean for a tiny error at the start?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.p",
+   "value": "Why does a model need thousands of short jumps to forecast ten days ahead?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Could anyone work out tomorrow's weather by sums alone? About a hundred years ago, one scientist tried it by hand. In 1904 CE the Norwegian scientist Vilhelm Bjerknes said that forecasting was a problem of physics: know the air now, and calculate it forward. In 1922 CE the English scientist Lewis Fry Richardson published a try. He worked out, by hand, how the air over Europe would change in 6 hours. It took him weeks. His answer was far off. It said the pressure would rise sharply, and in fact it hardly changed. The mistake did not come from his method. It came from the readings he began with, which did not fit together. His idea was right, and the first working computer forecast came in 1950 CE."
+  },
+  {
+   "op": "set",
+   "path": "outcomes",
+   "value": [
+    "You will find out which four numbers describe the air at any place, and why forecasters take them at one moment.",
+    "You will be able to name the main ways the air is measured: stations, weather balloons, satellites and radar.",
+    "You will be able to explain how a weather model, a computer program, cuts the sky into boxes and works out the next days.",
+    "You will be able to say why even a perfect model goes wrong after about two weeks. Tiny differences at the start grow, and this is called chaos.",
+    "You will find out what an ensemble is. It is a set of many forecasts started a little differently, and it shows how sure to be.",
+    "You will be able to say how a chance forecast, such as 70 out of 100, is judged. We count over many days, not one day.",
+    "You will find out why the weather of a whole season can be forecast better than the weather of one day."
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "explanations.7.examples",
+   "after": -1,
+   "item": "Richardson also pictured a hall with 64,000 people, each working out one box, so the sums could keep up with the weather."
+  },
+  {
+   "op": "insert",
+   "list": "quiz",
+   "after": "end",
+   "item": {
+    "t": "mcq",
+    "p": "Humidity is one of the four numbers that describe the air. What does it tell you?",
+    "opts": [
+     "How hard the air above pushes on the ground",
+     "How much water vapour is in the air",
+     "How fast the air is moving",
+     "How hot or cold the air is"
+    ],
+    "a": 1,
+    "why": "Humidity is the amount of water vapour, the invisible gas form of water, in the air. Pressure, wind and temperature are the other three numbers.",
+    "outcome": 0
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

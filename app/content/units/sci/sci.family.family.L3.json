@@ -96,7 +96,8 @@
     "A child who was adopted as a baby: the parents are the child's parents, just as much as anyone's."
    ],
    "perspectives": [],
-   "art": "Four small pictures of different families: a big joint family, a mother and daughter, two grandparents with a grandson, and a couple with an adopted baby."
+   "art": "Four small pictures of different families: a big joint family, a mother and daughter, two grandparents with a grandson, and a couple with an adopted baby.",
+   "tier": "req"
   },
   {
    "concept": "How relatives are related",
@@ -116,7 +117,8 @@
      "explanation": "Using computer models of how people have moved and had children over thousands of years, they estimated that the most recent person who is an ancestor of every human alive today may have lived only a few thousand years ago. A few thousand years further back, every person alive was either an ancestor of everyone living now or of no one. Family trees must join, which is accepted, but the exact dates are uncertain because they depend on how much people moved and mixed."
     }
    ],
-   "art": "A family tree with Tamil and English names under each face: Amma, Appa, Mama, Athai, Paati, Thatha."
+   "art": "A family tree with Tamil and English names under each face: Amma, Appa, Mama, Athai, Paati, Thatha.",
+   "tier": "req"
   },
   {
    "concept": "Home work is work",
@@ -135,7 +137,8 @@
      "explanation": "In her book If Women Counted (1988), Waring showed that the way countries measure their economy leaves out unpaid work done at home, such as cooking, cleaning, caring for children and elders, and fetching water, most of which is done by women. So the work that keeps families alive appears to be worth nothing. Her work helped persuade countries to run time-use surveys, and India's first national Time Use Survey (2019) found women spending about five hours a day on this work and men about one and a half."
     }
    ],
-   "art": "A bar chart drawn on a kitchen wall: a tall bar for women's minutes of home work and a short bar for men's."
+   "art": "A bar chart drawn on a kitchen wall: a tall bar for women's minutes of home work and a short bar for men's.",
+   "tier": "rec"
   },
   {
    "concept": "What parents and guardians must give a child",
@@ -149,7 +152,8 @@
     "Listening when a child says they are scared."
    ],
    "perspectives": [],
-   "art": "A mother holding a girl's hand at a vaccination counter, with a school bag on the girl's back."
+   "art": "A mother holding a girl's hand at a vaccination counter, with a school bag on the girl's back.",
+   "tier": "req"
   },
   {
    "concept": "Girls and women, then and now",
@@ -163,7 +167,8 @@
     "A daughter now has the same right as a son to go to school, by law."
    ],
    "perspectives": [],
-   "art": "Savitribai Phule walking to school with a cloth bag, and a group of girls waiting for her at the door."
+   "art": "Savitribai Phule walking to school with a cloth bag, and a group of girls waiting for her at the door.",
+   "tier": "rec"
   },
   {
    "concept": "How animal families raise their young",
@@ -177,7 +182,8 @@
     "Elephants: a herd of related females, led by an older female, looks after the calves together."
    ],
    "perspectives": [],
-   "art": "A row of animal families: two crows feeding chicks in a nest, a penguin father with an egg on his feet, a mugger crocodile with babies in her mouth, and jungle babblers feeding a chick together."
+   "art": "A row of animal families: two crows feeding chicks in a nest, a penguin father with an egg on his feet, a mugger crocodile with babies in her mouth, and jungle babblers feeding a chick together.",
+   "tier": "rec"
   },
   {
    "concept": "Why human children need so many helpers",
@@ -202,7 +208,8 @@
      "explanation": "A baby needs one main carer, usually the mother, above all others. Later studies found that most babies attach to several people."
     }
    ],
-   "art": "A baby being passed from a mother to a grandmother while an older sister holds out a toy."
+   "art": "A baby being passed from a mother to a grandmother while an older sister holds out a toy.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -312,7 +319,7 @@
   "art": [
    "A girl in a Mysuru flat writing in a notebook while looking at a kitchen clock, as her grandmother draws a rangoli at the door.",
    "A grandmother and a girl sitting on a mat at night, the grandmother telling a story about her village school.",
-   "A pictograph of clocks on a sheet of paper stuck to a fridge door, with one long row and two short rows.",
+   "A pictograph of clocks on a sheet of paper stuck to a fridge door with a magnet. One long row of small clock drawings and two short rows beneath it. Kitchen wall behind.",
    "A grandmother standing beside a father at a stove, showing him how to stir ragi flour with a wooden stick."
   ]
  },
@@ -650,7 +657,8 @@
      "caption": "3. Draw one clock for every 15 minutes of work."
     }
    ],
-   "problem": "Every family needs hours of cooking, washing and caring each day. Most of that work is never paid, so people hardly notice it. You will time every home job in one evening. Then you will see how much work it is, and who does it."
+   "problem": "Every family needs hours of cooking, washing and caring each day. Most of that work is never paid, so people hardly notice it. You will time every home job in one evening. Then you will see how much work it is, and who does it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Work Count: who keeps our home running in one evening?\": notebook and a pencil, wall clock, sheet of paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -765,7 +773,8 @@
      "caption": "3. Fold them with two people, then three, and time each try."
     }
    ],
-   "problem": "Jobs at home get done faster when people share them. But is it exactly twice as fast with two people? You will fold the same pile of clothes alone, with two people and with three, and time each try."
+   "problem": "Jobs at home get done faster when people share them. But is it exactly twice as fast with two people? You will fold the same pile of clothes alone, with two people and with three, and time each try.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Many Hands: do two people fold clothes twice as fast?\": 20 dry clothes from the washing, phone stopwatch or a wall clock with a second hand, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -838,7 +847,8 @@
      "caption": "2. Count how many people English calls uncle."
     }
    ],
-   "problem": "In English, the word uncle is used for four different relatives. Many Indian languages have a separate word for each one. You will write the words in your home language and in English, and compare them."
+   "problem": "In English, the word uncle is used for four different relatives. Many Indian languages have a separate word for each one. You will write the words in your home language and in English, and compare them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"One Word, Four Uncles: the relation words in your home language\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -915,7 +925,8 @@
      "art": "A finished family tree with names, relation words and two colours for the mother's and father's sides.",
      "caption": "2. Write the names and colour each side."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Tree: three generations\": large sheet of paper or newspaper, pencils and coloured pencils, old family photos. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -981,7 +992,8 @@
      "caption": "2. Measure each hand span and write one job inside."
     }
    ],
-   "problem": "Every person in a family does jobs with their hands. You will trace each person's hand on one sheet. Then you will write one job that hand does for the family."
+   "problem": "Every person in a family does jobs with their hands. You will trace each person's hand on one sheet. Then you will write one job that hand does for the family.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Family Handprints: what each pair of hands does\": large sheet of paper, pencil and coloured pencils, ruler or a tailor's tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1038,7 +1050,8 @@
      "art": "The grandmother dropping seeds one by one into the katoris while the girl watches.",
      "caption": "2. Learn the game from the elder and play it together."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Games Our Grandparents Played\": whatever the game needs:. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1092,7 +1105,8 @@
      "caption": "2. Give the card to the person."
     }
    ],
-   "how": "e1"
+   "how": "e1",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Thank-You Card for the Hidden Work\": sheet of paper or card folded in half, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1148,7 +1162,8 @@
      "art": "A table with rows for a grandmother, a mother and a girl, and the class each one reached.",
      "caption": "2. Put the answers in a table, oldest first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Then and Now: how far did each woman in the family study?\": notebook and a pencil, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1250,7 +1265,8 @@
      "art": "Two pictographs of clocks side by side on a fridge, the second with more even rows.",
      "caption": "2. On day 7, count again and compare the pictographs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Family Job Wheel: share the home work for a week\": two circles of cardboard from an old box, split pin, sketch pens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1316,7 +1332,8 @@
      "art": "A family in a small kitchen, a grown-up at the stove, a girl mixing curd rice and a toddler counting plates.",
      "caption": "2. Make the dinner together and time it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Dinner Everyone Helps Make\": paper and a pencil, food your family usually eats. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1381,7 +1398,8 @@
      "art": "A cardboard tray with a cloth lining, a ring to hold the tumbler and two handles.",
      "caption": "2. Build a tray that stops the slide and the tip, and test it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Steady Tray for Shaky Hands\": shoebox lid or a piece of cardboard, old cloth or a rubber mat, steel tumbler and water, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1,0 +1,3 @@
+{"unit": "sci.sound.adding-waves.L5", "ops": [
+{"op": "insert", "list": "videos", "after": "end", "item": {"title": "Why Overlapping Sound Waves Create Beats", "channel": "MagiAcademyMedia", "mins": 3, "youtube": "RjX4xm1inZQ", "why": "To hear how two nearly equal tones make a wobbling loudness, because their waves add and cancel in turn."}}
+], "dropped": [], "leftover": []}

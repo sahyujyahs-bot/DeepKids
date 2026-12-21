@@ -1,0 +1,720 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Wavelength",
+     "meaning": "The distance from the top of one light wave to the top of the next, which sets the colour.",
+     "example": "Blue light has a shorter wavelength than green light, and green is shorter than red.",
+     "art": "A simple drawing for: Blue light has a shorter wavelength than green light, and green is shorter than red."
+    },
+    {
+     "term": "Energy",
+     "meaning": "What lets things move, heat up, glow or change, which science counts with working rules and has no final definition for.",
+     "example": "A bit of blue light carries more energy than a bit of green light.",
+     "art": "A simple drawing for: A bit of blue light carries more energy than a bit of green light."
+    },
+    {
+     "term": "Ultraviolet",
+     "meaning": "Light a little shorter than violet, which our eyes cannot see.",
+     "example": "Sunlight has ultraviolet in it, and washing powders use it to make white cloth look whiter.",
+     "art": "A simple drawing for: Sunlight has ultraviolet in it, and washing powders use it to make white cloth look whiter."
+    },
+    {
+     "term": "Fluorescence",
+     "meaning": "Light given out by a substance while light of a shorter wavelength shines on it, which stops almost at once when the lighting stops.",
+     "example": "A yellow highlighter glows green under blue light and goes dark the moment the blue light is off.",
+     "art": "A simple drawing for: A yellow highlighter glows green under blue light and goes dark the moment the blue light is off."
+    },
+    {
+     "term": "Molecule",
+     "meaning": "A group of atoms joined together, too small to see.",
+     "example": "Ink on a highlighter is made of molecules that take in blue light.",
+     "art": "A simple drawing for: Ink on a highlighter is made of molecules that take in blue light."
+    },
+    {
+     "term": "Stokes shift",
+     "meaning": "The rule that a fluorescent glow always has a longer wavelength than the light that feeds it.",
+     "example": "Blue light can feed a green glow, and red light cannot feed a blue one.",
+     "art": "A simple drawing for: Blue light can feed a green glow, and red light cannot feed a blue one."
+    },
+    {
+     "term": "Phosphorescence",
+     "meaning": "A glow that is stored and let out slowly, so it keeps shining for seconds to hours after the lamp goes off.",
+     "example": "A glow star on a ceiling shines for a long time after the room light is switched off.",
+     "art": "A simple drawing for: A glow star on a ceiling shines for a long time after the room light is switched off."
+    },
+    {
+     "term": "Bioluminescence",
+     "meaning": "Light made by a chemical reaction inside a living being, with no lamp needed.",
+     "example": "A firefly flashes in complete darkness and has never been lit by a lamp.",
+     "art": "A simple drawing for: A firefly flashes in complete darkness and has never been lit by a lamp."
+    },
+    {
+     "term": "Luciferin",
+     "meaning": "A substance in a living being that gives out light when it joins with oxygen.",
+     "example": "A firefly's luciferin joins with oxygen in her light organ.",
+     "art": "A simple drawing for: A firefly's luciferin joins with oxygen in her light organ."
+    },
+    {
+     "term": "Luciferase",
+     "meaning": "The enzyme that helps luciferin join with oxygen and give out light.",
+     "example": "Laboratories use firefly luciferase to find living germs on a surface.",
+     "art": "A simple drawing for: Laboratories use firefly luciferase to find living germs on a surface."
+    },
+    {
+     "term": "Enzyme",
+     "meaning": "A protein that makes one chemical reaction go faster.",
+     "example": "Luciferase is an enzyme that speeds up the making of light.",
+     "art": "A simple drawing for: Luciferase is an enzyme that speeds up the making of light."
+    },
+    {
+     "term": "Oxygen",
+     "meaning": "A gas in the air that living beings use, and that most glowing chemistry needs.",
+     "example": "A firefly's flash needs oxygen.",
+     "art": "A simple drawing for: A firefly's flash needs oxygen."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A long molecule, made by living cells, that does a job such as making a glow.",
+     "example": "Green fluorescent protein is a protein that glows green.",
+     "art": "A simple drawing for: Green fluorescent protein is a protein that glows green."
+    },
+    {
+     "term": "Optical brightener",
+     "meaning": "A substance added to washing powders and paper that takes in invisible ultraviolet light and gives out blue, so that white looks whiter.",
+     "example": "A newly washed white shirt can look bluish in sunlight because of brighteners.",
+     "art": "A simple drawing for: A newly washed white shirt can look bluish in sunlight because of brighteners."
+    },
+    {
+     "term": "Plankton",
+     "meaning": "Tiny living beings that drift in water, so small that many cannot be seen one by one.",
+     "example": "Sea sparkle at night is made by plankton that flash when the water moves.",
+     "art": "A simple drawing for: Sea sparkle at night is made by plankton that flash when the water moves."
+    },
+    {
+     "term": "Sea sparkle",
+     "meaning": "The blue flashing of plankton in waves at night.",
+     "example": "Sea sparkle has been seen at beaches near Chennai, Udupi and Mumbai.",
+     "art": "A simple drawing for: Sea sparkle has been seen at beaches near Chennai, Udupi and Mumbai."
+    },
+    {
+     "term": "Signal",
+     "meaning": "Something one living being does that changes what another does.",
+     "example": "A firefly's flash pattern is a signal that helps a male and a female of her kind find each other.",
+     "art": "A simple drawing for: A firefly's flash pattern is a signal that helps a male and a female of her kind find each other."
+    },
+    {
+     "term": "Counter-illumination",
+     "meaning": "A way of hiding in which an animal makes light on the underside to match the dim light from above.",
+     "example": "Lanternfish light their bellies so that they cast no shadow.",
+     "art": "A simple drawing for: Lanternfish light their bellies so that they cast no shadow."
+    },
+    {
+     "term": "Bacteria",
+     "meaning": "Very small living beings made of one cell each.",
+     "example": "Glowing bacteria live in a pouch of the bobtail squid.",
+     "art": "A simple drawing for: Glowing bacteria live in a pouch of the bobtail squid."
+    },
+    {
+     "term": "Quorum sensing",
+     "meaning": "The way bacteria detect how many of their own kind are near, by a chemical they all release.",
+     "example": "Glowing bacteria switch on their light only when they are crowded.",
+     "art": "A simple drawing for: Glowing bacteria switch on their light only when they are crowded."
+    },
+    {
+     "term": "Copepod",
+     "meaning": "A tiny water animal, about as long as a grain of rice or less, that is food for many fish.",
+     "example": "Copepods eat plankton and are eaten by small fish.",
+     "art": "A simple drawing for: Copepods eat plankton and are eaten by small fish."
+    },
+    {
+     "term": "Burglar alarm idea",
+     "meaning": "A researchers' name for the finding that the flash of touched plankton may make the hunter easier for bigger hunters to see.",
+     "example": "The name is only a picture, since plankton do not plan anything.",
+     "art": "A simple drawing for: The name is only a picture, since plankton do not plan anything."
+    },
+    {
+     "term": "Aequorin",
+     "meaning": "A protein in the crystal jellyfish that gives out blue light when calcium is present.",
+     "example": "The blue light of aequorin feeds the green glow of GFP in the jellyfish.",
+     "art": "A simple drawing for: The blue light of aequorin feeds the green glow of GFP in the jellyfish."
+    },
+    {
+     "term": "Calcium",
+     "meaning": "A mineral that cells use as a switch for many jobs.",
+     "example": "Calcium turns on the blue light of aequorin.",
+     "art": "A simple drawing for: Calcium turns on the blue light of aequorin."
+    },
+    {
+     "term": "Green fluorescent protein",
+     "meaning": "A protein from a jellyfish that gives out green light when blue light falls on it, often called GFP.",
+     "example": "Biologists add GFP to cells so they can see where a protein goes.",
+     "art": "A simple drawing for: Biologists add GFP to cells so they can see where a protein goes."
+    },
+    {
+     "term": "DNA",
+     "meaning": "The long molecule in cells that carries the instructions for building a body, written in genes.",
+     "example": "A cell reads its DNA to make proteins.",
+     "art": "A simple drawing for: A cell reads its DNA to make proteins."
+    },
+    {
+     "term": "Gene",
+     "meaning": "A stretch of DNA that holds the instructions for one protein.",
+     "example": "The gene for GFP can be joined to another gene.",
+     "art": "A simple drawing for: The gene for GFP can be joined to another gene."
+    },
+    {
+     "term": "Genetic engineering",
+     "meaning": "Changing the DNA of a living being on purpose.",
+     "example": "Giving a fish the gene for a fluorescent protein is genetic engineering.",
+     "art": "A simple drawing for: Giving a fish the gene for a fluorescent protein is genetic engineering."
+    },
+    {
+     "term": "Chlorophyll",
+     "meaning": "The green substance in leaves that takes in sunlight for making sugar.",
+     "example": "A leaf gives back a little of the light it takes in as a faint red glow, from chlorophyll.",
+     "art": "A simple drawing for: A leaf gives back a little of the light it takes in as a faint red glow, from chlorophyll."
+    },
+    {
+     "term": "Satellite",
+     "meaning": "A machine that circles the Earth in space.",
+     "example": "A satellite can read the faint red glow of leaves across a forest.",
+     "art": "A simple drawing for: A satellite can read the faint red glow of leaves across a forest."
+    },
+    {
+     "term": "Biofluorescence",
+     "meaning": "Fluorescence in a living being, such as a scorpion's shell or a coral.",
+     "example": "Some corals give out green light when lit with blue light.",
+     "art": "A simple drawing for: Some corals give out green light when lit with blue light."
+    },
+    {
+     "term": "Fungus",
+     "meaning": "A living being, neither plant nor animal, that grows from threads in wood and soil, where a mushroom is only the part that rises up.",
+     "example": "A glowing mushroom is part of a fungus that lives in rotting wood.",
+     "art": "A simple drawing for: A glowing mushroom is part of a fungus that lives in rotting wood."
+    },
+    {
+     "term": "Spore",
+     "meaning": "A tiny speck that a fungus sends out so that new fungi can grow elsewhere.",
+     "example": "Insects may carry spores away from a glowing fungus.",
+     "art": "A simple drawing for: Insects may carry spores away from a glowing fungus."
+    },
+    {
+     "term": "Milky sea",
+     "meaning": "A rare event in which the sea surface shines evenly for nights over thousands of square kilometres.",
+     "example": "A milky sea was seen from space in 2019 south of Java.",
+     "art": "A simple drawing for: A milky sea was seen from space in 2019 south of Java."
+    },
+    {
+     "term": "By-product",
+     "meaning": "Something that comes out of a process without being the reason for the process.",
+     "example": "Some researchers think the first living light was a by-product of chemistry that made oxygen safe.",
+     "art": "A simple drawing for: Some researchers think the first living light was a by-product of chemistry that made oxygen safe."
+    },
+    {
+     "term": "Reactive oxygen",
+     "meaning": "Forms of oxygen that react very readily and can damage proteins and DNA.",
+     "example": "Cells use substances such as luciferins to make reactive oxygen safe.",
+     "art": "A simple drawing for: Cells use substances such as luciferins to make reactive oxygen safe."
+    },
+    {
+     "term": "Radium",
+     "meaning": "A radioactive metal that was once used in glowing paint, and that harmed the people who handled it.",
+     "example": "Old watch dials with radium paint glowed for years, and are no longer made.",
+     "art": "A simple drawing for: Old watch dials with radium paint glowed for years, and are no longer made."
+    },
+    {
+     "term": "Radioactive",
+     "meaning": "Giving out harmful rays by itself all the time.",
+     "example": "Radium is radioactive.",
+     "art": "A simple drawing for: Radium is radioactive."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A dye glows green when lit by blue light. Which of these could NOT make it glow green?",
+     "opts": [
+      "Violet light",
+      "Red light",
+      "Ultraviolet light",
+      "Blue light"
+     ],
+     "a": 1,
+     "why": "A glow always has a longer wavelength, and less energy, than the light that feeds it. Red light has too little energy to lift the dye's molecules.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A green glow is still shining ten minutes after the lamp that lit it was switched off. Which kind is it most likely to be?",
+     "opts": [
+      "Fluorescence",
+      "Bioluminescence",
+      "Biofluorescence",
+      "Phosphorescence"
+     ],
+     "a": 3,
+     "why": "Fluorescence stops at once. A glow that stores light and fades slowly is phosphorescence. Bioluminescence needs no lamp to begin with.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a firefly's glow called cold light?",
+     "opts": [
+      "Nearly all the energy of the reaction becomes light, and very little becomes heat",
+      "Fireflies live only in cold places",
+      "The light is always blue",
+      "The light is made only at night"
+     ],
+     "a": 0,
+     "why": "A flame turns most of its energy into heat. In a firefly nearly all of it becomes light, so the glow stays cool.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Lanternfish carry rows of small lights on their bellies. Which tested reason fits?",
+     "opts": [
+      "Finding a mate",
+      "Warning hunters of a bad taste",
+      "Hiding their shadow from hunters below",
+      "Lighting the sea floor"
+     ],
+     "a": 2,
+     "why": "Their belly lights match the dim light from above, so the shadow is filled in. This is called counter-illumination.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Glowing bacteria in a bobtail squid's pouch stay dark when few and glow when crowded. What is this called?",
+     "opts": [
+      "Counter-illumination",
+      "Fluorescence",
+      "Phosphorescence",
+      "Quorum sensing"
+     ],
+     "a": 3,
+     "why": "Each bacterium releases a chemical. When many are packed together it builds up, and they all switch on their light together.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Douglas Prasher copied the gene for GFP but did not share the 2008 Nobel Prize. Why?",
+     "opts": [
+      "His gene did not work",
+      "A prize can be shared by at most three people, and the committee chose three others",
+      "He was not a scientist",
+      "He refused it"
+     ],
+     "a": 1,
+     "why": "Both winners said that the work needed Prasher's gene. A rule of three cannot fit work done by many hands.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "How does a scientist use GFP to watch one protein in a living cell?",
+     "opts": [
+      "She paints the cell green",
+      "She feeds the cell jellyfish",
+      "Joins the GFP gene to the protein's gene, so the protein glows green",
+      "She shines a laser on the cell"
+     ],
+     "a": 2,
+     "why": "The cell builds the protein with a green lamp attached, so she can see where the protein goes.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which animals does the lesson say fluoresce under blue or ultraviolet light?",
+     "opts": [
+      "Scorpions, corals and some small sharks",
+      "Only fireflies",
+      "Only jellyfish",
+      "No animal at all"
+     ],
+     "a": 0,
+     "why": "Many animals fluoresce, and most were found only when someone shone the right light on them.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What is true of the faint red glow of leaves?",
+     "opts": [
+      "It is a signal that tells bees where to land",
+      "Satellites read it to see where plants grow strongly",
+      "It is made only at night",
+      "It is made by bacteria on the leaf"
+     ],
+     "a": 1,
+     "why": "Chlorophyll gives back a little of the sunlight as red glow. Satellite maps of the glow show where forests and crops grow well.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "People disagree about selling glowing pets and plants. What is one reason given by those who object?",
+     "opts": [
+      "Glowing animals are too dim to see",
+      "They cost more than ordinary ones",
+      "They glow in the dark",
+      "A living being should not be changed just as an ornament"
+     ],
+     "a": 3,
+     "why": "The argument is about values as well as science. Others say the change is small and the beings are healthy.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "You want to watch fireflies on a monsoon evening. Which choice helps them most?",
+     "opts": [
+      "Stay on the path with torches and phones off",
+      "Carry a net to look closely",
+      "Use a bright torch to follow them",
+      "Take a few home in a jar"
+     ],
+     "a": 0,
+     "why": "Light drowns their flashes, and capture harms them. A quiet watch from a path leaves them to find each other.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why are there fewer fireflies in many places than a generation ago?",
+     "opts": [
+      "Fireflies have learned to hide",
+      "Nights have grown darker",
+      "Lost wetlands and woods, bright night lights, and insect poisons",
+      "Fireflies no longer need to find each other"
+     ],
+     "a": 2,
+     "why": "Researchers name these three main causes. We help by keeping lights off where they live.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.3.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11.outcome",
+   "value": 6
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.outcome",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.outcome",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.outcome",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.outcome",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "match",
+    "p": "Match each light-maker to what its light is for.",
+    "pairs": [
+     [
+      "firefly",
+      "finding a mate"
+     ],
+     [
+      "lanternfish",
+      "hiding the shadow of its belly"
+     ],
+     [
+      "touched plankton",
+      "an alarm that may draw bigger hunters"
+     ],
+     [
+      "vampire squid",
+      "a glowing cloud as cover"
+     ]
+    ],
+    "a": "as given",
+    "why": "Each use has been supported by experiments or by film from deep-sea vehicles, in at least a few kinds of animal.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1",
+   "value": {
+    "t": "fill",
+    "p": "A firefly's reaction turns nearly all its energy into light and almost none into heat, so it is called ____ light.",
+    "a": [
+     "cold"
+    ],
+    "why": "A flame loses most of its energy as heat. A firefly's chemistry gives out nearly all of it as light.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.pairs.3",
+   "value": [
+    "a pier in the United States",
+    "jellyfish that gave us the green protein"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "Local knowledge is a good place to start a test. Moving fish do stir the plankton, so the idea may be right, and counting fish would show how often."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "Three identical stickers from the same pack are kept in a dark drawer for an hour first. Each is lit by one colour, from the same phone at full brightness, 2 centimetres away, for 60 seconds. Blue goes first and red last, so any fading counts against blue and not for it. Then all three are looked at together in the dark, side by side. The only thing that changes is the colour."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "Keep the timings equal. Do the three one after the other, and then look at all three at once. The blue sticker was lit about two minutes before the red one, and a sticker fades slowly, so this order is fair to red."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": "end",
+   "item": "Firefly luciferase, now made in laboratories, is used by food inspectors and laboratories to find living germs on a surface, because it lights up when living cells are present."
+  },
+  {
+   "op": "insert",
+   "list": "applications",
+   "after": "end",
+   "item": "Clear young zebrafish whose blood vessels carry GFP let researchers watch a heart forming under a microscope, with no cutting."
+  },
+  {
+   "op": "insert",
+   "list": "ask_kids",
+   "after": "end",
+   "item": "Living light arose again and again in the sea. Why do you think the deep sea made so many light-makers?"
+  },
+  {
+   "op": "insert",
+   "list": "warmup",
+   "after": "end",
+   "item": {
+    "q": "Name two tested reasons living beings make light.",
+    "a": "To find a mate, and to hide their shadow. Also as an alarm or a smoke screen."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

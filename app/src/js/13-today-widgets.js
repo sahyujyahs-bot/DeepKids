@@ -121,8 +121,41 @@ function uwReorder(list) {
     ...list.filter((u) => !at.has(u.k)),
   ];
 }
+// Today keeps what it picked until that is done, turned down or Shuffled, so a heart (or any tap) never reshuffles the cards.
+// A pick is remembered per slot for the day and the Shuffle count; ok(pick) says it still stands
+function uwStay(slot, day, pick, ok) {
+  if (day !== dayNo) return pick();
+  const k = day + "|" + (ui.shuf || 0),
+    St = uxSt(),
+    D = St.stay?.k === k ? St.stay : (St.stay = { k, v: {} }),
+    old = D.v[slot];
+  if (old != null && ok(old)) return old;
+  return (D.v[slot] = pick() ?? null);
+}
 // two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
 function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
+  const fresh = uwPicksFresh(day, first),
+    // a unit that was started comes back every day, in the first places, until it is finished or turned down
+    going = uwGoingIds().filter((id) => !uxNo().includes(id)),
+    out = [];
+  for (let i = 0; i < 2; i++) {
+    const p = uwStay(
+      "u" + i,
+      day,
+      () =>
+        (going[i] ? { id: going[i], why: "You started this. Finish it" } : null) ||
+        fresh.find((x) => !out.some((o) => o.id === x.id)),
+      (x) =>
+        DATA.units?.[x.id] &&
+        ["none", "learning"].includes(uwState(x.id)) &&
+        !uxNo().includes(x.id) &&
+        !out.some((o) => o.id === x.id),
+    );
+    if (p) out.push(p);
+  }
+  return out;
+}
+function uwPicksFresh(day, first) {
   const seed = uwSeed(day),
     L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
     out = [];
@@ -137,39 +170,62 @@ const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button>${likeBtn("unit|" + id, u.title)}</div>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: "uwdone", u: id })}</div>`;
 }
+// a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
+const uwRow = (id) => {
+  const u = DATA.units[id];
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
+};
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
   Object.keys(DATA.units || {})
     .filter((id) => uwState(id) === "learning")
     .sort((a, b) => uwTime(b) - uwTime(a));
-function uwFinish() {
-  const g = uwGoingIds();
-  return g.length
-    ? `<button class="uw uw-finish k-finish" data-act="tofinish"><span class="eyebrow">Finish what you started</span><b>${g.length} topic${g.length > 1 ? "s" : ""} going</b><span class="xs muted">${g
-        .slice(0, 2)
-        .map((id) => esc(DATA.units[id].title))
-        .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
-    : "";
-}
-// a game from one of today's units: opens the unit
+// every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
+const uwTools = (key, label, o = {}) =>
+  `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Mark as done: ${esc(label)}" title="Mark as done">${icon("check")}</button>`}</span>`;
+// a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
-  const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
-    g = u?.games[uwSeed(day) % u.games.length];
-  return g
-    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
-    : "";
+  const gm = (uxSt().game = uxSt().game || {}),
+    find = (k) => {
+      const [id, gid] = String(k || "").split("|"),
+        g = DATA.units?.[id]?.games?.find((x) => x.id === gid);
+      return g && !triedOut("game:" + k) ? { u: DATA.units[id], g } : null;
+    };
+  // the game stays the same all day, even after the family opens it and comes back, until it is done or turned down
+  let it = find(gm[day]);
+  if (!it) {
+    const pool = picks
+      .flatMap((p) => (DATA.units?.[p.id]?.games || []).map((g) => ({ u: DATA.units[p.id], g })))
+      .filter((x) => !triedOut("game:" + x.u.id + "|" + x.g.id) && !uxNo().includes(x.u.id));
+    const liked = pool.filter((x) => likeOn("game|" + x.u.id + "|" + x.g.id)),
+      from = liked.length ? liked : pool;
+    it = from[uwSeed(day) % Math.max(1, from.length)];
+    if (it) {
+      gm[day] = it.u.id + "|" + it.g.id;
+      save();
+    }
+  }
+  if (!it) return "";
+  const { u, g } = it,
+    key = u.id + "|" + g.id;
+  return `<div class="uw uw-game k-games"><button class="plain uwopen" data-act="fxopen" data-u="${esc(u.id)}" data-part="flow.${esc(g.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>${uwTools("game:" + key, g.t, { like: "game|" + key, ink: true })}</div>`;
 }
 // one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests
 function uwNew(day = dayNo) {
   const pool = uwLists().out.filter((id) => !uxSt().skip.includes(uwTopicOf(id)) && uwState(id) === "none");
   if (!pool.length) return "";
-  const id = pool[uwSeed(day) % Math.min(pool.length, 12)],
+  const id = uwStay(
+      "new",
+      day,
+      () => pool[uwSeed(day) % Math.min(pool.length, 12)],
+      (x) => DATA.units?.[x] && uwState(x) === "none" && !uxSt().skip.includes(uwTopicOf(x)) && !uxNo().includes(x),
+    ),
     u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
-  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></span></div>`;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button></span>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: false, u: id, ink: true })}</div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -180,11 +236,124 @@ function uwBite() {
   save();
   toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
 }
+// a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
+const uwTried = (cls, act, body, key) =>
+  `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key, ink: true })}</div>`;
+// the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
+// neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
+function uwMakePool() {
+  const maps = likesNow().map((x) => ixMap(x.t)),
+    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
+    fit = strmItems().filter(
+      (B) =>
+        !triedOut("make:" + B.id) &&
+        maps.some(
+          (m) =>
+            m.st?.includes(strmOf(B).k) ||
+            B.topics.some((t) => m.t.includes(t.split(".")[1])) ||
+            (m.w.length && ixHas([B.name, B.idea].join(" "), m.w)),
+        ),
+    );
+  return (
+    [
+      fit.filter((B) => B.level === lv || B.level === lv - 1),
+      ...[1, 2, 3, 4].map((n) => fit.filter((B) => B.level === lv + n)),
+      fit.filter((B) => B.level < lv - 1),
+    ].find((T) => T.length) || []
+  );
+}
+// the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
+const uwMakeId = (day = dayNo) =>
+  uwStay(
+    "make",
+    day,
+    () => {
+      const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
+      if (began) return began.id;
+      const pool = uwMakePool(),
+        liked = pool.filter((x) => likeOn("make:" + x.id)),
+        from = liked.length ? liked : pool;
+      return from[uwSeed(day) % Math.max(1, from.length)]?.id;
+    },
+    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+  );
+function uwMake(day = dayNo) {
+  const B = strmItems().find((x) => x.id === uwMakeId(day));
+  return B
+    ? uwTried(
+        "k-project",
+        `data-act="strmopen" data-id="${esc(B.id)}"`,
+        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        "make:" + B.id,
+      )
+    : "";
+}
+// interests they might like next: the ones that share a topic or a stream with what they already like, and that have
+// something to make or a lens waiting
+function intSuggest() {
+  const mine = intSt().map((x) => x.t),
+    maps = mine.map(ixMap),
+    near = (m) =>
+      (m.t || []).filter((t) => maps.some((x) => x.t.includes(t))).length +
+      (m.st || []).filter((k) => maps.some((x) => x.st?.includes(k))).length,
+    fresh = (n, m) =>
+      (m.st || []).some((k) => strmAll(k).some((B) => !triedOut("make:" + B.id))) ||
+      lensAll().some((L) => L.for.includes(n) && L.moments.some((mo) => !triedOut(lensKey(L, mo))));
+  return Object.entries(DATA.interests || {})
+    .filter(([n, m]) => !mine.includes(n) && fresh(n, m))
+    .map(([n, m]) => [n, near(m)])
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 4)
+    .map((x) => x[0]);
+}
+// one big why question that fits what they like (an interest, or a book or game at home); the same one stays all day
+function uwWhy(day = dayNo) {
+  const words = likesNow().flatMap((x) => searchWords(x.t)),
+    L = whyAll().filter((x) => !triedOut("why:" + x.n) && words.some((w) => startsWord(x.q.toLowerCase(), w))),
+    n = uwStay(
+      "why",
+      day,
+      () => L[uwSeed(day) % Math.max(1, L.length)]?.n,
+      (k) => L.some((x) => x.n === k),
+    ),
+    x = L.find((q) => q.n === n);
+  return x
+    ? uwTried(
+        "k-warm",
+        `data-act="why" data-n="${x.n}"`,
+        `<span class="eyebrow">A big question</span><b>${esc(x.q)}</b>`,
+        "why:" + x.n,
+      )
+    : "";
+}
+// when there is nothing left to make for their interests: a few more interests to add, one tap each
+function uwMore() {
+  if (uwMakePool().length || (uxSt().moreOff || "") > today) return "";
+  const L = intSuggest();
+  return L.length
+    ? `<div class="uw k-prep"><span class="eyebrow">${intSt().length ? "You have made everything here" : "Things to make"}</span><b>What else might ${esc(S.child || "they")} like?</b><span class="row chips">${L.map((n) => `<button class="chip" data-act="intsuggest" data-t="${esc(n)}">${icon("plus")}${esc(n)}</button>`).join("")}</span><button class="link xs uwno" data-act="uwmoreoff">Not now</button></div>`
+    : "";
+}
+// on Today for families who follow a board or the DeepKids track: the same three cards, once they have added interests
+function intToday() {
+  const C = [uwMake(), uwLens(), uwWhy(), uwTrivia(), uwMore()].filter(Boolean);
+  return likesNow().length && C.length
+    ? `<section class="sec"><h3 class="fs5">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
+    : "";
+}
 // one research paper, the closest to their interests; Shuffle moves on to the next
 function uwPaper() {
   const L = rsForYou(),
-    p = L[(ui.shuf || 0) % Math.max(1, L.length)];
-  return p ? `<div class="uw uw-paper k-paper">${rsCard(p)}</div>` : "";
+    id = uwStay(
+      "paper",
+      dayNo,
+      () => L[(ui.shuf || 0) % Math.max(1, L.length)]?.id,
+      (x) => L.some((q) => q.id === x),
+    ),
+    p = L.find((q) => q.id === id);
+  return p
+    ? `<div class="uw uw-paper k-paper">${rsCard(p)}${uwTools("paper:" + p.id, p.title, { like: "paper|" + p.id, done: false })}</div>`
+    : "";
 }
 const DAYLABEL = { refresh: "Refresher", project: "Project", exps: "Check-ins", mynote: "Your notes" };
 // what the plan holds that is not a unit: the refresher, one project, the experiments they check on each day
@@ -194,7 +363,7 @@ function uwPlan() {
     .filter((i) => DAYLABEL[i.kind] && !i.done && !seen.has(i.kind) && seen.add(i.kind))
     .map((it) => {
       const [act, label] = itemAction(it, `data-id="${it.id}" data-date="${today}"`);
-      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
+      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title.replace(DAYLABEL[it.kind] + ": ", ""))}</b><span class="xs muted">${esc(label.replace(" the project", ""))}</span></button>`;
     });
 }
 /* Parent prep for Unschooling: what to gather for the two units on the board today and the two tomorrow */
@@ -224,13 +393,13 @@ const planSessions = () =>
     : upcoming();
 // Up next for Unschooling: the units in the order the Planner will bring them, not a dated queue
 const uwQueue = () =>
-  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="uwlist">${uwReorder(
+  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${uwReorder(
     Object.keys(DATA.units)
       .map((id) => unitBy("unit|" + id))
       .filter((u) => u && uwState(u.c.unit) === "none"),
   )
     .slice(0, 12)
-    .map((u, i) => uwUnit({ id: u.c.unit }, i))
+    .map((u) => uwRow(u.c.unit))
     .join("")}</div></section>`;
 const uwPrepLeft = (L) => L.filter((p) => !S.prep[p.id]).length;
 const uwDayName = (off) => (off === 0 ? "today" : off === 1 ? "tomorrow" : shortDate(addDays(today, off)));
@@ -241,48 +410,26 @@ function uwPrepCard(off = 0) {
     m = uwPrepLeft(b);
   return `<button class="uw uw-prep k-prep" data-act="uwprep" data-d="${off}"><span class="eyebrow">Parent prep</span><b>${n ? n + " thing" + (n > 1 ? "s" : "") + " to get ready for " + uwDayName(off) : "Ready for " + uwDayName(off)}</b><span class="xs muted">${m ? m + " for " + uwDayName(off + 1) : "Nothing for " + uwDayName(off + 1) + " yet"} · See the list</span></button>`;
 }
-// one list of what to get, with a tick for each; gathering and buying are each said once
-function uwPrepGroup(title, L) {
-  return L.length
-    ? `<p class="xs"><b>${title}</b></p><div class="col" style="gap:0">${L.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.unit)}</p></div></div>`).join("")}</div>`
-    : "";
-}
-function uwPrepView() {
-  setSheetTitle("Parent prep");
-  const off = ui.sheet?.d || 0,
-    part = (o) => {
-      const L = uwPrep(dayNo + o);
-      return `<details class="sec fxfold"><summary><b>${o === 0 ? "Today" : o === 1 ? "Tomorrow" : shortDate(addDays(today, o))}</b> <span class="xs muted">${L.length ? L.length - uwPrepLeft(L) + " of " + L.length + " ready" : "nothing to get"}</span></summary>${
-        L.length
-          ? uwPrepGroup(
-              "Gather these items",
-              L.filter((p) => p.kind === "act"),
-            ) +
-            uwPrepGroup(
-              "Get these",
-              L.filter((p) => p.kind === "buy"),
-            )
-          : `<p class="note">Nothing to get ready.</p>`
-      }</details>`;
-    };
-  return part(off) + part(off + 1);
-}
 // the interests live in a bar above the menu; it opens the list to change
 const uwIntView = () => {
   setSheetTitle("Interests");
-  return intBox();
+  return profInterests(); // the same list as in set-up: topics by area, things to do, and what they love
 };
 const uwIntBar = () =>
-  `<button class="uwbar" data-act="uwint"><b>${esc(S.child || "Their")} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
-// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a paper, the plan's extras, something new
+  `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
+// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a lens moment, a trivia round, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;
   return [
     ...(now ? dayJokes(1) : []).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
     uwGame(picks, day),
     uwPrepCard(day - dayNo),
-    now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
+    uwMake(day),
+    uwLens(day),
+    uwWhy(day),
+    uwTrivia(day),
+    now && uwMore(),
     now && uwPaper(),
     now && wbCard(),
     ...(now ? uwPlan() : []),
@@ -329,8 +476,27 @@ Object.assign(ACT, {
     render();
     playEnter();
   },
+  intsuggest(b) {
+    addInterest(b.dataset.t);
+    sfx("win");
+    toast(`${b.dataset.t} added to ${S.child || "their"} interests`, 3500);
+    commit();
+  },
+  uwmoreoff() {
+    uxSt().moreOff = addDays(today, 7);
+    sfx("flip");
+    commit();
+  },
+  uwdone(b) {
+    const D = (fxSt().done[b.dataset.u] = fxSt().done[b.dataset.u] || {});
+    D["unit:man"] = today;
+    sfx("ok");
+    toast("Marked as done");
+    commit();
+  },
   uwno(b) {
     uxNo().push(b.dataset.u);
+    delete likeSt()["unit|" + b.dataset.u];
     sfx("flip");
     toast("Okay, we won't suggest that one again");
     commit();

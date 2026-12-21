@@ -1,0 +1,17 @@
+{
+ "unit": "sci.states.particles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway: what is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, and why idli batter rises slowly in the hills. It also explains why scientists argued for a hundred years about particles nobody could see."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "Two schools of Indian philosophy disagreed about where the change caused by heat takes place. One said it was in the smallest parts of a thing, and the other said it was in the thing as a whole."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

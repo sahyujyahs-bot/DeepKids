@@ -1,0 +1,41 @@
+{
+ "unit": "sci.electricity.storing-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Camera Flash Working Principle (Application of Capacitor)",
+    "channel": "Anniappan Academy",
+    "mins": 5,
+    "youtube": "DhkPb9eoO84",
+    "why": "To see how a camera flash saves energy in a capacitor and lets it go in a burst.",
+    "check": "Very few views; check it shows no mains wiring or repair before keeping. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The Physics of the LEIDEN JAR",
+    "channel": "AAPT Films",
+    "mins": 4,
+    "youtube": "e2EWeOVCO5o",
+    "why": "To see how a Leyden jar stores static charge, the first capacitor.",
+    "check": "Shows a static demonstration; children should watch, not build one. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Capacitors and capacitance",
+    "channel": "Khan Academy (Khan Academy Medicine channel)",
+    "mins": 6,
+    "youtube": "u-jigaMJT10",
+    "why": "To see how a capacitor stores charge, and how much it holds.",
+    "check": "The channel is listed as Khan Academy Medicine; check the content is the physics lesson. Not watched."
+   }
+  }
+ ]
+}

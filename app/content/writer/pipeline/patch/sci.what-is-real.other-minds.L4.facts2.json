@@ -1,0 +1,19 @@
+{
+ "unit": "sci.what-is-real.other-minds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The 2022 bumblebee ball-rolling study (Galpayage Dona and others, Animal Behaviour): two lookups did not surface the paper, so the first author's name is still unchecked. Bateson and Wright 2011 and the honeybee's ten lakh nerve cells are confirmed.",
+    "The Tolkappiyam Marapiyal list of beings by number of senses and its examples: two searches found no source. Needs a reader of the text.",
+    "Buddhist views on plants (not searched in this pass)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 6 confirmed, 0 corrected, 0 softened, 3 left."
+  }
+ ]
+}

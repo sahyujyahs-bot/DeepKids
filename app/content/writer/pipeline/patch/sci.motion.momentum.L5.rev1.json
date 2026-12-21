@@ -1,0 +1,145 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Two toy cars joined by a stretched rubber band start perfectly still. Let go, and both rush towards each other and meet. Where do they meet, and why is it never at the same spot when one car is heavier? In this lesson you keep a ledger of motion and a ledger of energy through sticky, bouncy and glancing collisions. Then you ask why nature's totals stay the same at all. The answer, found by the mathematician Emmy Noether, is about sameness: the same rules on any day, in any place and facing any way."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "I can keep a momentum ledger for a collision, counting one direction as plus and the other as minus. I can use it to find a missing speed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "A table tennis ball dropped onto a hard table comes back to about three quarters of the drop height. The exact number depends on the ball and the table."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "Take a ball that strikes an equal ball at rest. Say the bounce is perfect, there is no spin, and the hit is not head on. Then the two balls leave along paths at a right angle to each other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Picture two 1 kilogram weights held at 0.8 metres from the middle of a turning stool, going round once each second. Pull the weights in to 0.4 metres. The distance is half. The turning amount depends on the distance multiplied by itself, so it needs four times the spin to stay the same. The weights now go round four times each second. A real body has a core that does not move in, so the spin grows by two to three times instead of four. This is why a Kathak dancer turns faster in a chakkar with the arms drawn in. It is also why a diver tucks and why a figure skater pulls the arms to the chest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Heat is energy in the jiggling of the tiny parts of a thing. The mechanical equivalent of heat is the number of joules that make a given amount of warming. For water it is about 4.2 joules for each gram warmed by one degree Celsius."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the 1840s CE James Prescott Joule hung weights from strings that turned a paddle in a tub of water. He was the son of a brewer in Salford, near Manchester. As the weights fell, the water warmed. The rise was tiny, a small fraction of a degree, so Joule built thermometers that could read a hundredth of a degree. He found a fixed link: about 4.2 joules warm one gram of water by one degree. Take a cup of water of 200 grams. To warm it by one degree you need 840 joules, near enough. A 1 kilogram stone would have to fall about 85 metres to give that. So heat is a pocket that holds a lot of energy and shows little warming."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Draw a kolam of dots and loops. Turn the page a quarter turn and the kolam looks the same. It also looks the same in a mirror. That is a sameness of the picture. Physicists claim a sameness in the laws too. Do a test here, then do it a metre away, tomorrow, or facing another way. The result should be the same. This is a claim we can test. Light from quasars left them billions of years ago. It shows atoms making the same patterns of colour as in a lab today, so the rules were the same then as now. Not every sameness has survived testing, as the next cards show."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Voyager 2 flew past Jupiter in 1979 CE and Saturn in 1981 CE. Each flyby sped up the spacecraft and changed its direction on the way to the outer planets. The ledger shows the planet's orbit changing by a very small amount."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "John Webb and colleagues, from 1999 CE. Tested in 2004 CE by a team that included the Indian astronomer Raghunathan Srianand of IUCAA, Pune"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Webb's team reported a tiny difference in the pattern of light from distant quasars. They read it as a change in the strength of electric force of a few parts in a million."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The previous card shows that the total energy of the whole universe is not well defined. So adding to zero may not be a question that can be asked."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "On the side where the weights hang farther from the middle, each weight seems to pull the wheel down harder. So the wheel should keep going round."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, physicists treated each conservation law as a separate fact, found by experiment. Momentum came from studying collisions in the 1600s CE. Energy was pieced together through the 1800s. No one asked why they were true. In 1915 CE, in Gottingen, Germany, David Hilbert and Felix Klein were stuck on a problem in Einstein's new theory of gravity. It did not seem to keep energy in the usual way. They asked Emmy Noether, a mathematician. She had earned her doctorate in 1907 CE and was working without pay, and lecture courses she gave were announced under Hilbert's name. In 1918 CE she published a theorem. Every smooth sameness in the laws gives a conserved quantity, and each conserved quantity comes from a sameness. It explained momentum, energy and spin together, and it showed why Einstein's gravity did not give the usual energy. In 1933 CE, under Nazi laws against Jewish people, she lost her post. She moved to the United States, taught at Bryn Mawr College, and died in 1935 CE, aged 53. Einstein wrote of her as a creative mathematical genius."
+  },
+  {
+   "op": "set",
+   "path": "terms.2.example",
+   "value": "A cart going 2 metres per second to the right and a cart going 2 metres per second to the left have the same speed. Their velocities differ."
+  },
+  {
+   "op": "set",
+   "path": "terms.18.example",
+   "value": "The Moon takes about a month to go once round the Earth in its orbit."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Ask your child to write or say what they think, what they saw and why. Then talk about what this test cannot tell. Would the cars meet where predicted on a rough floor, with a weaker band, or on another day?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Use two cars of the same kind. If a wheel rubs or the band is too weak to move them, use thicker bands or a gap of 40 centimetres. You can also make two cardboard trolleys with bottle-cap wheels on straw axles. Keep the coins and caps away from children under 5."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Make a toy car with a bumper. A small passenger on its roof should stay on when the car rolls down a ramp and stops against a book. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "The main round is over when the pile is empty. Every player has had the same number of turns, because 12 cards divide evenly. That is 6 turns each for 2 players, 4 for 3 players and 3 for 4 players."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Tricky round: shuffle the tricky pile and play it once more in the same way. The Keeper of each tricky card scores 1 point for a right answer. A wrong answer in this round is simply set aside, and the card is not played again. This round ends when the tricky pile is empty."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.p",
+   "value": "Suppose the Moon moved 4 centimetres further away each year. After 1,000 years, how many metres further away would it be?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.why",
+   "value": "Doubling the speed doubles mass times speed, but it quadruples mass times speed times speed. Half of this is the movement energy that Leibniz counted."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "If a total ever failed, scientists could invent a new pocket to rescue the law. So the law is partly a rule about how we keep the books, and partly a discovery. Later physics did find such a pocket: in the 1930s CE a missing particle, the neutrino, was proposed to save energy in certain decays, and it was found in 1956 CE."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Experiments show that matter and antimatter are not exactly alike, as the 1957 CE parity experiment of Chien-Shiung Wu and, in 1964 CE, the kaon result of James Cronin and Val Fitch showed. Nobody has yet explained the size of the difference that left us a world made of matter."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "Energy is never lost. After a long day it has simply moved to the pocket marked 'tea'."
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.1",
+   "value": "Nearer the heavy car's start, with the light car going three times as far"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.one_view",
+   "value": "Joule's measured number is accepted and repeated in school labs everywhere. The one voice here is the history of how it was first received."
+  }
+ ]
+}

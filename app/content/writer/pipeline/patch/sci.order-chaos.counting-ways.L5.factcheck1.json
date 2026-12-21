@@ -1,0 +1,41 @@
+{
+ "unit": "sci.order-chaos.counting-ways.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "With 10 coins, rows with 4, 5 or 6 heads make up about two-thirds of all rows. With 100 coins, rows with 40 to 60 heads make up about 96 in every 100. With 10,000 coins, rows with 4,800 to 5,200 heads, which is within 4 in a hundred of an exact half, make up more than 9,999 in every 10,000. The uneven rows are still there. They have simply become a vanishing share. A spoonful of air holds a number of molecules with about 20 digits. For numbers like that, 'the air is evenly spread' covers so nearly all the arrangements that nobody will ever see anything else."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "Each extra place multiplies the number of passwords by the number of symbols. A password of 8 small letters has 26 choices in each of 8 places, and a password of 9 has 26 times as many. Adding a type of symbol only changes the 26 to a larger number."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0",
+   "value": {
+    "source": "A chapter of the Tao Te Ching on how the Way gives rise to the many things",
+    "teaching": "The chapter says that the Way gives rise to one, then to two, then to three, and from three to all the many things.",
+    "link": "The passage describes variety growing from very few beginnings. The multiplication rule shows how fast that can happen: two strokes give 34 rhythms in eight beats, and three choices at nine dots give thousands of designs."
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All parts are planned on paper and have never been tried at home. Every count in this lesson was checked by a computer program: 10 factorial is 36,28,800; 52 factorial has 68 digits; waiting times at one shuffle a second are about 42 days for 10 cards, 15 years for 12, 41,000 years for 15 and 7,700 crore years for 20; the tenth row of the Meru Prastara; 34 ways for 8 beats and 1,597 for 16; 1,820 ways to choose 4 from 16; 1,014 orders of 10 cards with two rising runs or fewer; the password counts; 253 pairs among 23 people. A simulation of the main investigation with 10 slips gave these average numbers of rising runs after 1 to 7 riffles: 2.0, 3.0, 3.9, 4.5, 4.9, 5.1, 5.3, against 5.5 for a fully mixed packet. The entropy lesson for Class 4 already counts rows of 4, 6 and 10 coins, uses the 52-card figure once, teaches Bose's counting, Maxwell's demon and the low-entropy start, and has a kolam story. This lesson points to it and does not repeat it. Later parts must not repeat: the Die and Coins Test, the Ink Drop, Write the Rows, Shuffle Five Slips, Unmix the Mix, Stretch and Feel, the Coin Test, the Six Test, Toss Ten Coins at Once, the Bottle Cap Test, Two Dice, Real Tosses or Made-up Tosses, How Soon Do Two Draws Match, Rice on a Square, Sum Race, the One-in-Fifty Bean Test, the Sliding Strip Test, Draw a Kolam, Pair Them Off, the Diagonal Hunt, the Doubling Week. Good unused material for later parts: listing rhythms with pebbles and caps, building the Meru Prastara, lock and password counts, Bhaskara's four objects. Fact check 8 Dec 2026: 16 items checked; 8 fine (Virahanka between 600 and 800 CE, Gopala before 1135, Hemachandra about 1150, Singh 1985, Mahavira 850, Halayudha 10th century, Bayer and Diaconis seven shuffles, Trefethen six, Tonegawa 1976 and Nobel 1987); 3 corrected (riffle averages set by simulation, 10,000-coin share wording, Tao Te Ching reference made a paraphrase); 6 left for pass 2. Review also fixed: the Pattern Hunt game gave the first player about a 65 in 100 chance of winning with two players (simulated), so it is now a tally game won by the family together."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Bhaskara's Lilavati: the Vishnu problem (24) and the ten-object problem (36,28,800).",
+    "Sushruta Samhita's 63 mixtures of six tastes; Varahamihira's 1,820.",
+    "Siromoney, Siromoney and Krithivasan's kolam papers of the 1970s.",
+    "Boltzmann's 1895 credit to his assistant Dr Schuetz; Eddington 1931 and Albrecht and Sorbo 2004 for the 'lone observer' objection.",
+    "Antibody gene piece counts of about 40, 23 and 6 for the heavy chain.",
+    "Samantabhadra's Aptamimamsa as an early source for the seven statements; the Vaisheshika and Lucretius paraphrases (no verse numbers given)."
+   ]
+  }
+ ]
+}

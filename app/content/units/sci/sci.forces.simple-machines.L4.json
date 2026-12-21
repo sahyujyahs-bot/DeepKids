@@ -141,7 +141,8 @@
     }
    ],
    "art": "A bucket in a well with a wheel at the top, and arrows showing the rope pulled down and the bucket going up, both of the same length.",
-   "context": "This card explains the simplest pulley, the one over a well, and what it does and does not do."
+   "context": "This card explains the simplest pulley, the one over a well, and what it does and does not do.",
+   "tier": "req"
   },
   {
    "concept": "The moving pulley and counting the ropes",
@@ -164,7 +165,8 @@
     }
    ],
    "art": "Three pulley set-ups side by side holding the same box. One has one rope, one has two ropes and one has four ropes, and each has a number for the pull and for the rope pulled.",
-   "context": "This card explains the main result of the Count the Ropes test: how a moving pulley shares a load."
+   "context": "This card explains the main result of the Count the Ropes test: how a moving pulley shares a load.",
+   "tier": "req"
   },
   {
    "concept": "Work: force times distance stays the same",
@@ -187,7 +189,8 @@
     }
    ],
    "art": "Three boxes showing 10 newtons times 0.1 metres, 5 newtons times 0.2 metres and 2.5 newtons times 0.4 metres, all equal to 1 joule.",
-   "context": "This card explains the number that stays the same however you arrange the ropes: force times distance."
+   "context": "This card explains the number that stays the same however you arrange the ropes: force times distance.",
+   "tier": "req"
   },
   {
    "concept": "Where the missing effort goes: friction and efficiency",
@@ -210,7 +213,8 @@
     }
    ],
    "art": "A pulley with two thin arrows of work going in and a thick arrow coming out, and small wavy lines of warmth leaving from the axle and the rope.",
-   "context": "This card explains why the real results in the Count the Ropes test are a little worse than the ideal numbers."
+   "context": "This card explains why the real results in the Count the Ropes test are a little worse than the ideal numbers.",
+   "tier": "rec"
   },
   {
    "concept": "Gears: trading turning strength for speed",
@@ -233,7 +237,8 @@
     }
    ],
    "art": "A bicycle chain going from a big gear at the pedals to a small gear at the back wheel, with the teeth counts and the turns written beside them.",
-   "context": "This card explains what you find in the Bicycle Gears test: why the wheel turns more than once for each pedal turn."
+   "context": "This card explains what you find in the Bicycle Gears test: why the wheel turns more than once for each pedal turn.",
+   "tier": "rec"
   },
   {
    "concept": "The screw: a ramp wound round a rod",
@@ -256,7 +261,8 @@
     }
    ],
    "art": "A paper triangle wound round a pencil so its sloping edge becomes a spiral, beside a bolt with the same spiral and a ruler measuring the gap between two threads.",
-   "context": "This card explains how the paper ramp you wind in the Paper Screw activity becomes a screw."
+   "context": "This card explains how the paper ramp you wind in the Paper Screw activity becomes a screw.",
+   "tier": "rec"
   },
   {
    "concept": "The wedge: two ramps that push things apart",
@@ -279,7 +285,8 @@
     }
    ],
    "art": "A thin wedge and a thick wedge pushed into two blocks of wood, with arrows showing the sideways push, which is bigger for the thin wedge.",
-   "context": "This card explains the wedge as two ramps, the second of the two machines that are really ramps."
+   "context": "This card explains the wedge as two ramps, the second of the two machines that are really ramps.",
+   "tier": "rec"
   },
   {
    "concept": "Six machines, two ideas",
@@ -304,7 +311,8 @@
     }
    ],
    "art": "Six small machines in two columns. A lever, a pulley and a wheel and axle on the left, and a ramp, a wedge and a screw on the right, with a line joining each to its idea.",
-   "context": "This card shows that the six machines from Class 3 are really only two ideas."
+   "context": "This card shows that the six machines from Class 3 are really only two ideas.",
+   "tier": "req"
   },
   {
    "concept": "Compound machines: machines made from machines",
@@ -326,8 +334,9 @@
      "explanation": "See the human body as many levers working together. The bones, muscles and joints of the arm and the leg make a compound machine that was never designed."
     }
    ],
-   "art": "A bicycle with its levers, gears, wheels and axle, and screws labelled in different colours.",
-   "context": "This card shows how everyday tools are put together from the simple machines in this lesson."
+   "art": "A bicycle drawn side-on with its parts in different colours: levers (pedals and brake) in red, gears in blue, wheels and axle in green and screws (bolts) in orange, each with a small coloured label.",
+   "context": "This card shows how everyday tools are put together from the simple machines in this lesson.",
+   "tier": "opt"
   },
   {
    "concept": "Machines smaller than a speck: motors inside living cells",
@@ -350,7 +359,8 @@
     }
    ],
    "art": "A bacterium with a long thread, and a zoomed-in drawing of the ring-shaped motor at the base where the thread joins the cell.",
-   "context": "This card takes the wheel and axle down to the smallest size, inside a single cell."
+   "context": "This card takes the wheel and axle down to the smallest size, inside a single cell.",
+   "tier": "opt"
   },
   {
    "concept": "Why machines can never give out more: energy and time",
@@ -373,7 +383,8 @@
     }
    ],
    "art": "A pulley, a lever and a ramp each with 'work in' and 'work out' arrows of equal size, and Emmy Noether's portrait in a corner.",
-   "context": "This card explains why no machine has ever beaten the trade, and what a mathematician found out about it."
+   "context": "This card explains why no machine has ever beaten the trade, and what a mathematician found out about it.",
+   "tier": "rec"
   },
   {
    "concept": "Who made the first wheels, pulleys and gears?",
@@ -396,7 +407,8 @@
     }
    ],
    "art": "The Antikythera mechanism as a drawing: a bronze box with many gears of different sizes and a dial on the front.",
-   "context": "This card tells what we know, and do not know, about when people first built these machines."
+   "context": "This card tells what we know, and do not know, about when people first built these machines.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -542,10 +554,10 @@
    "Why did the oil on the wheels make the pull a little smaller?"
   ],
   "art": [
-   "A leather well bag hanging from a wooden wheel at the edge of a stone well, with a rope going to two bullocks on a sloping path.",
+   "A stone well with a wooden wheel at its edge. A thick rope runs over the wheel from a barrel-sized leather bag hanging into the well, then along a sloping path to two bullocks yoked at the far end.",
    "A girl drawing a diagram in the dust with a stick, while an old woman and a man in a cap watch.",
-   "The same well with a second wheel hung from the bag and two ropes holding it, and the bullocks walking along the edge of a field.",
-   "Water pouring from the leather bag into a channel between rows of green jowar, with the bullocks resting beyond."
+   "The same well lift redrawn: the leather bag now hangs from a second small wheel, held by a rope that goes up over the first wheel and back down in two strands. Two bullocks walk along the field edge. Label: '2 ropes'.",
+   "Water pouring from the tipped leather bag into a stone channel running between rows of green jowar plants, with the two bullocks resting in the background. Warm morning light."
   ]
  },
  "roots": {
@@ -1016,7 +1028,8 @@
      "parent": "A strong answer says that the fixed reel only changed direction, and that the moving reel halved the pull but doubled the distance. After they have said what they saw, explain it. A bottle of 1 kilogram needs about 10 newtons. Lifting it 0.1 metres is 1 joule of work. With two strings, the pull is about 5 newtons and the knot moves 0.2 metres, which is again 1 joule. The extra stretch in your results is friction.",
      "context": "This is the last step of Count the Ropes. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Ropes: how much easier does a pulley make a lift, and what does it cost?\": about 3 metres of strong thin string, 2 empty thread reels, fairly thick rubber band, broom handle, ruler or tape measure, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1162,7 +1175,8 @@
      "parent": "A strong answer says the wheel turns more than once, because the pedal gear has more teeth than the back gear. After they have said what they saw, add this: a bigger gear at the back gives fewer turns of the wheel for each pedal turn, but each turn is stronger. That is why people choose it for hills.",
      "context": "This is the last step of Bicycle Gears. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bicycle Gears: how many times does the wheel turn for one turn of the pedals?\": bicycle with a chain, small piece of coloured tape or chalk, second piece of tape, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1275,7 +1289,8 @@
      "parent": "A bottle neck usually has a pitch of about 2 to 3 millimetres, and the cap usually needs about one to one and a half turns. Some jam jar lids are the twist-off kind that need only a quarter turn. If yours is like that, use the bottle.",
      "context": "This is the last step of the Paper Screw. You compare your paper screw with a real one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper Screw: wind a ramp round a pencil\": 2 sheets of thin plain paper, ruler and a pencil, plastic water or cold-drink bottle with a screw cap, coloured pens, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1366,7 +1381,8 @@
      "parent": "The answer is 12 to 1, because 3 times 4 is 12. Many clocks reach 12 to 1 with two pairs of gears. This is how compound machines multiply.",
      "context": "This is the last step of Clock Gears. You think about what is inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clock Gears: why does the hour hand go 12 times slower?\": analogue wall clock or alarm clock with a knob, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1456,7 +1472,8 @@
      "parent": "The answer is about 73 percent, because 0.9 times 0.9 times 0.9 is 0.729. Each part loses a share.",
      "context": "This is the last step of the Kitchen Machine Detective. You think about friction."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Machine Detective: what is inside a pair of scissors, a peeler and a pressure cooker?\": scissors, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1542,7 +1559,8 @@
      "parent": "A flag is light, so the direction is all that matters. A crane lifts a heavy load, so the advantage matters.",
      "context": "This is the last step of Rope Count. You think about why each pulley was chosen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rope Count at Home and Outside: where are the hidden pulleys?\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1669,7 +1687,8 @@
      "parent": "The big wheel would turn 4 times slower, but with more strength. A charkha turns a big wheel slowly with the hand, so the spindle spins very fast.",
      "context": "This is the last step of the Charkha Belt Drive. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Charkha Belt Drive: a big wheel that turns a small wheel fast\": stiff card, 2 pencils or thin sticks, loop of strong thread or a thin rubber band, scissors, 2 drinking straws. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1767,7 +1786,8 @@
      "parent": "The pull-times-distance numbers should be about the same, or a little bigger for the best design. That is the trade, plus friction.",
      "context": "This is the last step of The Lazy Lift. You compare the designs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lazy Lift: raise the bottle with the lightest pull\": full bottle of 1 litre, 3 reels or bangles, about 5 metres of strong string, rubber band, broom handle across two chair backs, ruler and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -144,7 +144,8 @@
     "A big pot of rasam stays hot for much longer than a small bowl of it at the same temperature."
    ],
    "art": "A katori and a bucket of water, both with thermometers reading 40, and many small particles drawn inside the bucket for each one in the katori.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Measuring heat: the calorie and the joule",
@@ -157,7 +158,8 @@
     "One calorie is about 4.2 joules, so the cup of tea needs about 26,000 joules."
    ],
    "art": "A litre bottle of water with a thermometer, and a chapati beside it with an arrow labelled 100 kilocalories.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How much heat it takes: amount, material and change",
@@ -170,7 +172,8 @@
     "A gold bangle needs very little heat to warm up, because gold needs only about 0.03 of a calorie for each gram and each degree."
    ],
    "art": "A table with five materials in a row (water, oil, sand, steel, gold) and bars for their specific heats, with water the tallest.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why water holds so much heat",
@@ -192,7 +195,8 @@
      "who": "Careful physicists",
      "explanation": "The links are only part of the story. Water's particles can also store heat as spin and wobble, and the rules of quantum physics decide how much heat each of these can take. The full numbers are still being worked out."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Sea, sand and sky: why places warm differently",
@@ -206,7 +210,8 @@
     "In 1856, Eunice Foote, an American scientist, is reported to have put thermometers in glass tubes of different gases in the sunshine. The tubes warmed by different amounts, so different materials take up the sun's heat differently."
    ],
    "art": "A map of India with a coast city and a desert city, and two small graphs of day and night temperature, flat for the coast and steep for the desert.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Sharing heat: where a mixture ends up",
@@ -219,7 +224,8 @@
     "A hot idli steamer plate dropped into a basin of water warms the water by a few degrees."
    ],
    "art": "A jug of hot water and a bigger jug of cold water pouring into a bucket, with three numbers on the thermometers: 80, 20 and 35.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Heat in, but no change in temperature: melting and boiling",
@@ -232,7 +238,8 @@
     "Steam at 100 degrees burns your skin worse than water at 100 degrees, because the steam gives out all its hidden heat as it turns back to water."
    ],
    "art": "A line graph of temperature against time with a flat piece at 0 and another flat piece at 100, and arrows for heat going in all the time.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Making heat from movement",
@@ -245,7 +252,8 @@
     "A meteor glows as it falls into the air, because the air in front of it is squashed so hard that it becomes very hot."
    ],
    "art": "A paddle wheel in a jar of water turned by a weight on a string, with a thermometer in the water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Things grow bigger when they are warm",
@@ -258,7 +266,8 @@
     "A thick glass of cold water can crack if you pour boiling water in, because the inside grows before the outside."
    ],
    "art": "A railway track with a small gap between two rails, and a thermometer reading 40 in the sun.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Cooling by evaporation",
@@ -271,7 +280,8 @@
     "Dogs pant, and elephants flap their wet ears, to lose heat by evaporation."
    ],
    "art": "A clay matka with tiny water drops seeping through its wall and arrows of heat leaving with the evaporating water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A body that stays at 37 degrees",
@@ -284,7 +294,8 @@
     "A hen's body is about 41 degrees, warmer than yours."
    ],
    "art": "A child with thermometer reading 37, a hen reading 41 and a lizard on a rock, with arrows for heat in and out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The coldest and the hottest",
@@ -306,7 +317,8 @@
      "who": "Some physicists",
      "explanation": "Hot and cold do not work the same way. There is a coldest temperature. There may also be a hottest one, but to find it we would need a theory that joins gravity and quantum physics, and nobody has that theory yet."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -463,10 +475,10 @@
    "Where did the heat in the drums come from in the afternoon, and where had it gone by morning?"
   ],
   "art": [
-   "A green hillside of tea bushes above Munnar in morning mist, with a small house and a shed roofed in clear plastic.",
+   "A green hillside of tea bushes above Munnar in morning mist, with a small house and a shed roofed in clear plastic. Mist rolls between the tea rows, and pale sun lights the shed.",
    "A girl in a school uniform and her uncle filling three blue drums with buckets of water inside a plastic-roofed shed in the afternoon sun.",
    "Night in the shed with a lantern, two thermometers, a flask of tea, and the girl and her uncle sitting beside the drums.",
-   "A white frosty valley at dawn, with black wilted bean plants in an open plot and healthy tomato plants in the shed beside it.",
+   "A white frosty valley at dawn, with black wilted bean plants in an open plot and healthy green tomato plants inside the clear plastic shed beside it. Frost covers the grass.",
    "A girl drawing the sun, three drums and a cold moon in her notebook while her uncle watches from an upturned bucket."
   ]
  },
@@ -488,55 +500,107 @@
      "items": [
       {
        "f": "A cup of water, 200 grams",
-       "b": "200 calories for each degree"
+       "b": "200 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cup of cooking oil, 200 grams",
-       "b": "about 100 calories for each degree"
+       "b": "about 100 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon, 30 grams",
-       "b": "about 4 calories for each degree"
+       "b": "about 4 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron tawa, 1 kilogram",
-       "b": "about 110 calories for each degree"
+       "b": "about 110 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler, 100 grams",
-       "b": "about 12 calories for each degree"
+       "b": "about 12 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bucket of water, 10 kilograms",
-       "b": "10,000 calories for each degree"
+       "b": "10,000 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pot of water, 2 kilograms",
-       "b": "2,000 calories for each degree"
+       "b": "2,000 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick, 3 kilograms",
-       "b": "about 600 calories for each degree"
+       "b": "about 600 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A katori of dry sand, 150 grams",
-       "b": "about 30 calories for each degree"
+       "b": "about 30 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bucket of dry sand, 10 kilograms",
-       "b": "about 2,000 calories for each degree"
+       "b": "about 2,000 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper vessel, 500 grams",
-       "b": "about 50 calories for each degree"
+       "b": "about 50 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aluminium pan, 400 grams",
-       "b": "about 90 calories for each degree"
+       "b": "about 90 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden spoon, 30 grams",
-       "b": "about 12 calories for each degree"
+       "b": "about 12 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in a small room, 36 kilograms",
@@ -544,7 +608,11 @@
       },
       {
        "f": "A cup of tea, 150 grams",
-       "b": "about 150 calories for each degree"
+       "b": "about 150 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby's body, 5 kilograms",
@@ -556,31 +624,59 @@
       },
       {
        "f": "A glass of milk, 250 grams",
-       "b": "about 230 calories for each degree"
+       "b": "about 230 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bottle of coconut water, 1 kilogram",
-       "b": "about 1,000 calories for each degree"
+       "b": "about 1,000 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lump of ice, 100 grams",
-       "b": "about 50 calories for each degree"
+       "b": "about 50 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An idli, 40 grams",
-       "b": "about 30 calories for each degree"
+       "b": "about 30 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel dosa tawa, 800 grams",
-       "b": "about 90 calories for each degree"
+       "b": "about 90 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker pot of dal, 3 kilograms",
-       "b": "about 2,700 calories for each degree"
+       "b": "about 2,700 calories for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold bangle, 20 grams",
-       "b": "less than 1 calorie for each degree"
+       "b": "less than 1 calorie for each degree",
+       "img": {
+        "src": "media/cards/heat-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -896,7 +992,8 @@
      },
      "context": "In this step, you draw the graph and explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil and Water in a Warm Bath: which warms faster?\": two laboratory thermometers that read from about minus 10, two steel tumblers of the same size and shape, 100 millilitres of cooking oil, 100 millilitres of tap water, wide pan or basin, two spoons, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1054,7 +1151,8 @@
      },
      "context": "In this step, you explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Katori and the Bowl: which melts more ice?\": steel katori or small steel bowl that holds about 300 millilitres, bowl that holds about 2 litres, 12 ice cubes from the same tray, hot water: half boiled and half tap water, laboratory thermometer, two spoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1200,7 +1298,8 @@
      },
      "context": "In this step, you draw the graph and explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stuck at Zero: where does the heat go while ice melts?\": laboratory thermometer that reads from about minus 10, thin steel tumbler of about 250 millilitres, 4 ordinary ice cubes, basin with about 2 litres of warm tap water, spoon, optional. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1326,7 +1425,8 @@
      "think": "Air grows by about 1 part in 270 for each degree. Why does a bicycle tyre feel harder after a ride on a hot road?",
      "context": "In this step, you explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balloon on the Bottle: does warm air take up more room?\": empty, small round balloon, soft string or a tape measure, two basins: one, thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1434,7 +1534,8 @@
      "think": "If rubbing could make heat without end, could heat be a fluid stored inside things? What else could heat be?",
      "context": "In this step, you think about what the three tests have in common."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Heat from Movement: hands, a paper clip and a rubber band\": large metal paper clip, thick rubber band, your own hands, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1567,7 +1668,8 @@
      "parent": "A good answer sounds like this. What I think: evaporating water cools what it leaves. What I saw: the wet thermometer read lower than the dry one. Why: the fastest water particles leave and carry heat away.",
      "context": "In this step, you explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wet and Dry: does water on a thermometer cool it?\": two thermometers, strip of thin cotton cloth, two rubber bands, bottle of water and a second bottle of the same size, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1706,7 +1808,8 @@
      "think": "Your body also gets about 5 to 6 kilocalories from each gram of groundnut. What does your body do with it?",
      "context": "In this step, you compare your result with the real heat in a groundnut and think about where the rest went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How much heat is in a groundnut?\": one plain unsalted dry-roasted groundnut, bamboo skewer or a long pin, small thin steel katori, pair of tongs or a folded cloth, thermometer, kitchen scale that reads in grams. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1841,7 +1944,8 @@
      "think": "How does this explain why a town by the sea has a smaller difference between day and night than a town in the desert?",
      "context": "In this step, you draw the graph and explain what happened, using what you think, what you saw, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sand and Water in the Sun: two plates, two days\": two identical shallow steel plates or two identical plastic boxes with low sides, dry sand or dry fine soil, tap water, two thermometers, sunny balcony, notebook with a table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1958,7 +2062,8 @@
      },
      "context": "In this step, you compare your designs and say why the winner worked."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Warm Night Box: keep a box warm with one litre of hot water\": shoebox with a lid, probe thermometer with a wire, up, old towels, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

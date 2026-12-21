@@ -71,37 +71,44 @@ let voxQ = [],
   voxDone = [],
   voxOn = false,
   voxPaused = false,
-  voxCur = "",
-  _vv = null;
-function pickVoice() {
-  if (!("speechSynthesis" in window)) return null;
-  const V = speechSynthesis.getVoices();
-  if (!V.length) return null;
-  const fem = /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|google/i,
-    male = /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar/i,
-    en = V.filter((v) => /en[-_]IN/i.test(v.lang));
-  return (
-    en.find((v) => fem.test(v.name) && !male.test(v.name)) ||
-    en.find((v) => !male.test(v.name)) ||
-    en[0] ||
-    V.find((v) => /^en/i.test(v.lang) && /female|samantha|zira|susan|karen|moira|tessa/i.test(v.name)) ||
-    V.find((v) => /^en/i.test(v.lang)) ||
-    null
-  );
+  voxCur = "";
+const voxRate = () => S.voiceRate || 0.8,
+  voxPitch = () => S.voicePitch || 1.05;
+// the pitch or speed the family set with a slider
+function voxTune(what, value) {
+  S[what === "pitch" ? "voicePitch" : "voiceRate"] = value;
+  save();
 }
-const voxRate = () => S.voiceRate || 0.8;
+// the sentences of a text, one by one: the phone's voice does better with short pieces
+const voxSentences = (text) =>
+  (
+    String(text)
+      .replace(/\s+/g, " ")
+      .replace(/ ?([·•]) ?/g, ". ")
+      .match(/[^.!?।:;]+[.!?।:;]*/g) || []
+  )
+    .map((x) => x.trim())
+    .filter((x) => x.length > 1);
+// the name IAm is said as two clear words, "Eye Am", not run together as "yam"; "I am IAm" gets a beat between them
+const voxSay = (t) =>
+  String(t)
+    .replace(/\bI am IAm\b/g, "I am, Eye Am")
+    .replace(/\bIAm\b/g, "Eye Am");
+// one piece to say: the voice is the one chosen in the phone's own settings; the speed and pitch are the family's
+function voxUtter(t) {
+  const u = new SpeechSynthesisUtterance(voxSay(t));
+  u.lang = "en-IN";
+  u.rate = voxRate();
+  u.pitch = voxPitch();
+  return u;
+}
 function speak(text) {
   if (!("speechSynthesis" in window)) {
     toast("Read-aloud isn't available on this phone's browser.");
     return;
   }
   speechSynthesis.cancel();
-  const parts =
-    String(text)
-      .replace(/\s+/g, " ")
-      .replace(/ ?([·•]) ?/g, ". ")
-      .match(/[^.!?।:;]+[.!?।:;]*/g) || [];
-  voxQ = parts.map((x) => x.trim()).filter((x) => x.length > 1);
+  voxQ = voxSentences(text);
   voxDone = [];
   voxOn = !!voxQ.length;
   voxPaused = false;
@@ -118,15 +125,7 @@ function voxNext() {
   }
   voxCur = t;
   voxDone.push(t);
-  const u = new SpeechSynthesisUtterance(t),
-    v = _vv || (_vv = pickVoice());
-  u.lang = v?.lang || "en-IN";
-  if (v)
-    try {
-      u.voice = v;
-    } catch (e) {}
-  u.rate = voxRate();
-  u.pitch = 1.05;
+  const u = voxUtter(t);
   u.onend = () => {
     if (voxCur === t) setTimeout(voxNext, S.voiceGap ?? 450);
   };
@@ -220,20 +219,20 @@ function readable(el) {
     .replace(/\s+/g, " ")
     .trim();
 }
+// what is read: the lesson player's step, else the window that is open, else the page on screen (a page is drawn in #main)
 function readNow() {
-  if (sheet.open) {
-    const st = document.querySelector("#sheetBody .stage");
-    if (st) return speak(readable(st));
+  const st = document.querySelector("#sheetBody .stage, #main .stage");
+  if (st) return speak(readable(st));
+  if (sheet.open)
     return speak(
       document.getElementById("sheetTitle").textContent + ". " + readable(document.getElementById("sheetBody")),
     );
-  }
   speak(readable(document.getElementById("main")));
 }
 function autoRead() {
-  if (S.autoRead && sheet.open && ui.sheet?.mode === "player")
+  if (S.autoRead && ui.sheet?.mode === "player")
     setTimeout(() => {
-      const st = document.querySelector("#sheetBody .stage");
+      const st = document.querySelector("#sheetBody .stage, #main .stage");
       if (st) speak(readable(st));
     }, 250);
 }

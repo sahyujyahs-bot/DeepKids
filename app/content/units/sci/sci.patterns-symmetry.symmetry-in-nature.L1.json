@@ -69,7 +69,8 @@
     }
    ],
    "context": "This card says what symmetry means. You looked for it in the Leaf Look and the Mirror Test.",
-   "art": "Four pictures in a row: a butterfly, a spoon and the letter A, each with a dotted line down the middle, and a chappal with a question mark."
+   "art": "Four pictures in a row: a butterfly, a spoon and the letter A, each with a dotted line down the middle, and a chappal with a question mark.",
+   "tier": "req"
   },
   {
    "concept": "Why a mirror shows the other half",
@@ -92,7 +93,8 @@
     }
    ],
    "context": "This card says why the Mirror Test works. Read it after you have done the test.",
-   "art": "A hand mirror standing upright on the middle of a letter A, showing a whole A, beside a mirror on a letter F showing a strange new shape."
+   "art": "A hand mirror standing upright on the middle of a letter A, showing a whole A, beside a mirror on a letter F showing a strange new shape.",
+   "tier": "req"
   },
   {
    "concept": "Why butterflies, fish and people have two matching sides",
@@ -115,7 +117,8 @@
     }
    ],
    "context": "This card says why so many living beings have two matching sides.",
-   "art": "A butterfly flying straight towards a hibiscus flower, a fish swimming with a fin on each side, and a child walking along a straight line on the floor."
+   "art": "A butterfly flying straight towards a hibiscus flower, a fish swimming with a fin on each side, and a child walking along a straight line on the floor.",
+   "tier": "rec"
   },
   {
    "concept": "Nearly, never exactly",
@@ -138,7 +141,8 @@
     }
    ],
    "context": "This card is about the surprise in the Mirror Test, when the mirror face did not quite look like the real person.",
-   "art": "A photo of a smiling woman's face, and beside it two mirror-made faces, one a little wider and one a little narrower, both looking almost like her."
+   "art": "A photo of a smiling woman's face, and beside it two mirror-made faces, one a little wider and one a little narrower, both looking almost like her.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -480,7 +484,8 @@
       "why": "The letter F has no line of symmetry. Its two halves don't match, so the mirror makes a new shape."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Test: can half a thing and a mirror make the whole?\": small flat mirror, picture of a butterfly with her wings spread flat, big flat leaf, steel spoon and a flat steel plate, one chappal and a door key, sheet of paper with a big letter A and a big letter F written on it, printed photo of a face looking straight ahead. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -560,7 +565,8 @@
      },
      "parent": "Each half grows in its own place, so each half has its own small differences. Accept any sensible idea."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Look: run a finger down the middle\": 2 or 3 fresh leaves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -647,7 +653,8 @@
     }
    ],
    "safety": "A grown-up watches, so that no grain goes into a mouth, nose or ear. Keep the grains away from any small child.",
-   "problem": "In a symmetric pattern, every grain on one side has a matching grain on the other side. It is the same kind of grain, and it is the same distance from the middle line. In this activity you build the second half of a butterfly this way."
+   "problem": "In a symmetric pattern, every grain on one side has a matching grain on the other side. It is the same kind of grain, and it is the same distance from the middle line. In this activity you build the second half of a butterfly this way.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Dal Butterfly: build the other half\": sheet of paper with a big butterfly outline drawn by a grown-up, handful each of 3 or 4 kinds of grain or dal, small hand mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -737,7 +744,8 @@
      }
     }
    ],
-   "problem": "When you fold a paper and rub a drawing on one half, the drawing is copied onto the other half. The copy comes out flipped, like a mirror image. The fold is the middle line of the whole picture."
+   "problem": "When you fold a paper and rub a drawing on one half, the drawing is copied onto the other half. The copy comes out flipped, like a mirror image. The fold is the middle line of the whole picture.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Rub-and-Copy Art: fold, rub, and the other half appears\": sheet of plain paper, soft, steel spoon or a coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -858,15 +866,27 @@
       },
       {
        "f": "A chappal",
-       "b": "No. Each chappal is shaped for one foot."
+       "b": "No. Each chappal is shaped for one foot.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Two halves, along its length."
+       "b": "Two halves, along its length.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your hand",
-       "b": "No. Your thumb is on one side only."
+       "b": "No. Your thumb is on one side only.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hibiscus flower",
@@ -878,15 +898,27 @@
       },
       {
        "f": "The letter A",
-       "b": "Two halves, down the middle."
+       "b": "Two halves, down the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The letter F",
-       "b": "No. No line works."
+       "b": "No. No line works.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flat steel plate (thali)",
-       "b": "Two halves, down the middle."
+       "b": "Two halves, down the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A curry leaf",
@@ -898,7 +930,11 @@
       },
       {
        "f": "A door key",
-       "b": "No, for most keys."
+       "b": "No, for most keys.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your face",
@@ -906,7 +942,11 @@
       },
       {
        "f": "A question mark",
-       "b": "No. No line works."
+       "b": "No. No line works.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1178,7 +1218,8 @@
       "why": "The middle vein is the line where the leaf folds into two halves that nearly match. That line is its line of symmetry."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Leaf Rubbing Book: one leaf a day\": 3 sheets of paper, wax crayons, fresh leaf each day. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1269,7 +1310,8 @@
       "why": "A clip on each wing in the same place makes the two sides match again. Then the butterfly balances along her middle line."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balancing Butterfly\": piece of thin card, scissors, pencil that does not roll, 2 paper clips, bit of tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

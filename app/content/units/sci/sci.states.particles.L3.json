@@ -102,7 +102,8 @@
      "explanation": "Settled the question by studying the jiggling of tiny grains in water, which the atoms were knocking about. Before him, some scientists, such as Ernst Mach, still doubted atoms."
     }
    ],
-   "art": "Three boxes side by side: particles packed in neat rows for a solid, particles close but jumbled for a liquid, and a few particles far apart for a gas."
+   "art": "Three boxes side by side: particles packed in neat rows for a solid, particles close but jumbled for a liquid, and a few particles far apart for a gas.",
+   "tier": "req"
   },
   {
    "context": "This card explains what happens to sugar in water.",
@@ -124,7 +125,8 @@
      "explanation": "Showed in 1905 to 1908 that dissolved particles are real and keep moving, jostled by water molecules. The sugar is spread through the tea as separate molecules."
     }
    ],
-   "art": "A sugar grain drawn as a block of tiny particles, with water particles pulling particles off its corners and edges and carrying them away."
+   "art": "A sugar grain drawn as a block of tiny particles, with water particles pulling particles off its corners and edges and carrying them away.",
+   "tier": "req"
   },
   {
    "context": "This card is about the balance test, where you weighed sugar before and after it dissolved.",
@@ -146,7 +148,8 @@
      "explanation": "In the 1780s he showed by weighing that matter is never lost in any change. The sugar and the water together weigh what they weighed before."
     }
    ],
-   "art": "A bottle of water and a paper packet of sugar on one pan of a balance, and the same bottle of clear sugar water with the empty paper on the same pan, both balanced level."
+   "art": "A bottle of water and a paper packet of sugar on one pan of a balance, and the same bottle of clear sugar water with the empty paper on the same pan, both balanced level.",
+   "tier": "rec"
   },
   {
    "context": "This card sorts out two words people often mix up.",
@@ -168,7 +171,8 @@
      "explanation": "Keep two words. Melting needs heat to loosen a solid by itself. Dissolving needs a liquid to pull the particles away, and works in the cold."
     }
    ],
-   "art": "Two pictures side by side: sugar grains in a dry pan on a flame turning brown and runny, and sugar in a glass of cold water disappearing."
+   "art": "Two pictures side by side: sugar grains in a dry pan on a flame turning brown and runny, and sugar in a glass of cold water disappearing.",
+   "tier": "rec"
   },
   {
    "context": "This card is about the race between a kalkandu lump, sugar grains and powdered sugar.",
@@ -190,7 +194,8 @@
      "explanation": "Use the same rule to design tablets, so that they dissolve in the stomach at just the right speed, some fast and some slowly over hours."
     }
    ],
-   "art": "One big sugar cube beside the same cube crushed into many small pieces, with arrows showing water reaching every small piece from all sides."
+   "art": "One big sugar cube beside the same cube crushed into many small pieces, with arrows showing water reaching every small piece from all sides.",
+   "tier": "rec"
   },
   {
    "context": "This card is about the tall glass test, where sugar lay at the bottom without stirring.",
@@ -212,7 +217,8 @@
      "explanation": "Know by stirring that mixing is much faster than waiting. Stirring carries the liquid itself, and waiting depends on slow spreading."
     }
    ],
-   "art": "A tall glass of water with a thick, clear, shimmering layer at the bottom, and a straw dipping into it."
+   "art": "A tall glass of water with a thick, clear, shimmering layer at the bottom, and a straw dipping into it.",
+   "tier": "rec"
   },
   {
    "context": "This card asks what particles are made of, which goes beyond this lesson.",
@@ -238,7 +244,8 @@
      "explanation": "Say the nucleus is made of quarks. Some theories say quarks are made of something smaller, but nobody has shown it."
     }
    ],
-   "art": "A zoom in four circles: a sugar grain, a sugar particle as a cluster of 45 balls, one atom, and a faint shimmering field."
+   "art": "A zoom in four circles: a sugar grain, a sugar particle as a cluster of 45 balls, one atom, and a faint shimmering field.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -379,8 +386,8 @@
   ],
   "art": [
    "A small juice stall by a busy bus stand in Madurai, with a jar of lemons, a tall bottle of clear syrup, and a nine-year-old girl squeezing a lemon.",
-   "A tired bus conductor in khaki holding a glass of lemon juice up to the light, frowning.",
-   "Close-up of the glass, with a faint shimmering layer at the bottom, and a line of small black ants on the counter heading to a sticky ring.",
+   "A glass of lemon drink with a straw on a street-stall counter, a steel water can with a tap, a jug of sugar syrup and a half-squeezed lemon. The syrup has been poured into the glass first, and cold water added. Warm afternoon light. No people.",
+   "Close-up of a clear glass of lemon drink with a faint shimmering syrup layer at the bottom. Beside it on a counter, a line of small black ants walks to a faint sticky ring where a glass once stood, not to a wet water ring.",
    "The girl lifting a straw out of the glass with her finger pressed on its top, letting drops fall onto a steel spoon.",
    "Night at the stall: the aunt and the girl washing glasses together under a bulb, and a hand-written sign on the syrup bottle saying STIR TEN TIMES."
   ]
@@ -887,7 +894,8 @@
      "art": "The bottle of clear water and the empty paper back in bag A, the straw still pointing at the line.",
      "caption": "4. Put it all back. Where does the straw point?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hanger Balance: does vanished sugar still weigh anything?\": 2 identical small plastic bottles with caps, plastic coat hanger with a hook, 2 small polythene bags or cloth bags with handles, drinking straw, sugar: 4 level teaspoons, small cup, clean steel spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1060,7 +1068,8 @@
      "art": "A hand stirring a glass slowly while a phone timer runs, a small kalkandu lump with rounded corners at the bottom of another glass.",
      "caption": "3. Stir 5 times every 30 seconds. Time until it is gone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lump, Grains or Powder: which sugar dissolves first?\": kalkandu, ordinary sugar, powdered sugar, 3 clear glasses or tumblers of the same size, jug of water at room temperature, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1138,7 +1147,8 @@
      "art": "A child's drawing of a glass of water seen zoomed in, with small circles and dots in it.",
      "caption": "2. Draw what you would see if you were tiny."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Did the Sugar Go? look, wonder and draw\": clear glass of water, teaspoon of sugar and a spoon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1233,7 +1243,8 @@
      "art": "A rolling pin pressing on a folded sheet of paper with sugar inside, and white powder in the opened paper.",
      "caption": "3. Crush sugar into powder. Is it still sweet?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Zoom In on a Grain: sugar, salt and kalkandu\": magnifying glass, few grains of sugar, sheet of black or dark paper, rolling pin or a steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1329,7 +1340,8 @@
      "art": "Two steel spoons with a few drops each, labelled top and bottom.",
      "caption": "3. Taste each. Then stir and taste the top again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sweet at the Bottom: does sugar spread by itself?\": tall clear glass of water, 3 teaspoons of sugar, 2 clean drinking straws and 2 clean steel spoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1407,7 +1419,8 @@
      "art": "The same card with many small ants crowded round the drop marked S, and none at W.",
      "caption": "2. Check after 15 and 30 minutes. Count the ants."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Ants: can they find sugar we can't see?\": small piece of card or a steel plate, little sugar water, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1524,7 +1537,8 @@
      "art": "A sheet of paper with four outlines of the open tablet, each smaller than the last, labelled days 1, 3, 5 and 7.",
      "caption": "3. Check the open one on days 3 and 5. Trace it on day 7. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shrinking Camphor: a 7-day watch\": 2 camphor tablets of the same size, small saucer, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1595,7 +1609,8 @@
      "art": "A steel plate in a sunny window with two dried patches, one faint ring and one sticky shiny patch.",
      "caption": "2. Try weighing, drying or sticky fingers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Prove It's There, Without Tasting\": glass of sugar water and a glass of plain water that look the same, steel plate or a sheet of black paper, kitchen paper, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1673,7 +1688,8 @@
      "art": "A steel jug of golden-brown panakam being poured through a cloth strainer into tumblers.",
      "caption": "3. Strain it, add spices, and serve."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Quick Panakam: dissolve the jaggery fast\": small block of jaggery, jug of cold water, grater, spoon and a strainer or clean cloth, pinch of dry ginger powder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

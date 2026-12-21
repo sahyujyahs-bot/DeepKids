@@ -90,7 +90,8 @@
     "A cockroach and a mosquito are insects too."
    ],
    "perspectives": [],
-   "art": "A big labelled drawing of an ant: head with two antennae, thorax with six legs, and abdomen."
+   "art": "A big labelled drawing of an ant: head with two antennae, thorax with six legs, and abdomen.",
+   "tier": "req"
   },
   {
    "concept": "A spider is not an insect",
@@ -104,7 +105,8 @@
     "A scorpion: eight legs, so a scorpion is in the spider group too."
    ],
    "perspectives": [],
-   "art": "An ant and a spider side by side, the same size, with their legs numbered: 6 on the ant and 8 on the spider, and their body parts outlined."
+   "art": "An ant and a spider side by side, the same size, with their legs numbered: 6 on the ant and 8 on the spider, and their body parts outlined.",
+   "tier": "req"
   },
   {
    "concept": "A worm has no legs",
@@ -118,7 +120,8 @@
     "Earthworms in a vermicompost bin, turning vegetable peels into soil."
    ],
    "perspectives": [],
-   "art": "Three drawings of one earthworm moving: front end stretched long and thin, then the body short and fat, then stretched again further along."
+   "art": "Three drawings of one earthworm moving: front end stretched long and thin, then the body short and fat, then stretched again further along.",
+   "tier": "rec"
   },
   {
    "concept": "Small bodies are strong for their size",
@@ -132,7 +135,8 @@
     "A person can carry a school bag, but not a load as big as the person."
    ],
    "perspectives": [],
-   "art": "On the left, an ant holding up a crumb bigger than her head. On the right, a girl trying to lift a sofa as big as herself, and not managing."
+   "art": "On the left, an ant holding up a crumb bigger than her head. On the right, a girl trying to lift a sofa as big as herself, and not managing.",
+   "tier": "rec"
   },
   {
    "concept": "Insects sense, learn and choose",
@@ -154,7 +158,8 @@
      "explanation": "We can see what insects do, but not what they feel. Many of their actions are built into their bodies from birth. We should be careful before saying that an insect enjoys something the way a child does."
     }
    ],
-   "art": "A fuzzy bumblebee pushing a small yellow ball across a floor, with two more bees watching."
+   "art": "A fuzzy bumblebee pushing a small yellow ball across a floor, with two more bees watching.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -288,7 +293,7 @@
    "A girl and a younger boy squatting on a kitchen floor in a Chennai flat, looking at a tiny ant carrying a white crumb, with their grandmother bending over them in reading glasses.",
    "The girl on a step stool looking through a magnifying glass at a thin-legged spider in the corner of a bathroom ceiling.",
    "An orange plain tiger butterfly with black edges and white spots drinking from pink nithyakalyani flowers in an old paint tin on a balcony, with two tiny front legs folded under her head.",
-   "Three earthworms on a wet path after rain, and a grandmother lifting one onto the soil with a leaf."
+   "Three earthworms on a wet path after rain, shiny and pink. Beside them, a large green leaf lying on the path where one worm is being moved onto soil. Puddles and a small green plant at the path edge."
   ]
  },
  "experiments": [
@@ -447,7 +452,8 @@
      ],
      "parent": "A strong answer uses the numbers: 'All 5 tiny crumbs went, 2 rice crumbs went, and no big pieces moved.' Different ants give different results, and that is fine. Now read the card 'Small bodies are strong for their size'."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crumb Test: how big a crumb can an ant carry?\": one plain sweet biscuit, sheet of white paper, spoon, few grains of sugar, magnifying glass, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -560,7 +566,8 @@
      "say": "Thank you, worms. Let's put them back in the soil, where they live.",
      "kid": "Put the worms back in the soil. Wash your hands."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Damp or Dry: where does an earthworm go? (if you can get earthworms)\": 3, steel plate or a tray, two pieces of paper towel or newspaper, little water, cloth or a second plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -638,7 +645,8 @@
      "say": "Which ones are insects? Which ones are spiders? Were there any with no legs, or lots of legs?",
      "kid": "Sort your list. Six legs, eight legs, or other?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Shares Our Flat? A small creature hunt\": torch, magnifying glass, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -727,7 +735,8 @@
       "why": "All six legs join the thorax, the middle part. The head has the eyes, mouth and antennae."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build an Insect and a Spider from Dough\": lump of atta dough, 14 short pieces of broom stick or toothpick, 2 more short pieces, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -801,7 +810,8 @@
      "parent": "A 25 kg rice sack weighs about as much as a child in Class 2. Many ants can carry more than their own weight. This is the idea on the card 'Small bodies are strong for their size'.",
      "think": "Is the ant strong, or is the ant small? Or both?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"If I Were an Ant: draw a load my size\": old newspapers, crayon or sketch pen, cello tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -854,7 +864,8 @@
      "kid": "Count her legs. Look near her head. Find her long tongue.",
      "parent": "Many butterflies, like the plain tiger and the common crow, hold their two small front legs folded up. They seem to have four legs. A photo zoomed in shows all six."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Butterfly Watch (if a butterfly visits your balcony or a park nearby)\": flowering plant on a balcony, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1225,7 +1236,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Small Creature Diary: one window, five days\": notebook with a page, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1311,7 +1323,8 @@
       "why": "A spider's web has many thin threads, close together, and the spiral threads are sticky. An insect who flies in gets stuck. Your web worked better when the gaps were small or the threads were sticky."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Web Builder: make a web that catches the most paper flies\": clothes hanger, sewing thread or wool, cello tape, sheet of newspaper, children's scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.current-and-resistance.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Voltage vs Current Made Easy | Simple Water Analogy",
+    "channel": "Bolt \\u0026 Volt",
+    "mins": 5,
+    "youtube": "xKBKXzJtE9E",
+    "why": "Voltage, current and resistance are compared with water flowing through pipes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Series and Parallel Circuits | Electricity | Physics | FuseSchool",
+    "channel": "FuseSchool - Global Education",
+    "mins": 4,
+    "youtube": "8Z0jhQeYDUE",
+    "why": "Bulbs in a row and bulbs in branches are compared, and the brightness of each bulb is explained."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Superconductivity Explained in Simple Words",
+    "channel": "Science ABC",
+    "mins": 4,
+    "youtube": "681nX33wfLI",
+    "why": "A superconductor loses all its electrical resistance when cold, and the video says what is still not known."
+   }
+  }
+ ]
+}

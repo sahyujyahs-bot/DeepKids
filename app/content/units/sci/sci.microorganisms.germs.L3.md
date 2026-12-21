@@ -689,16 +689,16 @@ Paati went home to Tiruchi a week later, without a cough. On the phone that nigh
 - How many people do you think pressed the lift button today?
 
 ## Jokes
-- Why did the germ cross the road? *They didn't. They got a ride on someone's hand.*
-- What is a germ's favourite game? *Pass the parcel.*
-- Why was the door handle so tired? *Everyone kept shaking its hand.*
-- What did John Snow take away from the pump? *A handle on the problem.*
-- Why did the virus fail at hide and seek? *Every time, someone sneezed and gave them away.*
-- Why did the elbow feel proud? *It finally caught a sneeze.*
-- Which bacteria are good at maths? *The ones that multiply.*
-- Why is a bacterium never alone for long? *Twenty minutes later, there were two of them.*
-- Why was the cold virus so happy at the cricket match? *Everyone was clapping and high-fiving.*
-- How do germs get to school? *On the school bus, holding on to every handle.*
+- What do germs use to travel around the world? *Hand luggage.*
+- What did the soap say to the germs? *“You’re in hot water now!”*
+- Why did the cricketer wash his hands before the match? *He wanted a clean sweep.*
+- What is a germ’s favourite school subject? *Hand-writing.*
+- Why did the door handle ask for a day off? *It was tired of being pulled around.*
+- Why do germs hate the Happy Birthday song? *You sing it twice while you wash your hands, and they are never invited to the party.*
+- What do you call wiping a table with a dirty cloth? *A pool party for germs.*
+- Knock, knock. Who’s there? Achoo. Achoo who? *Bless you! Now use your elbow.*
+- Why does an elbow make a good goalkeeper? *It never lets a sneeze get past.*
+- What do two germs say when they meet on a door handle? *“Small world!”*
 
 ## Connected maths
 - In the door handle count, a family touched the handle 18 times between 5 and 9 in the evening. That is 4 hours. About how many touches is that each hour? **About 4 or 5 touches each hour.**. There were 18 touches in 4 hours. Four touches an hour would make 16, and five touches an hour would make 20. 18 is between 16 and 20, so it is about 4 or 5 touches an hour. (queues `math.division.sharing-and-grouping.L3`)

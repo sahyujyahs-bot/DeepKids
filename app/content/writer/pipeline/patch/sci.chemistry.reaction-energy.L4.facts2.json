@@ -1,0 +1,28 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "The peace invocation chanted before the Isha Upanishad"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "MOST IMPORTANT: that common Indian washing powders give a rise a child can feel with 2 heaped tablespoons in 4 tablespoons of water. Try several brands. The unit now says some brands give almost none, and that crystal washing soda cools.",
+    "Baking soda and glucose cool the water enough to feel; salt a little; sugar hardly. Doubling powder and doubling water effects.",
+    "Rusting test over five days (salty damp nail first, oiled nail bright).",
+    "Kulfi trick: salty ice freezes the small cup in about 15 to 25 minutes.",
+    "Two-hands test, steel and towel, ink in cool and warm water.",
+    "Instant ice pack 0 to 5 degrees for 10 to 20 minutes and click-disc warmer about 50 degrees: makers' figures, not found on a reference page (Wikipedia 'Ice pack', 'Hand warmer' give no numbers; air-activated warmers can peak near 74 degrees). Compost 55 to 65 degrees and Moritz and Henriques figures are from memory of the standard sources.",
+    "Charaka Samhita on heating and cooling foods (section not named in the unit) and Chandogya 6.12: needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 5 lines confirmed, 1 corrected ('That is whole' is the peace invocation, not the first verse of the Isha Upanishad), 0 softened, 7 left (5 are home trials)."
+  }
+ ]
+}

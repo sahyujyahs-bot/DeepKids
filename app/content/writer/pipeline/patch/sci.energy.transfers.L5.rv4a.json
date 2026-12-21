@@ -1,0 +1,304 @@
+{
+ "unit": "sci.energy.transfers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In the weeks before the monsoon, thousands of fireflies flash together in forests of the Western Ghats, such as those near Bhandardara in Maharashtra."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Ishvarakrishna, in the Samkhya Karika, verse 9, about the 4th or 5th century CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "The effect exists in the cause. Among the five reasons he gives are these: what does not exist cannot be produced, a thing is made only from its own proper material, and not everything can come from everything."
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "'Too cool to make more electricity worth having. So yes, for the turbine it is finished.' She led them on to a row of tall closed vessels joined by fat pipes. 'But cane juice boils at a little over 100. So the same steam goes round the first vessel and boils the juice. The vapour that rises off that juice is cooler again, and we pipe it to the second vessel, where we keep the pressure lower so the juice boils more easily. And that vapour heats the third. An engineer named Norbert Rillieux worked this out in America, long ago. Some people there were slow to trust his idea, and he met prejudice as a Black man.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.4",
+   "value": "Through a small thick window in the boiler wall they saw a roar of orange. 'The steam leaves here at about 400 degrees or more, pushing very hard. Now follow it.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.9",
+   "value": "'Four, here. After the last vessel we have warm water, about 45 degrees. We use it to warm the water that is sprayed on the crushed cane to rinse out the last of its sugar.' Shanthamma spread her hands. 'From every 100 parts of heat in the bagasse, about 15 become electricity and about 60 go into boiling juice. So tell me, at which step did the heat become waste?'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "Chaitra watched the mist curl and disappear. Somewhere inside that warm water was sunlight that a cane plant had stored last year. The sunlight had driven a turbine, boiled juice three times and rinsed the crushed cane. Now it was heating a pond and the air above a pond."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "Only one part in ten thousand of the sunlight that falls on a grassland ends up as tiger. Is the tiger an inefficient use of sunlight?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.hint",
+   "value": "Ask whose purpose the word 'use' assumes. Then ask what the other 9,999 parts did along the way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "The 'lost' nine tenths at each step is not lost. It is the energy the deer and the tiger lived on, and that energy left them as heat."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "The Charvaka thinkers of ancient India, who held that mind and self end with the body, and many scientists today"
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.who",
+   "value": "The Institute of Physics in Britain and several science educators, since the 2000s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "Energy planners draw Sankey diagrams of a whole country's energy, from coal, oil, sunlight and wind on the left to homes, farms, factories and transport on the right."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "One link at 90 per cent sounds good. But chains have many links, and each takes its share of what the one before delivered. Follow the light from an LED bulb back to a coal power station. Burn coal holding 100 joules. The power station turns about 35 of them into electrical energy. The power lines and transformers of India lose about 15 to 20 of every 100 units on the way, so about 29 joules reach the home. The LED turns about 35 per cent of that into light. Thirty-five per cent of 29 is about 10. So about 10 joules of light come out of 100 joules of coal. The other 90 became heat somewhere along the way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.concept",
+   "value": "Living energy chains: about 1 part in a hundred of sunlight is stored by plants, and about 1 part in 10 passes up at each step of feeding"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Now count the longest chain of all. Sunlight falls on a field of grass. The grass plants store about 1 per cent of that energy as new growth. A chital deer who eats the grass uses most of that energy to move, to stay at a steady temperature and to live. Only about a tenth becomes more deer. A tiger who eats the deer keeps about a tenth again. Multiply the links, as for any chain. From 10,000 joules stored in grass, about 1,000 become deer and roughly 100 become tiger. In 1942 the young American ecologist Raymond Lindeman worked this out for a lake. The figure of one tenth is a rough average, and real figures range widely."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "The share passed on ranges from roughly 1 part in a hundred to more than 3 parts in 10, depending on the living beings. Many also feed at several levels at once, so neat levels are a simplification."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A filament bulb makes light by getting very hot, and wastes 95 per cent. A firefly has a different way. In a firefly's light organ, a molecule called luciferin joins with oxygen, helped by an enzyme. The reaction gives off light directly, and the organ does not heat up. For decades books said that nearly 90 of every 100 reactions gave a flash of light, from a measurement made in 1960. In 2008 a team in Japan measured again with better instruments and found roughly 41 of every 100. That is still far better than a filament. LED lamps also make light directly, without needing to be hot, though by a different route."
+  },
+  {
+   "op": "set",
+   "path": "terms.7.example",
+   "value": "A motor that is given 100 joules and gives out 80 joules of movement has an efficiency of 80 per cent."
+  },
+  {
+   "op": "set",
+   "path": "terms.7.art",
+   "value": "A simple drawing: A motor that is given 100 joules and gives out 80 joules of movement has an efficiency of 80 per cent."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.p",
+   "value": "Link 1 is given 100 joules and passes on 80. Link 2 passes on 50 of those. How many joules does link 2 waste?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.p",
+   "value": "A machine is given 200 joules and gives out 50 joules of useful energy. What is its efficiency?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "A motor is given 500 joules and gives out 400 joules of movement. What is wasted, and what is the efficiency?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "The same useful energy is needed. B delivers 40 per cent and so must be given 100 ÷ 40 as much, which is twice A's 100 ÷ 80."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Work out the share of the first bounce as the height divided by the 100 centimetres of the drop. Then work out the second bounce share. Check: is the second bounce height about the first share multiplied by the first bounce height?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.2.art",
+   "value": "A page with three chains of numbers going down from a first 100."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Cut out the 12 cards. Read round 1 together. Write a ranking, then work out each route, starting with 100 joules."
+  },
+  {
+   "op": "set",
+   "path": "warmup.2.q",
+   "value": "A machine is given 100 joules and gives out 40 joules of useful energy. What is its efficiency?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "six identical glass marbles, with a few spares because marbles roll away"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0.item",
+   "value": "a strip of thin, bendy card about 1 metre long and 8 centimetres wide, from a cereal box or a file cover"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "A grown-up cuts a strip of thin, bendy card about 1 metre long and 8 centimetres wide. Fold it lengthwise into a V, pressing the crease with a ruler. Rest each end on a pile of books about 10 centimetres high. The middle should sag to the table in a smooth curve. If the card stays straight, push the middle down and tape it to the table with a loop of masking tape, so that both slopes are smooth and alike. Mark each centimetre along both slopes from the bottom."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "A wobble means the channel is too wide or kinked. A lone marble usually climbs to somewhere between half and nine tenths of the release mark."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "The marbles in a row must touch at the bottom. In a smooth sag, gravity pushes them together. The last marble usually climbs less than the lone one did. The biggest drop is usually from the lone marble to a row of one, because a rolling marble keeps some of its energy as spin when it hits."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.item",
+   "value": "Thin bendy card, such as a cereal box"
+  },
+  {
+   "op": "set",
+   "path": "buy.4.why",
+   "value": "The channel of the Marble Relay. A cereal box or a file cover is free."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.plan",
+   "value": "A notebook back works too. If the card is stiff, tape the middle down to make the sag."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14",
+   "value": {
+    "t": "write",
+    "p": "A school buys fans that need half the electricity, and then runs them in two more classrooms. Has energy been saved? Has anything good happened?",
+    "a": "A good answer says that some of the saving is taken back by the extra use, so the total may be little changed. The extra classrooms may be cooler and better for learning, so something good has also happened.",
+    "why": "Saving and benefit are not the same thing.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "count",
+    "p": "A chain has links of 80, 50 and 25 per cent. What per cent of the energy gets through all three?",
+    "a": "10",
+    "why": "80 per cent of 100 is 80. 50 per cent of 80 is 40. 25 per cent of 40 is 10.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "write",
+    "p": "In the Marble Relay we run each setup three times and use the middle value. Why?",
+    "a": "A good answer says that one try can be a fluke, for example if a marble wobbles. The middle value is not pulled far by one odd try.",
+    "why": "Repeating a test and using the middle value makes the result more trustworthy.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7",
+   "value": {
+    "t": "draw",
+    "p": "Draw a Sankey diagram for a petrol engine: 100 joules of fuel in, 25 to movement and 75 as heat.",
+    "a": "A band of width 100 units on the left splitting into two arrows of widths 25 and 75, labelled movement and heat.",
+    "why": "The widths show where the energy goes.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.2",
+   "value": {
+    "q": "What do we call the energy that ends as heat nobody wanted?",
+    "a": "Wasted energy."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "True or false: a heater that is 100 per cent efficient makes energy from nothing.",
+    "a": "False. It turns all the electricity into heat, which is its job. No energy is made."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why is an energy chain like a relay race?",
+     "a": "Each runner passes on the baton, and a little is dropped at every handover."
+    },
+    {
+     "j": "What is the difference between a watt and a kilowatt-hour?",
+     "a": "One tells how fast you are spending energy. The other tells how much you spent."
+    },
+    {
+     "j": "How is a Sankey diagram different from a road map?",
+     "a": "On a Sankey diagram, the wider the road, the more is travelling down it."
+    },
+    {
+     "j": "Why was a filament bulb put in the box of chicks?",
+     "a": "For chicks, a bulb that gives heat first and light second is just right."
+    },
+    {
+     "j": "What is the most honest rule in physics?",
+     "a": "The conservation of energy. The books always balance."
+    },
+    {
+     "j": "Why is a phone warm after a long video call?",
+     "a": "Some of the battery's energy ended up as heat, and the phone has nowhere else to put it."
+    },
+    {
+     "j": "Why did the cyclist beat the jet plane in the efficiency race?",
+     "a": "She had very good legs and no luggage fees."
+    },
+    {
+     "j": "What is the best way to improve a long chain?",
+     "a": "Strengthen the weakest link. The strong ones are fine already."
+    },
+    {
+     "j": "How many joules does it take to lift a tomato one metre?",
+     "a": "About one. It is the cheapest weight-lifting in physics."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Marbles and dough balls can choke children under 5, so keep them away from small children. Pick up any marble that rolls off the table, because marbles on the floor are slippery underfoot. A grown-up cuts the card."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Drop the ball away from windows and glass. Do not step backwards while watching the bounce. Wipe the floor if it is wet."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.qty",
+   "value": 6
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

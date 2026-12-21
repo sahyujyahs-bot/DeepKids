@@ -1,0 +1,427 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Crust",
+     "meaning": "The thin outer skin of rock on top of the Earth.",
+     "example": "The crust under the sea is thinner than the crust under the Himalaya.",
+     "art": "A simple labelled drawing of this scene: the crust under the sea is thinner than the crust under the Himalaya."
+    },
+    {
+     "term": "Mantle",
+     "meaning": "The thick layer of hot, slowly flowing rock under the crust.",
+     "example": "The mantle is about 2,900 kilometres thick.",
+     "art": "A simple labelled drawing of this scene: the mantle is about 2,900 kilometres thick."
+    },
+    {
+     "term": "Core",
+     "meaning": "The centre of the Earth, made mostly of iron, with a liquid outer part and a solid inner part.",
+     "example": "The churning iron of the core gives the Earth its magnetic field.",
+     "art": "A simple labelled drawing of this scene: the churning iron of the core gives the Earth its magnetic field."
+    },
+    {
+     "term": "Outer core",
+     "meaning": "The liquid layer of iron around the middle of the Earth, which starts about 2,900 kilometres down.",
+     "example": "S waves from an earthquake cannot cross the outer core.",
+     "art": "A simple labelled drawing of this scene: S waves from an earthquake cannot cross the outer core."
+    },
+    {
+     "term": "Inner core",
+     "meaning": "The solid ball of iron at the very centre of the Earth.",
+     "example": "Inge Lehmann found the inner core in 1936 from faint P waves.",
+     "art": "A simple labelled drawing of this scene: Inge Lehmann found the inner core in 1936 from faint P waves."
+    },
+    {
+     "term": "Earthquake",
+     "meaning": "A shaking of the ground when rock that was stuck slips all at once.",
+     "example": "Most earthquakes happen along the edges of plates.",
+     "art": "A simple labelled drawing of this scene: most earthquakes happen along the edges of plates."
+    },
+    {
+     "term": "Seismograph",
+     "meaning": "An instrument that records the shaking when earthquake waves arrive.",
+     "example": "India's National Centre for Seismology keeps more than a hundred seismographs.",
+     "art": "A simple labelled drawing of this scene: India's National Centre for Seismology keeps more than a hundred seismographs."
+    },
+    {
+     "term": "P wave",
+     "meaning": "An earthquake wave that pushes and pulls the rock, and passes through solid and liquid.",
+     "example": "P waves cross the liquid outer core.",
+     "art": "A simple labelled drawing of this scene: P waves cross the liquid outer core."
+    },
+    {
+     "term": "S wave",
+     "meaning": "An earthquake wave that shakes the rock sideways, and passes only through solid.",
+     "example": "No S waves reach the far side of the Earth, because the outer core is liquid.",
+     "art": "A simple labelled drawing of this scene: No S waves reach the far side of the Earth, because the outer core is liquid."
+    },
+    {
+     "term": "Plate",
+     "meaning": "A huge slab of the Earth's stiff outer shell, carrying continents and sea floor together.",
+     "example": "India's plate holds India and part of the Indian Ocean floor.",
+     "art": "A simple labelled drawing of this scene: india's plate holds India and part of the Indian Ocean floor."
+    },
+    {
+     "term": "Fault",
+     "meaning": "A crack in the ground along which rock on one side can move past rock on the other.",
+     "example": "A road built across a fault can be bent a few centimetres each year.",
+     "art": "A simple labelled drawing of this scene: a road built across a fault can be bent a few centimetres each year."
+    },
+    {
+     "term": "Mid-ocean ridge",
+     "meaning": "An underwater mountain chain where two plates move apart and new rock rises to fill the gap.",
+     "example": "The ridge down the middle of the Atlantic is about 16,000 kilometres long.",
+     "art": "A simple labelled drawing of this scene: the ridge down the middle of the Atlantic is about 16,000 kilometres long."
+    },
+    {
+     "term": "Sea-floor spreading",
+     "meaning": "New sea floor forming at a ridge and moving away on both sides.",
+     "example": "The Atlantic grows wider by 2 to 3 centimetres a year.",
+     "art": "A simple labelled drawing of this scene: the Atlantic grows wider by 2 to 3 centimetres a year."
+    },
+    {
+     "term": "Magnetic field",
+     "meaning": "The invisible push and pull around a magnet, which the Earth has too because of the moving iron in its core.",
+     "example": "A compass needle turns to line up with it.",
+     "art": "A simple labelled drawing of this scene: a compass needle turns to line up with it."
+    },
+    {
+     "term": "Mineral",
+     "meaning": "A natural solid with a fixed makeup, found in rocks.",
+     "example": "Tiny grains of an iron mineral in lava line up with the magnetic field.",
+     "art": "A simple labelled drawing of this scene: tiny grains of an iron mineral in lava line up with the magnetic field."
+    },
+    {
+     "term": "Magnetic reversal",
+     "meaning": "A time when the Earth's magnetic field flips, so that a compass would point south.",
+     "example": "The last reversal came before our own species lived, so a compass then would have pointed south.",
+     "art": "A simple labelled drawing of this scene: the last reversal came before our own species lived, so a compass then would have pointed south."
+    },
+    {
+     "term": "Magnetic stripes",
+     "meaning": "Stripes of sea-floor rock whose frozen magnetic direction points one way and then the other.",
+     "example": "They are the same on both sides of a ridge, like a mirror.",
+     "art": "A simple labelled drawing of this scene: they are the same on both sides of a ridge, like a mirror."
+    },
+    {
+     "term": "Subduction",
+     "meaning": "When one plate bends and sinks under another.",
+     "example": "Along the coast of Sumatra and the Andaman Islands, sea floor sinks under a neighbour.",
+     "art": "A simple labelled drawing of this scene: along the coast of Sumatra and the Andaman Islands, sea floor sinks under a neighbour."
+    },
+    {
+     "term": "Trench",
+     "meaning": "A very deep valley in the sea floor, where one plate bends down and slides under another.",
+     "example": "The Mariana Trench is the deepest place in the ocean.",
+     "art": "A simple labelled drawing of this scene: the Mariana Trench is the deepest place in the ocean."
+    },
+    {
+     "term": "Tsunami",
+     "meaning": "A set of huge sea waves, usually started by an earthquake under the sea.",
+     "example": "In December 2004 CE a tsunami crossed the Indian Ocean and reached Tamil Nadu.",
+     "art": "A simple labelled drawing of this scene: in December 2004 CE a tsunami crossed the Indian Ocean and reached Tamil Nadu."
+    },
+    {
+     "term": "Seismic tomography",
+     "meaning": "A way of using earthquake waves from many earthquakes to make a picture of the inside of the Earth.",
+     "example": "It works like a CT scan of the body.",
+     "art": "A simple labelled drawing of this scene: it works like a CT scan of the body."
+    },
+    {
+     "term": "Transform fault",
+     "meaning": "A long crack where two plates slide past each other sideways.",
+     "example": "The San Andreas Fault in California is one.",
+     "art": "A simple labelled drawing of this scene: the San Andreas Fault in California is one."
+    },
+    {
+     "term": "Convection",
+     "meaning": "The slow circling of heated rock or liquid, with hot rock rising and cooler rock sinking.",
+     "example": "Sambar circles in a pot over a flame in the same way.",
+     "art": "A simple labelled drawing of this scene: Sambar circles in a pot over a flame in the same way."
+    },
+    {
+     "term": "Fossil",
+     "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+     "example": "A spiral ammonite shell found high in Spiti is a fossil.",
+     "art": "A simple labelled drawing of this scene: a spiral ammonite shell found high in Spiti is a fossil."
+    },
+    {
+     "term": "Ammonite",
+     "meaning": "A sea animal of long ago, related to the squid and octopus, who lived in a spiral shell.",
+     "example": "Ammonite fossils are found in the rocks of Spiti, which was once under the sea.",
+     "art": "A simple labelled drawing of this scene: ammonite fossils are found in the rocks of Spiti, which was once under the sea."
+    },
+    {
+     "term": "Gondwana",
+     "meaning": "A great southern land that held South America, Africa, India, Australia and Antarctica together.",
+     "example": "Matching fossils on all five lands are a clue that they were once joined.",
+     "art": "A simple labelled drawing of this scene: matching fossils on all five lands are a clue that they were once joined."
+    },
+    {
+     "term": "Pangaea",
+     "meaning": "The supercontinent that held almost all the land about 300 million years ago.",
+     "example": "Gondwana was its southern half.",
+     "art": "A simple labelled drawing of this scene: gondwana was its southern half."
+    },
+    {
+     "term": "Supercontinent",
+     "meaning": "A huge landmass made of almost all the continents.",
+     "example": "Pangaea was one.",
+     "art": "A simple labelled drawing of this scene: pangaea was one."
+    },
+    {
+     "term": "Latitude",
+     "meaning": "How far north or south of the Equator a place is.",
+     "example": "Kanyakumari has a lower latitude than Kashmir.",
+     "art": "A simple labelled drawing of this scene: Kanyakumari has a lower latitude than Kashmir."
+    },
+    {
+     "term": "Palaeomagnetism",
+     "meaning": "The study of the magnetic direction frozen into old rock, which shows the latitude where the rock formed.",
+     "example": "A rock from India can show it once cooled far south of the Equator.",
+     "art": "A simple labelled drawing of this scene: a rock from India can show it once cooled far south of the Equator."
+    },
+    {
+     "term": "Hotspot",
+     "meaning": "A place where hot rock keeps rising from the mantle, so that a plate moving over it leaves a line of volcanoes.",
+     "example": "The Hawaiian Islands are a line made this way.",
+     "art": "A simple labelled drawing of this scene: the Hawaiian Islands are a line made this way."
+    },
+    {
+     "term": "Mantle plume",
+     "meaning": "A narrow column of hot rock that some scientists think rises from near the core to feed a hotspot.",
+     "example": "Whether plumes really exist under every hotspot is debated.",
+     "art": "A simple labelled drawing of this scene: whether plumes really exist under every hotspot is debated."
+    },
+    {
+     "term": "Kimberlite",
+     "meaning": "A rock from deep in the Earth that rises fast in narrow pipes and can carry diamonds up.",
+     "example": "For many centuries almost all the world's diamonds came from India.",
+     "art": "A simple labelled drawing of this scene: For many centuries almost all the world's diamonds came from India."
+    },
+    {
+     "term": "Xenolith",
+     "meaning": "A piece of deep rock carried up to the surface inside a volcano's eruption.",
+     "example": "A xenolith lets people hold a piece of the deep Earth.",
+     "art": "A simple labelled drawing of this scene: a xenolith lets people hold a piece of the deep Earth."
+    },
+    {
+     "term": "Ophiolite",
+     "meaning": "A slice of old sea floor that has been pushed up on to land.",
+     "example": "A line of ophiolites in Ladakh marks where the sea between India and Asia closed.",
+     "art": "A simple labelled drawing of this scene: a line of ophiolites in Ladakh marks where the sea between India and Asia closed."
+    },
+    {
+     "term": "Pressure",
+     "meaning": "How hard something pushes on each patch of a surface.",
+     "example": "Deep in the Earth the pressure is millions of times the pressure of the air.",
+     "art": "A simple labelled drawing of this scene: deep in the Earth the pressure is millions of times the pressure of the air."
+    },
+    {
+     "term": "Diamond-anvil cell",
+     "meaning": "A tool that squeezes a tiny speck of rock between the tips of two diamonds, to copy the pressure and heat deep inside the Earth.",
+     "example": "A laser heats the speck through the clear diamond.",
+     "art": "A simple labelled drawing of this scene: a laser heats the speck through the clear diamond."
+    },
+    {
+     "term": "Zircon",
+     "meaning": "A tiny crystal that can be dated, because uranium inside it slowly changes into lead at a known pace.",
+     "example": "Old zircon crystals are used to ask when the plates began to move.",
+     "art": "A simple labelled drawing of this scene: Old zircon crystals are used to ask when the plates began to move."
+    },
+    {
+     "term": "Volcano",
+     "meaning": "A place where melted rock, gas and ash come out of the Earth.",
+     "example": "Barren Island in the Andaman Sea is a volcano.",
+     "art": "A simple labelled drawing of this scene: barren Island in the Andaman Sea is a volcano."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games",
+   "value": [
+    {
+     "id": "g1",
+     "title": "Plate Detectives: a clue card game with 12 cards",
+     "mins": 25,
+     "players": "2 to 4 players. A parent and a child are enough.",
+     "context": "This is a clue card game. One player reads a clue about the moving ground, and another player says what it shows and why. The back of the card holds the answer.",
+     "setup": [
+      {
+       "art": "Twelve cards cut from a printed sheet and laid in a pile with the clue side up.",
+       "caption": "1. Cut out the 12 cards and shuffle them. Put them in one pile with the clue side up."
+      },
+      {
+       "art": "Two players facing each other, one reading a card aloud and keeping the back hidden.",
+       "caption": "2. The reader holds the card so only they can see the back. The guesser answers aloud."
+      },
+      {
+       "art": "A score sheet with a column for each player and a tick for each point.",
+       "caption": "3. Score 1 point for a good answer and 1 point for a good reason. Add up at the end."
+      }
+     ],
+     "printables": [
+      {
+       "kind": "cards",
+       "title": "12 clue cards (front is the clue, back is the answer and the reason)",
+       "items": [
+        {
+         "f": "Two plates move apart under the Atlantic and hot rock rises into the gap. What forms?",
+         "b": "A mid-ocean ridge, where new sea floor is made."
+        },
+        {
+         "f": "Earthquakes get deeper in a slanting zone under a trench. What does that show?",
+         "b": "A plate is sinking at a slant, down to about 700 kilometres."
+        },
+        {
+         "f": "Name the three layers inside the Earth, from the outside in.",
+         "b": "The crust, the mantle and the core."
+        },
+        {
+         "f": "Which two plates slide past each other at the San Andreas Fault?",
+         "b": "The Pacific plate and the North American plate."
+        },
+        {
+         "f": "The same plant fossil, Glossopteris, is found in India, Africa and South America. What does it suggest?",
+         "b": "The lands were once joined, in the great southern land called Gondwana."
+        },
+        {
+         "f": "A ship tows an instrument across the Atlantic and records stripes in the rock. What does it measure?",
+         "b": "The magnetic direction frozen in the sea-floor rock."
+        },
+        {
+         "f": "A stripe on one side of a ridge is 3 kilometres wide, and its mirror stripe on the other side is 3 kilometres wide. What does that suggest?",
+         "b": "Both sides spread at the same speed."
+        },
+        {
+         "f": "The Pacific plate has long sinking edges and the African plate has almost none. Which moves faster, and what does that suggest?",
+         "b": "The Pacific plate, at about 7 to 10 centimetres a year against about 2. The pull of a sinking edge may be the main force, though geologists still argue."
+        },
+        {
+         "f": "A chain of islands is older towards one end, and only the youngest island is a volcano. What explains it?",
+         "b": "A plate moving over a hotspot."
+        },
+        {
+         "f": "Old sea-floor rocks are found high on land in Ladakh. What are they called?",
+         "b": "Ophiolites. They show where the sea between India and Asia closed."
+        },
+        {
+         "f": "A plate moves 2 centimetres each year. How far does it go in 10 million years?",
+         "b": "200 kilometres. 2 centimetres times 10,000,000 is 20,000,000 centimetres."
+        },
+        {
+         "f": "A seismograph far from an earthquake never records the S waves. What do we learn about the middle of the Earth?",
+         "b": "Something liquid blocks them, so the outer core is liquid."
+        }
+       ]
+      },
+      {
+       "kind": "score sheet",
+       "title": "Score sheet, to copy by hand: one column for each player and 12 rows, one for each card",
+       "items": [
+        "For each card, write a tick for a good answer and a tick for a good reason.",
+        "At the end, add up each column. The player with the most points wins. A tie is a shared win."
+       ]
+      }
+     ],
+     "rules": [
+      "Shuffle the 12 cards. Put them in one pile with the clue side up.",
+      "Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.",
+      "The reader turns the top card, reads the clue aloud and keeps the back hidden.",
+      "The guesser says what the clue shows and gives a reason. They may talk it over for 10 seconds.",
+      "The reader reads the back. A good answer earns 1 point. A good reason that matches the idea on the back earns 1 point.",
+      "If the answer is wrong, the guesser can still earn the point for a reason that matches. Then the card goes to the discard pile.",
+      "The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.",
+      "The player with the most points wins. A tie is a shared win. Then talk about which clue was hardest."
+     ],
+     "flow": [
+      {
+       "id": "g1s1",
+       "mins": 5,
+       "do": "Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the clue on the front and the answer on the back.",
+       "say": "Each card is a clue about the moving ground. We say what it shows and why. Which clue do you think is easiest?",
+       "kid": "Cut out the cards. Shuffle them. Read the rules.",
+       "adult": false,
+       "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time."
+      },
+      {
+       "id": "g1s2",
+       "mins": 15,
+       "do": "Play the game. After each card, spend 10 seconds on the reason: which edge of a plate does the clue come from, and which kind of evidence is it?",
+       "say": "Listen to the clue. What does it show? Is it about two plates pulling apart, pushing together or sliding?",
+       "kid": "Listen to the clue. Say what it shows. Give a reason.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which two cards were about the same kind of evidence?",
+         "good": [
+          "The two stripe cards both show that new sea floor forms at a ridge.",
+          "The slanting-earthquake card and the Pacific-plate card are both about sinking plates."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "g1s3",
+       "mins": 5,
+       "do": "Count the points. Pick the hardest card and explain it to someone who has not played.",
+       "say": "Which clue was hardest? Can you explain it now?",
+       "kid": "Count the points. Explain one hard card.",
+       "adult": false,
+       "think": "Which clue would you add from a place that you know?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "How fast do plates move?",
+     "a": "About as fast as a fingernail, so there is no need to hurry."
+    },
+    {
+     "j": "Why did the dough strip get a ridge?",
+     "a": "It was under pressure."
+    },
+    {
+     "j": "Why are geologists bad at keeping secrets?",
+     "a": "It all comes out in the strata."
+    },
+    {
+     "j": "What plate can never sit still on the table?",
+     "a": "A plate of the Earth. It moves about as fast as a fingernail grows."
+    },
+    {
+     "j": "What music do geologists play at a ridge party?",
+     "a": "Rift and roll."
+    },
+    {
+     "j": "How does Iceland keep fit?",
+     "a": "A little ridge-ercise, pulling apart a few centimetres each year."
+    },
+    {
+     "j": "Why did the geologist keep her bicycle away from the fault?",
+     "a": "She did not want it to slip."
+    },
+    {
+     "j": "Why did the geologist ask for a job at a bakery?",
+     "a": "Because the Himalaya are still rising."
+    },
+    {
+     "j": "Why can you never trust a fault?",
+     "a": "It is always breaking up."
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

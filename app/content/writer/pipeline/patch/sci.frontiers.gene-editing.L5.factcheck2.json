@@ -1,0 +1,33 @@
+{
+ "unit": "sci.frontiers.gene-editing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.2.explanation",
+   "value": "The delicate work of moving each nucleus by hand was done by lab workers on the Roslin team, including Bill Ritchie and Karen Mycock, as the team's own accounts tell it. Their names are seldom told."
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "Vasantha wiped her knife. 'My way is slower. When the old wilt took the Rasthali in this village, the Nendran stood. Twelve kinds are twelve locks.'"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set near Tiruchirappalli, Tamil Nadu. The people and the farms are imagined. What is real: shop bananas grow from suckers and are clones, a soil fungus destroyed the Gros Michel banana trade and a newer form now attacks Cavendish kinds such as Grand Naine, Rasthali is easily harmed by the older form while Nendran was not infected by it in a published Indian survey, a national banana research centre works at Tiruchirappalli, and scientists abroad have made resistant bananas by adding a wild banana's gene. At the time of writing no gene-edited banana is grown by farmers in India. The newer wilt (TR4) was first reported in India in Bihar (symptoms seen in 2015) and in Uttar Pradesh in 2017. How each local kind fares should be checked by a banana specialist."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Whether the paper test works with a child: try two rounds first.",
+    "Banana kinds in the story: which local kinds stand up to which wilt differs by place and by study; a banana specialist should check the Nendran line."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing has been tried at home, and the main investigation is a paper test. Care taken: no home gene editing, no gene, DNA or blood test on the child or the family, no miracle claims, the edited-embryo case is one plain line with a pointer, sickle cell and Deaf communities are written as people and never as defects, and nothing ranks people, breeds or regions. Plants, animals, fungi, cells and proteins are 'they', 'she' or 'who'. The 2025 rice facts are given as reported by the makers and by news. Later parts must not ask about illness or inherited conditions in the child's own family, must keep jokes away from bodies and disability, and must not make any plant, animal or molecule speak or feel for a laugh. Existing lessons already use the Guide Length Test, the Copying Chain, Who changed it (sorting ten changes), the brinjal hearing role-play, Cut and repair a paper gene, One wild plant many vegetables, the variety count on a plate, the shortest unique guide, the Guide Race, the Copy of a Copy Test, rice and urad on two cloths, the Clip Test, the One-in-Fifty Bean Test and Four Voices on the cost of a cure. Do not repeat them. Fact check 8 Dec 2026 (pass 1): about 14 items checked. Fine: Kamala and Pusa DST Rice 1 names, parent varieties and release (PIB, May 2025), dire wolf 20 edits in 14 genes (Colossal, NPR), BIRSA 101 launch Nov 2025 (PIB; human trials expected 2027), Prajateerpu 19 jurors, most women (FAO report), EU new genomic techniques rules. Corrected or softened: Kamala yield (19 percent announced, 14 percent told to Parliament, disputed by a campaign group), EU rule (deal Dec 2025, adopted June 2026), removed an unverified claim that a council member was removed. Review 1: Whose Change Test rules fixed so the pasted strip can always be found, Wilt Field wording, banana challenge diagonal plan, cutting safety line, seven quiz items replaced. Second fact check (13 Dec 2026): 6 confirmed (Wilmut 2006 two-thirds to Campbell, Samrupa Feb 2009, Garima 2009, Noori Mar 2012, monkey 79 embryos into 21 females, Gujarat potato revocation Dec 2021 and Prajateerpu in Medak June to July 2001), 1 corrected (Poovan standing up to the older wilt was not supported, since a 2024 Indian survey found wilt in Poovan and none in Nendran; story now says Nendran), 1 softened (Ritchie and Mycock no longer called technicians), 2 left."
+  }
+ ]
+}

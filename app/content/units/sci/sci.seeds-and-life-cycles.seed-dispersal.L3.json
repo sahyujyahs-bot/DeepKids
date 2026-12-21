@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only says what the words 'seed dispersal' mean. The different views come with the reasons and the ways, in the cards that follow.",
    "art": "A large rooted tree with small seeds leaving in different directions: one on the wind, one in a stream, one in a bird's beak.",
-   "context": "This card says what seed dispersal is, and why the seed is the travelling part of a plant's life."
+   "context": "This card says what seed dispersal is, and why the seed is the travelling part of a plant's life.",
+   "tier": "req"
   },
   {
    "concept": "A seedling who grows under the parent has to share light, water and room",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That crowded plants grow poorly is measured and agreed. A second reason for moving away is still being tested, and it comes in the next card.",
    "art": "Two cups side by side: one with twenty thin, tangled seedlings leaning over, and one with three sturdy seedlings.",
-   "context": "This card gives the first reason seeds move away: a seedling under the parent is crowded."
+   "context": "This card gives the first reason seeds move away: a seedling under the parent is crowded.",
+   "tier": "req"
   },
   {
    "concept": "A second reason to move away: the parent's enemies gather near the parent",
@@ -71,8 +73,9 @@
      "explanation": "Many tests support it, mostly in wet tropical forests. Other tests find a weak effect or none. How much it shapes a forest, compared with light and water, is not settled."
     }
    ],
-   "art": "A tall tree with many small beetles and fungus spots on the seedlings right below, and a healthy seedling of the same kind far to one side.",
-   "context": "This card gives a second, still-tested reason for seeds to travel: escaping the parent's insects and fungi."
+   "art": "A tall tree with many small beetles and fungus spots on the seedlings right below it, and a healthy seedling of the same kind far to one side in clear space. Simple, bright.",
+   "context": "This card gives a second, still-tested reason for seeds to travel: escaping the parent's insects and fungi.",
+   "tier": "opt"
   },
   {
    "concept": "A fruit is the seed's container, and the fruit's shape decides how the seed travels",
@@ -86,8 +89,9 @@
    ],
    "perspectives": [],
    "one_view": "The meanings of 'fruit' and 'seed' used here are the ones all botanists share.",
-   "art": "A row of very different fruits cut open to show their seeds: a tomato, a pea pod, a drumstick, a coconut and a ber.",
-   "context": "This card tells a fruit from a seed, and shows that the fruit is built for a way of travelling."
+   "art": "A row of five fruits cut open to show seeds: a tomato, a pea pod, a drumstick, a coconut and a ber. Each on its own, bright, simple, plain background.",
+   "context": "This card tells a fruit from a seed, and shows that the fruit is built for a way of travelling.",
+   "tier": "req"
   },
   {
    "concept": "Wind carries seeds that have a parachute of hairs",
@@ -102,8 +106,9 @@
    ],
    "perspectives": [],
    "one_view": "How a tuft of hairs slows a seed's fall has been measured in wind tunnels, and scientists agree on it.",
-   "art": "An erukku pod split open on a roadside plant, with flat brown seeds drifting away on tufts of white silk.",
-   "context": "This card shows the first way of travelling by wind: seeds with parachutes of hair."
+   "art": "An erukku pod split open on a roadside plant, with flat brown seeds drifting away on tufts of white silk. Blue sky behind, simple, bright.",
+   "context": "This card shows the first way of travelling by wind: seeds with parachutes of hair.",
+   "tier": "req"
   },
   {
    "concept": "Wind also carries seeds and fruits that have wings",
@@ -117,8 +122,9 @@
    ],
    "perspectives": [],
    "one_view": "The shapes and the flight of these fruits are plainly observed. People differ only in which trees they know.",
-   "art": "A dry drumstick pod split into three with three-winged seeds lifting out, and beside it a five-winged sal fruit spinning as it falls.",
-   "context": "This card shows the second way of travelling by wind: wings that spin or glide."
+   "art": "A dry drumstick pod split into three, with three-winged seeds lifting out, and beside it a five-winged sal fruit spinning as it falls. Bright, simple.",
+   "context": "This card shows the second way of travelling by wind: wings that spin or glide.",
+   "tier": "req"
   },
   {
    "concept": "Water carries fruits that float",
@@ -132,8 +138,9 @@
    ],
    "perspectives": [],
    "one_view": "That coconuts and mangrove seedlings float and stay alive is tested and agreed. Whether coconuts crossed whole oceans alone is argued, and comes next.",
-   "art": "A coconut cut in half to show the fibrous husk, the hard shell and the white seed, and a whole coconut floating on a wave.",
-   "context": "This card shows how a fruit is built to float, using the coconut and mangrove seedlings."
+   "art": "A coconut cut in half to show the fibrous husk, hard shell and white seed, and beside it a whole coconut floating on a wave. Blue sea, bright, simple.",
+   "context": "This card shows how a fruit is built to float, using the coconut and mangrove seedlings.",
+   "tier": "req"
   },
   {
    "concept": "Did coconuts cross the oceans by floating, or did people carry them?",
@@ -155,7 +162,8 @@
     }
    ],
    "art": "A map of the Indian and Pacific Oceans with two coloured patches for the two coconut families, a sailing boat on a dotted route and a lone coconut drifting.",
-   "context": "This card shows a real debate about one fruit: how far coconuts floated alone and how far people took them."
+   "context": "This card shows a real debate about one fruit: how far coconuts floated alone and how far people took them.",
+   "tier": "opt"
   },
   {
    "concept": "Animals carry seeds inside them when they eat juicy fruits",
@@ -170,7 +178,8 @@
    "perspectives": [],
    "one_view": "That animals carry seeds in this way has been seen and tracked many times. What the journey through the gut does to the seed is argued, and is taken up under the debated claims.",
    "art": "A bird eating a small fig on a branch, a dotted flight line, and the bird perched on a wall where a tiny seedling is growing from a dropping in a crack.",
-   "context": "This card explains how juicy fruits get animals to carry seeds inside them."
+   "context": "This card explains how juicy fruits get animals to carry seeds inside them.",
+   "tier": "req"
   },
   {
    "concept": "A ripe fruit's colour and sweetness are signals to the animals who carry seeds",
@@ -193,7 +202,8 @@
     }
    ],
    "art": "One ber branch showing three fruits: a green one hidden among leaves, a yellow one, and a red-brown one with a bird looking at the fruit.",
-   "context": "This card explains why unripe fruits are green and sour, and why ripe ones are coloured and sweet."
+   "context": "This card explains why unripe fruits are green and sour, and why ripe ones are coloured and sweet.",
+   "tier": "rec"
   },
   {
    "concept": "Large animals carry large seeds far, so a forest needs its hornbills, bats and elephants",
@@ -208,7 +218,8 @@
    "perspectives": [],
    "one_view": "That large animals carry large seeds far is well measured. What happens to a forest after they are gone is being studied now, and appears under the open questions.",
    "art": "A great hornbill in flight with a large fruit in the beak above a forest, and an elephant walking away from a fruiting tree with a dotted trail of droppings behind.",
-   "context": "This card shows why big-seeded trees depend on big animals, with examples from Indian forests."
+   "context": "This card shows why big-seeded trees depend on big animals, with examples from Indian forests.",
+   "tier": "opt"
   },
   {
    "concept": "Hooks and burrs: seeds that ride on the outside of animals",
@@ -228,7 +239,8 @@
    ],
    "art": "A close-up of one burr showing its curved hooks caught in the loops of a sock, with a dog in the background covered in burrs.",
    "context": "This card shows how hooked fruits travel on fur and clothes, and how a burr led to a human invention.",
-   "one_view": "Only one account exists of how burrs work, and anyone can test it with a hook-and-loop strip. The story of the Swiss engineer is a plain record of copying nature."
+   "one_view": "Only one account exists of how burrs work, and anyone can test it with a hook-and-loop strip. The story of the Swiss engineer is a plain record of copying nature.",
+   "tier": "rec"
   },
   {
    "concept": "Ants carry seeds that come with a food parcel",
@@ -242,7 +254,8 @@
    "perspectives": [],
    "one_view": "Tests in which the oily lump is removed show that ants then leave the seed alone. So the role of the food parcel is agreed.",
    "art": "A worker ant carrying a mottled castor seed by the pale knob at one end of the seed, toward a nest entrance in the soil.",
-   "context": "This card shows a small, easy-to-miss carrier: the ant, paid with a food parcel on the seed."
+   "context": "This card shows a small, easy-to-miss carrier: the ant, paid with a food parcel on the seed.",
+   "tier": "opt"
   },
   {
    "concept": "Some plants throw their own seeds from pods that burst",
@@ -257,7 +270,8 @@
    "perspectives": [],
    "one_view": "High-speed films show exactly how these pods open, and scientists agree on the mechanism.",
    "art": "A balsam plant with a fat green pod, and beside the plant the same pod an instant after a finger touched the pod: walls curled up and seeds flying outward.",
-   "context": "This card shows how some plants scatter seeds with no carrier, by a pod that snaps open."
+   "context": "This card shows how some plants scatter seeds with no carrier, by a pod that snaps open.",
+   "tier": "opt"
   },
   {
    "concept": "A plant senses when the seeds are ready, and times the send-off",
@@ -283,7 +297,8 @@
     }
    ],
    "art": "Two balsam pods on one plant: a thin unripe one staying shut under a pressing finger, and a fat ripe one bursting at a light touch.",
-   "context": "This card shows that plants time the release of their seeds, and gives the argument over what to call that."
+   "context": "This card shows that plants time the release of their seeds, and gives the argument over what to call that.",
+   "tier": "opt"
   },
   {
    "concept": "People are seed carriers too, and have carried food plants across oceans",
@@ -298,7 +313,8 @@
    "perspectives": [],
    "one_view": "Where each food plant first grew is known from old seeds, old writings and DNA, and botanists agree on the plants named here.",
    "art": "A plate of food with chilli, tomato, potato and groundnut, each joined by a dotted line to a sailing ship crossing an ocean on a small map.",
-   "context": "This card shows people as seed carriers, with everyday foods that came to India from far away."
+   "context": "This card shows people as seed carriers, with everyday foods that came to India from far away.",
+   "tier": "opt"
   },
   {
    "concept": "Some plants travel with people uninvited, and whether to call them 'weeds' is argued",
@@ -325,7 +341,8 @@
     }
    ],
    "art": "A forest edge thick with lantana in flower, a bulbul eating a berry, and a person carrying a chair woven from lantana stems.",
-   "context": "This card shows seeds that travelled with people by accident, and the argument about labels such as 'weed' and 'foreign'."
+   "context": "This card shows seeds that travelled with people by accident, and the argument about labels such as 'weed' and 'foreign'.",
+   "tier": "rec"
   },
   {
    "concept": "Most seeds land close by, and the few who go far change the map",
@@ -339,8 +356,9 @@
    ],
    "perspectives": [],
    "one_view": "The return of plants to Krakatau was recorded visit by visit, and scientists agree on what arrived and roughly how.",
-   "art": "A bare grey island of ash with the first few ferns and a sprouting coconut on the shore, and green land far away across the sea.",
-   "context": "This card shows that rare long journeys matter most, using an island that lost all plants and regained them."
+   "art": "A bare grey island of ash with the first few ferns and a sprouting coconut on the shore. Far away across the sea lies green land. Simple, wide view.",
+   "context": "This card shows that rare long journeys matter most, using an island that lost all plants and regained them.",
+   "tier": "opt"
   },
   {
    "concept": "One plant often uses more than one way, and our five boxes are only labels",
@@ -354,8 +372,9 @@
    ],
    "perspectives": [],
    "one_view": "That one plant can use several carriers is plainly observed. The point of this card is about how we sort, and no scientist claims the five groups are strict.",
-   "art": "A castor seed shown in two steps: flying out of a spiky fruit that has just split, then being carried away by an ant.",
-   "context": "This card warns that 'wind, water, animals, bursting, people' are sorting labels, and that real seeds mix them."
+   "art": "A castor seed in two steps: first flying out of a spiky fruit that has just split; then being carried away by a small ant. Arrows between steps. Simple, bright.",
+   "context": "This card warns that 'wind, water, animals, bursting, people' are sorting labels, and that real seeds mix them.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers copy travelling seeds",
@@ -368,8 +387,9 @@
    ],
    "perspectives": [],
    "one_view": "These inventions and their sources are recorded by the inventors themselves.",
-   "art": "Three pairs side by side: a burr and a hook-and-loop strap, a wide-winged seed and an early glider, a spinning sal fruit and a tiny winged sensor.",
-   "context": "This card shows how the shapes of travelling seeds have been copied in inventions."
+   "art": "Three pairs side by side: a burr and a hook-and-loop strap, a wide-winged seed and an early glider, a spinning sal fruit and a tiny winged sensor. Bright, simple, labelled pairs.",
+   "context": "This card shows how the shapes of travelling seeds have been copied in inventions.",
+   "tier": "opt"
   },
   {
    "concept": "When you plant a seed, you are the last carrier",
@@ -385,7 +405,8 @@
    "perspectives": [],
    "one_view": "Gardeners and farmers everywhere use rules of thumb about depth, water and light that agree closely, so there is one view here.",
    "art": "A child's hands placing a seed in a shallow dip in a pot of soil, with a small ruler-like mark showing the depth as two seeds high.",
-   "context": "This card shows how to plant a seed, and that the child is then one of the seed's carriers."
+   "context": "This card shows how to plant a seed, and that the child is then one of the seed's carriers.",
+   "tier": "rec"
   },
   {
    "concept": "The banyan seed in the Chandogya Upanishad: a great tree from something too small to see",
@@ -410,8 +431,9 @@
      "explanation": "They agree that nobody can yet say exactly what makes a set of molecules alive. They use working definitions, and argue about them."
     }
    ],
-   "art": "A huge banyan with hanging roots, and in the foreground an open palm holding a split fig with seeds like dust, one seed shown enlarged with a tiny embryo inside.",
-   "context": "This card gives an ancient Indian question about the seed, and says what science can and cannot yet answer."
+   "art": "A huge banyan tree with hanging roots, and in the foreground an open palm holding a split fig with seeds like dust. One seed is shown enlarged with a tiny embryo inside.",
+   "context": "This card gives an ancient Indian question about the seed, and says what science can and cannot yet answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -551,11 +573,11 @@
    "The barbet never knew about the tree on the tank. Have you ever carried a seed without knowing?"
   ],
   "art": [
-   "A small peepal seedling with three heart-shaped leaves growing from a crack high on a concrete water tank on a terrace.",
-   "A green coppersmith barbet with a red forehead perched on top of the tank.",
+   "A small peepal seedling with three heart-shaped leaves growing from a crack high on a concrete water tank on a terrace. Bright sky behind, simple. No people.",
+   "A green coppersmith barbet with a red forehead perched on top of a concrete water tank. Bright sky behind, simple, clear close view of the bird.",
    "A woman among tomato plants in paint buckets pointing up at the bird, with two children and a plumber looking up.",
    "A girl easing a seedling's roots out of a crack with a spoon while a man holds a chisel beside her.",
-   "A paint bucket holding the seedling, standing by a door, ready to be carried out."
+   "A paint bucket holding a small peepal seedling, standing by a door ready to be carried out. Soil in the bucket, simple, bright. No people."
   ]
  },
  "how_we_found_out": {
@@ -760,7 +782,7 @@
    "term": "Fungi",
    "meaning": "Fungi are living beings such as moulds and mushrooms. Some live on and in the soil, and some harm plants.",
    "example": "White fuzz on old bread is a kind of fungus.",
-   "art": "A mushroom and a patch of white mould on bread."
+   "art": "A mushroom standing on the left and a patch of white mould on bread on the right. Simple, close view, plain background, clear. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Fruit",
@@ -814,7 +836,7 @@
    "term": "DNA",
    "meaning": "DNA is the long molecule inside every cell that carries the instructions for building a living being.",
    "example": "A coconut's DNA tells scientists which coconuts are related.",
-   "art": "A twisted ladder shape glowing inside a small cell."
+   "art": "A small round cell with a twisted ladder shape (DNA) glowing inside it, one label 'DNA'. Simple, clear, bright, plain background. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Juicy fruit",
@@ -844,7 +866,7 @@
    "term": "Ripening",
    "meaning": "Ripening is the change in a fruit from hard, green and sour to soft, coloured and sweet.",
    "example": "A green banana ripens on a shelf over a few days.",
-   "art": "A banana shown green, yellow-green and yellow in three stages."
+   "art": "A banana drawn three times in a row: green, yellow-green and yellow, with arrows between them to show ripening. Simple, bright, plain background. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Signal",
@@ -862,7 +884,7 @@
    "term": "Burr",
    "meaning": "A burr is a fruit covered in tiny hooks that catch on fur and clothes.",
    "example": "A burr sticks to a goat's coat and falls off far away.",
-   "art": "A spiky burr stuck in a goat's fur."
+   "art": "A spiky burr stuck in a goat's fur, close view. The goat's brown coat is shown in detail around the burr. Simple, clear. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Hook",
@@ -880,7 +902,7 @@
    "term": "Sense",
    "meaning": "To sense is to notice what is around you. Plants sense light, water and touch.",
    "example": "A plant senses when her seeds are ready and when the air is dry.",
-   "art": "A plant with small arrows pointing from the Sun and the rain towards her."
+   "art": "A plant with small arrows pointing towards it from the Sun above and the rain from a cloud. The plant is green, in soil. Simple, bright."
   },
   {
    "term": "Introduced plant",
@@ -916,7 +938,7 @@
    "term": "Glider",
    "meaning": "A glider is a flying thing without an engine. It glides on moving air.",
    "example": "An alsomitra seed glides through the air like a tiny glider.",
-   "art": "A winged seed gliding through a forest."
+   "art": "A single winged seed gliding through a forest, trees behind it and faint trail lines showing its slow spin. Simple, bright. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Seed ball",
@@ -961,11 +983,19 @@
      "items": [
       {
        "f": "A drumstick seed with papery wings",
-       "b": "Wind. The wings catch the air when the dry pod splits."
+       "b": "Wind. The wings catch the air when the dry pod splits.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Erukku seeds on white silk",
-       "b": "Wind. The silk tuft is a parachute that slows the fall."
+       "b": "Wind. The silk tuft is a parachute that slows the fall.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sal fruit with five wings that spin as it falls",
@@ -985,15 +1015,27 @@
       },
       {
        "f": "A burr covered in tiny hooks",
-       "b": "Animals. The hooks catch in fur or socks, and the burr falls off somewhere else."
+       "b": "Animals. The hooks catch in fur or socks, and the burr falls off somewhere else.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small peepal fig full of tiny seeds",
-       "b": "Animals. A bird eats the fig, and the seeds fall in her droppings, even in a crack in a wall."
+       "b": "Animals. A bird eats the fig, and the seeds fall in her droppings, even in a crack in a wall.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A balsam pod, tight and swollen",
-       "b": "Bursting. At a touch the pod walls curl in and throw the seeds."
+       "b": "Bursting. At a touch the pod walls curl in and throw the seeds.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A castor fruit that cracks open and throws its seeds",
@@ -1001,7 +1043,11 @@
       },
       {
        "f": "A chilli that sailors carried across the ocean",
-       "b": "People. People have carried seeds of food plants across oceans."
+       "b": "People. People have carried seeds of food plants across oceans.",
+       "img": {
+        "src": "media/cards/seed-dispersal-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clay seed balls thrown onto bare land before the rains",
@@ -1247,7 +1293,8 @@
       "why": "A ripe fruit that stands out is easy to find, so animals eat it and carry its seeds. Our paper dots are pretend, and a bird's eyes differ from ours, so this test cannot show what birds really see."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ripe Fruit Hunt: which fruit colours does an eye find first?\": red, scissors, green cloth, brown cloth or a brown doormat or sheet of brown paper, clock with a second hand, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1359,7 +1406,8 @@
       "why": "A coconut's husk is a thick layer of brown fibres with air in it. Air makes the husk float, so a coconut can ride the sea."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sink or Float? Which seeds could travel on water?\": clear tumbler or a steel bowl, 10 each of whole coriander, small piece of dry coconut husk or a short piece of coir rope, dry leaf or a small dry twig, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1453,7 +1501,8 @@
       "why": "While the seed is in the air, any breeze carries the seed along. The longer the seed stays in the air, the farther the seed can go."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a pinch of cotton wool, a mustard seed, a paper strip about 10 by 2 cm, a small paper ball, a sheet of paper and a pencil. Each apart, bright notebook style."
   },
   {
    "id": "a2",
@@ -1532,7 +1581,8 @@
      "kid": "Draw a burr you invent. Add hooks.",
      "think": "Why do burrs not offer any food to the animals they ride on?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a hook-and-loop strip from a shoe, a fluffy sock, a magnifying glass, a pencil and a sheet of paper. Each apart and easy to tell. Bright, simple notebook style."
   },
   {
    "id": "a3",
@@ -1611,7 +1661,8 @@
       "why": "A green, sour fruit is not ready. When the seeds are ready, the colour and sweetness change, and the fruit calls to the animals who will carry them."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: one raw green mango and one ripe yellow mango side by side, a sheet of paper and a few crayons. Each apart and easy to tell. Bright, simple notebook style."
   },
   {
    "id": "a4",
@@ -1706,7 +1757,8 @@
       "why": "A seed has only a small store of food. If she is too deep, she uses it up before her shoot can reach the light. Too shallow and she dries out."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a small pot, a heap of soil, five methi seeds on a small plate, a spoon, a cup of water and a paper label. Each apart and easy to tell. Bright, simple notebook style."
   }
  ],
  "projects": [
@@ -1870,7 +1922,8 @@
       "why": "Seedlings in a crowded cup compete. They stretch towards the light and grow thin. The roomy cup's seedlings each had their own share."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a heap of moong seeds, two small cups of the same size, a bowl of soil, a jug of water and two paper labels 'crowded' and 'roomy'. Bright, simple notebook style."
   }
  ],
  "challenges": [
@@ -1949,7 +2002,8 @@
      "kid": "Which design stayed in the air longest?",
      "think": "If you were a plant, which design would you choose for a windy hilltop? What would change for a seed that lands in a river?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a paper clip, a sheet of paper, a piece of tissue paper, a spool of thread, and a phone showing a stopwatch. Each apart and easy to tell. Bright, simple notebook style."
   }
  ],
  "quiz": [

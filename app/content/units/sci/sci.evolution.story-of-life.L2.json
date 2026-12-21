@@ -89,7 +89,8 @@
     "Sea water made the powders fizz just like tap water, because the sea is water too."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: dry grains of two powders sitting apart, and the same powders in water with their tiny pieces spread out and bubbles rising."
+   "art": "Two pictures side by side: dry grains of two powders sitting apart, and the same powders in water with their tiny pieces spread out and bubbles rising.",
+   "tier": "req"
   },
   {
    "concept": "Life began in water",
@@ -103,7 +104,8 @@
     "When people look for life on Mars, they look first for signs of water."
    ],
    "perspectives": [],
-   "art": "A shallow sea long ago, with low dome-shaped mats of tiny cells on the sea floor and a red rocky shore with nothing growing on it."
+   "art": "A shallow sea long ago, with low dome-shaped mats of tiny cells on the sea floor and a red rocky shore with nothing growing on it.",
+   "tier": "req"
   },
   {
    "concept": "Where in the water did life begin?",
@@ -129,7 +131,8 @@
      "explanation": "Life began in lakes inside craters made by rocks from space. The rocks brought chemicals, and the crater floors had hot springs."
     }
    ],
-   "art": "Three small pictures: a dark deep sea floor with a smoking hot spring, a steaming pool on bare land, and a round crater lake."
+   "art": "Three small pictures: a dark deep sea floor with a smoking hot spring, a steaming pool on bare land, and a round crater lake.",
+   "tier": "opt"
   },
   {
    "concept": "The first living beings were tiny cells",
@@ -143,7 +146,8 @@
     "Your body is made of cells too, a huge number of them, each one mostly water."
    ],
    "perspectives": [],
-   "art": "A single hair drawn huge across the page, with a row of about 50 tiny round cells lying along its width."
+   "art": "A single hair drawn huge across the page, with a row of about 50 tiny round cells lying along its width.",
+   "tier": "rec"
   },
   {
    "concept": "The RNA idea: how the first cell may have started",
@@ -165,7 +169,8 @@
      "explanation": "Cycles of chemical reactions came first, using energy from hot springs. Chains like RNA came later, once those reactions were running."
     }
    ],
-   "art": "A soft round bubble of fat in water, with a few wavy chains of coloured beads floating inside."
+   "art": "A soft round bubble of fat in water, with a few wavy chains of coloured beads floating inside.",
+   "tier": "opt"
   },
   {
    "concept": "One became many, very slowly",
@@ -184,7 +189,8 @@
      "explanation": "Hutton, a farmer and doctor, watched soil wash away and rocks slowly form. In 1788 at Siccar Point he showed his friends upright rock layers with flat layers on top, and explained that this needed unimaginable time, with layers laid down, tilted, worn away and covered by new ones. Many people then believed the Earth was only a few thousand years old, and his ideas were attacked until his friend John Playfair explained them in clearer words. Hutton was wrong that there was no beginning, because in 1956 Clair Patterson measured the Earth's age at about 4.5 billion years using meteorites."
     }
    ],
-   "art": "A branching tree drawn from one small dot at the bottom, its branches ending in a fish, a coconut tree, a crow, an ant and a child."
+   "art": "A branching tree drawn from one small dot at the bottom, its branches ending in a fish, a coconut tree, a crow, an ant and a child.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -319,11 +325,11 @@
    "On Paati's calendar, in which month did the first animals big enough to see appear?"
   ],
   "art": [
-   "Arun holding up a small paper packet in a Chennai kitchen, with rain streaming down the window behind him.",
-   "A steel tumbler of water fizzing with tiny bubbles, and Arun leaning in close.",
-   "Four steel katoris in a row on the counter, labelled dry, oil, water and sea water.",
-   "Water drops sinking through yellow oil in a katori, and a string of bubbles rising where they touch the powder.",
-   "Paati turning the pages of an old wall calendar while Arun and Kavya look, the months from April to October marked 'tiny cells'.",
+   "PERSON: A small boy in a Chennai kitchen holding up a small paper packet, with rain streaming down the window behind him and a spice shelf on the wall. Simple scene, no detailed face.",
+   "A steel tumbler of water with a cloud of tiny bubbles rising to the top, and a few white powder grains on a spoon next to it on a kitchen counter, rain on the window behind. Close view.",
+   "Four steel katoris in a row on a kitchen counter, labelled dry, oil, water and sea water. A spoon of white powder lies beside the first, a bottle of oil and a jug of water behind them.",
+   "A close view of a steel katori of yellow oil with a few clear water drops sinking through it, and a string of tiny bubbles rising in a line where they touch the white powder lying at the bottom.",
+   "PERSON: An old wall calendar turned to a page, with the months from April to October marked with the words tiny cells in the sea. An older woman's hand turns the page while two children look on.",
    "Kavya looking at her own hand by the window, with the fizzing katoris behind her."
   ]
  },
@@ -533,7 +539,8 @@
       "why": "When water reached the powder under the oil, it fizzed at once. So the powder was not spoiled. It needed water to react."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dry Mix: will the powders fizz without water?\": baking soda, citric acid crystals, 4 small steel katoris or bowls, dry teaspoon, cooking oil, water in a tumbler, salt. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -687,7 +694,8 @@
       "why": "Only the salt was different between the cups. The cup with sea-salty water had the fewest sprouts, so the salt stopped most of the moong."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sea Water Sprouts: can moong sprout in water as salty as the sea?\": whole green moong from the kitchen, 4 small cups or katoris, tumbler of water and a teaspoon, salt, 3 paper slips and a pencil, 3 small plates or lids. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -779,7 +787,8 @@
       "why": "The first big animals come in the middle of November. Before that, almost all life was tiny cells in water."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Year of Life: the whole story on one calendar\": old wall calendar with a page, crayons or colour pencils, 12 small paper slips. A grown-up writes one event on each. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -855,7 +864,8 @@
       "why": "The first living beings were single cells, as tiny as the cells of bacteria today. About 50 of those, side by side, fit across one hair."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Small Was the First Life? A hair and a dot\": one hair from a comb, sheet of white paper, sharp pencil, about 50 mustard seeds, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -908,7 +918,8 @@
      "kid": "Count the crab's legs. Find the eyes of both animals. Point to them and tell your grown-up what they look like.",
      "parent": "A crab has 8 legs for walking and 2 claws. Crabs and prawns are arthropods, animals with jointed legs and a hard outer shell. Trilobites were arthropods too. They lived in the sea for about 270 million years and then died out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sea Cousins at the Fish Market (if your family buys fish or seafood)\": visit, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -925,11 +936,19 @@
      "items": [
       {
        "f": "The Earth forms, hot and rocky.",
-       "b": "1 January on the Year of Life. About 4.5 billion years ago."
+       "b": "1 January on the Year of Life. About 4.5 billion years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first oceans.",
-       "b": "About 9 January. About 4.4 billion years ago."
+       "b": "About 9 January. About 4.4 billion years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first signs of tiny cells, in stromatolites.",
@@ -949,11 +968,19 @@
       },
       {
        "f": "Sea animals with shells, eyes and legs.",
-       "b": "About 18 November. About 540 million years ago."
+       "b": "About 18 November. About 540 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first small plants on land.",
-       "b": "About 24 November. About 470 million years ago."
+       "b": "About 24 November. About 470 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first animals with four legs walk onto land.",
@@ -961,11 +988,19 @@
       },
       {
        "f": "The first dinosaurs.",
-       "b": "About 13 December. About 230 million years ago."
+       "b": "About 13 December. About 230 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The first flowers.",
-       "b": "About 21 December. About 130 million years ago."
+       "b": "About 21 December. About 130 million years ago.",
+       "img": {
+        "src": "media/cards/story-of-life-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A huge rock from space hits the Earth. Most dinosaurs die out, but birds live on.",
@@ -1196,7 +1231,8 @@
      "kid": "Write a label for each animal. Show your sea to someone. Which animal looks like one alive today? Which one does not?",
      "parent": "Use the animals your child made. For example, the trilobite has a hard shell and many legs, a little like a crab. Dickinsonia has no head, no legs and no eyes, so it looks like nothing alive today."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Shoebox Sea from Long Ago\": shoebox or any small cardboard box, crayons, ball of atta dough, green paper or old green ribbon, thread and sticky tape, small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1283,7 +1319,8 @@
       "why": "The powders react only when water reaches them. More layers meant the water took longer to soak through."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fizz Later: make the powder wait in water\": baking soda and citric acid, tissue paper or a paper napkin, newspaper or plain paper, thread, little cooking oil, steel tumbler of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

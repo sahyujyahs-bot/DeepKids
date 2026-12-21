@@ -27,31 +27,31 @@
    "term": "Cell",
    "meaning": "The smallest piece of a living thing that is alive on its own. Your body, a mango tree and a mushroom are all made of cells.",
    "example": "A single drop of pond water can hold hundreds of single cells swimming about.",
-   "art": "A drop of water on a fingertip with a zoomed-in circle showing several swimming cells."
+   "art": "A fingertip with a drop of water on it, and a circle zoomed in from the drop showing several different tiny swimming cells of different shapes. Label: cells. Simple notebook-style outline."
   },
   {
    "term": "Cell membrane",
    "meaning": "The thin skin around a cell. It lets some things in and out and keeps other things away.",
    "example": "Water passes through the membrane of a potato cell, but a grain of starch cannot.",
-   "art": "A round cell cut open, with the thin outer line coloured bright and small arrows crossing it."
+   "art": "A round cell cut open, the thin outer skin coloured bright orange, with small arrows crossing it in both directions, some going in and some going out. Label the bright line: cell membrane."
   },
   {
    "term": "Cytoplasm",
    "meaning": "The jelly-like liquid that fills a cell inside the membrane. Most of the cell's work happens here.",
    "example": "Under a microscope, the cytoplasm of a water-plant cell can be seen slowly flowing round and round.",
-   "art": "A cell with its inside shaded pale yellow and small arrows showing the jelly flowing in a circle."
+   "art": "A round cell with its inside shaded pale yellow jelly, a small nucleus off to one side, and curved arrows inside moving round in a slow circle. Label the yellow: cytoplasm."
   },
   {
    "term": "Nucleus",
    "meaning": "The round part of many cells that holds the instructions for building and running the cell. The instructions are written in DNA.",
    "example": "A human skin cell has a nucleus. A bacterium does not.",
-   "art": "A cell with a large round nucleus in the middle and thread-like DNA drawn inside it."
+   "art": "A cell with a large round nucleus in the middle, the nucleus shown with a thin double line and loose thread-like DNA drawn inside it. A small arrow points to it. Label: nucleus."
   },
   {
    "term": "Organelle",
    "meaning": "A small part inside a cell that has its own job, like a room in a house.",
    "example": "The nucleus, the chloroplasts and the mitochondria are organelles.",
-   "art": "A cell drawn as a house with rooms, each room labelled with a small part."
+   "art": "A cell drawn as a house cut open, with four or five rooms. Each room holds one small part, with a one-word label: nucleus, vacuole, mitochondrion. Over the door, the label: organelles."
   },
   {
    "term": "Cell wall",
@@ -63,43 +63,43 @@
    "term": "Chloroplast",
    "meaning": "A green part inside plant cells that catches sunlight and uses it to make sugar.",
    "example": "The green colour of a leaf comes from the chloroplasts inside its cells.",
-   "art": "A leaf cell packed with small green oval chloroplasts, with a sunbeam falling on it."
+   "art": "One leaf cell drawn as a rectangle packed with small green oval chloroplasts, with a yellow sunbeam arrow falling on it from above. Label one oval: chloroplast."
   },
   {
    "term": "Vacuole",
    "meaning": "A bag inside a cell that stores water and other things. A plant cell has one big vacuole that pushes against the cell wall and keeps the cell firm.",
    "example": "A fresh celery stalk is crisp because the big vacuoles in its cells are full of water.",
-   "art": "A plant cell with a large pale blue vacuole filling most of the space and pressing on the wall."
+   "art": "A plant cell drawn as a rectangle with a thick wall. One huge pale blue vacuole fills most of the inside, pressing outwards on the wall with small arrows. Label: vacuole, and cell wall."
   },
   {
    "term": "Mitochondrion",
    "meaning": "A small part inside most cells that releases energy from food. More than one are called mitochondria.",
    "example": "A muscle cell that works hard has thousands of mitochondria.",
-   "art": "A cell with several bean-shaped mitochondria, each with folds inside, and a spark of energy leaving one."
+   "art": "A cell with several bean-shaped mitochondria, each cut open to show folds inside, and a small yellow spark leaving one of them. Label one bean: mitochondrion."
   },
   {
    "term": "Osmosis",
    "meaning": "The movement of water through a membrane towards the side that has more dissolved stuff, such as salt or sugar.",
    "example": "Water leaves a potato strip and goes into strong salt water, so the strip goes floppy.",
-   "art": "Two sides of a membrane: plain water on the left, salty water on the right, and arrows showing water moving towards the salty side."
+   "art": "A beaker split in the middle by a thin membrane. Plain water on the left, salty water with white specks on the right. Arrows cross the membrane from the plain side towards the salty side. Label: osmosis."
   },
   {
    "term": "Single-celled living thing",
    "meaning": "A living being whose whole body is one cell. She eats, moves, senses and makes more of herself, all with that one cell.",
    "example": "An amoeba, a paramecium and a yeast are each a single cell.",
-   "art": "A pond-water drop showing an amoeba, a paramecium and a green euglena, each in a different shape."
+   "art": "A circle of pond water under a lens holding three different single cells: an amoeba with a shapeless body and blunt arms, an oval paramecium with tiny hairs, and a green euglena with a tail."
   },
   {
    "term": "Bacterium",
    "meaning": "A single-celled living being with no nucleus. Her instructions float in the cytoplasm. More than one are called bacteria.",
    "example": "The bacteria that turn milk into curd are a few thousandths of a millimetre long.",
-   "art": "A rod-shaped bacterium cut open, with a loop of DNA floating in the cytoplasm and no round nucleus."
+   "art": "A rod-shaped bacterium cut open, showing a loop of DNA lying loose in the cytoplasm and no round nucleus. A small bracket marks the loop. Label: bacterium, no nucleus."
   },
   {
    "term": "Amoeba",
    "meaning": "A single-celled living being that has no fixed shape. She pushes out a part of herself to move, and wraps herself around food to eat it.",
    "example": "An amoeba in pond water wraps round a tiny green alga and takes it in.",
-   "art": "An amoeba with a blunt arm pushed out, curling round a small green cell."
+   "art": "An amoeba with no fixed shape, one blunt arm pushed out and curling round a small green cell. A second small arm starts to form behind it. Label: amoeba, and food."
   },
   {
    "term": "Paramecium",
@@ -117,7 +117,7 @@
    "term": "Micrometre",
    "meaning": "One thousandth of a millimetre. Cells are measured in micrometres.",
    "example": "A human red blood cell is about 8 micrometres wide, so about 125 of them in a row would stretch across 1 millimetre.",
-   "art": "A millimetre ruler with a tiny zoomed-in section showing a row of small red cells laid end to end."
+   "art": "A millimetre ruler along the bottom, with a zoom circle over one small section showing a row of small red cells laid end to end across it. Label one cell: micrometre scale."
   }
  ],
  "explanations": [
@@ -132,7 +132,8 @@
     "A mature human red blood cell has lost her nucleus. She carries oxygen for about four months with no nucleus at all."
    ],
    "art": "A cell drawn as a tiny kitchen: a wall with a small door as the membrane, the room inside as the cytoplasm, and a locked cupboard holding a recipe book as the nucleus.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The cell membrane: a skin that chooses what passes",
@@ -145,7 +146,8 @@
     "A starch grain is far too big to pass through, so your body first cuts starch into sugar."
    ],
    "art": "A zoomed-in slice of the membrane: two rows of fat molecules with round heads and wavy tails, a protein channel passing through, and small molecules crossing at different spots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Osmosis: water moves towards the saltier side",
@@ -158,7 +160,8 @@
     "A paramecium living in pond water has water flowing into her all the time, and she pumps it out again."
    ],
    "art": "Two potato cells side by side: one in plain water, round and full with arrows pointing in, and one in salty water, shrunken with arrows pointing out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Cytoplasm: where the cell's work happens",
@@ -171,7 +174,8 @@
     "When a red blood cell squeezes through a very narrow tube, her cytoplasm lets her bend and fold."
    ],
    "art": "A plant cell with small arrows showing the cytoplasm flowing round the edge and carrying green chloroplasts along with it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The nucleus: the room that keeps the instructions",
@@ -184,7 +188,8 @@
     "Bacteria keep their DNA in a loop in the cytoplasm, with no nucleus."
    ],
    "art": "A nucleus drawn as a round room with a thick door, holding a library shelf, and a thin copied page being carried out through the door.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Plant cells and animal cells: alike in most ways, different in three",
@@ -197,7 +202,8 @@
     "A mushroom cell has a wall, but no chloroplasts, because mushrooms do not make food from sunlight."
    ],
    "art": "A box-shaped plant cell with a wall, chloroplasts and a big blue vacuole beside a roundish animal cell with a nucleus and tiny vacuoles, with the three plant-only parts circled.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why a plant stands up: cells full of water",
@@ -210,7 +216,8 @@
     "Celery left in strong salt water goes bendy, and celery in plain water stays crisp."
    ],
    "art": "A balloon filling with water inside a shoebox and pushing the sides tight, beside a stem cross-section with full round cells and a wilted one with shrunken cells.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why cells are small: surface and inside",
@@ -223,7 +230,8 @@
     "A nerve cell in your leg can be more than a metre long, but it is thinner than a hair."
    ],
    "art": "A 1 cm cube and a 2 cm cube side by side, with their surfaces coloured and the number of small cubes inside shown: 1 cube and 8 cubes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Single cells that do everything",
@@ -236,7 +244,8 @@
     "A yeast cell in dough takes in sugar and makes carbon dioxide gas."
    ],
    "art": "Three single cells in a drop of water: an amoeba wrapping round a green cell, a slipper-shaped paramecium covered with hairs, and a green euglena with a tail.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Mitochondria and chloroplasts began as bacteria living inside larger cells",
@@ -249,7 +258,8 @@
     "Some sea slugs take chloroplasts from the algae they eat and keep them working inside their own cells for weeks."
    ],
    "art": "A large cell swallowing a small bacterium, then the same bacterium living inside as a bean-shaped mitochondrion with its own small loop of DNA.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How the first cell began: skin, instructions or chemistry first?",
@@ -275,7 +285,8 @@
      "who": "Chemistry first",
      "explanation": "Reactions on rock near hot vents could have made the building blocks and the energy first. Skins and instructions might have grown out of that."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -428,7 +439,7 @@
   ],
   "art": [
    "A flooded paddy field in Kumbalangi at high tide, with a Pokkali plant standing in brown water and a small girl and her grandmother on the bund.",
-   "Two steel tumblers on a windowsill, one holding a straight green seedling and the other a drooping seedling with rolled leaves.",
+   "Two steel tumblers side by side on a windowsill in sunlight. The left holds a straight green seedling with firm leaves in plain water. The right holds a drooping seedling with rolled leaves in salty water.",
    "A steel bowl of salted mango pieces with a pool of water at the bottom, and a girl lifting the plate off it.",
    "A girl and a boy standing in a field in front of a tall green Pokkali plant, the girl pointing at a leaf."
   ]
@@ -1528,7 +1539,8 @@
      "context": "This is the last step of the Hay Pond. You look back at your photos and think about who lives there.",
      "parent": "A good answer is that the living beings came from the teaspoon of pond or vase water, and from the grass, where single-celled living things often wait as tiny resting cells. Boiling killed the living things in the first water, so any that grew must have arrived later with the pond water or the grass."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hay Pond: a week of looking for single-celled swimmers\": 1 clean glass jar, pinch of dry grass, 300 millilitres of water, 1 teaspoon of water from a flower vase, phone camera or a magnifier, plate or lid, second small jar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "experiments": [
@@ -1706,7 +1718,8 @@
      "think": "A potato strip in plain water for a whole night might even grow a little longer and firmer. Why might that happen?",
      "context": "This is the last step of the Potato Strips test. You draw the graph and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Potato Strips: what does salt water do to a cell?\": 1 firm potato with no green patches and no sprouts, 3 steel tumblers or cups, 600 millilitres of water at room temperature, 5 level teaspoons of table salt, knife, ruler marked in millimetres, marker pen and 3 paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1891,7 +1904,8 @@
      "think": "In plain water the egg got bigger, and in syrup it got smaller. Which way did the water move through the egg's skin each time?",
      "context": "This is the last step of the Naked Egg test. You say what happened and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Naked Egg: a skin you can see and measure\": 1 raw hen's egg, 1 tall glass jar or a wide steel tumbler, about 2 cups of white vinegar, piece of string about 30 centimetres long and a ruler, about 1 cup of honey, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1990,7 +2004,8 @@
      },
      "context": "In this step you set up the two tumblers and watch the herbs. One tumbler has plain water and one has salt water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Limp to Crisp: bring a wilted herb back to life\": 1 bunch of coriander, 2 tumblers, 200 millilitres of plain water and 200 millilitres of strong salt water, knife used by a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2083,7 +2098,8 @@
      },
      "context": "In this step you watch the race and say why one won."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice Race: why more surface means faster change\": 2 ice cubes of the same size from one tray, 2 steel katoris or small plates of the same size, clean cloth and a rolling pin, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2205,7 +2221,8 @@
      "parent": "For the think question, a good answer is to keep the box for the wall and take out the green peas, because a mushroom cell has a wall but no chloroplasts."
     }
    ],
-   "safety": "Check for allergies to milk, wheat, chickpea and beans before you start. Do not eat any of it, because raw rajma beans make people ill. Keep beans and toothpicks away from small children, who may put them in their mouths."
+   "safety": "Check for allergies to milk, wheat, chickpea and beans before you start. Do not eat any of it, because raw rajma beans make people ill. Keep beans and toothpicks away from small children, who may put them in their mouths.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Plant Cell and an Animal Cell from the kitchen\": 1 rectangular box, 1 zip bag or a katori covered with cling film, 1 cup of thick curd or besan paste, 1 ball of atta dough the size of a lemon, handful of green moong beans or green peas, few rajma or black beans, 1 small zip bag filled with water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2296,7 +2313,8 @@
      "context": "In this step you compare the raisins. You say what the water did."
     }
    ],
-   "safety": "Do not eat the soaked raisins. Wash your hands afterwards."
+   "safety": "Do not eat the soaked raisins. Wash your hands afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Raisin Swell: plain water or salt water?\": 12 raisins of the same kind, 2 small cups or steel katoris, 100 millilitres of plain water and 100 millilitres of strong salt water, marker pen and 2 paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2799,7 +2817,8 @@
      "context": "This is the last step of Be the Membrane. You explain your design and compare it with a cell skin.",
      "parent": "For the think question, a good answer is that a real cell skin has carrier proteins and pumps that pass some things and not others. Its fat layer also lets some things slip through and blocks the rest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Membrane: build a filter that picks by size\": clean plastic bottle cut in half by a grown-up, tea strainer, tumbler of water with a teaspoon of salt dissolved in it, pinch of rice, jug or a tall glass, rubber band. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "links": [
@@ -3110,7 +3129,7 @@
    "A bacterium moved into another cell and became a mitochondrion. Is your cell one living being or two?",
    "What would happen to a cell if she had no skin to choose what comes in and what goes out?"
   ],
-  "art": "A single cell in the middle with arrows of water, air and food crossing her skin in both directions, and a lineage of earlier cells fading behind her."
+  "art": "A single cell drawn large in the middle with a thin bright skin. Arrows for water, air and food cross the skin in both directions. Behind her, a row of smaller cells fades away to the left, showing the earlier cells she came from."
  },
  "how_we_found_out": {
   "story": "By the 1800s, scientists could see the stiff walls around plant cells. But the thin skin around the living jelly inside was far too thin for any microscope. Some scientists said it was not there at all, and that the jelly simply stopped. In 1877, Wilhelm Pfeffer, a German plant scientist, measured how strongly water is pulled through a man-made skin. Plant scientists such as Hugo de Vries saw plant cells shrink away from their walls in strong solutions. A living skin that lets water through must be there, they said, though nobody could see it. In the 1890s, Ernest Overton found that substances that dissolve in fat get into cells fastest, so the skin must be fatty. In 1925, a Dutch children's doctor named Evert Gorter and his colleague François Grendel spread out the fat from red blood cells on water. It covered about twice the surface of the cells, so the skin had two layers. Their measurements were rough. Electron microscopes in the 1950s finally showed the skin, with two layers.",

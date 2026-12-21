@@ -1,0 +1,210 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "What did the first-aider say as she laid the ice pack on the ankle?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "'Don't worry, I will take this very coolly.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why does a hand-warmer stay cool in its wrapper?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "It needs some fresh air before it gets fired up."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "Why does the kulfi seller trust salt?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "Because salt always gets the ice to give up."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why can you never hide that a nail was left out in the rain?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "The rust shows."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Why did the gardener give the compost heap a gold star?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "It was always on top of things, and it was very hot stuff."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why does a steel tumbler feel colder than a towel in the same room?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "It is not colder. It just takes your heat away faster."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "What do you add to a party to make things fizz and cool everyone down a bit?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "Baking soda and vinegar."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why did the class pick the thermometer for the quiz team?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "It was good at taking the temperature of the room."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why is the plain tumbler the most important one in the powder test?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Without it, you cannot tell what the others changed."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A grown-up measures the washing powder, which can sting eyes and dry skin. Nobody tastes anything. Keep the powders away from eyes, mouths and children under 5. Keep faces back from the tumblers. Wash hands afterwards. If any powder gets in an eye, rinse the eye with clean water for several minutes and tell a grown-up. Never add caustic soda, bleach, drain cleaner, toilet cleaner or chuna to get a bigger result, and never mix products. If anyone is hurt, call 112."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "This test cannot show how many degrees the water changed unless you used a thermometer. Washing powder is a mix of many things, so the test cannot tell which one gives out the heat. If no tumbler felt hotter, that is a true result for your brand. Do not add anything stronger to get a rise. Try another washing powder, or write down that your brand gave no rise. Different brands hold different amounts of the part that heats the water."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.0.item",
+   "value": "2 clear plastic cups, one with cold fridge water and one with comfortably warm tap water"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "All four foods should read about the same, because they have been in the room. A chilli can make the mouth feel hot though its temperature is the same as the cucumber's. It acts on the skin's sensors for heat. Nobody tastes a food that they do not usually eat. Wash hands after touching the chilli, and keep fingers away from eyes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "These traditions sort foods and medicines as heating or cooling by their effect on the body. In many families' lists, mango and ginger are called heating, and cucumber and tender coconut water cooling, whatever temperature they are served at. This is a different meaning of hot and cold from the one a thermometer gives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A hand-warmer takes the gate's slow reaction and hurries it. Inside the cloth pouch is iron ground to a fine black powder. A powder has far more surface open to the air than a solid bar of the same weight. The pouch also holds a little water, salt to speed the rusting, and powdered charcoal to spread the heat. A crumbly mineral called vermiculite holds the water so that the powder stays damp but loose. The pouch is sold inside a sealed plastic wrapper that keeps air out. Tear the wrapper, and oxygen reaches the iron. Within minutes the pouch should reach up to about 50 to 60 degrees, and it stays hot for several hours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Some pouches made for boots, where there is little air, have cloth with more holes than pouches made for open hands."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.concept",
+   "value": "Pulling the grain's particles apart takes energy, and the water gives up heat"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Washing soda that has been dried takes water into its solid grains and gives out heat. Many chemists call that a reaction, because a new solid forms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "You do not need a shop pouch to see this. Take water that has stood in the room, so that it is at room temperature. Stir washing powder into a little of it in a steel tumbler. In many brands the tumbler should turn slightly hot, though some brands give hardly any rise. Many washing powders contain dried washing soda, which takes up water and gives out heat. Stir baking soda into a second tumbler, and it should turn cooler. Glucose powder should cool the water even more. Salt cools it a little, and sugar hardly at all. Always keep one tumbler of plain water beside the others. Your fingers judge best by comparing each tumbler with that one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Reactions that give out heat also run inside living beings. A compost heap is a pile of dead leaves and kitchen peelings where countless microbes are feeding. The reactions by which they take energy from the scraps release heat. In a large heap the heat cannot escape quickly. The middle can reach 55 to 65 degrees, hot enough to feel with a hand held above it. On the Nicobar Islands of India lives a bird called the Nicobar megapode. Megapodes do not sit on their eggs. They build a large mound of sand and rotting leaves and bury the eggs inside, and the heat of the mound, which comes largely from the rotting leaves, warms the eggs until they hatch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.who",
+   "value": "Gabe Mirkin since 2014, and the physiotherapists Blaise Dubois and Jean-François Esculier in 2019"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.context",
+   "value": "This was the leading theory of heat for about sixty years, and the word 'calorie' comes from the same age. It is here because the reasons it failed are the reasons we now call heat a transfer of energy."
+  },
+  {
+   "op": "set",
+   "path": "story.text.15",
+   "value": "'Because of what was done to the iron before. Iron comes out of the ground as a red rock, and that rock is iron already joined with oxygen. It is rust, near enough. To get iron, a steel plant has to pull the oxygen away. That takes a furnace so hot that the iron comes out as a glowing liquid. The heat of the furnace goes into the iron and stays there, in a manner of speaking. Leave the iron in the air, and it joins with oxygen again and hands that heat back.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In Three Powders, One Water, every tumbler began at the temperature of the room. Washing powder should make one hotter in many homes, and baking soda should make one colder, though nothing hot or cold was added. So the powders and the water held energy that your fingers and a thermometer could not find. Temperature shows only the energy of jiggling. It says nothing about the energy stored in how particles hold each other."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The tumblers were at one temperature before the powders went in. They should be at different temperatures after, with no heater or ice. A fresh hand-warmer and a spent one are both at room temperature, and only one of them can heat a hand."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Lao Tzu is speaking of how a person should live. Read beside this lesson, the line can be set next to what was found much later: heat is the motion of particles, and cooling is their slowing. The match is loose."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit still and rest your hands on your knees. Rub your palms together slowly ten times and hold them a finger-width from your cheeks. Feel the heat reach your face without touching. Now wet one fingertip, hold it up and breathe out gently across it. Feel the heat leave. Close your eyes. For three slow breaths, notice the air coming in cool at your nose and going out warmer. Your body is giving heat to the room the whole time, and has been all your life."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Rub your palms together ten times and hold them near your cheeks. Feel the heat arrive. Wet one fingertip and blow on it. Feel the heat leave. Close your eyes and take three slow breaths, feeling the air go in cool and come out warmer."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "At a clinic, ask a nurse why a new plaster cast gets warm as it sets. At a building site, ask the builders if setting concrete gets warm. Never touch wet cement, because it can burn skin."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "One calorie raises 1 gram of water by 1 degree. How many calories raise 100 grams of water by 5 degrees?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.a",
+   "value": "500"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.why",
+   "value": "100 × 5 = 500 calories. Heating a larger amount, or by more degrees, needs more."
+  }
+ ]
+}

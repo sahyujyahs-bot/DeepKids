@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Take a sheet of newspaper. Tear it from top to bottom. Now tear another sheet from side to side. One tear runs as straight as a ruler. The other wanders about. It is the same kind of paper, and you tore it the same way. So what is different?",
-  "text": "Paper is a mat of tiny plant fibres. When it is made, most of the fibres end up lying in one direction. A tear finds it easy to go between lined-up fibres, so it runs straight. Across them, the tear has to break fibres and wanders. In this lesson you find out why lined-up fibres matter, and what the fibres are made of. You twist cotton into thread, cook a plastic-like film from cornflour, and heat plastic strips in hot water. You meet the chemist who found a fibre stronger than steel in a bowl of cloudy liquid.",
+  "text": "Paper is a mat of tiny plant fibres. When it is made, most of the fibres end up lying in one direction. A tear finds it easy to go between lined-up fibres, so it runs straight. Across them, the tear has to break fibres and wanders. In this lesson you find out why lined-up fibres matter, and what the fibres are made of. You meet the chemist who found a fibre stronger than steel in a bowl of cloudy liquid.",
   "art": "Two torn sheets of newspaper side by side, one with a long straight torn edge and one with a wavy torn edge, and a child's finger pointing at the difference."
  },
  "outcomes": [
@@ -37,32 +37,32 @@
   {
    "term": "Polymerisation",
    "meaning": "The joining of monomers, one after another, to make a polymer.",
-   "example": "A cotton plant joins glucose pieces into cellulose, and a factory joins ethylene pieces into polythene.",
+   "example": "A cotton plant joins glucose pieces into cellulose, and a factory joins ethylene pieces into polythene. Ethylene becoming polythene: n CH2=CH2 → (−CH2−CH2−)n.",
    "art": "Beads being threaded one at a time onto a growing string."
   },
   {
    "term": "Cellulose",
    "meaning": "A polymer made of glucose pieces joined into long straight chains. Plants build their walls and fibres from it.",
-   "example": "Cotton thread and paper are mostly cellulose.",
-   "art": "A cotton boll next to a zoom-in circle that shows straight chains lying side by side."
+   "example": "Cotton thread and paper, made of (C6H10O5)n chains.",
+   "art": "A cotton boll beside a zoom-in circle. In the circle, long straight chains of beads lie side by side like parallel threads, all pointing the same way. Labels: COTTON, CELLULOSE."
   },
   {
    "term": "Starch",
    "meaning": "A polymer made of the same glucose pieces as cellulose, but joined so the chains coil and branch. Plants store food as starch.",
    "example": "Rice, potato and cornflour are mostly starch.",
-   "art": "A steel plate of rice with a zoom-in circle that shows coiled chains."
+   "art": "A steel plate of cooked rice beside a zoom-in circle. In the circle, chains of beads coil and branch like curly vines with side shoots. Labels: RICE, STARCH."
   },
   {
    "term": "Protein",
    "meaning": "A polymer made of pieces called amino acids joined in a chain. Every cell builds proteins.",
    "example": "Hair, wool and silk are made of protein.",
-   "art": "A strand of hair beside a zoom-in circle of a folded chain of beads of many colours."
+   "art": "A strand of hair beside a zoom-in circle. In the circle, one folded chain of beads of many different colours, curled up on itself. Labels: HAIR, PROTEIN."
   },
   {
    "term": "Fibre",
    "meaning": "A very thin, thread-like piece of material, much longer than it is wide.",
    "example": "A cotton fibre is about as long as your thumb joint. A silk fibre can be hundreds of metres long.",
-   "art": "A single cotton fibre drawn next to a thumb for size."
+   "art": "A single thin cotton fibre drawn as a long fine thread lying across a thumb, so that the fibre is about as long as one joint. The thumb sits at the left for size. Label: FIBRE."
   },
   {
    "term": "Yarn",
@@ -86,89 +86,1371 @@
    "term": "Thermoplastic",
    "meaning": "A plastic that softens when heated and hardens again when cooled, so it can be melted and shaped again.",
    "example": "A polythene bag and a PET water bottle are thermoplastics.",
-   "art": "A plastic bottle softening in hot water, with a thermometer beside it."
+   "art": "A clear plastic water bottle softening and bending in a steel bowl of hot water, its top drooping, with a thermometer standing beside it. Steam rises from the bowl. Label: SOFTENS."
   },
   {
    "term": "Thermoset",
    "meaning": "A plastic whose chains are tied to each other in many places during making. Once set, it does not melt again, and it burns or cracks if heated too much.",
    "example": "The black handle of a pressure cooker is often a thermoset.",
-   "art": "A pressure cooker with a black handle, and a zoom-in circle that shows chains tied together in a net."
+   "art": "A pressure cooker with a black handle, and beside it a zoom-in circle of the handle showing many chains tied to each other in a net by short cross-links. Label: THERMOSET."
   },
   {
    "term": "Cross-link",
    "meaning": "A tie that joins one polymer chain to another.",
    "example": "Sulfur makes cross-links in tyre rubber.",
    "art": "Two long chains drawn side by side with short rungs between them like a ladder."
+  },
+  {
+   "term": "Electron shell",
+   "meaning": "A layer around the middle of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each in the first twenty atoms.",
+   "example": "Carbon has 6 electrons: 2 in the first shell and 4 in the second.",
+   "art": "A carbon atom diagram: a small centre with two circles around it, 2 dots on the inner circle and 4 on the outer. The circles drawn clean and evenly spaced. Labels: 2, 4."
+  },
+  {
+   "term": "Covalent bond",
+   "meaning": "A pair of electrons shared by two atoms. The sharing holds the atoms together.",
+   "example": "Each carbon in a polythene chain shares four pairs, one with each neighbour.",
+   "art": "Two atoms touching, with two dots drawn in the space between them, circled together. One atom grey for carbon and one white. Label: COVALENT BOND."
+  },
+  {
+   "term": "Hydrogen bond",
+   "meaning": "A weak pull between a hydrogen on one molecule and an oxygen or nitrogen on another. It is much weaker than a shared pair.",
+   "example": "Water gets between the hydrogen bonds of hair, so a wet curl stretches.",
+   "art": "Two long chains of beads lying side by side, joined by small dotted lines from a bead on one to a bead on the other. The dotted lines look weak and thin. Label: HYDROGEN BOND."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny part in the middle of an atom that carries a plus charge. An atom has as many protons as electrons.",
+   "example": "Carbon has 6 protons, so it has 6 electrons around it.",
+   "art": "A carbon atom diagram: a small centre filled with 6 plus signs, and 6 small dots with minus signs on rings around it, 2 on the inner ring and 4 on the outer. Labels: PROTON, ELECTRON."
   }
  ],
  "explanations": [
   {
-   "concept": "How a polymer is built: monomers joined in a chain",
+   "concept": "How a polymer is built",
    "status": "defined",
    "definition": "A polymer is a very long molecule made of many small pieces, called monomers, joined one after another. Making the chain is called polymerisation.",
-   "description": "A chain of paper clips is a good picture. One clip is a monomer. Link thousands together and you have a polymer. In a real polymer, each link is a strong chemical bond between atoms. A polythene bag is made of ethylene monomers joined thousands of times. A PET bottle is made of two kinds of monomer, joined in turn, one kind then the other. Living things build polymers too. A cotton plant joins glucose pieces into cellulose. Every cell in your body joins amino acids into proteins, in the order written in your genes. A chain in a plastic often has ten thousand pieces or more. If each piece were a paper clip, one chain would be about three hundred metres long.",
+   "description": "A polymer is a very long molecule made of many small pieces, called monomers, joined one after another, and making the chain is called polymerisation. A chain of paper clips is a good picture. One clip is a monomer. Link thousands together and you have a polymer. In a real polymer, each link is a strong chemical bond between atoms. A polythene bag is made of ethylene monomers joined thousands of times: n CH2=CH2 → (−CH2−CH2−)n. This says that n ethylene molecules open their double bonds and join into one long chain. A PET bottle is made of two kinds of monomer, joined in turn, one kind then the other. Living things build polymers too. A cotton plant joins glucose pieces into cellulose. Every cell in your body joins amino acids into proteins, in the order written in your genes. Two amino acids join like this: 2 C2H5NO2 → C4H8N2O3 + H2O. That shows two glycine molecules making one bond and letting go of one water. A chain in a plastic often has ten thousand pieces or more. If each piece were a paper clip, one chain would be about three hundred metres long.",
    "examples": [
-    "Ethylene monomers joined into polythene, the plastic of a carry bag.",
+    "Ethylene monomers joined into polythene, the plastic of a carry bag. n CH2=CH2 → (−CH2−CH2−)n.",
     "Amino acid monomers joined into silk, wool and hair.",
-    "Glucose monomers joined into starch in rice and cellulose in cotton."
+    "Glucose monomers joined into starch in rice and cellulose in cotton. n C6H12O6 → (C6H10O5)n + n H2O."
    ],
    "perspectives": [],
-   "art": "A chain of paper clips, one clip circled and labelled monomer, and the whole chain labelled polymer."
+   "art": "A chain of paper clips, one clip circled and labelled monomer, and the whole chain labelled polymer.",
+   "tier": "req",
+   "more": [
+    "Before the chains, look at the atoms that build them. An atom has a middle with protons, the tiny parts that carry a plus charge, and electrons, which carry a minus charge, around it in shells. The first shell holds 2 electrons, the next holds 8, and the third also holds 8 in these first atoms. An atom has as many electrons as protons, and they fill the shells from the inside. The electrons in the last shell decide what an atom does.",
+    {
+     "type": "atom",
+     "title": "The atoms in a plastic or a protein: hydrogen, carbon, nitrogen, oxygen",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron: 1. One short of a full first shell"
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. Four short of a full second shell"
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2, 5. Three short"
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6. Two short"
+      }
+     ]
+    },
+    "Each atom joins others by sharing pairs of electrons, until its last shell is full. That shared pair is a covalent bond. Carbon needs four, so it makes four bonds. This is why carbon can be the backbone of a long chain. Hydrogen makes one, nitrogen three and oxygen two.",
+    {
+     "type": "molecule",
+     "title": "Ethylene, the monomer of polythene",
+     "formula": "C2H4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.3,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.1,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.1,
+       "y": -0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "The two carbons share two pairs, a double bond. Each carbon also shares one pair with each of two hydrogens, so each carbon has four bonds."
+    },
+    "Making polythene opens the double bond. Each carbon lets go of one of its two shared pairs and uses it to join the next ethylene.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CH2=CH2 → (−CH2−CH2−CH2−CH2−)",
+       "say": "Two ethylene molecules open their double bonds and join into one piece of chain with single bonds. The 4 carbons and 8 hydrogens are the same before and after. The two end carbons each have a free bond, because the chain carries on.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.3,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.3,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0.0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 3.5999999999999996,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.0,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.0,
+           "y": -1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.4,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.4,
+           "y": -1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.5999999999999996,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.5999999999999996,
+           "y": -1.1
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           1,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           3,
+           10,
+           1
+          ],
+          [
+           3,
+           11,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "n CH2=CH2 → (−CH2−CH2−)n",
+       "say": "A factory repeats this n times, thousands of times, so the chain grows very long."
+      }
+     ]
+    },
+    "Living things build chains too. An amino acid has an amine end with nitrogen and an acid end with carbon and oxygen. Glycine is the smallest amino acid.",
+    {
+     "type": "molecule",
+     "title": "Glycine, the smallest amino acid",
+     "formula": "C2H5NO2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": -0.8
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.1
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -1.1
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.4,
+       "y": 1.15
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 3.3,
+       "y": -0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.2,
+       "y": -0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       3,
+       5,
+       1
+      ],
+      [
+       3,
+       6,
+       1
+      ],
+      [
+       6,
+       7,
+       2
+      ],
+      [
+       6,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       1
+      ]
+     ],
+     "say": "Nitrogen has three bonds, oxygen two and carbon four. The acid end, with the double-bonded oxygen and the oxygen with a hydrogen, is the end that gives up its OH."
+    },
+    {
+     "type": "molecule",
+     "title": "Water, the piece that leaves",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on top are the oxygen's own electrons."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C2H5NO2 → C4H8N2O3 + H2O",
+       "say": "Two glycines join by a new bond between the carbon of one and the nitrogen of the other. The OH from one end and an H from the other leave together as water. Each side has 4 carbons, 10 hydrogens, 2 nitrogens and 4 oxygens.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": -0.8
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.4,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 3.3,
+           "y": -0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.2,
+           "y": -0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": -0.8
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.4,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 3.3,
+           "y": -0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.2,
+           "y": -0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": -0.8
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.4,
+           "y": 1.15
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 3.6,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.6,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 4.8,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.8,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.8,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 6.0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 6.0,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 6.9,
+           "y": -0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 7.8,
+           "y": -0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ],
+          [
+           8,
+           10,
+           1
+          ],
+          [
+           10,
+           11,
+           1
+          ],
+          [
+           10,
+           12,
+           1
+          ],
+          [
+           10,
+           13,
+           1
+          ],
+          [
+           13,
+           14,
+           2
+          ],
+          [
+           13,
+           15,
+           1
+          ],
+          [
+           15,
+           16,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Same pieces, different chains: starch and cellulose",
+   "concept": "Starch and cellulose",
    "status": "defined",
    "definition": "Starch and cellulose are both chains of glucose. The pieces are joined in a slightly different way, so starch chains coil and cellulose chains lie straight.",
-   "description": "Rice and cotton are both made of glucose chains. The difference is in the join between one glucose and the next. In starch the join makes the chain curl into a coil, and a coil is easy to pull apart. In cellulose the join keeps the chain straight, so many chains can lie side by side and hold each other tightly. That is why cotton makes a strong fibre and rice makes soft food. Your saliva and your gut have enzymes, which are tools made by cells, that cut the starch joins. When you chew rice for a while, the chains are cut into small sugars, and the rice tastes sweeter. You have no enzyme for the cellulose joins, so you cannot digest cotton. A cow can eat grass because microbes in her stomach cut cellulose for her.",
+   "description": "Rice and cotton are both made of glucose chains: n C6H12O6 → (C6H10O5)n + n H2O. This says that glucose pieces join, each join letting go of one water. The difference is in the join between one glucose and the next. In starch the join makes the chain curl into a coil, and a coil is easy to pull apart. In cellulose the join keeps the chain straight, so many chains can lie side by side and hold each other tightly. That is why cotton makes a strong fibre and rice makes soft food. Your saliva and your gut have enzymes, which are tools made by cells, that cut the starch joins: (C6H10O5)n + n H2O → n C6H12O6. This says that water cuts the chain back into sugar. When you chew rice for a while, the chains are cut into small sugars, and the rice tastes sweeter. You have no enzyme for the cellulose joins, so you cannot digest cotton. A cow can eat grass because microbes in her stomach cut cellulose for her.",
    "examples": [
     "Chewed rice tastes sweeter because saliva cuts starch chains into small sugars.",
     "Cotton cannot be digested by people, because we have no tool to cut cellulose.",
     "Termites and cows depend on microbes to digest cellulose."
    ],
    "perspectives": [],
-   "art": "Two drawings of glucose chains: a coiled chain labelled starch, and straight chains lying side by side labelled cellulose."
+   "art": "Two drawings of glucose chains: a coiled chain labelled starch, and straight chains lying side by side labelled cellulose.",
+   "tier": "rec",
+   "more": [
+    "Glucose, C6H12O6, is a ring of five carbons and one oxygen with OH groups and hydrogens around it. It has 24 atoms, too many to draw here atom by atom, so this card shows the equation and the water.",
+    {
+     "type": "molecule",
+     "title": "Water, the piece that leaves at every join",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. In the equation, one of these leaves at every join, and the same one comes back when the chain is cut."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n C6H12O6 → (C6H10O5)n + n H2O",
+       "say": "Each glucose that joins the chain loses one water. In each step, one glucose gives an OH and the next gives an H, and together they leave as water. One glucose has 6 carbons, 12 hydrogens and 6 oxygens. One chain unit has 6, 10 and 5, and the water has the other 2 hydrogens and 1 oxygen."
+      },
+      {
+       "eq": "(C6H10O5)n + n H2O → n C6H12O6",
+       "say": "The enzyme in your saliva puts a water back into each join. The water cuts the chain back into sugar. Atoms are the same before and after, only the joins change."
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Lined-up chains make a material strong in one direction",
+   "concept": "Lined-up chains, strong direction",
    "status": "defined",
    "definition": "A material made of chains or fibres is strongest along the direction they line up in, and weakest across it.",
-   "description": "Pulling along a chain pulls on strong bonds. Pulling across chains only pulls on the weak holds between neighbours. Newspaper has a grain because most of its fibres lie one way, so it tears straight along the grain. In a factory, plastics are often stretched on purpose, so that the chains line up. A stretched nylon thread is much stronger than the same nylon before it is stretched. Stephanie Kwolek found that her stiff polymer chains lined up by themselves in a liquid, and the fibre she spun was stronger than steel for the same weight. Wood works in the same way. It is hard to snap across the grain, and easy to split along it. Bone is also built of lined-up fibres, so it too is stronger in some directions than in others.",
+   "description": "A material made of chains or fibres is strongest along the direction they line up in, and weakest across it. Pulling along a chain pulls on strong bonds. Pulling across chains only pulls on the weak holds between neighbours. Newspaper has a grain because most of its fibres lie one way, so it tears straight along the grain. In a factory, plastics are often stretched on purpose, so that the chains line up. A stretched nylon thread is much stronger than the same nylon before it is stretched. Stephanie Kwolek found that her stiff polymer chains lined up by themselves in a liquid, and the fibre she spun was stronger than steel for the same weight. Wood works in the same way. It is hard to snap across the grain, and easy to split along it. Bone is also built of lined-up fibres, so it too is stronger in some directions than in others.",
    "examples": [
     "Newspaper tears straight along its grain.",
     "Wood splits easily along the grain and is hard to snap across.",
     "Nylon thread is stretched in the factory so the chains line up."
    ],
    "perspectives": [],
-   "art": "Two sheets drawn with arrows: lined-up fibres with a pull along them labelled strong, and a pull across them labelled weak."
+   "art": "Two sheets drawn with arrows: lined-up fibres with a pull along them labelled strong, and a pull across them labelled weak.",
+   "tier": "req"
   },
   {
-   "concept": "Short fibres, long thread: why twist holds",
+   "concept": "Short fibres, long thread",
    "status": "defined",
    "definition": "A yarn is made of short fibres twisted together. Twisting presses the fibres against each other, and the grip between them holds the yarn together.",
-   "description": "A cotton fibre is usually only about two to three centimetres long. A cotton thread on a spool can be hundreds of metres long. No fibre runs from one end of the thread to the other. Each fibre overlaps the ones next to it. When you pull the yarn, the fibres try to slide past each other. The twist squeezes them together, so they grip, and the harder you pull, the harder they grip. With too little twist, the fibres slide out. With too much twist, the yarn curls into loops and kinks. Silk is different. A silkworm spins one fibre hundreds of metres long, so silk needs far less twist. A rope breaks where its twist has been worn loose, because the fibres slide out.",
+   "description": "A yarn is made of short fibres twisted together, and the grip between the pressed fibres holds it. A cotton fibre is usually only about two to three centimetres long. A cotton thread on a spool can be hundreds of metres long. No fibre runs from one end of the thread to the other. Each fibre overlaps the ones next to it. When you pull the yarn, the fibres try to slide past each other. The twist squeezes them together, so they grip, and the harder you pull, the harder they grip. With too little twist, the fibres slide out. With too much twist, the yarn curls into loops and kinks. Silk is different. A silkworm spins one fibre hundreds of metres long, so silk needs far less twist. A rope breaks where its twist has been worn loose, because the fibres slide out.",
    "examples": [
     "Cotton yarn is made of short fibres that are twisted together.",
     "A coir rope is made of coconut fibres about a hand long, twisted together, and it is strong enough to hold a boat.",
     "Silk is different. A silkworm's cocoon gives one very long fibre."
    ],
    "perspectives": [],
-   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral, with a pull arrow and little arrows showing the squeeze."
+   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral. A pull arrow at each end and small arrows pressing the fibres together. Label: PULL.",
+   "tier": "rec"
   },
   {
-   "concept": "Water, heat and plasticisers loosen the holds between chains",
+   "concept": "Water, heat and plasticisers",
    "status": "defined",
    "definition": "Chains in a material are held to each other by weak ties. Water, heat or a plasticiser such as glycerine loosen the ties, so the chains slide and the material bends.",
-   "description": "In hair, wool and cotton, chains are held side by side by weak ties called hydrogen bonds. Water gets between the chains and loosens the ties. That is why a curl stretches when wet. In a dry cornflour film, the starch chains stick tightly to each other, so the film is stiff and cracks when you fold it. Glycerine is a small molecule that sits between the chains and keeps them a little apart. Now the chains can slide, and the film bends. Heat does the same thing. Warm chains wiggle more, and holds between them break and form again. That is why a thermoplastic softens in heat. Plastic makers add a lot of plasticiser to PVC to make soft hose, and leave it out to make stiff pipe.",
+   "description": "In hair, wool and cotton, chains are held side by side by weak ties called hydrogen bonds. Water gets between the chains and loosens the ties. That is why a curl stretches when wet. In a dry cornflour film, the starch chains stick tightly to each other, so the film is stiff and cracks when you fold it. Glycerine, C3H8O3, is a small molecule that sits between the chains and keeps them a little apart. Now the chains can slide, and the film bends. Heat does the same thing. Warm chains wiggle more, and holds between them break and form again. That is why a thermoplastic softens in heat. Plastic makers add a lot of plasticiser to PVC to make soft hose, and leave it out to make stiff pipe.",
    "examples": [
     "A wet curl stretches and springs back when dry.",
     "Glycerine turns a stiff starch film into a bendy one.",
     "A soft PVC garden hose has plasticiser added, and a stiff PVC pipe is the same polymer without it."
    ],
    "perspectives": [],
-   "art": "Two drawings of chains: tight together labelled stiff, and with small dots between them labelled bendy."
+   "art": "Two drawings of chains: tight together labelled stiff, and with small dots between them labelled bendy.",
+   "tier": "rec",
+   "more": [
+    "The weak ties in hair, wool and cotton are hydrogen bonds. A hydrogen bond is not a shared pair. It is a small pull. A hydrogen on one chain is a little plus. An oxygen or nitrogen on the next is a little minus. It is far weaker than a bond that shares a pair, so water and heat can loosen it. Water is drawn first, since it is the one that gets between the chains.",
+    {
+     "type": "molecule",
+     "title": "Water, the molecule that loosens the ties",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "The oxygen end pulls electrons a little more, so it is a little minus. The hydrogen ends are a little plus. That is why water fits between chains and holds on to them."
+    },
+    "Glycerine is drawn next. It has three OH ends, so it also holds on to chains and keeps them apart.",
+    {
+     "type": "molecule",
+     "title": "Glycerine, the plasticiser",
+     "formula": "C3H8O3",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": -1.2
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.4,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.1,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.5,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 2.4
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -2.4
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": 2.4
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       2,
+       5,
+       1
+      ],
+      [
+       0,
+       6,
+       1
+      ],
+      [
+       0,
+       7,
+       1
+      ],
+      [
+       1,
+       8,
+       1
+      ],
+      [
+       2,
+       9,
+       1
+      ],
+      [
+       2,
+       10,
+       1
+      ],
+      [
+       3,
+       11,
+       1
+      ],
+      [
+       4,
+       12,
+       1
+      ],
+      [
+       5,
+       13,
+       1
+      ]
+     ],
+     "say": "Three carbons in a row, each with one OH. Each carbon has four bonds, each oxygen two and each hydrogen one."
+    }
+   ]
   },
   {
-   "concept": "Thermoplastics and thermosets: tied loosely or tied everywhere",
+   "concept": "Thermoplastics and thermosets",
    "status": "defined",
    "definition": "A thermoplastic has chains that are free to slide when heated, so it softens and can be shaped again. A thermoset has chains tied to each other in many places, so it does not melt.",
    "description": "A thermoplastic is like a bowl of cooked noodles. Warm it and the noodles slide. Cool it and they hold their new shape. Polythene, PET and polystyrene are thermoplastics, and so they can be melted and recycled. A thermoset is like a fishing net. The strands are tied at every crossing, so heat cannot make them slide. Leo Baekeland made the first fully man-made plastic, Bakelite, in 1907, and it was a thermoset. Pressure cooker handles are often made of a similar kind of plastic, because they must not soften on the stove. A thermoset cannot be melted and moulded again. Heated too much, it chars. Tyre rubber is a lightly tied thermoset. Ties placed here and there keep it stretchy, and many ties make it hard.",
@@ -178,10 +1460,25 @@
     "Tyre rubber is tied by cross-links made with sulfur."
    ],
    "perspectives": [],
-   "art": "Left: noodle-like chains sliding past each other in heat. Right: chains tied at many points into a net, with a flame beneath that does not loosen it."
+   "art": "Left: noodle-like chains sliding past each other in heat. Right: chains tied at many points into a net, with a flame beneath that does not loosen it.",
+   "tier": "rec",
+   "more": [
+    "In tyre rubber the cross-links are made with sulfur. Sulfur is atom number 16. It has 6 electrons in its last shell, two short of a full one, so it makes two bonds. One sulfur can join one chain to its neighbour.",
+    {
+     "type": "atom",
+     "title": "Sulfur, the atom that ties rubber chains",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "note": "16 electrons: 2, 8, 6. Two short of a full third shell"
+      }
+     ]
+    }
+   ]
   },
   {
-   "concept": "Is a pressure cooker handle one giant molecule?",
+   "concept": "Is a handle one giant molecule?",
    "status": "debated",
    "definition": "",
    "description": "In a thermoset, the strong ties run through the whole piece. Every atom is joined to the others by strong bonds. If you trace a path along the bonds, you can reach almost any atom from any other. So some chemists say that a thermoset handle is one single giant molecule. Others say that a molecule is a particular group of atoms with a particular size, and a net of unknown size is not one. Nobody has to settle this to use the handle, but it shows how a word like molecule gets stretched when we look closely.",
@@ -199,7 +1496,8 @@
      "explanation": "No. A molecule means a group of atoms with a set size and shape. A net that could be any size is a network, not a molecule."
     }
    ],
-   "art": "A black cooker handle with a zoom-in circle showing a net of tied chains, and a question mark over it."
+   "art": "A black cooker handle with a zoom-in circle showing a net of tied chains, and a question mark over it.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -327,7 +1625,7 @@
    "What do you think would have happened if Ammumma had not twisted the fibres?"
   ],
   "art": [
-   "A small wooden boat tied to a post at the foot of steps beside a palm-lined canal in Alappuzha, at dawn, with a storm sky behind.",
+   "A small wooden boat tied to a post at the foot of stone steps beside a palm-lined canal in Alappuzha at dawn. A dark storm sky stands behind, and the rope pulls tight.",
    "A girl on a veranda holding a frayed rope end that ends in a brown brush of fibres, and an uncle beside her.",
    "A grandmother at a coir spinning wheel, walking backwards, feeding fibres as a brown thread grows between her hands.",
    "A girl on the canal steps at night with a torch, a rope pulled tight from the boat to the post, and a sack wrapped where it touches the stone."
@@ -365,15 +1663,27 @@
      "items": [
       {
        "f": "A cotton thread in a sari.",
-       "b": "Natural polymer. The cotton plant joins glucose pieces into cellulose chains."
+       "b": "Natural polymer. The cotton plant joins glucose pieces into cellulose chains.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A silk thread from a cocoon.",
-       "b": "Natural polymer. The silkworm joins amino acids into protein chains."
+       "b": "Natural polymer. The silkworm joins amino acids into protein chains.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The wool of a sheep.",
-       "b": "Natural polymer. Wool is a protein called keratin."
+       "b": "Natural polymer. Wool is a protein called keratin.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your own hair.",
@@ -381,27 +1691,51 @@
       },
       {
        "f": "A plastic carry bag.",
-       "b": "Made polymer. Polythene is thousands of ethylene pieces joined in chains."
+       "b": "Made polymer. Polythene is thousands of ethylene pieces joined in chains.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear plastic water bottle.",
-       "b": "Made polymer. PET is built from two kinds of piece, joined in turn."
+       "b": "Made polymer. PET is built from two kinds of piece, joined in turn.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of table salt.",
-       "b": "Not a polymer. Salt is a crystal of two kinds of atom packed together. It has no long chains of repeating pieces."
+       "b": "Not a polymer. Salt is a crystal of two kinds of atom packed together. It has no long chains of repeating pieces.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sugar crystal from the sugar bowl.",
-       "b": "Not a polymer. A sugar molecule is one small piece. Chains of glucose are starch."
+       "b": "Not a polymer. A sugar molecule is one small piece. Chains of glucose are starch.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A heap of rice.",
-       "b": "Natural polymer. Rice is mostly starch, which is chains of glucose."
+       "b": "Natural polymer. Rice is mostly starch, which is chains of glucose.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A page of a notebook.",
-       "b": "Natural polymer. Paper is a mat of cellulose fibres."
+       "b": "Natural polymer. Paper is a mat of cellulose fibres.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The latex that drips from a rubber tree.",
@@ -417,19 +1751,35 @@
       },
       {
        "f": "A glass of water.",
-       "b": "Not a polymer. Water molecules are tiny, each only three atoms."
+       "b": "Not a polymer. Water molecules are tiny, each only three atoms.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel katori.",
-       "b": "Not a polymer. Steel is metal atoms packed together."
+       "b": "Not a polymer. Steel is metal atoms packed together.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spider's web thread.",
-       "b": "Natural polymer. Spider silk is a protein."
+       "b": "Natural polymer. Spider silk is a protein.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A block of thermocol packing foam.",
-       "b": "Made polymer. Thermocol is polystyrene, a plastic made of long chains, puffed up with air bubbles."
+       "b": "Made polymer. Thermocol is polystyrene, a plastic made of long chains, puffed up with air bubbles.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your fingernail.",
@@ -437,15 +1787,27 @@
       },
       {
        "f": "A polyester shirt.",
-       "b": "Made polymer. Polyester is the same kind of plastic as a PET bottle, spun into thread."
+       "b": "Made polymer. Polyester is the same kind of plastic as a PET bottle, spun into thread.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoonful of cooking oil.",
-       "b": "Not a polymer. An oil molecule is a small piece with three tails. It is not a long chain of repeating pieces."
+       "b": "Not a polymer. An oil molecule is a small piece with three tails. It is not a long chain of repeating pieces.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The DNA inside your cells.",
-       "b": "Natural polymer. DNA is a long chain of four kinds of piece."
+       "b": "Natural polymer. DNA is a long chain of four kinds of piece.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut coir rope.",
@@ -453,11 +1815,19 @@
       },
       {
        "f": "The coating on a non-stick pan.",
-       "b": "Made polymer. It is a plastic called PTFE, a chain of carbon atoms with fluorine atoms attached."
+       "b": "Made polymer. It is a plastic called PTFE, a chain of carbon atoms with fluorine atoms attached.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold ring.",
-       "b": "Not a polymer. Gold is a metal, made of gold atoms packed together."
+       "b": "Not a polymer. Gold is a metal, made of gold atoms packed together.",
+       "img": {
+        "src": "media/cards/polymers-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -781,7 +2151,8 @@
      "think": "What do you think the glycerine is doing between the starch chains?",
      "context": "This is the last step of the Cornflour Film test. You draw the chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cornflour Film: what does glycerine do?\": 3 level tablespoons of cornflour, 12 tablespoons of water, 3 teaspoons of vinegar, 3 teaspoons of glycerine, small steel pan and a spoon, 3 small steel katoris, few drops of cooking oil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -938,7 +2309,8 @@
      "think": "Why might a bottle that was stretched when it was made shrink in hot water?",
      "context": "This is the last step of the Hot Water test. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hot Water Plastics: what does heat do to different plastics?\": four strips, kettle, steel bowl, ruler, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1077,7 +2449,8 @@
      "think": "If paper has a grain like wood, which way would it be stronger?",
      "context": "This is the last step of Tear the Newspaper. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tear the Newspaper: which way does it tear straight?\": 4 sheets of old newspaper, marker pen, ruler, page from an old notebook and a page from a magazine. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1201,7 +2574,8 @@
      "think": "If no fibre goes the whole way, what holds the thread together?",
      "context": "In this step, you measure one fibre and compare it with the thread."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wisp and Thread: how does twisting make cotton hold?\": roll or packet of cotton wool, 2 pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1306,7 +2680,8 @@
      "context": "This is the last step of Chew the Rice. You explain what you found."
     }
    ],
-   "safety": "Use only plain, unsalted rice or idli that your child already eats and is not allergic to. Use a small spoonful and have the child sit still while chewing, to avoid choking. Each child uses their own clean spoon. Skip this if your child has trouble swallowing."
+   "safety": "Use only plain, unsalted rice or idli that your child already eats and is not allergic to. Use a small spoonful and have the child sit still while chewing, to avoid choking. Each child uses their own clean spoon. Skip this if your child has trouble swallowing.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Chew the Rice: what does your mouth do to starch?\": spoonful of plain cooked rice, clock or phone timer, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1428,7 +2803,8 @@
      "think": "Your yarn is longer than any fibre in it. What is holding it together?",
      "context": "This is day 3 of the Takli project. You test your own yarn."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Takli: spin your own cotton yarn\": blunt pencil or a thin wooden stick about 20 centimetres long, old CD, tape, roll of cotton wool, ruler, short piece of bought cotton or sewing thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1543,7 +2919,8 @@
      "think": "Which way would you roll if you were building a bridge from paper?",
      "context": "This is the last step of the Newspaper Tower challenge. You explain your design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Newspaper Tower: hold the most books with four sheets of paper\": 4 sheets of newspaper, tape and a ruler, scissors and a pencil, flat tray or a cardboard sheet, about 10 books or notebooks of the same size. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1672,7 +3049,8 @@
      "mins": 15,
      "what": "Peel the film, test it and judge it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Better Film: bendy but not sticky\": cornflour, glycerine from a chemist shop, small steel pan and a spoon, steel plate and a few drops of oil, ruler and a marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1698,6 +3076,30 @@
    "youtube": "NjUp_nAJC9M",
    "mins": 5,
    "why": "To see stretched chains coil up again when heated.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
+  },
+  {
+   "title": "Introduction to Polymers and Synthetic Fibers | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "e1PDpTKJtGY",
+   "mins": 5,
+   "why": "You will see that polymers are long chains of repeating units, and meet natural and man-made fibres.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Plastics & Types of Plastics | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "oI1bhCaEWR8",
+   "mins": 6,
+   "why": "You will see how plastics are polymers and how thermoplastics and thermosets differ.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Crystalline and amorphous polymers | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "p5mXv39n9GM",
+   "mins": 5,
+   "why": "How lined-up (crystalline) versus tangled (amorphous) chains change a material's properties.",
    "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],

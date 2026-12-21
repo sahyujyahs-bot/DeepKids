@@ -1,0 +1,39 @@
+{
+ "unit": "sci.seeds-and-life-cycles.seed-dispersal.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Janzen 1970 and Connell 1971, and Stephen Hubbell's position on how much the effect explains.",
+    "Groundnut stalks pushing the young fruit into the soil.",
+    "Orchid seed numbers per pod, and the need for a fungus partner. Vanilla as an orchid.",
+    "Tridax, erukku and silk cotton seeds carried on hairs. Nakayama and Viola's 2018 dandelion study and the ring of swirling air. Dandelion tufts closing in damp air.",
+    "Rhizophora seedlings sprouting on the parent. Gunn and Olsen 2011 on two coconut groups. Splash-cup plants. The 1941 coconut test: 10 of 15 nuts, up to 110 days.",
+    "Seeds passing through birds in about an hour. Hornbills flying kilometres between feeding trees. Aparajita Datta's work since the 1990s, the Nyishi nest protection programme, and the place of hornbill beaks and feathers in Nyishi custom.",
+    "Elephants and chalta fruit in Bengal and Assam. Henry Howe as a critic of Janzen and Martin. (Janzen and Martin 1982 and the extinction about ten thousand years ago are confirmed.)",
+    "George de Mestral: the years 1941 and 1955. Nayuruvi and cocklebur burs. (That he copied burdock burs is confirmed.)",
+    "Elaiosomes on thousands of plant kinds, and on castor seeds. Ants discarding seeds on waste heaps.",
+    "A Eurasian jay hiding several thousand acorns. Rats and squirrels burying seeds in Indian forests. Stephen Vander Wall's work.",
+    "Balsam, castor and rubber pods bursting. Green gram and black gram pods twisting open. Sesame pods splitting. Ruellia pods popping when wetted.",
+    "Pine cone scales and wild oat bristles moving with dampness, and building vents that copy them.",
+    "Crops from the Americas reaching India after 1498 CE. Parthenium arriving in the 1950s with wheat. Dorian Fuller's estimate of one to two thousand years for the loss of bursting. Michael Pollan's book and year.",
+    "Naniwadekar and Datta's findings in hunted forests. Temple 1977, and Witmer and Cheke 1991. The dodo's extinction in the 1600s.",
+    "Clement Reid 1899. Clark and colleagues 1998.",
+    "Trewavas 2014, Taiz and colleagues 2019, and J. C. Bose's recordings. Touch-me-not plants folding less after repeated harmless touches.",
+    "Darwin: 82 plants from mud on a partridge's leg. Edward Forbes and land bridges. (87 kinds, 64 sprouting after 28 days, a few after 137 days, and Ridley 1930 are confirmed.)",
+    "Fruit colour patterns for bird and mammal dispersal. Assisted migration debate since about 2007.",
+    "Chandogya Upanishad 6.12, Tao Te Ching 64, Matthew 13:3 to 8 (paraphrases). Dawkins 1976.",
+    "Story: great hornbill nesting habits, the male bringing many fruits in one visit, seedlings under nests, hornbills eating wild nutmeg and figs, Kadar nest watchers near Valparai, DNA matching of seedlings to parent trees.",
+    "Paper helicopter fall time about twice that of a crumpled ball of the same weight from reach height.",
+    "Crowded moong seedlings growing thinner, paler and leaning compared with spaced seedlings within six days.",
+    "Coconut husk and dry coconut floating, and dry rajma and chana sinking."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 2 confirmed (Surtsey, Cheptou 2008), 0 corrected, 0 softened, 23 left, 3 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is."
+  }
+ ]
+}

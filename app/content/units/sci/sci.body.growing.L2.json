@@ -78,7 +78,8 @@
     "Many grandparents are a little shorter than they were at 30."
    ],
    "perspectives": [],
-   "art": "A row of human stages: a baby lying on a mat, a toddler walking, a girl of 7, a teenage girl, a mother and a grandmother."
+   "art": "A row of human stages: a baby lying on a mat, a toddler walking, a girl of 7, a teenage girl, a mother and a grandmother.",
+   "tier": "req"
   },
   {
    "concept": "How fast children grow",
@@ -93,7 +94,8 @@
     "A grown-up woman in India is often about 150 to 160 centimetres."
    ],
    "perspectives": [],
-   "art": "A bar chart drawn as children standing in a row by age, 0 to 18, getting taller quickly at first, then slowly, then quickly again in the teens, then staying the same."
+   "art": "A bar chart drawn as children standing in a row by age, 0 to 18, getting taller quickly at first, then slowly, then quickly again in the teens, then staying the same.",
+   "tier": "req"
   },
   {
    "concept": "Why you are taller in the morning",
@@ -106,7 +108,8 @@
     "Doctors try to measure a child at the same time of day each visit, so the change does not fool them."
    ],
    "perspectives": [],
-   "art": "Two side views of a backbone: in the evening the soft discs between the bones are thin and flat, and in the morning they are thick and round."
+   "art": "Two side views of a backbone: in the evening the soft discs between the bones are thin and flat, and in the morning they are thick and round.",
+   "tier": "rec"
   },
   {
    "concept": "What helps a body grow",
@@ -132,7 +135,8 @@
      "explanation": "When Mussolini's 1938 racial laws barred Jewish scientists from universities, Levi-Montalcini set up a laboratory in her bedroom and studied how nerves grow in chick embryos, using sewing needles as tools. Later, in the USA in the 1950s, she and Stanley Cohen discovered nerve growth factor, a chemical messenger that tells nerve cells to grow and where to go. Many scientists doubted for years that one chemical could guide growth, but she and Cohen shared the Nobel Prize in 1986."
     }
    ],
-   "art": "A plate of rice, sambar, a boiled egg and greens, a child sleeping, and a mother and daughter standing back to back to compare height."
+   "art": "A plate of rice, sambar, a boiled egg and greens, a child sleeping, and a mother and daughter standing back to back to compare height.",
+   "tier": "rec"
   },
   {
    "concept": "Smooth or in jumps: how do babies grow?",
@@ -154,7 +158,8 @@
      "explanation": "Measuring a wriggling baby is hard. Small mistakes add up, so growth may really be smoother than it looks."
     }
    ],
-   "art": "Two lines on a chart side by side: one smooth curve going up, and one staircase line going up in sudden steps."
+   "art": "Two lines on a chart side by side: one smooth curve going up, and one staircase line going up in sudden steps.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -424,7 +429,8 @@
       "why": "At night you lie flat, and the soft discs in your backbone fill up again. So you are a little taller in the morning. If you picked bedtime, look at your own blue and red lines again."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bedtime Tall, Morning Tall: are you taller when you wake up?\": two strips of paper, cellotape or masking tape, hardback book, blue pencil or pen and a red one, school ruler with millimetre lines. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -553,7 +559,8 @@
       "why": "For most people, arm span and height are within a few centimetres of each other. Your own strings show this."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Arms Out: is your arm span the same as your height?\": ball of string, children's scissors, cellotape and small paper labels, hardback book, ruler or a tailor's tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -635,7 +642,8 @@
       "why": "The sleeves stop above her wrists because her arms grew longer. Clothes are a record of how big we were."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Too Small Now: the old clothes test\": shirt, if none are kept. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -708,7 +716,8 @@
      ],
      "parent": "Children's feet usually line up in age order, because children are still growing. Grown-ups often do not, because they have stopped growing. A grandmother's foot can be smaller than her son's. If only two of you are at home, also draw round the foot of a cousin or neighbour, if you can, or just compare your child's foot with the grown-up's."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feet in a Row: is the oldest foot the biggest?\": old newspaper or used paper, pencil and children's scissors, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -781,7 +790,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"As Heavy as a Newborn: the atta packet baby\": three 1-kilogram packets of atta, small towel or a cloth bag, bathroom scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -850,7 +860,8 @@
      ],
      "parent": "A child of 120 centimetres is a bit more than two 50-centimetre strings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Birth Numbers: ask the family\": your health card or vaccination card, string and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1174,7 +1185,8 @@
      "wait": "Two months after the first measuring",
      "parent": "Growth of about 1 centimetre in two months is common. A guess for one year of 5 or 6 centimetres is a good answer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Growing Chart: measure three times, a month apart\": long strip of chart paper or newspaper, cellotape, tailor's tape or a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1249,7 +1261,8 @@
      "art": "A girl measuring from the wall to the book with a tailor's tape, and writing the number down.",
      "caption": "2. Measure, and do it three times."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a soft toy lying on a flat floor beside two hardback books at its head and feet, a tailor's tape and a wall behind it."
   }
  ],
  "worksheets": [

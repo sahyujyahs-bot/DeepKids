@@ -89,7 +89,8 @@
    ],
    "perspectives": [],
    "art": "A staircase of numbers going up, 1, 10, 100, 1,000, with a child standing on the top step and another step always appearing above her.",
-   "context": "This card explains why the counting numbers never stop. It is the main idea of the unit."
+   "context": "This card explains why the counting numbers never stop. It is the main idea of the unit.",
+   "tier": "req"
   },
   {
    "concept": "Infinity is not a number you can count to",
@@ -103,7 +104,8 @@
    ],
    "perspectives": [],
    "art": "A long number line with numbers getting smaller and smaller as they run into the distance, and the infinity sign floating above the whole line, not sitting on it.",
-   "context": "This card explains why infinity is not a number at the end of the counting. Many grown-ups find this surprising too."
+   "context": "This card explains why infinity is not a number at the end of the counting. Many grown-ups find this surprising too.",
+   "tier": "req"
   },
   {
    "concept": "Very many is still finite",
@@ -117,7 +119,8 @@
    ],
    "perspectives": [],
    "art": "A heap of rice on a steel plate being split into small groups, with a big number written on a slate beside it.",
-   "context": "This card is about the difference between a very big number and infinity. It goes with the experiment 'How Many Grains of Rice in a Cup?'."
+   "context": "This card is about the difference between a very big number and infinity. It goes with the experiment 'How Many Grains of Rice in a Cup?'.",
+   "tier": "rec"
   },
   {
    "concept": "Is anything in the real world infinite?",
@@ -144,7 +147,8 @@
     }
    ],
    "art": "An ant walking on a football that has no edge, next to a picture of stars fading into darkness, with a question mark between them.",
-   "context": "This card is about a question nobody can answer yet: is space itself endless?"
+   "context": "This card is about a question nobody can answer yet: is space itself endless?",
+   "tier": "rec"
   },
   {
    "concept": "How can we be sure of something we can never finish?",
@@ -167,7 +171,11 @@
     }
    ],
    "art": "A child holding up one finger, with a line of numbers flowing out from it into the distance.",
-   "context": "This card asks how anyone can know the numbers never end, since nobody can count them all."
+   "context": "This card asks how anyone can know the numbers never end, since nobody can count them all.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -463,7 +471,8 @@
      "kid": "A man once counted to ten lakh. It took him 89 days. What comes after ten lakh? Could anyone count to the end?",
      "think": "You stopped counting after a few minutes. How can you be sure the numbers go on after you stop?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Does Counting Get Slower? Time yourself with small and big numbers\": phone with a stopwatch, sheet of paper and a pen, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -621,7 +630,8 @@
      ],
      "parent": "200 times 40 is 8,000. You can do it as 2 times 4 is 8, then add the zeros. Most children guess too low or say 'infinite'. Both are useful starts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Grains of Rice in a Cup? Very many, or infinite?\": raw rice, teaspoon, steel tumbler or a cup, steel plate or a tray, big bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -752,7 +762,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Tunnel: do the reflections go on for ever?\": wall mirror or a dressing-table mirror, small hand mirror, well-lit room, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -830,7 +841,8 @@
      ],
      "think": "If you say 'infinity', can the other player add one? Keep this question for later."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One More Than You: the biggest-number game\": nothing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -904,7 +916,8 @@
      "think": "The old list stops at parardha. Did the numbers stop there, or only the names?"
     }
    ],
-   "problem": "The Yajurveda, one of India's oldest books, gave a name to each big number from one up to a 1 followed by 12 zeros. In this activity you write those names on a ladder, with each step ten times the one below. Then you ask whether the ladder could ever stop."
+   "problem": "The Yajurveda, one of India's oldest books, gave a name to each big number from one up to a 1 followed by 12 zeros. In this activity you write those names on a ladder, with each step ten times the one below. Then you ask whether the ladder could ever stop.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Old Indian Ladder of Big Numbers\": long strip of paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -987,7 +1000,8 @@
       "why": "The arrow means 'and so on, for ever'. The page ends, but the numbers do not."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk the Number Line Across Your Room\": about 20 small pieces of paper, pen, little tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1057,7 +1071,8 @@
      "parent": "This is a subtle idea. The path has no end, because it joins up, but it has a fixed length. The numbers are different: you never come back to the start, and there is always a new number."
     }
    ],
-   "problem": "A line that joins up with itself can be traced round and round for ever. In this activity you draw the infinity sign and a sikku kolam, and you ask whether a line like this is infinite, the way the counting numbers are."
+   "problem": "A line that joins up with itself can be traced round and round for ever. In this activity you draw the infinity sign and a sikku kolam, and you ask whether a line like this is infinite, the way the counting numbers are.",
+   "art": "A tidy flat-lay on a plain table of everything for \"One Line, Never Lifted: the infinity sign and a sikku kolam\": chalk or rice flour. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1119,7 +1134,8 @@
      ],
      "parent": "Most people have about one lakh hairs on their head. Children often put stars, sand and the sea in 'never ends'. Each of these is a huge number, but a number."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Very Many or Infinite? A sorting hunt at home\": paper folded in half, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1362,7 +1378,8 @@
      ],
      "parent": "A lakh needs 100 books, and a crore needs 10,000. Your child will likely be amazed. Then ask: is a crore the end of the numbers?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Thousand Dots Book: what a thousand, a lakh and a crore look like\": 10 sheets of paper, felt pen or a pencil with a blunt tip, ruler, stapler or a thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1443,7 +1460,8 @@
      "say": "Long ago, Archimedes invented new names to write giant numbers. Which of our ideas was the cleverest way to write a huge number in a few words?",
      "kid": "Pick the card that packs the biggest number into the fewest words."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Biggest Number on a Postcard\": postcard-sized piece of card or paper, pencil, timer on a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2123,7 +2141,8 @@
    ],
    "a": 0,
    "why": "The list of names ends, but the numbers do not. Parardha plus one is a bigger number, and so on for ever.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 5
   },
   {
    "t": "mcq",

@@ -80,7 +80,7 @@
    "term": "Dormant",
    "meaning": "Alive but resting, with almost no activity. Dry yeast in a packet is dormant.",
    "example": "Dry yeast wakes up when you add warm water and sugar.",
-   "art": "A packet of dry yeast on one side and a foamy glass of yeast and sugar water on the other."
+   "art": "Two panels. Left: a small packet of dry yeast granules, labelled 'dormant'. Right: a glass of warm water and sugar, foamy and full of bubbles, with a spoon, labelled 'awake'."
   },
   {
    "term": "Spoilage",
@@ -92,7 +92,7 @@
    "term": "Pasteurise",
    "meaning": "To heat milk or juice to kill harmful microbes, without cooking it. The word comes from Louis Pasteur.",
    "example": "Packet milk is pasteurised before it is sold.",
-   "art": "A pan of milk on a stove with a thermometer, beside a portrait of Louis Pasteur."
+   "art": "A steel pan of milk on a stove with a thermometer standing in it, steam rising, and a packet of milk beside the pan; on the wall behind, a framed small portrait with the label 'Louis Pasteur'."
   },
   {
    "term": "Antibiotic",
@@ -131,7 +131,8 @@
     "Palm sap, called neera, ferments within hours in the heat. It turns into toddy because yeast change the sugar in the sap into alcohol."
    ],
    "art": "A diagram: sugar going into a microbe on the left, and gas bubbles, acid and alcohol coming out on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Yeast: the fungus behind bread, dosa and appam",
@@ -144,7 +145,8 @@
     "In the bottle and balloon test, the balloon fills with the carbon dioxide that the yeast make."
    ],
    "art": "Three drawings in a row: a dormant yeast cell, the same cell with a small bud, and the bud breaking off as a new cell.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Curd: bacteria turn milk sugar into acid",
@@ -157,7 +159,8 @@
     "Paneer is not made by bacteria. It is made by adding lemon juice or vinegar, which are acids, to hot milk."
    ],
    "art": "A cut-away of milk with sugar, fat and protein drawn as dots, then the same milk with bacteria making acid and the protein joining into a net that holds water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Idli and dosa batter: a team of microbes",
@@ -170,7 +173,8 @@
     "Dosa, uttapam and many other batters work in the same way."
    ],
    "art": "A rice and dal batter with bubbles, showing a few bacteria and yeast cells inside one bubble, and a steamer with idlis next to it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What microbes need: food, water and the right warmth",
@@ -183,7 +187,8 @@
     "Leftover cooked rice kept in the fridge stays safe for longer than rice left out in the heat."
    ],
    "art": "A thermometer with a green zone in the middle for warm, a blue zone at the bottom for the fridge, and a red zone at the top for hot, with a small microbe drawn in each zone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Trapping the gas: why dough and batter rise",
@@ -196,7 +201,8 @@
     "A balloon over a bottle of yeast and sugar water catches the gas and shows how much was made."
    ],
    "art": "A stretching dough net holding gas bubbles, next to a balloon stretching as it fills.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fermented food or spoiled food?",
@@ -209,7 +215,8 @@
     "Leftover rice left in a warm kitchen all day can grow bacteria that cause food poisoning."
    ],
    "art": "Two bowls: one of fresh sour curd and one of mouldy bread, with a tick on the curd and a cross on the bread.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fermented foods across India",
@@ -222,7 +229,8 @@
     "Kinema from Sikkim, hawaijar from Manipur and akhuni from Nagaland, all made from soybeans."
    ],
    "art": "A map of India with small drawings of idli, appam, dhokla, kanji, kinema, hawaijar and akhuni in their regions.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Microbes inside you: gut bacteria",
@@ -244,7 +252,8 @@
      "who": "Careful critics",
      "explanation": "Many products sold as good for gut bacteria have not been tested well. Some studies were small or have not been repeated. A person should be careful before spending money or changing medical treatment."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Other jobs of helpful microbes",
@@ -257,7 +266,8 @@
     "Vinegar is made when bacteria turn alcohol into acid."
    ],
    "art": "A compost heap with a thermometer showing a warm centre, and next to it a petri dish with mould and a clear ring around the mould.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Choosing our microbes: pasteurised milk and starters",
@@ -270,7 +280,8 @@
     "Sourdough bread uses a starter that has been fed with flour and water for days, years or even centuries."
    ],
    "art": "Three steps drawn left to right: milk being heated in a pan, the milk cooling with a thermometer, and a spoon of starter curd being stirred in.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -479,7 +490,7 @@
    "When you eat curd, are you eating a food, or meeting a community?",
    "What might a yeast cell be doing at the moment sugar arrives?"
   ],
-  "art": "A spoon of curd above a bowl of milk with fine lines running back to earlier bowls and earlier kitchens, and tiny bacteria drawn inside the spoon."
+  "art": "A steel spoon of curd held above a bowl of milk, with a faint line running back through a row of earlier bowls and earlier kitchens to a first pot, and a few tiny rod-shaped bacteria drawn large in the spoon."
  },
  "games": [
   {
@@ -871,7 +882,8 @@
      "parent": "A strong answer says that bottle A grew most because the yeast had sugar and warmth, and that D made no gas because it had no yeast. After they have said what they saw, explain: yeast eat sugar and make carbon dioxide gas. Cold slows them down. If B or C also swelled a little, say so. That is also a result.",
      "context": "This is the last step of the Yeast Balloon test. You draw the graph and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yeast Balloon: what do yeast need to make gas?\": 4 clean plastic bottles, 4 small round balloons, 3 level teaspoons of instant dry yeast, 6 level teaspoons of sugar, 600 millilitres of warm water, 200 millilitres of cold water from a bottle kept in the fridge, measuring cup or a tumbler marked at 200 millilitres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1055,7 +1067,8 @@
      "parent": "A strong answer says that the starter was needed, because D did not set. Warmth made it faster, because A and B set before C. After they have said what they saw, explain: the bacteria in the starter eat milk sugar and make lactic acid. The acid makes the milk protein join into a net. Cold slows the bacteria down.",
      "context": "This is the last step of the Curd Test. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Curd Test: does milk need a starter, and does it need warmth?\": 4 small steel cups or glasses, about 650 millilitres of milk, 3 level teaspoons of fresh, 4 clean teaspoons or spoons, 4 small plates or lids, warm place: a closed cupboard, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1171,7 +1184,8 @@
      },
      "context": "This is the last step of Batter Watch. You measure, smell, listen and draw."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Batter Watch: one bowl, one night\": about 2 cups of fresh idli or dosa batter, tall clear jar or a steel container, second jar like the first, rubber band or a marker pen, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1267,7 +1281,8 @@
      "parent": "People use what grows near them: rice and dal in the south, gram flour in Gujarat, black carrots in Punjab and soybeans in the north-east. Look at the card on fermented foods across India for ideas.",
      "context": "This is the last step of Ask the Elders. You place the foods on a map."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Elders: the fermented foods of our family\": notebook page with a 5-column table, pencil, phone, rough outline of India drawn by hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1349,7 +1364,8 @@
      "think": "How could you find out whether a food was made with microbes?",
      "context": "This is the last step of Kitchen Safari. You sort the foods."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Safari: which foods were made with microbes?\": pencil and a sheet of paper, kitchen, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1514,7 +1530,8 @@
      "parent": "The holes were made by gas bubbles that the microbes made. The sticky dal held them in place, and the steam set them. If your idlis are flat, the batter may have been too cold or too thin. Try again with the Winter Batter ideas.",
      "context": "This is the last step of Make Idli. You cut an idli open, look inside and taste it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make idli from scratch: from rice and dal to soft idli\": 1 cup of idli rice, one third of a cup of whole or split urad dal, half a teaspoon of fenugreek seeds, 1 teaspoon of salt, mixer or a wet grinder, large steel pot with a loose lid, idli steamer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1615,7 +1632,8 @@
      "parent": "If the batter did not rise, try again with a spoonful of yesterday's batter stirred in, or with a warmer place. A result that did not work is still a result.",
      "context": "This is the last step of Winter Batter. You test your design with real batter."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Winter Batter: keep the batter warm in a cold kitchen\": steel pot with a loose lid, 3 clean bottles filled with the same amount of warm water, towels, cardboard box or a lunch box, oven with a light, thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

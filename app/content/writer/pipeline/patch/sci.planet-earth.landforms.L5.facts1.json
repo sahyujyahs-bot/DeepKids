@@ -1,0 +1,26 @@
+{
+ "unit": "sci.planet-earth.landforms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "On a world map, India sits north of the Equator and east of the Greenwich line, so it lies in the northern and eastern hemispheres. The mainland stretches from about 8 degrees north, near Kanyakumari, to about 37 degrees north, in Kashmir. It stretches from about 68 degrees east in Gujarat to about 97 degrees east in Arunachal Pradesh. That makes it about 3,200 kilometres from north to south and about 2,900 kilometres from west to east. The Tropic of Cancer, a line at about 23.5 degrees north, passes through eight states, from Gujarat to Mizoram. India's area is about 3.3 million square kilometres, the seventh largest in the world."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Distances in the Vanishing River Test are estimates: a parent must try it once with the real sand and soil and note the real numbers.",
+    "Rig Veda 10.75, Japji Sahib closing salok and Acharanga Sutra 1.1: numbers match standard references; paraphrases need a reader of the text.",
+    "Khardung La height (about 5,359 m) is disputed between sources; the unit says 'about'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 24 confirmed, 1 corrected, 0 softened, 3 left. Confirmed from standard references: latitude and longitude limits, 3,214 and 2,933 km spans, 28 states and 8 Union Territories, Telangana 2014, Ladakh 2019, peak heights, Atal Tunnel 2020, Nathu La 1962 and 2006, Harappa 1921, Deccan Traps area and thickness, Kallanai, Palakkad Gap, Khejarli 1730 with the traditional 363, Luni about 500 km, Sundarbans tigers, Gadgil 2011, Kasturirangan 2013, Lambton 1802, Sikdar 1852, 1865 naming. Corrected: area 3.28 million km2 is now about 3.3 million (the figure is 3.287). No drawing number is affected."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

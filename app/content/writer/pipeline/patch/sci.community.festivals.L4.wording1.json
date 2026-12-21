@@ -1,0 +1,55 @@
+{
+ "unit": "sci.community.festivals.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.hook",
+   "value": "Think of a festival your family or a neighbour takes part in. On what date will it fall next year? Is it the same date as this year? How does anyone know?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The Sun has turning points too. The Earth leans by about 23 and a half degrees as it goes round the Sun. In June the northern half leans towards the Sun, and India has its longest day, around 21 June. In December the northern half leans away, and the shortest day comes around 21 or 22 December. Twice a year, around 20 March and 22 or 23 September, day and night are equal everywhere. People in many lands placed festivals at these four points. Nowruz, the new year celebrated by Iranian families and by some Parsi families, begins at the March equal day. Christmas, the Chinese Dongzhi festival and the old northern festival of Yule sit close to the shortest day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Even with a calendar chosen, someone has to name the day. There are two ways. One is to look. In much of the Muslim world, Eid begins only when trustworthy people have seen the new crescent with their own eyes. Clouds or geography can make this differ from place to place, so Kerala sometimes marks Eid a day apart from the rest of India. The other way is to calculate. Astronomers can work out the Moon's position centuries ahead. Turkey and some councils of Muslim scholars use calculation. Hindu almanacs split in a similar way. In Tamil Nadu the older Vakya almanacs use formulas handed down for centuries, and the Drik almanacs use modern astronomy. Now and then the two give different days for one festival."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Whatever its first cause, sharing has been built into festivals of every community. In a Sikh gurdwara, the langar is a free meal cooked and served by volunteers on every day of the year. Everyone sits in the same rows and eats the same food, whatever their religion, caste or wealth. Before the Eid prayer, Muslim families give a fixed measure of food or its price for each member of the household, so that no family goes without on the festival. At Onam, the sadya feast is laid for whoever comes. At Pongal, the first pot is shared, cattle are fed and honoured the next day, and in many homes rice is set out for birds. Christmas, Buddha Purnima, Durga Puja and Paryushan each have their own giving. Many festivals also hold prayer, and families use their own words for it. At Diwali and Durga Puja, many families do pooja (puja) at home or in a temple. At Eid, many families pray namaz. At Christmas and Easter, many go to prayers at church. At Baisakhi and Guru Nanak Jayanti, many go to prayers at the gurdwara. At Buddha Purnima, many go to a vihara. At Nowruz, some Parsi families pray at a fire temple. Some families pray at home. A family that does none of these still enjoys the day."
+  },
+  {
+   "op": "set",
+   "path": "story.text.9",
+   "value": "'I did my first full fast when I was nine, as old as you. Count.'"
+  },
+  {
+   "op": "set",
+   "path": "story.ask.0",
+   "value": "Ummumma has done the same fast in every kind of weather. What might she know about the year that someone whose festivals stay put does not?"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "The date of your birthday, and of every festival you take part in, was fixed by people who chose one way of counting the sky. Under the counting is the sky itself, which you see with your own eyes. You belong to a community with its calendar, and you are also one of the watchers of the one sky."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "After the Sun has fully set, stand at a window or on a balcony with a grown-up. Find the Moon if it is up. If it is not, look at the darkening sky. Take five slow breaths. On each breath, think of one family somewhere who takes part in a different festival from yours and who can see this same sky tonight. Then stand quietly for a few breaths more."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.do",
+   "value": "Make a poster or a thank-you card. Show the festival, what it marks and your gentler change. Show it to someone who takes part in the festival and ask what they think."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "A good answer says each festival marks something that matters to its people, such as a harvest, a season or the sky, and none is above another. It may ask the friend what the festival means to those who take part in it."
+  }
+ ]
+}

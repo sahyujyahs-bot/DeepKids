@@ -1,0 +1,29 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "If lift grows with the square of speed, the speed needed grows with the square root of the weight. A plane that is 21 percent heavier needs to go only about 10 percent faster, because 1.1 times 1.1 is about 1.21. A plane four times heavier needs twice the speed. A big jet at its heaviest leaves the ground at close to 260 to 290 kilometres per hour, and it needs a runway of two or three kilometres to reach that speed. Thin air needs even more speed. At Leh, about 3,300 metres up, the air is about seven-tenths as thick as at the coast. A plane there must go about 20 percent faster to get the same lift."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "The Ramayana tells of the Pushpaka vimana, a great chariot that flew through the sky. Many readers see it as poetry, a way of sending the imagination upward. Some say old texts record real machines. In 1974 CE, a team at the Indian Institute of Science in Bengaluru studied the Vymanika Shastra, which had been written down in the early 1900s CE, and said to be dictated from an old source. They worked out the designs it gives, and concluded that the machines described could not fly. They also saw that the text's language and ideas come from a later time than it claims. Whether any ancient Indian people tried to fly in any way beyond kites and imagination has no firm evidence either way."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Brihadaranyaka Upanishad 3.7.2 and Zhuangzi chapter 1 are paraphrased.",
+    "A paper dart's glide ratio of about 3 to 5 is an expectation, not tried; each family should measure its own.",
+    "The card-wing walk (activity 1) gives a small push at walking speed and has not been tried; it may feel weak."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 9 confirmed, 1 corrected, 1 softened, 3 left."
+  }
+ ]
+}

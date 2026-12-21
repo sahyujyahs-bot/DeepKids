@@ -1,0 +1,40 @@
+{
+ "unit": "sci.mind.sense-of-self.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Which Animals Recognize Themselves In Mirrors?",
+    "channel": "Seeker",
+    "mins": 4,
+    "youtube": "cKs_iW0QVNY",
+    "why": "To see which animals pass the mirror test, and what it does and does not prove.",
+    "check": "News-science channel; check the animals shown are not kept in cramped spaces. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does your memory work?",
+    "channel": "Head Squeeze | BBC Earth Science",
+    "mins": 3,
+    "youtube": "TUoJc0NPajQ",
+    "why": "To see how memories are made and kept, the story of you."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Clive Wearing - The Pianist with Amnesia",
+    "channel": "Practical Psychology",
+    "mins": 8,
+    "youtube": "I5G298BBhpY",
+    "why": "To hear the story of a musician who lost his memory and kept his piano skills.",
+    "check": "Real person, told with care; a parent should preview it. Not watched."
+   }
+  }
+ ]
+}

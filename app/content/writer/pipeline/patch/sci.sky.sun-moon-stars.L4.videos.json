@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sky.sun-moon-stars.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Solar and lunar calendar | For Kids",
+    "channel": "Supermindz",
+    "mins": 2,
+    "youtube": "d_LbvoZpyu4",
+    "why": "To see why a Sun calendar and a Moon calendar count the year differently."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why Does the Moon Change?",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "yXe0yxzYkjo",
+    "why": "To see why the Moon seems to change shape as it travels round the Earth."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What Causes Tides?",
+    "channel": "NOAA SciJinks",
+    "mins": 3,
+    "youtube": "tcGEjzt_4is",
+    "why": "To see how the pull of the Moon and Sun makes the sea rise and fall."
+   }
+  }
+ ]
+}

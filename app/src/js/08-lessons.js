@@ -22,7 +22,7 @@ function stepBody(u, name) {
   if (k === "act")
     return `<p class="sm muted">Tick each one when it's done.</p><div class="tasks-inline">${c.act.map((e, i) => taskLine(u, "act" + i, e)).join("")}</div>`;
   if (k === "game")
-    return `<p><b>${esc(c.game[0])}.</b> ${esc(c.game[1])}</p><div class="tasks-inline">${taskLine(u, "game", "We played it")}</div>`;
+    return `<p><b>${esc(c.game[0])}.</b> ${esc(c.game[1])}</p><div class="tasks-inline">${taskLine(u, "game", "Mark as done")}</div>`;
   if (k === "proj")
     return `<p><b>${esc(c.proj[0])}.</b> ${esc(c.proj[1])}</p><p class="sm muted">You end up with: ${esc(c.proj[2])}.</p><div class="row"><button class="btn soft sm" data-act="startexp" data-title="${esc(c.proj[0])}" data-topic="${esc(u.title)}">Track as an ongoing project</button></div><div class="tasks-inline">${taskLine(u, "proj", "Project finished")}</div>`;
   return "";
@@ -103,7 +103,7 @@ function nextMsg(s, k) {
     u = unitBy(k);
   if (sc && sc.u.k === k)
     return sc.date === today
-      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, ${pw(sc.u)} ${sc.n} of ${sc.tot}.`
+      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, ${lessonPos(sc.u, sc.n, sc.tot)}.`
       : `Done. ${chT(sc.u)} is your next ${SUBJ[s]} lesson, on ${fmt(sc.date)}.`;
   return `Done. ${chT(u)} is now first in the ${SUBJ[s]} queue.`;
 }
@@ -732,7 +732,7 @@ function playerView() {
   if (!it.u) return "";
   const st = stepState(it),
     pct = Math.min(100, (st.filter((x) => x.ok).length / st.length) * 100);
-  setSheetTitle(`${chT(it.u)} · ${pw(it.u)} ${P.n} of ${P.tot}`);
+  setSheetTitle(`${chT(it.u)} · ${lessonPos(it.u, P.n, P.tot)}`);
   let h = `<div class="ptrack"><span style="width:${pct}%"></span>${sblob(P.s, "happy", "rider", `style="left:${Math.max(5, pct)}%"`)}</div>`;
   h += secBar(st, P.i);
   if (P.i >= st.length) {
@@ -975,7 +975,7 @@ function pathHome(u) {
     shelf = shelfFor(u),
     unit = DATA.units?.[U[0]?.id],
     pic =
-      (unit?.summary && fxImg(unit, "summary", unit.summary.art, "fxhero")) ||
+      (unit?.summary && fxCoverPic(unit)) ||
       `<div class="fximg fxhero broken" data-e="${CPEMOJI[u.subj] || "📘"}"></div>`,
     n = (k) => all.filter(CPFILTER[k][1]).length,
     extra = {
@@ -990,7 +990,7 @@ function pathHome(u) {
    <div class="fxtiles"><span><b>${P.days.length}</b>parts</span><span><b>${n("ask")}</b>questions</span><span><b>${n("do")}</b>activities</span></div></div></header>
    ${fxLearnList(goals)}
    ${bigIdeas(u)}
-   <div class="row"><button class="btn ${done ? "green" : "line"}" data-act="cpdone" data-k="${u.k}">${done ? "✓ Marked as done" : "Mark the chapter as done"}</button>${chapterInPlan(u) ? "" : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>
+   <div class="row">${doneBtn(done, `data-act="cpdone" data-k="${u.k}"`)}${chapterInPlan(u) ? "" : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>
    <details class="cptagkey"><summary>🏷️ What do the tags mean?</summary><p>Everything below is extra. It is made by DeepKids and is not in the book. It is based on what the book teaches. Do it before, during or after the chapter, in any order.</p><p><span class="cptag stick">Make it stick</span> helps your child remember and use what the chapter teaches.</p><p><span class="cptag deep">Go deeper</span> takes your child further than the book goes.</p></details>
    <div class="cpfilter">${[
      ...Object.entries(CPFILTER)
@@ -1161,7 +1161,7 @@ Object.assign(ACT, {
     p.updated = today;
     S.progress[k] = p;
     sfx(was ? "flip" : "win");
-    toast(was ? "Unmarked as done" : "Marked as done");
+    toast(was ? "Marked as not done" : "Marked as done");
     commit();
   },
   cpsum(b) {

@@ -1,0 +1,30 @@
+{
+ "unit": "sci.states.dissolving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "What happens to salt when it dissolves? In the 1830s Michael Faraday in London showed that salt water carries electricity, and he named the moving charged particles ions. He and most chemists after him held that salt particles stay whole in water. They thought the particles are torn into ions only when an electric current is switched on. It was a reasonable view. Salt is a very stable substance, and water seemed far too gentle to break it. In 1884 a young Swedish student, Svante Arrhenius, argued the opposite in his doctoral thesis at Uppsala. Salt, he said, splits into ions the moment it dissolves, with no current needed. That would explain why salt water conducts and sugar water does not. His examiners were not convinced and gave the thesis a low pass. He sent it to chemists abroad. Wilhelm Ostwald in Riga supported him. Jacobus van 't Hoff in Amsterdam had found that salt lowers the freezing point of water about twice as much as expected. It was as if each piece had become two particles. The evidence grew, and in 1903 Arrhenius received the Nobel Prize in Chemistry for the idea his examiners had doubted."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A strainer has holes 0.5 millimetres wide. A sand grain is 0.2 and a tea leaf is 3. What stays in it?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "In the 1970s Samia Al Azharia Jahn, a scientist, saw women in Sudan clear Nile water with crushed drumstick seeds. Laboratories later found that the seeds make fine bits clump together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A water molecule has a slightly negative end and a slightly positive end. These ends pull on charged particles and on other lopsided molecules. That draws them into the water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "The liquids inside living beings are solutions: salts, sugars and many other solutes in water. Kidneys clean the blood. They filter it, then return the useful solutes and most of the water."
+  }
+ ]
+}

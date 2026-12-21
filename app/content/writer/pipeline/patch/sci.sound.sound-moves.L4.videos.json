@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sound.sound-moves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Science of the String Phone!",
+    "channel": "SciShow Kids",
+    "mins": 5,
+    "youtube": "3yqB2KFwJCo",
+    "why": "To see a sound vibration travel along a tight string from one cup to the other."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why sound can't travel in a vacuum – Christmas Lecture with Charles Taylor",
+    "channel": "The Royal Institution",
+    "mins": 2,
+    "youtube": "YxUERaXBAU8",
+    "why": "To see why sound cannot cross empty space, shown with a bell in a jar as the air is pumped out."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Elephants Listen...With Their Feet",
+    "channel": "Deep Look",
+    "mins": 5,
+    "youtube": "iYM9oXftLIQ",
+    "why": "To see how elephants pick up low rumbles through the ground with their feet, which is a real kind of sound."
+   }
+  }
+ ]
+}

@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That most materials expand when heated has been measured for hundreds of materials, and scientists do not disagree about it. The exceptions come in later cards.",
    "art": "A steel spoon drawn twice, cold and hot, with the hot one a hair longer and a tiny arrow marking the extra length.",
-   "context": "This card gives the two main words of the lesson, expand and contract, and says what they mean."
+   "context": "This card gives the two main words of the lesson, expand and contract, and says what they mean.",
+   "tier": "req"
   },
   {
    "concept": "The change is small, but it adds up over a long length",
@@ -44,12 +45,13 @@
    "examples": [
     "The sum for the rail: 13 metres times 12 millionths times 50 degrees comes to about 0.008 metres, which is 8 millimetres.",
     "A steel bridge 500 metres long, heated by 40 degrees Celsius, grows by about 24 centimetres.",
-    "The Eiffel Tower in Paris is made of iron and stands a little taller on a hot summer day. Reports differ on how much: the tower's own website says a few millimetres, and some news reports say 10 to 15 centimetres. Nobody measures it every day."
+    "The Eiffel Tower in Paris is made of iron and stands a little taller on a hot summer day. Reports differ on how much: the tower's own website says a few millimetres, and some news reports say 12 to 15 centimetres. Nobody measures it every day."
    ],
    "perspectives": [],
    "one_view": "These are measured numbers that engineers use every day, so there is one view.",
    "art": "A 13-metre rail drawn at dawn and at noon, with a magnifying circle on the end showing 8 millimetres of extra length beside a fingernail for scale.",
-   "context": "This card puts a number on expanding, and shows why it matters for long things such as rails and bridges."
+   "context": "This card puts a number on expanding, and shows why it matters for long things such as rails and bridges.",
+   "tier": "req"
   },
   {
    "concept": "A solid expands in every direction, so a hole in it grows too",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The ball and ring test gives the same answer every time it is done, so scientists hold one view here.",
    "art": "A metal ring on a handle and a metal ball on a chain, drawn twice: the ball resting on the cold ring, and the ball falling through the heated ring.",
-   "context": "This card corrects a common guess: heating makes a hole bigger, and never smaller."
+   "context": "This card corrects a common guess: heating makes a hole bigger, and never smaller.",
+   "tier": "rec"
   },
   {
    "concept": "Why things expand: their particles move harder and keep further apart",
@@ -90,7 +93,8 @@
     }
    ],
    "art": "A zoom-in circle on a spoon showing rows of dots with short shake lines, and beside it the same rows with longer shake lines and slightly wider spacing.",
-   "context": "This card looks inside a heated thing and explains expanding by the motion of particles."
+   "context": "This card looks inside a heated thing and explains expanding by the motion of particles.",
+   "tier": "req"
   },
   {
    "concept": "Harder jiggling needs more room because particles resist a squeeze more than a stretch",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "Physicists agree on this picture for ordinary solids. It also helps to explain why a few odd materials behave differently, as a later card shows.",
    "art": "Two dots joined by a spring that is drawn stiff and tight on the inner side and long and loose on the outer side, with a short arrow in and a long arrow out.",
-   "context": "This card answers a deeper why: the reason that harder-moving particles end up further apart."
+   "context": "This card answers a deeper why: the reason that harder-moving particles end up further apart.",
+   "tier": "opt"
   },
   {
    "concept": "Heat is the right word here, and nobody can yet say fully what energy is",
@@ -126,7 +131,8 @@
     }
    ],
    "art": "A hot bowl of water and a cool lid with small arrows marked 'heat' going from the water into the lid, and a question mark above the word 'energy'.",
-   "context": "This card explains why the lesson says heat and not warmth, and where science's knowledge of energy stops."
+   "context": "This card explains why the lesson says heat and not warmth, and where science's knowledge of energy stops.",
+   "tier": "opt"
   },
   {
    "concept": "Different materials expand by different amounts",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "These amounts are measured in laboratories and printed in engineers' tables, so there is one view.",
    "art": "Four bars of equal length labelled aluminium, brass, steel and glass, each with a different small coloured tip showing its extra length after heating.",
-   "context": "This card shows that each material has its own amount of expanding, and gives the reason."
+   "context": "This card shows that each material has its own amount of expanding, and gives the reason.",
+   "tier": "req"
   },
   {
    "concept": "A tight steel lid opens in hot water because steel expands more than glass",
@@ -163,7 +170,8 @@
     }
    ],
    "art": "A cut-through drawing of a jar neck and lid, cold and hot, with the hot lid showing a hair-thin gap all round the glass thread.",
-   "context": "This card explains the stuck lid from the start of the lesson, and says how hot water is handled safely."
+   "context": "This card explains the stuck lid from the start of the lesson, and says how hot water is handled safely.",
+   "tier": "rec"
   },
   {
    "concept": "Two metals joined together bend when they are heated",
@@ -178,7 +186,8 @@
    "perspectives": [],
    "one_view": "The bending follows directly from the two different amounts of expanding, so there is one view.",
    "art": "A two-coloured strip drawn straight when cold and curved when hot, with the brass side marked on the outside of the curve.",
-   "context": "This card shows what happens when two materials that expand differently are forced to stay together."
+   "context": "This card shows what happens when two materials that expand differently are forced to stay together.",
+   "tier": "opt"
   },
   {
    "concept": "Liquids expand more than solids, and a liquid thermometer uses this",
@@ -193,7 +202,8 @@
    "perspectives": [],
    "one_view": "How a liquid thermometer works is settled and agreed.",
    "art": "A thermometer with a fat bulb and a hair-thin tube, with a magnifying circle showing the liquid level rising between two marks.",
-   "context": "This card moves from solids to liquids, and shows how a thermometer makes a tiny expansion readable."
+   "context": "This card moves from solids to liquids, and shows how a thermometer makes a tiny expansion readable.",
+   "tier": "req"
   },
   {
    "concept": "Gases expand most of all, and every gas expands by the same share",
@@ -216,7 +226,8 @@
     }
    ],
    "art": "A plastic bottle with a balloon on its mouth drawn twice: standing in a bowl of steaming water with the balloon upright, and in a bowl of ice water with the balloon hanging limp.",
-   "context": "This card shows expanding in a gas, where it is big enough to see, and gives the rule that all gases follow."
+   "context": "This card shows expanding in a gas, where it is big enough to see, and gives the rule that all gases follow.",
+   "tier": "req"
   },
   {
    "concept": "When expanding is blocked, the push is very strong",
@@ -230,7 +241,8 @@
    "perspectives": [],
    "one_view": "The forces are measured by engineers and there is no disagreement about them.",
    "art": "A railway track bent sideways into a snake-like curve on a hot day, with a worker in an orange vest measuring the rail's temperature.",
-   "context": "This card shows why expanding cannot simply be stopped, and what happens when it has no room."
+   "context": "This card shows why expanding cannot simply be stopped, and what happens when it has no room.",
+   "tier": "req"
   },
   {
    "concept": "A thick glass can crack with boiling water because one side expands before the other",
@@ -252,7 +264,8 @@
     }
    ],
    "art": "A cut-through of a thick glass wall with the inside layer coloured red and marked 'expanding' and the outside layer coloured blue and marked 'still cold', with a crack starting between them.",
-   "context": "This card explains cracking: what happens when one part of a thing expands and another part does not."
+   "context": "This card explains cracking: what happens when one part of a thing expands and another part does not.",
+   "tier": "rec"
   },
   {
    "concept": "Builders leave room: gaps in bridges and railway lines",
@@ -274,7 +287,8 @@
     }
    ],
    "art": "A close view of a toothed expansion gap in a flyover road, and beside it two rail ends joined by a fishplate with a narrow gap between them.",
-   "context": "This card shows two ways that engineers deal with expanding in bridges and railway lines."
+   "context": "This card shows two ways that engineers deal with expanding in bridges and railway lines.",
+   "tier": "req"
   },
   {
    "concept": "Wires sag in summer and pull tight in winter",
@@ -288,7 +302,8 @@
    "perspectives": [],
    "one_view": "Line engineers work out the sag for each temperature from measured tables, so there is one view.",
    "art": "Two poles with one wire drawn twice, a shallow blue curve marked 'winter morning' and a deeper red curve marked 'summer afternoon'.",
-   "context": "This card explains why overhead wires hang loose, and why the looseness changes with the season."
+   "context": "This card explains why overhead wires hang loose, and why the looseness changes with the season.",
+   "tier": "rec"
   },
   {
    "concept": "Expanding as a tool: the iron tyre that grips a wooden wheel",
@@ -310,7 +325,8 @@
     }
    ],
    "art": "A hot iron hoop being lowered by three people with long tongs onto a wooden cart wheel lying flat, with pots of water standing ready.",
-   "context": "This card shows people using expansion on purpose, to make a grip stronger than nails."
+   "context": "This card shows people using expansion on purpose, to make a grip stronger than nails.",
+   "tier": "opt"
   },
   {
    "concept": "Water breaks the rule near freezing",
@@ -324,7 +340,8 @@
    "perspectives": [],
    "one_view": "That water behaves this way is measured and agreed. Why it does so in full detail is still studied, and one disputed idea is given under the challenging views.",
    "art": "A cut-through of a frozen mountain lake: a layer of ice on top, liquid water marked 4 degrees Celsius at the bottom, and fish swimming below the ice.",
-   "context": "This card gives the best-known exception to the rule of the lesson, and what it means for life in cold lakes."
+   "context": "This card gives the best-known exception to the rule of the lesson, and what it means for life in cold lakes.",
+   "tier": "rec"
   },
   {
    "concept": "A few solids shrink when they are heated",
@@ -338,7 +355,8 @@
    "perspectives": [],
    "one_view": "These exceptions are measured and agreed, so there is one view.",
    "art": "A stretched rubber band holding up a small weight, drawn cold and hot, with the hot band shorter and the weight lifted slightly.",
-   "context": "This card shows that the rule of expanding has exceptions besides water."
+   "context": "This card shows that the rule of expanding has exceptions besides water.",
+   "tier": "opt"
   },
   {
    "concept": "Does the Sun's daily heat crack rocks? Scientists have argued about it",
@@ -359,8 +377,9 @@
      "explanation": "They put sensors on real boulders in the open. The sensors picked up small cracking events that matched the daily heating by the Sun. They argue that over many years these small events add up."
     }
    ],
-   "art": "A desert boulder with a thin crack, a low Sun on one side, and a small sensor box taped to the rock with a wire to a recorder.",
-   "context": "This card shows a real argument among scientists about expanding and shrinking in nature."
+   "art": "A desert boulder with a thin crack, a low Sun on one side and a long shadow on the other. A small sensor box is taped to the rock, with a wire to a recorder on the sand. Short labels: HOT SIDE, COOL SIDE.",
+   "context": "This card shows a real argument among scientists about expanding and shrinking in nature.",
+   "tier": "opt"
   },
   {
    "concept": "The same rule at the size of the Earth: a hotter sea stands higher",
@@ -374,7 +393,8 @@
    "perspectives": [],
    "one_view": "The rise is measured in several separate ways that agree. How fast it will go on rising is less certain.",
    "art": "A harbour wall with a tide gauge post showing two water marks, an older lower one and a newer higher one, with a small ship behind.",
-   "context": "This card follows expanding outwards, from a jar lid to the oceans of the Earth."
+   "context": "This card follows expanding outwards, from a jar lid to the oceans of the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "What does heat do to the smallest parts? An old debate between two Indian schools",
@@ -399,8 +419,9 @@
      "explanation": "Firing drives water out of the clay and makes its particles join in new ways. The red comes from iron in the clay joining with part of the air. The particles of modern chemistry are not the same as the smallest parts of the old schools. Still, the question the schools asked was a real one."
     }
    ],
-   "art": "A village kiln with a dark raw pot going in on one side and a red fired pot coming out on the other, and two thinkers seated in discussion beside it.",
-   "context": "This card gives an old Indian argument about how heat changes matter, set beside what chemists say now."
+   "art": "A village clay kiln in the middle: a dark raw pot going in on one side and a red fired pot coming out on the other. In front, two question marks float over the pots, one in each of two thought circles, to show two old ideas.",
+   "context": "This card gives an old Indian argument about how heat changes matter, set beside what chemists say now.",
+   "tier": "opt"
   },
   {
    "concept": "No thing has just one size: even the world's master metre bar had its own temperature",
@@ -414,7 +435,8 @@
    "perspectives": [],
    "one_view": "The history of the metre and the reference temperature of measuring tools are matters of record, so there is one view.",
    "art": "A metal bar with an X-shaped end resting in a tray of melting ice, with a label reading '1 metre at 0 degrees Celsius'.",
-   "context": "This card shows that even the tool we measure with expands, so every size goes with a temperature."
+   "context": "This card shows that even the tool we measure with expands, so every size goes with a temperature.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -627,11 +649,9 @@
   ]
  },
  "playtest": {
-  "note": "Written on paper only and not tried. Main investigation: chill an empty 1-litre plastic bottle in the fridge for about 15 minutes, stretch a balloon that has been blown up once over its mouth, then a grown-up stands the bottle in a bowl of hot water and later in a bowl of cold water with ice. The balloon should stand up in the hot bowl and go limp in the cold bowl. The water should be hot from the tap or a vessel, too hot to keep a hand in, and never boiling, because boiling water can soften a plastic bottle and can scald. Only a grown-up pours and moves hot water. The lift of the balloon is modest, so the backup is a wet coin laid on the mouth of the chilled bottle, which should click as hands heat the air, or a soap film across the mouth, which should bulge. The stuck lid and stuck tumblers are grown-up demonstrations. No test uses glass for hot water, a flame or mains electricity. The rubber band and the ball and ring are described and not done.",
+  "note": "Written on paper only and not tried. Main investigation: chill an empty 1-litre plastic bottle in the fridge for about 15 minutes, stretch a balloon that has been blown up once over its mouth, then a grown-up stands the bottle in a bowl of hot water and later in a bowl of cold water with ice. The balloon should stand up in the hot bowl and go limp in the cold bowl. The water should be hot from the tap or a vessel, too hot to keep a hand in, and never boiling, because boiling water can soften a plastic bottle and can scald. Only a grown-up pours and moves hot water. The lift of the balloon is modest, so the backup is a wet coin laid on the mouth of the chilled bottle, which should click as hands heat the air, or a soap film across the mouth, which should bulge. The stuck lid and stuck tumblers are grown-up demonstrations. No test uses glass for hot water, a flame or mains electricity. The rubber band and the ball and ring are described and not done. Fourth fact check 11 Dec 2026: 0 confirmed, 1 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "Bottle, Balloon and Two Bowls: does the same air take up more room when hot?",
-  "verify": [
-   "Checked 2026-12-03: unverified after four searches, the Eiffel Tower height change between winter and summer: the tower's own site (toureiffel.paris) says a few millimetres, press reports say 12 to 15 centimetres and no measurement was found (text now states that reports differ and gives both)."
-  ],
+  "verify": [],
   "flashcard_words": [
    "expand",
    "contract",
@@ -729,7 +749,7 @@
    "term": "Solid",
    "meaning": "Matter that keeps its own shape, such as a spoon, a rail or an ice cube.",
    "example": "A steel spoon stays spoon-shaped whether it is on the table or in your hand.",
-   "art": "A steel spoon, a rail and an ice cube side by side."
+   "art": "Three solid things side by side on a table, each keeping its own shape: a steel spoon, a short piece of railway rail, and an ice cube on a small plate. Each stands out clearly from the others."
   },
   {
    "term": "Liquid",
@@ -777,7 +797,7 @@
    "term": "Sleeper",
    "meaning": "The heavy beam, made of concrete, wood or steel, that lies under the rails and holds them in place.",
    "example": "On a main line, long rails are clamped firmly to concrete sleepers.",
-   "art": "A rail clamped to a concrete beam with small clips."
+   "art": "A railway rail lying on a heavy concrete beam, held down by small steel clips on both sides, with a second concrete beam next to it. Side view. Short labels: RAIL, SLEEPER, CLIP."
   },
   {
    "term": "Buckling",
@@ -813,13 +833,13 @@
    "term": "Borosilicate glass",
    "meaning": "A special glass that expands only about a third as much as ordinary glass, so it does not crack easily when its heat changes.",
    "example": "Laboratory beakers and many oven dishes are made of borosilicate glass.",
-   "art": "A laboratory beaker next to an ordinary drinking glass."
+   "art": "A tall laboratory beaker next to an ordinary drinking glass on a table, both clear and about the same size. Short labels: BOROSILICATE, ORDINARY. A little hot water is poured into the beaker."
   },
   {
    "term": "Invar",
    "meaning": "A mix of iron and nickel that hardly expands when heated.",
    "example": "Some careful measuring tools and clocks use invar so that their size stays steady.",
-   "art": "A measuring bar labelled invar next to a steel bar that is a little longer after heating."
+   "art": "Two bars lying side by side, one short grey bar labelled INVAR, one steel bar a little longer after heating, with warm orange glow at its ends. A small ruler lies below both to show their lengths."
   },
   {
    "term": "Shrink fit",
@@ -837,7 +857,7 @@
    "term": "Rivet",
    "meaning": "A short metal pin that is hammered in while hot. As it cools and contracts, it pulls two metal plates tightly together.",
    "example": "The steel parts of the Howrah Bridge in Kolkata are joined with rivets.",
-   "art": "Two steel plates held together by a rivet with a rounded head on each side."
+   "art": "Two steel plates laid one over the other, joined by a short metal rivet. The rivet has a rounded head on each side of the plates. Side view with a faint cut-away showing the rivet's shank through both plates."
   },
   {
    "term": "Freeze",
@@ -849,7 +869,7 @@
    "term": "Caloric",
    "meaning": "An old idea of heat as an unseen fluid that soaks into things. Scientists gave up this idea about 200 years ago.",
    "example": "Antoine Lavoisier and many chemists once explained expanding by caloric soaking in and pushing a thing's parts apart.",
-   "art": "A sponge soaking up a fluid labelled caloric, crossed out with a thin line."
+   "art": "An old-fashioned picture: a sponge soaking up a fluid labelled CALORIC, crossed out with a thin line. The sponge sits in a shallow dish. A small tag in the corner reads GAVE UP 200 YEARS AGO."
   },
   {
    "term": "Sea level",
@@ -861,7 +881,7 @@
    "term": "Tide gauge",
    "meaning": "A post or instrument in a harbour that records the height of the sea over time.",
    "example": "Tide gauges in harbours such as Mumbai, Kochi and Chennai have recorded sea level for many years.",
-   "art": "A post with marks standing in harbour water beside a small boat."
+   "art": "A wooden post with painted height marks standing in harbour water beside a small fishing boat, with a calm sea and a distant jetty. Short label: TIDE GAUGE."
   },
   {
    "term": "Pendulum",
@@ -873,7 +893,7 @@
    "term": "Kiln",
    "meaning": "A very hot oven for firing clay pots and tiles.",
    "example": "A potter fires grey river clay pots in a kiln until they turn red.",
-   "art": "A village kiln with a dark raw pot going in and a red fired pot coming out."
+   "art": "A village scene at a clay kiln: on the left a dark raw clay pot being placed into the glowing kiln mouth, on the right a red fired pot being lifted out. Fire glows inside, a thin smoke rises. Short labels: RAW, FIRED."
   },
   {
    "term": "Steam",
@@ -891,7 +911,7 @@
    "term": "Welded rail",
    "meaning": "A railway rail joined end to end by melting the steel together, so that a kilometre or more of rail has no gaps. It is clamped down firmly.",
    "example": "On a main line with welded rails you hear hardly any clack-clack, because there are no gaps for the wheels to cross.",
-   "art": "Two rail ends melted together into one smooth rail, with clamps holding it to a concrete sleeper."
+   "art": "Two rail ends joined by a smooth welded join into one unbroken rail, lying on concrete sleepers with firm steel clamps. A tiny glow marks the weld. A short label: WELD. No gap between the ends."
   },
   {
    "term": "Porous",
@@ -2138,7 +2158,8 @@
      "parent": "The test shows that the same air takes up more room when hot and less when cold. It does not tell us how much more for each degree, or how fast the air particles are moving. For that we would need a thermometer and a way of measuring the room the air takes. Ask what else your child would test, such as a different gas or a bigger bottle.",
      "think": "If the same air can take up different amounts of room, what is it about the air that stays the same?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: empty 1-litre plastic bottle with cap, a blown-up-once balloon, two wide steel bowls, a jug of hot water, ice cubes in a bowl, a ruler, a phone timer, a towel."
   },
   {
    "id": "e2",
@@ -2286,7 +2307,8 @@
      "parent": "This is how a liquid thermometer works, with a hair-thin tube. The test does not tell us the temperature of the water. To mark a real scale we would need a trusted thermometer to compare against, and marks at equal steps. A home-made one also changes with the plastic bottle's own growth.",
      "think": "If you had a trusted thermometer, how would you mark a scale along your straw?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: small clear plastic bottle with narrow neck, a clear straw, a walnut-sized lump of clay, food colouring, tape and marker pen, a ruler, two wide steel bowls, a jug of hot water, ice."
   }
  ],
  "activities": [
@@ -2388,7 +2410,8 @@
      "parent": "There are two parts to the answer. The hot lid expands, and steel expands more than glass for the same heating. Food and the soft ring under a lid also grip, and heat softens that grip. Both ideas can be true together.",
      "think": "If the lid grew and the glass did not, which part of the jar would you heat to open it?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: an empty glass jar with a tight steel lid, a steaming jug of hot tap water beside it, and a dry folded cloth."
   },
   {
    "id": "a2",
@@ -2484,7 +2507,8 @@
      "parent": "In a real spoon the particles do not fly about. They jiggle on the spot, and each one is held by its neighbours. The model is useful, and it is also wrong in some ways, which is true of every model.",
      "think": "Which parts of the dal model are like a real spoon, and which are not?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel tray with a rim holding a cup of dry dal heaped in the middle, a loop of string beside it for ringing the heap, and a ruler."
   },
   {
    "id": "a3",
@@ -2559,7 +2583,8 @@
      "parent": "Praise any careful drawing. The answer is always that the gap gives the structure room to grow in heat and shrink in cold.",
      "think": "Where in your own life do you leave room for something to grow?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a clipboard with a sheet of paper and a pencil on it, drawn with a few simple sketches of gaps, and a small bridge-joint sketch beside them. No people."
   },
   {
    "id": "a4",
@@ -2652,7 +2677,8 @@
      "parent": "A wire between poles that grows a few centimetres can sag much lower, because the extra length has only one way to go, which is down.",
      "think": "Why would engineers leave a wire a little loose and not pull it tight?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two chairs about a metre apart with a thin string stretched between them and sagging slightly, a roll of sticky tape on a seat, and a ruler leaning on one chair."
   }
  ],
  "projects": [
@@ -2775,7 +2801,8 @@
      "parent": "The water should be back at or very near the line, though a little might have evaporated or spilled. This shows that nothing was added or taken away when the water froze. It just took up more room as ice.",
      "think": "What would a lake be like if ice took less room than water, and sank?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a clear straight-sided plastic cup with a marker line on its side, a ruler, a plate, a small bowl of cool tap water with an ice cube, and a small freezer compartment door ajar."
   }
  ],
  "challenges": [
@@ -2895,7 +2922,8 @@
     "Use a loop of cardboard as a spring between two strips.",
     "Join two strips with a tape hinge on one side only, so the other side can open and close."
    ],
-   "your_turn": "Invent your own way to give a bridge deck room to grow, using things at home. Draw it, build it, and test it by pushing the stacks together. There is more than one good answer, so tell us what yours costs as well as what it does."
+   "your_turn": "Invent your own way to give a bridge deck room to grow, using things at home. Draw it, build it, and test it by pushing the stacks together. There is more than one good answer, so tell us what yours costs as well as what it does.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: three stiff cardboard strips, two stacks of thick books of equal height, three pencils, a roll of tape, a toy car and a ruler."
   }
  ],
  "games": [

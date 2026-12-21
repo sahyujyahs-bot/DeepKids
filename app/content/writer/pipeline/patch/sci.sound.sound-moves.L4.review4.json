@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sound.sound-moves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A blow on a steel pipe is heard via the steel at once, and via the air 2 seconds later. How long is the pipe?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.predict",
+   "value": "Guess which will ring longest when knocked with a pencil. The five things are a steel katori by the rim, the katori in a whole hand, a wooden board, a plastic bowl and a clay diya. Say why."
+  }
+ ]
+}

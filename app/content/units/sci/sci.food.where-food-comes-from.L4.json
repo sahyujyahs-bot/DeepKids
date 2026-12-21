@@ -42,7 +42,8 @@
     }
    ],
    "art": "A cut-open grain of paddy drawn large: the husk outside, the bran layer, the white starch, and the small embryo at one end, each labelled.",
-   "context": "This card says what a grain is before we follow the grain's journey."
+   "context": "This card says what a grain is before we follow the grain's journey.",
+   "tier": "req"
   },
   {
    "concept": "Rice and wheat were once wild grasses, and farmers changed them over thousands of years",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "Two rice stalks side by side: a wild one with grains falling to the ground, and a farmed one holding a full heavy head of grain.",
-   "context": "This card explains how the grasses we eat came to be farm crops, before we look at the work of growing them."
+   "context": "This card explains how the grasses we eat came to be farm crops, before we look at the work of growing them.",
+   "tier": "opt"
   },
   {
    "concept": "Step 1, sowing: paddy seeds start in a small nursery and are moved to the field by hand",
@@ -92,7 +94,8 @@
     }
    ],
    "art": "A row of women bending in a flooded field, each pushing small green seedlings into the mud in a straight line, with bundles of seedlings waiting behind them.",
-   "context": "This card is the first step of the grain's journey: how paddy is sown."
+   "context": "This card is the first step of the grain's journey: how paddy is sown.",
+   "tier": "req"
   },
   {
    "concept": "Step 2, growing: for about four months the plant turns sunlight, air and water into grain",
@@ -107,7 +110,8 @@
    "perspectives": [],
    "one_view": "The length of the crop and the number of grains are counted and measured in fields, so there is one honest account. The numbers change with the variety and the season.",
    "art": "One rice plant drawn in four stages across the page: seedling, plant with many tillers, green flowering heads, and bent golden heads full of grain.",
-   "context": "This card is the second step: what happens in the field between sowing and harvest."
+   "context": "This card is the second step: what happens in the field between sowing and harvest.",
+   "tier": "req"
   },
   {
    "concept": "Step 3, harvesting: the stalks are cut, the grain is beaten free and dried",
@@ -130,7 +134,8 @@
     }
    ],
    "art": "Three small scenes in a row: cutting stalks with a sickle, beating a bundle on a board to knock off grain, and tossing grain from a flat tray so the wind takes the chaff.",
-   "context": "This card is the third step: how the crop leaves the field."
+   "context": "This card is the third step: how the crop leaves the field.",
+   "tier": "req"
   },
   {
    "concept": "Step 4, milling: a mill takes off the husk and the bran to turn paddy into rice",
@@ -153,7 +158,8 @@
     }
    ],
    "art": "A grain shown three times with arrows between: paddy in a golden husk, brown rice with the bran on, and white polished rice, with small piles of husk and bran below.",
-   "context": "This card is the fourth step: what a rice mill does to the grain."
+   "context": "This card is the fourth step: what a rice mill does to the grain.",
+   "tier": "req"
   },
   {
    "concept": "A wheat grain makes the same journey in a different season and ends as flour",
@@ -168,7 +174,8 @@
    "perspectives": [],
    "one_view": "The seasons and steps of the wheat crop are plain facts of farming, seen in every wheat-growing district.",
    "art": "A wheat stalk with a bearded head, beside a stone chakki with whole grains going in at the top and atta coming out at the side.",
-   "context": "This card compares wheat with rice, so the journey is not thought to belong to rice alone."
+   "context": "This card compares wheat with rice, so the journey is not thought to belong to rice alone.",
+   "tier": "rec"
   },
   {
    "concept": "Step 5, storing and transport: sacks, godowns, lorries and trains carry grain across India",
@@ -183,7 +190,8 @@
    "perspectives": [],
    "one_view": "How grain is stored and moved can be seen at any godown or railway goods yard, so there is one honest account here.",
    "art": "A cutaway godown with stacked sacks, a loader carrying a sack up a plank into a lorry, and a goods train passing behind.",
-   "context": "This card is the fifth step: how grain waits and travels between the mill and the shop."
+   "context": "This card is the fifth step: how grain waits and travels between the mill and the shop.",
+   "tier": "opt"
   },
   {
    "concept": "Step 6, selling: the grain is sold several times, and each seller keeps a part of the price",
@@ -206,7 +214,8 @@
     }
    ],
    "art": "A chain of five figures passing a sack along: a farmer, a mandi trader, a miller, a wholesaler and a shopkeeper with a weighing scale, each holding a few coins.",
-   "context": "This card is the sixth step: how grain changes hands for money before it reaches a home."
+   "context": "This card is the sixth step: how grain changes hands for money before it reaches a home.",
+   "tier": "opt"
   },
   {
    "concept": "Step 7, cooking: water and heat swell the starch so that a body can use it",
@@ -229,7 +238,8 @@
     }
    ],
    "art": "A cutaway steel pot on a stove showing small hard grains at the bottom of one half and fat swollen grains in the other half, with a grown-up's hand on the ladle.",
-   "context": "This card is the last step of the journey: what cooking does to the grain."
+   "context": "This card is the last step of the journey: what cooking does to the grain.",
+   "tier": "req"
   },
   {
    "concept": "Count the people: a plate of rice has passed through at least a dozen kinds of work",
@@ -251,8 +261,9 @@
      "explanation": "She showed that women do much of India's farm work but own little of the land. She argues that farms and families do better when women hold land in their own names."
     }
    ],
-   "art": "A plate of rice in the centre with eleven small figures standing in a circle around it, each holding the tool of their job.",
-   "context": "This card adds up the people in the journey, so that 'many people' becomes a number you can count."
+   "art": "PERSON: A plate of rice in the centre with eleven small figures standing in a circle around it, each holding a tool of their job, such as a seed pot, plough, sickle, flail, lorry wheel, mill sack, scale and ladle. Simple figures.",
+   "context": "This card adds up the people in the journey, so that 'many people' becomes a number you can count.",
+   "tier": "rec"
   },
   {
    "concept": "Count the other beings: soil life, cattle, insects and the weather do work no person can do",
@@ -275,7 +286,8 @@
     }
    ],
    "art": "A cross-section of a paddy field: rice plants above, a frog, a dragonfly and a spider among the stalks, small fish in the water, and earthworms and tiny dots of microbes in the mud.",
-   "context": "This card widens the count from people to the other living beings who help grow food."
+   "context": "This card widens the count from people to the other living beings who help grow food.",
+   "tier": "rec"
   },
   {
    "concept": "What one kilogram of rice holds: months of growing, a patch of land and thousands of litres of water",
@@ -298,7 +310,8 @@
     }
    ],
    "art": "A one-kilogram bag of rice on one pan of a balance, and on the other pan a row of buckets, a small square of field, a calendar showing four months and a pair of working hands.",
-   "context": "This card shows what is used up to make food, before we look at what happens when food is not eaten."
+   "context": "This card shows what is used up to make food, before we look at what happens when food is not eaten.",
+   "tier": "opt"
   },
   {
    "concept": "Food is lost at every step before it reaches a home, and wasted after it arrives",
@@ -321,7 +334,8 @@
     }
    ],
    "art": "A long sack with small holes along its length, grains dropping out at the field, the godown, the lorry, the shop and the kitchen, with the sack thinner at the end.",
-   "context": "This card gives the words 'loss' and 'waste' and the best numbers we have for each."
+   "context": "This card gives the words 'loss' and 'waste' and the best numbers we have for each.",
+   "tier": "rec"
   },
   {
    "concept": "A week's food record shows where the waste in one home really comes from",
@@ -336,7 +350,8 @@
    "perspectives": [],
    "one_view": "Measuring before deciding is the ordinary method of science, and the record applies it to a kitchen. The different views about what to do with the result come in the next card.",
    "art": "A hand-drawn chart with seven day columns and rows for 'served too much', 'cooked too much', 'forgotten' and 'did not like it', with tally marks and a tablespoon beside it.",
-   "context": "This card explains the seven-day food record, the main investigation of this lesson."
+   "context": "This card explains the seven-day food record, the main investigation of this lesson.",
+   "tier": "rec"
   },
   {
    "concept": "Respecting food has meant different things: finishing, sharing, giving back, and taking only what you need",
@@ -367,7 +382,8 @@
     }
    ],
    "art": "Four small scenes: a child with a clean plate, a long row of people eating in a langar, a hand placing rice on a wall for a crow, and a pot of rice soaking in water overnight.",
-   "context": "This card gives several views on what it means to respect food, including views that disagree."
+   "context": "This card gives several views on what it means to respect food, including views that disagree.",
+   "tier": "rec"
   },
   {
    "concept": "Farmers are seed keepers: each saved seed holds what a community learnt over centuries",
@@ -391,7 +407,8 @@
     }
    ],
    "art": "A woman farmer seated before rows of clay pots, each holding a different coloured paddy: gold, red, black and brown, with labels tied to the pots.",
-   "context": "This card credits the farmers who made and keep the many kinds of grain."
+   "context": "This card credits the farmers who made and keep the many kinds of grain.",
+   "tier": "rec"
   },
   {
    "concept": "New high-yield seeds grew far more grain, and people still argue about the cost",
@@ -418,7 +435,8 @@
     }
    ],
    "art": "Two fields side by side: one of tall mixed traditional plants of different colours, one of short even rows heavy with grain, a pump pouring water between them.",
-   "context": "This card presents a real debate among scientists and farmers about how food should be grown."
+   "context": "This card presents a real debate among scientists and farmers about how food should be grown.",
+   "tier": "rec"
   },
   {
    "concept": "Is a dry seed alive? Science has no final definition of life",
@@ -445,7 +463,8 @@
     }
    ],
    "art": "A dry seed drawn with a small question mark inside, and beside it the same seed with a root and shoot breaking out after a drop of water.",
-   "context": "This card says honestly that the word 'life' is not settled, using the grain in your hand as the test case."
+   "context": "This card says honestly that the word 'life' is not settled, using the grain in your hand as the test case.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers and farmers keep grain safe by controlling water, air and heat",
@@ -460,7 +479,8 @@
    "perspectives": [],
    "one_view": "These methods work for reasons that are measured and agreed: mould and insects cannot multiply without water and air.",
    "art": "Three stores side by side: a tall mud bin with a small opening near the bottom, a steel drum with neem leaves inside, and a sealed three-layer bag.",
-   "context": "This card shows how understanding spoilage becomes engineering that saves food."
+   "context": "This card shows how understanding spoilage becomes engineering that saves food.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -584,8 +604,8 @@
   ],
   "art": [
    "A girl at a table holding one grain of rice on her open palm, with a woman beside her holding a steel dabba.",
-   "A line of small scenes running backwards across the page: a kitchen tin, a shop sack, a lorry, a mill, a harvested field, a flooded field with seedlings.",
-   "A long row of rice plants fading into the distance, each one growing from a seed dropped by the one behind, ending in a wild grass at the edge of a marsh."
+   "A line of small panels running right to left across the page, each a step further back from a plate of rice: a kitchen tin, a shop sack, a lorry, a rice mill, a harvested field, and a flooded field with green seedlings. Thin arrows between them.",
+   "A long row of rice plants fading into the distance, each growing from a seed dropped by the plant before. Full-headed rice in front, thinner and wilder further back, ending in a wild grass at the edge of a marsh with reeds and water."
   ]
  },
  "how_we_found_out": {
@@ -820,7 +840,7 @@
    "term": "Harvest",
    "meaning": "To cut or gather a crop when it is ripe. The word also means the crop that was gathered.",
    "example": "Paddy is harvested when the heads turn golden and bend over.",
-   "art": "Workers cutting golden rice stalks with sickles."
+   "art": "A paddy field of golden rice heads bending over, with a bundle of cut stalks tied with straw and a curved sickle lying across it in the foreground. No people. Bright flat colours."
   },
   {
    "term": "Threshing",
@@ -874,19 +894,19 @@
    "term": "Mandi",
    "meaning": "A market where farmers sell their crop in large amounts.",
    "example": "A farmer brings sacks of paddy to the mandi, where traders bid for them.",
-   "art": "A busy market yard with sacks and weighing scales."
+   "art": "A mandi yard: rows of paddy sacks, a large iron weighing scale with one sack on it, a trader's low desk with an open ledger, and a bullock cart at the edge. Label: 'mandi'."
   },
   {
    "term": "Ration shop",
    "meaning": "A shop where the government sells rice, wheat and some other foods at a low price to families with a ration card.",
    "example": "Many families collect rice from a ration shop each month.",
-   "art": "A small shop with sacks of rice and a long queue."
+   "art": "A ration shop front: stacked rice sacks inside, a hand scale and a ration card on the counter, and a queue of cloth bags and steel vessels lined up on the ground outside. Label: 'ration shop'."
   },
   {
    "term": "Wholesaler",
    "meaning": "A trader who buys goods in very large amounts and sells them by the sack to shops.",
    "example": "A wholesaler buys a lorry of rice from a mill and sells it by the sack to shopkeepers.",
-   "art": "A trader with stacks of sacks selling to a shopkeeper."
+   "art": "A wholesaler's godown: tall stacks of rice sacks, a lorry at the front unloading sacks, and a small tally board by the door. An arrow leads from the stacks to a handcart carrying a few sacks, labelled 'to shops'."
   },
   {
    "term": "Supply chain",

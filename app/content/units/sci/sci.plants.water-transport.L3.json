@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A labelled path drawn on a plant: 1 root hairs in soil, 2 tubes in the stem, 3 veins in the leaf, 4 mist leaving the leaf into the air.",
-   "context": "This card gives the big picture of the whole unit: the path one drop of water takes through a plant."
+   "context": "This card gives the big picture of the whole unit: the path one drop of water takes through a plant.",
+   "tier": "req"
   },
   {
    "concept": "The tubes inside a stem: xylem",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in three steps: a white flower stem, its cut end with a ring of blue dots, then one dot opened up into a bundle of hollow tubes like stacked bottomless cups.",
-   "context": "You cannot see water climbing inside a plant. This card explains the hidden tubes it climbs through."
+   "context": "You cannot see water climbing inside a plant. This card explains the hidden tubes it climbs through.",
+   "tier": "req"
   },
   {
    "concept": "Leaves let water out: transpiration",
@@ -190,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A leaf seen up close with tiny mouth-shaped holes on its underside, faint wisps of vapour leaving some of them.",
-   "context": "Where does the water go when it reaches the leaves? This card explains that most of it leaves through tiny holes, into the air."
+   "context": "Where does the water go when it reaches the leaves? This card explains that most of it leaves through tiny holes, into the air.",
+   "tier": "req"
   },
   {
    "concept": "Pulled up from the top",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A line of children holding hands up a staircase inside a tree trunk. At the top, one child skips off into the air as a little cloud, and the rest step up.",
-   "context": "This card explains how water climbs up a plant, all the way to the top leaf, with no pump."
+   "context": "This card explains how water climbs up a plant, all the way to the top leaf, with no pump.",
+   "tier": "req"
   },
   {
    "concept": "An old argument: push, pump or pull?",
@@ -233,7 +237,8 @@
     }
    ],
    "art": "Four small portraits in a row: Hales with a potted plant on a scale, Strasburger with a glass tube, Dixon and Joly with a tall tree diagram, Bose with his recording instrument.",
-   "context": "Scientists argued for a long time about what lifts water up a tree. This card tells the story of that argument and who said what."
+   "context": "Scientists argued for a long time about what lifts water up a tree. This card tells the story of that argument and who said what.",
+   "tier": "rec"
   },
   {
    "concept": "Why plants wilt, and spring back",
@@ -247,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures side by side: a drooping balsam plant with cells drawn as soft half-empty balloons, and the same plant upright with plump full balloons.",
-   "context": "Have you seen a plant droop on a hot day? This card explains what wilting is, and why water brings a plant back."
+   "context": "Have you seen a plant droop on a hot day? This card explains what wilting is, and why water brings a plant back.",
+   "tier": "rec"
   },
   {
    "concept": "What makes a plant drink faster",
@@ -281,7 +287,8 @@
       "emoji": "🥢"
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Why water holds together: cohesion",
@@ -295,7 +302,8 @@
    ],
    "perspectives": [],
    "art": "A zoom into a water drop: many small molecules, each a big ball with two small balls, the small ball of one tugging the big ball of the next with little dotted lines.",
-   "context": "Why does a thread of water not snap as it is pulled up a tree? This card zooms in to the tiny bits that water is made of."
+   "context": "Why does a thread of water not snap as it is pulled up a tree? This card zooms in to the tiny bits that water is made of.",
+   "tier": "req"
   },
   {
    "concept": "The Sun does the lifting",
@@ -308,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "A big Sun sending golden rays into a leaf. Inside the leaf, water drops turning into vapour and flying out, and a thread of water rising up the stem below.",
-   "context": "Something must do the hard work of lifting water up a tree. This card explains that the power comes from the Sun."
+   "context": "Something must do the hard work of lifting water up a tree. This card explains that the power comes from the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "Why a straw cannot do what a tree does",
@@ -321,7 +330,8 @@
    ],
    "perspectives": [],
    "art": "A side-by-side picture: a giant straw reaching 10 metres up a building, with water stopping at the 10 metre mark, next to a towering redwood with water reaching the top.",
-   "context": "Is a tree like a giant drinking straw? This card shows why it cannot be, using the height limit for sucking."
+   "context": "Is a tree like a giant drinking straw? This card shows why it cannot be, using the height limit for sucking.",
+   "tier": "opt"
   },
   {
    "concept": "Bubbles in the tubes, and plants that click",
@@ -346,7 +356,8 @@
     }
    ],
    "art": "A thirsty tomato plant in a pot with a tiny microphone near their stem, little sound waves coming out, and a magnified tube inside with an air bubble.",
-   "context": "What happens when a thirsty plant's water threads snap? This card is about air bubbles in the tubes, and a recent surprise: plants that click."
+   "context": "What happens when a thirsty plant's water threads snap? This card is about air bubbles in the tubes, and a recent surprise: plants that click.",
+   "tier": "rec"
   },
   {
    "concept": "Pipes let plants grow tall",
@@ -359,7 +370,8 @@
    ],
    "perspectives": [],
    "art": "A timeline strip: flat moss on wet rock, a small stick-like early plant with a tube drawn inside, a fern, and then a tall ancient forest.",
-   "context": "Why are mosses tiny and trees huge? This card is about how water tubes let plants grow tall, hundreds of millions of years ago."
+   "context": "Why are mosses tiny and trees huge? This card is about how water tubes let plants grow tall, hundreds of millions of years ago.",
+   "tier": "opt"
   },
   {
    "concept": "Forests make rain",
@@ -399,7 +411,8 @@
       "value": 40
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "How tall can a tree grow?",
@@ -411,7 +424,8 @@
    ],
    "perspectives": [],
    "art": "A giant redwood next to a tall building for scale, with a dotted line above the treetop labelled 'the limit?' and a scientist on a rope near the top.",
-   "context": "Could a tree grow as tall as a mountain? This card is about the limit that water sets on how tall trees can grow."
+   "context": "Could a tree grow as tall as a mountain? This card is about the limit that water sets on how tall trees can grow.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and bodies: a pull, not a pump",
@@ -424,7 +438,8 @@
    ],
    "perspectives": [],
    "art": "Two outlines side by side: a child with a red heart and a loop of blood vessels, and a tree with blue upward arrows and mist leaving the leaves.",
-   "context": "A plant moves water and your body moves blood. This card compares the two, and finds one big difference."
+   "context": "A plant moves water and your body moves blood. This card compares the two, and finds one big difference.",
+   "tier": "opt"
   },
   {
    "concept": "Plants in space, and the water's long journey",
@@ -437,7 +452,8 @@
    ],
    "perspectives": [],
    "art": "An astronaut floating beside small pillows with lettuce growing from them, wicks drawing water in. In the corner, a star exploding and a drop of water.",
-   "context": "This card goes far out: how plants drink in space, and where the water in a plant first came from."
+   "context": "This card goes far out: how plants drink in space, and where the water in a plant first came from.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -621,11 +637,11 @@
    "Rumki's mother had coloured flowers a hundred times. What was different about these stems?"
   ],
   "art": [
-   "A busy flower market at dusk under a huge iron bridge, hills of orange marigolds and a tiny stall at the end near the river steps.",
-   "Two buckets of ink-blue water in a dim back room, full of white rajnigandha stems, a lantern held over them at midnight.",
-   "Old Rahima Khala holding a flower stem under the water in a tin tub, cutting it with a small curved knife.",
+   "A busy flower market at dusk under a huge iron bridge, with hills of orange marigolds and a tiny stall at the end near the river steps. Warm evening light, simple.",
+   "Two buckets of ink-blue water in a dim back room, full of white rajnigandha stems. A lantern held over them from above, midnight. Simple, dark and blue, close view.",
+   "PERSON: An old woman holding a flower stem under water in a tin tub and cutting it with a small curved knife. Simple, warm, close view of hands and stem.",
    "Rumki and her mother cutting stems under blue water, their arms blue to the elbows.",
-   "Rumki on a rooftop at dawn beside the buckets, the river wind moving the flowers, thin blue lines appearing on the petals."
+   "PERSON: A girl on a rooftop at dawn beside buckets of flowers, river wind moving the flowers. Thin blue lines show on the white petals. Simple, soft morning light."
   ]
  },
  "games": [
@@ -1790,7 +1806,8 @@
      "art": "A white flower stem cut across showing a ring of tiny blue dots seen through a magnifying glass, and a cabbage rib cut across showing a row of blue dots.",
      "caption": "4. Cut the stem across. Look for coloured dots. They are the water tubes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blue Climb: coloured water up a stem\": 2 pale inner leaves of a cabbage, 2 clear glasses or jars, food colour, bowl of water and a kitchen knife, clock and a pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1969,7 +1986,8 @@
      "art": "The same two bottles two days later, the leafy stem's water level far below its first mark, the bare stem's only a little lower, a ruler held beside them.",
      "caption": "3. Each day, measure how far the water dropped."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leafy or Bare? Which stem drinks more?\": 2 leafy stems about the same size, 2 identical small clear plastic water bottles, spoon of cooking oil, marker pen and a ruler with millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2115,7 +2133,8 @@
      "art": "The two bags after two hours: the sunny one misty with many drops, the shady one only a little misty, and a spoon of water beside each.",
      "caption": "3. Tap the drops down and measure. Which bag has more?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sweating Branch: sun or shade?\": 2 clear plastic bags of the same size, 2 pieces of thread or rubber bands, 2 similar potted plants, teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2211,7 +2230,8 @@
      "art": "The same flower the next day, the petals on one side blue and on the other side red.",
      "caption": "3. The next day, see where each colour went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Colour Flower\": 1 white carnation with a long stem, 2 small glasses, bowl of water, sharp knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2304,7 +2324,8 @@
      "art": "A gap in the middle of the line where two people have let go, the people below standing still and puzzled.",
      "caption": "3. Someone lets go: a bubble. The chain below stops."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Chain (act it out)\": staircase, 2 or more people. With only two of you. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2403,7 +2424,8 @@
      "art": "The same bunch an hour later standing crisp and upright in a glass of water.",
      "caption": "3. After an hour, feel them again. Are they crisp?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bring Back the Wilted Coriander\": bunch of coriander, glass of cool water and a bowl of water, kitchen scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2500,7 +2522,8 @@
      "art": "A microscope view of a leaf peel showing many small mouth-shaped holes, each with two curved guard cells.",
      "caption": "3. Optional: look at a leaf peel under a microscope."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bubbles from a Leaf: find the hidden holes\": 2 or 3 freshly picked leaves, glass bowl and hot water from a kettle that has cooled, magnifying glass, optional: a pocket microscope if you can borrow one. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2590,7 +2613,8 @@
      "art": "A drawing comparing a short paper strip, a 10 metre line for sucking, and a giant 116 metre redwood tree.",
      "caption": "3. Compare: paper, straw, and the tallest tree."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Climbing Tea and the Great Straw Test\": strip of paper towel or tissue, 6 drinking straws, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2678,7 +2702,8 @@
      "art": "A close-up of a leaf covered all over with many tiny dew drops.",
      "caption": "3. Find tiny drops all over a leaf: dew from the air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dawn Drop Hunt (if you have a garden or a park nearby)\": magnifying glass, patch of grass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2840,7 +2865,8 @@
      "art": "A child's bar chart with four bars of different heights, each with a small weather symbol under it.",
      "caption": "3. Work out the water lost each day and draw a bar chart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be Stephen Hales: weigh a plant's thirst\": small potted plant, kitchen weighing scale that shows grams, plastic bag or cling film, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2931,7 +2957,8 @@
      "art": "A leafy stem standing in blue water with a small clear bag tied over its leaves, drops inside the bag, next to a paper strip wet only part of the way up.",
      "caption": "3. Compare your best wick with a leafy stem."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How High Can You Lift Water?\": glass of coloured water, paper towel, sticky tape, leafy stem and a small clear plastic bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3021,7 +3048,8 @@
      "art": "A potted plant covered by a large clear plastic bag like a tent, drops of water on the inside of the bag.",
      "caption": "3. Idea three: a clear tent that keeps the water in."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Holiday Plant Sitter\": potted plant, plastic bottle, thick cotton string or a strip of old cotton cloth, small unglazed clay pot or diya, clear plastic bag or a large clear bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -51,7 +51,8 @@
     }
    ],
    "art": "A staircase of five steps labelled from top to bottom Refuse, Reduce, Reuse, Repurpose, Recycle, with a bin at the very bottom and a child pointing to the top step.",
-   "context": "This card names the 5Rs, says why they are in order, and shows that other lists exist."
+   "context": "This card names the 5Rs, says why they are in order, and shows that other lists exist.",
+   "tier": "req"
   },
   {
    "concept": "Refuse: say no to what you do not need, so that it never becomes waste",
@@ -66,7 +67,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the first R in the board's list. Whether refusing by single buyers changes much is argued in the card on who is responsible.",
    "art": "A child at a juice stall holding up a palm politely to a straw, with a steel tumbler in the other hand.",
-   "context": "This card explains the first R, which stops waste before it exists."
+   "context": "This card explains the first R, which stops waste before it exists.",
+   "tier": "req"
   },
   {
    "concept": "Reduce: use less of the things you do need",
@@ -81,7 +83,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the second R. Honest limits of reducing are taken up in the cards on who makes waste.",
    "art": "Two piles of notebooks for the same schoolwork: a tall pile written on one side only, and a pile half as tall written on both sides.",
-   "context": "This card explains the second R with sums a child can check."
+   "context": "This card explains the second R with sums a child can check.",
+   "tier": "req"
   },
   {
    "concept": "Reuse: use the same thing again for the same job",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the third R. The next card tests it with numbers.",
    "art": "A cloth bag shown on a hook with tally marks beside it for each trip to the market, and a row of glass bottles being returned in a crate.",
-   "context": "This card explains the third R, in which a thing stays whole and keeps its job."
+   "context": "This card explains the third R, in which a thing stays whole and keeps its job.",
+   "tier": "req"
   },
   {
    "concept": "A reusable thing helps only if it really is reused again and again",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A balance with one cotton bag on one side and a heap of about 130 thin plastic bags on the other, level.",
-   "context": "This card checks reuse with real numbers, so the child learns that the habit matters more than the object."
+   "context": "This card checks reuse with real numbers, so the child learns that the habit matters more than the object.",
+   "tier": "rec"
   },
   {
    "concept": "Repurpose: give a thing a new job",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the fourth R. Lists that fold it into Reuse are given in the first card.",
    "art": "Three before-and-after pairs: a plain bottle and a painted vase with flowers, a pile of old saris and a stitched quilt, a cracked bucket and a tulsi plant growing in the bucket.",
-   "context": "This card explains the fourth R, in which a thing stays whole and changes its job."
+   "context": "This card explains the fourth R, in which a thing stays whole and changes its job.",
+   "tier": "req"
   },
   {
    "concept": "Recycle: break a thing down into material and make something new",
@@ -149,7 +155,8 @@
    "perspectives": [],
    "one_view": "This is the agreed meaning of recycling. How well it works for each material comes in later cards.",
    "art": "A flow picture: a stack of newspapers, a truck, a vat of grey pulp at a mill, a roll of new paper and a cardboard box.",
-   "context": "This card explains the fifth R and why it comes last."
+   "context": "This card explains the fifth R and why it comes last.",
+   "tier": "req"
   },
   {
    "concept": "To name the R, ask two questions: is the thing still whole, and is its job the same?",
@@ -165,7 +172,8 @@
    "perspectives": [],
    "one_view": "The sorting follows from the definitions. Where an action fits two Rs, both answers are right.",
    "art": "A simple branching chart with two questions in boxes, leading to the five Rs, with a cloth bag, a painted bottle, an envelope and a pulp sheet placed at their ends.",
-   "context": "This card gives a quick way to sort any everyday action into the 5Rs."
+   "context": "This card gives a quick way to sort any everyday action into the 5Rs.",
+   "tier": "req"
   },
   {
    "concept": "Paper is a mat of plant fibres, and the fibres get shorter with each round of recycling",
@@ -180,7 +188,8 @@
    "perspectives": [],
    "one_view": "Fibre length after each round of recycling has been measured in paper laboratories, and the limit is agreed to be a handful of rounds.",
    "art": "A magnified view of a torn paper edge with long tangled fibres, beside a second view of recycled paper with shorter fibres and tiny specks of ink.",
-   "context": "This card shows what paper is made of, which explains why recycling it has a limit."
+   "context": "This card shows what paper is made of, which explains why recycling it has a limit.",
+   "tier": "rec"
   },
   {
    "concept": "Used paper can become toys, masks, cards and decorations",
@@ -195,7 +204,11 @@
    "perspectives": [],
    "one_view": "These are things people make, and anyone can make them. There is no dispute to report.",
    "art": "A table with a paper boat, a jumping frog, a papier-mâché mask drying on a balloon, a greeting card made from an old wedding card and a paper chain.",
-   "context": "This card shows creative reuse of paper, with crafts from across India."
+   "context": "This card shows creative reuse of paper, with crafts from across India.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "A 5R plan for paper has one step for each R",
@@ -210,7 +223,8 @@
    "perspectives": [],
    "one_view": "The plan follows from the definitions of the 5Rs. Each family and school will fill it in differently.",
    "art": "A hand-written chart on a wall with five rows, one for each R, a small drawing beside each row, and a column of weekly counts going down.",
-   "context": "This card turns the 5Rs into a written plan for paper at home and school, with a way to measure the result."
+   "context": "This card turns the 5Rs into a written plan for paper at home and school, with a way to measure the result.",
+   "tier": "rec"
   },
   {
    "concept": "Metal and glass can be recycled again and again, and that saves a great deal of energy",
@@ -225,7 +239,8 @@
    "perspectives": [],
    "one_view": "The energy figures for metals are measured by the industries that pay the electricity bills, and are agreed.",
    "art": "A loop showing a drinks can, a bale of crushed cans, glowing liquid metal and a new can, with a small energy meter showing a short bar beside a tall bar for making metal from ore.",
-   "context": "This card shows that recycling works very well for some materials."
+   "context": "This card shows that recycling works very well for some materials.",
+   "tier": "opt"
   },
   {
    "concept": "Most plastic is never recycled, and recycled plastic usually becomes something lesser",
@@ -240,7 +255,8 @@
    "perspectives": [],
    "one_view": "The world figures come from one careful published count that other scientists accept. Exact shares for India are less certain and are listed in the open questions.",
    "art": "A bar divided into 100 small squares: 9 coloured green for recycled, 12 orange for burned and 79 grey for dumped, with a bottle turning into a fleece jacket beside the green part.",
-   "context": "This card is honest about what recycling cannot do for plastic, with the numbers."
+   "context": "This card is honest about what recycling cannot do for plastic, with the numbers.",
+   "tier": "rec"
   },
   {
    "concept": "In India most recycling is done by waste pickers and scrap dealers, and their work is skilled",
@@ -268,7 +284,8 @@
     }
    ],
    "art": "A woman in gloves and a marked jacket at a dry waste centre, sorting bottles, paper and metal into separate sacks, with an identity card on a lanyard.",
-   "context": "This card introduces the people who do most of India's recycling and what respect for their work means in practice."
+   "context": "This card introduces the people who do most of India's recycling and what respect for their work means in practice.",
+   "tier": "rec"
   },
   {
    "concept": "Richer homes and richer countries make the most waste",
@@ -283,7 +300,8 @@
    "perspectives": [],
    "one_view": "Waste surveys in India and worldwide agree that waste per person rises with income.",
    "art": "Two bins side by side for one day: a small one labelled 'one person, an Indian city, about half a kilogram' and one four times as large labelled 'one person, United States, about 2 kilograms'.",
-   "context": "This card uses numbers to show who makes the most waste, so that poor families are not blamed for it."
+   "context": "This card uses numbers to show who makes the most waste, so that poor families are not blamed for it.",
+   "tier": "opt"
   },
   {
    "concept": "Who should deal with a packet after use: the buyer or the maker?",
@@ -310,7 +328,8 @@
     }
    ],
    "art": "A snack packet in the middle of a tug-of-war rope, with a family holding one end, a factory holding the other and a city collection lorry beside the rope.",
-   "context": "This card gives a live disagreement about who is responsible for waste."
+   "context": "This card gives a live disagreement about who is responsible for waste.",
+   "tier": "rec"
   },
   {
    "concept": "Can a recycling bin make people use more?",
@@ -332,7 +351,8 @@
     }
    ],
    "art": "Two desks with the same pile of paper and scissors, one with a dustbin and one with a dustbin and a recycling bin, and a taller heap of cut paper on the second desk.",
-   "context": "This card shows a surprising research result about recycling, and the disagreement over what it means."
+   "context": "This card shows a surprising research result about recycling, and the disagreement over what it means.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers can design things so that the earlier Rs are easy",
@@ -355,7 +375,8 @@
     }
    ],
    "art": "Two torches side by side, one glued shut with a 'cannot open' cross and one with visible screws and a spare bulb, and behind them a road roller on a new road.",
-   "context": "This card shows how design decides waste, with an Indian invention and an honest doubt about it."
+   "context": "This card shows how design decides waste, with an Indian invention and an honest doubt about it.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings reuse and repurpose, and in a forest nothing stays waste",
@@ -378,7 +399,8 @@
     }
    ],
    "art": "A row of hermit crabs of different sizes lined up beside a large empty shell on a beach, and a forest floor with a fallen leaf, a mushroom and a dung beetle.",
-   "context": "This card looks at reuse from the side of crabs, birds and fungi."
+   "context": "This card looks at reuse from the side of crabs, birds and fungi.",
+   "tier": "opt"
   },
   {
    "concept": "Nothing is thrown 'away', because the atoms always go somewhere",
@@ -393,7 +415,8 @@
    "perspectives": [],
    "one_view": "That atoms are kept in every chemical change has been tested by weighing since Antoine Lavoisier and Marie-Anne Paulze Lavoisier in the 1780s, and is agreed.",
    "art": "A bin with dotted arrows leading out to five places: a dump, a river, the sea, a chimney's smoke and a sorting centre with a person at work.",
-   "context": "This card shows that waste is moved and changed, never removed."
+   "context": "This card shows that waste is moved and changed, never removed.",
+   "tier": "rec"
   },
   {
    "concept": "What counts as 'waste'? There is no final definition",
@@ -424,7 +447,8 @@
     }
    ],
    "art": "One banana peel in the middle with four arrows to four viewers: a child with a bin, a cow, an earthworm in compost and a question mark.",
-   "context": "This card asks what waste is, and shows that the answer depends on who is looking."
+   "context": "This card asks what waste is, and shows that the answer depends on who is looking.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -715,7 +739,7 @@
    "term": "The 5Rs",
    "meaning": "Five steps that cut down waste, in order: Refuse, Reduce, Reuse, Repurpose and Recycle.",
    "example": "Saying no to a pamphlet is the first R. Handing paper to a scrap dealer is the last.",
-   "art": "Five boxes in a row, each with a small picture of one R."
+   "art": "Five boxes in a row, numbered 1 to 5 in order, each with one small picture and a one-word label: a hand pushing away a pamphlet (refuse), a small pile (reduce), a cloth bag (reuse), a painted bottle (repurpose), a paper sheet (recycle)."
   },
   {
    "term": "Refuse",
@@ -727,7 +751,7 @@
    "term": "Reduce",
    "meaning": "To use less of the things you do need.",
    "example": "Writing on both sides of a sheet halves the paper you use.",
-   "art": "A page with writing on both sides."
+   "art": "A notebook page held up with handwriting on the front and handwriting on the back, shown side by side as two faces of the same sheet, with a small stack of unused paper beside it. Label: both sides."
   },
   {
    "term": "Reuse",
@@ -739,25 +763,25 @@
    "term": "Repurpose",
    "meaning": "To give a thing a new job, without breaking it down.",
    "example": "An old bottle, painted, becomes a flower vase.",
-   "art": "A painted bottle with flowers on a window sill."
+   "art": "An old glass bottle painted in bright colours with three flowers standing in it, set on a window sill with a window frame and a bit of sky behind. A small label: bottle, now a vase."
   },
   {
    "term": "Recycle",
    "meaning": "To break a thing down into material and make something new from it.",
    "example": "Soaking used paper and making it into a new sheet.",
-   "art": "A used sheet being mashed into pulp in a bowl."
+   "art": "A used sheet of paper being soaked and mashed into grey pulp in a wide steel bowl, with torn paper pieces floating in the water and a spoon resting on the rim. Label: pulp."
   },
   {
    "term": "Material",
    "meaning": "What a thing is made of, such as paper, steel, glass, cotton or plastic.",
    "example": "A steel tumbler is made of steel. A newspaper is made of paper.",
-   "art": "Four objects labelled with their material."
+   "art": "Four objects in a row, each with a short label of its material: a steel tumbler (steel), a rolled newspaper (paper), a clear glass jar (glass), and a cotton cloth bag (cotton)."
   },
   {
    "term": "Fibre",
    "meaning": "A thin thread of plant material. Paper is a mat of fibres.",
    "example": "Tear a sheet slowly and you see fine hairs at the edge. These are fibres.",
-   "art": "A torn paper edge with fibres standing out."
+   "art": "A close-up of a torn paper edge, with fine thin hairs, the fibres, standing out along the tear. A magnifying glass circle shows the fibres as a mat of tangled threads. Label: fibres."
   },
   {
    "term": "Pulp",
@@ -769,25 +793,25 @@
    "term": "Sludge",
    "meaning": "The soft wet mud-like waste that is left over when pieces too small to use are washed out.",
    "example": "Very short paper fibres wash out of a recycling mill as sludge.",
-   "art": "Grey slurry flowing from a mill pipe."
+   "art": "A mill pipe on the left pouring grey, soft muddy slurry onto a flat tray on the ground, with short tiny threads visible in it. Labels: mill pipe, sludge. Plain brown-grey colours."
   },
   {
    "term": "Papier-mâché",
    "meaning": "A hard shell made by pasting layers of paper strips over a shape and letting them dry.",
    "example": "Strips of newspaper over a balloon make a mask or a bowl.",
-   "art": "A paper mask drying on a shelf."
+   "art": "A papier-mâché mask drying on a wooden shelf, painted in bright colours, with a pot of paste and strips of newspaper beside it. A balloon hangs from a nail beside it. Label: papier-mâché."
   },
   {
    "term": "Dry waste",
    "meaning": "Waste that is not food and does not rot quickly, such as paper, metal, glass and plastic.",
    "example": "A newspaper, a steel can and a plastic bottle are dry waste.",
-   "art": "A bin with paper, tins and bottles."
+   "art": "A bin with a label, dry waste, with a rolled newspaper, a steel can, a clear plastic bottle and a glass bottle sticking out of the top. Green bin on a plain floor."
   },
   {
    "term": "Wet waste",
    "meaning": "Waste that was once food or a plant and rots quickly, such as peels and leaves.",
    "example": "Vegetable peels and tea leaves are wet waste.",
-   "art": "A bin with vegetable peels."
+   "art": "A bin with a label, wet waste, holding vegetable peels, a handful of tea leaves and a few leaves. A bit of orange peel hangs over the rim. Brown bin on a plain floor."
   },
   {
    "term": "Waste picker",
@@ -799,7 +823,7 @@
    "term": "Scrap dealer",
    "meaning": "A person who buys used paper, metal and other materials, and sells them to factories. In many places this person is called a kabadiwala.",
    "example": "Clean newspapers are sold to the scrap dealer by weight.",
-   "art": "A scrap dealer weighing a bundle of newspapers."
+   "art": "PERSON: a scrap dealer sitting on the ground with a hanging weighing scale, weighing a tied bundle of newspapers, with a small notebook beside him. Labels: newspapers, weighed by weight."
   },
   {
    "term": "Landfill",
@@ -817,19 +841,19 @@
    "term": "Aluminium",
    "meaning": "A light, silvery metal used for cans and foil. It can be melted and made into new aluminium again and again.",
    "example": "A drink can and kitchen foil are aluminium.",
-   "art": "A can and a roll of foil."
+   "art": "Two objects side by side on a table: a silvery drink can, and beside it a roll of kitchen foil with a strip pulled out. Both in the same grey-silver colour. Labels: aluminium can, aluminium foil."
   },
   {
    "term": "Energy",
    "meaning": "What makes things move, heat up or change. Scientists can count it, but nobody has a final answer to what energy is.",
    "example": "Melting used aluminium takes about one-twentieth of the energy of making it from rock.",
-   "art": "A furnace melting a can with a small arrow showing energy."
+   "art": "A furnace with a glowing opening, a used silver can being dropped in, and a bar of new aluminium coming out. A small arrow beside it shows a little bit of energy, one flame, and a larger faint flame for making it from rock. Labels: used can, energy."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together. Plastics are made of very long molecules.",
    "example": "A plastic bottle is made of long chains of molecules, and heat can damage the chains.",
-   "art": "Dots joined in a long chain."
+   "art": "Many tiny dots joined in one long wavy chain across the page, like beads on a thread, with a plastic bottle drawn faintly behind it. A circle round part of the chain shows it magnified. Label: long molecule."
   },
   {
    "term": "Pressure",
@@ -841,25 +865,25 @@
    "term": "Atom",
    "meaning": "A tiny building piece of all material. Atoms are not made or lost when things are burned, rotted or melted. They move to a new place.",
    "example": "The atoms of a rotted leaf go into soil, air and the bodies of the beings who ate it.",
-   "art": "Tiny dots moving from a leaf to soil, air and a worm."
+   "art": "A fallen leaf in the middle, with small dots drifting from it by arrows in three directions: into brown soil below, into the air above as small puffs, and into a small earthworm beside it. Label: atoms move on."
   },
   {
    "term": "Decomposer",
    "meaning": "A living being, such as a fungus or a bacterium. Decomposers feed on dead plants, dead animals and dung, and turn them back into simple material that plants can take in.",
    "example": "A fungus growing on a fallen leaf.",
-   "art": "A fungus on a fallen leaf with tiny worms."
+   "art": "A fallen leaf lying on soil with a small pale fungus growing on it, thin white threads spreading over its surface and tiny worms near its edge. Label: decomposer. Brown and green autumn colours."
   },
   {
    "term": "Packaging",
    "meaning": "The wrapping, box or bottle that holds something that is sold.",
    "example": "A biscuit is wrapped in plastic, then put in a box, then in a carton.",
-   "art": "A packet inside a box inside a carton."
+   "art": "Three boxes nested one inside another, drawn as an opened set: a small wrapped biscuit packet in the middle, a cardboard box round it, and a larger carton round that. Labels: packet, box, carton."
   },
   {
    "term": "Maker's responsibility",
    "meaning": "The idea that the company that makes and sells a packet should help pay for dealing with it after it is used.",
    "example": "India's plastic waste rules have included this idea since 2016.",
-   "art": "A factory with an arrow pointing back from a heap of used packets."
+   "art": "A factory on the left with a chimney, with a big curved arrow going out to the right to a heap of used packets, and another arrow coming back from the heap to the factory. Label: factory takes it back."
   },
   {
    "term": "Cooperative",
@@ -871,25 +895,25 @@
    "term": "Bagasse",
    "meaning": "The dry fibre left after the juice has been pressed out of sugarcane. Some paper mills make paper from it.",
    "example": "A paper mill in Karur uses bagasse as its main source of fibre.",
-   "art": "A bundle of crushed sugarcane."
+   "art": "A bundle of crushed sugarcane stalks, pale and dry and fibrous, tied with a rope, lying beside a sugarcane press on a stone floor. A few sugarcane plants stand behind. Label: bagasse."
   },
   {
    "term": "Strength of paper",
    "meaning": "How much pulling, bending or folding a paper can take before it breaks.",
    "example": "A strip of paper that can be folded many times before it splits is strong.",
-   "art": "A strip of paper folded back and forth."
+   "art": "A long strip of paper folded back and forth into a zigzag, like a fan, held flat on a table, with a clear fold line across each bend. A small pencil beside it. Label: strength of paper."
   },
   {
    "term": "Fold count",
    "meaning": "The number of times a strip can be folded back and forth along the same line before it breaks in two.",
    "example": "A strip from ordinary notebook paper may last many folds, and a hand-made sheet may break in a few.",
-   "art": "A strip of paper being folded along a crease."
+   "art": "A paper strip being folded along a single straight crease, drawn in two steps: a flat strip with a crease line, then the strip folded over onto itself. A tally card shows the count of folds."
   },
   {
    "term": "Cellulose",
    "meaning": "Cellulose is the tough material that makes up the walls of plant cells. Paper fibres are made mostly of it.",
    "example": "Cotton, wood and bamboo all contain a lot of cellulose.",
-   "art": "A plant cell wall drawn as a thick outline with long threads."
+   "art": "A plant cell wall drawn as a thick outline of a rectangle, with long thin threads running along it, and a small magnifier showing the threads. A label: cellulose. A paper sheet beside it."
   },
   {
    "term": "Compost",
@@ -901,43 +925,43 @@
    "term": "Ore",
    "meaning": "Ore is rock that contains enough metal to be worth digging out and melting.",
    "example": "Aluminium is made from an ore called bauxite.",
-   "art": "A lump of reddish rock with a shiny streak of metal."
+   "art": "A lump of reddish rock sitting on a stone, with a shiny silver streak of metal showing through its surface. A hammer lies beside it. Label: ore, bauxite. A small mine entrance behind."
   },
   {
    "term": "Downcycling",
    "meaning": "Downcycling is recycling in which the new thing is of lower quality than the old one.",
    "example": "A clear bottle that becomes fibre for a jacket has been downcycled.",
-   "art": "A bottle turning into a smaller, lower step of a staircase."
+   "art": "A staircase going down from left to right, with a clear bottle on the top step, a jacket fibre on the lower step, and a smaller object on a still lower step. A downward arrow. Label: downcycling."
   },
   {
    "term": "Microplastics",
    "meaning": "Microplastics are tiny pieces of plastic, smaller than a grain of rice, that come from bigger plastic things breaking down.",
    "example": "Microplastics have been found in sea salt, in rain and on high mountains.",
-   "art": "Tiny coloured specks on a palm of sand."
+   "art": "Tiny coloured specks of plastic lying on a flat dish of sand, mixed in with the grains, with a magnifying glass over them. Next to it a rice grain for size. Labels: microplastics, a grain of rice."
   },
   {
    "term": "Deposit",
    "meaning": "A deposit is a small extra payment added to the price of a bottle. It is given back when the bottle is returned.",
    "example": "In Germany a deposit makes people bring bottles back to the shop.",
-   "art": "A coin going into a bottle crate and another coin coming back."
+   "art": "A crate of empty bottles at a shop counter. A coin goes in from the left with an arrow, and a second coin comes back out to the right with an arrow. Labels: deposit, returned."
   },
   {
    "term": "Rebound",
    "meaning": "A rebound is what happens when a step that should cut waste makes people use more, so part of the saving is lost.",
    "example": "A recycling bin in the room can make a child use more paper.",
-   "art": "A ball bouncing back after hitting a wall."
+   "art": "A ball hitting a wall and bouncing back toward the left, along a curved arrow, with the wall drawn as a brick wall with a thick black outline. Label: rebound. A small recycling bin beside the wall."
   },
   {
    "term": "Bitumen",
    "meaning": "Bitumen is the thick, black, sticky material that holds the stones of a road together.",
    "example": "Hot bitumen is mixed with stone chips to lay a road.",
-   "art": "A road being laid with black sticky material."
+   "art": "A road being laid in a straight strip across the page: black sticky bitumen being poured from a drum over a layer of stone chips, with a roller beside it. Label: bitumen."
   },
   {
    "term": "Carbon dioxide",
    "meaning": "Carbon dioxide is a gas in the air. Plants take it in to make their food, and rotting and burning give it out.",
    "example": "When a leaf rots, some of its carbon goes into the air as carbon dioxide.",
-   "art": "A leaf with small arrows of gas going up from it."
+   "art": "A brown rotting leaf on soil with small arrows of gas rising from it into the air, labelled carbon dioxide, and beside it a living green leaf with arrows of the same gas going in. A little sun above. Soft earth colours."
   },
   {
    "term": "Informal recycling sector",
@@ -1163,7 +1187,8 @@
       "why": "Mashing shortens and weakens the fibres, so they grip each other less. Each round of recycling spends some of the material."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper's Second Life: make a new sheet from a used one and test its strength\": two used sheets of plain paper, large steel or plastic bowl, two pieces of thin cotton cloth, flat steel plate or tray, unused sheet of the same kind of paper, scissors, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1242,7 +1267,8 @@
      "parent": "For example a cloth bag worn through can become a cleaning cloth, which is Repurpose."
     }
    ],
-   "think": "Which of the five Rs does your home do best, and which could it do more?"
+   "think": "Which of the five Rs does your home do best, and which could it do more?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The R detective: name the R for things around your home\": paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1323,7 +1349,8 @@
      "parent": "The paper was not broken down into fibres. It kept its shape, and only its job changed."
     }
    ],
-   "think": "What other job could a used sheet do before it goes to the scrap dealer?"
+   "think": "What other job could a used sheet do before it goes to the scrap dealer?",
+   "art": "A tidy flat-lay on a plain table of everything for \"One used sheet, three folds: an envelope, a boat and a jumping frog\": three used sheets of plain paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1418,7 +1445,8 @@
      "parent": "Scraps can go into the dry waste, or be used to make a collage."
     }
    ],
-   "think": "Where else could rolled paper be used, such as a stand or a toy?"
+   "think": "Where else could rolled paper be used, such as a stand or a toy?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper beads from magazine pages\": old magazine or a calendar, scissors, glue stick or a spoonful of atta paste, pencil or thin stick, thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1493,7 +1521,8 @@
      "think": "What do you think the person would say is the most useful thing a family can do?"
     }
    ],
-   "think": "Who in your area deals with your waste after you put it out?"
+   "think": "Who in your area deals with your waste after you put it out?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask a scrap dealer or waste collector three polite questions\": paper and pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1618,7 +1647,8 @@
      "parent": "Use your own numbers. Keep the plan about one material and one place. Check again after a month and see what changed."
     }
    ],
-   "think": "After a month, how many fewer sheets do you expect to use?"
+   "think": "After a month, how many fewer sheets do you expect to use?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Our paper plan: count a week's paper and make a 5R plan\": box or a large envelope, notebook, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1719,7 +1749,8 @@
     "A bag made from a used rice sack, with its stitched seams opened and sewn again.",
     "A foldable shopping bag stitched into its own small pouch, to carry in a school bag."
    ],
-   "your_turn": "Design your own bag from waste. Draw it, make it, test it three times and say what you would change. Say which of the Rs it is."
+   "your_turn": "Design your own bag from waste. Draw it, make it, test it three times and say what you would change. Say which of the Rs it is.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The no-plastic carry bag: carry 1 kilogram using only waste\": old newspaper or used paper, old cotton cloth, string, 1 kilogram packet of rice or dal, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1762,7 +1793,11 @@
       },
       {
        "f": "Tell the shop 'no gift wrap, please'.",
-       "b": "REFUSE. The wrapping is never made for you."
+       "b": "REFUSE. The wrapping is never made for you.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Say no to a printout that you can read on a screen.",
@@ -1770,7 +1805,11 @@
       },
       {
        "f": "Write on both sides of every page.",
-       "b": "REDUCE. You use half as much paper for the same writing."
+       "b": "REDUCE. You use half as much paper for the same writing.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buy one big packet instead of ten small sachets.",
@@ -1794,7 +1833,11 @@
       },
       {
        "f": "Pass your textbook to the next child.",
-       "b": "REUSE. The book keeps its job."
+       "b": "REUSE. The book keeps its job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Take a goli soda bottle back to be washed and refilled.",
@@ -1806,7 +1849,11 @@
       },
       {
        "f": "Refill the same water bottle every day.",
-       "b": "REUSE. It is the same bottle with the same job."
+       "b": "REUSE. It is the same bottle with the same job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Paint an old bottle and use it as a flower vase.",
@@ -1814,15 +1861,27 @@
       },
       {
        "f": "Turn a cracked bucket into a plant pot.",
-       "b": "REPURPOSE. The bucket is still whole, with a new job."
+       "b": "REPURPOSE. The bucket is still whole, with a new job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stitch old saris into a kantha quilt.",
-       "b": "REPURPOSE. The cloth is kept whole, with a new job."
+       "b": "REPURPOSE. The cloth is kept whole, with a new job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fold a used sheet into an envelope.",
-       "b": "REPURPOSE. The sheet is not broken down. It does a new job."
+       "b": "REPURPOSE. The sheet is not broken down. It does a new job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a mask from newspaper strips and paste.",
@@ -1830,7 +1889,11 @@
       },
       {
        "f": "Give clean, dry newspapers to the scrap dealer.",
-       "b": "RECYCLE. The paper will be broken down into fibres and made into new paper."
+       "b": "RECYCLE. The paper will be broken down into fibres and made into new paper.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hand an empty aluminium can to be melted down.",
@@ -2571,7 +2634,8 @@
    ],
    "a": 1,
    "why": "Soaking and mashing break paper down into fibres, which is Recycle. A boat or an envelope keeps the sheet whole.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

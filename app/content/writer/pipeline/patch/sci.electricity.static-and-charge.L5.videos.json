@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.static-and-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Using scotch tape to demonstrate the two polarities of electric charge",
+    "channel": "Michael Masuda",
+    "mins": 2,
+    "youtube": "ewDOJ91y7O0",
+    "why": "Two pieces of sticky tape push and pull each other, which shows there are two kinds of charge."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is a Faraday Cage and How Do You Make One?",
+    "channel": "Rhett Allain",
+    "mins": 2,
+    "youtube": "8hQ4vksLaz4",
+    "why": "A metal cage keeps a charge out, and this short video shows how the charge sits on the metal."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "J C Bose - Real inventor of RADIO | Father of wireless communication | Abhi and Niyu",
+    "channel": "Abhi and Niyu",
+    "mins": 5,
+    "youtube": "jEVKdiMQC6w",
+    "why": "J. C. Bose's millimetre radio waves in Kolkata are described, and his work is credited."
+   }
+  }
+ ]
+}

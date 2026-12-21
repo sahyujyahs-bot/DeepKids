@@ -43,7 +43,8 @@
     }
    ],
    "art": "A plant in the centre with small arrows pointing in from icons all round: a sun, a moon, a downward arrow, a hand, wind lines, a water drop, a caterpillar.",
-   "context": "This card says what sensing and responding mean, and lists what plants are known to sense."
+   "context": "This card says what sensing and responding mean, and lists what plants are known to sense.",
+   "tier": "req"
   },
   {
    "concept": "Two ways to respond: by growing, and by quick movement",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "These two kinds of response are defined by how they are made, by growth or by water moving, and botanists agree on the difference.",
    "art": "Left: a seedling bending slowly with a clock showing hours. Right: a touch-me-not leaf folding with a clock showing one second.",
-   "context": "This card sorts plant responses into slow ones made by growing and quick ones made by moving water."
+   "context": "This card sorts plant responses into slow ones made by growing and quick ones made by moving water.",
+   "tier": "req"
   },
   {
    "concept": "The tip senses the light, and a part lower down does the bending",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "The experiment has been repeated in schools and laboratories for more than a century with the same result in grass seedlings. In other plants the sensing is spread further down the stem.",
    "art": "Four grass seedlings beside a lamp: one bare and bending, one with a dark cap on the tip and straight, one with a clear cap and bending, one with a dark collar round the base and bending.",
-   "context": "This card tells of the experiment that showed sensing and bending happen in different parts of a shoot."
+   "context": "This card tells of the experiment that showed sensing and bending happen in different parts of a shoot.",
+   "tier": "req"
   },
   {
    "concept": "Auxin: the messenger that makes the shady side grow faster",
@@ -94,7 +97,8 @@
     }
    ],
    "art": "A seedling shown in close-up, lit from the right, with many small dots (auxin) gathered on the left side and the cells there drawn longer.",
-   "context": "This card names the messenger that carries the tip's news of light down the shoot."
+   "context": "This card names the messenger that carries the tip's news of light down the shoot.",
+   "tier": "req"
   },
   {
    "concept": "Plants bend to blue light, and they have about a dozen kinds of light sensor",
@@ -108,7 +112,8 @@
    "perspectives": [],
    "one_view": "The sensors have been found, named and their genes read. The count of 'about a dozen' is for one well-studied plant.",
    "art": "A seedling between two lamps, a blue one on the left and a red one on the right, bending clearly towards the blue.",
-   "context": "This card shows that a plant senses different colours of light with different sensors, each for a different job."
+   "context": "This card shows that a plant senses different colours of light with different sensors, each for a different job.",
+   "tier": "rec"
   },
   {
    "concept": "A plant can tell that neighbours are near, before they cast any shade",
@@ -122,7 +127,8 @@
    "perspectives": [],
    "one_view": "The experiment and the sensor are well established. How to describe it, as foresight or as a built-in rule, belongs to the wider debate in the first card.",
    "art": "Two seedlings in full sun, one alone and short, the other beside a taller green plant and stretching upward, with wavy arrows of deep red light bouncing from the neighbour's leaf.",
-   "context": "This card shows how a plant uses the colour of light to sense other plants nearby."
+   "context": "This card shows how a plant uses the colour of light to sense other plants nearby.",
+   "tier": "opt"
   },
   {
    "concept": "Plants measure the length of the night",
@@ -137,7 +143,8 @@
    "perspectives": [],
    "one_view": "Night-length measuring has been shown in hundreds of species, and the signal protein has been identified.",
    "art": "A chrysanthemum plant beside a clock and a moon, with an arrow travelling from a leaf up to a bud at the tip.",
-   "context": "This card explains how a plant senses the season from the length of the night."
+   "context": "This card explains how a plant senses the season from the length of the night.",
+   "tier": "opt"
   },
   {
    "concept": "Plants keep time with a clock inside them",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "The inner clock is found in plants, animals, fungi and some bacteria, and its genes are known.",
    "art": "A touch-me-not inside a dark cupboard with the door ajar, leaves open, and a small clock on the shelf showing morning.",
-   "context": "This card shows that a plant's daily movements are run by a clock inside the plant."
+   "context": "This card shows that a plant's daily movements are run by a clock inside the plant.",
+   "tier": "rec"
   },
   {
    "concept": "Roots grow down and shoots grow up, even on a spinning wheel",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "Knight's result has been repeated many times and no other explanation fits it.",
    "art": "A water wheel with sprouting beans fixed round the rim, every root pointing outward and every shoot pointing in to the hub.",
-   "context": "This card shows that plants sense gravity, and how that was first proved."
+   "context": "This card shows that plants sense gravity, and how that was first proved.",
+   "tier": "req"
   },
   {
    "concept": "Tiny grains of starch fall inside root cells and mark which way is down",
@@ -188,7 +197,8 @@
     }
    ],
    "art": "A root tip magnified to show cells, each with a cluster of dark grains resting on the cell's lower side. A second, tilted root shows the grains resettled.",
-   "context": "This card explains how a root cell senses the direction of gravity."
+   "context": "This card explains how a root cell senses the direction of gravity.",
+   "tier": "req"
   },
   {
    "concept": "A root tip senses water, hard objects, salt and other roots",
@@ -210,7 +220,8 @@
     }
    ],
    "art": "A root growing down, bending sideways round a stone, then curving towards a patch of darker, wet soil.",
-   "context": "This card shows that roots sense several things besides gravity and balance them."
+   "context": "This card shows that roots sense several things besides gravity and balance them.",
+   "tier": "opt"
   },
   {
    "concept": "How a touch-me-not folds: water leaves a joint, and an electric signal spreads",
@@ -224,7 +235,8 @@
    "perspectives": [],
    "one_view": "The steps have been measured with fine electrodes and are agreed. Why the plant folds, and what the plant experiences, are separate questions.",
    "art": "A touch-me-not leaf with a magnified circle on the joint at its base, showing plump cells on top and shrunken cells below, and drops of water moving out.",
-   "context": "This card explains the mechanism of the touch-me-not's quick folding."
+   "context": "This card explains the mechanism of the touch-me-not's quick folding.",
+   "tier": "req"
   },
   {
    "concept": "A Venus flytrap counts touches",
@@ -246,7 +258,8 @@
     }
    ],
    "art": "An open Venus flytrap with a fly stepping on the hairs, and above it the numbers 1 and 2 with a small lightning mark at each.",
-   "context": "This card shows a plant that responds only to the second touch, and the electric pulse behind it."
+   "context": "This card shows a plant that responds only to the second touch, and the electric pulse behind it.",
+   "tier": "rec"
   },
   {
    "concept": "A tendril feels a stick and coils round it",
@@ -260,7 +273,8 @@
    "perspectives": [],
    "one_view": "Tendril coiling is easy to see and has been measured for 150 years. How a tendril tells a rub from a raindrop is only partly understood, and is in the open questions.",
    "art": "A bitter gourd vine with one tendril reaching in a circle, one just touching a stick, and one wound tightly with a spring-shaped coil behind it.",
-   "context": "This card shows a slow response to touch that lets climbing plants hold on."
+   "context": "This card shows a slow response to touch that lets climbing plants hold on.",
+   "tier": "opt"
   },
   {
    "concept": "When a leaf is bitten, a wave of signal crosses the whole plant",
@@ -274,7 +288,8 @@
    "perspectives": [],
    "one_view": "The films and measurements are published and have been repeated. What the plant experiences during the wave is a separate question, taken up in a later card.",
    "art": "A small rosette plant in the dark with a caterpillar on one leaf, and a glowing green wave spreading from the bite along the veins into the other leaves.",
-   "context": "This card shows how a plant senses damage and warns their own other leaves."
+   "context": "This card shows how a plant senses damage and warns their own other leaves.",
+   "tier": "rec"
   },
   {
    "concept": "Jagadish Chandra Bose asked whether plants respond as animals do",
@@ -288,7 +303,8 @@
    "perspectives": [],
    "one_view": "These are facts of his life from records of the time. Where an account is reported and not certain, the card says so.",
    "art": "A man in a laboratory in early 1900s Kolkata, beside a table of brass instruments and a potted touch-me-not, with a craftsman filing a small part at a bench.",
-   "context": "This card introduces J. C. Bose and the question that led him to build instruments for plants."
+   "context": "This card introduces J. C. Bose and the question that led him to build instruments for plants.",
+   "tier": "opt"
   },
   {
    "concept": "The crescograph made a plant's growth visible within seconds",
@@ -303,7 +319,8 @@
    "perspectives": [],
    "one_view": "The instrument survives at the Bose Institute in Kolkata and its working is not in dispute.",
    "art": "A plant with a thread from the shoot tip to a system of two fine levers, the second lever's point marking a dotted rising line on a dark glass plate.",
-   "context": "This card explains what the crescograph did and why it mattered."
+   "context": "This card explains what the crescograph did and why it mattered.",
+   "tier": "rec"
   },
   {
    "concept": "The resonant recorder timed a touch-me-not's response to a hundredth of a second",
@@ -317,7 +334,8 @@
    "perspectives": [],
    "one_view": "How the recorder works and what it measured are documented in his books of 1913 and later. What the measurements mean is argued in the next card.",
    "art": "A touch-me-not leaf linked by a thread to a vibrating wire pointer that taps a row of dots on to a sliding dark glass plate.",
-   "context": "This card explains how Bose recorded quick plant movements without disturbing them."
+   "context": "This card explains how Bose recorded quick plant movements without disturbing them.",
+   "tier": "opt"
   },
   {
    "concept": "Was Bose right? What held up, what did not, and what is still argued",
@@ -344,7 +362,8 @@
     }
    ],
    "art": "A lecture hall in 1901 with a man demonstrating an instrument attached to a plant, some listeners leaning in and others with arms folded.",
-   "context": "This card weighs how Bose's claims were received and how they look today."
+   "context": "This card weighs how Bose's claims were received and how they look today.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants have something like nerves?",
@@ -370,7 +389,8 @@
     }
    ],
    "art": "Side by side, an outline of a person with nerves drawn in yellow and an outline of a plant with the sugar tubes drawn in yellow, with a small pulse mark travelling along each.",
-   "context": "This card gives the argument about whether a plant's signalling should be compared to a nervous system."
+   "context": "This card gives the argument about whether a plant's signalling should be compared to a nervous system.",
+   "tier": "opt"
   },
   {
    "concept": "Plants respond to some sounds, and make sounds too",
@@ -392,7 +412,8 @@
     }
    ],
    "art": "A drooping tomato plant in a box with a small microphone beside it, and short sharp sound marks coming from the stem.",
-   "context": "This card reports new and unsettled findings about plants and sound."
+   "context": "This card reports new and unsettled findings about plants and sound.",
+   "tier": "opt"
   },
   {
    "concept": "People use what plants sense: in farms, in space and in robots",
@@ -406,7 +427,8 @@
    "perspectives": [],
    "one_view": "These uses exist and work. The arguments about weedkillers are about safety and are not about how plants sense.",
    "art": "Three small scenes: a hand dipping a stem cutting into powder, lettuce under red and blue lamps inside a spacecraft, and a robot root tip bending round a stone in soil.",
-   "context": "This card shows how knowledge of plant senses is put to use."
+   "context": "This card shows how knowledge of plant senses is put to use.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -540,10 +562,10 @@
   ],
   "art": [
    "A girl reaching for a curry leaf sprig at dusk while an old woman on a doorstep lifts a hand to stop her, a small oil lamp beside her.",
-   "A close view of a tamarind twig at dusk with every pair of leaflets pressed shut.",
+   "A close view of a tamarind twig at dusk, with every pair of leaflets pressed shut like hands, a dark blue sky behind and a faint moon. Label: dusk.",
    "A touch-me-not by a stone well, half the leaves folded, with a child's finger just lifted away.",
    "An old woman holding a lamp, a college student and two children standing in a ring in a dark garden.",
-   "A bitter gourd tendril wound three times round a fence wire."
+   "A bitter gourd tendril wound three times round a fence wire, with its green leaf and a small yellow flower behind it. Label: tendril."
   ]
  },
  "how_we_found_out": {
@@ -716,199 +738,199 @@
    "term": "Stimulus",
    "meaning": "A change that a living being can sense.",
    "example": "Light from one side is a stimulus for a moong shoot.",
-   "art": "A shoot with an arrow of light coming from one side."
+   "art": "A moong shoot in a pot with an arrow of yellow light coming from one side, only the left side lit, a small sun at the left. Label: stimulus."
   },
   {
    "term": "Response",
    "meaning": "What a living being does about a stimulus.",
    "example": "The shoot bending towards the light is the response.",
-   "art": "A shoot leaning towards a window."
+   "art": "A moong shoot leaning clearly towards a bright window, its tip curved towards the glass, with a dotted straight line behind to show how it grew. Label: response."
   },
   {
    "term": "Sensor",
    "meaning": "A part, often a molecule inside a cell, that notices a change.",
    "example": "A plant has sensors for light, gravity and touch spread through her body.",
-   "art": "A cell with small dots marked as sensors."
+   "art": "A plant cell drawn as a box with a few small dots marked as sensors on its edge: one blue for light, one yellow for gravity and one green for touch, each with a short label. Label: sensor."
   },
   {
    "term": "Tropism",
    "meaning": "A response in which a plant part grows towards or away from a stimulus.",
    "example": "A root growing down is a tropism.",
-   "art": "A plant with arrows showing the shoot growing up and the root growing down."
+   "art": "A young plant with its roots in soil and shoot in air, an arrow along the shoot pointing up and another along the root pointing down. A curved arrow shows the bending. Label: tropism."
   },
   {
    "term": "Phototropism",
    "meaning": "Growth towards light.",
    "example": "A moong shoot leaning to a window shows phototropism.",
-   "art": "A row of shoots all leaning towards a window."
+   "art": "A row of five moong shoots, all leaning towards a window on the left with sunlight rays coming in. Each shoot bends the same way. Label: phototropism."
   },
   {
    "term": "Hormone",
    "meaning": "A chemical made in one part of a living body that carries a message to another part.",
    "example": "Auxin is a hormone that tells shoot cells to grow longer.",
-   "art": "A small arrow carrying drops from the shoot tip down the stem."
+   "art": "A shoot with a small arrow carrying drops of auxin from the tip down the stem, with drops shown as small orange dots. Label: hormone."
   },
   {
    "term": "Auxin",
    "meaning": "A plant hormone that makes shoot cells grow longer.",
    "example": "More auxin on the shady side makes that side grow faster, so the shoot bends to the light.",
-   "art": "A shoot with dots of auxin gathered on the shady side."
+   "art": "A shoot cut open lengthwise, with orange dots of auxin gathered on the shady side, which is longer, and the lit side shorter. The shoot bends towards the light. Label: auxin."
   },
   {
    "term": "Photoreceptor",
    "meaning": "A molecule that changes shape when light of a certain colour falls on it, and so starts a response.",
    "example": "Phototropin is a photoreceptor that answers to blue light.",
-   "art": "A small molecule changing shape when a blue beam hits it."
+   "art": "A small molecule drawn as a folded shape, then a blue beam hitting it, then the same molecule with a changed shape. Three small pictures in a row with arrows. Label: photoreceptor."
   },
   {
    "term": "Far-red light",
    "meaning": "A deep red light at the edge of what people can see. Green leaves let much of it bounce away.",
    "example": "A seedling reads far-red light bouncing off the leaves of a neighbour.",
-   "art": "A leaf with red and darker-red arrows bouncing off it."
+   "art": "A green leaf with red arrows bouncing off it and a darker red arrow bouncing off too, going towards a small seedling nearby that is reading it. Label: far-red light."
   },
   {
    "term": "Ultraviolet",
    "meaning": "Light that is just beyond blue, which people cannot see. It is part of sunlight.",
    "example": "A bee can see ultraviolet patterns on flowers that our eyes miss.",
-   "art": "A flower showing a hidden pattern that appears under ultraviolet."
+   "art": "A yellow flower shown twice: left as we see it, right with a hidden dark pattern appearing in the middle as a bee sees under ultraviolet. Label: ultraviolet."
   },
   {
    "term": "Shade",
    "meaning": "The place where an object blocks the light.",
    "example": "A seedling under a big tree grows in shade.",
-   "art": "A small seedling in the shadow of a banyan."
+   "art": "A small seedling growing in the dark shadow of a big banyan tree, with a few thin rays of light getting through the leaves. Label: shade."
   },
   {
    "term": "Photoperiodism",
    "meaning": "The response of a plant to the length of day and night, which tells the plant the season.",
    "example": "Some rice kinds flower only when the nights grow long.",
-   "art": "A rice field with short and long nights drawn on a calendar."
+   "art": "A rice field with a calendar beside it showing short nights and long nights as dark and light bars. The rice flowers when the dark bar is long. Label: photoperiodism."
   },
   {
    "term": "Season",
    "meaning": "One of the parts of the year, each with its own weather.",
    "example": "The monsoon is a season in India.",
-   "art": "A circle showing four or six seasons of the year."
+   "art": "A circle divided into the seasons of the year, with monsoon cloud, summer sun, winter frost and spring flowers each in one part, and an arrow going round the circle. Label: season."
   },
   {
    "term": "Circadian clock",
    "meaning": "A timekeeper inside living cells that runs on a cycle of about 24 hours, even without light or dark to set it.",
    "example": "A touch-me-not in a dark cupboard still opens in the morning and closes in the evening.",
-   "art": "A leaf with a small clock showing a day cycle."
+   "art": "A touch-me-not leaf in a dark cupboard with a small clock beside it, showing a day cycle, with a sun at morning and a moon at evening and the leaf open and folded. Label: circadian clock."
   },
   {
    "term": "Gravity",
    "meaning": "The pull that brings things down towards the Earth. Science has no final definition of gravity, only a working definition that lets us predict how things fall.",
    "example": "A dropped pencil falls because of gravity.",
-   "art": "A pencil falling towards the floor."
+   "art": "A pencil in mid-air falling towards the floor, with a big arrow pointing down from it, and the floor drawn as a plain tile. Label: gravity."
   },
   {
    "term": "Gravitropism",
    "meaning": "Growth in answer to gravity. Roots grow the way gravity pulls and shoots grow the other way.",
    "example": "A bean laid sideways turns the root down.",
-   "art": "A sprouted bean lying sideways with the root curving down."
+   "art": "A sprouted bean lying sideways on soil, with its root curving down into the ground and its shoot curving up, both arrows showing the bend. Label: gravitropism."
   },
   {
    "term": "Root cap",
    "meaning": "A thimble of cells that covers and protects the very tip of a root.",
    "example": "The root cap holds the grains that tell the root which way is down.",
-   "art": "The tip of a root with a thimble of cells on it."
+   "art": "The tip of a root, enlarged, with a thimble of cells on it coloured pale. Small brown grains inside the cap near the bottom. Label: root cap."
   },
   {
    "term": "Statolith",
    "meaning": "A heavy grain inside a cell that sinks to the lowest side and so shows the direction of gravity.",
    "example": "Starch grains in a root cap act as statoliths.",
-   "art": "A cell with heavy grains settled on the bottom."
+   "art": "A cell with heavy round grains settled on the bottom of the cell, and a small arrow showing gravity pulling down. Label: statolith."
   },
   {
    "term": "Starch",
    "meaning": "A store of food in plants, made of sugar, found as small grains in cells.",
    "example": "A potato is full of starch.",
-   "art": "A cell packed with small round grains."
+   "art": "A cell packed with small round grains, with a magnified circle showing the starch grains, and a potato beside it. Label: starch."
   },
   {
    "term": "Hydrotropism",
    "meaning": "The growth of roots towards wetter soil.",
    "example": "A root grows towards a damp patch of soil.",
-   "art": "A root bending towards a wet patch."
+   "art": "A root growing in dry soil and bending towards a wet patch drawn as a dark blue area, with a curved arrow along the root. Label: hydrotropism."
   },
   {
    "term": "Pulvinus",
    "meaning": "A swollen joint at the base of a leaf or leaflet. The leaf moves when cells on one side of it lose water.",
    "example": "A touch-me-not has a pulvinus at the base of every leaflet.",
-   "art": "A leaf stalk with a small bulge at the base."
+   "art": "A leaf stalk with a small swollen bulge at the base, shown as a cross-section with cells on one side shrunk and the leaf bent down. Label: pulvinus."
   },
   {
    "term": "Action potential",
    "meaning": "A brief electric pulse that travels across cells. Animal nerves and some plant cells both make them.",
    "example": "A Venus flytrap makes an action potential each time a hair is touched.",
-   "art": "A small wave drawn travelling along a line of cells."
+   "art": "A small wave drawn travelling along a line of cells, shown as a bright bump moving from the first cell to the last, with an arrow. Label: action potential."
   },
   {
    "term": "Tendril",
    "meaning": "A thin, thread-like part that a climbing plant uses to hold on.",
    "example": "A bitter gourd climbs a pandal with tendrils.",
-   "art": "A tendril coiling round a stick."
+   "art": "A bitter gourd tendril, a thin curly thread, coiling round a bamboo stick, with the leaf and fruit of the plant behind. Label: tendril."
   },
   {
    "term": "Thigmotropism",
    "meaning": "Growth in answer to touch.",
    "example": "A tendril curling round a stick is thigmotropism.",
-   "art": "A tendril wound round a wire."
+   "art": "A tendril wound round a wire fence in several turns, with an arrow showing the touch point where it began to curl. Label: thigmotropism."
   },
   {
    "term": "Wound signal",
    "meaning": "A message that spreads from an injured part of a plant to the uninjured parts, which then prepare their defences.",
    "example": "A bite on one leaf warns the others in minutes.",
-   "art": "A leaf with a bite mark and arrows going to other leaves."
+   "art": "A leaf with a bite mark and wavy arrows going out from it to other leaves on the same stem, each leaf marked warned. Label: wound signal."
   },
   {
    "term": "Calcium",
    "meaning": "A mineral that cells use, among other things, to carry signals inside them.",
    "example": "A rise in calcium makes the cell glow in the thale cress plants that scientists made.",
-   "art": "A leaf with a glowing wave spreading out from a bite."
+   "art": "A leaf with a bite at the edge and a bright glowing wave spreading out from the bite across the leaf, with a drop of calcium shown as bright dots. Label: calcium."
   },
   {
    "term": "Glutamate",
    "meaning": "A small molecule that cells use to send signals. Animal nerves use this molecule, and so does a plant that is hurt.",
    "example": "Torn cells in a bitten leaf spill glutamate, which starts the wave.",
-   "art": "A torn leaf cell with small dots spilling out."
+   "art": "A torn leaf cell with small dots spilling out from the tear and travelling to the next cells, with arrows. Label: glutamate."
   },
   {
    "term": "Defence chemical",
    "meaning": "A chemical made by a plant that is bitter or poisonous to those who would eat the plant.",
    "example": "Tomato leaves bitten by a caterpillar make a defence chemical.",
-   "art": "A leaf with a bitter-faced caterpillar turning away."
+   "art": "A tomato leaf with a bite mark, and a caterpillar on it with a bitter face turning away. Small drops of defence chemical shown on the leaf. Label: defence chemical."
   },
   {
    "term": "Crescograph",
    "meaning": "An instrument invented by J. C. Bose that magnifies a plant's growth about ten thousand times and draws the growth as a line.",
    "example": "The crescograph showed a plant's growth within seconds.",
-   "art": "A brass instrument with levers and a plant."
+   "art": "A brass instrument with levers, a thin arm and a plant in a pot, with a drawing of a line rising on a moving plate. The levers magnify the movement. Label: crescograph."
   },
   {
    "term": "Magnify",
    "meaning": "To make something look or move bigger.",
    "example": "A magnifying glass magnifies a small print.",
-   "art": "A magnifying glass over a small leaf."
+   "art": "A magnifying glass held over a small leaf, with an enlarged picture of the leaf's veins inside the lens. Label: magnify."
   },
   {
    "term": "Lever",
    "meaning": "A stiff bar that turns about a point, so that a small move at one end makes a bigger move at the other.",
    "example": "A see-saw is a lever.",
-   "art": "A long ruler balanced on a pencil with a small and a big arrow at its ends."
+   "art": "A long ruler balanced on a pencil as a lever, with a small arrow at one end pushing down and a big arrow at the other end moving up. Label: lever."
   },
   {
    "term": "Resonant recorder",
    "meaning": "An instrument invented by J. C. Bose in which a vibrating pointer taps a moving plate, so that a leaf's movement is recorded without drag and with exact timing.",
    "example": "It recorded the delay between a touch and the first movement of a leaf.",
-   "art": "A vibrating pointer tapping dots on smoked glass."
+   "art": "A vibrating pointer tapping dots on a moving plate of smoked glass, the dots in a row, with a leaf stalk connected to the pointer. Label: resonant recorder."
   },
   {
    "term": "Vibrate",
    "meaning": "To shake back and forth very fast.",
    "example": "A guitar string vibrates when you pluck it.",
-   "art": "A string drawn blurred as it shakes."
+   "art": "A guitar string drawn as a blurred shape because it is shaking, with the still string drawn faintly behind, and small arrows showing back-and-forth movement. Label: vibrate."
   },
   {
    "term": "Nerve",
@@ -920,13 +942,13 @@
    "term": "Phloem",
    "meaning": "The tubes in a plant that carry sugar from the leaves to other parts.",
    "example": "Signals in a plant travel mostly along the phloem.",
-   "art": "A stem cut open showing narrow tubes."
+   "art": "A stem cut open lengthwise showing narrow tubes running along it, one marked phloem, with arrows carrying signals along the tubes. Label: phloem."
   },
   {
    "term": "Anaesthetic",
    "meaning": "A drug that stops sensing so that a person can have an operation without pain.",
    "example": "Ether is an anaesthetic. It also stops a touch-me-not from folding.",
-   "art": "A bottle with a label and a leaf that has not folded."
+   "art": "A bottle with a label reading ether beside a touch-me-not leaf that has not folded though touched, a finger shown just lifted away. Label: anaesthetic."
   },
   {
    "term": "Nectar",
@@ -938,25 +960,25 @@
    "term": "Protein",
    "meaning": "A kind of large molecule that does most of the jobs inside cells, such as sensing light.",
    "example": "Phototropin is a protein that senses blue light.",
-   "art": "A folded ribbon shape inside a cell."
+   "art": "A folded ribbon shape inside a cell, drawn as a protein molecule, with a blue beam of light hitting it and a small arrow pointing to the cell wall. Label: protein."
   },
   {
    "term": "Cell",
    "meaning": "The smallest living unit. A plant is made of many cells.",
    "example": "A leaf is made of many thousands of cells.",
-   "art": "A box-shaped plant cell with a round centre."
+   "art": "A box-shaped plant cell drawn in section: a stiff outer wall, a round nucleus in the centre and a large blue sac beside it. A tiny leaf in the corner shows that a leaf is made of many such cells. Label: cell."
   },
   {
    "term": "Pressure",
    "meaning": "A push spread over an area.",
    "example": "The whole living content of a cell presses on the lowest wall of the cell, which a few scientists think the cell senses.",
-   "art": "A cell with arrows pressing on its lower wall."
+   "art": "A cell drawn as a box with the sap-filled living content inside, many small arrows pressing down onto the lowest wall of the cell from above, and a question mark beside the wall for the sensor that may feel it. Label: pressure."
   },
   {
    "term": "Particle",
    "meaning": "A very small piece of something, too small to see.",
    "example": "Charged particles of potassium rush out of the cells in a touch-me-not's joint.",
-   "art": "A joint with tiny dots leaving the cells."
+   "art": "A joint at the base of a touch-me-not leaf with tiny charged potassium dots leaving the cells, shown as small dots rushing out, and the leaf folding. Label: particle."
   },
   {
    "term": "Time",
@@ -968,7 +990,7 @@
    "term": "Space",
    "meaning": "The wide region beyond the Earth's air where the planets and stars are. Science has no final definition of space either, only working definitions.",
    "example": "Lettuce has been grown on the International Space Station.",
-   "art": "The Earth with a bright space station above it."
+   "art": "The Earth drawn as a blue ball, with a bright space station above it, and a small lettuce plant growing inside the station. Label: space."
   }
  ],
  "experiments": [
@@ -1191,7 +1213,8 @@
      "parent": "What this test cannot tell us: it shows which colour guides bending, and nothing about what the plant experiences. We only tested moong, and our films are not pure colours. What else would you test? You could try other colours such as green, or other seedlings, or turn one box round in the middle of the test.",
      "think": "Leaves use red light to make food, but the shoot did not bend to red. Why might a plant need to sense a colour differently for different jobs?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Colour Window Test: which colour of light does a moong shoot bend towards?\": whole dry moong, 3 small cups or katoris, cotton wool or soft kitchen tissue, 3 cardboard boxes with lids, 1 sheet of red and 1 sheet of blue transparent film, piece of clear plastic from a bag, scissors and sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1380,7 +1403,8 @@
      "parent": "Growing responses: the lean to light, the stretch away from a neighbour, the root turning, the tendril and the root turning towards water. Quick movements: the touch-me-not fold and the dusk closing, which is a slower movement made by water in a joint. The wound signal is a chemical and electric message.",
      "think": "Which of these eight things do you think a plant senses that people never notice?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for acting out what plants sense: an open space about two metres wide drawn as a taped rectangle on the floor, and a chair or a wall beside it for the stick. Objects only, laid out neatly, easy to tell apart."
   },
   {
    "id": "a2",
@@ -1478,7 +1502,8 @@
      "parent": "Ask where the plant senses the light. In grass seedlings the sensing is at the tip, and the bending happens lower down. A messenger called auxin travels down from the tip.",
      "think": "If the lit side grew faster, which way would the shoot bend?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Why a shoot bends: a paper model of one side growing faster\": 2 strips of paper, sticky tape, ruler and a pencil, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1556,7 +1581,8 @@
      "parent": "A plant has no eyes or ears like ours. She has sensors for light, colour, gravity, touch and water spread through her body.",
      "think": "If each plant senses at least fifteen kinds of thing, how many do you think you sense in one day?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A sensing walk: ask each plant six questions\": notebook and a pencil, three plants near your home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1669,7 +1695,8 @@
      "parent": "If there is no bend after 5 days, leave the pot lying for a few more days, or try again with a younger plant. A plant senses gravity with heavy starch grains that sink inside certain cells. The cells there tell the stem which way to grow. Plants without starch still respond a little, slowly and weakly.",
      "think": "If you took the plant to the International Space Station, where things float, which way do you think the roots would grow?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lie down and get up: a potted plant lying sideways\": 2 young potted plants of the same kind with soft green stems, cloth and string, tray, pencil and paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1779,7 +1806,8 @@
     "Use a mirror and a torch so that a tiny tilt moves a spot of light across a room.",
     "Wrap a thread round a pencil so that a small pull turns the pencil and its pointer."
    ],
-   "your_turn": "Design your own device that magnifies a tiny movement. Predict how many times bigger it will make a 1 millimetre movement, test it three times, and write what you found."
+   "your_turn": "Design your own device that magnifies a tiny movement. Predict how many times bigger it will make a 1 millimetre movement, test it three times, and write what you found.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a movement bigger: build a magnifier for a tiny plant movement\": 30 centimetre ruler or a long stiff strip of card, pencil and an eraser, drinking straw and thread, 10 sheets of printer paper, tape, measuring ruler with millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

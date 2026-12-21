@@ -89,7 +89,8 @@
     "Young sunflower plants turn to face the Sun as it crosses the sky."
    ],
    "perspectives": [],
-   "art": "A moong shoot drawn large, lit from the left. The shady right side of the stem is drawn a little longer, so the shoot curves to the left."
+   "art": "A moong shoot drawn large, lit from the left. The shady right side of the stem is drawn a little longer, so the shoot curves to the left.",
+   "tier": "req"
   },
   {
    "concept": "Roots grow down, and shoots grow up",
@@ -103,7 +104,8 @@
     "A potted plant knocked onto their side slowly turns the shoot tips upwards again."
    ],
    "perspectives": [],
-   "art": "A root tip drawn as a row of cells, with tiny grains resting at the bottom of each cell, and an arrow pointing down."
+   "art": "A root tip drawn as a row of cells, with tiny grains resting at the bottom of each cell, and an arrow pointing down.",
+   "tier": "req"
   },
   {
    "concept": "How a touch-me-not folds their leaves",
@@ -117,7 +119,8 @@
     "After dark, the leaves are folded even when nobody has touched them."
    ],
    "perspectives": [],
-   "art": "Two drawings side by side of a leaflet base: firm and full of water with the leaflet open, then soft on one side with the leaflet folded."
+   "art": "Two drawings side by side of a leaflet base: firm and full of water with the leaflet open, then soft on one side with the leaflet folded.",
+   "tier": "rec"
   },
   {
    "concept": "Why does a touch-me-not fold?",
@@ -139,7 +142,8 @@
      "explanation": "Folding also protects the leaves from damage by heavy rain, strong wind or cold nights."
     }
    ],
-   "art": "A goat sniffing at a touch-me-not whose leaves have just folded, showing the small prickles on the stem."
+   "art": "A goat sniffing at a touch-me-not plant whose leaves have just folded, with small prickles drawn on the stem. A small arrow points from the goat to the folded leaves. Labels: touch-me-not, prickles. Bright and simple.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants feel and remember?",
@@ -161,7 +165,8 @@
      "explanation": "Plants sense and respond, but this happens automatically, by chemicals and water moving. They do not use the words 'feel' or 'remember' for plants."
     }
    ],
-   "art": "A touch-me-not plant in a pot beside a small notebook drawing of a wavy line, the electrical signal J.C. Bose recorded."
+   "art": "A touch-me-not plant in a pot beside a small notebook drawing of a wavy line, the electrical signal J.C. Bose recorded.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -293,12 +298,12 @@
    "The touch-me-not folds fast and the moong turns slowly. How are they the same?"
   ],
   "art": [
-   "Nila lifting an upside-down steel vessel to find twelve pale, straight moong shoots in a katori.",
-   "Siddharth pointing at the shoots all leaning towards a bright kitchen window.",
-   "Nila sticking a red bindi on the side of the katori, then turning it round.",
+   "PERSON: A girl lifting an upside-down steel vessel off a katori to find twelve pale, straight moong shoots standing in the soil, with an older woman beside her at a kitchen counter. Simple scene, no detailed faces.",
+   "PERSON: A boy pointing at a katori on a kitchen counter where twelve pale green moong shoots all lean towards a bright window, with a girl at his side. Simple scene, no detailed faces.",
+   "PERSON: A girl pressing a red bindi on the side of a katori of moong shoots that faces the window glass, then turning it halfway round so the bindi faces the room. Simple scene, no detailed face.",
    "Close-up of the shoots bent into wiggly S shapes, their tips pointing at the window.",
-   "Siddharth touching the tip of a touch-me-not leaf on an empty plot, while Nila and Ammamma watch.",
-   "The three of them sitting on a low wall by a bus stop, waiting for the leaflets to open."
+   "PERSON: A boy touching the tip of a touch-me-not leaf very gently with one finger on an empty plot, while a girl and an older woman watch from beside him. The leaflets are folding in pairs. Simple scene.",
+   "PERSON: Three people, a boy, a girl and an older woman, sitting on a low wall by a bus stop, with a small touch-me-not plant at their feet waiting for its leaflets to open. Simple scene, no detailed faces."
   ]
  },
  "experiments": [
@@ -541,7 +546,8 @@
       "why": "Nothing else changed, only the side facing the light. The shoots turned back to the light by themselves, by growing."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Window Test: will moong shoots turn back to the light?\": whole green moong from the kitchen, small cup or katori, soil from a potted plant, steel vessel, bindi, water and a spoon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -686,7 +692,8 @@
       "why": "Roots grow in the direction gravity pulls. A root pointing up curves round until the tip points down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Root Box: which way will four roots grow?\": moong sprouts with roots about 1, clear plastic box with a lid, kitchen paper, water, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -758,7 +765,8 @@
      "kid": "Make a guess, and tell your grown-up why.",
      "think": "Did the leaves grow that way, or did they turn?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Watch: which way do the leaves face?\": potted plant that has stood by a window or on a balcony, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -876,7 +884,8 @@
      "kid": "Look at the plant by torchlight. Don't touch it.",
      "parent": "A touch-me-not folds their leaves every night and opens them in the morning. If the plant grows outside on a plot, go only with a grown-up, or skip this step and look early in the morning instead."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Touch-Me-Not Tests: what makes them fold? (if you can get a touch-me-not)\": touch-me-not plant in a pot, feather or a thin strip of paper, spoon of water, clock or a phone, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -963,7 +972,8 @@
       "why": "Young sunflower plants turn from east to west and back at night. Once the big flower opens, most sunflowers stop turning and face east."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Young Sunflower: follow the torch\": torch or a phone light, room you can make fairly dark, paper with E written on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1020,7 +1030,8 @@
      "kid": "Listen. Then say how your ears know which way is down.",
      "parent": "The crystals sit in a small part of the inner ear. The grains in a root tip are made of starch. Both sense the pull of gravity."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Is Down? Find it with your eyes shut\": bed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1142,7 +1153,11 @@
       },
       {
        "f": "Night time.",
-       "b": "Touch-me-not: fold your arms and keep still."
+       "b": "Touch-me-not: fold your arms and keep still.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is morning, and nobody has touched you for a while.",
@@ -1150,7 +1165,11 @@
       },
       {
        "f": "The Sun rises in the east.",
-       "b": "Young sunflower: turn your face to the east wall."
+       "b": "Young sunflower: turn your face to the east wall.",
+       "img": {
+        "src": "media/cards/plant-senses-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1299,7 +1318,8 @@
       "why": "The plant senses where the light comes from and slowly turns the leaves to face it, by growing. That way each leaf catches more light to make food."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: a potted plant on a windowsill with a red bindi stuck on its pot on the window side, a phone beside it, a sheet of paper with a table of days and a pencil. Window light from the left. Each item clear."
   }
  ],
  "challenges": [
@@ -1391,7 +1411,8 @@
       "why": "A shoot bends when one side gets less light. With light from straight above, both sides get the same light, so the shoot grows straight up."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: a cup of young moong shoots, a sheet of white paper, kitchen foil, a steel plate, a small cardboard box with a window cut in it, a roll of sticky tape and scissors. Each item easy to tell apart."
   }
  ],
  "worksheets": [

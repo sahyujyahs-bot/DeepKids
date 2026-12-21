@@ -133,7 +133,7 @@
    "term": "Kiln",
    "meaning": "A kiln is a very hot oven for baking clay pots, bricks and tiles until they are hard.",
    "example": "A potter bakes diyas and matkas in a kiln, so they do not turn to mud in water.",
-   "art": "A brick kiln with a glow at the bottom and a row of clay diyas stacked inside."
+   "art": "Cutaway of a brick kiln: a dome of red bricks with the front opened to show rows of round clay diyas stacked on shelves inside. At the bottom, a bright orange fire glows. A short chimney on top. Label: Kiln."
   },
   {
    "term": "Assembly point",
@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A log burning in a small fire, with arrows showing oxygen going in and carbon dioxide, water vapour, heat and light coming out, and a small heap of ash below.",
-   "context": "This card says what fire is: a fast change in which a fuel joins with oxygen."
+   "context": "This card says what fire is: a fast change in which a fuel joins with oxygen.",
+   "tier": "req"
   },
   {
    "concept": "The fire triangle: fuel, oxygen and heat",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A big triangle drawn on a notebook page, with a candle for fuel on one side, wavy lines of air for oxygen on another, and a red heat sign on the third.",
-   "context": "This card is about the three things every fire needs at the same time."
+   "context": "This card is about the three things every fire needs at the same time.",
+   "tier": "req"
   },
   {
    "concept": "A flame burns gas",
@@ -184,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a candle: a pool of melted wax around the wick, arrows showing wax climbing the wick, and the wax turning into a faint gas just below the flame.",
-   "context": "In The Jumping Flame, a flame ran down the white smoke of a blown-out candle to the wick. This card explains what was burning."
+   "context": "In The Jumping Flame, a flame ran down the white smoke of a blown-out candle to the wick. This card explains what was burning.",
+   "tier": "req"
   },
   {
    "concept": "Why a flame keeps going on its own",
@@ -198,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A circle of arrows around a candle flame: heat goes down to melt the wax, melted wax goes up the wick, wax turns to gas, the gas burns and makes heat.",
-   "context": "This card explains why a candle needs a match only once."
+   "context": "This card explains why a candle needs a match only once.",
+   "tier": "req"
   },
   {
    "concept": "How to put a fire out",
@@ -212,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "Three small pictures side by side: a tap of water over burning paper, a lid on a kadai, and a hand turning off a gas regulator, each labelled heat, oxygen or fuel.",
-   "context": "This card shows how each way of putting out a fire works."
+   "context": "This card shows how each way of putting out a fire works.",
+   "tier": "req"
   },
   {
    "concept": "Flame colours",
@@ -226,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "A yellow candle flame next to a blue gas stove ring, with a magnified circle showing tiny glowing soot specks in the candle flame.",
-   "context": "This card explains why a candle flame is yellow but a gas stove flame is blue."
+   "context": "This card explains why a candle flame is yellow but a gas stove flame is blue.",
+   "tier": "opt"
   },
   {
    "concept": "How a safety match lights",
@@ -240,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A close-up of a matchstick being struck on the brown strip of a matchbox, a tiny flash at the head.",
-   "context": "This card explains how a match gets its first heat."
+   "context": "This card explains how a match gets its first heat.",
+   "tier": "opt"
   },
   {
    "concept": "How people learned to use fire",
@@ -267,7 +274,8 @@
     }
    ],
    "art": "Early people sitting round a small fire at the mouth of a cave at night, one carrying a glowing ember on a piece of bark.",
-   "context": "This card is about how people first used fire, and what scientists still argue about."
+   "context": "This card is about how people first used fire, and what scientists still argue about.",
+   "tier": "rec"
   },
   {
    "concept": "Did cooking change our bodies?",
@@ -290,7 +298,8 @@
     }
    ],
    "art": "A boiled potato squashed under a spoon next to a hard raw potato, and a chimpanzee chewing a leaf.",
-   "context": "This card is about a debate: did learning to cook change how human bodies grew?"
+   "context": "This card is about a debate: did learning to cook change how human bodies grew?",
+   "tier": "opt"
   },
   {
    "concept": "Davy's lamp: cooling stops a flame",
@@ -304,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "An old brass miner's lamp with a small flame inside a tall cylinder of fine wire mesh, and a blue tint around the flame.",
-   "context": "This card explains how a metal mesh can stop a flame, and how Davy used it."
+   "context": "This card explains how a metal mesh can stop a flame, and how Davy used it.",
+   "tier": "rec"
   },
   {
    "concept": "Fire safety at home",
@@ -318,7 +328,8 @@
    ],
    "perspectives": [],
    "art": "A safe kitchen: a grown-up cooking with her davani tied back, the matchbox on a high shelf, a pooja lamp on a steel plate far from a curtain, and 101 written on a note on the fridge.",
-   "context": "This card gives the fire safety rules for a home, and the reason behind each one."
+   "context": "This card gives the fire safety rules for a home, and the reason behind each one.",
+   "tier": "rec"
   },
   {
    "concept": "Getting out in a fire: the fire drill",
@@ -331,7 +342,8 @@
     "A family picks the gate of the building, or the neem tree across the road, as their meeting place."
    ],
    "perspectives": [],
-   "art": "A class of children walking in a line out of a school door while a teacher counts them in the playground, one child at the back crawling low under a thin grey cloud."
+   "art": "A class of children walking in a line out of a school door while a teacher counts them in the playground, one child at the back crawling low under a thin grey cloud.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe in any practical work",
@@ -345,7 +357,11 @@
     "After a candle test: blow out the flame, wipe the wax, put the matches back with a grown-up."
    ],
    "perspectives": [],
-   "art": "A neat table with a candle on a steel plate, a bowl of water, a pair of scissors with the handle turned towards a child, and a girl with her hair tied back."
+   "art": "A neat table with a candle on a steel plate, a bowl of water, a pair of scissors with the handle turned towards a child, and a girl with her hair tied back.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   }
  ],
  "agreed": [
@@ -492,10 +508,10 @@
   ],
   "art": [
    "A balcony in Madurai at dusk, a girl in a pavadai with her davani tucked in, a small boy with a bowl of cotton wicks, and a grandmother pouring oil into clay lamps.",
-   "A dry cotton wick in an empty clay lamp, burnt black and curled, with a thin line of smoke.",
+   "One small clay lamp with no oil in it, a dry cotton wick lying curled and burnt black on its rim, and a thin line of grey smoke rising. A matchbox and a spent match lie beside it on a wooden floor.",
    "A clay lamp full of oil with a tall, still yellow flame, and two children watching it from a safe distance.",
    "A mother pressing a big steel plate over a small fire on a sheet of newspaper, a grandmother holding a boy's arm with a mug of water in it.",
-   "A long row of lit clay lamps along a balcony wall at night, with the street below full of tiny flames."
+   "Night on a balcony: a long row of lit clay lamps along the top of a wall, each with a small flame. Far below, the street is dotted with many tiny flames in the dark. Warm gold light against deep blue sky."
   ]
  },
  "games": [
@@ -976,7 +992,8 @@
      "art": "A candle just blown out, a ribbon of white smoke, and a match held in the smoke at the 5 cm line, a small flame running down the smoke to the wick.",
      "caption": "3. Blow it out. Hold a match in the smoke. Watch the flame jump down."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Jumping Flame: what really burns in a candle?\": plain white candles, box of matches, steel plate, steel tumbler and a strip of card about 12 cm long, bowl of water, cello tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1089,7 +1106,8 @@
      "art": "A steel slotted spoon held over a candle flame, with little tongues of flame poking up through its holes.",
      "caption": "2. Try a spoon with big holes. Does the flame come through?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tea Strainer Test: can a metal mesh stop a flame?\": plain white candle on a steel plate, box of matches, old all-steel tea strainer with fine mesh. It will get black with soot, steel slotted spoon or jhara with holes about half a centimetre wide, folded cotton cloth, bowl of water nearby. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1234,7 +1252,8 @@
      "art": "The dry wick burnt to a black thread with smoke rising, and the oiled wick still burning with a steady yellow flame, a phone stopwatch beside them.",
      "caption": "2. Light both. Time how long each one burns."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dry Wick or Oiled Wick? How long does each one burn?\": two small clay or steel diyas of the same size, two cotton wicks of the same kind, cooking oil or lamp oil, box of matches, steel plate, phone stopwatch or a clock with a seconds hand, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1313,7 +1332,8 @@
      "art": "A child's drawing of a candle flame with a blue base, a yellow middle and a dark wick, and 'I wonder…' written at the top.",
      "caption": "2. Tell it or draw it, and write what you wonder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch a Flame: what do you notice?\": plain white candle on a steel plate, box of matches, notebook and coloured pencils, bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1397,7 +1417,8 @@
      "art": "A child sticking a note on a fridge door with 101 and 112 written on it in big numbers.",
      "caption": "2. Write the numbers and find two ways out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Home Fire Safety Walk\": notebook and pencil, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1457,7 +1478,8 @@
      "art": "A child crawling on hands and knees towards a door, with a grey shading of pretend smoke near the ceiling.",
      "caption": "2. Crawl low under the smoke to the door."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stop, Drop and Roll, and Crawl Low\": mat. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1526,7 +1548,8 @@
      "art": "A tube of toothpaste, a block of butter and an ice cube, each with a red cross over it.",
      "caption": "2. Never toothpaste, butter or ice."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool It for 20 Minutes: first aid for a small burn\": sink or a bucket of tap water and a steel mug, clock or phone timer, clean cotton cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1595,7 +1618,8 @@
      "art": "Two hands spinning a wooden stick upright on a flat board, with a wisp of smoke at the tip.",
      "caption": "2. Early people made fire by spinning a stick."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Heat by Rubbing\": your own two hands, rubber eraser and a sheet of paper, wooden ruler and a woollen or jute cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1659,7 +1683,8 @@
      "art": "Cards showing a lid on a kadai, a gas regulator and water on paper, each placed next to a side of the triangle.",
      "caption": "2. Put each card by the side it takes away."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Side of the Triangle? Sort the fire stoppers\": sheet of paper with a big fire triangle drawn on it: fuel, 9 paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1737,7 +1762,8 @@
      "art": "A family walking calmly out of a building gate to a tree, one person holding a phone timer.",
      "caption": "2. Day 2: practise it and time it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Family Fire Plan\": large sheet of paper or chart paper, sketch pens or crayons, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1817,7 +1843,8 @@
      "art": "A child timing a diya flame with a phone in front of a table fan on low.",
      "caption": "2. Test it in front of the fan."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Windproof Diya\": clay or steel diya with oil and a wick, steel plate, empty glass jar, table fan, box of matches, bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1894,7 +1921,8 @@
      "art": "A finished poster with five fire safety rules for Deepavali and a small fire triangle drawn in the corner.",
      "caption": "2. Write the rules and the reasons."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plan a Fire-Safe Deepavali\": chart paper, sketch pens, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2105,7 +2133,8 @@
    ],
    "a": 0,
    "why": "Hot water can scald, so go slowly, keep your hands free for the cup, and let a grown-up pour. Running and carrying two things are how spills happen.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 13
   }
  ],
  "worksheets": [

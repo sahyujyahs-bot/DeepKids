@@ -59,7 +59,8 @@
    ],
    "perspectives": [],
    "context": "This card shows the parts of your ear and what each part does.",
-   "art": "A friendly drawing of a child's head from the side, with labels on the ear flap and the ear hole, and a round zoom picture showing the tunnel and the eardrum at its end."
+   "art": "A friendly drawing of a child's head from the side, with labels on the ear flap and the ear hole, and a round zoom picture showing the tunnel and the eardrum at its end.",
+   "tier": "req"
   },
   {
    "concept": "Sounds get softer as they travel further",
@@ -73,7 +74,8 @@
    ],
    "perspectives": [],
    "context": "This card says why far sounds are soft.",
-   "art": "A woman walking down a street with a basket of jasmine on her head, calling out, and curved lines around her that are big and bold near a child at the gate and small and faint at the far end of the street."
+   "art": "A woman walking down a street with a basket of jasmine on her head, calling out, and curved lines around her that are big and bold near a child at the gate and small and faint at the far end of the street.",
+   "tier": "req"
   },
   {
    "concept": "How you tell if a sound is near or far",
@@ -87,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card explains what you found in the Near or Far test, where you guessed with your eyes shut.",
-   "art": "A girl with covered eyes on a chair, with two small pictures: a grown-up close behind her making a tiny tink on a tumbler, and a grown-up far away by the door making a big ting."
+   "art": "A girl with covered eyes on a chair, with two small pictures: a grown-up close behind her making a tiny tink on a tumbler, and a grown-up far away by the door making a big ting.",
+   "tier": "rec"
   },
   {
    "concept": "Every animal hears in their own way",
@@ -109,7 +112,8 @@
     }
    ],
    "context": "This card is about how other living beings hear. Scientists still argue about whether plants hear.",
-   "art": "Four small scenes: an elephant with ears spread wide, a cricket with a tiny ear circle on her front leg, a green frog with a round eardrum behind the eye, and a yellow evening primrose flower with a bee buzzing near."
+   "art": "Four small scenes: an elephant with ears spread wide, a cricket with a tiny ear circle on her front leg, a green frog with a round eardrum behind the eye, and a yellow evening primrose flower with a bee buzzing near.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -219,7 +223,7 @@
    "A girl and her grandmother sitting on the floor of a dark balcony in a Hyderabad flat, eyes closed, with a koel in a neem tree beside the balcony.",
    "A small boy creeping up behind the girl on the balcony, whispering, while the grandmother watches and smiles.",
    "The girl opening her eyes in surprise to find her little brother giggling right behind her.",
-   "Rain falling on a balcony rail at night, with a flash of lightning far away over the city."
+   "Rain falling on a balcony rail at night, with a flash of lightning far away over the lit city and dark clouds above, and wet drops splashing on the rail."
   ]
  },
  "games": [
@@ -253,15 +257,27 @@
       },
       {
        "f": "Thunder in a storm",
-       "b": "Far. Thunder is made high in the clouds. It is so loud you hear it from far away."
+       "b": "Far. Thunder is made high in the clouds. It is so loud you hear it from far away.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The fan above your bed",
-       "b": "Near. It is right above you."
+       "b": "Near. It is right above you.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aeroplane in the sky",
-       "b": "Far. Aeroplanes fly very high, but they are very loud."
+       "b": "Far. Aeroplanes fly very high, but they are very loud.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone stirring a pot in the kitchen of the next flat",
@@ -269,7 +285,11 @@
       },
       {
        "f": "A train horn at night",
-       "b": "Far. Train horns are loud, so you hear them from far away."
+       "b": "Far. Train horns are loud, so you hear them from far away.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A friend whispering a secret",
@@ -285,7 +305,11 @@
       },
       {
        "f": "The doorbell of your own flat",
-       "b": "Middle. At your front door."
+       "b": "Middle. At your front door.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drum band in a festival procession in the street",
@@ -297,11 +321,19 @@
       },
       {
        "f": "A ticking clock on your table",
-       "b": "Near. A tick is soft, so you hear it only close by."
+       "b": "Near. A tick is soft, so you hear it only close by.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker whistle next door",
-       "b": "Middle. In the next flat."
+       "b": "Middle. In the next flat.",
+       "img": {
+        "src": "media/cards/hearing-L1-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ship's horn at the harbour, heard from a beach far away",
@@ -665,7 +697,8 @@
      },
      "think": "A loud sound can be far, and a soft sound can be near. So what else could help you tell where a sound is? Think about the echo in the room, and how loud you already know that sound usually is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Near or Far? Can your ears tell with your eyes shut?\": steel tumbler, steel spoon, chair, dupatta or soft cloth, 6 small paper chits, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -736,7 +769,8 @@
      "say": "Which side does each sound go on, near or far?",
      "kid": "Tell your grown-up which side each sound goes on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Listening Window: near sounds and far sounds\": window or a balcony, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -818,7 +852,8 @@
       "why": "Covering your ears blocks some of a very loud sound. Never put anything inside your ear, and stay away from very loud speakers."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look at Your Ears: flaps, folds, covering and cupping\": mirror, phone playing soft music. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -893,7 +928,8 @@
       "why": "The closer you are to a sound, the more of it reaches your ears. So the song gets louder as you come closer."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Hidden Song: louder means closer\": phone that can play a song. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -969,7 +1005,8 @@
      "say": "A frog's eardrum is a round circle on the outside, just behind the eye. Your eardrum is hidden deep inside, at the end of your ear hole. Can you point to where each one is?",
      "kid": "Sit still like a frog. Point to where a frog's eardrum is."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Move Like a Listener: elephants, crickets and frogs\": clear space on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1051,7 +1088,8 @@
       "why": "An aeroplane is far up in the sky. It is loud, so you hear it, but it belongs with the far sounds."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Sound Map: near and far sounds over three days\": big sheet of paper or newspaper, crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1142,7 +1180,8 @@
       "why": "A sound gets softer as it travels. If you walk closer, your normal voice has less far to go, so it is loud enough."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Call Everyone for Dinner Without Shouting\": small bell, torch, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

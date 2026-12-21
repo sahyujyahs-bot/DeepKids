@@ -1,0 +1,253 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Crust",
+     "meaning": "The thin outer skin of rock on top of the Earth.",
+     "example": "The crust under the sea is thinner than the crust under the Himalaya.",
+     "art": "A simple labelled drawing of this scene: the crust under the sea is thinner than the crust under the Himalaya."
+    },
+    {
+     "term": "Mantle",
+     "meaning": "The thick layer of hot, slowly flowing rock under the crust.",
+     "example": "The mantle is about 2,900 kilometres thick.",
+     "art": "A simple labelled drawing of this scene: the mantle is about 2,900 kilometres thick."
+    },
+    {
+     "term": "Core",
+     "meaning": "The centre of the Earth, made mostly of iron, with a liquid outer part and a solid inner part.",
+     "example": "The churning iron of the core gives the Earth its magnetic field.",
+     "art": "A simple labelled drawing of this scene: the churning iron of the core gives the Earth its magnetic field."
+    },
+    {
+     "term": "Outer core",
+     "meaning": "The liquid layer of iron around the middle of the Earth, which starts about 2,900 kilometres down.",
+     "example": "S waves from an earthquake cannot cross the outer core.",
+     "art": "A simple labelled drawing of this scene: S waves from an earthquake cannot cross the outer core."
+    },
+    {
+     "term": "Inner core",
+     "meaning": "The solid ball of iron at the very centre of the Earth.",
+     "example": "Inge Lehmann found the inner core in 1936 from faint P waves.",
+     "art": "A simple labelled drawing of this scene: Inge Lehmann found the inner core in 1936 from faint P waves."
+    },
+    {
+     "term": "Earthquake",
+     "meaning": "A shaking of the ground when rock that was stuck slips all at once.",
+     "example": "Most earthquakes happen along the edges of plates.",
+     "art": "A simple labelled drawing of this scene: most earthquakes happen along the edges of plates."
+    },
+    {
+     "term": "Seismograph",
+     "meaning": "An instrument that records the shaking when earthquake waves arrive.",
+     "example": "India's National Centre for Seismology keeps more than a hundred seismographs.",
+     "art": "A simple labelled drawing of this scene: India's National Centre for Seismology keeps more than a hundred seismographs."
+    },
+    {
+     "term": "P wave",
+     "meaning": "An earthquake wave that pushes and pulls the rock, and passes through solid and liquid.",
+     "example": "P waves cross the liquid outer core.",
+     "art": "A simple labelled drawing of this scene: P waves cross the liquid outer core."
+    },
+    {
+     "term": "S wave",
+     "meaning": "An earthquake wave that shakes the rock sideways, and passes only through solid.",
+     "example": "No S waves reach the far side of the Earth, because the outer core is liquid.",
+     "art": "A simple labelled drawing of this scene: No S waves reach the far side of the Earth, because the outer core is liquid."
+    },
+    {
+     "term": "Plate",
+     "meaning": "A huge slab of the Earth's stiff outer shell, carrying continents and sea floor together.",
+     "example": "India's plate holds India and part of the Indian Ocean floor.",
+     "art": "A simple labelled drawing of this scene: india's plate holds India and part of the Indian Ocean floor."
+    },
+    {
+     "term": "Plate tectonics",
+     "meaning": "The idea that the Earth's outer shell is broken into plates that move slowly over softer rock beneath.",
+     "example": "It explains mountains, trenches, volcanoes and most earthquakes.",
+     "art": "A simple labelled drawing of this scene: it explains mountains, trenches, volcanoes and most earthquakes."
+    },
+    {
+     "term": "Fault",
+     "meaning": "A crack in the ground along which rock on one side can move past rock on the other.",
+     "example": "A road built across a fault can be bent a few centimetres each year.",
+     "art": "A simple labelled drawing of this scene: a road built across a fault can be bent a few centimetres each year."
+    },
+    {
+     "term": "Mid-ocean ridge",
+     "meaning": "An underwater mountain chain where two plates move apart and new rock rises to fill the gap.",
+     "example": "The ridge down the middle of the Atlantic is about 16,000 kilometres long.",
+     "art": "A simple labelled drawing of this scene: the ridge down the middle of the Atlantic is about 16,000 kilometres long."
+    },
+    {
+     "term": "Sea-floor spreading",
+     "meaning": "New sea floor forming at a ridge and moving away on both sides.",
+     "example": "The Atlantic grows wider by 2 to 3 centimetres a year.",
+     "art": "A simple labelled drawing of this scene: the Atlantic grows wider by 2 to 3 centimetres a year."
+    },
+    {
+     "term": "Magnetic field",
+     "meaning": "The invisible push and pull around a magnet, which the Earth has too because of the moving iron in its core.",
+     "example": "A compass needle turns to line up with it.",
+     "art": "A simple labelled drawing of this scene: a compass needle turns to line up with it."
+    },
+    {
+     "term": "Mineral",
+     "meaning": "A natural solid with a fixed makeup, found in rocks.",
+     "example": "Tiny grains of an iron mineral in lava line up with the magnetic field.",
+     "art": "A simple labelled drawing of this scene: tiny grains of an iron mineral in lava line up with the magnetic field."
+    },
+    {
+     "term": "Magnetic reversal",
+     "meaning": "A time when the Earth's magnetic field flips, so that a compass would point south.",
+     "example": "The last reversal came before our own species lived, so a compass then would have pointed south.",
+     "art": "A simple labelled drawing of this scene: the last reversal came before our own species lived, so a compass then would have pointed south."
+    },
+    {
+     "term": "Magnetic stripes",
+     "meaning": "Stripes of sea-floor rock whose frozen magnetic direction points one way and then the other.",
+     "example": "They are the same on both sides of a ridge, like a mirror.",
+     "art": "A simple labelled drawing of this scene: they are the same on both sides of a ridge, like a mirror."
+    },
+    {
+     "term": "Subduction",
+     "meaning": "When one plate bends and sinks under another.",
+     "example": "Along the coast of Sumatra and the Andaman Islands, sea floor sinks under a neighbour.",
+     "art": "A simple labelled drawing of this scene: along the coast of Sumatra and the Andaman Islands, sea floor sinks under a neighbour."
+    },
+    {
+     "term": "Trench",
+     "meaning": "A very deep valley in the sea floor, where one plate bends down and slides under another.",
+     "example": "The Mariana Trench is the deepest place in the ocean.",
+     "art": "A simple labelled drawing of this scene: the Mariana Trench is the deepest place in the ocean."
+    },
+    {
+     "term": "Tsunami",
+     "meaning": "A set of huge sea waves, usually started by an earthquake under the sea.",
+     "example": "In December 2004 CE a tsunami crossed the Indian Ocean and reached Tamil Nadu.",
+     "art": "A simple labelled drawing of this scene: in December 2004 CE a tsunami crossed the Indian Ocean and reached Tamil Nadu."
+    },
+    {
+     "term": "Seismic tomography",
+     "meaning": "A way of using earthquake waves from many earthquakes to make a picture of the inside of the Earth.",
+     "example": "It works like a CT scan of the body.",
+     "art": "A simple labelled drawing of this scene: it works like a CT scan of the body."
+    },
+    {
+     "term": "Transform fault",
+     "meaning": "A long crack where two plates slide past each other sideways.",
+     "example": "The San Andreas Fault in California is one.",
+     "art": "A simple labelled drawing of this scene: the San Andreas Fault in California is one."
+    },
+    {
+     "term": "Convection",
+     "meaning": "The slow circling of heated rock or liquid, with hot rock rising and cooler rock sinking.",
+     "example": "Sambar circles in a pot over a flame in the same way.",
+     "art": "A simple labelled drawing of this scene: Sambar circles in a pot over a flame in the same way."
+    },
+    {
+     "term": "Fossil",
+     "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+     "example": "A spiral ammonite shell found high in Spiti is a fossil.",
+     "art": "A simple labelled drawing of this scene: a spiral ammonite shell found high in Spiti is a fossil."
+    },
+    {
+     "term": "Ammonite",
+     "meaning": "A sea animal of long ago, related to the squid and octopus, who lived in a spiral shell.",
+     "example": "Ammonite fossils are found in the rocks of Spiti, which was once under the sea.",
+     "art": "A simple labelled drawing of this scene: ammonite fossils are found in the rocks of Spiti, which was once under the sea."
+    },
+    {
+     "term": "Gondwana",
+     "meaning": "A great southern land that held South America, Africa, India, Australia and Antarctica together.",
+     "example": "Matching fossils on all five lands are a clue that they were once joined.",
+     "art": "A simple labelled drawing of this scene: matching fossils on all five lands are a clue that they were once joined."
+    },
+    {
+     "term": "Pangaea",
+     "meaning": "The supercontinent that held almost all the land about 300 million years ago.",
+     "example": "Gondwana was its southern half.",
+     "art": "A simple labelled drawing of this scene: gondwana was its southern half."
+    },
+    {
+     "term": "Supercontinent",
+     "meaning": "A huge landmass made of almost all the continents.",
+     "example": "Pangaea was one.",
+     "art": "A simple labelled drawing of this scene: pangaea was one."
+    },
+    {
+     "term": "Latitude",
+     "meaning": "How far north or south of the Equator a place is.",
+     "example": "Kanyakumari has a lower latitude than Kashmir.",
+     "art": "A simple labelled drawing of this scene: Kanyakumari has a lower latitude than Kashmir."
+    },
+    {
+     "term": "Palaeomagnetism",
+     "meaning": "The study of the magnetic direction frozen into old rock, which shows the latitude where the rock formed.",
+     "example": "A rock from India can show it once cooled far south of the Equator.",
+     "art": "A simple labelled drawing of this scene: a rock from India can show it once cooled far south of the Equator."
+    },
+    {
+     "term": "Hotspot",
+     "meaning": "A place where hot rock keeps rising from the mantle, so that a plate moving over it leaves a line of volcanoes.",
+     "example": "The Hawaiian Islands are a line made this way.",
+     "art": "A simple labelled drawing of this scene: the Hawaiian Islands are a line made this way."
+    },
+    {
+     "term": "Mantle plume",
+     "meaning": "A narrow column of hot rock that some scientists think rises from near the core to feed a hotspot.",
+     "example": "Whether plumes really exist under every hotspot is debated.",
+     "art": "A simple labelled drawing of this scene: whether plumes really exist under every hotspot is debated."
+    },
+    {
+     "term": "Kimberlite",
+     "meaning": "A rock from deep in the Earth that rises fast in narrow pipes and can carry diamonds up.",
+     "example": "For many centuries almost all the world's diamonds came from India.",
+     "art": "A simple labelled drawing of this scene: For many centuries almost all the world's diamonds came from India."
+    },
+    {
+     "term": "Xenolith",
+     "meaning": "A piece of deep rock carried up to the surface inside a volcano's eruption.",
+     "example": "A xenolith lets people hold a piece of the deep Earth.",
+     "art": "A simple labelled drawing of this scene: a xenolith lets people hold a piece of the deep Earth."
+    },
+    {
+     "term": "Ophiolite",
+     "meaning": "A slice of old sea floor that has been pushed up on to land.",
+     "example": "A line of ophiolites in Ladakh marks where the sea between India and Asia closed.",
+     "art": "A simple labelled drawing of this scene: a line of ophiolites in Ladakh marks where the sea between India and Asia closed."
+    },
+    {
+     "term": "Pressure",
+     "meaning": "How hard something pushes on each patch of a surface.",
+     "example": "Deep in the Earth the pressure is millions of times the pressure of the air.",
+     "art": "A simple labelled drawing of this scene: deep in the Earth the pressure is millions of times the pressure of the air."
+    },
+    {
+     "term": "Diamond-anvil cell",
+     "meaning": "A tool that squeezes a tiny speck of rock between the tips of two diamonds, to copy the pressure and heat deep inside the Earth.",
+     "example": "A laser heats the speck through the clear diamond.",
+     "art": "A simple labelled drawing of this scene: a laser heats the speck through the clear diamond."
+    },
+    {
+     "term": "Zircon",
+     "meaning": "A tiny crystal that can be dated, because uranium inside it slowly changes into lead at a known pace.",
+     "example": "Old zircon crystals are used to ask when the plates began to move.",
+     "art": "A simple labelled drawing of this scene: Old zircon crystals are used to ask when the plates began to move."
+    },
+    {
+     "term": "Volcano",
+     "meaning": "A place where melted rock, gas and ash come out of the Earth.",
+     "example": "Barren Island in the Andaman Sea is a volcano.",
+     "art": "A simple labelled drawing of this scene: barren Island in the Andaman Sea is a volcano."
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

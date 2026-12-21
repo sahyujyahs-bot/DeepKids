@@ -1,0 +1,17 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "Computer play of 40,000 games for each number of players gives the wins below. The team played each card to bring the marker as near to 50 as it could. With 2 players the team wins about 67 of every hundred games. With 3 players it wins about 90, and with 4 about 97. With the harder rule, losing at the second blackout, the wins fall to about 59, 83 and 91. Your games will differ."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "An induction cooktop makes a quickly changing field under its glass, and the metal base of a steel pot heats by eddy currents. A grown-up uses it, because it runs on the wall socket."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

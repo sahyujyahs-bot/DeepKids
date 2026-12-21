@@ -150,7 +150,8 @@
     "A moong sprout grown in a dark cupboard is pale yellow. Most plants make chlorophyll only after they sense light."
    ],
    "perspectives": [],
-   "art": "A green leaf with a zoom-in circle showing leaf cells, and a second zoom-in showing green chloroplasts inside one cell."
+   "art": "A green leaf with a zoom-in circle showing leaf cells, and a second zoom-in showing green chloroplasts inside one cell.",
+   "tier": "req"
   },
   {
    "concept": "What happens when chlorophyll catches light",
@@ -163,7 +164,8 @@
     "The oxygen you are breathing now was left over when chlorophyll took electrons from water."
    ],
    "perspectives": [],
-   "art": "Two drawings side by side: in a leaf, energy hopping along a row of green molecules to a centre, and in a jar, one green molecule giving off a red glow."
+   "art": "Two drawings side by side: in a leaf, energy hopping along a row of green molecules to a centre, and in a jar, one green molecule giving off a red glow.",
+   "tier": "req"
   },
   {
    "concept": "Chlorophyll catches the light, but it does not build the sugar",
@@ -176,7 +178,8 @@
     "A leaf kept in bright light in a sealed bag with no carbon dioxide makes no starch, even though the chlorophyll is working."
    ],
    "perspectives": [],
-   "art": "A cut-open chloroplast showing stacks of thin green skins catching light, and the watery space around them where small sugar shapes are being put together."
+   "art": "A cut-open chloroplast showing stacks of thin green skins catching light, and the watery space around them where small sugar shapes are being put together.",
+   "tier": "req"
   },
   {
    "concept": "Where the energy is kept",
@@ -189,7 +192,8 @@
     "A sealed tin of sugar keeps its energy for years, because the sugar and the oxygen are not reacting."
    ],
    "perspectives": [],
-   "art": "A simple hill drawing: carbon dioxide and water at the bottom, an arrow of sunlight pushing them up to sugar and oxygen at the top, and a second arrow rolling back down labelled energy out."
+   "art": "A simple hill drawing: carbon dioxide and water at the bottom, an arrow of sunlight pushing them up to sugar and oxygen at the top, and a second arrow rolling back down labelled energy out.",
+   "tier": "req"
   },
   {
    "concept": "Sugar for now, starch for later, sucrose for travel",
@@ -202,7 +206,8 @@
     "White sugar is sucrose taken from sugarcane. It is the same travelling sugar that flows in the phloem of every tree."
    ],
    "perspectives": [],
-   "art": "A plant drawn with a leaf making sugar, starch grains shown inside the leaf, and arrows of sucrose flowing down to a fat root and up to a fruit."
+   "art": "A plant drawn with a leaf making sugar, starch grains shown inside the leaf, and arrows of sucrose flowing down to a fat root and up to a fruit.",
+   "tier": "req"
   },
   {
    "concept": "How a leaf makes the day's starch last all night",
@@ -224,7 +229,8 @@
      "explanation": "The plant needs no division. The amount of sugar in the leaf nudges the plant's daily clock forward or back, and the clock controls how fast starch is used. That simple loop gives nearly the same result."
     }
    ],
-   "art": "A leaf at dusk full of dark starch grains, the same leaf at midnight half full, and the same leaf at dawn nearly empty, with a moon moving across the three pictures."
+   "art": "A leaf at dusk full of dark starch grains, the same leaf at midnight half full, and the same leaf at dawn nearly empty, with a moon moving across the three pictures.",
+   "tier": "rec"
   },
   {
    "concept": "Why the starch test has four steps",
@@ -237,7 +243,8 @@
     "Onion leaves stay brown in the test. Onion plants store sugar in their leaves, not starch."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a leaf in hot water, a leaf in a tumbler of green spirit, a pale leaf being rinsed, and the pale leaf turning blue-black under a dropper."
+   "art": "Four small pictures in a row: a leaf in hot water, a leaf in a tumbler of green spirit, a pale leaf being rinsed, and the pale leaf turning blue-black under a dropper.",
+   "tier": "rec"
   },
   {
    "concept": "No chlorophyll, no starch",
@@ -250,7 +257,8 @@
     "You have no chlorophyll either. Like the white patch, every animal is fed by green cells somewhere else."
    ],
    "perspectives": [],
-   "art": "A green and white leaf before the test, and the same leaf after the test with the green parts now blue-black and the white parts pale brown."
+   "art": "A green and white leaf before the test, and the same leaf after the test with the green parts now blue-black and the white parts pale brown.",
+   "tier": "rec"
   },
   {
    "concept": "Hidden green: red, purple and yellow leaves",
@@ -263,7 +271,8 @@
     "A coleus leaf can be purple, red and green at once. All three parts usually pass the starch test."
    ],
    "perspectives": [],
-   "art": "A red amaranth leaf beside a tumbler of pink water with a dull green leaf lying in it."
+   "art": "A red amaranth leaf beside a tumbler of pink water with a dull green leaf lying in it.",
+   "tier": "rec"
   },
   {
    "concept": "Almost all food starts with caught sunlight",
@@ -277,7 +286,8 @@
     "Salt and water are on your plate too, but they give no energy. They are not food in this sense, and they do not come from sunlight."
    ],
    "perspectives": [],
-   "art": "A Sun at the top with lines running down to a paddy plant, a patch of grass and tiny sea algae, and from those to a plate of rice, a cow, a fish and finally a child."
+   "art": "A Sun at the top with lines running down to a paddy plant, a patch of grass and tiny sea algae, and from those to a plate of rice, a cow, a fish and finally a child.",
+   "tier": "rec"
   },
   {
    "concept": "The 'almost': living beings fed by chemicals",
@@ -290,7 +300,8 @@
     "Some scientists think life on Earth may have started at such hot springs, before any living being could use light. Nobody knows yet."
    ],
    "perspectives": [],
-   "art": "A dark sea floor with a chimney of rock pouring out cloudy hot water, surrounded by tall white tubes with red tips, and no light from above."
+   "art": "A dark sea floor with a chimney of rock pouring out cloudy hot water, surrounded by tall white tubes with red tips, and no light from above.",
+   "tier": "rec"
   },
   {
    "concept": "Seeing photosynthesis from space",
@@ -303,7 +314,8 @@
     "The sea's algae glow as well, and satellites map them too."
    ],
    "perspectives": [],
-   "art": "A satellite above the Earth looking down at India, with green land giving off a soft red haze."
+   "art": "A satellite above the Earth looking down at India, with green land giving off a soft red haze.",
+   "tier": "opt"
   },
   {
    "concept": "Who worked this out",
@@ -316,7 +328,8 @@
     "Colleen Cavanaugh was a student in 1981 when she worked out how tubeworms at deep-sea hot springs are fed."
    ],
    "perspectives": [],
-   "art": "A timeline with small portraits and dates from 1817 to 2013, ending with a leaf under a dropper of iodine."
+   "art": "A timeline strip of small portrait frames and dates from 1817 to 2013, left to right, each with a tiny leaf or flask drawn under it. Ends on a leaf under a dropper of iodine turning dark. Label: many people, 200 years.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -999,7 +1012,8 @@
      },
      "context": "This is the last step of Dawn Leaf, Dusk Leaf. Here you explain your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dawn Leaf, Dusk Leaf: does a leaf hold the same starch at sunrise and at sunset?\": potted plant with thin, surgical spirit or rubbing alcohol, povidone-iodine solution, small steel tumbler, white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1124,7 +1138,8 @@
      },
      "context": "This is the last step of the White Patch. Here you explain your result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The White Patch: does a leaf make starch where it is not green?\": one leaf with clear white or cream patches, one red or purple leaf, surgical spirit or rubbing alcohol, povidone-iodine solution, small steel tumbler, white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1207,7 +1222,8 @@
      },
      "context": "This is the last step of Plate to Sun. Here you look at where all the trails end."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plate to Sun: follow your meal backwards\": today's lunch or dinner, large sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1294,7 +1310,8 @@
      },
      "context": "This is the last step of the Banana Clock. Here you link the starch to the sweetness."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Banana Clock: watch starch turn into sugar\": bananas at three stages: one green and raw, povidone-iodine solution, white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1388,7 +1405,8 @@
      },
      "context": "This is the last step of the Red Glow. Here you shine violet light through the chlorophyll."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Red Glow: what chlorophyll does with light in a jar\": fresh palak leaves, surgical spirit or rubbing alcohol, small ultraviolet torch of the kind sold, two small clear glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1473,7 +1491,8 @@
      },
      "context": "This is the last step of Green Under Red. Here you work out where each pigment went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Green Under Red: is there chlorophyll in a red leaf?\": red amaranth leaves, steel tumbler or a white cup, white plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1548,7 +1567,8 @@
      },
      "context": "This is the last step of Measure the Sun Catcher. Here you compare the leaf area with the pot."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Measure the Sun Catcher: how much leaf does one plant hold out?\": potted plant with fewer than about 60 leaves, squared paper with 1 centimetre squares, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1614,7 +1634,8 @@
      },
      "context": "This is the last step of A Photon's Journey. Here you check the comic by following the energy."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Photon's Journey: draw the comic strip\": sheet of plain paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1723,7 +1744,8 @@
      },
      "context": "This is day 5 of Leaf Prints That Fade. Here you compare the four halves and explain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Prints That Fade: what light does to chlorophyll outside a leaf\": fresh soft green leaves, sheets of thick white paper, steel spoon, black paper or thick cardboard. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1816,7 +1838,8 @@
      },
      "context": "This is the last step of the Leaf Tower. Here you build your own design and compare it with a real plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaf Tower: fix 12 leaves on one stem so that none is in the shade\": straight stick, lump of atta dough or a cup of uncooked rice, green or plain paper, 12 toothpicks, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

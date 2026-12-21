@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a child, a fish and a snake, each with their backbone shown in white, next to an earthworm with nothing inside but soft rings.",
-   "context": "This card explains the first idea of the unit: what a backbone is, and which animals have one."
+   "context": "This card explains the first idea of the unit: what a backbone is, and which animals have one.",
+   "tier": "req"
   },
   {
    "concept": "Most animals have no backbone",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A big pie chart drawn as a cake: one thin slice with a fish, a bird and a cat, and the rest of the cake crowded with beetles, ants, worms, snails, spiders and crabs.",
-   "context": "This card explains the big surprise of the unit: animals with a backbone are only a small slice of all animals."
+   "context": "This card explains the big surprise of the unit: animals with a backbone are only a small slice of all animals.",
+   "tier": "req"
   },
   {
    "concept": "Bodies held firm by water: worms",
@@ -184,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A see-through earthworm in three pictures: the front part squeezed long and thin, then the back part pulled short and fat, with tiny bristles gripping the soil.",
-   "context": "This card explains how worms stay firm and move without bones. It goes with the Water Bones experiment."
+   "context": "This card explains how worms stay firm and move without bones. It goes with the Water Bones experiment.",
+   "tier": "req"
   },
   {
    "concept": "Shells: snails and other molluscs",
@@ -198,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A snail shell cut in half to show the spiral inside, with the soft snail and their mantle at the open edge adding a new white rim.",
-   "context": "This card explains how a snail gets their shell. The snail makes the shell, and the shell grows with the snail."
+   "context": "This card explains how a snail gets their shell. The snail makes the shell, and the shell grows with the snail.",
+   "tier": "req"
   },
   {
    "concept": "Armour on the outside: crabs, spiders and insects",
@@ -212,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A crab drawn half see-through: hard red armour outside, pale muscles inside pulling on the shell, and an empty old shell lying beside it.",
-   "context": "This card explains exoskeletons, the armour that crabs, spiders and insects wear on the outside."
+   "context": "This card explains exoskeletons, the armour that crabs, spiders and insects wear on the outside.",
+   "tier": "req"
   },
   {
    "concept": "Count the legs: insect, spider, crab or centipede?",
@@ -226,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "Four animals in a row, ant, spider, crab and centipede, with their legs numbered and their body parts outlined in different colours.",
-   "context": "This card explains how to tell an insect, a spider, a crab and a centipede apart by counting legs and body parts."
+   "context": "This card explains how to tell an insect, a spider, a crab and a centipede apart by counting legs and body parts.",
+   "tier": "rec"
   },
   {
    "concept": "Starfish: five arms and a ring of nerves instead of a brain",
@@ -240,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A starfish turned over to show their mouth in the middle and rows of tiny tube feet along each arm, with one small arm growing back.",
-   "context": "This card explains starfish: animals with five matching arms, tube feet and a ring of nerves instead of a brain."
+   "context": "This card explains starfish: animals with five matching arms, tube feet and a ring of nerves instead of a brain.",
+   "tier": "opt"
   },
   {
    "concept": "Jellyfish: a body made mostly of water",
@@ -254,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A see-through jellyfish in blue water, their bell squeezing, tentacles trailing, with one tentacle zoomed in to show coiled stinging threads.",
-   "context": "This card explains jellyfish: soft animals made mostly of water, held up by the sea."
+   "context": "This card explains jellyfish: soft animals made mostly of water, held up by the sea.",
+   "tier": "opt"
   },
   {
    "concept": "'Invertebrate' is not one family",
@@ -268,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A simple branching tree: jellyfish on a low early branch, then a split, with worms, snails, insects, spiders and crabs on one side, and starfish, fish, birds and a child on the other.",
-   "context": "This card explains that 'animals without backbones' is not a real family. It is everything except one branch."
+   "context": "This card explains that 'animals without backbones' is not a real family. It is everything except one branch.",
+   "tier": "rec"
   },
   {
    "concept": "Why are most invertebrates small?",
@@ -295,7 +304,8 @@
     }
    ],
    "art": "A modern dragonfly next to the shadow of a giant ancient one with a 70 cm wingspan, and a school ruler drawn underneath for size.",
-   "context": "This card is about a question scientists still argue about: why most animals without backbones are small."
+   "context": "This card is about a question scientists still argue about: why most animals without backbones are small.",
+   "tier": "opt"
   },
   {
    "concept": "Shells, chalk and marble: invertebrates build the Earth",
@@ -309,7 +319,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of the sea floor: living snails and corals at the top, old shells piling up below, then layers of pale rock, and at the bottom a block of white marble.",
-   "context": "This card explains how shells built by animals without backbones turn into rock over millions of years."
+   "context": "This card explains how shells built by animals without backbones turn into rock over millions of years.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny and tough: tardigrades and the first animals",
@@ -323,7 +334,8 @@
    ],
    "perspectives": [],
    "art": "A plump, eight-legged tardigrade drawn huge on a moss leaf, with a small spacecraft and stars in a round window behind them.",
-   "context": "This card is about the first animals, which had no backbones, and the tardigrade, a tiny animal that survived in space."
+   "context": "This card is about the first animals, which had no backbones, and the tardigrade, a tiny animal that survived in space.",
+   "tier": "opt"
   },
   {
    "concept": "Which animal branched off first?",
@@ -346,7 +358,8 @@
     }
    ],
    "art": "A branching tree with a question mark at the very bottom, a sponge on one side and a rainbow-lit comb jelly on the other.",
-   "context": "This card is about an open argument: which animal group is the oldest branch of the family tree."
+   "context": "This card is about an open argument: which animal group is the oldest branch of the family tree.",
+   "tier": "opt"
   },
   {
    "concept": "Small animals feel, remember and decide",
@@ -369,7 +382,8 @@
     }
    ],
    "art": "A hermit crab peeking out of their shell, a child crouched at a kind distance, and a bee visiting a flower behind them.",
-   "context": "This card is about how small animals feel, remember and decide, and what scientists still argue about. It is why we handle small animals gently."
+   "context": "This card is about how small animals feel, remember and decide, and what scientists still argue about. It is why we handle small animals gently.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -536,11 +550,11 @@
    "What did Signora Power do that the doctor with his books did not do, to find the answer?"
   ],
   "art": [
-   "A fishing boat in Messina harbour at dawn, a net full of starfish, urchins and one white curled shell.",
+   "A wooden fishing boat in Messina harbour at dawn, a net spilled on deck full of orange starfish, spiky sea urchins and one thin white curled shell like a ram's horn. Pale sea and low sun behind.",
    "A woman with her skirts tied up, kneeling on wet rocks, looking into a glass box of seawater, a girl with a bucket beside her.",
-   "A wooden cage hanging on ropes in green harbour water, a small octopus inside her thin white shell.",
+   "A wooden cage hanging on ropes in green harbour water, a small octopus visible inside with a thin white curled shell around her. Weed and small fish drift outside the bars. The ropes lead up to a quay.",
    "The girl's foot slipping on green weed, a bucket tipping, a white shell falling towards stone.",
-   "A close-up of the argonaut's two broad arms pressed over a crack in her shell, with a thin white film spreading.",
+   "A close-up of an argonaut octopus's two broad flat arms pressed over a crack in her thin white shell, with a clear film spreading from the arms across the crack. Water and a few bubbles around.",
    "An old woman mending a net, one hand resting on her back, a white mended shell on the shelf behind her."
   ]
  },
@@ -678,7 +692,11 @@
       },
       {
        "f": "Leech",
-       "b": "NO BACKBONE. A soft worm with a body in rings."
+       "b": "NO BACKBONE. A soft worm with a body in rings.",
+       "img": {
+        "src": "media/cards/invertebrates-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sea urchin",
@@ -2022,7 +2040,8 @@
      "parent": "A good answer: What I think: a worm stays firm because their liquid is held in tight, and liquid cannot be squeezed. What I saw: under the books, the open bottles sank 5 cm, but both capped pairs hardly sank. When I sat on the board, the air bottles went down about 1 cm, and the water bottles hardly moved. When I squeezed them, the air bottle gave and the water bottle did not. Why: air can be squeezed into less space, but water cannot. So water shut in tight holds its shape."
     }
    ],
-   "problem": "An earthworm has no bones, but they feel firm in your hand. A worm is full of liquid, and their muscles hold the liquid in. In this experiment, bottles are pretend worms. You test three bottles: open and empty, capped with air, and capped and full of water. You find out which one stays firmest."
+   "problem": "An earthworm has no bones, but they feel firm in your hand. A worm is full of liquid, and their muscles hold the liquid in. In this experiment, bottles are pretend worms. You test three bottles: open and empty, capped with air, and capped and full of water. You find out which one stays firmest.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Water Bones: how does a worm stay firm?\": plastic water bottles of the same kind, water from a tap, strong wooden chopping board or a short plank, heavy books, 2 more books, ruler, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2218,7 +2237,8 @@
      "think": "Bicycle frames, bamboo and the bones in your legs are all tubes. Why do you think so many strong things are tubes?"
     }
    ],
-   "problem": "The legs of an ant, a spider and a crab are hollow tubes of armour. In this test, paper shapes stand in for legs. You find out which paper shape holds up the most weight."
+   "problem": "The legs of an ant, a spider and a crab are hollow tubes of armour. In this test, paper shapes stand in for legs. You find out which paper shape holds up the most weight.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Armour Tubes: why are insect legs hollow tubes?\": sheets of A4 paper or old notebook pages, sticky tape, chopping board or a big hardback book, notebooks or school books of about the same size, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2410,7 +2430,8 @@
      "parent": "A good answer: What I think: more suckers hold more weight. What I saw: one sucker held 3 cups and four suckers held 11 cups. Why: each sucker grips a little, and their grips add up. A starfish has hundreds of tube feet, so they hold on very tightly."
     }
    ],
-   "problem": "A starfish has hundreds of tiny tube feet under their arms. Each one grips like a small sucker. In this experiment, rubber suckers on a tile stand in for tube feet. You find out whether many small grips together can hold more than one."
+   "problem": "A starfish has hundreds of tiny tube feet under their arms. Each one grips like a small sucker. In this experiment, rubber suckers on a tile stand in for tube feet. You find out whether many small grips together can hold more than one.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Many Small Suckers: how does a starfish hold on?\": small rubber suction cups with hooks, smooth tiled wall or a large smooth tile, cloth bag with handles, string, about 2 kg of uncooked rice and a small cup, towel on the floor underneath. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2582,7 +2603,8 @@
       "why": "The count shows more kinds of invertebrate around your home, just as scientists find all over the world. Picking 'do not live here' goes too far: you did find 4 kinds. Picking 'not real animals' is a common habit. Ants and flies are animals as much as cows are."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Backbone Census: which animals share your home?\": torch, magnifying glass, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2684,7 +2706,8 @@
      "think": "Would your key work for an animal from the sea, like a starfish? What question would you add for them?"
     }
    ],
-   "problem": "A key is a set of yes or no questions. Each answer sends you to the next question, until you reach the animal's group. In this activity you use a key about legs to sort small animals into insects, spiders, crabs and centipedes."
+   "problem": "A key is a set of yes or no questions. Each answer sends you to the next question, until you reach the animal's group. In this activity you use a key about legs to sort small animals into insects, spiders, crabs and centipedes.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Leg Count Key: insect, spider, crab or centipede?\": 12 minibeast cards printed with Guess My Minibeast, magnifying glass, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2788,7 +2811,8 @@
      "kid": "Show with your hand how the stripes moved, or draw the foot. Then say three things. What do you think moves a snail? What did you see? Why?",
      "parent": "A good answer: What I think: a snail moves by squeezing their foot. What I saw: dark stripes moved along the foot from back to front. Why: each stripe is a squeeze, and the squeezes push the snail along on their slime."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Snail Foot Window: watch a snail walk from underneath\": garden snail, clear plastic box lid, few drops of water, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2896,7 +2920,8 @@
      "think": "Why might a real jellyfish washed up on a beach still sting you, even if they look like a flat blob?"
     }
    ],
-   "problem": "A jellyfish has no bones, no shell and no armour. Their body is mostly water, and the sea holds them up. In this activity you make a model jellyfish from a plastic bag. You watch what the water does to its shape, and then what happens when you take it out."
+   "problem": "A jellyfish has no bones, no shell and no armour. Their body is mostly water, and the sea holds them up. In this activity you make a model jellyfish from a plastic bag. You watch what the water does to its shape, and then what happens when you take it out.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Jellyfish in a Bottle\": clear plastic bottle with a lid, thin plastic bag, thread or thin rubber band, scissors, water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2995,7 +3020,8 @@
      "parent": "Bones are alive and grow from inside, with blood in them. An exoskeleton is a hard outer layer that cannot grow, so it must be replaced."
     }
    ],
-   "problem": "Crabs, spiders and insects wear hard armour on the outside, and armour cannot stretch. In this activity a paper tube on your arm is the armour. A folded towel pushed inside the tube stands for the animal growing. You find out what the animal must do when they get too big for their armour."
+   "problem": "Crabs, spiders and insects wear hard armour on the outside, and armour cannot stretch. In this activity a paper tube on your arm is the armour. A folded towel pushed inside the tube stands for the animal growing. You find out what the animal must do when they get too big for their armour.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Grow Out of Your Armour: act out a moult\": sheet of old newspaper or chart paper, sticky tape, small folded towel or a pair of socks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -3075,7 +3101,8 @@
      "parent": "Round-web spiders seen on Indian balconies and in gardens include the signature spider, which adds a zigzag band of silk to their web. In houses, the cellar spider makes loose webs in corners and hangs upside down in them. Most house and garden spiders are harmless to people, but they should never be handled. For the last question, spider silk is made of protein. The spider makes it in their body from the insects they eat. They push it out as a liquid that hardens into thread.",
      "think": "The spider made all this silk inside their own small body. What do you think the silk is made from?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spider Web Hunt\": spray bottle with water, torch, paper and a dark pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -3162,7 +3189,8 @@
      "think": "Your skin can mend a cut. Your hair grows back. Can you grow back a finger? Why do you think some animals can and some cannot?",
      "parent": "Nobody knows the full answer yet. This is an open question, and scientists are still looking for the genes that let a starfish regrow an arm. Any sensible guess from your child is welcome."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five-Arm Fold: the starfish shape\": sheet of paper, steel tumbler or a small bowl, scissors, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3312,7 +3340,8 @@
      "parent": "A good answer: What I think: worms mix the soil. What I saw: on day 1 the stripes were sharp, and by day 14 they were blurred, with tunnels and leaves pulled down. Why: worms tunnel and eat soil and leaves, carrying them up and down. This lets air and water into the soil and feeds plants.",
      "wait": "Come back on day 14."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bottle Wormery: watch worms mix the soil\": large clear plastic bottle, dark, pale sand, handful of dead leaves and some vegetable peels, 3, dark cloth or black paper, spray bottle with water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3425,7 +3454,8 @@
      "kid": "What worked? What did not? What would you change?",
      "parent": "There is no single right design. Praise designs that solved one problem well, and ask what a real animal might do instead."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Armour That Can Grow\": card from old boxes, paper, sticky tape, string or thread, scissors, measuring tape or a string and ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3520,7 +3550,8 @@
      "kid": "Try the straw-wrapper worm. Then compare your worms. Which went furthest?",
      "parent": "Any honest test is good. A worm that went 10 cm, with a clear reason why, is a great result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crawl Without Legs\": paper strips, drinking straws, thread or string, sticky tape, rubber bands, old sock, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

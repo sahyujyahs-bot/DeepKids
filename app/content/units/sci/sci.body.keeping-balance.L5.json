@@ -180,7 +180,8 @@
     "A flush tank: the float, then the arm, then the inlet tap."
    ],
    "perspectives": [],
-   "art": "A circle of three boxes labelled sensor, control centre and effector, joined by arrows, with a fourth arrow from the effector back through 'the level' to the sensor."
+   "art": "A circle of three boxes labelled sensor, control centre and effector, joined by arrows, with a fourth arrow from the effector back through 'the level' to the sensor.",
+   "tier": "req"
   },
   {
    "concept": "Closed loop or open loop: does the news come back?",
@@ -193,7 +194,8 @@
     "Pouring with eyes shut is open loop. Pouring while watching the level is closed loop."
    ],
    "perspectives": [],
-   "art": "Two drawings side by side: a tap filling a bucket that overflows with nobody watching, and a flush tank whose float has shut its tap."
+   "art": "Two drawings side by side: a tap filling a bucket that overflows with nobody watching, and a flush tank whose float has shut its tap.",
+   "tier": "req"
   },
   {
    "concept": "Set point, error and negative feedback",
@@ -206,7 +208,8 @@
     "A float in a flush tank is below its set height, so the tap is open. As the float rises, the error shrinks to nothing and the tap shuts."
    ],
    "perspectives": [],
-   "art": "A horizontal dotted line labelled set point, with a wavy level line above and below it and small arrows always pointing back towards the dotted line."
+   "art": "A horizontal dotted line labelled set point, with a wavy level line above and below it and small arrows always pointing back towards the dotted line.",
+   "tier": "req"
   },
   {
    "concept": "Delay: a loop must go round faster than the change it is correcting",
@@ -219,7 +222,8 @@
     "When the hot tap takes a few seconds to answer, people turn it too far, and then too far back."
    ],
    "perspectives": [],
-   "art": "A short pencil tipping over quickly beside a long stick tipping slowly, with a small clock under each showing a shorter and a longer time."
+   "art": "A short pencil tipping over quickly beside a long stick tipping slowly, with a small clock under each showing a shorter and a longer time.",
+   "tier": "req"
   },
   {
    "concept": "Standing up: the blood pressure loop",
@@ -232,7 +236,8 @@
     "Astronauts back from months in orbit often feel faint when they first stand, because their loop has had no practice against gravity."
    ],
    "perspectives": [],
-   "art": "A child lying down and the same child standing, with the blood in the standing body drawn pulled a little towards the legs, and small sensors marked in the neck with a nerve going to the brainstem."
+   "art": "A child lying down and the same child standing, with the blood in the standing body drawn pulled a little towards the legs, and small sensors marked in the neck with a nerve going to the brainstem.",
+   "tier": "req"
   },
   {
    "concept": "Control centres: the brain, and cells that are their own control",
@@ -245,7 +250,8 @@
     "One cell as sensor and control: a beta cell in the pancreas for glucose."
    ],
    "perspectives": [],
-   "art": "A body outline with the brainstem, the hypothalamus and the pancreas each marked by a small circle of arrows."
+   "art": "A body outline with the brainstem, the hypothalamus and the pancreas each marked by a small circle of arrows.",
+   "tier": "rec"
   },
   {
    "concept": "Machines with loops: the float, the bending strip and the spinning balls",
@@ -258,7 +264,8 @@
     "Voltage stabiliser beside a fridge or television: it senses the mains voltage and switches its coils to correct the voltage."
    ],
    "perspectives": [],
-   "art": "Three small drawings in a row: a float valve in a tank, a bent two-metal strip opening a switch, and a pair of spinning balls on a steam engine."
+   "art": "Three small drawings in a row: a float valve in a tank, a bent two-metal strip opening a switch, and a pair of spinning balls on a steam engine.",
+   "tier": "rec"
   },
   {
    "concept": "On-off control and how-much control",
@@ -271,7 +278,8 @@
     "Shivering can be a small tremble or a strong shake, depending on how cold you are."
    ],
    "perspectives": [],
-   "art": "Two graphs side by side: a sharp zigzag round a dotted line labelled on-off, and a gentle wave that settles onto the dotted line labelled how-much."
+   "art": "Two graphs side by side: a sharp zigzag round a dotted line labelled on-off, and a gentle wave that settles onto the dotted line labelled how-much.",
+   "tier": "rec"
   },
   {
    "concept": "Loops inside one cell",
@@ -284,7 +292,8 @@
     "The guard cells round each tiny pore in a leaf close the pore when the plant is short of water."
    ],
    "perspectives": [],
-   "art": "A rod-shaped bacterium with thin tails swimming towards a cloud of sugar dots, with a small circle of arrows drawn inside the cell."
+   "art": "A rod-shaped bacterium with thin tails swimming towards a cloud of sugar dots, with a small circle of arrows drawn inside the cell.",
+   "tier": "rec"
   },
   {
    "concept": "When a loop is broken, and how people mend it",
@@ -297,7 +306,8 @@
     "A helper who fans and cools a person with heatstroke is acting as that person's effector. Heatstroke needs a doctor quickly."
    ],
    "perspectives": [],
-   "art": "A girl with a small round sensor patch on her upper arm and a small pump clipped at her waist, with a dotted line joining the two."
+   "art": "A girl with a small round sensor patch on her upper arm and a small pump clipped at her waist, with a dotted line joining the two.",
+   "tier": "rec"
   },
   {
    "concept": "Is a set point really written somewhere in the body?",
@@ -318,7 +328,8 @@
      "explanation": "There is no single controller and no stored number. Sweating, shivering and skin blood flow are separate loops, each with its own sensors and its own switching temperature. They seem to agree only because they all respond to the same body temperature. The steady 37 degrees is what their combined action produces."
     }
    ],
-   "art": "A brain with a thermostat dial drawn inside it and a large question mark over the dial."
+   "art": "A brain with a thermostat dial drawn inside it and a large question mark over the dial.",
+   "tier": "opt"
   },
   {
    "concept": "Does a loop want something?",
@@ -343,7 +354,8 @@
      "explanation": "A bacterium's swimming is chemistry that evolution has tuned. They call it goal-directed, and they avoid the word 'want' for a single cell."
     }
    ],
-   "art": "A thermostat dial and a swimming bacterium side by side, each with a small thought bubble holding a question mark."
+   "art": "A thermostat dial and a swimming bacterium side by side, each with a small thought bubble holding a question mark.",
+   "tier": "opt"
   },
   {
    "concept": "Does the Earth keep its own temperature steady?",
@@ -364,7 +376,8 @@
      "explanation": "Living beings do change the air and the sea, and some loops are real. But nothing shows that the whole planet is regulated for the good of life. Some changes made by living beings seem to have harmed most other life."
     }
    ],
-   "art": "The Earth seen from space with a circle of arrows round it passing through rain, rock, sea and air."
+   "art": "The Earth seen from space with a circle of arrows round it passing through rain, rock, sea and air.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -625,7 +638,11 @@
       },
       {
        "f": "Level: the temperature inside a fridge.",
-       "b": "This card belongs to the Fridge loop."
+       "b": "This card belongs to the Fridge loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sensor: the thermostat's thin sensing tube on the inside wall.",
@@ -645,7 +662,11 @@
       },
       {
        "f": "Sensor: the float that rides on the water.",
-       "b": "This card belongs to the Flush tank loop."
+       "b": "This card belongs to the Flush tank loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Control: the arm that joins the float to the tap.",
@@ -657,7 +678,11 @@
       },
       {
        "f": "Level: the temperature of an iron's base plate.",
-       "b": "This card belongs to the Electric iron loop."
+       "b": "This card belongs to the Electric iron loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-28.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sensor: the bimetallic strip, which bends as it heats.",
@@ -669,7 +694,11 @@
       },
       {
        "f": "Effector: the heating coil inside the base plate.",
-       "b": "This card belongs to the Electric iron loop."
+       "b": "This card belongs to the Electric iron loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-31.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1065,7 +1094,8 @@
       "why": "Your arm could still move and your brain could still decide. But no news of the lean was coming in from your eyes, so the loop was open. Choosing 'acting' may mean thinking that balance is only about a quick hand."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Stick Test: which stick is easiest to balance, and what does balancing need?\": pencil about 18 centimetres long, 30 centimetre ruler, straight stick about 1 metre long: a metre scale, phone timer or stopwatch that shows tenths of a second, notebook and pencil, clear floor space about 2 metres wide. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1230,7 +1260,8 @@
       "why": "Baroreceptors in the walls of the neck arteries, and of the large artery from the heart, detect the drop in pressure. Choosing 'leg muscles' may mean thinking the pulse rose because standing is exercise."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Stand-Up Test: what does your pulse do when you stand up?\": bed or a mat on the floor, clock, notebook and pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1349,7 +1380,8 @@
       "why": "The dial moves the switch contact, so the strip must bend further, at a higher temperature, before the switch opens. The heater's strength stays the same. Choosing 'how strongly' may mean thinking of the dial as a fan regulator."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Iron Light Test: how does an iron hold its temperature?\": electric iron with a temperature dial and an indicator light, heat-proof place, phone timer or a clock that shows seconds, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1453,7 +1485,8 @@
       "why": "The hand could pour and stop just as well. But nothing told it where the water was, so it could not stop at the right moment. Choosing 'weaker' may mean thinking that control is only about the part that acts."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pour to the Line: eyes open, eyes shut, finger in\": clear glass tumbler, rubber band or a marker pen, jug or lota with about 1 litre of cool water, large tray, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1536,7 +1569,8 @@
       "why": "A closed loop measures its own result and changes what it does. A sensor alone is not enough: a dusk street light has a sensor but never checks its own effect. Choosing 'has a sensor' is the most common mix-up."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Open or Closed? A loop hunt round the home\": paper slips or sticky notes in two colours, pencil and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1632,7 +1666,8 @@
       "why": "An iron's heater is fully on or fully off, so its temperature zigzags round the set point, as the pencil did between the road's edges. An inverter air conditioner changes how hard it works, like the 'a little left' messages. A fan regulator has no feedback at all."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blind Pencil: 'left' and 'right', or 'a little left'?\": plain A4 paper, pencil and two colour pencils, scarf, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1774,7 +1809,8 @@
       "why": "The loop keeps the plate's level by drawing on a store. When the store is gone, nothing replaces the lost water, and the level drifts. Choosing 'stay steady' may mean forgetting that keeping a level steady always uses something up."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bowl That Refills Itself: a three-day water loop\": clear 1 litre plastic bottle with a cap that closes tightly, steel plates with a rim at least 2 centimetres high, nail or the point of a pair of scissors, marker pen and a ruler, window sill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1865,7 +1901,8 @@
       "why": "The float is the sensor and the straw carries the news. Your hand is the part that acts, by tipping the jug or stopping. The device and you together make one closed loop."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tumbler That Tells You: fill it to the line without looking or touching\": steel tumbler and a jug of cool water, tray, drinking straws, thick paper or card, steel spoon, ruler and a scarf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1956,7 +1993,8 @@
       "why": "When the weight is below the point of support, a lean swings back by itself. Nothing has to sense and correct. A bare pencil has its weight above the support, so every lean grows, and only a loop can save it. Choosing 'heavier' misses where the weight is."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Short Stick Problem: make a pencil stay up for 10 seconds\": pencil with a point, small potato or a ball of stiff atta dough, two steel forks, 30 centimetre ruler and tape, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

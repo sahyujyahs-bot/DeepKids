@@ -1,0 +1,258 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "By calculation, about 8 in 10 small trials miss the white bean, and about 1 in 8 large trials misses it too. These are expected patterns, not promises, and your results will vary. The model cannot show that real trials need a comparison group, careful follow-up for years, and people who are asked and free to say no. Real harms are not spread as evenly as beans."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the One-in-Fifty Bean Test, ten draws usually never met the white bean, though the white bean was in the bowl all along. A hundred draws usually met that bean at least once, and often twice. A trial of a new medicine is the same kind of counting, done with people. So what we know of a medicine's safety is a count of the people who took it and what was seen in them. Nobody can find that out by studying the tablet alone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Children with one kind of blood cancer are given a medicine called 6-mercaptopurine. People with certain versions of a gene named NUDT15 can be badly harmed by the usual dose. These versions are more common in people of East Asian and South Asian ancestry, so doctors in India may test before treatment."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "Most pharmacologists, who follow the lock-and-key pictures of the German scientists Emil Fischer and Paul Ehrlich, from about 1900"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Say the made-up treatment aloud: 'a sticker that is worn on the arm to help tired muscles, tried so far in 40 people'. Now rule your paper into five boxes. The headings are: what it is, what we know, what we do not know, what you may do, who to ask."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Sketch how meeting a 1-in-50 harm grows more likely. Mark 18 in 100 at 10 volunteers and 95 in 100 at 150."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Rule of three: a harm of 1 in N needs 3 × N volunteers. How many for 1 in 150?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.why",
+   "value": "3 × 150 = 450. Three times N volunteers give about a 95 in 100 chance of meeting a harm of 1 in N. At only 150 volunteers the chance is about 63 in 100, which is why three times N is needed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "Yellapragada Subbarow was born in Bhimavaram, in Andhra Pradesh, in 1895. In the 1940s he led a team in the United States that made several of these molecules. One is methotrexate, which doctors still use for some cancers and joint illnesses. He died in 1948. His name is far less known than his medicines."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Elephants seem to use extra guard genes. Whales seem to use other means. Studies also disagree on how much cancer different animals get, because few wild animals are examined when they die."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Sickle cell disease is common in parts of India. It is found among many Adivasi communities in central India and in the Nilgiri and Wayanad hills, and in other communities too. The approved edited-cell treatment costs about 18 crore rupees abroad. Laboratories in India are working on a cheaper one."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "An artificial knee must stay steady when a person stands. It must also bend far enough to sit. You build a card model with linked bars and test it."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "A team at IIT Madras designed an artificial knee together with the people who use such knees. It bends enough to sit on a bus seat. Watch how a person gets into a bus, and notice what a knee must allow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "India's policy for rare diseases, begun in 2021, now offers up to 50 lakh rupees for some patients' treatment. That is a small part of the price of a gene therapy bought from abroad."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A trial cannot be run by one person, because one person is one draw from the bowl. Only many people together can find out what a medicine does. So every proven treatment is something that people came to know jointly, and each patient who takes it is joined to all who went before. This is a plain fact about counting, and it points further. Consciousness is the ground that every being arises from, and care passed between strangers is one way that ground shows in daily living. Science has no final definition of consciousness, so this is a view to question. Many scientists stop at the plain fact, and their view is given below."
+  },
+  {
+   "op": "insert",
+   "list": "activities.2.materials",
+   "after": 0,
+   "item": {
+    "item": "a few small paper slips marked GO",
+    "qty": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.2.setup.2.caption",
+   "value": "3. One cell ignores the go slips. She doubles every round, whatever slips are passed."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.mins",
+   "value": 10
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.mins",
+   "value": 10
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Build a model leg from stiff card. It must stand steady with a small weight on top. It must bend when you pull a thread, so that the lower part folds back like a seated leg. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.0",
+   "value": "Use only card strips, thread, tape and paper fasteners or knots in punched holes. Fold each strip in half along its length, so that it is stiff and does not bend by itself."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.1",
+   "value": "The leg must stand for 10 seconds with a bag of rice, 100 grams, on top."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0.item",
+   "value": "stiff card cut into strips about 4 centimetres wide, each to be folded in half along its length"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.4.item",
+   "value": "a small bag of rice, 100 grams (a plastic bag with a knot)"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Cut two strips of card, a thigh and a shin, about 30 centimetres long. Fold each in half along its length so that it stays stiff. Join the lower end of the thigh to the upper end of the shin with one paper fastener, to make a single hinge. Tape a card square about 8 centimetres wide under the foot end of the shin, as a base."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.2",
+   "value": "Make the foot longer at the front than at the back, and test how far the weight can lean before the model falls."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "A gene test for medicine doses was built from studies of people in one part of the world. Why may it mislead in India?",
+    "opts": [
+     "The gene versions common here may be missing from the test",
+     "Genes do not affect medicines at all",
+     "A gene test can be used only once in a lifetime",
+     "Tests only work on people over fifty"
+    ],
+    "a": 0,
+    "why": "A test built from one group of people may leave out the gene versions that are common in another. India's own readings, such as those of the GenomeIndia project, are needed before such tests can be trusted here. The wrong options deny that genes matter, or invent limits on tests.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.2",
+   "value": {
+    "t": "mcq",
+    "p": "Imatinib blocks a protein that only the leukaemia cells make. Why does it cause less hair loss than chemotherapy?",
+    "opts": [
+     "It is a stronger kind of chemotherapy",
+     "Hair roots never divide, so no medicine reaches them",
+     "It acts on a protein that hair roots do not depend on",
+     "It is taken by mouth, so it cannot reach hair"
+    ],
+    "a": 2,
+    "why": "A targeted medicine fits a protein that the cancer cells depend on. Hair roots divide often, but they lack that protein, so the medicine leaves them alone. Chemotherapy harms any cell who divides often, hair roots included.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A person's body already holds defences against the virus chosen as the carrier. What does this mean for their gene therapy?",
+    "opts": [
+     "The carrier will work better, because the body knows it",
+     "Their genes will change to match the virus",
+     "It means they already have the working gene",
+     "Their defences may destroy the carrier, so another route may be needed"
+    ],
+    "a": 3,
+    "why": "Many people have met such viruses before. Their immune systems can destroy the carrier at once, so those people cannot be treated by that route.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A child's illness needs a protein supplied every day for life. Why would one dose of an mRNA message not be enough?",
+    "opts": [
+     "The message makes the wrong protein",
+     "The message is stored in the liver for ever",
+     "The message breaks down in days, so the cells stop making the protein",
+     "The message cannot enter any cell"
+    ],
+    "a": 2,
+    "why": "An mRNA message is a short-lived working copy. It lasts for days and does not join the DNA. That is safer for some uses, and too short for a lifelong need, which points to gene therapy or repeated doses.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.6",
+   "value": {
+    "t": "mcq",
+    "p": "Skin cells turned back into stem cells are checked batch by batch before they go to a patient. Why?",
+    "opts": [
+     "Skin cells are always cancer cells",
+     "Cells grown in a dish can pick up DNA changes",
+     "Stem cells can be used only once",
+     "Each batch must be the same colour"
+    ],
+    "a": 1,
+    "why": "Cells grown for many days in a dish can pick up changes in their DNA. Doctors check each batch so that a changed cell is not given to a patient.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A new treatment was followed in volunteers for six months. A harm may appear only after years. What can that trial honestly say?",
+    "opts": [
+     "That no harm will ever appear",
+     "What happened in six months, and nothing yet about later harms",
+     "That the harm will appear in everyone",
+     "That the treatment is useless"
+    ],
+    "a": 1,
+    "why": "A trial can report only what it followed. Six months of watching cannot show a harm that takes years to appear. That is why some trials follow volunteers for ten years or more.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "A medicine's patent ends and other makers start selling copies. What usually happens to the price?",
+    "opts": [
+     "It usually falls, so more patients can afford the medicine",
+     "It rises, because there are more sellers",
+     "The medicine stops working",
+     "Each patient must pay the first maker"
+    ],
+    "a": 0,
+    "why": "A patent lets one maker charge others for using an invention. When it ends, competition usually lowers the price, as Indian copies of imatinib and of AIDS medicines did. Makers say high prices pay for the many failures. Patients say the price should fall sooner. Both reasons are real.",
+    "outcome": 6
+   }
+  }
+ ]
+}

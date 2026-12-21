@@ -1,0 +1,17 @@
+{
+ "unit": "sci.order-chaos.order-and-chaos.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Rosy starlings come to India in winter. They gather in large flocks at dusk, in places such as the gardens of Delhi."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "About 1980 Albert Libchaber heated a tiny cell of liquid helium from below and measured its motion. As he raised the heat, the rhythm doubled again and again. The spacings came close to Feigenbaum's number, about 4.669."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

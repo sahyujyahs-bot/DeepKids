@@ -1,0 +1,38 @@
+{
+ "unit": "sci.changes.reversible-and-irreversible.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Physical and Chemical Changes: Chemistry for Kids - FreeSchool",
+    "channel": "Free School",
+    "mins": 5,
+    "youtube": "x49BtB5dOwg",
+    "why": "Changes that make a new material, like rust, are compared with changes that only alter shape, like melting."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How iron is made animation | Karthi Explains",
+    "channel": "Karthi Explains",
+    "mins": 3,
+    "youtube": "k6vut9m-5xU",
+    "why": "Iron ore is turned into iron in a blast furnace, where the ore gives up its oxygen."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Brian Cox explains why time travels in one direction - BBC",
+    "channel": "BBC",
+    "mins": 5,
+    "youtube": "uQSoaiubuA0",
+    "why": "Brian Cox explains why scattered things do not un-scatter, the idea behind time's one direction."
+   }
+  }
+ ]
+}

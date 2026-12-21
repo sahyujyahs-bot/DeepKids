@@ -1,0 +1,23 @@
+{
+ "unit": "sci.order-chaos.chance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.who",
+   "value": "John Venn in the 1860s and Richard von Mises about 1919"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The roulette run of 26 blacks at Monte Carlo on 18 August 1913 (widely repeated in textbooks; no original casino record found, so the unit says 'is reported'). Second pass: still only later retellings (a BBC article of 2015 is the usual source).",
+    "Venn's 'Logic of Chance' dated 1866 and von Mises's frequency theory dated 1919 (two lookups did not confirm either year; the unit now says 'in the 1860s' and 'about 1919'). Bayes 1763, de Broglie 1927, Bohm 1952 and Everett 1957 are confirmed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 1 confirmed, 0 corrected, 1 softened, 2 left. Kerrich's counts of 4 heads after 10 tosses and 44 after 100 are confirmed."
+  }
+ ]
+}

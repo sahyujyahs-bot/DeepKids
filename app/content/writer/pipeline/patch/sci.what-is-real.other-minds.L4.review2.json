@@ -1,0 +1,57 @@
+{
+ "unit": "sci.what-is-real.other-minds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "Evidence from brains and behaviour makes it unreasonable to assume that only people have experiences. Where experience is a realistic possibility, it should be taken into account."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Programs can now write fluent reports about feelings. Theories disagree on whether experience depends on the pattern of activity or on living matter. No test separates the two."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Adrian Owen's team reported the first case in 2006, using a brain scanner. A 2024 study of several hundred such patients in several countries found signs of hidden awareness in about one in four."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The second clue, likeness, is strong for one reason: people are animals. Every animal alive today is our relative, near or distant. A dog's brain has the same main parts as yours. The same chemicals carry signals between a dog's nerve cells and between yours. Medicines that dull pain in people dull it in dogs, rats and fish. In 1871 Charles Darwin wrote that people and the other animals nearest to us differ in mind by degree and not by kind. In 1872 he wrote a whole book comparing how people, dogs, cats and monkeys show fear, anger and joy in their faces and bodies. Bodies changed step by step over a very long time. So it would be odd for experience to appear all at once in one kind of animal."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "Which is worse: treating a being who has feelings as if they had none, or treating a stone as if it had feelings?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "Draw a table: known from inside, known from outside, and not known. Put one fact about a friend in each column."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Round 2, one spoken answer. Do the same as round 1 for 10 new sips. This time the reader may ask one question after each sip. A question such as 'How was it?' is fine. The sipper answers in one short true sentence. The sipper must not use the words sour, plain or lemon. The reader then says 'sour' or 'plain'. Count the ticks."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Fold a sheet of paper into three columns and write the three headings. Choose one living being you can watch for a minute. A crow, an ant, a plant in a pot or a pet will do."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.kid",
+   "value": "Guess how many the reader will get right from the face alone. Guess again for one spoken answer. Write why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The same plant, the same window and the same place on the sill are used each day. The pot is turned round once, at the start, and then left. Water is given as usual, at the same times. A second plant of the same kind is left in the first position, for comparison, if you have one. The leaf tips are drawn each day from the same spot."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

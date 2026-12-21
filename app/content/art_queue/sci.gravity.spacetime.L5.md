@@ -1,0 +1,3 @@
+expl.9 | A round table with five people and their name cards: Einstein, Grossmann, Hilbert, Noether and Levi-Civita, passing pages of mathematics to one another. | warm flat illustration, notebook look, cream paper, no text
+expl.16 | A map of the world with four L-shaped detectors marked, the one in Maharashtra highlighted, and lines from all four crossing at one small patch of sky. | warm flat illustration, notebook look, cream paper, no text
+expl.17 | A bundle of thin lines starting side by side and slowly closing in to a point, with a small portrait of a man at a desk in Kolkata beside it. | warm flat illustration, notebook look, cream paper, no text

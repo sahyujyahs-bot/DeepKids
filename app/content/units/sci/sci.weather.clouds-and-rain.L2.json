@@ -86,7 +86,8 @@
      "explanation": "The Indian scholar of the 500s CE wrote in his Brihat Samhita about cloud kinds and signs of coming rain, from long watching of the sky. He studied the clouds to predict the monsoon."
     }
    ],
-   "art": "A girl walking on a misty hill road in Munnar, with tiny shining drops on her hair and a tea garden fading into the cloud behind her."
+   "art": "A girl walking on a misty hill road in Munnar, with tiny shining drops on her hair and a tea garden fading into the cloud behind her.",
+   "tier": "req"
   },
   {
    "concept": "Tiny drops float, big drops fall",
@@ -109,7 +110,8 @@
      "explanation": "Say that rising air in a cloud carries the drops up and keeps them aloft. They grow till they are too heavy for the updraft and then fall as rain."
     }
    ],
-   "art": "Two drops side by side: a big drop with a long arrow pointing down, and a tiny drop with a very short arrow and a curly arrow of rising air lifting it."
+   "art": "Two drops side by side: a big drop with a long arrow pointing down, and a tiny drop with a very short arrow and a curly arrow of rising air lifting it.",
+   "tier": "req"
   },
   {
    "concept": "Rain falls when tiny drops join",
@@ -132,7 +134,8 @@
      "explanation": "In cold clouds, ice crystals grow at the cost of water drops until they fall and melt as rain. Both ways happen, in different clouds."
     }
    ],
-   "art": "Inside a cloud: tiny drops bumping and joining into bigger and bigger drops, and the biggest one falling out of the bottom of the cloud as rain."
+   "art": "Inside a cloud: tiny drops bumping and joining into bigger and bigger drops, and the biggest one falling out of the bottom of the cloud as rain.",
+   "tier": "rec"
   },
   {
    "concept": "Where a cloud's water comes from",
@@ -155,7 +158,8 @@
      "explanation": "Says the Sun's heat lifts water from seas, rivers and plants into the air, and clouds make it fall again as rain."
     }
    ],
-   "art": "A simple loop: the sun warming the sea, wavy invisible lines rising, a cloud forming high up over hills, and rain falling into a river that flows back to the sea."
+   "art": "A simple loop: the sun warming the sea, wavy invisible lines rising, a cloud forming high up over hills, and rain falling into a river that flows back to the sea.",
+   "tier": "rec"
   },
   {
    "concept": "Why rain clouds look grey",
@@ -178,7 +182,8 @@
      "explanation": "See the same rain cloud from above and it is brilliant white, as the top is lit by the Sun. Grey is how a cloud looks from underneath."
     }
    ],
-   "art": "Two clouds: a thin white one with lots of sunlight passing through, and a tall thick one with a bright white top and a dark grey bottom, raining."
+   "art": "Two clouds: a thin white one with lots of sunlight passing through, and a tall thick one with a bright white top and a dark grey bottom, raining.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -507,7 +512,8 @@
       "why": "Each tiny drop was too small and light to run down. Only when many joined into one big drop did it slide. Mist is water: you saw the drops join into a running drop."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spray Plate: how many sprays until a drop runs down?\": spray bottle that makes a fine mist, steel plate, tray or an old newspaper, ruler or a 30 cm scale, dry cloth or towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -674,7 +680,8 @@
       "why": "Raindrops grow by joining. Some join many tiny drops, some join fewer, so they end up different sizes. The flour only shows how big each one was."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Raindrops in Atta: are all raindrops the same size?\": steel plate with a rim, atta or maida, tea strainer or a small sieve, sheet of paper with three circles drawn on it: small, rainy day. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -762,7 +769,8 @@
      ],
      "think": "If tiny drops float, how does a cloud ever make rain?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a spray bottle for fine mist, a torch lying with its light pointing across the table, a steel spoon and a cup of water; a dim corner shows a bright beam of mist."
   },
   {
    "id": "a2",
@@ -832,7 +840,8 @@
      ],
      "parent": "A thick cloud stops most of the sunlight, so its bottom looks grey. A thick cloud also holds more water, so its drops have more chances to join."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a notebook page with two columns labelled White and Grey, a pencil, and a window frame beside them showing a blue sky with white and grey clouds drifting."
   },
   {
    "id": "a3",
@@ -909,7 +918,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a window pane on a rainy day with big and small raindrops sliding down, and in front of it a sheet of paper with a pencil to mark which drops merge."
   }
  ],
  "games": [
@@ -1197,7 +1207,8 @@
      ],
      "parent": "You will probably find that rain came mostly on grey days. Some grey days stay dry too. A grey sky makes rain more likely, not certain."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a notebook open to a grid for four weeks, a grey crayon and a blue crayon beside it, and a window or balcony edge showing a grey sky."
   }
  ],
  "challenges": [
@@ -1288,7 +1299,8 @@
      "say": "Here are some ideas people use. What one thing would you change? Let us test it again.",
      "kid": "Pick one idea. Change one thing. Test again."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small paper doll cut from newspaper standing on a tray, a spray bottle of water, and a few home things such as a steel katori, a book and a cloth to build a shelter."
   }
  ],
  "worksheets": [

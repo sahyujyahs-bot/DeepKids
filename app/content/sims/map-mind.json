@@ -1,0 +1,57 @@
+{
+  "sci.mind.brain-and-nerves": [
+    {
+      "id": "nerve-message",
+      "title": "A message along a nerve",
+      "why": "Race a pulse along a bare fibre and a wrapped one, then watch chemical messengers cross the gap to a muscle."
+    },
+    {
+      "id": "reflex-arc",
+      "title": "A reflex: touch a hot tawa",
+      "why": "Slide through the first fraction of a second and see a reflex answer from the spinal cord before the brain has decided anything."
+    },
+    {
+      "id": "pupil-reflex",
+      "title": "The pupil reflex",
+      "why": "Change the light and watch the pupils of both eyes shrink and open, with the nerve path behind them."
+    }
+  ],
+  "sci.senses.more-senses": [
+    {
+      "id": "balance-team",
+      "title": "Balance is a team of three",
+      "why": "Shut the eyes, soften the floor or spin the room and watch the sway change as the brain loses helpers."
+    },
+    {
+      "id": "dizzy-canals",
+      "title": "Spinning and dizzy",
+      "why": "Spin the head and stop it: the fluid in the inner ear keeps moving, which is why you feel dizzy."
+    }
+  ],
+  "sci.plants.inside-plants": [
+    {
+      "id": "plant-cell-firm",
+      "title": "Inside a plant cell: firm or floppy",
+      "why": "Slide the water level: the water bag swells against the stiff wall and the stem stands, or it shrinks and the stem droops."
+    },
+    {
+      "id": "leaf-doors",
+      "title": "The doors in a leaf's skin",
+      "why": "Change light, water and dry air and watch the pores open and shut, letting carbon dioxide in and water vapour out."
+    }
+  ],
+  "sci.health.how-diseases-spread": [
+    {
+      "id": "outbreak-town",
+      "title": "An outbreak in a town",
+      "why": "Change how much people mix, who wears masks and who is vaccinated, and see when an outbreak grows or fades."
+    }
+  ],
+  "sci.body.immune-system": [
+    {
+      "id": "key-shop",
+      "title": "The Key Shop: defenders that fit",
+      "why": "Meet a germ with many kinds of defender cells: only the ones whose shape fits multiply, so more kinds means more germs found."
+    }
+  ]
+}

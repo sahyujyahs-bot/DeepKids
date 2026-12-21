@@ -43,7 +43,8 @@
     }
    ],
    "art": "A compass on a table with a wire lying across it joined to a cell, shown twice: with the circuit open and the needle pointing north, and with the circuit closed and the needle swung to one side.",
-   "context": "This card gives the discovery that started the subject: a current, with no magnet near, moves a compass needle."
+   "context": "This card gives the discovery that started the subject: a current, with no magnet near, moves a compass needle.",
+   "tier": "req"
   },
   {
    "concept": "The magnetic field goes round the wire in circles, and turns round when the current is reversed",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "The circular shape of the field round a wire has been mapped with compasses and iron filings countless times and is agreed.",
    "art": "A vertical wire passing through a horizontal card, with rings of iron filings on the card round the wire and four small compasses on the rings pointing round the circle.",
-   "context": "This card describes the shape of the field round one wire, which explains why the wire is coiled in the next card."
+   "context": "This card describes the shape of the field round one wire, which explains why the wire is coiled in the next card.",
+   "tier": "req"
   },
   {
    "concept": "Coiling the wire adds the fields of every turn together",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "That a current-carrying coil has the field of a bar magnet is measured and agreed.",
    "art": "A coil of wire joined to a cell with field lines running through the coil and looping round outside, the ends labelled N and S, beside a bar magnet with the same pattern of lines.",
-   "context": "This card shows why the wire is wound into a coil: every turn adds to the field."
+   "context": "This card shows why the wire is wound into a coil: every turn adds to the field.",
+   "tier": "req"
   },
   {
    "concept": "An iron core makes the coil's magnetism many times stronger: this is an electromagnet",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The strengthening effect of an iron core is measured and agreed. Where the iron's tiny magnets get their magnetism is taken up in a later card.",
    "art": "A cut-away nail inside a coil: on the left, with no current, small arrows inside the nail pointing every way, and on the right, with the current on, the arrows lined up and pins clinging to the tip.",
-   "context": "This card completes the electromagnet: a coil alone is weak, and an iron core multiplies it."
+   "context": "This card completes the electromagnet: a coil alone is weak, and an iron core multiplies it.",
+   "tier": "req"
   },
   {
    "concept": "Two ways to make a magnet: the stroke method and the electrical method",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "Two panels: a hand stroking a needle with a bar magnet in one direction with a curved return arrow in the air, and a nail in a coil joined to a cell, with the same lined-up arrows drawn inside both.",
-   "context": "This card puts the two methods of making a magnet side by side and shows they do the same work inside the metal."
+   "context": "This card puts the two methods of making a magnet side by side and shows they do the same work inside the metal.",
+   "tier": "rec"
   },
   {
    "concept": "Switch off the current, and the nail stops being a magnet: an electromagnet is a temporary magnet",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The difference between soft iron and hard steel is measured and agreed.",
    "art": "The same nail electromagnet shown twice: joined to the cell with pins hanging from the tip, and with the wire lifted off the cell and the pins falling, one pin still clinging.",
-   "context": "This card names the electromagnet's special feature: it can be switched off."
+   "context": "This card names the electromagnet's special feature: it can be switched off.",
+   "tier": "rec"
   },
   {
    "concept": "Three ways to make an electromagnet stronger: more turns, more current, an iron core",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "These three factors are measured and agreed by everyone who builds electromagnets.",
    "art": "Three pairs of nail electromagnets: 20 turns beside 40 turns, one cell beside two cells, and a pencil core beside a nail core, with more pins hanging from the second of each pair.",
-   "context": "This card gives the three things that decide an electromagnet's strength, each of which the child can test."
+   "context": "This card gives the three things that decide an electromagnet's strength, each of which the child can test.",
+   "tier": "req"
   },
   {
    "concept": "There is a ceiling: once the iron's tiny magnets are all lined up, more current adds little",
@@ -156,7 +163,8 @@
    "perspectives": [],
    "one_view": "Saturation of iron is measured and agreed.",
    "art": "A simple graph with current along the bottom and number of pins up the side: the line climbs steeply and then bends flat, with a nail drawn above the flat part in which every small arrow points the same way.",
-   "context": "This card pushes against the idea that more current always means more pull, by showing the limit set by the iron."
+   "context": "This card pushes against the idea that more current always means more pull, by showing the limit set by the iron.",
+   "tier": "rec"
   },
   {
    "concept": "Turn the cell round, and the electromagnet's north and south poles swap",
@@ -171,7 +179,8 @@
    "perspectives": [],
    "one_view": "That reversing the current reverses the poles is measured and agreed.",
    "art": "Two drawings of the same nail electromagnet with a compass at its tip: in the first the cell faces one way and the compass's red end points at the nail, in the second the cell is turned round and the white end points at the nail.",
-   "context": "This card shows something no permanent magnet can do: an electromagnet's poles can be swapped."
+   "context": "This card shows something no permanent magnet can do: an electromagnet's poles can be swapped.",
+   "tier": "req"
   },
   {
    "concept": "The coil gets hot, so home electromagnets use small cells for a few seconds, and never the wall socket",
@@ -186,7 +195,8 @@
    "perspectives": [],
    "one_view": "The heating of a wire by a current is measured and agreed, and the safety rule follows from it.",
    "art": "A hand holding a wire end to a small cell with a five-second timer beside it, and next to it a wall socket, a car battery and a power bank each crossed out in red.",
-   "context": "This card explains why the coil heats up and sets the safety rule for every electromagnet made at home."
+   "context": "This card explains why the coil heats up and sets the safety rule for every electromagnet made at home.",
+   "tier": "opt"
   },
   {
    "concept": "Magnets in everyday objects: some are permanent magnets and some are electromagnets",
@@ -202,7 +212,8 @@
    "perspectives": [],
    "one_view": "Which objects contain which kind of magnet is a matter of taking them apart and looking, and is agreed.",
    "art": "A cut-away view of a home with labels on a fridge door strip, a cupboard catch, a ceiling fan, a mixer, a doorbell and a speaker, permanent magnets marked with one colour and electromagnets with another.",
-   "context": "This card finds the magnets in a home and sorts them into the two kinds."
+   "context": "This card finds the magnets in a home and sorts them into the two kinds.",
+   "tier": "rec"
   },
   {
    "concept": "An electromagnet lets a small current do work far away: the bell, the relay and the telegraph",
@@ -217,7 +228,8 @@
    "perspectives": [],
    "one_view": "How the bell, the relay and the telegraph work is engineering fact and is agreed.",
    "art": "A cut-away electric bell showing the button, the cell, the coil on its iron core, the iron arm with a hammer, the spring and the gong, with small arrows showing the arm moving to and fro.",
-   "context": "This card shows the first great use of the electromagnet: making something happen at a distance."
+   "context": "This card shows the first great use of the electromagnet: making something happen at a distance.",
+   "tier": "opt"
   },
   {
    "concept": "A motor spins because an electromagnet keeps swapping its poles",
@@ -232,7 +244,8 @@
    "perspectives": [],
    "one_view": "How a motor turns is engineering fact and is agreed.",
    "art": "Three stages of a simple motor: a coil between a north and a south pole swinging towards them, the moment the current reverses and the coil's poles swap, and the coil pushed onward, with a curved arrow showing continuous spin.",
-   "context": "This card explains the motor as one use of the pole-swapping described earlier."
+   "context": "This card explains the motor as one use of the pole-swapping described earlier.",
+   "tier": "opt"
   },
   {
    "concept": "The other way round: a moving magnet makes an electric current",
@@ -255,7 +268,8 @@
     }
    ],
    "art": "A coil joined to a small meter with a bar magnet being pushed into the coil and the meter's needle swinging, and beside it the magnet at rest inside the coil with the needle at zero.",
-   "context": "This card gives the reverse effect, which is how nearly all electricity is made."
+   "context": "This card gives the reverse effect, which is how nearly all electricity is made.",
+   "tier": "rec"
   },
   {
    "concept": "Electricity and magnetism are two sides of one force, called electromagnetism, and light is its wave",
@@ -270,7 +284,8 @@
    "perspectives": [],
    "one_view": "That electricity and magnetism form one force, and that light is an electromagnetic wave, has been tested for over 150 years and is agreed. What a field is, underneath, comes in the last card.",
    "art": "A wave travelling to the right drawn as two rippling ribbons at right angles, one labelled electric and one labelled magnetic, with small pictures below of a radio tower, a microwave oven, a rainbow and an X-ray picture of a hand.",
-   "context": "This card joins the two halves of the lesson into one force, and shows that light belongs to it."
+   "context": "This card joins the two halves of the lesson into one force, and shows that light belongs to it.",
+   "tier": "opt"
   },
   {
    "concept": "The same push is called magnetic by one watcher and electric by another",
@@ -292,7 +307,8 @@
     }
    ],
    "art": "Two panels of the same scene: a child standing beside a wire watching a small charged speck fly past and curve, labelled 'magnetic', and the child riding alongside the speck with the wire sliding backward, labelled 'electric'.",
-   "context": "This card shows how deep the unity goes: the split into electric and magnetic depends on the watcher's motion."
+   "context": "This card shows how deep the unity goes: the split into electric and magnetic depends on the watcher's motion.",
+   "tier": "opt"
   },
   {
    "concept": "A permanent magnet has no cell inside: its magnetism comes from its electrons",
@@ -319,7 +335,8 @@
     }
    ],
    "art": "A zoom from a fridge magnet down to a grid of atoms, each with a small arrow, all pointing the same way, and one arrow enlarged and labelled 'electron: a tiny magnet' with a question mark beside the word 'spin'.",
-   "context": "This card answers what does the work inside a permanent magnet, and marks the point where the explanation stops."
+   "context": "This card answers what does the work inside a permanent magnet, and marks the point where the explanation stops.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth is a giant electromagnet",
@@ -342,7 +359,8 @@
     }
    ],
    "art": "A cut-away Earth showing the solid inner core, the swirling liquid outer core with looping current arrows, and magnetic field lines arching out from the south to the north, with a small compass on the surface.",
-   "context": "This card shows the largest electromagnet a child will ever stand on: the Earth."
+   "context": "This card shows the largest electromagnet a child will ever stand on: the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies run on tiny electric currents, so they make tiny magnetic fields",
@@ -365,7 +383,8 @@
     }
    ],
    "art": "A child's outline with a glowing heart and faint looping field lines reaching out of the chest, a small sensor beside the chest, and a sea turtle and a pigeon drawn nearby with small compass symbols.",
-   "context": "This card brings the lesson's rule into the child's own body: the heart is a very weak electromagnet."
+   "context": "This card brings the lesson's rule into the child's own body: the heart is a very weak electromagnet.",
+   "tier": "opt"
   },
   {
    "concept": "How strong can a magnet be? The tesla scale and superconducting electromagnets",
@@ -380,7 +399,8 @@
    "perspectives": [],
    "one_view": "These field strengths are measured values, and the behaviour of superconductors is agreed. Why some materials superconduct at higher temperatures than others is still being worked out.",
    "art": "A ladder of magnets from weak to strong with a tesla value beside each: the Earth, a fridge magnet, a nail electromagnet with a question mark, an MRI scanner, a collider magnet and a laboratory magnet at the top.",
-   "context": "This card gives the unit for magnetic strength and shows how engineers got past the limit set by iron."
+   "context": "This card gives the unit for magnetic strength and shows how engineers got past the limit set by iron.",
+   "tier": "opt"
   },
   {
    "concept": "What is a magnetic field? Science can measure it exactly, and cannot finally say what it is",
@@ -414,7 +434,8 @@
     }
    ],
    "art": "A nail electromagnet with a pin jumping across a gap towards its tip, the gap enlarged in a circle that shows three small pictures: empty space with a question mark, Faraday's lines, and a rippling surface.",
-   "context": "This card says plainly where the science of magnets runs out: the field is used every day, and nobody knows what it finally is."
+   "context": "This card says plainly where the science of magnets runs out: the field is used every day, and nobody knows what it finally is.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -998,7 +1019,7 @@
    "term": "Relativity",
    "meaning": "Einstein's way of describing motion, space and time, in which no watcher's view of motion is special.",
    "example": "Two watchers moving past each other may call the same push electric or magnetic, and relativity explains why both are right.",
-   "art": "Two watchers on different trains looking at one magnet."
+   "art": "PERSON: One bar magnet seen by two watchers on two trains moving past each other on parallel tracks, each watcher with a small arrow showing how the magnet seems to move to them, the magnet lying on a table between the tracks."
   },
   {
    "term": "Quantum",
@@ -1233,7 +1254,8 @@
       "why": "The nail lifted pins only while the current flowed. When you took the wire off the cell, the current stopped, and most of the nail's magnetism went."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Nail Magnet Test: how many pins does a nail lift with 20, 40 and 60 turns of wire?\": iron nail about 8, thin insulated wire, fresh 1.5-volt AA or D cell, steel pins, sticky tape, pencil, small piece of sandpaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1360,7 +1382,8 @@
      "parent": "A motor swaps the poles of its coil at just the right moment each turn, so that it is always pushed round. Your test shows the swap.",
      "think": "If you could swap the poles very fast, what would happen to a magnet standing near the nail?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Turn the cell round: do the poles of the electromagnet swap?\": nail with a coil of 40 turns from the Nail Magnet Test, fresh 1.5-volt AA or D cell, small compass, sticky tape, steel pins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1410,11 +1433,19 @@
       },
       {
        "f": "Lodestone. A natural dark rock that attracts iron.",
-       "b": "Permanent magnet. Nature made it magnetic."
+       "b": "Permanent magnet. Nature made it magnetic.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A needle stroked 40 times with a magnet.",
-       "b": "Permanent magnet. Hard steel keeps its magnetism."
+       "b": "Permanent magnet. Hard steel keeps its magnetism.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A magnetic fishing toy. A rod with a small magnet at its tip.",
@@ -1430,11 +1461,19 @@
       },
       {
        "f": "The dark stripe on an old bank card.",
-       "b": "Permanent magnet. Tiny magnetised patches hold the record."
+       "b": "Permanent magnet. Tiny magnetised patches hold the record.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The big disc on a scrap-yard crane.",
-       "b": "Electromagnet. It lifts iron when the current is on and drops it when the current is off."
+       "b": "Electromagnet. It lifts iron when the current is on and drops it when the current is off.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An electric doorbell. The hammer taps a gong when you press the button.",
@@ -1446,7 +1485,11 @@
       },
       {
        "f": "A ceiling fan's motor. Coils inside the fan.",
-       "b": "Electromagnet. The coils get current and make the fan turn."
+       "b": "Electromagnet. The coils get current and make the fan turn.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mixer-grinder motor. The coils inside spin the blades.",
@@ -1454,11 +1497,19 @@
       },
       {
        "f": "A hospital MRI scanner.",
-       "b": "Electromagnet. A very strong magnet made by a current in a coil."
+       "b": "Electromagnet. A very strong magnet made by a current in a coil.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A maglev train floating above its track.",
-       "b": "Electromagnet. Magnets made by currents lift the train."
+       "b": "Electromagnet. Magnets made by currents lift the train.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An induction cooktop. A flat coil under the glass.",
@@ -1494,23 +1545,43 @@
       },
       {
        "f": "A wooden spoon.",
-       "b": "Not a magnet. Wood has no tiny magnets to line up."
+       "b": "Not a magnet. Wood has no tiny magnets to line up.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic ruler.",
-       "b": "Not a magnet. Plastic is not magnetic."
+       "b": "Not a magnet. Plastic is not magnetic.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-26.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aluminium pot.",
-       "b": "Not a magnet. Aluminium is not attracted by a magnet."
+       "b": "Not a magnet. Aluminium is not attracted by a magnet.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-27.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper wire with no current in it.",
-       "b": "Not a magnet. Copper is not magnetic, and there is no current."
+       "b": "Not a magnet. Copper is not magnetic, and there is no current.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-28.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron nail that has not been magnetised.",
-       "b": "Not a magnet. It is made of iron, which a magnet can turn into a magnet, but it is not one yet."
+       "b": "Not a magnet. It is made of iron, which a magnet can turn into a magnet, but it is not one yet.",
+       "img": {
+        "src": "media/cards/electromagnets-L4-g1-0-29.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1719,7 +1790,8 @@
      "parent": "The needle should slowly turn to lie north and south. If it does not, stir the water gently and move the bowl away from steel. Dry the needle and put it away in a safe place.",
      "think": "How did you make a compass with a needle, a magnet and a leaf?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stroke a needle into a magnet and float it as a compass\": steel sewing needle, bar magnet or another strong magnet, bowl of water, small piece of dry leaf, stapler pins or small steel pins, small compass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1808,7 +1880,8 @@
      "parent": "A ceiling fan, a mixer and a pump have a motor with coils of wire, which are electromagnets when current flows. Do not take them apart.",
      "think": "Where in the home is a magnet that has to switch on and off?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet hunt at home: which things hold a paper clip?\": steel paper clip or a stapler pin, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1928,7 +2001,8 @@
      "parent": "Joining the cell was the only change, so the current must have caused the swing. With no current, the wire did nothing.",
      "think": "If a wire with a current can turn a needle, what do you think happens if many turns are wound together?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ørsted's test: a compass beside a wire with a current\": small compass, thin insulated wire about 1.5 metres long, fresh 1.5-volt AA or D cell, sticky tape, sandpaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2017,7 +2091,8 @@
      "parent": "Scientists measure the field at every point and cannot finally say what a field is made of. This is a good question to leave open. Never lift the paper and let the filings touch the magnet, since they are very hard to clean off.",
      "think": "What do you think is in the gap between the magnet and the filings?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"See a magnetic field: iron filings on paper above a magnet\": bar magnet or a strong magnet, iron filings, sheet of thin paper, tray or a large plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2156,7 +2231,8 @@
      "parent": "The result will differ for each needle. A gentle shake may change very little. If the needle lost its pull, stroking it again restores it. If it lost nothing, that is also a result worth writing down.",
      "think": "Why can a stroked needle be a permanent magnet while a nail in a coil is a temporary one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three days of magnets: which magnet keeps its pull?\": two steel sewing needles, bar magnet or a strong magnet, iron nail with a coil of 40 turns of wire, fresh 1.5-volt AA or D cell, stapler pins or small steel pins, small compass, small lidded plastic box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2283,7 +2359,8 @@
     "Use a permanent magnet to attract the steel and an electromagnet to drop it, and compare the two for lifting and for dropping.",
     "Add a pin counter: a card with squares, one for each pin lifted, and race against a friend's crane."
    ],
-   "your_turn": "Invent your own crane from things at home and test it against the plain nail crane. What did you change, what stayed the same and what did you find?"
+   "your_turn": "Invent your own crane from things at home and test it against the plain nail crane. What did you change, what stayed the same and what did you find?",
+   "art": "A tidy flat-lay on a plain table of everything for \"The scrap-yard crane: lift the iron, move it and drop it, and leave the rest\": iron nail or bolt, thin insulated wire about 2 metres long, one or two fresh 1.5-volt cells, ruler or stick, sticky tape, heap items: pins or clips, two plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

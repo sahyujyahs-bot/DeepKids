@@ -95,7 +95,8 @@
     "The cool shade under a tree or an umbrella on a sunny day."
    ],
    "perspectives": [],
-   "art": "A torch, a hand and a wall, with yellow light reaching the wall everywhere except behind the hand."
+   "art": "A torch, a hand and a wall, with yellow light reaching the wall everywhere except behind the hand.",
+   "tier": "req"
   },
   {
    "concept": "A shadow needs three things",
@@ -109,7 +110,8 @@
     "With no surface, you see no shadow. Shine the torch out of a window into the night sky and see."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a torch switched off with no shadow, a torch with no hand and a lit wall, and a torch with a hand and a dark shadow."
+   "art": "Three small pictures: a torch switched off with no shadow, a torch with no hand and a lit wall, and a torch with a hand and a dark shadow.",
+   "tier": "req"
   },
   {
    "concept": "Light travels in straight lines",
@@ -124,7 +126,8 @@
     "A shadow of your closed fist is a round lump, with no gaps. Open your hand and the gaps between the fingers appear."
    ],
    "perspectives": [],
-   "art": "Straight lines drawn with a ruler from a torch past the edges of a toy, meeting the edges of the toy's shadow on the wall."
+   "art": "Straight lines drawn with a ruler from a torch past the edges of a toy, meeting the edges of the toy's shadow on the wall.",
+   "tier": "req"
   },
   {
    "concept": "Nearer the light, bigger shadow",
@@ -137,7 +140,8 @@
     "In a shadow play, a puppeteer pulls a puppet back towards the lamp to make the shadow grow huge."
    ],
    "perspectives": [],
-   "art": "Three pictures of the same toy between a torch and a wall: next to the wall with a small shadow, halfway with a bigger one, and next to the torch with a huge one."
+   "art": "Three pictures of the same toy between a torch and a wall: next to the wall with a small shadow, halfway with a bigger one, and next to the torch with a huge one.",
+   "tier": "req"
   },
   {
    "concept": "Sharp shadows and fuzzy shadows",
@@ -151,7 +155,8 @@
     "On a cloudy day, the whole sky is the light, so shadows are soft or hard to see."
    ],
    "perspectives": [],
-   "art": "Two hand shadows side by side: one small and crisp, one big with a soft grey edge."
+   "art": "Two hand shadows side by side: one small and crisp, one big with a soft grey edge.",
+   "tier": "rec"
   },
   {
    "concept": "Which side a shadow falls on",
@@ -165,7 +170,8 @@
     "In the morning the Sun is in the east, so shadows point to the west."
    ],
    "perspectives": [],
-   "art": "A toy on a plate seen from above, with a torch on four sides in turn and the shadow pointing the opposite way each time."
+   "art": "A toy on a plate seen from above, with a torch on four sides in turn and the shadow pointing the opposite way each time.",
+   "tier": "rec"
   },
   {
    "concept": "Two lights, two shadows",
@@ -179,7 +185,11 @@
     "In a corridor with many ceiling lights, you can see a shadow of yourself under each light."
    ],
    "perspectives": [],
-   "art": "A toy lit by two torches from different sides, with two pale grey shadows on the wall and a darker patch where they overlap."
+   "art": "A toy lit by two torches from different sides, with two pale grey shadows on the wall and a darker patch where they overlap.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Is a shadow a thing?",
@@ -200,7 +210,8 @@
      "explanation": "A shadow is a place that gets less light than the places round it. It is not a thing made of something, but its edge and size follow exact rules, so it can be measured."
     }
    ],
-   "art": "A girl looking at her shadow on a wall, with three thought bubbles: a dark twin, a patch with no light, and a ruler measuring the shadow."
+   "art": "A girl looking at her shadow on a wall, with three thought bubbles: a dark twin, a patch with no light, and a ruler measuring the shadow.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings that sense shadows",
@@ -223,7 +234,8 @@
      "explanation": "They call the plant's growth an automatic response, set off by light-sensing parts called phytochromes."
     }
    ],
-   "art": "Two potted tulsi plants: one on their own in the sun, short and bushy, and one crowded by bigger plants, tall and thin."
+   "art": "Two potted tulsi plants: one on their own in the sun, short and bushy, and one crowded by bigger plants, tall and thin.",
+   "tier": "opt"
   },
   {
    "concept": "Shadow puppets in India and the world",
@@ -238,7 +250,8 @@
     "Wayang kulit in Indonesia."
    ],
    "perspectives": [],
-   "art": "A shadow-play stage at night: a white cloth glowing from oil lamps behind it, leather puppet shadows of an elephant and a king, and people sitting on mats in front."
+   "art": "A shadow-play stage at night: a white cloth glowing from oil lamps behind it, leather puppet shadows of an elephant and a king, and people sitting on mats in front.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -360,7 +373,7 @@
    "Why did the shadows nearly vanish when the tube light came on?"
   ],
   "art": [
-   "A dark Chennai flat in a power cut, with a grandmother lighting a small brass oil lamp on a dining table, far from the curtains.",
+   "PERSON: A dark Chennai flat in a power cut, with a grandmother lighting a small brass oil lamp on a dining table, far from the curtains. A warm yellow flame lights her hands and the table. Simple scene, no detailed face.",
    "A boy of 5 pointing in surprise at a huge shadow of his grandmother's head, with a hair bun, on the wall.",
    "A grandmother and a girl of 7 cutting an elephant out of an old biscuit box, with round-ended scissors.",
    "A boy holding a card elephant on a stick close to the lamp, and a giant elephant shadow filling the wall.",
@@ -393,11 +406,19 @@
       },
       {
        "f": "Make a shadow with a sharp, crisp edge.",
-       "b": "Hint: hold your hand close to the wall."
+       "b": "Hint: hold your hand close to the wall.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a shadow with a soft, fuzzy edge.",
-       "b": "Hint: hold your hand close to the torch."
+       "b": "Hint: hold your hand close to the torch.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a shadow that points to the door.",
@@ -409,7 +430,11 @@
       },
       {
        "f": "Make a round shadow with a steel plate.",
-       "b": "Hint: hold the plate so its flat face looks at the torch."
+       "b": "Hint: hold the plate so its flat face looks at the torch.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a thin line shadow with the same steel plate.",
@@ -417,7 +442,11 @@
       },
       {
        "f": "Make two shadows of one spoon.",
-       "b": "Hint: ask a grown-up to switch on a second light."
+       "b": "Hint: ask a grown-up to switch on a second light.",
+       "img": {
+        "src": "media/cards/shadows-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make your hand's shadow reach the top of the wall.",
@@ -516,11 +545,19 @@
      "items": [
       {
        "f": "Giant!",
-       "b": "Step close to the torch. Your shadow grows big."
+       "b": "Step close to the torch. Your shadow grows big.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tiny!",
-       "b": "Step close to the wall. Your shadow shrinks."
+       "b": "Step close to the wall. Your shadow shrinks.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gone!",
@@ -528,11 +565,19 @@
       },
       {
        "f": "Sharp!",
-       "b": "Stand close to the wall. The edge of your shadow gets crisp."
+       "b": "Stand close to the wall. The edge of your shadow gets crisp.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fuzzy!",
-       "b": "Stand close to the torch. The edge of your shadow goes soft."
+       "b": "Stand close to the torch. The edge of your shadow goes soft.",
+       "img": {
+        "src": "media/cards/shadows-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thin!",
@@ -782,7 +827,8 @@
       "why": "Close to the torch, the horse blocks a big part of the spreading light, so the shadow on the wall is big. If you picked the wall, try the test again and watch the shadow shrink as the toy moves to the wall."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Near or Far: when does a shadow grow?\": small toy that stands up by itself, torch, table or the floor, two sheets of paper, cellotape and a pencil, ruler about 30 centimetres long, three small paper strips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -917,7 +963,8 @@
       "why": "Each light makes its own shadow, so two lights make two shadows. If you picked one, try your test again with both lights on, and count."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Lights: how many shadows?\": two torches, small toy that stands up by itself, table or the floor next, pencil and the results table on paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1000,7 +1047,8 @@
       "why": "A shadow is the place light cannot reach. With the torch off, no light reaches the wall at all, so there is no dark patch to see. The shadow is gone at once."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Shadow, Lose a Shadow\": torch, room you can make dim. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1101,7 +1149,8 @@
      "kid": "Now make it grow huge, then shrink. Which way do you move it?",
      "think": "If you cut a mouth hole too, what would the shadow look like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Card Shadow Puppet\": thin card from an old box, pencil, scissors, ice-cream stick, cellotape, torch and a plain wall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1188,7 +1237,8 @@
       "why": "A shadow always falls on the side away from the light. The torch is on the left, so the shadow is on the right."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Does It Point?\": small toy or a steel tumbler, big sheet of paper or an old newspaper, torch, four pencils or four spoons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1271,7 +1321,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw a Shadow Portrait\": big sheet of paper or chart paper, torch on a pile of books, pencil and a black crayon, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1328,7 +1379,8 @@
      "kid": "Count its shadows. Why do you think there are so many?",
      "parent": "With two or more lights on, chairs and people have one shadow for each light. If sunlight comes in through a window in the day, look at the shadows it makes on the floor too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow Hunt at Home\": pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1437,7 +1489,8 @@
      "kid": "You are the puppeteer. Tell the story in your own words and move the puppets.",
      "parent": "Afterwards, let the audience ask the puppeteer one question about how the shadows were made."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Box Theatre Shadow Play\": big cardboard box, white paper, thin card from old boxes, ice-cream sticks, cellotape, torch or a grown-up's phone with the torch on. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1525,7 +1578,8 @@
      "say": "What would you change to make it even better?",
      "kid": "Pick one part you would change."
     }
-   ]
+   ],
+   "art": "Flat-lay: two steel spoons and a fork, a tea strainer, a paper plate with two holes poked in it, a roll of cellotape, a pencil and a torch pointing at a plain wall. Each item easy to tell apart."
   }
  ],
  "videos": [
@@ -1627,7 +1681,8 @@
    "a": 1,
    "why": "Each shadow is lit by the other torch. Only where the two shadows overlap does no light get in, so that part is dark.",
    "outcome": 4,
-   "how": "e2"
+   "how": "e2",
+   "card": 7
   },
   {
    "t": "mcq",

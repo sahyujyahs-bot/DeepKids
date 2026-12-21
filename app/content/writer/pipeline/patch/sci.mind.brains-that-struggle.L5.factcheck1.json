@@ -1,0 +1,48 @@
+{
+ "unit": "sci.mind.brains-that-struggle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Joy Milne, a retired nurse in Scotland, noticed that her husband's smell had changed. About ten years later he was found to have Parkinson's disease. Scientists tested her with T-shirts worn by people with and without the illness. She was reported to be right for 11 of 12. The twelfth person, whom she called ill, was diagnosed some months afterwards. Chemists led by Perdita Barran then found the molecules in skin oil that had changed. So the illness shows in the skin years early. In 2003 Heiko Braak proposed that it may begin in the gut or the nose and travel along nerves to the brain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Early signs appear in the gut and nose. Large studies in Denmark and Sweden looked at people whose main gut nerve had been cut. Some found the illness a little less often after the full cut, though the results were mixed and not all firm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A study in Hyderabad, led by Suvarna Alladi, reported that people who spoke two languages showed dementia about four and a half years later than people who spoke one, though some researchers say a study of patients only cannot prove the cause."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries, forgetting in old age was simply called senility, and people took it for a normal part of growing old. It fitted what they saw: many old people forgot, and no cause was visible. In 1901, in a hospital in Frankfurt, the doctor Alois Alzheimer met Auguste Deter. She was only 51, and she could not remember her husband's name. When she died in 1906, Alzheimer studied her brain with new stains and saw plaques and tangles. He reported them at a meeting in Tübingen. Little discussion followed. Solomon Carter Fuller, an African American doctor who had trained in Alzheimer's laboratory, published careful reviews of such cases in 1912. For sixty years the illness was thought to be a rare disease of middle age. Then, in 1976, the American doctor Robert Katzman argued that the common forgetting of old age was the same disease, and one of the biggest killers. In 1984 George Glenner and Caine Wong worked out what the plaques are made of. Old age itself was no longer the explanation."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "India has fewer than one psychiatrist for every lakh of people. So Vikram Patel and the group Sangath in Goa asked a bold question. Could ordinary people from the neighbourhood be trained to give a talking treatment? They trained local counsellors for a few weeks. In fair trials published in 2010 and 2017, people seen by these counsellors recovered more often than people given the usual care. In the 2010 trial the gain showed in government health centres, and not in private clinics. In the 2017 trial, of people with severe depression, about 64 of every 100 seen by a counsellor had recovered by three months, against about 39 of every 100 given usual care. In Zimbabwe, the psychiatrist Dixon Chibanda trained grandmothers to listen on wooden benches outside clinics. A trial in 2016 found that the Friendship Bench worked too."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "In Goa, trained neighbourhood counsellors gave talking treatment, and fair trials found that people recovered more often in public health centres."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Kampavata as a name for a shaking illness in later Ayurvedic writing, and the Charaka Samhita's chapter on illnesses of the mind (a reader of those texts should check; no verse numbers given).",
+    "Sarada Menon founding SCARF in 1984, The Banyan in 1993 and Action for Autism in 1991 (from memory of well-known sources; one more check)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All parts are planned on paper and have never been tried at home. Topic care: nothing in this lesson tests the child's own brain, mood or body, and no part should ask a child to judge whether a real person has a condition. Made-up cases must use made-up names. No advice on treatment is given, and the velvet bean card carries a warning not to try any plant as a medicine. Emergency wording: 112 first, and a trusted grown-up for worries. Words used with care: 'condition' and 'difference', never 'defect', and 'people with dementia', 'autistic people' (the term many autistic adults prefer). The main investigation is a paper model of a network and not of a real brain: say so in the experiment. Program check of the model: on a grid of 4 by 4 dots with 24 links, removing links in random order, the left-to-right path broke after 14 links on average, usually between 10 and 18, and at the extremes between 4 and 22. Later parts must not repeat neighbours' hands-on work: the Word Nobody Said Test, Chunk It, Pass the Story Along, the Mirror Star Test, Dominoes for a Spike, Beep and Check, the Colour Word Race, Roads for Six Hamlets, the Hurry Test, the Smile Count, the Doorway Test, Lost for Words, Know Their Name, Stop Name Choose, a Calm Corner, Feelings Charades, the Settling Bottle, Help Thatha Remember, a Door Cue. Fact check 8 Dec 2026: 17 items checked; 10 fine (India dementia estimate, lecanemab 27%, Alladi 4.5 years, Layton one third, Sukhareva 1925, Tele-MANAS 14416, Montagu 1957, Madras Dyslexia Association early 1990s, Milne 11 of 12, Goa and Zimbabwe trials named); 4 corrected or softened (Goa trial results stated exactly, Milne years, vagotomy studies mixed, 'nobody asked a question' softened); 2 left for a reader of the old texts or one more check."
+  }
+ ]
+}

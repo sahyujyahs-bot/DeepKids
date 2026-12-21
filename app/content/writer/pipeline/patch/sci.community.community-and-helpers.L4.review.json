@@ -1,0 +1,295 @@
+{
+ "unit": "sci.community.community-and-helpers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "The British researcher Robin Dunbar proposed in 1992 that a person can keep up around a hundred and fifty steady relationships. Other researchers have questioned that number."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "A person can keep up steady relationships with only around a hundred and fifty others."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "He found a link, across monkeys and apes, between the size of a part of the brain and the size of their groups. Extending the line to people gave around a hundred and fifty, close to the size of many villages and army units."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A hundred rupee note is printed on paper made from cotton. It costs only a rupee or two to make. You cannot eat it or wear it. A shopkeeper takes it for one reason. She is sure that the next person will take it from her. That person is sure too. This shared trust is what makes the note worth a hundred rupees. To protect the trust, one body controls the notes. The Reserve Bank of India, set up in 1935, issues them. Read a note. It says, 'I promise to pay the bearer the sum of one hundred rupees'. It is signed by the Governor of the Reserve Bank."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "A hundred rupee note is printed on special paper and costs only a rupee or two to make."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A hundred rupee note is a small piece of printed cotton that costs a rupee or two to make. So why will a shopkeeper who has never met you hand over a bag of rice for it? In this lesson you find out how many people stand behind one plate of food. You also learn which lasting arrangements, called institutions, keep a community going. You test swapping goods against using tokens, and see what money really does. Then you learn how banks, ATMs and phone payments work in India, and how to stay safe with them."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": "Answers vary. A strong answer says the note works through trust, since it costs a rupee or two to make. A gold coin has some worth in itself and still needs trust to work as money."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.why",
+   "value": "The paper costs a rupee or two. The note works because people trust that the next person will accept it."
+  },
+  {
+   "op": "set",
+   "path": "terms.26.example",
+   "value": "A farmer takes a loan to buy seed and pays the loan back after the harvest."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "List ten people who serve your lane. Include some whose work you see and some whose work you do not. Examples are a milk seller, a person who sells bus tickets, a sanitation worker and a gatekeeper. Circle five."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "If someone at home cooks dinner, no money changes hands. If a restaurant cooks the same dinner, it does. Is one of these worth more?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "When a water pipe bursts in a lane in Coimbatore, every home on the lane has the same problem. Neighbours share buckets until the pipe is mended."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "People who have never met can form a community, such as blood donors in a city. They answer the same call for a rare blood group."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "In ecology, a community means all the living beings in one place. These are the plants, the other animals, the fungi and the microbes, with the people among them. On this meaning your lane's community has far more members than its human animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "Interdependence means that the members of a group rely on each other. Each one needs what others do and is needed in turn."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "A school uniform needs a cotton farmer, a spinner, a weaver, a dyer and a tailor. It also needs a button maker and the people who made each of their tools."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "No single person on Earth knows how to make a pencil from nothing. Someone must grow the wood, mine the graphite, make the paint and shape the metal band."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "A surgeon, a nurse, a cleaner and the worker who makes the oxygen cylinders all have different jobs. An operation needs every one of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "They warned that when work is divided too finely, a worker repeats one small step all day. The worker then loses the joy and skill of making a whole thing. They wanted villages to make most of what they needed nearby, so that people knew who they depended on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "People are animals, and living in a community is far older than people. In a honeybee hive of tens of thousands, some bees feed the young and some build comb. Some guard the door and some fly out for nectar. A bee changes jobs as she grows older. A herd of Asian elephants is usually led by the oldest female. In dry years she leads the herd to water she visited long ago. Vampire bats in Central and South America feed on blood, and a bat who finds none for two or three nights may starve. Researchers saw bats give up part of their meal to a hungry roost mate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "In 1984 the American biologist Gerald Wilkinson reported that vampire bats share food mostly with relatives. They also share with roost mates who had shared with them before."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Weaver ants in a mango tree in Kerala hold leaf edges together in a chain. Other ants glue the edges with silk from their young."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "A community institution is an organisation with a set purpose, agreed rules and named roles. It goes on serving people even when the individuals working in it change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A kind neighbour may teach children to read. If she moves away, the teaching stops. A school is different. It has a purpose, rules, a timetable and posts that are filled again when someone leaves. So the school keeps teaching for a hundred years. That is what makes it an institution. Near most homes in India you can find a school, a health centre and an anganwadi for young children. You can also find a post office, a ration shop, a police station, a fire station, a library and a bank. Each one does a job that a family could not do alone, and each is open to everyone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Who pays the teacher at a government school, or the worker who mends the street light? Everyone does. People pay tax. Tax is money the law requires people to give the government. For example, a small part of the price of most things bought in a shop is tax. That money pays for roads, schools, health centres and street lights. Who decides how it is spent near your home? In a village, an elected panchayat does. In a town or city, an elected council does, and each ward has a councillor. By law, at least one-third of the seats in these bodies are kept for women, and in many states it is half."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.one_view",
+   "value": "How local government and taxes work in India is set out in law. The 73rd and 74th Amendments to the Constitution took effect in 1993."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "India has about two and a half lakh village panchayats. More than ten lakh of their elected members are women."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Some of the people who serve a community most directly are health workers, sanitation workers and anganwadi workers. They are often paid little and given less respect than their work deserves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Bezwada Wilson was born in Kolar Gold Fields in Karnataka, into a family forced into this work. Since the 1980s he has led a movement to end the cleaning of toilets and sewers by hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "Barter is the direct exchange of one good or service for another, with no money used. It works only when each person wants what the other has. The two must also agree how much of one thing is fair for the other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Now suppose everyone agrees to accept one thing in exchange for anything else. The weaver sells a towel for that thing, and uses it to buy fish from someone else. The two problems of barter are solved together. This agreed thing is money. It does three jobs. It passes from hand to hand, so you need not find a perfect swap partner. It measures, so every good has one price in rupees and not 45 rates. It stores, so the barber can keep today's earnings and buy rice next month. Anything can be money if people accept it. It also helps if it does not rot, is hard to copy, and is easy to carry and to divide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "In many Indian villages in the past, a potter or a blacksmith was paid a share of grain at harvest. This paid for a whole year's work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.one_view",
+   "value": "That a note works because people trust it is agreed by economists and by the Reserve Bank. Only the details of what keeps that trust strong are still studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A bank is an institution that looks after people's money. Money that a person puts into a bank is called a deposit. The bank keeps a record, called an account, of how much belongs to each person."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Since 2014, more than 50 crore basic bank accounts have been opened in India under one government scheme. More than half of them are held by women."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "Many banks will open a savings account for a child with a grown-up as guardian. Many also let a child of ten or older run their own account within limits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Cash kept at home can be stolen, burnt in a fire or washed away in a flood. A bank is a safer place. When a family puts money in a bank, the bank opens an account in their name. The account is a record of how much money is theirs. The family can take money out when they need it. In India, banks must follow the rules of the Reserve Bank. If a bank fails, a government body insures each person's deposits in that bank at present up to five lakh rupees. A passbook or a message on the phone shows every amount put in and taken out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Your money does not sit in a box with your name on it. The bank lends most of it to other people. A farmer borrows to buy seed. A woman borrows to open a tailoring shop. Money borrowed from a bank is called a loan. The borrower pays the loan back, with some extra. The extra is called interest. The bank shares a part of that interest with you, for letting your money be used. So savings in a bank slowly grow. Take a made-up example. If you keep 1,000 rupees in an account that pays 3 rupees a year on every 100, you will have 1,030 rupees after one year. Real rates change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "A bank keeps part of all deposits ready as cash. It knows that not everyone will come for their money on the same day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "A self-help group is a small group of neighbours, most often women, who save a fixed amount regularly and pool it. The pool is lent to members in turn."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A big bank is not the only way to save. For a long time many poor families, and above all women, could not get a bank loan. So they built their own ways. In a self-help group, ten to twenty neighbours each put in a small sum every week. The pool is lent to a member who needs it, and she pays it back with a little interest. Everyone knows everyone, so trust is strong. Kerala's Kudumbashree, begun in the late 1990s, links more than 45 lakh women in such neighbourhood groups. In 1974, in Ahmedabad, Ela Bhatt and thousands of women founded a bank of their own, the SEWA Bank. They sold vegetables and rolled incense sticks for a living."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "An ATM, or Automated Teller Machine, is a machine linked to bank records. A person with a bank card and a secret number called a PIN can take cash out of their account at any time of day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "UPI, the Unified Payments Interface, is a system in India. It moves money from one bank account to another within seconds, using an app on a phone. It was launched in 2016 by the National Payments Corporation of India."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "A bank keeps copies of its records in more than one place. A fire or a flood in one building does not wipe them out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Phone payments are fast and need no change. They leave a record, which makes cheating on taxes harder. So some people want cash to fade away. Others point to who would be left out. An elder who cannot read small print on a screen may struggle. So may a person with no smartphone or a worker in a place with no signal. So may someone who is blind and meets an app made without care. In a flood or a power cut, phones and ATMs can stop for days, and only cash works. Cash is also private. The answer most countries have reached so far is to keep both."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.definition",
+   "value": "Unpaid care work is work such as cooking, cleaning, fetching water and looking after children, elders and people who are ill. It is done without pay, mostly at home. It is usually left out when a country's economy is measured."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In a test called the ultimatum game, one person is given money and offers a share to a stranger. The stranger may refuse it so that both get nothing. Joseph Henrich and others ran it in 15 small societies around the world. In 2001 they reported that people nearly everywhere offered a real share, and many refused unfair offers. How much they offered differed from society to society."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In 2021 a team led by Patrik Lindenfors redid the sums with more data. They found that the answer could be anywhere from a handful to several hundred. They concluded that no single number can be drawn from brain size."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "People held that everyone once lived by swapping goods and that money was invented to end the trouble. It fitted common sense, since barter is plainly hard. Old accounts on clay and studies of living societies showed something else. People inside a community mostly shared and kept track of what they owed, long before coins existed."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You began with one plate and could not finish counting the people behind it. You then found that money, which looks like a thing, is trust that has been given a shape so that strangers can share it. Both findings say the same about a person: nobody stands alone, and what looks separate is held in a web. Consciousness is the ground that every member of that web arises from. So caring for the community and caring for oneself are not finally two things. Some thinkers hold that people are separate individuals who cooperate for their own gain, and that view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "We do not get our dinner from the kindness of the butcher, the brewer or the baker. We get it because each of them is working for their own living. On this view a community is made of separate persons, each looking after their own interest. Exchange is what turns that self-interest into benefit for all. No deeper oneness is needed to explain it."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Economists agree that the usual measure leaves them out. They do not agree on how to put a number on a parent's care or a river. They also disagree on whether a number is the right tool at all."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "For 2 players, the parent is the Reader every turn. For 3 or 4 players, the player on the left of the Answerer is the Reader. The roles move one place round after each card."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "If only two people play, each plays three traders. One person takes cards 1, 3 and 5, and the other takes cards 2, 4 and 6."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "This activity shows how many people stand behind one meal. You draw a web with the plate in the middle and the people who worked for it around it. Then you see how far the web grows."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.context",
+   "value": "This sheet checks that you can say how people in a community depend on each other. It also checks that you know what institutions do, and what barter, money and banks are."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "A ring of five people with arrows for goods in one direction. A token moves the other way, from each buyer to each seller."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "The idli and the note both led outward to many more people and beings, and the tracing never reached an edge. The world is joined by needs and by trust. Money is one way we have found to write that joining down."
+  }
+ ]
+}

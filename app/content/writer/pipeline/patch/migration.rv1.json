@@ -1,0 +1,121 @@
+{
+ "unit": "sci.animal-behaviour.migration.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Every year Amur falcons fly from Siberia to southern Africa, stopping in Nagaland on the way. Olive ridley turtles travel through the Bay of Bengal to nest on the beaches of Odisha and Tamil Nadu. Such regular journeys are called migration. How do the travellers hold a direction for thousands of kilometres? They use clues. The Sun shows direction by day, but clouds can hide the Sun. The stars work on clear nights only. The Earth's magnetism works day and night, under any cloud, but it is very weak. Smells carry on the wind, when the wind is right. Landmarks such as rivers and hills work only where the animal has been before. No single clue works everywhere. So travellers carry several, and check one against another."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "The first clue to be proved was the Sun. Caged migrating birds grow restless at the season when wild birds of their kind are travelling. They hop and flutter towards one side of the cage, the side facing the way they would fly. In about 1950 CE the German scientist Gustav Kramer kept starlings in a round cage with six windows. In spring they fluttered towards the same side of the cage each day, the side that matched the way their kind flies in spring. Then Kramer fixed a mirror outside each window. Now the sunlight seemed to come from a place 90 degrees round from the real Sun. The starlings turned their fluttering by about 90 degrees too. Under thick cloud they fluttered in no clear direction. So the starlings were steering by the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "He described rubbing a needle with a natural magnetic stone, so that the needle pointed south. He noted that the needle pointed a little away from true south. This is one of the earliest clear accounts of a magnetic needle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.one_view",
+   "value": "The Wiltschkos' findings have been repeated in many laboratories and with many kinds of bird. How the body does it is the next card."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Sea turtles have no older turtle to follow. Loggerhead turtles who hatch in Florida swim out into the Atlantic and spend years circling the ocean in a great ring of currents. A turtle who drifts out of the ring into cold water may die. Kenneth Lohmann and Catherine Lohmann tested hatchlings who had never been in the sea. Each hatchling swam in a round tank inside a set of coils. The coils copied the field of one place on the ring. Given the field of a spot near Portugal, hatchlings swam south. Given the field of a spot at the ring's southern edge, they swam north-west. Each time the direction was the one that would keep a real turtle inside the ring. So each field acted as a signpost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Sea turtles have no older turtle to follow. Loggerhead turtles who hatch in Florida swim out into the Atlantic and spend years circling the ocean in a great ring of currents. A turtle who drifts out of the ring into cold water may die. Kenneth Lohmann and Catherine Lohmann tested hatchlings who had never been in the sea. Each hatchling swam in a round tank inside a set of coils. The coils copied the field of one place on the ring. Given the field of a spot at the ring's northern edge, near Portugal, hatchlings swam one way. Given the field of a spot at the ring's southern edge, they swam another way. Each time the direction was the one that would turn a real turtle back into the ring. So each field acted as a signpost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Hatchlings given the magnetic field of the sea near Portugal swam in the direction that would keep a real turtle inside the warm ring of currents."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.b",
+   "value": "Best: STARS, the star paths she holds in memory. Navigators also read waves and birds, which are not on the tokens."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "In three trials a needle settles 14, 6 and 10 degrees east of north. What is the mean error?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": "10"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "(14 + 6 + 10) ÷ 3 = 30 ÷ 3 = 10 degrees."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.check.why",
+   "value": "The Earth turns once in 24 hours, so the Sun seems to move about 15 degrees each hour. The shadow turns round the stick at about the same average rate, in the opposite sense."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.check.options",
+   "value": [
+    "So the needle stays dry",
+    "So the magnet does not get tired",
+    "So the return swing does not undo the magnetising"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.check.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.check.options",
+   "value": [
+    "It makes the steel work better",
+    "It shows what happens when nothing magnetic comes near",
+    "Plastic is magnetic"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.check.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.check.options",
+   "value": [
+    "It stays still",
+    "It turns round the stick the same way all day, about 15 degrees an hour on average",
+    "It turns back and forth"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.check.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.check.options",
+   "value": [
+    "It makes the road brighter",
+    "It turns the lights off",
+    "It cuts the glow, so the sea side looks brighter"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.check.a",
+   "value": 2
+  }
+ ]
+}

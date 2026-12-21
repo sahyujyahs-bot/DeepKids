@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "How piped water reaches a town is engineering that can be traced step by step, and is agreed.",
    "art": "A long picture from left to right: rain on hills, a river, a cleaning works, a pump, a pipe under a road, a building and a tap.",
-   "context": "This card shows that water has travelled a long way before it reaches a tap."
+   "context": "This card shows that water has travelled a long way before it reaches a tap.",
+   "tier": "req"
   },
   {
    "concept": "Water reaches homes in many ways, and not every home has a tap",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "Five small scenes in a row: a kitchen tap, a tanker lorry with a queue of pots, a well with a rope, a handpump and a roof pipe filling a drum.",
-   "context": "This card names the different ways water arrives, so that no child thinks a tap is the only way."
+   "context": "This card names the different ways water arrives, so that no child thinks a tap is the only way.",
+   "tier": "req"
   },
   {
    "concept": "Why the water tank sits on the roof",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "That water runs down from a higher tank to lower taps is plain to see and is agreed.",
    "art": "A cut-open building with a tank on the roof, a pump at the bottom pushing water up one pipe, and water running down other pipes to taps on each floor.",
-   "context": "This card explains a thing most children have seen and few have asked about: the tank on the roof."
+   "context": "This card explains a thing most children have seen and few have asked about: the tank on the roof.",
+   "tier": "req"
   },
   {
    "concept": "Families store water because it does not come all day",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "Storing water is a practical answer to a supply that comes and goes. No other view is needed here.",
    "art": "A corner of a home with a clay matka on a stand, a steel pot with a lid and ladle, a row of bright plastic kudams and a blue drum.",
-   "context": "This card says why homes keep water in pots, buckets and tanks."
+   "context": "This card says why homes keep water in pots, buckets and tanks.",
+   "tier": "req"
   },
   {
    "concept": "A clay pot cools the water inside",
@@ -99,7 +103,11 @@
    "perspectives": [],
    "one_view": "Cooling by evaporation has been measured and is agreed.",
    "art": "A clay pot with tiny beads of water on its outer wall and small wavy arrows of warmth leaving it into the air.",
-   "context": "This card explains how a clay pot keeps water cool with no electricity."
+   "context": "This card explains how a clay pot keeps water cool with no electricity.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Clear water is not always clean water",
@@ -113,7 +121,8 @@
    "perspectives": [],
    "one_view": "That clear water can carry harmful germs has been shown many times and is agreed. Another lesson tells how to make water safe.",
    "art": "Two tumblers of clear water that look the same, one with a magnifying glass over it showing tiny wriggling germs, and a covered pot with a long ladle beside them.",
-   "context": "This card warns that eyes alone cannot tell if water is safe, and shows how to keep stored water clean."
+   "context": "This card warns that eyes alone cannot tell if water is safe, and shows how to keep stored water clean.",
+   "tier": "rec"
   },
   {
    "concept": "Still water left open invites mosquitoes",
@@ -127,7 +136,8 @@
    "perspectives": [],
    "one_view": "How mosquitoes breed in stored water, and how covering and scrubbing stops them, has been tested by health workers and is agreed.",
    "art": "An open blue drum with a mosquito landing on the water and tiny wrigglers below the surface, beside a covered drum with no mosquitoes.",
-   "context": "This card gives a second reason to cover stored water, even when the water is clean."
+   "context": "This card gives a second reason to cover stored water, even when the water is clean.",
+   "tier": "rec"
   },
   {
    "concept": "Water that looks used can still do another job",
@@ -149,7 +159,11 @@
     }
    ],
    "art": "A steel bowl of cloudy rice water being poured onto a potted tulsi plant.",
-   "context": "This card shows that 'dirty' depends on what the water is needed for next."
+   "context": "This card shows that 'dirty' depends on what the water is needed for next.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Wasted water is clean water that did no job",
@@ -165,7 +179,8 @@
    "perspectives": [],
    "one_view": "How much water each way of washing uses can be measured with a bucket, as you did. It is agreed.",
    "art": "Two buckets side by side, one nearly full under a label 'tap running' and one with a little water under a label 'one mug'.",
-   "context": "This card explains the result of the Running Tap Test and gives small ways to waste less."
+   "context": "This card explains the result of the Running Tap Test and gives small ways to waste less.",
+   "tier": "rec"
   },
   {
    "concept": "How much water one person uses in a day",
@@ -187,7 +202,8 @@
     }
    ],
    "art": "Seven buckets in a row, with one small tumbler beside them marked 'what you drink'.",
-   "context": "This card gives real numbers for a day's water, and shows how little of it is for drinking."
+   "context": "This card gives real numbers for a day's water, and shows how little of it is for drinking.",
+   "tier": "opt"
   },
   {
    "concept": "Water is heavy, and in homes without a tap someone carries it",
@@ -209,7 +225,12 @@
     }
    ],
    "art": "A girl, a boy and a man each carrying a bright plastic kudam along a lane, with a weighing scale showing 15 kilograms.",
-   "context": "This card lets you feel how heavy water is, and asks who does the carrying."
+   "context": "This card lets you feel how heavy water is, and asks who does the carrying.",
+   "tier": "opt",
+   "quiz": [
+    7,
+    11
+   ]
   },
   {
    "concept": "Other beings store and carry water too",
@@ -223,7 +244,8 @@
    "perspectives": [],
    "one_view": "These ways of carrying and storing water have been watched and recorded by people who study animals and plants.",
    "art": "A sandgrouse standing while small chicks drink from his wet belly feathers, a bee at a drop of water, and an elephant digging in a sandy riverbed.",
-   "context": "This card shows that finding, carrying and storing water is the work of every living being, people included."
+   "context": "This card shows that finding, carrying and storing water is the work of every living being, people included.",
+   "tier": "opt"
   },
   {
    "concept": "People in India have stored rain for thousands of years",
@@ -238,7 +260,8 @@
    "perspectives": [],
    "one_view": "These works still stand and can be visited. Their ages are estimates by people who study old places.",
    "art": "A chain of three village lakes with mud walls, water spilling from one to the next, and a stepwell with stairs going down to green water.",
-   "context": "This card shows how people stored water for whole towns, long before pipes and pumps."
+   "context": "This card shows how people stored water for whole towns, long before pipes and pumps.",
+   "tier": "opt"
   },
   {
    "concept": "Should water at home be free, or paid for?",
@@ -264,7 +287,8 @@
     }
    ],
    "art": "A balance scale with a coin on one side and a pot of water on the other, and a river with fish drawn below.",
-   "context": "This card gives the sides of an open argument about who should pay for water."
+   "context": "This card gives the sides of an open argument about who should pay for water.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -838,7 +862,8 @@
    ],
    "a": 2,
    "why": "A nearer tap gives back the hours that were spent carrying. Bigger pots are heavier, and asking a child to carry more takes away time from school.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -850,7 +875,8 @@
    ],
    "a": 1,
    "why": "Water is dirty only for the next job. A plant will take rinse water gladly. It is not for drinking, because it carries dirt.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -862,7 +888,8 @@
    ],
    "a": 0,
    "why": "A little water seeps through the clay and evaporates from the outside. Evaporating water takes warmth with it, so the pot cools. Clay does not make cold.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -886,7 +913,8 @@
    ],
    "a": 1,
    "why": "One litre of water weighs about one kilogram. So 10 litres weigh about 10 kilograms, which is as heavy as a full school bag.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -1597,7 +1625,8 @@
      "think": "Where did all the extra water go?",
      "parent": "The extra water ran away clean without a job to do. The test does not tell us how much water other jobs, such as a bath, need. Ask the child what else they would measure. Use the caught water to water plants or mop the floor, so that nothing is wasted."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Running Tap Test: how much water does a hand wash really need?\": bucket or a wide basin that fits under the tap, steel tumbler, one-litre bottle or a measuring jug, steel mug, bar of soap or liquid soap, clock or a phone timer, towel and a cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1713,7 +1742,8 @@
      "think": "If a wet cloth cools a tumbler, why might a matka work better on a dry day than a wet one?",
      "parent": "The test does not measure exactly how much cooler the water became, unless you used a thermometer. A matka also seeps through its clay, which is a different way of getting the outside wet."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two identical steel tumblers, one wrapped in a wet thin cotton cloth, a kitchen thermometer, a phone timer and a table fan."
   }
  ],
  "activities": [
@@ -1793,7 +1823,8 @@
      "think": "If one box in the journey stopped working, what would happen at the tumbler?",
      "parent": "Rain, a river, pumps, pipes, drivers and people all play a part."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with a drawn path from a cloud to a tap to a tumbler, crayons and pencils."
   },
   {
    "id": "a2",
@@ -1884,7 +1915,8 @@
      "think": "Why would a lid be important even for water that has been boiled?",
      "parent": "A lid, a ladle with a long handle, or a tap on the pot, and clean hands. Boiled water can be spoiled again if it is left uncovered."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dirty hand, clean ladle: keep the pot clean\": 2 steel bowls of clear water, pinch of turmeric powder, long-handled ladle or spoon, plate, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1949,7 +1981,8 @@
      "think": "If every home in your street did these four things, what would change?",
      "parent": "Let the child choose. Keep the promises small and real, so that they can be kept. Handwashing with soap is never skipped: saving water never means skipping a wash."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with a checklist of water-saving ideas and a pencil, a drawn dripping tap."
   },
   {
    "id": "a4",
@@ -2031,7 +2064,8 @@
      "think": "Who should carry the water, and how could a family decide?",
      "parent": "Say plainly that in many such homes the carriers are women and girls. Nothing about water makes it a woman's job."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a one-litre bottle of water, a bucket with a handle and a school bag set in a row."
   }
  ],
  "projects": [
@@ -2168,7 +2202,8 @@
      "think": "If every home in your street did this, how many buckets would be saved in a week?",
      "parent": "Do not worry about small numbers. The point is that clean water has a second job. Water used for plants or mopping does not need to be fresh from the tap."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a bucket with a lid, a steel tumbler, a small pot plant, a paper and a pencil."
   }
  ],
  "challenges": [
@@ -2276,7 +2311,8 @@
     "A bottle with a cap pierced by three holes that sprinkles like a shower, held over a bucket.",
     "A big bottle hung from a tree or a hook, with a thin string tied round the neck to tip it."
    ],
-   "your_turn": "Now invent your own hand-wash station. How little water can you use and still get clean hands?"
+   "your_turn": "Now invent your own hand-wash station. How little water can you use and still get clean hands?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A hand-wash station that uses less than a litre\": one-litre plastic bottle with a cap, push pin or a thick needle, string and sticky tape, bucket, mug, soap, turmeric powder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

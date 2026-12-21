@@ -70,7 +70,8 @@
     "A chair is made of wood, steel or plastic, because they are stiff and strong."
    ],
    "perspectives": [],
-   "art": "Three things with their jobs drawn beside them: a towel drying hands, a window with a tree outside, a chair with a child sitting on it."
+   "art": "Three things with their jobs drawn beside them: a towel drying hands, a window with a tree outside, a chair with a child sitting on it.",
+   "tier": "req"
   },
   {
    "concept": "Why water makes paper soft",
@@ -84,7 +85,8 @@
     "A cardboard box left in the rain goes soft and bends."
    ],
    "perspectives": [],
-   "art": "A close look at the torn edge of a paper, with tiny hair-like fibres sticking out, and a drop of water soaking in between them."
+   "art": "A close look at the torn edge of a paper, with tiny hair-like fibres sticking out, and a drop of water soaking in between them.",
+   "tier": "req"
   },
   {
    "concept": "Why a spoon is made of metal",
@@ -98,7 +100,8 @@
     "A wooden spoon is used to stir food in a non-stick pan, because it does not scratch."
    ],
    "perspectives": [],
-   "art": "A steel spoon in a bowl of hot payasam with steam rising, next to a wooden spoon in a pan."
+   "art": "A steel spoon in a bowl of hot payasam with steam rising, next to a wooden spoon in a pan.",
+   "tier": "rec"
   },
   {
    "concept": "Why a raincoat is made of plastic",
@@ -112,7 +115,8 @@
     "An umbrella has a cloth cover with a waterproof layer on it."
    ],
    "perspectives": [],
-   "art": "Four children in the rain: one in a soggy paper raincoat, one in a dripping cotton coat, one stiff in a steel coat, and one happy in a plastic raincoat."
+   "art": "Four children in the rain: one in a soggy paper raincoat, one in a dripping cotton coat, one stiff in a steel coat, and one happy in a plastic raincoat.",
+   "tier": "rec"
   },
   {
    "concept": "One job, many materials",
@@ -138,7 +142,8 @@
      "explanation": "Paper plates are easy for a party. But some have a thin plastic layer inside, so they do not rot well in the soil."
     }
    ],
-   "art": "Three plates side by side with rice and sambar on each: a green banana leaf, a shiny steel plate and a white paper plate."
+   "art": "Three plates side by side with rice and sambar on each: a green banana leaf, a shiny steel plate and a white paper plate.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -230,7 +235,7 @@
   "art": [
    "A girl and a small boy in a fourth-floor flat in Kochi, watching heavy monsoon rain from the window.",
    "A grandmother folding a newspaper boat at a table, with the two children watching closely.",
-   "Two paper boats sailing on a stream of rainwater along the side of a building, past parked scooters.",
+   "Two small paper boats sailing on a stream of rainwater along the side of a building, past a row of parked scooters, with raindrop ripples.",
    "A soggy paper boat folded in half in the water, and the girl squeezing water out of it.",
    "The girl holding down the folds of a cut-open milk packet while her grandmother presses it flat.",
    "Two shiny plastic boats spinning in a little whirl of rainwater, with the boy shouting with joy."
@@ -363,27 +368,51 @@
      "items": [
       {
        "f": "Stir hot sambar",
-       "b": "Steel: it stays stiff in hot food."
+       "b": "Steel: it stays stiff in hot food.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Keep a school bag dry in the rain",
-       "b": "Plastic: it is waterproof."
+       "b": "Plastic: it is waterproof.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wipe up spilt milk",
-       "b": "Cloth: it absorbs the milk."
+       "b": "Cloth: it absorbs the milk.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a birthday card",
-       "b": "Paper: you can fold it and draw on it."
+       "b": "Paper: you can fold it and draw on it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cut vegetables",
-       "b": "Steel: a knife must be stiff and sharp."
+       "b": "Steel: a knife must be stiff and sharp.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carry water to the plants",
-       "b": "Plastic or steel: both keep water in."
+       "b": "Plastic or steel: both keep water in.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry your hair after a bath",
@@ -391,7 +420,11 @@
       },
       {
        "f": "Write a list for the shop",
-       "b": "Paper: you can write on it."
+       "b": "Paper: you can write on it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cover a scooter seat in the rain",
@@ -403,11 +436,19 @@
       },
       {
        "f": "Wrap a gift",
-       "b": "Paper: it folds well and you can draw on it."
+       "b": "Paper: it folds well and you can draw on it.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a pot that goes on the stove",
-       "b": "Steel: it does not melt or burn on the flame."
+       "b": "Steel: it does not melt or burn on the flame.",
+       "img": {
+        "src": "media/cards/using-materials-L1-g2-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -688,7 +729,8 @@
       "why": "Steel does not soak up water, so it stays stiff. The newspaper and the card soaked up water and went soft. If a paper spoon was slow to go soft, it still goes soft with more time."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spoon Test: which spoon still works after a bath?\": steel spoon, half a sheet of newspaper, strip of thin plain brown card from an empty biscuit or cereal box, sticky tape, two bowls: one half full of water, small bowl of thick curd, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -818,7 +860,8 @@
       "why": "Plastic is waterproof, so the rain could not get through. The paper and the cloth absorbed the water and let it reach the biscuit."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Biscuit in the Rain: which wrapper keeps it dry?\": 4 plain biscuits, piece of a clean plastic bag, paper napkin or a piece of newspaper, cotton hanky or a scrap of cotton cloth, steel plate or a tray, tumbler of water and a spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -921,7 +964,8 @@
      ],
      "parent": "This is the key idea. Being waterproof is right for a raincoat and wrong for a towel. The job decides which material is right."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mop the Spill: which material soaks up water?\": steel plate, spoon and a tumbler of water, piece of a plastic bag, piece of kitchen foil, piece of newspaper, piece of cotton cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -996,7 +1040,8 @@
      ]
     }
    ],
-   "problem": "Paper is made of tiny plant threads called fibres. Dry fibres hold on to each other tightly, so dry paper is stiff. Water gets in between the fibres and loosens their hold, so wet paper goes soft. In this game you and your family act out the fibres, to see how water pulls them apart."
+   "problem": "Paper is made of tiny plant threads called fibres. Dry fibres hold on to each other tightly, so dry paper is stiff. Water gets in between the fibres and loosens their hold, so wet paper goes soft. In this game you and your family act out the fibres, to see how water pulls them apart.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold Hands Like Paper\": small bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1093,7 +1138,8 @@
      "wait": "Do this on the third day.",
      "parent": "Write the swap and what goes wrong under the drawing, in your child's words."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Book of Right Materials\": 2 sheets of paper, crayons or colour pencils, stapler or a needle and thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1190,7 +1236,8 @@
      "kid": "Tell your grown-up one thing you would change.",
      "parent": "If the spoon failed, ask which part let the water in, and how to cover that part. If it worked, ask which part might fail first if you used it for a week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Spoon That Works\": clean plastic bottle cap, ice-cream sticks or a pencil, kitchen foil, card from an empty box, sticky tape, big leaf, two bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

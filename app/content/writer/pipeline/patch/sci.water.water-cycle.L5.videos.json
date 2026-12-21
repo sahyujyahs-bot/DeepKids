@@ -1,0 +1,38 @@
+{
+ "unit": "sci.water.water-cycle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "NASA | Earth's Water Cycle",
+    "channel": "NASA Goddard",
+    "mins": 6,
+    "youtube": "oaDkph9yQBs",
+    "why": "To see where Earth's water is stored, and how it moves between sea, sky, ground and ice."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Erosion and sedimentation: How rivers shape the landscape",
+    "channel": "Geography Lessons",
+    "mins": 3,
+    "youtube": "EMwGPPJ1Umk",
+    "why": "To see how a river wears away rock and drops mud, shaping valleys and the land around them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Do Trees Transport Water from Roots to Leaves?",
+    "channel": "California Academy of Sciences",
+    "mins": 2,
+    "youtube": "9-dicqNoODg",
+    "why": "To see how water is carried up from the roots and leaves a plant through its leaves."
+   }
+  }
+ ]
+}

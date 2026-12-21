@@ -1,0 +1,15 @@
+{
+ "unit": "sci.frontiers.human-enhancement.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The 2017 study found a more efficient take-off. It was worth at least 13 centimetres to the best jumper with a blade, and the researchers suggested separate classes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "When people expect to find a fact later, they spend less effort remembering the fact itself, and more remembering where it is kept."
+  }
+ ]
+}

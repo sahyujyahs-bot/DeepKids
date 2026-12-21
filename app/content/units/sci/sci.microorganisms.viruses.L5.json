@@ -181,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "A ribosome in the middle with two message strands approaching it, one plain and one marked with a small V, and the same chain of beads starting to grow from either.",
-   "context": "This card explains what it means for a virus to take over a cell, and why a cell builds the virus at all."
+   "context": "This card explains what it means for a virus to take over a cell, and why a cell builds the virus at all.",
+   "tier": "req"
   },
   {
    "concept": "The quiet gap: why nothing seems to happen at first",
@@ -195,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "A line graph that lies flat along the bottom for a long stretch and then jumps straight up in one step, with a small bacterium drawn under the flat part and a burst bacterium under the jump.",
-   "context": "This card explains why nothing seems to happen for a while after a virus gets into a cell, or into a person."
+   "context": "This card explains why nothing seems to happen for a while after a virus gets into a cell, or into a person.",
+   "tier": "req"
   },
   {
    "concept": "How some viruses make sure their own messages are read first",
@@ -209,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "Two message strands side by side, the plain one with its front tip snipped off by tiny scissors and the tip being fixed onto the strand marked V.",
-   "context": "This card explains the extra tricks that viruses such as polio and flu use, so that a cell reads the virus's messages before the cell's own."
+   "context": "This card explains the extra tricks that viruses such as polio and flu use, so that a cell reads the virus's messages before the cell's own.",
+   "tier": "req"
   },
   {
    "concept": "Three ways to carry on: burst, bud or hide",
@@ -223,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "Three cells in a row: the first split open with particles flying out, the second with small bubbles pinching off the surface, and the third whole and calm with a short marked stretch inside the DNA.",
-   "context": "This card explains the three things a virus can do after entering a cell: burst out, bud out, or stay hidden for a long time."
+   "context": "This card explains the three things a virus can do after entering a cell: burst out, bud out, or stay hidden for a long time.",
+   "tier": "req"
   },
   {
    "concept": "The cell fights back: interferon, the first alarm",
@@ -237,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "One cell with a virus inside sending out a ring of small dots, and the neighbouring cells drawn with half their ribosomes resting.",
-   "context": "This card explains how a cell that has been infected warns the cells nearby, hours before the body makes any antibodies."
+   "context": "This card explains how a cell that has been infected warns the cells nearby, hours before the body makes any antibodies.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria remember viruses too: CRISPR",
@@ -251,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "A bacterium with a small scissor-shaped protein holding a short guide strand up against an incoming phage DNA thread, and behind it a row of short striped pieces in the bacterium's chromosome.",
-   "context": "This card explains how bacteria keep a record of the viruses who attacked them, and how that record became a tool for editing genes."
+   "context": "This card explains how bacteria keep a record of the viruses who attacked them, and how that record became a tool for editing genes.",
+   "tier": "rec"
   },
   {
    "concept": "What a vaccine shows the body",
@@ -265,7 +271,8 @@
    ],
    "perspectives": [],
    "art": "Two timelines one above the other: on the top one a virus curve rises high before an antibody curve begins, and on the bottom one the antibody curve begins early and the virus curve stays low.",
-   "context": "This card explains what a vaccine does: it lets the body meet the shape of a germ early, so that the real germ is met in time."
+   "context": "This card explains what a vaccine does: it lets the body meet the shape of a germ early, so that the real germ is met in time.",
+   "tier": "rec"
   },
   {
    "concept": "Four kinds of vaccine",
@@ -279,7 +286,8 @@
    ],
    "perspectives": [],
    "art": "Four small panels in a row: a whole virus with a smiling weak look, a whole virus with a broken thread inside, a single spike on its own, and a short message strand inside a fat bubble.",
-   "context": "This card explains the four main kinds of vaccine and gives Indian examples of each."
+   "context": "This card explains the four main kinds of vaccine and gives Indian examples of each.",
+   "tier": "rec"
   },
   {
    "concept": "A message as a vaccine: the work of Katalin Karikó",
@@ -293,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A woman scientist at a laboratory bench holding up a small tube, with a drawing beside her of a message strand in which one letter is circled and swapped.",
-   "context": "This card tells how Katalin Karikó and Drew Weissman made it possible to use a message of mRNA as a vaccine."
+   "context": "This card tells how Katalin Karikó and Drew Weissman made it possible to use a message of mRNA as a vaccine.",
+   "tier": "rec"
   },
   {
    "concept": "Why some vaccines last and some must change",
@@ -307,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "Three rows of virus particles: the first row all identical, the second row each slightly different from the last, and the third row a crowd of many clearly different types.",
-   "context": "This card explains why the measles vaccine lasts for years, why the flu vaccine changes every year, and why the common cold has no vaccine."
+   "context": "This card explains why the measles vaccine lasts for years, why the flu vaccine changes every year, and why the common cold has no vaccine.",
+   "tier": "rec"
   },
   {
    "concept": "Ending a virus for good",
@@ -321,7 +331,8 @@
    ],
    "perspectives": [],
    "art": "A health worker at a railway platform in India putting two drops into the mouth of a small child held by her mother, with a marker pen ready to mark the child's little finger.",
-   "context": "This card explains why smallpox could be ended for good, how India ended wild polio, and why some viruses cannot be ended that way."
+   "context": "This card explains why smallpox could be ended for good, how India ended wild polio, and why some viruses cannot be ended that way.",
+   "tier": "rec"
   },
   {
    "concept": "Hidden viruses that stayed: virus DNA in our own genome",
@@ -335,7 +346,8 @@
    ],
    "perspectives": [],
    "art": "A long strand of DNA drawn as a ribbon with a few short sections shaded and labelled 'once a virus', and a small drawing of a baby joined to a placenta beside one of them.",
-   "context": "This card explains how the genomes of ancient viruses came to be part of human DNA, and what one of their genes does in us today."
+   "context": "This card explains how the genomes of ancient viruses came to be part of human DNA, and what one of their genes does in us today.",
+   "tier": "opt"
   },
   {
    "concept": "Prions: a shape that gets copied",
@@ -349,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "A row of neat coiled proteins on a cell surface, with a flat folded one at the left end touching its neighbour, which is half unwound and flattening.",
-   "context": "This card explains what a prion is, and how a shape can be passed from one protein to the next without any genes."
+   "context": "This card explains what a prion is, and how a shape can be passed from one protein to the next without any genes.",
+   "tier": "rec"
   },
   {
    "concept": "Are prions always harmful?",
@@ -375,7 +388,8 @@
     }
    ],
    "art": "Two dishes of yeast colonies side by side, one white and one pink, with a small folded protein drawn above each.",
-   "context": "This card is about a question scientists still argue over: whether a prion is always a harmful accident, or sometimes something a cell uses."
+   "context": "This card is about a question scientists still argue over: whether a prion is always a harmful accident, or sometimes something a cell uses.",
+   "tier": "opt"
   },
   {
    "concept": "Viroids: a bare loop of RNA",
@@ -389,7 +403,8 @@
    ],
    "perspectives": [],
    "art": "A coconut grove in which several palms have lost their crowns and stand as bare trunks, with a harvesting blade leaning against the nearest one.",
-   "context": "This card explains what a viroid is, how a plant's own enzyme copies them, and how they killed millions of coconut palms."
+   "context": "This card explains what a viroid is, how a plant's own enzyme copies them, and how they killed millions of coconut palms.",
+   "tier": "rec"
   },
   {
    "concept": "Where did viroids come from?",
@@ -415,7 +430,8 @@
     }
    ],
    "art": "A timeline of life from four billion years ago to today with a small RNA loop drawn at the far left with a question mark, and another at the far right inside a potato plant.",
-   "context": "This card is about an open question: whether viroids are left over from the time before cells, or escaped from plant cells later."
+   "context": "This card is about an open question: whether viroids are left over from the time before cells, or escaped from plant cells later.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -606,31 +622,59 @@
      "items": [
       {
        "f": "Step 1: ATTACH",
-       "b": "A spike on the virus's coat fits a receptor on the cell, and the two stick together."
+       "b": "A spike on the virus's coat fits a receptor on the cell, and the two stick together.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 2: ENTER",
-       "b": "The cell takes the virus in, or the virus's envelope joins with the cell's membrane."
+       "b": "The cell takes the virus in, or the virus's envelope joins with the cell's membrane.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 3: UNCOAT",
-       "b": "The coat comes apart and the genome is free inside the cell. No whole virus exists in the cell now."
+       "b": "The coat comes apart and the genome is free inside the cell. No whole virus exists in the cell now.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 4: READ",
-       "b": "The cell's ribosomes build virus proteins from the virus's messages."
+       "b": "The cell's ribosomes build virus proteins from the virus's messages.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 5: COPY",
-       "b": "The virus genome is copied many times, using the cell's materials."
+       "b": "The virus genome is copied many times, using the cell's materials.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 6: ASSEMBLE",
-       "b": "New coat proteins and new genomes come together as new virus particles."
+       "b": "New coat proteins and new genomes come together as new virus particles.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 7: LEAVE",
-       "b": "The new particles burst the cell, or bud out through the cell's membrane."
+       "b": "The new particles burst the cell, or bud out through the cell's membrane.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1204,7 +1248,8 @@
      "parent": "Now you can explain. A ribosome builds from whichever message it meets. More virus messages means more virus jobs. The model leaves out the cell's defences and the tricks of real viruses.",
      "context": "This is the last step of the Factory Test. Here you compare your two runs of the model cell and say what the model shows and what it leaves out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Factory Test: whose jobs get done inside an infected cell?\": white chana, sketch pen or marker, steel tumbler or a small dabba that you cannot see into from the side, small bowl, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1365,7 +1410,8 @@
      "parent": "Now you can explain. Acid from the lemon made the milk protein, called casein, tangle into lumps. The lumps do not make other casein tangle. In almost every protein, a changed form does not pass its change on. A prion is the rare protein whose changed form does. No kitchen test can show a prion at work, so this test shows what a prion is not. If your family eats eggs, try a piece of boiled egg white in raw egg white. The raw egg white stays raw.",
      "context": "This is the last step of Lemon, Chhena or Nothing. Here you say what the test showed about whether a changed protein can change the protein beside it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Lemon, Chhena or Nothing: can changed milk change fresh milk?\": milk, lemon, small steel tumblers or glasses, tea strainer and a teaspoon, small pan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1445,7 +1491,8 @@
      "parent": "Signs, labels, recipes and forwarded messages are good finds. Do not explain the link to viruses yet. The Factory Test comes next, and it will raise the question again.",
      "context": "This is the last step of Whose Note Is It? Here you talk about why people follow written instructions without knowing who wrote them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whose Note Is It? Do people follow a message without asking who sent it?\": slip of paper and a pen, family member who has not seen this page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1542,7 +1589,8 @@
      "parent": "Antibodies fit by shape, so a slightly changed coat is still partly recognised. After enough changes a new vaccine is needed. A person's memory is not an antibody. The model shows only that recognition by shape fades step by step.",
      "context": "This is the last step of Drift Cards. Here you look at the answers and link them to a virus whose coat changes a little every year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Drift Cards: how much can a pattern change before you stop knowing it?\": paper cut into 6 squares, pencil and a ruler, one or two family members. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1642,7 +1690,8 @@
      "parent": "Turmeric is not a viroid. It stands for something carried on a blade from one cut to the next. A real viroid is copied in each new plant, so a faint trace is enough.",
      "context": "This is the last step of the Knife Trail. Here you compare an unwiped knife with a wiped one, and think about tools that carry viroids between plants."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Knife Trail: how far does one blade carry it?\": ripe bananas, butter knife, turmeric powder mixed with a few drops of water into a paste, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1745,7 +1794,8 @@
      "parent": "A paper model shows three things only: the same chain can have two shapes, one shape stacks, and stacks hold together. It does not show why a real prion makes its neighbour refold.",
      "context": "This is the last step of Fold It Wrong. Here you refold a paper coil into a zigzag and ask what changed, as a model of a normal protein becoming a prion."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fold It Wrong: one strip of paper, two shapes\": strips of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1812,7 +1862,8 @@
      "parent": "About one person in three gets shingles at some time, mostly after sixty. An adult shingles vaccine exists. This activity is for wondering and not for worry.",
      "context": "This is the last step of Sleeping Guests. Here you work out how many years each person in your family has carried the hidden chickenpox virus."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sleeping Guests: which viruses has my family carried, and for how long?\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1923,7 +1974,8 @@
      "parent": "Good rules to suggest if your child is stuck: the virus removes two plain grains each round, or the cell starts fighting back only from round 4.",
      "context": "This is day 4 of Four Rules, Four Days. Here you test a rule of your own on the Factory Test and write a one-page report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Rules, Four Days: my own takeover trial\": grains, notebook and a pencil, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2025,7 +2077,8 @@
      ],
      "context": "This is the last step of Which Part Shall We Show? Here the made-up virus K changes their spike, and you decide what to do with your vaccine plan."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Part Shall We Show? Plan a vaccine for a made-up virus\": paper and a pencil, ruler, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2119,7 +2172,8 @@
      ],
      "context": "This is the last step of the Wet Road. Here you improve your wrapper and compare it with the fat bubble that carries the mRNA in a vaccine."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wet Road: wrap a message so that it arrives\": thin paper or tissue paper, sketch pen, bowl of water, little cooking oil or ghee, wax crayon, pieces of an old plastic bag, kitchen foil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

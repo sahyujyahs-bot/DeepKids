@@ -1,0 +1,40 @@
+{
+ "unit": "sci.animal-behaviour.animal-communication.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "A researcher scores the birds' answers while knowing which call she played. What can go wrong? How can a helper fix it?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.5",
+   "value": "Bonobo study (Berthet 2025): the 2026 'Wartel' re-analysis named in an earlier draft could not be found and was removed; the card now cites only Zuberbuhler's 2025 comment that meanings were inferred from context, not tested. Check whether a published reply or correction exists."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.6",
+   "value": "New in the rewrite, written from memory: Evans, Evans and Marler 1993 details (hawk film overhead, raccoon film at ground level, hens' responses to calls alone); Karakashian, Gyger and Marler 1988 audience effect; Manser 2001 (calls change with predator kind and distance); Ramakrishnan and Coss 2000 (abstract confirms urban monkeys did not recognise the calls and adults recognised best; the detail of how forest monkeys moved was removed); Suzuki 2018 stick test; pied babbler 'come to me' call used in group movement; Campbell's monkey 'krak-oo' for general disturbance; Berthet 2025 figures (700 recordings, about 300 features of context, four combinations of which three change meaning) and the 'peep' and 'whistle' glosses; marmoset study in Jerusalem; Pardo's elephants approaching the speaker sooner and labels not copying the receiver's own call; waggle run 'several hundred metres for one second'; dwarf, Asian and giant bee dialect order (already flagged); Riley 2005 radar (bees displaced 250 metres); Wenner 1967; codas of 3 to 20 clicks and calves babbling for about two years; Washoe from 1966 with over 130 signs in four years, and the 'water bird' report; Nim's sixteen-sign string; Kanzi aged eight against a child aged two, about 600 new requests, one-way mirror, about 7 in 10 correct; Hauser, Chomsky and Fitch 2002; Suzuki's phrase 'animal linguistics'; Garland 2011 humpback songs; the Cambridge Declaration 2012; Slobodchikoff in Arizona; Marler's white-crowned sparrows in the 1960s."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.6",
+   "value": "New in the rewrite, written from memory: Evans, Evans and Marler 1993 details (hawk film overhead, raccoon film at ground level, hens' responses to calls alone); Karakashian, Gyger and Marler 1988 audience effect; Manser 2001 (calls change with predator kind and distance); Ramakrishnan and Coss 2000 (abstract confirms urban monkeys did not recognise the calls and adults recognised best; the detail of how forest monkeys moved was removed); Suzuki 2018 stick test; pied babbler 'come to me' call used in group movement; Campbell's monkey 'krak-oo' for general disturbance; Berthet 2025 figures (700 recordings, about 300 features of context, four combinations of which three change meaning) and the 'peep' and 'whistle' glosses; marmoset study in Jerusalem; Pardo's elephants approaching the speaker sooner and labels not copying the receiver's own call; waggle run of about one second for roughly a kilometre (European honeybee); Riley 2005 radar (bees displaced 250 metres); Wenner 1967; codas of 3 to 20 clicks and calves babbling for about two years; Washoe from 1966 with over 130 signs in four years, and the 'water bird' report; Nim's sixteen-sign string; Kanzi aged eight against a child aged two, about 600 new requests, one-way mirror, about 7 in 10 correct; Hauser, Chomsky and Fitch 2002; Suzuki's phrase 'animal linguistics'; Garland 2011 humpback songs; the Cambridge Declaration 2012; Slobodchikoff in Arizona; Marler's white-crowned sparrows in the 1960s."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.6",
+   "value": "New in the rewrite, written from memory: Evans, Evans and Marler 1993 details (hawk film overhead, raccoon film at ground level, hens' responses to calls alone); Karakashian, Gyger and Marler 1988 audience effect; Manser 2001 (calls change with predator kind and distance); Ramakrishnan and Coss 2000 (abstract confirms urban monkeys did not recognise the calls and adults recognised best; the detail of how forest monkeys moved was removed); Suzuki 2018 stick test; pied babbler 'come to me' call used in group movement; Campbell's monkey 'krak-oo' for general disturbance; Berthet 2025 figures (700 recordings, about 300 features of context, four combinations of which three change meaning) and the 'peep' and 'whistle' glosses; marmoset study in Jerusalem; Pardo's elephants approaching the speaker sooner and labels not copying the receiver's own call; waggle run of about one second for roughly a kilometre (European honeybee); Riley 2005 radar (bees displaced 250 metres); Wenner 1967; Washoe from 1966 with over 130 signs in four years, and the 'water bird' report; Nim's sixteen-sign string; Kanzi aged eight against a child aged two, about 600 new requests, one-way mirror, about 7 in 10 correct; Hauser, Chomsky and Fitch 2002; Suzuki's phrase 'animal linguistics'; Garland 2011 humpback songs; the Cambridge Declaration 2012; Slobodchikoff in Arizona; Marler's white-crowned sparrows in the 1960s."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.4",
+   "value": "Dialect order (Kohl and colleagues 2020, Proceedings B): the abstract confirms Apis cerana steepest and Apis dorsata lowest; the dwarf bee sitting between them is not in the abstract."
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Sonnet review 12 Dec 2026: checked against abstracts: Suzuki 2017 (order rule with a willow tit call: tits respond to the normal order and rarely to the reversed order; the 12 of 14 and 2 of 14 counts were confirmed earlier from the paper), Ramakrishnan and Coss 2000, Berthet 2025 (700 recordings, 300 context features, four combinations of which three are non-trivial), Hersh 2022 (23 places, seven clans, calves copy adults), Riley 2005 (bees released up to 250 m away), Kohl 2020. Softened: the macaque movements, the age of whale calves when they learn codas, the length of a coda, the number of possible codas, and the length of a waggle run. Removed: the unfindable 2026 bonobo re-analysis by name. Answer keys of the quiz and worksheets were checked by hand and by program."
+  }
+ ]
+}

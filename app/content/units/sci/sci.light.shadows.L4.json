@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That light travels in straight lines through air, and that a shadow is the space an object blocks, is measured and agreed. Views on what kind of thing a shadow is come in the last card.",
    "art": "A side view of a lamp, a pencil and a floor, with straight dotted rays and the whole dark wedge behind the pencil shaded, not only the patch on the floor.",
-   "context": "This card says what a shadow is and gives the one straight line that the rest of the lesson uses."
+   "context": "This card says what a shadow is and gives the one straight line that the rest of the lesson uses.",
+   "tier": "req"
   },
   {
    "concept": "A low light makes a long shadow, and a high light makes a short one",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "This is geometry that anyone can check with a ruler and a torch, and the numbers come out the same in every home.",
    "art": "Four small drawings of the same pencil with a torch at 60, 45, 30 and 15 degrees, each shadow drawn to scale with its length written beside it.",
-   "context": "This card gives the main rule of the lesson, with real lengths for a 10 centimetre pencil."
+   "context": "This card gives the main rule of the lesson, with real lengths for a 10 centimetre pencil.",
+   "tier": "req"
   },
   {
    "concept": "Shadows are long and point west in the morning, short at midday, and long and point east in the evening",
@@ -74,7 +76,8 @@
     }
    ],
    "art": "One stick shown three times along a strip of ground, with a low Sun in the east, a high Sun and a low Sun in the west, and the three shadows drawn with compass letters E and W.",
-   "context": "This card applies the low-light rule to the Sun, and gives the daily pattern of length and direction."
+   "context": "This card applies the low-light rule to the Sun, and gives the daily pattern of length and direction.",
+   "tier": "req"
   },
   {
    "concept": "The shortest shadow of the day marks the Sun's own noon, which is rarely 12 on the clock",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "A stick on a terrace with a curve of chalk dots made by the shadow tip, the nearest dot circled and labelled 'shortest: local noon', and a small clock showing 12:09.",
-   "context": "This card shows how to find the Sun's own midday with a stick, and why the clock disagrees with it."
+   "context": "This card shows how to find the Sun's own midday with a stick, and why the clock disagrees with it.",
+   "tier": "req"
   },
   {
    "concept": "Two shadows of equal length, one before noon and one after, point out true east and west",
@@ -112,7 +116,8 @@
    "perspectives": [],
    "one_view": "The method follows from the even shape of the Sun's daily path, and anyone can check it against a map.",
    "art": "A top view of a stick in the centre of a chalk circle, with a morning shadow and an afternoon shadow touching the circle, the two touching points joined by a line labelled W and E.",
-   "context": "This card turns a shadow into a compass, using a method written down in ancient India."
+   "context": "This card turns a shadow into a compass, using a method written down in ancient India.",
+   "tier": "opt"
   },
   {
    "concept": "The midday shadow changes with the season, and in South India it even changes sides",
@@ -127,7 +132,8 @@
    "perspectives": [],
    "one_view": "These lengths follow from the measured tilt of the Earth, about 23.4 degrees, and from each city's place on the globe.",
    "art": "Two sticks side by side labelled Chennai and Delhi, each with a long December shadow and a short June shadow, Chennai's June shadow drawn on the opposite side.",
-   "context": "This card adds the year to the day: the same stick at the same hour has different shadows in different months."
+   "context": "This card adds the year to the day: the same stick at the same hour has different shadows in different months.",
+   "tier": "rec"
   },
   {
    "concept": "On two days a year, in places between the tropics, an upright stick has no shadow at local noon",
@@ -142,7 +148,8 @@
    "perspectives": [],
    "one_view": "The dates are worked out from the Earth's tilt and each town's latitude, and crowds of schoolchildren check them every year.",
    "art": "A girl standing on a terrace at noon with her shadow as a small dark patch directly under her feet, and an upturned tumbler beside her with no shadow showing.",
-   "context": "This card takes the high-light rule to its end: a light straight overhead gives a shadow of no length."
+   "context": "This card takes the high-light rule to its end: a light straight overhead gives a shadow of no length.",
+   "tier": "rec"
   },
   {
    "concept": "With a nearby lamp, moving the object towards the lamp makes its shadow bigger",
@@ -158,7 +165,8 @@
    "perspectives": [],
    "one_view": "The sum comes from straight lines of light and matches a ruler every time, as long as the torch's bulb is small.",
    "art": "A torch, a paper bird at three positions and a wall, with spreading rays showing a large, medium and small shadow.",
-   "context": "This card shows how the position of an object and a lamp change the size of a shadow, with a sum to predict it."
+   "context": "This card shows how the position of an object and a lamp change the size of a shadow, with a sum to predict it.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight arrives almost parallel, so a shadow made by the Sun keeps the size of the object",
@@ -173,7 +181,8 @@
    "perspectives": [],
    "one_view": "The distance to the Sun has been measured in several separate ways, and the size rule follows from it.",
    "art": "On the left a torch with spreading rays and a hand making a giant shadow, on the right parallel sun rays and a hand making a hand-sized shadow.",
-   "context": "This card explains why the nearby-lamp rule does not make giant shadows outdoors."
+   "context": "This card explains why the nearby-lamp rule does not make giant shadows outdoors.",
+   "tier": "req"
   },
   {
    "concept": "A wide light makes a shadow with a dark middle and a fuzzy edge",
@@ -188,7 +197,8 @@
    "perspectives": [],
    "one_view": "Umbra and penumbra follow from straight-line light and the measured width of the lamp or the Sun.",
    "art": "A wide lamp above a ball, with rays from the lamp's two edges crossing to make a dark central shadow and a paler rim, both labelled.",
-   "context": "This card explains why some shadows are sharp and others are blurred, and names the two parts of a shadow."
+   "context": "This card explains why some shadows are sharp and others are blurred, and names the two parts of a shadow.",
+   "tier": "req"
   },
   {
    "concept": "A shadow is not black, because other light fills it in",
@@ -203,7 +213,8 @@
    "perspectives": [],
    "one_view": "Light meters and photographs confirm how much light reaches shaded places and where it comes from.",
    "art": "A pencil lit by a red torch from the left and a green torch from the right, throwing a green shadow and a red shadow on white paper.",
-   "context": "This card corrects the idea that a shadow has no light in it."
+   "context": "This card corrects the idea that a shadow has no light in it.",
+   "tier": "opt"
   },
   {
    "concept": "A shadow can be read backwards to find the light that made it",
@@ -219,7 +230,8 @@
    "perspectives": [],
    "one_view": "Each inference is the shadow rules run in reverse, and it can be checked by looking for the light.",
    "art": "A photograph-style drawing of a street with long shadows, and a detective's notebook listing: direction of light, height of light, number of lights.",
-   "context": "This card teaches the child to infer the conditions from a shadow, using the earlier rules in reverse."
+   "context": "This card teaches the child to infer the conditions from a shadow, using the earlier rules in reverse.",
+   "tier": "rec"
   },
   {
    "concept": "A stick and its shadow can measure the height of a tree or a building",
@@ -234,7 +246,8 @@
    "perspectives": [],
    "one_view": "The ratio follows from parallel sunlight, and a tape measure up the side of a building confirms it.",
    "art": "A small stick and a tall tree side by side with their shadows, and the two matching triangles drawn in dotted lines.",
-   "context": "This card uses the parallel-sunlight rule to measure something too tall to reach."
+   "context": "This card uses the parallel-sunlight rule to measure something too tall to reach.",
+   "tier": "rec"
   },
   {
    "concept": "A sundial uses a moving shadow as a clock",
@@ -257,7 +270,8 @@
     }
    ],
    "art": "The great sloping triangle of the Samrat Yantra with its curved stone scales, and the edge of the shadow falling on a marked hour line.",
-   "context": "This card shows how a shadow became a clock, and names the largest stone sundial in the world."
+   "context": "This card shows how a shadow became a clock, and names the largest stone sundial in the world.",
+   "tier": "opt"
   },
   {
    "concept": "Two sticks in two towns have different shadows at the same moment, and that measured the Earth",
@@ -283,7 +297,8 @@
     }
    ],
    "art": "A curved slice of the Earth with two sticks, parallel sun rays, no shadow at one stick and a short shadow at the other, and the 7 degree angle marked at the Earth's centre.",
-   "context": "This card tells how a difference between two shadows gave the size of the Earth, and why the data once fitted a flat Earth too."
+   "context": "This card tells how a difference between two shadows gave the size of the Earth, and why the data once fitted a flat Earth too.",
+   "tier": "opt"
   },
   {
    "concept": "Night is the Earth's own shadow, and a lunar eclipse shows that shadow's round edge",
@@ -310,7 +325,8 @@
     }
    ],
    "art": "The Sun, the Earth with a long cone of shadow behind it, and the Moon half inside the cone with a curved shadow edge across its face.",
-   "context": "This card shows that night and lunar eclipses are both the Earth's shadow, and what that shadow told people about the Earth's shape."
+   "context": "This card shows that night and lunar eclipses are both the Earth's shadow, and what that shadow told people about the Earth's shape.",
+   "tier": "rec"
   },
   {
    "concept": "A solar eclipse is the Moon's shadow crossing the Earth, and it must be watched only through proper filters",
@@ -325,7 +341,8 @@
    "perspectives": [],
    "one_view": "The cause of solar eclipses is agreed and they are predicted to the second, many years ahead. Older stories about eclipses are given in the card on lunar eclipses.",
    "art": "The Sun, the Moon and the Earth in a line, with a narrow dark cone touching the Earth at a small spot and a wide pale cone round it, and a child with her back to the Sun holding two cards.",
-   "context": "This card explains a solar eclipse as a shadow and gives the only safe ways to watch one."
+   "context": "This card explains a solar eclipse as a shadow and gives the only safe ways to watch one.",
+   "tier": "rec"
   },
   {
    "concept": "Shadows make pictures of things we cannot see directly, from bones to far planets",
@@ -340,7 +357,8 @@
    "perspectives": [],
    "one_view": "Both methods are in daily use and their results have been confirmed by other methods.",
    "art": "On the left an X-ray lamp, a hand and a plate showing pale bones, on the right a star with a small dark dot crossing it and a graph of brightness with a dip.",
-   "context": "This card shows two ways that a missing bit of light gives knowledge that direct looking cannot."
+   "context": "This card shows two ways that a missing bit of light gives knowledge that direct looking cannot.",
+   "tier": "opt"
   },
   {
    "concept": "Builders and engineers plan where shadows will fall",
@@ -355,7 +373,8 @@
    "perspectives": [],
    "one_view": "Shading is worked out from the same sun angles as the earlier cards, and thermometers confirm the result.",
    "art": "A window with a chajja shown twice: a steep summer ray stopped by the ledge, and a low winter ray passing under it into the room.",
-   "context": "This card shows the shadow rules in use in houses and solar farms."
+   "context": "This card shows the shadow rules in use in houses and solar farms.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings sense shadows and act on them",
@@ -378,7 +397,8 @@
     }
    ],
    "art": "A seashore rock with barnacles, one with feathery legs out in the light and one closed under the shadow of a passing fish, and next to the rock a seedling leaning out from under a larger leaf.",
-   "context": "This card looks at shadows from the side of barnacles, plants and lizards, who use them as information."
+   "context": "This card looks at shadows from the side of barnacles, plants and lizards, who use them as information.",
+   "tier": "opt"
   },
   {
    "concept": "Is a shadow a thing? Thinkers have not agreed",
@@ -409,7 +429,8 @@
     }
    ],
    "art": "A child holding up a hand in a torch beam, with a thought bubble holding two pictures: a shadow drawn as a solid dark sheet, and the same shape drawn as a hole in a field of light.",
-   "context": "This card asks what kind of thing a shadow is, and gives four answers from India and elsewhere."
+   "context": "This card asks what kind of thing a shadow is, and gives four answers from India and elsewhere.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -538,7 +559,7 @@
   ],
   "art": [
    "A broomstick standing in a pot of sand on a sheet of calendar paper, with a trail of pencil dots leading in towards the stick.",
-   "A watchman looking down at a small dark patch exactly under his feet, in a flower lane at midday, with a calf lying in neem shade behind him."
+   "PERSON: A watchman standing in a narrow flower lane at noon, looking down at a tiny dark patch exactly under his feet with almost no shadow stretching sideways, while a calf lies in the dark neem shade behind him."
   ]
  },
  "how_we_found_out": {
@@ -1121,7 +1142,8 @@
      "parent": "Good next tests: a taller pencil, a second torch, or a window and the real Sun on a clear day. The numbers for the torch and the Sun differ, but the main rule is the same: a lower light makes a longer shadow.",
      "think": "If you could stand a pencil on the road at 7 in the morning, how long would its shadow be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Low Torch, High Torch: the Pencil Shadow Test\": pencil, lump of atta dough, white paper, phone torch or a small single-bulb torch, ruler or measuring tape, books, steel tumbler or plastic bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1250,7 +1272,8 @@
      "parent": "The model shows the idea. The real measurement needs two towns, the real Sun and a known distance between them. It also cannot tell us how large the real Earth is until we know that distance.",
      "think": "What would you measure to find the size of the Earth with sticks?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two sticks, one lamp: why shadows differ on a round ball\": orange, flat slab of atta dough on a plate, toothpicks, phone torch or a small torch, steel plate, long clear space in the room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1340,7 +1363,8 @@
      "parent": "Round things give the same outline from every side. A tumbler turned on its side gives a rectangle."
     }
    ],
-   "think": "Could two different objects make the same shadow? What would you do to tell them apart?"
+   "think": "Could two different objects make the same shadow? What would you do to tell them apart?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Mystery shadows: guess the object from its shadow\": torch or phone torch, bedsheet or a large sheet of paper, five household objects. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1437,7 +1461,8 @@
      "parent": "A puppet near the screen gives a sharp shadow. A puppet far from the screen gives a softer edge."
     }
    ],
-   "think": "If you wanted your puppet's shadow to look the same size as the puppet, where would you put the lamp?"
+   "think": "If you wanted your puppet's shadow to look the same size as the puppet, where would you put the lamp?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow puppets: a giant on the wall\": thin card from a cereal box, scissors, ice-cream stick or a straw, sticky tape, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1532,7 +1557,8 @@
      "parent": "Make sure your child can say the two safe ways: a proper solar filter, or a pinhole picture with your back to the Sun."
     }
    ],
-   "think": "Why do total solar eclipses happen only along a narrow path, and a lunar eclipse can be seen from half the Earth?"
+   "think": "Why do total solar eclipses happen only along a narrow path, and a lunar eclipse can be seen from half the Earth?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Eclipses on a table: a torch, an orange and a marble\": torch or phone torch, orange, marble or small ball, white sheet of paper, card with a pinhole. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1651,7 +1677,8 @@
      "parent": "If day 2 is cloudy, use day 1's curve and do the reading on the next sunny day. The backup is to repeat the torch test in the main investigation, which works in any weather."
     }
    ],
-   "think": "Would your shadow clock work in another month? What would you need to change?"
+   "think": "Would your shadow clock work in another month? What would you need to change?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Window shadow clock: mark a pencil's shadow through a sunny day\": sheet of white paper, pencil, atta dough, sticky tape, ruler, watch or a phone clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1762,7 +1789,8 @@
     "A cloth awning that is rolled out in June and rolled up in December.",
     "A tree planted in front of the window, whose leaves shade it in the hot months and fall in the cold months."
    ],
-   "your_turn": "Design your own way to shade the model window in June and let sun in during December. Draw it, build it, test it with the torch at both heights, and say what you would change."
+   "your_turn": "Design your own way to shade the model window in June and let sun in during December. Draw it, build it, test it with the torch at both heights, and say what you would change.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A ledge for a window: shade in June, sun in December\": piece of card standing upright, thin card, sticky tape, ruler, phone torch, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

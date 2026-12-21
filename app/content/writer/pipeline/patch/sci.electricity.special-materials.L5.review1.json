@@ -1,0 +1,338 @@
+{
+"unit": "sci.electricity.special-materials.L5",
+"ops": [
+{
+"op": "set",
+"path": "experiments.0.safety",
+"value": "Use AA cells only. Never use coin cells or small magnets, which are a swallowing danger. If a child swallows one, call 112 at once. Never join an LED straight across the cells: it needs the resistor in the loop, or far too much current flows and the LED burns out. Never join the two wire ends of the cell holder to each other, because that shorts the cells and the wires can get hot. The torch bulb gets warm, so do not hold it for long. Keep the LED and resistor legs away from young children, because they are small parts. Do not test anything joined to a wall socket. If you have no resistor, do not use a bare LED. Use a ready-made LED torch, or a bought 3 volt LED that already has its resistor fitted, or do the bulb steps now and the LED steps after a grown-up has bought a resistor, which costs very little."
+},
+{
+"op": "set",
+"path": "experiments.0.flow.3.parent",
+"value": "The resistor keeps the current low enough that the LED is not damaged. Two AA cells give about 3 volts, and a red LED keeps about 2 volts across itself, so the resistor takes about 1 volt. A 100 ohm resistor then lets about 10 milliamps flow, which is 1 volt divided by 100 ohms. Fresh cells and an LED that uses a little less than 2 volts can raise this to about 15 milliamps. A small red LED is usually rated about 20 milliamps, so it is safe. Straight across the cells, about ten times as much would flow, and the LED would burn out. If you have only a 220 ohm resistor, use that. The LED will be a little dimmer. Use a red LED. White and blue LEDs need more than 3 volts and may not light."
+},
+{
+"op": "set",
+"path": "experiments.0.flow.1.ask.0.q",
+"value": "Does it matter to a bulb which way round the current goes?"
+},
+{
+"op": "set",
+"path": "experiments.0.flow.1.ask.0.good",
+"value": [
+"No, a bulb lights whichever way the current goes.",
+"Any honest guess with a reason."
+]
+},
+{
+"op": "set",
+"path": "playtest.verify",
+"value": [
+"One-Way Test: a red LED with a 100 ohm resistor on two fresh AA cells (about 10 milliamps) should be checked once by someone who knows electronics; the LED with the bulb in one loop may leave the bulb too dim to see",
+"Gap Dice odds (program): a semiconductor needs 11 or more, 1 in 12 with 2 dice, 1 in 2 with 3 dice, about 5 in 6 with 4 dice; an insulator needs 21 or more, only 4 dice can make it, about 1 in 37",
+"Tape Peel Test: that each peel gives a paler tape is expected and untried; a single layer cannot be seen by the eye",
+"Band gaps (silicon about 1.1 eV, diamond about 5.5); Bloch 1928, Wilson 1931; one carrier in five lakh crore atoms of pure silicon (our calculation); purified to fewer than one foreign atom in a hundred crore",
+"Jagadish Chandra Bose's galena detectors, the American patent of 1904 and Nevill Mott's reported remark; Losev's work and death in 1942; the blue LED in the early 1990s",
+"Lilienfeld's 1920s patents; Mataré and Welker 1948; Atalla and Kahng 1959; Kilby 1958 and Noyce 1959; Conway and Mead about 1980; IBM's 1968 dismissal of Conway and 2020 apology",
+"8 April 1911 and the parts of Holst and Flim; Meissner and Ochsenfeld 1933; Bardeen's two prizes; Schrieffer on the train (reported)",
+"Record of about 23 kelvins before 1986, 35 kelvins in 1986, 93 kelvins in 1987; C. N. R. Rao's laboratory; Baskaran, Anderson and Zou; Scalapino and Pines (living: confirm)",
+"Hydrogen compounds at about minus 23 degrees Celsius under fifteen lakh atmospheres; LK-99 and the National Physical Laboratory; Thapa and Pandey 2018 and Brian Skinner; the withdrawn papers of 2020 and 2023",
+"Gold 20 nm red; Faraday's 1857 bottles; the Lycurgus Cup; quantum dots of 2 and 6 nm; the Nobel Prize of 2023; graphene 2004 and 2010, Wallace 1947, Boehm 1962, de Heer's letter; about 3 lakh sheets in a 0.1 mm flake (program)",
+"Twisted graphene at 1.1 degrees, Yuan Cao aged 21, Bistritzer and MacDonald (living: confirm); wootz words urukku and ukku, Tamil Nadu and Telangana sites, the 2006 Dresden finding and John Verhoeven's view",
+"Peacock feather, gecko hair tips (about 200 nm), magnetic bacteria (Bellini 1963, Blakemore 1975); silver in socks and titanium dioxide in sunscreen",
+"The mridangam patch, Raman's 1920 and 1934 reports, T. M. Krishna's writing (sensitive: mridangam makers); Tao Te Ching chapter 11 and Nagarjuna chapter 24 (paraphrases)",
+"One-Way Test current (our calculation): a 100 ohm resistor on two cells of 2.8 to 3.2 volts with a red LED of 1.7 to 2.1 volts gives about 8 to 15 milliamps, inside a typical 20 milliamp rating; an LED straight across the cells would pass roughly 90 to 170 milliamps. LED ratings vary, so check the pack."
+]
+},
+{
+"op": "set",
+"path": "activities.0.flow.0.parent",
+"value": "Dice are small parts and a choking risk for children under five. Keep them out of reach of a younger brother or sister."
+},
+{
+"op": "set",
+"path": "activities.1.flow.0.parent",
+"value": "Turn a bicycle wheel only when the bicycle is held steady, with fingers well away from the spokes and the chain. Keep a younger child's fingers out of a door closer."
+},
+{
+"op": "set",
+"path": "games.0.rules.2",
+"value": "Every player except the judge chooses one person card from their hand that fits the prize best, and puts it face down. In a game of 2 players there is no judge. Both players put down one card, turn them over together and each says one sentence of reason. Then each points to the card with the better reason, and may point to either card. If both point to the same card, the player who owns it wins the prize card. If they point to different cards, call it shared."
+},
+{
+"op": "set",
+"path": "games.0.rules.4",
+"value": "The winner keeps the prize card as a point. Each player who put down a card then draws a person card, so that everyone has 4 again. When the draw pile runs out, shuffle the played person cards and use them as the new draw pile."
+},
+{
+"op": "set",
+"path": "games.0.rules.5",
+"value": "In a game of 3 to 4 players, the next player to the left becomes the judge, and the game ends when every player has been the judge twice. In a game of 2 players, the game ends after 6 prize cards have been turned. Most prize cards wins. A tie is a shared win."
+},
+{
+"op": "set",
+"path": "games.0.flow.1.do",
+"value": "Play the game. Each round a prize card is read, everyone chooses a card, and the judge picks the best reason. Keep going until the game ends by the rules."
+},
+{
+"op": "set",
+"path": "worksheets.0.items.14",
+"value": {
+"t": "count",
+"p": "A hair is 80,000 nanometres thick. A virus is about 100 nanometres across. How many fit across the hair?",
+"a": "800",
+"why": "Fitting 100 into 80,000 gives 800.",
+"outcome": 5
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.3",
+"value": {
+"t": "count",
+"p": "A chip has 8,000,000,000 transistors on 200 square millimetres. How many in each square millimetre?",
+"a": "40000000",
+"why": "Sharing 8,000,000,000 over 200 square millimetres gives 40,000,000, which is 4 crore.",
+"outcome": 3
+}
+},
+{
+"op": "set",
+"path": "worksheets.1.items.12",
+"value": {
+"t": "count",
+"p": "One graphene sheet is about 0.34 nanometres thick. How many sheets make a stack 3,400 nanometres thick?",
+"a": "10000",
+"why": "3,400 divided by 0.34 is 10,000.",
+"outcome": 5
+}
+},
+{
+"op": "set",
+"path": "worksheets.2.items.8",
+"value": {
+"t": "truefalse",
+"p": "National laboratories now use arrays of superconducting junctions as their standard for the volt.",
+"a": true,
+"why": "True. A steady voltage across such a junction makes a current that swings at an exact rate, so the volt can be fixed very precisely.",
+"outcome": 4
+}
+},
+{
+"op": "set",
+"path": "jokes.0",
+"value": {
+"j": "What do an LED and a one-way street have in common?",
+"a": "Both let traffic through one way only, and neither needs a policeman."
+}
+},
+{
+"op": "set",
+"path": "jokes.2",
+"value": {
+"j": "Why did the electron cross the gap?",
+"a": "The heat gave it a push."
+}
+},
+{
+"op": "set",
+"path": "jokes.5",
+"value": {
+"j": "Why is a pencil mark like a pile of paper?",
+"a": "Both are stacks of thin sheets."
+}
+},
+{
+"op": "set",
+"path": "jokes.6",
+"value": {
+"j": "What do a transistor and a light switch have in common?",
+"a": "Both turn things on and off, but only one does it a billion times a second."
+}
+},
+{
+"op": "set",
+"path": "jokes.7",
+"value": {
+"j": "Why is a silicon crystal so tidy?",
+"a": "Every atom is joined to exactly four neighbours."
+}
+},
+{
+"op": "set",
+"path": "quiz.0",
+"value": {
+"t": "mcq",
+"p": "A material has a full lower band and an empty band only 0.5 electron volts above it. Room heat can lift a few electrons that far. What is it?",
+"opts": [
+"An insulator, like diamond",
+"A metal",
+"A semiconductor with a small gap"
+],
+"a": 2,
+"why": "A small gap lets heat lift a few electrons across. Diamond's gap is about 5.5 electron volts, far too wide for room heat.",
+"outcome": 0
+}
+},
+{
+"op": "set",
+"path": "quiz.1",
+"value": {
+"t": "mcq",
+"p": "Germanium has a gap of about 0.7 electron volts and silicon about 1.1. Which conducts more at room temperature when pure?",
+"opts": [
+"Germanium, because a smaller gap lets more electrons jump",
+"Silicon, because its gap is larger",
+"They are the same"
+],
+"a": 0,
+"why": "Heat lifts more electrons across a smaller gap, so the material with the smaller gap carries more current.",
+"outcome": 0
+}
+},
+{
+"op": "set",
+"path": "quiz.2",
+"value": {
+"t": "mcq",
+"p": "A student says silicon doped with phosphorus is negatively charged, because it has extra electrons. What is the best reply?",
+"opts": [
+"Right, doped silicon is always negative",
+"Phosphorus atoms have an extra proton as well, so the doped silicon stays neutral overall",
+"The extra electrons are lost on the way to the chip"
+],
+"a": 1,
+"why": "The n in n-type stands for negative carriers, which are free to move. Each phosphorus atom also has one more proton, so the crystal as a whole is neutral.",
+"outcome": 1
+}
+},
+{
+"op": "set",
+"path": "quiz.3",
+"value": {
+"t": "mcq",
+"p": "A chip maker needs silicon whose atoms all line up. How is a large single crystal grown?",
+"opts": [
+"By hammering sand into a block",
+"By cooling a bowl of molten silicon quickly",
+"By dipping a small seed crystal into molten silicon and drawing it up slowly while turning"
+],
+"a": 2,
+"why": "The atoms of the melt line up with those of the seed as it is drawn up, and one cylinder of crystal grows.",
+"outcome": 3
+}
+},
+{
+"op": "set",
+"path": "quiz.4",
+"value": {
+"t": "mcq",
+"p": "An LED glows in a loop with two cells and one resistor. A student adds a second identical resistor in the same loop, one after the other. What happens to the glow?",
+"opts": [
+"It gets dimmer, because the loop has more resistance and less current flows",
+"It gets brighter, because there are more parts",
+"It stays the same, because the cells are the same"
+],
+"a": 0,
+"why": "Two resistors in a row resist more than one, so less current flows and the LED is dimmer. The cells have not changed, but the loop has.",
+"outcome": 2
+}
+},
+{
+"op": "set",
+"path": "quiz.5",
+"value": {
+"t": "mcq",
+"p": "A torch bulb and an LED with its resistor sit in one loop. The LED glows and the bulb looks dark. Why?",
+"opts": [
+"The LED takes all the energy",
+"The same small current flows through both, and a bulb needs far more current than an LED to glow",
+"The bulb is turned the wrong way round"
+],
+"a": 1,
+"why": "In a single loop the current is the same everywhere. The resistor keeps it small, enough for an LED and far too small for a bulb. A bulb has no wrong way round.",
+"outcome": 2
+}
+},
+{
+"op": "set",
+"path": "quiz.6",
+"value": {
+"t": "mcq",
+"p": "The insulating layer under a transistor's gate is now only a few atoms thick. What goes wrong?",
+"opts": [
+"The layer melts at room temperature",
+"The gate runs out of electrons",
+"Electrons pass straight through the layer, so the switch leaks even when it is off"
+],
+"a": 2,
+"why": "At this thickness electrons tunnel through a wall that a ball could never pass. The leak wastes energy as heat.",
+"outcome": 3
+}
+},
+{
+"op": "set",
+"path": "quiz.7",
+"value": {
+"t": "mcq",
+"p": "In 1950 a metal made of heavier atoms of the same element was found to become a superconductor at a slightly lower temperature. What did that suggest?",
+"opts": [
+"The weight of the atoms has no effect",
+"The atoms themselves must be part of the cause",
+"Heavier atoms never need cooling"
+],
+"a": 1,
+"why": "If the cause were the electrons alone, heavier atoms would make no difference. So the jiggling atoms must have a part, as in the pairing explanation.",
+"outcome": 4
+}
+},
+{
+"op": "set",
+"path": "quiz.8",
+"value": {
+"t": "mcq",
+"p": "Two electrons repel each other. How can they become linked in a metal?",
+"opts": [
+"The first electron draws the positive ions slightly together along its path, and the second is attracted to that trail",
+"A magnet holds them side by side",
+"The nucleus glues them together"
+],
+"a": 0,
+"why": "The pair is held weakly through the ions. At low temperature all such pairs fall into one shared wave.",
+"outcome": 4
+}
+},
+{
+"op": "set",
+"path": "quiz.10",
+"value": {
+"t": "mcq",
+"p": "Why do water drops roll off a lotus leaf and carry dust with them?",
+"opts": [
+"The leaf is warm",
+"The leaf is covered in bumps of wax so small that water cannot wet it",
+"The leaf is slippery with oil from the pond"
+],
+"a": 1,
+"why": "The tiny wax bumps keep the water as round drops that roll away. Engineers have copied the idea in paints that stay clean.",
+"outcome": 5
+}
+},
+{
+"op": "set",
+"path": "quiz.11",
+"value": {
+"t": "mcq",
+"p": "Silver in tiny pieces kills bacteria in socks. Why might that be a problem for a river?",
+"opts": [
+"Some silver washes into drains and can harm the helpful bacteria in the water and mud",
+"It makes the river colder",
+"It makes the socks heavier"
+],
+"a": 0,
+"why": "A material that is useful in one place can do harm in another. That is why scientists ask where a new material will end up.",
+"outcome": 6
+}
+}
+]
+}

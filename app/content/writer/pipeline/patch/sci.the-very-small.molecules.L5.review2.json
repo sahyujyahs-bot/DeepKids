@@ -1,0 +1,15 @@
+{
+ "unit": "sci.the-very-small.molecules.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "A bond in a molecule stretches and shrinks once in about 10 femtoseconds. So a bond that takes 200 femtoseconds to break has stretched only about 20 times before it lets go."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.2",
+   "value": "Home trials not yet done: the lap-of-string numbers (for a lap of 25 centimetres, a pyramid gap near 7.6 centimetres and a flat square's side 6.25), the marble and hill start heights, the coin walks (averages near 1.5 and 3.1), the rice sweetness within 2 to 3 minutes of chewing, and the straw table that must hold a light notebook (about 200 grams) 20 centimetres up with joined straws. The Hill, Aim, Go dice game is a simple model, since real reactions need far rarer bumps."
+  }
+ ]
+}

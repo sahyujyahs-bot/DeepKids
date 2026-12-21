@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card only names the two parts of a tool, so there is one plain view. The different views come in the cards after it.",
    "art": "A knife, scissors, a grater and a stove, each with the working part coloured red and the holding part coloured green.",
-   "context": "This card says what a tool is and shows the two parts every tool has, so you know where a hand belongs."
+   "context": "This card says what a tool is and shows the two parts every tool has, so you know where a hand belongs.",
+   "tier": "opt"
   },
   {
    "concept": "A thin edge cuts because the whole push lands on a tiny place",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "Pressure is measured and agreed. You can check it yourself with dough and a ruler.",
    "art": "Two pictures of the same hand pushing down on dough: one with a flat palm making a shallow dent, one with a ruler edge slicing through, with the same size arrow above each.",
-   "context": "This card explains why sharp things cut: the same push on a smaller place presses harder."
+   "context": "This card explains why sharp things cut: the same push on a smaller place presses harder.",
+   "tier": "req"
   },
   {
    "concept": "People have made sharp edges for more than a million years",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "A hand holding a tear-drop shaped stone hand-axe beside a modern kitchen knife, with a small map of India marking a spot near Chennai.",
-   "context": "This card shows how old sharp tools are, and that people in India were making them about 15 lakh years ago."
+   "context": "This card shows how old sharp tools are, and that people in India were making them about 15 lakh years ago.",
+   "tier": "opt"
   },
   {
    "concept": "Which is safer, a sharp knife or a blunt knife? People disagree",
@@ -105,8 +108,9 @@
      "explanation": "Give a child a real tool that is small enough for their hand, show each movement slowly, and stay close. A child trusted with a real tool learns to respect the tool."
     }
    ],
-   "art": "Two tomatoes on a board: a blunt knife squashing one and sliding sideways, a sharp knife cutting cleanly into the other.",
-   "context": "This card gives the two sides of a real argument about knives, and what both sides agree on."
+   "art": "Two tomatoes on a wooden board: left, a blunt knife with a thick edge squashing one and sliding sideways with a curved arrow; right, a sharp thin-edged knife cutting cleanly into the other. Labels: blunt, sharp.",
+   "context": "This card gives the two sides of a real argument about knives, and what both sides agree on.",
+   "tier": "opt"
   },
   {
    "concept": "Using a knife or scissors: where the edge points, where your fingers are, and where your eyes are",
@@ -130,7 +134,8 @@
     }
    ],
    "art": "A child's hand in a curled claw grip holding half a cucumber flat on a board, a small knife cutting down, and a grown-up's hands close by.",
-   "context": "This card gives the safe way to cut with a knife and scissors, with the reason for each part."
+   "context": "This card gives the safe way to cut with a knife and scissors, with the reason for each part.",
+   "tier": "req"
   },
   {
    "concept": "The aruvamanai: a tool where the blade stays still and the food moves",
@@ -153,7 +158,8 @@
     }
    ],
    "art": "A woman sitting on the floor with one foot on the wooden board of an aruvamanai, pushing a brinjal against the upright curved blade with both hands.",
-   "context": "This card shows an Indian cutting tool that solves the safety problem in a different way from a knife."
+   "context": "This card shows an Indian cutting tool that solves the safety problem in a different way from a knife.",
+   "tier": "opt"
   },
   {
    "concept": "Skin is your body's cover, and a cut is an opening in it",
@@ -168,7 +174,8 @@
    "perspectives": [],
    "one_view": "The layers of skin can be seen under a microscope, and scientists agree on them.",
    "art": "A zoomed-in side view of skin with a thin top layer, a thicker layer with red blood tubes and yellow nerve endings, and a small cut reaching the second layer.",
-   "context": "This card says what skin does and what a cut is, so the next cards on mending make sense."
+   "context": "This card says what skin does and what a cut is, so the next cards on mending make sense.",
+   "tier": "opt"
   },
   {
    "concept": "Your blood closes a cut by itself, using platelets",
@@ -190,8 +197,9 @@
      "explanation": "Platelets sense a torn edge, change their own shape and call other platelets with chemical signals. Platelets sense and respond, as every living cell does. Some scientists prefer to call this an automatic chemical reaction."
     }
    ],
-   "art": "Four small pictures in a row: a fresh cut with red blood, round platelets piling into a plug, a net of threads over the plug, and a brown scab with new pink skin under it.",
-   "context": "This card explains how the body stops bleeding and grows new skin without being told."
+   "art": "Four small pictures in a row, left to right: a fresh cut with red blood, round platelets piling into a plug, a net of threads over the plug, and a brown scab with new pink skin under it. Labels under each.",
+   "context": "This card explains how the body stops bleeding and grows new skin without being told.",
+   "tier": "opt"
   },
   {
    "concept": "After a small cut: press, wash, cover",
@@ -218,7 +226,8 @@
     }
    ],
    "art": "Three step pictures: a clean cloth pressed on a finger, the finger under a running tap, and a plaster going on.",
-   "context": "This card gives the three first-aid steps for a small cut, when to see a doctor, and what people disagree about."
+   "context": "This card gives the three first-aid steps for a small cut, when to see a doctor, and what people disagree about.",
+   "tier": "rec"
   },
   {
    "concept": "Why a dirty cut needs a doctor: tetanus bacteria live in soil, not in rust",
@@ -236,9 +245,10 @@
      "explanation": "He was the first to grow the tetanus bacteria alone, away from other germs. With Emil von Behring he showed in 1890 that blood from a protected animal could protect another. The first Nobel Prize in Medicine, in 1901, went to Behring alone, for this kind of treatment with blood from protected animals. Kitasato was left out."
     }
    ],
-   "art": "A muddy nail lying in garden soil with a magnifying circle showing tiny rod-shaped bacteria in the soil, and next to the nail a rusty spoon in a dry drawer with no bacteria.",
+   "art": "A muddy nail lying in garden soil with a magnifying circle showing tiny rod-shaped bacteria in the soil, and next to it a rusty spoon in a dry drawer with no bacteria. Labels: soil, rust only.",
    "context": "This card corrects a common belief about rust, and explains why a deep or dirty cut needs a doctor.",
-   "one_view": "Scientists agree on where tetanus bacteria live and how a tetanus injection protects, so only one honest view exists. The old saying about rust is the common mix-up, and the card says why it is wrong."
+   "one_view": "Scientists agree on where tetanus bacteria live and how a tetanus injection protects, so only one honest view exists. The old saying about rust is the common mix-up, and the card says why it is wrong.",
+   "tier": "rec"
   },
   {
    "concept": "Heat moves from a hot thing into a cooler thing, fast through metal and slowly through wood",
@@ -262,7 +272,8 @@
     }
    ],
    "art": "A pot of hot sambar with a steel spoon and a wooden ladle standing in it, the steel handle glowing red at the top and the wooden handle staying brown.",
-   "context": "This card explains what 'hot' is and why some handles burn your hand while others do not."
+   "context": "This card explains what 'hot' is and why some handles burn your hand while others do not.",
+   "tier": "rec"
   },
   {
    "concept": "Hot water and steam burn skin, even with no flame",
@@ -279,7 +290,8 @@
    "perspectives": [],
    "one_view": "The times and temperatures were measured, and doctors agree on them.",
    "art": "A steaming cup of tea near the edge of a table with a small hand reaching up, and a pot lid being lifted with the steam rising away from a face.",
-   "context": "This card shows that hot liquids and steam burn as badly as fire, with real numbers."
+   "context": "This card shows that hot liquids and steam burn as badly as fire, with real numbers.",
+   "tier": "rec"
   },
   {
    "concept": "Your skin has heat sensors, and your hand pulls back before you think",
@@ -306,7 +318,8 @@
     }
    ],
    "art": "A child's finger touching a hot pan, with a dotted line running up the arm to the backbone and back to the arm muscle, and a second slower dotted line going on up to the brain.",
-   "context": "This card explains how skin senses heat, why your hand jumps back by itself, and what pain is for."
+   "context": "This card explains how skin senses heat, why your hand jumps back by itself, and what pain is for.",
+   "tier": "opt"
   },
   {
    "concept": "After a burn: cool it under running water for about 20 minutes",
@@ -337,7 +350,8 @@
     }
    ],
    "art": "A child's forearm held under a gently running tap with a clock showing 20 minutes, and beside it a crossed-out tube of toothpaste, an ice cube and a pat of butter.",
-   "context": "This card gives the first aid for a burn, the reason for each step, and what old and new sources say."
+   "context": "This card gives the first aid for a burn, the reason for each step, and what old and new sources say.",
+   "tier": "req"
   },
   {
    "concept": "A fire needs fuel, air and heat, and it stops when one is taken away",
@@ -365,7 +379,8 @@
     }
    ],
    "art": "A triangle with a gas cylinder, a cloud marked 'air' and a spark at its three corners and a flame in the middle, and beside it a lid sliding over a burning pan.",
-   "context": "This card explains what a fire needs, how each safety step removes one of those things, and how people have thought about fire."
+   "context": "This card explains what a fire needs, how each safety step removes one of those things, and how people have thought about fire.",
+   "tier": "opt"
   },
   {
    "concept": "Tools with a plug: electricity can pass through water and through you",
@@ -381,7 +396,8 @@
    "perspectives": [],
    "one_view": "How electricity passes through water and bodies is measured and agreed.",
    "art": "A mixer with its plug pulled out of the socket and lying on the counter, a dry hand beside it, and a wet hand with a red cross near the socket.",
-   "context": "This card covers the household tools that use electricity, and why water and plugs are kept apart."
+   "context": "This card covers the household tools that use electricity, and why water and plugs are kept apart.",
+   "tier": "opt"
   },
   {
    "concept": "A heavy thing is pulled hard by the Earth, so a dropped one hits hard",
@@ -408,7 +424,8 @@
     }
    ],
    "art": "A shelf unit with a heavy rice tin and a glass jar on the lowest shelf and light packets on the top shelf, with a downward arrow beside a falling coconut drawn bigger near the ground.",
-   "context": "This card says what makes a thing heavy, why a falling heavy thing hurts, and what science still does not know about gravity."
+   "context": "This card says what makes a thing heavy, why a falling heavy thing hurts, and what science still does not know about gravity.",
+   "tier": "opt"
   },
   {
    "concept": "Lifting: keep the load close, and use your legs. Scientists still test what is best",
@@ -436,7 +453,8 @@
     }
    ],
    "art": "A child squatting close to a small box with knees bent and back straight, hugging the box, and beside it a woman walking upright with a brass water pot balanced on her head.",
-   "context": "This card gives the usual advice for lifting, the reason behind it, and what researchers have found and still disagree on."
+   "context": "This card gives the usual advice for lifting, the reason behind it, and what researchers have found and still disagree on.",
+   "tier": "rec"
   },
   {
    "concept": "A thing that is heavy at the top tips over easily",
@@ -451,8 +469,9 @@
    ],
    "perspectives": [],
    "one_view": "Balance and tipping are measured and agreed. You can test them with a pencil and a doll.",
-   "art": "A tall cupboard with its bottom drawers pulled out and tipping forward, beside a round-bottomed Thanjavur doll rocking back upright with a dot marking its low balance point.",
-   "context": "This card explains why tall or top-heavy things fall on people, and how a famous Indian toy shows the same idea."
+   "art": "A tall cupboard with its bottom drawers pulled out and tipping forward with a curved arrow, beside a round-bottomed Thanjavur doll rocking back upright with a dot marking its low balance point.",
+   "context": "This card explains why tall or top-heavy things fall on people, and how a famous Indian toy shows the same idea.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals use sharp tools too, and their young take years to learn",
@@ -476,7 +495,8 @@
     }
    ],
    "art": "A mother chimpanzee cracking a nut with a stone while a young chimpanzee watches closely, and in the corner a cat's paw shown twice: claws drawn in, claws out.",
-   "context": "This card shows that tools and sharp parts are shared by many animals, and that young ones everywhere learn them slowly."
+   "context": "This card shows that tools and sharp parts are shared by many animals, and that young ones everywhere learn them slowly.",
+   "tier": "opt"
   },
   {
    "concept": "Can a home be made completely safe, and should it be? People disagree",
@@ -503,7 +523,8 @@
     }
    ],
    "art": "A balance scale with a small plaster on one side and a large pot of boiling water on the other, and a child and a grown-up looking at it together.",
-   "context": "This card asks how safe is safe enough, and gives the views of researchers and families who answer differently."
+   "context": "This card asks how safe is safe enough, and gives the views of researchers and families who answer differently.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers make tools safer by designing the danger out",
@@ -526,8 +547,9 @@
      "explanation": "No design replaces skill and attention. A guard can also make a user careless. They teach respect for the bare tool first."
     }
    ],
-   "art": "Round-tipped school scissors, a peeler with its blade in a slot, a pressure cooker with its safety valve marked, and a three-pin plug with the long pin marked.",
-   "context": "This card shows how tools are designed so that a mistake does not become an injury."
+   "art": "Four safe tools in a row: round-tipped school scissors, a peeler with its blade in a slot, a pressure cooker with its safety valve marked by a small circle, and a three-pin plug with the long pin marked.",
+   "context": "This card shows how tools are designed so that a mistake does not become an injury.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -824,7 +846,7 @@
    "term": "aruvamanai",
    "meaning": "A curved blade fixed upright on a wooden board. The cook holds the board still with a foot and moves the food against the blade.",
    "example": "Many kitchens in Tamil Nadu and Kerala have an aruvamanai for cutting brinjal and pumpkin. In Bengal the same tool is a boti.",
-   "art": "A cook sitting on the floor with a foot on a board and a curved blade standing up."
+   "art": "PERSON: A cook sitting on the kitchen floor with one foot holding a wooden board steady, a tall curved blade (aruvamanai) fixed upright on the board, and a pile of cut vegetables to the side. Simple scene, no detailed face."
   },
   {
    "term": "skin",
@@ -836,13 +858,13 @@
    "term": "cut",
    "meaning": "A place where the skin has been opened along a line.",
    "example": "A paper can give a cut on your finger. A cut can bleed.",
-   "art": "A fingertip with a thin red line on it."
+   "art": "A big close-up of a fingertip seen from the front with a thin red line across the skin, tiny drops of blood along the line, and a small label cut. Plain background, bright and simple."
   },
   {
    "term": "germs",
    "meaning": "Living beings too small to see. Some of them can make you ill.",
    "example": "Germs can sit on a dirty knife or on soil. Washing with clean water carries them away.",
-   "art": "A tiny dot-like group of germs on a fingertip, drawn very large."
+   "art": "A big fingertip seen from the front, with a magnifying circle showing a small cluster of tiny round germs on the skin, drawn very large. Label: germs. A scale bar does not appear. Bright and simple."
   },
   {
    "term": "nerve endings",
@@ -890,7 +912,7 @@
    "term": "bacteria",
    "meaning": "A kind of living being, too small to see. Some bacteria make us ill. Many are helpful.",
    "example": "Curd is made with helpful bacteria. Tetanus is made by harmful bacteria in soil.",
-   "art": "A few round and rod-shaped bacteria, drawn very large, beside a dot of soil."
+   "art": "A magnifying circle drawn beside a pinch of soil, showing a few round and rod-shaped bacteria drawn very large, with a label: bacteria. The tiny soil dot stands next to the circle. Simple clear style."
   },
   {
    "term": "tetanus",
@@ -968,7 +990,7 @@
    "term": "blister",
    "meaning": "A small bubble on the skin, filled with clear liquid. The body makes it to cover a burn.",
    "example": "A burn can make a blister. Leave the blister alone. Popping it lets germs in.",
-   "art": "A fingertip with a small clear bubble."
+   "art": "A big close-up of a fingertip with a small clear bubble raised on the skin, filled with clear liquid, and a pink ring around the bubble. Label: blister. Plain background, bright and simple."
   },
   {
    "term": "fuel",
@@ -1028,7 +1050,7 @@
    "term": "risk",
    "meaning": "The chance that something will cause harm. It has two parts: how likely the harm is, and how bad it would be.",
    "example": "A cut with a plastic knife has a small risk. Lifting a pot of boiling water has a big risk.",
-   "art": "Two scales, one with a small cut and one with a pot of boiling water."
+   "art": "A picture with two panels, each with a bar for how likely and a bar for how bad: a small paper cut with a short bad bar, and a pot of boiling water with a tall bad bar. Labels: how likely, how bad."
   },
   {
    "term": "safety valve",
@@ -1229,7 +1251,8 @@
      "caption": "3. Look at the five marks. Put the tools in a line."
     }
    ],
-   "problem": "The same push goes into soft dough five times. How deep does it go each time?"
+   "problem": "The same push goes into soft dough five times. How deep does it go each time?",
+   "art": "Flat-lay: a bowl of soft atta dough pressed flat on a tray, a steel ruler, a steel spoon, a long cotton thread with a pencil tied at each end, a measuring cup of atta, a pencil and a results table."
   },
   {
    "id": "e2",
@@ -1379,7 +1402,8 @@
      "caption": "3. Look every 2 minutes. Which puddle is bigger?"
     }
    ],
-   "problem": "Two plates are the same warmth. Which one takes heat away faster?"
+   "problem": "Two plates are the same warmth. Which one takes heat away faster?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Steel or wood: which feels colder, and which melts an ice cube faster?\": steel plate or a steel thali, wooden chopping board, 2 ice cubes of the same size, clock or a phone timer, paper towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1457,7 +1481,8 @@
     }
    ],
    "think": "If you could redesign one kitchen tool to be safer, which would it be, and what would you change?",
-   "problem": "Where on each tool does the hand belong, and where does it not belong?"
+   "problem": "Where on each tool does the hand belong, and where does it not belong?",
+   "art": "Flat-lay: six kitchen tools in a row, a knife, a peeler, a ladle, a spatula, a rolling pin and a scissor, each with a small paper arrow pointing at the working part and another at the holding part. Pencil and paper."
   },
   {
    "id": "a2",
@@ -1547,7 +1572,8 @@
     }
    ],
    "think": "Which of the three habits do you think is the easiest to forget? How could you remember it?",
-   "problem": "Where do the edge, the fingers and the eyes go?"
+   "problem": "Where do the edge, the fingers and the eyes go?",
+   "art": "Flat-lay: a wooden spoon and a ruler laid like pretend knives, a pair of closed round-tip school scissors with a sheet of paper to cut, and a banana lying on a plate. Plain table, each item easy to tell apart."
   },
   {
    "id": "a3",
@@ -1662,7 +1688,8 @@
     }
    ],
    "think": "Why do you think cooling needs so long? What is the water doing to the heat in the skin?",
-   "problem": "What do you do first, and next, for a cut and for a burn?"
+   "problem": "What do you do first, and next, for a cut and for a burn?",
+   "art": "Flat-lay: a soft toy bear with a red dot sticker on its arm and an orange dot sticker on its paw, a clean cloth, a plaster strip, a mug of water, a bowl and a round clock. Each item easy to tell apart."
   },
   {
    "id": "a4",
@@ -1742,7 +1769,8 @@
    ],
    "think": "What would you do with a very heavy box so that you did not have to lift it at all?",
    "problem": "How does the distance from your body change how hard a load is to hold?",
-   "safety": "Stop if the arms shake or hurt. The bottle and the bag are light, and a grown-up stays beside the child."
+   "safety": "Stop if the arms shake or hurt. The bottle and the bag are light, and a grown-up stays beside the child.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Close or far: how a bottle feels at your chest and at arm's length\": 1-litre water bottle, 1-kilogram bag of rice or lentils, clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1841,7 +1869,8 @@
     }
    ],
    "think": "A tall cupboard in your home is full. What would you move, and where, to make it steadier?",
-   "problem": "Where does the heavy part go so a tall thing does not tip?"
+   "problem": "Where does the heavy part go so a tall thing does not tip?",
+   "art": "Flat-lay: a tall empty cereal box standing next to a small bag of rice, with tape ready and arrows showing three places to put the bag: bottom, middle and top. A pencil and paper with a table of results."
   },
   {
    "id": "a6",
@@ -1914,7 +1943,8 @@
     }
    ],
    "think": "If a visitor came to your kitchen, which of the eight would you tell them about first?",
-   "problem": "Where in a kitchen are the sharp, hot and heavy dangers?"
+   "problem": "Where in a kitchen are the sharp, hot and heavy dangers?",
+   "art": "A hand-drawn kitchen checklist on paper with five boxes for the stove, the knife rack, the cupboard shelf, the floor and the kettle, a few ticks, a pencil and a small drawing of a cold stove. Notebook style."
   }
  ],
  "projects": [
@@ -2026,7 +2056,8 @@
      "caption": "3. Write the 112 card and tape it up."
     }
    ],
-   "problem": "Which places in the kitchen are safe for you, and which need a grown-up?"
+   "problem": "Which places in the kitchen are safe for you, and which need a grown-up?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Safe-Home Map and the 112 card\": big sheet of paper, 3 colours: green, card or paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2120,7 +2151,8 @@
      "caption": "3. Test it: shake three times. Can a finger touch the edge?"
     }
    ],
-   "safety": "The blade is only card. A grown-up does all the cutting. Card edges can scratch, so run a finger along them only if a grown-up says so."
+   "safety": "The blade is only card. A grown-up does all the cutting. Card edges can scratch, so run a finger along them only if a grown-up says so.",
+   "art": "Flat-lay: a strip of stiff card shaped like a blade, a wooden spoon handle, a second piece of card folded into a cover that slides over the blade, a roll of tape and scissors. Each item easy to tell apart."
   },
   {
    "id": "c2",
@@ -2209,7 +2241,8 @@
      "art": "A box leaning against a wall with tape holding it, a finger poking it, and it stays.",
      "caption": "3. Test each design with touch, tap and firm push."
     }
-   ]
+   ],
+   "art": "Flat-lay: a tall cardboard box, a heavy bag of rice placed low in the box, two light bags beside it, a wider card base cut out with a ruler, tape and a big book. Each item easy to tell apart."
   },
   {
    "id": "c3",
@@ -2297,7 +2330,8 @@
      "caption": "3. Slide it or roll it. No lifting at all."
     }
    ],
-   "safety": "The bag weighs about as much as two water bottles. Stop at once if anything hurts. Never lift more than feels easy."
+   "safety": "The bag weighs about as much as two water bottles. Stop at once if anything hurts. Never lift more than feels easy.",
+   "art": "Flat-lay: a bag of rice weighing about 2 kilograms, a school bag with two straps, a dupatta cloth folded flat, a broom handle, and three round pencils as rollers. Each item easy to tell apart."
   }
  ],
  "games": [
@@ -2313,19 +2347,35 @@
      "items": [
       {
        "f": "Peeling a banana",
-       "b": "I CAN DO IT ALONE. Peeling a banana has no sharp, hot or heavy part."
+       "b": "I CAN DO IT ALONE. Peeling a banana has no sharp, hot or heavy part.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carrying an empty steel plate with two hands",
-       "b": "I CAN DO IT ALONE. An empty plate is light and has no edge that cuts."
+       "b": "I CAN DO IT ALONE. An empty plate is light and has no edge that cuts.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Drinking cool water from a steel tumbler",
-       "b": "I CAN DO IT ALONE. Cool water cannot burn, and a tumbler is light."
+       "b": "I CAN DO IT ALONE. Cool water cannot burn, and a tumbler is light.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing your hands at the tap",
-       "b": "I CAN DO IT ALONE. Clean running water is safe and keeps germs away."
+       "b": "I CAN DO IT ALONE. Clean running water is safe and keeps germs away.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carrying a one-litre bottle of water close to your chest",
@@ -2333,35 +2383,67 @@
       },
       {
        "f": "Putting toys away on a low shelf",
-       "b": "I CAN DO IT ALONE. Low shelves are the right place for things you use."
+       "b": "I CAN DO IT ALONE. Low shelves are the right place for things you use.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Taking a tomato out of the fridge",
-       "b": "I CAN DO IT ALONE. A tomato is soft, cold and light."
+       "b": "I CAN DO IT ALONE. A tomato is soft, cold and light.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cutting a banana with a plastic knife",
-       "b": "WITH A GROWN-UP BESIDE ME. Soft food and a plastic knife are the safest start, with a grown-up close."
+       "b": "WITH A GROWN-UP BESIDE ME. Soft food and a plastic knife are the safest start, with a grown-up close.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cutting paper with round-tip school scissors",
-       "b": "WITH A GROWN-UP BESIDE ME. Scissors have two blades. A grown-up watches the fingers and the edge."
+       "b": "WITH A GROWN-UP BESIDE ME. Scissors have two blades. A grown-up watches the fingers and the edge.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peeling a potato with a peeler",
-       "b": "WITH A GROWN-UP BESIDE ME. The blade is small but real. A grown-up steadies the potato."
+       "b": "WITH A GROWN-UP BESIDE ME. The blade is small but real. A grown-up steadies the potato.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stirring cold curd with a wooden spoon",
-       "b": "WITH A GROWN-UP BESIDE ME. A wooden spoon is blunt. The bowl can slide, so a grown-up holds it."
+       "b": "WITH A GROWN-UP BESIDE ME. A wooden spoon is blunt. The bowl can slide, so a grown-up holds it.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Washing a steel bowl in the sink",
-       "b": "WITH A GROWN-UP BESIDE ME. A knife can hide in soapy water, so a grown-up checks the sink first."
+       "b": "WITH A GROWN-UP BESIDE ME. A knife can hide in soapy water, so a grown-up checks the sink first.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Putting a plaster on a tiny scratch",
-       "b": "WITH A GROWN-UP BESIDE ME. A grown-up checks the scratch is clean and small."
+       "b": "WITH A GROWN-UP BESIDE ME. A grown-up checks the scratch is clean and small.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Starting to cool a burn under a running tap",
@@ -2369,7 +2451,11 @@
       },
       {
        "f": "Carrying a full school bag on both shoulders",
-       "b": "WITH A GROWN-UP BESIDE ME. Close to the back is good. A grown-up checks it is not too heavy."
+       "b": "WITH A GROWN-UP BESIDE ME. Close to the back is good. A grown-up checks it is not too heavy.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pressing a clean cloth on a small cut",
@@ -2381,27 +2467,51 @@
       },
       {
        "f": "Carrying a cup of hot tea",
-       "b": "A GROWN-UP'S JOB. A spill is a scald. A child's skin is thinner and burns sooner."
+       "b": "A GROWN-UP'S JOB. A spill is a scald. A child's skin is thinner and burns sooner.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Switching on the gas stove",
-       "b": "A GROWN-UP'S JOB. A flame needs fuel, air and heat. A grown-up controls all three."
+       "b": "A GROWN-UP'S JOB. A flame needs fuel, air and heat. A grown-up controls all three.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plugging in a mixer with wet hands",
-       "b": "A GROWN-UP'S JOB. Wet hands carry electricity more easily. A grown-up does the plugging."
+       "b": "A GROWN-UP'S JOB. Wet hands carry electricity more easily. A grown-up does the plugging.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frying in hot oil",
-       "b": "A GROWN-UP'S JOB. Hot oil is much hotter than boiling water, and it splashes."
+       "b": "A GROWN-UP'S JOB. Hot oil is much hotter than boiling water, and it splashes.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sharpening a knife on a stone",
-       "b": "A GROWN-UP'S JOB. A freshly sharpened edge is thinner than a hair. This is for grown-ups only."
+       "b": "A GROWN-UP'S JOB. A freshly sharpened edge is thinner than a hair. This is for grown-ups only.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lifting a full bucket of water",
-       "b": "A GROWN-UP'S JOB. A full bucket weighs about fifteen kilograms. That is too much for a child."
+       "b": "A GROWN-UP'S JOB. A full bucket weighs about fifteen kilograms. That is too much for a child.",
+       "img": {
+        "src": "media/cards/safe-at-home-L2-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Getting a glass jar down from a high shelf",

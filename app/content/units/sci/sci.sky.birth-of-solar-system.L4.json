@@ -43,7 +43,8 @@
     }
    ],
    "art": "A row of four things labelled with the same age: the Sun, the Earth, the Moon and a dark meteorite stone.",
-   "context": "This card says what the lesson is about: very different sky bodies that turn out to be the same age."
+   "context": "This card says what the lesson is about: very different sky bodies that turn out to be the same age.",
+   "tier": "req"
   },
   {
    "concept": "How long 4.6 billion years is",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "A calendar of one year with the Sun forming on 1 January and a tiny human figure at the last half hour of 31 December.",
-   "context": "This card helps a child feel the size of the number 4.6 billion before the story starts."
+   "context": "This card helps a child feel the size of the number 4.6 billion before the story starts.",
+   "tier": "opt"
   },
   {
    "concept": "It began as a cold cloud of gas and dust, called a nebula",
@@ -79,7 +81,8 @@
    "perspectives": [],
    "one_view": "That stars form in clouds of gas and dust is seen directly with telescopes today, so there is one view here.",
    "art": "A dark, ragged cloud among stars, with a zoom circle showing hydrogen and helium atoms and a few specks of dust.",
-   "context": "This card describes the starting material: a cloud of gas with a little dust from older stars."
+   "context": "This card describes the starting material: a cloud of gas with a little dust from older stars.",
+   "tier": "req"
   },
   {
    "concept": "Gravity made the cloud fall in on itself",
@@ -101,7 +104,8 @@
     }
    ],
    "art": "A round cloud with small arrows all pointing to its middle, and a faint exploding star far off to one side with a question mark.",
-   "context": "This card explains what made the cloud start to shrink, and what may have set it off."
+   "context": "This card explains what made the cloud start to shrink, and what may have set it off.",
+   "tier": "req"
   },
   {
    "concept": "As the cloud shrank, it spun faster and went flat",
@@ -116,7 +120,8 @@
    "perspectives": [],
    "one_view": "The speeding up of a shrinking, spinning thing is a measured law of motion, and the flat layout of the planets fits it. No rival explanation of the flatness is held today.",
    "art": "Three drawings in a row: a big slow ball of cloud, a smaller faster one, and a flat fast disc with a bulge in the middle.",
-   "context": "This card explains why the solar system is flat and why everything in it goes round the same way."
+   "context": "This card explains why the solar system is flat and why everything in it goes round the same way.",
+   "tier": "req"
   },
   {
    "concept": "The middle of the disc became the Sun",
@@ -131,7 +136,8 @@
    "perspectives": [],
    "one_view": "How a star lights up has been worked out from the Sun's light and tested against thousands of other stars, so one view is given.",
    "art": "A cutaway of the young Sun with gas falling in from a disc, and an arrow showing the hot squeezed centre.",
-   "context": "This card tells how the centre of the disc heated up and became a star."
+   "context": "This card tells how the centre of the disc heated up and became a star.",
+   "tier": "req"
   },
   {
    "concept": "In the disc, dust stuck to dust and grew into small worlds",
@@ -153,7 +159,8 @@
     }
    ],
    "art": "A ladder of sizes from a dust grain, to fluff, to a pebble, to a lumpy rock a few kilometres wide, with a gap marked 'how?' between pebble and rock.",
-   "context": "This card explains the first steps of building planets, and the step nobody has fully worked out."
+   "context": "This card explains the first steps of building planets, and the step nobody has fully worked out.",
+   "tier": "req"
   },
   {
    "concept": "Bigger clumps grow faster, so a few winners became planets",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "That gravity grows with mass is measured, and computer models of the disc agree that a few large bodies come to rule each zone.",
    "art": "A ring of the disc with many small lumps and one large lump drawing curved paths of pebbles towards itself.",
-   "context": "This card explains why the disc ended with a few large planets and not millions of small rocks."
+   "context": "This card explains why the disc ended with a few large planets and not millions of small rocks.",
+   "tier": "rec"
   },
   {
    "concept": "Where a planet formed decided what it was made of",
@@ -182,7 +190,8 @@
    "perspectives": [],
    "one_view": "The link between distance, heat and what can freeze is ordinary measured physics. What is argued about is whether the planets stayed where they formed, which a later card covers.",
    "art": "The disc seen from above with a dotted circle marked 'frost line', small rocky planets inside it and big planets outside it.",
-   "context": "This card explains in a few lines why small rocky planets are near the Sun and giants are far out."
+   "context": "This card explains in a few lines why small rocky planets are near the Sun and giants are far out.",
+   "tier": "req"
   },
   {
    "concept": "The gas blew away, and planet-making ended",
@@ -196,7 +205,8 @@
    "perspectives": [],
    "one_view": "The short life of gas discs is counted from many young stars. One view is given, though the exact times for our own Sun are not known.",
    "art": "A young Sun with arrows pushing thin gas outward past finished planets and scattered small lumps.",
-   "context": "This card explains why the planets stopped growing."
+   "context": "This card explains why the planets stopped growing.",
+   "tier": "opt"
   },
   {
    "concept": "Asteroids are leftover building blocks that never became a planet",
@@ -210,7 +220,8 @@
    "perspectives": [],
    "one_view": "Asteroids have been visited and sampled. That they are leftovers is agreed, so one view is given.",
    "art": "The asteroid belt as a wide sprinkled ring between Mars and Jupiter, with Jupiter drawn large and an arrow showing its pull.",
-   "context": "This card says what asteroids are in the story of the birth: pieces that were never used."
+   "context": "This card says what asteroids are in the story of the birth: pieces that were never used.",
+   "tier": "opt"
   },
   {
    "concept": "Comets are icy leftovers kept in the far cold",
@@ -232,7 +243,8 @@
     }
    ],
    "art": "The planets as a small flat disc, a ring beyond Neptune labelled Kuiper belt, and a huge faint ball of dots around everything labelled 'Oort cloud (not yet seen)'.",
-   "context": "This card says where the icy leftovers went, and which part of the picture is worked out without being seen."
+   "context": "This card says where the icy leftovers went, and which part of the picture is worked out without being seen.",
+   "tier": "rec"
   },
   {
    "concept": "How did the Earth get its Moon? The leading idea is a giant crash",
@@ -262,7 +274,8 @@
     }
    ],
    "art": "A Mars-sized body striking the young glowing Earth at a slant, with a ring of bright debris and a small Moon gathering in it.",
-   "context": "This card gives the main idea of how the Moon was made, the evidence, and the other ideas."
+   "context": "This card gives the main idea of how the Moon was made, the evidence, and the other ideas.",
+   "tier": "rec"
   },
   {
    "concept": "Meteorites are time capsules from the birth of the solar system",
@@ -277,7 +290,8 @@
    "perspectives": [],
    "one_view": "Meteorites have been studied in many laboratories around the world, and their origin in asteroids is agreed.",
    "art": "A cut and polished meteorite slice showing small round grains and pale lumps, with a label pointing to a pale lump: 'among the first solids'.",
-   "context": "This card explains where the evidence for the whole story comes from: old rocks that fell from the sky."
+   "context": "This card explains where the evidence for the whole story comes from: old rocks that fell from the sky.",
+   "tier": "rec"
   },
   {
    "concept": "A rock's age is read from atoms that change at a steady rate",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "A sand timer with 'uranium' in the top and 'lead' in the bottom, half run through, labelled '4.5 billion years for half'.",
-   "context": "This card explains how anyone can know the age of a rock, which is the question a child will ask first."
+   "context": "This card explains how anyone can know the age of a rock, which is the question a child will ask first.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth has wiped away its own baby pictures",
@@ -314,7 +329,8 @@
    "perspectives": [],
    "one_view": "That the Earth recycles its crust is measured in many ways, and explains why its oldest rocks are younger than meteorites.",
    "art": "A cutaway of the Earth's outer shell with arrows showing rock sinking, melting and rising, and a tiny zircon crystal under a magnifying glass.",
-   "context": "This card answers why the age comes from meteorites and not from rocks of the Earth."
+   "context": "This card answers why the age comes from meteorites and not from rocks of the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "We can watch other solar systems being born",
@@ -336,7 +352,8 @@
     }
    ],
    "art": "A glowing orange disc seen nearly face-on with several dark rings, labelled 'a young star about 450 light years away'.",
-   "context": "This card shows that the story of the cloud and the disc is now seen happening round other stars."
+   "context": "This card shows that the story of the cloud and the disc is now seen happening round other stars.",
+   "tier": "opt"
   },
   {
    "concept": "Other planet families look different from ours, so did our planets move?",
@@ -358,7 +375,8 @@
     }
    ],
    "art": "Two planet families side by side: ours with giants far out, and another with a giant planet hugging its star, with a curved arrow showing it moving inward.",
-   "context": "This card shows how finding planets round other stars shook the simple story and opened a debate."
+   "context": "This card shows how finding planets round other stars shook the simple story and opened a debate.",
+   "tier": "opt"
   },
   {
    "concept": "Where did the Earth's water come from?",
@@ -384,7 +402,8 @@
     }
    ],
    "art": "The young Earth with three arrows arriving: one from an asteroid, one from a comet and one rising from inside the Earth, each with a question mark.",
-   "context": "This card shows an open debate about something as ordinary as the water in a tumbler."
+   "context": "This card shows an open debate about something as ordinary as the water in a tumbler.",
+   "tier": "opt"
   },
   {
    "concept": "What this science answers, and what origin stories answer",
@@ -414,7 +433,8 @@
     }
    ],
    "art": "A circle of people from different lands under one night sky, each telling a story, and beside them a table with a meteorite and a magnifying glass.",
-   "context": "This card keeps two kinds of question apart, so that a child knows which one this lesson answers."
+   "context": "This card keeps two kinds of question apart, so that a child knows which one this lesson answers.",
+   "tier": "rec"
   },
   {
    "concept": "The making has not completely stopped",
@@ -428,7 +448,8 @@
    "perspectives": [],
    "one_view": "These slow changes are measured directly, so one view is given.",
    "art": "The Earth and Moon with a small arrow showing the Moon moving outward '3.8 cm a year', and a streak of a shooting star in the air.",
-   "context": "This card shows that the birth of the solar system shades into the present day."
+   "context": "This card shows that the birth of the solar system shades into the present day.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -735,235 +756,235 @@
    "term": "solar system",
    "meaning": "The Sun and everything that goes round it: the planets, their moons, the asteroids and the comets.",
    "example": "The Earth, the Moon and the seven other planets all belong to our solar system.",
-   "art": "The Sun at the middle with eight small planets on rings round it."
+   "art": "The Sun as a yellow ball at the middle with eight small planets on separate rings round it, in order from the smallest ring outwards. Dark background. Label: solar system."
   },
   {
    "term": "billion",
    "meaning": "A thousand million, written 1,000,000,000. In the Indian way of counting it is one hundred crore.",
    "example": "The solar system is about 4.6 billion years old, which is roughly 460 crore years.",
-   "art": "A row of ten crore-sized blocks stacked ten high to make a billion."
+   "art": "A row of ten blocks, each labelled one crore, stacked ten high into one tall tower. Beside the tower, a label: 100 crore is one billion (1,000,000,000)."
   },
   {
    "term": "nebula",
    "meaning": "A huge cloud of gas and dust in the space between the stars.",
    "example": "The fuzzy middle 'star' in the sword of Orion is a nebula where new stars are forming.",
-   "art": "A glowing cloud of pink and blue gas with a few bright young stars inside."
+   "art": "A glowing cloud of pink and blue gas and dust in space, with a few bright young blue-white stars shining inside it. Dark background. Label: nebula."
   },
   {
    "term": "gas",
    "meaning": "Something that spreads out to fill any space and has no shape of its own.",
    "example": "The air in a balloon is a mixture of gases. The cloud that made the Sun was mostly hydrogen gas.",
-   "art": "A balloon with small dots spread evenly inside it."
+   "art": "A balloon cut open to show small dots spread evenly throughout it, with tiny arrows showing the dots filling the whole space. Label: gas fills any space."
   },
   {
    "term": "dust",
    "meaning": "Tiny solid grains, so small that they float and drift.",
    "example": "The grey dust on a ceiling fan blade is made of grains too small to see one by one. The dust in the cloud was smaller than flour.",
-   "art": "A fan blade with a thin grey layer of dust, with a few grains drifting in a sunbeam."
+   "art": "A ceiling fan blade seen close up with a thin grey layer of dust on it. A few grains drift in a sunbeam beside it. A magnified circle shows tiny separate grains. Label: dust."
   },
   {
    "term": "hydrogen",
    "meaning": "The lightest gas and the most common kind of atom in the universe.",
    "example": "Most of the Sun is hydrogen, and the cloud that made it was mostly hydrogen too.",
-   "art": "A single small ball labelled H in the middle of a bright cloud."
+   "art": "A small ball labelled H at the middle of a bright glowing cloud of many similar balls, all the lightest and smallest. A label says: hydrogen, the lightest gas."
   },
   {
    "term": "helium",
    "meaning": "The second lightest gas. It does not burn and it is made from hydrogen inside stars.",
    "example": "A party balloon that floats up is filled with helium. The Sun makes more helium every second.",
-   "art": "A balloon floating up on a string next to a small yellow Sun."
+   "art": "A party balloon floating up on a string beside a small yellow Sun. Both labelled helium; a note on the Sun says: makes more helium every second."
   },
   {
    "term": "gravity",
    "meaning": "The pull that every bit of matter has on every other bit of matter. Scientists can measure how gravity acts very exactly, but nobody yet knows what gravity is at its deepest level.",
    "example": "A mango falls to the ground because the Earth and the mango pull on each other. In the cloud, gas pulled on gas in the same way.",
-   "art": "A mango falling from a tree with arrows between the mango and the Earth."
+   "art": "A mango falling from a tree. Two arrows of the same length join the mango and the Earth, one pulling each way. Label: gravity pulls both equally."
   },
   {
    "term": "matter",
    "meaning": "Whatever things are made of, such as stone, water, air and you. Science has working meanings for matter, and no final one.",
    "example": "The stone, the water in your steel tumbler and the air in the room are all matter.",
-   "art": "A stone, a tumbler of water and a puff of air drawn side by side."
+   "art": "A stone, a steel tumbler of water and a puff of air in a small cloud, drawn side by side. A bracket underneath joins all three. Label: matter."
   },
   {
    "term": "dense",
    "meaning": "Having a lot of matter packed into a small space.",
    "example": "A steel spoon is denser than a plastic spoon of the same size. The middle of the cloud became denser as it fell in.",
-   "art": "Two spoons of the same size on a pair of scales, the steel one lower."
+   "art": "Two spoons of equal size on a balance scale, a steel one and a plastic one. The steel side hangs lower. Labels: steel (denser), plastic."
   },
   {
    "term": "spin",
    "meaning": "To turn round and round about a middle line.",
    "example": "A potter's wheel spins. So does a top, and so did the cloud.",
-   "art": "A potter's wheel with a lump of clay and arrows going round."
+   "art": "A potter's wheel seen from the side with a round lump of clay on it, and curved arrows going round it. Label: spin."
   },
   {
    "term": "disc",
    "meaning": "A flat, round shape, like a coin or a dosa.",
    "example": "The spinning cloud flattened into a disc, wide and thin, like a dosa on a tava.",
-   "art": "A dosa on a tava seen from above and from the side."
+   "art": "A dosa on a tava, seen from above as a wide round disc, and from the side as a thin flat line. Labels: top view, side view, disc."
   },
   {
    "term": "star",
    "meaning": "A huge ball of gas that gives out its own light and heat.",
    "example": "The Sun is a star. The stars at night look tiny only because they are very far away.",
-   "art": "The Sun next to a night sky full of small bright points."
+   "art": "The Sun drawn large and bright on the left, next to a night sky full of small bright points on the right. Arrows show the Sun and the points are the same kind of thing. Label: stars."
   },
   {
    "term": "energy",
    "meaning": "A word we use for what lets things happen: movement, heat and light are some forms of it. Science has no final answer to what energy is. We use the word to keep track of changes.",
    "example": "A rolling cycle, hot tea and sunlight all have energy. When the cloud fell in, the movement of falling turned into heat.",
-   "art": "A cycle, a cup of hot tea and the Sun, each with a small arrow."
+   "art": "Three small panels: a rolling cycle with a movement arrow, a cup of hot tea with steam and a Sun with rays. A small arrow on each. Labels: movement, heat, light."
   },
   {
    "term": "particle",
    "meaning": "A very small piece of matter, such as an atom or a part of an atom.",
    "example": "A grain of smoke is made of many particles. The Sun sends out a stream of fast particles.",
-   "art": "A few tiny dots flying out from a bright ball."
+   "art": "A bright glowing ball with a few tiny dots flying outwards in different directions along short lines. One dot is magnified in a circle. Labels: particle, from the Sun."
   },
   {
    "term": "accretion",
    "meaning": "Growth by gathering. Small pieces bump into each other, stick, and make a bigger piece.",
    "example": "Dust under a cot gathers into soft grey balls with nobody shaping them. That is accretion on a small scale.",
-   "art": "A few grains of dust meeting and joining into a fluffy ball under a cot."
+   "art": "Three panels: separate dust grains under a cot, the grains meeting and sticking, and a fluffy grey dust ball. Arrows between panels. Label: accretion."
   },
   {
    "term": "planetesimal",
    "meaning": "A lump of rock or ice, a few kilometres wide, that grew in the young disc. The word means 'tiny planet'.",
    "example": "A planetesimal was about as wide as a small hill or a town.",
-   "art": "A small town drawn beside a grey lump of the same width floating in space."
+   "art": "A small town drawn at the right and a grey lumpy rock of the same width floating in space beside it. A bracket shows both are a few kilometres wide. Labels: town, planetesimal."
   },
   {
    "term": "planet",
    "meaning": "A large round world that goes round a star. A planet shines only by the light that falls on it from its star.",
    "example": "Earth and Jupiter are planets. They shine at night only because sunlight bounces off them.",
-   "art": "A planet half lit by a distant Sun, with its dark side in shadow."
+   "art": "A round planet half lit by a distant Sun on the left; its dark side in shadow. Light rays reach the lit half only. Labels: sunlight, lit side, dark side."
   },
   {
    "term": "core",
    "meaning": "The middle part of a planet.",
    "example": "The Earth has a core that is mostly iron. Iron sank to the middle when the young Earth was melted.",
-   "art": "A cut-open planet showing a glowing metal ball at the middle."
+   "art": "A planet cut open showing a glowing orange and grey metal ball at the middle, with rock layers around. Label: iron core."
   },
   {
    "term": "frost line",
    "meaning": "The distance from a young star beyond which it was cold enough for water to freeze into ice grains.",
    "example": "In the young solar system the frost line was between where Mars and Jupiter are today.",
-   "art": "A young Sun with a dotted circle round it, rock grains inside and ice grains outside."
+   "art": "A young Sun at the centre with a dotted circle round it. Inside the circle, only rock grains; outside the circle, ice grains and rock. Label: frost line."
   },
   {
    "term": "gas giant",
    "meaning": "A very large planet made mostly of hydrogen and helium gas.",
    "example": "Jupiter and Saturn are gas giants. Jupiter is more than 300 times as heavy as the Earth.",
-   "art": "Jupiter drawn next to a tiny Earth."
+   "art": "Jupiter drawn large with its brown and white bands next to a tiny Earth. A label says Jupiter is over 300 times heavier than the Earth. Labels: Jupiter, Earth."
   },
   {
    "term": "asteroid",
    "meaning": "A lump of rock or metal, smaller than a planet, that goes round the Sun.",
    "example": "Ceres is the largest asteroid in the belt between Mars and Jupiter. Most asteroids are far smaller.",
-   "art": "A rough grey lump with craters, with stars behind it."
+   "art": "A rough grey lump with craters, with a few small stars behind it. A smaller companion rock beside it. Label: asteroid."
   },
   {
    "term": "asteroid belt",
    "meaning": "The wide ring of asteroids that goes round the Sun between Mars and Jupiter.",
    "example": "Jupiter's gravity kept stirring the belt, so its lumps never joined into a planet.",
-   "art": "A thin ring of small grey dots between the paths of Mars and Jupiter."
+   "art": "A thin ring of small grey dots going round the Sun between the paths of Mars and Jupiter, with the four inner planets' rings inside. Labels: Mars, Jupiter, asteroid belt."
   },
   {
    "term": "comet",
    "meaning": "A lump of ice, dust and rock from the cold outer parts of the solar system. Near the Sun it grows a glowing tail.",
    "example": "Halley's comet comes near the Sun about every 76 years.",
-   "art": "A comet with a bright head and a long tail pointing away from the Sun."
+   "art": "A comet with a bright head and two tails, one dusty and one glowing blue, both pointing away from a small Sun. A dashed path shows its journey. Labels: head, tail, Sun."
   },
   {
    "term": "Kuiper belt",
    "meaning": "A wide ring of icy bodies beyond Neptune.",
    "example": "Pluto is one of the largest bodies in the Kuiper belt.",
-   "art": "A faint ring of white dots outside the path of Neptune."
+   "art": "A faint ring of white dots far outside the circular path of Neptune. A small dot labelled Pluto lies in the ring. Labels: Neptune, Kuiper belt."
   },
   {
    "term": "Oort cloud",
    "meaning": "A huge round swarm of icy bodies that is thought to lie far beyond the planets. Nobody has seen it. It is worked out from the paths of comets.",
    "example": "Comets that fall in from every direction are the clue that points to an Oort cloud.",
-   "art": "A giant faint bubble of dots with the whole solar system as a tiny speck in its middle."
+   "art": "A giant faint round bubble made of tiny dots, with the whole solar system as a tiny speck at its middle. Label: Oort cloud, never seen, worked out from comets."
   },
   {
    "term": "giant impact",
    "meaning": "The crash of a Mars-sized body into the young Earth. It is the leading idea for how the Moon was made.",
    "example": "On this idea, the Moon gathered from the rock thrown out by the crash.",
-   "art": "A Mars-sized body about to hit the young Earth, with a spray of glowing rock."
+   "art": "A Mars-sized body about to hit the young glowing Earth, with a spray of glowing orange rock thrown into space. Arrow showing the direction of impact. Labels: Mars-sized body, young Earth."
   },
   {
    "term": "crater",
    "meaning": "A bowl-shaped hole made when something hits a surface.",
    "example": "The Moon is covered with craters. Lonar lake in Maharashtra lies in one.",
-   "art": "A round bowl-shaped dent in grey ground with a raised rim."
+   "art": "A round bowl-shaped dent in grey ground with a raised rim, seen in cross-section and from above. Lonar lake shown as water at the bottom. Labels: crater, rim."
   },
   {
    "term": "meteorite",
    "meaning": "A piece of rock or metal from space that has fallen to the ground.",
    "example": "In 1969 a meteorite fell near Allende village in Mexico, and pieces were gathered from a wide area.",
-   "art": "A dark stone with a burnt-looking skin lying on sand."
+   "art": "A dark stone with a burnt-looking black skin lying on pale sand, with a streak of fire marked in dotted lines above showing its fall. Label: meteorite."
   },
   {
    "term": "time capsule",
    "meaning": "A box of things sealed up so that people can see them in the future. A meteorite is like one, because its rock has hardly changed since the planets were made.",
    "example": "A school buries letters in a box for the pupils to open in twenty years.",
-   "art": "A sealed steel box with a label, next to a dark space rock."
+   "art": "A sealed steel box with a label reading: open in 20 years, next to a dark space rock with a similar label: sealed since the planets were made. Labels: time capsule, meteorite."
   },
   {
    "term": "atom",
    "meaning": "A tiny piece of matter. All the things we can touch are made of atoms, and they are far too small to see.",
    "example": "The iron in your blood is made of iron atoms. The atoms in the Earth were in the cloud first.",
-   "art": "A stone zoomed in again and again until a small ball appears."
+   "art": "A dark stone, then the same stone magnified, then magnified again, then a tiny round ball drawn as an atom. Three arrows between the steps. Labels: stone, zoom, atom."
   },
   {
    "term": "radioactive",
    "meaning": "Describes an atom of a kind that slowly changes into another kind of atom at a steady rate.",
    "example": "Uranium atoms are radioactive. They change into lead atoms. We only study them in special laboratories.",
-   "art": "A large atom shown beside a smaller atom with an arrow between them."
+   "art": "A large atom shown on the left beside a smaller atom on the right, with an arrow between them showing slow change. A clock mark above says: at a steady rate. Labels: uranium, lead."
   },
   {
    "term": "uranium",
    "meaning": "A heavy metal whose atoms are radioactive and slowly change into lead.",
    "example": "A tiny zircon crystal can hold a few uranium atoms that were trapped when it formed.",
-   "art": "A tiny crystal with a few marked atoms inside it."
+   "art": "A tiny crystal drawn magnified, with a few atoms marked inside as coloured dots. A scale beside it shows the crystal is smaller than a grain of sand. Labels: zircon, uranium atoms."
   },
   {
    "term": "lead",
    "meaning": "A soft, heavy, grey metal. One kind of lead is made when uranium atoms change.",
    "example": "Old water pipes were made of lead. Petrol once carried lead into the air.",
-   "art": "A grey pipe next to a small grey atom marked Pb."
+   "art": "A grey water pipe lying next to a small grey atom marked Pb. Labels: lead, Pb."
   },
   {
    "term": "zircon",
    "meaning": "A tiny, very tough crystal that traps uranium atoms when it forms, and almost no lead.",
    "example": "The oldest bits of the Earth found so far are zircons from Western Australia.",
-   "art": "A glittering crystal smaller than a grain of sand, drawn under a lens."
+   "art": "A glittering transparent crystal smaller than a grain of sand, drawn under a round magnifying lens beside a grain of sand for comparison. Labels: zircon, sand grain."
   },
   {
    "term": "crust",
    "meaning": "The thin, hard outer layer of a planet or a moon.",
    "example": "The crust of the Earth is the rock under your feet. It has been melted, pushed down and remade many times.",
-   "art": "A cut-open apple with the skin marked, to show how thin a crust is."
+   "art": "A cut-open apple with its thin skin marked in a bold line and the flesh and core labelled. Arrows say the crust of a planet is as thin compared with it. Labels: skin, crust."
   },
   {
    "term": "protoplanetary disc",
    "meaning": "The flat disc of gas and dust round a newly formed star, in which planets grow.",
    "example": "In 2014 radio dishes in Chile took a sharp picture of the disc round a young star named HL Tauri.",
-   "art": "A young star at the middle of a flat disc with bright rings and dark gaps."
+   "art": "A young star at the middle of a flat disc with bright rings and dark gaps between them, like a record seen at a slant. Label: protoplanetary disc."
   },
   {
    "term": "light year",
    "meaning": "The distance that light travels in one year. It is about 9.5 trillion kilometres, which is about 9.5 lakh crore.",
    "example": "The Orion Nebula is about 1,300 light years away. Its light left it long before any of us were born.",
-   "art": "A beam of light crossing a wide empty space with a year marked on it."
+   "art": "A beam of light crossing a wide empty space from one star on the left to another on the right, with a calendar mark at the beam's start showing one year. Labels: one year of light, distance."
   },
   {
    "term": "migration",
    "meaning": "A planet moving to a different distance from its star after it was formed. Here the word means a planet's journey, and not a bird's.",
    "example": "A planet found round another star circles closer than Mercury does. It probably formed far out and moved in.",
-   "art": "A planet drawn at three places along an arrow that leads towards its star."
+   "art": "One planet drawn at three places along an arrow leading inwards towards its star, large far out and small near. Labels: forms far out, moves in, hot and close."
   },
   {
    "term": "origin story",
@@ -975,7 +996,7 @@
    "term": "evidence",
    "meaning": "Something we can see, measure or test that helps to show whether an idea is right or wrong.",
    "example": "The ages of meteorites are evidence for how old the solar system is. Anyone with the right laboratory can measure them again.",
-   "art": "A magnifying glass held over a rock beside a notebook."
+   "art": "A magnifying glass held over a grey meteorite beside an open notebook with a few measurement numbers. Label: evidence, anyone can measure again."
   }
  ],
  "experiments": [
@@ -1122,7 +1143,8 @@
      "think": "If you made the big ball twice as big, what do you think the gap would do?"
     }
    ],
-   "backup": "If puffed rice does not stick, wet the dough a little more. Or use dry rava and compare the size of the coated patch on each ball instead of counting pieces."
+   "backup": "If puffed rice does not stick, wet the dough a little more. Or use dry rava and compare the size of the coated patch on each ball instead of counting pieces.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Greedy Clump: does a big sticky ball gather puffed rice faster than a small one?\": roughly 100 grams of atta, steel plate or thali about 25, puffed rice, ruler or a 30 centimetre strip of paper, bowl of water, paper and a pencil, dustbin or a covered bin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1249,7 +1271,8 @@
      "parent": "Nothing to clear up."
     }
    ],
-   "backup": "If the pump hardly warms, use a pump for a football or a larger tyre and pump faster. If you have no pump at all, do only the rubbing-hands try and say plainly that it is a different way of making heat."
+   "backup": "If the pump hardly warms, use a pump for a football or a larger tyre and pump faster. If you have no pump at all, do only the rubbing-hands try and say plainly that it is a different way of making heat.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeezed air gets warm: why the middle of the cloud heated up\": bicycle hand pump, bicycle tyre or a football that can take more air, watch or a phone with a clock, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1574,7 +1597,8 @@
      "parent": "The string starts at the gathering of the cloud into the Sun and planets. The cloud's dust is older, and science has no firm answer to what came before.",
      "think": "If you added all the stories of people on the string, how much of it would still be empty?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A string for 4.6 billion years: where do the Moon, a Bengaluru rock and the dinosaurs fall?\": 4.6 metres of string, measuring tape or a ruler, small paper flags or sticky notes, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1691,7 +1715,8 @@
      "parent": "Counting halvings backwards is how a real clock gives an age. A real atom clock cannot be sped up or slowed down by heat, cold or squeezing. Shaking changes nothing about real atoms.",
      "think": "What would you need to know about a real grain before its clock could tell you its age?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A clock made of paper squares: how counting what is left tells the time\": 64 small squares of paper, pencil, steel bowl or a box with a lid, tray or plate, sheet of squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1806,7 +1831,8 @@
      "parent": "The tray shows only that a harder hit makes a larger hole. Scientists use crater counts to estimate the ages of surfaces, and they still argue about whether the Moon had a sudden burst of crashes.",
      "think": "If a crater is very large, what do you think hit it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crater tray: how does the way something falls change the hole it makes?\": steel tray or a large plate with a rim, about 1 kilogram of flour or rava, tablespoon of cocoa powder or turmeric, 3 marbles, ruler, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1893,7 +1919,8 @@
      "parent": "There is no right answer to the last question. Some families will say yes, some will say the stories are for faith, and some will say they are not sure. Let your child think and do not hurry the end.",
      "think": "Which question do you most want answered, and who could answer it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stories of how the world began: collect two and compare what each one asks\": paper and a pencil, two people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2058,7 +2085,8 @@
      "parent": "The Moon's craters are a record of the leftover lumps that were still crashing about in the young solar system. Some scientists think there was a burst of crashes at one time, and others think the crashes tailed off slowly. Both views are given on the explanation card.",
      "think": "Where did the Moon's material come from? What would your drawings look like if the Moon had no craters at all?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of Moon watching: the Moon's face, evening by evening\": notebook and a pencil, safe place with a clear view of the evening sky, calendar or a phone, binoculars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2182,7 +2210,8 @@
     "Tie the capsule under a cloth or plastic bag parachute to slow the fall.",
     "Make the capsule out of a crumple-able material, such as a paper cone, that squashes and takes the shock instead of the biscuit."
    ],
-   "your_turn": "Design your own capsule using only things at home, and test it three times. Which part of your design protects the biscuit most? Do you think any design could protect it from any fall?"
+   "your_turn": "Design your own capsule using only things at home, and test it three times. Which part of your design protects the biscuit most? Do you think any design could protect it from any fall?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A sample capsule: bring a rock home from an asteroid without breaking it\": 3 plain biscuits, small plastic tub with a lid, cotton wool, rubber bands, plastic bag or a cloth, measuring tape or a metre ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

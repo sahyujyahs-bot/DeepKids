@@ -109,7 +109,8 @@
    "perspectives": [],
    "art": "Three small pictures in a row: a coin dropping into a tumbler, socks landing past a plate, and passengers leaning forward in a braking auto.",
    "context": "This card explains the main idea of the unit, inertia. It is Isaac Newton's first law of motion.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "A still thing stays still",
@@ -124,7 +125,8 @@
    "perspectives": [],
    "art": "A tower of carrom coins on a carrom board. A striker has just knocked out the bottom coin, which is sliding away, while the rest of the tower drops straight down.",
    "context": "This card is about still things, such as the coin in the card trick. It says why they stay still.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "req"
   },
   {
    "concept": "A moving thing keeps moving",
@@ -139,7 +141,8 @@
    "perspectives": [],
    "art": "The Voyager spacecraft, with its big white dish, moving through dark space far from a tiny Sun, with a long dotted line behind it.",
    "context": "This card is about moving things. It says what keeps them moving.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "Why things on Earth stop: friction and air resistance",
@@ -154,7 +157,8 @@
    "perspectives": [],
    "art": "Three strips side by side: a towel, a doormat and shiny floor tiles, each with a marble and a line showing how far it rolled. The line on the tiles is longest. Beside them, a strip of ice with an even longer line.",
    "context": "This card answers a puzzle: if moving things keep moving, why does a rolling ball always stop?",
-   "how": "e3"
+   "how": "e3",
+   "tier": "req"
   },
   {
    "concept": "Turning needs a force too",
@@ -168,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A view from above of a girl swinging a sock on a string in a circle. A dotted straight line shows where the sock flies when she lets go, along the edge of the circle.",
-   "context": "This card is about changing direction. It says why a thing swung in a circle flies off straight when you let go."
+   "context": "This card is about changing direction. It says why a thing swung in a circle flies off straight when you let go.",
+   "tier": "opt"
   },
   {
    "concept": "More mass, more inertia",
@@ -182,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A cycle and a loaded lorry braking on the same road, the lorry with a much longer brake mark behind it.",
-   "context": "This card is about heavy things and light things. It says why heavy things are harder to start and stop."
+   "context": "This card is about heavy things and light things. It says why heavy things are harder to start and stop.",
+   "tier": "rec"
   },
   {
    "concept": "A smoothly moving room feels still",
@@ -196,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A girl sitting in a train compartment tossing a small ball straight up and catching it, while fields and palm trees blur past the window.",
-   "context": "This card explains why you feel nothing in a smooth train, and why you cannot feel the Earth moving."
+   "context": "This card explains why you feel nothing in a smooth train, and why you cannot feel the Earth moving.",
+   "tier": "rec"
   },
   {
    "concept": "Why passengers need seatbelts",
@@ -211,7 +218,8 @@
    "perspectives": [],
    "art": "A toy car stopped against a book, with an atta-dough person flying forward off it. Next to it, the same car with the dough person held on by a rubber band.",
    "context": "This card uses inertia to explain why everyone in a car should wear a seatbelt.",
-   "how": "a6"
+   "how": "a6",
+   "tier": "rec"
   },
   {
    "concept": "Newton's three laws of motion",
@@ -225,7 +233,8 @@
    ],
    "perspectives": [],
    "art": "Three small panels: a coin above a tumbler, a child pushing a trolley, and a balloon rocket on a string.",
-   "context": "This card names all three of Newton's laws of motion, so you know where inertia fits."
+   "context": "This card names all three of Newton's laws of motion, so you know where inertia fits.",
+   "tier": "opt"
   },
   {
    "concept": "Why do things have inertia at all?",
@@ -250,7 +259,8 @@
     }
    ],
    "art": "A child looking up at a night sky full of stars and galaxies, holding a ball in one hand, with a question mark drawn faintly between the ball and the stars.",
-   "context": "This card is about a question scientists still argue about: why things have inertia at all."
+   "context": "This card is about a question scientists still argue about: why things have inertia at all.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -891,7 +901,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: when you let go of something while you walk, it keeps moving forward as it falls. What I saw: standing still, the socks landed on the plate. Walking slowly, they landed about 35 cm past. Walking fast, about 70 cm past. Why: the socks were moving forward with me, and nothing pushed them back after I let go, so they kept going forward until they hit the floor."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Walking Drop: where will it land?\": pair of socks rolled into a tight ball, steel plate or a paper circle about 20 cm across, 3 coins or small paper squares, measuring tape, clear stretch of floor about 4 metres long, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -997,7 +1008,8 @@
      "adult": true,
      "parent": "Use the raw egg for cooking afterwards, so it isn't wasted. Wash hands with soap after touching raw eggs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Egg That Keeps Turning\": 4 eggs of about the same size: 2 hard-boiled and cooled, large flat steel plate or a tray, pencil, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1134,7 +1146,8 @@
      "kid": "Say or write three things: what you think, what you saw, and why you think it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: friction is what slows a rolling marble down, and with no friction it would never stop. What I saw: from the same ramp, the marble rolled about 20 cm on the towel, 60 cm on the mat and 250 cm on the tiles. Why: the rougher the surface, the more friction, and the faster it stopped. Less friction means a longer roll, so with none it would keep going."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Far Will It Roll? Towel, doormat and bare floor\": glass marble, 30 cm ruler with a groove down the middle, book about 3 cm thick, bath towel spread flat, bare, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1215,7 +1228,8 @@
       "why": "The coin was still, and it stayed still, because the card rubbed on it for only a tiny moment. That was too short to get it moving. With the card gone, gravity pulled the coin straight down. With a slow pull, the card rubs on the coin for longer, so the coin moves with it. Things at rest stay at rest until a force has time to move them. This is inertia."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin That Stays Behind\": steel or plastic tumbler, square of stiff card about 8 cm across, five-rupee or ten-rupee coin, second coin of the same kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1294,7 +1308,8 @@
       "why": "The moving water keeps moving because nothing has stopped it yet. Friction with the bowl slowly takes its motion away. The bowl is not turning, and the tea leaves are only carried along. They just help you see the water move."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water That Keeps Turning\": round steel bowl, spoon, pinch of tea leaves or jeera seeds, small leaf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1363,7 +1378,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Carrom Tower\": carrom board with its coins and striker, little carrom powder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1438,7 +1454,8 @@
       "why": "Your body was moving forward with the bus. When the bus slows, your body keeps moving forward until your feet, the floor and your hand on the bar slow you down. That is why people hold the bar. Picking 'backward' mixes it up with what happens when the bus starts suddenly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tumbler on a Tray: start, stop and turn\": steel tumbler about half full of water, tray or a big steel plate, kitchen towel spread on the floor or table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1510,7 +1527,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Toss It on a Moving Train, Metro or Lift\": small soft ball, train. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1605,7 +1623,8 @@
       "why": "Without the band, the passenger keeps moving at the old speed after the car stops. The band gives the force that stops the passenger along with the car, more gently. A real seatbelt does the same job, which is why Indian road rules ask everyone in a car to wear one, front and back."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dough Passenger\": toy car or a small toy truck, lump of atta dough the size of a lemon, rubber band, tray or a board, heavy book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1681,7 +1700,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swing It and Let Go\": soft sock with a knot tied in it, string about 60 cm long, strip of newspaper or chalk marks on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1773,7 +1793,8 @@
      "kid": "Tap the puck with no balloon, the same way. Measure. Which went further, with air or without? Why?",
      "parent": "Without air, the puck rubs on the floor and stops within a few centimetres. With air, it rides on a thin layer of air, so friction is almost gone. This is how an air hockey table works."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Balloon Hover Puck\": old CD or DVD, push-pull cap from a water bottle or a squash bottle, round balloon, strong glue such as Fevikwik, smooth table or a tiled floor, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1849,7 +1870,8 @@
      "kid": "Test it 3 times. Did the passenger stay safe? Change one thing and try again.",
      "parent": "A seatbelt keeps the passenger on. A soft bumper or crumple zone makes the car stop over a longer distance, so the passenger is stopped more gently. Real cars use both."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Save the Dough Passenger\": toy car, atta dough, rubber bands, cotton wool, cardboard and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1912,7 +1934,8 @@
      "say": "How much further did your glider go than the plain plate? Why?",
      "kid": "Measure 3 tries. How much further than the plain plate? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Longest Glide\": steel plate, round pencils, cardboard, coin as the load. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

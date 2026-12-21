@@ -1,0 +1,18 @@
+{
+ "unit": "sci.chemistry.carbon-chemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The paraphrases of the Brihadaranyaka Upanishad, the Tao Te Ching chapter 2 and Kant's 1768 essay need a reader of those texts.",
+    "The mirror-twin model and the Twin or Not game have not been tried at home."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 3 confirmed (mirror life paper in Science, 12 December 2024, 38 authors, and later meetings at Institut Pasteur in June 2025 and Manchester in 2025 supporting the line that many researchers ask the field to stop and talk; the claim that at most two of four different flags line up, checked by a short program over all 12 turns of a tetrahedron: matches are always 0 or 2), 0 corrected, 0 softened, 2 left (old-text paraphrases and the home models). No claim about letters unchanged by a mirror is in the unit."
+  }
+ ]
+}

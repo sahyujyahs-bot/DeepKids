@@ -1,0 +1,310 @@
+{
+ "unit": "sci.changes.kitchen-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "half a teaspoon of salt stirred into two teaspoons of water until it dissolves"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.parent",
+   "value": "Why: when we chew, small molecules float up behind the roof of the mouth into the nose. Smell sensors high in the nose send most of the flavour. The tongue senses mainly sweet, sour, salty, bitter and umami."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.19.f",
+   "value": "A pouch of milk that the dairy heated to 72 degrees Celsius for 15 seconds."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Draw both glasses. Talk about why a cook fries turmeric and mustard seeds in oil before adding them to a dish. Pour the oil into a container for the bin, put the water down the sink and wipe the glasses with kitchen paper."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.say",
+   "value": "Oil and water do not mix. What might curd do?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Two more pieces of kitchen physics. A microwave oven sends out microwaves, a kind of light our eyes cannot see. The waves push the water molecules in food to turn one way and then the other, more than two thousand million times a second. The turning molecules jostle their neighbours, and jostling is heat. The waves reach about a centimetre or two into the food, and the heat spreads inwards from there. Microwaved food does not brown, because its surface stays wet and close to 100 degrees. The American engineer Percy Spencer noticed in 1945 that microwaves heat food, and that led to the first microwave ovens. Puffing is the second piece. A grain of rice or maize holds a little water. Heated suddenly in hot sand or a hot pan, the water becomes steam inside the hard grain. The pressure builds until the grain bursts and its soft starch swells and sets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Much kitchen science was found by cooks, many of them women, whose names nobody wrote down. One case proves how much they knew. For at least 3,000 years the peoples of Mexico and Central America have cooked maize with lime or wood ash before grinding it. This step frees a vitamin called niacin that is locked up in the grain. When maize was carried to Europe, Africa and the southern United States, the lime step was left behind. People who lived mostly on maize there fell ill in huge numbers with a disease called pellagra. Doctors took until the 1930s to find the cause. The cooks who kept the lime step had never had the disease. In India the food scientist Kamala Sohonie studied the food value of pulses, rice and palm sap in the same spirit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "A dog's nose has about two to three times as many kinds of smell sensor as yours. Nobody knows what a kitchen is like for a dog."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "In 1955 the dairy engineer H. M. Dalaya, working with Verghese Kurien at Anand in Gujarat, made milk powder from buffalo milk, which many dairy experts had thought could not be dried this way."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Their tradition holds that all life, including life too small to see, deserves care. Fermented foods, old pickles and food kept overnight are understood to hold countless small lives, so many Jains choose not to eat them. On this view the sharing of food with microbes is a reason for restraint."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": "Many Jain families avoid such foods because, in their tradition, they are home to countless tiny living beings, and the principle of non-harm asks them to protect even those. Other families value fermented foods for their flavour and nourishment. Both views are about how people live with microbes."
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "Sarojini wiped her hands. 'Because we are not the only ones who want to eat it. The air is full of small living beings. Moulds, yeasts, bacteria. Their spores are on this table now. On you. Wherever they find food and water they grow, as a seed grows when the rain comes.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A mould spore rests on a dry chapati until water comes, as a seed rests until the rain comes. Given water, the spore grows, feeds and makes more spores. Life is the same activity in a mould, a mango tree and a child: taking in food, building a body, passing it on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "The match between hot climates, fast spoilage and heavy spicing is too strong to be chance. Their idea was that families who liked spiced food fell ill less often, and the taste was passed on."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "What grows faster than a pile of homework?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "Bacteria in warm cooked rice, which double in number every twenty minutes."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "What does dosa batter do when it is left alone overnight?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "It rises to the occasion, thanks to its yeasts and bacteria."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "What subject do pickle makers love most?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "The smell cannot reach the sensors through a blocked nose."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.why",
+   "value": "In fermented food, helpful microbes fill the food and make acid. Mould on a chapati came from the air and grows on food that has nothing to stop it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.p",
+   "value": "How could you fairly test whether spices protect food?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.opts.2",
+   "value": "Keep spiced and plain chapati pieces the same way, sealed and never opened, and compare"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.why",
+   "value": "A fair test changes only the spices and keeps everything else the same. Never open or taste a bag that holds mould, and ask a grown-up to help with such a test."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.a",
+   "value": "Answers vary. A strong answer gives a reason and a test, such as keeping spiced and plain chapati pieces in sealed bags in the same way and comparing."
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "The Maillard reaction",
+    "Caramelising, which needs only sugar",
+    "Rusting"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Smell is much of flavour, and a blocked nose cannot sense it",
+    "The tongue stops working in a cold",
+    "Food has less flavour in a cold"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "The coolness of mint",
+    "Umami, the savoury taste",
+    "The smell of ginger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "The chilli is much hotter inside than outside",
+    "The mouth is warmer after chewing",
+    "Capsaicin switches on the mouth's heat sensor"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Menthol switches on a cold sensor",
+    "Mint dries the mouth",
+    "The leaf is always cold"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "A mould growing in a minute",
+    "Dirt on the knife",
+    "Its own enzymes and oxygen from the air"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Salt draws water out, leaving little for microbes",
+    "Salt kills every microbe at once",
+    "Salt makes the fish sweet"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "Food never needs any",
+    "They are always natural",
+    "They keep food safe longer and cut waste"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.opts",
+   "value": [
+    "The coriander is not fresh",
+    "People differ in their smell sensors",
+    "They have no tongue taste"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.opts",
+   "value": [
+    "It is full of preservatives",
+    "It is always kept cold",
+    "It has so little free water that microbes cannot grow"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.a",
+   "value": [
+    "Spores land on the rice",
+    "Microbes feed and multiply",
+    "They make new substances in the rice",
+    "The rice may smell wrong or be unsafe to eat"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.why",
+   "value": "Microbes arrive first, then grow, then change the food. The smell is only a late warning, and food can be unsafe before it smells wrong."
+  }
+ ]
+}

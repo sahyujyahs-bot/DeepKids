@@ -79,13 +79,13 @@
    "term": "Volume",
    "meaning": "Volume is how much space something takes up. A big pumpkin has more volume than a lemon.",
    "example": "A big pumpkin takes up more space on the kitchen shelf than a lemon, so it has more volume.",
-   "art": "A big pumpkin and a small lemon side by side on a shelf."
+   "art": "A big orange pumpkin and a small yellow lemon side by side on a wooden kitchen shelf, the pumpkin clearly several times larger, with a faint dotted outline around each showing the space it takes up."
   },
   {
    "term": "Coordinates",
    "meaning": "Coordinates are a set of numbers that tell you exactly where something is. You give one number for how far across and one for how far up or along.",
    "example": "To find a hidden coin on a floor of tiles, you say it is 3 tiles from the door and 2 tiles from the wall.",
-   "art": "A grid of floor tiles with a coin and arrows labelled 3 across and 2 along."
+   "art": "A floor of square white tiles seen from above with a door at the left edge and a wall at the bottom; a gold coin on one tile, with arrows labelled 3 across and 2 along reaching it."
   }
  ],
  "explanations": [
@@ -101,7 +101,8 @@
     "The space between the Earth and the Moon"
    ],
    "perspectives": [],
-   "art": "A room seen from above, with bed, cupboard and mat, and the empty floor between them shaded lightly and labelled 'space'."
+   "art": "A room seen from above, with bed, cupboard and mat, and the empty floor between them shaded lightly and labelled 'space'.",
+   "tier": "req"
   },
   {
    "concept": "Near and far: distance",
@@ -115,7 +116,8 @@
     "The very long way to the Moon"
    ],
    "perspectives": [],
-   "art": "A line from a child's toes to a door, a road to a shop, and a dotted path up to the Moon, each longer than the last."
+   "art": "A line from a child's toes to a door, a road to a shop, and a dotted path up to the Moon, each longer than the last.",
+   "tier": "req"
   },
   {
    "concept": "Where is it? Words for place and direction",
@@ -129,7 +131,8 @@
     "Turn left at the gate, then walk straight to the tulsi plant"
    ],
    "perspectives": [],
-   "art": "A child's room: a tumbler on a shelf, clothes in a cupboard, a fan above the bed and a mat on the floor, each with a small label; arrows for up, down, left and right."
+   "art": "A child's room: a tumbler on a shelf, clothes in a cupboard, a fan above the bed and a mat on the floor, each with a small label; arrows for up, down, left and right.",
+   "tier": "rec"
   },
   {
    "concept": "Why far things look smaller",
@@ -143,7 +146,8 @@
     "The Sun and the Moon looking the same size"
    ],
    "perspectives": [],
-   "art": "Three identical bottles in a row going away from a child's eye, with the paper strips beside them getting shorter."
+   "art": "Three identical bottles in a row going away from a child's eye, with the paper strips beside them getting shorter.",
+   "tier": "rec"
   },
   {
    "concept": "Is space empty?",
@@ -157,7 +161,8 @@
     "Almost empty space between the stars"
    ],
    "perspectives": [],
-   "art": "A sugar cube shape drawn twice: one crowded with dots labelled 'air in your room', one with a single dot labelled 'space between the stars'."
+   "art": "A sugar cube shape drawn twice: one crowded with dots labelled 'air in your room', one with a single dot labelled 'space between the stars'.",
+   "tier": "rec"
   },
   {
    "concept": "Does space go on for ever?",
@@ -184,7 +189,8 @@
      "explanation": "If space had an edge, you could stand there and push a stick out. Either the stick goes on, so there is more space, or something stops it, so there is something beyond. So space has no edge."
     }
    ],
-   "art": "A child standing at a pretend wall at the edge of the stars, pushing a stick through it, with a question mark beyond."
+   "art": "A child standing at a pretend wall at the edge of the stars, pushing a stick through it, with a question mark beyond.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -500,7 +506,8 @@
      "adult": true,
      "context": "This is the last step of the bottle strip test. You compare the strips and say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Strip Test: how big does a bottle look from far away?\": water bottle, stool, long pencil, long strip of paper, scissors, 3 chappals or slips of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -624,7 +631,8 @@
      "parent": "Each copy looks smaller because it looks farther away, just as the bottle looked smaller from farther away in the Bottle Strip Test. A strong answer says the row faded out, and that you could not tell whether it really ended.",
      "context": "This is the last step of the mirror tunnel. You talk about what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mirror Tunnel: does the row go on for ever?\": big mirror on a wall or a cupboard door, small hand mirror, bindi or a small sticker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -719,7 +727,8 @@
      ],
      "parent": "The capped bottle pushes back because it is full of air. Space in a room is full of air, even where it looks empty."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Space Hunt: find what is between things\": two steel tumblers, empty plastic bottle with its cap, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -795,7 +804,8 @@
       "why": "Fewer steps means less space between, so the door is nearer. 4 is less than 9."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Step It Out: near, nearer, nearest\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -864,7 +874,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw Near and Far from the Window\": paper, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -968,15 +979,27 @@
       },
       {
        "f": "The door of your room",
-       "b": "A few steps away."
+       "b": "A few steps away.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The nearest shop",
-       "b": "Usually a short walk, a few minutes away."
+       "b": "Usually a short walk, a few minutes away.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plane high in the sky",
-       "b": "About 10 kilometres up. That is a walk of about 2 hours, if you could walk straight up."
+       "b": "About 10 kilometres up. That is a walk of about 2 hours, if you could walk straight up.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The International Space Station",
@@ -1008,7 +1031,11 @@
       },
       {
        "f": "The nearest star after the Sun",
-       "b": "So far that its light takes more than 4 years to reach us."
+       "b": "So far that its light takes more than 4 years to reach us.",
+       "img": {
+        "src": "media/cards/space-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Andromeda galaxy",
@@ -1154,7 +1181,8 @@
      "context": "This is day 2 of the room map.",
      "wait": "Do this on the next day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Room Map: where things are and the space between\": sheet of paper with squares drawn on it, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1236,7 +1264,8 @@
       "why": "Neither the coin nor the cupboard changed size. When the cupboard is far away, or the coin is very near your eye, the coin takes up more of what you see than the cupboard does."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide the Cupboard with a Coin\": coin, cupboard, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

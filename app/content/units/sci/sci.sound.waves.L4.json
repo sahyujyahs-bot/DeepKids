@@ -32,25 +32,25 @@
    "term": "Hertz",
    "meaning": "The unit for frequency. One hertz means once each second. Write it Hz.",
    "example": "A clock that ticks once a second ticks at 1 hertz. The mains electricity in India is 50 hertz, and a ceiling light on it flickers 100 times a second.",
-   "art": "A wall clock with a tick mark and a label that says 1 hertz."
+   "art": "A round wall clock on a plain wall, its second hand pointing at one tick mark. A single small arrow loops from one tick to the next. Label beside the clock: 1 hertz, one tick each second."
   },
   {
    "term": "Period",
    "meaning": "The time one full swing or one full wave takes. It is another way of saying how often something repeats: a short period means a high frequency.",
    "example": "A pendulum that makes 1 swing every 2 seconds has a period of 2 seconds. Its frequency is half a swing each second.",
-   "art": "A pendulum drawn at three moments with a bracket labelled 2 seconds under the whole there-and-back swing."
+   "art": "A pendulum drawn three times: at the left end, at the middle, and back at the left end, in fading ink. Under the whole there-and-back swing, a long bracket labelled 2 seconds. A short label: one period."
   },
   {
    "term": "Pendulum",
    "meaning": "Any weight hanging from a string or rod that swings to and fro.",
    "example": "A child's swing, a hanging lamp and the weight inside an old wall clock are all pendulums.",
-   "art": "A playground swing, a hanging lamp and an old wall clock with a swinging weight, side by side."
+   "art": "Three objects in a row, each swinging: a child's playground swing on its frame, a hanging lamp from a ceiling chain, and an old wall clock with its weight on a rod. Small curved arrows show each one swinging."
   },
   {
    "term": "One swing",
    "meaning": "A pendulum going from one side across to the other side and all the way back to where it began.",
    "example": "Let go of a washer on the left. When it comes back to the left again, that is one swing.",
-   "art": "A washer on a thread with arrows showing it going right and then back left to the start."
+   "art": "A steel washer hanging on a thread. Three small numbered views: washer pulled to the left, arrow right to the other side, arrow back left to the start. Labels: start, across, back. One swing."
   },
   {
    "term": "Source",
@@ -62,37 +62,37 @@
    "term": "Wavelength",
    "meaning": "The distance from one crest of a wave to the next crest. It is also how far one wave travels while the source makes one full beat.",
    "example": "Ripples from slow taps in a tray can be 14 centimetres apart. Ripples from fast taps can be 7 centimetres apart.",
-   "art": "A wavy line with a double arrow between two neighbouring crests and a ruler under it."
+   "art": "A wavy line in blue with two neighbouring crests marked by dots and a double arrow between them. A ruler lies under the wave, aligned with the arrow. Label on the arrow: wavelength."
   },
   {
    "term": "Wave speed",
    "meaning": "How far a wave travels in one second. It is set by what the wave travels through.",
    "example": "Ripples in 1 centimetre of water travel about 30 centimetres each second. Sound in air travels about 340 metres each second.",
-   "art": "A ripple crest at the start and again one second later, with a measuring tape showing how far it went."
+   "art": "A top view of a water tray with round ripples. A crest drawn solid at the start and faded as it was one second earlier, nearer the middle. A measuring tape between them shows how far it went. Labels: now, one second later."
   },
   {
    "term": "Amplitude",
    "meaning": "How far a wave rises above its flat resting level. A bigger amplitude means more energy in the wave.",
    "example": "A gentle ripple has an amplitude of a few millimetres. A storm wave at sea can have an amplitude of several metres.",
-   "art": "Two waves, one low and one tall, each with an arrow from the flat line up to the crest."
+   "art": "Two waves on separate flat dashed lines, one low and gentle, one tall. On each, a vertical arrow rises from the flat line to the top of a crest. Labels: small amplitude, big amplitude."
   },
   {
    "term": "Push wave",
    "meaning": "A wave in which the material is pushed together and pulled apart along the direction the wave travels. Scientists call it a longitudinal wave.",
    "example": "A squeeze that runs along a spring toy is a push wave. Sound in air is a push wave too.",
-   "art": "A spring toy with a squeezed group of coils moving right and arrows along the spring."
+   "art": "A coiled spring toy lying on a table. One group of coils is squeezed tight and travelling to the right, with gaps either side. Arrows along the spring point in the direction of travel. Label: push wave."
   },
   {
    "term": "Shake wave",
    "meaning": "A wave in which the material moves across the direction the wave travels. Scientists call it a transverse wave.",
    "example": "A bump that runs along a dupatta is a shake wave. The cloth moves up and down while the bump goes sideways.",
-   "art": "A dupatta with a bump and arrows showing the cloth moving up and down while the bump moves along."
+   "art": "A long cloth dupatta held tight between two hands. A single bump runs along it. Vertical arrows show the cloth moving up and down; a long horizontal arrow shows the bump going sideways. Label: shake wave."
   },
   {
    "term": "Natural beat",
    "meaning": "The rate at which something likes to swing or shake when you leave it alone. Scientists call it the natural frequency.",
    "example": "A pendulum 1 metre long has a natural beat of one swing every 2 seconds, however you start it.",
-   "art": "A long pendulum and a short pendulum side by side with a slow beat label and a fast beat label."
+   "art": "Two pendulums side by side from one bar: a long one with a slow swing and a short one with a fast swing. Curved arrows on each, small labels beneath: slow beat, fast beat."
   },
   {
    "term": "Resonance",
@@ -104,25 +104,25 @@
    "term": "Wave energy",
    "meaning": "The energy a wave carries from its source to wherever it ends. A taller wave carries more.",
    "example": "A big sea wave can knock you over. A tiny ripple only tickles your toes.",
-   "art": "A tall wave knocking over a sandcastle and a tiny ripple touching a toe."
+   "art": "Two beach scenes side by side. Left, a tall sea wave breaking over a sandcastle and knocking its tower down. Right, a tiny ripple just touching a bare foot at the water edge. Labels: tall wave, tiny ripple."
   },
   {
    "term": "Light wave",
    "meaning": "Light is a wave that needs no material to travel through. Its wavelength decides its colour.",
    "example": "Red light has longer waves than violet light. About a hundred waves of red light would fit across the width of one hair.",
-   "art": "A rainbow with a long wave drawn under the red end and a short wave drawn under the violet end."
+   "art": "A rainbow arc over a green field, red at the outer edge and violet at the inner edge. Under the red end, a long stretched wave; under the violet end, a short tight wave. Labels: long wave, short wave."
   },
   {
    "term": "Radio wave",
    "meaning": "A wave like light, but with a much longer wavelength, used to carry radio, television and phone signals.",
    "example": "An FM radio station at 100 megahertz sends waves about 3 metres long. Your Wi-Fi sends waves about 12 centimetres long.",
-   "art": "A radio tower sending long waves towards a house with a radio and a Wi-Fi box."
+   "art": "A tall radio tower sending large, widely spaced curved waves toward a village house. On the house roof sits a small radio; indoors a small Wi-Fi box sends tiny closely spaced waves. Labels: radio wave, Wi-Fi."
   },
   {
    "term": "Nanometre",
    "meaning": "A very small length. There are a billion nanometres in one metre.",
    "example": "Light waves are between about 400 and 700 nanometres long.",
-   "art": "A metre stick, then a hair, then a tiny wave, each zoomed in more, with a label of nanometres."
+   "art": "Three circles in a row, each zooming in on the last. A metre stick, then a human hair across it, then a tiny wave across the hair. Arrows join the circles. Label on the last: nanometres."
   },
   {
    "term": "Pulsar",
@@ -144,7 +144,8 @@
     "The mains electricity in an Indian home swings back and forth 50 times each second, a frequency of 50 hertz."
    ],
    "perspectives": [],
-   "art": "Three rows of tick marks: a slow row for a clock, a medium row for a heart, and a very fast row for a hummingbird, each with a hertz label."
+   "art": "Three rows of tick marks: a slow row for a clock, a medium row for a heart, and a very fast row for a hummingbird, each with a hertz label.",
+   "tier": "req"
   },
   {
    "concept": "Period: the time for one swing",
@@ -158,7 +159,8 @@
     "A sea wave that arrives every 8 seconds has a period of 8 seconds, so less than one wave arrives each second."
    ],
    "perspectives": [],
-   "art": "A pendulum with a stopwatch showing 2 seconds beside a ruler of one-second slots with only half a swing in the slot."
+   "art": "A pendulum with a stopwatch showing 2 seconds beside a ruler of one-second slots with only half a swing in the slot.",
+   "tier": "req"
   },
   {
    "concept": "What sets the beat of a pendulum",
@@ -172,7 +174,8 @@
     "A child on a swing takes the same time for each swing whether her friend pushes gently or hard, as long as the ropes stay the same length."
    ],
    "perspectives": [],
-   "art": "A long pendulum with a slow beat label and a short pendulum with a fast beat label, plus a heavy washer and a light paper clip on equal threads swinging together."
+   "art": "A long pendulum with a slow beat label and a short pendulum with a fast beat label, plus a heavy washer and a light paper clip on equal threads swinging together.",
+   "tier": "rec"
   },
   {
    "concept": "The source sets how often, and the material sets how fast",
@@ -186,7 +189,8 @@
     "A Mexican wave in a crowd moves at the speed of the people in it, however fast the first person stands up."
    ],
    "perspectives": [],
-   "art": "A hand at the left end of a tray making two crests every second, with an arrow marked speed set by the water along the tray."
+   "art": "A hand at the left end of a tray making two crests every second, with an arrow marked speed set by the water along the tray.",
+   "tier": "req"
   },
   {
    "concept": "Wavelength comes from speed and frequency",
@@ -200,7 +204,8 @@
     "Ripples that travel 30 centimetres each second and are made 3 times each second are 10 centimetres apart."
    ],
    "perspectives": [],
-   "art": "Three rows of ripple crests drawn at 1, 2 and 4 taps per second with the gaps labelled 30, 15 and 7.5 centimetres."
+   "art": "Three rows of ripple crests drawn at 1, 2 and 4 taps per second with the gaps labelled 30, 15 and 7.5 centimetres.",
+   "tier": "req"
   },
   {
    "concept": "Amplitude, energy and why ripples fade",
@@ -214,7 +219,8 @@
     "A loud sound has a bigger amplitude than a soft sound of the same pitch."
    ],
    "perspectives": [],
-   "art": "A ring of ripples from a marble with the near ring tall and the far ring low, and arrows showing the energy spreading over a wider circle."
+   "art": "A ring of ripples from a marble with the near ring tall and the far ring low, and arrows showing the energy spreading over a wider circle.",
+   "tier": "rec"
   },
   {
    "concept": "Push waves and shake waves",
@@ -228,7 +234,8 @@
     "An earthquake sends P waves, which push, and S waves, which shake. Only the P waves go through the liquid outer core."
    ],
    "perspectives": [],
-   "art": "A spring toy drawn twice: once with a squeeze running along it, once with a sideways bump, with arrows for the way the wave goes and the way the coils move."
+   "art": "A spring toy drawn twice: once with a squeeze running along it, once with a sideways bump, with arrows for the way the wave goes and the way the coils move.",
+   "tier": "rec"
   },
   {
    "concept": "Light and radio are waves too, and wavelength decides the kind",
@@ -242,7 +249,8 @@
     "An FM radio station at 100 megahertz sends waves about 3 metres long."
    ],
    "perspectives": [],
-   "art": "A long number line of wavelengths from radio towers on the left, through a Wi-Fi box and a rainbow, to a tiny wave on the right, with labels from metres to nanometres."
+   "art": "A long number line of wavelengths from radio towers on the left, through a Wi-Fi box and a rainbow, to a tiny wave on the right, with labels from metres to nanometres.",
+   "tier": "rec"
   },
   {
    "concept": "Ripples in space itself: gravitational waves",
@@ -256,7 +264,8 @@
     "Played through a speaker, a gravitational wave signal sounds like a short chirp."
    ],
    "perspectives": [],
-   "art": "Two black holes spiralling together with rings spreading out in a grid of space, and a pair of long tunnels labelled detector at the edge of the picture."
+   "art": "Two black holes spiralling together with rings spreading out in a grid of space, and a pair of long tunnels labelled detector at the edge of the picture.",
+   "tier": "opt"
   },
   {
    "concept": "A steady beat from the sky: pulsars",
@@ -270,7 +279,8 @@
     "Some pulsars keep time so well that astronomers use them as clocks in space."
    ],
    "perspectives": [],
-   "art": "A pulsar star with two beams sweeping through space and a graph of regular pulses beneath it."
+   "art": "A pulsar star with two beams sweeping through space and a graph of regular pulses beneath it.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings and their beats",
@@ -284,7 +294,8 @@
     "A cricket chirps faster on a warm evening and slower on a cool one."
    ],
    "perspectives": [],
-   "art": "A bee, a mosquito, a cricket and an elephant, each with a small wave line and a number of beats each second."
+   "art": "A bee, a mosquito, a cricket and an elephant, each with a small wave line and a number of beats each second.",
+   "tier": "opt"
   },
   {
    "concept": "Is the beat in the thing, or in the counting?",
@@ -305,7 +316,8 @@
      "explanation": "Numbers like frequency are tools for predicting what we will see. They are useful, but we should not say nature itself holds them."
     }
    ],
-   "art": "A pendulum with a number 2 floating over it, and two children, one pointing at the pendulum and one pointing at the clock."
+   "art": "A pendulum with a number 2 floating over it, and two children, one pointing at the pendulum and one pointing at the clock.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -456,7 +468,7 @@
   ],
   "art": [
    "A steel cable footbridge with wooden planks over a wide green river in the Sikkim hills, with a girl in school uniform halfway across and a pebble on a thread tied to the rail.",
-   "A close view of a pebble on a thread swinging wide beside a bridge rail, with the bridge visibly leaning behind it.",
+   "A close view of a pebble tied to a long thread hanging from a hanging-bridge rail, swinging far to one side. Behind it, the steel cables and wooden planks of the bridge lean visibly to the same side over a river.",
    "A long line of forty children rocking from foot to foot on the bridge, all leaning left at once, with a tall teacher at the front.",
    "The girl holding up the thread and pebble to a tall man, with children walking in all directions on the bridge behind them.",
    "The girl and her aunt at dusk in the middle of the quiet bridge, with the pebble hanging almost still."
@@ -562,23 +574,43 @@
      "items": [
       {
        "f": "The Earth turning once all the way round",
-       "b": "About once each day. That is far slower than the tick of a clock, which is once each second."
+       "b": "About once each day. That is far slower than the tick of a clock, which is once each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon going once round the Earth",
-       "b": "About once each month. A very, very slow beat."
+       "b": "About once each month. A very, very slow beat.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sea wave arriving at the beach",
-       "b": "About once every 8 seconds. Sea waves often arrive every 6 to 12 seconds."
+       "b": "About once every 8 seconds. Sea waves often arrive every 6 to 12 seconds.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child on a playground swing",
-       "b": "About one swing every 3 to 4 seconds, because the chains are long."
+       "b": "About one swing every 3 to 4 seconds, because the chains are long.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pendulum 1 metre long",
-       "b": "One swing every 2 seconds, which is half a hertz."
+       "b": "One swing every 2 seconds, which is half a hertz.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A person blinking",
@@ -586,11 +618,19 @@
       },
       {
        "f": "A wall clock ticking",
-       "b": "Once each second. That is 1 hertz."
+       "b": "Once each second. That is 1 hertz.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The heart of a resting child",
-       "b": "About 80 to 100 beats each minute, which is about one and a half beats each second."
+       "b": "About 80 to 100 beats each minute, which is about one and a half beats each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A person walking briskly",
@@ -598,27 +638,51 @@
       },
       {
        "f": "A crow flapping her wings in flight",
-       "b": "About 3 or 4 flaps each second."
+       "b": "About 3 or 4 flaps each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan at full speed",
-       "b": "Roughly 5 or 6 turns each second."
+       "b": "Roughly 5 or 6 turns each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small hummingbird's wings",
-       "b": "Around 80 beats each second. Bigger hummingbirds are slower, about 20 to 50."
+       "b": "Around 80 beats each second. Bigger hummingbirds are slower, about 20 to 50.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The mains electricity in an Indian home",
-       "b": "50 back-and-forth cycles each second. That is 50 hertz."
+       "b": "50 back-and-forth cycles each second. That is 50 hertz.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bee's wings",
-       "b": "Roughly 200 beats each second. That is the buzz you hear."
+       "b": "Roughly 200 beats each second. That is the buzz you hear.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The wings of a female mosquito",
-       "b": "About 500 beats each second (some kinds 400 to 600). That is the whine you hear."
+       "b": "About 500 beats each second (some kinds 400 to 600). That is the whine you hear.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The A string on a violin, tuned to concert pitch",
@@ -626,19 +690,35 @@
       },
       {
        "f": "Middle C on a piano",
-       "b": "About 262 shakes each second."
+       "b": "About 262 shakes each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bat's squeak while hunting",
-       "b": "Often 20,000 to 100,000 shakes each second, too high for people to hear."
+       "b": "Often 20,000 to 100,000 shakes each second, too high for people to hear.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A police whistle",
-       "b": "About 3,000 shakes each second."
+       "b": "About 3,000 shakes each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The fastest known spinning star, a pulsar",
-       "b": "More than 700 spins each second."
+       "b": "More than 700 spins each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The radio waves of an FM station at 100 megahertz",
@@ -646,15 +726,27 @@
       },
       {
        "f": "A mobile phone signal",
-       "b": "Around 1 to 2 billion waves each second."
+       "b": "Around 1 to 2 billion waves each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A Wi-Fi box",
-       "b": "About 2.4 billion waves each second."
+       "b": "About 2.4 billion waves each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The green light from a leaf",
-       "b": "About 500 trillion waves each second."
+       "b": "About 500 trillion waves each second.",
+       "img": {
+        "src": "media/cards/waves-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1007,7 +1099,8 @@
      "art": "A small swing and a big swing drawn on the same pendulum with dotted arcs and the same stopwatch time under both.",
      "caption": "5. Change only the width of the swing. Time 10 swings again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Counting Swings: what decides how often a pendulum swings?\": strong cotton thread or thin string, 3 steel washers or nuts about 2 centimetres wide, cello tape or masking tape, door frame, measuring tape or a metre ruler, phone with a stopwatch, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1209,7 +1302,8 @@
      "art": "Three small tray pictures in a row with ripples getting closer together from left to right, labelled 2, 3 and 4 taps each second.",
      "caption": "4. Tap faster and measure again. Compare the gaps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tap Faster: what happens to the ripples?\": long tray or plastic box at least 35 centimetres long and with a flat bottom, water, 30 centimetre ruler, phone with a free metronome app, torch, sheet of white paper, folded old towel or a sponge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1314,7 +1408,8 @@
      "art": "A child marching on the spot while a parent counts and a phone stopwatch shows 10 seconds.",
      "caption": "3. March on the spot for 10 seconds and count your steps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hertz Hunt: how often does it happen?\": phone with a stopwatch, pencil and a sheet of paper, chair. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1423,7 +1518,8 @@
      "art": "Three grids side by side: the first with stripes 4 apart, the second with stripes 2 apart, and the third with stripes 8 apart.",
      "caption": "3. Change the beat, then the speed. Measure the gap each time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wave Grid: shift and colour\": squared paper, pencil or crayon, handful of dal grains, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1518,7 +1614,8 @@
      "art": "A rainbow strip drawn in order, red at the left with a long wave and violet at the right with a short wave.",
      "caption": "2. Name the colours in order. Red waves are longest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rainbow from a CD: light has wavelengths too\": old CD or DVD that you no longer need, torch or a phone torch in a dim room, white wall or a sheet of white paper, optional: a tall clear glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1614,7 +1711,8 @@
      "art": "A child with a calculator dividing 340 by 200 and writing 1.7 metres beside a slip that says voice.",
      "caption": "3. Work out two wavelengths yourself: speed divided by frequency."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wavelength Ladder: from ripples to light\": 10 small slips of paper or card, pen, long strip of paper or a hallway floor, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1712,7 +1810,8 @@
      "art": "Three bowls in a row with rings: a small ring from a 5 centimetre drop, a larger ring from 20, and the largest from 40.",
      "caption": "2. Drop from three heights and count the rings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spreading Rings: where does the energy go?\": wide, marble, ruler, dark cloth or dark paper under the bowl, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1819,7 +1918,8 @@
      "art": "The same pendulum with taps coming at random moments, and the swing staying small.",
      "caption": "3. Tap at the wrong moments. The swing stays small."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tiny Taps, Big Swing: pushing a pendulum at the right time\": pendulum from Counting Swings: a washer on a 50 centimetre thread, door frame or window grill, phone with a stopwatch, chair, phone with a free metronome app, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1963,7 +2063,8 @@
      "art": "A line graph with depth along the bottom and speed up the side, with three dots joined by a rising line.",
      "caption": "4. Draw a graph of speed against depth."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ripple Speed Machine: work out how fast ripples travel\": tray, phone camera, calculator, graph paper or squared paper, jug or mug. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2071,7 +2172,8 @@
      "think": "A pendulum clock keeps time with its swinging pendulum. Why would a longer or shorter pendulum make the clock run wrong?",
      "parent": "Pendulum clocks were the best timekeepers for about 300 years after Christiaan Huygens built the first one in the 1650s. A clock that runs too fast is fixed by lengthening its pendulum, and one that runs too slow is fixed by shortening it. A longer pendulum swings more slowly, so the clock counts fewer swings and runs slow. A shorter pendulum swings faster, so the clock counts more swings and runs fast."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Thirty-Second Pendulum: build a timer from a thread\": strong cotton thread about 1 metre long, steel washer or nut, cello tape, measuring tape or ruler, phone stopwatch, door frame or window grill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1,0 +1,23 @@
+{
+ "unit": "sci.states.plasma.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "Many living beings sense the Earth's field. Some studies find that magnetic storms disturb the flights of homing pigeons, and others find little effect. It is still argued about."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Dough test: that crossing bands leave smaller bulges is an expectation, not a measured result; try it once and report",
+    "Indra's net and Thich Nhat Hanh's sheet of paper (paraphrases; need a reader of the texts). Pigeon example now worded as disputed (Schiffner and Wiltschko 2011; a 2022 study of 289 races found only tiny correlations)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 0 confirmed, 0 corrected, 1 softened, 2 left."
+  }
+ ]
+}

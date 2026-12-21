@@ -3,9 +3,17 @@
   "src": "media/img/sci.classification.sorting-living-things.L3/expl.0.webp",
   "credit": "shankar s. from Dubai, united arab emirates, CC BY 2.0, via Wikimedia Commons"
  },
+ "expl.1": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/expl.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.10": {
   "src": "media/img/sci.classification.sorting-living-things.L3/expl.10.webp",
   "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/expl.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.3": {
   "src": "media/img/sci.classification.sorting-living-things.L3/expl.3.webp",
@@ -30,6 +38,10 @@
  "expl.8": {
   "src": "media/img/sci.classification.sorting-living-things.L3/expl.8.webp",
   "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/expl.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "flow.a1": {
   "src": "media/img/sci.classification.sorting-living-things.L3/flow.a1.webp",
@@ -90,6 +102,10 @@
  "intro": {
   "src": "media/img/sci.classification.sorting-living-things.L3/intro.webp",
   "credit": "Parth Kansara, CC BY, via iNaturalist"
+ },
+ "roots.0": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.classification.sorting-living-things.L3/setup.a1.0.webp",
@@ -219,6 +235,10 @@
   "src": "media/img/sci.classification.sorting-living-things.L3/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/term.10.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.11": {
   "src": "media/img/sci.classification.sorting-living-things.L3/term.11.webp",
   "credit": "Navaneeth Sini George, CC BY, via iNaturalist"
@@ -243,6 +263,10 @@
   "src": "media/img/sci.classification.sorting-living-things.L3/term.16.webp",
   "credit": "Thomas Mesaglio, CC BY, via iNaturalist"
  },
+ "term.17": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/term.17.webp",
+  "drawn": true
+ },
  "term.18": {
   "src": "media/img/sci.classification.sorting-living-things.L3/term.18.webp",
   "credit": "G. Edward Johnson, CC BY 3.0, via Wikimedia Commons"
@@ -259,9 +283,21 @@
   "src": "media/img/sci.classification.sorting-living-things.L3/term.3.webp",
   "drawn": true
  },
+ "term.4": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/term.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.5": {
   "src": "media/img/sci.classification.sorting-living-things.L3/term.5.webp",
   "credit": "Morten Ross and Siya ul haque, CC BY, via iNaturalist"
+ },
+ "term.6": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.7": {
+  "src": "media/img/sci.classification.sorting-living-things.L3/term.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.8": {
   "src": "media/img/sci.classification.sorting-living-things.L3/term.8.webp",

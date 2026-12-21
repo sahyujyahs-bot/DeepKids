@@ -1,0 +1,154 @@
+{
+ "unit": "sci.genetics.reading-genomes.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Cut four paper strips. On each strip, write the word GATA in boxes 1.5 centimetres long. Make one strip with 6 boxes, one with 8, one with 11 and one with 13."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.0.caption",
+   "value": "1. Cut paper strips. Write GATA in boxes of 1.5 centimetres, repeating it 6, 8, 11 and 13 times along four strips."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Mix the strips. Put them in order from shortest to longest. Write the number of repeats beside each. Then cover the numbers and ask a person to put the strips in order by length alone. Can they tell which strip has the most repeats?"
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "10 × 10 × ... ten times is 1,000 crore different profiles. That is more than 800 crore people, so a stranger could well match. Real profiles use more places."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000,000, which is 1,000 crore. With 800 crore people, about 0.8 of a person would be expected to match by chance, if the numbers are independent. So 10 places would not be enough. Real profiles use about 20 places, so the chance is far smaller."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "Laboratories around the world use sets of places that largely overlap, so profiles made in Hyderabad and in London can be compared at the places they share."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Modern tests can get a profile from very few cells."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "To find the guilty man, police asked about 5,000 men in nearby villages to give blood for testing. He had persuaded a man he worked with to give blood in his place, and was caught when that man talked about it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Such tests need laboratories that courts can trust. In India the work began with Lalji Singh. As a young scientist he had studied the sex chromosomes of snakes. In the banded krait, a snake of eastern India, he found a stretch of repeated DNA. Similar repeats turned out to be scattered through human DNA. At the Centre for Cellular and Molecular Biology in Hyderabad, he used this to build an Indian fingerprinting test, soon after Jeffreys built his. Between 1988 and 1991, courts in Kerala first heard and accepted DNA evidence, in a dispute over who a child's father was. A national laboratory, the Centre for DNA Fingerprinting and Diagnostics, was set up in Hyderabad in the 1990s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "India's GenomeIndia project finished reading the genomes of about 10,000 people from many communities across the country in 2024, and shared the data with researchers in January 2025."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "In 2019 scientists read DNA from a woman buried about 4,500 years ago at Rakhigarhi in Haryana, a city of the Harappan civilisation. Many people in South Asia today carry some of their ancestry from people like her."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.who",
+   "value": "Privacy researchers such as Yaniv Erlich, and legal scholars in India"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "He has said that keeping the DNA of people convicted of serious crimes is right. He has also said that keeping the DNA of people who were never found guilty is unjust."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In the 1890s two officers of the Bengal police, Azizul Haque and Hem Chandra Bose, devised the method of sorting fingerprints into classes so that one print could be found among lakhs. Their chief, Edward Henry, took the system to London in 1901, and it carried his name. Both men were honoured by the Bengal government, but it is Henry's name that stayed on the system."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Before 1984, blood could narrow a search but could not name a person. Blood groups, found by Karl Landsteiner in 1901, sort everyone into a few types. A test could show that a child and an adult were not related, or that a stain did not come from a suspect. It could never show that they did match, because crores of people share each type. Most scientists assumed that DNA, being so alike in everyone, would be no better. Alec Jeffreys, at the University of Leicester, was not looking for a way to identify people. He was studying how a gene changes over time, and noticed short stretches that repeated a different number of times in different people. He made a piece of DNA that would stick to many such stretches at once. On Monday 10 September 1984 he developed an X-ray film of the result. It showed DNA from his technician, Vicky Wilson, and from her mother and father. Each person had a different ladder of dark bands, and every band of Vicky Wilson's could be found in one parent or the other. Jeffreys has said that he saw at once what it could be used for. Within a year the method had settled its first family case. Two years after that, it settled its first criminal one."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Before 1984, blood could narrow a search but could not name a person. Blood groups, found by Karl Landsteiner in 1901, sort everyone into a few types. A test could show that a child and an adult were not related, or that a stain did not come from a suspect. It could never show that they did match, because crores of people share each type. Most scientists assumed that DNA, being so alike in everyone, would be no better. Alec Jeffreys, at the University of Leicester, was not looking for a way to identify people. He was studying how a gene changes over time, and noticed short stretches that repeated a different number of times in different people. He made a piece of DNA that would stick to many such stretches at once. On Monday 10 September 1984 he developed an X-ray film of the result. It showed DNA from his technician, Vicky Wilson, and from her mother and father. Each person had a different ladder of dark bands, and every band of Vicky Wilson's could be found in one parent or the other. Jeffreys has said that he saw at once what it could be used for. Within a year the method had settled its first family case. Soon after that, it settled its first criminal one."
+  },
+  {
+   "op": "set",
+   "path": "story.text.0",
+   "value": "The calf was dead by the cattle shed when a neighbour went out at dawn. By the time the Sun was over the hill, half the village stood around the shed, and everyone already knew who had done it."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why do the letters A and T always turn up together in DNA?",
+    "a": "Because A pairs with T on the ladder, and G pairs with C."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why is a repeat in DNA easy to count?",
+    "a": "It keeps going the same way: GATA, GATA, GATA."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the crowd of 36 shrink so fast?",
+    "a": "At every place only the people with your number stayed, and that was about one in six."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why is the human genome such a long book?",
+    "a": "Three thousand million letters is a lot of reading, even for a computer."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.8",
+   "value": {
+    "j": "Why does a chromosome look like a tangled thread?",
+    "a": "Because a very long DNA thread has to fit inside one tiny cell."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1",
+   "value": {
+    "t": "fill",
+    "p": "A stretch of DNA is copied by doubling 8 times. About ____ copies result.",
+    "a": [
+     "256"
+    ],
+    "why": "Doubling 8 times gives 2 × 2 × ... eight times, which is 256.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13",
+   "value": {
+    "t": "odd",
+    "p": "Which does not carry cells: a hair root, saliva in a bite, tiger droppings, or a photo of a paw print?",
+    "a": "A photo of a paw print",
+    "why": "A hair root, saliva and droppings carry cells and so DNA. A photo shows only a shape.",
+    "outcome": 0
+   }
+  }
+ ]
+}

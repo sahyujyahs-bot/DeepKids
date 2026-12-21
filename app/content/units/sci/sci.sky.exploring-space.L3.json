@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A tall drawing of the sky above a city: a pigeon at the bottom, a plane at 11 kilometres, a mountain top at 9 kilometres, and a line at 100 kilometres marked 'space begins', with the blue fading into black.",
-   "context": "This card is about where the sky ends and space begins, and how close that is."
+   "context": "This card is about where the sky ends and space begins, and how close that is.",
+   "tier": "req"
   },
   {
    "concept": "Why a flame needs air",
@@ -134,7 +135,8 @@
    ],
    "perspectives": [],
    "art": "Three glass jars of different sizes over three tealights on steel plates, with small clocks showing that the flame under the biggest jar lasted longest.",
-   "context": "This card explains The Jar and the Flame: why the candle went out under the jar, and why the bigger jar kept it burning longer."
+   "context": "This card explains The Jar and the Flame: why the candle went out under the jar, and why the bigger jar kept it burning longer.",
+   "tier": "rec"
   },
   {
    "concept": "Why a rocket carries its own oxygen",
@@ -148,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away rocket showing two tanks inside, one labelled 'fuel' and one labelled 'oxygen', with pipes leading down to a flame in the engine.",
-   "context": "This card answers the question at the start of the unit: how a rocket's fire keeps burning where there is no air."
+   "context": "This card answers the question at the start of the unit: how a rocket's fire keeps burning where there is no air.",
+   "tier": "req"
   },
   {
    "concept": "How a rocket moves up",
@@ -162,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A rocket rising with arrows: a big arrow of gas pointing down out of the engine and a big arrow pointing up on the rocket, and an empty lower stage falling away below.",
-   "context": "This card is about how a rocket moves: what it pushes on, and why it throws away its empty parts."
+   "context": "This card is about how a rocket moves: what it pushes on, and why it throws away its empty parts.",
+   "tier": "req"
   },
   {
    "concept": "What a telescope is really for",
@@ -176,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A small eye with a tiny opening catching a few lines of starlight, beside a big telescope mirror catching many lines of the same light.",
-   "context": "This card explains what you saw in Half a Lens, where you covered half of a magnifying glass, and why telescopes are built so big."
+   "context": "This card explains what you saw in Half a Lens, where you covered half of a magnifying glass, and why telescopes are built so big.",
+   "tier": "rec"
   },
   {
    "concept": "Why some telescopes go into space",
@@ -190,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A telescope on a mountain looking up through wavy air at a blurred star, and a telescope in orbit above the air seeing the same star as a sharp point.",
-   "context": "This card is about why people put telescopes on rockets and send them above the air."
+   "context": "This card is about why people put telescopes on rockets and send them above the air.",
+   "tier": "opt"
   },
   {
    "concept": "Staying alive as an astronaut",
@@ -204,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "The inside of a space station: an astronaut drinking from a pouch, a machine with a label 'oxygen from water', a fan, and a sleeping bag strapped to the wall.",
-   "context": "This card is about what an astronaut needs to stay alive, and where each thing comes from."
+   "context": "This card is about what an astronaut needs to stay alive, and where each thing comes from.",
+   "tier": "rec"
   },
   {
    "concept": "India in space",
@@ -218,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A timeline drawn as a rising rocket trail: a small rocket at Thumba in 1963, Aryabhata in 1975, Mangalyaan at Mars in 2014, and Vikram on the Moon in 2023.",
-   "context": "This card is a short history of India in space, from the first small rocket to the Moon's south pole."
+   "context": "This card is a short history of India in space, from the first small rocket to the Moon's south pole.",
+   "tier": "rec"
   },
   {
    "concept": "Indian astronauts",
@@ -232,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "Rakesh Sharma in a 1984 spacesuit, Kalpana Chawla in an orange shuttle suit, and Shubhanshu Shukla in a 2025 suit, standing side by side.",
-   "context": "This card is about the Indians who have travelled into space so far."
+   "context": "This card is about the Indians who have travelled into space so far.",
+   "tier": "opt"
   },
   {
    "concept": "Should people go to space, or only robots?",
@@ -257,7 +266,8 @@
     }
    ],
    "art": "A rover on the left and an astronaut on the right, both on grey Moon dust, with a question mark between them.",
-   "context": "This card is about a real argument: is it better to send people or robots to explore space?"
+   "context": "This card is about a real argument: is it better to send people or robots to explore space?",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -404,7 +414,7 @@
    "A grandmother, a girl and a small boy sitting on the sand at Thumba beach at sunset, a plane's white trail high in the sky.",
    "A young man in 1963 pushing a bicycle along a sandy road by coconut palms, with a shining metal rocket cone tied on the back, and an old church behind.",
    "A thin line of fire rising from a beach at dusk, watched by a crowd of villagers.",
-   "A glowing orange cloud high in a dark blue evening sky above a dark beach.",
+   "A glowing orange cloud high in a dark blue evening sky above a dark beach, with waves below. Simple, wide view, bright against the dusk. No people.",
    "A girl and a boy inside an old church with a high roof, looking at rockets and a small model of a Moon lander, their grandmother behind them."
   ]
  },
@@ -474,7 +484,11 @@
       },
       {
        "f": "Name India's first satellite.",
-       "b": "Aryabhata"
+       "b": "Aryabhata",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Who was the first Indian in space?",
@@ -607,15 +621,27 @@
      "items": [
       {
        "f": "There is no gravity on the space station.",
-       "b": "MYTH: gravity there is about nine tenths as strong as on the ground"
+       "b": "MYTH: gravity there is about nine tenths as strong as on the ground",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rocket must carry its own oxygen.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Space begins about 100 km above the ground.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A telescope's main job is to make things look bigger.",
@@ -639,7 +665,11 @@
       },
       {
        "f": "India's Chandrayaan-3 landed near the Moon's south pole.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You can hear a rocket roaring in space.",
@@ -647,7 +677,11 @@
       },
       {
        "f": "Mangalyaan reached Mars on India's first try.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rocket parts were once carried on bicycles at Thumba.",
@@ -655,7 +689,11 @@
       },
       {
        "f": "A bigger telescope can see fainter stars.",
-       "b": "REAL"
+       "b": "REAL",
+       "img": {
+        "src": "media/cards/exploring-space-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kalpana Chawla was born in Karnal, in Haryana.",
@@ -924,7 +962,8 @@
      "art": "The same tealight under the glass with a tiny dim flame, and a thin line of smoke rising from the wick inside the glass.",
      "caption": "3. Stop the timer when the flame goes out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Jar and the Flame: how long can a candle burn on the air it has?\": tealight candle in its metal cup, steel plate with a flat middle, three clear glass containers of different sizes, small steel tumbler, matchbox or a gas lighter, phone stopwatch, tea towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1062,7 +1101,8 @@
      "art": "A card with a small hole held flat against the lens, and a very dim but whole picture of the window on the paper.",
      "caption": "3. Leave only a small hole open."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Half a Lens: does covering half a magnifying glass cut the picture in half?\": magnifying glass, sheet of white paper, piece of card, second piece of card with a hole about 1 cm wide cut in the middle, room with one bright window in the daytime. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1156,7 +1196,8 @@
      "art": "The same two saucers 15 minutes later: the sunny one with a small sliver of ice in a puddle, the shaded one with a bigger cube.",
      "caption": "2. Look every 5 minutes and check both cubes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice in the Crater: why the Moon's ice lasts in the shadows\": two ice cubes from the same tray, two small steel plates or saucers of the same kind, big book or a box, spot where sunlight comes in through a window or on a balcony, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1253,7 +1294,8 @@
      "caption": "2. Put the grape Moon 150 cm away."
     }
    ],
-   "problem": "The Earth is too big to hold in your hand. So you will shrink it to the size of a lime. Then you will find out how thin the air is, how high the space station flies, and how far away the Moon is."
+   "problem": "The Earth is too big to hold in your hand. So you will shrink it to the size of a lime. Then you will find out how thin the air is, how high the space station flies, and how far away the Moon is.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How Far Is Space? A lime-sized Earth\": lime, grape or a small marble, 4 sheets of notebook paper, coin, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1328,7 +1370,8 @@
      "art": "A child at a balcony at dusk pointing at a bright dot moving across the sky above city buildings, with a dotted line showing its path.",
      "caption": "2. Watch the bright dot glide across the sky."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Spot the Space Station from your window\": phone or computer, window, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1401,7 +1444,8 @@
      "art": "Two bowls labelled 'must come from Earth' and 'can be used again', with slips sorted into each.",
      "caption": "2. Sort the slips for a day in space."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pack for Space: what does an astronaut need for one day?\": about 12 small slips of paper and a pencil, two boxes or bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1478,7 +1522,8 @@
      "art": "A string tied between two chairs with cards pegged along it, close together at one end.",
      "caption": "2. Peg each card at its year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"India in Space: a string timeline\": string about 2.5 metres long, 12 cards or paper slips, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1543,7 +1588,8 @@
      "caption": "2. Drop each empty stage."
     }
    ],
-   "problem": "A rocket carries a very heavy load of fuel and oxygen. Once a tank is empty, it is only extra weight. In this act-out you will launch a rocket made of three boxes. Then you will find out what the rocket does with each empty box."
+   "problem": "A rocket carries a very heavy load of fuel and oxygen. Once a tank is empty, it is only extra weight. In this act-out you will launch a rocket made of three boxes. Then you will find out what the rocket does with each empty box.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Drop the Empty Tanks: a rocket in stages (act it out)\": three empty cardboard boxes or plastic tubs that stack, small toy or a paper satellite. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1638,7 +1684,8 @@
      "art": "A matchbox with six bottle-cap wheels and a flat foil panel on top rolling down the ramp.",
      "caption": "2. Build Pragyan and roll it out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build Vikram and Pragyan: a Moon lander and rover from boxes\": small cardboard box, smaller box, 4 straws or ice-cream sticks, 6 bottle caps or buttons, aluminium foil, strip of card, glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1712,7 +1759,8 @@
      "art": "A child counting on their fingers while another calls out an order.",
      "caption": "2. Count to 10 before each order arrives."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Drive the Rover from Earth\": scarf, cushion as the target, few soft obstacles. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1790,7 +1838,8 @@
      "art": "A foil-covered box model with a balloon inside and two card doors.",
      "caption": "2. Build a model and show how the doors work."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Moon Home that keeps its air in\": paper and pencils, cardboard box or plastic container, foil, balloon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

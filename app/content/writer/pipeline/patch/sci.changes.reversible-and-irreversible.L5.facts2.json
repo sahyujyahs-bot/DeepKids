@@ -1,0 +1,27 @@
+{
+ "unit": "sci.changes.reversible-and-irreversible.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "These bacteria make enzymes that take the plastic of water bottles apart into its starting pieces, which can be made into new plastic. Improved enzymes do this to ground-up bottles in hours at a demonstration plant in France."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Try Turmeric There and Back with bath soap, washing powder and baking soda: which gives a clear red, and how many there-and-back turns does one spot allow (the unit now says several, perhaps three to five)?",
+    "Does a turmeric strip in a sunny window fade for good within a week, in summer and in winter?",
+    "Needs a reader of the texts: the Vaisheshika (pilupaka) and Nyaya (pitharapaka) views of firing a pot, Samkhya Karika 9, Chandogya 6.1.4, Digha Nikaya 16, Rumi's lines from Masnavi book 3, and the Charvaka view in Sarva-darshana-sangraha chapter 1. The places cited are the standard ones.",
+    "Rust taking 'about two to six times' the room of the iron: one reference page gives up to 6 to 7 times and engineering texts give 2 to 6; the wording is kept. No answer key rests on the figure."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 4 confirmed, 0 corrected, 1 softened (the French enzyme works is a demonstration plant), 4 left. The arithmetic was worked again: 100 grams of iron gives about 143 grams of dry rust, and 1 kilogram of dry wood gives about 1.8 kilograms of carbon dioxide. The other confirmed items matched standard reference knowledge of the named papers and books; they were not each opened again."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

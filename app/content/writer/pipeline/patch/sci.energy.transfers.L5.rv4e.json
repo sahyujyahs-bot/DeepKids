@@ -1,0 +1,12 @@
+{
+ "unit": "sci.energy.transfers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A marble rolls down a slope and hits a row of still marbles, and one marble leaves the far end: did it get all the energy, most of it, or only some? In this lesson you measure the share of energy that gets through a chain, link by link, and find where the rest went. You learn to give that share a number called efficiency, and to draw it. You follow it through a power line, a cooking stove, a bicycle and a forest. Then you ask why the total of energy never changes, and who decides which part of it is called waste."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

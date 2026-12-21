@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "This is the definition scientists use to sort insects from other animals. The other ways of sorting small animals come in the third card.",
    "art": "A large side view of an ant with the head, thorax and abdomen in three colours, the six legs all joining the thorax, and the two antennae labelled.",
-   "context": "This card gives the test for an insect: six legs and three body parts."
+   "context": "This card gives the test for an insect: six legs and three body parts.",
+   "tier": "req"
   },
   {
    "concept": "An insect wears the skeleton on the outside, and must shed it to grow",
@@ -51,8 +52,9 @@
    ],
    "perspectives": [],
    "one_view": "The exoskeleton and moulting can be watched directly, and scientists agree on them.",
-   "art": "A cicada climbing out of a split brown shell on tree bark, the new body pale green and soft, the old shell empty behind.",
-   "context": "This card explains the insect's outside skeleton, and why a growing insect has to change skins."
+   "art": "A cicada climbing out of a split brown shell on tree bark, the new body pale green and soft, the old shell empty behind it. Droplets on the bark. A small arrow shows her going up.",
+   "context": "This card explains the insect's outside skeleton, and why a growing insect has to change skins.",
+   "tier": "req"
   },
   {
    "concept": "Not every small crawling animal is an insect",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "Four animals side by side with their legs numbered: an ant (6), a spider (8), a woodlouse (14) and a centipede (many), with a tick beside the ant only.",
-   "context": "This card shows how to tell insects from spiders, centipedes and other small animals, and three different ways people sort them."
+   "context": "This card shows how to tell insects from spiders, centipedes and other small animals, and three different ways people sort them.",
+   "tier": "rec"
   },
   {
    "concept": "Six legs walk as two tripods, so a walking insect never tips over",
@@ -105,7 +108,8 @@
     }
    ],
    "art": "An ant seen from above with three legs coloured blue (down) forming a triangle and three coloured orange (lifted), and beside it a three-legged stool.",
-   "context": "This card explains how six legs give an insect a steady walk on any surface, and how robots copy it."
+   "context": "This card explains how six legs give an insect a steady walk on any surface, and how robots copy it.",
+   "tier": "req"
   },
   {
    "concept": "Antennae smell, taste, touch and feel the air",
@@ -120,8 +124,9 @@
    ],
    "perspectives": [],
    "one_view": "What antennae sense has been measured sensor by sensor, and scientists agree on it.",
-   "art": "A close view of an ant's head with one antenna tapping a dotted smell trail on the ground, and, next to the ant, a male moth with wide feathery antennae.",
-   "context": "This card explains what an insect's feelers do, and how ants and moths use smell to find food and each other."
+   "art": "A close view of an ant's head with one antenna tapping a dotted smell trail on the ground. Beside it, a male moth with wide feathery antennae. Labels: antennae, smell trail.",
+   "context": "This card explains what an insect's feelers do, and how ants and moths use smell to find food and each other.",
+   "tier": "req"
   },
   {
    "concept": "Compound eyes: thousands of small eyes, and colours we cannot see",
@@ -149,7 +154,8 @@
     }
    ],
    "art": "The same yellow flower shown twice: as a child sees the flower, plain yellow, and as a bee sees the same flower, with dark ultraviolet lines pointing to the centre. A close-up of a compound eye sits between them.",
-   "context": "This card explains how insect eyes are built, and shows that a bee and a child looking at one flower see different things."
+   "context": "This card explains how insect eyes are built, and shows that a bee and a child looking at one flower see different things.",
+   "tier": "req"
   },
   {
    "concept": "Insects breathe through holes along their sides, with no lungs",
@@ -165,7 +171,8 @@
    "perspectives": [],
    "one_view": "Spiracles and air tubes can be seen under a microscope, and scientists agree on how they work.",
    "art": "A cut-away side view of a caterpillar showing a row of dots along the body, each leading to a branching white tube that reaches the muscles.",
-   "context": "This card explains how an insect gets air without lungs."
+   "context": "This card explains how an insect gets air without lungs.",
+   "tier": "opt"
   },
   {
    "concept": "Why is no insect as big as a dog? Scientists give three answers",
@@ -192,7 +199,8 @@
     }
    ],
    "art": "A fossil dragonfly-like insect with a 70-centimetre ruler along the wings, a child's arm beside it for size, and a modern dragonfly drawn small in the corner.",
-   "context": "This card asks why today's insects are small, and gives three explanations scientists still weigh against each other."
+   "context": "This card asks why today's insects are small, and gives three explanations scientists still weigh against each other.",
+   "tier": "opt"
   },
   {
    "concept": "Insects were the first animals to fly, and nobody is sure where wings came from",
@@ -220,7 +228,8 @@
     }
    ],
    "art": "A timeline with small pictures: a winged insect at more than 30 crore years ago, a flying reptile later, a bird later still, and a bat most recent.",
-   "context": "This card says how old insect flight is and gives the three main ideas about how wings began."
+   "context": "This card says how old insect flight is and gives the three main ideas about how wings began.",
+   "tier": "opt"
   },
   {
    "concept": "Growing up in four stages: the silk moth",
@@ -244,7 +253,8 @@
     }
    ],
    "art": "A circle of four pictures joined by arrows: tiny eggs on a mulberry leaf, a pale silkworm eating, a golden cocoon cut open to show the pupa, and a cream-coloured moth.",
-   "context": "This card follows a silk moth through four stages and says what each stage is for."
+   "context": "This card follows a silk moth through four stages and says what each stage is for.",
+   "tier": "req"
   },
   {
    "concept": "Growing up in three stages, and young who live in water",
@@ -260,7 +270,8 @@
    "perspectives": [],
    "one_view": "The stages can be watched by keeping the insects, and scientists agree on them.",
    "art": "Top row: a grasshopper egg, three nymphs of growing size with growing wing buds, and an adult. Bottom row: a dragonfly nymph under water, the nymph on a reed splitting open, and an adult dragonfly in the air.",
-   "context": "This card shows the second way insects grow up, and how some insects spend their youth in water."
+   "context": "This card shows the second way insects grow up, and how some insects spend their youth in water.",
+   "tier": "rec"
   },
   {
    "concept": "Bees and other insects carry pollen, and much of our food depends on them",
@@ -289,7 +300,8 @@
     }
    ],
    "art": "A honeybee inside a pumpkin flower covered in yellow pollen grains, with an arrow to a second flower and then to a small pumpkin beginning to swell.",
-   "context": "This card explains pollination and shows how many foods depend on bees and other insects."
+   "context": "This card explains pollination and shows how many foods depend on bees and other insects.",
+   "tier": "rec"
   },
   {
    "concept": "A beehive is a family of sisters, and for two thousand years people thought a king ruled it",
@@ -321,7 +333,8 @@
     }
    ],
    "art": "A cut-away honeycomb with a large queen in the centre surrounded by workers, a few larger-eyed drones at the side, and workers at the edge fanning their wings over cells of nectar.",
-   "context": "This card describes who lives in a hive, and tells how an assumption about leaders kept scholars from seeing a queen."
+   "context": "This card describes who lives in a hive, and tells how an assumption about leaders kept scholars from seeing a queen.",
+   "tier": "opt"
   },
   {
    "concept": "The waggle dance: how a bee tells her sisters where the flowers are",
@@ -349,7 +362,8 @@
     }
    ],
    "art": "A honeycomb with a bee running a figure-of-eight, the straight middle part tilted to the left of straight up, and outside the hive the Sun with a flower field the same angle to its left.",
-   "context": "This card explains the bee's dance and tells how scientists argued about it for forty years before it was settled."
+   "context": "This card explains the bee's dance and tells how scientists argued about it for forty years before it was settled.",
+   "tier": "opt"
   },
   {
    "concept": "Silk is a thread spun by a caterpillar, and making silk raises a hard question",
@@ -381,7 +395,8 @@
     }
    ],
    "art": "A golden muga cocoon, a white mulberry cocoon and an open-ended eri cocoon in a row, with a single thread being unwound from the white one onto a reel.",
-   "context": "This card explains where silk comes from, credits the Indian communities who make it, and sets out the disagreement about whether making it is right."
+   "context": "This card explains where silk comes from, credits the Indian communities who make it, and sets out the disagreement about whether making it is right.",
+   "tier": "opt"
   },
   {
    "concept": "Insects who hunt other insects: ladybirds, dragonflies and tiny wasps",
@@ -405,7 +420,8 @@
     }
    ],
    "art": "A rose stem crowded with green aphids, a red ladybird eating one, and a spiky dark ladybird larva eating another.",
-   "context": "This card shows how hunting insects protect plants, with one success in India and one warning."
+   "context": "This card shows how hunting insects protect plants, with one success in India and one warning.",
+   "tier": "rec"
   },
   {
    "concept": "Insects who clean up: dung beetles, termites, ants and maggots",
@@ -420,8 +436,9 @@
    ],
    "perspectives": [],
    "one_view": "The work of decomposers is measured in fields and forests, and scientists agree on it.",
-   "art": "A dung beetle standing on a ball of dung under a night sky with the Milky Way, and beside it a fallen log being hollowed by termites.",
-   "context": "This card shows the insects who clear away dung and dead things, and what happens where they are missing."
+   "art": "Two panels. On the left, a dung beetle standing on a ball of dung under a night sky with the Milky Way. On the right, a fallen log being hollowed by termites, with tunnels showing in the cut end.",
+   "context": "This card shows the insects who clear away dung and dead things, and what happens where they are missing.",
+   "tier": "rec"
   },
   {
    "concept": "Some insects carry illness: the mosquito, and how the proof was found in India",
@@ -449,7 +466,8 @@
     }
    ],
    "art": "A flowerpot tray, an old tyre and a coconut shell each holding a little water with small wrigglers in it, and a hand tipping the tray out.",
-   "context": "This card explains how mosquitoes spread illness, credits the people behind the discovery, and gives protection that uses no poison."
+   "context": "This card explains how mosquitoes spread illness, credits the people behind the discovery, and gives protection that uses no poison.",
+   "tier": "opt"
   },
   {
    "concept": "'Pest' describes what an insect is doing in one place, and the same insect may help elsewhere",
@@ -481,7 +499,8 @@
     }
    ],
    "art": "One caterpillar drawn twice: on a chewed curry-leaf plant with a frowning gardener, and as a butterfly on a flower with pollen on the legs.",
-   "context": "This card looks hard at the word 'pest' and shows that the same insect can harm in one place and help in another."
+   "context": "This card looks hard at the word 'pest' and shows that the same insect can harm in one place and help in another.",
+   "tier": "rec"
   },
   {
    "concept": "Sprays that kill insects also reach bees, and there are bee-safe ways",
@@ -508,8 +527,9 @@
      "explanation": "Count the insects first. Help the hunters and change the crop each season. Use the mildest spray, on the smallest area, only when the count passes a set level. Farmers in Asia who learnt this in field schools cut their spraying greatly and kept their rice harvests."
     }
    ],
-   "art": "A vegetable patch with marigolds between the rows, a net over seedlings, a yellow sticky card on a stick and a ladybird on a leaf, with bees on the flowers.",
-   "context": "This card explains why sprays harm helpful insects too, lists bee-safe ways, and gives the argument over pesticides fairly."
+   "art": "A vegetable patch seen from above at an angle: marigolds planted between the rows, a net over seedlings, a yellow sticky card on a stick, and a ladybird on a leaf, with bees on the flowers. Plain notebook style.",
+   "context": "This card explains why sprays harm helpful insects too, lists bee-safe ways, and gives the argument over pesticides fairly.",
+   "tier": "opt"
   },
   {
    "concept": "Are insects disappearing? The counts disagree",
@@ -537,7 +557,8 @@
     }
    ],
    "art": "A tent-shaped insect trap in a meadow with two jars beside the trap, one marked 1989 and nearly full, one marked 2016 and one-quarter full.",
-   "context": "This card asks if insects are vanishing, shows how the question is measured, and says honestly that India has too few counts."
+   "context": "This card asks if insects are vanishing, shows how the question is measured, and says honestly that India has too few counts.",
+   "tier": "opt"
   },
   {
    "concept": "Do insects feel? The evidence is growing, and scientists are divided",
@@ -568,8 +589,9 @@
      "explanation": "Even with every measurement of a brain, we could not know what the experience of another kind of animal is like from the inside. Science describes from outside, and experience is had from inside."
     }
    ],
-   "art": "A bumblebee with her front legs on a small coloured wooden ball, rolling it across a table, with other balls scattered behind.",
-   "context": "This card sets out what experiments show about insect minds, and gives the views of scientists and traditions who read the evidence differently."
+   "art": "A bumblebee with her front legs on a small coloured wooden ball, rolling it across a table, other balls scattered behind her and one marked place the ball is rolled to. Simple side view.",
+   "context": "This card sets out what experiments show about insect minds, and gives the views of scientists and traditions who read the evidence differently.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -866,19 +888,19 @@
    "term": "Exoskeleton",
    "meaning": "A hard cover on the outside of an animal's body that does the job of a skeleton.",
    "example": "The brown empty shell stuck to a tree trunk after the rains is a cicada's old exoskeleton.",
-   "art": "An empty brown cicada skin clinging to a tree trunk."
+   "art": "An empty brown cicada skin clinging to a tree trunk with its legs, split down the back, hollow and see-through. A few tiny holes show where eyes and legs were. Label: exoskeleton."
   },
   {
    "term": "Chitin",
    "meaning": "The tough, light material that an insect's exoskeleton is made of.",
    "example": "A beetle's wing covers are made of chitin. They are light and very strong.",
-   "art": "A beetle with the hard wing covers lifted, showing the soft wings below."
+   "art": "A shiny beetle seen from above with its hard wing covers lifted up and open, showing the soft folded wings underneath. A small arrow points to the hard covers. Label: chitin."
   },
   {
    "term": "Moulting",
    "meaning": "Shedding the old exoskeleton so that a bigger one can harden.",
    "example": "A silkworm moults four times before she spins her cocoon.",
-   "art": "A silkworm climbing out of a split old skin, with a soft new skin beneath."
+   "art": "A green silkworm climbing out of its old split skin on a mulberry twig, with the soft pale new skin beneath and the old empty skin hanging behind her. Label: moulting."
   },
   {
    "term": "Arthropod",
@@ -890,13 +912,13 @@
    "term": "Tripod",
    "meaning": "A stand with three legs. Three legs always rest steadily on a flat surface.",
    "example": "A camera stand has three legs and never rocks. An ant walks on two tripods in turn.",
-   "art": "A camera on a tripod beside an ant walking, with three of her legs lit up."
+   "art": "A small camera on a three-legged tripod on the left, and on the right an ant walking, with three of her legs, the front and back on one side and the middle on the other, lit up bright. Label: tripod."
   },
   {
    "term": "Pheromone",
    "meaning": "A smell that an animal gives off as a message to others of her own kind.",
    "example": "A female silk moth gives off a pheromone that a male can sense from far away.",
-   "art": "A female moth on a branch with a curl of scent drifting to a male moth far away."
+   "art": "A female silk moth sitting on a branch, with a curl of scent drifting from her in a dotted line across to a male moth with wide feathery antennae far away on another branch. Label the curl: pheromone."
   },
   {
    "term": "Compound eye",
@@ -932,7 +954,7 @@
    "term": "Larva",
    "meaning": "The young stage of an insect who grows up in four stages. She looks nothing like the adult.",
    "example": "A silkworm is the larva of the silk moth, and a maggot is the larva of a fly.",
-   "art": "A silkworm on a mulberry leaf and a maggot, each labelled larva."
+   "art": "Two small panels side by side: a green silkworm on a mulberry leaf on the left and a pale maggot on a rotting fruit on the right. Both are labelled: larva. Plain notebook style."
   },
   {
    "term": "Pupa",
@@ -974,7 +996,7 @@
    "term": "Pollination",
    "meaning": "The moving of pollen from one flower to another flower of the same kind, so that seeds and fruits can grow.",
    "example": "A fly moving pollen between mango flowers makes the fruit grow.",
-   "art": "A fly moving from one mango flower to the next, with dust on her legs."
+   "art": "A fly with pollen dusted on her legs, flying from one mango flower to the next on a branch of small flower clusters, with yellow dust shown. A small arrow along her path. Label: pollination."
   },
   {
    "term": "Pollinator",
@@ -1028,13 +1050,13 @@
    "term": "Silk",
    "meaning": "A thread that a silkworm makes to spin her cocoon.",
    "example": "A silk sari is made of the thread of thousands of cocoons.",
-   "art": "A silk sari border beside a cocoon and a thread."
+   "art": "A bright silk sari border folded on the left, a white oval cocoon in the middle with a single thread coming off it, and a reel of thread on the right. Label the thread: silk."
   },
   {
    "term": "Sericulture",
    "meaning": "Rearing silk moths for their thread.",
    "example": "In Karnataka, families grow mulberry trees to feed silkworms for their thread.",
-   "art": "A tray of silkworms eating mulberry leaves in a rearing room."
+   "art": "A tray of silkworms eating chopped mulberry leaves in a rearing room, on a rack of trays, with a mulberry sprig beside it. Label: sericulture. No people."
   },
   {
    "term": "Aphid",
@@ -1052,7 +1074,7 @@
    "term": "Biological control",
    "meaning": "Protecting a crop by helping the animals who hunt the insects who eat it.",
    "example": "In 2010, scientists released a tiny wasp that hunts the papaya mealybug, and the fields recovered.",
-   "art": "A tiny wasp laying her egg in a mealybug on a papaya leaf."
+   "art": "A tiny wasp laying her egg into a white fluffy mealybug on a papaya leaf, drawn large. A small papaya fruit hangs below. Label the wasp: tiny wasp. Label the bug: mealybug."
   },
   {
    "term": "Decomposer",
@@ -1076,7 +1098,7 @@
    "term": "Pest",
    "meaning": "A word people use for an insect who eats or spoils something they want, or carries illness. It describes what an insect is doing in one place.",
    "example": "Ants in the sugar tin are called pests. The same ants carrying away a dead moth are doing a helpful job.",
-   "art": "Ants at a sugar tin on one side, and ants carrying a dead moth on the other."
+   "art": "Two small panels. On the left, a line of ants at a steel sugar tin with its lid open. On the right, ants carrying a dead moth across the ground together. Labels: pest here, helper here."
   },
   {
    "term": "Pesticide",
@@ -1119,115 +1141,227 @@
      "items": [
       {
        "f": "Silk moth: egg",
-       "b": "A tiny egg the size of a mustard seed. The silkworm hatches from this egg."
+       "b": "A tiny egg the size of a mustard seed. The silkworm hatches from this egg.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Silk moth: silkworm",
-       "b": "She eats mulberry leaves all day, moults four times and grows about ten thousand times heavier."
+       "b": "She eats mulberry leaves all day, moults four times and grows about ten thousand times heavier.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Silk moth: pupa in a cocoon",
-       "b": "She spins one long thread around herself. Inside, her body is rebuilt."
+       "b": "She spins one long thread around herself. Inside, her body is rebuilt.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Silk moth: adult moth",
-       "b": "She has wings and feathery antennae and no working mouth. She mates and lays eggs."
+       "b": "She has wings and feathery antennae and no working mouth. She mates and lays eggs.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ladybird: egg",
-       "b": "A tiny yellow egg laid near a crowd of aphids, so the young have food at once."
+       "b": "A tiny yellow egg laid near a crowd of aphids, so the young have food at once.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ladybird: larva",
-       "b": "A spiky grub who eats many aphids and moults several times."
+       "b": "A spiky grub who eats many aphids and moults several times.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ladybird: pupa",
-       "b": "She holds on to a leaf while her body changes inside."
+       "b": "She holds on to a leaf while her body changes inside.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ladybird: adult",
-       "b": "A spotted beetle with hard wing covers, who also hunts aphids."
+       "b": "A spotted beetle with hard wing covers, who also hunts aphids.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquito: egg",
-       "b": "Laid on still water, or on a wet wall just above it."
+       "b": "Laid on still water, or on a wet wall just above it.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquito: wriggler",
-       "b": "The larva hangs from the water surface and breathes through a short tube, like a snorkel."
+       "b": "The larva hangs from the water surface and breathes through a short tube, like a snorkel.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquito: pupa",
-       "b": "A comma-shaped swimmer who does not eat and dives when a shadow falls on her."
+       "b": "A comma-shaped swimmer who does not eat and dives when a shadow falls on her.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mosquito: adult",
-       "b": "She flies away from the water. Only females bite, to get blood for their eggs."
+       "b": "She flies away from the water. Only females bite, to get blood for their eggs.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dung beetle: egg",
-       "b": "Laid in a ball of dung, for many kinds, that the mother has rolled and buried."
+       "b": "Laid in a ball of dung, for many kinds, that the mother has rolled and buried.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dung beetle: grub",
-       "b": "A pale, plump grub who eats the dung inside the ball."
+       "b": "A pale, plump grub who eats the dung inside the ball.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dung beetle: pupa",
-       "b": "She rests inside the ball while her body changes."
+       "b": "She rests inside the ball while her body changes.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dung beetle: adult",
-       "b": "She rolls and buries dung. Some kinds steer at night by the Milky Way."
+       "b": "She rolls and buries dung. Some kinds steer at night by the Milky Way.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grasshopper: egg",
-       "b": "Laid in the soil in a small pod."
+       "b": "Laid in the soil in a small pod.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grasshopper: nymph",
-       "b": "She looks like a small grasshopper with tiny wing buds. Her wings grow with each moult."
+       "b": "She looks like a small grasshopper with tiny wing buds. Her wings grow with each moult.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grasshopper: adult",
-       "b": "After her last moult, her wings work."
+       "b": "After her last moult, her wings work.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dragonfly: egg",
-       "b": "Laid on or near water."
+       "b": "Laid on or near water.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dragonfly: nymph",
-       "b": "She lives under water, breathes with gills and hunts tadpoles and mosquito young."
+       "b": "She lives under water, breathes with gills and hunts tadpoles and mosquito young.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dragonfly: adult",
-       "b": "She climbs a reed, moults one last time and flies away."
+       "b": "She climbs a reed, moults one last time and flies away.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cockroach: egg case",
-       "b": "A small brown case holds many eggs in a row."
+       "b": "A small brown case holds many eggs in a row.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cockroach: nymph",
-       "b": "A small, pale cockroach without working wings."
+       "b": "A small, pale cockroach without working wings.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cockroach: adult",
-       "b": "Full size. Many kinds have working wings."
+       "b": "Full size. Many kinds have working wings.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cricket: egg",
-       "b": "Laid in soil or in plant stems."
+       "b": "Laid in soil or in plant stems.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cricket: nymph",
-       "b": "A small, wingless cricket who moults many times."
+       "b": "A small, wingless cricket who moults many times.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-26.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cricket: adult",
-       "b": "Her wings are grown. She hears with ears on her front legs."
+       "b": "Her wings are grown. She hears with ears on her front legs.",
+       "img": {
+        "src": "media/cards/insects-L3-g1-0-27.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1321,11 +1455,19 @@
       },
       {
        "f": "A caterpillar eats holes in a curry-leaf plant.",
-       "b": "A foe to the leaves. Three weeks later the same insect is a butterfly who carries pollen. The name changes with what she is doing."
+       "b": "A foe to the leaves. Three weeks later the same insect is a butterfly who carries pollen. The name changes with what she is doing.",
+       "img": {
+        "src": "media/cards/insects-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Termites chew the wooden frame of a door.",
-       "b": "A foe to the door. In a forest, the same termites turn fallen wood back into soil."
+       "b": "A foe to the door. In a forest, the same termites turn fallen wood back into soil.",
+       "img": {
+        "src": "media/cards/insects-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lone desert locust sits in the grass at the edge of a field.",
@@ -1341,7 +1483,11 @@
       },
       {
        "f": "A wasp hovers over a picnic.",
-       "b": "A nuisance at the picnic. All summer, the same wasp hunts caterpillars to feed her young."
+       "b": "A nuisance at the picnic. All summer, the same wasp hunts caterpillars to feed her young.",
+       "img": {
+        "src": "media/cards/insects-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Flies crowd onto the flowers of a mango tree.",
@@ -1578,7 +1724,8 @@
      "think": "If a family found these same ants at the sugar in a tin, what would they call them? What did the ants do differently?",
      "parent": "This test cannot tell us why the ants chose as they did, or whether the ants like the taste. It tells us about one ant family on one day. Ants of other kinds, or the same ants in another season, may choose differently. Some ants are hungry for fat or protein and ignore sugar. What else could your child test? A weaker or stronger sugar water, a different time of day, or a crumb of rice are good next questions."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ant Café: what do your ants choose, and how fast does the news spread?\": line of ants, 4 small katoris or cups, sugar, kitchen tissue cut into 4 squares of about 2 centimetres, pinch of a fried snack such as sev or mixture, card or a flat piece of cardboard about the size of a postcard, paper tape or sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1691,7 +1838,8 @@
      "think": "Could a walker with four legs lift two at a time and stay steady? What would you test?",
      "parent": "Three points always make a flat triangle, and a card can rest on a triangle without rocking. This test cannot show how a real insect walks. Real feet have sticky pads and claws, and real insects also run so fast that they glide. Engineers who copy the tripod walk in six-legged robots have to test them on real rubble."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Wobble Test: why do walking insects never tip over?\": stiff card about 10 centimetres square, plastic bottle caps, 2 one-rupee coins, flat table, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1780,7 +1928,8 @@
      "think": "If you could smell as well as a moth, how would your day change?",
      "parent": "A room with a fan or open windows moves the smell around, so your child may smell it from the side before you reach them. That is a good thing to talk about. Moths use the wind too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be an antenna: find the matching smells with your eyes shut\": 6 small cups or katoris, 6 pieces of thin cloth or kitchen tissue, 2 cloves, scarf or a cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1874,7 +2023,8 @@
      "think": "A bee has about 5,000 lenses in each eye and a dragonfly up to about 30,000. What does a dragonfly see that a bee does not?",
      "parent": "A bee sees ultraviolet light, which our eyes cannot see, and is poor at seeing red. Compound eyes make a less sharp picture than ours but catch movement very well. We cannot know exactly what an insect sees, only what the eye can and cannot sense."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A fly's-eye picture: draw it in a few big squares and in many small ones\": squared notebook page or paper with a grid drawn by hand, coloured pencils: red, ruler, simple picture. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1979,7 +2129,8 @@
      "parent": "Hard armour protects and stops the insect drying out. The price is that she must moult, and she is soft and easy to hurt until the new skin hardens. Many insects moult in hiding, at night or under leaves."
     }
    ],
-   "safety": "A grown-up does the cutting with scissors. Keep the card tube loose on the arm."
+   "safety": "A grown-up does the cutting with scissors. Keep the card tube loose on the arm.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wear an outside skeleton: why an insect must moult\": flattened empty cereal box, blunt scissors, sticky tape, thin strip of cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2074,7 +2225,8 @@
      "think": "A silkworm makes all of that thread inside her own body. What do you think that is like?",
      "parent": "A silkworm makes the thread inside her body and pushes the thread out near her mouth. She takes a few days to spin the cocoon. The thread is one unbroken line, which is why it can be unwound and woven."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk the thread: how far is one silk cocoon's thread?\": measuring tape or a long string with a 10 metre mark, clear walking path of 10 metres, phone with a stopwatch, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2166,7 +2318,8 @@
      "parent": "Young mosquitoes take about a week or a little more to become adults in warm weather. Emptying once a week breaks the cycle. Where water cannot be emptied, guppies or gambusia fish eat the young, and local health offices give these fish free in many places."
     }
    ],
-   "safety": "Check roof tanks and high places only with a grown-up. Wash your hands after handling pots and trays."
+   "safety": "Check roof tanks and high places only with a grown-up. Wash your hands after handling pots and trays.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Still-water hunt: find where water stands still in your home\": paper and a pencil, torch, clipboard or a book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2308,7 +2461,8 @@
      "parent": "Many records will show only one doing for each insect. That is fine, and the question is still open for your child to answer. A caterpillar who eats the leaf becomes a butterfly who visits flowers. An ant in the sugar tin is the same as an ant on a plant stem. The label belongs to where she is and what we want."
     }
    ],
-   "safety": "Stay a metre from the plant. Never touch an insect, and keep well away from bees, wasps and any nest. Wash your hands with soap afterwards."
+   "safety": "Stay a metre from the plant. Never touch an insect, and keep well away from bees, wasps and any nest. Wash your hands with soap afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Friend or foe? What is each insect doing: a six-day plant watch\": one plant with leaves or flowers, notebook and a pencil, clock or phone, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2409,7 +2563,8 @@
     "Put the bowl on a stand with four legs, each in a small cup of water."
    ],
    "your_turn": "Design a way that keeps ants away from the sugar and is kind to them. Draw it, build it, test it for 10 minutes, and tell which parts worked. There is more than one good answer, and none of the answers is ranked as best.",
-   "safety": "Some ants bite, so never use your fingers to move one. Use a leaf or a strip of paper. When you finish, clean up the sugar and the plate so that no trail leads into the kitchen."
+   "safety": "Some ants bite, so never use your fingers to move one. Use a leaf or a strip of paper. When you finish, clean up the sugar and the plate so that no trail leads into the kitchen.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Ant-proof the sugar: keep ants away with no poison and no harm\": small bowl of sugar, large plate, water, lid, chalk, string and a hook, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2511,7 +2666,8 @@
     "A pot kept in a net bag, tied at the neck."
    ],
    "your_turn": "Design your own cover for a water pot. Draw it, build it from things at home, test it with 20 mustard seeds and a mug, and tell what worked. There is more than one good answer.",
-   "safety": "A grown-up does the cutting with scissors. Wash your hands after handling the pot. The test water gets mustard seeds in it, so do not drink it."
+   "safety": "A grown-up does the cutting with scissors. Wash your hands after handling the pot. The test water gets mustard seeds in it, so do not drink it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A lid for the water pot: keep mosquitoes out and still let the family dip a mug\": wide pot, net curtain scrap, rubber bands or string, plate that fits the top of the pot, 20 mustard seeds, plastic mug, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

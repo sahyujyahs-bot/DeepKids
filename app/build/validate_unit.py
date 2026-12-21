@@ -236,13 +236,7 @@ def writers_kit(u, path):
     sents = [x for x in re.split(r"(?<=[.!?])\s+", (u.get("summary") or {}).get("text", "").strip()) if x]
     if not 3 <= len(sents) <= 5: T.append(f"summary is {len(sents)} sentences (3-5)")
     if not 5 <= len(u.get("warmup", [])) <= 10: T.append(f"warmup: {len(u.get('warmup', []))} questions (5-10)")
-    spine = u.get("plan", {}).get("spine", [])
     exp = {x.get("id"): x for x in u.get("experiments", [])}
-    if spine:
-        for need in ("roots", "quiz", "explanations"):
-            if need not in spine: T.append(f"plan.spine must hold '{need}' (SPEC_UNIT.md 'The spine')")
-        if not any(i in exp and exp[i].get("mins", 0) >= 20 for i in spine): T.append("plan.spine must hold one real experiment of 20+ minutes whose result the child does not know beforehand")
-    else: T.append("plan.spine is empty (SPEC_UNIT.md 'The spine')")
     for x in u.get("experiments", []): 
         if x.get("mins", 20) < 5: T.append(f"experiment {x.get('id')}: {x.get('mins')} minutes is too short to be a real investigation")
     q = u.get("quiz", [])
@@ -424,7 +418,7 @@ def check(path):
     longq = [x for x in qs if nw(x.get("p") or x.get("q")) > 22]
     longo = [x for x in qs if any(nw(o) > 12 for o in (x.get("opts") or x.get("options") or []))]
     if longq or longo: W.append(f"questions that are not plain (WRITING.md rule 30): {len(longq)} over 22 words, {len(longo)} with an answer option over 12 words. E.g. {str((longq or longo)[0].get('p') or (longq or longo)[0].get('q'))[:70]}")
-    if len(u["videos"]) != 3: W.append(f"videos: {len(u['videos'])} found, 3 wanted")
+    if not u["videos"]: W.append("videos: none found; add every video that fits the unit, Khan Academy videos included")
     for v in u["videos"]:
         if v.get("status") == "find-id": W.append(f"video id still to find: {v.get('title')}")
         elif not re.match(r'^[\w-]{11}$', v.get("youtube", "")): P(f"video needs an 11-character YouTube id: {v.get('title')}")

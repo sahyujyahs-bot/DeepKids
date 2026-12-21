@@ -1,0 +1,10 @@
+{
+ "unit": "sci.chemistry.elements.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "maths.3.answer",
+   "value": "The falls are 83, 35, 24 and 10.5 degrees. No, they get smaller each time."
+  }
+ ]
+}

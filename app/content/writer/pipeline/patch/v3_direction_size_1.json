@@ -1,0 +1,734 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Direction",
+     "meaning": "Which way something points or moves, such as east, north or up.",
+     "example": "The market is 500 metres from your home towards the north-east, so it has a size and a direction.",
+     "art": "A compass rose with an arrow pointing north-east."
+    },
+    {
+     "term": "Scalar",
+     "meaning": "An amount that is told completely by one number and its measure, with no direction.",
+     "example": "A distance of 700 metres, a time of 5 minutes and a mass of 2 kilograms are scalars.",
+     "art": "Three plain numbers on cards with no arrows."
+    },
+    {
+     "term": "Vector",
+     "meaning": "An amount that has a size and a direction, adds by the arrow rule and is drawn as an arrow.",
+     "example": "A pull of 50 newtons to the north is a vector.",
+     "art": "An arrow with its length marked in newtons."
+    },
+    {
+     "term": "Force",
+     "meaning": "A push or a pull, which has a size and a direction and so is a vector.",
+     "example": "A person pulling a rope towards the east with 120 newtons.",
+     "art": "A hand pulling a rope with an arrow."
+    },
+    {
+     "term": "Newton",
+     "meaning": "The unit for measuring a force, where one newton is about the weight of a 100 gram tomato.",
+     "example": "Two friends pull a cart with 120 and 50 newtons.",
+     "art": "A tomato in a hand with a label of 1 newton."
+    },
+    {
+     "term": "Scale",
+     "meaning": "A rule for drawing, such as 1 centimetre for 10 newtons, so that a length on paper stands for a bigger real amount.",
+     "example": "An arrow 12 centimetres long stands for a pull of 120 newtons.",
+     "art": "A page with an arrow marked 1 cm = 10 N."
+    },
+    {
+     "term": "Distance",
+     "meaning": "How far you travel along your whole path, which is a number only.",
+     "example": "Walking 400 metres east and then 300 metres north is a distance of 700 metres.",
+     "art": "A path with two legs of a walk marked in metres."
+    },
+    {
+     "term": "Displacement",
+     "meaning": "The straight arrow from where you started to where you ended up, with a size and a direction.",
+     "example": "After the walk of 400 metres east and 300 metres north, your displacement is 500 metres to the north-east.",
+     "art": "A straight arrow from a home to a market, beside the two-leg walk."
+    },
+    {
+     "term": "Speed",
+     "meaning": "How much distance something covers in each hour or second, which is a number only.",
+     "example": "A bus going round a roundabout at 20 kilometres per hour has a steady speed.",
+     "art": "A speedometer needle at 20."
+    },
+    {
+     "term": "Velocity",
+     "meaning": "Speed together with the direction of travel, which makes it a vector.",
+     "example": "The same bus has a changing velocity, because its direction keeps changing.",
+     "art": "A bus on a roundabout with velocity arrows at four places."
+    },
+    {
+     "term": "Tip to tail",
+     "meaning": "A way to add arrows by drawing the second arrow from the tip of the first.",
+     "example": "Draw the 120 newton arrow, then start the 50 newton arrow at its tip.",
+     "art": "Two arrows joined end to end, with a third arrow from start to finish."
+    },
+    {
+     "term": "Right angle",
+     "meaning": "The corner of a book or a square, which is 90 degrees.",
+     "example": "East and north make a right angle, like the corner of a floor tile.",
+     "art": "A square corner marked with a small square."
+    },
+    {
+     "term": "Degree",
+     "meaning": "A unit for measuring angles, where a right angle is 90 degrees and a straight line is 180 degrees.",
+     "example": "Ropes 60 degrees apart make a narrow V.",
+     "art": "A protractor with marks at 0, 90 and 180."
+    },
+    {
+     "term": "Protractor",
+     "meaning": "A flat tool from a geometry box for measuring angles in degrees.",
+     "example": "You put the protractor on the corner of two lines to read the angle.",
+     "art": "A half-round protractor on a page."
+    },
+    {
+     "term": "Diagonal",
+     "meaning": "A straight line across a box from one corner to the opposite corner.",
+     "example": "The long arrow from the start to the end of two pulls at a right angle is a diagonal of a rectangle.",
+     "art": "A rectangle with its diagonal drawn."
+    },
+    {
+     "term": "Parallelogram",
+     "meaning": "A four-sided shape with opposite sides the same length and parallel.",
+     "example": "The two pulls and their sum can be drawn as a parallelogram, with the sum as its diagonal.",
+     "art": "A parallelogram with two arrows and a diagonal."
+    },
+    {
+     "term": "Resultant",
+     "meaning": "The single force that does the same job as two or more forces together.",
+     "example": "A pull of 120 newtons east and a pull of 50 newtons north have a resultant of 130 newtons.",
+     "art": "Two arrows and one long arrow from the same start that replaces them."
+    },
+    {
+     "term": "Square",
+     "meaning": "To square a number is to multiply it by itself.",
+     "example": "120 squared is 120 times 120, which is 14,400.",
+     "art": "A square of side 12 made of 144 small squares."
+    },
+    {
+     "term": "Square rule",
+     "meaning": "At a right angle, the square of the long side equals the squares of the two short sides added together.",
+     "example": "5 squared is 25, which is 9 plus 16, so sides of 3 and 4 give a long side of 5.",
+     "art": "A right triangle with squares on its sides."
+    },
+    {
+     "term": "Square root",
+     "meaning": "The number which, multiplied by itself, gives the number you started with.",
+     "example": "The square root of 16,900 is 130, because 130 times 130 is 16,900.",
+     "art": "A square of area 16,900 with side 130."
+    },
+    {
+     "term": "Component",
+     "meaning": "One of the two parts, at a right angle to each other, that a slanting force can be split into.",
+     "example": "A 100 newton push along a handle slanting 30 degrees has a forward component of about 87 newtons.",
+     "art": "A slanting arrow with a forward arrow and a downward arrow making a box."
+    },
+    {
+     "term": "Triangle of forces",
+     "meaning": "If three forces keep a thing still, their arrows laid tip to tail make a closed triangle.",
+     "example": "A hanging lamp, with its weight and two rope pulls, makes a triangle of forces.",
+     "art": "Three arrows tip to tail returning to the start."
+    },
+    {
+     "term": "Truss",
+     "meaning": "A frame made of straight bars joined at their ends into triangles.",
+     "example": "A bridge and a roof frame often have trusses.",
+     "art": "A triangle frame with a load at the top."
+    },
+    {
+     "term": "Tension",
+     "meaning": "A pull along a rope, string or bar that is being stretched.",
+     "example": "A lamp hangs by two ropes, and each rope is in tension.",
+     "art": "A rope with arrows pulling outward on both ends."
+    },
+    {
+     "term": "Compression",
+     "meaning": "A push along a bar that is being squeezed.",
+     "example": "A bar holding up a roof is in compression.",
+     "art": "A bar squeezed between two arrows pointing inward."
+    },
+    {
+     "term": "Pressure",
+     "meaning": "How hard a force presses on each bit of area, which is a number with no direction of its own.",
+     "example": "A drawing pin has a high pressure at its sharp point.",
+     "art": "A pin pressing on a board."
+    },
+    {
+     "term": "Electric current",
+     "meaning": "A flow of electric charge along a wire, which has a direction along the wire but adds as a plain number.",
+     "example": "Two wires with 3 and 2 amperes joining make 5 amperes in the wire after the junction.",
+     "art": "Two wires joining at a junction."
+    },
+    {
+     "term": "Ampere",
+     "meaning": "The unit for counting an electric current.",
+     "example": "Two wires carrying 3 amperes and 2 amperes join into one wire carrying 5 amperes.",
+     "art": "A wire with a small label of 3 A."
+    },
+    {
+     "term": "Quaternion",
+     "meaning": "A kind of number that William Rowan Hamilton invented in 1843 for working out big turns.",
+     "example": "Phone games and spacecraft use quaternions to turn things on screen and in space.",
+     "art": "A cube turning, with a number list beside it."
+    },
+    {
+     "term": "Pseudovector",
+     "meaning": "The name physicists give to a spin arrow, which does not flip in a mirror the way a push arrow does.",
+     "example": "The spin arrow of a wheel along its axle is a pseudovector.",
+     "art": "A spinning wheel with an arrow along its axle."
+    },
+    {
+     "term": "Black hole",
+     "meaning": "A place in space where gravity is so strong that nothing close by can escape, not even light.",
+     "example": "Near a black hole the pulls of two masses do not simply add.",
+     "art": "A dark ball with curved arrows pointing into it."
+    },
+    {
+     "term": "Dik",
+     "meaning": "The Sanskrit word for direction, which thinkers of the Vaisheshika school counted among the basic things the world is made of.",
+     "example": "Dik is the word for east, north and every other way.",
+     "art": "A compass with Sanskrit labels."
+    },
+    {
+     "term": "Downstream",
+     "meaning": "The way a river is flowing, towards the sea.",
+     "example": "The river carries the boat downstream while it goes across.",
+     "art": "A river with a long arrow showing the flow."
+    },
+    {
+     "term": "Upstream",
+     "meaning": "The way against a river's flow.",
+     "example": "To land straight across, the boat points a little upstream.",
+     "art": "A river with an arrow against the flow."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A girl walks 6 metres east and then 8 metres north. What is her displacement?",
+     "opts": [
+      "14 metres to the north-east",
+      "10 metres to the east",
+      "10 metres to the north-east",
+      "14 metres to the north"
+     ],
+     "a": 2,
+     "why": "The straight arrow from start to end is the long side of a right triangle with sides 6 and 8. 36 + 64 = 100, and the square root is 10. 14 is the distance walked.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A scooter goes round a circular track at 30 kilometres per hour all the way. Which is true?",
+     "opts": [
+      "The speed is steady, but the velocity keeps changing",
+      "Both the speed and the velocity are steady",
+      "The speed changes but the velocity is steady",
+      "Neither can be said, because the track is a circle"
+     ],
+     "a": 0,
+     "why": "The needle says 30 all the way, so the speed is steady. The direction keeps turning, and velocity includes direction, so the velocity changes.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "One rope pulls 30 newtons east and another 40 newtons north. What single pull does the same job?",
+     "opts": [
+      "70 newtons, towards the east",
+      "10 newtons, towards the north",
+      "70 newtons, towards the north-east",
+      "50 newtons, between east and north"
+     ],
+     "a": 3,
+     "why": "The pulls are at a right angle, so 900 + 1,600 = 2,500, and the square root is 50. Adding gives 70, which is right only if both pulled the same way.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The scale is 1 centimetre for 3 newtons. Pulls of 9 newtons east and 12 newtons north are drawn at a right angle. How long is the sum arrow?",
+     "opts": [
+      "7 centimetres",
+      "5 centimetres",
+      "15 centimetres",
+      "21 centimetres"
+     ],
+     "a": 1,
+     "why": "9 and 12 make a 3 by 4 shape scaled up, so the sum is 15 newtons. 15 ÷ 3 = 5 centimetres. 15 forgets to turn newtons into centimetres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Two friends each pull a cart with 50 newtons, with the ropes 120 degrees apart. How hard do they pull together?",
+     "opts": [
+      "100 newtons",
+      "0 newtons",
+      "71 newtons",
+      "50 newtons"
+     ],
+     "a": 3,
+     "why": "At 120 degrees the sum is the same as one pull, so 50 newtons. 100 forgets the angle. 71 is the answer for a right angle. 0 is only for opposite ropes.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why do two friends with ropes wide apart pull a cart with less force than with ropes close together?",
+     "opts": [
+      "Part of each pull only fights the other pull",
+      "Wide ropes are heavier",
+      "Friends pull harder when they stand close",
+      "Ropes lose strength when spread"
+     ],
+     "a": 0,
+     "why": "Each pull has a part along the cart's way and a part across it. The across parts work against each other, so they waste effort.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A 200 newton push goes along a handle slanting down 60 degrees. How much of it goes forward?",
+     "opts": [
+      "173 newtons",
+      "200 newtons",
+      "100 newtons",
+      "150 newtons"
+     ],
+     "a": 2,
+     "why": "At 60 degrees the forward part is half of the push, so 100 newtons. The downward part is close to 173 newtons. 200 would be right only for a flat handle.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "The same push goes along a handle. Which handle angle sends the biggest part of it forward?",
+     "opts": [
+      "A handle slanting at 45 degrees",
+      "A flat handle, at 0 degrees",
+      "A handle slanting at 80 degrees",
+      "All angles send the same part"
+     ],
+     "a": 1,
+     "why": "As the angle grows, the forward part shrinks and the downward part grows. A flat handle sends all of the push forward.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A ring is pulled 30 newtons east, 10 west, 20 north and 5 south. What single force replaces all four?",
+     "opts": [
+      "65 newtons, towards the east",
+      "5 newtons, towards the north",
+      "35 newtons, towards the north",
+      "25 newtons, between east and north"
+     ],
+     "a": 3,
+     "why": "East parts: 30 − 10 = 20. North parts: 20 − 5 = 15. A 20 by 15 shape has a long side of 25. Adding all four sizes gives 65, which ignores direction.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A lamp hangs still from two ropes. Its weight and the two pulls are drawn tip to tail. What shape do the arrows make?",
+     "opts": [
+      "A closed triangle",
+      "An open zigzag",
+      "A straight line",
+      "Three arrows pointing the same way"
+     ],
+     "a": 0,
+     "why": "A still thing has a sum of zero, so the arrows end where they began. For three forces that is a closed triangle.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Three people hold a ring still by pulling three ropes with equal forces. What angle is between any two ropes?",
+     "opts": [
+      "90 degrees",
+      "60 degrees",
+      "120 degrees",
+      "180 degrees"
+     ],
+     "a": 2,
+     "why": "Three equal arrows that close make a triangle with three equal sides, so the ropes are 120 degrees apart. Three angles of 120 degrees make a full turn.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A seller pushes a cart with 100 newtons along a slanting handle. The push has a forward part of 87 newtons and a downward part of 50. Is she pushing with three forces?",
+     "opts": [
+      "Yes, 100, 87 and 50 are three separate pushes",
+      "No, the two parts only describe her one push of 100 newtons",
+      "Yes, but only the forward part counts",
+      "No, the downward part is not a force at all"
+     ],
+     "a": 1,
+     "why": "She pushes once. The forward and downward parts are another way to describe the same push, and counting all three would count it twice.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "A 100 newton push along a handle at 30 degrees sends 87 newtons forward. How much goes forward with a flat handle?",
+    "opts": [
+     "87 newtons",
+     "13 newtons",
+     "0 newtons",
+     "100 newtons"
+    ],
+    "a": 3,
+    "why": "At 0 degrees the whole push goes forward, which is 100 newtons. 87 is the part at 30 degrees, and 13 is a made-up difference.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A ring is pulled 8 newtons east and 3 newtons west. Counting west as a minus, what is the total east?",
+    "opts": [
+     "11 newtons",
+     "5 newtons",
+     "3 newtons",
+     "8 newtons"
+    ],
+    "a": 1,
+    "why": "8 − 3 = 5. West is the opposite direction, so it takes away from east.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2",
+   "value": {
+    "t": "mcq",
+    "p": "A runner goes once round a 400 metre track in 80 seconds. Which is true of her lap?",
+    "opts": [
+     "Her average speed is 5 metres per second and her velocity is 5 as well",
+     "Her average speed is zero",
+     "Her average speed is 5 metres per second, and her average velocity is zero",
+     "Her average velocity is 5 metres per second"
+    ],
+    "a": 2,
+    "why": "She ran 400 metres in 80 seconds, so her speed is 5. Her displacement is zero because she ends where she began, so her average velocity is zero.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.why",
+   "value": "The flatter the ropes, the bigger the pull in each. The pulls are about 5.2, 7.1 and 19.3 newtons."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "Why does a nearly flat washing line pull much harder on its hooks than a line that sags?",
+    "opts": [
+     "A flat line is heavier",
+     "Hooks are weaker when a line is flat",
+     "Wind pushes a flat line harder",
+     "Most of each pull goes sideways, not up"
+    ],
+    "a": 3,
+    "why": "The upward part of each pull is small for a flat line, so the whole pull must be big to hold up the weight.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14",
+   "value": {
+    "t": "truefalse",
+    "p": "A bus goes round a roundabout at a steady 20 kilometres per hour. A force must be pushing it towards the middle.",
+    "a": true,
+    "why": "True. The speed is steady, but the velocity keeps changing direction, and a velocity changes only when a force acts. The road pushes the bus inwards through the grip of the tyres.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "count",
+    "p": "A pull is written (1, 4, 8) for its east, north and upward parts. How big is it, in newtons?",
+    "a": "9",
+    "why": "The square rule works with three numbers: 1 + 16 + 64 = 81, and the square root of 81 is 9.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6",
+   "value": {
+    "t": "match",
+    "p": "Match each word with its meaning.",
+    "pairs": [
+     [
+      "Tension",
+      "A pull along a bar that is being stretched"
+     ],
+     [
+      "Compression",
+      "A push along a bar that is being squeezed"
+     ],
+     [
+      "Truss",
+      "A frame of straight bars joined in triangles"
+     ],
+     [
+      "Resultant",
+      "The one force that replaces several"
+     ]
+    ],
+    "a": "as given",
+    "why": "Bars in a bridge are stretched or squeezed along their length, and the arrows at each joint close up.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7",
+   "value": {
+    "t": "mcq",
+    "p": "At what angle below the flat does a push along a handle give equal forward and downward parts?",
+    "opts": [
+     "60 degrees",
+     "30 degrees",
+     "45 degrees",
+     "90 degrees"
+    ],
+    "a": 2,
+    "why": "At 45 degrees the two parts are equal, because the right angle is split into two equal halves. At 30 degrees the forward part is bigger, and at 60 degrees the downward part is bigger.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9",
+   "value": {
+    "t": "perspective",
+    "p": "A walk that ends where it began has a displacement of zero. What does the arrow keep, and what does it throw away?",
+    "views": [
+     {
+      "who": "A walker (an imagined view)",
+      "says": "The arrow throws away my whole walk. It says only that I am home, and every step I took is lost."
+     },
+     {
+      "who": "A planner (an imagined view)",
+      "says": "The arrow keeps what matters for where I am. The route can be written down separately when I need it."
+     }
+    ],
+    "ask": "When would you want the whole route, and when would the arrow be enough?",
+    "a": "Answers vary. A good answer says the route matters for time, effort and cost, and the arrow matters for where you finish. Neither view is marked right.",
+    "why": "Distance keeps the route and displacement keeps the end. Each answers a different question.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12",
+   "value": {
+    "t": "truefalse",
+    "p": "Turn a book a quarter turn clockwise, then a quarter turn towards you. Doing the two turns the other way round leaves the cover facing the same way.",
+    "a": false,
+    "why": "False. Big turns done in a different order leave the cover facing a different way, so big turns are not vectors.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A push along a slanting handle has a forward part of 60 newtons and a downward part of 80. How hard is the push along the handle?",
+    "opts": [
+     "140 newtons",
+     "20 newtons",
+     "80 newtons",
+     "100 newtons"
+    ],
+    "a": 3,
+    "why": "The two parts are the short sides of a right triangle, so 3,600 + 6,400 = 10,000, and the push is 100 newtons. Adding gives 140, which ignores the angle.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.ask.0.good",
+   "value": [
+    "A good answer says less, about 7 to 9 centimetres, because the two pulls are at a right angle and not along the same line."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "The numbers will not be exactly the same, and bands are not perfectly springy. Expect about 7 to 9 centimetres. A stretch near 12 or below 6 means the chair bands were not matched, so check the marks."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "A real band gets stiffer near the end of its stretch, so the third band usually stretches a little less than 8.5. The example band of the Band Balance lesson would stretch about 8 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Draw the river arrow 3 centimetres long, pointing downstream. From its tip, draw the boat arrow 4 centimetres long, ending on the straight line across from the start. The sum is the arrow from the start to that end. Measure the angle between the boat arrow and the line across."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "The angle is about 49 degrees from straight across, close to five fists held at arm's length. The sum arrow is about 2.6 centimetres, so the boat crosses at about 2.6 kilometres per hour."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.setup.2.caption",
+   "value": "3. For a straight crossing, draw the boat arrow from the tip of the river arrow so that the sum points straight across."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "This activity draws slanting pushes at different angles and measures the forward and downward parts of each. You make your own table of components."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Make a table of forward and downward parts at each angle for a push of 10 centimetres. Say what happens as the angle grows."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.setup",
+   "value": [
+    {
+     "art": "A page with a horizontal line and four arrows slanting down from one point, each 10 centimetres long at different angles.",
+     "caption": "1. Draw a flat line. From one point draw four arrows 10 centimetres long, slanting down at 0, 30, 45 and 60 degrees."
+    },
+    {
+     "art": "One arrow with a dotted line drawn straight up from its tip to the flat line.",
+     "caption": "2. From the arrow tip, draw a line straight up to the flat line. Measure the forward part along the flat line."
+    },
+    {
+     "art": "A table with angles in one column and forward and downward parts in the next.",
+     "caption": "3. Write the forward and downward parts in a table."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Draw a long flat line. From a point on it, draw four arrows, each 10 centimetres long, slanting down at 0, 30, 45 and 60 degrees below the line."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.say",
+   "value": "Imagine each arrow is a push on a cart that moves along the line. Which push is best for moving the cart?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "From each arrow tip, draw a short line straight up to the flat line, using the corner of a book. Measure the length along the flat line (the forward part) and the length of the short line (the downward part). Write them in a table."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.say",
+   "value": "How much of each push goes forward? How much goes down?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.kid",
+   "value": "Draw a line from each tip. Measure the forward and downward parts. Write them down."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.ask.0.good",
+   "value": [
+    "A good answer says it gets smaller, and the downward part gets bigger."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Your numbers should be near 10 and 0, 8.7 and 5, 7.1 and 7.1, 5 and 8.7 centimetres. A small error is normal with a ruler. These two parts are the components of the push."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.say",
+   "value": "Which handle slant is best for a cart? Why?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "This is worked out for a weight of 1 newton on a thread 1 metre between chairs. A sag of 15 centimetres gives about 1.7 newtons on each hook. A sag of 20 gives 1.35, 30 gives 0.97 and 50 gives 0.71. A band reads the pull only roughly."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.4",
+   "value": {
+    "f": "Two wires, carrying 3 amperes and 2 amperes, join into one wire. How many amperes flow in the joined wire? Is current an arrow?",
+    "b": "5 amperes, whatever the angle of the join. The angle changes nothing, so current is a plain number and not a vector."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9",
+   "value": {
+    "f": "A seller pushes a cart with 100 newtons along a slanting handle. The forward part is 87 newtons and the downward part is 50. Does she push with 100, 87 and 50 newtons, all three?",
+    "b": "No. She pushes once, with 100 newtons. The two parts describe that one push, so adding all three counts it twice. The parts are the sides of a right triangle: 87 × 87 + 50 × 50 is close to 100 × 100."
+   }
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Pilots and boat captains do the arrow sum for every trip. A plane pointed east in a wind from the south lands north of east. Ask a grown-up who has travelled by plane or ferry whether the route looked slanted on the map."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Fishers in kattumarams and ferry boatmen on a river such as the Kaveri point the boat a little upstream. Watch a boat cross a river or a canal. See where it lands, and where its nose pointed."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "A washing line pulled nearly flat pulls hard sideways on its hooks. Look at a line with wet clothes and see where the pull is biggest."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "You walk to the school gate and back home. Where did you end up compared with where you began? What is the distance, and what is the displacement?",
+    "If two friends pull a rope in the same direction and a third pulls the other way, who wins? How could you find out with arrows?",
+    "When you ride in a bus round a bend, is your speed changing? Is your velocity? Why do you think so?",
+    "Why might a wide washing line break when a thin one with a deeper sag does not?",
+    "A sailor says: \"I never point where I want to go.\" Could that be right? When?",
+    "If a direction is only a way to compare, what would \"north\" mean with nothing else in the world?",
+    "Two bands held a ring on its dot, and then one band took their place. How many pulls were there, one or two?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "The two stretches are at a right angle, so the long side is the square root of 36 + 36 = 72, which is about 8.49. A band that is not perfectly springy gives about 7 to 9."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.problem",
+   "value": "A ring is pulled by three forces. Force A is 30 newtons east and 20 south. Force B is 10 west and 40 north. Force C is 5 east and 5 north. Find the single pull."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "unit": "sci.how-we-know.questioning-evidence.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A thread with a key on the end swings towards a hidden object, and the person holding it swears that their hand is still. Is that a discovery, or is something else going on? In this lesson you learn how to tell tested science from claims that only look like science, and why that line is not always sharp. You meet honest mistakes, a made-up debate, old remedies that passed their tests, and questions that scientists still argue about. You also run a blind test with a key and a thread, and find out what your own knowing does to your hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "About 74,000 years ago a volcano called Toba, in Sumatra, erupted with enormous force. Ash fell across India. Some scientists proposed that the eruption darkened the skies for years and nearly wiped out the people then living. At Jwalapuram, in Andhra Pradesh, a team led by Michael Petraglia and Ravi Korisettar dug through the ash layer. In 2007 they reported stone tools of much the same kind below the ash and above it. That suggests that people lived through the eruption. Other scientists replied that the tools above may have been made by newcomers. The Class 4 lesson on where humans came from tells this dig as part of a longer story. Here it shows how an argument is carried on. Both sides publish where they dug and what they found. Both say what new find would change their view. Each can examine the other's stones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Water diviners walk a field with a forked stick, which dips where they say there is water underground. Many are sincere, and the stick really does dip. In 1987 and 1988 physicists in Munich tested diviners with care. More than 500 applied, and the 43 who did best in early rounds were chosen. A pipe of flowing water was placed under the floor of a barn, in a spot chosen by chance and unknown to everyone upstairs. Across 843 tries, the diviners' marks were scattered much as guesses would be. When a diviner can see the lie of the land, they may choose well. When nobody present knows the answer, the stick knows nothing. An effect that needs the tester's knowledge comes from the tester."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The more a claim would overturn, the stronger its evidence must be. This is fair, because a well-tested law has crores of results behind it. In 1996 a man in Tamil Nadu announced that he could turn water into petrol with a herbal mixture. He gave public demonstrations, and for some weeks he was famous. His supporters pointed to the crowds, the demonstrations and the hope that a cheap fuel would help ordinary people. If he had been right, the chemistry of fuels would have needed rewriting, because water holds no energy to burn. Scientists at a leading institute watched him work under their own conditions and reported that petrol was being slipped in. Courts later held that the claim was a fraud. A video, a demonstration on a stage or a famous person's praise is small evidence. A result repeated by strangers, with their own equipment, is large evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The more a claim would overturn, the stronger its evidence must be. This is fair, because a well-tested law has crores of results behind it. In 1996 a man in Tamil Nadu announced that he could turn water into petrol with a herbal mixture. He gave demonstrations, and for some weeks he was famous. If he had been right, the chemistry of fuels would have needed rewriting, because water holds no energy to burn. Scientists at a leading institute watched him work under their own conditions and reported that petrol was being slipped in. Later investigations found no sign that water had become fuel, and the claim was widely judged a fraud. A video, a demonstration on a stage or a famous person's praise is small evidence. A result repeated by strangers, with their own equipment, is large evidence."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Centuries of use make a remedy a good place to begin looking, and are not yet evidence that the remedy works. In 1971 the Chinese scientist Tu Youyou was searching old medical books for a malaria cure. A handbook written by Ge Hong about 340 CE said to soak the sweet wormwood plant in cold water and drink the juice. Earlier tests with hot water had failed. She tried a cold method, and it worked. Her medicine, made in laboratories, has saved lakhs of lives, and she received the Nobel Prize in 2015. This is history, and nobody should try such a mixture at home. In India, the root sarpagandha had long been used to calm patients. In 1949 Dr Rustom Jal Vakil in Mumbai showed by a careful trial that it lowers blood pressure. Other old remedies have been tested and have not passed so far."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The touch-me-not plant folds her leaves when touched. In 2014 Monica Gagliano and her colleagues dropped potted touch-me-nots a short, harmless distance, again and again. After some drops the plants stopped folding. They still folded when shaken in a new way, so they were not simply tired. Some kept the changed behaviour for about a month. Her team called this learning and memory. Some scientists call such behaviour an automatic response. In 2019 eight plant scientists wrote that plants have no need of anything like a mind. A later experiment by the same researcher, on pea seedlings, was repeated by another laboratory and did not give the same result. This is a frontier argument carried on properly: methods are published, repeats are tried, and failures are reported."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "The plants changed what they did because of what had happened to them, and kept the change. That is learning and memory, done by the plants' cells and signals, which do the work that nerves do in animals."
+  },
+  {
+   "op": "set",
+   "path": "terms.42.example",
+   "value": "Scientists argue about how far a plant's response is like animal learning, and science has no final definition of life or mind."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A touch-me-not who stops folding after harmless drops has changed what she does because of what happened to her. Many living beings seem to act on something like expectation, and are corrected by what does come. Science has no agreed definition of life, so this is one picture of it."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A blind test is an admission. It says that the person testing is one of the causes at work, like the thread and the key. Science is, in large part, a set of methods for finding out what the world does when we stop leaning on it. That is a fact about testing, and it points further. Consciousness is the ground from which the tester and the tested both arise, so it is no surprise that they cannot be fully pulled apart. Science has no final definition of consciousness, so this is a view to question. Many scientists accept the need for blinding and do not take this further step. A different objection, to science's special standing, is given below."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Play 8 cards. The player with the most points wins. Ties are shared. A player on their own adds up the best score for each card: 2 points for each sign on its back, or 2 points when it has none."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.8.b",
+   "value": "Sign 1 is the closest fit. The effect vanishes when the sitters can see their own small movements, so the tester's own hands were moving the table."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.parent",
+   "value": "Gaps in list 2. odd seats or even seats: 0.2. seats 1 to 10 or 11 to 20: 0.0. the 3 times table or not: 3.0. seats 1 to 9 or 10 to 20: 0.7. the 4 times table or not: 0.9. prime seats or not: -2.0. The big gap from list 1 should shrink or vanish, and a different cut may now look big. The prime-seat cut still shows a gap of the same sign in list 2. That too can be luck: with six cuts, one or two will seem to repeat by chance, and only a third list or a plan written first would tell. This is why scientists write the plan first and repeat the study."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Stand on a mat on a clear, non-slippery floor, in bare feet or non-slip socks, next to a wall or a sturdy table so that a hand can touch it. Stop at 30 seconds, and always stop if the child wobbles badly. Do not use stairs, a chair or any raised place. The claim is made up. Do not tell the child which band is which until day 8. If the child falls into the habit of a long practice, the later times will rise, which is the practice effect."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "four cups",
+     "qty": 4
+    },
+    {
+     "item": "a small flat object, such as a paper disc",
+     "qty": 1,
+     "buy": "b-cap"
+    },
+    {
+     "item": "a die or numbered slips in a cup",
+     "qty": 1,
+     "buy": "b-die"
+    },
+    {
+     "item": "paper, a pencil and an envelope",
+     "qty": 1
+    },
+    {
+     "item": "a second room or a sheet to hang as a screen",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.7",
+   "value": "A person has used a remedy for years and swears that it works. What fair question could a doctor or a researcher ask them, with respect?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.why",
+   "value": "By calculation, 7 or more right in 12 by chance happens about 7 times in every hundred. That is unusual but not rare. Repeating the test is the fair step."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "A holder guesses one of three tumblers in each round. What is the chance of being right in 3 rounds in a row? Write it as a fraction and as about how many in every hundred."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "Does a key hanging on a thread over three tumblers find a hidden cap? Test it when the holder knows where the cap is, and when nobody in the room knows."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "If only two people are playing, both leave the room one after another. The hider hides the cap and writes the note, then leaves. The holder enters alone. The note stays folded until the holder has named a tumbler."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.record",
+   "value": "Make a table with six rows, one for each way of cutting the seats. Add columns for the gap in list 1 and the gap in list 2."
+  }
+ ]
+}

@@ -102,7 +102,8 @@
     "Eggshells, groundnut shells, old flowers and dry leaves."
    ],
    "perspectives": [],
-   "art": "A green bin with a peel, a groundnut shell, a dry leaf and some leftover rice, and tiny decomposers drawn near them."
+   "art": "A green bin with a peel, a groundnut shell, a dry leaf and some leftover rice, and tiny decomposers drawn near them.",
+   "tier": "req"
   },
   {
    "concept": "Dry waste: waste that does not rot quickly",
@@ -117,7 +118,8 @@
     "An old torn cloth."
    ],
    "perspectives": [],
-   "art": "A blue bin with a rinsed milk packet drying on a tap, a newspaper, a glass jar and a tin."
+   "art": "A blue bin with a rinsed milk packet drying on a tap, a newspaper, a glass jar and a tin.",
+   "tier": "req"
   },
   {
    "concept": "Where our waste goes",
@@ -131,7 +133,8 @@
     "A bag of mixed waste usually goes to the dump."
    ],
    "perspectives": [],
-   "art": "A picture map: a home in the middle, one road to a compost place with plants, one road to a sorting shed where women sort paper and bottles, and a dashed road from a mixed bag to a smoking dump."
+   "art": "A picture map: a home in the middle, one road to a compost place with plants, one road to a sorting shed where women sort paper and bottles, and a dashed road from a mixed bag to a smoking dump.",
+   "tier": "rec"
   },
   {
    "concept": "Where should dry leaves go?",
@@ -156,7 +159,8 @@
      "explanation": "Burning leaves is quick. But the smoke is bad for everyone's lungs, so many cities ask people not to burn leaves."
     }
    ],
-   "art": "A pile of dry leaves with three arrows: one to a green bin, one to a separate bag beside a compost pot, and one to a small fire crossed out."
+   "art": "A pile of dry leaves with three arrows: one to a green bin, one to a separate bag beside a compost pot, and one to a small fire crossed out.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -308,47 +312,91 @@
       },
       {
        "f": "Dry onion skin (star card)",
-       "b": "Wet bin. It feels dry, but it rots."
+       "b": "Wet bin. It feels dry, but it rots.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rinsed milk packet",
-       "b": "Dry bin. Plastic does not rot."
+       "b": "Dry bin. Plastic does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk packet with milk inside (star card)",
-       "b": "Rinse it first. Then dry bin."
+       "b": "Rinse it first. Then dry bin.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Old newspaper",
-       "b": "Dry bin. It can be made into new paper."
+       "b": "Dry bin. It can be made into new paper.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leftover rice",
-       "b": "Wet bin. It rots."
+       "b": "Wet bin. It rots.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Used tea leaves",
-       "b": "Wet bin. They rot."
+       "b": "Wet bin. They rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry leaf from a pot (star card)",
-       "b": "Wet bin. It feels dry, but it rots."
+       "b": "Wet bin. It feels dry, but it rots.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Glass jam jar",
-       "b": "Dry bin. Glass does not rot."
+       "b": "Dry bin. Glass does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Empty tin",
-       "b": "Dry bin. Metal does not rot."
+       "b": "Dry bin. Metal does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Groundnut shells (star card)",
-       "b": "Wet bin. They feel dry, but they rot."
+       "b": "Wet bin. They feel dry, but they rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eggshell",
-       "b": "Wet bin. It rots slowly."
+       "b": "Wet bin. It rots slowly.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Old marigold garland",
@@ -360,7 +408,11 @@
       },
       {
        "f": "Cardboard box",
-       "b": "Dry bin. It can be made into new cardboard."
+       "b": "Dry bin. It can be made into new cardboard.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut water carton (star card)",
@@ -368,15 +420,27 @@
       },
       {
        "f": "Mango stone",
-       "b": "Wet bin. It rots, slowly."
+       "b": "Wet bin. It rots, slowly.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Old torn T-shirt",
-       "b": "Dry bin. Cloth can be reused as rags."
+       "b": "Dry bin. Cloth can be reused as rags.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plastic pen with no ink",
-       "b": "Dry bin. Plastic does not rot."
+       "b": "Dry bin. Plastic does not rot.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curry leaves left on the plate",
@@ -388,7 +452,11 @@
       },
       {
        "f": "Dosa wrapped in greasy paper (star card)",
-       "b": "Greasy paper is soaked with food, so it goes with wet waste."
+       "b": "Greasy paper is soaked with food, so it goes with wet waste.",
+       "img": {
+        "src": "media/cards/sorting-waste-L2-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -686,7 +754,8 @@
      ],
      "parent": "A strong answer uses what they saw: 'The onion skin left no mark, but it still goes in the wet bin, because it rots.' Read the card 'Wet waste: waste that rots' only after your child has had their say."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Napkin Press Test: is wet waste always wet?\": small piece of banana peel or potato peel, spoon of leftover cooked rice, spoon of used tea leaves or filter coffee powder, dry onion skin, dry leaf from a potted plant, piece of an empty milk packet with a few drops of milk still in it, piece of a dry plastic wrapper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -863,7 +932,8 @@
       "why": "A hanger balance tips towards the heavier side. A big bag of light packets can rise while a small bag of wet peels goes down."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hanger Balance: is our wet waste or dry waste heavier?\": wet waste from cooking and eating one meal, dry waste from the same meal and day, two plastic bags or cloth bags of the same kind and size, plastic or wire clothes hanger with a notch or bar at each end, two pieces of string, door handle or a curtain rod, steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -937,7 +1007,8 @@
      "say": "The green bowl goes in the green bin. The blue bowl goes in the blue bin.",
      "kid": "Empty each bowl into its bin. Wash your hands."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Sort: two steel bowls\": two steel bowls or plates, two slips of paper, waste from cooking one meal. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1008,7 +1079,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a blank sheet of paper with a box of crayons, and beside them two home waste bins, one green and one blue, with a few bags of rubbish at the door ready for collection."
   },
   {
    "id": "a3",
@@ -1074,7 +1146,8 @@
      "say": "When the packet is dry, it is ready for the dry bin. The sorting shed needs dry waste to be clean and dry.",
      "kid": "Hang it up. When it is dry, put it in the dry bin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rinse It, Dry It: getting a milk packet ready\": empty milk packet, little water in a mug, clothes peg or a tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [],
@@ -1141,7 +1214,8 @@
      "say": "Let's see if your labels work. Did anyone make a mistake? What will you change?",
      "kid": "Give someone five things to sort. Watch, but do not help."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bin Label Everyone Can Read\": two sheets of paper or card, crayons or sketch pens, old magazines or newspaper pictures, glue and sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -111,7 +111,7 @@
    "term": "Priming",
    "meaning": "Priming means that a plant who has met a danger once responds faster and more strongly the next time.",
    "example": "A maize seedling that has smelled a damaged neighbour makes defence chemicals faster when a caterpillar arrives.",
-   "art": "Two maize seedlings with a caterpillar on each, one with a small shield mark that is larger than the other's."
+   "art": "Two maize seedlings in pots, each with a caterpillar on a leaf. The left one has a small shield mark that is larger and bold; the right has a smaller faint mark. Labels: primed, not primed."
   },
   {
    "term": "Control",
@@ -123,7 +123,7 @@
    "term": "Replicate",
    "meaning": "To replicate an experiment is to do it again, often in another laboratory, to see whether the same result comes out.",
    "example": "In 2020 a scientist tried to replicate a test of learning in pea plants, and did not get the same result.",
-   "art": "Two scientists in different rooms, each with the same row of pea plants and a notebook."
+   "art": "Two separate rooms side by side, each with a scientist-free bench holding the same row of pea plants and an open notebook. A thick wall between them. Labels: lab 1, lab 2. Question mark between the notebooks."
   }
  ],
  "explanations": [
@@ -138,7 +138,8 @@
     "In the Torn Leaf Test, the torn leaf is the sender, the air is the carrier and your nose is the receiver."
    ],
    "perspectives": [],
-   "art": "A simple diagram of a bitten leaf labelled 'sender', an arrow labelled 'carrier' and a far leaf labelled 'receiver'."
+   "art": "A simple diagram of a bitten leaf labelled 'sender', an arrow labelled 'carrier' and a far leaf labelled 'receiver'.",
+   "tier": "req"
   },
   {
    "concept": "Signals inside a plant",
@@ -151,7 +152,8 @@
     "When roots meet dry soil, they send a hormone up to the leaves. The leaves respond by closing their tiny air holes, which saves water."
    ],
    "perspectives": [],
-   "art": "A small plant seen from above, with a bright wave spreading from a bitten leaf along the veins to the other leaves, and a clock showing two minutes."
+   "art": "A small plant seen from above, with a bright wave spreading from a bitten leaf along the veins to the other leaves, and a clock showing two minutes.",
+   "tier": "req"
   },
   {
    "concept": "Signals through the air",
@@ -164,7 +166,8 @@
     "A lima bean plant uses their own damage volatiles as an inside signal too. The smell travels through the air from a damaged leaf to other leaves of the same plant."
    ],
    "perspectives": [],
-   "art": "A chewed maize plant with a trail of smell dots drifting to a neighbouring maize plant and to a small wasp in the air."
+   "art": "A chewed maize plant with a trail of smell dots drifting to a neighbouring maize plant and to a small wasp in the air.",
+   "tier": "req"
   },
   {
    "concept": "Mycorrhiza: plants and fungi live joined together",
@@ -177,7 +180,8 @@
     "In 1885 the German scientist Albert Bernhard Frank gave mycorrhiza its name. Many scientists then thought fungi on roots were a disease. Frank said the fungi were feeding the trees, and later experiments showed he was right."
    ],
    "perspectives": [],
-   "art": "A cut-away view of soil showing a tree root wrapped in fine white threads that spread far out between the soil grains, with a small arrow labelled 'sugar' pointing to the fungus and one labelled 'water and minerals' pointing to the root."
+   "art": "A cut-away view of soil showing a tree root wrapped in fine white threads that spread far out between the soil grains, with a small arrow labelled 'sugar' pointing to the fungus and one labelled 'water and minerals' pointing to the root.",
+   "tier": "req"
   },
   {
    "concept": "Signals from roots into the soil",
@@ -190,7 +194,8 @@
     "A sea rocket is a small beach plant. In one study from 2007, sea rockets grew more roots beside strangers than beside sisters and brothers. Other scientists are still testing whether plants can tell family from strangers."
    ],
    "perspectives": [],
-   "art": "A cut-away view of soil with a jowar root giving off dots, a fungal thread branching towards the root, and a tiny witchweed seed nearby beginning to sprout."
+   "art": "A cut-away view of soil with a jowar root giving off dots, a fungal thread branching towards the root, and a tiny witchweed seed nearby beginning to sprout.",
+   "tier": "opt"
   },
   {
    "concept": "Do food and warnings pass between plants through fungal threads?",
@@ -216,7 +221,8 @@
      "explanation": "Ask what the fungus gains. A fungus is a living being with their own needs, not a pipe. In laboratory tests, fungi send more minerals to the roots that pay them more sugar. Food may move because it suits the fungus."
     }
    ],
-   "art": "Two forest trees joined underground by a web of threads, with a question mark over a small arrow drawn along the threads from the big tree to a seedling."
+   "art": "Two forest trees joined underground by a web of threads, with a question mark over a small arrow drawn along the threads from the big tree to a seedling.",
+   "tier": "rec"
   },
   {
    "concept": "How a touch changes the way a plant grows",
@@ -229,7 +235,8 @@
     "A young tree tied tightly to a stake cannot sway. The trunk stays thin, and the tree may fall when the stake is taken away."
    ],
    "perspectives": [],
-   "art": "Two cups of moong seedlings side by side, one tall and thin, the other shorter with thicker stems and a hand sweeping gently across the tops."
+   "art": "Two cups of moong seedlings side by side, one tall and thin, the other shorter with thicker stems and a hand sweeping gently across the tops.",
+   "tier": "rec"
   },
   {
    "concept": "Plants keep information about their past",
@@ -242,7 +249,8 @@
     "A bean plant in a dark cupboard still lifts and lowers their leaves at about the right times for a few days. Earlier days set the plant's inside clock."
    ],
    "perspectives": [],
-   "art": "A Venus flytrap with a fly touching one trap hair and a small counter beside it showing '1', then '2' as the trap closes."
+   "art": "A Venus flytrap with a fly touching one trap hair and a small counter beside it showing '1', then '2' as the trap closes.",
+   "tier": "rec"
   },
   {
    "concept": "Can a plant learn?",
@@ -268,7 +276,8 @@
      "explanation": "The question is a fair one for science, and the way to answer it is to repeat the tests carefully. The pea result did not come out again, so for now it should not be counted as shown."
     }
    ],
-   "art": "A potted touch-me-not falling a short way on to a cushion, with the leaves staying open, and beside it the same pot being shaken sideways with the leaves folded."
+   "art": "A potted touch-me-not falling a short way on to a cushion, with the leaves staying open, and beside it the same pot being shaken sideways with the leaves folded.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants feel?",
@@ -294,7 +303,8 @@
      "explanation": "Nobody yet knows how any body gives rise to feeling, not even a human brain. Until we know that, we have no test that can settle the question for plants, and both sides should say so."
     }
    ],
-   "art": "A touch-me-not under a glass jar with a small cloud of fumes, leaves open and still while a pencil touches them through a gap, and beside it the same plant in fresh air with folded leaves."
+   "art": "A touch-me-not under a glass jar with a small cloud of fumes, leaves open and still while a pencil touches them through a gap, and beside it the same plant in fresh air with folded leaves.",
+   "tier": "opt"
   },
   {
    "concept": "Why plants and animals signal in similar ways",
@@ -307,7 +317,8 @@
     "Even a bacterium senses chemicals with receptors and swims towards food."
    ],
    "perspectives": [],
-   "art": "A simple family tree with one single cell at the bottom, branching up to a plant, a mushroom and a child, with the same small gate-and-ion symbol drawn beside each."
+   "art": "A simple family tree with one single cell at the bottom, branching up to a plant, a mushroom and a child, with the same small gate-and-ion symbol drawn beside each.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1018,7 +1029,8 @@
      },
      "context": "This is the last step of the Touch Test. Here you explain your result and check whether the test was fair."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Touch Test: does a daily stroke change how moong seedlings grow?\": whole green moong seeds, paper cups of the same size, soil from a plant pot, plate, postcard or a piece of thin card, ruler marked in centimetres, tablespoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1187,7 +1199,8 @@
      },
      "context": "This is the last step of the Drop Test. Here you test the plant again a day later."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Drop Test: does a touch-me-not stop folding for a harmless drop? (if you can get a touch-me-not)\": touch-me-not plant in a small, bath towel, ruler, short pieces of coloured thread, watch or phone that shows seconds, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1282,7 +1295,8 @@
      },
      "context": "This is the last step of the Torn Leaf Test. Here you measure how far the smell of the torn leaves travels."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Torn Leaf Test: can your nose tell a damaged leaf from a whole one?\": fresh leaves of one kind. Curry leaves, katoris or tumblers of the same kind, ruler or a measuring tape, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1395,7 +1409,8 @@
      },
      "context": "This is the last step of See the Threads. Here you look at the threads of the mould through a magnifying glass."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"See the Threads: what is the body of a fungus made of?\": half a chapati, clear zip bag, sticky tape and a marker pen, magnifying glass, ruler and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1478,7 +1493,8 @@
      },
      "context": "This is the last step of How Fast Is the News? Here you compare the plant's signals with a signal in your nerves."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Fast Is the News? Three signal speeds on a ruler\": 30 centimetre ruler, watch or phone that shows seconds, coin, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1557,7 +1573,8 @@
      },
      "context": "This is the last step of Stroke a Tendril. Here you compare the three tendrils after half an hour."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stroke a Tendril (if you have a gourd, pea or grape climber nearby)\": climbing plant with young tendrils, matchstick or a thin twig, few drops of water, watch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1630,7 +1647,8 @@
      },
      "context": "This is the last step of Learned or Tired? Here you think of one more test a doubting scientist would ask for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Learned or Tired? Work out what an experiment showed\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1697,7 +1715,8 @@
      },
      "context": "This is the last step of Three Chairs. Here you choose the view you agree with most and say what could change your mind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Chairs: do plants feel?\": chairs or cushions, slips of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1863,7 +1882,8 @@
      },
      "context": "This is day 10 of the Music Claim. Here you measure both cups and decide what the test shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Music Claim: test a popular belief fairly\": whole green moong seeds, paper cups of the same size, cardboard boxes or buckets of the same size, phone or a radio that can play music, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1971,7 +1991,8 @@
      },
      "context": "This is the last step of the Growth Magnifier. Here you design and test your own magnifier."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Growth Magnifier: watch a shoot grow within one hour\": cup with a young moong shoot 3, phone torch or a small torch, sheet of white paper and sticky tape, ruler or a measuring tape, drinking straw or a thin stick about 30 centimetres long, pin, books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2056,7 +2077,8 @@
      },
      "context": "This is the last step of Which Path? Here you draw your own design and say what each result would mean."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Path? Design the test that tells air, soil and fungus apart\": paper and coloured pencils, to build a model: two paper cups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

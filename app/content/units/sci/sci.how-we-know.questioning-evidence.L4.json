@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A scatter of dots on a graph climbing from bottom left to top right, labelled Golas sold and Sunburn cases.",
-   "context": "This card explains what a correlation is, and why it is only the start of an answer."
+   "context": "This card explains what a correlation is, and why it is only the start of an answer.",
+   "tier": "req"
   },
   {
    "concept": "The hidden third thing",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "The sun in the middle with one arrow down to a gola and one to a sunburnt shoulder, and a dotted line with a cross between the gola and the shoulder.",
-   "context": "This card explains what a hidden third thing is and how to check for one."
+   "context": "This card explains what a hidden third thing is and how to check for one.",
+   "tier": "req"
   },
   {
    "concept": "Which way round? Sometimes the arrow points the other way",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A child in a dentist's chair with two arrows: a crossed-out one from dentist to fillings and a ticked one from sore teeth to dentist.",
-   "context": "This card explains another thing to check when two things go together: which one came first."
+   "context": "This card explains another thing to check when two things go together: which one came first.",
+   "tier": "req"
   },
   {
    "concept": "Chance can make patterns",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A strip of twenty coins in a row with a bracket under four heads in a row, labelled luck.",
-   "context": "This card explains why luck alone can look like a pattern, as the 200 coin flips in The Lucky Coin experiment show."
+   "context": "This card explains why luck alone can look like a pattern, as the 200 coin flips in The Lucky Coin experiment show.",
+   "tier": "rec"
   },
   {
    "concept": "More tries, steadier results",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "Two bar charts side by side: one made from 10 flips with uneven bars, and one made from 200 flips with bars close to the middle.",
-   "context": "This card explains why a few tries are shaky evidence and why many tries are steadier."
+   "context": "This card explains why a few tries are shaky evidence and why many tries are steadier.",
+   "tier": "rec"
   },
   {
    "concept": "A fair comparison needs a control group",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Two pots of the same plant side by side, one labelled Test and one labelled Control, in the same sunny window.",
-   "context": "This card explains why you need a control group to see what any treatment really does."
+   "context": "This card explains why you need a control group to see what any treatment really does.",
+   "tier": "req"
   },
   {
    "concept": "Let a coin choose the groups",
@@ -216,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A hand flipping a coin over six seedlings, with heads going to a left tray and tails to a right tray.",
-   "context": "This card explains why a coin flip is a fair way to make two groups."
+   "context": "This card explains why a coin flip is a fair way to make two groups.",
+   "tier": "req"
   },
   {
    "concept": "Blind tests and the placebo effect",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "Two identical white pills on a spoon with a curtain between a doctor and a patient.",
-   "context": "This card explains blind tests and the placebo effect, and why testers use them."
+   "context": "This card explains blind tests and the placebo effect, and why testers use them.",
+   "tier": "rec"
   },
   {
    "concept": "Sneaky tricks in evidence",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two bar charts of the same two numbers, one starting at zero with similar bars and one starting at 90 with a tiny bar and a tall bar.",
-   "context": "This card lists five tricks that can make true numbers mislead, and what to ask about each."
+   "context": "This card lists five tricks that can make true numbers mislead, and what to ask about each.",
+   "tier": "rec"
   },
   {
    "concept": "When you cannot run the test: a natural experiment",
@@ -258,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A street of terrace houses with a blue pipe going to the left side and a green pipe going to the right side, and red crosses on mostly the blue houses.",
-   "context": "This card explains how a doctor in 1854 found a cause without being able to run a test."
+   "context": "This card explains how a doctor in 1854 found a cause without being able to run a test.",
+   "tier": "rec"
   },
   {
    "concept": "Stronger and weaker evidence",
@@ -271,7 +281,8 @@
    ],
    "perspectives": [],
    "art": "A ladder with five rungs labelled A story, A table of all cases, A control group, Random and blind, Many tests agree, with a child climbing it.",
-   "context": "This card gives one way to rank evidence, and says honestly that people still argue about it."
+   "context": "This card gives one way to rank evidence, and says honestly that people still argue about it.",
+   "tier": "opt"
   },
   {
    "concept": "How strong must the evidence be?",
@@ -296,7 +307,8 @@
     }
    ],
    "art": "Three people at a see-saw, with a feather labelled Weather forecast on one side and a heavy stone labelled Moon is cheese on the other.",
-   "context": "This card is about a question people still argue over: how strong must evidence be before a claim is accepted?"
+   "context": "This card is about a question people still argue over: how strong must evidence be before a claim is accepted?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -453,7 +465,7 @@
    "A girl turning the handle of an ice shaver on a beach cart while her uncle pours red syrup over a heap of white ice.",
    "A green tent labelled Beach Health Camp with a doctor writing in a big register and people with red shoulders waiting outside.",
    "A councillor in a sari and a young man pinning a table on a board while an uncle stands worried near his cart.",
-   "Two girls on a verandah at night with an open notebook and a lamp, one pointing at a column headed Weather.",
+   "A verandah at night with a lamp on a mat beside an open notebook. A table in the notebook has its column headed 'Weather' circled. Two stools nearby. No people.",
    "A girl holding chart paper in front of the tent while the councillor, the doctor and the young man read it.",
    "An uncle holding out a red gola cone to a smiling girl under a new shade tent on the beach."
   ]
@@ -508,7 +520,11 @@
       },
       {
        "f": "Fields with more scarecrows have more crows.",
-       "b": "OTHER WAY ROUND. A farmer puts up scarecrows because crows are coming. The crows came first."
+       "b": "OTHER WAY ROUND. A farmer puts up scarecrows because crows are coming. The crows came first.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In classes where the teacher shouts more, the children are noisier.",
@@ -766,7 +782,11 @@
       },
       {
        "f": "A packet says: 100 percent chemical-free.",
-       "b": "SOUNDS SCIENTIFIC. Everything, including water and the packet itself, is made of chemicals. Ask: what does it really mean?"
+       "b": "SOUNDS SCIENTIFIC. Everything, including water and the packet itself, is made of chemicals. Ask: what does it really mean?",
+       "img": {
+        "src": "media/cards/questioning-evidence-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1080,7 +1100,8 @@
       "emoji": "🪙"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lucky Coin: how often does chance alone look special?\": ordinary coin, steel plate or tray with a folded cloth under it, notebook and a pencil, ruler, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1273,7 +1294,8 @@
       "emoji": "🌱"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Okra Pods: longer pods have more seeds. Which causes which?\": 10 okra pods, ruler marked in centimetres, table knife or a small kitchen knife, plate, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1386,7 +1408,8 @@
      "art": "A child drawing a sun above the table with two arrows going down to the two columns.",
      "caption": "2. Draw an arrow from the hidden third thing to each column."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Third Thing in a Table\": notebook and a pencil, three tables written out in the steps below. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1511,7 +1534,8 @@
      "art": "A notebook table with a row for each taster and ticks in two columns headed Open and Blind.",
      "caption": "3. Write each taster's pick in both rounds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fancy Label Cups: does a label change what we taste?\": jug of squash or lemon water, 16 small clean paper cups, coin, slips of paper: two with the words POSH SHOP and HOME-MADE, at least 4 people, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1612,7 +1636,8 @@
      "art": "A boy showing one chart to his grandfather and the other chart to his sister, with the numbers covered by paper.",
      "caption": "2. Show each chart to a different person. Ask the same question."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Numbers, Two Charts: does the starting line fool us?\": squared paper or graph paper, ruler and a pencil, coloured pencils, two people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1746,7 +1771,8 @@
      "art": "A table showing the colour scores for six days, with the final row of each pair circled to show the one that ripened first.",
      "caption": "3. On day 6, compare each pair and count."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Banana Test: does wrapping the stalk slow ripening?\": hand of 6 bananas from the same bunch, 3 small squares of kitchen foil or cling film, coin, 6 paper tags and a pencil, tray or plate, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1837,7 +1863,8 @@
      "art": "Two children swapping reports at a table, with one circling a sentence in red pencil.",
      "caption": "2. Swap reports. Circle the sentence that says too much."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Honest Report: say what your evidence shows, and no more\": your results table from one of the tests, sheet of paper, ruler and a pencil, coloured pencils, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -3147,7 +3174,7 @@
    "Is a cause something in the world, or a habit of our minds?",
    "Is there something you believe because two things went together? Have you ever checked what else could be behind it?"
   ],
-  "art": "A sun in the corner of a page with two beams reaching a bright patch on the floor and a warm arm at a window."
+  "art": "A sun in the top corner with two separate beams: one reaches a bright patch on the floor, the other a bare arm resting on a window sill. A dotted line between the patch and the arm has a small cross on it."
  },
  "how_we_found_out": {
   "story": "In 1854, cholera struck the Soho part of London. Many doctors believed it spread through bad air, which they called miasma. A doctor named John Snow thought it spread through water. He marked each death on a map of the streets, and the marks gathered around one water pump on Broad Street. Then he looked for the exceptions. A workhouse near the pump, which had its own well, had few deaths. A brewery close by, where workers drank beer, had few or none. Some people far away who had water brought from the Broad Street pump fell ill. Snow also compared houses on the same streets that were supplied by two different water companies. The houses with the dirtier water had many times more deaths. The pump handle was taken off. A pattern was not enough for Snow. He looked for what stood behind it, and he checked by comparing like with like.",

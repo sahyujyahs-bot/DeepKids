@@ -141,7 +141,8 @@
      "explanation": "Said the magnet fills the space around it with a field, and the field pushes on things inside it."
     }
    ],
-   "art": "A magnet beside a glass of water with a paper clip inside, being pulled across the glass wall, and a faint halo around the magnet."
+   "art": "A magnet beside a glass of water with a paper clip inside, being pulled across the glass wall, and a faint halo around the magnet.",
+   "tier": "req"
   },
   {
    "concept": "The magnetic field: the space around a magnet",
@@ -164,7 +165,8 @@
      "explanation": "The field is a set of numbers at every point of space, and lines are only a drawing that helps us see it."
     }
    ],
-   "art": "A bar magnet in the middle of a table with small arrows spread out around it in all directions, long near the magnet and short far away."
+   "art": "A bar magnet in the middle of a table with small arrows spread out around it in all directions, long near the magnet and short far away.",
+   "tier": "req"
   },
   {
    "concept": "Field lines: how we draw the field",
@@ -187,7 +189,8 @@
      "explanation": "In the 1860s turned Faraday's lines into mathematics. He treated the field as something with a strength and a direction at every point, and the lines as a way to draw it."
     }
    ],
-   "art": "A bar magnet with smooth curved lines leaving the north end and entering the south end, bunched near the poles and spread out far away."
+   "art": "A bar magnet with smooth curved lines leaving the north end and entering the south end, bunched near the poles and spread out far away.",
+   "tier": "req"
   },
   {
    "concept": "What a compass shows",
@@ -210,7 +213,8 @@
      "explanation": "Explained the compass: the Earth itself is a magnet, and the needle lines up with its field."
     }
    ],
-   "art": "Compasses placed at four positions around a bar magnet, each with its red end pointing along a curved path from the north pole to the south pole."
+   "art": "Compasses placed at four positions around a bar magnet, each with its red end pointing along a curved path from the north pole to the south pole.",
+   "tier": "req"
   },
   {
    "concept": "Why a magnet is strongest at its poles",
@@ -233,7 +237,8 @@
      "explanation": "Is also a magnet. Its field is about twice as strong near its poles as at the equator, which is why compasses point steeply downward near the poles."
     }
    ],
-   "art": "A bar magnet dipped in a heap of paper clips, with clusters at both ends and none in the middle."
+   "art": "A bar magnet dipped in a heap of paper clips, with clusters at both ends and none in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "How quickly the pull fades with distance",
@@ -256,7 +261,8 @@
      "explanation": "Find that a whole magnet has two poles that partly cancel, so its field falls faster, with the cube of the distance for a small magnet. The shape of the magnet matters."
     }
    ],
-   "art": "A chart of pull against distance, a steep curve that falls quickly at first and then flattens, with a magnet drawn at the left."
+   "art": "A chart of pull against distance, a steep curve that falls quickly at first and then flattens, with a magnet drawn at the left.",
+   "tier": "rec"
   },
   {
    "concept": "Fields add and cancel",
@@ -279,7 +285,8 @@
      "explanation": "In 1838 George Airy placed iron and small magnets near ship compasses so that the ship's own magnetism cancelled out. It is the same adding of fields."
     }
    ],
-   "art": "Two pairs of bar magnets side by side, one pair with north next to north and arrows adding, one with north next to south and arrows cancelling."
+   "art": "Two pairs of bar magnets side by side, one pair with north next to north and arrows adding, one with north next to south and arrows cancelling.",
+   "tier": "rec"
   },
   {
    "concept": "What blocks a magnetic field and what does not",
@@ -302,7 +309,8 @@
      "explanation": "Say that a layer of soft iron, or mu-metal, carries the field through itself and so shields what is inside. Superconductors push magnetic fields out completely, which is called the Meissner effect, found in 1933."
     }
    ],
-   "art": "A magnet, a thick iron lid and a paper clip, with field lines running into the lid and not reaching the clip."
+   "art": "A magnet, a thick iron lid and a paper clip, with field lines running into the lid and not reaching the clip.",
+   "tier": "rec"
   },
   {
    "concept": "One picture that explains both attract and repel",
@@ -325,7 +333,8 @@
      "explanation": "Says magnets push and pull by passing tiny packets of light between them. The rubber band picture is a model that helps us see what happens."
     }
    ],
-   "art": "Two pictures: unlike poles joined by lines with a stretched rubber band drawn along them, and like poles with the lines bulging apart."
+   "art": "Two pictures: unlike poles joined by lines with a stretched rubber band drawn along them, and like poles with the lines bulging apart.",
+   "tier": "rec"
   },
   {
    "concept": "Where a magnet's field comes from",
@@ -348,7 +357,8 @@
      "explanation": "The field of a bar magnet comes mostly from the spin of electrons in its atoms, which act like tiny currents without any wire."
     }
    ],
-   "art": "A bar magnet cut open to show many tiny arrows all pointing the same way, next to a plain iron bar with arrows pointing every way."
+   "art": "A bar magnet cut open to show many tiny arrows all pointing the same way, next to a plain iron bar with arrows pointing every way.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -957,7 +967,8 @@
      "art": "Two bar magnets taped side by side with one turned round so the north mark is next to the south end.",
      "caption": "5. Turn one round, so north is next to south. Test again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Add or Cancel? How far does a paper clip jump?\": 2 bar magnets of the same kind, 3 steel paper clips that a magnet picks up, smooth, 30 centimetre ruler, small magnetic compass, strong sticky tape or 2 rubber bands, pencil and the results table on paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1113,7 +1124,8 @@
      "art": "Several smooth curved field lines drawn on the paper from the north pole round to the south pole, with arrows.",
      "caption": "5. Join the dots into smooth lines with arrows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Walk the Compass: draw the field of a magnet\": bar magnet about 5, small magnetic compass with a needle about 2 centimetres long or less, large sheet of paper, sharp pencil and a ruler, sticky tape, wooden table or the floor, different coloured pencil or pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1302,7 +1314,8 @@
      "art": "The magnet moved to 10, 15, 20 and 30 centimetres, with marks for each distance along the line.",
      "caption": "4. Move the magnet further away and measure again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fading Pull: how far away can a compass feel a magnet?\": bar magnet about 5, small magnetic compass, sheet of paper at least 40 centimetres long, protractor and a ruler, sharp pencil and sticky tape, wooden table or the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1399,7 +1412,8 @@
      "art": "A sheet of paper being slid into the gap between the magnet and the floating clip.",
      "caption": "2. Slide paper, cloth and plastic into the gap. Does the clip fall?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floating Clip: a clip held in the air\": steel paper clip that a magnet picks up, about 10 centimetres of thin cotton or sewing thread, sticky tape, bar magnet, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1521,7 +1535,8 @@
      "art": "A sheet of paper, then a tin lid, slid into the gap between the magnet and the clip.",
      "caption": "2. Slide each thing into the gap. See if the clip still moves."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Stands Between? Which things block a magnet's pull\": bar magnet and a steel paper clip, smooth table and a 30 centimetre ruler, sheet of paper, thin wooden board or a wooden ruler, lid from a tin, steel katori. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1619,7 +1634,8 @@
      "art": "The bag laid on top of a bar magnet, with the filings forming curved lines from one end to the other.",
      "caption": "2. Lay the bag over the magnet and tap it gently."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"See the Field with Iron Filings (if you have them)\": OPTIONAL: about a teaspoon of iron filings. A pot comes in many school science kits, clear zip-lock bag that fits the filings flat, bar magnet, sheet of white paper, your field lines from Walk the Compass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1715,7 +1731,8 @@
      "art": "A ruler on a smooth table with a clip at the 0 line and a fridge magnet being slid towards it.",
      "caption": "2. Test each magnet three times with the clip and ruler."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Home Magnet Survey: which magnet reaches furthest?\": up, steel paper clip and a spare, smooth table and a 30 centimetre ruler, pencil and the results table on paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1855,7 +1872,8 @@
      "caption": "3. Add card between the magnet and the lid, and measure the pile."
     }
    ],
-   "safety": "A grown-up cuts the cardboard with a blade or sharp scissors. Use plain glue or tape, not a hot glue gun. A small steel nut is a small part: keep it away from children under five. Keep magnets away from phones and watches."
+   "safety": "A grown-up cuts the cardboard with a blade or sharp scissors. Use plain glue or tape, not a hot glue gun. A small steel nut is a small part: keep it away from children under five. Keep magnets away from phones and watches.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ghost Maze: a clip that follows a hidden magnet\": shoebox lid or a piece of stiff card about the size of a shoebox lid, 6 or more strips of thin card about 1 centimetre wide, glue or sticky tape, steel paper clip, bar magnet, 2 stacks of books, about 10 pieces of cardboard from cartons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1956,7 +1974,8 @@
      "art": "A drawing of the paired magnets with field lines that loop between them instead of going out into space.",
      "caption": "3. Show how the field lines go around your quietest pair."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Quiet Pair: two magnets that hardly disturb a compass\": two identical bar magnets, small compass, sheet of paper with a north line drawn on it, protractor and a ruler, sticky tape, steel strip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

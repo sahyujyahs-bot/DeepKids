@@ -1,0 +1,32 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "A white dwarf is Earth-wide. A neutron star holds more mass in 20 kilometres. Which is packed more tightly?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11",
+   "value": {
+    "t": "mcq",
+    "p": "Two galaxies pass through each other. Why do almost no stars hit one another?",
+    "opts": [
+     "Stars push each other away",
+     "Stars are tiny compared with the gaps between them",
+     "Gravity makes stars bounce off",
+     "Galaxies stop before they meet"
+    ],
+    "a": 1,
+    "why": "If the Sun were a marble in Chennai, the nearest star would be another marble in Bengaluru. Most of a galaxy is empty space, so stars rarely meet.",
+    "outcome": 7
+   }
+  },
+  {
+   "op": "set",
+   "path": "terms.12.term",
+   "value": "Temperature"
+  }
+ ]
+}

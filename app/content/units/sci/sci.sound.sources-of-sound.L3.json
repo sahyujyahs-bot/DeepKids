@@ -154,7 +154,7 @@
    "term": "Ting and thak",
    "meaning": "A ting is a sound that rings on for a while. A thak is a short knock that stops at once.",
    "example": "A steel tumbler tapped with a spoon gives a ting. A wooden board tapped with a spoon gives a thak.",
-   "art": "Two small panels: one with a steel tumbler and wavy lines ringing on, one with a wooden board and a single short knock mark."
+   "art": "Two small side-by-side panels. Left: a steel tumbler tapped by a spoon, with wavy rings spreading out and fading slowly, labelled TING. Right: a wooden board tapped by a spoon, with one short knock mark and no rings, labelled THAK."
   }
  ],
  "explanations": [
@@ -170,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: fingers on a humming throat, a blurred plucked rubber band, a hand stopping a ringing steel plate with a 'shh' line.",
-   "context": "This card is the main idea of the whole unit: every sound starts with something vibrating."
+   "context": "This card is the main idea of the whole unit: every sound starts with something vibrating.",
+   "tier": "req"
   },
   {
    "concept": "What vibrates in different sound sources",
@@ -185,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "Five small panels, each glowing on the part that vibrates: a veena string, a tabla skin, the air inside a bansuri, a ringing temple bell, and a child's throat.",
-   "context": "A veena, a tabla and a flute all make sound. This card asks: in each one, what exactly is vibrating?"
+   "context": "A veena, a tabla and a flute all make sound. This card asks: in each one, what exactly is vibrating?",
+   "tier": "req"
   },
   {
    "concept": "Down to the molecules: how a vibration becomes a sound",
@@ -199,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in three steps: a tabla; the air in front of it with dots bunched in bands and spread out in between; one single molecule moving a tiny distance back and forth while the pattern races ahead.",
-   "context": "Your ear is across the room from the drum. So how does the drum's vibration get to you? This card zooms in to the tiny molecules of air."
+   "context": "Your ear is across the room from the drum. So how does the drum's vibration get to you? This card zooms in to the tiny molecules of air.",
+   "tier": "req"
   },
   {
    "concept": "Sound needs a medium, so space is silent",
@@ -213,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "An astronaut on the Moon banging two rocks together, a silent 'no sound' sign, with a radio wave going to a second astronaut instead.",
-   "context": "In films, spaceships explode with a loud bang. This card explains what sound needs to travel, and why real space is silent."
+   "context": "In films, spaceships explode with a loud bang. This card explains what sound needs to travel, and why real space is silent.",
+   "tier": "req"
   },
   {
    "concept": "Sound in the universe: where it can travel after all",
@@ -226,7 +230,8 @@
    ],
    "perspectives": [],
    "art": "The Sun drawn with gentle ripples on its surface like a struck bell, and beside it a dark galaxy cluster with faint rings of gas around a black hole.",
-   "context": "Space between the planets is silent. This card goes further out, to places in the universe where sound can travel after all."
+   "context": "Space between the planets is silent. This card goes further out, to places in the universe where sound can travel after all.",
+   "tier": "opt"
   },
   {
    "concept": "Bigger vibrations are louder, faster vibrations are higher",
@@ -240,7 +245,8 @@
    ],
    "perspectives": [],
    "art": "A ruler on a table edge shown twice: short and blurry with a tall thin wave, long and slowly wobbling with a long slow wave.",
-   "context": "Some sounds are loud, some soft, some high, some low. This card explains how the vibration makes the difference."
+   "context": "Some sounds are loud, some soft, some high, some low. This card explains how the vibration makes the difference.",
+   "tier": "req"
   },
   {
    "concept": "C.V. Raman and the drums that sing",
@@ -253,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "A young man in a turban and round spectacles listening closely to a tabla in a small lab, with a drum maker's hands pressing on the black syahi beside him.",
-   "context": "Why does a tabla ring with a note when many drums just thud? This card tells what C.V. Raman found, and who worked it out first."
+   "context": "Why does a tabla ring with a note when many drums just thud? This card tells what C.V. Raman found, and who worked it out first.",
+   "tier": "rec"
   },
   {
    "concept": "The veena, the mridangam and the atta trick",
@@ -266,7 +273,8 @@
    ],
    "perspectives": [],
    "art": "A veena with its curved bridge shown in a close-up circle, a string brushing its curve; beside it a mridangam player pressing a blob of dough onto the left skin.",
-   "context": "This card looks inside two great Indian instruments, the veena and the mridangam, to see how they shape their vibrations."
+   "context": "This card looks inside two great Indian instruments, the veena and the mridangam, to see how they shape their vibrations.",
+   "tier": "rec"
   },
   {
    "concept": "Your voice: a sound source inside you",
@@ -279,7 +287,8 @@
    ],
    "perspectives": [],
    "art": "A child's head in side view, showing lungs pushing air up, buzzing vocal folds in the throat, and the mouth shaping the sound, with the word 'ma' coming out.",
-   "context": "You carry a sound source with you all the time: your voice. This card shows what vibrates when you talk or sing."
+   "context": "You carry a sound source with you all the time: your voice. This card shows what vibrates when you talk or sing.",
+   "tier": "opt"
   },
   {
    "concept": "Animals make sound for their own needs, not for us",
@@ -293,7 +302,8 @@
    ],
    "perspectives": [],
    "art": "A night meadow with a cricket rubbing his wings, a frog with a swollen throat pouch, a peacock shaking his tail, and two elephants far away rumbling to each other, none of them looking at any people.",
-   "context": "People are not the only ones making sounds. This card looks at how other animals make sound, and what it does for them."
+   "context": "People are not the only ones making sounds. This card looks at how other animals make sound, and what it does for them.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants make sounds?",
@@ -314,7 +324,8 @@
     }
    ],
    "art": "A tomato plant in a pot, slightly wilted, with tiny sparkling clicks drawn near their stem, and a moth nearby with one antenna raised.",
-   "context": "Animals make sounds. Can plants? This card is about a new discovery that scientists are still arguing about."
+   "context": "Animals make sounds. Can plants? This card is about a new discovery that scientists are still arguing about.",
+   "tier": "opt"
   },
   {
    "concept": "Where does a sound go when it fades?",
@@ -327,7 +338,8 @@
    ],
    "perspectives": [],
    "art": "A temple bell ringing with rings of sound spreading wider and fainter, the outer rings turning into faint warm dots.",
-   "context": "A bell rings, then goes quiet. This card follows its sound to the very end."
+   "context": "A bell rings, then goes quiet. This card follows its sound to the very end.",
+   "tier": "opt"
   },
   {
    "concept": "Is anything ever perfectly still?",
@@ -340,7 +352,8 @@
    ],
    "perspectives": [],
    "art": "A smooth grey stone on a path, with a zoomed-in circle showing its atoms all quivering in place.",
-   "context": "If every sound is a vibration, is there anything that never vibrates? This card zooms into a stone to find out."
+   "context": "If every sound is a vibration, is there anything that never vibrates? This card zooms into a stone to find out.",
+   "tier": "opt"
   },
   {
    "concept": "Why do people make music?",
@@ -365,7 +378,8 @@
     }
    ],
    "art": "A circle of people of all ages and many places singing and drumming together around a fire, under the stars.",
-   "context": "We have looked at how instruments make sounds. This card asks a harder question: why do people make music at all?"
+   "context": "We have looked at how instruments make sounds. This card asks a harder question: why do people make music at all?",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -528,7 +542,7 @@
   "art": [
    "A narrow Calcutta lane long ago, drums hanging in shop fronts, a girl at an upstairs window listening.",
    "A father under a lamp tapping a tabla, his face tired, a girl beside him holding a paper cone of puffed rice.",
-   "Puffed rice grains leaping off a drum skin, except in one small patch near the rim where they lie still.",
+   "A drum seen from above with puffed rice grains leaping up all over its skin. Near the rim, in one thumbnail-sized patch, the grains lie flat and still. A small stick rests beside the drum. Grains are in the air everywhere except that one patch.",
    "The girl's small fingertips feeling the drum skin lightly while her father watches.",
    "A young man in a turban and round spectacles kneeling close to the drum, the girl tapping it and explaining, rice gathered in fine lines."
   ]
@@ -550,19 +564,35 @@
      "items": [
       {
        "f": "A veena being played",
-       "b": "STRING"
+       "b": "STRING",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tabla",
-       "b": "SKIN"
+       "b": "SKIN",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bansuri flute",
-       "b": "AIR"
+       "b": "AIR",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A temple bell",
-       "b": "SOLID"
+       "b": "SOLID",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You singing",
@@ -570,11 +600,19 @@
       },
       {
        "f": "A dhol at a wedding",
-       "b": "SKIN"
+       "b": "SKIN",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressure cooker whistle",
-       "b": "AIR"
+       "b": "AIR",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A conch shell being blown",
@@ -598,7 +636,11 @@
       },
       {
        "f": "A steel tumbler tapped with a spoon",
-       "b": "SOLID"
+       "b": "SOLID",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sitar",
@@ -606,7 +648,11 @@
       },
       {
        "f": "A ghatam clay pot drum",
-       "b": "SOLID, and the air inside"
+       "b": "SOLID, and the air inside",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito whining",
@@ -618,7 +664,11 @@
       },
       {
        "f": "A shehnai",
-       "b": "AIR, made to vibrate by a reed"
+       "b": "AIR, made to vibrate by a reed",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A guitar",
@@ -626,7 +676,11 @@
       },
       {
        "f": "A damru",
-       "b": "SKIN"
+       "b": "SKIN",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dog barking",
@@ -638,7 +692,11 @@
       },
       {
        "f": "Manjira cymbals",
-       "b": "SOLID"
+       "b": "SOLID",
+       "img": {
+        "src": "media/cards/sources-of-sound-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An elephant rumbling",
@@ -1691,7 +1749,8 @@
      "art": "The same ruler with a long piece sticking out, drawn wobbling slowly in three faint positions.",
      "caption": "3. Let more stick out and flick again. What changes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Twanging Ruler: what changes the sound?\": 30 cm ruler, table or a firm stool with a straight edge, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1853,7 +1912,8 @@
      "art": "A steel bowl half full of water, lit from the side by a torch, a spoon hitting its rim, fine ripples shimmering on the water next to the wall.",
      "caption": "3. Ring a bowl of water. Watch the water by the wall."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Ring: can you see a sound?\": big steel plate or a big steel bowl, steel spoon, piece of kitchen foil, thread about as long as your arm, steel bowl, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2001,7 +2061,8 @@
      "art": "A small blob of wheat dough pressed in the centre of the balloon skin, a finger tapping beside it.",
      "caption": "3. Add a blob of dough. Tap again. Higher or lower?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Atta Trick: the mridangam's secret\": balloon, steel tumbler or an empty tin, strong rubber band, little atta, pinch of uncooked rice or puffed rice, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2066,7 +2127,8 @@
      "art": "A tally sheet with five columns marked by small pictures of a string, a drum skin, a flute, a bell and a throat.",
      "caption": "3. Tally each kind: string, skin, air, solid or body."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vibration Hunt\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2165,7 +2227,8 @@
      "art": "The same coins spaced far apart, the flicked coin stopping in a gap before it reaches the next.",
      "caption": "3. Leave gaps, like space. Now the push can't cross."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Line: be the air molecules\": 6 coins of the same size, smooth table, 4 or more family members or friends. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2251,7 +2314,8 @@
      "art": "A girl tapping the tumblers in order with a spoon, little musical notes rising above them.",
      "caption": "3. Tap them in order and play a tune."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Orchestra and the Jal Tarang\": 4, jug of water and a measuring cup, steel spoon and a wooden spoon, things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2349,7 +2413,8 @@
      "art": "A finger pressing one band down on the pencil while another finger plucks, the band drawn as a blur.",
      "caption": "3. Press and pluck. Tighter or shorter means higher."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rubber-band Veena\": open tiffin box, 4 rubber bands, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2428,7 +2493,8 @@
      "art": "A grown-up's scissors snipping a little off the far end of the straw while the child blows.",
      "caption": "3. Snip the end shorter while you blow. Listen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straw Shehnai\": plastic drinking straws, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2529,7 +2595,8 @@
      "art": "Children lying on a floor with palms flat, one humming low, with faint wave lines through the floor, and an elephant in a small corner picture.",
      "caption": "3. Hum low. Feel it through the floor, like elephants."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Animal Sound Makers\": plastic comb, fingernail or a card, balloon, floor and a quiet room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2620,7 +2687,8 @@
      "art": "A child performing for her family on a homemade instrument, with a hand-drawn concert poster on the wall.",
      "caption": "3. Day 3: explain what vibrates, then play your concert."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Instrument Concert\": things from home: boxes, tape, paper and colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2709,7 +2777,8 @@
      "art": "A child judge across the room holding up a thumbs up for the loudest try.",
      "caption": "3. Ask a judge across the room which is loudest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Band, Biggest Sound\": one rubber band, things from home: boxes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2792,7 +2861,8 @@
      "art": "A child tester with eyes closed and hands over ears, smiling as the chair string tugs.",
      "caption": "3. Test it with eyes closed and ears covered."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Doorbell for Someone Who Cannot Hear\": long piece of string or thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

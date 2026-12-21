@@ -1,0 +1,135 @@
+{
+ "unit": "sci.how-we-know.science-and-right-wrong.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2021 a team led by Jonathan Birch at the London School of Economics reviewed more than 300 studies for the British government. Their report found strong evidence of feeling in octopuses, and in crabs and lobsters too. In 2022 Britain's animal sentience law was widened to include them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Do this step only if every slip chose the same option. Each person now argues for a different option for two minutes. Then read the second case card aloud. Title: The Beach Lights. This case is made up. A coastal town has a beach road that is dark at night. Option A: lights all night, all year. Option B: no lights. Option C: low amber lights, switched off in the months when turtles nest. Fact 1: Four people tripped into the drain beside the dark road last year. Fact 2: Olive ridley turtles nest on the beach each winter, and baby turtles find the sea by moving towards the brightest horizon. Lights on land can lead them the wrong way. Fact 3: Two hundred nests are laid on this beach in a year. Fact 4: Low amber lights confuse hatchlings less, but nobody has tested them on this beach. Fact 5: Lights all night cost about Rs 40,000 a year. Switching them off costs nothing. Fact 6: About 40 families live along the road, and some keep small shops open late. Then open the new slips and carry on from step 5."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Do this step only if every slip chose the same option. Each person now argues for a different option for two minutes. Then read the second case card aloud. Title: The Beach Lights. This case is made up. A coastal town has a beach road that is dark at night. Option A: lights all night, all year. Option B: no lights. Option C: low amber lights, switched off in the months when turtles nest. Fact 1: Four people tripped into the drain beside the dark road last year. Fact 2: Olive ridley turtles nest on the beach each winter, and baby turtles find the sea by moving towards the brightest horizon. Lights on land can lead them the wrong way. Fact 3: Two hundred nests are laid on this beach in a year. Fact 4: Low amber lights confuse hatchlings less, but nobody has tested them on this beach. Fact 5: Lights all night cost about Rs 40,000 a year. Switching them off costs nothing. Fact 6: About 40 families live along the road, and some keep small shops open late. Then each person writes a new slip as in step 2, open the slips together, and carry on from step 5."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Write each of these questions on its own strip. How many seeds sprout in a week? Is it fair to sell seeds that farmers cannot save? Does this cough syrup lower a fever? Is a rabbit's comfort worth a new shampoo? How many birds rest in the marsh? Should a road go through the marsh? Does this crop need more water than that one? Who should decide about a new crop? Do bees visit this flower? Should we eat food made from changed seeds? How long do a mouse's signs of pain last after a small cut? Is it right to cause a little pain for a big benefit?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "A citizens' jury: ordinary people hear the experts and the fishing families, and give their own view. One was held on the future of farming in Andhra Pradesh in 2001."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "The Tirukkural, a Tamil book of couplets well over 1,500 years old, gives a whole chapter (chapter 33, Kollamai) to the value of not killing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "After thalidomide, many countries asked for new medicines to be checked for harm to unborn young, usually in more than one kind of animal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Since the animals feel pain, why do most doctors still accept the tests? Their strongest reason is that a medicine travels through a whole body. It is swallowed, changed by the liver, carried in blood and passed out through the kidneys. A dish of cells has none of that. Mice and people share most of their genes and the same main organs. Many treatments were found this way. In 1921, in Toronto, Frederick Banting and Charles Best worked out insulin on dogs. Children with diabetes, who used to die within a year or two, began to live. Supporters add that the same research has produced medicines for the animals themselves, such as vaccines for dogs and cattle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The other side has three strong reasons. First, a human volunteer in a trial is told the risks and can say no. A mouse cannot be asked. Second, the pain is real and the animals are usually killed at the end so their organs can be studied. Third, the warning is weaker than it sounds. Roughly nine in ten medicines that reach trials on people never get approved. Many fail because they do not work well enough, or because they harm people in ways the animal tests did not show, and some for other reasons. So the animals' suffering buys less safety than most people assume. Critics say this money and effort should go into better methods."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "India's Prevention of Cruelty to Animals Act of 1960, as later changed, gave a national committee the job of controlling experiments on animals. Since 2014 India has banned testing cosmetics on animals, and since 2023 its medicine rules accept some non-animal tests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Who makes sure the three Rs are followed in India? In the 1950s Rukmini Devi Arundale, a dancer from Madras and a member of Parliament, brought a bill against cruelty to animals. It led to the Prevention of Cruelty to Animals Act of 1960. A national committee, set up under the Act, oversees laboratories that keep animals. In 2014 India became the first country in South Asia to ban the testing of soaps and cosmetics on animals. New tools are arriving too. An 'organ on a chip' is a clear plastic piece the size of a pen drive, with human cells living in tiny channels. Donald Ingber's team built a lung chip in 2010. In 2023 India changed its medicine rules so that such methods can be offered in place of some animal tests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Bt cotton was a 'should' question in 2002. Twenty years on, it has turned into an 'is' question: what happened? In the first years, farmers sprayed less poison against bollworms and harvests rose. Some studies gave Bt cotton most of the credit. Then the pink bollworm changed. Within about ten to fifteen years, pink bollworms in many parts of India could eat Bt cotton and live. Spraying rose again. In 2020 Keshav Kranthi, who had headed India's cotton research institute, and Glenn Stone looked at twenty years of numbers. They argued that more fertiliser and water explained much of the rise, and that the gain from the gene was short. Other researchers disagree. Even with twenty years of data, careful people read it differently."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "His surveys found that farm families who grew Bt cotton earned more and used less insecticide in the first years of the surveys."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Cotton is worn, not eaten. In 2009 India's expert committee cleared the first GM food crop, a Bt brinjal. Before allowing it, the environment minister held open meetings in seven cities in January and February 2010. About 8,000 people came: farmers, scientists, doctors, students and others. Some scientists said the new brinjal would cut the heavy spraying that brinjal gets. Others said the safety tests were too short and were done by the seed company itself. Farmers asked what would happen to India's hundreds of local brinjals if pollen carried the gene to them. The minister then paused the release, and the pause still holds. Bangladesh made the other choice and has grown Bt brinjal since 2014."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Cotton is worn, not eaten. In 2009 India's expert committee cleared the first GM food crop, a Bt brinjal. Before allowing it, the environment minister held open meetings in seven cities in January and February 2010. About 8,000 people came: farmers, scientists, doctors, students and others. Some scientists said the new brinjal would cut the heavy spraying that brinjal gets. Others said the safety tests were too short and were done by the seed company itself. Farmers asked what would happen to India's hundreds of local brinjals if pollen carried the gene to them. The minister then paused the release, and no release has followed. Bangladesh made the other choice and has grown Bt brinjal since 2014."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Two neighbouring countries weighed a similar question and chose differently."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "India's government, in its rules and guidelines of 2022"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "A newer tool has blurred the line between seed-choosing and GM. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed how a tool called CRISPR can cut DNA at one chosen place. The cell then repairs the cut, and a few letters of the gene change. No gene from another species is needed. They received the Nobel Prize in 2020. A change like this could also arise by chance in a field, though it might take a very long time to appear. In 2022 India decided that crops edited this way, with no outside gene, need not follow the strict GM rules. In 2025 India announced its first two gene-edited rice varieties. The European Union's court ruled in 2018 that such crops count as GM."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "In both debates one question keeps returning. What should we do when we do not yet know? In 1992 the countries of the world met at Rio de Janeiro and agreed on a rule now called the precautionary principle. Where serious harm that cannot be undone is possible, missing proof is no excuse for going ahead carelessly. A gene loose in wild plants cannot be collected again. But holding back is an action too. Golden Rice was made in 2000 by Ingo Potrykus and Peter Beyer. Its grains carry the yellow substance the body turns into vitamin A, for children who go blind without it. It waited more than twenty years for approval, and in 2024 a court in the Philippines halted its planting there while the case went on. So both 'go' and 'wait' can do harm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Suppose the facts are gathered and the values are named. Someone still has to decide. Experts know the facts best, yet their values count no more than anyone else's. Governments are elected, yet they may listen most to the powerful. So some places have tried asking ordinary people directly. In 2001, in Andhra Pradesh, a citizens' jury called Prajateerpu, 'the people's verdict', met for several days. Its members were small farmers, most of them women, many from Dalit and Adivasi families. They questioned scientists, officials and company staff about the future of farming, including GM crops. Then they gave their own verdict. People argued afterwards about how the jury was set up and whether the choices it was given were fair."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "A company wants to release a new kind of fish into a village lake to eat mosquito young, but nobody has studied what the fish would do to the lake's other fish. Which question helps most?"
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.3.2",
+   "value": "The first three belong to the way living beings pass on their features. A marsh is a place."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "What do you call a steel tank of bacteria carrying the human gene for insulin?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "A very small factory with a very big job."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "The teacher said, Write the best reason for the other side. A girl wrote, They are wrong. What did the teacher say?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "A Tuesday at the tea stall."
+  }
+ ]
+}

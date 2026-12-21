@@ -1,0 +1,42 @@
+{
+ "unit": "sci.magnets.electromagnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Most people guess that the foil strip will go towards the magnet or away from it. It does neither. Suppose the current runs from left to right along the strip, and the magnet's field points straight up through it. The strip is pushed towards you or away from you. That is the one direction that is neither along the current nor along the field. To find which, hold out your left hand. Point the first finger along the field, from north pole to south pole. Point the second finger along the current, from plus to minus. Stick the thumb out at right angles to both. The thumb shows the push. The English engineer John Ambrose Fleming taught this rule to his students in the late 1800s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "In the muon experiment the Lorentz force bends the muons round a ring about 15 metres wide, while their own tiny magnets turn like tops."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Kristian Birkeland of Norway, from the 1890s to 1913"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Three things set the size of the push. More current means more moving charge to be pushed. A stronger field pushes each bit of charge harder. A longer piece of wire inside the field has more charge in the field at once. Multiply the three, and you have the force in newtons. Take a field of 0.03 teslas, which is roughly what a ferrite ring magnet may give a few millimetres from its face. Take a current of 0.3 amperes and 2 centimetres of foil in the field. The force is 0.03 × 0.3 × 0.02, which is about 0.0002 newtons. That is roughly the weight of one grain of rice. It is tiny, and it is enough to swing a strip of foil that weighs about as much."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Jumping Foil Test with real kitchen foil, a torch bulb and a ferrite magnet: that the jump is clearly visible, which foil width works best, and that the foil-to-wire joints carry the current reliably.",
+    "That a ferrite ring magnet gives roughly 0.03 teslas a few millimetres from its face: not found in a source (reference pages give only 0.35 teslas as the most the material holds). The text now says 'roughly' and 'may'. Needs a field meter or a maker's data sheet.",
+    "Samkhya Karika verse 21, the chariot simile in Milindapanha book 2 chapter 1, and Ørsted's 'The Soul in Nature' of 1850: needs a reader of the text.",
+    "Safe wiring for the Jumping Foil Test: with two bulbs, one on each side of the foil, every bare clip taped and on a card 30 centimetres away, the foil cannot short a cell, and at least one bulb is always in the loop.",
+    "A ferrite magnet 1 centimetre below a 15 centimetre by 4 millimetre foil strip gives a visible sideways swing with two bulbs and two AA cells (2.5 volt bulbs) or three cells (3.8 volt bulbs), at about 0.2 amperes; stacking two magnets about doubles the swing and 2 centimetres away it is much smaller.",
+    "A compass above a wire in a bulb loop swings a few degrees, and five turns round the compass give a bigger swing; reversing the current reverses it."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 21 confirmed, 1 corrected (the muon ring is about 15 metres, or 50 feet, wide), 3 softened (Fleming's rule dated 'the late 1800s', Birkeland 'from the 1890s', the ferrite field 'roughly'), 6 left (four home trials, the ferrite field and the text paraphrases). Recomputed by program: two bulbs in a row with the foil carry about 0.22 amperes on two cells (2.5 volt bulbs) or three cells (3.8 volt bulbs); the wire-field, force and fan-saving figures and all 12 Jump Duel answers (current crossed with field) are right."
+  }
+ ]
+}

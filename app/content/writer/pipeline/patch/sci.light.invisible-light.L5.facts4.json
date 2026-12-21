@@ -1,0 +1,24 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "The Kodaikanal Solar Observatory in Tamil Nadu, about 2,300 metres up, was founded in 1899 and has photographed the Sun since the early 1900s. Its staff use special instruments, and nobody looks at the Sun directly."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial still needed: the Wide Window Test (pin-prick holes vary in size) and the Distance Test (expected about 3, 7 and 10 m for gaps of 1, 2 and 3 mm). The sizes in the model were recomputed by program and match (4.0, 1.3, 0.7 mm; 0.87 mm; 880 m; about 20 arcminutes; about 2 arcseconds).",
+    "Isha Upanishad 15, Zhuangzi chapter 17 and Plato's Republic book 7: paraphrase: needs a reader of the text.",
+    "Mohist pinhole passage and Kanada's tejas: paraphrase, needs a reader of the texts. Anekantavada and the elephant story are given without a text reference. Isha Upanishad 15 and Zhuangzi 17: paraphrase."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 12 confirmed, 1 corrected, 0 softened, 3 left."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tolkappiyam (Marapiyal of the Porulatikaram), Taittiriya Upanishad 2.1 and Tao Te Ching chapter 42: the places match standard editions; the exact wording needs a reader of the text.",
+    "Home trials still needed: the Cold Ruler Line (the fog line usually lies a few centimetres beyond the water and moves when the ruler is pushed deeper; the freezer-plate backup is given); the spin trade (the count usually rises by a third to a half with 1-litre bottles on a swivel chair); the drift trap (the tilt that makes rice slide, usually 20 to 30 degrees); Munnar frost in the early morning of cold months."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 7 confirmed, 0 corrected, 0 softened, 2 left."
+  }
+ ]
+}

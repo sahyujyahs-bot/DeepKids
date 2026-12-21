@@ -1,0 +1,40 @@
+{
+ "unit": "sci.mind.thinking-without-brains.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.0",
+   "value": "In 1972 Robert Macnab and Daniel Koshland mixed Salmonella bacteria, close cousins of E. coli, suddenly into stronger food. The bacteria swam smoothly for a while, as if things were getting better, though the food was now the same everywhere. They were answering a change in time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A swimming E. coli covers about 10 body lengths each second, and some strains cover more. A fast human swimmer covers about one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Slime moulds have been recorded in Kerala, Karnataka and the Northeast. In wet weather you may find yellow or white ones on damp logs and leaf litter in gardens and forests."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set near Meppadi in Wayanad, Kerala. The people and the log are imagined. What is real: slime moulds, some of them yellow, do appear on rotting wood in wet weather, they crawl about a centimetre an hour, they move away from bright light and dry air, and they gather on oat flakes. What it is like to be a slime mould is not known to anyone."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Turned Sprout Test, the box turning and the 3-roots-in-each-box set-up, in a hot and a cold month, and that the roots bend to down within 24 to 48 hours with the bend a few millimetres behind the tip. (2) The Run and Tumble game was simulated by program: a run-and-tumble bacterium reaches the 9 column in about 10 or 11 turns on average, a tumble-only one needs more than ten times as long. (3) The race of the pulses, the roads challenge totals (50, 60 and 70 centimetres) and the Lean Log with mustard seeds still need a home trial. (4) No quiz or worksheet answer rests on a fact in the verify list. Plants, fungi, slime moulds and cells are never called 'it', and no card says what any being feels. Facts confirmed 13 Dec 2026: 10 confirmed, 3 corrected, 2 open."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial needed: that the Turned Sprout Test gives a visible bend within 24 to 48 hours at room temperatures from about 18 to 35 degrees Celsius. It is written on paper and has not been tried at home.",
+    "Home trial needed: that the Lean Log shoots lean within 3 to 4 days. It is written on paper and has not been tried at home."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

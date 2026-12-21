@@ -16,7 +16,7 @@ const { chromium } = require("playwright");
   await p.fill("#obName", "Kid");
   await p.click('[data-age="8"]');
   await p.waitForTimeout(250);
-  await p.click('[data-b="combined"]');
+  await p.click('[data-b="combined"]:visible');
   for (let i = 0; i < 8; i++) {
     await p.evaluate(() => {
       for (let i = 0; i < 12; i++) {
@@ -36,7 +36,6 @@ const { chromium } = require("playwright");
     S.guide = { on: false };
     ui.guide = null;
     document.getElementById("guide")?.remove();
-    S.wk1 = { off: true };
   });
   await p.fill("#fq", "volcano");
   await p.press("#fq", "Enter");
@@ -220,13 +219,8 @@ const { chromium } = require("playwright");
   check(
     "the lesson opens with big think questions, things to try and the full-lesson request",
     await p.evaluate(() => {
-      const t = document.getElementById("sheetBody").textContent;
-      return (
-        document.getElementById("sheet").open &&
-        t.includes("Big think") &&
-        t.includes("Try it now") &&
-        t.includes("Request the full lesson")
-      );
+      const t = document.getElementById("main").textContent;
+      return isPage() && t.includes("Big think") && t.includes("Try it now") && t.includes("Request the full lesson");
     }),
     "",
   );
@@ -272,8 +266,8 @@ const { chromium } = require("playwright");
     "",
   );
   check(
-    "and says DeepKids will send the full lesson within 24 hours",
-    await p.evaluate(() => document.getElementById("sheetBody").textContent.includes("within 24 hours")),
+    "and says DeepKids will send the full lesson within 48 hours",
+    await p.evaluate(() => document.getElementById("main").textContent.includes("within 48 hours")),
     "",
   );
   await p.evaluate(() => document.getElementById("sheet").close());
@@ -317,6 +311,30 @@ const { chromium } = require("playwright");
     ),
     "",
   );
+  console.log(
+    "DBG",
+    await p.evaluate(() =>
+      JSON.stringify({
+        tab,
+        ready: readyCard().slice(0, 80),
+        live: Object.keys(S.live || {}),
+        shared: (SHARED?.ready || []).length,
+        tday: ui.tday,
+        uns: S.unschool,
+        btn: !!document.querySelector("[data-act=fready]"),
+        h1: document.querySelector("#main h1")?.textContent,
+        sheet: ui.sheet?.mode,
+      }),
+    ),
+  );
+  // the lesson page opened earlier is a page now, not a popup over Today: go back to Today to see the ready card
+  await p.evaluate(() => {
+    ui.sheet = null;
+    try {
+      sheet.close();
+    } catch (e) {}
+    render();
+  });
   await p.evaluate(() => document.querySelector('[data-act="fready"]').click());
   await p.waitForTimeout(500);
   check(
@@ -333,6 +351,7 @@ const { chromium } = require("playwright");
   );
   await p.evaluate(() => {
     document.getElementById("fxDlg")?.close?.();
+    ui.sheet = null;
     document.getElementById("sheet").open && document.getElementById("sheet").close();
     render();
   });
@@ -376,10 +395,13 @@ const { chromium } = require("playwright");
   await p.waitForTimeout(400);
   check(
     "Do it now opens the unit",
-    await p.evaluate(() => document.getElementById("sheet").open || !!document.getElementById("fxDlg")?.open),
+    await p.evaluate(
+      () => isPage() || document.getElementById("sheet").open || !!document.getElementById("fxDlg")?.open,
+    ),
     "",
   );
   await p.evaluate(() => {
+    ui.sheet = null;
     document.getElementById("sheet").open && document.getElementById("sheet").close();
     const u =
       topicHits("volcano").find((x) => x.k.startsWith("unit|")) ||

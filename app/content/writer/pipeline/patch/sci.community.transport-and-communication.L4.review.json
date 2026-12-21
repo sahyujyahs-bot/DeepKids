@@ -1,0 +1,240 @@
+{
+ "unit": "sci.community.transport-and-communication.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "When is a knock code a better messenger than a runner?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "Whenever the message is shorter than the runner's walk."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why did the pigeon win the data race?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "She did not need a cable, only a good sense of direction."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "How does the post office know where a letter is going?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "One digit at a time."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why is a barge never stuck in a traffic jam?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "A canal has no queue and no horn."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Why do goods trains never get lost?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "They always stay on track."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why are radio waves good guests?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "They can pass through walls without knocking."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why do satellites make good relay racers?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "They are always passing it on, and they never come down."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why did the telegraph operator need a break?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "It had been a long day, with a lot of short ones in it."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "What does a router read on a packet?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Only the address. What is inside is none of its business."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Send six 2-letter messages, three by the runner and three by the knock code. The sender picks them in secret from this list: GO, HI, IN, NO, UP, ME. Use a different message every time, so that the receiver never meets one twice. The receiver sits with their back turned during the choosing. Start the clock at 'go'. Stop it when the receiver has written the whole message. Write the time and count any wrong letters. Swap jobs after each message."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Now six 6-letter messages: PEEPAL, SCHOOL, TEMPLE, BANYAN, BAZAAR and GARDEN. The sender picks the order in secret, and sends three by the runner and three by the knock code. Never send the same message twice. Time each, count the wrong letters, and swap jobs after each message."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Now six 20-letter messages: MEETMEATTHEBIGBANYAN, BRINGMEAGLASSOFWATER, SENDTHEBALLTOTHEDOOR, COMETOTHEGATEATSEVEN, THERAINSTOPPEDATNOON and PASSTHESALTTOTHEGIRL. The sender picks the order in secret, and sends three by the runner and three by the knock code. Never send the same message twice. Time each, count the wrong letters, and swap jobs after each. If the family is tired, send two by each way and not three."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "These numbers are not real, so the slips do not stand for any real place. The first digit names a big zone, the next two narrow it down to a sorting district and the last three name the post office."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Use a message such as SENDTHEWATER, which has 12 letters and no K. Use the pace of about two knocks a second."
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.0.art",
+   "value": "A carrier sheet with 14 carriers laid on a table beside a pile of 24 job cards."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.title",
+   "value": "14 carriers, one sheet to lay on the table"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Cut out the 24 job cards or copy them by hand. Write the 14 carriers on one sheet of paper. Lay the carrier sheet in the middle and shuffle the jobs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "The great change came when people learned to get motion from heat. Burning coal boils water, and the steam pushes a piston that turns wheels. One early locomotive gave the power of many horses and did not tire. Rails solved the other half of the problem. A hard steel wheel on a hard steel rail hardly sinks in, so it rolls with several times less resistance than a tyre on a road. India's first passenger train ran on 16 April 1853, from Bombay to Thane, a distance of 34 kilometres. A modern Indian goods locomotive gives about 9,000 kilowatts, as much as 12,000 horses, and pulls several thousand tonnes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "He argued that railways helped the English to hold India. They carried grain away to wherever the price was highest, which made famines worse, and they spread plague from town to town. He wrote that good travels at a snail's pace, and so has little to do with railways."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.2.who",
+   "value": "Dadabhai Naoroji in the late 1800s, and later historians of the Indian economy"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The fast ways are not free. A vehicle has to push air aside, and the air pushes back much harder at higher speed. So an aeroplane or a fast car spends far more energy on each kilometre than a slow vehicle of the same weight. The other cost is empty seats. A car with one person in it uses several times as much energy, often five times or more, for each passenger and each kilometre, as a full bus or train. The lightest traveller of all is a person on a bicycle. In 1973 the engineer S. S. Wilson compared many animals and machines. He found that a cyclist uses less energy to move a kilogram one kilometre than any of the others."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.why",
+   "value": "False. A full bus shares its energy among many passengers, and a car with one person carries all of it for that one. The car often uses five times as much or more for each passenger."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "A car with one person in it uses about as much energy for each passenger as a full bus."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In Kongthong, a village in Meghalaya, each person is given a short tune of their own at birth, and people call each other across the hills by humming or whistling it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Seebchunder Nandy, who worked with O'Shaughnessy from the first tests, helped lay hundreds of kilometres of line, using fishing boats to carry cable across a wide river, and became one of the first Indian officers of the telegraph service."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Shriram Bhikaji Velankar, an officer of the postal service and a Sanskrit scholar, designed the PIN code."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "In 1981 Indian engineers put their first communication satellite, called APPLE, on a bullock cart to test its aerial in an open field, away from metal and magnets that would disturb the test."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "On Earth, a radio signal seems to arrive at once. It does not. It travels at the speed of light, which is very great and not endless. A call relayed by a high satellite goes up 36,000 kilometres and down again, which takes about a quarter of a second each way. You can sometimes hear the pause. A signal to the Moon takes about 1.3 seconds. A command to a rover on Mars takes between about 3 and 22 minutes, depending on where the two planets are. So nobody can steer a Mars rover the way one steers a toy car. The rover is given a list of instructions and works through them alone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "The spacecraft Voyager 1, launched in 1977, is so far away that, by late 2026, a radio signal from it takes about a day to reach the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In 2009 a company in South Africa raced a pigeon carrying a memory card against its own internet line over about 80 kilometres, as the company reported. The pigeon's data arrived first."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Some archives are now testing the storage of their most important records as tiny marks inside pieces of glass, which should last far longer than disks."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Patricia Mokhtarian, who has studied this since the 1990s, found that over the long run travel and communication have grown together. A call often leads to a visit, and people who work from home often make other trips. After 2020, travel returned to nearly its old level in many countries."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1800s it seemed plain that news must be carried. A message was a thing, and things move at the speed of horses and ships. Electricity was known mainly as sparks. In 1820 Hans Christian Ørsted in Denmark noticed that a current in a wire moves a compass needle nearby. That meant a current switched on in one place could cause a movement in another. Within twenty years several people had built telegraphs on this idea: Pavel Schilling in Russia, William Cooke and Charles Wheatstone in England, and Samuel Morse and Alfred Vail in the United States, whose code of short and long pulses spread widely. In Calcutta in 1839, William O'Shaughnessy ran current through about 30 kilometres of wire and used the Hooghly river as part of the path. In 1851 he opened a working line, with help from Indian assistants such as Seebchunder Nandy. Many doubted that a signal could cross an ocean. The first Atlantic cable, laid in 1858, failed within weeks. A better one worked in 1866, and Bombay was joined to London in 1870."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "Donne wrote when news of a death came by the sound of a church bell. Today the links are wires and waves, and the point has become easier to see: every person is joined to the rest by things that travel."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": "Three boxes inside each other. A big box for the zone, given by the first digit. A smaller box for the sorting district, narrowed down by the next two. A small box for the post office, given by the last three."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.why",
+   "value": "Each part narrows the area. The first digit names a zone, the next two a sorting district, and the last three the post office."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.pairs.1.1",
+   "value": "narrow it to a sorting district"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A pigeon with a memory card once beat an internet line over a distance of less than 100 kilometres in a race. Why can that happen?"
+  }
+ ]
+}

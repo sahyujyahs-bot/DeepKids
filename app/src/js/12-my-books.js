@@ -18,32 +18,37 @@ function mbSaved() {
   _ubk = null;
   commit();
 }
-function myBooksTab() {
-  const B = S.mine?.books || [],
-    f = ui.mbFiles || [],
-    subj = ui.mbSubj || S.subjects[0] || "sci";
-  const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
-    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go on the Home shelf.</p>
-    <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept="application/pdf,image/*" multiple hidden></label>
-    ${
-      f.length
-        ? `<p class="xs">${f.map((x) => esc(x.name)).join(", ")}</p>
-    <div class="field"><label for="mbTitle">What is it called?</label><input class="inp" id="mbTitle" maxlength="80" value="${esc(ui.mbTitle || f[0].name.replace(/\.[a-z]+$/i, ""))}"></div>
-    <div class="fgrid"><div class="field"><label for="mbSubj">Subject</label><select class="inp" id="mbSubj">${S.subjects
-      .map((s) => `<option value="${s}" ${s === subj ? "selected" : ""}>${SUBJ[s]}</option>`)
-      .join("")}</select></div>
-    <div class="field"><label for="mbLevel">Class</label><select class="inp" id="mbLevel">${[1, 2, 3, 4, 5]
-      .map((l) => `<option value="${l}" ${l === (S.levels?.[subj] || 3) ? "selected" : ""}>Class ${l}</option>`)
-      .join("")}</select></div></div>
-    <button class="btn" data-act="mbmake" ${ui.mbBusy ? "disabled" : ""}>${ui.mbBusy ? esc(ui.mbBusy) : "Read it and match it to lessons"}</button>`
-        : ""
-    }</section>`;
-  const list = B.length
-    ? B.map(
-        (
-          b,
-        ) => `<section class="card ${subjClass(b.subj)}"><div class="sech"><h3 class="fs5">${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · Class ${b.level}</span></div>
+// while a book is being turned into lessons: what is being written, and what comes after it
+function mbProgress(b) {
+  const P = ui.mbPlan;
+  if (P?.id !== b.id) return "";
+  return `<p class="sm note">Writing now: <b>${esc(P.titles[P.at])}</b>. Each lesson takes about a minute. The ones that are ready open above. You can leave this page: it keeps going.</p>${
+    P.titles.length > P.at + 1
+      ? `<p class="xs muted">Next: ${P.titles
+          .slice(P.at + 1)
+          .map(esc)
+          .join(" · ")}</p>`
+      : ""
+  }`;
+}
+// one thing the family added: what can be done with it, what was made, the lessons made from it, and what DeepKids has that matches it
+function mbCard(b) {
+  const o = b.out || {};
+  return `<section class="card ${subjClass(b.subj)}"><div class="sech"><h3 class="fs5">${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · Class ${b.level}</span></div>
       ${b.err ? `<p class="sm note">${esc(b.err)}</p>` : ""}
+      ${
+        b.text
+          ? `<div class="row chips">${["summary", "quiz", "fix", "lessons"]
+              .map(
+                (k) =>
+                  `<button class="chip" data-act="mbdo" data-id="${esc(b.id)}" data-do="${k}" ${ui.mbBusy ? "disabled" : ""}>${(k === "lessons" ? b.lessons?.length : o[k === "fix" ? "fix" : k]) ? "✓ " : ""}${MB_DO[k]}</button>`,
+              )
+              .join("")}</div>`
+          : ""
+      }
+      ${o.summary ? `<div class="note"><b>Summary</b><p class="sm">${esc(o.summary)}</p>${(o.points || []).length ? `<ul class="sm">${o.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}</div>` : ""}
+      ${(o.quiz || []).length ? `<details class="thingl"><summary class="link pointer">Quiz · ${o.quiz.length} questions</summary>${o.quiz.map((x, i) => `<p class="sm"><b>${i + 1}. ${esc(x.q)}</b><br><span class="muted">${esc(x.a)}</span></p>`).join("")}</details>` : ""}
+      ${Array.isArray(o.fix) ? `<div class="note"><b>Mistakes</b>${o.fix.length ? o.fix.map((x) => `<p class="sm">✗ ${esc(x.said)}<br>✓ <b>${esc(x.right)}</b><br><span class="muted">${esc(x.why)}</span></p>`).join("") : `<p class="sm">Nothing wrong found.</p>`}</div>` : ""}
       ${(b.lessons || [])
         .map(
           (u) =>
@@ -54,61 +59,210 @@ function myBooksTab() {
             }</div>`,
         )
         .join("")}
-      <button class="link xs self-start" data-act="mbdel" data-id="${esc(b.id)}">Remove this</button></section>`,
-      ).join("")
+      ${mbProgress(b)}
+      ${thingMatches([b.title, ...(b.topics || [])].join(" "))}
+      <button class="link xs self-start" data-act="mbdel" data-id="${esc(b.id)}">Remove this</button></section>`;
+}
+function myBooksTab() {
+  const B = S.mine?.books || [],
+    f = ui.mbFiles || [],
+    subj = ui.mbSubj || S.subjects[0] || "sci";
+  const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
+    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under HomeShelf.</p>
+    <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept=".pdf,application/pdf,image/*" multiple hidden></label>
+    ${
+      f.length
+        ? `<p class="xs">${f.map((x) => esc(x.name)).join(", ")}</p>
+    <div class="field"><label for="mbTitle">What is it called?</label><input class="inp" id="mbTitle" maxlength="80" value="${esc(ui.mbTitle || f[0].name.replace(/\.[a-z]+$/i, ""))}"></div>
+    <div class="fgrid"><div class="field"><label for="mbSubj">Subject</label><select class="inp" id="mbSubj">${S.subjects
+      .map((s) => `<option value="${s}" ${s === subj ? "selected" : ""}>${SUBJ[s]}</option>`)
+      .join("")}</select></div>
+    <div class="field"><label for="mbLevel">Class</label><select class="inp" id="mbLevel">${[1, 2, 3, 4, 5]
+      .map((l) => `<option value="${l}" ${l === (S.levels?.[subj] || 3) ? "selected" : ""}>Class ${l}</option>`)
+      .join("")}</select></div></div>
+    <div class="field"><label>What would you like to do with it?</label><div class="row chips">${Object.entries(MB_DO)
+      .map(
+        ([k, n]) =>
+          `<button class="chip" aria-pressed="${(ui.mbDo || "keep") === k}" data-act="mbpick" data-do="${k}">${n}</button>`,
+      )
+      .join(
+        "",
+      )}</div><p class="xs muted">Choose nothing and it is only kept. You can do any of these later, from its card. Either way we find the units, streams and more that match it.</p></div>
+    <button class="btn" data-act="mbmake" ${ui.mbBusy ? "disabled" : ""}>${ui.mbBusy ? esc(ui.mbBusy) : "Add it"}</button>`
+        : ""
+    }</section>`;
+  const list = B.length
+    ? B.map(mbCard).join("")
     : `<p class="note">Nothing here yet. Add notes you've written, a study guide or a workbook chapter.</p>`;
   return `<section class="sec">${form}${list}</section>`;
 }
-function onMyBookFiles(files) {
-  ui.mbFiles = [...files].filter((f) => f.type === "application/pdf" || f.type.startsWith("image/"));
-  const big = ui.mbFiles.find((f) => f.type === "application/pdf" && f.size > MB_MAX_PDF);
+// a phone's file picker often gives a PDF with no type, so the name counts too
+const isPdf = (f) => f.type === "application/pdf";
+// some phones' file pickers (Drive, Files) give no type: read it from the file's ending, and say it on the file
+const MB_TYPES = {
+  pdf: "application/pdf",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  png: "image/png",
+  webp: "image/webp",
+  heic: "image/heic",
+  gif: "image/gif",
+};
+const mbTyped = (f) =>
+  f.type ? f : new File([f], f.name, { type: MB_TYPES[f.name.split(".").pop().toLowerCase()] || "" });
+// the phone may close the page while its file picker is open: say so, since the chosen file is then gone
+function pickerLost() {
+  const at = +sessionStorage.getItem("dk-picking");
+  sessionStorage.removeItem("dk-picking");
+  if (at && Date.now() - at < 300000)
+    toast("The phone closed DeepKids while you were choosing the file. Close other apps and try once more.", 9000);
+}
+function onMyBookFiles(input) {
+  if (!input.files.length) return;
+  sessionStorage.removeItem("dk-picking");
+  const files = [...input.files].map(mbTyped);
+  input.value = ""; // choosing the same file again must still count as a change
+  ui.mbFiles = files.filter((f) => isPdf(f) || f.type.startsWith("image/"));
+  if (files.length && !ui.mbFiles.length) toast("DeepKids reads PDFs and photos of pages. Choose one of those.", 6000);
+  const big = ui.mbFiles.find((f) => isPdf(f) && f.size > MB_MAX_PDF);
   if (big) {
     ui.mbFiles = ui.mbFiles.filter((f) => f !== big);
     toast(`${big.name} is over 10 MB. Add one chapter at a time, or compress it first.`, 6000);
   }
   ui.mbTitle = "";
+  if (ui.mbFiles.length) toast(`Added ${ui.mbFiles.map((f) => f.name).join(", ")}`);
   render();
+  // the form is below the button that was tapped: bring it, and the button that starts the reading, into view
+  document.querySelector('[data-act="mbmake"]')?.scrollIntoView({ block: "center" });
 }
-// the AI writes the lesson list first, then each lesson in the lesson-pack format
-async function myBooksMake() {
+// the AI's answer is sometimes not readable (code invalid_json): ask once more before giving up. Any other refusal
+// (plan, consent, credits) is final.
+const mbSoft = (e) => !e?.code || e.code === "invalid_json" || e.code === "unavailable" || e.code === "refused";
+const mbAsk = (prompt, opts) =>
+  SAMPLE.json(prompt, opts).catch((e) => (mbSoft(e) ? SAMPLE.json(prompt, opts) : Promise.reject(e)));
+// What a family can do with what it uploads. Choosing nothing only keeps it: it is always matched to units, streams, lens and
+// more (thingMatches), and any of these can be done later, from its card.
+const MB_DO = { keep: "Just keep it", summary: "Summary", quiz: "Quiz", fix: "Find mistakes", lessons: "Make lessons" };
+const mbWho = (b) =>
+  `a home-schooled child in India, ${S.age || 8} years old, Class ${b.level}, subject ${SUBJ[b.subj]}`;
+const mbSource = (b) => `\n\nThe family's own material, "${b.title}":\n${b.text}`;
+// the AI's reason for stopping, in words for the family
+const mbWhy = (e) =>
+  e?.code === "needs_plan" || e?.code === "not_granted"
+    ? "Reading books uses AI, which is part of DeepKids Plus."
+    : e?.code === "cancelled"
+      ? "You chose not to use AI this time."
+      : `DeepKids couldn't do that just now. Try again. (${e?.code || e?.message || "no answer"})`;
+// add what was chosen: it is saved at once, then read once (the text is kept, so every later job is small and the file is not needed again)
+async function myBooksAdd() {
   const f = ui.mbFiles || [];
   if (!f.length) return;
-  if (!SAMPLE) return toast("🔒 Reading books uses AI, which is part of DeepKids Plus.", 6000);
-  const pdfs = f.filter((x) => x.type === "application/pdf"),
+  const pdfs = f.filter(isPdf),
     images = f.filter((x) => x.type.startsWith("image/")).slice(0, 8);
-  if (pdfs.length && !(await SAMPLE.limits().catch(() => ({})))?.docs)
+  if (SAMPLE && pdfs.length && !(await SAMPLE.limits().catch(() => ({})))?.docs)
     return toast("Reading PDFs works on the DeepKids website. Here, add photos of the pages instead.", 6000);
   const subj = document.getElementById("mbSubj")?.value || S.subjects[0],
     level = +(document.getElementById("mbLevel")?.value || S.levels?.[subj] || 3),
-    title = (document.getElementById("mbTitle")?.value || "").trim() || f[0].name,
-    book = { id: "b" + Date.now().toString(36), title, subj, level, added: today, lessons: [] },
-    opts = {
-      modelTier: "default",
-      cache: false,
-      images,
-      docs: pdfs.slice(0, 2),
-      purpose: "DeepKids AI reads your book and writes lessons from it.",
-    },
-    who = `a home-schooled child in India, ${S.age || 8} years old, Class ${level}, subject ${SUBJ[subj]}`;
+    title = (document.getElementById("mbTitle")?.value || "").trim() || f[0].name.replace(/\.[a-z]+$/i, ""),
+    book = { id: "b" + Date.now().toString(36), title, subj, level, added: today, lessons: [], text: "", topics: [] },
+    todo = ui.mbDo || "keep";
   S.mine = { books: [...(S.mine?.books || []), book] };
-  ui.mbBusy = "Reading the book…";
+  ui.mbFiles = [];
+  ui.mbDo = "keep";
+  if (!SAMPLE) {
+    book.err = "Saved. Reading it uses AI, which is part of DeepKids Plus.";
+    return mbSaved();
+  }
+  ui.mbBusy = "Reading it…";
   render();
   try {
-    const out = await SAMPLE.json(
-      `The attached file is a family's own notes or study material for ${who}. List the lessons it holds: one per subtopic, at most ${MB_MAX_LESSONS}, in its order. Only use what it teaches.
+    const r = await mbAsk(
+      `Read the attached notes or study material. Return JSON only: {"title":"short plain title","topics":["3 to 8 topics it is about, as short words or phrases"],"text":"all of it as plain text in reading order, up to about 3000 words; for photos of pages write what is printed or handwritten; do not add, fix or leave out anything"}`,
+      { modelTier: "quick", cache: false, images, docs: pdfs.slice(0, 2), purpose: "DeepKids AI reads your notes." },
+    );
+    book.text = String(r?.text || "").slice(0, 24000);
+    book.topics = (Array.isArray(r?.topics) ? r.topics : []).map(String).slice(0, 8);
+    if (!book.text.trim()) throw new Error("nothing read");
+    if (!(document.getElementById("mbTitle")?.value || "").trim() && r?.title)
+      book.title = String(r.title).slice(0, 80);
+  } catch (e) {
+    book.err = mbWhy(e);
+  }
+  ui.mbBusy = "";
+  mbSaved();
+  if (book.text && todo !== "keep") await myBooksDo(book.id, todo);
+}
+// summary, quiz, mistakes or lessons from the text kept for a book
+async function myBooksDo(id, kind) {
+  const b = mbBook(id);
+  if (!b?.text || ui.mbBusy) return;
+  if (!SAMPLE) return toast("🔒 This uses AI, which is part of DeepKids Plus.", 6000);
+  const who = mbWho(b),
+    ask = {
+      summary: [
+        `Summarise this for ${who}. Plain words they can follow; keep what matters; add nothing the material does not say. Return JSON only: {"summary":"5 to 8 sentences","points":["the 4 to 6 key points, one short line each"]}`,
+        "quick",
+      ],
+      quiz: [
+        `Write 8 questions with short answers on this material, for ${who}, from easy to harder. Only ask what the material teaches. Return JSON only: {"quiz":[{"q":"question","a":"answer"}]}`,
+        "quick",
+      ],
+      fix: [
+        `Check this material, written by a family, for mistakes: wrong facts, wrong spellings, wrong sums, muddled explanations. Do not nitpick style. Return JSON only: {"fix":[{"said":"what it says","right":"the correct version","why":"one plain sentence"}]} (an empty list if nothing is wrong)`,
+        "default",
+      ],
+    }[kind];
+  ui.mbBusy = {
+    summary: "Writing the summary…",
+    quiz: "Writing the quiz…",
+    fix: "Checking for mistakes…",
+    lessons: "Reading…",
+  }[kind];
+  render();
+  try {
+    if (kind === "lessons") await myBooksLessons(b);
+    else {
+      const r = await mbAsk(ask[0] + mbSource(b), {
+        modelTier: ask[1],
+        cache: false,
+        purpose: "DeepKids AI works on your notes.",
+      });
+      b.out = { ...b.out, ...(r && typeof r === "object" ? r : {}) };
+      b.err = "";
+    }
+  } catch (e) {
+    b.err = mbWhy(e);
+  }
+  ui.mbBusy = "";
+  ui.mbPlan = null;
+  mbSaved();
+}
+// the AI writes the lesson list first, then each lesson in the lesson-pack format
+async function myBooksLessons(book) {
+  const { title, subj, level } = book,
+    who = mbWho(book),
+    opts = { modelTier: "default", cache: false, purpose: "DeepKids AI writes lessons from your notes." };
+  const out = await mbAsk(
+    `The material below is a family's own notes or study material for ${who}. List the lessons it holds: one per subtopic, at most ${MB_MAX_LESSONS}, in its order. Only use what it teaches.
 For each, "with" lists the keys of the lessons below that it belongs with (the same topic), or [] if none fit. Only tag ones that truly fit.
 Lessons planned for this child (key = label):
 ${invContext()}
-Return JSON only: {"lessons":[{"title":"short, plain","pages":"which pages or part","summary":"2 sentences: what the child learns","with":["key"]}]}`,
-      opts,
-    );
-    const L = (out?.lessons || []).slice(0, MB_MAX_LESSONS).filter((x) => x?.title),
-      valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
-    if (!L.length) throw new Error("no lessons");
+Return JSON only: {"lessons":[{"title":"short, plain","pages":"which part","summary":"2 sentences: what the child learns","with":["key"]}]}${mbSource(book)}`,
+    opts,
+  );
+  const L = (out?.lessons || []).slice(0, MB_MAX_LESSONS).filter((x) => x?.title),
+    valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
+  if (!L.length) throw new Error("no lessons");
+  book.lessons = [];
+  try {
     for (let i = 0; i < L.length; i++) {
       ui.mbBusy = `Writing lesson ${i + 1} of ${L.length}…`;
+      ui.mbPlan = { id: book.id, titles: L.map((x) => x.title), at: i };
       render();
-      const p = await SAMPLE.json(mbPackPrompt(L[i], who, title), opts);
+      const p = await mbAsk(mbPackPrompt(L[i], who, title) + mbSource(book), opts).catch((e) => {
+        if (!mbSoft(e)) throw e; // a plan or consent problem stops everything; an unreadable lesson is skipped
+        return null;
+      });
       const pack = mbPack(p, L[i]);
       if (!pack) continue;
       book.lessons.push({
@@ -135,23 +289,17 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which pages or pa
       });
       mbSaved();
     }
-    if (!book.lessons.length) throw new Error("no lessons");
-    toast(`${book.lessons.length} lessons made from ${title}. Add them to the plan, or open one to start.`, 6000);
-    ui.mbFiles = [];
   } catch (e) {
-    book.err =
-      e?.code === "needs_plan" || e?.code === "not_granted"
-        ? "Reading books uses AI, which is part of DeepKids Plus."
-        : e?.code === "cancelled"
-          ? "You chose not to use AI this time."
-          : "DeepKids couldn't read this one. Try a clearer PDF, or fewer pages at a time.";
+    if (!book.lessons.length) throw e;
+    toast(`Made ${book.lessons.length} lessons from ${title}. The rest could not be made.`, 6000);
+    return;
   }
-  ui.mbBusy = "";
-  mbSaved();
-  render();
+  if (!book.lessons.length) throw new Error("no lessons");
+  book.err = "";
+  toast(`${book.lessons.length} lessons made from ${title}. Add them to the plan, or open one to start.`, 6000);
 }
 function mbPackPrompt(l, who, title) {
-  return `From the attached book "${title}", write one lesson for ${who}, on this part only: "${l.title}" (${l.pages || ""}). Use what the book says; explain it plainly for the parent and the child; no poetry.
+  return `From the material below, "${title}", write one lesson for ${who}, on this part only: "${l.title}" (${l.pages || ""}). Use what the book says; explain it plainly for the parent and the child; no poetry.
 Return JSON only, in this shape:
 {"title":"${l.title}","summary":"2-3 sentences","goals":["By the end your child can …" (2 to 4)],
 "words":[["word","plain meaning"]] (5 to 10),
@@ -251,7 +399,14 @@ function myBookRemove(id) {
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
   mbmake(b, e, a, k) {
-    myBooksMake();
+    myBooksAdd();
+  },
+  mbpick(b) {
+    ui.mbDo = b.dataset.do;
+    render();
+  },
+  mbdo(b) {
+    myBooksDo(b.dataset.id, b.dataset.do);
   },
   mbplan(b, e, a, k) {
     myBookPlan(b.dataset.k);

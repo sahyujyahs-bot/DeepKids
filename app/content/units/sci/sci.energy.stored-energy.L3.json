@@ -114,7 +114,8 @@
     "A packet of rice in the kitchen holds stored energy that your body can use after you eat it."
    ],
    "perspectives": [],
-   "art": "Four still things, each with a small dotted glow: a stretched rubber band on fingers, a coconut high on a tree, a water tank on a roof and a packet of rice."
+   "art": "Four still things, each with a small dotted glow: a stretched rubber band on fingers, a coconut high on a tree, a water tank on a roof and a packet of rice.",
+   "tier": "req"
   },
   {
    "concept": "Energy waiting in a shape: stretch, squash, bend and twist",
@@ -128,7 +129,8 @@
     "A mattress squashes when you jump on it, then pushes you back up."
    ],
    "perspectives": [],
-   "art": "A row of four drawings: a bent bow with an arrow, a coiled clock spring, a squashed mattress and a twisted rubber band inside a jar."
+   "art": "A row of four drawings: a bent bow with an arrow, a coiled clock spring, a squashed mattress and a twisted rubber band inside a jar.",
+   "tier": "req"
   },
   {
    "concept": "Energy waiting in height",
@@ -142,7 +144,8 @@
     "A coconut high on a palm tree has much more energy waiting than one on a low branch."
    ],
    "perspectives": [],
-   "art": "A tall flat building with a water tank on its roof, a motor pumping water up, and pipes running down to taps on each floor, with the ground-floor tap flowing hardest."
+   "art": "A tall flat building with a water tank on its roof, a motor pumping water up, and pipes running down to taps on each floor, with the ground-floor tap flowing hardest.",
+   "tier": "rec"
   },
   {
    "concept": "Energy waiting in food and fuel",
@@ -156,7 +159,8 @@
     "A candle burns its wax, and the wax's stored energy comes out as light and heat."
    ],
    "perspectives": [],
-   "art": "A plate with a dosa and a banana on a steel table, a bottle of groundnut oil, and a gas flame, with small labels showing which holds the most energy for its weight."
+   "art": "A plate with a dosa and a banana on a steel table, a bottle of groundnut oil, and a gas flame, with small labels showing which holds the most energy for its weight.",
+   "tier": "rec"
   },
   {
    "concept": "Energy waiting in cells and batteries",
@@ -170,7 +174,8 @@
     "An electric scooter is charged overnight, and the stored energy turns its wheels during the day."
    ],
    "perspectives": [],
-   "art": "A dim torch next to a ticking wall clock, with the same AA cell shown going from the torch into the clock."
+   "art": "A dim torch next to a ticking wall clock, with the same AA cell shown going from the torch into the clock.",
+   "tier": "rec"
   },
   {
    "concept": "A store lets energy come out later, quickly or slowly",
@@ -184,7 +189,8 @@
     "A phone is charged for two hours at night and uses the energy slowly all day."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a grandmother winding a wall clock with a key on a Sunday, and a calendar showing the clock still ticking on Saturday."
+   "art": "Two pictures side by side: a grandmother winding a wall clock with a key on a Sunday, and a calendar showing the clock still ticking on Saturday.",
+   "tier": "req"
   },
   {
    "concept": "No store gives back everything",
@@ -198,7 +204,8 @@
     "A swing slows down unless someone keeps pushing."
    ],
    "perspectives": [],
-   "art": "A roll-back jar's path drawn as a line going back and forth on a floor, each swing shorter, with tiny sound marks and wavy warmth lines."
+   "art": "A roll-back jar's path drawn as a line going back and forth on a floor, each swing shorter, with tiny sound marks and wavy warmth lines.",
+   "tier": "rec"
   },
   {
    "concept": "Stores in living things",
@@ -212,7 +219,8 @@
     "Your muscles store a little sugar, ready for a sudden run."
    ],
    "perspectives": [],
-   "art": "A groundnut split open beside a young groundnut seedling, a camel walking across sand, and a child running, each with a small glowing store drawn in."
+   "art": "A groundnut split open beside a young groundnut seedling, a camel walking across sand, and a child running, each with a small glowing store drawn in.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy, really?",
@@ -237,7 +245,8 @@
      "explanation": "Energy may be what lets things change. Stored energy is a change that can happen but has not happened yet."
     }
    ],
-   "art": "A child holding a stretched rubber band and looking at it closely with a magnifying glass, with a question mark drawn above."
+   "art": "A child holding a stretched rubber band and looking at it closely with a magnifying glass, with a question mark drawn above.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -367,7 +376,7 @@
    "Can you think of something at home that stores energy quickly and lets it out slowly?"
   ],
   "art": [
-   "A wooden pendulum wall clock with a glass door, high on the wall of a hall in a Mysuru flat, the pendulum hanging still.",
+   "A wooden wall clock with a glass door, hung high on the wall of a hall in a Mysuru flat. Behind the glass the brass pendulum hangs straight down, still. A sofa and a window below it.",
    "A grandmother with jasmine in her hair standing on a stool, winding the clock with a T-shaped key, while a boy counts the turns.",
    "The boy lying in bed at night, listening, with a drawing of a coiled steel spring floating above him like a thought."
   ]
@@ -402,19 +411,35 @@
       },
       {
        "f": "A coconut falling from the tree",
-       "b": "Moving. The stored energy of its height is now movement."
+       "b": "Moving. The stored energy of its height is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plate of idli",
-       "b": "Waiting. Store: FOOD AND FUEL. Your body lets the energy out as you digest it."
+       "b": "Waiting. Store: FOOD AND FUEL. Your body lets the energy out as you digest it.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A full gas cylinder in the kitchen",
-       "b": "Waiting. Store: FOOD AND FUEL. Burning the gas lets the energy out."
+       "b": "Waiting. Store: FOOD AND FUEL. Burning the gas lets the energy out.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A blue flame on the gas stove",
-       "b": "Moving. The energy is coming out as heat and light."
+       "b": "Moving. The energy is coming out as heat and light.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wound-up toy car held still in a hand",
@@ -422,15 +447,27 @@
       },
       {
        "f": "A toy car racing across the floor",
-       "b": "Moving. The wound spring's energy is now movement."
+       "b": "Moving. The wound spring's energy is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water tank on the roof",
-       "b": "Waiting. Store: HEIGHT. Opening a tap below lets the energy out."
+       "b": "Waiting. Store: HEIGHT. Opening a tap below lets the energy out.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water rushing out of a tap",
-       "b": "Moving. The energy of the water's height is now movement."
+       "b": "Moving. The energy of the water's height is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An AA cell lying on the table",
@@ -442,7 +479,11 @@
       },
       {
        "f": "A torch shining",
-       "b": "Moving. The cell's energy is coming out as light."
+       "b": "Moving. The cell's energy is coming out as light.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child standing at the top of a slide",
@@ -454,15 +495,27 @@
       },
       {
        "f": "A bow pulled back and held still",
-       "b": "Waiting. Store: SHAPE (bent). Letting go lets the energy out."
+       "b": "Waiting. Store: SHAPE (bent). Letting go lets the energy out.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An arrow flying through the air",
-       "b": "Moving. The bow's energy is now the arrow's movement."
+       "b": "Moving. The bow's energy is now the arrow's movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone on its charger",
-       "b": "Moving. Energy is flowing from the wall into the phone's battery, filling a CELL store."
+       "b": "Moving. Energy is flowing from the wall into the phone's battery, filling a CELL store.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mattress with a child sitting on it",
@@ -470,15 +523,27 @@
       },
       {
        "f": "A groundnut seed",
-       "b": "Waiting. Store: FOOD AND FUEL (oil). The oil feeds the young plant while they grow."
+       "b": "Waiting. Store: FOOD AND FUEL (oil). The oil feeds the young plant while they grow.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan turning",
-       "b": "Moving. Electricity's energy is now movement."
+       "b": "Moving. Electricity's energy is now movement.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle that is not lit",
-       "b": "Waiting. Store: FOOD AND FUEL (wax). Lighting it lets the energy out as heat and light."
+       "b": "Waiting. Store: FOOD AND FUEL (wax). Lighting it lets the energy out as heat and light.",
+       "img": {
+        "src": "media/cards/stored-energy-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A twisted rubber band inside a roll-back jar",
@@ -845,7 +910,8 @@
      "art": "The jar rolling back by itself along the floor towards a chalk start line, with a tailor's tape laid beside its path.",
      "caption": "4. Let go. Measure how far it rolls back."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Roll-Back Jar: do more turns make it roll back further?\": round plastic jar with a lid, rubber bands, small weight: a small padlock, piece of thread about 15 cm long, two halves of a used matchstick or a toothpick, cello tape and a strip of coloured tape or a marker, nail or the point of a pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1013,7 +1079,8 @@
      "art": "A wall clock with its second hand moving, and a phone beside it showing the same time.",
      "caption": "3. Watch the second hand. Check it again the next day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tired Cell: is a cell that dims a torch really empty?\": one or two AA cells that have made a torch or a toy go dim. Keep them in a box when they start, one fresh AA cell, torch or a toy that takes AA cells, wall clock or a table clock that runs on one AA cell, phone or another clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1093,7 +1160,8 @@
      "art": "A hand-drawn table with four columns labelled height, shape, food and fuel, and cells, with small drawings in each.",
      "caption": "2. Sort your finds into four kinds of store."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Energy Waiting: a home hunt\": sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1184,7 +1252,8 @@
      "art": "The card springing open and leaping into the air above a floor, with movement lines.",
      "caption": "3. Let go and watch it jump."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pop-Up Jumper\": thin card from an empty cereal or tea box, rubber band, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1256,7 +1325,8 @@
      "art": "A close-up of the nutrition table on the back of a packet with the line 'Energy (kcal) per 100 g' circled in pencil.",
      "caption": "2. Find the energy number per 100 grams."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Energy on the Packet: which food stores the most?\": 4, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1357,7 +1427,8 @@
      "art": "The bottle full of water standing on an upturned steel bowl in a bucket, with three jets of water curving out, the lowest one squirting hardest.",
      "caption": "2. Pull off the tape and watch the three jets."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Holes in a Bottle: why the tank is on the roof\": empty 1 or 2 litre plastic bottle, nail or a thick needle, cello tape, bucket or a large tray, upturned steel bowl or a brick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1429,7 +1500,8 @@
      "art": "The button spinning fast in a blur between two hands pulling the string apart, the string twisted on both sides.",
      "caption": "2. Twist, pull, and let your hands come in."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Twirling Button\": big button with two or four holes, strong thread or thin string. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1531,7 +1603,8 @@
      "art": "A hand-drawn line graph that falls during each day and jumps up each night, with small phone and plug drawings at the jumps.",
      "caption": "2. On day 5, draw the line graph of the week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Battery Diary: five days of watching a phone's store\": family phone that shows the battery level as a number, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1615,7 +1688,8 @@
      "art": "A child measuring a jar's roll-back with a tailor's tape along a floor, with a notebook of results beside them.",
      "caption": "2. Change one thing, test 3 times, measure."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Comeback Champion\": roll-back jar from the experiment, extra rubber bands, different weights: a padlock, wider and a narrower jar, tailor's tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1697,7 +1771,8 @@
      "art": "A child at the bottom of the door watching the marble roll along the last channel, holding a phone stopwatch.",
      "caption": "2. Let the marble go and time it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slowest Marble\": marble, cardboard tubes from kitchen rolls or toilet rolls, strips of thick card folded into channels, masking tape, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

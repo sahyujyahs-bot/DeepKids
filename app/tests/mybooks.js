@@ -65,27 +65,76 @@ const PNG = Buffer.from(
         { q: "Where is the new plant?", a: "Inside the seed." },
       ],
     });
+    // a stand-in for each job the AI is asked to do, told apart by what the prompt asks
+    let lessonNo = 0;
     SAMPLE = {
-      json: async () =>
-        calls++ === 0
-          ? {
-              lessons: [
-                { title: "Seeds", pages: "1-2" },
-                { title: "Roots", pages: "3-4" },
-              ],
-            }
-          : lesson(calls === 2 ? "Seeds" : "Roots"),
+      json: async (prompt) => {
+        if (prompt.startsWith("Read the attached"))
+          return { title: "Plants", topics: ["seeds", "roots"], text: "Seeds grow into plants. Roots drink water." };
+        if (prompt.includes("List the lessons"))
+          return {
+            lessons: [
+              { title: "Seeds", pages: "1-2" },
+              { title: "Roots", pages: "3-4" },
+            ],
+          };
+        if (prompt.startsWith("Summarise")) return { summary: "Seeds grow into plants.", points: ["Seeds need water"] };
+        if (prompt.startsWith("Write 8 questions")) return { quiz: [{ q: "What do roots drink?", a: "Water" }] };
+        if (prompt.startsWith("Check this material"))
+          return { fix: [{ said: "Roots eat sun", right: "Roots drink water", why: "Leaves use sun." }] };
+        return lesson(++lessonNo === 1 ? "Seeds" : "Roots");
+      },
       limits: async () => ({ images: true }),
+    };
+    // the AI's first answer is sometimes unreadable: the app asks once more
+    const real = SAMPLE.json;
+    let unreadable = true;
+    SAMPLE.json = async (...a) => {
+      if (unreadable) {
+        unreadable = false;
+        throw Object.assign(new Error("No JSON in the answer"), { code: "invalid_json" });
+      }
+      return real(...a);
     };
     tab = "library";
     ui.lt = "mine";
     render();
   });
+  // on a phone the picker takes the page away, and the page draws again as it comes back, before the choice is reported
+  const [chooser] = await Promise.all([p.waitForEvent("filechooser"), p.click("label:has(#mbFile)")]);
+  await p.evaluate(() => document.dispatchEvent(new Event("visibilitychange")));
+  await chooser.setFiles({ name: "back.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4\n%%EOF") });
+  await p.waitForTimeout(300);
+  out.push("file kept when the page is drawn as the picker closes: " + (await p.evaluate(() => ui.mbFiles?.[0]?.name)));
+  // after choosing a file, the button that reads it is on screen, not under the bottom bar
+  await p.setInputFiles("#mbFile", {
+    name: "notes.pdf",
+    mimeType: "application/pdf",
+    buffer: Buffer.from("%PDF-1.4\n%%EOF"),
+  });
+  await p.waitForTimeout(300);
+  const seen = await p.evaluate(() => {
+    const r = document.querySelector('[data-act="mbmake"]').getBoundingClientRect();
+    return r.top > 0 && r.bottom < innerHeight - 90;
+  });
+  out.push("read button on screen after choosing a file: " + seen);
+  // a phone's file picker often gives a PDF with no type: it is still a PDF, and a file we cannot use is said so
+  const pick = await p.evaluate(() => {
+    const pick = (...f) => onMyBookFiles({ files: f, value: "x" });
+    pick(new File(["%PDF-1.4"], "notes.pdf", { type: "" }));
+    const pdf = (ui.mbFiles || []).map((f) => f.name + ":" + f.type);
+    pick(new File(["x"], "page.JPG", { type: "" }));
+    pdf.push(...ui.mbFiles.map((f) => f.name + ":" + f.type));
+    pick(new File(["x"], "notes.docx", { type: "" }));
+    return [pdf.join(), (ui.mbFiles || []).length, document.querySelector(".toast")?.innerText || ""];
+  });
+  out.push("pdf without a type: " + JSON.stringify(pick));
   await p.setInputFiles("#mbFile", { name: "plants.png", mimeType: "image/png", buffer: PNG });
   await p.waitForTimeout(200);
   await p.selectOption("#mbSubj", "sci");
+  await p.click('[data-act="mbpick"][data-do="lessons"]');
   await p.click('[data-act="mbmake"]');
-  await p.waitForTimeout(800);
+  await p.waitForTimeout(1200);
   const r = await p.evaluate(() => {
     const L = myBookItems();
     return {
@@ -99,6 +148,26 @@ const PNG = Buffer.from(
     };
   });
   out.push(JSON.stringify(r));
+  // later, from the card: a summary, a quiz and a check for mistakes; the matches are listed
+  for (const k of ["summary", "quiz", "fix"]) {
+    await p.click(`[data-act="mbdo"][data-do="${k}"]`);
+    await p.waitForTimeout(400);
+  }
+  out.push(
+    "card: " +
+      (await p.evaluate(() => {
+        const x = document.getElementById("main").innerText;
+        return JSON.stringify({
+          summary: x.includes("Seeds grow into plants."),
+          quiz: document.getElementById("main").textContent.includes("What do roots drink?"),
+          fix: x.includes("Roots drink water"),
+          matches: [...document.querySelectorAll(".thingl summary")].some((s) =>
+            s.innerText.includes("What we have on it"),
+          ),
+          kept: mbBook(S.mine.books[0].id).text.length > 10,
+        });
+      })),
+  );
   await p.click('[data-act="chapter"][data-k^="mine|"]');
   await p.waitForTimeout(500);
   out.push(
@@ -107,7 +176,8 @@ const PNG = Buffer.from(
         () => sheet.open && document.getElementById("sheetBody").innerText.slice(0, 120).replace(/\s+/g, " "),
       )),
   );
-  await p.evaluate(() => sheet.close());
+  await p.evaluate(() => goBack());
+  await p.waitForTimeout(300);
   await p.click('[data-act="mbplan"]');
   await p.waitForTimeout(300);
   out.push(

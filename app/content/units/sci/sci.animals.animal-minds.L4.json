@@ -68,13 +68,13 @@
    "term": "Cache",
    "meaning": "A hiding place where an animal stores food for later. As a verb, to cache means to hide food this way.",
    "example": "A jay hides acorns in the ground.",
-   "art": "A jay burying an acorn in soft soil."
+   "art": "A jay burying an acorn in soft soil with her beak, a small hole and a few more acorns already buried in a row. A few oak leaves on the ground. Label: 'cache'."
   },
   {
    "term": "Control",
    "meaning": "The part of a test that stays the same, so you can see whether the one thing you changed made the difference.",
    "example": "Testing the same beans with and without a cloth cover.",
-   "art": "Two identical setups side by side, one with a cloth cover and one without."
+   "art": "Two identical setups side by side, each with a bowl of beans on a table. Left has a cloth cover over the bowl, right has none. Labels: 'with cover', 'without cover (control)'. Same size and the same table."
   },
   {
    "term": "Simplest explanation",
@@ -107,7 +107,8 @@
    ],
    "art": "A chick, a fish, a bee and a baby, each beside a small group and a large group, with an arrow towards the larger one.",
    "perspectives": [],
-   "definition": "Number sense is a quick feeling for how many things there are, or which group has more, without counting and without number words."
+   "definition": "Number sense is a quick feeling for how many things there are, or which group has more, without counting and without number words.",
+   "tier": "req"
   },
   {
    "concept": "Subitising: small numbers at a glance",
@@ -120,7 +121,8 @@
    ],
    "art": "A die with six dots in two rows, a ring drawn around each row of three.",
    "perspectives": [],
-   "definition": "Subitising means knowing a small number of things at one glance without counting. People can usually do it for about one to four things."
+   "definition": "Subitising means knowing a small number of things at one glance without counting. People can usually do it for about one to four things.",
+   "tier": "req"
   },
   {
    "concept": "The ratio effect: why 8 and 9 are hard to tell apart",
@@ -133,7 +135,8 @@
    ],
    "art": "Two pairs of dot cards, one pair of 4 and 8 labelled easy, one pair of 8 and 9 labelled hard.",
    "perspectives": [],
-   "definition": "The ratio effect means that two groups are easier to tell apart when one is many times bigger, and harder when they are close. It depends on the ratio, not on the difference."
+   "definition": "The ratio effect means that two groups are easier to tell apart when one is many times bigger, and harder when they are close. It depends on the ratio, not on the difference.",
+   "tier": "req"
   },
   {
    "concept": "Counting is more than a number sense",
@@ -146,7 +149,8 @@
    ],
    "art": "A grey parrot looking at a tray of four keys, with a woman writing in a notebook beside him.",
    "perspectives": [],
-   "definition": "Counting means giving one number to each thing, in a fixed order, and knowing the last number tells how many. Number sense does not need any of these steps."
+   "definition": "Counting means giving one number to each thing, in a fixed order, and knowing the last number tells how many. Number sense does not need any of these steps.",
+   "tier": "req"
   },
   {
    "concept": "Bees and numbers: landmarks, none and adding",
@@ -167,7 +171,8 @@
      "who": "Cautious scientists, following Lloyd Morgan's rule",
      "explanation": "Some of the bee results could be explained by a simpler habit, such as 'pick the card that looks emptier'. They ask for more tests that remove every simple trick before calling it adding."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Desert ants count their steps",
@@ -180,7 +185,8 @@
    ],
    "art": "A desert ant on thin stilts walking past a small nest hole in the sand, with a second ant on short stumps stopping before the nest hole.",
    "perspectives": [],
-   "definition": "A desert ant keeps track of how far she has walked from her nest by keeping count of her steps. It works like a pedometer, a step counter, in her nervous system."
+   "definition": "A desert ant keeps track of how far she has walked from her nest by keeping count of her steps. It works like a pedometer, a step counter, in her nervous system.",
+   "tier": "rec"
   },
   {
    "concept": "Waiting for more: self-control in people and other animals",
@@ -193,7 +199,8 @@
    ],
    "art": "A cuttlefish at the front of a tank with a plain piece of prawn in front and a shrimp behind a clear gate, and a timer drawn above.",
    "perspectives": [],
-   "definition": "Self-control, also called delay of gratification, is turning down a small reward now to get a bigger one later."
+   "definition": "Self-control, also called delay of gratification, is turning down a small reward now to get a bigger one later.",
+   "tier": "rec"
   },
   {
    "concept": "Do animals plan for tomorrow?",
@@ -214,7 +221,8 @@
      "who": "Thomas Suddendorf and Michael Corballis",
      "explanation": "Picturing a distant future is a special human ability. Birds may be following learned rules or inborn habits. To say that birds plan, we would need results that no simple rule can explain."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Small brains, big numbers",
@@ -235,7 +243,8 @@
      "who": "Cautious scientists",
      "explanation": "A model that works is not proof that a real bee does the same. Real brains have many more parts that could be involved."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Number words are a tool people added",
@@ -256,7 +265,8 @@
      "who": "Some other researchers",
      "explanation": "Other things also matter, such as practice, schooling and memory. These researchers say number words are one part of a bigger story."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Too much or too little: reading animal minds fairly",
@@ -269,7 +279,8 @@
    ],
    "art": "A scientist with a clipboard behind a one-way screen while a crow chooses between two cups, and a second scientist unaware of which cup holds the food.",
    "perspectives": [],
-   "definition": "Reading an animal's mind fairly means asking two questions: have I given the animal thoughts the evidence does not show, and have I denied thoughts the evidence does show?"
+   "definition": "Reading an animal's mind fairly means asking two questions: have I given the animal thoughts the evidence does not show, and have I denied thoughts the evidence does show?",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -825,7 +836,8 @@
      "parent": "Typically, children are right on 2, 3 and 4 dots, and begin to guess at 5, 6 or 7, but your child may differ, and that is a real result. The grouped six and eight are usually easier than the scattered ones. With only two tries per card, one slip can be luck, so look for the row where mistakes keep happening. Knowing a small number at a glance is called subitising. With grouped dots, your child uses it twice: for the dots in each group, and for the number of groups. Say the word after your child has said what they saw.",
      "think": "A chick only a few days old goes to the bigger of two groups of balls. What does that tell you about number words?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dot Flash: how many can you know at a glance?\": 11 white cards cut from thick paper, black marker, plain sheet of paper, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -967,7 +979,8 @@
      ],
      "parent": "Typically, children do very well on 6 and 12, well on 12 and 18, and are guessing more on 24 and 30, but exact scores vary. This is called the ratio effect. A pair like 6 and 12 has a ratio of 1 to 2. A pair like 24 and 30 has a ratio of 4 to 5. A ratio close to 1 is harder. If every pair is easy for your child, flash for half a second, or use pairs such as 24 and 27. Tell your child about one caution: the bigger pile also looks more crowded, and that is a clue. Real scientists control for this by changing the size of the objects. You can try it by using bigger beans in the smaller pile."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Pile Is Bigger? The ratio test\": 90 dried chickpeas or rajma beans, 5 small katoris or cups, 5 flat plates or thalis of the same size, clean dishtowel or cloth, coin, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1122,7 +1135,8 @@
      ],
      "parent": "Many children wait longest when the treat is hidden and they are busy. Some wait longest when they look at it. Both are fine. The last question links to a 2013 study by Celeste Kidd and her team: children waited much less when an adult had broken a promise to them first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Waiting Test: what helps you wait for more?\": 9 raisins, 2 small plates, timer, drawing puzzle or a colouring page, 3 slips of paper, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1237,7 +1251,8 @@
      ],
      "parent": "Scientists disagree about this. Some see insight, a mind working out the answer. Others see trial and error, or an inborn habit. Heinrich saw some ravens solve the puzzle quickly and took this as insight. Other scientists say the ravens may have learned it step by step, so the question is still open."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"String Puzzle: look first or try first?\": 2 strings or ribbons in different colours, small toy or an empty matchbox, heavy book, table or a long tray, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1339,7 +1354,8 @@
      ],
      "parent": "The control shows how far off normal steps already are, so you can see that the misses with giant and tiny steps are bigger than chance. In 2006, Matthias Wittlinger, Rüdiger Wehner and Harald Wolf glued pig bristles to some desert ants' legs as stilts, and cut others shorter as stumps. Ants on stilts overshot the nest and ants on stumps stopped short. The ants counted their steps, but they could not tell that each step was now longer or shorter. A real ant also looks at the sun, so your result is a model of the idea, not the same test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stilt Steps: be a desert ant\": masking tape or chalk, long room, tape measure, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1423,7 +1439,8 @@
       "why": "If the person who knows the answer cannot be seen, the dog cannot read small signs from them. A helper who does not know the answer, and a screen, remove that clue. Then the dog's answer is more likely to come from number."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fair or Fishy? Check an animal genius claim\": pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1531,7 +1548,8 @@
      ],
      "parent": "Five tries is very few. Scientists use many more. The bigger pile also looks bigger and smells stronger, so this cannot prove number sense. Treat it as a first look."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crow's Choice: which pile does she pick? (if a bird visits)\": 2 small plates or lids of the same size, unsalted puffed rice, pencil and paper, coin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [],
@@ -1642,7 +1660,8 @@
     "Ask a helper who does not know the answer to set up each try.",
     "Use the same test for a street dog or a pigeon."
    ],
-   "your_turn": "Invent a number test for an animal you often see, such as a crow, a squirrel, a street dog or a pet. Write how you would control size, smell and position, and how many tries you need."
+   "your_turn": "Invent a number test for an animal you often see, such as a crow, a squirrel, a street dog or a pet. Write how you would control size, smell and position, and how many tries you need.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Design a Number Test for a Crow\": paper and a pencil, few small pieces of puffed rice or bread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

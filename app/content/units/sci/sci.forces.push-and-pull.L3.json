@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "A kitchen scene full of arrows: a hand pulling the fridge door, a thumb pushing a switch, fingers twisting a tap.",
-   "context": "This card explains the main idea of the whole unit: what a force is."
+   "context": "This card explains the main idea of the whole unit: what a force is.",
+   "tier": "req"
   },
   {
    "concept": "What forces do to moving things",
@@ -184,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A cricket ball's journey in four small panels, each with an arrow: bowled, hit, slowing on the grass, caught.",
-   "context": "This card follows one cricket ball to show the five jobs a force can do to a moving thing."
+   "context": "This card follows one cricket ball to show the five jobs a force can do to a moving thing.",
+   "tier": "req"
   },
   {
    "concept": "Every force points somewhere",
@@ -198,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A swing seen from the side twice: a hand pushing from behind with a forward arrow, then a hand pushing from the front with a backward arrow.",
-   "context": "This card shows that a force is not just strong or weak. It always points one way, and the way matters."
+   "context": "This card shows that a force is not just strong or weak. It always points one way, and the way matters.",
+   "tier": "req"
   },
   {
    "concept": "Drawing forces as arrows",
@@ -212,7 +215,8 @@
    ],
    "perspectives": [],
    "art": "A box with three arrows of different lengths pushing it, each labelled, and a small key: longer arrow, bigger force.",
-   "context": "This card teaches the three rules for drawing a force as an arrow. Arrows appear all through this lesson."
+   "context": "This card teaches the three rules for drawing a force as an arrow. Arrows appear all through this lesson.",
+   "tier": "rec"
   },
   {
    "concept": "Adding forces: when do they balance?",
@@ -226,7 +230,8 @@
    ],
    "perspectives": [],
    "art": "Two tug of war pictures: arrows of equal length and a still rope, then one long and one short arrow and the rope sliding.",
-   "context": "In a tug of war, two teams pull a rope in opposite directions. This card shows how to add up pulls with arrows to say which way the rope will go."
+   "context": "In a tug of war, two teams pull a rope in opposite directions. This card shows how to add up pulls with arrows to say which way the rope will go.",
+   "tier": "req"
   },
   {
    "concept": "Every push gets a push back",
@@ -240,7 +245,8 @@
    ],
    "perspectives": [],
    "art": "A child on a skateboard pushing a wall, two equal arrows: one on the wall pointing at it, one on the child pointing back.",
-   "context": "When you push something, does it push you? This card explains one of the most important rules in physics: forces come in pairs."
+   "context": "When you push something, does it push you? This card explains one of the most important rules in physics: forces come in pairs.",
+   "tier": "req"
   },
   {
    "concept": "Pushes and pulls from far away",
@@ -254,7 +260,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a magnet pulling a clip through paper, a balloon lifting bits of paper, and the Earth pulling the Moon with a faint dotted arrow.",
-   "context": "Can you push or pull something without touching it? This card is about forces that work across a gap."
+   "context": "Can you push or pull something without touching it? This card is about forces that work across a gap.",
+   "tier": "rec"
   },
   {
    "concept": "Some things can only pull: ropes and muscles",
@@ -268,7 +275,8 @@
    ],
    "perspectives": [],
    "art": "An arm in two positions, front muscle bunched and pulling when bent, back muscle bunched and pulling when straight.",
-   "context": "Can a rope push? Can your muscles? This card is about things that can only pull, and how the body works around that."
+   "context": "Can a rope push? Can your muscles? This card is about things that can only pull, and how the body works around that.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and nature push and pull too",
@@ -282,7 +290,8 @@
    ],
    "perspectives": [],
    "art": "A peepal sapling splitting an old brick wall, with arrows showing the roots pushing outwards.",
-   "context": "Do only people and animals push and pull? This card shows that plants, water, wind and even whole continents do too."
+   "context": "Do only people and animals push and pull? This card shows that plants, water, wind and even whole continents do too.",
+   "tier": "opt"
   },
   {
    "concept": "Do things ever really touch?",
@@ -307,7 +316,8 @@
     }
    ],
    "art": "A four-step zoom: a palm on a wall, skin meeting plaster, two atoms, two electron clouds pushing apart labelled 'electric push'.",
-   "context": "This card zooms right down to atoms to ask a strange question: when you press on a wall, are you really touching it?"
+   "context": "This card zooms right down to atoms to ask a strange question: when you press on a wall, are you really touching it?",
+   "tier": "opt"
   },
   {
    "concept": "You pull the Earth too",
@@ -320,7 +330,8 @@
    ],
    "perspectives": [],
    "art": "A child mid-jump above a giant Earth, a long arrow from the Earth pulling the child down and an equal arrow from the child pulling the Earth up.",
-   "context": "Gravity pulls you down to the Earth. This card is about the surprising other half of that pull."
+   "context": "Gravity pulls you down to the Earth. This card is about the surprising other half of that pull.",
+   "tier": "rec"
   },
   {
    "concept": "Light can push",
@@ -333,7 +344,8 @@
    ],
    "perspectives": [],
    "art": "A comet passing the Sun, its tail always pointing away from the Sun, with small arrows of sunlight pushing it.",
-   "context": "Can light push things? This card is about the gentlest push there is. It pushes comet tails away from the Sun, and it can move a spacecraft that has a sail."
+   "context": "Can light push things? This card is about the gentlest push there is. It pushes comet tails away from the Sun, and it can move a spacecraft that has a sail.",
+   "tier": "opt"
   },
   {
    "concept": "Why does a thrown ball keep going?",
@@ -362,8 +374,9 @@
      "explanation": "Nothing gets used up. A moving thing simply keeps moving until a force, like friction or air, slows it. This is Newton's first law. It is the accepted answer today."
     }
    ],
-   "art": "A timeline of four thinkers watching the same arrow fly from a bow, each with a speech bubble.",
-   "context": "When you throw a ball, nothing pushes it after it leaves your hand. This card tells how thinkers across the world tried to explain why it keeps going."
+   "art": "A timeline of four thinkers in turn, each shown watching an arrow fly from a bow, each with a speech bubble. The arrow arcs through the same spot in every picture. Labels: four names left to right.",
+   "context": "When you throw a ball, nothing pushes it after it leaves your hand. This card tells how thinkers across the world tried to explain why it keeps going.",
+   "tier": "opt"
   },
   {
    "concept": "What is a force, really?",
@@ -392,7 +405,8 @@
     }
    ],
    "art": "Two magnets pushing apart, with four thought bubbles above them showing an arrow, a question mark, a bent sheet of space, and tiny particles flying between.",
-   "context": "This card is about a question that science has not settled. Scientists can measure every push and pull, but they still argue about what a force really is."
+   "context": "This card is about a question that science has not settled. Scientists can measure every push and pull, but they still argue about what a force really is.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1801,7 +1815,8 @@
     ],
     "note": "These numbers are made up, to show what results can look like. Your numbers will be different."
    },
-   "problem": "A wall never seems to move when you push it. But every force has a partner force. You will sit on a towel on a smooth floor and push a wall with your feet. Then you will see what happens to you."
+   "problem": "A wall never seems to move when you push it. But every force has a partner force. You will sit on a towel on a smooth floor and push a wall with your feet. Then you will see what happens to you.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Push the Wall: does the wall push back?\": old towel or a flattened cardboard box, smooth floor next, measuring tape, two pieces of chalk or sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1983,7 +1998,8 @@
     ],
     "note": "These numbers are made up, to show what results can look like. Your numbers will be different."
    },
-   "problem": "A rocket moves by pushing something out backwards. A balloon can do the same. You will tape a balloon under a straw on a string and let the air out. Then you will see which way the balloon goes and how far."
+   "problem": "A rocket moves by pushing something out backwards. A balloon can do the same. You will tape a balloon under a straw on a string and let the air out. Then you will see which way the balloon goes and how far.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Balloon Rocket\": balloon, smooth string, drinking straw, sticky tape, two chairs, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2147,7 +2163,8 @@
      ]
     ]
    },
-   "problem": "A force has a size and a direction. You will blow a ping-pong ball from different sides with straws. You will find out how the direction of a push decides where the ball goes, and what happens when two pushes meet."
+   "problem": "A force has a size and a direction. You will blow a ping-pong ball from different sides with straws. You will find out how the direction of a push decides where the ball goes, and what happens when two pushes meet.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Blow the Ball: does direction matter?\": ping-pong ball, two drinking straws, large flat tray, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2233,7 +2250,8 @@
     }
    ],
    "context": "This is a hunt for forces at home. It starts with a mystery bag of everyday things, and ends with a list of pushes and pulls from every room. You will find out whether your home has more pushes or more pulls.",
-   "problem": "Every push and every pull is a force. You will pull things out of a mystery bag and use them, and then hunt around your home for 12 more pushes and pulls."
+   "problem": "Every push and every pull is a force. You will pull things out of a mystery bag and use them, and then hunt around your home for 12 more pushes and pulls.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Push and Pull Hunt, and the Mystery Bag\": cloth bag with 8, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2342,7 +2360,8 @@
     }
    ],
    "context": "This is a gentle tug of war between a child and a grown-up. You will find out what helps you win, besides pulling harder. Afterwards, you show the forces with arrows, including the push of the ground.",
-   "problem": "In a tug of war, the rope pulls both teams equally hard. So what decides who wins? You will play a gentle tug of war with a grown-up, and then draw it with arrows."
+   "problem": "In a tug of war, the rope pulls both teams equally hard. So what decides who wins? You will play a gentle tug of war with a grown-up, and then draw it with arrows.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Gentle Tug of War, with arrows\": thick soft rope, ribbon or cloth strip, floor that does not slip, strip of tape or a stick, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2448,7 +2467,8 @@
     }
    ],
    "context": "This activity uses a ruler laid across two tins like a bridge. It shows that a table pushes up on things resting on it, even though nothing seems to move.",
-   "problem": "A book lying on a table does not move, so it seems that no force acts on it. You will lay a ruler across two tins and put a book on it, and watch the ruler bend. The bend shows a push that you cannot normally see."
+   "problem": "A book lying on a table does not move, so it seems that no force acts on it. You will lay a ruler across two tins and put a book on it, and watch the ruler bend. The bend shows a push that you cannot normally see.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bending Ruler: forces when nothing moves\": thin plastic ruler, two tins or two piles of books of the same height, small book or a steel tiffin box, sponge, cushion. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2608,7 +2628,8 @@
     ],
     "note": "These results are made up. Your results will depend on your magnet."
    },
-   "problem": "Some forces pull without touching. You will test three of them: a magnet, a rubbed balloon and the Earth's gravity."
+   "problem": "Some forces pull without touching. You will test three of them: a magnet, a rubbed balloon and the Earth's gravity.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Forces From Far Away\": bar magnet, few steel paper clips, sheet of paper, balloon, small torn bits of tissue paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2703,7 +2724,8 @@
     }
    ],
    "context": "In this activity, you feel your arm muscles pull, then build a cardboard arm with two strings for muscles. It shows that muscles can only pull.",
-   "problem": "A muscle can only pull, and can never push. You will feel your own arm muscles pull, and then build a cardboard arm with two strings for muscles."
+   "problem": "A muscle can only pull, and can never push. You will feel your own arm muscles pull, and then build a cardboard arm with two strings for muscles.",
+   "art": "Two strips of thick cardboard, a paper fastener, two pieces of string or two rubber bands, and sticky tape. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "a6",
@@ -2786,7 +2808,8 @@
     }
    ],
    "context": "This activity uses dance and partner yoga to feel pushes, pulls and balance with your whole body.",
-   "problem": "When two forces are equal and point opposite ways, they balance and nothing moves. You will feel balanced pushes and pulls in your own body, using dance and partner poses."
+   "problem": "When two forces are equal and point opposite ways, they balance and nothing moves. You will feel balanced pushes and pulls in your own body, using dance and partner poses.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Push and Pull Dance and Partner Yoga\": open floor space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2859,7 +2882,8 @@
     }
    ],
    "context": "This activity is a day of force spotting. You find pushes and pulls around you and draw each one as an arrow.",
-   "problem": "Every force can be drawn as an arrow. You will spot six pushes and pulls around you and draw each one as an arrow."
+   "problem": "Every force can be drawn as an arrow. You will spot six pushes and pulls around you and draw each one as an arrow.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Arrow Spotting: six forces drawn as arrows\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3008,7 +3032,8 @@
     }
    ],
    "context": "In this 2-day project, you build a small car from card, bottle caps and skewers. A balloon on top pushes air backwards, and the air pushes the car forwards.",
-   "problem": "A balloon rocket pushes air backwards, and the air pushes the rocket forwards. You will use the same idea to build a small car from card, bottle caps and skewers, with a balloon on top. Then you will improve it."
+   "problem": "A balloon rocket pushes air backwards, and the air pushes the rocket forwards. You will use the same idea to build a small car from card, bottle caps and skewers, with a balloon on top. Then you will improve it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Balloon-Powered Car\": small cardboard box or a piece of stiff card, 4 bottle caps, 2 wooden skewers, 3 drinking straws, balloon, sticky tape and a rubber band, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3100,7 +3125,8 @@
      "parent": "It is a touching force. Moving air is made of tiny molecules, and they hit the ball. You cannot see them, but they do touch it."
     }
    ],
-   "context": "This is a design challenge. You must move a ping-pong ball across a table into a cup without touching it, using pushes and pulls of many kinds."
+   "context": "This is a design challenge. You must move a ping-pong ball across a table into a cup without touching it, using pushes and pulls of many kinds.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Move It Without Touching\": ping-pong ball, cup, straws. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3188,7 +3214,8 @@
      "parent": "Gravity. The Earth's pull bends the Moon's path, just as a wall bends the marble's path."
     }
    ],
-   "context": "This is a design challenge. You build walls on a tray so a rolling marble turns a corner and ends in a cup, with only one push at the start."
+   "context": "This is a design challenge. You build walls on a tray so a rolling marble turns a corner and ends in a cup, with only one push at the start.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Marble Bend\": marble, large tray or a flat floor, books, cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

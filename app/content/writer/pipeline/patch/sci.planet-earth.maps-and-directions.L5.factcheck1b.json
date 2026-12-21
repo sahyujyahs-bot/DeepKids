@@ -1,0 +1,20 @@
+{
+ "unit": "sci.planet-earth.maps-and-directions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Sikdar was the Survey's finest mathematician, and George Everest praised his skill. As Chief Computer in Calcutta he checked the field figures. He worked out how to correct for light bending in the air. A later edition of the Survey's manual is reported to have dropped his name from chapters he wrote. A newspaper of the time, the Friend of India, protested."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "Mason wrote in 1955 that the story of Sikdar rushing in with the news had no foundation. He called the result a joint effort of observers in the field and computers in the office. Other historians add that the first heights were worked out at the Survey's office in Dehra Dun, while Sikdar was in Calcutta. On this view the result belonged to a team."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In the 1860s Tibet was closed to the Survey's officers. So the Survey trained people of the Himalayan border to map it in disguise. Nain Singh Rawat was a schoolteacher from Milam in Kumaon. The Survey trained him to walk so that 2,000 of his paces made one mile, on any slope. He counted paces on a string of 100 beads, moving one bead at every hundredth step. In 1865 and 1866 he walked about 1,200 miles, nearly 2,000 kilometres. His route ran from Kathmandu to Lhasa and back to India. He fixed the position of Lhasa for the first time. The Class 3 lesson on maps tells of his pacing. Here the question is a different one: whose map was this?"
+  }
+ ]
+}

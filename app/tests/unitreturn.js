@@ -32,13 +32,12 @@ const { chromium } = require("playwright");
     tab = "journey";
     render();
   });
-  const sheetUp = () => p.evaluate(() => sheet.open && ui.sheet?.mode === "moment");
+  const sheetUp = () => p.evaluate(() => ui.sheet?.mode === "moment" && !sheet.open);
   const unitUp = () => p.evaluate(() => !!document.getElementById("fxDlg")?.open);
   for (const how of ["close button", "back icon"]) {
     await p.evaluate(() => openSheet({ mode: "moment", id: "t1" }));
     await p.click(".lifeopen");
     await p.waitForFunction(() => document.getElementById("fxDlg")?.open);
-    if (await sheetUp()) bad.push(how + ": the sheet stayed open under the unit");
     if (how === "close button") await p.click('#fxDlg [data-fx="close"]');
     else await p.click("#backTop");
     await p.waitForTimeout(300);

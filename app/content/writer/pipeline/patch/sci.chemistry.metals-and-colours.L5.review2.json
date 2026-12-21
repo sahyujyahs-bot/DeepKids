@@ -1,0 +1,32 @@
+{
+ "unit": "sci.chemistry.metals-and-colours.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "mcq",
+    "p": "Why can a one-molecule magnet not yet go inside a phone?",
+    "opts": [
+     "It is far too large",
+     "It has no north pole",
+     "It only works far colder than a home freezer",
+     "It needs a very hot oven"
+    ],
+    "a": 2,
+    "why": "A molecule reported in 2018 keeps its direction only below about 80 kelvin, close to 193 degrees below zero Celsius. A home freezer is far warmer, and a phone is warmer still.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "Human blood holds iron. It is red everywhere in the body, and dark red when it has given up its oxygen. Octopuses carry oxygen on copper instead, so their blood really is blue."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.definition",
+   "value": "A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. A molecule reported in 2018 keeps it up to about 80 kelvin, which is about 193 degrees below zero Celsius."
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "unit": "sci.order-chaos.order-and-chaos.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "title",
+   "value": "Order and chaos: why a tiny change can grow huge, why forecasts run out, and how order builds with nobody in charge"
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "The pencil always obeys the same rule: gravity pulls it down. Yet you cannot say which way it will fall, and you cannot make it repeat. Hang the same pencil from a thread and it always ends up pointing straight down. One rule, two very different results. Today you will find out what makes the difference. It matters for weather forecasts, for flocks of birds and for the patterns on a fish."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "A raindrop landing on a ridge in the Western Ghats may end in the Arabian Sea. A drop a few centimetres away may travel by way of the Kaveri to the Bay of Bengal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "Put 1 grain of rice on the first square of a chessboard, 2 on the second and 4 on the third, doubling each time. The last square alone would need more rice than India grows in a year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "In science, chaos is behaviour that follows exact rules but is so sensitive to its start that it cannot be predicted far ahead."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Chaos was met in the weather by accident. In 1961, at a university in Boston in the USA, Edward Lorenz was running a small model of weather on an early computer. A model is a set of rules and numbers that imitates the real thing. He wanted to look at one stretch of the model's weather again. To save time he typed in numbers from a printout halfway through. The printout showed 0.506. The computer had been holding 0.506127. That difference is about one part in 4,000. At first the new run matched the old one. Then the two drifted apart, and soon they showed quite different weather. Nothing in the machine was broken. The rules themselves were sensitive to the start."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "The butterfly effect is the idea that a tiny disturbance, such as a butterfly's wingbeat, could in time change where and when large storms happen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In 1972 Lorenz gave a talk with a question for a title. It asked: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? People often take this to mean that a butterfly causes a storm. That is not the claim. A butterfly has no power to build a tornado. The storm's energy comes from the Sun's heat and from moist air. The claim is about differences. A world with that wingbeat and a world without it start almost the same. After some weeks their weather may differ, so a storm comes in one and not in the other. And there are crores of butterflies, birds, cars and gusts, each as able to tip things. Lorenz himself said the question was not settled."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Now we can see why a forecast for tomorrow is good and a forecast for next month is not. A weather office measures the air at thousands of places. Between those places it has to estimate. So the start is never known exactly, and small errors grow, as they did for Lorenz. Today a forecast is useful for about a week. In the 1960s Lorenz estimated that about two weeks is the limit, even with far better measurements, and later work has roughly agreed. Forecasters do not hide this. They run the model many times, each with a slightly different start. If most runs agree, they are confident. If the runs scatter, they say the forecast is uncertain. This is called an ensemble, which means a group."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "A forecast five days ahead is better today than a forecast three days ahead was in the 1980s, thanks to satellites and faster computers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "If nobody can forecast next month's weather, how can anyone speak of the climate fifty years from now? The two are different questions. One day's air is weather, and the pattern over many years is climate. Nobody can say if it will rain in Kochi on the tenth of June next year. Everybody can say that June in Kochi will be far wetter than January. Chaos scrambles the order of the days. It does not change the things that set the totals. These are how much heat comes from the Sun, where the sea and the mountains are, and what the air is made of. So a chaotic system is unpredictable in its details and can be steady in its averages."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "Smoke rising from a snuffed-out lamp wick curls differently every time. Yet it always rises as a column that spreads into curls at about the same height."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Lorenz was not the first to meet chaos. For two bodies, such as the Sun and one planet, Isaac Newton's laws give a neat oval path for ever. Add a third body and the neatness goes. About 1890 the French mathematician Henri Poincaré studied three bodies pulling on each other. He showed that they can move in ways so tangled that he did not even try to draw them. In the 1940s, in England, Mary Cartwright and John Littlewood studied the equations of radio sets being built for the war. They found that the equations could give signals that never settled. Few people saw then how much these findings mattered. Only when computers could draw the paths did scientists see the same thing in field after field."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "Mary Cartwright became the first woman mathematician elected to the Royal Society, in 1947."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Mitchell Feigenbaum found in the 1970s that, in many different rules, the swings double at settings that come closer together by the same ratio, about 4.669."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Grains are moved by a hand. Living beings organise themselves. Thousands of starlings can wheel across the evening sky as one moving cloud. For a long time people supposed a leader gave the signal. Careful filming shows none. In 2008 a team in Rome led by Andrea Cavagna and Irene Giardina tracked single birds in flocks. They found that each bird keeps track of about seven of their nearest neighbours. In 1986 the programmer Craig Reynolds made flocks appear on a computer screen. He used three local rules: do not bump into your neighbours, fly the way they fly, and stay close. Ants make their trails in a similar way. Each ant lays a scent, and follows the strongest scent she meets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "When ants find two paths to food, more ants walk the shorter one in the same time. So its scent grows stronger, and most ants end up on that path."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.who",
+   "value": "Donald Griffin, a biologist who argued that animals have minds, and those who follow him"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Each bird and each ant senses, chooses and acts. On this view the flock's shape is what many minds deciding together look like from far away. Science cannot yet say what it is like to be a bird or an ant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "A Turing pattern is a pattern of spots or stripes. It forms when one chemical switches colour on, another switches it off, and the second spreads faster."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "The stripes of a zebrafish come from pigment cells that push away or draw in each other. This is a related mechanism, with cells in place of chemicals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The lesson on entropy showed that mixing is easy, unmixing is hard, and disorder grows. How then can order build itself? The answer is that every one of these patterns is fed. The groundnuts rose only while your arm shook the jar. A flock holds its shape while the birds burn food. A cyclone over the Bay of Bengal is a huge, organised spiral, and it lasts only while it draws heat from the sea below. Each pattern takes in energy, and passes it on in a more spread-out form. Here 'energy' means what lets things move, heat up or change. Nobody can say what it is beyond what it does. Count the spread-out energy too, and the total disorder still rises. Ilya Prigogine received the Nobel Prize in Chemistry in 1977 for working this out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A crystal of salt is all order. Nothing in it changes, so nothing in it can respond. Boiling water is all disorder. Any pattern in it is gone in a moment. A living being has to hold a shape and also change in answer to the world. In the late 1980s Christopher Langton and Stuart Kauffman suggested that living systems work best in the narrow zone between the two. Langton called it the edge of chaos. It is an attractive idea, and it is hard to test. A healthy heartbeat is often given as an example. It is not perfectly even. The gap between beats changes a little all the time, which lets the heart answer a sudden need."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Long before the word 'emergence', people asked how an ordered world could come from formlessness. Rig Veda 10.190 says that rta, the order of the world, and truth were born from tapas, a kindled heat. In this picture order is not there from the start. It arises. The Greek poet Hesiod, about 700 BCE, began his account of the world with Chaos. The word meant a yawning gap, and from it came Earth and Night. The Chinese book Zhuangzi tells of Hundun, the formless one, who was kind to two friends. They thanked him by boring seven openings into him, one a day, so that he could see and hear as they did. On the seventh day Hundun died. Too much order, the story suggests, can kill what was alive."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "Controlling chaos means using the sensitivity of a chaotic system on purpose. A very small push at the right moment then produces a large wanted change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "If a tiny change can grow large, then a tiny push, well chosen, can do a great deal. Engineers have learnt to use this. In 1991 a Japanese spacecraft called Hiten had too little fuel to reach the Moon by the usual path. Edward Belbruno worked out a route through a region where the pulls of the Earth, the Moon and the Sun nearly balance. There the craft was as sensitive as a marble on a dome. A small burn of the engine was enough to send it into orbit round the Moon. Chaos is also what mixes things well. Kneading dough stretches and folds it again and again, so two specks that began side by side end far apart. That is sensitivity to the start, used in a kitchen."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "In the filmed starling flocks, a turn can begin with any bird at the edge. The turn spreads across the flock as a wave from neighbour to neighbour. The bird at the front changes from moment to moment."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.q",
+   "value": "A butterfly's wingbeat can tip the weather, and so can every other small thing. Does it make sense to call any one of them the cause of a storm?"
+  },
+  {
+   "op": "set",
+   "path": "outcomes.4",
+   "value": "I can say what the butterfly effect says, and what the butterfly effect does not say."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "In a chaotic system a small change anywhere can in time show up everywhere. The claim is much weaker than the image makes, and also more exact, and it points the same way: nothing stands entirely apart."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Breathe slowly five times and let each breath settle. Then keep still and watch for your next thought. Could you have guessed it? Then ask yourself: which part of me is like the bowl? Which part is like the dome?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "Lakshmamma laughed. She had sold guavas at the lake gate for forty winters, and she had watched the birds on every one of those evenings. 'There is no leader,' she said. 'The flock is one being, with one mind. Ask anyone here.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "'That is what keeps them alive,' said Dr Shalini. 'Each bird is tied so closely to their neighbours that the smallest flinch reaches everyone. It also means I can never tell you what shape the flock will make next. I have filmed four winters. The shape has not repeated once.'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.item",
+   "value": "a large square of newspaper, folded into 8 sectors, with a circle drawn round the kadai"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Cut a square from the newspaper: fold one corner over to the opposite edge and cut off the strip left over. Fold the square in half, in half again, and once more corner to corner, then open it. The creases make 8 equal sectors that meet in the middle. Put the kadai upside down in the middle of the sheet, on a table or floor, and draw round it. Put a ring of rolled towels round the paper, so the marble cannot run far. Number the sectors 1 to 8 around the circle."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "With 30 releases on a level floor, the dome usually uses 7 or 8 of the 8 sectors. Do not expect equal counts. Most sectors get 1 to 7 marbles, and one sector may get 8 or 9."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A marble is a small part that a child under 5 can swallow. Keep it away from younger children, and put it away when you finish."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Beans and rice grains are small parts that a child under 5 can swallow. Keep them out of reach of younger children, and tidy them away after the test. Use rajma or chana, and not groundnuts, if anyone in the family is allergic to nuts. Keep the rice and beans for this test and do not eat them afterwards."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.record",
+   "value": "Draw the jar at the start and after 60 seconds, for both runs. Finish with one sentence each on what you think, what you saw and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.5.do",
+   "value": "Write three parts: the claim, the evidence and the reasoning. Claim: what I think the shaking did. Evidence: my drawings. Reasoning: why the big beans rose."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Show the rule. Each square in the next row looks at two squares above it. One is to the upper left and one is to the upper right. Colour the square only if exactly one of those two is coloured. If both or neither are coloured, leave it white. Do row 2 together, then rows 3 and 4."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.3.do",
+   "value": "Look at the whole picture. Count the coloured squares in rows 1, 2, 4, 8 and 16, then write the counts side by side. Ask what you notice."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.7",
+   "value": "The game ends when all 20 cards have been read. With 3 players, leave out 2 cards at random before you start, so each player reads 6. The player with the most points wins. If there is a tie, the tied players share the win."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.18.b",
+   "value": "Both. The flock holds together as one, and nobody can say what shape the flock will make next."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "A bowl: a shallow bowl or katori with the cup sunk into its middle. A marble that lands anywhere in the bowl rolls to the cup."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.p",
+   "value": "A swing gets a big push on Monday and a small push on Tuesday, and is then left to itself each time. What can you predict?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts.0",
+   "value": "A butterfly supplies the energy of the storm"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.p",
+   "value": "Sort each statement by whether the butterfly effect makes that claim."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.items.1.0",
+   "value": "a butterfly supplies the energy of a storm"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.why",
+   "value": "Doubling 10 times means multiplying by 2 ten times, which gives 1,024."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.opts.0",
+   "value": "A butterfly supplies the power of a storm"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.opts.1",
+   "value": "A single butterfly can be named as the cause of a storm"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.opts",
+   "value": [
+    "Each child follows the ones next to them",
+    "A hidden leader gave a signal",
+    "Every child saw the stone"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Could one wingbeat really change the weather weeks later?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1984 Jack Wisdom, Stanton Peale and François Mignard predicted this. They worked from the moon's odd shape and stretched orbit. Pictures from the Voyager and Cassini spacecraft show Hyperion facing in unexpected directions at each visit."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "About 1980 Albert Libchaber heated a tiny cell of liquid helium from below and measured its motion. As he raised the heat, the rhythm doubled again and again. The spacings matched Feigenbaum's number, about 4.669."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.2.explanation",
+   "value": "Air is sticky, and this stickiness is called viscosity. It smooths out a motion as small as a wingbeat within centimetres. These physicists doubt that one wingbeat ever reaches the size of weather, though larger disturbances surely do."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "Marbles can be swallowed by a child under 5. Keep the marble away from younger children."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Life",
+    "meaning": "A word for what living beings have and a stone does not. Science has working tests, such as growing, using energy and having young, and no final definition.",
+    "example": "A seed in dry soil and a pebble look alike, yet the seed can sprout.",
+    "art": "A seed sprouting beside a pebble."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

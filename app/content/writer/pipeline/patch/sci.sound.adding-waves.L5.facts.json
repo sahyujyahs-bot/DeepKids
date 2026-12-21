@@ -1,0 +1,25 @@
+{
+ "unit": "sci.sound.adding-waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Split a beam of laser light. Send the halves down two tunnels 4 kilometres long at right angles, bring them back and add them. If the paths are equal, the two halves arrive in a fixed relation, and the sum has a fixed brightness. If one path changes by a tiny fraction of a wavelength, the brightness changes. This is how the LIGO detectors in the United States caught gravitational waves on 14 September 2015. The change they measured was about a thousandth of the width of a proton, a millionth of a millionth of a millionth of a metre. Scientists from institutes in India took part, and a detector called LIGO-India has been approved near Aundha, in the Hingoli district of Maharashtra."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "LIGO and other detectors add two laser beams to find changes in length far smaller than a proton. India has taken part and a detector has been approved near Aundha, in the Hingoli district of Maharashtra."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "After the Sumatra earthquake of 26 December 2004, instruments around the world recorded the Earth's own standing waves for months. One was a slow squeeze and stretch of about 54 minutes. Another was a swelling and shrinking of about 20 minutes."
+  },
+  {
+   "op": "append_text",
+   "path": "roots.deep_truth.truth",
+   "text": " These numbers were worked out on paper from 343 metres each second and have not yet been tried, so in a real test they should come out close to these."
+  }
+ ]
+}

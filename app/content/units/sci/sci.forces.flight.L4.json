@@ -110,7 +110,7 @@
    "term": "Bank",
    "meaning": "To lean a plane over to one side, with its wings tilted, so that it turns.",
    "example": "A cyclist leans into a bend in the same way.",
-   "art": "A plane flying a curve with its wings tilted, next to a cyclist leaning into a bend."
+   "art": "A plane in a curved turn seen from behind, its wings tilted, with a curved arrow; beside it a bicycle seen from the front leaning into a bend. Both lean towards the inside of the curve. Label: 'bank'."
   },
   {
    "term": "Upwash",
@@ -143,7 +143,8 @@
     "An open umbrella pulls hard against the wind, and a closed one hardly does."
    ],
    "art": "A cyclist leaning forward with arrows showing air pushing back on her body and an equal arrow forward from the pedals.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Speed matters a lot: twice as fast, about four times the drag",
@@ -156,7 +157,8 @@
     "A jet in level flight has thrust equal to drag and lift equal to weight."
    ],
    "art": "A bar chart of drag at speeds 10, 20 and 30 kilometres an hour, with bars of height 1, 4 and 9.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why a falling thing stops speeding up: terminal speed",
@@ -169,7 +171,8 @@
     "A skydiver tucked head-down falls faster than one with her arms spread out."
    ],
    "art": "A falling raindrop at three heights, with a down arrow for weight that stays the same and an up arrow for drag that grows until the two arrows are equal.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Shape and streamlining: where drag comes from",
@@ -182,7 +185,8 @@
     "A cyclist crouched low, in a smooth helmet, has less drag than one sitting upright."
    ],
    "art": "A flat plate and a teardrop of the same width in a stream of air, with the plate leaving a big swirling wake and the teardrop leaving a thin one.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Thin air: why jets fly high",
@@ -195,7 +199,8 @@
     "Baumgartner fell faster than sound because the air at 39 kilometres up is so thin."
    ],
    "art": "A tall column of air from the ground to the sky, with many dots at the bottom and fewer dots higher up, and a jet at the height where the dots are few.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why a flyer flies straight: the balance point and the tail",
@@ -208,7 +213,8 @@
     "A kite with no tail twirls and dives, and a longer tail steadies it."
    ],
    "art": "Side view of a paper plane with its nose tipped up, a small arrow pushing the tail up, and a curved arrow showing the nose coming back down.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How a flyer turns: pitch, roll and yaw",
@@ -221,7 +227,8 @@
     "A cyclist leans into a bend, and a plane banks into a turn."
    ],
    "art": "Three small planes: one with its nose pitching up, one rolling with its wings tilted, and one yawing with its nose turned to the side, each with a curved arrow.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Flying in each other's air: wakes and the V",
@@ -243,7 +250,8 @@
      "who": "Scientists who study flock behaviour",
      "explanation": "A V also lets every bird see the others and keep in touch, so the shape may be partly about seeing and keeping together. How much is energy and how much is seeing may be different for each kind of bird."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Small things fall gently: size and surface",
@@ -256,7 +264,8 @@
     "Tiny wasps have bristly wings that push through air which feels thick to them."
    ],
    "art": "A mouse and an elephant falling side by side, the mouse landing gently and the elephant landing hard, with small arrows showing air pushing against each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Where flight ends: no air, no drag and no wings",
@@ -269,7 +278,8 @@
     "On the Moon, a feather and a hammer fall together, because there is no air."
    ],
    "art": "A space capsule returning to Earth with a glowing heat shield, a trail of hot air behind it, and a small streak of a shooting star in the sky.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -419,7 +429,7 @@
   ],
   "art": [
    "A small girl on an old black cycle on a straight coastal road in Tamil Nadu, with salt pans on one side and a line of boys far ahead.",
-   "Three girls cycling in a line, the first leaning forward into the wind, with a long line of pink flamingos crossing the sky above them.",
+   "PERSON: Three girls cycling in a line on a straight coastal road, the first leaning low and forward, the other two close behind her. Wavy wind lines stream past the leader. Above them a long line of pink flamingos crosses the sky.",
    "A tall boy sitting by the roadside with an empty bottle, looking up at three girls in a neat line cycling past.",
    "Four children on cycles arriving side by side at a sanctuary gate, with flamingos landing on shining water behind them."
   ]
@@ -478,7 +488,7 @@
    "A bird's push keeps moving in the air after she has passed. So is her flight over once she has gone by, or is it still going on in the air?",
    "Does a hawk feel the same air that you feel when you walk?"
   ],
-  "art": "A card swished through a ribbon of incense smoke, with spiral whirls of smoke curling behind it, and a line of flamingos flying in the background."
+  "art": "A flat card on a stick swished left through a rising ribbon of incense smoke, with two spirals of smoke curling behind it where it has been. Far behind, a line of pink flamingos flies across the sky. No people."
  },
  "games": [
   {
@@ -734,7 +744,11 @@
       },
       {
        "f": "Pilot says: Nose down! (Lean forward a little.)",
-       "b": "Pitch down. The elevator goes down, the tail is pushed up and the nose dips."
+       "b": "Pitch down. The elevator goes down, the tail is pushed up and the nose dips.",
+       "img": {
+        "src": "media/cards/flight-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pilot says: Roll left! (Tip your left arm down and your right arm up.)",
@@ -766,7 +780,11 @@
       },
       {
        "f": "Pilot says: Dive! (Crouch down and lean forward.)",
-       "b": "In a dive, the plane speeds up fast and the drag rises with the speed."
+       "b": "In a dive, the plane speeds up fast and the drag rises with the speed.",
+       "img": {
+        "src": "media/cards/flight-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pilot says: Climb! (Rise up on tiptoes with arms tilted up.)",
@@ -1038,7 +1056,8 @@
      "parent": "A strong answer says that the big canopy catches more air, so the air pushes back harder, and the parachute stops speeding up at a lower speed. After they have said what they saw, explain: a falling thing speeds up until drag equals weight. A bigger canopy gives more drag at the same speed, so the balance comes at a lower speed. A heavier load needs more drag, so the balance comes at a higher speed.",
      "context": "This is the last step of the Parachute Races. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Parachute Races: what slows a fall?\": thin polythene carry bag or any light plastic sheet, thread or thin string, 7 identical coins, sticky tape and a pair of scissors, ruler, masking tape or a sticky note, results table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1194,7 +1213,8 @@
      "parent": "A strong answer says that a bend up makes that part of the wing lift less, and a bend down makes it lift more. After they have said what they saw, explain: both flaps up push the back of the plane down, so the nose rises. One flap up makes one wing lift less, so it drops and the plane rolls. A rolled plane lifts sideways too, and that pulls it round a curve. Real planes do the same with elevators and ailerons, and birds twist their wings and tail.",
      "context": "This is the last step of the Steer a Paper Plane test. You explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Steer a Paper Plane: which flap turns it which way?\": 5 sheets of A4 paper, ruler and a pencil, masking tape or chalk, clear space about 6 metres long, results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1310,7 +1330,8 @@
      "think": "Why does an open umbrella pull so hard in the wind?",
      "context": "This is the last step of The Card in the Fan. You think about what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Card in the Fan: how hard does the wind push?\": table fan or pedestal fan with its grill on, piece of stiff card from a cereal box, thread about 40 centimetres long, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1415,7 +1436,8 @@
      "think": "The spoon has stopped, but the water behind it is still moving. Where did that movement come from?",
      "context": "This is the last step of Whirls Behind a Spoon. You think about what the wake shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whirls Behind a Spoon: the wake in a tray\": large steel plate or baking tray with a rim, pinch of black pepper, round steel spoon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1535,7 +1557,8 @@
      "adult": true,
      "context": "This is the last step of Swish in the Smoke. You think about what a flyer leaves behind."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swish in the Smoke: what a card leaves in the air\": one incense stick, piece of stiff card about the size of a postcard, room with the fans off and the windows and doors closed, dark background. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1650,7 +1673,8 @@
      "adult": true,
      "context": "This is the last step of Find the Balance Point. You find it for a bird or plane shape."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Balance Point: hang it and mark it\": piece of card from a box, sharp pencil, pencil taped, nut, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1749,7 +1773,8 @@
      "think": "What would happen to an arrow with no feathers?",
      "context": "This is the last step of Why a Shuttlecock Always Turns Round. You think about tails."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Why a Shuttlecock Always Turns Round\": badminton shuttlecock, clear space about 5 metres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1858,7 +1883,8 @@
      "think": "What if the rider in front gets tired? What could the line do?",
      "context": "This is the last step of Hide in the Wind's Shadow. You think about riders and birds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hide in the Wind's Shadow\": table fan, thin strip of tissue paper or a light ribbon, large piece of cardboard, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1958,7 +1984,8 @@
      "think": "How is a bird's tail like the tail of a kite?",
      "context": "This is the last step of Flock Watch. You share what you saw."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Flock Watch: lines, tails and tilts\": window, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2113,7 +2140,8 @@
      "think": "Why is the big ring at the back like the feathers of a shuttlecock?",
      "context": "This is the last step of the Straw Hoop Glider. You explain what you saw."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Straw Hoop Glider: a plane with no wings\": drinking straw, A4 sheet of paper, sticky tape and a pair of scissors, ruler and a pencil, clear space about 6 metres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "p2",
@@ -2238,7 +2266,8 @@
      "think": "How could you turn the number of turns into a wind speed in kilometres an hour?",
      "context": "This is the last step of the Cup Wind Meter. You show your results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Cup Wind Meter: spin it and count\": 4 small paper cups, 2 drinking straws and a stapler, pin and a pencil with a rubber at the end, marker pen, table fan with at least two speeds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2326,7 +2355,8 @@
      "think": "Why would a hole in the middle of the canopy make it steadier, though it lets air through?",
      "context": "In this step, you change one thing and find the best design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soft Landing: the slowest parachute\": thin polythene sheet from a carry bag, thread or thin string, 2 identical coins and sticky tape, pair of scissors and a ruler, stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2409,7 +2439,8 @@
      "think": "How did you know which wing to change?",
      "context": "In this step, you change the plane so that it turns left."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fly Straight, Then Fly Left: control a paper plane\": A4 sheets of paper, 2 paper clips and sticky tape, newspaper sheets, tape measure, clear space about 6 metres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

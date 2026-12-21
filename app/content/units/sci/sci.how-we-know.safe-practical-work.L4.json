@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This card only says what the two words mean in this lesson. The different views about tools and the senses come in later cards.",
    "art": "A kitchen shelf where a tumbler, a spoon, a scale and a clock each wear a small label saying 'equipment'.",
-   "context": "This card says what practical work and equipment are, so the rest of the lesson can use both words."
+   "context": "This card says what practical work and equipment are, so the rest of the lesson can use both words.",
+   "tier": "opt"
   },
   {
    "concept": "Each measuring tool answers one kind of question",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Which tool measures which quantity is agreed everywhere, so there is only one honest view here.",
    "art": "Five tools in a row, a ruler, a measuring cup, a kitchen scale, a thermometer and a stopwatch, each joined by a line to the question it answers.",
-   "context": "This card matches each common tool to the one question it can answer."
+   "context": "This card matches each common tool to the one question it can answer.",
+   "tier": "req"
   },
   {
    "concept": "The tool must fit the size of the thing: look at the smallest mark",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "This is a rule of measuring that every instrument maker and scientist uses, so there is only one honest view.",
    "art": "A big jug and a small medicine cup side by side, each holding 10 millilitres of water, with the jug's water far below its first mark.",
-   "context": "This card shows how to choose between two tools that measure the same thing."
+   "context": "This card shows how to choose between two tools that measure the same thing.",
+   "tier": "req"
   },
   {
    "concept": "Using a tool the right way: start at zero, read at eye level, keep it steady",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "A child crouching so that her eye is level with the water line in a measuring cup on a table, with a dotted line from eye to mark.",
-   "context": "This card gives the three habits that make a tool tell the truth: zero, eye level and steadiness."
+   "context": "This card gives the three habits that make a tool tell the truth: zero, eye level and steadiness.",
+   "tier": "req"
   },
   {
    "concept": "Your senses are equipment too, and they compare more than they measure",
@@ -114,7 +118,8 @@
     }
    ],
    "art": "Three bowls in a row with a child's two hands going from the outer bowls into the middle one, and a thermometer in the middle bowl showing one number.",
-   "context": "This card shows why a number needs a tool, by letting two hands disagree about the same water."
+   "context": "This card shows why a number needs a tool, by letting two hands disagree about the same water.",
+   "tier": "opt"
   },
   {
    "concept": "A hazard is a thing that could hurt, and a risk is the chance that it will",
@@ -129,7 +134,8 @@
    "perspectives": [],
    "one_view": "These are working definitions that safety workers around the world share, so there is only one honest view of the two words.",
    "art": "The same knife drawn twice: resting in a closed drawer with a small 'low risk' tag, and in the hand of a running child with a large 'high risk' tag.",
-   "context": "This card separates two words that people mix up, hazard and risk, because the rest of the lesson needs both."
+   "context": "This card separates two words that people mix up, hazard and risk, because the rest of the lesson needs both.",
+   "tier": "req"
   },
   {
    "concept": "Naming the risks before you start: what could hurt, whom, and how badly",
@@ -144,7 +150,8 @@
    "perspectives": [],
    "one_view": "Listing risks before work is standard practice in schools, laboratories and workshops. People differ on how much risk to accept, and that debate is in a later card.",
    "art": "A notebook page with three columns headed 'What could hurt?', 'Who?' and 'How likely, how bad?', filled in by a child for a warm-water test.",
-   "context": "This card gives the three questions that turn a vague worry into a list of named risks."
+   "context": "This card gives the three questions that turn a vague worry into a list of named risks.",
+   "tier": "req"
   },
   {
    "concept": "Making a risk smaller: remove, swap, separate, protect",
@@ -160,7 +167,8 @@
    "perspectives": [],
    "one_view": "The order from removing down to wearing protection is used by safety bodies in most countries. The open question is how far to go, which the card on zero risk takes up.",
    "art": "Four steps going down like a staircase, labelled remove, swap, separate and protect, each with a small picture: no flame, a steel tumbler, a tray, an apron.",
-   "context": "This card gives four ways to shrink a named risk, in order from strongest to weakest."
+   "context": "This card gives four ways to shrink a named risk, in order from strongest to weakest.",
+   "tier": "req"
   },
   {
    "concept": "Carrying out the work safely: the habits that matter while your hands are busy",
@@ -175,7 +183,8 @@
    "perspectives": [],
    "one_view": "These habits are common to school and research laboratories. They are practice, not theory, so there is only one honest view.",
    "art": "A tidy table with only a tray, two cups, a spoon and a notebook on it, and a child wiping up a small spill with a cloth.",
-   "context": "This card lists the habits that keep a safe plan safe while the test is going on."
+   "context": "This card lists the habits that keep a safe plan safe while the test is going on.",
+   "tier": "rec"
   },
   {
    "concept": "A checklist catches the slips that skill does not",
@@ -201,7 +210,8 @@
     }
    ],
    "art": "A pilot's hand holding a small card of ticked steps in a cockpit, beside a child's hand holding a similar card over a kitchen table.",
-   "context": "This card tells where checklists came from, what they achieved, and why people still argue about them."
+   "context": "This card tells where checklists came from, what they achieved, and why people still argue about them.",
+   "tier": "opt"
   },
   {
    "concept": "A hazard that nobody knows about cannot be put on the list",
@@ -223,7 +233,8 @@
     }
    ],
    "art": "An old notebook resting in a grey lead-lined box with a small radiation sign, and beside it a watch dial with glowing numbers.",
-   "context": "This card shows the limit of naming risks: some hazards are not yet known, and some are known but not shared."
+   "context": "This card shows the limit of naming risks: some hazards are not yet known, and some are known but not shared.",
+   "tier": "opt"
   },
   {
    "concept": "No test has zero risk, so people must decide how much is acceptable",
@@ -249,7 +260,8 @@
     }
    ],
    "art": "A balance scale with 'what we learn' in one pan and 'what could go wrong' in the other, and three different people each pointing to a different tilt.",
-   "context": "This card says why no test is perfectly safe, and lays out three ways people decide how much risk to take."
+   "context": "This card says why no test is perfectly safe, and lays out three ways people decide how much risk to take.",
+   "tier": "opt"
   },
   {
    "concept": "The other beings in your test are at risk too",
@@ -275,7 +287,8 @@
     }
    ],
    "art": "A child lying on the floor watching a line of ants walk past a grain of sugar and a grain of salt, with a notebook and no jar in sight.",
-   "context": "This card adds plants, ants and other living beings to the list of those a test could harm."
+   "context": "This card adds plants, ants and other living beings to the list of those a test could harm.",
+   "tier": "opt"
   },
   {
    "concept": "A prediction is what you expect to happen, with a reason taken from what you already know",
@@ -297,7 +310,8 @@
     }
    ],
    "art": "A notebook line that reads 'I predict ... because ...' with the word 'because' circled, beside a tumbler of water and a spoon of sugar.",
-   "context": "This card says what turns a guess into a scientific prediction: the reason."
+   "context": "This card says what turns a guess into a scientific prediction: the reason.",
+   "tier": "req"
   },
   {
    "concept": "Predicting something new: reason from the nearest thing you know",
@@ -312,7 +326,8 @@
    "perspectives": [],
    "one_view": "Reasoning from a known case to a new one is how predictions are made in every science. Whether such reasoning can ever be certain is a real debate, taken up in the roots.",
    "art": "A stepping-stone path from a stone marked 'sugar in warm water, tested' to a stone marked 'rock salt in warm water, not yet tested', with a child mid-step.",
-   "context": "This card shows how to predict in a situation you have never met, by stepping from a case you know."
+   "context": "This card shows how to predict in a situation you have never met, by stepping from a case you know.",
+   "tier": "rec"
   },
   {
    "concept": "Judging a prediction: write it first, then find the difference from the result",
@@ -326,7 +341,8 @@
    "perspectives": [],
    "one_view": "Subtracting the prediction from the result is plain arithmetic. What counts as close enough is a separate question, in the next card.",
    "art": "A notebook with two boxed numbers, 'Predicted 40 s' and 'Result 52 s', joined by a bracket labelled 'difference 12 s, too short'.",
-   "context": "This card shows how to turn 'was I right?' into a number: the difference between prediction and result."
+   "context": "This card shows how to turn 'was I right?' into a number: the difference between prediction and result.",
+   "tier": "rec"
   },
   {
    "concept": "How close is close enough depends on the spread of your results and on what the answer is for",
@@ -341,7 +357,8 @@
    "perspectives": [],
    "one_view": "Comparing a miss with the spread of repeats is the standard method. Each field then sets how small a miss it needs.",
    "art": "A number line from 40 to 60 seconds with three dots at 48, 52 and 56, a shaded band between them, one arrow at 50 inside the band and one at 40 outside.",
-   "context": "This card gives a fair way to decide if a prediction was close: compare the miss with how much the results spread anyway."
+   "context": "This card gives a fair way to decide if a prediction was close: compare the miss with how much the results spread anyway.",
+   "tier": "rec"
   },
   {
    "concept": "A missed prediction asks three questions: was the reason wrong, the tool wrong, or the doing wrong?",
@@ -360,7 +377,8 @@
    ],
    "art": "A notebook page with a big question mark and three arrows from it, labelled 'my reason?', 'my tool?' and 'my doing?', each with a small picture.",
    "context": "This card says what to do with a prediction that missed.",
-   "one_view": "Checking the doing and the tool before the idea is ordinary practice, and no school of science argues against it. The real argument is about when to give up the idea itself, and that has its own card."
+   "one_view": "Checking the doing and the tool before the idea is ordinary practice, and no school of science argues against it. The real argument is about when to give up the idea itself, and that has its own card.",
+   "tier": "rec"
   },
   {
    "concept": "A miss alone cannot say whether a hidden cause or a wrong rule is to blame: Neptune and Vulcan",
@@ -382,7 +400,8 @@
     }
    ],
    "art": "A sky chart with two small planets drawn in: Neptune with a tick beside it and Vulcan with a question mark.",
-   "context": "This card shows that scientists themselves argue about what a miss means."
+   "context": "This card shows that scientists themselves argue about what a miss means.",
+   "tier": "rec"
   },
   {
    "concept": "Can everything be predicted? Some things, only a short way ahead",
@@ -408,7 +427,8 @@
     }
    ],
    "art": "Two wavy forecast lines starting from almost the same dot, running together for a short way and then swinging far apart.",
-   "context": "This card asks how far ahead prediction can reach, and gives three answers scientists have defended."
+   "context": "This card asks how far ahead prediction can reach, and gives three answers scientists have defended.",
+   "tier": "opt"
   },
   {
    "concept": "Careful practical work is very old, and India's texts wrote down its rules",
@@ -430,7 +450,8 @@
     }
    ],
    "art": "Three open books side by side, one in Sanskrit, one in Arabic and one in Chinese, with a pair of hands above each doing a careful test.",
-   "context": "This card shows that the habits of careful practical work were written down in India, the Arab world and China long ago."
+   "context": "This card shows that the habits of careful practical work were written down in India, the Arab world and China long ago.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -939,7 +960,7 @@
    "term": "Hindsight",
    "meaning": "Looking back at something after you know how it ended. It makes people feel they expected the result all along.",
    "example": "After a match, many people say 'I knew he would get out', though they never said it before.",
-   "art": "A cricket fan with a thought bubble that says 'I knew it' after the match."
+   "art": "PERSON: A cricket fan sitting on a sofa facing a TV showing an empty ground after a match, with a thought bubble 'I knew it'. A faint older bubble above is labelled 'before: no idea'. Simple figure."
   },
   {
    "term": "Spread",
@@ -1122,19 +1143,35 @@
       },
       {
        "f": "Wear chappals or shoes with grip.",
-       "b": "PROTECT. A better grip helps you stay up on a wet floor, but the wet floor remains."
+       "b": "PROTECT. A better grip helps you stay up on a wet floor, but the wet floor remains.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wear a cap and keep to the shade.",
-       "b": "PROTECT. A cap guards your head from the Sun, but the Sun is still there."
+       "b": "PROTECT. A cap guards your head from the Sun, but the Sun is still there.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wear a plastic apron.",
-       "b": "PROTECT. The apron guards clothes and skin, and the hazard is still there."
+       "b": "PROTECT. The apron guards clothes and skin, and the hazard is still there.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wear glasses or goggles to guard your eyes.",
-       "b": "PROTECT. Goggles can slip, and the hazard is still in front of you."
+       "b": "PROTECT. Goggles can slip, and the hazard is still in front of you.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1413,7 +1450,8 @@
      "adult": true,
      "parent": "Good reasons: both dissolve in water, so warmth should still help. Rock salt crystals are bigger, so it may be slower than sugar. Powdered jaggery has tiny grains, so it may be about as fast as sugar. Jaggery water stays brown, so stop when no grains show on the dark cloth. If the water is still cloudy at 3 minutes, write 'more than 180 seconds'. A prediction of 'slower than sugar' is then right about the direction. Pour the water down the sink, rinse the cups and wipe the table, because sugar water draws ants."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The dissolving-time test: choose your tools, name the risks, predict, then judge your prediction\": clear plastic cups of about 200 millilitres, granulated sugar, teaspoon, steel spoon, measuring cup or a jug with a mark at about 100 millilitres, phone with a stopwatch, kitchen thermometer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1539,7 +1577,8 @@
      "parent": "0.2 out of 3 is about one in fifteen. 0.2 out of 0.3 is two thirds. Races decided by hundredths of a second use light beams and cameras for this reason."
     }
    ],
-   "safety": "Use a plastic or wooden ruler, not a metal one with sharp edges. The partner lets the ruler fall straight down and never swings or flicks it. Keep faces well away from the ruler."
+   "safety": "Use a plastic or wooden ruler, not a metal one with sharp edges. The partner lets the ruler fall straight down and never swings or flicks it. Keep faces well away from the ruler.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The falling ruler: how late is your finger on a stopwatch?\": 30 centimetre ruler, partner, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1637,7 +1676,8 @@
      "parent": "Skin reports a change from where it just was. A thermometer reports against a fixed scale. Neither is wrong. Tools give numbers, and senses notice what is worth measuring. If you have no thermometer, a grown-up's wrist is a third opinion.",
      "think": "Your hands compare. What else in your day is judged by comparing and not by a number?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three bowls of water for two hands\": steel or plastic bowls, cold water, kitchen thermometer, tray and a towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1743,7 +1783,8 @@
      "think": "What job could you do today with no tool at all, only your senses? When would a tool do better?"
     }
    ],
-   "safety": "Rice grains and bottle caps are small enough for a toddler to swallow. Keep them away from babies and small children, and put them away when you finish. Wipe up any water at once."
+   "safety": "Rice grains and bottle caps are small enough for a toddler to swallow. Keep them away from babies and small children, and put them away when you finish. Wipe up any water at once.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Match the tool to the job\": 30 centimetre ruler, one-litre jug marked every 100 millilitres, medicine cup marked in millilitres, phone with a stopwatch, plastic bottle cap, 10 grains of rice, marble. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1836,7 +1877,8 @@
      "think": "Would a drop that is twice as big change your counts? Which tool would you change to get a fairer count?"
     }
    ],
-   "safety": "Coins are small enough for a toddler to swallow, so keep them away from babies and small children. Wipe up spilled water at once so nobody slips."
+   "safety": "Coins are small enough for a toddler to swallow, so keep them away from babies and small children. Wipe up spilled water at once so nobody slips.",
+   "art": "A tidy flat-lay on a plain table of everything for \"How many drops fit on a coin? Predict, test and judge\": small coin and a larger coin, plastic dropper, small cup of water, tray and a dry cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1907,7 +1949,8 @@
      "parent": "The strongest kind of plan removes the hazard. Then comes a swap, then a barrier or distance, and last protection that you wear. A pan that must be hot cannot be removed, so you might keep a child away and have the grown-up cook. Let your child make the choice.",
      "think": "Which of your plans changes the hazard, and which only changes the person?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A risk hunt in your own kitchen\": five small cards or slips of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2053,7 +2096,8 @@
      "parent": "A good write-up says which of the three places, the doing, the tool or the reason, explained the biggest miss.",
      "think": "Is a forecast of 'it will dry by evening' close enough, or do you need it to the minute? What decides?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A week of drying forecasts: how well can you predict a wet cloth?\": two small cotton cloths of the same size, bowl of water, place, clock or phone, kitchen scale, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2157,7 +2201,8 @@
      "think": "Which of your changes removed a hazard, and which only caught a spill after it happened?"
     }
    ],
-   "safety": "Use only 100 millilitres of water, and put a towel on the floor first. Wipe up spills at once. Keep water away from plugs and sockets, and keep the phone in its bag."
+   "safety": "Use only 100 millilitres of water, and put a towel on the floor first. Wipe up spills at once. Keep water away from plugs and sockets, and keep the phone in its bag.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A test station that survives a spill\": tray, plastic bag, towel or old cloth, small plastic cup with 100 millilitres of water, phone and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2269,7 +2314,8 @@
      "think": "Why does a narrower bottle give a more exact cup? What would a tool maker do to make a cup with marks every 1 millilitre?"
     }
    ],
-   "safety": "Only a grown-up cuts a bottle, and the cut edge is covered with tape, because cut plastic can be sharp. Use no glass. Wipe up water as you go."
+   "safety": "Only a grown-up cuts a bottle, and the cut edge is covered with tape, because cut plastic can be sharp. Use no glass. Wipe up water as you go.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make your own measuring cup from a bottle\": clear plastic bottle with straight sides, medicine cup or a syringe without a needle, masking tape and a waterproof pen, kitchen measuring cup, tray and a cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

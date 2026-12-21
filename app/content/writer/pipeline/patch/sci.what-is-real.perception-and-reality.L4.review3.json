@@ -1,0 +1,42 @@
+{
+ "unit": "sci.what-is-real.perception-and-reality.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "About 375 BCE the Greek philosopher Plato told this story in the Republic, Book 7. Picture people who have always lived in a cave. They are chained so that they face the back wall and cannot turn their heads. Behind them burns a fire. Between the fire and the prisoners, other people carry objects along a low wall. The prisoners see only the shadows of these objects on the cave wall. They give the shadows names and take them for real things. Then one prisoner is freed. Plato leaves this prisoner unnamed, and here she is a woman. She turns round, and the firelight hurts her eyes. She climbs out into sunlight and slowly learns to see trees and the Sun. When she goes back to tell the others, they think she has lost her wits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The atom's story shows how checking works. Nobody can step outside all views to compare them with the world itself. What people can do is compare views with each other. Does touch agree with sight? Do other people report the same? Does a second instrument, built on a different principle, give the same answer? Does the idea predict something not yet seen, which then turns up? A mirage fails these tests: you cannot touch the water or drink it. An atom passes them. The lesson 'Real or not?' used one extra check behind a door. Science uses as many as possible. The lesson 'Perception as prediction' lists three checks for one perception. But notice that this is a working test. Science has no final definition of 'real'. What do you think the word should mean?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Around 1910 Jean Perrin counted atoms by about a dozen different methods. They included the jiggling of specks in water, the blue of the sky and the charge of the electron. The answers came out close to each other, and this ended most doubt that atoms exist."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you sit in front of a hung cloth, like a prisoner in Plato's cave, and name hidden objects from their shadows. You find that one shadow is true and leaves much out, and a second view brings much of it back."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A ball, a steel tumbler and a plate can all throw the same round shadow on a cloth. If the shadow were all you had ever seen, what would you say the world is made of? In this lesson you sit in front of a hung cloth, like a prisoner in Plato's cave, and try to name things from their shadows alone. You find out how much a true view can leave out, and how a second view helps. Then you ask the same of your eyes, a bee's eyes and the instruments of science: is the world exactly as we see it?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Critics say the games are too simple. In a changing world, they add, accurate perception pays. The argument also relies on evolution, which we know about through the very perceptions it calls unreliable."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Shadow puppet makers in Kerala, Karnataka and Andhra Pradesh cut leather into figures with many small holes. For hundreds of years they have used the way light passes through the holes to tell long stories."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

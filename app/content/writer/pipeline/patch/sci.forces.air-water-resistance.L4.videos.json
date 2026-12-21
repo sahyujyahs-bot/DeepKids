@@ -1,0 +1,38 @@
+{
+ "unit": "sci.forces.air-water-resistance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Apollo 15 Hammer-Feather Drop",
+    "channel": "NASA Solar System",
+    "mins": 1,
+    "youtube": "oYEgdZ3iEKA",
+    "why": "To see a hammer and a feather land together on the Moon, with no air, which shows air slows a feather on Earth."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Archimedes Principle: Explained in Really Simple Words",
+    "channel": "Science ABC",
+    "mins": 6,
+    "youtube": "wChr0hCga5g",
+    "why": "To see why a floating thing pushes aside water that weighs as much as the thing, explained in plain words."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Physics | Force & Motion | Introduction to Air Resistance & Gravity | Science for Kids",
+    "channel": "Big Bang Academy Kids",
+    "mins": 5,
+    "youtube": "IP9qwbn6lik",
+    "why": "To see air pushing up against a falling thing, and why a parachute's wide canopy slows the fall."
+   }
+  }
+ ]
+}

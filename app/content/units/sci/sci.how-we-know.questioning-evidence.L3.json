@@ -74,7 +74,7 @@
    "term": "Pseudoscience",
    "meaning": "Pseudoscience is something that looks like science but is not tested the way science is. Its claims cannot be checked, or the people who make them ignore the results when a test goes against them.",
    "example": "A bottle says it makes you smarter, but nobody has tested it fairly against a plain bottle. That claim is pseudoscience.",
-   "art": "A bottle with a big promise on the label and a question mark above it."
+   "art": "A tall coloured bottle with a big starburst label shouting a promise (no readable words), and a large question mark floating above it. Beside it a plain unlabelled bottle of the same shape. Bright, simple, centred."
   }
  ],
  "explanations": [
@@ -90,7 +90,8 @@
    ],
    "perspectives": [],
    "art": "A speech bubble saying 'Our flat has 7 windows', and a girl walking from window to window with a tally on paper.",
-   "context": "This card says what a claim is and what evidence is."
+   "context": "This card says what a claim is and what evidence is.",
+   "tier": "req"
   },
   {
    "concept": "Being sure is not the same as being right",
@@ -104,7 +105,8 @@
    ],
    "perspectives": [],
    "art": "A boy drawing a clock from memory with numbers in the wrong places, beside the real clock on the wall.",
-   "context": "In the Sure or Right? test, you asked your family about things at home and then checked their answers. This card explains what the test showed: feeling sure does not make an answer right."
+   "context": "In the Sure or Right? test, you asked your family about things at home and then checked their answers. This card explains what the test showed: feeling sure does not make an answer right.",
+   "tier": "rec"
   },
   {
    "concept": "Says who? Where a claim comes from",
@@ -118,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A chain of people passing a message from phone to phone, with the words in the speech bubbles changing along the way.",
-   "context": "This card is about the first of the three questions: says who?"
+   "context": "This card is about the first of the three questions: says who?",
+   "tier": "req"
   },
   {
    "concept": "How do they know? Checked, or only sounds true",
@@ -137,7 +140,8 @@
     }
    ],
    "art": "Two boxes side by side: one labelled 'Checked' with a magnifying glass and a ruler, one labelled 'Only sounds true' with a cloud of speech bubbles.",
-   "context": "This card is about the second question: how do they know?"
+   "context": "This card is about the second question: how do they know?",
+   "tier": "req"
   },
   {
    "concept": "Who is missing? Evidence that leaves things out",
@@ -151,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "A crash-test dummy the size of a man sitting in a car seat, with a smaller dummy waiting outside the car.",
-   "context": "This card is about the third question: who is missing?"
+   "context": "This card is about the third question: who is missing?",
+   "tier": "rec"
   },
   {
    "concept": "Why we remember the hits and forget the misses",
@@ -165,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "A tally chart on a fridge door with two rows, 'Crow cawed, guest came' and 'Crow cawed, no guest', the second row much longer.",
-   "context": "This card explains why some sayings feel true even when they are not."
+   "context": "This card explains why some sayings feel true even when they are not.",
+   "tier": "rec"
   },
   {
    "concept": "What makes a claim scientific?",
@@ -190,7 +196,8 @@
     }
    ],
    "art": "Three people at a table arguing politely over a notebook with a tally chart in it.",
-   "context": "This card is about a question thinkers still argue over: what makes something science?"
+   "context": "This card is about a question thinkers still argue over: what makes something science?",
+   "tier": "rec"
   },
   {
    "concept": "We cannot check everything ourselves",
@@ -202,7 +209,8 @@
    ],
    "perspectives": [],
    "art": "A girl reading a railway timetable at a station in Chennai while a train pulls in on time.",
-   "context": "This card says why asking 'says who?' does not mean trusting nobody."
+   "context": "This card says why asking 'says who?' does not mean trusting nobody.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -386,7 +394,11 @@
       },
       {
        "f": "Your heart beats faster when you run.",
-       "b": "Checked. Count your pulse for 15 seconds before and after running on the spot, and see."
+       "b": "Checked. Count your pulse for 15 seconds before and after running on the spot, and see.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bulls charge at a red cloth because they hate red.",
@@ -426,7 +438,11 @@
       },
       {
        "f": "Plants grow towards light.",
-       "b": "Checked. Put a potted plant by a window for a week. The shoots lean towards the window."
+       "b": "Checked. Put a potted plant by a window for a week. The shoots lean towards the window.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swallowed chewing gum stays in your stomach for seven years.",
@@ -454,7 +470,11 @@
       },
       {
        "f": "Sound cannot travel through empty space.",
-       "b": "Checked. A bell ringing inside a jar goes quiet when the air is pumped out of the jar."
+       "b": "Checked. A bell ringing inside a jar goes quiet when the air is pumped out of the jar.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -833,7 +853,8 @@
       "emoji": "🔴"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Sure or Right? The Family Check\": notebook and a pencil, ruler, two or more people, three coloured pencils or crayons: green. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -974,7 +995,8 @@
      "art": "The jar after mixing, with chana and moong mixed, and three spoonfuls on a plate.",
      "caption": "4. Mix it, take three spoonfuls, and count again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Top-Spoon Test: does one spoonful tell you about the whole jar?\": clear glass or plastic jar, about 1 cup of a big pale grain, about 1 cup of a small green grain, teaspoon, large steel plate or tray, cloth or a sheet of newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1064,7 +1086,8 @@
      "art": "A girl stretching her arms wide while her mother holds a string from one hand to the other.",
      "caption": "2. Find a claim you can check yourself."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One True, One Made Up\": piece of string about 2 metres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1151,7 +1174,8 @@
      "art": "Five paper message cards laid out on a table, with a child pointing at one and a pencil beside it.",
      "caption": "2. Read each message and pick a question."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Questions on a Message\": 5 messages from step 2, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1231,7 +1255,8 @@
      "caption": "2. Round 2: tap, when the grown-up doesn't know the answer."
     }
    ],
-   "problem": "Around 1904 a horse in Berlin called Hans seemed to do sums by tapping his hoof, and many experts believed he could. In 1907 a scientist called Oskar Pfungst tested him in a new way, by asking what happened when the person asking did not know the answer. Here you play Hans twice, once when the asker knows the answer and once when they do not, and see what changes."
+   "problem": "Around 1904 a horse in Berlin called Hans seemed to do sums by tapping his hoof, and many experts believed he could. In 1907 a scientist called Oskar Pfungst tested him in a new way, by asking what happened when the person asking did not know the answer. Here you play Hans twice, once when the asker knows the answer and once when they do not, and see what changes.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Be Clever Hans: the horse who read faces\": steel spoon and a steel plate, 10 small slips of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1302,7 +1327,8 @@
      "art": "The same girl asking the other family members, and her notebook showing two tally charts side by side.",
      "caption": "2. Ask everyone. Compare the two tallies."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Did We Leave Out? The Spice Survey\": notebook and a pencil, as many people as you can reach: family at home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1373,7 +1399,8 @@
      "art": "A folded paper slip opened beside a notebook where two versions of the message are written one under the other.",
      "caption": "2. Compare the last message with the first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Passing Message\": 4 or more people, slip of paper with a message written on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1494,7 +1521,8 @@
      "art": "A girl at the end of the week pointing at four count boxes on the sheet while her family listens.",
      "caption": "3. On day 7, count the hits and the misses."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crow and Guest Week: test a saying\": notebook and a pencil, window or a balcony where you can hear or see crows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1587,7 +1615,8 @@
      "art": "A small boy reaching up flat-footed while his sister marks the paper strip with a pencil.",
      "caption": "2. Mark everyone's reach, the smallest too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shelf for Everyone\": strip of paper about 2.5 metres long, sticky tape, measuring tape or a ruler, pencil, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1659,7 +1688,8 @@
      "art": "The finished card taped to a wall beside a phone charger.",
      "caption": "2. Try it on a message, then stick it up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Check Card: stop a story before it spreads\": half a sheet of stiff paper or card, coloured pencils, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

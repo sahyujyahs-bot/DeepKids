@@ -1,0 +1,29 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "In 1932, Karl Jansky, an engineer at Bell Laboratories in the United States, was hunting for the source of static that spoiled radio calls. He found a faint hiss that rose and fell every day, and he traced it to the direction of the centre of the Milky Way. In 1937, the engineer Grote Reber built a dish 9 metres wide in his own backyard. He used it to make the first maps of the radio sky. In Australia, the physicist Ruby Payne-Scott studied radio waves from the Sun. When her employer learned in 1950 that she was married, she lost her permanent post under the rules of the time. In 1951, expecting a child, she left, reportedly because there was no leave for mothers. Her work is only now being widely credited."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial still needed: the Wide Window Test (pin-prick holes vary in size) and the Distance Test (expected about 3, 7 and 10 m for gaps of 1, 2 and 3 mm). The sizes in the model were recomputed by program and match (4.0, 1.3, 0.7 mm; 0.87 mm; 880 m; about 20 arcminutes; about 2 arcseconds).",
+    "Pulsar discovery 1967, period about 1.3 seconds, Nobel Prize 1974, Hoyle's criticism: standard history, not re-fetched; no 'prize gift' claim is in the text. The 2023 pulsar-timing hum (GMRT in the team) not re-fetched.",
+    "Event Horizon Telescope 2019 and number of observatories; James Webb Space Telescope figures (launch date and mirror from memory): not re-fetched.",
+    "Chandra 1999, Chandrasekhar's Madras studies and 1983 prize, Giacconi 2002; Vela satellites 1967 and 1973; GRB 221009A: standard history, not re-fetched.",
+    "Mauna Kea: Thirty Meter Telescope dates 2015 and 2019, India as a partner, 'about a dozen' summit observatories: not re-fetched.",
+    "Kanada and tejas (date range); Ibn al-Haytham about 1021 CE; Mohist optics: standard history, not re-fetched.",
+    "Isha Upanishad 15, Zhuangzi chapter 17 and Plato's Republic book 7: paraphrase: needs a reader of the text.",
+    "The 2018 cosmic dawn 21 cm detection claim is not confirmed (the text does not assert it)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The investigation has been planned on paper and has not been tried. It uses no battery, no mains and no light stronger than ordinary daylight or a room lamp. Nobody should look at the Sun, with or without a telescope or a hole in card. No ultraviolet lamps, no X-ray talk of doing it at home, and no microwave oven experiments are used. The lesson mentions cupping hands to look at a window, so tell the child never to point the hole at the Sun. Phone cameras and a TV remote are not needed in this lesson. The lesson says the Crab Nebula colours are chosen by astronomers. It does not name any living scientist's view as a fact except where marked. Fact check 11 Dec 2026: 18 items. Confirmed by sources: Ruby Payne-Scott (Australian Dictionary of Biography, National Archives of Australia, CSIROpedia): she lost her permanent post in 1950 when her marriage became known and left in 1951 expecting a child. Recomputed by program: the diffraction figures. Corrected: Crab pulsar was not the first pulsar (story); Ooty and radio twinkling claim softened; the 'spoonful of water' claim and a vague Square Kilometre Array line removed; 1951 discovery of the 21 cm line now names Australia too; the walking-back test now has the child walk forwards. Remaining items rest on standard references and are listed for a person to check. Second fact check (11 Dec 2026): 22 confirmed, 0 corrected, 1 softened, 8 left."
+  }
+ ]
+}

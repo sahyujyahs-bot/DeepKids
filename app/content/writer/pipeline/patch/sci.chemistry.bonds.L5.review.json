@@ -1,0 +1,140 @@
+{
+ "unit": "sci.chemistry.bonds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The long molecules of cotton carry many oxygen–hydrogen groups, which form hydrogen bonds with water. Polyester chains carry very few. A cotton cloth can hold many times more water than a polyester cloth of the same weight. Anyone can check this with two cloths and a kitchen scale."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "The sea heats up and cools down slowly for the same reason. This makes day and night temperatures near the sea, in places such as Kochi and Chennai, change less than they do far inland."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "A high Himalayan lake in winter freezes from the top. The ice floats and covers the water, and the water underneath stays liquid."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "One full set of human DNA has about 3 billion base pairs, and a body cell holds two sets."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time people who studied liquids thought of a water surface as a thin skin, a layer of its own. It was believable, because a needle can rest on water and a drop keeps a round shape. In about 1880 Agnes Pockels, a young woman in Brunswick, Germany, began to wonder about the greasy film on her washing-up water. She was not allowed to study at a university. So she built a tool in her kitchen. It was a tin trough with a sliding strip, and a small disc on a balance to measure how hard the surface pulled. Over about ten years she measured how soap, oil and dirt change the pull. In 1891 she wrote to the English physicist Lord Rayleigh. He sent her letter to the journal Nature, which printed it. Her trough became the model for a standard laboratory instrument. Her results showed how a thin film of soap, oil or dirt changes the pull of the surface. In 1920 Wendell Latimer and Worth Rodebush explained why water's molecules attract each other so well, with the idea later called the hydrogen bond."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We think a lasting thing must be made of lasting parts. We also think a weak or brief tie does not count for much. That habit makes us look for the hard, fixed part of everything, including ourselves."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "One water molecule has a bent shape and slightly charged sides. Wetness, drops, ice and a floor for a pond skater appear only when a great many molecules hold each other. So much of what we call water is found between the molecules and not inside any one of them. The same is true of a protein's work and a strand of DNA. Consciousness is the ground from which every particle and every hold arises. What we meet as separate things are that one ground in relation with itself. Many scientists would stop before this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The dome on the coin should heap many drops of water above the rim. One touch of soap, which loosens the holds between water molecules at the surface, made it spill at once."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "They measured weaker pulls inside trees than the theory needs. They suggested that other pushes also help. Later measurements supported the first view, but how trees repair a broken water column is still studied."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Oil should usually spread out thin and flat and spill after fewer drops. Oil drops are smaller than water drops, so compare the shape of the heap as well as the count. If your coin behaves differently, write down what you saw."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Build a second methane model. Take one small marshmallow off it but leave its toothpick. This is ammonia. Draw it."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.3.do",
+   "value": "Pour the mixture down the sink with plenty of water. Wipe out any oil left in the bottle with a tissue and put the tissue in the bin. Wash the bottle with dish soap. Ask why a steel plate comes clean with soap and does not with plain water."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.6.b",
+   "value": "Bent. Polar, but only slightly. Same shape as water, but its pulls are much smaller."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "In each round, one player lays the top card front side up on the table and reads the front aloud. Nobody looks at the back yet. Everyone chooses one shape token and one choice token and hides them under a hand."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "What do a gecko's toes and a big crowd have in common?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "Each hair holds on only a tiny bit, but millions of them hold on together."
+  },
+  {
+   "op": "set",
+   "path": "warmup.5.q",
+   "value": "What is a lone pair of electrons?"
+  },
+  {
+   "op": "set",
+   "path": "warmup.5.a",
+   "value": "A pair that belongs to one atom and is not shared, but still pushes the other pairs away."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.why",
+   "value": "For building molecules. A pack costs about ₹100 to ₹200. Many marshmallows contain gelatine, so choose a vegetarian pack or use the other things listed."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Liquid water has surface tension and, at sea level, boils at 100 degrees Celsius. These properties belong to many molecules together, and cannot be found in one molecule."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "Two molecules with the same atoms joined in the same order always smell the same.",
+    "a": false,
+    "why": "False. The two forms of carvone have the same atoms joined in the same order, but they are mirror images. One smells of spearmint and the other of caraway, so shape matters, not only a count of atoms.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7",
+   "value": {
+    "t": "write",
+    "p": "Boron trifluoride has three polar bonds in a flat triangle. Is the molecule polar? Explain.",
+    "lines": 3,
+    "a": "No. Each bond is polar, but the three pulls are equal and point 120 degrees apart, so they cancel and no side is charged.",
+    "why": "A strong answer says that shape can cancel pulls, as three equal teams pulling in a tug of war would.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7",
+   "value": {
+    "t": "write",
+    "p": "A piece of DNA rich in G–C pairs needs a higher temperature to part than one rich in A–T pairs. Explain.",
+    "lines": 3,
+    "a": "A G–C pair has three hydrogen bonds and an A–T pair has two. More bonds hold the strands more firmly, so more heat is needed to part them.",
+    "why": "A strong answer counts the hydrogen bonds in each pair and links more bonds to more heat.",
+    "outcome": 6
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "unit": "sci.community.community-and-helpers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A hundred rupee note is a small piece of printed cotton that costs a rupee or two to make. So why will a shopkeeper who has never met you hand over a bag of rice for it? In this lesson you find out how many people stand behind one plate of food, and which lasting arrangements, called institutions, keep a community going. You test swapping goods against using tokens, and see what money really does. Then you learn how banks, ATMs and phone payments work in India, and how to stay safe with them."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "After the tsunami of December 2004, the researcher Daniel Aldrich compared villages on the coast of Tamil Nadu. Villages where people were well connected to each other and to officials got help sooner and rebuilt faster. People left out of local councils, including many women and Dalit families, were often left out of the help too."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In experiments around the world, most people share with strangers. Many give up money to punish unfairness. Young children help others without being asked or rewarded. Felix Warneken and Michael Tomasello showed this in 2006."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "In a small group, people keep track of who helped whom by remembering. In a large society, most people never meet. There, cooperation depends on shared rules, written records and lasting organisations."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "In Mumbai, thousands of dabbawalas carry home-cooked lunches to offices. In 2018 there were about 4,500, and there are fewer now. Each one handles only one part of the route, and in busy years they moved well over a lakh boxes a day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.2",
+   "value": "Sweden moved far towards phone and card payments, and then made rules that large banks must still offer cash services."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "The borrower asks the bank for a loan of 8 slips to buy seed or cloth. The bank lends 8 slips and writes the loan page. After one 'year', the borrower pays back 10 slips: the 8 and 2 extra. The 2 extra slips are the interest. The bank gives the family 1 slip as a share of the interest, keeps 1 slip for its own work, and writes it on the family's page."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.ask.0.good.0",
+   "value": "It went down by 50, so the record now shows 150."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10",
+   "value": {
+    "t": "mcq",
+    "p": "A mango costs 20 rupees and a cup of tea costs 10 rupees. What do the prices tell you?",
+    "opts": [
+     "A mango costs twice as much as a cup of tea",
+     "A cup of tea is the better thing to have",
+     "Prices cannot compare different things"
+    ],
+    "a": 0,
+    "why": "Money measures. One price list lets us compare many different goods. A price does not say which thing matters more.",
+    "outcome": 3
+   }
+  }
+ ]
+}

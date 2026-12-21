@@ -1,0 +1,165 @@
+{
+ "unit": "sci.light.shadows.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "If the Earth were flat, the noon shadow would change by the same amount for every equal step north. It does not. Measured shadows broke the old rule, and a curved Earth under a far Sun fits them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "An old Chinese rule said that the noon shadow of an 8 chi stick grows by 1 cun, about a thumb-width, for every 1,000 li you travel north. The rule assumed a flat Earth under a nearby Sun. It was trusted for centuries. In about 724 CE the Buddhist monk and astronomer Yi Xing, with the official Nangong Yue, sent teams to measure shadows at places along a north to south line, and to measure the ground between them. The shadows changed far faster than the rule said. The old rule was given up. An earlier lesson told how Eratosthenes used two shadows in Egypt to measure the whole Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "On a sundial the size of your hand, the shadow creeps about a millimetre in several minutes. Sawai Jai Singh, the ruler of Jaipur, wanted to read seconds. Between about 1724 and 1735 he had five observatories built, at Delhi, Jaipur, Ujjain, Varanasi and Mathura. People call them Jantar Mantar. The largest sundial, the Samrat Yantra in Jaipur, stands about 27 metres high, with a sloping gnomon wall tilted at Jaipur's latitude. Its shadow falls on curved marble scales and is said to move about 1 millimetre each second. A person can watch time move. Masons and astronomers whose names were mostly not recorded cut and set those scales."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "The scales of the Samrat Yantra can be read to about 2 seconds of time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "A thin thread held close to the scale throws a sharper shadow than the far-off wall does, because a shadow blurs more the farther its maker is from the surface. Whether the observers used this trick is not known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The Earth turns 360 degrees in 24 hours, which is 1 degree every 4 minutes. So the Sun's noon reaches Kolkata about an hour before it reaches Mumbai. Once, each big city kept its own time. Railways and the telegraph made that confusing, because a timetable needs one time. From 1906 the government used one time for the country, taken from a line that passes near Mirzapur in Uttar Pradesh. A watch in Dibrugarh in Assam and a watch in Dwarka in Gujarat now show the same time. Their sundials differ by about an hour and three quarters. An earlier lesson showed that the Sun's noon is rarely at 12 on the clock. This is the second reason why."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "The Mars rovers Spirit and Opportunity, which landed in 2004, each carried a small sundial. Scientists used its shadow to set the cameras' colours, and it was also made as a teaching tool for children on Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A honeybee who finds flowers flies home and dances on the comb. The Austrian scientist Karl von Frisch found, over many years of tests, that the angle of her dance matches the angle between the Sun and the food. The Sun moves about 15 degrees each hour, and the bees allow for this. A bee who dances an hour later changes her angle, even inside a dark hive. Young sunflower plants turn their tops from east to west through the day and turn back at night. In 2016 a team including Hagop Atamian and Stacey Harmer showed that an inner daily rhythm guides this turning. What a bee or a sunflower experiences while doing this is not known."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "The Sun looks a little higher in the sky than it really is when it is near the horizon, because the air bends its light."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Daylight in the north-east starts and ends earlier than in western India, by nearly two hours at the far ends of the country. Matching the clock to the Sun there would save electricity and suit sleep and school hours."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "The clock in Dibrugarh and the clock in Dwarka show the same time while their sundials differ by about an hour and three quarters. Which is telling the truth, the clock or the shadow?"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story. The girls, the mason and the parcel are imagined. What is real: the Samrat Yantra in Jaipur, the latitudes of Jaipur and Chennai, and the fact that a flat sundial marked for one latitude shows the wrong afternoon hours at another. Worked out by sum: used in Chennai in June, a Jaipur dial reads about 15 minutes fast at two hours past noon and about 25 minutes fast at four hours past noon. It is right at noon, and near the days of equal day and night it is out by only a few minutes."
+  },
+  {
+   "op": "set",
+   "path": "story.text.1",
+   "value": "It kept good time. Every Sunday she checked the dial against the shadow of the great Samrat Yantra, and the two agreed. So in May she wrapped the dial in three layers of newspaper and posted it to her friend Nila in Chennai, with a note. 'Point the tall end of the triangle north. Then you will never need a watch.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "By afternoon she was not so sure. It was June now. Her aunt had drawn a plain shadow stick on the terrace floor years ago, with chalk marks for each hour, made by following the shadow through a whole day. When the chalk marks said two hours past noon, Mehrunissa's dial said a quarter of an hour more. At four o'clock by the chalk marks, it was about twenty-five minutes ahead. Nila sent a message. 'Your sundial runs fast in the afternoon.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.4",
+   "value": "Mehrunissa was hurt. 'It is not fast. It was right every Sunday for three months. Your Sun must be wrong.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Two Sticks test, the pencil and the ruler were different heights. Yet for each one, shadow divided by height should give nearly the same number. At that moment every upright thing in your town shared that number: each tree, each tower, each child. The triangle on your paper and the triangle between a mountain and the Sun had the same angles. One shape was repeated at every size, from your floor to the sky."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A 10 centimetre pencil and a 20 centimetre ruler, measured in the same sunlight in the same minute, should give nearly the same shadow number. A drawing ten times smaller should predict the real torch shadow to within a centimetre or two."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "In paraphrase: the Sun never really sets or rises. When people think the Sun is setting, it has only reached the end of the day and turned, making night on this side and day on the other."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "Draw It First, then Two Sticks, One Number. Part 1 (any day, a dim room): a 10 centimetre pencil stands in a lump of atta dough on a sheet of paper on the floor. A small torch rests on a stack of books. For four set-ups, the family measures the lamp's height and its distance from the pencil, makes a scale drawing ten times smaller, rules the line from lamp through pencil top to floor, and predicts the shadow length. Only then is the torch switched on and the real shadow measured, three tries each. The child does not know beforehand how close a drawing can come. Part 2 (direct sunlight): a 10 centimetre pencil and a 20 centimetre ruler stand upright side by side. The child measures both shadows within one minute, divides each by the height, and compares the two numbers. Then the child draws the triangle and reads the Sun's height angle with a paper protractor. Backup for cloudy weeks: put the torch as far away as you can, at least 3 metres, about 1.5 metres high, and use a 5 centimetre and a 10 centimetre stick. The two numbers should come out within about one part in twenty of each other."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.16",
+   "value": "Story: the sums for a flat dial marked for 27 degrees but used at 13 degrees (worked out by program: about 15 minutes fast at two hours past noon and 25 at four hours past noon in June, a few minutes in March). Jaipur's latitude is nearer 26.9 degrees."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "The whole instrument is about 27 metres high, and its shadow is said to move about 1 millimetre each second."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Ask for the guess and the reason, and write both at the top of the page. Do not say who is right. The torch will answer. Tape two sheets together, or use a strip of paper at least 60 centimetres long, so that the longest shadow still falls on the paper."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Backup for a cloudy week: put the torch as far from the sticks as you can, at least 3 metres. Its lamp should be about 1.5 metres above the floor. Use a 5 centimetre stick and a 10 centimetre stick. The numbers will come out close to each other, within about 1 part in 20, but not exactly the same."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "For each beam, divide the shadow by 5 to get the shadow number. Write the table: angle, shadow, shadow number. Check that the 45 degree number is 1. Then guess the angle for a shadow number of 2. It falls just past the 30 degree row, between the 30 and 15 degree rows."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "From late March to late September the shadow falls on the top face. From late September to late March the Sun is on the other side of the dial plate, so the shadow falls on the underside. Draw the lines on the underside too, as a mirror copy, if you start in winter. A paper dial is accurate to about 5 to 10 minutes. Near the two days of equal day and night (about 20 March and 23 September) the Sun skims the dial plate edge-on, so the shadow is faint or missing. Try again a week or two later."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.6.do",
+   "value": "Work out what your town's longitude predicts. Find how many degrees your town's longitude is east or west of 82.5. Multiply that number of degrees by 4 to get minutes. If your town is east of the line, the dial is ahead. If it is west, the dial is behind. Compare this with your average gap. Write what could explain any difference."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.p",
+   "value": "A watch in Dwarka and a watch in Dibrugarh show the same time. Their sundials differ by about an hour and three quarters. Why?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "A neighbour in Assam says she gets up with the Sun every morning."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "She is very proud of it, until we remind her that in June the Sun is up by 4:30."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "A sundial. It tells the time only when it is sunny, and it never needs a battery."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why is a ruled line good at predicting a torch's shadow?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "Because light goes in straight lines, and so does the ruled line."
+  }
+ ]
+}

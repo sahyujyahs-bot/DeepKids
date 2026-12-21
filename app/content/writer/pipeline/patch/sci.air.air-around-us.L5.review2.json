@@ -1,0 +1,124 @@
+{
+ "unit": "sci.air.air-around-us.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Carbon dioxide is a very small part of air, and it does two very large jobs. First, plants take it in through tiny openings in their leaves. Using sunlight, they join it with water to make sugar. Most of the dry weight of a tree is carbon that came out of the air. Second, carbon dioxide holds heat that would otherwise leave the Earth, so it helps set the temperature of the whole planet. Animals, fires and engines put carbon dioxide into the air. Before factories, there were close to 280 particles of it in every million of air. Now there are close to 425, and the number is rising."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "How strong is the push? At the seashore, the air presses on every square centimetre with a force equal to the weight of about one kilogram. A square centimetre is about the size of a fingernail. Your open hand is about 60 square centimetres, so the air presses on your palm like a 60 kilogram load. On a table top one metre square, the push equals the weight of about 10 tonnes, which is two elephants. Scientists measure pressure in pascals. Sea-level pressure is close to 101,000 pascals. Weather reports use hectopascals or millibars, and give it as about 1013."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "On 18 August 1868, during an eclipse watched from Guntur in Andhra Pradesh, the French astronomer Jules Janssen saw a bright yellow line in the Sun's light. It was later shown to belong to a new element. It was named helium, after the Greek word for the Sun."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Chemical traces suggest that cyanobacteria were releasing oxygen long before it collected in the air about 2.4 billion years ago. The gap was hundreds of millions of years. Scientists propose that rocks, volcanic gases or the sea soaked it up. The full account is still argued."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "He examined the paths of thousands of satellites. They can complete orbits down to about 80 kilometres. He argues that 80 kilometres is the better line, and that the United States already uses it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "The molecules of a gas are always moving fast, in all directions. At room temperature the molecules in air move at about 500 metres each second. They collide with one another billions of times each second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.one_view",
+   "value": "That gases mix and spread because their molecules keep moving is shown by many experiments, such as the smell of perfume crossing a room. Only the older debate about whether atoms are real is covered in the view above."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "For most of history, people in many lands counted air as one of the few basic ingredients of the world. They were not careless. Air cannot be seen or split by hand, and it seems the same everywhere. These thinkers also noticed real things. Air can be felt though not seen. It takes up room. Living beings stop living when it is taken away. Only when chemists learned to trap and weigh gases, in the 1700s, did air turn out to be a mixture. The old question behind these accounts, what breath has to do with being alive, is still worth asking. Here the word \"life\" is used as everyone uses it, for beings that grow, feed and breathe. Science has no final definition of life, and what breath has to do with being alive is still open."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Air is one substance that is used up bit by bit",
+    "Air has several gases, and only one of them joins with iron",
+    "The tumbler was too small for the iron"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "draw",
+    "p": "Draw a square of 100 small squares. Colour it to show how much of dry air is nitrogen, oxygen and argon.",
+    "a": "A 10 by 10 square with 78 squares for nitrogen, 21 for oxygen and 1 for argon. Everything else fits in a corner of the last square.",
+    "why": "A picture of 100 equal parts shows the recipe of air at a glance.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "Why does water boil sooner in Ooty than in Chennai?",
+    "a": "Less air is sitting on its head."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "What do you call a balloon that climbs a mountain?",
+    "a": "A growing concern."
+   }
+  },
+  {
+   "op": "set",
+   "path": "story.text.2",
+   "value": "'The air inside is pushing out,' said Stanzin, the girl from next door, who was also ten and had been sent to make friends. 'The air inside is Chennai air. It was packed when the air outside pushed back hard. Here the outside air pushes less. So your Chennai air is winning.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "'It will have a surprise in Chennai,' said Stanzin."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Electron",
+    "meaning": "A tiny particle that carries a little electric charge. Electrons move around the centre of every atom.",
+    "example": "A flash of lightning is a huge number of electrons rushing through the air.",
+    "art": "An atom drawn as a dot with a tiny dot circling it."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Orbit",
+    "meaning": "The curved path of one thing round another, held by gravity.",
+    "example": "The Moon is in orbit round the Earth, and the space station is in orbit too.",
+    "art": "The Earth with a small dot circling it along a curved line."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Eclipse",
+    "meaning": "The time when one object in the sky moves in front of another and hides it for a while.",
+    "example": "In a total eclipse of the Sun, the Moon covers the Sun and the day turns dark for a few minutes.",
+    "art": "The Moon in front of the Sun, with a bright ring round the edge."
+   }
+  }
+ ]
+}

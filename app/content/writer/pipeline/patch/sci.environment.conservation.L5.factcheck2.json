@@ -1,0 +1,27 @@
+{
+ "unit": "sci.environment.conservation.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "High in the Nilgiri and Palani hills of Tamil Nadu and Kerala, the land is a patchwork. Short dense forest called shola fills the folds of the hills. Open grass covers the tops. For more than a century, foresters saw the grass as empty land. They planted it with wattle, eucalyptus and pine from other continents, for bark, paper and firewood. They believed they were improving the hills. Later, scientists drilled into old bogs and studied the pollen and carbon in each layer. The grass had been there for thousands of years, long before the foresters came. The grassland also soaks up rain and feeds streams through the dry months. The planted trees drink more of that water, and they spread by themselves into the grass that remains."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in the Nilgiri hills of Tamil Nadu. Kayal, her aunt Poongodi, Sahana and Rani are imagined. What is real: foresters planted Australian wattle on the hill grasslands for many decades, old registers listed such land as wasteland, pollen in bogs shows grass has grown there for thousands of years, grassland feeds streams in the dry months, the Nilgiri tahr and the Nilgiri pipit need open grass, the Toda people graze buffaloes there, and forest tree seedlings have been found growing under some old wattle. What the hills should look like in fifty years is not agreed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Tirukkural chapter on rain and the Bishnoi twenty-nine rules of about 1485 CE, as paraphrases: a reader of those texts to confirm."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only, written on paper and never tried at home. Main investigation, The Biscuit Mine: one biscuit with visible chips or fruit pieces for each miner (a chocolate-chip biscuit, or a slice of fruit bun with tutti-frutti), a toothpick, a sheet of squared paper and a pencil. The child traces the biscuit's outline, guesses how many chips there are, then mines for ten minutes, placing each chip in a row and noting the minute. Afterwards the child tries to restore the land by pushing all the crumbs back inside the outline and then tries to lift it as one piece. Expected pattern: the first chips come out quickly from the surface, later chips take longer and break more biscuit, and the crumb heap fills the outline but cannot be lifted whole. Three biscuits, or three miners, because one biscuit can be unusual. Weakness: this is a well-known classroom activity, and a biscuit is not rock or forest, so the steps must say what the model shows and what it does not. A dry, crumbly biscuit works. A soft cake does not. Backup: a thick disc of stiff atta dough with fifteen raisins pressed inside, dried for two hours. An adult supervises the toothpick. Mined food that has touched the table is not eaten. The routine helper must not reuse Beans in the Jar, the Borewell in a Tub, the Kitchen Seed Bank, Fingerprints and Stripes, the Shrinking Forest Test, the Coin Years Test, the Bread Forest, the Village Meeting, the Tilted Tray Rain Test, Hold the Hill, the Pond Council game or How Many Tigers Can a Forest Feed, which other lessons already have. No activity sends a child into a forest or near wild animals. Fact check pass 1, 13 Dec 2026: 10 items checked. Fine 5 (tiger estimates and 58 reserves, 15 lakh package, Soliga rights of 2011, Niyamgiri twelve assemblies, Costanza 1997). Corrected 3 (Kudremukh wording, bustard count and court orders, lions 891). Softened 1 (Richharia and Deb figures). Still unverified 1 (Nilgiri grassland age). Second fact check (13 Dec 2026): 1 confirmed, 0 corrected, 1 softened, 1 left."
+  }
+ ]
+}

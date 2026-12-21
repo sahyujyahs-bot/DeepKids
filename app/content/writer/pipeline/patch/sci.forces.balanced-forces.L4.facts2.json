@@ -1,0 +1,27 @@
+{
+ "unit": "sci.forces.balanced-forces.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "One newton is about the weight of 100 grams; air pressure about 10 newtons on each square centimetre; Earth's mass about 6 followed by 24 zeros in kilograms.",
+    "Simon Stevin 1586 (loop of beads); Archimedes, On the Equilibrium of Planes; the Mohist Canon's statement on force and its passages on the balance beam (Graham's translation not opened); Aristotle, Philoponus, Ibn Sina, Galileo 1638, Newton 1687.",
+    "Large raindrops fall at about 9 metres per second; a skydiver spread flat falls at about 200 km per hour and about 20 km per hour under a parachute.",
+    "Pied kingfishers hover; Harappan and Dholavira weights in doubling steps.",
+    "Vadamvali at Onam, women's teams, contests sorted by team weight; Rath Yatra chariots pulled by thousands. (Tug of war in the Olympics from 1900 to 1920 and the UNESCO 2015 listing are confirmed.)",
+    "The Thanjavur dancing doll's weighted base; Bandra-Worli Sea Link as a cable-stayed bridge; Taipei 101's 660-tonne damper; Meghalaya root bridges; gecko toes with millions of fine hairs.",
+    "Mark Jaffe 1973; Gagliano and Mancuso on plant behaviour; Robert Brown 1827, Einstein 1905, Perrin 1908.",
+    "Sun about 4.6 billion years old, collapsing in under an hour without pressure; Chandrasekhar's 1930 voyage at 19, the 1.4 Suns limit, Eddington's 1935 objection and wording, the 1983 Nobel Prize.",
+    "Aditya-L1: Nigar Shaji as project director; Lagrange 1772. (About 15 lakh km and the orbit reached in January 2024 are confirmed.)",
+    "Mach 1883, Hertz 1894, Wilczek 2004, Milgrom 1983; Voyager 1 coasting; du Chatelet's 1759 translation as the standard French version.",
+    "Bhagavad Gita 2.48, Heraclitus fragment 51, Tao Te Ching 77, Madhvacharya's Dvaita."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 0 confirmed in full, 0 corrected, 0 softened, 11 left, 2 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is."
+  }
+ ]
+}

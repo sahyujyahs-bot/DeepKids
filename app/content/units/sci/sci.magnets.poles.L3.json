@@ -110,7 +110,8 @@
     }
    ],
    "art": "A bar magnet with N and S labels, paper clips bunched at each end, and an arrow from N towards a compass rose.",
-   "context": "This card explains what the poles of a magnet are, and how to tell north from south."
+   "context": "This card explains what the poles of a magnet are, and how to tell north from south.",
+   "tier": "req"
   },
   {
    "concept": "Unlike poles attract, like poles repel",
@@ -132,7 +133,8 @@
     }
    ],
    "art": "Three pairs of bar magnets: N facing S with arrows together, N facing N and S facing S with arrows apart.",
-   "context": "This card gives the rule for when two magnets attract and when they repel."
+   "context": "This card gives the rule for when two magnets attract and when they repel.",
+   "tier": "req"
   },
   {
    "concept": "A magnet that is free to turn ends up attracting",
@@ -154,7 +156,8 @@
     }
    ],
    "art": "Two bar magnets on floating lids: first pushing apart, then one turning round, then stuck together north to south.",
-   "context": "This card explains what you saw in the Magnet Boats experiment: why a pushed-away magnet does not stay away."
+   "context": "This card explains what you saw in the Magnet Boats experiment: why a pushed-away magnet does not stay away.",
+   "tier": "rec"
   },
   {
    "concept": "Iron is attracted by both poles",
@@ -176,7 +179,8 @@
     }
    ],
    "art": "A paper clip stuck to the N end and another stuck to the S end of a bar magnet, with small S and N letters on the clips' touching ends.",
-   "context": "This card explains why repelling is the sure test of a magnet."
+   "context": "This card explains why repelling is the sure test of a magnet.",
+   "tier": "req"
   },
   {
    "concept": "Cut a magnet, and you get two magnets",
@@ -198,7 +202,8 @@
     }
    ],
    "art": "A bar magnet cut into two, then four, pieces, each piece with its own N and S labels and tiny arrows inside all pointing the same way.",
-   "context": "This card explains why you can never get a north pole on its own by cutting a magnet."
+   "context": "This card explains why you can never get a north pole on its own by cutting a magnet.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's far north is a magnetic south pole",
@@ -220,7 +225,8 @@
     }
    ],
    "art": "The Earth with a giant bar magnet drawn inside, its S end under the Arctic, and a small compass needle with its N end pointing up towards it.",
-   "context": "This card explains a puzzle about the names of the poles."
+   "context": "This card explains a puzzle about the names of the poles.",
+   "tier": "rec"
   },
   {
    "concept": "Bendy fridge magnets have many poles",
@@ -242,7 +248,8 @@
     }
    ],
    "art": "Close-up of a bendy fridge magnet's back, with thin stripes coloured red and blue in turn.",
-   "context": "This card explains what you feel when you slide two bendy fridge magnets over each other."
+   "context": "This card explains what you feel when you slide two bendy fridge magnets over each other.",
+   "tier": "rec"
   },
   {
    "concept": "Could a north pole exist on its own?",
@@ -264,7 +271,8 @@
     }
    ],
    "art": "A scientist in a 1980s laboratory watching a single spike on a long paper chart from a coil of wire.",
-   "context": "This card is about an open question: can a north pole exist without a south pole?"
+   "context": "This card is about an open question: can a north pole exist without a south pole?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -401,10 +409,10 @@
   ],
   "art": [
    "A small wooden toy workshop in Channapatna, with bright red, yellow and green wooden carriages on a bench, a grandmother at a lathe and a girl watching.",
-   "A grandfather pushing a green wooden toy carriage that slides away from a yellow one on the workbench.",
+   "A green wooden toy carriage sliding away from a yellow one on a workbench, curved motion lines behind it, the gap between them clear. Close view, bright Channapatna-style toys. No people.",
    "A girl floating a plastic tiffin lid with a round magnet standing on it in a big tub of water, with an old brass compass beside the tub.",
-   "Rows of round magnets on the bench, some with red dots and some with blue dots, and the grandfather testing one near a red dot.",
-   "A long wooden toy train of many coloured carriages, all joined, being packed into a box addressed to Bengaluru."
+   "Rows of round magnets laid on a wooden bench; some have a red dot, some a blue dot. One magnet is held near a red dot and pushes away. Top view, bright, simple.",
+   "A long wooden toy train of many bright coloured carriages, all joined, being packed into a cardboard box with a label addressed to Bengaluru. Tissue paper and tape beside it. Simple, warm."
   ]
  },
  "how_we_found_out": {
@@ -599,7 +607,8 @@
      ],
      "think": "The boats pushed apart only for a moment. What does that tell you about magnets that are free to turn?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet Boats: what does a pushed-away magnet do?\": 2 bar magnets, 2 plastic lids about as wide as your hand, widest plastic tub, ruler, strip of paper or tape and a pen, phone with a compass app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -738,7 +747,8 @@
      ],
      "think": "The stripes of poles are only on the magnetic face. Which side sticks to a fridge?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bumpy Slide: how many poles does a fridge magnet have?\": 2 bendy flat fridge magnets, ruler, pair of scissors, steel paper clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -812,7 +822,8 @@
      "kid": "Pulling together is called attract. Pushing apart is called repel. The ends are called poles.",
      "think": "When you chased the magnet across the table, it often turned round. Why might it do that?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Push You Can Feel\": 2 bar magnets, smooth table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -899,7 +910,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet or Plain Iron? The Wrapped Mystery\": 2 bar magnets, steel bolt, 2 sheets of newspaper and some tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -974,7 +986,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Floating Rings on a Pencil\": 3 or 4 ring magnets with a hole wider than a pencil, round pencil, lump of clay or dough. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1042,7 +1055,8 @@
      "kid": "Split one half again. Does each new piece still have a pointed end and a flat end?",
      "think": "Is there a piece so small that it has only a north pole?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build the Magnet Inside\": about 20 toothpicks or matchsticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1306,7 +1320,8 @@
      "art": "A child pushing the car along a track of books with a hand-held magnet, a gap between the two magnets.",
      "caption": "2. Drive it along a track by repelling. No touching."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Repel Racer\": empty matchbox or a small cardboard box, 4 bottle caps, 2 bar magnets, tape and scissors, long table or a smooth floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1394,7 +1409,8 @@
      "art": "Ring magnets hovering on a pencil, with a sheet of paper slid into the gap.",
      "caption": "2. Find a way to stop it turning. Test with a sheet of paper."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make a Magnet Hover\": 2 bar magnets or ring magnets, pencils, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -2496,7 +2512,7 @@
    "Every time you cut a magnet, a new north pole and a new south pole appear together. What does that tell you about whether a north pole can exist alone?",
    "Attracting and repelling are one force. Why do we still use two words for them?"
   ],
-  "art": "Two magnet boats on a tub of water, drawn three times: pushing apart, one turning, and then resting together, north against south, with ripples spreading."
+  "art": "Two magnet boats on a tub of water drawn three times in a row: pushing apart with ripples, one turning round, then resting together north against south with ripples spreading. Arrows show the movement. Simple, top view."
  },
  "plan": {
   "start_options": [

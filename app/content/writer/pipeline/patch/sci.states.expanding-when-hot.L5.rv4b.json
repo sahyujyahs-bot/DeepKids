@@ -1,0 +1,67 @@
+{
+ "unit": "sci.states.expanding-when-hot.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people turned the swelling of a liquid into degrees, and why different liquids give different answers. You also find out why water is the worst liquid of all for the job. Then you follow water down to freezing, where it swells when almost everything else shrinks."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The same bottle, straw and clay stay in place for all three marks. Each bath is big enough that the bottle changes its temperature by only a few degrees, and each wait is the same length. The warm bath cools a little when the cold bottle goes in, so the warm mark is the level in the bath as it then is. The mixture is made from the same cold and warm water as the marks. The test is run a second time with a fresh mixture, this time with the bottle moved in from the ice bath. The bottle shifts a mixture's temperature by a few degrees. It shifts it up when it comes from the warm side and down when it comes from the cold side, so the average of the two is fairer."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "fridge-cold water with plenty of ice (two trays or more), in a deep, narrow pot or bucket. It should be about 15 to 20 centimetres across and hold at least 3 litres"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "A grown-up mixes six mugs of the ice-cold water, with no ice, and six mugs of the warm water. The mixture must be deep enough to cover the bottle up to its shoulder. Do this in the clean third pot. Move the bottle in for 10 minutes. Mark the level 'mix'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "At the bottom of a deep freshwater lake in winter, the water is at about 4 degrees Celsius. Water at that temperature is the heaviest, so it sinks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "The kelvin is now defined by giving an exact value to the Boltzmann constant. This is the number that links the temperature of a thing to the average energy of movement of its particles."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Hospital studies compared infrared forehead readings with readings taken inside the body. Forehead readings scatter more. Sweat, and coming in from the cold or the heat, also affect them. They are still useful for a quick check. A grown-up who is worried about a fever should ask a doctor, and in an emergency in India call 112."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A water thermometer is marked in ice-cold water and in warm water. A half-and-half mixture should stand somewhere between a tenth and a quarter of the way up, not halfway. A different liquid gives a different place for the same mixture."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "The water level of a thermoscope moved with the weather as well as with heat. That fault was cured in Florence about 1654. Glassblowers working for Ferdinand II de' Medici filled a bulb and tube with coloured spirit of wine, which is alcohol. They melted the top of the tube shut. Now the outside air could not push on the liquid. Only heat could move it. These thermometers were beautiful and were sent across Europe. But each maker put the marks wherever they liked. One had 50 marks, another 100, another 300. A reading in Florence could not be compared with a reading in Paris. People had an instrument. They did not yet have a shared way to put numbers on it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "So which liquid should go in the tube? Makers settled on two. Mercury is a metal that is liquid at room temperature. Mercury expands very evenly, is easy to see, does not wet the glass and conducts heat quickly, so it settles fast. But mercury freezes at about minus 39 degrees Celsius, and it is poisonous. Alcohol stays liquid down to about minus 114 degrees, so it serves in the coldest places. But alcohol boils at about 78 degrees and expands less evenly. It is colourless until dyed, and it wets the glass, so drops can be left behind in the tube. No liquid is good at everything. Each thermometer is a choice made for one range and one use."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Vaccine fridges keep a thermometer that shows the lowest and the highest temperature reached. Health workers then know the vaccines never froze or grew too warm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "In Dras in Ladakh, winter nights can fall below minus 30 degrees Celsius. Weather stations there cannot rely on mercury, which would be close to freezing solid."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

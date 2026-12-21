@@ -95,7 +95,7 @@ In 1800 the astronomer William Herschel, in England, split sunlight into colours
 - e.g. Hold your palm near a wall that has stood in the afternoon sun, without touching it. You feel its warmth across the gap, and most of that warmth arrives as infrared.
 - e.g. A TV remote sends its commands as flashes of infrared light.
 - e.g. A coal fire or an electric heater glows red, but most of what they send out is infrared.
-- **Émilie du Châtelet, a French scientist, in an essay on fire written in the 1730s:** More than sixty years before Herschel, historians report, she reasoned that different colours of light carry different amounts of heat. She also suggested that there may be rays we cannot see. Her guess is often left out of the story.
+- **Émilie du Châtelet, a French scientist, in an essay on fire written in the 1730s:** More than sixty years before Herschel, historians report, she suggested that different colours of light may carry different amounts of heat. She also suggested that the light of other suns may hold colours that are not found in our sunlight. Her guess is often left out of the story.
 - **Physicists of the early 1800s, and the Italian physicist Macedonio Melloni in the 1830s:** Many at first took heat rays and light rays to be two different things. Melloni's experiments showed that heat rays can be reflected and bent just as light can. That pointed to one family of waves.
 ### Every thing glows, and the temperature decides the wavelength · *defined*
 **Definition:** Every object gives off electromagnetic waves because of its temperature. The hotter the object, the shorter the wavelength at which it glows most strongly.
@@ -148,7 +148,7 @@ In November 1895 the German physicist Wilhelm Röntgen was passing electricity t
 **Definition:** Ionising radiation is light with enough energy in each photon to knock electrons out of atoms. X-rays, gamma rays and the shortest ultraviolet are ionising. Ionising radiation can damage the DNA in living cells.
 
 An X-ray photon carries thousands of times the energy of a visible one. It can knock an electron right out of an atom. Light that can do this is called ionising. In a living cell, that can break DNA. The cell repairs most breaks, but not always correctly. So X-rays are used with care. A medical X-ray uses a very small dose for a fraction of a second. The radiographer, who takes many each day, stands behind a screen. Parts of your body that are not being pictured may be covered with a heavy apron. A doctor asks for an X-ray only when the picture is worth the small risk. Nobody makes X-rays at home, and there is no safe way to try. The early workers did not know the danger, and some were badly hurt.
-- e.g. Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison is said to have stopped his X-ray work after that.
+- e.g. Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison is said to have stopped his X-ray work because of what happened to Dally.
 - e.g. During the First World War, Marie Curie fitted cars with X-ray machines and drove them to field hospitals. Her daughter Irène helped her. Surgeons used the pictures to find bullets.
 - e.g. A single chest X-ray gives a dose similar to a few days of the natural radiation everyone receives from rocks, food and space.
 ### X-rays show the shapes of molecules and the hottest places in space · *defined*

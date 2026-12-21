@@ -1,0 +1,306 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Phase",
+     "meaning": "Another word for a state of matter: solid, liquid or gas.",
+     "example": "Ice, water and steam are three phases of water.",
+     "art": "A labelled drawing that shows this scene: Ice, water and steam are three phases of water."
+    },
+    {
+     "term": "Phase map",
+     "meaning": "A map with temperature across and pressure up, showing which phase a pure substance prefers at each spot.",
+     "example": "On the map for water, 25 degrees Celsius and the air's push is a spot in the liquid region.",
+     "art": "A labelled drawing that shows this scene: On the map for water, 25 degrees Celsius and the air's push is a spot in the liquid region."
+    },
+    {
+     "term": "Pressure",
+     "meaning": "How hard something pushes on each square centimetre of a surface.",
+     "example": "The air pushes on a pot lid with about the weight of a kilogram on each square centimetre.",
+     "art": "A labelled drawing that shows this scene: The air pushes on a pot lid with about the weight of a kilogram on each square centimetre."
+    },
+    {
+     "term": "Kilopascal",
+     "meaning": "A unit of pressure. One kilopascal is 1,000 pascals. Air at sea level pushes with about 101 kilopascals.",
+     "example": "At Leh the air pushes with about 66 kilopascals.",
+     "art": "A labelled drawing that shows this scene: At Leh the air pushes with about 66 kilopascals."
+    },
+    {
+     "term": "Vapour",
+     "meaning": "A substance in its gas form, when it is usually a liquid or a solid at room conditions.",
+     "example": "Water vapour is the clear, invisible gas in the air above a hot cup of tea.",
+     "art": "A labelled drawing that shows this scene: Water vapour is the clear, invisible gas in the air above a hot cup of tea."
+    },
+    {
+     "term": "Vapour pressure",
+     "meaning": "The push of a liquid's own vapour when the liquid and its vapour sit together in balance.",
+     "example": "Water at 20 degrees Celsius has a vapour pressure of about 2.3 kilopascals.",
+     "art": "A labelled drawing that shows this scene: Water at 20 degrees Celsius has a vapour pressure of about 2.3 kilopascals."
+    },
+    {
+     "term": "Boiling point",
+     "meaning": "The temperature at which a liquid's own push becomes as strong as the push of everything around it. It changes with pressure.",
+     "example": "Water boils at about 100 degrees in Chennai and about 88 in Leh.",
+     "art": "A labelled drawing that shows this scene: Water boils at about 100 degrees in Chennai and about 88 in Leh."
+    },
+    {
+     "term": "Melting line",
+     "meaning": "The line on a phase map where a solid and its liquid sit together in balance.",
+     "example": "A glass of iced water sits on the melting line of water, near 0 degrees Celsius.",
+     "art": "A labelled drawing that shows this scene: A glass of iced water sits on the melting line of water, near 0 degrees Celsius."
+    },
+    {
+     "term": "Triple point",
+     "meaning": "The one spot on a phase map where solid, liquid and vapour sit together in balance.",
+     "example": "The triple point of water is at 0.01 degrees Celsius and about 0.6 kilopascals.",
+     "art": "A labelled drawing that shows this scene: The triple point of water is at 0.01 degrees Celsius and about 0.6 kilopascals."
+    },
+    {
+     "term": "Critical point",
+     "meaning": "The end of the boiling line on a phase map. Above it, liquid and gas cannot be told apart.",
+     "example": "Water's critical point is at 374 degrees Celsius and about 22,000 kilopascals.",
+     "art": "A labelled drawing that shows this scene: Water's critical point is at 374 degrees Celsius and about 22,000 kilopascals."
+    },
+    {
+     "term": "Supercritical fluid",
+     "meaning": "A fluid above its critical point, which is neither a usual liquid nor a usual gas.",
+     "example": "Supercritical carbon dioxide is used to take caffeine out of tea and coffee beans.",
+     "art": "A labelled drawing that shows this scene: Supercritical carbon dioxide is used to take caffeine out of tea and coffee beans."
+    },
+    {
+     "term": "Sublimation",
+     "meaning": "A solid turning straight into vapour without becoming a liquid first.",
+     "example": "A camphor tablet in a cupboard shrinks and leaves a smell, with no puddle.",
+     "art": "A labelled drawing that shows this scene: A camphor tablet in a cupboard shrinks and leaves a smell, with no puddle."
+    },
+    {
+     "term": "Deposition",
+     "meaning": "Vapour turning straight into a solid without becoming a liquid first.",
+     "example": "Frost on the coil inside a fridge's freezer forms from vapour turning straight to ice.",
+     "art": "A labelled drawing that shows this scene: Frost on the coil inside a fridge's freezer forms from vapour turning straight to ice."
+    },
+    {
+     "term": "Evaporation",
+     "meaning": "Water turning into vapour at its surface, without boiling.",
+     "example": "A wet cloth on a line dries as its water evaporates into the air.",
+     "art": "A labelled drawing that shows this scene: A wet cloth on a line dries as its water evaporates into the air."
+    },
+    {
+     "term": "Dissolved air",
+     "meaning": "Air that is mixed into water so finely that it cannot be seen.",
+     "example": "Tiny bubbles on the wall of a cold glass of water left in a warm room come from dissolved air.",
+     "art": "A labelled drawing that shows this scene: Tiny bubbles on the wall of a cold glass of water left in a warm room come from dissolved air."
+    },
+    {
+     "term": "Syringe",
+     "meaning": "A plastic tube with a sliding plunger inside. The kind used here has no needle and comes from a chemist.",
+     "example": "A syringe with its tip sealed works as a small box in which you can lower the pressure.",
+     "art": "A labelled drawing that shows this scene: A syringe with its tip sealed works as a small box in which you can lower the pressure."
+    },
+    {
+     "term": "Plunger",
+     "meaning": "The sliding part inside a syringe that you push or pull.",
+     "example": "Pulling the plunger out makes more room for the air or water inside.",
+     "art": "A labelled drawing that shows this scene: Pulling the plunger out makes more room for the air or water inside."
+    },
+    {
+     "term": "Pressure cooker",
+     "meaning": "A closed pot that holds steam in, so the pressure inside rises and the water gets hotter than 100 degrees.",
+     "example": "In a pressure cooker in a kitchen in Kochi, rice cooks faster because the water is hotter.",
+     "art": "A labelled drawing that shows this scene: In a pressure cooker in a kitchen in Kochi, rice cooks faster because the water is hotter."
+    },
+    {
+     "term": "Steriliser",
+     "meaning": "A machine that kills germs, often with steam under pressure.",
+     "example": "A hospital steriliser holds steam at about 121 degrees Celsius for 15 to 20 minutes.",
+     "art": "A labelled drawing that shows this scene: A hospital steriliser holds steam at about 121 degrees Celsius for 15 to 20 minutes."
+    },
+    {
+     "term": "Freeze-drying",
+     "meaning": "Drying frozen food or medicine by lowering the pressure, so the ice turns straight to vapour.",
+     "example": "Instant coffee and some vaccines are freeze-dried.",
+     "art": "A labelled drawing that shows this scene: Instant coffee and some vaccines are freeze-dried."
+    },
+    {
+     "term": "Dry ice",
+     "meaning": "Solid carbon dioxide. It turns straight to gas at everyday pressure, at about minus 78 degrees Celsius.",
+     "example": "A box of ice cream sent by post can be kept cold with dry ice, and it leaves no wet mess.",
+     "art": "A labelled drawing that shows this scene: A box of ice cream sent by post can be kept cold with dry ice, and it leaves no wet mess."
+    },
+    {
+     "term": "Metastable",
+     "meaning": "Staying in a form that the map does not favour, because the change is far too slow to see.",
+     "example": "A diamond is metastable at the Earth's surface, and graphite is the steady form.",
+     "art": "A labelled drawing that shows this scene: A diamond is metastable at the Earth's surface, and graphite is the steady form."
+    },
+    {
+     "term": "Superfluid",
+     "meaning": "A liquid that flows with no rubbing at all. Helium does this at very low temperatures.",
+     "example": "Superfluid helium can creep up the wall of a dish and over the rim.",
+     "art": "A labelled drawing that shows this scene: Superfluid helium can creep up the wall of a dish and over the rim."
+    },
+    {
+     "term": "Kelvin",
+     "meaning": "A temperature scale that starts at the lowest temperature there can be. One kelvin step is the same size as one degree Celsius.",
+     "example": "0 degrees Celsius is about 273 kelvin.",
+     "art": "A labelled drawing that shows this scene: 0 degrees Celsius is about 273 kelvin."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A tiny piece of matter that is too small to see, such as an atom or a molecule.",
+     "example": "A drop of water holds more particles than anyone could count.",
+     "art": "A labelled drawing that shows this scene: A drop of water holds more particles than anyone could count."
+    },
+    {
+     "term": "Thermometer",
+     "meaning": "An instrument that measures how hot something is.",
+     "example": "A thermometer in boiling water reads about 88 degrees Celsius in Leh.",
+     "art": "A labelled drawing that shows this scene: A thermometer in boiling water reads about 88 degrees Celsius in Leh."
+    },
+    {
+     "term": "Vacuum",
+     "meaning": "A space with almost no particles in it.",
+     "example": "The space between the stars is close to a vacuum.",
+     "art": "A labelled drawing that shows this scene: The space between the stars is close to a vacuum."
+    },
+    {
+     "term": "Plasma",
+     "meaning": "A hot gas whose particles have been torn into charged pieces. It is the fourth state of matter.",
+     "example": "The Sun is mostly plasma, and so is a bolt of lightning.",
+     "art": "A labelled drawing that shows this scene: The Sun is mostly plasma, and so is a bolt of lightning."
+    },
+    {
+     "term": "Energy",
+     "meaning": "What makes things move, heat up or change. Science has no final definition of it, only ways of measuring it.",
+     "example": "A cook gives energy to water by heating it, and the water boils.",
+     "art": "A labelled drawing that shows this scene: A cook gives energy to water by heating it, and the water boils."
+    },
+    {
+     "term": "Orbit",
+     "meaning": "The curved path of something going round something else.",
+     "example": "A spacecraft in orbit goes round Mars again and again.",
+     "art": "A labelled drawing that shows this scene: A spacecraft in orbit goes round Mars again and again."
+    },
+    {
+     "term": "Condensation",
+     "meaning": "Vapour turning into tiny drops of liquid.",
+     "example": "Drops on the outside of a cold glass of water come from condensation of the vapour in the air.",
+     "art": "A labelled drawing that shows this scene: Drops on the outside of a cold glass of water come from condensation of the vapour in the air."
+    },
+    {
+     "term": "Boiling line",
+     "meaning": "The line on a phase map where liquid and vapour sit together in balance.",
+     "example": "Following the boiling line from Chennai up to Leh, the temperature falls from about 100 to about 88 degrees.",
+     "art": "A labelled drawing that shows this scene: Following the boiling line from Chennai up to Leh, the temperature falls from about 100 to about 88 degrees."
+    },
+    {
+     "term": "Melting point",
+     "meaning": "The temperature at which a solid melts into liquid. For ice it is very nearly 0 degrees Celsius at any ordinary pressure.",
+     "example": "Squeezing ice with 100 times the air's push lowers its melting point only to about minus 0.75 degrees.",
+     "art": "A labelled drawing that shows this scene: Squeezing ice with 100 times the air's push lowers its melting point only to about minus 0.75 degrees."
+    },
+    {
+     "term": "Armstrong limit",
+     "meaning": "The height of about 19 kilometres, above which the air pushes so little that the water in a human body would start to boil.",
+     "example": "Pilots who fly near the Armstrong limit wear pressure suits.",
+     "art": "A labelled drawing that shows this scene: Pilots who fly near the Armstrong limit wear pressure suits."
+    },
+    {
+     "term": "Widom line",
+     "meaning": "A faint line that some scientists find beyond the critical point, where a fluid's properties change fastest. Others find no such line.",
+     "example": "Scientists still argue whether the Widom line is a real border or only a result of what is measured.",
+     "art": "A labelled drawing that shows this scene: Scientists still argue whether the Widom line is a real border or only a result of what is measured."
+    },
+    {
+     "term": "Tardigrade",
+     "meaning": "A tiny animal, smaller than a grain of sand. When their home dries up, they curl into a dry ball, and many wake again when water returns.",
+     "example": "Tardigrades carried dry into open space for some days moved again back on Earth.",
+     "art": "A labelled drawing that shows this scene: Tardigrades carried dry into open space for some days moved again back on Earth."
+    },
+    {
+     "term": "Microbe",
+     "meaning": "A living being too small to see without a microscope.",
+     "example": "Some microbes grow in water hotter than 100 degrees Celsius near deep-sea vents.",
+     "art": "A labelled drawing that shows this scene: Some microbes grow in water hotter than 100 degrees Celsius near deep-sea vents."
+    },
+    {
+     "term": "Graphite",
+     "meaning": "The soft grey form of carbon found in a pencil.",
+     "example": "At the Earth's surface graphite is the steady form of carbon, and diamond is not.",
+     "art": "A labelled drawing that shows this scene: At the Earth's surface graphite is the steady form of carbon, and diamond is not."
+    },
+    {
+     "term": "Helium",
+     "meaning": "A very light gas, used in party balloons, that stays liquid down to the coldest temperatures unless it is squeezed hard.",
+     "example": "Liquid helium cools the strong magnets inside hospital MRI scanners.",
+     "art": "A labelled drawing that shows this scene: Liquid helium cools the strong magnets inside hospital MRI scanners."
+    },
+    {
+     "term": "Carbon dioxide",
+     "meaning": "The gas in fizzy drinks. Its solid form is dry ice.",
+     "example": "Dry ice is solid carbon dioxide, and it turns to gas at about minus 78 degrees Celsius.",
+     "art": "A labelled drawing that shows this scene: Dry ice is solid carbon dioxide, and it turns to gas at about minus 78 degrees Celsius."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "odd",
+    "p": "Which is the odd one out, and why? Sublimation, deposition, melting, freeze-drying.",
+    "a": "Melting, because it goes through liquid, while the other three go from solid to vapour or back with no liquid between",
+    "why": "Sublimation turns a solid straight into vapour, deposition turns vapour straight into a solid, and freeze-drying uses sublimation. Melting makes liquid first.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.views.0.who",
+   "value": "Researchers who report a Widom line, named for the chemist Benjamin Widom"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11",
+   "value": {
+    "t": "mcq",
+    "p": "Diamond is not the steady form of carbon at the surface, yet a diamond ring lasts. Why?",
+    "opts": [
+     "Diamond is heavier than graphite",
+     "The change to graphite is far too slow to see",
+     "Rings are kept at very high pressure",
+     "The map is wrong for carbon"
+    ],
+    "a": 1,
+    "why": "The map says which form is steady, not how fast the change comes. At room temperature the change from diamond to graphite is so slow that nobody will ever see it. Such a form is called metastable.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7",
+   "value": {
+    "t": "mcq",
+    "p": "Why does a pilot who flies about 19 kilometres up wear a pressure suit?",
+    "opts": [
+     "The Sun is too bright there",
+     "The air there is too hot",
+     "Oxygen turns to liquid there",
+     "The air pushes so little that water in the body could start to boil"
+    ],
+    "a": 3,
+    "why": "At body heat, 37 degrees, water's own push is about 6.3 kilopascals. Where the air pushes less than that, the water of the body could boil. The suit keeps enough push on the body.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 25
+  }
+ ]
+}

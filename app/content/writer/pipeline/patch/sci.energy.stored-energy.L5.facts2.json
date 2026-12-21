@@ -1,0 +1,27 @@
+{
+ "unit": "sci.energy.stored-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "Hooke published the rule that a spring stretches in proportion to the force. He first hid it as a puzzle of letters in 1676, and gave the plain Latin two years later: as the stretch, so the force. He kept it secret at first, most likely to protect his claim to it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Nail Pendulum (rise within about 1 to 3 centimetres of the release height) and the marble ramps.",
+    "Krishna's Butter Ball weight: sources give about 250 tonnes but as an estimate, never measured; the text says 'said to weigh about'.",
+    "Catalase speed: one source read says 'millions per second'; the 'up to tens of millions' figure (about 40 million) was not re-sourced here.",
+    "The lightning figure of about a billion joules and its comparison with a home's electricity use: not sourced this pass (published estimates vary widely).",
+    "Wording of Chandogya Upanishad 6.12, Heraclitus fragment 51 and Tao Te Ching 40: needs a reader of the text.",
+    "Mayer's later illness and Leibniz's dates: standard history, not re-fetched."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All sums were checked by calculation. No home test has been run by a family yet. The Nail Pendulum needs a thread about 50 centimetres long, a small heavy bob, and a pencil held out sideways, with a ruler taped on the wall for the height. Never use a real nail or any sharp thing. Keep the pencil's place no more than about 28 centimetres under the pivot, because a shorter thread than the release height makes the thread go slack. Boulders, hills, flasks of fuel and any real lightning are described, never tried. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 6 confirmed, 0 corrected, 1 softened, 6 left."
+  }
+ ]
+}

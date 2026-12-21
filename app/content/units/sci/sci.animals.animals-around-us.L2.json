@@ -108,7 +108,8 @@
     "A frog has bare, damp skin."
    ],
    "perspectives": [],
-   "art": "Five boxes in a row: fur, a feather, scales, a snail shell and smooth frog skin, each with a small drawing of an animal next to the box."
+   "art": "Five boxes in a row: fur, a feather, scales, a snail shell and smooth frog skin, each with a small drawing of an animal next to the box.",
+   "tier": "req"
   },
   {
    "concept": "Counting legs",
@@ -123,7 +124,8 @@
     "A spider has 8 legs."
    ],
    "perspectives": [],
-   "art": "A row of animals from fewest to most legs: an earthworm, a sparrow, a cow, an ant, a spider and a millipede."
+   "art": "A row of animals from fewest to most legs: an earthworm, a sparrow, a cow, an ant, a spider and a millipede.",
+   "tier": "req"
   },
   {
    "concept": "Wings and fins",
@@ -138,7 +140,8 @@
     "A dolphin has fins and is a mammal."
    ],
    "perspectives": [],
-   "art": "A fish with arrows: the tail fin pushing, the fin on the back keeping the fish upright, and a side fin steering."
+   "art": "A fish with arrows: the tail fin pushing, the fin on the back keeping the fish upright, and a side fin steering.",
+   "tier": "rec"
   },
   {
    "concept": "Standing and balance",
@@ -152,7 +155,8 @@
     "A crow standing on one leg keeps adjusting their foot on the wire."
    ],
    "perspectives": [],
-   "art": "Three dough animals on a board: one on two legs falling over, one on three legs standing, one on four legs standing, with a triangle drawn between the three feet."
+   "art": "Three dough animals on a board: one on two legs falling over, one on three legs standing, one on four legs standing, with a triangle drawn between the three feet.",
+   "tier": "rec"
   },
   {
    "concept": "Pets, farm animals and wild animals",
@@ -167,7 +171,8 @@
     "A street dog fed by the whole lane is a community dog."
    ],
    "perspectives": [],
-   "art": "Three circles: a girl with her pet cat, a woman with a goat, and a crow on a water tank on a building."
+   "art": "Three circles: a girl with her pet cat, a woman with a goat, and a crow on a water tank on a building.",
+   "tier": "rec"
   },
   {
    "concept": "Sorting by more than one part",
@@ -181,7 +186,8 @@
     "A penguin has wings and feathers but cannot fly, and a penguin is a bird."
    ],
    "perspectives": [],
-   "art": "An Indian pangolin curled half into a ball, with her baby holding on to her tail."
+   "art": "An Indian pangolin curled half into a ball, with her baby holding on to her tail.",
+   "tier": "opt"
   },
   {
    "concept": "Why did feathers first grow?",
@@ -206,7 +212,8 @@
      "explanation": "Both were true, and feathers were used for flying only much later."
     }
    ],
-   "art": "A small dinosaur covered in fluffy feathers, standing beside a hen."
+   "art": "A small dinosaur covered in fluffy feathers, standing beside a hen.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -926,7 +933,8 @@
      "art": "A girl standing near a wall with her eyes shut and arms by her sides, with small curved lines at her ankles.",
      "caption": "3. Stand with your eyes shut. Feel your feet and ankles."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dough Legs: how many legs does a body need to stand?\": atta dough, toothpicks, wooden board, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1084,7 +1092,8 @@
      "art": "The same bottle with a flat plastic strip taped along the bottom, pointing down into the water.",
      "caption": "2. Tape on a fin and flick again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Roll Stopper: what does a fin do?\": small empty plastic bottle with a cap, bucket, stiff piece of plastic about 12 cm long and 4 cm wide, sticky tape, bindi or a sticker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1186,7 +1195,8 @@
      "art": "A phone screen showing a zoomed-in ant with six legs and two feelers, and a child's finger pointing at one leg.",
      "caption": "2. Zoom in and count the legs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count an Ant's Legs\": few grains of sugar, small white plate or a sheet of white paper, phone with a camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1267,7 +1277,8 @@
      "art": "A grey pigeon feather beside a child's hand, both seen up close.",
      "caption": "2. Compare with a feather, if you have one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Up Close: my hair, skin and nails\": phone with a camera, feather. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1335,7 +1346,8 @@
      "art": "A boy lying on his tummy, sliding like a snake, while a girl guesses.",
      "caption": "2. Move like an animal. The others guess."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Move Like Them\": clear space on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1418,7 +1430,8 @@
      "art": "Three plates labelled pet, farm and wild, with the drawings sorted onto them.",
      "caption": "2. Sort them onto three plates."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pet, Farm or Wild?\": 12 small pieces of paper, three plates or three circles drawn on paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1503,7 +1516,8 @@
      "art": "A girl gluing cotton wool onto a paper plate mask, with eye holes already cut out.",
      "caption": "2. Stick on the covering."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make an Animal Mask\": paper plate or a piece of thin card, crayons or pencil colours, scraps of paper, glue, scissors, string or a strip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1578,7 +1592,8 @@
      "art": "Round water drops sitting on a feather, and wet patches soaking into paper.",
      "caption": "2. Drip water on both and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feather and Water (if you find a feather)\": feather you have found, small piece of paper towel or newspaper, spoon of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1648,7 +1663,8 @@
      "art": "A drawing of a fish with an arrow on the tail fin and small arrows on the side fins.",
      "caption": "2. Watch which fin moves most."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fish Tank Watch (if you can visit one)\": fish tank, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1740,7 +1756,8 @@
      "art": "An open book page with a drawing of a crow and four short lines underneath: covering, legs, wings, wild.",
      "caption": "2. Draw an animal and fill in each line."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Animal Comparison Book\": 3 sheets of paper folded in half and stapled, pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1823,7 +1840,8 @@
      "art": "A dough animal on two legs with a long dough tail touching the board behind, like a kangaroo.",
      "caption": "2. Or add a tail to lean on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Legs, Standing Tall\": atta dough or play clay, two toothpicks, wooden board. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

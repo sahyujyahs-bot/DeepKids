@@ -33,7 +33,7 @@
    "term": "Germination",
    "meaning": "The first stage of a plant's life cycle. The seed takes in water, and a root and then a shoot grow out.",
    "example": "Moong seeds on a wet cloth germinate in about a day.",
-   "art": "A moong seed with a split coat and a short white root."
+   "art": "A moong seed close up, the coat split open, a short white root pointing down and a small shoot starting. Beside it a wet cloth the seed lies on. Label: germination."
   },
   {
    "term": "Growth",
@@ -156,7 +156,8 @@
     "Paddy: wind carries the pollen. Each fertilised flower forms one grain, which is a fruit with one seed inside."
    ],
    "perspectives": [],
-   "art": "A circle of seven numbered pictures of a bhindi plant: a germinating seed, a leafy plant, a yellow flower, a bee on the flower, a cut flower showing a pollen tube, a green pod, and a dry pod dropping seeds."
+   "art": "A circle of seven numbered pictures of a bhindi plant: a germinating seed, a leafy plant, a yellow flower, a bee on the flower, a cut flower showing a pollen tube, a green pod, and a dry pod dropping seeds.",
+   "tier": "req"
   },
   {
    "concept": "Flowering and non-flowering plants: the same round without flowers",
@@ -169,7 +170,8 @@
     "Moss forms green cushions on shaded, damp bricks during the monsoon."
    ],
    "perspectives": [],
-   "art": "Three small cycles side by side: a bean plant with flower and pod, a pine with pollen cone and seed cone, and a fern with spores and a tiny heart-shaped plant."
+   "art": "Three small cycles side by side: a bean plant with flower and pod, a pine with pollen cone and seed cone, and a fern with spores and a tiny heart-shaped plant.",
+   "tier": "req"
   },
   {
    "concept": "Annual, biennial and perennial: three lengths of life",
@@ -182,7 +184,8 @@
     "Perennials: mango, coconut, jackfruit, tamarind, neem, tea, coffee, pepper vine, banana, ginger, grass in a lawn."
    ],
    "perspectives": [],
-   "art": "Three time lines one above the other: a paddy plant living four months, a carrot living two years, and a mango tree with a line that runs off the page."
+   "art": "Three time lines one above the other: a paddy plant living four months, a carrot living two years, and a mango tree with a line that runs off the page.",
+   "tier": "req"
   },
   {
    "concept": "First flowering age, and flowering once or many times",
@@ -195,7 +198,8 @@
     "Neelakurinji flowered across the hills in 1994, 2006 and 2018, each time 12 years apart."
    ],
    "perspectives": [],
-   "art": "Four life bars of different lengths, each with a small flower marking the first flowering: mustard, coconut, mango and neelakurinji, whose only flower is at the very end."
+   "art": "Four life bars of different lengths, each with a small flower marking the first flowering: mustard, coconut, mango and neelakurinji, whose only flower is at the very end.",
+   "tier": "req"
   },
   {
    "concept": "Why there are both annuals and perennials: a trade-off",
@@ -208,7 +212,8 @@
     "In 2018, the cyclone called Gaja blew down lakhs of coconut palms in Tamil Nadu. A new palm needs about eight years to bear."
    ],
    "perspectives": [],
-   "art": "A balance: on one pan a small plant with a big heap of seeds, on the other a young tree with thick roots and no seeds."
+   "art": "A balance: on one pan a small plant with a big heap of seeds, on the other a young tree with thick roots and no seeds.",
+   "tier": "req"
   },
   {
    "concept": "Where annuals live and where perennials live",
@@ -221,7 +226,8 @@
     "A paddy field is ploughed before every crop, so farmers make a disturbance on purpose."
    ],
    "perspectives": [],
-   "art": "A split picture: a river sandbank with small flowering weeds on one side, and a dark old grove of big trees on the other."
+   "art": "A split picture: a river sandbank with small flowering weeds on one side, and a dark old grove of big trees on the other.",
+   "tier": "rec"
   },
   {
    "concept": "How long plants live: from two months to nearly five thousand years",
@@ -234,7 +240,8 @@
     "A talipot palm lives for many decades and then dies after one flowering."
    ],
    "perspectives": [],
-   "art": "A long time line marked from 0 to 5,000 years, with tiny bars for moong and mustard at the start and long bars for a banyan, a peepal, a sequoia and a bristlecone pine."
+   "art": "A long time line marked from 0 to 5,000 years, with tiny bars for moong and mustard at the start and long bars for a banyan, a peepal, a sequoia and a bristlecone pine.",
+   "tier": "opt"
   },
   {
    "concept": "How we find out a plant's age",
@@ -247,7 +254,8 @@
     "In the Leaf Clock in this lesson, you estimate the age of a potted plant from the leaves made in three weeks."
    ],
    "perspectives": [],
-   "art": "A scientist drilling a thin core from a tree trunk, with a close-up of the core showing many fine rings, beside a coconut trunk with ring-shaped leaf scars."
+   "art": "A scientist drilling a thin core from a tree trunk, with a close-up of the core showing many fine rings, beside a coconut trunk with ring-shaped leaf scars.",
+   "tier": "rec"
   },
   {
    "concept": "How a plant passes from growth to flowering",
@@ -260,7 +268,8 @@
     "Farmers light chrysanthemum fields at night to delay the flowers until a festival."
    ],
    "perspectives": [],
-   "art": "A plant with one leaf under a small shade, and dotted arrows running inside the stem from that leaf up to a bud that is opening into a flower."
+   "art": "A plant with one leaf under a small shade, and dotted arrows running inside the stem from that leaf up to a bud that is opening into a flower.",
+   "tier": "opt"
   },
   {
    "concept": "Our food comes mostly from annuals",
@@ -273,7 +282,8 @@
     "After the cyclone of 2018, farmers in Tamil Nadu grew groundnut and banana between their new coconut seedlings."
    ],
    "perspectives": [],
-   "art": "A steel thali with rice and sambar, with thin lines joining each food to a small drawing of the plant: paddy, toor dal, a coconut palm, a tamarind tree, a pepper vine."
+   "art": "A steel thali with rice and sambar, with thin lines joining each food to a small drawing of the plant: paddy, toor dal, a coconut palm, a tamarind tree, a pepper vine.",
+   "tier": "rec"
   },
   {
    "concept": "Should our grain crops be perennial?",
@@ -299,7 +309,8 @@
      "explanation": "The two can share one field. Trees and perennial crops hold the soil and give something every year. Annual grains between them give the staple food. Neither one has to do everything."
     }
    ],
-   "art": "A split field: on one side a farmer ploughing bare soil, on the other a field of grass-like grain with very deep roots shown below the ground."
+   "art": "A split field: on one side a farmer ploughing bare soil, on the other a field of grass-like grain with very deep roots shown below the ground.",
+   "tier": "rec"
   },
   {
    "concept": "Does a tree grow old?",
@@ -321,7 +332,8 @@
      "explanation": "No tree lives for ever, and the oldest trees grow very little. Damage, rot and small errors in the cells build up with time. The tree becomes less able to survive the next storm or drought. That slow weakening is ageing, even if it takes thousands of years."
     }
    ],
-   "art": "A very old, twisted pine with mostly bare wood and one strip of green needles and fresh cones."
+   "art": "A very old, twisted pine with mostly bare wood and one strip of green needles and fresh cones.",
+   "tier": "opt"
   },
   {
    "concept": "One life cycle, one trip round the Sun",
@@ -334,7 +346,8 @@
     "In the rainforests of the Andaman Islands, almost every plant is a perennial."
    ],
    "perspectives": [],
-   "art": "The Earth shown at four points on a circle round the Sun, with a small annual plant drawn at each point: seed, green plant, flowering plant, dry plant with seeds."
+   "art": "The Earth shown at four points on a circle round the Sun, with a small annual plant drawn at each point: seed, green plant, flowering plant, dry plant with seeds.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -800,23 +813,43 @@
       },
       {
        "f": "A moong plant",
-       "b": "About 3 months. An annual."
+       "b": "About 3 months. An annual.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mustard plant",
-       "b": "About 4 months. An annual."
+       "b": "About 4 months. An annual.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paddy plant",
-       "b": "About 5 months. An annual."
+       "b": "About 5 months. An annual.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "One stem of a banana plant",
-       "b": "About 1 year. The stem flowers once and dies. The clump is a perennial and sends up new stems."
+       "b": "About 1 year. The stem flowers once and dies. The clump is a perennial and sends up new stems.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A carrot left in cool ground to flower",
-       "b": "2 years. A biennial."
+       "b": "2 years. A biennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A neelakurinji shrub of the Palani and Munnar hills",
@@ -828,19 +861,35 @@
       },
       {
        "f": "A clump of muli bamboo in Mizoram",
-       "b": "About 48 years. A perennial that flowers once and dies."
+       "b": "About 48 years. A perennial that flowers once and dies.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A talipot palm of Kerala",
-       "b": "Many decades, often put at 30 to 80 years. A perennial that flowers once and dies."
+       "b": "Many decades, often put at 30 to 80 years. A perennial that flowers once and dies.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut palm",
-       "b": "About 80 years. A perennial that flowers every month once grown."
+       "b": "About 80 years. A perennial that flowers every month once grown.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mango tree",
-       "b": "About 100 years, and sometimes much more. A perennial."
+       "b": "About 100 years, and sometimes much more. A perennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Great Banyan in the botanic garden at Howrah",
@@ -848,19 +897,35 @@
       },
       {
        "f": "Thimmamma Marrimanu, a banyan in Andhra Pradesh",
-       "b": "Said to be more than 550 years so far. A perennial."
+       "b": "Said to be more than 550 years so far. A perennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old baobab tree in Africa",
-       "b": "More than 2,000 years, measured by carbon dating. A perennial."
+       "b": "More than 2,000 years, measured by carbon dating. A perennial.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sacred peepal at Anuradhapura in Sri Lanka",
-       "b": "More than 2,200 years so far. The old chronicles of Sri Lanka record the planting."
+       "b": "More than 2,200 years so far. The old chronicles of Sri Lanka record the planting.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A giant sequoia in California",
-       "b": "More than 3,000 years, counted in rings. A perennial and a conifer."
+       "b": "More than 3,000 years, counted in rings. A perennial and a conifer.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bristlecone pine in California",
@@ -1143,7 +1208,8 @@
      "think": "Farmers plough a paddy field before every crop. Is a ploughed field more like the old grove or the riverbank?",
      "context": "This is the last step of the Bad Year Test. You compare the seeds that the annual and the perennial left in the old grove and on the riverbank."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bad Year Test: does an annual or a perennial leave more seeds?\": die from a ludo or snakes and ladders set, rajma or button, sheet of paper with three boxes drawn in a row: New seedling, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1330,7 +1396,8 @@
      "think": "A coconut palm makes about 13 leaves a year, and each fallen leaf leaves a scar on the trunk. How could you find the age of a palm?",
      "context": "This is the last step of the Leaf Clock. You use the rate of new leaves to estimate the plant's age, and compare the estimate with what your family remembers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaf Clock: how old is this plant?\": potted plant with clear stems, pieces of thread, notebook and pencil, folded slip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1467,7 +1534,8 @@
      },
      "context": "This is the last step of Stage Lengths. You draw the six bars and look for a pattern between short lives and long lives."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stage Lengths: how much of a life passes before the first flower?\": pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1562,7 +1630,8 @@
      },
      "context": "This is the last step of the Kitchen Plant Sort. You find which plants are farmed in a different way from how they live."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Plant Sort: annual, biennial or perennial?\": 14 paper slips, pencil, kitchen shelf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1712,7 +1781,8 @@
      },
      "context": "This is the last step of Who Senses the Night. You draw the signal and predict a new test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Senses the Night? Read the plant experiments\": pencil and paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1803,7 +1873,8 @@
      },
      "context": "This is the last step of the debate about perennial rice. You write your own view and say what evidence would change it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Perennial Rice or Annual Rice? A three-sided debate\": paper and pencil, timer or a phone clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2015,7 +2086,8 @@
      "think": "Why might a farmer sow methi on three different dates instead of one?",
      "context": "This is the last step of the Same Seed, Different Start Day project. You compare the two pots and decide if methi flowers by age or by date."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Seed, Different Start Day: does methi flower at the same age or on the same date?\": whole methi seeds, pots or tubs about 20 centimetres wide and 15 centimetres deep, soil from a nursery or garden, two labels, ruler, mug, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2109,7 +2181,8 @@
      },
      "context": "This is the last step of the Fit the Plant to the Field challenge. You compare your plan with a plan that uses one plant everywhere."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fit the Plant to the Field: two fields, two plants\": two dice, two rajma or buttons of different colours, three-box strip from the Bad Year Test, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2203,7 +2276,8 @@
      },
      "context": "This is the last step of the Rare Flowering Calendar challenge. You work out how old you will be at each flowering."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rare Flowering Calendar: plan your life around plants that flower once in many years\": squared notebook paper, two coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

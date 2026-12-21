@@ -85,7 +85,8 @@
      "explanation": "The moving charges in a wire are electrons, and they flow the other way, from minus to plus."
     }
    ],
-   "art": "A circuit drawn from above, with a finger tracing arrows from the cell, through the bulb and back."
+   "art": "A circuit drawn from above, with a finger tracing arrows from the cell, through the bulb and back.",
+   "tier": "req"
   },
   {
    "concept": "Both ends of the cell must be joined",
@@ -107,7 +108,8 @@
      "explanation": "Found in 1897 that what moves in a wire is the electron, which has negative charge, so it goes the other way. Both ways of drawing the flow work for circuits."
     }
    ],
-   "art": "A cell with one wire going from the + end and one from the − end, both to a bulb, beside a second cell with both wires on its flat end and a dark bulb."
+   "art": "A cell with one wire going from the + end and one from the − end, both to a bulb, beside a second cell with both wires on its flat end and a dark bulb.",
+   "tier": "req"
   },
   {
    "concept": "The shape of the wires does not matter",
@@ -129,7 +131,8 @@
      "explanation": "Showed in the 1830s that a coil of wire carrying current behaves differently from a straight one. It makes a magnet. For fast changing current, shape matters a great deal."
     }
    ],
-   "art": "Four small circuits side by side, each with a glowing bulb: straight wires, a coiled wire, crossed wires and a knotted wire."
+   "art": "Four small circuits side by side, each with a glowing bulb: straight wires, a coiled wire, crossed wires and a knotted wire.",
+   "tier": "rec"
   },
   {
    "concept": "Why the bulb glows",
@@ -151,7 +154,8 @@
      "explanation": "Say an LED makes light in another way: electrons drop to a lower energy level inside a crystal and give out light, with little heat. It is also an example of a switch from hot light to cool light."
     }
    ],
-   "art": "A torch bulb drawn large, with the electricity flowing up one thick wire, through the glowing coiled filament and down the other thick wire."
+   "art": "A torch bulb drawn large, with the electricity flowing up one thick wire, through the glowing coiled filament and down the other thick wire.",
+   "tier": "rec"
   },
   {
    "concept": "What moves in the wire",
@@ -173,7 +177,8 @@
      "explanation": "Electrons drift only slowly, as fast as a snail. The push travels through the wire almost at once, like water already in a pipe. Some physicists say the energy travels in the space around the wire."
     }
    ],
-   "art": "A zoom into a wire, showing tiny dots moving along together inside the copper."
+   "art": "A zoom into a wire, showing tiny dots moving along together inside the copper.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -299,9 +304,9 @@
    "Arun moved the red wire to the flat end of the cell, next to the black wire. Why did the temple go dark?"
   ],
   "art": [
-   "A golu display of clay dolls on white-covered steps in a Madurai flat, with a tiny clay temple on the top step.",
+   "A golu display in a Madurai flat: three wooden steps covered in white cloth, with rows of colourful clay dolls, a wedding party and clay cows, and a tiny clay temple on the top step, a lamp beside it.",
    "A woman electrician with a tool bag watching a girl clip a red wire to an AA cell while a small boy looks on.",
-   "The little clay temple glowing yellow from inside, with a red wire coiled like a spring running behind a row of clay cows.",
+   "A tiny clay temple on a golu step, glowing yellow from inside, with a red wire coiled like a spring running behind a row of clay cows on the step below, and a small cell hidden at the back.",
    "A grandmother bending down to peer at the glowing temple while the girl explains, smiling."
   ]
  },
@@ -493,7 +498,8 @@
       "why": "The metal inside the wire is still one piece, so the circuit is still complete. A knot in a water pipe can block water, but a knot in a covered wire does not break the path for electricity."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Shape Test: does it matter how the wires lie?\": one AA cell, small torch bulb marked 1.5 V or 2.5 V, two plastic-covered wires, rubber band, pencil, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -619,7 +625,8 @@
       "why": "Each end of the cell is still joined to the bulb, so the path is still complete. A plain bulb lights whichever way the electricity flows. Some things, like a remote, need the cells the right way round."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Round? Turning the cell and the bulb\": one AA cell, small torch bulb marked 1.5 V or 2.5 V, two plastic-covered wires, rubber band, TV remote with its cells. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -739,7 +746,8 @@
       "why": "Electricity must flow out of one end of the cell, through the bulb, and back into the other end. One wire leaves no way back. Two wires on the bump give no path to the flat end."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your First Circuit: make the bulb shine\": one AA cell, small torch bulb marked 1.5 V or 2.5 V, two plastic-covered wires, rubber band, paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -831,7 +839,8 @@
       "why": "Electricity makes the very thin filament so hot that it glows. The glass only keeps the air away, so the filament does not burn up."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look Inside a Bulb: the thin wire that glows\": spare torch bulb, magnifying glass, your circuit from Your First Circuit, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -925,7 +934,8 @@
       "why": "Every circuit needs a way out and a way back. The charger's two pins are like the two wires in your bulb circuit."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Twos: why cells, bulbs and plugs need two\": AA cell, two or three appliances that are switched off and unplugged by a grown-up, paper with a tally table: Thing. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1260,7 +1270,8 @@
       "why": "The bulb needs a complete path, metal touching metal. Bending or hiding a covered wire does not break the metal inside."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Lighthouse with a Light on Top\": empty toilet roll tube, paper cup or a small plastic cap, one AA cell, small torch bulb marked 1.5 V or 2.5 V, two long plastic-covered wires, rubber band, cello tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1327,7 +1338,8 @@
      "say": "Look at the other ideas. Which one would make your circuit stronger?",
      "kid": "Which idea would you try next?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Foil Wire Challenge\": one AA cell, torch bulb in a holder, sheet of kitchen aluminium foil, cello tape, strip of cardboard, rubber band. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

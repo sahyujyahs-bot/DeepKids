@@ -251,7 +251,7 @@ function oriSvg(B, L, st) {
           .join(""),
     [x0, y0, x1, y1] = oriBox(pts),
     pad = 0.06;
-  return `<svg class="orisvg oc-${B.col}" viewBox="${((x0 - pad) * 100).toFixed(1)} ${((y0 - pad) * 100).toFixed(1)} ${((x1 - x0 + 2 * pad) * 100).toFixed(1)} ${((y1 - y0 + 2 * pad) * 100).toFixed(1)}" role="img" aria-label="${esc(st ? st.t : "The finished " + B.name.toLowerCase())}">${shapes}${over.join("")}${marks}</svg>`;
+  return `<svg class="orisvg oc-${B.col}" viewBox="${((x0 - pad) * 100).toFixed(1)} ${((y0 - pad) * 100).toFixed(1)} ${((x1 - x0 + 2 * pad) * 100).toFixed(1)} ${((y1 - y0 + 2 * pad) * 100).toFixed(1)}" role="img" aria-label="${esc(st ? st.t : "The finished " + B.name.toLowerCase().replace(/^fold an? /, ""))}">${shapes}${over.join("")}${marks}</svg>`;
 }
 const oriDone = (B) => oriSvg(B, oriStates(B).pop());
 function oriPage(B) {
@@ -688,14 +688,18 @@ const CODE_INK = {
   thin: "cdthread",
 };
 function codeDraw(p) {
+  const k = Math.min(2.6, 290 / p.w, 300 / p.h);
   return {
     w: p.w,
     h: p.h,
-    k: Math.min(2.6, 290 / p.w, 300 / p.h),
+    k,
     s:
       p.items.map(([ink, d]) => `<path class="${CODE_INK[ink]}" d="${d}"/>`).join("") +
       (p.text || [])
-        .map(([x, y, t]) => `<text class="cdlab" x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`)
+        .map(
+          ([x, y, t]) =>
+            `<text class="cdlab" ${p.fit ? 'data-fit="1" ' : ""}x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`,
+        )
         .join(""),
   };
 }
@@ -754,8 +758,62 @@ const CODE_PIC = {
   count: codeCount,
   sikku: codeSikku,
   draw: codeDraw,
+  anim: codeAnim,
   web: codeWeb,
 };
+/* After a picture is on screen, its words are made to fit it: text marked data-fit is kept at 13 px on the screen
+   whatever its size; a label wider than the picture wraps onto more lines (and the picture grows to hold them).
+   Run again when the screen changes size. */
+function codeFitText(root = document) {
+  const NS = "http://www.w3.org/2000/svg";
+  root.querySelectorAll("svg.cdsvg").forEach((svg) => {
+    const vb = svg.viewBox.baseVal,
+      scale = svg.getBoundingClientRect().width / vb.width;
+    if (!scale) return;
+    svg.dataset.vh ??= vb.height;
+    vb.height = +svg.dataset.vh;
+    let extra = 0;
+    svg.querySelectorAll("text").forEach((t) => {
+      if (t.closest("[transform]")) return;
+      t.dataset.t ??= t.textContent;
+      t.textContent = t.dataset.t;
+      if (t.dataset.fit) t.style.fontSize = (13 / scale).toFixed(2) + "px";
+      const x = +t.getAttribute("x"),
+        y = +t.getAttribute("y"),
+        anchor = t.getAttribute("text-anchor") || "start",
+        room =
+          (anchor === "middle"
+            ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
+            : anchor === "end"
+              ? x - vb.x
+              : vb.x + vb.width - x) - 1;
+      if (t.getComputedTextLength() <= room) return;
+      const lines = [];
+      let cur = "";
+      t.dataset.t.split(" ").forEach((w) => {
+        t.textContent = cur ? cur + " " + w : w;
+        if (t.getComputedTextLength() > room && cur) {
+          lines.push(cur);
+          cur = w;
+        } else cur = t.textContent;
+      });
+      lines.push(cur);
+      const lh = parseFloat(getComputedStyle(t).fontSize) * 1.15;
+      t.textContent = "";
+      lines.forEach((l, i) => {
+        const r = document.createElementNS(NS, "tspan");
+        r.setAttribute("x", x);
+        r.setAttribute("dy", i ? lh : 0);
+        r.textContent = l;
+        t.append(r);
+      });
+      const w = t.getComputedTextLength();
+      if (w > room) t.style.fontSize = (parseFloat(getComputedStyle(t).fontSize) * (room / w)).toFixed(2) + "px";
+      extra = Math.max(extra, y + (lines.length - 1) * lh + lh * 0.4 - (vb.y + vb.height));
+    });
+    if (extra > 0) vb.height += extra;
+  });
+}
 function codePic(p, says) {
   if (!p) return "";
   const d = CODE_PIC[p.k](p),
@@ -776,7 +834,7 @@ function codePage(B) {
 // the sheet to print and cut up: the cards and empty grids of one activity. It opens as its own document, so its
 // few styles travel with it
 function codePrintDoc(B) {
-  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdfine{stroke-width:1.4}.orifl,.cdbad{fill:none;stroke:#222;stroke-width:1;stroke-dasharray:4 2.5}.cdbad{stroke-dasharray:none;stroke-width:2.4}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
+  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdfine{stroke-width:1.4}.orifl,.cdbad{fill:none;stroke:#222;stroke-width:1;stroke-dasharray:4 2.5}.cdbad{stroke-dasharray:none;stroke-width:2.4}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-head) sans-serif}.cdlab{font:var(--fs-small) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
 }
 
 /* The Stream screen: choose a stream and a level, see the two things to make, open one. A stream's things to make
@@ -840,37 +898,263 @@ const STREAMS = [
     about:
       "Circuits you build with your hands: lights, switches, magnets, motors and sunlight. Small batteries only, never a wall socket.",
   },
+  {
+    k: "arduino",
+    name: "Arduino projects",
+    about:
+      "Meet the tiny computer inside a doorbell or a traffic light. Start on paper and on screen, then wire a real board: a blinking light, a buzzer, a night lamp. A computer and a USB cable power it, never a wall socket.",
+  },
+  {
+    k: "maths",
+    name: "Maths you can hold",
+    about: "Shapes, numbers and patterns you cut, fold, knot and build. Paper, string and a few sticks are enough.",
+  },
+  {
+    k: "shadow",
+    name: "Shadow and light",
+    about: "Play with light: shadows, mirrors, lenses and colours. A torch, a wall and a few boxes are enough.",
+  },
+  {
+    k: "sound",
+    name: "Sound and music makers",
+    about:
+      "Make instruments from straws, bowls, boxes and string, and find out what a sound is. Ends with an instrument of your own.",
+  },
+  {
+    k: "stars",
+    name: "Stars and sky",
+    about:
+      "Watch the Sun, the Moon and the stars with your own eyes and hands, and measure where you are on the Earth.",
+  },
+  {
+    k: "research",
+    name: "Research",
+    about:
+      "Ask a question, find out by counting, watching, asking and testing, and write a research paper of your own.",
+  },
+  {
+    k: "words",
+    name: "Dictionaries",
+    about:
+      "Collect words from your home, your family, your friends and many languages, and publish a dictionary of your own.",
+  },
+  {
+    k: "books",
+    name: "Comics and picture books",
+    about:
+      "Tell stories in pictures: a book from one sheet, comic strips, characters, a flip book, and your own comic and picture book.",
+  },
+  {
+    k: "clay",
+    name: "Clay",
+    about:
+      "Pots, lamps, tiles, toys and a whistle, shaped by hand from clay. What the clay is made of, how it dries, and the potters of India.",
+  },
+  {
+    k: "cloth",
+    name: "Cloth and colour",
+    about:
+      "Cords, braids, weaving, printing, dyes from the kitchen and thread you spin yourself: how cloth is made, and the people who make it.",
+  },
+  {
+    k: "boardgames",
+    name: "Make and play games",
+    about:
+      "Snakes and ladders, pallanguzhi, pachisi, dice and a chess you can fit on sixteen squares: make them, play them, and find out how chance and strategy work.",
+  },
+  {
+    k: "maps",
+    name: "Maps and place",
+    about:
+      "Maps of your room, your street and a river, a compass you make, and whose map it is: finding your way, and where things come from.",
+  },
+  {
+    k: "kinetic",
+    name: "Kinetic sculpture",
+    about:
+      "Art that moves: spinners, mobiles, rocking birds and a drawing machine, made from paper, string and things from home.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
 const strmOf = (B) => STREAMS.find((s) => strmAll(s.k).includes(B));
-const strmNow = () => STREAMS.find((s) => s.k === ui.strm) || STREAMS[0];
 // the level whose cards are showing: the one tapped, or else the child's own
+/* What the child has made (a thing from a stream), tried (a lens moment) or played right through (a trivia pack at a
+   level), and what they said is not for them. The keys are "make:<id>", "lens:<lens>:<unit>" and "triv:<pack>". Nobody
+   can see a child fold paper, so a thing counts as made when the family taps "We made this". Until then it can come back. */
+const triedSt = () => (S.tried = S.tried || { done: {}, no: {}, seen: {} });
+const triedDone = (k) => !!triedSt().done[k];
+const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
+// under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
+const triedRow = (k, name) =>
+  `<div class="row triedrow">${doneBtn(triedDone(k), `data-act="tried" data-k="${esc(k)}"`)}${likeBtn(k, name, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, name)}</div>`;
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
+const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
+// the topic a unit sits in, as a thing to make names it ("sci.light")
+const strmTopic = (id) => id.split(".").slice(0, 2).join(".");
+// a unit and a thing to make go together only when the unit is on its topics and the unit's title has one of its words
+const strmFits = (B, id) =>
+  B.topics.includes(strmTopic(id)) && ixHas(DATA.units[id].title + " " + (DATA.units[id].subtopic || ""), B.words);
+// the two units behind a thing to make: the nearest level first
+function strmUnits(B) {
+  const gap = (id) => Math.abs(+id.split(".L")[1] - B.level);
+  return Object.keys(DATA.units || {})
+    .filter((id) => strmFits(B, id))
+    .sort((x, y) => gap(x) - gap(y) || DATA.units[x].order - DATA.units[y].order)
+    .slice(0, 2);
+}
+// the two things to make that go with a unit
+function strmFor(id) {
+  const lv = +id.split(".L")[1];
+  return strmItems()
+    .filter((B) => strmFits(B, id))
+    .sort((x, y) => Math.abs(x.level - lv) - Math.abs(y.level - lv))
+    .slice(0, 2);
+}
+// open one thing to make, from the Stream or from anywhere else
+// started things (a stream activity, a lens moment) come back each day until they are done or turned down
+/* A thing to make that takes days (stream/checkins.json) can be given a check-in each day: the family taps "Get a check-in each day"
+   on it, and Today and the plan then say what to check that day, as for a seed sprouting. It stops when it is marked done or its days are over. */
+const trackSt = () => (triedSt().track = triedSt().track || {});
+function strmOngoing(date) {
+  return (
+    strmItems()
+      .filter(
+        (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
+      )
+      .map((B) => {
+        const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
+          t = B.checks.filter((c) => c[0] <= day).pop(),
+          key = "make:" + B.id + "|" + date;
+        return { B, day, t, key };
+      })
+      // some are weekly (a tree visited once a week): a check-in only on the days it is due
+      .filter((x) => x.day <= x.B.days && (x.day - 1) % x.B.every === 0)
+      .map(({ B, day, t, key }) => ({
+        title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
+        name: B.name,
+        day,
+        of: B.days,
+        look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
+        key,
+        checks: (S.fxck || {})[key] || [],
+        mins: t ? +t[1] || 5 : 5,
+        open: `data-act="strmopen" data-id="${esc(B.id)}"`,
+      }))
+  );
+}
+// a few things to make that take days, not started yet, nearest the child's level, a different few each day
+function strmIdeas(n) {
+  const lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
+    L = strmItems()
+      .filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id))
+      .sort((a, b) => Math.abs(a.level - lv) - Math.abs(b.level - lv));
+  const pool = L.slice(0, 12),
+    at = uwSeed(dayNo) % Math.max(1, pool.length);
+  return [...pool.slice(at), ...pool.slice(0, at)].slice(0, n);
+}
+const strmTrackCard = (B) =>
+  B.days
+    ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`
+    : "";
+// opened within the last three days: that one comes first on Today until it is done; one opened and left longer ago goes back into the rotation
+const justBegan = (k) => beganSt()[k] && Math.round((parse(today) - parse(beganSt()[k])) / 864e5) <= 3;
+const beganSt = () => (triedSt().began = triedSt().began || {});
+function strmGo(id) {
+  beganSt()["make:" + id] ||= today;
+  save();
+  navPush();
+  tab = "stream";
+  ui.strmOpen = id;
+  sfx("tap");
+  render();
+  scrollTo(0, 0);
+}
+// under a thing to make: the units that explain why it works
+function strmIdea(B) {
+  const U = strmUnits(B);
+  return U.length
+    ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · Class ${id.split(".L")[1]}</span></span></button>`).join("")}</div></div>`
+    : "";
+}
+// what a build needs as a prep item: the same one in the prep lists, the shopping list and on the build's own page
+const strmPrep = (B) =>
+  B.need ? [{ id: `p|make:${B.id}|1|0`, kind: "buy", lead: 1, task: "Get: " + B.need, where: `For “${B.name}”` }] : [];
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
-  const n = B.steps.length,
-    name = strmOf(B).name;
-  return `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All ${name.toLowerCase()}</button><h1>${esc(B.name)}</h1><p class="sm muted">${name} · Level ${B.level} · ${n} steps · You need: ${esc(B.need)}</p></section>
-   <section class="sec"><div class="card">${o.first}</div>${o.key}
+  const n = B.steps.length;
+  return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
+   <section class="sec"><div class="card"><span class="eyebrow">What you need</span>${strmPrep(B)
+     .map(
+       (p) =>
+         `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Got it: ${esc(B.need)}">${icon("check")}</button><div style="flex:1"><b style="font-weight:800">${esc(B.need)}</b></div><a class="btn soft xs" href="${AZ(B.need)}" target="_blank" rel="noopener">🛒 Shop</a></div>`,
+     )
+     .join("")}</div>${strmTrackCard(B)}
+   <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
-   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p></div>
-   <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
+   ${strmBehind(B)}
+   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
+   ${strmIdea(B)}
+   <div class="col">${o.more || ""}<button class="btn soft" data-act="strmback">Back to the list</button></div></section>`;
+}
+/* What is behind a thing to make (format: content/JOURNEYS.md): its day-by-day plan when the craft takes days, then the
+   science, maths, history and people inside it. Drawn with the blocks of a journey. */
+const STRM_BEHIND = { science: JNYB.know, maths: JNYB.math, history: JNYB.history, people: JNYB.people };
+function strmBehind(B) {
+  const days = B.plan || [];
+  return `${days.length ? `<div class="card"><span class="eyebrow">Over ${days.length} days</span><ol class="jnysteps">${days.map((d) => `<li><b>${esc(d.t)}</b> ${esc(d.text)}${d.wait ? `<br><span class="sm muted">${esc(d.wait)}</span>` : ""}</li>`).join("")}</ol></div>` : ""}
+   ${(B.behind || []).map((x) => `<div class="card jnyb">${STRM_BEHIND[x.kind]({ ...x, title: x.t })}</div>`).join("")}`;
+}
+// the five levels to choose from, in a stream and in Trivia
+const strmLevelBar = (lv) =>
+  `<div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>`;
+// a step back up the trail in Streams: to the list of streams, a stream, or a stream's level
+function strmCrumb(key, level) {
+  ui.strmOpen = null;
+  ui.strm = key || null;
+  if (level) ui.strmLvl = +level;
+  render();
+  scrollTo(0, 0);
+}
+// where the child is in Streams, as a trail: Streams > a stream > its level > the activity (each but the last is a button)
+function strmTrail() {
+  const B = strmItems().find((b) => b.id === ui.strmOpen),
+    now = B
+      ? strmOf(B)
+      : STREAMS.find((x) => x.k === ui.strm) ||
+        (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : ui.strm === "why" ? WHYCARD : null),
+    top = { t: "Streams", s: "" };
+  if (!now) return [top];
+  const key = now.k || ui.strm;
+  return B
+    ? [top, { t: now.name, s: key }, { t: "Level " + B.level, s: key, l: B.level }, { t: B.name }]
+    : [top, { t: now.name }];
 }
 function viewStream() {
-  const B = STREAMS.flatMap((s) => strmAll(s.k)).find((b) => b.id === ui.strmOpen);
+  const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
-  const lv = strmLevel(),
-    now = strmNow();
-  return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. More streams are coming.</p></section>
-   <section class="sec"><div class="seg strmpick">${STREAMS.map((s) => `<button aria-pressed="${s === now}"${s === now ? " disabled" : ""} data-act="strmpick" data-k="${s.k}">${s.name}</button>`).join("")}</div>
-   <p class="sm muted">${now.about}</p>
-   <div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>
+  if (ui.strm === "trivia") return trivView();
+  if (ui.strm === "lens") return lensList(true);
+  if (ui.strm === "why") return whyList(true);
+  const now = STREAMS.find((s) => s.k === ui.strm);
+  // no stream chosen yet: every stream as a card, with the picture of its first thing to make
+  if (!now)
+    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
+   <section class="sec strmlist">${STREAMS.map((s) => {
+     const b = strmAll(s.k)[0];
+     return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
+   }).join(
+     "",
+   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="why">${codePic(WHYCARD.pic, WHYCARD.name)}<b>${WHYCARD.name}</b><span class="sm muted">${WHYCARD.about}</span></button></section>`;
+  const lv = strmLevel();
+  return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
+   <section class="sec">
+   ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)
      .filter((b) => b.level === lv)
      .map(
        (b) =>
-         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${b.paper ? oriDone(b) : codePic(b.cover, b.name)}<b>${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
+         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${b.paper ? oriDone(b) : codePic(b.cover, b.name)}<b>${triedDone("make:" + b.id) ? "✓ " : ""}${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
      )
      .join("")}</div></section>`;
 }
@@ -878,9 +1162,11 @@ function viewStream() {
 /* What this file's buttons do, by their data-act name */
 Object.assign(ACT, {
   strmpick(b) {
+    navPush();
     ui.strm = b.dataset.k;
     sfx("tap");
     render();
+    scrollTo(0, 0);
   },
   strmlvl(b) {
     ui.strmLvl = +b.dataset.l;
@@ -888,16 +1174,41 @@ Object.assign(ACT, {
     render();
   },
   strmopen(b) {
-    navPush();
-    ui.strmOpen = b.dataset.id;
-    sfx("tap");
-    render();
-    scrollTo(0, 0);
+    strmGo(b.dataset.id);
+  },
+  tried(b) {
+    const D = triedSt().done,
+      k = b.dataset.k;
+    if (D[k]) delete D[k];
+    else D[k] = today;
+    sfx(D[k] ? "win" : "flip");
+    toast(D[k] ? "Marked as done" : "Marked as not done");
+    commit();
+  },
+  triedno(b) {
+    triedSt().no[b.dataset.k] = today;
+    delete likeSt()[b.dataset.k.replace(/^(game|paper):/, "$1|")]; // turning a thing down takes its heart back
+    sfx("flip");
+    toast("Okay, we won't suggest that one again");
+    commit();
+  },
+  strmtrack(b) {
+    const k = "make:" + b.dataset.id;
+    if (trackSt()[k]) {
+      delete trackSt()[k];
+      toast("The daily check-ins have stopped");
+    } else {
+      trackSt()[k] = today;
+      beganSt()[k] ||= today;
+      toast("You will get a check-in each day on Today");
+    }
+    sfx("ok");
+    commit();
   },
   strmback() {
     goBack();
   },
   strmprint(b) {
-    printDoc(codePrintDoc(STREAMS.flatMap((s) => strmAll(s.k)).find((x) => x.id === b.dataset.id)));
+    printDoc(codePrintDoc(strmItems().find((x) => x.id === b.dataset.id)));
   },
 });

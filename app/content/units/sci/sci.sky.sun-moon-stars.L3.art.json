@@ -103,6 +103,10 @@
   "src": "media/img/sci.sky.sun-moon-stars.L3/intro.webp",
   "credit": "NASA/Bill Ingalls, public domain"
  },
+ "roots.0": {
+  "src": "media/img/sci.sky.sun-moon-stars.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.sky.sun-moon-stars.L3/setup.a1.0.webp",
   "drawn": true
@@ -253,6 +257,10 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.sky.sun-moon-stars.L3/setup.p1.2.webp",
+  "drawn": true
+ },
+ "story.5": {
+  "src": "media/img/sci.sky.sun-moon-stars.L3/story.5.webp",
   "drawn": true
  },
  "summary": "media/img/sci.sky.sun-moon-stars.L3/summary.webp",

@@ -51,7 +51,7 @@
    "term": "Voluntary muscle",
    "meaning": "A muscle that you move when you choose to. Voluntary muscles are joined to bones.",
    "example": "The biceps in your upper arm is a voluntary muscle. You decide when to lift a tumbler.",
-   "art": "An arm lifting a steel tumbler, with the upper arm muscle shaded."
+   "art": "PERSON: A simple side view of an arm lifting a steel tumbler towards the mouth, the upper-arm muscle shaded red. Label: biceps."
   },
   {
    "term": "Involuntary muscle",
@@ -153,7 +153,7 @@
    "term": "Reproductive organs",
    "meaning": "The organs that make it possible to have a baby. In a male they are the testes and the penis. In a female they are the ovaries, the fallopian tubes, the uterus and the vagina.",
    "example": "An ovary releases an egg. A testis makes sperm.",
-   "art": "Two plain outline diagrams, one of the female reproductive organs and one of the male, each with label lines."
+   "art": "Two plain outline diagrams side by side, the female reproductive organs on the left (ovary, tube, uterus, vagina) and the male on the right (testis, penis), each with thin label lines. Labels: ovary, uterus, testis."
   }
  ],
  "explanations": [
@@ -169,7 +169,8 @@
     "Level 4 is an organ system. The heart, the blood vessels and the blood together form the circulatory system."
    ],
    "perspectives": [],
-   "art": "Four drawings in a row joined by arrows: one muscle cell, a patch of muscle tissue, a heart, and a body outline with the heart and blood vessels."
+   "art": "Four drawings in a row joined by arrows: one muscle cell, a patch of muscle tissue, a heart, and a body outline with the heart and blood vessels.",
+   "tier": "req"
   },
   {
    "concept": "The skeletal and muscular systems: frame and movement",
@@ -183,7 +184,8 @@
     "A fixed joint is one that does not move. The wavy lines where the bones of your skull meet are fixed joints."
    ],
    "perspectives": [],
-   "art": "A child bending her elbow to lift a bag, with the bones of the arm drawn inside and the front muscle shown short and fat, the back muscle long and thin."
+   "art": "A child bending her elbow to lift a bag, with the bones of the arm drawn inside and the front muscle shown short and fat, the back muscle long and thin.",
+   "tier": "rec"
   },
   {
    "concept": "The digestive system: from food to blood",
@@ -196,7 +198,8 @@
     "The skin of a sweetcorn kernel is not digested. It leaves the body as it came in."
    ],
    "perspectives": [],
-   "art": "A body outline with one continuous tube from mouth to bottom, the liver and pancreas drawn beside it with small arrows sending juices into the tube."
+   "art": "A body outline with one continuous tube from mouth to bottom, the liver and pancreas drawn beside it with small arrows sending juices into the tube.",
+   "tier": "req"
   },
   {
    "concept": "The respiratory system: air in, air out",
@@ -209,7 +212,8 @@
     "The urge to breathe after a run comes mainly from extra carbon dioxide in the blood."
    ],
    "perspectives": [],
-   "art": "A chest with the windpipe dividing into two branching trees inside the lungs, and one zoom-in circle showing a tiny air bag wrapped in fine blood vessels."
+   "art": "A chest with the windpipe dividing into two branching trees inside the lungs, and one zoom-in circle showing a tiny air bag wrapped in fine blood vessels.",
+   "tier": "req"
   },
   {
    "concept": "The circulatory system: one pump, two loops",
@@ -222,7 +226,8 @@
     "The 'lub-dub' a doctor hears is the sound of heart valves closing."
    ],
    "perspectives": [],
-   "art": "A simple diagram of a four-chambered heart with a small loop going up to the lungs and a large loop going down to the body, low-oxygen blood in blue and oxygen-rich blood in red."
+   "art": "A simple diagram of a four-chambered heart with a small loop going up to the lungs and a large loop going down to the body, low-oxygen blood in blue and oxygen-rich blood in red.",
+   "tier": "req"
   },
   {
    "concept": "The excretory system: taking wastes out of the blood",
@@ -235,7 +240,8 @@
     "A person can live well with one healthy kidney."
    ],
    "perspectives": [],
-   "art": "A body outline seen from the back with two kidneys, two thin tubes leading down to a bladder, and a short tube leaving it."
+   "art": "A body outline seen from the back with two kidneys, two thin tubes leading down to a bladder, and a short tube leaving it.",
+   "tier": "opt"
   },
   {
    "concept": "The nervous system and the hormone system: two ways to send messages",
@@ -249,7 +255,8 @@
     "Adrenaline is a hormone made by the adrenal glands. It makes your heart beat faster when you get a fright."
    ],
    "perspectives": [],
-   "art": "A side view of a head showing the brain in three colours, top, lower back and stalk, with the spinal cord running down and small glands marked in the neck and above the kidneys."
+   "art": "A side view of a head showing the brain in three colours, top, lower back and stalk, with the spinal cord running down and small glands marked in the neck and above the kidneys.",
+   "tier": "rec"
   },
   {
    "concept": "The reproductive system: how a new person begins",
@@ -262,7 +269,8 @@
     "The ovaries and the testes also make hormones, so they belong to the hormone system as well."
    ],
    "perspectives": [],
-   "art": "Two plain, labelled outline diagrams side by side: the female organs with ovaries, tubes, uterus and vagina, and the male organs with testes and penis."
+   "art": "Two plain, labelled outline diagrams side by side: the female organs with ovaries, tubes, uterus and vagina, and the male organs with testes and penis.",
+   "tier": "rec"
   },
   {
    "concept": "One organ, two systems: parts that are shared",
@@ -276,7 +284,8 @@
     "The ovaries and the testes work for the reproductive system and for the hormone system."
    ],
    "perspectives": [],
-   "art": "A body outline with five organs circled, throat, pancreas, thigh bone, diaphragm and kidney, each circle drawn half in one colour and half in another."
+   "art": "A body outline with five organs circled (throat, pancreas, thigh bone, diaphragm, kidney). Each circle is drawn half in one colour and half in another, to show it works for two systems. Short labels.",
+   "tier": "rec"
   },
   {
    "concept": "Systems working together: handing things over",
@@ -289,7 +298,8 @@
     "When you get a fright, the adrenal glands send adrenaline, your heart speeds up, and your muscles get ready to move."
    ],
    "perspectives": [],
-   "art": "A girl climbing stairs with small labelled arrows inside her outline: oxygen from lungs to blood, sugar from liver to blood, blood to leg muscles, carbon dioxide back to lungs, heat to skin."
+   "art": "A girl climbing stairs with small labelled arrows inside her outline: oxygen from lungs to blood, sugar from liver to blood, blood to leg muscles, carbon dioxide back to lungs, heat to skin.",
+   "tier": "req"
   },
   {
    "concept": "Organs send each other chemical messages",
@@ -311,7 +321,8 @@
      "explanation": "Finding a chemical in the blood does not show that it carries a message. Each one must be tested, and some early claims have not held up."
     }
    ],
-   "art": "A body outline with thin dotted arrows running between heart and kidneys, fat and brain, stomach and brain, and bone and pancreas, each arrow a different colour."
+   "art": "A body outline with thin dotted arrows running between heart and kidneys, fat and brain, stomach and brain, and bone and pancreas, each arrow a different colour.",
+   "tier": "rec"
   },
   {
    "concept": "How many organs are there?",
@@ -332,7 +343,8 @@
      "explanation": "The body does not come divided into pieces. 'Organ' is a useful word that people apply in different ways, so there is no one true number."
     }
    ],
-   "art": "A page of a notebook with a list of organs, some ticked firmly and some marked with a question mark."
+   "art": "A page of a notebook with a list of organs, some ticked firmly and some marked with a question mark.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals arrange the same jobs differently",
@@ -346,7 +358,8 @@
     "An earthworm breathes through their skin, so the skin does the work of lungs."
    ],
    "perspectives": [],
-   "art": "Four small panels: a dolphin with an arrow to the blowhole, a fish with a one-loop blood path, a grasshopper with dots along the side, and an earthworm on damp soil."
+   "art": "Four small panels: a dolphin with an arrow to the blowhole, a fish with a one-loop blood path, a grasshopper with dots along the side, and an earthworm on damp soil.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -492,7 +505,7 @@
    "What else do you do that is harder to do straight after running? Why?"
   ],
   "art": [
-   "A dusty kabaddi court marked with white lines behind a village ration shop near Thanjavur, two teams of girls facing each other at evening.",
+   "A dusty kabaddi court marked with scuffed white lines in front of a village ration shop near Thanjavur at evening, long shadows, one slipper lying by the midline. No people.",
    "A ten-year-old girl in a school sports shirt crossing the middle line at a run, mouth open in a gasp, while a young woman coach raises a whistle.",
    "The same girl sitting under a wall clock at home with her cheeks puffed, holding her breath, while her grandmother shells peas beside her.",
    "A small girl standing very still at the back of the court with her eyes half closed, breathing slowly, while the others wait.",
@@ -519,11 +532,19 @@
      "items": [
       {
        "f": "Skull: the bony case of the head",
-       "b": "Skeletal. The skull protects the brain."
+       "b": "Skeletal. The skull protects the brain.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thigh bone: the longest bone in the body",
-       "b": "Skeletal and circulatory. The thigh bone holds you up, and the marrow inside makes blood cells."
+       "b": "Skeletal and circulatory. The thigh bone holds you up, and the marrow inside makes blood cells.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Biceps: the muscle at the front of the upper arm",
@@ -543,7 +564,11 @@
       },
       {
        "f": "Lungs: two spongy organs that fill the chest",
-       "b": "Respiratory and excretory. The lungs take in oxygen, and they remove the waste gas carbon dioxide."
+       "b": "Respiratory and excretory. The lungs take in oxygen, and they remove the waste gas carbon dioxide.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Windpipe: the ringed tube at the front of the neck",
@@ -559,7 +584,11 @@
       },
       {
        "f": "Stomach: a stretchy bag under the left ribs",
-       "b": "Digestive. The stomach churns food with acid."
+       "b": "Digestive. The stomach churns food with acid.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Small intestine: a coiled tube several metres long in a grown-up",
@@ -587,15 +616,27 @@
       },
       {
        "f": "Brain: inside the skull",
-       "b": "Nervous. In people, the brain is one kind of hardware for thinking and sensing, and it also starts movement and runs breathing and heartbeat."
+       "b": "Nervous. In people, the brain is one kind of hardware for thinking and sensing, and it also starts movement and runs breathing and heartbeat.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spinal cord: inside the backbone",
-       "b": "Nervous. The spinal cord carries signals between the brain and the body."
+       "b": "Nervous. The spinal cord carries signals between the brain and the body.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eye: in a bony socket of the skull",
-       "b": "Nervous. The eye is a sense organ. It turns light into nerve signals."
+       "b": "Nervous. The eye is a sense organ. It turns light into nerve signals.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ovaries: two small organs low in the belly of a female body",
@@ -719,15 +760,27 @@
      "items": [
       {
        "f": "You run for the school bus.",
-       "b": "Your nervous system decides to run and signals the muscles. Your muscular and skeletal systems move you. Your respiratory system takes in more oxygen, and your circulatory system carries it to the muscles. Your hormone system sends adrenaline."
+       "b": "Your nervous system decides to run and signals the muscles. Your muscular and skeletal systems move you. Your respiratory system takes in more oxygen, and your circulatory system carries it to the muscles. Your hormone system sends adrenaline.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a masala dosa.",
-       "b": "Your muscular system chews the food and squeezes it along. Your digestive system breaks the food down. Your circulatory system carries the sugar to the cells. Your hormone system sends insulin. Your nervous system gives you the taste and tells you when you are full."
+       "b": "Your muscular system chews the food and squeezes it along. Your digestive system breaks the food down. Your circulatory system carries the sugar to the cells. Your hormone system sends insulin. Your nervous system gives you the taste and tells you when you are full.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You catch a steel tumbler as it falls.",
-       "b": "Your nervous system sees the tumbler with the eye and signals the arm. Your muscular and skeletal systems move the arm. Your circulatory system brings the muscles their oxygen and food."
+       "b": "Your nervous system sees the tumbler with the eye and signals the arm. Your muscular and skeletal systems move the arm. Your circulatory system brings the muscles their oxygen and food.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You sleep through the night.",
@@ -735,11 +788,19 @@
       },
       {
        "f": "You stand in the hot May sun.",
-       "b": "Your nervous system senses the heat. Your circulatory system sends blood to the skin to lose heat. Your excretory system sweats, and the kidneys save water. Your hormone system sends a message to the kidneys to save water."
+       "b": "Your nervous system senses the heat. Your circulatory system sends blood to the skin to lose heat. Your excretory system sweats, and the kidneys save water. Your hormone system sends a message to the kidneys to save water.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drink two tumblers of water.",
-       "b": "Your digestive system takes the water into the blood through the gut wall. Your circulatory system carries it. Your excretory system lets the spare water out through the kidneys. Your hormone system tells the kidneys how much to let out. Your muscular system squeezes the bladder wall when you pass urine."
+       "b": "Your digestive system takes the water into the blood through the gut wall. Your circulatory system carries it. Your excretory system lets the spare water out through the kidneys. Your hormone system tells the kidneys how much to let out. Your muscular system squeezes the bladder wall when you pass urine.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You sing a song.",
@@ -747,7 +808,11 @@
       },
       {
        "f": "A dog barks suddenly and you jump.",
-       "b": "Your nervous system hears the bark with the ear, and the brain reacts. Your hormone system sends adrenaline. Your circulatory system speeds up the heart. Your muscular system makes you jump. Your respiratory system makes you breathe faster."
+       "b": "Your nervous system hears the bark with the ear, and the brain reacts. Your hormone system sends adrenaline. Your circulatory system speeds up the heart. Your muscular system makes you jump. Your respiratory system makes you breathe faster.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You climb to the third floor.",
@@ -1057,7 +1122,8 @@
      "think": "A kabaddi raider must chant 'kabaddi' on one breath for the whole raid. Why does the rule make running harder?",
      "context": "This is the last step of the One Breath Count. You say what your graph shows and why counting was so short after the step-ups."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Breath Count: how long can you count aloud on one breath?\": phone with a stopwatch, wall clock or a second phone, low, chair or a floor mat, notebook and a pencil, squared paper or a page from a maths notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1226,7 +1292,8 @@
      "think": "Why is it dangerous for a driver to read a phone message, even on an empty road?",
      "context": "This is the last step of Beans and Threes. You say what your numbers show about doing two jobs at once."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Beans and Threes: can your brain do two hard jobs at once?\": rajma, small bowls or steel tumblers, phone with a stopwatch, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1361,7 +1428,8 @@
      "parent": "The air stops at every swallow, for about one second. In studies of grown-ups, the first breath afterwards is usually out. Children vary more, so write what you really found. The reason: the throat is shared by air and food. During a swallow, the brainstem stops the breathing, the voice box lifts and the epiglottis covers the windpipe. Scientists think breathing out afterwards helps to clear any drops left near the opening.",
      "context": "This is the last step of the Swallow Pause. You count your tallies and say what they show about breathing and swallowing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Swallow Pause: what does your breathing do when you swallow?\": tumbler of drinking water, steel spoon, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1443,7 +1511,8 @@
      "parent": "Do not answer the questions yet. The One Breath Count, the Swallow Pause and the cards on shared organs answer them.",
      "context": "This is the last step of Say It While You Swallow. You write down what you noticed and what you wonder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table: an open notebook with a simple side-view sketch of a throat showing two tubes (air and food), and a pencil beside it. Bright, simple, clear notebook style."
   },
   {
    "id": "a2",
@@ -1595,7 +1664,8 @@
      "parent": "Blood vessels in the gut and the kidneys narrow, and vessels in the muscles widen. So the gut and the kidneys get less than half of what they had, and digestion slows. The skin gets more because the blood carries heat there to be lost. The brain's supply stays the same. These figures are for a grown-up. A child's heart pumps less, but the pattern is the same.",
      "context": "This is the last step of the Hundred Beans. You compare the two rounds and say why the blood is shared differently."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hundred Beans: where does the blood go when you run?\": rajma, small bowls, pen and seven paper labels: Muscles, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1690,7 +1760,8 @@
      "parent": "The skin keeps water in and germs out. It senses touch, heat, cold and pain, so it works with the nervous system. It sweats out water and salt, so it helps the excretory system. It makes vitamin D in sunlight. A grown-up's skin weighs about 4 kilograms.",
      "context": "This is the last step of Your Largest Organ. You list the jobs of the skin and the systems it helps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Largest Organ: measure your skin with one hand\": plain paper, ruler and a sharp pencil, one open double page of a newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1778,7 +1849,8 @@
      },
      "context": "This is the last step of the Handover Map. You trace the path of the blood through the four chambers of the heart."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Handover Map: draw what each system gives the next\": large sheet of paper, pencil and three colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1883,7 +1955,8 @@
      "parent": "Your child may also notice that the ribs help with breathing, and that the marrow in the bones makes blood. Any organ with a reason counts.",
      "context": "This is day 3 of the Layer Book. You draw the last two pages, stack the book and find the organs that appear on two pages."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Layer Book: nine systems on see-through pages\": plain paper, tracing paper or butter paper, pencil and five colour pencils, stapler, picture cards in this lesson. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1985,7 +2058,8 @@
      },
      "context": "This is the last step of the Throat Switch. You test your model throat with beans and paper balls, and improve it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Throat Switch: one way in, two ways down\": cardboard from an old carton or cereal box, two cups or steel tumblers, sticky tape, scissors, thread, 10 rajma beans, 10 small balls of crumpled paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

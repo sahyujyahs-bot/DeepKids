@@ -1,0 +1,100 @@
+{
+ "unit": "sci.day-night-seasons.day-and-night.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Draw a clock face with 12 numbers and a mark between each number, so there are 24 marks. Stand the ball on the tumbler on the clock face, with the torch 2 metres away pointing at the band. Draw a table with 24 rows for each sticker. Keep the torch level with the band. Turn the ball one mark at a time. Each mark stands for one hour. Write L if a sticker is lit and D if it is dark, for India and for New York. Do all 24 steps, one full turn. Then count the steps with both lit, both dark, and one of each."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Push a knitting needle through the centre of a ball. Where it goes in and where it comes out are antipodes. To find yours, keep the number of your latitude and swap north for south. Then go halfway round, 180 degrees of longitude. Chennai is at about 13 degrees north and 80 degrees east. Its antipode is at 13 degrees south and 100 degrees west. That point is in the Pacific Ocean, about 2,500 kilometres west of Peru. Nobody lives there. New York is about 154 degrees of longitude from Chennai, and Los Angeles about 162 degrees the other way round. Neither is the full 180. So North America is close to opposite India, and not exactly opposite."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Before fast messages, how could anyone know that it is a different hour somewhere else? A traveller's own clock was the Sun, and it reset itself as the traveller moved. The answer was a signal that everyone sees at once. The Earth's shadow touches the Moon at one instant for the whole night side. An eclipse of the Moon on 20 September 331 BCE is reported, in the writings of Ptolemy about 450 years later, as seen at Arbela, in today's Iraq, at about the fifth hour of the night, and at Carthage, far to the west in today's Tunisia, at about the second hour. Another old writer, Pliny, gives different hours, so these old figures are rough. In 997 CE Abu Rayhan al-Biruni, in Kath in Central Asia, arranged with Abu al-Wafa in Baghdad to time the same eclipse. Their local times differed by about an hour. From that they worked out how far apart the two cities lie, east to west."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Before fast messages, how could anyone know that it is a different hour somewhere else? A traveller's own clock was the Sun, and it reset itself as the traveller moved. The answer was a signal that everyone sees at once. The Earth's shadow touches the Moon at one instant for the whole night side. On 20 September 331 BCE an eclipse was seen at Arbela, in today's Iraq, at about the fifth hour of the night. At Carthage, far to the west in today's Tunisia, it was recorded at about the second hour. In 997 CE Abu Rayhan al-Biruni, in Kath in Central Asia, arranged with Abu al-Wafa in Baghdad to time the same eclipse. Their local times differed by about an hour, and the true gap was about an hour and five minutes. From that they worked out how far apart the two cities lie, east to west."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, most people took it that when the Sun set, night came to the whole world. It was a fair belief. Nobody could travel fast enough to check, and a traveller's only clock was the Sun overhead. Thinkers who studied the sky knew better early on. Ptolemy, writing about 450 years later, reports that the eclipse of the Moon on 20 September 331 BCE was seen at about the fifth hour of the night at Arbela and about the second hour at Carthage. The figures are rough. In 499 CE Aryabhata wrote of four cities at sunrise, noon, sunset and midnight at one instant. In 997 CE al-Biruni in Kath and Abu al-Wafa in Baghdad timed one eclipse together and measured an hour's difference. For ordinary people the proof came with the telegraph. In 1870 a cable joined Mumbai to London, and messages began to arrive at an earlier clock time than they had been sent. The first photographs of the whole Earth, in the 1960s, showed everyone the lit half and the dark half together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Until the 1960s nobody had seen the Earth whole. In 1967 a satellite sent back the first colour picture of the full disc. In December 1968 the crew of Apollo 8 went round the Moon, and William Anders photographed the Earth rising over the Moon's edge, with the edge of night across it. Today India's weather satellites sit about 36,000 kilometres above the Equator and photograph the same face of the Earth every half hour. In their pictures you can watch the edge of night come in from the east each evening and cross India. Another camera sits 15 lakh kilometres away, between the Earth and the Sun. It sees only the sunlit face, all day, as the continents turn past."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The space station flies about 400 kilometres up and goes round the Earth in about 92 minutes. On each round it has about an hour of sunlight and about half an hour in the Earth's shadow. So the crew see about 16 sunrises and 16 sunsets in what we call one day. They cannot live by that. They keep the world's reference clock, sleep at fixed hours with the windows covered, and use lamps that change colour through their 'day'. On the ground it is easy to think that the Sun gives us the day. The station shows two things that we usually run together. One is the turning that brings light and dark. The other is the count of hours that people agree to share."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "On a hot day in Chennai the sea breeze often reaches the city in the early afternoon, and the temperature can drop by a few degrees within the hour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "This whole lesson says 'at this moment it is morning in India and evening in New York'. That assumes there is one 'this moment' covering the whole Earth. For everyday life there is. Light crosses the width of the Earth in about four hundredths of a second, and clocks can be matched far more finely than that. But Albert Einstein showed that 'the same moment' in two far places is not a fact everyone must agree on. It depends on how the watcher is moving. For people on the ground the disagreement is far too small to notice. For the satellites that guide phone maps, the effects of their motion and of gravity on their clocks are large enough that the clocks must be corrected every day. Whether the universe has any single 'now' at all is not known."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Barometers in the tropics show two small peaks, at about 10 in the morning and 10 at night, and two dips in between. The cause is the Sun heating the air on the day side as the Earth turns. Forecasters must allow for this daily wave when they read changes in pressure."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "The cosmology of the Puranas and of Jain texts, taught for more than a thousand years"
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "It cannot give the round shadow on the eclipsed Moon, the new stars seen by going south, or the measured hours between cities. Indian astronomers from Aryabhata onward used a ball-shaped Earth in all their sums, and some, such as Varahamihira and Bhaskara the Second, wrote that the Earth is a ball."
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'Aryabhata said nearly the same,' said Lakshmi chithi, 'except that he set the picture on a ball-shaped Earth. Four cities, a quarter-turn apart. Sunrise, noon, sunset, midnight, all at once.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "A passage of the Aitareya Brahmana"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "A teaching of the Chandogya Upanishad about the Sun that neither rises nor sets"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "Because in winter London's clock is 5 hours 30 minutes behind India's."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial: whether the gap between the edge of the light and the pencil halfway mark can be measured to a few millimetres with a phone torch.",
+    "The Aryabhatiya Gola section's four cities (Lanka, Yavakoti, Siddhapura, Romaka), the Vishnu Purana second book on the Sun and Meru, the Surya Prajnapti's two Suns, the Aitareya Brahmana and Chandogya passages: check the wording of the paraphrases against translations.",
+    "Martin Johnson and the deep scattering layer in the 1940s: not searched in pass 1.",
+    "The 1870 telegraph cable between Mumbai and London, and the date of the 1967 colour picture of the whole Earth: standard dates, not searched in pass 1."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a dark room, a ball about 7 centimetres across such as a tennis ball or a round orange, a rubber band that fits round the ball's middle, a small torch or phone torch, a ruler and two small stickers. A fuzzy or matt ball shows the edge of the light best. Stand the ball on a steel tumbler so that it does not roll. Sums done by program for a ball 7 centimetres across: with the torch 10 centimetres from the ball's centre, the light should stop about 1.2 centimetres short of the band. At 20 centimetres it should stop about 0.6 centimetres short. At 2 metres the gap is under a millimetre. The stickers go on the band about 9.4 centimetres apart for India and New York. Nothing in this lesson needs the Sun. If the family wants to see real sunrise or sunset light, look at a wall or a building that the light falls on, and never at the Sun.\n\nFact check 8 Dec 2026 (pass 1): 9 items checked. Checked by program: the sunrise at Thanjavur about 5:52 and the sunset in New York about 8:30 in the evening in late June, the 55 and 35 parts in 100 of the Earth in twilight and full night, and the 1.2 and 0.6 centimetre gaps. Found in sources: al-Biruni and Abu al-Wafa on 24 May 997 (one hour apart in local time, true gap about 1 hour 5 minutes), Ptolemy's Arbela and Carthage hours (Pliny gives other hours, so softened and marked as rough), Mitra's Calcutta ionosphere work from about 1930. Corrected: the space station has about an hour of sunlight and half an hour of shadow in each round. 4 items left for a reader of the old texts or for pass 2."
+  }
+ ]
+}

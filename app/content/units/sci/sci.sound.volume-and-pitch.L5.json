@@ -27,7 +27,7 @@
    "term": "Volume",
    "meaning": "How loud or quiet a sound is. Volume depends on how much energy the sound brings to your ear each second.",
    "example": "A whisper has a low volume. A pressure cooker whistle has a high volume.",
-   "art": "A row of five sound sources from a falling leaf to a pressure cooker, with a bar under each that grows taller from left to right."
+   "art": "A row of five sound sources from a falling leaf to a pressure cooker, with a bar under each that grows taller from left to right. Label: low volume, high volume."
   },
   {
    "term": "Pitch",
@@ -45,13 +45,13 @@
    "term": "Frequency",
    "meaning": "The number of vibrations in one second. A higher frequency gives a higher pitch.",
    "example": "A string that moves back and forth 220 times each second has a frequency of 220 hertz.",
-   "art": "A stopwatch showing one second beside a string, with small tally marks counting its trips."
+   "art": "A stopwatch showing one second beside a string, with small tally marks counting its trips. The string drawn as a blurred band. Label: 220 each second."
   },
   {
    "term": "Hertz",
    "meaning": "The unit of frequency. One hertz is one vibration each second. It is written Hz for short.",
    "example": "A tuner app shows the frequency of a plucked string in hertz.",
-   "art": "A phone screen showing the number 220 and the letters Hz, held near a string."
+   "art": "A phone screen showing the number 220 and the letters Hz, held near a vibrating string. Label: hertz. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Decibel",
@@ -63,7 +63,7 @@
    "term": "Sound level meter",
    "meaning": "A tool that measures volume in decibels. A free app turns a phone into a rough one.",
    "example": "In the Muffle Test, a phone with a sound meter app sits 50 centimetres from a ringing phone.",
-   "art": "A phone lying on a book with a dial on its screen pointing at 66 dB."
+   "art": "A phone lying on a book with a dial on its screen pointing at 66 dB. A ringing phone at a short distance away with sound lines. Label: sound meter."
   },
   {
    "term": "Tension",
@@ -75,7 +75,7 @@
    "term": "Air column",
    "meaning": "The air inside a tube or a bottle. It vibrates when you blow across it or into it. A shorter air column gives a higher pitch.",
    "example": "In the Filling Bottle, the air column above the water gets shorter as the bottle fills.",
-   "art": "A bottle half full of water, with the air above the water shaded and a ruler beside it."
+   "art": "A bottle half full of water, with the air above the water shaded and a ruler beside it measuring the air column, a small arrow to show the column gets shorter. Label: air column."
   },
   {
    "term": "Soundboard",
@@ -87,7 +87,7 @@
    "term": "Muffle",
    "meaning": "To make a sound quieter by covering its source, or by putting something in its path.",
    "example": "A phone ringing under a pillow is muffled.",
-   "art": "A phone under a pillow with small faint sound lines coming out."
+   "art": "A phone under a pillow with small faint sound lines coming out. A second phone on a table with big sound lines. Label: muffled. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Absorb",
@@ -105,25 +105,25 @@
    "term": "Loudspeaker",
    "meaning": "A machine that turns an electric signal into sound. The signal pushes a stiff cone back and forth, and the cone pushes the air.",
    "example": "A phone has a loudspeaker smaller than your fingernail. A festival stage has ones as tall as a door.",
-   "art": "A cut-away loudspeaker showing its cone, with arrows showing the cone moving in and out."
+   "art": "A cut-away loudspeaker showing its cone, with arrows showing the cone moving in and out and small waves leaving. Label: cone. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "String instrument",
    "meaning": "An instrument in which tight strings vibrate. The player changes the pitch by changing the length or the tension of a string.",
    "example": "The veena, the sitar, the violin and the ektara are string instruments.",
-   "art": "A veena, a violin and an ektara side by side."
+   "art": "A veena, a violin and an ektara side by side, each with its strings clearly drawn. Label: string instruments. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Wind instrument",
    "meaning": "An instrument in which an air column vibrates. The player changes the pitch by making the air column longer or shorter.",
    "example": "The bansuri, the nadaswaram and the shehnai are wind instruments.",
-   "art": "A bansuri, a nadaswaram and a conch side by side."
+   "art": "A bansuri, a nadaswaram and a conch side by side, drawn in size order. Label: wind instruments. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Percussion instrument",
    "meaning": "An instrument that is struck, shaken or scraped. In a drum, a tight skin vibrates.",
    "example": "The mridangam, the tabla, the kanjira and the ghatam are percussion instruments.",
-   "art": "A mridangam, a kanjira and a clay ghatam side by side."
+   "art": "A mridangam, a kanjira and a clay ghatam side by side, drawn clearly with their skins and shapes. Label: percussion. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Noise",
@@ -147,13 +147,13 @@
    "term": "Dependent variable",
    "meaning": "The thing you measure in a fair test. It depends on what you changed.",
    "example": "In the Water-Bottle String, the dependent variable is the frequency of the note.",
-   "art": "A phone screen showing a number in hertz, with an eye looking at it."
+   "art": "A phone screen showing a number in hertz, with an eye looking at it and a plucked string beside it. Label: dependent variable. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Control variables",
    "meaning": "The things you keep the same in a fair test, so that only one thing changes.",
    "example": "In the Water-Bottle String, the string, its length and the place you pluck stay the same.",
-   "art": "A string, a ruler and two pencils, each marked with a small padlock."
+   "art": "A string, a ruler and two pencils on a table, each marked with a small padlock to show it is kept the same. Label: control variables."
   }
  ],
  "explanations": [
@@ -168,7 +168,8 @@
     "On a harmonium, each key gives one pitch. Pumping the bellows harder changes only the volume."
    ],
    "perspectives": [],
-   "art": "A square divided into four boxes with a mosquito, a pressure cooker, a purring cat and a chenda drum, one in each box, with 'quiet to loud' along the bottom and 'low to high' up the side."
+   "art": "A square divided into four boxes with a mosquito, a pressure cooker, a purring cat and a chenda drum, one in each box, with 'quiet to loud' along the bottom and 'low to high' up the side.",
+   "tier": "req"
   },
   {
    "concept": "Volume comes from the amplitude of the vibration",
@@ -181,7 +182,8 @@
     "Each time the amplitude doubles, the meter reads about 6 decibels more."
    ],
    "perspectives": [],
-   "art": "The same string drawn three times with a narrow, a medium and a wide blur, and a sound meter beside each showing a higher number for the wider blur."
+   "art": "The same string drawn three times with a narrow, a medium and a wide blur, and a sound meter beside each showing a higher number for the wider blur.",
+   "tier": "req"
   },
   {
    "concept": "The decibel scale",
@@ -194,7 +196,8 @@
     "Earplugs or earmuffs lower the sound that reaches the ear by about 15 to 30 decibels."
    ],
    "perspectives": [],
-   "art": "A vertical decibel scale from 0 to 120 with a leaf, a whisper, two people talking, a mixie and a motorcycle horn at their places, and a red band above 85."
+   "art": "A vertical decibel scale from 0 to 120 with a leaf, a whisper, two people talking, a mixie and a motorcycle horn at their places, and a red band above 85.",
+   "tier": "rec"
   },
   {
    "concept": "Pitch comes from the frequency of the vibration",
@@ -207,7 +210,8 @@
     "A field cricket's chirp is about 5,000 hertz, which is why it sounds so thin and high."
    ],
    "perspectives": [],
-   "art": "A line of frequency from 20 to 20,000 hertz with an elephant at the low end, a man and a woman talking in the low middle, a cricket in the high middle and a bat past the high end."
+   "art": "A line of frequency from 20 to 20,000 hertz with an elephant at the low end, a man and a woman talking in the low middle, a cricket in the high middle and a bat past the high end.",
+   "tier": "req"
   },
   {
    "concept": "Three ways to change the pitch of a string",
@@ -220,7 +224,8 @@
     "When you sing higher, small muscles stretch the vocal folds in your throat tighter and thinner."
    ],
    "perspectives": [],
-   "art": "One string shown three ways: with a small and a large hanging bottle, with two pencils far apart and close together, and as one strand and a strand with a second wound round it, each pair marked 'lower' and 'higher'."
+   "art": "One string shown three ways: with a small and a large hanging bottle, with two pencils far apart and close together, and as one strand and a strand with a second wound round it, each pair marked 'lower' and 'higher'.",
+   "tier": "req"
   },
   {
    "concept": "How air columns and skins change pitch",
@@ -233,7 +238,8 @@
     "In hot, dry air a drum skin tightens and its pitch creeps up during a concert."
    ],
    "perspectives": [],
-   "art": "A bansuri with three holes open and three covered, the air column shaded up to the first open hole, beside a tabla with a small hammer tapping a wooden block under its straps."
+   "art": "A bansuri with three holes open and three covered, the air column shaded up to the first open hole, beside a tabla with a small hammer tapping a wooden block under its straps.",
+   "tier": "rec"
   },
   {
    "concept": "How to make a sound louder",
@@ -246,7 +252,8 @@
     "A phone lying in an empty steel tumbler sounds louder, because the tumbler sends the sound one way."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a hand plucking hard, a string resting on a hollow box, a child calling through a paper cone, and a microphone joined to an amplifier and a loudspeaker."
+   "art": "Four small pictures: a hand plucking hard, a string resting on a hollow box, a child calling through a paper cone, and a microphone joined to an amplifier and a loudspeaker.",
+   "tier": "rec"
   },
   {
    "concept": "How to make a sound quieter, and what stays the same",
@@ -259,7 +266,8 @@
     "Earmuffs for airport workers have a hard shell to block sound and soft foam to absorb it."
    ],
    "perspectives": [],
-   "art": "A phone playing a tune under four folded layers of towel, with large sound lines inside and small ones outside, and the same row of musical notes drawn above both."
+   "art": "A phone playing a tune under four folded layers of towel, with large sound lines inside and small ones outside, and the same row of musical notes drawn above both.",
+   "tier": "rec"
   },
   {
    "concept": "How instruments use both measures",
@@ -272,7 +280,8 @@
     "Before the concert, a mridangam player tightens the straps to set the pitch. During the concert, a harder stroke gives a louder sound."
    ],
    "perspectives": [],
-   "art": "A table with three rows, for a veena, a bansuri and a mridangam, and two columns of small drawings showing how each one changes pitch and how each one changes volume."
+   "art": "A table with three rows, for a veena, a bansuri and a mridangam, and two columns of small drawings showing how each one changes pitch and how each one changes volume.",
+   "tier": "rec"
   },
   {
    "concept": "Is loudness in the air or in the listener?",
@@ -298,7 +307,8 @@
      "explanation": "A strong low sound can be felt through the floor and in the chest with no hearing at all. So the strength of a sound reaches a body in more than one way. Hearing is only one of them."
     }
    ],
-   "art": "A sound meter showing the same number for a low drum and a high whistle, and beside it a child's ear with a small wave for the drum and a large wave for the whistle."
+   "art": "A sound meter showing the same number for a low drum and a high whistle, and beside it a child's ear with a small wave for the drum and a large wave for the whistle.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -440,7 +450,7 @@
    "What do you think would have happened if Yazhini had poured the whole bowl of water on the skin?"
   ],
   "art": [
-   "A small hot hall with a tin roof in Madurai, four stage lamps hanging low over a mat where three young musicians sit facing rows of folding chairs.",
+   "A small hot hall with a tin roof in Madurai, four stage lamps hanging low over a mat where three young musicians sit facing rows of folding chairs. Warm light, dusty air.",
    "A girl of ten holding a small round kanjira on her knee, with a small brass bowl of water beside her on the mat.",
    "The girl striking the kanjira with a worried face while a boy with a violin leans over to whisper, and a tiny high note floats above the drum.",
    "The girl pressing the dry drum skin with her thumb and looking up at the hot lamps above her.",
@@ -539,7 +549,11 @@
      "items": [
       {
        "f": "Pluck a veena string harder.",
-       "b": "VOLUME UP. A bigger pull gives a bigger amplitude. The pitch stays the same."
+       "b": "VOLUME UP. A bigger pull gives a bigger amplitude. The pitch stays the same.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stand the pencils of a humming string on an empty wooden box.",
@@ -555,11 +569,19 @@
       },
       {
        "f": "Hit a drum harder with the same stick.",
-       "b": "VOLUME UP. The skin moves further. The pitch stays the same."
+       "b": "VOLUME UP. The skin moves further. The pitch stays the same.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Turn up the knob on an amplifier.",
-       "b": "VOLUME UP. The amplifier adds energy from the mains."
+       "b": "VOLUME UP. The amplifier adds energy from the mains.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wrap a ringing phone in four layers of towel.",
@@ -567,15 +589,27 @@
       },
       {
        "f": "Walk ten steps away from a radio.",
-       "b": "VOLUME DOWN. The sound spreads over more space."
+       "b": "VOLUME DOWN. The sound spreads over more space.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shut the door between you and the mixie.",
-       "b": "VOLUME DOWN. The door blocks most of the sound."
+       "b": "VOLUME DOWN. The door blocks most of the sound.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pluck a string more gently.",
-       "b": "VOLUME DOWN. A smaller pull gives a smaller amplitude."
+       "b": "VOLUME DOWN. A smaller pull gives a smaller amplitude.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Put a ticking clock inside a closed steel dabba.",
@@ -583,11 +617,19 @@
       },
       {
        "f": "Blow a whistle with less air.",
-       "b": "VOLUME DOWN. The air inside vibrates less strongly."
+       "b": "VOLUME DOWN. The air inside vibrates less strongly.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Turn a peg to make a string tighter.",
-       "b": "PITCH UP. A tighter string is pulled back harder and vibrates faster."
+       "b": "PITCH UP. A tighter string is pulled back harder and vibrates faster.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Press a string on a fret, so that the vibrating part is shorter.",
@@ -611,7 +653,11 @@
       },
       {
        "f": "Turn a peg to make a string looser.",
-       "b": "PITCH DOWN. A looser string is pulled back less hard."
+       "b": "PITCH DOWN. A looser string is pulled back less hard.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind copper wire round a string to make it heavier.",
@@ -754,7 +800,11 @@
      "items": [
       {
        "f": "An elephant's low rumble",
-       "b": "About 15 Hz. This is infrasound, too low for humans to hear."
+       "b": "About 15 Hz. This is infrasound, too low for humans to hear.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-00.jpg",
+        "credit": "dhfischer, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "The lowest sound a young person can hear",
@@ -762,15 +812,27 @@
       },
       {
        "f": "A cat's purr",
-       "b": "About 25 Hz. You can feel each push with your hand."
+       "b": "About 25 Hz. You can feel each push with your hand.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hummingbird's beating wings",
-       "b": "About 50 Hz. The wings beat about 50 times a second."
+       "b": "About 50 Hz. The wings beat about 50 times a second.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-03.jpg",
+        "credit": "Robert Blackmore, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "The lowest string of a guitar",
-       "b": "82 Hz."
+       "b": "82 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The hum of an old tube light in India",
@@ -786,15 +848,27 @@
       },
       {
        "f": "The note called middle C on a keyboard",
-       "b": "262 Hz."
+       "b": "262 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The note A that orchestras tune to",
-       "b": "440 Hz."
+       "b": "440 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mosquito's whine",
-       "b": "About 500 Hz. Her wings beat about 500 times a second."
+       "b": "About 500 Hz. Her wings beat about 500 times a second.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-10.jpg",
+        "credit": "ginko14, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A very high note sung by a soprano singer",
@@ -802,7 +876,11 @@
       },
       {
        "f": "A field cricket's chirp",
-       "b": "About 5,000 Hz."
+       "b": "About 5,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-12.jpg",
+        "credit": "Harald Schnöde (Schnde), CC0, via iNaturalist"
+       }
       },
       {
        "f": "The highest sound a young person can hear",
@@ -810,19 +888,35 @@
       },
       {
        "f": "The highest sound a dog can hear",
-       "b": "About 45,000 Hz."
+       "b": "About 45,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The highest sound a cat can hear",
-       "b": "About 64,000 Hz."
+       "b": "About 64,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The highest sound many bats can hear",
-       "b": "About 110,000 Hz."
+       "b": "About 110,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The highest sound a dolphin can hear",
-       "b": "About 150,000 Hz."
+       "b": "About 150,000 Hz.",
+       "img": {
+        "src": "media/cards/volume-and-pitch-L5-g2-0-17.jpg",
+        "credit": "Sydney Dragon, CC BY, via iNaturalist"
+       }
       }
      ]
     }
@@ -1148,7 +1242,8 @@
      "think": "A veena has thick strings and thin strings of the same length. Which ones play the low notes, and why?",
      "context": "This is the last step of the Water-Bottle String. You say what your table shows about tension, length and thickness."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water-Bottle String: does twice the pull give twice the frequency?\": thin, table with a leg you can tie the string to, 1-litre plastic bottle with its cap, small cloth bag or plastic carry bag with two handles, four tumblers, pencils with round sides, smooth round pen and sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1305,7 +1400,8 @@
      "think": "A singer holds one note and lets it fade away. What is her voice box changing, and what is it keeping the same?",
      "context": "This is the last step of Gentle Pluck, Hard Pluck. You say what a bigger pull on the Water-Bottle String changed, and what it left the same."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gentle Pluck, Hard Pluck: does a bigger vibration change the note?\": Water-Bottle String from the first experiment, ruler, phone with a free sound meter app and a free tuner app, stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1511,7 +1607,8 @@
      "think": "A friend calls your name from far away. What tells you who it is: the loudness of the call, or something else?",
      "context": "This is the last step of the Muffle Test. You say which cover made the ringing phone quietest, and what none of the covers changed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Muffle Test: what makes a ringing phone quietest?\": phone that can play an alarm tune or a song, second phone with a free sound meter app, cotton bath towel, steel dabba with a lid, ruler or measuring tape, sticky tape or chalk. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1600,7 +1697,8 @@
      "parent": "Any reasoned answer is good. The experiments that follow measure the two things separately.",
      "context": "This is the last step of Four Hums. You say whether loudness and pitch are one thing or two."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Hums: can you change loudness and pitch separately?\": your own voice, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1755,7 +1853,8 @@
      "parent": "The dots spread over the grid because volume and pitch are separate measures. Knowing one tells you nothing about the other.",
      "context": "This is the last step of the Sound Grid. You look at where your eight sounds fell, and say what the grid shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sound Grid: eight home sounds, two numbers\": phone with a free sound meter app, measuring tape or a ruler, squared paper, pencil and a red pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1851,7 +1950,8 @@
      "think": "A short bansuri and a long bansuri are played with every hole covered. Which gives the lower note?",
      "context": "This is the last step of the Filling Bottle. You measure the air column above the water at three levels, and link its length to the note."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Filling Bottle: hear an air column get shorter\": tall, jug or a mug with a spout, bucket or a sink, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1961,7 +2061,8 @@
      "think": "When you sing a higher note, your vocal folds are stretched longer and tighter. Why does the note go up and not down?",
      "context": "This is the last step of the Rubber Band Puzzle. You find the three things that change when a rubber band is stretched."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rubber Band Puzzle: three changes at once\": rubber band about 8 cm long when it lies flat, door handle or a window grille, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2119,7 +2220,8 @@
      "parent": "Sliding needs a pitch control that changes smoothly: the length or the tension of a string, or the tightness of the vocal folds. A bansuri player slides by uncovering a hole a little at a time.",
      "context": "This is the last step of Instrument Detective. You work out which instruments can slide smoothly between notes, and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Instrument Detective: how does each instrument change its volume and its pitch?\": real instrument at home if you have one, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2237,7 +2339,8 @@
      "parent": "Two instruments at the same pitch have the same main frequency. They still sound different, because each adds its own mix of weaker, higher vibrations. That mix is called timbre, and it is a third measure of a sound.",
      "context": "This is the last step of Two Instruments, One Tune. You play one tune on the tuned bottles and on the Water-Bottle String, and compare them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Instruments, One Tune: match a string to three bottles\": bottles of the same size and shape, water and a jug, Water-Bottle String from the first experiment, strips of paper and sticky tape, ruler, phone with a free tuner app. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2339,7 +2442,8 @@
      "parent": "The upturned bucket is often the loudest, because its wide base is a large soundboard. Leaning the stick changes the tension, so the note slides.",
      "context": "This is the last step of One String, Five Notes. You try an unusual idea, play your five notes, and write what set the pitch and what set the volume."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One String, Five Notes: an instrument heard across the room\": about 2 metres of thin strong string, empty box, pencils, bottle of water, paper cup or a steel tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -3225,12 +3329,12 @@
  ],
  "jokes": [
   {
-   "j": "Why did the string get a headache?",
-   "a": "Everyone kept winding it up."
+   "j": "Why did the string sing so high?",
+   "a": "She was feeling very tense."
   },
   {
-   "j": "What did the quiet drum say to the drummer?",
-   "a": "Hit me again. I did not hear you."
+   "j": "I hit the drum harder to get a higher note. What did I get?",
+   "a": "A louder drum and a very cross neighbour."
   },
   {
    "j": "Why was the short flute so proud?",
@@ -3241,12 +3345,12 @@
    "a": "Shh. I have got you covered."
   },
   {
-   "j": "Why did the bottle sing higher after lunch?",
-   "a": "It was full."
+   "j": "Who sings a high, quiet song and still gets a clap every time?",
+   "a": "A mosquito!"
   },
   {
-   "j": "Why does nobody hear the elephant's secrets?",
-   "a": "She tells them too low."
+   "j": "Amma said, 'Lower, please!' So I sang in a deep bear voice. Why was she still cross?",
+   "a": "Low is not quiet. I was a very loud bear!"
   },
   {
    "j": "What is the loudest pet?",
@@ -3257,8 +3361,8 @@
    "a": "It wanted some peace and quiet."
   },
   {
-   "j": "What did the low note say to the high note?",
-   "a": "Come down here. We need to talk."
+   "j": "What is louder than a chenda drum and higher than a whistle?",
+   "a": "Me, when I see a cockroach!"
   }
  ],
  "maths": [

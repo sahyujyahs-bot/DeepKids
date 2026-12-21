@@ -113,7 +113,8 @@
     "Evening: the Sun is low again, and the light comes in sideways through west windows."
    ],
    "perspectives": [],
-   "art": "A curved path of five small Suns over a row of buildings, low on the left labelled East, highest in the middle labelled Noon, and low on the right labelled West."
+   "art": "A curved path of five small Suns over a row of buildings, low on the left labelled East, highest in the middle labelled Noon, and low on the right labelled West.",
+   "tier": "req"
   },
   {
    "concept": "Why the Sun seems to move: the Earth turns",
@@ -127,7 +128,8 @@
     "The sun patch on your floor moved, though nobody touched the window."
    ],
    "perspectives": [],
-   "art": "A child on a merry-go-round seeing her mother standing still outside, with a small inset of the Earth turning in front of the Sun."
+   "art": "A child on a merry-go-round seeing her mother standing still outside, with a small inset of the Earth turning in front of the Sun.",
+   "tier": "req"
   },
   {
    "concept": "Morning, noon and evening shadows",
@@ -141,7 +143,8 @@
     "In the evening, the shadow is long again."
    ],
    "perspectives": [],
-   "art": "Three drawings of the same girl: morning with a long shadow, noon with a short shadow, evening with a long shadow pointing the other way, and a small Sun in each."
+   "art": "Three drawings of the same girl: morning with a long shadow, noon with a short shadow, evening with a long shadow pointing the other way, and a small Sun in each.",
+   "tier": "rec"
   },
   {
    "concept": "A shadow points away from the Sun",
@@ -155,7 +158,8 @@
     "If your shadow is in front of you, the Sun is behind you."
    ],
    "perspectives": [],
-   "art": "A lamp post seen from above, with a morning shadow pointing one way, an evening shadow pointing the other way, and a small Sun on the far side of each."
+   "art": "A lamp post seen from above, with a morning shadow pointing one way, an evening shadow pointing the other way, and a small Sun on the far side of each.",
+   "tier": "rec"
   },
   {
    "concept": "Noon with no shadow: Zero Shadow Day",
@@ -169,7 +173,8 @@
     "Delhi and Jaipur never have one."
    ],
    "perspectives": [],
-   "art": "A steel tumbler standing upright on a sunny terrace at noon, with no shadow beside it, only a thin dark ring at its base."
+   "art": "A steel tumbler standing upright on a sunny terrace at noon, with no shadow beside it, only a thin dark ring at its base.",
+   "tier": "opt"
   },
   {
    "concept": "Other beings follow the Sun's movement too",
@@ -196,7 +201,8 @@
      "explanation": "In 1751 Linnaeus described a 'flower clock': a garden of flowers that open and close at different hours, so you could tell the time by which ones were open. Many flowers do open and close at regular times, partly because of light and partly because of their own inner clocks. But gardeners who planted flower clocks found they worked only roughly, because flowers change their times with weather, season and place."
     }
    ],
-   "art": "A honeybee flying past a young sunflower plant that is facing the morning Sun, and a ginger cat lying in a sun patch by a window."
+   "art": "A honeybee flying past a young sunflower plant that is facing the morning Sun, and a ginger cat lying in a sun patch by a window.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -307,7 +313,7 @@
   ],
   "art": [
    "A ginger cat curled up in a bright sun patch with grill stripes, by a balcony door in a Madurai flat.",
-   "A grandmother spreading red chillies on an old cotton saree on a balcony.",
+   "On a sunny balcony in Chennai, red chillies spread on an old cotton saree, a patch of bright sunshine on the left half and shade on the right, with a sleeping cat curled near the sunny edge.",
    "A girl of 7 putting a one-rupee coin at the corner of the sun patch while her little brother watches.",
    "The bright corner of the patch a finger's width away from the coin, and the cat asleep on the sofa.",
    "An orange evening sun patch on a kitchen floor, with the cat already lying in the light."
@@ -327,7 +333,11 @@
      "items": [
       {
        "f": "Your shadow is very long and points west.",
-       "b": "Morning. The Sun is low in the east, so the shadow is long and points the other way, west."
+       "b": "Morning. The Sun is low in the east, so the shadow is long and points the other way, west.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your shadow is tiny and hides round your feet.",
@@ -335,7 +345,11 @@
       },
       {
        "f": "Your shadow is very long and points east.",
-       "b": "Evening. The Sun is low in the west, so the shadow points east."
+       "b": "Evening. The Sun is low in the west, so the shadow points east.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The sunlight comes in sideways through the east window.",
@@ -458,35 +472,67 @@
      "items": [
       {
        "f": "Sunrise",
-       "b": "The Sun is very low, by the East sign. The shadow is very long and points to West."
+       "b": "The Sun is very low, by the East sign. The shadow is very long and points to West.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "8 in the morning",
-       "b": "The Sun is low in the east. The shadow is long and points west."
+       "b": "The Sun is low in the east. The shadow is long and points west.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "10 in the morning",
-       "b": "The Sun is higher in the east. The shadow is shorter, pointing west."
+       "b": "The Sun is higher in the east. The shadow is shorter, pointing west.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Noon",
-       "b": "The Sun is high overhead. The shadow curls up at the person's feet."
+       "b": "The Sun is high overhead. The shadow curls up at the person's feet.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2 in the afternoon",
-       "b": "The Sun is a little way towards the west. The shadow is short and points east."
+       "b": "The Sun is a little way towards the west. The shadow is short and points east.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4 in the afternoon",
-       "b": "The Sun is lower in the west. The shadow is longer, pointing east."
+       "b": "The Sun is lower in the west. The shadow is longer, pointing east.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sunset",
-       "b": "The Sun is very low, by the West sign. The shadow is very long and points to East."
+       "b": "The Sun is very low, by the West sign. The shadow is very long and points to East.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Midnight",
-       "b": "There is no Sun in the sky, so there is no sunshine and no shadow from the Sun. The shadow player hides."
+       "b": "There is no Sun in the sky, so there is no sunshine and no shadow from the Sun. The shadow player hides.",
+       "img": {
+        "src": "media/cards/sun-appears-to-move-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -700,7 +746,8 @@
      },
      "parent": "Let your child give a reason before you explain. Then read the card \"Why the Sun seems to move: the Earth turns\". It says that the Earth, with your home on it, is turning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Moving Sun Patch: does sunlight on the floor stay still?\": window or balcony door that lets sunlight fall on the floor or a wall right now, 5 coins, clock or a phone, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -824,7 +871,8 @@
       "why": "At noon the Sun is high, so the light comes from above and the shadow is short. A shadow of 12 or 25 footsteps would need a low Sun."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow Footsteps: how long is your shadow in the morning, at noon and in the evening? (on a sunny terrace or in the building compound)\": flat, piece of chalk, clock or a phone, results table on paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -915,7 +963,8 @@
      "parent": "If your home gets no direct sunlight, look at the building opposite instead: which side of it is lit in the morning, and which in the afternoon?",
      "wait": "Come back in the afternoon"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sunny Rooms: where is the sunlight coming in now?\": your home, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -990,7 +1039,8 @@
      },
      "parent": "Sunrise is roughly east, not exactly. Over the year, it slides a little north and south. Roughly east is all your child needs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find East and West from Your Home\": two sheets of paper and a pen, cellotape, your Sunny Rooms map. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1077,7 +1127,8 @@
      "wait": "Come back around noon, then in the afternoon",
      "parent": "Around noon in most of India, the Sun is very high, so put it near the top of the paper. Do not lean over the balcony railing to look up. The pattern to look for is: low in the morning, high at noon, low in the afternoon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Sun's Path from Your Window\": paper and crayons, window or balcony with a wide view of the buildings and sky, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1156,7 +1207,8 @@
       "why": "As the Sun seems to move from east to west, the shadows of walls and tanks swing round. A corner that was sunny in the morning can be in shade by the afternoon."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Follows the Sun at Home? Ask the family\": paper and a pencil, two or three grown-ups. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1243,7 +1295,8 @@
       "why": "The Sun sets in the west. Low near the West sign means it is evening, close to sunset."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sun on a Stick: show the path from sunrise to sunset\": paper plate or a round of yellow paper, pencil, cellotape and crayons, your East and West signs. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1335,7 +1388,8 @@
      },
      "parent": "Over a few weeks, the patch drifts a little, because the Sun's path changes with the seasons. Over two days, the floor clock is usually right to within a few minutes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floor Clock: make a sun patch tell the time\": window or door that lets sunlight onto the floor, small strips of paper or masking tape, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1414,7 +1468,8 @@
       "why": "A low light comes in sideways, under the edge of the roof. A flat roof blocks light only from above, like the noon Sun."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: a small toy, a piece of card cut from a box, ice-cream sticks, a roll of cellotape and a torch lying beside them. A small drawn sun arrow shows the torch low on the left, high above and low on the right."
   }
  ],
  "videos": [

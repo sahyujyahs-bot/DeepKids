@@ -149,7 +149,8 @@
     "A real web is far bigger. Scientists who mapped one small pond in England found nearly 200 links among 25 kinds of animal."
    ],
    "perspectives": [],
-   "art": "On the left a straight chain of five beings with four arrows. On the right the same five beings with extra beings and many crossing arrows."
+   "art": "On the left a straight chain of five beings with four arrows. On the right the same five beings with extra beings and many crossing arrows.",
+   "tier": "req"
   },
   {
    "concept": "Five ways to get food",
@@ -163,7 +164,8 @@
     "Decomposers include the mould on old bread, mushrooms, and soil bacteria too small to see."
    ],
    "perspectives": [],
-   "art": "Five panels: a buffalo grazing, a frog with a fly, a crow with fruit and a beetle, a vulture at a carcass, and mushrooms on a dead log."
+   "art": "Five panels: a buffalo grazing, a frog with a fly, a crow with fruit and a beetle, a vulture at a carcass, and mushrooms on a dead log.",
+   "tier": "req"
   },
   {
    "concept": "When a link is lost, the change travels both ways",
@@ -176,7 +178,8 @@
     "Insect poison sprayed on paddy also kills spiders. In many Asian countries, plant-sucking insects called brown planthoppers then multiplied, because their hunters were gone."
    ],
    "perspectives": [],
-   "art": "A small field web of paddy, rat, grasshopper, frog, rat snake and owl. The snake is crossed out, with up arrows beside rat and frog and a down arrow beside grasshopper."
+   "art": "A small field web of paddy, rat, grasshopper, frog, rat snake and owl. The snake is crossed out, with up arrows beside rat and frog and a down arrow beside grasshopper.",
+   "tier": "req"
   },
   {
    "concept": "Trophic cascades and keystone species",
@@ -189,7 +192,8 @@
     "A fig tree in fruit in a dry month feeds barbets, mynas, hornbills, langurs and bats."
    ],
    "perspectives": [],
-   "art": "Two sea-floor scenes: one with a sea otter eating an urchin above thick kelp and fish, the other with no otter, bare rock and hundreds of urchins."
+   "art": "Two sea-floor scenes: one with a sea otter eating an urchin above thick kelp and fish, the other with no otter, bare rock and hundreds of urchins.",
+   "tier": "req"
   },
   {
    "concept": "Specialists and generalists: why a wide web loses fewer",
@@ -202,7 +206,8 @@
     "The giant panda eats almost only bamboo. When bamboo flowers and dies over a whole hillside, pandas there have gone hungry."
    ],
    "perspectives": [],
-   "art": "Two paper food webs side by side with the same ten beings: one with few arrows and many beings crossed out, one with many arrows and few crossed out."
+   "art": "Two paper food webs side by side with the same ten beings: one with few arrows and many beings crossed out, one with many arrows and few crossed out.",
+   "tier": "rec"
   },
   {
    "concept": "Natural balance: births and deaths that match",
@@ -215,7 +220,8 @@
     "Numbers in nature are never perfectly still. They rise and fall within a range."
    ],
    "perspectives": [],
-   "art": "A clear plastic bottle under a thin stream from a tap, with one jet of water leaving a hole near the base and a pencil mark at the steady water level."
+   "art": "A clear plastic bottle under a thin stream from a tap, with one jet of water leaving a hole near the base and a pencil mark at the steady water level.",
+   "tier": "rec"
   },
   {
    "concept": "Why prey animals have many young",
@@ -228,7 +234,8 @@
     "In Two Out of Thousands, you coloured 2 squares for the frogs who live, out of 4,000 eggs."
    ],
    "perspectives": [],
-   "art": "A bullfrog beside a huge cloud of eggs in pond water, and a tigress walking with two cubs."
+   "art": "A bullfrog beside a huge cloud of eggs in pond water, and a tigress walking with two cubs.",
+   "tier": "rec"
   },
   {
    "concept": "Booms and crashes: eaters follow their food late",
@@ -241,7 +248,8 @@
     "Charles Elton and Mary Nicholson described the ten-year lynx cycle from the fur records in 1942."
    ],
    "perspectives": [],
-   "art": "A graph with two wavy lines, the hare line peaking first and the lynx line peaking just after, with a small hare and lynx drawn beside them."
+   "art": "A graph with two wavy lines, the hare line peaking first and the lynx line peaking just after, with a small hare and lynx drawn beside them.",
+   "tier": "rec"
   },
   {
    "concept": "New arrivals: when a link is added",
@@ -254,7 +262,8 @@
     "The Nile perch, a large hunting fish, was put into Lake Victoria in Africa in the 1950s. About 200 kinds of small fish found nowhere else then died out."
    ],
    "perspectives": [],
-   "art": "A lake covered edge to edge with green water hyacinth and purple flowers, with a fishing boat stuck among the plants."
+   "art": "A lake covered edge to edge with green water hyacinth and purple flowers, with a fishing boat stuck among the plants.",
+   "tier": "rec"
   },
   {
    "concept": "People in the web: hunting, cutting forests and protecting",
@@ -267,7 +276,8 @@
     "India banned the cattle medicine diclofenac in 2006, because it was killing the vultures who ate dead cattle."
    ],
    "perspectives": [],
-   "art": "A T-shaped wooden perch standing in a paddy field at dusk with a barn owl sitting on it, and a forest hill behind."
+   "art": "A T-shaped wooden perch standing in a paddy field at dusk with a barn owl sitting on it, and a forest hill behind.",
+   "tier": "rec"
   },
   {
    "concept": "Does a web with more links stay steadier?",
@@ -292,7 +302,8 @@
      "explanation": "Real webs are not joined at random. Most of their links are weak, because most eaters take only a little of each food. Many weak links damp down the swings, and webs with more links lose fewer beings to hunger."
     }
    ],
-   "art": "Three scientists' notebooks open side by side: one with a drawing of a rich forest, one full of equations, one with a food web drawn with thick and thin arrows."
+   "art": "Three scientists' notebooks open side by side: one with a drawing of a rich forest, one full of equations, one with a food web drawn with thick and thin arrows.",
+   "tier": "opt"
   },
   {
    "concept": "Why does the bamboo wait 48 years?",
@@ -304,7 +315,8 @@
     "After the Mizoram bamboo fruited from 2006 to 2008, young bamboo came up thickly across the hills."
    ],
    "perspectives": [],
-   "art": "A hillside of tall bamboo covered in hanging green pear-shaped fruits, with a few rats on the ground among fallen fruit."
+   "art": "A hillside of tall bamboo covered in hanging green pear-shaped fruits, with a few rats on the ground among fallen fruit.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -626,7 +638,11 @@
       },
       {
        "f": "Elephant. She eats grass, leaves, bark and fruit.",
-       "b": "Herbivore. An elephant eats about 150 kilograms of plants a day."
+       "b": "Herbivore. An elephant eats about 150 kilograms of plants a day.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-01.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Grasshopper. She eats the leaves of grasses and crops.",
@@ -634,15 +650,27 @@
       },
       {
        "f": "Rose-ringed parakeet. She eats fruit, seeds and grain.",
-       "b": "Herbivore. Fruit, seeds and grain are all parts of plants."
+       "b": "Herbivore. Fruit, seeds and grain are all parts of plants.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-03.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Tiger. She eats deer and wild pigs.",
-       "b": "Carnivore. She eats only other animals."
+       "b": "Carnivore. She eats only other animals.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frog. She eats flies, mosquitoes and grasshoppers.",
-       "b": "Carnivore. Insects are animals, so an insect-eater is a carnivore."
+       "b": "Carnivore. Insects are animals, so an insect-eater is a carnivore.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-05.jpg",
+        "credit": "Viral joshi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "House cat. She eats mice, small birds and lizards.",
@@ -650,11 +678,19 @@
       },
       {
        "f": "Rat snake. He eats rats, frogs and lizards.",
-       "b": "Carnivore. He swallows his prey whole."
+       "b": "Carnivore. He swallows his prey whole.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-07.jpg",
+        "credit": "Surabhi Srivastava, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Barn owl. She eats rats and mice.",
-       "b": "Carnivore. She hunts at night by listening."
+       "b": "Carnivore. She hunts at night by listening.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-08.jpg",
+        "credit": "Chandu Bandi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Human. We eat rice, dal, vegetables, fruit, milk, eggs, fish and meat.",
@@ -698,7 +734,11 @@
       },
       {
        "f": "Earthworm. She eats dead leaves in the soil.",
-       "b": "Decomposer box. She breaks dead leaves into small pieces, and fungi and bacteria finish the work."
+       "b": "Decomposer box. She breaks dead leaves into small pieces, and fungi and bacteria finish the work.",
+       "img": {
+        "src": "media/cards/food-chains-L5-g2-0-19.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       }
      ]
     },
@@ -963,7 +1003,8 @@
      "parent": "A strong choice gives a second food to an animal near the bottom, such as shrubs to the hare. Then the loss of grass no longer starves so many. Three rounds are too few to be sure, and that is worth saying aloud.",
      "context": "This is the last step of the Two Webs Test. Here you add one arrow of your own to the narrow web and test whether it helps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two Webs Test: which web loses more when three beings go?\": sheets of plain paper, pencil and a ruler, small things, small slips of paper, steel bowl or tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1226,7 +1267,8 @@
      },
      "context": "This is the last step of the Leaky Bottle. Here you explain why the level settled, and match the bottle to a population of deer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaky Bottle: what keeps a level steady?\": clear 1-litre plastic bottle with straight sides, thick nail and pliers, strong sticky tape, ruler and a marker pen, bucket, tap in a bathroom or at a sink, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1433,7 +1475,8 @@
      },
      "context": "This is the last step of Ants and the Sugar Drop. Here you draw the graph and explain why the ants stayed after the sugar was gone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ants and the Sugar Drop: how fast do eaters follow their food?\": sugar, water, sheet of white paper with a circle 10 cm across drawn on it, small square of paper, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1501,7 +1544,8 @@
      ],
      "context": "This is the last step of Chain to Web. Here you count the links in your web and say what a web shows that a chain hides."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Chain to Web: count the arrows\": sheet of paper, pencil and a colour pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1577,7 +1621,8 @@
      },
      "context": "This is the last step of Take the Snakes Away. Here you choose a change of your own and sort the effects into direct and indirect."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Take the Snakes Away: follow a change through a web\": sheet of paper and a pencil, coins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1652,7 +1697,8 @@
      },
      "context": "This is the last step of Two Out of Thousands. Here you ask where the other young went, and why prey animals have so many."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Out of Thousands: why prey animals have many young\": page from a squared maths notebook, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1847,7 +1893,8 @@
      },
      "context": "This is the last step of the Ten-Year Wave. Here you measure the length of the wave and the delay between the hares and the lynx."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ten-Year Wave: draw two lines and find the delay\": sheet of squared or graph paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1926,7 +1973,8 @@
      },
      "context": "This is the last step of A New Arrival. Here you ask why lantana spreads so fast in India and what could hold lantana back."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A New Arrival: add lantana to the web\": wide web sheet from the Two Webs Test, slip of paper marked LANTANA, coins. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1997,7 +2045,8 @@
      },
      "context": "This is the last step of If the Forest Is Cut. Here you find the longest chain on your map and see which results reach people."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"If the Forest Is Cut: a map of what follows\": large sheet of paper or a clear patch of floor, small slips of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2110,7 +2159,8 @@
      "parent": "The hunger rule: an animal with no food left is lost. The two rules: fewer eaters means more of their food, and less food means fewer eaters. A strong report admits what the paper web cannot show.",
      "context": "This is the last step of My Place, My Web. Here you remove one being from your web, follow the change and write a short report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Place, My Web: map and test a real food web\": notebook and a pencil, large sheet of paper, colour pencils, coins or buttons, book about animals. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2190,7 +2240,8 @@
      },
      "context": "This is the last step of A Web That Holds. Here you move one arrow to help the animal lost most often, and test again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Web That Holds: 8 beings, 12 arrows\": paper, pencil, 8 small name cards, 8 coins or buttons, bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2281,7 +2332,8 @@
      },
      "context": "This is the last step of An Owl Perch for the Paddy Field. Here you improve your perch and think about owls, rats and poison."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Owl Perch for the Paddy Field\": 4 sheets of newspaper, sticky tape, thread, ruler, flower pot of soil, medium potato or onion. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

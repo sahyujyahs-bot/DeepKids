@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A child going down a dark staircase holding the rail, with small labels: balance, body position, touch.",
-   "context": "This card is about the senses that are not on the list of five, and where their receptors are."
+   "context": "This card is about the senses that are not on the list of five, and where their receptors are.",
+   "tier": "req"
   },
   {
    "concept": "How your balance sense feels turning",
@@ -134,7 +135,8 @@
    ],
    "perspectives": [],
    "art": "Three linked loops of an inner ear beside a bowl of water still swirling after the bowl has stopped, with arrows on both.",
-   "context": "This card explains why you feel dizzy after spinning, using the loops of liquid inside your ear."
+   "context": "This card explains why you feel dizzy after spinning, using the loops of liquid inside your ear.",
+   "tier": "req"
   },
   {
    "concept": "Ear crystals: which way is down",
@@ -148,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a small pouch in the inner ear with crystals on a jelly layer, tilting to one side as a child tilts her head.",
-   "context": "This card is about the tiny crystals in your ears that sense tilting, gravity and lifts."
+   "context": "This card is about the tiny crystals in your ears that sense tilting, gravity and lifts.",
+   "tier": "rec"
   },
   {
    "concept": "Knowing where your hands are",
@@ -162,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A child eating a dosa while looking up at a ceiling fan, with faint lines in the arm muscles leading to the brain.",
-   "context": "This card explains the sense that tells you where your hands and feet are, without looking."
+   "context": "This card explains the sense that tells you where your hands and feet are, without looking.",
+   "tier": "req"
   },
   {
    "concept": "Why steel feels colder than wood",
@@ -176,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "Two hands, one on a steel plate with arrows of heat rushing out of the palm, one on a wooden board with only a few slow arrows.",
-   "context": "This card explains the Ice Race result: why steel feels colder, though ice melts faster on it."
+   "context": "This card explains the Ice Race result: why steel feels colder, though ice melts faster on it.",
+   "tier": "rec"
   },
   {
    "concept": "Warm spots and cold spots",
@@ -190,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "The back of a hand with a small grid drawn on it, some squares marked with blue dots for cold and a few with red dots for warm.",
-   "context": "This card is about the separate cold and warm receptors in your skin, and how mint and chilli fool them."
+   "context": "This card is about the separate cold and warm receptors in your skin, and how mint and chilli fool them.",
+   "tier": "rec"
   },
   {
    "concept": "Pain is a guard",
@@ -204,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A hand jerking back from a hot tawa, with a short arrow from the fingertip to the spine and straight back to the arm.",
-   "context": "This card is about why we feel pain and how it protects us."
+   "context": "This card is about why we feel pain and how it protects us.",
+   "tier": "rec"
   },
   {
    "concept": "Animals with senses people lack",
@@ -218,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "Four small panels: a sardine with a dotted lateral line, a prawn with sand grains at the base of the feelers, a mosquito following a cloud of breath, a spider on a shaking web.",
-   "context": "This card is about senses other animals have that people do not, and what each one is for."
+   "context": "This card is about senses other animals have that people do not, and what each one is for.",
+   "tier": "rec"
   },
   {
    "concept": "Why some people feel sick in a car or a boat",
@@ -240,7 +248,8 @@
     }
    ],
    "art": "A child in the back seat of a car on a winding ghat road, looking pale over a book, while a grown-up points at the hills outside.",
-   "context": "This card is about car sickness and sea sickness, which scientists still argue about."
+   "context": "This card is about car sickness and sea sickness, which scientists still argue about.",
+   "tier": "rec"
   },
   {
    "concept": "How many senses are there?",
@@ -261,7 +270,8 @@
     }
    ],
    "art": "A child counting on her fingers in front of a chart with many small pictures: an ear, an eye, an ice cube, a flame, a stretched arm, a full glass of water.",
-   "context": "This card is about a question with no single answer: how many senses we have."
+   "context": "This card is about a question with no single answer: how many senses we have.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -399,8 +409,8 @@
   "art": [
    "A crowded ferry crossing grey water near Kochi, a boy on a bench looking pale over a comic, his aunt beside him.",
    "The boy at the ferry rail looking at the far horizon, his aunt pointing to it.",
-   "Rows of bubbling glass tanks in a lab, and a see-through prawn tilting to one side above the sand, an empty shell in the corner.",
-   "A close-up of a prawn picking up sand grains with tiny front legs, with a small circle drawn at the base of the short feelers.",
+   "Rows of bubbling glass tanks in a lab. In the front one a see-through prawn tilts to one side above sand; an empty shell lies in the corner. Simple, clear, bright.",
+   "A close-up of a prawn picking up sand grains with tiny front legs, with a small circle drawn at the base of its short feelers. Simple, clear, bright.",
    "The boy on the ferry at sunset, tilting his head, with a dreamy picture of tiny crystals on jelly in a bubble beside him."
   ]
  },
@@ -918,7 +928,8 @@
      "art": "The cube on the steel nearly gone in a big puddle, the cube on the wood still mostly whole, a phone timer showing 10 minutes.",
      "caption": "3. Check every 5 minutes. Which melts first?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Race: steel feels colder than wood, so does ice last longer on it?\": steel plate, wooden chopping board. No wooden board? Use a plastic chopping board or a thick hardback book in a plastic bag, 2 ice cubes of the same size, clock or phone that shows minutes, cloth, aluminium vessel or lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1070,7 +1081,8 @@
      "art": "A ruler laid from the middle of the dot to a numbered pencil mark 2 centimetres away.",
      "caption": "3. Measure each miss."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the Dot: how well do your hands know where they are?\": 10 small pieces of paper, pencil with a blunt tip, ruler with centimetres, cloth or dupatta. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1184,7 +1196,8 @@
      "art": "The child sitting on the floor looking at the grown-up's face, small arrows beside her eyes to show them flicking, a phone stopwatch running.",
      "caption": "2. Sit, look at a face, and time the dizziness."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dizzy Timer: does more spinning mean longer dizziness?\": clear space on the floor, chair or the floor, phone with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1291,7 +1304,8 @@
      "caption": "3. Stop the bowl. The water keeps turning."
     }
    ],
-   "problem": "Why does the room seem to keep turning after you stop spinning? Deep in each ear are loops full of liquid. A bowl of water will be a model of one loop. You will turn the bowl, stop it, and watch what the water does."
+   "problem": "Why does the room seem to keep turning after you stop spinning? Deep in each ear are loops full of liquid. A bowl of water will be a model of one loop. You will turn the bowl, stop it, and watch what the water does.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Spin and Stop: the water that keeps turning\": round steel bowl or vessel, small piece of paper, steel plate, mat on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1361,7 +1375,8 @@
      "caption": "3. Eyes shut: find your thumb."
     }
    ],
-   "problem": "Your muscles send signals to your brain about where your arms are. This is your body-position sense. First you will fool it, so your arms rise by themselves. Then you will find your own thumb with your eyes shut."
+   "problem": "Your muscles send signals to your brain about where your arms are. This is your body-position sense. First you will fool it, so your arms rise by themselves. Then you will find your own thumb with your eyes shut.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Floating Arm and the Thumb Hunt\": doorway, clock or phone with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1438,7 +1453,8 @@
      "caption": "3. Sip again. How cold now?"
     }
    ],
-   "problem": "Your skin has cold receptors. They send a signal when something cold touches you. Can a sweet make that signal when nothing is colder? You will sip the same water before and after a mint."
+   "problem": "Your skin has cold receptors. They send a signal when something cold touches you. Can a sweet make that signal when nothing is colder? You will sip the same water before and after a mint.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cool Breath: mint fools your cold sense\": strong peppermint sweet, glass of water from the tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1515,7 +1531,8 @@
      "art": "A child with eyes shut while a grown-up touches one square of the grid with the key tip, and a paper grid with some squares coloured blue.",
      "caption": "3. Touch each square. Mark the cold ones."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold Spot Map: is all your skin the same?\": washable sketch pen, steel key, cup of ice water, dry cloth, sheet of paper with a 4 by 4 grid drawn on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1583,7 +1600,8 @@
      "caption": "2. Move the spoon on one side. Point to it."
     }
    ],
-   "problem": "A fish has a row of sensors along each side of their body. It is called the lateral line, and it feels the water move. You will try to feel water move with one hand, and point to where it came from."
+   "problem": "A fish has a row of sensors along each side of their body. It is called the lateral line, and it feels the water move. You will try to feel water move with one hand, and point to where it came from.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel Like a Fish: sensing water move\": big bucket or basin, steel spoon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1663,7 +1681,8 @@
      "art": "A child writing in the notebook in the evening, a few words in each column.",
      "caption": "2. Add the day's messages each evening."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Body Messages Diary\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1733,7 +1752,8 @@
      "art": "A white-lined chappal and a checklist chart taped to a bathroom door.",
      "caption": "2. Make your best idea and test it with a hidden pebble."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Guard the Feet: help someone who has lost the sense of pain in their feet\": paper and pencils, small hand mirror, cardboard, old chappals or slippers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1797,7 +1817,8 @@
      "art": "A child with eyes shut holding the box while a grown-up tips it, the marble rolling to one side.",
      "caption": "2. Tip it. Can you tell which way?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Prawn's Balance Pit: a tilt detector\": small round steel box or a plastic lid, marble, paper, small bells. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -26,31 +26,31 @@
    "term": "Terminator",
    "meaning": "The line between the lit part of the Moon and its dark part. On the Moon it is the place where it is sunrise or sunset.",
    "example": "On a half Moon the terminator is a straight line down the middle of the Moon.",
-   "art": "A half Moon with a straight line down the middle marking the edge of the light."
+   "art": "A half Moon with a straight line down the middle marking the edge of the light. Light half on the right, dark half on the left. Labels: terminator, lit, dark."
   },
   {
    "term": "Lunar day",
    "meaning": "One day and night on the Moon, from one sunrise to the next. It lasts about 29 and a half Earth days.",
    "example": "Near the Moon's equator a place has about two weeks of sunlight and then about two weeks of darkness.",
-   "art": "A Moon with a bright half and a dark half and a long arrow going round it."
+   "art": "A Moon with a bright half and a dark half, and a long curved arrow going round it. Sun rays from the left. Labels: day, night, one lunar day."
   },
   {
    "term": "Lunar dawn",
    "meaning": "Sunrise on the Moon, when the terminator passes a place and the Sun first comes up over its horizon.",
    "example": "Chandrayaan-3 landed at lunar dawn, with the Sun low in the sky.",
-   "art": "A small lander on grey ground with the Sun just above the horizon and long shadows."
+   "art": "A small lander on grey ground with the Sun just above the horizon, and long dark shadows stretching across the ground. Label: lunar dawn."
   },
   {
    "term": "Moon's age",
    "meaning": "The number of days since the last new Moon.",
    "example": "A Moon that is 7 days old is a half Moon, lit on the right when seen from India.",
-   "art": "A calendar page with a new Moon on day 0 and growing shapes along the days."
+   "art": "A calendar page with a new Moon on day 0, then growing Moon shapes along days 1 to 7. Label: Moon's age, days since new Moon."
   },
   {
    "term": "Synodic month",
    "meaning": "The time from one new Moon to the next. It is about 29 and a half days.",
    "example": "The Indian calendar's lunar month is a synodic month, about 29 or 30 days.",
-   "art": "A ring of eight Moon shapes with a note, 29 and a half days."
+   "art": "A ring of eight Moon shapes, from new to full and back, with a note in the middle: 29 and a half days. Label: synodic month."
   },
   {
    "term": "Slanting light",
@@ -62,19 +62,19 @@
    "term": "Highlands",
    "meaning": "The bright, rough, high ground of the Moon. It is covered in craters and is older than the dark plains.",
    "example": "The bright parts of the Moon that we see are mostly highlands.",
-   "art": "A grey rough landscape of crowded craters."
+   "art": "A grey rough landscape of crowded craters, bright and high, with overlapping rims. Label: highlands, older."
   },
   {
    "term": "Maria",
    "meaning": "The dark, flat plains on the Moon. Maria is the Latin word for seas. They are lava that flooded out long ago, and not water. One plain is a mare.",
    "example": "The dark patches that people see as a hare or a face are maria.",
-   "art": "A Moon with big dark patches labelled as lava plains."
+   "art": "A Moon with big dark patches. Labels point to the dark patches: lava plains (maria), not water. A bright rough area is labelled highlands."
   },
   {
    "term": "Crater",
    "meaning": "A round bowl-shaped hole in the Moon's ground, made when a rock from space hit it.",
    "example": "A crater has a raised rim and may have a peak in its middle.",
-   "art": "A round crater cut in half to show a bowl, a rim and a central peak."
+   "art": "A round crater cut in half to show a bowl shape, a raised rim and a central peak. Labels: rim, bowl, central peak."
   },
   {
    "term": "Rule of thumb",
@@ -86,13 +86,13 @@
    "term": "Tide",
    "meaning": "The slow rise and fall of the sea each day, caused mainly by the Moon's pull.",
    "example": "On a beach in Chennai, the water edge moves in and out twice a day.",
-   "art": "A beach at high tide and at low tide on two panels."
+   "art": "A beach at high tide on one panel and at low tide on another, with the water edge near the palm trees in the first and far out in the second. Labels: high tide, low tide."
   },
   {
    "term": "High tide and low tide",
    "meaning": "High tide is when the sea is at its highest on the shore. Low tide is when it is at its lowest.",
    "example": "A fishing boat sits on wet sand at low tide and floats at high tide.",
-   "art": "A boat on sand and the same boat floating."
+   "art": "A fishing boat on wet sand on the left panel and the same boat floating on the right panel. Labels: low tide, high tide."
   },
   {
    "term": "Tidal bulge",
@@ -104,25 +104,25 @@
    "term": "Spring tide",
    "meaning": "A tide with an extra-high high tide and an extra-low low tide. It comes at new Moon and full Moon.",
    "example": "Spring tides have nothing to do with the spring season. The name means 'spring up'.",
-   "art": "A tide pole showing a big difference between high and low."
+   "art": "A tide pole with markings showing a big difference between the highest and lowest water levels. Label: spring tide."
   },
   {
    "term": "Neap tide",
    "meaning": "A tide with a small difference between high and low. It comes at the half Moons.",
    "example": "At neap tide a beach hardly seems to move.",
-   "art": "A tide pole showing a small difference between high and low."
+   "art": "A tide pole showing a small difference between the highest and lowest water levels. Label: neap tide."
   },
   {
    "term": "Libration",
    "meaning": "A slow nodding and rocking of the Moon that lets us see a little round its edges, so over time we see more than half of its surface.",
    "example": "Because of libration, we can see about 59 out of every 100 parts of the Moon's surface.",
-   "art": "The Moon seen five times, each tilted slightly differently."
+   "art": "The Moon seen five times in a row, each tilted slightly differently, with a faint outline of the edge area seen. Label: libration."
   },
   {
    "term": "Reflectivity",
    "meaning": "How much of the light falling on a thing it sends back. The Moon sends back only about 12 parts in every 100.",
    "example": "The Moon is about as dark as a tarred road, yet it looks bright against the night.",
-   "art": "A grey disc with 12 small dots of light bouncing off it out of 100."
+   "art": "A grey disc with 12 small dots of light bouncing off it out of 100 arriving dots. A tarred road beside it for comparison. Labels: arrives, bounces back."
   },
   {
    "term": "Lander",
@@ -148,7 +148,8 @@
     "A crescent Moon is mostly terminator, with the Sun low over most of the lit part."
    ],
    "art": "A Moon with a curved terminator line, a mountain near it throwing a long shadow, and a small Sun sketched low over the horizon.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Long shadows show shape: why half Moons show mountains and full Moons hide them",
@@ -160,7 +161,8 @@
     "A photographer takes pictures of rock carvings in the early morning or evening, when shadows pick out the carving."
    ],
    "art": "Two Moons side by side. On the left a full Moon looks flat and bright, and on the right a half Moon shows craters with black shadows along its edge.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What the Moon's face is made of: highlands, seas and craters",
@@ -172,7 +174,8 @@
     "Some craters have bright streaks, called rays, spreading out from them. They are splashes of fresh, bright rock from a young crater."
    ],
    "art": "A close-up of the Moon with highlands crowded with craters, a dark flat plain, and a crater cut open to show its rim, floor and central peak.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Moon's age and the 29 and a half day month",
@@ -184,7 +187,8 @@
     "Hindu festival dates are set by the tithi, which tracks the Moon's age."
    ],
    "art": "A calendar strip showing the days 0 to 29 with a Moon shape under each of the key days, and the words new, first quarter, full and last quarter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "When does each phase rise and set? A rule you can use",
@@ -196,7 +200,8 @@
     "A 22-day-old half Moon rises at about midnight and is in the sky in the morning."
    ],
    "art": "A clock face with a Sun and a Moon, and a row of Moon shapes showing that each rises about 50 minutes later than the one before.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Moon's day: two weeks of sunlight and two weeks of night",
@@ -208,7 +213,8 @@
     "A place near the Moon's pole has the Sun low in the sky all day, with long shadows, so some crater floors there never see the Sun."
    ],
    "art": "A lander on grey ground at dawn with long shadows, and a second panel of the same ground at lunar noon with short shadows.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The same Moon looks different from different places",
@@ -220,7 +226,8 @@
     "A photograph of the half Moon taken in South Africa looks upside down compared with one taken in India."
    ],
    "art": "A thin crescent Moon like a boat in an orange sky over a coconut palm beach, and a leaning crescent over a snowy northern field.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How big is the Moon and how far away? A bindi will tell you",
@@ -232,7 +239,8 @@
     "The Moon's width is about a quarter of the Earth's."
    ],
    "art": "A child with a bindi on a window glass, with a line of sight to a small Moon above the rooftops and a tape measure showing 77 centimetres.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Tides: the Moon pulls on the oceans",
@@ -244,7 +252,8 @@
     "A tide table in a newspaper or on a phone gives the times for your port."
    ],
    "art": "The Earth with two blue bulges, a Moon at one side, and arrows showing the Earth turning under the bulges.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Spring tides and neap tides follow the phases",
@@ -256,7 +265,8 @@
     "A tidal bore, a wave that rushes up a river as the tide comes in, is strongest at spring tides."
    ],
    "art": "Three small diagrams of the Sun, Earth and Moon: in line at new Moon, at right angles at half Moon, in line again at full Moon, with a tide pole beside each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "We see more than half of the Moon: libration",
@@ -268,7 +278,8 @@
     "The rocking is slow and small, a few degrees, but it is real and we can see it in photographs taken on different nights."
    ],
    "art": "Five pictures of the Moon, each tilted slightly differently, showing different craters at the edge.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The Moon is dark but looks bright",
@@ -280,7 +291,8 @@
     "A candle looks pale in daylight and bright in the dark, for the same reason."
    ],
    "art": "A grey disc of Moon dust beside a white paper in daylight, and the same Moon bright in a black sky.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is there water on the Moon?",
@@ -300,7 +312,8 @@
      "who": "A thin layer of water on dust",
      "explanation": "The solar wind is a stream of tiny particles from the Sun. It may make a very thin layer of water molecules on the dust in sunlit places. The amount is tiny, only traces, and it may come and go with the lunar day."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -472,7 +485,7 @@
    "A girl on a flat rooftop at dusk looking through binoculars at a huge golden full Moon over a water tank, with her grandmother beside her.",
    "A woman with a survey chain walking across a flat field at dawn, with long shadows of tiny ridges and old walls.",
    "A crowd around an old television in a flat, cheering, with a girl at the edge holding binoculars.",
-   "A half Moon over a terrace at sunset with long black crescent shadows inside the craters along the line between light and dark, and three bright mountain tops floating beyond it."
+   "A half Moon over a flat terrace at sunset, with long black crescent shadows inside the craters along the line between light and dark, and three bright mountain tops floating beyond the line."
   ]
  },
  "roots": {
@@ -574,99 +587,195 @@
      "items": [
       {
        "f": "The Moon is 1 day old.",
-       "b": "It looks like a very thin growing crescent, hard to see. Seen from India, it is lit on the right. It sets less than an hour after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a very thin growing crescent, hard to see. Seen from India, it is lit on the right. It sets less than an hour after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 2 days old.",
-       "b": "It looks like a thin growing crescent. Seen from India, it is lit on the right. It sets about 1 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a thin growing crescent. Seen from India, it is lit on the right. It sets about 1 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 3 days old.",
-       "b": "It looks like a growing crescent. Seen from India, it is lit on the right. It sets about 2 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing crescent. Seen from India, it is lit on the right. It sets about 2 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 4 days old.",
-       "b": "It looks like a growing crescent, a little thicker. Seen from India, it is lit on the right. It sets about 3 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing crescent, a little thicker. Seen from India, it is lit on the right. It sets about 3 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 5 days old.",
-       "b": "It looks like a thick growing crescent. Seen from India, it is lit on the right. It sets about 4 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a thick growing crescent. Seen from India, it is lit on the right. It sets about 4 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 6 days old.",
-       "b": "It looks like a thick crescent, nearly a half Moon. Seen from India, it is lit on the right. It sets about 5 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a thick crescent, nearly a half Moon. Seen from India, it is lit on the right. It sets about 5 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 7 days old.",
-       "b": "It looks like a half Moon, called the first quarter. Seen from India, it is lit on the right. It sets about 5 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a half Moon, called the first quarter. Seen from India, it is lit on the right. It sets about 5 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 8 days old.",
-       "b": "It is a little more than half lit, just past the half Moon and starting to look round. Seen from India, it is lit on the right. It sets about 6 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It is a little more than half lit, just past the half Moon and starting to look round. Seen from India, it is lit on the right. It sets about 6 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 9 days old.",
-       "b": "It looks like a growing gibbous Moon, more than half lit. Seen from India, it is lit on the right. It sets about 7 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing gibbous Moon, more than half lit. Seen from India, it is lit on the right. It sets about 7 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 10 days old.",
-       "b": "It looks like a growing gibbous Moon. Seen from India, it is lit on the right. It sets about 8 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a growing gibbous Moon. Seen from India, it is lit on the right. It sets about 8 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 11 days old.",
-       "b": "It looks like a fat growing gibbous Moon. Seen from India, it is lit on the right. It sets about 9 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a fat growing gibbous Moon. Seen from India, it is lit on the right. It sets about 9 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 12 days old.",
-       "b": "It looks like a nearly round growing gibbous Moon. Seen from India, it is lit on the right. It sets about 10 hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a nearly round growing gibbous Moon. Seen from India, it is lit on the right. It sets about 10 hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 13 days old.",
-       "b": "It looks like a nearly full Moon, with a thin dark sliver on the left. Seen from India, it is lit on the right. It sets about 10 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like a nearly full Moon, with a thin dark sliver on the left. Seen from India, it is lit on the right. It sets about 10 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 14 days old.",
-       "b": "It looks like an almost full Moon. Seen from India, it is lit on the right. It sets about 11 and a half hours after sunset, so look in the western or southern sky in the evening."
+       "b": "It looks like an almost full Moon. Seen from India, it is lit on the right. It sets about 11 and a half hours after sunset, so look in the western or southern sky in the evening.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 15 days old.",
-       "b": "It is a full Moon, lit all over. It rises about when the Sun sets and sets about when the Sun rises, so it is up all night. It is the worst night for seeing craters."
+       "b": "It is a full Moon, lit all over. It rises about when the Sun sets and sets about when the Sun rises, so it is up all night. It is the worst night for seeing craters.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 16 days old.",
-       "b": "It looks like a full Moon just starting to shrink. Seen from India, it is lit on the left. It rises less than an hour after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a full Moon just starting to shrink. Seen from India, it is lit on the left. It rises less than an hour after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 17 days old.",
-       "b": "It looks like a shrinking gibbous Moon, nearly full. Seen from India, it is lit on the left. It rises about 1 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking gibbous Moon, nearly full. Seen from India, it is lit on the left. It rises about 1 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 18 days old.",
-       "b": "It looks like a shrinking gibbous Moon. Seen from India, it is lit on the left. It rises about 2 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking gibbous Moon. Seen from India, it is lit on the left. It rises about 2 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 20 days old.",
-       "b": "It looks like a shrinking gibbous Moon, almost a half. Seen from India, it is lit on the left. It rises about 4 hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking gibbous Moon, almost a half. Seen from India, it is lit on the left. It rises about 4 hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 22 days old.",
-       "b": "It looks like a half Moon, called the last quarter. Seen from India, it is lit on the left. It rises about 5 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a half Moon, called the last quarter. Seen from India, it is lit on the left. It rises about 5 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 24 days old.",
-       "b": "It looks like a shrinking crescent. Seen from India, it is lit on the left. It rises about 7 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a shrinking crescent. Seen from India, it is lit on the left. It rises about 7 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 26 days old.",
-       "b": "It looks like a thin shrinking crescent. Seen from India, it is lit on the left. It rises about 9 hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a thin shrinking crescent. Seen from India, it is lit on the left. It rises about 9 hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 27 days old.",
-       "b": "It looks like a very thin shrinking crescent. Seen from India, it is lit on the left. It rises about 10 hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a very thin shrinking crescent. Seen from India, it is lit on the left. It rises about 10 hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon is 28 days old.",
-       "b": "It looks like a hairline of crescent, almost new. Seen from India, it is lit on the left. It rises about 10 and a half hours after sunset, so look in the eastern sky late at night or in the morning."
+       "b": "It looks like a hairline of crescent, almost new. Seen from India, it is lit on the left. It rises about 10 and a half hours after sunset, so look in the eastern sky late at night or in the morning.",
+       "img": {
+        "src": "media/cards/moon-phases-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1211,7 +1320,8 @@
      "think": "At full Moon the Sun shines straight on to the Moon from behind us. What would you see if you stood on the Moon at that moment?",
      "context": "In this last step, you say what you found and link it to the Moon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dough Moon: which light shows the most craters?\": ball of atta dough or clay, things, bright torch, dark room, ruler, paper and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1420,7 +1530,8 @@
      "think": "Use your average to guess when the Moon will rise 20 days after the last new Moon. Why will your guess not be exact?",
      "context": "In this last step, you say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Moonrise Detective: how much later does the Moon rise each night?\": phone, date of the last new Moon, notebook with squared paper, ruler and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1619,7 +1730,8 @@
      "think": "The Sun and the Moon look about the same size in the sky, and the Sun is about 400 times wider. What does that tell you about how far away the Sun is?",
      "context": "In this last step, you say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bindi Moon: how many Moon-widths away is the Moon?\": round bindi or a round sticker, long tape measure, window or an open balcony with a clear view of the Moon, helper, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1712,7 +1824,8 @@
      "think": "If a mountain makes a long shadow when the Sun is low, what will its shadow be like at midday?",
      "context": "In this step, you decide which light shows shape and meet the puzzle of this lesson."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Torch on a Coin: where does the shadow fall?\": stack of five coins, sheet of white paper, torch, ruler, few books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1849,7 +1962,8 @@
      "think": "If the Earth went round the Sun more slowly, would the month be longer or shorter?",
      "context": "In this last step, you say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch Up: why the Moon's month is longer than one trip round\": lamp or torch, orange or a ball, small ball or lime, big sheet of paper, 2 long pencils, ruler or a few books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1963,7 +2077,8 @@
      "think": "Why might a tide table be useful to a fisherman, a ship's captain and a child collecting shells?",
      "context": "In this last step, you say what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tide Detective: do the biggest tides come at new and full Moon?\": phone, Moon calendar or panchang, squared paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2132,7 +2247,8 @@
      "think": "Where will the line between light and dark be at the full Moon?",
      "context": "In this last step, you say what your drawings showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Terminator Log: five evenings of the growing Moon\": binoculars, drawing notebook and a pencil, window, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2254,7 +2370,8 @@
      "think": "Why might scientists choose a landing site where the Sun is always low?",
      "context": "In this last step, you explain your plan and think about other sites."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Land at Lunar Dawn: pick the best day for a landing\": calendar page, pencil, paper, ball and a torch, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

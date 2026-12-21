@@ -51,8 +51,364 @@
   "src": "media/img/sci.community.sending-messages.L1/3.webp",
   "drawn": true
  },
+ "expl.0": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.0.webp",
+  "drawn": true
+ },
+ "expl.1": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.1.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.10.webp",
+  "drawn": true
+ },
+ "expl.11": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.11.webp",
+  "drawn": true
+ },
+ "expl.12": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.13.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.2.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.3.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.community.sending-messages.L1/expl.9.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.community.sending-messages.L1/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.community.sending-messages.L1/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.community.sending-messages.L1/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.community.sending-messages.L1/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.community.sending-messages.L1/flow.p1.webp",
+  "drawn": true
+ },
+ "intro": {
+  "src": "media/img/sci.community.sending-messages.L1/intro.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "roots.0": {
+  "src": "media/img/sci.community.sending-messages.L1/roots.0.webp",
+  "drawn": true
+ },
+ "setup.a1.0": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a1.0.webp",
+  "drawn": true
+ },
+ "setup.a1.1": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a1.1.webp",
+  "drawn": true
+ },
+ "setup.a1.2": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a1.2.webp",
+  "drawn": true
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a2.0.webp",
+  "drawn": true
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a2.1.webp",
+  "drawn": true
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a2.2.webp",
+  "drawn": true
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a3.0.webp",
+  "drawn": true
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.a3.1.webp",
+  "drawn": true
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.ch1.0.webp",
+  "drawn": true
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.ch1.1.webp",
+  "drawn": true
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.ch1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.0": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.e1.0.webp",
+  "drawn": true
+ },
+ "setup.e1.1": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.g1.0.webp",
+  "drawn": true
+ },
+ "setup.g1.1": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.g1.1.webp",
+  "drawn": true
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.g1.2.webp",
+  "drawn": true
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.p1.0.webp",
+  "drawn": true
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.p1.1.webp",
+  "drawn": true
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.p1.2.webp",
+  "drawn": true
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.community.sending-messages.L1/setup.p1.3.webp",
+  "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.community.sending-messages.L1/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.community.sending-messages.L1/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.community.sending-messages.L1/story.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.community.sending-messages.L1/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "summary": {
   "src": "media/img/sci.community.sending-messages.L1/summary.webp",
   "credit": "James Campbell (1828 - 1893)  (British) Born in Liverpool… · Public domain · Wikimedia Commons"
+ },
+ "term.0": {
+  "src": "media/img/sci.community.sending-messages.L1/term.0.webp",
+  "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.community.sending-messages.L1/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.community.sending-messages.L1/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.community.sending-messages.L1/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.community.sending-messages.L1/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.community.sending-messages.L1/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.community.sending-messages.L1/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.community.sending-messages.L1/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.community.sending-messages.L1/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.community.sending-messages.L1/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.community.sending-messages.L1/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.community.sending-messages.L1/term.19.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.community.sending-messages.L1/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.community.sending-messages.L1/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.community.sending-messages.L1/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.community.sending-messages.L1/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.community.sending-messages.L1/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.community.sending-messages.L1/term.24.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.community.sending-messages.L1/term.25.webp",
+  "drawn": true
+ },
+ "term.26": {
+  "src": "media/img/sci.community.sending-messages.L1/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.community.sending-messages.L1/term.27.webp",
+  "credit": "NASA, public domain"
+ },
+ "term.28": {
+  "src": "media/img/sci.community.sending-messages.L1/term.28.webp",
+  "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.community.sending-messages.L1/term.29.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.community.sending-messages.L1/term.3.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.community.sending-messages.L1/term.30.webp",
+  "drawn": true
+ },
+ "term.31": {
+  "src": "media/img/sci.community.sending-messages.L1/term.31.webp",
+  "drawn": true
+ },
+ "term.32": {
+  "src": "media/img/sci.community.sending-messages.L1/term.32.webp",
+  "drawn": true
+ },
+ "term.33": {
+  "src": "media/img/sci.community.sending-messages.L1/term.33.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.community.sending-messages.L1/term.34.webp",
+  "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.community.sending-messages.L1/term.35.webp",
+  "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.community.sending-messages.L1/term.36.webp",
+  "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.community.sending-messages.L1/term.37.webp",
+  "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.community.sending-messages.L1/term.38.webp",
+  "drawn": true
+ },
+ "term.39": {
+  "src": "media/img/sci.community.sending-messages.L1/term.39.webp",
+  "drawn": true
+ },
+ "term.4": {
+  "src": "media/img/sci.community.sending-messages.L1/term.4.webp",
+  "drawn": true
+ },
+ "term.40": {
+  "src": "media/img/sci.community.sending-messages.L1/term.40.webp",
+  "drawn": true
+ },
+ "term.41": {
+  "src": "media/img/sci.community.sending-messages.L1/term.41.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.community.sending-messages.L1/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.community.sending-messages.L1/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.community.sending-messages.L1/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.community.sending-messages.L1/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.community.sending-messages.L1/term.9.webp",
+  "drawn": true
  }
 }

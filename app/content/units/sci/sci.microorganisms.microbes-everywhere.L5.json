@@ -67,7 +67,7 @@
    "term": "Habitat",
    "meaning": "The place where a living being lives, with the food, water, air and warmth found there.",
    "example": "The gap between two toes is a warm, damp habitat. The forearm is a dry one.",
-   "art": "A forearm drawn beside a dry sandy landscape, and a toe gap drawn beside a wet green forest."
+   "art": "A forearm drawn beside a dry sandy landscape of dunes, and a toe gap drawn beside a wet green forest with ferns. A bracket joining each body part to its landscape. Labels: 'dry', 'warm and damp'."
   },
   {
    "term": "Sebum",
@@ -139,7 +139,7 @@
    "term": "Quorum sensing",
    "meaning": "The way bacteria sense how many of their own kind are near. Each one gives out a signal substance, and all of them change what they do when the signal is strong.",
    "example": "Light-making bacteria in a squid start to glow only when enough of them are crowded together.",
-   "art": "A small squid with a glowing patch on the underside, and a zoom-in of many bacteria passing small dots to each other."
+   "art": "A small squid with a glowing patch on its underside, and a zoom-in circle of many bacteria passing small dots to each other. Labels: 'squid', 'bacteria', 'signal'."
   },
   {
    "term": "Reading genes",
@@ -160,7 +160,8 @@
     "A dog who lives in your home leaves visitors on your skin every day. Some of them may settle."
    ],
    "perspectives": [],
-   "art": "A zoomed-in patch of skin with dots living deep in a pore, labelled residents, and loose dots on the surface, labelled visitors."
+   "art": "A zoomed-in patch of skin with dots living deep in a pore, labelled residents, and loose dots on the surface, labelled visitors.",
+   "tier": "req"
   },
   {
    "concept": "Your skin is three kinds of land: dry, damp and oily",
@@ -173,7 +174,8 @@
     "Your forearm is dry. Fewer bacteria live there, but they are of many different kinds."
    ],
    "perspectives": [],
-   "art": "A body outline coloured in three colours: yellow for oily places, blue for damp places and brown for dry places."
+   "art": "A body outline coloured in three colours: yellow for oily places, blue for damp places and brown for dry places.",
+   "tier": "req"
   },
   {
    "concept": "Children's skin and grown-ups' skin hold different residents",
@@ -186,7 +188,8 @@
     "A baby, a ten-year-old and a grandmother in one home each carry a different skin community."
    ],
    "perspectives": [],
-   "art": "Three faces side by side, a small child, a teenager and a grown-up, with more and more shine drawn on the forehead."
+   "art": "Three faces side by side, a small child, a teenager and a grown-up, with more and more shine drawn on the forehead.",
+   "tier": "opt"
   },
   {
    "concept": "Why the potato slice shows only some of them",
@@ -199,7 +202,8 @@
     "About three in ten of the kinds of microbes known from the human mouth have never been grown in a laboratory."
    ],
    "perspectives": [],
-   "art": "A potato slice with a few spots beside a strip of DNA letters listing many more names, with a question mark between them."
+   "art": "A potato slice with a few spots beside a strip of DNA letters listing many more names, with a question mark between them.",
+   "tier": "rec"
   },
   {
    "concept": "The mouth: several habitats within one hand's width",
@@ -212,7 +216,8 @@
     "Bacteria on the cheek are swallowed as the cheek cells they sit on come loose."
    ],
    "perspectives": [],
-   "art": "A cut-away of a mouth with the tongue, a tooth, the cheek and the gum edge each labelled, and a different pattern of dots on each."
+   "art": "A cut-away of a mouth with the tongue, a tooth, the cheek and the gum edge each labelled, and a different pattern of dots on each.",
+   "tier": "req"
   },
   {
    "concept": "From the stomach to the large intestine: acid, speed and no oxygen",
@@ -225,7 +230,8 @@
     "Much of the gas a person passes is made by gut microbes as they break down fibre."
    ],
    "perspectives": [],
-   "art": "A food tube drawn from mouth to large intestine, with very few dots in the stomach, more in the small intestine and a dense crowd in the large intestine."
+   "art": "A food tube drawn from mouth to large intestine, with very few dots in the stomach, more in the small intestine and a dense crowd in the large intestine.",
+   "tier": "rec"
   },
   {
    "concept": "Places with few microbes, or none",
@@ -238,7 +244,8 @@
     "The inside of a healthy muscle has no microbes at all."
    ],
    "perspectives": [],
-   "art": "An outline of a body with the skin and food tube marked with dots, and the heart, muscles and brain left clear."
+   "art": "An outline of a body with the skin and food tube marked with dots, and the heart, muscles and brain left clear.",
+   "tier": "opt"
   },
   {
    "concept": "A newborn is new land: where your microbes came from",
@@ -251,7 +258,8 @@
     "By about three years old, a child's gut community looks much like a grown-up's."
    ],
    "perspectives": [],
-   "art": "A strip of four panels: a newborn with one kind of dot all over, a baby drinking milk, a baby eating rice, and a three-year-old with many kinds of dots in the belly."
+   "art": "A strip of four panels: a newborn with one kind of dot all over, a baby drinking milk, a baby eating rice, and a three-year-old with many kinds of dots in the belly.",
+   "tier": "req"
   },
   {
    "concept": "Holding the space: how residents keep newcomers out",
@@ -264,7 +272,8 @@
     "After a course of antibiotics some people get a sore white coating in the mouth. A yeast who was already there has multiplied, because the bacteria around the yeast were killed."
    ],
    "perspectives": [],
-   "art": "Two grids side by side: one full of small grains with a bean bouncing off, and one nearly empty with beans spreading across."
+   "art": "Two grids side by side: one full of small grains with a bean bouncing off, and one nearly empty with beans spreading across.",
+   "tier": "req"
   },
   {
    "concept": "Most microbes are harmless: counting the kinds",
@@ -277,7 +286,8 @@
     "Of the microbes who do live on us, a few are helpers, a few are sometimes harmful, and many are passengers who neither help nor harm."
    ],
    "perspectives": [],
-   "art": "A long row of small squares coloured green with a short row of red squares beside it, to compare harmless kinds with harmful kinds."
+   "art": "A long row of small squares coloured green with a short row of red squares beside it, to compare harmless kinds with harmful kinds.",
+   "tier": "req"
   },
   {
    "concept": "Helper, passenger or trouble: the same microbe in a different place",
@@ -290,7 +300,8 @@
     "The bacteria who make acid on teeth do little harm in a thin film. In a thick film fed with sweets all day, they cause holes."
    ],
    "perspectives": [],
-   "art": "The same rod-shaped bacterium drawn twice, once in a gut marked with a green tick and once in a bladder marked with a red cross."
+   "art": "The same rod-shaped bacterium drawn twice, once in a gut marked with a green tick and once in a bladder marked with a red cross.",
+   "tier": "rec"
   },
   {
    "concept": "What an antibiotic does to the residents",
@@ -303,7 +314,8 @@
     "An antibiotic cream on a small skin infection reaches far fewer residents than a tablet that travels through the whole gut."
    ],
    "perspectives": [],
-   "art": "Three drawings of the same gut: crowded with many kinds of dots, thinned out during the medicine, and nearly full again four weeks later with a few kinds missing."
+   "art": "Three drawings of the same gut: crowded with many kinds of dots, thinned out during the medicine, and nearly full again four weeks later with a few kinds missing.",
+   "tier": "rec"
   },
   {
    "concept": "People who live together share microbes, and so do their dogs",
@@ -316,7 +328,8 @@
     "When you leave a room, some of your bacteria stay behind on the chair and in the dust."
    ],
    "perspectives": [],
-   "art": "A family of four and a dog on a sofa, with thin dotted lines linking their hands, the dog's fur and the cushions."
+   "art": "A family of four and a dog on a sofa, with thin dotted lines linking their hands, the dog's fur and the cushions.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals and their partners",
@@ -329,7 +342,8 @@
     "A bobtail squid without her light-making bacteria casts a shadow on a moonlit night."
    ],
    "perspectives": [],
-   "art": "An elephant calf reaching with her trunk towards fresh dung beside her mother, and a small glowing squid in a corner of the picture."
+   "art": "An elephant calf reaching with her trunk towards fresh dung beside her mother, and a small glowing squid in a corner of the picture.",
+   "tier": "opt"
   },
   {
    "concept": "Bacteria sense their neighbours and act together",
@@ -342,7 +356,8 @@
     "A bacterium in the gut swims towards a sugar and away from an acid."
    ],
    "perspectives": [],
-   "art": "Many small bacteria in a pouch passing tiny dots to each other, with a light bulb drawn above the whole crowd."
+   "art": "Many small bacteria in a pouch passing tiny dots to each other, with a light bulb drawn above the whole crowd.",
+   "tier": "opt"
   },
   {
    "concept": "Animals have always lived among bacteria",
@@ -355,7 +370,8 @@
     "A human baby, an elephant calf and a squid hatchling each gather microbes in the first hours and days of life."
    ],
    "perspectives": [],
-   "art": "A long timeline with bacteria along almost all of it and a small section at the end where animals appear, each animal carrying dots."
+   "art": "A long timeline with bacteria along almost all of it and a small section at the end where animals appear, each animal carrying dots.",
+   "tier": "opt"
   },
   {
    "concept": "Is the stomach bacterium an enemy or an old companion?",
@@ -381,7 +397,8 @@
      "explanation": "The asthma finding is a link between two things, which is not proof that one causes the other. Children who carry the bacterium may differ in other ways, such as growing up in larger families. More careful studies are needed before anyone is left untreated."
     }
    ],
-   "art": "A spiral-shaped bacterium tucked into the mucus layer of a stomach wall, with a question mark above."
+   "art": "A spiral-shaped bacterium tucked into the mucus layer of a stomach wall, with a question mark above.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1151,7 +1168,8 @@
      },
      "context": "This is the last step of the Three Lands Test. Here you compare four potato slices and explain why three places on one skin gave different results."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three Lands Test: which part of your skin grows the most spots?\": large potato, knife and a plate, new clear zip bags, cotton buds from a new or closed pack, drinking water, paper labels and a pen: Forearm, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1320,7 +1338,8 @@
      },
      "context": "This is the last step of Hold the Space. Here you compare the scores from the full grid and the nearly empty grid, and say what the model shows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold the Space: can a newcomer settle in a full gut?\": sheet of paper with a grid of 6 rows and 6 columns, uncooked rice grains, rajma or any large bean, dice, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1409,7 +1428,8 @@
      },
      "context": "This is the last step of Count the Kinds. Here you compare the block of germs with the blocks of harmless mouth and skin microbes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count the Kinds: how many microbes are germs?\": squared paper from a maths notebook, colour pencils: red. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1492,7 +1512,8 @@
      },
      "context": "This is the last step of New Land. Here you ask a grown-up about your own first foods and add the answers to your strip."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"New Land: a strip story of a baby's first three years of microbes\": long strip of paper, pencils and colour pencils, grown-up who knew you as a baby. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1567,7 +1588,8 @@
      ],
      "context": "This is the last step of Who Shares My Microbes? Here you use your web to work out who shares the most skin microbes with you."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Shares My Microbes? A web of my household\": sheet of paper, pencil and two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1648,7 +1670,8 @@
      },
      "context": "This is the last step of the 99.9 Percent Label. Here you compare a germ-killing promise with what plain soap already does."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 99.9 Percent Label: what does a handwash really promise?\": soaps, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1740,7 +1763,8 @@
      },
      "context": "This is the last step of the Sniff Test. Here you smell things that were sweaty hours ago and work out where the smell comes from."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: a skipping rope, a pair of worn socks, a pair of worn shoes and a folded shirt, each on a clean sheet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1865,7 +1889,8 @@
      ],
      "context": "This is day 4 of My Body Atlas. Here you finish the atlas with a page on where your microbes came from, and show it to someone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Body Atlas: a book of the lands on me and who lives there\": sheets of plain paper, pencils and colour pencils, your results from the Three Lands Test, cards from Which Land?. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1959,7 +1984,8 @@
      "adult": true,
      "context": "This is the last step of Test the Claim. Here you improve your plan and write down the limits of your test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Test the Claim: design a fair test for a germ-killing handwash\": paper and a pencil, your notes from the Three Lands Test, handwash bottle and a bar of soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2041,7 +2067,8 @@
      "parent": "Say plainly that antibiotics save lives, and that a medicine a doctor has prescribed must be taken as the doctor says. This challenge is about making good medicines better.",
      "context": "This is the last step of the Careful Medicine. Here you compare your invention with what scientists are trying, and name a weakness in your own idea."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Careful Medicine: stop one germ and spare the residents\": paper and a pencil, colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

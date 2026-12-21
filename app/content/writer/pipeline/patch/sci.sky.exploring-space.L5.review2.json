@@ -1,0 +1,20 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A phone can show where you are to within a few metres. It does this by listening. Navigation satellites circle the Earth, the GPS ones about 20,000 kilometres up. Each carries a very exact clock and keeps sending a radio message with its position and the time. Radio signals travel at the speed of light. The message takes about 0.07 seconds to come down. The phone measures that delay and works out how far away the satellite is. One distance puts you somewhere on a big circle. Distances from three satellites meet at one spot. A fourth satellite lets the phone correct its own cheap clock. The American system is called GPS. India's own system, NavIC, has most of its satellites higher up, near the high ring, over India and the sea round it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The deepest hole ever drilled goes down about 12 kilometres, but the centre is 6,400 kilometres down. How do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Instruments called seismometers, all over the world, record the waves as they arrive. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham saw that waves reaching the far side of the Earth came late, so the Earth must have a core. The side-to-side waves did not come through it at all. Later this was read as a sign that the outer core is liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there. She showed that inside the liquid lies a solid ball, the inner core."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time people took the Earth to be solid rock all the way through. It was a fair belief, because rock is all anyone finds on digging down. The first doubt came from weighing. In 1774 Nevil Maskelyne measured how far a mountain in Scotland pulled a hanging weight sideways. From that he estimated the mass of the whole Earth. In 1798 Henry Cavendish used a delicate apparatus designed by John Michell to measure the tiny pull between lead balls. His result made the Earth about 5.4 times as dense as water. Surface rock is only about 2.7 times as dense as water. So something much heavier had to lie deep inside. Then came listening. In 1906 Richard Oldham showed from quake waves that the Earth has a core. In 1914 Beno Gutenberg found that this core begins about 2,900 kilometres down. Side-to-side waves cannot cross it, which showed that its outer part is liquid. In 1936 Inge Lehmann found a solid ball inside the liquid. Weighing and listening agreed on a hidden core that nobody has ever seen."
+  }
+ ]
+}

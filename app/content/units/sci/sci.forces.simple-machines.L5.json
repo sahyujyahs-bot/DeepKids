@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "These are the agreed names for the parts of a lever, used the same way by engineers everywhere.",
    "art": "A spoon opening a tin lid, labelled fulcrum at the rim, effort at the hand, load at the lid, with the long effort arm and the short load arm marked.",
-   "context": "This card names the parts of a lever, which every later card uses."
+   "context": "This card names the parts of a lever, which every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "The turning effect of a force grows with its distance from the fulcrum",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The turning effect can be measured with weights and a ruler, and the measurements always agree.",
    "art": "A door seen from above with the same small arrow drawn at three distances from the hinge, and a curved turning arrow that grows bigger at each.",
-   "context": "This card explains why the place of a push matters as much as its size."
+   "context": "This card explains why the place of a push matters as much as its size.",
+   "tier": "req"
   },
   {
    "concept": "The rule of the lever: weight multiplied by distance is the same on both sides",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A ruler on a pencil with 3 coins at the 4 centimetre mark on the left and 1 coin at the 12 centimetre mark on the right, with the sums 3 x 4 and 1 x 12 written above.",
-   "context": "This card gives the rule that decides whether a lever balances, with numbers to check it."
+   "context": "This card gives the rule that decides whether a lever balances, with numbers to check it.",
+   "tier": "req"
   },
   {
    "concept": "Weighing uses the lever rule: the balance and the steelyard",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A two-pan balance beside a steelyard, with the steelyard's sliding weight and numbered arm clearly shown.",
-   "context": "This card shows how the lever rule is used to weigh things, from Harappan cities to markets today."
+   "context": "This card shows how the lever rule is used to weigh things, from Harappan cities to markets today.",
+   "tier": "opt"
   },
   {
    "concept": "How many times a lever multiplies your force: the mechanical advantage",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "Mechanical advantage is a ratio that can be measured directly, so there is one view of it.",
    "art": "A crowbar on a brick lifting a stone, with the 100 centimetre and 10 centimetre arms marked and a small arrow of 200 newtons and a large arrow of 2,000 newtons.",
-   "context": "This card puts a number on how much a lever multiplies a force."
+   "context": "This card puts a number on how much a lever multiplies a force.",
+   "tier": "req"
   },
   {
    "concept": "What the lever makes you pay: your hand must move farther, so the work stays the same",
@@ -134,7 +139,8 @@
     }
    ],
    "art": "A crowbar shown in two positions: the hand end swinging down through a long arc and the stone end rising through a short arc, with the two distances marked.",
-   "context": "This card shows the price of a bigger force: a longer movement, with the same total work."
+   "context": "This card shows the price of a bigger force: a longer movement, with the same total work.",
+   "tier": "req"
   },
   {
    "concept": "First-class levers have the fulcrum in the middle",
@@ -150,7 +156,8 @@
    "perspectives": [],
    "one_view": "The three classes are a way of sorting levers by the order of their parts, and the sorting is the same in every textbook.",
    "art": "Four small drawings in a row, each with the fulcrum marked by a triangle in the middle: a see-saw, scissors, a well-sweep with bucket, and a hand pump handle.",
-   "context": "This card describes the first class of lever and what it can do."
+   "context": "This card describes the first class of lever and what it can do.",
+   "tier": "req"
   },
   {
    "concept": "Second-class levers have the load in the middle and always multiply force",
@@ -166,7 +173,8 @@
    "perspectives": [],
    "one_view": "That the effort arm is longer than the load arm follows from the order of the parts, so there is no second view.",
    "art": "A wheelbarrow in side view with the wheel marked fulcrum, the sand marked load in the middle and the hands marked effort at the handles.",
-   "context": "This card describes the second class of lever and why it always multiplies force."
+   "context": "This card describes the second class of lever and why it always multiplies force.",
+   "tier": "req"
   },
   {
    "concept": "Third-class levers have the effort in the middle and always make the force smaller",
@@ -189,7 +197,8 @@
     }
    ],
    "art": "A child sweeping with a broom, with the top hand marked fulcrum, the lower hand marked effort and the bristles marked load, and a wide arc drawn at the bristles.",
-   "context": "This card describes the third class of lever, which gives up force to gain speed and reach."
+   "context": "This card describes the third class of lever, which gives up force to gain speed and reach.",
+   "tier": "req"
   },
   {
    "concept": "The class belongs to the arrangement, so one tool can be a lever of different classes",
@@ -212,7 +221,8 @@
     }
    ],
    "art": "A spade drawn twice: once levering soil against the edge of a hole, and once lifting soil, with the fulcrum, effort and load marked in different places.",
-   "context": "This card shows that a lever's class is about how the parts are arranged, not about which tool it is."
+   "context": "This card shows that a lever's class is about how the parts are arranged, not about which tool it is.",
+   "tier": "opt"
   },
   {
    "concept": "Your elbow is a third-class lever when the biceps bends it",
@@ -227,7 +237,8 @@
    "perspectives": [],
    "one_view": "The places where the biceps tendon joins the bone can be seen and measured in any human arm, so the arrangement is not in doubt.",
    "art": "A side view of a bent arm holding a packet, with the bones drawn, the elbow marked fulcrum, the biceps tendon marked effort close to the elbow, and the hand marked load.",
-   "context": "This card finds a lever in the arm and works out how hard the muscle must pull."
+   "context": "This card finds a lever in the arm and works out how hard the muscle must pull.",
+   "tier": "rec"
   },
   {
    "concept": "Muscles can only pull, so they work in pairs, and straightening the elbow is a first-class lever",
@@ -242,7 +253,11 @@
    "perspectives": [],
    "one_view": "That muscles only pull, and so come in opposing pairs, is agreed by everyone who studies bodies.",
    "art": "A side view of an arm pushing down on a table, with the triceps tendon passing behind the elbow to the tip of the forearm bone, and the elbow joint marked as the fulcrum in the middle.",
-   "context": "This card explains why every joint has opposing muscles, and finds a first-class lever at the elbow."
+   "context": "This card explains why every joint has opposing muscles, and finds a first-class lever at the elbow.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The knee is a lever, and the kneecap makes the effort arm longer",
@@ -257,7 +272,8 @@
    "perspectives": [],
    "one_view": "The way the kneecap lengthens the effort arm has been measured in many studies of the knee, and anatomists agree on it.",
    "art": "A side view of a seated child's leg straightening, with the thigh muscle, the tendon running over the kneecap, the knee marked fulcrum and the foot marked load.",
-   "context": "This card finds the lever in the knee and explains what the kneecap is for."
+   "context": "This card finds the lever in the knee and explains what the kneecap is for.",
+   "tier": "opt"
   },
   {
    "concept": "Standing on tiptoe: second-class lever or first-class? Anatomists disagree",
@@ -283,7 +299,8 @@
     }
    ],
    "art": "A foot on tiptoe drawn twice, once with the fulcrum triangle under the toes and once with the fulcrum marked at the ankle, with the calf's pull and the body's weight drawn on both.",
-   "context": "This card presents a real disagreement about which class of lever the foot is."
+   "context": "This card presents a real disagreement about which class of lever the foot is.",
+   "tier": "opt"
   },
   {
    "concept": "Why bodies use levers that lose force: they gain speed, reach and a slim limb",
@@ -307,7 +324,8 @@
     }
    ],
    "art": "Three limbs side by side with the muscle attachment marked: a human arm, a horse's leg with muscle high up, and a mole's short thick arm with the attachment far from the joint.",
-   "context": "This card explains why most limbs are built to gain speed and reach by giving up force."
+   "context": "This card explains why most limbs are built to gain speed and reach by giving up force.",
+   "tier": "rec"
   },
   {
    "concept": "A wheel and axle, a pulley and a gear are levers that keep on turning",
@@ -322,7 +340,8 @@
    "perspectives": [],
    "one_view": "That a wheel and axle follows the lever rule can be checked with a screwdriver and a ruler, so there is one view.",
    "art": "A screwdriver seen end-on, drawn as a large circle for the handle and a small circle for the shaft, with a lever drawn across both to show the long and short arms.",
-   "context": "This card shows that several other simple machines are levers in a round shape."
+   "context": "This card shows that several other simple machines are levers in a round shape.",
+   "tier": "opt"
   },
   {
    "concept": "Real machines lose some of your work to friction",
@@ -337,7 +356,8 @@
    "perspectives": [],
    "one_view": "That friction turns some work into heat has been measured in every machine tested, so there is one view.",
    "art": "A lever with a small wavy heat mark at its fulcrum, a thick arrow of work going in and a slightly thinner arrow coming out.",
-   "context": "This card explains why a real machine always gives back a little less than it is given."
+   "context": "This card explains why a real machine always gives back a little less than it is given.",
+   "tier": "rec"
   },
   {
    "concept": "No machine gives out more energy than is put in, though people have tried for centuries",
@@ -360,7 +380,8 @@
     }
    ],
    "art": "Bhaskara's wheel with curved, half-filled spokes, and beside it a simple count showing few weights far from the centre on one side and many weights near the centre on the other.",
-   "context": "This card tells why machines that run for ever do not work, starting with a famous Indian design."
+   "context": "This card tells why machines that run for ever do not work, starting with a famous Indian design.",
+   "tier": "rec"
   },
   {
    "concept": "Why is the lever rule true? Thinkers have given different reasons",
@@ -386,7 +407,8 @@
     }
    ],
    "art": "A balanced ruler with a thought bubble above each end: one showing a mirror-image pair of coins, the other showing the sum force times distance.",
-   "context": "This card asks why the lever rule holds, and gives three thinkers' different answers."
+   "context": "This card asks why the lever rule holds, and gives three thinkers' different answers.",
+   "tier": "opt"
   },
   {
    "concept": "Levers from the very large to the very small: cranes, ear bones and molecules",
@@ -401,7 +423,8 @@
    "perspectives": [],
    "one_view": "Each of these levers has been measured, and each follows the same rule as the ruler and coins.",
    "art": "Three pictures linked by one drawing of a lever: a tower crane with its concrete block, the three tiny ear bones behind an eardrum, and a myosin molecule with its swinging arm.",
-   "context": "This card shows the same lever rule at work in cranes, ears and muscles."
+   "context": "This card shows the same lever rule at work in cranes, ears and muscles.",
+   "tier": "opt"
   },
   {
    "concept": "Choosing a lever is a design decision: force, speed, reach and who will use it",
@@ -424,7 +447,8 @@
     }
    ],
    "art": "Two hand pumps side by side, one with a short handle and a straining adult, one with a long handle and a child pumping easily, with the swing of each handle shown as an arc.",
-   "context": "This card shows how the lever rule is used to make design choices, and who is affected by them."
+   "context": "This card shows how the lever rule is used to make design choices, and who is affected by them.",
+   "tier": "opt"
   },
   {
    "concept": "The list of six simple machines is a human choice, and 'machine' has no sharp definition",
@@ -451,7 +475,8 @@
     }
    ],
    "art": "The six simple machines in a circle, with dotted lines joining wheel and pulley to the lever and joining wedge and screw to the ramp, and a human arm and a crow's beak just outside the circle with question marks.",
-   "context": "This card questions the usual list of simple machines and asks what a machine is."
+   "context": "This card questions the usual list of simple machines and asks what a machine is.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -688,11 +713,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Nothing here was tried by hand. The Coin and Ruler Balance is a design on paper. A ruler on a round pencil is fiddly, so the balance should be made easier with a pencil that has flat sides, or with the ruler hung from a thread at its middle. Coins must be of the same kind and year style, since coins of one value can differ in weight. Small differences mean the balance will usually be close to the rule and not exact, so the writer of the experiment should say 'about'. Coins are a choking risk for children under five. The body figures (4 centimetres, 30 centimetres, about seven times) are rounded adult values and a child's arm will differ. The story's weights are invented. No quiz answer should rest on a fact in the verify list.",
+  "note": "Deep fields only. Nothing here was tried by hand. The Coin and Ruler Balance is a design on paper. A ruler on a round pencil is fiddly, so the balance should be made easier with a pencil that has flat sides, or with the ruler hung from a thread at its middle. Coins must be of the same kind and year style, since coins of one value can differ in weight. Small differences mean the balance will usually be close to the rule and not exact, so the writer of the experiment should say 'about'. Coins are a choking risk for children under five. The body figures (4 centimetres, 30 centimetres, about seven times) are rounded adult values and a child's arm will differ. The story's weights are invented. No quiz answer should rest on a fact in the verify list. Fourth fact check 11 Dec 2026: 1 confirmed, 0 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "The Coin and Ruler Balance: balance a 30 centimetre ruler across a flat-sided pencil, put a stack of same-kind coins at a measured distance on one side, and guess, then find, where fewer coins must sit on the other side to balance. Try at least four pairs, record number of coins and distance for each side, and look for the rule that number times distance matches. Then use the rule to predict a new case before testing it. Backup: hang the ruler from a thread tied at its middle and hang the coins in small paper cups or from tape.",
-  "verify": [
-   "Checked 2026-12-03: unverified after four searches, the door handle about 80 centimetres from the hinges (door widths of 80 to 90 centimetres are confirmed by Indian building-code guides, but the handle position is not sourced; text now says 'a usual home door')."
-  ],
+  "verify": [],
   "flashcard_words": [
    "lever",
    "fulcrum",
@@ -793,7 +816,7 @@
    "term": "Load arm",
    "meaning": "The distance from the fulcrum to where the load acts.",
    "example": "On a spoon lever, it is the short distance from the rim to the lid's edge.",
-   "art": "A spoon with a small bracket from the rim to the lid."
+   "art": "A steel spoon pressed under a closed tin lid as a lever: the spoon rim resting on the tin's edge, a small bracket marking the short distance from the rim to the lid's edge. Label: 'load arm'. Clear side view."
   },
   {
    "term": "Turning effect (moment)",
@@ -835,7 +858,7 @@
    "term": "Work",
    "meaning": "Force multiplied by the distance moved. It measures the energy passed on.",
    "example": "A 200 newton push that moves 30 centimetres does the same work as a 2,000 newton push that moves 3 centimetres.",
-   "art": "A short thick arrow over a long distance beside a long thin arrow over a short distance."
+   "art": "Two arrows side by side: on the left a short thick arrow over a short distance labelled 'big push, short move', on the right a long thin arrow over a long distance labelled 'small push, long move'. Plain background."
   },
   {
    "term": "Energy",
@@ -877,49 +900,49 @@
    "term": "Joint",
    "meaning": "A place where two bones meet and can move.",
    "example": "Your elbow is a joint, and so are your knee, your ankle and your jaw.",
-   "art": "A drawing of an arm with the elbow joint marked."
+   "art": "A plain outline of an arm bent at the elbow with the bones inside drawn as pale shapes and the elbow joint marked by a bright circle. Labels: 'joint', 'bone'. Clean notebook style."
   },
   {
    "term": "Muscle",
    "meaning": "A part of the body that makes a force by getting shorter. It can only pull.",
    "example": "When you bend your arm, the muscle on the front of your upper arm gets shorter and hard.",
-   "art": "An arm bent with a bulge on the upper arm."
+   "art": "A bent arm in side view with the upper-arm muscle drawn as a bulging red shape on the front that has become short and thick, and thin arrows showing it pulling the forearm. Label: 'muscle gets shorter'."
   },
   {
    "term": "Tendon",
    "meaning": "A tough cord that joins a muscle to a bone.",
    "example": "You can feel a tendon stand out like a cord at the back of your heel.",
-   "art": "A muscle ending in a cord attached to a bone."
+   "art": "A drawing of one muscle shape in red ending in a thin white cord that fastens onto a bone drawn in pale cream. Labels: 'muscle', 'tendon', 'bone'. Plain background."
   },
   {
    "term": "Biceps",
    "meaning": "The muscle on the front of the upper arm that bends the elbow.",
    "example": "The biceps bulges when you lift a bag of vegetables.",
-   "art": "An upper arm bent with a bulge on the front."
+   "art": "An upper arm bent at the elbow with the biceps drawn as a bulge on the front of the upper arm, shaded red, with a small arrow showing the bend. Label: 'biceps'. Simple anatomical outline."
   },
   {
    "term": "Triceps",
    "meaning": "The muscle on the back of the upper arm that straightens the elbow.",
    "example": "The triceps goes hard when you push down on a table.",
-   "art": "An upper arm with a long muscle on its back."
+   "art": "An upper arm seen from the back, with the triceps drawn as a long red muscle down the back of the arm and the forearm straightened, with a small arrow showing the straightening. Label: 'triceps'."
   },
   {
    "term": "Kneecap",
    "meaning": "A small round bone in front of the knee, held inside a tendon.",
    "example": "You can feel your kneecap slide a little when your leg is relaxed.",
-   "art": "A knee with a small round bone in front."
+   "art": "A side view of a bent knee with a small round bone in front of the joint, held in a cord-like tendon from the thigh muscle above to the shin below. Label: 'kneecap'. Clean outline."
   },
   {
    "term": "Calf muscle",
    "meaning": "The big muscle at the back of the lower leg that lifts your heel.",
    "example": "The calf muscle goes hard when you rise onto your toes.",
-   "art": "A lower leg with a muscle at the back, joined to the heel."
+   "art": "A side view of a lower leg and heel, with the big calf muscle drawn red at the back and a thick cord tapering down to join the heel bone. Labels: 'calf muscle', 'heel'."
   },
   {
    "term": "Jaw",
    "meaning": "The lower bone of the face, which moves on a hinge joint in front of each ear.",
    "example": "Your jaw closes on a hinge when you bite a roti.",
-   "art": "A skull side view with the jaw hinge marked."
+   "art": "A side view of a human skull, with the lower jaw bone shown and a bright circle marking the hinge joint in front of the ear. Label: 'jaw hinge'. Clean outline drawing."
   },
   {
    "term": "Wheel and axle",
@@ -1003,7 +1026,7 @@
    "term": "Eardrum",
    "meaning": "A thin skin inside the ear that trembles when sound reaches it.",
    "example": "The eardrum trembles when a drum is beaten nearby.",
-   "art": "An ear drawn in section with a thin skin across the canal."
+   "art": "A cross-section of an ear showing the outer ear, the ear canal as a short tunnel, and a thin skin stretched across the canal's end. Small curved sound lines enter from the left. Label: 'eardrum'."
   },
   {
    "term": "Molecule",
@@ -1015,7 +1038,7 @@
    "term": "Myosin",
    "meaning": "A molecule in a muscle with a small part that swings like a tiny lever to make the muscle shorter.",
    "example": "Billions of myosin molecules pull together when you lift a cup.",
-   "art": "A tiny molecule with a swinging arm along a thread."
+   "art": "A very large cartoon-style drawing of a thick thread (a muscle filament) with one myosin molecule on it, its small head swinging like an arm and pulling the thread. Labels: 'myosin', 'thread'. Soft colours."
   },
   {
    "term": "Gravity",
@@ -1033,7 +1056,7 @@
    "term": "Model",
    "meaning": "A drawing or a made object that shows how something works, using things we can handle.",
    "example": "A card arm with a string for the muscle is a model of your arm.",
-   "art": "A cardboard arm with a string."
+   "art": "A card model of an arm: two strips of cardboard joined at the elbow by a pin, with a piece of string tied near the elbow running up to a pulling hand-hole at the top. Label: 'string is the muscle'."
   }
  ],
  "experiments": [
@@ -1186,7 +1209,8 @@
      "parent": "The prediction is 5 times 2, which is 10, so 2 coins sit at 5 centimetres. What this test cannot tell us is whether the rule works for every size and every material. Ask your child what they would try next, such as a longer ruler or heavier coins.",
      "think": "The test shows the rule for coins on a ruler. Why do you think the same rule might work for your own arm?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin and Ruler Balance: where must the coins sit?\": coins of the same kind and year style, wooden or plastic ruler about 30 centimetres long, pencil with flat sides, sticky tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1322,7 +1346,8 @@
      }
     }
    ],
-   "safety": "A grown-up makes the holes. The legs of a paper fastener are sharp. Keep fasteners and pins away from any child under 5 in the home."
+   "safety": "A grown-up makes the holes. The legs of a paper fastener are sharp. Keep fasteners and pins away from any child under 5 in the home.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The price of a lever: how far must your hand move?\": strip of stiff card, paper fastener, piece of thick card, sheet of paper and sticky tape, ruler, sharp pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1425,7 +1450,8 @@
      "parent": "A bottle opener is second class: the tip rests on the cap, the cap's edge is lifted in the middle, and you lift at the handle. A broom is third class. A stapler is usually called second class, with the hinge at the back, the staple in the middle and your press at the front. Check this one with your child.",
      "think": "Can one tool belong to more than one class? What would change it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The lever hunt at home: find the fulcrum, the load and the effort\": kitchen tongs, bottle opener, tweezers, broom, stapler, door, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1552,7 +1578,8 @@
      "parent": "Use only soft bread. No hard seeds or nuts, which can hurt teeth or be a choking risk.",
      "think": "Your body has levers at every joint. What would your arm be like if the muscle joined at your wrist?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Levers in your own body: elbow, knee, foot, neck and jaw\": chair, table, bag of rice or sugar of about 1 kilogram, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1670,7 +1697,8 @@
      "adult": false,
      "parent": "The real arm has two muscles, a biceps and a triceps. Ask your child what they would add to the model to straighten the arm again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A model arm from card: show how the elbow works\": piece of stiff card such as a cereal box, paper fastener or a thick paper clip and a pin, string about 40 centimetres long, ruler and a pencil, sticky tape, scissors, small paper cup or a tiny bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1780,7 +1808,8 @@
      "parent": "The seller of a steelyard has one small weight and a marked arm. It saves carrying many weights.",
      "think": "Why might a market seller choose a steelyard instead of a tarazu?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A tarazu from a ruler: weigh things in coins\": 30 centimetre ruler, two small paper cups, thread about 80 centimetres long, sticky tape, 10 coins of the same kind, small things, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1913,7 +1942,8 @@
      "parent": "A project can take more than five days. If a day is missed, simply do that day's task the next day. Doing all five matters more than doing them on five days in a row.",
      "think": "Is there anything you found that is not a lever at all? How do you know?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The lever hunt: five days, fifteen levers\": notebook, pencil, ruler, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2029,7 +2059,8 @@
     "Hang the effort cup from the very end of a long stick, and a counterweight on the other side to balance the stick's own weight.",
     "Use a hinge in place of a pencil so the stick can turn without sliding."
    ],
-   "your_turn": "Design and test your own lever lifter. What did you change, and why? What would you do to lift a heavier load with the same coins? What does a lever not give you?"
+   "your_turn": "Design and test your own lever lifter. What did you change, and why? What would you do to lift a heavier load with the same coins? What does a lever not give you?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Lift the load with the fewest coins: a lever lifter\": 30 centimetre ruler or a longer stick, pencil or a small block as a fulcrum, two small paper cups, string and tape, 20 coins of the same kind, tray or a towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "ch2",
@@ -2129,7 +2160,8 @@
     "A flat board with a hole that holds the jar still, so both hands can turn the lid."
    ],
    "your_turn": "Design your own lid opener. Who would you design it for, and what would you ask them? Did the person who might use it have a better idea than you?",
-   "safety": "Use a plastic jar or a steel tin if you can. A slipping spoon can chip a glass jar, so press gently and keep your fingers away from the edges. No knives, and a grown-up stays close."
+   "safety": "Use a plastic jar or a steel tin if you can. A slipping spoon can chip a glass jar, so press gently and keep your fingers away from the edges. No knives, and a grown-up stays close.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Open a tight lid: design a lid lifter for tired hands\": jar with a tight screw lid, steel spoon, wooden spoon or a stick, strip of thick cardboard, cloth or a rubber band, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2365,7 +2397,8 @@
    ],
    "a": 1,
    "why": "A muscle shortens only a little, and near the joint that small shortening swings the limb a long way. The price is a stronger pull from the muscle. A muscle can pull and cannot push.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",

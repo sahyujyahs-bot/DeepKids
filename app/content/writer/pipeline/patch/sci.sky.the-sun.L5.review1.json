@@ -1,0 +1,115 @@
+{
+ "unit": "sci.sky.the-sun.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Burning 1,000 grams of coal turns less than a millionth of a gram into energy. That is why fusion gives so much more from the same fuel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "In a nuclear power station on the Earth, splitting very heavy atoms also turns a tiny part of their mass into heat. The Sun does it the other way round, by joining the lightest atoms."
+  },
+  {
+   "op": "set",
+   "path": "explanations.22.examples.1",
+   "value": "The lesson on climate science follows this evidence further."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "The strongest cycle on record peaked in 1958, with a smoothed Wolf number of about 285. Some cycles peak below 100."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "He is said to have taught that the Sun is a red-hot stone, bigger than the south of Greece. People around him held the Sun to be a god, and accounts say he was put on trial for this. He was wrong about the stone and the size, but right that the Sun is a hot body that can be studied."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.ask.0.good.0",
+   "value": "Usually between about 2 and 8, and about 4 is expected. This is more than the 2 of a straight walk."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Nine times out of ten, the 5-try average of the big box is between about 2 and 8 times the small box's, and about 4 times is expected. It is below 2 only about once in 20. If your ratio looks odd, add more tries or pool tries with another family."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Round 1 to 3. The helper shuffles the tumblers behind a cloth while you shut your eyes. You tap each one, then say the order from the lowest note to the highest. The helper writes the true order. Do three rounds with a new shuffle each time. Do not look into the tumblers while you tap."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.0.item",
+   "value": "a big sheet of chart paper about 75 centimetres square, or newspaper taped together"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.ask.0.good.0",
+   "value": "The straight path gets 30 centimetres. The wandering path usually gets only about 5 centimetres from the start, and often between 2 and 8."
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "'There is. A tiny particle called a neutrino. It does not bump into the crowd at all. It slips out of the Sun in two seconds, and reaches us in eight minutes. Trillions go through your body every second, and you feel nothing.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "How much mass does the Sun lose every second?",
+    "a": "About 4 million tonnes. Yet it weighs almost the same as it did last year."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why can a tree ring tell you about the Sun's past?",
+    "a": "Quiet years and busy years leave different amounts of carbon-14 in each year's ring, so every ring is a page of the record."
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.4",
+   "value": {
+    "t": "mcq",
+    "p": "Each second the Sun turns about 4 million tonnes of mass into light. Only 0.7 percent of the hydrogen that fuses leaves in this way. About how much hydrogen fuses each second?",
+    "opts": [
+     "About 4 million tonnes",
+     "About 28 million tonnes",
+     "About 600 million tonnes",
+     "About 6,000 million tonnes"
+    ],
+    "a": 2,
+    "why": "4 million divided by 0.007 is about 570 million, close to the 600 million tonnes the Sun fuses. The other 99.3 percent stays as helium.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Aditya-L1 launch video (RBAlcAl_Leg): needs a person to watch it and confirm that it shows no one looking at the Sun.",
+    "Rig Veda 3.62.10, Bhagavad Gita 15.12 and the Great Hymn to the Aten (about 1340 BCE, in the tomb of Ay at Amarna): numbers match standard editions; the exact wording needs a reader of the text.",
+    "Cycle 25 peaked in about October 2024 on the smoothed count, but a peak is only certain afterwards; the highest smoothed count on record (cycle 19, 1958) is about 285 on the current scale. The Aten date is approximate.",
+    "Home trials still needed: steel tumblers usually ring lower with more water; a 30-step random walk usually ends about 5 squares from the start (re-run by program: mean 4.9).",
+    "Anaxagoras's trial and his 'bigger than the Peloponnese' line are traditional accounts (worded 'is said to'); Cecilia Payne 1925, Russell's objection and his 1929 paper, her 1956 professorship; Samrat Yantra 'within a few seconds'.",
+    "Chinese sunspot record of 28 BCE; Harriot, the Fabricius family, Scheiner and Galileo 1610 to 1612.",
+    "Ruby Payne-Scott: secret marriage, permanent post withdrawn in 1950. Annie Maunder's share in the 1904 butterfly diagram. Carrington's finding of the uneven turning about 1860. Sabine 1852.",
+    "Corona: Grotrian and Edlén about 1940; Alfvén 1942; Parker's nanoflares 1988. Solar wind: Parker 1958 and Chandrasekhar as editor overruling the reviewers; Biermann 1951; Luna 1 in 1959, Mariner 2 in 1962; more than 10 lakh tonnes each second; Voyager 1 in 2012.",
+    "Aditya-L1: launched 2 September 2023, 15 lakh kilometres from the Earth, project director Nigar Shaji from Tenkasi district. Parker Solar Probe December 2024: about 61 lakh kilometres from the surface, about 6.9 lakh kilometres each hour, heat shield about 11 centimetres thick.",
+    "Sums to re-run by program: a proton's wait of about 900 crore years; 7 grams of mass as energy running a small town for months (about 175 million units of electricity); a kilogram of the core giving less heat than a kilogram of a human body; surface cells about 1,000 kilometres across; the boiling zone carrying energy up in a week or two; sunspot at about 4,000 degrees Celsius.",
+    "The unit gives no way of viewing the Sun, on purpose, including in the history cards."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activity uses only a pencil and the shadow it casts, with a torch backup for a cloudy day. By program, the exact mean number of steps to leave the red box (3 squares from the middle) is about 10.4 and for the blue box (6 squares) about 42.2. A single try varies a lot, from about 3 to 24 steps for the red box and 9 to 100 for the blue box, so each box needs 5 tries averaged. The 5-try ratio of blue to red is about 4 but ranges from about 2 to 8 nine times in ten, and is below 2 only about once in 20 (simulated again on 12 Dec 2026). The tumbler test gives a chance of 1 in 216 for three right rankings. Videos are still to be found. Fact check 11 Dec 2026: 8 groups of claims checked against reference pages; the core size was corrected to a fifth of the way out (the poster core is now 14 centimetres), CME times softened to 'the fastest', the Kepler star count and grand-minima count softened, the older abundance value changed to 1.7 percent, the Moon rocks claim removed, and the rocket and cyclist journey times corrected. Second fact check (12 Dec 2026): 30 confirmed, 5 corrected, 3 softened, 4 left. Corrected: a proton waits about 9 billion years (not 10), the superflare waiting-time claim now shows the studies disagree, the highest sunspot count, and Wolf's date. Fable rewrite of the deep parts (12 Dec 2026): the 23 cards became 32 single-idea cards in learning order. Atoms, plasma, what the Sun is made of (Cecilia Payne) and a map of the layers now come before fusion. Electric charge has its own card before tunnelling. New cards: the layers, the corona's heat, the solar wind, and today's warming as its own card. The routine parts still point at the old card order and wording and must be aligned."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "unit": "sci.habitats.habitats.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.9",
+   "value": "'Nobody,' said Mary. 'They were in the mud. The long ones are fairy shrimps. Their mothers laid eggs last December, before the water went. The eggs dried out with the mud. A dry egg like that can wait for years. When water comes, the egg hatches. In about three weeks these will be grown and laying eggs of their own.'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Edith Clements's part in Frederic Clements's 1916 work on succession: the 1916 book and date are confirmed, her share was not reached (searched 'Edith Clements collaborator illustrator Plant Succession 1916' twice; the web search limit ran out). The card says only 'working with Edith Clements'.",
+    "MacArthur and Wilson 1967 and Yellowstone 1872: standard dates, not confirmed from a source this pass (web search limit reached). The Forest Rights Act 2006 is confirmed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 18 confirmed, 0 corrected, 1 softened, 2 left."
+  }
+ ]
+}

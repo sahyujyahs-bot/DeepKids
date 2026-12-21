@@ -1,0 +1,38 @@
+{
+  "sci.the-very-small.balls-and-ripples": [
+    { "id": "two-gap-test", "title": "The two-gap test", "why": "Send marbles, ripples and electrons at a wall with two gaps and see what lands behind it." }
+  ],
+  "sci.the-very-small.light-wave-or-packet": [
+    { "id": "light-dots-stripes", "title": "Light: dots that build stripes", "why": "Turn light very dim and watch single dots slowly build bright and dark stripes." }
+  ],
+  "sci.the-very-small.nucleus": [
+    { "id": "half-life-box", "title": "Half and half again", "why": "Watch a crowd of unstable nuclei halve on time though no single one can be predicted." }
+  ],
+  "sci.space-time.dimensions": [
+    { "id": "grow-a-shape", "title": "Grow a shape, one direction at a time", "why": "Slide a point into a line, a square, a cube and the shadow of a four-direction cube, counting corners and edges." }
+  ],
+  "sci.space-time.space": [
+    { "id": "triangle-on-a-ball", "title": "A triangle on a ball", "why": "Two walkers start side by side on a ball, walk straight and still meet, and the triangle's corners add up to more than 180°." }
+  ],
+  "sci.story-of-universe.dark-matter-and-energy": [
+    { "id": "galaxy-edge-speed", "title": "Why a galaxy's edge does not slow down", "why": "Slide in unseen matter until the worked-out speeds of a galaxy's stars fit what was measured." }
+  ],
+  "sci.light.living-light": [
+    { "id": "fireflies-in-step", "title": "Fireflies flashing together", "why": "Let each firefly nudge their flash clock towards the others and watch a tree fall into step with no leader." }
+  ],
+  "sci.light.light-in-space": [
+    { "id": "sunlight-thins", "title": "Sunlight thins as it spreads", "why": "Move a card from Mercury to Neptune and count the squares the same sunlight has to cover." }
+  ],
+  "sci.sky.exploring-space": [
+    { "id": "orbit-heights", "title": "Which height for which job?", "why": "Raise a satellite and see its lap grow longer, until at about 36,000 km it stays above one spot." }
+  ],
+  "sci.sky.other-worlds": [
+    { "id": "starlight-dip", "title": "The dip in a star's light", "why": "Send a planet across a star and see how little the star dims, and why the path must be seen edge-on." }
+  ],
+  "sci.sky.sun-moon-stars": [
+    { "id": "stars-by-day", "title": "Where do the stars go by day?", "why": "Slide the Sun up and down and see the bright sky hide stars that are there all the time." }
+  ],
+  "sci.sky.history-of-astronomy": [
+    { "id": "mars-loops-back", "title": "Why Mars seems to go backwards", "why": "Watch the Earth overtake Mars and trace the backward loop, in the Sun-centred picture and the old Earth-centred one." }
+  ]
+}

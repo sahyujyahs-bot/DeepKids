@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The two paths can be traced in the body, and doctors agree on them. How the kidneys clean the blood and how food is digested are in the lessons on kidneys and digestion.",
    "art": "An outline of a child's body with the food tube in one colour ending at the anus, and the kidneys, two thin tubes and the bladder in another colour.",
-   "context": "This card names the two kinds of body waste and the two paths they take, which the rest of the lesson follows."
+   "context": "This card names the two kinds of body waste and the two paths they take, which the rest of the lesson follows.",
+   "tier": "req"
   },
   {
    "concept": "The large intestine takes water back, and so decides how soft or hard the stool is",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The amounts of water taken back by each part of the gut have been measured, and doctors agree on them.",
    "art": "The large intestine drawn as a wide tube framing the belly, with the contents shown watery at the start and firmer towards the end, and blue drops passing out through the wall.",
-   "context": "This card explains what the large intestine does with water, which is the key to hard and soft stool."
+   "context": "This card explains what the large intestine does with water, which is the key to hard and soft stool.",
+   "tier": "req"
   },
   {
    "concept": "Stool is mostly water and bacteria, with less leftover food than people think",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "The make-up of stool has been measured in many studies, and the figures here are the agreed ranges.",
    "art": "A bar divided into parts: three-quarters blue for water, then smaller parts labelled bacteria, fibre, shed cells and other waste.",
-   "context": "This card says what stool is really made of, which changes how we think about it."
+   "context": "This card says what stool is really made of, which changes how we think about it.",
+   "tier": "req"
   },
   {
    "concept": "The brown of stool and the yellow of urine both come from worn-out red blood cells",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "The colourings have been traced step by step from red blood cells to stool and urine, and scientists agree on the path.",
    "art": "A red blood cell breaking apart, with one arrow going through the liver and gut to a brown dot and another through the kidney to a yellow drop.",
-   "context": "This card answers a question children ask, why stool is brown and urine yellow, and shows that waste also carries out the body's own worn parts."
+   "context": "This card answers a question children ask, why stool is brown and urine yellow, and shows that waste also carries out the body's own worn parts.",
+   "tier": "opt"
   },
   {
    "concept": "Fibre is the part of plant food that our own digestive juices cannot break down",
@@ -92,7 +96,8 @@
    "perspectives": [],
    "one_view": "What fibre is and that our own juices do not digest it are agreed. How gut bacteria break some of that fibre down is described in the cards below.",
    "art": "A zoom-in on a slice of carrot showing boxy plant cells with thick walls, with the walls coloured and labelled as fibre.",
-   "context": "This card says what fibre is and names its two kinds, before the next card shows what it does."
+   "context": "This card says what fibre is and names its two kinds, before the next card shows what it does.",
+   "tier": "req"
   },
   {
    "concept": "Fibre holds water in the stool and gives the gut wall something to push against",
@@ -107,7 +112,8 @@
    "perspectives": [],
    "one_view": "The water-holding and bulking effects of fibre have been measured by weighing stool on different diets, and doctors agree on them.",
    "art": "Two cut-through pieces of gut: one with a small, dark, hard lump and a tight, strained wall, the other with a large, soft, pale mass and a wall pushing it along easily.",
-   "context": "This card explains the two things fibre does in the gut, holding water and adding bulk."
+   "context": "This card explains the two things fibre does in the gut, holding water and adding bulk.",
+   "tier": "req"
   },
   {
    "concept": "Whole plant foods are rich in fibre, and polishing and refining take it away",
@@ -134,7 +140,8 @@
     }
    ],
    "art": "A wheat grain cut open to show a brown outer coat and white inside, with two piles of flour beside it, brown atta and white maida, and a small bar for fibre above each.",
-   "context": "This card says where fibre is found, with numbers, and how the view of fibre changed from useless to needed."
+   "context": "This card says where fibre is found, with numbers, and how the view of fibre changed from useless to needed.",
+   "tier": "rec"
   },
   {
    "concept": "The gut moves its contents in waves, and a meal sets off the urge to pass stool",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "The waves of the gut and their link to meals have been recorded with instruments, and doctors agree on them.",
    "art": "A length of gut drawn as a tube with a ring squeezing behind a soft lump and arrows showing the squeeze travelling along, and a small plate of idlis with an arrow to the large intestine.",
-   "context": "This card explains how stool is moved, and why the urge often comes after a meal."
+   "context": "This card explains how stool is moved, and why the urge often comes after a meal.",
+   "tier": "opt"
   },
   {
    "concept": "The gut has its own network of nerve cells, and it reacts to worry",
@@ -170,7 +178,8 @@
     }
    ],
    "art": "A piece of gut wall with a fine net of nerve cells drawn through it, and a two-way arrow between the gut and the brain.",
-   "context": "This card shows that the gut runs itself with its own nerve cells, and explains why feelings affect the toilet."
+   "context": "This card shows that the gut runs itself with its own nerve cells, and explains why feelings affect the toilet.",
+   "tier": "opt"
   },
   {
    "concept": "A healthy bowel movement is soft, easy and regular for you",
@@ -192,7 +201,8 @@
     }
    ],
    "art": "A row of seven simple shapes from separate hard pellets to a smooth sausage to a puddle, with the middle two circled in green.",
-   "context": "This card says what 'regular' really means and gives a chart doctors use, so that a family can talk about stool plainly."
+   "context": "This card says what 'regular' really means and gives a chart doctors use, so that a family can talk about stool plainly.",
+   "tier": "req"
   },
   {
    "concept": "Why regular bowel movements matter: stool that is held in gets harder, and then holding becomes a habit",
@@ -206,7 +216,8 @@
    "perspectives": [],
    "one_view": "The circle of holding and hardening is well described in children's medicine, and doctors agree on it. How much extra fibre and water help once it has started is debated, and that is given under challenging views.",
    "art": "A circle of four pictures joined by arrows: a child ignoring the urge to keep playing, a hard dry stool in the gut, a child in pain on the toilet, and the child holding on again.",
-   "context": "This card answers the question the school board asks: why regular bowel movements matter."
+   "context": "This card answers the question the school board asks: why regular bowel movements matter.",
+   "tier": "req"
   },
   {
    "concept": "A full bowel crowds the bladder next to it",
@@ -220,7 +231,8 @@
    "perspectives": [],
    "one_view": "The link between constipation and bladder trouble in children has been found in many clinic studies, and doctors agree on it.",
    "art": "A side view of the lower belly showing the bladder in front and the rectum behind, first with both at normal size and then with a swollen rectum pressing the bladder flat.",
-   "context": "This card joins the two halves of the lesson by showing that the bowel and the bladder share a small space."
+   "context": "This card joins the two halves of the lesson by showing that the bowel and the bladder share a small space.",
+   "tier": "opt"
   },
   {
    "concept": "The bladder is a stretchy bag that signals when it is about half full",
@@ -234,7 +246,8 @@
    "perspectives": [],
    "one_view": "The size and working of the bladder are measured in clinics, and doctors agree on them.",
    "art": "Three bladders in a row: nearly empty and folded, half full with a small signal arrow to the brain, and full and round, with a ring of muscle at the outlet.",
-   "context": "This card explains how the bladder stores urine and how it tells you it is filling."
+   "context": "This card explains how the bladder stores urine and how it tells you it is filling.",
+   "tier": "opt"
   },
   {
    "concept": "Holding urine for long, and drinking too little, both give germs a chance",
@@ -249,7 +262,8 @@
    "perspectives": [],
    "one_view": "The causes of urinary infections in children are well studied, and doctors agree on them.",
    "art": "A bladder with a few small bacteria near the outlet, shown twice: washed out by a strong stream in one picture, and multiplying in still urine in the other.",
-   "context": "This card explains why not holding on, and drinking enough, protect the bladder."
+   "context": "This card explains why not holding on, and drinking enough, protect the bladder.",
+   "tier": "rec"
   },
   {
    "concept": "How much water is enough? Thirst and the colour of urine tell you better than a fixed number",
@@ -272,7 +286,8 @@
     }
    ],
    "art": "A strip of five colour patches from very pale yellow to dark amber, with a steel tumbler under the dark end and a tick under the pale end.",
-   "context": "This card gives a way to judge water needs that works in any season: the colour of urine."
+   "context": "This card gives a way to judge water needs that works in any season: the colour of urine.",
+   "tier": "rec"
   },
   {
    "concept": "Germs in stool reach other people's mouths by fingers, flies, fields, fluids and food",
@@ -287,7 +302,8 @@
    "perspectives": [],
    "one_view": "The routes by which gut germs spread, and the effect of soap, have been tested in many trials, and scientists agree on them.",
    "art": "A chart with stool on the left, a mouth on the right, and five routes between them marked fingers, flies, fields, fluids and food, with a toilet blocking the start and a bar of soap blocking the fingers route.",
-   "context": "This card explains how gut illness spreads from stool, and why soap is needed and water alone is not enough."
+   "context": "This card explains how gut illness spreads from stool, and why soap is needed and water alone is not enough.",
+   "tier": "rec"
   },
   {
    "concept": "When the gut loses water too fast, sugar and salt in water save lives",
@@ -302,7 +318,8 @@
    "perspectives": [],
    "one_view": "The way sugar and salt carry water across the gut wall is measured, and ORS has been tested in many countries, so doctors agree on it.",
    "art": "A gut wall with pairs of sugar and salt dots crossing into the blood and blue water drops following them, beside a jug, a teaspoon, a packet and a tumbler.",
-   "context": "This card shows what happens when the gut loses its water balance, and credits the Indian doctors behind a simple cure."
+   "context": "This card shows what happens when the gut loses its water balance, and credits the Indian doctors behind a simple cure.",
+   "tier": "opt"
   },
   {
    "concept": "Using the toilet well: go when the urge comes, sit or squat without hurry, and clean up",
@@ -326,7 +343,8 @@
     }
    ],
    "art": "Two toilets side by side: a squat toilet with a child squatting, and a seat toilet with a child's feet on a small stool, both with a mug of water and a soap dish nearby.",
-   "context": "This card gives the practical steps of using a toilet in a way that suits the body."
+   "context": "This card gives the practical steps of using a toilet in a way that suits the body.",
+   "tier": "rec"
   },
   {
    "concept": "Seven habits for a healthy gut and bladder",
@@ -340,7 +358,8 @@
    "perspectives": [],
    "one_view": "These habits are the common advice of children's doctors in India and elsewhere, and each rests on findings given in the other cards.",
    "art": "Seven small pictures in a ring: a plate of whole foods, a water bottle, a child running, a child heading to the toilet, feet on a stool, hands with soap, and a covered pot of water.",
-   "context": "This card gathers the habits the school board asks for, each with its reason."
+   "context": "This card gathers the habits the school board asks for, each with its reason.",
+   "tier": "opt"
   },
   {
    "concept": "Why every person needs a toilet, and who has gone without",
@@ -363,7 +382,8 @@
     }
    ],
    "art": "Three linked scenes: a brick drain in an ancient Indus city street, a twin-pit toilet with one pit resting, and a small robot being lowered into a manhole while a worker stands safely above.",
-   "context": "This card explains why toilet access matters for health, safety and fairness, and names the people who have paid for its lack."
+   "context": "This card explains why toilet access matters for health, safety and fairness, and names the people who have paid for its lack.",
+   "tier": "opt"
   },
   {
    "concept": "Is body waste really waste? For many living beings it is food",
@@ -390,7 +410,8 @@
     }
    ],
    "art": "A circle: a toilet, a resting compost pit, crumbly soil, a ragi plant, a plate of food and a child, with a dung beetle rolling a ball beside the path.",
-   "context": "This card asks if waste is really waste, and gives three honest views of the same material."
+   "context": "This card asks if waste is really waste, and gives three honest views of the same material.",
+   "tier": "opt"
   },
   {
    "concept": "Do curd and other fermented foods help the gut? The evidence is mixed",
@@ -416,7 +437,8 @@
     }
    ],
    "art": "A clay pot of curd, a plate of idlis and a tumbler of buttermilk, with a question mark and a zoom-in showing a few new microbes passing a crowd of resident ones.",
-   "context": "This card looks at a much-loved Indian belief about curd and the gut, and says honestly what trials have and have not found."
+   "context": "This card looks at a much-loved Indian belief about curd and the gut, and says honestly what trials have and have not found.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -544,7 +566,7 @@
   ],
   "art": [
    "A girl sitting on a school step with her head on her knees and a full steel water bottle beside her, while a woman with a broom looks at her kindly.",
-   "A loop drawn in the dust with a broom handle: a mouth, a wavy tube, a toilet, a pit, a ragi plant and back to the mouth, with a shorter line through a fly and a puddle.",
+   "A loop drawn in dust with a broom handle: a mouth, a wavy tube, a toilet, a pit, a ragi plant and back to the mouth, with a shorter line through a fly and a puddle. Stones around the dust patch, a broom lying beside.",
    "A girl drinking from a steel bottle while the woman with the broom stands by a toilet door."
   ]
  },
@@ -804,7 +826,7 @@
    "term": "Atom",
    "meaning": "A tiny building block that everything is made of. Atoms are far too small to see.",
    "example": "The nitrogen that plants take from soil is made of atoms, and so is everything in your body.",
-   "art": "A pile of tiny spheres joined into a small cluster, next to a drawing of a leaf."
+   "art": "A few tiny spheres joined into a small cluster, drawn large with a bright outline, next to a drawing of a green leaf. A thin arrow shows the leaf is made of many such clusters. Label: 'atoms'."
   },
   {
    "term": "Fibre",
@@ -846,7 +868,7 @@
    "term": "Muscle",
    "meaning": "A part of the body that squeezes and relaxes to make movement.",
    "example": "The wall of your gut is muscle that squeezes food along.",
-   "art": "A flexing arm next to a gut tube with squeezing rings."
+   "art": "A flexing arm with a bulging muscle on the left, and a gut tube on the right with squeezing rings along its wall, arrows showing the squeeze moving along. Labels: 'muscle', 'gut wall muscle'."
   },
   {
    "term": "Urge",
@@ -1181,7 +1203,8 @@
     "Water back, test 2 (millilitres)",
     "What the cup looked like"
    ],
-   "safety": "Do not eat or taste anything from the cups. Dry isabgol swells fast and can choke. Keep it away from children under 5. Wash hands afterwards."
+   "safety": "Do not eat or taste anything from the cups. Dry isabgol swells fast and can choke. Keep it away from children under 5. Wash hands afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Soak Test: which food holds on to water?\": measuring cup marked in millilitres, small cups, tea strainer, 1 level teaspoon of sugar, 1 tablespoon of puffed rice, 1 tablespoon of rolled oats or the bran sifted from whole wheat atta, 1 level teaspoon of isabgol or sabja seeds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1318,7 +1341,8 @@
     "Brown marks on the water-only tissue",
     "Brown marks on the soap tissue"
    ],
-   "safety": "Keep the powder away from the eyes, and wash all the powder off at the end."
+   "safety": "Keep the powder away from the eyes, and wash all the powder off at the end.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Brown hands: does water alone wash germs away?\": 2 teaspoons of cooking oil, 2 teaspoons of cocoa powder or ground filter coffee, bar of soap, jug of water or a tap, 4 white tissues or white paper napkins, paper and a pencil, clock with a second hand or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1409,7 +1433,8 @@
      "what": "Read the labels, rank the packets and plan a meal."
     }
    ],
-   "record": "Make a list of the six packets with their fibre, from the most to the least."
+   "record": "Make a list of the six packets with their fibre, from the most to the least.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Fibre label hunt: which packets hold the most fibre?\": 6 packets from the kitchen with nutrition labels, paper and a pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1498,7 +1523,8 @@
      "what": "Draw the routes and then the blocks."
     }
    ],
-   "record": "Keep the drawing. Write which blocks stop which routes under it."
+   "record": "Keep the drawing. Write which blocks stop which routes under it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Five routes and five blocks: how germs get from stool to a mouth\": large sheet of paper, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1568,7 +1594,8 @@
      "what": "Look at a toilet and wash place, tick the list and fix one small thing."
     }
    ],
-   "record": "Keep your checklist. Write what you fixed or asked for, and who you thanked."
+   "record": "Keep your checklist. Write what you fixed or asked for, and who you thanked.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Look at a toilet and wash place: is it safe, clean and easy for everyone?\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1667,7 +1694,8 @@
      "what": "Read the packet, mix the drink and talk about when to use it."
     }
    ],
-   "record": "Write the amount of water your packet asks for, and how long the mixed drink stays good."
+   "record": "Write the amount of water your packet asks for, and how long the mixed drink stays good.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Read and mix a packet of ORS\": 1 ORS packet, clean drinking water, clean measuring cup or a marked bottle, clean spoon, clean tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1762,7 +1790,8 @@
      "what": "Push the ball along the sock, then try a stiff tube."
     }
    ],
-   "record": "Draw the sock with the ball and the squeezing fingers. Write one sentence on how food moves in the gut."
+   "record": "Draw the sock with the ball and the squeezing fingers. Write one sentence on how food moves in the gut.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The squeeze that moves food: a sock model of the gut wall\": long sock or a leg of old tights, dough or a small soft ball, stiff paper tube about 30 centimetres long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1848,7 +1877,8 @@
     }
    ],
    "record": "Draw a bladder at three sizes: nearly empty, half full and very full. Mark where the first signal comes.",
-   "safety": "Balloons and burst pieces can choke a small child. Keep them away from children under 5."
+   "safety": "Balloons and burst pieces can choke a small child. Keep them away from children under 5.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A balloon bladder: stretching, a ring of muscle, and letting go\": balloon, clean tissue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1959,7 +1989,8 @@
      "what": "Record, then compare the three days."
     }
    ],
-   "record": "Keep your table private. Write one sentence about what you learned about your own water."
+   "record": "Keep your table private. Write one sentence about what you learned about your own water.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Drink and colour: a private three-day check of my own water\": paper, yellow, pencil, tumbler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2082,7 +2113,8 @@
     "Hang the soap on a string beside the bottle so that nobody carries it away.",
     "Make the station low for a small child, and put one higher for adults and for someone using a stick or a wheelchair."
    ],
-   "your_turn": "Design your own hand-wash station with only 1 litre of water. Test it with brown hands, and say what you changed after the first test. How would a school with 200 children use it?"
+   "your_turn": "Design your own hand-wash station with only 1 litre of water. Test it with brown hands, and say what you changed after the first test. How would a school with 200 children use it?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A hand-wash station with no tap and only one litre of water\": plastic bottle of 1 or 2 litres, jug or a steel mug and a bucket or basin, bar of soap and a small dish, string about 1 metre long, cocoa powder or ground coffee and a little oil, white tissues, measuring jug marked in millilitres or a 1 litre bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

@@ -11,6 +11,10 @@
   "src": "media/img/sci.evolution.fossils-and-extinction.L2/expl.2.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L2/expl.3.webp",
+  "drawn": true
+ },
  "expl.4": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L2/expl.4.webp",
   "drawn": true
@@ -50,6 +54,10 @@
  "intro": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L2/intro.webp",
   "credit": "James St. John, CC BY 2.0, via Wikimedia Commons"
+ },
+ "roots.0": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L2/setup.a1.0.webp",
@@ -126,6 +134,18 @@
  "setup.p1.2": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L2/setup.p1.2.webp",
   "drawn": true
+ },
+ "story.0": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L2/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L2/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.4": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L2/story.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "summary": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L2/summary.webp",

@@ -89,7 +89,8 @@
     "You are aware of a thought, such as 'I want to play'."
    ],
    "perspectives": [],
-   "art": "A girl sitting on a floor mat, with small pictures around her of the things she is aware of: a book, her toes, a sound from the window and a thought bubble with a ball."
+   "art": "A girl sitting on a floor mat, with small pictures around her of the things she is aware of: a book, her toes, a sound from the window and a thought bubble with a ball.",
+   "tier": "req"
   },
   {
    "concept": "Attention picks what you notice",
@@ -103,7 +104,8 @@
     "When you look for a red pencil, red things seem to jump out at you."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a girl sorting beans with only one sound mark reaching her, and the same girl sitting still with eyes shut and many sound marks around her."
+   "art": "Two pictures side by side: a girl sorting beans with only one sound mark reaching her, and the same girl sitting still with eyes shut and many sound marks around her.",
+   "tier": "req"
   },
   {
    "concept": "Getting used to steady sounds",
@@ -117,7 +119,8 @@
     "You notice the fridge only when its hum stops."
    ],
    "perspectives": [],
-   "art": "A flat in a power cut, with a fan slowing down and a girl looking up in surprise at the sudden quiet."
+   "art": "A flat in a power cut, with a fan slowing down and a girl looking up in surprise at the sudden quiet.",
+   "tier": "rec"
   },
   {
    "concept": "What it is like to be you",
@@ -131,7 +134,8 @@
     "A cold floor may feel nice to you and too cold to an older person."
    ],
    "perspectives": [],
-   "art": "Three family members each tasting lemon juice from a steel spoon, each with a different face and a different number of fingers held up."
+   "art": "Three family members each tasting lemon juice from a steel spoon, each with a different face and a different number of fingers held up.",
+   "tier": "rec"
   },
   {
    "concept": "Awake, dreaming and deep sleep",
@@ -145,7 +149,8 @@
     "Deep sleep: the night passes, and in the morning it feels as if no time went by."
    ],
    "perspectives": [],
-   "art": "Three panels: a child awake brushing their teeth, the same child asleep with a dream cloud, and the same child in deep sleep under a dark blue sky with no cloud."
+   "art": "Three panels: a child awake brushing their teeth, the same child asleep with a dream cloud, and the same child in deep sleep under a dark blue sky with no cloud.",
+   "tier": "rec"
   },
   {
    "concept": "Who else is aware?",
@@ -175,7 +180,8 @@
      "explanation": "In 1970 Gallup put a coloured mark on chimpanzees' faces while they were asleep under anaesthetic, and when they woke and looked in a mirror they touched the mark on their own faces. This 'mirror test' became a way to ask whether an animal knows herself. In 2019 Kohda's team reported that small cleaner fish with a mark on their throat tried to scrape it off after seeing themselves in a mirror. Gallup and others doubted the fish result, and whether the test really measures knowing yourself is still argued."
     }
    ],
-   "art": "A kitchen floor with an ant near a crumb, a crow on the window ledge, a tulsi plant leaning to the light and a child watching them all."
+   "art": "A kitchen floor with an ant near a crumb, a crow on the window ledge, a tulsi plant leaning to the light and a child watching them all.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -297,7 +303,7 @@
   ],
   "art": [
    "A Madurai flat in the evening: a girl doing sums at a table, a small boy stacking steel tumblers on the floor and a ceiling fan turning.",
-   "The same room dark in a power cut, a grandmother holding a torch in the doorway.",
+   "PERSON: a dark room in a power cut, a grandmother standing in the doorway holding a torch, its beam lighting a small round patch on the floor and a sofa and bookshelf faintly seen.",
    "A grandmother and two children sitting on a mat in the dark, eyes closed, holding up fingers.",
    "A small gecko on a wall beside a calendar, near a window with moths.",
    "The lights back on, the fan turning, the girl laughing as she pulls her father down onto the mat."
@@ -317,7 +323,11 @@
      "items": [
       {
        "f": "The fan's hum",
-       "b": "A steady sound fades from notice after a while. It still reaches your ears."
+       "b": "A steady sound fades from notice after a while. It still reaches your ears.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your tongue in your mouth",
@@ -361,7 +371,11 @@
       },
       {
        "f": "The light in the room",
-       "b": "You notice the light when it changes: a power cut, a cloud, or someone switching on a lamp."
+       "b": "You notice the light when it changes: a power cut, a cloud, or someone switching on a lamp.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -467,7 +481,11 @@
       },
       {
        "f": "You count the whistles of the pressure cooker.",
-       "b": "Awake. Your attention is on the cooker."
+       "b": "Awake. Your attention is on the cooker.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You are lying still, breathing slowly, and a soft sound does not wake you.",
@@ -479,7 +497,11 @@
       },
       {
        "f": "You taste lemon juice and make a face.",
-       "b": "Awake. You are aware of the sour."
+       "b": "Awake. You are aware of the sour.",
+       "img": {
+        "src": "media/cards/consciousness-L2-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You run and run but your legs move slowly, as if in thick payasam.",
@@ -724,7 +746,8 @@
      ],
      "think": "The sounds were the same in both rounds. What was different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Busy or Still: do you notice more sounds when you pay attention?\": small bowl with about 20 rajma beans and 20 chana mixed together, two small cups or katoris, phone or clock, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -839,7 +862,8 @@
      "parent": "Numbers usually differ a little. If everyone showed the same, the question still stands: is your four the same as mine? There is no way to check from the outside. That is the point of the test. Only after the child has said what they think, read the card on what it is like to be you.",
      "think": "Your sour is yours. How do other people find out about it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Lemon, Different Sour: does everyone feel the same sour?\": half a lemon, clean steel spoon, glass of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -951,7 +975,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sticker Test: who knows the face in the mirror is their own?\": small skin-safe sticker or a bindi, hand mirror made of plastic or steel, pet, toddler who is visiting, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1022,7 +1047,8 @@
      ],
      "parent": "Most children notice the stop, yet say they had stopped hearing the sound. This is getting used to it, or habituation. The sound kept reaching their ears all along. That is how they could notice it stop. If your child did not notice the stop, that is a real finding too: they were fully busy with the drawing."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a phone showing a soft sound icon, a sheet of paper and a box of crayons for drawing the sound that went away."
   },
   {
    "id": "a2",
@@ -1091,7 +1117,8 @@
      "kid": "Draw them with arrows to what they noticed, or tell your grown-up.",
      "think": "Did the being turn or move when you moved? If it did, it noticed you, in its own way."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch a Noticer: what does another being notice?\": being, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1146,7 +1173,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Things Right Now: a counting-down noticing game\": nothing but you. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1203,7 +1231,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with a half-drawn dream scene of a floating house and a moon, with a box of crayons beside it."
   }
  ],
  "projects": [
@@ -1299,7 +1328,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: five sheets of paper folded and tied with thread into a small book, a pencil and a few crayons beside it, a drawn eye on the cover."
   }
  ],
  "challenges": [
@@ -1372,7 +1402,8 @@
      "art": "A paper ribbon hanging from a door frame, brushing the head of a girl walking out.",
      "caption": "2. Or make a reminder that you feel as you walk past."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a big paper sign with large drawn colours, crayons and sketch pens, a ball of string, a roll of tape and a paper strip or ribbon ready to hang it."
   }
  ],
  "videos": [

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.weather.wind-and-air.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Warm Air Rises - The Spinning Paper Plate",
+    "channel": "George Mehler",
+    "mins": 3,
+    "youtube": "4cOMushj7w8",
+    "why": "To see warm air rise and turn a paper plate, which shows a loop of moving air."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Land and Sea Breezes | Animation",
+    "channel": "EarthPen",
+    "mins": 3,
+    "youtube": "mnVJqcXYKww",
+    "why": "To see how the wind turns round between day and night on a coast, as the land and sea warm and cool."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Southwest Monsoon in India | Formation, Mechanism explained",
+    "channel": "Amit Sengupta",
+    "mins": 7,
+    "youtube": "c8VxTNwfmzM",
+    "why": "To see the south-west and north-east monsoon winds over India and the rain they bring."
+   }
+  }
+ ]
+}

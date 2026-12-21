@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.expanding-when-hot.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Expansion was the first change that people learned to read. It is no longer the only one. A digital clinical thermometer has a small bead at its tip, called a thermistor. The bead lets electricity through more easily as it gets hotter, and a chip turns that into a number. A forehead thermometer catches the infrared rays coming from the skin. A thermocouple is two different metal wires joined at a point, which give a tiny voltage that grows with temperature. Makers also had a pressing reason to change. Mercury is poisonous, and a broken thermometer spills it. Under an agreement called the Minamata Convention, adopted in 2013, the countries that join it agree to end the making and sale of mercury thermometers. India joined in 2018 and has a few extra years to finish."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only. Written on paper and not yet tried by a person. This is the unit most in need of a real trial. No flame, no mains electricity. A grown-up prepares the warm water, no hotter than a comfortable bath. Build: a plain single-wall steel bottle of about 300 to 500 millilitres (not a vacuum flask, which would keep heat out). Fill it to the brim with fridge-cold water. Seal a clear straw into the mouth with modelling clay or stiff atta dough so that no air is trapped and water stands a little way up the straw. A drop of food colour helps. Steel is chosen because a soft plastic bottle changes volume when squeezed and may expand nearly as much as the water. Marks: stand the bottle in a bowl of water with plenty of ice for 10 minutes, add water through the straw with a dropper until the level is about 2 centimetres above the seal, and mark it 'cold'. Move the bottle to a bowl of warm water for 10 minutes and mark 'warm'. The level may dip for a moment first, because the steel expands before the water does. Then mix equal mugs of the ice-cold water (no ice in it) and the warm water in a bucket, 6 mugs of each in a deep, narrow pot so that the bottle is covered to its shoulder, stand the bottle in it for 10 minutes and mark 'mix'. The child guesses first where the mix mark will be. Expected: far below halfway, roughly a tenth to a quarter of the way up from the cold mark. Fairer still: come to the mix once from the warm side and once from the cold side, with fresh mix each time, since the bottle itself shifts the bucket's temperature a little. Both marks should be well below halfway. Total climb from cold to warm should be several centimetres with an ordinary straw. A thinner straw gives more. Risks: a leaking seal (level creeps down), trapped air (level jumps about), a warm bath that cools during the wait. No plastic bottle backup: even a rigid plastic bottle grows enough to hide much of the effect. With no steel bottle, do the Three Bowls instead. What the test cannot tell: the mixing itself assumes water needs the same heat for each degree, which is close to true and not exact. Do not use a glass bottle. Fact check and review 11 Dec 2026: 29 items looked at. 1 checked against web pages (the Minamata Convention and India: adopted 2013, ratified by India in 2018, phase-out date 2020 with an extension to 2025 for India; the text now says so). 3 fine by calculation (water grows 0.16 per cent from 0 to 20 degrees and 0.60 per cent from 20 to 40; equal volume at about 2 and 6 degrees; the climb in the straw). 1 corrected by calculation, the Halfway Test result: from the real density of water (Kell formula), with cold 0 to 2 degrees, warm 35 to 40 and the mix 17 to 21, a mix mark stands at 21 to 25 per cent of the climb if the bottle did not grow, and at about 8 to 20 per cent for a steel bottle (carbon steel 12 and stainless 16 millionths per degree), and it moves about 8 per cent for each 2 degrees of error in the mix. So the writer's 'a fifth to a quarter' became 'a tenth to a quarter', and the claim is that the mark stands far below halfway. The bottle and straw climb is about 7 to 10 centimetres for a 400 millilitre bottle with a 5 to 6 millimetre straw, and 5 to 6 centimetres with a 7 millimetre smoothie straw. The warm bath cools to about 35 degrees when the cold bottle goes in, so the pots must be deep and narrow, hold at least 3 litres, and the mixture needs 6 mugs of each water to cover the bottle. 7 softened in the text (Madras Observatory, Six and the weather offices, the pinch date, the sea-level claim, Wunderlich's museum thermometer, alcohol bursting, the Kashmir lake). A plastic bottle backup was removed because plastic grows enough to hide much of the effect; with no steel bottle the family does the Three Bowls instead. In the Class 3 unit sci.states.expanding-when-hot.L3 the straw thermometer uses a small plastic bottle (200 to 300 millilitres) and a hot bowl of water: a person should check that plastic bottle and the hot-water step again. Not edited here. About 15 items stay listed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Mercury expands by about 0.018 per cent per degree Celsius. Alcohol expands about six times as much as mercury. Mercury and alcohol thermometers with even marks differ by several degrees near the middle of the range.",
+    "Philo of Byzantium's device, about 2,200 years ago. Galileo and Santorio, about 1600 and 1612. Sealed spirit thermometers in Florence about 1654.",
+    "Fahrenheit's 1724 description, 32 and 212. Celsius 1742 with 100 for ice and 0 for boiling. Christin in Lyon, 1743.",
+    "De Luc's 1772 mixing test: mercury near halfway, alcohol too low. Dalton's criticism. De Luc's superheated water and the Royal Society committee of 1777, seven members.",
+    "Mercury freezes at about minus 39 degrees Celsius. Alcohol freezes at about minus 114 and boils at about 78. Dras winter night temperatures below minus 30 degrees Celsius.",
+    "Regnault's comparisons in the 1840s. Kelvin's 1848 scale. Triple point of water fixed at 273.16 kelvin from 1954. Redefinition in force 20 May 2019.",
+    "James Six, 1780. The pinch in clinical thermometers in the mid 1800s. Seebeck 1821. CSIR National Physical Laboratory, New Delhi.",
+    "Madras Observatory founded 1792 and weather readings from about the 1790s. India Meteorological Department 1875. Global surface warming of a little over 1 degree Celsius since the late 1800s.",
+    "Wunderlich 1868: about a million readings, 25,000 patients. Parsonnet and colleagues 2020: about 36.6 degrees. Mackowiak's test of a thermometer of Wunderlich's kind. Gurven and colleagues: Tsimane people, 2002 to 2018.",
+    "Water expands about 9 per cent on freezing. Bismuth, gallium, silicon and antimony expand on freezing. Metal type in Korea by 1377 CE and in Germany from about 1450 CE.",
+    "Antarctic sea water at about minus 2 degrees Celsius. Arthur DeVries and antifreeze proteins, late 1960s.",
+    "Purcell and Pound 1951. The Munich experiment of 2013 and the later dispute.",
+    "HMS Challenger deep-sea temperatures, 1872 to 1876. Poole, Sciortino, Essmann and Stanley 1992. X-ray experiments on cold drops from 2017.",
+    "Tao Te Ching chapter 1. Kena Upanishad part 1, verses 4 to 8. Bridgman's wording in chapter 1 of The Logic of Modern Physics.",
+    "The whole Halfway Test, tried for the first time by a person: the size of the climb (about 5 to 10 centimetres expected) and the place of the mix mark (a tenth to a quarter expected)."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

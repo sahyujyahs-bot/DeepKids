@@ -1,0 +1,1878 @@
+{
+ "unit": "sci.the-very-small.quantum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations",
+   "value": [
+    {
+     "concept": "'Quantum' means a counted amount: light gives its energy in whole packets",
+     "status": "defined",
+     "definition": "A quantum is the smallest amount in which something can change. Light of one colour gives up its energy in whole packets called photons, never in a part of a packet.",
+     "description": "Rice can be counted in grains. You can have 100 grains or 101, and never 100 and a half that is still a whole grain. In 1900 the German physicist Max Planck found that the energy of light behaves the same way. Light of one colour hands over its energy in equal packets. One packet is called a photon. One photon of green light carries about 4 × 10⁻¹⁹ joules. A joule is the energy needed to lift a small apple about one metre. So one photon of green light carries about four ten-millionths of a millionth of a millionth of a joule. The word for one such smallest amount is a quantum. The plural is quanta.",
+     "examples": [
+      "A small torch bulb that sends out 1 watt of green light sends out about 3 million million million photons every second.",
+      "A photon of blue light carries more energy than a photon of red light. A photon of ultraviolet light carries more still, which is why ultraviolet light can burn skin and red light cannot.",
+      "The electrons in an atom, which are tiny light particles found in every atom, can hold only certain amounts of energy. These are called energy levels, like the rungs of a ladder with nothing between the rungs."
+     ],
+     "perspectives": [
+      {
+       "who": "Max Planck, in Berlin in 1900",
+       "explanation": "Planck brought in the packets to make his sums match the glow of hot objects. He called it an act of desperation. For years he hoped the packets were only a trick of the sums and not a fact about light."
+      },
+      {
+       "who": "Albert Einstein, in 1905",
+       "explanation": "Einstein took the packets as real. He said light itself travels as packets, and he used that to explain why light can knock electrons out of metal. The lesson 'Light comes in packets' tells this story."
+      }
+     ],
+     "art": "A beam of green light drawn two ways side by side: as a smooth wave, and as a stream of small equal dots each labelled 'one photon'.",
+     "context": "This card says what the word 'quantum' means, using light as the first example."
+    },
+    {
+     "concept": "The smallest amounts are far too small to notice, which is why the everyday world looks smooth",
+     "status": "defined",
+     "definition": "Planck's constant sets the size of quantum amounts. It is about 6.6 × 10⁻³⁴ joule-seconds, so the amounts only show up for things about the size of atoms.",
+     "description": "From a bus window, a sand dune in the Thar desert looks smooth. Up close, it is grains. The smallest amounts of nature are like the grains, and they are much finer. Their size is set by one number, called Planck's constant. It is about 6.6 × 10⁻³⁴ joule-seconds. Written out, that is a decimal point, then 33 zeros, then 66. When you push a swing, the energy you add is trillions of trillions of quanta at once. You cannot feel a single quantum, just as you cannot feel single grains when you lift a sack of sand. For an atom, one quantum is a big change. That is why quantum rules matter most for atoms and things smaller than atoms.",
+     "examples": [
+      "A photo on a phone looks smooth, and a drop of water on the screen shows the separate dots it is made of.",
+      "A cricket ball can roll at any speed you like, as far as anyone can measure. An electron in an atom can only jump between set energies.",
+      "An atom is about a ten-millionth of a millimetre across. Quantum amounts are plain to see at that size."
+     ],
+     "perspectives": [],
+     "one_view": "The size of Planck's constant is measured and agreed. Since 2019 the kilogram itself is defined from this number.",
+     "art": "A sand dune seen from far away as a smooth curve, with a magnifying circle showing single grains.",
+     "context": "This card explains why nobody noticed quantum amounts until about 1900: they are extremely small."
+    },
+    {
+     "concept": "Light spreads out like a wave and arrives as single packets",
+     "status": "defined",
+     "definition": "When light is sent through two narrow slits, it lands on a screen one photon at a time. The landings build up a striped pattern of the kind waves make.",
+     "description": "Here is what is measured. Send very dim light through two narrow slits towards a screen that records each arrival. The light arrives as single dots, one photon at a time. Nobody can say where the next dot will land. After many thousands of dots, a pattern of bright and dark stripes appears. Stripes like these are what waves make when two sets of ripples cross. So the arrivals are counted, like particles, and the pattern is spread out, like a wave. 'Wave' and 'particle' are words from the everyday world. Light does what it does, and each word fits only part of it. What a photon is between the lamp and the screen, science cannot yet say. The lessons 'Light comes in packets' and 'Particles that behave like waves' go through these tests one by one.",
+     "examples": [
+      "In 1928 in Kolkata, C. V. Raman and K. S. Krishnan found that a little of the light passing through a liquid comes out with a changed colour. Each photon had given a fixed amount of energy to one molecule, which fits light arriving as packets.",
+      "A camera sensor in a dark room shows speckles. Each speckle marks single photons arriving."
+     ],
+     "perspectives": [
+      {
+       "who": "Isaac Newton, in his book 'Opticks' of 1704",
+       "explanation": "Newton pictured light as a stream of tiny particles. Sharp shadows seemed to fit that."
+      },
+      {
+       "who": "Thomas Young, in London in 1801",
+       "explanation": "Young showed light through two slits making stripes, and argued that light is a wave. For the next hundred years, most physicists agreed with him."
+      },
+      {
+       "who": "Niels Bohr, in Copenhagen in 1927",
+       "explanation": "Bohr said the wave picture and the particle picture are both needed, and no single test shows both at once. He called this complementarity. When Denmark honoured him in 1947, he chose the Chinese yin and yang sign for his coat of arms."
+      }
+     ],
+     "art": "Three screens in a row showing 10 dots, 1,000 dots and 100,000 dots, with stripes growing clearer from left to right.",
+     "context": "This card gives a short tour of what is measured when light is tested, and points to the lessons that go deeper."
+    },
+    {
+     "concept": "Matter does the same: electrons, atoms and large molecules also make wave patterns",
+     "status": "defined",
+     "definition": "Particles of matter, sent one at a time through narrow gaps, also build up striped patterns. This has been measured for electrons, atoms and molecules of about 2,000 atoms.",
+     "description": "An electron is a particle of matter. It has mass and electric charge. In 1927, two teams sent beams of electrons at crystals and found the same kind of striped pattern that light makes. One team was Clinton Davisson and Lester Germer in the United States. The other was George Thomson in Scotland. Since then the test has been done with whole atoms and with large molecules. In 2019 a team in Vienna reported stripes from molecules of about 2,000 atoms each. So the wave-like spreading is a rule for matter as well as for light. Nobody has yet found a size at which the rule stops. The lesson 'Particles that behave like waves' covers these tests, and the limits they set on what can be known about a particle.",
+     "examples": [
+      "An electron microscope uses the short waves of fast electrons to show things far smaller than a light microscope can, such as a single virus.",
+      "A cricket ball has a wavelength too. It is so short that no test could ever show it."
+     ],
+     "perspectives": [],
+     "one_view": "That matter makes wave patterns is measured and agreed. What the wave is, is argued in a later card.",
+     "art": "An electron gun, a thin crystal and a screen with rings of dots, beside a large molecule drawn as a cluster of balls making the same rings.",
+     "context": "This card shows that the wave-and-packet behaviour of light is shared by matter, and points to the lesson 'Particles that behave like waves'."
+    },
+    {
+     "concept": "Quantum rules give exact chances, and no certainty about a single event",
+     "status": "defined",
+     "definition": "Quantum theory predicts how often each result will happen in many repeats. It does not predict the result of one single event.",
+     "description": "Hold two pairs of polarising sunglasses, one behind the other, and turn one. The view goes dark and bright. A polarising lens lets through light that vibrates in one direction. Now think of one photon whose vibration is tilted halfway, at 45 degrees to the lens. The theory says that this photon has a 1 in 2 chance of passing. It does not say what this photon will do. Send a million such photons and close to 5 lakh pass, every time. In 1926 the German physicist Max Born showed that the waves of quantum theory give chances of this kind. The chances are exact. The single event is open.",
+     "examples": [
+      "Nobody can say when one uranium nucleus will break up. Yet half of any large sample of uranium-238 has broken up once roughly 450 crore years have passed.",
+      "Banks and phones can use chips that make random numbers from single quantum events, because no pattern has ever been found in them."
+     ],
+     "perspectives": [
+      {
+       "who": "Albert Einstein, in a letter to Max Born in December 1926",
+       "explanation": "Einstein wrote that the theory delivers much, but he was convinced that God does not play dice. He thought the chances hide a deeper layer where every event has a cause."
+      },
+      {
+       "who": "Niels Bohr and most physicists of the 1930s",
+       "explanation": "They held that the chances are the bottom layer. There is nothing more to find out about the single photon before the test."
+      },
+      {
+       "who": "Louis de Broglie in 1927 and David Bohm in 1952",
+       "explanation": "In their picture, each particle has an exact place at all times and is steered by a real wave. The chances come only from our not knowing the starting place. This gives the same predictions as the usual theory."
+      }
+     ],
+     "art": "A photon drawn as a small arrow tilted at 45 degrees reaching a lens with upright bars, with two faint paths marked 'passes: 1 in 2' and 'stopped: 1 in 2'.",
+     "context": "This card says what kind of prediction quantum theory makes, and who was unhappy with that."
+    },
+    {
+     "concept": "Before a measurement, the maths lists several possible results together",
+     "status": "defined",
+     "definition": "A superposition is the description quantum theory gives of a thing before it is measured: a list of possible results, each with a size that sets its chance.",
+     "description": "Take the photon tilted at 45 degrees again. Before it reaches the lens, the theory describes it as a mix: part 'vibrating upright' and part 'vibrating sideways', in equal amounts. Physicists call such a mix a superposition. The mix is not a way of saying 'it is one or the other and we do not know which'. Tests show that the two parts can act together, the way two sets of ripples can add up or cancel. A coin under a cup is heads or tails already. A superposition behaves differently from that. Everyone agrees on this maths and uses it every day. What the list of possibilities is, in the world, is where the agreement ends.",
+     "examples": [
+      "In the two-slit test, the maths describes each photon as a mix of 'through the left slit' and 'through the right slit'. The stripes come from the two parts adding and cancelling.",
+      "In a quantum computer, each working part, called a qubit, is held in a mix of 0 and 1."
+     ],
+     "perspectives": [
+      {
+       "who": "Erwin Schrödinger, in 1935",
+       "explanation": "Schrödinger imagined a cat in a closed box whose fate hangs on one atom. He meant it as a complaint. If the maths says the atom is a mix, then it seems to say the cat is a mix of alive and dead, and he found that absurd. The lesson 'Particles that behave like waves' tells this in full."
+      },
+      {
+       "who": "Physicists who use the theory as a tool, in the tradition of Copenhagen",
+       "explanation": "The list is a way to work out chances. Asking what the photon is 'really doing' before the test goes beyond what the theory is for."
+      }
+     ],
+     "art": "A coin hidden under a steel tumbler labelled 'already heads or tails', beside a photon drawn as two overlapping faint arrows labelled 'a mix that can add and cancel'.",
+     "context": "This card explains the word 'superposition' and how it differs from plain not-knowing."
+    },
+    {
+     "concept": "A measurement gives one result, and nobody agrees on what counts as a measurement",
+     "status": "debated",
+     "definition": "The measurement problem is the unanswered question of how, when and whether a list of possible results becomes the one result that is recorded.",
+     "description": "When the tilted photon meets the lens and a detector, one thing happens. It passes or it does not. The list of two possibilities has become one fact. The rules of the theory do not say at what point this happens, or what kind of thing can make it happen. This gap is called the measurement problem. One point is agreed. In physics, 'observer' means anything that records a result, such as a detector, a photographic film or a grain of dust. It does not mean a mind. No experiment has shown a person's thoughts changing a quantum result. Books and videos that say quantum physics proves that thinking creates reality are not reporting any measurement.",
+     "examples": [
+      "In two-slit tests, a detector placed at the slits removes the stripes even when nobody reads the detector.",
+      "Air molecules bumping into a speck of dust are enough to act as a measurement of where the speck is."
+     ],
+     "perspectives": [
+      {
+       "who": "Niels Bohr and Werner Heisenberg: the Copenhagen view, from 1927",
+       "explanation": "A measurement happens when a small thing meets a large measuring device. The list then gives way to one result. Critics ask where 'small' ends and 'large' begins, since devices are made of atoms."
+      },
+      {
+       "who": "Hugh Everett, in his thesis of 1957: the many-worlds view",
+       "explanation": "The list never becomes one result. Every result happens, each in a separate branch of the world, and each copy of the scientist sees one. Critics say that countless unseen worlds are a high price, and that it is hard to say what chance means if everything happens."
+      },
+      {
+       "who": "Giancarlo Ghirardi, Alberto Rimini and Tullio Weber, in 1986: objective collapse",
+       "explanation": "The list collapses by itself at random, very rarely for one particle and very quickly for a large object. This view changes the theory slightly, so it can be tested. No test has yet seen the change."
+      },
+      {
+       "who": "Carlo Rovelli, in 1996: the relational view",
+       "explanation": "A result is a fact only between the two things that met. There is no view of the whole from outside. Critics ask how separate facts then fit into one shared world."
+      }
+     ],
+     "art": "A photon meeting a detector, with four thought bubbles above showing four different cartoons of what happened, each labelled with a name.",
+     "context": "This card says where the science runs out: what a 'measurement' is. It also deals with the myth that minds make the results."
+    },
+    {
+     "concept": "Entanglement: two particles made together can share one description",
+     "status": "defined",
+     "definition": "Two particles are entangled when quantum theory gives one joint description for the pair, and no complete description of either particle alone.",
+     "description": "Shine a laser into a certain kind of crystal. Now and then, one photon splits into two photons of lower energy. The two fly apart. Test either photon with a polarising lens, and the result is random: pass or stop, 1 in 2. Now test both, with the two lenses turned the same way. The two results are the same every time. Turn both lenses to any other shared angle, and they still match. The theory describes the pair with one joint statement: 'these two will give the same answer'. It holds no statement about what either photon will do alone. Erwin Schrödinger named this link entanglement in 1935. He called it the feature of quantum theory that most sets it apart from older physics.",
+     "examples": [
+      "Entangled pairs have been made from photons, electrons, atoms and tiny vibrating drums made of many atoms.",
+      "In 1950, Chien-Shiung Wu and Irving Shaknov at Columbia University measured pairs of high-energy photons flying apart and found their vibrations linked as the theory said. It was one of the first measurements of such a link."
+     ],
+     "perspectives": [],
+     "one_view": "That entangled pairs give linked results is measured and agreed. What the link is comes in the next cards, where the views differ.",
+     "art": "A laser beam entering a small crystal, two photons leaving in a V shape, and a lens with a detector on each side showing matching ticks.",
+     "context": "This card says what entanglement is and how an entangled pair is made."
+    },
+    {
+     "concept": "Einstein's doubt: the answers must have been fixed at the start, like a pair of chappals",
+     "status": "defined",
+     "definition": "A hidden-answer explanation says each particle carries its results with it from the moment the pair is made, so nothing needs to pass between them later.",
+     "description": "Put one chappal of a pair in a box in Kochi and the other in a box in Guwahati. Open the Kochi box and see a left chappal. At once you know the other is a right one. Nothing strange passed between the cities. The answer was fixed when the boxes were packed. In 1935, Albert Einstein, Boris Podolsky and Nathan Rosen argued that entangled particles must be like this. Each must carry hidden answers that the theory leaves out. Otherwise, a test on one photon would seem to affect the other at once, across any distance. Einstein later called that 'spooky action at a distance' and would not accept it. Niels Bohr replied that the pair must be treated as one whole until measured. For almost 30 years nobody knew how to test who was right.",
+     "examples": [
+      "A sealed envelope pair, one holding a red card and one a blue card, is a hidden-answer system. Opening one tells you the other.",
+      "Twins who agree before an exam how they will answer every question are a hidden-answer system too."
+     ],
+     "perspectives": [
+      {
+       "who": "Albert Einstein, with Podolsky and Rosen, in the Physical Review in 1935",
+       "explanation": "The theory is correct as far as it goes, and it is incomplete. A full theory would give each particle its own definite properties, and nothing would act faster than light."
+      },
+      {
+       "who": "Niels Bohr, replying in the same journal in 1935",
+       "explanation": "It makes no sense to speak of a property of one photon apart from the whole set-up that measures the pair. The theory is complete."
+      }
+     ],
+     "art": "Two boxes on a map of India, one in Kochi holding a left chappal and one in Guwahati holding a right chappal, with a packing table between them.",
+     "context": "This card gives the everyday explanation of linked results that Einstein expected to be true."
+    },
+    {
+     "concept": "Bell's test: fixed answers can win a certain game only 3 times in 4",
+     "status": "defined",
+     "definition": "Bell's theorem shows that if each particle carries fixed answers and nothing passes between them, the match between results cannot go above a set limit. Quantum theory predicts results above that limit.",
+     "description": "In 1964 John Bell, a physicist from Belfast working at CERN in Geneva, found a way to test Einstein's idea. His idea can be played as a game. Two players sit in separate rooms. A referee tosses a coin for each and shows each player only their own coin. Each player says 'red' or 'blue'. If both coins showed heads, the team wins when the answers differ. In the other three cases, the team wins when the answers are the same. The players may plan anything beforehand. Try every plan on paper. No plan wins more than 3 of the 4 coin pairs. Yet if each player decides by testing one photon of an entangled pair, the theory says the team wins about 85 times out of 100. Hidden answers cannot do that.",
+     "examples": [
+      "The plan 'both always say red' wins three cases and loses when both coins show heads.",
+      "The 85 out of 100 comes from the players setting their lenses at chosen angles, 22.5 degrees apart."
+     ],
+     "perspectives": [],
+     "one_view": "Bell's result is a piece of mathematics that can be checked by listing the plans, so there is one view of it. What it means for the world is in the cards that follow.",
+     "art": "Two children in separate rooms, each shown one coin and holding a red card or a blue card, with a scoreboard reading 'best plan: 3 in 4' and 'entangled photons: about 85 in 100'.",
+     "context": "This card explains the test that turned Einstein's doubt into something that can be measured."
+    },
+    {
+     "concept": "The experiments were done, and nature scored above the limit",
+     "status": "defined",
+     "definition": "Since 1972, experiments on entangled pairs have given results above Bell's limit, in agreement with quantum theory and against fixed local answers.",
+     "description": "In 1972, John Clauser and Stuart Freedman in California ran the first test, with pairs of photons from calcium atoms. Their results were above the limit. Doubters pointed to gaps. Perhaps the two sides could pass a hidden signal. In 1982 in France, Alain Aspect's team changed the lens settings while the photons were in flight, so no signal slower than light could help. In 1998 Anton Zeilinger's team in Austria chose the settings at random and far apart. In 2015 three teams closed the main gaps together. One, in Delft in the Netherlands, used electrons in two diamonds 1.3 kilometres apart. Each time, nature scored above the limit. Clauser, Aspect and Zeilinger shared the Nobel Prize in Physics in 2022.",
+     "examples": [
+      "In 2017 the Chinese satellite Micius sent entangled photons to two ground stations about 1,200 kilometres apart, and the link held.",
+      "In some later tests, the settings were chosen using the light of far-off stars, so that nothing on Earth could have fixed them in advance.",
+      "At the Raman Research Institute in Bengaluru, Urbasi Sinha's laboratory works with entangled photons."
+     ],
+     "perspectives": [
+      {
+       "who": "Almost all physicists today",
+       "explanation": "The tests rule out the simple picture in which each particle carries fixed answers and is affected only by things nearby."
+      },
+      {
+       "who": "Gerard 't Hooft and Sabine Hossenfelder: superdeterminism, a small minority",
+       "explanation": "Bell's proof assumes the experimenters' choices of setting are free of the particles' hidden answers. If everything, including those choices, was linked from the start of the universe, fixed answers could survive. Most physicists reply that this would undercut every experiment in science."
+      }
+     ],
+     "art": "A timeline with four markers, 1972, 1982, 1998 and 2015, each with a small lab sketch, ending in a medal marked 2022.",
+     "context": "This card tells what happened when Bell's test was run, and who did the work."
+    },
+    {
+     "concept": "Entanglement links results, and it cannot carry a message",
+     "status": "defined",
+     "definition": "Each side of an entangled pair sees only random results. The link shows up only when the two lists are compared, and comparing needs an ordinary signal that travels no faster than light.",
+     "description": "Suppose Fathima in Kozhikode and Tenzin in Gangtok share many entangled pairs. Fathima tests hers. She gets pass, stop, stop, pass, with no pattern. She cannot choose which results come out, so she cannot spell a word with them. Tenzin's list looks just as random. Nothing in Tenzin's list alone shows what Fathima did, or even whether she has tested her photons yet. The match appears only when the two lists are put side by side. For that, one of them must send their list by phone, post or radio. Those travel at the speed of light or slower. So entanglement does not break the rule that no message outruns light. This is a proved result of the theory, and tests agree with it.",
+     "examples": [
+      "Two people who each open one envelope of a matched pair learn what is in the other envelope, and neither has sent the other anything.",
+      "Quantum teleportation, first done in 1997, moves the exact state of one photon onto another far away. It needs an ordinary message as well, so it also keeps to the speed of light."
+     ],
+     "perspectives": [],
+     "one_view": "That entanglement sends no usable signal is proved within the theory and agreed by every interpretation.",
+     "art": "Two notebooks far apart, each with a random column of ticks and crosses, and a phone line between them along which one list is being read out.",
+     "context": "This card deals with the common belief that entangled particles could be used to send messages faster than light."
+    },
+    {
+     "concept": "What the link is: four pictures, and no experiment yet chooses between them",
+     "status": "debated",
+     "definition": "Interpretations of quantum theory are different accounts of what the same tested mathematics says about the world. The main ones give the same predictions.",
+     "description": "The Bell tests ruled out one picture: separate particles with fixed answers and no link. They did not say which picture is right. In the Copenhagen view, the pair has no separate properties until a test, and asking what joins them is not a question physics answers. In the pilot-wave view, a real wave joins the pair and acts across any distance at once, though in a way that carries no message. In the many-worlds view, nothing acts at a distance. Each tester splits into copies, and copies meet only matching copies. In the relational view, a result exists only for whoever met the particle. All four give the same numbers in every experiment done so far. Physicists do not agree, and polls of them at conferences show no majority.",
+     "examples": [
+      "A physicist who holds the many-worlds view and one who holds the pilot-wave view will design the same quantum computer and predict the same output.",
+      "Objective-collapse theories are the exception. They predict tiny differences, and experiments with very cold, very still objects are looking for them."
+     ],
+     "perspectives": [
+      {
+       "who": "John Bell himself",
+       "explanation": "Bell liked the pilot-wave picture because it says plainly what exists. He also said that its instant link between far-apart things was the price, and that everyone should look hard at that price."
+      },
+      {
+       "who": "N. David Mermin, who in 1989 summed up a common attitude as 'shut up and calculate'",
+       "explanation": "Many working physicists use the theory without choosing a picture, since the choice changes no prediction. Others answer that understanding what a theory says is part of physics."
+      }
+     ],
+     "art": "One table of experimental results in the centre, with four arrows leading to four different small drawings of the world, each labelled with a view.",
+     "context": "This card lays out the main views of what entanglement and quantum theory mean. The lesson 'Particles that behave like waves' treats each view in more depth."
+    },
+    {
+     "concept": "Why a cricket ball shows none of this: quantum links leak away",
+     "status": "defined",
+     "definition": "Decoherence is the loss of a small thing's quantum behaviour as it becomes linked with the countless particles around it.",
+     "description": "If atoms follow quantum rules, and a cricket ball is made of atoms, why does a ball never show stripes or mixes? A large part of the answer is called decoherence. A single photon in a dark, empty tube meets nothing, so its mix stays whole. A ball is hit every second by huge numbers of air molecules and photons. Each hit links the ball with one more particle. Very quickly the ball's quantum behaviour is shared out among so many particles that no test can gather it back. What is left looks like the ordinary world. This is why quantum labs work in the cold and the dark. Many quantum computers are kept at a small fraction of a degree above the lowest possible temperature.",
+     "examples": [
+      "A whisper in a silent room can be followed. The same whisper in a crowded bus stand in Madurai is still there, and it is lost in the noise.",
+      "The largest objects shown in a mix of two states so far are tiny crystals and drums, far smaller than a grain of sand."
+     ],
+     "perspectives": [
+      {
+       "who": "H. Dieter Zeh in 1970 and Wojciech Zurek in the 1980s",
+       "explanation": "They worked out how the surroundings wash out quantum behaviour. Many physicists see this as most of the answer to why the big world looks ordinary."
+      },
+      {
+       "who": "Critics such as Roger Penrose",
+       "explanation": "Decoherence explains why we cannot detect the mix. It does not explain why one result happens and not another. Penrose suggests gravity plays a part, which is not yet tested."
+      }
+     ],
+     "art": "A single photon in an empty tube with a neat wave around it, beside a cricket ball surrounded by a swarm of tiny dots bouncing off it.",
+     "context": "This card explains why big things do not seem to follow quantum rules."
+    },
+    {
+     "concept": "Quantum rules at work: lasers, phone chips, hospital scanners and secret keys",
+     "status": "defined",
+     "definition": "Many everyday machines work only because of quantum rules, and newer machines use superposition and entanglement directly.",
+     "description": "Quantum theory is not only a puzzle. It is the most used theory in engineering. The chip in a phone works because engineers know the energy levels of electrons in silicon. A laser works because photons tend to join others of exactly the same kind. A hospital MRI scanner reads a quantum property, called spin, of the hydrogen nuclei in the body's water. Atomic clocks keep time by counting the very regular waves that caesium atoms give off, and India's official time is kept this way at the National Physical Laboratory in New Delhi. Newer tools use entanglement itself. Two people who share entangled photons can make a secret key, and anyone listening in disturbs the link and is found out. In 2023 India began a National Quantum Mission, with about ₹6,000 crore, to build such tools.",
+     "examples": [
+      "An LED bulb gives light when electrons drop from a higher energy level to a lower one and each gives out one photon.",
+      "Test links that share secret keys with single photons have been built in several countries.",
+      "A quantum computer is a machine that calculates with qubits held in superposition and entangled with each other. Present machines are small and make many errors."
+     ],
+     "perspectives": [],
+     "one_view": "That these machines rely on quantum rules is plain engineering fact. How useful quantum computers will become is argued, and that argument is listed under the debates.",
+     "art": "A phone, an LED bulb, an MRI scanner and a wall clock, each joined by a line to the words 'energy levels'.",
+     "context": "This card shows where quantum rules are used in machines that families meet."
+    },
+    {
+     "concept": "Living beings and quantum rules: some findings, and some claims still argued",
+     "status": "idea",
+     "definition": "Quantum biology asks whether living beings make use of quantum effects such as tunnelling and linked electron pairs. A few cases are well supported and others are still hypotheses.",
+     "description": "Every living cell runs on chemistry, and chemistry is quantum rules at work. A harder question is whether living beings use the stranger effects. One case has good support. Inside cells, proteins called enzymes speed up reactions. In some of them, a hydrogen nucleus crosses a barrier by tunnelling. That means passing through where the older physics says there is too little energy. A second case is still a hypothesis. Many migrating birds sense the Earth's magnetic field. Tests on European robins suggest that light entering their eyes makes pairs of electrons in a protein called cryptochrome. The Earth's field would then shift how these pairs behave. This would give the birds a compass. Researchers have not yet shown the full chain inside a living bird.",
+     "examples": [
+      "Robins kept under weak radio noise lose their sense of direction in tests, which fits the electron-pair idea.",
+      "In 2007, a team reported wave-like sharing of energy in the light-catching proteins of bacteria. Later teams found the effect too brief to matter much, and the question is open."
+     ],
+     "perspectives": [
+      {
+       "who": "Klaus Schulten in 1978, and later Thorsten Ritz, Peter Hore and Henrik Mouritsen",
+       "explanation": "They proposed and tested the electron-pair compass. They find the evidence strong and still incomplete."
+      },
+      {
+       "who": "Cautious physicists and chemists",
+       "explanation": "A living cell is warm and wet, so quantum links should leak away in far less than a millionth of a second. They ask for proof that the links last long enough to do a job."
+      }
+     ],
+     "art": "A robin with a small compass needle drawn beside their eye, and a zoom-in to a protein holding two linked electrons.",
+     "context": "This card asks whether living beings use quantum effects, and separates what is supported from what is guessed."
+    },
+    {
+     "concept": "Antimatter came out of joining quantum theory with Einstein's rules for fast motion",
+     "status": "defined",
+     "definition": "Antimatter is matter made of particles that have the same mass as ordinary particles and the opposite electric charge. Quantum theory predicted it before it was seen.",
+     "description": "Quantum theory made one more prediction before anyone saw it. In 1928 the English physicist Paul Dirac wrote an equation for the electron. It obeyed quantum theory and also Einstein's rules for things moving close to the speed of light. The equation had an extra solution nobody had asked for. It described a particle with the electron's mass and the opposite charge. In 1932, Carl Anderson in California photographed the track of exactly such a particle. It was named the positron. Every kind of particle has such a twin, though a few, such as the photon, are their own twin. When a particle meets its twin, both turn into light or other particles. Your body gives off a few thousand positrons each day from the potassium in your food. The lesson on antimatter tells how hospitals use positrons, and why the universe holds so little antimatter.",
+     "examples": [
+      "A PET scanner in a hospital maps where positrons meet electrons inside the body.",
+      "At CERN, physicists make whole atoms of antihydrogen and hold them in magnetic traps."
+     ],
+     "perspectives": [],
+     "one_view": "The existence of antimatter is measured and agreed. The open question, why there is so little of it, belongs to the lesson on antimatter.",
+     "art": "An equation on a blackboard with two arrows leading from it, one to an electron marked with a minus sign and one to a positron marked with a plus sign.",
+     "context": "This card gives a short pointer to antimatter, which quantum theory predicted."
+    },
+    {
+     "concept": "String theory: an untested idea that every particle is a tiny vibrating string",
+     "status": "idea",
+     "definition": "String theory is a mathematical proposal that the basic things of nature are tiny strings whose different vibrations appear as different particles. It has no experimental test so far.",
+     "description": "The last card showed quantum theory joined with Einstein's rules for fast motion. Nature has four basic forces: gravity, the electromagnetic force, and the strong and weak forces inside atoms. Quantum theory describes three of them very well. It has not been joined with the fourth, gravity. One attempt is string theory. It proposes that an electron or a photon is a tiny loop or thread. Different ways of vibrating would show up as different particles, as one veena string gives different notes. The strings would be about 10⁻³⁵ metres long. That is a metre divided by ten 35 times, far smaller than any machine can probe. The maths works only if space has more directions than the three we move in. After more than 50 years of work, the theory has made no prediction that an experiment has checked. So string theory is an idea, and not established science. The lesson on unfinished theories gives the case for and against.",
+     "examples": [
+      "Ashoke Sen, who was born in Kolkata, is one of the leading thinkers in string theory.",
+      "Other attempts to join gravity with quantum theory exist, such as loop quantum gravity, and none has a test yet."
+     ],
+     "perspectives": [
+      {
+       "who": "String theorists such as Edward Witten and Ashoke Sen",
+       "explanation": "The theory includes gravity without being forced to, and its mathematics has solved problems in other parts of physics. They see it as the most promising lead."
+      },
+      {
+       "who": "Critics such as Peter Woit and Lee Smolin, in books of 2006",
+       "explanation": "A theory that predicts nothing we can check is not yet physics. They argue too many people work on one untested idea."
+      }
+     ],
+     "art": "A veena string shown vibrating in three different shapes, each shape labelled with a different particle name and a large question mark.",
+     "context": "This card says what string theory proposes and that it is unproven, and points to the lesson on unfinished theories."
+    },
+    {
+     "concept": "What quantum physics does not show: that minds make the world, or that old texts predicted it",
+     "status": "debated",
+     "definition": "Standard quantum physics makes no claim about consciousness. Parallels between quantum ideas and older philosophies are comparisons made by readers, and they are not evidence for either.",
+     "description": "Quantum words are often borrowed to sell things: quantum healing, quantum water, thoughts that shape reality. None of these rests on an experiment. A second claim is that the Upanishads, Buddhist texts or Jain texts predicted quantum physics. They did not. Their authors asked different questions and used no measurements of atoms. What is true is that some physicists found these texts helpful company. Erwin Schrödinger read the Upanishads closely and wrote about them. The Indian physicist D. S. Kothari compared Bohr's complementarity with the Jain teaching of syadvada. Syadvada says a thing can be described as 'in a way it is', 'in a way it is not' and 'in a way it cannot be said'. A parallel can help a person think. It proves nothing about nature.",
+     "examples": [
+      "A bottle sold as 'quantum energy water' holds ordinary water. No measurement separates it from tap water.",
+      "Jain thinkers also taught anekantavada, many-sidedness: a thing can be seen from more than one side."
+     ],
+     "perspectives": [
+      {
+       "who": "Eugene Wigner, in an essay of 1961",
+       "explanation": "Wigner suggested that the list of possibilities becomes one result when it reaches a conscious mind. He later moved away from the idea, and very few physicists hold it today."
+      },
+      {
+       "who": "Standard physics, as taught in universities",
+       "explanation": "Detectors, dust and air molecules all count as observers. The theory works the same with no person present."
+      },
+      {
+       "who": "D. S. Kothari, in an essay for Niels Bohr's centenary in 1985",
+       "explanation": "The Jain thinkers and Bohr both held that some truths need more than one description that cannot be used together. Kothari presented this as a likeness in ways of thinking, across very different questions."
+      },
+      {
+       "who": "Historians of science",
+       "explanation": "Reading modern physics back into old texts is unfair to both. The texts deserve to be read for what their authors were asking."
+      }
+     ],
+     "art": "A shop shelf with a bottle labelled 'quantum water' and a plain glass of tap water beside it, with identical test readings shown under both.",
+     "context": "This card separates quantum physics from claims about minds, healing and ancient predictions, and gives the honest version of the parallels."
+    },
+    {
+     "concept": "The best-tested theory in science, and nobody agrees on what it says the world is",
+     "status": "idea",
+     "definition": "Quantum theory predicts the results of experiments with great accuracy. It gives no agreed account of what exists between measurements.",
+     "description": "Quantum theory has never failed a test. One of its predictions, about how strongly an electron acts as a tiny magnet, matches the measurement to better than one part in a billion. That is like measuring the distance from Kanyakumari to Srinagar and being right to within the width of a few hairs. Yet the words at the centre of the theory have no settled meaning. What is a particle? What is the wave? What is a measurement? Why does this mathematics fit nature at all? Nobody knows. In 1964 the American physicist Richard Feynman told a lecture hall that he could safely say nobody understands quantum mechanics. He was one of the people who knew the theory best. What do you think the stripes and the linked pairs are telling us?",
+     "examples": [
+      "Engineers design chips with the theory every day without deciding what an electron is between measurements.",
+      "The question 'what is the wave?' has been open since 1926."
+     ],
+     "perspectives": [
+      {
+       "who": "Physicists who work on the foundations, such as John Bell and Carlo Rovelli",
+       "explanation": "A theory this successful is telling us something true about the world, and working out what is a proper job for physics."
+      },
+      {
+       "who": "Physicists who follow Niels Bohr",
+       "explanation": "Physics is about what we can say about nature from experiments. The theory already does that fully, so nothing is missing."
+      }
+     ],
+     "art": "A ruler stretching the length of India with a tiny mark at the end labelled 'the error', and beside it three boxes labelled 'particle?', 'wave?' and 'measurement?' each holding a question mark.",
+     "context": "This card says plainly how well the theory works and how much about it is still not understood."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "outcomes",
+   "value": [
+    "You will be able to say what 'quantum' means: energy and some other amounts come in whole counted packets, and say why we never notice the packets.",
+    "You will be able to describe what is actually measured when light is tested: single arrivals that build up a wave-like pattern.",
+    "You will be able to explain that quantum rules give exact chances for many events and no certainty about one event.",
+    "You will be able to say what entanglement is: two particles whose results are linked, though each result alone is random.",
+    "You will be able to use the three-in-four game to explain what John Bell's test checks, and what the experiments found.",
+    "You will be able to explain why entanglement cannot carry a message.",
+    "You will be able to name four views of what quantum theory means, and say that experiments have not chosen between them.",
+    "You will be able to tell apart what quantum physics shows from claims that it proves thoughts create the world."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Quantum",
+     "meaning": "A smallest counted amount. Something is quantum when it can change only in whole packets and never in a part of a packet.",
+     "example": "Rice is counted in grains. You can have 100 grains or 101, and never 100 and a half grains.",
+     "art": "A heap of rice with each grain numbered, and a hand picking up exactly three grains."
+    },
+    {
+     "term": "Photon",
+     "meaning": "One packet of light. Light of one colour hands over its energy in whole photons.",
+     "example": "A camera in a very dark room records single speckles, and each speckle is one photon arriving.",
+     "art": "A torch beam drawn as a stream of small equal dots, each dot labelled one photon."
+    },
+    {
+     "term": "Joule",
+     "meaning": "A unit of energy. One joule is about the energy needed to lift a small apple one metre.",
+     "example": "A photon of green light carries about 4 × 10⁻¹⁹ joules, which is four ten-millionths of a millionth of a millionth of a joule.",
+     "art": "A hand lifting a small apple one metre above a table, with the word 1 joule."
+    },
+    {
+     "term": "Planck's constant",
+     "meaning": "The number that sets the size of the smallest quantum amounts. It is about 6.6 × 10⁻³⁴ joule-seconds, which is very tiny.",
+     "example": "It is so small that a playground swing seems to take any energy at all, with no jumps that you can feel.",
+     "art": "A very tiny step drawn beside a giant staircase, with the number written small."
+    },
+    {
+     "term": "Electron",
+     "meaning": "A very small particle of matter with mass and a negative electric charge. Electrons live around the centre of every atom.",
+     "example": "In an electron microscope, fast electrons show a single virus.",
+     "art": "An atom with a small dot orbiting a larger centre, labelled electron."
+    },
+    {
+     "term": "Wavelength",
+     "meaning": "The distance from one crest of a wave to the next crest.",
+     "example": "Ripples in a steel plate of water can have a wavelength of about one centimetre.",
+     "art": "A wave drawn on a line with two crests and a ruler marking the gap between them."
+    },
+    {
+     "term": "Polarising lens",
+     "meaning": "A lens that lets through light vibrating in one direction only. Some sunglasses are polarising.",
+     "example": "Hold two polarising sunglasses one behind the other and turn one. The view goes bright, then dark.",
+     "art": "Two pairs of sunglasses overlapping, one turned a quarter turn, with a dark patch where they cross."
+    },
+    {
+     "term": "Chance (probability)",
+     "meaning": "A number that says how often something happens when you try it many times. A chance of 1 in 2 means about half of the tries.",
+     "example": "A fair coin has a chance of 1 in 2 of landing heads, yet nobody can say how one toss will land.",
+     "art": "A coin in mid-air with the words 1 in 2 beside it."
+    },
+    {
+     "term": "Superposition",
+     "meaning": "The maths of a thing before it is measured: a list of possible results, each with a size that sets its chance.",
+     "example": "A photon tilted halfway to a lens is described as part upright and part sideways, in equal amounts.",
+     "art": "A photon drawn as two faint overlapping arrows, one upright and one sideways."
+    },
+    {
+     "term": "Measurement",
+     "meaning": "Any meeting between a small thing and something that records a result, such as a detector.",
+     "example": "A photon meets a detector, and the detector clicks or does not click.",
+     "art": "A photon arrow reaching a box with a light that is on or off."
+    },
+    {
+     "term": "Observer (in physics)",
+     "meaning": "Anything that records a result, such as a detector, a film or a speck of dust. It does not have to be a person.",
+     "example": "Air molecules bumping into a speck of dust record where the speck is, with nobody watching.",
+     "art": "A speck of dust surrounded by tiny air dots, and a small sign saying no person needed."
+    },
+    {
+     "term": "Detector",
+     "meaning": "A device that gives a signal when a particle or a photon arrives.",
+     "example": "A phone camera sensor is a grid of tiny detectors, one for each dot of the picture.",
+     "art": "A grid of small squares, one of them lit up by an arriving photon."
+    },
+    {
+     "term": "Entanglement",
+     "meaning": "A link between two particles made together. The pair has one joint description, and neither particle has a complete description alone.",
+     "example": "Two photons made in a crystal each give a random result, but the two lists of results match when laid side by side.",
+     "art": "Two photons flying apart from a crystal with a dotted line joining them."
+    },
+    {
+     "term": "Hidden answers (hidden variables)",
+     "meaning": "The idea that each particle carries its results with it from the start, so nothing needs to pass between the pair.",
+     "example": "A pair of chappals, one packed in a box in Kochi and one in Guwahati. Opening one box tells you the other is its partner.",
+     "art": "Two closed boxes on a map, each with a chappal inside."
+    },
+    {
+     "term": "Bell's test",
+     "meaning": "A test, found by John Bell in 1964, that can tell whether hidden answers could explain a pair's matching results.",
+     "example": "The three-in-four game is a paper version of it.",
+     "art": "Two players in separate rooms with a scoreboard reading 3 in 4."
+    },
+    {
+     "term": "Interpretation",
+     "meaning": "One account of what the tested maths says the world is like. Several interpretations give the same predictions.",
+     "example": "Two people can read the same map and tell a different story of the journey, with the same roads.",
+     "art": "One table of numbers with four arrows to four small drawings."
+    },
+    {
+     "term": "Copenhagen view",
+     "meaning": "The view that a pair has no separate properties until a test, and that asking what lies between tests is not a question physics answers.",
+     "example": "Niels Bohr and Werner Heisenberg held it from 1927.",
+     "art": "A portrait-style drawing of two people at a blackboard in Copenhagen."
+    },
+    {
+     "term": "Many-worlds view",
+     "meaning": "The view that every result happens, each in its own branch of the world, and each copy of the scientist sees one.",
+     "example": "A coin toss in which one branch sees heads and another sees tails.",
+     "art": "A path that splits into two paths, each with a small figure at the end."
+    },
+    {
+     "term": "Pilot wave",
+     "meaning": "The view that each particle has an exact place at all times and is steered by a real wave.",
+     "example": "A cork on a river is carried by the water, and the wave plays a similar part.",
+     "art": "A small dot riding a wave drawn across the page."
+    },
+    {
+     "term": "Decoherence",
+     "meaning": "The loss of a small thing's quantum behaviour as it becomes linked with countless particles around it.",
+     "example": "A whisper is easy to follow in a silent room and is lost in the noise of a bus stand.",
+     "art": "A single photon in a calm tube beside a cricket ball hit by a swarm of tiny dots."
+    },
+    {
+     "term": "Qubit",
+     "meaning": "The working part of a quantum computer, held in a mix of 0 and 1.",
+     "example": "An ordinary computer bit is a switch that is 0 or 1, and a qubit can be in a mix of both.",
+     "art": "A switch drawn as 0 or 1, beside a qubit drawn as a blend of both."
+    },
+    {
+     "term": "Quantum computer",
+     "meaning": "A machine that calculates with qubits held in superposition and entangled with each other.",
+     "example": "Present machines are small and make many errors, and how useful they will become is argued.",
+     "art": "A cold metal cylinder hung with tubes, with a small chip at the bottom."
+    },
+    {
+     "term": "Laser",
+     "meaning": "A device that gives a beam of light in which all the photons are of exactly the same kind.",
+     "example": "A supermarket barcode reader uses a laser, and so does the fibre that brings internet to a home.",
+     "art": "A narrow beam of identical dots leaving a small device."
+    },
+    {
+     "term": "Atomic clock",
+     "meaning": "A clock that counts the very regular waves given off by atoms such as caesium, and keeps time more exactly than any other clock.",
+     "example": "India's official time is kept this way at the National Physical Laboratory in New Delhi.",
+     "art": "A wall clock beside a drawing of an atom with a small wave coming out."
+    },
+    {
+     "term": "Enzyme",
+     "meaning": "A protein inside a living cell that speeds up one chemical reaction.",
+     "example": "An enzyme in your spit starts to break down the starch in a piece of roti.",
+     "art": "A large folded protein with a small molecule fitting into a groove."
+    },
+    {
+     "term": "Tunnelling",
+     "meaning": "The passing of a particle through a barrier where the older physics says it has too little energy.",
+     "example": "In some enzymes, a hydrogen nucleus crosses a barrier by tunnelling.",
+     "art": "A ball reaching a hill and a faint copy of it appearing on the far side."
+    },
+    {
+     "term": "Cryptochrome",
+     "meaning": "A protein in the eyes of some birds that may help them sense the Earth's magnetic field.",
+     "example": "European robins are tested for it, and the full chain is still being worked out.",
+     "art": "A robin with a small compass needle drawn near their eye."
+    },
+    {
+     "term": "Antimatter",
+     "meaning": "Matter made of particles with the same mass as ordinary particles and the opposite electric charge.",
+     "example": "A positron is the antimatter twin of an electron, and a hospital PET scanner uses it.",
+     "art": "An electron marked minus beside its twin marked plus, drawn as a mirror pair."
+    },
+    {
+     "term": "Positron",
+     "meaning": "The antimatter twin of the electron. It has the electron's mass and a positive charge.",
+     "example": "Your body gives off a few thousand positrons each day from the potassium in food.",
+     "art": "A small dot marked plus leaving a banana-shaped drawing of potassium."
+    },
+    {
+     "term": "String theory",
+     "meaning": "An untested idea that every particle is a tiny vibrating string.",
+     "example": "As one veena string gives different notes, different vibrations of a string would appear as different particles.",
+     "art": "A veena string vibrating in three shapes, each with a particle name."
+    },
+    {
+     "term": "Complementarity",
+     "meaning": "Niels Bohr's idea that the wave picture and the particle picture are both needed, and that no one test shows both at once.",
+     "example": "He chose the yin and yang sign for his coat of arms in 1947.",
+     "art": "A circle with two curved halves, one drawn as ripples and one drawn as dots."
+    },
+    {
+     "term": "Energy",
+     "meaning": "A word we use for the amount that decides what can change, such as how fast something moves or how bright it glows. Science has no final definition of energy, only working ones, and you can ask what it really is.",
+     "example": "A photon of green light carries a fixed amount of energy that we can count in joules.",
+     "art": "A torch bulb with small dots leaving it and a joule scale beside it."
+    },
+    {
+     "term": "Matter",
+     "meaning": "A word we use for the stuff that has mass and takes up space, made of particles such as electrons. Science has no single final definition of matter, and you can ask where matter ends and light begins.",
+     "example": "An electron is matter, and a photon is light, and both build striped patterns.",
+     "art": "A heap of sand beside a beam of light, with a question mark between them."
+    },
+    {
+     "term": "Friction",
+     "meaning": "The rubbing between two things that touch, which holds a still thing in place or slows a sliding thing.",
+     "example": "A cloth on a ramp stops an eraser from sliding down.",
+     "art": "An eraser resting on a cloth-covered ramp."
+    },
+    {
+     "term": "Molecule",
+     "meaning": "Two or more atoms joined together, such as a water molecule with two hydrogen atoms and one oxygen atom.",
+     "example": "A drop of water holds crores of crores of water molecules.",
+     "art": "Three balls joined in a V shape, one large and two small."
+    },
+    {
+     "term": "Reflection",
+     "meaning": "Light bouncing back from a surface, or the picture you see when it does.",
+     "example": "You see your face in a still bowl of water because of reflection.",
+     "art": "A face looking into a steel bowl of water."
+    },
+    {
+     "term": "Spin",
+     "meaning": "A quantum property of a particle, a little like a tiny magnet that can point one of two ways. It is not a ball spinning.",
+     "example": "An MRI scanner reads the spin of the hydrogen nuclei in the water of the body.",
+     "art": "A tiny arrow in a small circle, with a second arrow pointing the other way."
+    },
+    {
+     "term": "Superdeterminism",
+     "meaning": "A small-minority idea that the experimenters' choices and the particles' hidden answers were linked from the start of the universe.",
+     "example": "If it were true, a photon and the far star used to pick a lens setting would have been linked long ago.",
+     "art": "A far star and a lab lens joined by a thin line."
+    },
+    {
+     "term": "Quantum teleportation",
+     "meaning": "Moving the exact state of one photon onto another far away. No matter travels, and an ordinary message must be sent as well.",
+     "example": "First done in 1997. It cannot send anything faster than light.",
+     "art": "Two photons far apart, with a phone line between them."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "agreed",
+   "value": [
+    {
+     "text": "The second is defined using the energy levels of caesium atoms.",
+     "evidence": "A caesium atom switching between two of its energy levels gives off waves that repeat exactly 9,192,631,770 times in one second. Clocks built on this would drift by less than a second in crores of years, and satellite navigation depends on them."
+    },
+    {
+     "text": "Photons tend to join other photons of exactly the same kind, and a laser is built on this.",
+     "evidence": "Einstein worked out this rule in 1917, using Planck's packets. The first laser was built by Theodore Maiman in 1960. Every barcode reader and optical fibre link uses the effect."
+    },
+    {
+     "text": "The exact state of one particle can be moved onto another far away, if an ordinary message is sent as well.",
+     "evidence": "This is called quantum teleportation. It was proposed in 1993 and first carried out in 1997 by teams in Innsbruck and Rome. No matter travels, and the original state is destroyed in the process."
+    },
+    {
+     "text": "An unknown quantum state cannot be copied exactly.",
+     "evidence": "William Wootters and Wojciech Zurek, and separately Dennis Dieks, proved this in 1982. It is the reason a spy cannot secretly copy the photons of a quantum key."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities",
+   "value": [
+    {
+     "id": "a1",
+     "title": "Ramp or staircase: which heights can something rest at?",
+     "mins": 15,
+     "days": 1,
+     "context": "In this activity you find the difference between a smooth ramp and a staircase, which is a comparison for energy that comes in whole amounts. A rest height on a staircase can only be on a step.",
+     "materials": [
+      {
+       "item": "a hardback book or stiff cardboard for a ramp, with a cloth or a dishcloth taped over it",
+       "qty": 1
+      },
+      {
+       "item": "4 books of the same thickness for a staircase",
+       "qty": 4
+      },
+      {
+       "item": "a small eraser or a small toy to place on the ramp and the stairs",
+       "qty": 1
+      },
+      {
+       "item": "a pencil and paper",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 15,
+       "what": "Set a ramp and a staircase side by side and find where a small object can rest on each."
+      }
+     ],
+     "record": "Draw the ramp and the staircase side by side. Mark with dots every height where the object rested. Write one sentence: how many rest heights on each?",
+     "setup": [
+      {
+       "art": "A cloth-covered book leaning on one pile of books, beside a staircase of four books of growing height.",
+       "caption": "1. Build a ramp and a staircase of books next to each other."
+      },
+      {
+       "art": "A small eraser placed halfway up the ramp and another placed between two steps of the staircase.",
+       "caption": "2. Place the eraser at different heights on each."
+      },
+      {
+       "art": "A drawing of both with dots where the eraser stayed.",
+       "caption": "3. Mark the heights where the eraser stayed put."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a1s1",
+       "mins": 5,
+       "do": "Cover a book with a cloth. Prop one end on a pile of books to make a ramp about 15 centimetres high at the top. Next to it, make a staircase from 4 books. Push each book a little further back than the one below, so that each step is as thick as a book.",
+       "say": "We will make a ramp and a staircase of the same height. Where do you think a small eraser can sit still on each of them?",
+       "kid": "Make a ramp from a book with a cloth on it. Make a staircase from 4 books. Guess where the eraser can sit still on each.",
+       "adult": false,
+       "parent": "If the eraser slides on the ramp, tilt the ramp less or use a rougher cloth. The cloth gives friction so that it stays put."
+      },
+      {
+       "id": "a1s2",
+       "mins": 7,
+       "do": "Place the eraser at 5 different heights along the ramp. See where it stays. Then try to place it between two steps of the staircase. Let half of it hang in the air above the lower step. Let go and see where it ends up.",
+       "say": "Where does the eraser stay on the ramp? Where does it stay on the stairs? What happens if you put it between two steps?",
+       "kid": "Place the eraser at different heights. On which one does it stay? Try putting it between two steps.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Between two steps, where does the eraser end up?",
+         "good": [
+          "It rests on a step and never in between.",
+          "It rests on the nearest step below."
+         ]
+        }
+       ],
+       "parent": "On a ramp, the eraser can rest at almost any height. On the staircase, it can rest only on a step. This is a comparison with the energy of an electron in an atom, which can sit only on certain steps."
+      },
+      {
+       "id": "a1s3",
+       "mins": 3,
+       "do": "Draw both and mark the rest heights with dots. Ask where the comparison breaks down.",
+       "say": "On the ramp, can you count the heights? On the stairs, how many? Where do you think this comparison is not right for an electron?",
+       "kid": "Draw the ramp and the stairs. Dot each height where the eraser can rest.",
+       "adult": false,
+       "parent": "The comparison breaks down because a step on a staircase is a place you can see, and an energy level is only a number. The smallest amounts are also far smaller than any we could feel. A swing, pushed once, gets trillions of trillions of them.",
+       "think": "A real electron cannot be handed half a quantum. Why do we not feel single quanta when we push a swing?"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "title": "Many tosses, one chance: exact chances and an open single toss",
+     "mins": 20,
+     "days": 1,
+     "context": "In this activity you toss a coin 40 times, in four rounds. You watch the share of heads settle near one half, though you can never say how one toss will land. Quantum rules give exact chances in the same way.",
+     "materials": [
+      {
+       "item": "a coin",
+       "qty": 1
+      },
+      {
+       "item": "a sheet of paper and a pencil",
+       "qty": 1
+      },
+      {
+       "item": "a steel plate to toss onto, or a cloth on the floor",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 20,
+       "what": "Toss a coin 40 times in four rounds of 10 and compare the heads after 10, 20, 30 and 40 tosses."
+      }
+     ],
+     "record": "Make a table with the rounds across and the number of heads for each round. Work out the share of heads so far after each round, as heads out of tosses. Draw a small line graph of the share.",
+     "setup": [
+      {
+       "art": "A coin spinning in the air above a steel plate on a table.",
+       "caption": "1. Toss the coin onto a plate so that it cannot roll away."
+      },
+      {
+       "art": "A tally table with four rounds across the top and a row for heads.",
+       "caption": "2. After each round of 10 tosses, write the number of heads."
+      },
+      {
+       "art": "A small line graph with four points drifting close to one half.",
+       "caption": "3. Plot the share of heads so far, after 10, 20, 30 and 40 tosses."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a2s1",
+       "mins": 4,
+       "do": "Before tossing, ask for a guess about one toss and about many tosses. Write both guesses down.",
+       "say": "Can you tell me how this one toss will land? What about 40 tosses? How many heads would you expect?",
+       "kid": "Guess how one toss will land. Guess how many heads in 40 tosses. Write both.",
+       "adult": false,
+       "parent": "A real coin can be predicted in principle if everything about the throw is known. We use it here as a comparison for how chances look."
+      },
+      {
+       "id": "a2s2",
+       "mins": 12,
+       "do": "Toss the coin 10 times onto the plate and write the number of heads. Do this 4 times. After each round, add the heads so far and divide by the tosses so far. Write the share as a fraction and as a decimal, for example 6 of 10 is 0.6.",
+       "say": "Toss ten times and count the heads. After each round, the share of heads is heads so far divided by tosses so far. What do you notice about the numbers?",
+       "kid": "Toss 10 times and count heads. Do it 4 times. After each round, work out heads so far out of tosses so far.",
+       "adult": false,
+       "parent": "Expect the share to wander early on, for example 0.3 to 0.7 after 10 tosses, and stay nearer 0.5 after 40 (usually between 0.4 and 0.6). It is possible to get a run that does not settle, and that is a real result, so write it down and add 20 more tosses."
+      },
+      {
+       "id": "a2s3",
+       "mins": 4,
+       "do": "Draw the share of heads after 10, 20, 30 and 40 tosses on a graph. Ask what the graph says about one toss and about many.",
+       "say": "What can the graph tell us about the next toss? What can it tell us about the next hundred?",
+       "kid": "Plot your four shares. Does the line settle? Can you say how the next toss will land?",
+       "adult": false,
+       "parent": "The graph says very little about the next single toss and a good deal about many. Quantum theory is the same, with the difference that for a coin we think a cause exists, and for a photon, physicists argue whether one does.",
+       "think": "Quantum theory gives the chance of each result as exactly as this. What would it mean if even one single result had no cause at all?"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "title": "Build a striped pattern one dot at a time",
+     "mins": 25,
+     "days": 1,
+     "context": "In this activity you add dots one by one to a strip of 9 boxes, using slips drawn from a bowl. A pattern of stripes appears that you could not see in the first few dots. Dim light builds stripes on a screen in the same way in the two-slit test.",
+     "materials": [
+      {
+       "item": "a sheet of paper and a pencil to draw 9 boxes in a row",
+       "qty": 1
+      },
+      {
+       "item": "14 small paper slips cut from a page",
+       "qty": 14
+      },
+      {
+       "item": "a steel bowl or a bag to mix the slips",
+       "qty": 1
+      },
+      {
+       "item": "a grown-up to prepare the slips beforehand",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 25,
+       "what": "Draw 56 dots, one for each slip drawn, and compare the pattern after 10, 30 and 56 dots."
+      }
+     ],
+     "record": "Draw the strip of 9 boxes three times: after 10 dots, after 30 dots and after all 56 dots. Write what you saw and why you think the stripes appeared.",
+     "setup": [
+      {
+       "art": "A grown-up writing numbers on 14 small paper slips at a table, with a strip of 9 boxes drawn on paper.",
+       "caption": "1. A grown-up writes the slips in secret and mixes them in a bowl."
+      },
+      {
+       "art": "A child drawing one slip from a steel bowl, putting a dot in the matching box and returning the slip.",
+       "caption": "2. Draw a slip, put a dot in its box, and put the slip back."
+      },
+      {
+       "art": "Three strips of boxes with 10, 30 and 56 dots, growing into a pattern of bright and empty boxes.",
+       "caption": "3. Look at the strip after 10, 30 and 56 dots."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a3s1",
+       "mins": 6,
+       "do": "Before the child sees, a grown-up draws a strip of 9 boxes numbered 1 to 9. Then the grown-up writes numbers on 14 slips. One slip has 1, three slips have 3, six slips have 5, three slips have 7 and one slip has 9. Fold each slip and mix them in the bowl. The even boxes 2, 4, 6 and 8 have no slips.",
+       "say": "I have a secret rule hidden in this bowl. You will draw a slip, put a dot in that box, and put the slip back. Can you guess what the picture will look like when we have drawn many?",
+       "kid": "Draw 9 boxes in a row and number them. Guess how the dots will spread. Write your guess.",
+       "adult": false,
+       "parent": "Fold the slips so the numbers cannot be seen. If the child asks, say that the bowl follows a rule that they can discover from the picture alone."
+      },
+      {
+       "id": "a3s2",
+       "mins": 14,
+       "do": "The child draws a slip, puts a dot in the box with that number, and puts the slip back and mixes again. Do this 56 times, which is 4 times the number of slips. Stop after 10 dots, and after 30 dots, and copy the strip each time. Ask, before each stop, what the next dot might be.",
+       "say": "Draw, dot, put it back, and mix. Can you say where the next dot will land? What do you see after 10 dots? After 30?",
+       "kid": "Draw a slip. Put a dot in that box. Put the slip back. Do this 56 times. Copy the strip after 10 dots and after 30 dots.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "After 10 dots, can you tell where the next dot will go?",
+         "good": [
+          "No. It could go in any box that has a slip.",
+          "It seems random, but some boxes have dots more often."
+         ]
+        }
+       ],
+       "parent": "With a mix of slips, 10 dots look scattered. After 30, the pattern of boxes 1, 3, 5, 7 and 9 begins to show. After 56, box 5 has about 24 dots, boxes 3 and 7 have about 12 each, and boxes 1 and 9 have about 4 each. The even boxes are empty. Real counts will differ a little."
+      },
+      {
+       "id": "a3s3",
+       "mins": 5,
+       "do": "Compare the three strips. Ask what the empty boxes mean and what the picture says about the next dot. Then say how this is only like the real test.",
+       "say": "Compare the three strips. Why can we not say where one dot goes, and yet we can say what the whole picture will look like?",
+       "kid": "Compare your three strips. Which dot could you not predict? Which part of the picture could you predict?",
+       "adult": false,
+       "parent": "This is a model of how the arrivals build up. It has a flaw: the slips in the bowl are fixed before any dot is drawn. Whether a photon's place is fixed beforehand is exactly what physicists argue about.",
+       "think": "In the real test with light, nobody put a rule in a bowl. Where do you think the rule comes from?"
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "title": "One table of results, four stories: act out four views",
+     "mins": 20,
+     "days": 1,
+     "context": "In this activity four people, or one person four times, tell the story of what happens to an entangled pair from four different views. All four give the same numbers, so no experiment can choose between them yet.",
+     "materials": [
+      {
+       "item": "4 sheets of paper to write the views on",
+       "qty": 4
+      },
+      {
+       "item": "a pencil",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 20,
+       "what": "Read the common results aloud, then tell the story of them in four voices and write what could tell the views apart."
+      }
+     ],
+     "record": "Write each view in one line on its own sheet. Then write one thing an experiment would have to show to choose between two of them.",
+     "setup": [
+      {
+       "art": "Four sheets of paper in a row, each with the name of one view at the top.",
+       "caption": "1. Write one view on each sheet."
+      },
+      {
+       "art": "A table of results in the middle of four sheets with an arrow from the table to each sheet.",
+       "caption": "2. Put the same table of results in the middle."
+      },
+      {
+       "art": "A person at a table reading a sheet aloud in the voice of one view.",
+       "caption": "3. Take turns to tell the story in each voice."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a4s1",
+       "mins": 6,
+       "do": "On the first sheet write 'Copenhagen: the pair has no separate properties until a test, and asking what lies between tests is not a physics question'. On the second write 'Many-worlds: nothing acts at a distance, because every result happens in its own branch'. On the third write 'Pilot wave: a real wave joins the pair, and it acts across any distance at once, though it carries no message'. On the fourth write 'Relational: a result exists only for whoever met the particle'. In the middle write 'Both lists look random. Together they match more than fixed answers allow.'",
+       "say": "Four physicists look at the same table of results. Each tells a different story about what is really going on. Which of them would you ask first?",
+       "kid": "Write the four views on four sheets. Write the shared results in the middle.",
+       "adult": false,
+       "parent": "This is a fair summary of four views. Give each view its strongest version. None of them has been shown wrong by any experiment yet."
+      },
+      {
+       "id": "a4s2",
+       "mins": 10,
+       "do": "Take turns to read one sheet aloud as if you believed it. Answer one question in that voice: 'what joins the two photons?' The other person says what they find convincing in that view and what they find hard.",
+       "say": "Pretend to be that physicist. Tell me, in your voice, what joins the two photons. Then I will say what I find hard to believe.",
+       "kid": "Pick a view. Say it as if you believed it. Your partner says what feels hard.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "What would it take to show that one of the four views is the wrong one?",
+         "good": [
+          "An experiment where they predict different numbers.",
+          "A test of the collapse view with very cold, very still objects."
+         ]
+        }
+       ],
+       "parent": "Collapse theories are the exception, since they predict tiny differences and experiments are looking for them. For the other three, every test so far gives the same numbers."
+      },
+      {
+       "id": "a4s3",
+       "mins": 4,
+       "do": "Write down one thing that would have to be found to choose between two of the views. Finish by saying which of the four you would test first.",
+       "say": "If you were a scientist, what would you want to find out?",
+       "kid": "Write one thing an experiment would have to show. Say which view you would test first.",
+       "adult": false,
+       "think": "Is it all right to use a theory without choosing which view of it is true?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "Why do we not notice quantum amounts when we push a swing?",
+     "opts": [
+      "Swings are too heavy to follow quantum rules",
+      "Each quantum is far too small to feel",
+      "Quantum amounts show up only in light and never in motion"
+     ],
+     "a": 1,
+     "why": "The push adds so many tiny quanta at once that no single one can be felt, like single grains in a sack of sand. If you chose the first one, the rules still apply to a swing, and they simply cannot be seen. If you chose the last one, quanta appear in light and in the energy of atoms.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A photon of blue light and a photon of red light arrive. Which carries more energy?",
+     "opts": [
+      "The red photon, because red light is brighter",
+      "They carry the same, since both are light",
+      "The blue photon"
+     ],
+     "a": 2,
+     "why": "Blue photons carry more energy than red ones, and ultraviolet photons carry more still. That is why ultraviolet light can burn skin and red light cannot. Brightness is about how many photons arrive, not how much each one carries.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A camera counts dim light arriving. After 20 dots and after 20,000 dots, what changes?",
+     "opts": [
+      "Stripes appear only when the dots are many",
+      "Nothing changes, because the dots are random",
+      "The stripes are there from the first dot"
+     ],
+     "a": 0,
+     "why": "Each dot lands at a place nobody can predict, yet many dots build a pattern. If you chose the second, a few dots look scattered and the pattern needs many arrivals to show.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says, 'Light is just a wave.' What does the two-slit measurement say?",
+     "opts": [
+      "Light is a wave, because it makes stripes",
+      "Light is a particle, because it lands as dots",
+      "Light lands as single packets and builds up a wave-like pattern"
+     ],
+     "a": 2,
+     "why": "Both words fit only part of what is measured. The dots are counted like particles, and the stripes are spread out like waves. Picking one word leaves out half of the result.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A photon has 1 chance in 2 of passing a lens. A million such photons arrive. What does the theory say?",
+     "opts": [
+      "Close to half a million pass, and nobody can say which",
+      "Exactly half a million pass, and each one's fate is fixed",
+      "No one can say how many pass"
+     ],
+     "a": 0,
+     "why": "Quantum theory gives exact chances for many events and no certainty for one. The count of a million is close to the chance, though not exactly equal. If you chose the last one, the chances are exact, so the total is known quite well.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a chip that uses single quantum events help make a secret key?",
+     "opts": [
+      "A quantum event is slower than a formula",
+      "No pattern has been found, so nobody can predict it",
+      "The chip always gives the same number, so it is easy to check"
+     ],
+     "a": 1,
+     "why": "A secret key needs numbers nobody can guess. A formula can be run again and give the same list, and single quantum events have shown no pattern. If you chose the last one, the numbers must differ each time.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What is true of an entangled pair of photons?",
+     "opts": [
+      "Each photon carries a fixed result from the moment they are made",
+      "One photon sends its result to the other as a signal",
+      "Each result alone is random, and the two lists match when laid side by side"
+     ],
+     "a": 2,
+     "why": "The pair has one joint description. The match shows only when the lists are compared. Fixed results are the hidden-answer idea that the tests ruled out. A signal is not needed and could not carry a message.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A team agrees: both players always say blue. Which coin pair does this plan lose?",
+     "opts": [
+      "Heads and heads",
+      "Tails and tails",
+      "Heads and tails"
+     ],
+     "a": 0,
+     "why": "Both always say blue, so the words are the same every round. Heads and heads is the one coin pair that needs different words, so the plan loses it and wins the other three. It wins 3 of 4, and no plan wins more.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says a clever plan wins the game 4 times in 4. What is the best way to check?",
+     "opts": [
+      "Play ten rounds and see how many wins it gets",
+      "List every pair of plans and count the wins for each",
+      "Ask more players what they think"
+     ],
+     "a": 1,
+     "why": "Rounds depend on luck, and ten wins can come by chance. A list of all 16 pairs leaves no luck, and it shows that none wins more than 3 in 4.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Tenzin changes how he tests his photons to send 'yes'. Why can Fathima not tell?",
+     "opts": [
+      "Her own results stay random, and the match shows only when both lists are compared",
+      "Her photons reach her faster than his",
+      "His change cancels her results"
+     ],
+     "a": 0,
+     "why": "Her list is random whatever he does. The link can be seen only when the two lists are put side by side. That needs an ordinary message at the speed of light or slower.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Four pictures of an entangled pair give the same numbers in every test so far. What follows?",
+     "opts": [
+      "The Copenhagen view is proved, since most physicists use it",
+      "The many-worlds view is proved, since it uses the maths exactly",
+      "The tests so far cannot choose between them"
+     ],
+     "a": 2,
+     "why": "Pictures that make the same predictions cannot be separated by those experiments. Using a view widely and proving it are different. Some collapse theories predict tiny differences, and tests for them are under way.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A seller says, 'Quantum physics proves your thoughts change water.' What is a fair reply?",
+     "opts": [
+      "Agree, because physicists say minds make results",
+      "Ask which experiment shows it, since none shows thoughts changing a quantum result",
+      "Say it must be false, because water cannot change"
+     ],
+     "a": 1,
+     "why": "The claim needs an experiment, and none exists. Physicists do not say that minds make results. 'Water cannot change' is also wrong, since water changes in many ways. The right move is to ask for evidence.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "In physics, which of these is an observer?",
+     "opts": [
+      "A speck of dust hit by air molecules",
+      "Only a person with a mind",
+      "Only a scientist in a lab coat"
+     ],
+     "a": 0,
+     "why": "An observer is anything that records a result. Dust, film and detectors all do it, and the theory works the same with no person present.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Packets, dots and chances (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks that you can say what quantum means, what is measured when light is tested, and how chances work for many events and one.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which picture fits the word 'quantum' best?",
+       "opts": [
+        "A staircase, with no place to stand between steps",
+        "A smooth ramp",
+        "A heap of sand that you can remove a little of"
+       ],
+       "a": 0,
+       "why": "A quantum is a counted amount. You can rest on a step and never between two steps, as the staircase shows. A ramp has no steps.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "A photon of ultraviolet light carries ____ energy than a photon of red light.",
+       "a": [
+        "more"
+       ],
+       "why": "Ultraviolet photons carry more energy than red ones, which is why ultraviolet light can burn skin and red light cannot.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "We do not notice quanta when we push a swing because each quantum is far too small.",
+       "a": true,
+       "why": "True. A push adds trillions of trillions of quanta at once, so a single one is lost, like one grain in a sack of sand.",
+       "outcome": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each one by whether it is a single arrival or a pattern built up.",
+       "cats": [
+        "Single arrival",
+        "Pattern built up"
+       ],
+       "items": [
+        [
+         "a speck on a camera sensor",
+         "Single arrival"
+        ],
+        [
+         "bright and dark stripes after many dots",
+         "Pattern built up"
+        ],
+        [
+         "one click of a detector",
+         "Single arrival"
+        ],
+        [
+         "stripes getting clearer as dots are added",
+         "Pattern built up"
+        ]
+       ],
+       "a": "as given",
+       "why": "One photon lands as one dot, in a place nobody can predict. The stripes belong to many dots together.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Dim light goes through two slits. After 100,000 dots, what do you see?",
+       "opts": [
+        "Two bright bands, one behind each slit",
+        "One bright spot in the middle",
+        "Bright and dark stripes"
+       ],
+       "a": 2,
+       "why": "Many arrivals build a striped pattern of the kind that waves make. Two bands would be the picture if the light were only tiny balls going straight.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Why is it not right to say 'light is only a wave' or 'light is only a particle'?",
+       "lines": 2,
+       "a": "Light lands as single packets, which is particle-like, and builds a striped pattern, which is wave-like. Each word fits only part of what is measured.",
+       "why": "A strong answer names both results and says that neither word covers both.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A photon has 1 chance in 2 of passing a lens. About how many of 10,000 such photons pass?",
+       "opts": [
+        "Exactly 5,000, with each one decided",
+        "About 5,000",
+        "Nobody can say, so any number"
+       ],
+       "a": 1,
+       "why": "The chance is exact for many photons, so close to 5,000 pass. The fate of one photon is open, and the total is not.",
+       "outcome": 2
+      },
+      {
+       "t": "sort",
+       "p": "Sort each one by what quantum theory can say about it.",
+       "cats": [
+        "Exact chance only",
+        "A very good prediction of the total"
+       ],
+       "items": [
+        [
+         "whether one photon passes a lens",
+         "Exact chance only"
+        ],
+        [
+         "the share of a million photons that pass",
+         "A very good prediction of the total"
+        ],
+        [
+         "when one uranium nucleus will break up",
+         "Exact chance only"
+        ],
+        [
+         "how much of a large sample of uranium breaks up in a set time",
+         "A very good prediction of the total"
+        ]
+       ],
+       "a": "as given",
+       "why": "For one event, the theory gives only the chance. For many events together, the total is very close to the chance times the number.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw two photons made together in a crystal, flying to two labs far apart. Show each lab's list and where the match appears.",
+       "a": "Two photons leaving one crystal in a V shape. Each lab has a list that looks random. The match appears only when the two lists are laid side by side.",
+       "why": "The match is not in either list alone. It shows only when the lists are compared.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Both players say red when their coin is heads and blue when it is tails. Which coin pair does this team win?",
+       "opts": [
+        "Tails and tails only",
+        "Heads and heads only",
+        "Every coin pair"
+       ],
+       "a": 0,
+       "why": "The words are red and red for heads and heads, which need different words, so a loss. Heads and tails gives red and blue, a loss. Tails and heads gives blue and red, a loss. Tails and tails gives blue and blue, a win.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "A pair of plans wins 3 of the 4 coin pairs. In 200 rounds, about how many wins?",
+       "a": "150",
+       "why": "3 out of 4 is three quarters. 200 ÷ 4 = 50, and 50 × 3 = 150.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "Fathima can read a message in her photon results, without any phone call, if Tenzin chooses his settings carefully.",
+       "a": false,
+       "why": "False. Her results are random whatever he chooses. The match shows only when the two lists are compared by an ordinary message.",
+       "outcome": 5
+      },
+      {
+       "t": "perspective",
+       "p": "Einstein and Bohr in 1935 disagreed about a pair of linked photons.",
+       "views": [
+        {
+         "who": "Albert Einstein (with Podolsky and Rosen)",
+         "says": "Each photon must carry its own fixed answers, or something would act at once across any distance."
+        },
+        {
+         "who": "Niels Bohr",
+         "says": "It makes no sense to talk of one photon's properties apart from the whole set-up that measures the pair."
+        }
+       ],
+       "ask": "Which would you test first, and what test could tell them apart?",
+       "a": "Answers vary. A strong answer says that the three-in-four game can be used for this test, since fixed answers cannot win more than 3 in 4.",
+       "why": "Both are serious views. John Bell's idea made the disagreement testable almost 30 years later.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A video says 'quantum physics proves your mind creates reality'. Write two questions you would ask its maker.",
+       "lines": 2,
+       "a": "Which experiment shows a person's thoughts changing a quantum result? Could someone else repeat it? What do detectors and dust do when nobody watches?",
+       "why": "A strong answer asks for the experiment and for a repeat, and notes that detectors record results with no person present.",
+       "outcome": 7
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? A detector, a photographic film, a speck of dust hit by air molecules, a person's thought.",
+       "a": "A person's thought. The other three record a result, and no experiment has shown a thought changing a quantum result.",
+       "why": "In physics, an observer is anything that records a result. A thought is not a recording device.",
+       "outcome": 7
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Hidden answers, Bell's game and four views (stretch)",
+     "tier": "stretch",
+     "mins": 25,
+     "context": "This sheet checks that you can use the three-in-four game, compare the four views and tell what quantum physics shows from what it does not.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "You pack a red card and a blue card into two envelopes, and open one to find red. Why is this not entanglement?",
+       "opts": [
+        "The envelopes were far apart",
+        "The colours were fixed when packed",
+        "The red card travelled to the blue envelope"
+       ],
+       "a": 1,
+       "why": "Each envelope held a fixed answer from the start, which is the hidden-answer idea. In an entangled pair, the tests show that this cannot explain the matches.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "If a team wins 8 rounds of the three-in-four game in a row, it has beaten the limit.",
+       "a": false,
+       "why": "False. Eight wins can happen by luck. A plan that wins 3 of 4 coin pairs gets 8 wins in a row about one time in ten. Only the full list of plans shows the limit.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Why is checking all 16 pairs of plans better than playing a thousand rounds?",
+       "opts": [
+        "A thousand rounds is too few",
+        "Plans cannot be played, only listed",
+        "It covers every case, with no luck"
+       ],
+       "a": 2,
+       "why": "A list leaves nothing to chance. Rounds only give an estimate, and they tell you about the plans you tried.",
+       "outcome": 4
+      },
+      {
+       "t": "order",
+       "p": "Put these actions of the three-in-four game in order.",
+       "a": [
+        "Agree on a plan for heads and tails",
+        "Toss your own coin and look only at it",
+        "Say red or blue at the same moment",
+        "Compare the words and score the round"
+       ],
+       "why": "The plan must come first, the coin is private, the words are said together, and only then do the words meet.",
+       "outcome": 4
+      },
+      {
+       "t": "match",
+       "p": "Match each view to its picture of an entangled pair.",
+       "pairs": [
+        [
+         "Hidden answers (Einstein)",
+         "Each photon carries fixed results from the start"
+        ],
+        [
+         "Pilot wave (de Broglie and Bohm)",
+         "A real wave joins the pair across any distance"
+        ],
+        [
+         "Many-worlds (Everett)",
+         "Every result happens in its own branch"
+        ],
+        [
+         "Relational (Rovelli)",
+         "A result exists only for whoever met the particle"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each view is a way to tell the story of the same numbers. The tests have ruled out the first for fixed local answers, and not the others.",
+       "outcome": 6
+      },
+      {
+       "t": "sort",
+       "p": "Sort each statement by whether quantum physics shows it.",
+       "cats": [
+        "Quantum physics shows this",
+        "A claim or comparison, with no experiment behind it"
+       ],
+       "items": [
+        [
+         "Energy comes in counted packets",
+         "Quantum physics shows this"
+        ],
+        [
+         "Thoughts change how water freezes",
+         "A claim or comparison, with no experiment behind it"
+        ],
+        [
+         "Many dots build a striped pattern",
+         "Quantum physics shows this"
+        ],
+        [
+         "The Upanishads predicted quantum physics",
+         "A claim or comparison, with no experiment behind it"
+        ],
+        [
+         "Entangled pairs beat the limit of fixed answers",
+         "Quantum physics shows this"
+        ],
+        [
+         "A quantum bracelet balances the body",
+         "A claim or comparison, with no experiment behind it"
+        ]
+       ],
+       "a": "as given",
+       "why": "The first column items are measured. A comparison with an old text can help a person think and proves nothing about nature, and a bracelet or water claim has no measurement.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "In two sentences, explain why Fathima and Tenzin cannot use entangled photons to send a message.",
+       "lines": 2,
+       "a": "Each person's results are random, however the other tests. The match shows only when they compare lists, and that needs an ordinary message at the speed of light or slower.",
+       "why": "A strong answer says that one side's list alone shows nothing, and that comparing lists needs an ordinary message.",
+       "outcome": 5
+      },
+      {
+       "t": "draw",
+       "p": "Draw a graph with photons sent along the bottom and photons that pass up the side, for a lens with a 1 in 2 chance.",
+       "a": "A straight line rising from zero, with 2 photons sent for every 1 that passes, such as 1,000 sent and about 500 passed. Single points wander a little around the line.",
+       "why": "The chance is exact for many photons, so the line is straight. A small number sent gives points that wander more.",
+       "outcome": 2
+      },
+      {
+       "t": "perspective",
+       "p": "Many working physicists use quantum theory without choosing a view of what it means.",
+       "views": [
+        {
+         "who": "A working physicist (in the spirit of 'shut up and calculate')",
+         "says": "The theory gives the right numbers. Choosing a picture changes no prediction, so it is not physics."
+        },
+        {
+         "who": "A physicist who works on the foundations (an imagined view)",
+         "says": "A theory this successful is telling us a true fact about the world, and working out which fact is a proper job for physics."
+        }
+       ],
+       "ask": "Which would you do, and why?",
+       "a": "Answers vary. A strong answer gives a reason and says what each side would lose.",
+       "why": "Both are held by serious people. Neither view makes a different prediction.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "Einstein thought a chance hides a deeper cause. Which statement is Bohr's view?",
+       "opts": [
+        "The chance is the bottom layer, and nothing more can be found out about one photon",
+        "The chance comes only from not knowing where the photon started",
+        "A hidden signal causes each result"
+       ],
+       "a": 0,
+       "why": "Bohr and most physicists of the 1930s held that the chances are the bottom layer. The second statement is the pilot-wave view of de Broglie and Bohm, and the third is not a view in the lesson.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "A single arrival is a dot, and after many arrivals a pattern of ____ appears.",
+       "a": [
+        "stripes"
+       ],
+       "why": "Dots arrive one at a time in places nobody can predict, and the stripes appear only when there are many dots.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "Quantum teleportation needs an ordinary message as well, so it also keeps to the speed of light.",
+       "a": true,
+       "why": "True. Teleportation moves the exact state of one photon onto another, with no matter travelling, and it still needs an ordinary message.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A speck of dust is hit by air molecules. In physics, is it an observer?",
+       "opts": [
+        "No, because it is not a person",
+        "Yes, because anything that records a result counts",
+        "Only if someone looks at it"
+       ],
+       "a": 1,
+       "why": "The word observer does not mean a mind. The air bumping into the speck records where it is.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "A friend says: 'I want the answers to be fixed from the start, like a pair of chappals.' Write one reason that idea feels natural. Then write one fact that makes it hard to keep.",
+       "lines": 2,
+       "a": "It feels natural because everyday things have their own definite properties, whether or not anyone looks. It is hard to keep because tests of entangled pairs score above the limit that fixed local answers allow.",
+       "why": "A strong answer names how everyday life supports the idea and names the tests as the reason it fails.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "Each player has 4 plans. How many pairs of plans are there altogether?",
+       "a": "16",
+       "why": "4 × 4 = 16. Each of one player's four plans can be paired with each of the other player's four.",
+       "outcome": 4
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Faulty reasoning and open questions (challenge)",
+     "tier": "challenge",
+     "mins": 25,
+     "context": "This sheet checks that you can find a flaw in reasoning, weigh the views on entanglement and judge claims by their evidence.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A friend says: 'My plan won 6 of 8 rounds, so it beats the limit of 3 in 4.' What is wrong?",
+       "opts": [
+        "The limit is 6 in 8, so the friend is right",
+        "Plans cannot win more than 2 in 4",
+        "6 of 8 is exactly 3 in 4, so it does not beat the limit"
+       ],
+       "a": 2,
+       "why": "6 ÷ 8 is three quarters, which is the limit and not above it. Eight rounds are also too few to say much, so a list of every plan is the real test.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "Use the grid of plans to explain why listing all 16 pairs is a proof and 1,000 rounds of play is not.",
+       "lines": 2,
+       "a": "The list covers every possible plan and every coin pair, so it shows that none wins more than 3 in 4. Play depends on luck and covers only the plans tried.",
+       "why": "A strong answer says that the list leaves no gaps and play only samples.",
+       "outcome": 4
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? A phone call, a letter, a radio message, the match between two entangled lists.",
+       "a": "The match between two entangled lists. The other three carry a message to someone, and the match shows only when the lists are compared by one of them.",
+       "why": "A match cannot carry a message by itself, since each list alone is random.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "The Bell tests prove that something travels faster than light between the photons.",
+       "a": false,
+       "why": "False. They rule out fixed local answers. Views such as many-worlds say nothing travels, and others say a link exists that carries no message.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "Superdeterminism says the experimenters' choices and the particles' hidden answers were linked from the start.",
+       "views": [
+        {
+         "who": "Gerard 't Hooft and Sabine Hossenfelder",
+         "says": "Bell's proof assumes the choices of setting are free of the hidden answers. That assumption can be questioned, and fixed answers could survive without it."
+        },
+        {
+         "who": "Most physicists",
+         "says": "If choices cannot be trusted to be independent of what they test, no experiment in any science means anything."
+        }
+       ],
+       "ask": "Which cost is easier for you to accept, and why?",
+       "a": "Answers vary. A strong answer weighs a hard-to-test link against doubt about every experiment.",
+       "why": "Each view has a price. Most physicists find the price of superdeterminism too high, and a few do not.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A shop sells a 'quantum' gadget. Write the three questions you would ask, and what answer would make you trust it.",
+       "lines": 2,
+       "a": "Is there an experiment that shows it? Do physicists agree on the result? Could I check it myself? I would trust it if a repeatable experiment showed it and others agreed.",
+       "why": "A strong answer asks for evidence, agreement and a way to check, and says what would change the child's mind.",
+       "outcome": 7
+      },
+      {
+       "t": "draw",
+       "p": "Draw how the maths describes one photon tilted at 45 degrees before and after it meets a lens.",
+       "a": "Before: two faint overlapping arrows, one upright and one sideways, in equal amounts. After: one arrow, passed or stopped, with the chance 1 in 2 for each.",
+       "why": "The theory describes the photon as a mix before the lens, and the lens gives one result.",
+       "outcome": 2
+      },
+      {
+       "t": "sort",
+       "p": "Sort each reading by what it rests on.",
+       "cats": [
+        "Evidence behind it",
+        "No experiment behind it"
+       ],
+       "items": [
+        [
+         "Bell tests scored above the limit",
+         "Evidence behind it"
+        ],
+        [
+         "Quantum bracelets balance the body",
+         "No experiment behind it"
+        ],
+        [
+         "Dim light builds stripes dot by dot",
+         "Evidence behind it"
+        ],
+        [
+         "A conscious mind turns possibilities into one result",
+         "No experiment behind it"
+        ],
+        [
+         "Robins lose direction under weak radio noise",
+         "Evidence behind it"
+        ]
+       ],
+       "a": "as given",
+       "why": "The first group has measurements behind it. Robins losing direction under radio noise fits the electron-pair idea and does not yet prove it. The others have none.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Why is a chip that uses single quantum events better for a secret key than a formula that makes numbers?",
+       "opts": [
+        "A formula can be run again to give the same list, and quantum events show no pattern",
+        "A formula is always too slow",
+        "A quantum chip gives bigger numbers"
+       ],
+       "a": 0,
+       "why": "A key must be unpredictable. If anyone knows the formula and the starting number, they can make the same list. Speed and size of numbers are not the point.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Planck called his packets an act of desperation. Why would a careful scientist still use them?",
+       "opts": [
+        "They were proved by a lab that year",
+        "They made the sums match the measured glow of hot objects",
+        "Everyone liked them"
+       ],
+       "a": 1,
+       "why": "Planck introduced the packets because they matched the measurements. Others, such as Einstein, took them as real later. A good fit is a reason to use an idea, even before anyone knows why it works.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "An entangled pair has one joint ____ and no complete description of either photon alone.",
+       "a": [
+        "description",
+        "statement"
+       ],
+       "why": "The theory gives one description for the pair and nothing complete for each photon alone. So testing one photon at a time misses the match.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "Four views give the same numbers in every test so far. Write one way a future experiment could tell two of them apart.",
+       "lines": 2,
+       "a": "Collapse theories predict tiny differences. A test with very cold, very still objects could look for them.",
+       "why": "A strong answer names a case where the views make different predictions.",
+       "outcome": 6
+      },
+      {
+       "t": "match",
+       "p": "Match each idea to how scientists treat it.",
+       "pairs": [
+        [
+         "Wigner's idea that a mind makes results",
+         "Set aside, and Wigner gave it up"
+        ],
+        [
+         "Kothari's comparison with syadvada",
+         "A likeness in ways of thinking, not evidence"
+        ],
+        [
+         "Penrose and Hameroff's brain tubes",
+         "A hypothesis most scientists doubt"
+        ],
+        [
+         "Quantum water",
+         "No measurement tells it from tap water"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each was given a hearing and judged by evidence. A comparison between ideas is a way to think, and it is not a measurement.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "A sample of uranium loses half of its nuclei in each half-life. After how many half-lives is 1 in 8 left?",
+       "a": "3",
+       "why": "Half remains after 1, a quarter after 2 and an eighth after 3.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Two lists of results are each random. What shows the pair is linked?",
+       "opts": [
+        "Each list has a pattern of its own",
+        "The two lists are the same length",
+        "Laid side by side, they match in a way neither list shows alone"
+       ],
+       "a": 2,
+       "why": "Each list alone looks random. The link appears only when the two lists are compared.",
+       "outcome": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm",
+   "value": {
+    "words": [
+     "PHOTON",
+     "QUANTUM",
+     "CHANCE",
+     "PAIR",
+     "STRIPE"
+    ],
+    "quiz": [
+     [
+      "A photon is one packet of light.",
+      true,
+      "Light of one colour gives its energy in whole packets called photons."
+     ],
+     [
+      "A coin toss and a photon passing a lens both have a chance of 1 in 2.",
+      true,
+      "In both, many tries settle near one half and a single try cannot be told."
+     ],
+     [
+      "Entangled photons can send a message faster than light.",
+      false,
+      "Each side's results are random, and the match shows only when the lists are compared."
+     ],
+     [
+      "Quanta are too small to feel when you push a swing.",
+      true,
+      "A push adds trillions of trillions of quanta at once."
+     ],
+     [
+      "An observer in physics has to be a person.",
+      false,
+      "A detector, a film or a speck of dust can record a result."
+     ],
+     [
+      "Fixed answers can win the three-in-four game 4 times in 4.",
+      false,
+      "Fixed answers can win at most 3 coin pairs in 4."
+     ]
+    ],
+    "odd": [
+     [
+      [
+       "Photon",
+       "Electron",
+       "Chance",
+       "Proton"
+      ],
+      "Chance",
+      "A photon, an electron and a proton are particles. A chance is a number that says how often something happens."
+     ],
+     [
+      [
+       "Detector",
+       "Film",
+       "Speck of dust hit by air",
+       "Wish"
+      ],
+      "Wish",
+      "A detector, a film and a dust speck can record a result. A wish does not."
+     ],
+     [
+      [
+       "Stripes after many dots",
+       "One click",
+       "A single speckle",
+       "One dot"
+      ],
+      "Stripes after many dots",
+      "The other three are single arrivals. The stripes belong to many dots together."
+     ]
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "applications",
+   "value": [
+    "An LED torch or a phone light gives one pure colour. Each electron drops from a higher energy level to a lower one and gives out one photon. Look at a red LED and a blue LED on a charger. The blue one has a bigger drop, so each blue photon carries more energy.",
+    "An MRI scanner in a hospital uses spin, a quantum property of the hydrogen nuclei in the body's water. If a family member has a scan, ask the technician how the scanner knows where the water is.",
+    "India's official time comes from atomic clocks at the National Physical Laboratory in New Delhi. These clocks count the very regular waves given off by caesium atoms. Phone networks and satellite navigation need time that exact.",
+    "The red line at a supermarket billing counter that reads a barcode is a laser. A laser works because photons like to join other photons of exactly the same kind, a rule Einstein worked out in 1917.",
+    "Some banks and phone makers can use chips that make random numbers from single quantum events, because nobody has found a pattern in them. A secret key made this way cannot be guessed.",
+    "ISRO's Space Applications Centre in Ahmedabad reported in 2021 that it sent a quantum-secured message across 300 metres of open air. Anyone listening in would disturb the photons and be found out.",
+    "In 2023 India began a National Quantum Mission, with about ₹6,000 crore, to build quantum computers, clocks and secure links. A reader can check the plan in the news or on a government site.",
+    "Many phone screens give out polarised light. Put on polarising sunglasses, look at a phone screen, and turn your head sideways. The screen often goes dark, because the lens lets only one direction of vibration through."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

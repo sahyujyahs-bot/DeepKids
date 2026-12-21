@@ -124,7 +124,8 @@
      "explanation": "In the 1860s he showed with careful flasks that rot starts only when living microbes reach the food. Rot is the work of living beings."
     }
    ],
-   "art": "A fallen tree trunk with mushrooms on it, termites inside a crack, an earthworm in the soil below and a magnified circle of bacteria."
+   "art": "A fallen tree trunk with mushrooms on it, termites inside a crack, an earthworm in the soil below and a magnified circle of bacteria.",
+   "tier": "req"
   },
   {
    "concept": "A mould is a fungus, and grows from spores",
@@ -146,7 +147,8 @@
      "explanation": "Fungi form their own kingdom, and are closer relatives of animals than of plants."
     }
    ],
-   "art": "Three stages of mould on a chapati: a tiny spore landing, white threads spreading, and a fuzzy patch with black spore dots."
+   "art": "Three stages of mould on a chapati: a tiny spore landing, white threads spreading, and a fuzzy patch with black spore dots.",
+   "tier": "req"
   },
   {
    "concept": "How a fungus eats: digesting outside the body",
@@ -168,7 +170,8 @@
      "explanation": "In 1969 he placed fungi in their own kingdom. Later DNA studies showed fungi are closer cousins to animals than to plants. Both fungi and animals eat food made by others."
     }
    ],
-   "art": "A close-up of mould threads on a slice of tomato, with arrows showing enzymes going out of the threads and watery food coming back in."
+   "art": "A close-up of mould threads on a slice of tomato, with arrows showing enzymes going out of the threads and watery food coming back in.",
+   "tier": "req"
   },
   {
    "concept": "What decomposers need: food, water, warmth and air",
@@ -190,7 +193,8 @@
      "explanation": "Peat bogs have almost no oxygen and are acid, so rot is very slow. The Tollund Man, about 2,300 years old, was found in a Danish bog with his skin still preserved. Some microbes rot food without air, so air is not always needed."
     }
    ],
-   "art": "Four small icons in a row, a leaf for food, a drop for water, a sun for warmth and a swirl for air, with a mould patch growing where all four meet."
+   "art": "Four small icons in a row, a leaf for food, a drop for water, a sun for warmth and a swirl for air, with a mould patch growing where all four meet.",
+   "tier": "rec"
   },
   {
    "concept": "How people keep food from rotting",
@@ -213,7 +217,8 @@
      "explanation": "A French confectioner who, around 1809, found that food heated in sealed jars stayed fresh. It was one of the first steps to canning, many years before microbes were known."
     }
    ],
-   "art": "A kitchen shelf with a glass jar of mango pickle, a tin of vadam, a string of dried chillies and a bowl of salt."
+   "art": "A kitchen shelf with a glass jar of mango pickle, a tin of vadam, a string of dried chillies and a bowl of salt.",
+   "tier": "rec"
   },
   {
    "concept": "How earthworms help to make soil",
@@ -235,7 +240,8 @@
      "explanation": "Spent decades on worms. His last book, in 1881, measured that worms bring up and turn over tons of soil per acre every year. Many farmers had thought worms were pests."
     }
    ],
-   "art": "A cut-away of soil with an earthworm's burrow, a leaf being pulled down into it, and a curly heap of casts at the top."
+   "art": "A cut-away of soil with an earthworm's burrow, a leaf being pulled down into it, and a curly heap of casts at the top.",
+   "tier": "rec"
   },
   {
    "concept": "Nature's recycling: from a dead leaf to a new plant",
@@ -257,7 +263,8 @@
      "explanation": "Trace the same cycle in atoms of carbon, nitrogen and others that pass from soil to plants to animals and back through decomposers. They also find that some leave the cycle for long times, as coal or limestone."
     }
    ],
-   "art": "A circle of arrows: a green leaf on a tree, the leaf falling, decomposers eating it in the soil, nutrients going into roots, and a new green leaf."
+   "art": "A circle of arrows: a green leaf on a tree, the leaf falling, decomposers eating it in the soil, nutrients going into roots, and a new green leaf.",
+   "tier": "rec"
   },
   {
    "concept": "Decomposers sense and choose",
@@ -279,7 +286,8 @@
      "explanation": "Watched earthworms choose leaves, shape their burrows and plug holes, and said they act with something like intelligence. Whether to call it choice is still argued."
     }
    ],
-   "art": "An earthworm at the mouth of a burrow, holding a leaf by the pointed tip."
+   "art": "An earthworm at the mouth of a burrow, holding a leaf by the pointed tip.",
+   "tier": "opt"
   },
   {
    "concept": "How long things take to decompose",
@@ -301,7 +309,8 @@
      "explanation": "Find the time depends on warmth, wetness, air and living beings, and can vary hugely. Many estimates are guesses."
     }
    ],
-   "art": "A row of things in soil: a papaya peel, a leaf, a twig and a coconut shell, each with a small clock showing a longer time."
+   "art": "A row of things in soil: a papaya peel, a leaf, a twig and a coconut shell, each with a small clock showing a longer time.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -442,10 +451,10 @@
   ],
   "art": [
    "A badam tree with red leaves below a block of flats in Kochi, a girl and a small boy looking down from a fourth-floor balcony.",
-   "Two clay pots full of red leaves on a balcony, one under the roof and one at the open edge.",
-   "Heavy monsoon rain falling on the open pot.",
+   "Two clay pots full of red fallen leaves on a balcony floor. The left pot stands under the roof's edge. The right pot stands at the open edge, in the sun. Red leaves lie piled in each. Label: roof, open.",
+   "Heavy monsoon rain falling in thick slanting lines onto an open clay pot full of red leaves on a balcony. Water splashes from the pot's rim. A second pot sits dry under the roof behind it.",
    "A girl looking through a magnifying glass at dark, lacy leaves covered in fine white threads, a tiny grey mushroom in the corner.",
-   "A small earthworm pulling a leaf into a hole by the pointed tip.",
+   "Close-up on dark soil: a small earthworm pulling one leaf by its pointed tip into a hole in the ground. The leaf is half in the hole. Brown soil, a few other fallen leaves lying around.",
    "A girl tipping dark soil into a pot with a tulsi plant, her grandmother smiling beside her."
   ]
  },
@@ -666,15 +675,27 @@
       },
       {
        "f": "Sun-dried vadam in a dry tin",
-       "b": "KEEP. It has almost no water."
+       "b": "KEEP. It has almost no water.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cut tomato on the kitchen counter",
-       "b": "ROT. It is wet and soft, with food, water and warmth."
+       "b": "ROT. It is wet and soft, with food, water and warmth.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon pickle in salt and oil",
-       "b": "KEEP. The salt holds the water, so decomposers cannot use it."
+       "b": "KEEP. The salt holds the water, so decomposers cannot use it.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of cooked rice left out on a hot day",
@@ -682,15 +703,27 @@
       },
       {
        "f": "Dried red chillies",
-       "b": "KEEP. They are dry, so they have almost no water."
+       "b": "KEEP. They are dry, so they have almost no water.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ripe papaya slice in a closed box",
-       "b": "ROT. It is wet, sweet and soft, and the box keeps it warm and damp."
+       "b": "ROT. It is wet, sweet and soft, and the box keeps it warm and damp.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Uncooked rice in a dry steel dabba",
-       "b": "KEEP. It is dry, so decomposers have no water."
+       "b": "KEEP. It is dry, so decomposers have no water.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leftover sambar rice in a closed tiffin, left on the counter in summer",
@@ -702,7 +735,11 @@
       },
       {
        "f": "Fresh fish left out in the sun",
-       "b": "ROT. It has food and water, and the sun makes it warm."
+       "b": "ROT. It has food and water, and the sun makes it warm.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salted, dried fish: karuvadu in Tamil Nadu, shutki in Bengal",
@@ -980,7 +1017,8 @@
      "art": "Boxes A and B on a kitchen shelf, and box C on a fridge shelf.",
      "caption": "4. A and B on the shelf, C in the fridge. Look every day without opening."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Damp or Dry: what does mould need to eat a chapati?\": one homemade chapati, 3 clear plastic boxes with lids, teaspoon and a little water, tawa and the stove, marker or paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1151,7 +1189,8 @@
      "art": "Two closed boxes side by side on a kitchen shelf, the salt box with a puddle in it.",
      "caption": "3. Look at both boxes every day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pickle Test: does salt keep mould away?\": cucumber, 2 clear plastic boxes with lids, about 2 tablespoons of salt, knife and a board. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1307,7 +1346,8 @@
      "art": "Two bottles each with a balloon stretched over the neck, one balloon standing up and round.",
      "caption": "2. Put a balloon on each. Watch for 4 days."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Balloon Bottle: do rotting peels give off a gas?\": 2 empty plastic water bottles of the same size, 2 balloons of the same size, 3 tablespoons of chopped fruit peel, cup of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1386,7 +1426,8 @@
      "art": "A child drawing a mouldy lemon in a notebook beside a potted plant with brown fallen leaves.",
      "caption": "2. Pick two things you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rot Hunt: find the decomposers at home\": fruit basket, magnifying glass, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1456,7 +1497,8 @@
      "art": "A child's drawing of white threads with tiny black balls on stalks, labelled 'threads' and 'spore cases'.",
      "caption": "2. Draw and label the threads and spore cases."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mould Up Close\": box B from the chapati test, magnifying glass, paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1521,7 +1563,8 @@
      "art": "A child on the phone with an older relative, a notebook open on the table.",
      "caption": "2. Ask an older relative how they kept food."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Keepers: how does our family stop food from rotting?\": your kitchen shelves, older relative, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1595,7 +1638,8 @@
      "art": "A child tearing a newspaper leaf into tiny bits, another sticking bits onto a paper tree.",
      "caption": "2. Tear the leaf smaller and smaller, then feed the plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be the Recyclers: act out a leaf's journey\": big dry leaf, paper labels: leaf, sheet of paper drawn as a tree. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1659,7 +1703,8 @@
      "art": "A child looking through a magnifying glass at a worm cast, a grown-up crouching beside her.",
      "caption": "2. Look closely and count."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Worm Watch after rain (if you have a garden or a park nearby)\": garden, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1712,7 +1757,8 @@
      "art": "A second drawing of the same mushroom with a wide web of white threads under the soil.",
      "caption": "2. Draw it again with the hidden threads."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Hidden Fungus\": paper and a pencil, mushroom from the market. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1836,7 +1882,8 @@
      "art": "Dark crumbly compost tipped onto newspaper beside a potted plant.",
      "caption": "3. On the last day, give the compost to a plant."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bottle Compost: watch peels become soil\": 2-litre plastic bottle, soil from a plant pot that has had a plant in it, dry leaves, chopped vegetable and fruit peels, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1904,7 +1951,8 @@
      "art": "A child's labelled drawing of a compost pot with arrows for air and a tray for drips.",
      "caption": "2. Draw and label your design."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Balcony Compost Pot That Doesn't Smell\": old bucket, dry leaves, soil, cloth or lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1969,7 +2017,8 @@
      "art": "A child pressing a tomato gently to check whether it is still firm.",
      "caption": "2. Check each day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep a Tomato Fresh Without a Fridge\": 3 firm tomatoes of the same ripeness, clay pot. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

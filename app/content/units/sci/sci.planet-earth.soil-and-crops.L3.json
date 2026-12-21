@@ -110,7 +110,7 @@
    "term": "Gully",
    "meaning": "A deep groove cut in the land by fast-running rain water. Many large gullies together make a ravine.",
    "example": "The Chambal valley in central India has many ravines cut by rain water over a long time.",
-   "art": "A steep bare slope with a deep groove cut down it, and brown water running in the groove."
+   "art": "A steep bare slope with a deep groove cut down it; brown water runs in the groove and carries soil to the bottom. Side view, plain brown and green, simple."
   }
  ],
  "explanations": [
@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing of soil: big sand grains, smaller silt grains, tiny clay flakes, a dark bit of humus, a water drop and an air bubble in the gaps, and a root hair passing through.",
-   "context": "What is in a handful of soil? This card lists the parts."
+   "context": "What is in a handful of soil? This card lists the parts.",
+   "tier": "req"
   },
   {
    "concept": "How rock becomes soil",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "Four small pictures: a hot sun over a cracked rock, ice in a crack on a mountain, a root splitting a stone, and pebbles rolling in a river.",
-   "context": "Where did the grains in soil come from? This card explains how solid rock breaks into sand and clay."
+   "context": "Where did the grains in soil come from? This card explains how solid rock breaks into sand and clay.",
+   "tier": "req"
   },
   {
    "concept": "Sand, silt and clay, and why they settle in layers",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A tall jar of water with layers: coarse sand at the bottom, fine silt above it, a thin layer of clay, cloudy water, and small dark bits floating on top.",
-   "context": "Remember the soil jar, where you shook soil in water and let it settle? This card explains why the layers form in that order."
+   "context": "Remember the soil jar, where you shook soil in water and let it settle? This card explains why the layers form in that order.",
+   "tier": "req"
   },
   {
    "concept": "Humus: how dead plants become part of soil",
@@ -168,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of the ground under a tree: whole fallen leaves on top, broken leaf bits below, dark humus below that, and roots reaching up into it.",
-   "context": "Where does the dark part of soil come from? This card explains humus."
+   "context": "Where does the dark part of soil come from? This card explains humus.",
+   "tier": "req"
   },
   {
    "concept": "Earthworms: how their bodies fit life in soil",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A large drawing of an earthworm with labels: rings, tiny bristles on the rings, slimy skin, the thicker band near the front, and the mouth end.",
-   "context": "Earthworms live where no light reaches and there is no open air. How does their body manage? This card explains."
+   "context": "Earthworms live where no light reaches and there is no open air. How does their body manage? This card explains.",
+   "tier": "opt"
   },
   {
    "concept": "What earthworms do for soil",
@@ -196,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a lawn: a worm in a tunnel pulling a leaf down, curly castings on the surface, rain water running down the tunnel, and a root following it.",
-   "context": "Is a worm in the soil good or bad for plants? This card explains what earthworms do."
+   "context": "Is a worm in the soil good or bad for plants? This card explains what earthworms do.",
+   "tier": "rec"
   },
   {
    "concept": "Soils of India and the crops grown in them",
@@ -210,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with four colours: red soil in the south, black soil on the Deccan, pale alluvial soil along the Ganga and the river deltas, and laterite along the west coast, each with a small crop drawn on it.",
-   "context": "Why does soil look red in one part of India and black in another? This card explains, and names a crop for each soil."
+   "context": "Why does soil look red in one part of India and black in another? This card explains, and names a crop for each soil.",
+   "tier": "rec"
   },
   {
    "concept": "Why crops need soil, and why it must be kept",
@@ -224,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "Two hill slopes after rain: one bare, with brown water and soil running off, and one with rows of tea bushes and clear water.",
-   "context": "Plants make food from sunlight, so why do crops need soil at all? This card explains."
+   "context": "Plants make food from sunlight, so why do crops need soil at all? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "How water and wind carry soil away",
@@ -238,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures: brown water cutting a deep gully into a bare slope in the rains, and wind blowing sand across dry fields at the edge of a desert.",
-   "context": "How does soil get carried off? This card explains gullies, ravines and the wind."
+   "context": "How does soil get carried off? This card explains gullies, ravines and the wind.",
+   "tier": "rec"
   },
   {
    "concept": "What lost soil costs",
@@ -260,8 +269,9 @@
      "explanation": "Say check dams must be built in the right place and kept clear of silt, or they stop working after a few years."
     }
    ],
-   "art": "A hillside drain with a small stone check dam, brown water slowing behind it, and green plants growing in the settled soil.",
-   "context": "What happens after the soil washes away? This card explains the costs, and one way to slow the water."
+   "art": "A hillside drain with a small stone check dam across it. Brown water slows behind the dam and settles; green plants grow in the settled soil beside it. Side view, simple, bright.",
+   "context": "What happens after the soil washes away? This card explains the costs, and one way to slow the water.",
+   "tier": "rec"
   },
   {
    "concept": "Roots and soil life sense and choose",
@@ -282,8 +292,9 @@
      "explanation": "These are automatic responses, built in by evolution, like a thermostat switching on. The word 'choice' should be kept for animals with brains."
     }
    ],
-   "art": "A cut-away of a pot: a root bending towards a damp patch, fine white fungus threads wrapped around the root tips, and a worm turning away from a torch beam at the top.",
-   "context": "What are the living things in soil doing down there? This card is about how they sense and choose."
+   "art": "A cut-away of a pot. A root bends towards a damp patch. Fine white fungus threads are wrapped around the root tips. A worm near the top turns away from a torch beam. Simple labels.",
+   "context": "What are the living things in soil doing down there? This card is about how they sense and choose.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -635,51 +646,99 @@
      "items": [
       {
        "f": "A pebble",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of sand",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of atta",
-       "b": "Settles slowly, and the water goes cloudy"
+       "b": "Settles slowly, and the water goes cloudy",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry leaf",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of clay from a potter",
-       "b": "Settles very slowly"
+       "b": "Settles very slowly",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry twig",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of rice flour",
-       "b": "Settles slowly, and the water goes cloudy"
+       "b": "Settles slowly, and the water goes cloudy",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bit of dried cocopeat from a nursery",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pinch of chalk powder",
-       "b": "Settles slowly"
+       "b": "Settles slowly",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A small dead root from a pot",
-       "b": "Floats"
+       "b": "Floats",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grain of uncooked rice",
-       "b": "Sinks at once"
+       "b": "Sinks at once",
+       "img": {
+        "src": "media/cards/soil-and-crops-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -968,7 +1027,8 @@
      "art": "The jar on a shelf the next day with marked layers: sand at the bottom, silt, a thin clay layer, clearer water and dark bits floating on top.",
      "caption": "3. Leave it still. Mark and measure the layers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Soil Jar: what is soil made of?\": clear jar with a tight lid and straight sides, soil from a flower pot, water from the tap, few drops of dish-washing liquid. This helps the grains come apart. You can leave it out, ruler, second jar and a second soil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1114,7 +1174,8 @@
      "art": "Water poured on both cups: a puddle on the packed cup, and the tunnel cup already dry on top with bubbles.",
      "caption": "3. Pour the same water on both and time it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Worm Tunnels: do holes help rain soak into packed soil?\": two plastic cups or steel tumblers of the same size, dry soil from a pot, pencil or a thin stick, tablespoon, clock or a phone with a stopwatch, tray or newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1225,7 +1286,8 @@
      "art": "Rounded chalk pieces and white powder on a dark plate, beside milky water in a strainer.",
      "caption": "3. Compare the pieces and the powder."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rock to Grains: does knocking break rock into smaller pieces?\": two sticks of white school chalk. Chalk is made of minerals dug out of rock, two steel tiffin boxes or plastic boxes with tight lids, little water, sieve or a tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1332,7 +1394,8 @@
      "art": "A child's palm with a pinch of wet soil being rubbed by a finger.",
      "caption": "2. Wet a pinch and rub it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil Detective: look, feel and smell\": two spoons of soil from a pot, sheet of white paper, toothpick, magnifying glass, few drops of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1442,7 +1505,8 @@
      "art": "The same bottle after a week, the stripes blurred, dark tunnels against the side and leaves pulled down.",
      "caption": "2. After a week, look at the tunnels and stripes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Worm Window: watch earthworms mix layers (if you can get earthworms)\": large clear plastic bottle, dark pot soil and pale sand, handful of fallen leaves and a few vegetable peels, four, sheet of black paper or newspaper and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1510,7 +1574,8 @@
      "art": "The coloured map with small cards of ragi, rice, groundnut, cotton and cashew placed on it.",
      "caption": "2. Put each crop on its soil."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soil Map of India: match the soil to the crop\": map of India: draw a simple outline by hand, colour pencils: red, ragi. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1563,7 +1628,8 @@
      "art": "Old stone steps worn smooth and dipped in the middle.",
      "caption": "2. Look for worn places."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rock Hunt at Home: what is wearing away?\": your home: the kitchen counter, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1620,7 +1686,8 @@
      "art": "Water sitting in a puddle on hard soil in one pot, and soaking into dark soil in another.",
      "caption": "2. Pour water. Does it soak in?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pot Check: is the soil in our pots tired?\": potted plants at home, mug of water, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1696,7 +1763,8 @@
      "art": "A small clay diya drying on a sunny windowsill.",
      "caption": "3. Shape it and dry it in the sun."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: two cups of garden soil, a sieve, a large jar, a bowl, and a jug of water. Each apart and easy to tell. Bright, simple notebook style, objects only."
   }
  ],
  "projects": [
@@ -1812,7 +1880,8 @@
      "art": "The two pots after three weeks: small pale seedlings in the sand, tall green methi in the soil, and a ruler.",
      "caption": "2. Count and measure every week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sand or Soil: do methi seedlings need humus?\": two small pots or two cut-down plastic bottles with holes in the bottom, clean sand, dark pot soil mixed with compost or vermicompost, methi seeds, ruler and a notebook, sunny windowsill or balcony. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1883,7 +1952,8 @@
      "art": "The same tray covered with dry leaves, and clear water in the bowl.",
      "caption": "2. Protect the soil and test again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stop the Soil Washing Away\": chopping board or a flat tray, pot soil, two books, steel tumbler of water and a second tumbler, bucket or a bowl at the low end, things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1945,7 +2015,8 @@
      "art": "Water dripping from the three cups, with a lot in the sand tumbler and a little in the compost tumbler.",
      "caption": "2. Pour water and compare what drains out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mix the Best Pot Soil\": three plastic cups with three holes poked in the bottom by a grown-up, three steel tumblers, sand, spoon and a measuring cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

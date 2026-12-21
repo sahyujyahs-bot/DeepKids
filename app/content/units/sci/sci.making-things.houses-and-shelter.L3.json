@@ -97,7 +97,7 @@
    "term": "Earthquake",
    "meaning": "A sudden shaking of the ground, caused by huge blocks of rock deep under the ground slipping past each other.",
    "example": "In January 2001, a big earthquake shook Kutch in Gujarat.",
-   "art": "A cracked road and a gently shaking house, with wavy lines under the ground."
+   "art": "A cracked road beside a small house shown tilting slightly, with wavy lines under the ground showing the shaking. Two blocks of rock drawn deep below, sliding past each other with arrows. Simple cross-section."
   },
   {
    "term": "Terracotta",
@@ -109,13 +109,13 @@
    "term": "Mortar",
    "meaning": "Mortar is a wet paste put between bricks that dries hard and holds them together. Today it is usually made of cement, sand and water.",
    "example": "A mason in your street spreads grey mortar on top of a brick and presses the next brick down on it. By next day the wall is firm.",
-   "art": "A mason's trowel spreading grey paste on a brick wall."
+   "art": "A mason's steel trowel spreading grey mortar on top of a brick wall; the next brick waits beside it. Close view of the wall, bright and simple. No people, only the tool and bricks."
   },
   {
    "term": "Model",
    "meaning": "A model is a small copy of something real. It shows one or two ideas about the real thing, and leaves the rest out.",
    "example": "A clay house with a sloping roof shows where rain runs off, but it cannot show how many people live inside.",
-   "art": "A small clay house with a tilted card roof, on a table beside a spoon of water."
+   "art": "On a table, a small clay house with a sloping card roof, and beside it a spoon over a cup of water ready to be poured on the roof. Simple, bright, top-side view."
   }
  ],
  "explanations": [
@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A baya weaver nest hanging from a thin branch over a pond, with a long entrance tube at the bottom.",
-   "context": "This card says what a shelter is for, and shows that birds and ants build shelters too."
+   "context": "This card says what a shelter is for, and shows that birds and ants build shelters too.",
+   "tier": "req"
   },
   {
    "concept": "Why a triangle keeps its shape",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "Three card frames side by side: a square leaning into a diamond, a square with one diagonal strip staying square, and a triangle staying the same.",
-   "context": "This card explains what you saw in the Push Test: why the square leaned and the triangle did not."
+   "context": "This card explains what you saw in the Push Test: why the square leaned and the triangle did not.",
+   "tier": "req"
   },
   {
    "concept": "Houses are built from what is near",
@@ -163,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with five small houses drawn on it: Kerala, Assam, Ladakh, the Nilgiris and Kutch.",
-   "context": "This card is about why homes in different parts of India look so different."
+   "context": "This card is about why homes in different parts of India look so different.",
+   "tier": "rec"
   },
   {
    "concept": "Roofs and rain",
@@ -177,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A side view of roof tiles overlapping, upper over lower, with blue arrows of rain running from tile to tile and off the edge.",
-   "context": "This card explains what the Rain on the Roof test and the tile test show: why roofs slope, and which way tiles must overlap."
+   "context": "This card explains what the Rain on the Roof test and the tile test show: why roofs slope, and which way tiles must overlap.",
+   "tier": "rec"
   },
   {
    "concept": "Wind and earthquakes push sideways",
@@ -191,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A small model house on a tray being shaken, with sideways arrows, and a diagonal brace inside its walls.",
-   "context": "This card explains why sideways pushes from wind and earthquakes are the hardest for a house."
+   "context": "This card explains why sideways pushes from wind and earthquakes are the hardest for a house.",
+   "tier": "rec"
   },
   {
    "concept": "New designs: less material, more comfort",
@@ -219,7 +224,8 @@
     }
    ],
    "art": "A brick wall with a pattern of gaps letting sunlight and breeze through into a cool room.",
-   "context": "This card is about new designs for homes, and a real argument about which materials are best."
+   "context": "This card is about new designs for homes, and a real argument about which materials are best.",
+   "tier": "rec"
   },
   {
    "concept": "Safety rules when building and at home",
@@ -233,7 +239,8 @@
    ],
    "perspectives": [],
    "art": "A woman builder on a site wearing a yellow helmet, strong boots and a bright orange jacket, carrying bricks.",
-   "context": "This card lists the main safety rules for building, and why each one matters."
+   "context": "This card lists the main safety rules for building, and why each one matters.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -356,10 +363,10 @@
   ],
   "art": [
    "A sunny terrace in Madurai with long casuarina poles being unloaded from a lorry, and a boy and a girl carrying coir rope.",
-   "A frame of poles on a terrace at night, all leaning the same way in the wind, the squares between them squashed into diamonds.",
+   "A frame of bamboo poles on a terrace at night, all leaning the same way in the wind, the squares between them squashed into diamonds. Rope lashings at the corners, starry sky. No people.",
    "A woman with a torch on the terrace floor, pushing a little square of broom sticks, which has leaned flat, beside a little triangle.",
    "The boy on a ladder tying a long pole diagonally across the frame, the girl passing up rope, the woman holding the torch, the sky turning grey.",
-   "The finished pandal covered in white cloth and flower strings, guests eating on banana leaves underneath."
+   "A finished pandal covered in white cloth and strings of flowers. Underneath, guests sit in rows eating on banana leaves. Bright festival colours, simple, shown from the front."
   ]
  },
  "games": [
@@ -579,19 +586,35 @@
      "items": [
       {
        "f": "a square",
-       "b": "LEAN. Its corners can turn."
+       "b": "LEAN. Its corners can turn.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a triangle",
-       "b": "STAND. Three fixed sides make only one shape."
+       "b": "STAND. Three fixed sides make only one shape.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a square with one diagonal strip",
-       "b": "STAND. The strip splits it into two triangles."
+       "b": "STAND. The strip splits it into two triangles.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a rectangle",
-       "b": "LEAN. Its corners can turn."
+       "b": "LEAN. Its corners can turn.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a rectangle with a cross of two diagonal strips",
@@ -599,11 +622,19 @@
       },
       {
        "f": "a row of three squares",
-       "b": "LEAN. Every square can turn into a diamond."
+       "b": "LEAN. Every square can turn into a diamond.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a row of three triangles",
-       "b": "STAND. Every part is a triangle."
+       "b": "STAND. Every part is a triangle.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a ladder-shaped frame: two long sides joined by three rungs",
@@ -611,19 +642,35 @@
       },
       {
        "f": "a gate with no diagonal plank",
-       "b": "LEAN. It is only a rectangle."
+       "b": "LEAN. It is only a rectangle.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a gate with a diagonal plank",
-       "b": "STAND. The plank is a brace."
+       "b": "STAND. The plank is a brace.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a tall thin rectangle",
-       "b": "LEAN. A tall rectangle still has turning corners."
+       "b": "LEAN. A tall rectangle still has turning corners.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a pentagon (five sides)",
-       "b": "LEAN. It has no strips inside."
+       "b": "LEAN. It has no strips inside.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "a pentagon with two diagonal strips from one corner",
@@ -631,7 +678,11 @@
       },
       {
        "f": "a hexagon (six sides)",
-       "b": "LEAN. It has no strips inside."
+       "b": "LEAN. It has no strips inside.",
+       "img": {
+        "src": "media/cards/houses-and-shelter-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -880,7 +931,8 @@
       "emoji": "◪"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Push Test: square frame or triangle frame?\": empty cereal, one longer card strip, brass split pins, ruler with centimetres, cello tape, sharp pencil or the point of a geometry-box compass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -994,7 +1046,8 @@
      "kid": "Say what you think now. Say what you saw. Say why.",
      "parent": "A strong answer gives the times, says water flows downhill, and links steep roofs to places with heavy rain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rain on the Roof: how steep should it be?\": flat plastic tray with a very low or no rim, books of about the same thickness, tablespoon and a cup of water, bowl or a cloth, phone stopwatch or a clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1102,7 +1155,8 @@
       "why": "Water runs downhill. If each higher tile covers the top of the one below, water runs off one tile onto the outside of the next and never reaches an edge it can slip under. In the tile test, roof B had each lower tile on top. Water got in at every edge, and the tissue got wet."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Should the Tiles Overlap?\": two clean, two pieces of card, cello tape, two paper tissues or sheets of newspaper, few books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -1226,7 +1280,8 @@
      ],
      "parent": "If the water is still cloudy after a day, that is normal. It is the finest clay. Wait another day if you like."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a clear plastic jar with a lid, three spoons of soil heaped in a small bowl, a cup of water, a ruler, a pencil and a sheet of paper. Each apart, bright notebook style."
   }
  ],
  "activities": [
@@ -1300,7 +1355,8 @@
      "kid": "Draw your home. Label the roof, the walls, the door and the windows.",
      "parent": "A flat may show only a wall with windows and a door. That is fine. Windows and doors let in light and fresh air. If a room has only one small window, ask where the stale air goes."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Is Our Home Made Of? A home walk\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1365,7 +1421,8 @@
       "why": "A triangle cannot change shape unless a side changes length. So a bridge made of triangles stays firm under heavy trains and in the wind, and uses less steel than a solid wall would. The wind does pass through the gaps, which also helps, but the main reason is that triangles stay firm."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Triangle Hunt\": notebook and pencil, phone or book with photos of a bridge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1419,7 +1476,8 @@
      "kid": "Why do city families often live in flats, one on top of another?",
      "parent": "A city has many people and little land. Building upwards gives many homes on one small piece of land."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Homes of India: match the house to the place\": six place cards from the game Build It Right, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1481,7 +1539,8 @@
       "why": "Builders walk where nails, sharp stones and broken glass lie. Strong boots protect their feet."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Safety Walk: find the dangers at home\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1536,7 +1595,8 @@
      "kid": "Name one job that your home and the nest both do.",
      "parent": "Both keep off rain and sun, keep young ones safe, and keep out hunters."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Else Builds a Home?\": photos of a baya weaver nest, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1613,7 +1673,8 @@
      ],
      "parent": "The water runs down the slope and off the edge, which is why real roofs slope. Windows let in light and fresh air. A model leaves things out. It has no people, no furniture and no real weather, so it can show only one or two ideas."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, top view: a lump of clay, a flat card or lid, a folded piece of card, a spoon, a cup of water, and a pencil. Each apart and easy to tell. Bright, simple notebook style, objects only."
   }
  ],
  "projects": [
@@ -1719,7 +1780,8 @@
       "why": "A stick from corner to corner, called a brace, turns the leaning square into two triangles, and triangles cannot lean. More tape helps only a little, because a taped corner can still bend."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Newspaper Hut You Can Sit In\": old newspapers, cello tape or brown packing tape, thin stick or pencil, old bedsheet or dupatta, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1795,7 +1857,8 @@
      "art": "The fan blowing on the tower, a child timing 30 seconds on a phone, and a measuring tape beside the tower.",
      "caption": "2. Test it in the fan's wind for 30 seconds."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tower That Stands in the Fan's Wind\": 10 sheets of newspaper, 1 metre of cello tape, table fan, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1862,7 +1925,8 @@
      "art": "Water 3 cm deep in the tub, flowing under the stilt house, the tissue on the floor still dry.",
      "caption": "2. Flood the tray slowly. Is the tissue still dry?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Flood-Proof House\": large tray or a plastic tub, jug of water, paper cups, small square of tissue paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -74,7 +74,8 @@
      "explanation": "In groups such as Navdanya, farmers keep and share old seeds as a living inheritance of their villages. A seed is the memory of generations of care."
     }
    ],
-   "art": "A big drawing of a chana seed opened up, with the seed coat, a tiny baby plant at one edge, and the two big halves full of food."
+   "art": "A big drawing of a chana seed opened up, with the seed coat, a tiny baby plant at one edge, and the two big halves full of food.",
+   "tier": "req"
   },
   {
    "concept": "The root comes out first",
@@ -97,7 +98,8 @@
      "explanation": "Found tiny heavy grains in the root tip that settle and sense which way is down. Some say a plant has a kind of intelligence, and some call it automatic."
     }
    ],
-   "art": "Four chana seeds in a row on a plate, from left to right: a fat seed, a seed with a short root, a seed with a long root, and a seed with a long root and a curled shoot."
+   "art": "Four chana seeds in a row on a plate, from left to right: a fat seed, a seed with a short root, a seed with a long root, and a seed with a long root and a curled shoot.",
+   "tier": "req"
   },
   {
    "concept": "A seed grows into the same kind of plant as the plant that made the seed",
@@ -120,7 +122,8 @@
      "explanation": "Know that seeds saved from a hybrid crop do not grow true. They give plants unlike the parent, so the same kind of plant is not always the same."
     }
    ],
-   "art": "Three pairs side by side: a pumpkin seed and a pumpkin plant, a tamarind seed and a tamarind tree, and a mango stone and a mango tree."
+   "art": "Three pairs side by side: a pumpkin seed and a pumpkin plant, a tamarind seed and a tamarind tree, and a mango stone and a mango tree.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -218,7 +221,7 @@
   ],
   "art": [
    "A girl, a small boy and their grandmother on a city terrace with washing on a line, looking at a tiny heart-leafed plant growing out of a crack in a water tank wall.",
-   "A grandmother gently scraping a wall crack with a hairpin, showing a long thin white root going deep into the crack.",
+   "A hairpin scraping at a wall crack, showing a long thin white root going deep into the crack with a small green leaf at the top.",
    "A girl holding an old paint tin that holds a small peepal plant, and a boy pouring water from a steel tumbler."
   ]
  },
@@ -800,7 +803,8 @@
      ],
      "parent": "Ask your child what they found out (the root comes first), how they know (the records in a row) and why it is so (the root needs to drink and hold on). Chana can take 6 to 10 days to show above the soil, so wait a few days if seed 5 is not up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Peek Under the Soil: what does a seed do first?\": whole chana seeds, bowl of water, small plastic box, soil from a pot plant, 5 toothpicks or ice-cream sticks, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -926,7 +930,8 @@
      ],
      "parent": "A big seed takes longer to soak up enough water, which is probably part of why rajma are slower. The kind of seed matters too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Big Seed, Small Seed: who sprouts first?\": 6 rajma, 3 small bowls, steel plate with 2 layers of kitchen tissue or an old cotton hanky, spoon and a cup of water, tea strainer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1012,7 +1017,8 @@
      ],
      "parent": "Raw groundnuts sprout. Roasted ones do not, because heat kills the baby plant inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed Feely Bag\": cloth bag, whole seeds: rajma, steel plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1073,7 +1079,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a few seeds of different sizes laid in a row from smallest to biggest, such as rai, moong and a bean, and a strip of paper marked as a ruler."
   },
   {
    "id": "a3",
@@ -1147,7 +1154,8 @@
      "kid": "Spread the seeds out to dry. Soon we will plant them.",
      "parent": "Fresh seeds can also be planted straight away. Seeds from a store-bought pumpkin or melon usually sprout well."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What's in the Pumpkin? Save seeds to plant\": seeds scooped out of a pumpkin, sieve or a steel plate, newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1265,7 +1273,8 @@
      ],
      "parent": "If you have a balcony or a big pot, move one plant to a bigger pot. Pumpkin plants climb and spread, and need space."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Plant a Seed from Your Plate\": 4 seeds from a pumpkin, paper cup or a cut-off plastic bottle with 3 small holes poked in the bottom, soil from a pot plant, saucer under the cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1355,7 +1364,8 @@
      },
      "wait": "Check every day for three days."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water While We Sleep\": moong seeds, kitchen tissue or a cotton hanky, strip of old cotton cloth, steel tumbler of water, plate or a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

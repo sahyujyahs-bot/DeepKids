@@ -1,0 +1,30 @@
+{
+ "unit": "sci.habitats.where-life-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In the hills of southern Karnataka, Soliga craftspeople have made furniture from lantana stems. A research group called ATREE helped to train them. The work earns money and clears forest at the same time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.explanation",
+   "value": "Each land has native beings who belong with it, and people's lives and feelings take shape from that land."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Purananuru 192, by the Tamil poet Kaniyan Pungunranar, from the Sangam age, in the early centuries of the Common Era or before"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Each kind of land has their own flower, tree, bird and animal, and the lives of people take shape from the land where they live."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Cashew nuts and other nuts can cause serious allergies, so look at them and do not eat them in this activity."
+  }
+ ]
+}

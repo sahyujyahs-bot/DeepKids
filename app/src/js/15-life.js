@@ -20,15 +20,26 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// what the child likes: the interests, and the books and games they have at home
+const likesNow = () => [...intSt(), ...(S.inv || []).map((i) => ({ t: i.name.replace(/([a-z])([A-Z])/g, "$1 $2") }))];
 // what a family searches for becomes an interest, with its units: any track, from Today or the Library
 function searchInterest(q) {
   q = (q || "").trim().slice(0, 40);
-  if (q.length < 3 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (
+    q.length < 3 ||
+    isQuestion(q) ||
+    q.split(/\s+/).length > 4 ||
+    intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())
+  )
+    return;
   if (!lifeGuess(q).links.length && !topicHits(q).length) return;
   addInterest(q);
   save();
   toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
 }
+// the box to type a new interest in
+const intAddRow = () =>
+  `<span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span>`;
 // the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
 const intBox = () =>
   `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
@@ -36,9 +47,7 @@ const intBox = () =>
       (x) =>
         `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
     )
-    .join(
-      "",
-    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span></div>`;
+    .join("")}</span>${intAddRow()}${lensChips()}${matchAfter("int")}</div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -115,18 +124,21 @@ const lifeHappened = (text) =>
 function lifeUnitsFor(words, chosen, n, topics) {
   const W = [...words].filter((w) => !SHELF_SKIP.has(w));
   if (!W.length) return [];
-  return lifePool()
-    .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
-    .map((p) => {
-      const x = DATA.units?.[p.k.slice(5)],
-        head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
-        about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
-      return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
-    })
-    .filter((p) => p.n && !chosen.some((l) => l.k === p.k))
-    .sort((a, b) => b.n - a.n)
-    .slice(0, n)
-    .map((p) => p.k);
+  return (
+    lifePool()
+      .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
+      .map((p) => {
+        const x = DATA.units?.[p.k.slice(5)],
+          head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
+          about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
+        return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
+      })
+      // one shared word in a long summary is chance, not a match: it takes a word in the title or topic, or two in the summary
+      .filter((p) => p.n >= 2 && !chosen.some((l) => l.k === p.k))
+      .sort((a, b) => b.n - a.n)
+      .slice(0, n)
+      .map((p) => p.k)
+  );
 }
 // one slip of the keyboard still matches ("atheletics" is "athletics"): the same but for one letter more, fewer, different or swapped
 const lifeNear = (a, b) => {
@@ -240,7 +252,10 @@ async function lifeRecord(m, quiet) {
   // the topics replace the form or check-in that saved it, so Back returns to where the parent was
   if (!quiet && sheet.open) {
     ui.sheet = { mode: "moment", id: m.id, busy: true };
-    renderSheet(true);
+    sheet.close(); // the moment is a page: the form's window closes under it
+    render();
+    scrollTo(0, 0);
+    updBack();
   } else if (!quiet) openSheet({ mode: "moment", id: m.id, busy: true });
   await lifeLink(m);
   if (ui.sheet?.id === m.id) ui.sheet.busy = false;
@@ -279,13 +294,19 @@ const lifeInPlan = (k) => {
   return !!u && plannedUnits(u.subj).some((z) => z.k === u.k);
 };
 // the topics a moment links to that are not yet in the plan or the queue
-const lifeToAdd = (m) => m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u && !lifeInPlan(l.k));
-function lifeLinkRow(m, l, i) {
+const lifeNew = (m) => m.links.filter((l) => !m.queued.includes(l.k) && lifeTarget(l.k).u && !lifeInPlan(l.k));
+// ...and of those, the ones still ticked (all of them until the family unticks one)
+const lifeToAdd = (m) => lifeNew(m).filter((l) => !(ui.lifeOff || {})[m.id + ":" + l.k]);
+// one topic of a moment: a tick box (locked and ticked when it is already in the plan), its name, and where it stands
+function lifeLinkRow(m, l) {
   const x = lifeTarget(l.k);
   if (!x.name) return "";
   const q = m.queued.includes(l.k),
-    plan = !q && lifeInPlan(l.k);
-  return `<div class="lifelink"><div>${lifeOpen(x)} <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div>${q ? `<span class="xs muted">In Up next</span>` : `<span class="xs muted">${plan ? "Later in your plan" : x.u ? "Not in your plan yet" : ""}</span><button class="link xs" data-act="lifex" data-id="${m.id}" data-i="${i}" aria-label="Remove ${esc(x.name)}">Remove</button>`}</div>`;
+    plan = !q && lifeInPlan(l.k),
+    have = q || plan,
+    on = have || !(ui.lifeOff || {})[m.id + ":" + l.k],
+    say = q ? "In Up next" : plan ? "Already in your plan" : x.u ? "Not in your plan yet" : "";
+  return `<div class="lifelink"><label class="lifetick"><input type="checkbox" data-act="lifetick" data-id="${m.id}" data-k="${esc(l.k)}" ${on ? "checked" : ""} ${have || !x.u ? "disabled" : ""} aria-label="${esc(x.name)}"></label><div>${lifeOpen(x)} <span class="xs muted">${esc(lifeSubj(l.k))}${x.tag && x.u ? " · " + esc(chT(x.u)) : ""}</span>${l.why ? `<p class="sm">${esc(l.why)}</p>` : ""}</div><span class="xs lifesay ${have ? "have" : ""}">${say}</span></div>`;
 }
 function momentView() {
   const m = lifeBy(ui.sheet.id);
@@ -297,8 +318,9 @@ function momentView() {
   return `<section class="sec"><span class="eyebrow">${LIFEK[m.kind][0]} ${esc(LIFEK[m.kind][1])} · ${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}</span><h2>${esc(m.title)}</h2>${m.text ? `<p class="sm">${esc(m.text)}</p>` : ""}
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
    ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
-   <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l, i) => lifeLinkRow(m, l, i)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
-   ${left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "“" + esc(lifeTarget(left[0].k).name.split(":")[0]) + "”" : "these " + left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
+   <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l) => lifeLinkRow(m, l)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
+   <section class="sec">${matchPanel((m.title + " " + (m.text || "")).trim(), { units: false, ai: !linked })}</section>
+   ${lifeNew(m).length ? (left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "“" + esc(lifeTarget(left[0].k).name.split(":")[0]) + "”" : left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : `<p class="sm muted">Nothing ticked. Tick a topic to add it to Up next.</p>`) : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
 }
 // what an interest taught the app: its topics, each with the day its lesson comes up
 function interestView() {
@@ -361,30 +383,88 @@ function lifeQueue(id) {
   commit();
   renderSheet();
 }
+/* Profile: everything about the family in one place. The hub lists its parts (ui.prof says which is open); it opens
+   from the four-square button at the top and from the face at the top of Progress */
+const PROF = {
+  child: ["Child", () => `${S.child || "Your child"}${S.age ? ", " + S.age : ""} · interests and classes`],
+  parent: ["Parent", () => `${pname() || "You"} · wake-up and prep times, languages at home`],
+  plan: ["Plan settings", () => `${trackName()} · subjects, timetable and pace`],
+  app: ["App settings", () => "Walkthrough, sounds, calendar link, your data"],
+  voice: ["Voice", () => "How IAm sounds, reading aloud, AI Tutor credits"],
+  sub: ["Subscription", () => "Your plan and AI credits"],
+};
+// the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
+function profInterests() {
+  return `<div class="intbox">${intSets(
+    intSt().map((x) => x.t),
+    ui.pset ?? 0,
+    (n) => `data-act="inttoggle" data-t="${esc(n)}"`,
+    (i) => `data-act="intset" data-i="${i}"`,
+  )}${intAddRow()}</div>`;
+}
+// the profile button and the Child page: their photo, or a friendly drawing of a smiling face
+const AVATAR = `<svg class="avatar" viewBox="0 0 48 48" role="img" aria-label="Profile"><circle cx="24" cy="24" r="24" fill="#ffd9a8"/><path d="M8 48c1-9 8-13 16-13s15 4 16 13z" fill="#e8564a"/><circle cx="24" cy="21" r="10" fill="#8a5a3c"/><circle cx="24" cy="23" r="8.5" fill="#f2b98d"/><path d="M14.5 21c0-7 5-10 10-10s9 3 9 9c-4-1-9-4-12-6-2 3-4 6-7 7z" fill="#3b2a24"/><circle cx="20.5" cy="23.5" r="1.3" fill="#3b2a24"/><circle cx="27.5" cy="23.5" r="1.3" fill="#3b2a24"/><path d="M20.5 27c2 2 5 2 7 0" stroke="#3b2a24" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="18" cy="26.5" r="1.6" fill="#f08a7a" opacity=".6"/><circle cx="30" cy="26.5" r="1.6" fill="#f08a7a" opacity=".6"/></svg>`;
+const meAvatar = () => (S.photo ? `<img class="avatar" src="${esc(S.photo)}" alt="Profile">` : AVATAR);
+async function setPhoto(file) {
+  S.photo = await shrinkPhoto(file, 160);
+  sfx("ok");
+  commit();
+}
+function profChild() {
+  const C = evSorted().filter((e) => e.kind === "class" || e.kind === "online");
+  return `<div class="card"><div class="avrow">${meAvatar()}<div class="col"><label class="btn soft sm pointer">${icon("plus")}${S.photo ? "Change photo" : "Add a photo"}<input type="file" accept="image/*" data-selfpic hidden></label>${S.photo ? `<button class="link sm self-start" data-act="photodel">Use the drawing</button>` : ""}</div></div><div class="fgrid"><div class="field"><label for="sName">Name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sAge">Age</label><input class="inp" id="sAge" type="number" min="3" max="18" value="${esc(S.age || "")}"></div></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
+   ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests(), true)}
+   ${planFold("Classes", `${C.length} added: tuitions, activity classes, online school`, `${C.length ? C.map(evRow).join("") : `<p class="note">None yet. Add a tuition, a swimming or music class, or an online school, with its days and times.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add a class</button>`)}`;
+}
+// Plan settings, in the order a family thinks about it: the track, the subjects, the day's rhythm, and when it begins
+function profPlan() {
+  return `<div class="planstack">
+   <section class="sec">${trackCard()}${dayFitNote()}</section>
+   ${subjectsCard()}
+   <section class="sec">${rfTiming()}</section>
+   ${planUpdateCard()}
+   ${acctLine()}</div>`;
+}
+// one row of the Profile menu: the hub on a phone, the left menu on a wide screen
+const profRow = ([p, [name, sub]], now) =>
+  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : p === "voice" ? "sound" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
+// a guest sees the sign-in first; once signed in, the log-in sits under Subscription
+const profMenu = (now) =>
+  `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
+    .map((x) => profRow(x, now))
+    .join("")}${delGrp()}`;
+const WIDEMQ = matchMedia("(min-width: 900px)");
+function profileView() {
+  const wide = WIDEMQ.matches,
+    k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
+  setSheetTitle(k ? PROF[k][0] : "Profile");
+  if (!k) return `<div class="profnav">${profMenu("")}</div>`;
+  const body = {
+    child: profChild,
+    parent: parentView,
+    plan: profPlan,
+    app: appSetBody,
+    voice: voiceBody,
+    sub: subBody,
+  }[k]();
+  // a wide screen keeps the menu on the left and opens each part on the right
+  if (wide)
+    return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
+  return body;
+}
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
-  const I = intSt(),
-    K = lifeSkills(),
+  const K = lifeSkills(),
     M = lifeSt()
       .slice()
       .sort((a, b) => (a.date < b.date ? 1 : -1)),
     mx = Math.max(1, ...K.map((x) => x.mins));
-  return `<section class="sec"><button class="btn" data-act="lifeadd">＋ Something they did or said</button></section>
-   <section class="sec"><div class="sech"><h3>Interests</h3><span class="xs muted">${I.length}</span></div>${
-     I.length
-       ? `<div class="card" style="gap:0">${I.map((x) => {
-           const T = x.links.map((l) => lifeTarget(l.k)).filter((t) => t.name),
-             left = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u);
-           return `<div class="introw"><div><b>${esc(x.t)}</b>${T.length ? `<p class="xs muted">Topics: ${T.map((t) => esc(t.name)).join(" · ")}</p>` : `<p class="xs muted">No topic found yet. Research papers and projects on it are picked first.</p>`}</div><div class="row">${left.length ? `<button class="btn soft sm" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : x.queued.length ? `<span class="xs muted">✓ In the queue</span>` : ""}<button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div></div>`;
-         }).join("")}</div>`
-       : `<p class="sm muted">Tell the Planner what your child loves (“She is interested in stitching and space”), and DeepKids links it to topics.</p>`
-   }</section>
-   <section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
-     K.length
-       ? `<div class="col" style="gap:10px">${K.map((x) => `<div class="hbar"><span class="sm"><b>${esc(x.name)}</b> · ${esc(SKILLCAT[x.cat] || "Skill")} · ${x.n} session${x.n === 1 ? "" : "s"}, ${hmin(x.mins)} since ${esc(fmt(x.from))}</span><div class="hb"><i style="width:${(x.mins / mx) * 100}%"></i></div></div>`).join("")}</div>`
-       : `<p class="sm muted">Swimming, badminton, music, art, yoga: mark a class done on Today, or add one here, and its hours build up as a skill.</p>`
-   }</section>
-   <section class="sec"><div class="sech"><h3>Learning from life</h3><span class="xs muted">${M.length}</span></div>${
+  return `<section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
+    K.length
+      ? `<div class="col" style="gap:10px">${K.map((x) => `<div class="hbar"><span class="sm"><b>${esc(x.name)}</b> · ${esc(SKILLCAT[x.cat] || "Skill")} · ${x.n} session${x.n === 1 ? "" : "s"}, ${hmin(x.mins)} since ${esc(fmt(x.from))}</span><div class="hb"><i style="width:${(x.mins / mx) * 100}%"></i></div></div>`).join("")}</div>`
+      : `<p class="sm muted">Swimming, badminton, music, art, yoga: mark a class done on Today, or add one here, and its hours build up as a skill.</p>`
+  }</section>
+   <section class="sec"><div class="sech"><h3>Learning from life</h3><button class="link sm" data-act="lifeadd">＋ Add one</button></div>${
      M.length
        ? `<div class="card" style="gap:0">${M.map((m) => `<button class="menurow" data-act="lifeopen" data-id="${m.id}"><span class="fs6">${LIFEK[m.kind][0]}</span><span><b>${esc(m.title)}</b><br><span class="xs muted">${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}${m.links.length ? ` · ${m.links.length} topic${m.links.length === 1 ? "" : "s"}` : ""}</span></span>${icon("next")}</button>`).join("")}</div>`
        : `<p class="note">Nothing yet. Cooking, gardening, a trip, a big question: add it and see what it teaches.</p>`
@@ -430,8 +510,25 @@ function lifeTranscript() {
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  intset(b) {
+    ui.pset = ui.pset === +b.dataset.i ? -1 : +b.dataset.i;
+    sfx("tap");
+    render();
+  },
+  inttoggle(b) {
+    const x = intSt().find((y) => y.t === b.dataset.t);
+    if (x) S.interests = intSt().filter((y) => y !== x);
+    else addInterest(b.dataset.t);
+    sfx(x ? "flip" : "win");
+    commit();
+  },
+  photodel() {
+    delete S.photo;
+    sfx("flip");
+    commit();
+  },
   lifeadd(b, e, a, k) {
-    ui.lf = { kind: "did" };
+    ui.lf = { kind: b.dataset.k || "did", title: b.dataset.title || "" };
     openSheet({ mode: "lifeadd" });
   },
   lifekind(b, e, a, k) {
@@ -460,8 +557,14 @@ Object.assign(ACT, {
     const v = (b.closest(".intbox")?.querySelector("input")?.value || "").trim().slice(0, 40);
     if (!v) return;
     addInterest(v);
+    ui.mq = { k: "int", q: v };
     sfx("ok");
     commit();
+  },
+  profile(b) {
+    ui.prof = b.dataset.p || "";
+    sfx("flip");
+    openSheet({ mode: "profile" });
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);
@@ -472,12 +575,12 @@ Object.assign(ACT, {
   lifeq(b, e, a, k) {
     lifeQueue(b.dataset.id);
   },
-  lifex(b, e, a, k) {
-    const m = lifeBy(b.dataset.id);
-    if (m) m.links.splice(+b.dataset.i, 1);
-    sfx("flip");
-    toast("Link removed");
-    commit();
+  lifetick(b) {
+    const o = (ui.lifeOff = ui.lifeOff || {}),
+      key = b.dataset.id + ":" + b.dataset.k;
+    if (b.checked) delete o[key];
+    else o[key] = 1;
+    sfx("tap");
     renderSheet();
   },
 });

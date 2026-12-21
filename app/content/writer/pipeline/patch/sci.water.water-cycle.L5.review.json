@@ -1,0 +1,322 @@
+{
+ "unit": "sci.water.water-cycle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.examples",
+   "value": [
+    "The oxygen you breathe in was once part of water molecules that a plant or a tiny green sea being split.",
+    "The kangaroo rats of North American deserts may never drink. They live largely on the water their bodies make from dry seeds.",
+    "A cold steel plate held in front of your mouth mists over. Part of that water was made inside your body from food and oxygen."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "How did the Earth get its water?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "Draw the water cycle in a few sketches. Label the four steps, and add a plant and a person."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A lake holds 5,000 cubic metres, and 100 cubic metres flow through each day. How many days does a drop stay?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "Rain: 1,000 millimetres. Run-off: 250. Back to the air: 600. The water stored is ____ millimetres."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "The air holds 1,000 units. In a 365-day year, 36,500 units pass through it. How many days does a unit stay?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Leaf test: A fell 12 millimetres, B 0 and C 2. How much of A's fall went through the leaves?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "Stream A runs brown in July and is dry by March. Stream B, on a forested slope, runs clear most of the year. Why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.a",
+   "value": "Soil and leaves in the forest take in rain and release it slowly as groundwater and springs. Where the ground is bare, rain runs off at once and carries soil, so little is stored for the dry months."
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.p",
+   "value": "Lakes X and Y each hold 1,000 units. Yearly flow: X 10, Y 100. Which holds its water for less time?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "With oil on top, the tumbler with sprigs lost water and the one without sprigs did not. What does this show?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7",
+   "value": {
+    "t": "mcq",
+    "p": "A cyclone moving over land soon weakens. What is the best reason?",
+    "opts": [
+     "Rain on land is heavier",
+     "The land cuts off the warm, damp air that fed it",
+     "Gravity is weaker on land"
+    ],
+    "a": 1,
+    "why": "A cyclone is powered by the heat that vapour from the warm sea gives out as it condenses. Over land that supply of vapour is cut off.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "mcq",
+    "p": "Roots take up water from the soil and leaves let it out as vapour. What is this movement called?",
+    "opts": [
+     "Condensation",
+     "Collection",
+     "Transpiration"
+    ],
+    "a": 2,
+    "why": "Transpiration is the loss of water vapour from a plant, mostly through tiny pores in the leaves.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7",
+   "value": {
+    "t": "count",
+    "p": "Of every 100 litres of Earth's water, 97 are in the sea. How many litres of sea water are in 1,000 litres?",
+    "a": "970",
+    "why": "97 in every 100 is 970 in every 1,000. The sea holds nearly all of the Earth's water.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "The air holds only enough water for about ten days of the world's rain. Yet rain has fallen for billions of years, and the rivers have not run dry or the seas run over. In this lesson you test how fast water leaves through the leaves of a plant, compared with open water. Then you follow water through each of its stores and work out how long it stays in each. You also see how moving water carves and builds the land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "A water budget is a sum for one place. The rain that falls equals the water that runs off, plus the water that returns to the air, plus the change in the water stored there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "They measured heavy and light forms of water in large lakes. From this they worked out that plants carry 80 to 90 parts in every 100 of the water that leaves the land for the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "If plants send so much water up, some of it must come down again as rain. It does. Averaged over the world, about 40 parts in every 100 of the rain on land came from land. Far from the coast the share is higher. Over the Amazon forest, water that blows in from the Atlantic falls as rain. Trees lift it, and it falls again, five or six times before it reaches the Andes mountains. In South India, a computer study found that the forests of the Western Ghats supply about 25 to 40 parts in every 100 of the monsoon rain over Tamil Nadu. In dry years the share was higher."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "Say 1,000 millimetres fall on a field. If 300 run off and 600 go back to the air, then 100 must have gone into storage in the ground."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Meghalaya has India's longest caves. The longest is more than 30 kilometres long."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "A stone icicle usually grows by less than a millimetre a year. Its layers record wet and dry times. One from Mawmluh Cave in Meghalaya recorded a long drought about 4,200 years ago. Geologists named the latest age of the Earth's history 'Meghalayan' after it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "The Hebrew book of Ecclesiastes says that all rivers run into the sea, yet the sea is not full. It says the rivers return to the place they came from."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars in Europe followed the Greek view that rain could not possibly fill the rivers. It fitted what they saw. A river such as the Seine flows all summer, long after rain has stopped, and carries a great deal of water. So they held that sea water creeps through channels under the land, loses its salt, and rises in the mountains as springs. In 1580 Bernard Palissy, a French potter who knew no Latin, argued in a book that springs come from rain that has soaked into the ground. Few scholars listened. In 1674 Pierre Perrault measured it. He caught rain for three years near the head of the Seine and worked out the total falling on the land that drains to the river. It was about six times what the river carried away. Edme Mariotte repeated the work on a larger scale and agreed. In 1687 Edmond Halley measured how fast water evaporates from a pan. He showed that the Sun lifts more than enough from the sea to supply the rain. Writers in India and China had stated the circle long before. These men were the first to test it with numbers."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "The lesson began with a puzzle about a tiny store of water in the air, and ended with a ring that has no first point. Along the way, each thing with its own name turned out to be a stage of one movement. Sea became cloud, cloud became rain, rain went into a leaf, and the leaf gave water back to the cloud. The reader is on that ring too. Consciousness is the ground from which the water and the one who studies it both arise. The cycle is one clear picture of many forms being one. The science shows the flow and the sums. It does not prove the ground, and the other view below says so plainly."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Salt pans at Thoothukudi in Tamil Nadu and in Kutch in Gujarat use the Sun to evaporate sea water in shallow beds. The salt is left behind and raked up. Notice that the salt stays and only the water leaves."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Weather services and farmers plan with the water cycle. The monsoon is water vapour carried inland from the Arabian Sea and the Bay of Bengal. Look at a daily rainfall map on the website of the India Meteorological Department, and notice where the rain is falling."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Water engineers and farmers use the idea of residence time. Water in shallow wells is renewed in years, while water deep in an aquifer may be thousands of years old. A farmer who pumps deep water is using water that rain will not replace in a lifetime."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Cities build drains and lakes to deal with run-off. Tar and roofs send rain to the drains at once. Look at where the water goes on your street after a heavy shower."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "The figures are about right: nearly 97 parts in 100 are in the sea. Nearly all of the rest is ice and water under the ground. Lakes, rivers, soil, the air and living bodies together hold only a tiny share."
+  },
+  {
+   "op": "set",
+   "path": "terms.6.example",
+   "value": "A tank filling up in the monsoon is collection."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "How can anyone know where a raindrop came from, or how old a well's water is? Not all water molecules weigh the same. A few in every thousand carry a heavier atom. Light molecules evaporate a little more easily. Heavy ones condense and fall a little sooner. So rain near the coast is 'heavier' than rain far inland or high on a mountain. By measuring the share, scientists can tell where the water in a river, a tree or a cloud began the journey. Other labels work as clocks. Some atoms slowly change with age, and so tell how long ago the water last touched the air."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.why",
+   "value": "The same small store can be emptied and refilled many times in a year. The same air store can be emptied many times in a year."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.1.q",
+   "value": "The water in your body is replaced within a few weeks. If the water is new, in what way are you the same person?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.q",
+   "value": "How did the Earth get its water, and when?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "Dechamma opened the lid of her gauge. 'More rain falls on this hill from June to September than falls on Bengaluru in two years. The soil under this grass takes it in like a sponge. It leaks out here, a little every day, all through the dry months.'"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.6",
+   "value": "LIVING BODY. 1: you leave in a breath. Go to AIR. 2: you leave as sweat. Go to AIR. 3: you leave in urine. Go to SOIL AND PLANTS. 4: a being who lives nearby drinks you in turn. Stay here. 5: the body keeps you for some days. Stay here. 6: you are washed away. Go to RIVER."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expect a clear fall in A of about 3 to 12 millimetres in a day, a fall in C of 1 to 3 millimetres, and almost none in B. The numbers depend on the number of leaves and on the dampness of the air. If A fell less than 2 millimetres, add more stems or use a narrower tumbler and start again."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If the family uses a bucket for bathing, measure the bucket in litres with a litre bottle. A mug is usually between 0.3 and 0.5 litres. These are estimates, and that is fine. If you miss a day, write 'missed' and carry on. Three days still make a chart."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "What the test cannot tell: it shows that leaves move water, but not how much a real tree moves. That depends on the size of the tree and the dampness of the air. A big tree moves far more water than these stems. The test also does not show how the water rises. That is a different question."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.parent",
+   "value": "What the test cannot tell: it shows evaporation, condensation and collection in a small space. It cannot show how heat, wind and a whole sky change the cycle. The Sun heats the sea over weeks. The bowl does it in minutes."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "The plastic sheet stands for a tarred road or a roof. The towel stands for a field, and the sponge for a forest floor with its soft litter. It is a model, not the real thing."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Build a model courtyard on a tray. It should hold back or soak up as much as possible of 500 millilitres of 'rain', so that the least runs off in 30 seconds. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": "Answers vary. A strong answer says that both are useful. The map-maker gives people a place to find and name. The scientist shows that the water has no start. It might say that a name can begin where the thing does not."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.a",
+   "value": "Answers vary. A strong answer says that people who are affected should help to decide. Costs and gains should be shared fairly. Smaller options such as tanks or johads can be compared."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "A roof with a gutter that leads to a pit or trench filled with gravel next to the building. An arrow shows rain sinking into the ground."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.a",
+   "value": "A good question is one scientists have not settled. Examples are where the Earth's water first came from, and whether a deep water cycle runs through the inside of the Earth. A good start is to measure the water in space rocks or in deep minerals."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The main investigation uses three equal steel or plastic tumblers, tap water and a spoon of cooking oil. A marker or strip of paper marks the levels. A bunch of leafy sprigs with stems is also needed (mint, coriander with roots, tulsi, curry leaf or money plant). Tumbler A has water, sprigs and a thin layer of oil. Tumbler B has water and oil only. Tumbler C has open water. They stand in bright light away from a fan for two days, and the fall in level is measured in millimetres. The child does not know beforehand whether the sprig or the open water will lose more. Results differ with the leaf area and the dampness of the air. The deep truth relies only on A falling while B does not, which is robust if the oil covers the whole surface. Use a narrow tumbler so that a small loss shows as several millimetres, and at least ten leafy stems. If the sprigs wilt in the first hours, cut the stems again under water. The dinosaur card uses a breath-on-a-cold-plate example, with no flame anywhere in the lesson. No family shape is assumed."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Leaf Pump Test uses three tumblers over two days: sprigs with an oil seal, an oil seal alone, and open water. It finds how fast water leaves through leaves compared with open water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A bucket holds 10 litres, and a tap fills it at 2 litres a minute while a hole lets 2 litres a minute out. Each litre stays about 5 minutes, because 10 divided by 2 is 5. The same sum works for the Earth. The air holds about 13,000 cubic kilometres, and close to 480,000 pass through in a year. 13,000 ÷ 480,000 is about one thirty-seventh of a year, or about ten days. The sea is a huge store with the same flow going out. Water stays in the sea for about 3,000 years on average. So the cycle is many cycles, some fast and some very slow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.concept",
+   "value": "The Sun lifts close to 480,000 cubic kilometres of water a year, and most of it from the sea"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Something must lift all this water against gravity. The Sun does it. Sunlight heats the surface of the sea and the land. Some water molecules at the surface gain enough energy to break free and join the air as vapour. About half of the sunlight that the Earth's surface takes in is used up this way. Each year close to 480,000 cubic kilometres of water evaporate. About 85 parts in every 100 rise from the sea, because the sea covers most of the Earth. The salt stays behind, so what rises is fresh water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Now follow the vapour to where it falls. Rain falls where air rises and cools, and most of it falls back on the sea. But the numbers do not match. close to 410 thousand cubic kilometres evaporate from the sea each year, and close to 370 thousand fall on it. The missing 40 thousand are blown over the land. On land close to 110 thousand fall, and only about 70 thousand evaporate. The extra 40 thousand run back to the sea as rivers and as water seeping under the ground. The two gaps are equal. That is why the sea neither empties nor overflows."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.5.check.why",
+   "value": "25 out of 400 is 25 ÷ 400, which is one sixteenth. Most household water is used for washing and cleaning, not drinking."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.why",
+   "value": "4,000 ÷ 100 is 40 days."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.why",
+   "value": "5,000 ÷ 100 is 50 days."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "About 878 millimetres in the four monsoon months, and close to 293 in the other eight. The monsoon months have close to 220 a month and the other months about 37 a month."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "Three-quarters of 1,170 is 877.5. The rest is 1,170 minus 877.5, which is 292.5. 877.5 divided by 4 is close to 220, and 292.5 divided by 8 is about 37. So the monsoon months get about six times as much rain each month."
+  }
+ ]
+}

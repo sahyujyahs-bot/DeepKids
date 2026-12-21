@@ -1,0 +1,667 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.materials.5.item",
+   "value": "a dim room with the curtains drawn, or the dark box from the challenge"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Keep the glow sticker in a dark drawer for at least an hour before you start. Work in a dim room with the curtains closed. Draw one line with the yellow highlighter on white paper. Draw one line with the yellow crayon. Stick the glow sticker on the same page. Open a plain blue picture on a phone and turn the brightness to full."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Use a plain picture that fills the screen, or paint the whole screen in a drawing app. If the room is not dark enough, use the dark box from the challenge, or wait until evening, and give the eyes five minutes to adjust. A yellow highlighter is the most reliable colour."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Under green the highlighter glows weakly, and under red it should not glow. The sticker may glow a little after blue and green, and hardly after red. A glow that is hard to see in a bright room is easier in a darker room."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.2.item",
+   "value": "a dim room"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "In a dim room, hold the blue screen 2 centimetres over sticker B for 60 seconds. Then hold the green screen over G for 60 seconds, and the red screen over R for 60 seconds. Keep the other two stickers covered with a book while you do each one. Put the card in a dim room with all the lamps off."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "Blue is usually best, green weaker and red weakest. If all three look alike, repeat with 2 minutes of lighting. Backup: use a torch with blue cellophane over the lens in a dim room."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.why",
+   "value": "Backup for the phone screen: cover a torch with it in a dim room. About ₹10 to ₹30."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "Three Kinds of Glow: in a dim room, the child sets a phone screen to plain blue, then plain green, then plain red, and holds in turn a line drawn with a yellow highlighter on white paper, a line of yellow crayon or paint, and a glow sticker that has been lit by a lamp for five minutes. They predict which will glow under each colour, and why. They then switch the screen off and note which glows stop at once and which carry on, looking three times, with a count of seconds. They record which colour of light gave the strongest glow on the highlighter, and what colour the glow was. Finally the child sorts the three glows by the lamp-off test and says where a firefly would fit. Expected: the highlighter glows yellow-green under blue and weakly under green and not at all under red, and goes dark at once when the screen goes off, the crayon does not glow, and the sticker keeps glowing and fades over minutes. Backup: if the screen is too dim, use a torch with blue cellophane over the lens in a dim room, and give the eyes five minutes to adjust. If the highlighter is a pink or orange one, try a yellow one, since yellow is the most reliable."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual fixes. Line the box with black paper, cover gaps with tape, and put a dark cloth loosely over the box and your head, with a grown-up beside you. Score again after each fix."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "With a grown-up beside you, cover the box and your head loosely with a dark cloth."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Put the box on a shelf inside a cupboard and shut the door on the box only, never on yourself, for a double dark."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.say",
+   "value": "The ball started high, and ended lower. Some of its height turned into movement and heat. Which colour of light has the most energy?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why did the student take her highlighter to the dim room?",
+    "a": "She wanted to see her notes in a new light."
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.item",
+   "value": "about 15 books or notebooks of the same thickness"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Use the books to build a stair of 5 steps, highest on the left. The tallest pile has 5 books, then 4, 3, 2 and 1. Write violet on the top step, then blue, green, yellow and red. Put a ball on the blue step and let it roll to the green step. Say where the lost height went."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "Write about living beings as he, she or they, and describe what they do, not what they feel."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.14.f",
+   "value": "A crystal jellyfish's green glow"
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Some things make light by chemistry, as a firefly does. Some take in light and give out a different colour at once. Some store light and give it back slowly. All three can look the same to the eye. This lesson starts from a puzzle that is easy to try at home: how can you tell one kind of glow from another? Then it follows the answer to a jellyfish, to a laboratory, and to the open sea."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "The test is a standard way to tell the three apart."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "A firefly's flash needs no lamp. It carries on in the dark of a night garden."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "A yellow highlighter takes in blue light. The molecules in the ink are lifted to a higher energy. They lose a little of that energy as heat, and then give out the rest as light. Because some energy was lost on the way, the light given out has less energy than the light taken in. Less energy means a longer wavelength. So blue light can make a green glow, but, in ordinary conditions, red light cannot make a blue one. The green is not stored or made by chemistry. It is the blue light, changed. When the blue is switched off, the green stops at once, because the molecules fall back in about a billionth of a second. Fluorescence needs a light to feed it all the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.one_view",
+   "value": "That these animals fluoresce is measured. What the glow is for is argued."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "They say the bacteria may glow when they are crowded, as other researchers have described. They want a sample from the middle of a milky sea, which has been taken only once."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In 1992, Douglas Prasher worked out the gene for GFP. His grant then ran out, and he could not continue. He generously sent his sample to two other researchers. Martin Chalfie, in 1994, put the gene into the cells of a tiny worm, and the worm's touch cells glowed green. Roger Tsien worked out how the glow forms, and made versions in many other colours. With such tags, scientists can watch a protein move in a living cell, or a nerve grow in a living fish, without harming them. Three scientists shared the Nobel Prize in Chemistry in 2008. Prasher was not included. For some years he drove a courtesy shuttle bus for a car dealer. Two of the winners, Chalfie and Tsien, invited him to the ceremony as their guest, and later he returned to laboratory work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In 1992, Douglas Prasher worked out the gene for GFP. His grant then ran out, and he could not continue. He generously sent his sample to two other researchers. Martin Chalfie, in 1994, put the gene into the cells of a tiny worm, and the worm's touch cells glowed green. Roger Tsien worked out how the glow forms, and made versions in many other colours. With such tags, scientists can watch a protein move in a living cell, or a nerve grow in a living fish, without harming them. Three scientists shared the Nobel Prize in Chemistry in 2008. Prasher was not included. For a time he drove a courtesy shuttle bus for a car dealer. Two of the winners, Chalfie and Tsien, invited him to the ceremony as their guest, and later he returned to laboratory work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Tsien's group made glowing proteins in cyan, yellow and other colours, so that several things can be watched at once. A red one was found in a coral and improved by his group."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In the early 2000s, a small fish called a zebrafish, with a gene for a glowing protein, went on sale in the United States as a pet. It is allowed in some countries and not in others. A team from Russia and several other countries found that a fungus that glows makes their light from a chemical, caffeic acid, which plants also make. So in 2020 they put the fungus's genes into tobacco plants, and the plants glowed faintly, all the time. By 2024, a petunia that glows was reported on sale in the United States. Supporters say these are harmless, and fund research. Others ask whether a living being should be changed just for decoration, and what happens if the plant or fish escapes. The same technique is also used for medicines, and the debate is about uses."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A glowing zebrafish carries a fluorescent protein, so it glows brightly only when lit with the right light. The glowing petunia is different. It makes its own faint light, as a fungus does."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A leaf takes in sunlight and uses most of the energy to make sugar. A little, perhaps one or two parts in a hundred of what it takes in, is given back out as a faint red glow. We cannot see it in daylight, because the sunlight is so much brighter. When a leaf is hard at work, the glow changes in a way that is linked to how busy the leaf is. Plant scientists use small instruments to read this glow from single leaves. Since about 2014, instruments on satellites have also read it across whole forests and fields. These show where plants are growing well and where they are short of water. The link between the glow and the amount of sugar made is complicated, and scientists are still working out how to read it exactly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "They found that some fish have eyes that are most sensitive to the colour of their own glow. The glow is brightest in the places where they would be seen. They say this fits a use for the glow, and call for more tests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.concept",
+   "value": "Glow can also be an alarm, a decoy and a smoke screen, as well as a lure"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "When a tiny glowing plankton is brushed, it flashes. In experiments, a copepod that was eating glowing plankton was found and eaten by fish more often than one eating dark plankton. The flash seems to make the copepod, the hunter, easier to see for something bigger. Researchers call this the burglar alarm idea. It is only a name. The plankton is not calling for help. Some squid let go of the glowing tip of an arm, which keeps shining and twitching while the squid swims away. The vampire squid lets out a cloud of glowing mucus instead of ink. In the dark deep sea, ink would not be seen, but light can confuse an attacker."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "For hundreds of years, sailors have written about nights when the whole sea turned white. It glowed evenly to the horizon, as if it were covered in snow. Most reports come from the north-west Indian Ocean, including the Arabian Sea, and from waters near Indonesia. For a long time, no scientist saw one. In 2021, Steven Miller and colleagues found one in satellite pictures taken at night, in 2019, south of Java. It covered about 100,000 square kilometres, more than two and a half times Kerala, and it lasted for at least 45 nights. A ship's sample from a milky sea in 1985 held glowing bacteria on tiny algae. Researchers think that the bacteria shine when they are crowded together. But nobody has watched the start of one from above and below at the same time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Many fish and squid take in their glowing chemical from their food, and some may also use it for protection against oxygen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "In On the Soul, book 2, chapter 7, Aristotle noted that some things are seen only in the dark. He gave fungus and the heads and scales of fish as examples. In China, a story tells of Che Yin, a poor student of the 4th century CE. He could not afford lamp oil, so he is said to have studied by the light of fireflies kept in a thin bag. We tell the story, but we do not copy it, since fireflies are living beings and are never to be collected. In the Pacific, some navigators spoke of te lapa, flashes of light in the deep water, which they used as a sign of land. Whether and how it works is not settled."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "About 1602, a shoemaker in Bologna, Vincenzo Casciarolo, who also practised alchemy, found a heavy stone that glowed in the dark after sunlight fell on it. Visitors called it the Bologna stone, and wondered at it. Hundreds of years later, in the 1910s and 1920s, factories in the United States made watch dials that glowed, using paint that contained radium. Young women, who painted the dials by hand, were told to point their brushes with their lips. Many became very ill. Several, including Grace Fryer, took the company to court. In 1928 the case was settled and the women were paid, and it led to better rules for workers. Modern glow stickers use a mineral that stores light, and contain no radium. They are safe to touch, and should be kept out of the mouths of small children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "A clock face that glows for many years without charging used to be made of radium paint, which is no longer used."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "They showed through the courts that the paint had harmed them, even though the company said otherwise. Their cases helped change the law on how workers are protected from poisons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A firefly flashes a pattern, and another firefly answers. A torch, a phone screen or a street lamp can confuse the pattern, so that the fireflies cannot find each other. Many places where fireflies were once common now have far fewer, because of lost habitat and bright light at night. So the best way to watch is from a path, with torches and phones switched off. Give your eyes time to get used to the dark. On a beach at night, you can see sea sparkle from the dry sand, well back from the waves, with a grown-up and away from lamps. Do not scoop up the water or collect the plankton or jellyfish, which are living beings that cannot live in a jar. Leave mushrooms in place, since a mushroom is only part of a fungus."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.status",
+   "value": "debated"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries, people saw things glow and did not know why. In 1668 CE, Robert Boyle showed that glowing wood needs air, and he took the glow to be a kind of slow burning. In 1852 CE, George Gabriel Stokes showed that fluorescent things give out light of a longer wavelength than the light that lights them. He gave the glow its name. In the 1960s CE, Osamu Shimomura worked out the two glowing proteins of a jellyfish. In 1992, Douglas Prasher found the gene for the green one. In 1994, Martin Chalfie put the gene in worm cells and they glowed, and Roger Tsien explained how it works and made it in many colours. The 2008 Nobel Prize went to Shimomura, Chalfie and Tsien. Since then, researchers have found a way fungi make light, and satellites have caught a milky sea. Each step came from asking why something glows."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.2.q",
+   "value": "A jellyfish, three prize winners and a man who later drove a shuttle bus all had a part in the green protein. A Nobel Prize has room for only three. Who should a discovery belong to?"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Life makes light in its own way. Life also borrows it, as a leaf does when it takes in sunlight and gives a little back as red glow. Life is a skill of turning one kind of energy into another, and some of that comes out as light."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Suhrawardi taught that all things are lights of different strengths, each lit by a brighter light, and that the whole chain leads back to a first light that is lit by nothing."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.8",
+   "value": "Miller and others, 'Honing in on bioluminescent milky seas from space', Scientific Reports, 2021"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.9",
+   "value": "Rees and others, 'The origin of marine bioluminescence: turning oxygen defence mechanisms into deep-sea communication tools', Journal of Experimental Biology, 1998"
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "Revathi stood and walked to the water's edge, and Sunita followed. At the edge of a wave, where the water slid back down the sand, small sparks flashed as it moved. Sunita, holding her aunt's hand, scuffed her foot through the thin wet foam at the edge, and a bright blue-green trail swirled across the sand and faded."
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "'It is,' said Revathi. 'These are tiny plankton, most of them smaller than a grain of rice. When the water moves, they make a flash of light, using chemistry inside their bodies. Nobody has put light into them. That is bioluminescence.'"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Red light making a blue glow",
+    "Blue light making a green glow",
+    "Green light making a weak glow"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "The ink makes new energy",
+    "The paper adds energy",
+    "Some energy is lost as heat first"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Bioluminescence",
+    "Phosphorescence",
+    "Fluorescence"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Fluorescence",
+    "Phosphorescence",
+    "Bioluminescence"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "It makes the blue light",
+    "It stings fish",
+    "It takes in the blue light made by aequorin and gives out green"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "It kills germs",
+    "Its gene can be joined to another gene, so the cell shows where that protein goes",
+    "It makes cells bigger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Phosphorescence",
+    "Fluorescence",
+    "Bioluminescence"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "A coral lit by blue light",
+    "A firefly",
+    "A glow star"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "Fish live in the sea",
+    "Fish change their behaviour when the glow is changed",
+    "The glow is green"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "The glow is too bright",
+    "Nobody has seen the glow",
+    "Few experiments have tested it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "A changed living being could escape and spread",
+    "The glow is too dim",
+    "The pets cost less"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "With a net",
+    "From a path, with lights off",
+    "With a torch and a jar"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1",
+   "value": {
+    "t": "mcq",
+    "p": "Which of these needs no lamp at all to glow?",
+    "opts": [
+     "A highlighter line",
+     "A glowing mushroom",
+     "A glow star"
+    ],
+    "a": 1,
+    "why": "A glowing mushroom makes its light by chemistry inside the fungus. A highlighter needs a lamp now, and a glow star needed one earlier.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5",
+   "value": {
+    "t": "truefalse",
+    "p": "Violet light can feed a green glow.",
+    "a": "True",
+    "why": "True. Violet has more energy than green. Some energy is lost on the way, so the glow comes out at a longer wavelength.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7",
+   "value": {
+    "t": "mcq",
+    "p": "Aequorin makes blue light only when which substance is present?",
+    "opts": [
+     "Salt",
+     "Sugar",
+     "Calcium"
+    ],
+    "a": 2,
+    "why": "Calcium switches aequorin on. Cells use calcium as a switch for many jobs.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "write",
+    "p": "A scientist joins the GFP gene to the gene for a nerve protein in a zebrafish. What will she see under blue light?",
+    "lines": 3,
+    "a": "The nerve protein will glow green, so she can watch the nerves grow in the living fish.",
+    "why": "The glowing tag shows where the protein goes.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A beach has sea sparkle at night. Which is the kinder way to enjoy it?",
+    "opts": [
+     "Scoop it into a bucket to keep",
+     "Stand back from the water with lights off",
+     "Shine a bright torch on it"
+    ],
+    "a": 1,
+    "why": "Quiet watching leaves the plankton alone. Capture and bright light disturb them.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Which of these needs oxygen to make its light?",
+    "opts": [
+     "A glow star",
+     "A highlighter line",
+     "A firefly's flash"
+    ],
+    "a": 2,
+    "why": "Bioluminescence is chemistry that uses oxygen. A highlighter and a glow star only need light.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.opts.0",
+   "value": "The sunscreen harmed the birds"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.opts",
+   "value": [
+    "A highlighter line",
+    "A glowing mushroom",
+    "A glow star"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.opts",
+   "value": [
+    "Green",
+    "Blue-violet",
+    "Violet"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.opts",
+   "value": [
+    "Salt",
+    "Sugar",
+    "Calcium"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.opts",
+   "value": [
+    "Scoop it into a bucket to keep",
+    "Stand back from the water with lights off",
+    "Shine a bright torch on it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts",
+   "value": [
+    "A glow star",
+    "A highlighter line",
+    "A firefly's flash"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.opts",
+   "value": [
+    "The sunscreen harmed the birds",
+    "The glow may be a signal",
+    "The glow is a mistake"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.opts",
+   "value": [
+    "A name for a flash that may draw bigger hunters",
+    "Plankton plan to call for help",
+    "Plankton feel afraid"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.opts",
+   "value": [
+    "Count the mushrooms",
+    "Smell them",
+    "Compare insects at glowing and dark models"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.opts",
+   "value": [
+    "To show that the glow, and not the model, drew the insects",
+    "To save plastic",
+    "To give the insects a choice of colour"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.opts",
+   "value": [
+    "It is certainly right",
+    "It is certainly wrong",
+    "An idea to test by counting fish"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.opts",
+   "value": [
+    "It is made of milk",
+    "It cannot be forecast, so a ship needs luck",
+    "It is too small to see"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.a",
+   "value": 1
+  }
+ ]
+}

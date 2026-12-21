@@ -1,0 +1,28 @@
+{
+ "unit": "sci.health.sleep.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Advaita Vedanta, following the Mandukya Upanishad and its commentator Gaudapada, whom scholars place in about the 6th or 7th century CE"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Day Curve Test: that dot-tapping counts in children show a visible time-of-day pattern after one practice day. The effect may be small, so the write-up must say 'usually' and use the sleepiness score as backup.",
+    "Jenkins and Dallenbach 1924: the card says roughly one in ten against roughly half after 8 hours. Second check searched summaries of the 1924 paper twice and found the result (far less forgetting after sleep) but not the exact figures; a person should read the paper (American Journal of Psychology, volume 35) before the figures are made firmer. No quiz or worksheet answer rests on them.",
+    "Chrysanthemum night lighting by flower growers in India ('several parts of India'): not checked against a source.",
+    "Needs a reader of the texts: the paraphrases of Mandukya 3 to 7, Brihadaranyaka 4.3 (the fish between two banks), Chandogya 8.7 to 8.12, Charaka Sutrasthana 21 and Marcus Aurelius 6.42, and the Nyaya view of deep sleep as summarised. The places cited are the standard ones.",
+    "Game 'Who Is Up Now?' was simulated by program: playing alone, a careful player scores about 10 or 11 of 12; a person should still play it by hand once."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 12 confirmed, 0 corrected, 1 softened (Gaudapada is now placed in about the 6th or 7th century CE), 5 left. Checked against live sources: Chang and Czeisler 2014 and Samson 2017 (PubMed abstracts), Lerner 1958, Siffre 1962, Provencio 1998 and Berson 2002, Gaudapada's dates; the other confirmed items matched standard reference knowledge of the named papers."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -27,19 +27,19 @@
    "term": "Material",
    "meaning": "A material is what an object is made of. Many different objects can be made of the same material.",
    "example": "A katori and a ladle can both be made of steel. A spoon can be made of wood.",
-   "art": "A steel katori, a steel ladle and a wooden spoon on a kitchen shelf, with the word steel under the first two."
+   "art": "A kitchen shelf holding a steel katori, a steel ladle and a wooden spoon in a row. A label under the katori and the ladle says steel, and the wooden spoon is marked wood. Plain, clear drawing."
   },
   {
    "term": "Substance",
    "meaning": "A substance is one particular kind of stuff. All of it is made of the same kind of particle.",
    "example": "Water, salt, sugar and iron are substances.",
-   "art": "Four small jars labelled water, salt, sugar and iron nails."
+   "art": "Four small glass jars in a row: clear water, white salt, white sugar crystals and a few grey iron nails. Each jar has a label: water, salt, sugar, iron. The jars are all the same size."
   },
   {
    "term": "Mixture",
    "meaning": "A mixture is two or more substances mixed together, with each keeping its own particles. You can often separate them again.",
    "example": "Air, sambar and sugar water are mixtures.",
-   "art": "A bowl of sambar with dal, vegetables and water, and a label that says mixture."
+   "art": "A steel bowl of sambar seen from above, with dal, drumstick, brinjal and orange vegetables visible in watery broth. A label with an arrow reads mixture. Steam rises gently from the bowl."
   },
   {
    "term": "Particle",
@@ -51,13 +51,13 @@
    "term": "Atom",
    "meaning": "An atom is one of the tiny building blocks that everything is made of. There are about a hundred different kinds.",
    "example": "Iron is made of iron atoms. Water has hydrogen atoms and oxygen atoms.",
-   "art": "A cluster of round dots of different colours labelled hydrogen, oxygen, carbon and iron."
+   "art": "A tight cluster of round dots in different colours and sizes: white small, red, black and grey. Each dot has a short label: hydrogen, oxygen, carbon and iron. The dots are drawn spaced apart so each one can be seen."
   },
   {
    "term": "Molecule",
    "meaning": "A molecule is a small group of atoms joined together. Many substances are made of molecules.",
    "example": "A water molecule has three atoms joined: two of hydrogen and one of oxygen.",
-   "art": "A water molecule drawn as one large red ball with two small white balls joined to it."
+   "art": "A water molecule model: one large red ball in the middle with two small white balls joined directly to it by short sticks, at an angle like a V. Labels: oxygen on the red ball, hydrogen on the white ones."
   },
   {
    "term": "State of matter",
@@ -69,19 +69,19 @@
    "term": "Solid",
    "meaning": "A solid keeps its own shape and its own size. Its particles are close together and held in place.",
    "example": "A steel spoon stays a spoon shape in a drawer or in a cup.",
-   "art": "A steel spoon with a zoomed-in circle showing particles in neat rows."
+   "art": "A steel spoon lying on a white cloth, with a zoomed-in circle from its handle. The circle shows round particles in neat rows, close together and held in place. A thin line joins the circle to the spoon."
   },
   {
    "term": "Liquid",
    "meaning": "A liquid keeps its size but takes the shape of its container. Its particles are close together but slide past each other.",
    "example": "Water takes the shape of a tumbler, then the shape of a bowl.",
-   "art": "Water in a tumbler and in a bowl, with a zoomed-in circle showing close, jumbled particles."
+   "art": "Water in a tumbler on the left and the same water in a wide bowl on the right. A zoomed-in circle on the tumbler shows round particles touching each other but jumbled, with small arrows of sliding."
   },
   {
    "term": "Gas",
    "meaning": "A gas has no shape or size of its own. It spreads to fill the whole space it is in. Its particles are far apart and fly about.",
    "example": "The steam in a kettle fills the kettle. The smell of cooking fills the house.",
-   "art": "A balloon with a zoomed-in circle showing a few particles far apart with arrows."
+   "art": "A red balloon, round and full, with a zoomed-in circle showing only a few particles far apart, each with a short arrow of movement. A label says gas, with lots of empty space in the circle."
   },
   {
    "term": "Compress",
@@ -93,13 +93,13 @@
    "term": "Gas pressure",
    "meaning": "Gas pressure is the push that a gas makes on the walls of its container. It comes from particles hitting the walls.",
    "example": "The air inside a football pushes outwards on the leather and keeps it round.",
-   "art": "A football cut open, with arrows from air particles hitting the inside of the wall."
+   "art": "A football cut open to show its inside, with the leather wall in cross-section. Small round air particles inside hit the inner wall, with short arrows pointing outwards from the particles to the wall. Label: gas pressure."
   },
   {
    "term": "Diffusion",
    "meaning": "Diffusion is the slow spreading of particles through a gas or a liquid, just by their own movement, with no stirring.",
    "example": "The smell of an agarbatti slowly reaches the far corner of the room.",
-   "art": "A stick of agarbatti with smell dots spreading across a room."
+   "art": "A room seen from the side, with a burning agarbatti stick on a small stand at one end. Small dots and wavy lines of smell spread slowly across the room to the far corner. No stirring. Label: diffusion."
   },
   {
    "term": "Dilute",
@@ -111,13 +111,13 @@
    "term": "Gap",
    "meaning": "A gap is the empty space between particles. Nothing at all is in it.",
    "example": "The gaps between air particles are why air can be squashed.",
-   "art": "A zoomed-in circle with a few particles and the gaps between them marked with arrows."
+   "art": "A zoomed-in circle containing a few round particles. Between the particles, double-headed arrows mark the empty spaces. A label points to one gap: gap, with nothing at all in it."
   },
   {
    "term": "Model",
    "meaning": "A model is a picture, drawing or object that helps us think about something we cannot see. A model is useful, but it is never exactly the real thing.",
    "example": "A tray of rice can be a model of particles in a solid, a liquid or a gas.",
-   "art": "A tray of rice grains next to a drawing of particles."
+   "art": "A shallow steel tray of rice grains on a table, drawn next to a simple drawing of round particles in a box. A double arrow joins them. A label reads model. The rice grains show neat rows and the drawing matches."
   },
   {
    "term": "Evidence",
@@ -148,7 +148,8 @@
     }
    ],
    "art": "A table with three groups: steel spoon labelled material, salt labelled substance, and sambar labelled mixture.",
-   "context": "This card says what material, substance and mixture mean, because the rest of the unit uses these words."
+   "context": "This card says what material, substance and mixture mean, because the rest of the unit uses these words.",
+   "tier": "req"
   },
   {
    "concept": "Solids: particles packed close and held in place",
@@ -171,7 +172,8 @@
     }
    ],
    "art": "A zoomed-in circle with particles in neat rows, each with small curved marks to show it jiggling on the spot.",
-   "context": "This card describes the particles in a solid."
+   "context": "This card describes the particles in a solid.",
+   "tier": "req"
   },
   {
    "concept": "Liquids: particles close together but sliding",
@@ -194,7 +196,8 @@
     }
    ],
    "art": "A zoomed-in circle with particles close together in a jumbled pile, with arrows showing them sliding.",
-   "context": "This card describes the particles in a liquid."
+   "context": "This card describes the particles in a liquid.",
+   "tier": "req"
   },
   {
    "concept": "Gases: particles far apart and flying",
@@ -217,7 +220,8 @@
     }
    ],
    "art": "A zoomed-in circle with a few particles far apart, each with a long arrow showing how fast it flies.",
-   "context": "This card describes the particles in a gas."
+   "context": "This card describes the particles in a gas.",
+   "tier": "req"
   },
   {
    "concept": "Empty space between particles",
@@ -244,7 +248,8 @@
     }
    ],
    "art": "Two syringes side by side: one with air showing the plunger pushed in halfway, one with water showing the plunger stuck.",
-   "context": "This card explains why gases can be squashed and liquids cannot, using empty space."
+   "context": "This card explains why gases can be squashed and liquids cannot, using empty space.",
+   "tier": "rec"
   },
   {
    "concept": "One substance, three states",
@@ -267,7 +272,8 @@
     }
    ],
    "art": "Three pictures of the same water: ice with particles in rows, water with particles jumbled and close, and steam with particles far apart.",
-   "context": "This card explains that the three states are not three different stuffs."
+   "context": "This card explains that the three states are not three different stuffs.",
+   "tier": "rec"
   },
   {
    "concept": "Gas pressure: the push of particles on walls",
@@ -290,7 +296,8 @@
     }
    ],
    "art": "A pressure cooker cut in half, with steam particles shown hitting the lid and walls with arrows.",
-   "context": "This card explains why a gas pushes on its container."
+   "context": "This card explains why a gas pushes on its container.",
+   "tier": "rec"
   },
   {
    "concept": "Why smells take minutes, not seconds",
@@ -313,7 +320,8 @@
     }
    ],
    "art": "A zigzag line showing one smell particle bouncing between many air particles on its way across a room.",
-   "context": "This card explains why a smell takes minutes to cross a room, though gas particles are very fast."
+   "context": "This card explains why a smell takes minutes to cross a room, though gas particles are very fast.",
+   "tier": "rec"
   },
   {
    "concept": "How many particles are in a drop?",
@@ -336,7 +344,8 @@
     }
    ],
    "art": "A drop of water on a fingertip, with arrows pointing to a long number of zeros.",
-   "context": "This card explains how many particles one drop holds."
+   "context": "This card explains how many particles one drop holds.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a particle: atoms are mostly empty space",
@@ -359,7 +368,8 @@
     }
    ],
    "art": "An atom drawn as a big cricket ground with a mustard seed in the middle and tiny dots far away at the edge.",
-   "context": "This card goes deeper and looks inside the particles."
+   "context": "This card goes deeper and looks inside the particles.",
+   "tier": "opt"
   },
   {
    "concept": "Grains and powders: a solid that flows",
@@ -382,7 +392,8 @@
     }
    ],
    "art": "A heap of rice on a plate, with a zoomed-in circle on one grain showing neat rows of particles.",
-   "context": "This card warns that a heap of solid grains is not the same as a liquid."
+   "context": "This card warns that a heap of solid grains is not the same as a liquid.",
+   "tier": "opt"
   },
   {
    "concept": "A model: useful, and always a little wrong",
@@ -405,7 +416,8 @@
     }
    ],
    "art": "A ball-and-stick drawing of a molecule next to a fuzzy cloud drawing of the same molecule.",
-   "context": "This card is about what a model is, and why we should check where it stops working."
+   "context": "This card is about what a model is, and why we should check where it stops working.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -582,7 +594,7 @@
   ],
   "art": [
    "A small kitchen in Mysuru with a steel pressure cooker on a gas flame, a girl on a stool, and jasmine in a bowl on a shelf.",
-   "Close-up of the cooker lid with a thin thread of steam slipping out from the side, and a steel weight that is not moving.",
+   "A close view of a steel pressure cooker lid on a gas flame. A thin thread of white steam slips out from the side of the lid. The black steel weight on the top is still and does not move.",
    "A big man in a kurta reaching for the cooker lid with a cloth, and the girl pointing to the cooker, with her other hand up.",
    "The girl and her uncle standing by the kitchen door while the cooker cools, with a faint picture of steam particles in a cloud above the cooker.",
    "The girl cleaning the little pipe under the weight with a toothpick, while her uncle holds a torch and the open cooker steams in the background."
@@ -628,7 +640,11 @@
       },
       {
        "f": "The smell of tadka reaches the bedroom.",
-       "b": "Gas. Tokens: Far apart, Fly about. Moving air carries the smell too."
+       "b": "Gas. Tokens: Far apart, Fly about. Moving air carries the smell too.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee is runny in a hot pan and firm when it comes out of the fridge.",
@@ -656,15 +672,27 @@
       },
       {
        "f": "A balloon left in the sun gets tight.",
-       "b": "Gas. The hotter air particles fly faster and hit the skin harder. Tokens: Fly about, Hit the walls."
+       "b": "Gas. The hotter air particles fly faster and hit the skin harder. Tokens: Fly about, Hit the walls.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey flows slowly from a jar.",
-       "b": "Liquid. Tokens: Close together, Slide past each other."
+       "b": "Liquid. Tokens: Close together, Slide past each other.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bicycle tyre feels hard.",
-       "b": "Gas. Many air particles are squeezed in, and they hit the inside wall very often. Tokens: Fly about, Hit the walls."
+       "b": "Gas. Many air particles are squeezed in, and they hit the inside wall very often. Tokens: Fly about, Hit the walls.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The handle of a steel spoon gets warm when the bowl is in hot tea.",
@@ -676,7 +704,11 @@
       },
       {
        "f": "A pump pushes air into a football.",
-       "b": "Gas. More particles fit into the same space, so they hit the wall more often. Tokens: Hit the walls, Empty space between."
+       "b": "Gas. More particles fit into the same space, so they hit the wall more often. Tokens: Hit the walls, Empty space between.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drop of red colour spreads through a still glass of water over many hours.",
@@ -688,7 +720,11 @@
       },
       {
        "f": "Candle wax drips and then sets hard.",
-       "b": "Changing. The wax particles slow down as they cool and become held in place. Tokens: Slide past each other, Held in place."
+       "b": "Changing. The wax particles slow down as they cool and become held in place. Tokens: Slide past each other, Held in place.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wet clothes on the line are dry by evening.",
@@ -696,7 +732,11 @@
       },
       {
        "f": "A steel ladle stays hard in boiling water.",
-       "b": "Solid. The steel particles are held in place even when they jiggle faster. Tokens: Jiggle on the spot, Held in place."
+       "b": "Solid. The steel particles are held in place even when they jiggle faster. Tokens: Jiggle on the spot, Held in place.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The steam inside a closed cooker pushes on the lid.",
@@ -704,7 +744,11 @@
       },
       {
        "f": "A salt crystal has flat shiny faces.",
-       "b": "Solid. The particles are stacked in neat rows. Tokens: Close together, Held in place."
+       "b": "Solid. The particles are stacked in neat rows. Tokens: Close together, Held in place.",
+       "img": {
+        "src": "media/cards/particles-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Juice from a packet is poured into a glass.",
@@ -1017,7 +1061,8 @@
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: one drop holds so many colour particles that they spread into many cups. What I saw: the pink faded cup by cup, and the last cup looked clear, perhaps a tiny bit different from plain water. Why: each spoonful carries a tenth of the colour, so there is less and less, but never exactly none. For the last question: let a spoonful of the water from cup 6 dry on a clean saucer, and look for a very faint stain of colour. Do not taste it.",
      "think": "If the colour in cup 6 is still there, how could you prove it without looking?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Far Does One Drop Go? Cup after cup of colour\": 7 clear cups or small tumblers, teaspoon, about 600 millilitres of water in a jug, red food colour in a bottle with a dropper, sheet of plain white paper, kitchen paper or a cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1202,7 +1247,8 @@
      "parent": "This is claim, evidence and reasoning. A good answer: What I think: air has empty space between its particles. What I saw: the air squashed to about half and sprang back, and the water did not move. Why: air particles are far apart, so they can be pushed closer. Water particles already touch. In the drawing, the particles should be the same size before and after, just closer together after. For the last question: at last the particles would touch each other, and there would be no empty space left to squeeze them into. Then the air would be as hard to squeeze as a liquid.",
      "think": "If you kept squeezing the air in the syringe harder and harder, what do you think would stop you at last?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Squeeze Test: can air, water and a water-and-bubble mix be squashed?\": plastic syringe with no needle, small bowl of water, clean finger, few drops of cooking oil on a cloth, notebook and a pencil, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1328,7 +1374,8 @@
      "think": "What would you need to change to make the box a better model of a gas?",
      "parent": "To make the box a better model of a gas, use far fewer grains and a much bigger box. Then the grains would be far apart, with empty space between them, and each one would fly until it hits a wall or another grain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rice Tray Crowds: a model of a solid, a liquid and a gas\": steel plate or tray with a rim, 2 cups of dry rice, tiffin box or a container with a lid that closes tightly, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1447,7 +1494,8 @@
      "think": "Particles of different sizes fit into each other's gaps in the same way. Where have you seen small things fit between big things?",
      "parent": "The total is more than 300 millilitres, for example 300 plus 85 plus 40 is 425. All of it fitted into the space that looked full of chana. So the chana, which looked full, had empty gaps. Good answers for the last question are sand between pebbles, or a full bus where more people can still squeeze in."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Full Jar, Not Really Full: chana, mustard and water\": clear measuring jug with millilitre marks, about 400 millilitres of chana dal or whole chana, about 200 millilitres of mustard seeds or ragi, cup of water and a measuring cup or a spoon, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1547,7 +1595,8 @@
      "think": "Why might a scientist need special equipment to make a really pure substance?",
      "parent": "Almost every packet has a tiny amount of something else in it, such as iodine in salt. To make a really pure substance, scientists must take out even those tiny amounts. That needs special equipment."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Substance or Mixture? Read the labels in your kitchen\": 10 things from the kitchen, sheet of paper with two columns, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1657,7 +1706,8 @@
      "think": "A drawing is flat and still. What is real about particles that a flat, still picture cannot show well?",
      "parent": "A flat drawing cannot show that real particles are always moving, very fast and in every direction. It also cannot show that they are in three dimensions, in front of and behind each other. Arrows are the best we can do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Particles: six things and one rule book\": 6 sheets of paper, pencil, partner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1767,7 +1817,8 @@
      "think": "Why is explaining something to someone else a good way to find what you do not yet understand?",
      "parent": "When you explain something, you find out quickly which parts you cannot say clearly. A younger child asks simple questions that your own book did not answer. Those questions show you what you still need to understand."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Picture Book of the Three Crowds: teach a younger child\": 5 sheets of plain paper, pencils and coloured pencils or crayons, your results and drawings from the other tests in this lesson, younger child, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1874,7 +1925,8 @@
      "kid": "Write one sentence that shows air is real.",
      "parent": "A good sentence names the test and what it showed, such as 'The glass kept the water out, so air takes up space.'"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Prove That Air Is Something\": bowl or a bucket of water, clear plastic glass or tumbler, plastic carry bag, balloon, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

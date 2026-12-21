@@ -1,0 +1,10 @@
+{
+ "unit": "sci.animal-behaviour.born-knowing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Why does a male koel call so loudly in summer? Cause right now: in the breeding season the chemicals in his body change, and he calls. In many birds, longer days set off this change. Cause over many generations: males who called well found mates and left more young."
+  }
+ ]
+}

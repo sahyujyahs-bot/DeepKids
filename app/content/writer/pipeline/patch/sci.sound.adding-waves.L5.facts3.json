@@ -1,0 +1,19 @@
+{
+ "unit": "sci.sound.adding-waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rig Veda 1.164.46, Chandogya Upanishad 6.1.4 and Fazang's account of Indra's net (Fazang lived 643 to 712 CE): the numbers match standard editions; the exact wording needs a reader of the text. Dennett's view is a summary of his published position, not a quotation."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 28 confirmed, 0 corrected, 0 softened, 2 left. The 65-centimetre string at 330 hertz (about 430 metres each second), the 17-centimetre closed tube (about 504 hertz) and the 17-centimetre half-wavelength at 1,000 hertz were re-worked and hold."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

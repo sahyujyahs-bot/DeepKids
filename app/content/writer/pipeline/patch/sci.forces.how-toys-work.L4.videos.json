@@ -1,0 +1,27 @@
+{
+ "unit": "sci.forces.how-toys-work.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How a tippe top works",
+    "channel": "Matthias random stuff",
+    "mins": 4,
+    "youtube": "Kwihc4kbNVA",
+    "why": "To see why a spinning top flips itself upside down, which shows how spin and weight work together."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How do wind turbines work? - Rebecca J. Barthelmie and Sara C. Pryor",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "xy9nj94xvKA",
+    "why": "To see how moving air turns slanted blades, and how that spin makes electricity."
+   }
+  }
+ ]
+}

@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A forest floor loop: a falling leaf, an earthworm eating the leaf, dark soil, a seedling growing, and to one side a plastic wrapper lying outside the loop.",
-   "context": "This card explains the main idea of the unit: what waste is, and why a forest makes almost none."
+   "context": "This card explains the main idea of the unit: what waste is, and why a forest makes almost none.",
+   "tier": "req"
   },
   {
    "concept": "Reduce first, then reuse and repair, then recycle",
@@ -186,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A staircase of four steps labelled with pictures: a cloth bag at the top, then a glass jar, then a needle and thread, then a recycling factory at the bottom.",
-   "context": "People often say reduce, reuse, recycle. This card explains why the order matters."
+   "context": "People often say reduce, reuse, recycle. This card explains why the order matters.",
+   "tier": "req"
   },
   {
    "concept": "Why peels rot: microbes and their enzymes",
@@ -200,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a banana peel in soil, threads of fungus on the peel, a single microbe releasing tiny scissor-shaped enzymes, and the enzymes snipping a long chain into small beads.",
-   "context": "In the rot jar test, the banana peel rots first. This card explains what is eating it."
+   "context": "In the rot jar test, the banana peel rots first. This card explains what is eating it.",
+   "tier": "req"
   },
   {
    "concept": "Why most plastic does not rot",
@@ -214,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "Two chains side by side under a magnifier: a peel chain with keyhole-shaped gaps that enzyme keys fit into, and a smooth plastic chain with no keyholes and an enzyme key bouncing off.",
-   "context": "In the rot jar test, the strip of milk packet does not change at all. This card explains why, by looking at the molecules plastic is made of."
+   "context": "In the rot jar test, the strip of milk packet does not change at all. This card explains why, by looking at the molecules plastic is made of.",
+   "tier": "req"
   },
   {
    "concept": "Plastic breaks into microplastics, which travel everywhere",
@@ -228,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A world map with tiny glittering specks along rivers, in the sea, on a snowy Himalayan peak and inside a fish, a seabird and a turtle.",
-   "context": "If plastic does not rot, where does it end up? This card follows it into tiny pieces that travel the world."
+   "context": "If plastic does not rot, where does it end up? This card follows it into tiny pieces that travel the world.",
+   "tier": "rec"
   },
   {
    "concept": "Where waste really goes in an Indian city",
@@ -242,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A map of a city with two roads leading from a home: one road with a mixed bag going to a smoking grey dump hill beside a tower like the Qutub Minar, and one road with two sorted bins going to a compost yard and a kabadiwala's shop and a factory.",
-   "context": "We put waste out, and it disappears from our lane. This card follows it to the real places it goes."
+   "context": "We put waste out, and it disappears from our lane. This card follows it to the real places it goes.",
+   "tier": "rec"
   },
   {
    "concept": "How recycling works, material by material",
@@ -256,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "Four little factory loops: a can circling back into a can, a bottle circling back into a bottle, paper circling a few times and getting thinner, and a plastic bottle going once into a T-shirt and stopping.",
-   "context": "What does a factory actually do with old cans, bottles, paper and plastic? This card explains, one material at a time."
+   "context": "What does a factory actually do with old cans, bottles, paper and plastic? This card explains, one material at a time.",
+   "tier": "req"
   },
   {
    "concept": "The people who really recycle: waste pickers and kabadiwalas",
@@ -270,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A group of women waste pickers in green aprons at a sorting shed, sorting a heap into sacks marked with drawings of a bottle, a can, a newspaper and a glass jar.",
-   "context": "When a bottle is recycled in India, who actually does the work? This card is about them."
+   "context": "When a bottle is recycled in India, who actually does the work? This card is about them.",
+   "tier": "rec"
   },
   {
    "concept": "India's old ways of reuse and repair",
@@ -283,8 +291,12 @@
     "A cracked plate mended with gold lines, in the Japanese way."
    ],
    "perspectives": [],
-   "art": "A row of repairs: a kantha quilt with running stitches, a rafoogar darning a shawl, a cobbler under an umbrella, and a cup with shining gold cracks.",
-   "context": "Long before the word recycling, many Indian homes reused and repaired almost everything. This card looks at how."
+   "art": "A row of four repairs: a kantha quilt with running stitches, a rafoogar's darned shawl, a cobbler's repaired shoe under an umbrella, and a cup with shining gold-filled cracks. Short labels under each: KANTHA, DARNING, COBBLER, GOLD REPAIR.",
+   "context": "Long before the word recycling, many Indian homes reused and repaired almost everything. This card looks at how.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Plastic-eating microbes and worms",
@@ -309,7 +321,8 @@
     }
    ],
    "art": "A tiny rod-shaped bacterium on a sheet of clear plastic, nibbling a small hole, beside a wax worm poking through a plastic bag.",
-   "context": "Can any living thing eat plastic? This card is about a real discovery from 2016, and why scientists still argue about what it means."
+   "context": "Can any living thing eat plastic? This card is about a real discovery from 2016, and why scientists still argue about what it means.",
+   "tier": "rec"
   },
   {
    "concept": "When wood would not rot: an old puzzle",
@@ -334,7 +347,8 @@
     }
    ],
    "art": "An ancient swamp forest with giant fern-like trees, fallen trunks lying in dark water, and below them a cut-away of layers turning into black coal.",
-   "context": "Plastic is not the first material that life could not eat. This card is about wood, long ago, and an argument about coal."
+   "context": "Plastic is not the first material that life could not eat. This card is about wood, long ago, and an argument about coal.",
+   "tier": "opt"
   },
   {
    "concept": "Nothing is destroyed: atoms only move",
@@ -347,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "A balance scale with a sealed jar of peels on each side, one fresh and one rotted, perfectly level. Beside it, a small portrait-style drawing of Marie-Anne and Antoine Lavoisier at a lab bench.",
-   "context": "When we throw something 'away', or burn it, does it really disappear? This card explains what happens to its atoms."
+   "context": "When we throw something 'away', or burn it, does it really disappear? This card explains what happens to its atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Is waste a thing, or a label?",
@@ -372,7 +387,11 @@
     }
    ],
    "art": "One broken green bangle shown twice: in a dustbin, and set into the skirt of a mosaic dancer sculpture.",
-   "context": "This card asks a thinking question: is waste really a kind of thing, or just a word we use?"
+   "context": "This card asks a thinking question: is waste really a kind of thing, or just a word we use?",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -571,8 +590,8 @@
    "Langurs, lizards and birds lived in the garden too. Who else might a garden made of waste be for?"
   ],
   "art": [
-   "Bimla sorting a sack of waste by lamplight in a one-room house, tapping a bottle with her fingernail while Kamla watches.",
-   "Kamla on a doorstep at Diwali, holding a little heap of broken green glass bangles, diyas glowing around her.",
+   "PERSON: A woman sorting a sack of waste on the floor of a one-room house by lamplight, tapping a bottle with her fingernail while a girl watches. Neat heaps of glass, plastic, tin and cloth around her. Simple warm scene.",
+   "A little heap of curved broken green glass bangle pieces on a doorstep at Diwali, with lit diyas glowing on both sides. A broom and a cloth bag lie beside the step. Warm night light. Objects only.",
    "Rows of mosaic statues of dancers and women carrying pots among trees, a langur sitting on one statue's head and a bird nesting in a sink doorway.",
    "A small girl facing a uniformed officer with a measuring tape, pointing at a dancer statue with a skirt of green glass.",
    "Crowds of people walking through the garden of statues, and in a far corner a dancer whose skirt glitters green."
@@ -600,27 +619,51 @@
       },
       {
        "f": "An empty glass jam jar",
-       "b": "REUSE. It can store rava, dal or pencils."
+       "b": "REUSE. It can store rava, dal or pencils.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yesterday's newspaper",
-       "b": "KABADIWALA. It is sold and made into new paper."
+       "b": "KABADIWALA. It is sold and made into new paper.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic straw",
-       "b": "REDUCE. Say 'No straw, please', so it is never used."
+       "b": "REDUCE. Say 'No straw, please', so it is never used.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shirt with a missing button",
-       "b": "REPAIR. Five minutes with a needle and thread, and the shirt works again."
+       "b": "REPAIR. Five minutes with a needle and thread, and the shirt works again.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rinsed, dry milk packet",
-       "b": "KABADIWALA. Clean, dry plastic can be sold and recycled."
+       "b": "KABADIWALA. Clean, dry plastic can be sold and recycled.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chips packet, shiny inside",
-       "b": "DUMP. Its layers of plastic and metal are stuck together, so almost nobody recycles it. The real answer comes earlier: REDUCE, by not buying it."
+       "b": "DUMP. Its layers of plastic and metal are stuck together, so almost nobody recycles it. The real answer comes earlier: REDUCE, by not buying it.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler with a dent",
@@ -628,35 +671,67 @@
       },
       {
        "f": "A cardboard shoebox",
-       "b": "REUSE. It can keep toys or school things."
+       "b": "REUSE. It can keep toys or school things.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coffee grounds after making filter coffee",
-       "b": "COMPOST. Microbes feed on them and make soil."
+       "b": "COMPOST. Microbes feed on them and make soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An old AA battery",
-       "b": "HAZARD. It holds harmful chemicals. It must go to a special collection point, never in the dustbin."
+       "b": "HAZARD. It holds harmful chemicals. It must go to a special collection point, never in the dustbin.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A broken glass bangle",
-       "b": "REUSE. Press the pieces into a mosaic, as Nek Chand did. If you cannot, wrap them in paper so nobody is cut."
+       "b": "REUSE. Press the pieces into a mosaic, as Nek Chand did. If you cannot, wrap them in paper so nobody is cut.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton T-shirt that is too small",
-       "b": "REUSE. Give it to a younger child, or use it as a duster."
+       "b": "REUSE. Give it to a younger child, or use it as a duster.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic water bottle",
-       "b": "KABADIWALA. Hard plastic is sold on to be recycled."
+       "b": "KABADIWALA. Hard plastic is sold on to be recycled.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A drinks can",
-       "b": "KABADIWALA. Metal can be melted and made into new cans again and again."
+       "b": "KABADIWALA. Metal can be melted and made into new cans again and again.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cycle tube with a puncture",
-       "b": "REPAIR. A puncture shop finds the hole with bubbles in water and patches it."
+       "b": "REPAIR. A puncture shop finds the hole with bubbles in water and patches it.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school notebook with empty pages at the back",
@@ -664,7 +739,11 @@
       },
       {
        "f": "Dry fallen leaves",
-       "b": "COMPOST. They rot into soil."
+       "b": "COMPOST. They rot into soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torn chappal strap",
@@ -672,11 +751,19 @@
       },
       {
        "f": "A pooja flower garland",
-       "b": "COMPOST. Flowers rot into soil."
+       "b": "COMPOST. Flowers rot into soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A used tube light",
-       "b": "HAZARD. An old tube light holds a little mercury, a harmful metal. It needs a special collection point."
+       "b": "HAZARD. An old tube light holds a little mercury, a harmful metal. It needs a special collection point.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pizza box with cheese stuck on it",
@@ -684,19 +771,35 @@
       },
       {
        "f": "A toy car with one wheel missing",
-       "b": "REPAIR. Make or glue on a new wheel, for example from a bottle cap."
+       "b": "REPAIR. Make or glue on a new wheel, for example from a bottle cap.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shiny gift-wrapping paper",
-       "b": "REDUCE. Shiny paper cannot be recycled. Wrap gifts in cloth or newspaper instead."
+       "b": "REDUCE. Shiny paper cannot be recycled. Wrap gifts in cloth or newspaper instead.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thin plastic carry bag",
-       "b": "REDUCE. Carry a cloth bag, so you never need it."
+       "b": "REDUCE. Carry a cloth bag, so you never need it.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eggshells",
-       "b": "COMPOST. They rot into soil."
+       "b": "COMPOST. They rot into soil.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L3-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "TEST IT: knock a glass bottle and a plastic bottle with your fingernail. Can you hear which is which?",
@@ -1799,7 +1902,8 @@
      "art": "The same four jars two weeks later: the peel black and half gone with white threads, the paper grey and soft, the cloth stained, the plastic unchanged.",
      "caption": "3. Look every few days. Score how much is left."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rot Jar Test: what rots, and what doesn't?\": 4 clear glass jars or clear plastic bottles with the top cut off, soil from a pot where a plant has been growing, piece of banana peel, water in a small cup, marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1915,7 +2019,8 @@
      "caption": "3. Let them harden, then draw with them."
     }
    ],
-   "problem": "Factories recycle metal, glass and plastic by melting them and making new things. In this experiment you do the same, on a small scale, with broken wax crayons. You also find out what happens to the colours when they are melted together."
+   "problem": "Factories recycle metal, glass and plastic by melting them and making new things. In this experiment you do the same, on a small scale, with broken wax crayons. You also find out what happens to the colours when they are melted together.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Melt and Remake: new crayons from broken ones\": handful of broken wax crayons, 2 small steel bowls and a pan of hot water, silicone ice tray or chocolate mould, ice-cream sticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2078,7 +2183,8 @@
      "art": "A grown-up lifting a T-shirt bag full of bottles and packets a hand's width above a cushion, the child counting on fingers.",
      "caption": "3. Lift for 10 seconds. Write down the last number of kilograms it held."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bag Test: which bag carries most?\": newspaper bag, cloth bag and a thin plastic carry bag that you already have, 10 weights of 1 kilogram each: closed 1-litre bottles full of water, cushion or folded blanket on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2145,7 +2251,8 @@
      "art": "A child drawing a bar chart of four bars at the dinner table in the evening.",
      "caption": "3. In the evening, count the marks and draw a bar chart."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tally sheet with four columns, a pencil tied to it with string, and a tape roll, ready to be stuck beside a kitchen dustbin."
   },
   {
    "id": "a2",
@@ -2211,7 +2318,8 @@
      "art": "The same child at a sign showing a wave, with a fish and tiny specks of plastic drawn on the sign.",
      "caption": "3. Carry it along Road 2, to the dump and the sea."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: an empty plastic bottle in the middle, with twelve sheets of paper laid out in two rows (seven for one road, five for another), each marked with a station sign."
   },
   {
    "id": "a3",
@@ -2278,7 +2386,8 @@
      "art": "The child writing in a notebook while the kabadiwala points at different sacks.",
      "caption": "3. Ask your questions and write the answers."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a bundle of old newspapers tied with string, two empty bottles, a notebook with five written questions, a pencil, and a small hand weighing scale."
   },
   {
    "id": "a4",
@@ -2367,7 +2476,8 @@
      "art": "Hands tying the strips into double knots, and the finished bag hanging from a hook.",
      "caption": "3. Tie the strips together. Turn it right way out."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: an old cotton T-shirt laid flat, a pair of sharp scissors, a ruler and a pen, with dotted lines drawn on the T-shirt hem."
   },
   {
    "id": "a5",
@@ -2436,7 +2546,8 @@
      "art": "A finished newspaper bag with a card handle, standing open on a table.",
      "caption": "3. Add a handle and let it dry."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a large double sheet of newspaper, a small bowl of flour paste with a spoon, and a strip of thick paper or old card."
   },
   {
    "id": "a6",
@@ -2518,7 +2629,8 @@
      "caption": "3. The Sun tears the plastic into short pieces. Are they gone?"
     }
    ],
-   "problem": "A peel and a plastic bag are both made of very long chain molecules. A microbe cuts a peel's chain with an enzyme that fits it. But almost no microbe has an enzyme that fits plastic. In this activity, paper chains stand in for the molecules, and you play the microbe."
+   "problem": "A peel and a plastic bag are both made of very long chain molecules. A microbe cuts a peel's chain with an enzyme that fits it. But almost no microbe has an enzyme that fits plastic. In this activity, paper chains stand in for the molecules, and you play the microbe.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: twenty paper strips about 2 cm wide in a stack, small pieces of tape on a plate, a pen and a stapler."
   },
   {
    "id": "a7",
@@ -2599,7 +2711,8 @@
      "art": "A roadside cycle repairer pressing a tyre tube into a tub of water, bubbles rising from a tiny hole.",
      "caption": "3. Watch a repair person at work."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a shirt with a missing button, a needle and spool of thread, a spare button, a torn book page and tape, laid out neatly together."
   }
  ],
  "projects": [
@@ -2725,7 +2838,8 @@
      "art": "Grey handmade paper sheets drying on a cotton cloth, and a finished card saying thank you with a drawing of a waste cart.",
      "caption": "3. Press, dry and peel your new paper. Make a card."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Handmade Recycled Paper, and a Thank-you Card\": used paper: newspaper, bucket or big bowl of water, mixer, old photo frame with a piece of mosquito net taped tightly over it, 2 old cotton cloths or towels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2815,7 +2929,8 @@
      "art": "An open steel tiffin, a steel bottle and a banana leaf on a picnic mat, and an empty dustbin beside them.",
      "caption": "3. Pack it, eat it, and check the bin."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel tiffin with its lid beside it, a folded cloth napkin, a steel water bottle and a small bowl of home-cooked food from the kitchen."
   },
   {
    "id": "c2",
@@ -2890,7 +3005,8 @@
      "art": "A finished matchbox car with bottle-cap wheels rolling across a floor, a child cheering.",
      "caption": "3. Build it and test it. Make it better."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: empty matchboxes, cardboard, bottle caps, old pen refills, rubber bands, an empty tin, a length of string, tape, glue and scissors."
   }
  ],
  "videos": [
@@ -3062,7 +3178,8 @@
    ],
    "a": 2,
    "why": "Rotting is microbes feeding. With no microbes, the peel stays almost whole for a long time. Picking 'just as fast' means thinking the soil itself does the rotting. This is how people keep food from rotting: heating and sealing it, as in a jar of pickle or a sealed tin.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -3086,7 +3203,8 @@
    ],
    "a": 0,
    "why": "Kabadiwalas buy, weigh and sort old paper, metal and bottles, then sell them on. That is how a lot of India's waste paper gets back to the mills.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

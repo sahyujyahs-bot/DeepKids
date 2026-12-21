@@ -1,0 +1,301 @@
+{
+ "unit": "sci.light.colour.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.explanation",
+   "value": "He wrote that the sky's blue is not the colour of the sky itself. He said it comes from light, caught by fine earthy and watery specks in the air, mixing with the darkness beyond. He had no rule for why the result is blue."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Lord Rayleigh had written that the deep blue of the sea is simply the blue sky reflected in it. In 1921 the physicist Chandrasekhara Venkata Raman sailed home from England to India. On deck he looked at the Mediterranean through a small prism of the kind that cuts out reflected glare. The sea was still blue, and deeper blue than before. Back in Kolkata he showed that water molecules scatter light as air molecules do. Scientists now add a second cause: water absorbs red light. A few metres down, most red is gone. Raman kept studying how molecules scatter light. In 1928, with K. S. Krishnan, he found the effect now named after him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "Lord Rayleigh, in a note of 1910"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Mantis shrimps are sea animals who live on coral reefs, including reefs around India. Their eyes carry twelve or more kinds of colour sensor. People guessed they must see a world of colour far richer than ours. In 2014 Hanne Thoen and her team in Australia tested this. They trained mantis shrimps to go to one colour for food, then offered a slightly different colour beside it. People can tell colours apart when their wavelengths differ by a few nanometres. The mantis shrimps needed a difference of about 12 to 25. So how are they using all those sensors? Scientists do not agree."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People differ in their cones. About 1 in 12 men and about 1 in 200 women, in many groups that have been studied, have one kind of cone missing or shifted. This is called colour vision deficiency. They tell some colours apart less easily, and see well in every other way. The instructions for two of the cone kinds sit on the X chromosome. Women have two X chromosomes, so some women carry four slightly different cone kinds. Does the brain use the fourth? In 2010 Gabriele Jordan and her team in England tested 24 women who carry a mild colour vision difference. One of them passed colour tests that people with three kinds of cone cannot pass."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In the 1780s the Swiss scientist Horace-Benedict de Saussure made a ring of about 50 shades of blue paper and carried it up mountains. He recorded a deeper blue the higher he climbed. Modern instruments confirm it."
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "Sharvani looked up. The sky was losing its blue. Low in the west it had gone the colour of the yellow cloths, and the white wall of the house glowed orange. She borrowed Ruksana aunty's old phone and called Joel, her friend from the summer camp, who lived in Kurnool, far to the west."
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "'I am saying the air works like a dyer,' said Sharvani. 'It dyes my evening orange by taking out the blue. Only it does not keep it. The blue goes on to you.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.20",
+   "value": "Ruksana aunty laughed. 'A dyer who passed on everything she took out would have no business.'"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, people held that the blue of the sky was a colour belonging to the sky itself, like the blue of a dyed cloth. Some thought of a blue dome. It fitted what everyone saw: the sky looks like a coloured surface. In the 9th century CE, al-Kindi in Baghdad argued that the blue comes from light caught by fine specks in the air, mixing with the darkness above. In 1869 John Tyndall made blue light in the laboratory by shining a beam through very fine mist. In 1871 Lord Rayleigh found the rule: the shorter the wave, the stronger the scattering. He showed in 1899 that air molecules alone would do, and Albert Einstein strengthened the case in 1910. Then Rayleigh carried the idea one step too far and said the sea was blue only by reflecting the sky. In 1921 C. V. Raman, on a ship, cut out the reflection with a prism and saw the sea stay blue. His work on scattering by molecules, done in Kolkata with K. S. Krishnan and other students, led in 1928 to the Raman effect."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Long Path Test, the same milky water should look blue from the side and orange from the end. The side view received the light that the milk had sent out of the beam. The end view received the light that was left. Adding light and taking light away were happening in one bottle at one moment. So the rule for lamps and the rule for paints are one rule, seen from two places."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "With the torch at one end of the bottle, the child should see a pale blue glow from the side and an orange-yellow lamp when looking back along the beam, and the orange should grow stronger when the path through the water was longer."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Do not worry about perfect crayon colours. The strip only has to go from white to a deep orange in even steps. If anyone finds the strip hard to match, use how light or dark the colour is, or let a second person do the rating. The test still works."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Saussure made a chart like this in the 1780s and called it a cyanometer. Take care to make steps that look even. If it is hard to tell the shades apart, use the lightness only, from pale to dark, or ask someone to check the order."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "In the last light of the evening, look at red and blue flowers or cloths. Notice which one turns dark first. If colours are hard to tell apart for you, notice which looks lighter or darker instead."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "A man on the beach says the sea is blue because it is full of blue fish."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "The teacher said, 'And the blue goes on to light the sky in the west.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why do printers carry black ink as well as three colours?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "Because three inks together make only a muddy brown, and nobody wants a mud-coloured exam paper."
+  },
+  {
+   "op": "set",
+   "path": "videos.1.why",
+   "value": "To hear how a voyage home from England to India led Raman to question a famous scientist's explanation of the sea's colour."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "White, because the cloth is white",
+    "Almost black",
+    "Blue"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "Paints take light away and lamps add light",
+    "Paints are heavier than lamps",
+    "Lamps cannot really be mixed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Red",
+    "Blue",
+    "Green"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Blue",
+    "Green",
+    "Red"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "Red light",
+    "Yellow light",
+    "Blue light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Smoke makes the torch brighter",
+    "Smoke specks send some light toward your eye",
+    "Smoke makes light travel slower"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "The Sun cools down at sunset",
+    "The Sun itself changes colour",
+    "Its light crosses far more air, which scatters the blue out"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "A blue sky needs air to scatter sunlight",
+    "The Moon is too far from the Sun",
+    "Blue light cannot reach the Moon"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "Water turns white in cold air",
+    "The large drops scatter every colour about equally",
+    "White light cannot pass through water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Many clear pieces scatter every colour alike",
+    "Sugar has white pigment inside",
+    "The crystals absorb all the blue"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "The blue was a dye that washed out",
+    "Powder cannot have any colour",
+    "The blue came from tiny structure, not pigment"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "A must see twice as many colours as B",
+    "A has more sensor kinds, which alone does not show more colours",
+    "B cannot see any colour at all"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "How bright a light is, not its colour",
+    "Every colour, if the light is bright",
+    "Colour, but not brightness"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Whether the bee can tell them apart",
+    "What ultraviolet is like for the bee",
+    "Which flowers show ultraviolet marks"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 1
+  }
+ ]
+}

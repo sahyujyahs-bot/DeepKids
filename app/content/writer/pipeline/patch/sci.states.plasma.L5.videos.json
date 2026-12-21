@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.plasma.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is Plasma?",
+    "channel": "NASA Goddard",
+    "mins": 3,
+    "youtube": "E3T2ldsdtMg",
+    "why": "To see plasma explained as a hot, glowing state of matter, from a space agency."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "NASA ScienceCasts: Earth's Magnetosphere",
+    "channel": "NASA Science",
+    "mins": 4,
+    "youtube": "o4FSg-90XlA",
+    "why": "To see Earth's magnetic field turning aside the solar wind, the stream of charged particles from the Sun."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Fusion Power Explained – Future or Failure",
+    "channel": "Kurzgesagt – In a Nutshell",
+    "mins": 6,
+    "youtube": "mZsaaturR6E",
+    "why": "To see why a tokamak uses strong magnets to hold a plasma hot enough for fusion, and what is still unsolved."
+   }
+  }
+ ]
+}

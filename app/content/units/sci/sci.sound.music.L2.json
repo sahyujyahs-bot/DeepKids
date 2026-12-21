@@ -31,7 +31,7 @@
    "term": "Musical instrument",
    "meaning": "A musical instrument is something made to vibrate on purpose, so that it makes sounds for music.",
    "example": "A veena, a tabla, a flute, and a box drum you make yourself are all instruments.",
-   "art": "A veena, a tabla, a bamboo flute and a cardboard box drum in a row."
+   "art": "Four musical instruments in a row on a table: a veena, a tabla pair, a bamboo flute and a cardboard box drum with a rubber band across it. Small wavy lines near each show the vibration. Bright and simple."
   },
   {
    "term": "Pitch",
@@ -96,7 +96,8 @@
     "Your voice comes from two small folds inside your throat, and they vibrate. Put your fingers on your throat and hum to feel them."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a blurry rubber band, a box side bulging in and out, and wavy lines of air inside a bottle."
+   "art": "Three small pictures: a blurry rubber band, a box side bulging in and out, and wavy lines of air inside a bottle.",
+   "tier": "req"
   },
   {
    "concept": "High and low sounds",
@@ -110,7 +111,8 @@
     "A small bell in a temple rings high. The big temple bell rings low."
    ],
    "perspectives": [],
-   "art": "A pitch ladder: a mouse and a whistle at the top, a person talking in the middle, a cow and thunder at the bottom."
+   "art": "A pitch ladder: a mouse and a whistle at the top, a person talking in the middle, a cow and thunder at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Why a big box sounds lower",
@@ -124,7 +126,8 @@
     "In a set of steel bowls, the biggest bowl rings lowest and the smallest rings highest."
    ],
    "perspectives": [],
-   "art": "A big carton with a wide side bending slowly in and out, next to a small box with a short side bending quickly."
+   "art": "A big carton with a wide side bending slowly in and out, next to a small box with a short side bending quickly.",
+   "tier": "req"
   },
   {
    "concept": "Low is not the same as loud",
@@ -138,7 +141,8 @@
     "A cat purring is soft and low."
    ],
    "perspectives": [],
-   "art": "Two pictures of the same big carton: one with a gentle finger tap and small slow lines, one with a hard slap and big slow lines."
+   "art": "Two pictures of the same big carton: one with a gentle finger tap and small slow lines, one with a hard slap and big slow lines.",
+   "tier": "rec"
   },
   {
    "concept": "How a bottle hoots",
@@ -152,7 +156,8 @@
     "A bamboo flute works the same way: the air inside the tube vibrates."
    ],
    "perspectives": [],
-   "art": "Three bottles: empty, a quarter full and half full of water, with wavy lines of air above the water getting shorter."
+   "art": "Three bottles: empty, a quarter full and half full of water, with wavy lines of air above the water getting shorter.",
+   "tier": "rec"
   },
   {
    "concept": "Beat and rhythm",
@@ -166,7 +171,8 @@
     "In a song, the words make rhythms over the beat."
    ],
    "perspectives": [],
-   "art": "A row of evenly spaced dots for the beat, and above it a pattern of claps, some close together and some with gaps."
+   "art": "A row of evenly spaced dots for the beat, and above it a pattern of claps, some close together and some with gaps.",
+   "tier": "rec"
   },
   {
    "concept": "Tempo: how fast the beat goes",
@@ -180,7 +186,11 @@
     "Rowers in a Kerala snake boat race pull their oars in time with the boat song."
    ],
    "perspectives": [],
-   "art": "A grandmother rocking a baby to a slow beat, next to a group of children dancing to a fast one."
+   "art": "A grandmother rocking a baby to a slow beat, next to a group of children dancing to a fast one.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Tala: counting beats in a cycle",
@@ -194,7 +204,8 @@
     "'Ta ka di mi' fits four syllables into four beats. 'Ta ki ta' makes a group of three."
    ],
    "perspectives": [],
-   "art": "A hand drawn eight times in a circle: clap, little finger, ring finger, middle finger, clap, wave, clap, wave, with the numbers 1 to 8."
+   "art": "A hand drawn eight times in a circle: clap, little finger, ring finger, middle finger, clap, wave, clap, wave, with the numbers 1 to 8.",
+   "tier": "rec"
   },
   {
    "concept": "Do other animals feel a beat?",
@@ -220,7 +231,12 @@
      "explanation": "They point out that a learned trick is not the same as enjoying music. Whether animals feel music the way we do is still an open question."
     }
    ],
-   "art": "A white cockatoo with a yellow crest bobbing his head on a perch beside a speaker, and a sea lion bobbing her head by a pool."
+   "art": "A white cockatoo with a yellow crest bobbing his head on a perch beside a speaker, and a sea lion bobbing her head by a pool.",
+   "tier": "opt",
+   "quiz": [
+    7,
+    11
+   ]
   }
  ],
  "agreed": [
@@ -785,7 +801,8 @@
       "why": "A bigger box has bigger sides that vibrate more slowly, so the sound is lower. Tapping harder only makes the same sound louder."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Big Box, Small Box: which makes the deepest sound?\": 4 empty cardboard boxes of very different sizes: an empty matchbox, cellotape, 3 steel bowls or dabbas from one stacking set: a big one, steel spoon, folded towel or cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -917,7 +934,8 @@
       "why": "A slow lullaby gives about 15 to 20 pats in 15 seconds. 6 is too few for a steady beat, and 40 is too many, even for a fast dance song."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sleepy Song, Dancing Song: how fast is the beat?\": phone, clock with a seconds hand, slow lullaby your family knows, fast dance song your family likes, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -997,7 +1015,8 @@
       "why": "The beat is the steady pulse that never changes, like your steps. The claps of your name are a rhythm that fits over the beat."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Name Rhythms: find the beat, then clap your name\": nothing but your hands and feet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1082,7 +1101,8 @@
       "why": "'Ta ka di mi' has 4 syllables. Two times 4 is 8, and Adi talam has 8 beats, so they fit exactly."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ta Ka Di Mi: speak like a drum, and count Adi talam\": your hands and your voice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1157,7 +1177,8 @@
      "kid": "Sing a song. Pluck once on every beat. Keep it steady.",
      "parent": "Keeping the plucks steady while singing is hard at first. Pat the beat on your knee to help."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tissue-box Ektara: a one-string instrument\": empty tissue box with a hole in the top, long rubber band, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1239,7 +1260,8 @@
       "why": "The bottle looks empty, but it is full of air. Your breath makes that air vibrate very fast, and that is the hoot."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay: an empty glass bottle and a plastic water bottle standing side by side, one with water poured to the middle, a jug of water, and a small wavy line over each bottle neck for the hoot. Each item clear."
   }
  ],
  "projects": [
@@ -1325,7 +1347,8 @@
      ],
      "parent": "Give the low drum the main beat. The others can play on some beats, or between them. Keep the tempo slow for the first practice."
     }
-   ]
+   ],
+   "art": "Flat-lay: a big cardboard carton drum, a small box drum, a tissue box with a long rubber band stretched across it, a small plastic bottle with rice inside as a shaker, an empty bottle, cellotape and crayons."
   }
  ],
  "challenges": [
@@ -1401,7 +1424,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay: three empty cardboard boxes of different sizes with rubber bands, three bottles with different amounts of water, steel bowls and a steel spoon, and a roll of cellotape. Each item easy to tell apart."
   }
  ],
  "videos": [
@@ -1515,7 +1539,8 @@
    ],
    "a": 1,
    "why": "A beat repeats steadily. Loudness and highness are about other things.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",
@@ -1552,7 +1577,8 @@
    "a": 1,
    "why": "A dance song usually has a faster tempo, so it has more beats in 15 seconds. Lullabies are slow, to help a baby calm down.",
    "outcome": 3,
-   "how": "e2"
+   "how": "e2",
+   "card": 7
   },
   {
    "t": "mcq",
@@ -1564,7 +1590,8 @@
    ],
    "a": 2,
    "why": "If a bird only bobs at their own speed, they might match the music by luck. If their bobbing changes speed when the music changes, they are following the beat. A cockatoo has really been seen doing this.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 9
   },
   {
    "t": "mcq",

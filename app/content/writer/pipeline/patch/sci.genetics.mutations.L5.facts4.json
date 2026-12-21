@@ -1,0 +1,40 @@
+{
+ "unit": "sci.genetics.mutations.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In 1927 Hermann Muller showed that X-rays cause mutations in fruit flies. In 1928 Lewis Stadler showed the same in barley. Breeders saw a use. Treat many seeds, grow them, and look for the rare plant with a useful change. Nothing is added from another being. The plant's own DNA is changed, at random, and people choose. In India, the Bhabha Atomic Research Centre in Mumbai has released dozens of crop varieties (49 by one count, made by radiation, crossing or tissue culture), among them groundnut. In the 1960s a team led by M. S. Swaminathan treated a Mexican wheat with gamma rays and selected Sharbati Sonora, released in 1967, whose amber grain suited Indian chapati makers better than the red grain of its parent. The food is as safe as any other."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In the early 1940s in Edinburgh, Charlotte Auerbach, who had left Germany as a refugee, and J. M. Robson exposed fruit flies to mustard gas and found many new mutations in their descendants. The work was kept secret during the war and printed in 1946 and 1947 (sources give different years for the first report). It led to the testing of new chemicals for this effect."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in a village in Koraput district, Odisha. The people are imagined. What is real: Koraput's farmers, many of them Adivasi women, have kept many rice varieties. Seed inspectors do remove 'off-type' plants from fields grown for certified seed. A flood-tolerant variety from Odisha, FR13A, gave scientists the gene now bred into flood-tolerant rice. Whether a particular odd plant arose from a mutation, a stray seed or wandering pollen can be known only by testing, and the story says so."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Lindahl's figure of more than ten thousand injuries a day in each human cell: the page read gave the 1993 review but no figure",
+    "Esther Lederberg 1952 and Monroe 2022 details, the 2023 pangenome and GenomeIndia, the sickle cell history and the 2023 mission, thalassaemia carriers 3 to 4 in 100, gutka and mouth cancer, bread wheat and 'about four hundred crore years': the pages read did not give these, or could not be opened",
+    "1 to 2 parts in 100 of human DNA coding for protein: not stated on the pages read (also used in the DNA and RNA lesson)",
+    "Ernst Mayr's and Rosemarie Garland-Thomson's views as the cards give them: the pages read did not set out their positions; needs a reader of their work",
+    "Wording on Deaf communities, Indian Sign Language and Down syndrome: needs a reader from those communities",
+    "Sharbati Sonora treated in 1963 and released in 1967: dates not found on the pages read (gamma-ray treatment of Sonora 64 is confirmed)",
+    "Richharia's collection: accounts disagree (17,000, about 19,000, 20,000) and the card gives the range; the number of varieties kept in Koraput was not found"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Facts confirmed 13 Dec 2026: 33 confirmed, 3 corrected, 7 open."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

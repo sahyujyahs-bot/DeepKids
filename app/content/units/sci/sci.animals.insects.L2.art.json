@@ -55,6 +55,10 @@
   "src": "media/img/sci.animals.insects.L2/intro.webp",
   "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
  },
+ "roots.0": {
+  "src": "media/img/sci.animals.insects.L2/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "setup.a1.0": {
   "src": "media/img/sci.animals.insects.L2/setup.a1.0.webp",
   "drawn": true
@@ -143,6 +147,18 @@
   "src": "media/img/sci.animals.insects.L2/setup.p1.1.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.animals.insects.L2/story.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.2": {
+  "src": "media/img/sci.animals.insects.L2/story.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "story.3": {
+  "src": "media/img/sci.animals.insects.L2/story.3.webp",
+  "credit": "Chandu Bandi, CC BY, via iNaturalist"
+ },
  "summary": {
   "src": "media/img/sci.animals.insects.L2/summary.webp",
   "credit": "Zac Peterson, CC BY, via iNaturalist"
@@ -178,5 +194,9 @@
  "term.7": {
   "src": "media/img/sci.animals.insects.L2/term.7.webp",
   "credit": "Rama Narayanan, CC BY, via iNaturalist"
+ },
+ "term.8": {
+  "src": "media/img/sci.animals.insects.L2/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  }
 }

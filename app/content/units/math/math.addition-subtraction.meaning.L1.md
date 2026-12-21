@@ -3,7 +3,7 @@
 
 **Summary.** There were 7 beans. A cup hides some of them, and you can still tell how many are under it. How? You will put heaps of beans together and take beans away, to find out what each does to a number. You will test whether 5 and 3 make the same as 3 and 5, and whether taking away works the same way. You will learn to write it as a sum, with the signs +, − and =. And you will find that one move can be taking away for you and adding for someone else.
 
-**Intro.** *There were 7 beans. Now you can see only 4. How many are hiding under the cup?* 3 beans are under the cup. Here is one way to know. Start at 4 and count on until you reach 7: 5, 6, 7. That is 3 more. Nobody had to lift the cup. When things are put together or taken away, you can work out the new number without seeing them all. In this unit you will find out how, with beans.
+**Intro.** *There were 7 beans. Now you can see only 4. How many are hiding under the cup?* 3 beans are under the cup. Here is one way to know. Start at 4 and count on until you reach 7: 5, 6, 7. That is 3 more. Nobody had to lift the cup. When things are put together or taken away, you can work out the new number without seeing them all. In this lesson you will find out how, with beans.
 
 ## Learning outcomes
 0. I can put two groups together and say how many there are in all, up to 20.
@@ -710,11 +710,11 @@ Murugan picked up the bucket. "Kayal," he said after a while. "Show me how you d
 - I had 4 laddus and I ate 4 laddus. What do I have now? *A tummy ache!*
 - How do you make seven even? *Take away the S!*
 - There were 10 cats in a boat. One jumped out. How many were left? *None. They were all copycats!*
-- Why is 2 + 2 = 5 like your left foot? *Because it is not right!*
+- I took 2 laddus from my sister's plate. Was that adding or taking away? *Adding for me. Taking away for her. And big trouble for me when she counted!*
 - What did one maths book say to the other maths book? *I have so many problems!*
 - How many idlis can you eat on an empty stomach? *Only one. After that your stomach is not empty!*
 - You have 5 mangoes in one hand and 4 mangoes in the other. What do you have? *Very big hands!*
-- Why did the girl eat her maths homework? *Her teacher said it was a piece of cake!*
+- My brother said, 'Look, I added zero laddus to your plate.' What did I say? *Thanks for nothing!*
 - What do you get when you add 2 bananas and 3 bananas? *A bunch!*
 
 ## Connected maths
@@ -733,13 +733,13 @@ Put Together, Take Away (math.addition-subtraction.L1): Topic-level song
 - [Number Line, by The Math Learning Center](https://apps.mathlearningcenter.org/number-line/) · interactive: A free number line on the screen. Draw hops forward to add and hops back to take away.
 - [StoryWeaver, by Pratham Books](https://storyweaver.org.in/) · interactive: Free picture books in many Indian languages. Search for 'addition' or 'subtraction' to find number stories to read together.
 - [NRICH, from the University of Cambridge](https://nrich.maths.org/) · interactive: Free maths games and puzzles for young children. For the parent to pick from.
-- [Ramanujan Museum and Math Education Centre]() · place · Royapuram, Chennai: A small museum about the mathematician Srinivasa Ramanujan, with hands-on maths activities for children. Call ahead to check the timings.
-- [Ramanujan Math Park]() · place · Kuppam, Andhra Pradesh: An outdoor maths park on the Agastya Foundation campus. Visits are usually by appointment.
+- Ramanujan Museum and Math Education Centre · place · Royapuram, Chennai: A small museum about the mathematician Srinivasa Ramanujan, with hands-on maths activities for children. Call ahead to check the timings.
+- Ramanujan Math Park · place · Kuppam, Andhra Pradesh: An outdoor maths park on the Agastya Foundation campus. Visits are usually by appointment.
 
 ## Things to buy
 - [A pair of dice](https://www.amazon.in/s?k=dice+set+for+board+games) (game): For the game Heads Add, Tails Take Away, and for playing Under the Tumbler alone. Any dice from a ludo or snakes and ladders set will do. Used in g1, g3. 
 - [A pack of playing cards](https://www.amazon.in/s?k=playing+cards) (game): For the game Bigger Total Wins. Use the Ace to 10 and put the picture cards aside. Home-made number cards work just as well. Used in g2. 
-- [A Pallanguzhi board with seeds or cowries](https://www.amazon.in/s?k=pallanguzhi+board) (game): The real 14-cup board for the old Tamil game. The activity in this unit works with 6 katoris, so the board is only for families who want to learn the full game. Used in a4. After the sowing activity, ask a grandparent or a neighbour who knows Pallanguzhi to teach the family their rules, and play one game a week.
+- [A Pallanguzhi board with seeds or cowries](https://www.amazon.in/s?k=pallanguzhi+board) (game): The real 14-cup board for the old Tamil game. The activity in this lesson works with 6 katoris, so the board is only for families who want to learn the full game. Used in a4. After the sowing activity, ask a grandparent or a neighbour who knows Pallanguzhi to teach the family their rules, and play one game a week.
 - [Mouse Count, by Ellen Stoll Walsh](https://www.amazon.in/s?k=Mouse+Count+Ellen+Stoll+Walsh) (book): A picture book in which a snake puts ten mice into a jar one by one, and the mice get out again one by one. It is adding and taking away up to 10. Used in a2. Read it before Beans, Picture, Sum. On each page, your child shows the number of mice in the jar with beans.
 
 ## Warm-up

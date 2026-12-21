@@ -63,13 +63,13 @@
    "term": "Embryo",
    "meaning": "A baby in the first eight weeks of growing, while the main parts of the body are being laid down.",
    "example": "At week four, an embryo is a small curved shape with a beating heart.",
-   "art": "A tiny curled embryo with a small heart bump and arm buds, drawn beside a grain of rice for size."
+   "art": "A tiny curled embryo with a small heart bump and arm buds, drawn large beside a grain of rice for size, on a plain pale background. Labels: 'embryo' and 'rice grain'."
   },
   {
    "term": "Foetus",
    "meaning": "A baby from the ninth week of growing until birth. By then every main part has begun, and the baby mostly grows bigger.",
    "example": "A foetus kicks, swallows and hears long before birth.",
-   "art": "A curled foetus floating in the womb with the cord running to the placenta."
+   "art": "A curled foetus floating in the womb with the cord running to the placenta, drawn as a cut-away with a clear bag of fluid. Labels: 'cord', 'placenta'. Soft pink and blue colours."
   },
   {
    "term": "Programmed cell death",
@@ -81,7 +81,7 @@
    "term": "Organiser",
    "meaning": "A small group of cells in an embryo that sends signals telling nearby cells what to become. Hilde Mangold found the first one, in work published in 1924.",
    "example": "A piece of organiser tissue moved to the wrong place made a second body start to grow there.",
-   "art": "A tiny newt embryo with a small patch marked on its back and an arrow to a second body axis."
+   "art": "A tiny newt embryo with a small patch on its back marked in colour, and an arrow from the patch to a second small body axis growing out to the side. Labels: 'organiser', 'second body'."
   },
   {
    "term": "Placenta",
@@ -123,7 +123,7 @@
    "term": "Identical twins",
    "meaning": "Two babies who began as one ball of cells that split in two early on. They have the same genes.",
    "example": "Identical twins look alike, but they have different fingerprints.",
-   "art": "A ball of cells splitting into two balls, and two small babies growing from them."
+   "art": "A ball of cells splitting into two balls, and two small babies growing from the two balls with arrows. Three steps from left to right. Labels: 'one ball', 'two balls', 'twins'."
   }
  ],
  "explanations": [
@@ -138,7 +138,8 @@
     "Red blood cells lose their DNA when they mature, so they are one of the few cells without it."
    ],
    "art": "A cookbook with many pages, with a skin cell holding it open at the skin pages and a red blood cell holding it open at the haemoglobin page.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How cells become different kinds",
@@ -151,7 +152,8 @@
     "Skin cells are replaced as the top layer wears off."
    ],
    "art": "A tree-like diagram with one cell at the top branching into many differently shaped cells at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A signal that fades with distance tells cells where they are",
@@ -164,7 +166,8 @@
     "Your five fingers get their different shapes partly from how much of a signal reaches each one."
    ],
    "art": "A row of cells beside a bright signal source at the left, with the cells shaded darkest near the source and palest at the far end, and three different cell jobs marked.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Early cells are not yet fixed on a job: identical twins",
@@ -177,7 +180,8 @@
     "Moved cells from an early embryo follow their new neighbours, and moved cells from a later embryo keep their old job."
    ],
    "art": "A ball of cells splitting into two halves, and each half growing into a baby, drawn as two small curled babies side by side.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Building by taking away: cells that die on purpose",
@@ -190,7 +194,8 @@
     "Every day your body clears away tens of billions of worn cells."
    ],
    "art": "Three stages of a hand: a flat paddle, a paddle with grey cells between faint finger lines, and five separate fingers.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The placenta: where two bloodstreams meet",
@@ -203,7 +208,8 @@
     "After the baby is born, the placenta comes out of the womb a little later."
    ],
    "art": "A cut-through placenta showing branching fingers full of red baby-blood inside pools of mother's blood, with arrows for oxygen going in and carbon dioxide going out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The first breath: how the body switches over",
@@ -216,7 +222,8 @@
     "The belly button is the small scar left by the cord."
    ],
    "art": "Two heart drawings side by side: one before birth with a shortcut open, and one after birth with the shortcut closed and blood flowing through the lungs.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Growth is not steady: fast, then slower, then a spurt",
@@ -229,7 +236,8 @@
     "Many teenagers grow faster than at any time since they were babies."
    ],
    "art": "A line graph of height against age that rises steeply at the start, flattens through childhood, bends up again in the teens, and then levels off.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Soft bones, soft spots",
@@ -242,7 +250,8 @@
     "A baby has about 300 bone pieces, and an adult has 206 bones."
    ],
    "art": "A baby's skull from the side with soft spots shaded, next to an adult skull with the plates joined by wavy lines.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The brain: born with more connections than we keep",
@@ -255,7 +264,8 @@
     "Learning to write with the wrong hand gets quicker with each try."
    ],
    "art": "Two nerve cell networks side by side: a dense tangle labelled as a young child, and a smaller network with a few thick, strong connections labelled as after practice.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What shapes a person: genes, surroundings, or both?",
@@ -281,7 +291,8 @@
      "who": "Both together, in ways still being worked out",
      "explanation": "Chemical tags on the DNA, which switch genes on and off, may carry the marks of early life. Scientists disagree on how large these marks are, and how long they last."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -864,7 +875,8 @@
      "think": "Real cells in an embryo cannot see colour. What could cells use, instead of colour, to find out where they are?",
      "context": "This is the last step of the Colour Map test. You say your claim, your evidence and your reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Colour Map: how can cells know where they are?\": 2 strips cut from a white kitchen paper towel, red or blue food colour, 2 small steel katoris or cups, pencil, clean plastic tray or a large plate, old newspaper, timer or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -998,7 +1010,8 @@
      "think": "If you practised for a week, what would the line look like at the end?",
      "context": "This is the last step of the Wrong-Hand test. You say your claim, your evidence and your reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Wrong-Hand Writing: how fast does practice work?\": pen or pencil, 7 sheets of plain paper, timer, helper, graph paper or squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1102,7 +1115,8 @@
      "think": "Which is the better shape for swimming, a hand with webbing or a hand without?",
      "context": "In this step, you compare your hand with a duck's foot."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Hand Made by Taking Away\": ball of atta dough, rolling pin, blunt plastic knife or a butter knife, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1189,7 +1203,8 @@
      "think": "If a baby kept growing 11 centimetres every three months, how tall would they be at 10 years old?",
      "context": "In this step, you read the graph and say when growth is fastest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Growth Line: how fast does a baby grow?\": squared paper or graph paper, pencil and a ruler, baby health card that your family has. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1265,7 +1280,8 @@
      "think": "If a cell in your skin were moved to your eye early in life, which lines would they follow?",
      "context": "In this step, you compare the books and the marks."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Same Book, Different Pages\": 2 sheets of paper, 4 small slips of paper with signal words written on them, 2 pencils or crayons of different colours. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1370,7 +1386,8 @@
      "think": "Why might the lines stop at different heights and different ages?",
      "context": "This is the last step of the Family Growth Interviews. You draw and compare the lines."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Family Growth Interviews: when did you grow?\": notebook and a pencil, tape measure, two or three family members. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1465,7 +1482,8 @@
      "think": "A real embryo makes sharp bands from a smooth signal. How might cells turn a smooth fade into clear bands?",
      "context": "This is the last step of Three Stripes From One Dye. You test your strip with someone new."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Stripes From One Dye\": paper towel or coffee filter strips, food colour, three or more small steel katoris or cups, tablespoon, scissors, tape, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

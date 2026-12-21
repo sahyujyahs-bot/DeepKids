@@ -1,0 +1,72 @@
+{
+ "unit": "sci.sky.moons-asteroids-comets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "The Earth has one moon. Mars has two small ones. Jupiter has more than 110 known moons, and Saturn has about 290, by the counts of mid-2026. Mercury and Venus have none. The number keeps rising, because better telescopes find smaller and smaller moons. Moons are very different from one another. Some are lumps of rock a few kilometres across. A few are worlds, with their own layers, weather or seas. Three of those worlds are the subject of the next cards. Two of them, Ganymede and Europa, go round Jupiter. Galileo Galilei first saw them in January 1610. The third, Titan, goes round Saturn."
+  },
+  {
+   "op": "set",
+   "path": "terms.0.example",
+   "value": "Jupiter has more than 110 known moons."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.p",
+   "value": "Jupiter has more than 100 known moons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Europa is a little smaller than our Moon. Its surface is bright ice at about minus 160 degrees Celsius. It is one of the smoothest bodies known, with very few craters. Something keeps wiping the old surface away. Long dark cracks cross it, and in places the ice has broken into rafts that have drifted and frozen again. Tidal heating can explain this. Under a shell of ice perhaps 15 to 30 kilometres thick (estimates differ), there is thought to be an ocean 60 to 150 kilometres deep. That would be about twice the water in all the Earth's oceans. Where there is liquid water, rock and a source of energy, could there be life? Nobody knows."
+  },
+  {
+   "op": "set",
+   "path": "terms.11.example",
+   "value": "Europa's ice shell may be 15 to 30 kilometres thick."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "On the Earth, water rises as vapour, makes clouds, rains and runs back to the sea. Titan is the only other place known where a liquid does this today. It is far too cold for liquid water. Water there is ice as hard as rock, and makes the hills and pebbles. But at minus 179 degrees Celsius, methane can be a gas, a liquid or a solid, as water can on the Earth. The spacecraft Cassini mapped Titan by radar through the haze. It found river valleys with branches, and hundreds of lakes near the north pole. The largest sea, Kraken Mare, is somewhat larger than the Caspian Sea, the largest lake on the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Cassini's infrared camera saw sunlight glint off a Titan sea, smooth as a mirror, and radar found waves no more than about a centimetre high."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Space near the Earth holds countless small pieces broken off asteroids or shed by comets. By different estimates the Earth sweeps up from a few to a few hundred tonnes of this material each day, almost all as dust. The rule is that small is common and large is rare. A piece the size of a sand grain makes a shooting star, and there are lakhs each night. A piece about 20 metres wide arrives once in several decades. One such piece came over the Russian city of Chelyabinsk on 15 February 2013. It broke apart about 30 kilometres up. The blast wave shattered windows across the city, and about 1,500 people were hurt, mostly by flying glass. A piece 1 kilometre wide arrives perhaps once in several lakh years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "Lonar Lake in Buldhana district, Maharashtra, fills a crater 1.8 kilometres wide, made by a rocky body that fell from space. Estimates of its age run from about 35,000 to about 5,70,000 years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Dinosaurs lived on the Earth for more than 16 crore years. Their fossils stop in rocks 6.6 crore years old. For a long time nobody knew why. In the late 1970s the geologist Walter Alvarez was studying layered rock near Gubbio in Italy. Between the last layer with many tiny sea fossils and the first layer with few, there was a band of clay about a centimetre thick. He asked his parent, the physicist Luis Alvarez, how to tell how long the clay took to settle. They chose to measure iridium, which drifts down in space dust at a slow, steady rate. The chemists Helen Michel and Frank Asaro did the measuring. The clay held about 30 times as much iridium as the rock above and below it, though an early report gave 25 times."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation uses a marble: keep marbles away from children under 5, and make sure nobody's face is over the tray when the marble is dropped. Drops are made standing on the floor from no higher than the child can reach, with no climbing on chairs. Use old flour that is past eating, fine sand or kolam powder, and do not eat it afterwards: it can go to the compost or be kept for kolam. Flour dust can make some people cough, so pour gently. Never look at the Sun. No flame, no hot water, no mains electricity. The extinction is told factually and without fear. Living beings are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined, and the Lonasura tradition is told as a tradition. Fact check 12 Dec 2026: about 27 items checked. Fine after a source check: Pogson at Madras and the 1868 eclipse (Indian Academy of Sciences, IIA). Most other facts were checked against reference knowledge, not re-fetched. Worked by hand: the marble speeds (2.21, 3.13, 4.43 metres a second), the crater-width scaling (about 1.2 for each doubling), the eye-swap jumps (90, 42, 18, 6 centimetres), the scale discs (25.5, 10.5, 10.3, 9.8, 6.9, 6.2 centimetres) and the time strip lengths; all agree. Corrected or softened: Ganymede's core (probably), Titan flapping flight (now an estimate), the sunlight glint on Titan (an infrared camera, not radar), the demon's-blood line in the Lonasura retelling (removed), the school's town name (Chhatrapati Sambhajinagar), 'warmth' to 'heat', a stone-throwing spot (now a dropped ball with nobody close), and the deep truth evidence (now 'should'). Second fact check (12 Dec 2026): 22 confirmed, 4 corrected, 0 softened, 9 left. Corrected: MMX has launched (October 2026), Hera has reached Dimorphos (November 2026), near-Earth asteroids now more than 41,000 (ESA, July 2026), Ceres holds close to two fifths of the belt's mass (39 per cent), not a third. Confirmed from sources: Saturn's count, Europa Clipper 2030, JUICE (Ganymede orbit December 2034), Dragonfly July 2028, Hayabusa2 5.4 grams, OSIRIS-REx 121.6 grams and all five nucleobases (NASA, 2025), Chelyabinsk, Tunguska, Lonar's ages, pink water and temple, Camargo and Penfield 1978, Hildebrand 1991, Deccan area and thickness, DART, Apophis, the Shiva crater's standing, the 240 BCE record. Facts confirmed 13 Dec 2026: 13 confirmed, 7 corrected, 6 open. Corrected: moon counts (Jupiter 115 and Saturn 293 by NASA in mid-2026; 442 in all in March 2026), Europa's ice shell (now 15 to 30 km; Juno gives about 29 km for the cold outer part), Titan's waves (about a centimetre by Cassini radar, not millimetres), Kraken Mare (somewhat larger than the Caspian), dust per day (a few to a few hundred tonnes), Lonar's 60 metre body (removed, not found), Gubbio iridium (about 30 times, an early report said 25). Confirmed: Hera at Didymos (ESA, 11 November 2026), MMX (launched 20 October 2026 JST, sample due 2031), Gubbio clay about 1 cm, Joanna Morgan as co-chief of the 2016 drilling (with Sean Gulick), dinosaur eggs between Deccan flows (Anjar, Gujarat; Piplanarayanwar, Madhya Pradesh), Hull 2020, Raup and Sepkoski 1984 (about 26 million years), Varahamihira in the 6th century, Aristotle's Meteorology Book 1, Tao Te Ching 58, Udana 1, Titan raindrops. The lesson never gives a count of iridium sites (sources say several dozen), so that item was dropped."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Europa's ocean 60 to 150 km deep (the lesson now says the ice is 15 to 30 km, estimates differ): no source read this time gave the ocean depth; Wikipedia has given about 100 km.",
+    "Flapping flight by a person on Titan: sources read confirm Titan is the easiest place for flying, but not the flapping-flight estimate.",
+    "A 1 km body striking once in several lakh years: not found in any source read.",
+    "Coomaraswamy's 1918 essay on Nataraja: the drum for making and the fire for unmaking were confirmed for the image itself, but the essay's text and date were not retrieved; paraphrased without quotation.",
+    "Gould's 'Wonderful Life' (1989) as the source of the 'blind chance' view: not fetched.",
+    "Expected results of the Double Drop Crater Test in real flour and sand, including how much the width grows for each doubling of height (about 1.2 times expected), and whether a slanted marble leaves a nearly round crater (needs a home trial)."
+   ]
+  }
+ ]
+}

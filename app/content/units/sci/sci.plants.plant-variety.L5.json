@@ -132,7 +132,8 @@
     "Mosses and their relatives include the green velvet on monsoon walls, and the flat green liverwort called Marchantia that grows on wet nursery pots."
    ],
    "perspectives": [],
-   "art": "Four panels: moss on a wall, a fern frond with brown dots, a pine branch with cones, and a mango tree in flower and fruit."
+   "art": "Four panels: moss on a wall, a fern frond with brown dots, a pine branch with cones, and a mango tree in flower and fruit.",
+   "tier": "req"
   },
   {
    "concept": "Spores and seeds",
@@ -145,7 +146,8 @@
     "Aak (madar) seeds are light and have silky hairs, so the wind carries them far even though they are seeds."
    ],
    "perspectives": [],
-   "art": "A scale picture: a fern spore as a dot, a mustard seed, a rajma bean and a coconut, each labelled with what they carry."
+   "art": "A scale picture: a fern spore as a dot, a mustard seed, a rajma bean and a coconut, each labelled with what they carry.",
+   "tier": "req"
   },
   {
    "concept": "Why mosses stay small and damp",
@@ -167,7 +169,8 @@
      "explanation": "A moss senses drying, prepares for dry days and recovers when water returns. That is sensing and responding, which is what a mind does in every living being."
     }
    ],
-   "art": "A moss cushion in two halves: one brown and curled in the sun, the other green and open after rain."
+   "art": "A moss cushion in two halves: one brown and curled in the sun, the other green and open after rain.",
+   "tier": "rec"
   },
   {
    "concept": "How scientists group plants",
@@ -180,7 +183,8 @@
     "Azolla, a tiny floating plant, looks nothing like a tall fern, but her spores and DNA show she is a fern."
    ],
    "perspectives": [],
-   "art": "Two family trees side by side, one drawn from features and one from DNA, matching branch for branch."
+   "art": "Two family trees side by side, one drawn from features and one from DNA, matching branch for branch.",
+   "tier": "req"
   },
   {
    "concept": "Where did flowering plants come from?",
@@ -206,7 +210,8 @@
      "explanation": "Both may be partly right: flowering plants may have begun early but spread only when insects, climate and soils changed."
     }
    ],
-   "art": "A timeline with a gap marked 'a question mark' between the first seed plants and the first flower fossils."
+   "art": "A timeline with a gap marked 'a question mark' between the first seed plants and the first flower fossils.",
+   "tier": "opt"
   },
   {
    "concept": "Are mosses and ferns 'lower plants'?",
@@ -228,7 +233,8 @@
      "explanation": "Every plant alive today has an equally long history. A moss is not an unfinished fern. Each group is very good at living in its own way, so 'lower' is a misleading word."
     }
    ],
-   "art": "A ladder crossed out, and next to it a branching bush with a moss, a fern, a pine and a lotus all at the tips of branches."
+   "art": "A ladder crossed out, and next to it a branching bush with a moss, a fern, a pine and a lotus all at the tips of branches.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1110,7 +1116,8 @@
      },
      "context": "This is the last step of the Fan Test. Here you find the averages, draw a bar chart and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fan Test: do spores or seeds travel farther?\": table fan or a pedestal fan, haldi, mustard seeds, dry rajma beans or kabuli chana, sheets of white paper or old notebook pages, measuring tape or a 30 cm ruler, one more thing of your own choice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1223,7 +1230,8 @@
      },
      "context": "This is the last step of the Pine Cone Weather Test. Here you see whether the soaked cone opens again, and count the spirals of scales."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pine Cone Weather Test (if you have a pine cone)\": two dry, bucket or deep bowl of water, ruler, sunny windowsill. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1333,7 +1341,8 @@
      },
      "context": "This is the last step of the brown dots experiment. Here you look at what fell out of the fern leaf overnight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Comes Out of the Brown Dots? (if you can get a fern leaf)\": two fern fronds: one with dark brown dots underneath, white paper, two steel bowls or plates, hand lens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1409,7 +1418,8 @@
      ],
      "context": "This is the last step of Split a Dhania Seed. Here you ask what could fit inside a fern spore, which is far smaller than any seed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Split a Dhania Seed: seed or fruit?\": whole dhania, few mustard seeds, chilgoza pine nut, steel plate and a clean fingernail or blunt butter knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1484,7 +1494,8 @@
      },
      "context": "This is the last step of A Key for the Four Plant Groups. Here you design a key of your own and test it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Key for the Four Plant Groups\": 16 plant cards from the game Twenty Questions with a Key, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1609,7 +1620,8 @@
      },
      "context": "This is the last step of Draw the Family Tree from Clues. Here you think about what the branches of the tree mean."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Family Tree from Clues\": paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1673,7 +1685,8 @@
      ],
      "context": "This is the last step of the city hunt. Here you sort your finds and see where each group grows."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hunt for Plants Without Flowers in the City\": phone camera or a hand lens, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1752,7 +1765,8 @@
      },
      "context": "This is the last step of the Moss Sponge. Here you compare the results and think about why moss holds water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Moss Sponge\": loose pinch of dry sphagnum moss about the size of a lime, lump of dry soil from a flower pot, two steel tumblers, measuring cup, small tea strainer or a thin cloth tied into a bundle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1808,7 +1822,8 @@
      "parent": "Much of the coal in Jharkhand, Odisha and Chhattisgarh formed from forests that included Glossopteris, about 250 to 300 million years ago. Their seeds were large, so they could not have crossed the sea.",
      "context": "This is the last step of the Glossopteris map. Here you mark the fossils and India's coalfields."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coal from a Lost Forest: the Glossopteris map\": printed or hand-traced world map, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -1861,7 +1876,8 @@
      "parent": "A strong answer separates 'came earlier' from 'is worse'. Mosses' ancestors came earlier, but today's mosses have been changing for just as long as roses.",
      "context": "This is the last step of the moss debate. Here you swap sides and decide what you think."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Are Mosses 'Lower' Plants? A Debate\": two sheets of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1970,7 +1986,8 @@
      ],
      "context": "This is the last step of the Green Jar. Here you compare the two jars after four weeks."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Green Jar: do spores come from the air?\": two clear glass jars with lids, soil from a flower pot, steel bowl and a kettle of boiling water, plate, bright windowsill out of direct midday sun. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2053,7 +2070,8 @@
      },
      "context": "This is the last step of the flying seed challenge. Here you design your own flying seed and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Seed That Flies and Still Carries Food\": kabuli chana, paper, thread, tape, cotton wool, paper track from the Fan Test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2120,7 +2138,8 @@
      },
      "context": "This is the last step of the picture key challenge. Here you test your key and improve it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Key for a Six-Year-Old\": paper, colours, plant cards from Spore. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

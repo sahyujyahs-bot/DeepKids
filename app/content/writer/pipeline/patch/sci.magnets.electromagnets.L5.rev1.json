@@ -1,0 +1,200 @@
+{
+ "unit": "sci.magnets.electromagnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Two bulbs are always in the loop, one on each side of the foil, so that even if the foil touched a bare clip one bulb would still limit the current. A grown-up checks the set-up before the first press. Keep the cells, bulbs, switch and clips together on a card at least 30 centimetres from the foil, tape over every bare clip, and never let the foil join the two ends of a cell. Press the switch for only two seconds at a time. Use AA cells only, and never use a wall socket, a phone, a charger or a power bank. Keep the magnet an arm's length from phones and cards, and from anyone with a pacemaker."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "A grown-up builds the loop. Put the cells, both bulbs, the switch and their clips together on a card, at least 30 centimetres from the foil. Clip wires in this order: cells to bulb 1, bulb 1 to the switch, the switch to the first foil end, the second foil end to bulb 2, and bulb 2 back to the cells. Only two long wires run from the card to the pencils. Cover every bare clip with sticky tape, except where a clip grips the foil. Press the switch for one second and check that both bulbs glow, even dimly."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "This step makes a short circuit impossible in two ways. The foil is in the loop in a row with two bulbs, so the current stays near 0.2 amperes. And the card with all the bare clips is far from the foil, so the foil cannot reach both ends of a cell. If a loose foil end ever did touch one bare clip, the other bulb would still be in the loop. If the bulbs do not glow, check the clips, the cells and the paper-clip switch. With 3.8 volt bulbs, use three cells."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Look along the pencils, from the front, so you can tell 'towards me' from 'away from me'. The strip should move sideways, and not towards or away from the magnet. The expected push is a little less than the weight of a grain of rice. If the strip does not move, check that both bulbs are lit. Then make the strip narrower, let it hang looser, or stack a second magnet. Bring the magnet closer, without touching."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Case 3, the cells reversed. Put the magnet back to its first position. A grown-up swaps the two wires at the cells, so that the current runs the other way round. Check that both bulbs are still in the loop. Press for two seconds three times. Case 4, both changed. Turn the magnet over as well, and press three times."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you hang a loose strip of foil in a circuit with two bulbs, and hold a magnet near it. You find out which way the push goes, and how the direction changes when the magnet is turned over or the cells are reversed."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.item",
+   "value": "two torch bulbs of the same marking, each with its holder, one on each side of the foil"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "fresh AA cells, each in a one-cell holder, joined in a row (two for 2.5 volt bulbs, three for 3.8 volt bulbs)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "six insulated wires with clips"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1.item",
+   "value": "the loop of cells, two bulbs and switch, made safe as before"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.0",
+   "value": "Both bulbs must stay in the loop, and the foil must never touch both ends of a cell."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem. The push on the foil is tiny. You find ways to make the foil swing at least twice as far as in the first test. Every change must keep both bulbs in the loop and the foil away from the cells."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Make the set-up safe before you start. Both bulbs must be in the loop, and the card with the bare clips must be at least 30 centimetres from the foil."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.parent",
+   "value": "Do not remove a bulb to get more current, and never run more than three cells. A design that is not safe does not count."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": "The bulb adds resistance, so the current stays small, about 0.2 amperes, and the foil and wires cannot overheat. Without it the foil could join the two ends of a cell and cause a short circuit."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.context",
+   "value": "This problem works out the size of a push like the one in the Jumping Foil Test, with a current a little larger than the test's."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.plan",
+   "value": "The foil tests use two bulbs at once. An old torch also has a bulb. Keep a spare, in case one burns out."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "The bulbs limit the current in every loop. About ₹5 to ₹10 for each bulb and ₹10 for each holder. Buy four of the same marking."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "For twist 5 or twist 6, the direction stays the same. Everyone points the same way again, and also says 'bigger' or 'smaller' aloud. A player scores 1 point for pointing right and 1 point for the right size. On situations 11 and 12 there is no push, so these two twists change nothing: say 'still no push'."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "Listen to a mixer-grinder when it starts. Notice the loud whine. If you ever smell burning, tell a grown-up at once. The motor has brushes that rub on a spinning ring."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why was the foil test a good place to learn directions?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "The answer was always sideways, never straight ahead."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "What did the teacher say about a motor whose current is swapped at the right moment?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "'Well timed. It keeps on turning.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "What does a split ring do for a motor?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "It makes the current take the turn at the right time."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why is a loudspeaker a good example of a push that goes back and forth?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "The current keeps changing sides, so the cone keeps changing direction."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Some Sámi and Inuit communities have held that the lights are connected with the spirits of those who have died, and are to be treated with respect. These accounts are about what the lights mean to a people. The physics describes how the light is made."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "The strong current in a lightning channel is thought to squeeze it thinner, because parallel streams of current attract one another."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "The National Physical Laboratory in New Delhi keeps India's standards for electrical measurements."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Samkhya Karika of Ishvarakrishna, verse 21, from India, about the 4th or 5th century CE (a paraphrase, not a quotation)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Milindapanha, 'The Questions of King Milinda', book 2, chapter 1, the simile of the chariot (a retelling, not a quotation)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Hans Christian Ørsted, 'The Soul in Nature' (Aanden i Naturen), 1850 (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Ørsted held that nature is governed by laws that a mind can find, and that all its forces are forms of one underlying activity. He said that this conviction, and not chance, set him looking for a link between electricity and magnetism."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A motor turns because its current is reversed at the moment it would come to rest. A heart beats and lungs breathe in cycles that never quite settle. A living being is something that keeps going by never quite arriving."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.23",
+   "value": "Safe wiring for the Jumping Foil Test: with two bulbs, one on each side of the foil, every bare clip taped and on a card 30 centimetres away, the foil cannot short a cell, and at least one bulb is always in the loop."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.24",
+   "value": "A ferrite magnet 1 centimetre below a 15 centimetre by 4 millimetre foil strip gives a visible sideways swing with two bulbs and two AA cells (2.5 volt bulbs) or three cells (3.8 volt bulbs), at about 0.2 amperes; stacking two magnets about doubles the swing and 2 centimetres away it is much smaller."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. The Jumping Foil Test was checked on paper with the force rule. A family has not yet tried it for this lesson. It needs two AA cells in a holder (three for 3.8 volt bulbs), two torch bulbs in holders, wires, a paper-clip switch, kitchen foil, two pencils, tape and a ferrite ring or disc magnet (from a stationery shop or an old loudspeaker). The foil strip is about 15 centimetres long and 3 to 5 millimetres wide and hangs as a loose U. The expected push is about the weight of a grain of rice, which should swing so light a strip by several millimetres or more. If the strip does not move, cut it narrower, let it hang looser, bring the magnet closer without touching, stack a second magnet, check that the bulb is lit, or use three cells with a 3.8 volt bulb. Safety: two bulbs are always in the loop, one on each side of the foil, so the current stays at about 0.2 amperes, neither the foil nor the wires can heat, and a loose foil end touching one bare clip still leaves one bulb in the loop. The foil must never join the two ends of a cell directly. The switch is pressed for about two seconds at a time. No wall supply, phone, charger or power bank is used. Any coil-on-a-nail electromagnet from the earlier lesson is run for a few seconds only, with a grown-up, because its wire heats. Magnets stay an arm's length from phones, cards with a dark stripe and anyone with a pacemaker, and are never brought near a screen. The single-loop motor model in the story is a shop model and is not a home activity. The routine parts add a second foil test of field strength and distance, a compass test of Ørsted's effect, a hand-rule activity, a paper motor model, a motor-hunt project that only reads labels, a challenge to make the foil swing farther and the Jump Duel card game. All are written on paper and need a family trial. Review 11 Dec 2026: the Jumping Foil Test originally relied on spacing alone to keep the foil away from the cells; it now has a bulb on each side of the foil and a separate card for all bare clips. The foil circuit current was recomputed with Ohm's law at about 0.2 amperes; the field, force and Jump Duel answers were checked with the cross product."
+  }
+ ]
+}

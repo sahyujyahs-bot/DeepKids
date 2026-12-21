@@ -1,0 +1,43 @@
+{
+ "unit": "sci.planet-earth.landforms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The desert is full of life that has ways of living with little water. The khejri tree sends roots very deep to reach water, up to about 30 metres by some accounts. Khejri leaves are tiny, so little water escapes from them. The ker bush has almost no leaves at all, and green stems do the work of leaves. Thorns keep grazing animals from eating too much. The khejri gives pods that people cook, leaves that goats and camels eat, and shade. In 1730 CE soldiers came to cut khejri trees at the village of Khejarli near Jodhpur. A Bishnoi woman, Amrita Devi, held on to a tree and was killed. By tradition, 363 Bishnoi people died that day protecting the trees. The Bishnoi still guard trees, blackbuck and chinkara."
+  },
+  {
+   "op": "set",
+   "path": "explanations.24.description",
+   "value": "What people grow and dig depends on the ground. The alluvium of the plains grows wheat, rice and sugarcane. The black soil of the Deccan grows cotton and jowar. Red soils of the southern plateau, weathered from very old rock, grow ragi, groundnut and pulses. Wet hill slopes of the Western Ghats and Assam grow tea, coffee and spices. The sandy Thar grows bajra, a millet that needs little water. Under the ground, the old rocks of the Chota Nagpur plateau hold coal, iron ore and mica. Most of India's coal formed from forests that grew about 250 to 300 million years ago. Fast Himalayan rivers turn turbines for electricity. The same list can be read as wealth to use, or as the homes of other beings."
+  },
+  {
+   "op": "set",
+   "path": "terms.10.example",
+   "value": "India's coastline was measured again and, in 2025, given as about 11,100 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "terms.10.art",
+   "value": "A simple labelled drawing of this scene: India's coastline was measured again and, in 2025, given as about 11,100 kilometres."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Distances in the Vanishing River Test are estimates: a parent must try it once with the real sand and soil and note the real numbers.",
+    "Rig Veda 10.75, Japji Sahib closing salok and Acharanga Sutra 1.1: numbers match standard references; paraphrases need a reader of the text.",
+    "28 states and 8 Union Territories: re-check on the day of publishing.",
+    "Khejri root depth: one source gives up to 30 metres, others 3 to 8 metres; the text now says 'by some accounts'.",
+    "Bhedaghat gorge about 30 metres deep: no page gave the figure in two tries.",
+    "Yearly rain of Mangaluru and Pune (for 'about four times Bengaluru' and 'less than a third of Mumbai'): the weather office's normals were not found online; Mumbai is 2,200 to 2,500 millimetres.",
+    "Not reached today: Clift and others 2012, the age of the Peninsular rock (more than 2,500 million years), Makrana marble, 'several crore people' in the Ghats, Hampi and laterite."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 25 confirmed (Khardung La 5,359 metres; Survey of India 1767 and the half-tonne theodolite; Himalaya rising about 5 millimetres a year; about a billion tonnes of mud; Kosi shift of over 120 kilometres in 250 years; Keezhadi; Western Ghats as the faulted edge of the plateau; Kallanai; Bishnoi 1485 and Khejarli 1730; Luni floods of July 2017; 836 Andaman and Nicobar islands and 36 in Lakshadweep; Kolar closed 2001; World Heritage 2012; dinosaur eggs; Nain Singh 1865 to 1866; Agumbe; Rohtang shut November to May), 2 corrected (India's coal forests grew about 250 to 300 million years ago; a word list said the coast was re-measured in 2024, now 2025 as on the card), 1 softened (khejri roots), 7 left."
+  }
+ ]
+}

@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "Two people at separate tables, each holding a foil lens over a newspaper photo, looking at the same page of steps.",
-   "context": "This card explains why a discovery is only finished when others can repeat it."
+   "context": "This card explains why a discovery is only finished when others can repeat it.",
+   "tier": "req"
   },
   {
    "concept": "A method: steps that a stranger can follow",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A notebook page with numbered steps, one circled in red as unclear, and a second child reading it with a puzzled face.",
-   "context": "This card explains what makes the steps of a test clear enough to repeat."
+   "context": "This card explains what makes the steps of a test clear enough to repeat.",
+   "tier": "req"
   },
   {
    "concept": "How a drop of water becomes a lens",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A cross-section of a round water drop in a foil hole, with lines of light bending as they enter and spread out towards an eye.",
-   "context": "This card explains why a drop of water can magnify, and why a smaller drop magnifies more."
+   "context": "This card explains why a drop of water can magnify, and why a smaller drop magnifies more.",
+   "tier": "req"
   },
   {
    "concept": "Tools open new worlds",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A microscope, a telescope and a thermometer in a row, each with a small picture above it of what it shows.",
-   "context": "This card explains how new tools make new discoveries possible."
+   "context": "This card explains how new tools make new discoveries possible.",
+   "tier": "opt"
   },
   {
    "concept": "Why scientists doubted Leeuwenhoek, and why doubt is part of the work",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "Men in a London room gathered around a table, one holding a letter and another looking through a brass microscope.",
-   "context": "This card explains why the Royal Society doubted Leeuwenhoek and how doubt led to checking."
+   "context": "This card explains why the Royal Society doubted Leeuwenhoek and how doubt led to checking.",
+   "tier": "req"
   },
   {
    "concept": "An old idea that was wrong: life from rotting meat",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three jars of meat: an open one with flies, a sealed one with none, and a cloth-covered one with flies on the cloth.",
-   "context": "This card explains how Redi tested the old idea that flies come from rotting meat."
+   "context": "This card explains how Redi tested the old idea that flies come from rotting meat.",
+   "tier": "rec"
   },
   {
    "concept": "Why good ideas are sometimes rejected: drifting continents",
@@ -216,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "Today's map of the world with arrows showing the continents once joined into one landmass, with India next to Antarctica and Africa.",
-   "context": "This card explains why Wegener's idea of drifting continents was rejected for decades, and what changed."
+   "context": "This card explains why Wegener's idea of drifting continents was rejected for decades, and what changed.",
+   "tier": "rec"
   },
   {
    "concept": "The woman who mapped the sea floor: Marie Tharp",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A woman at a drawing board in a laboratory, drawing the profile of an ocean ridge from long strips of depth numbers.",
-   "context": "This card tells how Marie Tharp saw a pattern in the sea floor and what happened when she shared it."
+   "context": "This card tells how Marie Tharp saw a pattern in the sea floor and what happened when she shared it.",
+   "tier": "rec"
   },
   {
    "concept": "Why wrong ideas are kept",
@@ -243,7 +251,8 @@
    ],
    "perspectives": [],
    "art": "A crowd all nodding at a speaker on a platform, while a small girl at the back holds up a hand with a question.",
-   "context": "This card gives some reasons why wrong ideas stay for a long time, and says honestly that thinkers still discuss them."
+   "context": "This card gives some reasons why wrong ideas stay for a long time, and says honestly that thinkers still discuss them.",
+   "tier": "rec"
   },
   {
    "concept": "The hands behind discoveries",
@@ -257,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A woman in a long dress painting a caterpillar on a leaf at a table in the 1600s, with jars of caterpillars behind her.",
-   "context": "This card names some people whose careful work stands behind big discoveries."
+   "context": "This card names some people whose careful work stands behind big discoveries.",
+   "tier": "rec"
   },
   {
    "concept": "Some skills cannot be fully written down",
@@ -270,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "An old woman guiding a child's hands as they knead dough together on a steel plate.",
-   "context": "This card says that written steps help a great deal, but some skills pass best from person to person."
+   "context": "This card says that written steps help a great deal, but some skills pass best from person to person.",
+   "tier": "opt"
   },
   {
    "concept": "Lone geniuses, or times that were ready?",
@@ -295,7 +306,8 @@
     }
    ],
    "art": "Two scientists at desks in different countries, both writing the same idea in their notebooks, with a clock on the wall between them.",
-   "context": "This card is about a question people still argue over: do discoveries come from rare geniuses, or do they come when the time is ready for them?"
+   "context": "This card is about a question people still argue over: do discoveries come from rare geniuses, or do they come when the time is ready for them?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -451,8 +463,8 @@
   ],
   "art": [
    "A grandmother on a verandah with a glass of filter coffee reading a newspaper, with a girl sitting on the floor beside her.",
-   "A front-page newspaper photograph of the Thrissur Pooram elephants under bright umbrellas, with a foil lens held above it.",
-   "A grandmother with her glasses off, squinting at a foil strip, and a cousin dropping the foil into a coffee glass.",
+   "A front-page newspaper photograph of the Thrissur Pooram elephants under bright umbrellas, with a clear foil lens held above the page and the dots of the printed picture visible through it.",
+   "A pair of folded spectacles on a newspaper beside a strip of foil with a round hole, and a coffee glass nearby with a small foil circle dropping into it. No people.",
    "A girl on a step with her notebook on her knees and a pencil, writing the word Step 1 with a puzzled frown.",
    "A boy bent over a newspaper with a foil lens, a notebook beside him, his face lit with surprise.",
    "A grandmother, a neighbour and three children around the verandah, each holding a foil lens over the same newspaper."
@@ -693,11 +705,19 @@
       },
       {
        "f": "A shadow is shortest around midday.",
-       "b": "Check: stand a pencil in clay on a sunny sill. Mark the tip of the shadow every hour. The shortest shadow is around midday. In some towns it comes up to an hour before or after 12 o'clock."
+       "b": "Check: stand a pencil in clay on a sunny sill. Mark the tip of the shadow every hour. The shortest shadow is around midday. In some towns it comes up to an hour before or after 12 o'clock.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt makes ice melt faster.",
-       "b": "Check: put two equal ice cubes on two plates. Sprinkle a pinch of salt on one. The salted cube melts sooner."
+       "b": "Check: put two equal ice cubes on two plates. Sprinkle a pinch of salt on one. The salted cube melts sooner.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sound travels through a table.",
@@ -709,11 +729,19 @@
       },
       {
        "f": "A paper towel pulls water up.",
-       "b": "Check: stand the end of a strip of paper towel in a glass of coloured water. The colour climbs up the strip."
+       "b": "Check: stand the end of a strip of paper towel in a glass of coloured water. The colour climbs up the strip.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon can be seen in the daytime.",
-       "b": "Check: look up a Moon calendar and choose a day near the half Moon. Look at the afternoon sky. You may see the pale Moon."
+       "b": "Check: look up a Moon calendar and choose a day near the half Moon. Look at the afternoon sky. You may see the pale Moon.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong seeds sprout in the dark as well as in the light.",
@@ -725,7 +753,11 @@
       },
       {
        "f": "Warm water dissolves sugar faster than cold water.",
-       "b": "Check: put one spoon of sugar into a glass of warm water and one into a glass of cold water. Stir the same way. Count the stirs it takes in each. The warm one takes fewer."
+       "b": "Check: put one spoon of sugar into a glass of warm water and one into a glass of cold water. Stir the same way. Count the stirs it takes in each. The warm one takes fewer.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blowing between two sheets of paper pulls them together.",
@@ -1053,7 +1085,8 @@
       "emoji": "🔍"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water-Drop Lens: can someone else see what you saw?\": 3 strips of kitchen foil, folded towel, pin, cup of water and a toothpick, colour newspaper or magazine photograph with a flat patch of colour, 4 coins of the same size, ruler marked in millimetres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1235,7 +1268,8 @@
       "emoji": "🪰"
      }
     ]
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Redi's Jars: do flies come from the banana?\": 3 clean glass jars or tumblers of the same size, ripe banana, piece of thin cotton cloth such as muslin, small plate or a lid that fits one jar tightly, marker and 3 labels or paper slips, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1327,7 +1361,8 @@
      "art": "A girl pressing a crease into a folded sheet of paper with her thumbnail, with five small folded stacks beside her.",
      "caption": "2. Fold again and again. Count each fold."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Doubt Round: doubting kindly, and checking\": 4 sheets of ordinary notebook paper or printer paper, 1 large sheet of thin newspaper, pencil and a notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1435,7 +1470,8 @@
      "art": "Two paper cut-outs of South America and Africa pushed together on a table, with five paper slips sorted into two piles beside them.",
      "caption": "2. Fit the shapes. Sort the evidence slips into for and against."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fit the Coasts: how much does a puzzle prove?\": world map from a school atlas or a printed world map, tracing paper or thin tissue paper, blunt-ended scissors, pencil, 5 small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1527,7 +1563,8 @@
      "art": "Three pieces of string laid side by side on a floor, a very short one, a middle one and one stretching nearly two metres.",
      "caption": "2. Compare the three strings and ask why some waited longer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A String of Years: how long does belief take?\": string or wool, measuring tape or a long ruler, scissors, sticky tape and three small paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1615,7 +1652,8 @@
      "art": "Two drawings side by side on a table, one the hidden original and one the drawn copy, with a few differences circled in red.",
      "caption": "2. Compare the drawings. Say again with numbers."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Describe It, Then Draw It: steps that carry a picture\": 2 sheets of plain paper and 2 pencils, ruler, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1750,7 +1788,8 @@
      "art": "A girl writing a long letter at a desk, with a friend beside her underlining a sentence in red.",
      "caption": "3. On day 7, write a letter to a stranger. A friend underlines what is unclear."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Sprout Notebook: watch, draw and write for a stranger\": 2 tablespoons of whole green moong, 2 small bowls or steel katoris, dark cupboard or a box with a lid, ruler marked in millimetres, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1843,7 +1882,8 @@
      "art": "Two children comparing a hand-drawn card with a drawing made from the card alone, the real salt grain between them.",
      "caption": "2. A stranger draws from the card. Compare the drawing with the real thing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Size Card: report how big something looks, so anyone can check\": your water-drop lens, grain of salt, plain paper and a pencil, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

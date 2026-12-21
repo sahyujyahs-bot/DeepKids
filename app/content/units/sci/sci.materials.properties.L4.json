@@ -144,7 +144,8 @@
     "Woven cloth stretches very little along its threads and a lot on the slant."
    ],
    "art": "A rectangle of wood with a long arrow along the grain labelled hard to break and a short arrow across the grain labelled easy to split.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Paper has a grain, and where it comes from",
@@ -157,7 +158,8 @@
     "A wet strip of paper bends or curls because the fibres swell across, not along."
    ],
    "art": "A paper mill belt carrying wet fibres, with a close-up showing the fibres lined up along the direction of the belt.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Wood: bundles of long tubes",
@@ -170,7 +172,8 @@
     "A stick of firewood is hard to pull apart along its length but easy to split."
    ],
    "art": "A log cut open showing long straw-like cells running up the trunk, with an axe wedge splitting it along the grain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Bamboo: a grass that is stronger than it looks",
@@ -183,7 +186,8 @@
     "A broken bamboo stick shows long splinters, not a neat edge."
    ],
    "art": "A basket maker's hands splitting a bamboo stem lengthwise into thin strips, with a finished basket beside them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Cloth: threads, the weave and the slant",
@@ -196,7 +200,11 @@
     "A knitted sock stretches round your foot in all directions."
    ],
    "art": "A square of woven cloth with threads shown and a diagonal pull turning the squares of the weave into long thin diamonds.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Crossed layers cancel the direction",
@@ -209,7 +217,8 @@
     "Bone is a composite of a hard mineral and a flexible protein."
    ],
    "art": "A cut-away of three-layer plywood with arrows showing the grain on each layer, turned across the layer below it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Shape makes a stiffer thing: material and object are different",
@@ -222,7 +231,8 @@
     "A thick plank is about eight times as stiff as a plank half as thick."
    ],
    "art": "Three paper bridges over a gap with coins on them: a flat sheet sagging, a zigzag-folded sheet holding many coins, and a rolled tube holding the most.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Stiff, strong and tough are three different things",
@@ -235,7 +245,8 @@
     "A steel beam is stiff, strong and tough."
    ],
    "art": "Three drawings side by side: a steel ruler barely bending (stiff), a thread holding a heavy weight (strong), and a rubber band stretching far before breaking (tough).",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fatigue: a property can wear out with use",
@@ -248,7 +259,8 @@
     "A plastic spoon or ruler bent back and forth shows a pale line where it has been bent."
    ],
    "art": "A paper clip being bent back and forth, with a close-up of a crack growing from the outside of the bend.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Work hardening: where the metal was bent, it gets harder",
@@ -261,7 +273,8 @@
     "A coin pressed between steel dies is harder than the blank it was cut from."
    ],
    "art": "A paper clip with a bend shaded dark, and a close-up of tiny faults piling up inside the metal at the bend.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why materials have a direction: the inside story",
@@ -274,7 +287,8 @@
     "A plastic bag is easier to tear in one direction than the other."
    ],
    "art": "Three close-ups side by side: wood fibres in a line, mica layers in a stack and plastic chains stretched in a row, each with an arrow along its strong direction.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Designing the inside: new properties from structure",
@@ -287,7 +301,8 @@
     "A gecko sticks to a wall with millions of tiny hairs on each foot."
    ],
    "art": "A rubber band getting thinner when stretched next to an auxetic foam getting fatter, with a hinged pattern of shapes drawn inside the foam.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Can we predict a material's properties from its atoms?",
@@ -309,7 +324,8 @@
      "who": "Careful scientists",
      "explanation": "Real materials are full of flaws and mixtures that are very hard to model. Tests on real samples will always be needed, and a prediction is only as good as the test that checks it."
     }
-   ]
+   ],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -458,9 +474,9 @@
    "Think of a thing at home that you always cut, tear or fold in one direction. Why do you do it that way?"
   ],
   "art": [
-   "Rooftops of Ahmedabad's old city at dawn, crowded with families, kites and strings in a bright January sky.",
+   "Rooftops of Ahmedabad's old city at dawn, flat roofs with water tanks and railings, no people, and a bright sky full of colourful diamond kites on long strings crossing one another in January light.",
    "A grandmother and a girl sitting on a floor, the girl tearing tissue paper two ways while an old hand holds a bamboo stick.",
-   "A knife blade set on the end of a bamboo stick, with a stone tapping it and the stick splitting open along its length.",
+   "A bamboo stick standing upright with a knife blade set on its cut end, a smooth stone about to tap the back of the blade, and the bamboo already split open in a long crack straight along its length, thin fibres visible.",
    "Two kites flying side by side above the roofs, one steady and one torn, with two children watching."
   ]
  },
@@ -492,99 +508,195 @@
      "items": [
       {
        "f": "Newspaper.",
-       "b": "Has a grain. Most fibres lie along the columns of print. Test: tear it both ways and see which tear runs straight."
+       "b": "Has a grain. Most fibres lie along the columns of print. Test: tear it both ways and see which tear runs straight.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of plain printer paper.",
-       "b": "Has a grain. The fibres line up in the direction the paper moved in the mill. Test: tear a short strip each way, or fold it each way."
+       "b": "Has a grain. The fibres line up in the direction the paper moved in the mill. Test: tear a short strip each way, or fold it each way.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden plank.",
-       "b": "Has a grain. Its long cells lie along the plank. Test: try to split it along its length, and then across."
+       "b": "Has a grain. Its long cells lie along the plank. Test: try to split it along its length, and then across.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bamboo stick.",
-       "b": "Has a grain. Its strong fibres run along the stem. Test: start a split with a thumbnail at the end. It opens along the stick."
+       "b": "Has a grain. Its strong fibres run along the stem. Test: start a split with a thumbnail at the end. It opens along the stick.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble.",
-       "b": "No grain. Glass has no lines of fibres or layers. It is almost the same in every direction."
+       "b": "No grain. Glass has no lines of fibres or layers. It is almost the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lump of clay for a pot.",
-       "b": "No grain. Clay is a mix of tiny flakes packed in every direction. It squashes and stretches about equally all round."
+       "b": "No grain. Clay is a mix of tiny flakes packed in every direction. It squashes and stretches about equally all round.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A woven cotton dupatta.",
-       "b": "Has a grain. It has threads in two directions, and it stretches most on the slant. Test: pull it along the threads, then on the diagonal."
+       "b": "Has a grain. It has threads in two directions, and it stretches most on the slant. Test: pull it along the threads, then on the diagonal.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A corrugated cardboard box.",
-       "b": "Has a grain. Its waves, called flutes, run one way. It is stiff along the flutes and bends easily across them."
+       "b": "Has a grain. Its waves, called flutes, run one way. It is stiff along the flutes and bends easily across them.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel ball from a bearing.",
-       "b": "No grain. It is hard, and it is about the same in every direction."
+       "b": "No grain. It is hard, and it is about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana leaf.",
-       "b": "Has a grain. Its veins run in parallel lines. A leaf splits easily between the veins, as the wind shows."
+       "b": "Has a grain. Its veins run in parallel lines. A leaf splits easily between the veins, as the wind shows.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lump of modelling clay.",
-       "b": "No grain. It is a soft mass with no lines of fibres or layers, so it squashes and stretches about the same in every direction."
+       "b": "No grain. It is a soft mass with no lines of fibres or layers, so it squashes and stretches about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A celery stalk.",
-       "b": "Has a grain. Its stringy fibres run along the stalk. Test: snap the end and pull. A string peels off along the length."
+       "b": "Has a grain. Its stringy fibres run along the stalk. Test: snap the end and pull. A string peels off along the length.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thin sheet of rubber from a balloon.",
-       "b": "No grain. Its long molecules are tangled in every direction, so a flat sheet stretches evenly."
+       "b": "No grain. Its long molecules are tangled in every direction, so a flat sheet stretches evenly.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cereal box.",
-       "b": "Has a grain. It is made from paper, so its fibres lie one way. It bends more easily one way than the other."
+       "b": "Has a grain. It is made from paper, so its fibres lie one way. It bends more easily one way than the other.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle, made of wax.",
-       "b": "No grain. Wax is the same all through, and it snaps the same way across or along."
+       "b": "No grain. Wax is the same all through, and it snaps the same way across or along.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A strip of mica, a shiny mineral.",
-       "b": "Has a grain. Mica is a stack of thin sheets. It peels into leaves along the sheets, but it is hard to split across them."
+       "b": "Has a grain. Mica is a stack of thin sheets. It peels into leaves along the sheets, but it is hard to split across them.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pencil lead.",
-       "b": "Has a grain. Graphite is made of thin layers. They slide over each other, so the lead leaves a mark on paper."
+       "b": "Has a grain. Graphite is made of thin layers. They slide over each other, so the lead leaves a mark on paper.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick block of jaggery.",
-       "b": "No grain. Jaggery is a hard mass of tiny sugar crystals pointing every way, so it breaks about the same in every direction."
+       "b": "No grain. Jaggery is a hard mass of tiny sugar crystals pointing every way, so it breaks about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut husk rope.",
-       "b": "Has a grain. The husk fibres run along the rope and are twisted together. The rope is strong along its length."
+       "b": "Has a grain. The husk fibres run along the rope and are twisted together. The rope is strong along its length.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of plywood.",
-       "b": "Has a grain, but it is evened out. Its layers are glued with the grain of each layer turned across the one below. It is much more even than a plank."
+       "b": "Has a grain, but it is evened out. Its layers are glued with the grain of each layer turned across the one below. It is much more even than a plank.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A carry bag made of thin plastic.",
-       "b": "Has a grain. Its long molecules were pulled into line when the plastic was made, so it often tears more easily one way."
+       "b": "Has a grain. Its long molecules were pulled into line when the plastic was made, so it often tears more easily one way.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick.",
-       "b": "No grain. A brick is hard and made of tiny clay grains packed every way, so it is about the same in every direction."
+       "b": "No grain. A brick is hard and made of tiny clay grains packed every way, so it is about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sugarcane stalk.",
-       "b": "Has a grain. Its fibres run along the stalk. You peel and split it along its length, and chewing breaks the fibres down."
+       "b": "Has a grain. Its fibres run along the stalk. You peel and split it along its length, and chewing breaks the fibres down.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clean, still glass of water.",
-       "b": "No grain. Water has no lines or layers that stay in place. It is the same in every direction."
+       "b": "No grain. Water has no lines or layers that stay in place. It is the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1653,7 +1765,8 @@
      "parent": "A good reason mentions fibres lying mostly one way, a tear running between them, and a strip being stiffer along the fibres. Do not give the reason first. Let your child try, and then read the Paper has a grain card together. An extra for later: wet one strip of each kind and watch which way it curls.",
      "context": "In this step, you find the average droop, draw the bars and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Which Way Does It Tear? Paper has a grain\": 2 sheets of newspaper from the same newspaper, 2 sheets of plain printer or notebook paper, 30 centimetre ruler marked in centimetres, pencil, scissors, table with a straight edge, results table on a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1812,7 +1925,8 @@
      "parent": "A good reason says that threads hardly stretch. Along the threads, the pull goes straight into them. On the slant, the threads swing to a new angle, so the cloth gets longer without stretching its threads. Let your child try first. Then read the Cloth card together.",
      "context": "In this step, you explain what you found and look at the weave."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tailor's Trick: which way does cloth stretch?\": piece of old woven cotton cloth about 40 centimetres by 40 centimetres, scissors, 30 centimetre ruler and a pencil, 2 clothes pegs or strong clips, 500 millilitre bottle of water with its cap on tight, hook, results table on a sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1965,7 +2079,8 @@
      "parent": "A good reason says that each bend does a little damage to the inside of the metal. Tiny cracks start and grow. Bigger bends do more damage each time. Let your child try first. Then read the Fatigue card together.",
      "context": "In this step, you work out the averages and explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bend Until It Snaps: how many bends does a paper clip survive?\": 8 plain steel paper clips of the same kind, corner cut from a notebook cover or a book, pencil and the results table, magnifying glass, small bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2096,7 +2211,8 @@
      "parent": "A good reason says that these materials are built of long fibres or veins lying in lines. A split slips between the lines, and a snap has to break through them.",
      "context": "In this step, you explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Grain Hunt: split, tear and snap\": 2 thin bamboo skewers, 2 wooden ice-cream sticks, 1 celery stalk from a vegetable seller, 1 banana leaf from a flower or vegetable seller, magnifying glass, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2216,7 +2332,8 @@
      "parent": "A good reason says that the waves hold the two flat layers apart, like a row of arches. Along the waves, they work as a beam. Across the waves, the strip folds easily at each wave.",
      "context": "In this step, you explain what you found and draw the cut edge."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cardboard Bridge: flutes along or flutes across?\": 1 corrugated cardboard box, ruler and a pencil, 2 stacks of books with a 25 centimetre gap between them, 1 litre bottle of water, sheet of paper and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2336,7 +2453,8 @@
      "parent": "A good reason says that the material is the same, but the shape is different. A property of a material, such as how stiff paper is, does not change. A property of an object, such as how stiff the bridge is, depends on its shape.",
      "context": "In this step, you explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper Bridges: flat, folded or rolled?\": 4 sheets of A4 printer paper, transparent tape, 2 stacks of books with a 15 centimetre gap between them, 60 identical coins, small plastic cup, sheet of paper and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2431,7 +2549,8 @@
      "context": "In this step, you compare plywood with solid wood."
     }
    ],
-   "safety": "Look and do not pick at the edge, because cut wood can have splinters. Wash your hands afterwards."
+   "safety": "Look and do not pick at the edge, because cut wood can have splinters. Wash your hands afterwards.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Plywood Edge Detective: find the crossed layers\": plywood item with a cut edge you can see, magnifying glass, plank or a solid wooden stick, sheet of paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2592,7 +2711,8 @@
      "parent": "Typical droop is about 0.5 to 3 centimetres, so measure to the millimetre. If a strip droops less than 3 millimetres, tape a one-rupee coin to the tip of every strip and test them all again. Turn a curled strip so the curl faces up. Board A often droops less along the grain than across. Board B often droops closer to the same either way. Papers vary, so the difference may be small. Write what you see. A good reason says the crossed layers even out the direction. Read the Crossed Layers card together.",
      "context": "On day two, you test the boards. You find which board is more even."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper Plywood: four layers, crossed or not?\": 4 large sheets of newspaper from the same newspaper, white glue, old brush or a folded rag, 2 sheets of plastic, 3 or 4 heavy books, scissors, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2707,7 +2827,8 @@
      ],
      "context": "In this step, you compare your designs and think about others."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Beam: carry the most with two sheets\": 2 sheets of A4 printer paper, transparent tape, 2 stacks of books, 30 or more identical coins, small plastic cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2840,7 +2961,8 @@
    ],
    "a": 2,
    "why": "The strips came from one cloth and carried the same bottle. The only difference was the direction of the cut. So the difference in stretch comes from the direction.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "truefalse",

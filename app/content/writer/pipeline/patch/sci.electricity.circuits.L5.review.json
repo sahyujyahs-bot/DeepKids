@@ -1,0 +1,212 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "outcomes.4",
+   "value": "I can explain that the current is the same at every point of a series loop. The push of the cells is shared out among the parts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.concept",
+   "value": "The symbols: a cell is a long and a short line, a lamp is a circle with a cross, a switch is a gap with a lifted line"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "An LED, the small light in a phone torch, is drawn as a triangle pointing at a bar. Two little arrows fly off it for the light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "A model is something made to stand for a real thing or idea. It keeps what matters for one question and leaves out the rest. A circuit diagram is a model of a circuit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "Two circuit diagrams are the same circuit if the same parts are joined to the same parts in the same order. It does not matter how the lines sit on the page."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Voltage is a measure of how hard a cell pushes charge round a circuit. It also tells how much energy each bit of charge gives to a part. It is measured in volts. In a series circuit the voltages across the parts add up to the voltage of the battery."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "A hose already full of water gives water at the far end the moment you open the tap. The water that left the tap has not arrived there yet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "A garden snail creeps at a millimetre or more each second, which is faster than the electrons drifting in a torch wire."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.art",
+   "value": "A wire shown as a tube packed with dots along its whole length, a snail beside it for scale, and a wavy arrow marked 'the push' racing round the loop."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "A model of a circuit is a familiar system, such as water in pipes or a loop of rope. We use it to think about what we cannot see in the wires. Each model matches the circuit in some ways and not in others."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "In the water model, voltage is how hard the pump pushes. Current is how much water passes each second. Resistance is how narrow the pipe is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In 1921 Edith Clarke, an American engineer, invented a graph that worked like a paper calculator. It solved sums for long power lines far faster than working by hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Rajeshwari Chatterjee, from Karnataka, taught and researched microwave engineering (the study of very short radio waves, used in radar and phone networks) at the Indian Institute of Science in Bengaluru from the 1950s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Conventional current is the direction that diagrams show for current, by agreement: from the plus end, round the loop, to the minus end. In metal wires the electrons move the opposite way, from minus to plus."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Electrons moving through a metal keep bumping into its atoms. The bumping slows the flow and makes the metal hot. This holding back is called resistance, and it is measured in ohms. This bumping picture is a simple one, and a fuller picture needs quantum physics. A thick copper wire has very little resistance. The thin wire inside a lamp has a lot, which is why it glows. In a series loop the electrons must pass through every part, so the resistances add. Double the resistance on the same battery, and about half the current flows. This is the reason a second lamp in the loop makes both lamps dimmer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "He wrote that all models are wrong. In later writing he added that some are useful. He meant that every model leaves something out, so the right question is what the model is good for."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A field is a region of space where a force would act on something placed there. A magnet has a magnetic field around it. A cell in a complete circuit sets up electric and magnetic fields around the wires. In 1884 the British physicist John Henry Poynting worked out where the energy flows in such a circuit. His sums showed the energy moving through the space beside the wires, from the cell towards the lamp. The electrons in the wire guide the fields. They do not carry the energy along like parcels. This is hard to picture, and the simple models still give the right brightness for every lamp. Here \"space\" only means the room around and between the wires. What space itself is, science cannot yet say fully, and physicists still debate it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.status",
+   "value": "debated"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "A popular science video on this question set off a public argument among physicists and engineers about how best to describe it. They agreed on the equations."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Richard Feynman, an American physicist, in a well-known BBC television interview of 1983 about magnets"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "Asked why magnets push and pull, he said he could not put it in simpler terms, because every \"why\" ends at something we simply accept. He treated this as an honest limit and not as a failure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Around 1909 Robert Millikan and Harvey Fletcher in the United States measured the charge of an electron using tiny oil drops. Fletcher was a student, and for many years the credit went to Millikan alone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "A series loop is not only something people build. Every living cell keeps a small voltage across its outer skin, of about a tenth of a volt. Most bodies use it for signals. The electric eel has a special organ along most of their body. In it, thousands of flat cells called electrocytes are stacked face to face, like the cells in a battery. Each electrocyte gives about 0.15 volt. Joined in series, the voltages add. In 2019 a team led by Carlos David de Santana measured 860 volts from one kind of electric eel. The eel uses weak pulses to sense the water around them and strong pulses to stun prey."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Order Test, you moved the switch from before the lamps to after them. It turned both lamps off just as well. You swapped the two lamps, and each glowed as before, apart from small differences that moved with the lamp and not with the place. The current was the same at every point of the loop. So a loop has no first part and no last part, and each part acts on all the others at once."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Superconductors lose all resistance, but the known ones need great cold or enormous squeezing force (pressure). Claims of one that works at room temperature, including a much-discussed claim in 2023, have not held up when other laboratories repeated the tests."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.example",
+   "value": "A cell gives energy to a lamp, and the lamp gives it out as light and heat."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.parent",
+   "value": "If both answers are worth defending, as on card 5 where a child may say 'half as bright' or 'much dimmer', accept it and read the back together. The exact brightness depends on the lamp."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Check that each lamp works. Put each lamp in its holder on its own with just one cell and two foil strips. If you use the foil method, wrap one strip tightly round the metal side of the lamp. Press the tip onto another strip and tape it down. Then build the full loop on the card and tape it down. Make the switch from a paper clip. Tape one end of the clip flat on a foil strip, so the other end can swing. Tape a second foil strip so its end lies where the loose end of the clip lands. Swinging the clip onto that strip closes the switch. Keep the switch open."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "What the test cannot tell us: the lamps are equally bright. But we cannot see what the lamp takes from the loop, because the current is the same before and after it. Scientists explain this with different models, such as water in pipes or a rope loop. They still argue about which teaches best. Ask what else the child would test."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "Result: all lamps go dark when one is removed. With the gap joined by foil, the two lamps glow again, a little brighter than before. The push is now shared by two lamps instead of three."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Now one person grips the rope a little as it slides. That person plays a lamp. Feel the heat on their hand. Ask the cell to pull just as hard as before."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Grip the rope lightly. A rope sliding fast through a tight hand can burn the skin. Let go at once if the rope feels hot or stings."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.ask.1.good.0",
+   "value": "Ropes do not light up, and a rope moves in the open. Real electrons are everywhere in the wire at once, with no one pulling them by hand."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.a",
+   "value": "Answers vary. A strong answer says the plain diagram suits finding a fault, because it shows the joins. A picture of the real wires suits copying a gadget exactly."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": "Two drawings with different layouts, for example cell on the left and cell on top. Both list the same joins: the cell's plus end to the switch, the switch to lamp A, lamp A to lamp B, and lamp B to the minus end."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "Two different lamps sit in one series loop. The lamp with the larger resistance gets the larger share of the push.",
+    "a": true,
+    "why": "The same current passes through both. A part that holds back the current more takes a bigger share of the voltage. The shares still add up to the voltage of the battery.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Ravi builds a series loop with two lamps. One glows a little brighter. He swaps the lamps, and the brighter glow moves with the lamp to the other place. What does this show?",
+    "opts": [
+     "That lamp is a little different from the other one, and the place did not cause it",
+     "The first place in any loop always gets more current",
+     "Swapping lamps changes the push of the cells"
+    ],
+    "a": 0,
+    "why": "A difference that follows the lamp belongs to the lamp, for example a slightly thinner filament. The current is the same at every place in the loop, so the place cannot be the cause.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.p",
+   "value": "Which of these is a place where the water model of a circuit fails?"
+  }
+ ]
+}

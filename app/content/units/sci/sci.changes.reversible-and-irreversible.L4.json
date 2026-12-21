@@ -63,7 +63,7 @@
    "term": "Evaporate",
    "meaning": "To change from a liquid into a gas that mixes into the air.",
    "example": "Water evaporates from a wet towel, and the towel dries.",
-   "art": "A wet towel on a clothes line with faint wavy lines rising from it."
+   "art": "A wet towel on a clothes line with faint wavy lines rising from it, sunlight above. A second dry towel beside it. Labels: 'wet', 'dry'."
   },
   {
    "term": "Mixture",
@@ -93,7 +93,7 @@
    "term": "Protein",
    "meaning": "A substance made of very long chains, folded into exact shapes. Living bodies are built from proteins.",
    "example": "Egg white, paneer and dal are rich in protein.",
-   "art": "A long thread folded into a neat small ball, beside an egg, a cube of paneer and a heap of dal."
+   "art": "A long thread folded into a neat small ball, beside an egg, a cube of paneer and a heap of dal. Labels: 'protein'. The thread is labelled 'long chain, folded'."
   },
   {
    "term": "Gelatinise",
@@ -126,7 +126,8 @@
     "No way back: batter cooks into a dosa."
    ],
    "perspectives": [],
-   "art": "Three steel plates in a row labelled Back easily, Back with work and No way back, holding a folded paper, a glass of salty water and a piece of toast."
+   "art": "Three steel plates in a row labelled Back easily, Back with work and No way back, holding a folded paper, a glass of salty water and a piece of toast.",
+   "tier": "req"
   },
   {
    "concept": "In a reversible change the substance stays the same",
@@ -139,7 +140,8 @@
     "Sea water dries in the salt pans of Thoothukudi, and salt is left."
    ],
    "perspectives": [],
-   "art": "A zoom circle showing the same round particles in three arrangements: packed in rows, sliding loosely, and far apart."
+   "art": "A zoom circle showing the same round particles in three arrangements: packed in rows, sliding loosely, and far apart.",
+   "tier": "req"
   },
   {
    "concept": "Getting a substance back out of a mixture",
@@ -152,7 +154,8 @@
     "Salt is got from sea water by letting the sun evaporate the water."
    ],
    "perspectives": [],
-   "art": "A hand slowly pouring clear water off a glass, with a white layer of flour staying at the bottom."
+   "art": "A hand slowly pouring clear water off a glass, with a white layer of flour staying at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Most irreversible changes make new substances",
@@ -165,7 +168,8 @@
     "A footprint left in wet cement stays in the hard floor for good."
    ],
    "perspectives": [],
-   "art": "A child's footprint set in a grey cement floor, with a trowel lying beside it."
+   "art": "A child's footprint set in a grey cement floor, with a trowel lying beside it.",
+   "tier": "req"
   },
   {
    "concept": "What heat does to starch",
@@ -178,7 +182,8 @@
     "A raw potato is hard, and a boiled potato is soft all the way through."
    ],
    "perspectives": [],
-   "art": "A zoom circle showing small hard starch grains on the left and big swollen, burst grains with tangled threads on the right."
+   "art": "A zoom circle showing small hard starch grains on the left and big swollen, burst grains with tangled threads on the right.",
+   "tier": "req"
   },
   {
    "concept": "What heat does to protein",
@@ -191,7 +196,8 @@
     "Dal turns soft, and its raw smell goes, when its proteins are changed by boiling."
    ],
    "perspectives": [],
-   "art": "A frying pan with an egg, the outer part of the white already solid and the part near the yolk still clear."
+   "art": "A frying pan with an egg, the outer part of the white already solid and the part near the yolk still clear.",
+   "tier": "rec"
   },
   {
    "concept": "Why toast is brown: the Maillard reaction",
@@ -204,7 +210,8 @@
     "A steamed idli stays white, because steam is not hot enough to brown it."
    ],
    "perspectives": [],
-   "art": "Five squares of bread in a row, from white to cream to golden to brown to nearly black."
+   "art": "Five squares of bread in a row, from white to cream to golden to brown to nearly black.",
+   "tier": "rec"
   },
   {
    "concept": "No new substance, and still no easy way back",
@@ -217,7 +224,8 @@
     "A shuffled pack of cards almost never comes back in order by more shuffling."
    ],
    "perspectives": [],
-   "art": "A glass of water with a drop of blue ink spreading in swirls, beside a second glass that is evenly pale blue."
+   "art": "A glass of water with a drop of blue ink spreading in swirls, beside a second glass that is evenly pale blue.",
+   "tier": "rec"
   },
   {
    "concept": "Why people cook",
@@ -230,7 +238,8 @@
     "Lemon juice is squeezed on food after cooking, so that its vitamin C is not destroyed by heat."
    ],
    "perspectives": [],
-   "art": "A kitchen counter with raw rice, raw rajma and an egg on one side, and cooked rice, rajma curry and a boiled egg on the other."
+   "art": "A kitchen counter with raw rice, raw rajma and an egg on one side, and cooked rice, rajma curry and a boiled egg on the other.",
+   "tier": "rec"
   },
   {
    "concept": "Both kinds of change in living bodies, on the Earth and in the stars",
@@ -243,7 +252,8 @@
     "A chana seed who has grown a root cannot draw the root back in."
    ],
    "perspectives": [],
-   "art": "A circle of arrows joining a cloud, rain, a river and the sea, and beside it a single straight arrow from a seed to a seedling."
+   "art": "A circle of arrows joining a cloud, rain, a river and the sea, and beside it a single straight arrow from a seed to a seedling.",
+   "tier": "rec"
   },
   {
    "concept": "Can an irreversible change ever be undone?",
@@ -269,7 +279,8 @@
      "explanation": "For anyone who makes things, the difference is real and sharp. You can melt the ghee again, but you cannot take back the toast. Good work means knowing which step is which before you take it."
     }
    ],
-   "art": "A boiled egg cut in half on one side, and on the other side a thin glass tube spinning in a laboratory stand."
+   "art": "A boiled egg cut in half on one side, and on the other side a thin glass tube spinning in a laboratory stand.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -413,7 +424,7 @@
   ],
   "art": [
    "A long white cotton sari laid over a wooden table in a shed, with a border of small fish outlined in pale wax and a pot of blue dye beside it.",
-   "A small brass wax pen rolling on the table, a line of wax drops across the cloth, and one blue drop on the white middle.",
+   "A small brass wax pen rolling on a table, a line of wax drops across a white cloth, and one blue drop on the white middle. A vat of blue dye behind. Warm shed light.",
    "A young man pressing an iron on a sheet of newspaper laid over the cloth, while a girl of nine watches closely.",
    "A woman holding up the finished sari, with a row of blue fish on the border and one small blue fish alone in the white middle."
   ]
@@ -450,7 +461,11 @@
      "items": [
       {
        "f": "Water turns to ice in the freezer.",
-       "b": "Back easily. Warm the ice and it melts. It is water before and after."
+       "b": "Back easily. Warm the ice and it melts. It is water before and after.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Candle wax melts and runs down the side of the candle.",
@@ -462,7 +477,11 @@
       },
       {
        "f": "A wet towel dries on the clothes line.",
-       "b": "Back easily. Wet it again. The water went into the air as vapour."
+       "b": "Back easily. Wet it again. The water went into the air as vapour.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steam from a pressure cooker turns to drops on a cold lid.",
@@ -478,7 +497,11 @@
       },
       {
        "f": "Sand is stirred into a bucket of water.",
-       "b": "Back with work. Let the sand settle and pour off the water, or strain it through a cloth."
+       "b": "Back with work. Let the sand settle and pour off the water, or strain it through a cloth.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice and moong dal get mixed in one tin.",
@@ -486,7 +509,11 @@
       },
       {
        "f": "Iron pins fall into a box of sawdust.",
-       "b": "Back with work. A magnet lifts the pins out and leaves the sawdust."
+       "b": "Back with work. A magnet lifts the pins out and leaves the sawdust.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steel from an old ship is melted and made into new rods.",
@@ -494,31 +521,59 @@
       },
       {
        "f": "A phone battery runs down during the day.",
-       "b": "Back with work. Charging pushes the chemical change in the battery backwards."
+       "b": "Back with work. Charging pushes the chemical change in the battery backwards.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dosa batter cooks on a hot tawa.",
-       "b": "No way back. Heat changed the starch and the protein, and browning made new substances."
+       "b": "No way back. Heat changed the starch and the protein, and browning made new substances.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An egg is boiled for ten minutes.",
-       "b": "No way back in a kitchen. Heat unfolded the proteins, and they joined into a solid net."
+       "b": "No way back in a kitchen. Heat unfolded the proteins, and they joined into a solid net.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A slice of bread is toasted brown.",
-       "b": "No way back. The Maillard reaction made new brown substances with a new smell."
+       "b": "No way back. The Maillard reaction made new brown substances with a new smell.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk turns to curd overnight.",
-       "b": "No way back. Bacteria turned milk sugar into acid, and the acid set the milk."
+       "b": "No way back. Bacteria turned milk sugar into acid, and the acid set the milk.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A matchstick burns.",
-       "b": "No way back. The wood and oxygen became ash, smoke and gases."
+       "b": "No way back. The wood and oxygen became ash, smoke and gases.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron gate rusts in the monsoon.",
-       "b": "No way back at home. Iron joined with oxygen and water and made rust, a new substance."
+       "b": "No way back at home. Iron joined with oxygen and water and made rust, a new substance.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wet cement sets into a hard floor.",
@@ -530,7 +585,11 @@
       },
       {
        "f": "Wheat grains are ground into atta.",
-       "b": "No way back, though it is still wheat. Nobody can join the powder into grains again."
+       "b": "No way back, though it is still wheat. Nobody can join the powder into grains again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hard green mango ripens into a soft yellow one.",
@@ -538,7 +597,11 @@
       },
       {
        "f": "A chana seed grows a small white root.",
-       "b": "No way back. The seedling built their root from the food stored in the seed."
+       "b": "No way back. The seedling built their root from the food stored in the seed.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice is puffed into pori in a pan of hot sand.",
@@ -653,83 +716,163 @@
      "items": [
       {
        "f": "Soaked rice and urad dal",
-       "b": "IDLI, card 1 of 4. The next step is grinding. No way back, though nothing new is made: it is the same rice and dal in tiny bits."
+       "b": "IDLI, card 1 of 4. The next step is grinding. No way back, though nothing new is made: it is the same rice and dal in tiny bits.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Freshly ground idli batter",
-       "b": "IDLI, card 2 of 4. The next step is standing overnight. No way back: bacteria and yeasts make acid and gas, which are new substances."
+       "b": "IDLI, card 2 of 4. The next step is standing overnight. No way back: bacteria and yeasts make acid and gas, which are new substances.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sour, risen batter full of bubbles",
-       "b": "IDLI, card 3 of 4. The next step is steaming. No way back: heat swells the starch and sets the protein."
+       "b": "IDLI, card 3 of 4. The next step is steaming. No way back: heat swells the starch and sets the protein.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steamed idli",
-       "b": "IDLI, card 4 of 4. This is the end of the line."
+       "b": "IDLI, card 4 of 4. This is the end of the line.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cold milk",
-       "b": "PANEER, card 1 of 4. The next step is heating. It goes back: hot milk cools into cold milk again."
+       "b": "PANEER, card 1 of 4. The next step is heating. It goes back: hot milk cools into cold milk again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot milk",
-       "b": "PANEER, card 2 of 4. The next step is adding lemon juice. No way back: acid makes the milk protein lose its shape and clump."
+       "b": "PANEER, card 2 of 4. The next step is adding lemon juice. No way back: acid makes the milk protein lose its shape and clump.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "White curds floating in pale whey",
-       "b": "PANEER, card 3 of 4. The next step is straining and pressing. Nothing new is made: the curds are only separated and squeezed."
+       "b": "PANEER, card 3 of 4. The next step is straining and pressing. Nothing new is made: the curds are only separated and squeezed.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pressed block of paneer",
-       "b": "PANEER, card 4 of 4. This is the end of the line."
+       "b": "PANEER, card 4 of 4. This is the end of the line.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cream skimmed from milk",
-       "b": "GHEE, card 1 of 4. The next step is churning. No way back, though nothing new is made: the drops of fat join into lumps of butter."
+       "b": "GHEE, card 1 of 4. The next step is churning. No way back, though nothing new is made: the drops of fat join into lumps of butter.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ball of butter",
-       "b": "GHEE, card 2 of 4. The next step is gentle melting. It goes back: cool the melted butter and it sets."
+       "b": "GHEE, card 2 of 4. The next step is gentle melting. It goes back: cool the melted butter and it sets.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Melted butter",
-       "b": "GHEE, card 3 of 4. The next step is strong heating. No way back: the water boils away and the milk solids brown."
+       "b": "GHEE, card 3 of 4. The next step is strong heating. No way back: the water boils away and the milk solids brown.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clear golden ghee",
-       "b": "GHEE, card 4 of 4. This is the end of the line."
+       "b": "GHEE, card 4 of 4. This is the end of the line.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sugar crystals",
-       "b": "BRITTLE, card 1 of 4. The next step is dissolving in water. It goes back with work: evaporate the water and crystals return."
+       "b": "BRITTLE, card 1 of 4. The next step is dissolving in water. It goes back with work: evaporate the water and crystals return.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clear sugar syrup",
-       "b": "BRITTLE, card 2 of 4. The next step is boiling until the sugar browns. No way back: caramel is made of new substances."
+       "b": "BRITTLE, card 2 of 4. The next step is boiling until the sugar browns. No way back: caramel is made of new substances.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot golden-brown caramel with peanuts stirred in",
-       "b": "BRITTLE, card 3 of 4. The next step is cooling. It goes back: set caramel can be melted again."
+       "b": "BRITTLE, card 3 of 4. The next step is cooling. It goes back: set caramel can be melted again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hard slab of peanut brittle",
-       "b": "BRITTLE, card 4 of 4. This is the end of the line."
+       "b": "BRITTLE, card 4 of 4. This is the end of the line.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Urad flour",
-       "b": "PAPAD, card 1 of 4. The next step is mixing with water and salt, and rolling. It goes back with work: dried dough can be powdered again."
+       "b": "PAPAD, card 1 of 4. The next step is mixing with water and salt, and rolling. It goes back with work: dried dough can be powdered again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A soft, thin disc of papad dough",
-       "b": "PAPAD, card 2 of 4. The next step is drying in the sun. It goes back: wet a dried papad and it turns soft again."
+       "b": "PAPAD, card 2 of 4. The next step is drying in the sun. It goes back: wet a dried papad and it turns soft again.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sun-dried papad",
-       "b": "PAPAD, card 3 of 4. The next step is roasting. No way back: heat cooks the starch and protein and browns them."
+       "b": "PAPAD, card 3 of 4. The next step is roasting. No way back: heat cooks the starch and protein and browns them.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A roasted papad with brown bubbles",
-       "b": "PAPAD, card 4 of 4. This is the end of the line."
+       "b": "PAPAD, card 4 of 4. This is the end of the line.",
+       "img": {
+        "src": "media/cards/reversible-and-irreversible-L4-g2-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1024,7 +1167,8 @@
      "think": "Cotton saris are stiffened with cooked starch. Why would raw flour in cold water not work?",
      "context": "This is the last step of Cold Stir, Hot Stir. You test the two dried plates and say what your results show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cold Stir, Hot Stir: can the flour come back?\": cornflour, clear glass tumblers of the same size, drinking water: 150 millilitres, small steel pan and a spoon, gas stove or an induction stove, steel plates, small katoris. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1237,7 +1381,8 @@
      "think": "Boiled rice never turns brown, however long it boils. Why not?",
      "context": "This is the last step of The Toast Ladder. You score the squares after a night in damp air and say what your results show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Toast Ladder: can toast go back to bread?\": slices of plain white bread from the same loaf. Each slice is cut into 4 squares, tawa or a flat pan, flat turner, steel plate, steel box with a lid, small katori holding a piece of cloth wetted with 2 teaspoons of water, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1328,7 +1473,8 @@
      "parent": "This difference comes back through the whole unit. Some changes do not go back because a new substance was made. Others do not go back although nothing new was made.",
      "context": "This is the last step of Five Changes, Three Piles. You sort the five changes and compare the two that did not go back."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Changes, Three Piles: which ones can you put back?\": squares of scrap paper, steel tumbler half full of water, tablespoon of rice and a tablespoon of any whole dal or rajma, 2 tablespoons of milk in a small katori, three paper labels: Back easily. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1415,7 +1561,8 @@
      "parent": "With six threads and nimble fingers, going back is slow but possible. One egg white holds many billions of billions of chains, and nobody has fingers that small. Around 1960 Christian Anfinsen found that some proteins fold back by themselves, if they are unfolded gently and kept apart.",
      "context": "This is the last step of Tangled Threads. You try to undo the tangle and ask why it is hard."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tangled Threads: a model of a cooking egg\": pieces of wool or thick thread, wide steel bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1505,7 +1652,8 @@
      "parent": "Mixing makes no new substance. It does not undo itself because the mixed orders vastly outnumber the sorted ones. To un-mix, someone must do work, such as picking, sieving or evaporating.",
      "context": "This is the last step of The Slip Shuffle. You compare the tallies for four slips and six slips."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slip Shuffle: can shaking un-mix a mixture?\": slips of paper of the same size, steel tumbler, notebook page and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1634,7 +1782,8 @@
      "think": "A dry seed can wait for years. What does a seed give up once they start to grow?",
      "context": "This is day 4 of Soak, Dry, Sprout. You measure the dried chana again, look for roots, and say what your results show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Soak, Dry, Sprout: which change can a chana seed undo?\": dry whole chana, bowl of drinking water, steel plates, clean cotton cloth, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1737,7 +1886,8 @@
      "parent": "The idea to draw out: a good seal uses a change with no way back. A paper clip or a rubber band uses a change that goes back easily, so it keeps no record.",
      "context": "This is the last step of The Tell-Tale Seal. You improve your seal after the test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tell-Tale Seal: a letter that shows if it was opened\": 3 sheets of scrap paper, glue, piece of thread as long as your arm, pencil, butter knife. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

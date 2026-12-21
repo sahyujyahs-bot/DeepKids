@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "Five cards laid out on a table: a breeze, a tumbler of water, a plate of rice and dal, a cotton shirt, and a small house.",
-   "context": "This card names the five basic needs and says which three keep us alive."
+   "context": "This card names the five basic needs and says which three keep us alive.",
+   "tier": "req"
   },
   {
    "concept": "Why we need air",
@@ -134,7 +135,8 @@
    ],
    "perspectives": [],
    "art": "A simple body outline with air going into the lungs, red lines carrying oxygen to the arms and legs, and blue lines bringing carbon dioxide back to the lungs.",
-   "context": "This card is about why you can never stop breathing for long: your cells need oxygen all the time."
+   "context": "This card is about why you can never stop breathing for long: your cells need oxygen all the time.",
+   "tier": "req"
   },
   {
    "concept": "Why we need water, every day",
@@ -148,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A child drinking water, with arrows showing water leaving their body as breath, sweat from the skin and a trip to the toilet.",
-   "context": "This card is about why we need to drink every day: the body keeps letting water go."
+   "context": "This card is about why we need to drink every day: the body keeps letting water go.",
+   "tier": "req"
   },
   {
    "concept": "Why we need food",
@@ -162,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A thali of rice, dal, a vegetable and curd, with arrows from it to a running child, a growing height chart and a healing knee.",
-   "context": "This card is about the two jobs food does: giving energy and building the body."
+   "context": "This card is about the two jobs food does: giving energy and building the body.",
+   "tier": "rec"
   },
   {
    "concept": "Why we need clothes",
@@ -176,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "Three children side by side: one in a loose cotton shirt in the sun, one in a woollen sweater and cap in snow, one in a raincoat in the rain.",
-   "context": "This card is about how clothes protect us, and why different weather needs different clothes."
+   "context": "This card is about how clothes protect us, and why different weather needs different clothes.",
+   "tier": "rec"
   },
   {
    "concept": "Why we need a home",
@@ -190,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a city flat with arrows of air flowing in through one window and out through another, a kitchen exhaust fan and a drain pipe.",
-   "context": "This card is about what a home protects us from, and what makes a home healthy."
+   "context": "This card is about what a home protects us from, and what makes a home healthy.",
+   "tier": "rec"
   },
   {
    "concept": "Taking care of our needs",
@@ -204,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A tidy Indian kitchen: a covered water pot with a ladle, covered dabbas, a plate of water under the sugar tin, an open window and a covered bin.",
-   "context": "This card gives the simple ways families keep each basic need clean and safe."
+   "context": "This card gives the simple ways families keep each basic need clean and safe.",
+   "tier": "rec"
   },
   {
    "concept": "Needs and wants",
@@ -230,7 +237,8 @@
     }
    ],
    "art": "A balance scale with a sweater on one side, and two small pictures beside it: snowy Shimla and sunny Chennai.",
-   "context": "This card is about how to tell needs from wants, and why the line between them is argued about."
+   "context": "This card is about how to tell needs from wants, and why the line between them is argued about.",
+   "tier": "rec"
   },
   {
    "concept": "Other living beings have needs too",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A city flat with small labels: ants on a kitchen shelf, a gecko behind a picture frame, a tulsi plant on the balcony, a crow drinking from a bowl.",
-   "context": "This card is about the needs of the other living beings who share our homes."
+   "context": "This card is about the needs of the other living beings who share our homes.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -411,31 +420,59 @@
      "items": [
       {
        "f": "Bottle of drinking water",
-       "b": "Need: water"
+       "b": "Need: water",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Big can of drinking water",
-       "b": "Need: water"
+       "b": "Need: water",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice and dal",
-       "b": "Need: food"
+       "b": "Need: food",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bananas and groundnuts",
-       "b": "Need: food"
+       "b": "Need: food",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Idli and chutney",
-       "b": "Need: food"
+       "b": "Need: food",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cotton shirt",
-       "b": "Need: clothes"
+       "b": "Need: clothes",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Woollen shawl",
-       "b": "Need: clothes"
+       "b": "Need: clothes",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raincoat",
@@ -467,51 +504,99 @@
       },
       {
        "f": "Soap",
-       "b": "Helps you stay clean and well, but is not one of the five needs"
+       "b": "Helps you stay clean and well, but is not one of the five needs",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water filter bottle",
-       "b": "Helps keep water safe to drink"
+       "b": "Helps keep water safe to drink",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Torch",
-       "b": "Helpful, but not one of the five needs"
+       "b": "Helpful, but not one of the five needs",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "First-aid box",
-       "b": "Helpful: keeps you well if you are hurt"
+       "b": "Helpful: keeps you well if you are hurt",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking pot",
-       "b": "Helpful: rice and dal need it"
+       "b": "Helpful: rice and dal need it",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mobile phone",
-       "b": "Want"
+       "b": "Want",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Video game",
-       "b": "Want"
+       "b": "Want",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chocolates",
-       "b": "Want"
+       "b": "Want",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cricket bat",
-       "b": "Want"
+       "b": "Want",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Comic books",
-       "b": "Want"
+       "b": "Want",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Teddy bear",
-       "b": "Want, but comfort can matter"
+       "b": "Want, but comfort can matter",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sunglasses",
-       "b": "Want"
+       "b": "Want",
+       "img": {
+        "src": "media/cards/basic-needs-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fancy shoes",
@@ -764,7 +849,8 @@
      "parent": "~ For the jumping question: after jumping you breathe faster and your skin gets warm, so the bag usually mists sooner. That is a good thing to test another day.",
      "think": "When you jump about, you breathe faster and your skin gets warm. If you did 20 jumps first, would the bag mist faster or slower? Try it another day and see."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Water Test: does a dry hand give out water?\": two clean, two loose rubber bands or hair bands, dry steel tumbler, clock, dry towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -939,7 +1025,8 @@
      "parent": "A good answer: A ring of water keeps ants away from food. The dry-plate sugar had many ants and the island had none. Ants needed the food, but they could not walk across water. This is why many Indian families stand a sugar dabba or a food cupboard's legs in a dish of water. Wiping the trail removes the scent that guides the ants. For the last question, good answers are the garden or a park, a crack in the wall outside, fallen fruit, dead insects, and the sweet juice of plants.",
      "think": "The ants came because they needed food, just as you do. Where else could they find food, outside your home?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Ring: can a moat keep ants off the sugar?\": two plastic bottle caps, two steel plates, one small steel katori or cup, tumbler of water, clock, damp cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1007,7 +1094,8 @@
      ],
      "parent": "Do not explain yet. The 'Why we need air' card explains it later. Accept every idea, and ask your child to remember theirs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold and Wait: can you save up a breath?\": chair or a mat, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1078,7 +1166,8 @@
       "why": "A healthy person does not need medicine. A person with an illness, such as diabetes, may need medicine every day to stay alive. So whether a thing is a need can depend on the person."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Need or Want? The sorting slips\": 16 small slips of paper and a pencil, two bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1147,7 +1236,8 @@
      ]
     }
    ],
-   "problem": "Mosquitoes lay their eggs in water that stays still. The young mosquitoes grow in that water for about a week, and then they fly out. If you empty the still water every week, they never get the chance to fly. In this activity you search your home for still water and empty it."
+   "problem": "Mosquitoes lay their eggs in water that stays still. The young mosquitoes grow in that water for about a week, and then they fly out. If you empty the still water every week, they never get the chance to fly. In this activity you search your home for still water and empty it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mosquito Hunt: find still water at home\": torch, notebook and pencil, old cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1221,7 +1311,8 @@
      }
     }
    ],
-   "problem": "Air in a room only keeps moving when it has a way in and a way out. A light strip of paper moves when air moves past it, so it shows us the flow. First you watch the strip with one opening. Then you open a second opening across the room and watch it again."
+   "problem": "Air in a room only keeps moving when it has a way in and a way out. A light strip of paper moves when air moves past it, so it shows us the flow. First you watch the strip with one opening. Then you open a second opening across the room and watch it again.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Breeze Path: does air need a way in and a way out?\": strip of tissue paper or thin newspaper, room with two windows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1275,7 +1366,8 @@
      "kid": "Put the right clothes on each place. Say why you chose them.",
      "parent": "Good reasons: cotton soaks up sweat and lets air pass, so the body cools. Wool traps still air, which slows heat leaving the body. A raincoat stops rain soaking the clothes, because wet clothes make you cold."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table: a sheet of paper folded into three parts labelled Jaipur, Darjeeling, Kochi, with a cotton shirt, a woollen sweater and a raincoat laid out beside it, each easy to tell apart. Bright, simple notebook style. Objects only."
   },
   {
    "id": "a6",
@@ -1329,7 +1421,8 @@
      "kid": "Why does each one live here? What do they find?",
      "parent": "Good answers: the gecko finds insects near the lights and a safe place behind the frame. The ants find crumbs and sugar. The tulsi plant gets water from us and light from the window. Our home meets their needs as well as ours."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Else Lives Here? The other beings in our home\": notebook and pencil, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1432,7 +1525,8 @@
      "say": "Today is home day. Is the bin covered? Does water drain away? Now let's make our poster.",
      "kid": "Home day. Check the bin and the drain. Make the poster."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Home Care Week: one need each day\": chart paper or a large sheet, torch, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1499,7 +1593,8 @@
      "kid": "Read other ideas. Try your design for one day.",
      "think": "Was it easy for everyone to use? What would you change?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clean Water Corner\": steel pot with a lid, long-handled ladle, clean cloth, tumblers, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1563,7 +1658,8 @@
      "think": "Which need would run out first in your bag: water, food or clothes? Why?",
      "parent": "Water usually runs out first. Every person drinks several glasses a day, and water is heavy, so a bag cannot hold three days of it for a whole family. That is why families in a cyclone area also fill pots and buckets with clean water before the storm arrives."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three-Day Bag: ready for a cyclone or a flood\": paper and pencil, 16 need-or-want slips from the Need or Want activity, school bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

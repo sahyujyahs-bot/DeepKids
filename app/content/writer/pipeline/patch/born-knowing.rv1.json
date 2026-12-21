@@ -1,0 +1,135 @@
+{
+ "unit": "sci.animal-behaviour.born-knowing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "'Born with it' sounds as if experience starts at birth. Experience starts earlier. In 1980 CE, Anthony DeCasper and William Fifer gave babies about two days old a way to choose. Each baby sucked on a pacifier joined to a tape player. Sucking in one rhythm played the voice of the woman who had carried her. Another rhythm played a stranger's voice. The babies sucked in the way that brought the voice they knew. In 2009 CE, Birgit Mampe and colleagues recorded the cries of 60 newborns. French babies tended to cry with a rising tune, as French speech often rises. German babies tended to cry with a falling tune, as German speech often falls. So a newborn is already shaped by what she has heard."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.art",
+   "value": "A baby inside a womb, drawn gently, with sound waves reaching her from outside, and beside it a newborn sucking on a pacifier joined to a small speaker."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A baby cannot say whether 'ba' and 'pa' sound different to her. Habituation lets her show it. In 1971 CE, Peter Eimas and colleagues gave babies one month old a pacifier joined to a machine. When a baby sucked hard, the machine played 'ba'. A new sound is interesting, so the babies sucked fast. As 'ba' repeated, they got used to the sound and sucked more slowly. Then the sound changed to 'pa'. The babies sucked fast again. So they heard the difference, years before they could say either sound. Looking works in the same way. A baby looks at a new picture for a long time, and at an old one only briefly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.art",
+   "value": "A baby with a pacifier joined to a small box, and a line chart of sucking speed falling slowly, then jumping up at the point marked 'sound changes'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "He touched a sea slug called Aplysia again and again. The slug pulled in the gill less each time. Kandel traced this to the joins between nerve cells, which passed on a weaker signal after each touch. He shared a Nobel Prize in 2000 CE."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "A snail touched gently on the shell pulls in. After many gentle touches, she stops pulling in."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "A dog sleeping through traffic noise lifts her head at one unfamiliar sound."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.2",
+   "value": "A hatchling turtle crawls towards the sea. We know what she does, and not what the crawl is like for her."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "Every hearing baby, in Madurai or in Cairo, learns the speech around her with no lessons. Which language she learns depends on the speech she hears around her."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Being born ready is not enough. The experience must also come at the right time. A newborn's eyes work, but the brain finishes its wiring for sight by using them. In the 1960s CE, David Hubel and Torsten Wiesel studied kittens. If one eye was kept closed for some days or weeks early in life, the brain cells for that eye did not wire up well. The eye itself stayed healthy. The same closing in an adult cat did little. The two shared a Nobel Prize in 1981 CE. In children, an eye that sends a blurred picture early in life can become a 'lazy eye' (amblyopia). Doctors treat it with glasses, or a patch over the stronger eye. Treatment works best in early childhood."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.who",
+   "value": "Researchers such as Kathryn Lord, in 2020 CE"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.3.b",
+   "value": "Best answer: both. The pounce is a starting guess the kitten has from the start, and play makes the pounce better. Born and learned are both worth defending."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9.b",
+   "value": "Best answer: both. She starts with a starting guess, and learning then changes it."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Read the three slips together. Say: BORN means inborn: the body does it without a lesson. LEARNED means experience was needed. BOTH means a starting guess and learning work together."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.check.options.0",
+   "value": "BOTH, because a starting guess and practice can work together"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.check.options.1",
+   "value": "LEARNED only, because she has never seen a ball"
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.check.why",
+   "value": "A pounce has a starting guess, and play makes it better."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "False. A starting guess can be changed by learning, as with a bee who first prefers violet and then follows what pays."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.pairs.2.1",
+   "value": "Is there a starting guess before learning?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "In a made-up test, 9 of 30 pups come to a hand in generation 6. What percent is that?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.a",
+   "value": "30"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.why",
+   "value": "9 ÷ 30 = 0.3, which is 30 percent."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "In a made-up test, newborn lizards hatched in a lab pick the food usual where their kind lives: beetles on the hill, ants in the forest. What does this suggest?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.title",
+   "value": "The Field Table: why length and width cannot share out an area"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.context",
+   "value": "In the Field Table you changed one side at a time."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.why",
+   "value": "For the Field Table. A ruler and plain paper also work."
+  }
+ ]
+}

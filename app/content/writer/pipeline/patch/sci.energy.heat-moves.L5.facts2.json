@@ -1,0 +1,42 @@
+{
+ "unit": "sci.energy.heat-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "On Earth, air evens things out. In space there is nothing to do that. In August 2023 the Vikram lander of Chandrayaan-3 pushed a heat probe into the soil near the south pole of the Moon. ISRO's first report gave the surface at about 40 to 50 degrees Celsius, and only 8 centimetres down about minus 10. A later study of all the probe's readings found a peak near 82 degrees at that spot, which slopes towards the Sun. Moon soil is a very poor conductor, so the Sun's heat stays in the top layer. Spacecraft face the same problem. Their sunlit side bakes and their shaded side freezes. Engineers wrap them in many thin shiny layers and fit large flat panels, called radiators, to send spare heat out as infrared."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "For a ladle, a wall or the Earth's crust, Joseph Fourier's rule of 1822 works very well. It treats heat as something that seeps evenly through a material. Underneath, heat in a solid is carried by tiny waves of shaking that run through the particles. In an ordinary lump these waves are scattered so often that the seeping picture is right. In a wire a few hundred atoms wide, or a sheet one atom thick, the waves can run a long way without scattering. Then heat can move far faster than the rule says. In 2019 a team in the United States saw heat cross a piece of graphite as a travelling pulse. This was at about minus 150 degrees Celsius, and Fourier's rule does not allow it. Physicists have no complete theory of this yet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.who",
+   "value": "Émilie du Châtelet, in an essay on the nature of fire written in France in the late 1730s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "She argued that light and heat are not the same thing, because water takes away heat and lets light pass. She is often credited with proposing that different colours of light heat by different amounts, about sixty years before Herschel's thermometers showed it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Émilie du Châtelet's essay on fire (written 1737, sent for the Paris Academy prize of 1738, printed 1739): that she proposed different heating powers for different colours was not found in two searches of the essay and of reference pages. The text now says 'is often credited with'. Needs a reader of the essay.",
+    "Still-air layer on skin of a few millimetres. Melloni's work on radiant heat in the 1830s. Not opened this pass.",
+    "Frost in the Munnar area on clear January nights with air above freezing a metre up: not opened this pass.",
+    "Honey bees hold the brood at about 35 degrees Celsius and use evaporating water to cool the hive: textbook figure, not opened this pass.",
+    "Tao Te Ching 11 and the sheet-of-paper passage in Thich Nhat Hanh's The Heart of Understanding: needs a reader of the text.",
+    "The Ice Cube Race times for ice in air, still water and stirred water (the cube in air may need 30 to 60 minutes): needs a home trial."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 12 confirmed, 2 corrected (second sound in graphite was at about 120 kelvin, which is about minus 150 degrees Celsius; the later Chandrayaan-3 study covered the probe's ten days of readings, not a whole lunar day), 1 softened (du Châtelet on colours and heat), 6 left."
+  }
+ ]
+}

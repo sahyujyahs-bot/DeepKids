@@ -1,0 +1,37 @@
+{
+ "unit": "sci.light.living-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.one_view",
+   "value": "Counter-illumination has been measured in tanks and in the sea in several kinds of fish and squid, and is accepted. It was first proposed in the early 1900s and tested later in that century."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "The European Union does not allow the sale of the fluorescent pet fish, and some other countries have limited it."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.4",
+   "value": "Arnold, Owens and Marshall, 'Fluorescent signaling in parrots', Science, 2002"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Aristotle, On the Soul, book 2, chapter 7; Che Yin story of the 4th century CE; te lapa in the Pacific; fishing families' use of the glow ('some say'): needs a reader of the text.",
+    "Brihadaranyaka Upanishad 4.3, Dhammapada 387 and Suhrawardi's Hikmat al-Ishraq: paraphrase, no quoted wording: needs a reader of the text.",
+    "Home trial still needed: highlighter, crayon and glow sticker under blue, green and red phone light; a phone screen may charge the sticker only weakly, so keep the 60 second backup",
+    "Kalidasa, Kumarasambhava canto 1, herbs like lamps without oil: needs a reader of the text.",
+    "Fluorescent pet fish outside the European Union: the ban in the European Union is confirmed; Canada and Australia were not confirmed (Canada is believed to have allowed some kinds since about 2018), so the text now names only the European Union. Needs a current source.",
+    "Counter-illumination 'tested from the 1960s': the decade of the first tank tests was not found, so the text now says 'later in that century'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 19 confirmed, 1 corrected, 2 softened, 6 left."
+  }
+ ]
+}

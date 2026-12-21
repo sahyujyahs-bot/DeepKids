@@ -1,0 +1,973 @@
+{
+ "unit": "sci.making-things.design-and-build.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A first paper stand falls at a light nudge. What should the designer do next?",
+     "opts": [
+      "Throw it away and stop",
+      "Study how it fell, change the design and test again",
+      "Add tape everywhere without checking",
+      "Ask a scoring table to pick the winner"
+     ],
+     "a": 1,
+     "why": "A failed test shows where the design is wrong, and the next version uses that. Stopping, or adding tape without looking, wastes what the failure shows.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the design cycle drawn as a loop?",
+     "opts": [
+      "Every design takes exactly four steps",
+      "The last step is always the first",
+      "A test can send the designer back to an earlier step",
+      "Designers prefer round drawings"
+     ],
+     "a": 2,
+     "why": "After a test, the designer may need new ideas, a new plan or a new look at the need. So the steps go round again.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A school bench must hold 4 children and cost under ₹2,000. Which is the constraint?",
+     "opts": [
+      "It must hold 4 children",
+      "It must be a bench",
+      "It must be comfortable",
+      "It must cost under ₹2,000"
+     ],
+     "a": 3,
+     "why": "A constraint is a limit on cost, material or time. Holding 4 children is something the bench must do, which is a criterion.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Idea A scores 4, 3, 5 and B scores 5, 5, 2 for looks, strength and ease. Strength counts double. Who wins?",
+     "opts": [
+      "Idea B, with 17 against 15",
+      "Still a tie",
+      "Idea A, with 17 against 15",
+      "Idea A, with 15 against 12"
+     ],
+     "a": 0,
+     "why": "A has 4 + 6 + 5 = 15. B has 5 + 10 + 2 = 17. With plain marks both have 12. The marks did not change, but what counts did, and so did the winner.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A flat A4 sheet flops over, but rolled into a tube it holds a katori. What changed?",
+     "opts": [
+      "The paper became stronger",
+      "More paper was added",
+      "Only the shape, which puts paper far from the middle line",
+      "The tube became heavier"
+     ],
+     "a": 2,
+     "why": "The weight and the fibres are the same. A tube has paper on every side, far from the middle line, so it resists bending in every direction.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A bamboo pole has a solid wall across it at regular distances. What does each wall do?",
+     "opts": [
+      "Makes the bamboo heavier",
+      "Stops the thin wall from folding in",
+      "Stops the bamboo from growing",
+      "Lets water drain out"
+     ],
+     "a": 1,
+     "why": "The nodes work like the rings on a paper tube. A thin tube folds at its weakest spot, and a wall across it makes that harder.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A paper tube is 8 centimetres wide and its balance point is 20 centimetres up. About what tilt makes it fall?",
+     "opts": [
+      "11 degrees",
+      "22 degrees",
+      "5 degrees",
+      "45 degrees"
+     ],
+     "a": 0,
+     "why": "Half the width is 4 centimetres, and 4 ÷ 20 = 0.2, which gives about 11 degrees. If you chose 22, you used the full width and not half of it.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "100 grams of rice is put in the closed bottom of a paper tube. What happens to its tipping angle?",
+     "opts": [
+      "It gets smaller, because the tube is heavier",
+      "It stays the same, because the base is just as wide",
+      "The tube can no longer tip over at all",
+      "It gets much larger, because the balance point drops"
+     ],
+     "a": 3,
+     "why": "The rice is far heavier than the paper and sits at the bottom, so the balance point drops to about 2.5 centimetres. Half the width divided by that small height is large, and the tube tips at about 53 degrees.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A tube on a card base slides down a tilted board. A tree in soil does not slide. What is the copy missing?",
+     "opts": [
+      "A wide enough base",
+      "Gripping the ground",
+      "Enough paper",
+      "A heavier katori"
+     ],
+     "a": 1,
+     "why": "The card base copies widening, and only rests on the board. A root also grips. To copy that job, the base must be fixed down or rough.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which is the idea a designer takes from the roots of a banyan?",
+     "opts": [
+      "Painting the stand brown",
+      "Giving the stand a trunk shape",
+      "Making the stand as tall as a tree",
+      "Spreading the base wide"
+     ],
+     "a": 3,
+     "why": "Biomimicry copies the idea, such as a wide base, and tests it. A stand that copies only the look misses the idea.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "In 2019 the Chandrayaan-2 lander came down too fast on the Moon and contact was lost. What did the engineers do next?",
+     "opts": [
+      "Studied every reading, and gave the next lander stronger legs, more fuel and better software",
+      "Hid the failure and sent the same lander again",
+      "Gave up on landing on the Moon",
+      "Blamed the engineer who built the legs"
+     ],
+     "a": 0,
+     "why": "The failure showed what to fix. The next lander, on Chandrayaan-3, landed safely in 2023.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is a criterion you can measure?",
+     "opts": [
+      "The stand looks nice",
+      "The stand is strong",
+      "The stand is at least 25 centimetres tall",
+      "The stand is a good design"
+     ],
+     "a": 2,
+     "why": "A criterion you can measure names a number you can check with a ruler or a clock. 'Nice' and 'strong' mean different things to different people.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Tubes, bases and tipping (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks that you know why a tube is stiff, how the base and the balance point decide the tipping angle, and the steps of the design cycle.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Why is a drinking straw harder to bend than a flat strip cut from the same straw?",
+       "why": "A tube puts material away from the middle line, where it resists stretching and squeezing. The flat strip has material only in one direction.",
+       "outcome": 3,
+       "opts": [
+        "Its plastic is thicker",
+        "Its plastic is spread far from the middle on every side",
+        "It weighs more",
+        "It has air inside that pushes back"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "A tube is 5 centimetres wide with its balance point 20 centimetres up. Which sum starts the tipping angle?",
+       "why": "The edge of the base is half the width from the middle, so half of 5 is 2.5. The ratio of that to the height gives the tilt.",
+       "outcome": 4,
+       "opts": [
+        "5 ÷ 20",
+        "20 ÷ 5",
+        "10 ÷ 20",
+        "2.5 ÷ 20"
+       ],
+       "a": 3
+      },
+      {
+       "t": "fill",
+       "p": "A stand is 10 centimetres wide with its balance point 10 centimetres up. Half the width divided by the height is ____.",
+       "a": [
+        "0.5"
+       ],
+       "why": "Half of 10 is 5, and 5 ÷ 10 = 0.5. A ratio of 0.5 gives a tipping angle of about 27 degrees.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "A tall stand with a heavy load on top has a higher balance point than the same stand with no load.",
+       "a": true,
+       "why": "The load pulls the balance point towards itself. A higher balance point makes the tipping angle smaller.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "Feet widen a tube's base from 6.7 centimetres to 14.7 centimetres across. How many centimetres does the base grow on each side?",
+       "a": "4",
+       "why": "The base grows by 14.7 − 6.7 = 8 centimetres in all, and half of that goes on each side, which is 4.",
+       "outcome": 4
+      },
+      {
+       "t": "sort",
+       "p": "Sort each item as something the design must do, or a limit on it.",
+       "cats": [
+        "Must do (criterion)",
+        "Limit (constraint)"
+       ],
+       "items": [
+        [
+         "at least 25 centimetres tall",
+         "Must do (criterion)"
+        ],
+        [
+         "only one sheet of paper",
+         "Limit (constraint)"
+        ],
+        [
+         "holds 100 grams for 10 seconds",
+         "Must do (criterion)"
+        ],
+        [
+         "costs under ₹50",
+         "Limit (constraint)"
+        ],
+        [
+         "ready in 30 minutes",
+         "Limit (constraint)"
+        ]
+       ],
+       "a": "as given",
+       "why": "A criterion is something you can check that the design does. A constraint limits the materials, money or time.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each part to the job it does.",
+       "pairs": [
+        [
+         "banyan prop roots",
+         "widen the base"
+        ],
+        [
+         "tent peg",
+         "grip the ground"
+        ],
+        [
+         "bamboo node",
+         "stop the wall folding in"
+        ],
+        [
+         "wavy layer in a box",
+         "many small tubes side by side"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each of these copies a different job. A good design asks which job it needs.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put the steps of the design cycle in order.",
+       "a": [
+        "Ask who it is for",
+        "Write what it must do and its limits",
+        "Sketch many ideas and score them",
+        "Build a cheap prototype",
+        "Test it, even to failure",
+        "Improve it and test again"
+       ],
+       "why": "The cycle starts with the people. Ideas come before building, and a test sends you back to improve.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "A table fan has a broad base. Which idea from this lesson does it use?",
+       "why": "A broad base moves the edge of the base away from the balance point, so the fan must tilt a long way before it falls.",
+       "outcome": 4,
+       "opts": [
+        "A wide base raises the tipping angle",
+        "A tube is stiffer than a sheet",
+        "A prototype is cheap",
+        "A rolled sheet carries a load"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "A tube folds when loaded with 9, 7 and 8 bottles in three tests. What can a designer promise?",
+       "why": "A design can only be promised to carry what its weakest test carried, because it did fail at 7 once.",
+       "outcome": 6,
+       "opts": [
+        "8 bottles",
+        "9 bottles",
+        "7 bottles",
+        "24 bottles"
+       ],
+       "a": 2
+      },
+      {
+       "t": "write",
+       "p": "Why does a tall tube topple at a light nudge, while the same tube with feet does not?",
+       "lines": 2,
+       "a": "The tube's balance point is high and the base is narrow, so a small tilt puts the line down from the balance point outside the base. Feet widen the base, so the tube must tilt farther before the line falls outside it.",
+       "why": "A strong answer links the balance point and the edge of the base.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw a tilted tube at its tipping point. Mark the balance point, the vertical line down from it and the angle.",
+       "a": "A tilted tube with a dot halfway up. A vertical line from the dot reaches the corner of the base. An angle is marked between the tube and the vertical.",
+       "why": "At the tipping angle the vertical line from the balance point reaches the edge of the base.",
+       "outcome": 4
+      },
+      {
+       "t": "perspective",
+       "p": "Imagined views on who should decide which need counts most in a scoring table.",
+       "views": [
+        {
+         "who": "A school council member (an imagined view)",
+         "says": "The children who will use the thing should vote on what counts most."
+        },
+        {
+         "who": "An engineer (an imagined view)",
+         "says": "The people who know about safety should decide, because some needs are too risky to vote on."
+        }
+       ],
+       "ask": "Which would you follow, and could both be part of the answer?",
+       "a": "Answers vary. A strong answer gives a reason for each view and might combine them, such as a vote on looks and an expert on safety.",
+       "why": "The scoring table is only a tool. The weights come from people's values, and who decides them is a real question.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "A paper copy of a banyan's roots will also stop a stand from sliding on a smooth tray.",
+       "a": false,
+       "why": "A paper base only rests on the tray. A root grips. To copy gripping, you must fix the base down, or make it rough.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "What should a designer ask first?",
+       "why": "A design that starts with the people finds out what they need and what they have. A shape chosen first can end up useful to nobody.",
+       "outcome": 0,
+       "opts": [
+        "What material is cheapest?",
+        "What shape looks best?",
+        "How can it be made quickly?",
+        "Who is it for, and what do they already have?"
+       ],
+       "a": 3
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Scoring, testing and copying (stretch)",
+     "tier": "stretch",
+     "mins": 25,
+     "context": "This sheet checks scoring tables, test results and how a design copies a living thing.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A scores 5, 2, 4 and B scores 3, 4, 4 for height, strength and ease. Strength counts triple. Who wins?",
+       "why": "With strength triple, A has 5 + 3 × 2 + 4 = 15. B has 3 + 3 × 4 + 4 = 19, so B wins. With plain marks both have 11, which is a tie.",
+       "outcome": 2,
+       "opts": [
+        "Idea A, with 19 against 15",
+        "Idea A, with 15 against 19",
+        "Still a tie",
+        "Idea B, with 19 against 15"
+       ],
+       "a": 3
+      },
+      {
+       "t": "mcq",
+       "p": "A katori is put on top of a tube. What happens to the tipping angle?",
+       "why": "The load is much heavier than the paper, so the balance point moves up towards it. A higher balance point means a smaller angle.",
+       "outcome": 4,
+       "opts": [
+        "It gets smaller, because the balance point rises",
+        "It gets bigger, because the tube is heavier",
+        "It stays the same",
+        "It gets bigger, because the load pushes down"
+       ],
+       "a": 0
+      },
+      {
+       "t": "fill",
+       "p": "A loaded tube has its balance point 30 centimetres up and a base half-width of 7.5 centimetres. Ratio: ____",
+       "a": [
+        "0.25"
+       ],
+       "why": "7.5 ÷ 30 = 0.25, which is about 14 degrees.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "A tube folds with 5, 3 and 4 bottles in three tests. How many bottles can the designer promise?",
+       "a": "3",
+       "why": "The weakest result is the only one that is certain, so the promise is 3.",
+       "outcome": 6
+      },
+      {
+       "t": "match",
+       "p": "Match each living thing to the idea a designer can take from it.",
+       "pairs": [
+        [
+         "banyan prop roots",
+         "a wide base"
+        ],
+        [
+         "bamboo nodes",
+         "walls across a tube"
+        ],
+        [
+         "mangrove stilt roots",
+         "standing in soft mud"
+        ],
+        [
+         "living root bridge",
+         "a design finished by later people"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each living thing holds an idea that can be copied and tested, and a copy keeps the idea and not the look.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put these stands in order, from the smallest to the largest tipping angle.",
+       "a": [
+        "Width 6.7 cm, balance point 30 cm up",
+        "Width 6.7 cm, balance point 15 cm up",
+        "Width 14.7 cm, balance point 15 cm up",
+        "Width 14.7 cm, balance point 7.5 cm up"
+       ],
+       "why": "The angles are about 6, 13, 26 and 44 degrees. A wider base and a lower balance point both raise the angle.",
+       "outcome": 4
+      },
+      {
+       "t": "sort",
+       "p": "Sort each item by the job it does for a stand.",
+       "cats": [
+        "Widens the base",
+        "Grips the ground"
+       ],
+       "items": [
+        [
+         "a card square under a tube",
+         "Widens the base"
+        ],
+        [
+         "a tent peg",
+         "Grips the ground"
+        ],
+        [
+         "feet cut from the tube",
+         "Widens the base"
+        ],
+        [
+         "tape fixing the base to the table",
+         "Grips the ground"
+        ]
+       ],
+       "a": "as given",
+       "why": "Widening and gripping are two separate jobs. A root does both, and a copy must be tested for each.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Why do engineers test a design to failure?",
+       "why": "The place where it fails shows what to fix. A test that never fails cannot show the weakest point.",
+       "outcome": 6,
+       "opts": [
+        "To prove it is perfect",
+        "To find its weakest point",
+        "To make it break on purpose for fun",
+        "To make it cheaper"
+       ],
+       "a": 1
+      },
+      {
+       "t": "mcq",
+       "p": "Why does a designer ask people in wheelchairs about a ramp?",
+       "why": "A ramp that is too steep or has no handrail is useless. The people who use it find that out first.",
+       "outcome": 0,
+       "opts": [
+        "It is a rule for all ramps",
+        "It makes the ramp cheaper",
+        "They know what really helps, and the designer may not",
+        "A ramp cannot be built without one"
+       ],
+       "a": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "A designer who copies only the look of a banyan has used biomimicry.",
+       "a": false,
+       "why": "Biomimicry copies the idea, such as a wide base, and tests it. The look is not the point.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "A friend says, 'A scoring table proves which design is best.' How would you answer?",
+       "lines": 2,
+       "a": "A scoring table adds up marks, and the winner can change when what counts changes. People's values choose the weights, so the table helps to think but does not prove the best.",
+       "why": "A strong answer shows the table depends on the weights.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw a stand for a 10 centimetre table space that is still hard to tip. Mark its balance point.",
+       "a": "A narrow stand with a low balance point, such as a cone or a tube with a heavy bottom. The balance point is drawn low and inside the base.",
+       "why": "If the base cannot be wide, the balance point can be low.",
+       "outcome": 4
+      },
+      {
+       "t": "perspective",
+       "p": "Imagined views on who designed a living root bridge.",
+       "views": [
+        {
+         "who": "A bridge keeper in the Khasi Hills (an imagined view)",
+         "says": "The people who guide the roots are the designers, even if they never see it finished."
+        },
+        {
+         "who": "A tree biologist (an imagined view)",
+         "says": "The tree grows the roots, and the people only guide the tree."
+        }
+       ],
+       "ask": "Whose view would you support, and what does 'designer' mean?",
+       "a": "Answers vary. A strong answer says each view is partly true, and that design can be shared among a tree, a family and later people.",
+       "why": "No answer is marked right. The question is what we mean by a designer, and whether one needs to plan the whole thing.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "A 40 centimetre board is lifted 20 centimetres at one end. Using the lift list, what angle is that?",
+       "a": "30",
+       "why": "The list says that a lift of 20 centimetres on a 40 centimetre board is about 30 degrees.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Mangroves stand in soft mud on stilt roots. Which job do the stilt roots do first?",
+       "why": "The arching roots spread the tree's weight over a wide base. A straight trunk in soft mud would sink or lean.",
+       "outcome": 4,
+       "opts": [
+        "Make the tree heavier",
+        "Stop the tide",
+        "Hold the leaves up",
+        "Widen the base on mud that would not hold a straight trunk"
+       ],
+       "a": 3
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Trade-offs, failure and open questions (challenge)",
+     "tier": "challenge",
+     "mins": 25,
+     "context": "This sheet asks about trade-offs, failed tests and open questions in design.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A tube's base width doubles at the same height. The ratio of half-width to height was 0.22. What is it now?",
+       "why": "Doubling the width doubles half the width, so the ratio doubles from 0.22 to about 0.45. That is a tipping angle of about 24 degrees, up from 13.",
+       "outcome": 4,
+       "opts": [
+        "About 0.45",
+        "About 0.22",
+        "About 0.11",
+        "About 0.90"
+       ],
+       "a": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Why does cutting a tube to half its height raise its tipping angle?",
+       "why": "Half the height means the same half-width divided by half the height, which doubles the ratio. The line down from the balance point stays inside the base for a bigger tilt.",
+       "outcome": 4,
+       "opts": [
+        "The tube is lighter",
+        "The balance point is lower, so the ratio is bigger",
+        "The tube is stiffer",
+        "The base is wider"
+       ],
+       "a": 1
+      },
+      {
+       "t": "fill",
+       "p": "Coins weighing 20 grams are taped inside the bottom of a 5 gram tube. The balance point moves ____, up or down.",
+       "a": [
+        "down"
+       ],
+       "why": "The coins weigh more than the paper and sit low, so the balance point moves down towards them.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "An idea scores 2, 5, 3 for looks, strength, ease. These count 1, 2 and 3. What is its total?",
+       "a": "21",
+       "why": "2 × 1 + 5 × 2 + 3 × 3 = 2 + 10 + 9 = 21.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "A team has little money. Which is a trade-off?",
+       "why": "A trade-off is gaining one good thing by giving up some of another. Strength is gained and money is given up.",
+       "outcome": 6,
+       "opts": [
+        "The stand is made of paper",
+        "The stand has a base",
+        "Stronger paper costs more",
+        "The stand is tall"
+       ],
+       "a": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "A prototype should look as finished as possible.",
+       "a": false,
+       "why": "A prototype is cheap and made to answer one question. A fancy one wastes time and is hard to throw away.",
+       "outcome": 6
+      },
+      {
+       "t": "sort",
+       "p": "Sort each claim by whether people agree about it.",
+       "cats": [
+        "Agreed",
+        "Still debated"
+       ],
+       "items": [
+        [
+         "a wider base raises the tipping angle",
+         "Agreed"
+        ],
+        [
+         "what counts as good design",
+         "Still debated"
+        ],
+        [
+         "a hollow tube is stiffer than a solid rod of the same weight",
+         "Agreed"
+        ],
+        [
+         "who is the designer of a living root bridge",
+         "Still debated"
+        ]
+       ],
+       "a": "as given",
+       "why": "Geometry and measurements are agreed. What makes a design good, and who counts as its designer, depend on values.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "Which test would show that a copied root misses the job of gripping?",
+       "why": "Width shows widening only. Sliding shows whether the copy grips, which is a separate job.",
+       "outcome": 5,
+       "opts": [
+        "Weigh the base",
+        "Measure the base's width",
+        "Count the tape rings",
+        "Tilt the board until the base slides"
+       ],
+       "a": 3
+      },
+      {
+       "t": "write",
+       "p": "A banyan, a palm and a mangrove stand with different roots. What does that say about 'the best design'?",
+       "lines": 2,
+       "a": "Each root system suits its place, such as the soil, the wind and the water, so there is no single best. The best design depends on the conditions and on what matters most.",
+       "why": "A strong answer names the place and the need as part of the answer.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "You tear a page of newspaper from top to bottom and the tear runs straight. What does that tell you?",
+       "opts": [
+        "The fibres mostly run top to bottom, so the paper is stiffer that way",
+        "The paper is damp",
+        "The fibres mostly run side to side, so the paper is stiffer across",
+        "Newspaper has no fibres"
+       ],
+       "a": 0,
+       "why": "A tear runs straight along the grain, where most fibres lie. Paper is stiffer along its grain, so a tube stands best with the grain running up and down.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a tipping tube with the line from its balance point outside the base. Draw it again with feet.",
+       "a": "Two pictures of the same tilted tube: without feet, the vertical line from the balance point lands outside the base. With feet, it lands inside the wider base.",
+       "why": "The tube falls when the line from the balance point goes outside the base.",
+       "outcome": 4
+      },
+      {
+       "t": "perspective",
+       "p": "Imagined views on testing a quick fix to failure before families use it.",
+       "views": [
+        {
+         "who": "A village mechanic (an imagined view)",
+         "says": "A quick fix has to work today, and testing it to failure costs time we do not have."
+        },
+        {
+         "who": "A safety engineer (an imagined view)",
+         "says": "A fix that fails when someone depends on it can hurt people, so it must be tested first."
+        }
+       ],
+       "ask": "Which view would you follow when the fix is for a bridge, and which when it is for a paper stand?",
+       "a": "Answers vary. A strong answer says the more harm a failure can do, the more testing is needed.",
+       "why": "Both views are right in some cases. The size of the possible harm decides how much testing is fair.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "A stand falls over in the wind. What is the best first question?",
+       "why": "The place and manner of the failure show what to fix. Blaming a person or hiding it throws away what the failure can teach.",
+       "outcome": 6,
+       "opts": [
+        "Who made it badly?",
+        "How can we hide that it fell?",
+        "Where did it fail, and what did that show?",
+        "Should we stop making stands?"
+       ],
+       "a": 2
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out, and why? A card base, feet cut from the tube, a tent peg, a wider tube.",
+       "a": "A tent peg, because it grips the ground and the others widen the base.",
+       "why": "Widening and gripping are separate jobs, and a tent peg does the second one.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "Because a banyan stands up, a paper copy of its look will stand up too.",
+       "a": false,
+       "why": "A copy that keeps only the look misses the idea. A design stands because of its base and its balance point.",
+       "outcome": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Design",
+     "meaning": "A plan for a thing that solves a problem for particular people.",
+     "example": "A school bench made in three heights is a design for children of different ages.",
+     "art": "A simple labelled drawing for this word: A school bench made in three heights is a design for children of different ages."
+    },
+    {
+     "term": "Designer",
+     "meaning": "A person who plans a thing before it is made, and who finds out what the people who will use it need.",
+     "example": "Mansukhbhai Prajapati, a potter, designed a clay cooler for people with no fridge.",
+     "art": "A simple labelled drawing for this word: Mansukhbhai Prajapati, a potter, designed a clay cooler for people with no fridge."
+    },
+    {
+     "term": "Design cycle",
+     "meaning": "The loop of steps a designer follows: ask who it is for, write what it must do, try ideas, build a trial, test it and improve it.",
+     "example": "A first paper stand falls over, so the designer changes it and builds again.",
+     "art": "A simple labelled drawing for this word: A first paper stand falls over, so the designer changes it and builds again."
+    },
+    {
+     "term": "Criterion",
+     "meaning": "Something a design must do, which you can check with a measurement.",
+     "example": "The stand must be at least 25 centimetres tall.",
+     "art": "A simple labelled drawing for this word: The stand must be at least 25 centimetres tall."
+    },
+    {
+     "term": "Constraint",
+     "meaning": "A limit on what a design can use or cost.",
+     "example": "You may use only one sheet of paper and 40 centimetres of tape.",
+     "art": "A simple labelled drawing for this word: You may use only one sheet of paper and 40 centimetres of tape."
+    },
+    {
+     "term": "Scoring table",
+     "meaning": "A table that gives each idea a mark for each need, so that the marks can be added and compared.",
+     "example": "Three stand ideas are each given a mark out of 5 for height, staying upright and ease of making.",
+     "art": "A simple labelled drawing for this word: Three stand ideas are each given a mark out of 5 for height, staying upright and ease of making."
+    },
+    {
+     "term": "Prototype",
+     "meaning": "A cheap, quick first version made to answer one question.",
+     "example": "A tailor makes a trial garment in old cotton before she cuts the silk.",
+     "art": "A simple labelled drawing for this word: A tailor makes a trial garment in old cotton before she cuts the silk."
+    },
+    {
+     "term": "Test to failure",
+     "meaning": "Adding load or push until the design breaks or falls, to find the weakest point.",
+     "example": "Stack katoris on a paper tube one by one until it crumples.",
+     "art": "A simple labelled drawing for this word: Stack katoris on a paper tube one by one until it crumples."
+    },
+    {
+     "term": "Load",
+     "meaning": "The weight or push that a thing has to carry.",
+     "example": "A katori resting on top of a paper tube is a load.",
+     "art": "A simple labelled drawing for this word: A katori resting on top of a paper tube is a load."
+    },
+    {
+     "term": "Balance point",
+     "meaning": "The one point where all of an object's weight seems to act. Scientists call it the centre of gravity.",
+     "example": "A paper tube's balance point is halfway up, and a katori on top lifts it to about 30 centimetres.",
+     "art": "A simple labelled drawing for this word: A paper tube's balance point is halfway up, and a katori on top lifts it to about 30 centimetres."
+    },
+    {
+     "term": "Tipping angle",
+     "meaning": "The angle a stand can be tilted before it falls over.",
+     "example": "A tall paper tube tips at about 13 degrees, and a wide stand tips at a larger angle.",
+     "art": "A simple labelled drawing for this word: A tall paper tube tips at about 13 degrees, and a wide stand tips at a larger angle."
+    },
+    {
+     "term": "Base",
+     "meaning": "The part of a stand that touches the ground or table. The wider it is, the harder the stand is to tip.",
+     "example": "A card square taped under a paper tube is a base.",
+     "art": "A simple labelled drawing for this word: A card square taped under a paper tube is a base."
+    },
+    {
+     "term": "Stiff",
+     "meaning": "Hard to bend. A stiff thing keeps its shape under a push.",
+     "example": "A rolled sheet of paper is stiff, and a flat sheet of the same paper flops.",
+     "art": "A simple labelled drawing for this word: A rolled sheet of paper is stiff, and a flat sheet of the same paper flops."
+    },
+    {
+     "term": "Buckling",
+     "meaning": "Folding in at one weak spot when a thin tube is pushed along its length.",
+     "example": "A drinking straw pushed from both ends kinks at one spot.",
+     "art": "A simple labelled drawing for this word: A drinking straw pushed from both ends kinks at one spot."
+    },
+    {
+     "term": "Node",
+     "meaning": "The solid wall across the inside of a bamboo pole, at regular distances along it.",
+     "example": "Cut a bamboo and you can see the nodes as walls across the hollow.",
+     "art": "A simple labelled drawing for this word: Cut a bamboo and you can see the nodes as walls across the hollow."
+    },
+    {
+     "term": "Corrugated cardboard",
+     "meaning": "Cardboard with a wavy layer glued between two flat sheets.",
+     "example": "The cut edge of a parcel box shows the wavy layer.",
+     "art": "A simple labelled drawing for this word: The cut edge of a parcel box shows the wavy layer."
+    },
+    {
+     "term": "Grain",
+     "meaning": "The direction in which the fibres of paper mostly lie. Paper tears straighter and bends more easily along the grain.",
+     "example": "Tear a newspaper strip down the page and across it, and one tear will be straight.",
+     "art": "A simple labelled drawing for this word: Tear a newspaper strip down the page and across it, and one tear will be straight."
+    },
+    {
+     "term": "Fibre",
+     "meaning": "A very thin thread of material. Paper is made of plant fibres pressed together.",
+     "example": "Torn paper has a fuzzy edge of fibres.",
+     "art": "A simple labelled drawing for this word: Torn paper has a fuzzy edge of fibres."
+    },
+    {
+     "term": "Root",
+     "meaning": "The part of a plant that grows into the soil, takes in water and holds the plant in place.",
+     "example": "A coconut palm has thick mats of thin roots spread wide near the surface.",
+     "art": "A simple labelled drawing for this word: A coconut palm has thick mats of thin roots spread wide near the surface."
+    },
+    {
+     "term": "Prop root",
+     "meaning": "A root that grows from a branch down to the ground and thickens into a pillar.",
+     "example": "A banyan tree lowers prop roots from its branches.",
+     "art": "A simple labelled drawing for this word: A banyan tree lowers prop roots from its branches."
+    },
+    {
+     "term": "Stilt root",
+     "meaning": "A root that arches out from the trunk and into the ground, so that the tree stands on the roots like legs.",
+     "example": "Mangroves at Pichavaram stand on stilt roots in soft mud.",
+     "art": "A simple labelled drawing for this word: Mangroves at Pichavaram stand on stilt roots in soft mud."
+    },
+    {
+     "term": "Biomimicry",
+     "meaning": "Taking an idea from how living things solve a problem and testing it as a design.",
+     "example": "A wide base for a paper tube is an idea taken from a banyan's roots.",
+     "art": "A simple labelled drawing for this word: A wide base for a paper tube is an idea taken from a banyan's roots."
+    },
+    {
+     "term": "Trade-off",
+     "meaning": "A choice in which gaining one good thing means giving up some of another.",
+     "example": "A wider stand is more stable but takes more room.",
+     "art": "A simple labelled drawing for this word: A wider stand is more stable but takes more room."
+    },
+    {
+     "term": "Universal design",
+     "meaning": "Making things that many different people can use, by asking the people who will use them.",
+     "example": "A ramp beside steps helps wheelchair users and parents with prams.",
+     "art": "A simple labelled drawing for this word: A ramp beside steps helps wheelchair users and parents with prams."
+    },
+    {
+     "term": "Earthquake",
+     "meaning": "A shaking of the ground when rock deep below slips suddenly.",
+     "example": "Many people lost their homes in the Bhuj earthquake of 2001 CE.",
+     "art": "A simple labelled drawing for this word: Many people lost their homes in the Bhuj earthquake of 2001 CE."
+    },
+    {
+     "term": "Ratio",
+     "meaning": "A way to compare two numbers by dividing one by the other.",
+     "example": "A base half-width of 3.35 centimetres and a height of 15 centimetres have a ratio of about 0.22.",
+     "art": "A simple labelled drawing for this word: A base half-width of 3.35 centimetres and a height of 15 centimetres have a ratio of about 0.22."
+    },
+    {
+     "term": "Orbit",
+     "meaning": "The path of one thing round another that pulls it, such as a spacecraft round Mars.",
+     "example": "The Mars Orbiter Mission went into orbit round Mars.",
+     "art": "A simple labelled drawing for this word: The Mars Orbiter Mission went into orbit round Mars."
+    },
+    {
+     "term": "Engineer",
+     "meaning": "A person who designs and builds things to solve problems.",
+     "example": "An engineer builds a quick trial, tests it and improves it.",
+     "art": "A simple labelled drawing for this word: An engineer builds a quick trial, tests it and improves it."
+    },
+    {
+     "term": "Living root bridge",
+     "meaning": "A bridge made by guiding the roots of a living rubber fig tree across a stream, until the roots can be walked on.",
+     "example": "At Nongriat village a bridge with two decks has grown from one tree.",
+     "art": "A simple labelled drawing for this word: At Nongriat village a bridge with two decks has grown from one tree."
+    },
+    {
+     "term": "Kerb cut",
+     "meaning": "A place where the edge of a pavement slopes down to the road, so wheelchairs, prams and handcarts can cross.",
+     "example": "A child pulling a trolley bag crosses the road easily at a kerb cut.",
+     "art": "A simple labelled drawing for this word: A child pulling a trolley bag crosses the road easily at a kerb cut."
+    },
+    {
+     "term": "Jugaad",
+     "meaning": "The everyday Indian skill of solving a problem at once with whatever is at hand.",
+     "example": "A cycle rickshaw kept running with a length of wire is back at work the same afternoon.",
+     "art": "A simple labelled drawing for this word: A cycle rickshaw kept running with a length of wire is back at work the same afternoon."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "At a building site, find a bamboo pole and look for the nodes. Notice that the nodes divide the pole into sections, each with a solid wall across the hollow."
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 25
+  }
+ ]
+}

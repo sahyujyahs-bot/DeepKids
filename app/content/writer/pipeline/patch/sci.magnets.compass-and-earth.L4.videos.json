@@ -1,0 +1,38 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How does a compass work? | General KnOWLedge",
+    "channel": "Owlkids",
+    "mins": 2,
+    "youtube": "LroX6ThIDpw",
+    "why": "To see a needle turn in the Earth's field, and why it points north without being pulled."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why does Earth have a Magnetic field? + more videos | #aumsum #kids #children #space",
+    "channel": "AumSum's What-If",
+    "mins": 5,
+    "youtube": "g1mRttpO4ok",
+    "why": "To see how liquid iron moving in the outer core makes the Earth's magnetic field."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Do Turtles Use The Earth's Magnetic Field For Navigation? | Earth Machine | BBC Earth Science",
+    "channel": "BBC Earth Science",
+    "mins": 3,
+    "youtube": "STp7MTKUcY8",
+    "why": "To meet sea turtles that may use the Earth's field to find their way, and to see that scientists are still working out how."
+   }
+  }
+ ]
+}

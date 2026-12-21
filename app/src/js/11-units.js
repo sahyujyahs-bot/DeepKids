@@ -44,6 +44,7 @@ const fxSt = () => {
 };
 let FXCUR = 0,
   FXFROM = "", // the unit the family came from when they opened an earlier class's unit
+  FXDIRECT = false, // opened straight into one part (a game from Today): Back leaves the unit, not to its front page
   FXSHEET = null, // the sheet a unit was opened from on a big screen, which closing the unit brings back
   FXU = null,
   FXPU = {},
@@ -128,6 +129,8 @@ function fxFrame(c) {
 }
 function fxChart(c) {
   if (!c) return "";
+  if (Array.isArray(c)) return c.map(fxChart).join("");
+  if (["atom", "transfer", "molecule", "lattice", "metal", "equation"].includes(c.type)) return fxChem(c);
   const T = c.title ? `<p class="fxct">${esc(c.title)}</p>` : "",
     D = c.data || [];
   if (c.type === "table")
@@ -343,18 +346,22 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
-  FXSI >= 0 ? fxMap() : fxClose(true);
+  FXSI >= 0 && !FXDIRECT ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
 function fxShow(html) {
   const d = fxDialog();
+  const fab = document.getElementById("fxFab");
+  if (fab) document.body.appendChild(fab); // IAm rides inside the open dialog: park him while its page is replaced
   d.innerHTML = html;
-  if (d.open) return d;
-  if (matchMedia("(min-width: 900px)").matches) {
-    FXSHEET = sheet.open ? ui.sheet : null;
-    if (sheet.open) sheet.close();
-    d.show();
-  } else d.showModal();
+  if (!d.open) {
+    if (matchMedia("(min-width: 900px)").matches) {
+      FXSHEET = sheet.open ? ui.sheet : null;
+      if (sheet.open) sheet.close();
+      d.show();
+    } else d.showModal();
+  }
+  iamFollow();
   return d;
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
@@ -442,7 +449,7 @@ function fxMcq(u, key, q, opts, a, why, it) {
   return `<div class="fxq" data-key="${esc(key)}" data-a="${a}" data-why="${esc(why || "")}">${fxLook(u, it)}${fxChart(it?.chart)}<p class="fxqq">${esc(q)}</p>${opts.map((o, i) => `<button class="fxopt" data-fx="opt" data-i="${i}">${esc(String(o))}</button>`).join("")}<p class="fxwhy" hidden></p>${it?.answer_chart ? `<div class="fxach" hidden>${fxChart(it.answer_chart)}</div>` : ""}</div>`;
 }
 function fxItem(u, key, it, i, n) {
-  const head = `<span class="fxeb">Question ${i + 1} of ${n}</span>`,
+  const head = `<span class="fxeb">Question ${i + 1} of ${n}${it.card ? ` · from <i class="fxtier" data-t="opt">More core ideas, card ${u.explanations.slice(0, it.card).filter((x) => x.tier === "opt").length}</i>` : ""}</span>`,
     opts = it.opts || it.options || (it.t === "odd" ? it.items : null),
     // an odd-one-out gives its answer as a place in the list or as the words themselves
     at =
@@ -510,6 +517,7 @@ const FXORDER = [
   "experiments",
   "terms",
   "explanations",
+  "sims",
   "videos",
   "how_we_found_out",
   "story",
@@ -534,11 +542,12 @@ const FXORDER = [
   "links",
   "buy",
 ];
-// the last of these are extras to dip into: they are not scheduled and a unit is finished without them
-const FXOPT = new Set(["spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy"]);
 // the field a unit belongs to, for the words on its cards
 const fxWho = (u) =>
   u.id.startsWith("math.") ? ["Mathematicians", "mathematicians", "maths"] : ["Scientists", "scientists", "science"];
+// a unit whose core-idea cards are tagged keeps the Optional ones in a part of their own: "More core ideas"
+const fxSplit = (u) =>
+  u.explanations.some((x) => x.tier === "opt") && u.explanations.some((x) => x.tier && x.tier !== "opt");
 function fxCards(u) {
   const C = [],
     SL = [],
@@ -546,6 +555,8 @@ function fxCards(u) {
     st = u.story;
   const order = u.plan.default_order.filter((o) => o !== "agreed"), // what we know for sure is part of how it really works
     folded = fxFoldAgreed(u);
+  if (fxSplit(u) && !order.includes("explanations_more") && order.includes("explanations"))
+    order.splice(order.indexOf("explanations") + 1, 0, "explanations_more");
   if (u.roots && !order.includes("roots")) order.push("roots");
   if (u.how_we_found_out && !order.includes("how_we_found_out")) order.push("how_we_found_out");
   for (const k of [
@@ -554,6 +565,7 @@ function fxCards(u) {
     "maths",
     "applications",
     "photos",
+    "sims",
     "models",
     "spotted",
     "did_you_know",
@@ -568,7 +580,7 @@ function fxCards(u) {
   for (const w of u.worksheets) all[w.id] = ["worksheets", w];
   // the same teaching order in every unit: notice, try, explain, practise, apply, go deeper; each part only refers to earlier ones
   const rk = (o) => {
-    const i = FXORDER.indexOf(all[o]?.[0] || o);
+    const i = FXORDER.indexOf(all[o]?.[0] || o.replace("_more", ""));
     return i < 0 ? FXORDER.length : i;
   };
   order.sort((a, b) => rk(a) - rk(b));
@@ -590,7 +602,7 @@ function fxCards(u) {
       if (k === "worksheets")
         add(
           "ws." + x.id,
-          `${fxImg(u, "ws." + x.id, "")}<div class="fxtxt"><span class="fxeb">📝 Worksheet · ${esc(x.tier)} · ${x.items.length} questions · ${x.mins} min</span>${fxCarousel(u, "ws." + x.id, x.items)}<div class="fxrow"><button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print with answer key</button><button class="fxb" data-fx="photo">📷 Check my paper</button><button class="fxb" data-fx="paper" data-id="${x.id}">✔ We did it on paper</button></div></div>`,
+          `${fxImg(u, "ws." + x.id, "")}<div class="fxtxt"><span class="fxeb">📝 Worksheet · ${esc(x.tier)} · ${x.items.length} questions · ${x.mins} min</span>${fxCarousel(u, "ws." + x.id, x.items)}<div class="fxrow"><button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print with answer key</button><button class="fxb" data-fx="photo">📷 Check my paper</button><button class="fxb" data-fx="paper" data-id="${x.id}">Mark as done</button></div></div>`,
           x.title,
           { wide: 1 },
         );
@@ -645,6 +657,7 @@ function fxCards(u) {
         );
         break;
       case "explanations":
+      case "explanations_more":
         (u.explainers || [])
           .filter((x) => x.before === "explanations")
           .forEach((x) =>
@@ -654,14 +667,15 @@ function fxCards(u) {
               x.title,
             ),
           );
-        u.explanations.forEach((x, i) =>
+        u.explanations.forEach((x, i) => {
+          if (fxSplit(u) && (x.tier === "opt") !== (o === "explanations_more")) return; // the cards are split between the two parts by their tag
           add(
             "expl." + i,
-            `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}</span><h2>${esc(x.concept)}</h2>${x.definition ? `<p><b>${esc(x.definition)}</b></p>` : ""}<p>${esc(x.description || "")}</p>${wbHas(x) ? `<button class="fxb" data-fx="wb" data-i="${i}">✏️ Draw it out</button>` : ""}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}${fxChart(x.chart)}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
-            x.concept + ". " + (x.definition || "") + " " + (x.description || ""),
-          ),
-        );
-        if (folded.rest.length)
+            `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}${x.tier ? ` · <i class="fxtier" data-t="${x.tier}">${FXTIER[x.tier]}</i>` : ""}${x.quiz?.length ? ` · <i class="fxtier" data-t="quiz">In the quiz</i>` : ""}</span><h2>${esc(x.concept)}</h2><p>${esc(x.description || "")}</p>${(x.more || []).map((m) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m))).join("")}${(x.pics || []).map((pc, j) => `${fxImg(u, `expl.${i}.${j}`, pc.art)}<p class="fxsm">${esc(pc.caption)}</p>`).join("")}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
+            x.concept + ". " + (x.description || ""),
+          );
+        });
+        if (folded.rest.length && o === "explanations")
           add(
             "agreed",
             `${fxImg(u, "agreed", "")}<div class="fxtxt"><span class="fxeb">🤝 What most ${fxWho(u)[1]} agree on</span>${folded.rest.map((a) => `<div class="fxvoice"><b>${esc(a.text)}</b><p class="fxsm">How we know: ${esc(a.evidence)}</p>${fxChart(a.chart)}</div>`).join("")}</div>`,
@@ -779,6 +793,16 @@ function fxCards(u) {
             "photos",
             `<div class="fxtxt"><span class="fxeb">📷 Real pictures</span><div class="fxlistv">${u.photos.map((p) => `<div class="fxslide"><img class="fximg" loading="lazy" src="${esc(p.src)}" alt="${esc(p.caption)}"><p>${esc(p.caption)}</p><p class="fxcredit">${esc(p.credit)}</p></div>`).join("")}</div></div>`,
             u.photos.map((p) => p.caption).join(" "),
+            { wide: 1 },
+          );
+        break;
+      // our own 3D scenes the child changes (12-sim-engine.js), opened only when tapped
+      case "sims":
+        if (u.sims?.length)
+          add(
+            "sims",
+            `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div><p class="fxsm">Drag to turn it. Use the sliders to change it.</p></div>`,
+            u.sims.map((m) => m.title).join(". "),
             { wide: 1 },
           );
         break;
@@ -901,6 +925,7 @@ const FXS = {
   maths: ["Maths time", "➗", "Real problems from our experiments. Each one brings its maths idea into your queue."],
   applications: ["Real-life uses", "⚙️", "Where people put this idea to work."],
   photos: ["Real pictures", "📷", "Real photos and old drawings from free books, with who made them."],
+  sims: ["Try it in 3D", "🔬", "A scene to turn and change, to see the idea work."],
   spotted: ["Spot it around you", "🔍", "Look for these at home and outside this week."],
   ask_kids: ["Questions for the day", "🗣️", "For the parent: drop these in at meals and on walks."],
   song: ["Song", "🎵", "Our song for this topic."],
@@ -934,19 +959,28 @@ function fxSecMeta(u, o, ent) {
         x.question || x.problem || x.flow?.[0]?.do || (x.tier ? `${x.items.length} questions, ${x.tier} level.` : ""),
     };
   }
-  const m = (o === "maths" && u.id.startsWith("math.") ? FXMATH : FXS[o]) || [o, "✨", ""],
+  const more = o === "explanations_more", // the cards a unit marks optional form a part of their own
+    m = (o === "maths" && u.id.startsWith("math.") ? FXMATH : FXS[more ? "explanations" : o]) || [o, "✨", ""],
     mins =
       {
         story: u.story.mins + (u.more_stories || []).reduce((n, sx) => n + sx.mins, 0),
         terms: Math.round((u.cards_mins || 20) / 2),
         explanations: u.agreed?.length ? 15 : 12,
+        explanations_more: 8,
         videos: u.videos.reduce((a, v) => a + v.mins, 0),
         quiz: u.quiz.length,
         big_questions: 10,
         challenging: 8,
         roots: (u.roots?.practice?.mins || 3) + 8,
       }[o] || 5;
-  return { id: o, title: m[0], emoji: m[1], kind: o, mins, lead: m[2] };
+  return {
+    id: o,
+    title: more ? "More core ideas" : m[0],
+    emoji: m[1],
+    kind: more ? "explanations" : o,
+    mins,
+    lead: m[2],
+  };
 }
 /* colour coding: every kind of part has one colour, label, emoji and line icon (and a name for its tile on the unit's
    first screen), used on the first screen, the opening card and every card */
@@ -993,6 +1027,7 @@ const FXSHOW = [
   "links",
   "song",
   "photos",
+  "sims",
   "models",
   "buy",
 ];
@@ -1006,6 +1041,7 @@ const fxGroup = (k) =>
     explanations: "idea",
     terms: "idea",
     how_we_found_out: "idea",
+    sims: "idea",
     applications: "idea",
     big_questions: "think",
     open_questions: "think",
@@ -1028,23 +1064,10 @@ const fxKC = (k) => FXKC[fxGroup(k)];
    pick, else the first), and any part a quiz question needs. Recommended: Roots, Think, terms, how we found out.
    Everything else is optional, to choose by interest and mood. */
 const FXTIER = { req: "Required", rec: "Recommended", opt: "Optional" };
+// each part's tier is set when the content is built (build.py unit_parts): the last item of a part in DATA.units
+const fxTierOf = (id, partId) => (DATA.units?.[id]?.parts || []).find((p) => p[0] === partId)?.[10] || "opt";
 function fxTiers(u, SL) {
-  const spine = u.plan?.spine || [],
-    need = new Set((u.quiz || []).map((q) => q.how).filter(Boolean)),
-    T = {};
-  for (const kind of ["experiments", "activities"]) {
-    const own = SL.filter((s) => s.kind === kind),
-      one = own.find((s) => spine.includes(s.id)) || own[0];
-    if (one) need.add(one.id);
-  }
-  for (const s of SL)
-    T[s.id] =
-      need.has(s.id) || ["intro", "explanations", "quiz"].includes(s.kind)
-        ? "req"
-        : ["roots", "big_questions", "terms", "how_we_found_out"].includes(s.kind)
-          ? "rec"
-          : "opt";
-  return T;
+  return Object.fromEntries(SL.map((s) => [s.id, fxTierOf(u.id, s.id)]));
 }
 let FXSI = -1,
   FXALL = [],
@@ -1078,7 +1101,13 @@ function fxProgress(id) {
   };
 }
 // open a unit; with `straightIn` it goes into the part the family is up to, skipping the unit's front page
-async function fxOpen(id, straightIn, from) {
+// a unit open is one step in the browser's history, so Back leaves the unit, not the app
+let FXPUSHED = false;
+function fxExit(back) {
+  if (FXPUSHED && navHist.length) goBack();
+  else fxClose(back);
+}
+async function fxOpen(id, straightIn, from, part) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   if (id === lessonLinkId()) lessonLinkDone();
@@ -1094,13 +1123,29 @@ async function fxOpen(id, straightIn, from) {
   FXFROM = from || "";
   FXALL = fxCards(u);
   const d = fxDialog();
+  if (!d.open) {
+    navPush();
+    FXPUSHED = true;
+  }
   FXSI = -1;
   fxMap();
-  if (straightIn) {
+  d.querySelector(".fxpage").scrollTop = 0; // another unit starts at its top, not where the last one was scrolled to
+  const at = part ? FXALL.findIndex((c) => c.key === part) : -1;
+  if (at >= 0) {
+    // straight to one part (a game from Today), not the front of the unit
+    const sec = FXALL[at].sec;
+    fxGo(
+      FXALL.sections.findIndex((x) => x.id === sec),
+      FXALL.filter((c) => c.sec === sec).findIndex((c) => c.key === part),
+    );
+    FXDIRECT = true;
+  } else if (straightIn) {
     const n = fxProgress(id).next,
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
+  tutOffer(u); // also when Today sends the child straight into a part
+  updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
     if (!d.open || FXSI < 0 || document.visibilityState !== "visible") return;
@@ -1169,8 +1214,10 @@ function fxClock(u) {
   const SL = FXALL.sections,
     T = fxSt().time[u.id] || {},
     spent = Object.values(T).reduce((a, b) => a + b, 0),
-    done = SL.filter((s) => fxSecState(u, s) === "done").length;
-  return `⏱️ ${fxMin(spent)} · ${done} of ${SL.length} parts done · ${SL.reduce((a, s) => a + s.mins, 0)} min planned`;
+    main = SL.filter((s) => fxTierOf(u.id, s.id) !== "opt"),
+    done = main.filter((s) => fxSecState(u, s) === "done").length;
+  // the unit is finished when its Required and Recommended parts are
+  return `⏱️ ${fxMin(spent)} · ${done} of ${main.length} required and recommended parts done`;
 }
 const fxMin = (s) => (s < 60 ? (s ? "under a minute" : "not started") : Math.round(s / 60) + " min");
 function fxSecState(u, s) {
@@ -1199,16 +1246,86 @@ function fxLearn(u) {
 }
 const fxLearnList = (L) =>
   L.length
-    ? `<section class="fxlearn"><h2>What you will learn</h2><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>`
+    ? `<details class="fxlearn fxfold"><summary>What you will learn</summary><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`
     : "";
-// the card at the top of every unit: how much of it to do (a family can fold it away, and it stays one tap away)
+// the card at the top of every unit: how much of it to do (folded until it is wanted)
+// show every part, only the Required and Recommended ones (what finishes the unit), or only the Optional ones
+const fxTierFilter = (f) =>
+  `<div class="seg fxtf" role="group" aria-label="Which parts to show">${[
+    ["main", "Main flow"],
+    ["opt", "Optional"],
+    ["all", "All parts"],
+  ]
+    .map(([v, n]) => `<button aria-pressed="${f === v}" data-fx="tierf" data-v="${v}">${n}</button>`)
+    .join("")}</div>`;
+// the Main flow runs in one order in every unit: do, think, learn, do, learn, play, think, test. Each kind of part belongs to a stage.
+const FXMAIN = [
+  "intro",
+  "activities",
+  "ask_kids",
+  "story",
+  "explanations",
+  "sims",
+  "experiments",
+  "how_we_found_out",
+  "games",
+  "roots",
+  "big_questions",
+  "quiz",
+];
+const FXSTAGE = {
+  activities: "Do",
+  experiments: "Do",
+  worksheets: "Do",
+  projects: "Do",
+  challenges: "Do",
+  ask_kids: "Think",
+  story: "Think",
+  roots: "Think",
+  big_questions: "Think",
+  explanations: "Learn",
+  sims: "Learn",
+  how_we_found_out: "Learn",
+  games: "Play",
+  quiz: "Test",
+};
+const FXSTAGEKC = { Do: "activities", Think: "think", Learn: "idea", Play: "games", Test: "quiz" };
+// the parts of a unit's Main flow (Required and Recommended, plus the story, and an Optional experiment, activity and game when
+// the unit has no other of that kind) or Optional tab (everything else), in the order they are taught there (indexes into the
+// unit's parts)
+const fxTabOrder = (u, SL, f) => {
+  if (f === "all") return [];
+  const at = (k) => {
+      const i = FXMAIN.indexOf(k);
+      return i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
+    },
+    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story",
+    pick = SL.map((s, i) => i).filter((i) => inMain(SL[i])),
+    main = ["activities", "experiments", "games"]
+      .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.some((j) => SL[j].kind === k)))
+      .filter((i) => i >= 0)
+      .concat(pick)
+      .sort((a, b) => at(SL[a].kind) - at(SL[b].kind) || a - b);
+  return f === "main"
+    ? main
+    : SL.map((s, i) => i)
+        .filter((i) => !main.includes(i))
+        .sort((a, b) => fxRank(SL[a]) - fxRank(SL[b]));
+};
+// the Main flow as runs of parts that share a stage (Do, Think, Learn, Play, Test), so the list and the strip above it show the same steps
+const fxStageRuns = (SL, parts) =>
+  parts.reduce((runs, s) => {
+    const st = FXSTAGE[s.kind] || "";
+    if (runs.length && runs.at(-1).st === st) runs.at(-1).parts.push(s);
+    else runs.push({ st, parts: [s] });
+    return runs;
+  }, []);
 function fxHowTo(u, SL, TR) {
-  if (fxSt().way) return `<p class="fxsm"><button class="link xs" data-fx="way">How to use this unit</button></p>`;
   const line = (t, what) => {
     const L = SL.filter((s) => TR[s.id] === t);
     return `<li><i class="fxtier" data-t="${t}">${FXTIER[t]}</i> ${what} <span class="fxsm">${L.length} part${L.length === 1 ? "" : "s"} · ${L.reduce((n, s) => n + s.mins, 0)} min</span></li>`;
   };
-  return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, Think questions and terms. Best when there is time and mood.")}${line("opt", "Stories, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
+  return `<details class="fxway fxfold"><summary>You don't have to do everything</summary><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, big questions, the questions for the day and how we found out. Best when there is time and mood.")}${line("opt", "Flashcards, the story, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p></details>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -1218,6 +1335,20 @@ function ytPlay(b) {
 // a video card: the player when we have the video, a YouTube search when we only know what to look for
 function fxVidCard(v, eyebrow) {
   return `<div class="fxtxt"><span class="fxeb">${eyebrow}</span><h2>${esc(v.title)}</h2>${v.youtube ? `<div class="fxvid" data-yt="${esc(v.youtube)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg')"><button class="fxb" data-fx="play">▶ Play here</button></div><a class="fxsm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(v.youtube)}">Open on YouTube</a>` : `<a class="fxb" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.title + " " + v.channel)}">Find it on YouTube</a>`}<p class="fxsm">${esc(v.why)}</p></div>`;
+}
+// the Main flow: the strip of stages, then each stage's parts under its name
+function fxMainFlow(parts, part) {
+  const runs = fxStageRuns(null, parts),
+    kc = (st) => FXKC[FXSTAGEKC[st]][2];
+  return `<section class="fxgroup"><h2>Main flow<span>${parts.length} parts</span></h2><ol class="fxstages" aria-label="The order of the Main flow">${runs
+    .filter((r) => r.st)
+    .map((r) => `<li style="--kc:${kc(r.st)}"><b>${r.st}</b></li>`)
+    .join("")}</ol>${runs
+    .map(
+      (r) =>
+        `${r.st ? `<h3 class="fxstage" style="--kc:${kc(r.st)}">${r.st}</h3>` : ""}<ol class="fxparts">${r.parts.map(part).join("")}</ol>`,
+    )
+    .join("")}</section>`;
 }
 function fxDraw(open, cards) {
   const u = FXU,
@@ -1229,12 +1360,14 @@ function fxDraw(open, cards) {
     done = SL.filter((s) => fxSecState(u, s) === "done").length,
     pos = F.pos[u.id],
     cont = pos && typeof pos === "object" ? pos.s : -1,
-    tot = SL.reduce((a, s) => a + s.mins, 0),
     spent = Object.values(T).reduce((a, b) => a + b, 0),
     cls = +u.id.slice(-1),
-    day = { 1: 30, 2: 35, 3: 40, 4: 45, 5: 45 }[cls] || 40,
-    it = unitBy("unit|" + u.id),
-    SD = (it ? sessionsFor(it) : 0) || Math.max(1, Math.round(tot / day)),
+    TR = fxTiers(u, SL),
+    main = fxTabOrder(u, SL, "main"),
+    mainMin = main.reduce((a, i) => a + SL[i].mins, 0),
+    F0 = ui.fxF || "main",
+    side = F0 === "all" ? SL.filter((s) => s.id !== "explanations_more") : fxTabOrder(u, SL, F0).map((i) => SL[i]), // All parts shows every core idea in one part
+    shown = (s) => side.includes(s),
     ref = onDkTrack() ? "" : unitRef(u.id),
     groups = [
       ...new Set(
@@ -1243,7 +1376,6 @@ function fxDraw(open, cards) {
           .map((s) => fxGroup(s.kind)),
       ),
     ],
-    TR = fxTiers(u, SL),
     meta = (s) => `${s.mins} min${T[s.id] ? ` · ${fxMin(T[s.id])} spent` : ""}`;
   const part = (s) => {
     const i = SL.indexOf(s),
@@ -1251,25 +1383,34 @@ function fxDraw(open, cards) {
       [, , kc, ki] = fxKC(s.kind),
       head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
     return i === open
-      ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button><div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
-      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
+      ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
+      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
   };
   const d =
-    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
+    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
-    <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
-    <div class="fxcols"><div class="fxcol">${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
+    <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${main.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
+    <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
-    <div class="fxjump">${groups.map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
-    ${groups
+    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
+    <div class="fxjump">${(F0 === "main" ? [] : groups).map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
+    ${fxTierFilter(F0)}
+    ${F0 === "main" ? fxMainFlow(side, part) : ""}${(F0 === "main" ? [] : groups)
       .map((g) => {
-        const L = SL.filter((s) => fxGroup(s.kind) === g).sort((a, b) => fxRank(a) - fxRank(b)),
+        const L = SL.filter((s) => fxGroup(s.kind) === g && shown(s)).sort((a, b) => fxRank(a) - fxRank(b)),
           n = L.filter((s) => fxSecState(u, s) === "done").length;
-        return `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
+        return !L.length
+          ? ""
+          : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
       })
       .join("")}${fxUnitLinks(u)}${fxAlso(u)}</div>
-    <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.map((s, i) => `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${i + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`).join("")}</ol></aside></div></div>`);
+    <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${side
+      .map((s, n) => {
+        const i = SL.indexOf(s);
+        return `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${n + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`;
+      })
+      .join("")}</ol></aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
   return d;
 }
@@ -1293,6 +1434,7 @@ function fxHoldRow(row, place) {
 }
 // the unit's page with every part folded; after folding a part away, its row stays where it was
 function fxMap() {
+  FXDIRECT = false;
   const was = FXSI,
     place = fxRowTop(was);
   FXSI = -1;
@@ -1307,6 +1449,13 @@ function fxMap() {
 const FXDO = ["experiments", "projects", "activities", "games", "challenges"];
 // parts whose work is the answers: answering what they ask is as good as reading to the end
 const FXANS = ["quiz", "worksheets"];
+// the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
+function fxDoneRow(u, s) {
+  const on = !!fxSt().done[u.id]?.["man:" + s.id];
+  return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"`)}</div>`;
+}
+// a folded part's row has its own Done button beside the arrow; it waits until the family has spent a minute inside that part
+const FXSTAY = 60;
 function fxShowSection(si, ci) {
   const u = FXU,
     F = fxSt(),
@@ -1314,14 +1463,18 @@ function fxShowSection(si, ci) {
     s = SL[si],
     place = fxRowTop(si);
   if (!s) return fxMap();
+  // a part the shown tab does not list (a saved place, a link) opens in the tab that does
+  if (!(ui.fxF === "all" ? s.id !== "explanations_more" : fxTabOrder(u, SL, ui.fxF || "main").includes(si)))
+    ui.fxF = fxTabOrder(u, SL, "main").includes(si) ? "main" : "opt";
   FXSI = si;
   fxUnwatch();
-  const body = FXALL.filter((c) => c.sec === s.id);
-  const end = {
-    key: "end." + s.id,
-    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">${icon("again")} Do it again</button></div></div>`,
-  };
-  FXCARDS = [...body, end];
+  // on the All parts tab the optional core ideas return to their place, so the part holds every card
+  const joined = ui.fxF === "all" && s.id === "explanations",
+    pos = (c) => (c.key.startsWith("expl.") ? +c.key.split(".")[1] : c.key === "agreed" ? 1e3 : -1),
+    body = FXALL.filter((c) => c.sec === s.id || (joined && c.sec === "explanations_more")).sort((x, y) =>
+      joined ? pos(x) - pos(y) : 0,
+    );
+  FXCARDS = body;
   const last = FXCARDS.length - 1,
     // a card's label that only repeats the part's own name is left out (the header above it says it)
     same = (t) =>
@@ -1333,7 +1486,7 @@ function fxShowSection(si, ci) {
       si,
       FXCARDS.map(
         (c, i) =>
-          `<section class="fxc${F.done[u.id]?.[c.key] ? " isdone" : ""}" data-i="${i}" data-key="${esc(c.key)}">${i < last ? `<div class="fxch"><span class="fxmeta">${c.label || (last > 1 ? `${i + 1} of ${last}` : "")}</span><button data-fx="save" aria-label="Save this card" aria-pressed="${!!F.saved[u.id]?.[c.key]}">${F.saved[u.id]?.[c.key] ? "❤️" : "🤍"}</button><button data-fx="read" aria-label="Read this card aloud">🔊</button></div>` : ""}${c.html.replace(/<span class="fxeb">([^<]*)<\/span>/, (m, t) => (same(t) ? "" : m))}</section>`,
+          `<section class="fxc${F.done[u.id]?.[c.key] ? " isdone" : ""}" data-i="${i}" data-key="${esc(c.key)}">${`<div class="fxch"><span class="fxmeta">${c.label || (last > 0 ? `${i + 1} of ${last + 1}` : "")}</span><button data-fx="save" aria-label="Save this card" aria-pressed="${!!F.saved[u.id]?.[c.key]}">${F.saved[u.id]?.[c.key] ? "❤️" : "🤍"}</button><button data-fx="read" aria-label="Read this card aloud">🔊</button></div>`}${c.html.replace(/<span class="fxeb">([^<]*)<\/span>/, (m, t) => (same(t) ? "" : m))}${i === last ? fxDoneRow(u, s) : ""}</section>`,
       ).join(""),
     ),
     page = d.querySelector(".fxpage"),
@@ -1351,26 +1504,20 @@ function fxShowSection(si, ci) {
     rootMargin: "-30% 0px -60% 0px",
   });
   li.querySelectorAll(".fxc").forEach((c) => reading.observe(c));
-  // the part is done once its last card has stayed on screen for a moment
-  const ending = new IntersectionObserver(
-    ([e]) => {
-      clearTimeout(FXENDT);
-      if (!e.isIntersecting || FXDO.includes(s.kind)) return;
-      FXENDT = setTimeout(() => {
-        const F2 = fxSt(),
-          D = (F2.done[u.id] = F2.done[u.id] || {});
-        at(last);
-        if (!D["sec:" + s.id]) sfx?.("chime");
-        D["sec:" + s.id] = 1;
-        li.classList.add("done");
-        document.querySelector("#fxDlg .fxclock").textContent = fxClock(u);
-        save();
-      }, 1500);
-    },
-    { root: page, threshold: 0.6 },
-  );
-  ending.observe(li.querySelector(`.fxc[data-i="${last}"]`));
-  FXOBS = [reading, ending];
+  // each part ends with a button into the next one of its tab; the Main flow ends by leading, plainly marked, into the Optional one
+  const f = ui.fxF || "main",
+    order = fxTabOrder(u, SL, f),
+    nx = order[order.indexOf(si) + 1];
+  if (order.includes(si))
+    li.querySelector(".fxstack").insertAdjacentHTML(
+      "beforeend",
+      nx >= 0
+        ? `<div class="fxnext"><p class="fxsm">Next: ${esc(SL[nx].title)}</p><button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next part</button></div>`
+        : f === "main" && fxTabOrder(u, SL, "opt").length
+          ? `<div class="fxnext"><p class="fxsm">That is the end of the main flow. What comes next is optional: more core ideas and extra parts, for when there is time and interest.</p><button class="btn big fxstart" data-fx="deeper">${icon("next")}Optional: go deeper</button></div>`
+          : `<button class="btn big fxstart" data-fx="map">${icon("check")}Back to the unit</button>`,
+    );
+  FXOBS = [reading];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
   // a part opened low on the screen comes up, so its first card is in view and the tap is seen to work
@@ -1398,6 +1545,8 @@ function fxGo(si, ci) {
 }
 // back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
 function fxClose(back) {
+  FXPUSHED = false;
+  FXDIRECT = false;
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
@@ -1414,6 +1563,7 @@ function fxClose(back) {
     }
   }
   FXSHEET = null;
+  updBack();
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -1697,13 +1847,13 @@ function fxNote(q, ok, key) {
       : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Lessons → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
 }
 // under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
 function fxBuildsOn(u) {
   if (FXFROM && DATA.units?.[FXFROM])
-    return `<p class="fxsm"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
+    return `<p class="fxsm fxbuilds"><button class="link" data-fx="backunit" data-u="${esc(FXFROM)}">← Back to ${esc(DATA.units[FXFROM].title)}</button></p>`;
   const id = fxEarlier(u),
     e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
   return e
@@ -1722,20 +1872,24 @@ function fxUnitLinks(u) {
     same = all.filter((id) => line(id) === line(u.id) && id !== u.id).sort((a, b) => lv(a) - lv(b)),
     near = all.filter((id) => id.split(".")[1] === topic && line(id) !== line(u.id) && lv(id) === lv(u.id)).slice(0, 6),
     seen = new Set([u.id]),
+    make = strmFor(u.id),
     row = (id, tag) =>
       `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span></button>`,
     sec = (h, ids, tag) => {
       const D = [...new Set(ids)].filter((id) => !seen.has(id));
       D.forEach((id) => seen.add(id));
-      return D.length
-        ? `<section class="fxgroup"><h2>${h}</h2><div class="col">${D.map((id) => row(id, tag)).join("")}</div></section>`
-        : "";
+      return D.length ? `<h3>${h}</h3><div class="col">${D.map((id) => row(id, tag)).join("")}</div>` : "";
     };
-  return (
+  const inner =
     sec("Before this", [...(L.pre || []), ...same.filter((id) => lv(id) < lv(u.id))], "Builds on") +
     sec("Going further", [...(L.deep || []), ...same.filter((id) => lv(id) > lv(u.id))], "Goes deeper") +
-    sec("Connects to", [...(L.wide || []), ...near], "Connected")
-  );
+    sec("Connects to", [...(L.wide || []), ...near], "Connected") +
+    (make.length
+      ? `<h3>In Streams</h3><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div>`
+      : "");
+  return inner
+    ? `<section class="fxlinked"><h2>More units linked to this one</h2><p>These are separate units, not parts of this one.</p>${inner}</section>`
+    : "";
 }
 // the same unit in an earlier class: what this one builds on
 function fxEarlier(u) {
@@ -1752,13 +1906,25 @@ function fxClick(e) {
     u = FXPU[sec?.dataset.uid] || FXU,
     F = fxSt(),
     d = document.getElementById("fxDlg");
-  if (a === "close") return fxClose(true);
+  if (a === "close") return fxExit(true);
+  if (a === "tutor") return fxTutor(u);
+  if (a === "tutoryes" || a === "tutorno") return tutOfferAnswer(u, a === "tutoryes");
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);
-    return fxDraw(-1, "");
+    // both hearts (the unit's top and the open part's bar) change in place: the family stays where they are
+    document.querySelectorAll('#fxDlg [data-fx="like"]').forEach((h) => {
+      h.setAttribute("aria-pressed", likeOn("unit|" + u.id));
+      h.setAttribute("aria-label", (likeOn("unit|" + u.id) ? "Liked: " : "Like: ") + u.title);
+    });
+    return;
   }
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
+  // a thing to make that goes with the unit: the unit closes and the Stream opens on it
+  if (a === "make") {
+    fxClose();
+    return strmGo(b.dataset.id);
+  }
   if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
     const D = (F.done[u.id] = F.done[u.id] || {});
@@ -1766,19 +1932,23 @@ function fxClick(e) {
     else {
       D["unit:man"] = today;
       sfx("ok");
-      toast("Marked done. It comes back in the refresher.");
+      toast("Marked as done");
     }
     commit();
     return fxDraw(-1, "");
   }
-  if (a === "way") {
-    F.way = !F.way;
-    commit();
+  if (a === "deeper") {
+    ui.fxF = "opt";
+    return fxGo(fxTabOrder(FXU, FXALL.sections, "opt")[0], 0);
+  }
+  if (a === "tierf") {
+    ui.fxF = b.dataset.v;
     return fxDraw(-1, "");
   }
   if (a === "map") return fxMap();
   if (a === "sec") return fxGo(+b.dataset.s, +(b.dataset.c || 0));
   if (a === "jump") return fxScrollTo([...d.querySelectorAll(".fxgroup")].find((x) => x.dataset.g === b.dataset.g));
+  if (a === "share") return fxShare(u);
   if (a === "sum") {
     b.textContent = d.querySelector(".fxsum").classList.toggle("open") ? "Show less" : "Read all";
     return;
@@ -1793,7 +1963,6 @@ function fxClick(e) {
     return S1[k] && toast("Saved");
   }
   if (a === "read") return speak(fxCardText(sec));
-  if (a === "wb") return wbOpen(u.explanations[+b.dataset.i]);
   if (a === "readall") {
     const sx = +b.dataset.n ? u.more_stories[b.dataset.n - 1] : u.story;
     return speak(sx.title + ". " + sx.text.join(" "));
@@ -1842,6 +2011,9 @@ function fxClick(e) {
     return nx && setTimeout(() => fxScrollTo(nx), 250);
   }
   if (a === "play") return ytPlay(b);
+  if (a === "sim") return simOpen(b);
+  if (a === "simreset") return simReset(b);
+  if (a === "simpick") return simPick(b);
   if (a === "m3d") {
     const v = b.parentNode;
     v.innerHTML = `<iframe src="https://sketchfab.com/models/${encodeURIComponent(v.dataset.sk)}/embed?autostart=1&ui_infos=0&ui_hint=2" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen title="3D model"></iframe>`;
@@ -1864,7 +2036,7 @@ function fxParts(u) {
   return DATA.units?.[u?.c?.unit || u?.id]?.parts || [];
 }
 // the parts a family works through, in teaching order (the extras are left out)
-const fxCoreOf = (P) => P.filter((p) => !FXOPT.has(p[2]));
+const fxCoreOf = (P) => P.filter((p) => p[10] !== "opt");
 const fxCap = (u) => Math.max(20, Math.round(hpdOf(u.subj || "sci") * 60));
 // The days a unit was worked on: a day with a part done, a minute or more spent in it, or its session ticked off.
 // Every such day is one session, however many parts it held.
@@ -1881,23 +2053,6 @@ const fxLogged = (id) => {
   const ticked = S.log.some((l) => l.date === today && l.key === "unit|" + id && l.kind !== "skipped");
   return [...fxWorkedDays(id)].filter((d) => d < today || (d === today && ticked)).length;
 };
-function fxPack(u, L) {
-  const cap = fxCap(u),
-    D = [];
-  let cur = [],
-    m = 0;
-  for (const p of L) {
-    if (cur.length && m + p[3] > cap) {
-      D.push(cur);
-      cur = [];
-      m = 0;
-    }
-    cur.push(p);
-    m += p[3];
-  }
-  if (cur.length) D.push(cur);
-  return D;
-}
 // how much of a unit's main parts are done, 0 to 1
 function fxCover(u) {
   const X = fxStates(u.c.unit),
@@ -1905,39 +2060,25 @@ function fxCover(u) {
     core = fxCoreOf(P);
   return core.length ? core.filter((p) => X[P.indexOf(p)] === "done").length / core.length : 0;
 }
-// The sessions still to do, in order. Today's session holds what was done today plus the next parts that fit the day's
-// time; whatever is still pending when the day ends moves up into the next session.
+// A unit stays on Today until its Required and Recommended parts are done, however many days that takes: what is left of
+// them is the lesson. (No part is tied to a day; the family goes through them at its own pace.)
 function fxDays(u) {
   const id = u.c.unit,
     P = fxParts(u),
     X = fxStates(id),
-    D = fxSt().done[id] || {},
-    isDone = (p) => X[P.indexOf(p)] === "done",
-    core = fxCoreOf(P),
-    cap = fxCap(u);
-  if (S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped"))
-    return fxPack(
-      u,
-      core.filter((p) => !isDone(p)),
-    );
-  const g = [];
-  let m = 0;
-  for (const p of core) {
-    if (isDone(p) && D["at:" + p[0]] && D["at:" + p[0]] !== today) continue;
-    if (g.length && m + p[3] > cap) break;
-    g.push(p);
-    m += p[3];
-  }
-  return g.length
-    ? [
-        g,
-        ...fxPack(
-          u,
-          core.filter((p) => !isDone(p) && !g.includes(p)),
-        ),
-      ]
-    : [];
+    left = fxCoreOf(P).filter((p) => X[P.indexOf(p)] !== "done");
+  return left.length ? [left] : [];
 }
+// about how many more days that is at the family's daily minutes: an estimate for the calendar, never a limit
+const fxDaysLeft = (u) =>
+  Math.max(
+    1,
+    Math.ceil(
+      fxDays(u)
+        .flat()
+        .reduce((a, p) => a + p[3], 0) / fxCap(u),
+    ),
+  );
 function fxDayPlan(u) {
   const D = [...Array(fxLogged(u.c.unit)).fill([]), ...fxDays(u)];
   return D.length ? D : [[]];
@@ -1974,7 +2115,18 @@ function dkUnitOpen(id) {
 const unitChapters = (id) => DATA.items.filter((i) => (i.c?.units || []).some((x) => x.id === id));
 // the picture on a unit's card (app/build/combined/build.py picks it), or the subject's picture if the unit has none
 const unitPic = (id) => DATA.units?.[id]?.pic || subjPic(id.split(".")[0]);
+// the picture at the top of a unit's page: its cover picture, or else the picture on its card
+const fxCoverPic = (u) =>
+  fxImg(u.img?.summary ? u : { ...u, img: { summary: unitPic(u.id) } }, "summary", u.summary.art, "fxhero");
 // a subject's own picture, for anything without a picture of its own
+// a unit picture that fails to load (a pack not ready yet) shows its subject's picture instead
+function unitPicFallback(e) {
+  const img = e.target,
+    id = img.closest?.("[data-u]")?.dataset.u;
+  if (img.tagName !== "IMG" || !id || img.dataset.fell) return;
+  img.dataset.fell = 1;
+  img.src = subjPic(id.split(".")[0]);
+}
 const subjPic = (s) => `media/ui/subj-${["sci", "math", "eng", "hin", "wml", "wart"].includes(s) ? s : "dks"}.jpg`;
 // a lesson's picture: its unit's, or the first unit it links to, or its subject's
 const lessonPic = (u) => {
@@ -1983,9 +2135,9 @@ const lessonPic = (u) => {
 };
 const firstSentence = (t) => String(t || "").split(/(?<=[.?!])\s/)[0];
 // one card for a unit or lesson in the Library: its picture, title and first line, its board chapter as a small tag,
-// a line of short facts (html), a button on the side (side) and a line under it (foot)
-const unitCard = ({ act, pic, title, gist, tag, facts, side = "", foot = "", locked }) =>
-  `<div class="fxucard${locked ? " locked" : ""}"><button class="fxopenbtn" ${act}><img src="${esc(pic)}" alt="" loading="lazy"><span class="fxuc"><b>${esc(title)}</b>${locked ? ' <span class="lk">🔒</span>' : ""}${gist ? `<span class="fxgist">${esc(gist)}</span>` : ""}${tag ? `<span class="fxtag">${esc(tag)}</span>` : ""}${facts.some(Boolean) ? `<span class="fxfacts">${facts.filter(Boolean).join(" · ")}</span>` : ""}</span></button>${side}${foot ? `<div class="fxfoot xs">${foot}</div>` : ""}</div>`;
+// a line of short facts (html), a button on the side (side) and a line under it (foot); `like` is the key its heart is for
+const unitCard = ({ act, pic, title, gist, tag, facts, side = "", foot = "", locked, like = "" }) =>
+  `<div class="fxucard${locked ? " locked" : ""}">${like ? likeBtn(like, title) : ""}<button class="fxopenbtn" ${act}><img src="${esc(pic)}" alt="" loading="lazy"><span class="fxuc"><b>${esc(title)}</b>${locked ? ' <span class="lk">🔒</span>' : ""}${gist ? `<span class="fxgist">${esc(gist)}</span>` : ""}${tag ? `<span class="fxtag">${esc(tag)}</span>` : ""}${facts.some(Boolean) ? `<span class="fxfacts">${facts.filter(Boolean).join(" · ")}</span>` : ""}</span></button>${side}${foot ? `<div class="fxfoot xs">${foot}</div>` : ""}</div>`;
 // the first board chapter of a list ([{b, ref}]) in a few words ("NCERT Class 3 Ch 7"), the family's own board first
 const shortRef = (refs) => {
   const r = refs.find((x) => boardsOn().includes(x.b)) || refs[0];
@@ -2021,6 +2173,7 @@ const fxUnitBtns = (L) => {
       inPlan = (S.extra?.[s] || []).includes(k) || !!planned[s]?.has(k),
       q = `data-act="fxq" data-s="${s}" data-k="${esc(k)}"`;
     return unitCard({
+      like: k,
       act: `data-act="fxopen" data-u="${esc(x.id)}"`,
       pic: unitPic(x.id),
       title: x.title,
@@ -2067,7 +2220,10 @@ function fxPS(id, p) {
   let a = 0;
   if (p[6]) for (const k in D) if (k.startsWith("q:" + p[6])) a++;
   const ok = a >= (p[4] || 0),
-    reached = !!D["sec:" + p[0]] || (FXANS.includes(p[2]) && p[4] > 0 && ok);
+    // scrolling past is not reading: a part to read counts once its allocated time has been spent on it;
+    // things to do with the hands only when the family says so; answers count for a quiz or worksheet
+    stayed = !FXDO.includes(p[2]) && T >= (p[3] || 1) * 60,
+    reached = stayed || (FXANS.includes(p[2]) && p[4] > 0 && ok);
   if (reached && ok) {
     if ((p[5] || 1) > 1) {
       const s0 = D["start:" + p[0]];
@@ -2078,6 +2234,25 @@ function fxPS(id, p) {
   if (reached) return "pending";
   if (T > 0 || a > 0 || D["open:" + p[0]]) return "going";
   return "none";
+}
+// Share: the phone's share sheet with the unit's free preview page (/learn/<unit>/); copied where there is no sheet
+async function fxShare(u) {
+  const url = `${location.origin}/learn/${u.id.toLowerCase().replace(/\./g, "-")}/`;
+  try {
+    if (navigator.share) return await navigator.share({ title: u.title, text: `${u.title} on DeepKids`, url });
+    await navigator.clipboard.writeText(url);
+    toast("Link copied. Paste it in a message.", 4000);
+  } catch (e) {
+    if (e?.name !== "AbortError") toast(url, 8000);
+  }
+}
+// the share of all a unit's questions that were answered
+function fxAnsShare(id) {
+  const I = DATA.units?.[id] || {},
+    D = fxSt().done[id] || {},
+    tot = (I.parts || []).reduce((n, p) => n + (p[6] ? p[4] || 0 : 0), 0),
+    got = Object.keys(D).filter((k) => k.startsWith("q:")).length;
+  return tot ? got / tot : 0;
 }
 function fxStates(id) {
   return drawnOnce("fxs|" + id, () => fxStatesOf(id));
@@ -2103,12 +2278,9 @@ function fxUnitStOf(k) {
     X = fxStates(id),
     sp = new Set(fxCoreOf(P).map((p) => p[0]));
   if (X.length && X.every((x) => x === "done")) return "mastered";
-  // done: marked by the family, or four in five of the main parts finished (the extras are optional)
+  // done: marked by the family, every main part finished (the extras are optional), or 70% of its questions answered
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
-  if (
-    fxSt().done[id]?.["unit:man"] ||
-    (core.length && core.filter(([, x]) => x === "done").length / core.length >= 0.8)
-  )
+  if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done")) || fxAnsShare(id) >= 0.7)
     return "completed";
   return X.some((x) => x !== "none") || Object.keys(fxSt().done[id] || {}).some((d) => d.startsWith("open:"))
     ? "learning"
@@ -2119,28 +2291,14 @@ function fxLogSession(id) {
   const u = unitBy("unit|" + id),
     F = fxSt(),
     g = u && fxDays(u)[0];
-  if (g && !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")) {
-    const X = fxStates(id),
-      P = fxParts(u);
-    if (g.every((p) => X[P.indexOf(p)] === "done") || (F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
+  if (
+    g &&
+    !S.tl[today + "|unticked|" + u.k] &&
+    !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")
+  ) {
+    if ((F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
   }
-  if (u) fxNoteDay(u);
   save();
-}
-// What today's session held, kept in S.fx.sess to set against the plan later: the parts planned when the day began (set
-// once), the parts done and the seconds spent since.
-function fxNoteDay(u) {
-  const id = u.c.unit,
-    F = fxSt(),
-    E = ((F.sess[id] = F.sess[id] || {})[today] ||= {
-      n: fxLogged(id) + 1,
-      plan: (fxDays(u)[0] || []).map((p) => p[0]),
-      mins: (fxDays(u)[0] || []).reduce((a, p) => a + p[3], 0),
-    });
-  E.done = fxParts(u)
-    .filter((p) => F.done[id]?.["at:" + p[0]] === today)
-    .map((p) => p[0]);
-  E.secs = F.day[id]?.[today] || 0;
 }
 // Dates every part that is now done; a part done just now also adds its linked units to the plan
 function fxStamp(id) {
@@ -2217,6 +2375,8 @@ function fxTake(queue, date) {
   return queue.shift();
 }
 /* ongoing multi-day experiments and projects from units: today's check-in and its minutes */
+// everything with a check-in today: a unit's multi-day part, and a thing to make that takes days
+const ongoingNow = (date) => [...fxOngoing(date), ...strmOngoing(date)];
 function fxOngoing(date) {
   const out = [];
   Object.keys(DATA.units || {}).forEach((id) => {
@@ -2233,12 +2393,11 @@ function fxOngoing(date) {
         name: p[1],
         day,
         of: p[5],
-        part: p[0],
         look: t ? t[2] : "",
         key: id + "|" + p[0] + "|" + date,
+        open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
         checks: (S.fxck || {})[id + "|" + p[0] + "|" + date] || [],
         mins: t ? +t[1] || 5 : 5,
-        fx: id,
       });
     });
   });
@@ -2248,7 +2407,7 @@ function fxOngoing(date) {
 const fxTick = (key) => {
   S.fxck = { ...(S.fxck || {}), [key]: [today] };
 };
-const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.fx).reduce((a, e) => a + e.mins, 0));
+const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.of).reduce((a, e) => a + e.mins, 0));
 /* linked units: when a part is finished, the units it links to (a maths problem's maths unit, a project's units) join tomorrow's plan */
 /* the DeepKids-track year plan (DATA.combined) lists topics in teaching order; each topic with written units is taught through
    them (board-required units in place, DeepKids-only units after the board topics) */
@@ -2291,25 +2450,26 @@ function fxRefs() {
     .filter((x) => x.n && DATA.units?.[x.id]);
 }
 const FXGAP = [3, 10, 30, 60];
-function fxPrep(u, n) {
-  const D = fxDayPlan(u),
-    day = D[Math.min(n, D.length) - 1] || [],
-    out = [];
-  day.forEach((p) =>
-    (p[9] || []).forEach(([it, q, url], i) => {
-      if (!it) return;
-      out.push({
-        id: `p|${u.k}|${p[0]}|${i}`,
-        kind: url ? "buy" : "act",
-        lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
-        where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
-        url,
-      });
-    }),
+// what a part needs: things to gather, or to buy where the part gives a shop link
+const fxPartPrep = (u, p) =>
+  (p[9] || []).flatMap(([it, q, url], i) =>
+    it
+      ? [
+          {
+            id: `p|${u.k}|${p[0]}|${i}`,
+            kind: url ? "buy" : "act",
+            lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
+            task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
+            where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
+            url,
+          },
+        ]
+      : [],
   );
-  return out;
-}
+const fxPrep = (u, n) => {
+  const D = fxDayPlan(u);
+  return (D[Math.min(n, D.length) - 1] || []).flatMap((p) => fxPartPrep(u, p));
+};
 /* Practise again: every finished unit and chapter, plus every question answered wrongly anywhere */
 function fxPractiseAll() {
   const U = fxRefs(),

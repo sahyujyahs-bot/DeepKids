@@ -1,0 +1,278 @@
+{
+ "unit": "sci.energy.heat.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.say",
+   "value": "The steel takes heat out of your palm quickly, and it passes heat into the ice cube quickly. What does 'cold' tell you about the steel, and what does it tell you about your hand?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.parent",
+   "value": "Steel is a conductor and wood and cloth are insulators. Steel takes heat out of your hand quickly. It also passes heat into the ice cube quickly, because the whole plate is at room temperature and keeps supplying heat to the spot under the cube. On wood and cloth the heat arrives slowly, so the spot under the cube cools down. The test does not show how the steel does it, and it does not give a number. Repeating with swapped places checks that the result belongs to the material, not to the spot on the table."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Cold Plate Puzzle, the steel felt much colder than the wood, though both were at the temperature of the room. Then the ice on the steel should melt first. Steel moves heat quickly, out of your finger and into the ice alike. So the cold you felt was your own heat leaving fast. A thermometer on the steel and on the wood would have read the same."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Steel and wood left in one room felt very different to the palm. The ice cube on the steel should melt well before the ice cube on the wood. If the steel were really colder, its ice would last longer."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'the steel is cold' as if coldness sat in the steel, the way its shine does. We trust touch as a thermometer. The test shows that touch reports what is happening to our own skin. It also shows that the same piece of steel can feel cold to a hand and act as a heater to an ice cube."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Never use hot water. Warm means about the temperature of a baby's bath, which is safe for a child's hand. If the cold bowl is too cold to bear, take the ice out and use cold tap water. If the warm bowl cools in the first minute, ask the grown-up to refill it."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.1",
+   "value": "Round 2. A cold night in Ooty. Keep the heat in. Bonus: +1 for wool or coir."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.4",
+   "value": "Round 5. A tea flask on a winter train through Punjab. Keep the heat in. Bonus: +1 for foil as the inner layer."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.7",
+   "value": "Round 8. A mountain hut with snow outside near Manali. Keep the heat in. Bonus: +1 for wool and +1 for thermocol."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.meaning",
+   "value": "Heat that travels as invisible rays and needs no material to cross. The heat of the Sun is one."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "You feel heat from a fire on your face from a few steps away, even in still air."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.items.2.0",
+   "value": "heat on your face from a fire a few steps away"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.p",
+   "value": "Why do birds and mammals puff up their feathers and fur in the cold?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why does the sparrow love a cold morning?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "She gets to wear her down jacket."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "The sage Uddalaka tells his son that in the beginning Being alone existed. Being thought, 'Let me be many', and sent forth tejas, which means heat or fire. From heat came water, and so, he says, whenever a person is hot, water comes out as sweat."
+  },
+  {
+   "op": "set",
+   "path": "story.text.21",
+   "value": "The dog under the cart let out a long breath. Imran looked at her, flat on the wet stone, and at the box of husk, and at his own damp hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "A diamond held to the lips feels icy, which is one reason diamonds are nicknamed 'ice'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.who",
+   "value": "The Tarka-sangraha of Annambhatta, a 17th-century beginners' textbook of the Nyaya and Vaisheshika schools, by a scholar from a Telugu-speaking family of South India"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Long before flasks, living bodies were solving the same problem. A bird's down feathers and a mammal's fur hold a layer of still air against the skin. A sea otter has more than a lakh of hairs on each square centimetre of skin in places, the densest fur known. Air is no use to a whale deep in cold water, so whales and seals have a thick layer of fat under the skin, called blubber. Emperor penguins in the Antarctic winter add one more method. Thousands of them stand packed together, so each penguin has less surface facing the wind. They keep shuffling, so that every penguin spends time in the middle and time at the edge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "The James Webb Space Telescope sits behind a sunshield of five thin shiny layers with vacuum between them. The sunny side is about 85 degrees Celsius, and the shaded side is about minus 233 degrees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "A camel's thick coat insulates against the Sun. In a study in the Sahara in the 1950s, a camel whose coat had been shorn used much more water than camels with their coats on."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1775 Robert Barker described ice being made near Allahabad on clear winter nights. Workers set out rows of shallow clay pans of water on beds of dry stalks. The stalks insulated the pans from the ground. The water lost heat as rays to the open sky faster than the still air could replace it. Engineers have since built panels that cool in the same way, even in daylight."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "On a clear, dry night a shallow dish of water can become colder than the air above it. It can even freeze when the air is above freezing."
+  },
+  {
+   "op": "set",
+   "path": "terms.31.meaning",
+   "value": "A medicine that teaches the body to recognise a germ before the body meets that germ. Many vaccines must be kept cold."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A steel plate and a wooden board have been in the same room all night, so they are at the same temperature. Why does the steel feel colder, and which one will melt an ice cube faster? In this lesson you test materials that let heat through quickly, called conductors, and materials that let it through slowly, called insulators. You find out what your skin really senses and why trapped air is behind most insulators, from a flask to a penguin's feathers. No insulator stops heat for ever, and you ask what that means."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "A thermometer would read the same on both. Yet your two hands disagree. One of them must be telling you about something other than temperature. Today you will find out what your skin senses. Then you will sort materials into those that hurry heat along and those that hold it back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Heat always moves from a hotter place to a colder place. You may have met this with a steel spoon in hot tea. The handle soon gets hot, though only the bowl of the spoon is in the tea. The heat travelled along the steel. Passing heat along through a material in this way is called conduction. A material that conducts heat quickly is called a conductor. Steel, aluminium, copper, brass and iron are all good conductors. That is why cooking pots are made of metal. The heat of the stove has to get through the bottom of the pot and into the food, and metal lets it through fast."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "Four things set how fast heat passes through a layer: the material, the thickness, the area, and the difference in temperature between its two sides."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Suppose you must keep a pot of sambar hot. What can you change? There are four things. The first is the material: choose a poor conductor. The second is thickness: double the thickness of the wrap, and heat gets through about half as fast. The third is area. Heat leaves through every bit of surface, so a wide, flat dish loses heat faster than a deep pot holding the same amount. The fourth is the difference in temperature between inside and outside. The bigger the difference, the faster the flow. That is why very hot tea cools quickly at first and then ever more slowly as it nears the temperature of the room."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Many animals make heat from food and hold it in with fur, feathers or fat, or by crowding together. That keeps their body temperature steady."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "A human body makes heat all the time. It holds its inside at about 37 degrees Celsius by changing how much heat reaches the skin and leaves it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A flask only slows heat. Your body does more. Your cells make heat all the time from food, at about the rate of a 100-watt bulb when you rest. To stay at 37 degrees, your body must lose heat exactly as fast as it makes it. Blood carries heat from deep inside to the skin. When you are cold, the tiny blood vessels in your skin narrow. Less hot blood reaches the surface, and your skin itself becomes part of the insulation. Shivering makes extra heat. When you are hot, the vessels widen, your skin flushes, and sweat carries heat away as it dries. So you are a heater with an insulation that adjusts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "A top-floor flat under a bare concrete roof is often the hottest in the building. Concrete soaks up the Sun all day and gives the heat off at night."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "A cold chain is an unbroken line of cold boxes, rooms and vehicles. It keeps something cold from where it is made to where it is used."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "It lists tejas, which means fire or heat, as one of the basic substances of the world. Tejas has its own kind of smallest particles, and hot touch is its special quality. So here heat is a substance, as it was in the caloric idea."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "It is hard to tell the heat carried by electrons from the heat carried by jiggling atoms. These physicists want measurements of other materials before they accept the picture."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "This method is called kangaroo care. The doctors Edgar Rey Sanabria and Héctor Martínez began it in Bogotá, Colombia, in 1978, when their hospital had too few heated cots. The grown-up's body is the heater, and a cloth wrap is the insulation. A large trial reported in 2021 from hospitals in India and four African countries found that starting it straight after birth saved many lives."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "It explained why heat spreads and why things swell when heated. It also explained why a hot thing and a cold thing end at one temperature, as water finds one level."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Heraclitus saw that hot and cold do not stay put. The lesson gives the reason. Heat always passes from hotter to colder and no insulator stops it, so every difference in temperature is on its way to evening out."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The sensor molecules and the nerves are known. Why their signals are felt as anything at all is part of what the philosopher David Chalmers named the hard problem of consciousness in 1995. No theory has solved it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Scientists give each material a number for how fast it conducts heat. To compare them simply, give still air a score of 1. Then wood scores about 6. Water scores about 24. Glass scores about 40. Stainless steel scores roughly 600. Aluminium scores about 9,000, and copper about 16,000. So conductor and insulator are not two boxes. They are the two ends of one long scale, and stainless steel sits in the middle of the metals. This explains a common sight. Many stainless steel pots have a layer of copper or aluminium on the bottom. Steel alone would leave a hot spot above the flame, and the better conductor spreads the heat sideways."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "At the bottom of the scale sat air, with a score of 1. The particles of a gas are far apart, so they seldom knock each other, and conduction is slow. Then why does an open window not keep a room hot? Because free air moves, and moving air carries heat away with it. The trick is to hold the air still. A woollen sweater does this with thousands of tiny pockets between the fibres. So do a cotton quilt, a bird's feathers and a sheet of thermocol. More than 95 parts out of every 100 of thermocol are air. What we call a good insulator is usually a clever way of trapping air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "How far can insulation go? In 1931 the American chemist Samuel Kistler made a solid called aerogel, by drying a jelly without letting it shrink. Up to about 99.8 parts out of every 100 of it are air, held in pockets too small for the air to move. A slab of aerogel can protect a flower from a flame beneath it. Engineers have used aerogel to protect the electronics of Mars rovers through freezing nights. Better still is a vacuum, which conducts nothing. Yet no insulator is perfect. Radiation crosses a vacuum. And something must hold the inner wall in place, and that support conducts a little. So every hot thing left alone will in the end reach the temperature of what surrounds it."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Choose three buildings you can visit or see: your own home, an older house or a school nearby, and a shop, temple or office. Make a table with a row for each building. The columns are: wall thickness, wall colour, what shades the roof or windows, and any air gap or jaali. A jaali is a carved screen with holes. Add a column for your guess of how long the room stays cool after sunset. Draw each building from the front."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.do",
+   "value": "Ask three questions of two people who know the buildings, such as a neighbour, a shopkeeper or an older person. How do you keep this room cool? What did people do in the days before fans? Which room is the coolest in the afternoon, and why? Write the answers in the child's own words."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "No one should climb or go onto a roof. Look from the ground or from a window. If you do not know three buildings, use photos from a family album or a book. If you miss a day, do the next step the day after. Nothing here spoils. The aim is to look at how the building slows heat, with thick walls, shade, air gaps, light colours and trees."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "mcq",
+    "p": "A cook wants a pan that spreads heat evenly across its base. Which base is best?",
+    "opts": [
+     "A layer of copper or aluminium under the steel",
+     "A thin sheet of stainless steel alone",
+     "A layer of plastic under the steel"
+    ],
+    "a": 0,
+    "why": "Copper and aluminium conduct heat far better than stainless steel, so they spread the stove's heat sideways. Plastic would hold the heat back and melt.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "count",
+    "p": "A wall passes 80 units of heat an hour. The same wall made 4 times as thick passes how many?",
+    "a": "20",
+    "why": "Four times as thick means heat gets through about a quarter as fast. 80 ÷ 4 = 20 units.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11",
+   "value": {
+    "t": "count",
+    "p": "A roof passes 200 units of heat an hour, 100 through each half. A shiny cover cuts one half to a fifth of its heat. How many units now?",
+    "a": "120",
+    "why": "The covered half passes 100 ÷ 5 = 20 units. The other half still passes 100. 100 + 20 = 120 units.",
+    "outcome": 4
+   }
+  }
+ ]
+}

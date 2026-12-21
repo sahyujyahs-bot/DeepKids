@@ -1,0 +1,37 @@
+{
+ "unit": "sci.planet-earth.landforms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Distances in the Vanishing River Test are estimates: a parent must try it once with the real sand and soil and note the real numbers.",
+    "Rig Veda 10.75, Japji Sahib closing salok and Acharanga Sutra 1.1: numbers match standard references; paraphrases need a reader of the text.",
+    "Khardung La height (about 5,359 m) is disputed between sources; the unit says 'about'.",
+    "India's coastline: about 11,100 kilometres (11,098.81 km) was confirmed in 2025 by the Ministry of Earth Sciences and the Ministry of Ports, Shipping and Waterways after a Survey of India report (checked 12 Dec 2026); the text now says 2025. Survey of India founded 1767.",
+    "28 states and 8 Union Territories: re-check on the day of publishing.",
+    "India met Asia about 50 million years ago; Himalaya rising a few millimetres a year; Ganga and Brahmaputra carry about a billion tonnes of sediment a year; Bay of Bengal sand matched to Himalayan rock.",
+    "Bhedaghat marble gorge about 30 metres deep; laterite cut as building blocks in Kerala; Hampi boulders as weathered granite.",
+    "Northern plain about 2,400 km long with alluvium several kilometres deep in places; Kosi shift of more than 100 km in about 250 years.",
+    "Keezhadi on the Vaigai, more than 2,000 years old.",
+    "Peninsular rock more than 2,500 million years old.",
+    "Western Ghats as the raised edge of the plateau left when land to the west broke away (not fold mountains).",
+    "Kaveri rises at Talakaveri; Kallanai linked with Karikalan Chola by tradition.",
+    "Mumbai can get 25 cm of rain in two days; Mangaluru about four times Bengaluru's rain; Pune less than a third of Mumbai's.",
+    "Khejri roots 30 metres or more; Jambheshwar founded the Bishnoi more than 500 years ago; Chipko linked with Khejarli.",
+    "Luni flood of 2017; tankas and kunds.",
+    "Andaman and Nicobar more than 500 islands, as tops of an undersea chain at a plate edge; Lakshadweep 36 islands as atolls on old volcanoes.",
+    "Kolar Gold Fields closed 2001; Makrana marble for the Taj Mahal; India's coal about 300 million years old.",
+    "Western Ghats World Heritage 2012; Wayanad landslides 2024; 'several crore people' live in the Ghats (often given as about 5 crore).",
+    "Dinosaur eggs between lava layers in Gujarat and Madhya Pradesh; Clift and others 2012 on the Ghaggar-Hakra sands.",
+    "Survey instruments weighing half a tonne; Nain Singh Rawat's pace-counting journey of 1865 to 1866.",
+    "King cobras at Agumbe; Shevaroy hills as Eastern Ghats; Rohtang shut about half the year before the tunnel."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep parts rewritten on 12 Dec 2026 for reading order. The ladder now starts with three new foundation cards: what a landform is, weathering, and erosion with deposition. Then come India on the map, neighbours, time, states, and a tour from the Himalaya to the plains, the plateau, the Deccan lava, the Ghats, the Thar and a new card on the coasts and islands, ending with climate, vegetation, resources and the Western Ghats debate. The Himalaya card now says how the range was made, and the Ghats card says the Western Ghats are the raised edge of the plateau. Written on paper and not tried at home, so the deep truth says 'should'. The Vanishing River Test uses two trays, dry sand, packed damp soil and half a cup of water: no flame, no heat. Backup: dry rava or rice for sand, and soil from a flowerpot. Soil and sand go back to a pot, never down the sink. Earlier fact checks (11 and 12 Dec 2026) confirmed the latitude and longitude limits, the 28 states and 8 Union Territories, peak heights, the Atal Tunnel, Harappa, the Deccan's area, the Kallanai, the Palakkad Gap, Khejarli, the Luni, the Gadgil and Kasturirangan reports, Lambton and Sikdar. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): coastline figure and year checked; Thar rainfall softened to 'much of the Thar'; pointers to other lessons corrected."
+  }
+ ]
+}

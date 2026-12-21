@@ -83,7 +83,8 @@
     "A kolam on the floor is made of flat shapes."
    ],
    "perspectives": [],
-   "art": "A square drawn on a slate next to a dice, with arrows showing two directions on the square and three on the dice."
+   "art": "A square drawn on a slate next to a dice, with arrows showing two directions on the square and three on the dice.",
+   "tier": "req"
   },
   {
    "concept": "Faces and edges of solids",
@@ -97,7 +98,8 @@
     "A ball has no flat faces at all."
    ],
    "perspectives": [],
-   "art": "A dice, a matchbox, a tumbler and a ball, with their flat faces shaded."
+   "art": "A dice, a matchbox, a tumbler and a ball, with their flat faces shaded.",
+   "tier": "req"
   },
   {
    "concept": "Inside every solid are flat slices",
@@ -111,7 +113,8 @@
     "A corner cut off a cube is a triangle."
    ],
    "perspectives": [],
-   "art": "A round potato cut into five slices, spread out in a row from small to big to small, with their traced circles below."
+   "art": "A round potato cut into five slices, spread out in a row from small to big to small, with their traced circles below.",
+   "tier": "rec"
   },
   {
    "concept": "A flat creature's world",
@@ -124,7 +127,8 @@
     "A ball passing through looks like a circle that grows and shrinks"
    ],
    "perspectives": [],
-   "art": "A small flat girl drawn on paper, inside a pencil circle, looking at a coin edge-on as a line."
+   "art": "A small flat girl drawn on paper, inside a pencil circle, looking at a coin edge-on as a line.",
+   "tier": "rec"
   },
   {
    "concept": "Is anything really flat?",
@@ -146,7 +150,8 @@
      "explanation": "Graphene is so thin that it behaves like a flat world. Tiny particles in it can move only along it and across it, not up. So they call it a 2D material."
     }
    ],
-   "art": "A pile of 100 sheets of paper next to a ruler showing 1 centimetre, and one single sheet seen from the side as a thin line."
+   "art": "A pile of 100 sheets of paper next to a ruler showing 1 centimetre, and one single sheet seen from the side as a thin line.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -267,7 +272,7 @@
    "A woman drawing a white dotted kolam on the floor outside a flat door in Chennai, with a girl and a small boy watching from the step.",
    "A drawing on paper of a small round flat girl with a dot for an eye, inside a square house with a gap for a door.",
    "A small boy with his chin on the edge of a table, looking along the paper at a coin that looks like a thin line.",
-   "A lemon cut into round slices in a row on a board, small at the ends and biggest in the middle.",
+   "Six round lemon slices lined up in a row on a wooden chopping board, cut from one lemon: the two end slices small, the middle slices widest, showing the flat round faces a solid hides inside.",
    "A boy and his sister lying on mats at night, looking up at a ceiling fan, with their mother sitting beside them."
   ]
  },
@@ -696,7 +701,8 @@
      "parent": "A strong answer uses the slices as evidence: every cut side was flat, and its size depended on where the cut was.",
      "context": "This is the last step of the slice and trace test. You look at your results and say what you found."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a cucumber, a carrot and two round potatoes, a kitchen knife on a chopping board, two blank sheets of paper with a pencil, and a steel plate; slices not yet cut."
   },
   {
    "id": "e2",
@@ -829,7 +835,8 @@
      "parent": "The square's line grows when a corner points at the eye, and shrinks again. The circle's line stays the same. A strong answer says that walking round a shape gives more clues than one look.",
      "context": "This is the last step of the flat eyes test. You turn the shapes and compare."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a thin flat card cut from a sweet box, a steel bowl, scissors and a ruler; beside the card, a small cut-out circle and a cut-out square lying flat."
   }
  ],
  "activities": [
@@ -912,7 +919,8 @@
      "parent": "Most notebooks of 100 sheets are about 1 centimetre thick, without the cover. A notebook with 200 pages has 100 sheets, because each sheet has a page on both sides.",
      "context": "This is the last step of the flat or solid hunt. You find out whether paper has height."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a stack of about 100 sheets of paper standing up beside one single sheet, a notebook, a ruler and a pencil; the stack clearly taller than the single sheet."
   },
   {
    "id": "a2",
@@ -1005,7 +1013,8 @@
      "parent": "Folding is how a flat sheet becomes a solid. Lifting each face up off the floor gives the box its height.",
      "context": "This is the last step of Open a Box. You fold the net back into a solid."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small empty box closed on the left, the same box opened flat into a cross shape on the right, a pencil, a blank sheet of paper and a short strip of sticky tape."
   },
   {
    "id": "a3",
@@ -1075,7 +1084,8 @@
      "parent": "20 coins make a tower a few centimetres tall. 20 playing cards make a pile less than 1 centimetre tall. The exact number does not matter. What matters is that small heights add up.",
      "context": "This is the last step of Stack It Up. You measure the towers."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a neat tower of about 20 coins, a taller neat stack of about 20 playing cards, a loose pile of the same cards beside it, and a ruler lying along them."
   }
  ],
  "projects": [
@@ -1176,7 +1186,8 @@
      "parent": "Children often find new problems. A door that swings open blocks the room. A drawn road splits the town in two, because Pulli cannot cross its lines. Praise every problem they find. Each one shows what the up direction does for us.",
      "context": "This is day 2 of A Town for Pulli."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: one big blank sheet of paper in the middle, a pencil, and a single coin or button resting on the paper as a tiny flat character, Pulli."
   }
  ],
  "challenges": [
@@ -1263,7 +1274,8 @@
       "why": "A flat sheet is very thin, so it bends and falls. Rolled into a tube, the paper spreads round in a circle and goes up. The tube is a solid shape, and it stands firm."
      }
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: one flat sheet of paper, a roll of sticky tape, a small steel plate and a ruler, the plate sitting on a paper tube rolled from the sheet."
   }
  ],
  "videos": [

@@ -1,0 +1,435 @@
+{
+ "unit": "sci.chemistry.reaction-speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "A grown-up warms 400 millilitres of milk until it feels lukewarm, like a baby's bath. A drop on the inside of the wrist feels pleasantly warm and not hot. Stand the pan in a basin of warm tap water and stir. Or warm it briefly in a pan, stirring, and take it off the heat while it is still only lukewarm. Pour 100 millilitres into each katori."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Hot milk would kill the starter bacteria. Packet milk is already treated, so use that. If your family uses loose milk, use only milk that the grown-up has already boiled and cooled, as in your kitchen every day. A child never does this."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.3.think",
+   "value": "Your frame is tens of billions of times too slow. How did scientists get a camera fast enough?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "Each worked out collision theory separately."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "She showed by many tests that some reactions need a small amount of water to go, and that the water is formed again at the end. This is seen as one of the first clear descriptions of what was later named catalysis. She worked at home and published the book herself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "In the exhaust pipe of most new cars and many autorickshaws, a block coated with platinum, palladium and rhodium turns poisonous gases into less harmful ones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are usually much faster and more exact than the catalysts people make. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "Lactase is the enzyme that cuts milk sugar. About two-thirds of the world's adults, and many adults in India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "Before this, many biologists thought life had an upper temperature limit well below 100 degrees Celsius. Brock showed that 'too hot for life' had been a guess based on the beings people already knew."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Four katoris of the same milk should give different results in the same hours. The one with no starter and the one in the fridge should stay liquid, while the warm one should set. Billions of collisions a second were happening in all four."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "What do you call a mountain pass that is never used up, however many hikers cross it?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "A catalyst."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.plan",
+   "value": "A small steel ball or a round glass bead."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.p",
+   "value": "A potted plant is kept in a dark cupboard for a week. Why does the plant grow pale and thin?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Most human enzymes stop working well far below 70 degrees Celsius. Why do bacteria in a hot spring thrive?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.opts.3",
+   "value": "Curd has extra lactase made by the body"
+  },
+  {
+   "op": "set",
+   "path": "warmup.4.q",
+   "value": "Which is quicker, a soda tablet fizzing away or one bond breaking?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "truefalse",
+    "p": "Warming a mixture and adding a catalyst speed a reaction up in the same way.",
+    "a": false,
+    "why": "False. Warming gives more particles enough energy to climb the hill. A catalyst lowers the hill.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "fill",
+    "p": "A millisecond is one ____ of a second.",
+    "a": [
+     "thousandth"
+    ],
+    "why": "Milli means one thousandth. A phone frame lasts a few milliseconds.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Amylase works in the mouth but stops in the stomach, where the liquid is very sour. Why?",
+    "opts": [
+     "The acid comes apart the enzyme's folded shape",
+     "The stomach is too cold",
+     "Starch cannot get into the stomach",
+     "Amylase needs the dark"
+    ],
+    "a": 0,
+    "why": "An enzyme works only in its folded shape, and strong acid shakes that shape apart, as too much heat does.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "Adding a catalyst to a mixture that has already settled at its end point will make it change again.",
+    "a": false,
+    "why": "False. A catalyst speeds the reaction in both directions equally. A mixture that has settled stays as it is.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2",
+   "value": {
+    "t": "fill",
+    "p": "A reaction runs twice as fast for each 10 degrees of warmth. After three rises of 10 degrees it is ____ times as fast.",
+    "a": [
+     "8"
+    ],
+    "why": "2 × 2 × 2 = 8. The rule is only rough.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6",
+   "value": {
+    "t": "write",
+    "p": "Enzymes made by people from scratch are mostly slower than natural ones. What might this suggest?",
+    "lines": 3,
+    "a": "It suggests that scientists do not yet understand everything that gives natural enzymes their speed, such as their shape, their movement and perhaps tunnelling.",
+    "why": "A strong answer says that the gap points to something not yet understood, and does not claim to know what.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10",
+   "value": {
+    "t": "count",
+    "p": "A video has 120 frames each second. How long does one frame last in milliseconds? Round to 1 decimal place.",
+    "a": "8.3",
+    "why": "1,000 milliseconds ÷ 120 = 8.33, which rounds to 8.3.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13",
+   "value": {
+    "t": "mcq",
+    "p": "A match sits safely in its box for years but lights when struck. What does the strike do?",
+    "opts": [
+     "It adds new atoms",
+     "It gives the first push over the energy hill",
+     "It lowers the hill for ever",
+     "It removes the oxygen"
+    ],
+    "a": 1,
+    "why": "The strike gives a few molecules enough energy. Their reaction gives out heat that pushes more molecules over.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "They react slowly",
+    "They bounce apart unchanged",
+    "They join into one",
+    "They both break up"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "There are no collisions",
+    "They do not like each other",
+    "The jar is too cold to hold gas",
+    "Almost no collision is hard enough"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "A hill of activation energy stands in the way",
+    "Products always hold more energy",
+    "The reaction is broken",
+    "Energy cannot be given out"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "The hill is lowered",
+    "Every molecule doubles its speed",
+    "Many more molecules have enough energy to cross the hill",
+    "The molecules grow larger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "The catalyst is used up",
+    "The catalyst is part of the product",
+    "The catalyst has become a different substance",
+    "The catalyst is unchanged and can be used again"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "No, it only gets there sooner",
+    "Yes, it makes more",
+    "Yes, it makes less",
+    "Yes, it makes a new substance"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "The bacteria are dead",
+    "Milk never sets in a fridge",
+    "The cold slows the bacteria and their enzymes almost to a stop",
+    "Cold makes the milk too thick"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Hot milk has no sugar",
+    "Too much heat kills the bacteria and comes apart their enzymes",
+    "Hot milk is too thin",
+    "The starter melts"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "It is too small for fats",
+    "Fats have no bonds",
+    "Amylase only works in the dark",
+    "Its pocket fits starch and not fats"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Photons in sunlight start changes in the dye",
+    "Sunlight is heat only",
+    "The curtain is lighter in the sun",
+    "Shade makes cloth stronger"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Chlorophyll absorbs green most",
+    "Chlorophyll absorbs red and blue light and reflects green",
+    "Leaves have no use for light",
+    "Leaves make green light"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "A millionth of a second",
+    "A thousandth of a second",
+    "A femtosecond is to a second as a second is to about 32 million years",
+    "A tenth of a second"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "It takes a reading of where the atoms are",
+    "It stops the reaction",
+    "It starts the reaction",
+    "It cools the molecules"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Whether electrons exist",
+    "Whether enzymes are proteins",
+    "Whether hills are real",
+    "Whether enzymes use it to help reactions along"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.opts",
+   "value": [
+    "It is the best katori",
+    "It shows that the starter's bacteria are what make the curd",
+    "It makes the other three set faster",
+    "It saves milk"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.opts",
+   "value": [
+    "40 degrees is the best temperature",
+    "The fridge kills the bacteria",
+    "Warm is much faster than cold, but the best temperature is not yet known",
+    "Curd needs no starter"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.a",
+   "value": 2
+  }
+ ]
+}

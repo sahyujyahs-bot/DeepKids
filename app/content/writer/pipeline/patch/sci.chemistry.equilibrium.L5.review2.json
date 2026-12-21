@@ -1,0 +1,18 @@
+{
+ "unit": "sci.chemistry.equilibrium.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.1.materials.2",
+   "value": {
+    "item": "table salt, one small packet",
+    "qty": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Plain tap water is used, with no heating, no boiling water and no stove. Salt dissolves nearly as well in cool water as in warm, so nothing is lost. A little under 200 grams of table salt is needed."
+  }
+ ]
+}

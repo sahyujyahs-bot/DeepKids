@@ -1,0 +1,49 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.art",
+   "value": "A wire shown as a tube packed with dots along its whole length, a snail next to the wire for scale, and a wavy arrow marked 'the push' racing round the loop."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Rajeshwari Chatterjee, from Karnataka, taught and researched microwave engineering at the Indian Institute of Science in Bengaluru from the 1950s. Microwaves are very short radio waves, used in radar and phone networks."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.a",
+   "value": "Both list the same joins. The cell's plus end goes to the switch, the switch to lamp A, lamp A to lamp B, and lamp B to the minus end."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.parent",
+   "value": "If both answers are worth defending, accept them and read the back together. On card 5 a child may say 'half as bright' or 'much dimmer'. The exact amount depends on the lamp."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Ravi swaps two lamps in a series loop. The brighter glow moves with the lamp. What does this show?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "The lamp is a little different, and the place did not cause it",
+    "The first place in a loop always gets more current",
+    "Swapping lamps changes the push of the cells"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Superconductors lose all resistance. The known ones need great cold or enormous squeezing force (pressure). A few claims of one that works at room temperature, including a much-discussed claim in 2023, have not held up when other laboratories repeated the tests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "An electric eel is a river fish of South America. Her body holds thousands of flat living cells, called electrocytes, joined in series. Each gives a small voltage, and together they give several hundred volts."
+  }
+ ]
+}

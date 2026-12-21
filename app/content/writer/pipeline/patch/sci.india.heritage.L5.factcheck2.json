@@ -1,0 +1,54 @@
+{
+ "unit": "sci.india.heritage.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.0",
+   "value": "Humpback whales in the South Pacific sing songs that change every few years. Researchers reported in 2011 that new song types spread from group to group, usually eastward, across the South Pacific over about eleven years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "A study of homing pigeons in 2017 replaced the birds in a flying pair one at a time. Later 'generations' of pairs flew shorter routes home, which looks like a small ratchet in another animal. The researchers said the pairs may not reach it in the way people do."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "Several great monuments were ordered by women. Queen Udayamati built Rani-ki-Vav in the 11th century CE, in memory of her husband King Bhimdev I (sources give about 1050 to 1063 CE), and Queen Lokamahadevi built the Virupaksha temple at Pattadakal about 740 CE."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "An inscription on the Thanjavur temple is read as listing by name some 400 women dancers attached to the temple, with the street and house given to each."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A board at a monument usually names a king or queen. The stone was cut, carried and carved by thousands of workers, and almost none of their names are known. Homes of ordinary people were built of mud, wood and thatch, which rot. So the past of most people must be dug for. At Keeladi, near Madurai, digging since 2014 has uncovered brick walls, drains, pots with scratched Tamil letters and dice. The state archaeology department reported in 2019 that charcoal from the site dated to about 2,600 years ago. Some archaeologists asked for more evidence before accepting so early a date for a town, and the argument goes on. That is how the study of the past normally works."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "In 2003 the countries of UNESCO agreed to protect living traditions as well as monuments. India has about 15 to 17 entries on that list, depending on whether shared entries are counted, and the number keeps growing. Kutiyattam, also written Koodiyattam, is Sanskrit theatre from Kerala. UNESCO says it began more than 2,000 years ago, and it is one of the oldest living theatre traditions. An actor may take a whole evening to act out a few lines with eyes and hands. Mudiyettu is a ritual drama of Kerala villages. Vedic chanting is very old recitation passed on by voice. Others on the list include the Ramlila plays, Chhau dance of eastern India, Kalbelia songs and dances of Rajasthan, Buddhist chanting of Ladakh, Sankirtana of Manipur, the brass craft of the Thatheras of Punjab, yoga, the Kumbh Mela, Navroz, Kolkata's Durga Puja and Gujarat's Garba."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Dates from Keeladi and other sites point to about 2,200 to 2,600 years ago, and the excavator's own report for the first two seasons reached an earlier date still. Only a small part of each site has been dug, and archaeologists differ on how the dated samples should be read."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Thanjavur inscription naming about 400 dancers: needs a reader of the inscription.",
+    "Paraphrases of the Tirukkural chapter on learning, the Dhammapada chapter on the path and Heraclitus as reported by Plato, for a reader of those texts (no verse numbers are given).",
+    "The Keeladi dates stay contested: the 2019 state report (about 2,600 years, not re-checked against the report) against the 2023 excavator report (earliest layer about 8th century BCE) and the Archaeological Survey's 2025 request for more proof (about 300 BCE at most); the unit gives both."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (13 Dec 2026): 6 confirmed (whale study of 2011, pigeon study of 2017, Brihadisvara about 1010 CE, Pattadakal about 740 CE with Queen Lokamahadevi, Kutiyattam UNESCO listing, Udayamati as patron), 0 corrected, 5 softened (whale and pigeon wording, Rani-ki-Vav date, Kutiyattam age, Keeladi), 3 left."
+  }
+ ]
+}

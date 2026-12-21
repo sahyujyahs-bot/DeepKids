@@ -81,7 +81,7 @@
    "term": "Urea",
    "meaning": "Urea is a nitrogen waste that the liver makes out of ammonia. It is far less poisonous than ammonia, so the body can carry it in the blood until the kidneys remove it.",
    "example": "Humans, cows, dogs and adult frogs all send out most of their nitrogen waste as urea in urine.",
-   "art": "A body outline with an arrow from the liver to the kidneys, labelled urea."
+   "art": "A body outline with an arrow from the liver to the two kidneys, then a second arrow out as urine. Small label tags along the way. Labels: ammonia, urea, urine."
   },
   {
    "term": "Uric acid",
@@ -111,7 +111,7 @@
    "term": "ADH, the water-saving hormone",
    "meaning": "ADH is a chemical message made in the brain. It tells the collecting ducts in the kidneys to let more water go back into the blood. ADH is short for antidiuretic hormone.",
    "example": "When your blood becomes a little too salty, your brain releases more ADH within minutes.",
-   "art": "A side view of a head with a small gland under the brain, and a dotted arrow running down through the blood to the two kidneys."
+   "art": "Side view of a head with a small gland under the brain, and a dotted arrow running down through the blood to the two kidneys. Water drops return from the kidneys to the blood. Labels: ADH, kidneys."
   },
   {
    "term": "Gills",
@@ -123,7 +123,7 @@
    "term": "Salt gland",
    "meaning": "A salt gland is an organ that pumps extra salt out of the blood as a very salty liquid. Seabirds, sea turtles and some other sea animals have salt glands.",
    "example": "A sea turtle on a beach seems to be crying. The thick tears are salt leaving through the salt glands beside her eyes.",
-   "art": "The head of an olive ridley sea turtle on a sandy beach at night with a thick clear tear running from the corner of her eye."
+   "art": "The head of an olive ridley sea turtle on a sandy beach at night, with a thick clear tear running from the corner of her eye. Gentle waves behind. Label: salt gland."
   },
   {
    "term": "Metabolic water",
@@ -168,7 +168,8 @@
     "A camel, a hilsa and a house gecko all have to remove nitrogen waste. Each uses a different amount of water to do it."
    ],
    "perspectives": [],
-   "art": "A child's body outline with the two kidneys coloured in, and two labels beside them: remove the waste, and keep water and salt steady."
+   "art": "A child's body outline with the two kidneys coloured in, and two labels beside them: remove the waste, and keep water and salt steady.",
+   "tier": "req"
   },
   {
    "concept": "Osmosis: water moves towards the side with more dissolved in it",
@@ -181,7 +182,8 @@
     "Salt keeps lime pickle and dried fish from rotting. It draws water out of the cells of microbes by osmosis, so the microbes cannot grow."
    ],
    "perspectives": [],
-   "art": "A box divided by a dotted membrane, with plain water on the left and water crowded with salt dots on the right, and a thick arrow of water going from left to right."
+   "art": "A box divided by a dotted membrane, with plain water on the left and water crowded with salt dots on the right, and a thick arrow of water going from left to right.",
+   "tier": "req"
   },
   {
    "concept": "No cell pumps water: a body moves salt, and the water follows",
@@ -194,7 +196,8 @@
     "In a sweat gland, salt is moved into the tube of the gland first. Water follows it, and that water is your sweat."
    ],
    "perspectives": [],
-   "art": "A cell membrane with a pump protein pushing salt particles across, and beside it an open water door with water particles drifting through after the salt."
+   "art": "A cell membrane with a pump protein pushing salt particles across, and beside it an open water door with water particles drifting through after the salt.",
+   "tier": "req"
   },
   {
    "concept": "How a kidney makes urine stronger than blood",
@@ -207,7 +210,8 @@
     "A beaver lives in fresh water and has short loops. A beaver's strongest urine is weaker than a human's."
    ],
    "perspectives": [],
-   "art": "A cross-section of a kidney shaded from pale at the outside to dark at the centre, with one hairpin loop dipping into the dark zone and a straight collecting duct beside it."
+   "art": "A cross-section of a kidney shaded from pale at the outside to dark at the centre, with one hairpin loop dipping into the dark zone and a straight collecting duct beside it.",
+   "tier": "req"
   },
   {
    "concept": "The water-saving hormone sets how much water goes back",
@@ -220,7 +224,8 @@
     "Urine is usually darker first thing in the morning. ADH stays high during sleep, when you are not drinking."
    ],
    "perspectives": [],
-   "art": "A side view of a head showing a small region low in the brain and a pea-sized gland under it, with a dotted arrow through the bloodstream to a kidney whose collecting duct has small doors opening."
+   "art": "A side view of a head showing a small region low in the brain and a pea-sized gland under it, with a dotted arrow through the bloodstream to a kidney whose collecting duct has small doors opening.",
+   "tier": "req"
   },
   {
    "concept": "Why sea water cannot quench thirst",
@@ -233,7 +238,8 @@
     "Ships and coastal cities make fresh water from sea water with machines. Chennai has large plants that do this."
    ],
    "perspectives": [],
-   "art": "Three measuring jugs in a row: one litre of sea water going in, a jug labelled 35 grams of salt, and a larger jug of one and three quarter litres of urine coming out."
+   "art": "Three measuring jugs in a row: one litre of sea water going in, a jug labelled 35 grams of salt, and a larger jug of one and three quarter litres of urine coming out.",
+   "tier": "rec"
   },
   {
    "concept": "Three nitrogen wastes: ammonia, urea and uric acid",
@@ -247,7 +253,8 @@
     "Humans also make a little uric acid, from worn-out DNA. If too much builds up, it can form sharp crystals in a joint. That illness is called gout."
    ],
    "perspectives": [],
-   "art": "Three animals in a row with what each sends out: a fish with dots leaving her gills, a girl with a drop of urine, and a crow with a white-and-dark dropping."
+   "art": "Three animals in a row with what each sends out: a fish with dots leaving her gills, a girl with a drop of urine, and a crow with a white-and-dark dropping.",
+   "tier": "rec"
   },
   {
    "concept": "A river fish has too much water coming in",
@@ -260,7 +267,8 @@
     "A frog sitting in a pond takes in water through her skin, and does not need to drink with her mouth."
    ],
    "perspectives": [],
-   "art": "A rohu in green pond water with thin blue arrows of water entering at her gills, a large pale stream of urine leaving, and tiny salt dots being pulled in at the gills."
+   "art": "A rohu in green pond water with thin blue arrows of water entering at her gills, a large pale stream of urine leaving, and tiny salt dots being pulled in at the gills.",
+   "tier": "rec"
   },
   {
    "concept": "A sea fish has water leaking out all day",
@@ -273,7 +281,8 @@
     "A river fish put into sea water loses water and shrivels. Her gills are still pumping salt in."
    ],
    "perspectives": [],
-   "art": "A mackerel in blue sea water with her mouth open swallowing water, blue arrows of water leaving at her gills, and salt dots being pushed out from the gills."
+   "art": "A mackerel in blue sea water with her mouth open swallowing water, blue arrows of water leaving at her gills, and salt dots being pushed out from the gills.",
+   "tier": "opt"
   },
   {
    "concept": "Sharks, hilsa and the fish who change waters",
@@ -286,7 +295,8 @@
     "Mudskippers on the mudflats of the Sundarbans cope with river water, sea water and air on the same day."
    ],
    "perspectives": [],
-   "art": "A silver hilsa swimming from blue sea water on the left, through a mixed green-blue estuary, into a brown monsoon river on the right."
+   "art": "A silver hilsa swimming from blue sea water on the left, through a mixed green-blue estuary, into a brown monsoon river on the right.",
+   "tier": "opt"
   },
   {
    "concept": "Desert animals spend almost no water",
@@ -299,7 +309,8 @@
     "Darkling beetles and other desert insects send out nitrogen waste as dry uric acid and take back water from their droppings before these leave."
    ],
    "perspectives": [],
-   "art": "A split picture of the Thar at noon: a camel standing on a dune above ground, and below ground a small rodent curled in a cool burrow with the entrance plugged with sand."
+   "art": "A split picture of the Thar at noon: a camel standing on a dune above ground, and below ground a small rodent curled in a cool burrow with the entrance plugged with sand.",
+   "tier": "rec"
   },
   {
    "concept": "Salt glands: how seabirds and sea turtles drink the sea",
@@ -312,7 +323,8 @@
     "Sharks have a salt gland too, near the end of the gut."
    ],
    "perspectives": [],
-   "art": "A cormorant on a rock by the sea with a clear drop hanging from the tip of her beak, and a small cut-away drawing showing a gland above her eye."
+   "art": "A cormorant on a rock by the sea with a clear drop hanging from the tip of her beak, and a small cut-away drawing showing a gland above her eye.",
+   "tier": "opt"
   },
   {
    "concept": "Other bodies have other answers",
@@ -326,7 +338,8 @@
     "Grey mangrove: glands on the leaf that push out salt."
    ],
    "perspectives": [],
-   "art": "Four small drawings in a row: a Paramecium with a star-shaped vacuole, one ring of an earthworm with a coiled tube, a cockroach's gut with thin threads attached, and a mangrove leaf with salt crystals on it."
+   "art": "Four small drawings in a row: a Paramecium with a star-shaped vacuole, one ring of an earthworm with a coiled tube, a cockroach's gut with thin threads attached, and a mangrove leaf with salt crystals on it.",
+   "tier": "opt"
   },
   {
    "concept": "Losing water and salt together: why ORS has sugar in it",
@@ -339,7 +352,8 @@
     "For anyone ill with loose motions, a packet of ORS from a chemist or a health centre is the right choice, and a doctor should be asked."
    ],
    "perspectives": [],
-   "art": "A health worker in a cotton sari stirring salt and sugar into a large steel pot of water, with a mother and child waiting with a tumbler."
+   "art": "A health worker in a cotton sari stirring salt and sugar into a large steel pot of water, with a mother and child waiting with a tumbler.",
+   "tier": "rec"
   },
   {
    "concept": "Did the kidney's filter first appear in fresh water?",
@@ -365,7 +379,8 @@
      "explanation": "A filter is useful in any water. It lets the body throw out everything small and take back only what is wanted, including wastes the body has never met before. It did not need fresh water as a reason."
     }
    ],
-   "art": "An ancient jawless armoured fish drawn twice, once in a river and once in the sea, with a question mark between the two."
+   "art": "An ancient jawless armoured fish drawn twice, once in a river and once in the sea, with a question mark between the two.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1001,7 +1016,8 @@
       "why": "The salt made the outside of the cells much saltier than the inside. Water passes through a cell membrane towards the side with more dissolved in it. Choosing 'soaked up' may mean picturing salt as a dry sponge. But the salt itself dissolved, and the water ended up as liquid in the bowl."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Salted Cucumber Test: does more salt pull out more water?\": medium cucumbers, small steel bowls of the same size, fine table salt, teaspoon, knife and a chopping board, 10 millilitre medicine measuring cup with marks, clean spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1148,7 +1164,8 @@
       "why": "Water evaporates slowly into cool, damp air. The air in a closed burrow is damp because the animal's own breath has added water vapour to it. Choosing 'a hidden pool' may mean thinking a desert animal must find water. Many of them survive by losing very little."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Burrow Test: where does water last longest?\": steel plates of the same size, large steel bowl or a fourth plate, 10 millilitre medicine measuring cup, sunny window sill or balcony, phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1235,7 +1252,8 @@
      "parent": "Most children say no because it tastes bad, or because salt makes you thirsty. Ask why salt would make a person thirsty. Leave the question open. The Salted Cucumber Test gives the reason.",
      "think": "Water C is water. The sailor needs water. So what is wrong with it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Salty Sip: taste three waters\": steel tumblers, half-litre bottles or jugs of drinking water, fine table salt and a teaspoon, steel plate and a butter knife, three slips of paper marked A. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1318,7 +1336,8 @@
       "why": "The white cap is nitrogen waste from the gecko's cells, as urea in urine is for you. Choosing 'stool' is natural, because it arrives with the dark part. But stool is what is left of food, and it never entered the body's cells."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read a Dropping: the dark part and the white part\": fresh or dry dropping from a house gecko, ice-cream stick or a dry twig, magnifying glass, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1398,7 +1417,8 @@
       "why": "The inside of the cells now has more dissolved in it than the plain water outside. Water moves towards the side with more dissolved in it, so it goes in. Choosing 'out' may mean thinking salt always pulls water out. The direction depends on which side is saltier at that moment."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bring It Back: can a limp slice become stiff again?\": limp cucumber slices from bowl 4 of the Salted Cucumber Test, steel tumblers or bowls, plain drinking water, water as salty as the sea. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1479,7 +1499,8 @@
       "why": "Warm breath carries water vapour. When it passes over the cool walls of the nose, some vapour turns back into liquid and stays in the body. Choosing 'makes new water' mixes this up with metabolic water, which is made in the cells from food."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Cool Nose Test: catch the water in your breath\": dry steel tumblers of the same size, fridge, bowl of warm water from a geyser or a kettle, dry cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1562,7 +1583,8 @@
       "why": "A carrier in the gut wall takes in sodium only together with glucose. Water then follows the sodium by osmosis. Choosing 'taste' or 'energy' is sensible, but the amount of sugar is set by what the carrier needs."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mix a Litre of ORS, and find out why it has sugar\": clean drinking water, sugar, fine table salt, teaspoon, small steel tumblers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1643,7 +1665,8 @@
       "why": "When cells use food for energy, hydrogen from the food joins oxygen and forms new water. A kangaroo rat makes about 54 grams of it from 100 grams of dry barley. Choosing 'a store' is the old idea about camels too, and careful measuring found no store."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Water Accounts: your water day in beans\": dry beans, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1787,7 +1810,8 @@
       "why": "The syrup has far more dissolved in it than the egg has. Water moves towards the side with more dissolved in it, so it leaves the egg. Choosing 'swells' may mean thinking that an egg soaks up any liquid around it. Osmosis depends on what is dissolved on each side, and sugar works just as salt does."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Eggs, Two Waters: a model of a river fish and a sea fish\": raw eggs of about the same size, white vinegar, tall steel tumblers or glass jars, sugar, strips of paper about 1 centimetre wide and 25 centimetres long, large spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1867,7 +1891,8 @@
      "context": "This is the testing step of the Raita That Does Not Go Watery. Two lunch boxes of salted cucumber have been closed for one hour.",
      "parent": "A design that carries the salt separately should have almost no liquid. A design salted and drained first has little new liquid, but the slices are already soft. There is a trade to weigh between crisp and ready-salted. Your child decides which matters more."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Raita That Does Not Go Watery\": two cucumbers, small steel boxes or bowls with lids, 10 millilitre medicine measuring cup, knife and board, optional: curd. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1940,7 +1965,8 @@
      "context": "This is the last step of Design an Animal for a Place. Here you explain your invented animal and answer questions about her.",
      "parent": "Three good questions. One: which side of her skin or gills has more dissolved in it, and so which way does water move? Two: she is moving water somewhere, so which salt is she moving to do it? Three: what happens to her if she is carried to one of the other three places?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Design an Animal for a Place\": plain paper, pencil and colour pencils, 16 cards from Three Clues. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

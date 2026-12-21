@@ -32,25 +32,25 @@
    "term": "Pivot",
    "meaning": "The fixed point a pendulum hangs from and swings around.",
    "example": "On a swing, the pivot is the hook at the top of the chains.",
-   "art": "The top bar of a swing with a circle around the hooks."
+   "art": "The top bar of a swing frame with a circle around the hooks where the chains hang, labelled 'pivot', with the two swing chains hanging below it."
   },
   {
    "term": "Bob",
    "meaning": "The weight at the end of a pendulum.",
    "example": "On a swing, the bob is the child on the seat.",
-   "art": "A small plastic bag twisted tight around five coins, tied to a thread."
+   "art": "A small plastic bag twisted tight around five coins and tied to a thread, hanging from a hook, labelled 'bob', with the coins visible through the bag."
   },
   {
    "term": "Period",
    "meaning": "The time one full swing takes, there and back again.",
    "example": "A pendulum 1 metre long has a period of about 2 seconds.",
-   "art": "A pendulum drawn at the left end, the right end and back at the left end, with a stopwatch."
+   "art": "A pendulum drawn at the left end, at the right end and back at the left end with arrows between the three positions, and a stopwatch beside it labelled 'one period'."
   },
   {
    "term": "Amplitude",
    "meaning": "How far a pendulum swings from the middle to one end. A big amplitude is a wide swing.",
    "example": "A gentle push gives a small amplitude. A big push gives a large one.",
-   "art": "A pendulum with a double-headed arrow from the middle to one end of the swing."
+   "art": "A pendulum hanging from a pivot with a double-headed arrow from the middle position to one end of its swing, labelled 'amplitude', with a dotted vertical middle line."
   },
   {
    "term": "Frequency",
@@ -62,55 +62,55 @@
    "term": "Energy",
    "meaning": "What makes things move, heat up or change. Energy comes in different forms, and it can change from one form to another.",
    "example": "A moving cricket ball has energy. So does a ball held high above the floor.",
-   "art": "A cricket ball in the air and another held high, each with a glowing outline."
+   "art": "A cricket ball flying through the air with a glowing outline and another ball held high above the ground, also glowing, with labels 'moving' and 'high up' for the two forms of energy."
   },
   {
    "term": "Height energy",
    "meaning": "The energy a thing has because it is high above the ground and can fall. Scientists call it gravitational potential energy.",
    "example": "A bag of coins held at chin height has more height energy than the same bag held at your waist.",
-   "art": "Two coin bags held at different heights, with the higher one glowing brighter."
+   "art": "Two coin bags held at different heights by two hooks, the higher one glowing brighter, with a ruler between them marking the height difference and a label 'height energy'."
   },
   {
    "term": "Movement energy",
    "meaning": "The energy a thing has because it is moving. Scientists call it kinetic energy. Faster things have more.",
    "example": "A bag swinging fast at the bottom has more movement energy than a bag that has almost stopped.",
-   "art": "A coin bag with long speed lines at the bottom of its swing."
+   "art": "A coin bag at the bottom of its swing with long speed lines trailing behind it, glowing, and a small one at the top of the swing with short lines, labelled 'movement energy'."
   },
   {
    "term": "Conservation of energy",
    "meaning": "The rule that energy is never made or destroyed. It only changes from one form to another.",
    "example": "As a bob falls, height energy turns into movement energy, and the total stays the same.",
-   "art": "A bar split in two, with the height part shrinking and the movement part growing."
+   "art": "A single bar split in two parts: the height part shrinking and the movement part growing as it passes from left to right, with the whole bar kept the same length, labelled 'total stays the same'."
   },
   {
    "term": "Damping",
    "meaning": "The slow loss of a swing's energy to the air and the pivot, so each swing is a little smaller than the last.",
    "example": "A swing in a park that nobody pushes swings lower and lower until it stops.",
-   "art": "A pendulum's path drawn as arcs that get smaller and smaller."
+   "art": "A pendulum's path drawn as a series of arcs that get smaller and smaller from left to right, with a stopped pendulum at the end, labelled 'damping'."
   },
   {
    "term": "Resonance",
    "meaning": "When pushes come at a thing's own beat, each push adds to the last and the swing grows big.",
    "example": "Pushing a friend on a swing each time they come back to you.",
-   "art": "A parent pushing a swing just as it reaches the top of its backward swing."
+   "art": "PERSON: A parent pushing a child's swing from behind just as it reaches the top of its backward swing, the swing seen from the side with arrows showing the push in the same direction as the motion."
   },
   {
    "term": "Natural beat",
    "meaning": "The beat a pendulum keeps by itself when left alone. For a pendulum it is set by its length and the Earth's pull.",
    "example": "A 25 centimetre pendulum has a natural beat of about one swing per second.",
-   "art": "A short pendulum and a long pendulum, each with its own beat marked as dots."
+   "art": "A short pendulum and a long pendulum side by side, each with its own beat marked as a row of dots beneath it, the short one with many dots and the long one with few."
   },
   {
    "term": "Escapement",
    "meaning": "The part of a clock that lets the wheels move on by one tooth with each swing, and gives the pendulum a tiny push each time.",
    "example": "The anchor-shaped piece at the top of an old wall clock is an escapement.",
-   "art": "A toothed wheel with an anchor-shaped piece rocking above it."
+   "art": "A toothed wheel with an anchor-shaped piece rocking above it, the anchor tilted to one side, the pendulum rod hanging from it and a small arrow showing one tooth moving on."
   },
   {
    "term": "Centre of mass",
    "meaning": "The point where all of a thing's weight seems to pull. It is the point where the whole thing balances.",
    "example": "A ruler balanced on a pencil balances at its middle, its centre of mass.",
-   "art": "A ruler balanced on a pencil at its middle with a small dot at the balance point."
+   "art": "A ruler balanced on a pencil at its middle with a small bold dot at the balance point, labelled 'centre of mass', and a tiny arrow of weight pulling down at the dot."
   },
   {
    "term": "Timing error",
@@ -142,7 +142,8 @@
      "explanation": "Said the right quantity is momentum, which grows with speed alone. Later it was seen that both are real and useful, and they are different things."
     }
    ],
-   "art": "A coin bag held high with a label height energy, and the same bag near the floor with long speed lines labelled movement energy."
+   "art": "A coin bag held high with a label height energy, and the same bag near the floor with long speed lines labelled movement energy.",
+   "tier": "req"
   },
   {
    "concept": "The swap: how a swing trades height for speed",
@@ -166,7 +167,8 @@
      "explanation": "In 1847 stated that energy is never lost, only changed from one form to another. Height energy and motion energy are two forms."
     }
    ],
-   "art": "A pendulum drawn at five points of a swing, with a bar chart beside each showing height energy falling and movement energy rising, then the reverse."
+   "art": "A pendulum drawn at five points of a swing, with a bar chart beside each showing height energy falling and movement energy rising, then the reverse.",
+   "tier": "req"
   },
   {
    "concept": "The peg: the path can change but the height stays",
@@ -189,7 +191,8 @@
      "explanation": "Rely on the same fact. A car rolling down one hill can climb the next hill only up to the height it started at, less what friction takes."
     }
    ],
-   "art": "A pendulum released from the left with a peg halfway down the thread, and a dotted horizontal line showing the bob reaching the same height on the right."
+   "art": "A pendulum released from the left with a peg halfway down the thread, and a dotted horizontal line showing the bob reaching the same height on the right.",
+   "tier": "rec"
   },
   {
    "concept": "How long a swing takes: the rule for the period",
@@ -212,7 +215,8 @@
      "explanation": "In 1672 he took a clock from Paris to Cayenne near the equator and found that it ran slow. Gravity is a little weaker there, so the pendulum took longer."
     }
    ],
-   "art": "A table showing lengths of 25 centimetres, 100 centimetres and 400 centimetres next to periods of 1, 2 and 4 seconds, with a pendulum drawn beside each."
+   "art": "A table showing lengths of 25 centimetres, 100 centimetres and 400 centimetres next to periods of 1, 2 and 4 seconds, with a pendulum drawn beside each.",
+   "tier": "req"
   },
   {
    "concept": "The Earth's pull sets the beat",
@@ -235,7 +239,8 @@
      "explanation": "Took a pendulum clock to Cayenne near the equator and found it ran slow. Gravity is a little weaker there, because the Earth bulges at the equator."
     }
    ],
-   "art": "Two identical pendulums, one on Earth swinging in 2 seconds and one on the Moon swinging in 5 seconds, with the Moon one drawn with a lighter pull arrow."
+   "art": "Two identical pendulums, one on Earth swinging in 2 seconds and one on the Moon swinging in 5 seconds, with the Moon one drawn with a lighter pull arrow.",
+   "tier": "rec"
   },
   {
    "concept": "Why a swing dies down but keeps its beat",
@@ -258,7 +263,8 @@
      "explanation": "Found that this is only close to true for small swings. The beat stays the same as the swing dies down only when it is small."
     }
    ],
-   "art": "A pendulum with smaller and smaller arcs drawn behind it, and an escapement above giving a small push at the bottom of each swing."
+   "art": "A pendulum with smaller and smaller arcs drawn behind it, and an escapement above giving a small push at the bottom of each swing.",
+   "tier": "rec"
   },
   {
    "concept": "Pumping a swing: adding energy with your body",
@@ -281,7 +287,8 @@
      "explanation": "Swing a huge incense burner, the botafumeiro, by pulling the rope at the right moments. It travels in a wide arc, high in the church, by this same trick."
     }
    ],
-   "art": "Three pictures of a child on a swing: crouching at the highest point, standing at the lowest point, and crouching again at the other end."
+   "art": "Three pictures of a child on a swing: crouching at the highest point, standing at the lowest point, and crouching again at the other end.",
+   "tier": "rec"
   },
   {
    "concept": "Resonance in bigger things: pushes that add up",
@@ -304,7 +311,8 @@
      "explanation": "Said the bridge fell because of a twisting flutter, where the bridge's own motion draws energy from the wind. Resonance is real but is not the whole story."
     }
    ],
-   "art": "A footbridge with many people walking, swaying sideways in a curve, with a small arrow showing the sway growing."
+   "art": "A footbridge with many people walking, swaying sideways in a curve, with a small arrow showing the sway growing.",
+   "tier": "rec"
   },
   {
    "concept": "Stiff pendulums: when the whole thing swings",
@@ -327,7 +335,8 @@
      "explanation": "In 1817 used a stiff pendulum with two pivots to measure gravity very exactly. The shape of the pendulum was part of the result."
     }
    ],
-   "art": "A ruler hung from a pencil by a hole at its end, next to a coin pendulum two thirds as long, both labelled with the same swing time."
+   "art": "A ruler hung from a pencil by a hole at its end, next to a coin pendulum two thirds as long, both labelled with the same swing time.",
+   "tier": "rec"
   },
   {
    "concept": "Timing many swings gives a better answer",
@@ -350,7 +359,8 @@
      "explanation": "Say that errors of timing go up and down, so many measures averaged give a better answer than any one. Timing many swings spreads the error of start and stop."
     }
    ],
-   "art": "Two stopwatch faces, one showing a short time with a big red uncertainty bar and one showing a long time with a tiny red bar."
+   "art": "Two stopwatch faces, one showing a short time with a big red uncertainty bar and one showing a long time with a tiny red bar.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -500,12 +510,12 @@
    "Where did the extra energy come from when Vikram pumped the swing?"
   ],
   "art": [
-   "A big mango tree in an Udupi yard with a plank swing on two ropes and a long chalk mark on the wall behind it.",
+   "A big mango tree in an Udupi yard with a plank swing hanging on two ropes from a branch and a long chalk mark on the whitewashed wall behind it, a verandah to one side, no people.",
    "A girl with a piece of chalk drawing a line on a whitewashed wall at the height of a plank swing, while a taller boy watches with his arms crossed.",
    "A boy swooping at the bottom of a swing with his hair streaming back, a chalk line on the wall just above his head.",
    "An elderly woman in a cotton sari leaning back on a plank swing, shelled peas in a steel bowl on the verandah behind her.",
    "A boy standing up on a swing at its lowest point with a delighted face, the swing rising past a chalk line.",
-   "A small brass bell on a string hanging from a mango branch, swinging gently in the evening breeze."
+   "A small brass bell on a string hanging from a mango branch, swinging gently in the evening breeze with a faint arc drawn behind it, mango leaves around, and the warm orange sky of evening."
   ]
  },
  "games": [
@@ -946,7 +956,8 @@
      "art": "The pencil moved lower, with only a short part of thread below it and the bag still reaching the top line.",
      "caption": "5. Move the peg lower and test one more time."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Peg Test: does a bob rise to the same height?\": strong sewing thread or thin string, 30 centimetre ruler, 3 heavy books, small plastic bag with 5 coins of one kind in it, plain wall, smooth, second ruler or a measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1128,7 +1139,8 @@
      "art": "A bar chart with three bars for 5, 10 and 20 centimetres, each bar taller than the one before.",
      "caption": "5. Draw a bar chart of the mean slide for each height."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Height and Hit: how far does a box slide?\": strong thread, small plastic bag with 5 coins of one kind in it, small light box with a flat bottom, smooth floor, second ruler, sticky tape and a marker, pencil and the results table on paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1319,7 +1331,8 @@
      "art": "A calculator showing 10.2 divided by 10 equals 1.02 beside a small bar for the answer.",
      "caption": "4. Divide each time by the number of swings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Swings Should You Time?\": strong sewing thread, 30 centimetre ruler held down on a table edge by 3 heavy books, small plastic bag with 5 coins of one kind in it, phone stopwatch or a clock with a seconds hand, second ruler or measuring tape, pencil and the results table on paper, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1415,7 +1428,8 @@
      "art": "The marble rolling down one side of the bowl and up the other, with a dotted line at the height of the tape.",
      "caption": "2. Let go. See how high the marble climbs on the other side."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Marble in a Bowl: how high does it climb?\": large round steel bowl, marble, ruler, small piece of tape or a sticky note, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1501,7 +1515,8 @@
      "art": "The bag at the end of its swing with the thread let out again and a small arrow pointing down.",
      "caption": "3. Let the thread out when the bag reaches the end."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pump the Pendulum: add energy with the thread\": strong sewing thread, drinking straw or the empty barrel of a used-up ball pen, small plastic bag with 5 coins in it, ruler or paper with marks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1603,7 +1618,8 @@
      "art": "A coin pendulum on a 20 centimetre thread beside the swinging ruler, both with the same time on a stopwatch.",
      "caption": "2. Find the thread length that swings in step with the ruler."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ruler Pendulum: a stiff swinger\": 30 centimetre ruler, pencil, 3 heavy books, coin pendulum on a thread, phone stopwatch, sticky tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1704,7 +1720,8 @@
      "art": "The bag pulled aside in the water, with small curls of water behind it.",
      "caption": "2. Pull the bag aside, let go and count the swings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Swing in Water: a pendulum with much more drag\": bucket or deep tub, water, ruler on a table edge, strong thread long enough that the bag hangs in the middle of the water, small plastic bag with 10 coins in it, old towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1848,7 +1865,8 @@
      "art": "A calculator showing 60.2 divided by 30, then the result multiplied by itself, then 39.5 divided by that.",
      "caption": "3. Work out the pull of the Earth, called g, with your times."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weigh the Pull of the Earth: find gravity with a pendulum\": strong thread, small plastic bag with 5 coins in it, metre ruler or a measuring tape, sticky tape, door frame, phone stopwatch, calculator and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1947,7 +1965,8 @@
      "art": "A drawing of the pendulum with the long side labelled slow half and the short side labelled quick half.",
      "caption": "3. Draw the design and label the two halves of the swing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three-Quarter Pendulum: where must the peg go?\": coin pendulum on a ruler, pencil and sticky tape, wall or cupboard side behind the swing, ruler or measuring tape, phone stopwatch, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [
@@ -3200,7 +3219,7 @@
    "The energy of a stopped swing became warmth. Where does warmth go, and can it ever come back as a swing?",
    "Feynman said energy is a number that stays the same. Is that a thing in the world, or only a way we count?"
   ],
-  "art": "A bag of coins at the left end of a swing, at the bottom and at the right end, each shown with two glowing bars of height and speed that trade places."
+  "art": "A bag of coins on a string drawn at the left end of a swing, at the bottom and at the right end, each with two glowing bars labelled 'height' and 'speed' trading places, the height bar tall at both ends and the speed bar tall at the bottom."
  },
  "playtest": "Every experiment, activity, game, challenge and project was walked through as if at home, with the materials listed. The pendulum hangs from a ruler held down by books on a table edge, so it works in a flat. The Peg Test uses a wall or cupboard behind the swing as a height scale (a cereal box is too short), and the bag should reach about a finger-width below the starting line each time. Height and Hit needs a smooth floor and a thread long enough for the bag to clear the floor, usually 65 to 70 centimetres on a normal table. Doubling the height should roughly double the slide, but results are untidy, so the steps say to take the mean of three. The timing test needs about 30 minutes and works best with two people. The pumping activity is fussy and is marked as a try. The 1 metre pendulum for the pull of the Earth should typically give a value within about 5 percent of 9.8. Facts to check before printing: the Richer clock loss in Cayenne, the opening dates of the Millennium Bridge and the 1851 Foucault demonstration. The spine fits about 95 minutes.",
  "how_we_found_out": {

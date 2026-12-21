@@ -1,0 +1,34 @@
+{
+ "unit": "sci.animal-behaviour.animal-communication.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.other_view",
+   "value": {
+    "who": "Linguists who hold that grammar is uniquely human",
+    "view": "They see animal combinations as interesting. For them, language needs endless sentences inside sentences, and no other animal has been shown to do that."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why did the scientist toss a coin before every playback?",
+    "a": "So that luck, not hope, picked the order."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Why did the linguist love the Japanese bird study?",
+    "a": "Order mattered, and so did the rules."
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Name one feature of language that marmosets seem to share with people."
+  }
+ ]
+}

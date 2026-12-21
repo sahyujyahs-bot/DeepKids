@@ -1,0 +1,4856 @@
+{
+ "id": "hardware",
+ "name": "Hardware and circuits",
+ "for": [
+  "Building Hardware"
+ ],
+ "match": [
+  "hardware",
+  "circuit",
+  "electronics",
+  "electronic",
+  "battery",
+  "arduino",
+  "robot",
+  "motor",
+  "electric",
+  "wire",
+  "wiring",
+  "bulb",
+  "led light",
+  "gadget",
+  "switch",
+  "magnet",
+  "soldering"
+ ],
+ "about": "Twelve sittings that take a child who loves making and mending electrical things through everything inside them: the loop and the flow, switches, series and parallel, volts, why a bulb gets hot, magnets, motors, static, the body's own signals, binary and chips, and the people and villages behind the light. Everything is done with ordinary cells of 1.5 volts, foil, wire and a bulb, never with wall sockets, chargers or phone batteries, and the last session is a quiz board the child builds for the family.",
+ "sessions": [
+  {
+   "id": "flow",
+   "n": 1,
+   "title": "What makes a bulb light?",
+   "question": "When I press the torch button the bulb lights at once. What is going round, and why does it need a loop?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Find a torch at home and press the button. The light comes at the same moment, with no wait at all. Look at the torch: where could anything be coming from? There is no cable going out of it. Count the parts you can see or feel: the bulb, the button, the case, the cells inside. Today you find out how these parts work together.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 28H86V52H8Z"
+       ],
+       [
+        "fill",
+        "M20 33H42V47H20Z"
+       ],
+       [
+        "fill",
+        "M44 33H66V47H44Z"
+       ],
+       [
+        "cut",
+        "M70 33L72 36L68 39L72 42L68 45L72 48"
+       ],
+       [
+        "paper",
+        "M87 40A8 8 0 1 0 103 40A8 8 0 1 0 87 40Z"
+       ],
+       [
+        "cut",
+        "M91 36L99 44M99 36L91 44"
+       ],
+       [
+        "red",
+        "M12 22L28 22L28 28"
+       ],
+       [
+        "dark",
+        "M10 16H22V21H10Z"
+       ]
+      ],
+      "text": [
+       [
+        31,
+        70,
+        "cells"
+       ],
+       [
+        60,
+        20,
+        "switch"
+       ],
+       [
+        73,
+        62,
+        "spring"
+       ],
+       [
+        96,
+        64,
+        "bulb"
+       ],
+       [
+        96,
+        22,
+        "light"
+       ]
+      ],
+      "caption": "A torch cut open. Two cells sit end to end inside a tube. A spring at one end and a switch near the other. The bulb is at the front."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Open a torch, then make a lamp from foil",
+     "need": "An old torch that uses ordinary AA or D cells (not a phone or lithium battery). One 1.5 volt bulb, the small screw kind sold for science kits, a few rupees at any electrical shop. One ordinary 1.5 volt cell. Kitchen foil, a little tape, a pencil and paper.",
+     "steps": [
+      {
+       "t": "Ask a grown-up to unscrew the head of the torch and slide the cells out for you. Look at the metal bits: a spring, a strip along the case, the little metal tip on the bulb. Which of them touch the cell?"
+      },
+      {
+       "t": "On paper, draw the torch and draw a line with your finger from the cell, through each metal part, to the bulb and back to the other end of the cell. Did your line come back to where it started? Put the torch back together."
+      },
+      {
+       "t": "Now the foil lamp. Cut two foil strips as long as your hand and as wide as your thumb. Fold each strip twice lengthwise so it is thin and a bit stiff.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M30 40H80V54H30Z"
+         ],
+         [
+          "fill",
+          "M36 43H74V51H36Z"
+         ],
+         [
+          "paper",
+          "M88 28A7 7 0 1 0 102 28A7 7 0 1 0 88 28Z"
+         ],
+         [
+          "cut",
+          "M91 24L99 32M99 24L91 32"
+         ],
+         [
+          "cut",
+          "M30 47L22 47L22 70L95 70L95 35"
+         ],
+         [
+          "cut",
+          "M80 47L88 47L88 24"
+         ]
+        ],
+        "text": [
+         [
+          55,
+          36,
+          "one cell"
+         ],
+         [
+          95,
+          14,
+          "bulb"
+         ],
+         [
+          55,
+          77,
+          "foil strip"
+         ]
+        ],
+        "caption": "A cell lying on the table. One foil strip runs from the cell's flat end under the bulb's tip. A second strip runs from the cell's other end to the bulb's side."
+       }
+      },
+      {
+       "t": "Lay the 1.5 volt cell on the table. Put the bulb's metal tip on one flat end of the cell, and hold it there with one finger. Press one end of a foil strip on the other end of the cell, and the other end of that strip on the metal side of the bulb. The bulb should glow."
+      },
+      {
+       "t": "Lift the foil off the cell for a moment, then put it back. Then try the bulb tip on the other end of the cell. Does it matter which end?"
+      }
+     ],
+     "record": [
+      {
+       "k": "lit1",
+       "label": "Did the bulb glow with your foil lamp (yes or no)?",
+       "unit": ""
+      },
+      {
+       "k": "lifted",
+       "label": "What happened when you lifted the foil off the cell?",
+       "unit": ""
+      },
+      {
+       "k": "whichEnd",
+       "label": "Did it matter which end of the cell the bulb tip touched (yes or no)?",
+       "unit": ""
+      }
+     ],
+     "safety": "Use only an ordinary 1.5 volt cell. Never use anything that plugs into a wall socket, a phone charger, a power bank or a phone battery. Never join the two ends of a cell with only a wire or foil and no bulb: the foil gets warm and the cell is wasted."
+    },
+    {
+     "type": "predict",
+     "q": "You lift the foil off the cell for a moment, while the bulb is lit. What happens to the light?",
+     "options": [
+      "It stays on for a moment, because some light is stored in the bulb",
+      "It goes out at once",
+      "It gets brighter, because the bulb is free"
+     ],
+     "answer": 1,
+     "why": "It goes out at once. Whatever makes the bulb glow has to go all the way round a closed loop, from one end of the cell, through the bulb, and back to the other end. One break anywhere and it stops. If you guessed that light was stored in the bulb, you were thinking about a candle or a glow stick; a bulb has no store. It only glows while something is passing through."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M20 18L54 18"
+       ],
+       [
+        "cut",
+        "M66 18L100 18"
+       ],
+       [
+        "paper",
+        "M54 18A6 6 0 1 0 66 18A6 6 0 1 0 54 18Z"
+       ],
+       [
+        "cut",
+        "M56.5 14.5L63.5 21.5M63.5 14.5L56.5 21.5"
+       ],
+       [
+        "cut",
+        "M100 18L100 62"
+       ],
+       [
+        "cut",
+        "M100 62L20 62"
+       ],
+       [
+        "cut",
+        "M20 62L20 43"
+       ],
+       [
+        "cut",
+        "M20 37L20 18"
+       ],
+       [
+        "dark",
+        "M13 35.5H27V36.9H13Z"
+       ],
+       [
+        "dark",
+        "M16.5 42H23.5V44.6H16.5Z"
+       ],
+       [
+        "fill",
+        "M18.2 18A1.8 1.8 0 1 0 21.8 18A1.8 1.8 0 1 0 18.2 18Z"
+       ],
+       [
+        "fill",
+        "M98.2 18A1.8 1.8 0 1 0 101.8 18A1.8 1.8 0 1 0 98.2 18Z"
+       ],
+       [
+        "fill",
+        "M98.2 62A1.8 1.8 0 1 0 101.8 62A1.8 1.8 0 1 0 98.2 62Z"
+       ],
+       [
+        "fill",
+        "M18.2 62A1.8 1.8 0 1 0 21.8 62A1.8 1.8 0 1 0 18.2 62Z"
+       ]
+      ],
+      "text": [
+       [
+        7,
+        38.0,
+        "+"
+       ],
+       [
+        7,
+        47.0,
+        "-"
+       ],
+       [
+        60,
+        12,
+        "bulb"
+       ],
+       [
+        60,
+        74,
+        "wire"
+       ]
+      ],
+      "caption": "A loop of wire with a cell and a bulb. Small blue dots travel all the way round the loop together, through the cell and the bulb.",
+      "moves": [
+       {
+        "item": 10,
+        "path": "M20 18L100 18L100 62L20 62L20 18",
+        "dur": 6,
+        "loop": true
+       },
+       {
+        "item": 11,
+        "path": "M100 18L100 62L20 62L20 18L100 18",
+        "dur": 6,
+        "loop": true
+       },
+       {
+        "item": 12,
+        "path": "M100 62L20 62L20 18L100 18L100 62",
+        "dur": 6,
+        "loop": true
+       },
+       {
+        "item": 13,
+        "path": "M20 62L20 18L100 18L100 62L20 62",
+        "dur": 6,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the blue dots. They are a picture of the charges that are already inside the metal. Follow one dot all the way round, then look for a place where the loop could be broken.",
+     "see": "The dots all move together, like beads on a ring. The cell does not send out a stream that is used up. It keeps a push going round the loop, and the bulb is a place where the push does its work. A gap anywhere stops all the dots at the same moment, which is why the bulb goes out at once."
+    },
+    {
+     "type": "know",
+     "title": "A loop, and a push that goes round it",
+     "text": "A wire is a thread of metal. In every metal there are tiny pieces called electrons that are free to wander between the atoms. They are already there, in the foil and in the wire, before you touch anything. The cell does not put them there. The cell gives them a steady push all the way round the loop.\n\nWhen the loop is closed the electrons everywhere in it start moving together, the way a long chain of beads moves together when you pull one end. That is why the light comes at the same moment as the button. The movement of the electrons themselves is quite slow in most wires, far slower than you can see. What travels fast is the push.\n\nA flow of electric charge is called an electric current. Where the current passes through the thin coil of wire inside the bulb, that wire gets so hot it glows. The cell is where the energy comes from, stored in chemicals inside it. The bulb turns that energy into light and warmth. When the chemicals have changed, the cell is flat.\n\nOne odd thing about the drawings in books: they show the current going from the plus end of the cell, round, to the minus end. That was an agreement made before anyone knew about electrons. The electrons actually go the other way round, from minus to plus. Books keep the old agreement, and the sums still come out right.",
+     "unit": "sci.electricity.simple-circuits",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 30H110V50H10Z"
+       ],
+       [
+        "fill",
+        "M21 40A3 3 0 1 0 27 40A3 3 0 1 0 21 40Z"
+       ],
+       [
+        "fill",
+        "M41 40A3 3 0 1 0 47 40A3 3 0 1 0 41 40Z"
+       ],
+       [
+        "fill",
+        "M61 40A3 3 0 1 0 67 40A3 3 0 1 0 61 40Z"
+       ],
+       [
+        "fill",
+        "M81 40A3 3 0 1 0 87 40A3 3 0 1 0 81 40Z"
+       ],
+       [
+        "fill",
+        "M101 40A3 3 0 1 0 107 40A3 3 0 1 0 101 40Z"
+       ],
+       [
+        "cut",
+        "M14 62L100 62M97.7 63.2L100 62L97.7 60.8"
+       ],
+       [
+        "red",
+        "M100 18L14 18M16.3 16.8L14 18L16.3 19.2"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "electrons go this way"
+       ],
+       [
+        60,
+        74,
+        "the books' arrow goes this way"
+       ]
+      ],
+      "caption": "A piece of wire with five blue dots for electrons inside it. A red arrow above shows the electrons going one way. A black arrow below shows the direction used in books, the opposite way."
+     }
+    },
+    {
+     "type": "people",
+     "who": "J. J. Thomson, with many others before him",
+     "when": "1856 to 1940, found the electron in 1897",
+     "where": "Cambridge, England",
+     "text": "Before 1897 nobody knew what a flow of electricity was made of. Thomson was studying the glowing beams inside empty glass tubes and showed that the beams were made of very small pieces, each far lighter than any atom, all alike whatever the metal. He called them corpuscles. The name we use, electron, had been suggested a few years earlier by George Johnstone Stoney for a different idea, the unit of electric charge. Thomson's discovery showed that the pieces of the atom can be pulled apart, which was a surprise.",
+     "credit": "Other people had worked on the same glowing beams for decades, among them Julius Plucker, Wilhelm Hittorf, William Crookes and Jean Perrin, who showed in 1895 that the beams carry negative charge. Thomson's work stands on theirs. Many of the glass tubes were blown by skilled glassmakers whose names we rarely hear."
+    },
+    {
+     "type": "open",
+     "q": "Why does an electron have exactly the opposite charge to a proton, to a very high accuracy?",
+     "views": [
+      {
+       "who": "The Standard Model of particle physics",
+       "view": "It describes how charges behave in every test so far, but it does not explain why the two numbers match so precisely. They are put in as measured."
+      },
+      {
+       "who": "Grand unified theories (for example the Georgi-Glashow model, 1974)",
+       "view": "They try to explain it by joining the forces into one, which would fix the ratio of the charges. No experiment has yet shown that these theories are true."
+      },
+      {
+       "who": "Experimenters who measure atoms very carefully",
+       "view": "The neutral atom shows that any difference must be extremely tiny. They keep checking for one, and so far none has been found."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your torch (or your foil lamp) as a loop. Label the cell, the bulb and where it touches. Put an arrow on the loop for the way the books say the current goes, and a second arrow for the way the electrons really go.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "switch",
+   "n": 2,
+   "title": "Open, closed, and what lets it through",
+   "question": "A light switch is only a gap I can open and close. What makes some things let the flow through and others stop it?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you saw that the loop has to be whole. A wall switch, a torch button and a doorbell push all do one job: they open or close a gap in a loop. Look around the room. How many switches can you find, including ones on toys, fans and the fridge door? Notice that a switch is made from two kinds of material: one that carries the flow and one that does not.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M20 18L54 18"
+       ],
+       [
+        "cut",
+        "M66 18L100 18"
+       ],
+       [
+        "paper",
+        "M54 18A6 6 0 1 0 66 18A6 6 0 1 0 54 18Z"
+       ],
+       [
+        "cut",
+        "M56.5 14.5L63.5 21.5M63.5 14.5L56.5 21.5"
+       ],
+       [
+        "cut",
+        "M100 18L100 62"
+       ],
+       [
+        "cut",
+        "M100 62L64 62"
+       ],
+       [
+        "cut",
+        "M52 62L20 62"
+       ],
+       [
+        "dark",
+        "M50.5 62A1.5 1.5 0 1 0 53.5 62A1.5 1.5 0 1 0 50.5 62Z"
+       ],
+       [
+        "dark",
+        "M62.5 62A1.5 1.5 0 1 0 65.5 62A1.5 1.5 0 1 0 62.5 62Z"
+       ],
+       [
+        "cut",
+        "M52 62L63 55"
+       ],
+       [
+        "cut",
+        "M20 62L20 43"
+       ],
+       [
+        "cut",
+        "M20 37L20 18"
+       ],
+       [
+        "dark",
+        "M13 35.5H27V36.9H13Z"
+       ],
+       [
+        "dark",
+        "M16.5 42H23.5V44.6H16.5Z"
+       ]
+      ],
+      "text": [
+       [
+        7,
+        38.0,
+        "+"
+       ],
+       [
+        7,
+        47.0,
+        "-"
+       ],
+       [
+        58,
+        52,
+        "switch open"
+       ],
+       [
+        60,
+        12,
+        "bulb"
+       ]
+      ],
+      "caption": "A loop with a cell, a bulb and a switch on the bottom wire. The switch is open: its lever is lifted away from the far end, so there is a gap and the bulb is dark."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build a tester and a switch, then test a dozen things",
+     "need": "Your cell, bulb and foil from last time. A strip of thin card, a paper clip, two drawing pins or paper clips to hold foil, tape. Twelve things to test: a coin, a spoon, a key, a rubber, a plastic comb, a pencil, a piece of glass or a glass bangle, a leaf, a cotton cloth, a wooden stick, a steel utensil and a piece of paper.",
+     "steps": [
+      {
+       "t": "Make the tester from last time, but leave one gap in the loop. The two foil ends on either side of the gap should be about two fingers apart, and each should be firmly held on a flat piece of card with tape.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M100 62L74 62"
+         ],
+         [
+          "cut",
+          "M46 62L20 62"
+         ],
+         [
+          "dark",
+          "M72.2 62A1.8 1.8 0 1 0 75.8 62A1.8 1.8 0 1 0 72.2 62Z"
+         ],
+         [
+          "dark",
+          "M44.2 62A1.8 1.8 0 1 0 47.8 62A1.8 1.8 0 1 0 44.2 62Z"
+         ],
+         [
+          "paper",
+          "M53 55H67V62H53Z"
+         ],
+         [
+          "cut",
+          "M20 18L54 18"
+         ],
+         [
+          "cut",
+          "M66 18L100 18"
+         ],
+         [
+          "paper",
+          "M54 18A6 6 0 1 0 66 18A6 6 0 1 0 54 18Z"
+         ],
+         [
+          "cut",
+          "M56.5 14.5L63.5 21.5M63.5 14.5L56.5 21.5"
+         ],
+         [
+          "cut",
+          "M100 18L100 62"
+         ],
+         [
+          "cut",
+          "M20 62L20 43"
+         ],
+         [
+          "cut",
+          "M20 37L20 18"
+         ],
+         [
+          "dark",
+          "M13 35.5H27V36.9H13Z"
+         ],
+         [
+          "dark",
+          "M16.5 42H23.5V44.6H16.5Z"
+         ]
+        ],
+        "text": [
+         [
+          7,
+          38.0,
+          "+"
+         ],
+         [
+          7,
+          47.0,
+          "-"
+         ],
+         [
+          60,
+          76,
+          "put the thing here"
+         ],
+         [
+          60,
+          12,
+          "bulb"
+         ]
+        ],
+        "caption": "A tester loop: a cell, a bulb and a gap in the bottom wire with two bare ends. A small block sits in the gap between the two ends. If the block lets the current through, the bulb glows."
+       }
+      },
+      {
+       "t": "Check the tester first. Touch the two foil ends together with a bit of foil. The bulb should glow. If it does not, fix the tester before you go on."
+      },
+      {
+       "t": "Make a switch. Tape one foil end to the card and fold a paper clip so one leg is pinned under that foil end and the other leg can swing to touch the second foil end. Swing it open and closed. Now your tester has a switch."
+      },
+      {
+       "t": "Take away the switch's paper clip and test the dozen things. Lay each one across the gap so that it touches both foil ends and press gently. Write down which glowed, and which did not."
+      },
+      {
+       "t": "For the pencil, make sure the grey part, not the painted wood, touches the foil. For the spoon or utensil, press bare metal, not a painted handle."
+      }
+     ],
+     "record": [
+      {
+       "k": "conducted",
+       "label": "How many of the twelve made the bulb glow?",
+       "unit": "things"
+      },
+      {
+       "k": "surprise",
+       "label": "Which one surprised you?",
+       "unit": ""
+      },
+      {
+       "k": "pencilGlow",
+       "label": "Did the pencil's grey part make the bulb glow (yes or no)?",
+       "unit": ""
+      }
+     ],
+     "safety": "Test only the things on your list, with only your cell. Never try to test anything plugged into a wall socket, or any socket, plug or mains wire. Keep the foil ends away from your mouth."
+    },
+    {
+     "type": "predict",
+     "q": "The middle of a pencil is called 'lead'. If you lay it across the gap, will the bulb glow?",
+     "options": [
+      "No, because it is a stick of wood and paint",
+      "No, because lead is soft and heavy",
+      "Yes, for a different reason: the 'lead' is not lead at all"
+     ],
+     "answer": 2,
+     "why": "Yes. A pencil's middle is graphite, a form of carbon, mixed with clay. Graphite lets a flow through, unlike wood. The word 'lead' stayed from long ago, when people used a soft grey metal to draw lines. Nothing in a modern pencil is lead. If you guessed no, you used the name to guess, which is a very natural mistake."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "💡",
+      "total": 12,
+      "pick": "Tap one bulb for each thing in your test that made the bulb glow"
+     },
+     "do": "Tap one bulb for every thing that made your bulb glow. Count them as you go, then look at how many were left over.",
+     "see": "Your tally of the ones that carried the flow is likely to be about a third of the list or a little more. Almost all of them are metals. The rest, such as the pencil's graphite, are special. Everything left over is an insulator, which blocks the flow. The total of the two groups is always twelve.",
+     "wish": "A circuit board the child fills: they drag a coin, a spoon, wood, a pencil and so on into a gap in a loop, and a bulb glows or stays dark. A switch they can click open and closed. Water and salt water as extra things to try."
+    },
+    {
+     "type": "know",
+     "title": "Conductors, insulators and the switch",
+     "text": "A material that lets electric current pass easily is called a conductor. All metals are conductors, because each has electrons that can move freely. Graphite is a conductor too, which is why a pencil can carry a flow. So are salty water and the water in our bodies, because the salt in them is split into tiny charged pieces that can drift.\n\nA material that blocks the flow is called an insulator. Plastic, rubber, dry wood, glass, dry cloth and paper are insulators. That is why electrical wires are metal inside and plastic outside: the metal carries the flow and the plastic keeps it where it should be.\n\nA switch is a conductor you can move into and out of the loop. When it touches both ends, the loop is closed and the bulb glows. When it is lifted, the loop is open and the bulb is dark.\n\nHere is what we know so far. There is no sharp line between conductors and insulators. Some materials, such as the silicon in a chip, are in between, and we can change how well they carry a flow. That is the secret of the computer, and we will come back to it in session 10.",
+     "unit": "sci.electricity.conductors-and-insulators",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H56V70H10Z"
+       ],
+       [
+        "paper",
+        "M64 10H110V70H64Z"
+       ],
+       [
+        "fill",
+        "M20 24A2 2 0 1 0 24 24A2 2 0 1 0 20 24Z"
+       ],
+       [
+        "fill",
+        "M34 40A2 2 0 1 0 38 40A2 2 0 1 0 34 40Z"
+       ],
+       [
+        "fill",
+        "M22 56A2 2 0 1 0 26 56A2 2 0 1 0 22 56Z"
+       ],
+       [
+        "fill",
+        "M44 28A2 2 0 1 0 48 28A2 2 0 1 0 44 28Z"
+       ],
+       [
+        "fill",
+        "M42 54A2 2 0 1 0 46 54A2 2 0 1 0 42 54Z"
+       ],
+       [
+        "dark",
+        "M74 24A2 2 0 1 0 78 24A2 2 0 1 0 74 24Z"
+       ],
+       [
+        "dark",
+        "M94 40A2 2 0 1 0 98 40A2 2 0 1 0 94 40Z"
+       ],
+       [
+        "dark",
+        "M78 56A2 2 0 1 0 82 56A2 2 0 1 0 78 56Z"
+       ]
+      ],
+      "text": [
+       [
+        33,
+        6,
+        "conductor"
+       ],
+       [
+        87,
+        6,
+        "insulator"
+       ],
+       [
+        33,
+        76,
+        "free to move"
+       ],
+       [
+        87,
+        76,
+        "held in place"
+       ]
+      ],
+      "caption": "Two boxes. In the conductor, blue dots for electrons are spread through the box and free to move. In the insulator, the dark dots are held where they are."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Sorting, and what 'about a third' means",
+     "text": "Sorting things into two groups, such as carries or blocks, is one of the oldest tools in maths and in science. The two groups together must add up to everything on the list, so each thing is in one group only. You can also say how big a group is as a fraction of the whole.",
+     "worked": [
+      {
+       "t": "Kavya tested 12 things. Five carried the flow. The others did not.",
+       "eq": "12 - 5 = 7 blocked"
+      },
+      {
+       "t": "The fraction that carried the flow is 5 out of 12.",
+       "eq": "5 / 12"
+      },
+      {
+       "t": "To compare with a third of the list, divide 12 into three equal parts.",
+       "eq": "12 / 3 = 4"
+      },
+      {
+       "t": "Five is more than four, so a bit more than a third carried the flow."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {conducted} things that carried the flow out of 12. How many blocked it?",
+       "a": "12 minus your number. The two groups add up to 12.",
+       "hint": "Take your number away from 12."
+      },
+      {
+       "q": "Is your 'carried' group more or less than half of the twelve?",
+       "a": "Half of 12 is 6. If you found more than 6 it is more than half; if fewer, it is less.",
+       "hint": "Half of twelve is six."
+      },
+      {
+       "q": "Suppose you test 30 things from a kitchen and 9 carry the flow. What fraction carries the flow, and what fraction blocks it?",
+       "a": "9 out of 30 carry it, which is the same as 3 out of 10. 21 out of 30 block it, which is 7 out of 10. The two fractions add to the whole.",
+       "hint": "9 / 30 can be made smaller by dividing both numbers by 3."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Stephen Gray",
+     "when": "about 1666 to 1736",
+     "where": "England",
+     "text": "Stephen Gray was a poor man who ended his life as a pensioner in the Charterhouse, a charity home in London, and he found something very important with the simplest tools. In 1729 he found that a glass tube rubbed to make it 'electric' could pass this electric power along a thread, and then along a very long thread hung on silk. He also found that some things carried the power and others, such as silk, did not. These were the first steps towards the ideas of conductor and insulator that you tested today.",
+     "credit": "He was overlooked for years by those with high standing in science. The Royal Society later gave him its first Copley Medal in 1731. His partner in many of these experiments, Granville Wheler, helped by lending houses and long rooms for the very long threads. The word 'conductor' for materials that carry electric power was used later, by John Desaguliers."
+    },
+    {
+     "type": "open",
+     "q": "Can there be a wire that carries current with no loss at all, at room temperature?",
+     "views": [
+      {
+       "who": "Physicists who study superconductors",
+       "view": "Some materials carry current with no loss, but until now only when they are very cold or under very great pressure. A wire working this way in everyday conditions would save huge amounts of energy."
+      },
+      {
+       "who": "Teams who tested claims of room-temperature superconductors",
+       "view": "Several claims, including a widely shared one in 2023, were checked by other laboratories and did not hold up. One much-discussed paper in a major journal in 2020 was later withdrawn."
+      },
+      {
+       "who": "Theorists",
+       "view": "Nobody has a full theory of how some of the hottest known superconductors work, so no one can yet say for certain whether a room-temperature one is possible."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table with two columns, 'carries' and 'blocks'. Write each of your twelve things in the right column. Underline the one that surprised you. Draw your paper-clip switch open and closed.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "series",
+   "n": 3,
+   "title": "One road or two? Series and parallel",
+   "question": "If I put two bulbs on one cell, are they dimmer, and what if one of them breaks?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Have you seen a string of small lights at Diwali or Karthigai Deepam where one bulb goes dead and the whole string goes dark? And have you seen the lights in a house, where one tubelight fails and the others carry on? Same kind of light, two very different ways of joining them. Today you find out why, and you can fix the string.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M20 18L38 18"
+       ],
+       [
+        "cut",
+        "M50 18L70 18"
+       ],
+       [
+        "cut",
+        "M82 18L100 18"
+       ],
+       [
+        "paper",
+        "M38 18A6 6 0 1 0 50 18A6 6 0 1 0 38 18Z"
+       ],
+       [
+        "cut",
+        "M40.5 14.5L47.5 21.5M47.5 14.5L40.5 21.5"
+       ],
+       [
+        "paper",
+        "M70 18A6 6 0 1 0 82 18A6 6 0 1 0 70 18Z"
+       ],
+       [
+        "cut",
+        "M72.5 14.5L79.5 21.5M79.5 14.5L72.5 21.5"
+       ],
+       [
+        "cut",
+        "M100 18L100 62"
+       ],
+       [
+        "cut",
+        "M100 62L20 62"
+       ],
+       [
+        "cut",
+        "M20 62L20 43"
+       ],
+       [
+        "cut",
+        "M20 37L20 18"
+       ],
+       [
+        "dark",
+        "M13 35.5H27V36.9H13Z"
+       ],
+       [
+        "dark",
+        "M16.5 42H23.5V44.6H16.5Z"
+       ]
+      ],
+      "text": [
+       [
+        7,
+        38.0,
+        "+"
+       ],
+       [
+        7,
+        47.0,
+        "-"
+       ],
+       [
+        60,
+        76,
+        "series: one road"
+       ]
+      ],
+      "caption": "Two bulbs and a cell in one loop, one after the other. There is only one road for the flow to take, and it goes through both bulbs."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two bulbs, two ways",
+     "need": "Your cell, foil strips and tape. Two 1.5 volt bulbs. A bulb holder for each bulb if you have them (they make this much easier). A dark corner or a cupboard to see faint light.",
+     "steps": [
+      {
+       "t": "Make the one-bulb lamp from session 1 again and look at how bright it is. Use words: dim, medium or bright. Take this as your starting point."
+      },
+      {
+       "t": "Now put two bulbs in one loop, one after the other (this is called series), as in the first picture. Look in a dark corner. How bright is each one? They may be so faint that you need to look hard, or they may not glow at all. That is your result.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M20 18L38 18"
+         ],
+         [
+          "cut",
+          "M50 18L70 18"
+         ],
+         [
+          "cut",
+          "M82 18L100 18"
+         ],
+         [
+          "paper",
+          "M38 18A6 6 0 1 0 50 18A6 6 0 1 0 38 18Z"
+         ],
+         [
+          "cut",
+          "M40.5 14.5L47.5 21.5M47.5 14.5L40.5 21.5"
+         ],
+         [
+          "paper",
+          "M70 18A6 6 0 1 0 82 18A6 6 0 1 0 70 18Z"
+         ],
+         [
+          "cut",
+          "M72.5 14.5L79.5 21.5M79.5 14.5L72.5 21.5"
+         ],
+         [
+          "cut",
+          "M100 18L100 62"
+         ],
+         [
+          "cut",
+          "M100 62L20 62"
+         ],
+         [
+          "cut",
+          "M20 62L20 43"
+         ],
+         [
+          "cut",
+          "M20 37L20 18"
+         ],
+         [
+          "dark",
+          "M13 35.5H27V36.9H13Z"
+         ],
+         [
+          "dark",
+          "M16.5 42H23.5V44.6H16.5Z"
+         ]
+        ],
+        "text": [
+         [
+          7,
+          38.0,
+          "+"
+         ],
+         [
+          7,
+          47.0,
+          "-"
+         ],
+         [
+          60,
+          76,
+          "series: one road"
+         ]
+        ],
+        "caption": "Two bulbs and a cell in one loop, one after the other. There is only one road for the flow to take, and it goes through both bulbs."
+       }
+      },
+      {
+       "t": "Unscrew one of the two bulbs, or lift its foil. What happens to the other one?"
+      },
+      {
+       "t": "Now join them the second way (parallel): each bulb gets its own foil from one end of the cell and its own foil back to the other end, so there are two roads. How bright is each bulb now?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M20 24L54 24"
+         ],
+         [
+          "cut",
+          "M66 24L100 24"
+         ],
+         [
+          "paper",
+          "M54 24A6 6 0 1 0 66 24A6 6 0 1 0 54 24Z"
+         ],
+         [
+          "cut",
+          "M56.5 20.5L63.5 27.5M63.5 20.5L56.5 27.5"
+         ],
+         [
+          "cut",
+          "M20 56L54 56"
+         ],
+         [
+          "cut",
+          "M66 56L100 56"
+         ],
+         [
+          "paper",
+          "M54 56A6 6 0 1 0 66 56A6 6 0 1 0 54 56Z"
+         ],
+         [
+          "cut",
+          "M56.5 52.5L63.5 59.5M63.5 52.5L56.5 59.5"
+         ],
+         [
+          "cut",
+          "M100 24L100 56"
+         ],
+         [
+          "cut",
+          "M20 24L20 36"
+         ],
+         [
+          "cut",
+          "M20 46L20 56"
+         ],
+         [
+          "dark",
+          "M13 36H27V37.4H13Z"
+         ],
+         [
+          "dark",
+          "M16.5 42H23.5V44.6H16.5Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          76,
+          "parallel: two roads"
+         ],
+         [
+          8,
+          44,
+          "+"
+         ]
+        ],
+        "caption": "Two bulbs, each on its own road between the same two ends of the cell. The flow can go through either bulb. If one road is cut, the other still works."
+       }
+      },
+      {
+       "t": "Unscrew one bulb again. What happens to the other?"
+      }
+     ],
+     "record": [
+      {
+       "k": "oneBulb",
+       "label": "One bulb alone: dim, medium or bright?",
+       "unit": ""
+      },
+      {
+       "k": "seriesBright",
+       "label": "Two bulbs in series: how bright is each?",
+       "unit": ""
+      },
+      {
+       "k": "seriesUnscrew",
+       "label": "In series, what happened when you took one bulb out?",
+       "unit": ""
+      },
+      {
+       "k": "parBright",
+       "label": "Two bulbs in parallel: how bright is each?",
+       "unit": ""
+      },
+      {
+       "k": "parUnscrew",
+       "label": "In parallel, what happened when you took one bulb out?",
+       "unit": ""
+      }
+     ],
+     "safety": "Only the one ordinary 1.5 volt cell. In the parallel loop the cell gives out twice as much flow, so it will go flat sooner. Switch the loop off by lifting a foil when you are not looking at it."
+    },
+    {
+     "type": "predict",
+     "q": "Two bulbs in series, one cell. Compared with one bulb alone, each bulb will be…",
+     "options": [
+      "Brighter, because there are two to share the work",
+      "The same",
+      "Dimmer, because they have to share the cell's push"
+     ],
+     "answer": 2,
+     "why": "Dimmer. In series the flow has one road and goes through both bulbs, and the cell's push is shared between them, so each bulb gets only part of it. With one 1.5 volt cell and two 1.5 volt bulbs you may see almost nothing: that is a true result, not a mistake. Next session you add a second cell, and see how to give each bulb its full share."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Bulbs in one loop (series)",
+      "min": 1,
+      "max": 4,
+      "start": 1,
+      "unit": "bulbs",
+      "show": [
+       {
+        "at": [
+         1,
+         1.99
+        ],
+        "say": "full push from the cell, so the bulb is at full brightness"
+       },
+       {
+        "at": [
+         2,
+         2.99
+        ],
+        "say": "each bulb gets half of the push, so each is dim"
+       },
+       {
+        "at": [
+         3,
+         3.99
+        ],
+        "say": "each bulb gets a third, so each is very faint"
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "each bulb gets a quarter. They may not glow at all"
+       }
+      ]
+     },
+     "do": "Slide to add bulbs, one after another, in a single loop. Watch the bar, which shows each bulb's share, and read the words.",
+     "see": "More bulbs in one loop means each one gets a smaller share of the cell's push. A smaller share means a weaker flow, so each bulb is dimmer. The bulbs here are all alike. With bulbs that are not alike, the shares are not equal."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M20 24L54 24"
+       ],
+       [
+        "cut",
+        "M66 24L100 24"
+       ],
+       [
+        "paper",
+        "M54 24A6 6 0 1 0 66 24A6 6 0 1 0 54 24Z"
+       ],
+       [
+        "cut",
+        "M56.5 20.5L63.5 27.5M63.5 20.5L56.5 27.5"
+       ],
+       [
+        "cut",
+        "M20 56L54 56"
+       ],
+       [
+        "cut",
+        "M66 56L100 56"
+       ],
+       [
+        "paper",
+        "M54 56A6 6 0 1 0 66 56A6 6 0 1 0 54 56Z"
+       ],
+       [
+        "cut",
+        "M56.5 52.5L63.5 59.5M63.5 52.5L56.5 59.5"
+       ],
+       [
+        "cut",
+        "M100 24L100 56"
+       ],
+       [
+        "cut",
+        "M20 24L20 36"
+       ],
+       [
+        "cut",
+        "M20 46L20 56"
+       ],
+       [
+        "dark",
+        "M13 36H27V37.4H13Z"
+       ],
+       [
+        "dark",
+        "M16.5 42H23.5V44.6H16.5Z"
+       ],
+       [
+        "fill",
+        "M18.2 24A1.8 1.8 0 1 0 21.8 24A1.8 1.8 0 1 0 18.2 24Z"
+       ],
+       [
+        "fill",
+        "M18.2 56A1.8 1.8 0 1 0 21.8 56A1.8 1.8 0 1 0 18.2 56Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "two roads"
+       ]
+      ],
+      "caption": "Blue dots go round both roads at once: one dot takes the top bulb, another takes the bottom bulb, and they meet again at the cell.",
+      "moves": [
+       {
+        "item": 13,
+        "path": "M20 24H100V56H20V36L20 24Z",
+        "dur": 5,
+        "loop": true
+       },
+       {
+        "item": 14,
+        "path": "M20 56H100V24H20V44L20 56Z",
+        "dur": 5,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the dots split at the cell and meet again. Count how many roads there are. Imagine cutting the top road at the bulb.",
+     "see": "In parallel, each bulb has its own road to the cell, so each gets the cell's full push, and each is as bright as a single bulb. Cut one road and the dots keep using the other. This is how the lights in a house are joined.",
+     "wish": "A circuit the child can change: add bulbs in series or in parallel, click a bulb to remove it, and watch the dots speed up, slow down or stop, with the brightness changing."
+    },
+    {
+     "type": "know",
+     "title": "One road, or many roads",
+     "text": "In a series circuit there is one road. The same flow goes through everything on it, one after the other. Every part sharing the road shares the cell's push. If any part is taken out, the road is cut, and everything stops. This is why one dead bulb darkened a string of old festival lights.\n\nIn a parallel circuit there are several roads between the same two ends of the cell. Each road has the cell's full push. The flow splits between the roads and joins again. If one road is cut, the others carry on.\n\nA house is wired in parallel. That is why switching off one light does not switch off the others, and why you can plug in a mixie and a fan at the same time. Never test any of this on the house wiring; use only your cell.\n\nMany modern lights in strings have a clever little part across each bulb so that one dead bulb does not darken the string. Different makers do it differently. Look at the box of your own strings of lights to see what the maker says.",
+     "unit": "sci.electricity.circuits"
+    },
+    {
+     "type": "math",
+     "title": "AND, OR, and the table of every case",
+     "text": "Think of two switches, A and B, with a bulb. Each switch is either open (written 0) or closed (written 1). The bulb is 0 (dark) or 1 (glowing). A table of every case is called a truth table. It is the simplest way to be sure you have missed nothing. Two switches can be joined in series or in parallel. The results have names: series gives AND, parallel gives OR.",
+     "worked": [
+      {
+       "t": "Series (AND): the flow has one road through both switches. Both must be closed.",
+       "eq": "A=0,B=0 gives 0;  A=0,B=1 gives 0;  A=1,B=0 gives 0;  A=1,B=1 gives 1"
+      },
+      {
+       "t": "Parallel (OR): the flow has two roads. One closed switch is enough.",
+       "eq": "A=0,B=0 gives 0;  A=0,B=1 gives 1;  A=1,B=0 gives 1;  A=1,B=1 gives 1"
+      },
+      {
+       "t": "Two switches have two choices each, so the number of cases is:",
+       "eq": "2 x 2 = 4"
+      },
+      {
+       "t": "Three switches have:",
+       "eq": "2 x 2 x 2 = 8"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your front door and your back door each have a bell push. You want the bell to ring if EITHER is pressed. Series or parallel?",
+       "a": "Parallel. In parallel, one switch closed is enough for the loop to be whole.",
+       "hint": "You want either one to be enough."
+      },
+      {
+       "q": "A toy robot will only move when its lid is closed AND its button is pressed. Series or parallel?",
+       "a": "Series: both switches are on the same road, and both must be closed.",
+       "hint": "Both must be closed."
+      },
+      {
+       "q": "How many rows would the truth table of four switches have?",
+       "a": "2 x 2 x 2 x 2 = 16 rows.",
+       "hint": "Each extra switch doubles the number of rows."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Georg Ohm and Henry Cavendish",
+     "when": "Ohm 1789 to 1854; Cavendish 1731 to 1810",
+     "where": "Ohm in Bavaria and Cologne; Cavendish in London",
+     "text": "In 1827 a German school teacher, Georg Ohm, published a rule linking the push of a cell, the flow in a wire and how much the wire holds the flow back. He tested it with careful measurements. Many scientists did not like it, and for years his work was not taken seriously. In 1841 the Royal Society of London gave him its Copley Medal, and the unit of how much a part holds the flow back is now called the ohm.",
+     "credit": "Henry Cavendish had already measured much the same thing about fifty years earlier, using his own body as the meter (he judged how strong a shock felt; please never copy this), but he never published it. James Clerk Maxwell found Cavendish's notes and published them in 1879. A school teacher with no grand laboratory saw something that great scientists missed."
+    },
+    {
+     "type": "open",
+     "q": "When a cell lights a bulb, where does the energy travel: inside the wire, or in the space around it?",
+     "views": [
+      {
+       "who": "Many school textbooks",
+       "view": "The moving charges carry energy along the wire from the cell to the bulb."
+      },
+      {
+       "who": "John Henry Poynting (1884) and many physicists since",
+       "view": "The energy travels in the electric and magnetic fields in the space around the wires, and goes into the wire at the bulb. The sums for a circuit come out right either way."
+      },
+      {
+       "who": "Teachers who argue about which story to tell first",
+       "view": "Both tellings give the same numbers. They disagree about which is the clearer picture for a learner, and about which gives the better feel for what is going on."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the series and parallel loops side by side. Under each, write what happened when you took a bulb out. Draw the bell push for your own front door and say whether it is joined as AND or OR.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "push",
+   "n": 4,
+   "title": "Volts: a ladder for the flow",
+   "question": "What do the 1.5 volts on a cell mean, and how did anyone first make a battery?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Read the small print on a cell: '1.5 V'. On a phone the battery says 3.7 V. A car battery says 12 V. The V is for volt. Today you find out what a volt measures, and you will see for yourself that two cells can do what one cannot. You will also meet the person after whom the volt is named, who made the first battery in history from coins and cloth.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 56H34V70H10Z"
+       ],
+       [
+        "paper",
+        "M38 40H62V70H38Z"
+       ],
+       [
+        "paper",
+        "M66 24H90V70H66Z"
+       ],
+       [
+        "paper",
+        "M94 8H118V70H94Z"
+       ],
+       [
+        "red",
+        "M14 52L14 52.5M12.8 50.2L14 52.5L15.2 50.2"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        66,
+        "1.5"
+       ],
+       [
+        50,
+        58,
+        "3"
+       ],
+       [
+        78,
+        50,
+        "4.5"
+       ],
+       [
+        106,
+        42,
+        "6"
+       ],
+       [
+        60,
+        78,
+        "volts: one more cell, one more step up"
+       ]
+      ],
+      "caption": "A staircase with four steps. The first step is labelled 1.5 volts, then 3, 4.5 and 6. Each cell added in series raises the staircase by one step of 1.5 volts."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Add cells, share the push",
+     "need": "Two ordinary 1.5 volt cells, two 1.5 volt bulbs, foil strips, tape or a rubber band. If someone in the family has a multimeter, a grown-up can read a cell for you.",
+     "steps": [
+      {
+       "t": "Light one bulb with one cell, as in session 1. Look at how bright it is: dim, medium or bright."
+      },
+      {
+       "t": "Put the two bulbs in one loop with one cell, as in session 3. They will be dim, or maybe dark.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M20 18L38 18"
+         ],
+         [
+          "cut",
+          "M50 18L70 18"
+         ],
+         [
+          "cut",
+          "M82 18L100 18"
+         ],
+         [
+          "paper",
+          "M38 18A6 6 0 1 0 50 18A6 6 0 1 0 38 18Z"
+         ],
+         [
+          "cut",
+          "M40.5 14.5L47.5 21.5M47.5 14.5L40.5 21.5"
+         ],
+         [
+          "paper",
+          "M70 18A6 6 0 1 0 82 18A6 6 0 1 0 70 18Z"
+         ],
+         [
+          "cut",
+          "M72.5 14.5L79.5 21.5M79.5 14.5L72.5 21.5"
+         ],
+         [
+          "cut",
+          "M100 18L100 62"
+         ],
+         [
+          "cut",
+          "M100 62L20 62"
+         ],
+         [
+          "cut",
+          "M20 62L20 43"
+         ],
+         [
+          "cut",
+          "M20 37L20 18"
+         ],
+         [
+          "dark",
+          "M13 35.5H27V36.9H13Z"
+         ],
+         [
+          "dark",
+          "M16.5 42H23.5V44.6H16.5Z"
+         ]
+        ],
+        "text": [
+         [
+          7,
+          38.0,
+          "+"
+         ],
+         [
+          7,
+          47.0,
+          "-"
+         ],
+         [
+          60,
+          76,
+          "one cell, two bulbs"
+         ]
+        ],
+        "caption": "One cell and two bulbs in one loop. Each bulb gets only half of the cell's push."
+       }
+      },
+      {
+       "t": "Now join the two cells end to end, the plus end of one touching the minus end of the other. Hold them together with a rubber band or tape, and use a foil strip to make the contact good. The plus end is the end with a small bump."
+      },
+      {
+       "t": "Put the two bulbs in one loop with the two cells joined this way. Look at how bright each bulb is now.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M20 18L38 18"
+         ],
+         [
+          "cut",
+          "M50 18L70 18"
+         ],
+         [
+          "cut",
+          "M82 18L100 18"
+         ],
+         [
+          "paper",
+          "M38 18A6 6 0 1 0 50 18A6 6 0 1 0 38 18Z"
+         ],
+         [
+          "paper",
+          "M70 18A6 6 0 1 0 82 18A6 6 0 1 0 70 18Z"
+         ],
+         [
+          "cut",
+          "M38.5 14.5L49.5 21.5M49.5 14.5L38.5 21.5"
+         ],
+         [
+          "cut",
+          "M70.5 14.5L81.5 21.5M81.5 14.5L70.5 21.5"
+         ],
+         [
+          "cut",
+          "M100 18L100 62L20 62L20 52"
+         ],
+         [
+          "cut",
+          "M20 18L20 24"
+         ],
+         [
+          "dark",
+          "M13 24H27V25.4H13Z"
+         ],
+         [
+          "dark",
+          "M16.5 29H23.5V31.6H16.5Z"
+         ],
+         [
+          "dark",
+          "M13 38H27V39.4H13Z"
+         ],
+         [
+          "dark",
+          "M16.5 43H23.5V45.6H16.5Z"
+         ],
+         [
+          "cut",
+          "M20 31.6L20 38"
+         ],
+         [
+          "cut",
+          "M20 45.6L20 52"
+         ]
+        ],
+        "text": [
+         [
+          7,
+          28,
+          "+"
+         ],
+         [
+          7,
+          50,
+          "-"
+         ],
+         [
+          60,
+          76,
+          "two cells, two bulbs"
+         ]
+        ],
+        "caption": "Two cells joined end to end, the plus end of one touching the minus end of the next, and two bulbs in one loop. Each bulb now has its own 1.5 volts."
+       }
+      },
+      {
+       "t": "Now turn one cell round so the two cells face each other, plus end touching plus end, and put the two bulbs in the loop. What happens?"
+      },
+      {
+       "t": "If a grown-up has a multimeter, set it to DC volts (a V with a straight line) and read one new cell, then the two joined end to end. Write down the numbers. Otherwise skip this step."
+      }
+     ],
+     "record": [
+      {
+       "k": "cell1",
+       "label": "One bulb, one cell: how bright?",
+       "unit": ""
+      },
+      {
+       "k": "twoBulbsOneCell",
+       "label": "Two bulbs, one cell: how bright?",
+       "unit": ""
+      },
+      {
+       "k": "twoBulbsTwoCells",
+       "label": "Two bulbs, two cells end to end: how bright?",
+       "unit": ""
+      },
+      {
+       "k": "cellsFacing",
+       "label": "Two cells facing each other: what happened?",
+       "unit": ""
+      },
+      {
+       "k": "meterReading",
+       "label": "Multimeter reading for one new cell, if you measured",
+       "unit": "V"
+      }
+     ],
+     "safety": "Never put two cells in series across ONE 1.5 volt bulb, because the bulb can burn out. Never use a phone battery, power bank or anything that charges. Never open a cell, and never put one in a fire. A cell that is hot, swollen or leaking goes to a grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "Two cells face each other, plus end to plus end, in a loop with a bulb. What happens?",
+     "options": [
+      "The bulb glows twice as bright",
+      "The bulb glows as it would with one cell",
+      "The bulb stays dark, because the two pushes work against each other"
+     ],
+     "answer": 2,
+     "why": "The bulb stays dark. Each cell pushes the flow in the opposite direction round the loop. Equal pushes, in opposite directions, cancel out, the way two children pulling a rope with the same strength do not move it. Your result in step 5 was a fair test."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Cells joined end to end",
+      "min": 1,
+      "max": 6,
+      "start": 1,
+      "unit": "cells",
+      "show": [
+       {
+        "at": [
+         1,
+         1.99
+        ],
+        "say": "1.5 volts: lights one 1.5 volt bulb well"
+       },
+       {
+        "at": [
+         2,
+         2.99
+        ],
+        "say": "3 volts: lights two bulbs in series, each at its full 1.5 volts"
+       },
+       {
+        "at": [
+         3,
+         3.99
+        ],
+        "say": "4.5 volts: three bulbs in series, each at full brightness"
+       },
+       {
+        "at": [
+         4,
+         4.99
+        ],
+        "say": "6 volts: four bulbs in one loop, each at its full 1.5 volts"
+       },
+       {
+        "at": [
+         5,
+         5.99
+        ],
+        "say": "7.5 volts, five bulbs"
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "9 volts, six bulbs, the same as the small 9 volt battery used in some toys"
+       }
+      ]
+     },
+     "do": "Slide to join more cells end to end. Read how many bulbs the push can light, each at its full 1.5 volts.",
+     "see": "Cells joined end to end add their pushes. Each one raises the staircase by one step of 1.5 volts. The bulbs, one after another, each use up one step. When the number of steps up equals the number of steps down, every bulb is at its full brightness. A 9 volt battery is six little cells inside one case."
+    },
+    {
+     "type": "know",
+     "title": "Volts, and why a cell runs flat",
+     "text": "A volt measures the size of the push a cell gives the flow. A good way to picture it is a ladder or a staircase. The cell lifts the flow up a step of 1.5 volts. The bulb is a drop back down. A flow that has been lifted is like water in a tank on a roof: it is ready to move. Taller steps push harder.\n\nWhen you join cells end to end, the steps add. When you put two cells side by side, plus to plus and minus to minus, the staircase stays the same height, but the two cells share the work and last longer.\n\nInside a cell there are two different materials with a wet paste or liquid between them. A chemical change takes place in which electrons are left behind on one material and are pulled from the other. If you give them a loop, the electrons go round it. When the chemicals have changed enough, the push dies away, and the cell is flat.\n\nIn a phone, the battery is a different kind, a lithium-ion cell, and it can be charged again. These are strong and can be dangerous when damaged. Never open one, never use one for experiments like these.",
+     "unit": "sci.chemistry.electrochemistry",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M20 18L38 18"
+       ],
+       [
+        "cut",
+        "M50 18L70 18"
+       ],
+       [
+        "cut",
+        "M82 18L100 18"
+       ],
+       [
+        "paper",
+        "M38 18A6 6 0 1 0 50 18A6 6 0 1 0 38 18Z"
+       ],
+       [
+        "paper",
+        "M70 18A6 6 0 1 0 82 18A6 6 0 1 0 70 18Z"
+       ],
+       [
+        "cut",
+        "M38.5 14.5L49.5 21.5M49.5 14.5L38.5 21.5"
+       ],
+       [
+        "cut",
+        "M70.5 14.5L81.5 21.5M81.5 14.5L70.5 21.5"
+       ],
+       [
+        "cut",
+        "M100 18L100 62L20 62L20 52"
+       ],
+       [
+        "cut",
+        "M20 18L20 24"
+       ],
+       [
+        "dark",
+        "M13 24H27V25.4H13Z"
+       ],
+       [
+        "dark",
+        "M16.5 29H23.5V31.6H16.5Z"
+       ],
+       [
+        "dark",
+        "M13 38H27V39.4H13Z"
+       ],
+       [
+        "dark",
+        "M16.5 43H23.5V45.6H16.5Z"
+       ],
+       [
+        "cut",
+        "M20 31.6L20 38"
+       ],
+       [
+        "cut",
+        "M20 45.6L20 52"
+       ]
+      ],
+      "text": [
+       [
+        7,
+        28,
+        "+"
+       ],
+       [
+        7,
+        50,
+        "-"
+       ],
+       [
+        60,
+        76,
+        "two cells, two bulbs"
+       ]
+      ],
+      "caption": "Two cells joined end to end, the plus end of one touching the minus end of the next, and two bulbs in one loop. Each bulb now has its own 1.5 volts."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Adding steps, and a car's six cells",
+     "text": "Pushes in series add, so the total is the number of cells times the size of each. In maths this is repeated adding, which is the same as multiplying.",
+     "worked": [
+      {
+       "t": "Three cells in series, each 1.5 volts:",
+       "eq": "1.5 + 1.5 + 1.5 = 4.5 volts"
+      },
+      {
+       "t": "The same sum as a multiplication:",
+       "eq": "3 x 1.5 = 4.5 volts"
+      },
+      {
+       "t": "How many cells for 9 volts?",
+       "eq": "9 / 1.5 = 6 cells"
+      },
+      {
+       "t": "A car battery is about 12 volts and is made from six cells, each about 2 volts.",
+       "eq": "6 x 2 = 12 volts"
+      },
+      {
+       "t": "Two bulbs in series each need 1.5 volts to be bright, so the cells must give:",
+       "eq": "2 x 1.5 = 3 volts, which is 2 cells"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many 1.5 volt cells make 6 volts? Show the sum.",
+       "a": "6 / 1.5 = 4 cells.",
+       "hint": "How many steps of 1.5 fit in 6?"
+      },
+      {
+       "q": "A toy takes three 1.5 volt cells in a row. How many volts is that? And if the toy has two rows side by side, how many volts?",
+       "a": "3 x 1.5 = 4.5 volts. Two rows side by side share the work, but the push is still 4.5 volts. The toy just runs longer.",
+       "hint": "Cells side by side do not add their pushes."
+      },
+      {
+       "q": "{meterReading} volts is what you measured for one cell, if you did the test. What would two cells end to end give? Check against the multimeter if you can.",
+       "a": "Double your number, which should be close to 3 volts. A fresh cell often reads a little above 1.5.",
+       "hint": "Add the two pushes."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Alessandro Volta and Luigi Galvani",
+     "when": "Volta 1745 to 1827; Galvani 1737 to 1798",
+     "where": "Como and Bologna, Italy",
+     "text": "In the 1780s Luigi Galvani noticed that the legs of a dead frog twitched when touched by two different metals. He believed there was a special 'animal electricity' in the frog. Alessandro Volta repeated this and decided it was the two different metals that mattered. To prove it, in 1800 he piled up discs of silver and zinc with wet cloth between them, with no animal at all, and made a steady flow. This was the first battery. It was called the voltaic pile, and a volt is named after him. Both men were partly right: the metals make a push, and, as session 9 shows, animals' nerves really do work by electrical signals.",
+     "credit": "Galvani's wife, Lucia Galeazzi Galvani, is said to have worked beside him and was an important part of his laboratory, though records of her part are thin. In the same city, the physicist Laura Bassi had taught electricity a generation earlier, and helped make Bologna a place where such work was welcome."
+    },
+    {
+     "type": "history",
+     "title": "A short history of the battery",
+     "when": "1800 to today",
+     "text": "After Volta's pile, many people improved it. John Frederic Daniell made a cell in 1836 that gave a steadier push. In 1859 the French scientist Gaston Plante made the first cell that could be charged again, using lead plates in acid. That is the idea in a car battery today. In 1866 Georges Leclanche made a cell with zinc and carbon, which became the torch cell most people used for a century. In the 1950s the Canadian engineer Lewis Urry worked on the alkaline cell. In 2019 the Nobel Prize in Chemistry went to John Goodenough, Stanley Whittingham and Akira Yoshino for the lithium-ion battery, which is in phones and electric vehicles. Many other people helped at each step, and those whose names are in the history books are not the only ones."
+    },
+    {
+     "type": "open",
+     "q": "The Baghdad battery: a clay jar with a copper tube and an iron rod, found near Baghdad. Was it a battery?",
+     "views": [
+      {
+       "who": "Wilhelm Konig (a German archaeologist who described the jars in 1938)",
+       "view": "It was an electric cell, perhaps used for gilding or for something else, about 2,000 years ago."
+      },
+      {
+       "who": "Many archaeologists since",
+       "view": "There is no wire, no sign of any electrical gadget, and no written record. They think the jars were more likely to hold scrolls."
+      },
+      {
+       "who": "People who made copies",
+       "view": "A copy filled with vinegar or grape juice does make a small flow, so it could work as a cell. That shows it could, not that it did."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a staircase with a step for each cell in a stack of three. Write how many volts it reaches. Add your own cells-and-bulbs table with the words you recorded for one cell, two bulbs on one cell, and two bulbs on two cells.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "n": 5,
+   "title": "The thin wire that glows",
+   "question": "The wires to the bulb stay cool but the tiny wire inside the bulb glows. What is different about it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look closely at your torch bulb, in good light. Inside the glass there is a tiny coil of very thin wire, held up by two stiff supports. That one thin coil lights up; the foil and the wires that carry the flow to it do not, and they stay cool. A good test: touch the glass of a lit bulb on one cell for half a minute, with a quick finger. What do you feel?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M60 8A28 28 0 1 1 59.9 8Z"
+       ],
+       [
+        "paper",
+        "M50 54H70V68H50Z"
+       ],
+       [
+        "cut",
+        "M52 54L52 48M76 54L76 48"
+       ],
+       [
+        "cut",
+        "M52 48L52 36L56 44L60 32L64 44L68 32L72 44L76 36L76 48"
+       ],
+       [
+        "red",
+        "M36 20L32 14M60 6L60 1M84 20L88 14"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        74,
+        "metal base"
+       ],
+       [
+        60,
+        28,
+        "the thin coil"
+       ],
+       [
+        22,
+        40,
+        "glass"
+       ]
+      ],
+      "caption": "A bulb drawn big. Two support wires lead up from the base to a tiny, thin, coiled wire in the middle. Red lines around it show light and heat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A pencil path and a straw race",
+     "need": "Your cell, bulb and foil tester. A soft pencil (2B or darker if you have one), paper. A cup, a measuring cup or a spoon to measure 100 millilitres of water, two thin straws, one wide straw, a clock with seconds.",
+     "steps": [
+      {
+       "t": "Light the bulb on one cell for 30 seconds. Touch the glass with a fingertip. Is it cold, warm or hot? A bulb this small may be only a little warm: that is a real result. Then lift the foil so it goes out."
+      },
+      {
+       "t": "Draw a thick, dark pencil band on paper, about as long as your thumb and as wide as a finger, pressing hard and going over it several times. Draw a second band, thin and pale, twice as long. Place your tester's foil ends on the two ends of each band and see what the bulb does. Dark and short, or thin and long?"
+      },
+      {
+       "t": "Now a model with water. Measure 100 millilitres of water into a cup. Sip it all through one thin straw at a steady pace, as hard as feels comfortable, and have a friend time you with the clock. Do the same with the wide straw, and then with two thin straws held together in your mouth.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M12 12H34V68H12Z"
+         ],
+         [
+          "cut",
+          "M26 12L40 4"
+         ],
+         [
+          "cut",
+          "M30 12L44 4"
+         ],
+         [
+          "paper",
+          "M58 12H80V68H58Z"
+         ],
+         [
+          "cut",
+          "M74 12L88 4"
+         ],
+         [
+          "paper",
+          "M98 12H112V68H98Z"
+         ],
+         [
+          "cut",
+          "M108 12L116 4"
+         ],
+         [
+          "cut",
+          "M110 12L118 4"
+         ]
+        ],
+        "text": [
+         [
+          23,
+          76,
+          "thin"
+         ],
+         [
+          69,
+          76,
+          "wide"
+         ],
+         [
+          105,
+          76,
+          "two thin"
+         ]
+        ],
+        "caption": "Three cups of water, each with a different straw: one thin straw, one wide straw, and two thin straws together."
+       }
+      },
+      {
+       "t": "Do each straw three times, taking the middle result of the three, so one odd go does not fool you. Keep your effort the same each time."
+      }
+     ],
+     "record": [
+      {
+       "k": "bulbWarm",
+       "label": "How did the glass feel after 30 seconds: cold, warm or hot?",
+       "unit": ""
+      },
+      {
+       "k": "pencilThick",
+       "label": "Thick, dark pencil band: how did the bulb glow?",
+       "unit": ""
+      },
+      {
+       "k": "pencilThin",
+       "label": "Thin, long pencil band: how did the bulb glow?",
+       "unit": ""
+      },
+      {
+       "k": "sipThin",
+       "label": "One thin straw: time to sip 100 ml",
+       "unit": "s"
+      },
+      {
+       "k": "sipWide",
+       "label": "One wide straw: time to sip 100 ml",
+       "unit": "s"
+      },
+      {
+       "k": "sipTwoThin",
+       "label": "Two thin straws: time to sip 100 ml",
+       "unit": "s"
+      }
+     ],
+     "safety": "Touch only the glass of a bulb on one small cell. Never touch a bulb that has been on from a wall socket: those get hot enough to burn. Sip water slowly, not through a blocked straw, and stop if you cough."
+    },
+    {
+     "type": "predict",
+     "q": "One thin straw takes you, say, 30 seconds. About how long will two thin straws together take?",
+     "options": [
+      "About 60 seconds, because there are more straws to push through",
+      "About 30 seconds, the same",
+      "About 15 seconds, because the water has two ways to come"
+     ],
+     "answer": 2,
+     "why": "About half the time, so around 15 seconds. Two straws give the water two ways through, so more can get through each second. If the sums say a little more than 15, that is fine: your mouth, the straws and your effort are not perfect. Wires work in a similar way. Two wires side by side let through twice as much flow as one, and a thick wire is like many thin wires side by side."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How thin the wire is (1 very thin, 10 very thick)",
+      "min": 1,
+      "max": 10,
+      "start": 5,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         2.99
+        ],
+        "say": "very thin wire: it holds the flow back a lot, so it gets very hot. This is the glowing coil in a bulb"
+       },
+       {
+        "at": [
+         3,
+         5.99
+        ],
+        "say": "thin wire: it gets warm. Some heaters use wire like this"
+       },
+       {
+        "at": [
+         6,
+         8.99
+        ],
+        "say": "thick wire: it holds back little, so it stays cool. This is the wire that goes to a bulb"
+       },
+       {
+        "at": [
+         9,
+         10
+        ],
+        "say": "very thick wire: almost no holding back. The cables from a power station are this idea"
+       }
+      ]
+     },
+     "do": "Slide from very thin to very thick and read what happens to the heat in the wire for the same flow.",
+     "see": "A thin wire holds the flow back more than a thick one of the same length and the same metal. The flow that is held back turns some of its energy into heat. So the same flow that leaves a thick wire cool can heat a thin wire until it glows."
+    },
+    {
+     "type": "know",
+     "title": "Resistance: how much a part holds the flow back",
+     "text": "Every part of a loop holds the flow back by some amount. This is called resistance, and it is measured in ohms. A thin wire has more resistance than a thick wire, a long wire has more than a short one, and some metals have more than others. Foil and the wires have very little. The coil inside a bulb has a lot.\n\nWhen the flow goes through a part with a lot of resistance, some of its energy turns into heat. The bulb's coil is made of tungsten, a metal that melts at a very high temperature, and in a bulb made for a wall socket it is heated to well over 2,000 degrees Celsius. At that heat it glows white. The air has been taken out of the bulb, or an unreactive gas put in, because otherwise the white-hot wire would burn away in a moment.\n\nIn an old-style bulb of the kind made for a wall socket, most of the energy goes out as heat, and only a small part as light. That is why such a bulb is too hot to touch. LED lights turn more of the energy into light and give out much less heat. A toaster, an iron and an electric kettle all use the same idea: a wire made to hold the flow back, so that it gets hot on purpose.",
+     "unit": "sci.electricity.current-and-resistance",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M60 8A28 28 0 1 1 59.9 8Z"
+       ],
+       [
+        "paper",
+        "M50 54H70V68H50Z"
+       ],
+       [
+        "cut",
+        "M52 54L52 48M76 54L76 48"
+       ],
+       [
+        "cut",
+        "M52 48L52 36L56 44L60 32L64 44L68 32L72 44L76 36L76 48"
+       ],
+       [
+        "red",
+        "M36 20L32 14M60 6L60 1M84 20L88 14"
+       ]
+      ],
+      "text": [
+       [
+        92,
+        74,
+        "metal base"
+       ],
+       [
+        60,
+        28,
+        "the thin coil"
+       ],
+       [
+        22,
+        40,
+        "glass"
+       ]
+      ],
+      "caption": "A bulb drawn big. Two support wires lead up from the base to a tiny, thin, coiled wire in the middle. Red lines around it show light and heat."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Comparing times, and a rule that gives resistance",
+     "text": "When you change one thing in an experiment and time the result, a table and a bar graph show the difference far better than a list of numbers. For electricity there is a rule that joins volts, flow and resistance. The flow is measured in amps (A). The rule says: volts = amps x ohms.",
+     "worked": [
+      {
+       "t": "Imagine a bulb takes 0.3 amps when it has 1.5 volts. Its resistance when lit is:",
+       "eq": "1.5 / 0.3 = 5 ohms"
+      },
+      {
+       "t": "Anjali's straws took 40 seconds (one thin), 14 seconds (one wide) and 21 seconds (two thin). Half of 40 is:",
+       "eq": "40 / 2 = 20"
+      },
+      {
+       "t": "21 is close to 20, so two thin straws took about half the time of one. The wide straw, at 14, was nearly three times as fast as the thin one.",
+       "eq": "40 / 14 = about 2.9"
+      },
+      {
+       "t": "The power of a bulb, in watts, is volts times amps:",
+       "eq": "1.5 x 0.3 = 0.45 watts"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your straw times were {sipThin} seconds, {sipWide} seconds and {sipTwoThin} seconds. Draw a bar for each. Which bar is tallest? What would make the tallest bar shorter?",
+       "a": "Usually the thin straw. A wider straw, or two straws, gives the water an easier way through.",
+       "hint": "The longest time is the biggest holding back."
+      },
+      {
+       "q": "Did two thin straws take about half the time of one? Divide your one-straw time by 2 and compare.",
+       "a": "Divide {sipThin} by 2. If your result is close, two roads for the water halve the holding back, which is the same pattern as two wires in parallel.",
+       "hint": "Half of your one-straw time."
+      },
+      {
+       "q": "A bulb has resistance 6 ohms on a 3 volt supply. What flow does it take?",
+       "a": "3 / 6 = 0.5 amps.",
+       "hint": "Flow = volts divided by ohms."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Hertha Ayrton",
+     "when": "1854 to 1923",
+     "where": "England",
+     "text": "Hertha Ayrton grew up poor and had to fight to study. She worked on the electric arc, the very bright light made when flow jumps across a small gap between two carbon rods. The arc lamps of her time hissed and flickered, and she worked out that the air around the rods was the cause, because oxygen reached the glowing tips. She wrote the book The Electric Arc in 1902, and she also studied how sand ripples form under moving water, and invented a fan that helped clear poison gas from trenches in the First World War.",
+     "credit": "She was a leading expert on the electric arc, and yet when she was suggested for membership of the Royal Society, in 1902, she was refused because she was a married woman. In 1906 the Royal Society gave her the Hughes Medal, and she is said to have been the first woman to win one of its medals. Her husband William Ayrton, a physicist, supported her work."
+    },
+    {
+     "type": "history",
+     "title": "Joule's brewery",
+     "when": "1840s",
+     "text": "James Prescott Joule was the son of a brewer in Salford, in England. He did his experiments at home and in the brewery. In 1840 he showed that the heat made in a wire depends on the flow and on how much the wire holds it back. He went on to measure the heat made by falling weights turning a paddle in water, and by electricity, and found a steady exchange rate between them. That is a first step to the great idea that energy is never lost. The unit of energy, the joule, carries his name. Many scientists did not take him seriously at first, because he was a brewer with no university position."
+    },
+    {
+     "type": "open",
+     "q": "Fireflies make light with very little heat. How do they do it, and can we copy them?",
+     "views": [
+      {
+       "who": "Researchers who study firefly light",
+       "view": "Fireflies make light with a chemical reaction that gives off far less heat than a bulb does. Many details of how they control the flashes are still being worked out."
+      },
+      {
+       "who": "Engineers who make LEDs and lamps",
+       "view": "Many LED lamps turn a lot more energy into light than the old bulbs did, but they still give off some heat. How close they can get to a firefly is still being tested."
+      },
+      {
+       "who": "People who study many kinds of living light (sea creatures, fungi and others)",
+       "view": "There are different ways of making light in different living beings. Whether we can use any of them in everyday lamps is still being tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your bulb's coil and the wires that lead to it. Mark which part is thin and which is thick, and where the heat is made. Add the table and bar graph of your three straw times.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "magnet",
+   "n": 6,
+   "title": "A magnet you can switch off",
+   "question": "A cell and a wire can make a magnet. How, and how do I make it stronger?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At a scrap yard, a crane lifts a whole car with a magnet and drops it again by switching the magnet off. An ordinary magnet cannot be switched off. Take a fridge magnet and see what it picks up: coins, foil, keys, a steel spoon, a paper clip. Which of your things does it pick up? Today you will make a magnet that picks things up only when you let the current flow.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 8H90V16H30Z"
+       ],
+       [
+        "cut",
+        "M60 16L60 30"
+       ],
+       [
+        "paper",
+        "M44 30H76V44H44Z"
+       ],
+       [
+        "dark",
+        "M44 44H76V48H44Z"
+       ],
+       [
+        "paper",
+        "M30 56H52V66H30Z"
+       ],
+       [
+        "paper",
+        "M56 54H90V66H56Z"
+       ],
+       [
+        "paper",
+        "M94 58H108V66H94Z"
+       ],
+       [
+        "red",
+        "M60 52L60 50M61.2 52.3L60 50L58.8 52.3"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        5,
+        "crane"
+       ],
+       [
+        60,
+        40,
+        "magnet"
+       ],
+       [
+        70,
+        77,
+        "scrap iron and steel"
+       ]
+      ],
+      "caption": "A crane with a big flat magnet on a cable hanging over a heap of scrap iron. The magnet is switched on to lift the scrap and off to drop it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A nail, a coil and a compass",
+     "need": "A long iron nail (about 10 centimetres), about two metres of thin plastic-covered wire from an electrical shop (a grown-up strips 1 centimetre of plastic off each end), your cell, your 1.5 volt bulb, foil, tape, about 20 small paper clips, a small compass or a fridge magnet.",
+     "steps": [
+      {
+       "t": "First, find which of your own things a fridge magnet picks up, and write down three that it does and three that it does not."
+      },
+      {
+       "t": "Leave about 20 centimetres of wire free at one end. Wind the wire round the nail 10 times, all in the same direction and close together, then leave the rest of the wire free. Tape the turns so they do not unwind.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 34H90V46H20Z"
+         ],
+         [
+          "paper",
+          "M88 36H94V44H88Z"
+         ],
+         [
+          "cut",
+          "M32 31L35.5 49L39 31L42.5 49L46 31L49.5 49L53 31L56.5 49L60 31L63.5 49L67 31L70.5 49L74 31"
+         ],
+         [
+          "cut",
+          "M32 31L24 22L14 22"
+         ],
+         [
+          "cut",
+          "M74 49L82 58L96 58"
+         ],
+         [
+          "paper",
+          "M30 56H35V58H30Z"
+         ],
+         [
+          "paper",
+          "M38 60H43V62H38Z"
+         ],
+         [
+          "paper",
+          "M34 64H39V66H34Z"
+         ],
+         [
+          "paper",
+          "M102 24A8 8 0 1 0 118 24A8 8 0 1 0 102 24Z"
+         ],
+         [
+          "cut",
+          "M110 24L108 19M110 20.7L108 19L107.7 21.6"
+         ],
+         [
+          "cut",
+          "M110 24L114 28M111.5 27.3L114 28L113.3 25.5"
+         ]
+        ],
+        "text": [
+         [
+          55,
+          14,
+          "coil of wire"
+         ],
+         [
+          60,
+          76,
+          "clips hang from the nail"
+         ],
+         [
+          110,
+          12,
+          "compass"
+         ]
+        ],
+        "caption": "A long iron nail with thin plastic-covered wire wound round it in a coil. The two ends of the wire go off to a cell and a bulb (not shown). Paper clips hang from the point of the nail. A small compass sits to the side."
+       }
+      },
+      {
+       "t": "Join the loop: one free end of the wire goes to the cell, the other free end goes to the bulb, and the bulb goes back to the other end of the cell. The bulb stays in the loop to keep the flow gentle. It should glow dimly."
+      },
+      {
+       "t": "Touch the point of the nail to a pile of paper clips. Count how many hang on when you lift it. The bulb keeps the flow gentle, so your magnet is weak on purpose: it may hold only one or two clips, or none. If none, try something lighter such as a tiny staple, and trust the compass in the last step, which shows even the weakest push. Pull one foil or wire end off the cell so the flow stops and watch what happens to the clips."
+      },
+      {
+       "t": "Switch the flow back on. Wind 10 more turns the same way, so there are 20, and count the clips again. Then 20 more turns, so there are 40, and count again. Never leave the loop connected longer than 15 seconds at a time. If anything feels warm, stop and let it cool."
+      },
+      {
+       "t": "Last, hold the small compass next to the coil while the flow is on, then off. Watch the needle. (No compass? Use the fridge magnet and see if it feels a pull.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "clips10",
+       "label": "Clips held with 10 turns",
+       "unit": "clips"
+      },
+      {
+       "k": "clips20",
+       "label": "Clips held with 20 turns",
+       "unit": "clips"
+      },
+      {
+       "k": "clips40",
+       "label": "Clips held with 40 turns",
+       "unit": "clips"
+      },
+      {
+       "k": "clipsOff",
+       "label": "Clips still stuck after the flow stopped",
+       "unit": "clips"
+      },
+      {
+       "k": "compassMoved",
+       "label": "Did the compass needle move when the flow came on (yes or no)?",
+       "unit": ""
+      }
+     ],
+     "safety": "The bulb in the loop keeps the flow gentle. Never connect the coil straight across a cell with no bulb: it will get hot and drain the cell. Wires with stripped ends go to a grown-up to cut and strip. Do not use wire from anything that plugs into a wall socket."
+    },
+    {
+     "type": "predict",
+     "q": "The nail is holding clips with the flow on. You stop the flow. What happens to the clips?",
+     "options": [
+      "All of them fall at once, or nearly all",
+      "None fall, because the nail has become a magnet for ever",
+      "More clips jump on"
+     ],
+     "answer": 0,
+     "why": "Nearly all fall. Iron that is soft loses almost all its magnetism when the current stops, which is why it makes such a good switch-on, switch-off magnet. A steel nail, or a bar of steel, keeps more of it. If one clip stayed on your nail, that is the small amount of magnetism the nail kept: it remembers a little."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Turns of wire round the nail",
+      "min": 5,
+      "max": 60,
+      "start": 20,
+      "unit": "turns",
+      "show": [
+       {
+        "at": [
+         5,
+         14.99
+        ],
+        "say": "a few turns: the nail picks up very little. The compass needle still moves"
+       },
+       {
+        "at": [
+         15,
+         29.99
+        ],
+        "say": "more turns, each one adding its own push, so more clips"
+       },
+       {
+        "at": [
+         30,
+         44.99
+        ],
+        "say": "even more. The coil is longer, and the wire is longer, so the flow is slightly weaker"
+       },
+       {
+        "at": [
+         45,
+         60
+        ],
+        "say": "many turns: still stronger, but only until the long wire holds back the flow too much"
+       }
+      ]
+     },
+     "do": "Slide the number of turns up and read how the strength changes.",
+     "see": "Each turn of wire adds its own bit of magnetism, so more turns make a stronger magnet. There is a limit: a longer wire holds back the flow more, so after a point more turns do not help. The cleverest electromagnets balance the two."
+    },
+    {
+     "type": "know",
+     "title": "Moving charge makes a magnet",
+     "text": "Wherever electric charge is moving, there is a magnetic field around it, a region where magnets feel a push. One wire has a very weak field. When you wind the wire into a coil, the weak fields of all the turns add together, and inside the coil there is a stronger field, like that of a bar magnet. When the flow stops, the field is gone.\n\nAn iron nail pushed into the coil makes the field far stronger. The iron is made of tiny regions, called domains, each like a small magnet. The coil's field lines them up, so their little fields add to the coil's. When the current stops, the domains in soft iron fall back into a jumble.\n\nYou make a stronger electromagnet with more turns, with a stronger flow and with more iron. You make the magnet weaker, or make it switch off, by lessening the flow or breaking the loop.\n\nElectromagnets are in doorbells, loudspeakers, electric locks, hospital scanners and in the cranes at scrap yards. An electromagnet is also the core of every electric motor, which you will build with in the next session.",
+     "unit": "sci.magnets.electromagnets",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 34H90V46H20Z"
+       ],
+       [
+        "paper",
+        "M88 36H94V44H88Z"
+       ],
+       [
+        "cut",
+        "M32 31L35.5 49L39 31L42.5 49L46 31L49.5 49L53 31L56.5 49L60 31L63.5 49L67 31L70.5 49L74 31"
+       ],
+       [
+        "cut",
+        "M32 31L24 22L14 22"
+       ],
+       [
+        "cut",
+        "M74 49L82 58L96 58"
+       ],
+       [
+        "paper",
+        "M30 56H35V58H30Z"
+       ],
+       [
+        "paper",
+        "M38 60H43V62H38Z"
+       ],
+       [
+        "paper",
+        "M34 64H39V66H34Z"
+       ],
+       [
+        "paper",
+        "M102 24A8 8 0 1 0 118 24A8 8 0 1 0 102 24Z"
+       ],
+       [
+        "cut",
+        "M110 24L108 19M110 20.7L108 19L107.7 21.6"
+       ],
+       [
+        "cut",
+        "M110 24L114 28M111.5 27.3L114 28L113.3 25.5"
+       ]
+      ],
+      "text": [
+       [
+        55,
+        14,
+        "coil of wire"
+       ],
+       [
+        60,
+        76,
+        "clips hang from the nail"
+       ],
+       [
+        110,
+        12,
+        "compass"
+       ]
+      ],
+      "caption": "A long iron nail with thin plastic-covered wire wound round it in a coil. The two ends of the wire go off to a cell and a bulb (not shown). Paper clips hang from the point of the nail. A small compass sits to the side."
+     }
+    },
+    {
+     "type": "math",
+     "title": "A pattern and a prediction",
+     "text": "When you change one thing at a time and count the result, you can make a table, then a graph, and then use the pattern to predict a result you did not measure. Doubling the turns does not always double the clips, so be careful: check your guess by trying it.",
+     "worked": [
+      {
+       "t": "Thenmozhi's table:",
+       "eq": "10 turns: 2 clips;  20 turns: 5 clips;  40 turns: 9 clips"
+      },
+      {
+       "t": "From 10 to 20 turns the clips grew by:",
+       "eq": "5 - 2 = 3"
+      },
+      {
+       "t": "From 20 to 40 turns she doubled the turns again, and the clips grew by:",
+       "eq": "9 - 5 = 4"
+      },
+      {
+       "t": "A good guess for 30 turns is between 5 and 9, which is about 7. She wound 30 turns, and got 7."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your clips were {clips10} at 10 turns, {clips20} at 20 and {clips40} at 40. By how much did the clips grow when you went from 10 turns to 20?",
+       "a": "Take the clips at 10 turns from the clips at 20 turns.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "Draw a graph with turns along the bottom and clips up the side. Do your three points lie on a straight line, a curve that bends up, or a curve that bends flat?",
+       "a": "Real measurements are rarely exactly straight. Many students find the line bends flat for large numbers of turns, because more wire holds back the flow more.",
+       "hint": "Join the points with a ruler and look at the shape."
+      },
+      {
+       "q": "Use your graph to guess how many clips you would hold with 30 turns. Then try it.",
+       "a": "Read the graph halfway between 20 and 40 turns. Then wind 30 turns and see how close you were. A guess within one clip is good.",
+       "hint": "Halfway between 20 and 40 is 30."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Hans Christian Orsted, William Sturgeon, Joseph Henry and Mary Somerville",
+     "when": "1820 to 1830s",
+     "where": "Copenhagen, London and Albany",
+     "text": "In 1820 the Danish scientist Hans Christian Orsted, in the story as it is usually told, was giving a lecture when he noticed that a compass needle twitched whenever he joined a wire to a cell. It was the first sign that a flow and a magnet are connected. News spread across Europe within weeks, and in France Andre-Marie Ampere worked out much of the rules in the autumn of that year. In 1824 and 1825 the Englishman William Sturgeon, who had been a shoemaker and a soldier and taught himself science, wound wire round an iron bar and made the first electromagnet. In the 1830s the American Joseph Henry wound many more turns and made electromagnets far stronger than any before.",
+     "credit": "Mary Somerville (1780 to 1872), a Scottish woman who taught herself mathematics and science, wrote the book that explained how all these ideas fit together, The Connexion of the Physical Sciences, in 1834. A review of her book was where the word 'scientist' was first used. Her own experiment in 1826, which reported that violet light could magnetise a needle, could not be repeated by later scientists."
+    },
+    {
+     "type": "history",
+     "title": "The magnet that points the way",
+     "when": "from about 2,000 years ago",
+     "text": "Lodestone is a natural rock that is a magnet. In Chinese writings, people made lodestone spoons that settled pointing south, and by about the 11th century a floating needle was used for finding direction. The Chinese scholar Shen Kuo (1031 to 1095) wrote that a magnetised needle does not point exactly to the true north and south, a discovery that was important for sailors. In 1600 the English doctor William Gilbert argued that the Earth itself is a giant magnet. Some old Indian texts describe an iron fish floating in oil and pointing north, used by sailors, but scholars give it different dates and we have not checked the original lines. Sailors from the Tamil coast and from Kerala crossed the Indian Ocean for many centuries. How they found their way, and whether they used a magnet, is not well recorded, so we leave it open."
+    },
+    {
+     "type": "open",
+     "q": "Why does the Earth's magnetic field sometimes flip, with north becoming south?",
+     "views": [
+      {
+       "who": "Geophysicists who study the Earth's core",
+       "view": "The field is made by flowing liquid iron deep in the Earth. A flip has happened many times in the past, the last big one around 780,000 years ago. No one can yet say what makes one start."
+      },
+      {
+       "who": "Computer modellers (for example Gary Glatzmaier and Paul Roberts, 1995)",
+       "view": "Their computer model of the core flipped by itself, which suggests that flips come from the flow, but real cores are much more complex than any model."
+      },
+      {
+       "who": "Scientists who track the magnetic north pole",
+       "view": "The pole has been moving fast across the Arctic in recent decades. Whether this is a sign of a flip, or an ordinary wander, is not known."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your nail with its coil, and mark which way the flow goes. Add the table and the graph of turns against clips, and write your guess for 30 turns beside the real count.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "motor",
+   "n": 7,
+   "title": "Magnets that spin, and spinning that makes light",
+   "question": "How does a magnet and a wire make a motor spin, and can a motor work backwards to make electricity?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Fans, mixies, toys, pumps, the washing machine, a lift and a train all have a motor. A motor turns a flow into spinning. Find three things at home that spin by themselves, and look for a small round metal part with two wires. What do they share? Then ask: what would a motor do if you spun it instead?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 22H28V58H8Z"
+       ],
+       [
+        "paper",
+        "M92 22H112V58H92Z"
+       ],
+       [
+        "paper",
+        "M42 26H78V54H42Z"
+       ],
+       [
+        "cut",
+        "M60 18L60 26M60 54L60 62"
+       ],
+       [
+        "red",
+        "M52 46L52 34M53.2 36.3L52 34L50.8 36.3"
+       ],
+       [
+        "red",
+        "M68 34L68 46M66.8 43.7L68 46L69.2 43.7"
+       ],
+       [
+        "dark",
+        "M52 62H68V67H52Z"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        42,
+        "N"
+       ],
+       [
+        102,
+        42,
+        "S"
+       ],
+       [
+        60,
+        12,
+        "axle"
+       ],
+       [
+        60,
+        77,
+        "wires to the cell"
+       ]
+      ],
+      "caption": "A coil of wire (the middle rectangle) between the two ends of a magnet, N on the left and S on the right. When current flows, the wire on one side is pushed up and the wire on the other side is pushed down, so the coil turns."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A toy motor, forward, backward and as a generator",
+     "need": "A small motor from a broken battery toy (a grown-up takes it out; never from anything that plugs into a wall socket), your cell, foil or wire, tape, a small card flag, and a second motor if you can find one.",
+     "steps": [
+      {
+       "t": "Tape a small flag of card to the motor's shaft, the little rod that sticks out. Keep it small and light."
+      },
+      {
+       "t": "Touch the motor's two metal tags to the two ends of your cell, using foil. The shaft should spin. Do not hold the shaft to stop it, because that makes the motor draw a lot of flow."
+      },
+      {
+       "t": "Now swap the two wires, so the one that touched plus now touches minus. Look at which way the flag turns. Write 'clockwise' or 'anticlockwise' for each."
+      },
+      {
+       "t": "Remove the cell. Hold a finger and thumb on the shaft and flick it, so it spins freely, and listen. Now join the two tags of the motor with a small foil strip, and flick again. Does it spin for as long?"
+      },
+      {
+       "t": "If you have a second motor, join the two motors' tags by two foil strips or wires, as in the picture. Spin one with your fingers, quickly, and look at the other.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M8 28H34V52H8Z"
+         ],
+         [
+          "paper",
+          "M86 28H112V52H86Z"
+         ],
+         [
+          "cut",
+          "M34 40L86 40"
+         ],
+         [
+          "red",
+          "M60 14L60 30M58.8 27.7L60 30L61.2 27.7"
+         ],
+         [
+          "fill",
+          "M56 40A4 4 0 1 0 64 40A4 4 0 1 0 56 40Z"
+         ]
+        ],
+        "text": [
+         [
+          21,
+          44,
+          "motor A"
+         ],
+         [
+          99,
+          44,
+          "motor B"
+         ],
+         [
+          60,
+          8,
+          "turn this by hand"
+         ],
+         [
+          60,
+          60,
+          "two wires join them"
+         ]
+        ],
+        "caption": "Two small motors joined by two wires. Turning the shaft of one by hand makes the other one turn a little."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "dir1",
+       "label": "First connection: which way did the flag turn?",
+       "unit": ""
+      },
+      {
+       "k": "dir2",
+       "label": "Swapped wires: which way?",
+       "unit": ""
+      },
+      {
+       "k": "joinedSpin",
+       "label": "Tags joined by foil: did the motor spin for a shorter time, the same or longer?",
+       "unit": ""
+      },
+      {
+       "k": "secondTurned",
+       "label": "Did the second motor turn when you spun the first (yes, no, or no second motor)?",
+       "unit": ""
+      }
+     ],
+     "safety": "Never hold a motor still while the cell is connected. Never use a motor from anything that goes into a socket, and never connect a motor to a socket yourself. If the motor or the cell feels warm, disconnect."
+    },
+    {
+     "type": "predict",
+     "q": "You swap the two wires on the motor, so plus touches where minus touched before. The motor will…",
+     "options": [
+      "Stop, because the cell is the wrong way",
+      "Turn the other way round",
+      "Turn the same way but slower"
+     ],
+     "answer": 1,
+     "why": "Turn the other way round. The push on the wire in the magnet's field depends on which way the flow goes. Reverse the flow, and the push reverses, and the motor spins backwards. That is how a toy car goes into reverse, and how a lift goes down as well as up."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Turn of the coil, in degrees",
+      "min": 0,
+      "max": 360,
+      "start": 0,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         0,
+         20.99
+        ],
+        "say": "the coil is upright. The contacts are just crossing a gap in the ring, so the push is weakest here. The coil's own motion carries it past"
+       },
+       {
+        "at": [
+         21,
+         159.99
+        ],
+        "say": "the coil is turning. One side is pushed up and the other down, a strong steady push"
+       },
+       {
+        "at": [
+         160,
+         200.99
+        ],
+        "say": "the coil is upright again, the other way up. The split ring swaps the wires, so the flow in the coil reverses at this moment"
+       },
+       {
+        "at": [
+         201,
+         339.99
+        ],
+        "say": "a strong push again, in the same turning direction as before, because the wires were swapped"
+       },
+       {
+        "at": [
+         340,
+         360
+        ],
+        "say": "back to the start, ready for another turn"
+       }
+      ]
+     },
+     "do": "Slide the coil round a whole turn. Read what the push is doing at each place.",
+     "see": "A coil with a steady flow would stop at the upright position. The split ring (called a commutator) swaps the connections twice every turn, so the push keeps going in the same direction. That swap is what makes a simple motor go round and round."
+    },
+    {
+     "type": "know",
+     "title": "A motor is a coil in a magnet; a generator is the same thing backwards",
+     "text": "A wire with a flow in a magnetic field is pushed sideways. In a motor, a coil of wire sits between the two ends of a magnet. One side of the coil is pushed up and the other down, so the coil turns. A split ring and two small contacts swap the connection every half turn so that the coil keeps turning.\n\nNow do it backwards. If you turn the coil by hand through the magnet's field, a flow is made in the wire. That is a generator. A motor and a generator are the same machine, used in two directions. This is why your second motor turned a little when you spun the first, and why the motor with its tags joined slowed more quickly: it was making a flow, and the flow was using up the spinning energy.\n\nAlmost every power station works this way: heat, falling water, wind or steam turns a big turbine, the turbine turns a generator, and the generator pushes a flow into the wires. In a hydro-electric dam the generator is turned by water falling from a height. The magnets in a very large generator are electromagnets.\n\nA cycle dynamo does the same job on a small scale: the turning wheel spins a magnet near a coil and lights the lamp.",
+     "unit": "sci.magnets.electricity-from-magnets",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 28H34V52H8Z"
+       ],
+       [
+        "paper",
+        "M86 28H112V52H86Z"
+       ],
+       [
+        "cut",
+        "M34 40L86 40"
+       ],
+       [
+        "red",
+        "M60 14L60 30M58.8 27.7L60 30L61.2 27.7"
+       ],
+       [
+        "fill",
+        "M56 40A4 4 0 1 0 64 40A4 4 0 1 0 56 40Z"
+       ]
+      ],
+      "text": [
+       [
+        21,
+        44,
+        "motor A"
+       ],
+       [
+        99,
+        44,
+        "motor B"
+       ],
+       [
+        60,
+        8,
+        "turn this by hand"
+       ],
+       [
+        60,
+        60,
+        "two wires join them"
+       ]
+      ],
+      "caption": "Two small motors joined by two wires. Turning the shaft of one by hand makes the other one turn a little."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Turns per minute, and gears",
+     "text": "A motor's speed is counted in turns each minute, written rpm. To change it into turns each second, divide by 60. A gear is a wheel with teeth, and two gears that fit together turn at speeds that depend on their teeth.",
+     "worked": [
+      {
+       "t": "A ceiling fan turns at about 300 turns a minute. Turns each second:",
+       "eq": "300 / 60 = 5"
+      },
+      {
+       "t": "A toy motor at 3,000 turns a minute:",
+       "eq": "3,000 / 60 = 50 turns a second"
+      },
+      {
+       "t": "A small gear with 10 teeth drives a big gear with 40 teeth. The big gear turns more slowly. How many times slower?",
+       "eq": "40 / 10 = 4 times slower"
+      },
+      {
+       "t": "And a gear that slows a turn by 4 gives a turning push about 4 times stronger (less a little lost to rubbing). This is how a small motor can turn a heavy wheel."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A washing machine drum spins at 1,200 turns a minute during the dry cycle. How many turns each second?",
+       "a": "1,200 / 60 = 20 turns a second.",
+       "hint": "Divide by 60."
+      },
+      {
+       "q": "A motor turns a small gear of 12 teeth that drives a big gear of 36 teeth. How much slower does the big gear turn?",
+       "a": "36 / 12 = 3, so it turns 3 times slower.",
+       "hint": "Teeth on the big gear divided by teeth on the small one."
+      },
+      {
+       "q": "A motor turns at 3,000 turns a minute. How many turns does it make in 10 seconds?",
+       "a": "3,000 / 60 = 50 turns a second, and 50 x 10 = 500 turns.",
+       "hint": "First find turns in one second."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Michael Faraday, with Jane Marcet and Sarah Faraday",
+     "when": "Faraday 1791 to 1867",
+     "where": "London",
+     "text": "Michael Faraday was the son of a blacksmith and left school young to work as a bookbinder's apprentice. He read the books he was binding. In 1821 he made the first device in which a wire with a flow turned round a magnet. In 1831 he showed that moving a magnet through a coil of wire makes a flow, with no cell at all. That is the discovery behind every generator. He also began the Christmas Lectures for young people at the Royal Institution, which still go on.",
+     "credit": "As a boy he read Conversations on Chemistry, a book by Jane Marcet (1769 to 1858), and said it opened his mind to science. She wrote it for learners who had no science lessons, women and young people among them. The American Joseph Henry found the same effect at about the same time, and did not publish as quickly. Faraday's wife Sarah Barnard, whom he married in 1821, was his companion through his working life."
+    },
+    {
+     "type": "history",
+     "title": "Waves with no wire, and who first used them",
+     "when": "1860s to 1900s",
+     "text": "James Clerk Maxwell worked out in the 1860s that changing electric and magnetic fields could travel through space as waves. In 1887 Heinrich Hertz made such waves in a laboratory and detected them. In 1895 Jagadish Chandra Bose, a physicist in Calcutta, showed very short radio waves going through walls and ringing a bell in a public demonstration; he built his own small detectors and a horn-shaped antenna. Guglielmo Marconi sent signals across the Atlantic Ocean in 1901. In 1904 Bose received a patent in the United States for a detector made with the mineral galena, an early use of a semiconductor in a radio receiver. Bose chose not to patent most of his wireless work and wanted knowledge to be shared. Later engineers have said that his work was not given the credit it deserved at the time."
+    },
+    {
+     "type": "open",
+     "q": "Who invented radio?",
+     "views": [
+      {
+       "who": "Guglielmo Marconi and the Nobel committee (1909, shared with Karl Ferdinand Braun)",
+       "view": "Marconi made wireless telegraphy practical for ships and across oceans, and the Prize recognised that."
+      },
+      {
+       "who": "Supporters of Nikola Tesla",
+       "view": "In 1943 a US court cancelled some of Marconi's patents, and Tesla's earlier work was among the earlier work it named, so some say he deserves more credit."
+      },
+      {
+       "who": "Historians in India and elsewhere",
+       "view": "Jagadish Chandra Bose's 1895 demonstration and his detector came before Marconi's famous ocean signals. Others in Britain (Oliver Lodge) and Russia (Alexander Popov) also made early receivers. Many people made the pieces, and the question 'who first' depends on what you count as radio."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a motor: two magnets, a coil, and the push on each side. Write what you saw when you swapped the wires. Then draw a generator and write what you saw with the two motors.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "static",
+   "n": 8,
+   "title": "Sparks with no cell",
+   "question": "Why does a rubbed comb pick up bits of paper, and what has that to do with lightning?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "On a dry day, take off a nylon or woolly jumper in a dark room, or pull a plastic comb through dry hair. You may hear a crackle and see your hair stand up. Holding a balloon rubbed on hair near a wall makes it stick. No cell, no wire and no loop, and still something is pushing and pulling. What is it?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 30H64V38H10Z"
+       ],
+       [
+        "cut",
+        "M14 38L14 46M20 38L20 46M26 38L26 46M32 38L32 46M38 38L38 46M44 38L44 46M50 38L50 46M56 38L56 46"
+       ],
+       [
+        "paper",
+        "M76 62H80V65H76Z"
+       ],
+       [
+        "paper",
+        "M86 64H89V67H86Z"
+       ],
+       [
+        "paper",
+        "M96 62H100V65H96Z"
+       ],
+       [
+        "paper",
+        "M80 46H84V49H80Z"
+       ],
+       [
+        "red",
+        "M84 56L84 52"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        24,
+        "comb"
+       ],
+       [
+        88,
+        76,
+        "paper bits"
+       ],
+       [
+        96,
+        44,
+        "one jumps up"
+       ]
+      ],
+      "caption": "A plastic comb above a few tiny bits of paper on a table. One bit has jumped up towards the comb."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A comb, a tap and two strips of tape",
+     "need": "A plastic comb or a plastic ruler, dry hair or a woollen cloth, tiny bits of paper (tear a page into pieces smaller than your fingernail), a tap, clear sticky tape, a ruler, and a day that is not too humid if you can pick.",
+     "steps": [
+      {
+       "t": "Spread the paper bits on a table. Rub the comb on dry hair or wool fifteen times, quickly. Slowly lower the comb towards the paper and measure how high above the table it is when the first bit jumps. Do it three times and write all three."
+      },
+      {
+       "t": "Breathe on the comb, or wipe it with a damp cloth, then dry only the handle. Rub it again and do the same test. Is the jump distance the same, longer or shorter?"
+      },
+      {
+       "t": "Turn the tap on so that a very thin steady stream of water falls. Rub the comb again and bring it near the stream, without touching it. Watch the stream carefully."
+      },
+      {
+       "t": "Tape test. Pull off two pieces of tape about the length of your hand. Stick one down on a table, and stick a second one on top of it. Peel both together off the table, then pull them apart quickly. Hold one in each hand, with the sticky sides facing away from you, and bring them close. What do they do?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 12H50V18H10Z"
+         ],
+         [
+          "paper",
+          "M10 62H50V68H10Z"
+         ],
+         [
+          "red",
+          "M30 40L30 22M31.2 24.3L30 22L28.8 24.3"
+         ],
+         [
+          "red",
+          "M30 40L30 58M28.8 55.7L30 58L31.2 55.7"
+         ],
+         [
+          "paper",
+          "M70 12H110V18H70Z"
+         ],
+         [
+          "paper",
+          "M80 22H120V28H80Z"
+         ],
+         [
+          "cut",
+          "M90 36L90 44M88.8 41.7L90 44L91.2 41.7"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          78,
+          "attract"
+         ],
+         [
+          90,
+          78,
+          "push apart?"
+         ],
+         [
+          30,
+          8,
+          "one up, one down"
+         ]
+        ],
+        "caption": "Two sticky tape tests. On the left, one strip hangs above and one below, and the arrows show them pulling towards each other. On the right, two strips hang side by side and may push away from each other."
+       }
+      },
+      {
+       "t": "Now stick two pieces down side by side on a table and peel each off, one at a time, and bring them near one another. What do they do?"
+      }
+     ],
+     "record": [
+      {
+       "k": "jump1",
+       "label": "Dry comb: height at which paper first jumped (best of three)",
+       "unit": "cm"
+      },
+      {
+       "k": "jumpDamp",
+       "label": "Damp comb: height at which the paper jumped",
+       "unit": "cm"
+      },
+      {
+       "k": "waterBend",
+       "label": "Did the water stream bend towards the comb, away, or not at all?",
+       "unit": ""
+      },
+      {
+       "k": "tapeUpDown",
+       "label": "One piece from the table, one from on top: attract or push apart?",
+       "unit": ""
+      },
+      {
+       "k": "tapeSame",
+       "label": "Two pieces peeled from the table: attract or push apart?",
+       "unit": ""
+      }
+     ],
+     "safety": "Do these indoors, away from televisions, computers and sockets. Never stand under a tree or in the open in a thunderstorm, and never fly a kite in one. Keep the water away from any plug or switch."
+    },
+    {
+     "type": "predict",
+     "q": "A rubbed comb is brought near a thin stream of tap water, without touching it. The stream will…",
+     "options": [
+      "Bend towards the comb",
+      "Bend away from the comb",
+      "Not move, because water is not paper"
+     ],
+     "answer": 0,
+     "why": "It bends towards the comb. Water is made of small pieces that have a slightly plus side and a slightly minus side, and a charged comb pulls the nearer side more than it pushes the farther side. A charged comb pulls on lots of uncharged things: paper, water, even a thin thread. If you chose 'not move', you were thinking only of things that are metal or stick."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Height of the comb above the paper",
+      "min": 0,
+      "max": 10,
+      "start": 5,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         0,
+         1.99
+        ],
+        "say": "very close: the paper jumps up and sticks to the comb"
+       },
+       {
+        "at": [
+         2,
+         3.99
+        ],
+        "say": "close: bits jump up and fall back"
+       },
+       {
+        "at": [
+         4,
+         6.99
+        ],
+        "say": "far: a very faint tug, the lightest bits may twitch"
+       },
+       {
+        "at": [
+         7,
+         10
+        ],
+        "say": "too far: nothing happens. The pull gets weaker very fast as the distance grows"
+       }
+      ]
+     },
+     "do": "Slide the comb up and down, and read what the paper does. Then compare it with your own measurement above.",
+     "see": "The pull is strong when close and fades quickly with distance. Your own comb will jump at a different height from the one in the words, because it depends on the comb, the hair and the weather. Your own number is the one that counts."
+    },
+    {
+     "type": "know",
+     "title": "Two kinds of charge, and charge that stays",
+     "text": "Everything is made of atoms, and atoms contain two kinds of electric charge, called plus and minus. Usually they are equal in number, so a thing is neutral. When you rub two materials together, some electrons can move from one material to the other. One thing is left with extra minus charge, and the other with extra plus. Which way they move depends on the two materials.\n\nThe rule is simple. Things with the same kind of charge push each other apart. Things with different kinds of charge pull towards each other. A neutral thing, like a bit of paper, is also pulled towards a charged one, because its own charges shift a little: the nearer ones get pulled harder than the farther ones get pushed.\n\nThis charge stays on the comb because plastic is an insulator, which does not let it escape. On a damp day, a thin film of water on the comb and on the air lets the charge leak away, so the effect is weak. On a dry day it stays.\n\nHere is what we know so far. Why charge moves when two things are rubbed, and exactly how it moves, is still an active area of research. We can say which materials tend to pass charge to which, but not yet always predict it from first principles.",
+     "unit": "sci.electricity.static-and-charge",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 12H50V18H10Z"
+       ],
+       [
+        "paper",
+        "M10 62H50V68H10Z"
+       ],
+       [
+        "red",
+        "M30 40L30 22M31.2 24.3L30 22L28.8 24.3"
+       ],
+       [
+        "red",
+        "M30 40L30 58M28.8 55.7L30 58L31.2 55.7"
+       ],
+       [
+        "paper",
+        "M70 12H110V18H70Z"
+       ],
+       [
+        "paper",
+        "M80 22H120V28H80Z"
+       ],
+       [
+        "cut",
+        "M90 36L90 44M88.8 41.7L90 44L91.2 41.7"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        78,
+        "attract"
+       ],
+       [
+        90,
+        78,
+        "push apart?"
+       ],
+       [
+        30,
+        8,
+        "one up, one down"
+       ]
+      ],
+      "caption": "Two sticky tape tests. On the left, one strip hangs above and one below, and the arrows show them pulling towards each other. On the right, two strips hang side by side and may push away from each other."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Counting charges, and counting the seconds to thunder",
+     "text": "Charge is conserved: it is never made or lost, only moved. If the comb gains 5 minus charges, the hair must lose 5. To count how far off a storm is, count the seconds between the flash and the thunder. Light arrives almost at once, but sound takes about 3 seconds to travel 1 kilometre.",
+     "worked": [
+      {
+       "t": "Think of a comb and hair that each start balanced, with 10 plus and 10 minus in a tiny model. After rubbing, 3 minus move from the hair to the comb.",
+       "eq": "comb: 10 plus, 13 minus;  hair: 10 plus, 7 minus"
+      },
+      {
+       "t": "The total of minus charges has not changed:",
+       "eq": "13 + 7 = 20 = 10 + 10"
+      },
+      {
+       "t": "The comb's overall charge is 10 - 13, which is:",
+       "eq": "-3 (it is a bit minus)"
+      },
+      {
+       "t": "A flash is followed by thunder after 9 seconds. The storm is about:",
+       "eq": "9 / 3 = 3 kilometres away"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your three comb jumps were {jump1} cm at best. If a damp comb jumped at {jumpDamp} cm, what is the difference? Which day had the stronger pull?",
+       "a": "Subtract the two numbers. The larger height means a stronger pull, because the paper jumped from farther away.",
+       "hint": "Take the smaller from the larger."
+      },
+      {
+       "q": "A thunderclap comes 15 seconds after a flash. How many kilometres away is the storm?",
+       "a": "15 / 3 = 5 kilometres. A storm 5 kilometres away is a good reason to be indoors.",
+       "hint": "Divide the seconds by 3."
+      },
+      {
+       "q": "A balloon takes 4 minus charges from a woollen cloth in the little model. What is the cloth's charge, if it started balanced?",
+       "a": "It is now plus 4, because it lost 4 minus charges.",
+       "hint": "Taking away a minus leaves a plus."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Laura Bassi, Charles Du Fay, Benjamin Franklin and Prokop Divis",
+     "when": "1700s",
+     "where": "Bologna, Paris, Philadelphia and Moravia",
+     "text": "Laura Bassi (1711 to 1778) of Bologna was one of the first women in the world to be a university professor of science, and she taught and tested electricity there. Charles Du Fay, a French chemist, found in 1733 that there are two kinds of electric charge: things with the same kind push away, those with different kinds pull. Benjamin Franklin later gave them the names plus and minus. After studying storms, Franklin proposed the lightning rod, a metal rod on a building that carries a lightning strike safely to the ground. His kite experiment of 1752 was extremely dangerous, and people were killed trying to copy such experiments. Do not try it.",
+     "credit": "The Czech priest Prokop Divis built a lightning rod at about the same time as Franklin, and is often left out of the story. Bassi had to push against rules that kept women out of most university posts, and she went on to teach experimental physics for many years."
+    },
+    {
+     "type": "history",
+     "title": "Amber, 'elektron', and the long road to the spark",
+     "when": "about 600 BCE to 1750",
+     "text": "Writers in ancient Greece reported that rubbed amber, the golden resin of old trees, picks up feathers and light things. They called amber 'elektron', and the word 'electricity' comes from it. In 1600 William Gilbert showed that many other things act like amber, and he invented a Latin word that became 'electric'. In the 1700s people built machines to make strong sparks, and used them in public shows in Europe. People in many other places must also have noticed the crackle and sparks of a dry day, and it is only the written records from some places that happen to survive."
+    },
+    {
+     "type": "open",
+     "q": "How does a thundercloud get charged, and how does lightning start?",
+     "views": [
+      {
+       "who": "Many atmospheric scientists",
+       "view": "Charge is separated when tiny ice crystals bump into soft hail pellets, called graupel, inside the cloud. How exactly the charge passes in these bumps is still being worked out."
+      },
+      {
+       "who": "Scientists who measure inside storm clouds",
+       "view": "The electric push they measure is often smaller than the air needs before a spark jumps, so something else must start lightning. Ideas include sharp ice crystals and showers of fast particles from space."
+      },
+      {
+       "who": "Researchers who film lightning with very fast cameras",
+       "view": "They see how a strike branches and moves, and find that lightning can also make X-rays and gamma rays, which nobody expected."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the comb and the paper bits with a minus sign on the comb. Write your three jump heights, and one sentence about whether a damp day was stronger or weaker. Draw the two tape tests and what the tapes did.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 9,
+   "title": "Your body is wired too",
+   "question": "How does a message get from my finger to my brain and back to my hand, and how long does it take?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Touch the side of a warm cup, then a hotter one. Before you think 'ouch', your hand has already pulled away. How can that be so fast? Messages must travel in your body, from your skin to your brain and from your brain to your muscles. Today you measure how long the whole trip takes, and find out that your body uses electrical signals, just as a circuit does.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M50 14A10 10 0 1 0 70 14A10 10 0 1 0 50 14Z"
+       ],
+       [
+        "paper",
+        "M56 26H64V62H56Z"
+       ],
+       [
+        "paper",
+        "M12 70A6 6 0 1 0 24 70A6 6 0 1 0 12 70Z"
+       ],
+       [
+        "cut",
+        "M18 64L24 50L40 44L56 40"
+       ],
+       [
+        "cut",
+        "M56 40L56 26"
+       ],
+       [
+        "red",
+        "M24 50L26 48M25.3 50.5L26 48L23.5 48.7"
+       ],
+       [
+        "red",
+        "M60 24L60 30M58.8 27.7L60 30L61.2 27.7"
+       ],
+       [
+        "cut",
+        "M64 40L80 46L96 56L102 68"
+       ],
+       [
+        "paper",
+        "M96 72A6 6 0 1 0 108 72A6 6 0 1 0 96 72Z"
+       ]
+      ],
+      "text": [
+       [
+        88,
+        14,
+        "brain"
+       ],
+       [
+        84,
+        30,
+        "spinal cord"
+       ],
+       [
+        18,
+        79,
+        "finger"
+       ],
+       [
+        92,
+        66,
+        "muscle"
+       ]
+      ],
+      "caption": "A picture of a message path. A finger touches something hot. A nerve carries the signal up to the spinal cord and brain, and another nerve carries a signal back down to a muscle that pulls the hand away."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch the ruler",
+     "need": "A 30 centimetre ruler (or a strip of card marked in centimetres), a friend or a grown-up, a pencil and paper.",
+     "steps": [
+      {
+       "t": "Sit with your arm resting on a table edge, your hand open, the thumb and first finger about 3 centimetres apart, ready to pinch. Your partner holds the ruler by the top end, so that the zero line is level with the top of your thumb.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M52 6H66V66H52Z"
+         ],
+         [
+          "cut",
+          "M52 16L58 16M52 26L58 26M52 36L58 36M52 46L58 46M52 56L58 56"
+         ],
+         [
+          "paper",
+          "M40 70H80V76H40Z"
+         ],
+         [
+          "red",
+          "M30 20L30 50M28.8 47.7L30 50L31.2 47.7"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          2,
+          "hold here"
+         ],
+         [
+          14,
+          36,
+          "falls"
+         ],
+         [
+          60,
+          80,
+          "catch here"
+         ]
+        ],
+        "caption": "A ruler held at the top by one person, with a second person's open fingers waiting near the bottom. The ruler is dropped without warning and the second person catches it."
+       }
+      },
+      {
+       "t": "Your partner lets go without warning, any time within a few seconds. Pinch the ruler as soon as you see it move. Read the number at the top of your thumb: that is how far it fell, in centimetres."
+      },
+      {
+       "t": "Do five catches with your usual hand. Write each number. Pick the middle one of the five."
+      },
+      {
+       "t": "Now five catches with your other hand. Then five more with your usual hand while you count backwards from 50 in 3s (50, 47, 44…) out loud. Take the middle one of each set of five."
+      },
+      {
+       "t": "Optional: a ring game. Six or more people hold hands in a circle. The first squeezes the next person's hand, and each person passes the squeeze on as soon as they feel it. Time one full circle with a stopwatch and divide by the number of people."
+      }
+     ],
+     "record": [
+      {
+       "k": "catchMain",
+       "label": "Usual hand: middle of five catches",
+       "unit": "cm"
+      },
+      {
+       "k": "catchOther",
+       "label": "Other hand: middle of five",
+       "unit": "cm"
+      },
+      {
+       "k": "catchCount",
+       "label": "Usual hand while counting backwards: middle of five",
+       "unit": "cm"
+      },
+      {
+       "k": "ringPerson",
+       "label": "Ring game: seconds for each person to pass it on",
+       "unit": "s"
+      }
+     ],
+     "safety": "Use a plastic or wooden ruler with no sharp edges, and catch it softly. Stop if anyone feels dizzy or unwell."
+    },
+    {
+     "type": "predict",
+     "q": "Your ruler fell about 15 centimetres before you caught it. About how long was that, from the moment it was released to the moment you pinched?",
+     "options": [
+      "About 0.02 seconds, as fast as a blink of an eye",
+      "About 0.17 seconds, a bit less than a fifth of a second",
+      "About 1.5 seconds"
+     ],
+     "answer": 1,
+     "why": "About 0.17 seconds. A falling ruler speeds up in a way that scientists know well, so the distance it fell tells you the time. 15 centimetres takes the ruler about 0.17 seconds. In that time your eyes saw it move, your brain decided, and the signal went down your arm to the muscles of your fingers. People rarely react to something they see in less than about 0.1 seconds."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far the ruler fell",
+      "min": 0,
+      "max": 40,
+      "start": 15,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         0,
+         7.5
+        ],
+        "say": "about 5 cm: roughly 0.10 seconds, extremely quick"
+       },
+       {
+        "at": [
+         7.5,
+         12.5
+        ],
+        "say": "about 10 cm: roughly 0.14 seconds"
+       },
+       {
+        "at": [
+         12.5,
+         17.5
+        ],
+        "say": "about 15 cm: roughly 0.17 seconds. Many people catch somewhere around here"
+       },
+       {
+        "at": [
+         17.5,
+         22.5
+        ],
+        "say": "about 20 cm: roughly 0.20 seconds"
+       },
+       {
+        "at": [
+         22.5,
+         27.5
+        ],
+        "say": "about 25 cm: roughly 0.23 seconds"
+       },
+       {
+        "at": [
+         27.5,
+         40
+        ],
+        "say": "30 cm or more: about a quarter of a second or longer"
+       }
+      ]
+     },
+     "do": "Slide to the distance of your own middle catch and read the time. Then slide to the catch you made while counting backwards.",
+     "see": "A few centimetres more means a few hundredths of a second more. If your counting catch was longer, your brain was busy with two things at once. Your reaction time is not fixed: it changes with sleep, practice and attention."
+    },
+    {
+     "type": "know",
+     "title": "Signals in the body",
+     "text": "The body is mostly salty water, and a nerve cell, which is called a neuron, is a long thin cell that carries signals. A signal is a quick change in the electric charge across the cell's outer skin. Tiny charged pieces, called ions, such as sodium and potassium, rush in and out through little doors in the skin, and the pulse runs along the cell like a wave along a rope. A pulse of this kind is only a tenth of a volt or less.\n\nWhen the pulse reaches the end of one neuron, there is a tiny gap. There, chemical messengers cross the gap and start a signal in the next cell. The fastest nerve cells, wrapped in a fatty cover, carry pulses at something like 100 metres a second. Slower ones, such as those that carry the ache of a bruise, are much slower.\n\nYour heart also keeps time with electrical pulses, which start in a small patch of special heart cells. Doctors record them with an electrocardiogram, an ECG.\n\nThe cell you used in earlier sessions pushes far too little to bother your body. The electricity that comes from a wall socket is very different. Never touch a socket, a plug pin or a bare wire, and never test anything on mains electricity.",
+     "unit": "sci.body.messages-in-the-body"
+    },
+    {
+     "type": "math",
+     "title": "From centimetres to seconds, and an average",
+     "text": "A table can change your measurement into a time. The time that something takes to fall d metres, starting still, is about the square root of (d x 2 / 9.8) seconds, with d in metres. You do not need to work that out: use this table instead, which was made from it. An average of five numbers also gives a steadier result than a single catch.",
+     "worked": [
+      {
+       "t": "The table:",
+       "eq": "5 cm: 0.10 s;  10 cm: 0.14 s;  15 cm: 0.17 s;  20 cm: 0.20 s;  25 cm: 0.23 s;  30 cm: 0.25 s"
+      },
+      {
+       "t": "Sahana's five catches were 14, 16, 17, 19 and 22 cm. Their total:",
+       "eq": "14 + 16 + 17 + 19 + 22 = 88"
+      },
+      {
+       "t": "Their average:",
+       "eq": "88 / 5 = 17.6 cm"
+      },
+      {
+       "t": "17.6 is between 15 (0.17 seconds) and 20 (0.20 seconds), so her time is about 0.19 seconds. The middle catch, 17 cm, tells almost the same story."
+      },
+      {
+       "t": "A fast nerve carries a pulse at about 100 metres a second. How long to go 2 metres?",
+       "eq": "2 / 100 = 0.02 seconds"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your middle catch with your usual hand was {catchMain} cm. Look in the table for the nearest row. About how many seconds is that?",
+       "a": "Find the closest of 5, 10, 15, 20, 25, 30 centimetres, and read the seconds beside it.",
+       "hint": "Use the nearest row."
+      },
+      {
+       "q": "You caught at {catchMain} cm normally and {catchCount} cm while counting backwards. How many centimetres more, and what does that say?",
+       "a": "Subtract the first from the second. A longer fall while counting suggests that your brain was dividing its attention.",
+       "hint": "Take the smaller from the larger."
+      },
+      {
+       "q": "The 'signal' trip for the whole ruler catch took about 0.17 to 0.2 seconds, but the pulse itself needed only about 0.02 seconds to run down the arm. Where did the rest of the time go?",
+       "a": "Seeing, choosing and starting the muscle all take time, and so does the muscle itself. The trip along the nerves is a small part of the whole.",
+       "hint": "What else happens between seeing and pinching?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jagadish Chandra Bose, with Abala Bose and Sister Nivedita",
+     "when": "Bose 1858 to 1937",
+     "where": "Calcutta (Kolkata), India",
+     "text": "Jagadish Chandra Bose used very sensitive instruments to record how plants respond when they are touched, cut, heated or fed. He studied the touch-me-not plant, called Mimosa pudica in science, thottarsinungi in Tamil, thottavadi in Malayalam and lajwanti in Hindi, whose leaves fold when touched, and showed that a plant's response could be traced like a signal moving along her stem. He designed an instrument called the crescograph to measure the growth of a plant in a tiny amount of time. Today scientists agree that plants send electrical signals, as in the Venus flytrap, and also use chemical messages and moving water to pass news round their bodies, though not all of Bose's claims have held up.",
+     "credit": "His wife, Abala Bose (1864 to 1951), who ran his household and was a pioneer for girls' education in Bengal, supported his work and travelled with him. Sister Nivedita, the Irish-born teacher Margaret Noble, helped him to write and edit his books. Some scientists in London at first doubted his plant experiments. The English physiologist John Burdon-Sanderson had already recorded electrical signals in the Venus flytrap in 1873."
+    },
+    {
+     "type": "history",
+     "title": "Rays, eels and the first battery",
+     "when": "about 46 CE to 1800",
+     "text": "A Roman doctor, Scribonius Largus, wrote about 2,000 years ago that a shock from a torpedo, which is an electric ray, could be used to treat headaches. In Venezuela in 1800, the German explorer Alexander von Humboldt described how fishermen drove horses into a pond of electric eels, so that the eels would use up their strength. The animals called electric eels are really a kind of knifefish. Some of them can give a shock of several hundred volts; a study in 2019 reported up to about 860 volts for one kind. When Alessandro Volta built the first battery in 1800, he described it as an artificial version of the electric organ of the torpedo."
+    },
+    {
+     "type": "open",
+     "q": "Plants send electrical signals. What do the signals say, and how should we describe what plants do with them?",
+     "views": [
+      {
+       "who": "Jagadish Chandra Bose (early 1900s)",
+       "view": "Plants respond to the world and have something like nerves. He thought the line between plants and animals is thinner than most people believed."
+      },
+      {
+       "who": "Researchers in plant neurobiology, such as Stefano Mancuso and Frantisek Baluska",
+       "view": "Plants gather information from many places at once, decide where to grow and send signals through their bodies. They think words from animal biology, such as 'intelligence', are useful for plants."
+      },
+      {
+       "who": "Critics of the idea, such as Lincoln Taiz and co-authors (2019)",
+       "view": "They say that the evidence does not yet show that plants are conscious in the way that animals with brains are, and that using animal words for plants can mislead. Others reply that we do not know what other beings feel, and the question stays open."
+      },
+      {
+       "who": "Researchers on plant learning, such as Monica Gagliano (2014)",
+       "view": "She reported that Mimosa plants learned to stop folding their leaves after harmless repeated drops. Other scientists have debated whether the result can be repeated."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the path of a message from your finger, up to your brain and down to your muscle, with an arrow for each leg of the trip. Write your three middle catches, your times from the table, and what you think made the counting catch different.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "binary",
+   "n": 10,
+   "title": "Counting with switches",
+   "question": "A computer only has switches that are on or off. How can that count, add and show a picture?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of all the things a phone does: calls, photos, games, maps, songs in Tamil, Hindi or any other language. All of it is done by switches that can only be on or off. Look at your hand. Each of your fingers can be up or down too. How many different things can your hand say with its fingers if each one is up or down? Hold the question: you will count it exactly today.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M12 30H32V54H12Z"
+       ],
+       [
+        "fill",
+        "M38 30H58V54H38Z"
+       ],
+       [
+        "paper",
+        "M64 30H84V54H64Z"
+       ],
+       [
+        "fill",
+        "M90 30H110V54H90Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        25,
+        "8"
+       ],
+       [
+        22,
+        46,
+        "0"
+       ],
+       [
+        48,
+        25,
+        "4"
+       ],
+       [
+        48,
+        46,
+        "1"
+       ],
+       [
+        74,
+        25,
+        "2"
+       ],
+       [
+        74,
+        46,
+        "0"
+       ],
+       [
+        100,
+        25,
+        "1"
+       ],
+       [
+        100,
+        46,
+        "1"
+       ],
+       [
+        60,
+        74,
+        "on = 1, off = 0:  4 + 1 = 5"
+       ]
+      ],
+      "caption": "Four switches in a row, with place values 8, 4, 2 and 1. The 4 and the 1 are on, the 8 and the 2 are off. That makes 4 + 1 = 5, written 0101."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Cards, fingers and your own name in switches",
+     "need": "Four cards or paper squares, a pen, your two hands, paper. A friend if you can.",
+     "steps": [
+      {
+       "t": "Write 8, 4, 2 and 1 on the four cards, large and in a row from left to right. Under each, draw a flap: when the card is face up it is 'on' (1), and face down is 'off' (0).",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M12 30H32V54H12Z"
+         ],
+         [
+          "fill",
+          "M38 30H58V54H38Z"
+         ],
+         [
+          "paper",
+          "M64 30H84V54H64Z"
+         ],
+         [
+          "fill",
+          "M90 30H110V54H90Z"
+         ]
+        ],
+        "text": [
+         [
+          22,
+          25,
+          "8"
+         ],
+         [
+          22,
+          46,
+          "0"
+         ],
+         [
+          48,
+          25,
+          "4"
+         ],
+         [
+          48,
+          46,
+          "1"
+         ],
+         [
+          74,
+          25,
+          "2"
+         ],
+         [
+          74,
+          46,
+          "0"
+         ],
+         [
+          100,
+          25,
+          "1"
+         ],
+         [
+          100,
+          46,
+          "1"
+         ],
+         [
+          60,
+          74,
+          "on = 1, off = 0:  4 + 1 = 5"
+         ]
+        ],
+        "caption": "Four switches in a row, with place values 8, 4, 2 and 1. The 4 and the 1 are on, the 8 and the 2 are off. That makes 4 + 1 = 5, written 0101."
+       }
+      },
+      {
+       "t": "Show the number 5: turn up the 4 and the 1. Show 7, then 10, then 13. Find a way to make 0, and the biggest number you can make."
+      },
+      {
+       "t": "Finger counting. On one hand, the thumb is 1, the first finger 2, the middle finger 4, the ring finger 8 and the little finger 16. A finger that is up counts, and a finger that is down does not. Show 3, then 9, then 21. What is the biggest number on one hand?"
+      },
+      {
+       "t": "Write your age in switches (the card way), and the date of your birthday. Then ask a friend to read your fingers when you show their age."
+      },
+      {
+       "t": "Your name in switches. A is 1, B is 2, up to Z which is 26. Pick the first letter of your name. Write its number, and then show it with your five fingers (each letter needs at most five switches)."
+      }
+     ],
+     "record": [
+      {
+       "k": "ageBinary",
+       "label": "Your age written in switches, such as 01010",
+       "unit": ""
+      },
+      {
+       "k": "maxHand",
+       "label": "Biggest number you can show on one hand",
+       "unit": ""
+      },
+      {
+       "k": "maxCards",
+       "label": "Biggest number you can make with the four cards",
+       "unit": ""
+      },
+      {
+       "k": "letterNum",
+       "label": "First letter of your name, its number, and its switches",
+       "unit": ""
+      }
+     ],
+     "safety": "Nothing electrical in this session. Just cards and fingers."
+    },
+    {
+     "type": "predict",
+     "q": "With four switches, each on or off, how many different patterns can you make? (Count 'all off' as one of them.)",
+     "options": [
+      "4, one for each switch",
+      "8",
+      "16"
+     ],
+     "answer": 2,
+     "why": "16. Each switch has two choices, and each extra switch doubles the number of patterns: 2 x 2 x 2 x 2 = 16. They make the numbers 0 to 15. If you answered 4 or 8, you were counting the switches rather than the patterns. In session 3 you saw the same doubling in a truth table. Five switches give 32, which is why one hand counts to 31."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 4
+     },
+     "do": "Tap the four lamps on and off. Read the number for each pattern. Try to make every number from 0 to 15.",
+     "see": "Every number from 0 to 15 has its own pattern of four switches, and no two numbers share one. Look for a pattern in the odd numbers: what is true of their last switch? Count how often the last switch changes, and how often the first one does."
+    },
+    {
+     "type": "know",
+     "title": "Binary, bits, and a chip",
+     "text": "Counting in two's, with places worth 1, 2, 4, 8, 16 and so on, is called binary. It works like counting in tens, but with only two digits, 0 and 1, because the switch has only two states. One switch is called a bit. Eight bits together are a byte, and can show any number from 0 to 255.\n\nEverything a computer holds is turned into numbers. The capital letter A is 65, and B is 66. A photo is a grid of tiny squares, each one a number for how bright it is and in which colour. A song is the height of a sound wave measured thousands of times a second. The letters of every Indian script, from Tamil to Devanagari, have their own numbers in a shared list called Unicode.\n\nA switch in a chip is a transistor, a tiny part that lets a flow through or blocks it, controlled by a small electric signal and not by a hand. The silicon used for it is in between a conductor and an insulator, which is the reason we can turn it on and off. The chip in a modern phone has many billions of transistors, each a tiny switch, and some of them change many times in a second. They are drawn on silicon with light, and each one is far smaller than a hair.\n\nA computer adds, compares and decides by joining switches in the ways you saw in session 3: in series (AND), in parallel (OR), and by a switch that turns the signal around (NOT).",
+     "unit": "sci.chemistry.computers-and-chemistry",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M12 30H32V54H12Z"
+       ],
+       [
+        "fill",
+        "M38 30H58V54H38Z"
+       ],
+       [
+        "paper",
+        "M64 30H84V54H64Z"
+       ],
+       [
+        "fill",
+        "M90 30H110V54H90Z"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        25,
+        "8"
+       ],
+       [
+        22,
+        46,
+        "1"
+       ],
+       [
+        48,
+        25,
+        "4"
+       ],
+       [
+        48,
+        46,
+        "1"
+       ],
+       [
+        74,
+        25,
+        "2"
+       ],
+       [
+        74,
+        46,
+        "0"
+       ],
+       [
+        100,
+        25,
+        "1"
+       ],
+       [
+        100,
+        46,
+        "1"
+       ],
+       [
+        60,
+        74,
+        "8 + 4 + 1 = 13"
+       ]
+      ],
+      "caption": "The same four switches with the 8, 4 and 1 on and the 2 off. That is 8 + 4 + 1 = 13, written 1101."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Reading and adding in binary",
+     "text": "To read a binary number, add up the place values of the switches that are on. To add two binary numbers, add column by column from the right, as in school sums. The only new fact is that 1 + 1 = 10: write 0 and carry the 1.",
+     "worked": [
+      {
+       "t": "Read 1101: the places are 8, 4, 2, 1.",
+       "eq": "8 + 4 + 0 + 1 = 13"
+      },
+      {
+       "t": "Write 6 in switches: 6 is 4 + 2, so the 4 and 2 switches are on.",
+       "eq": "0110"
+      },
+      {
+       "t": "Add 5 and 3 (0101 and 0011). Right column: 1 + 1 = 10, write 0 carry 1. Next: 0 + 1 + the carry 1 = 10, write 0 carry 1. Next: 1 + 0 + carry 1 = 10, write 0 carry 1. Last: 0 + 0 + carry 1 = 1.",
+       "eq": "0101 + 0011 = 1000, which is 8"
+      },
+      {
+       "t": "A circuit that adds two single switches A and B gives two answers. The sum switch is on when A and B are different. The carry switch is on when both are on. This is called a half-adder.",
+       "eq": "1 + 1 = carry 1, sum 0"
+      },
+      {
+       "t": "On a staircase, one switch at the top and another at the bottom both control the same light. The light changes whenever either is flipped, so it is on when the two switches are different. It behaves like the sum switch of a half-adder."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Read 1010, and then 0111.",
+       "a": "1010 is 8 + 2 = 10. 0111 is 4 + 2 + 1 = 7.",
+       "hint": "Add the place values where there is a 1."
+      },
+      {
+       "q": "Write your age {ageBinary} as a number. Was it right? Now write your age plus 1 in switches.",
+       "a": "Add the places of the 1s to check. For the next age, add 1 using the carrying rule.",
+       "hint": "Remember 1 + 1 = 10."
+      },
+      {
+       "q": "Add 6 and 7 in binary (0110 and 0111) and read the answer.",
+       "a": "0110 + 0111 = 1101, which is 13. Right column: 0 + 1 = 1. Next: 1 + 1 = 0 carry 1. Next: 1 + 1 + 1 = 1 carry 1. Last: 0 + 0 + 1 = 1.",
+       "hint": "Work from the right and write down each carry."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ada Lovelace and Charles Babbage",
+     "when": "Lovelace 1815 to 1852",
+     "where": "London",
+     "text": "Charles Babbage designed a big mechanical calculator, the Analytical Engine, which was never completed. Ada Lovelace, a gifted mathematician and the daughter of the poet Lord Byron, translated an article about it in 1843 and added notes that were longer than the article itself. In her notes she set out, step by step, a method by which the machine could work out a series of numbers called Bernoulli numbers. Many people call it the first computer program. She also saw something larger: that a machine which works with numbers could work with anything that can be written as numbers, such as music or pictures.",
+     "credit": "Historians disagree on how much of the method was hers and how much was Babbage's, since they worked together and he had written some early programs of his own. What is certain is that she published the longest and clearest account of how such a machine might be programmed, and the larger idea in her notes is her own."
+    },
+    {
+     "type": "history",
+     "title": "From Pingala's verses to the chip",
+     "when": "about 200 BCE to 1960",
+     "text": "The Indian scholar Pingala, in a book on poetry called the Chandahshastra, described a way of listing every pattern of long and short sounds that is very like counting in binary. Scholars date the book to somewhere between the 3rd and 2nd centuries BCE, though they are not certain. In 1703 Gottfried Leibniz wrote about counting with only 0 and 1. In 1847 George Boole showed that logic could be written like algebra. In 1937, as a student of 21, Claude Shannon showed that switches in series and in parallel could do Boole's logic. This is what you tried in session 3. In 1945 and 1946 six women, Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas and Ruth Lichterman, worked out how to program ENIAC, one of the first electronic computers, and for many years they were hardly mentioned. In 1947 John Bardeen, Walter Brattain and William Shockley made the first transistor at Bell Laboratories. In 1958 and 1959 Jack Kilby and Robert Noyce, working separately, made the first chips with several parts on one piece of material."
+    },
+    {
+     "type": "open",
+     "q": "Chips have gotten smaller and faster for sixty years. How long can this go on, and what comes next?",
+     "views": [
+      {
+       "who": "Gordon Moore, a founder of Intel (1965 and 1975)",
+       "view": "He noticed that the number of parts on a chip doubled about every one to two years, and said it might go on. This is called Moore's law, and it has been a goal for the industry."
+      },
+      {
+       "who": "Many chip engineers today",
+       "view": "Some parts of a chip are now only a few atoms thick, and the doubling is slowing. They are working on new shapes and new ways to stack parts."
+      },
+      {
+       "who": "Researchers in quantum computing and in brain-like computing",
+       "view": "They are trying machines that work in a different way from a row of simple on-off switches. Where they will be better, and where they will not, is not yet clear."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the four switch cards in a row for your age. Under them, write the sum and the answer. Add your own half-adder table for A and B: all four pairs, with a sum switch and a carry switch.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "lamp",
+   "n": 11,
+   "title": "Who lit the lamp?",
+   "question": "Who made the light bulb, and how did light come to my street or my village?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at one bulb in your home. Who made the glass? Who dug or made the metal? Who made the wire, and who made the cell or the power that comes through it? Who put up the pole outside, and who mends it when a storm brings the line down? One small light has thousands of hands in it. Today you meet some of them, and find out how and when light came to places like yours.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M48 20A12 12 0 1 0 72 20A12 12 0 1 0 48 20Z"
+       ],
+       [
+        "cut",
+        "M54 14L66 26M66 14L54 26"
+       ],
+       [
+        "paper",
+        "M52 32H68V40H52Z"
+       ],
+       [
+        "cut",
+        "M60 40L60 50"
+       ],
+       [
+        "cut",
+        "M60 50L20 62M60 50L60 62M60 50L100 62"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        6,
+        "one bulb"
+       ],
+       [
+        20,
+        72,
+        "glass"
+       ],
+       [
+        60,
+        72,
+        "metal"
+       ],
+       [
+        100,
+        72,
+        "power"
+       ],
+       [
+        60,
+        79,
+        "and many hands"
+       ]
+      ],
+      "caption": "A light bulb at the top with lines leading down to the things and people it depends on: glass, metal and power, and many hands."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ask an elder, and mend something",
+     "need": "An older person you can ask (a grandparent, a neighbour, an aunt or uncle). Paper and a pencil. Something battery-powered that no longer works, such as a torch or a toy. Your tester from session 2, a spare cell and a dry cloth.",
+     "steps": [
+      {
+       "t": "Ask your elder: 'When did electricity come to the street, village or town where you grew up? What did you use for light before? What changed when it came?' Write down their words, and the year they give, as exactly as they remember."
+      },
+      {
+       "t": "Ask who the people were who put up the poles or lines, mended them, and made the lamps. Write their jobs, and if you can, their names."
+      },
+      {
+       "t": "Now be the mender. Take the battery-powered thing that does not work and a grown-up. First check the cell: take it out and try it in your tester with the bulb. Then check the bulb on its own in your tester. Then clean any dull or rusty metal contacts with a dry cloth. Then check the switch with your tester as a conductor."
+      },
+      {
+       "t": "Write what you found: the cell, the bulb, a dirty contact, a switch that does not touch, or something else. Fix it if you can, with a grown-up. If it cannot be mended, write why."
+      }
+     ],
+     "record": [
+      {
+       "k": "elderYear",
+       "label": "The year electricity came to your elder's place",
+       "unit": ""
+      },
+      {
+       "k": "beforeLight",
+       "label": "What they used for light before",
+       "unit": ""
+      },
+      {
+       "k": "faultFound",
+       "label": "What was wrong with the thing you mended",
+       "unit": ""
+      },
+      {
+       "k": "mended",
+       "label": "Did you mend it (yes or no)?",
+       "unit": ""
+      }
+     ],
+     "safety": "Mend only things that run on cells. Never open or repair anything that plugs into a wall socket, a phone charger or a power bank, and never touch a loose wire from the wall. Take used cells to a battery collection point if there is one near you, and never put them in a fire."
+    },
+    {
+     "type": "predict",
+     "q": "Who invented the electric light bulb?",
+     "options": [
+      "Thomas Edison, alone",
+      "Joseph Swan, alone",
+      "Many people over about eighty years, with a few famous names on the way"
+     ],
+     "answer": 2,
+     "why": "Many people. Humphry Davy showed an arc light in 1809. Many inventors made glowing-wire bulbs before 1879, and in that year both Joseph Swan in England and Thomas Edison's team in the United States showed bulbs that lasted. Lewis Latimer made the carbon thread better, and wrote an early book on electric lighting. If you said Edison, you gave the name that is told most often, which is a good reason to ask who else was there."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1800,
+      "max": 2030,
+      "start": 1900,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1800,
+         1878.99
+        ],
+        "say": "1800: Volta's pile gives the first steady flow. In 1809 Humphry Davy shows an arc lamp. Bulbs with thin glowing wires are still being tried by many people"
+       },
+       {
+        "at": [
+         1879,
+         1896.99
+        ],
+        "say": "1879: Joseph Swan in England and Thomas Edison's team in the United States both show long-lasting bulbs. In 1882 Lewis Latimer patents a better carbon thread"
+       },
+       {
+        "at": [
+         1897,
+         1901.99
+        ],
+        "say": "1897: a hydro-electric plant starts at Sidrapong, near Darjeeling, among the first in India"
+       },
+       {
+        "at": [
+         1902,
+         1968.99
+        ],
+        "say": "1902: Shivanasamudra, on the Cauvery in Karnataka, begins to make power, for the Kolar Gold Fields. Many towns and big cities get power; most villages still do not"
+       },
+       {
+        "at": [
+         1969,
+         2016.99
+        ],
+        "say": "1969: the Rural Electrification Corporation is set up to lend money for lines to villages. The work goes on for decades"
+       },
+       {
+        "at": [
+         2017,
+         2030
+        ],
+        "say": "2017: the Saubhagya scheme aims to connect every home. In 2018 the government said every village was electrified, by a rule that counts a village as electrified when it has lines and a part of its homes and public places are connected"
+       }
+      ]
+     },
+     "do": "Slide the year from 1800 to 2030. Read what was happening to light in each period.",
+     "see": "Light did not arrive in one day or in one place. A new way to make light came in the 1800s, and getting it to all homes in India took more than a century more. Some of that work is still going on."
+    },
+    {
+     "type": "know",
+     "title": "The bulb, and who was in the room",
+     "text": "An old-style bulb has a thin tungsten wire inside glass, and the wire is heated by the flow until it glows. The hard part was finding a wire that would glow for hundreds of hours and not burn out in a minute. Swan and Edison each tried carbon threads. Lewis Latimer (1848 to 1928), a Black American inventor and the son of people who had escaped slavery, improved how carbon threads were made, in a patent of 1882, and drew the drawings for Alexander Graham Bell's telephone patent. He wrote Incandescent Electric Lighting (1890), a book that taught people how lighting worked.\n\nIn the early 1900s tungsten became the metal of choice, because it can get very hot without melting. The LED, a small crystal that gives out light directly when a flow goes through it, was first made in red by Nick Holonyak in 1962. The bright blue LED, needed for white light, was made in the early 1990s by Isamu Akasaki and Hiroshi Amano, and Shuji Nakamura, who shared the Nobel Prize in Physics in 2014.\n\nHere is what we know so far: there are many other people behind each of these: glassblowers, machine-makers and factory workers, and the invention could not have happened without them.",
+     "unit": "sci.light.light-sources"
+    },
+    {
+     "type": "math",
+     "title": "Watts, units and the cost of light",
+     "text": "The power of a bulb is measured in watts, a number printed on it. A 60 watt bulb uses 60 joules of energy each second. Your electricity bill counts in units, and one unit is one kilowatt-hour, which means 1,000 watts used for one hour. To find the number of units, multiply the watts by the hours and divide by 1,000. Just read the label: do not touch any bulb that is on the wall.",
+     "worked": [
+      {
+       "t": "An old 60 watt bulb that burns for 10 hours uses:",
+       "eq": "60 x 10 = 600 watt-hours = 0.6 units"
+      },
+      {
+       "t": "A 9 watt LED bulb that gives about the same light, burning for 10 hours:",
+       "eq": "9 x 10 = 90 watt-hours = 0.09 units"
+      },
+      {
+       "t": "Say a unit costs 6 rupees (this is only an example: use the rate on your own bill). The old bulb's cost for one 10-hour evening:",
+       "eq": "0.6 x 6 = 3.6 rupees"
+      },
+      {
+       "t": "The LED's cost for the same evening:",
+       "eq": "0.09 x 6 = 0.54 rupees"
+      },
+      {
+       "t": "Over 30 days the old bulb costs about 108 rupees and the LED about 16 rupees.",
+       "eq": "3.6 x 30 = 108;  0.54 x 30 = 16.2"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Find the label on one bulb or tubelight at home. How many watts is it? If it is on for 5 hours, how many units does it use?",
+       "a": "Multiply watts by 5, then divide by 1,000.",
+       "hint": "watts x hours / 1000"
+      },
+      {
+       "q": "Your family's four lights are 9 watts each, and are on for 6 hours. How many units is that?",
+       "a": "4 x 9 = 36 watts. 36 x 6 = 216 watt-hours, which is 0.216 units.",
+       "hint": "First find the watts of all four together."
+      },
+      {
+       "q": "Why do you think a power company wants people to switch to LED bulbs, even though it sells less electricity because of it?",
+       "a": "Many answers are right. One is that meeting the evening peak needs big and costly power stations, and LED bulbs lower the peak.",
+       "hint": "Think of what happens at 7 in the evening when every home turns on lights."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "A. Lalitha, Rajeshwari Chatterjee and Edith Clarke",
+     "when": "Lalitha 1919 to 1979; Chatterjee 1922 to 2010; Clarke 1883 to 1959",
+     "where": "Chennai, Bengaluru and the United States",
+     "text": "A. Lalitha, born in Chennai in 1919, was married young, was widowed in her teens and raised her baby daughter. She then studied electrical engineering at the College of Engineering, Guindy, in Chennai, where she and a few other women were taught alongside men, and she became one of India's first women engineers. She worked on electrical equipment in the 1940s and 1950s, and reports say she worked on the design of a generator project for the Bhakra Nangal dam.\n\nRajeshwari Chatterjee (1922 to 2010) grew up in Karnataka and studied at the Indian Institute of Science in Bengaluru, then in the United States. She went on to teach at the Institute and led work on radio and microwave engineering for many years.\n\nEdith Clarke, an American, was the first woman to receive a master's degree in electrical engineering from MIT, in 1919. She invented a calculator for working out power-line problems, patented in 1925, and in 1947 she became a professor of electrical engineering in Texas, among the first women to be one in the United States.",
+     "credit": "Each had to break a rule that said engineering was for men. Their work was less well known than that of men who did similar jobs, and we still know less about their lives than we should."
+    },
+    {
+     "type": "history",
+     "title": "Light for villages, and the mend-it habit",
+     "when": "1897 to today",
+     "text": "India's first big hydro-electric plants were built to feed cities and industry: Sidrapong near Darjeeling started in 1897, and Shivanasamudra on the Cauvery began making power in 1902 for the Kolar Gold Fields. For most of the next century many villages had no electricity. In 1969 the Rural Electrification Corporation was set up to fund village lines. In 2017 the Saubhagya scheme aimed to bring a connection to every home, and in 2018 the government said every village was electrified, by a rule that counts a village as electrified when it has lines and a share of its homes and public places connected. That does not always mean all homes have power, or that the power is steady.\n\nOther work was done by people in small groups. The centre at Tilonia in Rajasthan, later called the Barefoot College, was started by Bunker Roy in 1972 and has trained village women, many of them grandmothers with little schooling, to build and mend solar lamps. In India it is easy to find a repair shop for almost anything, from a fan to a phone. Markets such as Ritchie Street in Chennai and Lamington Road in Mumbai are known for electronics and for mending. The word jugaad is used for a quick clever fix with what you have. These repairers keep things in use for years, which also means fewer things thrown away."
+    },
+    {
+     "type": "open",
+     "q": "Should light for villages come from the big grid, or from small solar lamps and village systems?",
+     "views": [
+      {
+       "who": "Government electricity boards and the Saubhagya scheme",
+       "view": "Lines from the grid give power to run pumps and machines as well as lights, and give steady power if the lines are well kept."
+      },
+      {
+       "who": "Groups such as the Barefoot College and SELCO (founded in Bengaluru in 1995 by Neha Juneja and Harish Hande)",
+       "view": "Small solar systems can reach places the grid does not, and people in the village can own, mend and run them."
+      },
+      {
+       "who": "Many villagers themselves",
+       "view": "What they want depends on what they use power for. A family that needs light for studying at night may prefer a lamp now, and a farmer who wants a pump may need a grid line."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a page called 'Who lit my lamp?' Put your elder's story, with the year, and the names of the people behind it. Draw a timeline from 1800 to today with at least six dates on it. Write your mending story: what was wrong, and what you did.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "n": 12,
+   "title": "Make a quiz board that lights up",
+   "question": "Can I use everything I have learned to build something real that my family can use?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the page in your notebook where your torch first lit, then at the last session's timeline. In twelve sessions you have made loops, switches and testers, a magnet that switches off, a motor and a spark. Today you put some of these together and make a real thing. Your job: a board that asks four questions and lights a bulb when someone picks the right answer.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 6H112V62H8Z"
+       ],
+       [
+        "fill",
+        "M14 11H24V17H14Z"
+       ],
+       [
+        "fill",
+        "M96 35H106V41H96Z"
+       ],
+       [
+        "fold",
+        "M24 14L96 38"
+       ],
+       [
+        "fill",
+        "M14 23H24V29H14Z"
+       ],
+       [
+        "fill",
+        "M96 11H106V17H96Z"
+       ],
+       [
+        "fold",
+        "M24 26L96 14"
+       ],
+       [
+        "fill",
+        "M14 35H24V41H14Z"
+       ],
+       [
+        "fill",
+        "M96 47H106V53H96Z"
+       ],
+       [
+        "fold",
+        "M24 38L96 50"
+       ],
+       [
+        "fill",
+        "M14 47H24V53H14Z"
+       ],
+       [
+        "fill",
+        "M96 23H106V29H96Z"
+       ],
+       [
+        "fold",
+        "M24 50L96 26"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        15.5,
+        "1"
+       ],
+       [
+        19,
+        27.5,
+        "2"
+       ],
+       [
+        19,
+        39.5,
+        "3"
+       ],
+       [
+        19,
+        51.5,
+        "4"
+       ],
+       [
+        101,
+        15.5,
+        "A"
+       ],
+       [
+        101,
+        27.5,
+        "B"
+       ],
+       [
+        101,
+        39.5,
+        "C"
+       ],
+       [
+        101,
+        51.5,
+        "D"
+       ],
+       [
+        60,
+        72,
+        "dashed lines: wires hidden behind a paper cover"
+       ]
+      ],
+      "caption": "A card with four foil pads on the left, numbered 1 to 4, and four foil pads on the right, lettered A to D. Dashed lines show insulated wires joining each left pad to one right pad in a mixed-up order."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build the quiz board",
+     "need": "A piece of stiff card about the size of a school notebook. Kitchen foil. Four lengths of thin plastic-covered wire, each about 30 centimetres, with 1 centimetre of plastic taken off both ends (a grown-up does this; any left over from session 6 will do). Tape. Your cell, bulb and two more lengths of wire for probes. A sheet of paper to cover the wires. A pen.",
+     "steps": [
+      {
+       "t": "Write four questions about what you have learned, one on each line down the left side of the card, such as 'Which part of a bulb glows?' or 'What do two cells in a row add?'. Write each answer on a separate scrap, then shuffle them and write them down the right side in a mixed order, with letters A to D."
+      },
+      {
+       "t": "Stick a small square of foil beside each question and each answer, about as big as a postage stamp. These are the pads. Check that no pad touches another.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M8 6H112V62H8Z"
+         ],
+         [
+          "fill",
+          "M14 11H24V17H14Z"
+         ],
+         [
+          "fill",
+          "M96 35H106V41H96Z"
+         ],
+         [
+          "fold",
+          "M24 14L96 38"
+         ],
+         [
+          "fill",
+          "M14 23H24V29H14Z"
+         ],
+         [
+          "fill",
+          "M96 11H106V17H96Z"
+         ],
+         [
+          "fold",
+          "M24 26L96 14"
+         ],
+         [
+          "fill",
+          "M14 35H24V41H14Z"
+         ],
+         [
+          "fill",
+          "M96 47H106V53H96Z"
+         ],
+         [
+          "fold",
+          "M24 38L96 50"
+         ],
+         [
+          "fill",
+          "M14 47H24V53H14Z"
+         ],
+         [
+          "fill",
+          "M96 23H106V29H96Z"
+         ],
+         [
+          "fold",
+          "M24 50L96 26"
+         ]
+        ],
+        "text": [
+         [
+          19,
+          15.5,
+          "1"
+         ],
+         [
+          19,
+          27.5,
+          "2"
+         ],
+         [
+          19,
+          39.5,
+          "3"
+         ],
+         [
+          19,
+          51.5,
+          "4"
+         ],
+         [
+          101,
+          15.5,
+          "A"
+         ],
+         [
+          101,
+          27.5,
+          "B"
+         ],
+         [
+          101,
+          39.5,
+          "C"
+         ],
+         [
+          101,
+          51.5,
+          "D"
+         ],
+         [
+          60,
+          72,
+          "dashed lines: wires hidden behind a paper cover"
+         ]
+        ],
+        "caption": "A card with four foil pads on the left, numbered 1 to 4, and four foil pads on the right, lettered A to D. Dashed lines show insulated wires joining each left pad to one right pad in a mixed-up order."
+       }
+      },
+      {
+       "t": "Join each question to its right answer. Tape one stripped end of a wire to the foil pad of the question so that bare metal touches the foil, and tape the other stripped end to the pad of the right answer. Do the same for the other three. The plastic on the wires keeps them apart where they cross. Do the wires cross? That is fine, as you learned in session 2."
+      },
+      {
+       "t": "Cover the wires with the sheet of paper, stuck at the edges, so no one can see which pad goes to which."
+      },
+      {
+       "t": "Make the tester from the earlier sessions, with the cell and the bulb in a loop and two free wire ends, one at each end, as probes.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "cut",
+          "M14 16L54 16"
+         ],
+         [
+          "cut",
+          "M66 16L106 16"
+         ],
+         [
+          "paper",
+          "M54 16A6 6 0 1 0 66 16A6 6 0 1 0 54 16Z"
+         ],
+         [
+          "cut",
+          "M56.5 12.5L63.5 19.5M63.5 12.5L56.5 19.5"
+         ],
+         [
+          "cut",
+          "M106 16L106 60"
+         ],
+         [
+          "cut",
+          "M106 60L14 60"
+         ],
+         [
+          "cut",
+          "M14 60L14 41"
+         ],
+         [
+          "cut",
+          "M14 35L14 16"
+         ],
+         [
+          "dark",
+          "M7 33.5H21V34.9H7Z"
+         ],
+         [
+          "dark",
+          "M10.5 40H17.5V42.6H10.5Z"
+         ],
+         [
+          "paper",
+          "M11 8A3 3 0 1 0 17 8A3 3 0 1 0 11 8Z"
+         ],
+         [
+          "paper",
+          "M103 8A3 3 0 1 0 109 8A3 3 0 1 0 103 8Z"
+         ]
+        ],
+        "text": [
+         [
+          1,
+          36.0,
+          "+"
+         ],
+         [
+          1,
+          45.0,
+          "-"
+         ],
+         [
+          60,
+          74,
+          "tester with two probes"
+         ]
+        ],
+        "caption": "The cell and bulb tester from the earlier sessions, with two probe wires to touch to the pads of the quiz board."
+       }
+      },
+      {
+       "t": "Test it yourself. Touch one probe on a question pad and the other on an answer pad. The bulb glows only when the two pads are joined by a wire. If the bulb is dark for a right answer, check: is the tape pressing the bare metal on the foil? Is the cell good? Fix what is wrong."
+      },
+      {
+       "t": "Give it to a family member. Ask them to try each question once, and count how many they get right on the first try."
+      }
+     ],
+     "record": [
+      {
+       "k": "nQuestions",
+       "label": "How many questions are on your board",
+       "unit": "questions"
+      },
+      {
+       "k": "rightFirst",
+       "label": "How many a family member got right on the first try",
+       "unit": "questions"
+      },
+      {
+       "k": "faultFixed",
+       "label": "One thing that did not work at first, and how you fixed it",
+       "unit": ""
+      }
+     ],
+     "safety": "Only the one ordinary cell. Never connect any part of the board to anything that plugs into a wall socket. If you want a night-light (see 'know'), a grown-up buys and checks the LED and the resistor."
+    },
+    {
+     "type": "predict",
+     "q": "You have four questions and four answers. In how many different ways could you wire each question to a different answer?",
+     "options": [
+      "4 ways, one for each question",
+      "12 ways",
+      "24 ways"
+     ],
+     "answer": 2,
+     "why": "24. The first question can go to any of 4 answers. The second can go to any of the 3 left. The third has 2 left, and the last has only 1. So the number of ways is 4 x 3 x 2 x 1 = 24. If you said 4 or 12, you can see why: it is easy to count a few ways and stop. The number grows much faster than you would guess."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number of questions on the board",
+      "min": 2,
+      "max": 8,
+      "start": 4,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         2,
+         2.99
+        ],
+        "say": "2 questions: 2 ways to wire them"
+       },
+       {
+        "at": [
+         3,
+         3.99
+        ],
+        "say": "3 questions: 6 ways"
+       },
+       {
+        "at": [
+         4,
+         4.99
+        ],
+        "say": "4 questions: 24 ways"
+       },
+       {
+        "at": [
+         5,
+         5.99
+        ],
+        "say": "5 questions: 120 ways"
+       },
+       {
+        "at": [
+         6,
+         6.99
+        ],
+        "say": "6 questions: 720 ways"
+       },
+       {
+        "at": [
+         7,
+         7.99
+        ],
+        "say": "7 questions: 5,040 ways"
+       },
+       {
+        "at": [
+         8,
+         8.99
+        ],
+        "say": "8 questions: 40,320 ways"
+       }
+      ]
+     },
+     "do": "Slide the number of questions up from 2 to 8 and read how many ways of wiring them there are.",
+     "see": "Each new question multiplies the ways, rather than adding to them. With 8 questions there are 40,320 ways. That is why a guesser who touches pads at random almost never gets all the answers right, and why a board with more questions is so much harder to cheat."
+    },
+    {
+     "type": "know",
+     "title": "Your wires are a memory",
+     "text": "A quiz board is a very small computer memory. The answers are not stored in any bulb or cell: they are stored in where the wires go. Nothing can change them unless someone moves a wire. A chip that has its facts fixed in this way when it is made is called a read-only memory, or ROM, and it keeps them with no power at all.\n\nWhen you touch the probes to two pads, you close a loop that you built yourself: cell, probe, pad, wire, pad, probe, bulb. You tested for a closed loop in session 1, the conductor in session 2, and you used the foil, the wire and the plastic as they were meant to be used. Many computer keyboards work like a board of crossing wires, with a tiny switch at each crossing, which the keyboard's chip checks row by row.\n\nIf you want to go further, you can make a night-light. With a grown-up, buy a red LED and a 100 ohm resistor, and connect them in series with two 1.5 volt cells in series and a paper-clip switch. An LED lets the flow through in one direction only, so the longer leg goes towards the plus end. The resistor holds the flow back, so that the LED is not burnt out. Cover the LED with a paper lantern. A red LED takes about 2 volts, and the two cells give 3, so the resistor takes up the other 1 volt. Never connect an LED straight to a cell without a resistor.",
+     "unit": "sci.electricity.microcontrollers",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M14 16L54 16"
+       ],
+       [
+        "cut",
+        "M66 16L106 16"
+       ],
+       [
+        "paper",
+        "M54 16A6 6 0 1 0 66 16A6 6 0 1 0 54 16Z"
+       ],
+       [
+        "cut",
+        "M56.5 12.5L63.5 19.5M63.5 12.5L56.5 19.5"
+       ],
+       [
+        "cut",
+        "M106 16L106 60"
+       ],
+       [
+        "cut",
+        "M106 60L14 60"
+       ],
+       [
+        "cut",
+        "M14 60L14 41"
+       ],
+       [
+        "cut",
+        "M14 35L14 16"
+       ],
+       [
+        "dark",
+        "M7 33.5H21V34.9H7Z"
+       ],
+       [
+        "dark",
+        "M10.5 40H17.5V42.6H10.5Z"
+       ],
+       [
+        "paper",
+        "M11 8A3 3 0 1 0 17 8A3 3 0 1 0 11 8Z"
+       ],
+       [
+        "paper",
+        "M103 8A3 3 0 1 0 109 8A3 3 0 1 0 103 8Z"
+       ]
+      ],
+      "text": [
+       [
+        1,
+        36.0,
+        "+"
+       ],
+       [
+        1,
+        45.0,
+        "-"
+       ],
+       [
+        60,
+        74,
+        "tester with two probes"
+       ]
+      ],
+      "caption": "The cell and bulb tester from the earlier sessions, with two probe wires to touch to the pads of the quiz board."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Counting the ways, and the chance of a lucky guess",
+     "text": "The number of ways to put n things in order is n x (n - 1) x (n - 2) and so on down to 1. It is called 'n factorial', and written n!. A chance is a fraction: the number of ways to be right, divided by the number of ways it could go.",
+     "worked": [
+      {
+       "t": "For 3 questions the ways are:",
+       "eq": "3 x 2 x 1 = 6"
+      },
+      {
+       "t": "For 4 questions:",
+       "eq": "4 x 3 x 2 x 1 = 24"
+      },
+      {
+       "t": "For 5 questions:",
+       "eq": "5 x 4 x 3 x 2 x 1 = 120"
+      },
+      {
+       "t": "A guesser tries a question blind and has a 1 in 4 chance of a right answer. To get all four right by guessing, they need to match the one wiring out of 24.",
+       "eq": "1 / 24, which is a bit more than 4 in 100"
+      },
+      {
+       "t": "For the LED: the resistor takes the 1 volt that is left. With a 100 ohm resistor, the flow is volts divided by ohms.",
+       "eq": "1 / 100 = 0.01 amps, which is 10 milliamps"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many ways to wire 6 questions to 6 answers?",
+       "a": "6 x 5 x 4 x 3 x 2 x 1 = 720.",
+       "hint": "Multiply down from 6 to 1."
+      },
+      {
+       "q": "Your board had {nQuestions} questions. A family member got {rightFirst} right on the first try. What fraction is that? Is it more or less than guessing would give?",
+       "a": "Write {rightFirst} out of {nQuestions}. Guessing gives about 1 in {nQuestions} for the first guess, so a larger fraction than that means they were using what they knew.",
+       "hint": "Compare with one in the number of questions."
+      },
+      {
+       "q": "Two cells give 3 volts, a red LED takes 2, and the resistor is 150 ohms. What flow does the resistor allow?",
+       "a": "The resistor takes 1 volt, so 1 / 150 is about 0.0067 amps, or about 7 milliamps.",
+       "hint": "Volts left over divided by ohms."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anna Mani and Arvind Gupta",
+     "when": "Mani 1918 to 2001; Gupta, born in 1953",
+     "where": "Peermade in Kerala, Pune and Delhi",
+     "text": "Anna Mani was born in Peermade in Kerala. She studied physics, worked in the laboratory of C. V. Raman, and then led work at the Indian Meteorological Department in Pune, where she helped to design and build instruments for measuring wind and sunshine, so that India did not have to buy them from other countries. She did research for Raman too, but was not given a doctorate for it, because she did not have the master's degree that the rule asked for. Arvind Gupta, an engineer from IIT Kanpur, left a job to show children how to make science toys from waste: matchsticks, straws, bottle caps and other waste. He has been honoured with a Padma Shri and gives away his ideas freely.",
+     "credit": "Instrument makers and repairers, who are mostly men and women with no degrees, and who rarely appear in any history, built and kept running much of the equipment of every laboratory."
+    },
+    {
+     "type": "open",
+     "q": "What should happen to old cells, phones and gadgets when they stop working: mend, recycle or throw away?",
+     "views": [
+      {
+       "who": "Right to repair campaigners",
+       "view": "Makers should supply parts, tools and guides, so that people and local repair shops can mend things. In 2022 India's Department of Consumer Affairs began a Right to Repair framework."
+      },
+      {
+       "who": "Some makers of devices",
+       "view": "They say that safety, water-proofing and the small size of modern devices make mending harder, and that some repairs are risky, especially for batteries."
+      },
+      {
+       "who": "The informal workers who take apart old electronics, for example in places such as Seelampur in Delhi",
+       "view": "Many families earn a living by taking things apart and selling the metal. The work is skilled but often dangerous, because of fumes and sharp metal, and these workers are seldom included when rules are written."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Take a photo or draw your finished board. Write a page that says how it works, as if teaching a younger child. List the three things from this book that you used. Write one question about electricity that you still cannot answer.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Hardware Book",
+  "closing": "By the end your child has a book in their own hand: a labelled torch and a foil lamp, a table of what carries a flow and what blocks it, series and parallel loops they built, a staircase of volts, a record of how thin things hold back a flow, an electromagnet graph, notes on a motor and a generator, a static experiment, their own reaction time worked out from a ruler, their age and name written in switches, an elder's story of how light came to their place and a repair they made, and one real thing they built: a quiz board that lights a bulb for the right answer. They also have a list of questions that nobody has finished answering."
+ }
+}

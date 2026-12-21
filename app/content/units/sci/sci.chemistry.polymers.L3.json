@@ -31,13 +31,13 @@
   {
    "term": "Molecule",
    "meaning": "A molecule is a group of atoms held tightly together. It is the smallest piece of a substance that is still that substance.",
-   "example": "One water molecule is one oxygen atom joined to two hydrogen atoms.",
+   "example": "One water molecule, H2O, is one oxygen atom joined to two hydrogen atoms.",
    "art": "A drop of water with a zoom-in showing one big ball joined to two small balls."
   },
   {
    "term": "Polymer",
    "meaning": "A polymer is a very long molecule made of many small pieces joined end to end, like beads on a string. A polymer can have thousands of pieces.",
-   "example": "The plastic of a milk packet is a polymer. So is the silk in a silk saree.",
+   "example": "The plastic of a milk packet is a polymer. So is the silk in a silk saree. Polythene is made when many ethene molecules join: n CH2=CH2 → (CH2−CH2)n.",
    "art": "A long string of beads coiled loosely on a table, with the label 'one polymer molecule'."
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "term": "Borax",
-   "meaning": "Borax is a white powder that dissolves in water. In India it is also called suhaga. Dissolved borax can tie certain polymer chains together. It is harmful if swallowed, so a grown-up handles it.",
+   "meaning": "Borax is a white powder that dissolves in water. In India it is also called suhaga. In water it forms borate ions, B(OH)4−, which can tie certain polymer chains together. It is harmful if swallowed, so a grown-up handles it.",
    "example": "A few spoons of borax water turn runny white glue into slime.",
    "art": "A small labelled jar of white powder next to a cup of water and a teaspoon."
   },
@@ -97,8 +97,26 @@
   {
    "term": "Vulcanised rubber",
    "meaning": "Vulcanised rubber is rubber that has been heated with sulfur. The sulfur makes cross-links between the rubber chains, so the rubber stays springy in heat and cold.",
-   "example": "Bicycle tyres and car tyres are made of vulcanised rubber.",
+   "example": "Bicycle tyres and car tyres are made of vulcanised rubber. The sulfur ties are short bridges: chain–S–S–chain.",
    "art": "A bicycle tyre with a zoom-in circle showing wavy chains joined by small yellow dots."
+  },
+  {
+   "term": "Electron",
+   "meaning": "An electron is a tiny piece with a minus charge. Electrons move around the centre of every atom, in layers called shells.",
+   "example": "A hydrogen atom has one electron. An oxygen atom has eight.",
+   "art": "A big ball with a plus sign in the middle. Tiny blue dots with minus signs move round it along several rings, each dot with a small curved arrow. Notebook style, plain background. Label: electrons."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A shell is one of the layers where an atom's electrons sit. The first shell holds 2 electrons. The next two hold 8 each.",
+   "example": "Carbon has 6 electrons. 2 sit in the first shell and 4 in the second.",
+   "art": "An atom picture: a ball with a plus sign in the middle, two rings round it. The inner ring holds 2 dots, the outer ring 4 dots. Dots sit on the rings. Label: shells."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An ion is an atom or a group of atoms with a charge, because it has gained or lost electrons.",
+   "example": "A sodium atom that gives away one electron becomes a sodium ion, with a plus charge.",
+   "art": "A sodium atom with its outer dot floating away from the outer ring, shown with a dotted arrow. A plus sign sits beside the atom, and the floating dot carries a minus sign. Notebook style."
   }
  ],
  "explanations": [
@@ -107,7 +125,7 @@
    "status": "defined",
    "context": "This card says what a polymer is. Remember how the glue dripped slowly and made threads.",
    "definition": "A polymer is a very long molecule made of many small pieces, called monomers, joined end to end by chemical bonds.",
-   "description": "Most molecules are tiny and short. A water molecule has just 3 atoms. A polymer molecule can have tens of thousands of atoms in a row. It is thousands of times longer than it is wide. Polymers are still far too small to see. But their length changes how a material behaves. Materials made of polymers bend, stretch, make threads and are hard to tear.",
+   "description": "A polymer is a very long molecule made of many small pieces, called monomers, joined end to end by chemical bonds. Most molecules are tiny and short. A water molecule has just 3 atoms. A polymer molecule can have tens of thousands of atoms in a row. It is thousands of times longer than it is wide. Polymers are still far too small to see. Polythene is made when many ethene molecules join: n CH2=CH2 → (CH2−CH2)n. Here n is a huge number, so small gas molecules become one very long chain. The length of the chains changes how a material behaves. Materials made of polymers bend, stretch, make threads and are hard to tear.",
    "examples": [
     "The plastic in a milk packet, called polythene, is long chains of carbon atoms with hydrogen atoms along their sides.",
     "Starch in rice and atta is long chains of glucose, a sugar.",
@@ -123,14 +141,372 @@
      "explanation": "Said they are truly very long molecules. Many chemists opposed him for years until the evidence won."
     }
    ],
-   "art": "A short water molecule of three balls beside a very long chain of balls that winds right across the page."
+   "art": "A short water molecule of three balls beside a very long chain of balls that winds right across the page.",
+   "tier": "req",
+   "more": [
+    "To see why atoms join, look inside one. Every atom has a centre called the nucleus, with plus charge, and electrons with minus charge around it.",
+    "The electrons sit in shells. The first shell holds 2 electrons, the next holds 8, and the third holds 8 more. A whole atom has as many electrons as plus charges in its nucleus.",
+    {
+     "type": "atom",
+     "title": "Hydrogen, carbon and oxygen atoms",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron: 1"
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4"
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6"
+      }
+     ]
+    },
+    "The outer shell decides what an atom does. Hydrogen needs one more electron to fill its shell. Carbon needs four more. Oxygen needs two more.",
+    "Atoms with a gap in their outer shell often share electrons. Each shared pair fills a gap in both atoms and holds them together. This is a bond.",
+    "A water molecule has just 3 atoms. Oxygen shares one pair with each hydrogen.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair of electrons with each hydrogen. Every atom now has a full outer shell."
+    },
+    "Polythene is made from ethene. In ethene, two carbon atoms share two pairs of electrons, a double bond, and each carbon also holds two hydrogens.",
+    {
+     "type": "molecule",
+     "title": "An ethene molecule",
+     "formula": "CH2=CH2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": 0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "The two carbons share two pairs, so they are joined by a double bond. Each carbon also shares one pair with each of its two hydrogens."
+    },
+    "When many ethene molecules join, one of the two shared pairs between the carbons opens. Each carbon uses it to bond with the next carbon in the row.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n CH2=CH2 → (CH2−CH2)n",
+       "say": "n is a huge number. n ethene molecules, each with a double bond, become one long chain of carbons joined by single bonds. Here is a short piece of it.",
+       "pic": [
+        {
+         "formula": "CH2=CH2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": 0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "(CH2−CH2)n",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0.6,
+           "valence": 3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.2,
+           "y": 0.6,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 3.3,
+           "y": 0,
+           "valence": 3
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.8,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           1,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           3,
+           10,
+           1
+          ],
+          [
+           3,
+           11,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why long chains tangle",
    "status": "defined",
    "context": "This card explains the Noodles and Rice model. In it, you lifted cooked rice and cooked noodles with a fork. The rice grains fell off, and the noodles came up in one clump.",
    "definition": "Long chain molecules wind around each other and tangle. A pull on one chain drags its neighbours along.",
-   "description": "Small molecules, like water or sugar, slide past each other easily. That is why water pours fast. Long chains cannot slide past each other easily. They are wound together like cooked noodles in a bowl. So a liquid made of long chains, like glue, flows slowly and makes threads. A solid made of long chains, like a plastic bag, can stretch instead of breaking at once.",
+   "description": "Long chains tangle, and tangled chains drag each other along. Small molecules, like water or sugar, slide past each other easily. That is why water pours fast. Long chains cannot slide past each other easily. They are wound together like cooked noodles in a bowl. So a liquid made of long chains, like glue, flows slowly and makes threads. A solid made of long chains, like a plastic bag, can stretch instead of breaking at once.",
    "examples": [
     "Lift a forkful of rice and the grains fall off. Lift a forkful of noodles, or idiyappam, and a whole clump hangs down.",
     "Honey flows slowly too, but it breaks into drops. Glue makes long threads because its molecules are long chains."
@@ -145,14 +521,57 @@
      "explanation": "In the 1920s he argued that they are truly giant molecules with strong bonds along the whole chain. He was doubted at first and won the Nobel Prize in 1953."
     }
    ],
-   "art": "Two bowls: a fork lifting a hanging clump of noodles from one, and a spoon of loose rice grains from the other."
+   "art": "Two bowls: a fork lifting a hanging clump of noodles from one, and a spoon of loose rice grains from the other.",
+   "tier": "req",
+   "more": [
+    "Small molecules, like water, are only a few atoms joined. They slide past each other easily.",
+    {
+     "type": "molecule",
+     "title": "A small molecule: water",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Three atoms only. Many of these can pass each other with no tangling, so water pours fast."
+    },
+    "A polymer chain is like thousands of these pieces in a row, so it is long enough to wind round its neighbours."
+   ]
   },
   {
    "concept": "How borax turns glue into slime",
    "status": "defined",
    "context": "This card explains what happened in the borax test. Remember how the glue clumped as you stirred in borax water.",
    "definition": "Borax in water makes cross-links: ties that join the glue's long molecules to each other. Many tied chains make one stretchy net, which is slime.",
-   "description": "In glue, the long chains are loose. They tangle, but they can slowly slide apart, so glue flows. Borax ties one chain to another at a few places along its length. Soon every chain is tied to others, and the whole cup becomes one net. That is why the glue suddenly clumped. More borax makes more ties, so the slime is firmer and spreads less. The ties in slime keep breaking and joining again. Pull slowly, and the ties have time to let go and re-join, so slime stretches. Pull fast, and they break before they can re-join, so slime snaps.",
+   "description": "Borax ties the glue's long chains to each other, and tied chains make slime. In glue, the long chains are loose. They tangle, but they can slowly slide apart, so glue flows. Borax ties one chain to another at a few places along its length. In water, borax breaks up: Na2B4O7 + 7 H2O → 4 B(OH)3 + 2 NaOH, and then B(OH)3 + 2 H2O ⇌ B(OH)4− + H3O+. This says that the borate ion, B(OH)4−, is the piece that ties one chain to another. Soon every chain is tied to others, and the whole cup becomes one net. That is why the glue suddenly clumped. More borax makes more ties, so the slime is firmer and spreads less. The ties in slime keep breaking and joining again. Pull slowly, and the ties have time to let go and re-join, so slime stretches. Pull fast, and they break before they can re-join, so slime snaps.",
    "examples": [
     "In the borax test, the cup with the most borax water gave the firmest slime, which spread least on the plate.",
     "Slime pulled slowly made a long thread. Pulled with a quick tug, it snapped with a clean edge."
@@ -167,14 +586,620 @@
      "explanation": "In 1839 he found that heating rubber with sulphur makes strong, lasting links between chains. His rubber does not flow, unlike slime."
     }
    ],
-   "art": "Three zoom-in circles: loose tangled chains, chains with a few dots tying them, and chains with many dots tying them into a tight net."
+   "art": "Three zoom-in circles: loose tangled chains, chains with a few dots tying them, and chains with many dots tying them into a tight net.",
+   "tier": "rec",
+   "more": [
+    "Borax is a salt. It has the metal sodium and the element boron, with oxygen. In water it breaks into pieces. Two of them matter here: boric acid, B(OH)3, and sodium hydroxide, NaOH.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na2B4O7 + 7 H2O → 4 B(OH)3 + 2 NaOH",
+       "say": "Borax takes in 7 waters. It gives 4 boric acids and 2 sodium hydroxides. Count the atoms on each side: 2 sodium, 4 boron, 14 oxygen and 14 hydrogen."
+      }
+     ]
+    },
+    "Boric acid is one boron atom bonded to three OH groups. Each OH is an oxygen sharing one pair with a hydrogen. Boron shares three pairs, one with each oxygen.",
+    {
+     "type": "molecule",
+     "title": "Boric acid, B(OH)3",
+     "formula": "B(OH)3",
+     "atoms": [
+      {
+       "el": "B",
+       "z": 5,
+       "x": 0,
+       "y": 0,
+       "valence": 3
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -0.575,
+       "y": 1.0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -0.575,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.0,
+       "y": 0.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": 1.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": -1.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       2,
+       5,
+       1
+      ],
+      [
+       3,
+       6,
+       1
+      ]
+     ],
+     "say": "Boron shares one pair with each of three oxygens. Each oxygen shares one pair with a hydrogen."
+    },
+    "Sodium hydroxide is held in a crystal by plus and minus charges. In water, sodium gives one electron to OH, so the two pieces float apart as ions. An ion is an atom or group with a charge.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na + OH → Na^+ + OH^−",
+       "say": "Sodium hands its one outer electron to the OH group. Sodium becomes a plus ion. The OH group becomes a minus ion, with one extra electron.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "formula": "OH",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "atom",
+     "title": "The sodium ion",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "Sodium lost its one outer electron. It now has 10 electrons: 2, 8. It has 11 plus charges, so it is +1."
+      }
+     ]
+    },
+    "Next, boric acid reacts with water. It takes an OH from a water molecule and sends out a hydrogen ion. That makes the borate ion, B(OH)4−, which is the piece that ties chains together.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "B(OH)3 + 2 H2O ⇌ B(OH)4^− + H3O^+",
+       "say": "Boric acid and two waters become the borate ion and a hydronium ion. Count the atoms: 1 boron, 5 oxygen and 7 hydrogen on each side. The two-way arrow means the change runs both ways.",
+       "pic": [
+        {
+         "formula": "B(OH)3",
+         "atoms": [
+          {
+           "el": "B",
+           "z": 5,
+           "x": 0,
+           "y": 0,
+           "valence": 3
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.575,
+           "y": 1.0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.575,
+           "y": -1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 0.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": -1.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           2,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "B(OH)4^−",
+         "atoms": [
+          {
+           "el": "B",
+           "z": 5,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -2.05
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 2.05
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.05,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ],
+          [
+           2,
+           6,
+           1
+          ],
+          [
+           3,
+           7,
+           1
+          ],
+          [
+           4,
+           8,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.575,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.575,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The borate ion has one extra electron, which gives it a minus charge. H3O+ is a water molecule with an extra hydrogen ion on it, which gives it a plus charge.",
+    "The borate ion has OH groups on four sides. Two of them can bond to two different glue chains. That is the tie, a cross-link.",
+    {
+     "type": "molecule",
+     "title": "One tie between two glue chains",
+     "formula": "chain–O–B(OH)2–O–chain",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": -2.3,
+       "y": 0,
+       "valence": 1
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "B",
+       "z": 5,
+       "x": 0,
+       "y": 0,
+       "valence": 4
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0,
+       "valence": 1
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -2.05
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 2.05
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       2,
+       5,
+       1
+      ],
+      [
+       2,
+       6,
+       1
+      ],
+      [
+       5,
+       7,
+       1
+      ],
+      [
+       6,
+       8,
+       1
+      ]
+     ],
+     "say": "The two carbon atoms on the left and right belong to two different glue chains. Boron shares one pair with each of two oxygens that each hold on to a chain, and with two OH groups."
+    }
+   ]
   },
   {
    "concept": "Polymers that living beings make",
    "status": "defined",
    "context": "This card is about polymers in plants and animals. People were not the first to make long chains.",
    "definition": "Living beings make many polymers in their bodies: proteins, starch, cellulose and DNA.",
-   "description": "A silkworm caterpillar must keep safe while their body changes into a moth. So they spin a cocoon around themselves from one long silk thread. The silk is a liquid inside their body. As the silkworm pulls it out, its long protein chains line up side by side, and it becomes a strong solid thread. A rubber tree has a problem too: insects bite into their bark. When the bark is cut, milky latex flows out and thickens into sticky rubber. Scientists think this seals the wound and gums up the jaws of biting insects. People collect this same latex to make rubber.",
+   "description": "Living beings make many polymers in their bodies: proteins, starch, cellulose and DNA. A silkworm caterpillar must keep safe while their body changes into a moth. So they spin a cocoon around themselves from one long silk thread. The silk is a liquid inside their body. As the silkworm pulls it out, its long protein chains line up side by side, and it becomes a strong solid thread. A rubber tree has a problem too: insects bite into their bark. When the bark is cut, milky latex flows out and thickens into sticky rubber. Scientists think this seals the wound and gums up the jaws of biting insects. People collect this same latex to make rubber. Plants store starch, a chain of glucose. Digestion cuts it into sugars: (C6H10O5)n + n H2O → n C6H12O6. This says that water breaks each link and frees one glucose.",
    "examples": [
     "Cotton and paper are cellulose, the polymer that makes plant walls stiff.",
     "A sheep's wool and your hair are keratin, a protein.",
@@ -190,14 +1215,65 @@
      "explanation": "Find that proteins, cellulose, starch and DNA are all polymers. Life is built from chains, and the order of links carries the information."
     }
    ],
-   "art": "A silkworm spinning a white cocoon on a mulberry leaf, beside a rubber tree trunk with white latex running down a cut."
+   "art": "A silkworm spinning a white cocoon on a mulberry leaf, beside a rubber tree trunk with white latex running down a cut.",
+   "tier": "rec",
+   "more": [
+    "Starch is a chain of glucose pieces. Digestion cuts it back into glucose, and the cutting needs water. Each cut uses one water molecule.",
+    {
+     "type": "molecule",
+     "title": "The water that cuts one link",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "One water molecule goes into each cut. One OH and one H end up on the two pieces on either side."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "(C6H10O5)n + n H2O → n C6H12O6",
+       "say": "A starch chain of n links takes in n water molecules and becomes n glucose molecules. Count the atoms: 6n carbon, 12n hydrogen and 6n oxygen on each side. Glucose has 24 atoms, so it is drawn here as a word only."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Plastics: polymers people make",
    "status": "defined",
    "context": "This card is about plastic. In the Milk Packet Stretch, you pulled a strip of milk packet plastic slowly and it stretched.",
    "definition": "Plastics are polymers made in factories, mostly from oil and natural gas. Small molecules from the oil are joined into long chains.",
-   "description": "Different small molecules make different plastics. A milk packet is polythene. A water bottle is usually PET. A bucket is often polypropylene. All of them are long chains, so they bend and stretch instead of shattering. Plastic is cheap, light and waterproof, and it lasts a very long time. That is also its problem. Very few living beings can yet break plastic chains, so thrown-away plastic stays in soil, rivers and the sea.",
+   "description": "Plastics are polymers made in factories, mostly from oil and natural gas. Different small molecules make different plastics. A milk packet is polythene, made from ethene: n CH2=CH2 → (CH2−CH2)n. A bucket is often polypropylene, made the same way from propene: n CH2=CH–CH3 → (CH2−CH(CH3))n. Each equation says that many small molecules join into one long chain. A water bottle is usually PET. All of them are long chains, so they bend and stretch instead of shattering. Plastic is cheap, light and waterproof, and it lasts a very long time. That is also its problem. Very few living beings can yet break plastic chains, so thrown-away plastic stays in soil, rivers and the sea.",
    "examples": [
     "Look for a small triangle with a number from 1 to 7 on plastic things. The number says which plastic it is.",
     "Nylon was the first fibre made entirely in a factory. It was made in 1935. It is used for toothbrush bristles and ropes."
@@ -212,14 +1288,628 @@
      "explanation": "Today find plastic waste in oceans and even tiny bits of plastic inside living beings. The same long chains that make plastic strong make it slow to break down."
     }
    ],
-   "art": "A milk packet, a water bottle and a bucket, each with a small triangle and a number on it, and a zoom-in showing long chains."
+   "art": "A milk packet, a water bottle and a bucket, each with a small triangle and a number on it, and a zoom-in showing long chains.",
+   "tier": "rec",
+   "more": [
+    "Plastics are made the same way as polythene in the first card. A double bond opens, and the small molecules join end to end.",
+    {
+     "type": "molecule",
+     "title": "Ethene, the small molecule for polythene",
+     "formula": "CH2=CH2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": 0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "Two carbons share two pairs of electrons, with two hydrogens on each."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n CH2=CH2 → (CH2−CH2)n",
+       "say": "n ethene molecules become one long chain. A milk packet is polythene. Here is a short piece of the chain.",
+       "pic": [
+        {
+         "formula": "CH2=CH2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": 0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "(CH2−CH2)n",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0.6,
+           "valence": 3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.2,
+           "y": 0.6,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 3.3,
+           "y": 0,
+           "valence": 3
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.8,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           1,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           3,
+           10,
+           1
+          ],
+          [
+           3,
+           11,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Propene, the small molecule for polypropylene",
+     "formula": "CH2=CH-CH3",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.0,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.0,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.3,
+       "y": -1.15
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ],
+      [
+       2,
+       6,
+       1
+      ],
+      [
+       2,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ]
+     ],
+     "say": "Propene has three carbons. The first two share a double bond. The third carbon holds three hydrogens."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n CH2=CH–CH3 → (CH2−CH(CH3))n",
+       "say": "n propene molecules join into one chain, with a CH3 side group on every second carbon. The drawing shows one repeat unit, and the chain carries on at both ends.",
+       "pic": [
+        {
+         "formula": "CH2=CH-CH3",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.3,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.0,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.0,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.3,
+           "y": -1.15
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ],
+          [
+           2,
+           6,
+           1
+          ],
+          [
+           2,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "(CH2−CH(CH3))n",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0.6,
+           "valence": 3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": -1.15,
+           "valence": 4
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 0.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.3,
+           "y": -1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": -1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": -2.25
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ],
+          [
+           2,
+           6,
+           1
+          ],
+          [
+           2,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Tying rubber's chains: vulcanised rubber",
    "status": "defined",
    "context": "This card links the slime from the Borax Test to bicycle tyres. Both depend on ties between chains.",
    "definition": "Vulcanising means heating rubber with sulfur. The sulfur makes cross-links between the rubber chains, much as borax ties the chains in slime.",
-   "description": "Raw rubber from latex gets soft and sticky on a hot day and stiff on a cold one. Its chains slide past each other too easily. In 1839, in the United States, Charles Goodyear found that heating rubber with sulfur fixed this. Sulfur ties the chains together. The ties let the rubber stretch, then pull it back to its shape. Unlike the ties in slime, these ties do not keep breaking, so a tyre does not slowly flow flat.",
+   "description": "Vulcanised rubber is rubber heated with sulfur, which ties the rubber chains together, as borax ties the chains in slime. Raw rubber from latex gets soft and sticky on a hot day and stiff on a cold one. Its chains slide past each other too easily. In 1839, in the United States, Charles Goodyear found that heating rubber with sulfur fixed this. Sulfur ties the chains together. The ties let the rubber stretch, then pull it back to its shape. Unlike the ties in slime, these ties do not keep breaking, so a tyre does not slowly flow flat. Each sulfur tie is a short bridge of sulfur atoms between two chains: chain–S–S–chain.",
    "examples": [
     "A rubber band springs back. A blob of slime slowly spreads out. Both are tied chains, but the rubber band's ties are permanent.",
     "Tyres, chappal soles and rubber gloves are made of vulcanised rubber."
@@ -234,7 +1924,74 @@
      "explanation": "Mixed rubber latex with the juice of morning glory vines centuries earlier to make strong rubber for balls and shoes."
     }
    ],
-   "art": "A rubber band and a flattened blob of slime side by side, each with a zoom-in of its tied chains."
+   "art": "A rubber band and a flattened blob of slime side by side, each with a zoom-in of its tied chains.",
+   "tier": "rec",
+   "more": [
+    "Sulfur is the 16th element. Its atom has 16 electrons: 2, 8, 6. Its outer shell has 6, so it needs 2 more. It gets them by sharing a pair with each of two neighbours.",
+    {
+     "type": "atom",
+     "title": "A sulfur atom",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "note": "16 electrons: 2, 8, 6. It has room for 2 more."
+      }
+     ]
+    },
+    "A tie in vulcanised rubber is a short bridge of sulfur atoms. Each sulfur shares one pair with the other sulfur, and one pair with a carbon of a rubber chain.",
+    {
+     "type": "molecule",
+     "title": "One sulfur tie between two rubber chains",
+     "formula": "chain–S–S–chain",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.15,
+       "y": 0,
+       "valence": 1
+      },
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "S",
+       "z": 16,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0,
+       "valence": 1
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ],
+     "say": "The two carbon atoms belong to two different rubber chains. The two sulfur atoms form the bridge between them."
+    }
+   ]
   }
  ],
  "agreed": [
@@ -356,10 +2113,10 @@
   ],
   "art": [
    "A row of tall rubber trees on a hillside near Kottayam at dawn, a grandmother with a torch and two children.",
-   "A thin curl of bark peeling from a groove, white latex dripping into a coconut shell.",
-   "A grandmother in gloves stirring latex in a flat aluminium tray.",
+   "A rubber tree trunk before dawn with a thin slanting groove cut around the bark and a thin curl of bark peeling at the groove. White latex drips from the groove's lower end into a half coconut shell held by a wire.",
+   "PERSON: An elderly woman in gloves stirs thick white latex in a wide, flat aluminium tray with a wooden stick. Plain shed corner, a coconut shell on the floor. Simple scene.",
    "A girl lifting a round of idiyappam from a plate, the strings hanging together, a small boy watching.",
-   "Thin ribbed rubber sheets hanging to dry in a smoky shed."
+   "A smoky shed with wooden poles near the roof. Thin, ribbed, pale-brown rubber sheets hang over the poles in a row to dry. Grey smoke drifts up from a small fire at the back."
   ]
  },
  "games": [
@@ -384,23 +2141,43 @@
       },
       {
        "f": "A woollen sweater",
-       "b": "Made by living beings: wool is a protein that grows on sheep"
+       "b": "Made by living beings: wool is a protein that grows on sheep",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Made by living beings: cotton is cellulose made by a plant"
+       "b": "Made by living beings: cotton is cellulose made by a plant",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band",
-       "b": "Made by living beings: most rubber bands are natural rubber from the rubber tree"
+       "b": "Made by living beings: most rubber bands are natural rubber from the rubber tree",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of paper",
-       "b": "Made by living beings: paper is cellulose from wood"
+       "b": "Made by living beings: paper is cellulose from wood",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of rice",
-       "b": "Made by living beings: rice is mostly starch, a polymer the rice plant makes"
+       "b": "Made by living beings: rice is mostly starch, a polymer the rice plant makes",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your hair",
@@ -416,63 +2193,123 @@
       },
       {
        "f": "A jute bag",
-       "b": "Made by living beings: jute is a plant fibre, mostly cellulose"
+       "b": "Made by living beings: jute is a plant fibre, mostly cellulose",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A milk packet",
-       "b": "Made by people: polythene, a plastic"
+       "b": "Made by people: polythene, a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic bucket",
-       "b": "Made by people: usually polypropylene, a plastic"
+       "b": "Made by people: usually polypropylene, a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water bottle",
-       "b": "Made by people: usually PET, a plastic"
+       "b": "Made by people: usually PET, a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A polyester shirt",
-       "b": "Made by people: polyester is a plastic fibre"
+       "b": "Made by people: polyester is a plastic fibre",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A nylon rope",
-       "b": "Made by people: nylon is a plastic fibre"
+       "b": "Made by people: nylon is a plastic fibre",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thermocol packing",
-       "b": "Made by people: polystyrene foam, a plastic full of air"
+       "b": "Made by people: polystyrene foam, a plastic full of air",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Toothbrush bristles",
-       "b": "Made by people: usually nylon"
+       "b": "Made by people: usually nylon",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A PVC water pipe",
-       "b": "Made by people: PVC is a plastic"
+       "b": "Made by people: PVC is a plastic",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Not a polymer: steel is a metal, atoms packed in rows"
+       "b": "Not a polymer: steel is a metal, atoms packed in rows",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of salt",
-       "b": "Not a polymer: salt is made of small pieces packed in a pattern"
+       "b": "Not a polymer: salt is made of small pieces packed in a pattern",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spoon of sugar",
-       "b": "Not a polymer: one sugar molecule is small"
+       "b": "Not a polymer: one sugar molecule is small",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of water",
-       "b": "Not a polymer: a water molecule has only 3 atoms"
+       "b": "Not a polymer: a water molecule has only 3 atoms",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass tumbler",
-       "b": "Not a polymer: glass is melted sand, not long chain molecules like plastic or silk"
+       "b": "Not a polymer: glass is melted sand, not long chain molecules like plastic or silk",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A copper wire",
-       "b": "Not a polymer: copper is a metal"
+       "b": "Not a polymer: copper is a metal",
+       "img": {
+        "src": "media/cards/polymers-L3-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold earring",
@@ -937,7 +2774,8 @@
      "art": "Two hands pulling a slime ball slowly into a long thin thread.",
      "caption": "4. Pull slowly, then fast. What is different?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Borax Test: how much borax makes the firmest slime?\": white craft glue of the runny kind, borax powder, warm water from the tap or a kettle, 3 small cups or steel katoris, cup or tumbler, tablespoon and a teaspoon, 3 spoons or ice-cream sticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1057,7 +2895,8 @@
      "art": "A balloon with a skewer going right through it from the knot to the top, still blown up.",
      "caption": "3. Push it out through the dark top. Did it pop?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Skewer and the Balloon: where can a stick go in without a pop?\": round rubber balloons, bamboo skewer, few drops of cooking oil on a saucer, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1177,7 +3016,8 @@
      "art": "The stretched strip laid flat beside a ruler, a few long narrow squares in the middle.",
      "caption": "3. Measure each square."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Milk Packet Stretch: does every part of a plastic strip stretch the same?\": empty milk packet, scissors, ruler, permanent marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1255,7 +3095,8 @@
      "art": "A child's fingers pulling one noodle from a bowl, with two other noodles coming up with it.",
      "caption": "2. Pull out one noodle. Do others come too?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Noodles and Rice: a model of long molecules\": small bowl of cooked rice, small bowl of cooked noodles, fork. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1332,7 +3173,8 @@
      "art": "A child's hands pulling a clear brown slime into a thread over a plate.",
      "caption": "2. Cool it, then stretch it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Isabgol Jelly: a slime a plant made\": isabgol, water, small steel pan, spoon, plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1407,7 +3249,8 @@
      "art": "A grown-up's hand holding a thread in tongs near a diya flame over a wet steel plate.",
      "caption": "2. A grown-up touches each thread to the flame."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Burn Test: silk, wool, cotton or plastic?\": short threads, diya or candle, metal tongs or long tweezers, steel plate with a little water on it, second. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1461,7 +3304,8 @@
      "art": "Plastic things grouped in heaps labelled 1, 2, 4 and 5 on a table.",
      "caption": "2. Group them by number."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Number in the Triangle: which plastic is it?\": about 10 plastic things from the kitchen and bathroom: bottles, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1563,7 +3407,8 @@
      "art": "A notebook page with four days drawn: a round soft ball, then a flatter one, then a dry cracked disc.",
      "caption": "2. Check and draw both every day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slime Diary: what happens to slime left in the air?\": slime from the borax test, small box with a lid, saucer, ruler, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1634,7 +3479,8 @@
      "art": "Three cups labelled with different recipes and three slime balls.",
      "caption": "2. Change the recipe and test again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bounciest Slime Ball\": white PVA glue, borax water, small cups, steel plate, ruler held upright. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1703,7 +3549,8 @@
      "art": "A plastic rope lifting a one-litre water bottle off the floor.",
      "caption": "2. Lift the bottle with your rope."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Milk Packet Rope\": one washed, scissors, one-litre plastic bottle full of water, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -1730,6 +3577,38 @@
    "mins": 10,
    "why": "Shows rubber tapping, latex dripping into cups, and how latex is set and pressed into sheets, as in the story.",
    "check": "Id, title and channel confirmed through YouTube's public oEmbed lookup. Not watched from here; which country it was filmed in is not checked. Length not checked."
+  },
+  {
+   "title": "Introduction to Polymers and Synthetic Fibers | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "e1PDpTKJtGY",
+   "mins": 5,
+   "why": "You will see what polymers are: long chains of repeating pieces, and how they make fibres.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Plastics & Types of Plastics | Middle School Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "oI1bhCaEWR8",
+   "mins": 6,
+   "why": "You will see how plastics are polymers and how the different kinds compare.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Production of Rubber | Substances in daily use | Middle School | Science | Khan Academy",
+   "channel": "Khan Academy India - English",
+   "youtube": "9-0mdd-TdSA",
+   "mins": 8,
+   "why": "You will see how latex becomes rubber and why rubber is heated with sulfur.",
+   "check": "Khan Academy video; YouTube's own page confirms the title and channel. The description was not read."
+  },
+  {
+   "title": "Crystalline and amorphous polymers | AP Chemistry | Khan Academy",
+   "channel": "Khan Academy",
+   "youtube": "p5mXv39n9GM",
+   "mins": 5,
+   "why": "How lined-up (crystalline) versus tangled (amorphous) chains change a material's properties.",
+   "check": "Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it."
   }
  ],
  "quiz": [
@@ -2483,11 +4362,11 @@
   }
  ],
  "applications": [
-  "Tyres, chappal soles and rubber gloves are made of vulcanised rubber.",
+  "Tyres, chappal soles and rubber gloves are made of vulcanised rubber: rubber chains tied together by sulfur.",
   "Our clothes are made from fibres such as cotton, silk, wool, polyester and nylon. All of these are polymers.",
-  "Milk packets, water bottles, buckets and pipes are different plastics.",
+  "Milk packets, water bottles, buckets and pipes are different plastics. A milk packet is polythene: n CH2=CH2 → (CH2−CH2)n, many ethene molecules joined in one chain.",
   "Paper and cardboard are made of cellulose, a polymer from plants.",
-  "Starch, a plant polymer, thickens payasam, kheer and kadhi when it cooks.",
+  "Starch, a plant polymer, thickens payasam, kheer and kadhi when it cooks. Digestion cuts it into sugar: (C6H10O5)n + n H2O → n C6H12O6.",
   "Nappies hold a lot of water because of a polymer that swells into a gel.",
   "Doctors use plastic syringes, drip bags and gloves once, to stop germs spreading.",
   "Ropes, fishing nets and racket strings are made of polymer fibres."

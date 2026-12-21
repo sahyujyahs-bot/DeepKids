@@ -1,0 +1,215 @@
+{
+ "unit": "sci.how-we-know.stories-of-discovery.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Moving things never stop",
+    "Heavy things never fall",
+    "Rest is natural, and motion needs a push that keeps acting",
+    "Air has no effect on anything"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "It had good reasons from what people could see then",
+    "It was always right",
+    "It had no evidence",
+    "It was never believed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "He dropped balls from a taller tower",
+    "He slowed the motion down with a gently sloping board",
+    "He stopped measuring and argued about the cause",
+    "He waited for a new instrument to be invented"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "Whether a rule contradicts itself",
+    "Whether an argument is careful",
+    "How two ideas clash",
+    "What the world actually does"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "One clear failure shows the rule is not always true",
+    "Fifty is not enough",
+    "A rule must have no failures ever",
+    "The failure is always an error"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Trust it, because it fits Mercury",
+    "Hide the Moon result",
+    "Test any patch on new cases before trusting it",
+    "Make a bigger patch for Mercury only"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "10, 20, 30",
+    "1, 5, 9",
+    "2, 3, 4",
+    "5, 3, 8"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "The law was proved for ever",
+    "The law had not failed in the places where it was tested",
+    "The tests were all faked",
+    "Mercury is not a planet"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "A mistake that was thrown away",
+    "A law about light",
+    "A special case that still holds in its range",
+    "Proof that Einstein was wrong"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "It is right for a range, and the new idea reaches further",
+    "Clocks cannot be trusted",
+    "Satellites ignore gravity",
+    "Newton's law is nonsense"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Eddington's view was accepted for ever",
+    "Chandrasekhar's result was disproved",
+    "Nothing was ever found",
+    "Later observations of collapsed stars showed that the limit was real"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Tests never matter",
+    "Sometimes problems pile up, or a generation passes",
+    "Ideas never change",
+    "Only old people change ideas"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "She had not done the work",
+    "She asked for it",
+    "She was a woman, and the university would not give her a paid post",
+    "She was too young"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "What gravity is, underneath its description",
+    "Whether Newton lived",
+    "What Mercury is made of",
+    "Whether apples fall"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 0
+  }
+ ]
+}

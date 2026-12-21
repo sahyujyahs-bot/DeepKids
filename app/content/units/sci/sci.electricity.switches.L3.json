@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "This is how every switch is built, so there is one view.",
    "art": "A loop of wire with a cell and a bulb, drawn twice: with a small gap and the bulb dark, and with the gap closed by a metal strip and the bulb lit.",
-   "context": "This card says what a switch is, using the idea of a circuit as a complete loop."
+   "context": "This card says what a switch is, using the idea of a circuit as a complete loop.",
+   "tier": "req"
   },
   {
    "concept": "'Closed' means on and 'open' means off, the opposite of a tap",
@@ -46,8 +47,9 @@
    ],
    "perspectives": [],
    "one_view": "These are agreed names, so there is one view.",
-   "art": "A tap marked 'closed: no water' beside a switch marked 'closed: current flows', and a drawbridge up beside an open switch.",
-   "context": "This card sorts out two words that often confuse people: open and closed."
+   "art": "Two pairs of pictures. A tap marked closed: no water beside a switch marked closed: current flows. Below, a drawbridge raised beside an open switch with a gap. Notebook style.",
+   "context": "This card sorts out two words that often confuse people: open and closed.",
+   "tier": "req"
   },
   {
    "concept": "A gap as thin as a hair is enough, because air does not carry the current of a small cell",
@@ -61,8 +63,9 @@
    ],
    "perspectives": [],
    "one_view": "Which common materials carry the current of a small cell is easily tested and agreed.",
-   "art": "A paper clip switch with a hair-thin gap shown in a magnifying circle, and a row of test objects below sorted into 'bulb lights' and 'bulb stays dark'.",
-   "context": "This card explains why a tiny gap is enough, and sorts materials into those that carry current and those that stop it."
+   "art": "Left, a paper clip switch with a hair-thin gap, shown in a zoom circle. Right, a row of test objects in two groups: a coin, key and foil under bulb lights, and plastic, rubber and paper under bulb stays dark.",
+   "context": "This card explains why a tiny gap is enough, and sorts materials into those that carry current and those that stop it.",
+   "tier": "req"
   },
   {
    "concept": "Every switch has three parts: two contacts, a mover and an insulating body",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "This is a description of how switches are built, so there is one view.",
    "art": "A paper clip switch on card with three labels: 'contacts' on the two pins, 'mover' on the clip and 'insulating body' on the card.",
-   "context": "This card names the parts of a switch and says which must be conductors and which insulators."
+   "context": "This card names the parts of a switch and says which must be conductors and which insulators.",
+   "tier": "req"
   },
   {
    "concept": "A switch you can make from a paper clip, two split pins, card and foil",
@@ -89,8 +93,9 @@
    ],
    "perspectives": [],
    "one_view": "This is a building method, so there is one view. Other good designs exist, and the child is free to invent one.",
-   "art": "A step picture of the paper clip switch: two split pins in card, the clip hooked on one, foil strips leading to an AA cell and a torch bulb.",
-   "context": "This card shows how to make a real switch at home, with a small cell only and never the wall socket."
+   "art": "A paper clip switch in step form: two split pins pushed through a card 3 cm apart, a paper clip hooked on one, foil strips leading to an AA cell and a small torch bulb. Numbered steps 1 to 3.",
+   "context": "This card shows how to make a real switch at home, with a small cell only and never the wall socket.",
+   "tier": "rec"
   },
   {
    "concept": "In a simple loop a switch works anywhere, before the bulb or after it",
@@ -112,7 +117,8 @@
     }
    ],
    "art": "Two loops side by side, one with the switch before the bulb and one with the switch after it, both bulbs equally lit, and a cycle chain drawn below.",
-   "context": "This card tests a common guess and shows that a simple loop works as one whole."
+   "context": "This card tests a common guess and shows that a simple loop works as one whole.",
+   "tier": "req"
   },
   {
    "concept": "Switches differ in what moves them, and in whether they stay put",
@@ -126,8 +132,9 @@
    ],
    "perspectives": [],
    "one_view": "These are kinds of switch that can be seen and taken apart, so there is one view.",
-   "art": "Six small drawings in a row: a bell push, a rocker switch, a slide switch, a float in a tank, a reed switch with a magnet, and a street light with a sensor.",
-   "context": "This card shows the many kinds of switch, which all still only open or close a gap."
+   "art": "Six small drawings in a row: a bell push, a rocker switch, a slide switch, a float in a tank, a reed switch with a magnet, and a street light with a sensor. Each with a short label.",
+   "context": "This card shows the many kinds of switch, which all still only open or close a gap.",
+   "tier": "rec"
   },
   {
    "concept": "A stay-put switch holds a memory of the last thing done to it",
@@ -141,7 +148,11 @@
    "perspectives": [],
    "one_view": "That a two-state part stores one bit is the agreed starting point of computer science.",
    "art": "A row of eight rocker switches, some up and some down, with a 1 or a 0 written under each.",
-   "context": "This card shows that a switch which stays put is a tiny memory, which leads towards computers."
+   "context": "This card shows that a switch which stays put is a tiny memory, which leads towards computers.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Two switches in a row need both closed, and two side by side need only one",
@@ -156,7 +167,8 @@
    "perspectives": [],
    "one_view": "The behaviour of switches in a row and side by side can be tested at home and is agreed.",
    "art": "Two circuit drawings: two switches in a row labelled 'both needed', and two switches side by side labelled 'either one will do'.",
-   "context": "This card shows that the way switches are joined lets a circuit make a simple choice."
+   "context": "This card shows that the way switches are joined lets a circuit make a simple choice.",
+   "tier": "req"
   },
   {
    "concept": "Two-way switches: one stair light worked from two places",
@@ -178,7 +190,8 @@
     }
    ],
    "art": "A staircase with a switch at the bottom and one at the top, joined by a red wire and a blue wire, and each switch drawn as a see-saw touching one of them.",
-   "context": "This card explains the stair light that two switches control, and shows that 'down is on' is a custom."
+   "context": "This card explains the stair light that two switches control, and shows that 'down is on' is a custom.",
+   "tier": "req"
   },
   {
    "concept": "The wall socket pushes roughly 150 times harder than one AA cell, so hands stay off",
@@ -192,7 +205,8 @@
    "perspectives": [],
    "one_view": "These are measured values and agreed safety rules.",
    "art": "One AA cell beside a tall stack of 150 AA cells reaching up to a wall socket, with a red hand-off sign on the socket.",
-   "context": "This card compares a small cell with the mains by a number, and gives the rule of hands off."
+   "context": "This card compares a small cell with the mains by a number, and gives the rule of hands off.",
+   "tier": "rec"
   },
   {
    "concept": "A home switch is put on the live wire, so that 'off' leaves the lamp safe",
@@ -205,8 +219,9 @@
    ],
    "perspectives": [],
    "one_view": "This is the wiring rule that electricians follow for safety, so there is one view.",
-   "art": "Two simple drawings of a lamp and switch: one with the switch on the live wire and the lamp holder marked safe, one with the switch on the neutral wire and the holder marked with a warning sign.",
-   "context": "This card says simply why the place of a switch matters in a home, though it does not matter in a small cell loop."
+   "art": "Two simple drawings of a lamp and switch side by side. The left has the switch on the live wire and the lamp holder marked safe. The right has the switch on the neutral wire and a warning sign on the holder.",
+   "context": "This card says simply why the place of a switch matters in a home, though it does not matter in a small cell loop.",
+   "tier": "rec"
   },
   {
    "concept": "Fuses and circuit breakers are switches that open by themselves",
@@ -220,7 +235,8 @@
    "perspectives": [],
    "one_view": "How fuses and breakers work is settled engineering.",
    "art": "A box of small circuit breakers near an electricity meter with one lever down, and beside it a fuse holder with a melted wire.",
-   "context": "This card shows switches that guard a home by opening on their own."
+   "context": "This card shows switches that guard a home by opening on their own.",
+   "tier": "opt"
   },
   {
    "concept": "Electric shock: keep back, call 112 and get a grown-up",
@@ -234,7 +250,8 @@
    "perspectives": [],
    "one_view": "These are the standard first steps taught for electric shock.",
    "art": "A grown-up reaching to switch off a main switch while a child stands back and holds a phone showing 112.",
-   "context": "This card gives the steps to follow if someone gets a shock, starting with what not to do."
+   "context": "This card gives the steps to follow if someone gets a shock, starting with what not to do.",
+   "tier": "rec"
   },
   {
    "concept": "A spark jumps when a switch opens, so switches are made to snap",
@@ -248,7 +265,8 @@
    "perspectives": [],
    "one_view": "Sparking at contacts is well measured, and quick-break switches are the agreed answer.",
    "art": "A cut-through of a wall switch showing a spring and two contacts flicking apart, with a small spark drawn in the gap.",
-   "context": "This card explains the click of a switch, and why a strong current needs a fast gap."
+   "context": "This card explains the click of a switch, and why a strong current needs a fast gap.",
+   "tier": "opt"
   },
   {
    "concept": "A relay is a switch worked by electricity in place of a finger",
@@ -262,7 +280,8 @@
    "perspectives": [],
    "one_view": "How a relay works is settled, so there is one view.",
    "art": "A coil of wire round an iron core pulling a metal strip down onto a contact, with a small cell on the coil's circuit and a lamp on the second circuit.",
-   "context": "This card shows a switch that is worked by another circuit, which lets switches control each other."
+   "context": "This card shows a switch that is worked by another circuit, which lets switches control each other.",
+   "tier": "opt"
   },
   {
    "concept": "A transistor is a switch with no moving parts",
@@ -284,7 +303,8 @@
     }
    ],
    "art": "A fingertip holding a phone chip, with a zoom-in showing a grid of tiny identical switches and a note 'hundreds to over a thousand crore'.",
-   "context": "This card follows the switch down to the transistor, the tiny switch inside phones and computers."
+   "context": "This card follows the switch down to the transistor, the tiny switch inside phones and computers.",
+   "tier": "opt"
   },
   {
    "concept": "Switches joined together can do logic and sums",
@@ -305,8 +325,9 @@
      "explanation": "The old Chinese book builds its 64 figures from stacks of six lines, each either broken or unbroken. Leibniz wrote out counting with only 0 and 1, and noticed that the 64 figures match the numbers 0 to 63 written that way."
     }
    ],
-   "art": "Two paper clip switches in a row feeding a bulb labelled AND, a pair side by side labelled OR, and a strip of long and short marks beside the digits 1 and 0.",
-   "context": "This card shows how switches, joined together, become the working parts of a computer."
+   "art": "Three small panels: two paper clip switches in a row feeding a bulb labelled AND, a pair side by side labelled OR, and a strip of long and short marks beside the digits 1 and 0.",
+   "context": "This card shows how switches, joined together, become the working parts of a computer.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings use switches too: in genes, in nerves and in a plant's trap",
@@ -328,7 +349,8 @@
     }
    ],
    "art": "Three small panels: a bacterium with a strand of DNA and a protein letting go of it, a nerve cell with tiny gates in its skin, and a Venus flytrap with a fly touching two hairs.",
-   "context": "This card shows that switching is found in bacteria, plants and our own nerves, and gives two views on what that means."
+   "context": "This card shows that switching is found in bacteria, plants and our own nerves, and gives two views on what that means.",
+   "tier": "opt"
   },
   {
    "concept": "Is the world on-and-off at the bottom, or smooth? Nobody knows",
@@ -350,7 +372,8 @@
     }
    ],
    "art": "A ramp and a staircase side by side rising to the same height, with a magnifying glass over the staircase showing that each step is itself made of smaller steps.",
-   "context": "This card asks an open question that the switch raises about the whole world."
+   "context": "This card asks an open question that the switch raises about the whole world.",
+   "tier": "opt"
   },
   {
    "concept": "What is the electric charge that a switch holds back? Science can measure it and cannot say what it is",
@@ -372,7 +395,8 @@
     }
    ],
    "art": "An open paper clip switch with a crowd of tiny dots waiting in the foil on both sides of the gap, and a large question mark over one dot.",
-   "context": "This card says where science's knowledge stops: charge can be measured, and nobody can say what it finally is."
+   "context": "This card says where science's knowledge stops: charge can be measured, and nobody can say what it finally is.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -741,7 +765,7 @@
    "term": "Electron",
    "meaning": "A tiny particle, far too small to see, that carries a little electric charge. In a metal wire the current is made of electrons drifting round the loop.",
    "example": "The electrons are already in the foil all the way round, and they all start to move together when you close the switch.",
-   "art": "A strip of foil with a magnifying circle showing small dots moving together."
+   "art": "A strip of metal foil with a magnifying circle zoomed in on it. Inside the circle, a long row of small dots all drift the same way together, each with a short arrow. Label: electrons."
   },
   {
    "term": "Volt",
@@ -825,7 +849,7 @@
    "term": "Reed switch",
    "meaning": "A switch with two thin metal strips in a small sealed tube. A magnet brought near makes the strips touch.",
    "example": "A door alarm may have a reed switch on the frame and a magnet on the door.",
-   "art": "A small glass tube with two metal strips and a magnet beside it."
+   "art": "A small sealed glass tube holding two thin metal strips that nearly touch inside it. A bar magnet lies beside the tube, with the strips bending towards each other. Label: reed switch."
   },
   {
    "term": "Sensor",
@@ -867,13 +891,13 @@
    "term": "Transistor",
    "meaning": "A tiny switch with no moving parts, made from a crystal such as silicon. A small signal decides whether current can pass.",
    "example": "The chip in a phone holds crores of transistors, each switching on and off many times in a second.",
-   "art": "A phone chip with a zoom circle showing a grid of tiny switches."
+   "art": "A phone chip, a small square with metal legs, with a round zoom circle on it. Inside the circle, a neat grid of tiny square switches. Notebook style. Label: transistors."
   },
   {
    "term": "Semiconductor",
    "meaning": "A material, such as silicon, that carries current only under certain conditions. Transistors are made from semiconductors.",
    "example": "A small signal changes the conditions in a silicon crystal, so it lets the current pass or stops it.",
-   "art": "A small grey silicon crystal with a magnifying circle."
+   "art": "A small grey silicon crystal with a glossy surface and angular edges, shown beside a magnifying circle zoomed in to its pattern of tiny regular dots. Plain background. Label: silicon."
   },
   {
    "term": "Amplifier",
@@ -891,7 +915,7 @@
    "term": "Gene",
    "meaning": "A stretch of DNA that carries the instructions for making one part of a living being. A cell can switch a gene on or off.",
    "example": "A bacterium switches on the genes for digesting milk sugar only when milk sugar is around.",
-   "art": "A strand of DNA with one section highlighted and a small switch above it."
+   "art": "A long twisted strand of DNA with one stretch highlighted in bright orange. Above the highlighted stretch hangs a small toggle switch pointing up. Notebook style. Label: gene."
   },
   {
    "term": "DNA",
@@ -903,19 +927,19 @@
    "term": "Protein",
    "meaning": "A large molecule that does much of the work in a cell. Some proteins sit on DNA and switch genes off.",
    "example": "In the bacterium that digests milk sugar, a protein sits on the DNA and blocks the gene until milk sugar arrives.",
-   "art": "A small folded shape sitting on a strand of DNA."
+   "art": "A long strand of DNA drawn as a twisted ladder, with a small folded blob of protein sitting on one stretch of it, like a rider on a rope. Notebook style. Label: protein."
   },
   {
    "term": "Bacterium",
    "meaning": "A living being made of a single cell, too small to see without a microscope. The plural is bacteria.",
    "example": "A bacterium called E. coli lives in the guts of many animals and can feed on milk sugar.",
-   "art": "A tiny rod-shaped cell magnified with small hairs on it."
+   "art": "A single rod-shaped bacterium, large and magnified, pale green, with many tiny hairs covering it. Plain background with a small scale circle in the corner. Label: bacterium."
   },
   {
    "term": "Nerve cell",
    "meaning": "A cell that carries signals through the body of an animal. It sends a signal by opening and closing tiny gates in its skin.",
    "example": "When you touch something hot, nerve cells carry the signal to your brain in a fraction of a second.",
-   "art": "A nerve cell with a long fibre and small gates on its skin."
+   "art": "One nerve cell with a round body, many small branches and a long thin fibre. Along the fibre's skin, small gates are drawn, some open and some shut. Notebook style. Label: gates."
   },
   {
    "term": "Digital",
@@ -945,7 +969,7 @@
    "term": "Mover",
    "meaning": "The part of a switch that brings the contacts together or moves them apart.",
    "example": "In a paper clip switch, the clip is the mover.",
-   "art": "A paper clip hooked on a pin and swinging towards a second pin."
+   "art": "A paper clip hooked on one split pin in a card, its free end swinging in an arc towards a second pin. A curved dotted arrow shows the movement. Plain background. Label: mover."
   },
   {
    "term": "Foil",
@@ -957,13 +981,13 @@
    "term": "Mineral",
    "meaning": "A hard, natural material found in the ground, such as quartz, galena or salt. Rocks are made of minerals.",
    "example": "Jagadish Chandra Bose used crystals of a mineral called galena to detect radio waves.",
-   "art": "A grey, shiny lump of galena crystal on a tray beside a magnifying glass."
+   "art": "A grey, shiny lump of galena crystal with square faces sits on a small tray beside a magnifying glass. A little metal point rests on the crystal. Plain background. Label: galena."
   },
   {
    "term": "Evolution",
    "meaning": "The slow change in living beings over many generations, as those that suit their surroundings leave more young. It explains how living things come to have features such as a Venus flytrap's trap.",
    "example": "Over a very long time, plants whose leaves could catch insects found food in poor soil, and so their kind spread.",
-   "art": "A row of Venus flytraps, from a small simple leaf to a toothed trap, with an arrow of time beneath."
+   "art": "A row of three Venus flytraps from left to right: a small simple leaf, a half-toothed leaf and a full toothed trap. A long arrow beneath the row points right, labelled time."
   },
   {
    "term": "Ammeter",
@@ -981,7 +1005,7 @@
    "term": "Molecule",
    "meaning": "A group of atoms joined together. Some molecules are tiny, and some, like DNA, are very long.",
    "example": "A molecule of water is made of three atoms joined together.",
-   "art": "Three small circles joined in a V shape."
+   "art": "Three small circles joined in a V shape: a big red circle at the bottom point and two small white circles at the ends of the V. Notebook style. Label: molecule."
   }
  ],
  "warm": {
@@ -1409,7 +1433,8 @@
    ],
    "a": 1,
    "why": "A slide switch stays where it was left, so it holds one yes-or-no answer. A doorbell button springs back and remembers nothing. If you chose the torch button, notice that it works only while your finger holds it.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2254,7 +2279,8 @@
      "parent": "The test shows how this small cell behaves. It does not tell us how a home is wired, where one more thing matters, which is safety. Ask what else your child would test, such as three switches.",
      "think": "If the bulb lit only when you closed the last switch, was that last switch the cause of the light?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Switches, One Bulb: does the place of a switch matter, and what do two switches do?\": AA cells of 1.5 volts, 1.5 volt torch bulb in a holder, kitchen foil, split pins, paper clips, thick card, sticky tape or masking tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2377,7 +2403,8 @@
      "parent": "Metals and the pencil lead are conductors, and plastic, rubber, dry wood and dry paper are insulators. The test only used the gentle push of one cell. With a much stronger push, such as the mains, things that stop a small cell, like wet skin, can carry a harmful current. That is why hands stay off sockets.",
      "think": "Which of the things you tested would make a good body for a switch, and which would make a good wire?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gap Test: which things carry the current of a small cell?\": working loop of a fresh AA cell, steel spoon, coin, paper clip and a strip of foil, plastic ruler or comb, rubber eraser, dry wooden stick or lollipop stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2462,7 +2489,8 @@
      "parent": "One switch alone tells you nothing, because the light depends on the pair. This is what the story shows with Rafi and Leena.",
      "think": "What else in your life is decided by two people agreeing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Match or not: be the two stair switches\": two sheets of paper, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2537,7 +2565,8 @@
      "parent": "Inside every switch there are two contacts, a mover and an insulating body. A stay-put switch holds one yes-or-no answer, which is a tiny memory.",
      "think": "Which switch at home do you use most, and what would your day be like without it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Switch hunt: find every switch at home, and open none\": paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2621,7 +2650,8 @@
      "parent": "Check that the cells are the right way round, and that the torch lights. A torch with a spring needs the cells pushed firmly together.",
      "think": "Why do you think a torch has a switch and not a plug to pull out?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Open a torch: find the loop inside\": torch that uses AA or D cells, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2708,7 +2738,8 @@
      "parent": "Each cup doubles the patterns, so 5 cups make 32. This is the idea behind the memory of a computer.",
      "think": "How many switches would it take to show every number up to 100?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count with cups: a row of switches stands for a number\": paper cups, small pieces of paper marked 8, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2836,7 +2867,8 @@
      "parent": "Side by side, each peg gives its own path across the same gap. If the bulb stays lit with both flaps shut, a foil strip is touching across the gap. If it is hard to work out, draw the loop first.",
      "think": "What would you change so that the alarm also works if the cell runs flat?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A door alarm with a clothes-peg switch\": clothes pegs, kitchen foil strips, fresh AA cell and a 1.5 volt bulb in a holder, cardboard box or a shoebox with a flap lid, stiff card, thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2946,7 +2978,8 @@
     "A switch made as a see-saw that tips when a hand rests on one side.",
     "A foot pad made of a flat tray with foil on its underside that touches foil on the table."
    ],
-   "your_turn": "Invent your own switch that anyone could use, using things at home. Draw it, build it and test it with a palm, an elbow and a foot. There is more than one good answer, so tell us who your switch suits best and what it costs."
+   "your_turn": "Invent your own switch that anyone could use, using things at home. Draw it, build it and test it with a palm, an elbow and a foot. There is more than one good answer, so tell us who your switch suits best and what it costs.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A switch for any hand: design a big, gentle pad switch\": fresh AA cell and a 1.5 volt bulb in a holder, kitchen foil, two pieces of stiff card each about 15 by 15 centimetres, piece of card or thin foam about 15 by 15 centimetres with holes cut in it, sticky tape, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

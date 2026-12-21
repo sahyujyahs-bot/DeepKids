@@ -23,6 +23,22 @@
   "src": "media/img/sci.materials.using-materials.L3/expl.13.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.materials.using-materials.L3/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.materials.using-materials.L3/expl.15.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.materials.using-materials.L3/expl.16.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.materials.using-materials.L3/expl.17.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.materials.using-materials.L3/expl.2.webp",
   "drawn": true
@@ -106,6 +122,10 @@
  "intro": {
   "src": "media/img/sci.materials.using-materials.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.materials.using-materials.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.materials.using-materials.L3/setup.a1.0.webp",
@@ -271,6 +291,10 @@
   "src": "media/img/sci.materials.using-materials.L3/setup.p1.1.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.materials.using-materials.L3/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.materials.using-materials.L3/summary.webp",
   "drawn": true
@@ -319,6 +343,10 @@
   "src": "media/img/sci.materials.using-materials.L3/term.18.webp",
   "drawn": true
  },
+ "term.19": {
+  "src": "media/img/sci.materials.using-materials.L3/term.19.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.materials.using-materials.L3/term.2.webp",
   "drawn": true
@@ -326,6 +354,14 @@
  "term.20": {
   "src": "media/img/sci.materials.using-materials.L3/term.20.webp",
   "credit": "Aditya Rao, CC BY, via iNaturalist"
+ },
+ "term.21": {
+  "src": "media/img/sci.materials.using-materials.L3/term.21.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.22": {
+  "src": "media/img/sci.materials.using-materials.L3/term.22.webp",
+  "drawn": true
  },
  "term.3": {
   "src": "media/img/sci.materials.using-materials.L3/term.3.webp",

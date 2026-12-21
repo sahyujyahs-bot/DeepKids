@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This card only says what the word means. Every view about where experience comes from is given in later cards.",
    "art": "A bowl of water with a thermometer in it showing a number, and beside it a hand in the same water with a thought-bubble holding a wavy patch of colour and no number.",
-   "context": "This card says what 'experience' means, so that the rest of the lesson can ask about it."
+   "context": "This card says what 'experience' means, so that the rest of the lesson can ask about it.",
+   "tier": "req"
   },
   {
    "concept": "Science has no final definition of consciousness",
@@ -60,7 +61,8 @@
     }
    ],
    "art": "One large word, 'conscious', with three arrows leading to three small pictures: a sleeping person being woken, a child noticing a sound, and a blank glowing space with a question mark.",
-   "context": "This card admits that the main word of the lesson has no agreed meaning, and says which meaning the lesson uses."
+   "context": "This card admits that the main word of the lesson has no agreed meaning, and says which meaning the lesson uses.",
+   "tier": "req"
   },
   {
    "concept": "Your senses report changes and comparisons, so a feeling is never a plain copy of the thing felt",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "Adaptation is measured in sense organs and nerves and is not disputed. What it means for knowing other people's experience is taken up next.",
    "art": "Three bowls in a row labelled cold, plain and hot, with arrows showing each hand moving to the middle bowl, and over the middle bowl two speech bubbles: 'hot!' and 'cold!'.",
-   "context": "This card explains the result of the lesson's main test, and what it shows about how feelings are made."
+   "context": "This card explains the result of the lesson's main test, and what it shows about how feelings are made.",
+   "tier": "req"
   },
   {
    "concept": "Is my red the same as your red? Nobody can check directly",
@@ -102,7 +105,8 @@
     }
    ],
    "art": "Two children looking at the same hibiscus, each with a thought-bubble: one bubble red and one bubble green, and both children saying the word 'red'.",
-   "context": "This card puts the board question, can we ever know what another feels, in its sharpest form."
+   "context": "This card puts the board question, can we ever know what another feels, in its sharpest form.",
+   "tier": "req"
   },
   {
    "concept": "How do we know that anyone else has experiences at all? The problem of other minds",
@@ -128,7 +132,8 @@
     }
    ],
    "art": "A child looking at a friend who is holding their cheek in pain, with a dotted arrow from the child's own remembered toothache to a question mark over the friend's head.",
-   "context": "This card goes one step deeper than colour: how we know that others feel anything."
+   "context": "This card goes one step deeper than colour: how we know that others feel anything.",
+   "tier": "req"
   },
   {
    "concept": "We share experiences with words, numbers and faces, and getting it wrong has hurt people",
@@ -143,7 +148,11 @@
    "perspectives": [],
    "one_view": "That self-report is our main window on another's experience, and that newborns respond to pain, are both accepted in medicine today.",
    "art": "A row of six simple faces from a wide smile to tears, numbered 0 to 10 in twos, with a child's finger pointing at one, and beside it a tiny baby in a hospital cot.",
-   "context": "This card shows the practical ways we share experience, and what happened when a wrong belief about another's feeling went unchecked."
+   "context": "This card shows the practical ways we share experience, and what happened when a wrong belief about another's feeling went unchecked.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Brain scans can find signs of awareness in people who cannot move or speak",
@@ -157,7 +166,8 @@
    "perspectives": [],
    "one_view": "These findings have been repeated by several teams and are accepted. They show awareness through a kind of report and do not solve the question of what awareness is.",
    "art": "A person lying still inside a ring-shaped scanner, and on a screen two brain outlines with different patches lit, labelled 'imagine tennis' and 'imagine walking through your house'.",
-   "context": "This card shows how far instruments can now reach in answering whether another person is aware."
+   "context": "This card shows how far instruments can now reach in answering whether another person is aware.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals: strong evidence of feeling in many, and an honest limit on what evidence can show",
@@ -185,7 +195,8 @@
     }
    ],
    "art": "A bumblebee pushing a small wooden ball, an elephant facing a large mirror with a white mark above her eye, and a dog sniffing a post, each with a small question mark and a small tick beside them.",
-   "context": "This card gives real evidence about other animals' feelings and says exactly how far that evidence goes."
+   "context": "This card gives real evidence about other animals' feelings and says exactly how far that evidence goes.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and single cells sense and respond. Whether they have experience is not known",
@@ -212,7 +223,8 @@
     }
    ],
    "art": "A touch-me-not plant with half the leaves folded, thin lines showing a signal travelling along the stem, and beside it an old brass instrument with a smoked-glass plate.",
-   "context": "This card says what is known about sensing in plants and microbes, and keeps the open question open."
+   "context": "This card says what is known about sensing in plants and microbes, and keeps the open question open.",
+   "tier": "rec"
   },
   {
    "concept": "The hard problem: why is there any experience at all?",
@@ -238,7 +250,8 @@
     }
    ],
    "art": "A cut-away head shown as a busy mill of wheels and belts with a small visitor walking through it, looking around, and a thought-bubble with a hibiscus above the whole head.",
-   "context": "This card states the deepest question about experience, with three honest attitudes to it."
+   "context": "This card states the deepest question about experience, with three honest attitudes to it.",
+   "tier": "req"
   },
   {
    "concept": "One family of answers: experience is what brains do",
@@ -268,7 +281,8 @@
     }
    ],
    "art": "A brain drawn as a dark theatre with many workers in the wings and one lit spot on the stage, with lines running from the spot to all parts of the theatre.",
-   "context": "This card gives the view held by most brain scientists, in its strongest forms, with the main objection."
+   "context": "This card gives the view held by most brain scientists, in its strongest forms, with the main objection.",
+   "tier": "req"
   },
   {
    "concept": "Theories of consciousness are now tested against each other, and no theory has won",
@@ -294,7 +308,8 @@
     }
    ],
    "art": "Two teams at opposite sides of a table, each holding a sealed envelope marked 'our predictions', and a scoreboard above with ticks and crosses in both columns.",
-   "context": "This card shows how the scientific argument about consciousness stands today."
+   "context": "This card shows how the scientific argument about consciousness stands today.",
+   "tier": "opt"
   },
   {
    "concept": "A second answer: experience, in some simple form, is in everything",
@@ -316,7 +331,8 @@
     }
    ],
    "art": "A ladder of pictures from a single atom to a cell to a brain, each with a glow that is very faint at the atom and bright at the brain, and a question mark between each step.",
-   "context": "This card gives panpsychism's exact claim, its best argument and its biggest difficulty."
+   "context": "This card gives panpsychism's exact claim, its best argument and its biggest difficulty.",
+   "tier": "req"
   },
   {
    "concept": "India's schools of thought argued about consciousness for more than two thousand years and did not agree",
@@ -350,7 +366,8 @@
     }
    ],
    "art": "Five lamps in a row, each drawn differently: one lamp lighting a whole room, one lamp beside a dancer, a line of small flames each lighting the next, a lamp held by a seated figure, and a lamp shown as oil and wick with the flame labelled 'from these'.",
-   "context": "This card sets out the main Indian positions on consciousness, each with its exact claim."
+   "context": "This card sets out the main Indian positions on consciousness, each with its exact claim.",
+   "tier": "opt"
   },
   {
    "concept": "The ship of Theseus: if every plank is replaced, is it the same ship?",
@@ -377,7 +394,8 @@
     }
    ],
    "art": "A wooden ship in a harbour with one new pale plank being fitted, a pile of old dark planks on the dock, and in the background a second ship being built from the old planks.",
-   "context": "This card tells the puzzle named in the board point and gives the three main answers."
+   "context": "This card tells the puzzle named in the board point and gives the three main answers.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is such a ship: most of you has been replaced, and some of you has not",
@@ -392,7 +410,8 @@
    "perspectives": [],
    "one_view": "The turnover of cells is measured and agreed, though the exact figures are estimates. What it means for 'being the same person' is argued in the next cards.",
    "art": "An outline of a child's body with coloured tags: gut lining 'a few days', skin 'about a month', red blood cells 'about four months', brain cortex nerve cells 'as old as you'.",
-   "context": "This card turns the ship puzzle into a fact about the child's own body."
+   "context": "This card turns the ship puzzle into a fact about the child's own body.",
+   "tier": "rec"
   },
   {
    "concept": "Nagasena's chariot: is 'you' a name for parts working together?",
@@ -418,7 +437,8 @@
     }
    ],
    "art": "An old Indian war chariot drawn apart into pole, axle, two wheels and frame laid on the ground, with a monk and a king standing beside the pieces.",
-   "context": "This card gives the Indian form of the identity puzzle and the strongest reply to it."
+   "context": "This card gives the Indian form of the identity puzzle and the strongest reply to it.",
+   "tier": "rec"
   },
   {
    "concept": "What makes you the same person as the child you were at four? Memory, body, or nothing fixed",
@@ -448,7 +468,8 @@
     }
    ],
    "art": "A child holding a photograph of the same child at age four, with a dotted line joining the two heads and three small labels on the line: 'memory?', 'body?', 'neither?'.",
-   "context": "This card gives the main answers to the board question, what makes you you, with a real argument against the best-known one."
+   "context": "This card gives the main answers to the board question, what makes you you, with a real argument against the best-known one.",
+   "tier": "rec"
   },
   {
    "concept": "You are also a community: more than half the cells in your body are not human",
@@ -463,7 +484,8 @@
    "perspectives": [],
    "one_view": "The counts are estimates that scientists broadly accept, and the origin of mitochondria is established. Whether this changes what 'I' means is a question for the child.",
    "art": "An outline of a child filled with two kinds of dots in roughly equal numbers, large orange ones labelled 'human cells' and many small blue ones labelled 'bacteria', with one cell drawn large to show bean-shaped mitochondria inside.",
-   "context": "This card adds a biological fact to the question 'what makes you you': the self is many beings living together."
+   "context": "This card adds a biological fact to the question 'what makes you you': the self is many beings living together.",
+   "tier": "opt"
   },
   {
    "concept": "One head, one experiencer? What split-brain patients showed, and the doubts about it",
@@ -485,7 +507,8 @@
     }
    ],
    "art": "A top view of a brain with its two halves slightly apart, a picture of a key shown on the left side of a screen, a left hand picking up a key from a tray, and a speech bubble saying 'I saw nothing'.",
-   "context": "This card tests the assumption that each person has exactly one stream of experience."
+   "context": "This card tests the assumption that each person has exactly one stream of experience.",
+   "tier": "opt"
   },
   {
    "concept": "Could a machine have experience?",
@@ -511,7 +534,8 @@
     }
    ],
    "art": "A closed room with a slot in the door, a slip of paper with Chinese characters going in and another coming out, and inside a man at a desk turning the pages of an enormous book with a puzzled face.",
-   "context": "This card applies the lesson's questions to machines, a question the child will meet for the rest of their life."
+   "context": "This card applies the lesson's questions to machines, a question the child will meet for the rest of their life.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -653,7 +677,7 @@
    "Abdul says a veena is something that is done. Could a person be something that is done?"
   ],
   "art": [
-   "A workshop in Thanjavur with an old veena on a bench, its bowl showing a dark crack, and a row of worn veena parts on a dusty shelf behind.",
+   "A workshop in Thanjavur with an old jackfruit-wood veena on a bench, its bowl showing a dark crack. Behind it on a dusty shelf, a row of worn veena parts: frets, tuning pegs and a carved head.",
    "A young man with his eyes half closed and three fingers laid flat on the body of a veena, plucking a string with his other hand.",
    "A girl with her palm flat on the veena's bowl, plucking the lowest string, with faint ripples drawn travelling up her arm."
   ]
@@ -854,7 +878,7 @@
    "term": "Sensor",
    "meaning": "Anything that picks up a change, such as light, heat or touch. Living beings and machines both have sensors.",
    "example": "A phone's light sensor makes the screen brighter in sunlight.",
-   "art": "A phone screen and a leaf each with a small arrow pointing at the light."
+   "art": "On the left a phone with a small light sensor at the top of its screen and a sunbeam arrow pointing at it. On the right a green leaf tilting, with another sunbeam arrow pointing at it. Label both: sensor."
   },
   {
    "term": "Adaptation",
@@ -878,7 +902,7 @@
    "term": "Colour vision",
    "meaning": "The way eyes and brain tell colours apart, using sensors in the eye for different kinds of light.",
    "example": "A few people have eyes that cannot tell certain reds from greens.",
-   "art": "An eye with three kinds of colour sensors shown in red, green and blue."
+   "art": "A large eye drawn from the front, with its back layer showing three kinds of small colour sensors, coloured red, green and blue, each with a thin ray of matching colour coming in. Label: colour vision."
   },
   {
    "term": "Ultraviolet",
@@ -914,19 +938,19 @@
    "term": "Brain scan",
    "meaning": "A picture of what the brain is doing, made by a machine that measures a small change such as blood flow.",
    "example": "A scan can show which part of the brain is busy while a person imagines playing tennis.",
-   "art": "A head drawn with a coloured patch inside, and a scanner behind it."
+   "art": "The side outline of a head with one patch inside the brain coloured bright orange, and a large ring-shaped scanner standing behind the head. A small label points to the patch: busy part."
   },
   {
    "term": "Sentience",
    "meaning": "The capacity to have experiences that feel good or bad, such as pain and pleasure.",
    "example": "Scientists judge sentience in other animals from their bodies and their behaviour.",
-   "art": "A goat with a bandaged leg and a pain-relief dropper above her."
+   "art": "A brown goat standing with a bandaged front leg, a dropper of pain relief drawn above her with one drop falling. Her face looks calm. Label: sentience."
   },
   {
    "term": "Nervous system",
    "meaning": "The network of nerves and brain that senses, signals and controls a body.",
    "example": "Your nervous system carries the signal from a pinched finger to your brain.",
-   "art": "A body outline with a brain, a spinal cord and branching nerves."
+   "art": "A simple body outline from the front, with the brain in the head, a spinal cord running down the back and thin branching nerves reaching out to the hands and feet, all coloured bright. Label: nervous system."
   },
   {
    "term": "Hard problem",
@@ -956,31 +980,31 @@
    "term": "Witness",
    "meaning": "In some Indian philosophies, the awareness that watches thoughts, feelings and the body without being any of them.",
    "example": "In Samkhya, thinking is done by nature, and consciousness only witnesses it.",
-   "art": "A calm figure watching clouds of thoughts drift by."
+   "art": "PERSON: A calm figure sitting cross-legged on a hill, drawn simply from the side, with clouds of thoughts as small round bubbles drifting past in front of her without touching her. Label: witness."
   },
   {
    "term": "Identity",
    "meaning": "What makes a thing, or a person, the same one at different times.",
    "example": "The Kaveri is called the same river from year to year, though its water is always new.",
-   "art": "A river with its water changing and its name staying the same."
+   "art": "The Kaveri river drawn flowing through a bend, with ripples and a coconut palm on the bank. Two small signposts along the water read 'this year' and 'next year', both carrying the same name: Kaveri. The water is a different shade in each."
   },
   {
    "term": "Ship of Theseus",
    "meaning": "A puzzle about identity. If every plank of a ship is replaced one at a time, is it still the same ship?",
    "example": "The ship of Theseus was kept in Athens, and rotten planks were replaced one by one.",
-   "art": "A ship with some new light planks and some old dark ones."
+   "art": "A wooden ship drawn from the side, some planks light new wood and some dark old wood, with a few new planks lying on the dock ready to be fitted. Label: ship of Theseus."
   },
   {
    "term": "Cell",
    "meaning": "The tiny living unit that every body is built from. A human body has about 30 lakh crore.",
    "example": "Skin, blood and nerves are all made of cells.",
-   "art": "A cell drawn as a round bag with a nucleus and tiny parts inside."
+   "art": "A round cell drawn as a bag, cut open to show a nucleus and several tiny parts inside, with a short label on each: nucleus, membrane. A small count in the corner: about 30 lakh crore cells in a body."
   },
   {
    "term": "Nerve cell",
    "meaning": "A cell that carries signals in the body. Nerve cells in the brain are linked in a huge network.",
    "example": "A nerve cell carries the signal from your fingertip towards your brain.",
-   "art": "A branching nerve cell with long thin fibres."
+   "art": "One branching nerve cell drawn large, with a round body, many short branches on one side and one long thin fibre stretching away to the right. A small spark travels along the fibre. Label: nerve cell."
   },
   {
    "term": "Memory",
@@ -998,55 +1022,55 @@
    "term": "Bacteria",
    "meaning": "Tiny living beings, each a single cell, that live in soil, water and in our bodies. Many are helpful.",
    "example": "The bacteria in your gut help to digest food.",
-   "art": "Tiny rod-shaped bacteria inside a gut outline."
+   "art": "The outline of a gut as a curved tube, with many tiny rod-shaped bacteria drawn inside it in different colours, some touching its wall. Label: gut bacteria."
   },
   {
    "term": "Mitochondria",
    "meaning": "Tiny parts inside nearly every cell, which release energy from food. They descend from bacteria that moved into larger cells long ago.",
    "example": "Mitochondria carry a small set of their own genes.",
-   "art": "A cell with several small bean-shaped parts glowing inside."
+   "art": "A cell cut open, with several small bean-shaped mitochondria inside, each glowing with a gentle yellow light. A small arrow points to one. Label: mitochondria."
   },
   {
    "term": "Split brain",
    "meaning": "A condition after an operation that cuts the band of nerves joining the two halves of the brain. The operation is done to stop severe seizures.",
    "example": "In careful tests, the two halves of a split brain could act without each other knowing.",
-   "art": "A brain with its two halves separated by a thin gap."
+   "art": "A brain drawn from above, the two halves clearly separated by a thin gap, with a few cut nerve fibres across the gap. Each half is coloured differently. Label: split brain."
   },
   {
    "term": "Machine",
    "meaning": "A made thing that does work or makes calculations, such as a computer or a robot.",
    "example": "A calculator is a machine that adds numbers.",
-   "art": "A robot beside a calculator and a computer."
+   "art": "Three machines in a row on a table: a hand-held calculator showing 2 + 3, a small robot with two arms, and a laptop computer. Each has a short label."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, far too small to see.",
    "example": "One molecule of water is two hydrogen atoms and one oxygen atom joined together.",
-   "art": "A tiny three-ball model of a water molecule beside a speck of dust for scale."
+   "art": "On the left, a tiny three-ball model of a water molecule, one large red ball and two small white balls joined, drawn large. On the right, a speck of dust drawn far bigger than the molecule. Label: water molecule."
   },
   {
    "term": "Electron",
    "meaning": "A very light particle that moves around the centre of an atom. It carries a small negative electric charge.",
    "example": "Electrons move through the wires in a torch.",
-   "art": "A small dot circling the centre of an atom."
+   "art": "One simple atom drawn with a round centre, and a tiny dot, the electron, travelling in a small circle around it on a dotted track. Label: electron."
   },
   {
    "term": "Particle",
    "meaning": "A tiny piece of matter, such as an atom or an electron.",
    "example": "A grain of dust is made of billions of particles.",
-   "art": "A grain of dust drawn large with tiny dots inside."
+   "art": "A single grain of dust drawn large, with a magnifying circle showing many tiny dots packed inside it. Label the dots: particles."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things because of their mass. Science can measure it very exactly, but has no final answer yet to what gravity is.",
    "example": "Gravity pulls a mango to the ground.",
-   "art": "A mango falling with an arrow pointing down."
+   "art": "A ripe yellow mango falling from a mango tree branch, with a thick arrow pointing straight down to the ground below it. Label the arrow: gravity."
   },
   {
    "term": "Pressure",
    "meaning": "The push of something such as air or water on a surface.",
    "example": "A pumped-up tyre is hard because the air inside pushes out on the rubber.",
-   "art": "A tyre with arrows pushing out from inside."
+   "art": "A bicycle tyre cut open, hard and round, with small arrows inside pushing outwards against the rubber on every side. Label: pressure."
   },
   {
    "term": "Organism",
@@ -1234,7 +1258,8 @@
      "parent": "The test cannot tell us what any other person experiences. It shows that even one person's two hands can disagree about one bowl of water. Ask: if your own hands can disagree, how would you check what a friend feels? Many people say you cannot check it directly, and share it in other ways.",
      "think": "If your two hands cannot agree, what would it mean for your feeling and a friend's to be the same?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Three Bowls Test: can one bowl of water feel hot and cold at once?\": 3 bowls of the same size, cold water from the fridge, comfortably hot water, plain tap water that has stood in the room, clock or phone timer, towel, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1384,7 +1409,8 @@
      "parent": "The test cannot tell us who or what the self is. It shows that the sense of owning a body is something the brain works out. Ask: if your brain can be tricked about your hand, what else about 'me' does it work out? The test also does not say how many people feel the effect, only that you can feel it.",
      "think": "If the feeling of my hand can be moved to a glove, what makes my hand mine?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Glove Hand Test: can a stuffed glove feel like part of you?\": cloth or kitchen glove stuffed with cotton wool or crumpled paper, two soft paintbrushes or two soft brushes of the same size, book or a folded sheet of cardboard, table, clock or phone timer, helper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1492,7 +1518,8 @@
       "why": "Both ships have a claim, one by its planks and one by its history. Thinkers have argued over it for 2,000 years. If you chose either as certainly right, think what the other one has."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Replace the Planks: one ship, then two ships\": 20 paper slips of the same size, pencil, ruler, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1579,7 +1606,8 @@
      "parent": "The words helped B choose an object. They did not move the feeling itself from A to B. That is the puzzle of how far a feeling can be shared. The test cannot tell us whether the two people felt the same thing. Ask: what would you need to be sure?",
      "think": "Is there any word that could tell a friend what it is like to feel rough?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel and Tell: can words carry a touch?\": cloth bag or a pillowcase, 4 safe objects of different feel, paper and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1672,7 +1700,8 @@
      "parent": "The third column is often the hardest, and that is an honest result. Ask: what kind of evidence would make you more sure? Is there anything that would make you sure?",
      "think": "How would you decide how kindly to treat a being whose inner life nobody can check?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sensing or Feeling? Watch a being and write what you can and cannot tell\": being you can watch safely without disturbing, paper and a pencil, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1801,7 +1830,8 @@
       "why": "8 + 7 + 9 + 8 + 8 = 40, and 40 ÷ 5 = 8. If you chose 7 or 9, you picked one of the ratings and not the average."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Evenings of the Same Bowl: how steady is a feeling?\": 3 bowls of the same size, clock or phone timer, ice cubes or cold water from the fridge, comfortably hot water, table of ratings on paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1909,7 +1939,8 @@
     "Use a string with knots, where more knots mean warmer.",
     "Use sounds, with a low note for cold and a high note for hot."
    ],
-   "your_turn": "Design your own tool for sharing a feeling that a younger child could use. What did you test it on? Could any tool ever show you someone else's feeling?"
+   "your_turn": "Design your own tool for sharing a feeling that a younger child could use. What did you test it on? Could any tool ever show you someone else's feeling?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A Feelings Dial: design a way to share how strong a feeling is\": paper, paper plate, string and a ruler, 3 bowls of cold, 2 helpers, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -2297,7 +2328,8 @@
    ],
    "a": 2,
    "why": "A chart turns a private feeling into a picture that a nurse can use. It does not measure the pain itself, and it does not check honesty.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

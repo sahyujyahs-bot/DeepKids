@@ -181,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "A week drawn as seven small thalis in a row, each slightly different, with a big rainbow arching over all seven.",
-   "context": "This card explains the main idea of the whole unit: what a balanced diet is, and what it is not."
+   "context": "This card explains the main idea of the whole unit: what a balanced diet is, and what it is not.",
+   "tier": "req"
   },
   {
    "concept": "Go, grow and glow: three jobs food does",
@@ -195,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "Three friendly signposts: a golden one with a running shoe, a red-brown one with a measuring tape, and a green one with a shining shield.",
-   "context": "This card explains a simple way of sorting food into three jobs, so you can plan a balanced plate."
+   "context": "This card explains a simple way of sorting food into three jobs, so you can plan a balanced plate.",
+   "tier": "req"
   },
   {
    "concept": "The balanced plate: how much of each",
@@ -209,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "A round steel thali divided into a big green half, a golden quarter and a red-brown quarter, with a glass of water at the side.",
-   "context": "This card shows how much of each kind of food a balanced plate usually has."
+   "context": "This card shows how much of each kind of food a balanced plate usually has.",
+   "tier": "req"
   },
   {
    "concept": "What happens to food inside you: digestion",
@@ -223,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "A simple gut drawn as a winding road from mouth to large intestine, with a chapati, an egg and a dal bowl at the start, and small coloured beads at the end flowing into a red river.",
-   "context": "This card explains how the body breaks food into tiny building blocks, step by step."
+   "context": "This card explains how the body breaks food into tiny building blocks, step by step.",
+   "tier": "req"
   },
   {
    "concept": "Your food travels to 30 trillion cells",
@@ -237,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "A red river of blood flowing past a row of different cells, each reaching out to take a different coloured bead: a muscle cell taking red beads, a bone cell white, a brain cell gold.",
-   "context": "This card follows food after digestion: how the blood carries it to every cell in the body."
+   "context": "This card follows food after digestion: how the blood carries it to every cell in the body.",
+   "tier": "opt"
   },
   {
    "concept": "Inside the cell: food plus oxygen gives energy",
@@ -251,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "A cell cut open, their bean-shaped mitochondria glowing, a glucose bead and two oxygen bubbles going in, a little carbon dioxide puff and a water drop coming out.",
-   "context": "This card goes inside a single cell, to see how food becomes energy."
+   "context": "This card goes inside a single cell, to see how food becomes energy.",
+   "tier": "rec"
   },
   {
    "concept": "Why the body needs carbohydrates",
@@ -265,7 +271,8 @@
    ],
    "perspectives": [],
    "art": "A slow, steady stream of golden beads flowing from a plate of chapati, dal and poriyal, beside a sudden splash of beads from a glass of sharbat.",
-   "context": "This card explains why we need energy foods like rice, chapati and millets."
+   "context": "This card explains why we need energy foods like rice, chapati and millets.",
+   "tier": "opt"
   },
   {
    "concept": "Why the body needs protein, and why dal and rice go together",
@@ -279,7 +286,8 @@
    ],
    "perspectives": [],
    "art": "A bowl of rice and a bowl of dal, each with a bead chain missing one colour, and the two chains together showing every colour.",
-   "context": "This card explains why the body needs protein, and why pulses and grains eaten together give the body a better mix."
+   "context": "This card explains why the body needs protein, and why pulses and grains eaten together give the body a better mix.",
+   "tier": "opt"
   },
   {
    "concept": "Why the body needs fat",
@@ -293,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A cell membrane drawn as two rows of tiny beads with tails, all lined up like a fence, next to a spoon of ghee and a handful of peanuts.",
-   "context": "This card explains why the body needs fat, even though people often talk about fat as a problem."
+   "context": "This card explains why the body needs fat, even though people often talk about fat as a problem.",
+   "tier": "rec"
   },
   {
    "concept": "Vitamins and minerals: tiny amounts, big jobs",
@@ -307,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "A row of tiny jars labelled with letters and names, each with a small picture of its job: a mended cut, a red blood cell, a strong bone, a growing child, a sun on skin.",
-   "context": "This card explains vitamins and minerals, which the body needs in tiny amounts."
+   "context": "This card explains vitamins and minerals, which the body needs in tiny amounts.",
+   "tier": "rec"
   },
   {
    "concept": "Fibre and the trillions of microbes in your gut",
@@ -321,7 +331,8 @@
    ],
    "perspectives": [],
    "art": "A cosy curved tunnel full of many differently shaped and coloured bacteria eating threads of fibre, with small bubbles of gas and tiny gift parcels passing to the tunnel wall.",
-   "context": "This card is about the fibre in food and the microbes in your gut that eat it."
+   "context": "This card is about the fibre in food and the microbes in your gut that eat it.",
+   "tier": "rec"
   },
   {
    "concept": "Water: the nutrient we forget",
@@ -335,7 +346,8 @@
    ],
    "perspectives": [],
    "art": "A clay matka with a steel tumbler, a slice of watermelon and a glass of chaas, beside a child's outline filled more than halfway with blue.",
-   "context": "This card explains why water is part of a balanced diet."
+   "context": "This card explains why water is part of a balanced diet.",
+   "tier": "opt"
   },
   {
    "concept": "A healthy diet and a less healthy diet",
@@ -361,7 +373,8 @@
     }
    ],
    "art": "Two long ribbons of a year of meals: one with many colours mixed through it, and one mostly one colour with a few sparks of other colours.",
-   "context": "This card compares healthy and less healthy diets, and says where scientists still disagree."
+   "context": "This card compares healthy and less healthy diets, and says where scientists still disagree.",
+   "tier": "rec"
   },
   {
    "concept": "Different bodies, different plates",
@@ -383,7 +396,8 @@
     }
    ],
    "art": "A big family table with plates of different shapes and sizes: a baby's small bowl, a child's thali, a grandfather's plate, all with a bit of each colour.",
-   "context": "This card is about how different people need different plates, and what scientists are still finding out."
+   "context": "This card is about how different people need different plates, and what scientists are still finding out.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -757,63 +771,123 @@
      "items": [
       {
        "f": "Rice, potato curry, papad",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add dal or curd, and a green poriyal or salad. Potato is mostly starch, like rice."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add dal or curd, and a green poriyal or salad. Potato is mostly starch, like rice.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chapati, dal, a glass of water",
-       "b": "Missing: glow (green). Add a poriyal or a salad."
+       "b": "Missing: glow (green). Add a poriyal or a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Idli, coconut chutney",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add sambar with vegetables."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add sambar with vegetables.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Poha, a cup of tea",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add peanuts, peas or a fruit."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add peanuts, peas or a fruit.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice, fish curry, a glass of water",
-       "b": "Missing: glow (green). Add a vegetable dish."
+       "b": "Missing: glow (green). Add a vegetable dish.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Aloo paratha, pickle",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add curd and a salad."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add curd and a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bhakri, pitla, onion",
-       "b": "Only a little missing: glow (green). Pitla is made from besan, a pulse, so it gives protein. Add a green leaf."
+       "b": "Only a little missing: glow (green). Pitla is made from besan, a pulse, so it gives protein. Add a green leaf.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd rice, a glass of water",
-       "b": "Missing: glow (green). Add cucumber or a fruit."
+       "b": "Missing: glow (green). Add cucumber or a fruit.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rajma, rice",
-       "b": "Missing: glow (green). Add a vegetable or a salad."
+       "b": "Missing: glow (green). Add a vegetable or a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bread, jam, a glass of milk",
-       "b": "Missing: glow (green). Add a fruit or a vegetable."
+       "b": "Missing: glow (green). Add a fruit or a vegetable.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Instant noodles",
-       "b": "Missing: grow (red) and glow (green). Either colour scores. Add an egg or peanuts, and vegetables."
+       "b": "Missing: grow (red) and glow (green). Either colour scores. Add an egg or peanuts, and vegetables.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Egg bhurji, chapati",
-       "b": "Missing: glow (green). Add a salad or a vegetable."
+       "b": "Missing: glow (green). Add a salad or a vegetable.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Upma, banana",
-       "b": "Missing: grow (red). Add peanuts or curd."
+       "b": "Missing: grow (red). Add peanuts or curd.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ven pongal, ghee",
-       "b": "Missing: glow (green). Cook vegetables into the pongal, or add a salad."
+       "b": "Missing: glow (green). Cook vegetables into the pongal, or add a salad.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Puri, chole, lassi",
-       "b": "Missing: glow (green). Add a salad or a vegetable."
+       "b": "Missing: glow (green). Add a salad or a vegetable.",
+       "img": {
+        "src": "media/cards/balanced-diet-L3-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ragi dosa, sambar with drumstick and pumpkin, buttermilk",
@@ -1684,7 +1758,8 @@
      "art": "A child holding a paper square up to a sunny window, a round see-through spot glowing where the peanut was.",
      "caption": "3. Wait 15 minutes. Hold each square up to the light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Window Test: which foods carry fat?\": brown paper bag, pieces of food about the size of your thumbnail: a peanut, 2 drops of cooking oil and 2 drops of water, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1893,7 +1968,8 @@
      "art": "A child squeezing a dropper of green amla juice into a blue bowl, the blue fading to pale yellow where the drops land.",
      "caption": "3. Add juice one drop at a time. Count until the blue is gone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Vanishing Blue: which fruit has the most vitamin C?\": half a cup of rice water: the cloudy water poured off when cooking rice, povidone-iodine antiseptic liquid, 6 small steel bowls or glasses, plastic dropper, juices, white paper or plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2056,7 +2132,8 @@
      "art": "The three bottles 45 minutes later: the sugar balloon standing up round and full, the atta balloon half full, the water balloon limp; a child measuring one with a string.",
      "caption": "3. Every 15 minutes, measure each balloon with a string."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Balloon Bellies: what do microbes like to eat?\": 3 empty plastic bottles of the same size, 3 balloons, 6 teaspoons of dry baking yeast, 1 tablespoon of sugar and 1 tablespoon of atta, warm water, funnel or a paper cone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2154,7 +2231,8 @@
      "art": "A child counting the dots with a finger, a small tally at the bottom of the page.",
      "caption": "3. Count each colour. What do you notice?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Yesterday's Plate: a colour sort\": sheet of paper and a pencil, crayons or pens in four colours: yellow. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2269,7 +2347,8 @@
      "art": "A finished thali with green poriyal, cucumber, rice, chapati, a bowl of dal and a bowl of curd, a steel tumbler of water beside it, and a girl smiling at it.",
      "caption": "3. Check every colour is there. Add a glass of water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a Balanced Thali\": plate or thali and a few small bowls, food your family has cooked, quick extras if a colour is missing: a cucumber. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2384,7 +2463,8 @@
      "art": "A piece of card standing up with a narrow slot, single paper clips passing through it into a bowl labelled 'blood', while a whole chain is stuck at the slot.",
      "caption": "3. Push them through the gut wall slot. Only single clips fit."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper-Clip Journey: from chapati to cell\": about 30 paper clips, piece of thin card, small ball of wool or cotton thread, three small boxes or bowls labelled Muscle cell. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2489,7 +2569,8 @@
      "art": "Four saucers in a row, each with a different heap of sugar and its packet behind it, and a whole orange at the end.",
      "caption": "3. Spoon that much sugar onto a saucer. Compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Many Spoons? Reading a packet label\": 2, teaspoon, whole orange, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2564,7 +2645,8 @@
      "art": "A girl pointing at the two plates and talking to an older woman, who is laughing.",
      "caption": "3. Find three differences. Ask why things changed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"An Elder's Plate: an interview\": grandparent or another older person, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2639,7 +2721,8 @@
      "art": "The same child pointing at face number 4, 'comfortable', after the meal.",
      "caption": "3. After eating, point to how full you feel."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hungry or Full? Listening to your body\": paper with a scale of five faces drawn on it, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2703,7 +2786,8 @@
      "say": "What is one small change you can make next week? Which habit will you try?",
      "kid": "Pick one change for next week. Pick one habit to try too."
     }
-   ]
+   ],
+   "art": "A colour-dot list on paper headed Yesterday's Plate, with crayons or pens lying in four colours, one of them yellow. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   }
  ],
  "projects": [
@@ -2814,7 +2898,8 @@
      "art": "A finished pictograph with rows of small green leaves for each day of the week and a total of 31 at the bottom.",
      "caption": "3. On day 7, draw a pictograph. One leaf is 2 plants."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The 30-Plant Week: feed your gut microbes\": big sheet of paper with a table of 7 days, pencil and green crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2898,7 +2983,8 @@
      "art": "A child packing a steel tiffin with a chapati roll and a whole guava, a grown-up at the stove behind.",
      "caption": "3. Make one yourself this week."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tiffin Week Challenge\": paper and pencil, look in your kitchen and your family's weekly shopping list, tiffin box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2980,7 +3066,8 @@
      "art": "A child weighing a bag of trek food on a kitchen scale reading 950 grams.",
      "caption": "3. Weigh one day's food. Aim for under 1 kilogram."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Food for a Two-Day Trek\": paper and pencil, kitchen scale. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

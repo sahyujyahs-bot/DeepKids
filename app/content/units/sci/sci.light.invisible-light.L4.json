@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That light has a wavelength, and what the wavelengths of the colours are, has been measured since Thomas Young's experiments in the early 1800s. What light finally is has more than one view, given in a later card.",
    "art": "A wavy line with two crests marked and an arrow between them labelled 'wavelength', and below it a short tight violet wave beside a longer red wave.",
-   "context": "This card explains wavelength, the one measure that tells all the kinds of light apart."
+   "context": "This card explains wavelength, the one measure that tells all the kinds of light apart.",
+   "tier": "req"
   },
   {
    "concept": "The electromagnetic spectrum is one thing, cut into parts by us",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A long horizontal strip with waves that start long and loose on the left and become short and tight on the right, with seven labels and a thin rainbow sliver in the middle.",
-   "context": "This card lays out the whole spectrum in order and shows that its seven names are labels on one continuous thing."
+   "context": "This card lays out the whole spectrum in order and shows that its seven names are labels on one continuous thing.",
+   "tier": "req"
   },
   {
    "concept": "The shorter the wavelength, the more energy each packet of light carries",
@@ -80,7 +82,8 @@
     }
    ],
    "art": "Three rows of small parcels arriving at a wall: large loose waves carrying tiny parcels (radio), medium waves carrying medium parcels (visible), tight waves carrying large parcels (X-ray).",
-   "context": "This card gives the rule that decides which kinds of light can harm living cells: shorter waves carry more energy in each packet."
+   "context": "This card gives the rule that decides which kinds of light can harm living cells: shorter waves carry more energy in each packet.",
+   "tier": "req"
   },
   {
    "concept": "Infrared is light just longer than red, and it carries heat to your skin",
@@ -95,7 +98,7 @@
    "perspectives": [
     {
      "who": "Émilie du Châtelet, a French scientist, in an essay on fire written in the 1730s",
-     "explanation": "More than sixty years before Herschel, historians report, she reasoned that different colours of light carry different amounts of heat. She also suggested that there may be rays we cannot see. Her guess is often left out of the story."
+     "explanation": "More than sixty years before Herschel, historians report, she suggested that different colours of light may carry different amounts of heat. She also suggested that the light of other suns may hold colours that are not found in our sunlight. Her guess is often left out of the story."
     },
     {
      "who": "Physicists of the early 1800s, and the Italian physicist Macedonio Melloni in the 1830s",
@@ -103,7 +106,8 @@
     }
    ],
    "art": "A prism spreading sunlight into a rainbow on a table, with a row of thermometers in the colours and one more just beyond the red end showing the highest reading.",
-   "context": "This card tells how infrared was found beyond the red end of the rainbow, and what it does."
+   "context": "This card tells how infrared was found beyond the red end of the rainbow, and what it does.",
+   "tier": "req"
   },
   {
    "concept": "Every thing glows, and the temperature decides the wavelength",
@@ -126,7 +130,8 @@
     }
    ],
    "art": "A child, a cat and a hot cup of tea shown as a thermal camera would show them, in bright yellow and orange against a cool blue room.",
-   "context": "This card shows that all things give off light, mostly infrared, and that hotter things glow at shorter wavelengths."
+   "context": "This card shows that all things give off light, mostly infrared, and that hotter things glow at shorter wavelengths.",
+   "tier": "rec"
   },
   {
    "concept": "Ultraviolet is light just shorter than violet, and it can change molecules",
@@ -141,7 +146,8 @@
    "perspectives": [],
    "one_view": "The discovery of ultraviolet and its effects on skin are well measured and agreed. How to stay safe is in the next card.",
    "art": "A prism's rainbow on a table with a strip of light-sensitive paper along it, darkest in the unlit space just past the violet end.",
-   "context": "This card tells how ultraviolet was found beyond the violet end of the rainbow, and why it both helps and harms skin."
+   "context": "This card tells how ultraviolet was found beyond the violet end of the rainbow, and why it both helps and harms skin.",
+   "tier": "req"
   },
   {
    "concept": "Staying safe from ultraviolet: shade, cloth, a hat, sunscreen, and never looking at the Sun",
@@ -156,7 +162,8 @@
    "perspectives": [],
    "one_view": "Doctors and the World Health Organization agree on these safety steps. How much sun is best for making vitamin D varies with skin, place and season, and doctors advise on it person by person.",
    "art": "A child in a full-sleeved cotton shirt and wide hat under a neem tree at midday, with a bottle of sunscreen and sunglasses beside them, and a crossed-out picture of an eye looking at the Sun.",
-   "context": "This card gives the plain safety rules for ultraviolet light and for the Sun."
+   "context": "This card gives the plain safety rules for ultraviolet light and for the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "The ozone layer high in the air stops most of the Sun's harmful ultraviolet",
@@ -170,7 +177,8 @@
    "perspectives": [],
    "one_view": "The damage to the ozone layer, its cause and its slow recovery have been measured from the ground and from satellites, and scientists agree on them.",
    "art": "The Earth's edge seen from the side with a thin blue-tinted layer high above the clouds, strong violet arrows from the Sun stopping in the layer and a few thin arrows reaching the ground.",
-   "context": "This card explains what shields living things from most ultraviolet, and tells how people nearly damaged that shield and then acted."
+   "context": "This card explains what shields living things from most ultraviolet, and tells how people nearly damaged that shield and then acted.",
+   "tier": "opt"
   },
   {
    "concept": "Many other beings see ultraviolet, so a flower looks different to a bee",
@@ -193,7 +201,8 @@
     }
    ],
    "art": "The same yellow flower drawn twice side by side: plain yellow as a child sees it, and with a bold dark centre and guide lines as a bee's ultraviolet-seeing eye would find the flower.",
-   "context": "This card shows that the edge of 'visible' is different for different animals, and asks whose view of a flower is the true one."
+   "context": "This card shows that the edge of 'visible' is different for different animals, and asks whose view of a flower is the true one.",
+   "tier": "rec"
   },
   {
    "concept": "X-rays pass through skin and muscle and are stopped by bone",
@@ -216,7 +225,8 @@
     }
    ],
    "art": "An X-ray shadow picture of a hand with pale finger bones and a dark ring on one finger, beside a diagram of rays passing through skin and being stopped by bone.",
-   "context": "This card tells how X-rays were found and why they make a shadow picture of bones."
+   "context": "This card tells how X-rays were found and why they make a shadow picture of bones.",
+   "tier": "req"
   },
   {
    "concept": "X-ray safety: a small dose, only when needed, and never at home",
@@ -224,14 +234,15 @@
    "definition": "Ionising radiation is light with enough energy in each photon to knock electrons out of atoms. X-rays, gamma rays and the shortest ultraviolet are ionising. Ionising radiation can damage the DNA in living cells.",
    "description": "An X-ray photon carries thousands of times the energy of a visible one. It can knock an electron right out of an atom. Light that can do this is called ionising. In a living cell, that can break DNA. The cell repairs most breaks, but not always correctly. So X-rays are used with care. A medical X-ray uses a very small dose for a fraction of a second. The radiographer, who takes many each day, stands behind a screen. Parts of your body that are not being pictured may be covered with a heavy apron. A doctor asks for an X-ray only when the picture is worth the small risk. Nobody makes X-rays at home, and there is no safe way to try. The early workers did not know the danger, and some were badly hurt.",
    "examples": [
-    "Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison is said to have stopped his X-ray work after that.",
+    "Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison is said to have stopped his X-ray work because of what happened to Dally.",
     "During the First World War, Marie Curie fitted cars with X-ray machines and drove them to field hospitals. Her daughter Irène helped her. Surgeons used the pictures to find bullets.",
     "A single chest X-ray gives a dose similar to a few days of the natural radiation everyone receives from rocks, food and space."
    ],
    "perspectives": [],
    "one_view": "Doctors and radiation safety bodies agree that medical X-rays are low in risk and should be used only when they help. They still study the effects of very low doses.",
    "art": "A hospital X-ray room with a child standing at the machine wearing a heavy apron, and the radiographer behind a protective screen with a window.",
-   "context": "This card says plainly why X-rays can harm cells and how hospitals keep people safe."
+   "context": "This card says plainly why X-rays can harm cells and how hospitals keep people safe.",
+   "tier": "opt"
   },
   {
    "concept": "X-rays show the shapes of molecules and the hottest places in space",
@@ -246,7 +257,8 @@
    "perspectives": [],
    "one_view": "These methods and results are well tested and are used in thousands of laboratories.",
    "art": "A beam passing through a small crystal and making a pattern of spots on a screen, beside a satellite above the Earth looking at a glowing cloud of hot gas.",
-   "context": "This card gives two uses of X-rays beyond medicine: finding the shapes of molecules and studying space, both with Indian work in them."
+   "context": "This card gives two uses of X-rays beyond medicine: finding the shapes of molecules and studying space, both with Indian work in them.",
+   "tier": "opt"
   },
   {
    "concept": "Gamma rays have the shortest wavelengths and come from the nucleus of the atom",
@@ -260,7 +272,8 @@
    "perspectives": [],
    "one_view": "The nature and uses of gamma rays are measured and agreed. The border between a hard X-ray and a gamma ray is set by where the ray comes from, which is a human choice of label.",
    "art": "An atom's nucleus giving off a very tight wavy ray, and beside it a hospital machine sending narrow beams from several angles to meet at one small point.",
-   "context": "This card completes the short end of the spectrum with gamma rays and their use in hospitals."
+   "context": "This card completes the short end of the spectrum with gamma rays and their use in hospitals.",
+   "tier": "opt"
   },
   {
    "concept": "Microwaves are waves from a millimetre to about a foot long, used for cooking and for phones",
@@ -275,7 +288,8 @@
    "perspectives": [],
    "one_view": "How microwaves heat food and why the door mesh contains them are understood and agreed. Whether weak microwaves from phones affect health is a separate question, given in a later card.",
    "art": "A microwave oven seen from the front with long wavy lines bouncing inside, short light rays passing out through the door's dotted mesh, and the long waves stopped by it.",
-   "context": "This card explains microwaves, including why you can see into a microwave oven but the waves cannot get out."
+   "context": "This card explains microwaves, including why you can see into a microwave oven but the waves cannot get out.",
+   "tier": "rec"
   },
   {
    "concept": "Radio waves are the longest light, and Jagadish Chandra Bose was among the first to master them",
@@ -298,7 +312,8 @@
     }
    ],
    "art": "A man in 1890s Kolkata beside a small spark apparatus on a table, wavy lines passing through a brick wall to ring a bell in the next room.",
-   "context": "This card describes radio waves and gives a careful account of who first made and used them, including J. C. Bose."
+   "context": "This card describes radio waves and gives a careful account of who first made and used them, including J. C. Bose.",
+   "tier": "req"
   },
   {
    "concept": "Radio telescopes hear the sky, and India has one of the largest",
@@ -312,7 +327,8 @@
    "perspectives": [],
    "one_view": "These discoveries and instruments are matters of record. Many scientists, and Jocelyn Bell Burnell's own colleagues, have said she should have shared the prize.",
    "art": "A row of very large wire-mesh dishes on a plain near low hills, all tilted towards the same patch of sky at dusk.",
-   "context": "This card shows how radio waves from space are collected, with India's own great radio telescopes."
+   "context": "This card shows how radio waves from space are collected, with India's own great radio telescopes.",
+   "tier": "opt"
   },
   {
    "concept": "The air lets some light through and stops the rest, and eyes fit the light that gets through",
@@ -334,7 +350,8 @@
     }
    ],
    "art": "A cross-section of the atmosphere with seven kinds of rays arriving from space: the visible and radio rays reaching the ground, the others stopping at different heights.",
-   "context": "This card explains why telescopes for invisible light go to space, and why eyes detect the range that they do."
+   "context": "This card explains why telescopes for invisible light go to space, and why eyes detect the range that they do.",
+   "tier": "opt"
   },
   {
    "concept": "Some things take in one wavelength and give out another: fluorescence and the Raman effect",
@@ -349,7 +366,8 @@
    "perspectives": [],
    "one_view": "Both effects are measured and used every day in laboratories and industry.",
    "art": "A bank note under a violet lamp with a glowing thread and number, beside a clear liquid in a glass cell with one strong beam going in and a faint beam of a slightly different colour coming out sideways.",
-   "context": "This card shows two ways light changes wavelength, one that lights our rooms and one found in India that identifies molecules."
+   "context": "This card shows two ways light changes wavelength, one that lights our rooms and one found in India that identifies molecules.",
+   "tier": "opt"
   },
   {
    "concept": "Pictures made with invisible light are translations into colours we can see",
@@ -371,7 +389,8 @@
     }
    ],
    "art": "A plain grey grid of numbers on the left turning into a vivid coloured picture of a nebula on the right, with a colour key between them.",
-   "context": "This card explains how we can have pictures made from light that no eye can see, and how far to trust their colours."
+   "context": "This card explains how we can have pictures made from light that no eye can see, and how far to trust their colours.",
+   "tier": "opt"
   },
   {
    "concept": "The oldest light in the universe has been stretched into microwaves",
@@ -385,7 +404,8 @@
    "perspectives": [],
    "one_view": "The microwave background has been mapped in fine detail by several satellites, and its origin in the early universe is accepted by nearly all astronomers.",
    "art": "A short tight wave of yellow light on a small grid, and the same wave drawn long and loose on the same grid stretched wide, with a horn-shaped antenna below.",
-   "context": "This card shows that one kind of light can become another simply by being stretched, using the oldest light there is."
+   "context": "This card shows that one kind of light can become another simply by being stretched, using the oldest light there is.",
+   "tier": "opt"
   },
   {
    "concept": "What is light? A wave and a packet, and nobody has a single picture",
@@ -415,7 +435,8 @@
     }
    ],
    "art": "A wall with two narrow slits, a screen behind it showing single dots building up into bands of many dots and few dots.",
-   "context": "This card says where science runs out: light can be calculated exactly, but nobody has one agreed picture of what it is."
+   "context": "This card says where science runs out: light can be calculated exactly, but nobody has one agreed picture of what it is.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -558,7 +579,7 @@
   ],
   "art": [
    "A hospital corridor with a girl whose arm rests on a pillow, her uncle beside her with a school bag, and a nurse pointing a forehead thermometer.",
-   "An X-ray picture on a computer screen showing two forearm bones with a thin dark crack near the wrist.",
+   "An X-ray picture on a computer screen in a dim hospital room showing two forearm bones with a thin dark crack near the wrist. Label: 'X-ray'.",
    "The same girl drawn three ways in a row: as her eyes see her, as a pale skeleton in mist, and as a bright thermal glow.",
    "Pigeons on a window ledge with a phone tower on a far hill behind them."
   ]
@@ -668,12 +689,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. Many phone rear cameras filter out infrared, so the steps must say to try the front camera first, and to test with a remote before starting. The steel box test depends on the box and the signal strength, so wrapping the phone fully in kitchen foil is the surer backup. No mains electricity is used: the remote and phone run on their own cells. The lesson never asks the child to look at the Sun, to handle an ultraviolet lamp or to go near an X-ray source. The card on the palm near a hot tava needs an adult and the hand held to the side.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. Many phone rear cameras filter out infrared, so the steps must say to try the front camera first, and to test with a remote before starting. The steel box test depends on the box and the signal strength, so wrapping the phone fully in kitchen foil is the surer backup. No mains electricity is used: the remote and phone run on their own cells. The lesson never asks the child to look at the Sun, to handle an ultraviolet lamp or to go near an X-ray source. The card on the palm near a hot tava needs an adult and the hand held to the side. Fourth fact check 11 Dec 2026: 0 confirmed, 0 corrected, 3 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "What Stops the Light You Cannot See?: the child points a TV or set-top box remote at a phone's front camera in a dim room and should see the remote's infrared lamp flash on the screen. The child predicts and then tests which things let the infrared through: a sheet of paper, a dark plastic carry bag, a plastic tumbler of water, a hand, a steel plate. Then a second phone is called while the first lies in a cardboard box, a plastic box and a closed steel box or a full wrap of kitchen foil, to find what stops radio waves. The child compares the two lists with what stops visible light. Backup if no remote is at home: do only the radio wave part.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, Emilie du Chatelet's essay on fire (entered for the 1738 prize, 1737 writing) is real; the claim that she linked different colours to different heat, and so to unseen rays, appears only in secondary accounts (a company blog and a university blog); the unit says 'historians report'.",
-   "Checked 2026-12-03: unverified after two searches, Edison stopping X-ray work after Dally's death: sources conflict on timing (before 1902, by 1902, or just after 1904); the unit says 'is said to'."
-  ],
+  "verify": [],
   "flashcard_words": [
    "wave",
    "wavelength",
@@ -992,7 +1010,7 @@
    "term": "Space",
    "meaning": "We use the word space for the room between things, which light can cross. Nobody knows yet if space is a thing of its own or only the room between things. What would you test to find out?",
    "example": "Light from the Sun crosses space to reach the Earth.",
-   "art": "The Sun and the Earth with a dark gap between them and a ray crossing it."
+   "art": "The Sun on the left and Earth on the right with a wide dark gap between them and a single ray crossing it. Label: 'space'."
   }
  ],
  "activities": [
@@ -1091,7 +1109,8 @@
      ],
      "think": "Which part of your strip would you most like to see with your own eyes?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The spectrum strip: seven parts of one wave\": long strip of paper or the edge of a newspaper page, coloured pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1189,7 +1208,8 @@
      ],
      "think": "What would a snake that senses infrared add to the flower's picture?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What would a bee draw? A flower through other eyes\": flower or a picture of one, paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1294,7 +1314,8 @@
      ],
      "think": "What could you not tell about the objects from their shadows alone?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shadow pictures: guess what is inside the envelope\": thin paper envelope or a folded sheet of tracing paper, key, torch that runs on cells, dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1391,7 +1412,8 @@
      ],
      "think": "Why do people in lifts often lose their signal?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The signal map: where do radio waves reach in your home?\": phone that shows signal bars, sheet of paper, pencil and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1550,7 +1572,8 @@
      "think": "What could you do to test which part of sunlight does the fading?",
      "wait": "Do this on day 10"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The fading window: does sunlight change coloured paper?\": coloured paper in red, newspaper cut into 2 pieces, stiff card, paper clips or tape, sunny window sill that gets direct sun, closed book, notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1676,7 +1699,8 @@
     "Line a cardboard tube with foil and send the light through the tube round a bend."
    ],
    "your_turn": "Make a path for the remote's light round two books. Draw it, build it, test it and say which things bent the light and which did not.",
-   "safety": "A glass mirror can break. Use an unbreakable mirror, a steel plate or foil on card, and keep it away from faces."
+   "safety": "A glass mirror can break. Use an unbreakable mirror, a steel plate or foil on card, and keep it away from faces.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Light round the corner: show the remote's flash with a book in the way\": remote that works and a phone with a front camera, hand mirror, two or three books, tape and a ruler, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "buy": [
@@ -3041,7 +3065,8 @@
      "kid": "Finish the table. Write what you think, what you saw and why.",
      "adult": false
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Stops the Light You Cannot See?\": TV, phone with a front camera, sheet of paper, dark plastic carry bag, clear plastic tumbler with a little water, steel plate or a steel lid, cardboard box with a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -3175,7 +3200,8 @@
      ],
      "think": "What would you need to shake faster to make X-rays?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shake a Rope: why shorter waves need faster shakes\": skipping rope or a thick cotton rope, door handle or a table leg, measuring tape, phone with a timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

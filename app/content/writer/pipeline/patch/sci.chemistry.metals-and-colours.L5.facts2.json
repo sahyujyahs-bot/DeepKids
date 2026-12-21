@@ -1,0 +1,104 @@
+{
+ "unit": "sci.chemistry.metals-and-colours.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A ruby is the crystal corundum with a little chromium in it. An emerald is the crystal beryl with a little chromium in it. The chromium has six oxygen neighbours in both stones. The ruby crystal acts on the chromium more strongly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Now the gems. A ruby is a crystal called corundum, made of aluminium and oxygen. An emerald is a different crystal, called beryl. Both crystals are colourless when pure. In both, a few aluminium atoms are replaced by chromium atoms. Each chromium atom sits among six oxygen atoms. In ruby the crystal around the chromium acts on the chromium more strongly. That tighter hold makes the chromium absorb violet light and yellow-green light. Mostly red passes through, with a little blue. In emerald the crystal acts on the chromium more weakly. The looser hold shifts what is absorbed. Now violet and red light are taken in, and green passes through. One metal, two crystals, two colours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "They have measured which light each stone absorbs. The stronger hold goes with the red stone, and the weaker with the green. Many textbooks say the oxygens sit closer in ruby. X-ray measurements in the 2000s CE found the two distances almost equal. Some physicists now point to the electric pull of the rest of the crystal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.art",
+   "value": "A red stone and a green stone, each with a small diagram of one chromium atom ringed by six oxygen atoms, with thicker arrows pressing inward on the atom under the red stone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Why should neighbours matter? Chemists have a working picture. Every atom has tiny pieces called electrons on its outside. In metals such as chromium, iron and copper, some outer electrons can sit at a lower level or a higher level of energy. Energy here means the ability to make something move or change. Science has no final definition of what energy is. Think of a lower shelf and an upper shelf. To lift an electron to the upper shelf, the atom must absorb light of exactly the right energy. Blue and violet light carry more energy than red light. Neighbours that act strongly push the two shelves further apart. Then higher-energy light is absorbed. Neighbours that act weakly leave the shelves closer, and lower-energy light is absorbed. This picture is a model. It predicts most colours well, and it leaves things out."
+  },
+  {
+   "op": "set",
+   "path": "challenging.4.for",
+   "value": "One molecule is far smaller than the patch of metal a disk uses for one bit. The working temperature rose from 4 kelvin to 80 kelvin in 25 years, and a molecule reported in 2025 CE held on, weakly, up to 100 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "challenging.4.against",
+   "value": "Even 100 kelvin is still far colder than any home freezer. Nobody knows if a molecule can hold its direction in a warm room. Other ways of storing data keep improving."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.0.b",
+   "value": "Chromium, held strongly among six oxygen atoms in corundum."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts.3",
+   "value": "How strongly the crystal around the chromium holds the chromium"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.why",
+   "value": "A stronger hold in corundum and a weaker hold in beryl, so different colours are absorbed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.a",
+   "value": "It explains why ruby and emerald differ: neighbours that act more strongly push the shelves further apart. It misses colours made when an electron hops between two metal atoms, such as Prussian blue."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.a",
+   "value": "A ruby holds chromium among six oxygen neighbours. Those neighbours act on the chromium strongly, which makes the chromium absorb violet and yellow-green light. The light left over for your eye is mostly red."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.why",
+   "value": "Both crystals are colourless when pure. A few aluminium atoms are replaced by chromium atoms. The ruby crystal acts on the chromium more strongly than the emerald crystal does."
+  },
+  {
+   "op": "set",
+   "path": "links.0.why",
+   "value": "Where the chromium figures and the textbook account of ruby and emerald come from."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.0",
+   "value": "The colours of rubies and emeralds, LibreTexts: about one aluminium place in a hundred holds chromium in each, the chromium sits among six oxygens, and the shorter chromium to oxygen distances in corundum give red while the longer ones in beryl give green. (X-ray measurements reported in the 2000s CE find the two distances almost equal; see García-Lastra and others, arXiv 0805.3186, who point to the electric field of the whole crystal.)"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.10",
+   "value": "Guo and others, Science 2018: a dysprosium metallocene single molecule magnet with magnetic hysteresis up to 80 kelvin. Emerson-King and others, Nature 643, 2025: soft magnetic hysteresis in a dysprosium complex up to 100 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.11",
+   "value": "Indian metal traditions: Susan La Niece and Graham Martin, The technical examination of Bidri ware (1987); Sharada Srinivasan, Aranmula metal mirror (NIAS, 2023); Craddock and others on zinc at Zawar (via NIAS lectures); NIAS Metals and Civilizations on the Delhi iron pillar; Kerala GI listing for Aranmula Kannadi."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trials still needed: ink in four cups (cold-brew tea, effect of lemon and alum), three copper dishes, five-day dye book.",
+    "Yoga Sutra 1.41: the paraphrase needs a reader of the text.",
+    "Ruby and emerald: the unit now says the crystal acts more strongly on chromium in ruby, and gives both the textbook reason (closer oxygens) and the X-ray finding of almost equal distances. A chemist should read card 7 once."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 10 confirmed (Delhi pillar 7.2 metres, over 6 tonnes, phosphorus layer, Balasubramaniam; Aranmula about a third tin, Sharada Srinivasan; kasimi; Mohenjo-daro madder cloth; Nachiarkoil; Swamimalai lost wax; Nagarjuna about 150 to 250 CE; the blue jackal; Galileo 1623; ammonia deepening the blue), 3 corrected (ruby and emerald: X-ray studies find the chromium to oxygen distances almost equal, so the cards no longer say the oxygens sit closer in ruby; a molecule magnet working up to 100 kelvin was reported in 2025; the Bidri study is La Niece and Martin 1987), 0 softened, 3 left."
+  }
+ ]
+}

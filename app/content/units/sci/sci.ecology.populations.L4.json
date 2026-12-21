@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the working definition ecologists share. Where to draw the edge of 'one place' is a choice each study makes and states.",
    "art": "A town street with every crow circled in the same colour and a tally in the corner.",
-   "context": "This card says what a population is, the thing whose number this lesson follows."
+   "context": "This card says what a population is, the thing whose number this lesson follows.",
+   "tier": "req"
   },
   {
    "concept": "Births and arrivals add, deaths and departures take away",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "This is bookkeeping, and it is true of every population. The debates are about what drives the births and deaths.",
    "art": "A bucket labelled 'population' with two taps filling it (births, arrivals) and two holes draining it (deaths, departures).",
-   "context": "This card gives the four ways a population's number can change."
+   "context": "This card gives the four ways a population's number can change.",
+   "tier": "req"
   },
   {
    "concept": "Multiplying is far faster than adding",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The arithmetic of multiplying is not in dispute. What stops it in real places is the subject of the rest of the lesson.",
    "art": "A family tree of rabbit pairs widening month by month, with the numbers 1, 2, 3, 5, 8, 13 down the side.",
-   "context": "This card shows why a population that is not held back grows faster and faster."
+   "context": "This card shows why a population that is not held back grows faster and faster.",
+   "tier": "req"
   },
   {
    "concept": "Many young with little care, or few young with much care",
@@ -86,7 +89,8 @@
     }
    ],
    "art": "A rabbit doe with a crowd of small kits on one side, and on the other a ring of elephants around one calf.",
-   "context": "This card compares two ways of having young, to show why rabbits can multiply so quickly."
+   "context": "This card compares two ways of having young, to show why rabbits can multiply so quickly.",
+   "tier": "req"
   },
   {
    "concept": "Christmas Day, 1859: how the rabbits arrived",
@@ -100,7 +104,8 @@
    "perspectives": [],
    "one_view": "The dates come from records of the time, and the 2022 DNA study matched them. No serious rival account exists.",
    "art": "A sailing ship at a dock with a wooden crate of rabbits being unloaded, and a man in a hunting coat waiting.",
-   "context": "This card tells how wild rabbits came to Australia, the start of the lesson's main story."
+   "context": "This card tells how wild rabbits came to Australia, the start of the lesson's main story.",
+   "tier": "opt"
   },
   {
    "concept": "From two dozen to hundreds of crores",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "The spread is recorded in government reports of the time. The total number is a rough estimate, and the card says so.",
    "art": "Four small maps of Australia for 1860, 1880, 1900 and 1920, with a brown patch growing from one corner until it covers the southern two-thirds.",
-   "context": "This card gives the numbers and speed of the rabbits' rise."
+   "context": "This card gives the numbers and speed of the rabbits' rise.",
+   "tier": "opt"
   },
   {
    "concept": "Why there, and not at home? What was missing in Australia",
@@ -135,8 +141,9 @@
      "explanation": "Enemy release is real in some cases and weak in others. Often what matters more is that people have already disturbed the land, which opens room for a newcomer."
     }
    ],
-   "art": "Two panels: a rabbit in Spain surrounded by a lynx, an eagle, a fox and snow, and a rabbit in Australia surrounded only by open grass and sunshine.",
-   "context": "This card explains why the same animal multiplied in Australia and was held down at home."
+   "art": "Two panels. Left: a rabbit in Spain surrounded by a lynx, an eagle, a fox and snow. Right: a rabbit in Australia on open grass in sunshine with none of these.",
+   "context": "This card explains why the same animal multiplied in Australia and was held down at home.",
+   "tier": "req"
   },
   {
    "concept": "What the rabbits did to the land and to others",
@@ -158,7 +165,8 @@
     }
    ],
    "art": "A bare, eroded hillside dotted with rabbit holes, with one fenced square in the middle where shrubs and young trees grow thickly.",
-   "context": "This card shows how one population's rise changed the land and the numbers of other species."
+   "context": "This card shows how one population's rise changed the land and the numbers of other species.",
+   "tier": "req"
   },
   {
    "concept": "Fences, guns and poison: why killing many did not work",
@@ -172,7 +180,8 @@
    "perspectives": [],
    "one_view": "The fence dates and the failure of shooting are on record, and the arithmetic is agreed. The arguments are about what should have been done, and they come later.",
    "art": "A long wire fence running to the horizon across red earth, with rabbits on both sides of it.",
-   "context": "This card explains why fences and killing did not bring the rabbits' number down for long."
+   "context": "This card explains why fences and killing did not bring the rabbits' number down for long.",
+   "tier": "rec"
   },
   {
    "concept": "The myxoma virus, and the woman who pushed to try the virus",
@@ -186,7 +195,8 @@
    "perspectives": [],
    "one_view": "These events are documented. Whether releasing the virus was right is a separate question with several sides, given in a later card.",
    "art": "A woman doctor in 1930s dress holding a letter, beside a map of the Murray river with mosquitoes drawn over it.",
-   "context": "This card tells how a virus was used against the rabbits, and who argued for it."
+   "context": "This card tells how a virus was used against the rabbits, and who argued for it.",
+   "tier": "rec"
   },
   {
    "concept": "The virus changed, and so did the rabbits",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "Fenner's yearly tests are among the best records of two populations changing together. The explanation is in the next card.",
    "art": "Two line graphs side by side: 'how deadly the virus is' falling over the years, and 'how many tested rabbits die' also falling.",
-   "context": "This card reports how both the virus and the rabbits changed within a few years of 1950."
+   "context": "This card reports how both the virus and the rabbits changed within a few years of 1950.",
+   "tier": "rec"
   },
   {
    "concept": "Why the deadliest virus lost",
@@ -226,7 +237,8 @@
     }
    ],
    "art": "Three rabbits in a row marked 'fierce', 'middle' and 'mild', each with a number of mosquitoes above showing how many carry the virus onward: few, many, few.",
-   "context": "This card explains why a milder form of the virus spread better than the deadliest one."
+   "context": "This card explains why a milder form of the virus spread better than the deadliest one.",
+   "tier": "rec"
   },
   {
    "concept": "A second virus, and where the number stands today",
@@ -240,7 +252,8 @@
    "perspectives": [],
    "one_view": "The events are recorded. The estimates of numbers are rough, and the card says so.",
    "art": "A timeline from 1859 to today with a jagged line: a steep climb, a cliff at 1950, a slow climb, a second cliff at 1995, and a wobble since.",
-   "context": "This card brings the rabbit story up to the present."
+   "context": "This card brings the rabbit story up to the present.",
+   "tier": "opt"
   },
   {
    "concept": "The same rabbit is too many in Australia and too few in Spain",
@@ -255,7 +268,8 @@
    "perspectives": [],
    "one_view": "The counts on both continents are published. The card states them side by side and leaves the judging to the reader.",
    "art": "A split picture: on the left, people in Spain opening a crate to release rabbits near a lynx. On the right, people in Australia ploughing up a rabbit warren.",
-   "context": "This card sets the rabbit in Australia beside the rabbit in Spain, to question the words 'too many'."
+   "context": "This card sets the rabbit in Australia beside the rabbit in Spain, to question the words 'too many'.",
+   "tier": "opt"
   },
   {
    "concept": "Is it right to set a disease on an animal?",
@@ -284,7 +298,8 @@
     }
    ],
    "art": "A balance scale with a rabbit on one pan and a bilby with a small shrub on the other, and four people of different kinds standing around it talking.",
-   "context": "This card gives four views on whether people should use disease to control an animal they introduced."
+   "context": "This card gives four views on whether people should use disease to control an animal they introduced.",
+   "tier": "rec"
   },
   {
    "concept": "Newcomers in India, and Indian species abroad",
@@ -307,7 +322,8 @@
     }
    ],
    "art": "A forest floor thick with lantana bushes in flower, an elephant pushing through, and in one corner a craftswoman weaving a lantana-stem chair.",
-   "context": "This card gives Indian examples of populations that rose fast after people moved them."
+   "context": "This card gives Indian examples of populations that rose fast after people moved them.",
+   "tier": "opt"
   },
   {
    "concept": "Is 'invasive' a fair word?",
@@ -328,8 +344,9 @@
      "explanation": "A small share of newcomers cause most extinctions on islands. Nobody can tell in advance which ones, so caution about every new arrival is wise."
     }
    ],
-   "art": "A market basket with tomato, chilli, potato and guava, each with a tiny tag showing a ship and the words 'arrived after 1500'.",
-   "context": "This card questions the words we use for species that people have moved."
+   "art": "A market basket holding a tomato, a chilli, a potato and a guava, each with a tiny tag showing a ship and the words 'arrived after 1500'.",
+   "context": "This card questions the words we use for species that people have moved.",
+   "tier": "opt"
   },
   {
    "concept": "Bringing in an enemy: sometimes a cure, sometimes a second problem",
@@ -342,8 +359,9 @@
    ],
    "perspectives": [],
    "one_view": "These successes and failures are on record. The engineering lesson that came from them, to test for years first, is agreed.",
-   "art": "Two panels: a huge warty toad sitting unbothered in a sugarcane field full of beetles, and a small striped beetle eating a parthenium leaf.",
-   "context": "This card shows what people learned about using one species to control another."
+   "art": "Two panels. Left: a huge warty cane toad sitting unbothered in a sugarcane field full of beetles. Right: a small striped beetle eating a parthenium leaf. Labels: CANE TOAD, BEETLE.",
+   "context": "This card shows what people learned about using one species to control another.",
+   "tier": "rec"
   },
   {
    "concept": "A bamboo that holds the rats down for 47 years, then feeds them all at once",
@@ -364,8 +382,9 @@
      "explanation": "The long gap may also be an accident of how the plant counts years, kept because nothing removed it. Nobody yet knows how a bamboo keeps time for half a century."
     }
    ],
-   "art": "A hillside of bamboo in flower with pear-shaped fruits falling, rats on the ground among the fruit, and a small rice terrace below.",
-   "context": "This card gives an Indian example of a natural rise and crash, driven by a plant's timing."
+   "art": "A hillside of bamboo in flower, with pear-shaped fruits falling to the ground, rats on the ground among the fruit, and a small rice terrace below the hill.",
+   "context": "This card gives an Indian example of a natural rise and crash, driven by a plant's timing.",
+   "tier": "rec"
   },
   {
    "concept": "Locusts change their bodies when their number rises",
@@ -379,7 +398,8 @@
    "perspectives": [],
    "one_view": "The change and its trigger have been shown in the laboratory many times. Why some rains lead to swarms and others do not is still being worked out.",
    "art": "A single green locust alone on a twig, and beside it a crowd of yellow-and-black locusts packed on a stem, with an arrow between them.",
-   "context": "This card shows that a rising number can change the animals themselves."
+   "context": "This card shows that a rising number can change the animals themselves.",
+   "tier": "opt"
   },
   {
    "concept": "India's vultures: a crash that raised another number",
@@ -393,7 +413,8 @@
    "perspectives": [],
    "one_view": "The counts and the cause are published and accepted. The estimate of human deaths is one study's figure, and the card says so.",
    "art": "A bare tree with one vulture where there used to be dozens, and below it a pack of dogs around a dead cow.",
-   "context": "This card gives an Indian example of a population crash, and of the rise it caused in another species."
+   "context": "This card gives an Indian example of a population crash, and of the rise it caused in another species.",
+   "tier": "opt"
   },
   {
    "concept": "Even a simple rule can give numbers that nobody can forecast",
@@ -415,7 +436,8 @@
     }
    ],
    "art": "Three small graphs in a row from the same rule: a line that levels off, a line that zigzags evenly, and a line that jumps about with no pattern.",
-   "context": "This card shows that rises and falls can come from a simple rule itself, and asks whether real populations do this."
+   "context": "This card shows that rises and falls can come from a simple rule itself, and asks whether real populations do this.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -553,7 +575,7 @@
    "A steep path under tall bamboo with green pear-shaped fruits scattered on the ground and a girl about to kick one.",
    "An old woman on a doorstep sorting ginger roots into a bamboo basket, with a rat running along the roof beam above her.",
    "A young woman student setting a line of small cage traps along the edge of a field at dusk.",
-   "A foot parting dead bamboo leaves to show a thick carpet of tiny green shoots.",
+   "A foot in a sandal parting dead bamboo leaves on the forest floor to show a thick carpet of tiny green shoots coming up between the stems. Fallen pear-shaped fruit lies beside it.",
    "A girl holding one bamboo fruit in both hands and looking across hills of dry, flowering bamboo."
   ]
  },
@@ -737,7 +759,7 @@
    "term": "Birth",
    "meaning": "The start of a new young one's life outside the body of the mother.",
    "example": "Each time a doe gives birth, the number of rabbits goes up.",
-   "art": "A rabbit doe with several tiny pink young in a nest of fur."
+   "art": "A rabbit doe sitting at the edge of a nest of fur, with several tiny pink young curled up inside it. Soft lines of fur around them. Label: BIRTH."
   },
   {
    "term": "Litter",
@@ -803,7 +825,7 @@
    "term": "Burrow",
    "meaning": "A hole or tunnel in the ground that an animal digs or uses as a home.",
    "example": "A bilby sleeps in a burrow by day.",
-   "art": "A bilby at the mouth of a burrow in red sand."
+   "art": "A bilby sitting at the mouth of a burrow dug in red sand, with a dark tunnel opening behind her and a trail of sand in front. Label: BURROW."
   },
   {
    "term": "Drought",
@@ -821,7 +843,7 @@
    "term": "Virus",
    "meaning": "A tiny packet of genes in a coat. A virus can make copies only inside a living cell. Scientists still argue about whether viruses are alive.",
    "example": "The myxoma virus lives inside rabbit cells and is carried by mosquitoes.",
-   "art": "A round shape with spikes on its coat, drawn beside a rabbit's cell."
+   "art": "A round virus shape with spikes on its coat, drawn beside a rabbit's cell, much bigger than the virus. An arrow shows the virus entering the cell. Labels: VIRUS, CELL."
   },
   {
    "term": "Host",
@@ -863,13 +885,13 @@
    "term": "Native",
    "meaning": "Living in a place naturally, from long before people arrived.",
    "example": "The bilby is native to Australia.",
-   "art": "A bilby sitting in red desert sand."
+   "art": "A bilby sitting in red desert sand under a clear sky, with a few small tufts of dry grass and her long ears upright. A small map of Australia in the corner. Label: NATIVE."
   },
   {
    "term": "Mast year",
    "meaning": "A year when all the plants of one species in a region make seed together, after years of making little or none.",
    "example": "A mautam is a mast year for the bamboo of Mizoram.",
-   "art": "Bamboo hills covered in fruit with rats running below."
+   "art": "Bamboo hills covered in green fruit, with rats running below on the ground among the fallen fruit. Fruit hangs from the stems and lies thick on the slope. Label: MAST YEAR."
   },
   {
    "term": "Famine",
@@ -1081,7 +1103,8 @@
      "parent": "What this test cannot tell us: a real virus is more complicated. In real rabbits the fierce virus spreads better per bite, the very mildest forms also lost, and the rabbits changed too. What else would you want to test? You could change how many rolls a rabbit gets, or the number of healthy rabbits.",
      "think": "The virus who killed fastest left the fewest rabbits carrying it. Is a virus who destroys everyone around them winning, or losing?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fierce and Mild Test: which virus reaches more rabbits, the one who kills in one round or the one who kills in three?\": die, 40 pale beans or buttons, large plate, four small plates or saucers, 6 red and 30 blue paper slips, pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1228,7 +1251,8 @@
      "parent": "What this test cannot tell us: real rats also eat other food, and birds, insects and pigs eat bamboo seed too. The ecologist Daniel Janzen put forward this idea in 1976, but some scientists think the long wait may have other reasons. What else would you test? You could change the number of rats or the number of seeds each year.",
      "think": "Why might a bamboo that drops all its seed together every 48 years keep more young plants than one that drops a few every year?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bamboo Year Test: does a plant keep more seeds by dropping them all in one year?\": 24 dry beans of one kind, die, 6 small paper squares with R written on them, two plates, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -1445,7 +1469,8 @@
      "parent": "In Australia the rabbits had few enemies and mild winters, so their numbers rose almost like the pairs in the puzzle. A real number is lower, because some always die.",
      "think": "In real life, what would stop the pairs from reaching 377?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fibonacci's rabbits: count the pairs month by month\": pale beans, dark beans, pencil and paper, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1528,7 +1553,8 @@
      "parent": "The vultures' fall led to a rise in the dogs. In Spain, a fall in rabbits led to a fall in lynx. The numbers of different living beings move together. This is why scientists cannot study one population alone.",
      "think": "What number near you would change if the number of crows or sparrows changed?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The seesaw: when one number rises, what happens to another?\": two plates, about 20 beans, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1615,7 +1641,8 @@
      "parent": "Before 2006 the state had made a plan, though rats still damaged many crops. Ask your child what a long memory helps with, and who keeps long memories in a community.",
      "think": "Who keeps the memory of rare events where you live: a grandparent, a book, a school, a temple, a shop?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The bamboo calendar: a strip of paper that shows a 48-year clock\": strip of paper or cut-up newspaper pages stuck together, ruler, pencil and colour pens, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1729,7 +1756,8 @@
      "parent": "For most groups you can see, arrivals and departures cause most of the change over a week. Births and deaths matter over a longer time. Scientists collect counts like this for many years. Charles Elton used fur records over many decades to find waves in animal numbers.",
      "think": "If you counted for a whole year, what do you think the graph would look like?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seven days of counts: a crowd that comes and goes\": notebook and a pencil, clock or phone timer, squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1822,7 +1850,8 @@
     "Mark some items, mix them back in, take a handful and see what share of it is marked. Then scale up from that share.",
     "Photograph a part of the floor, count the tiles in the picture and use a grid."
    ],
-   "your_turn": "Choose something else big that you could not count one by one, such as windows on a building or leaves on a tree. Invent your own way to estimate the number. Write the steps and test it."
+   "your_turn": "Choose something else big that you could not count one by one, such as windows on a building or leaves on a tree. Invent your own way to estimate the number. Write the steps and test it.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Count without counting everything: a method to estimate a big number\": heap of about 150 dried chana in a katori, small spoon or a piece of card, paper, tray or a sheet of paper marked into squares. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

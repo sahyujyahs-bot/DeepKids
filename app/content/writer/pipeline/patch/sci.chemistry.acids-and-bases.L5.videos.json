@@ -1,0 +1,41 @@
+{
+ "unit": "sci.chemistry.acids-and-bases.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Acid and Base | Acids, Bases & pH | Video for Kids",
+    "channel": "learning junction",
+    "youtube": "V5Mq_cL9Bck",
+    "mins": 3,
+    "why": "To see what acids and bases are, and how pH tells them apart.",
+    "check": "Found by search: \"Acid and Base | Acids, Bases & pH | Video for Kids\" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Buffers, the Acid Rain Slayer: Crash Course Chemistry #31",
+    "channel": "CrashCourse",
+    "youtube": "8Fdt5WnYn1k",
+    "mins": 12,
+    "why": "To see how a buffer keeps acid and base levels steady.",
+    "check": "Found by search: \"Buffers, the Acid Rain Slayer: Crash Course Chemistry #31\" by CrashCourse, 11 minutes, 41 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Acid Base Balance, Animation.",
+    "channel": "Alila Medical Media",
+    "youtube": "VzEEs00v-JU",
+    "mins": 6,
+    "why": "To see how the body keeps its blood's pH steady, shown as an animation.",
+    "check": "Found by search: \"Acid Base Balance, Animation.\" by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

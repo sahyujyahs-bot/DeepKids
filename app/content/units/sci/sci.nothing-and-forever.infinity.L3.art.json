@@ -55,6 +55,10 @@
   "src": "media/img/sci.nothing-and-forever.infinity.L3/flow.e2.webp",
   "credit": "Utain Pummarin, CC BY, via iNaturalist"
  },
+ "flow.old1": {
+  "src": "media/img/sci.nothing-and-forever.infinity.L3/flow.old1.webp",
+  "drawn": true
+ },
  "flow.p1": {
   "src": "media/img/sci.nothing-and-forever.infinity.L3/flow.p1.webp",
   "drawn": true
@@ -197,6 +201,10 @@
  },
  "term.7": {
   "src": "media/img/sci.nothing-and-forever.infinity.L3/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.nothing-and-forever.infinity.L3/term.8.webp",
   "drawn": true
  }
 }

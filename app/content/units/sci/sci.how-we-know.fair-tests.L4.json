@@ -99,7 +99,7 @@
    "term": "Valid test",
    "meaning": "A test is valid if it really measures what your question asks about, and not something else.",
    "example": "Timing a spinner's fall tells you how fast it falls. It does not tell you how pretty the spinner is, so it cannot answer a question about beauty.",
-   "art": "A ruler measuring a spinner's fall time, with a tick mark."
+   "art": "A paper spinner with two wings falling from a stool beside a ruler, with a stopwatch showing its time and a tick mark. Beside it a crossed-out label 'how pretty?'. Labels: 'time of fall'."
   },
   {
    "term": "Conclusion",
@@ -147,7 +147,7 @@
    "term": "Blind test",
    "meaning": "A test in which the person measuring does not know which thing they are measuring, so hope cannot bend the result.",
    "example": "A helper times the drops without being told which wing length each spinner has.",
-   "art": "A helper with a blindfold holding a stopwatch and a spinner hidden in a bag."
+   "art": "Three paper spinners with different wing lengths, each hidden inside a numbered paper bag with the label taped over, a stopwatch and a notebook on a table. Label: 'blind test'. No people."
   },
   {
    "term": "Air resistance",
@@ -168,7 +168,8 @@
     "The question is whether the amount of water changes how many seeds sprout. You change the amount of water. You measure the number of seeds that sprout. You keep the same kind of seed, the same plate and the same warmth."
    ],
    "art": "A table with three rows headed change, measure and keep the same, filled in for a spinner test.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Try more than two amounts",
@@ -181,7 +182,8 @@
     "Test paper bridges with 0, 2 and 4 pleats to see how the strength grows."
    ],
    "art": "A line graph with three points joined, next to a graph with only two points, and a question mark between them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why the same test gives different numbers",
@@ -194,7 +196,8 @@
     "A cricketer bowling the same ball ten times will not land it on exactly the same spot."
    ],
    "art": "Five slightly different paths of a spinner falling, drawn as five faint lines from the same hand.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Repeating, and the average",
@@ -207,7 +210,8 @@
     "Rainfall in a week, measured daily, is averaged to show a typical day."
    ],
    "art": "Five bars of different heights with a dotted horizontal line across them at the average.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The range: how far the numbers spread",
@@ -220,7 +224,8 @@
     "Two bowlers with the same average speed can have very different ranges."
    ],
    "art": "Two dot graphs with the same middle point, one with tight dots and one with spread-out dots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The odd result: check, do not hide",
@@ -233,7 +238,8 @@
     "One of ten tomato plants grows twice as tall as the others. Look at the pot, the soil and the light before deciding."
    ],
    "art": "A row of dots on a number line with one far dot circled and a magnifying glass over it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How many repeats are enough?",
@@ -254,7 +260,8 @@
      "who": "Many statisticians",
      "explanation": "No single number is right. How many repeats you need depends on how big the wobble is and how small a difference matters. A test with a large wobble needs many tries to be trusted."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Hoping can bend a test",
@@ -267,7 +274,8 @@
     "A judge in a talent show who hears singers from behind a curtain cannot be pushed by how they look."
    ],
    "art": "A helper holding a stopwatch with a spinner hidden behind a curtain labelled with a letter.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Tables, bar charts and line graphs",
@@ -281,7 +289,8 @@
     "A bar chart read aloud: 'The tube held 16 more coins than the flat strip.'"
    ],
    "art": "A bar chart of four bridges on the left and a line graph of three wing lengths on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Describing a pattern and predicting",
@@ -294,7 +303,8 @@
     "Seeds given 0, 1 and 3 teaspoons of water: say how the number that sprouted changes as the water grows."
    ],
    "art": "A line graph with a finger on a spot between two dots and a question mark above it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Two measurements on each child: scatter graphs",
@@ -307,7 +317,8 @@
     "Shoe size and reading score: the dots may rise together because older children have both."
    ],
    "art": "A graph of five separate dots drifting upward from left to right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Writing a conclusion that says no more than you found",
@@ -320,7 +331,8 @@
     "Claim: the pleated bridge held the most. Evidence: an average of 24 coins against 6 for the flat one."
    ],
    "art": "A notebook page with three boxes labelled claim, evidence and reasoning, and a small note beside it marked limits.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Pattern, chance and cause",
@@ -333,7 +345,8 @@
     "Children with bigger shoes read better. That is because they are older, not because of the shoes."
    ],
    "art": "Three branching arrows from a difference in results labelled real cause, chance and hidden difference.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why a longer wing slows a spinner",
@@ -346,7 +359,8 @@
     "Maple seeds spin down on a single wing and drift far from the tree."
    ],
    "art": "A paper spinner with arrows pushing upward from the air against its spinning wings and a downward arrow for its weight.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why a fold makes paper strong",
@@ -359,7 +373,8 @@
     "Bamboo and many plant stems are hollow tubes, which are stiff for their weight."
    ],
    "art": "Side view of a flat strip sagging and a pleated strip staying straight between two stacks of books.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1130,7 +1145,8 @@
      ],
      "parent": "A typical result is that longer wings give longer times, by a few tenths of a second or more. The times are usually about 1 to 2 seconds in all. Yours will differ, and the order can even come out wrong for one pair. If the three averages are close together, say 'we cannot tell' and repeat with more drops or a bigger change in wing length."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Spinner: does a longer wing fall slower?\": 3 strips of plain paper, 3 paper clips of the same size, ruler, phone stopwatch or a watch with a second hand, sticky note, notebook and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1308,7 +1324,8 @@
      ],
      "parent": "Typical results are that the flat strip holds almost nothing and the folded shapes hold many coins, with the tube and the pleats often best. Yours may differ. Honest results are the point. If the ranges overlap between two shapes, say 'we cannot tell which is better'."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Bridge: which fold holds the most coins?\": 12 strips of the same paper, 2 stacks of books of the same height, small light cup, about 60 coins of the same kind, tape, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1418,7 +1435,8 @@
      "think": "If a measurement can wobble by a centimetre, how big must a difference be before you trust it?"
     }
    ],
-   "safety": "Do not stand on the table or a chair to reach the far end. Put the tape and ruler away when you finish."
+   "safety": "Do not stand on the table or a chair to reach the far end. Put the tape and ruler away when you finish.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Measure the Table Ten Times: how much do numbers wobble?\": table with a long straight edge, ruler, notebook and a pencil, 1 or more other people. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1527,7 +1545,8 @@
      ],
      "think": "A test with a hidden difference can look fair. How can you check your own tests for sneaky variables?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sneaky Variable: spot what was not kept the same\": 2 small cloths of the same kind, jug of water and a spoon, two places, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1631,7 +1650,8 @@
       "why": "Two plates treated the same way still differ, as two sets of coin tosses do. A difference of 2 between two single sets can be chance. We would need a bigger gap, or many more sets, to say a real cause is at work."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coin Wobble: how far can chance move a count?\": 1 coin, notebook and a pencil, family member or friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1734,7 +1754,8 @@
      "think": "A guess between two tested points is usually fairly safe. A guess far beyond the tested points is a much bigger gamble. Why?"
     }
    ],
-   "safety": "Keep pencil points pointing down. Sharpen pencils with a grown-up near, and put pencils and rulers away when you finish."
+   "safety": "Keep pencil points pointing down. Sharpen pencils with a grown-up near, and put pencils and rulers away when you finish.",
+   "art": "A tidy flat-lay on a plain table of everything for \"From Table to Line: draw a line graph\": squared paper, ruler and a pencil, your Paper Spinner averages. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1874,7 +1895,8 @@
       "why": "Two katoris with the same water already differ by 2 seeds. The gap between the two amounts is smaller than that. The difference between none and some water is probably bigger than that wobble."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Thirsty Seeds: how much water do moong seeds need?\": 6 small steel katoris or saucers, kitchen tissue, 60 whole moong seeds, teaspoon and some water, marker or sticky labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1995,7 +2017,8 @@
      "context": "In this step, you share your results and write a careful conclusion.",
      "think": "Which is better, a design that falls slowly once, or one that falls slowly every time? Why?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Slowest Fall: engineer the slowest spinner and prove it\": paper, two paper clips of the same size, phone stopwatch or a watch with a second hand, helper, notebook and a pencil, baseline 6 centimetre-wing spinner. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

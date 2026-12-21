@@ -1,0 +1,55 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Your eyes cannot see why one is sweet and the other is not. The difference is in how each is built, far below what eyes can see. Food is made of tiny units joined together in different ways. The way they are joined decides the taste, the feel and what the food does in a body. Today you will use a test that shows one kind of joining with a change of colour."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Can there be too much of one? In the 1950s the American scientist Ancel Keys compared countries and found more heart disease where people ate more of the fats found in butter and meat. He argued that these fats were the main danger. In London, John Yudkin studied the same question and blamed sugar. His 1972 book on sugar was called 'Pure, White and Deadly'. For many years Keys's view won, and Yudkin was ignored. In 2016 Cristin Kearns found old papers. They showed that in the 1960s a sugar industry group had paid scientists to write a review that played down sugar's part. Today most nutrition scientists say that both too much added sugar and too much of some fats cause harm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Here is a question that follows from all the cards so far. A glucose molecule is not alive. Neither is a fat molecule, and a protein alone in a test tube will sit there. Yet put the right sugars, fats, proteins, DNA and water together inside a membrane, in the right arrangement. You then have a living cell who feeds, senses and divides. So where did the life come from? It was not in any one part. Scientists describe life as something that the whole arrangement does. But they have no agreed, final definition of life, and nobody can yet build a living cell from bottled molecules. It is fair to be puzzled here. Every scientist who works on this is puzzled too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "If these molecules are the units of life, did life have to exist first to make them? In 1953 a student in Chicago, Stanley Miller, tested this with his teacher Harold Urey. He sealed water and a few simple gases in glass. He passed electric sparks through them for a week, as a stand-in for lightning on the young Earth. In it were several amino acids. In September 1969 a meteorite broke up over the town of Murchison in Australia. Scientists found more than 70 kinds of amino acids inside the pieces, far more than the 20 that life uses. In 2019 Yoshihiro Furukawa's team in Japan found sugars in the same and other meteorites. So the units of life are common chemistry in the universe."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "David Ludwig and others argue that sugars and refined starch raise hunger and change how the body stores fat. So, over months, people on such diets eat more. The trials long enough to settle it are very hard to run."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Other nutrition scientists reply that the needed amount is modest and most adults meet it. They say the real gaps are in the quality of protein, in young children and among the poor. They add that some surveys were paid for by companies selling protein products."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than two thousand years, doctors in Greece, Rome and Europe taught that all foods hold one single nourishing substance. Bread, meat and oil were thought to differ only in how much of it they held. The idea was believable. People do stay alive on very different diets, so it seemed that one thing in all foods must be doing the work. In the early 1800s chemists began to take foods apart and weigh what they found. Michel Eugène Chevreul in Paris showed what fats are made of. In 1827 the English doctor William Prout sorted the material of foods into three groups, which he called sugary, oily and albuminous. They are our carbohydrates, fats and proteins. He was guided by milk, which holds all three. In 1838 the Dutch chemist Gerardus Mulder studied the third group. The Swedish chemist Jöns Jacob Berzelius suggested the name protein, from a Greek word meaning 'of first importance'. In the 1890s Emil Fischer in Berlin worked out the shapes of the sugars and showed that proteins are chains of amino acids. In 1954 G. N. Ramachandran in Madras showed how three such chains wind into collagen."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "All foods contain one and the same nourishing substance, in different amounts. It fitted the fact that people can live on many different diets. It was given up when chemists separated foods into materials that behave quite differently."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "The same amount of potato is used each time and the water is left to stand for the same time. As a check, a pinch of the dried powder and a pinch of salt each get one drop of weak iodine at the end. Only the powder is different."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.why_maths",
+   "value": "Counting the ways something can be arranged shows why a real protein has so many possible orders. A real protein has hundreds of places, and the orders outnumber the atoms in the world. This is why proteins can do so many jobs."
+  }
+ ]
+}

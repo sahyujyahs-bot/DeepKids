@@ -26,7 +26,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   await p.waitForTimeout(300);
   await p.fill("#obName", "Liri");
   await p.click('[data-age="8"]');
-  await p.click('[data-b="combined"]');
+  await p.click('[data-b="combined"]:visible');
   for (let i = 0; i < 8; i++) {
     await p.evaluate(() => {
       for (let i = 0; i < 12; i++) {
@@ -58,18 +58,18 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   const r = await p.evaluate((id) => {
     const L = DATA.units[id].links,
       g = (h) =>
-        [...document.querySelectorAll("#fxDlg .fxgroup")].find((x) => x.querySelector("h2")?.textContent === h),
+        [...document.querySelectorAll("#fxDlg .fxlinked h3")].find((x) => x.textContent === h)?.nextElementSibling,
       has = (h, ids) =>
         !!g(h) &&
         ids.every(
           (x) =>
             g(h).querySelector(`[data-u="${x}"]`) ||
-            [...document.querySelectorAll("#fxDlg .fxgroup")].some((y) => y.querySelector(`[data-u="${x}"]`)),
+            document.querySelector(`#fxDlg .fxlinked [data-u="${x}"]`),
         );
     return {
       pre: has("Before this", L.pre),
       wide: has("Connects to", L.wide),
-      all: [...document.querySelectorAll("#fxDlg .fxgroup .menurow")].map((b) => b.dataset.u),
+      all: [...document.querySelectorAll("#fxDlg .fxlinked .menurow")].map((b) => b.dataset.u),
     };
   }, id);
   check(`the unit's prerequisites are shown under it (${id})`, r.pre);

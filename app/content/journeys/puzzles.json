@@ -1,0 +1,3155 @@
+{
+ "id": "puzzles",
+ "name": "Puzzles",
+ "for": [
+  "Puzzles"
+ ],
+ "match": [
+  "puzzle",
+  "puzzles",
+  "riddle",
+  "riddles",
+  "sudoku",
+  "maze",
+  "mazes",
+  "jigsaw",
+  "brain teaser",
+  "brain teasers"
+ ],
+ "about": "A child who loves puzzles learns how puzzles really work, and how to start on any one: guessing well, working backwards, finding patterns, crossing things out, and knowing when a puzzle cannot be solved at all. Along the way they meet puzzle-makers from India and around the world, and in the last session they make a puzzle for the family and test that it has exactly one answer.",
+ "sessions": [
+  {
+   "id": "start",
+   "n": 1,
+   "title": "Stuck on purpose",
+   "question": "Why can't I just see the answer, and what do I do when I am stuck?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look around for puzzles. A jigsaw. A maze on a newspaper page. A riddle your grandmother asks. A sudoku. A Rubik's cube. A kolam on a doorstep. Each one says the same three things: here is where you are, here is what you want, and here are the rules for how you may move. Then there is a wall in between, and that wall is what makes it a puzzle.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M13 35A5 5 0 1 0 23 35A5 5 0 1 0 13 35Z"
+       ],
+       [
+        "red",
+        "M97 35A5 5 0 1 0 107 35A5 5 0 1 0 97 35Z"
+       ],
+       [
+        "fold",
+        "M60 6V64"
+       ],
+       [
+        "cut",
+        "M26 35L50 35M47.9 36.2L50 35L47.9 33.8"
+       ],
+       [
+        "cut",
+        "M70 35L94 35M91.9 36.2L94 35L91.9 33.8"
+       ],
+       [
+        "thin",
+        "M40 20Q60 8 80 20"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        50,
+        "where you are"
+       ],
+       [
+        102,
+        50,
+        "what you want"
+       ],
+       [
+        60,
+        3,
+        "the wall"
+       ],
+       [
+        60,
+        52,
+        "rules say how you may move"
+       ]
+      ],
+      "caption": "A puzzle drawn as a picture. A dot on the left is where you are. A ring on the right is what you want. A dashed wall stands between, and arrows show the moves the rules allow."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ten-coin triangle",
+     "need": "Ten coins, pebbles or bits of paper, and a pencil and paper.",
+     "steps": [
+      {
+       "t": "Put the ten coins in a triangle: one at the top, two below, then three, then four along the bottom. Look at the picture to check.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 70,
+        "items": [
+         [
+          "dark",
+          "M56 12A4 4 0 1 0 64 12A4 4 0 1 0 56 12ZM49 28A4 4 0 1 0 57 28A4 4 0 1 0 49 28ZM63 28A4 4 0 1 0 71 28A4 4 0 1 0 63 28ZM42 44A4 4 0 1 0 50 44A4 4 0 1 0 42 44ZM56 44A4 4 0 1 0 64 44A4 4 0 1 0 56 44ZM70 44A4 4 0 1 0 78 44A4 4 0 1 0 70 44ZM35 60A4 4 0 1 0 43 60A4 4 0 1 0 35 60ZM49 60A4 4 0 1 0 57 60A4 4 0 1 0 49 60ZM63 60A4 4 0 1 0 71 60A4 4 0 1 0 63 60ZM77 60A4 4 0 1 0 85 60A4 4 0 1 0 77 60Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          66,
+          "ten coins, point up"
+         ]
+        ],
+        "caption": "Ten coins in a triangle with one coin at the top, two below, three below that and four along the bottom."
+       }
+      },
+      {
+       "t": "Your goal: turn the triangle upside down, so it points down, with one coin at the bottom and four along the top. The rule: you may only slide a coin to a new place. You may not touch the others. Aim to move as few coins as you can."
+      },
+      {
+       "t": "Try for about ten minutes. Each time you try something, write one line on your paper: what you moved and what you saw. A line like 'moved the top coin to the bottom: now there is a gap' is perfect."
+      },
+      {
+       "t": "Stuck? Do not start again from nothing. Change just one thing from your last try and see what is different."
+      },
+      {
+       "t": "Found a way? Count how many coins you moved. Then ask: can anyone do it with fewer? (Try to find out, and keep reading the next part only when you are done or truly stuck.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "tries",
+       "label": "How many tries before you found a way",
+       "unit": "tries"
+      },
+      {
+       "k": "moved",
+       "label": "How many coins you moved in your best way",
+       "unit": "coins"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You have been stuck for five minutes. What helps most?",
+     "options": [
+      "Do the same thing again, but harder",
+      "Change just one thing, and watch what happens",
+      "Decide you are not good at puzzles"
+     ],
+     "answer": 1,
+     "why": "Changing one thing is the best of the three, because then you can see what that one change did. If you change many things at once you learn nothing. And 'not good at puzzles' is never true of a person: it is true only of what you have tried so far. Every puzzle solver in history spent most of their time stuck."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "dark",
+        "M49 28A4 4 0 1 0 57 28A4 4 0 1 0 49 28ZM63 28A4 4 0 1 0 71 28A4 4 0 1 0 63 28ZM42 44A4 4 0 1 0 50 44A4 4 0 1 0 42 44ZM56 44A4 4 0 1 0 64 44A4 4 0 1 0 56 44ZM70 44A4 4 0 1 0 78 44A4 4 0 1 0 70 44ZM49 60A4 4 0 1 0 57 60A4 4 0 1 0 49 60ZM63 60A4 4 0 1 0 71 60A4 4 0 1 0 63 60Z"
+       ],
+       [
+        "fill",
+        "M56 12A4 4 0 1 0 64 12A4 4 0 1 0 56 12Z"
+       ],
+       [
+        "fill",
+        "M35 60A4 4 0 1 0 43 60A4 4 0 1 0 35 60Z"
+       ],
+       [
+        "fill",
+        "M77 60A4 4 0 1 0 85 60A4 4 0 1 0 77 60Z"
+       ],
+       [
+        "thin",
+        "M30 84H90"
+       ]
+      ],
+      "text": [],
+      "caption": "Ten coins. Seven stay still. The top coin slides to the bottom, and the two bottom corner coins slide up. The triangle now points down.",
+      "moves": [
+       {
+        "item": 1,
+        "path": "M60 12L60 76",
+        "dur": 4,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M39 60L39 28",
+        "dur": 4,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M81 60L81 28",
+        "dur": 4,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the coins move over and over. Which coins never move? Count them. Which coin went furthest?",
+     "see": "Seven coins stay exactly where they are, and only three move. The top coin goes to the bottom, and the two bottom corners go up to the top row. Three is the smallest number of moves that works. If you found it with three, you matched a puzzle that people have enjoyed for a long time. If you used more, you still solved it, and that counts."
+    },
+    {
+     "type": "know",
+     "title": "Three first moves for any puzzle",
+     "text": "Every puzzle solver, young or old, does three small things when they begin.\n\nFirst, say the goal in your own words. 'I must turn the triangle to point down.' If you cannot say it, you do not yet know the puzzle.\n\nSecond, try one small thing and look hard at what changed. Not what you hoped would change: what did.\n\nThird, write it down. A line on paper means you will not walk the same wrong road twice, and a wrong road is not wasted. It tells you where the answer is not.\n\nIn the next sessions you will meet bigger tools: guessing well, working backwards, finding patterns, crossing things out. They all grow from these three small moves.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "people",
+     "who": "Gargi Vachaknavi, and the riddle-makers of every language",
+     "when": "The Upanishads are very old: roughly 2,700 years or more",
+     "where": "Mithila, in the north of India, at the court of King Janaka",
+     "text": "In the Brihadaranyaka Upanishad, Gargi Vachaknavi stands up in a great gathering of scholars and challenges the famous teacher Yajnavalkya with question after question, each one reaching deeper. The text shows her as a learned woman who asked hard questions in public and was respected for it. She is one of the earliest women thinkers we can name. Questions and riddles are very old in India. Every language has its own kind: in Tamil a vidukathai, in Telugu a podupu katha, in Kannada an ogatu, in Malayalam a kadamkatha, in Hindi a paheli, in Bengali a dhadha. Most were never written down by a named person. They were passed from mouth to mouth, mostly by grandmothers and mothers at bedtime and at festivals.",
+     "credit": "The women who kept riddles alive for centuries by telling them to children are almost never named in books. You can name the ones in your own family."
+    },
+    {
+     "type": "open",
+     "q": "Is being good at puzzles something a person is born with, or something that grows with practice?",
+     "views": [
+      {
+       "who": "Carol Dweck, a psychologist at Stanford University, and her followers",
+       "view": "People's abilities grow when they keep trying hard things and treat mistakes as information. She called this a growth mindset."
+      },
+      {
+       "who": "Researchers who ran later large studies of her ideas",
+       "view": "The effect of this thinking was real but smaller than first hoped, and it may help some children more than others."
+      },
+      {
+       "who": "Every puzzle you solve in this journey",
+       "view": "You can run your own test. Come back to this question in the last session and see what you think."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the name of the puzzle you tried, and list every try you made, one line each. Then ask a grandparent or an older person at home for a riddle in your family's language, and write it down (with who told you).",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "guess",
+   "n": 2,
+   "title": "Guess, check, get closer",
+   "question": "Is guessing cheating? And how do I guess well?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of the game 'I am thinking of a number from 1 to 100'. The person who guesses 1, then 2, then 3 is going to be there all day. The person who guesses 50 first wins quickly. Why is 50 clever? Notice that the first guess already cuts the 100 numbers into two piles, and the answer 'higher' or 'lower' throws one whole pile away.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M8 30H122"
+       ],
+       [
+        "dark",
+        "M8 24V36M65 22V38M122 24V36"
+       ],
+       [
+        "red",
+        "M65 14L65 22M63.8 19.9L65 22L66.2 19.9"
+       ],
+       [
+        "cut",
+        "M8 44H64M65 44H122"
+       ]
+      ],
+      "text": [
+       [
+        8,
+        18,
+        "1"
+       ],
+       [
+        65,
+        8,
+        "50"
+       ],
+       [
+        122,
+        18,
+        "100"
+       ],
+       [
+        36,
+        54,
+        "1 to 49"
+       ],
+       [
+        94,
+        54,
+        "51 to 100"
+       ]
+      ],
+      "caption": "A line from 1 to 100. A guess of 50 in the middle cuts the numbers into two halves, 1 to 49 and 51 to 100."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Guess my number",
+     "need": "Paper, a pencil, and a partner (a parent, brother, sister, friend).",
+     "steps": [
+      {
+       "t": "Your partner secretly writes a whole number from 1 to 100 on paper and folds it. They will only ever answer 'higher', 'lower' or 'yes'."
+      },
+      {
+       "t": "Guess. Each time, write your guess down and what you were told. Count how many guesses it took."
+      },
+      {
+       "t": "Play three rounds. In the first round guess any way you like. In the second, always guess the middle of the numbers that are still possible. Start with 50."
+      },
+      {
+       "t": "Swap places: now you hide a number and your partner guesses. Is it fun to watch a good guesser?"
+      }
+     ],
+     "record": [
+      {
+       "k": "free",
+       "label": "Guesses in the round where you guessed any way you liked",
+       "unit": "guesses"
+      },
+      {
+       "k": "middle",
+       "label": "Guesses in the round where you always guessed the middle",
+       "unit": "guesses"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "If you always guess the middle of what is still possible, how many guesses will you need at most, for any number from 1 to 100?",
+     "options": [
+      "About 7",
+      "About 20",
+      "About 50"
+     ],
+     "answer": 0,
+     "why": "About 7. Every guess throws away half the numbers. 100 becomes 50, then 25, then 12, then 6, then 3, then 1. Seven guesses are always enough. If you said 50, you were imagining guessing one number after another with no help. The 'higher' and 'lower' answers are a gift, and good guessers use every bit of them."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Guesses made, always guessing the middle",
+      "min": 0,
+      "max": 7,
+      "start": 0,
+      "unit": "guesses",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "100 numbers could be the answer."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "At most 50 numbers are left. One guess threw half away."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "At most 25 left."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "At most 12 left."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "At most 6 left."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "At most 3 left."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Just 1 number left. You know it."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "The seventh guess hits it. Seven guesses are always enough for 1 to 100."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 7 and watch how fast the number of possible answers shrinks.",
+     "see": "It does not shrink by the same amount each time. It halves. The first guess removes 50 numbers, the next removes about 25, the next about 12. Halving is much faster than taking away one at a time."
+    },
+    {
+     "type": "know",
+     "title": "A good guess uses everything it has been told",
+     "text": "Guessing is not the opposite of thinking. A good guess is a small experiment. You pick something, you check it against the puzzle, and the check tells you how to guess better. This is called guess and check.\n\nThe halving trick has a name: binary search. A computer uses it to find a name in a long sorted list, very fast. It also explains the game 'twenty questions'. Twenty yes-or-no questions can tell apart more than a million things, because 2 doubled twenty times is 1,048,576.\n\nThere is one more rule of good guessing. If your guess is too big by a lot, make your next guess smaller by a lot. If it is only a little too big, make a small change. The size of the miss tells you how far to move.",
+     "unit": "math.number-sense.comparing-ordering"
+    },
+    {
+     "type": "math",
+     "title": "Hens and goats",
+     "text": "A yard has hens (2 legs each) and goats (4 legs each). You count 12 heads and 34 legs. How many hens and how many goats? Guess, check, then improve the guess.",
+     "worked": [
+      {
+       "t": "First guess: 6 hens and 6 goats. Heads: 12. Check the legs.",
+       "eq": "6 × 2 + 6 × 4 = 12 + 24 = 36"
+      },
+      {
+       "t": "36 is 2 too many. A goat has 2 more legs than a hen. So swap one goat for one hen: that takes away exactly 2 legs.",
+       "eq": "7 hens, 5 goats: 14 + 20 = 34 ✓"
+      },
+      {
+       "t": "Heads are still 12, and legs are 34. The yard holds 7 hens and 5 goats.",
+       "eq": "7 + 5 = 12 heads ✓"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Another yard has 20 heads and 56 legs. How many hens and how many goats?",
+       "a": "12 hens and 8 goats",
+       "hint": "Start with 10 and 10. Count the legs. Then swap one animal at a time, and think about how much each swap changes the legs."
+      },
+      {
+       "q": "Why does swapping one goat for one hen always take away exactly 2 legs?",
+       "a": "A goat has 4 legs and a hen has 2, so taking a goat out removes 4 and putting a hen in adds 2. The change is always 2.",
+       "hint": "Count the legs that leave and the legs that arrive."
+      },
+      {
+       "q": "A swarm of bees, a puzzle from Bhaskara's book Lilavati (you will meet him next time). The square root of half the swarm flew to a jasmine bush. Eight ninths of the whole swarm stayed behind. Two bees were in a lotus flower. How many bees in all? Hint: the half of the swarm must be a number with a whole square root, and the whole swarm a multiple of 9.",
+       "a": "72",
+       "hint": "Try 18, 32, 50, 72... and check each one. 72 gives 6 + 64 + 2 = 72."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "A puzzle on every road",
+     "text": "The hens-and-goats puzzle, with chickens and rabbits, is in an old Chinese book of arithmetic called the Sunzi Suanjing, more than 1,500 years old (people disagree on its exact date, and on who wrote it). Puzzles like it turn up in Indian, Arab and European books too. Nobody knows who first thought of it. This is common with puzzles: they travel on the roads between countries and each place adds its own animals.",
+     "when": "Old Chinese book, over 1,500 years ago"
+    },
+    {
+     "type": "open",
+     "q": "How do experts guess so well so quickly?",
+     "views": [
+      {
+       "who": "Herbert Simon and William Chase, who studied chess experts in 1973",
+       "view": "Experts remember a huge number of positions they have seen before, so a good move 'jumps out' because the board looks like an old friend."
+      },
+      {
+       "who": "Gary Klein and Daniel Kahneman, who wrote a joint paper in 2009",
+       "view": "They agreed that intuition can be trusted only where you have had many chances to practise and get honest feedback. Where nobody gives feedback, a feeling of certainty can be wrong."
+      },
+      {
+       "who": "You",
+       "view": "Notice in the next puzzles when a guess 'just feels right'. Then check it. Was it?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a table of your guesses from today: one column for what you guessed, one for what you were told. Look at your three rounds. In which round did guesses jump closer fastest?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "backwards",
+   "n": 3,
+   "title": "Start at the end",
+   "question": "How can starting at the answer help me find the way?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold a printed maze in front of you. Put your pencil on the start and the roads fork again and again. Now put your pencil on the finish instead. Often there is only one road from it, or two, and the wrong turns are fewer. Some puzzles are far easier to read backwards. Today you learn when to turn a puzzle round.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M10 40A4 4 0 1 0 18 40A4 4 0 1 0 10 40Z"
+       ],
+       [
+        "thin",
+        "M18 40L50 20M18 40L50 40M18 40L50 62M50 20L84 10M50 20L84 28M50 40L84 44M50 62L84 56M50 62L84 74"
+       ],
+       [
+        "red",
+        "M84 56L112 40"
+       ],
+       [
+        "red",
+        "M112 40A4 4 0 1 0 120 40A4 4 0 1 0 112 40Z"
+       ],
+       [
+        "cut",
+        "M84 10L96 10M84 28L96 28M84 44L96 44M84 74L96 74"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        52,
+        "start"
+       ],
+       [
+        116,
+        52,
+        "end"
+       ],
+       [
+        60,
+        4,
+        "many roads forward"
+       ],
+       [
+        100,
+        70,
+        "one road back"
+       ]
+      ],
+      "caption": "A start dot with many branching roads going right, and an end ring reached by only one road coming back from the end."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The stone game",
+     "need": "15 small things (pebbles, beans, coins, or paper bits) and a partner.",
+     "steps": [
+      {
+       "t": "Put 15 pebbles in a heap. Take turns. On your turn you take 1, 2 or 3 pebbles. Whoever takes the last pebble wins."
+      },
+      {
+       "t": "Play five games. Take turns going first. Write down, after each game, who won and how many pebbles were left just before the winner's last turn."
+      },
+      {
+       "t": "After a few games, look for the moment you knew you had won. How many pebbles were left then, after your move?"
+      },
+      {
+       "t": "Try to say a rule for winning. Then play two more games using your rule against your partner, and see if it works."
+      }
+     ],
+     "record": [
+      {
+       "k": "gamesWon",
+       "label": "Games you won out of 7",
+       "unit": "games"
+      },
+      {
+       "k": "leave",
+       "label": "A number of pebbles that, if you leave it for your partner, means you will win",
+       "unit": "pebbles"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "There are 15 pebbles and you go first. What is the best first move?",
+     "options": [
+      "Take 1",
+      "Take 2",
+      "Take 3"
+     ],
+     "answer": 2,
+     "why": "Take 3. That leaves 12. Whatever your partner takes (1, 2 or 3), you can take enough to leave 8, because 1 + 3 = 4, 2 + 2 = 4, 3 + 1 = 4. Then 4. Then your partner is stuck: with 4 left, whatever they take you can take the rest. You worked backwards from the end: 'to win I must leave 0, so before that I must leave 4, so before that 8, then 12.'"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Pebbles in the heap when it is your turn",
+      "min": 1,
+      "max": 16,
+      "start": 15,
+      "unit": "pebbles",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Take them all. You win right now."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Trouble. Whatever you take, your partner can take the rest. If they play well, you lose."
+       },
+       {
+        "at": [
+         5,
+         7
+        ],
+        "say": "Take enough to leave exactly 4. Then you are in charge."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Trouble again. A good partner will take enough to leave 4 for you."
+       },
+       {
+        "at": [
+         9,
+         11
+        ],
+        "say": "Take enough to leave exactly 8. Then you are in charge."
+       },
+       {
+        "at": [
+         12,
+         12
+        ],
+        "say": "Trouble. 12 is a multiple of 4, so the player to move loses against perfect play."
+       },
+       {
+        "at": [
+         13,
+         15
+        ],
+        "say": "Take enough to leave exactly 12. Then you are in charge."
+       },
+       {
+        "at": [
+         16,
+         16
+        ],
+        "say": "A multiple of 4 again: the player to move loses against perfect play."
+       }
+      ]
+     },
+     "do": "Slide through the numbers. For each, ask: can I leave my partner a multiple of 4?",
+     "see": "Whenever the heap is 4, 8, 12 or 16, the player whose turn it is has lost, if the other player plays perfectly. Every other number is a win: just leave a multiple of 4. You found this by working backwards from the last pebble."
+    },
+    {
+     "type": "know",
+     "title": "Working backwards",
+     "text": "To work backwards, ask: 'What must be true just before I finish?' Then ask the same question again about that, and again, until you reach where you are now.\n\nIt works because the end of a puzzle is usually simple and clear. The start is a fog of choices. Walking back from the clear end, a chain of 'before this, that' appears.\n\nIt works on number puzzles too. If a machine did several steps to a number, you can undo them one at a time, in the opposite order, using the opposite operations. Undo adding by taking away. Undo doubling by halving.",
+     "unit": "math.algebra.balance-and-missing-numbers"
+    },
+    {
+     "type": "math",
+     "title": "Undo the machine",
+     "text": "Anjali thinks of a number. She doubles it, then adds 7. She gets 25. What was her number? Work backwards, undoing the last step first.",
+     "worked": [
+      {
+       "t": "The last thing she did was add 7. Undo it by taking away 7.",
+       "eq": "25 − 7 = 18"
+      },
+      {
+       "t": "Before that she doubled. Undo doubling by halving.",
+       "eq": "18 ÷ 2 = 9"
+      },
+      {
+       "t": "Check by going forward: double 9, add 7.",
+       "eq": "9 × 2 = 18, 18 + 7 = 25 ✓"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Kavitha ate half the laddus in the box, then gave 3 to her brother. 5 were left. How many were in the box at first?",
+       "a": "16",
+       "hint": "Undo giving 3 away by adding 3. Then undo eating half by doubling."
+      },
+      {
+       "q": "A number is multiplied by 3, then 4 is taken away, then the result is halved. The answer is 10. What was the number?",
+       "a": "8",
+       "hint": "Undo halving: double 10. Undo taking away 4: add 4. Undo multiplying by 3: divide by 3."
+      },
+      {
+       "q": "Make your own: pick a number, do three steps to it, and give the answer to a family member. Can they find your number by going backwards?",
+       "a": "Yes, if they undo your steps in the opposite order.",
+       "hint": "Write your steps down first, so you can check their answer."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Bhaskaracharya (also called Bhaskara II)",
+     "when": "born in 1114; wrote the Lilavati around 1150",
+     "where": "Born in the Deccan (the Bijapur region of Karnataka, according to most historians); later linked to Ujjain, then a great centre of mathematics and astronomy",
+     "text": "Bhaskaracharya wrote a book called Lilavati full of problems in the form of little verses, often spoken to a child or a young woman. Lotus flowers, swarms of bees, peacocks and rivers fill its pages. Many are still good puzzles. He wrote the problems like riddles so that learners would enjoy working them out. He also wrote about zero and about the motion of the planets. In 1587 the scholar Faizi translated the Lilavati into Persian at the court of the Emperor Akbar, which is one way Indian mathematics travelled out into the world.",
+     "credit": "Bhaskaracharya built on earlier Indian mathematicians, including Brahmagupta (born in 598) and Aryabhata, and he said so. Credit for the Lilavati's methods belongs to a long line of teachers, many of whom we cannot name."
+    },
+    {
+     "type": "history",
+     "title": "Mahavira's problem book",
+     "text": "About 850, in the court of the Rashtrakuta king Amoghavarsha in what is now Karnataka, a Jain mathematician named Mahavira (Mahaviracharya) wrote the Ganita Sara Sangraha, a book of arithmetic. It is full of worked problems, many of them about bags, travellers, fractions and shares. He wrote it for learners. It is among the earliest books we have that is only about mathematics, and not about the stars with some arithmetic added.",
+     "when": "about 850"
+    },
+    {
+     "type": "open",
+     "q": "Why is the book called Lilavati? Is it the name of a person?",
+     "views": [
+      {
+       "who": "A popular story told in India",
+       "view": "Bhaskara named the book after his daughter Lilavati. The story says a wedding hour went wrong and the book was written to comfort her."
+      },
+      {
+       "who": "Historians of mathematics",
+       "view": "They have found no old writing that proves the story. 'Lila' means play, and Lilavati can mean 'the playful one', so it could also simply describe the book."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Invent a 'backwards puzzle' for your family. Pick a secret number, do three steps to it, write the answer. On the next page, write the steps worked backwards, so you can check their answer.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "patterns",
+   "n": 4,
+   "title": "The rule hiding in the pattern",
+   "question": "How do I find the rule hiding in a pattern, and how do I know the rule is right?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the morning, in many homes in India, a woman or a girl draws a pattern on the doorstep with rice flour. In Tamil Nadu it is a kolam, in Andhra and Telangana a muggu. Many of them begin with rows of dots. Count the dots in each row of this one. The numbers go up by the same step and then come down. Patterns like this have rules hiding in them, and a rule can be found.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 84,
+      "items": [
+       [
+        "dark",
+        "M57.6 14A2.4 2.4 0 1 0 62.4 14A2.4 2.4 0 1 0 57.6 14ZM43.6 28A2.4 2.4 0 1 0 48.4 28A2.4 2.4 0 1 0 43.6 28ZM57.6 28A2.4 2.4 0 1 0 62.4 28A2.4 2.4 0 1 0 57.6 28ZM71.6 28A2.4 2.4 0 1 0 76.4 28A2.4 2.4 0 1 0 71.6 28ZM29.6 42A2.4 2.4 0 1 0 34.4 42A2.4 2.4 0 1 0 29.6 42ZM43.6 42A2.4 2.4 0 1 0 48.4 42A2.4 2.4 0 1 0 43.6 42ZM57.6 42A2.4 2.4 0 1 0 62.4 42A2.4 2.4 0 1 0 57.6 42ZM71.6 42A2.4 2.4 0 1 0 76.4 42A2.4 2.4 0 1 0 71.6 42ZM85.6 42A2.4 2.4 0 1 0 90.4 42A2.4 2.4 0 1 0 85.6 42ZM43.6 56A2.4 2.4 0 1 0 48.4 56A2.4 2.4 0 1 0 43.6 56ZM57.6 56A2.4 2.4 0 1 0 62.4 56A2.4 2.4 0 1 0 57.6 56ZM71.6 56A2.4 2.4 0 1 0 76.4 56A2.4 2.4 0 1 0 71.6 56ZM57.6 70A2.4 2.4 0 1 0 62.4 70A2.4 2.4 0 1 0 57.6 70Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        80,
+        "rows of 1, 3, 5, 3, 1"
+       ]
+      ],
+      "caption": "Thirteen dots in a diamond, as at the start of a kolam. The rows have 1, 3, 5, 3 and 1 dots."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Dots, squares and a doorstep pattern",
+     "need": "Paper, a pencil, a ruler (or just a steady hand), and if you can, a kolam, muggu or rangoli to look at.",
+     "steps": [
+      {
+       "t": "Draw a row of four little squares of dots: one dot by itself, then 2 by 2 dots, then 3 by 3, then 4 by 4. Put them side by side."
+      },
+      {
+       "t": "Look at how the square grows from 2 by 2 to 3 by 3. Ring the new dots you must add. They make an L shape. Count them. Do the same from 1 by 1 to 2 by 2, and from 3 by 3 to 4 by 4. What numbers do you get?"
+      },
+      {
+       "t": "Write the numbers in a line: 1, 3, 5, 7. Say the rule in your own words. Now use your rule to say how many dots you would add to make a 5 by 5 square, and how many dots the whole square has."
+      },
+      {
+       "t": "If there is a kolam or rangoli at home or on your street, count the dots in each row, from the top row to the bottom, and write them in a line. Is there a pattern? (No kolam? Draw a diamond of dots with rows of 1, 3, 5, 3, 1.)"
+      }
+     ],
+     "record": [
+      {
+       "k": "added5",
+       "label": "Dots added to make the 5 by 5 square",
+       "unit": "dots"
+      },
+      {
+       "k": "total5",
+       "label": "Dots in the whole 5 by 5 square",
+       "unit": "dots"
+      },
+      {
+       "k": "rows",
+       "label": "Dots in each row of a real pattern or your diamond",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Take 1 dot, 2 dots, 4 dots, 8 dots, 16 dots. These are the number of pieces that a circle is cut into when you put dots on the edge and join every pair with a straight line: 1 dot gives 1 piece, 2 dots give 2, 3 dots give 4, 4 dots give 8, 5 dots give 16. How many pieces do 6 dots give?",
+     "options": [
+      "32",
+      "31",
+      "30"
+     ],
+     "answer": 1,
+     "why": "31, not 32. The pattern 'double each time' looks perfect for five steps and then it breaks. A pattern is only a good guess until you know why it works. If you guessed 32, you found the rule that most people find first. Mathematicians were surprised by this one too."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Dots on the circle",
+      "min": 1,
+      "max": 7,
+      "start": 3,
+      "unit": "dots",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 piece."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 pieces."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "4 pieces."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "8 pieces."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "16 pieces. So far the pieces double every time."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "31 pieces. The doubling rule breaks here."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "57 pieces. The numbers do follow a rule, but a much harder one than doubling."
+       }
+      ]
+     },
+     "do": "Slide from 1 dot up to 7 dots. Say the number of pieces before you read it, using the rule you think is true.",
+     "see": "For five steps the doubling rule is perfect. At 6 dots it fails. A rule that works for a few cases may still be wrong. You must either check one more case or understand why the rule works."
+    },
+    {
+     "type": "know",
+     "title": "How to find a rule, and how to trust it",
+     "text": "Here are four ways to hunt a rule. Look at how much the numbers grow each time (the steps between them). Look for a part that repeats. Draw the pattern as a picture. Try to say it in words.\n\nThen do the part most people skip: test the rule on a new case you have not looked at yet, and ask why it works.\n\nNumbers can fool you. The rule n × n + n + 41 gives 41, 43, 47, 53, 61 and so on, and every answer from n = 0 up to n = 39 is a prime number (a number that can only be divided evenly by 1 and itself). It looks like an endless pattern. But at n = 40 the answer is 1681, which is 41 × 41, and it is not a prime. This famous example was found by Leonhard Euler (1707 to 1783). It shows why checking a few cases is never the same as knowing.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "Odd numbers build squares",
+     "text": "The L-shaped layers in your dot squares held 1, 3, 5 and 7 dots. These are the odd numbers. So when you add odd numbers in order from 1, you get square numbers. The picture shows why: each new odd number is the L that grows the square one size bigger. That is a reason, not just a pattern.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "dark",
+        "M28 14A2 2 0 1 0 32 14A2 2 0 1 0 28 14ZM40 14A2 2 0 1 0 44 14A2 2 0 1 0 40 14ZM52 14A2 2 0 1 0 56 14A2 2 0 1 0 52 14ZM64 14A2 2 0 1 0 68 14A2 2 0 1 0 64 14ZM28 26A2 2 0 1 0 32 26A2 2 0 1 0 28 26ZM40 26A2 2 0 1 0 44 26A2 2 0 1 0 40 26ZM52 26A2 2 0 1 0 56 26A2 2 0 1 0 52 26ZM64 26A2 2 0 1 0 68 26A2 2 0 1 0 64 26ZM28 38A2 2 0 1 0 32 38A2 2 0 1 0 28 38ZM40 38A2 2 0 1 0 44 38A2 2 0 1 0 40 38ZM52 38A2 2 0 1 0 56 38A2 2 0 1 0 52 38ZM64 38A2 2 0 1 0 68 38A2 2 0 1 0 64 38ZM28 50A2 2 0 1 0 32 50A2 2 0 1 0 28 50ZM40 50A2 2 0 1 0 44 50A2 2 0 1 0 40 50ZM52 50A2 2 0 1 0 56 50A2 2 0 1 0 52 50ZM64 50A2 2 0 1 0 68 50A2 2 0 1 0 64 50Z"
+       ],
+       [
+        "fold",
+        "M30 26L42 26L42 14"
+       ],
+       [
+        "cut",
+        "M30 38L54 38L54 14"
+       ],
+       [
+        "red",
+        "M30 50L66 50L66 14"
+       ]
+      ],
+      "text": [
+       [
+        98,
+        16,
+        "1"
+       ],
+       [
+        98,
+        28,
+        "+ 3"
+       ],
+       [
+        98,
+        40,
+        "+ 5"
+       ],
+       [
+        98,
+        52,
+        "+ 7"
+       ]
+      ],
+      "caption": "A four by four square of dots. Each line marks one layer shaped like an L. The layers hold 1, 3, 5 and 7 dots, which make 16."
+     },
+     "worked": [
+      {
+       "t": "Add the first two odd numbers.",
+       "eq": "1 + 3 = 4 = 2 × 2"
+      },
+      {
+       "t": "Add the first three.",
+       "eq": "1 + 3 + 5 = 9 = 3 × 3"
+      },
+      {
+       "t": "Add the first four.",
+       "eq": "1 + 3 + 5 + 7 = 16 = 4 × 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the sum of the first 10 odd numbers?",
+       "a": "100",
+       "hint": "The first 10 odd numbers build a square. How many dots on each side?"
+      },
+      {
+       "q": "How many dots are in a kolam grid of 12 rows with 12 dots in each row?",
+       "a": "144",
+       "hint": "12 × 12."
+      },
+      {
+       "q": "Which odd number do you add to a 11 by 11 square of dots (121 dots) to make a 12 by 12 square (144 dots)?",
+       "a": "23",
+       "hint": "144 − 121 = ?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Rani Siromoney and Gift Siromoney, with Paulus Gerdes",
+     "when": "1970s onwards (Siromoneys); 1990s (Gerdes)",
+     "where": "Chennai, Tamil Nadu (the Siromoneys, at Madras Christian College); Mozambique (Gerdes, writing about the Chokwe people of Angola)",
+     "text": "Rani Siromoney, a mathematician, and her husband Gift Siromoney, a statistician, studied kolam with the tools of mathematics and computer science. They asked what rules the kolam artist follows and could a computer follow the same rules to draw new kolams? Paulus Gerdes, a mathematician who worked in Mozambique, studied the sona, a kind of drawing made in sand by the Chokwe people of Angola. A sona is a single line that goes round dots and comes back to its start. Kolam artists and sona artists have the same idea, on opposite sides of the Indian Ocean.",
+     "credit": "Behind every kolam is a woman who learned the rules from her mother and grandmother and never had them written in any book. The mathematicians learned the rules from them."
+    },
+    {
+     "type": "history",
+     "title": "Floor patterns across India",
+     "text": "Drawing on the floor is done in nearly every part of India, with names to match: kolam in Tamil Nadu, muggu in Telugu homes, rangoli in Maharashtra, Karnataka and Gujarat, alpona in Bengal, aripan in Bihar, jhoti in Odisha, mandana in Rajasthan. In Kerala at Onam families make a pookalam, a carpet of flower petals in rings. The materials change: rice flour feeds ants and birds, coloured powder is for festivals. Many of them are made again each day and wiped away by feet. Nobody wants them to last, and that is part of the idea.",
+     "when": "A living tradition; a very long one, but we do not have a date for its start"
+    },
+    {
+     "type": "open",
+     "q": "When a kolam artist draws a perfect pattern without writing any maths, is she doing mathematics?",
+     "views": [
+      {
+       "who": "Ubiratan D'Ambrosio (Brazil, 1932 to 2021), who named 'ethnomathematics', and those who follow him",
+       "view": "Yes. Every culture has its own ways of counting, measuring and finding patterns, and these deserve to be called maths."
+      },
+      {
+       "who": "Some mathematicians",
+       "view": "Maths needs proof and general rules. A drawing skill is wonderful, but the maths is what we say about it."
+      },
+      {
+       "who": "The kolam artists themselves",
+       "view": "Many would simply say 'I am drawing a kolam', in their own words, and be unmoved by the argument. Ask one."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your own dot pattern (rows of dots, any shape) and write the rule for how many dots are in each row. Then write: how many dots are in the whole pattern?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "logic",
+   "n": 5,
+   "title": "Cross it out",
+   "question": "How can I be sure of an answer without trying everything?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Here is a tiny puzzle. Divya, Imran and Sneha each hold one fruit: a mango, a banana, a guava. Clue one: Imran has neither the banana nor the mango. Clue two: Divya does not have the mango. Who has what? You can solve this without any guessing. Cross out what cannot be. The table shows the answer, with every X telling you something that cannot be so. Find how each X got there.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "thin",
+        "M40 18L100 18M40 18L40 78M40 38L100 38M60 18L60 78M40 58L100 58M80 18L80 78M40 78L100 78M100 18L100 78"
+       ]
+      ],
+      "text": [
+       [
+        50,
+        12,
+        "mango"
+       ],
+       [
+        70,
+        12,
+        "banana"
+       ],
+       [
+        90,
+        12,
+        "guava"
+       ],
+       [
+        20,
+        28,
+        "Divya"
+       ],
+       [
+        20,
+        48,
+        "Imran"
+       ],
+       [
+        20,
+        68,
+        "Sneha"
+       ],
+       [
+        50,
+        28,
+        "X"
+       ],
+       [
+        70,
+        28,
+        "yes"
+       ],
+       [
+        90,
+        28,
+        "X"
+       ],
+       [
+        50,
+        48,
+        "X"
+       ],
+       [
+        70,
+        48,
+        "X"
+       ],
+       [
+        90,
+        48,
+        "yes"
+       ],
+       [
+        50,
+        68,
+        "yes"
+       ],
+       [
+        70,
+        68,
+        "X"
+       ],
+       [
+        90,
+        68,
+        "X"
+       ]
+      ],
+      "caption": "A small table. Rows are Divya, Imran and Sneha. Columns are mango, banana and guava. Divya has the banana, Imran has the guava and Sneha has the mango. The other boxes are crossed out with an X."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The four pets puzzle",
+     "need": "Paper and a pencil. Optionally four little paper slips with the pets written on.",
+     "steps": [
+      {
+       "t": "Four children each have one pet: Kamala, Joseph, Rohini and Aruna. The pets are a parrot, a cat, a fish and a rabbit."
+      },
+      {
+       "t": "Clue 1: Kamala's pet can fly. Clue 2: Joseph's pet has four legs. Clue 3: Rohini does not have the cat. Clue 4: Aruna has neither the fish nor the rabbit."
+      },
+      {
+       "t": "Draw a table: four names down the side, four pets along the top. Use an X for 'cannot be' and a tick for 'must be'. Read clue 1, mark the boxes it tells you about, then clue 2, and so on."
+      },
+      {
+       "t": "Each time you put a tick, cross out the rest of that row and column. When a row has three Xs, the last box must be a tick."
+      },
+      {
+       "t": "Write down the answer, and then check each clue once more."
+      }
+     ],
+     "record": [
+      {
+       "k": "owner",
+       "label": "Who has the fish?",
+       "unit": ""
+      },
+      {
+       "k": "clueStuck",
+       "label": "Which clue helped you first?",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Four children, four pets, one pet each. Before any clue, how many different ways could the pets be shared out?",
+     "options": [
+      "8",
+      "16",
+      "24"
+     ],
+     "answer": 2,
+     "why": "24. The first child can have any of 4 pets. The second then has 3 left to choose from, the third has 2, and the last gets what is left: 4 × 3 × 2 × 1 = 24. Your four clues cut 24 possibilities down to just one. Each clue crosses out many at once."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Clues used so far, in order",
+      "min": 0,
+      "max": 4,
+      "start": 0,
+      "unit": "clues",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "24 ways to share out the pets. No idea yet."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Clue 1 (Kamala's pet can fly) leaves 6 ways. Kamala must have the parrot."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Clue 2 (Joseph's pet has four legs) leaves 4 ways."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Clue 3 (Rohini has no cat) leaves 3 ways."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Clue 4 (Aruna has neither the fish nor the rabbit) leaves exactly 1 way. Solved."
+       }
+      ]
+     },
+     "do": "Slide the clues in one at a time. Say which pets each clue crosses out before you read the answer.",
+     "see": "The count falls from 24 to 6 to 4 to 3 to 1. A good clue is one that removes many possibilities, and the last clue always has to remove all but one. A puzzle with more than one answer would still have 2 or more at the end."
+    },
+    {
+     "type": "know",
+     "title": "Elimination, and the test of 'what if'",
+     "text": "The best way to solve a clue puzzle is to cross out. Each clue tells you what cannot be. When you have crossed out everything else in a row, what is left must be true, without any guessing. This is elimination.\n\nSometimes you get stuck with two possibilities left. Then try 'what if'. Suppose it is the first, and follow what must follow. If you reach something impossible (two children with the same pet), then it cannot be the first, so it must be the second. This is proof by contradiction, and mathematicians use it too.\n\nHere is one to try out loud, from a land where knights always tell the truth and knaves always lie. A person says 'I am a knave'. Could they be a knight? Then they just told a lie, which a knight never does. Could they be a knave? Then they just told the truth, which a knave never does. So nobody on the island could ever say it.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "How many ways? Counting the possibilities",
+     "text": "To see how strong a clue is you must count what it cuts away. The number of ways to put things in order is found by multiplying down: with 3 things it is 3 × 2 × 1, with 4 things it is 4 × 3 × 2 × 1. Mathematicians write this 4! and say 'four factorial'. A second kind of counting is for choosing a pair, where the order does not matter.",
+     "worked": [
+      {
+       "t": "Ways to line up 3 friends A, B, C: ABC, ACB, BAC, BCA, CAB, CBA.",
+       "eq": "3 × 2 × 1 = 6"
+      },
+      {
+       "t": "Ways to line up 4 friends.",
+       "eq": "4 × 3 × 2 × 1 = 24"
+      },
+      {
+       "t": "Handshakes if 4 friends each shake hands once with every other: each of 4 shakes with 3 others, but each handshake is counted twice.",
+       "eq": "4 × 3 ÷ 2 = 6"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In how many different orders can 5 friends stand in a queue?",
+       "a": "120",
+       "hint": "5 × 4 × 3 × 2 × 1."
+      },
+      {
+       "q": "5 friends each shake hands once with every other. How many handshakes?",
+       "a": "10",
+       "hint": "5 × 4 ÷ 2."
+      },
+      {
+       "q": "On a knights and knaves island, A says 'We are both knaves.' What are A and B?",
+       "a": "A is a knave and B is a knight.",
+       "hint": "If A were a knight, A's sentence would have to be true, but it says A is a knave."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Raymond Smullyan",
+     "when": "1919 to 2017",
+     "where": "United States (New York, Princeton, Indiana)",
+     "text": "Raymond Smullyan was a logician and mathematician who also played the piano in concerts and did magic tricks. He wrote puzzle books that taught logic through jokes and stories, including 'What Is the Name of This Book?' (1978) and 'The Lady or the Tiger?' (1982). Many of his best puzzles are set on an island of knights and knaves. He believed that the joy of a puzzle should come first, and the formal logic should come second.",
+     "credit": "The 'zebra puzzle', a famous logic grid puzzle, is often called 'Einstein's riddle'. No evidence connects it to Albert Einstein, and the person who really made it is not known. Many puzzles lose their makers' names in this way."
+    },
+    {
+     "type": "open",
+     "q": "Is everything that is true also something that can be proved?",
+     "views": [
+      {
+       "who": "Kurt Gödel (1906 to 1978), who showed in 1931 that in any set of arithmetic rules that is strong enough and has no contradiction in it, there are true statements that cannot be proved from those rules",
+       "view": "He believed that mathematical truths are real whether or not we can prove them."
+      },
+      {
+       "who": "Mathematicians who think maths is built by people, sometimes called formalists or constructivists",
+       "view": "What counts is what can be shown by steps. A question with no possible proof or refutation has an unclear meaning."
+      },
+      {
+       "who": "Raymond Smullyan",
+       "view": "He wrote about Gödel's discovery in puzzle form, so that readers could feel the result before they understood the details."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the table for the four pets puzzle and fill it in. Under it write how many possibilities were left after each clue.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "brain",
+   "n": 6,
+   "title": "Your head on a puzzle",
+   "question": "What is going on inside me when I am stuck, and when the answer suddenly pops up?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You are doing a puzzle and you get stuck. Notice what happens in your body. Your shoulders go tight. You stop breathing slowly. You frown. Your eyes stay on the same spot. You may notice you have been thinking the same thought again and again. Then, later, in the bath or on a walk, the answer arrives all at once. This session is about what your whole self, brain and body together, is doing.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M30 18H100V44H30Z"
+       ],
+       [
+        "fold",
+        "M44 18V44M58 18V44M72 18V44M86 18V44"
+       ],
+       [
+        "red",
+        "M10 10L28 22M25.6 21.8L28 22L26.9 19.9"
+       ],
+       [
+        "red",
+        "M10 32L28 32M25.9 33.2L28 32L25.9 30.8"
+       ],
+       [
+        "red",
+        "M10 54L28 42M26.9 44.1L28 42L25.6 42.2"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        12,
+        "small whiteboard in your head"
+       ],
+       [
+        66,
+        56,
+        "holds about four things at once"
+       ]
+      ],
+      "caption": "A small rectangle divided into four slots, with arrows from the left bringing things in. It shows that your mind holds only a few things at once."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How many things can I hold?",
+     "need": "Paper and a pencil, and a grown-up or friend to read to you.",
+     "steps": [
+      {
+       "t": "Your helper reads some digits aloud, one every second, in a flat voice. When they stop, you say the digits back in order. Start with 3: 7 2 9. Then 4: 4 8 1 6. Then 5: 3 9 5 2 7. Then 6: 6 1 8 4 0 3. Then 7: 2 7 4 9 1 5 8. Carry on one longer each time until you cannot do it. (The helper should make up new digits for each longer string, so you cannot learn them.)"
+      },
+      {
+       "t": "Write the longest string you got right. Everyone misses at some length. That is normal."
+      },
+      {
+       "t": "Now do the trick. Your helper reads 8 digits in pairs, with a small pause between pairs: 41 - 59 - 26 - 53. Say them back. Was it easier?"
+      },
+      {
+       "t": "Last, with the pencil: when you are stuck on a puzzle, write down what you know so far. Notice how your head feels afterwards."
+      }
+     ],
+     "record": [
+      {
+       "k": "span",
+       "label": "The longest string of single digits you said back correctly",
+       "unit": "digits"
+      },
+      {
+       "k": "chunked",
+       "label": "Did pairs make 8 digits easier? (yes or no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "To remember 4 1 5 9 2 6 5 3, which trick helps most?",
+     "options": [
+      "Say it very fast, over and over",
+      "Group it into pairs: 41, 59, 26, 53",
+      "Hold your breath"
+     ],
+     "answer": 1,
+     "why": "Groups. Your head holds a small number of 'chunks' at a time, and a chunk can be a single digit or a pair or a whole word. Four pairs is only four chunks. (Those digits come from pi, 3.14159265358..., starting at the second digit after the point. Does it ring a bell?) Breath-holding only makes you uncomfortable."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "New things to hold in your head at once",
+      "min": 1,
+      "max": 9,
+      "start": 4,
+      "unit": "things",
+      "show": [
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "Easy for nearly everyone."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "Around the limit for most people, with new things that are not grouped. Some scientists, such as Nelson Cowan in 2001, think the true number is about four."
+       },
+       {
+        "at": [
+         6,
+         9
+        ],
+        "say": "Too many to hold without a trick. You need to chunk (group), or write things down, or draw them."
+       }
+      ]
+     },
+     "do": "Slide the number up. Think of the puzzle you did last time. How many things did you have to hold at once?",
+     "see": "Your head is clever but its 'whiteboard' is small. That is why people who solve big puzzles do not just think. They use paper, pencils, objects and drawings, so that the paper can hold what the head cannot."
+    },
+    {
+     "type": "know",
+     "title": "Why a hard puzzle feels the way it does",
+     "text": "Your mind is working with your whole body: your eyes searching, your hands moving things, your breathing and your heart. A puzzle is not solved in one place.\n\nThree things happen when you are stuck. First, you can only hold a few things at once, so a puzzle with many parts overflows. Writing and drawing give it somewhere else to put them. Second, you can get stuck on one way of seeing the puzzle. Turning the paper round, drawing it a different way or describing it to someone else often helps. Third, your body feels the stuck, with tight shoulders and shallow breath. Letting your breath out slowly, longer than your breath in, calms the body, and a calmer body thinks better.\n\nThen there is the sudden 'aha'. Often it comes after a break. In one well-known experiment in 2004, led by Ullrich Wagner in Germany, people who slept before trying again were more likely to spot a hidden shortcut in a number task than people who stayed awake. Scientists are still working out exactly why.",
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "pacer",
+      "inn": [
+       2,
+       8,
+       4
+      ],
+      "out": [
+       2,
+       10,
+       6
+      ]
+     },
+     "do": "Breathe in as the ring grows and out as it shrinks. Do eight breaths when you feel stuck. Never hold your breath.",
+     "see": "A longer breath out than in slows your heartbeat a little. After a few breaths most people feel less tight. The puzzle is the same, but you are not."
+    },
+    {
+     "type": "history",
+     "title": "Memories made of patterns",
+     "text": "In India, for thousands of years, the Vedas were passed on by chanting from teacher to student without writing, and with astonishing accuracy. The reciters used patterns to check themselves. In jata-patha, for example, words are chanted in a braided order: first the words 1 and 2, then 2 and 1, then 1 and 2 again, and so on down the line. A mistake would break the pattern and be heard at once. In 2008 UNESCO listed Vedic chanting as part of the world's intangible cultural heritage. In Telugu and Kannada lands there is also the avadhanam tradition, in which a scholar answers many different puzzles, questions and verse challenges at the same time, holding them all in memory.",
+     "when": "The oldest Vedic chanting is over 2,500 years old; avadhanam is a later, living tradition"
+    },
+    {
+     "type": "people",
+     "who": "Brenda Milner, Alan Baddeley and Graham Hitch",
+     "when": "Milner: 1950s and 1960s. Baddeley and Hitch: 1974",
+     "where": "Montreal, Canada (Milner); Britain (Baddeley and Hitch)",
+     "text": "Brenda Milner, born in 1918 in Manchester, studied a man known for years only as H. M., who had lost the ability to make new memories of facts after an operation. She showed that he could still learn a new skill, such as drawing while looking in a mirror, even though each day he said he had never seen the task before. That discovery showed that memory has more than one kind. In 1974 Alan Baddeley and Graham Hitch proposed a model of 'working memory', a small workspace the mind uses to hold and use things for a short time. This is the 'small whiteboard' of today's session.",
+     "credit": "Brenda Milner's work is the base of much of what we know about memory, and she is far less famous than the patient she studied. H. M. and his family also made a great gift to science."
+    },
+    {
+     "type": "open",
+     "q": "Does thinking happen only inside the head, or does it also happen in the hands, the body and the pencil on the page?",
+     "views": [
+      {
+       "who": "Allen Newell and Herbert Simon, who wrote about how people solve problems in 1972",
+       "view": "The mind can be studied as something that holds symbols and works on them in steps, a bit like a computer program."
+      },
+      {
+       "who": "Researchers in 'embodied' thinking, such as Francisco Varela and others",
+       "view": "Thinking cannot be separated from a living body that moves, feels and acts in the world. Paper, tools and other people are part of how we think."
+      },
+      {
+       "who": "Your own experience",
+       "view": "Next time you solve something, notice what your hands did. What would have happened with your hands tied?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your own 'whiteboard in the head' with four slots. Write or draw what you put in them on your hardest puzzle so far. Then write one trick from today that you will use the next time you are stuck.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "sudoku",
+   "n": 7,
+   "title": "Sudoku: the puzzle that needs no maths",
+   "question": "How does sudoku work, and where did it come from?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A sudoku is a square with some numbers in it and many empty squares. Notice that the numbers are only labels. You never add them. You could use four colours, four animals or four leaves and the puzzle would be just as hard. Today's is a small one: four rows, four columns, and four little 2 by 2 boxes. The rule is only this: every row, every column and every box must have each of 1, 2, 3 and 4 exactly once.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 86,
+      "items": [
+       [
+        "thin",
+        "M28 10L92 10M28 10L28 74M28 26L92 26M44 10L44 74M28 42L92 42M60 10L60 74M28 58L92 58M76 10L76 74M28 74L92 74M92 10L92 74"
+       ],
+       [
+        "dark",
+        "M28 10L92 10M28 10L28 74M28 42L92 42M60 10L60 74M28 74L92 74M92 10L92 74"
+       ]
+      ],
+      "text": [
+       [
+        52.0,
+        19.5,
+        "3"
+       ],
+       [
+        84.0,
+        19.5,
+        "4"
+       ],
+       [
+        52.0,
+        35.5,
+        "4"
+       ],
+       [
+        36.0,
+        51.5,
+        "3"
+       ],
+       [
+        68.0,
+        51.5,
+        "4"
+       ],
+       [
+        68.0,
+        67.5,
+        "2"
+       ]
+      ],
+      "caption": "A four by four sudoku. Row 1 has a 3 in the second box and a 4 in the fourth. Row 2 has a 4 in the second box. Row 3 has a 3 in the first and a 4 in the third. Row 4 has a 2 in the third. All other squares are empty. Thick lines mark the four two by two boxes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Solve a four by four",
+     "need": "A pencil, an eraser, and the puzzle copied on paper (or printed). Thick lines mark the four 2 by 2 boxes.",
+     "steps": [
+      {
+       "t": "Copy the puzzle on paper, large enough to write small notes in the squares. Row 1: empty, 3, empty, 4. Row 2: empty, 4, empty, empty. Row 3: 3, empty, 4, empty. Row 4: empty, empty, 2, empty."
+      },
+      {
+       "t": "Look at row 1, third square. Its row already has 3 and 4. Its column already has 4 and 2. What number can go there?"
+      },
+      {
+       "t": "Write it in. Now look for other squares that have only one number left. In each empty square ask three questions: what is already in my row? In my column? In my box? What is left?"
+      },
+      {
+       "t": "Carry on until the grid is full. If a square has two possible numbers, write both very small in the corner. These are your 'pencil notes'."
+      },
+      {
+       "t": "Check your answer: does every row, column and box hold 1, 2, 3 and 4?"
+      }
+     ],
+     "record": [
+      {
+       "k": "firstNum",
+       "label": "The number that goes in row 1, third square",
+       "unit": ""
+      },
+      {
+       "k": "stuckCount",
+       "label": "How many squares you had to write two pencil notes in",
+       "unit": "squares"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A square in a four by four sudoku has 1 and 2 in its row, and 3 in its column, so far. Which number can go there?",
+     "options": [
+      "3 or 4",
+      "Only 4",
+      "Any of the four"
+     ],
+     "answer": 1,
+     "why": "Only 4. The numbers 1 and 2 are used in the row and 3 is used in the column. A number cannot repeat in a row or a column, so 1, 2 and 3 are all crossed out. Only 4 is left. This move has a name: the 'only number' move. You use it again and again in every sudoku."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 64,
+      "label": "Numbers a square could still hold",
+      "min": 0,
+      "max": 4,
+      "start": 4,
+      "unit": "",
+      "items": [
+       [
+        "paper",
+        "M8 16L112 16L112 48L8 48Z",
+        "M8 16L112 16L112 48L8 48Z"
+       ],
+       [
+        "soft",
+        "M14 20L34 20L34 44L14 44Z",
+        "M14 20L34 20L34 44L14 44Z"
+       ],
+       [
+        "soft",
+        "M39 20L59 20L59 44L39 44Z",
+        "M39 20L59 20L59 44L39 44Z"
+       ],
+       [
+        "soft",
+        "M64 20L84 20L84 44L64 44Z",
+        "M64 20L84 20L84 44L64 44Z"
+       ],
+       [
+        "soft",
+        "M89 20L109 20L109 44L89 44Z",
+        "M89 20L109 20L109 44L89 44Z"
+       ],
+       [
+        "cut",
+        "M20.3 29L23.3 26L23.3 38",
+        "M20.3 29L23.3 26L23.3 38"
+       ],
+       [
+        "cut",
+        "M43.8 28.2L46 26L49.8 26L51.3 28.2L51.3 30.5L43.8 38L51.3 38",
+        "M43.8 28.2L46 26L49.8 26L51.3 28.2L51.3 30.5L43.8 38L51.3 38"
+       ],
+       [
+        "cut",
+        "M68.8 26L76.3 26L72.5 31.2L76.3 33.5L76.3 36.5L74 38L70.3 38L68.8 36.5",
+        "M68.8 26L76.3 26L72.5 31.2L76.3 33.5L76.3 36.5L74 38L70.3 38L68.8 36.5"
+       ],
+       [
+        "cut",
+        "M99.8 38L99.8 26L93.8 34.2L102 34.2",
+        "M99.8 38L99.8 26L93.8 34.2L102 34.2"
+       ],
+       [
+        "fill",
+        "M8 18L110 18L110 46L8 46Z",
+        "M108 18L110 18L110 46L108 46Z"
+       ],
+       [
+        "cut",
+        "M8 16L112 16L112 48L8 48Z",
+        "M8 16L112 16L112 48L8 48Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "one square's pencil notes"
+       ],
+       [
+        60,
+        60,
+        "rubbed out as numbers go in nearby"
+       ]
+      ],
+      "caption": "One empty square of a four by four grid, with its pencil notes 1, 2, 3 and 4. As the slider goes down, a rubber wipes the notes out from the right, one for each number written in the same row, column or box.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Nothing can go in. There is a mistake somewhere. Go back and check your last few numbers."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Only one number can go in. Write it in. This is the best kind of square."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Two choices. Write both in small, or look at the other squares first."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three choices. The square is nearly free, so look elsewhere."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "No clue yet. Start somewhere else."
+       }
+      ]
+     },
+     "do": "Slide from 4 down to 1. Each step is one more number written in this square's row, column or box, and the rubber wipes that number out of the notes. This is how an expert reads a grid: not 'what is the answer?' but 'which square has the fewest numbers left?'.",
+     "see": "Solving is mostly looking for the square with the fewest choices and filling it. Each number you write cuts the choices of other squares, and so one answer opens the door to the next. If you ever reach a square with 0, something went wrong earlier."
+    },
+    {
+     "type": "know",
+     "title": "Two moves that solve almost everything",
+     "text": "There are two simple moves. The 'only number' move: this square can hold only one number, so write it. The 'only place' move: in this row (or column, or box) the number 3 can go in only one square, because all other squares are crossed out for 3, so write it there.\n\nA good sudoku is made so that there is exactly one answer, and so that you can find it by moves like these without guessing. This is the difference between a puzzle and a trap.\n\nEven the big nine by nine sudoku uses the same rules with 1 to 9 and nine 3 by 3 boxes. How many different completed nine by nine grids are there? About 6.67 followed by 21 zeros, worked out by computer in 2005 by Bertram Felgenhauer and Frazer Jarvis.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "Counting grids, and the symmetry of names",
+     "text": "A completed four by four sudoku can be changed into another without breaking any rules: swap all the 1s with all the 2s. Every row, column and box still has each number once, because the numbers are only names. This sort of swap is a kind of symmetry, a change that leaves the rules true. Now we can count.",
+     "worked": [
+      {
+       "t": "Count the ways to rename 1, 2, 3 and 4 to one another.",
+       "eq": "4 × 3 × 2 × 1 = 24"
+      },
+      {
+       "t": "Computers have counted all the completed four by four grids. There are 288. Every grid has 23 'renamed twins', so they come in families of 24.",
+       "eq": "288 ÷ 24 = 12 families"
+      },
+      {
+       "t": "So there are really only 12 'different' completed grids, each one with 23 renamed twins."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Take your solved grid. Swap every 3 for a 4 and every 4 for a 3. Is it still a correct sudoku?",
+       "a": "Yes. Numbers are only names.",
+       "hint": "Check that each row, column and box still has each number once."
+      },
+      {
+       "q": "In how many ways can you rename the numbers 1, 2, 3 and 4?",
+       "a": "24",
+       "hint": "4 choices for what 1 becomes, 3 for 2, and so on."
+      },
+      {
+       "q": "If all 288 grids are split into families of 24 renamed twins, how many families are there?",
+       "a": "12",
+       "hint": "288 divided by 24."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Raj Chandra Bose, Sharadchandra Shrikhande, and Ernest Parker",
+     "when": "1959 to 1960",
+     "where": "Bose and Shrikhande, from India, working in the United States; Parker, American",
+     "text": "A sudoku grid is a 'Latin square': each symbol appears once in every row and every column. In the 1780s Leonhard Euler asked a harder question about two Latin squares laid on top of each other, using a puzzle of 36 army officers: six ranks, from six regiments. Can they stand in a six by six square so that every row and every column has each rank once and each regiment once? Euler believed it was impossible, and he guessed the same for other sizes of 6, 10, 14 and so on. The French mathematician Gaston Tarry showed around 1900 that six really is impossible. But in 1959 and 1960 R. C. Bose, S. S. Shrikhande and E. T. Parker proved that Euler's guess was wrong for every size bigger than 6. Shrikhande had been Bose's student.",
+     "credit": "Euler was wrong for 177 years, and Indian mathematicians helped to show it. Bose (1901 to 1987) did much of his early work at the Indian Statistical Institute in Calcutta."
+    },
+    {
+     "type": "history",
+     "title": "From Euler to Japan, and back around the world",
+     "text": "In the 1780s Euler wrote about Latin squares. In 1979 an American architect named Howard Garns (1905 to 1989) designed a puzzle with a box rule added, and the magazine Dell Pencil Puzzles and Word Games printed it as 'Number Place'. In 1984 the Japanese puzzle company Nikoli, founded by Maki Kaji (1951 to 2021), published it under the name Sudoku, which is short for a phrase meaning 'the numbers must stay single'. It became popular in Japan. In 2004 a New Zealander, Wayne Gould, who had found it in Japan, persuaded The Times of London to print it, and it spread all over the world, including to India's newspapers. Garns died in 1989, never knowing it would be loved everywhere.",
+     "when": "1780s, 1979, 1984, 2004"
+    },
+    {
+     "type": "open",
+     "q": "What is the fewest number of clues a nine by nine sudoku can have, and still have exactly one answer?",
+     "views": [
+      {
+       "who": "Gary McGuire (University College Dublin) and his team, in 2012",
+       "view": "The answer is 17. They used a computer to search every case and found that no puzzle with only 16 clues has a single answer. Many 17-clue puzzles have been found."
+      },
+      {
+       "who": "Mathematicians who prefer proofs a person can read",
+       "view": "A proof that only a computer has checked may be right, but nobody can read the whole of it. Some trust it fully. Some wait for a shorter proof."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a four by four sudoku board with your own symbols (stars, leaves, colours) instead of numbers. Fill it in correctly, then write one sentence: why do sudokus not need maths?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "magic",
+   "n": 8,
+   "title": "Magic squares, and why the middle is always 5",
+   "question": "Why do magic squares work, and why is the middle number always 5?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Add the top row of this square: 2 + 7 + 6. Now the middle row. Now the left column. Now a corner-to-corner line. Every one of the eight lines gives the same answer. It is called a magic square, and the answer, here 15, is its magic number. It was no accident. Today you find out why it works, and why the middle number is not allowed to be anything but 5.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 74,
+      "items": [
+       [
+        "thin",
+        "M36 10L90 10M36 10L36 64M36 28L90 28M54 10L54 64M36 46L90 46M72 10L72 64M36 64L90 64M90 10L90 64"
+       ]
+      ],
+      "text": [
+       [
+        45.0,
+        20.5,
+        "2"
+       ],
+       [
+        63.0,
+        20.5,
+        "7"
+       ],
+       [
+        81.0,
+        20.5,
+        "6"
+       ],
+       [
+        45.0,
+        38.5,
+        "9"
+       ],
+       [
+        63.0,
+        38.5,
+        "5"
+       ],
+       [
+        81.0,
+        38.5,
+        "1"
+       ],
+       [
+        45.0,
+        56.5,
+        "4"
+       ],
+       [
+        63.0,
+        56.5,
+        "3"
+       ],
+       [
+        81.0,
+        56.5,
+        "8"
+       ]
+      ],
+      "caption": "A three by three square with 2, 7, 6 on top, 9, 5, 1 in the middle and 4, 3, 8 on the bottom. Every row, every column and both corner-to-corner lines add up to 15."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build your own magic square",
+     "need": "Nine small slips of paper (or nine coins labelled with a pencil mark or sticker), numbered 1 to 9, and a sheet of paper with a three by three grid drawn on it.",
+     "steps": [
+      {
+       "t": "Write 1 to 9 on the nine slips. Draw a three by three grid, big enough to hold the slips."
+      },
+      {
+       "t": "Your goal: put all nine slips on the grid so that every row, every column and both long diagonals add to 15. You may try as many times as you like."
+      },
+      {
+       "t": "Do not stop at the first one you find. First, use a fact you can see at once: 15 is the target and the three numbers in one row must add to 15. List a few triples that add to 15, such as 1, 5, 9 and 2, 6, 7."
+      },
+      {
+       "t": "Which slip goes in the middle? You will see that it takes part in four lines. Try putting a few different numbers there. Which can you not make work?"
+      }
+     ],
+     "record": [
+      {
+       "k": "middle",
+       "label": "The number in the middle of your square",
+       "unit": ""
+      },
+      {
+       "k": "corners",
+       "label": "The four corner numbers, written in a line",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In any three by three magic square made from the numbers 1 to 9, what number is always in the middle?",
+     "options": [
+      "1",
+      "5",
+      "9"
+     ],
+     "answer": 1,
+     "why": "5. The middle number is part of four lines, while a corner is in three lines and a middle edge in two. Only 5 has four pairs of partners from the rest that each add to 10. Look at the slider to see why 1, 9 and the rest cannot work."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "The number in the middle",
+      "min": 1,
+      "max": 9,
+      "start": 5,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 in the middle: the four lines through it need partners that add to 14. Only 5 + 9 and 6 + 8 work. That is two pairs, but four are needed. Impossible."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2: the lines need pairs adding to 13: 4 + 9, 5 + 8, 6 + 7. Three pairs, not four. Impossible."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3: pairs adding to 12: 4 + 8, 5 + 7. Two pairs. Impossible."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4: pairs adding to 11: 2 + 9, 3 + 8, 5 + 6. Three pairs. Impossible."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5: pairs adding to 10: 1 + 9, 2 + 8, 3 + 7, 4 + 6. Four pairs, one for each line. It works."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6: pairs adding to 9: 1 + 8, 2 + 7, 4 + 5. Three pairs. Impossible."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7: pairs adding to 8: 2 + 6, 3 + 5. Two pairs. Impossible."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8: pairs adding to 7: 1 + 6, 2 + 5, 3 + 4. Three pairs. Impossible."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "9: pairs adding to 6: 1 + 5, 2 + 4. Two pairs. Impossible."
+       }
+      ]
+     },
+     "do": "Slide the middle number from 1 to 9. Each time, read how many pairs of partners there are, and compare it with the four lines that need them.",
+     "see": "Only 5 gives four pairs. For every other middle number there are too few pairs, so no magic square exists. This is a way of proving something is impossible by counting."
+    },
+    {
+     "type": "know",
+     "title": "Why the magic number is 15, and why the middle is 5",
+     "text": "First, the magic number. The numbers 1 to 9 add to 45. The three rows use every number once, so three rows add to 45. Each row is the same, so each row is 45 divided by 3, which is 15.\n\nNow the middle. Four lines pass through the middle: the middle row, the middle column, and both diagonals. Together they use every number once, plus the middle number three extra times, because it is counted in all four lines. Four lines make 4 × 15 = 60. So 45 + three times the middle number = 60. Three times the middle is 15, and the middle is 5.\n\nLook at the square for symmetry. Any two numbers on opposite sides of the middle add to 10. Turn the square round a quarter turn, or flip it over, and it is still magic. There are 8 magic squares made from 1 to 9, and all eight are just this one turned or flipped.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 74,
+      "items": [
+       [
+        "thin",
+        "M36 10L90 10M36 10L36 64M36 28L90 28M54 10L54 64M36 46L90 46M72 10L72 64M36 64L90 64M90 10L90 64"
+       ],
+       [
+        "red",
+        "M36 10L90 64M90 10L36 64M63 10V64M36 37H90"
+       ]
+      ],
+      "text": [
+       [
+        63,
+        72,
+        "four lines cross in the middle"
+       ]
+      ],
+      "caption": "A three by three square with four lines through the middle: the middle row, the middle column and both long diagonals."
+     },
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "The magic number for any size",
+     "text": "For a bigger square with n rows, the numbers 1 to n × n are used, and the magic number is the total divided by n. For 4 by 4, the numbers are 1 to 16, with a total of 136. The magic number is 136 ÷ 4 = 34. Albrecht Dürer, the German artist, put a 4 by 4 magic square in his engraving 'Melencolia I' in 1514. The two middle numbers in its bottom row are 15 and 14, and the date is 1514.",
+     "worked": [
+      {
+       "t": "Add 1 to 16 (add the first and last, 1 + 16 = 17, and there are 8 such pairs).",
+       "eq": "8 × 17 = 136"
+      },
+      {
+       "t": "Divide by the number of rows.",
+       "eq": "136 ÷ 4 = 34"
+      },
+      {
+       "t": "Check one of Dürer's rows: 16 + 3 + 2 + 13.",
+       "eq": "16 + 3 + 2 + 13 = 34 ✓"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Add 3 to every number in the 15 square. What is the new magic number?",
+       "a": "24",
+       "hint": "Each line has three numbers, so each line gains 3 × 3."
+      },
+      {
+       "q": "Double every number in the 15 square. What is the new magic number?",
+       "a": "30",
+       "hint": "Every line doubles."
+      },
+      {
+       "q": "What is the magic number for a 5 by 5 square using 1 to 25?",
+       "a": "65",
+       "hint": "1 to 25 adds to 325. Divide by 5."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Srinivasa Ramanujan",
+     "when": "1887 to 1920",
+     "where": "Born in Erode, grew up in Kumbakonam, Tamil Nadu; later Madras and Cambridge",
+     "text": "Ramanujan made his own magic square and put his date of birth in the top row: 22, 12, 18 and 87, which is the 22nd of December, 1887. Every row, column and diagonal adds to 139. He did not stop there. Because the square has the rest of its numbers chosen with care, it also adds up in many other ways, such as the four corners and the four middle squares. Ramanujan's work in number theory still helps mathematicians today. He taught himself much of his mathematics from books, and he wrote down many results without proofs.",
+     "credit": "Friends and officials in Madras, such as R. Ramachandra Rao, supported Ramanujan with money and letters, and G. H. Hardy at Cambridge invited him to England. Janaki, his wife, waited for him in India while he was away and kept his family together."
+    },
+    {
+     "type": "history",
+     "title": "Magic squares in India and the world",
+     "text": "People have made magic squares for a very long time. In China a story tells of a turtle with a three by three pattern on its shell, called the Lo Shu square. In India, an astronomer named Varahamihira wrote about a four by four magic square around the 500s, for making perfumes. A four by four magic square is carved at the Parshvanath Jain temple at Khajuraho, about a thousand years ago. In 1356 Narayana Pandita, an Indian mathematician, wrote about how to build magic squares in his book Ganita Kaumudi. In Europe they appear in the 1500s, including Dürer's.",
+     "when": "Over a thousand years of history, in India, China, the Arab lands and Europe"
+    },
+    {
+     "type": "open",
+     "q": "Can you make a three by three magic square using nine different square numbers (1, 4, 9, 16, 25...)?",
+     "views": [
+      {
+       "who": "Martin LaBar, who asked the question in the 1980s",
+       "view": "He asked if it was possible. Nobody has found one, and nobody has proved that it cannot be done."
+      },
+      {
+       "who": "Computer searchers, including Christian Boyer, who has collected near misses",
+       "view": "Near misses have been found, where most but not all of the eight lines work, but never one where all eight do."
+      },
+      {
+       "who": "You",
+       "view": "Anyone could find one, including a child, or prove it is impossible. You can spend a session trying a few."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a magic square of your own by changing the 15 square: add the same number to all nine, or double all nine. Write down the new magic number and check every line.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "n": 9,
+   "title": "Mazes, bridges and a walk that cannot be taken",
+   "question": "Can I walk over every bridge in a town exactly once? And how do I never get lost in a maze?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the 1700s the town of Königsberg stood on a river with two islands and seven bridges. On Sundays, the story goes, people liked to try to walk over every bridge once and only once. Nobody managed it. Look at the picture. The land is drawn as four dots and the bridges as lines. Count the lines at each dot.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 84,
+      "items": [
+       [
+        "thin",
+        "M58 40Q48 26 58 12M58 40Q68 26 58 12M58 40Q48 54 58 68M58 40Q68 54 58 68M58 40L106 40M58 12L106 40M58 68L106 40"
+       ],
+       [
+        "dark",
+        "M54 40A4 4 0 1 0 62 40A4 4 0 1 0 54 40ZM54 12A4 4 0 1 0 62 12A4 4 0 1 0 54 12ZM54 68A4 4 0 1 0 62 68A4 4 0 1 0 54 68ZM102 40A4 4 0 1 0 110 40A4 4 0 1 0 102 40Z"
+       ]
+      ],
+      "text": [
+       [
+        44,
+        40,
+        "A"
+       ],
+       [
+        58,
+        6,
+        "B"
+       ],
+       [
+        58,
+        78,
+        "C"
+       ],
+       [
+        116,
+        40,
+        "D"
+       ]
+      ],
+      "caption": "Four land areas drawn as dots, A, B, C and D, with seven bridges drawn as lines between them. A has five bridges. B, C and D have three each."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw it without lifting your pencil",
+     "need": "Paper and a pencil.",
+     "steps": [
+      {
+       "t": "Copy the three shapes from the picture on paper, big enough to draw on. Shape A is a square, B is a square with both diagonals and a roof (like an envelope), and C is a square with both diagonals.",
+       "pic": {
+        "k": "draw",
+        "w": 130,
+        "h": 52,
+        "items": [
+         [
+          "thin",
+          "M10 18L30 18M30 18L30 38M30 38L10 38M10 38L10 18"
+         ],
+         [
+          "thin",
+          "M55 18L75 18M75 18L75 38M75 38L55 38M55 38L55 18M55 18L75 38M75 18L55 38M55 18L65 8M75 18L65 8"
+         ],
+         [
+          "thin",
+          "M100 18L120 18M120 18L120 38M120 38L100 38M100 38L100 18M100 18L120 38M120 18L100 38"
+         ]
+        ],
+        "text": [
+         [
+          20,
+          50,
+          "A"
+         ],
+         [
+          65,
+          50,
+          "B"
+         ],
+         [
+          110,
+          50,
+          "C"
+         ]
+        ],
+        "caption": "Three line drawings. A is a plain square. B is a square with both diagonals and a roof on top, like an envelope. C is a square with both diagonals."
+       }
+      },
+      {
+       "t": "Try to trace over each shape without lifting your pencil and without going over any line twice. You may cross a line you have not drawn yet. You can start anywhere."
+      },
+      {
+       "t": "Mark each corner with the number of lines that meet there. A square corner with two sides has 2."
+      },
+      {
+       "t": "Which shapes could you do? Which could you not? Look at the corner numbers of the ones that worked and the ones that did not. What is different?"
+      }
+     ],
+     "record": [
+      {
+       "k": "canDo",
+       "label": "Which shapes you could draw (A, B, C)",
+       "unit": ""
+      },
+      {
+       "k": "oddCorners",
+       "label": "For shape C, how many corners have an odd number of lines",
+       "unit": "corners"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Can someone walk over all seven Königsberg bridges, crossing each exactly once?",
+     "options": [
+      "Yes, if they start on the island",
+      "No, it is impossible from any start",
+      "Yes, but only if they run"
+     ],
+     "answer": 1,
+     "why": "No. In 1736 Leonhard Euler proved that it is impossible wherever you start. If you were not sure, you were thinking as the people of Königsberg did. What Euler did was not try every route. He asked what must be true of any walk, and showed that the bridges could not meet it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 76,
+      "items": [
+       [
+        "dark",
+        "M28 8L42 8M42 8L56 8M56 8L70 8M70 8L84 8M84 8L98 8M14 22L28 22M28 22L42 22M42 22L56 22M28 50L42 50M42 50L56 50M56 50L70 50M14 64L28 64M28 64L42 64M42 64L56 64M56 64L70 64M70 64L84 64M14 8L14 22M70 8L70 22M98 8L98 22M14 22L14 36M28 22L28 36M56 22L56 36M70 22L70 36M84 22L84 36M98 22L98 36M14 36L14 50M42 36L42 50M70 36L70 50M84 36L84 50M98 36L98 50M14 50L14 64M84 50L84 64M98 50L98 64"
+       ],
+       [
+        "fill",
+        "M18 15A3 3 0 1 0 24 15A3 3 0 1 0 18 15Z"
+       ]
+      ],
+      "text": [
+       [
+        21.0,
+        74,
+        "start"
+       ],
+       [
+        91.0,
+        74,
+        "end"
+       ]
+      ],
+      "caption": "A small maze with a dot walking from the top left entrance to the bottom right exit, never going the wrong way.",
+      "moves": [
+       {
+        "item": 1,
+        "path": "M21 15L35 15L49 15L63 15L63 29L63 43L49 43L49 29L35 29L35 43L21 43L21 57L35 57L49 57L63 57L77 57L77 43L77 29L77 15L91 15L91 29L91 43L91 57",
+        "dur": 8,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the dot walk through the maze. Find the spots where it could have gone wrong, and see how it never goes the wrong way. Then trace the same path with your finger.",
+     "see": "A maze like this has exactly one route from the start to the end, and its dead ends are branches that lead nowhere. If you keep one hand on the wall on your right, you will reach the exit, as long as the exit is on the outside wall. If the goal is in the middle, an island of walls, the wall-hand rule can fail. Then you need to mark the paths you have been on."
+    },
+    {
+     "type": "know",
+     "title": "Dots and lines: Euler's graph",
+     "text": "Euler made his problem simple by drawing only what mattered. The islands became dots and the bridges became lines. A drawing like this is called a graph (not the kind with bars). The number of lines at a dot is its 'degree'.\n\nHere is his rule. A walk that uses every line exactly once is possible only if there are no dots with an odd degree, or exactly two. If there are none, you can finish where you started. If there are two, you must start at one and finish at the other. Königsberg's dots have degrees 5, 3, 3 and 3: four odd dots. So it cannot be done.\n\nWhy? Each time you pass through a dot you use one line to come in and one to go out, so a dot you only pass through must have an even number of lines. Only the start and the end of the walk can be odd.\n\nA maze is a graph too. Its crossings are dots, its corridors are lines. A good maze with no loops is a graph shaped like a tree: exactly one route between any two points. To get through a maze you do not know, mark every corridor you take with a chalk or a pencil mark, and never take a corridor that already has two marks. A French engineer, Trémaux, described this method in the 1800s."
+    },
+    {
+     "type": "math",
+     "title": "Counting the ends of the lines",
+     "text": "Each line has two ends, so if you add up the degrees of all the dots, you count every line twice. In Königsberg the degrees are 5 + 3 + 3 + 3 = 14, and 14 is twice the 7 bridges. This is true for every graph.",
+     "worked": [
+      {
+       "t": "Add the degrees in Königsberg.",
+       "eq": "5 + 3 + 3 + 3 = 14"
+      },
+      {
+       "t": "Count the lines and double.",
+       "eq": "7 × 2 = 14 ✓"
+      },
+      {
+       "t": "So the total of the degrees is always even. That means the number of odd dots must always be even too: 0, 2, 4 and so on, never 1 or 3."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A graph has 9 lines. What do all the degrees add up to?",
+       "a": "18",
+       "hint": "Twice the number of lines."
+      },
+      {
+       "q": "Five friends are at a party. Can each one shake hands with exactly three others?",
+       "a": "No. The degrees would add to 15, which is odd, but they must add to twice the number of handshakes.",
+       "hint": "5 × 3 = 15."
+      },
+      {
+       "q": "Draw your house's rooms as dots and the doors between them as lines. Can you walk through every door once?",
+       "a": "Count the rooms that have an odd number of doors. If it is 0 or 2, yes.",
+       "hint": "Rooms with one door, three doors or five doors are odd."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Leonhard Euler",
+     "when": "1707 to 1783; the bridges paper was in 1736",
+     "where": "Born in Basel, Switzerland; worked in St Petersburg and Berlin",
+     "text": "Leonhard Euler was one of the most productive mathematicians who ever lived. The Königsberg problem came to him in letters from Carl Ehler, a mathematician who was the mayor of Danzig. At first Euler thought it hardly belonged to mathematics, and then he saw it was a new kind of question about position and connection, not about size or number. His short paper began a whole subject, now called graph theory, which today helps plan routes, networks and timetables.",
+     "credit": "The people of Königsberg who kept trying the walk, and Ehler who wrote to Euler, started the question. Euler later became almost totally blind and went on working."
+    },
+    {
+     "type": "history",
+     "title": "A maze with no way out, and a town that changed its name",
+     "text": "The Mahabharata tells of a battle formation called the chakravyuha, a spiral wall of warriors. In the story the young Abhimanyu knew how to enter it but not how to leave. Whatever its origin, it is a good picture of a maze that is easy to walk into. Königsberg itself is now the city of Kaliningrad in Russia. Some of its bridges were lost in the Second World War, and it is said that the bridges that remain today would allow a walk across each one once, though not one that ends where it began.",
+     "when": "The Mahabharata is an ancient epic; Euler's paper is from 1736"
+    },
+    {
+     "type": "open",
+     "q": "A single-celled being with no brain can find the shortest way through a maze. Is that thinking?",
+     "views": [
+      {
+       "who": "Toshiyuki Nakagaki and his team at Hokkaido University, who reported this in 2000",
+       "view": "A slime mould, a single large cell, was placed in a maze with food at two places. The slime mould spread through every path, then drew back from the dead ends and kept the shortest route joining the food."
+      },
+      {
+       "who": "Audrey Dussutour and colleagues in France, who reported in 2016",
+       "view": "Slime moulds can also learn to ignore a bitter substance after meeting it often enough. This is a form of learning in a being with no nerves, and some scientists call it a kind of mind."
+      },
+      {
+       "who": "Scientists who study minds",
+       "view": "They disagree about whether to call this thinking, and about what a mind is. All agree the slime mould did something clever, and that nobody yet fully understands how."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a maze for someone at home: draw the winding path first, then add walls around it, then add dead ends. Also draw your home as a graph: rooms as dots, doors as lines.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "impossible",
+   "n": 10,
+   "title": "The puzzle that cannot be solved",
+   "question": "How can anyone be sure a puzzle has no answer?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In a toy shop in 1880 you could buy a little frame of sliding tiles with a gap, numbered 1 to 15. Thousands of people were stuck on one particular starting position: everything in order except that the last two tiles, 14 and 15, were swapped. Nobody could do it. Was it that they were not clever enough? Today you meet a different kind of 'cannot': the kind you can prove.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 86,
+      "items": [
+       [
+        "thin",
+        "M24 6L96 6M24 6L24 78M24 24L96 24M42 6L42 78M24 42L96 42M60 6L60 78M24 60L96 60M78 6L78 78M24 78L96 78M96 6L96 78"
+       ]
+      ],
+      "text": [
+       [
+        33.0,
+        16.5,
+        "1"
+       ],
+       [
+        51.0,
+        16.5,
+        "2"
+       ],
+       [
+        69.0,
+        16.5,
+        "3"
+       ],
+       [
+        87.0,
+        16.5,
+        "4"
+       ],
+       [
+        33.0,
+        34.5,
+        "5"
+       ],
+       [
+        51.0,
+        34.5,
+        "6"
+       ],
+       [
+        69.0,
+        34.5,
+        "7"
+       ],
+       [
+        87.0,
+        34.5,
+        "8"
+       ],
+       [
+        33.0,
+        52.5,
+        "9"
+       ],
+       [
+        51.0,
+        52.5,
+        "10"
+       ],
+       [
+        69.0,
+        52.5,
+        "11"
+       ],
+       [
+        87.0,
+        52.5,
+        "12"
+       ],
+       [
+        33.0,
+        70.5,
+        "13"
+       ],
+       [
+        51.0,
+        70.5,
+        "15"
+       ],
+       [
+        69.0,
+        70.5,
+        "14"
+       ]
+      ],
+      "caption": "A sliding tile puzzle with a four by four frame and one gap in the bottom right corner. The tiles read 1 to 13 in order, but the last two tiles, 14 and 15, are swapped."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Dominoes on a crippled board",
+     "need": "Paper, a pencil, a ruler, and two coloured pencils (or one pencil and shading).",
+     "steps": [
+      {
+       "t": "Draw a four by four grid of squares and shade it like a chessboard: dark and light squares in turn. Rub out two opposite corners (cross them out), as in the picture. Both corners you removed should be the same colour. Check.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 70,
+        "items": [
+         [
+          "paper",
+          "M44 6H58V20H44Z"
+         ],
+         [
+          "soft",
+          "M58 6H72V20H58Z"
+         ],
+         [
+          "paper",
+          "M72 6H86V20H72Z"
+         ],
+         [
+          "paper",
+          "M30 20H44V34H30Z"
+         ],
+         [
+          "soft",
+          "M44 20H58V34H44Z"
+         ],
+         [
+          "paper",
+          "M58 20H72V34H58Z"
+         ],
+         [
+          "soft",
+          "M72 20H86V34H72Z"
+         ],
+         [
+          "soft",
+          "M30 34H44V48H30Z"
+         ],
+         [
+          "paper",
+          "M44 34H58V48H44Z"
+         ],
+         [
+          "soft",
+          "M58 34H72V48H58Z"
+         ],
+         [
+          "paper",
+          "M72 34H86V48H72Z"
+         ],
+         [
+          "paper",
+          "M30 48H44V62H30Z"
+         ],
+         [
+          "soft",
+          "M44 48H58V62H44Z"
+         ],
+         [
+          "paper",
+          "M58 48H72V62H58Z"
+         ],
+         [
+          "thin",
+          "M30 6L86 6M30 6L30 62M30 20L86 20M44 6L44 62M30 34L86 34M58 6L58 62M30 48L86 48M72 6L72 62M30 62L86 62M86 6L86 62"
+         ]
+        ],
+        "text": [
+         [
+          37.0,
+          13.0,
+          "X"
+         ],
+         [
+          79.0,
+          55.0,
+          "X"
+         ]
+        ],
+        "caption": "A four by four board coloured like a chessboard with two opposite corners removed, marked X. Both removed corners are the same colour."
+       }
+      },
+      {
+       "t": "A domino covers exactly two squares next to each other, side by side. Using your pencil, draw domino pairs, so every one of the 14 left squares is covered once. You need 7 dominoes. Try for ten minutes."
+      },
+      {
+       "t": "Count the dark squares and the light squares that are left. Write both numbers."
+      },
+      {
+       "t": "Now ask: what does one domino cover? Does it help to know that?"
+      },
+      {
+       "t": "Next draw a plain four by four board with no squares removed. Can you cover it with dominoes? How many dominoes?"
+      }
+     ],
+     "record": [
+      {
+       "k": "dark",
+       "label": "Dark squares left on the crippled board",
+       "unit": "squares"
+      },
+      {
+       "k": "light",
+       "label": "Light squares left on the crippled board",
+       "unit": "squares"
+      },
+      {
+       "k": "fullBoard",
+       "label": "Dominoes needed to cover the full board",
+       "unit": "dominoes"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Can the 14 squares be covered by 7 dominoes?",
+     "options": [
+      "Yes, if you are clever enough",
+      "No, never, however you try",
+      "Maybe, if you cut the dominoes"
+     ],
+     "answer": 1,
+     "why": "Never. You counted: 6 squares of one colour and 8 of the other. Every domino covers one dark and one light square, because the squares side by side have different colours. Seven dominoes would cover 7 of each. But the board has 6 and 8. This is a proof: you do not need to try every way. No cleverness can beat the counting."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "People in the room",
+      "min": 1,
+      "max": 30,
+      "start": 6,
+      "unit": "people",
+      "show": [
+       {
+        "at": [
+         1,
+         12
+        ],
+        "say": "There are 12 months in the year, so with this few people it is possible for everyone to be born in a different month."
+       },
+       {
+        "at": [
+         13,
+         30
+        ],
+        "say": "Now two of them must share a birth month, whoever they are. 13 people cannot fit into 12 months without sharing. No cleverness can avoid it."
+       }
+      ]
+     },
+     "wish": "A four by four sliding tile board the child taps. It starts with 14 and 15 swapped and a slide counter. A second button starts from a board that can be solved, scrambled by the app's own moves, so the child feels the difference.",
+     "do": "Slide the number of people up from 1. Notice the exact moment where sharing becomes certain, not just likely.",
+     "see": "At 13, sharing a birth month is certain. It does not depend on who is in the room. The idea is called the pigeonhole principle: 13 pigeons in 12 holes means at least one hole has two pigeons."
+    },
+    {
+     "type": "know",
+     "title": "Three ways to know that nothing can be done",
+     "text": "A proof of impossibility is not the same as 'I could not find it'. It shows that no one could find it, ever.\n\nThe first tool is colouring, or counting two kinds. You just used it on the dominoes. A mathematician named Ralph Gomory showed the other side of the story: if you remove one dark and one light square from an ordinary eight by eight board, the dominoes always fit.\n\nThe second is the pigeonhole idea: if more things go in than there are places, some place gets two. In a drawer of red, blue and black socks you must take out only 4 socks, in the dark, to be sure of a matching pair.\n\nThe third is something that never changes, called an invariant. In the 15 puzzle, count how many pairs of tiles are in the wrong order, and add the row the gap is in. Every slide leaves that total odd, or leaves it even, for ever. The swapped 14-15 start has the wrong kind, so no run of slides can reach the solved board. Of the 20,922,789,888,000 ways to arrange the 15 puzzle, only half can be reached from the solved board. The 14 and 15 swapped position is in the other half. Two Americans, William Woolsey Johnson and William Story, proved this in 1879.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "Even, odd and sums that cannot be",
+     "text": "An even number is one you can split into two equal groups, or pairs with none left. An odd number always leaves one over. Odd plus odd is even. Even plus even is even. Odd plus even is odd. Mathematicians say 'parity' for 'odd or even', and many impossibility proofs use only this.",
+     "worked": [
+      {
+       "t": "Can seven odd numbers add up to 100? Add them two at a time. Odd + odd makes even. Three pairs make even. One odd is left over.",
+       "eq": "even + odd = odd"
+      },
+      {
+       "t": "So seven odd numbers always add up to an odd number. 100 is even. So no, never."
+      },
+      {
+       "t": "The domino board is the same idea with colours: parity of dark squares against light squares."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Can a six by six board with two opposite corners removed be covered with 17 dominoes?",
+       "a": "No. The two corners are the same colour, so the board has 16 of one colour and 18 of the other, and each domino covers one of each.",
+       "hint": "Count the colours: 18 dark and 18 light to start. Take away two of one colour."
+      },
+      {
+       "q": "A drawer holds red, blue and black socks mixed up. In the dark, how many socks must you take out to be sure of a matching pair?",
+       "a": "4",
+       "hint": "With 3 socks you could have one of each colour."
+      },
+      {
+       "q": "In a class of 30, must two children's names begin with the same letter of the alphabet (26 letters)?",
+       "a": "Yes: 30 children into 26 letters means some letter is used twice.",
+       "hint": "Pigeonholes are the letters."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "William Woolsey Johnson and William Edward Story",
+     "when": "1879",
+     "where": "Baltimore, United States, at Johns Hopkins University",
+     "text": "Johnson and Story wrote a paper in the American Journal of Mathematics showing that the 15 puzzle has two halves. Positions in one half can be turned into each other by sliding, and positions in the other half never can. The 14-15 swap sits in the other half from the solved board. The proof said, in effect: no cleverness will ever solve this, and here is why.",
+     "credit": "The people who bought the toy, spent weeks on it and felt silly. They were not silly. The puzzle was impossible."
+    },
+    {
+     "type": "history",
+     "title": "The 15 puzzle craze, and who really made it",
+     "text": "In 1880 the 15 puzzle became a craze in America and Europe. People are said to have played it in offices, schools and on trains. Sam Loyd (1841 to 1914), an American puzzle maker, claimed for years that he invented it. Historians who have looked at the records say that this claim was false. The likely inventor was Noyes Palmer Chapman, a postmaster in Canastota, New York, who made a version in the mid 1870s. A story says that Loyd offered a thousand dollars to anyone who could solve the 14-15 swap. Whether or not he did, no one could ever have collected it.",
+     "when": "1870s and 1880"
+    },
+    {
+     "type": "open",
+     "q": "Start with any whole number. If it is even, halve it. If it is odd, triple it and add 1. Then do the same again, and again. Does every starting number eventually reach 1?",
+     "views": [
+      {
+       "who": "Lothar Collatz, who asked the question around 1937, and the mathematicians who have tried since",
+       "view": "Every number that anyone has checked, a huge number of them by computer, reaches 1. 6 gives 6, 3, 10, 5, 16, 8, 4, 2, 1. 7 takes 16 steps."
+      },
+      {
+       "who": "Terence Tao, a mathematician, who published a result about this in 2019",
+       "view": "He showed that nearly all numbers come close to 1, in a precise sense. But 'nearly all' is not 'all', and nobody has a proof for every number."
+      },
+      {
+       "who": "You",
+       "view": "Try 9, 11 and 27 in your notebook. 27 takes 111 steps before it gets to 1, and goes up to 9232 on the way."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write about the domino puzzle in your own words: why can it never be done? Draw the board with the colours counted. Then try the Collatz walk for 6, 7 and one number you pick.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "hanoi",
+   "n": 11,
+   "title": "Doubling: a little puzzle that grows enormous",
+   "question": "How does a tiny puzzle become a giant one, and is there a rule that always solves it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Three pegs. A stack of discs on the first peg, the biggest at the bottom. You must move the whole stack to the last peg, one disc at a time, and you may never put a bigger disc on a smaller one. With three discs it takes a few minutes. Add one more disc and the puzzle seems only a bit bigger. It is much bigger. By the end of today you will know exactly how much.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 76,
+      "items": [
+       [
+        "thin",
+        "M25 18L25 64M65 18L65 64M105 18L105 64M8 64L122 64"
+       ],
+       [
+        "paper",
+        "M7 56H43V64H7ZM12 48H38V56H12ZM17 40H33V48H17Z"
+       ]
+      ],
+      "text": [
+       [
+        25,
+        72,
+        "start"
+       ],
+       [
+        65,
+        72,
+        "spare"
+       ],
+       [
+        105,
+        72,
+        "goal"
+       ]
+      ],
+      "caption": "Three pegs. The left peg holds three discs, biggest at the bottom and smallest on top. The other two pegs are empty."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Hanoi with coins",
+     "need": "Four coins or paper circles of four different sizes (trace round things of different sizes), and a sheet of paper with three spots drawn on it.",
+     "steps": [
+      {
+       "t": "Draw three spots on paper, left, middle and right. Stack three coins on the left spot, biggest at the bottom."
+      },
+      {
+       "t": "Move the stack to the right spot. Rules: one coin at a time, only the top coin of a stack can move, and never a bigger coin on a smaller one."
+      },
+      {
+       "t": "Count every move. Do it again and try to use fewer. What is the fewest you can find? Then try with two coins, then four."
+      },
+      {
+       "t": "Look at your move counts for 1, 2, 3 and 4 coins. Is there a pattern? Say how you would guess the number for 5 coins."
+      }
+     ],
+     "record": [
+      {
+       "k": "m2",
+       "label": "Fewest moves with 2 coins",
+       "unit": "moves"
+      },
+      {
+       "k": "m3",
+       "label": "Fewest moves with 3 coins",
+       "unit": "moves"
+      },
+      {
+       "k": "m4",
+       "label": "Fewest moves with 4 coins",
+       "unit": "moves"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "With 3 discs the smallest number of moves is 7. How many does 4 discs need?",
+     "options": [
+      "10",
+      "15",
+      "20"
+     ],
+     "answer": 1,
+     "why": "15. To move 4 discs you must first move the top 3 out of the way (7 moves), then move the biggest disc (1 move), then move the 3 back on top (7 more moves). 7 + 1 + 7 = 15. The number of moves does not go up by one each time. It roughly doubles, and then adds one."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "hanoi",
+      "n": 3
+     },
+     "do": "Press 'Next move' to watch three discs go across, one move at a time. Then press 'More discs' and watch the moves needed.",
+     "see": "Each new disc doubles the work and adds one more move. The numbers 1, 3, 7, 15, 31, 63 are always one less than a power of 2: 2, 4, 8, 16, 32, 64. With eight discs it is 255, with ten it would be 1,023, and every extra disc doubles it again."
+    },
+    {
+     "type": "know",
+     "title": "A rule that always works",
+     "text": "Here is the rule for any number of discs. To move a tower of n discs: first move the top n minus 1 discs to the spare peg. Then move the biggest disc to the goal. Then move the n minus 1 discs on top of it. The rule uses itself: to move n minus 1 discs, you use the same rule with one disc fewer. This is called recursion.\n\nHere is an easy trick: the smallest disc moves every second move, always the same way round the three pegs. On the other moves, move the one other disc that is allowed to move.\n\nThe number of moves follows 'double it and add 1'. If it takes T moves for a tower, it takes 2 × T + 1 for a tower one disc taller. That makes 1, 3, 7, 15, 31 and so on: always one less than a power of 2.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "Doubling is faster than you feel",
+     "text": "The moves needed for n discs is 2 doubled n times, minus 1. Doubling climbs very fast. A story told in India says that a sage asked a king for one grain of rice on the first square of a chessboard, two on the second, four on the third, doubling each time to the sixty-fourth square.",
+     "worked": [
+      {
+       "t": "Moves for 5 discs: double 15 and add 1.",
+       "eq": "2 × 15 + 1 = 31"
+      },
+      {
+       "t": "Moves for 64 discs: 2 doubled 64 times, minus 1.",
+       "eq": "18,446,744,073,709,551,615 moves"
+      },
+      {
+       "t": "At one move every second that is over 500 billion years. The universe is about 14 billion years old."
+      },
+      {
+       "t": "A Rubik's cube can be in 43,252,003,274,489,856,000 different positions. At one position each second you would need more than a trillion years to see them all."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A girl puts one rupee in a box on day 1 and doubles the box each day. How much does she put in on day 10?",
+       "a": "512 rupees",
+       "hint": "Day 1 is 1, day 2 is 2, day 3 is 4: you double 9 times."
+      },
+      {
+       "q": "A piece of paper is folded in half 7 times. How many layers thick is it?",
+       "a": "128",
+       "hint": "Each fold doubles the layers."
+      },
+      {
+       "q": "How many moves does a tower of 6 discs need?",
+       "a": "63",
+       "hint": "2 × 31 + 1."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Counting by two, in India and in a French classroom",
+     "text": "The Tower of Hanoi was sold in 1883 under the name of 'N. Claus de Siam', a made-up professor. 'Claus de Siam' is an anagram of 'Lucas d'Amiens': the real inventor was the French mathematician Édouard Lucas (1842 to 1891). The leaflet told of a temple in Benares with 64 golden discs, and priests who move them day and night, and when the last move is done the world will end. No ancient source for this story is known, and historians think Lucas made it up. Doubling was used in India long before. The poet-scholar Pingala, whose date is uncertain (perhaps about 200 BCE or earlier), counted the possible patterns of short and long syllables in a line of verse, and found that n syllables give 2 doubled n times patterns. In Kerala a story is told at the temple of Ambalappuzha of a king and a sage who played chess, and a reward of rice doubled square by square, which the king could not pay.",
+     "when": "Pingala, over 2,000 years ago; Lucas, 1883"
+    },
+    {
+     "type": "people",
+     "who": "Ernő Rubik",
+     "when": "born 1944; the cube in 1974",
+     "where": "Budapest, Hungary",
+     "text": "Ernő Rubik was a teacher of design in Budapest. In 1974 he built a cube out of wood and showed it to his students, to teach the idea of how parts can turn in three dimensions. When he twisted it, he found he could not get it back. He said that it took him about a month to solve his own puzzle. It was sold worldwide from 1980 as Rubik's Cube. Computers have shown that every position can be solved in 20 moves or fewer, a result from 2010.",
+     "credit": "Others had made twisting cubes before. Larry Nichols, in the United States, applied in 1970 for a patent on a two by two by two cube held together with magnets. Terutoshi Ishige in Japan patented a cube mechanism in 1976. Rubik made his on his own, and his cube is the one that spread."
+    },
+    {
+     "type": "open",
+     "q": "What is the fewest moves to solve a Tower of Hanoi with four pegs and many discs?",
+     "views": [
+      {
+       "who": "J. S. Frame and B. M. Stewart, who each gave a rule in 1941",
+       "view": "They proposed a method that is thought to be the fastest. With four pegs, 4 discs take just 9 moves, not 15."
+      },
+      {
+       "who": "Thierry Bousch, who published a proof in 2014",
+       "view": "He showed that the method is best for four pegs. For five or more pegs, mathematicians still do not know if it is the best."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table: discs 1 to 6, and the fewest moves for each. Write the pattern in words. Then write how many moves you think 10 discs need, and check it with the slider.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "n": 12,
+   "title": "Make a puzzle with exactly one answer",
+   "question": "How do I make a puzzle for my family, and how do I know it has exactly one answer?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A puzzle with no answer feels broken. A puzzle with many answers feels unfair, like a game with no winner. The best puzzles have exactly one answer, and a way to find it by thinking. This one has only two numbers given. It has far too many answers. Today you make a puzzle of your own, and you test it as seriously as a puzzle maker would.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 82,
+      "items": [
+       [
+        "thin",
+        "M28 8L92 8M28 8L28 72M28 24L92 24M44 8L44 72M28 40L92 40M60 8L60 72M28 56L92 56M76 8L76 72M28 72L92 72M92 8L92 72"
+       ],
+       [
+        "dark",
+        "M28 8L92 8M28 8L28 72M28 40L92 40M60 8L60 72M28 72L92 72M92 8L92 72"
+       ]
+      ],
+      "text": [
+       [
+        36.0,
+        17.5,
+        "1"
+       ],
+       [
+        84.0,
+        65.5,
+        "2"
+       ]
+      ],
+      "caption": "A four by four sudoku with only two numbers given: a 1 in the top left and a 2 in the bottom right. Everything else is empty. Many different completed grids fit, so it is not a fair puzzle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a four by four sudoku, then try to break it",
+     "need": "Paper, a pencil, an eraser, and at least one family member willing to be your tester. (Prefer another kind of puzzle? A logic-clue puzzle like the four pets, or a maze with one route, works with the same steps.)",
+     "steps": [
+      {
+       "t": "Start from a finished grid you know is right. This one works: row 1 is 1 2 3 4, row 2 is 3 4 1 2, row 3 is 2 1 4 3, row 4 is 4 3 2 1.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 82,
+        "items": [
+         [
+          "thin",
+          "M28 8L92 8M28 8L28 72M28 24L92 24M44 8L44 72M28 40L92 40M60 8L60 72M28 56L92 56M76 8L76 72M28 72L92 72M92 8L92 72"
+         ],
+         [
+          "dark",
+          "M28 8L92 8M28 8L28 72M28 40L92 40M60 8L60 72M28 72L92 72M92 8L92 72"
+         ]
+        ],
+        "text": [
+         [
+          36.0,
+          17.5,
+          "1"
+         ],
+         [
+          52.0,
+          17.5,
+          "2"
+         ],
+         [
+          68.0,
+          17.5,
+          "3"
+         ],
+         [
+          84.0,
+          17.5,
+          "4"
+         ],
+         [
+          36.0,
+          33.5,
+          "3"
+         ],
+         [
+          52.0,
+          33.5,
+          "4"
+         ],
+         [
+          68.0,
+          33.5,
+          "1"
+         ],
+         [
+          84.0,
+          33.5,
+          "2"
+         ],
+         [
+          36.0,
+          49.5,
+          "2"
+         ],
+         [
+          52.0,
+          49.5,
+          "1"
+         ],
+         [
+          68.0,
+          49.5,
+          "4"
+         ],
+         [
+          84.0,
+          49.5,
+          "3"
+         ],
+         [
+          36.0,
+          65.5,
+          "4"
+         ],
+         [
+          52.0,
+          65.5,
+          "3"
+         ],
+         [
+          68.0,
+          65.5,
+          "2"
+         ],
+         [
+          84.0,
+          65.5,
+          "1"
+         ]
+        ],
+        "caption": "A completed four by four sudoku to start from. Rows read 1 2 3 4, then 3 4 1 2, then 2 1 4 3, then 4 3 2 1."
+       }
+      },
+      {
+       "t": "Change it so it is yours, without breaking the rules. You may swap all the 1s with all the 2s, or any two numbers. You may swap row 1 with row 2, or row 3 with row 4, or column 1 with column 2, or column 3 with column 4. Check your new grid: every row, column and box has 1, 2, 3 and 4."
+      },
+      {
+       "t": "Now rub out numbers one at a time, copying the grid on a fresh paper first. After you rub out each number, ask: is there another number that could still go there and keep the grid right? If yes, put that number back."
+      },
+      {
+       "t": "When you cannot rub out any more, give your puzzle to a tester. They must find the answer, and then try hard to find a second, different answer. If they find one, put one number back and test again."
+      },
+      {
+       "t": "Count how many numbers are left. Fewer is cleverer, but only if the answer is still just one."
+      }
+     ],
+     "record": [
+      {
+       "k": "clues",
+       "label": "Numbers left in your final puzzle",
+       "unit": "numbers"
+      },
+      {
+       "k": "retests",
+       "label": "How many times your tester found a second answer and you had to put a number back",
+       "unit": "times"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Can a four by four sudoku with only 3 numbers given have exactly one answer?",
+     "options": [
+      "Yes, if the numbers are in a good spot",
+      "No, never, not for any 3 numbers in any places",
+      "Yes, if the numbers are all different"
+     ],
+     "answer": 1,
+     "why": "Never. For this size, 4 numbers is the smallest that can ever work. A computer program checked every placement of 3 numbers in every finished grid, and every time at least two answers fit. For the nine by nine sudoku the smallest known is 17, and it has been proved by computer search that 16 cannot work. Not even a genius sudoku maker can beat a count."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Numbers given at the start",
+      "min": 0,
+      "max": 16,
+      "start": 4,
+      "unit": "numbers",
+      "show": [
+       {
+        "at": [
+         0,
+         3
+        ],
+        "say": "Always more than one answer, however you place them. This is like the two-number puzzle you saw."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Just possible. Some four-number puzzles have exactly one answer, but only if the numbers are placed well."
+       },
+       {
+        "at": [
+         5,
+         15
+        ],
+        "say": "More numbers make one answer more likely, but not certain. If they are all in one corner, there can still be several answers."
+       },
+       {
+        "at": [
+         16,
+         16
+        ],
+        "say": "A full grid: no puzzle left, only the answer."
+       }
+      ]
+     },
+     "do": "Slide the number of clues and read what is true for a four by four sudoku. Then look at your own puzzle: how many numbers did you keep?",
+     "see": "A good puzzle has just enough clues: not so few that it has several answers, and not so many that it is dull. Finding the edge of 'just enough' is the maker's art."
+    },
+    {
+     "type": "know",
+     "title": "Three questions every puzzle maker asks",
+     "text": "Is there at least one answer? You made yours from a finished grid, so yes. This is why makers start from the answer and work backwards, as you did in session 3.\n\nIs there at most one answer? This is what your tester checks. Hunt for a second answer, and if you find one, the puzzle is not ready.\n\nCan the answer be found by thinking? A puzzle that can only be solved by guessing and trying everything is not a good puzzle, even if it has one answer. Test it: could your tester finish by the 'only number' and 'only place' moves of session 7?\n\nA maze is the same. A 'perfect' maze has exactly one route between any two places, which is a graph with no loops, as in session 9. Makers draw the right path first and add walls around it, so there is at least one answer. Then they check there is not a second.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "How clues cut the answers down",
+     "text": "There are 288 finished four by four sudoku grids. Each clue you give cuts that number down. Here is how it worked for a puzzle with four clues: a 1 in the top left, a 3 in row 2 column 3, a 4 in row 3 column 2 and a 2 in the bottom right.",
+     "worked": [
+      {
+       "t": "No clues: every finished grid fits.",
+       "eq": "288 grids"
+      },
+      {
+       "t": "After the 1 in the top left.",
+       "eq": "72 grids"
+      },
+      {
+       "t": "After the 3 in row 2, column 3.",
+       "eq": "12 grids"
+      },
+      {
+       "t": "After the 4 in row 3, column 2.",
+       "eq": "3 grids"
+      },
+      {
+       "t": "After the 2 in the bottom right. Exactly one grid is left, so the puzzle is fair.",
+       "eq": "1 grid"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Of the 288 grids, how many have a 1 in the top left corner? (Hint: the same number of grids start with 1, 2, 3 or 4.)",
+       "a": "72",
+       "hint": "288 ÷ 4."
+      },
+      {
+       "q": "How many have the top row exactly 1, 2, 3, 4?",
+       "a": "12",
+       "hint": "Any top row made of 1, 2, 3, 4 in some order is equally common. There are 24 orders. 288 ÷ 24."
+      },
+      {
+       "q": "Look at the table. Which clue removed the most grids: the first, second, third or fourth?",
+       "a": "The first, which removed 216 grids (288 minus 72). The next ones removed 60, then 9, then 2.",
+       "hint": "Subtract each count from the one before it."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Margaret Farrar and Rózsa Péter",
+     "when": "Farrar: 1897 to 1984. Péter: 1905 to 1977",
+     "where": "Farrar in New York, United States; Péter in Budapest, Hungary",
+     "text": "Margaret Farrar edited the first book of crossword puzzles in 1924 and later became the puzzle editor of The New York Times. She set standards for how a crossword should be made, and many of her rules are still followed. Rózsa Péter was a Hungarian mathematician who did important early work on recursion, the same idea that solves the Tower of Hanoi. In 1957 she wrote a book for the general reader called 'Playing with Infinity', explaining mathematics as play.",
+     "credit": "The early history of puzzles is mostly told through men's names. Farrar and Péter are two of many women who built it."
+    },
+    {
+     "type": "people",
+     "who": "Shakuntala Devi and Maryam Mirzakhani",
+     "when": "Devi: 1929 to 2013. Mirzakhani: 1977 to 2017",
+     "where": "Devi in Bengaluru, India; Mirzakhani in Tehran, Iran, and later California",
+     "text": "Shakuntala Devi, from Bengaluru, became famous as a 'human computer' for working out huge sums in her head, and she also wrote books of puzzles and mathematics for children and families, including one called 'Puzzles to Puzzle You'. Maryam Mirzakhani, born in Tehran, studied the shapes of curved surfaces, and the paths that moving balls can take on them. In 2014 she became the first woman to win the Fields Medal, the highest prize in mathematics. She said she liked to think by drawing and doodling on big sheets of paper, and her daughter would say that her mother was painting again.",
+     "credit": "Both women worked in a world that often expected mathematics to be a man's work. Mirzakhani died at 40, in 2017, and her work goes on."
+    },
+    {
+     "type": "open",
+     "q": "Is a puzzle with many answers a worse puzzle than one with exactly one?",
+     "views": [
+      {
+       "who": "Sudoku publishers and many puzzle makers",
+       "view": "One answer is fair and satisfying. It means the solver can be certain when they are finished."
+      },
+      {
+       "who": "Kolam artists, who make beautiful patterns that have no single 'right' answer",
+       "view": "A pattern can be good in many ways. There is no one correct kolam for a set of dots."
+      },
+      {
+       "who": "Teachers who use open problems with many answers",
+       "view": "These let children find their own ways and compare, and one answer can hide other good ones."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your puzzle on a clean page for your family, with a title, the rules, and your name as maker. On the back, write the answer. Write who tested it, how many times they found a second answer, and what you changed. Then answer: after twelve sessions, what do you now do first when you are stuck?",
+     "kind": "draw"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Puzzle Book",
+  "closing": "By the end the child has a book of their own: the coin puzzle and their tries, a number-guessing log, a backwards puzzle they invented, a dot pattern and its rule, the four pets table, a sudoku in their own symbols, a magic square, a maze and a map of their home as a graph, the proof that a domino puzzle cannot be done, a table of Tower of Hanoi moves, and a finished puzzle with the answer on the back, tested by their family to have exactly one answer."
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.heat.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Does A Thermos Flask Work?",
+    "channel": "ExperiHub",
+    "mins": 4,
+    "youtube": "iv5EbIrWgh4",
+    "why": "To see the double wall, the vacuum and the shiny coat that together keep a drink hot or cold."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why Does Metal Feel Colder Than Wood? | Thermal Conductivity for Kids",
+    "channel": "ShruSays",
+    "mins": 2,
+    "youtube": "fHeU_KlsTpE",
+    "why": "To see that touch senses how fast heat leaves the skin, not the real temperature."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Insulation Works for Kids | Heat Transfer Explained with Fun Real-Life Examples!",
+    "channel": "Homestead Ec",
+    "mins": 4,
+    "youtube": "FJ6tFIAJpWE",
+    "why": "To see how air trapped in wool, feathers and foam slows the flow of heat."
+   }
+  }
+ ]
+}

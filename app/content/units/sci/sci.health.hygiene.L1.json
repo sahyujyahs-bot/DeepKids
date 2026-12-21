@@ -72,7 +72,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we wash our hands, and when.",
-   "art": "Six small pictures of hands being washed: palms together, backs of the hands, between the fingers, backs of the fingers, thumbs, and fingertips rubbing in a palm."
+   "art": "Six small pictures of hands being washed: palms together, backs of the hands, between the fingers, backs of the fingers, thumbs, and fingertips rubbing in a palm.",
+   "tier": "req"
   },
   {
    "concept": "What lives in your mouth, and why we brush",
@@ -86,7 +87,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the tiny living beings in our mouths, and why we brush our teeth. It goes with the biscuit test.",
-   "art": "A big friendly drawing of a back tooth with grooves, a few crumbs in the grooves, tiny round bacteria beside them, and a toothbrush coming in."
+   "art": "A big friendly drawing of a back tooth with grooves, a few crumbs in the grooves, tiny round bacteria beside them, and a toothbrush coming in.",
+   "tier": "req"
   },
   {
    "concept": "Why we take a bath",
@@ -100,7 +102,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we take a bath. It goes with the white cloth test.",
-   "art": "A child pouring a mug of water from a bucket over their shoulders in a bathroom, with soap on a dish nearby."
+   "art": "A child pouring a mug of water from a bucket over their shoulders in a bathroom, with soap on a dish nearby.",
+   "tier": "rec"
   },
   {
    "concept": "Clean clothes, washed and dried well",
@@ -114,7 +117,8 @@
    ],
    "perspectives": [],
    "context": "This card says how to wash and dry clothes, so they stay clean and fresh.",
-   "art": "A child hanging a small white shirt on a balcony line in the sun, with a bucket of soapy water beside them."
+   "art": "A child hanging a small white shirt on a balcony line in the sun, with a bucket of soapy water beside them.",
+   "tier": "rec"
   },
   {
    "concept": "Are the tiny beings on us friends or enemies?",
@@ -140,7 +144,8 @@
     }
    ],
    "context": "This card asks whether the tiny living beings on our bodies are friends or enemies. Scientists see it in different ways.",
-   "art": "A child's smiling face with a magnifying circle on the cheek and one on a tooth, each showing many small, friendly round beings and one or two spiky ones."
+   "art": "A child's smiling face with a magnifying circle on the cheek and one on a tooth, each showing many small, friendly round beings and one or two spiky ones.",
+   "tier": "rec"
   },
   {
    "concept": "Humans and other animals keep clean",
@@ -154,7 +159,8 @@
    ],
    "perspectives": [],
    "context": "This card says that many animals, humans among them, keep their bodies clean.",
-   "art": "Five small pictures in a row: a cat licking her paw, a crow splashing in a dish of water, a sparrow in a dust bath, an elephant spraying water, and a child brushing their teeth."
+   "art": "Five small pictures in a row: a cat licking her paw, a crow splashing in a dish of water, a sparrow in a dust bath, an elephant spraying water, and a child brushing their teeth.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -287,11 +293,19 @@
      "items": [
       {
        "f": "Just before eating lunch",
-       "b": "Wash! Your fingers will carry food to your mouth."
+       "b": "Wash! Your fingers will carry food to your mouth.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Just after using the toilet",
-       "b": "Wash! Germs from the toilet can get on your hands."
+       "b": "Wash! Germs from the toilet can get on your hands.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After playing in the park or on the balcony",
@@ -299,7 +313,11 @@
       },
       {
        "f": "After blowing your nose",
-       "b": "Wash! Germs from your nose are now on your hands."
+       "b": "Wash! Germs from your nose are now on your hands.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After sneezing into your hands",
@@ -307,47 +325,91 @@
       },
       {
        "f": "After stroking a dog or a cat",
-       "b": "Wash! Fur carries dirt and tiny beings."
+       "b": "Wash! Fur carries dirt and tiny beings.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Before helping to make chapatis or dosa batter",
-       "b": "Wash! Your hands will touch food that others eat."
+       "b": "Wash! Your hands will touch food that others eat.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After carrying out the rubbish",
-       "b": "Wash! Rubbish is full of germs."
+       "b": "Wash! Rubbish is full of germs.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After coming home from the market",
-       "b": "Wash! You touched many things that many people touched."
+       "b": "Wash! You touched many things that many people touched.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Before eating a banana",
-       "b": "Wash! Even if you peel it, your fingers touch the fruit you eat."
+       "b": "Wash! Even if you peel it, your fingers touch the fruit you eat.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Reading a book on the sofa",
-       "b": "No wash needed now. Wash before you eat later."
+       "b": "No wash needed now. Wash before you eat later.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Singing a song",
-       "b": "No wash needed. Singing does not make hands dirty."
+       "b": "No wash needed. Singing does not make hands dirty.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Looking out of the window",
-       "b": "No wash needed."
+       "b": "No wash needed.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Just after washing your hands",
-       "b": "No wash needed. They are already clean!"
+       "b": "No wash needed. They are already clean!",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Listening to a story",
-       "b": "No wash needed."
+       "b": "No wash needed.",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Waking up and stretching",
-       "b": "No wash needed yet. Brush your teeth soon!"
+       "b": "No wash needed yet. Brush your teeth soon!",
+       "img": {
+        "src": "media/cards/hygiene-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -995,7 +1057,8 @@
      },
      "think": "Tiny living beings in your mouth eat leftover crumbs. Where in your mouth would they find the most food?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Biscuit Test: what does a rinse clean, and what does a brush clean?\": biscuit, mirror, torch, steel tumbler of drinking water, your child's own toothbrush, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1106,7 +1169,8 @@
       "why": "Before a bath, dust sticks to the sweat and oil on your skin. A bath with soap washes them off, so the second row is cleaner. If your rows looked the same, your skin may have been clean already. Try again after a day of playing."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The White Cloth Test: what does a bath wash off?\": old white cotton cloth, small katori of clean water, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1214,7 +1278,8 @@
       "why": "The fuzz is plaque. The bacteria in your mouth build this sticky layer. It grows back every night, so we brush every day. If you picked toothpaste, remember that the fuzz came back even though you brushed the night before."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Morning Tongue Test: does the fuzz come back?\": your child's own toothbrush and toothpaste, sheet of paper with two rows of two boxes drawn on it, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1305,7 +1370,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Six-Part Hand Wash, with a song\": soap, tap, clean towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1396,7 +1462,8 @@
      "kid": "A grown-up trims your nails short. Then there is less space for dirt.",
      "parent": "Trim straight across, not too close to the skin."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What Hides Under Your Nails?\": sheet of white paper, toothpick, soap and an old, nail cutter. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1455,7 +1522,8 @@
      "kid": "Look out of the window. Is a bird combing her feathers with her beak? Tell a grown-up what you see.",
      "parent": "Crows and pigeons often preen on ledges. If no bird comes, that is fine: act out an animal again. If you leave a shallow dish of water on the balcony, a crow or pigeon may come to bathe over the next few days."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who Else Keeps Clean?\": window or balcony where crows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1522,7 +1590,8 @@
      ],
      "parent": "A toothbrush should never be shared, because it carries the bacteria and any blood from one mouth to another. Towels, combs and nail cutters are best kept one each. A bucket, mug and soap bar are usually shared, and are rinsed after use."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mine, Not Shared: my own clean-up kit\": things from the bathroom: a toothbrush. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1625,7 +1694,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Clean Week chart\": sheet of paper with a grid: 7 columns, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1701,7 +1771,8 @@
      "kid": "Try your idea. Did it take two minutes? Did every part of your mouth get a turn?"
     }
    ],
-   "safety": "A grown-up makes the hole in the bottle."
+   "safety": "A grown-up makes the hole in the bottle.",
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a toothbrush, a small tube of toothpaste, a steel tumbler of water, and a phone timer set for two minutes, laid out in a row."
   }
  ],
  "videos": [],

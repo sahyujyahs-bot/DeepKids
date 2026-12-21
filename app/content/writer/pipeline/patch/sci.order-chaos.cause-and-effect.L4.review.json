@@ -1,0 +1,245 @@
+{
+ "unit": "sci.order-chaos.cause-and-effect.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.6",
+   "value": "Zeenath aunty came in from across the lane. She mended furniture for half the town. She took one look at the shelf and groaned. 'That bracket has been loose since Pongal. Kamala amma asked me twice. A good bracket would not have budged for a rubber ball. Write me down.'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1.item",
+   "value": "4 metres of plain thread or thin string, not coated"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Thread the straw onto the string. Tie the string between two chairs about three metres apart, pulled tight, with a grown-up or a heavy bag on each chair so that the chairs do not slide. Slide the straw to one end."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Blow up the balloon to the small size. Pinch the neck with the peg and tape the balloon to the straw, with the neck pointing back. Take off the peg and let go. Measure how far the balloon travels. If it reaches the end of the string, write 'to the end'. Do three runs, then repeat with the medium size and the big size."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.f",
+   "value": "The night was warm enough for them to grow and make gas quickly."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.b",
+   "value": "A cause of: The idli batter rose overnight. Without it, they would have grown and made gas far more slowly."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.14.b",
+   "value": "A cause of: The idli batter rose overnight. Without it, there would not have been enough time to make enough gas."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.16.f",
+   "value": "The ground drained badly."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.16.b",
+   "value": "A cause of: The school cricket match was cancelled. With good drainage, the water would have run away."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.26.f",
+   "value": "The vessel had a blue handle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Since every force is between two things, what does each of the two feel? Isaac Newton gave the answer in 1687. If you push a wall with 50 newtons, the wall pushes you with 50 newtons, the other way. Not a little less. Exactly the same. He called the two pushes 'action' and 'reaction'. Lean on a wall and you can feel the wall pressing into your palm. Two rubber bands linked together show the rule well. Pull one end, with the other end on a door handle, and both bands stretch by the same amount. The handle pulls back as hard as you pull. This has held in every careful test of pushes, pulls and attractions so far."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.one_view",
+   "value": "Newton's third law has been tested for more than 300 years, from colliding marbles to planets, and no exception has been found for everyday pushes and pulls and for gravity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Throwing a heavy bag makes a skater roll back. A rocket does this without stopping. It burns fuel and throws the hot gas out of the back at several kilometres each second. The rocket pushes the gas backward, and the gas pushes the rocket forward. No air is needed, so a rocket works in empty space. In 1920 an American newspaper mocked the rocket builder Robert Goddard, saying a rocket could not work in space, because it would have nothing to push against. The newspaper was wrong. In 1969, as people flew to the Moon, the paper printed a correction. India's LVM3 rocket, about 640 tonnes at lift-off, sent Chandrayaan-3 towards the Moon on 14 July 2023. Ritu Karidhal Srivastava had been mission director of Chandrayaan-2, four years earlier."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Throwing a heavy bag makes a skater roll back. A rocket does this without stopping. It burns fuel and throws the hot gas out of the back at several kilometres each second. The rocket pushes the gas backward, and the gas pushes the rocket forward. No air is needed, so a rocket works in empty space. In 1920 an American newspaper criticised the rocket builder Robert Goddard, saying a rocket could not work in space, because it would have nothing to push against. The newspaper was wrong. In 1969, as people flew to the Moon, the paper printed a correction. India's LVM3 rocket, about 640 tonnes at lift-off, sent Chandrayaan-3 towards the Moon on 14 July 2023. Ritu Karidhal Srivastava had been mission director of Chandrayaan-2, four years earlier."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Loops and chains can be very long. In the 1990s India's vultures began dying in huge numbers. Within about fifteen years, more than 95 in every 100 were gone. Vibhu Prakash of the Bombay Natural History Society had been counting them and raised the alarm. Nobody knew the cause until 2004. Then a team led by Lindsay Oaks traced it to diclofenac, a painkiller given to cattle. Vultures who ate the bodies of treated cattle died of kidney failure. India banned the cattle drug in 2006. A study in 2024 argued that the chain went further. With few vultures left, dead cattle lay in the open, dogs who fed on them grew in number, and more people were bitten and caught rabies. Not every scientist accepts the last links. If they are right, a kindness to a cow reached, link by link, to a child bitten by a dog."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "Diclofenac in a cow, then a dead vulture, then uneaten carcasses, then more dogs, then more dog bites, then, as one study argues, more rabies in people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The vulture puzzle was solved by tracing a long chain backwards. Engineers do this on purpose. One method is credited to Sakichi Toyoda, who built looms in Japan about a hundred years ago. When something fails, ask 'why?' and then ask 'why?' of each answer, about five times. A water tank on a terrace overflows. Why? The pump did not switch off. Why? The float switch stuck. Why? It was coated in scale. Why? Nobody cleaned it for two years. Why? Nobody had the job of cleaning it. Mopping the terrace treats the last effect. Giving someone the job treats the first cause. After every plane or train accident, investigators work this way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The vulture puzzle was solved by tracing a long chain backwards. Engineers do this on purpose. One method is credited to Sakichi Toyoda, who built looms in Japan about a hundred years ago. When something fails, ask 'why?' and then ask 'why?' of each answer, about five times. A water tank on a terrace overflows. Why? The pump did not switch off. Why? The float switch stuck. Why? It was coated in scale. Why? Nobody cleaned it for two years. Why? Nobody had the job of cleaning it. Mopping the terrace treats the last effect. Giving someone the job treats the first cause. After plane and train accidents, investigators often work this way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Besides traceable causes and chance, there is a third thing in the world's chains: choosing. A ball lies on the floor. You can kick it or leave it. If you kick, the window may break. Your choice has become a cause. Choosing is not only human. A crow picks which twig to carry. A bacterium swims on towards sugar or tumbles and tries a new direction. A plant's root grows towards the damp side of a pot. Living beings sense and respond, and many seem to choose between things they could do. Many scientists call the simpler cases automatic responses. But your choice also has causes behind it: hunger, memories, what you were taught, what you ate this morning. So is a choice a new beginning, or one more link in the chain?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People who use the word karma mean two rather different things. One reading stays inside a single life. Each kind act makes the next kind act easier, and each lie makes the next lie easier. What you do, you become. Studies of habit agree with this much. The other reading says the universe keeps accounts across lives, so that each being's luck is earned. No test can check this, because any result can be explained by a life nobody remembers. This second reading has been used to do harm. B. R. Ambedkar wrote that it was used to tell people born into hardship that they deserved it. A child's illness has causes that can be found: a germ, a gene, an accident, chance. Nobody should tell a sick child that it is a punishment."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "A girl pushes her friend. Newton's rule says the friend's body pushed the girl's hand back at that instant. It says nothing about whether the girl will be pushed tomorrow."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "A force of 16 newtons pushes a 2 kilogram trolley and an 8 kilogram trolley, one at a time. The lighter one speeds up 4 times as much. How do the masses show that?"
+  },
+  {
+   "op": "set",
+   "path": "buy.2.plan",
+   "value": "Skip the balloon rocket. The Two Rubber Bands Test already shows the idea."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "For the balloon track, 4 metres. About Rs 10 to Rs 30. Do not use coated or sharp thread."
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.p",
+   "value": "Someone says, they deserved what happened. Which is a useful question for finding the causes?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0.p",
+   "value": "A thorn pierces a tyre, and the tyre goes flat. Sort each part."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "A raindrop runs down a window and lands on one spot. Why do we call the spot chance?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.opts.0",
+   "value": "Nobody can follow all the causes that steered the drop"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.opts.1",
+   "value": "The drop had no cause at all"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.opts.2",
+   "value": "The window was lucky"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "Two friends pull a rope in a tug of war and nobody moves. What does the physics teacher say?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "Equal and opposite. Now call it a draw and go for chai."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why is a wall a fair judge?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "It gives back exactly as much as it gets."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "What did the science teacher say about a story that grew bigger every time it was told?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "A runaway loop. It stretches the truth every time."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "How many whys does an engineer ask before lunch?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "About five. Then she asks what is for lunch."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "What do you call a microphone squeal, explained?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "A feedback loop with the volume turned up."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why did the untied balloon zoom round the room?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "Action and reaction. The air went one way, so the balloon went the other."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Still a cause. Only very well hidden."
+  },
+  {
+   "op": "set",
+   "path": "terms.22.example",
+   "value": "A single drop of water holds more than a million million million atoms."
+  },
+  {
+   "op": "set",
+   "path": "terms.20.meaning",
+   "value": "Rabies is a disease caused by a virus. A bite from an animal who carries the virus can pass the virus on, and vaccines protect against it. After a bite, wash the wound well with soap and running water."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "India's vulture story shows how a chain of causes can run far. When a cattle painkiller poisoned vultures, one study argues that dogs and rabies cases rose too. The ban in 2006 cut the first link."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Engineers ask why five times when a pump, a bridge or a lift fails, to find a cause they can mend. The method is credited to a Japanese maker of looms."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Doctors and public health workers trace the causes of an illness by asking which changes would stop it, as in a fair test. This is how the doctor John Snow traced a cholera outbreak in London in 1854 to one water pump."
+  }
+ ]
+}

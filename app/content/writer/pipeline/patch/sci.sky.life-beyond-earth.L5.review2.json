@@ -1,0 +1,45 @@
+{
+ "unit": "sci.sky.life-beyond-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "How complete is the radio search? A searcher must choose a direction, a distance, a radio channel, a time and a kind of signal. The space of all those choices together is enormous. In 2010 Jill Tarter compared everything searched till then to one glass of water from the Earth's oceans. In 2018 Jason Wright, Shubham Kanodia and Emily Lubar redid the sum with newer searches. Their answer was about one large hot tub, some 7,700 litres. All the world's oceans hold about 1,335 million million million litres. So the part searched is about 1 in 1.7 × 10 to the power 17. So the silence that puzzled Fermi comes from a search that has barely started. That is a reason for patience, and for building better tools."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Day 2, in the morning. Pour the water off cups B and C. Spread the raw chana on plate B and the roasted chana on plate C. Each lot goes on its own cloth, wetted and squeezed until damp. Plate A stays dry. Look at all three plates and write a few words for each."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.parent",
+   "value": "Raw seeds that have waited dry for a week are usually still alive. Roots may show by day 7 in a warm room, or by day 8 or 9 in a cold one."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "At 4 metres, a mask held at arm's length hides a patch about 7 times its own width. A postcard (10 cm) hides about 65 cm, a coin (2.4 cm) about 16 cm, and a pencil (0.7 cm) about 5 cm. So the postcard hides the dot as well. The coin hides the torch, but the dot 10 cm away sits at the edge of its patch and may be partly lost. The pencil should work."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.why",
+   "value": "Divide 1.3 × 10 to the power 21 by 7,700. The answer is about 1.7 × 10 to the power 17. So the part searched is about 1 in 1.7 × 10 to the power 17. That is far smaller than 1 in 1,000 or 1 in a crore."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.why",
+   "value": "If complex, animal-like life turned up on many worlds, their rare-minds idea would be weakened. A world with only microbes would fit their idea, and so would a silent galaxy."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Do not taste the seeds. Wet seeds are a choking danger for children under 5 and a snack for pets, so keep them apart. Call 112 first if a seed is swallowed and the child chokes. Sprouts are for eating only if a grown-up decides they are fresh. Throw away any plate that smells sour or looks furry."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "The search so far equals a hot tub of about 7,700 litres taken from the oceans. The oceans hold about 1.3 × 10 to the power 21 litres. Which is closest to the part searched?"
+  }
+ ]
+}

@@ -71,7 +71,8 @@
      "explanation": "Listed ways of knowing: perception, inference, comparison and trusted word."
     }
    ],
-   "art": "Four simple pictures in a circle: an eye (notice), a question mark (ask), a hand holding a cup (try), and a mouth speaking (tell)."
+   "art": "Four simple pictures in a circle: an eye (notice), a question mark (ask), a hand holding a cup (try), and a mouth speaking (tell).",
+   "tier": "req"
   },
   {
    "concept": "Anyone curious can be a scientist",
@@ -94,7 +95,8 @@
      "explanation": "Adds tools, training and sharing of results so others can check. Many 'citizen scientists' now help with real research."
     }
    ],
-   "art": "A girl on a pebbly beach brushing sand from a long fossil skeleton, with cliffs behind her and a small dog at her side."
+   "art": "A girl on a pebbly beach brushing sand from a long fossil skeleton, with cliffs behind her and a small dog at her side.",
+   "tier": "req"
   },
   {
    "concept": "Why soap turns haldi red",
@@ -117,7 +119,8 @@
      "explanation": "Explain that the yellow colouring in turmeric, curcumin, changes colour in alkali. This is why turmeric is an indicator, and why lemon juice, an acid, turns it back."
     }
    ],
-   "art": "Three squares of yellow haldi paper: one with a red spot labelled 'soap', one still yellow labelled 'lemon', and one where a red spot is turning back to yellow."
+   "art": "Three squares of yellow haldi paper: one with a red spot labelled 'soap', one still yellow labelled 'lemon', and one where a red spot is turning back to yellow.",
+   "tier": "rec"
   },
   {
    "concept": "Discoveries come from everywhere",
@@ -140,7 +143,8 @@
      "explanation": "Show that Indian, Chinese, Arab, African and American peoples made many key discoveries, such as zero, paper and the compass."
     }
    ],
-   "art": "A round world with small pictures on it: a woman with old books in China, a man on a ship near India, an old astronomer in India looking at stars, and a girl on a beach in England."
+   "art": "A round world with small pictures on it: a woman with old books in China, a man on a ship near India, an old astronomer in India looking at stars, and a girl on a beach in England.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -275,11 +279,19 @@
      "items": [
       {
        "f": "The Earth is round, like a ball.",
-       "b": "True. People in ancient Greece and India worked this out long ago. Today, photos from space show it."
+       "b": "True. People in ancient Greece and India worked this out long ago. Today, photos from space show it.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun goes round the Earth.",
-       "b": "False. The Earth goes round the Sun. Aryabhata in India also wrote that the Earth spins."
+       "b": "False. The Earth goes round the Sun. Aryabhata in India also wrote that the Earth spins.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun is a star.",
@@ -299,7 +311,11 @@
       },
       {
        "f": "Clouds are made of water.",
-       "b": "True. Clouds are made of tiny drops of water, or tiny bits of ice."
+       "b": "True. Clouds are made of tiny drops of water, or tiny bits of ice.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air weighs nothing at all.",
@@ -323,7 +339,11 @@
       },
       {
        "f": "The Earth spins round once every day.",
-       "b": "True. One spin makes one day and one night."
+       "b": "True. One spin makes one day and one night.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Himalayas are still growing taller.",
@@ -339,7 +359,11 @@
       },
       {
        "f": "Soap turns yellow haldi red.",
-       "b": "True. You can test this one yourself."
+       "b": "True. You can test this one yourself.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -660,7 +684,8 @@
       "why": "Each liquid had its own box, and only the liquid changed. So the red came from the soap, not from the paper or the water."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Haldi Test: which kitchen liquids turn haldi red?\": haldi, sheet of white paper, small steel katoris or cups: 6, lemon, salt and sugar, bar of washing soap or bathing soap, cooking soda. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -756,7 +781,8 @@
      },
      "parent": "The soap has to use up the lemon first, so the spot may need a good rub. Use only a few drops of lemon in step 2, so the spot is not soaked in lemon."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Back to Yellow: can the red spot change back?\": haldi paper from the haldi test, soap water, cotton buds, bar of washing soap or bathing soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -836,7 +862,8 @@
      "say": "Pick one thing you noticed. We can draw it or take a photo. I'll write your question under it.",
      "kid": "Pick one thing. Tell me your question."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"I Notice, I Wonder: at the window\": window or a balcony, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -927,7 +954,8 @@
       "why": "The soap dried and became hard to see, but it was still there. Where the haldi touched soap, it turned red."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Secret Red Message\": sheet of white paper, soap water, cotton bud or a thin paintbrush, haldi mixed with water, wide brush. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1014,7 +1042,8 @@
       "why": "A clue is only a start. She made the medicine without much heat and tested it, and the test showed her guess was right."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be Tu Youyou: the clue in the old book\": 4 small papers, old book or notebook, green leaf, cup of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1096,7 +1125,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Wonder Book: three days\": 3 sheets of paper, crayons or colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1169,7 +1199,8 @@
      "say": "Let's test the spare paper first, so your real card stays a secret.",
      "kid": "Watch the spare paper. Does the message show up?"
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a white sheet of card with a hidden painting, a cotton bud dipped in soap water, a brush with haldi water, and crayons beside them."
   }
  ],
  "videos": [

@@ -43,7 +43,8 @@
     }
    ],
    "art": "Two ponds side by side: one with a few floating leaves and lively fish, one with a heap of waste and fish gasping at the surface.",
-   "context": "This card says what turns an ordinary substance into a pollutant."
+   "context": "This card says what turns an ordinary substance into a pollutant.",
+   "tier": "req"
   },
   {
    "concept": "The most harmful air pollution is made of particles too small to see",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "The size classes PM10 and PM2.5 are measuring standards used around the world. The debate is about how much is safe, which has its own card.",
    "art": "A greatly enlarged cross-section of a human hair, with a small PM10 dot and a much smaller PM2.5 dot drawn to scale beside it.",
-   "context": "This card explains what PM10 and PM2.5 are, the two numbers most often given for dirty air."
+   "context": "This card explains what PM10 and PM2.5 are, the two numbers most often given for dirty air.",
+   "tier": "req"
   },
   {
    "concept": "How pollutants in the air get into the body when we breathe",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "How particles travel into the lungs and blood has been measured directly. Scientists are still finding out what the smallest ones do once inside, which is listed under open questions.",
    "art": "A simple side view of a child's nose, windpipe and lungs, with large dots stopped in the nose, medium dots stuck in the windpipe and the smallest dots reaching a bunch of tiny air sacs.",
-   "context": "This card follows a breath of polluted air into the body and shows where each size of particle stops."
+   "context": "This card follows a breath of polluted air into the body and shows where each size of particle stops.",
+   "tier": "opt"
   },
   {
    "concept": "Burning fuel also makes gases we cannot see, and some of them turn rain sour",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A factory chimney and a row of vehicles sending faint wavy lines into a cloud, with drops falling from the cloud onto a white marble dome.",
-   "context": "This card covers the invisible gases from burning fuels and how they harm lungs, buildings and lakes."
+   "context": "This card covers the invisible gases from burning fuels and how they harm lungs, buildings and lakes.",
+   "tier": "req"
   },
   {
    "concept": "Burning tyres, plastic, polythene and garbage sends poisons into the air everyone breathes",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A small roadside heap of mixed waste with a tyre giving off black smoke that drifts towards open windows, drawn with a clear cross over the fire.",
-   "context": "This card explains why open burning of tyres, plastic and garbage is harmful, and where the real fix lies."
+   "context": "This card explains why open burning of tyres, plastic and garbage is harmful, and where the real fix lies.",
+   "tier": "rec"
   },
   {
    "concept": "The Air Quality Index turns many measurements into one number and one colour",
@@ -142,7 +147,8 @@
     }
    ],
    "art": "A strip of six coloured bands labelled Good, Satisfactory, Moderate, Poor, Very Poor and Severe with their number ranges, and a child checking a phone before going out to play.",
-   "context": "This card explains the AQI number given on the news and what to do when it is high."
+   "context": "This card explains the AQI number given on the news and what to do when it is high.",
+   "tier": "req"
   },
   {
    "concept": "The same smoke gives clean air on one day and choking air on another, because air can be trapped under a lid",
@@ -157,7 +163,8 @@
    "perspectives": [],
    "one_view": "Inversions are measured daily with weather balloons and are not disputed. How much each source adds under the lid is debated, and is given in the challenging views.",
    "art": "A side view of a city in a wide plain, with a band of cold air near the ground full of grey haze, a clear band of hotter air above it, and chimney smoke flattening out where the two meet.",
-   "context": "This card explains why air pollution is far worse in some seasons and places than others."
+   "context": "This card explains why air pollution is far worse in some seasons and places than others.",
+   "tier": "opt"
   },
   {
    "concept": "Sewage in a river uses up the oxygen that fish breathe",
@@ -180,7 +187,8 @@
     }
    ],
    "art": "A river in three stretches: clear with fish above a town, dark below a drain pipe with fish at the surface, and clearing again further downstream with small bubbles of air mixing in.",
-   "context": "This card explains how sewage harms a river, through the oxygen dissolved in the water."
+   "context": "This card explains how sewage harms a river, through the oxygen dissolved in the water.",
+   "tier": "req"
   },
   {
    "concept": "Fertiliser and detergent in water feed algae, and too many algae leave a lake short of oxygen",
@@ -195,7 +203,8 @@
    "perspectives": [],
    "one_view": "The chain from extra plant food to low oxygen has been measured in lakes around the world, and scientists agree on it.",
    "art": "A cut-away lake with a thick green layer on top, dim water below, dead water plants on the bottom and a fish at the surface.",
-   "context": "This card shows how plant food from fields and detergents can leave a lake without enough oxygen."
+   "context": "This card shows how plant food from fields and detergents can leave a lake without enough oxygen.",
+   "tier": "req"
   },
   {
    "concept": "Factory chemicals can make water harmful while it still looks clear",
@@ -218,7 +227,8 @@
     }
    ],
    "art": "Two identical glasses of clear water with a laboratory report beside each, one marked safe and one marked with high salt and chromium, and a child with a finger raised to say 'do not taste'.",
-   "context": "This card covers pollution of water by factories, and why clear water is not proof of clean water."
+   "context": "This card covers pollution of water by factories, and why clear water is not proof of clean water.",
+   "tier": "rec"
   },
   {
    "concept": "Garbage left on land can turn living soil barren",
@@ -233,7 +243,8 @@
    "perspectives": [],
    "one_view": "That dumped mixed waste damages soil and groundwater is well measured. What microplastics do to soil life is still being studied, and is listed under open questions.",
    "art": "A cut-away of a field edge: on one side dark crumbly soil with roots and an earthworm, on the other a garbage heap with plastic layers and a dark liquid seeping down into pale, empty soil.",
-   "context": "This card explains how garbage dumped on land pollutes soil and can make it barren."
+   "context": "This card explains how garbage dumped on land pollutes soil and can make it barren.",
+   "tier": "rec"
   },
   {
    "concept": "Chemicals sprayed to protect crops can harm soil, water and the people who live nearby",
@@ -260,7 +271,8 @@
     }
    ],
    "art": "A helicopter spraying a fine mist over hillside cashew trees, with the mist drifting past the trees towards a house, a well and a stream below.",
-   "context": "This card covers pollution of soil by farm chemicals, with a real case from Kerala."
+   "context": "This card covers pollution of soil by farm chemicals, with a real case from Kerala.",
+   "tier": "opt"
   },
   {
    "concept": "Noise is unwanted sound, measured in decibels",
@@ -283,7 +295,8 @@
     }
    ],
    "art": "A vertical decibel ladder with small pictures beside the steps: a whisper at 30, two people talking at 60, a busy road at 80 and a horn at 100.",
-   "context": "This card explains what noise pollution is, how loudness is measured and what causes it."
+   "context": "This card explains what noise pollution is, how loudness is measured and what causes it.",
+   "tier": "req"
   },
   {
    "concept": "Noise can be reduced in three places: at the source, on the way and at the ear",
@@ -306,7 +319,8 @@
     }
    ],
    "art": "A drawing in three parts joined by a sound wave: a car horn with a hand held back from it, a wall and a curtain weakening the wave, and a worker wearing ear muffs.",
-   "context": "This card gives the ways to reduce noise, sorted by where on the sound's path they act."
+   "context": "This card gives the ways to reduce noise, sorted by where on the sound's path they act.",
+   "tier": "rec"
   },
   {
    "concept": "Other beings live by sound and darkness, and our noise and light reach them too",
@@ -329,7 +343,8 @@
     }
    ],
    "art": "A beach at night with tiny turtle hatchlings, some heading to the moonlit sea and some turning towards a row of street lights, with two volunteers holding a shaded torch.",
-   "context": "This card looks at noise and light pollution from the side of birds, whales and turtles."
+   "context": "This card looks at noise and light pollution from the side of birds, whales and turtles.",
+   "tier": "opt"
   },
   {
    "concept": "The same technology can help and harm the place around it",
@@ -356,7 +371,8 @@
     }
    ],
    "art": "A balance scale with a motorbike in the middle and, on its two pans, a nurse reaching a village on one side and exhaust and noise on the other.",
-   "context": "This card shows that science and technology have both good and bad effects on the local environment."
+   "context": "This card shows that science and technology have both good and bad effects on the local environment.",
+   "tier": "req"
   },
   {
    "concept": "Pollution has been reversed when the science was heard and the rules changed",
@@ -379,7 +395,8 @@
     }
    ],
    "art": "A globe seen from below the South Pole with a pale thin patch in a blue layer, drawn three times in a row with the patch shrinking.",
-   "context": "This card gives three real cases where pollution was reduced after scientists, courts and governments acted."
+   "context": "This card gives three real cases where pollution was reduced after scientists, courts and governments acted.",
+   "tier": "opt"
   },
   {
    "concept": "Bhopal, 1984: a factory leak, and the laws that followed",
@@ -394,7 +411,8 @@
    "perspectives": [],
    "one_view": "The main facts of the leak are a matter of record. People still disagree about how the blame should be shared and about the counts of those harmed, so this card gives no exact count.",
    "art": "A calm night scene of a group of women holding candles and a banner outside a closed factory gate, with no smoke or injury shown.",
-   "context": "This card tells calmly what happened at Bhopal in 1984 and how India's law changed afterwards."
+   "context": "This card tells calmly what happened at Bhopal in 1984 and how India's law changed afterwards.",
+   "tier": "opt"
   },
   {
    "concept": "Polluter pays: the cost of cleaning belongs to the one who made the mess",
@@ -421,7 +439,8 @@
     }
    ],
    "art": "A price tag on a bolt of dyed cloth, with a dotted line running from the tag to a farmer by a dry field and a fish in a coloured stream, each holding a small part of the bill.",
-   "context": "This card explains the 'polluter pays' idea and asks who really bears the cost of pollution."
+   "context": "This card explains the 'polluter pays' idea and asks who really bears the cost of pollution.",
+   "tier": "rec"
   },
   {
    "concept": "People have cleaned rivers, streams and beaches, and the work is not finished",
@@ -436,7 +455,8 @@
    "perspectives": [],
    "one_view": "These are records of what people did. The question of what works best, picking up or stopping the source, is answered by the examples: both are needed, and the source matters more.",
    "art": "A line of volunteers of all ages along a stream bank passing baskets of waste hand to hand, with a kingfisher on a branch above cleaner water.",
-   "context": "This card credits people and communities in India who have cleaned up polluted waters."
+   "context": "This card credits people and communities in India who have cleaned up polluted waters.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a safe amount of pollution? Scientists and governments give different answers",
@@ -463,7 +483,8 @@
     }
    ],
    "art": "Two measuring jars of grey haze side by side, one filled to a line marked 5 and labelled 'health advice', one filled to a line marked 40 and labelled 'legal limit', with a question mark between.",
-   "context": "This card shows that pollution limits are debated, and why health advice and legal limits differ."
+   "context": "This card shows that pollution limits are debated, and why health advice and legal limits differ.",
+   "tier": "opt"
   },
   {
    "concept": "Long before people, living beings changed the whole planet's air. Was that pollution?",
@@ -490,7 +511,8 @@
     }
    ],
    "art": "An ancient shallow sea under an orange sky with mats of green microbes giving off tiny bubbles, and a cliff behind showing red and grey striped rock.",
-   "context": "This card asks if the word 'pollution' fits only what humans do, using the time when microbes filled the air with oxygen."
+   "context": "This card asks if the word 'pollution' fits only what humans do, using the time when microbes filled the air with oxygen.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1010,7 +1032,7 @@
    "term": "Noise",
    "meaning": "Unwanted sound, or sound so loud or long that it harms or disturbs living beings.",
    "example": "A loudspeaker playing all night is noise to the sleeping neighbours.",
-   "art": "A loudspeaker with wavy lines reaching a window where someone covers their ears."
+   "art": "A loudspeaker on a pole with wavy sound lines reaching a closed window, with a crescent moon above. Label: noise at night."
   },
   {
    "term": "Decibel",
@@ -1028,7 +1050,7 @@
    "term": "Technology",
    "meaning": "Any tool, machine or method that people make to solve a problem.",
    "example": "A tubelight, a scooter, a borewell pump and a plastic bag are all technology.",
-   "art": "A table of everyday tools: pump, scooter, tubelight, bag."
+   "art": "A table with four everyday tools laid out: a borewell pump, a scooter, a tubelight and a plastic bag. Label: technology."
   },
   {
    "term": "Phase out",
@@ -1046,7 +1068,7 @@
    "term": "Polluter pays",
    "meaning": "The rule that whoever makes the pollution must pay to prevent it, clean it up and make good the harm.",
    "example": "A factory that lets dye into a stream pays for the clean-up and for the villagers' water.",
-   "art": "A factory owner handing money to a village group beside a stream."
+   "art": "A factory with a pipe pouring coloured dye into a stream, and beside it a heap of coins and a clean pot at a village tap. Label: polluter pays."
   },
   {
    "term": "Precautionary principle",
@@ -1265,7 +1287,8 @@
      "parent": "Each cover is a separate group, so the chart has bars with gaps and not a line. In each round, the covers act on the sound on its way to the ear. That is the second of three ways to cut noise. The first is at the source, by making less sound, and the third is at the ear, by protecting the listener. The test cannot tell us how a cover works on louder or deeper sounds, or why the soft ones soak up more. Ask your child what they would test next.",
      "think": "If you made the phone quieter instead of covering it, which of the three ways to cut noise would that be?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Muffle Test: how far does a quiet sound travel when we cover it?\": phone that can play a steady, steel dabba or steel bowl, cardboard box big enough, folded towel, pillow, clear straight line of at least 6 metres on the floor, masking tape or a chalk mark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1401,7 +1424,8 @@
       "why": "A card that stays clean proves the specks on the other cards came from the air and not from the tape itself. It is a comparison. Keeping the tape sticky is not the reason. Try asking: what would we think if D was dusty too?"
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dust on sticky tape: what is floating in the air at home?\": squares of plain dark paper or card, clear sticky tape, ruler and a pencil, zip bag or a clean closed box, torch or a phone light, magnifying glass, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1485,7 +1509,8 @@
      "parent": "Say that stopping noise at the source works best, because the noise is never made. Sometimes the source is a being with a right to be heard, such as a baby crying or a bird calling. Then the fix is on the way or at the ear.",
      "think": "If a sound is loud but kind, such as a festival drum, is it noise? Who decides?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A sound map of home: what do you hear, and who is it for?\": sheet of paper, coloured pencils or a pencil, phone or clock with a timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1567,7 +1592,8 @@
      "parent": "This links to 'polluter pays': whoever makes the pollution should bear the cost. Many cities have rules about thin plastic bags. Be honest that people disagree about the best change, because a cloth bag also takes resources to make.",
      "think": "Can a technology be good and bad at the same time, and still be worth keeping?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A plastic bag on trial: who gains, who loses, what can change?\": clean plastic carry bag, small paper slips, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1652,7 +1678,8 @@
       "why": "A number of 320 lies in the Very Poor band, so the air is likely to harm lungs. Running outside makes you breathe more of it. Opening all windows lets more in. Staying indoors is the safest plan."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the air: what would you do today?\": phone with internet, paper and coloured pencils, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1750,7 +1777,8 @@
       "why": "Nose hairs and mucus catch big pieces. The smallest particles slip through, as the finest powder slipped through the cloth. Big pieces and rice grains stay in the sieve or the nose. That is why PM2.5 is worrying."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"What stops what? Sieving rice, sooji, atta and cornflour\": steel tea strainer or a small sieve, piece of thin cotton cloth about 30 centimetres square, large tray or a thali with a rim, teaspoon each of rice grains, bowl, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1932,7 +1960,8 @@
      "parent": "The salt amount, the place and the one who is there to take it in decide whether it harms. A pinch is nothing to us, yet a stronger mix can stop a seed. Real garbage heaps and factories send out many things, not only salt, and real fields have soil life that the tissue does not. The test cannot tell us how much salt any real soil can take. If a dish has fewer than 3 sprouts by day 7, leave it 2 more days and say that you did. Do not claim a certain count before you see it. Do not eat the seeds.",
      "think": "If the salt water had been in a field and not in a dish, who would be there to take it in? Who else lives in the soil?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clear water that harms: a salt model of polluted soil and water\": whole green moong seeds, flat steel plates or shallow dishes, sheets of kitchen tissue or small pieces of clean cloth, small cups or katoris, table salt, teaspoon, plates or bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2044,7 +2073,8 @@
     "Study in a different room that has a thick wall or two doors between you and the sound.",
     "Agree with the family on a quiet hour, so the sound is made less at the right time, which is a fix at the source."
    ],
-   "your_turn": "Invent your own way to make a corner quieter with things at home. Test it with the quiet phone sound and write how many notches it adds. Is it a fix at the source, on the way or at the ear? Who else could use your design?"
+   "your_turn": "Invent your own way to make a corner quieter with things at home. Test it with the quiet phone sound and write how many notches it adds. Is it a fix at the source, on the way or at the ear? Who else could use your design?",
+   "art": "A tidy flat-lay on a plain table of everything for \"A quieter study corner: cut the noise at the source, on the way and at the ear\": phone that plays a steady, chair or cushion, thick curtain, books or a bookshelf, rug, masking tape and a pencil, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [

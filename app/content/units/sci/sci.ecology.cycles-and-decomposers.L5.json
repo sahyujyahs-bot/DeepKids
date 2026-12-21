@@ -80,7 +80,7 @@
    "term": "Fossil fuel",
    "meaning": "Coal, oil or natural gas. These formed from living beings who were buried under mud and rock for millions of years. Burning a fossil fuel puts that old carbon into the air.",
    "example": "The petrol in an auto and the coal burnt at a power station are fossil fuels.",
-   "art": "A yellow-and-black auto at a petrol pump, with a faint picture of ancient swamp plants inside the fuel hose."
+   "art": "A yellow-and-black auto at a petrol pump, with a faint picture of ancient swamp plants and ferns seen through the fuel hose. A lump of coal beside the pump. Label: fossil fuel."
   },
   {
    "term": "Protein",
@@ -155,7 +155,8 @@
     "In the project Bottle World, nothing goes into a sealed jar except light. The plant inside goes on living, because the atoms in the jar go round."
    ],
    "perspectives": [],
-   "art": "The Earth seen from space with a few arrows curving round inside the thin blue layer of air, and one arrow of sunlight arriving from outside."
+   "art": "The Earth seen from space with a few arrows curving round inside the thin blue layer of air, and one arrow of sunlight arriving from outside.",
+   "tier": "req"
   },
   {
    "concept": "The fast carbon cycle: from the air to a leaf, to an eater, and back to the air",
@@ -168,7 +169,8 @@
     "When a person becomes thinner, most of the lost fat leaves the body as carbon dioxide in the breath."
    ],
    "perspectives": [],
-   "art": "A ring drawn on a notebook page: air to a paddy leaf, paddy grain to a plate of idli, a child eating, and the child's breath going back to the air."
+   "art": "A ring drawn on a notebook page: air to a paddy leaf, paddy grain to a plate of idli, a child eating, and the child's breath going back to the air.",
+   "tier": "req"
   },
   {
    "concept": "Stores and flows: where carbon stays, and for how long",
@@ -181,7 +183,8 @@
     "The soil of a forest floor is dark because of the carbon stored in it."
    ],
    "perspectives": [],
-   "art": "Five labelled jars of very different sizes in a row: a small one for air, a smaller one for plants, a medium one for soil, a large one for the sea and a huge drum for rock."
+   "art": "Five labelled jars of very different sizes in a row: a small one for air, a smaller one for plants, a medium one for soil, a large one for the sea and a huge drum for rock.",
+   "tier": "req"
   },
   {
    "concept": "The slow carbon cycle: shells, limestone, coal and volcanoes",
@@ -194,7 +197,8 @@
     "In the experiment Sour Air, carbon dioxide went into water in a few minutes. The sea takes it in the same way."
    ],
    "perspectives": [],
-   "art": "A cut-away picture of the sea floor with shells piling up at the bottom, layers of pale limestone below them, and a volcano on land letting out gas."
+   "art": "A cut-away picture of the sea floor with shells piling up at the bottom, layers of pale limestone below them, and a volcano on land letting out gas.",
+   "tier": "req"
   },
   {
    "concept": "What burning coal, oil and gas does to the carbon cycle",
@@ -207,7 +211,8 @@
     "The sea has taken up so much carbon dioxide that sea water is now slightly less alkaline than it was 200 years ago."
    ],
    "perspectives": [],
-   "art": "A rising zigzag line on a graph, with a small observatory hut on a bare volcanic mountain drawn beside it."
+   "art": "A rising zigzag line on a graph, with a small observatory hut on a bare volcanic mountain drawn beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Nitrogen: plenty in the air, but out of reach",
@@ -221,7 +226,8 @@
     "The air around Earth is a mix of gases. About 78 in every 100 particles are nitrogen, about 21 are oxygen, and only a tiny share is carbon dioxide."
    ],
    "perspectives": [],
-   "art": "A pale yellow paddy plant in the middle of a picture crowded with tiny pairs of dots, none of them entering the plant."
+   "art": "A pale yellow paddy plant in the middle of a picture crowded with tiny pairs of dots, none of them entering the plant.",
+   "tier": "req"
   },
   {
    "concept": "The nitrogen fixers: who can open the pair",
@@ -234,7 +240,8 @@
     "In 2024 scientists reported a sea alga with a nitrogen-fixing part inside each cell. The part was once a free bacterium."
    ],
    "perspectives": [],
-   "art": "A black gram root with round nodules, one cut in half and pink inside, and a magnified circle showing rod-shaped bacteria packed within."
+   "art": "A black gram root with round nodules, one cut in half and pink inside, and a magnified circle showing rod-shaped bacteria packed within.",
+   "tier": "rec"
   },
   {
    "concept": "Legumes and bacteria signal to each other and choose",
@@ -256,7 +263,8 @@
      "explanation": "No choosing is needed to explain this. A nodule that makes less nitrogen sets off chemical changes that lower the oxygen reaching it."
     }
    ],
-   "art": "A magnified root hair curling round a cluster of small rod-shaped bacteria, with tiny dots drifting both ways between the root and the bacteria."
+   "art": "A magnified root hair curling round a cluster of small rod-shaped bacteria, with tiny dots drifting both ways between the root and the bacteria.",
+   "tier": "opt"
   },
   {
    "concept": "The nitrogen cycle, step by step",
@@ -269,7 +277,8 @@
     "Rain washes nitrate out of bare soil, because nitrate dissolves in water and does not stick to soil grains."
    ],
    "perspectives": [],
-   "art": "A ring of five labelled arrows around a field: air to nodule, soil to root, plant to cow, dung to soil, and wet mud back to air."
+   "art": "A ring of five labelled arrows around a field: air to nodule, soil to root, plant to cow, dung to soil, and wet mud back to air.",
+   "tier": "rec"
   },
   {
    "concept": "Compost: giving decomposers a balanced meal",
@@ -282,7 +291,8 @@
     "The inside of a large compost heap can reach 55 to 65 degrees Celsius, too hot to keep your hand in."
    ],
    "perspectives": [],
-   "art": "A cut-away terracotta compost pot showing layers of dry leaves and vegetable peels, with air holes in the sides and dark compost at the bottom."
+   "art": "A cut-away terracotta compost pot showing layers of dry leaves and vegetable peels, with air holes in the sides and dark compost at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "How people have changed the nitrogen cycle",
@@ -295,7 +305,8 @@
     "In the challenge Keep It in the Field, you test ways to stop rain from carrying fertiliser off a slope of soil."
    ],
    "perspectives": [],
-   "art": "A split picture: on one side a tall crop of paddy beside an empty fertiliser bag, on the other a pond turned bright green with a dead fish at the edge."
+   "art": "A split picture: on one side a tall crop of paddy beside an empty fertiliser bag, on the other a pond turned bright green with a dead fish at the edge.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is part of both cycles",
@@ -308,7 +319,8 @@
     "The carbon you breathe out today can be in a leaf of a street tree by next week."
    ],
    "perspectives": [],
-   "art": "A child's outline filled with small dots, some dots arriving from a plate of food and others leaving in breath, with the outline staying the same."
+   "art": "A child's outline filled with small dots, some dots arriving from a plate of food and others leaving in breath, with the outline staying the same.",
+   "tier": "opt"
   },
   {
    "concept": "Do living beings keep the cycles steady?",
@@ -334,7 +346,8 @@
      "explanation": "Some feedbacks steady the Earth and some make changes bigger. Each one has to be measured. Life has both steadied the planet and upset it."
     }
    ],
-   "art": "The Earth drawn as a round garden seen from above, with two scientists standing on either side of it, one pointing to the whole and one to a single small plant."
+   "art": "The Earth drawn as a round garden seen from above, with two scientists standing on either side of it, one pointing to the whole and one to a single small plant.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -678,11 +691,19 @@
       },
       {
        "f": "Torn newspaper",
-       "b": "Brown. Paper is made from wood, so it is nearly all carbon-rich fibre."
+       "b": "Brown. Paper is made from wood, so it is nearly all carbon-rich fibre.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cardboard egg tray, torn up",
-       "b": "Brown. Cardboard is thick paper. Tear it small so that decomposers can reach it."
+       "b": "Brown. Cardboard is thick paper. Tear it small so that decomposers can reach it.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut fibre from the husk",
@@ -690,11 +711,19 @@
       },
       {
        "f": "Sawdust from a carpenter",
-       "b": "Brown. Wood has a great deal of carbon and very little nitrogen."
+       "b": "Brown. Wood has a great deal of carbon and very little nitrogen.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry paddy straw",
-       "b": "Brown. The grain took most of the plant's nitrogen. The dry straw is mostly carbon."
+       "b": "Brown. The grain took most of the plant's nitrogen. The dry straw is mostly carbon.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vegetable peels",
@@ -710,7 +739,11 @@
       },
       {
        "f": "Flowers from an old garland",
-       "b": "Green. Fresh petals are soft and wet. Take out the thread first."
+       "b": "Green. Fresh petals are soft and wet. Take out the thread first.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fresh grass cuttings",
@@ -718,11 +751,19 @@
       },
       {
        "f": "Used coffee powder from the filter",
-       "b": "Green. The colour is brown, but used coffee powder is wet and rich in nitrogen."
+       "b": "Green. The colour is brown, but used coffee powder is wet and rich in nitrogen.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic milk packet",
-       "b": "Keep out. Very few decomposers have enzymes for plastic. It stays for hundreds of years."
+       "b": "Keep out. Very few decomposers have enzymes for plastic. It stays for hundreds of years.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A broken glass bangle",
@@ -730,7 +771,11 @@
       },
       {
        "f": "Leftover oily curry",
-       "b": "Keep out of a small home bin. Oil coats the pieces and keeps air out, and the smell brings rats."
+       "b": "Keep out of a small home bin. Oil coats the pieces and keeps air out, and the smell brings rats.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish bones and meat scraps",
@@ -738,7 +783,11 @@
       },
       {
        "f": "A used battery",
-       "b": "Keep out. A battery holds metals that poison soil life. Give it to a battery collection point."
+       "b": "Keep out. A battery holds metals that poison soil life. Give it to a battery collection point.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dog or cat droppings",
@@ -1045,7 +1094,8 @@
      "parent": "One good idea is a fourth bottle of browns with two spoons of used tea leaves or coffee powder stirred in. That adds nitrogen and hardly any bulk. If it sinks faster than plain browns, nitrogen was part of the answer.",
      "context": "This is the last step of Browns, Greens or Both. Here you plan a test of your own and empty the bottles safely into soil."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Browns, Greens or Both: which bottle rots best?\": clear plastic bottles of 1 litre, browns: dry leaves, greens: vegetable and fruit peels and used tea leaves, soil from a plant pot or from under a tree, pieces of old cotton cloth and rubber bands, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1186,7 +1236,8 @@
      },
      "context": "This is the last step of Sour Air. Here you link what happened in the glass to what happens when the sea takes up carbon dioxide."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sour Air: does carbon dioxide change water?\": leaves of purple cabbage, hot drinking water, clear glasses of the same size, drinking straw, small bottle of plain soda water, piece of lemon and a sheet of white paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1267,7 +1318,8 @@
      "parent": "Keep both heaps. They are the browns and the greens for the experiment Browns, Greens or Both.",
      "context": "This is the last step of Two Heaps. Here you say what you wonder, and guess which heap decomposers would finish first."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Heaps: sort one day's waste\": one day's vegetable and fruit peels, dry things that were once alive: fallen leaves, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1342,7 +1394,8 @@
      },
      "context": "This is the last step of Protein Hunt. Here you ask why the seeds of the bean family hold so much protein and nitrogen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Protein Hunt: find the nitrogen in your kitchen\": food packets with a nutrition label, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1406,7 +1459,8 @@
      ],
      "context": "This is the last step of Draw the Loop. Here you add the carbon from cooking gas and see that its arrow goes one way only."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Loop: one carbon atom from the air to your idli and back\": large sheet of paper, pencil and two colour pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1486,7 +1540,8 @@
      },
      "context": "This is the last step of The Nitrogen Relay. Here you take one station away at a time and see where the nitrogen atom gets stuck."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Nitrogen Relay: pass one atom all the way round\": small ball, slips of paper, paper cups or steel tumblers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1564,7 +1619,8 @@
      },
      "context": "This is the last step of Read the Keeling Curve. Here you carry the line forward, and learn why the real line dips every summer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the Keeling Curve: 65 years of air on one page\": sheet of graph paper, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1636,7 +1692,8 @@
      "parent": "A nodule that is white, green or brown inside is not fixing nitrogen now. It may be too young or too old.",
      "context": "This is the last step of Root Dig. Here you split a nodule to see its colour and draw the two sets of roots."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Root Dig: look for nodules (if you have a garden, a park or a farm nearby)\": plant of the bean family that you are allowed, tuft of grass or another weed, trowel or an old spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1762,7 +1819,8 @@
      "parent": "A sealed jar is a small model of the Earth. Matter stays in and goes round, and energy passes through. Newspapers have reported a man in England, David Latimer, whose sealed bottle garden has not been watered since 1972.",
      "context": "This is the last step of Bottle World. Here you draw how water and carbon go round inside the sealed jar, and what crosses the glass."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bottle World: a sealed jar for four weeks\": clear glass jar with a tight lid, small pebbles, soil from a plant pot or a garden, small plant with roots: a rooted money plant cutting, dry leaves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1855,7 +1913,8 @@
      },
      "context": "This is the last step of Rescue the Smelly Bottle. Here you score the smell again after 5 days and decide which change helped most."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rescue the Smelly Bottle\": bottle of greens from the experiment, dry leaves, stick or an old spoon, cloth and a rubber band, nail. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1959,7 +2018,8 @@
      },
      "context": "This is the last step of Keep It in the Field. Here you choose your next change and link your design to what real farmers do."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep It in the Field: stop the rain from washing fertiliser away\": 2 steel plates with a rim, 4 steel tumblers of soil, food colour or ink, paper cup with 5 small holes in the base, 2 clear glasses, dry leaves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

@@ -1,0 +1,155 @@
+{
+ "unit": "sci.sky.sun-moon-stars.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "In 1582 CE the calendar used in much of Europe had slipped 10 days against the seasons. That October, in the countries that changed, the day after the 4th was called the 15th."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "The crescent that starts Eid sets soon after the Sun, often within an hour, which is why people must look quickly and carefully."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Now put the Moon and the Sun on one line. Twelve Moon months of 29 and a half days make 354 days. The year of the seasons is 365 days. So a calendar that follows the Moon finishes its 12 months about 11 days too soon. Next year the gap is 22 days. In the third year it is 33 days, which is more than a whole Moon month. There is no number of Moon months that fits exactly into one year. Every community that watched both the Moon and the seasons ran into this, and each had to decide what to do. There are three main answers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The Islamic calendar, called the Hijri calendar, keeps strictly to the Moon. Its year is 12 Moon months and nothing is added. So each of its months comes about 11 days earlier in the seasons every year. The month of Ramzan, in which many Muslims fast from dawn to sunset, slides through the whole year in about 33 years. A person may fast in the short cool days of December as a child and in the long hot days of June as an adult. Some Muslims value this, since no part of the world gets the easy season for ever."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Astronomers can work out the Moon's place to the second, years ahead. Seeing the first crescent is harder to predict. The crescent is thin and low, and sets soon after the Sun. Usually the Moon must be about 20 hours or more past new before a sharp eye can find it. In the clearest air a few people have seen one a little younger. Haze or cloud can hide it. So one town may see the crescent while another, with cloud, does not, and Eid can fall on two different days in two places. In some years Kerala has kept Eid a day before Delhi. Always wait until the Sun has fully set before looking for a crescent."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Festivals are one use of the sky. Work is another. Farmers in Kerala divide the year into 27 parts called njattuvela, each about 13 or 14 days, named after the nakshatra the Sun is in. Thiruvathira njattuvela starts around 21 June, in the rains, and is the traditional time to plant pepper vines. Sailors of the Pacific islands steered canoes across thousands of kilometres of open sea by the points where known stars rise and set. Some Aboriginal peoples of Australia, such as the Kamilaroi, see an emu in the dark lanes of the Milky Way. When the emu shape stands a certain way in the evening sky, emus are laying their eggs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "Before clocks, people in many places judged the time of day from the length of a shadow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "She learned mathematics and astronomy from her family and by her own study. She wrote about how the equinox points move, at a time when few women in her country were expected to study the sky."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.who",
+   "value": "Aryabhata, in the Aryabhatiya, Gola section, written in 499 CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.who",
+   "value": "Many doctors and science groups in India"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "The Moon moves the sea, and sunlight sets the body's daily rhythm. Those effects are measured. Astrology claims more: that sky positions at birth shape a person's nature and future. This can be tested. In 1985 the physicist Shawn Carlson asked 28 astrologers to match birth charts to people's personality records. They did no better than guessing. In Pune in 2008 Jayant Narlikar and his team gave horoscopes of children to astrologers to sort into two groups, and 27 of them sent in answers. Again the results matched chance. The Moon and sleep is a more open matter. Some studies find people sleep a little less near a full Moon, and others find nothing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "The Moon pulls the whole baby and the floor under the baby alike, so the baby feels no tug at all. Only the wide, free sea shows the pull, as tides."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "In 2021 a study of three Toba-Qom communities in Argentina, and of students in Seattle, found later bedtimes in the nights before a full Moon."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Observatories time the Sun's return to the March equinox, and atomic clocks compare thousands of such returns. Results from observatories on every continent agree closely."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Makar Sankranti is described in old texts as the start of the Sun's northward journey, which now happens about 24 days earlier. If nothing changes, in about 6,000 years Sankranti will fall in April, in the hot season."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "In a sleep laboratory with no windows, volunteers slept about 20 minutes less near full Moon. In 2021, wrist trackers showed later bedtimes before full Moon in three Toba-Qom communities with different amounts of electric light, and among students in a large city."
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "Appu read it. 'April fourteen. April fourteen. April fifteen. April fourteen. April fourteen. It never goes anywhere.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "The terrace cheered. Zainab did not, at first. Kozhikode was about a hundred and eighty kilometres up the coast. Someone she would never meet had looked up and seen what she had waited a month to see. Was their seeing hers as well?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "The oldest calendars treated the year as 12 months of 30 days, which makes 360. It was a fair first count: the Moon's round looks like 30 days, and 12 rounds nearly fill the seasons. A hymn of the Rig Veda pictures the year as a wheel with 12 rims and 360 pegs. But farmers found that a 360-day calendar slid out of step with the rains within a few years. The same Rig Veda already mentions a month born beside the twelve. Egyptians added 5 days at the year's end. In Babylon, scribes wrote the date of each new crescent on clay tablets for centuries. From those records, by about 500 BCE, they found that 19 years hold 235 Moon months. In India, Lagadha's Vedanga Jyotisha gave a simpler rule of 2 extra months in 5 years. About 130 BCE Hipparchus compared old star records with his own and found that even the stars shift against the seasons. Around 550 CE Varahamihira saw the same shift in Indian records. Each correction came from the same habit: write down what the sky does, keep the records, and compare."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Copy these lists onto slips. A: 14 Jan, 15 Jan, 15 Jan, 14 Jan, 15 Jan. B: 2 Apr, 22 Mar, 11 Mar, 28 Feb, 17 Feb. C: 14 Nov, 3 Nov, 23 Oct, 11 Nov, 31 Oct. D: 14 Apr, 14 Apr, 15 Apr, 14 Apr, 14 Apr. E: 25 Jun, 14 Jun, 3 Jun, 23 May, 12 May. F: 12 Mar, 1 Mar, 20 Mar, 9 Mar, 26 Feb. These are invented dates, for practice. Put out the three labels."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Copy these lists onto slips. A: 14 Jan, 15 Jan, 15 Jan, 14 Jan, 15 Jan. B: 2 Apr, 22 Mar, 11 Mar, 28 Feb, 17 Feb. C: 14 Nov, 3 Nov, 23 Oct, 11 Nov, 31 Oct. D: 14 Apr, 14 Apr, 15 Apr, 14 Apr, 14 Apr. E: 25 Jun, 14 Jun, 3 Jun, 23 May, 12 May. F: 20 Mar, 9 Mar, 26 Feb, 17 Mar, 6 Mar. These are invented dates, for practice. Put out the three labels."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "The lists are made up, to practise reading a pattern. A and D never move more than a day (Sun). B and E move about 11 days earlier each year (Moon only). C and F move about 11 days earlier two years running, then jump about 19 days later, and stay within a few weeks (Moon with extra months)."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Watch the sky instead of counting years: add a month whenever the Moon calendar's first month has slid more than about 15 days from the season. Indian panchangs do something like this: a Moon month in which the Sun does not move into a new rashi is made the extra month."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.opts.2",
+   "value": "12 Moon months fall 11 days short, and the gap grows"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A calendar-maker adds an extra month every single year. About how far ahead of the seasons is her calendar after 3 years, and why is that also a mistake?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.a",
+   "value": "About 55 days ahead. Thirteen Moon months are about 384 days, which is about 19 days more than the year, so the error grows by about 19 days each year. A month should be added only when the gap is close to a month."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.why",
+   "value": "A good answer sees that an extra month every year overshoots, because a year's gap is only 11 days. The extra month is added only when the gaps have added up to nearly a month."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "Tides show that the Moon's gravity pulls on the sea, which is measured at every port. They do not show that the Moon decides a person's future. The Moon's pull on a baby is far too small to feel, because it tugs the baby and the floor alike."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why was the calendar so popular at the party?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "It had a lot of dates."
+  }
+ ]
+}

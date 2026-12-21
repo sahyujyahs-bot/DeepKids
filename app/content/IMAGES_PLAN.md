@@ -10,7 +10,7 @@ The 61 science units describe about 6,000 pictures (`art` fields); about 160 exi
 
 ## Which pictures each unit gets first
 1. The unit cover (`summary.art`) and the opening question (`intro.art`).
-2. The step pictures of the core-path investigation (`plan.spine`).
+2. The step pictures of the first (required) investigation.
 3. The story's pictures (5).
 4. The flashcards (`terms`) and explanation cards, mostly from code diagrams and real photos.
 5. Everything else later, or never: a card without a picture keeps its placeholder.

@@ -1,0 +1,24 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "He timed the gap between a gun's flash and its bang over a known distance. He published one of the first measured speeds of sound. His figure was too high by about a third, because his timing was rough."
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.1",
+   "value": [
+    [
+     "Radio waves",
+     "Light",
+     "Starlight",
+     "Thunder"
+    ],
+    "Thunder",
+    "The others cross empty space. Thunder is sound and needs matter."
+   ]
+  }
+ ]
+}

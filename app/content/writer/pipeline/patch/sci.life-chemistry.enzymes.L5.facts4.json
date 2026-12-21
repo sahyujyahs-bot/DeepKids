@@ -1,0 +1,24 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Heat makes every molecule jiggle faster. At first that helps: substrates find the pocket sooner, and the enzyme works faster. But the jiggling also tugs at the weak bonds holding the fold. Past a certain heat, they let go. The chain opens out and tangles with others. This is called denaturing. Most enzymes in a human body work best near 37 degrees Celsius, and many begin to unfold somewhere above 40 to 45. You can see denaturing in a kitchen. Clear egg white starts to turn solid white from about 60 degrees Celsius, because the proteins have unfolded and tangled. Cooling does not make egg white clear again."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The apple test results as stated, on at least two apple varieties and on brinjal: needs a home trial"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Facts confirmed 13 Dec 2026: 10 confirmed, 1 corrected, 1 open."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

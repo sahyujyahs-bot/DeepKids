@@ -1,0 +1,20 @@
+{
+ "unit": "sci.the-very-small.particle-zoo.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In 1930 the Austrian physicist Wolfgang Pauli faced a puzzle. When some atoms change, a little energy seemed to go missing. He proposed that a very light particle with no charge carries it away. He feared he had invented a particle nobody could ever detect. In 1956 Clyde Cowan and Frederick Reines caught a few neutrinos beside a nuclear reactor, where they are made in great numbers. In 1965 a team worked 2.3 kilometres down in the Kolar Gold Fields of Karnataka. They were among the first to detect neutrinos made in the air. These neutrinos come from cosmic rays, which are fast particles from space that strike the air. The deep rock above them blocked most other particles from space."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples",
+   "value": [
+    "The top quark was the last quark found, in 1995 at Fermilab near Chicago.",
+    "In 1973 Makoto Kobayashi and Toshihide Maskawa showed something about a third family. It would let particles and their antiparticles, their opposite twins, behave slightly differently. The third family was found afterwards."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

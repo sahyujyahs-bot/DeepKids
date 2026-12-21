@@ -27,7 +27,7 @@
    "term": "Light",
    "meaning": "Light is energy that travels in straight lines from a source and lets us see. Some of it can warm things up.",
    "example": "Sunlight warms a steel tumbler left on a windowsill.",
-   "art": "Sunbeams falling through a window onto a steel tumbler on a sill."
+   "art": "A window with parallel straight sunbeams drawn as lines falling across a room onto a steel tumbler standing on the sill, with a few wavy heat lines rising from the tumbler, the Sun outside in one corner."
   },
   {
    "term": "Energy",
@@ -105,7 +105,7 @@
    "term": "Gamma rays",
    "meaning": "Gamma rays are the shortest waves in the light family and carry the most energy. They come from exploding stars and from some atoms.",
    "example": "Doctors use carefully aimed gamma rays to treat some cancers.",
-   "art": "A star exploding in space with short, sharp waves spreading out."
+   "art": "A bright exploding star with spiky rays in space, with a row of very short, tightly packed wave lines streaming outward, drawn as the shortest waves beside a longer wave line for comparison, labelled 'gamma rays' and 'visible light'."
   },
   {
    "term": "Wavelength",
@@ -174,7 +174,8 @@
     "A solar calculator keeps working with no battery as long as light falls on its small panel."
    ],
    "art": "Sunlight arriving at three places, a steel tumbler, a leaf and a solar panel, each with an arrow to heat, sugar and electricity.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Light spreads out and gets thinner",
@@ -187,7 +188,8 @@
     "A street light at the end of a long road looks dim, because its light has spread over a huge area by the time it reaches you."
    ],
    "art": "A torch with a cone of light hitting squared paper at one, two and three torch-lengths away, with the lit patch covering 1, 4 and 9 squares.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Dim does not mean used up",
@@ -200,7 +202,8 @@
     "A street light looks dimmer in fog than on a clear night, because fog scatters some of its light away."
    ],
    "art": "A lamp in the middle of two nested spheres, with the same four rays going through a small patch of the inner sphere and a bigger patch of the outer sphere.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "What a surface does with light: reflect, absorb or let it through",
@@ -213,7 +216,8 @@
     "A window pane lets most of the light through, and reflects and absorbs a little."
    ],
    "art": "Three surfaces, a mirror, a black cloth and a window, each with a beam arriving and arrows showing the share reflected, absorbed and let through.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "When light is absorbed, it becomes heat",
@@ -226,7 +230,8 @@
     "A black umbrella warms the air under it more than a white one does."
    ],
    "art": "A black tank and a white tank on a roof in strong sunshine, with arrows of sunlight going in on the black tank and bouncing off the white one.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Where the Sun's light goes when it reaches the Earth",
@@ -240,7 +245,8 @@
     "A window on the bright side of a room lights it in the day, so the bulb can stay off."
    ],
    "art": "The Sun at the top, with arrows going down to the sea and clouds, a windmill, a rice field and a plate of idli.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Light in, heat out: why the Earth stays at one temperature",
@@ -253,7 +259,8 @@
     "The Moon has no air to act as a blanket, so its sunlit ground gets very hot and its night side gets very cold."
    ],
    "art": "The Earth with yellow arrows of sunlight arriving and red wavy arrows of infrared leaving, with a thin layer of air catching some of them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "One family of waves: the electromagnetic spectrum",
@@ -266,7 +273,8 @@
     "X-rays can be as short as the width of an atom."
    ],
    "art": "A long ribbon from radio waves at the left to gamma rays at the right, with wave drawings getting shorter and a tiny rainbow window in the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Radio waves and microwaves: the long waves that carry messages",
@@ -279,7 +287,8 @@
     "Wi-Fi at home can get weaker as it passes through thick walls, because the walls absorb some of the waves."
    ],
    "art": "A mobile phone tower with waves going to a house, and a row of big radio dishes under a night sky.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Infrared: the warmth you can feel but not see",
@@ -292,7 +301,8 @@
     "A pit viper senses a warm mouse in total darkness."
    ],
    "art": "A thermal camera picture of a hand and a hot tumbler in orange and purple, beside a snake's face with pits glowing.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Ultraviolet, X-rays and gamma rays: short waves with big energy",
@@ -305,7 +315,8 @@
     "A dentist moves behind a shield while taking an X-ray picture, since the rays can harm cells in large amounts."
    ],
    "art": "A flower photographed twice, once in ordinary light and once in ultraviolet with a dark bullseye pattern, and an X-ray of a hand.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why our eyes see only a thin slice of the family",
@@ -318,7 +329,8 @@
     "Fish in the deep sea see only blue light, because almost nothing else reaches that deep."
    ],
    "art": "A strip of the whole light family with a small window marked humans, a wider window marked bees stretching into ultraviolet and another marked pit vipers reaching into infrared.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Light gives a tiny push",
@@ -331,7 +343,8 @@
     "A powerful laser can move a tiny, light mirror in a lab, just by shining on it."
    ],
    "art": "A comet curving round the Sun with its tail always pointing away from the Sun, shown at three places on its path.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Sailing on sunlight",
@@ -344,7 +357,8 @@
     "Breakthrough Starshot is a plan to push tiny craft toward another star with lasers."
    ],
    "art": "A thin square silver sail in space with sunlight arrows pushing on it, and a faint dotted line going toward a distant star.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The oldest light and what it says about the start of everything",
@@ -370,7 +384,8 @@
      "who": "Everyone honest about it",
      "explanation": "Nobody knows yet what happened before the glow was set free, or whether asking what came 'before' even makes sense."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -670,7 +685,11 @@
       },
       {
        "f": "A microwave oven warms last night's sambar.",
-       "b": "Microwaves. In an oven they shake the water in the food, and the shaking makes heat."
+       "b": "Microwaves. In an oven they shake the water in the food, and the shaking makes heat.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The oldest light in the universe is still arriving from every direction in the sky.",
@@ -698,15 +717,27 @@
       },
       {
        "f": "A diya flame lights up a dark room.",
-       "b": "Visible light. The hot flame gives out visible light as well as infrared."
+       "b": "Visible light. The hot flame gives out visible light as well as infrared.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firefly flashes in the garden at night.",
-       "b": "Visible light. The firefly makes the light with a chemical reaction in her body."
+       "b": "Visible light. The firefly makes the light with a chemical reaction in her body.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A green leaf catches sunlight to make food.",
-       "b": "Visible light. Leaves use mostly the red and blue parts of visible light."
+       "b": "Visible light. Leaves use mostly the red and blue parts of visible light.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You get sunburnt after a long day at the beach.",
@@ -1296,7 +1327,8 @@
      },
      "context": "In this step, you work out what the bigger patch means for the brightness of each part of it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Torch Spread: how fast does a beam thin out?\": phone torch, piece of thin card about 15 centimetres square, squared paper with 1 centimetre squares, ruler or tape measure that reads in centimetres, pencil and some modelling clay or sticky tape, room that can be made very dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1452,7 +1484,8 @@
      },
      "context": "In this step, you explain the race: what black and white paper do with sunlight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice Race: where does the light go?\": 5 ice cubes of the same size from one ice tray, 5 squares of paper, piece of thick cardboard, sunny windowsill, phone timer or a clock, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1607,7 +1640,8 @@
      },
      "context": "In this step, you decide what the remote's signal is like, using what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Invisible Flicker: what does a TV remote send out?\": TV remote that works with infrared, phone with a camera, sheet of thin paper, small mirror, TV or other device that obeys the remote, dim room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1718,7 +1752,8 @@
      "kid": "Sort your jobs into groups. How many groups do you need?",
      "context": "In this step, you sort the jobs of light into groups."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Light's Jobs: what does sunlight do around our home?\": sunny window, piece of black cloth and a piece of white cloth of the same kind, paper and a pencil, solar calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1832,7 +1867,8 @@
      "parent": "Good answers can include the heat inside the Earth and the energy of atoms in a nuclear power station. Almost everything else leads back to the Sun, including coal, oil, wind, rain and food.",
      "context": "In this step, you look for something that does not start from sunlight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From the Sun to an Idli: follow the energy\": few sheets of plain paper and crayons or pencils, handful of raw rice and a handful of urad dal, scissors and glue. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1937,7 +1973,8 @@
      "parent": "The model shows the direction well. It is not exact. Real comet tails are blown mainly by the stream of particles from the Sun, called the solar wind, and by the push of sunlight on dust. The push of light is tiny, but a comet's dust is so light that it adds up.",
      "context": "In this step, you decide what the model gets right and what it gets wrong."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Comet Tail Model: a tail that always points away\": table fan with a safety guard, small ball of clay, thin pinch of cotton wool, long piece of thread, pencil or a stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2040,7 +2077,8 @@
      },
      "context": "In this step, you block the warmth with a card to show that something travels from the tumbler to your cheek."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Invisible Warmth: infrared from a warm tumbler\": steel tumbler filled, second, piece of thick card, scarf or cloth, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2176,7 +2214,8 @@
      "wait": "Day 2",
      "context": "In this step, you test your meter. Two torches taped together should give about twice the light of one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Grease-Spot Light Meter: which torch is brighter, and by how much?\": sheet of plain white paper, few drops of cooking oil and a piece of cotton wool or tissue, phone with a torch, 2 identical small LED key-ring torches, long table or a long board, modelling clay or a stack of books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2273,7 +2312,8 @@
      "context": "In this step, you compare your two designs and say why they worked."
     }
    ],
-   "safety": "Never look straight at the Sun. Shiny foil can throw a bright reflection into eyes, so keep it low and point it away from people. Fold the foil edges over, because cut foil can be sharp."
+   "safety": "Never look straight at the Sun. Shiny foil can throw a bright reflection into eyes, so keep it low and point it away from people. Fold the foil edges over, because cut foil can be sharp.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Ice Challenge: melt one cube first, and keep another one longest\": 2 ice cubes of the same size, black paper or cloth, clear glass jar or a clear plastic box, phone timer, sunny spot. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2368,7 +2408,8 @@
      "context": "In this step, you compare your plans and explain which worked best."
     }
    ],
-   "safety": "Never shine a torch into anyone's eyes. Do the test with a grown-up nearby, in a room with no candles or flames."
+   "safety": "Never shine a torch into anyone's eyes. Do the test with a grown-up nearby, in a room with no candles or flames.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Power Cut Reading: light a page with one small torch\": one small torch or a phone torch, book with a page of small print, aluminium foil, steel tumbler or a glass jar, dark room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

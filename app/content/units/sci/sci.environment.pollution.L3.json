@@ -92,7 +92,7 @@
    "term": "Decibel",
    "meaning": "The unit for how loud a sound is. A bigger number means a louder sound.",
    "example": "A quiet room has a small decibel number, and a very loud cracker has a huge one.",
-   "art": "A meter with a needle moving from a quiet whisper to a loud horn."
+   "art": "A round meter with a needle swinging from left to right. The left end shows a whisper icon and the right end a loud horn. Arrow shows the needle moving. Notebook style. Label: decibel."
   }
  ],
  "explanations": [
@@ -108,7 +108,8 @@
     "Plastic in a drain does not rot, so every bag thrown in adds to the pile."
    ],
    "perspectives": [],
-   "art": "A balance scale: on one side, a small cloud of smoke and a rain cloud washing it away. On the other side, a huge cloud of smoke from many chimneys and vehicles, too heavy for the rain cloud to balance."
+   "art": "A balance scale: on one side, a small cloud of smoke and a rain cloud washing it away. On the other side, a huge cloud of smoke from many chimneys and vehicles, too heavy for the rain cloud to balance.",
+   "tier": "req"
   },
   {
    "concept": "Where air pollution comes from",
@@ -122,7 +123,8 @@
     "A building site next door leaves a grey layer on every window sill nearby."
    ],
    "perspectives": [],
-   "art": "A city scene with labels: a bus giving off black smoke, a building site with dust, a roadside rubbish fire, a factory chimney, and a kitchen window with cooking smoke."
+   "art": "A city scene with labels: a bus giving off black smoke, a building site with dust, a roadside rubbish fire, a factory chimney, and a kitchen window with cooking smoke.",
+   "tier": "req"
   },
   {
    "concept": "Indoor air: smoke inside the home",
@@ -136,7 +138,8 @@
     "Switching on the exhaust fan while cooking carries the smoke outside."
    ],
    "perspectives": [],
-   "art": "A kitchen in a flat with a pan sizzling on a gas stove, a thin haze rising, and an exhaust fan pulling it out through the wall."
+   "art": "A kitchen in a flat with a pan sizzling on a gas stove, a thin haze rising, and an exhaust fan pulling it out through the wall.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny particles and your body",
@@ -150,7 +153,8 @@
     "People who walk to school along a busy road breathe more soot than those who walk along a quiet lane."
    ],
    "perspectives": [],
-   "art": "A side view of a child's head and chest, with arrows of air going in through the nose, big dust caught by nose hairs, smaller dust stuck in mucus, and a few tiny dots going down to the lungs."
+   "art": "A side view of a child's head and chest, with arrows of air going in through the nose, big dust caught by nose hairs, smaller dust stuck in mucus, and a few tiny dots going down to the lungs.",
+   "tier": "req"
   },
   {
    "concept": "Dust on leaves: a problem for the plant",
@@ -164,7 +168,8 @@
     "Banana and money plant leaves, which are smooth and waxy, shed water drops and dust quickly."
    ],
    "perspectives": [],
-   "art": "Two leaves side by side: one grey with dust and sunlight arrows bouncing off, one washed green after rain with sunlight going in."
+   "art": "Two leaves side by side: one grey with dust and sunlight arrows bouncing off, one washed green after rain with sunlight going in.",
+   "tier": "rec"
   },
   {
    "concept": "Making less smoke and dust",
@@ -177,7 +182,8 @@
     "A bus waiting at a signal with its engine switched off puffs no smoke while it waits."
    ],
    "art": "A kitchen with a gas stove and an open window, a compost pit with leaves, and a bus with its engine off at a red light.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Water and land pollution",
@@ -192,7 +198,8 @@
     "After festivals such as Ganesh Chaturthi in Maharashtra and Durga Puja in Kolkata, idols made of plaster of Paris and chemical paint dissolve slowly and leave waste in lakes and rivers. Clay idols do far less harm."
    ],
    "perspectives": [],
-   "art": "A cut-away picture: a rubbish heap on the ground, rain falling, dark water soaking down through soil to the groundwater, and a borewell pipe nearby."
+   "art": "A cut-away picture: a rubbish heap on the ground, rain falling, dark water soaking down through soil to the groundwater, and a borewell pipe nearby.",
+   "tier": "rec"
   },
   {
    "concept": "A dirty neighbourhood: litter, polythene and spit",
@@ -205,7 +212,8 @@
     "A heap of garbage near a tea stall draws flies all day."
    ],
    "art": "A street with a blocked drain full of polythene, a cow sniffing a bag and a clean dustbin beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Noise pollution: sound that harms",
@@ -218,7 +226,8 @@
     "Music from a loudspeaker at midnight that keeps a baby, and her grandmother, awake."
    ],
    "art": "A busy road with horns drawn as jagged waves, and a child covering her ears.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Science and technology: help and harm",
@@ -230,7 +239,7 @@
     "A farmer's field with too much chemical spray: the bees stay away and the earthworms are few.",
     "A shopkeeper gives away a thin polythene bag, and it ends in the drain."
    ],
-   "art": "Two scales: on one side a gas stove, a tractor and a plastic bag, on the other side smoke, noise and a blocked drain.",
+   "art": "A balance scale. On the left pan: a gas stove, a tractor and a plastic bag. On the right pan: smoke, noise and a blocked drain. The pans are about level. Notebook style.",
    "perspectives": [
     {
      "who": "Many farmers",
@@ -240,7 +249,8 @@
      "who": "Many soil scientists and organic farmers",
      "explanation": "Too many chemicals harm the soil and the living beings in it over the years. Compost, cow dung manure and neem spray can do much of the same work with less harm."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "How science shows our effect on the world",
@@ -252,8 +262,9 @@
     "Your sticky card on the sill and the one in the dabba, compared by counting specks.",
     "A school measures the noise at the gate at 8 in the morning and at noon."
    ],
-   "art": "A phone showing an AQI number, a sound meter, and a sticky card with a few specks.",
-   "perspectives": []
+   "art": "Three objects in a row: a phone showing an AQI number, a round sound meter with a needle, and a sticky card with a few dark specks on it. Plain background. Labels: air, sound, specks.",
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Do house plants clean the air in a room?",
@@ -275,7 +286,8 @@
      "explanation": "A real room is not a sealed box. To clean the air as much as ordinary airflow through windows and doors does, a room would need to be packed with plants, far more than anyone keeps. Plants are good for people in other ways, but they are not an air filter."
     }
    ],
-   "art": "A small sealed glass box with one plant inside, next to a real living room with two pot plants and an open window with air arrows flowing through."
+   "art": "Left, a small sealed glass box with one plant inside. Right, a real living room with two pot plants and an open window, with air arrows flowing in and out through it. Notebook style.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -391,7 +403,7 @@
    "What else could a family do with old things on Bhogi, instead of burning them?"
   ],
   "art": [
-   "A city lane at dawn on Bhogi, with small bonfires and grey smoke rising between blocks of flats.",
+   "A city lane at dawn on Bhogi: small bonfires burning in the lane and grey smoke rising between blocks of flats. The main road with a bus and an auto is visible beyond the lane.",
    "Two children at a window, one holding a magnifying glass over a grey card with black specks.",
    "A boy holding up a grey tissue and making a face, while his cousin laughs.",
    "The two children walking round the flats with a cloth bag full of old clothes and mats."
@@ -699,7 +711,8 @@
      "parent": "A strong answer uses the dabba card as proof that the specks came from the air. Now is the time to read this lesson's explanation cards."
     }
    ],
-   "problem": "Air that looks clear still carries tiny specks. You will catch them on sticky cards and count them. One card goes in a closed dabba, so you can tell that the specks came from the air."
+   "problem": "Air that looks clear still carries tiny specks. You will catch them on sticky cards and count them. One card goes in a closed dabba, so you can tell that the specks came from the air.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sticky Card Test: what is in the air at your window?\": 3 pieces of white card, petroleum jelly, pencil, steel dabba with a tight lid, magnifying glass, window that opens. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -810,7 +823,8 @@
      "parent": "Rain washes most dust off leaves. A plant on a covered balcony gets no rain, so a gentle wipe or a spray of water now and then helps the plant. You can offer that as a kindness, not a chore."
     }
    ],
-   "problem": "Dust lands on plants too. You will wipe leaves with damp cotton to find where the dust sits. Then you will think about what the dust does to the plant."
+   "problem": "Dust lands on plants too. You will wipe leaves with damp cotton to find where the dust sits. Then you will think about what the dust does to the plant.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Leaf Wipe: where does dust sit on a plant?\": potted plant that has stood near a window or on a balcony, 6 small balls of white cotton wool, small bowl of clean water, white sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -940,7 +954,8 @@
      "wait": "Leave the plate for a few hours, until both spoonfuls are dry"
     }
    ],
-   "problem": "Rain soaks through rubbish and dirty ground into the soil below. You will make a bottle of soil, like a small piece of ground. You will pour in muddy salty water. Then you will see what the soil stops and what goes through."
+   "problem": "Rain soaks through rubbish and dirty ground into the soil below. You will make a bottle of soil, like a small piece of ground. You will pour in muddy salty water. Then you will see what the soil stops and what goes through.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Through the Soil: what does soil stop, and what goes through?\": 1 litre plastic bottle, piece of old cotton cloth or a ball of cotton wool, 2 cups of soil from a potted plant or a bag of potting soil, 2 glasses of water, steel plate, small cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1020,7 +1035,8 @@
      "think": "If the air leaves this much on a grill, where else might it leave dust?",
      "parent": "Leave the question open. Good guesses are window sills, leaves, clothes and our own noses. The Sticky Card Test comes next and starts to answer it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The White Cloth Wipe: is the window grill dirty?\": two small pieces of old white cotton cloth, small bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1091,7 +1107,8 @@
      ],
      "parent": "This is a good moment to notice that how often and how much are two different things."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Smoke and Dust Hunt: where does our air pollution come from?\": notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1171,7 +1188,8 @@
      },
      "parent": "Not every child's tissue will look grey. In cleaner air, or after a short trip, it may stay white. That is good news, not a failed test."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Nose, the Dust Catcher\": mirror and a torch, white tissues. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1266,7 +1284,8 @@
      ],
      "wait": "Wait until day 5"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Haze Watch: can you see the far tower today?\": window with a view of something far away, notebook, phone with an air quality app such as SAMEER. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1363,7 +1382,8 @@
      ],
      "parent": "Real life is not a perfect lab. A family that cooked more fried food in the second week will get a greyer card. Talking about that is good science."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clean-Air Week at Home\": 2 sticky cards made as in the Sticky Card Test, notebook, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1439,7 +1459,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Window Dust Filter\": old cotton cloth, cardboard and cello tape, spray bottle of water, two sticky cards, strip of tissue paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1501,7 +1522,8 @@
      "kid": "Make a poster for your building, or tell a neighbour. Show your smokeless Bhogi.",
      "parent": "If your family does not celebrate Bhogi, the same plan works for clearing out before Diwali, Ugadi, Vishu, Onam or New Year."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Bhogi Without Smoke\": paper and coloured pencils, list of old things in your home that you no longer use. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

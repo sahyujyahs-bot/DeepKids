@@ -114,7 +114,8 @@
    ],
    "perspectives": [],
    "art": "A row of moons drawn to the same scale: big Ganymede and Titan, then Callisto, Io, our Moon and Europa, and two tiny lumpy moons of Mars at the end.",
-   "context": "This card is about the moons of other planets. The Earth is not the only planet with a moon."
+   "context": "This card is about the moons of other planets. The Earth is not the only planet with a moon.",
+   "tier": "req"
   },
   {
    "concept": "Jupiter's four big moons",
@@ -128,7 +129,8 @@
    ],
    "perspectives": [],
    "art": "Jupiter as a striped disc with four tiny dots in a line beside it, as they look through binoculars.",
-   "context": "This card is about how the moons of Jupiter were found, and why that changed what people thought."
+   "context": "This card is about how the moons of Jupiter were found, and why that changed what people thought.",
+   "tier": "rec"
   },
   {
    "concept": "Asteroids",
@@ -142,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "Three asteroids of different sizes side by side: a big round-ish Ceres, a long potato-shaped one, and a small metal-grey one.",
-   "context": "This card is about asteroids: the rocky leftovers that go round the Sun, mostly between Mars and Jupiter."
+   "context": "This card is about asteroids: the rocky leftovers that go round the Sun, mostly between Mars and Jupiter.",
+   "tier": "req"
   },
   {
    "concept": "Comets",
@@ -156,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "A comet's journey drawn as a long stretched oval round the Sun: a small dark dot far out, and a bright comet with a long tail where the path passes close to the Sun.",
-   "context": "This card is about comets: what they are made of, and why they only grow tails near the Sun. In the Ice Comet experiment, the ice comet in the sun changes in the same way."
+   "context": "This card is about comets: what they are made of, and why they only grow tails near the Sun. In the Ice Comet experiment, the ice comet in the sun changes in the same way.",
+   "tier": "req"
   },
   {
    "concept": "Why a comet's tail points away from the Sun",
@@ -170,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "The Sun in the middle and a comet drawn at four places round its path, with its tail always pointing straight away from the Sun.",
-   "context": "This card explains which way a comet's tail points, and why. It is not like hair blowing behind a runner."
+   "context": "This card explains which way a comet's tail points, and why. It is not like hair blowing behind a runner.",
+   "tier": "rec"
   },
   {
    "concept": "Meteoroid, meteor and meteorite",
@@ -184,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "Three pictures in a row: a grain in space labelled meteoroid, a streak of light in the sky labelled meteor, and a dark stone on the ground labelled meteorite.",
-   "context": "This card sorts out three words that people often mix up."
+   "context": "This card sorts out three words that people often mix up.",
+   "tier": "rec"
   },
   {
    "concept": "Why a shooting star glows",
@@ -198,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "A tiny grain with a glowing ball of hot air in front of it and a long bright trail behind, high above the clouds.",
-   "context": "This card explains how a grain as small as a grain of rava makes a light you can see from far away."
+   "context": "This card explains how a grain as small as a grain of rava makes a light you can see from far away.",
+   "tier": "rec"
   },
   {
    "concept": "Meteor showers come from comet dust",
@@ -212,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "The Earth's round path and a comet's long stretched path crossing, with a trail of dust along the comet's path and the Earth just reaching the crossing.",
-   "context": "This card explains why some nights have many shooting stars, and why they come back on the same dates each year."
+   "context": "This card explains why some nights have many shooting stars, and why they come back on the same dates each year.",
+   "tier": "rec"
   },
   {
    "concept": "How did our Moon form?",
@@ -239,7 +247,8 @@
     }
    ],
    "art": "A young, glowing Earth being hit by a smaller world, with a spray of hot rock flying out into space.",
-   "context": "This card is about an open question: how our own Moon came to be. Scientists have more than one idea."
+   "context": "This card is about an open question: how our own Moon came to be. Scientists have more than one idea.",
+   "tier": "opt"
   },
   {
    "concept": "Could a space rock hit the Earth?",
@@ -253,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "A large telescope dome on a hill at night, with a faint dotted path of an asteroid drawn across the stars above it.",
-   "context": "This card is about whether a big space rock could hit the Earth, and what people do to watch for one."
+   "context": "This card is about whether a big space rock could hit the Earth, and what people do to watch for one.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -402,10 +412,10 @@
   ],
   "art": [
    "Three people lying on straw mats on a city terrace at night, near a water tank, wrapped in shawls, looking up.",
-   "A thin white streak of light across an orange-tinged city sky, above a neem tree.",
+   "A thin white streak of light across an orange-tinged city sky, above a neem tree. Dusk, simple, bright streak, silhouetted rooftops. No people. Plain, uncluttered background, one clear subject.",
    "An aunt shining a phone torch on a few grains of rava on the back of a notebook, a small boy peering at them.",
-   "A notebook page with a big circle and a long stretched oval crossing it, and dots along the oval.",
-   "A grandmother sitting on the edge of a mat with a plate of murukku, telling a story.",
+   "A notebook page with a big circle and a long stretched oval crossing it, with dots along the oval. Pencil beside it. Simple, close view, bright.",
+   "PERSON: A grandmother sitting on the edge of a mat with a plate of murukku, telling a story to a child. Warm evening light, simple home scene.",
    "A bright yellow fireball crossing half the sky over distant temple towers, with a boy shrieking and pointing."
   ]
  },
@@ -483,7 +493,11 @@
       },
       {
        "f": "Name a moon of Jupiter.",
-       "b": "Io, Europa, Ganymede or Callisto"
+       "b": "Io, Europa, Ganymede or Callisto",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g1-2-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "How many moons does Mars have?",
@@ -610,7 +624,11 @@
       },
       {
        "f": "A grain of dust drifts past the Moon.",
-       "b": "Meteoroid"
+       "b": "Meteoroid",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is a heavy black stone with a smooth crust, found on the ground after a bright flash in the sky.",
@@ -618,7 +636,11 @@
       },
       {
        "f": "It glows about 100 km above the ground.",
-       "b": "Meteor"
+       "b": "Meteor",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is in a museum, and you can touch it.",
@@ -646,7 +668,11 @@
       },
       {
        "f": "It was found on the ice in Antarctica.",
-       "b": "Meteorite"
+       "b": "Meteorite",
+       "img": {
+        "src": "media/cards/moons-asteroids-comets-L3-g2-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "It is floating in the asteroid belt and is too small to be called an asteroid.",
@@ -933,7 +959,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ice Comet: what happens to its dirt in the sun?\": about 16 ice cubes from the freezer, 2 spoons of soil from a potted plant, 2 small steel katoris or paper cups of the same size, clean kitchen towel or a plastic bag, 2 steel plates of the same size, ruler or school scale, phone or clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1074,7 +1101,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Fan and Tail: does a comet's tail stream out behind it?\": table fan or pedestal fan, lemon, pencil or chopstick, 6 strips of tissue paper or thin plastic bag, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1177,7 +1205,8 @@
      "kid": "The grain is tiny and 100 km away. How can you see its light? Think about it.",
      "think": "How can a tiny grain make a light you can see from 100 kilometres away?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Small Is a Shooting Star? A grain of rava and a map\": pinch of rava, sheet of black or dark paper, magnifying glass, map of South India. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1302,7 +1331,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Galileo's Dots: stars or moons?\": six nights of Jupiter's dots, steel plate or a round lid, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1372,7 +1402,8 @@
      ],
      "parent": "Geminid meteors seem to come from near two bright stars, Castor and Pollux, in the Gemini group of stars. These stars rise in the east in the evening and are high overhead by midnight. Seeing no meteors is a real result. Write it down too."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Shooting Star Watch: the Geminids from your terrace\": mat or folding chair, notebook and pencil, clear night around 13 or 14 December. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1518,7 +1549,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Space Rock Sort: what is it?\": 12 printed clue cards, 6 printed labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1624,7 +1656,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Magnet Dust Hunt: could any of this dust be from space?\": strong magnet, small zip-lock bag or thin plastic bag, sheet of white paper, magnifying glass or a phone camera zoomed in, dust swept from a balcony corner or a window ledge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1733,7 +1766,8 @@
      ],
      "adult": true
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four Nights with Jupiter's Moons\": binoculars, balcony railing, notebook and pencil, phone with Stellarium Web. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1817,7 +1851,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Land on a Comet Without Bouncing\": 1 paper cup, paper and tape, rubber bands, cotton wool or bits of old cloth, tray or steel thali, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1897,7 +1932,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Is This Stone from Space? Plan the tests\": 2 or 3 ordinary stones, magnet, kitchen scale, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A white beam drawn as a rope, unravelling into six coloured threads.",
-   "context": "This card explains the main idea of the whole unit: sunlight is many colours mixed together."
+   "context": "This card explains the main idea of the whole unit: sunlight is many colours mixed together.",
+   "tier": "req"
   },
   {
    "concept": "What a prism does",
@@ -177,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A triangle prism with one white beam going in and six coloured beams fanning out, violet bent most and red least.",
-   "context": "A prism is a clear block of glass with flat sides. This card explains how it splits white light into colours."
+   "context": "A prism is a clear block of glass with flat sides. This card explains how it splits white light into colours.",
+   "tier": "req"
   },
   {
    "concept": "How a rainbow is made",
@@ -191,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A big cut-open raindrop showing a sunbeam going in, bouncing off the back, and coming out as red and violet rays going to a child's eye.",
-   "context": "A rainbow is a curve of colours in the sky. This card explains how raindrops make it."
+   "context": "A rainbow is a curve of colours in the sky. This card explains how raindrops make it.",
+   "tier": "req"
   },
   {
    "concept": "Where to stand to see a rainbow",
@@ -205,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A child with the low Sun behind them, their shadow on the grass, and a rainbow arching around the shadow of their head.",
-   "context": "This card explains why you see rainbows only in some places and at some times of day."
+   "context": "This card explains why you see rainbows only in some places and at some times of day.",
+   "tier": "rec"
   },
   {
    "concept": "Everyone sees their own rainbow",
@@ -219,7 +223,11 @@
    ],
    "perspectives": [],
    "art": "Two children standing a few steps apart, each with their own faint rainbow drawn from a different set of drops.",
-   "context": "This card is about a surprising fact: no two people ever see the same rainbow."
+   "context": "This card is about a surprising fact: no two people ever see the same rainbow.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Double rainbows",
@@ -233,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "Two rainbows, one bright and one faint outside it, with the darker band of sky between them.",
-   "context": "Sometimes there are two rainbows at once. This card explains the second one."
+   "context": "Sometimes there are two rainbows at once. This card explains the second one.",
+   "tier": "opt"
   },
   {
    "concept": "How many colours are in a rainbow?",
@@ -259,7 +268,8 @@
     }
    ],
    "art": "A rainbow strip with no borders, and three children each drawing their own lines on it in different places.",
-   "context": "Books say a rainbow has seven colours. This card is about whether that is really true."
+   "context": "Books say a rainbow has seven colours. This card is about whether that is really true.",
+   "tier": "opt"
   },
   {
    "concept": "What makes red different from violet",
@@ -273,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "A ruler-like strip with long lazy red waves at one end and short tight violet waves at the other, a tiny packet glowing above each.",
-   "context": "This card is about what is really different between one colour of light and another."
+   "context": "This card is about what is really different between one colour of light and another.",
+   "tier": "req"
   },
   {
    "concept": "Colours past the ends of the rainbow",
@@ -287,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "A spectrum on a table with three thermometers, one in the dark just beyond the red end showing the highest reading.",
-   "context": "The rainbow seems to stop at red and violet. This card is about light that lies past both ends."
+   "context": "The rainbow seems to stop at red and violet. This card is about light that lies past both ends.",
+   "tier": "rec"
   },
   {
    "concept": "Why things have colours",
@@ -301,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "Sunlight with all its colours hitting a leaf: green arrows are reflected to an eye, and red and blue arrows are absorbed into the leaf.",
-   "context": "This card explains why a leaf is green and a tomato is red, using what we know about sunlight."
+   "context": "This card explains why a leaf is green and a tomato is red, using what we know about sunlight.",
+   "tier": "req"
   },
   {
    "concept": "Putting the colours back together",
@@ -316,7 +329,8 @@
    ],
    "perspectives": [],
    "art": "Two prisms, the first fanning sunlight into colours, the second turned the other way and squeezing them back into one white beam.",
-   "context": "Sunlight can be split into colours. This card is about joining the colours back into white."
+   "context": "Sunlight can be split into colours. This card is about joining the colours back into white.",
+   "tier": "rec"
   },
   {
    "concept": "Is colour in the light or in us?",
@@ -342,7 +356,11 @@
     }
    ],
    "art": "An eye with three little coloured cups inside it and a brain lit up, making a rainbow inside a thought bubble.",
-   "context": "This card asks a big question: are colours out there in the world, or made inside us?"
+   "context": "This card asks a big question: are colours out there in the world, or made inside us?",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "The rainbows of stars",
@@ -356,7 +374,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow strip crossed by thin black lines like a barcode, with the Sun beside it and a magnifying glass over one line.",
-   "context": "This card goes from your prism out to the stars. Their split light tells us what they are made of."
+   "context": "This card goes from your prism out to the stars. Their split light tells us what they are made of.",
+   "tier": "rec"
   },
   {
    "concept": "Why the sky is blue and sunsets are red",
@@ -370,7 +389,8 @@
    ],
    "perspectives": [],
    "art": "A curved Earth with the Sun's light passing through a thin layer of air at noon and a thick layer at sunset, blue arrows scattering away.",
-   "context": "This card uses what we know about the colours in sunlight to explain the blue sky and red sunsets."
+   "context": "This card uses what we know about the colours in sunlight to explain the blue sky and red sunsets.",
+   "tier": "opt"
   },
   {
    "concept": "Mixing light is not like mixing paint",
@@ -384,7 +404,8 @@
    ],
    "art": "Left: three torch beams, red, green and blue, overlapping on a wall into white. Right: blobs of paint on a palette stirred together into a muddy brown.",
    "context": "Sunlight's colours mix into white. This card explains why mixing paints does the opposite and makes a dark colour.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -554,11 +575,11 @@
    "The scholar did not write down Zainab's name. Whose names do you think are missing from the stories of discoveries?"
   ],
   "art": [
-   "A dark storeroom with one thin rod of sunlight from a lentil-sized hole in a nailed shutter, dust glowing in it.",
+   "A dark storeroom. One thin straight rod of golden sunlight comes from a small hole in a nailed wooden shutter and crosses the room; dust specks glow in the beam. Everything else is deep shadow. No people.",
    "A girl holding a round glass ball of water up in the beam, a grey-bearded scholar crouched below, peering up.",
-   "Zainab sitting on the dusty floor with her back to the shutter, below the glass ball on a stool, a jewel of red light glowing at its edge.",
+   "PERSON: A girl sits on a dusty storeroom floor with her back to the shutter, looking up at a glass ball on a stool. A bright red jewel of light glows at the ball's edge. Dark room, one thin beam of sun.",
    "The scholar and the girl lying side by side on the floor, both looking up at the ball, one colour each.",
-   "A great rainbow over a city of domes and drying cloth, Zainab and Maryam in the lane, each pointing."
+   "PERSON: A great rainbow arching over a city of domes and washing hung to dry. Two girls stand in a lane below, each pointing up at it. Soft sky, warm stone buildings, bright rainbow stripes."
   ]
  },
  "games": [
@@ -1617,7 +1638,8 @@
      "kid": "Now say three things. Say what you think. Say what you saw. Say why it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: sunlight always splits into the same colours in the same order. What I saw: with every way we tried, red was at one end and violet at the other. Why: the colours are in the sunlight, and each one bends by its own amount."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Water Prism: do the colours ever change order?\": clear smooth glass, small flat mirror and a shallow tray or baking dish of water, glass prism, white paper or a white wall, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1729,7 +1751,8 @@
      "kid": "Now say three things. Say what you think. Say what you saw. Say why it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: you only see a rainbow with the Sun behind you. What I saw: facing the Sun there was no rainbow, but with the Sun behind me there was a bow around my shadow's head. Why: the drops bounce the light back towards the side the Sun is on, split into colours."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Your Own Rainbow with a Spray\": plant spray bottle that makes a fine mist, sunny morning before 9 o'clock, dark background. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1846,7 +1869,8 @@
      "kid": "Now say three things. Say what you think. Say what you saw. Say why it happened.",
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: all the rainbow colours together look white. What I saw: the rainbow disc looked pale white when it spun, but the all-red disc stayed red. Why: when all the colours reach my eye together, my eye mixes them into white, like sunlight."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Newton's Wheel: spin the colours back into white\": stiff card, steel tumbler or small bowl, bright felt pens or colour pencils, short pencil or a toothpick, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1982,7 +2006,8 @@
      ],
      "think": "The leaf was green again in room light. Did the leaf change, or did the light?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch a Rainbow on the Floor\": clear, sheet of white paper, sunny windowsill or table edge, green leaf, red cellophane or a see-through red sweet wrapper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2092,7 +2117,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: the red sheet only lets red light through. What I saw: with the red sheet, the green and blue disappeared from the paper. Why: sunlight has all the colours, and the red sheet absorbed most colours except red."
     }
    ],
-   "problem": "A coloured see-through sheet lets some colours of light pass and absorbs most of the others. You hold a red, a green and a blue sheet in the sunbeam, and see which colours are left on the paper."
+   "problem": "A coloured see-through sheet lets some colours of light pass and absorbs most of the others. You hold a red, a green and a blue sheet in the sunbeam, and see which colours are left on the paper.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Colour Filters: let only one colour through\": red, glass of water in sunlight, white paper, torch, green leaf. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2176,7 +2202,8 @@
      "parent": "The ridges send different colours towards your eye as you tilt the feather. Paint would stay the same colour from every side."
     }
    ],
-   "problem": "Soap bubbles and CDs show rainbow colours too, but they make them in a different way from a prism. Bubbles use a very thin layer of soap. A CD uses tiny grooves. In this activity you look for these colours and find out what they have in common."
+   "problem": "Soap bubbles and CDs show rainbow colours too, but they make them in a different way from a prism. Bubbles use a very thin layer of soap. A CD uses tiny grooves. In this activity you look for these colours and find out what they have in common.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Bubble and CD Rainbows\": soap bubble mixture: a little dish soap in a cup of water, straw or bubble wand, old CD or DVD, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2291,7 +2318,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: the rainbow does not have an exact number of colours. What I saw: we counted 5, 6 and 7 on the same strip. Why: the colours fade into each other with no edges, so we each drew our lines in different places."
     }
    ],
-   "problem": "Books say a rainbow has seven colours. Each person marks where they think each colour starts and stops on the same strip, and then you compare. Do you all draw the lines in the same places?"
+   "problem": "Books say a rainbow has seven colours. Each person marks where they think each colour starts and stops on the same strip, and then you compare. Do you all draw the lines in the same places?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Does Green End? Counting the colours\": strip of colours made by a mirror in a tray of water or a prism, sheet of thin plain paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2395,7 +2423,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: the sunset is red because the blue light is scattered away. What I saw: every noon square was blue and every sunset square was orange or red. Why: sunlight has all colours, and at sunset it travels through so much air that mostly red and orange are left."
     }
    ],
-   "problem": "Sunlight holds all the colours. The noon sky looks blue, and the sunset sky looks orange or red. For five days you record both, and then you work out why the colours change."
+   "problem": "Sunlight holds all the colours. The noon sky looks blue, and the sunset sky looks orange or red. For five days you record both, and then you work out why the colours change.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Sky Colour Diary\": notebook and colour pencils, window. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2516,7 +2545,8 @@
      "parent": "This is called claim, evidence and reasoning. Any honest answer with all three parts is good. A good answer sounds like this. What I think: different lamps have different rainbows. What I saw: daylight was smooth, the tubelight, if I found one, had bright lines and the candle was mostly red and yellow. Why: each kind of light is made in its own way, by different atoms."
     }
    ],
-   "problem": "A spectroscope is a box that spreads light into its colours so you can study them. Different lamps give different patterns of colours. You build one and compare the Sun's light, a bulb, a tubelight and a candle."
+   "problem": "A spectroscope is a box that spreads light into its colours so you can study them. Different lamps give different patterns of colours. You build one and compare the Sun's light, a bulb, a tubelight and a candle.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shoebox Spectroscope: the rainbows of lamps\": shoebox or cereal box, old CD or DVD, two pieces of card and black tape, scissors and glue, colour pencils and a notebook, diffraction grating glasses. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2604,7 +2634,8 @@
      "think": "Which change made your rainbow widest? Why did that change work?",
      "parent": "A good answer is moving the wall further away. The colours leave the water at different angles, so the further they travel, the wider apart they spread."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Biggest Rainbow Indoors\": glass of water, torch, white paper or a white wall, ruler, things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2680,7 +2711,8 @@
      "think": "Why do we hardly ever see a rainbow at noon?",
      "parent": "At noon the Sun is high. Then the middle of the rainbow's circle is far below the ground, so the whole bow is hidden."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rainbow Forecaster\": sheet of card and colour pencils, compass, your notes from the spray rainbow test. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -2862,7 +2894,8 @@
    ],
    "a": 0,
    "why": "Each kind of atom makes its own lines in a spectrum. Cecilia Payne used this in 1925 to show stars are mostly hydrogen and helium. Nobody can visit a star. Stars are much too far away and too hot.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2875,7 +2908,8 @@
    ],
    "a": 3,
    "why": "Each drop sends each colour to one place. When you move, different drops make your rainbow, so the bow moves with you. Even a rainbow in a spray moves when you move.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",

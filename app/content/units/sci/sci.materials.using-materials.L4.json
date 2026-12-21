@@ -32,13 +32,13 @@
    "term": "Trade-off",
    "meaning": "When getting more of one good thing means getting less of another. Every material choice is a trade-off.",
    "example": "A thicker steel plate is stronger but heavier. A thinner plate is lighter but weaker.",
-   "art": "A balance with strong on one side and light on the other, tipping toward strong."
+   "art": "Two steel plates side by side on a balance: one thick, drawn heavy, labelled 'stronger, heavier', and one thin, drawn light, labelled 'lighter, weaker', with the scale tipped slightly to the thick plate."
   },
   {
    "term": "Braille",
    "meaning": "A way of writing with raised dots that a person reads by touch with the fingers. Louis Braille, who was blind himself, made it in France in the 1800s.",
    "example": "Many books for blind children are printed on thick paper with Braille dots.",
-   "art": "A fingertip reading a row of raised dots on a thick card."
+   "art": "A thick card with a row of raised Braille dots shown in large size, with a fingertip resting on the dots, beside a small closed book with the same dots on its cover, on a plain table."
   },
   {
    "term": "Decision matrix",
@@ -187,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "Five cups in a row, steel, glass, paper, clay and plastic, each with two small icons showing one thing it is good at and one thing it is bad at.",
-   "context": "A steel cup, a paper cup, a clay cup and a plastic cup each have a weak side. This card explains why no material is best at everything, and what that means for choosing."
+   "context": "A steel cup, a paper cup, a clay cup and a plastic cup each have a weak side. This card explains why no material is best at everything, and what that means for choosing.",
+   "tier": "req"
   },
   {
    "concept": "A decision matrix: scoring materials for a job",
@@ -201,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A table on paper with four rows for materials and four columns for needs, numbers in each box and a total on the right, with one total circled.",
-   "context": "Choosing by feeling can be unfair. This card shows how a table of scores helps you compare materials on many needs at once."
+   "context": "Choosing by feeling can be unfair. This card shows how a table of scores helps you compare materials on many needs at once.",
+   "tier": "req"
   },
   {
    "concept": "The same job in a different place needs a different material",
@@ -215,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "Three houses side by side: a mud house with thick walls in a desert, a sloping tiled roof house in a rainy hill village and a stone house with small windows in a cold mountain town.",
-   "context": "The same job can ask for a different material in a different place. This card explains how place, people and price change the choice."
+   "context": "The same job can ask for a different material in a different place. This card explains how place, people and price change the choice.",
+   "tier": "req"
   },
   {
    "concept": "Composites: two weak things that make a strong one",
@@ -230,7 +233,8 @@
    "perspectives": [],
    "art": "A mud brick cut open to show straw fibres inside it, with a crack starting from one side and stopping when it meets a straw fibre.",
    "context": "Mixing two weak materials can give one strong one. This card explains how a composite works, with the fibre and the matrix.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "rec"
   },
   {
    "concept": "Alloys: why mixing metals makes them harder",
@@ -244,7 +248,8 @@
    ],
    "perspectives": [],
    "art": "A stack of oranges sliding easily, and the same stack with a few marbles jammed between the layers so it will not slide, beside a bar of bronze.",
-   "context": "Metals are often mixed on purpose. This card explains what an alloy is, and why the mix is harder than the metals alone."
+   "context": "Metals are often mixed on purpose. This card explains what an alloy is, and why the mix is harder than the metals alone.",
+   "tier": "req"
   },
   {
    "concept": "The whole life of a thing: source, making, use and after",
@@ -258,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four pictures joined by arrows: a cotton field, a factory loom, a child carrying a bag, and a heap of old cloth being shredded for compost.",
-   "context": "A bag costs a few rupees at the shop, but that is only part of its story. This card explains how to look at the whole life of an object."
+   "context": "A bag costs a few rupees at the shop, but that is only part of its story. This card explains how to look at the whole life of an object.",
+   "tier": "req"
   },
   {
    "concept": "What happens after: rot, rust, remake or stay",
@@ -272,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "Four paths leaving a pile of used things: one to soil with a seedling, one to a rusty heap, one to a furnace and back to a new can, and one to a long dusty road with tiny specks along it.",
-   "context": "Throwing a thing away does not make it vanish. This card explains the four things that can happen to a material after we finish with it."
+   "context": "Throwing a thing away does not make it vanish. This card explains the four things that can happen to a material after we finish with it.",
+   "tier": "rec"
   },
   {
    "concept": "Can plastic be eaten? The race against plastic waste",
@@ -298,7 +305,8 @@
     }
    ],
    "art": "A magnified view of a bacterium cutting a long chain of plastic into small pieces, beside a plastic bottle.",
-   "context": "Plastic lasts a very long time. This card is about the discovery of a bacterium that can eat one kind of plastic, and what scientists still argue about."
+   "context": "Plastic lasts a very long time. This card is about the discovery of a bacterium that can eat one kind of plastic, and what scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Old choices, tested by long use",
@@ -312,7 +320,8 @@
    ],
    "perspectives": [],
    "art": "A grandmother in a kitchen serving rice on a banana leaf, with a clay pot of water and a coir mat on the floor beside her.",
-   "context": "Long before plastic and factories, people chose materials by trying them for generations. This card explains why many old choices were wise, and why they still need testing."
+   "context": "Long before plastic and factories, people chose materials by trying them for generations. This card explains why many old choices were wise, and why they still need testing.",
+   "tier": "rec"
   },
   {
    "concept": "The Iron Pillar of Delhi: why has it hardly rusted?",
@@ -338,7 +347,8 @@
     }
    ],
    "art": "A tall iron pillar in a courtyard in front of an old stone gateway, with a visitor looking up at it, and a magnified circle showing a thin skin on the surface.",
-   "context": "A pillar made of iron has stood in Delhi for about 1,500 years without rusting through. This card explains the ideas about why, and why the question is still open."
+   "context": "A pillar made of iron has stood in Delhi for about 1,500 years without rusting through. This card explains the ideas about why, and why the question is still open.",
+   "tier": "opt"
   },
   {
    "concept": "A material's real cost can show up later",
@@ -352,7 +362,8 @@
    ],
    "perspectives": [],
    "art": "A row of roofs of houses with a magnified view of tiny fibres, and a doctor's notebook showing a long-term study.",
-   "context": "A material that does a job well today may cause trouble many years later. This card explains why engineers now look at the long term."
+   "context": "A material that does a job well today may cause trouble many years later. This card explains why engineers now look at the long term.",
+   "tier": "rec"
   },
   {
    "concept": "Cost per use: why the cheapest is not always cheapest",
@@ -367,7 +378,8 @@
    "perspectives": [],
    "art": "Two price tags, one with a big number beside a short row of tick marks and one with a small number beside a long row of tick marks.",
    "context": "A cheap thing that breaks can cost more in the end. This card explains cost per use, a fair way to compare what we buy.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "rec"
   },
   {
    "concept": "Reduce, reuse, repair, recycle: which comes first?",
@@ -381,7 +393,8 @@
    ],
    "perspectives": [],
    "art": "A ladder of four steps with a child climbing: reduce at the bottom, then reuse, repair and recycle at the top, each step with a small picture.",
-   "context": "People often say 'recycle', but it is the last choice, not the first. This card explains the order of four steps and why."
+   "context": "People often say 'recycle', but it is the last choice, not the first. This card explains the order of four steps and why.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -830,75 +843,147 @@
      "items": [
       {
        "f": "1. A banana leaf plate.",
-       "b": "Rots. It breaks down in a few weeks in damp soil."
+       "b": "Rots. It breaks down in a few weeks in damp soil.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2. A steel katori.",
-       "b": "Remade. Steel can be melted and made into new things again and again. A katori can also be used for decades."
+       "b": "Remade. Steel can be melted and made into new things again and again. A katori can also be used for decades.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3. A glass bottle.",
-       "b": "Remade. Glass can be melted and made into new bottles with little loss. It can also be washed and refilled."
+       "b": "Remade. Glass can be melted and made into new bottles with little loss. It can also be washed and refilled.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4. A sheet of newspaper.",
-       "b": "It can rot or be remade. In damp soil it rots in weeks to months. It can also be pulped and made into paper a few times, getting weaker each time."
+       "b": "It can rot or be remade. In damp soil it rots in weeks to months. It can also be pulped and made into paper a few times, getting weaker each time.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5. A thin plastic carry bag.",
-       "b": "Stays a very long time. It breaks into tiny pieces but does not rot. In some places it can be recycled."
+       "b": "Stays a very long time. It breaks into tiny pieces but does not rot. In some places it can be recycled.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6. A cotton shirt.",
-       "b": "Rots, but slowly. In warm damp soil it can take months to years. Old cotton can also be shredded and made into new paper or cloth."
+       "b": "Rots, but slowly. In warm damp soil it can take months to years. Old cotton can also be shredded and made into new paper or cloth.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "7. A polyester shirt.",
-       "b": "Stays a very long time. It is a plastic, and it also sheds tiny threads called microplastics each time it is washed."
+       "b": "Stays a very long time. It is a plastic, and it also sheds tiny threads called microplastics each time it is washed.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "8. A sheet of kitchen aluminium foil.",
-       "b": "Remade. Aluminium can be melted and made into new things again and again. Clean foil is easier to recycle."
+       "b": "Remade. Aluminium can be melted and made into new things again and again. Clean foil is easier to recycle.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "9. A coconut shell.",
-       "b": "Rots, slowly. It is hard, so it can take many months to years. It can also be reused as a ladle or a bowl, or burned as fuel."
+       "b": "Rots, slowly. It is hard, so it can take many months to years. It can also be reused as a ladle or a bowl, or burned as fuel.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "10. A plastic water bottle made of PET.",
-       "b": "It can be remade, or it stays. In many places PET bottles are melted and made into new things. If nobody collects the bottle, experts say it stays for hundreds of years. Nobody has watched one for long enough to see it break down fully."
+       "b": "It can be remade, or it stays. In many places PET bottles are melted and made into new things. If nobody collects the bottle, experts say it stays for hundreds of years. Nobody has watched one for long enough to see it break down fully.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "11. A clay kullad.",
-       "b": "Stays, but harmlessly. Fired clay does not rot, and it breaks into clay pieces that join the soil. Archaeologists still dig up clay pieces from thousands of years ago."
+       "b": "Stays, but harmlessly. Fired clay does not rot, and it breaks into clay pieces that join the soil. Archaeologists still dig up clay pieces from thousands of years ago.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "12. A banana peel.",
-       "b": "Rots. It breaks down in days to weeks, and feeds the soil."
+       "b": "Rots. It breaks down in days to weeks, and feeds the soil.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "13. An iron nail.",
-       "b": "Rusts. In damp air it slowly turns to rust. It can also be collected as scrap and melted."
+       "b": "Rusts. In damp air it slowly turns to rust. It can also be collected as scrap and melted.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "14. A woollen sweater.",
-       "b": "Rots, slowly. Wool is made by sheep, so living things can break it down. It can take months to years."
+       "b": "Rots, slowly. Wool is made by sheep, so living things can break it down. It can take months to years.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "15. A foam cup.",
-       "b": "Stays a very long time. It is a plastic foam, and it breaks into tiny pieces but does not rot."
+       "b": "Stays a very long time. It is a plastic foam, and it breaks into tiny pieces but does not rot.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "16. A wooden spoon.",
-       "b": "Rots, slowly. It can take years in damp soil. A wooden spoon can also be reused for years in the kitchen."
+       "b": "Rots, slowly. It can take years in damp soil. A wooden spoon can also be reused for years in the kitchen.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "17. A tin food can made of steel.",
-       "b": "Rusts and is remade. A steel can will rust in damp soil, and it can also be collected and melted into new steel."
+       "b": "Rusts and is remade. A steel can will rust in damp soil, and it can also be collected and melted into new steel.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "18. A paper cup with a plastic lining.",
-       "b": "Tricky. The paper rots, but the thin plastic lining stays. It is hard to recycle because the two layers are stuck together."
+       "b": "Tricky. The paper rots, but the thin plastic lining stays. It is hard to recycle because the two layers are stuck together.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "19. A leather chappal.",
@@ -1258,7 +1343,8 @@
      },
      "context": "In this step, you look at how the bar failed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Paper and Paste: is a layered bar stronger than its parts?\": 4 sheets of old newspaper, 6 level tablespoons of maida or plain wheat flour, plastic carry bag, few tissue paper shreds or cotton wool fibres, scissors used by a grown-up, tray or board, 2 piles of books of equal height. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1473,7 +1559,8 @@
      "parent": "A good claim: the banana peel and the newspaper rotted fastest because they come from plants, and bacteria and fungi can break down plant material. The foil and the plastic did not change in two weeks. Remind your child that cotton also comes from a plant, but is slower.",
      "context": "In this step, you sort the scraps and say what you can honestly claim."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Burial Test: what does soil do to our scraps?\": 7 clear plastic or glass cups or jars, soil from a flowerpot or a garden, piece of cotton cloth, spare 5 centimetre piece of each of the cloths, marker and sticky tape, washing-up gloves and a plate, spoon of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1602,7 +1689,8 @@
      "parent": "With 2 to 4 children, each child does one job's matrix, then they swap and check each other's sums. A good point to discuss: the scores are your judgement, not facts. Two families could disagree. Ask: what would make you change a score?",
      "context": "In this step, you score the same cups for a second job. The winner may change."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Score the Cup: a decision matrix for a drinking cup\": 4 different cups from the kitchen: a steel tumbler, jug of hot water, paper napkin and a plate, paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1713,7 +1801,8 @@
      },
      "context": "In this step, you write the open questions. Knowing what we do not know is part of the science."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Follow a Thing: from the ground to the bin\": one object from home: a steel katori, four sheets of paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1801,7 +1890,8 @@
      },
      "context": "In this step, you compare old and new choices fairly."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask a Grandparent: what did people use before plastic?\": grandparent, paper and a pencil, camera or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1911,7 +2001,8 @@
      },
      "context": "In this step, you compare the mends."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Mend It: three ways to fix a torn paper strip\": 10 strips of newspaper, scissors used by a grown-up, spoonful of flour paste and a small scrap of paper, bucket or a mug with a handle and a loop of string, jug or bottle of water and a measuring cup or a glass, 2 pencils or sticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2003,7 +2094,8 @@
      },
      "context": "In this step, you explain what you found."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Desks: one school in Chennai, one in Leh\": paper and a pencil, Decision Matrix from Score the Cup. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2157,7 +2249,8 @@
      },
      "context": "In this step, you test the new paper against the old."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Recycled Paper: make new paper from old paper\": about 6 sheets of old newspaper or used paper without glossy print, big bowl and water, masher such as a potato masher, fine mesh, old towel or cloth, ruler, 2 pencils or sticks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2261,7 +2354,8 @@
      },
      "context": "In this step, you compare your designs and look at the trade-off."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Bowl: hold 100 millilitres for ten minutes with nothing but leaves\": large leaves such as banana, toothpicks or thin dry sticks, cotton thread or jute string, measuring cup or a medicine cup marked in millilitres, paper napkin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2384,7 +2478,8 @@
      "parent": "A smaller pile is a good result. A pile that is the same is also a good result, because you found out what is hard to change.",
      "context": "In this step, you check whether the changes worked."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Zero-Bin Day: one day of everything we throw away\": big basket or bucket and a few trays or bowls, washing-up gloves and a spoon, paper and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

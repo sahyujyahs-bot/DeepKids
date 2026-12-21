@@ -204,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "A plate of idli, sambar and chutney with four coloured labels pointing at the foods: a green leaf for plants, a cow for animals, a mushroom for fungi and microbes, a salt crystal and water drop for the Earth.",
-   "context": "This card explains the main idea of the whole unit: what food is, and the four kinds of places it comes from."
+   "context": "This card explains the main idea of the whole unit: what food is, and the four kinds of places it comes from.",
+   "tier": "req"
   },
   {
    "concept": "Which part of the plant are we eating?",
@@ -221,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "One big imaginary plant with each part labelled by a food: carrot at the root, sugarcane as the stem, palak leaves, a cauliflower flower, a mango fruit and a pile of moong seeds.",
-   "context": "Plants give us most of our food. This card shows that we eat every part of a plant, with some surprises from the vegetable basket and the masala box."
+   "context": "Plants give us most of our food. This card shows that we eat every part of a plant, with some surprises from the vegetable basket and the masala box.",
+   "tier": "req"
   },
   {
    "concept": "Is a tomato a fruit or a vegetable?",
@@ -246,7 +248,8 @@
     }
    ],
    "art": "A tomato in the middle, with a botanist pointing at its seeds on one side and a cook stirring it into a curry on the other.",
-   "context": "Is a tomato a fruit or a vegetable? This card shows that the answer depends on who is doing the sorting."
+   "context": "Is a tomato a fruit or a vegetable? This card shows that the answer depends on who is doing the sorting.",
+   "tier": "opt"
   },
   {
    "concept": "Food from animals, and what the animals ate",
@@ -260,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "A cow eating grass, a hen pecking grain and a bee on a flower, each with an arrow to a food: a glass of milk, an egg, a jar of honey.",
-   "context": "This card is about foods that come from animals, and what those animals ate to make them."
+   "context": "This card is about foods that come from animals, and what those animals ate to make them.",
+   "tier": "req"
   },
   {
    "concept": "Food made by fungi and microbes",
@@ -274,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "A zoom: a bowl of curd, then a spoonful, then a crowd of tiny rod-shaped bacteria under a microscope.",
-   "context": "Some foods are made with the help of living things far too small to see. This card is about fungi, like mushrooms, and microbes, like the bacteria in curd."
+   "context": "Some foods are made with the help of living things far too small to see. This card is about fungi, like mushrooms, and microbes, like the bacteria in curd.",
+   "tier": "rec"
   },
   {
    "concept": "Salt and water: food that was never alive",
@@ -287,7 +292,8 @@
    ],
    "perspectives": [],
    "art": "Workers raking white heaps of salt in a flat salt pan under a hot Sun, with a glass of water in the corner.",
-   "context": "Almost all food comes from living things. This card is about the two that do not: salt and water."
+   "context": "Almost all food comes from living things. This card is about the two that do not: salt and water.",
+   "tier": "opt"
   },
   {
    "concept": "Every food chain begins with a plant, and every plant begins with the Sun",
@@ -301,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "Three chains of pictures, each starting from the same Sun at the top. Grass to cow to milk. Algae to small fish to big fish. Mustard flower to bee to honey. All end at one child's plate.",
-   "context": "This card follows foods backwards, from your plate to the place where every food chain begins."
+   "context": "This card follows foods backwards, from your plate to the place where every food chain begins.",
+   "tier": "req"
   },
   {
    "concept": "What plants make their food from",
@@ -314,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A willow tree growing in a pot over five drawings, the tree getting huge while a weighing scale under the pot stays almost the same.",
-   "context": "Plants make almost all of our food. But what do plants make their food from? This card tells the answer, and how a scientist tested it."
+   "context": "Plants make almost all of our food. But what do plants make their food from? This card tells the answer, and how a scientist tested it.",
+   "tier": "req"
   },
   {
    "concept": "What is inside a seed",
@@ -329,7 +337,8 @@
    ],
    "perspectives": [],
    "art": "A soaked chana split open in a palm, with the tiny curled baby plant and their two fat food halves labelled.",
-   "context": "Most of the food we eat is seeds: grains, dals and nuts. This card shows what is really inside a seed."
+   "context": "Most of the food we eat is seeds: grains, dals and nuts. This card shows what is really inside a seed.",
+   "tier": "rec"
   },
   {
    "concept": "You are built out of your food",
@@ -342,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "A child eating rice, with a dotted line of tiny glowing atoms going from the plate into the child's arm, and a faint star far behind them.",
-   "context": "This card follows food after you eat it. It shows that your body is built and rebuilt out of what you eat."
+   "context": "This card follows food after you eat it. It shows that your body is built and rebuilt out of what you eat.",
+   "tier": "opt"
   },
   {
    "concept": "Life with no sunlight: food at the bottom of the sea",
@@ -355,7 +365,8 @@
    ],
    "perspectives": [],
    "art": "A black smoking chimney on the dark sea floor, with red-plumed tube worms, white crabs and a small yellow submarine shining its lights.",
-   "context": "Earlier cards said almost every food chain starts with sunlight. This card is about the amazing exception, found at the bottom of the sea in 1977."
+   "context": "Earlier cards said almost every food chain starts with sunlight. This card is about the amazing exception, found at the bottom of the sea in 1977.",
+   "tier": "rec"
   },
   {
    "concept": "Six tastes or five? Old Indian knowledge meets today's science",
@@ -380,7 +391,8 @@
     }
    ],
    "art": "A thali with six small katoris of tasting foods, and a magnified tongue beside it showing tiny taste buds.",
-   "context": "Old Indian books named six tastes. This card compares that old list with what taste scientists say today."
+   "context": "Old Indian books named six tastes. This card compares that old list with what taste scientists say today.",
+   "tier": "rec"
   },
   {
    "concept": "Eating with the seasons and the place",
@@ -408,7 +420,8 @@
     }
    ],
    "art": "A circle of six seasons around a map of India, each season with a little basket of its own fruits and vegetables.",
-   "context": "Families in India have long eaten different foods in different seasons and places. This card looks at what science says about that old knowledge."
+   "context": "Families in India have long eaten different foods in different seasons and places. This card looks at what science says about that old knowledge.",
+   "tier": "rec"
   },
   {
    "concept": "How people started farming, and how our kitchen travelled the world",
@@ -421,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "A world map with dotted ship routes: chilli, potato and tomato sailing from the Americas to India, black pepper sailing from Kerala to Rome, and ragi walking from East Africa.",
-   "context": "Where did our crops first come from? This card is about how farming began, and how foods travelled the world to reach an Indian kitchen."
+   "context": "Where did our crops first come from? This card is about how farming began, and how foods travelled the world to reach an Indian kitchen.",
+   "tier": "opt"
   },
   {
    "concept": "How will everyone be fed in the future?",
@@ -451,7 +465,11 @@
     }
    ],
    "art": "A farmer standing between two fields: one of tall wheat with a water pump, and one of mixed millets, pulses and trees.",
-   "context": "Feeding billions of people is one of the biggest problems in the world. This card looks at how India solved one food crisis, and why people still argue about what to do next."
+   "context": "Feeding billions of people is one of the biggest problems in the world. This card looks at how India solved one food crisis, and why people still argue about what to do next.",
+   "tier": "opt",
+   "quiz": [
+    18
+   ]
   }
  ],
  "agreed": [
@@ -641,8 +659,8 @@
    "A grand room with tall shelves full of small paper seed packets, people in coats and scarves working by lamplight.",
    "A girl with a lamp and a broom kneeling on the floor, gathering spilled peas into her lap.",
    "A remembered close-up: a split pea in a mother's hand, a tiny curled baby plant beside the two fat halves.",
-   "A tied paper packet with '47. All here.' written on it, and small initials beside the number.",
-   "A pea plant climbing a stick in a sunny garden, their pods full."
+   "A tied brown paper packet with the words 47. All here. written on it, and small initials beside the number. A string around it. Plain table, notebook style.",
+   "A pea plant climbing a stick in a sunny garden, its pods full and green. Rich brown soil, a few leaves, light sky. Notebook style, flat colours."
   ]
  },
  "games": [
@@ -1970,7 +1988,8 @@
      "art": "A child gently tilting a katori of set curd that holds its shape, with a runny katori of milk beside it.",
      "caption": "4. In the morning, tilt each one. Does it flow, wobble or hold?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Milk to Curd: what do curd bacteria need?\": milk, 3 clean steel katoris of the same size, fresh curd from yesterday, spoon, warm corner of the kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2158,7 +2177,8 @@
      "art": "A close-up of the wet plate with seeds showing little white roots, and a ruler beside the longest one.",
      "caption": "3. Each day, count the seeds with a white root. Measure the longest."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sprouting Moong: do seeds need water to grow?\": whole green moong, kitchen scale, 2 steel plates and 2 clean cotton cloths or handkerchiefs, bowl of water and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2293,7 +2313,8 @@
      "art": "The same plate after testing: some pieces with blue-black spots, some still orange-brown.",
      "caption": "3. Blue-black means starch. Orange-brown means no starch."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Iodine Test: which foods have starch?\": iodine solution from the chemist, small cup of water, steel plate, small pieces of: raw potato. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2383,7 +2404,8 @@
      "art": "The four plates full: the plant plate piled high, the animal and tiny life plates with a few things, the Earth plate with salt and water.",
      "caption": "3. Count each plate. Which has the most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kitchen Detective: plant, animal, tiny life or Earth?\": 4 plates or trays, about 20 small things from the kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2481,7 +2503,8 @@
      "art": "An opened pea pod in a child's palm with six round peas inside.",
      "caption": "3. Open a pea pod. Count the seeds inside."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Plant-Part Thali: root, stem, leaf, flower, fruit, seed\": big steel thali or tray, vegetable basket and the masala box, one pea pod or one bhindi. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2570,7 +2593,8 @@
      "art": "The finished page with four chains, all ending at one big Sun on the left.",
      "caption": "3. Every chain ends at the Sun. Count the people who helped."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Trace Your Dinner Back to the Sun\": big sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2658,7 +2682,8 @@
      "art": "A child's drawing of six tastes in a circle, each marked with a small tongue or a small hand.",
      "caption": "3. Mark each one: a real taste, or a feeling?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Six-Taste Plate\": tiny tastes on a steel plate: a crumb of jaggery, glass of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2733,7 +2758,8 @@
      "art": "An outline map of India with little drawings of an apple in the north, oranges in Nagpur, coconuts in Kerala and onions in Maharashtra.",
      "caption": "3. Mark on a map where some foods grew."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seasons at the Vegetable Cart\": notebook and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2806,7 +2832,8 @@
      "art": "A world map with arrows from the Americas, Africa and West Asia all pointing to an Indian kitchen.",
      "caption": "3. Count how many travelled across the world to reach your kitchen."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Travelling Masala Box: a family recipe\": elder. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2979,7 +3006,8 @@
      "art": "A child snipping green methi microgreens with scissors into a steel bowl.",
      "caption": "4. On day 10, harvest the sunny greens and eat them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Windowsill Farm: greens grown in light and in the dark\": methi seeds or whole moong from the kitchen, 2 shallow trays or old containers with small holes poked in the bottom, soil from a potted plant, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3067,7 +3095,8 @@
      "art": "After a week: the open plate with swollen, sprouting seeds, and the sealed dabba with dry, whole seeds.",
      "caption": "3. After a week, count the dry, whole seeds in each."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Seed Safe\": 50 moong seeds, jars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3152,7 +3181,8 @@
      "art": "A child's drawn menu card with three meals, each food linked by an arrow to a lamp, a seed packet or a tank of green algae.",
      "caption": "3. Lay out where each food's energy starts."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Dinner on Mars\": paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3423,7 +3453,8 @@
    ],
    "a": 1,
    "why": "Water and warmth start a seed growing. Kept dry and cold, the baby plant inside stays dormant and alive for a very long time. Picking 'to kill the seeds' is the opposite of the plan. A dead seed can never be grown again.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 15
   }
  ],
  "applications": [

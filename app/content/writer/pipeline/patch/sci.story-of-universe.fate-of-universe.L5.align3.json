@@ -1,0 +1,20 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Read out these 14 statements, one for each card. Measured: the age of the universe, about 13.8 thousand million years. The expansion is speeding up. Ordinary matter is about 5 parts in 100. Far galaxies show stretched light. Andromeda comes towards us. Best guess: the Sun swells in about 5 thousand million years. A steady push and a cold ending. A weakening push, a hint at 3 to 4 sigma. The big rip timeline, a worked example. The last stars forming in a lakh crore years. Cannot be measured: other universes. A bounce before our beginning."
+  },
+  {
+   "op": "set",
+   "path": "terms.26.meaning",
+   "value": "An idea that the universe always looks the same, because new stuff appears in the gaps as it grows, so it has no first day and no last."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.a",
+   "value": "Four frames in order, each showing something being pulled apart. First come groups of galaxies, then our galaxy, then the planets leaving the Sun, and last atoms."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tattvartha Sutra 5.21, Tao Te Ching 42 and Bhagavad Gita chapter 3: paraphrase, no quoted wording: needs a reader of the text.",
+    "Home trial still needed: coast times in the Push-Back Test, whether the LED glows or only flashes, and whether motor B turns in the two-motor test",
+    "Delhi Metro regenerative braking 'about 30 of every 100 units': not found on the Wikipedia page (12 Dec 2026); the text gives it as what the metro and its train makers report. Needs the metro's own figures.",
+    "Samkhya satkaryavada with the milk and curd example: paraphrase, needs a reader of the texts."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 12 confirmed, 0 corrected, 0 softened, 4 left."
+  }
+ ]
+}

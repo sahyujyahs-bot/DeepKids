@@ -51,7 +51,7 @@
    "term": "Timbre",
    "meaning": "The quality of a sound, which tells a flute from a violin even when both play the same note. It comes from which overtones are strong and which are weak. Say it TAM-ber.",
    "example": "A bansuri and a veena can play the same note, and you can still tell which is which.",
-   "art": "A flute and a veena playing the same note, with two different bar charts of overtones beside them."
+   "art": "Two panels side by side. Left, a bansuri flute; right, a veena; both labelled with the same note. Under each, its own bar chart of overtones, tall and short bars in different patterns. Label: same note, different timbre."
   },
   {
    "term": "Resonance",
@@ -69,7 +69,7 @@
    "term": "Edge tone",
    "meaning": "A tone made when a stream of air hits a sharp edge. The air swirls to one side, then the other, and each swirl pushes the air around it.",
    "example": "A whistle, a bansuri and a bottle you blow across all make edge tones.",
-   "art": "A thin stream of air from lips hitting the sharp edge of a bottle's mouth, with small swirls drawn on either side."
+   "art": "Close side view of a bottle mouth. A thin stream of air from pursed lips crosses the open top and meets its sharp edge, swirling alternately up and down, with small round swirls drawn on each side of the edge."
   },
   {
    "term": "Vortex",
@@ -93,19 +93,19 @@
    "term": "Shock wave",
    "meaning": "A very strong pressure pulse that moves faster than sound. It is heard as a crack or a boom.",
    "example": "Thunder is a shock wave from the sudden heating of the air by lightning.",
-   "art": "A lightning bolt in the sky with a bright ring of squeezed air spreading from it."
+   "art": "A dark stormy sky over a Tamil village roof. A jagged lightning bolt strikes down, with a bright ring of squeezed air spreading outward from the bolt in widening circles. Label: shock wave."
   },
   {
    "term": "Vocal tract",
    "meaning": "The space above your vocal folds: the throat, the mouth and the nose. It shapes the buzz from your vocal folds into the sounds of speech.",
    "example": "When you change your mouth from 'ee' to 'oo', you change the shape of your vocal tract.",
-   "art": "A side view of a head with the throat, mouth and nose space shaded."
+   "art": "Side-view cross-section of a child's head in profile, mouth open. Throat, mouth and nose space shaded pale orange as one connected passage. Small label at the throat: vocal folds. Label over the shaded part: vocal tract."
   },
   {
    "term": "Vowel",
    "meaning": "A speech sound made with the mouth open, like 'ee', 'aa' or 'oo'. Each vowel has its own mouth shape, and the shape decides which overtones are strong.",
    "example": "Sing one note and change the mouth from 'ee' to 'oo'. The note stays the same and the vowel changes.",
-   "art": "Three mouth shapes drawn side by side, wide for 'ee', open for 'aa' and round for 'oo'."
+   "art": "Three round faces side by side in profile, simple line drawings of the mouth only: a wide flat mouth, an open tall mouth, and a small round mouth. Labels beneath: ee, aa, oo. Same musical note symbol above all three."
   },
   {
    "term": "Nodal line",
@@ -117,7 +117,7 @@
    "term": "Noise",
    "meaning": "A sound that mixes many pitches with no steady note. A hiss, a clap and the crash of waves are noise.",
    "example": "Air let out of a tyre makes a hiss, which is noise. A tuning fork makes a pure note, which is not noise.",
-   "art": "A pure note drawn as one smooth wave, beside a noise drawn as a jumble of many different wiggly lines."
+   "art": "Two panels. Left, a tuning fork with one smooth single sine wave beside it, labelled pure note. Right, a tyre valve letting air out, with a jumble of many tangled wiggly lines beside it, labelled noise."
   }
  ],
  "explanations": [
@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: a string being plucked, a bottle being blown across, a balloon bursting, and a damp finger squeaking on glass, each with small arrows showing the push on the air.",
-   "context": "This card gives the big picture of the unit: four different ways a sound can start. Each of the next cards takes one way and looks closely at it."
+   "context": "This card gives the big picture of the unit: four different ways a sound can start. Each of the next cards takes one way and looks closely at it.",
+   "tier": "req"
   },
   {
    "concept": "Pitch has a number: hertz",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A number line from 20 hertz to 20,000 hertz with small pictures at the right places: an elephant rumble, a man's voice, a child's voice, a mosquito, and a high squeak.",
-   "context": "A faster vibration gives a higher note. This card shows how scientists count that speed, and gives the numbers for things you know."
+   "context": "A faster vibration gives a higher note. This card shows how scientists count that speed, and gives the numbers for things you know.",
+   "tier": "req"
   },
   {
    "concept": "Shorter means higher, in exact ratios",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "Three strings of the same material, one full length, one half length and one two thirds length, with note names Sa, upper Sa and Pa beside them.",
-   "context": "Why does a shorter string sound higher, and by how much? This card gives the exact rule, and shows how it works for strings and for air columns."
+   "context": "Why does a shorter string sound higher, and by how much? This card gives the exact rule, and shows how it works for strings and for air columns.",
+   "tier": "req"
   },
   {
    "concept": "A note is many notes: overtones and timbre",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A plucked string drawn in four rows showing one, two, three and four loops, and a bar chart on the right showing how strong each is for two instruments.",
-   "context": "Two instruments can play the same note and still sound different. This card explains why, with overtones and timbre."
+   "context": "Two instruments can play the same note and still sound different. This card explains why, with overtones and timbre.",
+   "tier": "rec"
   },
   {
    "concept": "Air in a bottle: why tapping and blowing give opposite orders",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A glass bottle drawn twice: on the left being tapped with a spoon, with the glass wall and water shaking, and on the right being blown across, with the air column shaking.",
-   "context": "When you tap bottles with different amounts of water, the notes come in one order. This card explains why blowing across the same bottles reverses the order."
+   "context": "When you tap bottles with different amounts of water, the notes come in one order. This card explains why blowing across the same bottles reverses the order.",
+   "tier": "rec"
   },
   {
    "concept": "Sound from moving air: whistles, flutes and singing wires",
@@ -203,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A stream of air from a person's lips striking the sharp edge of a bansuri blowing hole, with small swirls on both sides, and a wire in the wind with a line of swirls trailing behind.",
-   "context": "A flute has no string and no skin, so what shakes? This card explains how a stream of air hitting an edge makes a note."
+   "context": "A flute has no string and no skin, so what shakes? This card explains how a stream of air hitting an edge makes a note.",
+   "tier": "rec"
   },
   {
    "concept": "Pops, cracks and booms: a sound without a steady vibration",
@@ -217,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "A pair of hands clapping with a ring of squeezed air spreading out, beside a lightning bolt with a larger ring, and a tiny shrimp in a rock pool with a bubble and a flash.",
-   "context": "Not every sound is a steady note. This card looks at pops, cracks and booms, which are made by one sudden push on the air."
+   "context": "Not every sound is a steady note. This card looks at pops, cracks and booms, which are made by one sudden push on the air.",
+   "tier": "rec"
   },
   {
    "concept": "Squeaks and screeches: sticking and slipping",
@@ -231,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A finger on a window with a magnified view of the skin gripping and slipping in tiny jumps, and a violin bow on a string with the same sticking and slipping drawn beside it.",
-   "context": "A squeak seems to come from nowhere. This card explains how rubbing makes a sound, and why it only happens when the grip is just right."
+   "context": "A squeak seems to come from nowhere. This card explains how rubbing makes a sound, and why it only happens when the grip is just right.",
+   "tier": "rec"
   },
   {
    "concept": "A voice is a buzz shaped by a space",
@@ -245,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A side view of a head with vocal folds buzzing at the throat, and the throat and mouth space shown as a bottle shape, with three different mouth shapes giving three vowels.",
-   "context": "Your vocal folds vibrate and make a buzz. This card shows how your throat, mouth and nose shape that buzz into words."
+   "context": "Your vocal folds vibrate and make a buzz. This card shows how your throat, mouth and nose shape that buzz into words.",
+   "tier": "rec"
   },
   {
    "concept": "Why do some pairs of notes sound sweet?",
@@ -274,7 +283,8 @@
     }
    ],
    "art": "Two tanpura strings played together with a smooth line between them, and two slightly mistuned strings with a wobbly line between them.",
-   "context": "Notes that blend well have simple ratios, like 2 to 1 and 3 to 2. This card asks the question that science has not settled: why do those notes feel sweet?"
+   "context": "Notes that blend well have simple ratios, like 2 to 1 and 3 to 2. This card asks the question that science has not settled: why do those notes feel sweet?",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -453,10 +463,10 @@
    "Where in your home might wind or breath across an opening make a sound?"
   ],
   "art": [
-   "A grand old Chettinad house with tall pillars and an open courtyard in the evening, and a long verandah with six big clay jars along the wall.",
+   "A grand old Chettinad house at evening: tall carved wooden pillars around an open courtyard under the sky, and a long back verandah. Six large clay rainwater jars stand in a row along the verandah wall, taller than a child.",
    "A girl with a torch and a notebook beside an old man, shining the light into the mouth of a tall clay jar.",
    "A girl leaning over a clay jar and blowing across its mouth, with an old watchman puffing his cheeks beside her.",
-   "The verandah at dusk in the south wind, with three jars glowing and faint curved sound lines rising from their mouths."
+   "The back verandah at dusk with a warm south wind shown as soft arrows. Six tall clay jars stand along the wall; three of them glow faintly, with curved sound lines rising from their open mouths into the dark."
   ]
  },
  "roots": {
@@ -570,15 +580,27 @@
      "items": [
       {
        "f": "A sitar string is plucked and rings.",
-       "b": "SOLID SHAKES. The string shakes and pushes the air around it."
+       "b": "SOLID SHAKES. The string shakes and pushes the air around it.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A temple bell is struck.",
-       "b": "SOLID SHAKES. The whole bell shakes for a long time."
+       "b": "SOLID SHAKES. The whole bell shakes for a long time.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tabla skin is tapped with the fingers.",
-       "b": "SOLID SHAKES. The stretched skin vibrates and pushes the air."
+       "b": "SOLID SHAKES. The stretched skin vibrates and pushes the air.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A person hums with their lips closed.",
@@ -586,23 +608,43 @@
       },
       {
        "f": "A tuning fork is tapped on a knee.",
-       "b": "SOLID SHAKES. The two prongs shake back and forth."
+       "b": "SOLID SHAKES. The two prongs shake back and forth.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone buzzes on a table.",
-       "b": "SOLID SHAKES. A small motor shakes the phone, and the phone shakes the table."
+       "b": "SOLID SHAKES. A small motor shakes the phone, and the phone shakes the table.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bansuri is played.",
-       "b": "AIR SHAKES IN A SPACE. A stream of air hits an edge, and the air column inside picks the note."
+       "b": "AIR SHAKES IN A SPACE. A stream of air hits an edge, and the air column inside picks the note.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone blows across the top of a bottle.",
-       "b": "AIR SHAKES IN A SPACE. The air in the bottle vibrates, and the amount of air sets the note."
+       "b": "AIR SHAKES IN A SPACE. The air in the bottle vibrates, and the amount of air sets the note.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A conch shell is blown.",
-       "b": "AIR SHAKES IN A SPACE. The player's buzzing lips set the air inside the shell shaking."
+       "b": "AIR SHAKES IN A SPACE. The player's buzzing lips set the air inside the shell shaking.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind moans across the top of an old hollow pole.",
@@ -610,7 +652,11 @@
       },
       {
        "f": "A police constable blows a whistle.",
-       "b": "AIR SHAKES IN A SPACE. The air stream hits an edge in the whistle and sets the air inside shaking."
+       "b": "AIR SHAKES IN A SPACE. The air stream hits an edge in the whistle and sets the air inside shaking.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child whistles with rounded lips.",
@@ -618,7 +664,11 @@
       },
       {
        "f": "A balloon bursts.",
-       "b": "SUDDEN POP. The stretched rubber snaps and the air gets one sudden push."
+       "b": "SUDDEN POP. The stretched rubber snaps and the air gets one sudden push.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Two hands clap.",
@@ -626,7 +676,11 @@
       },
       {
        "f": "Thunder rumbles after a lightning flash.",
-       "b": "SUDDEN POP. Lightning heats the air so fast that it makes a shock wave."
+       "b": "SUDDEN POP. Lightning heats the air so fast that it makes a shock wave.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whip is cracked.",
@@ -634,7 +688,11 @@
       },
       {
        "f": "A firecracker goes off down the road.",
-       "b": "SUDDEN POP. A lot of gas is released at once. It is also loud enough to hurt your ears, so stay far away."
+       "b": "SUDDEN POP. A lot of gas is released at once. It is also loud enough to hurt your ears, so stay far away.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper bag full of air is hit with a hand.",
@@ -642,7 +700,11 @@
       },
       {
        "f": "A door hinge squeaks as the door opens.",
-       "b": "RUB: STICK AND SLIP. The metal parts grip, slip and grip again very fast."
+       "b": "RUB: STICK AND SLIP. The metal parts grip, slip and grip again very fast.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A damp finger squeaks on a window.",
@@ -650,15 +712,27 @@
       },
       {
        "f": "A cricket sings in the evening.",
-       "b": "RUB: STICK AND SLIP. A rough edge on one wing is rubbed across ridges on the other."
+       "b": "RUB: STICK AND SLIP. A rough edge on one wing is rubbed across ridges on the other.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bow is drawn across a violin string.",
-       "b": "RUB: STICK AND SLIP. The sticky bow grips the string and lets go, and the string vibrates."
+       "b": "RUB: STICK AND SLIP. The sticky bow grips the string and lets go, and the string vibrates.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chalk screeches on a board.",
-       "b": "RUB: STICK AND SLIP. The chalk sticks and slips along the board."
+       "b": "RUB: STICK AND SLIP. The chalk sticks and slips along the board.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rubber slippers squeak on a wet bathroom floor.",
@@ -1007,7 +1081,8 @@
      "parent": "The booming note is the natural note of the air in the bottle. A voice is not strong enough to make an empty bottle ring, but you should hear one note get louder. Try with the other bottles. The fuller ones boom at higher notes. If the empty bottle's note is too low for your voice, try the fuller bottles first. The boom is gentle, so hold the bottle's mouth close to your lips and keep the room quiet. If you hear nothing, that is a fair result too, so write it down and move on.",
      "context": "In this step, you use your own voice to find the bottle's natural note."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Tap or Blow: which way do the notes go?\": 5 identical glass bottles with narrow necks, measuring cup with millilitre marks, water from the tap, wooden spoon, folded towel, tape, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1203,7 +1278,8 @@
      },
      "context": "In this step, you compare your totals and say why the damp finger is different."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Squeak Test: when does a finger squeak on glass?\": clean window pane that you can reach safely at ground level, small bowl of plain water, small bowl of water with a few drops of dish soap or hand wash, saucer with a drop of cooking oil, soft cloth or tissue, paper and a pencil, helper who listens with their eyes closed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1330,7 +1406,8 @@
      ],
      "context": "In this step, you talk about the sound that was hardest to place."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Four-Way Sound Hunt: shake, blow, pop or rub?\": notebook or sheet of paper with four columns: shake, pencil, steel tumbler or plate and a spoon, empty bottle, door with a hinge, paper bag. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1467,7 +1544,8 @@
      "context": "In this step, you count your results and say where vowels come from.",
      "parent": "With a group, each child takes a turn as speaker and as listener, and you compare their scores. Different people and rooms give different scores, and that is a real result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Whisper Vowels: can you hear 'ee' and 'oo' with no buzz?\": sheet of cardboard or a big book, three small slips of paper marked 'ee', paper and pencil, 2. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1588,7 +1666,8 @@
      ],
      "context": "In this step, you say what you found and link it to places you know."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pot That Hums Back: finding the hidden note of a space\": large empty steel pot, smaller steel vessel, small tiled bathroom or a small room with bare walls, paper and pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1724,7 +1803,8 @@
      "parent": "Expected: the amounts of water do not rise evenly. Notes are spaced by ratios, not by equal steps, and a bottle's note depends on its air volume in a more complicated way than a plain pipe. Do not worry if your numbers look uneven. The Dha bottle usually has roughly a third as much air in it as the Sa bottle, though this varies. If you have only a few bottles, play a three-note tune (Sa, Ga, Pa).",
      "context": "In this step, you play a tune for the family and study your table."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Bansuri Set: tune five bottles to play a scale\": 5 identical glass bottles with narrow necks, measuring cup with millilitre marks, water, harmonium, tape, folded towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1868,7 +1948,8 @@
      ],
      "context": "In this step, you link your tube to a bansuri."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Tube, Three Notes\": cardboard tube from a roll of kitchen foil or cling film, tape, little modelling clay or a ball of paper, pair of scissors, pencil, paper strip or a little tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

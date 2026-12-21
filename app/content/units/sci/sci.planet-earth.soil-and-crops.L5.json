@@ -43,7 +43,8 @@
     }
    ],
    "art": "Three fingers and thumbs rubbing three wet soils: one showing loose grains, one a smooth smear, and one a long thin ribbon of clay.",
-   "context": "This card gives the words for soil texture, which every later card on crops and erosion uses."
+   "context": "This card gives the words for soil texture, which every later card on crops and erosion uses.",
+   "tier": "req"
   },
   {
    "concept": "India's soils differ because the rock below and the rain above differ",
@@ -70,7 +71,8 @@
     }
    ],
    "art": "An outline map of India shaded in four colours for alluvial, black, red and laterite soils, with a small jar of each soil drawn beside its region.",
-   "context": "This card names India's main soils and says where each lies and why."
+   "context": "This card names India's main soils and says where each lies and why.",
+   "tier": "req"
   },
   {
    "concept": "Each crop needs her own soil, rainfall and temperature",
@@ -94,7 +96,8 @@
     }
    ],
    "art": "Five small panels, each with a crop and three little signs for temperature, rain and soil: rice, wheat, cotton, tea and ragi.",
-   "context": "This card links crops to the soils and climates of the card before."
+   "context": "This card links crops to the soils and climates of the card before.",
+   "tier": "req"
   },
   {
    "concept": "Crops are sorted by what people do with them: food, cash, plantation and horticulture crops",
@@ -117,7 +120,8 @@
     }
    ],
    "art": "Four baskets in a row labelled food, cash, plantation and horticulture, each holding its crops, with a coconut placed on the edge between two baskets.",
-   "context": "This card gives the four groups of crops used in India's school books and crop reports."
+   "context": "This card gives the four groups of crops used in India's school books and crop reports.",
+   "tier": "rec"
   },
   {
    "concept": "India has three crop seasons: kharif with the monsoon, rabi in the cool months, and zaid in between",
@@ -140,7 +144,8 @@
     }
    ],
    "art": "A circle divided into twelve months with three coloured bands for kharif, rabi and zaid, and small pictures of rice, wheat and watermelon on the bands.",
-   "context": "This card gives the three crop seasons and shows that the calendar shifts from region to region."
+   "context": "This card gives the three crop seasons and shows that the calendar shifts from region to region.",
+   "tier": "req"
   },
   {
    "concept": "Harvest festivals fall where the crop seasons end",
@@ -163,7 +168,8 @@
     }
    ],
    "art": "A crop calendar strip along the bottom with ripe rice in January and ripe wheat in April, and above it a Pongal pot, a Bihu straw house and a Baisakhi dance.",
-   "context": "This card shows how the crop seasons shape the festival year."
+   "context": "This card shows how the crop seasons shape the festival year.",
+   "tier": "rec"
   },
   {
    "concept": "Growing a crop is a fixed order of jobs, from preparing the field to storing the grain",
@@ -178,7 +184,8 @@
    "perspectives": [],
    "one_view": "The order of farm jobs follows from how a plant grows, and farmers and scientists describe it in the same way.",
    "art": "A winding path through a field with eight signposts in order: plough, seed, manure basket, water channel, weeding hoe, sickle, threshing board and grain bin.",
-   "context": "This card lists the jobs of the farming year in order. The next cards take them one at a time."
+   "context": "This card lists the jobs of the farming year in order. The next cards take them one at a time.",
+   "tier": "opt"
   },
   {
    "concept": "Preparing the field: tilling loosens soil, and a squeezed lump tells the farmer when to start",
@@ -201,7 +208,8 @@
     }
    ],
    "art": "Three open hands side by side: one holding a wet smeared ball marked 'too wet', one holding crumbs marked 'ready', and one holding dust marked 'too dry'.",
-   "context": "This card covers the first job, preparing the soil, and the farmer's squeeze test for the right day to till."
+   "context": "This card covers the first job, preparing the soil, and the farmer's squeeze test for the right day to till.",
+   "tier": "req"
   },
   {
    "concept": "To plough or not to plough: farmers and scientists disagree",
@@ -227,7 +235,8 @@
     }
    ],
    "art": "A field split down the middle: one half freshly ploughed and bare, the other half with standing stubble and young green rows growing through it.",
-   "context": "This card presents an open debate about the oldest job in farming."
+   "context": "This card presents an open debate about the oldest job in farming.",
+   "tier": "opt"
   },
   {
    "concept": "Choosing and treating seed: good seeds are picked out and coated to protect them",
@@ -250,7 +259,8 @@
     }
    ],
    "art": "A vessel of salt water with empty seeds floating on top and heavy seeds resting at the bottom, beside a tray of seeds being mixed with a dark coating by gloved hands.",
-   "context": "This card covers seed selection and seed treatment, which come just before sowing."
+   "context": "This card covers seed selection and seed treatment, which come just before sowing.",
+   "tier": "rec"
   },
   {
    "concept": "Sowing: each seed needs the right depth and enough room",
@@ -265,7 +275,8 @@
    "perspectives": [],
    "one_view": "The effect of depth and spacing on a seedling is measured in field trials and agreed. The tools differ from place to place.",
    "art": "A cutaway of soil showing three seeds: one too deep with a weak pale shoot, one on the surface with a bird nearby, and one at the right depth with a strong shoot and root.",
-   "context": "This card covers sowing, the second job of the farming year."
+   "context": "This card covers sowing, the second job of the farming year.",
+   "tier": "opt"
   },
   {
    "concept": "Manure feeds the soil's living community, and fertiliser feeds the plant directly",
@@ -292,7 +303,8 @@
     }
    ],
    "art": "Two roots side by side: one in dark crumbly soil with worms and specks of manure, one in pale soil with white fertiliser grains dissolving near it.",
-   "context": "This card covers the third job, adding manure and fertiliser, and how the two differ."
+   "context": "This card covers the third job, adding manure and fertiliser, and how the two differ.",
+   "tier": "req"
   },
   {
    "concept": "Irrigation: giving a crop water at the right time, from wells, canals, tanks or drip pipes",
@@ -315,7 +327,8 @@
     }
    ],
    "art": "A field in four strips, each watered a different way: a flooded strip, a sprinkler, a line of drip pipes with drops at each plant, and bamboo channels on a slope.",
-   "context": "This card covers irrigation, the fourth job of the farming year."
+   "context": "This card covers irrigation, the fourth job of the farming year.",
+   "tier": "req"
   },
   {
    "concept": "Weeding: a 'weed' is the farmer's word for a plant growing where the crop was meant to grow",
@@ -338,7 +351,8 @@
     }
    ],
    "art": "Rows of young wheat with broad-leaved bathua plants growing between them, a woman cutting some with a hoe and putting others in a basket to cook.",
-   "context": "This card covers weeding, and questions the label 'weed' while teaching what farmers mean by it."
+   "context": "This card covers weeding, and questions the label 'weed' while teaching what farmers mean by it.",
+   "tier": "opt"
   },
   {
    "concept": "Protecting the crop: insects, fungi, birds and rats also eat it, and farmers have many ways to share less",
@@ -365,7 +379,8 @@
     }
    ],
    "art": "A crop field with a perch holding an owl, a spider's web between stalks, a border of marigolds, and at the far edge an adult in gloves, mask and boots with a sprayer.",
-   "context": "This card covers crop protection, including why farm chemicals are never for children to handle."
+   "context": "This card covers crop protection, including why farm chemicals are never for children to handle.",
+   "tier": "rec"
   },
   {
    "concept": "Harvesting, threshing, winnowing and storing: the last jobs decide how much of the crop is kept",
@@ -380,7 +395,8 @@
    "perspectives": [],
    "one_view": "These last jobs and their order are the same in every grain-growing region, and their effect on losses is measured and agreed.",
    "art": "A harvested field with bundled sheaves, a threshing floor with bullocks walking in a circle, a person winnowing, and a row of grain bins.",
-   "context": "This card completes the list of jobs in the farming year."
+   "context": "This card completes the list of jobs in the farming year.",
+   "tier": "rec"
   },
   {
    "concept": "Soil erosion: moving water and wind carry away the topsoil far faster than it forms",
@@ -403,7 +419,8 @@
     }
    ],
    "art": "A bare slope in three stages from left to right: a smooth surface with muddy water, the same slope cut by small rills, and then a deep gully with exposed roots at its edge.",
-   "context": "This card explains what soil erosion is and how fast it works compared with soil forming."
+   "context": "This card explains what soil erosion is and how fast it works compared with soil forming.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping soil in place: cover it, hold it with roots, and slow the water down",
@@ -426,7 +443,8 @@
     }
    ],
    "art": "One hillside showing four methods at once: a tree belt on top, grass hedges across the slope, terraces in the middle and a small stone check dam in the gully at the bottom.",
-   "context": "This card gives the methods that prevent erosion, and the one idea behind them."
+   "context": "This card gives the methods that prevent erosion, and the one idea behind them.",
+   "tier": "rec"
   },
   {
    "concept": "Shifting cultivation, called jhum: damage to forest soil, or old wisdom?",
@@ -452,7 +470,8 @@
     }
    ],
    "art": "A forested hill with three patches: one freshly burnt and sown, one with tall mixed crops, and one covered in young regrowing trees.",
-   "context": "This card presents a debate about a kind of farming practised by many Adivasi and hill communities."
+   "context": "This card presents a debate about a kind of farming practised by many Adivasi and hill communities.",
+   "tier": "opt"
   },
   {
    "concept": "Is soil alive? A handful holds billions of living beings, and 'life' has no final definition",
@@ -479,7 +498,8 @@
     }
    ],
    "art": "A magnifying glass over a crumb of soil showing bacteria as dots, fungal threads, a tiny worm and a mite, with roots passing through.",
-   "context": "This card says honestly that whether soil counts as alive depends on a definition science has not settled."
+   "context": "This card says honestly that whether soil counts as alive depends on a definition science has not settled.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1014,7 +1034,7 @@
    "term": "Transplanting",
    "meaning": "Moving young plants from a nursery bed to the main field.",
    "example": "Paddy seedlings are moved by hand into the soft mud of a field.",
-   "art": "Workers pushing seedlings into mud."
+   "art": "A flooded paddy field: a nursery bed of dense green seedlings on one side, and in the main field rows of small seedlings pushed into soft mud, a bundle of seedlings lying ready. Muddy water, bright green."
   },
   {
    "term": "Manure",
@@ -1116,7 +1136,7 @@
    "term": "Harvesting",
    "meaning": "Cutting or picking a crop when it is ripe.",
    "example": "Wheat is harvested when the plant turns dry and golden.",
-   "art": "Workers cutting a golden crop."
+   "art": "A field of dry golden wheat with an iron sickle lying across a bundle of cut stalks and a tied sheaf, standing stalks behind. Late afternoon light. Label: harvest."
   },
   {
    "term": "Threshing",
@@ -1170,7 +1190,7 @@
    "term": "Contour ploughing",
    "meaning": "Ploughing across a slope along lines of equal height, so each furrow holds water.",
    "example": "Each furrow across a slope acts like a tiny dam.",
-   "art": "Furrows curving around a hill."
+   "art": "A hillside seen from above with curved furrows following the slope along lines of equal height, tiny dams of water held in each furrow. A few arrows show rain stopping. Label: contour furrows."
   },
   {
    "term": "Terrace",
@@ -1182,7 +1202,7 @@
    "term": "Bund",
    "meaning": "A low earth wall that holds water or soil.",
    "example": "Farmers build bunds around fields to hold the rain.",
-   "art": "A small earth wall around a field."
+   "art": "A small field with a low earth wall all around it, rainwater held inside and a few paddy stalks standing in it. A single arrow shows rain falling and the water staying. Label: bund."
   },
   {
    "term": "Check dam",
@@ -1303,75 +1323,147 @@
      "items": [
       {
        "f": "Rice",
-       "b": "Food crop. Kharif season. Likes plenty of water and heat. It suits rainy deltas with clayey soil."
+       "b": "Food crop. Kharif season. Likes plenty of water and heat. It suits rainy deltas with clayey soil.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wheat",
-       "b": "Food crop. Rabi season. Likes a cool growing season, and bright sun as the grain ripens."
+       "b": "Food crop. Rabi season. Likes a cool growing season, and bright sun as the grain ripens.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cotton",
-       "b": "Cash crop. Kharif season. Does best in black soil and needs a long season with no frost."
+       "b": "Cash crop. Kharif season. Does best in black soil and needs a long season with no frost.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jowar",
-       "b": "Food crop, a millet. Kharif season. Grows well in many dry places."
+       "b": "Food crop, a millet. Kharif season. Grows well in many dry places.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bajra",
-       "b": "Food crop, a millet. Kharif season. Manages with little rain on thin sandy or red soils."
+       "b": "Food crop, a millet. Kharif season. Manages with little rain on thin sandy or red soils.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Groundnut",
-       "b": "Cash crop, and also eaten. Kharif season. Does best in sandy loam, where a pod comes out clean."
+       "b": "Cash crop, and also eaten. Kharif season. Does best in sandy loam, where a pod comes out clean.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mustard",
-       "b": "Cash crop, an oilseed. Rabi season. Likes cool, dry weather and uses the moisture the monsoon left in the soil."
+       "b": "Cash crop, an oilseed. Rabi season. Likes cool, dry weather and uses the moisture the monsoon left in the soil.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chana",
-       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather, and grows on moisture the monsoon left behind."
+       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather, and grows on moisture the monsoon left behind.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peas",
-       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather."
+       "b": "Food crop, a pulse. Rabi season. Likes cool, dry weather.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Watermelon",
-       "b": "Horticulture crop, a fruit. Zaid season. Grows quickly in the hot dry weeks and needs irrigation."
+       "b": "Horticulture crop, a fruit. Zaid season. Grows quickly in the hot dry weeks and needs irrigation.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cucumber",
-       "b": "Horticulture crop, a vegetable. Zaid season. Grows quickly in the hot dry weeks and needs irrigation."
+       "b": "Horticulture crop, a vegetable. Zaid season. Grows quickly in the hot dry weeks and needs irrigation.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jute",
-       "b": "Cash crop. Likes heat and wet weather in the river country of West Bengal and Assam."
+       "b": "Cash crop. Likes heat and wet weather in the river country of West Bengal and Assam.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tea",
-       "b": "Plantation crop. Likes heavy rain all year, on a slope that drains. The same bush is plucked every week or two for many years."
+       "b": "Plantation crop. Likes heavy rain all year, on a slope that drains. The same bush is plucked every week or two for many years.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coffee",
-       "b": "Plantation crop. Grows under the shade of taller trees in places such as Kodagu and Wayanad."
+       "b": "Plantation crop. Grows under the shade of taller trees in places such as Kodagu and Wayanad.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut",
-       "b": "A plantation crop on a big estate, and a food crop in a backyard. Both answers are worth defending."
+       "b": "A plantation crop on a big estate, and a food crop in a backyard. Both answers are worth defending.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango",
-       "b": "Horticulture crop, a fruit tree. For the place question, name any state where you have seen mangoes."
+       "b": "Horticulture crop, a fruit tree. For the place question, name any state where you have seen mangoes.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Apple",
-       "b": "Horticulture crop. Needs cold winters, so orchards are in Kashmir and Himachal Pradesh."
+       "b": "Horticulture crop. Needs cold winters, so orchards are in Kashmir and Himachal Pradesh.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Marigold",
-       "b": "Horticulture crop, a flower. Many farmers plant it around tomato, because it draws some insects away from the tomato."
+       "b": "Horticulture crop, a flower. Many farmers plant it around tomato, because it draws some insects away from the tomato.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ragi",
@@ -1379,7 +1471,11 @@
       },
       {
        "f": "Pepper",
-       "b": "Horticulture crop, a spice. Khasi and Jaintia farmers in Meghalaya water it with bamboo drip pipes."
+       "b": "Horticulture crop, a spice. Khasi and Jaintia farmers in Meghalaya water it with bamboo drip pipes.",
+       "img": {
+        "src": "media/cards/soil-and-crops-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1624,7 +1720,8 @@
      "parent": "Bare soil usually sends brown water and leaves a visible layer of soil. The covered tray sends much clearer water. If both cups look the same, try fresh, finer soil. This test cannot tell us how a long storm, a steep field or tree roots would behave, and the test uses one soil only. Ask what else your child would test. Put the soil back where it came from or add it to a plant pot.",
      "think": "The soil was the same in both trays. So what really held the soil in place?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tilted Tray Rain Test: what keeps soil from washing away?\": about 4 tumblers of dry soil from a pot, 2 clean plastic bottles of 1 litre, 1 small plastic water bottle of 500 millilitres with a cap, 2 clear plastic cups or the cut bottoms of bottles, handful of dry leaves or coconut fibre, 3 or 4 thin books, steel tumbler of about 250 millilitres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1751,7 +1848,8 @@
      "parent": "The squeeze test cannot measure how much water there is, or what minerals are in the soil. Farmers learn it by feel over many seasons. A laboratory moisture meter gives a number and a squeeze gives a quick answer on the spot. Both are ways of knowing, and farmers often use both. Mix the used soil back into a plant pot.",
      "think": "Is a hand a good measuring tool? How would you test it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze the lump: is this soil ready for the plough?\": about 2 tumblers of soil, steel bowl or plate, teaspoon and a tablespoon, water in a small cup, paper towel, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1850,7 +1948,8 @@
      "parent": "Clay makes a long ribbon because the tiny grains stick together. Sand breaks at once. Potters choose clay soil. Wash and dry hands, and put the soil back into a pot.",
      "think": "If every soil in your area felt different, how would a farmer decide what to grow where?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sand, silt and clay in your hands: read soil by feel\": 2 or 3 small pinches of different soils, water in a small cup, plate or sheet of paper, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1934,7 +2033,8 @@
      "parent": "Rice and wheat belong to food crops, tea to plantation crops, jute and cotton to cash crops, and mango to horticulture crops. Many families eat from all four groups on one day.",
      "think": "Could a farm grow only cash crops? What would happen to the food crops?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Four crop groups: sort crops by what people do with them\": 16 slips of paper, pencil, 4 sheets of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2031,7 +2131,8 @@
      "parent": "Many foods are grown in more than one season or in many states, so 'not known' is a fair answer. Ask a stall holder, who often knows. Do not make the child feel that a city child has no part in the harvest.",
      "think": "Who grew the food for your last festival meal?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The farming year wheel: three crop seasons and the festivals that follow them\": large sheet of paper, coloured pencils, plate, calendar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2120,7 +2221,8 @@
      "parent": "Pesticides work fast and can harm bees, fish, birds and people. Trained grown-ups handle them with gloves, a mask and full clothing. If someone swallows or breathes a spray, a grown-up calls 112 at once and keeps the bottle or its label to show. Wash fruit and vegetables under running water before eating. Do not take your child to a field that is being sprayed. Seed that farmers buy for sowing is sometimes treated with a chemical or a bio-fertiliser. This protects it from disease and helps it sprout evenly. Treated seed is often coloured and can poison, so a child never handles, tastes or sows it. Use only seed from the kitchen in this lesson.",
      "think": "Is there a way to protect a crop that hurts none of the beings in the field?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Who eats the crop, and who eats them? A field food web without sprays\": sheet of paper, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2281,7 +2383,8 @@
      "parent": "Plants with roots and leaves usually hold soil better than bare soil. Roots bind the soil, and leaves catch drops. The weeks of watering also change the soil, so this test is a clue and not a proof. A fresh bare bottle is the fair comparison, and that is why we keep one bare bottle from the start. Empty the soil into a plant pot or a garden, and wash your hands.",
      "think": "Is a field of living roots better than a field of dead leaves? What would you test?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A mini farm in a bottle: methi seeds, the jobs of crop growing, and the rain test again\": 2 cut plastic bottles of 1 litre, about 4 tumblers of soil, tablespoon of methi seeds, spray bottle or a small cup, ruler with millimetres, small bottle, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2386,7 +2489,8 @@
     "Use a row of small stones across the slope as a mini check dam, and add a layer of leaves above it.",
     "Combine two ideas, such as leaf mulch on top of terraces, and test if the two together beat each one alone."
    ],
-   "your_turn": "Design your own way to keep soil on a slope using only things at home. Test it against bare soil. Do you think any design keeps all the soil for ever?"
+   "your_turn": "Design your own way to keep soil on a slope using only things at home. Test it against bare soil. Do you think any design keeps all the soil for ever?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold the hill: build a slope that loses the least soil in the rain\": cut bottles and soil from the rain test, strips of card, grass tufts or a small tray of growing methi, bottle with five holes pierced in the cap by a grown-up, tumbler, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

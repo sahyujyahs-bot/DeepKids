@@ -64,7 +64,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how plants get their food.",
-   "art": "A green leaf in sunlight, with a blue arrow of water coming up from the roots and a small arrow of air going into the leaf."
+   "art": "A green leaf in sunlight, with a blue arrow of water coming up from the roots and a small arrow of air going into the leaf.",
+   "tier": "req"
   },
   {
    "concept": "Animals, including us, must eat",
@@ -78,7 +79,8 @@
    ],
    "perspectives": [],
    "context": "This card is about why animals, including people, must eat.",
-   "art": "A cow eating grass, a hen pecking grain, a crow with a seed, and a child eating rice, all in one row."
+   "art": "A cow eating grass, a hen pecking grain, a crow with a seed, and a child eating rice, all in one row.",
+   "tier": "req"
   },
   {
    "concept": "Food from plants",
@@ -94,7 +96,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the parts of plants that we eat.",
-   "art": "A banana leaf thali with rice, sambar, a banana, palak and a coconut chutney, each with a small leaf mark."
+   "art": "A banana leaf thali with rice, sambar, a banana, palak and a coconut chutney, each with a small leaf mark.",
+   "tier": "rec"
   },
   {
    "concept": "Food from animals",
@@ -108,7 +111,8 @@
    ],
    "perspectives": [],
    "context": "This card is about food that comes from animals.",
-   "art": "A buffalo with her calf, a hen sitting near an egg, and a honeycomb dripping honey."
+   "art": "A buffalo with her calf, a hen sitting near an egg, and a honeycomb dripping honey.",
+   "tier": "rec"
   },
   {
    "concept": "How bees make honey",
@@ -122,7 +126,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how bees make honey from flower nectar.",
-   "art": "Bees on a honeycomb fanning their wings over open cells of honey, with soft wavy lines of moving air."
+   "art": "Bees on a honeycomb fanning their wings over open cells of honey, with soft wavy lines of moving air.",
+   "tier": "rec"
   },
   {
    "concept": "Do bees and flowers choose?",
@@ -144,7 +149,8 @@
     }
    ],
    "context": "This card is about whether bees and flowers make choices.",
-   "art": "A honey bee dancing in a figure of eight on a honeycomb, with other bees gathered round her."
+   "art": "A honey bee dancing in a figure of eight on a honeycomb, with other bees gathered round her.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -252,7 +258,7 @@
   ],
   "art": [
    "A girl at a fourth-floor window in Bengaluru, looking at a huge brown honeycomb hanging under a water tank on the next building.",
-   "Bees flying in a stream from the comb towards yellow flowers and a drumstick tree in a park below.",
+   "A stream of bees flying from a hanging comb on a building towards yellow flowers and a drumstick tree in a park below, with a few small flowers and a hint of the building at the top.",
    "A grandmother explaining to a father at a window, while the girl watches the bees through the glass.",
    "A dinner plate with dosas, coconut chutney and curd, and a child's small drawings of a leaf and a cow beside them.",
    "An empty pale honeycomb under the water tank after the rains, with the girl's face pressed to the window."
@@ -272,7 +278,11 @@
      "items": [
       {
        "f": "Rice",
-       "b": "Plant. Rice grains are the seeds of the rice plant."
+       "b": "Plant. Rice grains are the seeds of the rice plant.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk",
@@ -292,7 +302,11 @@
       },
       {
        "f": "Egg",
-       "b": "Animal. A hen lays the egg."
+       "b": "Animal. A hen lays the egg.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut",
@@ -304,7 +318,11 @@
       },
       {
        "f": "Curd",
-       "b": "Animal. Curd is made from milk."
+       "b": "Animal. Curd is made from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Palak",
@@ -316,7 +334,11 @@
       },
       {
        "f": "Ghee",
-       "b": "Animal. Ghee is made from the cream of milk."
+       "b": "Animal. Ghee is made from the cream of milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Carrot",
@@ -328,11 +350,19 @@
       },
       {
        "f": "Paneer",
-       "b": "Animal. Paneer is made from milk."
+       "b": "Animal. Paneer is made from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango",
-       "b": "Plant. A mango is the fruit of the mango tree."
+       "b": "Plant. A mango is the fruit of the mango tree.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish",
@@ -344,19 +374,35 @@
       },
       {
        "f": "Peanuts",
-       "b": "Plant. Peanuts are seeds. Their pods grow under the soil."
+       "b": "Plant. Peanuts are seeds. Their pods grow under the soil.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong dal",
-       "b": "Plant. Moong are the seeds of the moong plant."
+       "b": "Plant. Moong are the seeds of the moong plant.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jaggery",
-       "b": "Plant. Jaggery is made from sugarcane juice. Sugarcane is a stem."
+       "b": "Plant. Jaggery is made from sugarcane juice. Sugarcane is a stem.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato",
-       "b": "Plant. A tomato is the fruit of the tomato plant."
+       "b": "Plant. A tomato is the fruit of the tomato plant.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ragi",
@@ -368,27 +414,51 @@
       },
       {
        "f": "Buttermilk",
-       "b": "Animal. Buttermilk is made from curd, and curd from milk."
+       "b": "Animal. Buttermilk is made from curd, and curd from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Both. A flower made the nectar, and bees made it into honey."
+       "b": "Both. A flower made the nectar, and bees made it into honey.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd rice",
-       "b": "Both. The rice is from a plant, and the curd is from milk."
+       "b": "Both. The rice is from a plant, and the curd is from milk.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Payasam",
-       "b": "Both. Rice and jaggery are from plants, and the milk is from an animal."
+       "b": "Both. Rice and jaggery are from plants, and the milk is from an animal.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt",
-       "b": "Neither. Salt comes from sea water or from the ground. No plant or animal made salt."
+       "b": "Neither. Salt comes from sea water or from the ground. No plant or animal made salt.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water",
-       "b": "Neither. No plant or animal makes water. It comes from rain, rivers and wells."
+       "b": "Neither. No plant or animal makes water. It comes from rain, rivers and wells.",
+       "img": {
+        "src": "media/cards/where-food-comes-from-L1-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mushroom",
@@ -888,7 +958,8 @@
      "art": "Next morning: two plates tilted, the open drop thick and staying put, the covered drop running down in a thin line.",
      "caption": "3. Next morning, tilt both plates. Which drop runs?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Nectar to Honey: what turns thin sugar water thick?\": sugar, water, small cup or katori, spoon, two steel plates, katori or small bowl, ceiling fan or table fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -987,7 +1058,8 @@
      "art": "A child putting a banana on the leaf plate, with rice and a curry leaf already there, and a spoon of curd on the cow plate.",
      "caption": "2. Sort each food onto a plate. Say why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Leaf Plate, Cow Plate: sort your lunch\": two steel plates, small bits of 8, small katori. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1064,7 +1136,8 @@
      "art": "A potato, an onion, a lemon, a banana, a peanut in the shell and a coconut piece in a row on a mat.",
      "caption": "2. Take each food out. Plant or animal?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Feely Bag: guess the food by touch\": cloth bag, 7 whole foods. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1141,7 +1214,8 @@
      "art": "Close-up of small black ants gathered round the sugar grains and a few carrying a crumb away.",
      "caption": "2. Watch which foods the ants visit."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Ants' Menu: what do ants carry home?\": piece of paper or a small steel lid, tiny bits of 4 foods: a few grains of sugar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1251,7 +1325,8 @@
      "art": "The full sheet on day 7, with a child counting the green dots with a finger.",
      "caption": "2. On day 7, count the dots."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Food Week: a leaf and cow diary\": sheet of paper folded into 7 boxes, green crayon and a red crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1355,7 +1430,8 @@
      "art": "A child dipping a small paintbrush in the cup and dripping it into a bottle cap.",
      "caption": "2. Give each tool 10 dips. Which cap fills most?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Bee: which tongue carries the most nectar?\": cup of sugar water, 5 bottle caps, straw, cotton bud, small paintbrush, teaspoon, strip of cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

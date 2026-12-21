@@ -33,31 +33,31 @@
    "term": "Germination percentage",
    "meaning": "Out of every 100 seeds you test, the number that sprout. A packet that says 80 percent means that 80 of every 100 seeds sprouted in the seller's test.",
    "example": "If 24 of 30 moong seeds sprout, that is 80 of every 100, or 80 percent.",
-   "art": "A grid of 100 small circles with 80 of them coloured green and 20 left empty."
+   "art": "A grid of 100 small circles, 10 by 10, with 80 coloured green and 20 left empty. Beside it, a seed packet labelled 80 percent. Labels: sprouted, did not sprout."
   },
   {
    "term": "Germination rate",
    "meaning": "How fast seeds sprout. Seeds with a fast rate show roots early. Seeds with a slow rate take many days.",
    "example": "Moong in a warm kitchen has a fast rate. Tamarind has a slow rate.",
-   "art": "Two clocks, one showing moong sprouting after one day and one showing tamarind sprouting after many days."
+   "art": "Two clock faces side by side. Left: a moong sprout with a white root beside a clock showing one day passed. Right: a tamarind seed, still unsprouted, beside a clock showing many days passed. Labels: fast, slow."
   },
   {
    "term": "Dormancy",
    "meaning": "When a seed is alive and has water, warmth and air, but still does not sprout. The seed is holding back until the right sign comes.",
    "example": "Apple seeds are dormant until they have been through weeks of cold.",
-   "art": "A seed lying in damp soil, with a closed padlock drawn on the seed coat."
+   "art": "A seed lying in damp soil with water drops, a warm sun and air arrows around it, and a closed padlock drawn on its coat. The seed has not sprouted. Label: holding back."
   },
   {
    "term": "Scarification",
    "meaning": "Rubbing, scratching or thinning a hard seed coat so that water can get in. The word comes from scar.",
    "example": "Rubbing a tamarind seed on rough sandpaper lets water in.",
-   "art": "A tamarind seed being rubbed on a nail file, with a dull patch on its shiny coat."
+   "art": "A tamarind seed held on a rough nail file, with a dull rubbed patch on its glossy brown coat and a few fine scrapings below. An arrow shows water drops now passing through the patch. Label: scarification."
   },
   {
    "term": "Cold chill",
    "meaning": "A spell of cold that some seeds need before they will wake. Scientists call it stratification.",
    "example": "Apple seeds wake much better after weeks in a cold place such as a fridge.",
-   "art": "Apple seeds in a damp tissue inside a bag on a fridge shelf."
+   "art": "Apple seeds resting in a damp tissue folded inside a clear zip bag, placed on a fridge shelf. A small thermometer shows cold; a small label says weeks. Label: cold chill."
   },
   {
    "term": "Hormone",
@@ -87,7 +87,7 @@
    "term": "Chlorophyll",
    "meaning": "The green substance in leaves that catches sunlight so the plant can make food.",
    "example": "A seedling grown in the dark has almost no chlorophyll, so they are pale.",
-   "art": "A magnified green leaf cell with many small green discs inside."
+   "art": "A magnified green leaf cell with many small green discs inside it. One disc is circled in a magnified bubble with sun rays falling on it. Label: chlorophyll."
   },
   {
    "term": "Pale search seedling",
@@ -99,31 +99,31 @@
    "term": "Sample",
    "meaning": "A small part that stands for a bigger whole. A bigger sample gives a steadier answer.",
    "example": "A seed lab tests 400 seeds to say how well a whole sack will sprout.",
-   "art": "A handful of seeds taken out of a big sack and set on a tray."
+   "art": "A big open jute sack of seeds on the left. A small handful taken out and spread on a steel tray on the right, with an arrow from sack to tray. Labels: whole sack, sample."
   },
   {
    "term": "Moisture content",
    "meaning": "How much of a seed's weight is water. A dry seed in a jar might be about one-tenth water.",
    "example": "Chana kept in a damp monsoon kitchen slowly takes in water, and the moisture content of the chana rises.",
-   "art": "A seed with a small water drop drawn inside the seed, and a scale beside the seed showing a percentage."
+   "art": "A seed drawn as a cross-section with a small blue water drop inside it, and beside it a scale marked with a percentage. A dry chana jar stands near, labelled dry seed."
   },
   {
    "term": "Seed bank",
    "meaning": "A safe store of many kinds of seeds, kept dry and cold so that they stay alive for many years.",
    "example": "India has a national seed bank in New Delhi. Farmers like Rahibai Popere keep village seed banks of old local crops.",
-   "art": "A cold room with rows of labelled jars and packets on steel shelves."
+   "art": "A cold room with rows of labelled jars and sealed packets on steel shelves, a small frost symbol on the wall and a thermometer. Labels: seed bank, cold and dry."
   },
   {
    "term": "Dry-keeping seed",
    "meaning": "A seed that stays alive when dried and kept cold. Scientists call this an orthodox seed.",
    "example": "Moong, chana, wheat and rice can be dried and stored for years.",
-   "art": "A jar of dry chana on a shelf, with a calendar showing many years."
+   "art": "A sealed glass jar of dry chana on a shelf, with a calendar beside it showing many years of pages. A snowflake sign shows it is cold and dry. Labels: dry-keeping seed, years."
   },
   {
    "term": "Wet-keeping seed",
    "meaning": "A kind of seed that dies on drying out, so these seeds must be sown fresh. Scientists call this a recalcitrant seed.",
    "example": "Jackfruit and cocoa seeds are wet-keeping seeds.",
-   "art": "A jackfruit seed in damp soil, and a shrivelled dried one beside the first with a cross."
+   "art": "Two panels. Left: a fresh jackfruit seed in damp soil with a small sprout. Right: a shrivelled dried one beside it with a red cross. Labels: sown fresh, dried and dead."
   }
  ],
  "explanations": [
@@ -138,7 +138,8 @@
     "A seed lab tests 400 seeds, in four lots of 100, so that one odd lot does not fool them."
    ],
    "art": "A seed test tray with four lots of 100 seeds, a count written under each lot, and a percentage on a label.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Seeds in one packet do not wake together",
@@ -151,7 +152,8 @@
     "Two plates of seeds from the same packet give similar curves, but never exactly the same numbers."
    ],
    "art": "A line graph shaped like a lazy S, with hours along the bottom and the running total of sprouted seeds up the side, and the middle point marked.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why it helps seeds to wake at different times",
@@ -172,7 +174,8 @@
      "who": "Some seed scientists",
      "explanation": "A part of the spread is just the small, unplanned differences between seeds, and has no job to do. It is hard to tell which part is a plan and which part is chance."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Dormancy: alive, wet, warm, and still asleep",
@@ -185,7 +188,8 @@
     "Moong, chana and rajma have very little dormancy. They wake within a day or two of getting wet."
    ],
    "art": "A seed in damp soil with a closed padlock on the seed coat, beside a seed with an open padlock and a root coming out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The keys that unlock a sleeping seed",
@@ -198,7 +202,8 @@
     "Some desert wildflowers: a big rain washes away the sleep chemical."
    ],
    "art": "Six keys on a ring, each labelled with a sign: rub, cold, light, smoke, big rain and bird gut, next to six different seeds.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Two messengers inside a seed: sleep and wake",
@@ -219,7 +224,8 @@
      "who": "Some plant biologists",
      "explanation": "The seed is deciding. The seed senses many signs, remembers the cold, and acts at the right time. these biologists say this counts as a kind of thinking. Brains are one kind of hardware for thinking, and a seed uses chemical signals."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "How deep can a seed be sown? The food store sets the limit",
@@ -232,7 +238,8 @@
     "A coconut, one of the biggest seeds, is often planted lying half-buried because the seed has so much food."
    ],
    "art": "A cutaway of soil with a tiny mustard seed sown deep with a thin pale shoot that stops, and a large chana sown deep whose shoot reaches the light.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Big food store or tiny food store: two ways to bet",
@@ -245,7 +252,8 @@
     "Orchids: dust-like seeds with almost no food, fed by a fungus in the soil."
    ],
    "art": "A mango stone at the front of a tray, a small pile of banyan seeds, and a pinch of orchid dust, with a note on food stores.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Two ways a seedling comes up",
@@ -258,7 +266,8 @@
     "Rice, wheat and maize: a pointed sheath pushes up, and the first leaf follows inside it."
    ],
    "art": "Three seedlings in cutaway soil: moong with seed leaves in the air, chana with seed leaves buried, and rice with a pointed sheath.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The pale search: a seedling that cannot find light",
@@ -271,7 +280,8 @@
     "A potato in a dark cupboard sends out long, pale shoots that search for light."
    ],
    "art": "Two rows of moong seedlings: a dark box with tall pale thin ones, and a window with short green sturdy ones.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Light flips the switch: how a seedling knows she has reached the sun",
@@ -292,7 +302,8 @@
      "who": "Some plant scientists",
      "explanation": "A seedling senses shade, light and direction, and then changes how they grow. These scientists say that this is making a choice. They call it a kind of thinking, done by cells with chemical signals, not a brain."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "How seeds keep for years: dry and cold slow the ageing",
@@ -305,7 +316,8 @@
     "Seed banks freeze seeds because every drop of 5 degrees Celsius roughly doubles the time that the seed stays alive."
    ],
    "art": "A jar of seeds on a kitchen shelf in the monsoon with damp air, next to a sealed jar in a cold seed bank room with frost on the shelf.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Seeds that cannot wait: mango, jackfruit and cocoa",
@@ -318,7 +330,8 @@
     "Cocoa seeds begin to sprout inside the pod if the pod is left too long."
    ],
    "art": "A mango stone in damp soil with a sprout, and next to the stone a dried-out stone in a drawer with a cross.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Do seeds remember? Seed priming and the mother's weather",
@@ -338,7 +351,8 @@
      "who": "Some plant scientists",
      "explanation": "Any living thing that keeps a trace of the past and uses it later is remembering. A seed that is primed or marked by their mother plant's weather remembers in their own way."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -480,7 +494,7 @@
    "A girl in a mud-walled village in the Thar desert, kneeling in sand beside a row of yellow seedlings and holding up a single plump bajra seed.",
    "A steel plate on a windowsill with a damp cloth and thirty bajra seeds, some with white tails, and a cat watching.",
    "A field of dune sand after the first rain, with thin green blades in rows and a farmer in a turban standing at the edge.",
-   "The same field after the second rain, wet and dark, with a few new green blades pushing up between brown dead ones."
+   "The same field of Thar desert sand after the second rain, wet and dark brown, with a few bright new green bajra blades pushing up between the dry, fallen brown ones. A low sandy horizon."
   ]
  },
  "games": [
@@ -1765,7 +1779,8 @@
      "parent": "A good answer sounds like this. What I think: seeds from one packet wake at different times. What I saw (made-up numbers): 4 seeds had a root at 12 hours, 15 at 24 hours and 29 by 96 hours, and the last one took four days. Why: each seed is a little different, so water and warmth reach each baby plant at different speeds. Seeds from the older packet are usually slower, and fewer of them sprout. If plates A and B were close but not equal, say that too. It shows how much two tests of the same seeds can differ.",
      "think": "If all thirty seeds had woken in the same hour, what could go wrong in a field?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Waking Curve: do all the seeds in a packet wake together?\": 30 whole green moong seeds from the packet you use most, 30 more whole moong from the oldest packet you have. If you only have one packet, 2 steel plates and 2 more plates, 2 pieces of clean cotton cloth or kitchen towel, water in a cup, clock or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2002,7 +2017,8 @@
      "parent": "A good answer sounds like this. What I think: a bigger seed can be sown deeper. What I saw (example numbers): 7 of 8 mustard seeds came up from 1 centimetre, none from 6 centimetres, and the chana came up from 6 centimetres. Why: a shoot grows in the dark using the seed's food. The chana has a big food store, and the mustard seed has a tiny one, so the mustard shoot ran out of food before the shoot reached the light. Your results may differ. Write down what you got.",
      "think": "A tiny seed has little food, and a chana has a lot. How does that change how deep each one can be sown?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Deep? A tiny seed and a big seed at three depths\": 6 clear tumblers or cups, about 2 litres of loose soil from a flower pot or a packet of potting soil. Dampen it first in a bowl until it feels like a wrung-out cloth, 24 mustard, 18 chana, ruler, cup of water and a teaspoon, old newspaper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2207,7 +2223,8 @@
      "kid": "Say three things: what you think, what you saw, and why you think it happened.",
      "parent": "A good answer sounds like this. What I think: a seedling in the dark stretches to search for light. What I saw (example numbers): the dark shoots were 9 centimetres and pale, and the window shoots were 5 centimetres and green. Why: in the dark the seedling spends the food in the seed on growing long. Light tells the seedling to turn green and open their leaves."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pale Search: what happens to a seedling that never sees light?\": 2 clear cups or tumblers, kitchen tissue paper, 10 whole moong seeds, cardboard box, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e4",
@@ -2394,7 +2411,8 @@
      "parent": "A good answer sounds like this. What I think: a hard coat keeps water out until it is thinned. What I saw (example numbers): the rubbed seeds weighed 6 grams after 48 hours and the untouched seeds stayed at 3. Why: water could get through the dull patch, but not through the hard coat. In nature, the coat is thinned by time, soil, fire, or by the gut of an animal that eats the fruit.",
      "think": "In the wild, no one rubs the seed on sandpaper. What might thin the coat there?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Locked Seed: what does a tamarind seed need before water can get in?\": 12 tamarind seeds, piece of coarse sandpaper or a metal nail file, 2 small bowls or katoris, small scale that weighs in grams, marker. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2558,7 +2576,8 @@
      "parent": "A good answer sounds like this. What I think: the big halves hold the food, which is starch. What I saw: the big halves turned dark blue-black and the baby plant stayed pale. The sprout was paler than the soaked seed. Why: the baby plant uses up starch from the big halves as they grow. Starch is too big for the baby plant to use directly. Helpers called enzymes cut the starch into sugar, and the baby plant uses the sugar for energy and for growing.",
      "think": "A sprout uses starch from the big halves. Where does the starch go?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Iodine on a Seed: where is the food kept?\": 12 chana, bottle of povidone iodine antiseptic solution, small cup of water, slice of raw potato and a slice of cucumber, white plate and a kitchen knife, cotton cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2671,7 +2690,8 @@
      "parent": "Any packet can be argued for. A good answer uses the numbers and also says what is unknown. For example: I choose B, because it is only two months old, so 70 percent is likely still true today. A has a higher number, but it was measured ten months ago. For the last question, suppose A cost twice as much. Then 34 seeds of A would cost about Rs 27. And 43 seeds of B would still cost about Rs 13. Many children will then choose B, and that is a good answer if they use the numbers.",
      "think": "Would your choice change if packet A cost twice as much?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Packet Detective: read a seed packet and choose\": paper and a pencil, calculator, three real seed packets if you have them. If not. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2813,7 +2833,8 @@
      "parent": "A good answer sounds like this. What I think: jackfruit seeds cannot survive drying out. What I saw: the dried seeds lost a lot of weight and fewer sprouted than the fresh seeds. Why: a wet-keeping seed has no way to survive losing most of the water, so the seed must be sown fresh. If both pots sprouted equally, say that. Some jackfruit seeds survive some drying, and a longer drying time would show a difference. For the last question, a good answer starts with chana. Chana can wait for years through bad times, but the seed must dry out first and cannot sprout straight away. A jackfruit seed sprouts at once when the ground is damp. But a jackfruit seed cannot wait, and a dried one dies.",
      "think": "Chana can wait for years. A jackfruit seed cannot. What does each kind of plant gain from their way, and what does it cost them?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Seeds That Cannot Wait: jackfruit or mango seeds, fresh and dried\": 10 fresh seeds from a ripe jackfruit you have eaten, 5 dry chana, small scale that weighs in grams, 2 pots or tubs with soil, 2 paper plates. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2991,7 +3012,8 @@
      "parent": "Keep the other packets in a closed jar in a cool, dry place. Test them again in six months to see how a seed's power to sprout changes with time. For the last question, a good answer is that we would lose many local kinds of seed. We would also lose the variety that helps crops cope with disease and weather.",
      "think": "Many families once kept their own seeds and swapped them. What would we lose if everyone bought seeds only from a few shops?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Seed Library: save, label and test your own seeds\": ripe fruits with seeds from your kitchen: pumpkin, tea strainer or sieve and a bowl of water, old newspaper or plain paper, 4 paper envelopes, pen, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3095,7 +3117,8 @@
      "parent": "Salt pulls water from the air, so a damp packet shows that damp air got in. The bare packet should be the wettest and the cupboard packet the driest. A closed jar or steel dabba often keeps the salt driest, but many lids leak a little, so a few lumps are a real result. If everything looks the same, leave the box for one more day. Chana gains only a gram or two in three days. One child: test all four designs. Two to four children: each child builds one container, and one child sets up the damp box. Use the results to say why seed banks use airtight containers. For the last question, keeping seeds dry is easy at home with a closed jar. Keeping them cold is harder, because that needs a fridge or a freezer. A seed bank does both.",
      "think": "A seed bank keeps seeds dry and cold. Which of the two is easier for a family to do at home?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dry Vault: keep seeds dry in a damp season\": big plastic tub or steel dabba with a lid, small cup of water, 400 grams of dry chana, salt and paper napkins, four containers, kitchen scale that weighs in grams. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3195,7 +3218,8 @@
      "parent": "A good design keeps the tissue dry in the small shower and wet in the big rain. If the big rain floods the cup, that is also a result. Real desert rain soaks the ground deeply in this way. If you like, leave the big-rain cup for two days. The moong seed should show a root, and the seed from the small shower should stay dry and asleep. For the last question, a good answer is that it is not a waste. The seeds that stay asleep are a saved supply. They wake in a later year, when a big rain finally comes.",
      "think": "Among desert seeds that wake only in a big rain, many never wake at all. Is that a waste?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rain Door: a seed that wakes only for a big rain\": 6 clear cups or cut bottles about 12 centimetres tall, dry sand or dry fine soil, paper tissues and 6 dry moong seeds, tablespoon and a cup, ruler, spoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [
@@ -3972,7 +3996,7 @@
    "If a group needs its slow members as well as its quick ones, is 'late' a fair word?",
    "Are the thirty seeds on your plate thirty separate seeds, or one crop that wakes in thirty ways?"
   ],
-  "art": "A plate of thirty seeds in three rows, with white tails growing longer from the first row to the last, and a long line joining them like a slanted staircase."
+  "art": "A plate of thirty bajra seeds in three rows. Seeds in the first row have short white tails, the second longer, the third the longest. A slanted line joins the three rows like a staircase going up. Labels: early, later, last."
  },
  "how_we_found_out": {
   "story": "Many people once thought that a seed which had not sprouted by the end of the season was dead, and that a field cleared of weeds was clean. Charles Darwin, an English naturalist, tested this in a simple way. He took three spoonfuls of mud from the edge of a pond and kept the mud covered in his study. He sowed nothing in it. Over six months, he pulled up each plant that grew from the mud and counted them. He counted 537 plants, of many kinds, from only three spoonfuls. The mud was full of seeds that had been lying there alive and waiting, some for a long time. He wrote this in his book On the Origin of Species, published in 1859. It showed that a seed which does not sprout is often not dead. The seed is waiting for their sign. Seed scientists now call this hidden store of seeds in the soil a soil seed bank.",

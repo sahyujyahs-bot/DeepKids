@@ -182,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "Three simple steps drawn as a comic strip: a bell ringing, an ear catching the sound, and a spark travelling up a nerve to the brain.",
-   "context": "This card explains the main idea of the whole unit: what a sense is, and the three steps every sense follows."
+   "context": "This card explains the main idea of the whole unit: what a sense is, and the three steps every sense follows.",
+   "tier": "req"
   },
   {
    "concept": "Many more than five senses",
@@ -195,7 +196,8 @@
    ],
    "art": "An outline of a child's body with small glowing sensors in the inner ear, the muscles of an arm, a tooth, the skin, the stomach, the bladder and the brain, each with a tiny label icon.",
    "context": "People often say we have five senses. This card shows the many other senses your body has, and how you can feel some of them at home.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Every sense speaks the same language: electric signals",
@@ -208,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "Five different things, a light ray, a sound wave, a smell cloud, a sugar crystal and a pressing finger, each entering a sense organ and all coming out the other side as identical little sparks on their way to the brain.",
-   "context": "Your senses detect very different things: light, sound, smells. This card explains the surprise that they all send the brain the same kind of message."
+   "context": "Your senses detect very different things: light, sound, smells. This card explains the surprise that they all send the brain the same kind of message.",
+   "tier": "req"
   },
   {
    "concept": "How hearing works",
@@ -221,7 +224,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away ear in five labelled steps: ear flap, ear canal, eardrum, three tiny bones, and the snail-shaped cochlea with a close-up of bending hair cells.",
-   "context": "How does the sound of a temple bell get from the bell into your brain? This card follows it all the way, step by step."
+   "context": "How does the sound of a temple bell get from the bell into your brain? This card follows it all the way, step by step.",
+   "tier": "req"
   },
   {
    "concept": "Two ears find where a sound comes from",
@@ -234,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A top view of a child's head with a ringing phone on the left, and two sound paths: a short one to the left ear and a longer one curving round the head to the right ear.",
-   "context": "With your eyes shut, you can still point to a sound. This card explains how your two ears work it out together."
+   "context": "With your eyes shut, you can still point to a sound. This card explains how your two ears work it out together.",
+   "tier": "opt"
   },
   {
    "concept": "Hair cells that never grow back",
@@ -247,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two rows of hair cells: a healthy row standing up like grass, and a damaged row bent and broken after a loud bang.",
-   "context": "Your hearing depends on tiny hair cells deep in your ear. This card explains why they need looking after."
+   "context": "Your hearing depends on tiny hair cells deep in your ear. This card explains why they need looking after.",
+   "tier": "opt"
   },
   {
    "concept": "How touch works",
@@ -260,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of skin showing different little receptor shapes at different depths, each with a tiny icon: a feather, a pressing thumb, a buzzing phone and a bending finger.",
-   "context": "Touch feels like one sense. This card shows that your skin really holds several kinds of receptor, each detecting something different."
+   "context": "Touch feels like one sense. This card shows that your skin really holds several kinds of receptor, each detecting something different.",
+   "tier": "req"
   },
   {
    "concept": "Chilli is not a taste",
@@ -273,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "A green chilli and a mint leaf side by side. Below them is a nerve ending with a little gate, opened by a chilli key and glowing red, and another gate opened by a mint key glowing blue.",
-   "context": "Is chilli a taste? This card explains why scientists say no, and what chilli really does to your mouth."
+   "context": "Is chilli a taste? This card explains why scientists say no, and what chilli really does to your mouth.",
+   "tier": "rec"
   },
   {
    "concept": "How taste works",
@@ -286,7 +294,8 @@
    ],
    "perspectives": [],
    "art": "A tongue with tiny bumps, a zoom into one bump showing a taste bud like a flower bud, and five small key-shaped molecules for the five tastes.",
-   "context": "How does your tongue know that gur is sweet and karela is bitter? This card zooms in to the taste buds to find out."
+   "context": "How does your tongue know that gur is sweet and karela is bitter? This card zooms in to the taste buds to find out.",
+   "tier": "req"
   },
   {
    "concept": "The tongue map that was never true",
@@ -299,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "An old textbook page with a tongue split into coloured zones, crossed out, next to a tongue sprinkled all over with tiny taste buds of every colour.",
-   "context": "Many grown-ups learned a tongue map at school. This card explains how a wrong map got into books, and how it was found out."
+   "context": "Many grown-ups learned a tongue map at school. This card explains how a wrong map got into books, and how it was found out.",
+   "tier": "opt"
   },
   {
    "concept": "How umami was found",
@@ -310,9 +320,10 @@
     "Ikeda found umami in kombu, a seaweed used to make broth in Japan. In Indian food, ripe tomatoes give a lot of umami.",
     "For a long time, many books said there were four basic tastes. Now most scientists count five."
    ],
-   "art": "A Japanese chemist in about 1908 at a table with a bowl of seaweed broth and a dish of white crystals, and a modern tongue with five kinds of taste receptor beside it.",
+   "art": "PERSON: A Japanese chemist in about 1908 at a table with a bowl of seaweed broth and a dish of white crystals. Beside him a drawing of a tongue with five kinds of taste receptor. Simple.",
    "context": "Umami is the newest of the five basic tastes. This card tells how a chemist in Japan found it, and why other scientists took nearly 100 years to agree.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is there a sixth taste?",
@@ -337,7 +348,8 @@
     }
    ],
    "art": "Six small bowls in a row: gur, lemon, salt, a green chilli, karela and a raw banana, with a question mark over a seventh empty bowl holding ghee.",
-   "context": "We say there are five basic tastes. This card asks whether there might be more, and shows how different people count them."
+   "context": "We say there are five basic tastes. This card asks whether there might be more, and shows how different people count them.",
+   "tier": "opt"
   },
   {
    "concept": "How smell works",
@@ -350,7 +362,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a nose with smell molecules drifting up to a small patch high inside, and a zoom showing receptor cells catching different molecules, like hands catching different coloured balls.",
-   "context": "How does the smell of a laddoo get from the box into your head? This card follows it up your nose to your brain."
+   "context": "How does the smell of a laddoo get from the box into your head? This card follows it up your nose to your brain.",
+   "tier": "req"
   },
   {
    "concept": "Flavour is mostly smell",
@@ -363,7 +376,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away head showing a child chewing, with smell molecules rising from the back of the mouth up into the nose, and an arrow showing them joining the tongue's signals in the brain.",
-   "context": "In the Hold Your Nose test, you pinch your nose and taste a spoon of sugar with a spice mixed in. This card explains why the spice disappears."
+   "context": "In the Hold Your Nose test, you pinch your nose and taste a spoon of sugar with a spice mixed in. This card explains why the spice disappears.",
+   "tier": "rec"
   },
   {
    "concept": "How good is the human nose?",
@@ -392,7 +406,8 @@
     }
    ],
    "art": "A dog and a child side by side sniffing a trail across grass, with a question mark between them.",
-   "context": "Is the human nose weak? This card shows how scientists are arguing about it, and what one rainforest people can do."
+   "context": "Is the human nose weak? This card shows how scientists are arguing about it, and what one rainforest people can do.",
+   "tier": "opt"
   },
   {
    "concept": "How seeing works, in one card",
@@ -405,7 +420,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away eye with light coming in, the upside-down picture on the retina, and a zoom showing rods and three colours of cone, one with a molecule straightening as a speck of light hits it.",
-   "context": "Seeing is one of the best-known senses. This card explains in one go how light becomes a signal, so it can be compared with the other senses."
+   "context": "Seeing is one of the best-known senses. This card explains in one go how light becomes a signal, so it can be compared with the other senses.",
+   "tier": "req"
   },
   {
    "concept": "The senses work together",
@@ -418,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "A child eating crunchy chips while wearing headphones, with sound waves, a crunch, a taste and a smell all flowing into one bright thought bubble.",
-   "context": "Each sense seems to work on its own. This card shows how the brain mixes them, and how one sense can change what another seems to tell you."
+   "context": "Each sense seems to work on its own. This card shows how the brain mixes them, and how one sense can change what another seems to tell you.",
+   "tier": "opt"
   },
   {
    "concept": "When one sense is missing, the brain finds another way",
@@ -431,7 +448,8 @@
    ],
    "perspectives": [],
    "art": "A girl reading a Braille book with her fingertips, and beside her a young man clicking his tongue with gentle curved echo lines bouncing back from a wall.",
-   "context": "What happens when someone cannot see or hear? This card shows how brains find new ways to sense the world."
+   "context": "What happens when someone cannot see or hear? This card shows how brains find new ways to sense the world.",
+   "tier": "opt"
   },
   {
    "concept": "Every animal lives in their own sense-world",
@@ -444,7 +462,8 @@
    ],
    "perspectives": [],
    "art": "One garden drawn as four sense-worlds: a bee seeing ultraviolet stripes on flowers, a bat hearing echoes, a snake seeing a glowing warm mouse, and a fly tasting a mango with their feet.",
-   "context": "Humans sense only part of the world. This card shows what some other animals sense that we cannot."
+   "context": "Humans sense only part of the world. This card shows what some other animals sense that we cannot.",
+   "tier": "rec"
   },
   {
    "concept": "People's senses really differ",
@@ -457,7 +476,8 @@
    ],
    "perspectives": [],
    "art": "Two children tasting from the same bowl of green chutney, one smiling and one pulling a face, with different thought bubbles above them.",
-   "context": "Does everyone taste and see the same thing? This card shows that people's senses really differ, and that this is normal."
+   "context": "Does everyone taste and see the same thing? This card shows that people's senses really differ, and that this is normal.",
+   "tier": "opt"
   },
   {
    "concept": "How do signals become experience?",
@@ -486,7 +506,8 @@
     }
    ],
    "art": "A ripe mango, then a line of sparks going into a brain, then a big glowing question mark where the colour yellow and the sweet smell should appear.",
-   "context": "This lesson followed each sense down to electric signals. This card asks the question nobody can answer yet: how signals become the taste of a mango."
+   "context": "This lesson followed each sense down to electric signals. This card asks the question nobody can answer yet: how signals become the taste of a mango.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -695,10 +716,10 @@
   ],
   "art": [
    "An old house in Madurai with a stone courtyard, and a girl walking confidently down a dim passage, clicking her tongue.",
-   "Tara barefoot on the cool courtyard stone, smelling the jasmine pots on the terrace above.",
+   "PERSON: A girl barefoot on cool courtyard stone, smelling jasmine from pots on the terrace above. Simple, bright, close view, soft morning light. Plain, uncluttered background, one clear subject.",
    "The storm, the lights out, one small phone-torch circle on a wall and dark shapes of worried people.",
    "Arjun with his eyes shut, head turned to the left, and Tara holding his hand, clicking.",
-   "Kanmani asleep on a quilt behind steel trunks in a storeroom, her silver anklet catching the first light as the power comes back."
+   "PERSON: A girl asleep on a quilt behind steel trunks in a storeroom, her silver anklet catching the first light as the power comes back. Simple, soft warm light."
   ]
  },
  "games": [
@@ -1787,7 +1808,8 @@
      "art": "The same child letting go of her nose, eyes wide with surprise, little smell swirls rising into her nose.",
      "caption": "3. Let go of your nose. Does the spice appear?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hold Your Nose: is flavour taste or smell?\": sugar, pinch each of three ground spices from the kitchen: elaichi, 4 small steel bowls or katoris, dupatta or soft cloth, glass of water, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1956,7 +1978,8 @@
      "art": "A parent gently touching a child's upper back with the widest tester, the child looking puzzled.",
      "caption": "3. Test the palm, forearm and back. Where does two feel like one?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Point Test: where is touch sharpest?\": 9 toothpicks, 4 strips of thick cardboard, ruler from a school geometry box, sticky tape, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2089,7 +2112,8 @@
      "art": "The same child pressing a palm over one ear while pointing, looking unsure.",
      "caption": "3. Block one ear and try all 8 places again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Point at the Sound: are two ears better than one?\": two steel spoons, dupatta or soft cloth, stool or chair in a clear space in the middle of a room, small ball of cotton wool, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2157,7 +2181,8 @@
      "art": "The child pointing to a long ear column on her list, looking surprised.",
      "caption": "3. Which column is longest? Was each thing there all along?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"One Quiet Minute: what are your senses telling you?\": phone or clock, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2260,7 +2285,8 @@
      "art": "A child with her ear flat on a wooden table while a parent taps the far end with a pencil.",
      "caption": "3. Ear on the table. Listen to a tap travel through wood."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Feel the Sound: three ways to feel and see a vibration\": balloon, phone playing music with a strong beat, bowl, pinch of sugar or salt grains, big steel plate or pan, table and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2351,7 +2377,8 @@
      "art": "The same child with fluffy socks over her hands, frowning as she feels inside the bag.",
      "caption": "3. Try again with socks on your hands. Is it harder?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Mystery Bag: how much can fingertips tell?\": cloth bag or a pillowcase, 8 small things: a coin, 4 more small things, pair of thick socks. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2434,7 +2461,8 @@
      "art": "A child wafting air from a small jar of cardamom towards her nose, with a score card from 5 to 0.",
      "caption": "3. Score a smell every 15 seconds. Does it fade?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Fading Coin: senses notice changes\": coin, small jar with a few crushed elaichi pods or a little coffee, clock or phone with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2524,7 +2552,8 @@
      "art": "A blank white sheet with a faint yellow mango and green leaf floating on it, and the child pointing in amazement.",
      "caption": "3. Look at white paper. What colour is the mango now?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blue Mango: make your cones tired\": white paper, bright sketch pens or crayons: blue, clock or phone with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2587,7 +2616,8 @@
      "art": "A child holding up a thumb at arm's length, one eye closed, with a ghost thumb shifted slightly to one side.",
      "caption": "3. Wink each eye in turn. Watch your thumb jump."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Eyes, One Picture: the pencil-tip test\": two pencils with caps. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a7",
@@ -2698,7 +2728,8 @@
      "art": "Three steel bowls in a row, blue for cold, plain in the middle and orange for warm, with a child's left hand in the cold bowl and right hand in the warm bowl.",
      "caption": "3. One hand in cold water, one in warm. Then both in the middle bowl."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Senses You Forgot You Had: balance, body position, warm and cold\": 3 steel bowls, cold water from the fridge, warm water: a grown-up mixes a little hot water from a kettle or geyser into cold water, towel, clock or phone with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2841,7 +2872,8 @@
      "art": "A notebook with a bar chart of two bars, the day 4 bar taller, and a calendar showing four days ticked.",
      "caption": "3. Practise for 2 days, then test again and compare."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Train Your Nose: can smelling get better with practice?\": 6 small jars or covered katoris, 6 smelly things from the kitchen: jeera, masking tape and a pen, dupatta or soft cloth, notebook. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2941,7 +2973,8 @@
      "art": "The child holding the small end of the cone at her ear, pointing the wide end at the whisperer from further away.",
      "caption": "3. Test it the same way. How many steps further now?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Hear a Whisper Across the Room\": newspaper or chart paper, sticky tape, plastic funnel and a piece of plastic pipe or a rubber tube, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3032,7 +3065,8 @@
      "art": "A blindfolded grown-up running fingertips over the jar lids and smiling as she picks one.",
      "caption": "3. Test it with a blindfolded grown-up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Kitchen Shelf for Someone Who Cannot See\": 6 jars or steel dabbas that look the same, sugar, rubber bands, glue, blindfold. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

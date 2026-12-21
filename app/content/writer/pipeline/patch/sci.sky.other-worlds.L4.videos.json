@@ -1,0 +1,27 @@
+{
+ "unit": "sci.sky.other-worlds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What's an exoplanet? Astro-Investigates Ep. 2 (Exoplanets)",
+    "channel": "NASA Science",
+    "mins": 5,
+    "youtube": "aPj770zAbaM",
+    "why": "To see how scientists find planets that go round other stars."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What Is the Habitable Zone?",
+    "channel": "NASA",
+    "mins": 2,
+    "youtube": "J04YN9azln8",
+    "why": "To see what the habitable zone is, the band round a star where water could stay liquid."
+   }
+  }
+ ]
+}

@@ -139,7 +139,8 @@
    ],
    "perspectives": [],
    "art": "A brick wall turning into a sheet of onion cells, each brick becoming a living cell with a dot inside.",
-   "context": "This card explains the main idea of the whole unit: what a cell is."
+   "context": "This card explains the main idea of the whole unit: what a cell is.",
+   "tier": "req"
   },
   {
    "concept": "All living things are made of cells",
@@ -153,7 +154,8 @@
    ],
    "perspectives": [],
    "art": "A big circle with a tree, an ant, a mushroom, a fish and a child, each with a small zoomed-in window showing their cells.",
-   "context": "This card explains the biggest idea about cells: every living thing is made of them."
+   "context": "This card explains the biggest idea about cells: every living thing is made of them.",
+   "tier": "req"
   },
   {
    "concept": "New cells come only from cells",
@@ -167,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "One cell splitting into two, then four, then eight, like a chain of paper dolls, with a baby at the end of the chain.",
-   "context": "This card explains where new cells come from."
+   "context": "This card explains where new cells come from.",
+   "tier": "req"
   },
   {
    "concept": "How small cells are",
@@ -181,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A size ladder: a child, a hand, a big ant, a mustard seed, an onion cell, a red blood cell and a bacterium, each ten times smaller than the last.",
-   "context": "This card is about how tiny cells are, and why we need lenses to see them."
+   "context": "This card is about how tiny cells are, and why we need lenses to see them.",
+   "tier": "req"
   },
   {
    "concept": "How a magnifier shows us cells",
@@ -194,8 +198,9 @@
     "A phone camera with a tiny water drop on its lens can show the faint outlines of onion cells."
    ],
    "perspectives": [],
-   "art": "Light lines passing through a curved drop of water and spreading out, so a tiny letter under it looks big to an eye.",
-   "context": "This card explains how lenses and magnifiers let us see things as tiny as cells."
+   "art": "A curved drop of water on a clear plastic strip, with light lines passing through it and spreading out, so a tiny letter under the drop looks big to an eye on the other side. Short labels: LENS, EYE.",
+   "context": "This card explains how lenses and magnifiers let us see things as tiny as cells.",
+   "tier": "req"
   },
   {
    "concept": "Onion cells: a wall of living bricks",
@@ -209,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A thin onion skin peeled from an onion layer with tweezers, and a circle showing long brick-shaped cells, each with a dark dot.",
-   "context": "Remember the onion skin you looked at? This card explains what you saw."
+   "context": "Remember the onion skin you looked at? This card explains what you saw.",
+   "tier": "rec"
   },
   {
    "concept": "Cheek cells: the soft cells that line your mouth",
@@ -223,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "Several flat, fried-egg-shaped cheek cells, some folded, with dark dots in their middles, coloured light blue.",
-   "context": "Remember scraping the inside of your cheek? This card explains the cells you saw."
+   "context": "Remember scraping the inside of your cheek? This card explains the cells you saw.",
+   "tier": "opt"
   },
   {
    "concept": "One cell can be a whole living thing",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A drop of pond water drawn big, full of different single cells: a trumpet shape, a slipper shape, a blob and tiny rods.",
-   "context": "This card is about living things that are only one cell."
+   "context": "This card is about living things that are only one cell.",
+   "tier": "rec"
   },
   {
    "concept": "Many cells working together",
@@ -251,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "A child drawn as a city made of many kinds of cells: red blood cells as delivery vans, nerve cells as telephone wires, skin cells as walls.",
-   "context": "This card explains how many cells live together as one body."
+   "context": "This card explains how many cells live together as one body.",
+   "tier": "opt"
   },
   {
    "concept": "Brains are made of cells too",
@@ -265,7 +274,8 @@
    ],
    "perspectives": [],
    "art": "A brain drawn as a forest of tree-like neurons, with sparks passing from branch to branch.",
-   "context": "This card is about the cells that make up your brain."
+   "context": "This card is about the cells that make up your brain.",
+   "tier": "opt"
   },
   {
    "concept": "Can a single cell think?",
@@ -295,7 +305,8 @@
     }
    ],
    "art": "A small trumpet-shaped Stentor cell bending away from a cloud of specks, with thought-bubble arrows showing their next tries.",
-   "context": "This card asks whether one cell, using sensors and signals instead of a brain, can think. Scientists argue about this."
+   "context": "This card asks whether one cell, using sensors and signals instead of a brain, can think. Scientists argue about this.",
+   "tier": "rec"
   },
   {
    "concept": "Wood, cotton and cork: cells that were once alive",
@@ -309,7 +320,8 @@
    ],
    "perspectives": [],
    "art": "A wooden spoon, a cotton thread and a cork, each with a zoomed-in circle showing empty cell walls.",
-   "context": "This card is about things that were made by living cells, but are not alive now."
+   "context": "This card is about things that were made by living cells, but are not alive now.",
+   "tier": "rec"
   },
   {
    "concept": "Where the first cell came from",
@@ -322,7 +334,8 @@
    ],
    "perspectives": [],
    "art": "A warm ancient sea with tiny round hollow balls floating in it, a few with tiny chains inside them.",
-   "context": "This card is about the open question of how the first cell began. Scientists only have ideas."
+   "context": "This card is about the open question of how the first cell began. Scientists only have ideas.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -922,7 +935,8 @@
      "parent": "This is claim, evidence and reasoning. A good answer: 'I think an onion is made of tiny cells. With the phone and a water drop, I saw long boxes side by side. The onion is made of many small living parts, like a wall made of bricks.'"
     }
    ],
-   "problem": "Long ago, Robert Hooke saw tiny rooms called cells in a slice of cork. Is an onion made of tiny rooms like that too? You look at onion skin through stronger and stronger magnifiers to find out."
+   "problem": "Long ago, Robert Hooke saw tiny rooms called cells in a slice of cork. Is an onion made of tiny rooms like that too? You look at onion skin through stronger and stronger magnifiers to find out.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Onion Skin: is an onion made of tiny rooms?\": one onion, toothpick, strip of clear plastic from a packet, water and a dropper, stain: a drop of brown iodine antiseptic, phone with a camera, bright window or a torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1057,7 +1071,8 @@
      "parent": "A good answer: 'I think I am made of cells like the onion. I saw flat blue cells with dark dots. They were not boxes because my cells have no walls, but onion cells do, to help the plant stand up.'"
     }
    ],
-   "problem": "An onion is a plant, and you are an animal. Onion skin is made of cells. In this experiment you look at cells from the inside of your own cheek. Are you made of cells too, and do they look like onion cells?"
+   "problem": "An onion is a plant, and you are an animal. Onion skin is made of cells. In this experiment you look at cells from the inside of your own cheek. Are you made of cells too, and do they look like onion cells?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Cheek Cells: are you made of tiny rooms too?\": new, glass slide and a coverslip, drop of blue fountain-pen ink, Foldscope, thin piece of onion skin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1190,7 +1205,8 @@
      "kid": "Say three things. What I think. What I saw. Why.",
      "parent": "A good answer: 'I think living bacteria in curd turn milk into curd. Bowl A set, but bowl B and bowl C stayed runny. Boiling killed the bacteria in C, so there were no living cells to make more cells.'"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Curd Bowls: does milk need living cells to become curd?\": milk, plain curd, 3 small steel katoris or bowls, small steel vessel and the stove, tape and a pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1270,7 +1286,8 @@
      "kid": "Sort the things into two piles: alive or once alive, and never alive.",
      "think": "Hooke saw tiny rooms in cork. If you zoomed in on the leaf or the tomato 100 times more, what do you think you would see?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a magnifying glass, a phone with its camera lens facing up, a sheet of paper and a pencil, with a leaf and a coin placed beside them."
   },
   {
    "id": "a2",
@@ -1372,7 +1389,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a strip of clear plastic from a packet, a cup of water with a dropper, a straw, a sheet of newspaper and a phone with its camera facing up."
   },
   {
    "id": "a3",
@@ -1472,7 +1490,8 @@
      "think": "A bacterium is on the last step. About how many bacteria would fit across one onion cell?"
     }
    ],
-   "problem": "Cells are too small to picture. A size ladder helps. Each step down the ladder is 10 times smaller than the step above. You build a ladder from you down to a cell."
+   "problem": "Cells are too small to picture. A size ladder helps. Each step down the ladder is 10 times smaller than the step above. You build a ladder from you down to a cell.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a one-metre paper strip with a ruler along it, a mustard seed, a few pencils and crayons in a small cup."
   },
   {
    "id": "a4",
@@ -1541,7 +1560,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two sheets of paper side by side, each with a simple outline of a body drawn on it, and a box of crayons."
   },
   {
    "id": "a5",
@@ -1640,7 +1660,8 @@
      "kid": "Put each one in a group: round, long or tiles.",
      "think": "A tomato cell holds juice, and a cotton cell is a long hair. Why might each cell have the shape that suits its job?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Cells You Can Almost See: tomato, cotton and leaf peel\": ripe tomato or a piece of watermelon, little cotton wool, leaf with a purple underside, hand lens, dark sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1771,7 +1792,8 @@
      "wait": "Day 5.",
      "parent": "After four days, water with rotting leaves is usually full of bacteria, and often of single cells that swim. With a Foldscope or microscope you may see them darting about. With a phone and water drop you may see only moving specks, or nothing, because they are so small. Pour the jar away and wash hands after. The answer to the last question is that every living thing in the atlas is made of cells, even the ones too small to see."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Cell Atlas: a week of looking\": notebook or 7 sheets of paper stapled together, Foldscope, glass slides or clear plastic strips, things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1845,7 +1867,8 @@
      "kid": "Take a photo of your best magnifier and what you saw through it.",
      "think": "Leeuwenhoek wrote down what he saw, but never how he made his best lenses. Why is it a problem for other scientists if a method is kept secret?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a piece of clear plastic with a dropper, a glass marble, a phone with its camera facing up, a torch, a roll of tape, a card and a pencil."
   },
   {
    "id": "c2",
@@ -1927,7 +1950,8 @@
      "kid": "Explain your best design. Then set out six towns with bottle caps. Join them with string.",
      "think": "The slime mould is one cell with no eyes and no map. How could she still choose the best tubes?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: six steel cups on a table in a scattered layout, a ball of string, a tape measure, and a few pebbles or bottle caps."
   }
  ],
  "worksheets": [

@@ -59,7 +59,8 @@
    ],
    "perspectives": [],
    "context": "This card says that every kind of animal has young, humans included.",
-   "art": "A circle of animal families: a cow with a calf, a hen with chicks, a frog with tadpoles, and a human mother holding a baby."
+   "art": "A circle of animal families: a cow with a calf, a hen with chicks, a frog with tadpoles, and a human mother holding a baby.",
+   "tier": "req"
   },
   {
    "concept": "Some young look like their parents, and some do not",
@@ -73,7 +74,8 @@
    ],
    "perspectives": [],
    "context": "This card says that some babies look like their parents and some do not.",
-   "art": "Two rows: a kitten next to a cat and a calf next to a cow on top, and a tadpole next to a frog and a caterpillar next to a butterfly below."
+   "art": "Two rows: a kitten next to a cat and a calf next to a cow on top, and a tadpole next to a frog and a caterpillar next to a butterfly below.",
+   "tier": "req"
   },
   {
    "concept": "A baby is shaped differently from a grown-up",
@@ -87,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card says how a baby's shape changes as they grow up.",
-   "art": "A baby, a child of 6 and a grown-up woman standing in a row, each with paper head strips stacked beside them to show how many heads tall they are."
+   "art": "A baby, a child of 6 and a grown-up woman standing in a row, each with paper head strips stacked beside them to show how many heads tall they are.",
+   "tier": "rec"
   },
   {
    "concept": "How animal parents care for their young",
@@ -109,7 +112,8 @@
     }
    ],
    "context": "This card says how animal parents look after their young.",
-   "art": "An elephant herd walking together, with a small calf in the middle, close to the legs of the mother and the aunts."
+   "art": "An elephant herd walking together, with a small calf in the middle, close to the legs of the mother and the aunts.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -216,7 +220,7 @@
   ],
   "art": [
    "Two grey pigeons sitting on a few twigs behind a grey AC box outside a kitchen window, with a girl and a small boy watching through the glass.",
-   "Two tiny pink chicks with thin yellow fluff in a twig nest, one pushing their beak inside a grey pigeon parent's beak.",
+   "Two tiny pink pigeon chicks with thin yellow fluff in a twig nest on a ledge, one pushing its beak inside the open beak of the grey pigeon parent that bends over them.",
    "A girl standing next to her mother at a mirror, holding a baby photo of herself, with two grey young pigeons on a railing outside the window."
   ]
  },
@@ -242,15 +246,27 @@
       },
       {
        "f": "Puppy",
-       "b": "Like the parent. A puppy looks like a small dog."
+       "b": "Like the parent. A puppy looks like a small dog.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Calf",
-       "b": "Like the parent. A calf looks like a small cow, with long legs."
+       "b": "Like the parent. A calf looks like a small cow, with long legs.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby elephant",
-       "b": "Like the parent. A baby elephant has a short trunk and a hairy head."
+       "b": "Like the parent. A baby elephant has a short trunk and a hairy head.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baby gecko",
@@ -266,27 +282,51 @@
       },
       {
        "f": "Duckling",
-       "b": "A bit of both. A duckling has the same shape as a duck, but soft yellow fluff, not feathers."
+       "b": "A bit of both. A duckling has the same shape as a duck, but soft yellow fluff, not feathers.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tadpole",
-       "b": "Very different. A tadpole has a tail and no legs, and lives in water. The tadpole grows up into a frog."
+       "b": "Very different. A tadpole has a tail and no legs, and lives in water. The tadpole grows up into a frog.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Caterpillar",
-       "b": "Very different. A caterpillar has no wings. The caterpillar grows up into a butterfly or a moth."
+       "b": "Very different. A caterpillar has no wings. The caterpillar grows up into a butterfly or a moth.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Maggot",
-       "b": "Very different. A maggot has no legs and no wings. The maggot grows up into a fly."
+       "b": "Very different. A maggot has no legs and no wings. The maggot grows up into a fly.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Silkworm",
-       "b": "Very different. A silkworm is a caterpillar. The silkworm grows up into a silk moth."
+       "b": "Very different. A silkworm is a caterpillar. The silkworm grows up into a silk moth.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pigeon chick, just hatched",
-       "b": "Very different at first. A pigeon chick has pink skin and yellow fluff. Grey feathers grow in about four weeks."
+       "b": "Very different at first. A pigeon chick has pink skin and yellow fluff. Grey feathers grow in about four weeks.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ant young (white and soft)",
@@ -392,27 +432,51 @@
       },
       {
        "f": "A mother monkey",
-       "b": "Her baby holds on tight to her belly while she climbs. Hold the toy against your tummy and walk on all fours."
+       "b": "Her baby holds on tight to her belly while she climbs. Hold the toy against your tummy and walk on all fours.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-01.jpg",
+        "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A mother scorpion",
-       "b": "Her babies ride on her back. Put the toy on your back and crawl slowly."
+       "b": "Her babies ride on her back. Put the toy on your back and crawl slowly.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-02.jpg",
+        "credit": "Chayant Gonsalves, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A seahorse father",
-       "b": "He carries the eggs in a pouch on his belly until they hatch. Tuck the toy inside the front of your shirt."
+       "b": "He carries the eggs in a pouch on his belly until they hatch. Tuck the toy inside the front of your shirt.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-03.jpg",
+        "credit": "Robin White, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "An emperor penguin father",
-       "b": "He keeps the egg on his feet, under a warm fold of his belly, for about two months. Put the toy on your feet and shuffle."
+       "b": "He keeps the egg on his feet, under a warm fold of his belly, for about two months. Put the toy on your feet and shuffle.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-04.jpg",
+        "credit": "Julien Renoult, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A mother mugger crocodile",
-       "b": "She carries her hatchlings to the water in her mouth, very gently. Hold the toy in both hands like jaws, and walk slowly."
+       "b": "She carries her hatchlings to the water in her mouth, very gently. Hold the toy in both hands like jaws, and walk slowly.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-05.jpg",
+        "credit": "Paul Asman, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A mother kangaroo",
-       "b": "Her baby lives in a pouch on her belly. Hold the toy in front of your tummy and hop."
+       "b": "Her baby lives in a pouch on her belly. Hold the toy in front of your tummy and hop.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-06.jpg",
+        "credit": "Rolf Lawrenz, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A human mother or father",
@@ -420,11 +484,19 @@
       },
       {
        "f": "A mother elephant",
-       "b": "She does not carry her calf. The calf walks close under her belly, and the aunts walk around them. Walk slowly with the toy between your feet."
+       "b": "She does not carry her calf. The calf walks close under her belly, and the aunts walk around them. Walk slowly with the toy between your feet.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mother olive ridley turtle",
-       "b": "She lays her eggs in the sand and goes back to the sea. The babies hatch and go to the sea alone. Put the toy down and walk away."
+       "b": "She lays her eggs in the sand and goes back to the sea. The babies hatch and go to the sea alone. Put the toy down and walk away.",
+       "img": {
+        "src": "media/cards/animal-babies-L1-g2-0-09.jpg",
+        "credit": "Teja Yantrapalli, CC BY, via iNaturalist"
+       }
       }
      ]
     }
@@ -678,7 +750,8 @@
      },
      "parent": "Choose a photo where the baby lies fairly straight. A baby with curled legs measures shorter, so any answer from 3 to 5 is fine: it still shows fewer heads than the grown-up. What the experiment shows: a baby is a different shape from a grown-up, with a bigger head and shorter legs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Heads Tall: is a baby shaped like a small grown-up?\": strips of paper about 4 fingers wide, pencil, book with a hard cover, door or a bare wall, photo of a newborn baby lying on their back. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -739,7 +812,8 @@
      ],
      "parent": "The duckling changes the least. The tadpole, the caterpillar and the maggot change their whole body, so any of those with a reason is a good answer."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Guess the Grown-up: draw what each baby becomes\": paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -831,7 +905,8 @@
       "why": "A young chick has no flying feathers yet, so they wait in the nest. The parents bring the food."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Busy Beaks: feed the hungry chicks\": 2 or 3 paper cups or small steel tumblers, clothes peg, bowl of puffed rice, dupatta or towel, pen or crayon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -914,7 +989,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"As Long as a Newborn: a string baby\": string, ruler or a tailor's measuring tape, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1039,7 +1115,8 @@
      },
      "parent": "If it is cool and there are no new flies by day 12, wait a few more days before you decide. After you let the flies go, wash your hands and rinse the jar. Do not eat the banana from the jar."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Banana Jar: watch fruit fly babies grow\": clean glass jar or a clear plastic bottle with the top cut off, piece of very ripe banana, piece of thin cotton cloth or an old hanky, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1115,7 +1192,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Nest for Two Eggs\": old newspaper, scraps of cloth or an old sock, string or wool, small twigs or dry leaves, two lemons or two small potatoes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

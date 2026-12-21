@@ -45,7 +45,7 @@
    "term": "Drag",
    "meaning": "Drag is one word for air resistance and water resistance. It is the force from any fluid against a thing moving through it.",
    "example": "A racing cyclist bends low over the handlebar to make her drag smaller.",
-   "art": "A racing cyclist bent low, with a short arrow pointing backward from her shoulders."
+   "art": "PERSON: A racing cyclist seen from the side, bent low over the handlebar, with a smooth streamlined back. A short arrow points backward from her shoulders and thin air lines flow over her body. Label: 'drag'. Simple scene on a road."
   },
   {
    "term": "Upthrust",
@@ -150,7 +150,8 @@
     "A stone lying on the bottom of a pond has upthrust on it too. The upthrust is smaller than the stone's weight."
    ],
    "perspectives": [],
-   "art": "A lake scene with a rowing boat, a cyclist on the bank and a stone on the lake bed, each with labelled force arrows."
+   "art": "A lake scene with a rowing boat, a cyclist on the bank and a stone on the lake bed, each with labelled force arrows.",
+   "tier": "req"
   },
   {
    "concept": "Friction can hold a thing still. Air and water resistance cannot",
@@ -163,7 +164,8 @@
     "Long ago, one horse on a canal path pulled a boat carrying tens of tonnes. On a road the same horse pulled a cart of one or two tonnes."
    ],
    "perspectives": [],
-   "art": "Two drawings side by side: a loaded box on a table held still by a friction arrow, and the same box afloat with one small pull arrow and no arrow against it."
+   "art": "Two drawings side by side: a loaded box on a table held still by a friction arrow, and the same box afloat with one small pull arrow and no arrow against it.",
+   "tier": "req"
   },
   {
    "concept": "What makes air resistance and water resistance bigger",
@@ -177,7 +179,8 @@
     "You can run in air. In chest-deep water you can only wade."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: a slow and a fast cyclist, a flat hand and an edge-on hand in water, a flat plate and a fish shape, and a runner in air beside a wader in water."
+   "art": "Four small pictures in a row: a slow and a fast cyclist, a flat hand and an edge-on hand in water, a flat plate and a fish shape, and a runner in air beside a wader in water.",
+   "tier": "req"
   },
   {
    "concept": "Streamlined shapes: a rounded front and a long, narrowing back",
@@ -191,7 +194,8 @@
     "The Ganges river dolphin and the rohu are far apart on the tree of life. Their bodies have nearly the same outline."
    ],
    "perspectives": [],
-   "art": "A flat plate, a ball and a fish shape in flowing water, with a large swirling wake behind the plate, a medium one behind the ball and almost none behind the fish shape."
+   "art": "A flat plate, a ball and a fish shape in flowing water, with a large swirling wake behind the plate, a medium one behind the ball and almost none behind the fish shape.",
+   "tier": "rec"
   },
   {
    "concept": "Upthrust: the push that equals the weight of the water displaced",
@@ -204,7 +208,8 @@
     "A floating box with two katoris of rice sits deeper than with one. It must displace more water to get more upthrust."
    ],
    "perspectives": [],
-   "art": "A bucket of water with a dotted outline of a bottle-shaped space, small arrows from the surrounding water pushing up on it, and the same arrows pushing up on a real bottle beside it."
+   "art": "A bucket of water with a dotted outline of a bottle-shaped space, small arrows from the surrounding water pushing up on it, and the same arrows pushing up on a real bottle beside it.",
+   "tier": "req"
   },
   {
    "concept": "Why water pushes up: deeper water presses harder",
@@ -217,7 +222,8 @@
     "Air does the same thing. It presses a little harder at your feet than at your head, so air gives you a very small upthrust."
    ],
    "perspectives": [],
-   "art": "A tumbler under water with small arrows pressing on its top and longer arrows pressing on its underside, and a depth scale at the side."
+   "art": "A tumbler under water with small arrows pressing on its top and longer arrows pressing on its underside, and a depth scale at the side.",
+   "tier": "opt"
   },
   {
    "concept": "Float, sink or hang: upthrust against gravity",
@@ -231,7 +237,8 @@
     "Most sharks have no swim bladder. Many of them sink slowly if they stop swimming."
    ],
    "perspectives": [],
-   "art": "Three bottles in a tank: one bobbing at the surface, one hanging in the middle and one on the bottom, each with a gravity arrow and an upthrust arrow of different lengths."
+   "art": "Three bottles in a tank: one bobbing at the surface, one hanging in the middle and one on the bottom, each with a gravity arrow and an upthrust arrow of different lengths.",
+   "tier": "rec"
   },
   {
    "concept": "Balanced forces and steady speed",
@@ -244,7 +251,8 @@
     "A raindrop falls from a cloud two kilometres up. Without air it would land at about 700 kilometres an hour. With air it lands at about 30."
    ],
    "perspectives": [],
-   "art": "A sinking coin drawn three times down the page, with the upward arrows growing from short to equal with the downward arrow, and a speed graph that rises and then runs level."
+   "art": "A sinking coin drawn three times down the page, with the upward arrows growing from short to equal with the downward arrow, and a speed graph that rises and then runs level.",
+   "tier": "rec"
   },
   {
    "concept": "How a parachute works, and why it has a hole",
@@ -258,7 +266,8 @@
     "The fluff round a silk cotton seed works as a parachute made of fine hairs with gaps between them."
    ],
    "perspectives": [],
-   "art": "A round parachute falling straight with a small vent at the top and air rising through it, beside a parachute with no vent tilting to one side as air spills from under one edge."
+   "art": "A round parachute falling straight with a small vent at the top and air rising through it, beside a parachute with no vent tilting to one side as air spills from under one edge.",
+   "tier": "rec"
   },
   {
    "concept": "Where the movement goes: resistance warms the air and the water",
@@ -271,7 +280,8 @@
     "A parachute falling at a steady speed is warming the air a little all the way down."
    ],
    "perspectives": [],
-   "art": "A space capsule coming down with a glowing layer of squashed air in front of its heat shield, and a small inset of a spoon stirring a bucket with swirls fading away."
+   "art": "A space capsule coming down with a glowing layer of squashed air in front of its heat shield, and a small inset of a spoon stirring a bucket with swirls fading away.",
+   "tier": "opt"
   },
   {
    "concept": "Is air resistance a kind of friction?",
@@ -293,7 +303,8 @@
      "explanation": "They use the word drag and keep it apart from friction. Drag is zero at rest, grows with speed and comes mostly from pushing fluid aside."
     }
    ],
-   "art": "Two columns headed friction and drag, with small pictures: a box held still on a slope under friction, and a still boat with no arrow and a fast boat with a long arrow under drag."
+   "art": "Two columns headed friction and drag, with small pictures: a box held still on a slope under friction, and a still boat with no arrow and a fast boat with a long arrow under drag.",
+   "tier": "opt"
   },
   {
    "concept": "Why nobody can work out exactly how water and air swirl",
@@ -315,7 +326,8 @@
      "explanation": "Without an exact answer we cannot be sure the equations always work. So the question stayed open for a long time. A claimed answer is now being checked."
     }
    ],
-   "art": "A stick of incense with smoke rising in a straight line for a hand's width and then breaking into curling swirls."
+   "art": "A stick of incense with smoke rising in a straight line for a hand's width and then breaking into curling swirls.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1004,7 +1016,8 @@
      },
      "context": "This is the last step of Table or Tub. Here you explain your results and draw the forces on the box."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Table or Tub: how small a pull can start a loaded box?\": light plastic lunch box or food box with a flat bottom, bucket or tub at least 30 centimetres across, raw rice or dal: two full katoris, tablespoon, sewing thread, small, small steel paper clips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1178,7 +1191,8 @@
      },
      "context": "This is the last step of the Sinking Race. Here you explain the order with forces and draw the forces on the pancake."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sinking Race: which shape of dough sinks fastest?\": half a cup of atta, bucket filled with water, ruler and a blunt knife, phone stopwatch, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1372,7 +1386,8 @@
      },
      "context": "This is the last step of A Hole in the Parachute. Here you explain what the hole did and draw the forces."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Hole in the Parachute: does a vent change the fall?\": thin polythene carry bag with no creases, sewing thread, one coin, sticky tape, paper tape or chalk, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1486,7 +1501,8 @@
      },
      "context": "This is the last step of Three Bottles. Here you draw the forces on each bottle."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Three Bottles: which one gets the biggest upthrust?\": three plastic bottles of the same size, about 15 coins, bucket nearly full of water, strip of paper tape and a pencil, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1602,7 +1618,8 @@
      },
      "context": "This is the last step of the Bag of Water. Here you work out why a bag of water pulls on nothing when it is under water."
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table: two small clear thin plastic bags, a steel tumbler of water, ten identical coins in a row, a long length of thread, and a folded towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1687,7 +1704,8 @@
      },
      "context": "This is the last step of Newspaper on Your Chest. Here you name the forces that keep the sheet up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Newspaper on Your Chest: how fast must you walk?\": one single sheet of newspaper, clear path about 5 metres long, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1786,7 +1804,8 @@
      },
      "context": "This is the last step of Balanced or Not. Here you sort the six drawings and find the rule."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Balanced or Not? Draw the forces on six things\": notebook, lunch box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1898,7 +1917,8 @@
      },
      "context": "This is the last step of Parachute or Rocket. Here you compare your plans with real landings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Parachute or Rocket? Plan a landing on four worlds\": table of four worlds on this card, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1965,7 +1985,8 @@
      },
      "context": "This is the last step of Watch a Bird Land. Here you explain the landing with air resistance."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Watch a Bird Land: how does a pigeon use air resistance?\": window or balcony from which you can see birds land, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2090,7 +2111,8 @@
      },
      "context": "This is day 3 of the Parachute Trial. Here you build and test the final design and write the report."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Parachute Trial: design, test and improve a parachute in three days\": thin polythene carry bags, sewing thread, coins, sheet of newspaper and an old cotton handkerchief, sticky tape, paper tape or chalk, phone stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2183,7 +2205,8 @@
      },
      "context": "This is the last step of the Slow Sinker. Here you design, test and improve your own shape."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Slow Sinker: make a piece of dough sink as slowly as you can\": stiff atta dough or modelling clay, bucket filled with water, ruler and a blunt knife, phone stopwatch, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2278,7 +2301,8 @@
      },
      "context": "This is the last step of the Quiet Dive. Here you design, test and improve your own shape."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Quiet Dive: enter the water with the smallest splash\": stiff atta dough or modelling clay, wide steel bowl or vessel, four or five sheets of dry newspaper, ruler and a pencil, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

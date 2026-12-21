@@ -1,0 +1,57 @@
+{
+ "unit": "sci.states.particles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "Seeds stored dry in the seed vault at Chang La in Ladakh can stay alive for many years. The vault stays between about minus 4 and minus 20 degrees, and in that cold the chemistry of the seeds has almost stopped."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway. What is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, and why idli batter rises slowly in the hills. It also explains why scientists argued for a hundred years about particles nobody could see."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.6",
+   "value": "I can tell how scientists who doubted particles were answered with evidence. I can say what is still not known about what a particle is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "Heat is an invisible fluid called caloric. A hot thing holds more of this fluid. The idea explained a great deal. It was given up only when experiments on rubbing and on falling weights showed that heat can be made from movement without limit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "He wrote the rule that is still used. A substance moves from where there is more of it to where there is less, and the steeper the difference, the faster it moves. He was studying how salt spreads through water, with living bodies in mind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "They hold that at a low enough temperature there is a real, sharp change into a new kind of solid. They think we have not yet found the right way to see it. In 1995 the physicist Philip Anderson called the nature of glass one of the deepest unsolved problems in the science of solids."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You began with a drop of colour that moved when nothing seemed to move it. The answer was that still water is never still. Its particles, and the particles of everything else, are always in motion, and heat is the name for how energetic that motion is. Your own body is part of the same motion. Consciousness is the ground from which the mover and the watcher both arise. So the child who watches the colour and the water that carries it are not two separate kinds of thing. Many scientists do not take that last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Rest one hand on your knee, palm up, and keep it as still as you can. Look at it for five slow breaths. Now remember what is happening inside that hand: every molecule is moving, and blood is flowing. Close your eyes for five more breaths. Notice anything you can feel in the hand, such as a pulse or a tingle. Open your eyes. Tell me one thing that was moving while your hand was still."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "A grown-up must make the jelly, as it uses boiling water. If the jelly has not set after 6 hours, make a fresh batch with a little less water. Agar (china grass) stays set in a warm room. Gelatine jelly crystals soften at about 30 degrees. So in a hot flat use agar for the room cup. If the room cup goes soft or runny, start again with agar."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "A steel tumbler, the water in it and the air above it are all made of particles. The word particle here means an atom or a molecule. A molecule is a group of atoms joined together. In a solid the particles shake on the spot. In a liquid they slide past each other. In a gas they fly about freely. The Class 4 lesson on particles draws these three pictures. This lesson asks the next question. If the particles are always moving, what decides how fast they move, and what happens when they speed up?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

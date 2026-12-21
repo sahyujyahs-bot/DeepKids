@@ -1,0 +1,22 @@
+{
+ "unit": "sci.sound.adding-waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part rewritten for clarity on 12 Dec 2026 (23 cards: crest, trough and wavelength are now explained before they are used; the energy card and the two standing-wave cards are split out). Written on paper and not yet tried by a person. Deep fields only. The main investigation is Two Phones, One Wobble. It needs two phones, each with a free tone-generator app that can play a steady sine tone at a chosen frequency (any free one will do), set to a low, comfortable volume. Place the phones side by side on a table about 20 centimetres apart, speakers facing the listener, and sit about a metre away. Part A: both phones at 600 hertz. Expect a steady note, perhaps with a very slow drift. Part B: one at 600 and one at 604. Expect one note swelling and fading about 4 times each second. Count the swells for 10 seconds, expecting about 40. Part C: 600 and 608, expecting about 8 swells a second, too quick to count easily. Part D: 600 and 630, expecting a rough, buzzing sound. Part E: 600 and 900, expecting two clear notes, and no wobble. Predict first, then test. Backup if there is only one phone: use a keyboard app or a harmonium with a slightly out-of-tune reed, or a phone and a second device such as a laptop or tablet. Earphones with a different tone in each ear will not give true beats, because the beats need the two sounds to mix in the air. No loud sounds near anyone's ears. The roots deep truth depends on the count of swells matching the gap between the two frequencies. The routine parts were written on paper only and not tried. The quiet-spot challenge depends on the room and the phones, and the rope test depends on the rope. The spectrogram parts depend on a free app being available. Fact check 11 Dec 2026: 18 items checked. Sources agreed on 8 (Draupner wave 25.6 metres in 12-metre seas, LIGO-India approval in April 2023, the Earth's 54 and 20.5 minute modes after 2004, the 1 centimetre in 29 millionths of a second sum, standing-wave sums, beat sums, bathroom 86 hertz, microwave 12.2 centimetres). Corrected 4: LIGO-India's site is near Aundha in the Hingoli district; the Earth rang for months, not weeks; the black holes were more than a billion light-years away; one worksheet question that repeated a quiz item. Softened 4 (laser tape line, LIGO leaders, rubber band, jokes where waves spoke). Removed 0. Still unverified 6 (listed). Second fact check (12 Dec 2026): 28 confirmed, 0 corrected, 0 softened, 2 left. The 65-centimetre string at 330 hertz (about 430 metres each second), the 17-centimetre closed tube (roughly 504 hertz) and the 17-centimetre half-wavelength at 1,000 hertz were re-worked and hold. Review 12 Dec 2026: read every card in order, rechecked all keys and sums by hand and by program (beats, string and tube patterns, bathroom note, wave adding). Moved art key expl.10 to expl.11 (the drawing is the three-loop string, which is card 11). Corrected the headphone timing (about a ten-thousandth of a second, from the 3-centimetre sum), the clarinet line, and a closed-tube item that repeated a quiz item. Removed a pointer to a Class 4 lesson. Softened Raman's patch story and the microphone line in the Indra's net link. Removed a video placeholder with no id."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trials still needed: Two Phones One Wobble, rope loops, the booming bathroom, quiet spot challenge.",
+    "One video is still missing: the beats video has no id (the unit now lists two).",
+    "Raman and S. Kumar 1920 (sand patterns on mridangam and tabla skins; whether makers found the harmonic overtones by ear).",
+    "Rig Veda 1.164.46, Chandogya Upanishad 6.1.4, Fazang's Indra's net and Bhartrihari's sphota: exact wording and dates.",
+    "Draupner wave height (about 26 metres) and McAllister 2019 tank recreation; Fletcher 1964; Suthers 1990; the Earth's 54-minute and 20-minute ringing after the 2004 earthquake.",
+    "Noise-cancelling quiet zone of about a tenth of a wavelength and Voyager 1986 headsets; Tartini and Sorge dates; Schouten 1938 and 1940."
+   ]
+  }
+ ]
+}

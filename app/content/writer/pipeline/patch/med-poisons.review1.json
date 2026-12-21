@@ -1,0 +1,439 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Before we come to antibiotics, we need to know whom they act on. Bacteria are living beings made of one single cell. They are far too small to see. A spoonful of garden soil can hold hundreds of millions of bacteria, or more. Most bacteria do people no harm, and many help. Bacteria turn milk into curd, and bacteria in your gut help you digest food. A few kinds make people ill when they multiply inside the body. Those few are called germs. Viruses are different from bacteria. Viruses are much smaller, and they multiply only inside the cells of other beings. Colds and flu are caused by viruses. This difference matters a great deal. A medicine that stops bacteria does nothing to a virus."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "An antibiotic that once cured an illness may stop working. Here is how that happens. With food and room, one bacterium splits into two about every 20 minutes. After 8 hours, one bacterium has become about 1.7 crore. The copies are not perfect, so among so many there is variety. By chance, a very few may have a change that lets them survive a certain antibiotic. Now a person takes that antibiotic. The many bacteria without the change die. The rare survivors are left with all the food and room. They multiply, and their young carry the change. Soon nearly all the bacteria are resistant. The medicine did not teach the bacteria anything. The medicine removed the others, and the few who could survive filled the space."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "One bacterium splitting every 20 minutes becomes 512 after 3 hours, and about 1.7 crore after 8 hours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.2.explanation",
+   "value": "They ask that fewer animals be used and that the animals be spared pain. Rules in India and many other countries ask scientists to use as few animals as possible."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Venom is not found in snakes alone. Scorpions, spiders, jellyfish, bees, cone snails and some fish make venom. So does one mammal, the platypus. The male platypus has a venom spur on each hind leg. These animals are not close relatives. So venom has evolved separately many times. Some animals have evolved to resist venom. Mongooses, including the grey mongoose of India, are one example. The receptors on a mongoose's muscles have a slightly different shape. A cobra's nerve venom hardly sticks to them. Researchers in Israel showed this in a mongoose in 1992. Even so, a bite can kill a mongoose. Speed and skill matter as much as resistance. A meeting of a cobra and a mongoose is dangerous for both, and people should keep well away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Bacteria pass resistance down to their young. They can also pass it sideways. Many bacteria carry small rings of genes called plasmids, apart from their main set of genes. A bacterium can copy a plasmid and hand the copy to a neighbour through a thin tube. The neighbour may even be a different kind of bacterium. If the plasmid carries a gene for resisting an antibiotic, the neighbour becomes resistant at once. In the late 1950s, doctors in Japan found gut bacteria who resisted four medicines together. Researchers such as Tsutomu Watanabe showed that it passed on by contact. So resistance spreads far faster than splitting alone would allow. It travels in water, in soil, and in the guts of people and other animals as they move around the world."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "It advised that new diseases should not be named after places, because such names can unfairly blame people and harm them. Some scientists say the same applies to genes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Every use of an antibiotic gives the rare resistant bacteria their chance. So the aim is to need antibiotics less often, and to use them well. Fewer infections mean fewer antibiotics. Vaccines, clean water, handwashing and clean hospitals all prevent infections. Antibiotics are used only when a doctor prescribes them. They do nothing for a cold, because a cold is caused by a virus. A medicine prescribed for one person is never shared with another or saved for later. Farms matter too. In many countries antibiotics are mixed into the feed of healthy farm animals. Factories that make medicines must also keep them out of rivers. In 2018, Kerala became the first state in India with its own plan against resistance. The plan joins hospitals, farms and other fields."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "In 1945 the chemist Dorothy Hodgkin worked out the shape of penicillin itself with X-rays. This helped chemists make new forms of it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Yellapragada Subbarow, born at Bhimavaram in Andhra Pradesh, led a laboratory in the USA. In 1945 his laboratory found the antibiotic aureomycin in a sample of soil."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "For many years, hardly any new kind of antibiotic reached patients. Now scientists are searching in three places. The first is soil again. Most soil bacteria will not grow in a laboratory dish. In 2015 a team led by Kim Lewis and Slava Epstein grew them in a small chamber buried in the soil itself. One of these bacteria makes teixobactin, a new kind of antibiotic. The second place is the computer. In 2020 a team that included Regina Barzilay and James Collins had a computer program search millions of substances. The program picked one, now called halicin, which killed many kinds of bacteria in mice. The third place is viruses. Phages are viruses who infect and burst bacteria. None of the three has yet given a medicine that doctors can prescribe widely."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Halicin is an old substance, first studied for another use. The program picked it out as likely to harm bacteria."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Venom is a mixture of substances that an animal injects with a bite or a sting. A protein is a tiny building piece made by living cells, and each kind of protein has its own shape and its own job."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Now we turn from medicines to poisons that animals make. Venom is a poison that an animal injects through a fang or a sting. A snake's venom is a mixture of dozens of different proteins. Proteins are tiny building pieces that living cells make, each kind with its own shape. Each venom protein fits one particular part of the bitten animal's body, as a key fits one lock. Some fit the place on a muscle where a nerve's message arrives, and block the message. Then the muscle cannot move. Some act on blood, so that the blood clots when it should not. Others break down flesh around the bite. A cobra's venom acts mostly on nerves. A Russell's viper's venom acts mostly on blood. So no two kinds of snakebite are quite alike."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Not every poison comes from a factory. In the 1970s and 1980s, lakhs of tube wells were sunk across West Bengal and Bangladesh. They gave people water free of the germs in ponds and rivers. But in the early 1980s, doctors in Kolkata, among them the skin doctor K. C. Saha, began to see patients with unusual marks on the skin. The cause was arsenic in the well water. The arsenic was in the sand that rivers had carried down from the Himalayas long ago. Arsenic has no colour, no smell and no taste. Only a test can show it. Dipankar Chakraborti's group at Jadavpur University went on to test many thousands of wells. Today wells are tested and marked. The wells were sunk to help, and they brought a harm nobody had foreseen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.24.examples.3",
+   "value": "Many snakebites in India happen at night or in fields. A torch after dark and covered footwear prevent many of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.24.description",
+   "value": "A snakebite needs a hospital, and it needs one fast. Tell a grown-up and call 112. Keep the bitten person calm and as still as possible, because movement spreads venom through the body sooner. The person should not walk or run: carry them, or go by vehicle. Keep the bitten arm or leg still, as a broken one is kept, with a flat stick or rolled newspaper held along it loosely. Give nothing to eat or drink. Take off rings, bangles and tight shoes near the bite, because the limb may swell. Go straight to a hospital that has antivenom. Some things people do make matters worse. Do not cut the bite. Do not suck the bite. Do not tie a tight band above it. Do not put on herbs, stones or ice. Do not try to catch or kill the snake. Doctors treat by the signs they see in the patient, so they do not need the snake."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "A cobra's venom is mostly harmless on unbroken skin, and can be deadly in a bite. How a substance gets in matters."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Leaf Screen, one leaf water may slow the seeds more than another, and the plain tap water is a chemical too. Every leaf is natural. Looking at a leaf tells you nothing about which water would slow a seed. Only the test can show it. So 'natural' and 'chemical' do not sort things into safe and harmful. Each substance has to be tested against the question you ask."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We sort things into 'natural' and 'chemical', and treat the first as safe and the second as harmful. The test can show that a natural leaf slows a seed, and that nothing about a leaf's look says what it will do."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Leaf Screen, you set 10 green gram seeds on each of four damp cloths. One cloth gets plain water. Three get water in which different leaves soaked overnight. After three days, you count sprouts and measure the longest root. Usually at least one leaf water gave fewer or shorter roots than plain water. If all four looked alike, that is a result too. It may mean the leaf waters were too weak to matter to a seed."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the late 1990s, vultures across India were dying in huge numbers. Birds sat with drooping necks and fell from their trees. Vibhu Prakash and colleagues at the Bombay Natural History Society counted the losses year by year. Most researchers suspected an infectious disease, because the birds died in groups, as in an epidemic. They searched for viruses and bacteria and found none that explained the deaths. Around 2003 a team led by Lindsay Oaks, with Munir Virani and others, examined dead vultures in Pakistan. The birds had died of kidney failure. Their bodies held diclofenac, a medicine that vets gave to cattle for pain. Vultures who fed on the bodies of treated cattle had taken it in. Tests in which vultures were given the medicine caused the same kidney failure. So the cause was a medicine and no germ at all. India banned diclofenac for cattle in 2006."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Jivaka later became the Buddha's physician. In the story, his teacher sent him to look around Taxila for any plant that was of no medical use. He came back and said that he had found none. The story is a tradition and is not tested history."
+  },
+  {
+   "op": "set",
+   "path": "terms.25.meaning",
+   "value": "A tiny building piece made by living cells, each kind with its own shape and its own job."
+  },
+  {
+   "op": "set",
+   "path": "story.text.5",
+   "value": "Dr. Anitha opened her notebook and drew two small boxes. 'May I tell you what I think is going on inside the root? In one box there is a chemical, stored in the cells. In the other there is an enzyme, a protein that cuts other substances apart. While the root is whole, they are kept apart. When the root is cut, grated or chewed, the two meet. The enzyme breaks the chemical, and out comes cyanide, a fast poison.'"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.13",
+   "value": "Chakraborti, D. and colleagues, on arsenic in groundwater in West Bengal, from the late 1980s"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "About one in ten medicines in tests on people approved; ten years or more.",
+    "Carson 1962; DDT in India today (the 2015 kala-azar switch is from a WHO India page; check what malaria programmes use now).",
+    "Jivaka and Taxila in the Pali Vinaya; Acaranga Sutra 1.4.1 wording; Isha Upanishad verse 1.",
+    "Paracelsus 1538 wording.",
+    "Chocolate, grapes and raisins harmful to dogs.",
+    "Tu Youyou: project began 1967, about 2,000 recipes, Ge Hong about 340 CE, 1972, Nobel 2015.",
+    "Rustom Jal Vakil 1949 and sarpagandha; periwinkle medicines found in Canada in the 1950s (Robert Noble and Charles Beer).",
+    "Kani: 1987 meeting, half of the licence money to the trust, the fruit eaten.",
+    "Fleming 1928; twelve years to the first patients; Hodgkin 1945; Subbarow and aureomycin 1945.",
+    "Tsutomu Watanabe and resistance to four medicines in Japan in the late 1950s.",
+    "Halicin tested in mice; teixobactin 2015.",
+    "Venom medicines: 2004, 2005 and 1981 (captopril, Brazilian pit viper).",
+    "Snakebite deaths about 58,000 a year (Suraweera and colleagues 2020).",
+    "Oaks team: dead vultures examined in Pakistan, feeding test.",
+    "Clair Patterson: sea water and polar ice.",
+    "Barchan 1992 study: mongoose type (Israel team); the grey mongoose is named only as an example.",
+    "Arsenic: K. C. Saha's first cases were recorded in 1982 or 1983 (his own account says 1982); the card says early 1980s."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written as a deep part only. There is no dosing, no 'try this' on a person or animal, and no tasting or smelling of unknown things. Only seeds are used as the test living being. Emergency lines name 112 and the national poisons helpline, and say that no home remedy replaces a doctor. The Class 4 lesson's cards on antibiotics, venom and the Irula cooperative are pointed to and not repeated. Names of real researchers are given only where I am fairly sure, and are listed to verify. Fact check 8 Dec 2026: 26 items checked. Safety review: 112 first, helpline 1800 116 117, snakebite lines (no cutting, sucking, tying, tight band, herbs, stones; do not catch the snake), no dosing or tasting kept. The Leaf Screen now lists only neem, tulsi, curry leaf and mint, with 'not for drinking' (eucalyptus removed). The bean model and the warning-label bottle were made safe and workable (spare dark beans added, no-medicine step done on paper, bottle must only have held water). Corrected or softened: DDT in India (kala-azar spray switched in 2015 per a WHO India page; rules change); the Bhopal company claim is worded as a disputed claim; Kani sharing noted as still discussed; the Jivaka story marked as tradition. Other items are from memory and still need a person's check. Second fact check (11 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 3 left. Fable rewrite of the deep parts (12 Dec 2026): three foundation cards were added (what the words medicine and poison mean; what bacteria and viruses are; healers' plants that became tested medicines, with Tu Youyou, Rustom Jal Vakil and the periwinkle). The old card on healers and patents was a list of dates and is now built around the Kani agreement. The old antibiotics card held five names and is now built around Fleming's dish, with Hodgkin and Subbarow as examples. The card 'Who decides what is safe?' moved to the debates list, and Clair Patterson and lead moved to the agreed facts. Safety lines kept: no dosing, no tasting, no home remedy as treatment, 112 first, helpline 1800 116 117, and the snakebite steps (keep still, hospital, no cutting, no sucking, no tight band, no herbs or stones, do not catch the snake). The Bhopal company claim stays worded as a disputed claim, the Kani sharing as still argued, and the NDM-1 name as objected to. Review 12 Dec 2026: snakebite card checked against the national Standard Treatment Guidelines for Management of Snake Bite (NCDC, MoHFW): keep still, splint like a fracture, remove rings, no walking, nil by mouth, no cutting, suction, tourniquet, herbs, stones or ice, do not catch the snake; all match. Softened: soil bacteria count, animal-testing rule, Barchan's first name, Kerala plan fields, Jivaka 'a week', Oaks fed vultures; corrected 1.6 crore to 1.7 crore (2 to the power 24)."
+  },
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Medicine",
+     "meaning": "A substance that helps a body prevent or get over an illness, used only as a doctor says.",
+     "example": "A tablet from a pharmacy has passed many rounds of tests before it is sold.",
+     "art": "A pharmacy shelf with a boxed tablet strip and a doctor's note beside it."
+    },
+    {
+     "term": "Poison",
+     "meaning": "A substance that harms a body when enough of it gets in.",
+     "example": "Cleaning liquid is kept on a high shelf with its lid closed, because it can poison a child.",
+     "art": "A closed bottle of cleaning liquid on a high shelf with a warning mark."
+    },
+    {
+     "term": "Chemical",
+     "meaning": "Any substance at all, including water.",
+     "example": "Water is a chemical, and so are salt and the sap of a leaf.",
+     "art": "A drop of water, a pinch of salt and a leaf, each with a label saying chemical."
+    },
+    {
+     "term": "Natural substance",
+     "meaning": "A substance made by a living being or found in the ground.",
+     "example": "Honey, willow bark and a cobra's venom are natural, and so are the poisons in some wild mushrooms.",
+     "art": "A mushroom, a jar of honey and a willow branch in a row."
+    },
+    {
+     "term": "Synthetic substance",
+     "meaning": "A substance made by people in a laboratory or factory.",
+     "example": "Aspirin made in a factory acts in just the same way as the substance first found in willow bark.",
+     "art": "A factory with a tablet coming off a belt."
+    },
+    {
+     "term": "Toxin",
+     "meaning": "A poison made by a living being.",
+     "example": "The bacterium that causes botulism makes a toxin.",
+     "art": "A bacterium with small dots coming out of her, labelled toxin."
+    },
+    {
+     "term": "Venom",
+     "meaning": "A mixture of substances that an animal injects with a bite or a sting.",
+     "example": "A cobra's venom holds dozens of different proteins.",
+     "art": "A cobra with a fang and small drops, with a magnifying glass over them."
+    },
+    {
+     "term": "Screening",
+     "meaning": "Testing a very large number of substances to find the few that do one useful thing.",
+     "example": "A plastic plate with 96 tiny wells lets a scientist test 96 substances at once.",
+     "art": "A plate of 96 small wells with a few glowing ones."
+    },
+    {
+     "term": "Clinical trial",
+     "meaning": "A careful test of a possible medicine in people who have agreed to take part.",
+     "example": "A new medicine must pass clinical trials before a regulator approves it.",
+     "art": "A doctor with a clipboard and a row of volunteers' charts."
+    },
+    {
+     "term": "Regulator",
+     "meaning": "An official body that checks the tests of a medicine before it can be sold.",
+     "example": "In India, the Central Drugs Standard Control Organisation checks the tests.",
+     "art": "An official at a desk looking over a stack of test reports."
+    },
+    {
+     "term": "Traditional remedy",
+     "meaning": "A treatment handed down among healers and families.",
+     "example": "Sarpagandha root was used by healers for centuries before careful tests showed that it lowers high blood pressure.",
+     "art": "A healer handing a bundle of roots to a child, and a lab notebook beside them."
+    },
+    {
+     "term": "Patent",
+     "meaning": "A legal right that lets the owner stop others from making or selling an invention for a number of years.",
+     "example": "A patent on turmeric's healing use was cancelled in 1997 because the use was already old knowledge in India.",
+     "art": "A certificate with a seal and a turmeric root beside it."
+    },
+    {
+     "term": "Microbe",
+     "meaning": "A living being too small to see without a microscope.",
+     "example": "Bacteria, moulds and yeasts are microbes, and the grey fuzz on old bread is a mould.",
+     "art": "A slice of bread with a magnifying glass over a patch of mould."
+    },
+    {
+     "term": "Bacteria",
+     "meaning": "Microbes made of one single cell, most of whom do no harm and many of whom help.",
+     "example": "Bacteria in curd turn milk into curd, and other bacteria can cause a sore throat.",
+     "art": "A drop of water under a microscope with rod and round bacteria."
+    },
+    {
+     "term": "Virus",
+     "meaning": "A tiny package of genes, much smaller than a bacterium, that multiplies only inside the cells of other living beings.",
+     "example": "A common cold is caused by a virus, so antibiotics do nothing against it.",
+     "art": "A virus particle entering a cell, with a crossed-out antibiotic sign."
+    },
+    {
+     "term": "Germ",
+     "meaning": "A microbe who can make people ill.",
+     "example": "A cold is caused by a virus and typhoid by bacteria, and both are germs.",
+     "art": "A person with a cold and a tiny drawing of a germ beside her."
+    },
+    {
+     "term": "Antibiotic",
+     "meaning": "A substance that kills bacteria or stops them from growing, which does nothing against a virus.",
+     "example": "Penicillin comes from a mould.",
+     "art": "A mould on a dish with a clear ring around it where bacteria stopped growing."
+    },
+    {
+     "term": "Resistant",
+     "meaning": "Not killed or stopped by a medicine that works on others of the same kind.",
+     "example": "A resistant germ survives a medicine that kills the other germs.",
+     "art": "One dark bacterium standing among many pale ones that have been crossed out."
+    },
+    {
+     "term": "Natural selection",
+     "meaning": "The way those who survive and leave more young become more common over many generations.",
+     "example": "Weeds that survive a spray leave more young, so weeds in a sprayed field become harder to kill.",
+     "art": "A field with a few survivors left among crossed-out weeds."
+    },
+    {
+     "term": "Mutation",
+     "meaning": "A small change in the genes of a living being, made when genes are copied.",
+     "example": "Among millions of bacteria, one may have a mutation that helps her survive a medicine.",
+     "art": "A short row of genes with one changed spot highlighted."
+    },
+    {
+     "term": "Gene",
+     "meaning": "One instruction in a living cell, such as the instruction for resisting a medicine.",
+     "example": "A bacterium may carry a gene that lets her survive one antibiotic.",
+     "art": "A cell with a short strip of code and a label that says resist."
+    },
+    {
+     "term": "Colony",
+     "meaning": "A spot on a dish made of millions of bacteria who all grew from one bacterium.",
+     "example": "On Esther Lederberg's dishes, each colony was a tiny round spot of bacteria.",
+     "art": "A dish with round spots of bacteria like freckles."
+    },
+    {
+     "term": "Plasmid",
+     "meaning": "A small ring of genes that a bacterium can copy and hand to a neighbour.",
+     "example": "A plasmid can carry a gene for resisting an antibiotic from one bacterium to another.",
+     "art": "Two bacteria with a small ring passing between them."
+    },
+    {
+     "term": "Antimicrobial resistance",
+     "meaning": "The loss of power of medicines against germs of every kind, such as bacteria, viruses and fungi.",
+     "example": "Kerala has a state plan against antimicrobial resistance, called KARSAP.",
+     "art": "A medicine box with a lock that no longer fits a germ."
+    },
+    {
+     "term": "Bacteriophage",
+     "meaning": "A virus who infects only bacteria, also called a phage.",
+     "example": "Bacteriophages are found in sewage and rivers, wherever bacteria live.",
+     "art": "A small virus with legs landing on a bacterium."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A large molecule made by living cells, each kind with its own shape and its own job.",
+     "example": "Venom holds many proteins, and each is fitted to one job.",
+     "art": "A cell with coloured blobs that carry, build and mend."
+    },
+    {
+     "term": "Receptor",
+     "meaning": "A place on a cell where a message or a chemical arrives and fits, as a key fits a lock.",
+     "example": "A receptor on a muscle cell is where a nerve's message arrives.",
+     "art": "A muscle cell with a small gate and a key shape fitting into it."
+    },
+    {
+     "term": "Evolve",
+     "meaning": "To change slowly over many generations.",
+     "example": "Venom evolved separately in snakes, scorpions, jellyfish and cone snails.",
+     "art": "A row of animals changing a little in each generation."
+    },
+    {
+     "term": "Drug lead",
+     "meaning": "A substance that may be developed into a medicine.",
+     "example": "A protein from the saliva of a Gila monster became a lead for a diabetes medicine.",
+     "art": "A snake's fang with an arrow to a tablet in a factory."
+    },
+    {
+     "term": "Antivenom",
+     "meaning": "A medicine that sticks to venom in the blood and stops it acting, given only in a hospital.",
+     "example": "Indian antivenom works against four kinds of snake and is given only by doctors.",
+     "art": "A hospital bed with a vial and a doctor's hands."
+    },
+    {
+     "term": "Defence chemical",
+     "meaning": "A substance that a living being makes to harm or drive off those who eat or attack her.",
+     "example": "The aak plant has milky sap that harms the heart muscle of many animals.",
+     "art": "An aak leaf with a drop of white sap and a caterpillar nearby."
+    },
+    {
+     "term": "Cyanide",
+     "meaning": "A fast-acting poison that cassava gives off from a substance in her cells when the root is cut or grated.",
+     "example": "Cassava is peeled, grated, soaked and cooked to remove the cyanide.",
+     "art": "A cassava root with a small danger mark and a pot of boiling water beside it."
+    },
+    {
+     "term": "Food chain",
+     "meaning": "The order of who eats whom, such as water plants, small fish and a kingfisher.",
+     "example": "In a pond, plants feed small animals, who feed fish, who feed a heron.",
+     "art": "A pond chain from plants to a small fish to a heron."
+    },
+    {
+     "term": "Biomagnification",
+     "meaning": "The build-up of a poison at each link of a food chain.",
+     "example": "A poison that does not break down is found in higher amounts in a bird at the top of a pond's chain.",
+     "art": "A chain of boxes getting bigger with more red dots at each step."
+    },
+    {
+     "term": "Carrion eater",
+     "meaning": "An animal who eats the bodies of animals that have died.",
+     "example": "Vultures are carrion eaters and help keep villages clean.",
+     "art": "A vulture on a branch over a field."
+    },
+    {
+     "term": "Groundwater",
+     "meaning": "Water held in the soil and rock under the ground, which wells and hand pumps bring up.",
+     "example": "A hand pump brings up groundwater from a well.",
+     "art": "A hand pump with water rising from a layer under the ground."
+    },
+    {
+     "term": "Arsenic",
+     "meaning": "A poison found naturally in some rocks and sands, with no colour, smell or taste in water.",
+     "example": "Some tube wells in Bengal held arsenic that nobody could see or taste.",
+     "art": "A tube well with a hidden arsenic mark in the water below."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A very tiny bit of matter.",
+     "example": "A grain of smoke is a particle many times thinner than a hair.",
+     "art": "A sunbeam with a speck of smoke drawn large beside a hair."
+    },
+    {
+     "term": "PM2.5",
+     "meaning": "Particles in the air smaller than 2.5 micrometres across.",
+     "example": "A hair is about 70 micrometres thick, so a PM2.5 particle is about thirty times thinner.",
+     "art": "A hair and a tiny dot beside it with a scale."
+    },
+    {
+     "term": "Micrometre",
+     "meaning": "One thousandth of a millimetre.",
+     "example": "A human hair is about 70 micrometres thick.",
+     "art": "A hair beside a ruler, with one tiny tick marked as a micrometre."
+    },
+    {
+     "term": "Industrial disaster",
+     "meaning": "A harmful event caused by the running of a factory, such as a leak of poisonous gas.",
+     "example": "The gas leak at Bhopal in 1984 was an industrial disaster.",
+     "art": "A factory chimney with a cloud over a sleeping neighbourhood."
+    },
+    {
+     "term": "Helpline",
+     "meaning": "A telephone service where trained people advise at any hour.",
+     "example": "India has a national poisons helpline run from AIIMS in Delhi on 1800 116 117, free of charge.",
+     "art": "A phone showing a helpline number with a doctor icon."
+    },
+    {
+     "term": "First aid",
+     "meaning": "What people nearby do in the first minutes to keep a hurt person safe until a doctor takes over.",
+     "example": "After a snakebite, first aid is keeping the person still and calm and getting to hospital fast.",
+     "art": "A person sitting still while another calls for help on a phone."
+    },
+    {
+     "term": "Evidence",
+     "meaning": "What we observe or measure that helps us decide whether an idea is true.",
+     "example": "Counting sprouts on four plates is evidence about what each leaf water does.",
+     "art": "A notebook page of counts beside a magnifying glass."
+    },
+    {
+     "term": "Safety limit",
+     "meaning": "The most of a substance that experts allow in something such as drinking water or air.",
+     "example": "A country sets a limit for lead in drinking water.",
+     "art": "A water glass with a line and a number beside it."
+    }
+   ]
+  }
+ ]
+}

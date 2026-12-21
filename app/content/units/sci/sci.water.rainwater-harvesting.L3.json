@@ -34,8 +34,9 @@
    ],
    "perspectives": [],
    "one_view": "This card only says what the words mean. The different views about how and where to harvest come in later cards.",
-   "art": "Four small scenes in a row: a bucket under a roof corner, a village pond with sloping land around it, a gravel pit under a roof pipe, and a leafy field in the rain.",
-   "context": "This card says what rainwater harvesting is and names its two forms: storing and sinking."
+   "art": "Four small scenes in a row: a bucket under a roof corner, a village pond with sloping land around it, a gravel pit under a roof pipe, and a leafy field in the rain. Each scene has drops going where they fall.",
+   "context": "This card says what rainwater harvesting is and names its two forms: storing and sinking.",
+   "tier": "req"
   },
   {
    "concept": "One millimetre of rain on one square metre is one litre",
@@ -50,8 +51,9 @@
    ],
    "perspectives": [],
    "one_view": "This is a measurement and a multiplication, and there is one answer.",
-   "art": "A flat square one metre wide with a thin layer of water one millimetre deep pouring into a one-litre bottle, and beside it a roof marked 100 square metres with '1,400 mm' of rain above and '1,40,000 litres' below.",
-   "context": "This card gives the sum for how much rain falls on a roof, with real numbers from three Indian places."
+   "art": "Left: a flat square one metre wide with a thin layer of water one millimetre deep pouring into a one-litre bottle. Right: a roof marked 100 square metres with 1,400 mm of rain above it and 1,40,000 litres below. Labels: 1 m, 1 mm, 1 litre.",
+   "context": "This card gives the sum for how much rain falls on a roof, with real numbers from three Indian places.",
+   "tier": "req"
   },
   {
    "concept": "Most of India's rain falls in a few months, so it must be kept for the rest",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "A calendar strip of twelve months with tall blue rain bars over June to September for most of India, and a second strip for Tamil Nadu with tall bars over October to December.",
-   "context": "This card explains why India needs to store rain: nearly all of it comes in a short season."
+   "context": "This card explains why India needs to store rain: nearly all of it comes in a short season.",
+   "tier": "req"
   },
   {
    "concept": "The same city can flood and run dry, because hard ground makes rain run fast",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "Run-off and infiltration are measured on every kind of surface, and scientists agree on them.",
    "art": "The same street in two panels: knee-deep in brown flood water with rain falling, and dry and cracked with people queuing at a water tanker, with the same buildings in both.",
-   "context": "This card explains how one city can have a flood and a water shortage, by showing what hard ground does to rain."
+   "context": "This card explains how one city can have a flood and a water shortage, by showing what hard ground does to rain.",
+   "tier": "opt"
   },
   {
    "concept": "A rooftop system has five parts: roof, gutter, first-flush, filter and tank",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "These are the standard parts of a rooftop system, described the same way by engineers everywhere.",
    "art": "A side view of a house with numbered parts: 1 the roof, 2 the gutter, 3 the down-pipe with a side branch marked first-flush, 4 a filter drum with gravel and sand layers, 5 a covered tank with a tap.",
-   "context": "This card names each part of a rooftop rain-catching system and what it does."
+   "context": "This card names each part of a rooftop rain-catching system and what it does.",
+   "tier": "req"
   },
   {
    "concept": "Is rainwater safe to drink? It depends, and scientists disagree on how careful to be",
@@ -142,8 +147,9 @@
      "explanation": "They call rain 'palar pani' and prize it above all other water for drinking. The catchment around a tank is kept so clean that nobody walks on it with shoes."
     }
    ],
-   "art": "A raindrop's journey in three steps: forming clean in a cloud, falling through a smoky city sky, and running over a roof past a pigeon, then into a pot on a stove.",
-   "context": "This card asks if rainwater can be drunk, and gives what is agreed and what is still argued."
+   "art": "A raindrop's journey in three steps, left to right: forming clean in a cloud, falling through a smoky city sky, and running over a roof past a pigeon into a pot on a stove. Short labels: CLEAN, SMOKY, ROOF.",
+   "context": "This card asks if rainwater can be drunk, and gives what is agreed and what is still argued.",
+   "tier": "opt"
   },
   {
    "concept": "Two choices for caught rain: store it in a tank, or sink it into the ground",
@@ -167,7 +173,8 @@
     }
    ],
    "art": "A house with one pipe splitting two ways: left into a covered tank with a tap and a bucket, right into a gravel-filled pit with arrows spreading down and sideways under the neighbour's house too.",
-   "context": "This card compares the two things that can be done with caught rain, and says where each suits."
+   "context": "This card compares the two things that can be done with caught rain, and says where each suits.",
+   "tier": "req"
   },
   {
    "concept": "Why sinking rain refills wells: the water table rises",
@@ -191,7 +198,8 @@
     }
    ],
    "art": "A cut-away of ground under three houses with a wavy blue line for the water table, a well reaching below it, a recharge pit under one roof with arrows going down, and a dotted higher blue line showing the level after the rains.",
-   "context": "This card explains what the water table is and why rain led into the ground brings water back to wells."
+   "context": "This card explains what the water table is and why rain led into the ground brings water back to wells.",
+   "tier": "req"
   },
   {
    "concept": "Some ground drinks rain quickly and some hardly at all: sand, clay and hard rock",
@@ -207,7 +215,8 @@
    "perspectives": [],
    "one_view": "How fast water passes through sand, clay and rock is measured in laboratories and in the field, and scientists agree on it.",
    "art": "Three magnified circles: round sand grains with wide blue paths between them, flat clay flakes packed tight with almost no blue, and grey rock with one thin blue crack.",
-   "context": "This card explains why rain sinks fast in some places and not in others, which decides where recharge will work."
+   "context": "This card explains why rain sinks fast in some places and not in others, which decides where recharge will work.",
+   "tier": "req"
   },
   {
    "concept": "India pumps more groundwater than any other country, faster than rain puts it back",
@@ -230,8 +239,9 @@
      "explanation": "Free or cheap electricity for pumps encourages over-pumping. They ask for villages to measure their own rain and groundwater and agree together which crops the water can support."
     }
    ],
-   "art": "A cut-away showing an old open well gone dry, a deeper borewell beside it reaching a lower blue line, and a still deeper one being drilled, with a small satellite overhead.",
-   "context": "This card gives the size of India's groundwater pumping and why harvesting alone is not enough."
+   "art": "A cut-away of the ground: an old open well gone dry, a deeper borewell beside it reaching a lower blue water line, and a still deeper one being drilled. A small satellite floats overhead. Short labels: WELL, BOREWELL, DEEPER.",
+   "context": "This card gives the size of India's groundwater pumping and why harvesting alone is not enough.",
+   "tier": "req"
   },
   {
    "concept": "Stepwells: stairs that go down to meet the water",
@@ -254,8 +264,9 @@
      "explanation": "A stepwell stores little rain itself. It gives access to groundwater. It worked only while the water table stayed within reach. Many stepwells are dry now because borewells nearby have pulled the water table far below the lowest step."
     }
    ],
-   "art": "A cut-away side view of a stepwell with seven levels of pillared halls and a long stairway going down, the water covering the bottom two levels, and a dotted line showing the higher monsoon level.",
-   "context": "This card explains how a stepwell works and credits the queens who built two of the greatest."
+   "art": "A cut-away side view of a stepwell with seven levels of pillared halls and a long stairway going down. Water covers the bottom two levels, and a dotted line shows the higher monsoon level. Short label: MONSOON LEVEL.",
+   "context": "This card explains how a stepwell works and credits the queens who built two of the greatest.",
+   "tier": "rec"
   },
   {
    "concept": "Johads: earth walls that brought a river back",
@@ -279,7 +290,8 @@
     }
    ],
    "art": "A crescent-shaped earth wall holding a monsoon pond on a dry hillside, women carrying baskets of earth along its top, and a well in the village below with water near its rim.",
-   "context": "This card tells how villages in Alwar revived johads and a river, and who the knowledge came from."
+   "context": "This card tells how villages in Alwar revived johads and a river, and who the knowledge came from.",
+   "tier": "rec"
   },
   {
    "concept": "Eris and keres: chains of tanks across South India",
@@ -302,8 +314,9 @@
      "explanation": "From records and years of fieldwork in Tamil Nadu, he found that tanks were mostly controlled by local chiefs and dominant castes. Dalits often did the digging and were kept away from the water. He warns against remembering the old system as more equal than it was."
     }
    ],
-   "art": "A gentle slope seen from above with three lakes one below another, each held by a curved earth wall, channels joining them, and green paddy fields below each wall.",
-   "context": "This card explains the tank chains of South India, and gives two views on how fairly they were run."
+   "art": "A gentle slope seen from above with three lakes one below another, each held by a curved earth wall, channels joining them, and green paddy fields below each wall. Short label: ERI.",
+   "context": "This card explains the tank chains of South India, and gives two views on how fairly they were run.",
+   "tier": "opt"
   },
   {
    "concept": "Desert ways: the kund that catches a storm and the kuin that gathers hidden damp",
@@ -326,8 +339,9 @@
      "explanation": "A kund or kuin gives a family drinking water and no more. For farming and towns, they say, the desert needs canals and pipelines. The Indira Gandhi Canal now brings Himalayan river water into the Thar. Critics answer that the canal has also brought water-logging and salty soil."
     }
    ],
-   "art": "A cut-away of a saucer-shaped plastered ground sloping to a domed, covered underground tank, and beside it a very narrow well going down through sand to a white gypsum layer with drops beading on the well's sides.",
-   "context": "This card explains two desert methods, one for rain and one for hidden moisture, and credits the people who recorded them."
+   "art": "Two cut-aways side by side. Left: a saucer-shaped plastered ground sloping to a domed covered underground tank, labelled KUND. Right: a very narrow well going down through sand to a white gypsum layer with drops beading on its sides, labelled KUIN.",
+   "context": "This card explains two desert methods, one for rain and one for hidden moisture, and credits the people who recorded them.",
+   "tier": "rec"
   },
   {
    "concept": "Hill and mountain ways: bamboo pipes, the zabo, and towers of ice",
@@ -350,8 +364,9 @@
      "explanation": "They measured Ladakh's artificial ice stores and found them useful for a village in spring. But the stores are too small to replace the shrinking natural glaciers that feed them. They studied Ladakh's 'artificial glaciers' and warned against calling such ice stores a cure for climate change."
     }
    ],
-   "art": "Three scenes: split-bamboo channels branching along a slope with drops falling at the roots of vines, a hillside with forest, ponds, a cattle yard and rice terraces in order from top to bottom, and a tall ice cone in a brown mountain valley.",
-   "context": "This card shows how hill and mountain peoples of India catch and slow water, each in a way that fits their land."
+   "art": "Three small scenes: split-bamboo channels branching along a slope with drops falling at the roots of vines; a hillside with forest, ponds, a cattle yard and rice terraces in order from top to bottom; and a tall ice cone in a brown mountain valley.",
+   "context": "This card shows how hill and mountain peoples of India catch and slow water, each in a way that fits their land.",
+   "tier": "opt"
   },
   {
    "concept": "The oldest records: Dholavira's reservoirs, a lake repaired for 800 years, and a rain gauge",
@@ -374,8 +389,9 @@
      "explanation": "Some signs hold up. Termites need damp soil and their mounds are often found above shallow groundwater or along cracks in rock. Other signs have not been confirmed. The old text is a set of field observations worth testing, and not a guarantee."
     }
    ],
-   "art": "A plan of a walled Harappan city with a row of large rectangular rock-cut reservoirs along its edge, two small streams with dams leading into them, and a stone bowl rain gauge in the corner.",
-   "context": "This card gives the oldest evidence of rainwater harvesting in India, with the texts and inscriptions that record it."
+   "art": "A plan view of a walled Harappan city with a row of large rectangular rock-cut reservoirs along its edge, two small streams with dams leading into them, and a stone bowl rain gauge in one corner. Short label: DHOLAVIRA.",
+   "context": "This card gives the oldest evidence of rainwater harvesting in India, with the texts and inscriptions that record it.",
+   "tier": "opt"
   },
   {
    "concept": "Why were old systems abandoned, and who was kept away from them?",
@@ -403,7 +419,11 @@
     }
    ],
    "art": "A silted, rubbish-strewn old stepwell on the left, and on the right the same stepwell cleaned with people of all kinds sitting on its steps beside clear water.",
-   "context": "This card asks why India's old water systems fell out of use, and tells the truth about who was shut out of them."
+   "context": "This card asks why India's old water systems fell out of use, and tells the truth about who was shut out of them.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Does catching rain upstream take water from people downstream? Small works and big dams",
@@ -434,8 +454,9 @@
      "explanation": "Only large reservoirs can carry water from a good year into a bad one and supply big cities. Small tanks often dry up in exactly the drought years when they are needed most."
     }
    ],
-   "art": "A river seen from above flowing from hills to a town, with many small ponds on the upstream streams and one large dam near the town, and question marks on the stretch of river between them.",
-   "context": "This card sets out two real arguments: whether harvesting upstream harms those downstream, and whether small works or big dams serve better."
+   "art": "A river seen from above flowing from hills to a town, with many small ponds on the upstream streams and one large dam near the town. Question marks float over the stretch of river between them. Short labels: UPSTREAM, DOWNSTREAM.",
+   "context": "This card sets out two real arguments: whether harvesting upstream harms those downstream, and whether small works or big dams serve better.",
+   "tier": "rec"
   },
   {
    "concept": "Other living beings harvest rain too: beetles, lizards, elephants, beavers and forests",
@@ -459,7 +480,8 @@
     }
    ],
    "art": "A beetle standing head-down on a dune crest with drops rolling down the back, an elephant digging in a sandy river bed with a small pool forming, and a misty hilltop forest with a stream running out of it.",
-   "context": "This card shows that many other beings catch and store rain, and gives one caution about trees and water."
+   "context": "This card shows that many other beings catch and store rain, and gives one caution about trees and water.",
+   "tier": "opt"
   },
   {
    "concept": "Harvesting today: laws, recharge wells and 'sponge cities'",
@@ -482,8 +504,9 @@
      "explanation": "Zhengzhou had spent heavily on sponge features, and nearly a year's worth of rain fell in about three days. The city flooded badly. They conclude that sponge design handles ordinary storms well and that extreme storms still need large drains and flood channels."
     }
    ],
-   "art": "A city street with a rooftop garden, paving blocks with grass in the gaps, a sunken park holding a shallow pool of rainwater, and a ring-lined recharge well beside a building's down-pipe.",
-   "context": "This card shows how rainwater harvesting is being built into modern cities, and where its limits have been found."
+   "art": "A city street with a rooftop garden, paving blocks with grass in the gaps, a sunken park holding a shallow pool of rainwater, and a ring-lined recharge well beside a building's down-pipe. Short labels: RECHARGE WELL, SPONGE PARK.",
+   "context": "This card shows how rainwater harvesting is being built into modern cities, and where its limits have been found.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1041,7 +1064,7 @@
    "term": "sponge city",
    "meaning": "A city designed so that most rain soaks in where it falls, through parks, ponds and paving that lets water through.",
    "example": "China began building sponge cities from about 2014.",
-   "art": "A city street with a wetland park, a pond and paving with gaps."
+   "art": "A city street seen from the side with a wetland park, a pond and paving blocks with grass in the gaps, rain falling and soaking in where it lands. Short labels: PARK, POND, GAPS."
   },
   {
    "term": "evaporation",
@@ -1150,8 +1173,20 @@
       "Johad. A curved earth wall across a slope. It holds monsoon run-off so that it soaks into the ground.",
       "Eri. A tank made by a long earth wall across a gentle slope, with a sluice to the fields below. Eris are built in chains.",
       "Eri. A tank made by a long earth wall across a gentle slope, with a sluice to the fields below. Eris are built in chains.",
-      "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
-      "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
+      {
+       "f": "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
+       "img": {
+        "src": "media/cards/rainwater-harvesting-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "Stepwell. A well with stone steps that lead down to the water, whatever the water level.",
+       "img": {
+        "src": "media/cards/rainwater-harvesting-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
       "Mulch and trees. Leaves, straw and roots cover the soil, slow the rain and let it soak in.",
       "Mulch and trees. Leaves, straw and roots cover the soil, slow the rain and let it soak in.",
       "Bamboo drip pipes. Split bamboo channels lead spring water along a hillside and drip it to the plants.",
@@ -1504,7 +1539,8 @@
      "parent": "The test cannot tell us how fast water moves through ground that is deep, packed or full of roots. A real field has layers, and the water under it moves much more slowly than in our funnel. Scientists use the same idea, measured in a lab, to describe real ground. Do not give the child the 'right' sentence. Ask what they would test next.",
      "think": "If rain lands on clay or solid rock, can it still be caught? How?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate, a hardback book, five plastic bottles (one with cap, one cut lengthways), a clear tumbler, a small cup, a bowl of sand or rava and a bowl of soil."
   },
   {
    "id": "e2",
@@ -1653,7 +1689,8 @@
      "parent": "The test cannot show how roots open channels in the soil, or how a thick leaf layer feeds worms and fungi. Real forests do more than our tray. Ask the child what they would add.",
      "think": "A bare hillside loses soil and water together. What could a village do about it?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two flat trays with damp soil, a handful of dry leaves, a half-bottle gutter, a clear tumbler with ten tenth marks, a rain-maker bottle with holed cap, a book, a spoon and a clock."
   },
   {
    "id": "e3",
@@ -1802,7 +1839,8 @@
      "parent": "A real water table lies under layers of soil and rock, moves slowly, and can be far below. The jar shows the idea, not the speed. Ask the child how they could test a layer of clay in the jar.",
      "think": "Who else uses the water under your house?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tall clear plastic jar filled ten centimetres deep with clean sand, a small cup, a rain-maker bottle with holed cap, a ruler, a thin-handled spoon, tape, a marker and a big tray."
   }
  ],
  "activities": [
@@ -1917,7 +1955,8 @@
      "parent": "The answer is 500 litres. 100 times 5 equals 500. Say that a light shower on one small roof fills a big drum.",
      "think": "If a heavy shower brings 20 millimetres, how many buckets of 10 litres fall on that roof?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a clear straight-sided jar, a ruler with millimetres, a 1 litre plastic bottle, a watering can, masking tape, a metre ruler, and a small wet patch of floor."
   },
   {
    "id": "a2",
@@ -2007,7 +2046,8 @@
      "parent": "A city street is mostly hard surface. That is why run-off is so fast, and why wells run dry in cities where very little soaks in.",
      "think": "What would you change in your street so more rain soaked in?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a small tea glass, a bottle of water, a pot of soil, a notebook with a pencil, and a phone showing a seconds timer."
   },
   {
    "id": "a3",
@@ -2115,7 +2155,8 @@
      "parent": "The first-flush removes the worst of the dirt before it can clog the filter. Say that no filter on a dirty roof gives perfect water. Many families use the water for washing and gardens, which needs no boiling.",
      "think": "What would you do to keep your roof cleaner?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate with a spoon of dust, two small cups and two clear tumblers, a bottle cut in half with cloth and rubber band, gravel and sand in small bowls, a jug of muddy water with a crushed leaf, a pinch of charcoal."
   },
   {
    "id": "a4",
@@ -2210,7 +2251,8 @@
      "parent": "Many stepwells were built by royal families, merchants and queens, and looked after by communities. Some wells and tanks in India were closed to some people because of caste. The history is mixed, and both parts are true.",
      "think": "What would you do to open a shut-out well to everyone?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a deep plastic tub cut open on one side, five small books of equal height stacked as steps, a clothes peg, a jug of water, a string with a small cup, a roll of tape."
   },
   {
    "id": "a5",
@@ -2283,7 +2325,8 @@
      "parent": "A tank moves water through time, from the rain days to the dry days. A recharge pit does the same in the ground. This is why water in India is a puzzle of timing as much as of amount.",
      "think": "If the rain came evenly all year, would we need tanks?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a long strip of paper about ninety centimetres made of taped sheets, a ruler, a blue pencil, a black pencil, a calculator and a sheet of paper for sums."
   },
   {
    "id": "a6",
@@ -2361,7 +2404,8 @@
      "parent": "There is no right answer. The point is to see the water of a place as a shared thing. People looked after it, and it can be looked after again.",
      "think": "Who looks after the water in your street today?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a sheet of paper with a hand-drawn map of a village, a pot of coloured pencils, a stone well drawing on the paper, and a cup of tea beside it. No people."
   },
   {
    "id": "a7",
@@ -2444,7 +2488,8 @@
      "parent": "The answer is 24 days for this small floor. A real roof of 100 square metres in Jaisalmer would catch about 16,000 litres, enough for 200 days. The sum shows why people there store water in tanks.",
      "think": "Why is catching rain worth doing in both wet and dry places?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a measuring tape, a small scale model house of paper drawn with a roof outline, a pencil, a calculator, and three cards: CHENNAI, JAISALMER, MAWSYNRAM."
   }
  ],
  "projects": [
@@ -2595,7 +2640,8 @@
      "parent": "Only one change at a time, so the child can tell what helped. A real house also needs mesh over the gutter, a cover on the tank, an overflow pipe and a tap. Keep the model: it is a good thing to show at school.",
      "think": "Which part would break first on a real house, and how would you check it?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate for a roof, a plastic bottle cut lengthways as a gutter, a cut bottle top with cloth, gravel and sand as a filter, two clear jars, a tea glass, a rain-maker bottle, a ruler, tape, scissors and coloured pencils."
   },
   {
    "id": "p2",
@@ -2745,7 +2791,8 @@
      "parent": "The test cannot show how roots and worms in a real forest open the soil. In a small bowl, the leaves only slow the drying. A result that is not clear is also a result: ask what the child would change, such as thicker leaves or a cooler place.",
      "think": "How might a farmer use this idea in a dry season?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two identical steel bowls filled five centimetres deep with soil, a handful of dry leaves beside one, a small cup, a ruler, a pencil and notebook, and a fan or sunny window corner."
   }
  ],
  "challenges": [
@@ -2840,7 +2887,8 @@
     "Fold the roof into a shallow V so all the water runs to a single point at the centre.",
     "Run a cotton thread from the roof's low corner into the gutter, so drops follow the thread and cannot miss."
    ],
-   "your_turn": "Build your own best roof. What did you change that helped most? Do you think any roof could catch every drop?"
+   "your_turn": "Build your own best roof. What did you change that helped most? Do you think any roof could catch every drop?",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate, a cut plastic bottle, a roll of tape, cardboard, plastic bags, foil, a clear tumbler with ten marks, a small cup, a rain-maker bottle, a stack of books and a tray."
   },
   {
    "id": "ch2",
@@ -2924,7 +2972,8 @@
     "Make the path from separate stones with gaps, so water drains between them.",
     "Lay a sponge or a rolled cloth along the low edge to soak up run-off and let it go slowly."
    ],
-   "your_turn": "Design the yard you would like at your school. Where would the water go in a heavy storm? Who would look after it?"
+   "your_turn": "Design the yard you would like at your school. Where would the water go in a heavy storm? Who would look after it?",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tray with damp soil, sand, small gravel and torn dry leaves in small bowls, foil for a path, cardboard strips, cloth, plastic cups, a half-bottle gutter, a tumbler with ten marks, a rain-maker bottle."
   },
   {
    "id": "ch3",
@@ -3008,7 +3057,8 @@
     "Cover with a plate and put a stone on it, so no air moves under the edge.",
     "Put a small container inside a bigger one with a lid, so the air between is damp and still."
    ],
-   "your_turn": "Design your own store for four days. What would you add? Do you think any store loses nothing at all?"
+   "your_turn": "Design your own store for four days. What would you add? Do you think any store loses nothing at all?",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a wide plate, a narrow tall glass and a bowl, each with water, covers of a plastic bag, lid, foil and cloth, a ruler, a pencil, tape, a small cup, and a small fan."
   }
  ],
  "worksheets": [
@@ -3769,7 +3819,8 @@
    ],
    "a": 0,
    "why": "A shared store is a commons. The old tanks lasted because a village committee agreed on who looked after them, and some tanks were kept from some people. Rules about use and care decide whether a commons lasts and who it serves.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 17
   }
  ],
  "applications": [

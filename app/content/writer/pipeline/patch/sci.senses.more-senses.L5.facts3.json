@@ -1,0 +1,27 @@
+{
+ "unit": "sci.senses.more-senses.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A magnet pulls a steel pin without touching it. The space around a magnet in which this pull acts is called a magnetic field. The Earth itself is a huge, weak magnet, because of hot liquid iron moving deep inside it. The Earth's field reaches every forest, sea and city. A compass needle is a small magnet that is free to turn, and it lines up with the Earth's field. The field has a direction, and it also has a tilt. Near the southern tip of India, the field runs almost level with the ground. In Delhi the field dips into the ground at a slope of about 45 degrees. Near the North Pole the field points almost straight down. So the tilt changes with how far north or south you are."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "India's first rocket station was built at Thumba in Kerala in the 1960s. The line where the Earth's field runs level passed almost over it then. That line drifts slowly, and it now lies a little further south."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tolkappiyam: the grouping of living beings by the number of senses (one to six, touch first, mind last) is given 'as commonly read'; the dating is confirmed as uncertain. Needs a reader of the Tamil text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 9 confirmed, 1 corrected, 0 softened, 1 left. Corrected from the world magnetic field model (IGRF): the dip at Delhi is about 45 degrees today (42 in 1963), not 40; the level line of the field lay over Thumba in 1963 and has since drifted south of India's tip, so the card now says 'passed'. Confirmed against the papers or standard pages: Kalmijn 1971 (agar let the field through, thin plastic film blocked it), bees positive and flowers negative, Lohmann 2001, the fire beetle's pits beside the middle legs with about 70 sensors each and estimates from about 12 to 130 kilometres, the bouba and kiki studies, the New York Declaration (2024, more than 500 signers), the star-nosed mole, the robin's weight, Katha Upanishad 2.1.1 and the Sabba Sutta."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "unit": "sci.genetics.mutations.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Scientist Storytime: The Woman Who Discovered \"Jumping Genes\"",
+    "channel": "Brianna Dignard",
+    "mins": 7,
+    "youtube": "ZIK_9-SgJsc",
+    "why": "To hear how Barbara McClintock found genes that move about in maize.",
+    "check": "Personal channel; check the facts. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Saving India's traditional rice varieties",
+    "channel": "BBC News",
+    "mins": 3,
+    "youtube": "GqKTealvO24",
+    "why": "To see how farm women keep old rice seeds alive, so that some kinds of change are not lost."
+   }
+  }
+ ]
+}

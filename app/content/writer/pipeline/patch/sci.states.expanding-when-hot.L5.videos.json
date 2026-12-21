@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.expanding-when-hot.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Galileo Thermoscope - How it works",
+    "channel": "MrGrodskiChemistry",
+    "mins": 10,
+    "youtube": "W_xc-6662f8",
+    "why": "To see how an early thermometer uses glass bulbs that rise and sink as the air warms and cools."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why does water expand when it freezes? - Naked Science Scrapbook",
+    "channel": "NakedScientists",
+    "mins": 3,
+    "youtube": "T4GCShGvw-M",
+    "why": "To see why water grows bigger as it freezes, unlike most liquids."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why Is My Body Temperature 37 Degrees?",
+    "channel": "SciShow",
+    "mins": 2,
+    "youtube": "a73MCMDDBfs",
+    "why": "To see why normal body temperature is about 37 degrees and how it varies."
+   }
+  }
+ ]
+}

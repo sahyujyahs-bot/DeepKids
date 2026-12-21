@@ -15,42 +15,91 @@ const dayOf = (t) => fmt(iso(new Date(t)));
 const planName = (months) => (months === 1 ? "Monthly" : months === 12 ? "Yearly" : months + " months");
 // what a subscription costs, in a few words: "₹299 a month"
 const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : "");
-// the family's plan in a line: the free week, a subscription that renews, one that ends, or none
+// one plan and its price, as a line: "Yearly · ₹2,999 (₹250 a month)"
+const planLine = (p) =>
+  `<span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round(p.inr / p.months) * 100)} a month)</span>` : ""}</span>`;
+// what the button says to keep a plan going: "Renew next month", "Renew for a year"
+const renewLabel = (p) =>
+  p.months === 1 ? "Renew next month" : p.months === 12 ? "Renew for a year" : `Renew for ${p.months} months`;
+// auto-pay in plain words, from the subscription row: on, waiting, not finished, ending or off
+function autoPaySay(sub) {
+  if (!sub) return "off. Nothing is set up.";
+  const end = sub.current_end ? dayOf(sub.current_end) : "";
+  if (sub.status === "created")
+    return "not finished. You started setting it up and it was not completed. Nothing is charged except the ₹5 set-up, which is refunded. You can cancel it here.";
+  if (sub.status === "pending") return "waiting for your bank to confirm.";
+  if (["active", "authenticated"].includes(sub.status))
+    return sub.cancel_at_period_end
+      ? `off. Your plan ends on ${end}.`
+      : `on${sub.inr ? ` · ${priceSay(sub)}` : ""}. ${end ? `Next charge on ${end}.` : "The first charge comes when your free trial period ends."}`;
+  return "off. Your last plan has ended.";
+}
+// someone trying the app has no account: the plans and prices come from the server's public list, once, and the page is drawn again
+function guestPlans() {
+  if (ui.plans === undefined && window.DK_PLATFORM?.plans) {
+    ui.plans = null;
+    window.DK_PLATFORM.plans().then(
+      (j) => {
+        ui.plans = j && Array.isArray(j.prices) ? j : false;
+        if (ui.sheet?.mode === "profile") renderSheet();
+      },
+      () => (ui.plans = false),
+    );
+  }
+  const J = ui.plans;
+  return J?.prices?.length
+    ? `<div class="col" style="gap:8px">${J.prices.map((p) => `<div class="row" style="justify-content:space-between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free trial period ends.</p>`
+    : "";
+}
+// the family's plan in plain words: which day of the free week, when it ends, what is paid and when it renews
 function planSay(P) {
   const sub = P.subscription,
     now = Date.now(),
-    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
-    live = sub && ["active", "authenticated", "pending"].includes(sub.status);
+    left = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
+    day = Math.min(7, Math.max(1, 8 - left)),
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status),
+    price = sub?.inr ? ` · ${priceSay(sub)}` : "";
   if (live && sub.cancel_at_period_end)
-    return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
-  if (live && sub.status === "active") return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
+    return `Ends on ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
+  if (live && sub.status === "active")
+    return `${planName(sub.months)} plan${price}. Renews on ${dayOf(sub.current_end)}`;
   // a plan switched to: it waits for the day the old one ends
   if (live && sub.status === "authenticated" && sub.current_end)
-    return `${planName(sub.months)} starts ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
-  if (live && days > 0)
-    return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
-  if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
-  return days > 0 ? `Free week: ${days} day${days > 1 ? "s" : ""} left` : "Membership needed";
-}
-// the first card in Settings: the plan in a line, and the way into the whole page
-function billingCard() {
-  const P = window.DK_PLATFORM?.plus?.();
-  if (!P?.loaded) return "";
-  return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
+    return `${planName(sub.months)} plan${price} starts on ${dayOf(sub.current_end)}`;
+  if (live && left > 0)
+    return `Free trial period: day ${day} of 7. Ends on ${dayOf(P.trial)}. Then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (left > 0) return `Free trial period: day ${day} of 7. Ends on ${dayOf(P.trial)}`;
+  // a date on the account with no payment behind it is free time (the trial, or time given to the account)
+  if (P.until && new Date(P.until) > now)
+    return (P.history || []).some((h) => h.kind !== "ai")
+      ? `Member until ${dayOf(P.until)}. Subscribe to continue after that`
+      : `Free trial period ends on ${dayOf(P.until)}. Subscribe to continue after that`;
+  return "Your free trial period has ended. Subscribe to continue";
 }
 function billingView() {
   setSheetTitle("Plan and subscription");
+  return billingBody();
+}
+// the whole plan, shown where it is wanted (Profile > Subscription): the free week, the plans with prices, credits, payments
+function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
+  // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
+  if (window.DK_PLATFORM?.guest)
+    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts your free trial period. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
   const sub = P.subscription,
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
     ending = live && sub.cancel_at_period_end,
+    // an auto-pay that was started but not finished ("created") can be cancelled too
+    cancellable =
+      sub && ["active", "authenticated", "pending", "created"].includes(sub.status) && !sub.cancel_at_period_end,
     busy = ui.bill?.busy,
     planRow = (p, act, label) =>
-      `<div class="row" style="justify-content:space-between"><span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
-    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? "Resume" : "Subscribe")).join(""),
+      `<div class="row" style="justify-content:space-between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${busy && ui.bill.m === p.months ? "Opening…" : label}</button></div>`,
+    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? renewLabel(p) : "Subscribe")).join(""),
     longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
-    switches = longer.map((p) => planRow(p, "switchplan", `Switch to ${planName(p.months).toLowerCase()}`)).join(""),
+    switches = longer.map((p) => planRow(p, "switchplan", renewLabel(p))).join(""),
+    now = live && !ending ? P.prices.find((p) => p.months === sub.months) : null,
     // a subscription started now is charged only when the free time ends; today Razorpay takes ₹5 to set up auto-pay and gives it back
     free = Math.max(Date.parse(P.trial) || 0, Date.parse(P.until) || 0),
     chargeNote =
@@ -62,28 +111,108 @@ function billingView() {
   const hist = (P.history || [])
     .map(
       (h) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.kind === "tutor" ? `${h.credits} AI Tutor credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
     )
     .join("");
-  return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
-    ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
-    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free week"} ends. Until then you keep your current plan.</p>` : ""}
+  const email = window.DK_PLATFORM?.user?.()?.email;
+  return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="h4">${esc(planSay(P))}</b>
+    ${live ? "" : `<p class="sm">You are not on a monthly or yearly plan yet. Nothing is charged until you subscribe.</p>`}
+    <p class="sm"><b>Auto-pay:</b> ${esc(autoPaySay(sub))}</p>
+    ${now ? `<div class="row" style="justify-content:space-between">${planLine(now)}<span class="pill completed">Your plan${sub.current_end ? ` · renews on ${dayOf(sub.current_end)}` : ""}</span></div>` : ""}
+    ${cancellable ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>${live ? "Cancel subscription" : "Cancel the auto-pay set-up"}</button>` : ""}
+    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
-    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+    <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  ${tutorCard(P)}
+  <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
-async function billingDo(fn) {
-  ui.bill = { busy: true };
+// the phone's voice: pitch and speed are set here; which voice speaks is chosen in the phone's own settings
+function phoneVoiceTune() {
+  return `${[
+    ["Pitch", "tutPitch", 0.5, 1.5, voxPitch()],
+    ["Speed", "tutRate", 0.5, 1.3, voxRate()],
+  ]
+    .map(
+      ([name, id, lo, hi, now]) =>
+        `<label class="morow"><span>${name}</span><input type="range" id="${id}" min="${lo}" max="${hi}" step="0.05" value="${now}"><b>${now.toFixed(2)}</b></label>`,
+    )
+    .join("")}
+    <p class="xs muted">To change the voice itself, a man's or a woman's, open your phone's Settings, search "text-to-speech", and pick a voice for English (India) under the engine's gear icon.</p>`;
+}
+// IAm teaching a whole unit by talking has its own credits; here is what is left, how he sounds now, and the one top-up
+function tutorCard(P) {
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above.</p>
+    <p class="sm">His voice now: <b>${S.tutorPhone ? "the phone's voice" : "IAm's deep voice"}</b></p>
+    <div class="row wrap"><button class="btn accent" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button><button class="btn line" data-act="profile" data-p="voice">Change voice</button></div></section>`;
+}
+// Profile → Voice: how IAm sounds when he teaches, hear each, see what a unit costs, and read-aloud
+function voiceBody() {
+  const P = window.DK_PLATFORM?.plus?.() || {},
+    first = P.tutorPacks?.[0],
+    rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
+    opt = (v, title, blurb) =>
+      `<section class="card tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b class="h5">${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row wrap"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></section>`;
+  return `<div class="setstack">${window.DK_PLATFORM ? `<section class="card"><span class="eyebrow">AI Tutor credits</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">IAm teaching a whole unit by talking uses these. Pick how he sounds below.</p><button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>` : ""}
+    ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
+    ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are sent to make the voice, with your child's first name when he greets them.")}
+    <section class="card"><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label></section></div>`;
+}
+// what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
+function usageBody() {
+  const rows = ui.usage;
+  if (!rows) return `<button class="btn soft sm self-start" data-act="usage">Show where they went</button>`;
+  if (rows === "err") return `<p class="sm">Couldn't load this just now. Try again in a moment.</p>`;
+  if (!rows.length) return `<p class="sm muted">No AI used yet.</p>`;
+  const by = {};
+  for (const r of rows) {
+    const k = r.kind === "tutor" ? r.place : r.kind,
+      g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
+    g.credits += Number(r.credits);
+    g.n++;
+  }
+  const name = (g) =>
+      g.kind === "tutor"
+        ? "IAm teaching: " + (DATA.units[g.place.slice(6)]?.title || "a lesson")
+        : g.kind === "iam"
+          ? "Chatting with IAm"
+          : g.kind === "voice"
+            ? "IAm's deep voice"
+            : "Other AI helpers",
+    one = (n) => Math.round(n * 10) / 10,
+    tutorKind = (r) => r.kind === "tutor" || r.kind === "voice",
+    sum = (f) => one(rows.filter(f).reduce((a, r) => a + Number(r.credits), 0)),
+    total = `${sum(tutorKind)} AI Tutor credits and ${sum((r) => !tutorKind(r))} AI credits`;
+  return `<b class="h4">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
+    .sort((a, b) => b.credits - a.credits)
+    .map(
+      (g) =>
+        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.kind === "voice" ? "sentences" : g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${one(g.credits)}</b></span></div>`,
+    )
+    .join("")}</div>`;
+}
+const PAID_THANKS = "Payment received. Thank you!";
+// what a parent is told when a payment did not finish: if the money was taken but we could not confirm it yet, never say "nothing was charged"
+const payFailMsg = (e) =>
+  e?.code === "paid_unconfirmed"
+    ? "Your payment went through, but we could not confirm it yet. Wait a minute and open the app again. If it still does not show, email sahyujyahs@gmail.com."
+    : "That didn't go through. Nothing was charged.";
+async function billingDo(fn, m, thanks) {
+  ui.bill = { busy: true, m };
   renderSheet();
-  let ok = false;
+  let ok = false,
+    err;
   try {
     ok = await fn();
   } catch (e) {
-    ok = false;
+    err = e;
   }
-  ui.bill = ok ? null : { err: "That didn't go through. Nothing was charged." };
-  if (ok) sfx("win");
+  ui.bill = ok ? null : { err: payFailMsg(err) };
+  if (ok) {
+    sfx("win");
+    if (thanks) toast(thanks);
+  }
   render();
   if (ui.sheet) renderSheet();
 }
@@ -178,15 +307,18 @@ async function plusGo() {
     return;
   }
   if (P?.upgrade) {
-    let ok = false;
+    let ok = false,
+      err;
     try {
       ok = await P.upgrade({ kind: "ai" });
-    } catch (e) {}
+    } catch (e) {
+      err = e;
+    }
     if (ok) {
       await afterUpgrade();
       return;
     }
-    toast("Payment didn't go through. Nothing was charged.");
+    toast(payFailMsg(err));
     return;
   }
   S.plusWait = S.plusWait || Date.now();
@@ -475,8 +607,18 @@ function fxChat(about, photo, at = null, think = "") {
       const b = e.target.closest("[data-cx]");
       if (!b) return;
       if (b.dataset.cx === "x") d.close();
+      if (b.dataset.cx === "mute") {
+        S.tutorMute = !S.tutorMute;
+        if (S.tutorMute) iamHush();
+        save();
+        iamMuteDraw(b);
+      }
       if (b.dataset.cx === "plus") plusGo();
       if (b.dataset.cx === "send") fxSend();
+      if (b.dataset.cx === "teach") {
+        d.close();
+        fxTutor(FXU);
+      }
       if (b.dataset.cx === "pic") d.querySelector("input[type=file]").click();
       if (b.dataset.cx === "q") {
         d.querySelector("textarea").value = b.dataset.q;
@@ -502,13 +644,17 @@ function fxChat(about, photo, at = null, think = "") {
   if (think) FXCHAT = [];
   d.dataset.where = at?.where || "";
   const u = FXU && document.getElementById("fxDlg")?.open ? FXU : null;
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">${u ? "About: " + esc(u.title) : at ? "On " + esc(at.where) : "Any question, any subject"}</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
-    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-cx="mute"></button><button class="fxx" data-cx="x" aria-label="Close">✕</button></div><p class="iamchap xs muted" hidden></p>
+    <div class="fxmsgs">${FXCHAT.length ? FXCHAT.map((m) => `<p class="fxm ${m.r}">${esc(m.t)}</p>`).join("") : `${iamFace("hero")}<p class="fxm ai">I am IAm. ${at ? `I can see you're on ${esc(at.where)}. Ask me about it, or anything at all.` : `Ask me anything: why the sky is blue, what a word means, how to explain this card to your child. ${about ? "I can see the card you're on." : ""}`}</p>${at ? `<div class="iamasks">${u && fxTutorOn() ? `<button class="chip" data-cx="teach">${tutSt().units[u.id]?.ts ? "Continue teaching this unit" : "Start teaching this unit"}</button>` : ""}${IAM_ASKS[at.kind].map((q) => `<button class="chip" data-cx="q" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>` : ""}`}</div>
     <div class="fxcin"><button class="fxb" data-cx="pic" aria-label="Add a photo">📷</button><textarea rows="2" placeholder="${photo ? "Add a photo of the finished worksheet, then tap Send" : "Type a question…"}"></textarea><button class="fxb" data-cx="send">Send</button><input type="file" accept="image/*" capture="environment" hidden></div></div>`;
   d.querySelector("input[type=file]").onchange = (e) => {
     d._pic = e.target.files[0] || null;
     if (d._pic) toast("Photo added");
   };
+  iamMuteDraw(d.querySelector('[data-cx="mute"]'));
+  iamChapter(d, u && FXSI >= 0 ? FXALL.sections[FXSI]?.title : "");
+  d._from = window.DK_PLATFORM?.plus?.().credits;
+  fxChatCredits(d);
   if (!d.open) d.showModal();
   d.querySelector("textarea").focus();
   if (photo) d.querySelector("input[type=file]").click();
@@ -535,6 +681,11 @@ const IAM_VOICE = `How you think and speak, always:
 - No bias of caste, class, religion, language ("English is smarter"), city over village, skin colour or disability. Not only Western: credit knowledge from India, China, the Arab world, Africa and indigenous peoples by name.
 - Never say "too advanced", "when you are older" or "you will learn this later", and never call any being simple, lower, primitive or a pest.
 - Plain words a parent and child understand; no poetry where understanding is needed.`;
+// the credits left, shown in the chat as in the lessons
+function fxChatCredits(d) {
+  const left = window.DK_PLATFORM?.plus?.().credits;
+  if (typeof left === "number") iamCredits(d.querySelector(".tutcr"), left, d._from ?? left);
+}
 async function fxSend() {
   const d = document.getElementById("fxChat"),
     ta = d.querySelector("textarea"),
@@ -543,6 +694,7 @@ async function fxSend() {
   if (!q && !pic) return;
   ta.value = "";
   d._pic = null;
+  iamUnlock();
   FXCHAT.push({ r: "me", t: q || "(photo)" });
   const box = d.querySelector(".fxmsgs");
   box.insertAdjacentHTML(
@@ -557,7 +709,8 @@ async function fxSend() {
   const hits = q ? topicHits(q).slice(0, 3) : [];
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.
-${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
+${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${tutRecent()}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
+${u && q === "Explain this simply" ? "\nThey tapped 'Explain this simply': explain the whole unit's big idea, not one card, in two short passages in plain words (what it is, then why it matters), and end with one question for them. Do not start teaching the lesson part by part." : ""}
 Conversation so far:\n${FXCHAT.slice(-8)
     .map((m) => (m.r === "me" ? "Them: " : "You: ") + m.t)
     .join("\n")}`;
@@ -581,6 +734,8 @@ Conversation so far:\n${FXCHAT.slice(-8)
   }
   FXCHAT.push({ r: "ai", t: txt });
   iamSay(d, txt);
+  fxChatCredits(d);
+  iamSpeak(txt);
   const w = box.querySelector(".fxwait");
   if (w) {
     w.classList.remove("fxwait");
@@ -633,6 +788,24 @@ const fxAIOn = () => (window.DK_PLATFORM ? !!window.DK_PLATFORM.plus?.()?.on : S
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  // a search no lesson matched: IAm takes the question on, knowing what the web search showed
+  iamask(b) {
+    const q = b.dataset.q,
+      R = (ui.webans || {})[q.toLowerCase()],
+      seen =
+        Array.isArray(R) && R.length
+          ? "\nPages the web search showed them:\n" + R.map((r) => `- ${r.title} (${r.site}): ${r.snippet}`).join("\n")
+          : "";
+    fxChat(`They searched for “${q}” and no DeepKids lesson matched.${seen}`, false, {
+      kind: "sheet",
+      where: "your search",
+    });
+    const ta = document.querySelector("#fxChat textarea");
+    if (ta && fxAIOn()) {
+      ta.value = q;
+      fxSend();
+    }
+  },
   qsend(b, e, a, k) {
     qSend();
   },
@@ -643,17 +816,50 @@ Object.assign(ACT, {
   plusgo(b, e, a, k) {
     plusGo();
   },
+  async usage(b, e, a, k) {
+    try {
+      ui.usage = await window.DK_PLATFORM.usage();
+    } catch (x) {
+      ui.usage = "err";
+    }
+    renderSheet();
+  },
   billing(b, e, a, k) {
     openSheet({ mode: "billing" });
   },
+  tutsample(b) {
+    tutSample(b.dataset.v);
+  },
+  tutstyle(b) {
+    S.tutorStyle = b.dataset.s;
+    commit();
+    renderSheet();
+    tutSample("iam");
+  },
+  tutchoose(b) {
+    S.tutorPhone = b.dataset.v === "phone";
+    commit();
+    renderSheet();
+  },
+  tutorup() {
+    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }), null, PAID_THANKS);
+  },
   subscribe(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m));
+    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m, PAID_THANKS);
   },
   switchplan(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m));
+    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m), +b.dataset.m, PAID_THANKS);
   },
   cancelsub(b, e, a, k) {
-    if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
+    const st = window.DK_PLATFORM.plus?.()?.subscription?.status;
+    if (
+      !confirm(
+        st === "created"
+          ? "Cancel the auto-pay set-up? Nothing more will be charged."
+          : "Cancel your subscription? You keep everything you paid for until the period ends, and nothing more is charged.",
+      )
+    )
+      return;
     billingDo(() => window.DK_PLATFORM.cancelSubscription());
   },
 });

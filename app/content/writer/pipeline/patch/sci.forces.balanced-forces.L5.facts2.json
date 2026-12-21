@@ -1,0 +1,28 @@
+{
+ "unit": "sci.forces.balanced-forces.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "The dome of the Gol Gumbaz in Vijayapura, Karnataka, built by 1656, is about 38 metres across inside and has no pillars under it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A home trial of the Sharing Bands test: with ordinary thin rubber bands and a 60 to 70 gram pouch, the extra stretch should be a centimetre or more and the two band lengths should add to about the same in every row (check with two kinds of band). Nine ten-rupee coins should weigh about 70 grams (check your coins).",
+    "The pencil-tray card-on-cup activity: the card should stay on a plastic tumbler filled to the brim (a wet rim helps).",
+    "A bent clear plastic ruler seen through polarising sunglasses in front of a screen shows coloured bands (home trial; depends on the ruler).",
+    "Bernoulli's letter of 1717 and Navier's lectures of 1826: standard dates, not found on the pages fetched in the second check.",
+    "The living root bridge story: 'Kong' as a respectful Khasi word for a woman, and bridges lasting many generations (areca trunks as guides were confirmed). How much a root thickens when pulled is little studied.",
+    "Turgor pressure compared with a car tyre; Chang and Ting 2017 on flamingos; the India Meteorological Department's use of the Coriolis force; a standing person with eyes shut swaying by a centimetre or two: not fetched.",
+    "Samkhya Karika 12 and 13 were checked against a summary of the text; Tao Te Ching 42 and Tirukkural 118 are paraphrases that match the usual translations from memory only: needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 24 confirmed, 1 corrected, 0 softened, 7 left."
+  }
+ ]
+}

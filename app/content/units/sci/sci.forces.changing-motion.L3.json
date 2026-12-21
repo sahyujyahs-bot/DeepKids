@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "Four panels of the same dough ball: squashed, stretched into a snake, twisted like a rope, bent into a horseshoe.",
-   "context": "This card explains the main idea of the unit: forces can change shape, in four main ways."
+   "context": "This card explains the main idea of the unit: forces can change shape, in four main ways.",
+   "tier": "req"
   },
   {
    "concept": "Keep it, spring back, or break",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "Three baskets labelled STAYS CHANGED, SPRINGS BACK and BREAKS, holding clay, a sponge and a broken papad.",
-   "context": "Push three different things in the same way and you get three different results. This card names the three results."
+   "context": "Push three different things in the same way and you get three different results. This card names the three results.",
+   "tier": "req"
   },
   {
    "concept": "A bigger force makes a bigger change",
@@ -226,7 +228,8 @@
      }
     ],
     "note": "These numbers are made up, to show what results can look like. Your numbers will be different."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Inside a bend: squashed and stretched at once",
@@ -241,7 +244,8 @@
    "perspectives": [],
    "art": "A bent sponge with lines squeezed on the inside and spread on the outside, and beside it an I-shaped steel beam.",
    "context": "Remember the bendy sponge activity, where you drew lines on a sponge and bent it? This card explains what you saw.",
-   "how": "a2"
+   "how": "a2",
+   "tier": "rec"
   },
   {
    "concept": "Shape can make things strong",
@@ -280,7 +284,8 @@
      }
     ],
     "note": "These numbers are made up. Your numbers will be different."
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Twisting, and how twists make rope",
@@ -295,7 +300,8 @@
    "perspectives": [],
    "art": "A loose wisp of cotton wool pulling apart, next to the same cotton twisted into a wick that holds up a small bag of coins.",
    "context": "Remember the twisting activity, where you wring a towel and twist cotton wool into a wick? This card explains how twisting works.",
-   "how": "a3"
+   "how": "a3",
+   "tier": "opt"
   },
   {
    "concept": "Forces change speed and direction",
@@ -309,7 +315,8 @@
    ],
    "perspectives": [],
    "art": "One cricket ball's journey drawn as a dotted path: bowled, hit back, slowing on grass, caught, with an arrow at each force.",
-   "context": "Forces don't only change shape. This card is about the other things they do to moving things."
+   "context": "Forces don't only change shape. This card is about the other things they do to moving things.",
+   "tier": "req"
   },
   {
    "concept": "A bounce is a squash",
@@ -348,7 +355,8 @@
      }
     ],
     "note": "These numbers are made up. Your numbers will be different."
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Going round needs a pull inwards",
@@ -362,7 +370,8 @@
    ],
    "perspectives": [],
    "art": "A child swinging a sock with a ball on a string, the string pulling inwards, and a dotted line where it flies off straight when let go.",
-   "context": "Why does a thing go round in a circle? This card explains that a constant pull inwards keeps turning it."
+   "context": "Why does a thing go round in a circle? This card explains that a constant pull inwards keeps turning it.",
+   "tier": "req"
   },
   {
    "concept": "Deep down: atoms pushed together and pulled apart",
@@ -375,7 +384,8 @@
    ],
    "perspectives": [],
    "art": "Three zoomed-in grids of atoms: springs squashed then springing back, a row of atoms slipping one step sideways, and a crack opening at a scratch.",
-   "context": "This card zooms in, far past anything a microscope can show. It explains why things spring back, stay changed or break."
+   "context": "This card zooms in, far past anything a microscope can show. It explains why things spring back, stay changed or break.",
+   "tier": "rec"
   },
   {
    "concept": "What is glass, really?",
@@ -400,7 +410,8 @@
     }
    ],
    "art": "A sheet of glass beside a zoom of jumbled glass atoms, with a question mark between them.",
-   "context": "Glass is hard and brittle. This card is about a surprise: scientists still argue about what kind of stuff it is. The card on old church windows busts a popular myth about it."
+   "context": "Glass is hard and brittle. This card is about a surprise: scientists still argue about what kind of stuff it is. The card on old church windows busts a popular myth about it.",
+   "tier": "rec"
   },
   {
    "concept": "Living things grow to match the forces on them",
@@ -414,7 +425,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: an astronaut exercising on a treadmill with straps, a short thick tree bent by wind on a hill, and a child measured against a wall at morning and night.",
-   "context": "Your body is shaped by forces too. This card is about how living things change shape, and grow stronger, when they are pushed and pulled."
+   "context": "Your body is shaped by forces too. This card is about how living things change shape, and grow stronger, when they are pushed and pulled.",
+   "tier": "rec"
   },
   {
    "concept": "Forces shape the Earth",
@@ -446,7 +458,8 @@
      }
     ],
     "note": "The difference is about 43 kilometres. The bars look nearly the same, because 43 is tiny next to 12,700."
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Forces shape moons, stars and space itself",
@@ -459,7 +472,8 @@
    ],
    "perspectives": [],
    "art": "Jupiter's moon Io squeezed into a slight egg shape with volcanoes glowing, and behind it a net-like grid of space rippling.",
-   "context": "This card follows shape-changing forces out into space, to moons, dead stars and space itself."
+   "context": "This card follows shape-changing forces out into space, to moons, dead stars and space itself.",
+   "tier": "opt"
   },
   {
    "concept": "The spaghetti puzzle",
@@ -472,7 +486,8 @@
    ],
    "perspectives": [],
    "art": "A stick of spaghetti bent into a curve snapping into three pieces, with little flying bits, and beside it a twisted stick snapping neatly in two.",
-   "context": "Here is a puzzle you can try in your kitchen. Scientists only explained it in 2005."
+   "context": "Here is a puzzle you can try in your kitchen. Scientists only explained it in 2005.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1808,7 +1823,8 @@
      }
     ],
     "note": "These numbers are made up, to show what results can look like. Your numbers will be different."
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"The Clay Drop Test\": modelling clay or firm chapati dough, steel plate or a tile, 30 cm ruler and a measuring tape, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1965,7 +1981,8 @@
      "how": "e2"
     }
    ],
-   "context": "This is a drop test. You drop the same heavy ball onto six different things, like a biscuit, dough and a sponge. Then you sort them by what they did."
+   "context": "This is a drop test. You drop the same heavy ball onto six different things, like a biscuit, dough and a sponge. Then you sort them by what they did.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Squash, Spring Back or Break?\": biscuit, sheet of newspaper rolled into a tube about 40 cm tall, cricket ball, steel plates or tiles. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2131,7 +2148,8 @@
      }
     ],
     "note": "These numbers are made up. Your numbers will be different."
-   }
+   },
+   "art": "A tidy flat-lay on a plain table of everything for \"Wet Ball Prints: catching a bounce\": tennis ball, shallow bowl of water, sheets of newspaper or brown paper, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2224,7 +2242,8 @@
      "think": "Why is it useful that chapati dough stays flat after you roll it?"
     }
    ],
-   "context": "In this activity you change the shape of a ball of dough in every way you can: squash, stretch, twist and bend. Then you compare it with a springy sponge. You will find out why dough is good for making a diya and a sponge is not."
+   "context": "In this activity you change the shape of a ball of dough in every way you can: squash, stretch, twist and bend. Then you compare it with a springy sponge. You will find out why dough is good for making a diya and a sponge is not.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Shape the Dough\": ball of chapati dough or play dough, rolling pin, kitchen sponge or a rubber ball. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2332,7 +2351,8 @@
      "how": "a2"
     }
    ],
-   "context": "In this activity you draw lines on a sponge and bend it to see what happens inside a bend. You will find out why a ruler on its edge hardly bends."
+   "context": "In this activity you draw lines on a sponge and bend it to see what happens inside a bend. You will find out why a ruler on its edge hardly bends.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bendy Sponge and the Standing Ruler\": long kitchen sponge or a piece of foam, marker pen, 30 cm plastic ruler, two tins or two stacks of books the same height. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2439,7 +2459,8 @@
      "how": "a3"
     }
    ],
-   "context": "In this activity you wring a wet towel, twist a lined paper strip, and twist cotton wool into a wick that can hold a bag of coins. You will find out why thread and rope are made by twisting."
+   "context": "In this activity you wring a wet towel, twist a lined paper strip, and twist cotton wool into a wick that can hold a bag of coins. You will find out why thread and rope are made by twisting.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Wring It, Twist It, Make a Rope\": small towel and a bucket of water, cotton wool, strip of paper with lines drawn across it, small plastic bag with handles. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2521,7 +2542,8 @@
      "how": "a4"
     }
    ],
-   "context": "This is a kitchen puzzle. You bend dry spaghetti until it snaps, and count the pieces. Scientists only explained the result in 2005."
+   "context": "This is a kitchen puzzle. You bend dry spaghetti until it snaps, and count the pieces. Scientists only explained the result in 2005.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spaghetti Puzzle\": handful of dry spaghetti or long dry noodles, large paper bag or a towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2611,7 +2633,8 @@
      "how": "a5"
     }
    ],
-   "context": "In this activity a grown-up bounces a laser beam off a mirror on a table. When you press the table, the dot on the wall moves. It shows that even hard things change shape."
+   "context": "In this activity a grown-up bounces a laser beam off a mirror on a table. When you press the table, the dot on the wall moves. It shows that even hard things change shape.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Is the Table Bending? (a laser and a mirror)\": small flat mirror, low-power laser pointer, table near a wall. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2728,7 +2751,8 @@
      "think": "Which part of your paper Earth bulged out when it spun, and which parts flattened? The real Earth does the same."
     }
    ],
-   "context": "In this activity you push a towel into folds to see how the Himalayas were made. Then you spin paper rings on a pencil to see how the spinning Earth bulges."
+   "context": "In this activity you push a towel into folds to see how the Himalayas were made. Then you spin paper rings on a pencil to see how the spinning Earth bulges.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Make Mountains, Squash a Planet\": towel or a dupatta, two strips of paper, pencil and sticky tape, toy shell or a button. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2876,7 +2900,8 @@
      "how": "p1"
     }
    ],
-   "context": "In this 3-day project you measure your height at bedtime and again as soon as you wake up. You find out that your own body changes shape every day."
+   "context": "In this 3-day project you measure your height at bedtime and again as soon as you wake up. You find out that your own body changes shape every day.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Am I Taller in the Morning?\": measuring tape and a strip of paper taped upright, hardback book, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2993,7 +3018,8 @@
      "how": "c1"
     }
    ],
-   "context": "This is an engineering challenge. You make one sheet of paper hold as many coins as possible over a gap, by changing its shape."
+   "context": "This is an engineering challenge. You make one sheet of paper hold as many coins as possible over a gap, by changing its shape.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Bridge\": one sheet of A4 paper, two books of the same thickness, pile of one-rupee coins, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -3084,7 +3110,8 @@
     }
    ],
    "context": "This is an engineering challenge. You protect a raw egg dropped from 1 metre, using things that squash so the egg doesn't have to.",
-   "safety": "Raw egg can carry germs. Wash your hands after handling it, and clean the floor."
+   "safety": "Raw egg can carry germs. Wash your hands after handling it, and clean the floor.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Save the Egg\": raw eggs, newspaper, measuring tape, old sheet or newspaper on the floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

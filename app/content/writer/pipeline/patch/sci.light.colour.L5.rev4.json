@@ -1,0 +1,10 @@
+{
+ "unit": "sci.light.colour.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Mantis shrimps are sea animals who live on coral reefs, including reefs around India. Their eyes carry twelve or more kinds of colour sensor. People guessed they must see a world of colour far richer than ours. In 2014 Hanne Thoen and her team in Australia tested this. They trained mantis shrimps to go to one colour for food, then offered a slightly different colour beside it. People can tell colours apart when their wavelengths differ by a few nanometres. The mantis shrimps could not tell colours apart when they differed by 12 nanometres, and managed it only at about 25. So how are they using all those sensors? Scientists do not agree."
+  }
+ ]
+}

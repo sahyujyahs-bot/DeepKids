@@ -1,0 +1,15 @@
+{
+ "unit": "sci.genetics.reading-genomes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "The human genome has roughly 310 crore letters. That is 3,100,000,000. Divide by your letters per page to find the pages. Then divide by the 400 pages of one book to find the books. Write both numbers."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "Placement X scores 6 with no gap. Placement Y has 8 matches and one gap costing 1. How many points ahead is Y?"
+  }
+ ]
+}

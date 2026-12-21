@@ -1,0 +1,17 @@
+{
+ "unit": "sci.senses.more-senses.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Katha Upanishad 2.1.1; the Sabba Sutta wording; the Tolkappiyam grouping and its dating."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 11 confirmed, 0 corrected, 0 softened, 1 left."
+  }
+ ]
+}

@@ -162,7 +162,8 @@
     "An auto-rickshaw driver in Bengaluru buys compressed natural gas by the kilogram."
    ],
    "perspectives": [],
-   "art": "A kitchen scale showing a tumbler of fizzing liquid, with an arrow of invisible gas leaving and the number on the scale going down."
+   "art": "A kitchen scale showing a tumbler of fizzing liquid, with an arrow of invisible gas leaving and the number on the scale going down.",
+   "tier": "req"
   },
   {
    "concept": "The three states compared",
@@ -176,7 +177,8 @@
     "One teaspoon of water, 5 millilitres, boils into about 8.5 litres of steam."
    ],
    "perspectives": [],
-   "art": "A table with three rows, solid, liquid and gas, and ticks and crosses under the headings keeps shape, keeps volume, flows, can be squashed."
+   "art": "A table with three rows, solid, liquid and gas, and ticks and crosses under the headings keeps shape, keeps volume, flows, can be squashed.",
+   "tier": "req"
   },
   {
    "concept": "Why a gas fills its container",
@@ -189,7 +191,8 @@
     "Open a bottle of perfume in Mysuru, and by evening some of its particles are streets away."
    ],
    "perspectives": [],
-   "art": "A room drawn from above with a perfume bottle in one corner and dots spreading out in zigzag paths to every part of the room."
+   "art": "A room drawn from above with a perfume bottle in one corner and dots spreading out in zigzag paths to every part of the room.",
+   "tier": "req"
   },
   {
    "concept": "Compressing a gas, and turning it into a liquid",
@@ -202,7 +205,8 @@
     "A cycle tyre holds air squeezed to between three and five times the pressure of the air outside."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a red LPG cylinder with clear liquid in the lower part, gas above it, and a pipe leading to a blue stove flame."
+   "art": "A cut-away drawing of a red LPG cylinder with clear liquid in the lower part, gas above it, and a pipe leading to a blue stove flame.",
+   "tier": "rec"
   },
   {
    "concept": "One gas can be heavier than another",
@@ -215,7 +219,8 @@
     "Weather balloons sent up every day from Chennai and Thiruvananthapuram are filled with hydrogen, the lightest gas."
    ],
    "perspectives": [],
-   "art": "Three balloons of the same size: one rising on a string, one hanging level, one resting on the floor, labelled helium, air and carbon dioxide."
+   "art": "Three balloons of the same size: one rising on a string, one hanging level, one resting on the floor, labelled helium, air and carbon dioxide.",
+   "tier": "rec"
   },
   {
    "concept": "Why air seems to weigh nothing",
@@ -228,7 +233,8 @@
     "About 10 tonnes of air rest on every square metre of the ground at sea level."
    ],
    "perspectives": [],
-   "art": "A girl holding a bag of water under the surface of a bucket of water with one finger, looking surprised at how light it feels."
+   "art": "A girl holding a bag of water under the surface of a bucket of water with one finger, looking surprised at how light it feels.",
+   "tier": "rec"
   },
   {
    "concept": "What air is made of",
@@ -241,7 +247,8 @@
     "Carbon dioxide is rare in air, yet plants build their bodies from this gas."
    ],
    "perspectives": [],
-   "art": "A pie chart of dry air with a large slice for nitrogen, a smaller slice for oxygen and a thin sliver for argon and other gases."
+   "art": "A pie chart of dry air with a large slice for nitrogen, a smaller slice for oxygen and a thin sliver for argon and other gases.",
+   "tier": "rec"
   },
   {
    "concept": "Air pollution: what we add to the air",
@@ -254,7 +261,8 @@
     "After a heavy monsoon shower in Mumbai, the AQI often falls, because rain washes dust out of the air."
    ],
    "perspectives": [],
-   "art": "A greased clear plastic square taped beside a window that faces a busy road, with dark specks stuck to it."
+   "art": "A greased clear plastic square taped beside a window that faces a busy road, with dark specks stuck to it.",
+   "tier": "rec"
   },
   {
    "concept": "How many states of matter are there?",
@@ -280,7 +288,8 @@
      "explanation": "The states are boxes that people drew. Glass, gels, foams and pastes sit between the boxes, so asking for one exact number is not useful."
     }
    ],
-   "art": "Three labelled boxes, solid, liquid and gas, with a pane of glass, a tube of toothpaste and a lightning flash sitting on the lines between them."
+   "art": "Three labelled boxes, solid, liquid and gas, with a pane of glass, a tube of toothpaste and a lightning flash sitting on the lines between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -429,7 +438,7 @@
    "What would you weigh, and what sum would you do, to check a cylinder at your home?"
   ],
   "art": [
-   "An idli stall at a lane corner in Madurai at dawn, with two big steamers on burners and a red gas cylinder under the counter.",
+   "An idli stall at a lane corner in Madurai at dawn: two big steamers on burners with steam rising, rows of idli plates, a red gas cylinder under the counter, a shuttered shop behind, and a pale orange sky.",
    "A ten-year-old girl rocking a red gas cylinder on its base and listening, while her small brother eats an idli.",
    "A close view of the top ring of a gas cylinder with the number 15.8 painted in white inside it.",
    "A red cylinder on a platform scale in a rice shop, with a woman shopkeeper and two children reading the numbers.",
@@ -529,7 +538,11 @@
      "items": [
       {
        "f": "A steel tumbler",
-       "b": "Solid. It keeps its own shape and its own volume."
+       "b": "Solid. It keeps its own shape and its own volume.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice poured from a dabba",
@@ -537,47 +550,91 @@
       },
       {
        "f": "An ice cube just out of the freezer",
-       "b": "Solid. Its water particles are held in place, in neat rows."
+       "b": "Solid. Its water particles are held in place, in neat rows.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A camphor tablet",
-       "b": "Solid. It keeps its shape, though it slowly turns straight into a gas."
+       "b": "Solid. It keeps its shape, though it slowly turns straight into a gas.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band",
-       "b": "Solid. It stretches, but it keeps its volume and springs back."
+       "b": "Solid. It stretches, but it keeps its volume and springs back.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pane of window glass",
-       "b": "Solid. It keeps its shape, though its particles are jumbled like those of a liquid."
+       "b": "Solid. It keeps its shape, though its particles are jumbled like those of a liquid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil on a hot afternoon in Chennai",
-       "b": "Liquid. It flows and takes the shape of its bottle. On a cool night it sets into a solid."
+       "b": "Liquid. It flows and takes the shape of its bottle. On a cool night it sets into a solid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Liquid. It flows slowly, but it still takes the shape of its jar."
+       "b": "Liquid. It flows slowly, but it still takes the shape of its jar.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The cooking gas inside a full cylinder",
-       "b": "Liquid. The gas has been compressed until its particles touch."
+       "b": "Liquid. The gas has been compressed until its particles touch.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Petrol in a scooter tank",
-       "b": "Liquid. It keeps its volume and takes the shape of the tank."
+       "b": "Liquid. It keeps its volume and takes the shape of the tank.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Melted wax round a burning candle wick",
-       "b": "Liquid. Heat has freed the wax particles to slide past each other."
+       "b": "Liquid. Heat has freed the wax particles to slide past each other.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mercury in an old thermometer",
-       "b": "Liquid. A metal that flows at room temperature."
+       "b": "Liquid. A metal that flows at room temperature.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in a cycle tyre",
-       "b": "Gas. It is compressed, and it fills the whole tyre."
+       "b": "Gas. It is compressed, and it fills the whole tyre.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steam just above a kettle spout, where nothing can be seen",
@@ -585,11 +642,19 @@
       },
       {
        "f": "Helium in a floating balloon",
-       "b": "Gas. It fills the balloon, and it is much lighter than air."
+       "b": "Gas. It fills the balloon, and it is much lighter than air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The nitrogen in a packet of chips",
-       "b": "Gas. It fills the packet and keeps the chips from being crushed."
+       "b": "Gas. It fills the packet and keeps the chips from being crushed.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking gas at the burner, just before it burns",
@@ -601,11 +666,19 @@
       },
       {
        "f": "Fog on a winter morning in Delhi",
-       "b": "A mix of states. Tiny drops of liquid water float in a gas, the air."
+       "b": "A mix of states. Tiny drops of liquid water float in a gas, the air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Smoke from an agarbatti",
-       "b": "A mix of states. Tiny solid and liquid bits float in a gas, the air."
+       "b": "A mix of states. Tiny solid and liquid bits float in a gas, the air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soda water in a bottle that was just opened",
@@ -613,15 +686,27 @@
       },
       {
        "f": "A bath sponge",
-       "b": "A mix of states. A soft solid full of holes, and the holes hold a gas, the air."
+       "b": "A mix of states. A soft solid full of holes, and the holes hold a gas, the air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The foam on a tumbler of filter coffee",
-       "b": "A mix of states. Bubbles of gas, each inside a thin wall of liquid."
+       "b": "A mix of states. Bubbles of gas, each inside a thin wall of liquid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The white cloud above a boiling kettle",
-       "b": "A mix of states. Tiny drops of liquid water float in the air. The steam itself is invisible."
+       "b": "A mix of states. Tiny drops of liquid water float in the air. The steam itself is invisible.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -1051,7 +1136,8 @@
      },
      "context": "This is the last step of Two Balloons on a Hanger. Here you explain why the carbon dioxide balloon was heavier, and why the air balloon added almost nothing."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Balloons on a Hanger: is one gas heavier than another?\": round balloons from the same packet, empty, white vinegar, baking soda, sheet of paper rolled into a funnel, coat hanger, sewing thread. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1192,7 +1278,8 @@
      },
      "context": "This is the last step of Weigh the Fizz. Here you explain why the open tumbler lost mass and the closed bottle did not."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Weigh the Fizz: does the gas that leaves have mass? (if you have a kitchen scale)\": kitchen scale that shows single grams, white vinegar, baking soda, tall steel tumbler, empty fizzy-drink bottle of 1.25, small piece of tissue paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1332,7 +1419,8 @@
      },
      "context": "This is the last step of Still Air or Fan. Here you explain why the smell crossed the room faster with the fan on."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Still Air or Fan: what carries a smell across a room?\": strong smell: two puffs of perfume or deodorant on a cotton ball, small steel dabba with a lid, phone timer, room with a ceiling fan or a table fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1418,7 +1506,8 @@
      },
      "context": "This is the last step of Pour Air Upwards. Here you say what moved from one tumbler to the other."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pour Air Upwards: catch a gas and move it\": bucket or deep tub, clear tumblers of the same size, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1510,7 +1599,8 @@
      },
      "context": "This is the last step of Smoke in Two Jars. Here you say what the smoke did when it was given twice the space."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Smoke in Two Jars: does a gas fill the space it is given?\": clear glass jars or glass tumblers with mouths of the same size, agarbatti and a matchbox, stiff card, katori of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1606,7 +1696,8 @@
      },
      "context": "This is the last step of How Much Gas Is One Breath? Here you measure your deepest breath and compare it with a quiet one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"How Much Gas Is One Breath?\": empty two-litre plastic bottle with its cap, 500 ml bottle or a measuring jug, bucket or tub half full of water, clean flexible tube about 50 cm long, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1703,7 +1794,8 @@
      },
      "context": "This is the last step of 100 Grains of Air. Here you see how rare carbon dioxide is in the air."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"100 Grains of Air: build the mixture on a plate\": raw rice, moong dal, black peppercorn and a clove, steel plate and a teaspoon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1800,7 +1892,8 @@
      },
      "context": "This is the last step of Coins on the Floor. Here you squash the gas and the liquid, to see which can be compressed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Coins on the Floor: how far apart are the particles of a gas?\": coins of the same kind, 30 cm ruler, clear patch of floor, two long books or rulers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1886,7 +1979,8 @@
      },
      "context": "This is the last step of Read the Cylinder. Here you compare the gas squeezed in the cylinder with the space it would fill in a room."
     }
-   ]
+   ],
+   "art": "Flat-lay of a home cooking gas cylinder, a small torch, a gas bill or booking message on a phone, and a deodorant can for homes without cylinder gas. Four separate objects on a plain table, bright and easy to tell apart."
   },
   {
    "id": "a7",
@@ -1981,7 +2075,8 @@
      },
      "context": "This is the last step of The Compare Table. Here you decide whether sand, which pours, is a solid or a liquid."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Compare Table: a solid, a liquid and a gas, tested side by side\": plastic bottles of the same size, water, dry sand, steel spoon and a bowl. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2112,7 +2207,8 @@
      },
      "context": "This is the last step of Five Sticky Squares. Here you count the specks on each square and compare the five places."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Five Sticky Squares: where is the air around our home dustiest?\": pieces of clear stiff plastic or white card, petroleum jelly, marker pen, magnifying glass, sheet of white paper, weather app that shows the Air Quality Index. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2205,7 +2301,8 @@
      },
      "context": "This is the last step of the mask challenge. Here you test your own design and choose the best filter."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Mask That Stops Dust and Still Lets You Breathe\": dry squeezy bottle, half a teaspoon of talcum powder or fine rice flour, steel bowl about 12 cm across, rubber bands, cotton handkerchief, strip of tissue paper about 2 cm wide and 15 cm long. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2301,7 +2398,8 @@
      },
      "context": "This is the last step of Catch the Gas and Measure It. Here you repeat the measurement and improve your method."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Catch the Gas and Measure It\": small plastic bottle of 250, two-litre bottle marked every 250 ml, bucket half full of water, flexible tube about 50 cm long, atta dough or modelling clay, 100 ml of vinegar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

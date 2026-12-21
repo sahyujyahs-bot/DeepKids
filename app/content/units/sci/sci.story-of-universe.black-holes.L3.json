@@ -100,7 +100,8 @@
     "The black hole at the centre of our galaxy is about 4 million times as heavy as the Sun."
    ],
    "perspectives": [],
-   "art": "A drawing in three steps: a big ball, the same ball squeezed smaller, and finally a tiny black dot with arrows of light curling back into it."
+   "art": "A drawing in three steps: a big ball, the same ball squeezed smaller, and finally a tiny black dot with arrows of light curling back into it.",
+   "tier": "req"
   },
   {
    "concept": "Why a black hole looks black",
@@ -113,7 +114,8 @@
     "Astronomers can see the area round a black hole, because gas there glows very hot. The black hole itself sends out no light."
    ],
    "perspectives": [],
-   "art": "Three panels: light bouncing off white paper, light mostly soaked up by black paper with one weak bounce, and light going into a hole in a box and never coming out."
+   "art": "Three panels: light bouncing off white paper, light mostly soaked up by black paper with one weak bounce, and light going into a hole in a box and never coming out.",
+   "tier": "req"
   },
   {
    "concept": "Escape speed: why light cannot get out",
@@ -126,7 +128,8 @@
     "Light travels at about 3 lakh kilometres a second. It escapes the Earth and the Sun easily, but not a black hole."
    ],
    "perspectives": [],
-   "art": "Three balls thrown up from the ground: a slow one that comes straight back, a faster one that goes higher, and a very fast one that keeps going into space."
+   "art": "Three balls thrown up from the ground: a slow one that comes straight back, a faster one that goes higher, and a very fast one that keeps going into space.",
+   "tier": "req"
   },
   {
    "concept": "How a black hole forms",
@@ -138,7 +141,8 @@
     "The black hole in Cygnus X-1, about 7,000 light-years away, is about 20 times as heavy as the Sun. It formed from a giant star."
    ],
    "perspectives": [],
-   "art": "A giant star in four steps: shining, swelling, its middle collapsing with a bright flash, and finally a small black dot where the middle was."
+   "art": "A giant star in four steps: shining, swelling, its middle collapsing with a bright flash, and finally a small black dot where the middle was.",
+   "tier": "rec"
   },
   {
    "concept": "Black holes do not suck things in from far away",
@@ -150,7 +154,8 @@
     "The nearest black hole we know of, Gaia BH1, has a star going round it once every 186 days, at a safe distance."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: the Earth going round the Sun, and the Earth going round a tiny black hole on exactly the same path, in darkness."
+   "art": "Two pictures side by side: the Earth going round the Sun, and the Earth going round a tiny black hole on exactly the same path, in darkness.",
+   "tier": "rec"
   },
   {
    "concept": "How we find something we cannot see",
@@ -163,7 +168,8 @@
     "India's AstroSat space telescope, launched in 2015, measures X-rays from hot gas falling towards black holes."
    ],
    "perspectives": [],
-   "art": "A spot of empty dark space with three stars moving on tight oval paths round it, and a telescope on a mountain pointing at them."
+   "art": "A spot of empty dark space with three stars moving on tight oval paths round it, and a telescope on a mountain pointing at them.",
+   "tier": "rec"
   },
   {
    "concept": "How did the giant black holes in the centres of galaxies get so big?",
@@ -182,7 +188,8 @@
      "explanation": "Some started big. A huge cloud of gas may have collapsed straight into a heavy black hole, without becoming a star first. This would give them a head start."
     }
    ],
-   "art": "Two paths drawn side by side: many small black holes joining into one big one, and a huge gas cloud collapsing straight into a big black hole."
+   "art": "Two paths drawn side by side: many small black holes joining into one big one, and a huge gas cloud collapsing straight into a big black hole.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -304,12 +311,12 @@
   ],
   "art": [
    "Karthik, a worried boy of seven, standing at the door of his grandmother's room in a Mysuru flat, while Kamala Paati reads the newspaper.",
-   "Kamala Paati gluing black paper onto the lid of an empty Mysore pak sweet box, with Nila handing her the glue.",
-   "Karthik staring closely at a small round hole in the black lid, which looks darker than the paper around it.",
+   "A steel work table with an empty Mysore pak sweet box, its lid half covered in glued black paper, a glue bottle, a sheet of black paper, scissors and a pencil laying ready. A tube light shines above. Simple kitchen scene, objects only.",
+   "Close-up of a black paper-covered box lid with a small round pencil-hole in the middle. The paper shows tiny wrinkles and a faint shine; the hole looks darker, with no shine at all, like a piece of night. A tube light glints on the paper.",
    "Paati tossing a soft ball gently up in the air while the children watch it rise.",
    "Paati's hand squeezing a slice of bread into a small hard ball the size of a marble.",
-   "Nila thinking hard, beside a drawing of the Earth going round a tiny black dot in place of the Sun.",
-   "Karthik in bed at night, with the Mysore pak box on his shelf, the hole facing him."
+   "A notebook page with a pencil drawing: a small round Earth on a ring going round a tiny black dot where the Sun was, with a dotted orbit line. Beside it, a ball of bread dough on a plate. Short label: SAME WEIGHT.",
+   "A bedroom shelf at night with a Mysore pak box standing on it, the round black hole in its lid facing the room. A bedside lamp is switched off, and a faint window light shows the bed edge. Dark, quiet, objects only."
   ],
   "note": "Nila, Karthik and Kamala Paati are made up. The science is real: a small hole into a closed box looks blacker than black paper, the Earth's escape speed is about 11 kilometres a second, and the nearest black hole known in 2026, Gaia BH1, is about 1,560 light-years away. The Earth squeezed into a black hole would be about 2 centimetres across."
  },
@@ -470,7 +477,8 @@
      "caption": "4. Make the hole bigger, then line the inside with black."
     }
    ],
-   "context": "This is the Blackest Black experiment. You find out whether a hole into a closed box looks darker than black paper, and why."
+   "context": "This is the Blackest Black experiment. You find out whether a hole into a closed box looks darker than black paper, and why.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Blackest Black: is a hole in a box darker than black paper?\": cardboard box with a lid, black chart paper, strip of white paper, pencil, scissors, glue or tape, phone camera. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -581,7 +589,8 @@
      "caption": "3. The whole Earth, squeezed to marble size."
     }
    ],
-   "context": "This is Squeeze the Bread. You squeeze a slice of bread to see that squeezing makes things smaller without changing their mass. A black hole forms when a huge mass is squeezed into a tiny space."
+   "context": "This is Squeeze the Bread. You squeeze a slice of bread to see that squeezing makes things smaller without changing their mass. A black hole forms when a huge mass is squeezed into a tiny space.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Squeeze the Bread: same stuff, much smaller\": slice of bread, ruler, kitchen scale, marble, ball as big as a football. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -665,7 +674,8 @@
      "caption": "2. The Sun becomes a black hole. The Earth keeps going round."
     }
    ],
-   "context": "This is Swap the Sun, an act-out. You find out whether the Earth would fall into a black hole of the same mass as the Sun."
+   "context": "This is Swap the Sun, an act-out. You find out whether the Earth would fall into a black hole of the same mass as the Sun.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Swap the Sun: would the Earth fall into a black hole? (act it out)\": gamcha, torch, clear space in a room. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -765,7 +775,8 @@
      "caption": "2. The film shows only the light going round. Point to the hidden partner."
     }
    ],
-   "context": "This is the Hidden Partner. You find an unseen partner by watching how a light moves round them."
+   "context": "This is the Hidden Partner. You find an unseen partner by watching how a light moves round them.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Hidden Partner: find what you cannot see\": small torch, dark clothes, second phone propped on a shelf, room that can be made dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -850,7 +861,8 @@
      "caption": "2. Day 2: the collapse, the black hole, and a star going round it."
     }
    ],
-   "context": "This is the Life of a Giant Star project, over two days. You make a fold-out book of a giant star's life. You will find out how a giant star ends as a black hole."
+   "context": "This is the Life of a Giant Star project, over two days. You make a fold-out book of a giant star's life. You will find out how a giant star ends as a black hole.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Life of a Giant Star: a fold-out book\": long strip of paper, crayons, black crayon or a sheet of black paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -929,7 +941,8 @@
      "art": "Two designs side by side on a table near a window, with a second person pointing at the darker one.",
      "caption": "2. Test it against the first box."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Make the Blackest Black You Can\": box from the Blackest Black experiment, other boxes, black paper or black cloth, drinking straws, scissors and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "games": [
@@ -985,7 +998,11 @@
       },
       {
        "f": "A black hole, at its edge",
-       "b": "Escape speed: the speed of light, about 3 lakh kilometres a second. Light goes at exactly this speed, so it just fails to get out. To escape, a traveller must be faster than this, and nothing is."
+       "b": "Escape speed: the speed of light, about 3 lakh kilometres a second. Light goes at exactly this speed, so it just fails to get out. To escape, a traveller must be faster than this, and nothing is.",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -995,15 +1012,27 @@
      "items": [
       {
        "f": "A cricket ball from a fast bowler",
-       "b": "About 40 metres a second, less than one twentieth of a kilometre a second"
+       "b": "About 40 metres a second, less than one twentieth of a kilometre a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bullet",
-       "b": "About 1 kilometre a second"
+       "b": "About 1 kilometre a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A spacecraft leaving for Mars",
-       "b": "A little over 11 kilometres a second"
+       "b": "A little over 11 kilometres a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Parker Solar Probe, the fastest spacecraft so far",
@@ -1011,7 +1040,11 @@
       },
       {
        "f": "A beam of light",
-       "b": "About 3 lakh kilometres a second"
+       "b": "About 3 lakh kilometres a second",
+       "img": {
+        "src": "media/cards/black-holes-L3-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A jet aeroplane at top speed",

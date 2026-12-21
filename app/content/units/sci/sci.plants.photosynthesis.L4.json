@@ -105,7 +105,7 @@
    "term": "Enzyme",
    "meaning": "A protein that speeds up one particular change inside a living body, without being used up. Every cell has thousands of different enzymes.",
    "example": "An enzyme in your spit begins to break the starch in a piece of rice into sugar as you chew.",
-   "art": "A large curved protein shape with a small molecule fitting into a pocket and leaving as two pieces."
+   "art": "A large curved protein shape like a folded ribbon with a small pocket. A small molecule fits into the pocket on the left, and two smaller pieces leave from the right. Arrows show the sequence. Label: enzyme."
   },
   {
    "term": "Energy carrier",
@@ -141,7 +141,7 @@
    "term": "C4 plant",
    "meaning": "A plant with an extra step that works like a pump. It gathers carbon dioxide and packs it into inner leaf cells, so that photosynthesis goes fast even when the stomata are only a little open. Sugarcane, maize, sorghum and millets such as bajra and ragi are C4 plants.",
    "example": "Sugarcane stays green and grows tall in the hot, bright months when many other plants slow down.",
-   "art": "A sugarcane leaf cut open, with a small ring of cells pumping carbon dioxide into a central bundle."
+   "art": "A sugarcane leaf cut open in cross-section: a ring of outer green cells around each vein, with small arrows carrying carbon dioxide inward into a ring of inner cells, drawn as a pump. A small pore partly open on top. Label: C4 pump."
   },
   {
    "term": "CAM plant",
@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A leaf drawn in two halves, a sunny day half with a big arrow of oxygen out and a night half with a small arrow of carbon dioxide out.",
-   "context": "Leaves make food in light. This card shows the other job that a leaf does all the time: spending that food."
+   "context": "Leaves make food in light. This card shows the other job that a leaf does all the time: spending that food.",
+   "tier": "req"
   },
   {
    "concept": "Where each job happens: chloroplasts build, mitochondria spend",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A plant cell and an animal cell side by side. The plant cell has green chloroplasts and orange mitochondria. The animal cell has only orange mitochondria.",
-   "context": "Photosynthesis and respiration are two jobs. This card shows the two tiny places inside a cell where those jobs are done."
+   "context": "Photosynthesis and respiration are two jobs. This card shows the two tiny places inside a cell where those jobs are done.",
+   "tier": "req"
   },
   {
    "concept": "The compensation point: the light where making equals spending",
@@ -189,7 +191,8 @@
    ],
    "perspectives": [],
    "art": "A line graph with light on the bottom and gas exchange on the side, a curve crossing a zero line at a dot labelled the compensation point.",
-   "context": "Light decides whether a plant gains or loses sugar. This card names the light level where they exactly break even."
+   "context": "Light decides whether a plant gains or loses sugar. This card names the light level where they exactly break even.",
+   "tier": "req"
   },
   {
    "concept": "Why a pond runs short of oxygen at dawn",
@@ -202,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "A line graph of oxygen in a pond over 24 hours, rising through the day to a peak in the afternoon and falling through the night to a low point at dawn, with a fish mouth at the surface.",
-   "context": "Plants make oxygen, yet fish in a green pond gasp at dawn. This card explains why."
+   "context": "Plants make oxygen, yet fish in a green pond gasp at dawn. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "Warm water holds less gas than cold water",
@@ -215,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "Two glasses side by side, a cold one with few oxygen dots and a warm one with bubbles escaping from the glass walls.",
-   "context": "A pond's oxygen depends on more than plants. This card explains why hot weather makes the problem worse."
+   "context": "A pond's oxygen depends on more than plants. This card explains why hot weather makes the problem worse.",
+   "tier": "rec"
   },
   {
    "concept": "What holds photosynthesis back: limiting factors",
@@ -228,7 +233,8 @@
    ],
    "perspectives": [],
    "art": "A water barrel with planks labelled light, carbon dioxide and warmth, and the shortest plank marked as the limit.",
-   "context": "Plants do not make food at the same speed all day. This card explains what sets the speed."
+   "context": "Plants do not make food at the same speed all day. This card explains what sets the speed.",
+   "tier": "req"
   },
   {
    "concept": "Inside the chloroplast: a light stage and a sugar-building stage",
@@ -241,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A chloroplast cut in half. Sunlight charges small batteries on one side. The batteries move to the other side and feed a machine that joins carbon dioxide into sugar.",
-   "context": "Photosynthesis is often shown as one step, from carbon dioxide and water to sugar and oxygen. This card shows the two stages inside that step."
+   "context": "Photosynthesis is often shown as one step, from carbon dioxide and water to sugar and oxygen. This card shows the two stages inside that step.",
+   "tier": "opt"
   },
   {
    "concept": "Rubisco: the busy enzyme that sometimes grabs the wrong gas",
@@ -254,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A big enzyme shape with a pocket. A carbon dioxide molecule fits in with a tick, and an oxygen molecule squeezes in beside it with a small cross.",
-   "context": "Photosynthesis depends on one enzyme at the key step. This card shows that enzyme and its weak spot."
+   "context": "Photosynthesis depends on one enzyme at the key step. This card shows that enzyme and its weak spot.",
+   "tier": "opt"
   },
   {
    "concept": "Sugarcane and maize: a carbon dioxide pump (C4)",
@@ -266,8 +274,9 @@
     "Sugarcane stores so much sugar in the stalk that we squeeze the stalk for juice."
    ],
    "perspectives": [],
-   "art": "A cross-section of a sugarcane leaf. Outer green cells grab carbon dioxide and pass it to inner cells around a vein. The sun beats down and the stomata are barely open.",
-   "context": "Hot days make photosynthesis hard. This card shows one way that some plants beat the heat."
+   "art": "Cross-section of a sugarcane leaf. Outer green cells grab carbon dioxide and pass it to inner cells around a vein. Strong sun above, stomata barely open, and a thick packet of carbon dioxide in the inner cells. Labels: outer cells, inner cells.",
+   "context": "Hot days make photosynthesis hard. This card shows one way that some plants beat the heat.",
+   "tier": "rec"
   },
   {
    "concept": "Pineapples and cactuses: opening the stomata at night (CAM)",
@@ -280,7 +289,8 @@
    ],
    "perspectives": [],
    "art": "A cactus under a moon with open stomata and carbon dioxide arrows going in, and the same cactus under a bright sun with closed stomata and sugar being made.",
-   "context": "Some plants live where water is scarce. This card shows how they open their stomata at night instead of in the day."
+   "context": "Some plants live where water is scarce. This card shows how they open their stomata at night instead of in the day.",
+   "tier": "rec"
   },
   {
    "concept": "A carbon atom's trip: the carbon cycle",
@@ -312,7 +322,8 @@
       "value": 1
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Coal and oil are old sunlight",
@@ -325,7 +336,8 @@
    ],
    "perspectives": [],
    "art": "A timeline from a swamp forest with giant ferns, to the plants buried under rock layers, to a seam of black coal, to a power station chimney.",
-   "context": "Burning coal and oil is part of the carbon cycle too. This card shows where they came from."
+   "context": "Burning coal and oil is part of the carbon cycle too. This card shows where they came from.",
+   "tier": "rec"
   },
   {
    "concept": "When there is too much green: algae blooms and low-oxygen water",
@@ -338,7 +350,8 @@
    ],
    "perspectives": [],
    "art": "A pond turning from clear to green to dark, with fish gasping at the surface and a thick mat of algae dying at the edge.",
-   "context": "Green water looks healthy, but it can be dangerous for fish. This card explains how too much of a good thing can use up the oxygen."
+   "context": "Green water looks healthy, but it can be dangerous for fish. This card explains how too much of a good thing can use up the oxygen.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth breathes once a year",
@@ -351,7 +364,8 @@
    ],
    "perspectives": [],
    "art": "A globe with the northern half green in summer and brown in winter, next to a wiggly climbing line graph of carbon dioxide.",
-   "context": "Photosynthesis is big enough to change the air of the whole Earth. This card shows how the carbon dioxide in the air falls and rises every year with the land plants of the north."
+   "context": "Photosynthesis is big enough to change the air of the whole Earth. This card shows how the carbon dioxide in the air falls and rises every year with the land plants of the north.",
+   "tier": "rec"
   },
   {
    "concept": "Is photorespiration a mistake?",
@@ -371,8 +385,9 @@
      "explanation": "Photorespiration is not only a waste. It clears away a poisonous by-product, it makes useful building blocks, and it may protect the leaf from too much light. Removing it could harm the plant."
     }
    ],
-   "art": "Two scientists looking at the same drawing of an enzyme. One has a thought bubble of a waste bin and the other has a thought bubble of a safety valve.",
-   "context": "Scientists do not agree on whether photorespiration is a mistake. This card shows two views of it, and the evidence on each side."
+   "art": "PERSON: Two scientists seen as simple head-and-shoulder figures looking at the same drawing of an enzyme between them. One has a thought bubble holding a waste bin, the other a thought bubble holding a safety valve.",
+   "context": "Scientists do not agree on whether photorespiration is a mistake. This card shows two views of it, and the evidence on each side.",
+   "tier": "opt"
   },
   {
    "concept": "Can we make leaves better at their job?",
@@ -384,7 +399,8 @@
    ],
    "perspectives": [],
    "art": "A rice plant with a small sugarcane-style pump drawn as a dotted addition, a scientist in a field with a clipboard, and a question mark above.",
-   "context": "Hungry people depend on photosynthesis. This card shows scientists trying to improve it, and why it is hard."
+   "context": "Hungry people depend on photosynthesis. This card shows scientists trying to improve it, and why it is hard.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -588,31 +604,59 @@
      "items": [
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "BRIGHT SUNNY DAY. Each plant adds 2 oxygen.",
-       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen."
+       "b": "Strong light makes photosynthesis fast. Plants and algae make a lot of oxygen.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY DAY. Each plant adds only 1 oxygen.",
-       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day."
+       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY DAY. Each plant adds only 1 oxygen.",
-       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day."
+       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "CLOUDY DAY. Each plant adds only 1 oxygen.",
-       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day."
+       "b": "Dim light slows photosynthesis. The plants make less oxygen than on a sunny day.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "DARK RAINY DAY. The whole pond adds just 1 oxygen, however many plants it has.",
@@ -810,7 +854,11 @@
       },
       {
        "f": "A fish in a pond at midnight.",
-       "b": "Respiration only. The fish uses oxygen from the water through her gills."
+       "b": "Respiration only. The fish uses oxygen from the water through her gills.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green algae in a pond at two in the afternoon, in strong sun.",
@@ -818,7 +866,11 @@
       },
       {
        "f": "A mushroom growing on an old log.",
-       "b": "Respiration only. Mushrooms are fungi. They have no chlorophyll and feed on the log."
+       "b": "Respiration only. Mushrooms are fungi. They have no chlorophyll and feed on the log.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong seeds sprouting in a dark box, pale yellow.",
@@ -830,7 +882,11 @@
       },
       {
        "f": "A cyanobacterium floating in sunny sea water.",
-       "b": "Both. Cyanobacteria are tiny living things with chlorophyll. They do photosynthesis and respiration."
+       "b": "Both. Cyanobacteria are tiny living things with chlorophyll. They do photosynthesis and respiration.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby sleeping at night.",
@@ -842,15 +898,27 @@
       },
       {
        "f": "A potato in a dark sack.",
-       "b": "Respiration only, and very slow. The potato slowly spends their stored starch."
+       "b": "Respiration only, and very slow. The potato slowly spends their stored starch.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bacterium in a heap of rotting leaves.",
-       "b": "Respiration only. The bacterium uses oxygen to break the leaves down for energy."
+       "b": "Respiration only. The bacterium uses oxygen to break the leaves down for energy.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A dry chana seed in a packet.",
-       "b": "Almost nothing. A dry seed respires so slowly that they are nearly asleep. They wake up when they get water."
+       "b": "Almost nothing. A dry seed respires so slowly that they are nearly asleep. They wake up when they get water.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A leaf under a thick cloud at the end of a rainy afternoon, at the compensation point.",
@@ -858,7 +926,11 @@
       },
       {
        "f": "A leaf of red amaranth in the sun.",
-       "b": "Both. A red leaf still has chlorophyll. Other colours hide the green."
+       "b": "Both. A red leaf still has chlorophyll. Other colours hide the green.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coral polyp in a sunny sea, with algae living inside her.",
@@ -866,7 +938,11 @@
       },
       {
        "f": "A marigold petal in the sun.",
-       "b": "Mostly respiration. A petal has little chlorophyll, so it makes very little sugar."
+       "b": "Mostly respiration. A petal has little chlorophyll, so it makes very little sugar.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chloroplast in a leaf cell in bright light.",
@@ -874,7 +950,11 @@
       },
       {
        "f": "A mitochondrion in one of your muscle cells.",
-       "b": "Respiration. The mitochondrion is where sugar is broken down with oxygen to release energy."
+       "b": "Respiration. The mitochondrion is where sugar is broken down with oxygen to release energy.",
+       "img": {
+        "src": "media/cards/photosynthesis-L4-g2-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A water plant and a fish in the same jar, with a black cloth over the jar.",
@@ -1953,7 +2033,8 @@
      "mins": 14,
      "what": "Unwrap jar C. Compare the four colours side by side. Photograph them. Write the claim, evidence and reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Breath Colours: does a leaf use up the breath you blow into water?\": 4 clear jars with tight lids, 6 big leaves of red cabbage, strainer or a clean thin cloth, pinch of baking soda and a spoon, 4 straws, two fist-sized bunches of one kind of water plant, lemon or a little vinegar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -2138,7 +2219,8 @@
      "mins": 10,
      "what": "Score the three jars, draw them, and write the claim, the evidence and the reasoning."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Green Water: how much light does a pond need to turn green?\": 3 identical clear jars or glasses, about 900 millilitres of water that has stood open, spoonful of green water from a pond, tiny pinch of liquid plant fertiliser, 3 squares of thin cloth or muslin, white card with a thick black cross drawn on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2292,7 +2374,8 @@
      "think": "On a hot night, a pond has less oxygen to start with, and the fish and plants use oxygen faster. What would you do if you looked after the pond?",
      "context": "In this step, you say what the bubbles show and link it to a real pond."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Bubbles on the Glass: does cold or warm water hold more air?\": jug of water chilled in the fridge, 3 identical clear glasses, 3 bowls that are deep enough, ice cubes, thermometer is best, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2406,7 +2489,8 @@
      "think": "A leaf can close the stomata. What would be the cost of closing them on a very hot day?",
      "context": "In this step, you look for stomata in your print and draw them."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Stomata Prints: see the tiny doors in a leaf\": thin leaf with a smooth underside, clear nail polish and a small brush, clear sticky tape and a clean glass slide, magnifier: a clip-on phone microscope lens works best. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2516,7 +2600,8 @@
      "think": "Each leaf grew in a different amount of light. Could a plant sense the light and change the kind of leaf they make? What does that tell you?",
      "context": "In this step, you say what the two leaves show about how plants respond to light."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sun Leaf and Shade Leaf: same plant, two kinds of leaf\": plant with some leaves in bright light and some in shade, squared paper, magnifying glass, green crayons or colour pencils in 3 shades. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2630,7 +2715,8 @@
      "think": "The diya's carbon was in the air last year. A candle's carbon was in the air millions of years ago. Is the flame the same?",
      "context": "In this step, you work out where the carbon came from."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"From Air to Lamp Black: the carbon in a flame\": small clay diya with a cotton wick and a spoonful of sesame or coconut oil, matches or a lighter, steel spoon with a long handle, bowl of water and a damp cloth, white sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2735,7 +2821,8 @@
      "think": "Your breath out has about 100 times more carbon dioxide than the air. Where does it all go?",
      "context": "In this step, you compare your counts and think about what a plant does when it is warm."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Your Breath, Counted: respiration you can feel\": clock or phone with a seconds timer, notebook and a pencil, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2846,7 +2933,8 @@
      "think": "The farmer cannot see these numbers without a meter. What signs could the fish give?",
      "context": "In this step, you mark the level where fish are stressed and find the dangerous times."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pond's Day on Paper: draw a line graph of oxygen\": squared paper, practice data in the steps below. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -3006,7 +3094,8 @@
      "think": "The jar had plants and soil bacteria and fungi. What do you think each does in the air cycle?",
      "context": "In this step, you look back at four weeks and explain how the jar kept itself going."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sealed Jar Garden: a garden that recycles its own air\": large clear glass jar with a lid, handful of small pebbles or gravel, potting soil, 2 small plants or cuttings that like humid air, spoon, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -3112,7 +3201,8 @@
      "think": "In a real greenhouse, a grower measures and finds out which factor limits the plants. How would you find this in a pot plant at home?",
      "context": "In this step, you choose your best plan and explain it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Greenhouse Budget: spend 100 coins to grow the most tomatoes\": sheet of paper and a pencil, three small cards labelled Light, dried beans or coins as a pretend budget, copy of the price list. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

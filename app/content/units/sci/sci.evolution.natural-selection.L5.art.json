@@ -3,6 +3,14 @@
   "src": "media/img/sci.evolution.natural-selection.L5/expl.0.webp",
   "drawn": true
  },
+ "expl.1": {
+  "src": "media/img/sci.evolution.natural-selection.L5/expl.1.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.evolution.natural-selection.L5/expl.2.webp",
+  "drawn": true
+ },
  "expl.3": {
   "src": "media/img/sci.evolution.natural-selection.L5/expl.3.webp",
   "drawn": true
@@ -11,17 +19,61 @@
   "src": "media/img/sci.evolution.natural-selection.L5/expl.4.webp",
   "drawn": true
  },
+ "expl.5": {
+  "src": "media/img/sci.evolution.natural-selection.L5/expl.5.webp",
+  "drawn": true
+ },
  "expl.6": {
   "src": "media/img/sci.evolution.natural-selection.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.evolution.natural-selection.L5/expl.7.webp",
   "drawn": true
  },
  "expl.8": {
   "src": "media/img/sci.evolution.natural-selection.L5/expl.8.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.evolution.natural-selection.L5/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.evolution.natural-selection.L5/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.evolution.natural-selection.L5/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.evolution.natural-selection.L5/setup.a1.0.webp",
@@ -171,6 +223,18 @@
   "src": "media/img/sci.evolution.natural-selection.L5/spot.4.webp",
   "credit": "MargaretDonald, CC BY 2.0, via Flickr"
  },
+ "story.0": {
+  "src": "media/img/sci.evolution.natural-selection.L5/story.0.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.evolution.natural-selection.L5/story.2.webp",
+  "drawn": true
+ },
+ "story.7": {
+  "src": "media/img/sci.evolution.natural-selection.L5/story.7.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.evolution.natural-selection.L5/summary.webp",
   "drawn": true
@@ -178,6 +242,10 @@
  "term.0": {
   "src": "media/img/sci.evolution.natural-selection.L5/term.0.webp",
   "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.evolution.natural-selection.L5/term.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.10": {
   "src": "media/img/sci.evolution.natural-selection.L5/term.10.webp",
@@ -203,9 +271,21 @@
   "src": "media/img/sci.evolution.natural-selection.L5/term.15.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.evolution.natural-selection.L5/term.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.17": {
   "src": "media/img/sci.evolution.natural-selection.L5/term.17.webp",
   "credit": "Shah Jahan Hunting Blackbuck with Trained Cheetahs (detail), CC0, via The Metropolitan Museum of Art"
+ },
+ "term.2": {
+  "src": "media/img/sci.evolution.natural-selection.L5/term.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.3": {
+  "src": "media/img/sci.evolution.natural-selection.L5/term.3.webp",
+  "drawn": true
  },
  "term.4": {
   "src": "media/img/sci.evolution.natural-selection.L5/term.4.webp",
@@ -215,9 +295,17 @@
   "src": "media/img/sci.evolution.natural-selection.L5/term.5.webp",
   "drawn": true
  },
+ "term.6": {
+  "src": "media/img/sci.evolution.natural-selection.L5/term.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "term.7": {
   "src": "media/img/sci.evolution.natural-selection.L5/term.7.webp",
   "credit": "Greg Schechter, CC BY 2.0, via Flickr"
+ },
+ "term.8": {
+  "src": "media/img/sci.evolution.natural-selection.L5/term.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "term.9": {
   "src": "media/img/sci.evolution.natural-selection.L5/term.9.webp",

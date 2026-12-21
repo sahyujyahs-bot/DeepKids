@@ -35,7 +35,8 @@
    "one_view": "Evaporation is measured and agreed, so one view is given here.",
    "art": "A puddle seen close up, with small dots leaving its surface into the air, and clothes on a line in sun and wind.",
    "context": "This card says how water leaves a wet surface, and corrects the idea that water must boil to go into the air.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Water vapour is a gas you cannot see, and the white 'steam' you see is tiny drops",
@@ -48,9 +49,10 @@
     "A cloud is white for the same reason as the puff from a cooker: it is made of drops, and drops scatter light."
    ],
    "one_view": "The difference between invisible vapour and visible drops is measured and agreed.",
-   "art": "A pressure cooker spout with a clear gap, then a white puff, labelled 'vapour: invisible' and 'tiny drops: visible'.",
+   "art": "A pressure cooker spout with a clear gap, then a white puff, labelled VAPOUR: INVISIBLE in the gap and TINY DROPS: VISIBLE on the puff. Side view on a stove.",
    "context": "This card separates invisible water vapour from the visible drops that people often call steam.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Only the water rises, and the salt and mud stay behind",
@@ -65,7 +67,8 @@
    "one_view": "That evaporation leaves salt behind is measured and agreed.",
    "art": "A salt pan with white heaps of salt beside it, the Sun above, and plain blue dots rising while white salt squares stay on the ground.",
    "context": "This card explains why rain is fresh though the sea is salty, and links to the salt pans of India's coast.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Most of the lifting is done by the Sun over the sea",
@@ -80,7 +83,8 @@
    "one_view": "The share of evaporation from the oceans is an estimate from measurements, and scientists broadly agree on it.",
    "art": "A globe showing India and the seas around it, with many arrows rising from the sea and a few from the land.",
    "context": "This card shows that the sea is the main source of the vapour that later falls as rain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Plants lift water from the soil into the air",
@@ -102,8 +106,9 @@
      "explanation": "They checked the same data and found that the share could be much lower, from 35 to 80 parts in every 100. Everyone agrees that plants lift a great deal. The exact share is still being measured."
     }
    ],
-   "art": "A tree with blue arrows going from roots up the trunk and out of the leaves, and an inset of a leaf's tiny openings.",
-   "context": "This card adds plants to the story of rising water, and shows that scientists disagree about how large their share is."
+   "art": "A tree with blue arrows going from roots up the trunk and out of the leaves into the air. An inset circle shows a leaf's tiny openings with arrows passing through. Short labels: ROOTS, LEAF, STOMATA.",
+   "context": "This card adds plants to the story of rising water, and shows that scientists disagree about how large their share is.",
+   "tier": "opt"
   },
   {
    "concept": "Rising air cools because it spreads out",
@@ -116,9 +121,10 @@
     "Monsoon winds that meet the Western Ghats are forced to rise, and they cool as they go up."
    ],
    "one_view": "Why rising air cools is measured and agreed.",
-   "art": "A balloon of air drawn small near the ground and larger and bluer high up, beside a mountain with a thermometer at the bottom and the top.",
+   "art": "A balloon of air drawn small near the ground and larger and bluer high up, beside a mountain with a thermometer at the bottom and another at the top. Short labels: WARMER, COLDER.",
    "context": "This card explains the cooling that turns vapour into cloud, and corrects the idea that high places are cold for no reason.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Cooled vapour turns back into liquid: condensation",
@@ -131,7 +137,7 @@
     "Look at a field of puffy clouds: their bottoms usually sit at one level, like cotton on a glass shelf."
    ],
    "one_view": "",
-   "art": "A cold steel tumbler beaded with drops, and above it a row of puffy clouds with flat bottoms at one level.",
+   "art": "A cold steel tumbler beaded with water drops on a table, and above it a row of puffy white clouds with flat bottoms all at one level. Short labels: DROPS, FLAT BOTTOMS.",
    "context": "This card names the change from vapour back to liquid, which is the step that makes a cloud.",
    "perspectives": [
     {
@@ -142,7 +148,8 @@
      "who": "Villagers who use fog nets in parts of Chile and Morocco",
      "explanation": "Fine mesh nets are hung on hills where fog blows in. Fog drops gather on the mesh, run into a gutter and fill a tank. People use the same change that makes dew, on purpose, to get water in dry places."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Each cloud drop forms on a speck: dust, salt, smoke, pollen or a bacterium",
@@ -164,8 +171,9 @@
      "explanation": "He proposed that some bacteria who live on leaves get lifted into clouds. There they help ice to form, and they come down with the rain onto new plants. In 2008 Brent Christner found such bacteria in snow and rain around the world. How much rain they help to make is not yet known."
     }
    ],
-   "art": "A greatly enlarged speck of dust with water gathering round it into a drop, and smaller pictures of sea spray, smoke and a leaf with bacteria.",
-   "context": "This card adds the third thing a cloud needs, after water and cooling: tiny specks for the drops to form on."
+   "art": "A greatly enlarged speck of dust with water gathering round it into a drop, and smaller pictures around it of sea spray, smoke and a leaf with bacteria. Short labels: DUST, SALT, SMOKE.",
+   "context": "This card adds the third thing a cloud needs, after water and cooling: tiny specks for the drops to form on.",
+   "tier": "rec"
   },
   {
    "concept": "A cloud is a crowd of tiny drops or ice crystals, and fog is a cloud on the ground",
@@ -178,9 +186,10 @@
     "A cloud looks dark from below when it is thick, because little sunlight gets through to your side."
    ],
    "one_view": "What clouds are made of is measured and agreed.",
-   "art": "A walker on a misty hill road in Munnar, with an inset circle showing tiny drops floating with air between them.",
+   "art": "PERSON: A walker on a misty hill road in Munnar, seen small and from behind, with an inset circle showing tiny drops floating with air between them. Simple scene with tea bushes.",
    "context": "This card says what a cloud is, and corrects two common pictures: a cloud of vapour and a cloud as a bag.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A cloud is heavy, and it stays up because its drops fall very slowly while air rises",
@@ -202,8 +211,9 @@
      "explanation": "A cloud is a place where vapour is turning into drops for a while. The drops in a cloud now are mostly not the drops that were in it half an hour ago. A cloud is closer to a queue at a shop than to a stone: the queue stays while the people change."
     }
    ],
-   "art": "A small white cloud with a row of 100 tiny elephants beside it for scale, small down arrows on the drops and larger up arrows of air beneath.",
-   "context": "This card answers how something so heavy can float, and shows that a cloud is a changing process."
+   "art": "A small white cloud with a row of 100 tiny elephants beside it for scale, small down arrows on the drops and larger up arrows of air beneath. Short label: ABOUT 500 TONNES.",
+   "context": "This card answers how something so heavy can float, and shows that a cloud is a changing process.",
+   "tier": "rec"
   },
   {
    "concept": "Clouds are named by shape and height: heaps, sheets and wisps",
@@ -229,8 +239,9 @@
      "explanation": "This Indian book describes clouds by their colour, shape, direction and season, and uses them to judge the rain to come. It sorts clouds by what they mean for farmers, where Howard sorted them by shape."
     }
    ],
-   "art": "A sky chart with a ground line and a height scale: flat stratus low down, heaped cumulus, a tall cumulonimbus tower with an anvil top, and cirrus wisps highest.",
-   "context": "This card names the main kinds of clouds, says which bring rain, and shows that the naming was a human choice."
+   "art": "A sky chart with a ground line and a height scale: flat stratus low down, heaped cumulus, a tall cumulonimbus tower with an anvil top, and thin cirrus wisps highest. Short labels: CUMULUS, STRATUS, CIRRUS.",
+   "context": "This card names the main kinds of clouds, says which bring rain, and shows that the naming was a human choice.",
+   "tier": "rec"
   },
   {
    "concept": "In tall clouds, most rain begins as ice, even over hot land",
@@ -253,7 +264,11 @@
     }
    ],
    "art": "A tall cloud cut open: ice crystals and small drops at the top, growing crystals falling, and a melting line below which they become raindrops.",
-   "context": "This card gives the second way rain begins, through ice, and shows how scientists corrected an idea that went too far."
+   "context": "This card gives the second way rain begins, through ice, and shows how scientists corrected an idea that went too far.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A raindrop is shaped like a bun, and some rain dries up before it lands",
@@ -268,7 +283,8 @@
    "one_view": "The shape and fall of raindrops have been photographed and measured.",
    "art": "Three raindrops side by side: a small ball, a medium bun shape, and a large drop breaking apart, next to a crossed-out teardrop.",
    "context": "This card corrects the teardrop picture of rain, and shows that rain keeps evaporating as it falls.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Falling rain gathers dust, smoke and smell on the way down",
@@ -290,8 +306,9 @@
      "explanation": "They collect rain to find out what is in the air. The chemistry of a rain sample tells them about smoke, sea salt and desert dust from hundreds of kilometres upwind."
     }
    ],
-   "art": "A raindrop falling past specks of dust and smoke and collecting them, and drops hitting dry soil with tiny bubbles rising.",
-   "context": "This card completes the journey down: rain leaves the cloud clean and gathers things as it falls."
+   "art": "A raindrop falling past specks of dust and smoke and collecting them, and below it a few drops hitting dry soil with tiny bubbles rising. Short labels: DUST, SMOKE.",
+   "context": "This card completes the journey down: rain leaves the cloud clean and gathers things as it falls.",
+   "tier": "opt"
   },
   {
    "concept": "Rain is measured as a depth, and one millimetre means one litre on every square metre",
@@ -318,7 +335,8 @@
     }
    ],
    "art": "A wide bucket and a narrow straight tumbler in the rain, both showing the same water depth against a ruler, and a square metre tile holding a one-litre bottle of water.",
-   "context": "This card says what a rainfall number means, and turns millimetres into litres a family can picture."
+   "context": "This card says what a rainfall number means, and turns millimetres into litres a family can picture.",
+   "tier": "rec"
   },
   {
    "concept": "Rain falls very unevenly across India, and mountains are one reason",
@@ -331,9 +349,10 @@
     "The hills of Meghalaya stand in the path of wet winds from the Bay of Bengal, which is why Mawsynram and Cherrapunji are so wet."
    ],
    "one_view": "Rainfall at these places is measured every year, and the effect of mountains is agreed.",
-   "art": "A side view of the Western Ghats with wet wind rising from the Arabian Sea, heavy rain on the sea side, and a dry plateau behind.",
+   "art": "A side view of the Western Ghats with wet wind rising from the Arabian Sea, heavy rain on the sea side, and a dry plateau behind. Short labels: ARABIAN SEA, RAIN, RAIN SHADOW.",
    "context": "This card shows how unevenly rain falls in India, and uses rising air to explain wet and dry sides of a mountain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The monsoon is a yearly change of winds that brings most of India's rain in four months",
@@ -348,7 +367,8 @@
    "one_view": "The dates and amounts of the monsoon are measured each year by the India Meteorological Department.",
    "art": "Two small maps of India: one for January with arrows blowing from land to sea, one for July with arrows from the sea, split into an Arabian Sea arm and a Bay of Bengal arm.",
    "context": "This card says what the monsoon is, when it comes, and why Tamil Nadu's main rains come later than the rest of India's.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why does the monsoon come? Scientists give more than one picture",
@@ -373,7 +393,11 @@
     }
    ],
    "art": "Three small panels: land and sea with a breeze arrow, a globe with a rain band shifted north over India, and the Himalaya drawn as a wall between cold dry air and moist air.",
-   "context": "This card gives the honest state of the science: the monsoon's rain is understood, and its cause is still argued over."
+   "context": "This card gives the honest state of the science: the monsoon's rain is understood, and its cause is still argued over.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Farmers, families and other beings wait for the rain and read its signs",
@@ -400,7 +424,11 @@
     }
    ],
    "art": "A farmer looking at a dark sky over a dry ploughed field, a pied cuckoo on a branch, and a purple frog coming out of wet soil.",
-   "context": "This card shows why the monsoon matters so much to people and to other beings, and how its coming is read."
+   "context": "This card shows why the monsoon matters so much to people and to other beings, and how its coming is read.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "The monsoon differs from year to year, and it is changing",
@@ -421,8 +449,9 @@
      "explanation": "Measured rain over parts of India fell slightly in the second half of the 20th century. Smoke and haze, changes in land use and a fast-heating Indian Ocean may all weaken the winds. The models and the records do not yet agree."
     }
    ],
-   "art": "A see-saw with the Pacific Ocean on one end and the Indian Ocean on the other, and beside it a bar chart of uneven monsoon rain over many years.",
-   "context": "This card explains why the monsoon cannot be forecast with certainty, and what is and is not known about how it is changing."
+   "art": "A see-saw with the Pacific Ocean on one end and the Indian Ocean on the other, and beside it a bar chart of uneven monsoon rain over many years. Short labels: PACIFIC, INDIAN OCEAN.",
+   "context": "This card explains why the monsoon cannot be forecast with certainty, and what is and is not known about how it is changing.",
+   "tier": "opt"
   },
   {
    "concept": "People catch rain where it falls: tanks, stepwells and rooftops",
@@ -444,8 +473,9 @@
      "explanation": "Thousands of small structures hold rain where it falls and let it soak in. Wells fill, and some dry streams have begun to flow again. Small structures cannot supply a big city."
     }
    ],
-   "art": "A chain of three eri tanks down a gentle slope with paddy fields below, and a house roof with a pipe leading rain into a pit in the ground.",
-   "context": "This card shows the engineering that rain has called for in India, old and new, and the trade-offs between large and small works."
+   "art": "A chain of three eri tanks down a gentle slope with paddy fields below, and beside it a house roof with a pipe leading rain into a pit in the ground. Short labels: ERI, ROOF PIT.",
+   "context": "This card shows the engineering that rain has called for in India, old and new, and the trade-offs between large and small works.",
+   "tier": "opt"
   },
   {
    "concept": "The water cycle is many paths with very different waiting times, and people are part of it",
@@ -468,7 +498,8 @@
     }
    ],
    "art": "A water cycle picture with many arrows of different thickness, each labelled with a waiting time (9 days, weeks, 3,000 years), and including a tree, a cow, a child, a borewell and a dam.",
-   "context": "This card replaces the neat circle with the honest picture: many paths, very different waiting times, and people inside the cycle."
+   "context": "This card replaces the neat circle with the honest picture: many paths, very different waiting times, and people inside the cycle.",
+   "tier": "req"
   },
   {
    "concept": "Where did Earth's water come from? Nobody is sure",
@@ -488,8 +519,9 @@
      "explanation": "They measured a kind of meteorite made of the same material as the Earth. It held far more hydrogen, one of the two ingredients of water, than anyone had expected. This was enough to supply the oceans several times over. So the Earth may have had its water from the beginning."
     }
    ],
-   "art": "The young Earth glowing, with icy rocks falling towards it on one side and a cut-away showing water locked in its own rock on the other.",
-   "context": "This card takes the water cycle back to its beginning, where the science has ideas and no settled answer."
+   "art": "The young Earth glowing, with icy rocks falling towards it on one side and a cut-away showing water locked in its own rock on the other. Short labels: ICY ROCKS, WATER IN ROCK.",
+   "context": "This card takes the water cycle back to its beginning, where the science has ideas and no settled answer.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -630,7 +662,7 @@
    "A girl and a woman dragging palm-leaf mats over white heaps of salt beside square shining pans.",
    "An old woman sitting on the earth bank of a village tank, telling a story, with a faint elephant shape in the cloud behind her.",
    "A girl under a tin roof with her tongue out, catching a raindrop.",
-   "Thin brown streams running downhill across a wet field into a tank, with mist rising off a road."
+   "Thin brown streams running downhill across a wet field into a tank, with mist rising off a hot road beside the field. A tin roof and young seedlings are near the edge, rain still falling."
   ]
  },
  "how_we_found_out": {
@@ -810,7 +842,7 @@
    "term": "Water vapour",
    "meaning": "Water as an invisible gas that is mixed in the air.",
    "example": "The air in a bedroom holds water vapour that you cannot see.",
-   "art": "An empty-looking room with a few small dotted arrows marked vapour."
+   "art": "A cutaway of an ordinary room with nothing visible in the air, just a few small dotted arrows floating around labelled VAPOUR. The room has a window, a bed and a fan. Short label: INVISIBLE."
   },
   {
    "term": "Gas",
@@ -822,13 +854,13 @@
    "term": "Steam",
    "meaning": "Very hot water vapour. The white puff you see above a boiling pot is tiny drops, and the true steam is the clear gap next to the spout.",
    "example": "Look at a pressure cooker spout. There is a clear gap before the white puff begins.",
-   "art": "A pressure cooker spout with a clear gap and a white puff beyond it."
+   "art": "A pressure cooker spout with a clear gap right next to it labelled STEAM, then a white puff beyond the gap made of tiny drops. Side view with the cooker on a stove."
   },
   {
    "term": "Mist",
    "meaning": "A thin cloud of tiny drops of water in the air near the ground.",
    "example": "Mist forms on the hills of Munnar on a cool morning.",
-   "art": "A hill road in thin mist with a bus appearing out of it."
+   "art": "A hill road in Munnar in thin mist with a bus appearing out of it, headlights faintly lit, tea bushes on the slope beside the road. Short label: MIST."
   },
   {
    "term": "Salt pan",
@@ -882,13 +914,13 @@
    "term": "Bacteria",
    "meaning": "Living things so small that you cannot see one. Most are harmless or helpful. Some are lifted high into the air by wind.",
    "example": "Some bacteria live on leaves and are lifted up into the sky.",
-   "art": "A leaf with tiny dots on it and wind lifting some of the dots."
+   "art": "A green leaf with tiny dots on it (bacteria) and wind arrows lifting some of the dots upward into the sky. Short labels: BACTERIA, WIND."
   },
   {
    "term": "Pollen",
    "meaning": "Tiny yellow dust made by flowers. It can drift far on the wind.",
    "example": "Pollen from a mango tree dusts the leaves in spring.",
-   "art": "A flower with yellow dust on its petals and some floating in the air."
+   "art": "A mango flower with yellow dust on its petals and some of the yellow dust floating away in the air as small dots. Short label: POLLEN."
   },
   {
    "term": "Cloud",
@@ -900,7 +932,7 @@
    "term": "Fog",
    "meaning": "A cloud that touches the ground.",
    "example": "On a winter morning, fog hides the road ahead.",
-   "art": "A road with fog and a bus's two lights in the distance."
+   "art": "A winter road in fog with the white fog touching the ground, and a bus's two headlights visible as soft dim lights in the distance. Short label: FOG."
   },
   {
    "term": "Ice crystal",
@@ -966,7 +998,7 @@
    "term": "Acid rain",
    "meaning": "Rain that has picked up gases from smoky air and is slightly sour.",
    "example": "Smoky air from factories can make the rain a little acidic.",
-   "art": "A smoky chimney and a cloud with rain below."
+   "art": "A smoking factory chimney on one side and a cloud above a village with rain falling below it on the other, small arrows showing smoke going into the cloud. Short label: ACID RAIN."
   },
   {
    "term": "Petrichor",
@@ -1044,7 +1076,7 @@
    "term": "Eri",
    "meaning": "A tank made by a curved earth bank across a gentle slope, which holds rain for the dry months. Tamil Nadu has very many.",
    "example": "A village eri fills during the north-east monsoon and waters nearby fields.",
-   "art": "A curved earth bank with a pool of water behind it."
+   "art": "A curved earth bank across a gentle slope with a pool of water behind it and paddy fields below. Side view. Short label: ERI."
   },
   {
    "term": "Stepwell",
@@ -1068,25 +1100,25 @@
    "term": "Dam",
    "meaning": "A strong wall built across a river to hold water back.",
    "example": "A dam holds water from the monsoon so that it can be used all year.",
-   "art": "A concrete wall across a river with a lake behind it."
+   "art": "A strong concrete wall across a river with a calm lake behind it and a thin stream below. Side view, hills behind. Short label: DAM."
   },
   {
    "term": "Water cycle",
    "meaning": "The movement of Earth's water between sea, air, land, ice, the ground and living beings, in many paths.",
    "example": "Rain that soaks into the ground, flows to a river and reaches the sea is one path of the water cycle.",
-   "art": "A diagram with many arrows between sea, cloud, river and ground."
+   "art": "A diagram with many arrows going between sea, cloud, river, ground, ice, a plant and an animal in many paths, not in a single loop. Short label: WATER CYCLE."
   },
   {
    "term": "Meteorite",
    "meaning": "A rock from space that has landed on the Earth.",
    "example": "Some meteorites hold small amounts of water, which helps scientists study where Earth's water came from.",
-   "art": "A dark rock on the ground with a crater."
+   "art": "A dark rock sitting in a small crater on dry ground with a thin fading trail of fire above it in the sky. Short label: METEORITE."
   },
   {
    "term": "Cloud seeding",
    "meaning": "Putting tiny specks into a cloud, from a plane or from the ground, to try to help rain form.",
    "example": "In some places, planes spray specks into clouds in the hope of more rain, and scientists are still checking how well it works.",
-   "art": "A small plane flying above a cloud with a trail of tiny specks."
+   "art": "A small plane flying above a cloud, leaving a trail of tiny specks that fall into the cloud, with a few raindrops under it. Short label: CLOUD SEEDING."
   }
  ],
  "games": [
@@ -1426,7 +1458,8 @@
      "parent": "A crust should be left on the open plate, though in damp weather it can take a day or two longer. If it is still wet, wait another day. If a result differs from the one expected, write it down honestly and ask why.",
      "think": "The sea is salty and the rain is not. How could you explain this to a friend, using what you saw?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two steel bowls of the same size, two steel plates, a clear tumbler of warm water, a small bowl of salt and a pinch of turmeric, a spoon, ice cubes, a clean plate, a paper towel and a phone timer."
   }
  ],
  "activities": [
@@ -1539,7 +1572,8 @@
       "why": "A flat cloth has more of its surface touching the air, so more water can leave at once. If you chose another answer, look at your ratings again."
      }
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: three small cotton cloths, a bowl of tap water, a sunny window sill, a shaded shelf and a pencil with paper."
   },
   {
    "id": "a2",
@@ -1667,7 +1701,8 @@
      "parent": "10,000 times 0.1 is 1,000 cubic centimetres, which is 1 litre. So 1 millimetre of rain is 1 litre on every square metre.",
      "think": "A roof is 20 square metres. How many litres does a shower of 5 millimetres bring?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a flat tray with straight sides, a ruler with millimetres, a cup with millilitre marks, a calculator, a pencil and a sheet of paper."
   },
   {
    "id": "a3",
@@ -1742,7 +1777,8 @@
      "parent": "A cloud is made of tiny drops of water or tiny ice crystals. The drops are so small that rising air holds them up.",
      "think": "Farmers once read the sky and the birds. What can you read in the sky today?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a window frame with sky seen through it, showing a few clouds, and a sheet of paper and a box of crayons on the window sill. No people."
   },
   {
    "id": "a4",
@@ -1834,7 +1870,8 @@
      "parent": "The Western Ghats make the winds rise on the coast side, and the plain behind is drier. This is the rain shadow idea.",
      "think": "How does a place with very little rain, such as Jaisalmer, get its water?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Rain in India: five bars on one page\": graph paper or plain paper, ruler and a pencil, coloured pencils or crayons, atlas or a weather page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1979,7 +2016,8 @@
      "parent": "If the puddle is still there on day 3, that is fine. It shows evaporation can be slow in damp or cool weather. Write it down.",
      "think": "The air you breathe holds water vapour that you cannot see. How else could you find out that it is there?"
     }
-   ]
+   ],
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a potted tulsi plant, two clear plastic bags, two rubber bands, a steel tumbler with ice and cold water, a steel plate, a ruler, a tablespoon, a clock, a pencil and paper."
   }
  ],
  "challenges": [
@@ -2110,7 +2148,8 @@
     "Use two sloping roofs that meet in a V, with one tank under the join.",
     "Add a cover with a small hole and a mesh, to keep out leaves and insects."
    ],
-   "your_turn": "Design your own rain catcher for a small house, a school or a village. Draw it, test it three times and say which part helps most. A different design can be just as good."
+   "your_turn": "Design your own rain catcher for a small house, a school or a village. Draw it, test it three times and say which part helps most. A different design can be just as good.",
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a plastic bottle with a pinhole in its cap, a sheet of foil for a roof, tape, a few books, a plastic cup, a measuring cup with millilitre marks, a tray, a pencil and a paper."
   }
  ],
  "worksheets": [
@@ -2816,7 +2855,8 @@
    ],
    "a": 0,
    "why": "The air high up is far below freezing, even in India's summer, so the thin wisps are ice.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2852,7 +2892,8 @@
    ],
    "a": 0,
    "why": "Everyone agrees on the vapour and the rain. Scientists have more than one picture of what drives the winds.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2864,7 +2905,8 @@
    ],
    "a": 1,
    "why": "A rain-fed field depends on the rain alone, so a late or broken monsoon can decide the whole year.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 19
   },
   {
    "t": "mcq",

@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A chain of mothers and babies going back: a girl, her mother, a grandmother, then a monkey-like ancestor, then a fish, then a single round cell at the end.",
-   "context": "This card says why the first life is a puzzle."
+   "context": "This card says why the first life is a puzzle.",
+   "tier": "req"
   },
   {
    "concept": "The young Earth",
@@ -157,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "A young Earth seen from space: dark seas, smoking volcanoes on small islands, and a big Moon close in the sky.",
-   "context": "This card is about what the Earth was like before there was any life."
+   "context": "This card is about what the Earth was like before there was any life.",
+   "tier": "req"
   },
   {
    "concept": "The oldest life we know: stromatolites",
@@ -170,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A row of living stromatolite domes, like grey cushions, sticking out of clear shallow water at Shark Bay, with a cut-open one beside it showing its layers.",
-   "context": "This card is about the oldest life we have found signs of, and how they left those signs."
+   "context": "This card is about the oldest life we have found signs of, and how they left those signs.",
+   "tier": "req"
   },
   {
    "concept": "How the first oxygen rusted the sea",
@@ -183,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A cut piece of rock with red and grey stripes, and above it a sea where green microbes give out bubbles that turn the water rusty.",
-   "context": "This card explains what the first oxygen did, and what the nail test tells us about it."
+   "context": "This card explains what the first oxygen did, and what the nail test tells us about it.",
+   "tier": "rec"
   },
   {
    "concept": "The building blocks of life can form without life",
@@ -196,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A glass flask of brownish water with two metal points making a spark, and the words 'amino acids' written beside it.",
-   "context": "This card is about the experiments that showed life's chemicals can be made without life."
+   "context": "This card is about the experiments that showed life's chemicals can be made without life.",
+   "tier": "rec"
   },
   {
    "concept": "RNA: a chain of four letters",
@@ -209,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "Two strips of paper side by side, one with A U G C and the other with U A C G, with lines joining the pairs.",
-   "context": "This card is about what RNA is and how its letters pair up to make copies."
+   "context": "This card is about what RNA is and how its letters pair up to make copies.",
+   "tier": "req"
   },
   {
    "concept": "RNA that does jobs",
@@ -222,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A ribosome drawn as two lumpy halves, with an RNA strand threading through and a chain of beads coming out of the top.",
-   "context": "This card is about RNA that does jobs, which is a big clue in the RNA idea."
+   "context": "This card is about RNA that does jobs, which is a big clue in the RNA idea.",
+   "tier": "opt"
   },
   {
    "concept": "The RNA idea",
@@ -244,7 +251,8 @@
     }
    ],
    "art": "A chicken and an egg with a question mark between them, and next to them a strand of RNA holding both a message scroll and a tiny tool.",
-   "context": "RNA is a chain of four kinds of letters that can carry instructions, like DNA. Some RNA can also do jobs, like proteins. The RNA idea says the first life was RNA that could help copy itself. This card asks whether that is right. It is still being tested."
+   "context": "RNA is a chain of four kinds of letters that can carry instructions, like DNA. Some RNA can also do jobs, like proteins. The RNA idea says the first life was RNA that could help copy itself. This card asks whether that is right. It is still being tested.",
+   "tier": "rec"
   },
   {
    "concept": "Cell skins that form by themselves",
@@ -257,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "Tiny round bubbles in water, each with a skin of little pins lined up with their heads out, and one bubble holding a short RNA strand.",
-   "context": "This card is about how the first cells might have got their skins."
+   "context": "This card is about how the first cells might have got their skins.",
+   "tier": "opt"
   },
   {
    "concept": "Copying with small mistakes makes new kinds",
@@ -270,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A row of RNA strands, each copied from the one before, with one letter changing colour along the way.",
-   "context": "This card is about how copying with small mistakes can make new kinds of life."
+   "context": "This card is about how copying with small mistakes can make new kinds of life.",
+   "tier": "rec"
   },
   {
    "concept": "Where did life begin?",
@@ -297,7 +307,8 @@
     }
    ],
    "art": "Three pictures side by side: a smoking chimney on a dark sea floor, a steaming pool on a volcanic island, and a meteorite falling through the sky.",
-   "context": "This card gives the main ideas about where life began. Scientists still argue about them."
+   "context": "This card gives the main ideas about where life began. Scientists still argue about them.",
+   "tier": "rec"
   },
   {
    "concept": "All life shares one family",
@@ -310,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A huge family tree with bacteria, mushrooms, plants, birds, fish and people on the branches, all growing from one small trunk with a round cell at the root.",
-   "context": "This card is about why scientists say all life is one family."
+   "context": "This card is about why scientists say all life is one family.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -455,7 +467,7 @@
    "A woman geologist and two children walking up a bare grey hill past groundnut fields in the early morning.",
    "A close-up of grey rock with hundreds of thin wavy lines curving up into small domes, a child's finger tracing one line.",
    "A big rock with red and dark grey stripes on a dining table, two children leaning over it under a lamp.",
-   "A paper strip with the letters A U G C, and under it U A C G, with lines joining each pair.",
+   "A paper strip with the letters A U G C, and under it the strip U A C G, with lines joining each pair. Pencil beside it. Notebook style, plain background.",
    "A boy holding his breath with puffed cheeks while his sister laughs and points at the striped rock."
   ]
  },
@@ -599,7 +611,11 @@
       },
       {
        "f": "The first oceans",
-       "b": "The first oceans: about 4.4 billion years ago"
+       "b": "The first oceans: about 4.4 billion years ago",
+       "img": {
+        "src": "media/cards/story-of-life-L3-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The oldest stromatolites",
@@ -906,7 +922,8 @@
      "caption": "3. After three days, compare the nails."
     }
    ],
-   "problem": "The young sea held iron and almost no oxygen. Then tiny microbes began to make oxygen, and the iron in the sea rusted. You will test what oxygen does to an iron nail. One nail gets plenty of oxygen. One nail gets very little."
+   "problem": "The young sea held iron and almost no oxygen. Then tiny microbes began to make oxygen, and the iron in the sea rusted. You will test what oxygen does to an iron nail. One nail gets plenty of oxygen. One nail gets very little.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Rusting Nails: what did the first oxygen do to the sea?\": plain grey iron nails, small clear glass jars or glasses, tap water, cooking oil, salt, small steel vessel and a stove, paper labels and a pen: A. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1050,7 +1067,8 @@
      "caption": "3. Look for white threads where the layers meet."
     }
    ],
-   "problem": "DNA is a long chain molecule inside every cell. It holds the instructions for that living thing. RNA is its close cousin. You will break open the cells of a banana and pull out the DNA, so you can see it as white threads."
+   "problem": "DNA is a long chain molecule inside every cell. It holds the instructions for that living thing. RNA is its close cousin. You will break open the cells of a banana and pull out the DNA, so you can see it as white threads.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Banana Threads: can we see the instruction molecule?\": half a ripe banana, 2 tablespoons of green peas, salt, dishwashing liquid, warm water, surgical spirit or rubbing alcohol from a medical shop, 3 clear glasses or small glass jars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1113,7 +1131,8 @@
      "art": "The same strip with dotted lines going far left and a big question mark at the end.",
      "caption": "2. Add more people to the left. Use dots for the very long ago. End with a big question mark."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chain of Mothers: who came before?\": long strip of paper, pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1195,7 +1214,8 @@
      "caption": "3. People are just the last tiny dot."
     }
    ],
-   "problem": "The Earth is 4.5 billion years old. That is too long to picture. You will lay out a string where each metre is one billion years. Then you will see where life, oxygen, animals and people come in."
+   "problem": "The Earth is 4.5 billion years old. That is too long to picture. You will lay out a string where each metre is one billion years. Then you will see where life, oxygen, animals and people come in.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The Time String: 4.5 billion years along a corridor\": string, measuring tape or a 30 cm ruler, 8 paper labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1273,7 +1293,8 @@
      "caption": "2. Build the partner with cards, then write the partner's partner."
     }
    ],
-   "problem": "RNA is a chain of four kinds of letters: A, U, C and G. A pairs with U, and C pairs with G. You will use paper letters to see how a chain can make a partner chain, and then make a copy of itself."
+   "problem": "RNA is a chain of four kinds of letters: A, U, C and G. A pairs with U, and C pairs with G. You will use paper letters to see how a chain can make a partner chain, and then make a copy of itself.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Copy the Chain: how RNA letters make a copy\": 24 small squares of paper or card, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1346,7 +1367,8 @@
      "caption": "2. Copy fast, line by line. Circle the changes."
     }
    ],
-   "problem": "No copy is perfect. You will copy a chain of letters again and again, each time from your last copy. Then you will see what happens to the mistakes."
+   "problem": "No copy is perfect. You will copy a chain of letters again and again, each time from your last copy. Then you will see what happens to the mistakes.",
+   "art": "A tidy flat-lay on a plain table of everything for \"Copy Mistakes: how one chain becomes many\": paper and pencil, phone or clock with a timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -1409,7 +1431,8 @@
      "art": "A child holding a magnifying glass over the green film on the side of a clay pot.",
      "caption": "2. Look closely with a lens or phone camera."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Find a Living Film (in the monsoon, or by a damp corner)\": damp wall, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -1479,7 +1502,8 @@
      "art": "A girl standing and arguing, with a parent listening and holding up a finger to answer.",
      "caption": "2. Argue for an idea, then against it."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Where Did Life Begin? A debate with evidence\": 3 sheets of paper, pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1572,7 +1596,8 @@
      "art": "A child reading her book aloud to her family on a sofa.",
      "caption": "3. Read it aloud to your family."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Story of Life, Told by RNA: make a picture book\": 4 sheets of paper folded in half and stapled, pencils, picture book about the story of life. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1651,7 +1676,8 @@
      "art": "Small bowls of oil, wax, nail polish and petroleum jelly on a table, with a nail in tongs.",
      "caption": "2. Try different coatings."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Nail Grey\": 2 plain iron nails, 2 glasses of tap water, coatings. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -1722,7 +1748,8 @@
      "art": "A girl copying while a grown-up checks each line with a ruler.",
      "caption": "2. Add a checker. Count again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Copying Machine\": paper and pencil, timer, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A fort with three rings: an outer wall labelled skin and tears, inner guards labelled white blood cells, and a library at the centre labelled memory.",
-   "context": "This card explains the main idea of the whole unit: what the immune system is."
+   "context": "This card explains the main idea of the whole unit: what the immune system is.",
+   "tier": "req"
   },
   {
    "concept": "Skin: the outer wall",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A side view of skin like stacked roof tiles, with the top tiles flaking off and carrying germs away, and new tiles forming below.",
-   "context": "This card explains how your skin keeps germs out. It is the body's first wall."
+   "context": "This card explains how your skin keeps germs out. It is the body's first wall.",
+   "tier": "req"
   },
   {
    "concept": "Wet walls: tears, mucus, spit and stomach acid",
@@ -190,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A face with three labels: tears washing the eye, a sticky nose with tiny hairs, and spit in the mouth, with an arrow down to a bubbling stomach.",
-   "context": "This card explains the wet walls at your eyes, nose and mouth, which trap and kill germs."
+   "context": "This card explains the wet walls at your eyes, nose and mouth, which trap and kill germs.",
+   "tier": "rec"
   },
   {
    "concept": "White blood cells: the defenders inside",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A blood vessel drawn like a road, with red cells like discs and one round white cell squeezing out through a gap in the wall towards a germ.",
-   "context": "This card explains white blood cells: the tiny cells in your blood that hunt and eat germs."
+   "context": "This card explains white blood cells: the tiny cells in your blood that hunt and eat germs.",
+   "tier": "req"
   },
   {
    "concept": "Red, warm, swollen and sore: inflammation",
@@ -218,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "Four little pictures of a finger with a splinter: red, warm (wavy lines), swollen, and a small 'ouch' face.",
-   "context": "This card explains why a cut goes red, warm and puffy. It is a sign that your body is fighting there."
+   "context": "This card explains why a cut goes red, warm and puffy. It is a sign that your body is fighting there.",
+   "tier": "req"
   },
   {
    "concept": "Fever: the body turns up the heat",
@@ -232,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A brain with a dial like an iron's heat knob, turned from 37 to 38.5 degrees, and a shivering child pulling up a blanket.",
-   "context": "This card explains what a fever is and why it happens."
+   "context": "This card explains what a fever is and why it happens.",
+   "tier": "req"
   },
   {
    "concept": "When a fever needs a doctor",
@@ -246,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A simple card a parent could stick on the fridge: a thermometer, a water glass and a bed on one side, and a doctor's bag with the warning signs on the other.",
-   "context": "This card is for the family. It says what to do when someone has a fever, and when to call a doctor."
+   "context": "This card is for the family. It says what to do when someone has a fever, and when to call a doctor.",
+   "tier": "rec"
   },
   {
    "concept": "Should we bring a fever down?",
@@ -271,7 +278,8 @@
     }
    ],
    "art": "Two scales: on one side a child sleeping comfortably, on the other side a thermometer and germs, with a question mark between.",
-   "context": "This card is about a question doctors and scientists have argued over: is it good or bad to bring a fever down?"
+   "context": "This card is about a question doctors and scientists have argued over: is it good or bad to bring a fever down?",
+   "tier": "opt"
   },
   {
    "concept": "How does the body tell 'me' from 'not me'?",
@@ -297,7 +305,8 @@
     }
    ],
    "art": "A white blood cell at a crossroads: one road leads to the body's own cells with a green tick, another to a germ with a red cross, and a third to a bowl of rice with a question mark.",
-   "context": "This card is about a big question: how the immune system knows what belongs to you and what does not."
+   "context": "This card is about a big question: how the immune system knows what belongs to you and what does not.",
+   "tier": "opt"
   },
   {
    "concept": "Friendly microbes are part of the defence",
@@ -311,7 +320,8 @@
    ],
    "perspectives": [],
    "art": "A skin surface drawn like a crowded market of friendly microbes, with one germ looking for space and finding none.",
-   "context": "This card explains that friendly microbes on and in your body help keep germs away."
+   "context": "This card explains that friendly microbes on and in your body help keep germs away.",
+   "tier": "rec"
   },
   {
    "concept": "All living things defend themselves",
@@ -325,7 +335,8 @@
    ],
    "perspectives": [],
    "art": "A row: a leaf closing its tiny pores, a tree trunk with sticky gum, a single bacterium cutting a virus, and a lizard basking on a warm rock.",
-   "context": "This card shows that plants, insects, lizards and even bacteria defend themselves against germs, each in their own way."
+   "context": "This card shows that plants, insects, lizards and even bacteria defend themselves against germs, each in their own way.",
+   "tier": "rec"
   },
   {
    "concept": "Down to the molecules: shapes that fit",
@@ -338,7 +349,8 @@
    ],
    "perspectives": [],
    "art": "A big zoom: a white blood cell's surface with tiny lock shapes, and a germ's surface with matching key shapes clicking into one.",
-   "context": "This card zooms all the way in, to the tiny shapes that let white blood cells recognise germs."
+   "context": "This card zooms all the way in, to the tiny shapes that let white blood cells recognise germs.",
+   "tier": "opt"
   },
   {
    "concept": "Sleep, food, play and the immune system",
@@ -352,7 +364,8 @@
    ],
    "perspectives": [],
    "art": "A day in four small pictures: a child sleeping, eating a thali with many colours, running outside, and washing hands with soap.",
-   "context": "This card is about everyday habits that help the immune system do its job."
+   "context": "This card is about everyday habits that help the immune system do its job.",
+   "tier": "opt"
   },
   {
    "concept": "What nobody knows yet",
@@ -364,7 +377,8 @@
    ],
    "perspectives": [],
    "art": "A scientist at a microscope surrounded by floating question marks shaped like cells.",
-   "context": "This card lists some big questions about the immune system that scientists have not yet answered."
+   "context": "This card lists some big questions about the immune system that scientists have not yet answered.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -549,11 +563,11 @@
    "Other scientists disagreed with Élie's idea for years. Why do you think new ideas are often doubted at first?"
   ],
   "art": [
-   "A white house above a blue sea in old Sicily, with glass dishes glinting on the windowsill.",
+   "A white house with a flat roof on a hill above a blue sea, seen from the garden. On the sunny windowsill stand several small glass dishes, each glinting, with tiny starfish shapes inside. Warm winter light.",
    "A see-through baby starfish shaped like a tiny bell, with small round blobs drifting inside.",
-   "Élie alone in a winter garden, snapping a thorn off a rose bush beside a small tangerine tree hung with decorations.",
+   "A rose bush in a winter garden with one thorn snapped off and lying in a small glass dish beside it. Next to the bush, a small tangerine tree hung with ribbons and paper decorations. No people.",
    "Sasha holding up a red, swollen finger with a splinter in it, looking frightened.",
-   "The view down the microscope: a dark thorn inside the clear starfish, crowded round by hundreds of tiny blobs.",
+   "Round microscope view: a clear, glassy baby starfish shaped like a bell, with one dark thorn at its middle. Hundreds of tiny pale round blobs crowd close around the thorn, more of them nearer to it. No labels.",
    "Olga kneeling, holding her little brother's red finger, both looking at it with new eyes, while Élie watches from the microscope."
   ]
  },
@@ -1726,7 +1740,8 @@
      "parent": "This is called claim, evidence and reasoning. A good answer sounds like this. What I think: skin keeps germs out, and washing a cut helps. What I saw: apple A stayed fresh, apple C went soft first, starting at the cut, and apple D went soft later than C. Why: the cut let microbes in, and washing took many of them away. Throw the closed bags away without opening them.",
      "context": "This is the last step of The Apple Skin Test. In this experiment you test four apples. One has its skin whole, and three have a small cut. You watch them for about a week to see which go bad first. It shows how skin keeps germs out."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Apple Skin Test\": apples of the same kind, clean plastic bags: zip-lock bags, small kitchen knife, spoonful of soil from a potted plant, clean cloth and a tap with running water, marker pen and labels. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1925,7 +1940,8 @@
      "parent": "A good answer sounds like this. What I think: my temperature changes a little in a day, but it stays close to 37. What I saw: it was lowest in the morning, 36.3, and highest after running, 36.9. Why: running makes heat, and the body is coolest early in the morning. Write the child's normal range on the thermometer box, so you can compare when they are ill.",
      "context": "This is the last step of My Temperature Through the Day. In this experiment you take your own temperature at different times of one day, with a digital thermometer. You find out what 'normal' is for you, so you will know a fever when you see one."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Temperature Through the Day\": digital thermometer, clock or a phone, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -2105,7 +2121,8 @@
      "parent": "A good answer sounds like this. What I think: sticky mucus traps dust. What I saw: 42 specks on the sticky card and only 6 on the smooth card. Why: dust that touches something sticky stays there. Then ask: so what should we do with what we blow out of our nose? (Blow into a hanky or tissue, throw the tissue away, wash hands.)",
      "context": "This is the last step of The Sticky Nose Test. In this experiment you make a model of the sticky mucus inside your nose. You put a card with sticky tape and a card with smooth tape near a window, and count how much dust each one traps."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sticky Nose Test\": two white index cards or pieces of stiff white paper, clear sticky tape, magnifying glass, pencil and a ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -2194,7 +2211,8 @@
      "parent": "Expect answers such as blinking, sneezing, a scab forming over a cut, or the skin going red and warm around a scrape. All of these happen without you deciding to do them.",
      "context": "This is the last step of Onion Tears. This is a short noticing activity. A grown-up cuts an onion, and you notice what your eyes do. You will find out why your eyes water when an onion is cut."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Onion Tears\": one onion, knife and a chopping board, hand mirror. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -2305,7 +2323,8 @@
      ],
      "context": "This is the last step of Look at Your Skin Wall. In this activity you look closely at your own skin with a magnifying glass. You will find out what the outer wall of your skin is made of, by lifting some of it off with sticky tape."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Look at Your Skin Wall\": magnifying glass, clear sticky tape, piece of black paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -2403,7 +2422,8 @@
      "parent": "Expect something like this. Germs and your own cells are both covered in tiny molecules, and a few of them look alike. A white blood cell has only touch to go by, so it can sometimes make a mistake.",
      "context": "This is the last step of Be a Phagocyte. In this activity you act out how a white blood cell eats a germ. You will find out how a cell with no eyes finds its germs. Your hand, inside a sock, is the white blood cell. Small balls of paper are the germs."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Be a Phagocyte\": old sock, 10 balls of scrunched newspaper, 10 bottle caps, tray or a big plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2491,7 +2511,8 @@
      "parent": "Work it out together. If you blink 15 times a minute, that is 900 times an hour. Over 16 hours awake, that is about 14,000 blinks. The exact number does not matter. The point is that tears wash your eyes all day, and you never notice.",
      "context": "This is the last step of Count Your Blinks. In this activity you count how many times a person blinks in one minute. Every blink spreads a fresh layer of tears that washes the eye. You will find out if you blink less when you read."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Count Your Blinks\": clock, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",
@@ -2557,7 +2578,8 @@
      },
      "context": "This is the last step of The Lizard's Fever. In this activity you act out a real experiment. Scientists found that sick lizards move to warm places and give themselves a fever. You will find out why a fever might help a sick animal."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Lizard's Fever\": warm spot and a cool spot, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a6",
@@ -2640,7 +2662,8 @@
      "parent": "There is no single right drawing. Look for a wall with a gap, germs getting in, white blood cells coming from the blood, and a scab sealing it. Praise any label the child explains in their own words.",
      "context": "This is the last step of Draw the Hidden Fight. In this activity you make a model of what happens under the skin of a scraped knee, including the parts you can't see. You will find out where the white blood cells come from and what they do. Scientists make models like this to explain ideas."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Hidden Fight\": big sheet of paper, coloured pencils or crayons, cotton wool and a scrap of brown paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -2765,7 +2788,8 @@
      "parent": "During the tour, ask the visitor to say 'How do you know?' about one defence.",
      "context": "This is the last step of Build the Body Castle. In this 2-day project you build a cardboard castle that shows all the body's defences: walls, gates, guards and a heat knob. Then you give a tour of it to your family."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Build the Body Castle\": big cardboard box, scissors, cotton wool, small balls of paper as germs and cotton balls as white blood cells, card arrow and a paper dial. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -2878,7 +2902,8 @@
      "kid": "Invent your own sneeze stopper. Sketch it or describe it, then test it. How many spots got through?",
      "context": "This is the last step of The Sneeze Stopper. This is a design challenge. A spray bottle makes a pretend sneeze. You test ways to catch it, and design the best sneeze stopper you can."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Sneeze Stopper\": spray bottle, several sheets of white paper, tissue, measuring tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "c2",
@@ -2959,7 +2984,8 @@
      "kid": "Line up your covers from best to worst.",
      "context": "This is a design challenge. You design a cover for a pretend cut on a banana. It must keep out 'germs' (flour and coloured water), stay on, and come off easily. You will find out what makes a good cover for a cut."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Bandage Designer\": 2 or 3 bananas, butter knife, flour and a little coloured water, cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

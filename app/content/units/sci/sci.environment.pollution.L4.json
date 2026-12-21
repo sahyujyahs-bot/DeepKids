@@ -56,7 +56,7 @@
    "term": "Runoff",
    "meaning": "Rain water that runs over the ground and carries things with it into drains, streams and lakes.",
    "example": "After a storm, rain washes oil and dust from a road into the drain.",
-   "art": "Rain falling on a road, with brown streams running to a drain, carrying leaves, plastic and a rainbow sheen of oil."
+   "art": "Rain falling on a road, with brown streams running to a drain and carrying leaves, plastic and a rainbow sheen of oil. Arrows show the water's path. Label: RUNOFF."
   },
   {
    "term": "Nutrient",
@@ -80,7 +80,7 @@
    "term": "Biodegradable",
    "meaning": "Able to be eaten and broken down by microbes into simple things that soil and water can use.",
    "example": "A banana peel rots in a few weeks, but a plastic cover stays for many years.",
-   "art": "A banana peel half rotted into soil on one side, and a plastic cover lying whole beside it."
+   "art": "A banana peel half rotted into dark soil on the left, and a plastic cover lying whole and unchanged on the right. A small label under each. Labels: BANANA PEEL, PLASTIC."
   },
   {
    "term": "Bioaccumulation",
@@ -126,7 +126,8 @@
     "Germs from sewage are living. Chlorine or boiling kills them."
    ],
    "perspectives": [],
-   "art": "Three tumblers in a row: one with a floating plastic bag, one with mud settling at the bottom, and one clear with a few dots labelled dissolved, beside a tiny drawing of germs."
+   "art": "Three tumblers in a row: one with a floating plastic bag, one with mud settling at the bottom, and one clear with a few dots labelled dissolved, beside a tiny drawing of germs.",
+   "tier": "req"
   },
   {
    "concept": "Where dirty water comes from: one pipe or the whole land",
@@ -139,7 +140,8 @@
     "Thousands of idols dipped in a lake after a festival add paint and clay to the water at one time of year."
    ],
    "perspectives": [],
-   "art": "A river seen from above, with one pipe from a factory on one bank, and many thin brown streams of runoff from fields and roads on the other bank."
+   "art": "A river seen from above, with one pipe from a factory on one bank, and many thin brown streams of runoff from fields and roads on the other bank.",
+   "tier": "req"
   },
   {
    "concept": "Dilution: the amount stays, the strength falls",
@@ -152,7 +154,8 @@
     "A chemist's instrument can find some chemicals at less than one part in a billion."
    ],
    "perspectives": [],
-   "art": "A row of four tumblers, each one paler than the one before, with arrows showing one spoonful going from each tumbler into the next."
+   "art": "A row of four tumblers, each one paler than the one before, with arrows showing one spoonful going from each tumbler into the next.",
+   "tier": "req"
   },
   {
    "concept": "Is the sea big enough to take our waste?",
@@ -178,7 +181,8 @@
      "explanation": "Mixing is still part of safe design. A treated stream is let into a river at a rate that the river can mix and clean. The key is to measure, and not to guess from how the water looks."
     }
    ],
-   "art": "A big river seen from above with a thin line of brown water from a pipe mixing into the blue, and downstream a fish with dark dots in the body."
+   "art": "A big river seen from above with a thin line of brown water from a pipe mixing into the blue, and downstream a fish with dark dots in the body.",
+   "tier": "opt"
   },
   {
    "concept": "Dissolved things: too small for any cloth",
@@ -191,7 +195,8 @@
     "A reverse osmosis purifier removes most dissolved salts, but also wastes a lot of water."
    ],
    "perspectives": [],
-   "art": "A zoomed-in drawing of a cloth with gaps, mud grains stuck on top, and tiny dots labelled ions passing through the gaps with the water."
+   "art": "A zoomed-in drawing of a cloth with gaps, mud grains stuck on top, and tiny dots labelled ions passing through the gaps with the water.",
+   "tier": "rec"
   },
   {
    "concept": "Food in the water uses up the oxygen",
@@ -204,7 +209,8 @@
     "A scientist's meter that shows 2 milligrams of oxygen in a litre, too low for most fish."
    ],
    "perspectives": [],
-   "art": "A pond at dawn with fish gasping at the surface, and a magnified circle showing bacteria crowding around floating waste, each with a small bubble of oxygen being pulled in."
+   "art": "A pond at dawn with fish gasping at the surface, and a magnified circle showing bacteria crowding around floating waste, each with a small bubble of oxygen being pulled in.",
+   "tier": "req"
   },
   {
    "concept": "Too much plant food: algal blooms",
@@ -217,7 +223,8 @@
     "Lilies or water hyacinth covering a lake so thickly that boats cannot pass."
    ],
    "perspectives": [],
-   "art": "A lake with a thick green bloom on top, fertiliser sacks on the bank, and below the surface bare dying plants and a few fish at the bottom."
+   "art": "A lake with a thick green bloom on top, fertiliser sacks on the bank, and below the surface bare dying plants and a few fish at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Building up in bodies: from plankton to people",
@@ -230,7 +237,8 @@
     "At Minamata in Japan, cats and then people fell ill from eating fish that held mercury."
    ],
    "perspectives": [],
-   "art": "A food chain drawn left to right: plankton, a small fish, a big fish, a heron and a person, each with a bigger pile of dark dots drawn in the body."
+   "art": "A food chain drawn left to right: plankton, a small fish, a big fish, a heron and a person, each with a bigger pile of dark dots drawn in the body.",
+   "tier": "rec"
   },
   {
    "concept": "Why some pollution goes away and some does not",
@@ -243,7 +251,8 @@
     "Most plastic bags last for many years, breaking into smaller pieces and not into soil."
    ],
    "perspectives": [],
-   "art": "Two paths from a cluster of atoms: on the left, microbes eating a peel and leaving soil and gas, on the right, a mercury atom going from mud to a fish and staying whole."
+   "art": "Two paths from a cluster of atoms: on the left, microbes eating a peel and leaving soil and gas, on the right, a mercury atom going from mud to a fish and staying whole.",
+   "tier": "opt"
   },
   {
    "concept": "Oil on water: contain it, soak it, skim it",
@@ -256,7 +265,8 @@
     "Mats of hair or sponge-like material used to soak up a spill."
    ],
    "perspectives": [],
-   "art": "A ship with a leaking hull, a floating orange boom curved around the black slick, and a small boat skimming oil from the surface."
+   "art": "A ship with a leaking hull, a floating orange boom curved around the black slick, and a small boat skimming oil from the surface.",
+   "tier": "opt"
   },
   {
    "concept": "How a sewage treatment plant cleans water",
@@ -269,7 +279,8 @@
     "Reed beds, which are shallow ponds planted with reeds, clean small amounts of water in some villages and schools."
    ],
    "perspectives": [],
-   "art": "A row of four tanks: a screen catching rags, a settling tank with sludge at the bottom, a tank with air bubbles and microbes, and a tank with a chlorine pipe, water getting clearer."
+   "art": "A row of four tanks: a screen catching rags, a settling tank with sludge at the bottom, a tank with air bubbles and microbes, and a tank with a chlorine pipe, water getting clearer.",
+   "tier": "rec"
   },
   {
    "concept": "How we check water: tests and living signs",
@@ -282,7 +293,8 @@
     "A village well can be tested for coliform bacteria after a flood."
    ],
    "perspectives": [],
-   "art": "A scientist with four test strips and a meter at a stream edge, and a small drawing of a mayfly nymph on a stone."
+   "art": "A scientist with four test strips and a meter at a stream edge, and a small drawing of a mayfly nymph on a stone.",
+   "tier": "rec"
   },
   {
    "concept": "Microplastics: tiny bits, everywhere",
@@ -295,7 +307,8 @@
     "Microplastics have been found in sea salt, in some bottled water and in fish."
    ],
    "perspectives": [],
-   "art": "A plastic bottle on the left breaking into smaller and smaller pieces moving right across the page, ending as dots in a drop of water under a lens."
+   "art": "A plastic bottle on the left breaking into smaller and smaller pieces moving right across the page, ending as dots in a drop of water under a lens.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -468,15 +481,27 @@
      "items": [
       {
        "f": "A plastic bag floating on a pond.",
-       "b": "Net or skimmer. It floats and it is big, so a net lifts it out."
+       "b": "Net or skimmer. It floats and it is big, so a net lifts it out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mud washed into a stream by monsoon rain.",
-       "b": "Settle, then cloth. Mud grains sink if the water stands still, and a cloth catches the grains that are left."
+       "b": "Settle, then cloth. Mud grains sink if the water stands still, and a cloth catches the grains that are left.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt dissolved in a tumbler of water.",
-       "b": "Neither works. Dissolved salt is split into single tiny pieces. No net or cloth can hold them. Evaporation or special filters are needed."
+       "b": "Neither works. Dissolved salt is split into single tiny pieces. No net or cloth can hold them. Evaporation or special filters are needed.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut shells and flower garlands left floating on a lake after a festival.",
@@ -488,7 +513,11 @@
       },
       {
        "f": "Tea leaves floating in a cup of tea.",
-       "b": "Net or skimmer. A tea strainer is a tiny net. It catches the big bits."
+       "b": "Net or skimmer. A tea strainer is a tiny net. It catches the big bits.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fine silt from a building site that makes rainwater cloudy.",
@@ -508,7 +537,11 @@
       },
       {
        "f": "Dead leaves floating on a stream.",
-       "b": "Net or skimmer. They float and they are big, so a net lifts them out."
+       "b": "Net or skimmer. They float and they are big, so a net lifts them out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Turmeric powder stirred into a glass of water so that it turns yellow and cloudy.",
@@ -524,7 +557,11 @@
       },
       {
        "f": "Pieces of thermocol floating on a lake.",
-       "b": "Net or skimmer. They float and are big, so a net lifts them out."
+       "b": "Net or skimmer. They float and are big, so a net lifts them out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Germs from sewage swimming in a pond.",
@@ -544,7 +581,11 @@
       },
       {
        "f": "Rice husk and straw floating on a canal.",
-       "b": "Net or skimmer. They float and they are big, so a net lifts them out."
+       "b": "Net or skimmer. They float and they are big, so a net lifts them out.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Arsenic dissolved in well water in parts of the Ganga plains.",
@@ -552,7 +593,11 @@
       },
       {
        "f": "Chalk dust shaken into a bucket of water.",
-       "b": "Settle, then cloth. The dust sinks slowly. A cloth or filter paper catches what is left once it settles."
+       "b": "Settle, then cloth. The dust sinks slowly. A cloth or filter paper catches what is left once it settles.",
+       "img": {
+        "src": "media/cards/pollution-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plastic bottles and rubbish stuck at a drain grill.",
@@ -879,7 +924,8 @@
      "parent": "Most of the colour is still in tumbler 1, because each spoonful took only one forty-first of it. The rest is spread out, thinner at each step. Nothing was destroyed. It was only spread out. You can say this after your child has answered.",
      "context": "This is the last step of Gone from Sight. You think about where the colour went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Gone from Sight: where do the colour and the smell stop?\": 5 clear tumblers or glasses of the same size, about 1.2 litres of clean drinking water, 5 drops of food colour, 1 teaspoon of food essence such as vanilla, teaspoon, 3 identical small cups, die. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1023,7 +1069,8 @@
      "think": "Mussels filter a lot of water and keep what they cannot break down. How is a mussel like your strip?",
      "context": "This is the last step of the Overnight Collector. You say what you thought and what the strips showed."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Overnight Collector: can a paper strip find what your eyes cannot?\": 3 clear tumblers from the Gone from Sight test: plain water, 3 strips of thick white kitchen tissue or coffee filter paper, 3 pencils or ice-cream sticks, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e3",
@@ -1209,7 +1256,8 @@
      "parent": "Close the container and put it out with the dry waste, or give it to a collector of used cooking oil if one comes to your area.",
      "context": "This is the last step of the Oil Spill Race. You clean up, and do not send the oil down the drain."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Oil Spill Race: which tool clears the most oil?\": 6 shallow bowls or plates with a rim, about 2 litres of water, 6 tablespoons of cooking oil, teaspoon, dishwash liquid, sheet of brown paper, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1320,7 +1368,8 @@
      "think": "Water from a pond looks clear, and the beam shows nothing. Is the water clean?",
      "context": "This is the last step of the Torch Beam Test. You say what a torch beam can and cannot find."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Torch Beam Test: can a light show what clear water hides?\": 3 clear tumblers of the same size, 600 millilitres of clean water, 1 teaspoon of salt, little milk, phone torch or a small torch, room that can be made dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1439,7 +1488,8 @@
      "think": "Which would hold more pollution, a small fish or a big fish? Which would you eat more often?",
      "context": "This is the last step of Pass-It-On Seeds. You think about what makes the pollution build up."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pass-It-On Seeds: how a little becomes a lot up a food chain\": 30 black seeds, sheet of paper with 30 squares drawn on it, 6 small bowls or katoris, 2 larger bowls, 1 plate, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1537,7 +1587,8 @@
      "think": "We say used water goes 'away'. When your water leaves the building, where does it really go?",
      "context": "This is the last step of Ask About the Pipe. You draw the path and say what you wonder about."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask About the Pipe: where does our used water go?\": paper and a pencil, grown-up who knows the building or the street. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1612,7 +1663,8 @@
      "think": "A river can be fine for irrigating fields and not for drinking. Is it clean, or not clean?",
      "context": "This is the last step of Our Nearest Water. You ask what the water is clean enough to be used for."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Our Nearest Water: what is it used for, and what does it carry?\": phone or computer with a map, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1752,7 +1804,8 @@
      "think": "Mud settled at the bottom, but the colour is still in the water. Why?",
      "context": "This is the last step of the Clay, Colour and the Bucket project. You see what stays in the water."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clay, Colour and the Bucket: what happens to a festival figure in water?\": potter's clay or art clay, turmeric powder and kumkum, little water-based poster paint, 3 buckets or large bowls, newspaper, clear jar. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1851,7 +1904,8 @@
      "think": "A boom keeps oil in one place. Does it take the oil out of the water?",
      "context": "This is the last step of the Spill Boom challenge. You say which boom worked best and why."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Spill Boom: keep the oil in one corner\": large shallow tray or baking dish, 1 litre of water, 1 tablespoon of cooking oil, drinking straws, cardboard or foil strips, scissors, timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

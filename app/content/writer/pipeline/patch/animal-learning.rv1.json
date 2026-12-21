@@ -1,0 +1,147 @@
+{
+ "unit": "sci.animal-behaviour.animal-learning.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Most people find the pot within a few minutes, and many cannot say how they did it. You will play this game today and watch closely what the learner uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons. They found that learning depends on signals, on rewards and on surprise. You will also meet birds who pass a habit down the generations, and crows, an octopus and an elephant who solved problems nobody had shown them. One question runs through the lesson. What happens inside the learner?"
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Many people find the pot within a few minutes, and many cannot say how they did it. You will play this game today and watch closely what the learner uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons. They found that learning depends on signals, on rewards and on surprise. You will also meet birds who pass a habit down the generations, and crows, an octopus and an elephant who solved problems nobody had shown them. One question runs through the lesson. What happens inside the learner?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "The next three cards show where rewards alone fall short. In 1948 CE, Skinner put hungry pigeons in boxes, one bird to a box. A machine dropped grain every 15 seconds, whatever the pigeon was doing. After a while, six of the eight pigeons were each repeating an odd action. One turned in circles. One kept thrusting her head into an upper corner. Skinner said the food had rewarded whatever each bird happened to be doing. He compared this to a person's lucky habit. In 1971 CE, John Staddon and Virginia Simmelhag repeated the test and watched more closely. Near the time food was due, every pigeon did much the same thing: pecking movements near the food tray. Those are what pigeons do when food is close."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "A pig drops a wooden coin and roots at the coin with her snout, when carrying it to a piggy bank would earn food."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A copied habit can last longer than any one animal. In 1953 CE, on Koshima island in Japan, a young female macaque was seen washing sandy sweet potatoes in a stream. The researchers called her Imo. Her playmates and her mother took up washing first. Within some years most of the troop washed their potatoes, and infants born later learned from their mothers. In 2015 CE, Lucy Aplin and colleagues tested copying in wild great tits near Oxford. A puzzle box had a small door that slid left or right. Either way, a bird reached the worm inside. The team taught two birds in each area one way only. Soon most local birds opened the box, nearly all in the way their own area's first birds used. A year later that way remained."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.who",
+   "value": "Lucy Aplin and colleagues, in 2015 CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "The crows did well when the cause could be seen and failed when the cause was hidden. They may follow what they see working, without a full picture of why. Children tend to pass a test like the U-tube only at about seven or eight years old."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "If learning follows surprise, can surprise be found inside a brain? In the 1990s CE, Wolfram Schultz and colleagues recorded single nerve cells in the brains of monkeys. These cells release a chemical called dopamine. First, a drop of juice arrived with no warning. The cells fired. Then a light was switched on before each drop. Once the monkey had learned this, the cells fired at the light and stayed quiet at the juice. The juice was no longer a surprise. Last, the light came on and no juice followed. At the moment the juice was due, the cells went quiet. So these cells seem to signal the difference between what was expected and what came."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Kandula rolled a cube under hanging fruit and stood on the cube."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "This lesson has used the word 'reward' as if a reward were one thing. Look closer. When a rat tastes sugar water, the tongue makes small licking movements. Newborn human babies and monkeys make similar movements at a sweet taste. Researchers take these as signs of liking. Kent Berridge and colleagues changed the dopamine in the brains of rats and mice. With more dopamine, the animal worked much harder to get sugar. Yet the licking signs at the taste did not grow. So wanting went up while liking stayed the same. Learning what to do may be a third thing again. What any of the three is like for the rat is not known. Science can measure what she does. Science cannot yet measure what she feels."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "A rat works much harder for sugar after a change in the brain, while the tongue signs at the taste stay the same."
+  },
+  {
+   "op": "set",
+   "path": "terms.18.example",
+   "value": "A child who has often walked round a market can find the shortest way to a new shop."
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts.1",
+   "value": "Food makes rats smarter at once"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts.3",
+   "value": "The drool shows a link, but cannot show what she thinks"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.items.1.0",
+   "value": "A child folds a paper boat a new way, it floats, and she folds it that way again"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.check.options",
+   "value": [
+    "So the teacher can rest between rounds",
+    "So practice does not get mistaken for the effect of the teacher's eyes",
+    "So the second learner has an easier target"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.check.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.check.options",
+   "value": [
+    "So both earn the same number of stars",
+    "So both get tired together",
+    "So the only difference is the rule for stars"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.check.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.check.options",
+   "value": [
+    "The cap is lighter than water so it has no size",
+    "A floating cap pushes aside only a little water, and a sinking pebble pushes aside its full size",
+    "The cap soaks up the water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.check.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1.item",
+   "value": "about 40 paper stars cut from scrap paper"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1.qty",
+   "value": 40
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.2.item",
+   "value": "pebbles about 2 to 3 centimetres across, or large marbles about 2.5 centimetres across (each takes up about 8 cubic centimetres)"
+  },
+  {
+   "op": "set",
+   "path": "buy.2.item",
+   "value": "A few large pebbles from the garden, about 2 to 3 centimetres across, or a bag of large glass marbles about 2.5 centimetres across, about ₹30 to ₹60."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.why",
+   "value": "For the Crow's Tube. Small marbles will not do, because each takes up too little room. Steel nuts from a hardware shop also work."
+  }
+ ]
+}

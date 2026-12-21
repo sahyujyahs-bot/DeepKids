@@ -1,0 +1,37 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.concept",
+   "value": "A whisper across space: how a 23-watt radio on Voyager is heard 26 billion kilometres away"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Voyager 1 is about 26 billion kilometres from the Earth, a distance of one light-day that it reached in November 2026 CE, farther than any other made thing. Its radio has a power of about 23 watts, about that of a fridge light. By the time the signal reaches the Earth, it is almost unimaginably faint. To catch it, people use dishes as wide as 70 metres. They also send each bit of a message slowly and add extra bits. Then the real message can be pulled out of the noise. India's Deep Space Network has a 32-metre dish and an 18-metre dish at Byalalu near Bengaluru. They have been used for Chandrayaan and Mangalyaan."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Voyager's message takes about 24 hours to arrive, so a question and its answer take about two days."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "NISAR launch on 30 July 2025 into a Sun-synchronous orbit is from official pages; the 12-day repeat is reported by news sources only.",
+    "Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4: numbers match standard editions; the exact wording needs a reader of the text.",
+    "Voyager 1's distance and signal delay change every day (one light-day, about 25.9 billion kilometres, on 18 November 2026 CE); the counts of moons of Jupiter and Saturn also keep growing ('more than' is kept). Re-check once a year.",
+    "Home trials still needed: the Sealed Jar Survey results with real tubs; the whirled-moon times (computed about 9, 6.3 and 4.5 seconds for 10 laps)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 40 confirmed, 3 corrected, 0 softened, 4 left. Corrected: Voyager 1 is now about one light-day (about 26 billion kilometres, about 24 hours for a signal) away."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

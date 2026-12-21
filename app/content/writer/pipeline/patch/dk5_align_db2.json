@@ -1,0 +1,207 @@
+{
+ "unit": "sci.making-things.design-and-build.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Design",
+     "meaning": "A plan for a thing that solves a problem for particular people.",
+     "example": "A school bench made in three heights is a design for children of different ages.",
+     "art": "A simple labelled drawing for this word: A school bench made in three heights is a design for children of different ages."
+    },
+    {
+     "term": "Designer",
+     "meaning": "A person who plans a thing before it is made, and who finds out what the people who will use it need.",
+     "example": "Mansukhbhai Prajapati, a potter, designed a clay cooler for people with no fridge.",
+     "art": "A simple labelled drawing for this word: Mansukhbhai Prajapati, a potter, designed a clay cooler for people with no fridge."
+    },
+    {
+     "term": "Design cycle",
+     "meaning": "The loop of steps a designer follows: ask who it is for, write what it must do, try ideas, build a trial, test it and improve it.",
+     "example": "A first paper stand falls over, so the designer changes it and builds again.",
+     "art": "A simple labelled drawing for this word: A first paper stand falls over, so the designer changes it and builds again."
+    },
+    {
+     "term": "Criterion",
+     "meaning": "Something a design must do, which you can check with a measurement.",
+     "example": "The stand must be at least 25 centimetres tall.",
+     "art": "A simple labelled drawing for this word: The stand must be at least 25 centimetres tall."
+    },
+    {
+     "term": "Constraint",
+     "meaning": "A limit on what a design can use or cost.",
+     "example": "You may use only one sheet of paper and 40 centimetres of tape.",
+     "art": "A simple labelled drawing for this word: You may use only one sheet of paper and 40 centimetres of tape."
+    },
+    {
+     "term": "Scoring table",
+     "meaning": "A table that gives each idea a mark for each need, so that the marks can be added and compared.",
+     "example": "Three stand ideas are each given a mark out of 5 for height, staying upright and ease of making.",
+     "art": "A simple labelled drawing for this word: Three stand ideas are each given a mark out of 5 for height, staying upright and ease of making."
+    },
+    {
+     "term": "Prototype",
+     "meaning": "A cheap, quick first version made to answer one question.",
+     "example": "A tailor makes a trial garment in old cotton before she cuts the silk.",
+     "art": "A simple labelled drawing for this word: A tailor makes a trial garment in old cotton before she cuts the silk."
+    },
+    {
+     "term": "Test to failure",
+     "meaning": "Adding load or push until the design breaks or falls, to find the weakest point.",
+     "example": "Stack katoris on a paper tube one by one until it crumples.",
+     "art": "A simple labelled drawing for this word: Stack katoris on a paper tube one by one until it crumples."
+    },
+    {
+     "term": "Load",
+     "meaning": "The weight or push that a thing has to carry.",
+     "example": "A katori resting on top of a paper tube is a load.",
+     "art": "A simple labelled drawing for this word: A katori resting on top of a paper tube is a load."
+    },
+    {
+     "term": "Balance point",
+     "meaning": "The one point where all of an object's weight seems to act. Scientists call it the centre of gravity.",
+     "example": "A paper tube's balance point is halfway up, and a katori on top lifts it to about 30 centimetres.",
+     "art": "A simple labelled drawing for this word: A paper tube's balance point is halfway up, and a katori on top lifts it to about 30 centimetres."
+    },
+    {
+     "term": "Tipping angle",
+     "meaning": "The angle a stand can be tilted before it falls over.",
+     "example": "A tall paper tube tips at about 13 degrees, and a wide stand tips at a larger angle.",
+     "art": "A simple labelled drawing for this word: A tall paper tube tips at about 13 degrees, and a wide stand tips at a larger angle."
+    },
+    {
+     "term": "Base",
+     "meaning": "The part of a stand that touches the ground or table. The wider it is, the harder the stand is to tip.",
+     "example": "A card square taped under a paper tube is a base.",
+     "art": "A simple labelled drawing for this word: A card square taped under a paper tube is a base."
+    },
+    {
+     "term": "Stiff",
+     "meaning": "Hard to bend. A stiff thing keeps its shape under a push.",
+     "example": "A rolled sheet of paper is stiff, and a flat sheet of the same paper flops.",
+     "art": "A simple labelled drawing for this word: A rolled sheet of paper is stiff, and a flat sheet of the same paper flops."
+    },
+    {
+     "term": "Buckling",
+     "meaning": "Folding in at one weak spot when a thin tube is pushed along its length.",
+     "example": "A drinking straw pushed from both ends kinks at one spot.",
+     "art": "A simple labelled drawing for this word: A drinking straw pushed from both ends kinks at one spot."
+    },
+    {
+     "term": "Node",
+     "meaning": "The solid wall across the inside of a bamboo pole, at regular distances along it.",
+     "example": "Cut a bamboo and you can see the nodes as walls across the hollow.",
+     "art": "A simple labelled drawing for this word: Cut a bamboo and you can see the nodes as walls across the hollow."
+    },
+    {
+     "term": "Corrugated cardboard",
+     "meaning": "Cardboard with a wavy layer glued between two flat sheets.",
+     "example": "The cut edge of a parcel box shows the wavy layer.",
+     "art": "A simple labelled drawing for this word: The cut edge of a parcel box shows the wavy layer."
+    },
+    {
+     "term": "Grain",
+     "meaning": "The direction in which the fibres of paper mostly lie. Paper tears straighter and bends more easily along the grain.",
+     "example": "Tear a newspaper strip down the page and across it, and one tear will be straight.",
+     "art": "A simple labelled drawing for this word: Tear a newspaper strip down the page and across it, and one tear will be straight."
+    },
+    {
+     "term": "Fibre",
+     "meaning": "A very thin thread of material. Paper is made of plant fibres pressed together.",
+     "example": "Torn paper has a fuzzy edge of fibres.",
+     "art": "A simple labelled drawing for this word: Torn paper has a fuzzy edge of fibres."
+    },
+    {
+     "term": "Root",
+     "meaning": "The part of a plant that grows into the soil, takes in water and holds the plant in place.",
+     "example": "A coconut palm has thick mats of thin roots spread wide near the surface.",
+     "art": "A simple labelled drawing for this word: A coconut palm has thick mats of thin roots spread wide near the surface."
+    },
+    {
+     "term": "Prop root",
+     "meaning": "A root that grows from a branch down to the ground and thickens into a pillar.",
+     "example": "A banyan lowers prop roots from the branches down to the ground.",
+     "art": "A simple labelled drawing for this word: A banyan lowers prop roots from the branches down to the ground."
+    },
+    {
+     "term": "Stilt root",
+     "meaning": "A root that arches out from the trunk and into the ground, so that the tree stands on the roots like legs.",
+     "example": "Mangroves at Pichavaram stand on stilt roots in soft mud.",
+     "art": "A simple labelled drawing for this word: Mangroves at Pichavaram stand on stilt roots in soft mud."
+    },
+    {
+     "term": "Biomimicry",
+     "meaning": "Taking an idea from how living things solve a problem and testing it as a design.",
+     "example": "A wide base for a paper tube is an idea taken from a banyan's roots.",
+     "art": "A simple labelled drawing for this word: A wide base for a paper tube is an idea taken from a banyan's roots."
+    },
+    {
+     "term": "Trade-off",
+     "meaning": "A choice in which gaining one good thing means giving up some of another.",
+     "example": "A wider stand is more stable but takes more room.",
+     "art": "A simple labelled drawing for this word: A wider stand is more stable but takes more room."
+    },
+    {
+     "term": "Universal design",
+     "meaning": "Making things that many different people can use, by asking the people who will use them.",
+     "example": "A ramp beside steps helps wheelchair users and parents with prams.",
+     "art": "A simple labelled drawing for this word: A ramp beside steps helps wheelchair users and parents with prams."
+    },
+    {
+     "term": "Earthquake",
+     "meaning": "A shaking of the ground when rock deep below slips suddenly.",
+     "example": "Many people lost their homes in the Bhuj earthquake of 2001 CE.",
+     "art": "A simple labelled drawing for this word: Many people lost their homes in the Bhuj earthquake of 2001 CE."
+    },
+    {
+     "term": "Ratio",
+     "meaning": "A way to compare two numbers by dividing one by the other.",
+     "example": "A base half-width of 3.35 centimetres and a height of 15 centimetres have a ratio of about 0.22.",
+     "art": "A simple labelled drawing for this word: A base half-width of 3.35 centimetres and a height of 15 centimetres have a ratio of about 0.22."
+    },
+    {
+     "term": "Orbit",
+     "meaning": "The path of one thing round another that pulls it, such as a spacecraft round Mars.",
+     "example": "The Mars Orbiter Mission went into orbit round Mars.",
+     "art": "A simple labelled drawing for this word: The Mars Orbiter Mission went into orbit round Mars."
+    },
+    {
+     "term": "Engineer",
+     "meaning": "A person who designs and builds things to solve problems.",
+     "example": "An engineer builds a quick trial, tests it and improves it.",
+     "art": "A simple labelled drawing for this word: An engineer builds a quick trial, tests it and improves it."
+    },
+    {
+     "term": "Living root bridge",
+     "meaning": "A bridge made by guiding the roots of a living rubber fig tree across a stream, until the roots can be walked on.",
+     "example": "At Nongriat village a bridge with two decks has grown from one tree.",
+     "art": "A simple labelled drawing for this word: At Nongriat village a bridge with two decks has grown from one tree."
+    },
+    {
+     "term": "Kerb cut",
+     "meaning": "A place where the edge of a pavement slopes down to the road, so wheelchairs, prams and handcarts can cross.",
+     "example": "A child pulling a trolley bag crosses the road easily at a kerb cut.",
+     "art": "A simple labelled drawing for this word: A child pulling a trolley bag crosses the road easily at a kerb cut."
+    },
+    {
+     "term": "Jugaad",
+     "meaning": "The everyday Indian skill of solving a problem at once with whatever is at hand.",
+     "example": "A cycle rickshaw kept running with a length of wire is back at work the same afternoon.",
+     "art": "A simple labelled drawing for this word: A cycle rickshaw kept running with a length of wire is back at work the same afternoon."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.opts",
+   "value": [
+    "Fibres run top to bottom, so it is stiffer that way",
+    "The paper is damp",
+    "Fibres run side to side, so it is stiffer across",
+    "Newspaper has no fibres"
+   ]
+  }
+ ]
+}

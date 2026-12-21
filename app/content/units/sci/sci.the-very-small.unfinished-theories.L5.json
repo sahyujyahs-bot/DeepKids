@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That physics rests on these two theories, each well tested in its own range, is agreed by all physicists.",
    "art": "A ladder of sizes from a galaxy at the top to an atom at the bottom, with the top half shaded one colour and labelled 'general relativity' and the bottom half shaded another and labelled 'quantum theory'.",
-   "context": "This card introduces the two theories that all of physics rests on."
+   "context": "This card introduces the two theories that all of physics rests on.",
+   "tier": "req"
   },
   {
    "concept": "General relativity: mass bends space and time, and things follow the bends",
@@ -61,7 +62,8 @@
     }
    ],
    "art": "A stretched bedsheet with a heavy steel ball making a dip and a marble curving around it, beside a drawing of the Sun and the Earth on a bent grid.",
-   "context": "This card sums up the theory of gravity in one picture and gives its main tests."
+   "context": "This card sums up the theory of gravity in one picture and gives its main tests.",
+   "tier": "req"
   },
   {
    "concept": "Quantum theory: the small world comes in steps and chances",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "The predictions of quantum theory are agreed. What the theory means is argued, and that argument belongs to the lesson on the strange quantum world.",
    "art": "A staircase with a ball that can rest only on the steps, beside a cloud of dots showing where one electron might be found.",
-   "context": "This card sums up quantum theory in the two features that clash with the theory of gravity."
+   "context": "This card sums up quantum theory in the two features that clash with the theory of gravity.",
+   "tier": "req"
   },
   {
    "concept": "Where the two theories already work side by side: a dying star, and a black hole's faint glow",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "A young man at a ship's rail with a notebook, and above him a star shown in three sizes: a normal star, a small white dwarf, and a black dot with an arrow marked 'more than 1.4 Suns'.",
-   "context": "This card shows that the two theories can be used together in some cases, and credits an Indian physicist who was first to do it."
+   "context": "This card shows that the two theories can be used together in some cases, and credits an Indian physicist who was first to do it.",
+   "tier": "req"
   },
   {
    "concept": "The hope of one theory: forces that looked separate have been joined before",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A tree diagram drawn upward: electricity and magnetism joining into one branch, that branch joining the weak force, a dotted line to the strong force, and a dotted line with a question mark to gravity.",
-   "context": "This card explains why physicists hope for one theory, and names India's part in testing the idea."
+   "context": "This card explains why physicists hope for one theory, and names India's part in testing the idea.",
+   "tier": "req"
   },
   {
    "concept": "Why the two theories do not fit: one needs a smooth, definite stage and the other says nothing is definite",
@@ -140,8 +145,9 @@
      "explanation": "Perhaps quantum theory is the one that must give way. Penrose proposes that gravity itself forces a mix of two places to settle into one, so that large things never show quantum behaviour."
     }
    ],
-   "art": "An electron drawn as a faint double image in two places, with a rubber grid around it bending towards both places at once and a large question mark.",
-   "context": "This card states the central problem of the lesson in plain words."
+   "art": "An electron drawn as a faint double image in two places, with a rubber-sheet grid around it bending towards both places at once, and a large question mark above. Labels: 'electron in two places', 'bent space', 'which bend?'.",
+   "context": "This card states the central problem of the lesson in plain words.",
+   "tier": "req"
   },
   {
    "concept": "Where the clash matters: the centre of a black hole and the first instant of the universe",
@@ -163,7 +169,8 @@
     }
    ],
    "art": "A funnel shape narrowing to a point labelled 'the sums give infinity here', drawn twice: once inside a black hole and once at the bottom of an expanding universe.",
-   "context": "This card says where in the universe the missing theory is actually needed."
+   "context": "This card says where in the universe the missing theory is actually needed.",
+   "tier": "req"
   },
   {
    "concept": "The Planck length: the size at which both theories must fail, and why no machine can reach it",
@@ -177,7 +184,8 @@
    "perspectives": [],
    "one_view": "The value of the Planck length follows from measured constants and is agreed. What happens at that size is unknown, and the next cards give the guesses.",
    "art": "A ruler of powers of ten running from a person down to an atom, a proton, a mark labelled 'smallest size any machine has seen', and far below it a mark labelled 'Planck length' with a long empty gap between.",
-   "context": "This card gives a number for where present theories must fail and shows how far that is beyond reach."
+   "context": "This card gives a number for where present theories must fail and shows how far that is beyond reach.",
+   "tier": "rec"
   },
   {
    "concept": "The graviton: a guessed particle of gravity that may never be caught",
@@ -199,7 +207,8 @@
     }
    ],
    "art": "A fridge magnet holding up a pin, with a tiny arrow upward labelled 'one small magnet' and a tiny arrow downward labelled 'the whole Earth'.",
-   "context": "This card introduces the guessed particle of gravity and shows why gravity's weakness makes it so hard to study."
+   "context": "This card introduces the guessed particle of gravity and shows why gravity's weakness makes it so hard to study.",
+   "tier": "opt"
   },
   {
    "concept": "String theory: the claim that every particle is a tiny vibrating string",
@@ -221,7 +230,8 @@
     }
    ],
    "art": "A veena with one string shown vibrating in three shapes, each shape leading by an arrow to a particle: an electron, a photon and a graviton with a question mark.",
-   "context": "This card says what string theory claims and why many physicists are drawn to it."
+   "context": "This card says what string theory claims and why many physicists are drawn to it.",
+   "tier": "rec"
   },
   {
    "concept": "String theory has no test so far, and physicists disagree about what that means",
@@ -246,8 +256,9 @@
      "explanation": "Physicists have trusted mathematical beauty as a guide, and beauty is a human taste. Nature is not obliged to share it."
     }
    ],
-   "art": "A balance with a tall pile of mathematics books on one pan and an empty laboratory bench on the other, with two groups of scientists pointing at opposite pans.",
-   "context": "This card gives the honest debate about string theory, with the strongest case on each side."
+   "art": "A balance with a tall pile of mathematics books on one pan and an empty laboratory bench on the other, with two groups of small scientists pointing at opposite pans. Labels: 'mathematics', 'no experiment so far'.",
+   "context": "This card gives the honest debate about string theory, with the strongest case on each side.",
+   "tier": "rec"
   },
   {
    "concept": "Extra dimensions: directions we could not see if they were curled up very small",
@@ -269,7 +280,8 @@
     }
    ],
    "art": "A clothes line seen from far away as a thin line, with a magnified circle showing an ant walking around the rope's thickness.",
-   "context": "This card explains what 'extra dimensions' means and what experiments have found."
+   "context": "This card explains what 'extra dimensions' means and what experiments have found.",
+   "tier": "opt"
   },
   {
    "concept": "Loop quantum gravity and other attempts: perhaps space itself is made of grains",
@@ -292,7 +304,8 @@
     }
    ],
    "art": "A piece of handloom cloth that looks smooth, with a magnified circle showing separate crossing threads, beside a grid of space with a magnified circle showing linked loops.",
-   "context": "This card presents the main rival to string theory and two further approaches, with Indian scientists who work on them."
+   "context": "This card presents the main rival to string theory and two further approaches, with Indian scientists who work on them.",
+   "tier": "rec"
   },
   {
    "concept": "A test on a table top may show if gravity follows quantum rules at all",
@@ -314,7 +327,8 @@
     }
    ],
    "art": "Two tiny diamonds falling side by side inside a small vacuum can on a laboratory table, each drawn as a faint double image.",
-   "context": "This card shows that the basic assumption behind all the theories, that gravity is quantum, may soon be tested."
+   "context": "This card shows that the basic assumption behind all the theories, that gravity is quantum, may soon be tested.",
+   "tier": "opt"
   },
   {
    "concept": "Supersymmetry: the guess that every particle has a partner, which colliders have not found",
@@ -336,7 +350,8 @@
     }
    ],
    "art": "The known particles as a row of solid tiles, and above each a faint dotted outline of a partner tile with a name beginning with 's', all marked 'not found'.",
-   "context": "This card explains supersymmetry and reports plainly that experiments have not found it."
+   "context": "This card explains supersymmetry and reports plainly that experiments have not found it.",
+   "tier": "rec"
   },
   {
    "concept": "Dark matter and dark energy: nineteen parts in twenty of the universe are not in any theory",
@@ -358,7 +373,8 @@
     }
    ],
    "art": "A round chart of the universe with one thin slice labelled 'everything in the table of particles' and the rest split into two large parts labelled 'dark matter?' and 'dark energy?'.",
-   "context": "This card shows that astronomy also points to missing physics, and links to the lesson on dark matter and dark energy."
+   "context": "This card shows that astronomy also points to missing physics, and links to the lesson on dark matter and dark energy.",
+   "tier": "rec"
   },
   {
    "concept": "Does a black hole destroy information? A 50-year argument",
@@ -380,7 +396,8 @@
     }
    ],
    "art": "A book falling towards a black disc, and on the other side a faint mist of particles leaving the disc, with the question 'are the words in the mist?'.",
-   "context": "This card describes a famous puzzle that sits exactly where the two theories meet."
+   "context": "This card describes a famous puzzle that sits exactly where the two theories meet.",
+   "tier": "opt"
   },
   {
    "concept": "Perhaps space and time are not basic: they may be made of something else",
@@ -406,7 +423,8 @@
     }
    ],
    "art": "A cup of tea with a thermometer reading its temperature, and a magnified circle showing single molecules each labelled 'no temperature', beside a grid of space with a magnified circle holding a question mark.",
-   "context": "This card says where science has no final definition of space and time, and gives the main views."
+   "context": "This card says where science has no final definition of space and time, and gives the main views.",
+   "tier": "opt"
   },
   {
    "concept": "How science works without an answer: a guess must risk being wrong",
@@ -432,7 +450,8 @@
     }
    ],
    "art": "Two panels: a telescope pointing at a marked spot with a small blue planet found there, labelled 'Neptune, 1846', and a telescope pointing near the Sun at an empty spot, labelled 'Vulcan, never found'.",
-   "context": "This card shows, with two true stories, how guesses about unseen things are judged."
+   "context": "This card shows, with two true stories, how guesses about unseen things are judged.",
+   "tier": "rec"
   },
   {
    "concept": "A theory known to be incomplete can still be trusted inside its range",
@@ -446,7 +465,8 @@
    "perspectives": [],
    "one_view": "Every accepted new theory in physics has had to give back the old results inside the old range, and physicists treat this as a firm requirement.",
    "art": "Three nested circles labelled from inside out 'Newton', 'Einstein and quantum theory' and a dotted outer circle with a question mark, and Chandrayaan drawn inside the innermost circle.",
-   "context": "This card explains why 'unfinished' does not mean 'unreliable'."
+   "context": "This card explains why 'unfinished' does not mean 'unreliable'.",
+   "tier": "rec"
   },
   {
    "concept": "Will there ever be a final theory? Physicists and old thinkers disagree",
@@ -471,8 +491,9 @@
      "explanation": "Who really knows, and who can say, where this creation came from? The gods came afterwards. The hymn leaves the question open on purpose."
     }
    ],
-   "art": "A long staircase of books rising into cloud, with a small figure climbing, and at the foot an old palm-leaf manuscript open beside a modern notebook, both showing a question mark.",
-   "context": "This card asks if physics can ever be finished, and sets modern and ancient views side by side."
+   "art": "PERSON: A long staircase of books rising into cloud, with a small figure climbing, and at the foot an old palm-leaf manuscript open beside a modern notebook, both showing a question mark. Labels: 'final theory?'.",
+   "context": "This card asks if physics can ever be finished, and sets modern and ancient views side by side.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1095,43 +1116,83 @@
      "items": [
       {
        "f": "The observable universe",
-       "b": "About 10²⁶ metres. That is a 1 followed by 26 zeros."
+       "b": "About 10²⁶ metres. That is a 1 followed by 26 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Milky Way galaxy",
-       "b": "About 10²¹ metres. That is a 1 followed by 21 zeros."
+       "b": "About 10²¹ metres. That is a 1 followed by 21 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The distance to the nearest star",
-       "b": "About 10¹⁶ metres. That is a 1 followed by 16 zeros."
+       "b": "About 10¹⁶ metres. That is a 1 followed by 16 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The width of the Sun",
-       "b": "About 10⁹ metres. That is a 1 followed by 9 zeros."
+       "b": "About 10⁹ metres. That is a 1 followed by 9 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The width of the planet Jupiter",
-       "b": "About 10⁸ metres. That is a 1 followed by 8 zeros."
+       "b": "About 10⁸ metres. That is a 1 followed by 8 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The width of the Earth",
-       "b": "About 10⁷ metres. That is a 1 followed by 7 zeros."
+       "b": "About 10⁷ metres. That is a 1 followed by 7 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The road from Chennai to Puducherry",
-       "b": "About 10⁵ metres. That is a 1 followed by 5 zeros."
+       "b": "About 10⁵ metres. That is a 1 followed by 5 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The height of Mount Everest",
-       "b": "About 10⁴ metres. That is a 1 followed by 4 zeros."
+       "b": "About 10⁴ metres. That is a 1 followed by 4 zeros.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A football field",
-       "b": "About 10² metres, which is 100 metres."
+       "b": "About 10² metres, which is 100 metres.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket pitch",
-       "b": "About 10¹ metres, which is 10 metres."
+       "b": "About 10¹ metres, which is 10 metres.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The height of an adult",
@@ -1139,47 +1200,91 @@
       },
       {
        "f": "A mango",
-       "b": "About 10⁻¹ metres, which is a tenth of a metre."
+       "b": "About 10⁻¹ metres, which is a tenth of a metre.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grain of rice",
-       "b": "About 10⁻² metres, which is a hundredth of a metre."
+       "b": "About 10⁻² metres, which is a hundredth of a metre.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mustard seed",
-       "b": "About 10⁻³ metres, which is a thousandth of a metre."
+       "b": "About 10⁻³ metres, which is a thousandth of a metre.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The width of a hair",
-       "b": "About 10⁻⁴ metres, which is a metre divided by ten 4 times."
+       "b": "About 10⁻⁴ metres, which is a metre divided by ten 4 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A red blood cell",
-       "b": "About 10⁻⁵ metres, which is a metre divided by ten 5 times."
+       "b": "About 10⁻⁵ metres, which is a metre divided by ten 5 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bacterium",
-       "b": "About 10⁻⁶ metres, which is a metre divided by ten 6 times."
+       "b": "About 10⁻⁶ metres, which is a metre divided by ten 6 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A virus",
-       "b": "About 10⁻⁷ metres, which is a metre divided by ten 7 times."
+       "b": "About 10⁻⁷ metres, which is a metre divided by ten 7 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The width of a strand of DNA",
-       "b": "About 10⁻⁹ metres, which is a metre divided by ten 9 times."
+       "b": "About 10⁻⁹ metres, which is a metre divided by ten 9 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An atom",
-       "b": "About 10⁻¹⁰ metres, which is a metre divided by ten 10 times."
+       "b": "About 10⁻¹⁰ metres, which is a metre divided by ten 10 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The nucleus of an atom",
-       "b": "About 10⁻¹⁴ metres, which is a metre divided by ten 14 times."
+       "b": "About 10⁻¹⁴ metres, which is a metre divided by ten 14 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A proton",
-       "b": "About 10⁻¹⁵ metres, which is a metre divided by ten 15 times."
+       "b": "About 10⁻¹⁵ metres, which is a metre divided by ten 15 times.",
+       "img": {
+        "src": "media/cards/unfinished-theories-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The smallest detail the Large Hadron Collider can show",
@@ -1375,7 +1480,8 @@
      "parent": "This test shows that a picture can be correctly described in two ways, one for each distance, and the descriptions do not match. Physics has the same trouble with gravity and quantum theory. The comparison is not exact: dots can be seen when you look closer, and nobody can look closer at the Planck length. The test cannot tell us what space is made of.",
      "think": "The picture is right at arm's length and right close up. Which is the real picture, the smooth one or the dots?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dots Test: how close must you be before a smooth picture shows its dots?\": page of a newspaper with a colour photograph, page from a magazine with a colour photograph, phone with a bright picture on its screen, measuring tape or a 30 centimetre ruler and a long piece of string, one drop of water on a spoon or a clean dropper, magnifying glass or the phone camera's zoom, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1464,7 +1570,8 @@
      "think": "Why does the sheet need the Earth's gravity to make a dip, when the dip is meant to explain gravity?"
     }
    ],
-   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children, and keep the heavy pot or orange from falling on feet."
+   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children, and keep the heavy pot or orange from falling on feet.",
+   "art": "A tidy flat-lay on a plain table of everything for \"A dip in a sheet: how a heavy thing bends the space round it\": bedsheet or a large dupatta, orange or a small steel pot as the heavy object, marble or a small ball, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1555,7 +1662,8 @@
      "think": "Le Verrier was right about Neptune and wrong about Vulcan. How could he have known the difference before looking?"
     }
    ],
-   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children."
+   "safety": "Marbles are small and can choke a child under 5. Keep them away from young children.",
+   "art": "A tidy flat-lay on a plain table of everything for \"The hidden bump: find a hidden thing from the paths of a marble\": bedsheet or a thin blanket, orange or a small ball, marble or a small ball, paper tape or chalk, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1680,7 +1788,8 @@
      "parent": "The gap is 16 steps of ten, which is a factor of 10¹⁶. No machine can reach it, and the theories predict nothing tested there.",
      "think": "The gap is 16 steps of ten and nobody has measured anything in it. What do you think is in it?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The long ladder of sizes: a wall strip from a universe to the Planck length, built over five days\": roll of paper or 6 sheets of A4 taped end, ruler and a pencil, coloured pencils, scissors and tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1766,7 +1875,8 @@
     "Slide the sheets against a table edge so that they fan out and measure the fan's width compared with a fixed number of sheets.",
     "Compare the thickness of one hair with one sheet by laying a hair across a pile of sheets and measuring the small bump."
    ],
-   "your_turn": "Find your own way to measure something thinner than your ruler can show. What does your method need to be careful about? Why does using many things together make a small thing measurable?"
+   "your_turn": "Find your own way to measure something thinner than your ruler can show. What does your method need to be careful about? Why does using many things together make a small thing measurable?",
+   "art": "A tidy flat-lay on a plain table of everything for \"Smaller than your ruler: measure the thickness of one sheet of paper\": school ruler with millimetre marks, pile of 100 or more sheets of paper, pencil, thin thread or a hair, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "quiz": [

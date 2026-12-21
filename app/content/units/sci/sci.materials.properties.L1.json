@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card says what a property is, and how you find one.",
-   "art": "A steel spoon and a folded cotton towel side by side, with four small hands around them: one pressing, one stroking, one bending, and an eye looking."
+   "art": "A steel spoon and a folded cotton towel side by side, with four small hands around them: one pressing, one stroking, one bending, and an eye looking.",
+   "tier": "req"
   },
   {
    "concept": "Hard and soft, rough and smooth",
@@ -90,7 +91,8 @@
     }
    ],
    "context": "This card is about what your thumb and fingers found in the Touch Hunt.",
-   "art": "A thumb pressing into a fluffy pillow, a thumb on a steel tumbler, a finger on a hairy coconut shell and a finger on a glass bottle."
+   "art": "A thumb pressing into a fluffy pillow, a thumb on a steel tumbler, a finger on a hairy coconut shell and a finger on a glass bottle.",
+   "tier": "req"
   },
   {
    "concept": "Bendy and stiff: shape matters too",
@@ -113,7 +115,8 @@
     }
    ],
    "context": "This card is about the paper bridge test, where you folded paper to make it stiff.",
-   "art": "Two paper bridges between two stacks of books: a flat sheet sagging under one coin, and a zigzag-folded sheet holding a pile of coins."
+   "art": "Two paper bridges between two stacks of books: a flat sheet sagging under one coin, and a zigzag-folded sheet holding a pile of coins.",
+   "tier": "rec"
   },
   {
    "concept": "Why a smooth thing shines",
@@ -136,7 +139,8 @@
     }
    ],
    "context": "This card says why some things shine. It is what you found in the Torch Spot Test.",
-   "art": "Two side-by-side pictures: torch light hitting a smooth plate and bouncing off as one neat beam, and torch light hitting a bumpy cloth and scattering in many little arrows."
+   "art": "Two side-by-side pictures: torch light hitting a smooth plate and bouncing off as one neat beam, and torch light hitting a bumpy cloth and scattering in many little arrows.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -480,7 +484,8 @@
      },
      "parent": "Let your child say their own idea first. Then say the explanation: smooth surfaces reflect light back in one direction."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Torch Spot Test: which things are shiny, and why?\": torch, steel plate, small mirror with a frame or smooth edges, flat sheet of kitchen foil, sheet of newspaper, cotton hanky or towel, wooden spoon or rolling pin. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -618,7 +623,8 @@
       "why": "The paper was the same material. Folding it into a zigzag changed its shape, and that made it stiff."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Paper Bridge: can a fold make paper stiff?\": 2 sheets from an old notebook, books, about 20 coins of the same kind. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -699,7 +705,8 @@
       "why": "A soft thing changes shape when you press it. A hard thing does not."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Touch Hunt: find a hard, soft, rough and smooth thing\": basket, 4 small paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -782,7 +789,8 @@
       "why": "A smooth surface has no bumps big enough to push up into the crayon, so the colour comes out plain."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crayon Rubbings: catch the bumps on paper\": thin paper, crayon with the paper wrapper taken off, things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -857,7 +865,8 @@
       "why": "Both are steel. A thin piece of a material bends more easily than a thick piece."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Gentle Bend: bendy or stiff?\": things. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "old1",
@@ -960,7 +969,8 @@
      ],
      "parent": "If you cannot hear a difference, turn the volume up one step and try again. A thick cushion nearly always quietens the sound more than a thin cloth."
     }
-   ]
+   ],
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a steel spoon, a steel tumbler, a wooden spoon, a plastic box, a small clay pot, a folded cloth and a phone, set in a row for knocking."
   }
  ],
  "games": [
@@ -1085,15 +1095,27 @@
      "items": [
       {
        "f": "A steel tumbler",
-       "b": "Clues: hard, smooth, shiny, stiff."
+       "b": "Clues: hard, smooth, shiny, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pillow",
-       "b": "Clues: soft, smooth, dull, bendy."
+       "b": "Clues: soft, smooth, dull, bendy.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut shell",
-       "b": "Clues: hard, rough, dull, stiff."
+       "b": "Clues: hard, rough, dull, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana leaf",
@@ -1105,35 +1127,67 @@
       },
       {
        "f": "A doormat",
-       "b": "Clues: rough, hard, dull, a little stiff."
+       "b": "Clues: rough, hard, dull, a little stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mirror",
-       "b": "Clues: hard, very smooth, very shiny, stiff."
+       "b": "Clues: hard, very smooth, very shiny, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber chappal",
-       "b": "Clues: bendy, a little soft, dull."
+       "b": "Clues: bendy, a little soft, dull.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clay pot",
-       "b": "Clues: hard, a little rough, dull, stiff."
+       "b": "Clues: hard, a little rough, dull, stiff.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cotton towel",
-       "b": "Clues: soft, a little rough, bendy, dull."
+       "b": "Clues: soft, a little rough, bendy, dull.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of kitchen foil",
-       "b": "Clues: very bendy, smooth, shiny."
+       "b": "Clues: very bendy, smooth, shiny.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden spoon",
-       "b": "Clues: hard, stiff, dull, a little rough."
+       "b": "Clues: hard, stiff, dull, a little rough.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Still water in a bucket",
-       "b": "Clues: soft, smooth, shiny when still."
+       "b": "Clues: soft, smooth, shiny when still.",
+       "img": {
+        "src": "media/cards/properties-L1-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }
@@ -1294,7 +1348,8 @@
      "kid": "Stick on something shiny and something dull. Show your book to someone and tell them about it.",
      "wait": "The next day."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Feel Book: one property a day\": 4 sheets of paper, glue or tape, small bits, pencil or pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1369,7 +1424,8 @@
      "say": "Which mirror shows your face best? Why do you think that one works best?",
      "kid": "Look at your face in each mirror, one after the other."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Mirror for a Doll\": kitchen foil, piece of cardboard, steel lid or a steel spoon, black paper and cling film or a clear plastic sheet, small dark bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

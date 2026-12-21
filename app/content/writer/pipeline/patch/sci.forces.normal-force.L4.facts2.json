@@ -1,0 +1,19 @@
+{
+ "unit": "sci.forces.normal-force.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Feynman Lectures, volume 1, the chapter on the characteristics of force, on the circular definition of force: not re-searched in the second pass because the shared web search quota ran out.",
+    "Mach 1883 and Hertz 1894 as described: not re-searched in the second pass because the shared web search quota ran out.",
+    "Earthworm bristles gripping the burrow, mushrooms pushing through tar, and roots turning at obstacles: not re-searched in the second pass because the shared web search quota ran out."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 4 confirmed (the Vaisheshika Sutra on falling when there is no contact, Dyson and Lenard 1967 with the exclusion principle, the Earth and Moon balance point, and the lift numbers, which are a worked illustration), 0 corrected, 0 softened, 3 left."
+  }
+ ]
+}

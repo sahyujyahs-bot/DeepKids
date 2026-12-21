@@ -44,7 +44,7 @@
    "term": "Form of energy",
    "meaning": "One of the ways we notice energy: movement, heat, light, sound, electrical, or stored.",
    "example": "A ringing bell shows energy in the form of sound.",
-   "art": "Six small pictures in a row: a rolling ball, a hot cup, a lamp, a bell, a plug and a stretched rubber band."
+   "art": "Six small pictures in a row: a rolling ball, a hot cup, a lamp, a bell, a plug and a stretched rubber band. Each has one very short label for its form of energy: MOVEMENT, HEAT, LIGHT, SOUND, ELECTRICAL, STORED."
   },
   {
    "term": "Movement energy",
@@ -133,7 +133,8 @@
     }
    ],
    "art": "A carrom striker stopped beside a coin that is sliding away, and below it the same coin at rest with small warmth lines under it.",
-   "context": "This card gives the two words of the lesson, transfer and change, and shows how to tell them apart in anything you watch."
+   "context": "This card gives the two words of the lesson, transfer and change, and shows how to tell them apart in anything you watch.",
+   "tier": "req"
   },
   {
    "concept": "An energy chain: follow the energy",
@@ -148,7 +149,8 @@
    "perspectives": [],
    "art": "A row of six boxes joined by arrows: a sun, a paddy plant, a plate of idlis, a child's arm, a ball in the air, and a patch of warm ground.",
    "context": "This card shows how to draw the path of energy as a chain of boxes and arrows, so that you can do it for anything at home.",
-   "one_view": "A chain is an agreed way of drawing, and the closer look, that every link also leaks warmth sideways, is given in the cards on spread-out energy."
+   "one_view": "A chain is an agreed way of drawing, and the closer look, that every link also leaks warmth sideways, is given in the cards on spread-out energy.",
+   "tier": "req"
   },
   {
    "concept": "Inside a torch: stored, then electrical, then light",
@@ -171,7 +173,8 @@
     }
    ],
    "art": "A cut-away torch showing two cells, a metal strip, a switch and an LED, with arrows marked stored, electrical, light and a small wavy arrow marked warmth.",
-   "context": "This card follows the energy through a torch, the first of the three everyday things in this lesson."
+   "context": "This card follows the energy through a torch, the first of the three everyday things in this lesson.",
+   "tier": "req"
   },
   {
    "concept": "Inside a kettle: electrical energy becomes heat",
@@ -186,7 +189,8 @@
    "perspectives": [],
    "art": "A cut-away electric kettle with a glowing coil at the bottom, rising loops in the water, small sound rings, a warm wall and steam from the spout, each with its own arrow.",
    "context": "This card follows the energy through an electric kettle, the second of the three everyday things in this lesson.",
-   "one_view": "Measurements on kettles in many laboratories agree about where the energy goes, and no tradition of science gives a different account."
+   "one_view": "Measurements on kettles in many laboratories agree about where the energy goes, and no tradition of science gives a different account.",
+   "tier": "req"
   },
   {
    "concept": "A marble rolling down a slope: stored energy becomes movement",
@@ -201,7 +205,8 @@
    "perspectives": [],
    "art": "A marble shown at three places on a card ramp, with a tall bar marked stored at the top, equal bars in the middle, and a tall bar marked movement at the bottom.",
    "context": "This card explains what happens to the energy of a ball on a slope, the third everyday thing in this lesson, and the heart of the Marble and the Cup test.",
-   "one_view": "The amounts have been measured since Galileo rolled balls down slopes in the early 1600s and are agreed. Where the stored energy of a lifted thing sits is still discussed, and that question belongs with stored energy."
+   "one_view": "The amounts have been measured since Galileo rolled balls down slopes in the early 1600s and are agreed. Where the stored energy of a lifted thing sits is still discussed, and that question belongs with stored energy.",
+   "tier": "rec"
   },
   {
    "concept": "Work: a push that moves a thing transfers energy",
@@ -228,7 +233,8 @@
     }
    ],
    "art": "A child lifting a bucket on a rope beside another child leaning on a wall, with a tick and the word work beside the first and a cross beside the second.",
-   "context": "This card gives the scientist's meaning of work, which is one of the main ways energy passes from one thing to another."
+   "context": "This card gives the scientist's meaning of work, which is one of the main ways energy passes from one thing to another.",
+   "tier": "rec"
   },
   {
    "concept": "Why things stop: friction changes movement into warmth",
@@ -251,7 +257,8 @@
     }
    ],
    "art": "A paper cup at rest on a table, with a magnified circle under it showing the fibres of the cup and the table jiggling.",
-   "context": "This card answers the question the Marble and the Cup test leaves you with: where does the energy go when the cup stops?"
+   "context": "This card answers the question the Marble and the Cup test leaves you with: where does the energy go when the cup stops?",
+   "tier": "rec"
   },
   {
    "concept": "Energy can travel without any thing travelling with it",
@@ -266,7 +273,8 @@
    "perspectives": [],
    "art": "A drum on the left and an ear on the right, with rings of air between them, and one small dot of air shown shaking back and forth in its place.",
    "context": "This card explains how energy crosses a gap, as sound or as light, and why the String Phone and the Coin Line work.",
-   "one_view": "How waves carry energy has been measured closely for sound and for light, and the older idea that light needs an unseen filling of space to travel through was given up after tests that began in 1887."
+   "one_view": "How waves carry energy has been measured closely for sound and for light, and the older idea that light needs an unseen filling of space to travel through was given up after tests that began in 1887.",
+   "tier": "opt"
   },
   {
    "concept": "Useful energy and spread-out energy",
@@ -293,7 +301,8 @@
     }
    ],
    "art": "An energy flow diagram for an old bulb and an LED bulb side by side, the first with a thin light arrow and a fat heat arrow, the second with a much fatter light arrow.",
-   "context": "This card sorts the energy coming out of a machine into the part we wanted and the part that spread out, and shows how to draw it."
+   "context": "This card sorts the energy coming out of a machine into the part we wanted and the part that spread out, and shows how to draw it.",
+   "tier": "rec"
   },
   {
    "concept": "Energy is never used up: it spreads out",
@@ -320,7 +329,8 @@
     }
    ],
    "art": "A torch cell on the left with a bright glow, and on the right the same room filled with a faint even glow and the cell grey, with an equals sign between them.",
-   "context": "This card states the main rule of the lesson, and explains why we can run short of fuel even though energy is never destroyed."
+   "context": "This card states the main rule of the lesson, and explains why we can run short of fuel even though energy is never destroyed.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings are energy changers too",
@@ -335,7 +345,8 @@
    "perspectives": [],
    "art": "A leaf, a parrot with a guava, a firefly and a child speaking, each with one arrow coming in and two or three arrows going out, labelled with forms of energy.",
    "context": "This card shows that energy transfers and changes happen inside living beings as well as machines.",
-   "one_view": "These energy changes have been measured in many living beings and are not in dispute among biologists."
+   "one_view": "These energy changes have been measured in many living beings and are not in dispute among biologists.",
+   "tier": "opt"
   },
   {
    "concept": "What do physicists mean by energy?",
@@ -366,7 +377,8 @@
     }
    ],
    "art": "A child's slate with a column of sums for speed, height, warmth and sound, a line drawn under them, and the same total written twice with a question mark beside it.",
-   "context": "This card says honestly what scientists mean by the word energy, and what they still do not know about it."
+   "context": "This card says honestly what scientists mean by the word energy, and what they still do not know about it.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -848,7 +860,8 @@
      "think": "You gave the marble its height with your arm. Where did your arm get that energy, and where is that energy now?",
      "context": "In this step, you say what the results show, and then you ask where the energy went when the cup stopped."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Marble and the Cup: does twice the height give twice the push?\": glass marble, strip of stiff card 30 centimetres long and 8 centimetres wide, pile of books about 10 centimetres high, paper cup, ruler, scissors, smooth table or floor with 60 centimetres of clear space. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -979,7 +992,8 @@
      "think": "A swing in the park also runs down. What would you change to make it keep going longer?",
      "context": "In this step, you compare the two counts and say where the energy of the swing went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Tired Swing: does a sail make a pendulum run down sooner?\": cotton thread about 80 centimetres long, bunch of three keys on a ring, old postcard or a piece of thin card about 10 by 15 centimetres, sticky tape, strip of paper 50 centimetres long, table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1099,7 +1113,8 @@
      "think": "Can you think of something that happens with no transfer and no change of energy at all?",
      "context": "In this step, you learn the words transfer and change, and sort the five tests."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pass It or Change It? Five quick tests on a table\": coins of the same kind, torch, ball of atta dough the size of a lemon, smooth table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1205,7 +1220,8 @@
      "think": "Is the energy in the hot water useful energy or spread-out energy when you forget the tea and it goes cold?",
      "context": "In this step, you follow the energy forwards, after the kettle's job is done."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Kettle Watch: draw the energy with wide and thin arrows\": electric kettle with two cups of water in it, paper and two colour pencils, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1295,7 +1311,8 @@
      "think": "After a few seconds the last coin stops too. Where is the energy of your flick then?",
      "context": "In this step, you explain how energy got through the coins, and link it to sound."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Coin Line: send energy through coins that stay still\": coins of the same kind, ruler, smooth table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1395,7 +1412,8 @@
      "think": "A loose thread carries no whisper. What is different about a tight one?",
      "context": "In this step, you draw the energy chain of the string phone."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The String Phone: can sound energy travel along a thread?\": paper cups, cotton thread about 4 metres long, pointed pencil, short pieces of matchstick or two paper clips, second person. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1490,7 +1508,8 @@
      "think": "All three chains end in spread-out warmth. Can you invent a chain that does not?",
      "context": "This is the third day of the Chain Diary. You add a living chain and compare all three."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chain Diary: three days, three energy chains\": strips of paper about 30 centimetres long, pencil and a red colour pencil, large sheet of paper or an old calendar page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1587,7 +1606,8 @@
      "think": "Could any top spin for ever? What would have to be true?",
      "context": "In this step, you say what worked and where the energy of the spin went."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Long Spin: build a top that keeps its energy longest\": stiff card from a cereal box, matchstick, coins, plastic bottle cap and a marble, steel plate, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

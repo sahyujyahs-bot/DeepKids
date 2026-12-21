@@ -1,0 +1,300 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Keep adding load past the elastic limit, and the material at last breaks. A steel wire first grows thin at one place, called a neck, and then snaps there. A rubber band becomes very stiff near the end of its stretch and then breaks all at once. The broken ends fly back fast. This is why you never stretch a band to more than twice its unloaded length. A snapping band can hit an eye and hurt it badly, so keep every face away from the line of the band. So a growing pull has three parts. For small pulls, the stretch is proportional to the pull, and the spring returns. For bigger pulls, the spring stays longer. For the biggest pulls, the spring breaks. Hooke's law is a rule about the first part only."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A cotton sewing thread snaps under a pull of some newtons. A nylon fishing line of the same thickness usually holds more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "A spring stretched by 2 centimetres has a huge number of gaps, one after another along its wire, sharing that stretch. Each gap changes by a tiny fraction of its size."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "Some think the two men reached the idea separately. Some historians read notes among Hooke's papers as showing that he worked on spring watches early. The notes do not prove that his first design worked. The question of who was first stays open."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Long before Hooke, thinkers in India had noticed springiness and given it a name. Vaisheshika is a school of Indian philosophy that began with the teacher Kanada. Its thinkers made careful lists of the qualities that things have, such as colour, weight and fluidity. Prashastapada, a thinker of the school who lived about 1,500 years ago, listed a quality called samskara in three kinds. One kind is sthitisthapaka. The word means 'setting back into its state'. It is the quality that brings a bent or stretched thing back to its first shape. A bent branch and a drawn bow were the usual examples. The name fits what a spring does. A name is not yet an explanation, though. Hooke added a number to the quality, and atoms later gave a cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "They made steel in small clay pots in what are now Tamil Nadu, Karnataka, Telangana and Andhra Pradesh. Their steel was traded across Asia for blades. Their blades were prized in many lands. The makers learned how to make good steel by trial, long before anyone measured a stiffness."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "About 1,500 years ago for Prashastapada's list of qualities, 1676 to 1807 for Hooke and Young, and the 1900s for atoms"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.9.hint",
+   "value": "Think about what Hooke gained and lost by waiting two years. Think also of old crafts such as wootz steel, whose methods passed from maker to maker in workshops."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Sona, a monk, was pushing himself extremely hard in his practice. The Buddha asked him about the veena he once played. A string that is too tight does not sound right. A string that is too slack does not sound right either. The music comes from the middle."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A tendon stores energy at each stride and gives it back at the next. A heart fills and squeezes. A bamboo bends in a storm and stands again. Living beings are not one fixed shape. They are stretched and they return, all day, inside limits."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A band that snaps flicks back and can hurt an eye badly. Use a thin band. Stretch it to no more than double its first length. Keep faces to the side and keep the cup over a soft place. Check for a latex allergy first. Paper clips, thread loops and burst band pieces are choking risks for small children, so an adult picks them up at once. If the band is too weak or too strong, join two bands side by side or in a chain. You can also use a small thin spring from a shop, with paper clips as weights."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Use thin bands, never stretched to more than double, and stand to one side. A snapping band can hurt an eye, so keep every face away from the line of the band. Check for a latex allergy first, and pick up every broken piece at once."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Stretch the band and the hair elastic only a little, with every face away from the line of the band, because a snapping band can hurt an eye. Each thing pushes back against the change. A spoon bends too, but far too little for you to see."
+  },
+  {
+   "op": "set",
+   "path": "spotted.4.text",
+   "value": "Watch the dial of a weighing machine at a pharmacy or station when someone steps on it. Notice that the dial overshoots and settles."
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.why",
+   "value": "A straight line shows equal extra stretches for equal extra pulls. A bend shows they change, so the band does not follow the rule over that part. This is a result about rubber, not a mistake."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.why",
+   "value": "A band's extra stretches are not equal, so halfway is only a guess. A real weight of 150 millilitres, about 1.5 newtons, gives the true mark."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "A rubber band holds a cup, and you add water in equal amounts. Does the band stretch the same amount for each pour, and can you turn it into a scale that weighs a small fruit?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "One thing changes: the water in the cup, 50 millilitres at a time. The band, the cup, the hook, the paper strip and the way you read the mark all stay the same. Wait 30 seconds after each pour, because a band keeps stretching slowly. Mark the end of the band at the same part of the loop each time. Do the whole climb once, then climb a second time to check that the marks come out near the same places."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.results_table.3",
+   "value": "Extra stretch since the pour before (centimetres)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you hang a cup from a rubber band, add water a little at a time and mark the band each time. You then use your marks as a scale for weighing a small fruit, and check the scale against water you know."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.caption",
+   "value": "2. Pour 50 millilitres of water, wait 30 seconds and mark the end of the band. Do this for each pour."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.ask.0.good.0",
+   "value": "Guesses are fine. A good one gives a reason, such as the band stretching the same extra amount each time, or the band getting stiffer."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Pour 50 millilitres into the cup. Wait 30 seconds, then mark the end of the band on the strip. Write the total water beside the mark. Repeat with 50 more each time, up to 250 or 300 millilitres. Stop sooner if the band is twice its first length."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.say",
+   "value": "Each time, we wait 30 seconds and then mark. A band keeps stretching slowly, so we wait the same time for every pour."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Take the cup off and set the strip flat. Measure each mark down from the zero mark. Write the lengths in the table. In the last column, write how much each pour added to the stretch before."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.say",
+   "value": "Which pours added the most stretch? Which added the least?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.kid",
+   "value": "Measure each mark from zero. Fill the table. Work out the extra stretch from each pour."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.ask.0.q",
+   "value": "Look at the extra stretch from each pour. Where is it small, and where is it nearly equal each time?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.ask.0.good.0",
+   "value": "A good answer finds small extra stretches at the start, nearly equal ones in the middle and small ones again at the end, for many bands."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "A band is partly a spring and partly like slow honey, so your numbers may not match anyone else's. The unequal extra stretches are the result, not a mistake."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Draw the graph. Put the pull in newtons along the bottom and the stretch up the side. Mark a dot for each pour. Join the dots with a smooth line. The line is usually curved. Colour the part where it is nearly straight."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.say",
+   "value": "We write newtons beside the marks. Halfway marks are safe only where the extra stretches are equal."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "This is the part that goes wrong. One band is either too stiff for the leaf or too weak for the heavy load."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try a creative way. Make a second strip for a much smaller range. Chain two bands, hang the cup and add water 10 millilitres at a time, which is about 0.1 newtons. Mark each pour and label it in newtons."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.kid",
+   "value": "Chain two bands. Add water 10 millilitres at a time. Mark each pour in newtons."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Use a chain of bands and 10 millilitres at a time for the light things, and a bundle of bands side by side for the heavy things."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9.b",
+   "value": "The spring may stay longer for good, so the zero moves and the gaps between marks may change. Later readings can look sure and be wrong. The seller should check the scale with a known weight, or use a different one for heavy loads."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.b",
+   "value": "Any guess from 6.5 to 8 centimetres earns a point. In the middle each extra 100 millilitres adds about 2.3 to 2.8 centimetres, and the extra shrinks near the end. A guess of 6.8 or 7.1 is a good one. Defend your guess with these numbers."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.19.b",
+   "value": "At 3 centimetres. The gaps between a steel spring's marks are equal, so halfway is right. On a band the gaps are not equal, so you must hang a real weight to find the mark."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.why",
+   "value": "The rule needs equal extra stretch for each extra newton. 2, 4, 9 and 1, 3, 6 grow by uneven amounts."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.pairs.2.1",
+   "value": "Check if the gaps are equal"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.why",
+   "value": "The rule works in both directions. It also tells you where halfway marks are safe, which is where the gaps are equal."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "Put the stages of making a spring scale in order."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.why",
+   "value": "We start from zero. Then we fix points with weights we know. Then we check the gaps, and only then fill the gaps, so that a new weight can be read."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Your band scale shows 1.4 newtons when you hang 150 millilitres of water, which should pull with about 1.5 newtons. What would you say about the scale, and what does a reading of 2.0 newtons then mean?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": "The scale has an error of about 0.1 newtons, because it reads 1.4 where it should read 1.5. A reading of 2.0 newtons then means a weight between about 1.9 and 2.1 newtons. Say the error every time you use the scale."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.why",
+   "value": "A home-made scale is trusted only after it is checked with a known weight, and its error is stated with every reading."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "After an overload, the empty scale already reads 0.3 newtons. What does a 5 newton bag read if only the zero moved?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.a",
+   "value": "5.3 newtons if only the zero moved. If the gaps between marks changed too, it could read another number, so check at more than one weight."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.why",
+   "value": "Checking at two weights shows if the gaps changed as well as the zero."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Draw a rubber band graph: small extra stretches at the ends, equal ones in the middle. Colour the straight part."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.why",
+   "value": "The straight middle is where equal marks are fair. Beyond it the gaps are not equal, so check with water you know."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "Hang 1 bag, then 2, then 3, up to the top mark, and write each reading. A scale that reads right will show equal gaps and numbers near the known weights. If the readings are off by the same amount, the zero moved. If the gaps differ, the spring changed."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.why",
+   "value": "The answer tests the scale at several known weights, not at one, because the zero and the gaps can fail separately."
+  },
+  {
+   "op": "set",
+   "path": "buy.2.why",
+   "value": "To pour 50 millilitres of water at a time exactly."
+  },
+  {
+   "op": "set",
+   "path": "warmup.4.a",
+   "value": "The extra stretches are small, because the band is slow to start stretching."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The example band numbers (2.0, 4.8, 6.1, 7.1 centimetres) are illustrative; real bands differ.",
+    "A thin 30 centimetre plastic ruler across a 20 centimetre gap should dip about 1 centimetre for each newton by calculation (it may be 1 to 3 centimetres); not tried.",
+    "Rubber band safety: a thin band, double length at most, faces away from the line of the band (eye injury), latex allergy checked.",
+    "Kayiru kattil as the Tamil name for a rope cot, and wootz steel made in Telangana as well as Tamil Nadu, Karnataka and Andhra Pradesh: ask a Tamil speaker and a metallurgy source."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 12 Dec 2026: 9 verify items checked. Fine: sthitisthapaka as one of three kinds of samskara in Prashastapada's Padarthadharmasamgraha (Sanskrit text and Sanskrit dictionaries agree; bow and bent branch are his examples; Prashastapada about the 4th to 6th century CE); Hooke's letters to Newton of 1679 to 1680 on an inverse-square pull (Oxford DNB, Trinity College archive); no portrait of Hooke is known (Royal Society); Huygens' 1675 spring watch made in Paris by Thuret and Hooke's earlier claim (Oxford DNB, Antiquarian Horology); equator gravity difference by calculation. Softened: Sona's bleeding feet removed (not in AN 6.55); wootz sword wording; the nylon and cotton thread comparison; a source-based change to how Sthitisthapaka is described (a kind of samskara). Still to check: the Tamil word and the Telangana wootz line, and the home trials. Reviewed 12 Dec 2026: 'step' replaced by plain words, eye warning added for stretched bands, two worksheet items made fresh (one repeated a quiz item)."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Are Clouds Made Of?",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "DigBbR3FeP8",
+    "why": "To see how water vapour in rising air cools and turns into tiny drops that make a cloud."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Types of Clouds | Learn all about 10 types of clouds",
+    "channel": "Learn Bright",
+    "mins": 5,
+    "youtube": "jKBgoX1vGnE",
+    "why": "To see the ten main kinds of cloud and how to tell them apart by their shape and height."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Are Rain Droplets Formed? | WATER CYCLE",
+    "channel": "The Dr. Binocs Show | Peekaboo Kidz",
+    "mins": 6,
+    "youtube": "LkGvA0WZS5o",
+    "why": "To see how small cloud drops join together until they are heavy enough to fall as rain."
+   }
+  }
+ ]
+}

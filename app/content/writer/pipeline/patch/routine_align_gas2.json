@@ -1,0 +1,30 @@
+{
+ "unit": "sci.states.gas-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.7.p",
+   "value": "A trekker from the plains stays some weeks in Leh. How does her body cope with the thin air?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "A trekker from the plains and a Tibetan highlander both live high up. Which is true?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.opts",
+   "value": [
+    "Many highlanders cope without many extra red blood cells; trekkers make more",
+    "Everyone copes in the same way, by breathing faster",
+    "Only trekkers can adjust, and highlanders cannot",
+    "Thin air is no problem for anyone after one night"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "Opened, a fizzy drink bubbles. Left in a hot room, it goes flat faster. Explain both."
+  }
+ ]
+}

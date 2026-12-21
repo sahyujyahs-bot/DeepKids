@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sound.doppler-and-shock.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Doppler Effect explained visually",
+    "channel": "ScienceClic English",
+    "mins": 3,
+    "youtube": "Ur3F-JLdq_Q",
+    "why": "To see waves crowded in front of a moving siren and spread out behind it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "The sonic boom problem - Katerina Kaouri",
+    "channel": "TED-Ed",
+    "mins": 6,
+    "youtube": "JO4_VHM69oI",
+    "why": "To see the cone of shock waves that trails a fast aircraft and makes a sonic boom."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How do Bats Hunt Their Prey?| Top Bat | BBC Earth",
+    "channel": "BBC Earth",
+    "mins": 3,
+    "youtube": "p08Y0oRAX3g",
+    "why": "To see a bat make calls and listen for the echoes that find an insect in the dark."
+   }
+  }
+ ]
+}

@@ -83,7 +83,7 @@ and may have `art`.
 | 11 | `projects` | `[{id, title, days, mins, materials:[{item, qty, buy}], safety, schedule:[{day, mins, what}], flow:[step], record}]` | `days` > 1 makes the planner bring it back each day until done |
 | 12 | `experiments` | same as projects, plus `{question, predict, fair_test, results_table}` | |
 | 13 | `activities` | same as projects | many per unit, each with its own flow |
-| 14 | `videos` | `[{title, channel, youtube, mins, why, check}]` | top 3, not necessarily made for children, accurate to the unit; `youtube` is the video id (embedded); `check` says what was verified and what to verify |
+| 14 | `videos` | `[{title, channel, youtube, mins, why, check}]` | every video that fits the unit (no fixed number), Khan Academy videos that teach its ideas included, not necessarily made for children, accurate to the unit; `youtube` is the video id (embedded); `check` says what was verified and what to verify |
 | 15 | `quiz` | `[item ≥10]`, mostly mcq, each tagged with an `outcome` | a wrong answer adds the unit to the refresher list and lowers topic-level mastery |
 | 16 | `applications` | `["Where this idea is used"]` | |
 | 17 | `spotted` | `[{text, art}]`: where to spot it around us, in India | |
@@ -98,14 +98,16 @@ and may have `art`.
 | 26 | `roots` | the philosophical and spiritual context: the three questions, the One becoming the many, 2–3 exact teachings, where science meets them, an honest other view, a short practice, open questions | format and rules in `app/content/PHILOSOPHY.md` |
 | – | `how_we_found_out` | `{story, who, when, wrong_idea}`: how people really found this out, 80–200 words, including an idea people once held that turned out wrong and how it was shown wrong | card; real people and dates only |
 | – | `warmup` | `[{q, a}]`: 5–10 quick questions for the cross-unit daily game series | the day starts with jokes, the song and this game |
-| – | `plan` | `{start_options[], default_order[], core[], spine[]}` | see below |
+| – | `plan` | `{start_options[], default_order[], core[]}` | see below |
 
-## The spine (core path) and going deeper
-A Class 3 year has about 135 hours of science and about 146 units, so the planner teaches each unit's **spine** by default and offers the rest as **Go deeper**.
-- `plan.spine` lists the part ids taught by default, in order. It fits **2 sessions** of the class's daily minutes (Class 3: about 80–90 minutes in total).
-- The spine is chosen by the DeepKids method, never by the textbook. It always holds: something to notice or do first (`intro` or a short activity), **one real investigation** (an experiment of at least 20 minutes whose result the child does not know beforehand; a demonstration or act-out does not count), the key explanation (`explanations`), `roots` (with its deep truth), and a short check (`quiz`). Add the story only if it fits.
-- Every experiment's `predict` asks for a guess and the reason for it ("…and why do you think so?"). The explanation comes after the child's claim and evidence (WRITING.md rule 17).
-- Board coverage is handled by which units are in the year, not by the spine. Everything not in the spine is still fully written and offered when the child is curious, when there is time, or as weekend projects.
+## Required, recommended and optional parts
+
+Every part of a unit is tiered by the build (`unit_parts` in `app/build/combined/build.py`); nothing is listed by hand and there is no session limit. The app shows a unit until its **required and recommended** parts are done, however many days that takes, and lets families filter to those or to the optional ones.
+
+- **Required:** `intro`, `explanations`, `quiz`, the first experiment, the first activity, and any part a quiz question needs (its `how`).
+- **Recommended:** `roots` (with its deep truth), `big_questions`, `terms`, `how_we_found_out`.
+- **Optional:** everything else. It is still fully written.
+- What a family does first must work in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Garden and park activities are welcome later, marked "if you have a garden or a park nearby". Put lead times in the plan.
 
 ## How the app runs a unit
 - **Landing page:** everything in the unit, grouped, with a **Start** button.

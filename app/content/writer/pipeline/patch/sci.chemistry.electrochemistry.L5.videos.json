@@ -1,0 +1,41 @@
+{
+ "unit": "sci.chemistry.electrochemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Do Batteries Work? (With Narration)",
+    "channel": "Mocomi Kids",
+    "mins": 2,
+    "youtube": "gWKOjncBMCQ",
+    "why": "To see how a battery's chemicals push electrons round a circuit.",
+    "check": "Animation only; no wiring shown. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Rust: Prevention & Treatment",
+    "channel": "FuseSchool",
+    "mins": 5,
+    "youtube": "jQoE_9x37mQ",
+    "why": "To see how rust is stopped, the idea behind the foil and nail test.",
+    "check": "Secondary-school channel; a little advanced. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How can we recycle Lithium ion batteries?",
+    "channel": "Climate Club",
+    "mins": 7,
+    "youtube": "Bhs6v7_Buvw",
+    "why": "To see why used batteries must be recycled and not thrown away.",
+    "check": "Small channel; check the facts and that nothing is shown being burnt. Not watched."
+   }
+  }
+ ]
+}

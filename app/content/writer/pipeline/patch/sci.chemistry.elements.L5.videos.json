@@ -1,0 +1,29 @@
+{
+ "unit": "sci.chemistry.elements.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Periodic Table Explained: Groups, Periods and Element Families",
+    "channel": "Next Generation Science",
+    "youtube": "2fHwiEhra3M",
+    "mins": 3,
+    "why": "To see how the periodic table is a map, with rows, columns and families.",
+    "check": "Found by search: \"The Periodic Table Explained: Groups, Periods and Element Families\" by Next Generation Science, 3 minutes, 16 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Marguerite Perey and the Element That Vanished in 22 Minutes",
+    "channel": "Stories of Time",
+    "youtube": "doaFHp12lDI",
+    "mins": 6,
+    "why": "To hear how a woman scientist found francium, one of the last elements to be discovered.",
+    "check": "Found by search: \"Marguerite Perey and the Element That Vanished in 22 Minutes\" by Stories of Time, 6 minutes, 2 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

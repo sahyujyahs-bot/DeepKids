@@ -1,0 +1,67 @@
+{
+ "unit": "sci.senses.more-senses.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A European robin weighs about as much as five one-rupee coins. Many robins fly hundreds of kilometres south each autumn, mostly at night. How do they hold their course? In the 1960s the German scientists Wolfgang Wiltschko and Roswitha Wiltschko kept robins in funnel-shaped cages indoors. At migration time each robin kept hopping towards the side of the cage that faced her journey. The robins could not see the sky. Then the scientists placed large wire coils around the cage and turned the magnetic field. The robins turned with the field. A later test gave a surprise. The robin's compass does not tell north from south as ours does. It responds to the tilt of the field. The bird can tell 'towards the pole' from 'towards the equator'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A magnet pulls a steel pin without touching it. The space around a magnet in which this pull acts is called a magnetic field. The Earth itself is a huge, weak magnet, because of hot liquid iron moving deep inside it. The Earth's field reaches every forest, sea and city. A compass needle is a small magnet that is free to turn, and it lines up with the Earth's field. The field has a direction, and it also has a tilt. Near the southern tip of India, the field runs almost level with the ground. In Delhi the field dips into the ground at a slope of about 40 degrees. Near the North Pole the field points almost straight down. So the tilt changes with how far north or south you are."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "The psychologist Wolfgang Köhler reported a test like this in 1929, with made-up words such as 'takete'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Now we turn to the brain. A nerve signal from the eye and a nerve signal from the ear look the same. Each is a quick pulse of electricity. The brain tells them apart by which nerve brought the signal and where that nerve ends. Signals that arrive at the back of the brain are treated as sight. Signals that arrive at the sides are treated as sound. In the 1960s the doctor Paul Bach-y-Rita tested how far this goes. He built a chair with a grid of small blunt pins against the sitter's back. A camera turned a picture into a pattern of pokes. Blind people practised with the chair. After practice they reported sensing objects out in front of them, and not on their backs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "For light there is the eye, and for sound there is the ear. For magnetism, nobody has yet found the sensor for certain in any animal. There are two main guesses. The first is tiny crystals of a magnetic mineral called magnetite. Inside a cell they might turn like compass needles and tug on the cell. The second guess is a protein in the bird's eye called cryptochrome. Light changes this protein, and the change may go slightly differently depending on the direction of the magnetic field. The second guess depends on quantum physics, the science of the very smallest things. This idea is only about how a molecule reacts to light, and it says nothing about minds."
+  },
+  {
+   "op": "set",
+   "path": "story.text.19",
+   "value": "'In many years,' said Zainab Aunty, 'a grown female may crawl up this same beach. She may sense it in a way that you cannot and I cannot. I would like to know what that is like for her.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Sound-Shape Match, most people should say that 'kiki' fits the spiky shape and 'bouba' the round one. Both words are made up and mean nothing. So the match does not seem to come from a lesson. It seems to come from a link between hearing a sound and seeing a shape that most brains already make. The senses are not separate rooms. They are joined before any word is learned."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Sound-Shape Match, you show the spiky shape and the round shape to at least ten people and ask which is kiki. Usually most give the same answer, whatever language they speak at home. If your group splits evenly, that is a result too. It may mean that your two shapes were not different enough."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Katha Upanishad 2.1.1; the Sabba Sutta wording; the Tolkappiyam grouping and its dating.",
+    "Kalmijn 1971: the sheet that blocked the field (agar let it through; a plastic film blocked it).",
+    "Bees positively charged and flowers negatively charged; the 2013 test used sugar water against a bitter quinine drink.",
+    "Lohmann loggerhead tank test: directions that keep hatchlings inside the North Atlantic gyre.",
+    "Bamboo pit viper in the Western Ghats; pit between eye and nostril.",
+    "Melanophila: sensors behind the middle legs, 'dozens' per pit (about 70); distance estimates from a few kilometres to over 100.",
+    "Ramachandran and Hubbard 2001: 95 in 100, American students and Tamil speakers; Cwiek 2022: 25 languages.",
+    "New York Declaration on Animal Consciousness, April 2024, wording.",
+    "Star-nosed mole: 22 feelers.",
+    "Delhi: magnetic dip about 40 degrees (check against a magnetic chart); the field is level near Thumba.",
+    "Robin weight (about 16 to 22 grams) compared with five one-rupee coins (about 3.8 grams each)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written as a deep part only. Non-human animals' senses are described by what they respond to and do, without claiming to know what the sensing is like for them, and the unknown inner side is said plainly. Quantum parallels are marked as parallels, not proof. Names of scientists are given for published work and listed to verify. Fact check 8 Dec 2026: 24 items checked. Corrected or softened: the 1.5 volt analogy replaced by the published figure of a few nanovolts per centimetre (5 nV/cm, from a search excerpt); Dijkgraaf and Kalmijn dated 'early 1960s'; the matsya yantra removed (name, text and date unclear); Sabba Sutta, Tolkappiyam and Katha lines given as paraphrase 'as commonly read'; last magnetic reversal worded 'nearly eight hundred thousand years'; platypus game card made distinct from the shark card. Other items are well-known published work written from memory and still need a person's check. Second fact check (11 Dec 2026): 11 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): four foundation cards were added so that no word is used before it is explained (electric charge, electric field, the Earth's magnetic field and its tilt, infrared light). The old first card was split into 'what a sense is' and 'each animal has her own senses'. The old second card, which held three kinds of signal at once, was replaced by the foundation cards. Heat senses now have their own card with pit vipers and fire beetles together. Review 12 Dec 2026: kiki and bouba test, eyes-shut north test (errors in compass points, 8 directions), the two connected maths sums (11 in 1,024; 0.1 and 0.02 seconds) recomputed and match. Corrected: robin weight, Delhi dip (about 40), Koehler's words, an 'observer' sentence that nothing explained, a story line that gave a turtle a picture of the beach. Soften: Bach-y-Rita practice time. Kalmijn 1971, Clarke 2013, Morley and Robert 2018, McGurk 1976, Shams 2000, Ernst and Banks 2002, Newman and Hartline 1981, Gracheva 2010, Wang 2019 and the New York Declaration 2024 agree with the papers as known to the reviewer."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sound.music.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "In Hindustani music a favourite ending is the tihai. A short phrase is played three times, and the very last stroke must fall on sam, the first beat of the next cycle. This takes a sum. Say the tihai starts on sam, the first beat. Take teental, with 16 beats. The next sam is beat 17, so the strokes and gaps must fill 17 beats. A phrase of 5 strokes with gaps of 1 beat works: 5 and 1 and 5 and 1 and 5 make 17. In Adi tala, with 8 beats, you need 9. A phrase of 3 strokes played three times with no gap gives 9. Carnatic players call such a three-fold ending a mora. A tihai that starts later in the cycle has fewer beats to fill: the beats left, plus one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "A grown-up's speaking voice is lower than 250 hertz."
+  }
+ ]
+}

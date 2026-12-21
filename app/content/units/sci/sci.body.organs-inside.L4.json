@@ -57,19 +57,19 @@
    "term": "Vagus nerve",
    "meaning": "A long nerve that runs from the brainstem down to the heart, lungs and gut. Its signals slow the heart. The name comes from a Latin word meaning wandering.",
    "example": "When you sit quietly, the vagus nerve sends steady signals to your heart, and your pulse stays lower.",
-   "art": "A long wandering nerve drawn from the base of a brain down past the lungs to the heart and stomach."
+   "art": "A long nerve drawn winding down from the base of a brain, past the lungs, to the heart and the stomach. The nerve in yellow, the organs in pink. Label: 'vagus nerve'."
   },
   {
    "term": "Brainstem",
    "meaning": "The part of the brain at the top of the neck, joining the brain to the spinal cord. It runs jobs you never think about, such as the rhythm of your breathing.",
    "example": "Cells in your brainstem keep you breathing while you are fast asleep.",
-   "art": "A side view of a head with the brainstem coloured at the base of the brain."
+   "art": "A side view of a head with the brainstem coloured at the base of the brain, joined to the spinal cord below. Label: 'brainstem'. Brain pale, brainstem in strong colour."
   },
   {
    "term": "Automatic",
    "meaning": "Something your body does by itself, without you deciding. Scientists also say involuntary.",
    "example": "Your heartbeat, the squeeze of your gut and the widening of your eye's pupil in the dark are automatic.",
-   "art": "A body outline with small gears turning inside the chest and tummy."
+   "art": "A body outline with small gears turning inside the chest and the tummy, to show things working by themselves. A small label: 'automatic'. Simple flat colours."
   },
   {
    "term": "Reflex",
@@ -111,7 +111,7 @@
    "term": "Adrenaline",
    "meaning": "A chemical that the body releases when you are excited, frightened or working hard. It makes the heart beat faster and harder.",
    "example": "Your heart thumps at the top of a roller coaster because adrenaline has reached it.",
-   "art": "Two small glands on top of kidneys sending tiny dots along a blood vessel to a heart."
+   "art": "Two small glands sitting on top of two kidneys, sending tiny dots along a red blood vessel that runs up to a heart. Arrows follow the vessel. Labels: 'adrenaline', 'heart', 'kidney'."
   },
   {
    "term": "Recovery",
@@ -132,7 +132,8 @@
     "A grown-up's resting pulse is usually lower, about 60 to 90."
    ],
    "art": "A wrist with two fingers on it, a stopwatch, and the sum 21 times 4 equals 84.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The heart has its own pacemaker",
@@ -145,7 +146,8 @@
     "Heart cells grown in a dish beat by themselves, and cells that touch fall into the same rhythm."
    ],
    "art": "A heart in a salty dish with ripples spreading out from a glowing patch at the top.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The brake: why a resting heart is slower than its own speed",
@@ -158,7 +160,8 @@
     "A transplanted heart has no vagus signals, so it beats at its own faster speed at rest."
    ],
    "art": "A heart on a bicycle wheel, with a hand holding a brake lever on the left and a foot on a pedal on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why the pulse rises fast at first and then more slowly",
@@ -171,7 +174,8 @@
     "In the first minute of rest, it may fall by 30 or more beats, and then fall only a little each minute."
    ],
    "art": "A line graph that climbs steeply and then flattens, with the steep part labelled brake lets go and the flat part labelled gas pedal.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The pulse is a wave, not the blood itself",
@@ -184,7 +188,8 @@
     "A doctor can feel a pulse at the ankle almost as soon as at the neck."
    ],
    "art": "A rope being flicked at one end with a ripple travelling along it, and below it an artery with a stretch wave moving along the wall.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How you breathe: muscles change the size of your chest",
@@ -197,7 +202,8 @@
     "A frog breathes in a different way and gulps air down with its throat."
    ],
    "art": "Two side views of a chest, one breathing in with a flat diaphragm and lifted ribs, and one breathing out with a domed diaphragm.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Rate and depth: two ways to breathe more",
@@ -210,7 +216,8 @@
     "Running hard: more than 40 breaths a minute, each one deep."
    ],
    "art": "Three children from sitting to running, each with a balloon in front of her getting bigger and a tally of breaths getting longer.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Automatic, but you can take over: who runs your breathing?",
@@ -223,7 +230,8 @@
     "A swimmer holds her breath for a few seconds, and then the urge to breathe forces her to come up."
    ],
    "art": "A brainstem with a small drum-like rhythm maker, with one signal path to the breathing muscles from the base and another from the top of the brain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Your pulse speeds up and slows down with your breath. Nobody agrees on why.",
@@ -249,7 +257,8 @@
      "who": "A sign of a flexible body",
      "explanation": "A heart that can speed up and slow down quickly is a heart with good control. Perhaps the speed-up and slow-down does no job of its own, but it shows that the brake and the gas are working well."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "The dive reflex: cold water on the face slows the heart",
@@ -262,7 +271,8 @@
     "A swimmer's pulse often drops a little when her face goes into cool water."
    ],
    "art": "A blue whale diving with a slow heartbeat line beside it, next to a child holding a cool cloth to her face.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Heart rates in other animals",
@@ -276,7 +286,8 @@
     "A hummingbird in flight: more than 1,000 beats a minute."
    ],
    "art": "A row of animals from elephant to mouse to hummingbird with a heart and a number above each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -422,7 +433,7 @@
   ],
   "art": [
    "A girl on an upturned bucket in a boat shed with a stopwatch and notebook, while yellow oars lean on the wall behind her.",
-   "A slim yellow boat with twelve rowers waiting on a still lake at dawn, with a starter on a launch holding a flag.",
+   "A slim yellow boat with twelve rowers waiting on a still lake at dawn, with a starter on a launch holding a flag. Mist on the water, coconut palms on the shore.",
    "A small support boat beside the yellow boat's stern, and a girl holding a rower's wrist while counting.",
    "A girl on a wooden jetty with a notebook against her chest, watching the yellow boat creep past the others."
   ]
@@ -459,7 +470,11 @@
      "items": [
       {
        "f": "Your heart squeezes about once every second.",
-       "b": "Automatic only. The pacemaker in your heart starts each beat by itself. You can change your pulse by other routes, but you cannot decide a single beat."
+       "b": "Automatic only. The pacemaker in your heart starts each beat by itself. You can change your pulse by other routes, but you cannot decide a single beat.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Breathing in and out.",
@@ -467,11 +482,19 @@
       },
       {
        "f": "Blinking your eyes.",
-       "b": "Automatic, but you can take over. You blink about 15 times a minute without thinking. You can also hold your eyes open or blink on purpose."
+       "b": "Automatic, but you can take over. You blink about 15 times a minute without thinking. You can also hold your eyes open or blink on purpose.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Swallowing a spoonful of curd rice.",
-       "b": "Automatic, but you can take over. You decide to start. Then muscles in your throat carry on by themselves."
+       "b": "Automatic, but you can take over. You decide to start. Then muscles in your throat carry on by themselves.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Digesting your lunch.",
@@ -487,7 +510,11 @@
       },
       {
        "f": "Walking to the door.",
-       "b": "You decide. You choose to go, and your legs then run on a kind of autopilot. You can stop at any moment."
+       "b": "You decide. You choose to go, and your legs then run on a kind of autopilot. You can stop at any moment.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Goosebumps on a cold morning.",
@@ -523,7 +550,11 @@
       },
       {
        "f": "Chewing a piece of roti.",
-       "b": "Automatic, but you can take over. You can chew on purpose, and you also chew without thinking about it."
+       "b": "Automatic, but you can take over. You can chew on purpose, and you also chew without thinking about it.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your tummy rumbling.",
@@ -531,11 +562,19 @@
       },
       {
        "f": "Pulling your hand off a hot tava.",
-       "b": "Automatic only. A reflex pulls your hand back before the pain message reaches your brain."
+       "b": "Automatic only. A reflex pulls your hand back before the pain message reaches your brain.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Reading a story out loud.",
-       "b": "You decide. You choose the words. Your breathing quietly adjusts itself to the sentences."
+       "b": "You decide. You choose the words. Your breathing quietly adjusts itself to the sentences.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "More blood flowing to your leg muscles when you run.",
@@ -543,7 +582,11 @@
       },
       {
        "f": "Your kidneys cleaning your blood.",
-       "b": "Automatic only. Your kidneys filter your blood all day and all night."
+       "b": "Automatic only. Your kidneys filter your blood all day and all night.",
+       "img": {
+        "src": "media/cards/organs-inside-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jumping when there is a sudden loud bang.",
@@ -892,7 +935,8 @@
      "parent": "Expect the pulse to rise by roughly 20 to 30 beats a minute in the first 15 seconds, and then to climb more slowly. After stopping, expect the biggest fall in the first 30 to 60 seconds. Counts wobble by a few beats, so look at the shape and not at single numbers. Do not explain the nerve that acts as a brake on the heart until the child has made a claim.",
      "context": "In this step you decide what your numbers show and why, before anyone explains."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Pulse Timeline: how fast does your pulse rise and fall?\": phone or kitchen clock with a stopwatch, low, chair, notebook and a pencil, graph paper or squared paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -1033,7 +1077,8 @@
      "parent": "Many children are surprised by how little the chest moves in a quiet breath. Ask where the rest of the room for air comes from. The diaphragm moves down, and the belly moves out. The tape cannot see that.",
      "context": "In this step you work out the growth for each kind of breath and decide what your numbers show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Chest Tape: how far does your chest move when you breathe?\": soft tailor's tape measure, chair without arms, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -1123,7 +1168,8 @@
      "parent": "Hold for no more than 5 to 10 seconds. Never ask a child to breathe fast and deep first, because this can make a person faint. The urge to breathe is the body's own signal.",
      "context": "In this step you hold your breath for a few seconds, and notice that your body wants to breathe again."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Two Clocks: which one can you steer?\": phone or clock with a seconds hand. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1227,7 +1273,8 @@
      "parent": "Be honest about the result. If the waiting count was higher in all three pairs, that is real evidence that the heart starts getting ready before the body moves. If it was mixed, the effect may be too small to count by hand, and that is also a true result.",
      "context": "In this step you look at your pairs of numbers and decide what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Waiting for the Bell: does your pulse rise before you move?\": phone or clock with a stopwatch, chair, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1301,7 +1348,8 @@
      "parent": "Many families will see no difference, because the effect is a tiny speed-up and slow-down, and one missed dot can hide it. When it shows, the in-breath is a little faster. A heart monitor shows it clearly. Report what you see, and say whether it was the same on a second try. Do the whole round twice and add up the dots from both rounds before you divide, because more breaths make a tiny difference easier to see. If the two numbers are within one beat of each other, that is a normal result with hand counting, not a failure. A phone or watch with a pulse reader can show it more clearly.",
      "context": "In this step you compare the in-breath and out-breath dots, and think about what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Pulse and the Breath: do they dance together?\": phone or clock with a stopwatch, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -1398,7 +1446,8 @@
      "parent": "A mouse's heart makes 100 beats in 10 seconds, and a hummingbird's 200. Nobody can clap that fast, and that is the point. Reasons for the pattern are in the explanation called Heart rates in other animals.",
      "context": "In this step you work out how fast a mouse's and a hummingbird's hearts beat, which are too fast to clap."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Clap the Animal Clocks: how fast is a heart?\": phone or clock with a stopwatch, sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1537,7 +1586,8 @@
      "parent": "Expect the shape to be similar on both days, with the numbers differing by a few beats. Pulse wobbles by about 5 beats a minute from many small causes, so a small difference does not mean much.",
      "context": "In this step you compare your two lines and decide what they show."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Day in Pulse: two days, two lines\": phone or clock with a stopwatch, graph paper or squared paper, coloured pencils in two colours, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1656,7 +1706,8 @@
      "parent": "A difference of fewer than 8 beats a minute could easily be counting error. An honest answer is that no idea beat sitting still by much, and that repeating the test would help. In later tests the child starts a little tired, which can make those ideas look worse. To check, sit still once more at the end and compare it with the first sit. With 2 to 4 children: each child tests their own plan, and one child times for all. Do not run the step-ups side by side. Keep the cloth cool and damp from the tap, never cold from the fridge.",
      "context": "In this step you compare your results and decide how sure you can be."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Calm-Down Plan: bring a racing pulse down fastest\": stopwatch, chair, cool damp cloth, glass of water, step or a stair, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "worksheets": [

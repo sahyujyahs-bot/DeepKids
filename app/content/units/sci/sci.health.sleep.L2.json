@@ -77,7 +77,8 @@
    ],
    "perspectives": [],
    "context": "This card says what sleep is, and how you can tell someone is asleep.",
-   "art": "A child asleep in bed with soft muscles and closed eyes, and small sound lines from a fan that stop before reaching her ear."
+   "art": "A child asleep in bed with soft muscles and closed eyes, and small sound lines from a fan that stop before reaching her ear.",
+   "tier": "req"
   },
   {
    "concept": "What sleep does for you",
@@ -91,7 +92,8 @@
    ],
    "perspectives": [],
    "context": "This card says three things sleep does for your body and your brain.",
-   "art": "A sleeping child with three small pictures around the bed: a growing height chart, a plaster on a knee, and a thought bubble holding picture cards."
+   "art": "A sleeping child with three small pictures around the bed: a growing height chart, a plaster on a knee, and a thought bubble holding picture cards.",
+   "tier": "req"
   },
   {
    "concept": "Why animals sleep at all",
@@ -117,7 +119,8 @@
     }
    ],
    "context": "This card is about a question nobody has fully answered: why humans and other animals need sleep at all.",
-   "art": "Three small panels: a brain with links being trimmed, a brain with water washing through, and a bat asleep in a dark cave."
+   "art": "Three small panels: a brain with links being trimmed, a brain with water washing through, and a bat asleep in a dark cave.",
+   "tier": "rec"
   },
   {
    "concept": "How a bedtime routine helps you fall asleep",
@@ -131,7 +134,8 @@
    ],
    "perspectives": [],
    "context": "This card says how doing the same calm steps every night helps you fall asleep.",
-   "art": "A strip of four pictures: a child washing her face, brushing teeth, listening to a story under a dim lamp, and asleep with the light off."
+   "art": "A strip of four pictures: a child washing her face, brushing teeth, listening to a story under a dim lamp, and asleep with the light off.",
+   "tier": "rec"
   },
   {
    "concept": "How humans and other animals sleep",
@@ -145,7 +149,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the many ways humans and other animals sleep.",
-   "art": "A night picture: a bat hanging upside down, crows crowded in a big tree, a parrot with her beak tucked in, and a child asleep at a window."
+   "art": "A night picture: a bat hanging upside down, crows crowded in a big tree, a parrot with her beak tucked in, and a child asleep at a window.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -403,23 +408,43 @@
      "items": [
       {
        "f": "A warm wash or bath",
-       "b": "Helps. A wash is calm, and the body cools down after it, which helps sleep."
+       "b": "Helps. A wash is calm, and the body cools down after it, which helps sleep.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brushing teeth",
-       "b": "Helps. It is a calm step that tells your body bedtime is near."
+       "b": "Helps. It is a calm step that tells your body bedtime is near.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Putting on night clothes",
-       "b": "Helps. Soft, loose clothes are comfortable to sleep in."
+       "b": "Helps. Soft, loose clothes are comfortable to sleep in.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Reading a story with a dim lamp",
-       "b": "Helps. Dim light and a calm story get you ready to sleep."
+       "b": "Helps. Dim light and a calm story get you ready to sleep.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lights off and curtains closed",
-       "b": "Helps. A dark room tells your body it is night."
+       "b": "Helps. A dark room tells your body it is night.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Going to bed at the same time every night",
@@ -427,7 +452,11 @@
       },
       {
        "f": "A slow, quiet song",
-       "b": "Helps. Quiet, slow sounds calm the body."
+       "b": "Helps. Quiet, slow sounds calm the body.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Telling someone about your day",
@@ -435,7 +464,11 @@
       },
       {
        "f": "Watching a phone in bed",
-       "b": "Keeps you awake. Bright light and exciting shows push sleep later."
+       "b": "Keeps you awake. Bright light and exciting shows push sleep later.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Racing round the house",
@@ -443,19 +476,35 @@
       },
       {
        "f": "A big plate of sweets at bedtime",
-       "b": "Keeps you awake. A big meal just before bed can make sleep hard, and sugar on teeth at night is bad for them."
+       "b": "Keeps you awake. A big meal just before bed can make sleep hard, and sugar on teeth at night is bad for them.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bright tube light on in the bedroom",
-       "b": "Keeps you awake. Bright light tells your body it is still day."
+       "b": "Keeps you awake. Bright light tells your body it is still day.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Loud TV in the next room",
-       "b": "Keeps you awake. Noise can stop you falling asleep and wake you up."
+       "b": "Keeps you awake. Noise can stop you falling asleep and wake you up.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A different bedtime every night",
-       "b": "Keeps you awake. Your body clock cannot learn when to make you sleepy."
+       "b": "Keeps you awake. Your body clock cannot learn when to make you sleepy.",
+       "img": {
+        "src": "media/cards/sleep-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -691,7 +740,8 @@
      },
      "parent": "A strong answer has a claim, evidence and a reason. For example: 'Sleep helped me keep the pairs. I lost 2 day pairs but no night pairs. My brain kept them while I slept.'"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Sleep on It: does a night's sleep help you keep picture pairs?\": 16 pieces of paper, pencil and crayons, two envelopes or two folded sheets of newspaper, clock or a phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "e2",
@@ -786,7 +836,8 @@
       "why": "Seeing someone yawn often makes people yawn too. Even reading about yawns can do it. Nobody knows for sure why."
      }
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Yawn Test: does seeing a yawn make you yawn?\": clock or a phone timer, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "activities": [
@@ -899,7 +950,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"My Bedtime Routine Strip: five steps, seven nights\": long strip of paper, crayons, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -966,7 +1018,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"The Dark Room Hunt: find every light at bedtime\": paper tape or a small piece of paper and tape, pencil and paper, torch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1021,7 +1074,8 @@
       }
      ]
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Crows Going to Bed: a window watch at dusk\": window or balcony with a view of the sky, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [
@@ -1109,7 +1163,8 @@
      ],
      "parent": "Most families find that younger children sleep longest. Older people often sleep less at night and nap in the day. A child of 7 needs about 9 to 12 hours. If nobody in your list is a baby, the pattern may be weak. That is still a result."
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"Ask the Family: who sleeps how long?\": notebook page with a table, phone, handful of beans. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "challenges": [
@@ -1183,7 +1238,8 @@
      "say": "Does the eye cover make it feel dark? Does the cap make the noise quieter?",
      "kid": "Try your kit. Does it feel darker and quieter?"
     }
-   ]
+   ],
+   "art": "A tidy flat-lay on a plain table of everything for \"A Sleep Kit for the Overnight Train\": paper and a pencil, small cloth bag, things from home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "videos": [

@@ -1,0 +1,47 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Alexis St. Martin was poor. He was paid little, the tests were unpleasant, and he left more than once. Without him, Beaumont would have had nothing to report."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "A Russian doctor, Maria Manasseina, reported a similar result in the early 1870s. Her methods were doubted at the time, and historians still discuss how much credit she is owed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "People asked how food becomes body long before enzymes were known. The Charaka Samhita is one of the chief old texts of Ayurveda. Its chapter on digestive disorders, Chikitsasthana chapter 15, teaches that a fire called agni cooks the food we eat and turns it into the body. The text names thirteen kinds of agni: one in the gut, five that work on the five elements in food, and seven in the tissues of the body. When agni is weak, the text says, food stays half-changed and illness follows. There are real likenesses to this lesson. Agni transforms food without being the food. But agni is a power that a doctor judges from a patient's hunger and health. An enzyme is a molecule that can be purified, weighed and put in a bottle. The two belong to different ways of knowing."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Around 1960 Christian Anfinsen unfolded an enzyme with chemicals until the enzyme stopped working. When he gently removed the chemicals, the chain folded back unaided and worked again. A few small enzymes can do this, though most cooked proteins cannot."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time, doctors in India, Greece and Europe explained digestion as a kind of cooking. The body's heat softened the food, they said, and the stomach ground it. It fitted what people felt, because the body is hot and the stomach does churn. In 1752 the French scientist René de Réaumur had a tame bird of prey swallow small tubes of meat with holes in them. The meat came back partly dissolved, though nothing could have ground it. Digestion was a chemical action. In 1831 the German chemist Erhard Leuchs mixed saliva with cooked starch and found that sugar appeared. In 1833, in France, Anselme Payen and Jean-François Persoz took a white powder from sprouted barley that turned starch paste into sugar within minutes. It still worked when dried and stored, and stopped when boiled. They called it diastase. It was the first enzyme to be separated. In 1897 Eduard Buchner showed that juice from crushed yeast ferments sugar with no living cell present. In 1926 James Sumner crystallised an enzyme and showed that the crystals were protein."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Katori Test itself: thinning time with half a teaspoon of saliva in 2 tablespoons of cooled rice-flour or ragi porridge at Indian room temperatures, and the second thinning. Play-test in a cool room as well. (A play-test for a person, not a web fact.)",
+    "Salivary amylase losing shape at about 60 degrees Celsius (two searches found no source for the figure; working best near 37 is confirmed).",
+    "Starter cakes for rice beer in Assam and Nagaland being made mainly by women (the moulds with amylase are confirmed; no source found for who makes the cakes).",
+    "Cats making almost no salivary amylase (two searches found no source). Dog amylase copies (Axelsson 2013) are confirmed.",
+    "Babies' amylase levels through the first year (one search found no clear source; a standard finding in child-health texts).",
+    "Edward Howell's food enzyme claim dated to the 1940s (two lookups found no source for the date)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 20 confirmed, 3 corrected, 2 softened, 6 left. Corrected: the thirteen kinds of agni are one in the gut, five for the elements and seven for the tissues; Réaumur's bird is a buzzard in French sources and a kite in English ones, so the unit now says 'a tame bird of prey'; Anfinsen's refolding work is dated around 1960. Softened: Manasseina is 'in the early 1870s', and the line that St. Martin could not read was removed."
+  }
+ ]
+}

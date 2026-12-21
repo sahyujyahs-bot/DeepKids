@@ -1,0 +1,500 @@
+{
+ "unit": "sci.chemistry.electrochemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Two iron nails sit in salt water, one bare and one wrapped with a strip of aluminium foil. After a week, will one nail be rusty and the other clean? How could a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn that a battery, a plated spoon and a rusting gate are the same event: electrons leaving one metal and arriving somewhere else."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "Your bare nail in salt water should rust. A nail wrapped in foil in the same water may stay clean, with the foil eaten away instead. Only your own test can tell. If it happens, both nails were the same iron in the same water, so the iron alone did not decide whether it rusted. What it was touching decided."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Five nails of the same kind in five different surroundings should give different results after a week. The dry nail should stay clean, and the bare nail in salt water should rust most. The foil nail is the one to watch, and a person must run the test to know. Only the surroundings differ."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.2.q",
+   "value": "If the foil-wrapped nail stays clean because the foil corrodes, is 'rusting' something iron does, or something that happens between iron and what is around it?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Hydrogen is made by splitting water. Then the gas is squeezed and later turned back into electricity. Well over half the energy is lost on the way. A battery car uses the same electricity about two to three times as efficiently. Hydrogen is also hard to store and to carry."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A white or brown crust on old cells in a toy is leaked paste. A grown-up should remove such cells with a tissue and wash their hands, because the paste can irritate or burn skin and eyes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "An inverter battery is charged from the mains when power is on, and discharged when power is off, many hundreds of times over."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Inverter batteries keep lights and fans on in a power cut. They are lead and acid cells, charged when the mains power is on, and they last for several years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A cell turns a reaction into a current. Electrolysis does the opposite. A current from outside is pushed through a liquid that holds ions, and it forces a reaction uphill. Within weeks of Volta's news in 1800, William Nicholson and Anthony Carlisle in London used a battery to split water into hydrogen and oxygen. In 1807 Humphry Davy used a huge battery to pull two new metals, potassium and sodium, out of compounds that nothing else could break. Aluminium is made this way today. Its ore is dissolved in a molten salt and a very large current is passed through. Making one kilogram of aluminium takes about 14 units of electricity. That is about what a ceiling fan uses if it runs day and night for a week."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.why",
+   "value": "About 14 units of electricity go into each kilogram, about what a ceiling fan uses running day and night for a week."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "In 2023 the Geological Survey of India reported lithium in Reasi, in Jammu and Kashmir. This is an early estimate, and no mine has been proved. Mining it would bring its own costs to the land and the people there."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "Geologists reported lithium at Reasi in 2023, as an early estimate. If it proves real, should it be mined?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In the 1930s a clay jar about 13 to 15 centimetres tall was reported from a site near Baghdad, in Iraq. Inside was a copper tube, and inside that an iron rod, eaten away. It is roughly two thousand years old, though the exact date is disputed. Wilhelm König, who worked at the museum in Baghdad, suggested in 1938 that it was a cell. Fill it with vinegar or grape juice, and it does give about half a volt. But no wires were found, and no plated objects. Nothing written at the time speaks of it. Most archaeologists think such jars held scrolls. In India, a verse said to be from a text called the Agastya Samhita is often quoted as describing a cell."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "The verse does read like a working cell. But it became known in the early 1900s, through a manuscript said to have been found in Ujjain. No independent dating of that manuscript has been shown, so historians cannot say when the verse was written. Until one is found, it cannot be counted as ancient knowledge."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1780s Luigi Galvani, a doctor in Bologna, saw a dead frog's leg kick when two different metals touched the leg. He concluded that muscles hold their own 'animal electricity'. It was believable. The leg really moved, and electric fish were already known. Alessandro Volta doubted it. He thought the metals made the electricity. In 1800 he sent a letter to the Royal Society in London. It described a pile of zinc and silver discs with wet card between them, which gave a steady current with no animal. Within weeks, William Nicholson and Anthony Carlisle used a pile to split water. Humphry Davy built bigger ones and in 1807 freed potassium and sodium. Davy's assistant was Michael Faraday, a blacksmith's son who had left school at thirteen to bind books. Faraday had taught himself science from the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, published in 1806, and he later said that it helped him to begin. In 1833 and 1834 Faraday measured electrolysis and found his two laws."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.pairs.3.1",
+   "value": "wrote a book that Faraday read as a young man and said helped him"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "This layer, tens of millionths of a millimetre thick, both protects the cell and slowly wears it out. It forms inside a sealed cell and changes when exposed to air, so it is very hard to study. Its make-up and growth are still being worked out."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.plan",
+   "value": "A strip of zinc-coated sheet from a GI bucket, cut by a grown-up (cut edges are sharp)."
+  },
+  {
+   "op": "set",
+   "path": "warmup.3.q",
+   "value": "What is an electrolyte?"
+  },
+  {
+   "op": "set",
+   "path": "warmup.3.a",
+   "value": "A liquid or paste with ions in it, which carries charge between the two electrodes."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Do not use cans or lids with cut edges. A grown-up chooses the objects, and nothing sharp is used. Small magnets are dangerous if swallowed, so keep them away from children under 5."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "The oiled nail goes in only after oiling. The foil must press hard against the nail, because loose foil does not make good contact. Keep the tumblers away from small children and pets. This foil result has not been tested for this lesson, so treat whatever you see as the result. Cover the dry tumbler with a plate. In very humid monsoon air even the dry nail may show a faint haze, so write down what you see."
+  },
+  {
+   "op": "set",
+   "path": "story.text",
+   "value": [
+    "Meenal akka's shop stood on the main road in Karaikudi, between a sweet stall and a cycle-repair man. The board said 'Batteries, Inverters, All Repairs'. Valli, who was ten, came there after school because her house was next door and the shop was more interesting.",
+    "Today her cousin Arul, who was seven, had come along with a problem. He held up a toy auto. 'I put new cells in yesterday. I wanted more power, so I joined the two ends with a wire as well. It got hot. Now it is dead.'",
+    "Meenal akka took the cells out with a cloth and set them on the counter. 'You gave the electrons a short cut,' she said. 'They took it.'",
+    "'What short cut?'",
+    "Meenal akka wiped her hands. 'Inside this cell are two things that want to react. I should not say want. Two things that react whenever they can. One gives up electrons and the other takes them. If I mixed them in a bowl, the electrons would jump straight across. You would get a little heat and nothing else.'",
+    "'Like burning,' said Valli.",
+    "'Just like burning. So the person who makes the cell plays a trick. She keeps the two apart. Between them she puts a paste that electrons cannot cross. Now the only road from one to the other is out of this end, through whatever you connect, and back in at that end. The long way round.'",
+    "'And on the long way round is my auto,' said Arul.",
+    "'On the long way round is everything. The motor, the light, the horn. The electrons have to push through all of it to get home. That push is what you paid for. But you joined the ends with a bare wire. That road is easy, so nearly all of them took it. The cell emptied in an hour, into heat.'",
+    "Arul looked at his cells sadly. Valli looked at the shelves. There were torch cells, inverter batteries as heavy as a sack of rice, and a grey pack from an electric scooter.",
+    "'All of these are the same trick?' she asked.",
+    "'All of them. Lead in that one. Lithium in that one. In every one, two things kept apart and one long road between.'",
+    "Through the open door Valli could see the shop's iron shutter. Along its bottom edge, where the rain splashed up, it was brown and flaking.",
+    "'What about that?' she asked. 'Is that a cell too?'",
+    "'Think it through,' said Meenal akka. 'Iron. A film of water on it. Air. Somewhere on the iron, atoms give up electrons. A little way off, oxygen and water take them. What is missing, compared with a cell?'",
+    "'The long way round,' said Valli slowly. 'There is no motor. No bulb. Nothing to push through.'",
+    "'The electrons cross the iron itself, a hair's width, and do no work on the way. All you get is rust.'",
+    "Valli sat quiet for a while. 'So rust is a battery with the ends joined by a bare wire,' she said. 'Like Arul's auto. The iron is the cell and also the short cut.'",
+    "Meenal akka looked at her with interest. 'I have sold batteries for twenty years and never said it so neatly. Go on.'",
+    "'And at the institute down the road, they study how to stop rust and how to make batteries. That is one subject, then. It is all about which way the electrons go round.'",
+    "'What about me?' said Arul. 'My teacher said nerves are electric. Am I a battery too?'",
+    "'Every cell in your body keeps charges apart across its skin,' said Meenal akka. 'When a nerve fires, they rush through for an instant. So yes, in a way. But I can tell you how a torch cell stores its push. How a thought rides on those small rushes, I cannot tell you, and I doubt the institute can either.'",
+    "Arul pressed his thumb against his wrist, feeling for the beat."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "story.ask.1",
+   "value": "Meenal akka said that in rust there is no motor on the long way round, so no work is done. Where else have you seen energy let go with nothing useful done?"
+  },
+  {
+   "op": "set",
+   "path": "story.art.1",
+   "value": "A rusty iron shop shutter, brown and flaking along its bottom edge, with a child pointing at it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "Joining the two ends of a cell with a bare wire is a good way to get more power from it.",
+    "a": false,
+    "why": "False. The electrons take the short road, and the cell empties fast into heat. It can get hot enough to burn, leak or burst, so never do it.",
+    "outcome": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7",
+   "value": {
+    "t": "mcq",
+    "p": "Each cell in a torch gives 1.5 volts. About how many volts do four in a row give?",
+    "opts": [
+     "About 1.5 volts",
+     "About 3 volts",
+     "About 0.4 volts",
+     "About 6 volts"
+    ],
+    "a": 3,
+    "why": "Cells joined in a row add their voltages. 4 × 1.5 = 6.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10",
+   "value": {
+    "t": "count",
+    "p": "Each copper ion needs 2 units of charge to become an atom. How many units free 6 copper atoms?",
+    "a": "12",
+    "why": "6 × 2 = 12 units of charge.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12",
+   "value": {
+    "t": "mcq",
+    "p": "A torch has two cells in a row, but one is turned the wrong way round. The bulb stays dark. Why?",
+    "opts": [
+     "The two pushes cancel each other",
+     "Cells only work facing up",
+     "The bulb is too heavy",
+     "A wrong-way cell adds more volts"
+    ],
+    "a": 0,
+    "why": "Cells in a row add their pushes only when they face the same way. Turned against each other, the pushes cancel.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8",
+   "value": {
+    "t": "mcq",
+    "p": "A shiny tap's plating has worn off at the handle, and a magnet sticks to the bare patch. What is under the shine?",
+    "opts": [
+     "Brass",
+     "Iron or steel",
+     "Gold",
+     "Copper"
+    ],
+    "a": 1,
+    "why": "A magnet sticks to iron and steel, not to brass, copper or gold. So the tap is plated steel, which rusts if the layer wears through.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10",
+   "value": {
+    "t": "count",
+    "p": "A power bank is 10,000 milliampere-hours at 3.7 volts. Multiply 10 amp-hours by 3.7 volts. How many watt-hours?",
+    "a": "37",
+    "why": "10 × 3.7 = 37 watt-hours.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1",
+   "value": {
+    "t": "truefalse",
+    "p": "A nail in water with no dissolved air, under a layer of oil, rusts as fast as one in open tap water.",
+    "a": false,
+    "why": "False. Without oxygen reaching it, the nail hardly rusts. Rust needs oxygen and water together.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11",
+   "value": {
+    "t": "truefalse",
+    "p": "A steel bolt joined to a copper pipe in a damp place rusts faster than the same bolt alone.",
+    "a": true,
+    "why": "True. Iron gives up electrons more easily than copper, so the bolt becomes the anode and the copper the cathode.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "It supplies the electrons",
+    "It carries ions between the metals, so the loop is closed",
+    "It is the source of all the energy",
+    "It only keeps the metals cool"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "The metals melt",
+    "Ions cannot move",
+    "The lemon dries up at once",
+    "The electrons have no path from one electrode to the other"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.opts",
+   "value": [
+    "Two identical metals push electrons equally in both directions",
+    "The nails are too short",
+    "Wires cannot join identical metals",
+    "The lemon is too sour"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "It gives more volts when new",
+    "It pushes harder",
+    "It lasts longer, because it holds more reacting material",
+    "It weighs less"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "It adds new lithium",
+    "It makes the voltage zero",
+    "It cools the battery",
+    "It pushes electrons backwards and runs the reaction in reverse"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Its reacting substances, such as the zinc, are used up",
+    "Its electrons have gone to the air",
+    "The paste has become a metal",
+    "Its voltage has become negative"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "It would turn into a lemon cell",
+    "Charging makes it lighter",
+    "The electrodes can touch inside, and the cell can heat and catch fire",
+    "It only needs air"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Graphite turns into lithium",
+    "Lithium ions slip back in between the graphite layers",
+    "Electrons stay still",
+    "The electrolyte leaves the cell"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "To the plus end, so silver leaves it",
+    "To neither end",
+    "To the lemon",
+    "To the minus end, so silver ions gain electrons on it"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "It doubles, as Faraday found",
+    "It halves",
+    "It stays the same",
+    "It turns to rust"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Salt is a kind of iron",
+    "Salt water has many ions, so it carries charge much better",
+    "Salt keeps out oxygen",
+    "Salt dries the iron"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "Iron cannot react with air",
+    "There is too much oxygen",
+    "There is no water to act as an electrolyte",
+    "Dry air has no electrons"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "The zinc around the scratch still protects the steel",
+    "The zinc has no effect",
+    "The steel rusts at once",
+    "The steel turns into zinc"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts",
+   "value": [
+    "Tin is a stronger barrier",
+    "The tin makes the iron cold",
+    "Tin gives up electrons first",
+    "Iron gives up electrons more easily than tin, so iron becomes the anode"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.opts",
+   "value": [
+    "Frogs hold no electricity at all",
+    "Two different metals and salt water are enough to make a current",
+    "Batteries need animals",
+    "Salt water is made of metal"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.14.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.opts",
+   "value": [
+    "Whether charge can be measured",
+    "Whether like charges repel",
+    "Why charge comes in two kinds",
+    "Whether charge is conserved"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.a",
+   "value": 2
+  }
+ ]
+}

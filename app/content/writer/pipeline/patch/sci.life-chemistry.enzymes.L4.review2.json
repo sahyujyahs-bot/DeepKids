@@ -1,0 +1,15 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "ask_kids.5",
+   "value": "If a seed makes a cutter to feed the sprout she carries, and we use it to thin a baby's porridge, who is the cutter working for?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "If the grain smells bad or grows fuzzy mould, throw the grain away and start again. Wash your hands after touching the damp grain and the cloth. Keep the crushed grain away from children under five."
+  }
+ ]
+}

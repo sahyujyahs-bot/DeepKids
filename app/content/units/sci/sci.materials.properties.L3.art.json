@@ -11,6 +11,10 @@
   "src": "media/img/sci.materials.properties.L3/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.materials.properties.L3/expl.11.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
  "expl.12": {
   "src": "media/img/sci.materials.properties.L3/expl.12.webp",
   "credit": "Unknown authorUnknown author / U.S. Geological Survey, Public domain, via Wikimedia Commons"
@@ -54,6 +58,10 @@
  "expl.7": {
   "src": "media/img/sci.materials.properties.L3/expl.7.webp",
   "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.materials.properties.L3/expl.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "expl.9": {
   "src": "media/img/sci.materials.properties.L3/expl.9.webp",
@@ -126,6 +134,10 @@
  "intro": {
   "src": "media/img/sci.materials.properties.L3/intro.webp",
   "drawn": true
+ },
+ "roots.0": {
+  "src": "media/img/sci.materials.properties.L3/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
  "setup.a1.0": {
   "src": "media/img/sci.materials.properties.L3/setup.a1.0.webp",

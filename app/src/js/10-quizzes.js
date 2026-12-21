@@ -49,6 +49,10 @@ function qBank(u) {
 }
 function learnedUnits() {
   const ks = new Set([
+    // a DeepKids unit counts once any part of it is done, even if the whole unit is not
+    ...Object.keys(DATA.units || {})
+      .filter((id) => fxStates(id).some((x) => x === "done"))
+      .map((id) => "unit|" + id),
     ...S.log.map((l) => l.key),
     ...Object.keys(S.progress || {}).filter(
       (k) => (S.progress[k].sessions || 0) > 0 || rank[S.progress[k].status] >= 2,
@@ -296,7 +300,7 @@ function qCard(q, state) {
 function quizPool(s, focus) {
   const M = lastAnswers(),
     U = learnedUnits().filter((u) => s === "all" || u.subj === s),
-    B = U.flatMap(qBank),
+    B = U.flatMap(qBankOf),
     g = Object.fromEntries(U.map((u) => [u.k, masteryOf(u, M)]));
   if (focus === "not") return B.filter((q) => g[q.k] === "not");
   if (focus === "even") return B;
@@ -310,14 +314,42 @@ function lvqOffer() {
   if (!L.length) return "";
   return `<section class="card"><b class="h5">Check ${esc(S.child || "your child")}'s level</b><p class="sm">A 2-minute quiz per subject. It finds the class your child is at now, so the plan starts in the right place.</p>${r ? `<p class="sm"><b>${SUBJ[r.s]}: Class ${r.lvl}.</b> ${r.lvl === S.levels[r.s] ? "That's the class the plan already uses." : `The plan uses Class ${S.levels[r.s]}.`}</p>${r.lvl !== S.levels[r.s] ? `<button class="btn sm" data-act="lvqset" data-s="${r.s}" data-l="${r.lvl}">Use Class ${r.lvl} for ${SUBJ[r.s]}</button>` : ""}` : ""}<div class="row">${L.map((s) => `<button class="btn soft sm" data-act="lvq" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></section>`;
 }
+// the questions of a DeepKids unit's finished parts (a quiz part, a worksheet), loaded once when the quiz page opens
+const qBankOf = (u) => (rfIsDk(u.k) ? ui.dkq?.[u.k] || [] : qBank(u));
+function dkqLoad() {
+  ui.dkq = ui.dkq || {};
+  learnedUnits()
+    .filter((u) => rfIsDk(u.k) && !(u.k in ui.dkq))
+    .forEach((u) => {
+      ui.dkq[u.k] = [];
+      fxLoad(u.k.slice(5)).then(
+        (X) => {
+          const id = u.k.slice(5),
+            P = DATA.units?.[id]?.parts || [],
+            St = fxStates(id),
+            ok = (p) => St[P.indexOf(p)] === "done",
+            doneParts = P.filter(ok);
+          ui.dkq[u.k] = rfDkQuestions(X, u.k).filter((q) => {
+            const kk = q.fx || "";
+            if (kk.startsWith("quiz.")) return doneParts.some((p) => p[2] === "quiz");
+            const w = kk.split(".")[1];
+            return doneParts.some((p) => p[2] === "worksheets" && (p[0] === w || p[0].endsWith(w)));
+          });
+          if (ui.sheet?.mode === "quizz") renderSheet();
+        },
+        () => {},
+      );
+    });
+}
 function quizzView() {
   setSheetTitle("Quick quiz");
+  dkqLoad();
   if (ui.lvq) return lvqCard(ui.lvq, 'data-act="lvqa" data-v');
   if (ui.qrun) return quizRunView();
   if (ui.qzv) return quizPastView();
   const Z = (ui.qz = ui.qz || { s: "all", by: "n", n: 10, m: 10, focus: "mix" }),
     U = learnedUnits(),
-    cnt = (s) => U.filter((u) => s === "all" || u.subj === s).flatMap(qBank).length,
+    cnt = (s) => U.filter((u) => s === "all" || u.subj === s).flatMap(qBankOf).length,
     L = masteryLists(),
     seg = (key, vals, lab) =>
       `<div class="seg">${vals.map((v) => `<button aria-pressed="${Z[key] === v}" data-act="qzset" data-key="${key}" data-v="${v}">${lab(v)}</button>`).join("")}</div>`;
@@ -338,7 +370,7 @@ function quizzView() {
            .slice(0, 12)
            .map(
              (r) =>
-               `<button class="menurow" data-act="qzpast" data-id="${r.id}"><span style="font-size:var(--fs-7)">🎯</span><span><b>${r.score} of ${r.items.length} right</b><br><span class="xs muted">${esc(fmt(r.date))} · ${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</span></span>${icon("next")}</button>`,
+               `<button class="menurow" data-act="qzpast" data-id="${r.id}"><span style="font-size:var(--fs-title)">🎯</span><span><b>${r.score} of ${r.items.length} right</b><br><span class="xs muted">${esc(fmt(r.date))} · ${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</span></span>${icon("next")}</button>`,
            )
            .join("")}</section>`
        : ""
@@ -359,7 +391,7 @@ function quizRunView() {
     if (!R.saved) {
       R.saved = true;
     }
-    return `<p class="note">${left === 0 ? "Time's up before any question was answered." : "Stopped before any question was answered."} Nothing was saved.</p><div class="row"><button class="btn accent" data-act="qzagain">Try again</button><button class="btn line" data-act="qzend">Done</button></div>`;
+    return `<p class="note">${left === 0 ? "Time's up before any question was answered." : "Stopped before any question was answered."} Nothing was saved.</p><div class="row"><button class="btn accent" data-act="qzagain">Try again</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
   if (over) {
     if (!R.saved) {
@@ -381,9 +413,9 @@ function quizRunView() {
       save();
     }
     const wrong = R.res.filter((x) => !x.r);
-    return `<section class="card center"><h2 style="font-size:var(--fs-7)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
+    return `<section class="card center"><h2 style="font-size:var(--fs-title)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
      ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These chapters move to “Not grasped yet” and come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
-     <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Done</button></div>`;
+     <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
   const st = R.cur?.id === q.id ? R.cur : null,
     u = unitByK(q.k);
@@ -496,7 +528,7 @@ function rfCard() {
   const L = masteryLists(),
     it = dayPlan(today).find((i) => i.id === "refresh");
   return `<section class="sec"><div class="sech"><h3>Quizzes and refreshers</h3></div><div class="card"><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div>
-  <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}<button class="link" data-act="rfset">Lists and settings</button></div></div></section>`;
+  <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}</div></div></section>`;
 }
 /* More for today: more jokes, and real games from the chapters */
 function moreJG() {
@@ -547,7 +579,7 @@ function refreshAnswersView() {
           `<section class="card"><span class="eyebrow">${i + 1} of ${r.slots.length} · ${esc(rfTitle(s.k))} · ${rfRight(s.k)} of ${RF_PER} right so far</span>${qCard(s.q, ra[s.q.id])}</section>`,
       )
       .join("") +
-    `<div class="row"><button class="btn green wide" data-act="tlcheck" data-id="refresh" data-date="${date}">${icon("check")}${it.done ? "Done ✓" : "We did it"}</button></div><button class="link" data-act="rfset">Refresher settings and lists →</button>`
+    `<div class="row">${doneBtn(!!it.done, `data-act="tlcheck" data-id="refresh" data-date="${date}"`)}</div><button class="link" data-act="rfset">Refresher settings and lists →</button>`
   );
 }
 function refreshView() {
